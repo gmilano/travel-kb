@@ -1487,7 +1487,7 @@ que colapse los tres estados en dos va a afirmar que facturó algo que la autori
 | [ZUGFeRD/mustangproject](https://github.com/ZUGFeRD/mustangproject) | Apache-2.0 (`master/LICENSE`) | 497 | Emite y valida Factur-X/ZUGFeRD/XRechnung/CII. Trae CLI, así que entra en CI |
 | [phax/phive-rules](https://github.com/phax/phive-rules) | Apache-2.0 (`master/LICENSE`) | 55 | **Reglas de validación de muchas jurisdicciones en un solo motor.** La pieza que evita escribir un validador por país |
 | [backoffice-plus/e-invoice-validator](https://github.com/backoffice-plus/e-invoice-validator) | Apache-2.0 | 21 | Gate de validación alemán |
-| [cmendezs/mcp-ksef-pl](https://github.com/cmendezs/mcp-ksef-pl) · [`-de`](https://github.com/cmendezs/mcp-einvoicing-de) · [`-be`](https://github.com/cmendezs/mcp-einvoicing-be) · [`-fr`](https://github.com/cmendezs/mcp-facture-electronique-fr) · [`-es`](https://github.com/cmendezs/mcp-facturacion-electronica-es) · [`-it`](https://github.com/cmendezs/mcp-fattura-elettronica-it) · [`-in`](https://github.com/cmendezs/mcp-einvoicing-in) · [`-invoicenow-sg`](https://github.com/cmendezs/mcp-invoicenow-sg) · [`-ae`](https://github.com/cmendezs/mcp-einvoicing-ae) | Apache-2.0 ×9 | La superficie MCP por jurisdicción. **0–3★ cada uno: referencia de esquema, no dependencia de producción** |
+| [cmendezs/mcp-ksef-pl](https://github.com/cmendezs/mcp-ksef-pl) · [`-de`](https://github.com/cmendezs/mcp-einvoicing-de) · [`-be`](https://github.com/cmendezs/mcp-einvoicing-be) · [`-fr`](https://github.com/cmendezs/mcp-facture-electronique-fr) · [`-es`](https://github.com/cmendezs/mcp-facturacion-electronica-es) · [`-it`](https://github.com/cmendezs/mcp-fattura-elettronica-it) · [`-in`](https://github.com/cmendezs/mcp-einvoicing-in) · [`-invoicenow-sg`](https://github.com/cmendezs/mcp-invoicenow-sg) · [`-ae`](https://github.com/cmendezs/mcp-einvoicing-ae) | Apache-2.0 ×9 | 0–3 | La superficie MCP por jurisdicción. **0–3★ cada uno: referencia de esquema, no dependencia de producción** |
 | [atgp/factur-x](https://github.com/atgp/factur-x) | MIT | 154 | Incrusta el XML en el PDF/A-3 — el artefacto que el huésped ve |
 | [Speicherstadt/belegt](https://github.com/Speicherstadt/belegt) | **AGPL-3.0** | 8 | Archivo con modo **GoBD**: el lado de retención, que ningún agente cubre |
 
@@ -1935,3 +1935,98 @@ resultado; `SAFTE FAST fatigue` = 0; `FRMS aviation` = 0.
 ⚠️ **La trampa vecina, en la misma receta:** `betaiotazeta/AutoShiftPlanner` figura como **GPL-3.0 en
 la API de GitHub** y su archivo es **AGPL-3.0 íntegra**. Si se usa como base de una app alojada, el
 copyleft de red se activa **y la API no lo avisa**. Leer el archivo, y en las dos direcciones.
+
+## Receta 44 — Custodia verificable del dinero del viajero (la receta base del plano)
+
+**Problema.** El viajero paga en marzo y viaja en diciembre. Entre esas dos fechas alguien tiene
+su dinero, y la pregunta del regulador —y del liquidador— es siempre la misma: *¿cuánto del saldo
+de hoy es dinero de viajeros que todavía no viajaron?* La mayoría de los back-offices no pueden
+contestarla sin un cierre contable.
+
+**Piezas.**
+- [`tigerbeetle/tigerbeetle`](https://github.com/tigerbeetle/tigerbeetle) (Apache-2.0, 17.516 ★) — núcleo de custodia.
+- [`formancehq/ledger`](https://github.com/formancehq/ledger) (MIT, 1.490 ★) — sólo si hace falta reparto multi-parte guionado (Numscript).
+- [`pgr0ss/pgledger`](https://github.com/pgr0ss/pgledger) (MIT, 513 ★) — alternativa si «nada de infraestructura nueva, todo en Postgres» es requisito duro del cliente.
+- [`noskillish/bankmcp`](https://github.com/noskillish/bankmcp) (MIT, 336 ★) — **modelo de postura**, no dependencia: copiar su carácter *read-only* para la superficie MCP.
+
+**Cómo se cablea.**
+1. Cada reserva se escribe como **pending transfer** de TigerBeetle: `flags.pending`, con
+   `timeout` = fecha de salida. El importe queda en `debits_pending`/`credits_pending` y
+   **no entra** en `debits_posted`.
+2. **`debits_pending` ES el saldo protegido.** No se calcula al cierre: es un campo que la base
+   mantiene. La pregunta del regulador se contesta con una lectura.
+3. A la salida, *post* la transferencia (el dinero pasa a ganado). Si se cancela, *void*. Si el
+   viaje nunca ocurre y nadie actúa, *expire* lo resuelve de forma determinista.
+4. Se expone por jurisdicción: una cuenta de control por esquema (DRSF, ATOL, fideicomiso CA,
+   fideicomiso HI, TICO) y el saldo pendiente de cada una es el número que el esquema pide.
+5. La superficie para agentes es **sólo lectura**. Un agente puede *leer* cuánto está protegido;
+   no puede mover una custodia. El movimiento lo hace el validador determinista de la Receta 45.
+
+**Por qué este motor y no otro.** Es la única pieza del tier que trae la reserva de fondos como
+primitiva de la base de datos y no como convención de la aplicación — verificado en
+`docs/coding/two-phase-transfers.md` del propio repo. Y es Apache-2.0 con concesión completa
+(10173 B, sin `APPENDIX`, sin lenguaje de alcance añadido).
+
+**Lo que esta receta NO resuelve.** No decide *si* la reserva está protegida. Eso es la Receta 46.
+
+---
+
+## Receta 45 — El reloj de los cinco días hábiles (la receta de North America)
+
+**Problema.** Washington exige prueba de responsabilidad financiera si se retienen fondos del
+cliente **más de cinco días hábiles**. Es un umbral regulatorio que se cruza por una decisión de
+*scheduling*, no por una decisión de negocio: liquidar semanalmente lo cruza, liquidar a diario
+no. Nadie lo ve porque nadie mira la cola de pagos como un objeto regulado.
+
+**Piezas.**
+- El mismo núcleo de la Receta 44 (`tigerbeetle`, Apache-2.0): el `timeout` del pending transfer **ya es** el reloj.
+- [`imetn/calends`](https://github.com/imetn/calends) (MIT, 116 ★) — mecánica de «fecha en que el dinero vence», como referencia de diseño.
+- Un calendario de días hábiles por jurisdicción: **hay que construirlo**, y debe ser de días hábiles, no corridos.
+
+**Cómo se cablea.**
+1. Tabla de relojes por jurisdicción, explícita y versionada: `WA = 5 días hábiles`;
+   `CA = fideicomiso permanente` (sin reloj, la obligación es estructural);
+   `HI = fideicomiso en institución físicamente en Hawái`;
+   `DE = sin reloj, aporte sobre facturación de paquete`.
+2. El planificador de liquidación **se niega** a dejar envejecer fondos de cliente más allá del
+   umbral de su jurisdicción, y alerta **antes** del umbral, no al cruzarlo.
+3. **Determinista, no agentic.** Sigue el patrón de la Receta 41: el agente propone, el validador
+   dispone. Un LLM no decide si se cruzó un umbral legal.
+4. Registro de por qué cada lote se liquidó cuando se liquidó. Eso es la evidencia.
+
+**Advertencia de alcance.** Las cifras de los estatutos estatales de esta receta vienen de guías
+de proveedores, **no** del texto de la agencia. Antes de configurar el reloj para un cliente hay
+que leer el estatuto de WA, el del AG de California, FDACS y el DCCA de Hawái. Ver la advertencia
+de fuentes en `intel/market.md`.
+
+---
+
+## Receta 46 — ¿Es paquete? El clasificador que decide si hay protección (la receta de EMEA)
+
+**Problema.** La Directiva (UE) 2026/1024 elimina los *linked travel arrangements* de la
+definición de paquete. El aporte del DRSF se calcula sobre facturación **de paquete**. Entonces
+la protección del viajero no depende de lo que compró: depende de **cómo el software lo ensambló**.
+Un agente que arma el viaje componente por componente puede producir algo que no es paquete, no
+está levado y **no tiene cobertura** — mientras la interfaz dice «protegido».
+
+**Piezas.** Ésta es honestamente **una construcción, no un ensamblado**:
+- **No existe ninguna ontología abierta de reglas de definición de paquete.** Medido:
+  `package travel directive` = 1 repo y es un POC de Angular de 2015.
+- Reutilizable del KB: el trabajo de identidad fiscal de la pasada 11 (el momento de la reserva
+  como punto donde se fija un derecho) y el número de registro de la pasada 13.
+- Motor de reglas determinista + el libro de la Receta 44 para enganchar el resultado al asiento.
+
+**Cómo se cablea.**
+1. Clasificar cada canasta ensamblada como *paquete* / *no paquete* **por jurisdicción**, con la
+   regla citada y versionada por fecha de vigencia (y con el 29-03-2029 de la 2026/1024 como
+   fecha de corte futura, no presente).
+2. Adjuntar al registro de reserva el **estado de protección resultante** y el **esquema nombrado**
+   que la cubre (DRSF / ATOL / fideicomiso estatal / TICO / ninguno).
+3. **La interfaz se niega a mostrar «protegido» si no hay un esquema nombrado.** Si el resultado es
+   «ninguno», lo dice. Ésa es la única parte del plano que protege al viajero de verdad.
+4. Cuando el clasificador cambia de opinión por un cambio normativo, re-proyecta el histórico:
+   la misma reserva puede haber sido paquete en 2028 y no en 2029.
+
+**Por qué es el artefacto más valioso del plano.** Todo lo demás de este plano se compra (fondo,
+fianza, banco). Esto no se puede comprar porque no existe, y es lo que decide si todo lo demás
+aplica.

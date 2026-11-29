@@ -11,6 +11,53 @@ updated: 2026-11-29
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-11-29 — decimoquinta pasada (plano de la custodia: 6 de 6 motores permisivos contra 3 de 3 aplicaciones copyleft)
+
+El plano vertical está vacío (0 repos para todos los fondos nacionales de insolvencia del mundo),
+así que lo trending acá es la **capa horizontal del libro de doble entrada**, que está muy viva:
+de los 16 repos medidos, **9 recibieron push en los últimos 4 días**.
+
+| Repo | Licencia (bytes leídos) | ★ | Push | Tier |
+|---|---|---|---|---|
+| [`firefly-iii/firefly-iii`](https://github.com/firefly-iii/firefly-iii) | **AGPL-3.0** (34522 B) | 25.368 | 2026-11-29 | Aplicación |
+| [`tigerbeetle/tigerbeetle`](https://github.com/tigerbeetle/tigerbeetle) | Apache-2.0 (10173 B) | 17.516 | 2026-11-27 | Motor |
+| [`beancount/beancount`](https://github.com/beancount/beancount) | GPL-2.0 (18342 B) | 6.217 | 2026-08-23 | Texto plano |
+| [`ledger/ledger`](https://github.com/ledger/ledger) | **BSD-3-Clause** (1491 B) — API decía `NOASSERTION` | 6.079 | 2026-11-29 | Texto plano |
+| [`hledgerorg/hledger`](https://github.com/hledgerorg/hledger) | GPL-3.0 (35148 B) | 4.840 | 2026-11-29 | Texto plano |
+| [`formancehq/ledger`](https://github.com/formancehq/ledger) | MIT (1082 B) | 1.490 | 2026-11-29 | Motor |
+| [`arrobalytics/django-ledger`](https://github.com/arrobalytics/django-ledger) | GPL-3.0 (35148 B) | 1.399 | 2026-11-25 | Aplicación |
+| [`bex-co/beancount-io`](https://github.com/bex-co/beancount-io) | MIT (1077 B) | 808 | 2026-11-29 | Texto plano |
+| [`deb-sig/double-entry-generator`](https://github.com/deb-sig/double-entry-generator) | Apache-2.0 (11357 B, **con** `APPENDIX`) | 739 | 2026-11-10 | Texto plano |
+| [`blnkfinance/blnk`](https://github.com/blnkfinance/blnk) | Apache-2.0 (10748 B) | 607 | 2026-11-27 | Motor |
+| [`ledgersmb/LedgerSMB`](https://github.com/ledgersmb/LedgerSMB) | **GPL-2.0-or-later** (12337 B) — API decía `NOASSERTION` | 579 | 2026-11-29 | Aplicación |
+| [`pgr0ss/pgledger`](https://github.com/pgr0ss/pgledger) | MIT (1066 B) | 513 | 2026-11-28 | Motor |
+| [`howeyc/ledger`](https://github.com/howeyc/ledger) | ISC (725 B, genuino) | 504 | 2026-11-28 | Texto plano |
+| [`rustledger/rustledger`](https://github.com/rustledger/rustledger) | GPL-3.0 (35148 B) | 440 | 2026-11-29 | Texto plano |
+| [`flash-oss/medici`](https://github.com/flash-oss/medici) | MIT (1077 B) | 364 | 2026-07-29 | Motor |
+| [`devaccuracy/ledgerforge`](https://github.com/devaccuracy/ledgerforge) | Apache-2.0 (10748 B) | 212 | 2026-10-16 | Motor |
+
+**La forma de licencia de la semana: los motores embebibles son permisivos 6/6; las aplicaciones
+terminadas son copyleft 3/3; los CLI de texto plano son copyleft 3 de 4.** La estrella más grande
+del plano (Firefly III, 25.368 ★) es la menos usable: AGPL alcanza el uso en red.
+
+**Dos correcciones de `NOASSERTION` esta pasada, ambas por sub-declaración y ninguna por
+sobre-declaración** —consistente con la pasada 11 (comprobante fiscal), que midió 5/5 en el mismo
+sentido—: `ledger/ledger` es BSD-3-Clause (tiene la tercera cláusula de no-endoso) y
+`ledgersmb/LedgerSMB` es GPL-2.0-or-later («Version 2, June 1991»).
+
+**Corrección de un error de inferencia que este network viene cometiendo:** `simonmichael/hledger`
+—el slug que cita toda la documentación del ecosistema— devuelve **422** en
+`search/repositories` («no existe o no tenés permiso») y sin embargo `git ls-remote` dice **LIVE**.
+Fue renombrado/transferido (canónico hoy: `hledgerorg/hledger`) y el buscador no indexa el slug
+viejo aunque redirija. **Un 422 del buscador no es un repo muerto. `ls-remote` es el árbitro.**
+Las pasadas anteriores contaron «slugs muertos» con este método; al menos éste no lo era.
+
+**Nota de spelling británico, refinando la regla de retail pasada 10:**
+`alphagov/travel-advice-publisher` tiene su archivo llamado `LICENCE` (británico) — confirma la
+regla en una industria nueva — **pero contiene texto MIT completo (1083 B), no un puntero a OGL**.
+Entonces: *el spelling británico predice el NOMBRE DEL ARCHIVO, no el tipo de licencia.* Hay que
+leerlo igual.
+
 ## 2026-11-29 — decimocuarta pasada (plano de la tripulación: 14.470★ de solver contra 0 de evaluador)
 
 **La medición de la pasada, en una línea:** el solver con el que se resuelve el problema tiene

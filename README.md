@@ -88,6 +88,34 @@ del archivo de licencia**, no del badge.
    tripulación en GitHub** — `crew scheduling agent LLM` devuelve 9 repos y los seis primeros son
    *crews* de agentes de IA.
 
+10. **El código aparece donde la obligación se paga con un cálculo; donde se paga con capital no
+   aparece de ningún lado.** (decimoquinta pasada, 2026-11-29) El plano de la **custodia del
+   dinero anticipado** —quién tiene la plata del viajero entre la reserva y la salida— tiene
+   **todas** las precondiciones que la pasada de retail identificó para que un plazo legal
+   produzca software: fechas duras, membresía obligatoria, aritmética pura, filing anual. Y está
+   **vacío de los dos lados**: 0 repos para `package travel insolvency`, `client money
+   segregation` y `surety bond calculator`, y **no existe organización de GitHub** para la CAA
+   británica, el DfT, el DRSF alemán ni el TICO de Ontario. La razón **refina** la ley de retail:
+   un esquema de EPR se descarga con un **cálculo** y por eso se vuelve software; un esquema de
+   insolvencia se descarga con un **balance** —un fondo, una fianza, una cuenta segregada— y un
+   balance necesita un banco, no un repositorio.
+   La capa horizontal, en cambio, está sanísima y con una forma de licencia nítida: **los motores
+   de libro embebibles son permisivos 6/6** (encabezados por
+   [`tigerbeetle/tigerbeetle`](https://github.com/tigerbeetle/tigerbeetle), Apache-2.0, 17.516★,
+   cuyos *two-phase transfers* son literalmente «dinero retenido, aún no ganado»), **las
+   aplicaciones contables terminadas son copyleft 3/3**, y la más estrellada del plano (Firefly III,
+   25.368★) es la menos usable por ser **AGPL-3.0**. Regla: *embebé un motor permisivo, no forkees
+   la aplicación.*
+   Y el modo de falla propio del plano: **una decisión de latencia en una cola de pagos es una
+   decisión de licencia** —Washington exige responsabilidad financiera si se retienen fondos del
+   cliente **más de cinco días hábiles**, así que liquidar semanalmente cruza un umbral legal que
+   liquidar a diario no cruza. Además, la Directiva (UE) 2026/1024 **saca los *linked travel
+   arrangements* de la definición de paquete**, con lo que **la misma canasta puede dejar de estar
+   protegida según cómo el software la ensambló**. APAC es la única región que **borró** su
+   protección (Australia abolió el Travel Compensation Fund en 2014 y no lo reemplazó), y en LATAM
+   el propio Ministerio brasileño advierte que estar en el Cadastur **«não deve ser encarada
+   isoladamente como garantia de segurança»**: **un registro prueba existencia, no solvencia.**
+
 ## Estructura
 
 ```
@@ -97,7 +125,7 @@ travel-kb/
 │                 #   pago, visibilidad, plano terrestre + brechas medidas
 ├── verticals/     # Plataformas reales customizables con AI (QloApps, Odoo, HAIP, Kamra)
 ├── intel/         # Mercado y tendencias, con oportunidades por región
-└── compose/       # 43 recetas concretas con repos nombrados
+└── compose/       # 46 recetas concretas con repos nombrados
 ```
 
 ## Uso

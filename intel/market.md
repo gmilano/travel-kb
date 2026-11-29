@@ -754,6 +754,37 @@ proveedor. Se vende el límite de fatiga vigente y la trazabilidad, **no** un cu
 inexistente.
 
 
+
+#### Custodia del dinero anticipado — North America (2026-11-29, decimoquinta pasada)
+
+**La asimetría estructural: Estados Unidos no tiene esquema federal de protección de insolvencia
+de viaje.** Ninguno. Lo que hay son estatutos estatales de *seller of travel*, y la obligación se
+descarga con un **banco o una fianza**, no con software.
+
+| Jurisdicción | Mecanismo | Detalle medido | Forma de software |
+|---|---|---|---|
+| **California** | Fideicomiso **o** fianza + Travel Consumer Restitution Fund (TCRF) | Cuenta separada de la operativa, sólo para fondos de consumidor y pago a proveedores. Registro ~US$100 por local. | El TCRF es el **único fondo de restitución** de EE. UU. en este plano |
+| **Florida** | Fianza **o** fondo estatal | Registro ante FDACS; fianza de US$10.000–50.000 **o** participación en el Florida Travel Promotion Consumer Protection Trust Fund. ~US$300/año. Agentes independientes bajo exención de *host* ~US$50/año, **pero no pueden cobrar honorarios** | Clasificación de rol del agente |
+| **Hawái** | Fideicomiso | Cuenta de cliente en institución asegurada **físicamente ubicada en Hawái** | Restricción de *data residency* y de proveedor bancario |
+| **Washington** | Prueba de responsabilidad financiera | Se activa si se retienen fondos del cliente **más de cinco días hábiles** | **Un reloj.** Ver Receta 45 |
+| **Iowa** | Registro | Aparece en varias listas; no verificado | — |
+| **Ontario (TICO)** | Registro + depósito + fondo | Travel Industry Act 2002. Depósito de garantía CA$10.000; tasa de solicitud CA$3.000 casa central, CA$800 sucursal. Compensación hasta ~CA$5.000 por persona (fuente secundaria) | Cálculo de elegibilidad |
+| **Quebec (OPC/FICAV)** | Fideicomiso + fianza + fondo | Cuenta de fideicomiso **y** fianza individual **proporcional a la facturación** | La fianza proporcional sí es un cálculo |
+
+**La oportunidad real, y es de software:** Washington y Quebec son las dos únicas piezas de
+North America que se descargan con una **computación** y no sólo con capital — el reloj de cinco
+días hábiles y la fianza proporcional a facturación. Son los dos entregables vendibles del plano
+en la región. Todo lo demás es abrir una cuenta bancaria.
+
+**La trampa del agente, específica de la región:** la exención de *host agency* de Florida permite
+operar bajo el registro del host **pero prohíbe cobrar honorarios**. Un agente de IA que agregue
+un *service fee* a una reserva puede sacar a su operador humano de la exención bajo la que
+trabaja. Es una regla de negocio que hoy no está en ningún motor.
+
+**Advertencia de fuentes, obligatoria antes de cotizar:** todas las cifras de esta sección vienen
+de **guías de proveedores y blogs de host agencies**, no del texto de las agencias. No leímos el
+AG de California, FDACS, el DCCA de Hawái, el DOL de Washington, ni TICO ni la OPC directamente.
+Los montos de fianza y las tasas cambian. **Verificar en la agencia antes de configurar nada.**
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -1401,6 +1432,68 @@ La verificación se hizo sobre el **bundle oficial preservado con hashes SHA256 
 2026-09-23** dentro de `crew-rules`. Es limitación de canal, **no** ausencia de fuente.
 
 
+
+#### Custodia del dinero anticipado — EMEA (2026-11-29, decimoquinta pasada)
+
+**La región con la protección más fuerte del mundo en este plano, y con la pista más larga.**
+
+**Directiva (UE) 2026/1024 — la Directiva de Viajes Combinados revisada.** Según el texto citado
+de EUR-Lex (CELEX:32026L1024, art. 3.1), los Estados miembros deben adoptar y publicar sus normas
+a más tardar el **29 de septiembre de 2028** y aplicarlas desde el **29 de marzo de 2029**.
+Publicación en el Diario Oficial reportada el **8 de mayo de 2026**; entrada en vigor el
+**28 de mayo de 2026** (20 días después). Cambios relevantes a este plano:
+
+- **Los topes a los pagos anticipados fueron ELIMINADOS del texto final.** La propuesta original
+  los traía; según ECTAA (comunicado del 30-03-2026) no sobrevivieron. **No hay tope europeo de
+  seña.** Es importante porque es lo contrario de lo que anticipó buena parte de la prensa sectorial.
+- **Los «servicios de viaje vinculados» (*linked travel arrangements*) salen de la definición de
+  paquete.** Ver Tendencia 49 y Receta 46: esto decide quién queda protegido.
+- Reembolsos en insolvencia: una fuente indica **6 meses**, y **9 meses** en casos complejos.
+  **No verificado en el texto primario.**
+- Obligación de sistemas de gestión de reclamos para los organizadores.
+
+> **Límite de verificación que hay que decir:** la política de red de esta sesión **bloquea
+> `europa.eu`**, así que **no pudimos leer EUR-Lex ni el Diario Oficial directamente**. Las fechas
+> de arriba provienen de fuentes secundarias que citan el texto. Hay **conflicto registrado**:
+> Tragento y una nota pre-adopción de UHPA dan publicación 15-04-2026, vigencia 05-05-2026,
+> transposición 05-09-2028 y aplicación 05-03-2029. Preferimos las fechas citadas de EUR-Lex,
+> pero **ninguna cifra de esta sección debe cotizarse sin leer el Diario Oficial**.
+
+**Alemania — DRSF (Deutscher Reisesicherungsfonds), el fondo más medible del plano:**
+
+| Dato | Valor | Fecha |
+|---|---|---|
+| Aporte anual | bajó de **0,5 % a 0,25 %** de la facturación de paquete asegurada del año anterior | desde **1 de noviembre de 2026** (ya pasado) |
+| Ahorro sectorial declarado | ~**70 millones de EUR/año** | 2026 |
+| Liberación de garantías, por única vez | ~**560 millones de EUR** | 2026 |
+| Rango de garantía exigible | ampliado a **1 %–9 %** de la facturación de paquete del ejercicio anterior | 2026 |
+| Operadores asegurados | **212** | al 30 de junio de 2026 |
+| Recorte anterior | 1 % → 0,75 % | septiembre de 2025 |
+| Supervisión | Ministerio Federal de Justicia | — |
+
+Motivo declarado del recorte: el fondo alcanzó su capital objetivo legal más rápido de lo previsto.
+**Todo de prensa sectorial; no leímos publicaciones propias del DRSF.**
+
+**Reino Unido — ATOL, la única fecha realmente accionable del plano:**
+- La reforma de ATOL sigue **sin resolverse**: lo último publicado es el resumen de respuestas
+  (CAP2151A), que anuncia una **segunda consulta** posiblemente conjunta con el DfT. La CAA
+  **se negó a comentar** el estado de la reforma cuando se le preguntó.
+- La propuesta de fondo era **segregar el dinero del cliente**, incluido el recibido por agentes.
+  La industria responde que la mayoría **ya** usa fideicomiso o escrow, y cuestiona la necesidad.
+- **Consulta de tasas abierta el 9 de noviembre de 2026, con comentarios hasta el
+  21 de diciembre de 2026** — **22 días después de esta medición**. Propone +6,1 % general y
+  **+10,4 % para titulares de ATOL** desde el 1 de abril de 2027.
+
+**La oportunidad por región:** EMEA es donde **más protección existe y menos software hay**. El
+entregable no es un motor de cumplimiento para 2029 —falta demasiado— sino las dos cosas vivas
+hoy: (1) el cálculo de la garantía DRSF en el nuevo rango 1–9 % con el aporte al 0,25 %, que
+cambió hace cuatro semanas y que todo operador alemán tiene que recalcular; y (2) la
+clasificación paquete/no-paquete de la Receta 46, que hay que construir **antes** de 2029, no
+después.
+
+**No examinado, y se dice:** Dinamarca (Rejsegarantifonden), Países Bajos (SGR), Irlanda, España
+y Francia tienen esquemas propios maduros que **no** investigamos en esta pasada más allá de
+confirmar que **no publican código** (0 repos cada uno).
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -1949,6 +2042,40 @@ es un no medido. La cabeza del sub-plano asiático en código abierto tampoco se
 dirección defendible, texto del CAR no leído. Se cita como reportado, no como verificado.
 
 
+
+#### Custodia del dinero anticipado — APAC (2026-11-29, decimoquinta pasada)
+
+**La única región del mundo que BORRÓ su protección.** Conviene decirlo en esos términos porque
+cambia la conversación comercial: en APAC el riesgo de insolvencia del organizador lo lleva hoy
+el viajero y el agente, no un fondo.
+
+**Australia:**
+
+| Hecho | Detalle | Fecha |
+|---|---|---|
+| Travel Compensation Fund (TCF) | **Abolido.** Membresía era obligatoria para agentes licenciados | 2014 (reclamos sólo por viajes pagados antes del 1-07-2014; liquidación hacia fines de 2015) |
+| Reemplazo | ATIA anunció rebranding de ATAS a «ATIA accredited» con un esquema para tapar el hueco del TCF, que **«apuntaba a estar operativo»** para su año fiscal 2026 | desde el 1 de abril |
+| ¿Arrancó? | **No encontramos ninguna fuente que lo confirme.** Se declara como incógnita, no como hecho | al 2026-11-29 |
+| Colapso Traveldream | Administradores reportaron que los clientes difícilmente recuperen su dinero; habría tomado dinero estando insolvente | 2025 (sept.) |
+| Colapso AVG Travels | Pedidos públicos de **reinstaurar** un esquema nacional de protección | junio de 2026 |
+| Situación actual | Sin fondo nacional. Recursos del viajero: *chargeback*, seguro de viaje, y reclamo al liquidador | 2026 |
+
+**La consecuencia de producto para un cliente australiano:** como no hay fondo, el único
+mecanismo de recupero realmente disponible es el **chargeback**, que vive en el plano de pago
+(pasada 3) y tiene **plazos propios que corren desde la fecha de transacción, no desde la fecha
+de viaje**. Para un viaje comprado con 10 meses de anticipación, el plazo de chargeback puede
+**vencer antes de la salida**. Ese cruce —plazo de chargeback contra fecha de viaje— es un
+cálculo, es vendible, y no lo vimos implementado en ningún lado. Es la oportunidad concreta de
+la región en este plano.
+
+**Japón: HUECO DE COBERTURA DECLARADO, no baja actividad.** Japón opera un sistema maduro de
+registro y depósito de agencias de viaje bajo su Travel Agency Act (con JATA en el circuito).
+Buscamos y **no encontramos** ni la obligación fechada de 2026-27 ni herramientas. Una pasada
+futura debe leer fuentes de gobierno japonesas directamente. **No se afirma nada sobre Japón en
+esta pasada.**
+
+**No examinado, y se dice:** Singapur (TASOA), India, China, Corea del Sur, Nueva Zelanda. Cero
+búsquedas. No hay base para afirmar nada sobre esas jurisdicciones.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -2569,6 +2696,43 @@ la Emenda 01 y se pinea la edición. Y **no se midieron** las normas de jornada 
 **México, Argentina, Chile, Colombia ni Perú** en esta pasada: no es ausencia, es no medido.
 
 
+
+#### Custodia del dinero anticipado — LATAM (2026-11-29, decimoquinta pasada)
+
+**El hallazgo de la región: el registro existe, la garantía no — y el propio Estado lo aclara.**
+Es la primera vez en cinco pasadas de travel que LATAM **no** aparece adelantada respecto de su
+narrativa: en este plano está genuinamente atrás, y la razón es estructural.
+
+**Brasil:**
+
+| Hecho | Detalle |
+|---|---|
+| **Cadastur** | Registro del Ministerio de Turismo, **obligatorio** para agencias de turismo, medios de hospedaje y guías |
+| **Lo que el Estado mismo advierte** | Estar inscripto **«não deve ser encarada isoladamente como garantia de segurança»**. El Ministerio recomienda verificar la procedencia de la empresa por otros medios |
+| **Fondo garantidor** | **No existe** |
+| **Colapso ViagensPromo** (abril 2025) | La operadora **estaba** en el Cadastur. Las agencias perjudicadas pidieron regular las operadoras con autorizaciones específicas, criterios de actuación financiera y **«a criação de um fundo garantidor obrigatório»** |
+| Estado de ese pedido | **No aprobado** al cierre de esta pasada |
+| Vía de reclamo real | Procon estatales y `consumidor.gov.br` — canales de queja de consumo, **no** un fondo |
+
+**La advertencia de producto que sale de acá y vale para los doce verticales:** **un número de
+registro verificable prueba EXISTENCIA, no SOLVENCIA.** La pasada 13 (plano de la unidad regulada)
+construyó mucho sobre el número de registro como primitiva de confianza; este plano marca su
+límite exacto, y lo marca con el caso más caro posible: una operadora debidamente registrada que
+quebró con el dinero de los viajeros adentro.
+
+**La oportunidad de la región, y es honestamente modesta:** no hay esquema al que cumplir, así que
+no hay motor de cumplimiento que vender. Lo vendible es lo contrario: **custodia voluntaria como
+diferencial competitivo.** Un operador brasileño que pueda *probar* —con el saldo pendiente de la
+Receta 44, auditable— que el dinero de los viajeros que aún no viajaron está segregado, tiene un
+argumento de venta que ningún competidor registrado puede igualar, y no necesita permiso de nadie
+para construirlo. En EMEA eso es obligación; en LATAM es ventaja.
+
+**Argentina: buscado y NO ENCONTRADO.** Se buscó fondo de garantía para agencias de turismo y no
+apareció información. **Hueco declarado**, no ausencia confirmada: habría que leer la normativa de
+la Secretaría de Turismo y del registro de agencias directamente.
+
+**México, Chile, Colombia, Perú: NO BUSCADO en esta pasada.** No hay base para afirmar nada. Se
+nombra para que la próxima pasada sepa que es terreno virgen y no lo cuente como cubierto.
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,

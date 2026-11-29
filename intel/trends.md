@@ -1309,3 +1309,118 @@ comprobar si un framework de IA se apropió de la palabra. Si pasó, el recuento
 cualquier tercero **no miden el dominio**, y hace falta un cualificador obligatorio (`airline`,
 `pilot`, `FTL`, `roster`). Colisión hermana medida el mismo día: `fatigue risk management` encabezado
 por un paper de **pérdida de olfato por COVID** y por visión artificial de **somnolencia al volante**.
+
+## Tendencias del plano de la custodia (2026-11-29, decimoquinta pasada)
+
+### Tendencia 47 — El hallazgo principal: el código aparece donde la obligación se paga con un cálculo, no con capital
+
+La pasada 10 de **retail** dejó una regla fuerte: *«un plazo legal produce código de quien debe
+OPERAR el esquema, no de quien debe CUMPLIRLO»*, medida sobre EPR de envases — DEFRA con 110
+repos, 99 llamados `epr*`, y un motor de tarifas de 336.915 líneas.
+
+Este plano es el test más duro posible de esa regla, y **la refina en lugar de confirmarla**. La
+protección de insolvencia de viaje tiene **todas** las precondiciones que retail identificó:
+fechas duras, membresía obligatoria, aritmética pura, filing anual. Y sin embargo **las dos capas
+están vacías**:
+
+- **Del lado del obligado:** 0 repos para `package travel insolvency`, `client money segregation`,
+  `insolvency protection travel`, `surety bond calculator`.
+- **Del lado del operador del esquema:** **no existe organización de GitHub** para la CAA
+  británica, el Department for Transport, el DRSF alemán ni el TICO de Ontario — las cuatro
+  consultas devuelven 422. Y 0 repos para `reisesicherungsfonds`, `rejsegarantifonden`,
+  `SGR reisgarantie`, `garantiefonds reizen`, `travel compensation fund`, `ATOL certificate`.
+
+La diferencia con EPR no es el plazo ni la obligatoriedad. Es **cómo se descarga el deber**:
+
+> Un esquema de EPR se descarga con un **cálculo** —alguien tiene que computar la tarifa— y por
+> eso se vuelve software. Un esquema de insolvencia se descarga con un **balance**: un fondo, una
+> fianza, una cuenta bancaria segregada. Y un balance necesita un banco, no un repositorio.
+
+DEFRA tuvo que construir un motor de tarifas porque alguien debe calcular la tarifa. El DRSF no
+tiene que construir nada porque el dinero lo tiene un banco.
+
+**La regla transversal correcta, que ninguna de las dos pasadas podía enunciar sola:**
+**el código aparece donde la obligación se descarga con una COMPUTACIÓN; donde se descarga con
+CAPITAL no aparece código de ningún lado — ni del regulador ni del regulado.**
+
+**Falsificador registrado:** encontrar una jurisdicción donde el operador de un esquema de
+protección de insolvencia publique un repo mantenido (calculadora de fianza, motor de aporte,
+portal de reclamos). **Predicción:** el primer código abierto de este plano será una herramienta
+de **admisión de reclamos** tras un colapso grande —porque admitir un reclamo *sí* es un cálculo
+(elegibilidad, prorrateo)— y no una herramienta de gestión de fondos. Los colapsos australianos
+de AVG Travels (junio 2026) y Traveldream (2025) son el caso de prueba natural.
+
+**Consistencia:** el único repo de viaje publicado por un Estado que encontramos en todo el plano
+es `alphagov/travel-advice-publisher` (MIT, 8 ★, push 2026-11-27) y es de **aviso de viaje** —
+una obligación de *publicación de contenido*, que sí es software. La regla se sostiene.
+
+### Tendencia 48 — La decisión de latencia en una cola de pagos es una decisión de licencia
+
+Éste es el modo de falla propio del plano, y es la razón por la que existe. Toda protección de
+este plano se engancha a **dinero retenido por un intermediario regulado**:
+
+- Washington exige prueba de responsabilidad financiera si se retienen fondos del cliente
+  **más de cinco días hábiles**.
+- California y Hawái exigen **cuenta de fideicomiso** (Hawái: en una institución asegurada
+  **físicamente ubicada en Hawái**).
+- La propuesta de la CAA británica era **segregar el dinero del cliente**, incluido el que
+  recibe el agente.
+- El aporte del DRSF se calcula sobre la **facturación de paquete asegurada**.
+
+Un flujo de reserva agentic optimiza conversión, y por eso paga al proveedor **lo antes posible**
+para fijar la tarifa. Si el agente enruta el dinero del viajero directo al proveedor —o a un
+*merchant of record* no registrado— **puede salirse del perímetro regulado**: el viajero paga, el
+viaje figura «protegido», y ningún fondo protegido tuvo nunca el efectivo.
+
+Y el caso de Washington es literalmente un reloj: **un agente que liquida semanalmente cruza un
+umbral regulatorio que un agente que liquida a diario no cruza.** Misma lógica de negocio, misma
+plata, distinta licencia requerida, por una decisión de *scheduling*.
+
+### Tendencia 49 — La misma canasta puede dejar de ser «paquete» y por lo tanto dejar de estar protegida
+
+La Directiva (UE) 2026/1024 **elimina los «servicios de viaje vinculados»** (*linked travel
+arrangements*) de la definición de paquete. Combinado con el aporte del DRSF, que se calcula
+**sobre facturación de paquete**, aparece un riesgo concreto y nuevo:
+
+Un agente que arma el viaje **componente por componente** puede estar creando algo que **no es un
+paquete** → no está levado → **no tiene cobertura de insolvencia** — mientras el viajero cree que
+sí. La protección no depende de lo que el viajero compró sino de **cómo el software lo ensambló**.
+
+Es la misma clase de trampa que la pasada 11 encontró en el comprobante fiscal (si el RFC/VAT no
+llega al hotel en el momento de la reserva, el IVA es irrecuperable para siempre): **el agente
+destruye el derecho ejecutando correctamente.**
+
+### Tendencia 50 — EMEA tiene la pista más larga y la fecha más cercana es administrativa, no sustantiva
+
+Lo contrario de lo que sugiere el titular. La Directiva (UE) 2026/1024 **no es facturable hoy**:
+según el texto citado de EUR-Lex (CELEX:32026L1024, art. 3.1), los Estados deben adoptar y
+publicar sus normas a más tardar el **29 de septiembre de 2028** y aplicarlas desde el
+**29 de marzo de 2029**. Es una pista de dos años y medio, no una obligación viva.
+
+Lo vivo hoy es **nacional**: el DRSF alemán bajó su aporte del 0,5 % al **0,25 %** desde el
+**1 de noviembre de 2026** (ya pasado), y la consulta de tarifas de la CAA británica cierra el
+**21 de diciembre de 2026** — **22 días después de esta medición**, y la única fecha realmente
+accionable del plano.
+
+### Tendencia 51 — APAC es la única región que *borró* su protección, y conviene decirlo así
+
+Australia **abolió** el Travel Compensation Fund en 2014. No fue reemplazado: el esquema de ATIA
+que debía tapar el hueco «apuntaba a estar operativo» para su año fiscal 2026 (desde el 1 de
+abril) y **no encontramos ninguna fuente que confirme que arrancó**. Tras el colapso de AVG
+Travels (junio 2026) hay pedidos públicos de reinstaurar un esquema nacional.
+
+En los otros tres planos regionales medidos en pasadas anteriores, APAC venía *detrás*. Acá no
+está detrás: **retrocedió**. Es un dato de venta distinto —el riesgo es del viajero y del agente,
+no del fondo— y cambia qué se le ofrece a un cliente australiano.
+
+### Tendencia 52 — Un registro no es una garantía, y en LATAM el propio Estado lo dice
+
+El Cadastur brasileño es obligatorio para agencias, y el Ministerio de Turismo advierte
+explícitamente que estar inscripto **«não deve ser encarada isoladamente como garantia de
+segurança»**. No hay fondo garantidor. Tras el colapso de ViagensPromo (abril 2025) —que **estaba**
+en el Cadastur— las agencias afectadas pidieron «a criação de um fundo garantidor obrigatório»;
+no fue aprobado.
+
+Vale como advertencia de producto para los doce verticales: **un número de registro verificable
+prueba existencia, no solvencia.** La pasada 13 (unidad regulada) construyó mucho sobre el número
+de registro; este plano marca su límite exacto.

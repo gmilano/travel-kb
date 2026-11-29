@@ -12,6 +12,46 @@ updated: 2026-11-29
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-11-29 — decimoquinta pasada (plano de la custodia: 0 agentes de custodia, y los conteos mentían por mil)
+
+**Lo nuevo de la semana en este plano: nada, y está medido.** No hay un solo agente de custodia
+de fondos de viajero. Lo que sí apareció, y es real, es un tier adyacente chico y permisivo:
+
+| Agente / MCP | Licencia (bytes) | ★ | Push | Nota |
+|---|---|---|---|---|
+| [`noskillish/bankmcp`](https://github.com/noskillish/bankmcp) | MIT (1065 B) | 336 | 2026-10-22 | MCP **read-only** sobre cuentas bancarias. La postura de sólo-lectura es lo adoptable. |
+| [`devaccuracy/ledgerforge`](https://github.com/devaccuracy/ledgerforge) | Apache-2.0 (10748 B) | 212 | 2026-10-16 | Libro para «movimiento de dinero AI-native». |
+| [`imetn/calends`](https://github.com/imetn/calends) | MIT | 116 | 2026-11-28 | Día de liquidación de suscripciones. |
+| [`norman-finance/norman-mcp-server`](https://github.com/norman-finance/norman-mcp-server) | MIT (1070 B) | 66 | 2026-11-18 | Facturación/contabilidad/impuestos vía MCP. |
+| [`alphagov/travel-advice-publisher`](https://github.com/alphagov/travel-advice-publisher) | MIT (1083 B, archivo `LICENCE`) | 8 | 2026-11-27 | Único repo de viaje publicado por un Estado en todo el plano; es de *aviso*, no de custodia. |
+
+**El dato de la semana es un defecto de medición, no un hallazgo de oferta.** Los conteos de
+palabras clave de este plano sobreestiman la oferta en dos o tres órdenes de magnitud porque cada
+término es una palabra corriente del inglés:
+
+- `accounting MCP server` = **2.659** → los primeros hits son un MCP genérico local, un chat de IA
+  offline, un bot de LINE, un servidor de email, un SOC de IA y un generador de efectos de sonido.
+  **Ninguno es de contabilidad.**
+- `ledger MCP server` = **406** → encabezado por un AI-SOC de 8.556 ★.
+- `trust accounting` = **1.241** → AWS Control Tower, auditoría de Active Directory, wallets cripto.
+- `escrow accounting` = **183** → cripto.
+- `reconciliation agent AI` = **775**, `refund agent LLM` = **197** → sin relación con el plano.
+
+**Regla nueva, para los doce verticales: en un plano cuyos términos son palabras corrientes, un
+conteo no es una medición hasta leer los primeros hits.**
+
+**Defecto propio encontrado y corregido a mitad de pasada**, de la misma clase que el
+MPL-antes-que-AGPL de la pasada 10 de retail: en un matcher de licencias *case-insensitive*, una
+alternativa `ISC` suelta **matchea dentro de «DISCLAIMER»**. Leyó `ledger/ledger` como ISC cuando
+es **BSD-3-Clause**. Y habría leído como ISC cualquier MIT o BSD con cláusula de descargo, o sea
+casi todas. **Arreglo: anclar siempre en el NOMBRE completo de la licencia («ISC License»), nunca
+en un acrónimo suelto.** Regla combinada con la de retail: *los matchers de licencia no deben
+apoyarse nunca en acrónimos sueltos.*
+
+**Segundo defecto, de consulta:** `gh api search/repositories` **no** acepta la forma booleana
+`"a OR b OR c travel"` como yo la escribí — devolvió **625.644** resultados y habría puntuado el
+plano como saturado cuando está vacío. **Un término por consulta.**
+
 ## 2026-11-29 — decimocuarta pasada (plano de la tripulación: la palabra «crew» dejó de significar tripulación)
 
 **El dato de la semana es una captura de vocabulario.** `crew scheduling agent LLM` devuelve **9**

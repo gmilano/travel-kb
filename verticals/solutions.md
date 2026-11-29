@@ -654,3 +654,48 @@ del sistema de rostering existente y explica cada veredicto citando el artículo
    modelo publicado desde la literatura.
 7. **Cualquier *checker* FTL de GitHub como base de producto**: seis de los ocho medidos no tienen
    licencia, y dos de ellos **dicen «MIT» sólo en el README**.
+
+## Plano de la custodia — qué se puede personalizar y qué hay que comprar (2026-11-29, decimoquinta pasada)
+
+### Lo que existe y se puede customizar con IA encima
+
+| Plataforma | Repo / sitio | Licencia (leída) | Qué es | Cómo se customiza acá |
+|---|---|---|---|---|
+| **TigerBeetle** | [`tigerbeetle/tigerbeetle`](https://github.com/tigerbeetle/tigerbeetle) | Apache-2.0 | Base de datos de transacciones financieras | Es el *sustrato* de custodia, no una app. Se le construye encima el modelo de proyección regulatoria. Ver Receta 44. |
+| **Formance Ledger** | [`formancehq/ledger`](https://github.com/formancehq/ledger) | MIT | Libro programable (Numscript) | Guiones de reparto viajero→operador→proveedor con reglas por jurisdicción. |
+| **LedgerSMB** | [`ledgersmb/LedgerSMB`](https://github.com/ledgersmb/LedgerSMB) | GPL-2.0-or-later | ERP contable web completo | Es la pieza más cercana a un back-office real, pero **copyleft**: sirve de back-office interno, no para empaquetar y revender. |
+| **Firefly III** | [`firefly-iii/firefly-iii`](https://github.com/firefly-iii/firefly-iii) | **AGPL-3.0** | Gestor de finanzas | Incluido **con advertencia explícita**: AGPL alcanza el uso en red. Útil para prototipar y entender el dominio; **no** para una entrega a cliente. |
+| **GOV.UK Travel Advice Publisher** | [`alphagov/travel-advice-publisher`](https://github.com/alphagov/travel-advice-publisher) | MIT | Publicador de avisos de viaje del Estado británico | Plataforma estatal real, viva (push 2026-11-27), MIT. Sirve al plano de *aviso*, no al de custodia. |
+
+### Lo que hay que comprar, y por qué (medido, no supuesto)
+
+**No existe ningún back-office / mid-office de agencia de viajes abierto con módulo de cuentas de
+fideicomiso.** Ni permisivo ni copyleft. Lo que devuelven las búsquedas es otra cosa y conviene
+nombrarla:
+
+| Término | Repos | Qué son realmente |
+|---|---|---|
+| `tour operator management system` | 97 | **Spam SEO de proveedores.** Los primeros hits son BookingXML, TripFro y la cuenta `ssrm9055`: repos creados para posicionar, con texto de marketing y sin código. 0–4 ★, ninguno tocado desde 2022, ninguno con licencia. |
+| `travel agency back office` | 24 | Lo mismo: `nickb4924/Travel-Back-Office-Systems`, `kcharles0126/-Mid-and-Back-Office-Solutions`. Folletos, no software. |
+| `travel mid office booking accounting` | 2 | Nada utilizable. |
+
+**Tipo de hallazgo nuevo para este KB: un tier de palabras clave poblado íntegramente por repos
+de SEO de proveedores.** No es oferta escasa: es oferta **cero** disfrazada de 97 resultados. La
+misma cuenta (`ssrm9055`) aparece en varias consultas distintas de este plano.
+
+Las dos opciones comerciales que la búsqueda mandatoria sí devolvió, con lo que se pudo verificar:
+
+- **Icaro** (SourceForge) — se publica como **GPLv2**, orientado a agencias y tour operadores.
+  Copyleft y sin actividad reciente comprobada.
+- **phptravels** — se vende como «travel CRM open source» pero su propia página de precios tiene
+  un tier *Free (Open Source)* y un *Pro (Self-hosted License)* **comercial**: la versión abierta
+  no es el producto completo. **No tratar como open source sin leer la licencia del tier free.**
+- **travelcrm** (PyPI) — CRM para agencias en Pyramid; **la licencia no aparece en los resultados**
+  y no la verificamos. No se cita como fundacional hasta leerla.
+
+### La conclusión de compra para este plano
+
+La custodia **no se compra como software**: se compra como **cuenta bancaria segregada, fianza o
+membresía de fondo**. Lo que Globant construye es la *proyección regulatoria* encima de un libro
+permisivo — qué parte del saldo está protegida, por qué esquema, y con qué reloj. Ver el hallazgo
+principal en `intel/trends.md`.

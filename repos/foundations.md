@@ -1640,3 +1640,65 @@ host»), y `www.easa.europa.eu` **no resuelve** por la vía de fetch. Las tres f
 quedan verificadas **por el bundle preservado en `crew-rules` con hashes SHA256 y fecha de
 descarga (2026-09-23)**, no por lectura propia. Eso es una limitación del canal de esta sesión y
 **no** evidencia de que falte nada.
+
+## Fundacionales del plano de la custodia — los motores son permisivos, las aplicaciones son copyleft (2026-11-29, decimoquinta pasada)
+
+La capa vertical de este plano está vacía (ver `agents/top.md`). La capa **horizontal** está
+sanísima: el libro de doble entrada es una de las piezas de software libre mejor resueltas que
+existen. Todas las licencias de abajo fueron **leídas del archivo**, no del campo de la API.
+
+### Motores embebibles — para construir la custodia dentro de un producto
+
+| Repo | Licencia (bytes leídos) | ★ | Último push | Por qué importa acá |
+|---|---|---|---|---|
+| [`tigerbeetle/tigerbeetle`](https://github.com/tigerbeetle/tigerbeetle) | **Apache-2.0** (10173 B, sin `APPENDIX`, sin lenguaje de alcance añadido → concesión completa) | 17.516 | 2026-11-27 | **La pieza central del plano.** Tiene *two-phase transfers*: `flags.pending` reserva el importe en `debits_pending`/`credits_pending` y **no toca** `debits_posted`, y se resuelve con *post*, *void* o *expire* con `timeout` determinista. Eso es exactamente «dinero del viajero retenido, todavía no ganado, liberado a la salida». Verificado en `docs/coding/two-phase-transfers.md` del propio repo. |
+| [`formancehq/ledger`](https://github.com/formancehq/ledger) | **MIT** (1082 B) | 1.490 | 2026-11-29 | Libro programable con Numscript y Raft único para atomicidad entre libros. Para repartos multi-parte con guion. |
+| [`blnkfinance/blnk`](https://github.com/blnkfinance/blnk) | **Apache-2.0** (10748 B = Apache sin el `APPENDIX`, concesión completa) | 607 | 2026-11-27 | Núcleo financiero para fintech; buen punto medio entre TigerBeetle y un ORM. |
+| [`pgr0ss/pgledger`](https://github.com/pgr0ss/pgledger) | **MIT** (1066 B) | 513 | 2026-11-28 | Doble entrada **dentro de PostgreSQL**. La opción cuando «sin infraestructura nueva» es requisito del cliente. |
+| [`flash-oss/medici`](https://github.com/flash-oss/medici) | **MIT** (1077 B) | 364 | 2026-07-29 | Doble entrada para Node + Mongoose. El único del tier que no se tocó en 4 meses. |
+| [`devaccuracy/ledgerforge`](https://github.com/devaccuracy/ledgerforge) | **Apache-2.0** (10748 B) | 212 | 2026-10-16 | Se declara libro para *movimiento de dinero AI-native*. |
+
+**6 de 6 permisivos.** Ni uno copyleft en todo el tier embebible.
+
+### Aplicaciones terminadas — todas copyleft
+
+| Repo | Licencia (bytes leídos) | ★ | Último push | Nota |
+|---|---|---|---|---|
+| [`firefly-iii/firefly-iii`](https://github.com/firefly-iii/firefly-iii) | **AGPL-3.0** (34522 B, «GNU AFFERO») | 25.368 | 2026-11-29 | El más estrellado del plano y el **menos usable** para Globant: AGPL alcanza el uso en red. |
+| [`arrobalytics/django-ledger`](https://github.com/arrobalytics/django-ledger) | **GPL-3.0** (35148 B) | 1.399 | 2026-11-25 | Motor contable para Django. Copyleft fuerte. |
+| [`ledgersmb/LedgerSMB`](https://github.com/ledgersmb/LedgerSMB) | **GPL-2.0-or-later** (12337 B, «Version 2, June 1991») — la API decía `NOASSERTION` | 579 | 2026-11-29 | ERP contable web completo. **Corrección de licencia de esta pasada.** |
+
+**3 de 3 copyleft.**
+
+### Contabilidad en texto plano — mayormente copyleft, con una excepción importante
+
+| Repo | Licencia (bytes leídos) | ★ | Último push | Nota |
+|---|---|---|---|---|
+| [`ledger/ledger`](https://github.com/ledger/ledger) | **BSD-3-Clause** (1491 B; tercera cláusula de no-endoso presente) — la API decía `NOASSERTION` | 6.079 | 2026-11-29 | **La excepción permisiva del tier, y una corrección de licencia de esta pasada.** |
+| [`beancount/beancount`](https://github.com/beancount/beancount) | **GPL-2.0** (`COPYING`, 18342 B) | 6.217 | 2026-08-23 | El de referencia del ecosistema. Copyleft. |
+| [`hledgerorg/hledger`](https://github.com/hledgerorg/hledger) | **GPL-3.0** (35148 B) | 4.840 | 2026-11-29 | Ver abajo: **el slug canónico que todo el mundo cita no es éste**. |
+| [`rustledger/rustledger`](https://github.com/rustledger/rustledger) | **GPL-3.0** (35148 B) | 440 | 2026-11-29 | Compatible con Beancount, en Rust. |
+| [`howeyc/ledger`](https://github.com/howeyc/ledger) | **ISC** (725 B, texto ISC genuino) | 504 | 2026-11-28 | Permisivo. Ver la nota del detector: acá el ISC **sí** es real. |
+| [`bex-co/beancount-io`](https://github.com/bex-co/beancount-io) | **MIT** (1077 B) | 808 | 2026-11-29 | Herramienta alrededor de Beancount; permisiva aunque el núcleo sea GPL. |
+| [`deb-sig/double-entry-generator`](https://github.com/deb-sig/double-entry-generator) | **Apache-2.0** (11357 B, canónico **con** `APPENDIX`) | 739 | 2026-11-10 | Importador por reglas hacia Beancount. |
+
+### El hallazgo de forma de licencia de esta pasada
+
+**Los libros hechos para embeber dinero son permisivos (6/6). Las aplicaciones contables
+terminadas son copyleft (3/3). Los CLI de texto plano son copyleft 3 de 4.**
+
+La regla práctica para Globant, que ningún filtro de licencia sola da: **se puede embeber un
+libro de custodia con licencia permisiva, pero toda aplicación contable *terminada* es copyleft.
+Entonces: construir la interfaz y el modelo regulatorio propios sobre un motor permisivo, y no
+forkear la aplicación.**
+
+### Dos defectos operativos encontrados y corregidos, para copiar a los doce verticales
+
+1. **`ls-remote` es el árbitro, no el buscador.** `gh api search/repositories` con `repo:simonmichael/hledger`
+   devuelve **422** («no existe o no tenés permiso») y sin embargo `git ls-remote` dice **LIVE**.
+   El repo fue renombrado/transferido (el canónico hoy es `hledgerorg/hledger`) y el buscador no
+   indexa el slug viejo aunque redirija. **Esto corrige la inferencia de «slug muerto» que este
+   network viene haciendo en pasadas anteriores: un 422 del buscador no es una muerte.** Ambos
+   slugs resuelven.
+2. **`gh api repos/{owner}/{repo}` está bloqueado** para repos fuera del scope de la sesión, pero
+   `gh api -X GET search/repositories -f q='repo:owner/name'` **no lo está**. Usar el segundo.

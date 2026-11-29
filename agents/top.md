@@ -1215,3 +1215,57 @@ aviación.
 - **El motor de evaluación FTL no existe en ninguna parte.** No es que sea inmaduro: la única
   ontología del plano declara explícitamente que la evaluación es responsabilidad de un motor
   externo, y ese motor no está publicado por nadie.
+
+## Custodia del dinero anticipado — el plano donde la obligación se paga con capital, no con código (2026-11-29, decimoquinta pasada)
+
+El viaje es casi la única industria donde el cliente **paga meses antes de recibir** lo que
+compró. Por eso tiene un derecho de insolvencia que no existe en ningún otro vertical: fondos
+colectivos obligatorios, fianzas, cuentas de fideicomiso. Este plano pregunta **quién tiene el
+dinero del viajero entre la reserva y la salida, y qué pasa cuando ese quién se muere.**
+
+El sondeo del KB antes de buscar nada dio virgen el plano completo: `package travel` 0,
+`ATOL` 0, `insolvency` 0, `bonding` 0, `trust account` 0, `escrow` 0, `financial protection` 0,
+`IATA accreditation` 0, `acquirer` 0. Los únicos vecinos (`merchant of record` 24,
+`chargeback` 4) son del plano de **pago agentic** (tercera pasada): ésos son el *riel*, esto es
+la *custodia*.
+
+### La capa de agentes: medida, y casi vacía
+
+| Agente / MCP | Repo | Licencia (leída del archivo) | ★ | Último push | Para qué sirve en este plano |
+|---|---|---|---|---|---|
+| **BankMCP** | [`noskillish/bankmcp`](https://github.com/noskillish/bankmcp) | MIT (1065 B) | 336 | 2026-10-22 | MCP **read-only** sobre cuentas bancarias. Lo valioso acá es la *postura*: sólo lectura. Copiar eso para custodia. |
+| **LedgerForge** | [`devaccuracy/ledgerforge`](https://github.com/devaccuracy/ledgerforge) | Apache-2.0 (10748 B) | 212 | 2026-10-16 | Libro de doble entrada pensado explícitamente para *movimiento de dinero AI-native*. |
+| **Calends** | [`imetn/calends`](https://github.com/imetn/calends) | MIT | 116 | 2026-11-28 | Día de liquidación de suscripciones. Adyacente: la mecánica de *fecha en que el dinero vence*. |
+| **Norman MCP** | [`norman-finance/norman-mcp-server`](https://github.com/norman-finance/norman-mcp-server) | MIT (1070 B) | 66 | 2026-11-18 | Facturación/contabilidad/impuestos vía MCP. Toca el plano 11 (comprobante), no la custodia. |
+| **GOV.UK Travel Advice Publisher** | [`alphagov/travel-advice-publisher`](https://github.com/alphagov/travel-advice-publisher) | MIT (1083 B, archivo `LICENCE`) | 8 | 2026-11-27 | **El único repo de viaje publicado por un Estado que encontramos.** No es de custodia: es de *aviso de viaje*. Ver el hallazgo principal. |
+
+Cinco filas, cinco repos reales, cinco licencias leídas del archivo. **Ninguno es un agente de
+custodia de fondos de viajero, porque no existe ninguno.** Eso no es un hueco de búsqueda: está
+medido abajo.
+
+### Lo que se midió y salió cero
+
+Agentes/plataformas de protección de insolvencia de viaje, búsqueda por nombre propio de cada
+esquema nacional del mundo:
+
+| Término buscado | Repos | Qué eran los hits |
+|---|---|---|
+| `reisesicherungsfonds` (Alemania) | **0** | — |
+| `rejsegarantifonden` (Dinamarca) | **0** | — |
+| `SGR reisgarantie` (Países Bajos) | **0** | — |
+| `garantiefonds reizen` | **0** | — |
+| `travel compensation fund` (Australia) | **0** | — |
+| `ATOL certificate` (Reino Unido) | **0** | — |
+| `insolvency protection travel` | **0** | — |
+| `package travel insolvency` | **0** | — |
+| `client money segregation` | **0** | — |
+| `TICO travel compensation` (Ontario) | **0** | — |
+| `surety bond calculator` | **0** | — |
+| `package travel directive` | 1 | **Falso positivo**: `shlomiassaf/ng-time-traveler`, un POC de Angular de 2015. Las tres palabras matchean por separado. |
+| `client money reconciliation` | 1 | **Falso positivo**: una wallet de estudiante (Spring Boot, 2 ★). |
+| `seller of travel` | 17 | **Falso positivo**: un algoritmo del *viajante de comercio* (TSP), perfiles de API de terceros y spam XML. |
+| `ATOL travel` | 2 | **Falso positivo**: un trabajo práctico de 2017 y un resort bengalí llamado «Atoli». |
+
+**Regla que este plano impone y que vale para los doce verticales: en un plano cuyos términos son
+palabras corrientes del inglés, un conteo no es una medición hasta que se leen los primeros hits.**
+Acá los conteos sobreestiman la oferta en dos o tres órdenes de magnitud.
