@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -1214,3 +1214,98 @@ fiscal: **el agente ejecuta correctamente y destruye el resultado**.
 condominio**, que no existe en VRP ni en OpenSTR. VRP es **CC0-1.0** y declara su `jurisdiction`
 explícitamente *«jurisdiction-neutral: never constrained to any specific country»* — es decir,
 **está diseñado para recibir esa extensión y no hay que pedir permiso para proponerla**.
+
+## 35. El gradiente regulatorio inverso: el código se derrumba donde empieza la responsabilidad
+
+*(decimocuarta pasada, 2026-11-29 — plano de la tripulación)*
+
+Esta KB viene registrando que «la licencia es arquitectura» y que las capas de un mismo plano
+envejecen a velocidades distintas (tendencia 33). El plano de la tripulación da la formulación más
+nítida y la más vendible:
+
+| Distancia a la obligación legal | Pieza líder | ★ | Licencia |
+|---|---|---|---|
+| Ninguna (matemática pura) | `google/or-tools` | **14.470★** | Apache-2.0, push de anteayer |
+| Ninguna (plataforma) | `TimefoldAI/timefold-solver` | 1.886★ | Apache-2.0, push de ayer |
+| Baja (turnos de personal) | `galojix/roster-wizard` | 65★ | MIT, vivo |
+| Media (tripulación aérea) | `mani-mal/crewml` | 19★ | MIT, **muerto 2021** |
+| Alta (reglas como documento) | `crewlm/crew-rules` | **1★** | Apache-2.0, 3 meses |
+| **Máxima (cumplimiento FTL)** | *ocho repos, seis sin licencia* | **0–2★** | **ninguna** |
+| **Máxima (ciencia FRMS)** | `humanfactors/FIPS` | 21★ | **AGPL-3.0, muerto 2023** |
+
+**La ley:** en travel, la capa abierta se detiene **exactamente** en el punto donde equivocarse
+genera responsabilidad. No es falta de madurez ni de interés —el problema es matemáticamente
+atractivo y el solver tiene 14.470 estrellas—: es que **nadie publica, con su nombre y una licencia
+permisiva, un programa que afirme que un servicio asignado es legal**.
+
+Y **es la segunda pasada consecutiva** que esta KB mide la misma forma. El plano de la unidad
+regulada (decimotercera) concluyó «el esquema le pasó por encima al conector: el campo existe y el
+validador no». Aquí el esquema **lo dice de sí mismo**: `crew-rules` declara que la evaluación «se
+delega a un motor externo separado», y ese motor **no está publicado por nadie**. Dos planos
+seguidos, dos esquemas abiertos, cero evaluadores. **Deja de ser una observación y pasa a ser la
+predicción por defecto**: en cualquier plano nuevo de travel donde haya obligación legal, buscar
+primero el esquema, asumir que el evaluador falta, y cotizar el evaluador.
+
+## 36. El regulador es el mejor publicador de datos del plano — y eso invierte el supuesto del dato
+
+Trece planos enseñaron que el dato es lo escaso. Este lo da vuelta: **la ley está publicada en XML
+oficial, con esquema, gratis y verificable por hash.**
+
+- **EASA** publica las *Easy Access Rules for Air Operations* (**Rev 24, marzo 2026**) en PDF, web y
+  **XML**, con XSD oficial (`EASA-eRules-XML-Export-Schema-1.0.0`). El ZIP mide **64.645.041 B** y
+  contiene **3.658 topics** con identificadores, clasificación y jerarquía; `ORO.FTL.205` tiene ID de
+  publicador `ERULES-1963177438-12065` y sus tres tablas de FDP son **tablas XML estructuradas**.
+- **La FAA** publica 14 CFR Part 117 en **XML** por GovInfo (**44.437 B**, edición anual del
+  1-ene-2026) y mantiene el eCFR con **recursos de API** para contenido puntual en el tiempo.
+- **CASA no publica XML**: el CAO 48.1 (Compilation 3, F2021C01239) está en PDF y DOCX.
+
+Dos consecuencias. (1) **El insumo caro de este plano es gratuito y auténtico en EMEA y NA**, y hay
+que extraerlo de documento en Australia: la postura regional **no se hereda** del supuesto habitual.
+(2) **Hay un límite legal que nadie debe cruzar en una propuesta**: EASA declara que las Easy Access
+Rules son una **referencia consolidada, no la publicación auténtica**. Un evaluador construido sobre
+ellas conserva el enlace al instrumento subyacente, o la trazabilidad no sirve ante un auditor.
+
+Subcorolario sobre reconstrucción, medido y no estimado: los subapartados tipo `(b)(1)` **siguen
+requiriendo reconstrucción** desde el texto, y un hipervínculo que muestra `ORO.FTL.110(c)` apunta
+al **encabezado padre**, no al párrafo `(c)`. El XML no resuelve la granularidad fina: la resuelve
+un adaptador determinista.
+
+## 37. La regla del pagador se responde «sí» tres veces por primera vez en esta KB
+
+El pase de salud formuló P33: ¿quién está obligado y tiene presupuesto? ¿es vinculante **hoy**?
+¿hay cifra de daño en fuente primaria? Allí la respuesta fue «un ministerio financiado por
+donantes bajo un instrumento que no está en vigor», y por la regla 3 de P31 eso significaba **hueco,
+no oportunidad**. Aquí, por primera vez, las tres responden sí:
+
+1. **Obligado con presupuesto:** la aerolínea. No un ministerio, no un voluntario de estándares.
+2. **Vinculante hoy, en las cuatro regiones**, y con **dos regímenes sólo en North America**
+   (14 CFR 117 de la FAA y CARs 700.28 de Canadá, que además admite FRMS como alternativa a los
+   límites prescriptivos).
+3. **Daño cuantificado por un evento con nombre y fecha:** la crisis de IndiGo de diciembre de 2025,
+   detonada por la **fase 2** de las nuevas reglas de servicio y descanso de la DGCA, con el
+   ministerio recortando ~5% de la programación de la aerolínea (~110 vuelos diarios) y
+   redistribuyendo slots a sus competidores.
+
+**Por eso este plano es oportunidad y no hueco** — el único de los tres últimos planos de
+cumplimiento que cruza esa barra. Y el matiz que lo hace vendible: el ministro declaró que **las
+demás aerolíneas se adaptaron a las mismas reglas sin problema**. Eso convierte el incidente en un
+argumento de **ejecución**, no de regulación injusta: el regulador no se movió, la planificación
+falló.
+
+## 38. Un término de dominio puede ser *anexado* por un framework de IA
+
+`crew scheduling agent LLM` = **9** repos y los **seis primeros son "crews" de agentes**, ninguno de
+aviación. El primer resultado de `crew rostering` coordina **sesiones de Claude Code**. El tercero de
+`crew pairing` es *pair programming* entre agentes. `crew scheduling MCP server` = 2 y **ninguno** es
+tripulación.
+
+El pase de salud midió `agent` con **tres sentidos** (agente LLM / modelo basado en agentes / agente
+infeccioso) y el financiero la regla de los dos modos. Esto es un grado más: **la palabra no está
+sobrecargada, está capturada**. El sentido aeronáutico de *crew* —que tiene un siglo— es hoy
+minoritario en GitHub frente al sentido que CrewAI instaló en tres años.
+
+**Regla para las doce industrias:** antes de reportar un recuento sobre un término de dominio,
+comprobar si un framework de IA se apropió de la palabra. Si pasó, el recuento propio y el de
+cualquier tercero **no miden el dominio**, y hace falta un cualificador obligatorio (`airline`,
+`pilot`, `FTL`, `roster`). Colisión hermana medida el mismo día: `fatigue risk management` encabezado
+por un paper de **pérdida de olfato por COVID** y por visión artificial de **somnolencia al volante**.

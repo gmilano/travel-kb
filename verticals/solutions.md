@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -606,3 +606,51 @@ mucho mejor que la de los planos donde faltaba la pieza cara.
 `LICENSE.md` de 11.134 B es una licencia propia —«Repull Channel Manager Community License
 Agreement»— que **contiene «All rights reserved»**. No se puede usar como base. Es la quinta vez en
 esta red de KBs que la descripción dice «open source» y el archivo dice lo contrario.
+
+## Plano de la tripulación — qué se puede personalizar y qué hay que comprar (2026-11-29, decimocuarta pasada)
+
+**El veredicto honesto de este plano es incómodo y hay que decirlo en la reunión: la plataforma
+vertical de tripulación es CERRADA.** En los trece planos anteriores siempre hubo al menos una
+plataforma open source customizable (QloApps, Odoo, Kamra, HAIP, InvoicePlane). Aquí **no existe
+un "Odoo de crew management"**: lo que hay open source son **motores de optimización** y **una app
+de rostering genérica**, y los sistemas que las aerolíneas usan de verdad son productos de
+proveedor.
+
+### Lo que se puede personalizar (open source, licencia leída del archivo)
+
+| Plataforma | Licencia | Qué es, y cuánto cubre del plano |
+|---|---|---|
+| [TimefoldAI/timefold-solver](https://github.com/TimefoldAI/timefold-solver) | **Apache-2.0** (11.358 B) | Plataforma de planificación Java/Kotlin con *quickstart* de turnos de personal. Cubre la **asignación**; no trae ni una regla FTL |
+| [google/or-tools](https://github.com/google/or-tools) | **Apache-2.0** (12.419 B) | CP-SAT. La vía Python real para restricciones duras de servicio y descanso |
+| [galojix/roster-wizard](https://github.com/galojix/roster-wizard) | **MIT** (1.068 B) | App Django **desplegable** con *skill mix*, peticiones del personal y reglas de turno. Lo más cercano a un producto; es genérica, no aeronáutica |
+| [crewlm/crew-rules](https://github.com/crewlm/crew-rules) | **Apache-2.0** (11.357 B) | La capa de **reglas como documento**, con EASA/FAA/CASA preservados. Se personaliza añadiendo jurisdicciones; **no ejecuta** |
+
+### Lo que hay que comprar o integrar (y por eso conviene no prometer reemplazarlo)
+
+El mercado de gestión de tripulación está en manos de proveedores: **Sabre**, **Lufthansa Systems**,
+**Jeppesen** (Boeing), **IBS Software**, **Hexaware**, **SITA** y **Merlot Aero** aparecen de forma
+recurrente en los informes del sector. Despliegue con nombre y fecha, útil como referencia de
+oportunidad: **Korean Air desplegó la plataforma `iFlight` de IBS Software en marzo de 2026**,
+descrita como *cloud-native* y con IA, integrando operaciones de vuelo y gestión de tripulación de
+pilotos y tripulantes de cabina.
+
+**La forma vendible del encargo, entonces, no es "reemplazamos el sistema de crew".** Es la capa
+que ninguno de esos productos abre: **el evaluador de reglas auditable y portable entre
+jurisdicciones**, construido sobre la ley en XML del propio regulador, que se integra **al lado**
+del sistema de rostering existente y explica cada veredicto citando el artículo y la página.
+
+### ⚠️ Lo que NO conviene tomar de este tramo
+
+1. **`weiran-aitech/shift_schedule`** (48★, vivo, modela turnos y nurse rostering): **sin archivo de
+   licencia**. Verificado en 9 nombres × 2 ramas y en clon superficial.
+2. **`betaiotazeta/AutoShiftPlanner`**: la API dice GPL-3.0, el archivo es **AGPL-3.0**. Si se aloja
+   como servicio, el copyleft de red se activa. Además está muerto desde 2018.
+3. **Los dos repos de `Mphasis-ML-Marketplace`** (Apache-2.0, 3★ y 4★): son **fichas de
+   marketplace** de un proveedor, no librerías mantenidas. Permisivas y sin comunidad.
+4. **`optapy/optapy`**: muerto desde 2023. No es la vía Python, aunque el README sugiera lo contrario.
+5. **`apache/incubator-kie-optaplanner`**: 3.512★ y es un **repo movido**. El sucesor es Timefold.
+6. **`humanfactors/FIPS`** (la única ciencia de fatiga abierta del mundo): **AGPL-3.0**. No se
+   enlaza dentro de un producto cerrado; se ejecuta como proceso separado o se reimplementa el
+   modelo publicado desde la literatura.
+7. **Cualquier *checker* FTL de GitHub como base de producto**: seis de los ocho medidos no tienen
+   licencia, y dos de ellos **dicen «MIT» sólo en el README**.

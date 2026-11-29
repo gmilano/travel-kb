@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # ✈️ Travel & Hospitality KB
@@ -10,7 +10,7 @@ updated: 2026-11-28
 > Concierge digital, booking agents, itinerarios verificables, servicing de disrupción,
 > revenue management.
 
-## Estado al 2026-11-28
+## Estado al 2026-11-29
 
 Reescritura completa. El contenido anterior databa del 2026-07-02 y tenía filas de ejemplo
 publicadas como datos (celdas de guión con la leyenda de pendiente), repos muertos y colisiones de keyword
@@ -67,6 +67,27 @@ del archivo de licencia**, no del badge.
    estándares, no de integración*. Además: en España el Supremo **anuló el registro** y
    **sobrevivió el deber de transmisión** — construir contra el caño, no contra el registro.
 
+9. **La ley obliga, el esquema existe y el evaluador no está escrito — segunda pasada consecutiva
+   con esa forma.** (decimocuarta pasada, 2026-11-29) Es el **primer plano cuyo sujeto es el
+   personal del operador y no el viajero**. El solver con el que se resuelve el rostering tiene
+   **14.470★ y Apache-2.0** (`or-tools`, push de anteayer); el repo de tripulación aérea más
+   estrellado del mundo tiene **19★ y murió en 2021** (`crewml`); la capa que el regulador
+   **obliga** a demostrar son **ocho repos de 0–2★, seis sin archivo de licencia y seis creados y
+   abandonados el mismo día**; y la ciencia en la que se apoya el FRMS es **un solo repo en todo el
+   mundo**, AGPL-3.0 y muerto desde 2023 (`FIPS`). **Ley del gradiente regulatorio inverso: el
+   código abierto se detiene exactamente donde equivocarse genera responsabilidad.**
+   La pieza que salva la pasada es [`crewlm/crew-rules`](https://github.com/crewlm/crew-rules)
+   (**Apache-2.0**, 1★, creada en septiembre de 2026): la única ontología abierta y neutral de
+   proveedor de reglas de tripulación — y **declara ella misma que la evaluación se delega a un
+   motor externo que nadie publicó**.
+   Dos inversiones más: **el regulador es el mejor publicador de datos del plano** (EASA entrega
+   eRules en XML con XSD oficial, la FAA entrega Part 117 en XML con API; **CASA no publica XML**),
+   y **APAC —no NA— tiene el comprador más claro del mundo**, porque la fase 2 de las reglas FDTL
+   de la DGCA detonó la crisis de IndiGo de diciembre de 2025 y el regulador **no cedió**.
+   Y una trampa de vocabulario que hay que leer antes de buscar: **«crew» ya no significa
+   tripulación en GitHub** — `crew scheduling agent LLM` devuelve 9 repos y los seis primeros son
+   *crews* de agentes de IA.
+
 ## Estructura
 
 ```
@@ -76,7 +97,7 @@ travel-kb/
 │                 #   pago, visibilidad, plano terrestre + brechas medidas
 ├── verticals/     # Plataformas reales customizables con AI (QloApps, Odoo, HAIP, Kamra)
 ├── intel/         # Mercado y tendencias, con oportunidades por región
-└── compose/       # 39 recetas concretas con repos nombrados
+└── compose/       # 43 recetas concretas con repos nombrados
 ```
 
 ## Uso

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -1530,3 +1530,113 @@ tomado de la rama default**, no de `pushed_at`.
    registro es exigible en toda la UE o sólo donde el Estado miembro montó procedimiento.
 5. **Especificación técnica del Punto Único de Entrada Digital (Single Digital Entry Point)**: no
    localizada. Se conoce su existencia por fuentes secundarias, no su esquema.
+
+## Plano de la tripulación — el gradiente regulatorio inverso, medido capa por capa
+
+*(decimocuarta pasada, 2026-11-29)*
+
+La ley estructural de esta KB («la licencia es arquitectura») aparece aquí en su forma **más
+limpia y más incómoda**: a medida que el código se acerca a la obligación legal, **pierde
+estrellas y pierde licencia**. No es un declive suave —el pase de música advirtió que no se
+estime un plano suponiendo declive monótono— sino un **derrumbe en el escalón exacto donde
+equivocarse genera responsabilidad**.
+
+### Piso 1 — Solvers horizontales: enormes, permisivos y vivos esta semana
+
+| Repo | Licencia (bytes leídos) | ★ / forks | Último push | Para qué sirve en este plano |
+|---|---|---|---|---|
+| [google/or-tools](https://github.com/google/or-tools) | **Apache-2.0** (12.419 B) | 14.470★ / 2.570f | 2026-11-27 | CP-SAT: el motor con el que se resuelve de verdad un rostering con restricciones duras |
+| [apache/incubator-kie-optaplanner](https://github.com/apache/incubator-kie-optaplanner) | **Apache-2.0** (16.989 B) | 3.512★ / 972f | 2026-07-14 | ⚠️ **Es un repo MOVIDO**: su propia descripción dice que OptaPlanner se trasladó a `incubator-kie-drools`. **El repo más estrellado del piso es un cartel de redirección** |
+| [TimefoldAI/timefold-solver](https://github.com/TimefoldAI/timefold-solver) | **Apache-2.0** (11.358 B) | 1.886★ / 245f | **2026-11-28** | El sucesor vivo de OptaPlanner (fork de sus autores). Trae *quickstarts* de *employee scheduling* y rutas. **Push de ayer** |
+| [optapy/optapy](https://github.com/optapy/optapy) | **Apache-2.0** (11.357 B) | 307★ / 28f | 2023-10-02 | Binding Python de OptaPlanner. **Muerto hace tres años**: no es la vía Python |
+| [PyJobShop/PyJobShop](https://github.com/PyJobShop/PyJobShop) | **MIT** (1.065 B) | 181★ / 32f | 2026-08-14 | Programación con restricciones sobre OR-Tools para scheduling de producción; vivo |
+| [dwave-examples/employee-scheduling](https://github.com/dwave-examples/employee-scheduling) | **Apache-2.0** (11.357 B) | 34★ / 28f | 2026-07-06 | Ejemplo de turnos con disponibilidad y demanda prevista (recocido cuántico; útil como formulación) |
+
+### Piso 2 — Rostering genérico de personal: mediano, mezclado, con una baja de licencia
+
+| Repo | Licencia (bytes leídos) | ★ / forks | Último push | Nota |
+|---|---|---|---|---|
+| [galojix/roster-wizard](https://github.com/galojix/roster-wizard) | **MIT** (`master/LICENSE.md`, 1.068 B) | 65★ / 9f | **2026-11-28** | App Django completa con *skill mix* y peticiones del personal. **La única aplicación de rostering permisiva, desplegable y viva** del plano |
+| [lbiedma/shift-scheduling](https://github.com/lbiedma/shift-scheduling) | **MIT** (1.074 B) | 77★ / 16f | 2024-05-13 | Formulación MIP de turnos en Python; referencia de modelado |
+| [betaiotazeta/AutoShiftPlanner](https://github.com/betaiotazeta/AutoShiftPlanner) | **AGPL-3.0** (35.147 B) | 72★ / 23f | 2018-12-28 | ⚠️ **CORRECCIÓN DE LICENCIA, ver abajo.** Copyleft de red, muerto desde 2018 |
+| [dvorka/shifts-solver](https://github.com/dvorka/shifts-solver) | **Apache-2.0** (11.358 B) | 35★ / 7f | 2018-08-30 | Solver de turnos con preferencias; permisivo y muerto |
+| [weiran-aitech/shift_schedule](https://github.com/weiran-aitech/shift_schedule) | **NINGUNA** (9 nombres × 2 ramas + clon) | 48★ / 4f | 2026-05-11 | Modela turnos **y nurse rostering**; vivo, bien valorado y **sin licencia**: no se puede usar |
+
+### Piso 3 — Vertical aeronáutico: el techo son 19 estrellas y está muerto desde 2021
+
+| Repo | Licencia (bytes leídos) | ★ / forks | Último push | Nota |
+|---|---|---|---|---|
+| [mani-mal/crewml](https://github.com/mani-mal/crewml) | **MIT** (1.063 B) | 19★ / 11f | 2021-06-25 | **El repo de tripulación aérea más estrellado del mundo.** Paquete Python de ML para *crew pairing*. Muerto hace cinco años |
+| [Mphasis-ML-Marketplace/Airline-Crew-Pairing-Optimization](https://github.com/Mphasis-ML-Marketplace/Airline-Crew-Pairing-Optimization) | **Apache-2.0** (11.357 B) | 4★ / 1f | 2023-06-15 | ⚠️ Es una **ficha de marketplace** de un proveedor, no una librería mantenida |
+| [Mphasis-ML-Marketplace/Optimized-Airline-Crew-Rostering](https://github.com/Mphasis-ML-Marketplace/Optimized-Airline-Crew-Rostering) | **Apache-2.0** (11.357 B) | 3★ / 0f | 2023-06-15 | Igual que la anterior: permisiva y es un escaparate |
+
+### El hallazgo que da vuelta el supuesto del dato: **el mejor publicador del plano es el regulador**
+
+En los trece planos anteriores, el dato era lo escaso y el código lo abundante. Aquí es al revés:
+**la ley está publicada en formato legible por máquina, oficial y gratis**, y lo que falta es el
+programa que la evalúe. Verificado leyendo el registro de fuentes de `crew-rules`, que preserva los
+originales sin modificar y publica sus hashes:
+
+| Autoridad | Formato oficial legible por máquina | Tamaño / edición medidos |
+|---|---|---|
+| **EASA** (EMEA) | **Sí** — eRules XML + XSD oficial `EASA-eRules-XML-Export-Schema-1.0.0` | ZIP de **64.645.041 B**; Easy Access Rules for Air Operations **Rev 24, marzo 2026**; 3.658 *topics* con identificadores; ORO.FTL desde la página 854 |
+| **FAA** (North America) | **Sí** — XML del eCFR/GovInfo, con API de desarrollador | 14 CFR Part 117, edición anual **1-ene-2026**, **44.437 B**; Tablas A–C en la página 8 |
+| **CASA** (APAC) | **No** — sólo PDF y DOCX en el registro federal | CAO 48.1 Instrument 2019, **Compilation 3** (2021-12-02), F2021C01239, 79 páginas |
+
+Consecuencia operativa directa: **para EMEA y North America el insumo duro es gratuito y
+auténtico; para Australia hay que extraer de documento**. Y una advertencia que el propio repo
+registra y que hay que repetir en cualquier propuesta: EASA declara que las *Easy Access Rules* son
+una **referencia consolidada, no la publicación legal auténtica**, así que un evaluador construido
+sobre ellas debe conservar el enlace al instrumento subyacente.
+
+### ⚠️ Puerta de licencia — defectos nuevos de esta pasada
+
+1. **MIS-declaración de la API en la dirección barata, que es la cara.** La API de GitHub reporta
+   `betaiotazeta/AutoShiftPlanner` como **GPL-3.0**; el archivo es **AGPL-3.0 íntegra (35.147 B)**.
+   Los pases anteriores habían medido *sub*-declaración (NOASSERTION sobre licencia real). Esta es
+   distinta y peor: la API nombra una familia **menos restrictiva que la real**, y en una app web de
+   rostering la diferencia entre GPL-3 y AGPL-3 es exactamente **si alojarla obliga a liberar la
+   fuente**. Decimoquinta instancia de error de licencia en esta red de KBs y **primera en esta
+   dirección**.
+2. **«MIT» sólo en el README, dos instancias en el mismo tramo** (`easa-ftl-checker`,
+   `UK-FTL-Calc`): sin archivo en 9 nombres × 2 ramas ni en el clon superficial. Un *checker* de
+   cumplimiento sin archivo de licencia es inusable precisamente para el cliente que lo necesitaría.
+3. **Seis repos del plano tienen `created == pushed`**: nacidos y abandonados el mismo día
+   (`easa-ftl-checker`, `Aviation-guard`, `flight-duty-analyzer`, `crew_rostering_open_source`,
+   `crewflow-ai`, `AirRecover-AI`). **Métrica nueva en esta KB: el repo de un día.** Un tramo hecho
+   de repos de un día no es un ecosistema joven, es un cementerio de demos.
+
+### Brechas de este plano, declaradas
+
+- **(m) El motor evaluador de FTL — la brecha mejor definida de los catorce planos.** Existe el
+  esquema (`crew-rules`, Apache-2.0), existe la ley en XML oficial, existe el solver permisivo
+  (OR-Tools, Timefold) y **no existe la pieza del medio**. La ontología lo dice de sí misma: la
+  evaluación «se delega a un motor externo separado». Hay backlog publicado y numerado: diez
+  familias documentales (`EASA FTL 01`…`10`) y cinco extensiones de esquema abiertas.
+- **(n) Ningún modelo de regla de LATAM.** `crew-rules` referencia EASA, FAA y CASA. **No hay
+  RBAC 117 ni Lei 13.475/2017.** Es una brecha con artefacto, licencia permisiva y camino de
+  contribución.
+- **(o) La ley de APAC no es legible por máquina** (CASA no publica XML), al revés que EMEA y NA.
+- **(p) La capa FRMS no tiene implementación abierta**: `FRMS aviation` = 0, `SAFTE FAST fatigue` = 0.
+- **(q) El lado hotelero del plano quedó medido sólo en superficie** (`housekeeping scheduling hotel`
+  = 19, sin auditar licencias). **No se declara ausencia: se declara no medido.**
+- **(r) China (CCAR-121) no se midió en esta pasada.** No se buscó; no es un cero.
+
+### Recuentos clave del plano (línea base falsable, 2026-11-29)
+
+`shift scheduling optimization` 240 · `crew scheduling airline` 177 · `nurse rostering` 176 ·
+`crew rostering` 123 · `employee scheduling solver` 39 · `fatigue risk management` 28 (contaminado
+por medicina) · `housekeeping scheduling hotel` 19 · `flight time limitation` 13 ·
+`crew pairing optimization` 9 · `crew scheduling agent LLM` 9 (**los 6 primeros no son aviación**) ·
+`EASA FTL` 7 · `roster optimization open source` 4 · `crew scheduling MCP server` 2 (**ninguno es
+tripulación**) · `duty time limits aviation` 2 · `flight duty period calculator` 2 ·
+`biomathematical fatigue model` **1 en todo el mundo** · `FAR 117 flight duty` **0** ·
+`FRMS aviation` **0** · `SAFTE FAST fatigue` **0** · `crew rules ontology` **0** ·
+`rostering LLM agent airline` **0** · `sleep alertness model simulation` **0**.
+
+**Nota de canal, no de ausencia.** `curl` a `easa.europa.eu`, `legislation.gov.au`, `ecfr.gov` y
+`govinfo.gov` devolvió **403 del proxy de la sesión** («no rule or network setting allows this
+host»), y `www.easa.europa.eu` **no resuelve** por la vía de fetch. Las tres fuentes oficiales
+quedan verificadas **por el bundle preservado en `crew-rules` con hashes SHA256 y fecha de
+descarga (2026-09-23)**, no por lectura propia. Eso es una limitación del canal de esta sesión y
+**no** evidencia de que falte nada.

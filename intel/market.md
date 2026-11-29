@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -225,6 +225,43 @@ legal coordina voluntarios de **estándares**, no voluntarios de **integración*
 escribe una vez y sirve en toda jurisdicción; un conector a un registro es **por jurisdicción**,
 necesita credenciales que un voluntario no tiene, no se puede probar sin una propiedad realmente
 registrada, y no da prestigio. Por eso el campo existe y el conector no.
+
+### La tripulación, la cifra que ordena el decimocuarto plano (2026-11-29)
+
+**El daño está cuantificado por un evento con nombre, y es el mejor caso de negocio de esta KB.**
+La crisis de **IndiGo** de diciembre de 2025: la aerolínea canceló vuelos en masa cuando la **fase 2**
+de las reglas revisadas de servicio y descanso de la DGCA (vigente desde el **1 de noviembre**)
+excedió sus previsiones de tripulación. La propia aerolínea admitió haber **subestimado la
+tripulación necesaria** para las nuevas normas.
+
+Lo que sí es citable, porque es consistente entre fuentes:
+
+- El episodio arrancó alrededor del **2 de diciembre de 2025** y tuvo su pico el **4–5 de diciembre**.
+- La DGCA indicó que la aerolínea venía cancelando **~170–200 vuelos diarios** desde fines de noviembre.
+- El ministerio **recortó ~5% de la programación** de IndiGo (~**110 vuelos diarios**) y
+  **redistribuyó slots a sus competidores**.
+- La aerolínea ofreció reembolsos, exención de cargos y un voucher de **₹10.000**, y se constituyó un
+  **comité de cuatro miembros**.
+- El **ministro de aviación civil** declaró que la planificación de tripulación de la aerolínea fue
+  deficiente y que **las demás aerolíneas se adaptaron a las mismas reglas sin problema**.
+
+⚠️ **NO citable como número único: el total de cancelaciones.** Las fuentes dan **~1.600** el 5 de
+diciembre, **>2.100** entre el 4 y el 5, y **>2.000** acumulado, según la ventana de conteo. Se cita
+el rango y la ventana, nunca una cifra sola. Dato de escala que sí ayuda a entender la mecánica: la
+aerolínea opera **más de 2.200 vuelos diarios**, así que una perturbación pequeña produce centenares
+de cancelaciones.
+
+**Tamaño de mercado del software de gestión de tripulación: hay cifra, y NO es citable como una.**
+Cuatro informes de proveedor para 2026 dan **2,16 / 2,80 (2025) / 3,48 / 3,78 mil millones de USD**,
+con CAGR entre **6,64% y 10,5%**. El extremo alto es **1,75 veces** el bajo: la dispersión es la
+información, no el punto medio. Se presenta como «mercado de miles de millones de un dígito bajo con
+definiciones de alcance incompatibles entre analistas», y se evita el número exacto.
+
+**Proveedores que recurren en todos los informes:** Sabre, Lufthansa Systems, Jeppesen (Boeing), IBS
+Software, Hexaware, SITA, Merlot Aero. **Despliegue con nombre y fecha:** **Korean Air** desplegó
+`iFlight` de **IBS Software** en **marzo de 2026**, descrito como *cloud-native* y con IA, integrando
+operaciones de vuelo y gestión de tripulación de pilotos y cabina.
+
 
 ## Opportunities by region
 
@@ -684,6 +721,38 @@ y el registro de Columbia Británica en Canadá. Son regímenes reales y no se m
 2026** recomendaciones legislativas para un marco federal de AI, que **seguía siendo una propuesta**
 en las fuentes consultadas. No hay regulación federal de AI aplicable a este plano: **la obligación
 que muerde en NA es municipal y es de alojamiento, no de AI**.
+
+#### Plano de la tripulación — North America (2026-11-29, decimocuarta pasada)
+
+**La región con DOS regímenes, y es la única.** Un operador que vuela a los dos lados de la frontera
+responde a reglas distintas con estructuras distintas:
+
+- **Estados Unidos: 14 CFR Part 117** (FAA), límites de vuelo, servicio y descanso para
+  tripulaciones de vuelo, principalmente en operaciones de pasajeros Part 121. Tablas A, B y C.
+  Edición anual del **1-ene-2026** publicada en **XML** por GovInfo, más el **eCFR con recursos de
+  API** para contenido puntual en el tiempo.
+- **Canadá: CARs (SOR/96-433) art. 700.28**, máximo período de servicio de vuelo, con tablas **por
+  duración media de vuelo** (bandas de menos de 30 minutos y de 50 minutos o más); art. **700.60**
+  para tripulación aumentada con instalación de descanso; máximos propios para **reserva y
+  standby** (se aplica el más corto entre el de reserva y el de 700.28); y la facultad del
+  **comandante** de **reducir** el período de servicio ante circunstancias imprevistas, notificando
+  al operador al final del servicio. Guía: **AC 700-047, Issue 05 (2024)**.
+- **La diferencia que importa para arquitectura:** Canadá permite **sustituir los límites
+  prescriptivos por un FRMS formal**, y los operadores de la subparte 705 además deben gestionar la
+  fatiga dentro de su SMS. Estados Unidos es el régimen prescriptivo puro de referencia.
+
+**La oportunidad.** La ley está en XML oficial con API **y** `FAR 117 flight duty` devuelve **0
+repositorios**. Es el contraste más limpio del plano: máxima disponibilidad de insumo auténtico,
+cero implementación abierta que lo nombre. El entregable de NA es el **evaluador bi-régimen**: una
+misma asignación evaluada contra Part 117 y contra 700.28, devolviendo la cita del artículo y la
+tabla aplicable, más el camino FRMS como alternativa declarada para el lado canadiense.
+
+**Lo que no hay que vender aquí:** regulación de IA para rostering. **No existe ninguna norma de la
+FAA ni de Transport Canada que regule el uso de IA en programación de tripulación.** Lo que hay es
+literatura de congreso de 2026 que propone adaptar el marco FRMS a riesgos de IA, y material de
+proveedor. Se vende el límite de fatiga vigente y la trazabilidad, **no** un cumplimiento de IA
+inexistente.
+
 
 ### EMEA
 
@@ -1291,6 +1360,47 @@ cotizar un conector al teleservicio francés antes de que abra es cotizar contra
 **Lo que NO se examinó:** Portugal (Alojamento Local), Países Bajos y Ámsterdam, Grecia, Croacia.
 Son regímenes de registro reales y quedan como **brecha de cobertura declarada**.
 
+#### Plano de la tripulación — EMEA (2026-11-29, decimocuarta pasada)
+
+**La región con el mejor texto de regla del mundo y la única ontología abierta escrita contra él.**
+El marco es **ORO.FTL** del Reglamento (UE) 965/2012, consolidado en las *Easy Access Rules for Air
+Operations*, **Revisión 24, marzo de 2026**. Los límites que sirven como caso de prueba completo
+(`ORO.FTL.210`): servicio **60 h/7 días, 110 h/14, 190 h/28**; tiempo de vuelo **100 h/28 días,
+900 h/año calendario, 1.000 h/12 meses consecutivos**.
+
+**La ventaja técnica es real y medible:** EASA publica **eRules en XML con XSD oficial**
+(`EASA-eRules-XML-Export-Schema-1.0.0`); el ZIP mide **64.645.041 B** y declara **3.658 topics** con
+identificadores y jerarquía, y las tres tablas de FDP de `ORO.FTL.205` son **tablas XML
+estructuradas**. Ninguna otra región de este plano ofrece eso con esquema.
+
+**La pieza de la región:** [crewlm/crew-rules](https://github.com/crewlm/crew-rules) (**Apache-2.0**,
+11.357 B, 1★, creado 2026-09-06) es la única ontología abierta y neutral de proveedor de reglas de
+tripulación, y está construida **sobre la fuente de EASA**. Trae backlog publicado: diez familias
+documentales y cinco extensiones de esquema. ⚠️ **Riesgo de concentración declarado:** 1 estrella, 0
+forks, tres meses de vida y un solo mantenedor. Es la mejor pieza del plano **y** su punto único de
+fallo.
+
+**El movimiento regulatorio abierto, con su ambigüedad declarada.** EASA publicó la **Opinion
+No 02/2026** el **6 de febrero de 2026**, que propone requisitos de FTL **armonizados y
+actualizados** para transporte aéreo comercial con aviones en **servicios médicos de emergencia
+(AEMS), air taxi y operaciones monopiloto**. ⚠️ **Su estado vinculante no se pudo resolver**: la
+biblioteca de documentos de EASA la lista como adoptada y publicada, mientras la página de gestión
+del riesgo de fatiga la describe como **propuesta**. Las dos son páginas de EASA y **se
+contradicen**. Se vende el movimiento y la fecha; **no** se afirma que ya obligue. La gestión de
+fatiga figura además como prioridad del **EPAS** (Plan Europeo de Seguridad Aérea).
+
+**El límite legal que hay que respetar en toda propuesta de EMEA:** EASA declara que las Easy Access
+Rules son una **referencia consolidada, no la publicación legal auténtica**. Un evaluador construido
+sobre ellas **conserva el enlace al instrumento subyacente**, y preserva la distinción entre
+*implementing rule*, *CS*, *AMC* y *GM*, que tienen **roles legales distintos**. El esquema aplicable
+aprobado al operador (`ORO.FTL.125`) y el alcance de `CS FTL.1.100` son dependencias del operador,
+no hechos inferibles de la regla genérica.
+
+**Nota de canal:** `easa.europa.eu` **no resuelve** en esta sesión y `curl` recibió 403 del proxy.
+La verificación se hizo sobre el **bundle oficial preservado con hashes SHA256 y fecha de descarga
+2026-09-23** dentro de `crew-rules`. Es limitación de canal, **no** ausencia de fuente.
+
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -1799,6 +1909,45 @@ encaje más limpio entre una obligación y un repo permisivo vivo en todo el pla
 
 **Lo que NO se examinó:** Corea del Sur, Tailandia, Singapur, India, y el resto de los estados
 australianos (Victoria aplicó un *levy*; no se midió). **Brecha de cobertura declarada.**
+
+#### Plano de la tripulación — APAC (2026-11-29, decimocuarta pasada)
+
+**La región que tiene la obligación, la fiscalización, la crisis y el comprador — y cero código
+abierto.** Es la inversión regional más fuerte medida en este plano, y repite por tercera vez la
+regla de esta KB de **no heredar la postura regional** del supuesto «NA adelante, APAC detrás».
+
+**India es el comprador más claro del mundo para este plano.** Las reglas revisadas de **FDTL** de la
+DGCA (CAR Sección 7, Serie J, Parte III) se desplegaron **en dos fases**, y la **fase 2** detonó la
+crisis de **IndiGo** de diciembre de 2025 descrita en la sección de cifras. El núcleo del cambio es
+el **descanso semanal** —reportado en **48 horas** para pilotos— junto con límites más estrictos de
+**aterrizajes nocturnos** (reducidos de seis a dos o tres) y una definición de servicio nocturno
+entre **medianoche y las 06:00**.
+
+**La postura del regulador después de la crisis, que es la que define la oportunidad:** la DGCA
+declaró ante el **Tribunal Superior de Delhi** (enero de 2026) que el **descanso semanal obligatorio
+no fue relajado para ninguna aerolínea**, que el descanso del piloto es **no negociable**, y que las
+exenciones concedidas fueron **específicas y acotadas en el tiempo** (IndiGo las pidió hasta el
+**10 de febrero de 2026**) frente a una petición judicial que sostenía que las reglas habían quedado
+en suspenso. Se reportó además una **auditoría de las exenciones FDTL** de las grandes aerolíneas de
+cara a la programación del verano de 2026.
+
+**Lectura comercial:** el regulador **no cedió** en el núcleo y el ministro atribuyó el problema a la
+planificación de una aerolínea concreta, no a la norma. Eso convierte el encargo en **ejecución y
+trazabilidad**, no en *lobby* ni en flexibilización.
+
+**Australia:** **CAO 48.1 Instrument 2019, Compilation 3** (2-dic-2021, F2021C01239, 79 páginas), con
+apéndices operacionales y provisiones de FRMS; el apéndice 2 (multipiloto excepto instrucción)
+incluye su tabla de FDP máximo. ⚠️ **El registro federal no lista descarga XML**: sólo PDF y DOCX.
+**La ley de APAC no es legible por máquina**, al revés que EMEA y NA: para Australia hay que extraer
+de documento, y eso es trabajo cotizable que en Europa no existe.
+
+**Lo que no se midió y se declara:** **China (CCAR-121) no se buscó en esta pasada.** No es un cero,
+es un no medido. La cabeza del sub-plano asiático en código abierto tampoco se localizó: `EASA FTL`
+= 7 repos y ninguno es de autoría o jurisdicción asiática.
+
+⚠️ **Fechas de fases de la DGCA tomadas de fuentes secundarias** (1 de julio y 1 de noviembre):
+dirección defendible, texto del CAR no leído. Se cita como reportado, no como verificado.
+
 
 ### LATAM
 
@@ -2379,6 +2528,46 @@ construible es el **expediente de la asamblea de dos tercios**, que es un docume
 
 **Lo que NO se examinó:** Chile, Colombia, Perú y Uruguay. **Brecha de cobertura declarada**, no
 ausencia de regulación.
+
+#### Plano de la tripulación — LATAM (2026-11-29, decimocuarta pasada)
+
+**La única región donde el límite de tripulación nace de una LEY LABORAL, y la única ausente del
+esquema abierto.** Las dos cosas juntas la convierten en la oportunidad mejor definida del plano
+para Globant.
+
+**La estructura legal brasileña, que no tiene equivalente en las otras tres regiones.** El
+**RBAC 117** de **ANAC** —gestión del riesgo de fatiga humana— implementa la **Lei 13.475/2017**, la
+**«Lei do Aeronauta»**, y sus definiciones de jornada se anclan en los **artículos 35 y 39** de esa
+ley. ANAC publicó además una **tabla de referencia cruzada entre la Lei 13.475/17 y el RBAC 117
+(Emenda 01)**, que es exactamente el insumo de *source binding* que un modelo de reglas necesita.
+
+Límites que figuran en el resumen de esa correspondencia: jornada máxima de **11 horas** para
+tripulación **mínima o simple** y **14 horas** para tripulación **composta**, con límite mayor para
+tripulación de **reforço**; el período de servicio se define desde la presentación en el puesto, y en
+vuelo doméstico **termina 30 minutos después del corte de motores**. Los guías operacionales del
+RBAC 117 (apéndices A, B y C) están publicados por el **sindicato de aeronautas**, lo que confirma
+el carácter **laboral y sindical** de la fiscalización en la región: aquí el límite de servicio no
+es sólo materia de seguridad operacional, es materia de **derecho del trabajo**.
+
+**La brecha, con artefacto y camino.** `crew-rules` —la única ontología abierta de reglas de
+tripulación del mundo, **Apache-2.0**— preserva EASA, FAA y CASA, y **no tiene una sola regla de
+LATAM**. Modelar RBAC 117 ahí es una contribución **acotada, verificable y sin permiso previo**
+(licencia permisiva), y posicionaría a Globant como autor del **primer modelo de regla de tripulación
+de LATAM** en ese esquema. Ver Receta 42.
+
+**El vacío de código, medido.** No se localizó ningún repositorio de jornada de tripulación de
+autoría latinoamericana: los ocho repos del tramo FTL son europeos, británicos, indios o sin
+jurisdicción declarada, y seis no tienen licencia. El dato brasileño **no falta** —la norma, la
+tabla de correspondencia y los guías están publicados—: falta **la capa de software sobre un dato que
+ya es público**. Es el mismo diagnóstico que el pase de salud dio para SINAN/DATASUS y que el pase
+del comprobante dio al revés (allí LATAM tenía la capa open source más fuerte del plano, porque
+Brasil obliga desde 2008). **Aquí Brasil obliga y la capa no existe.**
+
+⚠️ **Lo que no se pudo confirmar y por tanto no se promete:** ANAC abrió la **consulta pública
+CP 08/2024** sobre una **enmienda al RBAC 117** y **no se pudo verificar si fue adoptada**. Se modela
+la Emenda 01 y se pinea la edición. Y **no se midieron** las normas de jornada de tripulación de
+**México, Argentina, Chile, Colombia ni Perú** en esta pasada: no es ausencia, es no medido.
+
 
 ## Posicionamiento Globant
 

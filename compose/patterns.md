@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -1807,3 +1807,131 @@ Apache-2.0. **No** promete el DAC7 de ningún país que no sea Francia, ni la tr
 europea contra un esquema técnico verificado — **el esquema del Punto Único de Entrada Digital no se
 pudo localizar en esta pasada y `eur-lex.europa.eu` no resuelve en esta red**. Esa parte se cotiza
 después de leer el texto primario, no antes.
+
+## Receta 40 — El evaluador FTL que falta (la receta base del plano de la tripulación)
+
+**El problema del cliente.** Una aerolínea tiene un sistema de rostering que **asigna** servicios y
+no sabe **demostrar** que cada asignación cumple el límite. Cuando el regulador cambia la regla, la
+respuesta es una planilla y un analista. Eso es exactamente lo que falló en diciembre de 2025.
+
+**Por qué se puede cotizar hoy.** Las tres piezas duras existen y son gratis; falta **la del medio**,
+y la ontología que la rodea **declara explícitamente** que la evaluación le corresponde a un motor
+externo que nadie publicó.
+
+| Pieza | Artefacto | Licencia | Rol exacto |
+|---|---|---|---|
+| Fuente de verdad | eRules XML de EASA + XSD oficial `1.0.0`; Part 117 en XML de GovInfo/eCFR | Publicación oficial del regulador | Texto legal legible por máquina, con `topic` ID y tablas estructuradas |
+| Regla como documento | [crewlm/crew-rules](https://github.com/crewlm/crew-rules) | **Apache-2.0** (11.357 B) | `Rule`, `DecisionTable`, `Projection`, `TimePeriod` + binding a la fuente |
+| **Motor (lo que se construye)** | **no existe** | — | Resolver ventanas móviles y evaluar la restricción |
+| Solver | [google/or-tools](https://github.com/google/or-tools) CP-SAT | **Apache-2.0** | Restricciones duras; también genera el contrafactual |
+
+**El cableado, en el orden en que se construye.**
+
+1. **Adaptador determinista, no agente.** Unir los metadatos EASA a los *content controls* de
+   WordprocessingML y emitir unidades de fuente. **Dato medido que ahorra una semana:** los
+   subapartados `(b)(1)` **no** están tipados —hay que reconstruirlos del texto— y un hipervínculo
+   que muestra `ORO.FTL.110(c)` apunta al **encabezado padre**, no al párrafo. El XML da estructura
+   de tema y tabla, no granularidad de cláusula.
+2. **Fijar la edición.** Pinear edición, fecha de aplicabilidad, URL, fecha de descarga y **hash**.
+   `crew-rules` ya lo hace y publica los suyos (PDF SHA256 `71e9264f…`, ZIP XML `eea720b1…`): se
+   adopta ese hábito, no se inventa otro.
+3. **Emitir reglas, con las tres ventanas que importan.** `ORO.FTL.210` da el caso de prueba
+   completo: servicio **60 h/7 días, 110 h/14, 190 h/28**; tiempo de vuelo **100 h/28 días, 900 h/año
+   calendario, 1.000 h/12 meses consecutivos**. El año calendario y los doce meses móviles son
+   declaraciones **distintas** — es el error clásico y está documentado como tal.
+4. **Evaluar con CP-SAT** y **devolver la cita**. Un veredicto sin artículo y página no sirve ante un
+   auditor; con `crew-rules` el binding a la fuente ya está en el modelo.
+5. **Dejar visible lo que no es computable.** «Repartido tan uniformemente como sea posible»
+   (`ORO.FTL.210`) es una **obligación cualitativa**: se conserva literal, con su responsable, y
+   **no** se sustituye por una métrica inventada para declarar cobertura completa. El propio
+   análisis de brechas lo advierte y es el límite honesto del entregable.
+
+**Lo que NO se promete:** que el sistema «certifica cumplimiento». Las Easy Access Rules son una
+**referencia consolidada, no la publicación legal auténtica**, y el esquema aplicable y las
+aprobaciones del operador son dependencias que ningún agente puede inferir de la regla genérica.
+
+---
+
+## Receta 41 — El agente propone, el validador determinista dispone (el patrón agentic del plano)
+
+**De dónde sale.** No es invención de esta KB: es el flujo que
+[`crew-rules/references/ftl/agent-import-research.md`](https://github.com/crewlm/crew-rules) fechó el
+**23 de septiembre de 2026**, y es el reparto de trabajo que esta KB viene recomendando desde el
+plano del seguro. Aquí está escrito por quien tiene la fuente delante.
+
+```
+Fuente versionada → catálogo de fuentes → definiciones y reglas borrador
+   → validación + revisión de fuente → aclaración humana ↺ → modelo revisado
+```
+
+**Las cuatro reglas que lo hacen defendible:**
+
+1. **Los agentes extraen y proponen.** Descomposición semántica y estructura incierta: ahí el LLM es
+   bueno. Tabla contra la página renderizada del PDF: ahí hace falta chequeo.
+2. **Los chequeos deterministas y la revisión independiente impugnan.** La propuesta no entra al
+   modelo por consenso del agente, entra por validación de esquema y *binding* de fuente.
+3. **El humano resuelve lo que requiere su pericia** — y la frontera no es difusa: distinguir
+   *implementing rule*, *CS*, *AMC* y *GM* **no es una inferencia**, es un rol legal distinto para
+   cada una.
+4. **Lo no resuelto queda visible.** Un backlog publicado y numerado vale más que una cobertura
+   declarada: diez familias (`EASA FTL 01`…`10`) y cinco extensiones de esquema abiertas
+   (definiciones tipadas compartidas, relaciones entre reglas, definiciones temporales y de
+   colección, bindings de fuente, obligaciones cualitativas).
+
+**Inventario inicial medido, como referencia de esfuerzo:** 17 provisiones ORO.FTL, 7 de CS FTL.1,
+50 encabezados AMC/GM y 28 definiciones numeradas en `ORO.FTL.105`. Son conteos estructurales, **no**
+de reglas ejecutables: no se cotiza como si fueran 102 reglas.
+
+---
+
+## Receta 42 — Llevar RBAC 117 a la única ontología abierta de reglas (la receta de LATAM)
+
+**La brecha, exacta.** `crew-rules` preserva EASA (EMEA), FAA (NA) y CASA (APAC). **No tiene
+LATAM.** Y Brasil es el caso más interesante de las cuatro regiones, porque sus límites de
+tripulación **no nacen de una norma aeronáutica sino de una ley laboral**: el **RBAC 117** de ANAC
+implementa la **Lei 13.475/2017 («Lei do Aeronauta»)**, y sus definiciones de jornada se anclan en
+los artículos 35 y 39 de esa ley.
+
+**Por qué es una contribución y no un fork.** `crew-rules` es **Apache-2.0**: se propone sin pedir
+permiso ni contaminar nada. Y el trabajo de correspondencia **ya está hecho por el regulador**: ANAC
+publicó una **tabla de referencia cruzada entre la Lei 13.475/17 y el RBAC 117**, que es precisamente
+el insumo que el esquema necesita para el *source binding*.
+
+**Lo que se modela primero** (límites de jornada por tipo de tripulación, de la tabla de ANAC):
+**11 h** para tripulación mínima o simple, **14 h** para tripulación composta, con límite mayor para
+tripulación de reforço; y la regla de cierre de jornada **30 minutos después del corte de motores**
+en vuelo doméstico, que es una definición de *endpoint* —exactamente lo que la extensión de
+«definiciones compartidas» del backlog pide.
+
+**El valor de posicionamiento:** convierte a Globant en el autor del **primer modelo de regla de
+tripulación de LATAM** en el único esquema abierto del mundo, con esfuerzo acotado y verificable.
+
+⚠️ **Lo que hay que leer antes de cotizar:** ANAC abrió la **consulta pública CP 08/2024** sobre una
+enmienda al RBAC 117 y **no se pudo confirmar si fue adoptada**. Se modela la Emenda 01 vigente y se
+pinea la edición; no se promete la enmienda.
+
+---
+
+## Receta 43 — Puntuar fatiga sin contaminar el producto (la receta de la trampa AGPL)
+
+**El problema.** El FRMS es la vía por la que los cuatro reguladores permiten **apartarse** de los
+límites prescriptivos —Transport Canada lo dice explícitamente: en lugar de límites fijos, un FRMS
+formal para predecir y prevenir la fatiga—. Y la **única** implementación abierta de modelos
+biomatemáticos de fatiga del mundo, [humanfactors/FIPS](https://github.com/humanfactors/FIPS), es
+**AGPL-3.0** (34.497 B) y está **muerta desde 2023-08-07**. `biomathematical fatigue model` = 1
+resultado; `SAFTE FAST fatigue` = 0; `FRMS aviation` = 0.
+
+**Las tres salidas, en orden de preferencia.**
+
+1. **Proceso separado, nunca enlazado.** FIPS corre como servicio propio con su fuente disponible;
+   el producto lo **invoca** y no lo **incorpora**. Es el mismo patrón que esta KB fijó para
+   `eu261-claim` (AGPL) en la Receta 36 y para `abricate` en el pase de salud: **invocar como
+   proceso, no enlazar como librería**.
+2. **Reimplementar el modelo publicado.** Los modelos de dos y tres procesos están en la literatura
+   científica; la licencia cubre **ese código**, no la ciencia.
+3. **Comprar.** Si el cliente necesita un modelo **aceptado por su autoridad**, la vía abierta no
+   alcanza: la aceptación recae en el instrumento del regulador, no en el repo.
+
+⚠️ **La trampa vecina, en la misma receta:** `betaiotazeta/AutoShiftPlanner` figura como **GPL-3.0 en
+la API de GitHub** y su archivo es **AGPL-3.0 íntegra**. Si se usa como base de una app alojada, el
+copyleft de red se activa **y la API no lo avisa**. Leer el archivo, y en las dos direcciones.

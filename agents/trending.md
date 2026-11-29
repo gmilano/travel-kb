@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -11,6 +11,45 @@ updated: 2026-11-28
 > para registrar.
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
+
+## 2026-11-29 — decimocuarta pasada (plano de la tripulación: la palabra «crew» dejó de significar tripulación)
+
+**El dato de la semana es una captura de vocabulario.** `crew scheduling agent LLM` devuelve **9**
+repos en GitHub y **los seis primeros son "crews" de agentes de IA**, ninguno de aviación:
+`Ad3bay0c/routex` (MIT, 25★, push 2026-11-25), `shivasaini04/nanocrew` (MIT, 4★),
+`RuntianWu/Orbit` (MIT), `PabloTheBlink/crewboss` (MIT, **push 2026-11-29**),
+`benjaminchoe123/dev-crew`, `Gaurav9693089415/HiringAgent-AI`. El **primer** resultado de
+`crew rostering` es `asutekku/crewmates`, que coordina sesiones de Claude Code. El tercero de
+`crew pairing` es `tcwhvi/coding-pair-crew`, *pair programming* entre agentes. Y
+`crew scheduling MCP server` = **2**, ninguno de tripulación.
+
+Desde que CrewAI popularizó la palabra, **el sentido aeronáutico de *crew* es minoritario en
+GitHub**. No es sobrecarga como la de `agent` en epidemiología: es **captura**. Regla para las doce
+industrias: un término de dominio puede ser **anexado** por un framework de IA, y cuando eso pasa,
+todo recuento de terceros sobre ese término queda inservible sin cualificador.
+
+**La capa agentic de tripulación, en cambio, es un cementerio de demos de un día.** Cohorte medida
+este ciclo, toda a 0★: `rohinis0926-lab/crewflow-ai` (MIT, creado y abandonado el 2026-09-09),
+`sanjayrk2007/AirRecover-AI` (MIT, **creado HOY 2026-11-29**),
+`Omkar210/SkyResolve-...-Orchestrator` (sin licencia), `Muhmdk/AirOps-AI` (sin licencia),
+`dheeraj25406/disruption-desk` (sin licencia). **Métrica nueva: seis repos del plano tienen
+`created == pushed`.** Un tramo de repos de un día no es un ecosistema naciente.
+
+**Lo que sí apareció y vale la pasada completa:** [crewlm/crew-rules](https://github.com/crewlm/crew-rules)
+(**Apache-2.0**, 11.357 B, 1★, creado 2026-09-06), ontología abierta y neutral de proveedor para
+reglas de tripulación, con la fuente oficial de EASA Rev 24 (03-2026) en PDF **y XML**, FAA Part 117
+en XML y CASA CAO 48.1 preservados con hashes. Su `agent-import-research.md` (23-sep-2026) es **el
+documento de diseño agentic del plano**: los agentes **extraen y proponen**, los chequeos
+deterministas y la revisión independiente **impugnan**, y el humano **resuelve**. Es un patrón, no
+una implementación — y es exactamente el reparto de trabajo que esta KB viene recomendando desde el
+plano del seguro. **No fue encontrable por su categoría**: `crew rules ontology` = 0.
+
+**El cero que ordena el plano:** `FRMS aviation` = 0, `SAFTE FAST fatigue` = 0 y
+`biomathematical fatigue model` = **1 en todo el mundo** ([humanfactors/FIPS](https://github.com/humanfactors/FIPS),
+**AGPL-3.0** 34.497 B, 21★, muerto desde 2023-08-07). La vía por la que los cuatro reguladores
+permiten **apartarse** de los límites prescriptivos —el FRMS— descansa sobre una ciencia cuya única
+implementación abierta es copyleft de red y lleva tres años sin tocarse.
+
 
 ## 2026-11-28 — decimotercera pasada (plano de la unidad regulada: el esquema le pasó por encima al conector)
 

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -10,6 +10,50 @@ updated: 2026-11-28
 > Este archivo sigue **repos de infraestructura y plataforma**. Para agentes y skills ver
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
+
+## 2026-11-29 — decimocuarta pasada (plano de la tripulación: 14.470★ de solver contra 0 de evaluador)
+
+**La medición de la pasada, en una línea:** el solver con el que se resuelve el problema tiene
+**14.470 estrellas y Apache-2.0**; el evaluador que dice si la solución es **legal** no existe en
+ninguna parte.
+
+| Capa | Pieza líder medida | Licencia | ★ | Estado |
+|---|---|---|---|---|
+| Solver horizontal | [google/or-tools](https://github.com/google/or-tools) | Apache-2.0 (12.419 B) | 14.470★ | push 2026-11-27 |
+| Plataforma de planificación | [TimefoldAI/timefold-solver](https://github.com/TimefoldAI/timefold-solver) | Apache-2.0 (11.358 B) | 1.886★ | **push 2026-11-28** |
+| Rostering genérico desplegable | [galojix/roster-wizard](https://github.com/galojix/roster-wizard) | MIT (1.068 B) | 65★ | **push 2026-11-28** |
+| Vertical aeronáutico | [mani-mal/crewml](https://github.com/mani-mal/crewml) | MIT (1.063 B) | 19★ | **muerto desde 2021-06-25** |
+| Ontología de reglas | [crewlm/crew-rules](https://github.com/crewlm/crew-rules) | Apache-2.0 (11.357 B) | 1★ | creado 2026-09-06 |
+| Ciencia de fatiga | [humanfactors/FIPS](https://github.com/humanfactors/FIPS) | **AGPL-3.0** (34.497 B) | 21★ | muerto desde 2023-08-07 |
+| **Evaluador FTL** | **ninguna pieza en el mundo** | — | — | `FAR 117 flight duty` = **0** |
+
+**El repo más estrellado del piso de solvers es un cartel de redirección.**
+[apache/incubator-kie-optaplanner](https://github.com/apache/incubator-kie-optaplanner)
+(Apache-2.0, 16.989 B, 3.512★/972f) dice en su propia descripción que OptaPlanner **se movió** a
+`incubator-kie-drools`. La vía viva es Timefold, fork de sus propios autores. Y el binding Python
+([optapy/optapy](https://github.com/optapy/optapy), Apache-2.0, 307★) **murió en 2023-10-02**: en
+este plano Python se hace con OR-Tools, no con OptaPlanner.
+
+**Defecto de licencia nuevo y en dirección inédita:** la API de GitHub declara
+[betaiotazeta/AutoShiftPlanner](https://github.com/betaiotazeta/AutoShiftPlanner) (72★) como
+**GPL-3.0** y el archivo es **AGPL-3.0 íntegra, 35.147 B**. Todos los defectos de licencia que esta
+red de KBs había medido eran *sub*-declaraciones (NOASSERTION sobre licencia real); **esta nombra
+una familia menos restrictiva que la real**, y en una app web de rostering eso es justo la
+diferencia entre poder alojarla cerrada y no poder. **Leer la licencia del archivo, siempre, y en
+las dos direcciones.**
+
+**Sin licencia pese a estar vivo y valorado:** `weiran-aitech/shift_schedule` (48★/4f, push
+2026-05-11, modela turnos y nurse rostering) **no tiene archivo de licencia** en 9 nombres × 2 ramas
+ni en el clon. Y `jonaspoelmans/crew_rostering_open_source` (4★, CP-SAT, 2025-12-18) es **el código
+más pertinente del plano** —una implementación real de rostering de tripulación— y es **inusable**:
+sin licencia, y creado y abandonado el mismo día.
+
+**La inversión del plano respecto de los trece anteriores:** aquí **el regulador es el mejor
+publicador de datos**. EASA entrega eRules en XML con XSD oficial (ZIP de 64.645.041 B, Rev 24 de
+marzo de 2026, 3.658 *topics*) y la FAA entrega Part 117 en XML por GovInfo/eCFR (44.437 B) con API
+de desarrollador. **CASA no publica XML**: sólo PDF y DOCX. El insumo duro es gratis y auténtico en
+EMEA y NA; lo que falta es el programa.
+
 
 ## 2026-11-28 — decimotercera pasada (plano de la unidad regulada: la capa de operación está sana y la de cumplimiento no existe)
 

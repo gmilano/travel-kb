@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -1127,3 +1127,91 @@ probar en cualquier industria debe incluir, además de las conocidas
 
 **Ocho ceros exactos sobre la capa que la ley vuelve obligatoria.** No es que la capa esté
 inmadura: **no existe**.
+
+## Tripulación y tiempo de servicio — el plano donde la ley obliga y el evaluador no existe
+
+*(decimocuarta pasada, 2026-11-29)*
+
+**El primero de los catorce planos cuyo sujeto no es el viajero, sino el personal del operador.**
+Los trece planos anteriores describen el documento, el vuelo, el pago, el equipaje, el precio, la
+factura, la póliza o la unidad de alojamiento **del pasajero**. Este describe al **tripulante**: a
+quién se le puede asignar un servicio, cuántas horas, con cuánto descanso y con qué prueba. Es
+también el primer plano de esta KB donde las **tres** preguntas de la regla del pagador (P33,
+traída del pase de salud) se responden **sí**: hay un obligado con presupuesto (la aerolínea), la
+obligación es **vinculante hoy en las cuatro regiones**, y el daño está **cuantificado por un
+evento con nombre** (IndiGo, diciembre de 2025).
+
+### La capa agentic del plano, medida
+
+| Repo | Licencia (leída del archivo) | ★ / forks | Creado → último push | Qué hace, y qué NO hace |
+|---|---|---|---|---|
+| [crewlm/crew-rules](https://github.com/crewlm/crew-rules) | **Apache-2.0** (`main/LICENSE`, 11.357 B) | 1★ / 0f | 2026-09-06 → 2026-10-10 | **La pieza central del plano.** Ontología abierta y neutral de proveedor para describir reglas de tripulación como restricciones declarativas con procedencia. Trae la fuente oficial EASA Rev 24 (03-2026) en PDF **y XML**, FAA 14 CFR 117 (2026) en XML, CASA CAO 48.1. **No evalúa**: su propio README delega la evaluación «a un motor externo separado» |
+| [EJOOSTEROP/crewcal](https://github.com/EJOOSTEROP/crewcal) | **MIT** (`main/LICENSE.txt`, 1.072 B) | 9★ / 1f | 2023-11-21 → 2024-07-20 | **El único LLM del plano que hace un trabajo real y acotado**: convierte el PDF de un roster de tripulación en iCalendar. No razona sobre legalidad: traduce un formato |
+| [vonKrappitz/frms-pilot-scheduler](https://github.com/vonKrappitz/frms-pilot-scheduler) | **Apache-2.0** (`main/LICENSE`, 11.365 B) | 2★ / 0f | 2026-06-06 → 2026-06-07 | Prototipo en Python de un FRMS para una flota pequeña. **Es el único artefacto permisivo de gestión de fatiga del plano** y vivió dos días |
+| [rohinis0926-lab/crewflow-ai](https://github.com/rohinis0926-lab/crewflow-ai) | **MIT** (`main/LICENSE`, 1.072 B) | 0★ / 0f | 2026-09-09 → **2026-09-09** | Agente autónomo de operaciones de tripulación y recuperación de disrupción. Creado y abandonado **el mismo día** |
+| [sanjayrk2007/AirRecover-AI](https://github.com/sanjayrk2007/AirRecover-AI) | **MIT** (`main/LICENSE`, 1.073 B) | 0★ / 0f | 2026-11-29 → **2026-11-29** | Recuperación de disrupción con OR y reasignación de aeronave. **Creado HOY, el día de esta medición.** Un día de vida |
+| [aliaksei135/FlightDutyTracker](https://github.com/aliaksei135/FlightDutyTracker) | **Apache-2.0** (`master/LICENSE`, 11.357 B) | 2★ / 0f | 2016-12-26 → 2017-04-01 | App Android para que el tripulante lleve su propio cómputo de horas. **Permisivo y muerto desde 2017**: el artefacto más antiguo del plano |
+
+**Seis filas, seis repos reales, y el más estrellado tiene 9 estrellas.** No hay padding: esto es
+todo lo que existe con licencia leída en la capa agentic/aplicada de tripulación.
+
+### La capa de cumplimiento FTL: ocho repos, seis sin licencia, seis de un día
+
+Lo que el regulador **obliga** a demostrar —que un servicio asignado no viola el límite— es la capa
+peor licenciada y menos mantenida del plano:
+
+| Repo | Licencia real | ★ | Creado → push | Defecto medido |
+|---|---|---|---|---|
+| [tomasslakotko/easa-ftl-checker](https://github.com/tomasslakotko/easa-ftl-checker) | **NINGUNA** — «MIT» sólo en el README | 0★ | 2025-06-14 → **2025-06-14** | Reclama MIT en prosa y **no hay archivo de licencia** en 9 nombres × 2 ramas ni en el clon |
+| [777EICAS/UK-FTL-Calc](https://github.com/777EICAS/UK-FTL-Calc) | **NINGUNA** — «MIT» sólo en el README | 1★ | 2025-08-12 → 2025-08-20 | Segunda instancia del mismo defecto, en el mismo tramo |
+| [Swathikennedy/Aviation-guard](https://github.com/Swathikennedy/Aviation-guard) | **NINGUNA** | 0★ | 2026-05-27 → **2026-05-27** | Monitoreo y cumplimiento FDTL. Un día |
+| [flyingjet777/flight-duty-analyzer](https://github.com/flyingjet777/flight-duty-analyzer) | **NINGUNA** | 0★ | 2026-04-01 → **2026-04-01** | Cálculo y alerta de límites y descanso. Un día |
+| [jonaspoelmans/crew_rostering_open_source](https://github.com/jonaspoelmans/crew_rostering_open_source) | **NINGUNA** | 4★ / 2f | 2025-12-18 → **2025-12-18** | Implementación CP-SAT de rostering de tripulación: **el código más pertinente del plano y es inusable por licencia** |
+| [CSID-DGU/ASCP](https://github.com/CSID-DGU/ASCP) | **NINGUNA** | 5★ | — → 2024-11-11 | Crew pairing académico. Sin licencia |
+
+Dos más medidos y **no tabulados como hallazgo**: `aliajam2000/ftl-demo` (0★, sin licencia) y
+`citronjargon/DutyCalculator`, que es una **URL muerta** (`git ls-remote` falla) y por eso se
+registra como baja, no como pieza.
+
+**La capa de la ciencia de fatiga es UN repo en todo el mundo y es copyleft de red.**
+[humanfactors/FIPS](https://github.com/humanfactors/FIPS) (**AGPL-3.0**, `master/LICENSE` 34.497 B,
+21★/7f, muerto desde 2023-08-07) es un paquete de R con modelos biomatemáticos de fatiga.
+`biomathematical fatigue model` devuelve **1** resultado en GitHub —ése— y `SAFTE FAST fatigue`,
+`FRMS aviation` y `sleep alertness model simulation` devuelven **0**. El FRMS es justamente la vía
+por la que EASA, la FAA, CASA y Transport Canada permiten **apartarse** de los límites
+prescriptivos, y su única implementación abierta es AGPL y lleva tres años sin tocarse.
+
+### ⚠️ La trampa de vocabulario más grande medida en esta KB: «crew» ya no significa tripulación
+
+`crew scheduling agent LLM` devuelve **9** repos y **los seis primeros son "crews" de agentes de
+IA**, ninguno de aviación: `Ad3bay0c/routex` (MIT, 25★, runtime de agentes en Go),
+`shivasaini04/nanocrew`, `RuntianWu/Orbit`, `PabloTheBlink/crewboss`, `benjaminchoe123/dev-crew`,
+`Gaurav9693089415/HiringAgent-AI`. Peor: el **primer** resultado de `crew rostering` es
+`asutekku/crewmates` (MIT, 5★), que coordina **sesiones de Claude Code**, y el tercero de
+`crew pairing` es `tcwhvi/coding-pair-crew`, que es *pair programming* entre agentes.
+`crew scheduling MCP server` = **2**, y ninguno de los dos es tripulación (un simulador de
+control aéreo y una base de datos de perforación).
+
+**Regla operativa, y es la más reutilizable de esta pasada:** desde que CrewAI popularizó la
+palabra, el sentido aeronáutico de *crew* es **minoritario** en GitHub. En este plano `crew` no se
+busca nunca sin `airline`, `pilot`, `FTL` o `roster`, y **cualquier recuento de "repos de crew" de
+un tercero es inservible por construcción**. Es el mismo fenómeno que el pase de salud midió con
+`agent` (tres sentidos) y el financiero con los dos modos, en su forma más extrema: aquí la palabra
+no está sobrecargada, **está capturada**.
+
+Colisión hermana: **`fatigue` choca con medicina y con conducción.** El primer resultado de
+`fatigue risk management` es un paper de biología sobre pérdida de olfato por COVID (GPL-3.0), y
+otro es `wang-shouyun/DriveGuard-AI`, visión por computador de somnolencia al volante. Ninguno es
+aviación.
+
+### Lo que esta pasada NO encontró, y lo dice en lugar de callarlo
+
+- **`FAR 117 flight duty` = 0 repos.** El régimen de tiempos de vuelo de Estados Unidos, vigente y
+  publicado en XML por el propio gobierno, **no tiene una sola implementación abierta que lo nombre**.
+- **`crew rules ontology` = 0** y **`rostering LLM agent airline` = 0**. La pieza central de este
+  plano (`crew-rules`) **no es encontrable por su propia categoría**: apareció en una búsqueda web
+  sobre la regla de EASA, porque su *issue* estaba indexado. Repite exactamente la lección del plano
+  del equipaje: el hallazgo vive dentro de un repo que no se llama como el plano.
+- **El motor de evaluación FTL no existe en ninguna parte.** No es que sea inmaduro: la única
+  ontología del plano declara explícitamente que la evaluación es responsabilidad de un motor
+  externo, y ese motor no está publicado por nadie.
