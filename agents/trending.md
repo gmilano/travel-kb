@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -11,6 +11,132 @@ updated: 2026-11-29
 > para registrar.
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
+
+## 2026-11-30 — decimosexta pasada (plano del deber de cuidado: la obligación es del empleador y la capa agentic es cero)
+
+**Lo nuevo de la semana en este plano: nada, y por primera vez el conteo lo confirma en vez de
+desmentirlo.** Este es el primer plano de esta KB donde la obligación **no recae en el viajero ni
+en el proveedor, sino en el empleador** — y donde lo que la obligación exige (saber dónde está tu
+gente) es exactamente lo que la ley de protección de datos restringe.
+
+Las dos consultas que definen el plano devolvieron **cero**:
+
+- `ISO 31030` → **0 repos.** Cero. La norma de referencia mundial de gestión de riesgo de viaje
+  no tiene una sola implementación pública en GitHub.
+- `duty of care MCP server` → **0 repos.** No hay capa agentic de deber de cuidado. Ninguna.
+
+**El contraste con las pasadas anteriores es metodológicamente importante.** En los planos de
+custodia, tripulación y equipaje el conteo *sobreestimaba* la oferta por dos o tres órdenes de
+magnitud, porque los términos eran palabras corrientes del inglés. Aquí pasa lo contrario: los
+conteos son chicos **y** los hits son basura. Las dos mediciones coinciden, y por eso el vacío de
+este plano es el más firme que medimos hasta hoy.
+
+| Término | Conteo | Qué hay realmente en los primeros hits |
+|---|---|---|
+| `ISO 31030` | **0** | — |
+| `duty of care MCP server` | **0** | — |
+| `lone worker safety app` | 2 | un prototipo Android de 2016 y un demo de navegador «build only» |
+| `travel risk management` | 44 | el primero por estrellas es un repo de *pathfinding* con aprendizaje por refuerzo (GPL-3.0, 9★), sin relación |
+| `traveler tracking safety` | 22 | **todos ≤1★ y sin licencia**: portales de hackathon, proyectos de curso, un TCC con blockchain |
+| `travel safety MCP server` | 3 | un MCP de tours en Kamchatka, un app de ChatGPT de HotelPlanner y un *debugger* de políticas que sólo comparte la palabra «time-travel» |
+
+**Lo único on-plane y con licencia es, literalmente, un portafolio:**
+[`G-BUZZ/travel-risk-management-portfolio`](https://github.com/G-BUZZ/travel-risk-management-portfolio)
+(MIT, 1★, push 2026-06-16) — *briefings* de seguridad y validación de fuentes en Markdown. Es
+documentación de un practicante, no software. Se registra porque es el techo real de este plano,
+no porque sea adoptable.
+
+### El defecto de medición de esta pasada, y es del verificador, no de los datos
+
+**`curl -sI` no verifica nada en este entorno, y durante media pasada creí que sí.** La política de
+egreso devuelve **403 para todo HEAD a github.com** — idéntico para un repo real y para uno
+inventado. Catorce repos verificados, catorce 403. Un verificador que responde lo mismo ante una
+entrada real y una falsa **no es un verificador: es un generador de constantes.** Si hubiera
+leído el 403 como «no existe», habría borrado hallazgos buenos; si lo hubiera leído como «existe»,
+habría aprobado cualquier URL inventada.
+
+**Verificador sustituto, usado en todo lo que sigue:** coincidencia exacta de `full_name` en
+`search/repositories` con cualificador `user:`. El índice de búsqueda sólo contiene repos reales, y
+devuelve además licencia, estrellas, fecha de push y — lo decisivo— `archived`.
+
+**Regla nueva, para los doce verticales:** *antes de confiar en un verificador, pasarle una entrada
+que debe fallar.* Un verificador no calibrado contra un negativo conocido no es evidencia.
+
+### El tercer modo de falla de las licencias: `NOASSERTION`
+
+Las pasadas 10 de retail y 15 de travel dejaron dos reglas de licencias (no apoyarse en acrónimos
+sueltos; no ordenar MPL antes que AGPL). Esta pasada agrega la tercera, y es la más incómoda porque
+el defecto no es nuestro:
+
+**Cuatro repos de este plano devuelven `NOASSERTION` en la API de GitHub**, que significa «hay un
+archivo de licencia que el clasificador no pudo mapear a un SPDX» — no significa permisivo:
+
+| Repo | ★ | API dice | Estado real |
+|---|---|---|---|
+| [`novuhq/novu`](https://github.com/novuhq/novu) | 40.440 | `NOASSERTION` | **NO VERIFICADO** |
+| [`gotify/server`](https://github.com/gotify/server) | 16.243 | `NOASSERTION` | **NO VERIFICADO** |
+| [`kelvinn/capparselib`](https://github.com/kelvinn/capparselib) | 30 | `NOASSERTION` | **NO VERIFICADO** |
+| [`chris-dworschak/acled.api`](https://github.com/chris-dworschak/acled.api) | 10 | `NOASSERTION` | **NO VERIFICADO** |
+
+**No pude leer ninguno de los cuatro LICENSE.** `curl` da 403 y WebFetch a github.com da 503: los
+dos caminos de egreso a github.com están cerrados en esta sesión. **Quedan escritos como NO
+VERIFICADOS y no como MIT.** Novu en particular tiene una estructura de licencia con partes
+*enterprise*, y escribirlo como «MIT, 40k★» en una tabla que un equipo de delivery lee a las
+apuradas es exactamente el error que esta KB ya cometió con `ledger/ledger`.
+
+**Regla: `NOASSERTION` nunca se promueve a una conjetura.** Si no se puede leer el archivo, el
+campo se escribe `NO VERIFICADO`, y la receta elige otro componente. Esta pasada lo hace: el patrón
+de composición usa `ntfy` (Apache-2.0) y `apprise` (BSD-2-Clause), **verificadas**, y deja novu y
+gotify fuera por no poder confirmarlas — no por ser peores.
+
+### El `archived` que las estrellas esconden
+
+Tres de los repos mejor puntuados del plano adyacente **están archivados**, y ninguna lista por
+estrellas lo muestra:
+
+| Repo | ★ | Licencia | Último push | Estado |
+|---|---|---|---|---|
+| [`google/cap-library`](https://github.com/google/cap-library) | 88 | Apache-2.0 | 2019-09-23 | **ARCHIVADO** |
+| [`IBM/cap`](https://github.com/IBM/cap) | 21 | Apache-2.0 | 2019-04-29 | **ARCHIVADO** |
+| [`kevle1/smartraveller-api`](https://github.com/kevle1/smartraveller-api) | 6 | sin licencia | 2026-03-05 | **ARCHIVADO** |
+
+El tercero duele: era **el repo más on-plane de todo el plano** — un API sobre los avisos de viaje
+del DFAT australiano, el Estado con el deber extraterritorial más explícito que encontramos — y
+está archivado y sin licencia. **Pedir `archived` en toda consulta de repos, siempre.**
+
+### Lo que sí existe y es adoptable: la capa de señal, no la de agente
+
+El plano tiene una capa viva, permisiva y coherente, y no es de agentes: es de **clientes de feeds
+oficiales de peligro**. Una sola familia, un solo autor, una sola licencia (Apache-2.0), todos con
+push de julio-2026:
+
+| Repo | ★ | Licencia | Push | Feed oficial que envuelve |
+|---|---|---|---|---|
+| [`exxamalte/python-georss-ingv-centro-nazionale-terremoti-client`](https://github.com/exxamalte/python-georss-ingv-centro-nazionale-terremoti-client) | 48 | Apache-2.0 | 2026-07-21 | INGV, sismos de Italia (EMEA) |
+| [`exxamalte/python-aio-georss-gdacs`](https://github.com/exxamalte/python-aio-georss-gdacs) | 5 | Apache-2.0 | 2026-07-20 | **GDACS**, sistema global de alerta de desastres de la Comisión Europea |
+| [`exxamalte/python-georss-nrcan-earthquakes-client`](https://github.com/exxamalte/python-georss-nrcan-earthquakes-client) | 2 | Apache-2.0 | 2026-07-23 | Natural Resources Canada (North America) |
+| [`exxamalte/python-georss-ign-sismologia-client`](https://github.com/exxamalte/python-georss-ign-sismologia-client) | 0 | Apache-2.0 | 2026-07-20 | IGN Sismología, España (EMEA) |
+| [`exxamalte/python-georss-qld-bushfire-alert-client`](https://github.com/exxamalte/python-georss-qld-bushfire-alert-client) | 0 | Apache-2.0 | 2026-07-20 | Queensland Bushfire Alert (APAC) |
+| [`exxamalte/python-georss-wa-dfes-client`](https://github.com/exxamalte/python-georss-wa-dfes-client) | 0 | Apache-2.0 | 2026-07-26 | WA DFES, bomberos y emergencias (APAC) |
+| [`exxamalte/python-aio-georss-client`](https://github.com/exxamalte/python-aio-georss-client) | 0 | Apache-2.0 | 2026-07-21 | base async GeoRSS |
+| [`exxamalte/python-aio-geojson-generic-client`](https://github.com/exxamalte/python-aio-geojson-generic-client) | 2 | Apache-2.0 | 2026-07-27 | base async GeoJSON |
+
+**El hallazgo regional está en lo que falta.** La familia cubre EMEA, North America y APAC y
+**no tiene un solo miembro de LATAM**. Lo confirmé con cuatro consultas, no con una:
+`sismologia API cliente` → **0**; `SSN sismos Mexico API` → **0**; `SENAPRED Chile alerta` → 3, los
+tres de 0★ ([`fabianodin23-lab/senapred-monitor`](https://github.com/fabianodin23-lab/senapred-monitor),
+MIT, es el único con licencia); `defesa civil alerta API` → 2, ninguno librería.
+**El miembro LATAM de una familia Apache-2.0 que ya existe es el hueco más barato de llenar de
+todo el plano** — y el más defendible, porque es contribución a *upstream*, no un fork.
+
+### Lo adyacente que apareció y vale
+
+| Repo | ★ | Licencia | Push | Nota |
+|---|---|---|---|---|
+| [`Alevsk/respondent-community`](https://github.com/Alevsk/respondent-community) | 19 | MIT | 2026-09-25 | Ingesta **50+ fuentes públicas vivas** (vuelos, barcos, sismos, incendios). Fusión OSINT real y permisiva. |
+| [`RiccardoDominici/IsItSafeToTravel`](https://github.com/RiccardoDominici/IsItSafeToTravel) | 1 | MIT | **2026-11-30** | Puntaje diario de seguridad de **248 países** desde avisos de gobiernos. Push de hoy. Chico pero exactamente on-plane y MIT. |
+| [`alphagov/travel-advice-publisher`](https://github.com/alphagov/travel-advice-publisher) | 8 | MIT | 2026-11-27 | Ya estaba en esta KB desde la pasada 15; sigue vivo y sigue siendo el único publicador estatal. |
+| [`infoBMKG/data-cap`](https://github.com/infoBMKG/data-cap) | 15 | MIT | 2025-10-13 | CAP de la agencia meteorológica de Indonesia (APAC). |
 
 ## 2026-11-29 — decimoquinta pasada (plano de la custodia: 0 agentes de custodia, y los conteos mentían por mil)
 

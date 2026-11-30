@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -1702,3 +1702,98 @@ forkear la aplicación.**
    slugs resuelven.
 2. **`gh api repos/{owner}/{repo}` está bloqueado** para repos fuera del scope de la sesión, pero
    `gh api -X GET search/repositories -f q='repo:owner/name'` **no lo está**. Usar el segundo.
+
+## Deber de cuidado — la familia de clientes de feeds oficiales de peligro (2026-11-30)
+
+**El hallazgo fundacional de la decimosexta pasada.** El plano del deber de cuidado no tiene capa
+de agentes (`ISO 31030` → 0 repos), pero tiene una capa de señal **coherente, permisiva y
+mantenida**: una familia de clientes de feeds oficiales de peligro, de un mismo autor, con
+**Apache-2.0 en los trece repos** y push de mediados de 2026.
+
+Lo valioso no es cada repo por separado — varios tienen 0★ — sino que **es un solo idioma sobre
+muchos feeds estatales**. Para una práctica que atiende clientes en cuatro regiones, un solo patrón
+de integración sobre fuentes oficiales distintas vale más que una librería con muchas estrellas.
+
+### Bases genéricas — por acá se empieza
+
+| Repo | ★ | Licencia | Push | Qué es |
+|---|---|---|---|---|
+| [`exxamalte/python-aio-georss-client`](https://github.com/exxamalte/python-aio-georss-client) | 0 | Apache-2.0 | 2026-07-21 | base **async** para cualquier feed GeoRSS |
+| [`exxamalte/python-georss-client`](https://github.com/exxamalte/python-georss-client) | 1 | Apache-2.0 | 2026-07-21 | base sync para GeoRSS |
+| [`exxamalte/python-georss-generic-client`](https://github.com/exxamalte/python-georss-generic-client) | 0 | Apache-2.0 | 2026-07-21 | acceso genérico a GeoRSS |
+| [`exxamalte/python-aio-geojson-client`](https://github.com/exxamalte/python-aio-geojson-client) | 2 | Apache-2.0 | 2026-06-28 | base **async** para feeds GeoJSON |
+| [`exxamalte/python-aio-geojson-generic-client`](https://github.com/exxamalte/python-aio-geojson-generic-client) | 2 | Apache-2.0 | **2026-07-27** | genérico async GeoJSON; el más fresco de las bases |
+| [`exxamalte/python-geojson-client`](https://github.com/exxamalte/python-geojson-client) | 4 | Apache-2.0 | 2022-03-29 | base sync GeoJSON; **el único rezagado (2022)** |
+
+### Miembros por feed oficial, con su región
+
+| Repo | ★ | Licencia | Push | Feed estatal | Región |
+|---|---|---|---|---|---|
+| [`exxamalte/python-aio-georss-gdacs`](https://github.com/exxamalte/python-aio-georss-gdacs) | 5 | Apache-2.0 | 2026-07-20 | **GDACS**, Global Disaster Alert and Coordination System de la Comisión Europea | **Global** |
+| [`exxamalte/python-georss-ingv-centro-nazionale-terremoti-client`](https://github.com/exxamalte/python-georss-ingv-centro-nazionale-terremoti-client) | **48** | Apache-2.0 | 2026-07-21 | INGV, Centro Nazionale Terremoti (sismos, Italia) | EMEA |
+| [`exxamalte/python-georss-ign-sismologia-client`](https://github.com/exxamalte/python-georss-ign-sismologia-client) | 0 | Apache-2.0 | 2026-07-20 | IGN Sismología (España) | EMEA |
+| [`exxamalte/python-georss-nrcan-earthquakes-client`](https://github.com/exxamalte/python-georss-nrcan-earthquakes-client) | 2 | Apache-2.0 | 2026-07-23 | Natural Resources Canada (sismos) | North America |
+| [`exxamalte/python-georss-qld-bushfire-alert-client`](https://github.com/exxamalte/python-georss-qld-bushfire-alert-client) | 0 | Apache-2.0 | 2026-07-20 | Queensland Bushfire Alert (incendios) | APAC |
+| [`exxamalte/python-georss-wa-dfes-client`](https://github.com/exxamalte/python-georss-wa-dfes-client) | 0 | Apache-2.0 | 2026-07-26 | WA Dept. of Fire and Emergency Services | APAC |
+| [`exxamalte/python-georss-tfs-incidents-client`](https://github.com/exxamalte/python-georss-tfs-incidents-client) | 0 | Apache-2.0 | 2025-11-01 | Tasmania Fire Service — **⚠️ ARCHIVADO** | APAC |
+
+### ⚠️ El hueco de la familia es LATAM, y está medido
+
+**La familia no tiene un solo miembro de LATAM.** No es una impresión: cuatro consultas, escritas
+para que nadie las repita a ciegas.
+
+| Consulta | Conteo | Qué hay |
+|---|---|---|
+| `sismologia API cliente` | **0** | — |
+| `SSN sismos Mexico API` | **0** | — |
+| `SENAPRED Chile alerta` | 3 | **los tres de 0★**: [`fabianodin23-lab/senapred-monitor`](https://github.com/fabianodin23-lab/senapred-monitor) (MIT, 2026-01-08) es el único con licencia; [`ranieto/archivo-senapred`](https://github.com/ranieto/archivo-senapred) (sin licencia, push **2026-11-30**); [`avclqyz/visor-chile-alerta`](https://github.com/avclqyz/visor-chile-alerta) (sin licencia, 2026-11-24) |
+| `defesa civil alerta API` | 2 | ninguno es librería: un proyecto de inmersión sobre inundaciones en RS y un panel Streamlit |
+
+**Conclusión operativa.** Chile, México y Brasil publican alertas oficiales (SENAPRED, SSN,
+Defesa Civil), y **nadie las envolvió en una librería mantenida**. Escribir el miembro LATAM de una
+familia Apache-2.0 que ya existe es el aporte más barato y más defendible de todo el plano: se
+contribuye a *upstream*, se hereda el idioma y los tests, y no se mantiene un fork.
+
+### CAP — el formato al que conviene normalizar, con su estado real de mantenimiento
+
+**Common Alerting Protocol** es el estándar OASIS con el que los Estados emiten alertas. Es el
+formato natural de normalización de este plano. El estado de las implementaciones, medido:
+
+| Repo | ★ | Licencia | Push | Estado |
+|---|---|---|---|---|
+| [`google/cap-library`](https://github.com/google/cap-library) | 88 | Apache-2.0 | 2019-09-23 | **ARCHIVADO** |
+| [`morrissimo/NWS-CAP-parser`](https://github.com/morrissimo/NWS-CAP-parser) | 31 | MIT | 2012-11-05 | 14 años sin push |
+| [`kelvinn/capparselib`](https://github.com/kelvinn/capparselib) | 30 | **NO VERIFICADA** (`NOASSERTION`) | **2026-11-28** | el único mantenido |
+| [`farrel/RCAP`](https://github.com/farrel/RCAP) | 26 | sin licencia | 2020-12-27 | Ruby |
+| [`AT-backbone/Cap-PHP-library`](https://github.com/AT-backbone/Cap-PHP-library) | 22 | GPL-2.0 | 2021-03-30 | GPL |
+| [`IBM/cap`](https://github.com/IBM/cap) | 21 | Apache-2.0 | 2019-04-29 | **ARCHIVADO** |
+| [`infoBMKG/data-cap`](https://github.com/infoBMKG/data-cap) | 15 | MIT | 2025-10-13 | datos CAP de Indonesia (APAC), no librería |
+
+**Recomendación defendible:** para CAP en producción, **parsear el esquema XML contra la
+especificación OASIS** en vez de heredar una dependencia archivada o de licencia incierta. CAP es
+un formato estable y documentado; el costo de parsearlo es menor que el de explicarle a un cliente
+por qué su stack depende de una librería que Google archivó en 2019.
+
+### Notificación — la única capa del plano que está madura
+
+| Repo | ★ | Licencia | Push | Nota |
+|---|---|---|---|---|
+| [`binwiederhier/ntfy`](https://github.com/binwiederhier/ntfy) | **35.824** | **Apache-2.0** | 2026-11-27 | pub-sub HTTP self-hosted; licencia verificada |
+| [`caronc/apprise`](https://github.com/caronc/apprise) | **17.913** | **BSD-2-Clause** | **2026-11-30** | una API para ~100 servicios de notificación; licencia verificada |
+| [`novuhq/novu`](https://github.com/novuhq/novu) | 40.440 | **NO VERIFICADA** (`NOASSERTION`) | 2026-11-30 | el más grande del plano; **resolver LICENSE antes de adoptar** |
+| [`gotify/server`](https://github.com/gotify/server) | 16.243 | **NO VERIFICADA** (`NOASSERTION`) | 2026-11-29 | idem |
+| [`dodopayments/chimely`](https://github.com/dodopayments/chimely) | 49 | AGPL-3.0 | 2026-11-29 | **AGPL: contaminante para producto cliente** |
+
+**Por qué la receta usa `ntfy` y `apprise` y no las más grandes:** son las dos con SPDX limpio y
+verificado. No son mejores por diseño; son las únicas cuya licencia pude confirmar en esta pasada.
+`curl` a github.com devuelve 403 y WebFetch 503, así que ningún LICENSE fue legible: `NOASSERTION`
+quedó como `NO VERIFICADA` y no se promovió a conjetura.
+
+### Fusión de fuentes y datos de conflicto
+
+| Repo | ★ | Licencia | Push | Nota |
+|---|---|---|---|---|
+| [`Alevsk/respondent-community`](https://github.com/Alevsk/respondent-community) | 19 | MIT | 2026-09-25 | ingesta de **50+ fuentes públicas vivas**: vuelos, barcos, sismos, incendios, rayos. El mejor punto de partida de fusión OSINT permisiva del plano. |
+| [`RiccardoDominici/IsItSafeToTravel`](https://github.com/RiccardoDominici/IsItSafeToTravel) | 1 | MIT | **2026-11-30** | puntaje diario de seguridad de 248 países desde avisos de gobiernos; chico, nuevo, exactamente on-plane |
+| [`chris-dworschak/acled.api`](https://github.com/chris-dworschak/acled.api) | 10 | **NO VERIFICADA** (`NOASSERTION`) | 2024-10-02 | cliente R del API de ACLED (datos de conflicto). **El propio README advierte que el API del proveedor cambió**; verificar antes de usar. |
+

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -1269,3 +1269,107 @@ esquema nacional del mundo:
 **Regla que este plano impone y que vale para los doce verticales: en un plano cuyos términos son
 palabras corrientes del inglés, un conteo no es una medición hasta que se leen los primeros hits.**
 Acá los conteos sobreestiman la oferta en dos o tres órdenes de magnitud.
+
+## Deber de cuidado — el plano donde la obligación es del empleador y el agente no existe
+
+**Medido el 2026-11-30 (decimosexta pasada).** Este es el primer plano de esta KB en que el
+obligado no es el viajero ni el proveedor, sino **la empresa que manda a alguien de viaje**. El
+deber de cuidado (*duty of care*) es responsabilidad laboral y penal del empleador, y la norma de
+referencia es **ISO 31030:2021, *Travel risk management — Guidance for organizations***.
+
+### El resultado de la medición, antes de cualquier tabla
+
+| Consulta | Resultado |
+|---|---|
+| `ISO 31030` en GitHub | **0 repos** |
+| `duty of care MCP server` | **0 repos** |
+| `travel safety MCP server` | 3, ninguno del plano |
+
+**No hay capa de agentes de deber de cuidado. No es que sea inmadura: no existe.** Se escribe así,
+con el conteo, porque un silencio en este archivo se lee igual que una cobertura.
+
+### Lo único on-plane con licencia, y no es software
+
+| Repo | ★ | Licencia | Push | Qué es realmente |
+|---|---|---|---|---|
+| [`G-BUZZ/travel-risk-management-portfolio`](https://github.com/G-BUZZ/travel-risk-management-portfolio) | 1 | MIT | 2026-06-16 | Portafolio educativo: *briefings* de seguridad, validación de fuentes, criterios de alojamiento. **Markdown, no código.** |
+
+Se registra porque es el techo real del plano, no porque sea adoptable. Los otros 21 hits de
+`traveler tracking safety` son **todos de ≤1★ y sin licencia**: portales de hackathon, proyectos de
+curso y TCCs con blockchain.
+
+### Lo que un agente de este plano sí puede llamar hoy — la capa de señal
+
+No hay agente, pero sí hay **herramientas** permisivas y mantenidas que un agente puede envolver.
+Todas Apache-2.0, todas con push de 2026, verificadas el 2026-11-30:
+
+| Herramienta | ★ | Licencia | Push | Qué devuelve |
+|---|---|---|---|---|
+| [`exxamalte/python-aio-georss-gdacs`](https://github.com/exxamalte/python-aio-georss-gdacs) | 5 | Apache-2.0 | 2026-07-20 | **GDACS** (Comisión Europea): alertas globales de desastre con geometría y severidad |
+| [`exxamalte/python-georss-ingv-centro-nazionale-terremoti-client`](https://github.com/exxamalte/python-georss-ingv-centro-nazionale-terremoti-client) | 48 | Apache-2.0 | 2026-07-21 | sismos de Italia, feed del INGV (EMEA) |
+| [`exxamalte/python-georss-nrcan-earthquakes-client`](https://github.com/exxamalte/python-georss-nrcan-earthquakes-client) | 2 | Apache-2.0 | 2026-07-23 | sismos de Canadá, Natural Resources Canada (North America) |
+| [`exxamalte/python-georss-qld-bushfire-alert-client`](https://github.com/exxamalte/python-georss-qld-bushfire-alert-client) | 0 | Apache-2.0 | 2026-07-20 | incendios de Queensland (APAC) |
+| [`exxamalte/python-georss-wa-dfes-client`](https://github.com/exxamalte/python-georss-wa-dfes-client) | 0 | Apache-2.0 | 2026-07-26 | emergencias de Western Australia (APAC) |
+| [`Alevsk/respondent-community`](https://github.com/Alevsk/respondent-community) | 19 | MIT | 2026-09-25 | fusión de **50+ fuentes públicas vivas**: vuelos, barcos, sismos, incendios, rayos |
+| [`RiccardoDominici/IsItSafeToTravel`](https://github.com/RiccardoDominici/IsItSafeToTravel) | 1 | MIT | **2026-11-30** | puntaje diario de seguridad de **248 países** derivado de avisos de gobiernos |
+| [`alphagov/travel-advice-publisher`](https://github.com/alphagov/travel-advice-publisher) | 8 | MIT | 2026-11-27 | avisos de viaje del FCDO británico; único publicador estatal de la flota |
+| [`infoBMKG/data-cap`](https://github.com/infoBMKG/data-cap) | 15 | MIT | 2025-10-13 | alertas CAP de la agencia meteorológica de Indonesia (APAC) |
+
+### ⚠️ Trampas medidas en este plano
+
+**1. El repo más on-plane del plano está archivado y sin licencia.**
+[`kevle1/smartraveller-api`](https://github.com/kevle1/smartraveller-api) (6★, **sin licencia**,
+push 2026-03-05, **ARCHIVADO**) envolvía los avisos del **DFAT australiano** — el Estado con el
+deber extraterritorial más explícito que medimos. Archivado y sin licencia: **inutilizable**, por
+las dos razones a la vez.
+
+**2. Las dos librerías CAP con más estrellas están archivadas.**
+[`google/cap-library`](https://github.com/google/cap-library) (88★, Apache-2.0, **ARCHIVADA**) e
+[`IBM/cap`](https://github.com/IBM/cap) (21★, Apache-2.0, **ARCHIVADA**). La única con
+mantenimiento real, [`kelvinn/capparselib`](https://github.com/kelvinn/capparselib) (30★, push
+2026-11-28), tiene licencia **NO VERIFICADA**.
+
+**3. `NOASSERTION` no es permisivo.** Cuatro repos del plano (`novuhq/novu`, `gotify/server`,
+`kelvinn/capparselib`, `chris-dworschak/acled.api`) devuelven `NOASSERTION` en la API de GitHub.
+**No pude leer sus LICENSE**: `curl` a github.com da 403 y WebFetch da 503 en esta sesión. Quedan
+escritos **NO VERIFICADOS**, nunca como MIT.
+
+**4. El avisor estatal de EE.UU. no tiene licencia.**
+[`Aureum01/StateGovTravelAdvisory`](https://github.com/Aureum01/StateGovTravelAdvisory) (1★, **sin
+licencia**, 2025-09-09) expone los avisos del Departamento de Estado en forma legible por máquina.
+Sin licencia no se puede adoptar; **el dato de origen es público y se puede consumir directo.**
+
+### La regla de diseño de este plano, y es la más fuerte que escribimos
+
+**El agente no puede ser quien decide rastrear.** En todos los planos anteriores la pregunta era
+qué puede *ejecutar* el agente. Acá es al revés: la recolección de ubicación debe estar
+**condicionada por el estado del viaje, no por el juicio del modelo**. Un agente que «decide»
+consultar la ubicación de un empleado porque le parece pertinente es, en EMEA, un incidente de
+protección de datos.
+
+Tres consecuencias concretas de diseño:
+
+1. **La ubicación se recoge por ventana de viaje, no por sesión de agente.** El *gate* es
+   determinístico: hay viaje aprobado y vigente, o no se consulta. El modelo no participa de esa
+   decisión.
+2. **El acceso a ubicación en vivo es de la función de seguridad, no de la jefatura directa.** Es
+   un requisito de proporcionalidad, y además evita que el deber de cuidado se convierta en
+   control de desempeño.
+3. **La salida del sistema es un expediente, no un mapa.** Lo que protege a la empresa ante un
+   tribunal no es haber visto el punto en el mapa: es poder probar qué sabía, cuándo, y qué hizo.
+   El entregable es el registro, y por eso el patrón de composición de este plano produce un log
+   append-only y no un tablero.
+
+### Las búsquedas de este plano que devolvieron cero o casi, escritas
+
+- `ISO 31030` → **0**
+- `duty of care MCP server` → **0**
+- `sismologia API cliente` → **0**
+- `SSN sismos Mexico API` → **0**
+- `lone worker safety app` → 2 (un prototipo de 2016, un demo «build only»)
+- `reliefweb humanitarian API` → 2, y **los dos son tableros de búsqueda de empleo**, no de riesgo
+- `travel safety MCP server` → 3, ninguno del plano
+- `SENAPRED Chile alerta` → 3, **los tres de 0★**
+- `defesa civil alerta API` → 2, ninguno es librería
+- `mass notification emergency` → 7, el primero por estrellas es un índice de criminalidad de 2022
+

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -699,3 +699,73 @@ La custodia **no se compra como software**: se compra como **cuenta bancaria seg
 membresía de fondo**. Lo que Globant construye es la *proyección regulatoria* encima de un libro
 permisivo — qué parte del saldo está protegida, por qué esquema, y con qué reloj. Ver el hallazgo
 principal en `intel/trends.md`.
+
+## Deber de cuidado — plataformas reales que pueden alojar el expediente (2026-11-30)
+
+**Decimosexta pasada.** El mercado comercial de este plano está consolidado y es caro: International
+SOS, Crisis24 (GardaWorld), Everbridge, Healix, Riskline, Northcott Global Solutions. Ninguno es
+open source. La pregunta útil para la práctica no es «¿hay un competidor open source de
+International SOS?» — no lo hay — sino **«¿sobre qué sistema real se construye el expediente de
+deber de cuidado sin partir de cero?»**. Esto es lo que existe, medido el 2026-11-30.
+
+### El sustrato de ubicación: Traccar
+
+| Plataforma | ★ | Licencia | Push | Qué resuelve |
+|---|---|---|---|---|
+| [`traccar/traccar`](https://github.com/traccar/traccar) | **8.213** | **Apache-2.0** | 2026-11-29 | Plataforma de rastreo GPS madura: >200 protocolos de dispositivo, geocercas, eventos, API REST, notificaciones |
+
+**Es el hallazgo de verticales de la pasada.** Traccar es a este plano lo que Odoo es a ERP: un
+sistema real, mantenido, **Apache-2.0**, que ya resuelve la parte aburrida y difícil —ingesta de
+posiciones, geocercas, eventos, retención— y sobre el que se customiza. Nació para flotas, no para
+viajeros corporativos, y esa diferencia es exactamente el trabajo de customización:
+
+- **Lo que ya trae y sirve igual:** geocercas (¿el viajero entró en una zona de alerta?), eventos y
+  notificaciones, API REST, retención configurable, multiusuario con permisos.
+- **Lo que hay que construir encima:** el *gate* por ventana de viaje (Traccar asume que un
+  dispositivo se rastrea siempre; un viajero **no**), la separación entre acceso de seguridad y
+  acceso de jefatura, y el expediente append-only.
+- **⚠️ La advertencia que hay que dar al cliente de entrada:** Traccar rastrea **dispositivos**.
+  Montarlo sobre teléfonos de empleados sin el *gate* de viaje y sin DPIA convierte una obligación
+  de seguridad en un sistema de vigilancia laboral. La customización no es un detalle: es el
+  control de legalidad.
+
+### Gestión de crisis y coordinación humanitaria
+
+| Plataforma | ★ | Licencia | Push | Nota |
+|---|---|---|---|---|
+| [`sahana/eden`](https://github.com/sahana/eden) | 37 | **MIT** | 2026-11-27 | **Sahana Eden**: plataforma de gestión de desastres de linaje humanitario (personas, organizaciones, inventarios, incidentes). MIT y **viva**. Pocas estrellas, mucho dominio. |
+| [`ushahidi/platform`](https://github.com/ushahidi/platform) | 735 | **NO VERIFICADA** (`NOASSERTION`) | 2026-11-27 | **Ushahidi**: mapeo de crisis por reportes de la gente. Referencia histórica del sector. Licencia no legible esta pasada. |
+| [`nocomp/scribe`](https://github.com/nocomp/scribe) | 38 | AGPL-3.0 | 2026-11-22 | Gestión de crisis hospitalaria multi-sitio y multi-idioma. **AGPL: contaminante para producto cliente.** |
+| [`CodeSchool-LK/relief-connect`](https://github.com/CodeSchool-LK/relief-connect) | 10 | MIT | 2025-12-03 | Coordinación de ayuda: necesidades, voluntarios, donantes. Chico pero MIT. |
+
+**Sahana Eden es la pieza subestimada.** 37★ engaña: es un sistema con modelo de datos de respuesta
+a desastres de años de uso real, con licencia MIT y push de hace tres días. Para un cliente que
+necesita el lado «qué hacemos cuando pasa» del deber de cuidado —no el lado «dónde está la
+gente»— es un punto de partida mejor que cualquier cosa escrita desde cero.
+
+### Donde vive el viaje aprobado: HR/ERP
+
+El *gate* de este plano («¿hay viaje aprobado y vigente?») vive en el sistema de RRHH o de gastos,
+no en la plataforma de riesgo. Los sustratos reales, todos verificados hoy:
+
+| Plataforma | ★ | Licencia | Push | Nota |
+|---|---|---|---|---|
+| [`odoo/odoo`](https://github.com/odoo/odoo) | **56.205** | **NO VERIFICADA** (`NOASSERTION`) | 2026-11-30 | ERP de referencia; módulos de RRHH y gastos. La API reporta `NOASSERTION` por el modelo de ediciones (Community vs Enterprise): **confirmar la licencia de la edición exacta antes de cotizar**. |
+| [`frappe/erpnext`](https://github.com/frappe/erpnext) | **41.746** | GPL-3.0 | 2026-11-30 | ERP completo. **GPL-3.0: copyleft**, decide arquitectura — integrar por API, no enlazar. |
+| [`frappe/hrms`](https://github.com/frappe/hrms) | 9.137 | GPL-3.0 | 2026-11-29 | RRHH sobre Frappe: empleados, ausencias, gastos. Misma consideración de copyleft. |
+
+**La consecuencia de licencias, dicha una vez:** los tres sustratos de RRHH/ERP son copyleft o
+inciertos, y los dos sustratos específicos del plano (**Traccar**, Apache-2.0; **Sahana Eden**, MIT)
+son permisivos. **La arquitectura defendible, entonces, es poner la lógica propia en el lado
+permisivo y hablarle al ERP por API** — nunca al revés. Es la misma conclusión a la que llegó el
+plano del comprobante, por el mismo motivo.
+
+### ⚠️ Una trampa de medición de esta sección
+
+`GPS tracking server platform` → 24 repos, y **los seis primeros por estrellas son repositorios de
+propaganda política en chino** (3.385★, 399★, 221★…), sin ninguna relación con rastreo GPS. Traccar
+—la respuesta correcta y obvia— **no aparece en esa consulta**; hubo que buscarlo por nombre.
+**La regla de la pasada 15 se confirma otra vez, y en su forma más cara: un conteo no es una
+medición hasta leer los primeros hits, y la ausencia de la respuesta correcta en una búsqueda por
+palabras no es evidencia de que no exista.**
+

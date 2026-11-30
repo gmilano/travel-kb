@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -10,6 +10,89 @@ updated: 2026-11-29
 > Este archivo sigue **repos de infraestructura y plataforma**. Para agentes y skills ver
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
+
+## 2026-11-30 — decimosexta pasada (plano del deber de cuidado: la infraestructura de aviso está madura, la de viaje no existe)
+
+Este archivo sigue **repos de infraestructura**; los agentes y MCP de esta misma pasada están en
+`agents/trending.md`. En este plano la división importa más que nunca, porque el resultado de la
+pasada es precisamente que **la capa de agente está vacía y la de infraestructura está madura.**
+
+### Lo trending de verdad: notificación, y es la pieza mejor mantenida del plano
+
+Las tres piezas con push de esta misma semana, medidas hoy:
+
+| Repo | ★ | Licencia | Push | Nota |
+|---|---|---|---|---|
+| [`binwiederhier/ntfy`](https://github.com/binwiederhier/ntfy) | **35.824** | **Apache-2.0** | 2026-11-27 | Pub-sub de notificaciones HTTP, self-hosted. Licencia limpia y verificada. |
+| [`caronc/apprise`](https://github.com/caronc/apprise) | **17.913** | **BSD-2-Clause** | **2026-11-30** | Una API para ~100 servicios de notificación. Push de hoy. Licencia limpia y verificada. |
+| [`dodopayments/chimely`](https://github.com/dodopayments/chimely) | 49 | AGPL-3.0 | 2026-11-29 | Bandeja de notificación in-app, un binario Rust + Postgres. Nuevo. **AGPL: contaminante para producto cliente.** |
+
+| Repo | ★ | API dice | Push | Por qué NO entra en la receta |
+|---|---|---|---|---|
+| [`novuhq/novu`](https://github.com/novuhq/novu) | 40.440 | `NOASSERTION` | 2026-11-30 | Licencia **NO VERIFICADA** esta pasada (ver abajo). Es el repo más grande del plano y queda afuera por eso. |
+| [`gotify/server`](https://github.com/gotify/server) | 16.243 | `NOASSERTION` | 2026-11-29 | Licencia **NO VERIFICADA** esta pasada. |
+
+**Por qué quedaron afuera las dos más grandes:** no pude leer sus LICENSE. `curl -sI` a github.com
+devuelve **403** y WebFetch devuelve **503** — los dos caminos de egreso a github.com están cerrados
+en esta sesión. `NOASSERTION` en la API significa «hay licencia y el clasificador no la mapeó a un
+SPDX», **no** «permisiva». Se registran como NO VERIFICADAS, no como MIT. **Resolver el LICENSE
+antes de adoptarlas** es una tarea de media hora para quien tenga acceso directo a github.com, y
+hasta que alguien la haga, la receta usa `ntfy` o `apprise`, que sí están verificadas.
+
+### CAP (Common Alerting Protocol): el estándar está vivo, las librerías grandes están archivadas
+
+CAP es el estándar OASIS con el que los Estados emiten alertas de emergencia, y es el formato
+natural al que normalizar cualquier señal de riesgo de este plano. El problema es el mantenimiento:
+
+| Repo | ★ | Licencia | Push | Estado |
+|---|---|---|---|---|
+| [`google/cap-library`](https://github.com/google/cap-library) | 88 | Apache-2.0 | 2019-09-23 | **ARCHIVADO** |
+| [`morrissimo/NWS-CAP-parser`](https://github.com/morrissimo/NWS-CAP-parser) | 31 | MIT | **2012-11-05** | vivo nominalmente, muerto de hecho (14 años) |
+| [`kelvinn/capparselib`](https://github.com/kelvinn/capparselib) | 30 | `NOASSERTION` | **2026-11-28** | **el único con mantenimiento real**, licencia NO VERIFICADA |
+| [`farrel/RCAP`](https://github.com/farrel/RCAP) | 26 | sin licencia | 2020-12-27 | Ruby, sin licencia |
+| [`AT-backbone/Cap-PHP-library`](https://github.com/AT-backbone/Cap-PHP-library) | 22 | GPL-2.0 | 2021-03-30 | GPL |
+| [`IBM/cap`](https://github.com/IBM/cap) | 21 | Apache-2.0 | 2019-04-29 | **ARCHIVADO** |
+| [`infoBMKG/data-cap`](https://github.com/infoBMKG/data-cap) | 15 | MIT | 2025-10-13 | datos CAP de la agencia meteorológica de Indonesia (APAC) |
+
+**La lectura honesta de esta tabla:** de siete implementaciones de CAP, dos están archivadas, una
+tiene catorce años, una es GPL, una no tiene licencia, y **la única mantenida tiene licencia sin
+verificar**. Para un cliente que necesita CAP en producción, la recomendación defendible hoy es
+**parsear el esquema XML de CAP directamente contra la especificación OASIS** — es un formato
+estable y documentado — en vez de heredar una dependencia archivada. Es más trabajo y es menos
+riesgo.
+
+### La familia de clientes de feeds oficiales — el hallazgo fundacional de la pasada
+
+Una familia completa, un autor, **Apache-2.0 en los trece repos**, todos con push de mediados de
+2026. Está detallada en `repos/foundations.md`; acá va sólo lo trending y el hueco:
+
+- **Vivos y permisivos:** INGV Italia (48★), **GDACS de la Comisión Europea** (5★), NRCan Canadá
+  (2★), IGN Sismología España, Queensland Bushfire, WA DFES, y las bases genéricas GeoRSS/GeoJSON
+  sync y async.
+- **Archivado, y hay que decirlo:**
+  [`exxamalte/python-georss-tfs-incidents-client`](https://github.com/exxamalte/python-georss-tfs-incidents-client)
+  (Tasmania Fire Service, Apache-2.0, **ARCHIVADO**, último push 2025-11-01).
+- **El hueco:** **cero miembros de LATAM.** Cuatro consultas lo confirman —
+  `sismologia API cliente` → 0, `SSN sismos Mexico API` → 0, `SENAPRED Chile alerta` → 3 (los tres
+  de 0★), `defesa civil alerta API` → 2 (ninguno es librería). El miembro LATAM de una familia
+  Apache-2.0 ya existente es el aporte más barato y más defendible de todo el plano.
+
+### Lo que el conteo de este plano enseña, al revés de las pasadas anteriores
+
+En custodia, tripulación y equipaje el conteo **sobreestimaba** la oferta porque los términos eran
+palabras corrientes. Acá los conteos son chicos *y* los hits son basura, y las dos señales
+coinciden: `ISO 31030` → **0 repos**, `duty of care MCP server` → **0 repos**,
+`lone worker safety app` → 2, `mass notification emergency` → 7 (el primero por estrellas es un
+repo de índice de criminalidad de 2022), `reliefweb humanitarian API` → 2 (los dos son tableros de
+búsqueda de empleo, no de riesgo), `panic button SOS app` → 17 (todos apps personales, ninguno
+corporativo).
+
+**La excepción instructiva:** `notification infrastructure open source` → 43, y el **primer hit por
+estrellas es `terramate-io/terramate` (3.648★, MPL-2.0), que es orquestación de IaC**, seguido por
+`Sfedfcv/redesigned-pancake` (284★), que es **una página de documentación de GitHub scrapeada a un
+README**. Y `conflict event data` → 252, encabezado por un SDK de robótica de competencia escolar y
+por el mismo *redesigned-pancake*. **La regla de la pasada 15 se sostiene: en un plano cuyos
+términos son palabras corrientes, un conteo no es una medición hasta leer los primeros hits.**
 
 ## 2026-11-29 — decimoquinta pasada (plano de la custodia: 6 de 6 motores permisivos contra 3 de 3 aplicaciones copyleft)
 

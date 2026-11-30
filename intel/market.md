@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -262,6 +262,41 @@ Software, Hexaware, SITA, Merlot Aero. **Despliegue con nombre y fecha:** **Kore
 `iFlight` de **IBS Software** en **marzo de 2026**, descrito como *cloud-native* y con IA, integrando
 operaciones de vuelo y gestión de tripulación de pilotos y cabina.
 
+
+### El deber de cuidado, la cifra que ordena el decimosexto plano (2026-11-30)
+
+**La cifra es cero, y es la más limpia que medimos en dieciséis pasadas.**
+
+| Medición | Valor |
+|---|---|
+| Implementaciones públicas de **ISO 31030:2021** en GitHub | **0** |
+| Servidores MCP de deber de cuidado | **0** |
+| Repos on-plane con licencia permisiva y mantenimiento | **1**, y es un portafolio en Markdown |
+| Miembros **LATAM** de la familia Apache-2.0 de feeds oficiales de peligro | **0** |
+
+**Por qué esta cifra ordena el plano, y por qué es distinta de los ceros anteriores.** En custodia,
+accesibilidad y emisiones el cero venía acompañado de conteos inflados: los términos eran palabras
+corrientes del inglés y había que leer los hits para descubrir que no había nada. Acá **las dos
+mediciones coinciden**: los conteos son chicos (`ISO 31030` → 0; `lone worker safety app` → 2;
+`travel risk management` → 44 encabezado por un repo de *pathfinding* con aprendizaje por refuerzo)
+**y** los hits son basura (los 22 de `traveler tracking safety` son todos de ≤1★ y sin licencia).
+Cuando el conteo y la lectura dicen lo mismo, el vacío es un hecho y no una sospecha.
+
+**El mercado comercial, en cambio, está consolidado y es caro:** International SOS, Crisis24
+(GardaWorld), Everbridge, Healix, Riskline, Northcott Global Solutions. Suites cerradas, no
+auditables, no extensibles. **La asimetría entre un mercado consolidado y un ecosistema abierto
+vacío es, en sí, la oportunidad** — y es la primera vez en esta KB que esa asimetría aparece tan
+marcada en un plano cuya obligación es *legal* y no comercial.
+
+**El dato de contexto que completa la cifra:** mientras este plano tiene cero agentes, **la mitad de
+los viajeros de EMEA planifica con AI** y **79% de las empresas de viaje de APAC dice usar AI**. La
+AI del vertical se fue a la demanda y no a la obligación. Es el mismo patrón que esta KB midió en
+emisiones, accesibilidad y reseña: **donde la obligación se paga con un cálculo y no con una compra,
+el código no apareció.**
+
+⚠️ **No hay cifra de tamaño de mercado de *travel risk management* en esta sección a propósito.** Las
+que circulan vienen de los mismos proveedores que venden el servicio, y esta KB ya se quemó
+arrastrando proyecciones de agregador. Si un cliente la pide, se la busca con la fuente a la vista.
 
 ## Opportunities by region
 
@@ -785,6 +820,30 @@ trabaja. Es una regla de negocio que hoy no está en ningún motor.
 de **guías de proveedores y blogs de host agencies**, no del texto de las agencias. No leímos el
 AG de California, FDACS, el DCCA de Hawái, el DOL de Washington, ni TICO ni la OPC directamente.
 Los montos de fianza y las tasas cambian. **Verificar en la agencia antes de configurar nada.**
+
+*Agregado el 2026-11-30 — decimosexta pasada, plano del deber de cuidado:*
+- **El régimen más difuso de las cuatro regiones, y por eso el que más depende de la prueba.** No
+  hay estatuto federal de deber de cuidado en viaje: la obligación se arma con el **deber general
+  de OSHA**, el seguro de accidentes de trabajo y la responsabilidad civil por negligencia. **No
+  hay un texto que decir al cliente «esto es lo que hay que cumplir»** — hay que construir el
+  argumento de diligencia. Consecuencia directa de venta: **el expediente auditable vale más en
+  North America que en ninguna otra región**, porque es lo único que prueba pasos razonables.
+- **Código disponible y colocado:** [`exxamalte/python-georss-nrcan-earthquakes-client`](https://github.com/exxamalte/python-georss-nrcan-earthquakes-client)
+  (Apache-2.0, sismos de Natural Resources Canada) es el miembro NA de la familia de feeds
+  oficiales.
+- **⚠️ El avisor estatal de EE.UU. no es adoptable:**
+  [`Aureum01/StateGovTravelAdvisory`](https://github.com/Aureum01/StateGovTravelAdvisory) (1★,
+  push 2025-09-09) expone los avisos del Departamento de Estado en forma legible por máquina **pero
+  no tiene licencia**. El dato de origen es público: consumirlo directo, no heredar el repo.
+- **Contexto de adopción que ya estaba y ahora se cruza con este plano:** *[contenido de proveedor]*
+  Deloitte reporta que el uso de AI generativa en planificación de viaje **se triplicó entre 2023 y
+  2025**; Oliver Wyman (abr-2026) aporta el contrapeso: **sólo 7% dejaría que un asistente de AI
+  resuelva todo** y le notifique. Para el plano del deber de cuidado el contrapeso es la cifra
+  útil: **la delegación total no es el producto; el respaldo verificable sí.**
+- **Regulación de AI, sin novedad para este plano:** el empuje federal de 2026 (recomendaciones
+  legislativas para un marco nacional, mar-2026) no toca deber de cuidado. Se registra para que
+  nadie lo cite como si lo hiciera.
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -1494,6 +1553,42 @@ después.
 **No examinado, y se dice:** Dinamarca (Rejsegarantifonden), Países Bajos (SGR), Irlanda, España
 y Francia tienen esquemas propios maduros que **no** investigamos en esta pasada más allá de
 confirmar que **no publican código** (0 repos cada uno).
+
+*Agregado el 2026-11-30 — decimosexta pasada, plano del deber de cuidado:*
+- **Es la región donde este plano se vende solo, porque la obligación es penal.** La *Corporate
+  Manslaughter and Corporate Homicide Act 2007* del Reino Unido requiere deber de cuidado,
+  **incumplimiento grave** y que **la gestión por la alta dirección** haya sido causa. El umbral es
+  alto y reservado a las fallas más serias — y, dato decisivo para una propuesta, **no hay guía
+  oficial del gobierno sobre cómo se aplica a muertes de viajeros de negocio**. Tampoco aplica sólo
+  a viaje internacional: hay ejemplos domésticos de muerte en ruta. *[las fuentes de aplicación a
+  viaje son comentario de proveedores y asesores, no jurisprudencia.]*
+- **La tensión central del plano es acá un requisito de arquitectura, no una opinión.** Cumplir pide
+  saber dónde está la gente; el GDPR limita cómo. Lo consistente en las fuentes: el deber **no
+  exige GPS continuo**, sino saber dónde están, evaluar riesgo y tener plan; la base habitual es
+  **interés legítimo (art. 6(1)(f))** con evaluación documentada y **no consentimiento** (débil por
+  asimetría laboral); y **la DPIA del art. 35 es obligatoria** porque el monitoreo sistemático de
+  ubicación de empleados es tratamiento de alto riesgo. **Sin DPIA el proyecto no es desplegable en
+  la UE.**
+- **⚠️ Tres afirmaciones de este plano que NO resisten verificación y no hay que citar:** que la
+  **ICO** «confirma» la licitud del rastreo en viaje de negocio con evaluación documentada (no
+  confirmable contra guía de la ICO); que las **Guidelines 05/2020 del EDPB** fijan reglas de
+  borrado para rastreo de seguridad (esas guías tratan de **consentimiento**); y supuestas «cartas
+  de fiscalización» de OSHA extendiendo deberes a hoteles y transporte (sin fuente, y además es
+  jurisdicción equivocada). **Casi todo el material de este plano es de proveedores que venden
+  rastreo.**
+- **Código disponible y colocado:** los dos miembros EMEA de la familia Apache-2.0 son
+  [`...ingv-centro-nazionale-terremoti-client`](https://github.com/exxamalte/python-georss-ingv-centro-nazionale-terremoti-client)
+  (**48★**, el más estrellado de toda la familia, sismos de Italia) y
+  [`...ign-sismologia-client`](https://github.com/exxamalte/python-georss-ign-sismologia-client)
+  (España). El global, **GDACS**, es de la **Comisión Europea**.
+  [`alphagov/travel-advice-publisher`](https://github.com/alphagov/travel-advice-publisher) (MIT,
+  push 2026-11-27) sigue siendo el único publicador estatal de avisos de la flota.
+- **Contexto de adopción (ya en esta sección, ahora cruzado):** Marriott Bonvoy sobre ~22.000
+  viajeros da **50% de viajeros de EMEA planificando con AI** (26% dos años antes). La **EU AI Act**
+  avanza hacia aplicación plena y la Comisión publicó **«Guidelines on Transparency Obligations for
+  AI Systems» (jul-2026)**. Ninguna de las dos cosas cubre deber de cuidado: **la obligación de este
+  plano es laboral y penal, no de AI.**
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -2076,6 +2171,43 @@ esta pasada.**
 
 **No examinado, y se dice:** Singapur (TASOA), India, China, Corea del Sur, Nueva Zelanda. Cero
 búsquedas. No hay base para afirmar nada sobre esas jurisdicciones.
+
+*Agregado el 2026-11-30 — decimosexta pasada, plano del deber de cuidado:*
+- **Acá está el deber extraterritorial más explícito que medimos en toda la KB, y cambia el alcance
+  técnico del proyecto.** Bajo la *Work Health and Safety Act 2011* de Australia, los deberes del
+  **PCBU** y la **debida diligencia del «officer»** respecto de trabajadores **en el exterior** son,
+  según guía de **Comcare**, **idénticos** a los de trabajadores en el país; el deber alcanza además
+  a **toda otra persona afectada por el trabajo** (la propia guía marca como poco claro hasta dónde
+  llega respecto de la familia acompañante), y los *officers* pueden enfrentar **responsabilidad
+  penal**. El límite territorial real pasa por que exista **conexión suficiente** entre el negocio
+  conducido en Australia y la actividad del empleado afuera.
+  **Consecuencia de diseño, directa:** para un cliente australiano **el sistema debe ser global
+  desde el día uno**, no desplegarse país por país. *[la guía de Comcare citada es de 2015 —
+  verificar texto vigente y diferencias estatales (Victoria y WA no estaban en el modelo) antes de
+  cotizar.]*
+- **Código disponible y colocado, y es la región mejor servida después de EMEA:**
+  [`...qld-bushfire-alert-client`](https://github.com/exxamalte/python-georss-qld-bushfire-alert-client)
+  (incendios de Queensland) y [`...wa-dfes-client`](https://github.com/exxamalte/python-georss-wa-dfes-client)
+  (bomberos y emergencias de Western Australia), ambos **Apache-2.0** y con push de julio-2026; más
+  [`infoBMKG/data-cap`](https://github.com/infoBMKG/data-cap) (MIT), alertas **CAP** de la agencia
+  meteorológica de Indonesia.
+- **⚠️ Dos bajas que hay que saber antes de prometer cobertura APAC:**
+  [`exxamalte/python-georss-tfs-incidents-client`](https://github.com/exxamalte/python-georss-tfs-incidents-client)
+  (Tasmania Fire Service) está **ARCHIVADO**; y
+  [`kevle1/smartraveller-api`](https://github.com/kevle1/smartraveller-api) —que envolvía los avisos
+  del **DFAT australiano**, o sea el Estado con el deber más explícito— está **ARCHIVADO y sin
+  licencia**. **Era el repo más on-plane de todo el plano y es inutilizable por las dos razones a la
+  vez.**
+- **Regulación de AI, que es real pero de otro eje:** la ley integral de AI de **Vietnam** rige desde
+  el **1-mar-2026**; la **AI Basic Act** de **Corea del Sur** está activa. Ninguna de las dos es de
+  deber de cuidado — se registran para no confundir ejes. En competencia, el regulador chino
+  sancionó a **Trip.com Group** por infracción antimonopolio *[monto reportado ~US$763M, fuente
+  única]*.
+- **Contexto de adopción:** Booking.com da **64% de viajeros APAC usando AI** al planificar o en
+  viaje; Expedia reporta **79% de las empresas de viaje de la región usando AI hoy y 97% con
+  intención**. *[encuestas de proveedores con metodologías distintas: usar como dirección, no como
+  magnitud.]* **El contraste con los 0 agentes de este plano es el argumento de venta.**
+
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -2733,6 +2865,46 @@ la Secretaría de Turismo y del registro de agencias directamente.
 
 **México, Chile, Colombia, Perú: NO BUSCADO en esta pasada.** No hay base para afirmar nada. Se
 nombra para que la próxima pasada sepa que es terreno virgen y no lo cuente como cubierto.
+
+*Agregado el 2026-11-30 — decimosexta pasada, plano del deber de cuidado:*
+- **LATAM es la única región con una obligación *nueva* y fechada en este plano, y no es de
+  seguridad física: es psicosocial.** La **NR-1** de Brasil obliga a incorporar **riesgos
+  psicosociales** al **PGR** y tratarlos como cualquier otro riesgo ocupacional —identificarlos en
+  el inventario de riesgo y fijar plan de acción con seguimiento—, con **fiscalización plena desde
+  el 26-may-2026** (postergada desde 2025), multas por el régimen de la **NR-28**, y alcance a
+  **remoto, híbrido y teletrabajo**. Micro y pequeñas empresas de grados de riesgo 1 y 2 quedan
+  exentas del PGR pero **deben conservar la AEP** (avaliação ergonômica preliminar).
+  **Consecuencia de diseño, concreta y distinta de las otras tres regiones:** el expediente de deber
+  de cuidado de un cliente brasileño **debe registrar carga de viaje** —nocturnidad, husos
+  horarios, días consecutivos fuera de casa— **y no sólo peligro físico del destino.**
+- ⚠️ **Conflicto de fuentes sin resolver, y hay que decirlo antes de asesorar.** Una fuente reporta
+  que el ministro **André Mendonça suspendió el efecto penal** de las disposiciones psicosociales de
+  la NR-1 el **25-jun-2026**, inicialmente por 90 días. **No hay segunda fuente**, la propia página
+  tiene fechas internas inconsistentes, y si la ventana de 90 días corrió, habría vencido hacia
+  fines de septiembre de 2026. **El estado al 30-nov-2026 queda SIN CONFIRMAR: verificar con el STF
+  o con abogacía local antes de asesorar a un cliente.** La obligación de registro en el PGR no
+  depende de esa suspensión; el efecto sancionatorio sí.
+- **El hueco de código de la región, medido con cuatro consultas y no con una.** La familia
+  Apache-2.0 de clientes de feeds oficiales de peligro cubre EMEA, North America y APAC y **no tiene
+  un solo miembro de LATAM**: `sismologia API cliente` → **0**; `SSN sismos Mexico API` → **0**;
+  `SENAPRED Chile alerta` → 3, **los tres de 0★** (sólo
+  [`fabianodin23-lab/senapred-monitor`](https://github.com/fabianodin23-lab/senapred-monitor) tiene
+  licencia, MIT); `defesa civil alerta API` → 2, **ninguno es librería**.
+  **Chile, México y Brasil publican alertas oficiales (SENAPRED, SSN, Defesa Civil) y nadie las
+  envolvió en una librería mantenida.** Escribir el miembro LATAM de una familia que ya existe es
+  **el aporte más barato y más defendible de todo el plano**: se contribuye a *upstream*, se hereda
+  el idioma y los tests de doce repos hermanos, y no se mantiene un fork. Es además el tipo de
+  aporte que se muestra en una propuesta.
+- **Contexto de adopción:** *[estudio patrocinado por Booking.com]* LATAM lidera el mundo en
+  familiaridad con AI, con **89%** de respondentes declarando conocer la AI y su funcionamiento;
+  *[estimación de vendor]* MarketsandMarkets proyecta el mercado regional de AI en turismo de
+  ~US$93,7M (2024) a ~US$372,6M (2029). Del lado del Estado, **MINCETUR y PROMPERÚ** integraron un
+  asistente de viaje con AI en **Peru.travel**, y Chile tiene app estatal con asistente y
+  geolocalización. **El patrón que esta KB ya registró se mantiene: en LATAM la compra estatal llega
+  antes que la privada** — y es la puerta de entrada también para este plano.
+- ⚠️ **Sigue sin aparecer regulación de AI específica de travel en la región**, y las búsquedas de
+  este plano tampoco la encontraron. Se escribe para que el silencio no se lea como cobertura.
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,

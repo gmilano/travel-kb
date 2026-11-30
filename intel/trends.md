@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -1424,3 +1424,97 @@ no fue aprobado.
 Vale como advertencia de producto para los doce verticales: **un número de registro verificable
 prueba existencia, no solvencia.** La pasada 13 (unidad regulada) construyó mucho sobre el número
 de registro; este plano marca su límite exacto.
+
+## El deber de cuidado — la obligación que crece mientras la herramienta no llega (2026-11-30)
+
+**Decimosexta pasada.** La tendencia de este plano no es de adopción de tecnología: es de
+**endurecimiento regulatorio sobre el empleador**, con una capa de software que no apareció.
+
+### 1. La norma existe, es de 2021, y no tiene implementaciones
+
+**ISO 31030:2021 — *Travel risk management — Guidance for organizations*** es la referencia
+mundial. Cinco años después de publicada:
+
+- `ISO 31030` en GitHub → **0 repositorios.**
+- `duty of care MCP server` → **0 repositorios.**
+
+**No es certificable, y conviene saberlo antes de que lo diga un cliente.** ISO 31030 es una norma
+de *guía*, no de requisitos: **no existe un esquema de certificación**, y quien se anuncia
+«ISO 31030 certified» está diciendo algo que no existe. *[fuente única, discutida]* una consultora
+afirma que partes de la norma avanzaron hacia certificación; no pude confirmarlo en ninguna otra
+fuente y queda marcado como no verificado.
+
+**Lo que sí hace la norma es fijar el estándar de «paso razonable».** *[contenido de proveedor]*
+varias fuentes comerciales sostienen que aseguradoras, abogacía interna y tribunales tratan el
+alineamiento con ISO 31030 como evidencia de diligencia; ninguna cita un caso. Se registra como
+afirmación de la industria, no como hecho jurídico. **Y la adopción, incluso según los proveedores
+que la venden, es desigual: la mayoría de las organizaciones todavía no la cumple.**
+
+### 2. La tendencia fuerte: la obligación llega por derecho laboral, no por derecho de AI
+
+Mientras la industria discute el AI Act, la obligación de este plano ya es vinculante y viene de
+otro lado. Los cuatro regímenes, cada uno en su región:
+
+- **APAC — el deber extraterritorial más explícito que medimos.** Bajo la *Work Health and Safety
+  Act 2011* de Australia, los deberes del **PCBU** y la **debida diligencia del «officer»** sobre
+  trabajadores en el exterior son, según guía de **Comcare**, *idénticos* a los de trabajadores en
+  el país. El deber alcanza además a **toda otra persona afectada por el trabajo** (la propia guía
+  marca como poco claro hasta dónde llega respecto de la familia que acompaña). *[fuente de 2015 —
+  verificar el texto vigente y las diferencias estatales antes de cotizar.]*
+- **EMEA — responsabilidad penal corporativa.** La *Corporate Manslaughter and Corporate Homicide
+  Act 2007* del Reino Unido exige deber de cuidado, **incumplimiento grave** y que la **gestión por
+  la alta dirección** haya sido causa. El umbral es alto y deliberadamente reservado a las fallas
+  más serias. **No hay guía oficial sobre cómo se aplica a muertes de viajeros de negocio**, y no
+  aplica sólo a viaje internacional: hay ejemplos domésticos de muerte en ruta.
+- **LATAM — riesgo psicosocial como riesgo laboral registrable.** La **NR-1** de Brasil obliga a
+  incorporar **riesgos psicosociales** al **PGR** y tratarlos como cualquier otro riesgo
+  ocupacional: identificarlos en el inventario y fijar plan de acción con seguimiento. Fiscalización
+  plena desde **26-may-2026**, multas por el régimen de la **NR-28**, y alcanza **remoto, híbrido y
+  teletrabajo**. ⚠️ *[conflicto de fuentes, sin resolver]* una fuente reporta que el ministro
+  **André Mendonça suspendió el efecto penal** de las disposiciones psicosociales el **25-jun-2026**
+  por 90 días; no hay segunda fuente y **el estado al 30-nov-2026 queda sin confirmar**. **Verificar
+  con el STF o con abogacía local antes de asesorar.**
+- **North America — sin estatuto específico.** No hay ley federal de deber de cuidado en viaje: la
+  obligación se arma con deber general de OSHA, seguro de accidentes de trabajo y responsabilidad
+  civil por negligencia. Es el régimen más difuso de los cuatro, **y por eso el que más depende de
+  poder probar qué se hizo.**
+
+### 3. La tensión que define el plano: la obligación pide rastrear, la ley de datos lo limita
+
+Es la tendencia más importante y la menos atendida por el software existente. **Cumplir el deber de
+cuidado requiere saber dónde está la gente; hacerlo mal es un incidente de protección de datos.**
+Lo que las fuentes sostienen con consistencia:
+
+- El deber **no exige GPS continuo**: exige saber dónde están las personas, evaluar el riesgo y
+  tener plan de respuesta. La distinción es la clave del diseño.
+- La ubicación es dato personal. El tratamiento es admisible con **fin legítimo y
+  proporcionalidad**, y el camino habitual es **interés legítimo (art. 6(1)(f))** con evaluación de
+  riesgo documentada, **no consentimiento** — que en relación laboral es débil por asimetría de
+  poder.
+- **La DPIA del art. 35 es el requisito concreto.** El monitoreo sistemático de ubicación de
+  empleados cae en la categoría de alto riesgo.
+- Límites de proporcionalidad recurrentes: rastreo **acotado a la duración del viaje y a los
+  lugares del itinerario**; **apagado u opt-in en tiempo personal**; acceso a ubicación en vivo
+  **restringido a seguridad/operaciones, no a la jefatura directa**; y transparencia hacia el
+  empleado.
+
+⚠️ **Advertencia de fuentes, obligatoria antes de cotizar.** Casi todo el material de este plano es
+de **proveedores que venden rastreo**, y varias afirmaciones concretas no se sostienen: una fuente
+dice que la **ICO** «confirma» la licitud del rastreo en viaje de negocio con evaluación
+documentada —no pude confirmarlo contra guía de la ICO—; otra cita las **Guidelines 05/2020 del
+EDPB** para reglas de borrado, cuando esas guías tratan de **consentimiento**; y circulan
+afirmaciones sin fuente sobre «cartas de fiscalización» de OSHA extendiendo deberes a hoteles y
+transporte. **No citar ninguna de las tres sin leer la fuente primaria.** Para decisiones de
+cumplimiento: texto del GDPR, guía del EDPB y de la autoridad nacional (ICO, CNIL…), y derecho
+laboral local.
+
+### 4. La tendencia de contexto: el viajero ya usa AI, el empleador no la usa para protegerlo
+
+Las cifras de adopción de 2026 son altas y están en `intel/market.md` por región. El contraste con
+este plano es el dato: **mitad de los viajeros de EMEA planifica con AI** y **79% de las empresas de
+viaje de APAC dice usar AI**, mientras el plano que protege al viajero corporativo tiene **cero
+agentes y cero implementaciones de su norma de referencia**. La AI del vertical se fue a la demanda
+—planificar, buscar, reservar— y no a la obligación. **Es el mismo patrón que esta KB ya midió en
+emisiones, accesibilidad y reseña: donde la obligación se paga con un cálculo y no con una compra,
+el código no apareció.**
+

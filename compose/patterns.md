@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -2030,3 +2030,115 @@ está levado y **no tiene cobertura** — mientras la interfaz dice «protegido�
 **Por qué es el artefacto más valioso del plano.** Todo lo demás de este plano se compra (fondo,
 fianza, banco). Esto no se puede comprar porque no existe, y es lo que decide si todo lo demás
 aplica.
+
+## Patrón 16 — «Expediente de deber de cuidado»: probar qué se sabía, cuándo, y qué se hizo
+
+**Decimosexta pasada (2026-11-30).** Este patrón resuelve la obligación del **empleador**, no la
+experiencia del viajero. Su entregable no es un mapa en vivo: es un **expediente append-only** que
+demuestra pasos razonables. Lo que protege a la empresa ante un tribunal o una aseguradora no es
+haber visto el punto en la pantalla —es poder probar qué sabía, cuándo lo supo y qué hizo.
+
+**Todas las piezas están verificadas el 2026-11-30** (coincidencia exacta en el índice de
+`search/repositories`, con licencia, push y `archived`). Las de licencia no confirmada **no entran**.
+
+### Arquitectura, en cinco capas
+
+```
+[1] GATE DE VIAJE (determinístico, sin modelo)
+    Odoo / ERPNext / frappe-hrms  --(API)-->  ¿viaje aprobado y vigente?
+                │  NO ─> no se consulta ubicación. Fin. Sin excepción.
+                ▼  SÍ
+[2] UBICACIÓN (acotada a la ventana del viaje)
+    traccar/traccar  (Apache-2.0, 8.213★)
+    + itinerario (PNR/NDC — ver patrones 1 y 11 de esta KB)
+                ▼
+[3] SEÑAL DE RIESGO (feeds oficiales, un solo idioma)
+    exxamalte/python-aio-georss-gdacs        (Apache-2.0)  <- global
+    + miembro regional de la misma familia   (Apache-2.0)
+    + Alevsk/respondent-community (MIT)      <- fusión 50+ fuentes
+    + RiccardoDominici/IsItSafeToTravel (MIT) <- puntaje país
+                ▼  normalizar a CAP (esquema OASIS, parseo propio)
+[4] CORRELACIÓN Y DECISIÓN  (acá sí, y sólo acá, el LLM)
+    ¿esta alerta toca a esta persona en esta ventana?
+    -> clasificar severidad, redactar el aviso, proponer acción
+                ▼
+[5] ALCANCE + EXPEDIENTE
+    binwiederhier/ntfy (Apache-2.0)  o  caronc/apprise (BSD-2-Clause)
+    + log append-only: alerta, a quién tocaba, qué se envió, cuándo, respuesta
+```
+
+### Las piezas, con licencia verificada
+
+| Capa | Repo | Licencia | ★ | Push |
+|---|---|---|---|---|
+| Ubicación | [`traccar/traccar`](https://github.com/traccar/traccar) | **Apache-2.0** | 8.213 | 2026-11-29 |
+| Señal global | [`exxamalte/python-aio-georss-gdacs`](https://github.com/exxamalte/python-aio-georss-gdacs) | **Apache-2.0** | 5 | 2026-07-20 |
+| Señal EMEA | [`exxamalte/python-georss-ingv-centro-nazionale-terremoti-client`](https://github.com/exxamalte/python-georss-ingv-centro-nazionale-terremoti-client) | **Apache-2.0** | 48 | 2026-07-21 |
+| Señal NA | [`exxamalte/python-georss-nrcan-earthquakes-client`](https://github.com/exxamalte/python-georss-nrcan-earthquakes-client) | **Apache-2.0** | 2 | 2026-07-23 |
+| Señal APAC | [`exxamalte/python-georss-qld-bushfire-alert-client`](https://github.com/exxamalte/python-georss-qld-bushfire-alert-client) | **Apache-2.0** | 0 | 2026-07-20 |
+| Fusión | [`Alevsk/respondent-community`](https://github.com/Alevsk/respondent-community) | **MIT** | 19 | 2026-09-25 |
+| Puntaje país | [`RiccardoDominici/IsItSafeToTravel`](https://github.com/RiccardoDominici/IsItSafeToTravel) | **MIT** | 1 | 2026-11-30 |
+| Aviso | [`binwiederhier/ntfy`](https://github.com/binwiederhier/ntfy) | **Apache-2.0** | 35.824 | 2026-11-27 |
+| Aviso (alt.) | [`caronc/apprise`](https://github.com/caronc/apprise) | **BSD-2-Clause** | 17.913 | 2026-11-30 |
+| Respuesta | [`sahana/eden`](https://github.com/sahana/eden) | **MIT** | 37 | 2026-11-27 |
+
+### Lo que este patrón deja afuera a propósito
+
+- **`novuhq/novu` (40.440★) y `gotify/server` (16.243★)** — las dos piezas de notificación más
+  grandes del plano. Licencia **NO VERIFICADA** (`NOASSERTION` en la API; `curl` a github.com da 403
+  y WebFetch 503 en esta sesión, así que no pude leer el LICENSE). **Quedan afuera por no poder
+  confirmarlas, no por ser peores.** Resolver el LICENSE es media hora para quien tenga acceso
+  directo; hasta entonces, `ntfy` y `apprise` hacen el mismo trabajo con SPDX limpio.
+- **`google/cap-library` (88★) e `IBM/cap` (21★)** — **ARCHIVADAS** (2019). No se hereda una
+  dependencia archivada para una función de cumplimiento.
+- **`kelvinn/capparselib`** — la única librería CAP mantenida, pero licencia no verificada. **Por
+  eso el patrón parsea CAP contra el esquema OASIS directamente**: más trabajo, menos riesgo, y CAP
+  es un formato estable y documentado.
+- **`nocomp/scribe` y `dodopayments/chimely`** — **AGPL-3.0**, contaminante para producto de cliente.
+
+### Las cuatro reglas de implementación, y ninguna es opcional
+
+**1. El *gate* es determinístico; el modelo no participa.** La capa [1] es un `if` contra el
+sistema de RRHH: hay viaje aprobado y vigente, o no se consulta ubicación. **Un agente que
+«decide» mirar dónde está un empleado porque le parece pertinente es, en EMEA, un incidente de
+protección de datos.** El LLM entra en la capa [4] y sólo ahí: correlacionar, clasificar, redactar.
+
+**2. Proporcionalidad cableada, no documentada.** Rastreo acotado a la ventana del viaje y a los
+lugares del itinerario; **apagado u opt-in en tiempo personal**; acceso a ubicación en vivo
+**restringido a la función de seguridad, nunca a la jefatura directa** (esto último además evita que
+el deber de cuidado se convierta en control de desempeño). Estas restricciones van en el esquema y
+en los permisos, no en una política en PDF.
+
+**3. DPIA antes de la primera línea de código, en EMEA.** El monitoreo sistemático de ubicación de
+empleados es tratamiento de alto riesgo del **art. 35**; la base habitual es **interés legítimo
+(art. 6(1)(f))** con evaluación documentada, **no consentimiento** (débil por asimetría laboral).
+**Sin DPIA el proyecto no es desplegable en la UE**, y conviene decirlo en la propuesta, no en el
+pase a producción.
+
+**4. El expediente es el producto.** Log **append-only**: cada alerta, a quién tocaba, qué se envió,
+cuándo, y qué respondió la persona. Sin borrado, con sello de tiempo. Es lo que se le muestra a la
+aseguradora, al regulador o al tribunal — y es la razón por la que este patrón produce un registro
+y no un tablero.
+
+### Por qué este patrón se puede vender y el cliente no lo tiene
+
+Porque **no hay con qué comprarlo**: `ISO 31030` → 0 repos, `duty of care MCP server` → 0 repos, y
+los proveedores comerciales (International SOS, Crisis24, Everbridge, Healix) son suites cerradas y
+caras que el cliente no puede auditar ni extender. **El patrón arma, con piezas Apache-2.0 y MIT
+verificadas, el 80% de lo que esas suites cobran** — y produce la pieza que ninguna entrega bien: el
+expediente auditable. La customización que hay que cobrar es la de las reglas 1 a 4, que es
+precisamente donde está el riesgo legal y donde un producto genérico no puede ayudar.
+
+### Variante por región, en una línea cada una
+
+- **EMEA:** empezar por la **DPIA** y por el *gate*; la señal regional es INGV/IGN. El argumento de
+  venta es la *Corporate Manslaughter Act* más GDPR, y el entregable estrella es el expediente.
+- **North America:** el régimen es difuso (OSHA + *workers' comp* + negligencia), así que **el
+  expediente vale más que en ninguna otra región**: es lo único que prueba diligencia. Señal: NRCan.
+- **APAC:** el deber del **PCBU australiano es idéntico en el exterior**, así que el alcance del
+  sistema debe ser global desde el día uno, no por país. Señal: QLD Bushfire, WA DFES, `data-cap`
+  de Indonesia.
+- **LATAM:** la **NR-1** brasileña mete **riesgo psicosocial** en el PGR, así que el expediente debe
+  registrar también carga de viaje (nocturnidad, husos, días consecutivos fuera), no sólo peligro
+  físico. **Y falta el cliente de feed oficial: escribirlo es el aporte más barato del plano.**
+
