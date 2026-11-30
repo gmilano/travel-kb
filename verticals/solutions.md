@@ -769,3 +769,66 @@ propaganda política en chino** (3.385★, 399★, 221★…), sin ninguna relac
 medición hasta leer los primeros hits, y la ausencia de la respuesta correcta en una búsqueda por
 palabras no es evidencia de que no exista.**
 
+
+---
+
+## Liquidación interlineal — el plano sin plataforma, y hay que decirlo en la primera reunión (2026-11-30)
+
+Decimoséptima pasada. Las otras secciones de este archivo nombran una plataforma real
+customizable: QloApps para hotel, Odoo para ERP, Kamra para PMS, Traccar para ubicación. **Este
+plano no tiene una.** No es una omisión de la búsqueda: es la característica del plano.
+
+### Lo que ocupa el lugar de la plataforma son servicios de membresía, no software
+
+| Pieza | Qué es | ¿Software que se instala? | ¿Organización en GitHub? |
+|-------|--------|---------------------------|--------------------------|
+| **SIS** (*Simplified Invoicing and Settlement*) | Capa de facturación entre aerolíneas y socios | **No.** Servicio de IATA; adherirse es **obligatorio** para liquidar por la ICH | **No existe** |
+| **ICH** (IATA Clearing House) | Compensación y neteo; **más de 580** participantes; **66.010 M USD** en 2025 | **No.** Cámara de compensación, con protección ante incumplimiento y quiebra | **No existe** |
+| **ACH** (*Airlines Clearing House*) | La segunda cámara, estadounidense, con la que SIS también interopera | **No** | **No existe** |
+| **BSP** / **ARC** | Liquidación de ventas de agencia: BSP fuera de EE. UU., **ARC sólo en EE. UU.** (y ARC además **acredita**) | **No** | **No existe** |
+
+**La consecuencia comercial, y es la frase para la reunión:** en este plano no se customiza una
+plataforma, **se integra contra un servicio al que el cliente ya pertenece**. El entregable no es
+«montamos el sistema de liquidación»: es **conciliación, puente y control**. Quien prometa un
+motor de prorrateo propio está prometiendo reimplementar un manual que se pide por mail y se
+reemplaza cada trimestre (ver `repos/foundations.md`).
+
+### Lo que sí se puede montar, y es la pila honesta de este plano
+
+Ninguna pieza es nueva para esta KB salvo la del medio; **se nombra la combinación, no se
+re-mide lo ya medido**:
+
+1. **El sustrato contable: Odoo o ERPNext** — ya medidos en este archivo. Es donde viven el asiento,
+   el tercero (la aerolínea socia) y el libro mayor. No hay que construirlo.
+2. **El motor de neteo: [`SetOff-Org/setoff-engine`](https://github.com/SetOff-Org/setoff-engine)**
+   (Apache-2.0, `LICENSE`@main 11.357 B, 1★, creado 2026-10-06, push 2026-11-03). **La única pieza
+   del plano con licencia permisiva, descripción clara y propósito exacto**: neteo multilateral
+   determinista. Advertencia de tamaño dicha de frente: **1★ y dos meses de vida**. Se embebe y se
+   testea, no se adopta a ciegas.
+3. **El carril bancario: [`camt053`](https://github.com/sebastienrousseau/camt053)**
+   (**Apache-2.0 OR MIT**, push de **hoy**) para leer el extracto `camt.052/053/054` y conciliar lo
+   que el banco informa contra lo que la cámara liquidó.
+4. **El libro, si hace falta retención: TigerBeetle** — ya medido en el pase 15, y sus
+   *two-phase transfers* son literalmente «dinero comprometido y todavía no ganado». Se reusa esa
+   sección, no se repite acá.
+5. **La referencia de dominio: [`airsim/airrac`](https://github.com/airsim/airrac)** (LGPL-2.1,
+   `COPYING`@**master**) — para **entender** el modelo de contabilidad de ingresos aéreos. Es
+   **simulación** y es **copyleft débil**: se lee y se enlaza dinámicamente, no se forkea dentro de
+   un producto cerrado.
+
+### ⚠️ La trampa de medición de esta sección, y es la mejor de la KB
+
+Buscar la plataforma de este plano por palabra clave devuelve, como **repo más estrellado**
+(230★), [`danderfer/Comp_Sci_Sem_2`](https://github.com/danderfer/Comp_Sci_Sem_2): **el guion de
+*Bee Movie***, que empieza *«According to all known laws of aviation…»*. Encabezó **cuatro**
+búsquedas distintas del plano. En un archivo de *plataformas reales* eso es exactamente el fallo que
+este archivo existe para evitar: **ordenar por estrellas sin leer la descripción publica un chiste
+como infraestructura financiera.**
+
+### La conclusión de compra para este plano
+
+**No hay plataforma que comprar ni forkear.** Hay un ERP que el cliente ya tiene, una cámara a la
+que el cliente ya pertenece, y **un hueco en el medio de 89.000 millones de USD anuales donde el
+open source aporta un motor de neteo de 1★ y un lector de extractos bancarios.** Ese hueco es
+trabajo de integración puro, y es la razón por la que este plano es vendible **a pesar** de —y en
+realidad **por**— no tener software.

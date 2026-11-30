@@ -1518,3 +1518,94 @@ agentes y cero implementaciones de su norma de referencia**. La AI del vertical 
 emisiones, accesibilidad y reseña: donde la obligación se paga con un cálculo y no con una compra,
 el código no apareció.**
 
+
+---
+
+## La liquidación interlineal — donde el cálculo es público y el manual se pide por mail (2026-11-30)
+
+Decimoséptima pasada. El plano: **quién le paga a quién cuando el viajero vuela con dos aerolíneas
+en un billete.** Prorrateo, facturación interlineal, SIS, cámaras de compensación (ICH y ACH) y
+liquidación de agencia (BSP y ARC).
+
+### Tendencia 53 — El valor de liquidación se mueve de *después del vuelo* a *el momento de buscar*, y eso convierte al agente en el que lo fija
+
+Es la inversión arquitectónica del plano y la razón por la que esta KB lo mide.
+
+- **Mundo de billetes (hoy):** el interlineal **liquida después del vuelo, sobre una tarifa
+  prorrateada**. El reparto se calcula hacia atrás, con el manual de prorrateo y los acuerdos
+  bilaterales. El sistema que vendió el viaje **no interviene** en el reparto.
+- **Mundo de órdenes (ONE Order / Resolución 750a «Settlement with Orders»):** el modelo de orden
+  usa **un valor de liquidación fijado en el momento de la compra**.
+
+La consecuencia, dicha sin rodeos: **el agente que armó el itinerario pasa a fijar el valor de
+liquidación entre dos empresas que no son su principal.** Es el primer plano de esta KB donde la
+capa agentic no corre el riesgo de **incumplir** una norma, sino de **fijar un precio B2B**. Un
+concierge que reacomoda un tramo interlineal en un mundo de órdenes está escribiendo un reparto de
+ingresos entre transportadores. Y **no hay una sola línea de open source que calcule ese valor.**
+
+Advertencias que esta tendencia necesita para no sobrevenderse: la adopción es **temprana** (se
+estima **3 a 7 años** y **50–100 millones de USD por aerolínea**; Lufthansa Group, Qatar Airways y
+Emirates completaron pilotos); una venta NDC y un registro de servicio ONE Order **no establecen por
+sí mismos un arreglo de liquidación** —750a es un instrumento separado—; el interlineal es
+**la parte difícil**, y requiere nuevos estándares y acuerdos antes de funcionar entre socios.
+**No se leyó el texto de la Resolución 750a** (es de pago): la caracterización viene de fuentes
+secundarias.
+
+### Tendencia 54 — Una especificación que se pide por mail y rige tres meses produce cero software abierto, y eso ahora es una regla
+
+La pasada 15 dejó: *el código aparece donde la obligación se descarga con un cálculo; donde se paga
+con capital no aparece*. Este plano la **refina**, porque el prorrateo **es** un cálculo puro y
+produjo **cero**:
+
+> **Una obligación que se descarga con un cálculo sólo produce software abierto si la
+> *especificación* del cálculo se puede leer sin firmar nada.**
+
+Dos mecanismos acumulativos: el **ePMP** (*Electronic Prorate Manual Passenger*) **se solicita por
+correo a `prorate@iata.org`**, deriva de los *Multilateral Prorate Agreements* que obligan sólo a
+firmantes, y se emite **cuatro veces por año** rigiendo **tres meses** cada emisión — *no se puede
+vendorizar ni fijar en una versión*. Y el reparto se fija **o** por el MPA-P **o** por un
+***Special Prorate Agreement*, que es un contrato bilateral confidencial**: no es que esté pago, es
+que **no es citable**. La curva de tres puntos que queda (especificación gratis y legible por
+máquina → código en volumen; en tienda → poco; por mail y confidencial → **cero**) está en
+`repos/foundations.md` y **sirve para los doce verticales**: antes de estimar cuánto open source hay
+en un dominio, averiguar cómo se publica su especificación — predice mejor que el tamaño del mercado.
+
+### Tendencia 55 — El neteo no es el libro contable, y la diferencia se ve en las estrellas
+
+Hallazgo que corrige una lectura fácil del pase 15. Ese pase encontró la capa de **libro contable**
+sana y permisiva (TigerBeetle, Apache-2.0, 17.516★). Un lector apresurado concluiría que la
+infraestructura financiera abierta está resuelta. **No lo está**: `multilateral netting` devuelve
+**34** repos y **ninguno pasa de 2★**; **cuatro de los cinco** motores de neteo del plano fueron
+**creados en 2026**. *Un libro registra movimientos; una cámara decide quién le paga a quién después
+de compensar un círculo de obligaciones* — y eso segundo no está escrito en abierto. El techo de
+estrellas de todo este plano es **7★**
+([`payment-reconciliation-agent`](https://github.com/adithyaathreya2264/payment-reconciliation-agent),
+Apache-2.0), contra los **89.000 millones de USD** anuales que mueve.
+
+### Tendencia 56 — La membresía privada no generó código abierto en ninguna región, y el Estado sí
+
+Comparación entre planos de esta misma KB, y es la tendencia que mejor viaja a otros verticales:
+
+| Quién impone la obligación | Qué publica | Qué pasó con el open source |
+|---------------------------|-------------|----------------------------|
+| **Estado** (Brasil, NF-e desde 2008) | Esquemas públicos y gratuitos | `wmixvideo/nfe` **770★** Apache-2.0; 12 servidores MCP en una semana (pase 11) |
+| **Regulador** (EASA, FAA) | XML con XSD oficial y API | El regulador resultó **el mejor publicador de datos** del plano (pase 14) |
+| **Asociación privada de membresía** (IATA, ARC) | Manuales por mail, resoluciones de pago | **Cero.** Ninguna organización de GitHub para ICH, ACH ni ARC |
+
+El mismo dinero, la misma aritmética, la misma industria: **cambia quién publica la regla y cambia
+si existe software abierto.** Y tiene su reverso de riesgo, medido en LATAM: cuando la obligación es
+de membresía privada, **perder la membresía es perder el negocio** — a Interjet IATA la suspendió
+enteramente, incluido su BSP, y una aerolínea fuera del BSP no cobra por el canal de agencias.
+
+### Lo que este plano NO dice, y hay que leerlo antes de cotizar
+
+- **No se leyó el Prorate Manual Passenger** ni la **Resolución 750a**: los dos son material cerrado
+  o de pago. Lo escrito acá viene de páginas públicas de IATA, del *Annual Review 2026* y de
+  comentario de industria.
+- **Mucho del material de ONE Order es comentario secundario** (consultoras y proveedores), con
+  fechas internamente inconsistentes en varias páginas. Las cifras de 3–7 años y 50–100 M USD son
+  **direccionales**, no auditadas.
+- **Conflicto no resuelto:** la propiedad de ARC (¿propiedad de aerolíneas o empresa privada?).
+- **Huecos regionales declarados:** no se encontró regulación específica de EMEA del plano; no se
+  encontró desglose de la ICH por país en APAC ni nada sobre GST interlineal en India; no se
+  encontró actividad de interlineal **de pasajeros** en LATAM en 2026 (lo de 2026 es **carga**).

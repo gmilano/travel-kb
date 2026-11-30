@@ -11,6 +11,44 @@ updated: 2026-11-30
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-11-30 — decimoséptima pasada (plano de la liquidación interlineal: la capa de neteo nació en 2026 y ninguno pasa de 2★)
+
+**Lo que entra: cinco motores de neteo, cuatro creados este año.** El neteo multilateral —resolver
+el círculo «A debe a B, B a C, C a A» en un movimiento— es exactamente lo que hace la ICH, y es
+matemática pública. Esto es todo lo que hay:
+
+| Repo | Licencia (archivo leído) | Stars | Creado | Último push | Nota |
+|------|--------------------------|-------|--------|-------------|------|
+| [SetOff-Org/setoff-engine](https://github.com/SetOff-Org/setoff-engine) | Apache-2.0 (11.357 B) | 1 | 2026-10-06 | 2026-11-03 | Entra primero por licencia y claridad. Neteo multilateral determinista, multi-lenguaje |
+| [kilimanelson/smart-clearing-settlement-engine](https://github.com/kilimanelson/smart-clearing-settlement-engine) | MIT (1.103 B) | 2 | 2026-10-23 | 2026-10-23 | Entra. Obligaciones interbancarias a escala. Creado y pusheado el mismo día |
+| [raldisk/iso20022-settlement-engine](https://github.com/raldisk/iso20022-settlement-engine) | MIT (`LICENSE`@**master**) | 1 | 2026-05-16 | 2026-05-22 | Entra. Neteo **bilateral** en PyFlink — no multilateral, leer antes de proponer |
+| [yashish/NetSettlr](https://github.com/yashish/NetSettlr) | **GPL-3.0** (35.148 B) | 0 | 2026-05-24 | 2026-05-30 | Entra con advertencia: **copyleft fuerte**, no embeber en producto cerrado |
+| [antoniokuo/fx-multilateral-netting-engine](https://github.com/antoniokuo/fx-multilateral-netting-engine) | **ningún archivo de licencia** | 1 | 2026-06-03 | 2026-07-06 | Entra sólo como referencia de diseño (grafos, multi-divisa). **Sin derecho de uso** |
+
+**La cifra de madurez de la semana.** `multilateral netting` devuelve **34** repos y **ninguno pasa
+de 2★**. Es la diferencia con el pase 15: el **libro contable** está resuelto y es permisivo
+(TigerBeetle 17.516★ Apache-2.0), el **neteo** no. *Un libro registra; una cámara decide quién le
+paga a quién, y eso no está escrito en abierto.*
+
+**ISO 20022 es el único estándar del plano que se publica, y por eso es el único con librerías:**
+[`camt053`](https://github.com/sebastienrousseau/camt053) (dual Apache-2.0 OR MIT, 3★, **push de
+hoy**) para leer extractos `camt.052/053/054`, [`Mbanq/iso20022`](https://github.com/Mbanq/iso20022)
+(Apache-2.0, 6★) para generar Fedwire/FedNow — **pero sin push desde 2025-07-30, ~16 meses**, hay
+que decirlo. Dirección: `camt` **entra** (conciliar), `pain` **sale** (ordenar); ninguna librería
+abierta del conjunto hace las dos.
+
+**Lo vertical, para que quede registrado el cero.** [`airsim/airrac`](https://github.com/airsim/airrac)
+es **el único software de contabilidad de ingresos aéreos en open source del mundo**: LGPL-2.1
+(`COPYING`@**master**, 26.418 B), **5★**, creado el **2011-10-15**, último push 2026-05-06. Quince
+años, cinco estrellas, y es simulación, no producción. `IATA DISH`, `RET file`, `IS-XML`,
+`GDS billing reconciliation`, `payment netting library`: **cero repos cada uno**. No existe
+organización de GitHub para la ICH, la ACH ni ARC.
+
+**Tendencia de fondo, y es la del plano:** este año nació la capa de neteo genérica y **no nació
+nada vertical**. El dinero del interlineal se mueve por sistemas de membresía cuya especificación
+se pide por mail; la aritmética es pública pero el manual no, así que el open source se detuvo en
+la capa de abajo.
+
 ## 2026-11-30 — decimosexta pasada (plano del deber de cuidado: la infraestructura de aviso está madura, la de viaje no existe)
 
 Este archivo sigue **repos de infraestructura**; los agentes y MCP de esta misma pasada están en

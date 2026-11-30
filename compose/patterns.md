@@ -2142,3 +2142,174 @@ precisamente donde está el riesgo legal y donde un producto genérico no puede 
   registrar también carga de viaje (nocturnidad, husos, días consecutivos fuera), no sólo peligro
   físico. **Y falta el cliente de feed oficial: escribirlo es el aporte más barato del plano.**
 
+
+---
+
+## Receta 47 — Conciliar el interlineal: la factura entra por SIS, la plata por `camt.053` (la receta base del plano)
+
+**El problema, en una línea:** la aerolínea recibe facturas interlineales por SIS y recibe plata
+neteada por la cámara, y **nadie puede decir qué factura corresponde a qué peso cobrado**, porque el
+neteo destruye la correspondencia uno-a-uno a propósito.
+
+**Por qué es la receta base:** es el único trabajo del plano que se puede hacer **sin** leer el
+manual de prorrateo. No recalcula el reparto: **verifica** que lo liquidado coincida con lo
+facturado.
+
+**Las piezas, con licencia verificada del archivo:**
+
+- [`sebastienrousseau/camt053`](https://github.com/sebastienrousseau/camt053) — **Apache-2.0 OR MIT**
+  (dual; `LICENSE` de 199 B apunta a `LICENSE-APACHE` 10.287 B y `LICENSE-MIT` 1.075 B), 3★, push
+  **2026-11-30** → parsea el extracto banco→cliente.
+- [`SetOff-Org/setoff-engine`](https://github.com/SetOff-Org/setoff-engine) — **Apache-2.0**
+  (`LICENSE`@main 11.357 B), 1★ → **re-ejecuta el neteo** localmente para poder explicarlo.
+- [`adithyaathreya2264/payment-reconciliation-agent`](https://github.com/adithyaathreya2264/payment-reconciliation-agent)
+  — **Apache-2.0** (11.356 B), 7★ → el agente de conciliación, como referencia de arquitectura.
+- **Odoo o ERPNext** (ya medidos en `verticals/solutions.md`) → el asiento y el tercero.
+
+**El cableado, y el orden importa:**
+
+```
+factura SIS (del socio)  ──┐
+                           ├─► normalizar a {socio, periodo, moneda, bruto}
+extracto camt.053 (banco) ─┘            │
+                                        ▼
+                         setoff-engine: re-ejecutar el neteo del período
+                                        │
+                      ┌─────────────────┴─────────────────┐
+                      ▼                                   ▼
+        coincide: asiento automático           NO coincide: expediente de disputa
+              en Odoo/ERPNext                  (agente redacta, humano firma)
+```
+
+**Las cuatro reglas, y ninguna es opcional:**
+
+1. **La conversión de divisa usa la tasa del MES ANTERIOR.** Los miembros convierten la facturación
+   interlineal con las tasas de IATA aplicando **las del mes previo a la facturación del mes
+   corriente**. Una conciliación que use la tasa del día **va a reportar diferencias falsas en cada
+   factura en moneda extranjera.** Es el error número uno de este plano.
+2. **Re-ejecutar el neteo es para explicar, no para cobrar.** La cifra que vale es la de la cámara
+   (tasa de éxito **99,9999 %**, **100 %** en término). Si el motor local discrepa, **el sospechoso
+   es el motor local**.
+3. **No recalcular el prorrateo.** El reparto sale del MPA-P o de un **SPA bilateral confidencial**.
+   Un sistema que «verifique» el prorrateo sin el acuerdo está inventando. Verificar **suma**, no
+   **reparto**.
+4. **El agente no cierra la disputa.** Redacta el expediente con los dos documentos y la diferencia
+   calculada; **firma una persona.** Una nota de débito mal emitida es dinero real de un tercero.
+
+**Lo que NO conviene prometer:** «conciliación interlineal automática de punta a punta». La parte
+automatizable es el *matching* y la redacción; la decisión es humana y el reparto es contractual.
+
+---
+
+## Receta 48 — El puente entre *order item* y billete, y es la única receta del plano que ya tiene sistema vivo (la receta de North America)
+
+**Por qué sólo en NA:** **ARC** lanzó **ARC Connex Orders el 27 de enero de 2026** (efectivo) y lo
+**extendió a tarjetas en octubre de 2026**, soportando **GDS EDIFACT y NDC**. Es **el único lugar
+del mundo donde la liquidación basada en órdenes está en producción para ventas de agencia.** En el
+resto del mundo esta receta es un piloto; acá es una integración contra algo que existe.
+
+**El problema:** la unidad de ingreso cambia de **cupón de billete / EMD** a **order item /
+compromiso de proveedor**, y **las dos van a convivir durante toda la transición** (estimada en
+**3 a 7 años** y **50–100 M USD por aerolínea**). Hace falta un puente bidireccional, y el puente
+**no tiene open source**.
+
+**El cableado:**
+
+```
+venta NDC / orden nativa ─► order_item{id, servicio, valor_liquidacion_fijado_en_compra}
+                                     │
+                     ┌───────────────┴────────────────┐
+                     ▼                                ▼
+         ARC Connex Orders (nuevo)        cupón/EMD heredado (billing legado)
+                     │                                │
+                     └──────────► tabla de equivalencia ◄───┘
+                           (clave compuesta, NUNCA una sola)
+```
+
+**Las reglas específicas de NA:**
+
+1. **Los dos relojes de cinco días no son el mismo reloj.** ARC debita la cuenta de la agencia **no
+   antes del quinto día *calendario*** tras el cierre del período. El umbral que la pasada 15
+   encontró en el estado de Washington —retener fondos del cliente **más de cinco días *hábiles***
+   dispara responsabilidad financiera— **es otro reloj**. En un mes con feriados, cinco calendario
+   y cinco hábiles difieren hasta en cuatro días. **Modelar los dos por separado y nombrarlos
+   distinto en el código.**
+2. **ARC acredita además de liquidar.** Perder la acreditación es perder el canal, no sólo el pago.
+   El estado de acreditación es un campo de riesgo, no un dato administrativo.
+3. **La clave de equivalencia es compuesta.** Un `order_item` puede no tener cupón y un cupón puede
+   partirse entre ítems. Una tabla con clave simple **pierde plata en silencio**.
+4. **En 2026 ARC agrega ancillaries y modelos LCC.** El puente tiene que aceptar ítems **sin** vuelo.
+
+**El riesgo que hay que escribir en la propuesta:** una venta NDC y un registro ONE Order **no
+establecen por sí mismos un arreglo de liquidación** — eso lo gobierna la **Resolución 750a**, un
+instrumento separado **que no se leyó** (es de pago). No prometer comportamiento de 750a sin leerla.
+
+---
+
+## Receta 49 — Neteo en ocho divisas, con la tasa del mes anterior (la receta de APAC)
+
+**El disparador, con fecha:** en **diciembre de 2025 la ICH incorporó el yuan (CNY) como su octava
+divisa de liquidación**, y APAC es la región que **más rápido crece** en tráfico internacional
+(**+10,9 %** en 2025; proyección **+7,3 %** de RPK en 2026, liderada por China, India y Vietnam).
+Más tráfico internacional entre muchos operadores es, mecánicamente, **más interlineal**.
+
+**El problema:** netear un círculo de obligaciones en **ocho divisas** donde la tasa aplicable es la
+**del mes anterior** es un problema de grafos con una tabla de conversión congelada por período.
+Hacerlo con la tasa del día da un resultado distinto y defendible-ante-nadie.
+
+**Las piezas:**
+
+- [`SetOff-Org/setoff-engine`](https://github.com/SetOff-Org/setoff-engine) — **Apache-2.0** → el
+  motor que **sí se puede usar**.
+- [`antoniokuo/fx-multilateral-netting-engine`](https://github.com/antoniokuo/fx-multilateral-netting-engine)
+  — **ningún archivo de licencia**, 1★ → **referencia de diseño únicamente** (grafos, multi-parte,
+  multi-divisa). Es exactamente el enfoque correcto y **no se puede depender de él**: sin archivo de
+  licencia no hay derecho de uso. Se lee la arquitectura, se escribe código propio.
+- [`raldisk/iso20022-settlement-engine`](https://github.com/raldisk/iso20022-settlement-engine) —
+  MIT (`LICENSE`@**master**) → **ojo: su neteo es *bilateral*, no multilateral.** Sirve de contraste,
+  no de sustituto.
+
+**La regla dura:**
+
+```python
+# El período fija la tasa. La tasa NO se busca en el momento del cálculo.
+tasa = tasas_iata[mes_anterior(periodo_facturacion)][divisa]   # correcto
+# tasa = tasas_iata[hoy][divisa]                               # INCORRECTO: resultado indefendible
+```
+
+**Y la advertencia de licencia de la receta:** el único motor **permisivo** del plano tiene **1★ y
+dos meses de vida**, y el **GPL-3.0** ([`NetSettlr`](https://github.com/yashish/NetSettlr)) **no se
+embebe** en un producto cerrado. En este plano la decisión de licencia se toma antes de la de
+arquitectura, porque hay cinco motores y sólo tres son usables.
+
+---
+
+## Patrón 17 — «El agente que no fija el precio ajeno»: la baranda propia del mundo de órdenes
+
+**De qué protege, y es nuevo en esta KB.** En todos los planos anteriores el riesgo de la capa
+agentic era **incumplir** (recomendar un seguro sin licencia, prometer accesibilidad, emitir un
+comprobante inválido). Acá el riesgo es distinto y más raro: **en un mundo de órdenes el valor de
+liquidación se fija en el momento de la compra**, así que el agente que arma o reacomoda un
+itinerario interlineal **está fijando un reparto de ingresos entre dos transportadores que no son su
+principal.** Fija un precio B2B ajeno, sin mandato y sin saberlo.
+
+**Las cuatro barandas, y la primera es la que importa:**
+
+1. **Separar «armar» de «valorizar».** El agente propone la combinación de tramos; **el valor de
+   liquidación lo devuelve el sistema de la aerolínea**, nunca el agente. Si la respuesta del agente
+   contiene un número que determina lo que un transportador le paga a otro, **la arquitectura está
+   mal**, no el prompt.
+2. **Marcar el itinerario interlineal como tal, explícitamente.** Un itinerario de un solo
+   transportador y uno interlineal tienen consecuencias financieras distintas y se ven igual para el
+   viajero. El campo `es_interlineal` existe o el riesgo es invisible.
+3. **Reacomodar es un evento de liquidación.** Cuando el agente mueve al pasajero a otro
+   transportador por disrupción (el plano de IROPS que esta KB ya tiene), **movió plata entre
+   empresas**. Registrar el evento con quién decidió, cuándo y bajo qué autoridad.
+4. **No exponer el prorrateo al modelo.** Los **SPA** son contratos bilaterales confidenciales. Un
+   agente con los factores de reparto en el contexto puede filtrarlos a la contraparte en una
+   explicación bien intencionada. **Los números de reparto no entran al contexto del modelo.**
+
+**Por qué se puede vender y el cliente no lo tiene:** porque el plano no tiene software abierto
+(capa agentic vertical: **tres repos de 0★, ninguno con archivo de licencia**) y porque la baranda
+sólo se puede escribir sabiendo que **750a mueve el valor al momento de la compra** — un hecho de
+arquitectura, no de producto, que no aparece en ninguna demo de concierge.

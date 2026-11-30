@@ -1797,3 +1797,139 @@ quedó como `NO VERIFICADA` y no se promovió a conjetura.
 | [`RiccardoDominici/IsItSafeToTravel`](https://github.com/RiccardoDominici/IsItSafeToTravel) | 1 | MIT | **2026-11-30** | puntaje diario de seguridad de 248 países desde avisos de gobiernos; chico, nuevo, exactamente on-plane |
 | [`chris-dworschak/acled.api`](https://github.com/chris-dworschak/acled.api) | 10 | **NO VERIFICADA** (`NOASSERTION`) | 2024-10-02 | cliente R del API de ACLED (datos de conflicto). **El propio README advierte que el API del proveedor cambió**; verificar antes de usar. |
 
+
+---
+
+## Liquidación interlineal — la capa fundacional, y por qué está vacía del lado vertical (2026-11-30)
+
+### El hallazgo central del plano, y refina la ley de la pasada 15
+
+La pasada 15 dejó escrita esta ley: **el código aparece donde la obligación se descarga con un
+cálculo; donde se descarga con capital no aparece de ningún lado** (un esquema de insolvencia se
+descarga con un balance, y un balance necesita un banco, no un repositorio).
+
+El prorrateo interlineal **es un cálculo puro**. Dado un billete de un extremo a otro operado por
+tres aerolíneas, repartir la tarifa entre las tres es aritmética determinista: millaje de punto
+tarifado, factores, mínimos. No hace falta un banco, no hace falta capital, no hace falta
+personería. Por la ley de la pasada 15 **tendría que haber código abierto**. Hay **cero**.
+
+La razón es la condición que faltaba, y hay que agregarla a la ley:
+
+> **Una obligación que se descarga con un cálculo sólo produce software abierto si la
+> *especificación* del cálculo se puede leer sin firmar nada.**
+
+Y acá no se puede, por dos mecanismos distintos y acumulativos:
+
+1. **El manual no se compra: se pide por mail, y se reemplaza cada trimestre.** El *Electronic
+   Prorate Manual Passenger* (ePMP) y el *Prorate Manual Cargo* (PMC) **se solicitan por correo
+   electrónico a `prorate@iata.org`**; derivan de los *Multilateral Prorate Agreements*, que
+   obligan sólo a los firmantes. Una fuente indica emisión **trimestral**, y un extracto del
+   Acuerdo Multilateral de Prorrateo dice que se publica **cuatro veces por año** y rige **tres
+   meses** hasta la fecha efectiva de la emisión siguiente. Consecuencia mecánica, no ideológica:
+   **un documento que se pide por mail no se puede vendorizar en un repositorio, y una
+   especificación que se reemplaza cada tres meses no se puede fijar en una versión.** Una
+   librería abierta de prorrateo sería ilegal de distribuir y estaría vencida a los noventa días.
+2. **La otra mitad de los insumos son contratos bilaterales confidenciales.** El reparto de
+   ingresos se fija **o** por el *Multilateral Prorate Agreement – Passenger* (MPA-P) **o** por un
+   ***Special Prorate Agreement* (SPA)**. El SPA es un acuerdo comercial bilateral entre dos
+   aerolíneas. **No es que esté pago: no es citable.** Ningún repositorio público puede contener
+   los números que de hecho gobiernan la mayoría del tráfico interlineal interesante.
+
+Contrastar con los planos que esta KB ya midió deja una curva de tres puntos, y es reutilizable
+fuera de travel:
+
+| Cómo se publica la especificación | Qué pasó con el código abierto | Plano |
+|-----------------------------------|--------------------------------|-------|
+| **Gratis y legible por máquina** (XSD, XML, API oficial) | **Aparece rápido y en volumen** — 12 servidores MCP de facturación en una semana; EASA entrega eRules en XML con XSD | Comprobante fiscal (pase 11), tripulación (pase 14) |
+| **Se compra en una tienda** | Aparece poco y tarde | Vocabulario de industria (pase 7: OpenTravel existe y no tiene licencia) |
+| **Se pide por mail, rige 3 meses, y la mitad son contratos confidenciales** | **Cero. No poco: cero.** | **Liquidación interlineal (este pase)** |
+
+**Regla para la studio:** antes de estimar cuánto open source hay en un dominio, averiguar cómo se
+publica su especificación. Predice mejor que el tamaño del mercado. Este plano mueve
+**89.000 millones de dólares al año** (abajo) y tiene **cero** repositorios.
+
+### El tamaño del plano, con las dos cifras separadas porque no son la misma
+
+Del *Annual Review 2026* de IATA:
+
+- **Sistemas de liquidación de IATA en conjunto**: más de **1,94 millones** de facturas
+  interlineales y de proveedores procesadas en 2025, **+18,0 %** contra 2024, y más de
+  **89.000 millones de USD** liquidados (83.000 millones en 2024).
+- **Sólo la ICH** (IATA Clearing House): **66.010 millones de USD** en 2025, su máximo histórico,
+  **+3,6 %** contra los 63.750 millones de 2024. Tasa de éxito de liquidación **99,9999 %** y
+  **100 %** de liquidación en término.
+- La ICH liquida entre **más de 580** aerolíneas, empresas asociadas y socios de viaje.
+
+**No confundir las dos cifras**: 89.000 M es el total de los sistemas (incluye BSP y CASS);
+66.010 M es la cámara de compensación interlineal propiamente dicha.
+
+### Lo único vertical que existe, y tiene quince años y cinco estrellas
+
+| Repo | Licencia (archivo leído) | Stars | Creado | Último push | Qué es |
+|------|--------------------------|-------|--------|-------------|--------|
+| [`airsim/airrac`](https://github.com/airsim/airrac) | **LGPL-2.1** (`COPYING`@**master**, 26.418 B) | 5 | **2011-10-15** | 2026-05-06 | Librería C++ de simulación de *Revenue Accounting* de aerolínea. **El único software de contabilidad de ingresos aéreos en open source.** Quince años de vida, cinco estrellas, todavía mantenido. |
+
+Tres cosas que hay que decir de `airrac` antes de proponerlo:
+
+- Es **simulación**, no producción. Pertenece a la familia `airsim` de librerías de simulación
+  aérea; modela el proceso contable, no liquida dinero real contra la ICH.
+- Es **LGPL-2.1**, o sea **copyleft débil**. Enlazarlo dinámicamente desde un producto cerrado es
+  viable; modificar la librería obliga a liberar las modificaciones. Para Globant eso es
+  utilizable con cuidado arquitectónico, no es Apache.
+- **Cinco estrellas en quince años** es el dato, no una nota al pie: mide que el dominio nunca tuvo
+  una comunidad abierta. Se reporta honestamente y sin curva de crecimiento inventada.
+
+### La capa de neteo: permisiva, viva y diminuta
+
+El neteo multilateral —resolver el círculo de «A le debe a B, B le debe a C, C le debe a A» en un
+solo movimiento— es **el algoritmo que la ICH aplica** (la propia IATA describe la cámara como la
+aplicación de los principios de *off-set* y *netting*). Es matemática pública. Y lo que hay es esto:
+
+| Repo | Licencia (archivo leído) | Stars | Creado | Último push | Qué es |
+|------|--------------------------|-------|--------|-------------|--------|
+| [`SetOff-Org/setoff-engine`](https://github.com/SetOff-Org/setoff-engine) | Apache-2.0 (`LICENSE`@main, 11.357 B) | 1 | 2026-10-06 | 2026-11-03 | Motor **determinista** de neteo multilateral, multi-lenguaje. **La pieza mejor licenciada y mejor descrita del plano.** |
+| [`kilimanelson/smart-clearing-settlement-engine`](https://github.com/kilimanelson/smart-clearing-settlement-engine) | MIT (`LICENSE`@main, 1.103 B) | 2 | 2026-10-23 | 2026-10-23 | Liquidación de obligaciones interbancarias a escala de millones. Creado y pusheado el mismo día. |
+| [`raldisk/iso20022-settlement-engine`](https://github.com/raldisk/iso20022-settlement-engine) | MIT (`LICENSE`@**master**, 1.105 B) | 1 | 2026-05-16 | 2026-05-22 | Motor de liquidación ISO 20022 con neteo **bilateral** en PyFlink. |
+| [`yashish/NetSettlr`](https://github.com/yashish/NetSettlr) | **GPL-3.0** (`LICENSE`@main, 35.148 B) | 0 | 2026-05-24 | 2026-05-30 | Motor determinista de compensación y liquidación de alto caudal. **Copyleft fuerte: no embeber en producto cerrado.** |
+| [`antoniokuo/fx-multilateral-netting-engine`](https://github.com/antoniokuo/fx-multilateral-netting-engine) | **ningún archivo de licencia** | 1 | 2026-06-03 | 2026-07-06 | Neteo multi-parte y multi-divisa basado en grafos. Enfoque correcto, **sin derecho de uso**. |
+
+**La forma de licencia del plano, medida y no supuesta:** de los cinco motores de neteo,
+**tres permisivos (2 MIT, 1 Apache-2.0), uno GPL-3.0 y uno sin licencia**. Es la inversa del
+patrón del pase 15 (motores de libro permisivos 6/6, aplicaciones contables copyleft 3/3): acá no
+hay aplicaciones terminadas de las que preocuparse, porque no hay aplicaciones.
+
+**Y el dato de madurez que hay que decirle al cliente:** `multilateral netting` devuelve **34**
+repositorios y **ninguno pasa de 2★**; `netting engine settlement` devuelve 21 y lo encabeza
+*Bee Movie*. **Cuatro de los cinco motores fueron creados en 2026.** Esta capa nació este año.
+
+### ISO 20022 — el único estándar del plano que sí se publica y se puede implementar
+
+Es la pieza de contraste que prueba la ley de arriba: ISO 20022 **se puede leer**, y en consecuencia
+tiene librerías. Es el carril por el que el dinero sale de la cámara hacia los bancos.
+
+| Repo | Licencia (archivo leído) | Stars | Creado | Último push | Qué es |
+|------|--------------------------|-------|--------|-------------|--------|
+| [`sebastienrousseau/camt053`](https://github.com/sebastienrousseau/camt053) | **Apache-2.0 OR MIT** (dual; `LICENSE` de 199 B apunta a `LICENSE-APACHE` 10.287 B y `LICENSE-MIT` 1.075 B) | 3 | 2026-06-17 | **2026-11-30** | Lectura de `camt.052`/`053`/`054`: el extracto banco→cliente. **Con push de hoy.** La licencia es la más permisiva del plano y el API de GitHub la declara `NOASSERTION`. |
+| [`Mbanq/iso20022`](https://github.com/Mbanq/iso20022) | Apache-2.0 (`LICENSE`@main, 11.361 B) | 6 | 2025-04-25 | **2025-07-30** | Librería Python ISO 20022 para generar pagos Fedwire y FedNow. **Ojo: sin push desde julio de 2025**, ~16 meses. |
+| [`mrestivill/pain008-wasm`](https://github.com/mrestivill/pain008-wasm) | Apache-2.0 (`LICENSE`@main, 11.356 B) | 0 | 2026-10-06 | 2026-10-30 | Generador de `pain.008.001.08` (débito directo) a WASM. Nicho, pero vivo. |
+
+**Advertencia de dirección**, porque es el error fácil: `camt` es **entrada** (lo que el banco te
+informa, para conciliar) y `pain` es **salida** (lo que vos le ordenás al banco). Un plano de
+liquidación necesita las dos y **no hay una sola librería abierta que haga ambas** en este conjunto.
+
+### Lo que se midió y salió cero, escrito
+
+- No existe **organización de GitHub** publicada para la IATA Clearing House, para la Airlines
+  Clearing House (ACH) ni para ARC. Igual que la pasada 15 no encontró organización para la CAA
+  británica ni el TICO de Ontario: **los operadores de dinero del vertical no publican código.**
+- **No se leyó el texto del Prorate Manual Passenger** (se pide por mail a `prorate@iata.org` y
+  rige por trimestres). Todo lo que esta sección dice del manual viene de páginas públicas de IATA
+  y de un extracto del Acuerdo Multilateral de Prorrateo, **no del manual**. Misma honestidad que
+  esta KB aplicó a la Resolución 753.
+- **No se leyó la Resolución 750a** («Settlement with Orders»). Se la nombra porque fuentes
+  secundarias la identifican como el instrumento separado que gobierna la liquidación con órdenes;
+  **no se verificó contra el texto de IATA**, que es de pago.
+- `IATA DISH`, `RET file`, `IS-XML`: **cero repos**. Son los formatos de intercambio de datos de
+  venta y facturación del vertical, y **ninguno tiene una librería abierta de parseo**. Para
+  comparar: el comprobante fiscal (pase 11) tiene librerías de parseo en siete jurisdicciones,
+  porque esos esquemas son públicos y gratuitos.

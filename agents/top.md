@@ -1373,3 +1373,113 @@ Tres consecuencias concretas de diseño:
 - `defesa civil alerta API` → 2, ninguno es librería
 - `mass notification emergency` → 7, el primero por estrellas es un índice de criminalidad de 2022
 
+
+---
+
+## Liquidación interlineal — el plano donde el cálculo es puro, la especificación se pide por mail y el código abierto es cero (2026-11-30)
+
+Decimoséptima pasada. El plano es **quién le paga a quién cuando el viajero vuela con dos
+aerolíneas en un billete**: prorrateo, facturación interlineal, SIS, cámara de compensación
+(ICH / ACH) y liquidación de agencia (BSP / ARC). Se eligió por medición, no por intuición:
+`grep -ric interline` sobre el corpus devolvía 8 aciertos y **los ocho eran la empresa
+`interline-io`** (Transitland, datos de transporte público) que esta KB ya tenía como
+infraestructura terrestre. El plano parecía cubierto y estaba virgen.
+
+### El resultado de la medición, antes de cualquier tabla
+
+**Doce búsquedas del plano vertical, diez en cero.** Escritas para que nadie las repita:
+
+| Búsqueda en GitHub | Repos | Qué había |
+|--------------------|-------|-----------|
+| `interline settlement` | **0** | — |
+| `interline billing` | **0** | — |
+| `airline proration` | **0** | — |
+| `prorate airline fare` | **0** | — |
+| `IATA SIS invoicing` | **0** | — |
+| `simplified interline settlement` | **0** | — |
+| `billing settlement plan IATA` | **0** | — |
+| `airlines reporting corporation ARC` | **0** | — |
+| `IATA ICH clearing` | **0** | — |
+| `multilateral interline traffic agreement` | **0** | — |
+| `IATA DISH coupon` / `airline ticket coupon billing` | **0** | — |
+| `RET file IATA` / `IS-XML IATA` / `GDS billing reconciliation` | **0** | — |
+| `airline clearing house` | 1 | **el guion de *Bee Movie*** — ver trampas |
+| `airline revenue accounting` | 4 | **uno solo es software del plano** (`airrac`) |
+| `airline interline agreement` | 1 | un estudio de caso sin licencia, 0★ |
+
+**No hay un solo motor de prorrateo abierto en el mundo.** No es que sea inmaduro: no existe.
+
+### La capa agentic vertical: tres repos, cero estrellas, cero licencias
+
+Esto es el total de lo que hay. Tres filas porque hay tres cosas, no cinco:
+
+| Nombre | Repo | Licencia (archivo leído) | Stars | Creado | Último push | Qué hace |
+|--------|------|--------------------------|-------|--------|-------------|----------|
+| guardian_adm | [chocoff/guardian_adm](https://github.com/chocoff/guardian_adm) | **ningún archivo de licencia** | 0 | 2026-06-19 | 2026-08-13 | RAG que detecta un error de emisión *antes* de emitir, para evitar el ADM (*agency debit memo*). Es lo más cerca que llega el open source al plano. |
+| BITRE_Airline_Audit | [rennychan/BITRE_Airline_Audit](https://github.com/rennychan/BITRE_Airline_Audit) | **ningún archivo de licencia** | 0 | 2026-02-22 | 2026-03-08 | «Aviation Revenue Integrity Audit Engine» sobre datos domésticos del BITRE australiano. Analítica, no liquidación. |
+| airlines-interline-intelligence-case | [TauannaLemos/airlines-interline-intelligence-case](https://github.com/TauannaLemos/airlines-interline-intelligence-case) | **ningún archivo de licencia** | 0 | 2025-09-21 | 2025-09-21 | Estudio de caso de automatización de acuerdos interlineales. Creado y abandonado el mismo día. |
+
+**Las tres sin archivo de licencia** quiere decir: sin derecho de uso. No se toman ni para un
+prototipo. Se listan para que quede escrito que se buscó y que esto era todo.
+
+### La capa horizontal que sí se puede llamar — conciliación y neteo
+
+Acá hay software usable, con una advertencia de tamaño: **el repo más estrellado de todo el plano
+tiene 7★**. No es la capa madura que esta KB encontró en libro contable (pase 15, TigerBeetle
+17.516★). Neteo **no es** lo mismo que libro: el libro está resuelto, el neteo no.
+
+| Nombre | Repo | Licencia (archivo leído) | Stars | Creado | Último push | Qué hace |
+|--------|------|--------------------------|-------|--------|-------------|----------|
+| payment-reconciliation-agent | [adithyaathreya2264/payment-reconciliation-agent](https://github.com/adithyaathreya2264/payment-reconciliation-agent) | Apache-2.0 (`LICENSE`@main, 11.356 B) | 7 | 2026-08-25 | 2026-08-29 | Agente de conciliación de pagos asistido por AI sobre datos de pago de India. **Lo más estrellado del plano.** |
+| camt053 | [sebastienrousseau/camt053](https://github.com/sebastienrousseau/camt053) | **Apache-2.0 OR MIT** (dual; ver trampas) | 3 | 2026-06-17 | **2026-11-30** | Lee `camt.052`/`053`/`054` ISO 20022 (extracto banco→cliente). Push de hoy. La pieza de *conciliación bancaria* del plano. |
+| ledgerloop | [DylanMerigaud/ledgerloop](https://github.com/DylanMerigaud/ledgerloop) | MIT (`LICENSE`@main, 1.070 B) | 2 | 2026-06-14 | 2026-11-16 | Multiagente de finanzas-ops *procure-to-pay*. El único con mantenimiento sostenido de su grupo. |
+| ai-finance-agent-team | [MirMakarim/ai-finance-agent-team](https://github.com/MirMakarim/ai-finance-agent-team) | MIT (`LICENSE`@main, 1.073 B) | 1 | 2026-10-17 | 2026-10-17 | Multiagente de cierre mensual: control de facturas, conciliación bancaria. Creado y pusheado el mismo día. |
+| langgraph-multiagent-invoice-reconciliation | [atharvamore/langgraph-multiagent-invoice-reconciliation](https://github.com/atharvamore/langgraph-multiagent-invoice-reconciliation) | **ningún archivo de licencia** | 1 | 2026-08-16 | 2026-08-16 | Conciliación de facturas multiagente con LangGraph. Arquitectura legible, **sin derecho de uso**. |
+
+### ⚠️ Trampas medidas en este plano
+
+1. **La trampa de *Bee Movie*, y es la colisión de palabra clave más cara que midió esta KB.**
+   `airline clearing house` devuelve **un** repositorio:
+   [`danderfer/Comp_Sci_Sem_2`](https://github.com/danderfer/Comp_Sci_Sem_2), **230★**, sin
+   licencia, último push 2023-04-03. Su descripción es *«According to all known laws of aviation,
+   there is no way that a bee should be able to fly…»* — **es el guion de *Bee Movie***. Y no
+   apareció una vez: **encabezó por estrellas tres búsquedas distintas** del plano
+   (`airline clearing house`, `netting engine settlement`, `clearing house settlement engine`) y
+   además `airline accounting system`. Cualquier recolector que ordene por estrellas y no lea la
+   descripción publica el guion de *Bee Movie* como el principal repositorio de cámara de
+   compensación aérea del mundo. **Es, literalmente, el repo más estrellado del plano.**
+
+2. **La licencia-puntero: un archivo de 199 B que el API no sabe resolver.** `camt053` tiene un
+   `LICENSE` de **199 B** cuyo texto completo es *«This project is dual-licensed under either of:
+   Apache License, Version 2.0 — see LICENSE-APACHE / MIT license — see LICENSE-MIT / at your
+   option. SPDX-License-Identifier: Apache-2.0 OR MIT»*. Los dos archivos reales existen
+   (`LICENSE-APACHE` 10.287 B, `LICENSE-MIT` 1.075 B). El API de GitHub declara **`NOASSERTION`**.
+   O sea: el API dice «no se sabe» sobre **el arreglo más permisivo que existe** (dual
+   Apache/MIT, a elección del usuario). **Modo de fallo nuevo para esta KB**: el `LICENSE` que no
+   contiene una licencia sino *punteros* a dos licencias. Se suma a los ya registrados y confirma
+   la regla de la pasada 11: el API **sub-declara** y no sobre-declara.
+
+3. **`master` y no `main`, otra vez — 2 de 2 en los repos anteriores a 2026.** `airsim/airrac`
+   tiene la licencia en `COPYING`@**master** (26.418 B, LGPL-2.1) y
+   `raldisk/iso20022-settlement-engine` en `LICENSE`@**master**. Todo verificador que sólo mire
+   `main` los marca sin licencia. Esta KB ya lo tenía anotado; este plano lo volvió a necesitar.
+
+4. **«Interline» en GitHub no significa interlineal — significa una empresa de datos de
+   transporte.** Buscar `interline` devuelve `interline-io/transitland-lib` y familia. Es la misma
+   trampa de vocabulario que la pasada 14 encontró con **«crew»** (que ya no significa tripulación
+   sino *crews* de agentes). Consecuencia operativa concreta: **esta trampa hizo que el plano
+   pareciera cubierto en el propio corpus de esta KB durante dieciséis pasadas.** Antes de declarar
+   un plano cubierto por `grep`, leer los aciertos.
+
+### Las búsquedas de este plano que devolvieron cero o casi, escritas
+
+- `payment netting library` → **0**
+- `GDS billing reconciliation` → **0**
+- `UATP payment` → 1, y es un módulo de tarjetas sin licencia de 2023
+- `debit memo airline agency` → 1 (`guardian_adm`, arriba)
+- `reconciliation engine accounting open source` → 3, **todos de 0–1★**, dos creados y pusheados
+  el mismo día ([`tieout`](https://github.com/Vinay-K-Rajith/tieout) Apache-2.0 2026-11-15,
+  [`openrecon`](https://github.com/Naresh-Paturi-Community/openrecon) MIT 2026-06-15)
+- `airline accounting system` → 70, y los dos primeros por estrellas son **colisiones**: una lista
+  de proyectos de práctica (266★) y *Bee Movie* (230★). Los reales son sistemas de reserva de
+  trabajo práctico universitario, no contabilidad.

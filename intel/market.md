@@ -844,6 +844,44 @@ Los montos de fianza y las tasas cambian. **Verificar en la agencia antes de con
   legislativas para un marco nacional, mar-2026) no toca deber de cuidado. Se registra para que
   nadie lo cite como si lo hiciera.
 
+
+#### Liquidación interlineal — North America es la única región con infraestructura propia, y la única donde las órdenes ya liquidan (2026-11-30)
+
+Decimoséptima pasada. North America **no usa la infraestructura global: tiene la suya, en paralelo**,
+y es el hecho regional más fuerte de este plano.
+
+- **Dos cámaras, no una.** El sistema SIS de IATA interopera con **dos** cámaras de compensación:
+  la **ICH** (IATA Clearing House) y la **ACH** (*Airlines Clearing House*, estadounidense). El
+  resto del mundo tiene una.
+- **ARC no es el BSP, y la diferencia es de alcance y de función.** **ARC** (*Airlines Reporting
+  Corporation*) opera **exclusivamente en Estados Unidos**; el **BSP** de IATA opera en los mercados
+  de fuera de EE. UU. Y ARC hace **más**: **acredita** agencias **y** liquida, mientras el BSP es
+  principalmente un mecanismo de liquidación. Una sola organización verifica a la agencia, gestiona
+  el reporte y mueve los fondos.
+- **La oportunidad con fecha: ARC ya liquida con órdenes.** ARC lanzó **ARC Connex Orders el 27 de
+  enero de 2026** para transacciones en efectivo y lo **extendió a tarjetas de pago en octubre de
+  2026**, soportando **tanto GDS EDIFACT como NDC**. En 2026 además agrega reporte de **ancillaries**
+  y de modelos **LCC**. **Es el único lugar del mundo donde la liquidación basada en órdenes está en
+  producción para ventas de agencia** — todo lo demás es piloto. Un engagement de retailing moderno
+  en NA tiene un sistema real contra el que integrar; en EMEA todavía no.
+- **El reloj de ARC, y conecta con el plano de custodia.** ARC debita de la cuenta bancaria de la
+  agencia **no antes del quinto día calendario** posterior al cierre del período de reporte.
+  Compárese con el umbral que la pasada 15 encontró en el estado de Washington (**cinco días
+  hábiles** reteniendo fondos del cliente dispara responsabilidad financiera): **son dos relojes de
+  cinco días, uno calendario y otro hábil, y no son el mismo reloj.** Un diseño de tesorería que
+  los confunda queda corto o largo según el mes.
+- **México es el segundo país del mundo en FlexiPay, después de EE. UU.** (ver LATAM) — o sea que
+  el producto de facturación en tiempo real de IATA se probó primero acá.
+- **Dónde vende Globant.** El *bridge* entre *order items* y los registros heredados de billete/EMD.
+  Las fuentes del plano coinciden en que muchas aerolíneas necesitarán puentes entre órdenes y
+  billetes/EMD **durante toda la transición**, y la transición se estima en **3 a 7 años y 50–100
+  millones de USD por aerolínea**. Ese puente es trabajo de integración, no de producto, y **no
+  tiene open source** (ver `repos/foundations.md`).
+- **Conflicto de fuentes registrado y no resuelto:** sobre la **propiedad de ARC**, Wikipedia la
+  describe como empresa **propiedad de aerolíneas** y otra fuente como empresa **privada**. No se
+  resolvió. También: *Ticket Resolution Service* de ARC se cita como ventaja práctica frente al BSP,
+  donde el agente discute las notas de débito directamente con la aerolínea — **es fuente
+  secundaria**, no documento de ARC.
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -1589,6 +1627,40 @@ confirmar que **no publican código** (0 repos cada uno).
   AI Systems» (jul-2026)**. Ninguna de las dos cosas cubre deber de cuidado: **la obligación de este
   plano es laboral y penal, no de AI.**
 
+
+#### Liquidación interlineal — EMEA tiene la cámara y el volumen, y no se encontró regulación propia del plano (2026-11-30)
+
+Decimoséptima pasada. EMEA es donde está **la función de compensación** del mundo, y el dato es de
+escala, no de regulación.
+
+- **El volumen, con las dos cifras separadas porque no son la misma.** Del *Annual Review 2026* de
+  IATA: los sistemas de liquidación procesaron más de **1,94 millones** de facturas interlineales y
+  de proveedores en 2025 (**+18,0 %** contra 2024) y liquidaron más de **89.000 millones de USD**
+  (83.000 millones en 2024). **Sólo la ICH**: **66.010 millones de USD** en 2025, máximo histórico,
+  **+3,6 %** contra 63.750 millones. Tasa de éxito **99,9999 %** y **100 %** en término, entre
+  **más de 580** participantes.
+- **La ICH es también un seguro de contraparte, y eso conecta con el plano de insolvencia.** IATA
+  describe la cámara como la aplicación de los principios de **compensación y neteo**, y dice que
+  **ofrece protección en caso de incumplimiento de pago y/o quiebra**. La pasada 15 encontró el
+  plano de la insolvencia del paquete turístico vacío de software; acá aparece el mecanismo que
+  **sí** existe para el riesgo entre aerolíneas, y es de membresía, no de código.
+- **Una regla de divisa que sí es implementable, y es la única pieza computable públicamente
+  documentada del plano.** Los miembros usan las tasas de IATA para convertir la facturación
+  interlineal a la divisa de facturación, aplicando **las tasas del mes anterior a la facturación
+  del mes corriente**. Es una regla cerrada, verificable y fácil de equivocar: una factura
+  interlineal **no** usa la tasa del día.
+- **Hueco declarado, y es un hueco de verdad.** Se buscó regulación específica de EMEA sobre
+  liquidación interlineal en 2026 y **no se encontró ninguna**. Lo único europeo que apareció fue el
+  **Reglamento de Pagos Instantáneos de la UE (2024)**, que trata de transferencias bancarias
+  instantáneas en general y **ninguna fuente lo conecta con la liquidación interlineal aérea**. No
+  se afirma que no exista: se afirma que **esta búsqueda no la encontró** y que habría que ir a la
+  Comisión Europea y a los reguladores nacionales. *Un hueco informado es información; el silencio
+  se parece demasiado a la cobertura.*
+- **Dónde vende Globant.** Conciliación: la factura interlineal entra por SIS y el extracto bancario
+  entra por **`camt.053`**, y **existe librería abierta para el segundo y ninguna para el primero**
+  ([`camt053`](https://github.com/sebastienrousseau/camt053), dual Apache-2.0 OR MIT, push de hoy).
+  El trabajo vendible es el *matching* entre los dos, y es el patrón del que esta KB ya tiene
+  recetas.
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -2208,6 +2280,38 @@ búsquedas. No hay base para afirmar nada sobre esas jurisdicciones.
   intención**. *[encuestas de proveedores con metodologías distintas: usar como dirección, no como
   magnitud.]* **El contraste con los 0 agentes de este plano es el argumento de venta.**
 
+
+#### Liquidación interlineal — APAC entró a la cámara por la divisa, y es un hecho con fecha (2026-11-30)
+
+Decimoséptima pasada. La noticia de APAC en este plano es pequeña de enunciado y grande de
+consecuencia.
+
+- **Diciembre de 2025: la ICH incorporó el yuan (CNY) como su octava divisa de liquidación.** Es el
+  hecho duro y fechado de la región. Una divisa nueva en una cámara de compensación no es cosmética:
+  cambia el neteo, cambia la exposición y cambia la tabla de conversión que usa cada participante
+  (con la regla del mes anterior, ver EMEA).
+- **El crecimiento está acá.** Las aerolíneas de Asia-Pacífico tuvieron el crecimiento de pasajeros
+  más fuerte de 2025, con tráfico internacional **+10,9 %** interanual. La previsión de IATA de
+  diciembre de 2025 proyecta **+4,9 %** de RPK global en 2026, **liderado por APAC con +7,3 %**, por
+  el impulso económico de **China, India y Vietnam**. Más tráfico internacional en una región con
+  muchos operadores es, mecánicamente, **más interlineal**: es la región donde el volumen del plano
+  crece más rápido.
+- **Hueco declarado, con el falso positivo escrito para que nadie lo repita.** Se buscó
+  específicamente cómo aplica el **GST de India** a la facturación interlineal y si China adoptó un
+  arreglo relacionado, y **no se encontró nada del plano**. Lo que devuelven las búsquedas son las
+  **«Goods and Services Tax Settlement of Funds Rules, 2026»** de India (notificadas en marzo de
+  2026), que son el **reparto de recaudación de GST entre el Centro y los estados** — *settlement*
+  en sentido fiscal-federal, **no** liquidación interlineal aérea. **Es una colisión de vocabulario
+  y hay que saltearla.** Tampoco se obtuvo desglose de la ICH por país para India, China o Japón.
+- **Y el antecedente regulatorio que esta KB ya tenía:** la pasada 14 encontró que **APAC tiene el
+  comprador más claro del mundo** en cumplimiento de tripulación, porque la DGCA no cedió tras la
+  crisis de IndiGo. El patrón se repite: APAC es la región donde el regulador aéreo **ejecuta**.
+- **Dónde vende Globant.** Multi-divisa. Un neteo con ocho divisas y tasas del mes anterior es
+  exactamente el problema que resuelve
+  [`antoniokuo/fx-multilateral-netting-engine`](https://github.com/antoniokuo/fx-multilateral-netting-engine)
+  —grafos, multi-parte, multi-divisa— **y ese repo no tiene archivo de licencia**, así que sirve
+  como referencia de diseño y no como dependencia. El motor que sí se puede usar es
+  [`SetOff-Org/setoff-engine`](https://github.com/SetOff-Org/setoff-engine) (Apache-2.0).
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -2905,6 +3009,43 @@ nombra para que la próxima pasada sepa que es terreno virgen y no lo cuente com
 - ⚠️ **Sigue sin aparecer regulación de AI específica de travel en la región**, y las búsquedas de
   este plano tampoco la encontraron. Se escribe para que el silencio no se lea como cobertura.
 
+
+#### Liquidación interlineal — en LATAM la noticia de 2026 es carga, no pasajeros, y conviene decirlo así (2026-11-30)
+
+Decimoséptima pasada. Es el caso donde la respuesta honesta es que **el movimiento regional está en
+otro lado del que uno iría a buscar**.
+
+- **Lo que de verdad pasó en 2026 es CASS, el sistema de liquidación de carga aérea**, no el
+  interlineal de pasajeros:
+  - **México**: IATA lanzó el **CASS doméstico en abril de 2026**. Y **México es el segundo país
+    del mundo, después de Estados Unidos, en implementar IATA FlexiPay** (facturación en tiempo
+    real y arreglos de prepago). Es el dato LATAM más fuerte del plano: **la región no va atrás acá,
+    va segunda.**
+  - **Brasil**: CASS doméstico **planificado para principios de 2027** — **no está vivo**. Brasil
+    registró más de **791.000 toneladas** de carga aérea en 2025, con el **7,9 %** de tráfico
+    doméstico.
+  - **Paraguay**: prevé abrir **CASS Export en el último trimestre de 2026**.
+- **Hueco declarado:** no se encontró **nada específico de liquidación interlineal de pasajeros vía
+  ICH para aerolíneas regionales de Brasil o México en 2026**. Se buscó. Lo que hay es carga. Quien
+  prepare una reunión de pasajeros en LATAM no debería llevar las cifras de CASS como si fueran del
+  plano de pasajeros.
+- **El precedente que hay que tener a mano, porque es el riesgo real del plano en la región.** A
+  **Interjet** (México) IATA la suspendió **enteramente, incluido su Billing and Settlement Plan**.
+  **La expulsión de la liquidación es un evento de muerte comercial**, no una sanción
+  administrativa: una aerolínea fuera del BSP no puede cobrar por el canal de agencias. Es el
+  complemento exacto del hallazgo de la pasada 15 en esta misma región: **el Cadastur brasileño
+  prueba existencia, no solvencia** — y acá, simétricamente, **la membresía de liquidación es lo que
+  prueba que se puede cobrar.** (La fuente de Interjet es una entrada enciclopédica y el hecho es
+  **histórico, post-pandemia, no de 2026**; se registra como precedente, no como novedad.)
+- **Dónde vende Globant.** Dos frentes concretos y distintos: (1) integración de CASS doméstico y
+  **FlexiPay** en México, que existe hoy y tiene poquísimos implementadores en el mundo porque es el
+  segundo país; (2) preparación para el **CASS doméstico de Brasil de 2027** — una fecha futura y
+  conocida, que es la condición que esta KB identificó como la que **sí** produce trabajo planificable.
+- **Y el dato de licencia que le toca a la región:** la pasada 11 encontró que en comprobante fiscal
+  **la capa open source más fuerte del mundo es brasileña** (`wmixvideo/nfe`, 770★, Apache-2.0),
+  porque Brasil obliga desde 2008. En liquidación interlineal **no hay equivalente**: la obligación
+  es de membresía privada, no estatal, y **la membresía privada no generó código abierto en ninguna
+  región.**
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,

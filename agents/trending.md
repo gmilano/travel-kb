@@ -12,6 +12,45 @@ updated: 2026-11-30
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-11-30 — decimoséptima pasada (plano de la liquidación interlineal: 7★ es el techo de la capa, y el repo más estrellado es *Bee Movie*)
+
+**Qué entra esta semana.** Nada vertical: la capa agentic de liquidación interlineal son **tres
+repos de 0★ y ninguno tiene archivo de licencia**
+([`guardian_adm`](https://github.com/chocoff/guardian_adm),
+[`BITRE_Airline_Audit`](https://github.com/rennychan/BITRE_Airline_Audit),
+[`airlines-interline-intelligence-case`](https://github.com/TauannaLemos/airlines-interline-intelligence-case)).
+Lo que entra es horizontal y nació este año:
+
+| Nombre | Repo | Licencia (archivo leído) | Stars | Último push | Nota |
+|--------|------|--------------------------|-------|-------------|------|
+| payment-reconciliation-agent | [adithyaathreya2264/payment-reconciliation-agent](https://github.com/adithyaathreya2264/payment-reconciliation-agent) | Apache-2.0 (11.356 B) | 7 | 2026-08-29 | Entra primero. **El repo mejor estrellado de todo el plano tiene 7★** |
+| camt053 | [sebastienrousseau/camt053](https://github.com/sebastienrousseau/camt053) | **Apache-2.0 OR MIT** (dual) | 3 | **2026-11-30** | Entra con push de hoy. Conciliación bancaria ISO 20022 |
+| ledgerloop | [DylanMerigaud/ledgerloop](https://github.com/DylanMerigaud/ledgerloop) | MIT (1.070 B) | 2 | 2026-11-16 | Entra. El único de su grupo con mantenimiento sostenido |
+| ai-finance-agent-team | [MirMakarim/ai-finance-agent-team](https://github.com/MirMakarim/ai-finance-agent-team) | MIT (1.073 B) | 1 | 2026-10-17 | Entra. Creado y pusheado el mismo día |
+
+**La medición de la semana, y es la que hay que recordar.** Doce búsquedas del plano vertical,
+**diez en cero**: `interline settlement`, `interline billing`, `airline proration`,
+`prorate airline fare`, `IATA SIS invoicing`, `simplified interline settlement`,
+`billing settlement plan IATA`, `airlines reporting corporation ARC`, `IATA ICH clearing`,
+`multilateral interline traffic agreement` — **cero cada una**. El plano mueve **89.000 millones de
+USD al año** y no tiene un motor de prorrateo abierto en el mundo.
+
+**La trampa de la semana: *Bee Movie*.** `airline clearing house` devuelve **un** repo:
+[`danderfer/Comp_Sci_Sem_2`](https://github.com/danderfer/Comp_Sci_Sem_2), 230★, y es **el guion de
+*Bee Movie*** (*«According to all known laws of aviation, there is no way that a bee should be able
+to fly…»*). Encabezó por estrellas **cuatro** búsquedas distintas del plano. Es el repositorio más
+estrellado que toca este plano y no es software de aviación.
+
+**Trampa de licencia nueva: la licencia-puntero.** El `LICENSE` de `camt053` son **199 B** que
+apuntan a `LICENSE-APACHE` y `LICENSE-MIT`. El API de GitHub dice `NOASSERTION` sobre **el arreglo
+más permisivo que existe**. Confirma por enésima vez que el API **sub-declara** y nunca
+sobre-declara.
+
+**Trampa de vocabulario, y costó dieciséis pasadas.** `grep -ric interline` sobre esta KB daba 8
+aciertos y **los 8 eran la empresa `interline-io`** (Transitland, datos de transporte). El plano
+parecía cubierto y estaba virgen. Igual que «crew» en la pasada 14. **Leer los aciertos antes de
+declarar un plano cubierto.**
+
 ## 2026-11-30 — decimosexta pasada (plano del deber de cuidado: la obligación es del empleador y la capa agentic es cero)
 
 **Lo nuevo de la semana en este plano: nada, y por primera vez el conteo lo confirma en vez de

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # ✈️ Travel & Hospitality KB
@@ -10,7 +10,7 @@ updated: 2026-11-29
 > Concierge digital, booking agents, itinerarios verificables, servicing de disrupción,
 > revenue management.
 
-## Estado al 2026-11-29
+## Estado al 2026-11-30
 
 Reescritura completa. El contenido anterior databa del 2026-07-02 y tenía filas de ejemplo
 publicadas como datos (celdas de guión con la leyenda de pendiente), repos muertos y colisiones de keyword
@@ -116,6 +116,33 @@ del archivo de licencia**, no del badge.
    el propio Ministerio brasileño advierte que estar en el Cadastur **«não deve ser encarada
    isoladamente como garantia de segurança»**: **un registro prueba existencia, no solvencia.**
 
+11. **El cálculo es público, el manual se pide por mail, y el código abierto es cero — y eso ahora
+   es una regla reutilizable.** (decimoséptima pasada, 2026-11-30) El plano de **quién le paga a
+   quién cuando el viajero vuela con dos aerolíneas en un billete** mueve **89.000 millones de USD
+   al año** (1,94 M de facturas interlineales en 2025, **+18 %**; sólo la ICH **66.010 M USD** entre
+   **580+** participantes) y **no tiene un motor de prorrateo abierto en el mundo**: **diez de doce
+   búsquedas verticales en cero**. El prorrateo **es** un cálculo puro, así que esto **refina** la
+   ley de la pasada 15: *una obligación que se descarga con un cálculo sólo produce software abierto
+   si la **especificación** se puede leer sin firmar nada.* Acá no se puede, por dos vías
+   acumulativas: el **ePMP se solicita por mail** a `prorate@iata.org` y **rige tres meses** (no se
+   vendoriza ni se fija en una versión), y la otra mitad de los insumos son **Special Prorate
+   Agreements, contratos bilaterales confidenciales** — no están pagos, **no son citables**.
+   Queda una curva de tres puntos que sirve para los doce verticales: **especificación gratis y
+   legible por máquina → código en volumen; en tienda → poco; por mail y confidencial → cero.**
+   Dos inversiones más: **el valor de liquidación se muda de *después del vuelo* a *el momento de
+   buscar*** (ONE Order / Res. 750a), con lo que **el agente que arma el itinerario pasa a fijar un
+   precio entre dos empresas que no son su principal** —primer plano de esta KB donde el riesgo
+   agentic no es incumplir sino **fijar un precio ajeno**—; y **el neteo no es el libro contable**:
+   el libro está resuelto y es permisivo (TigerBeetle 17.516★), mientras `multilateral netting`
+   devuelve **34 repos y ninguno pasa de 2★**, con **cuatro de cinco creados en 2026**.
+   **North America es la única región con infraestructura propia** (dos cámaras, ICH **y** ACH; ARC
+   es sólo de EE. UU. y además **acredita**) y **la única donde las órdenes ya liquidan** (ARC Connex
+   Orders, **27 de enero de 2026**). En **LATAM la noticia de 2026 es carga, no pasajeros** (CASS
+   doméstico en México en abril de 2026, y **México es el segundo país del mundo en FlexiPay**;
+   Brasil recién en 2027). Y la trampa más barata de evitar y más cara de no ver: el repositorio
+   **más estrellado de todo el plano** (230★, encabeza **cuatro** búsquedas) es **el guion de
+   *Bee Movie***.
+
 ## Estructura
 
 ```
@@ -125,7 +152,7 @@ travel-kb/
 │                 #   pago, visibilidad, plano terrestre + brechas medidas
 ├── verticals/     # Plataformas reales customizables con AI (QloApps, Odoo, HAIP, Kamra)
 ├── intel/         # Mercado y tendencias, con oportunidades por región
-└── compose/       # 46 recetas concretas con repos nombrados
+└── compose/       # 49 recetas + 17 patrones concretos con repos nombrados
 ```
 
 ## Uso
