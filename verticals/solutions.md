@@ -882,3 +882,61 @@ lista de pasajeros)      →  SE ESCRIBE DE CERO. No hay nada que adoptar.
 **Es la segunda vez en la historia de esta KB que la recomendación vertical es «no uses la
 vertical del sector»** —la primera fue el pase 16 de la KB de healthcare, y ahí el motivo fue
 que las verticales eran todas copyleft. **Acá el motivo es distinto y peor: no hay verticales.**
+
+## Mercancía peligrosa — hay vertical, y está del lado de la carga; la cabina no tiene ninguna (2026-12-01, decimonovena pasada)
+
+**Quinta vez que esta KB mira una vertical y la primera para el deber de aceptación de artículos
+peligrosos.** El resultado es el más nítido de las cinco: **la vertical existe, es madura, es
+propietaria, y resuelve el problema del lado equivocado del avión.**
+
+### El titular a desplazar, y hay que nombrarlo en la primera reunión
+
+**IATA DG AutoCheck** valida declaraciones de mercancías peligrosas (DGD) contra la **DGR vigente,
+*incluyendo las variaciones de Estado y de operador***. En **marzo de 2026** IATA le sumó
+**DG Digital** —declaración sin papel— como módulo integrado o solución autónoma. Adopción
+reportada: Air France/KLM, Japan Airlines, All Nippon Airways y dnata, esta última conectándolo a
+su almacén sobre **iCargo de IBS Software**. IATA ofrece además un asistente de IA sobre la DGR y
+el ICHM. *(Fuentes: páginas propias de IATA — material de marketing del proveedor, no verificación
+independiente.)*
+
+**La cifra que explica por qué el titular invirtió.** IATA CargoIS reporta un aumento de **17,5%
+interanual en 2025** en volumen de mercancías peligrosas, **impulsado en buena medida por las
+baterías de litio**, sobre un orden de **~1,25 millones** de envíos DG al año entre aerolíneas,
+transitarios y agentes de tierra. *(Cifras de IATA; marcadas como del proveedor.)*
+
+> **LA DIVISIÓN QUE DEJA EL HUECO FACTURABLE, Y ES LA MISMA FORMA QUE ESTA KB VIO EN EDUCATION Y
+> AUTOMOTIVE.** `DG AutoCheck` resuelve **la declaración de un expedidor sobre un envío de carga**:
+> hay un documento, un expedidor identificado, un contrato y una cadena de custodia. **El deber de
+> cabina no tiene ninguna de las cuatro cosas**: no hay declaración, el "expedidor" es un pasajero
+> que no sabe que transporta mercancía peligrosa, el objeto es un accesorio de consumo con una
+> etiqueta en mAh, y la decisión se toma en **segundos, en puerta o en el control de seguridad**.
+> **Ninguna plataforma —abierta o propietaria— ubicada en esta pasada cubre el lado cabina.**
+
+Y el detalle que convierte eso en argumento comercial: **DG AutoCheck ya modela las "State and
+Operator Variations"**, que es exactamente el objeto que el bloque de EMEA de `intel/market.md`
+identifica como el único que de verdad obliga en Europa (porque EASA sólo publicó un boletín no
+vinculante y la regla la pone cada transportista). **El titular demostró que ese objeto es
+modelable y vendible. Lo hizo para carga. Nadie lo hizo para el pasajero.**
+
+### Zonas de aterrizaje abiertas, y ninguna es una vertical de viajes
+
+No hay un "Odoo de mercancías peligrosas". Lo que hay son **tres substratos** que pueden alojar la
+pieza, con licencia verificada por bytes en `repos/foundations.md`:
+
+| Zona de aterrizaje | Licencia | Qué aporta | Límite honesto |
+|---|---|---|---|
+| [`eclipse-tractusx/digital-product-pass`](https://github.com/eclipse-tractusx/digital-product-pass) | **Apache-2.0** (11.504 B `33255181dfdb`) | La única pieza del plano con **custodio institucional** (Eclipse Tractus-X) y licencia permisiva. Visor de pasaporte digital de producto. | Es un **visor de DPP industrial**, no un motor de aceptación. Sin push desde **2025-09-18**. |
+| [`batterypass/BatteryPassDataModel`](https://github.com/batterypass/BatteryPassDataModel) | **CC-BY-4.0** (sólo en README) | **El esquema** donde viven química, capacidad y conformidad: el insumo que el plano necesita y que hoy nadie tiene. | **Borrador autodeclarado**, "demonstration purposes only", **"subject to change without notice"**. No contratable. |
+| [`CSOAI-ORG/meok-iata-dgr-air-cargo-mcp`](https://github.com/CSOAI-ORG/meok-iata-dgr-air-cargo-mcp) | **MIT** (1.089 B `1c9416eae30e`) | Oráculo MCP de DGR / Anexo 18 / instrucciones de embalaje de litio. | **Carga, no cabina.** Y 0★: una persona, un mes de vida pública. |
+
+### Lo que NO se tabuló, y por qué
+
+- **Ningún módulo del app-store de Odoo**, por la razón de siempre en esta KB: sin dirección git
+  verificable no hay licencia verificable.
+- **`kish210/airload`**, aunque sea software de operaciones de vuelo real (peso y balance,
+  AHM 560): su `LICENSE` dice **"All rights reserved"**. Aparece en `repos/foundations.md`
+  **sólo para que nadie lo tome por abierto.**
+- **Labelmaster y DGOffice**: nombres que aparecieron como hipótesis del mercado propietario y
+  **las búsquedas NO los confirmaron**. **No se nombran como titulares porque no se verificaron**
+  — y nombrar un competidor sin verificarlo es el tipo de dato que vuelve como error en una
+  reunión.

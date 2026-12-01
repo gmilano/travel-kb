@@ -2016,3 +2016,80 @@ Las otras colisiones medidas, porque cada una cuesta una hora si no está escrit
 > No hay en esta tabla un repo que emita un reporte MRV, que arme una lista de pasajeros para
 > un *single window*, que calcule allowances del ETS ni que liquide el impuesto mexicano por
 > pasajero. Eso no es un hueco del relevamiento: es el estado del mundo al 2026-12-01.
+
+## Mercancía peligrosa en cabina — el plano partido en dos mitades, y la mitad con formato publicado es la única con ecosistema (2026-12-01, decimonovena pasada)
+
+**Este plano es un experimento natural, y confirma la lección de automotive desde el lado
+negativo.** La KB de automotive concluyó (pase 19) que *lo que hay que publicar para que exista
+oferta abierta no es la regla, es el formato de fichero*. Ese hallazgo comparaba **cuatro
+regiones**. Este plano lo prueba **dentro de un solo plano, con las dos mitades a la vez**:
+
+| Mitad del plano | Qué publica la autoridad | Oferta open source medida |
+|---|---|---|
+| **El deber en puerta** (cuántos, cuántos Wh, dónde, si se usa) | Un **cuadro de umbrales** (FAA), un **boletín no vinculante** (EASA), una **marca de certificación** (CAAC 3C), una **instrucción suplementaria** (ANAC) | **Desierto.** `lithium battery watt hour calculator` **0**, `dangerous goods aviation` **0**, `NOTOC` **0**. El único implementador real está **sin licencia**. |
+| **El dato del dispositivo** (química, capacidad, lote, conformidad) | Un **formato de fichero y un modelo de datos**: el pasaporte digital de baterías del **Reglamento (UE) 2023/1542** | **Ecosistema.** Modelo de datos de 71★, visor Apache-2.0 con gobernanza Eclipse, y dos aplicaciones independientes. |
+
+**El mecanismo es el mismo que en automotive y por eso vale como confirmación, no como repetición:**
+un **formato** es una especificación que cualquiera puede implementar, así que los voluntarios la
+implementan; un **umbral** es un número que cada quien recalcula en su propio esquema, y un
+**certificado** hace que la conformidad cuelgue de un artefacto acreditado. **Aquí la misma
+obligación física —esta batería, en este avión— cae en los dos regímenes a la vez**, y la oferta
+abierta aparece sólo del lado del formato.
+
+### La capa fundacional del dato de batería, con licencia verificada por bytes
+
+| Repo | Licencia (byte-read) | ★ | `pushed_at` | Para qué sirve en este plano |
+|---|---|---|---|---|
+| [`batterypass/BatteryPassDataModel`](https://github.com/batterypass/BatteryPassDataModel) | **CC-BY-4.0 — declarada SÓLO en el README; fichero `LICENSE` AUSENTE (probado 2 ramas × 9 nombres)** | **71** | 2026-09-14 | El modelo de datos del pasaporte de baterías del proyecto Battery Pass (WP4, Circulor GmbH). Es **el esquema** donde vive la capacidad, la química y la conformidad. |
+| [`eclipse-tractusx/digital-product-pass`](https://github.com/eclipse-tractusx/digital-product-pass) | **Apache-2.0** 11.504 B `33255181dfdb` | 50 | 2025-09-18 | Visor de pasaportes digitales de producto bajo gobernanza **Eclipse Tractus-X**. La única pieza del plano con custodio institucional. |
+| [`aarushkx/batris-project`](https://github.com/aarushkx/batris-project) | **MIT** 1.069 B `1e5eaad05a91` — *Team Ascend* | 13 | 2026-09-10 | Trazabilidad y fiabilidad de batería para pasaporte de EV. Joven y permisivo. |
+| [`ODATANO/NIGHTPASS`](https://github.com/ODATANO/NIGHTPASS) | **AUSENTE — probada**, sin concesión en README | 10 | 2026-11-26 | App de consumidor del DPP del Reglamento (UE) 2023/1542, con servicio SAP CAP y tres niveles de divulgación. **Inservible como base.** |
+| [`astepe/sds_parser`](https://github.com/astepe/sds_parser) | **MIT** 1.066 B `23a86317e7c8` — *Aris Stepe, 2019* | **35** | 2023-10-04 | El repo **más estrellado con licencia permisiva** de toda la cadena DG/SDS. Extrae datos de hojas de seguridad. **Sin push desde 2023.** |
+| [`satiesh-sheriff/sds-parser`](https://github.com/satiesh-sheriff/sds-parser) | **MIT** 1.071 B `ff7eda45ae1e` | 0 | 2026-11-19 | Parser **basado en reglas, sin IA** de hojas de seguridad. Pusheado hace doce días: es la capa viva. |
+| [`vladvuc/sds-extract`](https://github.com/vladvuc/sds-extract) | **AUSENTE — probada**, sin concesión en README | 0 | 2026-11-05 | Parser de SDS con LLM local. **No entregable.** |
+| [`kish210/airload`](https://github.com/kish210/airload) | **"All rights reserved"** 3.457 B `f096632405d0` *(etiqueta de API: `NOASSERTION`)* | 0 | 2026-08-20 | Peso y balance y hoja de carga **IATA AHM 560**. Se tabula **para que nadie lo tome por abierto**. |
+
+**Son 8 filas reales.** Cinco con licencia establecida por byte-read, tres con **ausencia probada**
+sobre 2 ramas × 9 nombres. El mínimo de cinco se cumple **sin rellenar**.
+
+### El fichero ausente que sí tenía concesión — y es Creative Commons, otra vez
+
+`batterypass/BatteryPassDataModel` es el caso más instructivo de la pasada. **71★, ningún fichero
+de licencia**, y su README §License dice textualmente:
+
+> *"This work is made available under Creative Commons Attribution 4.0 International (CC-BY-4.0)
+> license. See the [LICENSE](https://creativecommons.org/licenses/by/4.0/legalcode) file for more
+> details."*
+
+**Tres cosas a la vez, y las tres importan:**
+
+1. **Es la forma "delegación a una URL"** que automotive registró — pero aquí el destino **está
+   vivo** (en automotive la delegación apuntaba a un 404). O sea: la delegación no es por sí misma
+   un defecto; **es un defecto cuando el destino muere**, y eso sólo se sabe verificando.
+2. **CC-BY-4.0 confirma el hallazgo del pase 18 de esta misma KB** —*"la licencia que bloquea es
+   Creative Commons, no la GPL"*—. Y lo confirma **en un plano completamente distinto**: no es
+   una coincidencia de dominio, es que **los artefactos de datos y esquema del vertical de viajes
+   se publican bajo licencias de documento**. CC-BY no es una licencia de software: no concede
+   patentes, no trae exención de garantía apta para código, y su cumplimiento es de atribución.
+   Para un **esquema** es tolerable; para una **librería** no.
+3. **El propio README se desautoriza.** Dice que el modelo está *"still in draft mode and not
+   finished"*, que los esquemas son *"for demonstration purposes only"*, sin garantía de exactitud
+   ni integridad, y **"subject to change without notice"**. → **Incluso la mitad del plano que SÍ
+   tiene formato publicado no es todavía contratable.** Un SOW que prometa conformidad contra este
+   esquema está prometiendo contra un borrador que puede cambiar sin aviso.
+
+### Control de bytes: la cadena canónica NO cubre este Apache
+
+El Apache-2.0 de `eclipse-tractusx/digital-product-pass` mide **11.504 B** `33255181dfdb`. La
+cadena canónica que esta flota viene registrando —**11.358 B** `cfc7749b96f6`, byte-idéntica en
+`traccar`, `timefold`, `rucinpk/driver-hours` y `nadirnet/nadir-core`, **cruzando ya dos
+industrias y cinco repos**— **no coincide**: son **146 bytes más**. Misma etiqueta, fichero
+distinto. Y del lado MIT, este plano observó **diez tamaños distintos** todos etiquetados MIT:
+1.064, 1.065, 1.066, 1.068, 1.069, 1.071, 1.074, 1.079, 1.089 y 2.172 B. **Ni la etiqueta ni el
+conteo de bytes identifican una concesión** — quinta pasada consecutiva que esto se confirma.
+
+Y un par nuevo para la cadena de AGPL: [`liketrek/TREK`](https://github.com/liketrek/TREK)
+—**16.071★, el repo de viajes más estrellado que ha medido esta flota**, pusheado **hoy**— es
+**AGPL-3.0** de **34.522 B** `4df3c306ddda`. El par AGPL de automotive medía 34.260 B y
+**34.523 B**: **un (1) byte de diferencia** con este. **Tres ficheros AGPL-3.0, tres hashes, tres
+tamaños dentro de un rango de 263 bytes.**

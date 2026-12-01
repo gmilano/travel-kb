@@ -1215,7 +1215,7 @@ condominio**, que no existe en VRP ni en OpenSTR. VRP es **CC0-1.0** y declara s
 explícitamente *«jurisdiction-neutral: never constrained to any specific country»* — es decir,
 **está diseñado para recibir esa extensión y no hay que pedir permiso para proponerla**.
 
-## 35. El gradiente regulatorio inverso: el código se derrumba donde empieza la responsabilidad
+## 59. El gradiente regulatorio inverso: el código se derrumba donde empieza la responsabilidad
 
 *(decimocuarta pasada, 2026-11-29 — plano de la tripulación)*
 
@@ -1246,7 +1246,7 @@ seguidos, dos esquemas abiertos, cero evaluadores. **Deja de ser una observació
 predicción por defecto**: en cualquier plano nuevo de travel donde haya obligación legal, buscar
 primero el esquema, asumir que el evaluador falta, y cotizar el evaluador.
 
-## 36. El regulador es el mejor publicador de datos del plano — y eso invierte el supuesto del dato
+## 60. El regulador es el mejor publicador de datos del plano — y eso invierte el supuesto del dato
 
 Trece planos enseñaron que el dato es lo escaso. Este lo da vuelta: **la ley está publicada en XML
 oficial, con esquema, gratis y verificable por hash.**
@@ -1270,7 +1270,7 @@ requiriendo reconstrucción** desde el texto, y un hipervínculo que muestra `OR
 al **encabezado padre**, no al párrafo `(c)`. El XML no resuelve la granularidad fina: la resuelve
 un adaptador determinista.
 
-## 37. La regla del pagador se responde «sí» tres veces por primera vez en esta KB
+## 61. La regla del pagador se responde «sí» tres veces por primera vez en esta KB
 
 El pase de salud formuló P33: ¿quién está obligado y tiene presupuesto? ¿es vinculante **hoy**?
 ¿hay cifra de daño en fuente primaria? Allí la respuesta fue «un ministerio financiado por
@@ -1292,7 +1292,7 @@ demás aerolíneas se adaptaron a las mismas reglas sin problema**. Eso conviert
 argumento de **ejecución**, no de regulación injusta: el regulador no se movió, la planificación
 falló.
 
-## 38. Un término de dominio puede ser *anexado* por un framework de IA
+## 62. Un término de dominio puede ser *anexado* por un framework de IA
 
 `crew scheduling agent LLM` = **9** repos y los **seis primeros son "crews" de agentes**, ninguno de
 aviación. El primer resultado de `crew rostering` coordina **sesiones de Claude Code**. El tercero de
@@ -1706,3 +1706,98 @@ Vale como advertencia de método para toda la flota: en este plano el término d
 obligación devuelve un ejercicio de machine learning, y el término `marina` devuelve un
 temporizador Pomodoro de 2.453★. **Censar la colisión antes de concluir el vacío** evitó, en
 este pase solo, cuatro conclusiones falsas.
+
+## La mercancía peligrosa en cabina — el conjunto de reglas de cara al pasajero que se movió más rápido del vertical (2026-12-01, decimonovena pasada)
+
+> **DEFECTO DE NUMERACIÓN REPARADO EN ESTA PASADA, Y SE EXPLICA POR QUÉ SÍ SE TOCÓ.** Este fichero
+> tenía **cuatro IDs duplicados**: `## 35`–`## 38` aparecían **dos veces** (la tanda de
+> reseñas/precio alrededor de las líneas 696-808 y la tanda del gradiente regulatorio en las
+> 1218-1295), porque una pasada anterior **reinició la secuencia en 35** cuando el máximo real era
+> **58**. A diferencia del caso de `compose/patterns.md` en la KB de automotive —donde los IDs en
+> colisión **sí tenían referencias** y por eso se documentaron sin renumerar— acá se verificó con
+> `grep` sobre **toda la KB** que **ninguna referencia apunta a "tendencia 35-38"** (cero
+> coincidencias). Siendo la renumeración demostrablemente segura, y siendo que el compilador
+> construye **entidades tipadas** desde estos encabezados —dos secciones con el mismo ID colapsan
+> en una sola entidad, que es exactamente la clase de daño que esta flota viene persiguiendo— la
+> segunda tanda se renumeró a **59-62** conservando los títulos **carácter por carácter**. Son
+> **4 líneas modificadas y son las 4 únicas supresiones no-frontmatter del diff de esta pasada.**
+> **LA TRAMPA QUE CASI VUELVE A PASAR:** `grep -oE '^## [0-9]+\.' | tail -3` devuelve **orden de
+> fichero, no orden numérico**, y decía "38" cuando el máximo era 58. La regla correcta es
+> `grep -oE '^## [0-9]+\.' intel/trends.md | grep -oE '[0-9]+' | sort -n | tail -1`.
+
+## 63. El primer plano de los diecinueve donde la norma global cambió **durante** el año que la KB mide
+
+Los dieciocho planos anteriores miraron obligaciones que se mueven en escalones de años. Este se
+movió **cuatro veces en veintiún meses**, y de cara al pasajero:
+
+| Fecha reportada | Qué cambió | Autoridad |
+|---|---|---|
+| 2025-03-01 | Prohibido el compartimento superior para power banks y repuestos | Corea (MOLIT) |
+| 2025-06-28 | Prohibidos los power banks **sin marca 3C** en vuelos domésticos | China (CAAC) |
+| **2026-03-27** | **Power banks como categoría propia**: tope de **2 por pasajero**, sólo cabina, prohibido recargarlos a bordo | **ICAO** (Addendum nº 1, TI 2025-2026) |
+| 2026-04-20 / 04-24 | Dos unidades ≤160 Wh (Corea); carry-on, ≤2, ≤160 Wh y prohibido cargar desde la toma (Japón) | Corea, Japón |
+
+**Por qué importa para producto y no sólo para *compliance*.** Un deber que cambia cuatro veces en
+veintiún meses **no se puede hornear en el código**. El artefacto correcto no es una calculadora:
+es un **registro de reglas versionado y fechado**, con la cita textual de cada campo. Es
+precisamente la forma que tiene el único repo del plano (`gate-check`: 30 reglas, 60 páginas
+capturadas, cada campo respaldado por una cita) — **y está sin licencia**.
+
+## 64. Cuando el regulador publica un número en vez de un esquema, el esquema lo inventa un voluntario — y muere con él
+
+Esta es la lección transversal de la pasada, y **refina** la de automotive (*"el formato publicado
+es el foso"*) en vez de repetirla.
+
+En este plano **ninguna** autoridad publica un formato: la FAA publica un **cuadro de umbrales**,
+EASA un **boletín no vinculante**, la CAAC una **marca de certificación**, la ANAC una
+**instrucción suplementaria** en PDF. Resultado: la capa abierta tuvo que **inventar su propio
+esquema** —`batteryRule` en `gate-check`, con bandas, conteos y condiciones a bordo— y un esquema
+inventado **no tiene custodio**: nació en el repo de una persona, sin licencia, y el plano entero
+depende de él.
+
+**El contraste está dentro del mismo plano y es la prueba.** La otra mitad —**el dato del
+dispositivo**— sí tiene formato publicado (el pasaporte digital de baterías del Reglamento (UE)
+2023/1542) y ahí sí hay ecosistema: modelo de datos de **71★**, visor **Apache-2.0** con
+gobernanza **Eclipse**, y dos aplicaciones más. **Misma obligación física, dos regímenes de
+publicación, dos resultados opuestos.**
+
+→ **Enunciado:** un **umbral** se recalcula en el esquema de cada quien y por eso no acumula; un
+**formato** es una especificación que cualquiera puede implementar y por eso acumula custodios.
+**La severidad de la norma no predice la oferta abierta; la forma del artefacto publicado sí.**
+
+## 65. La distancia entre "uso IA para planificar" y "dejo que la IA decida" es el hueco donde cabe este plano
+
+Los números de 2026, **todos de prensa sectorial o de encuestas de proveedor y marcados como
+tales**: Klook reporta **91%** de viajeros usando herramientas de IA para planificar (11.000
+encuestados); Marriott Bonvoy reporta en EMEA **50%**, desde 26% dos años antes, y **29%** en la
+franja 55-64 desde 18% en 2024; en APAC se reporta **64-67%** y **46%** en ASEAN; LATAM lidera
+**familiaridad** con **89%**. Trip.com reporta que el volumen de órdenes asistidas por IA creció
+**~400%** interanual.
+
+**Y enfrente, el número que ordena todo:** en un estudio de Oliver Wyman de abril de 2026, sólo
+**7%** de los consumidores dejaría que un asistente de IA **se encargue de todo** y le notifique
+el resultado. Phocuswright describe 2026 como el paso de la experimentación a la ejecución, con
+**60%+** experimentando o escalando IA agentic pero **despliegues todavía tácticos**.
+
+**La lectura para esta KB.** Un plano como el de la batería **no pide delegación**: pide una
+respuesta correcta, citada y verificable sobre un hecho de alto riesgo, **sin comprar nada**. Es
+el perfil exacto donde el 91% y el 7% no se contradicen — **el usuario quiere que la máquina
+*sepa*, no que la máquina *decida***. De los diecinueve planos, es el que mejor encaja con el
+Patrón 19 y con la frontera que esta flota viene sosteniendo.
+
+## 66. En EMEA el objeto regulado es la política del transportista, y el titular ya demostró que eso se vende
+
+EASA publicó un **SIB** —recomendación—, así que la regla vinculante la pone **cada aerolínea**:
+el grupo Lufthansa prohibió uso y carga a bordo desde mediados de enero de 2026, y para Ryanair
+**no se ubicó** política. Un corpus así —sin formato, sin fecha uniforme, distinto entre
+aerolíneas del mismo grupo— parece imposible de productizar.
+
+**Pero ya está productizado, del otro lado del avión.** **IATA DG AutoCheck** valida contra la DGR
+*"including State and Operator Variations"*, y en **marzo de 2026** IATA le sumó **DG Digital**.
+Es decir: **el objeto "variación de Estado y de operador" es modelable, mantenible y vendible — y
+el titular lo probó.** Lo hizo para **carga**. **Para el pasajero en cabina no lo hizo nadie.**
+Ese es, en una línea, el argumento comercial del plano.
+
+**El contexto que explica el apetito del comprador:** IATA CargoIS reporta **+17,5% interanual en
+2025** en volumen de mercancías peligrosas, **impulsado por baterías de litio**. *(Cifra de IATA,
+marcada como del proveedor.)*

@@ -329,6 +329,51 @@ la 2017/2109 y el Reglamento 1177/2010** es de **fuente secundaria concordante**
 en cada punto. `WebSearch` sí funciona; `github.com` y `raw.githubusercontent.com` sí resuelven,
 y por eso las licencias y los metadatos de repos de este pase **sí** son de primera mano.
 
+### La batería, la cifra que ordena el decimonoveno plano (2026-12-01)
+
+**La cifra es 3,7 — y es un voltaje, no un precio.** Los dieciocho planos anteriores de esta KB se
+ordenaron por una cifra de dinero o de volumen. Este se ordena por la **tensión nominal de la
+celda**, porque es el número que decide si un dispositivo embarca.
+
+Casi ningún power bank imprime su capacidad en vatios-hora: imprime **mAh**. La conversión es
+`Wh = mAh × V / 1000`, y **V es la tensión nominal de la celda interna (≈3,7 V), no la tensión de
+salida USB (5 V, 9 V, 12 V o 20 V)**, que se obtiene con un circuito elevador. De ahí sale el
+error más caro del plano:
+
+| Banco | Wh correcto (3,7 V) | Wh si se usa 5 V | Consecuencia del error |
+|---|---|---|---|
+| 20 000 mAh | **74 Wh** | 100 Wh | Sobreestima ~35%: manda a la banda de aprobación un banco que no la necesita |
+| 27 000 mAh | **~100 Wh** | 135 Wh | Cruza falsamente a 101–160 Wh |
+| 30 000 mAh | **~111 Wh** | 150 Wh | Banda correcta por casualidad, número equivocado |
+
+**Las dos direcciones del error no son simétricas, y por eso importa.** Calcular con 5 V
+**sobreestima** y hace perder un accesorio que era legal —costo del pasajero, fricción en puerta—.
+Pero el error inverso, tomar el `mAh` como si fuera `Wh`, **subestima** y manda a la aeronave un
+dispositivo fuera de banda: ese es un riesgo de seguridad operacional, no un inconveniente.
+
+**La regla dura que de esto se deriva, y que ningún producto ubicado implementa.** Si la etiqueta
+**no trae Wh** y sólo trae mAh **sin indicar la tensión nominal**, el resultado correcto **no es
+una estimación: es `INDETERMINADO`**. Las fuentes reportan que seguridad puede rechazar un banco
+**cuya capacidad en Wh no se pueda confirmar** — es decir, *la ausencia del dato es, en sí, el
+hecho que decide*. Un agente que "calcula igual" con 3,7 V asumido está **fabricando el insumo de
+una decisión de seguridad**. Esta es la frontera del Patrón 19.
+
+**Y la cifra tiene una segunda mitad: el conteo.** ICAO pasó de regular *baterías de repuesto* a
+regular **power banks como categoría propia**, con un tope reportado de **dos por pasajero** y
+prohibición de recargarlos a bordo desde el **2026-03-27** (Addendum nº 1 a la edición 2025-2026
+de las *Technical Instructions*). El tope de dos se reporta como **absoluto**, no escalonado por
+Wh. Por eso el motor del plano necesita **dos cálculos independientes** —banda de Wh **y** conteo
+de unidades— y un tercer paso que no es cálculo: **gana la regla más estricta** entre ICAO, el
+Estado y el transportista.
+
+> **Advertencia de grado de fuente, y aplica a todo este plano.** `icao.int` y `iata.org` dan
+> `ENOTFOUND` en este entorno por política de red. **Esta es la sexta pasada consecutiva de la
+> flota sin leer un solo texto regulatorio primario.** Todas las fechas y umbrales de este plano
+> son de **fuente secundaria** (blogs de viaje, prensa sectorial, guías de fabricantes de
+> accesorios) y **varias se contradicen entre sí**; donde eso pasa, la contradicción está impresa
+> en el bloque de su región en vez de resuelta. En cambio **licencias, estrellas, `pushed_at` y
+> contenido de README son de primera mano**: `github.com` y `raw.githubusercontent.com` sí
+> resuelven.
 ## Opportunities by region
 
 ### North America
@@ -945,6 +990,50 @@ Caribbean y Norwegian— concentran la flota que toca puerto estadounidense, y l
 negoció a la baja el derecho mexicano (ver LATAM). En el lado tecnológico del plano **no hay un
 proveedor de cumplimiento marítimo abierto**: `EU ETS maritime emissions` = 3 repos en el mundo.
 
+
+#### Mercancía peligrosa en cabina — North America: el regulador publica números, y el número que nadie cruza es "retirado del mercado" (2026-12-01, decimonovena pasada)
+
+**Grado de fuente: SECUNDARIO.** `icao.int` y `iata.org` dan `ENOTFOUND` en este entorno por
+política de red, igual que `fmcsa.dot.gov` en la decimonovena pasada de automotive y
+`eur-lex.europa.eu` en la decimotercera de esta KB. **No se leyó ningún texto primario en esta
+pasada.** Las páginas PackSafe de la FAA aparecen como la fuente más autorizada que ubicaron las
+búsquedas, pero **se citan a través de resultados de búsqueda, no de una lectura directa**.
+
+**El diseño regulatorio de la región es un cuadro de umbrales**, y es el más fácil de implementar
+de las cuatro regiones:
+
+| Umbral | Regla reportada (FAA PackSafe) |
+|---|---|
+| Repuestos (incl. power banks) | **Sólo equipaje de mano.** No pueden despacharse. |
+| ≤ 100 Wh | Permitido sin aprobación de la aerolínea |
+| 101–160 Wh | **Aprobación de la aerolínea** y **máximo 2 repuestos por persona** |
+| > 160 Wh | **No permitido** en equipaje de pasajeros |
+| Dañada o retirada del mercado (*recalled*) | **Prohibida** salvo que la batería se haya removido o neutralizado |
+
+**Lo que no cierra, y se imprime en vez de resolverse.** Las fuentes **se contradicen** sobre si
+existe un tope de cantidad por persona **por debajo** de 100 Wh: varias guías dicen que la FAA no
+fija número para esa banda, otras describen un tope de dos. Las páginas de la FAA que aparecieron
+en los resultados muestran el límite de dos repuestos **sólo** para la banda 101–160 Wh. No se
+pudo confirmar el texto de `49 CFR 175.10`: una sola fuente secundaria cita `175.10(a)(18)` para
+el límite de 100 Wh. **No se cita ninguna de las dos lecturas como única.**
+
+**La capa que de verdad obliga es el transportista, y es más estricta que el regulador.** La FAA
+advierte explícitamente que las aerolíneas pueden imponer límites de cantidad y de Wh más
+estrictos *independientemente de la capacidad*. Reportado: **Southwest limita a un (1) power bank
+por pasajero desde el 2026-04-20**, y exige que el banco en uso **quede a la vista** y no dentro
+de un bolso. Ese dato es de fuente secundaria.
+
+**La oportunidad de la región, y es un hueco medido, no una hipótesis.** De las cinco filas del
+cuadro, **cuatro son aritmética** y la quinta —**"dañada o retirada del mercado"**— es la única
+que exige un **hecho externo sobre el modelo y el lote** del dispositivo. Ninguna implementación
+abierta ubicada cruza un padrón de *recalls* contra el dispositivo que lleva el pasajero: las
+consultas `hazmat dangerous goods classification`, `UN 38.3 lithium battery` y
+`lithium battery watt hour calculator` devolvieron **1, 1 y 0** repos, y los dos que existen son
+de 0★ y **sin licencia**. Es el único plano de los diecinueve donde la obligación nombra un
+**padrón de producto retirado** y North America es la región que tiene autoridad pública de
+*recalls*. **Marcado como hipótesis a validar:** no se verificó en esta pasada si existe un feed
+público y estable de *recalls* de baterías reutilizable en producto — eso es trabajo de la próxima
+pasada, y venderlo antes de medirlo sería inventar la pieza que falta.
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -1787,6 +1876,39 @@ es el de la **Receta 50** (el caño al NSW con reloj auditable) y la **Receta 51
 que sostiene ETS y FuelEU sobre el mismo dato de buque). Es la quinta vez en esta KB que EMEA
 tiene la norma y no tiene el cliente de la norma.
 
+
+#### Mercancía peligrosa en cabina — EMEA: el regulador **no** obliga, y por eso el objeto de cumplimiento es la política del transportista (2026-12-01, decimonovena pasada)
+
+**Grado de fuente: SECUNDARIO** (ver la advertencia de la región North America en este mismo
+plano; `icao.int`, `iata.org` y los dominios de la UE no resuelven en este entorno).
+
+**El hallazgo de la región, y es el que cambia la forma del entregable.** EASA **no publicó una
+prohibición**: publicó un **Safety Information Bulletin** (reportado de mayo de 2025) que *pide a
+las aerolíneas* reforzar y extender la comunicación a pasajeros sobre las restricciones de
+transporte de baterías de litio, señalando cigarrillos electrónicos y power banks como
+particularmente peligrosos. **Un SIB es material de recomendación, no una norma vinculante.**
+
+**La consecuencia es que la obligación la crea el transportista, uno por uno.** Reportado: el
+**grupo Lufthansa** (Lufthansa, SWISS, Austrian, Brussels Airlines y Eurowings) prohibió **el uso
+y la carga de power banks a bordo** desde mediados de enero de 2026 —una fuente fecha el inicio el
+**2026-01-15** y lo atribuye a la guía actualizada de EASA—, cubriendo tanto cargar un dispositivo
+*desde* el power bank como cargar el power bank mismo, y exigiendo que el banco **no vaya en el
+compartimento superior**. Para **Ryanair no se ubicó** política específica: **hueco declarado, no
+cobertura**.
+
+**Por qué esto importa para construir.** En las otras tres regiones el objeto que hay que modelar
+es una norma con fecha. En EMEA el objeto es un **corpus de políticas de transportista**, que
+cambia sin aviso, no tiene formato publicado, no tiene fecha de vigencia uniforme y **difiere
+entre aerolíneas del mismo grupo y del mismo Estado**. Eso convierte el entregable de "calculadora
+de umbrales" en **registro fechado y citado de políticas**, que es un producto distinto y más
+caro de mantener —y es exactamente la forma que tiene el único repo del plano (`gate-check`:
+30 reglas y 60 páginas capturadas), **que está sin licencia**.
+
+**La discrepancia que se imprime.** Las fuentes dan fechas distintas para el inicio de la
+prohibición de Lufthansa y difieren en el detalle; y la fuente que fecha la entrada en vigor del
+cambio de ICAO el **2026-03-27** es un sitio de noticias, no el texto de ICAO. Tampoco se pudo
+establecer si **todos** los transportistas de la UE adoptaron la regla. **Ninguna de estas fechas
+debe comprometerse con un cliente sin leer el documento primario.**
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -2476,6 +2598,52 @@ entregable de este plano es del lado del **pasajero y la experiencia**, no del c
 es la única región donde la **Receta 53** (servicing) no tiene un equivalente local porque no se
 encontró el puntaje público que la sostiene en NA.
 
+
+#### Mercancía peligrosa en cabina — APAC: la región más estricta, y **China convierte la conformidad en un certificado de producto** (2026-12-01, decimonovena pasada)
+
+**Grado de fuente: SECUNDARIO.** No se leyó ningún texto de CAAC, MOLIT ni MLIT/JCAB: los
+dominios de ICAO e IATA no resuelven en este entorno y las búsquedas devolvieron blogs de viaje y
+agregadores. **Todo lo que sigue está marcado como no citable ante un cliente.**
+
+**China — y es el hallazgo estructural de la pasada.** Desde el **2025-06-28** la CAAC prohíbe en
+vuelos domésticos de China continental los power banks **sin marca 3C visible** (*China Compulsory
+Certification*, también CCC), y además los de **marca ilegible** y los de **modelo o lote
+retirado**. Para 100–160 Wh algunos transportistas exigen aprobación previa (reportado: China
+Eastern por web 24 h antes; China Southern por teléfono o app).
+
+> **Esto no es un umbral: es una puerta de certificado.** La conformidad **no depende del cálculo
+> correcto** de Wh sino de que el dispositivo porte un **artefacto acreditado por un tercero**. Es
+> el mismo diseño que la KB de automotive encontró en India (VLTD + certificado reflejado en
+> VAHAN) y en el registro de dispositivos de la FMCSA, y tiene la misma consecuencia: **una
+> implementación abierta y aritméticamente correcta sigue siendo no concluyente**, porque el hecho
+> que decide es la existencia y validez de una marca, no un número.
+
+**Corea del Sur.** Reportado: desde el **2025-03-01** MOLIT prohíbe guardar power banks y
+baterías de litio de repuesto en el **compartimento superior** en ningún momento del vuelo, y
+prohíbe cargarlos desde la toma de corriente del avión o desde otro power bank. Desde el
+**2026-04-20** se reporta un límite de **dos unidades de ≤160 Wh**. **Las fuentes no coinciden en
+las fechas:** otra da enero de 2026 para la prohibición de uso a bordo en Korean Air y Asiana.
+
+**Japón.** Reportado: desde el **2026-04-24**, sólo equipaje de mano, **máximo 2 unidades de
+≤160 Wh**, y prohibido cargar el power bank desde la toma del avión. **La disputa que se imprime
+en vez de resolverse, y es la más fina del plano:** sobre usar el banco para cargar otro
+dispositivo, el aviso en inglés de **JAL** se reporta como *"is prohibited while onboard the
+aircraft"* mientras **ANA pide "refrain from"** —es decir, **una prohibición y un ruego, en la
+misma jurisdicción y la misma fecha**. Una fuente comercial da un tope de **100 Wh** por unidad
+que **contradice** los 160 Wh de los avisos de las aerolíneas; se marca esa cifra como **poco
+fiable**. También difieren sobre el alcance: una fuente dice que aplica a todo vuelo que sale de
+o llega a Japón en cualquier aerolínea, otra advierte que eso no determina qué hará un
+transportista extranjero.
+
+**La lección operativa de la región.** APAC obliga a modelar **tres objetos distintos a la vez**
+que las otras regiones no tienen juntos: un **certificado de producto** (China), una **regla de
+estiba** —dónde puede ir físicamente el banco— (Corea) y una **modalidad de deber** que distingue
+prohibición de recomendación (Japón). Un producto que sólo calcula Wh **no responde ninguna de
+las tres**.
+
+**Hueco declarado.** No se ubicó instrumento propio para India, Indonesia, Australia, ASEAN ni
+Singapur en este plano. No es cobertura: es que no se buscó región por región con la profundidad
+que tuvieron China, Corea y Japón.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -3253,6 +3421,40 @@ un asistente de viaje conversacional oficial en Peru.travel, descrito como el pr
 Sudamérica en una plataforma nacional de turismo, y Chile tiene app nacional con asistencia IA.
 Ninguno de los dos toca crucero.
 
+
+#### Mercancía peligrosa en cabina — LATAM: Brasil incorpora ICAO por **instrucción suplementaria**, y el techo de Wh es la cifra en disputa (2026-12-01, decimonovena pasada)
+
+**Grado de fuente: SECUNDARIO.** No se leyó el texto de la IS ni el DOU; `anac.gov.br` no se
+consultó directamente en esta pasada. **No citable ante cliente sin leer la IS.**
+
+**Brasil.** La ANAC movió el plano por **revisión de la Instrução Suplementar IS 175-001**
+—transporte de artículos peligrosos, que incorpora orientación de OACI—, con publicación en el
+**Diário Oficial da União** y revisión fechada en **abril de 2026** (una guía cita la **revisión M
+con retificação del 2026-05-22**). Reportado: **hasta dos power banks por pasajero**, **sólo
+equipaje de mano**, prohibido **recargar** el power bank a bordo y recomendación de **no usarlo**
+para cargar otros dispositivos. La ANAC remite a consultar a la aerolínea, que puede aplicar
+medidas adicionales.
+
+**La disputa, y es sobre el número que decide.** Una fuente (Airway) reporta que la ANAC fijó
+capacidad **máxima de 100 Wh**; otra (gmapas) describe el esquema de tres bandas —100–160 Wh con
+aprobación previa de la aerolínea y **>160 Wh prohibido**—, que es el esquema de ICAO. **Son
+reglas distintas para el mismo pasajero:** con la primera lectura un banco de 120 Wh **no
+embarca**; con la segunda **embarca con aprobación**. **No se resuelve acá.** Un documento propio
+de la ANAC sobre Starlink citaba el límite de 160 Wh, pero es **anterior** a las revisiones de
+2026 y por eso no dirime.
+
+**México — hueco declarado explícitamente.** **No se ubicó nada de la AFAC** en este plano. La
+búsqueda en portugués/español no devolvió resultado alguno sobre regulación mexicana de power
+banks. **No es que México no tenga regla: es que esta pasada no la encontró**, y la próxima debe
+buscar `AFAC baterías de litio power bank` y la NOM aplicable. Lo mismo para **Argentina
+(ANAC-AR), Chile (DGAC), Colombia (Aerocivil) y Perú (DGAC)**: cero instrumentos ubicados.
+
+**Por qué LATAM es, igual, el caso más limpio del plano.** Brasil es la única de las cuatro
+regiones donde el deber viaja en un **documento identificable y versionado** (una IS con número de
+revisión y retificação fechada) en vez de un cuadro de guía (NA), un boletín no vinculante (EMEA)
+o una marca de certificación (China). Un registro de políticas **versionado por número de
+revisión** es exactamente lo que un cliente puede auditar —y es la razón por la que la receta de
+LATAM de este plano es la que tiene el entregable más corto.
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,

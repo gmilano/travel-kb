@@ -1530,3 +1530,98 @@ de estrellas de los ocho (121★) es **menos de la mitad** de las de un solo dec
 | [CIA-Oceanix/GeoTrackNet](https://github.com/CIA-Oceanix/GeoTrackNet) | 173★/56f, el detector de anomalías AIS más citado (paper en TITS) | `NOASSERTION` y parado desde 2023-12-22. **Cuarta confirmación** del patrón de c13/c16 de la KB de healthcare: el repo de investigación no se licencia, el de producto sí. |
 | [IliasChatzip/FuelEU-ghg-calculator](https://github.com/IliasChatzip/FuelEU-ghg-calculator) | 7★/1f, **el repo #1 del mundo** por estrellas para `FuelEU` | **Sin archivo de licencia.** La herramienta más visible de la obligación cuyo plazo de penalidad fue el 2026-06-30 no concede nada. |
 | [EU-maritime/PaxListConverter-PHP](https://github.com/EU-maritime/PaxListConverter-PHP) | 1★/0f, **el único artefacto del mundo** para la lista de pasajeros de la UE | **Sin archivo de licencia** y último push **2020-08-13**: tres años y medio *anterior* a la fecha en que la obligación dejó de ser opcional (2023-12-20). |
+
+## Mercancía peligrosa en cabina — el plano donde el repo que resuelve el problema existe, funciona y **no se puede usar** (2026-12-01, decimonovena pasada)
+
+**El plano.** El deber de aceptación de baterías de litio y power banks en cabina: quién puede
+llevar qué, cuántos, dónde estibados, y si puede usarlos a bordo. ICAO separó los power banks como
+categoría propia en el **Addendum nº 1 a la edición 2025-2026 de las *Technical Instructions***,
+reportado con vigencia desde el **2026-03-27** (fuente secundaria; ver la advertencia de grado de
+fuente en `intel/market.md`).
+
+**Censo de virginidad ANTES de buscar**, sobre 13.784 líneas de esta KB: `power bank` **0**,
+`DGR` **0**, `dangerous goods` **0**, `Technical Instructions` **0**, `ICAO TI` **0**,
+`lithium`/`litio` **1** (una sola frase, dentro del bloque de India, sobre celdas de 2 a 100 Wh),
+`Wh` **2** (las dos en esa misma frase). **Se declara lo que NO era virgen en vez de revenderlo:**
+`baggage` 64 y `equipaje` 94 (plano noveno), `WorldTracer` 5, `Resolution 753` 2, `rail` 49,
+`SAF` 11, `2024/1028` 7 (plano decimotercero).
+
+> **DOS TRAMPAS DE CENSO CAZADAS, Y UNA ES NUEVA Y ES PROPIA DE UNA KB EN ESPAÑOL.**
+> `ESTA` —la autorización de viaje de EEUU— daba **590 coincidencias** con `grep -i`. **Con
+> `grep` sensible a mayúsculas da 0:** las 590 eran la palabra española *esta/está*. Lo mismo
+> `ETA` (0 reales) y `eTA` (3 → 0). **Regla nueva para esta KB: un acrónimo inglés de 3-4 letras
+> NO se censa con `-i` en un corpus en español**, y `\b` no salva —*esta* es una palabra
+> completa—. Sólo salva la sensibilidad a mayúsculas. La segunda trampa: de 49 `\brail\b`, los
+> reales son **Ruby on Rails** (ya registrada por esta KB en la consulta `rail mcp server`).
+
+### La capa agentic del plano, con licencia verificada por bytes
+
+| Agente / MCP | Repo | Licencia (byte-read) | ★ | `pushed_at` | Qué hace, y qué NO |
+|---|---|---|---|---|---|
+| Gate Check | [`mikey92/gate-check`](https://github.com/mikey92/gate-check) | **AUSENTE — probada** (2 ramas × 9 nombres) **y sin concesión en el README** | 0 | 2026-10-23 | **El único que modela exactamente este plano.** 6.260 KB de TypeScript reales: motor de reglas en código (`mAh → Wh`, bandas, conteos, **gana la más estricta**), 30 reglas y 60 páginas capturadas, Cloudflare Worker + MCP. **NO SE PUEDE VENDORIZAR.** Sirve como diseño de referencia de sólo lectura. |
+| meok IATA DGR air-cargo | [`CSOAI-ORG/meok-iata-dgr-air-cargo-mcp`](https://github.com/CSOAI-ORG/meok-iata-dgr-air-cargo-mcp) | **MIT** 1.089 B `1c9416eae30e` — *Nicholas Templeman / MEOK AI Labs* | 0 | 2026-11-16 | Python real (82 KB, PyPI 1.0.0). Expone ICAO Anexo 18, IATA DGR e instrucciones de embalaje de litio. **Es CARGA, no cabina:** sirve de oráculo de PI, no decide sobre el bolso de un pasajero. |
+| Fortitude21 DG API | [`ClarenceCheang/dangerous-goods-api`](https://github.com/ClarenceCheang/dangerous-goods-api) | **MIT** 1.079 B `b2a8a09f4e81` — *JCDC Ventures Pte. Ltd.* | 0 | 2026-11-26 | API JSON + MCP remoto: número ONU → bidones, jerricanes e IBC. OpenAPI 3.1 en el repo. **Dependencia de servicio alojado por el proveedor**; el repo es el contrato, no el motor. |
+| meok IRU/TIR internacional | [`CSOAI-ORG/meok-iru-tir-international-mcp`](https://github.com/CSOAI-ORG/meok-iru-tir-international-mcp) | **MIT** 1.089 B `1c9416eae30e` *(byte-idéntico al anterior)* | 0 | 2026-10-08 | TIR, CMR y ADR por carretera. **Adyacente, no del plano**: se tabula porque es el mismo equipo y la misma licencia. |
+| VAK-laskuri | [`sovietlabs/vak-laskuri`](https://github.com/sovietlabs/vak-laskuri) | **MIT** 1.079 B `19608d570a37` — *sovietlabs contributors* | 0 | 2026-10-13 | Calculadora finlandesa de la exención por cantidad en transporte **por carretera** (ADR). Único repo del conjunto con instantánea de datos y referencias citadas. **No es aviación.** |
+| DG-AI-Checker | [`SGO-88/DG-AI-Checker`](https://github.com/SGO-88/DG-AI-Checker) | **AUSENTE — probada**, sin concesión en README | 0 | 2025-12-06 | **6 KB en total: es un README, no una implementación.** Describe un flujo de clasificación de litio, aerosoles y corrosivos. Se tabula como *documento*, y decirlo así es el dato. |
+| chem-hazmat-class-checker | [`SynomosAI/chem-hazmat-class-checker`](https://github.com/SynomosAI/chem-hazmat-class-checker) | **MIT** 1.065 B `5d84211fad0c` — *SynomosAI* | 0 | 2026-11-21 | **FORMA NUEVA DE FALLO: la licencia es real y la implementación no.** 25 KB, sin lenguaje detectado, y el repo **se declara a sí mismo `status: RESERVED`** en badge y en `topics`. Es una **reserva de dominio**, no un verificador. |
+
+**Son 7 filas y las 7 son repos reales medidos hoy.** Cuatro tienen licencia permisiva establecida
+por byte-read, dos tienen ausencia **probada** sobre 2 ramas × 9 nombres, y una tiene licencia
+válida sobre un placeholder. **No se rellenó a 10.**
+
+### El hallazgo central: el chequeo de licencia ahora falla en TRES direcciones
+
+La KB de automotive registró (pase 19) que un chequeo de *fichero-en-la-raíz* se equivoca en **dos**
+direcciones. Este plano agrega la tercera y cierra el conjunto:
+
+| Caso | Fichero `LICENSE` | Concesión real | ¿Entregable? |
+|---|---|---|---|
+| `jugglingcats/tachograph-reader` (automotive) | **ausente** | **MIT completa en el README** | **SÍ** |
+| `Yasuke2000/tachoviewer` (automotive) · `kish210/airload` (este plano) | **presente** | **BSL-1.1** / **"All rights reserved"** | **NO** |
+| **`mikey92/gate-check` (este plano)** | **ausente** | **ninguna, en ningún lado** | **NO** |
+
+> **La consecuencia práctica: hay que leer el fichero Y el README, y la ausencia de uno no predice
+> nada sobre el otro.** Leer sólo el fichero tira el buque bandera de automotive; leer sólo el
+> README habría "aprobado" `gate-check` por su calidad aparente. **En este plano el repo que
+> resuelve el problema existe, funciona en producción y es jurídicamente intocable** — y es el
+> peor desenlace posible para una práctica que cobra por entregar código.
+
+### `NOASSERTION` siguió sin significar nada, y van tres respuestas distintas más
+
+`kish210/airload` (software de peso y balance y hoja de carga IATA AHM 560) trae etiqueta de API
+**`NOASSERTION`** y **sí tiene** fichero `LICENSE` de **3.457 B** `f096632405d0`. Su línea de
+título es literalmente **`Copyright (c) 2026 Mohammad Ghodrati. All rights reserved.`** → **no es
+open source.** Acumulado de la flota para esa misma etiqueta: BSL-1.1, *All rights reserved* (×2),
+propietaria de Quectel, **MIT** y **LGPL**. **La etiqueta no es dato y tampoco sirve como
+*prior*.**
+
+### Lo que se midió y NO existe (hueco informado, no silencio)
+
+| Consulta | `total_count` | Qué significa |
+|---|---|---|
+| `lithium battery watt hour calculator` | **0** | La aritmética del plano **no tiene una sola implementación publicada** |
+| `dangerous goods aviation` (`sort=updated`) | **0** | Nadie trabajando en el plano del lado aviación |
+| `emergency response guidebook hazmat` | **0** | Sin capa de respuesta a emergencia |
+| `NOTOC notification to captain` | **0** | El aviso al comandante —documento obligado de todo vuelo con DG— no tiene implementación abierta |
+| `dangerous goods IATA DGR` | **1** | `SCALSTEIN/ICAO-IATA-...-NOTOC-Generator.` 0★ **sin licencia** |
+| `UN 38.3 lithium battery` | **1** | 0★, sin licencia, último push **2023-01-03** |
+| `airline baggage allowance api` | **1** | Un *mock* de demo de MCP |
+
+> **DETALLE DE HIGIENE DE DATOS, NUEVO:** el nombre del repo de la consulta `dangerous goods IATA
+> DGR` **termina en un punto** — `ICAO-IATA-Dangerous-Goods-DGR-Segregation-NOTOC-Generator.` —
+> así que **su URL termina en punto**. Puesto al final de una oración en Markdown es ambiguo para
+> el lector y para cualquier autolink. **Por eso en esta KB ese repo se nombra sólo en código
+> inline y nunca como enlace al final de una frase.**
+
+### Recurrencia, no hallazgo: *Bee Movie* por tercera vía
+
+La consulta `power bank watt hour` devolvió como **primer resultado por estrellas**
+`danderfer/Comp_Sci_Sem_2` con **230★** —el guion de *Bee Movie*, que matchea por *«all known laws
+of aviation»*—. **Esta KB ya lo registró** (pase 17, vía `luggage` y `airline clearing house`).
+**No se revende como nuevo:** lo único nuevo es que son **tres consultas independientes en tres
+planos distintos** las que lo sacan primero, y que subió **229★ → 230★**. Y se suma una instancia
+nueva de la misma clase, por **apropiación de modismo**: la consulta `battery passport` trae
+**837★** de `pilwon/ultimate-seed` y un demo de Laravel, los dos por **"batteries-included"**.
+**Esta clase de falso positivo no se puede automatizar afuera: sólo se filtra leyendo la
+descripción.**

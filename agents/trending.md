@@ -12,6 +12,57 @@ updated: 2026-12-01
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-01 — decimonovena pasada (plano de la batería en cabina: el agente que resuelve el plano existe, corre en producción y no tiene licencia)
+
+**Medido hoy, `github.com` de primera mano** (`icao.int` e `iata.org` no resuelven en este entorno:
+sexta pasada consecutiva de la flota sin leer un texto regulatorio primario).
+
+**La capa agentic del plano, ordenada por si se puede usar o no:**
+
+| Repo | Licencia (byte-read) | ★ | `pushed_at` | Veredicto |
+|---|---|---|---|---|
+| [`mikey92/gate-check`](https://github.com/mikey92/gate-check) | **AUSENTE (probada) y sin concesión en README** | 0 | 2026-10-23 | **6.260 KB de TypeScript que resuelven exactamente el plano. INTOCABLE.** |
+| [`CSOAI-ORG/meok-iata-dgr-air-cargo-mcp`](https://github.com/CSOAI-ORG/meok-iata-dgr-air-cargo-mcp) | **MIT** 1.089 B `1c9416eae30e` | 0 | 2026-11-16 | Usable, **pero es carga** |
+| [`ClarenceCheang/dangerous-goods-api`](https://github.com/ClarenceCheang/dangerous-goods-api) | **MIT** 1.079 B `b2a8a09f4e81` | 0 | 2026-11-26 | Usable; servicio alojado por el proveedor |
+| [`SynomosAI/chem-hazmat-class-checker`](https://github.com/SynomosAI/chem-hazmat-class-checker) | **MIT** 1.065 B `5d84211fad0c` | 0 | 2026-11-21 | **Licencia real sobre un placeholder autodeclarado `RESERVED`** |
+| [`SGO-88/DG-AI-Checker`](https://github.com/SGO-88/DG-AI-Checker) | **AUSENTE (probada)** | 0 | 2025-12-06 | **6 KB: es un README, no código** |
+
+**El techo de estrellas de la capa es 0★.** Cinco repos, cinco veces cero. En el pase 17 esta KB
+registró que 7★ era el techo de la capa interlineal; **este plano es el primero donde el techo es
+cero y hay cinco repos reales.** No es un plano naciente: es un plano **sin comunidad**.
+
+**Forma nueva de fallo de licencia, y conviene nombrarla:** `chem-hazmat-class-checker` tiene
+`LICENSE` MIT válido de 1.065 B, 14 `topics`, badges, y **se declara a sí mismo `status: RESERVED`**
+—25 KB, sin lenguaje detectado—. **La licencia es real y la implementación no.** Las ocho o diez
+formas de fallo que esta flota catalogó eran todas sobre *la licencia*; esta es la primera sobre
+**el objeto licenciado**.
+
+**El chequeo de licencia ahora falla en TRES direcciones** (ver la tabla en `agents/top.md`):
+fichero ausente + concesión en README = usable (automotive); fichero presente + BSL/*All rights
+reserved* = inservible; **fichero ausente + ninguna concesión en ningún lado = inservible**
+(`gate-check`, y es el peor caso porque el código es bueno).
+
+**Contexto de la capa agentic general de viajes, medido hoy** —filas **ya tabuladas** en esta KB,
+se anotan sólo los números nuevos—: [`liketrek/TREK`](https://github.com/liketrek/TREK)
+**16.071★ AGPL-3.0** (34.522 B `4df3c306ddda`) **pusheado hoy**;
+[`borski/travel-hacking-toolkit`](https://github.com/borski/travel-hacking-toolkit) **1.078★ MIT**
+pusheado 2026-11-30; [`shaikhspeare/wanderlog-mcp`](https://github.com/shaikhspeare/wanderlog-mcp)
+**199★ MIT** pusheado 2026-11-30; [`tczyliu/china-travel-kit`](https://github.com/tczyliu/china-travel-kit)
+**179★ MIT**; [`LetsFG/LetsFG`](https://github.com/LetsFG/LetsFG) **2.313★** etiqueta
+`NOASSERTION` pero **`LICENSE` MIT de 2.172 B** `7cb881408a8e` leído hoy — *MENTAL BALANCE
+sp. z o.o.* **Nuevo en la KB:** [`GongRzhe/TRAVEL-PLANNER-MCP-Server`](https://github.com/GongRzhe/TRAVEL-PLANNER-MCP-Server)
+**97★ MIT** 1.064 B `03e6927fd734`, **sin push desde 2025-03-12**.
+
+> **El contraste del día, en una línea:** el repo de planificación de viajes más estrellado de la
+> flota tiene **16.071★** y se pushea hoy; el repo que decide si una batería puede subir al avión
+> tiene **0★** y no tiene licencia. **La capa que inspira tiene comunidad; la capa que obliga, no.**
+
+**Recurrencia registrada, NO hallazgo nuevo:** `power bank watt hour` devolvió primero por
+estrellas a `danderfer/Comp_Sci_Sem_2` (**230★**, el guion de *Bee Movie*, por *«all known laws of
+aviation»*). **Esta KB ya lo registró en el pase 17** vía `luggage` y `airline clearing house`; lo
+nuevo es que son **tres consultas de tres planos** y que subió 229★ → 230★. Instancia nueva de la
+**misma clase** por modismo: `battery passport` trae **837★** de `pilwon/ultimate-seed` por
+**"batteries-included"**.
 ## 2026-12-01 — decimoctava pasada (plano del crucero: la licencia que bloquea es Creative Commons, no la GPL, y una MIT no dice de quién es)
 
 **Qué entra esta semana.** Ocho repos permisivos del plano del crucero y el pasajero marítimo,

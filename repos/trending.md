@@ -11,6 +11,47 @@ updated: 2026-12-01
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-01 — decimonovena pasada (plano de la batería en cabina: la mitad del plano con formato publicado tiene ecosistema; la mitad con umbrales es un desierto)
+
+**Medido hoy por API de GitHub y byte-read de licencias (primera mano).** Reglas y fechas
+regulatorias de este plano: **fuente secundaria** — `icao.int` e `iata.org` dan `ENOTFOUND`.
+
+**El substrato del dato de batería — y es la única parte del plano con comunidad real:**
+
+| Repo | Licencia (byte-read) | ★ | `pushed_at` | Nota |
+|---|---|---|---|---|
+| [`batterypass/BatteryPassDataModel`](https://github.com/batterypass/BatteryPassDataModel) | **CC-BY-4.0 declarada SÓLO en README; `LICENSE` AUSENTE (probado)** | **71** | 2026-09-14 | El esquema del pasaporte de baterías (Reg. UE 2023/1542). **Borrador autodeclarado.** |
+| [`eclipse-tractusx/digital-product-pass`](https://github.com/eclipse-tractusx/digital-product-pass) | **Apache-2.0** 11.504 B `33255181dfdb` | 50 | 2025-09-18 | **Único con custodio institucional** (Eclipse Tractus-X) |
+| [`astepe/sds_parser`](https://github.com/astepe/sds_parser) | **MIT** 1.066 B `23a86317e7c8` | **35** | 2023-10-04 | El permisivo más estrellado de la cadena DG/SDS. **Frío desde 2023.** |
+| [`aarushkx/batris-project`](https://github.com/aarushkx/batris-project) | **MIT** 1.069 B `1e5eaad05a91` | 13 | 2026-09-10 | Trazabilidad de batería para DPP |
+| [`ODATANO/NIGHTPASS`](https://github.com/ODATANO/NIGHTPASS) | **AUSENTE (probada)** | 10 | 2026-11-26 | App DPP del Reg. 2023/1542. Inservible como base. |
+| [`satiesh-sheriff/sds-parser`](https://github.com/satiesh-sheriff/sds-parser) | **MIT** 1.071 B `ff7eda45ae1e` | 0 | 2026-11-19 | Parser SDS **sin IA**, por reglas. La capa viva. |
+| [`sovietlabs/vak-laskuri`](https://github.com/sovietlabs/vak-laskuri) | **MIT** 1.079 B `19608d570a37` | 0 | 2026-10-13 | ADR por carretera (Finlandia), con datos e instantánea citados |
+| [`kish210/airload`](https://github.com/kish210/airload) | **"All rights reserved"** 3.457 B `f096632405d0` (API: `NOASSERTION`) | 0 | 2026-08-20 | Peso y balance / AHM 560. **Listado para que nadie lo tome por abierto.** |
+
+**Y el desierto, medido con `total_count` (no es silencio, es medición):**
+`lithium battery watt hour calculator` **0** · `dangerous goods aviation` (`sort=updated`) **0** ·
+`emergency response guidebook hazmat` **0** · `NOTOC notification to captain` **0** ·
+`dangerous goods IATA DGR` **1** (0★, sin licencia) · `UN 38.3 lithium battery` **1** (2023, sin
+licencia) · `airline baggage allowance api` **1** (un *mock*).
+
+> **EL HALLAZGO DE LA PASADA, Y ES UN EXPERIMENTO NATURAL DENTRO DE UN SOLO PLANO.** La misma
+> obligación física —esta batería, en este avión— cae en **dos regímenes de publicación**: el
+> **deber en puerta**, donde las autoridades publican umbrales, un boletín y una marca de
+> certificación → **cero oferta abierta**; y el **dato del dispositivo**, donde la UE publica un
+> **formato y un modelo de datos** → **71★, Apache-2.0 con gobernanza Eclipse y cuatro repos**.
+> Esto **confirma** la lección de automotive (*"el formato publicado es el foso"*) sin repetirla:
+> allá se comparaban cuatro regiones, **acá se comparan las dos mitades de un mismo plano**, con
+> todo lo demás constante.
+
+**Control de bytes.** El Apache-2.0 de Tractus-X mide **11.504 B** y **NO** es el canónico de la
+flota (**11.358 B** `cfc7749b96f6`, byte-idéntico en `traccar`, `timefold`, `rucinpk/driver-hours`
+y `nadirnet/nadir-core`): **146 bytes de diferencia, misma etiqueta**. Del lado MIT se observaron
+**diez tamaños distintos** todos etiquetados MIT (1.064 … 2.172 B). Y
+[`liketrek/TREK`](https://github.com/liketrek/TREK) —**16.071★**, pusheado hoy— es **AGPL-3.0 de
+34.522 B** `4df3c306ddda`, a **un (1) byte** del AGPL de `OCA/fleet` que midió automotive
+(34.523 B, hash distinto). **Ni la etiqueta ni el conteo de bytes identifican una concesión:
+quinta pasada consecutiva.**
 ## 2026-12-01 — decimoctava pasada (plano del crucero: dos repos del substrato pusheados hoy, y cero en las dos obligaciones que la ley sí exige)
 
 **Lo que entra: el substrato de navegación, vivo y permisivo.** Signal K tiene **dos repos

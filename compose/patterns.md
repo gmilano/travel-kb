@@ -2488,3 +2488,170 @@ Las tres reglas, en orden de aplicación:
    mismo del marco Cero Neto de la OMI— el campo va vacío con la discrepancia anotada. Un plazo
    inventado con cara de dato es el único resultado de esta receta que puede costar más que no
    haberla hecho.
+
+## Receta 54 — El motor de bandas y conteo, con `INDETERMINADO` como salida de primera clase (la receta base del plano de la batería)
+
+**Numeración:** se continúa desde el máximo **real** verificado numéricamente —`Receta 53` y
+`Patrón 18`— con `grep -oE '^## Receta [0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n |
+tail -1`. **El `tail` sobre orden de fichero miente**: en `intel/trends.md` decía 38 cuando el
+máximo era 58 (defecto reparado en esta pasada, ver la nota al inicio de ese fichero).
+
+**El problema.** Un pasajero llega a puerta con un power bank etiquetado `20000mAh`. Hay que
+decidir, en segundos, si embarca. La respuesta depende de **cuatro reglas superpuestas** —ICAO, el
+Estado de salida, el Estado de llegada y el transportista— y de **un número que no está impreso**.
+
+**Las piezas, con licencia verificada por bytes:**
+
+| Capa | Pieza | Licencia | Por qué esta |
+|---|---|---|---|
+| Oráculo DGR / embalaje de litio | [`CSOAI-ORG/meok-iata-dgr-air-cargo-mcp`](https://github.com/CSOAI-ORG/meok-iata-dgr-air-cargo-mcp) | **MIT** 1.089 B `1c9416eae30e` | MCP sobre ICAO Anexo 18 e instrucciones de embalaje. **Es de carga: se usa como oráculo, no como decisor.** |
+| Número ONU → embalaje | [`ClarenceCheang/dangerous-goods-api`](https://github.com/ClarenceCheang/dangerous-goods-api) | **MIT** 1.079 B `b2a8a09f4e81` | OpenAPI 3.1 en repo. **Servicio alojado por el proveedor: va detrás de un caché propio.** |
+| Dato del dispositivo | [`batterypass/BatteryPassDataModel`](https://github.com/batterypass/BatteryPassDataModel) | **CC-BY-4.0** (sólo README) | El esquema de química/capacidad. **Es borrador "subject to change without notice": se mapea a un modelo propio, no se adopta como contrato.** |
+| Motor de reglas | **código propio** | — | **No existe pieza licenciable.** `gate-check` es el diseño de referencia y **no se puede vendorizar**. |
+
+**El cálculo, y es la parte que todo el mundo hace mal.**
+
+```
+Wh = mAh × V / 1000          con V = tensión NOMINAL DE CELDA ≈ 3,7 V
+                             NO la tensión de salida USB (5 / 9 / 12 / 20 V)
+```
+
+`20.000 mAh → 74 Wh` (correcto) y **no** `100 Wh` (que es lo que da usar 5 V). Los 5 V vienen de
+un circuito elevador; la energía almacenada se mide en la celda.
+
+**Las cuatro reglas de implementación, y ninguna es opcional:**
+
+1. **`INDETERMINADO` es una salida de primera clase, no un error.** Si la etiqueta no trae `Wh` y
+   trae `mAh` **sin tensión nominal declarada**, el motor **no estima**. Las fuentes reportan que
+   seguridad puede rechazar un banco **cuya capacidad en Wh no se pueda confirmar**: la ausencia
+   del dato **es** el hecho que decide. Asumir 3,7 V y devolver un número es **fabricar el insumo
+   de una decisión de seguridad**.
+2. **Dos evaluaciones independientes.** Banda de Wh (≤100 / 101–160 con aprobación / >160
+   prohibido) **y** conteo de unidades (ICAO reporta **2 por pasajero** como tope **absoluto**, no
+   escalonado por Wh). Un banco de 60 Wh puede ser conforme por banda y **no conforme por
+   conteo**.
+3. **Gana la regla más estricta**, evaluada sobre la unión de ICAO ∪ Estado de salida ∪ Estado de
+   llegada ∪ transportista. Y la salida debe **nombrar qué regla decidió**: "no embarca" sin
+   atribución es inauditable.
+4. **Cada campo lleva su cita textual y su fecha de captura.** El plano cambió cuatro veces en
+   veintiún meses (tendencia 63): un valor sin fecha de captura es basura en seis meses.
+
+**Lo que esta receta deja afuera a propósito:** no decide, no autoriza y no dice "podés
+embarcar" — ver **Patrón 19**.
+
+## Receta 55 — La puerta del certificado 3C (la receta de APAC)
+
+**Por qué APAC necesita receta propia.** En China la conformidad **no es aritmética**: desde el
+**2025-06-28** la CAAC prohíbe en vuelos domésticos los power banks **sin marca 3C visible**, los
+de **marca ilegible** y los de **modelo o lote retirado**. **Un motor de Wh perfectamente correcto
+no responde nada de eso.**
+
+**La arquitectura, y es deliberadamente distinta de la Receta 54:**
+
+1. **Resolución de identidad, no de magnitud.** La entrada no es `mAh`: es **marca + modelo +
+   lote**. La salida no es un número: es **"existe marca 3C válida" / "el modelo figura retirado"
+   / `INDETERMINADO`**.
+2. **Presupuestar desde el día uno una dependencia de datos comercial.** Igual que la receta de
+   India en la KB de automotive: cuando la conformidad cuelga de un **artefacto acreditado**, no
+   hay fuente abierta y **no la va a haber**. Un SOW que no la presupueste va a descubrirlo en la
+   semana seis.
+3. **Corea y Japón son otro objeto y se modelan aparte.** Corea agrega una **regla de estiba**
+   (prohibido el compartimento superior desde 2025-03-01, en ningún momento del vuelo) — es una
+   restricción **física**, no de capacidad, y no cabe en un campo de Wh. Japón agrega una
+   **modalidad de deber**: sobre usar el banco para cargar un dispositivo, JAL se reporta como
+   *"prohibited"* y ANA como *"refrain from"*. **El modelo necesita un campo
+   `modalidad ∈ {prohibido, desaconsejado}`**, porque colapsarlos convierte un ruego en una
+   prohibición y una prohibición en un ruego — **en la misma jurisdicción y la misma fecha**.
+
+**Entregable:** no un dashboard. Una **resolución por itinerario** que diga, por tramo, qué
+régimen aplica y qué dato falta.
+
+## Receta 56 — El registro de políticas de transportista, fechado y citado (la receta de EMEA)
+
+**Por qué EMEA invierte el entregable.** EASA publicó un **SIB** —recomendación, no norma—, así
+que **la regla vinculante la pone cada aerolínea**: el grupo Lufthansa (LH, SWISS, Austrian,
+Brussels, Eurowings) prohibió uso y carga a bordo desde mediados de enero de 2026; de Ryanair **no
+se ubicó** política. **El objeto de cumplimiento es un corpus de políticas privadas.**
+
+**La arquitectura, en cuatro capas:**
+
+1. **Captura fechada e inmutable.** Instantánea de la página de política de cada transportista,
+   con fecha y hash. **Inmutable porque el hecho que se discute después es "la política de este
+   transportista **en esta fecha**"**, igual que el reconciliador de registro de dispositivos de
+   la KB de automotive.
+2. **Extracción a campos tipados**: banda de Wh, conteo, estiba permitida, uso a bordo, carga a
+   bordo, **modalidad**, fecha de vigencia. Con **cita textual** por campo.
+3. **Diff contra la línea base de ICAO**, que es lo que el cliente de verdad quiere: *¿en qué es
+   mi transportista más estricto que el mínimo global?*
+4. **Reporte de excepciones, no dashboard**: sólo las filas que cambiaron desde la última captura,
+   y las que **faltan** (Ryanair es una fila que falta, y decirlo es el producto).
+
+**La pieza que prueba la forma — y que no se puede usar.** `gate-check` ya implementó exactamente
+esto: **30 reglas y 60 páginas capturadas**, cada campo respaldado por una cita, con registro de
+los conflictos entre fuentes. **Licencia ausente probada sobre 2 ramas × 9 nombres y sin concesión
+en el README.** → **Se estudia, no se copia.** Es el mejor argumento disponible para cotizar la
+reimplementación: *la forma ya está validada por un tercero, el riesgo de diseño es bajo, el
+código no es utilizable.*
+
+**Y el argumento comercial, que es el más fuerte del plano:** **IATA DG AutoCheck** ya valida
+contra la DGR *"including State and Operator Variations"*, y en marzo de 2026 sumó **DG Digital**.
+El titular **ya demostró que el objeto "variación de operador" es modelable y vendible** — lo hizo
+para **carga**. **Para cabina no lo hizo nadie.**
+
+## Receta 57 — El cruce con el padrón de producto retirado (la receta de North America)
+
+**El hueco, y es el único de los cinco umbrales de la FAA que no es aritmética.** El cuadro
+estadounidense dice que las baterías **dañadas o retiradas del mercado** están prohibidas salvo
+que se hayan removido o neutralizado. Las otras cuatro filas se resuelven con una multiplicación;
+**ésta exige un hecho externo sobre el modelo y el lote**, y **ninguna implementación abierta
+ubicada lo cruza** (`hazmat dangerous goods classification` **1** repo de 0★ sin licencia;
+`UN 38.3 lithium battery` **1**, de 2023, sin licencia).
+
+**Por qué es la receta de la región.** North America es la región cuyo texto **nombra**
+explícitamente la prohibición de producto retirado y la que tiene **autoridad pública de recalls**.
+
+**Arquitectura:**
+
+1. Resolver el dispositivo a **modelo + lote** (misma primitiva que la Receta 55: **identidad, no
+   magnitud** — las dos recetas comparten esa capa y conviene construirla una sola vez).
+2. Cruzar contra un padrón de retirados, con **instantáneas inmutables y fechadas**.
+3. Capa de transportista encima, que en NA es **más estricta que el regulador**: se reporta
+   **Southwest con un (1) banco por pasajero desde el 2026-04-20**, y exigencia de que el banco en
+   uso **quede a la vista**, no dentro de un bolso. Nótese que "a la vista" es una **regla de
+   estiba**, el mismo campo que exige Corea: **el modelo de datos es compartido entre regiones
+   aunque las reglas no lo sean.**
+
+> **MARCADO COMO HIPÓTESIS, NO COMO HALLAZGO.** Esta pasada **no verificó** que exista un feed
+> público, estable y reutilizable de *recalls* de baterías. **Esa verificación es el primer
+> entregable de la receta, no un supuesto suyo.** Si el feed no existe o no es reutilizable, la
+> receta cambia de forma (pasa a dependencia comercial, como la Receta 55) y **hay que decirlo
+> antes de cotizar**, no después.
+
+## Patrón 19 — «El agente informa, el agente no acepta»: la baranda propia del plano de la batería
+
+**La frontera, y es la más estrecha de los diecinueve planos.** En los planos de precio, factura o
+liquidación, el agente calcula algo que después un humano firma. Acá la decisión se toma **en
+puerta, en segundos, por un agente de handling o de seguridad**, y una decisión equivocada no es
+un error de facturación: **es una batería de litio fuera de banda dentro de una cabina
+presurizada**.
+
+**Las cuatro reglas de la baranda:**
+
+1. **El agente nunca dice "podés embarcar con esto".** Dice **qué dicen las reglas aplicables**,
+   **cuál es la más estricta**, **con cita y fecha**, y **qué dato falta**. La aceptación es del
+   transportista.
+2. **`INDETERMINADO` se muestra, no se rellena.** Si no hay `Wh` ni tensión nominal, la respuesta
+   correcta es *"no se puede determinar, y por eso seguridad puede rechazarlo"*. Un agente que
+   asume 3,7 V para "ser útil" está inventando el insumo de una decisión de seguridad. **Este es
+   el único plano de la KB donde la salida vacía es la salida correcta y valiosa.**
+3. **La modalidad se preserva.** `prohibido` y `desaconsejado` no se promedian ni se redondean al
+   más seguro: se muestran como lo que son, con la fuente que lo dice (JAL vs ANA, misma fecha,
+   misma jurisdicción).
+4. **Ninguna cifra regulatoria de este plano sale al usuario sin su marca de grado de fuente.**
+   `icao.int` e `iata.org` no se pudieron leer: **todo es secundario**, varias fuentes **se
+   contradicen** (el techo de Wh de Brasil, las fechas de Corea, el alcance japonés, el tope por
+   persona bajo 100 Wh en EEUU). El agente **imprime la discrepancia**; no elige por el cliente.
+
+**Continúa la frontera que esta flota viene sosteniendo** —*el agente calcula, arma y recomienda;
+el humano responsable emite*— y le agrega el caso límite que faltaba: **a veces lo que el agente
+debe entregar es la constancia de que el dato no existe.**
