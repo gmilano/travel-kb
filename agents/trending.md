@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -11,6 +11,43 @@ updated: 2026-11-30
 > para registrar.
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
+
+## 2026-12-01 — decimoctava pasada (plano del crucero: la licencia que bloquea es Creative Commons, no la GPL, y una MIT no dice de quién es)
+
+**Qué entra esta semana.** Ocho repos permisivos del plano del crucero y el pasajero marítimo,
+y la novedad real de la semana son dos: [`cruise-itinerary-mcp`](https://github.com/BigBalli/cruise-itinerary-mcp)
+(MIT, 1081 B, titular *Agile Travel Group, Inc.*, 0★, creado y pusheado el **2026-11-07**) es
+**todo** el servidor MCP vertical del plano — un solo repo, cero estrellas, para un sector de
+38,3 millones de pasajeros; y [`alejandrovinuesa/maritime-optimizer`](https://github.com/alejandrovinuesa/maritime-optimizer)
+(MIT, 1079 B, 0★, push **2026-11-13**) es el primero del plano que se declara *regulation-aware*
+y nombra EU ETS y FuelEU en su propia descripción. Ninguno de los dos pasa de 0★.
+
+**El hallazgo de licencia de la semana, y es de una clase nueva en dieciocho pases.**
+[`tbsalling/aismessages`](https://github.com/tbsalling/aismessages) —171★/69f, pusheado
+**ayer**, el decodificador AIS de Java más usado del mundo— sale **CC BY-NC-SA 4.0**
+(`LICENSE`, 20276 B leídos). GitHub lo muestra como `NOASSERTION` y no advierte nada.
+Es una **licencia de contenido, NO COMERCIAL, aplicada a una biblioteca de software**. Importa
+porque en los diecisiete pases anteriores de esta KB la frontera de copyleft fue siempre
+GPL/AGPL, y la GPL **se puede arquitecturar** (proceso aparte, API en el medio, inventario de
+ficheros tocados). **NC no.** No es una obligación de publicar, es una negación del uso
+comercial: no hay diseño que lo resuelva y no hay excepción que comprar sin hablar con el autor.
+La salida permisiva existe y es [`pyais`](https://github.com/M0r13n/pyais) (MIT, 1063 B, 263★).
+
+**Segunda forma nueva, y falla por la *parte*, no por los términos.**
+[`sol713/cruise-ai-skills`](https://github.com/sol713/cruise-ai-skills) (1★, push 2026-11-01)
+trae una licencia MIT bien formada de 1076 B cuya línea de titular dice, literalmente,
+`Copyright (c) 2026 <Your Name / Brand>`: **la plantilla nunca se rellenó**. La concesión es
+válida en su forma y **no nombra a nadie**. No hay licenciante identificable a quien atribuir,
+a quien pedir una relicencia, ni contra quien hacer valer la garantía de que el código es suyo.
+Primera vez que esta KB encuentra una licencia que no falla en lo que dice sino en **quién lo dice**.
+Novena forma de la puerta de licencia.
+
+**Lo que se midió vacío, y es el centro del pase.** `cruise agent LLM` = **2**, los dos de 0★
+y el primero con la errata en el nombre del repo (`curise_agent`). `charter party LLM` = **1**.
+`cruise port schedule scraper` = **0**. `laytime demurrage` = **13** y los dos primeros son
+**agentes de hackathon** sin licencia. La suma de estrellas de los ocho agentes permisivos del
+plano es **121★** — menos de la mitad de un solo decodificador AIS que no cumple ninguna
+obligación legal.
 
 ## 2026-11-30 — decimoséptima pasada (plano de la liquidación interlineal: 7★ es el techo de la capa, y el repo más estrellado es *Bee Movie*)
 

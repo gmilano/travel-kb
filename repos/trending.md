@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -10,6 +10,38 @@ updated: 2026-11-30
 > Este archivo sigue **repos de infraestructura y plataforma**. Para agentes y skills ver
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
+
+## 2026-12-01 — decimoctava pasada (plano del crucero: dos repos del substrato pusheados hoy, y cero en las dos obligaciones que la ley sí exige)
+
+**Lo que entra: el substrato de navegación, vivo y permisivo.** Signal K tiene **dos repos
+pusheados hoy mismo** —[`signalk-server`](https://github.com/SignalK/signalk-server)
+(Apache-2.0, 10172 B, 452★/231f) y [`freeboard-sk`](https://github.com/SignalK/freeboard-sk)
+(Apache-2.0, 11562 B, 70★/60f)— y `org:SignalK` tiene **61 repos** con los primeros todos
+Apache-2.0. La familia de cartas electrónicas es el movimiento real del trimestre y es **toda
+MIT**: [`s57-parser`](https://github.com/devladpopov/s57-parser) (20★, push 2026-11-25, cubre
+**S-57 y S-101**), [`tile57`](https://github.com/beetlebugorg/tile57) (14★, Zig, 2026-09-23) y
+[`chartplotter`](https://github.com/beetlebugorg/chartplotter) (7★, Go, 2026-11-01).
+
+**Y la contracara, medida el mismo día: cero.** `IMO DCS MRV` = **0 repos en todo el mundo**.
+`SafeSeaNet maritime single window` = **0**. `EMSA maritime` = **0**. `MLC seafarer` = **0**.
+`EU ETS maritime emissions` = **3** en total, con el primero a 7★ y **sin archivo de licencia**.
+El substrato que dice *dónde está el buque* está mantenido al día; la capa que dice
+*cuánto debe y a quién se lo reporta* no existe. **Las dos cosas se midieron en la misma hora.**
+
+**Corrección de método que vale para toda la flota de KBs: el chequeo de licencia en la raíz
+tira activos.** [`OpenCPN/OpenCPN`](https://github.com/OpenCPN/OpenCPN) —1520★/656f, push
+2026-11-30, el chartplotter de referencia del mundo marino— **no tiene archivo de licencia en
+la raíz**: 4 ramas × 7 nombres devuelven 404. El texto existe, es GPL-2.0 y está en
+**`data/license.txt`** (29486 B leídos, «This program is distributed under the terms of the
+GPL v2», GNU GPL Version 2, June 1991). GitHub lo detecta igual. Octava forma de la puerta de
+licencia y **la segunda vez que el error va en la dirección cara** (descartar algo bueno),
+después de `louisaxel-ambroise/epcis` en el pase 16 de la KB de healthcare.
+
+**La colisión de la semana, para que nadie la vuelva a pagar.** `marina management` = 74 y el
+primero, con **2.453★**, es un **temporizador Pomodoro para Chrome**
+([`schmich/marinara`](https://github.com/schmich/marinara)). `port community system` = 154 con
+los tres primeros siendo un port de Node.js, un `.config` de OpenWrt y el SDK de robótica FTC.
+`port call optimization` = 34, encabezado por **snes9x**. En GitHub, *port* casi nunca es un puerto.
 
 ## 2026-11-30 — decimoséptima pasada (plano de la liquidación interlineal: la capa de neteo nació en 2026 y ninguno pasa de 2★)
 

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -832,3 +832,53 @@ que el cliente ya pertenece, y **un hueco en el medio de 89.000 millones de USD 
 open source aporta un motor de neteo de 1★ y un lector de extractos bancarios.** Ese hueco es
 trabajo de integración puro, y es la razón por la que este plano es vendible **a pesar** de —y en
 realidad **por**— no tener software.
+
+## Crucero y pasajero marítimo — hay plataforma, pero no es una vertical de crucero (2026-12-01, decimoctava pasada)
+
+**La respuesta corta, para la primera reunión:** en este plano **no existe una plataforma
+vertical de crucero** que se pueda tomar y customizar. Lo que existe es un **hub de datos de
+buque** de calidad industrial y licencia permisiva, y hay que presentarlo como lo que es.
+
+Esto se midió, no se supone: `harbour management system` = 26 repos, **todos** trabajos
+prácticos de 1–4★ sin archivo de licencia; `port community system` = 154 **sin un solo
+sistema portuario real** en la cabeza; `ferry booking system` = 44 cuyo primero (10★, MIT) se
+describe a sí mismo como «código legacy muy malo para practicar»; `marina management` = 74
+encabezado por un temporizador Pomodoro. No hay un Odoo, un OpenMRS ni un Moodle del crucero.
+
+### La única plataforma real del plano
+
+| Plataforma | Repo | Licencia (leída) | ★/forks | Push | Qué es, y qué no es |
+|---|---|---|---|---|---|
+| **Signal K Server** | [SignalK/signalk-server](https://github.com/SignalK/signalk-server) | Apache-2.0 (`LICENSE`, 10172 B) | 452★/231f | **2026-12-01** | **Es** el bus de datos del buque: normaliza NMEA 0183/2000, AIS y sensores a un árbol JSON y lo sirve por REST y WebSocket, con sistema de plugins y 61 repos en la organización. **No es** un PMS, no es un motor de reservas, no factura y no conoce al pasajero. Se usa como *fuente de verdad del buque*, no como vertical. |
+| **Freeboard-SK** | [SignalK/freeboard-sk](https://github.com/SignalK/freeboard-sk) | Apache-2.0 (`LICENSE`, 11562 B) | 70★/60f | **2026-12-01** | La interfaz de cartas sobre Signal K. Sirve como front listo para una consola de operación. |
+| **SensESP** | [SignalK/SensESP](https://github.com/SignalK/SensESP) | Apache-2.0 (`LICENSE`, 11357 B) | 212★/112f | 2026-10-29 | El lado hardware: sensores ESP32 que publican a Signal K. Relevante si el proyecto incluye instrumentar consumo o cadena de frío a bordo. |
+
+### Lo que los listados recomiendan y no conviene tomar
+
+- **OpenCPN** ([OpenCPN/OpenCPN](https://github.com/OpenCPN/OpenCPN), 1520★/656f, push
+  2026-11-30) es el software más maduro del mundo marino y **GPL-2.0** (texto en
+  `data/license.txt`, 29486 B). Como **aplicación de escritorio que el cliente usa**, perfecto.
+  Como base de un producto embarcado que se entrega al cliente, contamina. No bifurcar.
+- **`tbsalling/aismessages`** (171★, Java, push 2026-11-30) aparece primero en toda búsqueda
+  de AIS en el ecosistema JVM y es **CC BY-NC-SA 4.0 — NO COMERCIAL**. Queda fuera de todo
+  trabajo de cliente, en cualquier arquitectura. La salida es `pyais` (MIT) o `pyAISm` (MIT).
+- **`tg12/phantomtide`** (130★) se vende como «plataforma global de inteligencia marítima» y
+  **no tiene archivo de licencia**. Es lo primero que aparece y lo primero que hay que descartar.
+
+### La recomendación de arquitectura, y el motivo es de licencia
+
+Para un encargo de crucero, la pila que se puede entregar es:
+
+```
+Hospitalidad y pasajero  →  la vertical de hotel que esta KB ya validó (QloApps / Odoo),
+                            NO una vertical de crucero, porque no existe
+Dato del buque           →  Signal K Server (Apache-2.0) como hub
+Posición y tráfico       →  pyais (MIT) — nunca aismessages (NC) ni Ais.Net (AGPL) embebido
+Carta electrónica        →  s57-parser / tile57 / chartplotter (MIT) + enc-sync (Apache-2.0)
+Cumplimiento (ETS, FuelEU,
+lista de pasajeros)      →  SE ESCRIBE DE CERO. No hay nada que adoptar.
+```
+
+**Es la segunda vez en la historia de esta KB que la recomendación vertical es «no uses la
+vertical del sector»** —la primera fue el pase 16 de la KB de healthcare, y ahí el motivo fue
+que las verticales eran todas copyleft. **Acá el motivo es distinto y peor: no hay verticales.**

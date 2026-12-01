@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -297,6 +297,37 @@ el código no apareció.**
 ⚠️ **No hay cifra de tamaño de mercado de *travel risk management* en esta sección a propósito.** Las
 que circulan vienen de los mismos proveedores que venden el servicio, y esta KB ya se quemó
 arrastrando proyecciones de agregador. Si un cliente la pide, se la busca con la fuente a la vista.
+
+### El crucero, la cifra que ordena el decimoctavo plano (2026-12-01)
+
+**La cifra, con su conflicto declarado.** CLIA proyecta para 2026 **38,3 millones** de pasajeros
+oceánicos en su *State of the Cruise Industry Report* de 2026 —la cifra mejor respaldada, citada
+por varias coberturas— pero el CEO de CLIA presentó **39,1 millones** en el *Cruise Forward
+Summit* de 2026, con 2025 en 37,3 M en lugar de 37,2 M. Una tercera cobertura da **39,6 M** y
+contradice a las otras dos: no se usa. 2025 cerró en **37,2 M** (o 37,3 M según la fuente
+anterior) y 2027 se proyecta en **40,3 M**. North America sigue siendo el mercado de origen más
+grande con **22,1 M** de los pasajeros de 2025.
+**Todas estas cifras son de cobertura secundaria**: no se alcanzó el informe de CLIA.
+=> Para una propuesta: usar **38,3 M en 2026** y decir que hay una lectura más alta de 39,1 M.
+No usar 39,6 M.
+
+**Por qué esta cifra ordena el plano y no es una más.** 38,3 millones de pasajeros es menos del
+1% del tráfico aéreo mundial, así que la oportunidad **no está en el volumen**. Está en que cada
+uno de esos pasajeros, en un solo viaje, dispara **cuatro obligaciones distintas sobre un solo
+obligado**: una lista de personas a bordo a un *single window* en 15 minutos, una cuota de ETS
+por la emisión del tramo, un derecho por cabeza en cada puerto mexicano que se toque, y una
+inspección sanitaria sin aviso con puntaje público si el itinerario toca EE.UU. En aviación esas
+cuatro obligaciones estarían repartidas entre la aerolínea, el aeropuerto, el *handler* y el
+Estado. **Acá tienen un solo dueño, con un solo presupuesto y un solo CIO.** Eso es lo que hace
+vendible un plano de 38 millones de personas.
+
+**Nota de verificación de este plano, y es importante.** Los textos legales primarios **no se
+pudieron leer desde esta sesión**: `climate.ec.europa.eu` y `eur-lex.europa.eu` no resuelven
+(fuera del dominio de red permitido; habría que habilitarlos en la configuración de red de la
+sesión). Todo lo que sigue sobre **EU ETS marítimo, FuelEU, la Directiva 98/41/CE enmendada por
+la 2017/2109 y el Reglamento 1177/2010** es de **fuente secundaria concordante** y se marca así
+en cada punto. `WebSearch` sí funciona; `github.com` y `raw.githubusercontent.com` sí resuelven,
+y por eso las licencias y los metadatos de repos de este pase **sí** son de primera mano.
 
 ## Opportunities by region
 
@@ -882,6 +913,38 @@ y es el hecho regional más fuerte de este plano.
   resolvió. También: *Ticket Resolution Service* de ARC se cita como ventaja práctica frente al BSP,
   donde el agente discute las notas de débito directamente con la aerolínea — **es fuente
   secundaria**, no documento de ARC.
+#### Crucero y pasajero marítimo — la región sin mandato de formato y con un puntaje público, y por eso la oportunidad es servicing (2026-12-01, decimoctava pasada)
+
+**Lo que la regula.** El *Vessel Sanitation Program* del CDC cubre buques con **13 o más
+pasajeros** en itinerarios extranjeros que toquen puerto de EE.UU., con **dos inspecciones
+anuales sin aviso**; el puntaje arranca en 100 y **86 o más aprueba**, y **los puntajes son
+públicos**. Un buque que pasa un período largo fuera de EE.UU. puede saltear una inspección
+semestral y la recibe al volver. El CDC contó **23 brotes a bordo en todo 2025**; en 2026, un
+brote del *Caribbean Princess* alcanzó el umbral de reporte del **3%** el **2026-05-07**, y
+cuatro brotes se atribuyeron a un solo buque, el *National Geographic Sea Bird* de Lindblad, que
+navega Alaska en verano. Alaska recibió **más de 1,7 millones** de pasajeros de crucero en 2025.
+*(Fuentes secundarias: prensa de viajes y agregadores. cdc.gov no se consultó desde esta sesión.)*
+
+**La discrepancia que hay que evitar citar.** Los conteos de buques con puntaje perfecto en 2026
+**no coinciden entre fuentes**: una dice **45** y otra **39**. No es citable ninguna de las dos.
+Si el histórico de puntajes va a sostener un producto, se arma **del VSP mismo**.
+
+**El hueco informado, dicho explícitamente:** se buscó regulación de **capacidad** —topes de
+pasajeros, cupos de puerto, límites de volumen en Alaska y el Caribe— y **no se encontró
+ninguna fuente autoritativa**. No es que no exista: es que esta búsqueda no la ubicó, y el
+silencio no debe leerse como cobertura. Es el hueco a cerrar en el próximo pase del plano.
+
+**La oportunidad, y es la inversa de EMEA.** North America **no impone un formato de dato** que
+haya que cumplir; expone un **puntaje público que el mercado lee**. Eso mueve el trabajo de
+*cumplimiento* a *servicing*: anticipar el hallazgo antes del inspector con el histórico público
+propio y de la competencia. Es la cuarta vez en esta KB que NA aparece como la región donde la
+oportunidad es el servicio y no el mandato (ver el plano del comprobante fiscal, 2026-11-23).
+
+**Los players de la región en el plano:** las tres casas con sede en EE.UU. —Carnival, Royal
+Caribbean y Norwegian— concentran la flota que toca puerto estadounidense, y la FCCA es la que
+negoció a la baja el derecho mexicano (ver LATAM). En el lado tecnológico del plano **no hay un
+proveedor de cumplimiento marítimo abierto**: `EU ETS maritime emissions` = 3 repos en el mundo.
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -1661,6 +1724,69 @@ escala, no de regulación.
   ([`camt053`](https://github.com/sebastienrousseau/camt053), dual Apache-2.0 OR MIT, push de hoy).
   El trabajo vendible es el *matching* entre los dos, y es el patrón del que esta KB ya tiene
   recetas.
+#### Crucero y pasajero marítimo — la única región con las cuatro obligaciones vigentes a la vez, y la que define el plano (2026-12-01, decimoctava pasada)
+
+> **Todo este bloque es de fuente secundaria concordante.** `climate.ec.europa.eu` y
+> `eur-lex.europa.eu` **no resuelven desde esta sesión** (fuera del dominio de red permitido).
+> **Antes de comprometer una fecha de ETS o FuelEU con un cliente, verificar en fuente primaria.**
+
+**1. ETS marítimo al 100% desde 2026.** Buques de **5.000 GT o más** que toquen puerto de la UE:
+monitoreo, reporte y entrega de allowances, con la gradualidad llegando al **100% en 2026**.
+Cobertura: **100%** de las emisiones en travesías entre puertos de la UE y **en muelle**, **50%**
+en travesías que entran o salen de la UE. Y **desde las emisiones de 2026 el régimen incorpora
+metano (CH₄) y óxido nitroso (N₂O)**, no sólo CO₂. El alcance incluye buques que transportan
+carga **o pasajeros** con fines comerciales, lo que comprendería a los cruceros, aunque
+**ninguna de las fuentes consultadas lo confirma de forma explícita para buques de pasajeros**:
+anotado como punto a verificar, no como hecho.
+**Las fechas de entrega discrepan entre fuentes secundarias**: una da el **2026-09-30** para
+entregar el 70% de las emisiones verificadas de 2025; otra dice que las emisiones de 2026 se
+entregan en 2027. Las emisiones verificadas de 2025 se reportan al **2026-03-31**.
+
+**2. FuelEU Maritime tuvo su primer ciclo completo este año.** Saldo de conformidad aprobado en
+la base de datos FuelEU al **2026-04-30**; **Documento de Conformidad a bordo al 2026-06-30**,
+que es además el **plazo de pago de la penalidad**. Es decir: el plano llega a este pase con una
+obligación ya **vencida y pagada o incumplida**, no futura.
+
+**3. La lista de personas a bordo, y es la obligación específicamente de pasajeros.** Directiva
+98/41/CE enmendada por la **Directiva (UE) 2017/2109**: el número de personas a bordo se
+comunica por el **National Single Window** (art. 5 de la Directiva 2010/65/UE) o, si el Estado
+miembro lo elige, a una autoridad designada **por AIS antes de zarpar**; el dato se recoge antes
+de la partida y se reporta **a más tardar 15 minutos después de zarpar**. El período transitorio
+de seis años desde el 2017-12-20 **terminó el 2023-12-20**. El informe intermedio de la Comisión
+**COM(2024)76** indica que **todos los Estados miembros ya la transpusieron**, con demoras, y que
+la mayoría actualizó su NSW a **SafeSeaNet v5.0**. Alemania lo exige por su NSW desde el
+**2023-12-20**. Quedan fuera las embarcaciones de recreo.
+
+**4. Derechos del pasajero marítimo.** El **Reglamento (UE) 1177/2010** rige cancelación, retraso
+y tratamiento de reclamos en transporte marítimo y por vías navegables; aplica a cruceros que
+**parten de un puerto de la UE** y **no** aplica a buques de hasta 12 pasajeros, ni a paseos de
+excursión o avistaje, ni a buques sin propulsión mecánica. El TJUE sostuvo que la cancelación
+**no extingue el derecho al transporte**: implica una **elección entre reembolso y reencaminamiento**,
+y la indemnización por llegada tardía del art. 19(1) no hace perder ese derecho.
+**Advertencia:** un resumen de operador consultado afirma que el pasajero de crucero no tiene
+derecho a indemnización en ciertos casos, lo que **contradice el propio Reglamento**. No usar
+resúmenes de operador como fuente de derecho.
+
+**5. Tasas de puerto que cambian el costo por escala.** Grecia cobra desde el **2025-07-21** un
+derecho **por pasajero y por puerto**: **20 € en Míconos y Santorini** de junio a septiembre y
+**5 €** en los demás puertos en esa temporada —un itinerario que toque las dos islas en julio
+suma **40 € por pasajero** sólo por esas dos escalas. **Barcelona: las fuentes no coinciden** —
+una da 6 €/4 € autonómicos desde abril de 2026 según la escala sea de hasta 12 horas o más;
+otra da 11 €/9 € incluyendo recargo municipal; y un recargo municipal de **24 €** aparece
+reportado con aprobación inicial del pleno el **2026-10-06**, **sin confirmación de que esté
+implementado**. No citar un número de Barcelona sin verificarlo. **Venecia: la tasa de acceso de
+2026 es de visitante de día, no de crucero** —días seleccionados entre el 2026-04-18 y
+aproximadamente el 2026-07-26/27, 5 € con reserva anticipada y 10 € de último momento— y
+**no hay tasa general de acceso vigente** fuera de esa temporada.
+
+**La oportunidad.** EMEA es la **única región con las cuatro obligaciones vigentes a la vez** y
+la única donde el plazo ya venció en 2026. Y la capa que las cumpliría está vacía: `IMO DCS MRV`
+= **0** repos, `SafeSeaNet maritime single window` = **0**, `EMSA maritime` = **0**,
+`EU ETS maritime emissions` = **3** en total con el primero sin licencia. El entregable natural
+es el de la **Receta 50** (el caño al NSW con reloj auditable) y la **Receta 51** (el libro mayor
+que sostiene ETS y FuelEU sobre el mismo dato de buque). Es la quinta vez en esta KB que EMEA
+tiene la norma y no tiene el cliente de la norma.
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -2312,6 +2438,44 @@ consecuencia.
   —grafos, multi-parte, multi-divisa— **y ese repo no tiene archivo de licencia**, así que sirve
   como referencia de diseño y no como dependencia. El motor que sí se puede usar es
   [`SetOff-Org/setoff-engine`](https://github.com/SetOff-Org/setoff-engine) (Apache-2.0).
+#### Crucero y pasajero marítimo — la región que crece con dinero público y donde no se encontró regulación propia del plano (2026-12-01, decimoctava pasada)
+
+**Lo que sí se verificó: el crecimiento, y viene con subsidio estatal explícito.** Singapur es
+el caso más claro: Royal Caribbean pasa el *Navigator of the Seas* a **puerto base todo el año
+de octubre de 2026 a octubre de 2027**, y Princess suma **tres buques entre 2027 y 2030**
+apoyada por el **Cruise Development Fund del Singapore Tourism Board** — un fondo público
+nombrado como motor de la decisión. *Diamond Princess* y *Sapphire Princess* hacen base allí
+desde fines de 2026 a principios de 2027. Japón: *Diamond Princess* con itinerarios de **9 a 20
+noches** en 2026 y dos buques previstos para 2027. China y Hong Kong: *Spectrum of the Seas*
+desde Shanghái y Hong Kong hacia Japón, Corea del Sur y Vietnam, y *Star Voyager* vuelve a Hong
+Kong para la temporada de base 2026.
+
+**El hueco informado, y es el más grande de las cuatro regiones en este plano.** Se buscó
+regulación de crucero propia de APAC y **no se encontró una sola fuente autoritativa**. Las
+únicas afirmaciones específicas que aparecieron —certificaciones de preparación portuaria en
+Japón, simplificación de visa para pasajeros de crucero— **vienen de una página de market
+research** y **no son citables**. Una nota de un sitio de viajes recomienda verificar categorías
+de entrada y límites de estadía en itinerarios multi-puerto de Japón, que es consejo razonable y
+no una norma. **No se encontró nada sobre reglas chinas de crucero vigentes.**
+=> Este bloque dice lo que no sabe: **APAC crece en este plano sin que esta KB haya ubicado su
+marco regulatorio**, y eso es un riesgo para una propuesta, no una ausencia de riesgo.
+
+**El dato regulatorio de la región que sí tiene fuente, y conviene no confundirlo:** el regulador
+de mercado chino multó a **Trip.com con 763 M USD el 2026-07-27** por infracciones
+antimonopólicas. Es **competencia, no IA y no crucero** — se anota porque aparece en toda
+búsqueda de regulación APAC de viajes y se presta a ser citado fuera de lugar.
+
+**Lo que sí ordena la oportunidad en APAC.** La adopción agentic de la región es la más alta
+medida: **64%** de los viajeros de APAC usan herramientas de IA al planificar o durante el viaje
+(investigación de Booking.com), la adopción empresarial llega al **79% con 97% que planea usarla**
+(informe APAC 2026 de Expedia) y Trip.com reportó un crecimiento de **~400% interanual** en
+volumen de órdenes asistidas por IA. *(Todas son cifras auto-reportadas de proveedor o de informe
+de industria: marcadas como tales.)* La combinación —demanda agentic altísima, crecimiento de
+crucero apoyado por fondos públicos, marco regulatorio **no ubicado**— dice que en APAC el
+entregable de este plano es del lado del **pasajero y la experiencia**, no del cumplimiento:
+es la única región donde la **Receta 53** (servicing) no tiene un equivalente local porque no se
+encontró el puntaje público que la sostiene en NA.
+
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -3046,6 +3210,49 @@ otro lado del que uno iría a buscar**.
   porque Brasil obliga desde 2008. En liquidación interlineal **no hay equivalente**: la obligación
   es de membresía privada, no estatal, y **la membresía privada no generó código abierto en ninguna
   región.**
+#### Crucero y pasajero marítimo — la región donde la obligación es un número por cabeza que ya se duplicó, y es el caso más facturable del plano (2026-12-01, decimoctava pasada)
+
+**El hecho, con fechas y con sus conflictos marcados.** México cobra un **derecho a pasajeros de
+crucero no residentes**, cuyo recorrido es la historia regulatoria más limpia de las cuatro
+regiones en este plano:
+
+| Vigencia | Tarifa | Nota |
+|---|---|---|
+| propuesta original | 42 USD | **Retirada** tras negociación de la FCCA |
+| desde **2025-07-01** | **5 USD** | Arranque efectivo |
+| desde **2026-08-01** | **10 USD** | **Se duplicó hace cuatro meses.** Vigente al día de este pase |
+| desde **2027-07-01** | 15 USD | Calendario FCCA |
+| 2028 | 21 USD | **Mes en disputa**: una fuente dice 2028-08-01, otra noviembre de 2028 |
+
+**Lo cobra la línea de crucero con el boleto**, y hay reportes de líneas que lo agregaron a
+reservas **ya vendidas** como cargo a bordo. Aplica en **todos** los puertos mexicanos, incluidos
+Cozumel, Cabo San Lucas, Puerto Vallarta y Costa Maya. SECTUR reportó un récord de **6,5 millones
+de pasajeros de crucero en el primer semestre de 2026** *(fuente única, marcada)*.
+
+**Por qué esto es la mejor oportunidad del plano en LATAM, y el motivo es la forma del dato.**
+No es un formato que haya que implementar ni un reporte que haya que emitir: es un **cálculo por
+cabeza, por puerto, con una tabla de vigencias cuyos escalones futuros ya están publicados**,
+aplicado sobre reservas que se venden con doce meses de anticipación. Eso genera dos errores
+caros y **repetidos**: cobrar la tarifa vieja en una zarpada posterior al escalón, y facturar un
+puerto que el itinerario no tocó —porque el derecho se debe **por puerto tocado** y un cambio de
+itinerario por clima rompe la facturación. Ese es exactamente el trabajo de la **Receta 52**, y
+es el único de este plano que se factura **por excepción evitada**, que es la forma de cobro que
+esta KB ha visto sostenerse en los dieciocho planos.
+
+**El hueco informado:** **no se buscó ni se encontró** nada sobre Brasil y la **ANTAQ**, ni sobre
+cabotaje marítimo de pasajeros en LATAM, ni sobre el Caribe como jurisdicción propia. Brasil es
+el segundo mercado de la región y queda **sin cubrir en este plano**: es el primer pendiente del
+próximo pase. Dicho así para que el silencio no se lea como cobertura.
+
+**El contexto agentic de la región, para dimensionar.** El mercado de IA en turismo de LATAM se
+estima en ~**93,7 M USD en 2024** hacia ~**372,6 M USD en 2029** (~25,9% CAGR, MarketsandMarkets):
+es un orden de magnitud **menor** que las otras regiones, y por eso el argumento en LATAM no es
+el tamaño del mercado de IA sino **el impuesto que ya se está pagando mal**. Del lado del Estado
+como comprador —el patrón que esta KB viene registrando en LATAM— Perú lanzó en **abril de 2026**
+un asistente de viaje conversacional oficial en Peru.travel, descrito como el primero de
+Sudamérica en una plataforma nacional de turismo, y Chile tiene app nacional con asistencia IA.
+Ninguno de los dos toca crucero.
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -2313,3 +2313,178 @@ principal.** Fija un precio B2B ajeno, sin mandato y sin saberlo.
 (capa agentic vertical: **tres repos de 0★, ninguno con archivo de licencia**) y porque la baranda
 sólo se puede escribir sabiendo que **750a mueve el valor al momento de la compra** — un hecho de
 arquitectura, no de producto, que no aparece en ninguna demo de concierge.
+
+## Receta 50 — La lista de personas a bordo en 15 minutos (la receta base del plano del crucero)
+
+**El trabajo.** La Directiva 98/41/CE enmendada por la **Directiva (UE) 2017/2109** obliga a
+informar el número de personas a bordo y los datos del pasajero al **National Single Window**
+del Estado miembro (el del art. 5 de la Directiva 2010/65/UE), **a más tardar 15 minutos después
+de zarpar**. El período transitorio de seis años desde el 2017-12-20 **terminó el 2023-12-20**:
+ya no se puede reportar al sistema propio del armador. Alemania, por ejemplo, lo exige por su
+NSW desde esa misma fecha. *(Fuentes secundarias concordantes incluido el informe intermedio
+COM(2024)76 — ver la nota de verificación en `intel/market.md`.)*
+
+**Por qué se escribe de cero, dicho antes de empezar.** `SafeSeaNet maritime single window` = 0
+repos. `EMSA maritime` = 0. `passenger manifest ship` = 21 y los cuatro primeros son el Titanic
+de Kaggle. El único artefacto del mundo
+([`EU-maritime/PaxListConverter-PHP`](https://github.com/EU-maritime/PaxListConverter-PHP))
+tiene 1★, **no tiene licencia** y está parado desde 2020. **No hay nada que adoptar: hay un
+caño que construir.** Lo que sí se adopta es todo lo que está *antes* del caño.
+
+**El cableado.**
+
+```
+┌─ A bordo ──────────────────────────────────────────────────────────────┐
+│ Embarque / PMS del buque  ──┐                                          │
+│                             ├─→ Signal K Server (Apache-2.0)           │
+│ Sensores, GPS, NMEA, AIS  ──┘    · árbol JSON, REST + WebSocket        │
+│                                  · el "zarpó" NO se declara a mano:    │
+│                                    sale de la posición y la velocidad  │
+└────────────────────────────────┬───────────────────────────────────────┘
+                                 │  evento: cruzó el límite del puerto
+                                 ▼
+                 RELOJ DE 15 MINUTOS  (arranca en el evento, no en el aviso)
+                                 │
+                 ┌───────────────┴───────────────┐
+                 ▼                               ▼
+      Conteo conciliado                  Expediente de envío
+      (embarcados − desembarcados)       (quién, cuándo, qué se mandó,
+      contra manifiesto de embarque       qué contestó el NSW, hash)
+                 │                               │
+                 └───────────────┬───────────────┘
+                                 ▼
+                   Cliente del National Single Window
+                        ** SE ESCRIBE DE CERO **
+                   (uno por Estado miembro de zarpada)
+```
+
+**Piezas concretas, con licencia leída:**
+
+| Pieza | Repo | Licencia | Para qué exactamente |
+|---|---|---|---|
+| Hub de datos del buque | [SignalK/signalk-server](https://github.com/SignalK/signalk-server) | Apache-2.0 (10172 B) | Da la **hora de zarpada como dato**, no como declaración humana. Es la pieza que hace auditable el reloj de 15 minutos. |
+| Posición y AIS | [M0r13n/pyais](https://github.com/M0r13n/pyais) | MIT (1063 B) | Decodifica AIVDM/AIVDO. **Y codifica**, que es lo que permite la vía alternativa que la propia directiva admite: informar por AIS antes de zarpar cuando el Estado miembro la habilita. |
+| Carta y límite de puerto | [devladpopov/s57-parser](https://github.com/devladpopov/s57-parser) | MIT (1072 B) | De la carta S-57/S-101 sale el polígono del área portuaria, que es lo que define «zarpó». Sin esto el evento es un umbral de velocidad y se discute. |
+| Cliente del NSW | — | — | **No existe.** Es el entregable. |
+
+**La baranda, y no es opcional:** el agente **cuenta y presenta**, no decide a quién subir ni a
+quién bajar. Un conteo que no cuadra es una **excepción para un humano con nombre**, no un
+número que el agente ajusta para que cierre. El valor facturable de esta receta es el
+**expediente** —qué se envió, en qué minuto, y qué contestó el NSW— porque es lo único que se
+puede mostrar en una inspección.
+
+## Receta 51 — El libro mayor de ETS y FuelEU desde el dato propio del buque (la receta de EMEA)
+
+**El trabajo.** Desde **2026 el ETS europeo está al 100%** para buques de 5.000 GT o más que
+toquen puerto de la UE (100% de las travesías intra-UE y de las emisiones en muelle, 50% de las
+que entran o salen de la UE), y **desde las emisiones de 2026 el régimen incorpora metano y
+óxido nitroso** además del CO₂. FuelEU Maritime tuvo su **primer ciclo completo este año**: saldo
+de conformidad aprobado en la base de datos al **2026-04-30** y Documento de Conformidad a bordo
+al **2026-06-30**, que es también el plazo de pago de la penalidad.
+*(Las fechas exactas de entrega de allowances **discrepan entre fuentes secundarias** y
+`climate.ec.europa.eu` no resuelve desde esta sesión: ver `intel/market.md` antes de
+comprometer una fecha con un cliente.)*
+
+**Lo que hay y lo que no.** `EU ETS maritime emissions` = **3 repos en todo el mundo**. El
+primero por estrellas ([`IliasChatzip/FuelEU-ghg-calculator`](https://github.com/IliasChatzip/FuelEU-ghg-calculator),
+7★) **no tiene archivo de licencia**. `IMO DCS MRV` = **0**. Lo utilizable:
+
+| Pieza | Repo | Licencia | Rol |
+|---|---|---|---|
+| Puntuación contra FuelEU e IMO NZF | [rizwanalimondal/ghg-compliance-navigator](https://github.com/rizwanalimondal/ghg-compliance-navigator) | MIT (1097 B) | Es el único que **declara su fuente primaria por umbral**. Se adopta como *motor de reglas inicial*, con los umbrales re-verificados a mano. |
+| Ruta/velocidad/combustible con la regla puesta | [alejandrovinuesa/maritime-optimizer](https://github.com/alejandrovinuesa/maritime-optimizer) | MIT (1079 B) | 0★ y tres semanas de vida: se adopta como **referencia de modelo**, no como dependencia. |
+| Clima para el *qué hubiera pasado* | [windmar-nav/windmar-demo](https://github.com/windmar-nav/windmar-demo) | Apache-2.0 (10762 B) | A\* con viento y ola. Lo permisivo más estrellado del plano (51★). Sirve para la contrafactual que justifica una decisión de velocidad ante un auditor. |
+| Consumo medido a bordo | [SignalK/SensESP](https://github.com/SignalK/SensESP) | Apache-2.0 (11357 B) | Instrumentación ESP32 → Signal K. Convierte el consumo **declarado** en consumo **medido**, que es la diferencia entre un reporte y una prueba. |
+
+**La regla de negocio que ordena la receta:** el ETS se paga por **tonelada de emisión
+verificada** y FuelEU se paga por **intensidad del combustible**. Son dos métricas distintas
+sobre el mismo viaje, y optimizar una empeora la otra. El entregable que se puede vender es el
+**libro mayor que las sostiene juntas** con el dato de Signal K como fuente única, no un
+optimizador. Y el agente **no estima una emisión que no midió**: esa baranda ya es doctrina de
+esta KB desde el plano de emisiones del 2026-11-23.
+
+## Receta 52 — Conciliar el derecho mexicano por pasajero, que se duplicó en agosto (la receta de LATAM)
+
+**El trabajo.** México cobra un derecho a pasajeros de crucero no residentes: **5 USD desde el
+2025-07-01**, **10 USD desde el 2026-08-01**, y según el calendario de la FCCA **15 USD desde
+el 2027-07-01** y **21 USD desde el 2028-08-01** *(el mes del último tramo discrepa entre
+fuentes: agosto o noviembre de 2028)*. Lo **cobra la línea de crucero** con el boleto, y hay
+reportes de líneas que lo agregaron a reservas **ya vendidas** como cargo a bordo. Aplica en
+todos los puertos mexicanos, incluidos Cozumel, Cabo San Lucas, Puerto Vallarta y Costa Maya.
+
+**Por qué es la receta más facturable del plano.** Es un cálculo **por cabeza, por puerto, con
+una tarifa que cambia de valor en fechas conocidas y futuras**, sobre reservas que se venden con
+doce meses de anticipación. Eso produce exactamente dos errores caros y recurrentes: cobrar la
+tarifa vieja en un viaje que zarpa después del escalón, y cobrarle a un residente. Ninguna de
+las dos cosas la resuelve un modelo; las resuelve una tabla de vigencias bien hecha y una
+conciliación.
+
+**El cableado:**
+
+```
+Reserva (fecha de zarpada, puerto, pasajero, residencia declarada)
+        │
+        ▼
+Tabla de vigencias del derecho  ──→  5 USD [2025-07-01 .. 2026-07-31]
+  (dato con fecha, versionado,        10 USD [2026-08-01 .. 2027-06-30]
+   NO constante en el código)         15 USD [2027-07-01 .. ?]   ← tramo futuro
+        │                             21 USD [2028-?]  ← MES EN DISPUTA: marcar
+        ▼
+Conciliador  ←── itinerario real (puertos efectivamente tocados, de Signal K/AIS)
+        │        porque un puerto salteado por clima NO genera el derecho
+        ▼
+Excepciones a humano:  tarifa aplicada ≠ tarifa vigente a la zarpada
+                       residencia declarada sin respaldo
+                       puerto facturado y no tocado
+```
+
+La pieza de AIS ([`pyais`](https://github.com/M0r13n/pyais), MIT) no es decorativa: **el derecho
+se debe por puerto tocado**, y un itinerario alterado por clima es la diferencia entre lo
+facturado y lo debido. Esa conciliación es el caso facturable por excepción evitada, que es el
+único trabajo de esta familia que esta KB ha visto pagarse en los dieciocho planos.
+
+## Receta 53 — El vigilante del puntaje VSP (la receta de North America)
+
+**El trabajo.** El *Vessel Sanitation Program* del CDC inspecciona **sin aviso, dos veces por
+año**, los buques con **13 o más pasajeros** en itinerarios extranjeros que toquen puerto de
+EE.UU. El puntaje arranca en 100, baja por hallazgo, y **86 o más aprueba**. Los puntajes son
+**públicos**. Y el dato que vuelve esto un producto: el CDC contó **23 brotes a bordo en todo
+2025**, y en 2026 un brote del *Caribbean Princess* alcanzó el umbral de reporte del 3% el
+**2026-05-07**.
+
+**La oportunidad, y es la inversa de EMEA.** En North America no hay un mandato de formato de
+dato que haya que cumplir: **hay un puntaje público que el mercado lee**. Eso convierte el
+trabajo en **servicing**, no en cumplimiento: predecir el hallazgo antes del inspector, usando
+el histórico público de puntajes y hallazgos de la propia flota y de las competidoras.
+
+**Piezas:** no hay repo que haga esto —`cruise port schedule scraper` = **0**— y tampoco hay
+que inventar modelo: el insumo es un conjunto de inspecciones públicas con hallazgos
+clasificados, que es un problema de series y de texto, no de visión. Lo que esta KB **sí** puede
+señalar es el error a evitar: los conteos de puntajes perfectos de 2026 que circulan en prensa
+de viajes **discrepan entre sí** (45 contra 39 buques), así que el histórico se arma **del VSP y
+no de agregadores**. *(cdc.gov no se consultó desde esta sesión; ver nota de verificación.)*
+
+## Patrón 18 — «El agente que no declara»: la baranda propia del plano marítimo
+
+Los diecisiete planos anteriores produjeron barandas sobre lo que un agente **no debe decidir**
+(no fija el precio ajeno, no estima la emisión que no midió, no decide una sospecha de
+falsificación). El plano marítimo agrega una distinta, y es sobre el **acto de declarar**:
+
+> En este plano, casi todo lo que el agente podría automatizar **es una declaración a una
+> autoridad**: la lista de personas a bordo al *single window*, el saldo de conformidad en la
+> base de FuelEU, las emisiones verificadas del ETS, la residencia del pasajero ante el fisco
+> mexicano. Una declaración falsa no es un bug: es una infracción con responsable nombrado.
+
+Las tres reglas, en orden de aplicación:
+
+1. **El agente arma y presenta; el humano declara.** Toda salida que vaya a una autoridad lleva
+   un acto de confirmación con identidad. El agente puede tener el envío listo a los 90 segundos
+   de la zarpada y esperar; lo que no puede es firmar.
+2. **El dato que sostiene la declaración viene de instrumento, no de prosa.** La hora de zarpada
+   sale de Signal K; el puerto tocado, del AIS; el consumo, del sensor. Si un campo no tiene
+   instrumento detrás, se marca como **declarado** en el expediente y se ve distinto.
+3. **Lo que no se pudo verificar se dice, no se completa.** Cuando las fuentes discrepan —y en
+   este plano discrepan la fecha de entrega del ETS, el mes del último tramo mexicano y el estado
+   mismo del marco Cero Neto de la OMI— el campo va vacío con la discrepancia anotada. Un plazo
+   inventado con cara de dato es el único resultado de esta receta que puede costar más que no
+   haberla hecho.

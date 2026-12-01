@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -1483,3 +1483,50 @@ tiene 7★**. No es la capa madura que esta KB encontró en libro contable (pase
 - `airline accounting system` → 70, y los dos primeros por estrellas son **colisiones**: una lista
   de proyectos de práctica (266★) y *Bee Movie* (230★). Los reales son sistemas de reserva de
   trabajo práctico universitario, no contabilidad.
+
+## Crucero y pasajero marítimo — el plano donde el comprador es un solo dueño y la capa agentic cabe en ocho repos de una persona (2026-12-01, decimoctava pasada)
+
+> **Plano virgen por censo de ancla antes de buscar**, sobre 13.056 líneas de esta KB:
+> `cruise` 0, `maritime` 0, `vessel` 0, `MLC` 0, `shore power` 0, `1177/2010` 0, `MRV` 0,
+> `OpenCPN` 0, `pyais` 0, `overtourism` 0, `ground handling` 0. (`IMO` daba 309 y `port` 548,
+> pero los dos son **ruido de subcadena** dentro de palabras castellanas: *como*, *mismo*,
+> *reporte*, *soporte*. Se verificó antes de declarar el plano virgen.)
+>
+> **El comprador de este plano es el más concentrado de los dieciocho.** Una línea de crucero
+> es una sola empresa privada que es dueña a la vez del buque, del hotel, del retail, del
+> restaurante y de la interfaz de frontera; está obligada por el ETS europeo **al 100% desde
+> 2026**; tiene que presentar la lista de personas a bordo **dentro de los 15 minutos de cada
+> zarpada**; y paga en México un impuesto por pasajero que **se duplicó el 2026-08-01**.
+> Las tres condiciones de pagador de P33 se cumplen, y la capa agentic sigue ausente.
+> Es la **segunda industria consecutiva** en que eso pasa (ver `intel/trends.md`).
+
+### Agentes y herramientas reales, permisivos, con licencia leída por bytes
+
+Ocho filas. Son **ocho repos reales**, no ocho ejemplos: cada uno existe (`git ls-remote`),
+cada estrella y cada `pushed_at` salen de `search/repositories` del 2026-12-01, y **cada
+licencia se leyó del archivo** por bytes vía `raw.githubusercontent.com`, no del badge.
+Son pocos y son chicos, y eso **es el hallazgo**, no una carencia del relevamiento: la suma
+de estrellas de los ocho (121★) es **menos de la mitad** de las de un solo decodificador AIS
+(`pyais`, 263★) que no sirve a ninguna obligación legal.
+
+| Nombre | Repo | Licencia (leída) | ★/forks | Último push | Qué hace |
+|---|---|---|---|---|---|
+| windmar-demo | [windmar-nav/windmar-demo](https://github.com/windmar-nav/windmar-demo) | Apache-2.0 (`LICENSE`, 10762 B) | 51★/9f | 2026-07-10 | Optimización de ruta marítima consciente del clima (A\* con viento y ola) para marina mercante. El más estrellado del plano con licencia permisiva. |
+| shadow-fleet-tracker-light | [FormerLab/shadow-fleet-tracker-light](https://github.com/FormerLab/shadow-fleet-tracker-light) | MIT (`LICENSE`, 1082 B) | 44★/1f | 2026-04-29 | Rastreo de flota en la sombra del Báltico: 1.200+ buques, AIS vivo, alertas de proximidad a cables submarinos. Es **cumplimiento de sanciones**, no navegación. |
+| VoyageGuard | [wenboxia/VoyageGuard](https://github.com/wenboxia/VoyageGuard) | MIT (`LICENSE`, 1065 B) | 15★/0f | 2026-09-29 | Agente de decisión meteorológica de viaje. Python. |
+| ghg-compliance-navigator | [rizwanalimondal/ghg-compliance-navigator](https://github.com/rizwanalimondal/ghg-compliance-navigator) | MIT (`LICENSE`, 1097 B) | 2★/0f | 2026-06-10 | Puntúa consumo de combustible contra **FuelEU Maritime** y el IMO NZF *en borrador*. El único del plano que dice de qué fuente primaria sale cada umbral. |
+| cruise-ai-skills | [sol713/cruise-ai-skills](https://github.com/sol713/cruise-ai-skills) | MIT (`LICENSE`, 1076 B) — **y el titular quedó sin rellenar**: dice literalmente `Copyright (c) 2026 <Your Name / Brand>` | 1★/0f | 2026-11-01 | Skills AI para pasajeros de crucero: calculadoras de valor de paquete, comparación de líneas. **Ver la puerta de licencia abajo antes de usarlo.** |
+| cruise-itinerary-mcp | [BigBalli/cruise-itinerary-mcp](https://github.com/BigBalli/cruise-itinerary-mcp) | MIT (`LICENSE`, 1081 B, titular *Agile Travel Group, Inc.*) | 0★/0f | 2026-11-07 | Servidor **MCP** remoto de itinerarios de crucero para Claude, ChatGPT y otros clientes MCP. Es **toda** la capa MCP vertical del plano. |
+| maritime-optimizer | [alejandrovinuesa/maritime-optimizer](https://github.com/alejandrovinuesa/maritime-optimizer) | MIT (`LICENSE`, 1079 B) | 0★/0f | 2026-11-13 | Optimización de ruta, velocidad y combustible **consciente de regulación** (EU ETS, FuelEU). Creado y pusheado hace tres semanas. |
+| laytime | [oktaybobus/laytime](https://github.com/oktaybobus/laytime) | MIT (`LICENSE`) | 0★/0f | 2026-10-12 | Calculadora GENCON de *laytime*, *demurrage* y *despatch*. Es carga, no pasajeros, pero es **el único repo con licencia** de los 13 que devuelve `laytime demurrage`. |
+
+### Puerta de licencia v10 — lo que aparece primero y no se puede usar
+
+| Repo | Por qué aparece | Por qué no entra |
+|---|---|---|
+| [tbsalling/aismessages](https://github.com/tbsalling/aismessages) | 171★/69f, pusheado el 2026-11-30, **el decodificador AIS de Java más usado del mundo** | **CC BY-NC-SA 4.0** (`LICENSE`, 20276 B leídos). GitHub muestra `NOASSERTION` y no advierte nada. Es una licencia **NO COMERCIAL** aplicada a una biblioteca: queda fuera de **todo** trabajo de cliente, y a diferencia de la GPL **no hay arquitectura que lo resuelva** — no es una obligación de publicar, es una negación del uso comercial. Ver patrón P40. |
+| [ais-dotnet/Ais.Net](https://github.com/ais-dotnet/Ais.Net) | 154★/20f, decodificador AIS .NET de asignación cero, push 2026-11-16 | **AGPL-3.0** (`LICENSE`, 34522 B leídos). Como herramienta separada contra una API, sí. Embebido en el producto del cliente, contamina. |
+| [tg12/phantomtide](https://github.com/tg12/phantomtide) | 130★/18f, se describe como «plataforma global de inteligencia marítima», push 2026-11-22 | **Sin archivo de licencia** en 4 ramas × 7 nombres. Sin concesión, no hay permiso. |
+| [CIA-Oceanix/GeoTrackNet](https://github.com/CIA-Oceanix/GeoTrackNet) | 173★/56f, el detector de anomalías AIS más citado (paper en TITS) | `NOASSERTION` y parado desde 2023-12-22. **Cuarta confirmación** del patrón de c13/c16 de la KB de healthcare: el repo de investigación no se licencia, el de producto sí. |
+| [IliasChatzip/FuelEU-ghg-calculator](https://github.com/IliasChatzip/FuelEU-ghg-calculator) | 7★/1f, **el repo #1 del mundo** por estrellas para `FuelEU` | **Sin archivo de licencia.** La herramienta más visible de la obligación cuyo plazo de penalidad fue el 2026-06-30 no concede nada. |
+| [EU-maritime/PaxListConverter-PHP](https://github.com/EU-maritime/PaxListConverter-PHP) | 1★/0f, **el único artefacto del mundo** para la lista de pasajeros de la UE | **Sin archivo de licencia** y último push **2020-08-13**: tres años y medio *anterior* a la fecha en que la obligación dejó de ser opcional (2023-12-20). |

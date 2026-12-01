@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -1933,3 +1933,86 @@ liquidación necesita las dos y **no hay una sola librería abierta que haga amb
   venta y facturación del vertical, y **ninguno tiene una librería abierta de parseo**. Para
   comparar: el comprobante fiscal (pase 11) tiene librerías de parseo en siete jurisdicciones,
   porque esos esquemas son públicos y gratuitos.
+
+## Crucero y pasajero marítimo — el substrato está vivo y permisivo, y no sirve a ninguna obligación legal (2026-12-01, decimoctava pasada)
+
+La forma de este plano es **tres capas con las licencias corriendo al revés de donde está
+la plata**, y conviene decirla antes de la tabla:
+
+1. **Substrato de navegación y telemetría: vivo, permisivo, mantenido.** Signal K entero bajo
+   Apache-2.0 con dos repos **pusheados hoy**; `pyais` MIT con 263★; y una familia de cartas
+   S-57/S-101 con **tres repos MIT pusheados en las últimas diez semanas**. Esta capa
+   **no cumple ninguna obligación legal**: es dónde está el buque y qué dice la carta.
+2. **Capa de cumplimiento, la que la ley sí exige** (EU ETS marítimo, FuelEU, MRV, la lista de
+   pasajeros): de 0 a 7★, casi toda sin licencia, y los términos de las dos obligaciones más
+   duras devuelven **cero repos en todo el mundo**.
+3. **Capa agentic**: existe, y es del tamaño de una persona (ver `agents/top.md`).
+
+### Censo de la capa 2, medido el 2026-12-01 con `search/repositories`
+
+| Consulta | Total | Qué hay en la cabeza |
+|---|---|---|
+| `IMO DCS MRV` | **0** | Cero. El régimen de monitoreo-reporte-verificación sobre el que corre el ETS marítimo no tiene **una sola** línea de código abierto. |
+| `SafeSeaNet maritime single window` | **0** | Cero. Es el sistema al que la ley manda enviar la lista de pasajeros. |
+| `EMSA maritime` | **0** | Cero. La agencia europea que opera SafeSeaNet no publica nada bajo su nombre. |
+| `MLC seafarer` | **0** | Cero. El convenio laboral marítimo no tiene artefacto abierto. |
+| `cruise port schedule scraper` | **0** | Cero. |
+| `EU ETS maritime emissions` | **3** | Tres en todo el mundo: 7★ **sin licencia**, 0★ sin licencia, 0★ MIT. |
+| `ship emissions calculation` | **2** | Dos, de 3★ y 1★, ninguno con licencia. |
+| `cruise agent LLM` | **2** | Los dos de 0★. El primero se llama `curise_agent` — con la errata en el nombre del repo. |
+| `charter party LLM` | **1** | Uno, 0★, sin licencia. |
+| `bunker fuel optimization` | **4** | Cuatro, **todos de 0★**; uno MIT. |
+| `laytime demurrage` | **13** | Trece; los dos primeros son **agentes de hackathon** (1★ y 0★, sin licencia). El único con licencia tiene 0★. |
+| `FuelEU` | **344** | Saturado por colisión; los reales del régimen no pasan de **7★** y el primero no tiene licencia. |
+| `sanctions screening vessel` | **12** | Doce, **ninguno con archivo de licencia**. |
+| `maritime passenger` | **47** | Cuarenta y siete, y el primero (21★, MIT) está parado desde **2019-01-02**. |
+
+### La colisión del pase es el Titanic
+
+`passenger manifest ship` devuelve **21 repos y los cuatro primeros son el tutorial de Kaggle
+de supervivencia del Titanic**. La obligación europea que es específicamente sobre *pasajeros
+de crucero* —lista de personas a bordo al *National Single Window*, **a más tardar 15 minutos
+después de zarpar**, sin opción desde el 2023-12-20— tiene **exactamente un artefacto en el
+mundo** ([`EU-maritime/PaxListConverter-PHP`](https://github.com/EU-maritime/PaxListConverter-PHP),
+1★, sin licencia, último push 2020-08-13), y su término de búsqueda devuelve un ejercicio de
+machine learning sobre un naufragio de 1912.
+
+Las otras colisiones medidas, porque cada una cuesta una hora si no está escrita:
+
+- `marina management` → **74**, y el primero por estrellas, con **2.453★**, es
+  [`schmich/marinara`](https://github.com/schmich/marinara): un **temporizador Pomodoro para
+  Chrome**. El segundo es un bot de Discord.
+- `port community system` → **154**, y los tres primeros son un port de Node.js (1.284★), un
+  archivo `.config` de OpenWrt (373★) y el SDK de robótica FTC (327★). **Cero** sistemas
+  comunitarios portuarios.
+- `port call optimization` → **34**, y los cinco primeros son el mismo `.config` de OpenWrt, el
+  mismo SDK de FTC, un informe del W3C y un port de **snes9x**. La palabra *port* no significa
+  puerto en GitHub.
+- `harbour management system` → **26**, todos trabajos prácticos de 1–4★ sin licencia.
+- `shore power` → **59**, todos ruido (curvas de potencia de molinos, sermones).
+- `cruise ship` → **1.214**, y la cabeza son una lista IPTV (78★) y un script para saltear
+  portales cautivos de WiFi de hotel y crucero (62★, GPL-3.0, parado en 2019).
+
+### El substrato real — 14 filas verificadas, licencia leída por bytes
+
+| Repo | Licencia (leída) | ★/forks | Último push | Lenguaje | Qué aporta |
+|---|---|---|---|---|---|
+| [SignalK/signalk-server](https://github.com/SignalK/signalk-server) | Apache-2.0 (`LICENSE`, 10172 B) | 452★/231f | **2026-12-01** | TypeScript | El hub de datos del buque. Normaliza NMEA/AIS/sensores a un árbol JSON y lo sirve por REST y WebSocket. **Pusheado hoy.** Es la pieza central del plano. |
+| [SignalK/SensESP](https://github.com/SignalK/SensESP) | Apache-2.0 (`LICENSE`, 11357 B) | 212★/112f | 2026-10-29 | C++ | Framework de sensores Signal K sobre ESP32. El lado de hardware del hub. (11357 B es la longitud canónica del texto Apache-2.0 y sirve de control cruzado.) |
+| [SignalK/freeboard-sk](https://github.com/SignalK/freeboard-sk) | Apache-2.0 (`LICENSE`, 11562 B) | 70★/60f | **2026-12-01** | TypeScript | Chartplotter web para servidores Signal K. También pusheado hoy. |
+| [SignalK/specification](https://github.com/SignalK/specification) | **CC BY-SA 2.0** (`LICENSE`, 13984 B) | 105★/72f | 2026-11-10 | — | La especificación Signal K. **Atención: el código de Signal K es Apache-2.0 y la especificación es *ShareAlike*.** Afecta documentos derivados del texto, no el código que lo implementa — pero si el entregable al cliente incluye una copia adaptada del esquema, la obligación viaja. |
+| [M0r13n/pyais](https://github.com/M0r13n/pyais) | MIT (`LICENSE`, 1063 B) | 263★/77f | 2026-11-15 | Python | Decodificación **y codificación** AIS (AIVDM/AIVDO). El decodificador permisivo de referencia y la salida limpia frente a `aismessages` (NO COMERCIAL) y `Ais.Net` (AGPL). |
+| [OpenCPN/OpenCPN](https://github.com/OpenCPN/OpenCPN) | GPL-2.0 — **y el archivo no está en la raíz**: está en `data/license.txt` (29486 B leídos) | 1520★/656f | 2026-11-30 | C | El chartplotter de escritorio de referencia del mundo marino. **El chequeo de raíz (4 ramas × 7 nombres) devuelve NADA** para el repo bandera de los 1.520★. Octava forma de la puerta de licencia, y es el error en la dirección **cara**: el chequeo estándar tira el activo. |
+| [devladpopov/s57-parser](https://github.com/devladpopov/s57-parser) | MIT (`LICENSE`, 1072 B) | 20★/4f | 2026-11-25 | TypeScript | Parser de cartas **S-57 y S-101** con simbología S-52. Cubre la norma nueva (S-101) además de la vieja. Push hace seis días. |
+| [beetlebugorg/tile57](https://github.com/beetlebugorg/tile57) | MIT (`LICENSE`, 1071 B) | 14★/2f | 2026-09-23 | Zig | Motor de cartas S-57/S-101 a *vector tiles*, de baja memoria. |
+| [beetlebugorg/chartplotter](https://github.com/beetlebugorg/chartplotter) | MIT (`LICENSE`, 1071 B) | 7★/0f | 2026-11-01 | Go | Hornea ENC de NOAA (S-57 o S-101) a portrayal S-101. Del mismo autor que `tile57`. |
+| [hoffmang9/enc-sync](https://github.com/hoffmang9/enc-sync) | Apache-2.0 (`LICENSE`, 11343 B) | 1★/0f | 2026-11-02 | Rust | Sincroniza cartas ENC de NOAA para OpenCPN con filtro por área. La pieza de actualización que las otras no traen. |
+| [Esri/nautical-chart-symbols](https://github.com/Esri/nautical-chart-symbols) | Apache-2.0 **en metadatos y sin archivo** en 4 ramas × 7 nombres | 21★/2f | 2025-01-30 | Lua | Simbología ENC para ArcGIS Maritime. Séptima forma de la puerta: declarada en metadatos, sin fichero. |
+| [pirpyn/pyAISm](https://github.com/pirpyn/pyAISm) | MIT (`LICENSE`, 1079 B) | 24★/7f | 2019-03-14 | Python | Decodificador AIS mínimo, **sin dependencias**. Parado hace siete años, pero AIVDM no cambió: sirve como lector de último recurso. |
+| [FATHOM5CORP/ais](https://github.com/FATHOM5CORP/ais) | MIT (`LICENSE`, 1092 B) | 21★/6f | 2019-01-02 | Go | Tipos y métodos AIS para *data science*. El único AIS en Go con licencia; parado hace casi ocho años. |
+| [sansastra/Anomaly-Detection](https://github.com/sansastra/Anomaly-Detection) | MIT | 36★/9f | 2021-06-13 | Python | Detección de **apagado del AIS** (on-off switching). La única anomalía AIS con licencia permisiva; la alternativa fuerte (`GeoTrackNet`, 173★) es `NOASSERTION`. |
+
+> **Lo que estas 14 filas no incluyen, dicho explícitamente:** ninguna calcula una obligación.
+> No hay en esta tabla un repo que emita un reporte MRV, que arme una lista de pasajeros para
+> un *single window*, que calcule allowances del ETS ni que liquide el impuesto mexicano por
+> pasajero. Eso no es un hueco del relevamiento: es el estado del mundo al 2026-12-01.

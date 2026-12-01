@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -1609,3 +1609,100 @@ enteramente, incluido su BSP, y una aerolínea fuera del BSP no cobra por el can
 - **Huecos regionales declarados:** no se encontró regulación específica de EMEA del plano; no se
   encontró desglose de la ICH por país en APAC ni nada sobre GST interlineal en India; no se
   encontró actividad de interlineal **de pasajeros** en LATAM en 2026 (lo de 2026 es **carga**).
+
+## El crucero y el pasajero marítimo — el comprador más concentrado de los dieciocho planos, y la capa agentic sigue vacía (2026-12-01, decimoctava pasada)
+
+### 59. Segunda industria consecutiva en que se cumplen las tres condiciones del pagador y el código igual no está
+
+El pase 16 de la KB de healthcare refutó la explicación cómoda que esta flota de KBs venía
+arrastrando —*la capa agentic falta donde no hay comprador*— mostrando un obligado privado con
+presupuesto y una norma abierta vencida, y el vacío igual de absoluto. **Este plano lo confirma
+en una segunda industria, y con el comprador más concentrado de los dieciocho:**
+
+una línea de crucero es **una sola empresa privada** que es dueña simultáneamente del buque,
+del hotel, del restaurante, del retail y de la interfaz de frontera del pasajero. Está obligada
+por el ETS europeo **al 100% desde 2026**; tiene que entregar la lista de personas a bordo
+**dentro de los 15 minutos de cada zarpada** desde que terminó el período transitorio el
+**2023-12-20**; tuvo que tener el Documento de Conformidad FuelEU a bordo al **2026-06-30**, que
+es además el plazo de pago de la penalidad; y paga en México un derecho por pasajero que **se
+duplicó a 10 USD el 2026-08-01**. No hay que convencer a un comité de compras de que el dolor
+existe: ya está facturado, con fecha y por cabeza.
+
+Y la medición del mismo día: `IMO DCS MRV` = **0**, `SafeSeaNet maritime single window` = **0**,
+`EMSA maritime` = **0**, `EU ETS maritime emissions` = **3 en todo el mundo** con el primero a
+7★ y sin licencia. => **La explicación no es el comprador.** Lo que falta es el producto.
+
+### 60. La licencia que bloquea este plano es Creative Commons, y es la primera que no se puede arquitecturar
+
+En diecisiete pases, la frontera de copyleft de esta KB fue siempre GPL, AGPL o EPL, y las tres
+se pueden **diseñar alrededor**: proceso aparte, API en el medio, inventario de ficheros tocados
+como expediente. Este plano trae la primera licencia de la KB que **no admite diseño**:
+[`tbsalling/aismessages`](https://github.com/tbsalling/aismessages) —171★/69f, pusheado el
+2026-11-30, el decodificador AIS de Java más usado del mundo— es **CC BY-NC-SA 4.0**,
+una licencia de **contenido** con cláusula **NO COMERCIAL** aplicada a una **biblioteca**.
+
+La diferencia es categórica y conviene decirla así en una revisión de arquitectura: la GPL
+**obliga a publicar**; la NC **niega el uso**. Contra una obligación de publicar hay ingeniería;
+contra una negación de uso comercial sólo hay un mail al autor. Y GitHub la muestra como
+`NOASSERTION`, que es la misma etiqueta que usa para «no pudimos clasificarla»: el badge **no
+advierte** que el repo que vas a usar prohíbe tu caso de uso. Patrón **P40**.
+
+### 61. Una licencia puede ser impecable y no nombrar a nadie — novena forma de la puerta de licencia
+
+[`sol713/cruise-ai-skills`](https://github.com/sol713/cruise-ai-skills) (1★, push 2026-11-01)
+trae un `LICENSE` MIT de 1076 B, bien formado, con el texto completo y correcto. Su línea de
+titular dice, literal: `Copyright (c) 2026 <Your Name / Brand>`. **La plantilla nunca se
+rellenó.** La concesión es válida en su forma y **no identifica al licenciante**: no hay a quién
+atribuir, a quién pedirle una relicencia, ni quién respondió de que el código era suyo.
+
+Es nueva en kind respecto de las ocho formas anteriores, porque las ocho fallaban en **el texto**
+(ausente, abreviado, en metadatos, fuera de la raíz, tres licencias en un fichero, cuerpo
+dañado). Esta falla en **la parte**. Y es un modo de falla que va a crecer: la licencia se
+genera por plantilla y el repo se publica el mismo día en que se crea.
+
+### 62. El substrato se mantiene al día y no cumple ninguna obligación; la capa obligada no existe. Se midió en la misma hora
+
+El contraste más limpio de los dieciocho planos, con las dos mitades medidas el 2026-12-01:
+
+| | Substrato de navegación | Capa de cumplimiento |
+|---|---|---|
+| Qué responde | dónde está el buque, qué dice la carta | cuánto debe, a quién se lo reporta, en qué plazo |
+| Obligación legal que cumple | **ninguna** | ETS al 100%, FuelEU, MRV, lista de pasajeros en 15 min |
+| Estado | **vivo**: `signalk-server` y `freeboard-sk` pusheados **hoy**; `s57-parser` hace 6 días | 0 repos en los dos términos duros; 3 en total para el ETS marítimo |
+| Licencias | Apache-2.0 y MIT, limpias, leídas por bytes | el #1 del mundo de `FuelEU` (7★) **sin archivo de licencia** |
+
+La lectura operativa: **en este plano el open source resolvió el problema que no tenía dueño y
+no tocó el que tiene factura.** El voluntario navega; el obligado no programa.
+
+### 63. El regulador marítimo no publica, y eso corrige el patrón de c16 sin romperlo
+
+El pase 16 de healthcare cerró con un patrón que no había fallado: **«quien publica la norma,
+la licencia bien»** (GS1 = 34 repos con los cinco primeros todos Apache-2.0). Acá se sostiene,
+pero hay que agregarle la condición que healthcare no pudo ver porque allá el normalizador sí
+publicaba: **el patrón sólo aplica cuando el normalizador publica, y el regulador marítimo no
+publica nada.** `EMSA maritime` = **0** repos; `SafeSeaNet maritime single window` = **0**;
+`IMO DCS MRV` = **0**. La OMI y la EMSA escriben la obligación y **cero** código.
+
+Quien sí publica, y licencia bien, es un estándar **de comunidad**: Signal K, con el código
+entero bajo Apache-2.0 — y con un matiz que importa para un entregable, porque
+[`SignalK/specification`](https://github.com/SignalK/specification) es **CC BY-SA 2.0**, no
+Apache: el código es permisivo y **el texto del esquema es ShareAlike**. Si el entregable
+incluye una copia adaptada del esquema, la obligación de compartir igual viaja con el documento,
+no con el binario. => Patrón refinado: **la licencia buena viene de quien publica el estándar,
+y en marítimo el que publica no es el que obliga.** Ahí está, exactamente, la oportunidad.
+
+### 64. La colisión de siglas más costosa del pase es un naufragio de 1912
+
+`passenger manifest ship` devuelve **21 repos y los cuatro primeros son el tutorial de Kaggle
+del Titanic**. La obligación europea que trata específicamente del *pasajero de crucero*
+—Directiva 98/41/CE enmendada por la Directiva (UE) 2017/2109: número de personas a bordo y
+datos del pasajero al *National Single Window*, **a más tardar 15 minutos después de zarpar**—
+tiene **un (1) artefacto abierto en el mundo**
+([`EU-maritime/PaxListConverter-PHP`](https://github.com/EU-maritime/PaxListConverter-PHP),
+1★, **sin archivo de licencia**, último push **2020-08-13**, es decir **tres años y cuatro meses
+antes** de que la obligación dejara de ser opcional).
+
+Vale como advertencia de método para toda la flota: en este plano el término de búsqueda de la
+obligación devuelve un ejercicio de machine learning, y el término `marina` devuelve un
+temporizador Pomodoro de 2.453★. **Censar la colisión antes de concluir el vacío** evitó, en
+este pase solo, cuatro conclusiones falsas.
