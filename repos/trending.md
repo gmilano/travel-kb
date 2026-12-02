@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -10,6 +10,119 @@ updated: 2026-12-01
 > Este archivo sigue **repos de infraestructura y plataforma**. Para agentes y skills ver
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
+
+## 2026-12-02 — vigésima pasada (plano del ancla de confianza: el ecosistema rico está del lado doméstico y el hueco está del lado internacional)
+
+**Lo que mide esta sección.** El plano del ancla de confianza parte la infraestructura de
+identidad del viajero en **dos mitades con la misma criptografía y masas de código opuestas**:
+la credencial **internacional** (pasaporte, ICAO Doc 9303, autenticación pasiva contra CSCA) y
+la credencial **doméstica** (mDL, ISO/IEC 18013-5, mdoc). Las dos resuelven «verificar una
+credencial emitida por un Estado». Una tiene 8★ en su capa de ancla. La otra tiene 383★ en su
+capa de verificación, toda Apache-2.0.
+
+### Mitad doméstica: el ecosistema que sí existe (todo permisivo, todo vivo)
+
+| Repo | Licencia (leída por bytes) | ★ | Forks | Push | Issues | Lenguaje |
+|---|---|---|---|---|---|---|
+| [procivis/one-core](https://github.com/procivis/one-core) | Apache-2.0 (`LICENSE`, 11.340 B, `d3685c06c1d8`) | 164 | 16 | 2026-11-25 | 2 | Rust |
+| [auth0-lab/mdl](https://github.com/auth0-lab/mdl) | Apache-2.0 (`LICENSE`, **10.176 B** recortado, `1c46d7b2bed9`) | 91 | 19 | 2026-05-21 | 24 | TypeScript |
+| [a-sit-plus/vck](https://github.com/a-sit-plus/vck) | Apache-2.0 (`LICENSE`, 11.358 B, `cfc7749b96f6`) | 79 | 13 | 2026-12-01 | 34 | Kotlin |
+| [IdentityPython/pyMDOC-CBOR](https://github.com/IdentityPython/pyMDOC-CBOR) | Apache-2.0 (`LICENSE`, 11.357 B, `c71d239df917`) | 23 | 21 | 2026-12-01 | 3 | Python |
+| [spruceid/isomdl](https://github.com/spruceid/isomdl) | MIT *O* Apache (`LICENSE-MIT`, 1.077 B, `676754eca7ae`) | 18 | 20 | 2026-10-26 | 39 | Rust |
+| [stelauconseil/mdoc-web-verifier](https://github.com/stelauconseil/mdoc-web-verifier) | Apache-2.0 (`LICENSE`, 11.356 B, `ad9379625a97`) | 8 | 7 | 2026-11-13 | 0 | JavaScript |
+
+**Seis repos, 383★, seis licencias permisivas leídas por bytes, cuatro pusheados en las últimas
+tres semanas.** Tres son europeos (A-SIT Plus es austríaco, Procivis suizo, Stelau francés): **la
+mitad doméstica de este plano es un activo EMEA.**
+
+### Mitad internacional: la capa del ancla, completa, en cinco filas
+
+**Esto no es una muestra: son todos los repos que existen.** `csca masterlist` = 3,
+`icao pkd` = 2, y la unión es exactamente esto:
+
+| Repo | Licencia (leída por bytes) | ★ | Push | Qué hace |
+|---|---|---|---|---|
+| [Eginn-33/csca-masterlist-tools](https://github.com/Eginn-33/csca-masterlist-tools) | MIT (`LICENSE`, 1.065 B, `7b35ff80ecf7`) | 4 | 2026-09-18 | Abre una `.ml` y exporta los CSCA como PEM + manifiesto TSV |
+| [nicocha/CSCA-masterlist](https://github.com/nicocha/CSCA-masterlist) | **SIN FICHERO DE LICENCIA** (árbol de raíz) | 3 | 2025-05-07 | Decodifica el LDIF de ICAO |
+| [li0ard/icaopkd](https://github.com/li0ard/icaopkd) | MIT (`LICENSE`, 1.073 B, `217a4e04fe38`) | 0 | 2025-12-06 | Helper de *master lists* del PKD, en TS |
+| [ciarancarolan/eMRTD-PKD](https://github.com/ciarancarolan/eMRTD-PKD) | MIT (`LICENSE`, 1.070 B, `ca7a3be0d20a`) | 1 | **2020-11-10** | Ejemplos de manejo de claves públicas |
+| [theinfinityway/csca](https://github.com/theinfinityway/csca) | **SIN FICHERO DE LICENCIA** (árbol de raíz) | 0 | 2025-08-25 | Volcado de la *master list* del BSI |
+
+**Suma: 8★. Dos sin licencia. Uno muerto desde 2020. Permisivos y vivos: DOS.** Y la capa de la
+credencial del futuro —`digital travel credential`— tiene **un (1) repo**:
+`aatudoz/Digital-Travel-Credential-PKI-Simulation`, **0★, sin licencia**, descrito por su autor
+como «PKI/DTC ymmärtämistyö» (*trabajo de comprensión* en finés). **El estándar que ICAO propone
+para reemplazar el pasaporte tiene, hoy, como única implementación pública localizable, el
+ejercicio de clase de una persona.**
+
+### Los lectores: donde sí hay masa, y la mitad no se puede usar
+
+| Repo | Licencia (leída por bytes) | ★ | Forks | Push | Apto para entregable cerrado |
+|---|---|---|---|---|---|
+| [AndyQ/NFCPassportReader](https://github.com/AndyQ/NFCPassportReader) | MIT (`LICENSE`, 1.065 B, `a7a07ad69b68`) | 869 | 338 | 2026-11-16 | **Sí** |
+| [bettse/passy](https://github.com/bettse/passy) | GPL-3.0 (`LICENSE`, 35.149 B, `3972dc9744f6`) | 111 | 37 | 2026-12-01 | **No** (copyleft) |
+| [ZeroPass/dmrtd](https://github.com/ZeroPass/dmrtd) | **LGPL-3.0 (7.626 B `cdf5f28bf70c`) *o* Comercial de pago (2.097 B `7086b0d2a725`)** | 98 | 82 | 2025-07-22 | **No sin negociar** |
+| [E3V3A/JMRTD](https://github.com/E3V3A/JMRTD) | **SIN FICHERO DE LICENCIA** (probado por árbol de raíz) | 88 | 76 | 2021-06-23 | **No** |
+| [frankmorgner/openpace](https://github.com/frankmorgner/openpace) | GPL-3.0 (`COPYING`, **36.092 B**, `0a4eb9f09317`) | 86 | 36 | 2026-11-03 | **No** (copyleft) |
+| [aveao/passauf](https://github.com/aveao/passauf) | MIT **sin título** (1.048 B `e2eff7937de1`) | 21 | 1 | 2026-10-25 | **Sí** |
+| [beaujeant/pypassport](https://github.com/beaujeant/pypassport) | MIT (1.066 B `53da33214b2e`) | 19 | 5 | 2026-09-07 | **Sí** |
+| [gmrtd/gmrtd](https://github.com/gmrtd/gmrtd) | MIT (1.062 B `608cc57354cf`) | 41 | 16 | 2026-11-29 | **Sí** |
+
+**De los cinco lectores más estrellados, CUATRO no entran en un entregable propietario** (uno
+GPL, uno LGPL-o-pago, uno sin licencia, uno GPL). **El más estrellado del mundo
+(`NFCPassportReader`, 869★, MIT) sí entra — y es iOS solamente.** Para Go y servidor, el único
+permisivo con mantenimiento visible del ancla es `gmrtd/gmrtd`, con 41★.
+
+### Sellos visibles (VDS): la capa de papel, y el único gobierno que publicó código
+
+| Repo | Licencia (leída por bytes) | ★ | Push | Nota |
+|---|---|---|---|---|
+| [tsenger/vdstools](https://github.com/tsenger/vdstools) | Apache-2.0 (`LICENSE`, 11.357 B, `58d1e17ffe51`) | 16 | 2026-11-14 | **Parsea Y GENERA** VDS. El único que genera. |
+| [li0ard/vds](https://github.com/li0ard/vds) | MIT (`LICENSE`, 1.073 B, `217a4e04fe38`) | 2 | 2026-09-28 | Navegador, node, bun |
+| [kurzdigital/vds-jvm](https://github.com/kurzdigital/vds-jvm) | MIT (1.093 B, `2a763383096c`) | 2 | 2026-03-02 | VDS y VDS-NC |
+| [australian-passport-office/vds-nc-reader-library-android](https://github.com/australian-passport-office/vds-nc-reader-library-android) | Apache-2.0 (`LICENSE.txt`, 11.355 B, `3a4fc044197d`) | 1 | **2022-03-20** | **La Oficina de Pasaportes de Australia publicando Apache-2.0** |
+
+**El hallazgo de gobierno abierto, con su matiz:** la **Australian Passport Office** es el único
+organismo emisor del censo que publicó una librería permisiva. Pero es **VDS-NC solamente** (el
+sello de papel/QR, **no el chip**) y **no se toca desde 2022-03-20**: es un artefacto
+**publicado y abandonado**, útil como referencia y no como dependencia.
+
+### Controles de bytes, y uno rompe la última regla que quedaba
+
+- **Apache-2.0 con el MISMO TAMAÑO y HASHES DISTINTOS, por primera vez en el registro de la
+  flota:** `tsenger/vdstools` da **11.357 B `58d1e17ffe51`** y `IdentityPython/pyMDOC-CBOR` da
+  **11.357 B `c71d239df917`**. **El pase 21 de legal concluyó que «ni la etiqueta ni el tamaño
+  identifican una concesión»; esto lo prueba del modo más fuerte posible: dos ficheros del mismo
+  tamaño exacto con bytes distintos.** Formas de Apache-2.0 vistas sólo en esta pasada: 11.358
+  `cfc7749b96f6` (canónica, coincide con la de legal/automotive/education; aquí en `vck` **y** en
+  `passport-chip-verify`), 11.357 `c71d239df917`, 11.357 `58d1e17ffe51`, 11.356 `ad9379625a97`,
+  11.355 `3a4fc044197d`, 11.345 `b01977b823af`, 11.343 `c840a44f6f30`, 11.340 `d3685c06c1d8`,
+  11.338 `c43d026e4570`, 11.334 `0da952158533` y 10.176 `1c46d7b2bed9` (recortada).
+- **MIT repite el fenómeno, y en dos tamaños llega a TRES hashes distintos:** 1.077 B con
+  `676754eca7ae` y `53a298a1bb28`; **1.065 B con `7b35ff80ecf7`, `c9a8e681039d` y `a7a07ad69b68`**;
+  **1.070 B con `dd8be56280b3`, `ca7a3be0d20a` y `a072a0e937ed`**. **Tres ficheros del mismo tamaño
+  exacto y bytes distintos, dos veces.**
+- **Mismo autor, bytes idénticos:** `li0ard/icaopkd` y `li0ard/vds` comparten `217a4e04fe38`
+  (1.073 B). **Misma organización, año distinto, hash distinto:** `gmrtd/gmrtd` es
+  `608cc57354cf` (c. 2024) y sus dos repos iOS son `0ba8d2951149` (c. 2026), **los tres de 1.062
+  B exactos**.
+- **El GPL-3.0 de 35.149 B `3972dc9744f6` CRUZA AHORA TRES INDUSTRIAS:** esta pasada lo registra
+  en **tres** repos nuevos —`mgdx/Sceau` (DE), `hddotdev/passport-emu` y `bettse/passy`— y ya
+  estaba en `digidigital/openXJV` (DE) y `openjustice-in/ecourts` (IN) por legal, y en
+  `mbolaric/esm-parser` (IT) y `lfeabreu/cronotacografoAPI` (BR) por automotive. **Siete repos,
+  tres industrias, el mismo hash — y los tres de esta pasada se contaron uno por uno, no por
+  impresión.**
+- **Segunda forma de bytes de GPL-3.0:** `frankmorgner/openpace` usa `COPYING` de **36.092 B**
+  `0a4eb9f09317` — **943 bytes más** que la canónica.
+
+### Una herramienta de prueba que casi nadie tiene y este plano necesita
+
+[`hddotdev/passport-emu`](https://github.com/hddotdev/passport-emu) (GPL-3.0, 2★, push
+2026-11-24) **emula un chip eMRTD por NFC host card emulation** para probar lectores sin
+documentos reales. Es **copyleft, así que no entra en el entregable** — pero como **banco de
+pruebas fuera de proceso es exactamente lo que falta** cuando el equipo no puede andar con
+pasaportes ajenos en el bolsillo. Mismo rol que `openXJV` en el pase 21 de legal: **oráculo de
+pruebas, no dependencia.**
 
 ## 2026-12-01 — decimonovena pasada (plano de la batería en cabina: la mitad del plano con formato publicado tiene ecosistema; la mitad con umbrales es un desierto)
 

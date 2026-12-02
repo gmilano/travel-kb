@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -18,6 +18,36 @@ updated: 2026-12-01
 > secundaria** y está marcado como tal. **Antes de comprometer una fecha de EES o ETIAS con
 > un cliente hay que confirmarla contra el sitio oficial.** Se deja escrito en lugar de
 > omitirlo: un límite declarado es información; el silencio parece cobertura.
+>
+> **GRADO DE FUENTE DEL PASE 20 (2026-12-02), plano del ancla de confianza — octavo pase
+> consecutivo con el mismo defecto de red.** `www.icao.int` y `www.bsi.bund.de`
+> **NO RESUELVEN** desde este entorno (`getaddrinfo ENOTFOUND`), igual que los dominios de la UE
+> ya declarados arriba. En consecuencia, **la separación es estricta**:
+> - **PRIMARIO (resuelto y medido en esta pasada):** `github.com` y `raw.githubusercontent.com`
+>   sí resuelven. Son primarios, y las cifras son las realmente ejecutadas y CONTADAS, no
+>   estimadas: **40 repos comprobados con `git ls-remote` (0 muertos)**, **34 licencias leídas
+>   por BYTES** (código HTTP + tamaño + `sha256`) y **6 ausencias de licencia PROBADAS listando
+>   el árbol de raíz** (40 = 34 + 6). Las **34 URLs de repo que este diff introduce** están
+>   todas dentro de ese conjunto comprobado (verificado con `comm`). También son primarias las
+>   estrellas, forks, fechas de push y el **historial de issues de `gmrtd/gmrtd`** vía
+>   `search/issues`. Las
+>   cifras de la *master list* alemana del **2026-01-08 (581 certificados, 112 países,
+>   891.227 B)** son **primarias**: salen de la salida de ejemplo del README de
+>   `Eginn-33/csca-masterlist-tools`.
+> - **SECUNDARIO (NO verificable desde acá — confirmar antes de comprometerlo con un cliente):**
+>   todo lo referido al texto de **ICAO Doc 9303 Parte 12** (incluida la regla de que la lectura
+>   del PKD no lleva control de acceso), las **versiones y conteos de la *master list* del BSI**
+>   de mayo y agosto de 2026, el estado de los **pilotos de DTC**, el **FALP14**, la fecha de la
+>   **app EU Digital Travel** y **todas las cifras de aceptación de mDL en la TSA**.
+>
+> **Un dato que esta pasada CORRIGIÓ sobre su propia hipótesis inicial, y se deja escrito:** se
+> partió de que el ancla de confianza estaría **cerrada por acreditación** (la forma del hallazgo
+> del pase 21 de legal). **Es falso.** Doc 9303 Parte 12 establece que la **lectura** del PKD
+> está disponible para participantes **y no participantes**, y que **no se implementa control de
+> acceso para lectura**; sólo la **carga** está restringida a participantes, que pagan cuota
+> *(secundario)*. La hipótesis se descartó **antes** de escribir la tabla, no después. **El
+> hallazgo real resultó más fuerte y es el opuesto: no hay puerta, y la capa está vacía de todos
+> modos.**
 
 ## El hecho que ordena todo el vertical
 
@@ -374,6 +404,43 @@ Estado y el transportista.
 > en el bloque de su región en vez de resuelta. En cambio **licencias, estrellas, `pushed_at` y
 > contenido de README son de primera mano**: `github.com` y `raw.githubusercontent.com` sí
 > resuelven.
+### La verificación, la cifra que ordena el vigésimo plano (2026-12-02)
+
+**8 contra 383.** La capa de código abierto que provee el **ancla de confianza** del documento de
+viaje **internacional** (los certificados CSCA sin los cuales la autenticación pasiva de un
+pasaporte no verifica nada) suma **ocho estrellas** repartidas en **cinco repos**, de los cuales
+**dos no tienen licencia** y **uno está muerto desde 2020**. La capa que verifica la credencial
+**doméstica** equivalente (mDL / mdoc, ISO/IEC 18013-5) suma **383 estrellas** en seis repos,
+**todos permisivos** y cuatro pusheados en las últimas tres semanas. **Mismo problema
+criptográfico, 48× de diferencia en masa de código abierto.**
+
+**Y la cifra que explica el hueco es 12.** Doce actualizaciones fechadas de *master list* en
+nueve meses de 2026 en la única librería permisiva que mantiene el ancla (`gmrtd/gmrtd`, MIT,
+41★), sobre dos listas nacionales — **con la revocación todavía sin implementar** (su issue #86,
+**abierto** desde 2025-09-30) y con la **comprobación de fechas de validez del certificado** y el
+**condicionamiento del veredicto de autenticidad a la autenticación pasiva** entrando como
+**bugs corregidos en junio de 2026**.
+
+**La conclusión que ordena el plano, y refina en sentido contrario el hallazgo del pase 21 de
+legal.** En legal, lo que decidía era si **un tercero no acreditado podía transmitir**: había
+puerta. Acá **no hay puerta** —el formato es gratuito, la lectura del ancla es explícitamente sin
+control de acceso, dos Estados publican sus listas como ficheros descargables, los lectores
+abundan con 869★ en el techo— **y la capa de verificación está vacía igual**. Por lo tanto:
+
+> **La apertura es necesaria y tampoco es suficiente. Lo que decide es si alguien está pagado
+> para sostener el ancla.** La verificación no es una *feature* que se implementa: es una
+> **suscripción que se mantiene** —refrescar ~190 listas que rotan por su cuenta, mirar la CRL,
+> respetar ventanas de validez, versionar y fechar cada decisión—. Del lado doméstico esa
+> suscripción **tiene dueño institucional pagado** (el programa de lectores de la TSA, las
+> autoridades IACA/VICAL estatales) y por eso hay 383★. Del lado internacional **no lo tiene**, y
+> por eso hay 8★.
+
+**Consecuencia comercial directa, y es la frase para la primera reunión:** leer el chip es
+gratis y está resuelto (`AndyQ/NFCPassportReader`, 869★, MIT). **Lo vendible es el ancla
+mantenida y la trazabilidad del veredicto**: poder mostrar contra qué CSCA, de qué fecha de
+lista, con qué estado de revocación, se verificó cada documento. Eso no lo da ningún repo del
+censo.
+
 ## Opportunities by region
 
 ### North America
@@ -1034,6 +1101,38 @@ de 0★ y **sin licencia**. Es el único plano de los diecinueve donde la obliga
 *recalls*. **Marcado como hipótesis a validar:** no se verificó en esta pasada si existe un feed
 público y estable de *recalls* de baterías reutilizable en producto — eso es trabajo de la próxima
 pasada, y venderlo antes de medirlo sería inventar la pieza que falta.
+
+#### 🆕 Pase 20 (2026-12-02) — el plano del ancla de confianza: acá la credencial que funciona es DOMÉSTICA, y eso fija el límite del alcance
+
+**El hecho regional, y es una frontera de producto, no un detalle técnico.** En North America la
+credencial digital que está realmente en operación en aeropuertos es la **mDL** (licencia de
+conducir móvil, ISO/IEC 18013-5) — y **sirve únicamente para vuelo doméstico**. Cifras de
+despliegue *(fuente secundaria, ver el bloque de GRADO DE FUENTE)*: la TSA la acepta de
+**~21–22 estados más Puerto Rico** y **17 carteras digitales**, con mDL presentadas en **271
+aeropuertos en mayo de 2026** y **~46.000 transacciones ese mes**; **Utah va a dejar de ser
+aceptada** y **West Virginia termina el 2027-05-04**. La aceptación depende además de que el
+puesto tenga lector **CAT-2** y de que la licencia sea REAL ID o *Enhanced*.
+
+**Lo que eso significa para un *engagement*.** La mitad del plano con ecosistema abierto rico y
+permisivo (`auth0-lab/mdl` 91★ Apache-2.0, `spruceid/isomdl` 18★ MIT-o-Apache) **es la mitad que
+no cruza una frontera**. En el momento en que el caso de uso pasa a internacional, el equipo cae
+a la capa del pasaporte, **donde el ancla de confianza suma 8★**. Es la frontera más útil que
+sale de este plano y hay que decirla en la primera reunión.
+
+**El hueco propio de la región: no se localizó *master list* nacional publicada por EE. UU.** El
+censo de ancla no encontró ningún artefacto estadounidense equivalente al ZIP del BSI alemán o a
+la lista neerlandesa. El único artefacto localizado es **una solicitud FOIA en MuckRock pidiendo
+al DHS la «CSCA Master List»** *(secundario)* — es decir, en EE. UU. el ancla aparece como
+**objeto de una petición de transparencia**, no como descarga. **Las dos listas que cualquier
+librería abierta sigue hoy son la alemana y la neerlandesa, no la estadounidense.**
+
+**Oportunidad, acotada a lo que la medición aguanta.** Verificador de credencial **de doble
+riel** para operadores norteamericanos: mDL por `auth0-lab/mdl` / `isomdl` para el tramo
+doméstico, y chip ICAO por `gmrtd/gmrtd` (MIT) para el internacional, **con un único veredicto
+normalizado y la procedencia del ancla registrada en cada decisión**. El diferenciador vendible
+no es leer el chip —eso lo hace un repo de 869★ gratis— es **sostener el ancla y poder mostrar
+contra qué CSCA, de qué fecha, se verificó cada pasaporte.** Ver `compose/patterns.md`,
+Receta 60.
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -1909,6 +2008,44 @@ prohibición de Lufthansa y difieren en el detalle; y la fuente que fecha la ent
 cambio de ICAO el **2026-03-27** es un sitio de noticias, no el texto de ICAO. Tampoco se pudo
 establecer si **todos** los transportistas de la UE adoptaron la regla. **Ninguna de estas fechas
 debe comprometerse con un cliente sin leer el documento primario.**
+
+#### 🆕 Pase 20 (2026-12-02) — el plano del ancla de confianza: EMEA es dueña de las dos únicas anclas que el código abierto sigue
+
+**El hecho regional, y es el más fuerte de esta pasada.** De las ~190 autoridades emisoras del
+mundo, **las *master lists* nacionales que alguna librería abierta sigue de verdad son
+exactamente DOS, y las dos son de la UE: Alemania (BSI) y Países Bajos.** No es una impresión:
+es el historial de issues de `gmrtd/gmrtd`, que en nueve meses de 2026 abrió y cerró **doce
+tickets fechados** de actualización, **cinco de la lista alemana y siete de la neerlandesa, y de
+ninguna otra**. *(Detalle y números de issue en `agents/trending.md`, pase 20.)*
+
+**El BSI es, de hecho, el ancla por defecto del ecosistema abierto mundial** *(cifras
+secundarias)*: publica la *German Master List* como ZIP de descarga libre, en DER, y su
+trayectoria de 2026 da la medida del problema de mantenimiento — **581 certificados / 112 países
+el 2026-01-08** (medido en la salida del README de `csca-masterlist-tools`, **primario**),
+**588 el 28-05-2026** y **608 certificados de 119 emisores el 19-08-2026** *(secundario)*. **El
+ancla creció 27 certificados y 7 emisores en siete meses.** Eso, y no la criptografía, es el
+costo recurrente del plano.
+
+**La mitad doméstica del plano también es un activo europeo.** El *stack* mdoc/EUDI permisivo es
+EMEA de origen: **A-SIT Plus** (AT) con `vck` (79★, Apache-2.0, push 2026-12-01), **Procivis**
+(CH) con `one-core` (164★, Apache-2.0), **Stelau** (FR) con `mdoc-web-verifier`, más
+`IdentityPython/pyMDOC-CBOR`. Y en sellos visibles, **`tsenger/vdstools` (DE, Apache-2.0, 16★)
+es el único repo del censo que además de parsear VDS los GENERA.**
+
+**El estado real de la DTC en la UE, y conviene no venderlo con fecha** *(secundario)*: las
+Credenciales Digitales de Viaje **no están en uso en ningún Estado miembro**, la **app EU Digital
+Travel se prevé operativa a finales de 2030**, los pilotos de Países Bajos y Finlandia fueron de
+**DTC Tipo 1** (Finlandia reportó 91% de facilidad de uso, con fallos de cámara y de red) y el
+**Tipo 2 se pilotea en el proyecto ODYSSEUS**. ICAO llevó al **FALP14 (Montreal, abril de 2026)**
+una propuesta para **añadir SARPs de DTC al Anexo 9, porque hoy el Anexo 9 no las tiene**. **Sin
+estándar vinculante no hay «DTC-ready» con fecha**: es la misma trampa que esta KB ya registró
+para ETIAS.
+
+**Oportunidad.** **Servicio de ancla de confianza como producto**: un servicio que ingiere las
+*master lists* del BSI y de Países Bajos, **las versiona, las fecha, las fija (*pin*) y mantiene
+la CRL** —precisamente lo que `gmrtd` todavía no hace, issue #86 **abierto**— y expone un
+veredicto de autenticación pasiva auditable. Es la pieza que falta en las dos mitades del plano y
+la única región que ya tiene la materia prima publicada. Ver `compose/patterns.md`, Receta 59.
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -2644,6 +2781,41 @@ las tres**.
 **Hueco declarado.** No se ubicó instrumento propio para India, Indonesia, Australia, ASEAN ni
 Singapur en este plano. No es cobertura: es que no se buscó región por región con la profundidad
 que tuvieron China, Corea y Japón.
+
+#### 🆕 Pase 20 (2026-12-02) — el plano del ancla de confianza: el único gobierno emisor que publicó código está acá, y lo abandonó
+
+**El hallazgo regional.** La **Australian Passport Office** es **el único organismo emisor de
+documentos de viaje de todo el censo que publicó una librería abierta permisiva**:
+[`australian-passport-office/vds-nc-reader-library-android`](https://github.com/australian-passport-office/vds-nc-reader-library-android),
+**Apache-2.0** (`LICENSE.txt`, 11.355 B, `3a4fc044197d`). Vale registrar el matiz completo, porque
+sin él el dato se vende mal: **(a)** cubre **VDS-NC solamente** —el sello visible de papel/QR
+definido en Doc 9303, **no el chip**— y **(b)** su último push es de **2022-03-20**. Es un
+artefacto **publicado y abandonado**: sirve como **referencia de implementación**, no como
+dependencia de un entregable.
+
+**El hueco grande de la región, con evidencia y no por omisión: India.** DigiYatra es el sistema
+biométrico de embarque nacional de mayor escala del mundo por volumen de pasajeros, y la consulta
+`digiyatra` devuelve **39 repos cuyo techo es 3★**, casi todos **sin licencia** y de factura
+estudiantil (`Aniket-Das-2006/Digiyatra-2.0` 3★ MIT, `shhashwat/vizura-project-digiyatra` 3★ sin
+licencia, `sahaankan2007/DigiYatra-In-Hotels` 1★ sin licencia…). **Señal de tracción engañosa que
+conviene no confundir:** hay repos de hotel «DigiYatra-style» que son *boilerplate* de SaaS.
+**Conclusión honesta: el sistema existe y la capa abierta no. No hay nada que forkear.**
+
+**Lo que se buscó en la región y salió vacío, dicho explícitamente.** No se localizó **ninguna**
+pieza abierta de *master list*, autenticación pasiva ni DTC para **Japón, Corea del Sur, China,
+Singapur ni Australia del lado del chip**. Las consultas de un solo concepto (la lección de
+instrumento del pase 21 de legal: una consulta larga que da cero es una mala consulta, no un
+hueco) tampoco trajeron un equivalente regional de la lista del BSI. **En este plano APAC es
+Australia en VDS y nada más, y así se dice.**
+
+**Oportunidad.** La región combina **el mayor volumen de embarque biométrico del mundo** con
+**cero capa abierta**, y a la vez es donde más fricción genera que la credencial sea nacional:
+una mDL o un DigiYatra **no cruzan**. El encargo realista no es construir el sistema nacional —
+eso no se licita por GitHub — es **el verificador de llegada**: para el operador que recibe
+pasajeros de veinte emisores, un servicio de autenticación pasiva con ancla propia, versionada,
+que dé `VÁLIDO / INVÁLIDO / INDETERMINADO` **con INDETERMINADO como salida de primera clase**
+cuando el CSCA del emisor no está en la lista — que es el caso normal, no la excepción, para
+media Asia. Ver `compose/patterns.md`, Receta 61.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -3455,6 +3627,40 @@ revisión y retificação fechada) en vez de un cuadro de guía (NA), un boletí
 o una marca de certificación (China). Un registro de políticas **versionado por número de
 revisión** es exactamente lo que un cliente puede auditar —y es la razón por la que la receta de
 LATAM de este plano es la que tiene el entregable más corto.
+
+#### 🆕 Pase 20 (2026-12-02) — el plano del ancla de confianza: hueco DECLARADO, con las consultas escritas
+
+**Esta región sale vacía en este plano, y se dice en vez de rellenarse.** El pase buscó
+específicamente material latinoamericano del plano del ancla de confianza y **no encontró
+ninguna pieza abierta ubicable**. Lo que se buscó:
+
+| Consulta | Resultado |
+|---|---|
+| `epassport chip verification Brazil Argentina Mexico passport reader open source Serpro RENAPER` | **Nada específico de país.** Devolvió lectores genéricos (`jgm1997/passport_reader`, `pebri86/epassport_is`, `munkchunk/...`), ninguno latinoamericano |
+| `csca masterlist` / `icao pkd` (censo global) | **Ninguno de los 5 repos es de un emisor latinoamericano** |
+| `digital travel credential` | 1 repo, finlandés, sin licencia |
+| `digiyatra` y equivalentes regionales | Sin equivalente LATAM localizado |
+
+**Lo que NO se encontró, enumerado para que la próxima pasada no lo re-descubra:** ninguna
+*master list* nacional publicada abiertamente por Brasil, Argentina, México, Chile, Colombia ni
+Perú; ningún lector ni verificador publicado por un organismo emisor de la región; ningún piloto
+de DTC latinoamericano. El único dato duro localizado es que **Brasil emite pasaportes con chip
+RFID desde noviembre de 2010** *(secundario)*.
+
+**La lectura, y es una posición de mercado, no una queja.** En este plano **LATAM es consumidora
+de anclas de confianza que no publica**: un verificador construido en la región para verificar
+pasaportes de la región **depende hoy de la lista del BSI alemán o del PKD de ICAO** para
+obtener los CSCA de sus propios vecinos. Eso es, a la vez, el riesgo (dependencia externa en una
+función soberana) y la oportunidad.
+
+**Oportunidad, y es la más grande de las cuatro regiones precisamente porque está vacía.** No hay
+competencia abierta. Dos encargos concretos: **(1)** el **verificador de llegada multi-emisor**
+para aerolíneas, hoteles y operadores de la región, con ancla propia versionada y `INDETERMINADO`
+explícito; **(2)** la **pieza de agregación de ancla regional** —ingerir el PKD y las *master
+lists* publicadas, fecharlas y servirlas— que hoy no existe para nadie y que en EMEA ya tiene
+materia prima. **Advertencia de alcance que va en el SOW: agregar y servir anclas no convierte a
+nadie en autoridad de certificación ni en participante del PKD; se consume lectura pública y se
+publica un espejo fechado.** Ver `compose/patterns.md`, Receta 62.
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,

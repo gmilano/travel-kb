@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -11,6 +11,171 @@ updated: 2026-12-01
 > para registrar.
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
+
+## 2026-12-02 — vigésima pasada (plano del ancla de confianza: todo está publicado, y la capa de verificación suma ocho estrellas)
+
+**El plano.** Las pasadas anteriores de esta KB cubrieron **leer** el documento del viajero
+(decimoquinta pasada: `NFCPassportReader`, `PassportEye`, `fastmrz`, los circuitos ZK). Esta
+pasada pregunta lo que esa pasada no preguntó: **¿de dónde sale el certificado raíz contra el
+que se verifica la firma?** Censo de virginidad ANTES de buscar, sobre 14.570 líneas: `CSCA` 0,
+`PKD` 0, `master list` 0, `SOD` 0, `LDS` 0, `EAC` 0, `PACE` 0, `DTC` 0, `Digital Travel
+Credential` 0, `eMRTD` 0, `MRTD` 0, `One ID` 0, `mDL` 0, `ISO 18013` 0, `eIDAS` 0,
+`verifiable credential` 0. **Se declara lo que NO era virgen** en vez de revenderlo: `MRZ` 21,
+`ICAO` 34, `9303` 4, `EUDI` 38, `zkpassport` 17, `NFC` 8, `JMRTD` 2 — y «autenticación pasiva»
+aparecía **nombrada** en `repos/foundations.md:55` y `compose/patterns.md:232` **sin que nadie
+preguntara nunca por el ancla**. Ese es exactamente el hueco.
+
+### La asimetría, medida en una sola tabla
+
+| Capa | Consulta | Repos | Techo de estrellas | Suma de estrellas |
+|---|---|---|---|---|
+| Lectores del pasaporte | `emrtd` / `mrtd` | **91 / 195** | **869★** (`AndyQ/NFCPassportReader`) | — |
+| **Ancla de confianza** | `csca masterlist` + `icao pkd` | **3 + 2 = 5** | **4★** (`Eginn-33/csca-masterlist-tools`) | **8★** |
+| **Credencial digital (DTC)** | `digital travel credential` | **1** | **0★** | **0★** |
+| Verificadores de mDL (doméstico) | `18013-5` / `mdoc verifier` | 57 / 42 | 164★ (`procivis/one-core`) | **383★** |
+
+**Las dos filas del medio son el hallazgo.** El formato está publicado (ICAO Doc 9303 es
+gratuito), el ancla está publicada (lectura del PKD **sin control de acceso**; BSI y Países
+Bajos publican sus *master lists* como ficheros) y los lectores abundan — **y la capa que
+consume el ancla suma ocho estrellas.** La fila de abajo es el caso de control: **el mismo
+problema criptográfico** —verificar una credencial emitida por un Estado— tiene **48 veces más
+masa de código abierto** del lado doméstico, y toda permisiva.
+
+### Los agentes y librerías del plano, con licencia leída por bytes
+
+| Agente / librería | Repo | Licencia (leída por bytes) | ★ | Forks | Push | Lenguaje |
+|---|---|---|---|---|---|---|
+| gmrtd | [gmrtd/gmrtd](https://github.com/gmrtd/gmrtd) | MIT (`LICENSE`, 1.062 B, `608cc57354cf`) | 41 | 16 | 2026-11-29 | Go |
+| gmrtd-ios | [gmrtd/gmrtd-ios](https://github.com/gmrtd/gmrtd-ios) | MIT (`LICENSE`, 1.062 B, `0ba8d2951149`) | 3 | 1 | 2026-11-29 | Swift |
+| InspektID-iOS | [gmrtd/InspektID-iOS](https://github.com/gmrtd/InspektID-iOS) | MIT (`LICENSE`, 1.062 B, `0ba8d2951149`) | 1 | 0 | 2026-11-30 | Swift |
+| identity-crates | [wearekesk/identity-crates](https://github.com/wearekesk/identity-crates) | **MIT *O* Apache-2.0** (`LICENSE-MIT` 1.061 B `85bf80c40c00` + `LICENSE-APACHE` 11.334 B `0da952158533`) | 3 | 2 | 2026-11-29 | Rust |
+| csca-masterlist-tools | [Eginn-33/csca-masterlist-tools](https://github.com/Eginn-33/csca-masterlist-tools) | MIT (`LICENSE`, 1.065 B, `7b35ff80ecf7`) | 4 | 0 | 2026-09-18 | Python |
+| icaopkd | [li0ard/icaopkd](https://github.com/li0ard/icaopkd) | MIT (`LICENSE`, 1.073 B, `217a4e04fe38`) | 0 | 0 | 2025-12-06 | TypeScript |
+| passauf | [aveao/passauf](https://github.com/aveao/passauf) | MIT **sin línea de título** (`LICENSE`, 1.048 B, `e2eff7937de1`) | 21 | 1 | 2026-10-25 | Rust |
+| pypassport | [beaujeant/pypassport](https://github.com/beaujeant/pypassport) | MIT (`LICENSE`, 1.066 B, `53da33214b2e`) | 19 | 5 | 2026-09-07 | Python |
+| vdstools | [tsenger/vdstools](https://github.com/tsenger/vdstools) | Apache-2.0 (`LICENSE`, 11.357 B, `58d1e17ffe51`) | 16 | 4 | 2026-11-14 | Kotlin |
+| IDVKit | [masadchattha/IDVKit](https://github.com/masadchattha/IDVKit) | MIT (`LICENSE`, 1.070 B, `a072a0e937ed`) | 6 | 0 | 2026-10-15 | C |
+| open-eKYC | [tbuyuksahin/open-ekyc](https://github.com/tbuyuksahin/open-ekyc) | MIT (`LICENSE`, 1.077 B, `53a298a1bb28`) | 1 | 0 | 2026-11-16 | Dart |
+| chipid | [ismoilovdevml/chipid](https://github.com/ismoilovdevml/chipid) | MIT (`LICENSE`, 1.070 B, `dd8be56280b3`) | 1 | 0 | 2026-11-01 | Kotlin |
+| android-nfc-passport-reader | [munkchunk/android-nfc-passport-reader](https://github.com/munkchunk/android-nfc-passport-reader) | Apache-2.0 (`LICENSE`, 11.345 B, `b01977b823af`) | 1 | 0 | 2026-12-01 | Kotlin |
+| passport-chip-verify | [roberthoegerl/passport-chip-verify](https://github.com/roberthoegerl/passport-chip-verify) | Apache-2.0 (`LICENSE`, 11.358 B, `cfc7749b96f6`) | 1 | 0 | 2026-08-05 | Kotlin |
+
+**Catorce filas, catorce repos reales, catorce licencias leídas por bytes con sha256.** No hay
+fila de ejemplo ni fila de cabecera convertida en dato.
+
+### El repo que sostiene el plano, y lo dice él mismo
+
+[`Eginn-33/csca-masterlist-tools`](https://github.com/Eginn-33/csca-masterlist-tools) (MIT, 4★)
+abre una *master list* `.ml` y escupe los certificados CSCA como *bundle* PEM. Su README dice,
+con palabras del autor, lo mismo que mide la tabla de arriba:
+
+> «A Master List is the trust anchor set for electronic passports: to validate the SOD on any
+> eMRTD you need the issuing country's CSCA. (…) **That is not hard — but there is remarkably
+> little public tooling that just opens the file and gives you the certificates.**»
+
+Y la salida de ejemplo de su propio README da la escala real del ancla alemana: **581 entradas,
+112 países, 891.227 bytes**, con **6 certificados rescatados por un *fallback* de openssl** —
+es decir, **~1% de los CSCA de una *master list* nacional real no parsea por el camino
+primario**.
+
+### Por qué la capa está vacía aunque todo esté abierto: el ancla es una suscripción, no una feature
+
+`gmrtd/gmrtd` es la única librería del censo con historial público de mantener el ancla, y su
+lista de issues **es** el argumento. **Doce actualizaciones fechadas de *master list* en nueve
+meses de 2026**, sobre **dos** listas nacionales:
+
+| Lista | Issues de actualización en 2026 |
+|---|---|
+| **DE (BSI)** | #241 (8/4), #292 (5/5), #355 (28/5), #502 (19/8), #526 (1/10) |
+| **NL** | #204 (11/3), #223 (2/4), #295 (10/5), #361 (9/6), #443 (22/7), #551 (20/10), #576 (9/11) |
+
+Y lo que **todavía no funciona** en la mejor librería MIT del plano, por sus propios issues:
+
+- **#86, ABIERTO desde 2025-09-30: «Support revocation checking in configured masterlists».**
+  **La revocación no está implementada.** Se tiene el ancla y no se mira la CRL.
+- #329 (2026-06-02), **BUG**: «Enforce certificate validity-date (NotBefore/NotAfter) during
+  verification» — **no se comprobaban las fechas de validez del certificado**.
+- #349 (2026-06-06), **BUG**: «Gate chip authenticity (CA,AA,PACE-CAM) verdict on passive
+  authentication» — **el veredicto de autenticidad del chip no estaba condicionado a que la
+  autenticación pasiva pasara**.
+- #440 (2026-07-23), **BUG**: «Passive Authentication fails for Ukrainian ePassports».
+- #538 (2026-10-17): «Expose a readable passive authentication trust chain».
+- #1 (2024-06-26): «Support for *Passive Authentication*» — era la feature número uno.
+
+**La lectura comercial, y es la frase del plano: «soporta autenticación pasiva» es una
+afirmación que puede ser cierta y estar mal al mismo tiempo.** Ocho repos de este censo la
+declaran en su descripción con 0–2★ y **ninguno** tiene este historial de haberse equivocado y
+corregido. El trabajo no es escribir la verificación: es **sostener el ancla para siempre**,
+mirar la CRL, respetar las ventanas de validez y condicionar el veredicto.
+
+### Modos de licencia nuevos, y uno es una ausencia FALSA que me cacé a mí mismo
+
+**La duodécima forma: MIT SIN SU LÍNEA DE TÍTULO.** `aveao/passauf` (21★) tiene `LICENSE` de
+1.048 B `e2eff7937de1` que **empieza directamente en «Copyright (c) 2026 ave / Permission is
+hereby granted…»**: el cuerpo es MIT palabra por palabra y **el fichero nunca dice «MIT
+License»**. Un `grep -i "MIT License"` lo habría tabulado como desconocido.
+
+**La decimotercera forma: `LICENSE.<NOMBRE-DE-LICENCIA>`, y produjo una AUSENCIA FALSA en esta
+misma pasada.** Mi sonda de 12 nombres × 2 ramas dio «NO LICENSE FILE» para
+[`ZeroPass/dmrtd`](https://github.com/ZeroPass/dmrtd) (**98★, 82 forks**, el lector de pasaporte
+más forkeado del censo) y para `ZeroPass/pymrtd`. **Era mentira.** El listado del árbol de raíz
+(`git ls-tree`, el único test autoritativo) mostró `LICENSE.LGPL` **y** `LICENSE.COMMERCIAL` —
+el sufijo es el **nombre de la licencia**, no una extensión. Leídos por bytes: LGPL-3.0
+**7.626 B `cdf5f28bf70c`** y Commercial **2.097 B `7086b0d2a725`**, **byte-idénticos en los dos
+repos**. *(Registro de la flota: el pase 21 de legal avisó de que «ausencia probada sobre 2
+ramas × 9 nombres» puede probar en falso. **Volvió a pasar, con otra causa: el nombre, no el
+tamaño.** La regla se endurece: **la ausencia se prueba listando el árbol, no adivinando
+nombres.**)*
+
+**Resultado NOASSERTION número 12 de la flota, y es el peor para un entregable: doble licencia
+LGPL + COMERCIAL DE PAGO.** La API de GitHub dice `NOASSERTION` y **esconde las dos ramas**. El
+README confirma: «licensed under the terms of the GNU LGPL for open-source use **and a
+Commercial License for proprietary use**». Y la rama de pago, leída:
+
+- **Prohíbe «redistributing or sublicensing the software in any form»** — fatal para un
+  entregable que empaquete la librería.
+- **La ley aplicable dice literalmente «the laws of [Your Jurisdiction]»**: un **marcador de
+  plantilla sin rellenar en una licencia que se cobra**.
+- El licenciante es una empresa unipersonal eslovena (`ZP, RAČUNALNIŠKO SVETOVANJE IN
+  PROGRAMIRANJE, LUKA PERČIČ S.P.`), con contacto por ProtonMail y Telegram.
+
+**Las dos ramas fallan para un entregable propietario cerrado: la abierta es copyleft de
+librería y la de pago prohíbe redistribuir.** Para el repo de 98★ del plano, eso es una partida
+de negociación, no una nota al pie.
+
+**La forma `LICENSE-*` del pase 21 de legal, REPRODUCIDA EN OTRA INDUSTRIA.**
+`wearekesk/identity-crates` lleva `LICENSE-MIT` (1.061 B `85bf80c40c00`) **y** `LICENSE-APACHE`
+(11.334 B `0da952158533`), sin `LICENSE` a secas (404), convención Rust — **y la API declara
+sólo `Apache-2.0`, ocultando la opción MIT, que es la mejor para un entregable.** Exactamente el
+caso `legalize-kr/legalize-pipeline`, en otra industria y otro lenguaje. **Segunda confirmación
+independiente: esto no era una anécdota coreana.**
+
+**Variante de orden:** `kurzdigital/vds-jvm` (1.093 B `2a763383096c`) pone **la línea de
+copyright ANTES del título «MIT License»**.
+
+**Ausencia VERDADERA, probada por árbol de raíz:** [`E3V3A/JMRTD`](https://github.com/E3V3A/JMRTD)
+—**88★, 76 forks**, el JMRTD más estrellado de GitHub— **no tiene ningún fichero de licencia en
+la raíz**. El JMRTD original es LGPL; **este fork no lleva nada**. Mismo resultado para
+`theinfinityway/csca` («an official data dump of BSI CSCA Masterlist», sin licencia) y para el
+único repo de DTC del mundo.
+
+### Trampas de búsqueda nuevas, y una es propia de esta industria
+
+1. **`border control open source` devuelve BASURA HTML: 8 de 8 primeros resultados son volcados
+   de `<!DOCTYPE html>` y de la Closure Library** (`klonnet23/helloy-word` 96★,
+   `jaityron/new-pac-wiki` 86★, `vohidjon123/google` 47★…). **Causa: `border` es una propiedad
+   CSS**, así que el vocabulario de seguridad fronteriza choca con el *boilerplate* web. Es la
+   hermana de la trampa de legal («court»/«filing» dentro del texto de las licencias):
+   **cada industria tiene un término cuyo vocabulario colisiona con el relleno técnico.**
+2. **El acrónimo y el nombre desarrollado son CONJUNTOS DISJUNTOS.** `country signing
+   certificate authority` escrito completo = **0 resultados**; sólo `csca` encuentra algo. Y
+   `visa digital seal` = **0** mientras `icao vds` = **11**. **Defensa: buscar las dos formas,
+   siempre; una de las dos va a dar cero y no significa nada.**
+3. **`flipper zero passport` trae 585★ de `Kuronons/FZ_graphics`** porque Flipper llama
+   «passport» a su pantalla de perfil. Apropiación de metáfora, la clase que registró automotive.
+4. **`openpassport` no encuentra el proyecto ZK**: devuelve espejos de `seanpm2001` y un
+   probador de edad (`dog-18`). Y `self protocol passport` da 5 resultados y **ninguno es el
+   núcleo de Self Protocol**.
 
 ## 2026-12-01 — decimonovena pasada (plano de la batería en cabina: el agente que resuelve el plano existe, corre en producción y no tiene licencia)
 

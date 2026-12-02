@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -1625,3 +1625,90 @@ nueva de la misma clase, por **apropiación de modismo**: la consulta `battery p
 **837★** de `pilwon/ultimate-seed` y un demo de Laravel, los dos por **"batteries-included"**.
 **Esta clase de falso positivo no se puede automatizar afuera: sólo se filtra leyendo la
 descripción.**
+
+## El ancla de confianza — el plano donde todo está publicado y la capa de verificación suma ocho estrellas (2026-12-02, vigésima pasada)
+
+**Qué es este plano y por qué no lo cubría la decimoquinta pasada.** La pasada de la custodia
+trajo los **lectores** del documento del viajero: `NFCPassportReader` (869★, MIT),
+`PassportEye`, `fastmrz`, y los circuitos ZK de `zkpassport` y `rarimo`. Esa pasada escribió
+—correctamente— que `NFCPassportReader` hace «BAC, *secure messaging* y **autenticación pasiva**
+en el dispositivo». **Lo que nunca preguntó es de dónde sale el certificado raíz contra el que
+esa autenticación pasiva verifica la firma.** Sin el CSCA del país emisor, la autenticación
+pasiva comprueba la consistencia interna del SOD y **no prueba que el documento sea auténtico**.
+Este plano es esa pregunta.
+
+**Censo de virginidad hecho ANTES de buscar, sobre 14.570 líneas:** `CSCA` 0, `PKD` 0,
+`master list` 0, `SOD` 0, `LDS` 0, `EAC` 0, `PACE` 0, `DTC` 0, `Digital Travel Credential` 0,
+`eMRTD` 0, `MRTD` 0, `One ID` 0, `mDL` 0, `ISO 18013` 0, `eIDAS` 0, `verifiable credential` 0,
+`Schengen` 0. **Y se declara lo que no era virgen:** `MRZ` 21, `ICAO` 34, `EUDI` 38,
+`zkpassport` 17, `9303` 4, `JMRTD` 2, `NFC` 8.
+
+### La tabla del plano: catorce repos reales, catorce licencias leídas por bytes
+
+| Agente / librería | Repo | Licencia (verificada por bytes + sha256) | ★ | Push | Rol en el plano |
+|---|---|---|---|---|---|
+| gmrtd | [gmrtd/gmrtd](https://github.com/gmrtd/gmrtd) | MIT (`LICENSE`, 1.062 B, `608cc57354cf`) | 41 | 2026-11-29 | **La pieza central.** Lectura + verificación en Go, y **la única con historial público de mantener el ancla** |
+| gmrtd-ios | [gmrtd/gmrtd-ios](https://github.com/gmrtd/gmrtd-ios) | MIT (`LICENSE`, 1.062 B, `0ba8d2951149`) | 3 | 2026-11-29 | SDK iOS oficial del mismo autor |
+| InspektID-iOS | [gmrtd/InspektID-iOS](https://github.com/gmrtd/InspektID-iOS) | MIT (`LICENSE`, 1.062 B, `0ba8d2951149`) | 1 | 2026-11-30 | App de referencia: lee **y verifica criptográficamente** |
+| identity-crates | [wearekesk/identity-crates](https://github.com/wearekesk/identity-crates) | **MIT *O* Apache-2.0** (`LICENSE-MIT` 1.061 B `85bf80c40c00`; `LICENSE-APACHE` 11.334 B `0da952158533`) | 3 | 2026-11-29 | Crates Rust: eMRTD + MRZ + licencia de conducir AAMVA |
+| csca-masterlist-tools | [Eginn-33/csca-masterlist-tools](https://github.com/Eginn-33/csca-masterlist-tools) | MIT (`LICENSE`, 1.065 B, `7b35ff80ecf7`) | 4 | 2026-09-18 | **El ancla.** Abre una `.ml` y exporta los CSCA a PEM + TSV |
+| icaopkd | [li0ard/icaopkd](https://github.com/li0ard/icaopkd) | MIT (`LICENSE`, 1.073 B, `217a4e04fe38`) | 0 | 2025-12-06 | *Master lists* del PKD en TypeScript (npm/JSR) |
+| passauf | [aveao/passauf](https://github.com/aveao/passauf) | **MIT sin línea de título** (`LICENSE`, 1.048 B, `e2eff7937de1`) | 21 | 2026-10-25 | Lector eMRTD en Rust, CLI |
+| pypassport | [beaujeant/pypassport](https://github.com/beaujeant/pypassport) | MIT (`LICENSE`, 1.066 B, `53da33214b2e`) | 19 | 2026-09-07 | Lee **y audita la seguridad** del documento, en Python |
+| vdstools | [tsenger/vdstools](https://github.com/tsenger/vdstools) | Apache-2.0 (`LICENSE`, 11.357 B, `58d1e17ffe51`) | 16 | 2026-11-14 | Sellos visibles (VDS): **el único que además los GENERA** |
+| IDVKit | [masadchattha/IDVKit](https://github.com/masadchattha/IDVKit) | MIT (`LICENSE`, 1.070 B, `a072a0e937ed`) | 6 | 2026-10-15 | eMRTD + MRZ + *face match* + *liveness*, 100% en dispositivo |
+| open-eKYC | [tbuyuksahin/open-ekyc](https://github.com/tbuyuksahin/open-ekyc) | MIT (`LICENSE`, 1.077 B, `53a298a1bb28`) | 1 | 2026-11-16 | e-KYC de referencia en Flutter, con autenticación pasiva |
+| chipid | [ismoilovdevml/chipid](https://github.com/ismoilovdevml/chipid) | MIT (`LICENSE`, 1.070 B, `dd8be56280b3`) | 1 | 2026-11-01 | PACE, BAC, pasiva, activa y de chip, en Android |
+| android-nfc-passport-reader | [munkchunk/android-nfc-passport-reader](https://github.com/munkchunk/android-nfc-passport-reader) | Apache-2.0 (`LICENSE`, 11.345 B, `b01977b823af`) | 1 | 2026-12-01 | Verifica la **cadena hasta el CSCA del país** y el hash de cada DG |
+| passport-chip-verify | [roberthoegerl/passport-chip-verify](https://github.com/roberthoegerl/passport-chip-verify) | Apache-2.0 (`LICENSE`, 11.358 B, `cfc7749b96f6`) | 1 | 2026-08-05 | Implementación de referencia de verificación en Android |
+
+**Catorce filas, catorce repos con URL real resuelta (`git ls-remote`), catorce licencias
+leídas por bytes con `sha256`.** Las
+cinco últimas tienen 1★ o menos y **se incluyen a propósito**: son la evidencia de que el
+interés existe y la tracción no, y **el lector debe saber que son proyectos de una persona**, no
+cimientos.
+
+### Lo que el plano NO tiene, y es la mitad del valor de esta tabla
+
+| Consulta | Resultados | Lectura |
+|---|---|---|
+| `csca masterlist` | **3** | Techo 4★. Dos **sin licencia** |
+| `icao pkd` | **2** | Uno muerto desde 2020-11-10 |
+| `digital travel credential` | **1** | 0★, **sin licencia**, ejercicio de clase en finés |
+| `country signing certificate authority` (desarrollado) | **0** | Sólo el acrónimo encuentra algo |
+| `visa digital seal` (desarrollado) | **0** | Pero `icao vds` da **11** |
+
+**La capa del ancla, entera, suma 8★ y tiene DOS repos permisivos y vivos.**
+
+### La frase del plano, y es una advertencia comercial
+
+**«Soporta autenticación pasiva» es una afirmación que puede ser cierta y estar mal al mismo
+tiempo.** Ocho repos del censo la declaran en su descripción, con 0–2★. La única librería con
+historial público de equivocarse y corregir —`gmrtd/gmrtd`— tuvo que arreglar en **junio de
+2026** que **no comprobaba las fechas de validez del certificado** (issue #329) y que **el
+veredicto de autenticidad del chip no estaba condicionado a que la autenticación pasiva pasara**
+(issue #349); y la **revocación sigue sin implementar** (issue #86, **abierto** desde
+2025-09-30). **Un repo que declara la capacidad y no tiene este historial no ha demostrado que la
+tenga: ha demostrado que no la ha probado contra el mundo real.** Detalle completo en
+`agents/trending.md`, pase 20.
+
+### Licencias que bloquean en este plano, y la trampa es la de más estrellas
+
+- **[`ZeroPass/dmrtd`](https://github.com/ZeroPass/dmrtd) (98★, 82 forks) y
+  [`ZeroPass/pymrtd`](https://github.com/ZeroPass/pymrtd) (24★): DOBLE LICENCIA LGPL-3.0 *o*
+  COMERCIAL DE PAGO.** La API de GitHub dice `NOASSERTION` y esconde las dos. Ficheros
+  `LICENSE.LGPL` (7.626 B `cdf5f28bf70c`) y `LICENSE.COMMERCIAL` (2.097 B `7086b0d2a725`),
+  byte-idénticos en ambos repos. **La rama de pago prohíbe «redistributing or sublicensing the
+  software in any form»** y su ley aplicable dice literalmente **«the laws of [Your
+  Jurisdiction]»** — un marcador de plantilla sin rellenar en una licencia que se cobra.
+  **Ninguna de las dos ramas sirve tal cual para un entregable propietario cerrado.**
+- **[`E3V3A/JMRTD`](https://github.com/E3V3A/JMRTD) (88★, 76 forks): SIN FICHERO DE LICENCIA**,
+  probado **listando el árbol de raíz**, no adivinando nombres. El JMRTD original es LGPL; este
+  fork no lleva nada.
+- **Copyleft, fuera del entregable:** [`bettse/passy`](https://github.com/bettse/passy) (111★,
+  GPL-3.0 de 35.149 B `3972dc9744f6`), [`frankmorgner/openpace`](https://github.com/frankmorgner/openpace) (86★, GPL-3.0,
+  `COPYING` de 36.092 B `0a4eb9f09317`), [`mgdx/Sceau`](https://github.com/mgdx/Sceau) (10★,
+  GPL-3.0 de 35.149 B `3972dc9744f6`).
+- **Útil precisamente por ser copyleft, como oráculo de pruebas fuera de proceso:**
+  [`hddotdev/passport-emu`](https://github.com/hddotdev/passport-emu) (GPL-3.0) **emula un chip
+  eMRTD por NFC**, que es cómo se prueba un lector sin andar con pasaportes ajenos.

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -940,3 +940,57 @@ pieza, con licencia verificada por bytes en `repos/foundations.md`:
   **las búsquedas NO los confirmaron**. **No se nombran como titulares porque no se verificaron**
   — y nombrar un competidor sin verificarlo es el tipo de dato que vuelve como error en una
   reunión.
+
+## El ancla de confianza — no hay vertical, hay dos plataformas de identidad y un organismo que publicó código (2026-12-02, vigésima pasada)
+
+**La respuesta honesta primero: para este plano no existe una «plataforma vertical» al estilo
+Odoo, OpenMRS o Moodle.** No hay un sistema abierto, instalable y personalizable de verificación
+de documento de viaje. Lo que hay son **dos plataformas de identidad digital de propósito
+general** que se pueden vestir para el caso, y un **artefacto de gobierno** que sirve de
+referencia. Se dice así en vez de inventar una vertical que no existe.
+
+### Las dos plataformas reales que se pueden customizar con AI encima
+
+| Plataforma | Repo | Licencia (leída por bytes) | ★ | Qué es, y qué le falta para este plano |
+|---|---|---|---|---|
+| **Procivis One** | [procivis/one-core](https://github.com/procivis/one-core) | Apache-2.0 (`LICENSE`, 11.340 B, `d3685c06c1d8`) | 164 | **La más cercana a una plataforma completa:** emitir, custodiar y verificar credenciales, con cumplimiento eIDAS 2.0, ISO 18013-5 e **ISO 18013-7**. Hay además `procivis/one-wallet` (154★, Apache-2.0). **Le falta la capa eMRTD: no lee el chip del pasaporte ni gestiona CSCA.** |
+| **EUDI Wallet (capa de librerías)** | [eu-digital-identity-wallet](https://github.com/eu-digital-identity-wallet) | **Apache-2.0 las librerías y servicios; EUPL-1.2 las apps de referencia** | 783 (ARF) | Ya registrada en esta KB por la decimoquinta pasada. **La distinción de licencia sigue siendo la decisión de arquitectura:** se construye sobre `eudi-lib-*` y `eudi-srv-*` (Apache-2.0); las apps `eudi-app-*-wallet-ui` son **EUPL-1.2 y se leen como referencia de UX, no se forkean.** |
+
+### El artefacto de gobierno, con su matiz completo
+
+| Organismo | Repo | Licencia (leída por bytes) | Qué cubre | Advertencia |
+|---|---|---|---|---|
+| **Australian Passport Office** | [australian-passport-office/vds-nc-reader-library-android](https://github.com/australian-passport-office/vds-nc-reader-library-android) | Apache-2.0 (`LICENSE.txt`, 11.355 B, `3a4fc044197d`) | Lectura y evaluación de **VDS-NC** (sello visible de papel/QR de Doc 9303) | **Es VDS-NC, NO el chip.** Último push **2022-03-20**: publicado y abandonado. **Referencia, no dependencia.** |
+
+**Es el único organismo emisor de documentos de viaje de todo el censo que publicó una librería
+permisiva.** Vale como prueba de que se puede hacer, y como advertencia de lo que pasa después.
+
+### Las piezas que se ensamblan encima, por función
+
+| Función | Pieza | Licencia | Apto para entregable cerrado |
+|---|---|---|---|
+| Leer y verificar el chip (servidor / Go) | [gmrtd/gmrtd](https://github.com/gmrtd/gmrtd) | MIT (1.062 B `608cc57354cf`) | **Sí** |
+| Leer el chip (iOS) | [AndyQ/NFCPassportReader](https://github.com/AndyQ/NFCPassportReader) | MIT (1.065 B `a7a07ad69b68`) | **Sí** |
+| Leer y verificar el chip (Android) | [munkchunk/android-nfc-passport-reader](https://github.com/munkchunk/android-nfc-passport-reader) | Apache-2.0 (11.345 B `b01977b823af`) | **Sí** (1★: leer el código antes) |
+| **Convertir una *master list* en anclas usables** | [Eginn-33/csca-masterlist-tools](https://github.com/Eginn-33/csca-masterlist-tools) | MIT (1.065 B `7b35ff80ecf7`) | **Sí** |
+| Sellos visibles (parsear **y generar**) | [tsenger/vdstools](https://github.com/tsenger/vdstools) | Apache-2.0 (11.357 B `58d1e17ffe51`) | **Sí** |
+| Verificar mDL en navegador | [stelauconseil/mdoc-web-verifier](https://github.com/stelauconseil/mdoc-web-verifier) | Apache-2.0 (11.356 B `ad9379625a97`) | **Sí** |
+| Banco de pruebas: **emular un chip** | [hddotdev/passport-emu](https://github.com/hddotdev/passport-emu) | **GPL-3.0** (35.149 B `3972dc9744f6`) | **No** — oráculo fuera de proceso |
+| Criptografía EAC v2 / PACE | [frankmorgner/openpace](https://github.com/frankmorgner/openpace) | **GPL-3.0** (`COPYING`, 36.092 B `0a4eb9f09317`) | **No** — copyleft |
+
+### Lo que NO se nombra como plataforma, y por qué
+
+- **No hay «vertical de verificación de viajero» abierta.** Se buscó (`border control open
+  source`, `passport verification server`, `ePassport reader`) y lo que aparece son **librerías
+  y apps de una persona**, no plataformas instalables. **Nombrar una vertical inexistente es el
+  tipo de dato que vuelve como error en una reunión.**
+- **El mercado de este plano es propietario y de pocos nombres**, y los que aparecieron en el
+  censo con SDK comercial —`microblink/blinkid-android` (468★, `NOASSERTION`),
+  `microblink/blinkid-ios` (400★, `NONE`), `DoubangoTelecom/ultimateMRZ-SDK` (205★,
+  `NOASSERTION`), `recognito-vision/...` (sin licencia)— **son SDK de pago con repositorio de
+  demostración**. Están listados **sólo para que nadie los tome por abiertos.** Los grandes
+  integradores de frontera (Thales, IDEMIA, Veridos) **aparecieron como hipótesis de mercado y
+  NO se verificaron en esta pasada: no se nombran como titulares.**
+- **`ZeroPass/dmrtd` (98★) NO es una opción de plataforma** aunque su tracción lo sugiera: es
+  **LGPL-3.0 o comercial de pago**, y la rama de pago **prohíbe redistribuir**. Ver
+  `agents/top.md`, pase 20.

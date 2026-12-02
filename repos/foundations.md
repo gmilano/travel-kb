@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -2093,3 +2093,92 @@ Y un par nuevo para la cadena de AGPL: [`liketrek/TREK`](https://github.com/like
 **AGPL-3.0** de **34.522 B** `4df3c306ddda`. El par AGPL de automotive medía 34.260 B y
 **34.523 B**: **un (1) byte de diferencia** con este. **Tres ficheros AGPL-3.0, tres hashes, tres
 tamaños dentro de un rango de 263 bytes.**
+
+## El ancla de confianza — la capa fundacional está publicada, es gratuita, y nadie la mantiene (2026-12-02, vigésima pasada)
+
+**El substrato de este plano es, por una vez, íntegramente abierto** — y ahí está el problema
+interesante. El formato está especificado en **ICAO Doc 9303** (publicación gratuita) y en **BSI
+TR-03129**; las *master lists* nacionales de Alemania y Países Bajos se publican como ficheros
+descargables; y la **lectura** del ICAO PKD, según Doc 9303 Parte 12, está disponible para
+participantes **y no participantes, sin control de acceso** *(secundario: `icao.int` no resuelve
+desde este entorno — ver el bloque de GRADO DE FUENTE en `intel/market.md`)*. **Y la capa
+fundacional que consume todo eso suma ocho estrellas.**
+
+### Los cinco repos del ancla: no es una muestra, es el censo completo
+
+| Repo | Licencia (leída por bytes) | ★ | Push | Estado |
+|---|---|---|---|---|
+| [Eginn-33/csca-masterlist-tools](https://github.com/Eginn-33/csca-masterlist-tools) | MIT (`LICENSE`, 1.065 B, `7b35ff80ecf7`) | 4 | 2026-09-18 | **Vivo y permisivo** |
+| [nicocha/CSCA-masterlist](https://github.com/nicocha/CSCA-masterlist) | **SIN LICENCIA** (árbol de raíz) | 3 | 2025-05-07 | Inutilizable |
+| [li0ard/icaopkd](https://github.com/li0ard/icaopkd) | MIT (`LICENSE`, 1.073 B, `217a4e04fe38`) | 0 | 2025-12-06 | **Vivo y permisivo** |
+| [ciarancarolan/eMRTD-PKD](https://github.com/ciarancarolan/eMRTD-PKD) | MIT (`LICENSE`, 1.070 B, `ca7a3be0d20a`) | 1 | **2020-11-10** | Muerto |
+| [theinfinityway/csca](https://github.com/theinfinityway/csca) | **SIN LICENCIA** (árbol de raíz) | 0 | 2025-08-25 | Volcado del BSI, inutilizable |
+
+**Permisivos y vivos: dos.** Uno de ellos con **cero estrellas**.
+
+### Por qué esto importa más que el número de estrellas: el tamaño real del ancla
+
+La salida de ejemplo del README de `csca-masterlist-tools` da la escala, y es **fuente
+primaria** (está en el repo, que sí resuelve):
+
+```
+master list : DE_ML_2026-01-08.ml (891.227 bytes)
+entries     : 581
+parsed      : 581   (openssl fallback rescued 6)
+unique      : 581
+countries   : 112
+top issuers : CN=26, HU=21, BE=19, LU=12, TR=12, LV=11, AU=10, GR=10, MT=10, NL=10
+```
+
+Tres cosas que sacar de ahí, y ninguna es obvia:
+
+1. **El ancla alemana contiene 581 certificados de 112 países.** Un verificador que quiera
+   atender tráfico internacional real necesita **ese orden de magnitud** de anclas, no una.
+2. **`openssl fallback rescued 6`: seis de 581 certificados NO parsean por el camino primario.**
+   **~1% de los CSCA de una *master list* nacional real exige una ruta de rescate.** Un
+   verificador escrito contra el caso feliz **falla en seis países** y no sabe cuáles.
+3. **Un emisor puede tener 26 certificados vigentes a la vez** (CN=26): el modelo mental de «un
+   país, una clave» es falso. Hay certificados de enlace (*link certificates*) y rotación.
+
+**Y el ancla se mueve.** Trayectoria de la lista alemana: **581 certificados / 112 países el
+2026-01-08** (primario, arriba) → **588 el 28-05-2026** → **608 certificados de 119 emisores el
+19-08-2026** *(las dos últimas, secundarias)*. **+27 certificados y +7 emisores en siete
+meses.**
+
+### La capa fundacional que SÍ existe, y es la de la credencial doméstica
+
+Si el encargo tolera que la credencial sea nacional, el substrato cambia por completo: seis
+repos, **383★**, todos permisivos, cuatro pusheados en las últimas tres semanas.
+
+| Repo | Licencia (leída por bytes) | ★ | Forks | Push |
+|---|---|---|---|---|
+| [procivis/one-core](https://github.com/procivis/one-core) | Apache-2.0 (11.340 B, `d3685c06c1d8`) | 164 | 16 | 2026-11-25 |
+| [auth0-lab/mdl](https://github.com/auth0-lab/mdl) | Apache-2.0 (10.176 B recortada, `1c46d7b2bed9`) | 91 | 19 | 2026-05-21 |
+| [a-sit-plus/vck](https://github.com/a-sit-plus/vck) | Apache-2.0 (11.358 B, `cfc7749b96f6`) | 79 | 13 | 2026-12-01 |
+| [IdentityPython/pyMDOC-CBOR](https://github.com/IdentityPython/pyMDOC-CBOR) | Apache-2.0 (11.357 B, `c71d239df917`) | 23 | 21 | 2026-12-01 |
+| [spruceid/isomdl](https://github.com/spruceid/isomdl) | MIT *o* Apache (`LICENSE-MIT`, 1.077 B, `676754eca7ae`) | 18 | 20 | 2026-10-26 |
+| [stelauconseil/mdoc-web-verifier](https://github.com/stelauconseil/mdoc-web-verifier) | Apache-2.0 (11.356 B, `ad9379625a97`) | 8 | 7 | 2026-11-13 |
+
+**La elección fundacional de este plano, dicha sin rodeos:** si el caso de uso es **doméstico**,
+hay seis cimientos permisivos y mantenidos. Si es **internacional**, hay **un** lector permisivo
+con mantenimiento del ancla (`gmrtd/gmrtd`, 41★) y **dos** repos de ancla, y **el trabajo
+recurrente de sostener el ancla es del proyecto, no de la comunidad**.
+
+### Huecos de esta capa, buscados y declarados
+
+| Consulta | Resultado | Lectura |
+|---|---|---|
+| `digital travel credential` | **1** repo, 0★, sin licencia | **La credencial que ICAO propone para suceder al pasaporte no tiene implementación abierta** |
+| `country signing certificate authority` | **0** | El nombre desarrollado no encuentra nada; sólo `csca` |
+| `visa digital seal` | **0** | Pero `icao vds` da 11: acrónimo y nombre son conjuntos disjuntos |
+| `border control open source` | **basura** | 8 de 8 son volcados de `<!DOCTYPE html>`: **`border` es una propiedad CSS** |
+| `eac terminal authentication` | **1** | `tsenger/animamea`, GPL-3.0, **sin tocar desde 2019** |
+
+**Nota de instrumento, y es una corrección de método para toda la flota.** La sonda de licencias
+de esta pasada (12 nombres × 2 ramas, con test de **código HTTP + tamaño** para no repetir el
+fallo del fichero de cero bytes del pase 21 de legal) **produjo igualmente una ausencia falsa**:
+dio «NO LICENSE FILE» para `ZeroPass/dmrtd` y `ZeroPass/pymrtd`, que llevan **`LICENSE.LGPL` y
+`LICENSE.COMMERCIAL`** — nombres fuera de la lista. **La ausencia de licencia sólo se prueba
+listando el árbol de raíz** (`git ls-tree --name-only HEAD`), nunca enumerando nombres. Con ese
+método, las ausencias de `E3V3A/JMRTD`, `nicocha/CSCA-masterlist`, `theinfinityway/csca` y del
+único repo de DTC quedan **probadas**, no supuestas.

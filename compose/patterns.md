@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -2655,3 +2655,243 @@ presurizada**.
 **Continúa la frontera que esta flota viene sosteniendo** —*el agente calcula, arma y recomienda;
 el humano responsable emite*— y le agrega el caso límite que faltaba: **a veces lo que el agente
 debe entregar es la constancia de que el dato no existe.**
+
+## Receta 58 — El servicio de ancla de confianza, fechado y fijado (la receta base del plano del ancla)
+
+**El problema que resuelve, y es el que ningún repo del censo resuelve.** Un lector de pasaporte
+abierto hace autenticación pasiva contra los CSCA que **alguien le haya cargado**. Si esos
+certificados vienen de una descarga manual de hace ocho meses, el veredicto «válido» **no es
+auditable**: no se puede decir contra qué ancla, de qué fecha, con qué estado de revocación se
+verificó. Esta receta construye esa pieza y la deja demostrable.
+
+**Las piezas, con licencia verificada por bytes:**
+
+| Capa | Pieza | Licencia (bytes + sha256) | Por qué esta |
+|---|---|---|---|
+| 1. Ingesta del ancla | [`Eginn-33/csca-masterlist-tools`](https://github.com/Eginn-33/csca-masterlist-tools) | MIT (`LICENSE`, 1.065 B, `7b35ff80ecf7`) | Abre la `.ml` y escupe PEM + manifiesto TSV. **Es la única pieza MIT y viva que hace exactamente esto** |
+| 2. Ancla desde el PKD (alternativa JS) | [`li0ard/icaopkd`](https://github.com/li0ard/icaopkd) | MIT (`LICENSE`, 1.073 B, `217a4e04fe38`) | Si el *stack* es TypeScript; está en npm y JSR |
+| 3. Lectura y verificación | [`gmrtd/gmrtd`](https://github.com/gmrtd/gmrtd) | MIT (`LICENSE`, 1.062 B, `608cc57354cf`) | **La única con historial público de mantener el ancla.** Go, apto para servidor |
+| 4. Cliente móvil | [`AndyQ/NFCPassportReader`](https://github.com/AndyQ/NFCPassportReader) (iOS) · [`munkchunk/android-nfc-passport-reader`](https://github.com/munkchunk/android-nfc-passport-reader) (Android) | MIT · Apache-2.0 (11.345 B, `b01977b823af`) | El chip se lee en el dispositivo; el veredicto se sella en el servicio |
+| 5. Banco de pruebas | [`hddotdev/passport-emu`](https://github.com/hddotdev/passport-emu) | **GPL-3.0** (35.149 B, `3972dc9744f6`) | Emula un chip eMRTD por NFC. **FUERA DEL PROCESO del entregable: es copyleft** |
+
+**El cableado, en seis pasos:**
+
+1. **Un *job* programado** descarga las *master lists* publicadas (hoy, realistamente: la del
+   **BSI** alemán y la **neerlandesa** — son las dos únicas que alguna librería abierta sigue) y
+   la lectura del **PKD de ICAO**, que **no lleva control de acceso para lectura** *(secundario:
+   confirmar contra `icao.int`, que no resuelve desde el entorno de ingesta)*.
+2. **`csca-masterlist-tools` convierte cada `.ml` en un *bundle* PEM + manifiesto TSV.** Se
+   guarda **el fichero original, su `sha256` y la fecha de descarga**, no sólo los certificados
+   extraídos.
+3. **Se versiona el ancla como un artefacto inmutable y fechado** (`anchor-2026-12-02`), igual
+   que la Receta 59 del plano de la custodia hacía con los expedientes. **Nunca se sobrescribe la
+   versión anterior**: un veredicto emitido ayer tiene que seguir siendo reproducible mañana.
+4. **`gmrtd/gmrtd` verifica contra una versión de ancla EXPLÍCITA**, pasada como parámetro, no
+   contra «la última». El veredicto se emite junto con el **identificador de la versión de
+   ancla**.
+5. **La CRL se consulta aparte y su resultado es un campo propio del veredicto** — porque
+   `gmrtd` **todavía no hace revocación** (issue #86, abierto desde 2025-09-30). **Si no se
+   consultó, el campo dice `REVOCACIÓN_NO_COMPROBADA`, no `válido`.**
+6. **El veredicto se persiste** con: resultado, versión de ancla, CSCA concreto usado (DN
+   completo), ventana de validez de ese certificado, estado de revocación y fecha-hora.
+
+**Las cuatro reglas de implementación, y ninguna es opcional:**
+
+- **`INDETERMINADO` es una salida de primera clase**, igual que en la Receta 54 del plano de la
+  batería. Si el CSCA del emisor no está en el ancla, el resultado **no es `INVÁLIDO`**: es
+  `INDETERMINADO`. Confundirlos convierte «no tengo el certificado de Paraguay» en «este
+  pasaporte es falso», que es un error con consecuencias para una persona real.
+- **Se comprueban `NotBefore` y `NotAfter`** del certificado. Fue un **bug** en `gmrtd` hasta
+  junio de 2026 (#329): no se hereda gratis.
+- **El veredicto de autenticidad del chip (CA/AA/PACE-CAM) se condiciona a que la autenticación
+  pasiva pase.** También fue un bug (#349). Un chip «auténtico» cuyo SOD no verifica no es nada.
+- **Se prevé la ruta de rescate del ~1%.** En la *master list* alemana del 2026-01-08,
+  **6 de 581 certificados no parsearon por el camino primario** y los rescató un *fallback* de
+  openssl. **Un verificador escrito contra el caso feliz falla en seis países y no sabe cuáles.**
+
+**Lo que esta receta deja afuera a propósito:** no emite credenciales, no se registra como
+participante del PKD, **no es una autoridad de certificación** y no decide la admisión de nadie.
+Consume lectura pública, publica un espejo fechado y emite un dictamen auditable.
+
+**Esfuerzo:** 5–7 semanas para el servicio de ancla + verificación de servidor; +3 por cliente
+móvil. **El costo recurrente es el punto: el ancla se refrescó doce veces en nueve meses.** Eso
+va en el contrato como mantenimiento, no como garantía.
+
+## Receta 59 — El ancla como producto, sobre las dos únicas listas que el código abierto sigue (la receta de EMEA)
+
+**Por qué EMEA.** De ~190 autoridades emisoras, **las dos *master lists* nacionales que alguna
+librería abierta sigue de verdad son la alemana (BSI) y la neerlandesa** — probado por los doce
+issues fechados de `gmrtd/gmrtd`. **La materia prima de este producto sólo está publicada en
+Europa**, y encima la mitad doméstica del plano también es europea (`a-sit-plus/vck` AT,
+`procivis/one-core` CH, `stelauconseil/mdoc-web-verifier` FR, `tsenger/vdstools` DE).
+
+**El encargo concreto:** el **servicio de ancla de confianza gestionada** de la Receta 58,
+vendido como producto a operadores, aerolíneas y cadenas hoteleras europeas — **con la CRL y el
+versionado como el diferenciador**, porque son exactamente las dos cosas que la mejor librería
+MIT del plano no hace.
+
+**Añadidos sobre la Receta 58, específicos de la región:**
+
+| Capa | Pieza | Licencia | Función |
+|---|---|---|---|
+| Credencial doméstica / EUDI | [`a-sit-plus/vck`](https://github.com/a-sit-plus/vck) | Apache-2.0 (11.358 B, `cfc7749b96f6`) | mdoc + SD-JWT + W3C VC en Kotlin Multiplatform |
+| Plataforma de identidad completa | [`procivis/one-core`](https://github.com/procivis/one-core) | Apache-2.0 (11.340 B, `d3685c06c1d8`) | Emitir/custodiar/verificar con eIDAS 2.0 |
+| Sello visible, **generación incluida** | [`tsenger/vdstools`](https://github.com/tsenger/vdstools) | Apache-2.0 (11.357 B, `58d1e17ffe51`) | El único del censo que **genera** VDS, no sólo parsea |
+| Verificador web de mDL | [`stelauconseil/mdoc-web-verifier`](https://github.com/stelauconseil/mdoc-web-verifier) | Apache-2.0 (11.356 B, `ad9379625a97`) | Verificación en navegador, sin app |
+
+**La cláusula que va en el SOW, y es la que evita el error de alcance de la región:** **no se
+vende «DTC-ready» con fecha.** Estado real *(secundario)*: las Credenciales Digitales de Viaje
+**no están en uso en ningún Estado miembro**; la **app EU Digital Travel se prevé para finales de
+2030**; los pilotos de Países Bajos y Finlandia fueron de **Tipo 1**; y **el Anexo 9 de ICAO
+todavía no contiene SARPs de DTC** — se propuso añadirlas en el **FALP14 de abril de 2026**.
+**Sin estándar vinculante, «preparado para DTC con fecha cierta» es la misma venta que esta KB ya
+marcó como error para ETIAS.** Lo que sí se puede vender: que el modelo de datos del veredicto
+**no asuma que la credencial viene de un chip**, para que la DTC entre después sin reescribir.
+
+**Esfuerzo:** 7–9 semanas. **Advertencia de licencia:** las apps `eudi-app-*-wallet-ui` son
+**EUPL-1.2** — se leen como referencia de UX, **no se forkean**; las `eudi-lib-*` y `eudi-srv-*`
+son Apache-2.0 y ahí sí se construye.
+
+## Receta 60 — El verificador de doble riel: mDL para lo doméstico, chip para lo internacional (la receta de North America)
+
+**El hecho regional que fija el alcance.** En North America la credencial digital que realmente
+opera en aeropuertos es la **mDL**, y **sirve sólo para vuelo doméstico** *(secundario: TSA en
+~21–22 estados más Puerto Rico, 17 carteras, 271 aeropuertos en mayo de 2026, ~46.000
+transacciones ese mes; Utah va a dejar de aceptarse y West Virginia termina el 2027-05-04;
+requiere lector CAT-2 y REAL ID o *Enhanced*)*. **En el momento en que el caso de uso cruza una
+frontera, el equipo cae del lado donde el ancla suma 8★.** Esta receta construye los dos rieles
+con **un solo veredicto normalizado**.
+
+**Las piezas:**
+
+| Riel | Pieza | Licencia (bytes + sha256) |
+|---|---|---|
+| **Doméstico** (mDL / mdoc) | [`auth0-lab/mdl`](https://github.com/auth0-lab/mdl) | Apache-2.0 (`LICENSE`, **10.176 B** recortada, `1c46d7b2bed9`) |
+| **Doméstico** (Rust) | [`spruceid/isomdl`](https://github.com/spruceid/isomdl) | MIT *o* Apache (`LICENSE-MIT`, 1.077 B, `676754eca7ae`) — **se elige MIT y se deja la elección escrita** |
+| **Internacional** (chip) | [`gmrtd/gmrtd`](https://github.com/gmrtd/gmrtd) + el servicio de ancla de la Receta 58 | MIT (1.062 B, `608cc57354cf`) |
+| Cliente iOS | [`AndyQ/NFCPassportReader`](https://github.com/AndyQ/NFCPassportReader) | MIT (1.065 B, `a7a07ad69b68`) |
+
+**El cableado:** una sola interfaz de veredicto (`sujeto`, `resultado`, `riel`, `ancla_versión`,
+`revocación`, `fecha`) con **dos implementaciones** detrás. El consumidor del veredicto **no
+sabe** qué riel se usó; el registro de auditoría **siempre** lo sabe.
+
+**El hueco regional declarado, y es una advertencia de dependencia:** **no se localizó *master
+list* nacional publicada por EE. UU.** El único artefacto hallado es **una solicitud FOIA en
+MuckRock pidiendo la «CSCA Master List» al DHS** *(secundario)*. **Consecuencia operativa: un
+verificador norteamericano de pasaportes depende hoy del ancla alemana o neerlandesa, o de la
+lectura del PKD.** Eso va dicho en la primera reunión, porque es una dependencia externa en una
+función sensible y el cliente va a preguntar.
+
+**Esfuerzo:** 6–8 semanas para los dos rieles con veredicto normalizado.
+
+## Receta 61 — El verificador de llegada multi-emisor, con `INDETERMINADO` como salida normal (la receta de APAC)
+
+**Por qué APAC y por qué esta forma.** La región combina el mayor volumen de embarque biométrico
+del mundo con **cero capa abierta**: `digiyatra` devuelve **39 repos con techo de 3★**, casi
+todos sin licencia y de factura estudiantil. **No hay nada que forkear, y el sistema nacional no
+se licita por GitHub.** Lo que sí es un encargo real es el lado del **receptor**: el operador
+—aerolínea, hotel, crucero, puerto— que recibe pasajeros de veinte emisores distintos y necesita
+verificar documentos cuyo CSCA **probablemente no tiene**.
+
+**La inversión de diseño que define la receta:** para un verificador de llegada en APAC,
+`INDETERMINADO` **no es el caso de borde, es el caso frecuente**. El ancla alemana cubre 112
+países; el mundo tiene ~190 emisores. Un verificador que trate «no tengo el certificado» como
+«documento inválido» **va a acusar de fraude a pasajeros legítimos de los emisores peor
+cubiertos**, que son sistemáticamente los países más pobres. **Eso no es un bug técnico, es un
+daño a personas y un problema reputacional del cliente.**
+
+**Las piezas:** las de la Receta 58, más —como **referencia de implementación, no como
+dependencia**— el artefacto del único organismo emisor del censo que publicó código:
+[`australian-passport-office/vds-nc-reader-library-android`](https://github.com/australian-passport-office/vds-nc-reader-library-android),
+Apache-2.0 (`LICENSE.txt`, 11.355 B, `3a4fc044197d`). **Dos advertencias que van juntas al dato:
+cubre VDS-NC (el sello de papel/QR), NO el chip; y su último push es de 2022-03-20.** Para VDS
+vivo y mantenido, [`tsenger/vdstools`](https://github.com/tsenger/vdstools) (Apache-2.0) o
+[`kurzdigital/vds-jvm`](https://github.com/kurzdigital/vds-jvm) (MIT, 1.093 B, `2a763383096c`).
+
+**Las tres reglas:**
+
+1. **Tres salidas, nunca dos:** `VÁLIDO` / `INVÁLIDO` / `INDETERMINADO`, y la interfaz de usuario
+   **tiene que mostrar las tres distinto**. `INDETERMINADO` dispara **revisión humana**, no
+   rechazo.
+2. **Se registra la cobertura del ancla como métrica de producto:** «de los emisores que vimos
+   este mes, tenemos CSCA del 78%». Es el número que justifica el contrato de mantenimiento.
+3. **Nunca se mezcla «no verificable» con «no admisible».** La admisión es una decisión de
+   autoridad; el servicio da un dictamen técnico. Ver el Patrón 20.
+
+**Huecos declarados de la región (buscados, vacíos):** no se localizó **ninguna** pieza abierta
+de *master list*, autenticación pasiva ni DTC para **Japón, Corea del Sur, China ni Singapur**, y
+Australia aparece **sólo** del lado VDS, no del chip.
+
+**Esfuerzo:** 6–8 semanas.
+
+## Receta 62 — El espejo de ancla regional que no existe para nadie (la receta de LATAM)
+
+**Por qué esta es la oportunidad más grande de las cuatro regiones: porque está vacía.** El pase
+buscó específicamente material latinoamericano de este plano y **no encontró ninguna pieza
+abierta ubicable** — ninguna *master list* publicada abiertamente por Brasil, Argentina, México,
+Chile, Colombia ni Perú; ningún lector o verificador publicado por un organismo emisor de la
+región; ningún piloto de DTC. **No hay competencia abierta y tampoco hay substrato regional.**
+
+**La posición de mercado, dicha sin adorno:** en este plano **LATAM es consumidora de anclas de
+confianza que no publica.** Un verificador construido en Brasil para verificar pasaportes de
+vecinos latinoamericanos **depende hoy del ZIP del BSI alemán o de la lectura del PKD de ICAO**
+para obtener los CSCA de la región. Eso es el riesgo y es la oportunidad.
+
+**El encargo, en dos piezas que se venden por separado:**
+
+1. **El verificador de llegada multi-emisor** (la Receta 61, portada a la región) para
+   aerolíneas, hoteles y operadores, con ancla propia versionada y `INDETERMINADO` explícito.
+2. **El espejo de ancla regional fechado:** ingerir la lectura pública del PKD y las *master
+   lists* publicadas, **fecharlas, fijarlas, publicar el `sha256` de cada fichero original** y
+   servirlas con historial. **Hoy esto no existe para nadie**, en ninguna región, como producto.
+
+**Las piezas:** idénticas a la Receta 58 — `Eginn-33/csca-masterlist-tools` (MIT) para la
+ingesta, `gmrtd/gmrtd` (MIT) para verificar, `li0ard/icaopkd` (MIT) si el *stack* es TypeScript.
+**Las tres son MIT y las tres están verificadas por bytes en `agents/top.md`.**
+
+**La cláusula de alcance que va en el SOW, y es la que evita el error que se vendería solo:**
+**agregar y servir anclas no convierte a nadie en autoridad de certificación, ni en participante
+del PKD de ICAO, ni en emisor de documentos.** Se consume **lectura pública**, se publica un
+**espejo fechado** y se emite un **dictamen técnico**. Prometer más que eso es prometer una
+función soberana.
+
+**Dato duro disponible de la región, y es el único:** Brasil emite pasaportes con chip RFID desde
+**noviembre de 2010** *(secundario)*.
+
+**Esfuerzo:** 5–7 semanas el verificador; 4–6 el espejo de ancla.
+
+## Patrón 20 — «El agente dictamina, el agente no admite»: la baranda propia del plano del ancla
+
+**La frontera, y en este plano es más dura que en los anteriores porque del otro lado hay una
+persona esperando en una fila.** Las barandas de los Patrones 17, 18 y 19 de esta KB dicen que el
+agente calcula, informa y recomienda, y que el humano decide y firma. Acá se concreta así:
+
+> **El agente lee el chip, verifica la firma contra un ancla fechada y emite un DICTAMEN
+> TÉCNICO. El agente no admite, no rechaza, no retiene a nadie y no llama a nadie falsificador.**
+
+**Las cuatro reglas, y cada una corresponde a un fallo medido en esta pasada:**
+
+1. **`INDETERMINADO` nunca se colapsa a `INVÁLIDO`.** El ancla más completa del censo cubre 112
+   países de ~190 emisores. «No tengo el CSCA de este país» **no es** «este documento es falso».
+   Colapsarlos traslada un hueco de cobertura del proveedor a una acusación contra un viajero, y
+   el sesgo cae sistemáticamente sobre los emisores peor cubiertos.
+2. **Ningún veredicto sin procedencia.** Todo resultado viaja con la **versión de ancla**, el
+   **CSCA concreto** (DN completo), su **ventana de validez** y el **estado de revocación**. Un
+   «válido» sin esos campos no es auditable, y en una disputa no sirve de nada.
+3. **Si no se comprobó la revocación, se dice.** La mejor librería MIT del plano **no implementa
+   revocación** (issue #86, abierto). El campo dice `REVOCACIÓN_NO_COMPROBADA`. **Un certificado
+   revocado verifica perfectamente bien si nadie mira la CRL**, y ese es precisamente el caso que
+   importa.
+4. **El agente no decide la admisión, y el contrato lo dice.** Admitir o rechazar a una persona en
+   frontera es un **acto de autoridad pública**. El paralelo es exacto al del pase 21 de legal: ahí
+   se registró que presentar un escrito es un **acto reservado**, y que un agente que presenta por
+   sí mismo no comete un error técnico sino un acto reservado. **Acá, un agente que admite o
+   rechaza no comete un error técnico: usurpa una función de autoridad.**
+
+**Y la regla de diligencia que sale de este plano y sirve fuera de él:** para una capacidad de
+seguridad, **el historial de bugs corregidos es mejor evidencia que la declaración de la
+capacidad**. `gmrtd/gmrtd` declaró autenticación pasiva en su issue #1 de 2024 y corrigió en
+junio de 2026 que no miraba las fechas de validez (#329) y que no condicionaba el veredicto de
+autenticidad a la pasiva (#349). **Los ocho repos del censo que declaran la misma capacidad con
+0–2★ no tienen ese historial — y eso no prueba que funcionen, prueba que nadie los ha ejercido
+contra 581 certificados de 112 países de los que ~1% no parsea.**

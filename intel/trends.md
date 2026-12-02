@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -1801,3 +1801,69 @@ Ese es, en una línea, el argumento comercial del plano.
 **El contexto que explica el apetito del comprador:** IATA CargoIS reporta **+17,5% interanual en
 2025** en volumen de mercancías peligrosas, **impulsado por baterías de litio**. *(Cifra de IATA,
 marcada como del proveedor.)*
+
+## 67. La apertura total no produjo la capa: el ancla de confianza es una suscripción, no una feature
+
+**El experimento de control más limpio que ha medido esta KB, porque las dos mitades comparten
+la criptografía y se diferencian en una sola variable.** Verificar una credencial emitida por un
+Estado es el mismo problema de PKI del lado doméstico (mDL, ISO/IEC 18013-5) y del lado
+internacional (pasaporte, ICAO Doc 9303). Masas de código abierto medidas el 2026-12-02:
+
+- **Doméstico — capa de verificación: 383★ en seis repos, todos permisivos** (`procivis/one-core`
+  164★, `auth0-lab/mdl` 91★, `a-sit-plus/vck` 79★, `pyMDOC-CBOR` 23★, `spruceid/isomdl` 18★,
+  `mdoc-web-verifier` 8★), cuatro pusheados en las últimas tres semanas.
+- **Internacional — capa de ancla de confianza: 8★ en cinco repos**, dos **sin licencia**, uno
+  **muerto desde 2020**. Permisivos y vivos: **dos**.
+- **Internacional — capa de lectura: 869★ en el techo** (`NFCPassportReader`). **El lector no es
+  el problema.**
+
+**Lo que NO explica la diferencia, y hay que descartarlo explícitamente porque era mi hipótesis
+de partida:** no es el secreto del formato (Doc 9303 es gratuito), no es la licencia del
+estándar, y **no es una puerta de acreditación**. Doc 9303 Parte 12 establece que la **lectura**
+del ICAO PKD está disponible para participantes **y no participantes** y que **no se implementa
+control de acceso para lectura**; sólo **cargar** está restringido *(secundario)*. Alemania
+(BSI) y Países Bajos publican sus *master lists* como ficheros descargables. **Todo está
+abierto.**
+
+**Lo que sí lo explica, medido en la única librería que mantiene el ancla** (`gmrtd/gmrtd`, MIT,
+41★): **doce actualizaciones fechadas de *master list* en nueve meses de 2026** sobre dos listas
+nacionales; **la revocación todavía sin implementar** (issue #86, abierto desde 2025-09-30); y
+**la comprobación de fechas de validez del certificado** y el **condicionamiento del veredicto
+de autenticidad a la autenticación pasiva** entrando como **bugs corregidos en junio de 2026**.
+Más el ancla moviéndose por debajo: **581 certificados / 112 países (2026-01-08) → 608 / 119
+emisores (19-08-2026)**.
+
+> **La tendencia, en una frase: la apertura es necesaria y no es suficiente, y la variable que
+> decide es si alguien está PAGADO para sostener el ancla.** Del lado doméstico la lista de
+> confianza tiene dueño institucional con presupuesto (el programa de lectores de la TSA, las
+> autoridades estatales IACA/VICAL) y hay 383★. Del lado internacional son ~190 listas
+> nacionales que rotan por su cuenta y **nadie cobra por agregarlas**, y hay 8★.
+
+**Cómo refina esto el registro de la flota, y es un refinamiento en sentido contrario.** El pase
+21 de legal concluyó que **publicar el formato es necesario pero no suficiente**, y que lo
+decisivo era **si un tercero no acreditado puede transmitir**: había una puerta (e-CODEX, beA,
+EGVP) y la puerta explicaba el vacío. **Este plano es el caso sin puerta**: nada está
+restringido y el vacío es igual. **Entonces la generalización no es «busca la puerta», es «busca
+quién paga el mantenimiento».** Donde la obligación recurrente no tiene dueño financiado, la
+capa abierta no aparece **aunque todo esté publicado** — y ese es, a la vez, el hueco de producto
+más vendible, porque el cliente no puede resolverlo forkeando.
+
+## 68. «Soporta autenticación pasiva» es la afirmación más repetida y menos comprobable del plano
+
+Ocho repos del censo declaran **autenticación pasiva** en su descripción. Siete tienen **0–2
+estrellas**. La afirmación es gratis de escribir y caro de sostener, y el modo de fallo no es que
+sea mentira: es que **puede ser cierta y estar mal al mismo tiempo**.
+
+La prueba está en el historial de la única librería permisiva con mantenimiento visible del ancla:
+`gmrtd/gmrtd` **soportaba** autenticación pasiva (fue su issue **#1**, de 2024-06-26) y sin
+embargo tuvo que corregir, **dos años después**, que **no comprobaba `NotBefore`/`NotAfter` de
+los certificados** (#329) y que **daba veredicto de autenticidad de chip sin condicionarlo a que
+la autenticación pasiva pasara** (#349). Un lector con esos dos defectos **dice «válido» sobre
+documentos que no lo son**, y pasa cualquier demo.
+
+**Consecuencia de diligencia, y es aplicable fuera de este plano:** para una capacidad de
+seguridad, **el historial de bugs corregidos es mejor evidencia que la declaración de la
+capacidad**. Un repo sin issues cerrados de este tipo no ha demostrado que la capacidad
+funcione; ha demostrado que **nadie la ha ejercido contra el mundo real**. Y en este plano «el
+mundo real» son 581 certificados de 112 países de los que **~1% no parsea** por el camino
+primario.
