@@ -2272,3 +2272,97 @@ como código inline y nunca como enlace.
 exactamente esta regla; aquí se reproduce en otra industria. **`ls-remote` es autoritativo para
 existencia; el endpoint de búsqueda lo es para estrellas. Nunca inferir existencia de la búsqueda.**
 Consecuencia concreta: de pybada **no hay estrellas publicables**, y se dice en lugar de poner 0.
+
+## Vigesimoséptima pasada (2026-12-03) — el plano del pasivo de fidelización: el deber es exigible, el insumo es privado, y el código aparece donde está el insumo
+
+El plano elegido es **el punto de fidelización como pasivo contable y como derecho del consumidor**:
+millas y puntos que una aerolínea debe *valuar* (IFRS 15 / ASC 606: precio de venta independiente,
+tasa de *breakage*, reconocimiento al canje) y que el pasajero debe poder *usar*. Censo anclado
+previo a toda búsqueda web, sobre este KB: `frequent flyer` 0, `mileage` 0, `points expir` 0,
+`breakage` 0, `IFRS 15` 0, `ASC 606` 0, `deferred revenue` 0, `escheat` 0, `co-brand` 0,
+`devaluation` 0, `redemption` 0, `loyalty` 4 (incidentales). Terreno virgen.
+
+### Lo medido: once repos, y ninguno calcula el pasivo
+
+| Agente / herramienta | Repo | Licencia (leída por bytes + sha256) | ★ / forks | `pushed_at` | Último commit | Qué hace, y qué NO |
+|---|---|---|---|---|---|---|
+| travel-hacking-toolkit | [borski/travel-hacking-toolkit](https://github.com/borski/travel-hacking-toolkit) | MIT, 1.075 B `155914d15e16` | 1082★ / 137f | 2026-11-30 | 2026-11-30 | Skills y MCP para Claude/Codex/OpenCode sobre búsqueda con millas. **No** valúa el pasivo |
+| Award Travel Finder MCP | [AwardTravelFinder/mcp](https://github.com/AwardTravelFinder/mcp) | MIT, 1.076 B `22458576d982` | 18★ / 0f | 2026-11-30 | 2026-12-01 | Servidor MCP: disponibilidad en 27 aerolíneas y tabla de premios de 23 programas. Lado **reclamante** |
+| LoyaltyOS | [jvillatox/loyaltyos](https://github.com/jvillatox/loyaltyos) | MIT, 1.079 B `ae22f65a1f6c` | 7★ / 7f | 2026-12-03 | 2026-12-02 | Motor de puntos con libro mayor inmutable (`expire` 126 ficheros, `ledger` 30, `reverse` 60). `estimatedLiability` existe **sólo para gift cards** |
+| Loyalty Interchange Protocol | [craveup-oss/opensource-loyalty](https://github.com/craveup-oss/opensource-loyalty) | Apache-2.0, 10.786 B `bdc57b11386c` | sin estrellas publicables (422) | 2026-11-28 | 2026-11-28 | Único repo con **clasificación tipada de pasivo**: `liability_classification: "promotional" \| "stored_value"`. Es un *enum de configuración*, no un cálculo |
+| rewardflights | [intUnderflow/rewardflights](https://github.com/intUnderflow/rewardflights) | **ODbL-1.0**, 25.289 B `77d2692c3d64` | 3★ / 0f | 2026-12-01 | 2026-12-01 | Único **dataset** abierto de disponibilidad de premios. 64.004 ficheros, de los que **63.999 son British Airways** y Aer Lingus tiene **uno** |
+| AwardFlightSearch | [jeremyyma/AwardFlightSearch](https://github.com/jeremyyma/AwardFlightSearch) | MIT, 1.066 B `66dfd0f23e1f` | 0★ / 0f | 2026-10-05 | 2026-10-05 | 6 ficheros. Reproduce el GraphQL interno de Delta con la cookie de sesión del navegador |
+| mileway-award-monitor | [shoon94parkk-del/mileway-award-monitor](https://github.com/shoon94parkk-del/mileway-award-monitor) | **sin fichero de licencia** | 0★ / 0f | 2026-12-02 | 2026-12-02 | Explorador diario de asientos premio de Korean Air vía GitHub Actions. Pieza clave del plano coreano **y no se puede usar** |
+| award-tool | [eduard0vieira/award-tool](https://github.com/eduard0vieira/award-tool) | **sin fichero de licencia** | 1★ / 1f | 2026-12-01 | 2026-12-01 | TypeScript + Playwright sobre American, LATAM, Smiles, Iberia. Cobertura LATAM real, licencia ausente |
+| alaska-awards | [MadeByMars/alaska-awards](https://github.com/MadeByMars/alaska-awards) | **sin fichero de licencia** | 1★ / 0f | 2026-09-21 | 2026-09-21 | 7 ficheros; alerta por email bajo umbral de millas |
+| flight-award-tracker | [kanderson06/flight-award-tracker](https://github.com/kanderson06/flight-award-tracker) | **sin fichero de licencia** | 0★ / 0f | 2026-12-02 | 2026-12-02 | 8 ficheros sobre la Partner API de seats.aero (requiere clave) |
+| loyalty-program-api | [whoisnjoguu/loyalty-program-api](https://github.com/whoisnjoguu/loyalty-program-api) | MIT, 1.068 B `baebf66a3865` | 8★ / 4f | 2023-11-15 | 2023-11-15 | Earn/redeem básico. 52 ficheros, tres años sin commits |
+
+**Cuatro de once no tienen ningún fichero de licencia** (matcher tolerante a sufijos,
+`^(licen[cs]e|copying|unlicense|notice)[^/]*$`, el que la pasada 23 de retail corrigió), y los cuatro
+son raspadores de aerolíneas: justamente la capa que un estudio necesitaría reutilizar.
+
+### El resultado negativo que define el plano
+
+Grep sobre los once árboles completos, excluyendo ficheros de licencia:
+
+| Término buscado | Repos que lo contienen |
+|---|---|
+| `IFRS` | **cero de once** |
+| `ASC 606` | **cero de once** |
+| `deferred revenue` | **cero de once** |
+| `fair value` | **cero de once** |
+| `standalone selling price` | **cero de once** |
+| `escheat` | **cero de once** |
+| `breakage` | dos repos, y **ninguno** en sentido contable (ver abajo) |
+
+**★ Trampa de homónimo, y es la lección de instrumento de la pasada.** `breakage` aparece dos veces
+en once árboles y las dos veces significa **rotura de software**, no *breakage* contable:
+`jvillatox_loyaltyos/apps/api/src/__tests__/ai-tools-admin-session.e2e.test.ts:11` dice
+«Regression tests for the AI-companion **breakage** introduced by the…», y el hit de
+`borski/travel-hacking-toolkit` está en `skills/amex-travel/SKILL.md` hablando de sesiones que
+expiran. Un contador de ocurrencias habría publicado «2 repos modelan breakage»: **es falso**.
+Misma clase de defecto que el `tenan`→`multi-tenant` de retail y el PLU dentro de `plugin`, pero
+peor, porque aquí el homónimo es **el término técnico exacto del plano**. Anclar no alcanza: hay que
+**leer el hit**.
+
+`liabilit` sí aparece en código, y conviene ser preciso porque es el matiz del plano:
+
+| Repo | Dónde aparece | Qué es realmente |
+|---|---|---|
+| craveup-oss/opensource-loyalty | `packages/reference/src/config.ts:58` | `liability_classification: "promotional" \| "stored_value"` — **clasificación**, no valuación |
+| craveup-oss/opensource-loyalty | `packages/reference/src/program-configuration.ts:81` | «Liability reporting» como *feature* declarada |
+| jvillatox/loyaltyos | `packages/telemetry/src/metrics.ts:218` | «Total outstanding **gift card** balance (liability)» |
+| jvillatox/loyaltyos | `packages/i18n/src/locales/es-MX.json:511` | `estimatedLiability` → «Pasivo Estimado» — y el módulo es `giftcards`, no puntos |
+
+Es decir: **el pasivo de tarjeta de regalo sí está modelado y el pasivo de puntos no.** La diferencia
+no es técnica —ambos son saldos no redimidos— sino de *insumo*: el saldo de una gift card es un
+número en la propia base; la valuación de un punto necesita el precio de venta independiente y la
+curva de canje, que son datos privados de la aerolínea. Enlaza directo con el plano del valor
+almacenado de retail (pase 16), donde el mismo objeto sí produjo código.
+
+### Correcciones de instrumento sobre el endpoint de búsqueda
+
+La pasada 23 de retail dejó asentado que `gh api -X GET search/repositories -f q='repo:owner/name'`
+es autoritativo para estrellas y que **un 422 no es un certificado de defunción**. Se reproduce, y se
+añade un cuarto comportamiento:
+
+| Slug | `ls-remote` | Endpoint de búsqueda | Lectura correcta |
+|---|---|---|---|
+| craveup-oss/opensource-loyalty | **ALIVE** | 422 «cannot be searched» | Vivo, 487 ficheros, Apache-2.0 leída. **El 422 no mata** |
+| rneubauer/loyaltyos | **ALIVE** | `null` liso (ni 422 ni error) | Vivo. **Un `null` tampoco mata** — cuarto comportamiento registrado |
+| `OpenLoyalty/loyalty-blockchain` | **DEAD (404)** | 422 | Muerto. Ver abajo |
+
+**Slug muerto descrito con licencia por un resumen de búsqueda** (octavo de la flota, primero de
+travel en este plano): `OpenLoyalty/loyalty-blockchain` fue descrito feature-por-feature *y con
+licencia Apache-2.0* —«API Component for Loyalty Blockchain based on IBM HyperLedger Fabric»— y
+**da 404 en `ls-remote`**. Se publica como código en línea, nunca como enlace. `apoorvanand/OpenLoyalty`
+sí existe (1★, NOASSERTION, último push 2020-04-30) pero su edición abierta está limitada a 200
+miembros y el propio proyecto la recomienda sólo para pruebas.
+
+**★ Calibración cruzada de licencias entre KBs, y cierra el ciclo abierto por retail.** El LICENSE de
+`craveup-oss/opensource-loyalty` mide **10.786 B** — exactamente una de las cuatro clases de tamaño
+Apache que la pasada 23 de retail registró, la de «canónica **menos** el APPENDIX ⇒ concesión
+completa». Verificado aquí de forma independiente: `grep -c 'APPENDIX'` = **0** y el cuerpo canónico
+presente (`Licensed under the Apache License`). Segundo KB, misma clase de bytes, conclusión idéntica.
+**La regla sigue siendo leer, no medir**, pero la tabla de tamaños ya predice.

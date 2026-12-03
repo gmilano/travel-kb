@@ -2709,3 +2709,63 @@ Por tanto **la Directiva 2002/49/CE, el Reglamento (UE) 598/2014, la Part 150/16
 sobre ellos es de **fuente secundaria** (guías de agencias nacionales, estudios Part 150 de
 aeropuertos, prensa especializada) y está marcado donde se usa. **Antes de comprometer una cifra de
 cuota o un umbral con un cliente hay que confirmarlo contra el sitio oficial.**
+
+## Fundacionales del plano del pasivo de fidelización (vigesimoséptima pasada, 2026-12-03)
+
+Cinco piezas reutilizables, todas con licencia **leída del fichero**, más la que no se puede usar y
+por qué. El orden es por utilidad real para un encargo, no por estrellas.
+
+| Repo | Licencia (fichero leído, bytes + sha256) | ★ / forks | Ficheros | Último commit | Capa que aporta |
+|---|---|---|---|---|---|
+| [jvillatox/loyaltyos](https://github.com/jvillatox/loyaltyos) | MIT — 1.079 B `ae22f65a1f6c` | 7★ / 7f | 645 | 2026-12-02 | **Libro mayor de puntos**: acumular, canjear, expirar, ajustar, revertir. `expire` en 126 ficheros. Multi-tenant e i18n `en-US` + `es-MX` |
+| [craveup-oss/opensource-loyalty](https://github.com/craveup-oss/opensource-loyalty) | Apache-2.0 — 10.786 B `bdc57b11386c` (sin APPENDIX) | sin estrellas publicables (422) | 487 | 2026-11-28 | **Clasificación de pasivo tipada** y motor determinista de reglas + checkout, con PostgreSQL |
+| [AwardTravelFinder/mcp](https://github.com/AwardTravelFinder/mcp) | MIT — 1.076 B `22458576d982` | 18★ / 0f | 38 | 2026-12-01 | **Tabla de premios**: precios en millas de 23 programas y disponibilidad en 27 aerolíneas, por MCP |
+| [borski/travel-hacking-toolkit](https://github.com/borski/travel-hacking-toolkit) | MIT — 1.075 B `155914d15e16` | 1082★ / 137f | 139 | 2026-11-30 | El activo abierto más grande del plano. Skills drop-in para agentes |
+| [intUnderflow/rewardflights](https://github.com/intUnderflow/rewardflights) | **ODbL-1.0** — 25.289 B `77d2692c3d64` | 3★ / 0f | 64.004 | 2026-12-01 | **Serie temporal gratis**: la disponibilidad versionada en git. Ver la advertencia de licencia |
+| [whoisnjoguu/loyalty-program-api](https://github.com/whoisnjoguu/loyalty-program-api) | MIT — 1.068 B `baebf66a3865` | 8★ / 4f | 52 | 2023-11-15 | Referencia mínima earn/redeem. Tres años sin commits: leer, no desplegar |
+
+### La primera ODbL de este KB, y cambia cómo se entrega
+
+`intUnderflow/rewardflights` no es código: es **una base de datos** publicada bajo
+**Open Database License 1.0** (25.289 B, sha256 `77d2692c3d64`, con `DbCL-1.0.txt` aparte en la raíz).
+La ODbL tiene cláusula **share-alike sobre la base derivada** —`share.?alike|produced work` aparece
+12 veces en el fichero—, de modo que es una licencia de *datos*, no de código, y no se comporta como
+MIT ni como Apache. Primera ODbL registrada en este KB; decimotercera clase de metadato de licencia
+de la flota.
+
+**Consecuencia operativa, y hay que decirla al cliente antes de usarla:** si un encargo ingiere este
+dataset y publica una base derivada, la ODbL exige publicarla bajo la misma licencia. Para un
+producto cerrado el patrón seguro es **usarla como control de calidad** (comparar contra la propia
+captura) y no como insumo del producto.
+
+### Y la limitación que la vuelve inservible para el caso que importa
+
+Medido, no inferido, sobre los 64.004 ficheros:
+
+| Propiedad medida | Valor |
+|---|---|
+| Ficheros bajo `airlines/british-airways` | **63.999** |
+| Ficheros bajo `airlines/aer-lingus` | **1** |
+| Forma del registro | `{"cabinsAvailable":["M","W","C"]}` |
+| Claves `miles` / `price` / `avios` / `points` / `cost` en los datos | **ninguna** |
+
+El README anuncia British Airways **y** Aer Lingus; Aer Lingus es **un solo fichero**, o sea un
+*stub*. Y sobre todo: el registro guarda **si hay asiento, nunca cuántas millas cuesta**. Por tanto
+**este dataset no puede evidenciar una devaluación**, que es exactamente la conducta que persiguen
+la indagatoria del DOT y el proyecto S. 4244. Para medir devaluación hay que añadir captura de
+precio: no está resuelto por nadie en abierto.
+
+### Lo que existe y no se puede usar
+
+| Repo | Qué resuelve | Por qué no se puede usar |
+|---|---|---|
+| [shoon94parkk-del/mileway-award-monitor](https://github.com/shoon94parkk-del/mileway-award-monitor) | Asientos premio diarios de Korean Air, con histórico de aperturas y cierres | **Sin fichero de licencia.** Es la pieza natural para auditar la obligación coreana de asientos premio hasta 2036, y legalmente no es reutilizable |
+| [eduard0vieira/award-tool](https://github.com/eduard0vieira/award-tool) | Barrido sobre American, **LATAM**, **Smiles**, Iberia con Playwright | **Sin fichero de licencia.** Única cobertura LATAM medida en el plano |
+| [MadeByMars/alaska-awards](https://github.com/MadeByMars/alaska-awards) | Alertas bajo umbral de millas | **Sin fichero de licencia** |
+| [kanderson06/flight-award-tracker](https://github.com/kanderson06/flight-award-tracker) | Patrón de liberación sobre seats.aero | **Sin fichero de licencia**, y depende de una API con clave |
+
+El patrón es consistente con lo que esta flota viene midiendo: **la capa que toca la web de la
+aerolínea no se licencia.** Cuatro de cuatro raspadores sin licencia frente a cinco de cinco motores
+de puntos con licencia permisiva. La hipótesis más simple —y queda como falsificable— es que el autor
+que raspa sabe que opera contra los términos de servicio del operador y no quiere invitar a nadie a
+reutilizarlo.

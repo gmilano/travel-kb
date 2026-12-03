@@ -3740,3 +3740,130 @@ herramienta obligatoria) visto desde el lado de la propuesta comercial. Los otro
 —acreditación, incorporación/nacionalidad, certificación/lista de aprobados, titular a honorarios de
 contingencia— dejan al menos una rendija que el software puede forzar. **Éste no: la rendija está en
 la norma, no en el mercado.**
+
+## Patrón 27 — «El puente que nadie escribió»: del libro mayor de puntos al cronograma IFRS 15
+
+**Qué resuelve.** La pasada 27 midió que cero de once repos calculan el pasivo de fidelización,
+mientras que el libro mayor de puntos y la *clasificación* del pasivo sí existen en abierto. Este
+patrón es el puente, y es el entregable con menos competencia abierta de todo el plano.
+
+**Piezas, con licencia leída:**
+
+| Pieza | Repo | Licencia | Rol exacto |
+|---|---|---|---|
+| Libro mayor | [jvillatox/loyaltyos](https://github.com/jvillatox/loyaltyos) | MIT, 1.079 B `ae22f65a1f6c` | Eventos `accumulate / redeem / expire / adjust / reverse` sobre libro inmutable |
+| Clasificador | [craveup-oss/opensource-loyalty](https://github.com/craveup-oss/opensource-loyalty) | Apache-2.0, 10.786 B `bdc57b11386c` | El enum `liability_classification` de `packages/reference/src/config.ts:58` |
+| Libro contable | [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) | Apache-2.0 | Asiento de ingreso diferido y su reverso al canje |
+
+**Cómo se cablea, concreto:**
+
+1. Tomar de `loyaltyos` el stream de eventos del libro mayor. Es la fuente de verdad del **saldo**.
+2. Importar de `craveup` el tipo `liability_classification: "promotional" | "stored_value"` y
+   aplicarlo **por lote de emisión**, no por programa: una milla vendida a un banco co-brand y una
+   milla regalada en una promoción son el mismo punto con dos pasivos distintos. Craveup declara el
+   tipo y no lo usa para valuar; aquí sí.
+3. Escribir la pieza que no existe: `standalone_selling_price(lote)` y `breakage_rate(cohorte)`.
+   Entrada mínima: histórico de canjes por cohorte de emisión. **Este dato lo tiene el cliente y no
+   lo tiene nadie más** (sección 129, el portón del insumo privado).
+4. Emitir el cronograma de ingreso diferido y asentarlo en OFBiz contra la cuenta de pasivo.
+5. Publicar el **análisis de sensibilidad**, que es lo que mira el auditor: variar la tasa de
+   *breakage* ±10 % y mostrar el efecto en ingreso del período. Referencia pública para calibrar la
+   magnitud: American reportó que **+10 % en su estimación de millas nunca usadas habría sumado
+   ~US$140 M al ingreso de 2025** (fuente secundaria, no leída en el 10-K: confirmar antes de citarla
+   a un cliente).
+
+**No prometer:** que la herramienta sustituye el juicio del auditor sobre la tasa. No lo hace; la
+instrumenta.
+
+## Patrón 28 — Detector de devaluación, con la limitación declarada por delante
+
+**Qué resuelve.** Evidenciar que un programa devaluó sus millas: la conducta exacta que persiguen la
+indagatoria del DOT y S. 4244, y la que **ningún insumo abierto puede probar hoy** (sección 131).
+
+**Piezas:**
+
+| Pieza | Repo | Licencia | Rol |
+|---|---|---|---|
+| Serie de disponibilidad | [intUnderflow/rewardflights](https://github.com/intUnderflow/rewardflights) | **ODbL-1.0** | Histórico versionado en git: la serie temporal sale gratis de `git log` |
+| Precio en millas | [AwardTravelFinder/mcp](https://github.com/AwardTravelFinder/mcp) | MIT, 1.076 B | Tabla de premios de 23 programas — **la pata que falta en el dataset** |
+| Agente de consulta | [borski/travel-hacking-toolkit](https://github.com/borski/travel-hacking-toolkit) | MIT, 1.075 B | Skills drop-in para interrogar lo anterior en lenguaje natural |
+
+**Cómo se cablea:**
+
+1. Clonar `rewardflights` y derivar la serie de disponibilidad con `git log -p` sobre
+   `airlines/<aerolínea>/data/<ruta>/<fecha>.json`. **Advertencia medida:** 63.999 de sus 64.004
+   ficheros son British Airways; para cualquier otra aerolínea **no hay histórico**, hay que empezar
+   a capturarlo hoy.
+2. Añadir la captura de **precio**, que el dataset no tiene (ninguna clave `miles`/`price`/`avios`).
+   Sin esto no hay detección de devaluación, sólo de cierre de inventario.
+3. Versionar la propia captura en git con la misma forma: el histórico es el producto.
+4. Definir la señal: devaluación = subida sostenida del precio en millas **a disponibilidad
+   constante**. Separarla del cierre de inventario, que es precio constante y disponibilidad que cae.
+   Confundir las dos es el error que invalida el informe.
+
+**⚠️ Licencia, antes de la arquitectura.** `rewardflights` es **ODbL-1.0**, no MIT: tiene
+*share-alike* **sobre la base derivada**. Si el entregable publica una base derivada, hay que
+publicarla bajo ODbL. Patrón seguro para producto cerrado: usar `rewardflights` como **control de
+calidad** contra la captura propia, y no como insumo del producto.
+
+## Patrón 29 — Auditor de la razón de conversión coreana
+
+**Qué resuelve.** Corea es la única región que publicó **una aritmética** sobre millas, y por eso es
+donde la sección 132 predice que aparece primero el código del lado emisor. La KFTC aprobó
+(2026-09-14/15) el plan de integración Korean Air–Asiana: desde la fecha de fusión (**2026-12-17**)
+las millas Asiana se administran **separadas durante 10 años** y luego se convierten
+automáticamente; **1:1** las millas voladas y **0,82** las de tarjeta y socios; y asientos premio
+mínimos bajo monitoreo **hasta 2036**.
+
+**Las tres aserciones verificables, que son el producto:**
+
+1. **Conservación por conversión.** Para cada cuenta migrada: `millas_KE == millas_voladas_OZ * 1.00
+   + millas_tarjeta_socios_OZ * 0.82`, con la regla de redondeo declarada. Discrepancia = hallazgo.
+2. **Segregación durante 10 años.** El saldo Asiana debe seguir siendo distinguible y regirse por
+   **sus** reglas de vencimiento y **su** tabla de canje hasta 2036-12-17. Mezclarlo antes es
+   incumplimiento.
+3. **Piso de asientos premio.** Serie de disponibilidad contra el nivel comprometido, por ruta y
+   temporada.
+
+**Pieza disponible, y el problema:** [shoon94parkk-del/mileway-award-monitor](https://github.com/shoon94parkk-del/mileway-award-monitor)
+es exactamente el recolector que la aserción 3 necesita —explorador diario de asientos premio de
+Korean Air por GitHub Actions, con histórico de aperturas y cierres— y **no tiene fichero de
+licencia**. Opciones honestas: pedir licencia al autor, o reimplementar el recolector. **No
+incorporarlo sin licencia.**
+
+**Límite de fuente declarado:** las cifras de pasivo por millas de Korean Air **no se leyeron**:
+`koreatimes.co.kr` **no resuelve** desde la red de esta sesión. Las fechas de aprobación también
+difieren entre fuentes (14-15 de septiembre en la mayoría, 30 de septiembre en una). Confirmar contra
+avisos oficiales de la KFTC o de Korean Air antes de citarlas.
+
+## Patrón 30 — Mecanismo de liquidez para el régimen brasileño
+
+**Qué resuelve.** El PL 3083/2026 brasileño (aprobado en Cámara el 2026-08-13, **en el Senado, no es
+ley**) divide los programas según haya o no **conversión oficial de puntos a dinero** y obliga a quien
+vende puntos a ofrecer **un mecanismo oficial de liquidez**. Eso es un endpoint, y es construible
+antes de que la ley exista.
+
+**Piezas:**
+
+| Pieza | Repo | Licencia | Rol |
+|---|---|---|---|
+| Motor de puntos | [jvillatox/loyaltyos](https://github.com/jvillatox/loyaltyos) | MIT | Libro mayor + locale `es-MX` + adaptador de coalición LATAM (Apprecio) |
+| Cobertura LATAM | `eduard0vieira/award-tool` | **sin licencia** | Único raspador medido con LATAM y Smiles. **Referencia, no dependencia** |
+
+**Cómo se cablea:**
+
+1. Marcar cada programa con el régimen del proyecto: *con* conversión oficial (puede fijar reglas
+   propias de comercialización) o *sin* conversión real (**no puede restringir** la venta ni la
+   transferencia de millas). El régimen cambia qué está permitido, así que es un campo, no un
+   comentario.
+2. Exponer el endpoint de liquidez: cotización, límites, liquidación y comprobante.
+3. **Autenticación con alternativa obligatoria.** El proyecto veda limitar la comercialización a
+   quien no haga biometría facial y exige medios alternativos razonables, accesibles y no
+   discriminatorios. Implementar la biometría como **una** opción, nunca como la única.
+4. Usar el adaptador Apprecio de `loyaltyos` (México, Chile, Perú, Colombia, Ecuador) para el caso
+   de coalición, que es la forma habitual del programa regional.
+
+**Advertencia regulatoria que hay que decir primero:** **la ANAC declara expresamente que no regula
+los programas de fidelización.** No hay autoridad sectorial aeronáutica que validar; el régimen es de
+consumo. Y mientras el Senado no vote, **rigen las reglas de cada programa**: esto se vende como
+preparación, no como cumplimiento.

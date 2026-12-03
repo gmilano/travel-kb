@@ -1432,6 +1432,56 @@ exigida de AEDT, y traducción del contorno a lenguaje de audiencia pública. **
 mano y es lo que se rechaza cuando se rechaza un estudio.**
 
 
+
+#### Añadido 2026-12-03 (pase 27) — el plano del pasivo de fidelización
+
+**Lo más accionable de la región es un proyecto que no es ley, y conviene venderlo como tal.**
+
+**S. 4244, *Protect Your Points Act of 2026*** (sen. Dick Durbin). Presentado, leído dos veces y
+girado a la Comisión de Comercio, Ciencia y Transporte; **última actuación registrada 2026-03-26**.
+Reintroduce una versión de septiembre de 2024. Contenido reportado:
+
+| Provisión reportada | Qué obligaría a construir |
+|---|---|
+| Prohibir fechas de vencimiento de puntos y millas | Quitar el motor de expiración, y recalcular el *breakage* sin él |
+| Divulgar el **valor en dólares** del punto en sitio y app | **La pieza que hoy no existe en abierto**: una valuación publicable |
+| Aviso de al menos **un año** antes de una devaluación | Control de cambios con sello de tiempo sobre la tabla de premios |
+| Autenticación multifactor en cuentas de viajero frecuente | MFA sobre el programa, no sólo sobre la web |
+| Límites a cargos por canje | Separar tarifa de canje del precio en millas |
+| Competencia del **DOT y la CFPB** | Dos reguladores, dos formatos de reporte |
+
+⚠️ **No es ley y no hay constancia de avance en comisión.** Durbin declaró además que el proyecto no
+eliminaría los programas ni regularía el valor del punto. Hay discrepancia menor de fechas entre la
+actuación registrada (2026-03-26) y el anuncio de reintroducción (2026-03-27).
+
+**La indagatoria del DOT es anterior y de otra administración.** El DOT abrió una indagatoria sobre
+las cuatro mayores aerolíneas —American, Delta, Southwest y United— por prácticas potencialmente
+desleales o engañosas en sus programas, con 90 días para responder, cubriendo devaluación de
+recompensas, precios ocultos y dinámicos, cargos extra y efectos de las fusiones. **Es de la era
+Buttigieg (2024)** y **no se encontró ninguna actuación de 2026 ni ningún proceso reglamentario
+derivado**: lo que hay en 2026 es un blog de viajes que la describe sin aportar actuación nueva.
+Declarado como **hueco de cobertura**, no como inexistencia: hay que leer los comunicados del DOT y
+el Federal Register directamente.
+
+**Magnitudes, todas de fuente secundaria y ninguna leída en un 10-K:**
+
+| Cifra reportada | Qué es, con la cautela puesta |
+|---|---|
+| **+10 % en la estimación de millas nunca usadas ⇒ ~+US$140 M de ingreso 2025 (American)** | La cifra más útil del plano: convierte la tasa de *breakage* en dinero. **Confirmar en el 10-K** |
+| US$7.990 M de pasivo de fidelización (Marriott) | **Es hotelero, no aéreo.** No usarlo como referencia de aerolínea |
+| ~US$1.230 M de pasivo por millas (JetBlue) | **No se pudo confirmar contra los estados financieros** |
+
+**Oportunidad, concreta.** El proyecto S. 4244 obligaría a publicar el valor del punto, y hoy **cero
+de once repos medidos** calculan valor o *breakage*. La venta de hoy no es cumplimiento —no hay norma—
+sino **instrumentación**: montar el cálculo sobre los datos propios del cliente (único lugar donde
+existen, sección 129) y dejarlo listo para divulgar. Comprador natural: el CFO y el auditor, no
+marketing, porque el artefacto es el cronograma de ingreso diferido y su análisis de sensibilidad.
+
+**Contexto de adopción de la región, para encuadre.** La Encuesta Global de Pasajeros 2026 de IATA
+pone a Norteamérica como la región de mayor uso de biometría (**63 %**) y reporta **83 %** en
+planificación de viaje con IA, con la preocupación más fuerte por filtración de datos. Las cifras de
+satisfacción difieren entre resúmenes (85 % regional frente a 87 % global): citar la nota de prensa
+de IATA, no los agregadores.
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -2639,6 +2689,48 @@ EUPL; y (b) **el libro mayor de cuota QC** —devengo, saldo y proyección de ag
 modela ruido y por tanto **no choca con ningún modelo obligatorio**.
 
 
+
+#### Añadido 2026-12-03 (pase 27) — el plano del pasivo de fidelización
+
+**EMEA es la única de las cuatro regiones sin régimen específico de puntos, y eso se escribe como
+hallazgo, no como silencio.**
+
+**Hueco informado, declarado explícitamente:** no se encontró **ninguna norma de la UE específica
+sobre caducidad o devaluación de puntos de fidelización**, ni ninguna actuación de *enforcement* de
+2026 sobre programas de viajero frecuente. Lo que aplica es el régimen general —Directiva de
+Derechos del Consumidor y Directiva de Prácticas Comerciales Desleales—, que **no menciona los puntos**.
+La lectura de que una cláusula de caducidad escondida en la letra chica, o introducida sin aviso,
+sería impugnable bajo ese régimen general proviene de **blogs sectoriales, no de una sentencia**, y
+así debe citarse. Lo mismo la afirmación de que no cabe aplicar retroactivamente una caducidad más
+estricta a puntos ya acumulados: es caracterización de blog.
+
+**Lo que sí está fechado es un cambio de programa, no de ley.** Flying Blue (Air France/KLM) pasó el
+**2026-05-04** a un reloj único de **24 meses desde la última actividad**, con exenciones para élites,
+suscriptores de Flying Beyond/Extra, titulares de tarjetas co-brand de Air France y KLM, y cuentas de
+menores. Para comparación regional: Air Canada Aeroplan mantiene su caducidad **en pausa hasta
+2026-11-29**, con la regla de 18 meses reanudándose el **2026-11-30** (tabla de blog, confirmar).
+
+**Lo que sí es norma en la región toca al agente, no al punto.** El **Artículo 50 del Reglamento de
+IA** se aplica desde el **2026-08-02**: hay que informar al viajero cuando interactúa con un sistema
+de IA, lo que alcanza a chatbots de reserva y conserjería y a voz que atiende llamadas. Sobre las
+obligaciones de **alto riesgo** las fuentes **se contradicen** y hay que decirlo: varias afirman que
+son exigibles desde agosto de 2026 alcanzando precio dinámico y perfilado de huéspedes, mientras otra
+describe el **Reglamento (UE) 2026/1744** («ómnibus digital» de IA) **diferiendo** los requisitos de
+alto riesgo de los sistemas autónomos del Anexo III **al 2027-12-02**. Son blogs de baja autoridad en
+los dos sentidos. **Citarlo como disputado y confirmar contra el Diario Oficial.**
+
+**Adopción, medida por terceros:** Skift describe una fase de «pruébalo» —el viajero planifica con IA
+y casi no reserva con ella—; la encuesta de Expedia de marzo de 2026 da **53 %** cómodo con que la IA
+sugiera opciones y **66 %** que no le confiaría la compra. En España, Eurostat pone la adopción de IA
+en empresas encuestadas en **20,2 %** (2025). Estructuralmente, cerca de **tres cuartas partes** de
+los hoteles europeos son de propiedad independiente, lo que Skift señala como riesgo de visibilidad
+en las respuestas de IA.
+
+**Oportunidad.** Dado que no hay régimen de puntos, la venta en EMEA **no es de cumplimiento de
+fidelización**: es (a) el cronograma IFRS 15 para el emisor, que aquí es igual de obligatorio y
+tampoco tiene software abierto, y (b) la transparencia del Artículo 50 sobre los asistentes que ya
+están desplegados. La oportunidad regulatoria de puntos, si llega, llegará por la revisión del
+régimen de consumo: **no hay nada fechado que vender hoy.**
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -3674,6 +3766,55 @@ vs. aviación general) **contra el operador o la autoridad**, porque es precisam
 fuentes contradicen.
 
 
+
+#### Añadido 2026-12-03 (pase 27) — el plano del pasivo de fidelización
+
+**APAC es la región que publicó una aritmética, y por eso es la más vendible del plano.**
+
+**Corea, y es el hallazgo regional de la pasada.** La Comisión de Comercio Justo (KFTC) **aprobó** el
+plan revisado de integración de millas de Korean Air y Asiana. Lo medido:
+
+| Elemento aprobado | Valor | Por qué es código |
+|---|---|---|
+| Fecha de aprobación | **2026-09-14/15** | ⚠️ una fuente la fecha el 30 de septiembre: **discrepancia declarada** |
+| Fecha de fusión, inicio del cómputo | **2026-12-17** | Catorce días después de esta pasada: ventana de remediación abierta |
+| Administración separada de millas Asiana | **10 años** desde la fusión | Segregación verificable sobre el saldo, hasta 2036-12-17 |
+| Conversión de millas **voladas** | **1 : 1** | Aserción aritmética sobre cada cuenta migrada |
+| Conversión de millas de **tarjeta y socios** | **0,82** | Idem. Es la cifra que un auditor puede recalcular |
+| Reglas de vencimiento y tabla de canje de Asiana | **se conservan** en la ventana | Dos regímenes coexistiendo en un mismo libro mayor |
+| Asientos premio mínimos | comprometidos **hasta 2036**, bajo monitoreo de la KFTC | Serie temporal contra un piso |
+
+Esto es, con diferencia, **la obligación más computable que esta flota ha encontrado sobre puntos en
+cualquier región**: un regulador publicó **una razón de conversión y un piso de inventario**. Es el
+análogo exacto de lo que la pasada 23 de retail señaló en Corea con las tarifas de colocación de
+producto —una condición aritmética sobre un maestro de datos— y vuelve a ser Corea.
+
+⚠️ **Límite de fuente, declarado:** las cifras del pasivo por millas de Korean Air **no se leyeron**.
+`koreatimes.co.kr` **no resuelve desde la red de esta sesión** (`getaddrinfo ENOTFOUND`), igual que
+le pasó a retail con `eur-lex.europa.eu`. Existe reportaje titulado sobre un pasivo creciente por
+millas; **no se cita cifra porque no se pudo leer.** Confirmar contra avisos de la KFTC o de la
+propia aerolínea.
+
+**Suministro abierto de la región: uno, y sin licencia.**
+[shoon94parkk-del/mileway-award-monitor](https://github.com/shoon94parkk-del/mileway-award-monitor)
+(0★, 207 ficheros, último commit 2026-12-02) explora a diario los asientos premio públicos de Korean
+Air con GitHub Actions y guarda hasta 180 días de aperturas y cierres. Es **exactamente** el
+recolector que la obligación de asientos premio necesita, y **no tiene fichero de licencia**: hay que
+pedirla o reimplementar.
+
+**Regulación de IA de la región, para encuadre, con las fechas en disputa.** La mayoría de las
+jurisdicciones de APAC siguen sin estatuto específico de IA y operan con guías no vinculantes; los
+marcos vinculantes vigentes en 2026 serían la **Ley Básica de IA de Corea** y la ley de IA de
+**Vietnam**. Las fuentes **discrepan** sobre Taiwán (una dice que su Ley Básica de IA entró en vigor
+el 2026-01-14; otra que se aprobó en diciembre de 2025). Malasia publicó consulta sobre un proyecto
+de gobernanza de IA en julio de 2026. Japón y Singapur siguen con marcos voluntarios. Son fuentes
+secundarias: **confirmar contra fuentes oficiales antes de comprometer una fecha.**
+
+**Oportunidad, y es de ventana corta.** La fusión computa desde el **2026-12-17**. Un auditor de
+conversión y segregación —las tres aserciones del Patrón 29— es vendible **ahora**, antes de que el
+primer ciclo de migración cierre, y tiene comprador identificado: la aerolínea que debe demostrar
+cumplimiento ante la KFTC durante diez años. **Hueco declarado:** no se buscaron los formatos
+domésticos de fidelización de Japón ni de China; una próxima pasada debe cubrirlos.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -4852,6 +4993,54 @@ padrón de viviendas dentro de la curva de 65 dB brasileña, que **sí** necesit
 `phonometry` (**MIT**) con la validación de edición declarada.
 
 
+
+#### Añadido 2026-12-03 (pase 27) — el plano del pasivo de fidelización
+
+**LATAM vuelve a ir por delante de su narrativa, séptima pasada consecutiva de este patrón en la
+flota: es la única región con un proyecto de ley específico sobre puntos y millas.**
+
+**Brasil, PL 3083/2026.** Aprobado por la **Cámara de Diputados el 2026-08-13** y **girado al
+Senado**: **no está vigente.** Es, de las cuatro regiones, el único instrumento que legisla
+directamente sobre la comercialización de puntos. Lo medido:
+
+| Provisión | Contenido reportado | Consecuencia de producto |
+|---|---|---|
+| **Dos regímenes** | Según exista o no **conversión oficial de puntos a dinero** | El régimen es un **campo** del programa, porque cambia qué está permitido |
+| Programas **con** conversión real | Pueden fijar reglas propias de comercialización y transferencia | Configurable |
+| Programas con conversión **limitada o residual** | **Prohibido restringir** la venta o transferencia de millas | Hay que **quitar** candados existentes |
+| Quien vende puntos | Obligado a ofrecer **mecanismo oficial de liquidez** que convierta a dinero | Un endpoint de cotización y liquidación: ver Patrón 30 |
+| Biometría facial | **Vedado** limitar la comercialización a quien no la haga; exige alternativas razonables, accesibles y no discriminatorias | La biometría es **una** opción, nunca la única |
+
+⚠️ **Dos cautelas que hay que decir antes de vender.** (1) **No es ley**: mientras el Senado no vote,
+rigen las reglas de cada programa. (2) **La ANAC declara expresamente que no regula los programas de
+fidelización** —su competencia empieza en el transporte aéreo y remite las cuestiones del programa a
+la empresa—: por tanto **no hay autoridad aeronáutica que certifique nada aquí**, el régimen es de
+consumo. No se encontró nada específico de **Senacon** en esta búsqueda: **hueco declarado.**
+
+**Suministro abierto de la región, y es el mejor posicionado de los cuatro bloques.**
+
+| Activo | Licencia | Por qué importa en LATAM |
+|---|---|---|
+| [jvillatox/loyaltyos](https://github.com/jvillatox/loyaltyos) | MIT, 1.079 B `ae22f65a1f6c` | Locale **`es-MX`** nativo (`estimatedLiability` → «Pasivo Estimado») y adaptador de coalición **Apprecio**: México, Chile, Perú, Colombia y Ecuador. **Único motor de puntos abierto con cobertura LATAM de fábrica** |
+| `eduard0vieira/award-tool` | **sin licencia** | Único raspador medido que cubre **LATAM** y **Smiles**. Referencia, no dependencia |
+
+Es una inversión del patrón habitual de este KB: aquí LATAM **no** es el bloque con cero
+repositorios —como le pasó a retail en dos planos seguidos—, sino el único con un motor de puntos
+localizado y una coalición regional ya adaptada.
+
+**Adopción, de fuentes secundarias.** LATAM Airlines tiene asistente virtual para agencias de viaje
+disponible desde **enero de 2026** (reservas, tickets, condiciones tarifarias); un estudio citado por
+prensa chilena dice que **un tercio** de las empresas turísticas de la región ya usa IA; datos de SITA
+ponen en **63 %** las aerolíneas encuestadas que ya usan IA para decisiones operativas; y sobre NDC,
+IATA espera soluciones centrales listas para 2026 con adopción masiva recién **a partir de 2030**.
+⚠️ La nota sobre un sistema «Cosmos» de LATAM sobre Google Cloud proviene de un sitio jurídico **sin
+confirmación oficial**: no citarla. **No se encontró ninguna norma vigente de IA para turismo o
+aerolíneas en la región.**
+
+**Hueco declarado, para la próxima pasada:** **Argentina, Colombia y México** no arrojaron
+instrumento fechado sobre programas de fidelización. México importa especialmente porque tiene el
+programa de coalición más grande de la región y porque `loyaltyos` ya trae su locale: hay que leer a
+la PROFECO directamente. **Es hueco de cobertura, no ausencia de actividad.**
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -5172,3 +5361,44 @@ desde este entorno de ingesta**, de modo que **ninguna norma de esta pasada fue 
 primaria**. Cada cifra de cuota, umbral o fecha debe confirmarse contra la fuente oficial **antes**
 de comprometerla con un cliente. Se deja escrito porque un límite declarado es información y el
 silencio parece cobertura.
+
+### Añadido 2026-12-03 (pase 27) — posicionamiento sobre el plano del pasivo de fidelización
+
+**La frase que ordena la venta:** en este plano el deber es exigible en las cuatro regiones y el
+insumo es privado en las cuatro. Por eso **cero de once repos abiertos medidos calculan el pasivo**,
+y por eso el entregable no es una herramienta de catálogo: es **instrumentación del dato propio del
+cliente**, que es el único actor que lo tiene (sección 129, el portón del insumo privado).
+
+**Qué se ofrece, en orden de cercanía al cierre:**
+
+1. **Auditor de conversión y segregación, Corea** (Patrón 29). Ventana que abre el **2026-12-17**.
+   Comprador: la aerolínea que debe demostrar cumplimiento diez años ante la KFTC. Es el único
+   encargo del plano con **aritmética publicada por un regulador** y fecha de inicio cierta.
+2. **Cronograma IFRS 15 de millas** (Patrón 27). Vale en las cuatro regiones porque la norma contable
+   no depende del régimen de consumo. Comprador: CFO y auditor. Es el hueco más profundo: ni ERP
+   abierto, ni plataforma de fidelización, ni repo del plano lo construyen.
+3. **Mecanismo de liquidez, Brasil** (Patrón 30). Se vende como **preparación**, no como
+   cumplimiento: el PL 3083/2026 está en el Senado. Ventaja: `loyaltyos` ya trae `es-MX` y coalición
+   regional.
+4. **Detector de devaluación** (Patrón 28). El de mayor riesgo técnico, porque el único dataset
+   abierto **no guarda precio** y hay que construir la captura. Comprador probable: no la aerolínea.
+
+**Lo que no hay que prometer, dicho con precisión:**
+
+- **No hay norma de puntos vigente en Norteamérica ni en EMEA.** S. 4244 está en comisión y la
+  indagatoria del DOT es de 2024 sin reglamento derivado. Vender cumplimiento ahí sería falso.
+- **No hay autoridad sectorial en Brasil**: la ANAC dice expresamente que no regula estos programas.
+- **No se leyeron las cifras de pasivo de Korean Air**: `koreatimes.co.kr` no resuelve desde esta
+  sesión.
+- **Las magnitudes del plano son todas secundarias.** La más útil —+10 % de *breakage* ⇒ ~US$140 M de
+  ingreso 2025 en American— **no se leyó en el 10-K**. Úsese para justificar **medir la sensibilidad
+  propia del cliente**, nunca como referencia citable.
+- **QloApps no es permisivo**: OSL-3.0 en el núcleo y AFL-3.0 en módulos, tres regímenes en un
+  despliegue. Verificar módulo por módulo antes de comprometer arquitectura.
+- **`rewardflights` es ODbL-1.0**, con *share-alike* sobre la base derivada. Para producto cerrado,
+  control de calidad y no insumo.
+
+**Ventaja competitiva real de Globant aquí:** el plano premia a quien ya está dentro del dato del
+cliente. No se gana con catálogo de repos —no hay— sino con acceso al histórico de canjes por cohorte,
+que es lo que vuelve calculable la tasa de *breakage*. Es un encargo de **datos y contabilidad con
+cara de fidelización**, y hay que presentarlo a quien firma el estado financiero.

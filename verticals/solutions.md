@@ -1339,3 +1339,31 @@ aeroportuario hay que ir a la capa Doc 29.
    del análisis, y que hoy se arma a mano.
 3. **Sí ofrecer el libro mayor de cuota**, que no es modelado y por tanto no está gobernado por el
    modelo obligatorio: devengo, saldo, proyección y alerta.
+
+## Capa de plataforma para el plano del pasivo de fidelización (vigesimoséptima pasada, 2026-12-03)
+
+| Plataforma / pieza | Licencia (archivo leído) | Qué resuelve del plano | Qué hay que construir encima |
+|---|---|---|---|
+| [QloApps](https://github.com/Qloapps/QloApps) | **OSL-3.0** en el núcleo, **AFL-3.0** en módulos de terceros | PMS + motor de reservas + sitio del hotel, autoalojado y sin comisión | Todo lo de fidelización. **Y revisar licencia módulo por módulo** |
+| [jvillatox/loyaltyos](https://github.com/jvillatox/loyaltyos) | MIT, 1.079 B `ae22f65a1f6c` | Programa de puntos completo con libro mayor inmutable y expiración | La **valuación**: precio de venta independiente, tasa de *breakage*, cronograma de ingreso diferido |
+| [craveup-oss/opensource-loyalty](https://github.com/craveup-oss/opensource-loyalty) | Apache-2.0, 10.786 B `bdc57b11386c` | Clasifica el pasivo (`promotional` / `stored_value`) y reporta saldo pendiente | El cálculo contable y el mapeo a IFRS 15. El repo es de **restaurantes**, no de viajes |
+| [Apache OFBiz](https://github.com/apache/ofbiz-framework) | Apache-2.0 | ERP abierto con contabilidad general donde asentar el ingreso diferido | El módulo de fidelización: OFBiz no modela millas |
+| [Odoo Community](https://github.com/odoo/odoo) | **LGPL-3.0** (no MIT) | `loyalty` nativo para retail y e-commerce | Aviación/hotelería y la valuación. La LGPL condiciona el empaquetado |
+
+### La advertencia de licencia de esta pasada: QloApps no es permisivo
+
+Es la plataforma hotelera abierta más recomendada del mercado y **no es MIT ni Apache**. El núcleo
+está bajo **OSL-3.0**, los módulos de Webkul conservan su licencia en su propio directorio raíz y
+otros módulos van bajo **AFL-3.0**: **tres regímenes en un mismo despliegue**. La OSL-3.0 es una
+licencia recíproca, y las fuentes consultadas **no coinciden** en si cuenta como OSI-aprobada —una la
+llama recíproca aprobada, otra la marca como «no claramente OSI»—. Para un encargo esto no es un
+detalle: **hay que verificar licencia por módulo antes de comprometer arquitectura**, y declararlo.
+
+### Lo que ninguna plataforma abierta hace
+
+Ningún ERP ni plataforma de fidelización abierta medida produce el artefacto que la norma contable
+exige: el **cronograma de ingreso diferido por millas emitidas y no canjeadas**, con su tasa de
+*breakage* y su análisis de sensibilidad. OFBiz tiene dónde asentarlo y no sabe qué asentar;
+LoyaltyOS sabe cuántos puntos hay y no sabe cuánto valen; craveup sabe **clasificar** el pasivo y no
+calcularlo. Tercera industria en que esta flota encuentra la misma forma: **la contabilidad está, el
+objeto del vertical está, y el puente entre los dos no está escrito.**

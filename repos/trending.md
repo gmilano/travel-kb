@@ -11,6 +11,22 @@ updated: 2026-12-03
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-03 — vigesimoséptima pasada (plano del pasivo de fidelización)
+
+| Repo | Licencia (leída) | ★ | Ficheros | Último commit | Por qué aparece |
+|---|---|---|---|---|---|
+| [intUnderflow/rewardflights](https://github.com/intUnderflow/rewardflights) | **ODbL-1.0** | 3★ | **64.004** | 2026-12-01 | Primera ODbL de este KB. Commitea datos a diario: el histórico de git **es** la serie temporal |
+| [jvillatox/loyaltyos](https://github.com/jvillatox/loyaltyos) | MIT | 7★ | 645 | 2026-12-02 | Monorepo de fidelización en crecimiento activo, con locale `es-MX` y adaptador de coalición LATAM |
+| [craveup-oss/opensource-loyalty](https://github.com/craveup-oss/opensource-loyalty) | Apache-2.0 (10.786 B, sin APPENDIX) | 422 en el endpoint | 487 | 2026-11-28 | Único repo del plano con pasivo **tipado** en el código |
+| [eduard0vieira/award-tool](https://github.com/eduard0vieira/award-tool) | **sin licencia** | 1★ | 257 | 2026-12-01 | Cobertura LATAM real (LATAM, Smiles) y legalmente inutilizable |
+| [shoon94parkk-del/mileway-award-monitor](https://github.com/shoon94parkk-del/mileway-award-monitor) | **sin licencia** | 0★ | 207 | 2026-12-02 | El repo del plano coreano, en el mes de la fusión Korean Air–Asiana |
+
+**Instrumento, para la próxima pasada:** `rewardflights` crece por *commit de datos*, no por código.
+Un ranking por tamaño de árbol lo pone primero entre todo lo medido (64.004 ficheros frente a 645 del
+segundo) y eso **sobrepondera tres órdenes de magnitud** lo que en realidad es un repositorio de
+registros de dos claves. Misma advertencia que la pasada 23 de retail levantó con la migración
+SVN→git de OopFactory: **antes de rankear por tamaño, mirar de qué están hechos los ficheros.**
+
 ## 2026-12-03 — vigesimosexta pasada (plano del ruido: el método abierto tiene cuatro implementaciones y la herramienta obligatoria cero; y tres modos nuevos de fallo de licencia, 14.º a 16.º)
 
 **El cociente de la pasada: 4 contra 0.** Mismo cálculo físico, dos jurisdicciones, medido el mismo

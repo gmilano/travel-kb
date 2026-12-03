@@ -12,6 +12,28 @@ updated: 2026-12-03
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-03 — vigesimoséptima pasada (plano del pasivo de fidelización)
+
+Lo que se movió esta semana en el lado agentic del plano de millas y puntos.
+
+| Agente / MCP | Repo | Licencia | ★ | `pushed_at` | Último commit | Novedad medida |
+|---|---|---|---|---|---|---|
+| Award Travel Finder MCP | [AwardTravelFinder/mcp](https://github.com/AwardTravelFinder/mcp) | MIT | 18★ | 2026-11-30 | 2026-12-01 | Servidor MCP para 27 aerolíneas y 23 tablas de premios. 38 ficheros: es un envoltorio, no un motor |
+| travel-hacking-toolkit | [borski/travel-hacking-toolkit](https://github.com/borski/travel-hacking-toolkit) | MIT | 1082★ (desde 1041★ medidos en la pasada previa de este KB) | 2026-11-30 | 2026-11-30 | **+41 estrellas** contra la cifra que este KB ya tenía asentada en `agents/top.md:39` |
+| LoyaltyOS | [jvillatox/loyaltyos](https://github.com/jvillatox/loyaltyos) | MIT | 7★ | **2026-12-03T08:41** | 2026-12-02 | Push **el mismo día de esta pasada**, 14 minutos antes del push de la pasada 26 de este KB |
+| mileway-award-monitor | [shoon94parkk-del/mileway-award-monitor](https://github.com/shoon94parkk-del/mileway-award-monitor) | **sin licencia** | 0★ | 2026-12-02 | 2026-12-02 | Monitor de asientos premio de Korean Air activo en plena integración Korean Air–Asiana |
+| flight-award-tracker | [kanderson06/flight-award-tracker](https://github.com/kanderson06/flight-award-tracker) | **sin licencia** | 0★ | 2026-12-02 | 2026-12-02 | 8 ficheros, nuevo, sobre seats.aero |
+
+**Lectura de la semana:** el movimiento está todo del lado del **reclamante** (buscar asiento), nada
+del lado del **emisor** (valuar el pasivo). Cinco repos tocados en los últimos cuatro días y ninguno
+menciona IFRS, ASC 606, ingreso diferido ni valor razonable.
+
+**Regla de `pushed_at` reproducida (quinta vez en este KB, a resolución sub-mensual).** `LoyaltyOS`
+trae `pushed_at` **2026-12-03T08:41** y último commit de rama por defecto **2026-12-02**: a punto de
+escribir «commiteado hoy». `AwardTravelFinder/mcp` muestra lo inverso —`pushed_at` 2026-11-30T23:51
+frente a commit 2026-12-01—, que es efecto de zona horaria y conviene no leer como actividad.
+**Nunca derivar frescura de `pushed_at` solo.**
+
 ## 2026-12-03 — vigesimosexta pasada (plano del ruido aeroportuario: no hay agentes, hay cinco implementaciones de un método — y la única que cubre la edición que la ley exige no tiene licencia)
 
 **Plano:** cuotas de ruido, restricciones nocturnas y el modelo de cálculo obligatorio. Elegido por

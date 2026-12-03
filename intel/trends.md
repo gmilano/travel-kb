@@ -2646,3 +2646,119 @@ inferencia a partir de nombres y citas, no una medición.
 **Falsificador:** un modelo de ruido abierto de origen estadounidense aceptado por la FAA para
 Part 150, o una implementación permisiva de la 4.ª edición publicada por un proveedor comercial.
 Si ocurre, **tachar la sección 120 y conservar la 119.**
+
+## 128. El deber exigible no produce código; el insumo consultable sí
+
+Es el hallazgo central de la vigesimoséptima pasada y **corrige por refinamiento** la conclusión que
+la pasada 23 de retail dejó asentada para toda la flota.
+
+Retail concluyó: *un reclamo concentrado, computable y recuperable recluta a un desarrollador; una
+prohibición no.* El plano del pasivo de fidelización cumple **todas** las condiciones de la primera
+mitad y, aun así, no hay código:
+
+| Condición | ¿Se cumple en este plano? |
+|---|---|
+| Hay un deber legal, no una prohibición | **Sí** — IFRS 15 / ASC 606 obligan a valuar el punto |
+| El deber produce un artefacto | **Sí** — el cronograma de ingreso diferido, auditado cada año |
+| El cálculo es computable | **Sí** — precio de venta independiente × tasa de *breakage* |
+| El obligado está identificado | **Sí** — el emisor del punto |
+| Existe código abierto que lo haga | **No. Cero de once repos medidos** |
+
+Y en el mismo plano, la búsqueda de asiento premio —que **no tiene deber legal alguno**, no tiene suma
+recuperable y no produce artefacto exigible— tiene **siete herramientas**.
+
+El discriminante no es el deber ni la computabilidad: **es el insumo.** Los saldos de puntos, las
+curvas de canje y el precio de venta independiente son datos privados del emisor y no se publican en
+ninguna parte. La disponibilidad de asiento premio es consultable por cualquiera contra la web de la
+aerolínea. De ahí la formulación, que vale para las doce industrias:
+
+> **El código abierto aparece donde el insumo es consultable, no donde el deber es exigible.**
+
+Esto **confirma** la regla del dataset público de la pasada 8 de retail y además establece que
+**domina** al mecanismo deber/reclamo: cuando las dos reglas apuntan en direcciones opuestas, gana el
+insumo. Cuarta industria con la misma forma.
+
+La prueba interna más limpia está dentro de un mismo repo: `jvillatox/loyaltyos` **sí** calcula
+`estimatedLiability` («Pasivo Estimado») para **gift cards** y **no** lo calcula para puntos. Mismo
+equipo, mismo monorepo, misma licencia MIT, mismo objeto conceptual (saldo no redimido). Lo único que
+cambia es que el saldo de la gift card está en su propia base de datos y el valor del punto no.
+
+## 129. El quinto portón del catálogo de la flota: el insumo privado
+
+La flota lleva cuatro tipos de portón catalogados: **acreditación** (DSA art. 40), **incorporación o
+nacionalidad** (CAC), **certificación o lista de aprobados** (DPP/AMWA) y **titular a honorarios de
+contingencia** (recuperación de deducciones en retail). Este plano aporta el quinto, y es de otra
+naturaleza:
+
+**El portón del insumo privado.** No hay barrera legal, no hay certificación, no hay lista, no hay
+modelo de precio incumbente que batir. Lo que falta es **el dato**: la magnitud a calcular está en
+poder del propio obligado y no se publica. Un competidor abierto no puede entrar aunque escriba un
+software perfecto, porque no tiene con qué alimentarlo.
+
+Diferencia comercial que importa, y es la razón de catalogarlo aparte: de los cinco portones, el de
+honorarios de contingencia es el **único que el software solo puede forzar**. Éste es el **único que
+el software solo no puede forzar en absoluto** — sólo lo abre un mandato de divulgación. Para un
+encargo, eso cambia la recomendación: aquí no se vende una herramienta de cálculo a ciegas, se vende
+**instrumentación del dato propio del cliente**, que es el único que sí lo tiene.
+
+## 130. La trampa del homónimo: `breakage` significa otra cosa en el código que en la contabilidad
+
+Lección de instrumento, y es más filosa que las anteriores de su clase porque el homónimo **es el
+término técnico exacto del plano**.
+
+`breakage` aparece en dos de los once árboles medidos. En los dos significa **rotura de software**:
+en `loyaltyos` es «Regression tests for the AI-companion breakage introduced by the…» y en
+`travel-hacking-toolkit` habla de sesiones que caducan. Cero ocurrencias en sentido contable.
+
+Un contador de ocurrencias habría publicado «2 de 11 repos modelan *breakage*», que es exactamente
+al revés de la verdad del plano. La flota ya tenía dos defectos de esta familia —`tenan` que era
+`multi-tenant` en retail, `PLU` dentro de `plugin`—, pero los dos eran *ruido de palabra compuesta*,
+que las fronteras de palabra atrapan. **Éste no lo atrapa ninguna frontera de palabra**: la cadena es
+idéntica y el sentido es opuesto.
+
+> Regla operativa: en un plano cuyo término central es una palabra común, **anclar no alcanza — hay
+> que leer el hit**. Publicar un conteo sin leer el contexto es publicar el número equivocado.
+
+## 131. El único dataset abierto del plano no puede probar la conducta que la ley persigue
+
+`intUnderflow/rewardflights` (ODbL-1.0, 64.004 ficheros) es el único dataset abierto de
+disponibilidad de premios, y commitea a diario, de modo que el histórico de git **es** una serie
+temporal gratuita. Pero el registro completo es `{"cabinsAvailable":["M","W","C"]}`: **no hay ninguna
+clave de precio** —`miles`, `price`, `avios`, `points`, `cost`: ninguna en los datos—.
+
+Guarda **si hay asiento, nunca cuántas millas cuesta.** Y la conducta que persiguen tanto la
+indagatoria del DOT como el proyecto S. 4244 es la **devaluación**, que es por definición un cambio
+de precio. Por tanto el único insumo abierto del plano **es estructuralmente incapaz de evidenciar la
+infracción**.
+
+Añádase la concentración: **63.999 de 64.004 ficheros son British Airways** y Aer Lingus tiene
+exactamente **uno**, aunque el README anuncie las dos aerolíneas. Es un dataset de una sola
+aerolínea con un *stub*.
+
+## 132. Predicción falsable, para que la verifique la próxima pasada de travel
+
+La sección 128 afirma que lo que gobierna la aparición de código es la **publicidad del insumo**. Eso
+es contrastable contra un instrumento concreto y fechado.
+
+**El instrumento:** el proyecto **S. 4244, *Protect Your Points Act of 2026*** (Durbin, presentado y
+girado a la Comisión de Comercio, última actuación registrada 2026-03-26, **no es ley**) obligaría a
+las aerolíneas a **divulgar el valor en dólares del punto** en sitio y aplicación. El proyecto
+brasileño **PL 3083/2026** (aprobado en Cámara el 2026-08-13, **en el Senado, no es ley**) obliga a
+ofrecer un **mecanismo oficial de liquidez**, que es la misma magnitud por otra vía: un precio
+público del punto.
+
+**La predicción:** si alguno de los dos se promulga, aparece una herramienta abierta de valuación o
+de *breakage* **dentro de los ~12 meses** siguientes, porque el insumo pasa a ser público. Hoy no
+existe ninguna.
+
+**El falsificador, y es la mitad que importa:** si cualquiera de los dos se promulga y **doce meses
+después sigue sin haber** una herramienta abierta que calcule valor del punto o *breakage*, entonces
+el mecanismo del insumo es falso y lo que falta es otra cosa. **Tachar la sección 128 y conservar la
+130**, que es sólo instrumental.
+
+**Sub-predicción más fina, y se resuelve antes:** Corea ya publicó una razón de conversión —la KFTC
+aprobó la integración de millas Korean Air–Asiana con **1:1 para millas voladas y 0,82 para millas de
+tarjeta y socios**, y asientos premio mínimos bajo monitoreo **hasta 2036**—. Eso es un insumo
+público y una condición aritmética verificable. Por el mecanismo de la 128, **la primera herramienta
+abierta del lado emisor debería aparecer en Corea**, no en Estados Unidos ni en Europa. Si aparece
+primero en otra región, el mecanismo del insumo público está mal especificado.
