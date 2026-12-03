@@ -1367,3 +1367,82 @@ exige: el **cronograma de ingreso diferido por millas emitidas y no canjeadas**,
 LoyaltyOS sabe cuántos puntos hay y no sabe cuánto valen; craveup sabe **clasificar** el pasivo y no
 calcularlo. Tercera industria en que esta flota encuentra la misma forma: **la contabilidad está, el
 objeto del vertical está, y el puente entre los dos no está escrito.**
+
+## Plano del animal vivo — el vertical sí modela al animal, pero como **carga**, y el puente no está escrito (2026-12-03, pasada 28)
+
+Aquí hay que corregir una afirmación que yo mismo hice en `agents/top.md` de esta pasada, porque
+medida sobre otro conjunto de repos resulta parcial: **`IATA LAR` aparece 0 de 8 veces entre los
+repos de viaje con mascota, pero la plataforma de carga aérea abierta SÍ la nombra como
+especificación.** El estándar operativo del sector es conocido en el lado **flete** y desconocido en
+el lado **pasajero**. Ésa es la forma real del plano.
+
+| Plataforma | Repo | Licencia (leída en bytes) | ★ | `pushed_at` | Ficheros | Qué modela del animal vivo |
+|---|---|---|---|---|---|---|
+| **SkyCargo OSS** | [muneeb-io/skycargo-oss](https://github.com/muneeb-io/skycargo-oss) | **MIT**, 1.338 B `6412bc24728d` (GitHub dice NOASSERTION — ver modo 19) | 4★ | **2026-12-03** | 539 | **El único que modela al animal como carga regulada.** `AVI: 'Live Animals'`, `LA: 'Live animals service'`, `spec: 'IATA Live Animals Regulations'`, `TACT Rules 3.7.2 — live animals (AVI)`, y **NOTOC como entidad de primera clase en el esquema** |
+| CargoFlow | [Bouyagui-diakite/CargoFlow](https://github.com/Bouyagui-diakite/CargoFlow) | **sin fichero de licencia** | 0★ | 2026-11-01 | 148 | AWB, DGR IATA, NOTOC (20 ficheros), «Live Animals» en 1 fichero. Sin licencia ⇒ no utilizable |
+| ita-web-frontend | [M5Csoftware/ita-web-frontend](https://github.com/M5Csoftware/ita-web-frontend) | **sin fichero de licencia** | 0★ | 2026-11-17 | 57 | Interfaz de AWB/MAWB alineada a Resolución 600b y e-AWB Cargo-IMP/XML; «Live Animals» en 3 ficheros |
+| air-cargo-lms | [anirudhatalmale6-alt/air-cargo-lms](https://github.com/anirudhatalmale6-alt/air-cargo-lms) | **sin fichero de licencia** | 0★ | 2026-10-05 | 128 | AWB, cargos, tracking de transportista. **Cero referencias al animal vivo** |
+
+### ★ Modo de fallo de licencia 19.º, y por primera vez el badge se equivoca **en contra** del repo
+
+`muneeb-io/skycargo-oss` es **MIT canónica e intacta** —leída completa, 1.338 B,
+sha256 `6412bc24728d`— y GitHub la reporta **`NOASSERTION`**. La causa está en el propio fichero:
+debajo de un `---`, después del texto MIT completo, el autor añadió
+
+> `Third-party notice: IATA standards references (AWB, C-IMP, SSIM, DGR, TACT) are the property of`
+> `IATA. This project implements the underlying logic in good faith for interoperability and`
+> `education only, and is not endorsed by or affiliated with IATA.`
+
+Eso **no toca la concesión**: no añade condiciones, no limita el campo de uso, no reclama nada sobre
+el software. Es un *disclaimer* de marcas de terceros. Pero basta para que el detector deje de
+reconocer la plantilla y devuelva `NOASSERTION`.
+
+**Los dieciocho modos anteriores de esta flota describían badges que prometían más de lo que la
+licencia concedía. Éste es el primero que promete menos.** La lectura correcta de `NOASSERTION` no es
+«sin licencia» ni «licencia dudosa»: es **«el detector se rindió»**. Y aquí rendirse le costó el
+badge a la única plataforma permisiva del plano. Regla práctica: **`NOASSERTION` obliga a leer; no
+autoriza a descartar.** Es la mitad que faltaba del modo 10 (databricks, permisivo en apariencia y
+vacío en sustancia): el error de medida va en los dos sentidos.
+
+### El puente que nadie escribió, por cuarta vez en esta KB — y por primera vez con las dos orillas permisivas
+
+Grep cruzado, sensible a mayúsculas, sin *lockfiles* ni binarios:
+
+| | SkyCargo OSS (MIT, carga) | PetWaymark (Apache-2.0, documento) |
+|---|---|---|
+| `AVI` / `NOTOC` / `TACT` / `AWB` | **sí** — `NOTOC` es modelo Prisma (`notocs Notoc[]`, `document String // rendered NOTOC text`) | **cero** |
+| `rabies` / `microchip` / `vaccinat` / `health certificate` | **cero ficheros** | **sí** — reglas tipadas con `effective_from` |
+| `2026/131` / `576/2013` / `2016/429` / `Part 235` | **cero ficheros** | `2026/131` ×15, `2026/705` ×2 |
+
+**Son dos mitades exactas del mismo problema y no se conocen.** SkyCargo sabe **mover** al animal y
+no sabe si **puede entrar**; PetWaymark sabe si puede entrar y no sabe **cómo se despacha**. El
+documento que une las dos mitades —el certificado veterinario que viaja con el AWB y el NOTOC que
+avisa al comandante de que hay un animal a bordo— no existe en ningún repo medido.
+
+Y lo que lo vuelve el hueco más construible que esta KB ha encontrado: **las dos orillas son
+permisivas** (MIT y Apache-2.0). En el plano del pasivo de fidelización (pasada 27) y en los dos de
+retail que encontraron esta misma forma, al menos una orilla era copyleft, sin licencia o propietaria.
+Aquí no: **el puente se puede escribir y publicar.** El cuello de botella es el único eslabón
+copyleft, la lectura del microchip (ver `repos/foundations.md`), y se resuelve aislándolo como proceso.
+
+### ★ Tres homónimos de software para el término exacto del plano, en un solo repo
+
+`quarantine` da 9 ficheros en SkyCargo OSS y **ninguno es cuarentena animal**:
+
+1. **estado de stock de AWB** — `QUARANTINED: "b-red"`, y «Allocate, quarantine and watch utilization»
+   sobre rangos de numeración estilo CASS;
+2. **informes de cobertura de test** — `"quarantine": {"executed_lines": [], ...}`;
+3. **cola de descarte del gateway EDI** — «only-once, idempotency, exponential backoff, quarantine».
+
+Y su único hit de `CDC` es `"sha512-fMVUDUEx0/uIEDM0Mz3dHznCCDCeIophYb1QG..."`: **base64 en un
+lockfile**, exactamente el fallo que esta misma pasada acababa de documentar en `repos/trending.md`.
+La predicción se cumplió dentro de la propia pasada. Es la tercera vez en esta KB que el homónimo
+cae sobre *el término técnico del plano* (`breakage` en la 27, `tenan` en retail): cuando el plano se
+llama como un concepto de ingeniería, **el conteo no sirve y hay que leer**.
+
+### Slug muerto descrito **con licencia** por un resumen de búsqueda — 9.º de la flota
+
+`GroupMaria/ACSMS` fue descrito como «Air Cargo Shipping Management System» y **con licencia
+GPL-2.0** —el único de su lista con licencia declarada— y **da 404 en `git ls-remote`**. Se publica
+como código en línea y nunca como enlace. Noveno caso de la flota y el patrón no se agota: **el
+resumen de búsqueda inventa el campo que más confianza transmite, la licencia.**

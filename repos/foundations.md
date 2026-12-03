@@ -2769,3 +2769,93 @@ aerolínea no se licencia.** Cuatro de cuatro raspadores sin licencia frente a c
 de puntos con licencia permisiva. La hipótesis más simple —y queda como falsificable— es que el autor
 que raspa sabe que opera contra los términos de servicio del operador y no quiere invitar a nadie a
 reutilizarlo.
+
+## Plano del animal vivo — la capa de identificación existe, está viva, y **no se puede usar** (2026-12-03, pasada 28)
+
+La capa fundacional de este plano no es AI ni reservas: es **leer el microchip**. El identificador de
+una mascota es un transpondedor ISO 11784 (estructura del código) / ISO 11785 (activación y
+transferencia), en la práctica FDX-B a 134,2 kHz. Sin esa lectura no hay identidad del animal y, por
+tanto, no hay certificado válido. Seis repos medidos, existencia por `git ls-remote`, estrellas por
+`search/repositories`, **licencia leída del fichero en bytes + sha256**:
+
+| Repo | Licencia (leída, no el badge) | ★ / forks | `pushed_at` | Último commit | Ficheros | Qué aporta | ¿Usable por un estudio? |
+|---|---|---|---|---|---|---|---|
+| [AdamLaurie/RFIDIOt](https://github.com/AdamLaurie/RFIDIOt) | **Ningún fichero de licencia en todo el árbol.** GPL-2.0-or-later **en las cabeceras de 51 de 61 `.py`**, y **condicionada a uso no comercial** | **1.138★ / 242f** | 2026-10-25 | 2026-10-25 | 115 | La caja de herramientas RFID más citada del sector; lee dispositivos ISO 11784/5 | **NO.** Ver el modo de fallo 17 abajo |
+| [decrazyo/fdxb](https://github.com/decrazyo/fdxb) | **GPL-3.0**, 35.149 B `3972dc9744f6` | 130★ / 12f | 2026-10-12 | 2026-10-11 | 18 | Lector FDX-B en Arduino con componentes discretos. **El único decodificador FDX-B mantenido en 2026** | **No sin copyleft.** Es el mejor del plano y es GPL-3.0 |
+| [s60sc/ESP32_RFID_Reader](https://github.com/s60sc/ESP32_RFID_Reader) | **AGPL-3.0**, 34.523 B `8486a10c4393` | 105★ / 18f | 2026-01-17 | 2026-01-17 | 19 | Decodifica FDX-B de mascotas (UK/UE) y EM4100 a 125 kHz en ESP32 | **NO para SaaS.** AGPL dispara divulgación por uso en red |
+| [Minorplanets76/Open-Tag-Reader](https://github.com/Minorplanets76/Open-Tag-Reader) | **GPL-3.0**, 35.149 B `3972dc9744f6` — **byte-idéntica a fdxb** | 4★ / 1f | 2025-11-27 | 2025-11-28 | 2.337 | Lector eID nacido de la obligatoriedad de crotales en ovinos de NSW, Australia | No sin copyleft |
+| [reibuehl/AnimalRFIDTagReader](https://github.com/reibuehl/AnimalRFIDTagReader) | **Sin fichero de licencia** | 15★ / 5f | 2021-02-21 | 2021-02-21 | 7 | Lector ISO 11784/11785 a 134,2 kHz para ESP32 | No. Y 5 años sin commits |
+| [ApertureLabsLtd/RFIDler](https://github.com/ApertureLabsLtd/RFIDler) | **Tabla de ruteo a tres licencias distintas**, COPYING 776 B `bc0eeaa9b602` (ver modo 18) | sin estrellas publicables (422) | — (422) | 2024-09-22 | 234 | Lector/escritor/emulador de hardware abierto que cubre ISO 11784/5 | **Sólo las herramientas Windows.** El hardware es **NonCommercial** |
+
+**El resultado es categórico y decide la arquitectura: de seis repos de la capa de identificación,
+cero son permisivos.** Dos GPL-3.0, uno AGPL-3.0, dos sin licencia, uno partido en tres licencias de
+las cuales la del hardware excluye el uso comercial. **La capa que convierte un animal en un
+identificador no se puede incorporar a un entregable propietario.** Consecuencia de diseño, no de
+opinión: el lector de microchip se trata como **dispositivo externo con interfaz de proceso**
+(servicio separado, frontera de proceso, datos por stdout/HTTP), nunca como librería enlazada. Es el
+mismo patrón al que obligó `openrouteservice` (LGPL-3.0) en el plano de accesibilidad de esta KB, y
+aquí es más estricto porque hay AGPL en la mesa.
+
+### ★ Ancla de hash para GPL-3.0, y la flota sólo tenía anclas de Apache
+
+`decrazyo/fdxb` y `Minorplanets76/Open-Tag-Reader` son dos proyectos sin relación, de dos autores, en
+dos continentes, y sus ficheros LICENSE son **byte-idénticos**: 35.149 B, sha256 `3972dc9744f6`.
+Queda asentado como **GPL-3.0 canónica**. La flota llevaba cuatro clases de tamaño de Apache
+registradas y ninguna de GPL; ahora hay una, y verificada por duplicado independiente.
+
+### ★★★ Modo de fallo de licencia 17.º: **la licencia que sólo vive en las cabeceras — y que es PEOR que ausente**
+
+`AdamLaurie/RFIDIOt`, 1.138★, descrito por Wikipedia como «open source tools»:
+
+- GitHub reporta `spdx = null`.
+- Mi matcher de licencia de raíz **tolerante a sufijos** —el que la pasada 23 de retail corrigió—
+  reporta **NINGUNA LICENCIA**, y es cierto: no hay fichero de licencia *en ninguna parte del árbol*
+  (`ls-files | grep -iE 'licen[cs]e|copying|gpl|notice'` → vacío).
+- La concesión real está en la cabecera de **51 de 61 ficheros `.py`**, y dice literalmente:
+
+> `This code is copyright (c) Adam Laurie, 2006, All rights reserved.`
+> `For non-commercial use only, the following terms apply - for all other`
+> `uses, please contact the author:`
+> `   This code is free software; you can redistribute it and/or modify`
+> `   it under the terms of the GNU General Public License as published by`
+> `   the Free Software Foundation; either version 2 of the License, or`
+> `   (at your option) any later version.`
+
+**Eso no es GPL-2.0.** La GPL prohíbe expresamente añadir restricciones de campo de uso; aquí el
+texto de la GPL está **envuelto en una precondición de no comercialidad**. Para un encargo de cliente
+el repo es inutilizable, y **la única manera de saberlo es abrir una cabecera**.
+
+Es el **inverso exacto** de la pasada 23 de retail: allí un repo estaba *plenamente licenciado en la
+raíz* y se puntuó sin licencia **por el nombre del fichero** (`LICENSE-2.0.txt`); aquí está
+*licenciado en las cabeceras* y se puntúa sin licencia **porque el fichero no existe**. Y es el
+inverso del modo 10 (databricks): allí la licencia *se leía permisiva y no concedía nada*; aquí *se
+lee como ausente y lo que concede excluye al cliente*.
+
+**Corrección al detector, y es obligatoria para toda la flota:** antes de declarar un repo «sin
+licencia», **greppear cabeceras de fichero** (`GNU General Public|Apache License|MIT License|BSD|
+SPDX-License-Identifier`) y **leer la frase que rodea el hit**, porque la restricción de campo de uso
+viaja *delante* de la concesión. Un repo sin fichero de licencia no es un repo sin términos.
+
+### ★★★ Modo de fallo de licencia 18.º: **el fichero de licencia como tabla de ruteo — a tres licencias incompatibles, con las rutas mal escritas**
+
+`ApertureLabsLtd/RFIDler`: su `COPYING` de raíz (776 B `bc0eeaa9b602`) **no concede nada**. Dice
+«The different contributions to RFIDler are collected here but licensed differently» y enruta a tres
+licencias distintas, verificadas por mí en el árbol:
+
+| Componente | Fichero real en el árbol | Licencia leída | Para un entregable |
+|---|---|---|---|
+| Firmware | `firmware/Pic32/COPYING`, 28.256 B `54d1bfb05bfd` | Licencia **basada en la de nmap** («This licence is based on the nmap licence»), con lenguaje NonCommercial presente | **No** |
+| Hardware | `Hardware/Pic32/COPYING.txt`, 356 B `8f97183b5ffa` | **CC BY-NC-SA 4.0**, explícito | **No — NonCommercial** |
+| Herramientas Windows | `windows-src/COPYING.txt`, 1.926 B `cbfaf0744bac` | BSD 2-Clause por el COPYING de raíz; el fichero enumera proyectos | Sí, sólo esta parte |
+
+Y dos agravantes medidos: **las tres rutas que el COPYING publica están mal escritas** —dice
+`RFIDler/hardware/Pic32/COPYING.txt` cuando el árbol tiene `Hardware/Pic32/COPYING.txt`, y
+`RFIDler/firmware/COPYING` cuando es `firmware/Pic32/COPYING`—, y las tres URLs que publica
+**devuelven 403**, porque además les falta el `/blob/<rama>/` de GitHub. Y el propio fichero cierra
+con un *upsell*: «If you are interested in commercial licencing of this work please contact sales at
+aperturelabs.com».
+
+Es **estrictamente peor que el modo 12 de retail** (incorporación por referencia): allí el puntero
+iba a un texto canónico que resuelve; aquí va a rutas equivocadas, y una de las tres licencias de
+destino excluye el uso comercial. **Un fichero de licencia de raíz puede ser un índice, y un índice
+puede estar roto: hay que resolver cada componente contra el árbol, no contra el puntero.**

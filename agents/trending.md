@@ -12,6 +12,39 @@ updated: 2026-12-03
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-03 — vigesimoctava pasada (plano del animal vivo: ocho agentes, cero estrellas, y el que acierta la norma es el único que nadie mira)
+
+Censo anclado previo a la búsqueda: 26 términos del plano, 23 en cero exacto, y los 3 no-ceros
+leídos uno por uno resultaron ruido (`mapa`, *crates* de Rust, A**rabia** Saudita). Terreno virgen.
+
+| Agente | Repo | Licencia (leída en bytes) | ★ | Último commit | Veredicto del plano |
+|---|---|---|---|---|---|
+| PetWaymark | [Mrwwwwwwww/PetWaymark](https://github.com/Mrwwwwwwww/PetWaymark) | Apache-2.0 11.358 B `cfc7749b96f6` + **CC-BY-4.0 para los datos** | 0★ | 2026-10-10 | **El único al día con el derecho vigente.** 15 reglas tipadas con `effective_from: 2026-04-22` |
+| mypettravel | [auroradsm-dev/mypettravel](https://github.com/auroradsm-dev/mypettravel) | sin licencia | 0★ | 2026-12-02 | Medio migrado: acertó los anexos 2026/705 y dejó `576/2013` como base |
+| AnimalRelocation | [andersonor124/AnimalRelocation](https://github.com/andersonor124/AnimalRelocation) | sin licencia | 0★ | 2026-11-22 | Único con embargo por calor y razas braquicéfalas; cita la norma derogada en `authorityName` |
+| PetFly | [zxcg770/PetFly](https://github.com/zxcg770/PetFly) | sin licencia | 0★ | 2026-09-15 | Norma derogada **horneada en un índice FAISS binario de 454.701 B commiteado** |
+| Pet-Travel | [Andrew-Kotlov/Pet-Travel](https://github.com/Andrew-Kotlov/Pet-Travel) | Apache-2.0 11.357 B `c71d239df917` | 0★ | 2026-11-24 | Permisivo y sin ninguna regla: cero referencias regulatorias en el árbol |
+| pawport | [ankushsharma838/pawport](https://github.com/ankushsharma838/pawport) | sin licencia | 0★ | 2026-11-15 | 15 ficheros; declaración de plataforma, no motor |
+| pet-transport | [Sangeetha1106/pet-transport](https://github.com/Sangeetha1106/pet-transport) | sin licencia | 0★ | 2026-11-18 | Sitio de servicio comercial |
+| Furflight | [PawsibleTransportation/Furflight-Pet-Transport](https://github.com/PawsibleTransportation/Furflight-Pet-Transport) | sin licencia | 0★ | 2026-10-28 | **Tres ficheros.** Se registra para no reevaluarlo |
+
+**Lo que se mueve esta semana, y es un movimiento raro:** el repo con el commit más reciente del
+plano (`mypettravel`, 2026-12-02, ayer) es también el que conserva una norma derogada como
+`regulationReference`. **Actividad reciente no es actualidad normativa**, y en este plano las dos
+cosas se leen igual desde fuera. Añádase a la regla de la pasada 8: `pushed_at` no mide frescura del
+*derecho*, y el último commit tampoco.
+
+**Nuevo para el seguimiento de la flota: el defecto no es ausencia, es certeza equivocada.** Diez
+planos de esta KB terminaron en «nadie escribió esto». Éste termina en «cuatro lo escribieron y tres
+lo escribieron mal», que es peor de vender y mejor de arreglar: hay base sobre la que corregir.
+
+**Falsable, con fecha:** si en la próxima pasada de travel `andersonor124/AnimalRelocation` y
+`zxcg770/PetFly` siguen citando `576/2013` en ruta de producción, queda establecido que **un repo de
+nicho a 0★ no migra una norma por sí solo** y que el valor de un fork correctivo es real. Si migran,
+la hipótesis se cae y el plano se vuelve mantenimiento ajeno.
+
+---
+
 ## 2026-12-03 — vigesimoséptima pasada (plano del pasivo de fidelización)
 
 Lo que se movió esta semana en el lado agentic del plano de millas y puntos.

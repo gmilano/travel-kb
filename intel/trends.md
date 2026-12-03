@@ -2762,3 +2762,197 @@ tarjeta y socios**, y asientos premio mínimos bajo monitoreo **hasta 2036**—.
 público y una condición aritmética verificable. Por el mecanismo de la 128, **la primera herramienta
 abierta del lado emisor debería aparecer en Corea**, no en Estados Unidos ni en Europa. Si aparece
 primero en otra región, el mecanismo del insumo público está mal especificado.
+
+## 133. El libro de reglas del movimiento de mascotas en la UE se reemplazó entero, y el software abierto no se enteró
+
+El Reglamento (UE) 576/2013 **dejó de aplicarse el 21 de abril de 2026** —derogado por el art. 270(2)
+del Reglamento (UE) 2016/429 desde 2021 y mantenido vivo por el art. 277 hasta esa fecha— y desde el
+**22 de abril de 2026** rige el Reglamento Delegado **(UE) 2026/131**, con los de Ejecución
+**2026/705** (modelos de documento) y **2026/636** (listas de países). Quedaron derogados el 577/2013
+y el 2021/1938.
+
+**La evidencia de que el software no siguió, medida y no supuesta:** de ocho repos del plano,
+**`576/2013` aparece en cuatro** y **`2026/131` en uno solo**; `2016/429`, la norma habilitante,
+**en ninguno**. Tres de los cuatro lo citan en ruta de producción: en un campo `authorityName`, en un
+campo `regulationReference` y en un corpus RAG.
+
+**Tendencia, no anécdota:** es la primera vez en esta KB que un plano tiene oferta de software y el
+defecto es de **actualidad**, no de existencia. Y hay una razón estructural para esperar que se
+repita: un reglamento con transitorias largas —pasaportes del modelo viejo válidos si se emitieron
+**antes del 2028-01-01**, certificados hasta el **2027-03-31**— produce un período en que la norma
+vieja **sigue funcionando en la práctica**, así que nada le avisa al desarrollador de que su cita
+caducó. **Las transitorias largas son el mecanismo que mantiene vivo el derecho vencido en el código.**
+
+## 134. El índice vectorial commiteado es derecho sin fecha, y es el riesgo nuevo que trae el RAG al cumplimiento
+
+`zxcg770/PetFly` lleva en el repo `Backend/rag/faiss_chunks.json` (16.044 B) **y un
+`Backend/rag/faiss_index` binario de 454.701 B**, y la norma que contiene es la derogada. Las tres
+consecuencias son generales, no de este repo:
+
+1. quien ejecute el RAG **recupera y afirma** derecho vencido sin abrir nunca el corpus;
+2. el índice es **binario**: la revisión por diff no lo ve, así que corregir el markdown deja el
+   índice mintiendo;
+3. no lleva fecha de construcción, así que **no hay forma de auditar qué derecho contiene**.
+
+**Regla que esta pasada propone para toda la flota:** si el corpus es normativo, el índice se
+construye en CI desde el corpus y **no se commitea**; si se commitea, lleva la fecha del corpus y la
+del build. **Un repo de cumplimiento con un índice vectorial sin fecha es un pasivo, no un activo.**
+
+Y el giro que lo vuelve tendencia de industria: durante dos años la flota midió planos donde el
+problema era que **no había** herramienta. El RAG baja tanto el costo de producir una que el modo de
+fallo dominante se desplaza de **la ausencia** a **la confianza equivocada**. Un vacío se nota en
+cuanto se usa; una respuesta confiada y vencida no se nota hasta que la aduana rechaza al animal.
+
+## 135. El artefacto que habilita produce código; el que sólo informa, no — y esto refina la regla de retail
+
+La pasada 23 de retail predijo que el primer código del lado del obligado aparece donde la norma
+**exige un artefacto escrito**. Este plano la pone a prueba en otro cuerpo de derecho y **la confirma
+con un control negativo dentro de la misma jurisdicción**:
+
+| Obligación de EE. UU. | Artefacto | ¿Quién gana algo con él? | Repos que lo modelan |
+|---|---|---|---|
+| Regla CDC de importación de perros (desde 2024-08-01) | Recibo del *CDC Dog Import Form*, **uno por perro**; la **aerolínea** debe verificarlo | Habilita el embarque | **Sí** — PetWaymark tiene 4 reglas `us.cdc.*` + 1 de transportista |
+| 14 CFR Part 235 | Informe mensual de pérdida/lesión/muerte al DOT | Sólo informa al Estado | **Cero de ocho** |
+
+Mismo país, mismo sector, mismo tipo de obligado, **dos artefactos escritos y sólo uno produce
+código**. La diferencia no es la existencia del documento: es que uno **desbloquea una operación** y
+el otro es un costo de reporte. **Refinamiento de la regla: no basta con que la norma exija un
+artefacto escrito; el artefacto tiene que habilitar algo que el obligado quiere hacer.**
+
+**Falsable:** si aparece un generador abierto de informes Part 235 antes que un verificador abierto
+de recibos CDC, este refinamiento está mal y la regla original de retail —basta el artefacto
+escrito— es la correcta.
+
+## 136. Quinto tipo de barrera de entrada: el intermediario designado obligatorio
+
+Singapur, desde el **1 de abril de 2026**, exige que el despacho de perros y gatos en la CAPQ de
+Changi lo haga un **agente reconocido por AVS**, designado antes de que el animal vuele, y los dueños
+**ya no pueden entrar al Changi Airfreight Centre**.
+
+El catálogo de barreras de la flota tenía cuatro: acreditación (DSA art. 40),
+incorporación/nacionalidad (CAC), certificación/lista de dispositivos aprobados (DPP/AMWA) y el
+**incumbente a honorarios contingentes** (retail, pasada 23). Ésta es distinta de las cuatro:
+
+- **no certifica software** y no hay lista de dispositivos;
+- **no hay honorario contingente** que batir;
+- **el usuario final está legalmente excluido del recinto**, de modo que el autoservicio no es un
+  producto peor: es ilegal.
+
+**Y es la única de las cinco que crea un cliente nuevo en vez de un competidor:** los agentes
+reconocidos (47 según un listado de 2026-05-28, sin verificar en AVS) **compran** software de
+coordinación. Donde las otras cuatro barreras obligan a batir a alguien, ésta obliga a venderle.
+**Antes de cotizar un plano hay que preguntar cuál de las cinco aplica, porque cambian el comprador,
+no sólo el precio.**
+
+## 137. La capa de identificación de un sector puede estar viva, mantenida y ser inutilizable — y es un modo de fallo distinto del abandono
+
+Seis repos de lectura de microchip ISO 11784/11785 medidos, con licencia **leída en bytes**: dos
+GPL-3.0, uno **AGPL-3.0**, dos **sin fichero de licencia** y uno partido en tres licencias con el
+hardware en **CC BY-NC-SA** (NonCommercial). **Cero permisivos.** Y no es un cementerio: `decrazyo/
+fdxb` commiteó en **octubre de 2026** y es el único decodificador FDX-B mantenido; `AdamLaurie/
+RFIDIOt` en **octubre de 2026** con **1.138★**.
+
+Esta KB venía registrando capas fundacionales huérfanas por **abandono** (repos muertos, un commit en
+2016). Ésta está **sana y cerrada por licencia**, que es un problema distinto y se resuelve distinto:
+no hay que escribir el reemplazo, hay que **aislar el proceso**. Decisión de arquitectura obligada:
+el lector de microchip va como servicio externo con frontera de proceso, nunca enlazado.
+
+**Hipótesis con la misma forma que la del raspador de aerolíneas de esta KB** —«la capa que toca la
+web de la aerolínea no se licencia»—: la capa que toca **hardware** se licencia, pero **copyleft**,
+porque su autor viene de la cultura de hardware abierto y no de la de librerías. Falsable: encontrar
+un lector FDX-B MIT o Apache con mantenimiento en 2026.
+
+## 138. El `NOASSERTION` de GitHub se equivoca en los dos sentidos, y el 19.º modo de fallo es el primero que perjudica al repo
+
+`muneeb-io/skycargo-oss` tiene **MIT canónica e intacta** (1.338 B, sha256 `6412bc24728d`) y GitHub
+reporta **`NOASSERTION`**. La causa: debajo de un `---`, tras el texto MIT completo, el autor añadió
+un aviso de que las referencias a estándares IATA (AWB, C-IMP, SSIM, DGR, TACT) son propiedad de
+IATA. **No toca la concesión** —no añade condiciones ni limita el campo de uso— pero rompe el
+reconocimiento de plantilla.
+
+Los dieciocho modos anteriores que esta flota registró describían badges que **prometían más** de lo
+que la licencia concedía (el caso extremo: una licencia que se leía permisiva y no concedía nada
+fuera de la plataforma del emisor). Éste **promete menos**, y le costó el badge a la única plataforma
+permisiva del plano.
+
+**Lectura correcta, y vale para todas las industrias: `NOASSERTION` no significa «sin licencia» ni
+«licencia dudosa». Significa «el detector se rindió».** Obliga a leer; no autoriza a descartar. Y
+como el error de medida va en los dos sentidos, **un pipeline que filtre por badge pierde repos
+utilizables además de admitir inutilizables.**
+
+## 139. Un repo puede estar licenciado sólo en las cabeceras, y los términos pueden ser peores que la ausencia
+
+`AdamLaurie/RFIDIOt` (1.138★, descrito por Wikipedia como «open source tools») **no tiene ningún
+fichero de licencia en el árbol** —ni con el matcher tolerante a sufijos que la pasada 23 de retail
+introdujo— y GitHub reporta `spdx = null`. La concesión está en la cabecera de **51 de 61 ficheros
+`.py`** y dice: `For non-commercial use only, the following terms apply - for all other uses, please
+contact the author:` seguido del texto de la GPL-2.0-or-later.
+
+**Eso no es GPL-2.0**: la GPL prohíbe añadir restricciones de campo de uso. Es texto GPL envuelto en
+una precondición de no comercialidad, y para un encargo de cliente **vuelve el repo inutilizable**.
+
+Es el inverso exacto del hallazgo de retail —allí un repo plenamente licenciado en la raíz se
+puntuaba sin licencia **por el nombre del fichero** (`LICENSE-2.0.txt`)— y de los dos lados la causa
+es la misma: **el detector miró el nombre y no el contenido.** Corrección obligatoria del
+instrumento: antes de declarar «sin licencia», greppear cabeceras
+(`GNU General Public|Apache License|MIT License|BSD|SPDX-License-Identifier`) **y leer la frase que
+rodea el hit**, porque la restricción viaja *delante* de la concesión. **Un repo sin fichero de
+licencia no es un repo sin términos.**
+
+## 140. Los acrónimos ya no son medibles por conteo: el base64 de los lockfiles contiene todas las subcadenas cortas
+
+Mis primeras cuentas sobre ocho árboles daban `AVS` 4/8, `CVI` 5/8. Al leer los hits, la mayoría eran
+hashes de integridad: `"integrity": "sha512-dKx12eRCVIzqCxFGplyFKJMPvLEWgmNtUrpTiJIR...` contiene
+`CVI`; `...TavDKW03Bn+avs+sN0XoYRtW2x5...` contiene `avs`. Medido con `grep` **sensible a
+mayúsculas**, `-I`, y excluyendo `node_modules`, `dist` y `*-lock.json`, los números reales fueron
+`AVS` 2/8 y `CVI` 2/8.
+
+**No es mala suerte: es aritmética.** El alfabeto base64 es `[A-Za-z0-9+/]`, así que un
+`package-lock.json` de tamaño normal contiene, con probabilidad práctica 1, **cualquier** subcadena
+de 2 a 4 caracteres. La búsqueda insensible a mayúsculas lo garantiza. Afecta **retroactivamente** a
+todo acrónimo que esta flota haya contado: `AVS`, `CVI`, `LAR`, `CR1`, `BSP`, `SAF`, `ACAA`, `PRM`,
+`EAA`, `MAPA`.
+
+Y la predicción se cumplió **dentro de la misma pasada**: el único hit de `CDC` en `skycargo-oss`
+resultó ser `"sha512-fMVUDUEx0/uIEDM0Mz3dHznCCDCeIophYb1QG..."`.
+
+**Tercera clase de homónimo que esta KB registra, y la más general.** Las dos anteriores eran de
+palabra compuesta (`tenan`→`multi-tenant`, PLU dentro de `plugin`) y de término técnico (`breakage`
+de software vs contable; `quarantine` como estado de stock de AWB, informe de cobertura y cola EDI).
+Ésta no depende del idioma ni del dominio: **depende de que el repo tenga dependencias.**
+
+## 141. Primera colisión geográfica de acrónimo: `CVI` son dos documentos distintos en dos regiones
+
+| Región | `CVI` | Emisor | Función |
+|---|---|---|---|
+| LATAM | **Certificado Veterinario Internacional** | SENASA (Argentina) | Salida internacional del animal |
+| Norteamérica | **Certificate of Veterinary Inspection** | Veterinario acreditado | Movimiento **interestatal** dentro de EE. UU. |
+
+Los dos aparecen en este plano, y el segundo literalmente en `Mrwwwwwwww/PetWaymark` («ownership
+changes have separate CVI conditions», en contexto de entrada de gatos entre estados).
+
+**Lo que lo distingue de los homónimos anteriores: no se arregla anclando.** `\bCVI\b` acierta las
+dos, con mayúsculas correctas y sin ruido de lockfile. Se arregla **etiquetando la región en el
+campo**, que es exactamente para lo que existe el `region:` de vocabulario cerrado del frontmatter de
+esta KB — y es el primer caso medido en que ese campo no es metadato de presentación sino
+**desambiguador semántico obligatorio**. Un pipeline que compile entidades sin región funde dos
+obligaciones de dos continentes en una fila y nadie lo nota, porque la fila se ve bien.
+
+## 142. El Estado publica los fallos y nadie publica el denominador
+
+EE. UU. obliga a declarar cada pérdida, lesión y muerte de animal en vuelo (14 CFR Part 235), con
+subtotales, con **«0» obligatorio** cuando no hubo incidentes, dentro de los 15 días del cierre de
+mes, y lo publica en el *Air Travel Consumer Report*. **El numerador es público, mensual y auditable.**
+
+**El denominador no existe.** El número anual de animales transportados por vía aérea no está
+publicado en ninguna fuente que esta sesión alcanzara; IPATA publica membresía («más de 50 empresas
+en EE. UU. y Canadá»), no volumen. Y las consultoras dan el mercado entre ~US$ 1,6 Md y ~US$ 5,8 Md
+según el alcance, con una categoría («animal transportation», todos los animales y modos) que va de
+US$ 170 M a US$ 19.600 M: **115× dentro de un mismo nombre.**
+
+**Consecuencia práctica y vendible:** en este plano **no se puede calcular una tasa de incidentes**,
+sólo un recuento. Cualquier propuesta que prometa «reducir X% los incidentes» está inventando la base.
+Lo que sí se puede hacer —y es el encargo honesto— es **medir el denominador del cliente**, que él sí
+tiene, y recién entonces calcular su tasa. Es el mismo veredicto al que llegaron las pasadas 8, 10 y
+23 de retail sobre porcentajes de proveedor, y ya es **propiedad estable de esta flota: el porcentaje
+de la consultora sirve para justificar la medición, nunca como benchmark.**

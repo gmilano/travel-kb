@@ -11,6 +11,55 @@ updated: 2026-12-03
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-03 — vigesimoctava pasada (plano del animal vivo: la capa de identificación está viva, mantenida y es íntegramente copyleft; y dos modos nuevos de fallo de licencia, 17.º y 18.º)
+
+| Repo | Licencia (leída en bytes + sha256) | ★ | Último commit | Por qué está acá |
+|---|---|---|---|---|
+| [AdamLaurie/RFIDIOt](https://github.com/AdamLaurie/RFIDIOt) | **Sin fichero de licencia en todo el árbol**; GPL-2.0-or-later en cabeceras de 51/61 `.py`, **condicionada a uso no comercial** | **1.138★** | 2026-10-25 | El más estrellado del plano y el menos usable. Modo de fallo 17.º |
+| [decrazyo/fdxb](https://github.com/decrazyo/fdxb) | GPL-3.0, 35.149 B `3972dc9744f6` | 130★ | 2026-10-11 | **El único decodificador FDX-B mantenido en 2026** |
+| [s60sc/ESP32_RFID_Reader](https://github.com/s60sc/ESP32_RFID_Reader) | **AGPL-3.0**, 34.523 B `8486a10c4393` | 105★ | 2026-01-17 | AGPL en la capa de lectura: descarta SaaS |
+| [Minorplanets76/Open-Tag-Reader](https://github.com/Minorplanets76/Open-Tag-Reader) | GPL-3.0, 35.149 B `3972dc9744f6` — byte-idéntica a fdxb | 4★ | 2025-11-28 | Ancla de hash GPL-3.0 por duplicado independiente |
+| [reibuehl/AnimalRFIDTagReader](https://github.com/reibuehl/AnimalRFIDTagReader) | sin licencia | 15★ | 2021-02-21 | Lector ISO 11784/5; 5 años sin commits |
+| [ApertureLabsLtd/RFIDler](https://github.com/ApertureLabsLtd/RFIDler) | COPYING 776 B `bc0eeaa9b602` = **tabla de ruteo a 3 licencias**, una CC BY-NC-SA | 422 | 2024-09-22 | Modo de fallo 18.º |
+
+**Cero de seis permisivos.** Es el primer plano de esta KB cuya capa fundacional está *viva y
+mantenida* y aun así es inutilizable: el problema no es abandono, es licencia.
+
+### ★★★ Corrección de instrumento que invalida todo probe por acrónimo que la flota haya corrido
+
+Mis primeras cuentas daban `AVS` 4/8, `CVI` 5/8, `LAR` 1/8, `CR1` 1/8. **Al leer los hits, la mayoría
+eran hashes base64/sha512 dentro de *lockfiles* y blobs.** Prueba literal, de `zxcg770/PetFly`:
+
+```
+"integrity": "sha512-dKx12eRCVIzqCxFGplyFKJMPvLEWgmNtUrpTiJIR...
+```
+
+Ahí está `CVI`. Y en `PawsibleTransportation`: `...TavDKW03Bn+avs+sN0XoYRtW2x5LSEhh4...` → `avs`.
+
+Esto es **peor que el ruido de palabra compuesta** (`tenan`→`multi-tenant`, PLU dentro de `plugin`)
+por una razón estructural: el alfabeto base64 es `[A-Za-z0-9+/]`, así que **un `package-lock.json`
+contiene, con probabilidad práctica 1, toda subcadena de 2 a 4 letras que se te ocurra**. No es mala
+suerte: es aritmética. Y la búsqueda insensible a mayúsculas lo garantiza.
+
+**Afecta retroactivamente a acrónimos ya usados por esta flota**: `AVS`, `CVI`, `LAR`, `CR1`, `BSP`,
+`SAF`, `ACAA`, `PRM`, `EAA`, `MAPA`. **Receta obligatoria**: `grep` **sensible a mayúsculas**, con
+`-I` (salta binarios) y `--exclude-dir=node_modules --exclude-dir=dist --exclude=*-lock.json
+--exclude=*.lock --exclude=*.min.js`. Medido con esa receta, los números reales fueron `AVS` 2/8,
+`CVI` 2/8, `LAR` 1/8 — y el único hit sustantivo de `AVS` describe el régimen **anterior** a abril de
+2026.
+
+### eur-lex y transportation.gov: 11.ª pasada consecutiva sin lectura primaria, con un matiz que la flota no había separado
+
+`eur-lex.europa.eu` **y** `www.transportation.gov` dan `getaddrinfo ENOTFOUND` desde esta sesión
+(DNS verificado con `getent hosts`; `curl` → `http_code=000`). Hay que pedir que se habiliten en la
+configuración de red de la sesión. **El matiz nuevo:** el texto del Diario Oficial **sí me llegó,
+como cita verbatim dentro de resultados de búsqueda** (los considerandos de 2026/636 y las
+transitorias de 2026/705). Eso es **más fuerte que un resumen de sitio comercial y más débil que una
+lectura primaria**: no puedo verificar numeración de artículos ni ver qué rodea la cita. Queda como
+categoría propia: **texto primario por canal secundario**, y se etiqueta así en `intel/market.md`.
+
+---
+
 ## 2026-12-03 — vigesimoséptima pasada (plano del pasivo de fidelización)
 
 | Repo | Licencia (leída) | ★ | Ficheros | Último commit | Por qué aparece |

@@ -3867,3 +3867,206 @@ antes de que la ley exista.
 los programas de fidelización.** No hay autoridad sectorial aeronáutica que validar; el régimen es de
 consumo. Y mientras el Senado no vote, **rigen las reglas de cada programa**: esto se vende como
 preparación, no como cumplimiento.
+
+## Receta 86 — El puente entre el animal-carga y el animal-documento (la receta transversal, y la única con las dos orillas permisivas)
+
+**El problema que resuelve.** Dos repos cubren dos mitades exactas del mismo despacho y **no se
+conocen**: uno sabe mover al animal y no sabe si puede entrar; el otro sabe si puede entrar y no sabe
+cómo se despacha. Verificado por grep cruzado en los dos sentidos.
+
+**Piezas, con licencia leída en bytes:**
+
+| Pieza | Repo | Licencia | Qué aporta exactamente |
+|---|---|---|---|
+| Orilla carga | [muneeb-io/skycargo-oss](https://github.com/muneeb-io/skycargo-oss) | **MIT**, 1.338 B `6412bc24728d` (GitHub dice NOASSERTION) | `AVI: 'Live Animals'`, `LA: 'Live animals service'`, `spec: 'IATA Live Animals Regulations'`, y **`Notoc` como modelo Prisma** (`notocs Notoc[]`, `document String // rendered NOTOC text`) |
+| Orilla documento | [Mrwwwwwwww/PetWaymark](https://github.com/Mrwwwwwwww/PetWaymark) | **Apache-2.0** código 11.358 B `cfc7749b96f6` + **CC-BY-4.0** datos 989 B `f56cc4c667fe` | 15 reglas tipadas en `data/rules/` con `validity.effective_from` y `requirement.{field,operator,value,unit,anchor}` |
+| Lectura de microchip | [decrazyo/fdxb](https://github.com/decrazyo/fdxb) | **GPL-3.0**, 35.149 B `3972dc9744f6` | Decodificador FDX-B mantenido (commit 2026-10-11) |
+
+**Cómo se enchufa, en concreto:**
+
+1. **Punto de unión del dato.** En el esquema de SkyCargo, el AWB con `AVI` en *special handling*
+   pasa a exigir un campo nuevo: `regulatoryClearance` → `{ ruleset_id, ruleset_revision, verdict,
+   evaluated_at }`. No se mete la regla en el AWB: se mete **el veredicto y la versión de la regla
+   que lo produjo**, porque lo que hay que poder auditar después es *con qué derecho* se embarcó.
+2. **Evaluador.** Las reglas de PetWaymark son JSON declarativo (`operator: elapsed_at_least`,
+   `anchor: journey.entry_at`): el evaluador son ~200 líneas sobre los campos tipados, no un motor.
+   Se corre como servicio y se le pasa `{origin, destination, species, dates, events}`.
+3. **Disparador del NOTOC.** `AVI` en el AWB ya dispara NOTOC en SkyCargo. Se añade la condición
+   inversa: **si `regulatoryClearance.verdict != 'pass'`, el NOTOC no se emite y el embarque se
+   bloquea.** Ése es el control que hoy no existe en ninguno de los dos repos.
+4. **Frontera copyleft, obligatoria.** `fdxb` es GPL-3.0: se aísla como **proceso externo** que lee
+   el transpondedor y devuelve el identificador por stdout/HTTP. Nunca enlazado. El resto del
+   entregable queda MIT + Apache-2.0.
+
+**Qué NO prometer.** PetWaymark declara en su propio dato
+`"2026/131 and incorporated annexes unavailable/unreviewed; no enforcement."`: **los anexos
+incorporados del reglamento vigente no están modelados.** Hay que presupuestar lectura primaria con
+asesoría local para cerrarlos, y decirlo antes de firmar.
+
+## Receta 87 — Migración normativa fechada 576/2013 → 2026/131 (la receta de EMEA, y es remediación, no construcción)
+
+**El gatillo comercial, con fecha pública:** el Reglamento (UE) 576/2013 dejó de aplicarse el
+**21-04-2026**; desde el **22-04-2026** rigen el Delegado **(UE) 2026/131** y los de Ejecución
+**2026/705** (modelos de documento) y **2026/636** (listas de países); quedaron derogados el 577/2013
+y el 2021/1938. Transitorias: pasaportes del modelo viejo válidos si se emitieron **antes del
+2028-01-01**; certificados zoosanitarios **hasta el 2027-03-31**.
+
+**El diagnóstico se automatiza en una tarde**, y es el gancho de la propuesta:
+
+```bash
+# detector de derecho vencido en un ruleset — sensible a mayúsculas, sin lockfiles
+grep -rnE '576/2013|577/2013|2021/1938' . \
+  --exclude-dir=.git --exclude-dir=node_modules --exclude='*-lock.json' -I \
+  | grep -vE '^\./(docs|CHANGELOG)'      # una nota histórica NO es un defecto
+```
+
+**La segunda línea es la receta entera.** Sin ella el detector difama: medido sobre los cuatro repos
+que citan 576/2013, **uno lo tiene sólo en `docs/research/` y `docs/decisions/` y está correctamente
+migrado** (PetWaymark: `data/` cita `2026/131` ×15). **Hay que leer la ruta, no contar el fichero.**
+
+**Entregable, acotado y verificable:** el diff del ruleset, con `validity.effective_from:
+"2026-04-22"` en cada regla tocada y la transitoria modelada como regla propia
+(`effective_to` en los modelos viejos, no borrado). **Modelar la transitoria como regla y no como
+excepción en el código** es lo que permite que el 2027-03-31 y el 2028-01-01 caduquen solos.
+
+**Bases sobre las que correr:** `auroradsm-dev/mypettravel` (sin licencia ⇒ **hay que pedirla antes
+de tocar**; medio migrado: acertó 2026/705 y dejó 576/2013 de base) y
+`andersonor124/AnimalRelocation` (sin licencia; vencido en `data/countries.ts:63`, campo
+`authorityName`). **Con licencia sólo se puede partir de PetWaymark.**
+
+## Receta 88 — El preparador del aviso de 40 días del AQS japonés (la receta de APAC, y la apuesta de la pasada)
+
+**Por qué ésta y no otra.** Japón exige aviso previo al Animal Quarantine Service **con al menos 40
+días de antelación**, en la oficina del puerto de entrada previsto, y **un aviso con menos de 40 días
+no se acepta**. Es la única obligación de APAC que junta las dos propiedades que esta flota viene
+midiendo como productoras de código: **artefacto escrito obligatorio** + **consecuencia dura de
+rechazo**.
+
+**Wiring:**
+
+1. **Regla, en el esquema de PetWaymark** (es el formato que ya existe, no inventar otro):
+   `{ field: "events.aqs_notice_filed_at", operator: "elapsed_at_least", value: 40, unit: "day",
+   anchor: "journey.entry_at" }`, más la dependencia sobre el test de títulos: mínimo **6 meses desde
+   la extracción de sangre**, y el período de espera de 180 días durante el cual el aviso **sí** puede
+   presentarse.
+2. **Cronograma inverso.** Es la pieza que el cliente compra: dada la fecha de vuelo, **qué día vence
+   cada paso**. `auroradsm-dev/mypettravel` ya hace exactamente esto («rules engine turns vet,
+   document and airline requirements into a dated, dependency ordered timeline») y **no tiene
+   licencia**: pedirla, o reimplementar el ordenador topológico sobre PetWaymark (~150 líneas).
+3. **Restricción de puerto.** Los perros sólo entran por puertos/aeropuertos designados; los gatos no
+   tienen esa restricción. Es un filtro sobre la ruta **antes** de cotizar el vuelo, y hoy ningún
+   repo lo aplica.
+
+**Declarar por delante:** las fuentes **discrepan** sobre la lista de regiones designadas y sobre si
+los gatos requieren permiso de importación. Se vende el cronograma y la aritmética de fechas, **no la
+clasificación del país**, que exige confirmación con el AQS.
+
+**Y queda como predicción falsable de esta pasada:** si el próximo repo abierto del lado del obligado
+aparece para el mandato de agente de Singapur en vez de para este aviso japonés, el mecanismo del
+«artefacto escrito obligatorio» está mal especificado y el predictor correcto es la barrera del
+intermediario obligatorio.
+
+## Receta 89 — El corredor Argentina→Brasil con la regla de ruta que la operación humana olvida (la receta de LATAM)
+
+**Por qué es la más barata de las cuatro regiones:** el trámite **ya está digitalizado del lado
+argentino** —el **CVI digital** se tramita en el **Sistema de Mascotas** del SENASA para destino
+Brasil— y las condiciones son aritmética de fechas pura:
+
+| Condición | Valor | Cómo se expresa en el esquema de PetWaymark |
+|---|---|---|
+| Certificado de salud | emitido **dentro de los 10 días** previos | `operator: elapsed_at_most, value: 10, unit: day, anchor: journey.entry_at` |
+| Antirrábica, **primera** aplicación | **al menos 21 días** antes del viaje | `elapsed_at_least, 21, day`, rama `vaccination_branch: primary` |
+| Desparasitación interna y externa | **dentro de los 15 días** previos | `elapsed_at_most, 15, day` |
+| Microchip | ISO 11784/11785 | predicado de formato, no de fecha |
+
+**La regla que justifica el producto, y es de ruta, no de destino:** si el viaje **pasa por Uruguay,
+aunque sea en tránsito**, hay que tramitar el CVI **con Uruguay como destino**. Es exactamente el
+tipo de condición que un motor acierta siempre y una checklist humana olvida siempre — y es la que
+convierte la receta en venta, porque el costo del error es un animal rechazado en frontera.
+
+**Declarar por delante, sin adornos:** que el certificado deba usar el **modelo trilingüe oficial del
+MAPA** y que un certificado sin refrendo del SENASA sea **nulo ante el MAPA** proviene de **una guía
+comercial de terceros** y no aparece en las fuentes argentinas consultadas. **Verificar con el MAPA
+antes de venderlo como requisito.** Y `SENASA` da **0 de 8** repos en medición sensible a mayúsculas:
+esto no existe hoy en ningún repositorio abierto.
+
+## Patrón 31 — «El índice vectorial commiteado es derecho sin fecha»
+
+**Síntoma.** Un repo de cumplimiento con corpus RAG y un índice binario versionado. Medido:
+`zxcg770/PetFly` lleva `Backend/rag/faiss_chunks.json` (16.044 B) **y `Backend/rag/faiss_index`
+binario de 454.701 B**, y la norma que contiene **dejó de aplicarse el 21-04-2026**.
+
+**Por qué es peor que un markdown vencido.** (a) Se **recupera y se afirma** sin que nadie abra el
+corpus; (b) es **binario**, así que la revisión por diff no lo ve y corregir el markdown deja el
+índice mintiendo; (c) **no lleva fecha de build**, así que no se puede auditar qué derecho contiene.
+
+**Regla.** Si el corpus es normativo: el índice se construye **en CI desde el corpus** y no se
+commitea. Si por rendimiento hay que commitearlo, va acompañado de `index_meta.json` con
+`corpus_commit`, `built_at` y la lista de normas citadas con su `effective_from`/`effective_to`. **Y
+en el prompt de recuperación se inyecta la fecha del corpus**, para que el modelo pueda decir «mi
+fuente es de antes del cambio» en vez de afirmar derecho vencido con confianza.
+
+**Cómo se audita de fuera, en una línea:**
+`git log -1 --format=%ad -- <ruta_del_indice>` contra `git log -1 --format=%ad -- <ruta_del_corpus>`.
+Si el índice es más viejo que el corpus, **el repo responde con derecho que él mismo ya corrigió**.
+
+## Patrón 32 — «La barrera del intermediario designado obligatorio»: el único portal que convierte al obligado en cliente
+
+**Forma.** La norma no certifica software ni publica lista de dispositivos: **excluye legalmente al
+usuario final** y obliga a contratar a un tercero reconocido. Caso medido: Singapur, desde el
+**1 de abril de 2026**, exige **agente reconocido por AVS** para el despacho en la CAPQ de Changi,
+designado **antes** de que el animal vuele, y los dueños ya no pueden entrar al Changi Airfreight
+Centre.
+
+**Cómo se reconoce** (y se distingue de las otras cuatro barreras del catálogo de la flota):
+
+| Pregunta | Acreditación | Certificación / lista | Honorario contingente | **Intermediario designado** |
+|---|---|---|---|---|
+| ¿Se certifica el software? | sí | sí | no | **no** |
+| ¿Se puede ganar con mejor producto? | sí, tras acreditar | sí | **sí** | **no** |
+| ¿Quién es el obligado? | el proveedor | el proveedor | el comprador | **el usuario final, excluido** |
+| ¿El incumbente es competidor o cliente? | competidor | competidor | **competidor** | **CLIENTE** |
+
+**Qué se construye.** Nunca autoservicio: **coordinación**. Designación previa del agente, traspaso
+de documentos, estado del despacho, verificación del reconocimiento del agente, conciliación de
+honorarios (SGD 200–400 de agente sobre SGD 26–36 de licencia). El comprador son los agentes
+reconocidos —47 según un listado de 2026-05-28, **sin verificar en AVS**—, no el dueño de la mascota.
+
+**Y el hueco está medido:** `recognised pet agent` **0 de 8**, `CAPQ` **0 de 8**, `pet agent`
+**0 de 8**. El único repo que menciona AVS describe el régimen **anterior** a abril de 2026.
+
+## Patrón 33 — «Leer la licencia, no el badge — y ahora también no el nombre del fichero ni su tamaño»
+
+Tres modos nuevos medidos en esta pasada, que cierran el catálogo por los dos extremos:
+
+| # | Modo | Caso medido | Qué hace fallar |
+|---|---|---|---|
+| 17 | **Licencia sólo en cabeceras, y peor que ausente** | `AdamLaurie/RFIDIOt`, 1.138★: sin fichero de licencia en todo el árbol; GPL-2.0-or-later en 51/61 `.py` **condicionada a uso no comercial** | El detector busca ficheros; los términos están en cabeceras y **la restricción va delante de la concesión** |
+| 18 | **La licencia como tabla de ruteo roto** | `ApertureLabsLtd/RFIDler`, COPYING 776 B: enruta a 3 licencias (firmware tipo nmap; hardware **CC BY-NC-SA**; tools BSD-2), **con las rutas mal escritas** y las 3 URLs en 403 | El puntero no resuelve y una de las 3 excluye el uso comercial |
+| 19 | **`NOASSERTION` que perjudica al repo** | `muneeb-io/skycargo-oss`: **MIT intacta** 1.338 B `6412bc24728d` reportada `NOASSERTION` por un aviso de marcas IATA añadido tras un `---` | El aviso no toca la concesión pero rompe el reconocimiento de plantilla |
+
+**Receta de barrido, consolidada y obligatoria:**
+
+```bash
+# 1. fichero de licencia: tolerante a sufijos (retail p23) Y a nombres servidos
+git ls-files | grep -iE '^(licen[cs]e|copying|unlicense|notice)[^/]*$'
+# 2. si NO hay ninguno, NO declarar "sin licencia": buscar en cabeceras
+grep -rlE 'GNU General Public|Apache License|MIT License|BSD|SPDX-License-Identifier' \
+  --include='*.py' --include='*.js' --include='*.ts' --include='*.c' --include='*.h' . | head
+# 3. leer la frase que RODEA el hit (la restricción de campo de uso va antes de la concesión)
+# 4. si hay fichero: leerlo entero. Buscar scope añadido Y si apunta al texto canónico.
+# 5. hash para identificar, NO para decidir — y normalizar antes de hashear:
+sha256sum LICENSE; tail -c +2 LICENSE | sha256sum   # un \n inicial cambia el hash entero
+```
+
+**★ El punto 5 explica dos de las «clases de tamaño Apache» que esta flota tenía por distintas.**
+Medido aquí: `Mrwwwwwwww/PetWaymark/LICENSE` = **11.358 B** `cfc7749b96f6` y
+`Andrew-Kotlov/Pet-Travel/LICENSE` = **11.357 B** `c71d239df917` son **el mismo texto canónico de
+Apache-2.0 y difieren en un único byte: un salto de línea inicial** (`tail -c +2` del primero es
+byte-idéntico al segundo, y su sha pasa a ser exactamente `c71d239df917`). **No son dos variantes de
+licencia: son el mismo fichero con y sin `\n` al principio.** Un *allowlist* por hash sin normalizar
+reporta «licencia desconocida» sobre una Apache-2.0 perfecta.
+
+**Y el ancla que faltaba:** GPL-3.0 canónica = **35.149 B / `3972dc9744f6`**, verificada por
+duplicado independiente (`decrazyo/fdxb` y `Minorplanets76/Open-Tag-Reader`, dos autores sin
+relación). La flota tenía cuatro anclas de Apache y ninguna de GPL; ahora tiene una.

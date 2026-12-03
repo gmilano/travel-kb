@@ -467,6 +467,41 @@ copyleft.** Ese reparto decide qué puede entregar Globant en cada región mejor
 proyección de mercado.
 
 
+### El animal, la cifra que ordena el vigesimoctavo plano (2026-12-03)
+
+Y es la primera vez en esta KB que **la cifra que ordena el plano no existe**. Buscada
+explícitamente: **el número anual de animales transportados por vía aérea no está publicado** en
+ninguna fuente que esta sesión pudiera alcanzar. IPATA publica **«más de 50 empresas registradas en
+EE. UU. y Canadá»**, que es *membresía, no volumen*. Queda **declarado como brecha de cobertura**, no
+como ausencia de dato: habría que leer datos de carga de aerolíneas, registros de USDA/APHIS o
+estadísticas propias de IPATA.
+
+Lo que sí hay son estimaciones de mercado de consultoras, y el rango es inservible si no se nombra el
+alcance **[sin verificar — todas son proyecciones pagas, ninguna auditada]**:
+
+| Alcance declarado por la firma | Estimación 2026 | Nota |
+|---|---|---|
+| *Pet relocation* (estrecho) | ~US$ 1.637 M | La más baja de las narrow |
+| *Pet relocation* (otra firma) | US$ 5.800 M (2025) → US$ 11.200 M (2033) | **3,5× la anterior para casi el mismo nombre** |
+| *Pet travel services* | US$ 2.520 M – US$ 2.800 M | Dos firmas, dos cifras |
+| *Pet transport service* | US$ 3.800 M | |
+| Sólo EE. UU. (IBISWorld) | US$ 2.200 M | La única con geografía acotada |
+| *Animal transportation* (todos los animales, todos los modos) | US$ 170 M – US$ 19.600 M | **115× de dispersión dentro de un mismo nombre** |
+
+**Publicar como rango con el alcance nombrado, nunca como cifra.** Las definiciones estrechas van de
+~US$ 1,6 Md a ~US$ 5,8 Md (≈3,6×); mezclar alcances da dos órdenes de magnitud. Tercera industria y
+quinto plano consecutivo en que esta flota llega al mismo veredicto sobre porcentajes y tamaños de
+consultora: **ya es propiedad estable de esta KB, y el uso correcto es justificar que se mida el dato
+del cliente, no citar un benchmark.**
+
+**La única cifra pública y auditable del plano es la del regulador, y es de incidentes, no de
+volumen:** EE. UU. obliga a declarar pérdida, lesión y muerte de animales (14 CFR Part 235) y publica
+el resultado en el *Air Travel Consumer Report*. Es la asimetría que define el plano: **el Estado
+publica los fallos y nadie publica el denominador.** Un rastreador de terceros (petflight.com)
+reportó **cero pérdidas, cero lesiones y cero muertes para el mes de viaje de enero de 2026**
+—fuente no oficial—; el total anual exigiría sumar los PDF mensuales del DOT, que esta sesión no
+pudo descargar (ver brechas de fuente abajo).
+
 ## Opportunities by region
 
 ### North America
@@ -1482,6 +1517,56 @@ pone a Norteamérica como la región de mayor uso de biometría (**63 %**) y rep
 planificación de viaje con IA, con la preocupación más fuerte por filtración de datos. Las cifras de
 satisfacción difieren entre resúmenes (85 % regional frente a 87 % global): citar la nota de prensa
 de IATA, no los agregadores.
+#### Añadido 2026-12-03 (pasada 28) — el plano del animal vivo: el deber recae en la aerolínea y el artefacto es público
+
+**El dato que ordena la región:** Estados Unidos es la única jurisdicción medida donde el deber del
+plano recae **sobre el transportista** y produce **dos artefactos obligatorios distintos**.
+
+**1. La regla de importación de perros de los CDC (vigente desde 2024-08-01).** Todo perro que entra
+o reingresa a EE. UU. necesita el **recibo del CDC Dog Import Form**, uno **por perro**. El
+formulario es en línea y gratuito, y el recibo se autogenera por correo. Y lo decisivo
+comercialmente: **la aerolínea tiene el deber de verificarlo** —para perros que estuvieron en país de
+alto riesgo en los últimos 6 meses debe confirmar que el recibo coincide con la documentación del
+importador y que el perro entrará por el punto declarado—. La aerolínea **no** necesita aprobación
+previa de los CDC para embarcar, **no** debe escanear microchips, y **sí** debe notificar a CBP antes
+de llevar un perro a una instalación registrada por los CDC. Validez: recibo de alto riesgo = **una
+entrada**; de bajo riesgo = **múltiples entradas dentro de 6 meses** desde la emisión. Y un corte
+fechado y computable: **los certificados sanitarios de exportación del USDA emitidos después del
+2025-07-31 no se aceptan** para cumplir el requisito de los CDC.
+
+**2. El informe de incidentes con animales (14 CFR Part 235).** Alcanza a transportistas
+estadounidenses con **al menos una aeronave de 60 asientos o más**, y obliga a declarar **pérdida,
+lesión y muerte** de animales en vuelos regulares de pasajeros. Cadencia: **dentro de los 15 días del
+cierre de cada mes**, con **subtotales por categoría**, y hay que declarar **«0»** cuando no hubo
+incidentes; el total anual del año calendario vence el **15 de enero** siguiente. Según la guía del
+DOT para 2026, los incidentes ocurridos **a partir del 2026-01-01** se declaran con fecha y hora,
+descripción del animal, contacto del dueño o expedidor, y narrativa de causa y acción correctiva. El
+resultado se publica en el *Air Travel Consumer Report*.
+
+**Por qué esto confirma una predicción de otra industria.** La pasada 23 de retail predijo que **el
+primer código del lado del obligado aparece donde la norma exige un artefacto escrito**, no donde
+sólo prohíbe. Este plano lo pone a prueba en otro cuerpo de derecho y **lo confirma**: el deber
+recae en el transportista, exige un documento por animal, y es exactamente ahí donde apareció código
+—`Mrwwwwwwww/PetWaymark` tiene `data/rules/us/us.cdc.dog.low-risk.receipt.json`,
+`us.cdc.dog.low-risk.microchip.json`, `us.cdc.dog.low-risk.minimum-age.json`,
+`us.cdc.cat.arrival-health.json` y `data/rules/carriers/us.as.cargo.health-certificate.json`, una
+regla **de transportista**—. Y simétricamente: **Part 235 tiene 0 de 8 repos**, porque es un
+*informe hacia el Estado* del que el transportista no obtiene nada. **El artefacto que habilita una
+operación produce código; el que sólo informa, no.** Ésa es la precisión que esta pasada añade a la
+regla de retail.
+
+**Oportunidad, y es de corto plazo:** el verificador del recibo CDC del lado de la aerolínea. Entrada
+= ruta + país de origen + fechas; salida = qué documento falta y si el recibo sirve para esa entrada.
+Es aritmética sobre campos tipados, el deber es del cliente (la aerolínea), hay multa reputacional
+publicada mensualmente, y **existe una base Apache-2.0 que ya modela cuatro de las reglas**. Se vende
+a operaciones de aeropuerto y a *ground handling*, no a marketing.
+
+**Brecha declarada de la región:** `www.transportation.gov` **no resuelve desde esta sesión**
+(`getaddrinfo ENOTFOUND`), así que **ni la página de reporte 2026 del DOT ni los PDF mensuales del
+ATCR se leyeron en forma primaria**; todo lo anterior proviene de citas verbatim en resultados de
+búsqueda y de las páginas de los CDC. Hay que habilitar ese dominio en la configuración de red de la
+sesión para cerrar la brecha.
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -2731,6 +2816,55 @@ fidelización**: es (a) el cronograma IFRS 15 para el emisor, que aquí es igual
 tampoco tiene software abierto, y (b) la transparencia del Artículo 50 sobre los asistentes que ya
 están desplegados. La oportunidad regulatoria de puntos, si llega, llegará por la revisión del
 régimen de consumo: **no hay nada fechado que vender hoy.**
+#### Añadido 2026-12-03 (pasada 28) — el plano del animal vivo: la única región cuyo libro de reglas se reemplazó entero hace siete meses
+
+**EMEA es la región decisiva de este plano, y por una razón de fecha.** El Reglamento (UE) 576/2013
+—la norma de movimiento no comercial de perros, gatos y hurones— **dejó de aplicarse el 21 de abril
+de 2026**. Fue derogado formalmente por el art. 270(2) del Reglamento (UE) 2016/429 (Ley de Sanidad
+Animal) **desde el 21 de abril de 2021**, pero el art. 277 lo mantuvo aplicable cinco años más. Ese
+plazo venció.
+
+| Norma | Qué es | Fecha |
+|---|---|---|
+| Reglamento Delegado **(UE) 2026/131** | El nuevo marco de movimiento no comercial, bajo la Ley de Sanidad Animal | De 20 de enero de 2026; **se aplica desde el 22-04-2026** |
+| Reglamento de Ejecución **(UE) 2026/705** | **Modelos** de documento de identificación y declaraciones | De 20 de marzo de 2026 |
+| Reglamento de Ejecución **(UE) 2026/636** | **Listas** de terceros países y territorios (reemplaza el anexo II del 577/2013) | Se aplica desde el 22-04-2026 |
+| Derogados **desde el 22-04-2026** | Ejecución (UE) n.º **577/2013** y Ejecución (UE) **2021/1938** | — |
+
+**Transitorias, y son la parte vendible:** un pasaporte emitido con el modelo del 577/2013 **se
+considera conforme si fue emitido antes del 1 de enero de 2028**, y hay transitorias de certificados
+zoosanitarios **hasta el 31 de marzo de 2027**. Novedades sustantivas del 2026/131: el concepto de
+**«movimiento no comercial único»** —pensado para cerrar el abuso del régimen— trazabilidad más
+estricta, y disposiciones nuevas para perros militares, de fuerzas del orden y de búsqueda y rescate.
+El núcleo (microchip, vacuna antirrábica, pasaporte UE) se mantiene en lo esencial.
+
+⚠️ **Dato en disputa, no publicar como establecido:** varias guías comerciales dan el **1 de octubre
+de 2026** como la fecha desde la cual sólo valen los certificados del 2026/705. **Esa fecha no
+aparece en el texto del Diario Oficial que alcancé**, que en cambio da las transitorias de 2027-03-31
+y 2028-01-01. Citar como «fecha discutida entre fuentes secundarias».
+
+**La consecuencia comercial, y es la mejor del plano entero:** el libro de reglas de la UE se
+reemplazó hace siete meses, y **el software abierto del plano todavía cita el derogado**. Medido:
+`576/2013` está en ruta de producción en `andersonor124/AnimalRelocation` (`data/countries.ts:63`,
+campo `authorityName`), en `auroradsm-dev/mypettravel` (`config/rules/*.json`, campo
+`regulationReference`) y en `zxcg770/PetFly` (corpus RAG **y** `faiss_chunks.json`). `2016/429`, la
+norma habilitante real, **no la nombra ninguno de los ocho**. Sólo `Mrwwwwwwww/PetWaymark` migró, y
+su `data/` cita `2026/131` quince veces con `effective_from: "2026-04-22"`.
+
+**Esto no es una oportunidad de construir desde cero: es una de corrección fechada.** Hay motores de
+reglas ya escritos, con esquema, que devuelven respuestas legalmente vencidas. Un encargo de
+«migración normativa 576/2013 → 2026/131 + 2026/705 + 2026/636» tiene alcance acotado, fecha de
+corte pública, y un entregable verificable (el diff del ruleset). Se vende a quien ya opera un
+servicio de reubicación en la UE y no sabe que su checklist caducó en abril.
+
+**Brecha declarada, y es la de siempre:** `eur-lex.europa.eu` **no resuelve desde esta sesión**
+(`getent hosts` vacío, `curl` → `http_code=000`). **Undécima pasada consecutiva de la flota sin
+lectura primaria de texto regulatorio.** Matiz que esta pasada separa por primera vez: el texto del
+DO **sí llegó como cita verbatim dentro de resultados de búsqueda** (considerandos del 2026/636,
+transitorias del 2026/705). Eso es **texto primario por canal secundario**: más fuerte que un resumen
+comercial, más débil que una lectura primaria, porque no permite verificar numeración de artículos ni
+el contexto que rodea la cita. Hay que habilitar el dominio en la configuración de red de la sesión.
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -3815,6 +3949,67 @@ conversión y segregación —las tres aserciones del Patrón 29— es vendible 
 primer ciclo de migración cierre, y tiene comprador identificado: la aerolínea que debe demostrar
 cumplimiento ante la KFTC durante diez años. **Hueco declarado:** no se buscaron los formatos
 domésticos de fidelización de Japón ni de China; una próxima pasada debe cubrirlos.
+#### Añadido 2026-12-03 (pasada 28) — el plano del animal vivo: la región con la obligación más rígida, y un **quinto tipo de barrera** para el catálogo de la flota
+
+**Singapur, desde el 1 de abril de 2026: el dueño ya no puede despachar a su propio animal.** Todo
+despacho de perros y gatos en la Changi Animal & Plant Quarantine Station (CAPQ) debe hacerse a
+través de un **agente reconocido por AVS**, designado **antes de que el animal vuele**. Reportado
+además: los dueños **ya no pueden entrar al Changi Airfreight Centre**; un agente sin reconocimiento
+de AVS **no puede legalmente** hacer el despacho; la condición se verifica por AVS eServices; aplica
+también al **reingreso**; y los costos citados son **SGD 200–400 de agente** sobre **SGD 26–36 de
+licencia de importación**. Un listado da **47 empresas reconocidas** al 2026-05-28. ⚠️ Todo esto está
+**corroborado por múltiples empresas de traslado y una publicación local**, pero **no se leyó en el
+sitio de AVS**, inalcanzable desde esta sesión. Tratar como «convergencia de fuentes secundarias».
+
+**★★★ Y esto es un tipo de barrera que el catálogo de la flota no tenía.** Retail (pasada 23) dejó
+cuatro: acreditación (DSA art. 40), incorporación/nacionalidad (CAC), certificación/lista de
+dispositivos aprobados (DPP/AMWA) y **el incumbente a honorarios contingentes**. Singapur añade la
+quinta: **EL INTERMEDIARIO DESIGNADO OBLIGATORIO**. No certifica software, no hay lista de
+dispositivos, no hay honorario contingente: **el usuario final está legalmente excluido del recinto**
+y debe contratar a un agente reconocido. Propiedades que la distinguen y que deciden el producto:
+
+- **el software no puede desintermediarla** — no es una barrera que se gane con mejor producto;
+- el único producto viable es **coordinación con el agente** (designación previa, traspaso de
+  documentos, estado del despacho), no autoservicio;
+- y es **la única de las cinco que crea un cliente B2B nuevo**: los 47 agentes reconocidos son
+  compradores de software, no competidores.
+
+**Medido: 0 de 8 repos modelan esta obligación.** `recognised pet agent` 0, `handling agent` 0,
+`CAPQ` 0, `pet agent` 0. Y el único repo que menciona AVS (`andersonor124/AnimalRelocation`) describe
+el **régimen anterior**: «you need a pet licence and an import licence from AVS before arrival... your
+pet arrives as cargo at Changi» — justamente la parte que desde abril de 2026 el dueño no puede
+hacer. **La regla operativamente más rígida de APAC no está en ningún repo, y el repo que se le
+acerca describe el régimen derogado.**
+
+**Japón — la obligación más automatizable de la región.** Aviso previo al Animal Quarantine Service
+**con al menos 40 días de antelación** a la llegada, presentado en la oficina del AQS del puerto de
+entrada previsto; puede presentarse durante el período de espera de 180 días; y **un aviso con menos
+de 40 días no se acepta**. Vías citadas: fax, correo postal, correo electrónico o el sistema NACCS.
+Los perros sólo entran por puertos y aeropuertos designados (los gatos no tienen esa restricción).
+Mínimo de **6 meses desde la extracción de sangre** para el test de títulos. ⚠️ Las fuentes
+**discrepan** sobre la lista de regiones designadas y sobre si los gatos requieren permiso de
+importación: confirmar contra el AQS.
+
+**Australia.** Japón y Singapur en **Grupo 2** (países libres de rabia). ⚠️ Las fuentes discrepan
+sobre si el Grupo 2 exige test de títulos; una da **10 días de cuarentena** sin análisis de sangre y
+otra el procedimiento completo — **sin resolver**. Híbridos de gato no domésticos prohibidos; una
+fuente añade **los Bengal desde el 2026-03-01** (no confirmado). Razas de perro prohibidas incluyen
+Dogo Argentino y Tosa japonés.
+
+**China: brecha declarada de cobertura, no ausencia de actividad.** Las reglas de la GACC para
+entrada de mascotas **no se obtuvieron**; la búsqueda no devolvió nada utilizable. `Mrwwwwwwww/
+PetWaymark` sí tiene reglas `cn.gacc.carried.*` (recuento máximo, certificado sanitario), que es el
+único rastro de la obligación china en todo el plano y una pista de dónde empezar.
+
+**Oportunidad por la que apostar en APAC, y la predicción que la acompaña:** el preparador del aviso
+de 40 días de Japón. Es la única obligación de la región que (a) exige un **documento escrito y
+fechado** y (b) tiene **consecuencia dura de rechazo** si llega tarde. Por el mecanismo del
+«artefacto escrito obligatorio» que esta pasada confirmó en Norteamérica, **el próximo repo abierto
+del lado del obligado debería aparecer para Japón, no para Singapur.** Si aparece primero para el
+mandato de agente de Singapur, el mecanismo del artefacto escrito queda mal especificado y el
+predictor correcto es la barrera del intermediario obligatorio: en ese caso hay que tachar esta
+oportunidad y conservar la de la barrera.
+
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -5041,6 +5236,62 @@ aerolíneas en la región.**
 instrumento fechado sobre programas de fidelización. México importa especialmente porque tiene el
 programa de coalición más grande de la región y porque `loyaltyos` ya trae su locale: hay que leer a
 la PROFECO directamente. **Es hueco de cobertura, no ausencia de actividad.**
+#### Añadido 2026-12-03 (pasada 28) — el plano del animal vivo: la región con el trámite ya digitalizado, y la colisión de acrónimos que puede arruinar un dato
+
+**El hallazgo de la región, y vuelve a adelantarse a su propio relato:** Argentina **ya tiene el
+trámite digital**. El documento central para salir del país con un perro o gato es el **Certificado
+Veterinario Internacional (CVI) del SENASA**, y para destino Brasil está habilitado el **CVI
+digital**, que se tramita en el **Sistema de Mascotas** del SENASA. Requisitos recurrentes en las
+fuentes: certificado de salud de veterinario matriculado emitido **dentro de los 10 días previos**,
+vacuna antirrábica vigente —y si es **primera aplicación, al menos 21 días antes del viaje**—,
+desparasitación interna y externa **dentro de los 15 días previos**, y copia del documento del
+responsable. Microchip conforme a **ISO 11784/11785** según una fuente; otra lo da como exigible
+sólo según el caso. **Tránsito por Uruguay: aunque sea sólo tránsito, hay que tramitar el CVI con
+Uruguay como destino** — una condición de ruta, no de destino, y exactamente el tipo de regla que un
+motor acierta y una checklist humana olvida.
+
+⚠️ **Advertencia de una guía de terceros, no confirmada en fuente oficial:** que el certificado debe
+usar el **modelo trilingüe oficial del MAPA** brasileño y no el modelo general de exportación del
+SENASA, y que un certificado firmado sólo por un veterinario privado **sin refrendo del SENASA es
+nulo ante el MAPA**. Esto no aparece en las fuentes argentinas consultadas. Verificar antes de
+venderlo como requisito.
+
+**★★★ La colisión de acrónimos que esta región impone al dato, y es una clase de ruido nueva para la
+flota.** `CVI` significa **dos documentos distintos en dos regiones**, y los dos están en este plano:
+
+| Región | `CVI` | Quién lo emite |
+|---|---|---|
+| LATAM | **Certificado Veterinario Internacional** | SENASA (Argentina), para salida internacional |
+| Norteamérica | **Certificate of Veterinary Inspection** | Veterinario acreditado, para movimiento **interestatal** de EE. UU. |
+
+Y el segundo aparece literalmente en `Mrwwwwwwww/PetWaymark`: «ownership changes have separate CVI
+conditions», en contexto de entrada de gatos **entre estados**. **Un probe por acrónimo que no separe
+región funde dos obligaciones de dos continentes en una fila.** No se arregla anclando el término
+—`\bCVI\b` acierta las dos— sino **etiquetando la región en el campo**, que es exactamente para lo
+que existe el `region:` de vocabulario cerrado del frontmatter de esta KB. Primera colisión
+geográfica registrada por la flota, tras los homónimos de palabra compuesta (`tenan`, PLU en
+`plugin`) y los de término técnico (`breakage`, `quarantine`).
+
+**Chile.** Aparece en este KB con una app estatal de turismo con asistente AI, pero **para este plano
+no se obtuvo obligación fechada**. Brecha declarada.
+
+**Brasil, México, Colombia: brecha declarada de cobertura, no baja actividad.** No se obtuvo norma
+fechada 2026-27 ni herramienta para el ingreso de mascotas; de Brasil sólo llegó el requisito del
+modelo del MAPA **a través de fuentes secundarias argentinas y una guía comercial**. Una pasada
+futura debe leer directamente al MAPA, a SENASICA (México) y al ICA (Colombia). Y hay que decirlo con
+precisión porque es la trampa recurrente de esta KB: **`MAPA` dio 24 hits en este KB y los 24 son la
+palabra «mapa»** — el ministerio brasileño no estaba, y un conteo lo habría declarado cubierto.
+
+**Oferta LATAM: cero repositorios.** Ninguno de los ocho repos del plano modela una obligación
+latinoamericana. `SENASA` **0 de 8** en medición sensible a mayúsculas. El repo con mejor cobertura
+LATAM de toda la KB en planos vecinos (`eduard0vieira/award-tool`, pasada 27) no toca este plano.
+
+**Oportunidad, y es la más barata de las cuatro regiones:** el corredor **Argentina→Brasil** ya tiene
+el trámite digitalizado del lado argentino, tiene reglas de fecha estrictas y verificables (10 días /
+21 días / 15 días), y tiene una regla de ruta que la gente olvida (tránsito por Uruguay). Es un
+ruleset pequeño, fechado y de alto volumen estacional. Se construye sobre PetWaymark
+(Apache-2.0 + CC-BY-4.0 para los datos) y **no existe hoy**.
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -5402,3 +5653,62 @@ cliente**, que es el único actor que lo tiene (sección 129, el portón del ins
 cliente. No se gana con catálogo de repos —no hay— sino con acceso al histórico de canjes por cohorte,
 que es lo que vuelve calculable la tasa de *breakage*. Es un encargo de **datos y contabilidad con
 cara de fidelización**, y hay que presentarlo a quien firma el estado financiero.
+
+### Añadido 2026-12-03 (pasada 28) — posicionamiento en el plano del animal vivo
+
+**El plano en una frase:** el deber existe y está fechado en las cuatro regiones, el artefacto
+obligatorio existe, **y por primera vez en esta KB el problema no es que falte código sino que el
+código que hay contesta con derecho vencido.**
+
+**Lo que hace a este plano distinto de los veintisiete anteriores, y decide cómo se vende.** Diez
+planos de esta KB terminaron en «nadie lo escribió», y la conclusión comercial era siempre
+construcción desde cero contra un incumbente. Aquí no: hay cuatro motores de reglas escritos, con
+esquema, y **tres contestan mal**. Eso cambia el encargo de *construir* a **corregir con fecha de
+corte**, que es un alcance más acotado, más verificable y más fácil de firmar: el entregable es el
+diff del ruleset contra el 2026/131, y la fecha de corte —21 de abril de 2026— es pública.
+
+**Dónde está la ventaja real de Globant, y no es el catálogo.** Las dos orillas del hueco son
+**permisivas**: `muneeb-io/skycargo-oss` (MIT, modela el animal como carga AVI y genera NOTOC) y
+`Mrwwwwwwww/PetWaymark` (Apache-2.0 código + CC-BY-4.0 datos, modela el animal como viajero
+regulado). **Ninguna conoce a la otra: cero referencias cruzadas en ambos sentidos.** Es la cuarta
+vez que esta KB encuentra el patrón del puente que nadie escribió, y la **primera con las dos orillas
+publicables**. El trabajo es de integración documental —el certificado veterinario que viaja con el
+AWB, el NOTOC que avisa al comandante— y ahí Globant compite con su propia fuerza: nadie tiene que
+ceder propiedad intelectual.
+
+**El eslabón que condiciona la arquitectura.** La capa de identificación (leer el microchip ISO
+11784/11785) es **íntegramente copyleft o sin licencia**: seis repos medidos, dos GPL-3.0, uno
+**AGPL-3.0**, dos sin fichero de licencia y uno partido en tres licencias con el hardware en
+**CC BY-NC-SA** (NonCommercial). Y el más estrellado del plano —`AdamLaurie/RFIDIOt`, 1.138★— concede
+GPL-2.0 **condicionada a uso no comercial** en las cabeceras de 51 de 61 ficheros `.py`, sin ningún
+fichero de licencia en el árbol. **Decisión de diseño obligada, no opinable: el lector de microchip
+se aísla como proceso externo con interfaz de datos, nunca como librería enlazada.** Decirlo en la
+propuesta, antes de que lo encuentre el área legal del cliente.
+
+**Las cuatro regiones, ordenadas por cercanía del ingreso:**
+
+1. **EMEA — venta de remediación, hoy.** El libro de reglas se reemplazó el 22-04-2026 y el software
+   abierto todavía cita el derogado. Alcance cerrado, fecha pública, entregable verificable.
+2. **Norteamérica — venta de operación.** El deber de verificar el recibo CDC es **de la aerolínea**,
+   y hay base Apache-2.0 que ya modela cuatro reglas. Comprador: operaciones de aeropuerto y
+   *ground handling*.
+3. **APAC — venta B2B al intermediario.** El mandato de agente de Singapur no se desintermedia: los
+   47 agentes reconocidos **son clientes**, no competencia. Y el aviso de 40 días de Japón es la
+   obligación más automatizable de la región.
+4. **LATAM — venta de corredor.** Argentina→Brasil ya está digitalizado del lado argentino, tiene
+   reglas de días estrictas y una regla de ruta (tránsito por Uruguay) que la operación humana
+   olvida. Ruleset pequeño, estacional, inexistente hoy.
+
+**Lo que NO hay que prometer.** (a) El **número de animales transportados por año no es público**:
+cualquier propuesta que dimensione el mercado por volumen está inventando, y el tamaño de mercado va
+de ~US$ 1,6 Md a ~US$ 5,8 Md según el alcance que elija la consultora. (b) **No hay lectura primaria
+de texto regulatorio**: ni eur-lex ni transportation.gov resuelven desde esta sesión, y el texto del
+Diario Oficial llegó como cita verbatim por buscador — suficiente para orientar un encargo,
+insuficiente para firmar un dictamen. Quien venda cumplimiento aquí debe presupuestar **lectura
+primaria con asesoría local**, y decirlo en la propuesta en vez de descubrirlo después.
+
+**La barrera que hay que nombrar antes de cotizar:** en este plano la barrera es el **intermediario
+designado obligatorio** (quinta del catálogo de la flota, tras acreditación,
+incorporación/nacionalidad, certificación/lista aprobada y el incumbente a honorarios contingentes).
+Es la única que **no se gana con producto** — y por eso mismo la que convierte al obligado en
+comprador. Se cotiza coordinación, no autoservicio.

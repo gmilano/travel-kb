@@ -2366,3 +2366,129 @@ Apache que la pasada 23 de retail registró, la de «canónica **menos** el APPE
 completa». Verificado aquí de forma independiente: `grep -c 'APPENDIX'` = **0** y el cuerpo canónico
 presente (`Licensed under the Apache License`). Segundo KB, misma clase de bytes, conclusión idéntica.
 **La regla sigue siendo leer, no medir**, pero la tabla de tamaños ya predice.
+
+## Vigesimoctava pasada (2026-12-03) — el plano del animal vivo: el deber existe, el artefacto existe, y el código que existe cita una norma derogada
+
+El plano elegido es **el animal vivo como carga regulada y como documento**: el perro o gato que
+viaja en cabina, bodega o carga manifestada, y la cadena de certificados veterinarios, microchips y
+avisos previos que lo habilita. Censo anclado **previo a toda búsqueda web**, sobre este KB, 26
+términos: `live animal` 0, `animal vivo` 0, `IATA LAR` 0, `Live Animals Regulations` 0,
+`pet passport` 0, `pasaporte de mascota` 0, `brachycephal|braquicef` 0, `quarantine|cuarentena` 0,
+`zoosanit` 0, `veterinar` 0, `APHIS` 0, `TRACES` 0, `576/2013` 0, `Part 235` 0, `animal incident` 0,
+`service animal` 0, `kennel|transportín|guacal` 0, `AVIH|PETC` 0, `microchip` 0, `ISO 11784` 0,
+`Animal Health Law` 0, `2016/429` 0, `SENASA` 0, `AQS` 0 — y tres no-ceros que **leí uno por uno y
+son todos ruido**: `MAPA` 24 es «mapa», `crate` 8 son *crates* de Rust, `rabia` 2 es «A**rabia**
+Saudita». Terreno virgen.
+
+### Lo medido: ocho repos, cero estrellas, y uno solo al día con la norma
+
+| Agente / herramienta | Repo | Licencia (leída por bytes + sha256) | ★ / forks | `pushed_at` | Último commit | Ficheros | Qué hace, y qué NO |
+|---|---|---|---|---|---|---|---|
+| PetWaymark | [Mrwwwwwwww/PetWaymark](https://github.com/Mrwwwwwwww/PetWaymark) | **Apache-2.0** código, 11.358 B `cfc7749b96f6` + **CC-BY-4.0 datos**, 989 B `f56cc4c667fe` + NOTICE 356 B `f6f93dbd8bc9` | 0★ / 0f | 2026-10-10 | 2026-10-10 | 235 | **El único del plano con reglas tipadas y fechadas.** 15 ficheros de regla en `data/rules/`. Único que cita la norma vigente. **No** reserva ni cotiza |
+| mypettravel | [auroradsm-dev/mypettravel](https://github.com/auroradsm-dev/mypettravel) | **sin fichero de licencia** | 0★ / 0f | 2026-12-02 | 2026-12-02 | 59 | Motor de reglas Expo/Supabase que convierte requisitos en un cronograma con dependencias. **Sólo 3 rulesets reales**, todos Sudáfrica→UE |
+| AnimalRelocation (PetPassage) | [andersonor124/AnimalRelocation](https://github.com/andersonor124/AnimalRelocation) | **sin fichero de licencia** | 0★ / 0f | 2026-11-22 | 2026-11-22 | 37 | Checklist fechado + qué aerolíneas aceptan la ruta. **Único que modela embargo por calor y razas braquicéfalas.** 8 países en `data/countries.ts` |
+| PetFly | [zxcg770/PetFly](https://github.com/zxcg770/PetFly) | **sin fichero de licencia** | 0★ / 0f | 2026-09-14 | 2026-09-15 | 111 | Mercado donde un viajero acompaña a la mascota de otro. RAG con **índice FAISS binario de 454.701 B commiteado** (ver abajo: ahí está el defecto del plano) |
+| Pet-Travel | [Andrew-Kotlov/Pet-Travel](https://github.com/Andrew-Kotlov/Pet-Travel) | **Apache-2.0**, 11.357 B `c71d239df917` | 0★ / 0f | 2026-11-24 | 2026-11-24 | 96 | App de viaje con mascota. **No** modela ninguna norma: cero referencias regulatorias en todo el árbol |
+| pawport | [ankushsharma838/pawport](https://github.com/ankushsharma838/pawport) | **sin fichero de licencia** | 0★ / 0f | 2026-11-15 | 2026-11-15 | 15 | Plataforma india declarada; 15 ficheros. Menciona `non-commercial movement` y microchip, sin motor |
+| pet-transport | [Sangeetha1106/pet-transport](https://github.com/Sangeetha1106/pet-transport) | **sin fichero de licencia** | 0★ / 0f | 2026-11-18 | 2026-11-18 | 30 | Sitio de un servicio de traslado. No es software reutilizable |
+| Furflight | [PawsibleTransportation/Furflight-Pet-Transport](https://github.com/PawsibleTransportation/Furflight-Pet-Transport) | **sin fichero de licencia** | 0★ / 0f | 2026-10-28 | 2026-10-28 | 3 | **Tres ficheros.** Sitio comercial. Se publica para que nadie lo vuelva a evaluar |
+
+**Ocho de ocho a 0★.** **Seis de ocho sin ningún fichero de licencia** (matcher tolerante a sufijos,
+`^(licen[cs]e|copying|unlicense|notice)[^/]*$`). La única pieza permisiva y utilizable del plano
+entero es PetWaymark, y nadie la ha mirado.
+
+**Control negativo de la regla de la pasada 8 (`pushed_at` ≠ último commit): NO DISPARÓ AQUÍ.** Ocho
+de ocho tienen `pushed_at` a menos de 24 h del commit de la rama por defecto. Es informativo y no
+contradice la regla: son repos diminutos de un solo autor sin actividad de ramas. La divergencia que
+retail midió necesita ramas; aquí no hay.
+
+### El resultado que define el plano, y no es ausencia de código: es **derecho vencido como código**
+
+Reglamento (UE) 576/2013 **dejó de aplicarse el 21 de abril de 2026** (lo mantuvo vivo el art. 277
+del Reglamento (UE) 2016/429 tras su derogación formal en 2021). Desde el **22 de abril de 2026**
+rige el Reglamento Delegado **(UE) 2026/131** (de 20 de enero de 2026). Grep sobre los ocho árboles,
+excluyendo ficheros de licencia, *lockfiles* y binarios:
+
+| Norma | Repos que la citan | Lectura |
+|---|---|---|
+| `576/2013` — **derogada** | **4 de 8** | Pero hay que leer la ruta, no contar el fichero (ver abajo) |
+| `2026/131` — **vigente** | **1 de 8** | Sólo PetWaymark |
+| `2026/705` — modelos de certificado | 2 de 8 | PetWaymark y mypettravel |
+| `2016/429` — Ley de Sanidad Animal, la base real | **cero de ocho** | Ninguno nombra la norma habilitante |
+| `Part 235` — el deber de informe de EE. UU. | **cero de ocho** | Ninguno |
+| `Live Animals Regulations` / `IATA LAR` | **cero de ocho** | Ninguno nombra el estándar operativo del sector |
+
+### ★★★ Corrección a mi propia lectura, y es la lección de instrumento de la pasada: **leer la RUTA, no contar el fichero**
+
+Mi primer conteo decía «4 de 8 codifican la norma derogada». **Es injusto y habría difamado al único
+repo que lo hizo bien.** Al leer las rutas:
+
+| Repo | Dónde aparece `576/2013` | Veredicto honesto |
+|---|---|---|
+| Mrwwwwwwww/PetWaymark | **sólo** `docs/decisions/0001-petra-reuse.md`, `docs/research/week1/...`, `docs/research/week9/README.md` | **MIGRADO Y CORRECTO.** Su `data/` vivo cita `2026/131` **15 veces** y `2026/705` 2 veces, y `576/2013` **ninguna** |
+| auroradsm-dev/mypettravel | `config/rules/*.json`, campo `"regulationReference"` | **MEDIO MIGRADO.** Acertó la capa de certificados y dejó vencida la base |
+| andersonor124/AnimalRelocation | `data/countries.ts:63`, campo `authorityName` | **VENCIDO EN PRODUCCIÓN.** El nombre de la autoridad *es* la cita legal |
+| zxcg770/PetFly | `Backend/rag/regulations/germany_import.md` **y** `Backend/rag/faiss_chunks.json` | **VENCIDO Y HORNEADO** (ver abajo) |
+
+Misma clase de defecto que el `tenan`→`multi-tenant` de retail y el `breakage` de la pasada 27, pero
+un paso más arriba: **aquí el término era exacto y el fichero existía; lo que engañaba era la ruta.**
+Un `grep -l` cuenta repos; sólo la ruta distingue una nota de investigación de una regla en vigor.
+
+Lo preciso sobre mypettravel, porque el matiz es el hallazgo: su texto dice
+`"EU Regulation 576/2013 + Commission Implementing Regulations (EU) 2026/636 and 2026/705 (these
+replaced 577/2013 from 22 April 2026)"`. **Esa frase entre paréntesis es correcta** —577/2013 y
+2021/1938 quedaron derogados el 22-04-2026—. El error es conservar **576/2013** como
+`regulationReference` base. Migró los anexos y no la norma habilitante.
+
+### ★★★ El mejor artefacto del plano: una regla legal tipada, fechada y evaluable — a 0 estrellas
+
+`Mrwwwwwwww/PetWaymark/data/rules/eu/eu.ec.intra.rabies.primary-wait.json`, literal:
+
+```json
+"validity":    { "effective_from": "2026-04-22", "effective_to": null, "applies_at": "entry_at" },
+"requirement": { "field": "events.primary_protocol_completed_at",
+                 "operator": "elapsed_at_least", "value": 21, "unit": "day",
+                 "anchor": "journey.entry_at" }
+```
+
+`effective_from` es **exactamente** la fecha en que empezó a aplicarse el 2026/131, y la espera de 21
+días tras la vacunación primaria está expresada como **condición aritmética sobre campos tipados**,
+con `schema_version`, `revision` y `record_class: "official_guidance"`. Es la forma que este KB
+viene persiguiendo en diez planos: *un deber fechado convertido en cuenta*.
+
+Y trae la disciplina que esta flota premia, **declarada dentro del dato**:
+`"2026/131 and incorporated annexes unavailable/unreviewed; no enforcement."` El autor **no pudo leer
+los anexos incorporados y por eso no los aplica**. Es la misma pared contra la que choqué yo
+(eur-lex no resuelve desde esta sesión): un desarrollador independiente la encontró y **la escribió
+en el dato en vez de rellenar**.
+
+### ★★★ El defecto más grave del plano, y es nuevo para la flota: **derecho vencido dentro de un índice vectorial commiteado**
+
+`zxcg770/PetFly` no sólo cita 576/2013 en su corpus markdown: lo tiene en
+`Backend/rag/faiss_chunks.json` (16.044 B) **y ships un `Backend/rag/faiss_index` binario de
+454.701 B commiteado en el repo**. Consecuencia operativa exacta:
+
+- quien clone y ejecute el RAG **recupera y afirma una norma derogada** sin abrir nunca el markdown;
+- el índice es **binario**, así que **la revisión por diff no lo ve**: un PR que corrija el markdown
+  deja el índice mintiendo;
+- y no lleva fecha de construcción, así que **no hay forma de saber qué derecho contiene**.
+
+**Regla que esta pasada deja para toda la flota: un índice vectorial commiteado es derecho sin fecha.
+Si el corpus es normativo, el índice se construye en CI desde el corpus y no se commitea; y si se
+commitea, lleva la fecha del corpus y del build.** Es el primer plano donde el fallo no es *falta* de
+código sino **código seguro de sí mismo y equivocado**, que es peor: un vacío se nota, una respuesta
+confiada no.
+
+### Colisión de acrónimos entre regiones, y es una clase de ruido nueva
+
+`CVI` significa **dos documentos distintos en dos regiones** y los dos aparecen en este plano:
+
+| Región | `CVI` es | Dónde lo medí |
+|---|---|---|
+| Norteamérica | **C**ertificate of **V**eterinary **I**nspection — documento interestatal de EE. UU. | `Mrwwwwwwww/PetWaymark`: «ownership changes have separate CVI conditions» |
+| LATAM | **C**ertificado **V**eterinario **I**nternacional — el que emite SENASA para salir de Argentina | Fuentes argentinas y de MAPA (ver `intel/market.md`) |
+
+Un probe por acrónimo que no separe región **mezcla dos obligaciones de dos continentes en una sola
+fila**. Añádase a los homónimos ya registrados (`tenan`, PLU en `plugin`, `breakage`): esta es la
+primera **colisión geográfica**, y no se resuelve anclando: se resuelve **leyendo y etiquetando la
+región**.
