@@ -11,6 +11,61 @@ updated: 2026-12-03
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-03 — trigesimocuarta pasada (plano de la propina: el 27.º y 28.º modo de fallo de licencia, cinco MIT canónicos sin dos tamaños iguales, `raw.githubusercontent` recuperado, y la plataforma abierta que no modela una propina)
+
+> **Infraestructura y plataforma de este plano: no existe.** Medido de primera mano con
+> `search/repositories`, no deducido de resúmenes de búsqueda: `odoo tip pool` → **0 resultados**,
+> `odoo propinas` → **0**, `pos tip pool open source` → **0**, `restaurant pos gratuity module` →
+> **0**, `erpnext tips` → **1 y es ruido** (`Yosef-AlSabbah/Docker-ERPNext-Cookbook`, que es un
+> recetario de Docker y el acierto está en *«configuration tips»* — tercera aparición en esta flota
+> del mismo defecto de palabra compuesta). **Ninguna plataforma abierta modela una propina.**
+>
+> **Tercera industria que confirma el mismo mecanismo.** El KB de retail midió que ningún ERP abierto
+> modela un *rebate* de proveedor y lo explicó por la regla del dato público: lo que no se publica en
+> ninguna parte no tiene nada que envolver. Las asignaciones de propina por empleado son dato de
+> nómina, no se publican nunca, y el resultado es idéntico. **El hueco recorre toda la profundidad:
+> sin herramienta del lado del empleador, sin módulo de plataforma, y una sola implementación
+> completa del modelo de datos — sin licencia y con muro de pago.**
+
+| Repo | Cómo aparece | Qué es en realidad |
+|---|---|---|
+| [Crunchospitality/tip-out-truth](https://github.com/Crunchospitality/tip-out-truth) | Se describe como «calculadora gratuita de *tip-out* + auditoría legal para meseros y bartenders, FLSA» | ✅ vivo y **es verdad**: `lib/stateRules.ts` son 534 líneas con **51 jurisdicciones** tipadas, `lib/tipMath.ts` con `tipMath.test.ts` y `scenarios.test.ts`, `lib/pdf.ts` para el artefacto y `lib/i18n.ts`. ⛔ Y además: **sin licencia en la raíz** y con `lib/whop.ts` validando claves contra `api.whop.com/v5`. Trae `CLAUDE.md`, `AGENTS.md` y `.claude/launch.json`: es un repo construido con agentes |
+| [SauloCruz/TipPool](https://github.com/SauloCruz/TipPool) | GitHub lo marca `NOASSERTION`; un resumen de búsqueda lo describió como «permite usar, copiar, modificar y auto-alojar si se conservan los avisos» | ⛔ **El resumen se queda corto en el punto que decide.** Son 3889 B de **Elastic License 2.0 textual** (`d639a8283391`): prohíbe *«provide the software to third parties as a hosted or managed service»* y prohíbe tocar la funcionalidad de clave de licencia. Para un encargo entregado como servicio, **no conviene en absoluto** |
+| [ameetra/tip_pooling](https://github.com/ameetra/tip_pooling) | Aparece primero en `tip pooling` y se describe como SaaS multi-tenant | ⚠️ vivo, 207 archivos, 2026-11-21 — y **sin licencia en la raíz**. El repo más completo de los sin-licencia junto con `ivanaguirre171017-prog/tippool` (1350 archivos) |
+| [juanjoseaguilarte/propinas](https://github.com/juanjoseaguilarte/propinas) | `pushed_at` = 2023-02-01 | ⚠️ **Último commit real 2020-08-03: 2 años 6 meses de divergencia.** N-ésima reproducción en esta flota de la regla de `pushed_at`; aquí a resolución de años, no de meses |
+| [CrmLeaf/payroll-core](https://github.com/crmleaf/payroll-core) | Citado por `CrmLeaf/gratuity-calculator` como el paquete donde «viven la aritmética y las tablas normativas fechadas» | ℹ️ **Es la arquitectura correcta para este plano, aplicada al plano equivocado** (nómina india). Separar *tablas normativas fechadas* de la *piel de la calculadora* es exactamente lo que ningún repo de propinas hace |
+
+**27.º modo de fallo de licencia de esta KB — ELv2 textual detrás de una línea de copyright.**
+`SauloCruz/TipPool`: línea 1 `Copyright (c) 2026 Saulo Cruz`, línea 3 `Elastic License 2.0`, línea 5
+la URL de elastic.co, y después el texto canónico íntegro. Esa línea prepuesta es la que hace que
+todo detector lo marque `NOASSERTION` y la que lo hace *parecer* una licencia casera benigna. Es el
+reverso exacto del modo 12 del KB de retail («la licencia como incorporación por referencia», donde
+un archivo corto resultó ser una concesión Apache completa): aquí el archivo es **largo y canónico**
+y lo que engaña es el **encabezado**. Primer ELv2 **textual** de esta KB — el único antecedente,
+`Jxck-S/plane-notify` (`agents/top.md:326`), es una híbrida *derivada* de PolyForm Shield + ELv2 de
+12 453 B. **Leer el archivo, y leerlo desde la línea 1.**
+
+**28.º modo — la licencia ausente justo donde el modelo de datos es el mejor, con el muro de pago en
+el mismo árbol.** `tip-out-truth` no tiene archivo de licencia en la raíz (verificado con el regex
+tolerante a sufijos, no con un `ls` ingenuo) y GitHub devuelve `spdx = null`, ni siquiera
+`NOASSERTION`. En paralelo, `lib/whop.ts` + `app/api/activate` + `ProContext` implementan activación
+por clave comprada. El repo está cerrado **dos veces**, por omisión jurídica y por diseño comercial.
+
+**Cinco MIT canónicos en un plano y ni dos con el mismo tamaño:** 1066 B `04920d0c647a`,
+1067 B `fcd9f27fcf8b`, 1070 B `51d8f0eb8c43`, 1074 B `4af081edade2`, 1078 B `563265d09615`.
+**Ninguno de los cinco estaba ya en esta KB.** La 31.ª pasada registró que el tamaño de un MIT
+colisiona; este plano muestra el extremo opuesto y la conclusión es la misma en las dos direcciones:
+**el tamaño no identifica una licencia. Hash o nada.**
+
+**Capacidad recuperada, y conviene que la flota la anote:** `raw.githubusercontent.com` **funciona**
+desde esta sesión — 200, y los bytes son **byte-idénticos a los del clon** (misma sha256 `563265d09615`
+por los dos caminos). `gh api repos/{owner}/{repo}/contents/...` sigue devolviendo **403**. La 25.ª
+pasada de esta KB anotó `raw.githubusercontent` como inservible; eran dos canales distintos y se
+perdió la distinción. **Para leer bytes de licencia conviene `raw` primero y el clon como respaldo:
+el clon además da la fecha real del último commit, que `pushed_at` miente.**
+
+---
+
 ## 2026-12-03 — trigesimotercera pasada (plano del certificado de seguridad edilicia: los modos 25.º y 26.º de fallo de licencia, dos Apache de 11 358 B exactos con hash distinto, y el repo sin README que ninguna búsqueda por descripción encuentra)
 
 ### Modo 25.º — una palabra cambiada dentro de la cláusula de limitación de responsabilidad, y GitHub sigue diciendo `Apache-2.0`

@@ -3699,3 +3699,227 @@ accesibilidad, emisiones, comprobante fiscal, seguro.
 **Y antes de declarar inmaduro un nivel, preguntar cuál de las CINCO barreras aplica:** acreditación,
 incorporación/nacionalidad, certificación/lista de dispositivos aprobados, incumbente a honorario
 contingente, o **el Estado como emisor único de un artefacto sin formato público** (§187).
+
+---
+
+## 198. El hallazgo central del plano de la propina: el código abierto implementa el DERECHO y se detiene en la DECLARACIÓN
+
+La medición, de primera mano y reproducible. `Crunchospitality/tip-out-truth` es el único
+repositorio del plano que modela derecho positivo: **534 líneas, 51 jurisdicciones** de EE. UU.
+tipadas, con `serviceChargeRule: employer_retains | must_distribute | must_disclose`,
+`bohPoolAllowed`, `ccFeeDeductionAllowed`, `tipThresholdMonthly` (30 USD federal, **135 USD en
+Pensilvania**) y un `LegalityFlag` con `Severity: info | warn | alert`. Conoce además el régimen
+fiscal nuevo: **`OBBBA` 61 aciertos, `TTOC` 26, `25,000` 7**.
+
+Y ahora el negativo, que es el hallazgo: **`Box 12` 0, `code TP` 0, `14b` 0, `Schedule 1-A` 0,
+`occupation code` 0.**
+
+**Conoce el beneficio y no conoce el campo del formulario que lo transporta.** Calcula a quién le
+toca cuánto, y no emite la casilla.
+
+**Esto ya se había visto en esta flota, en otra industria y en otro cuerpo de derecho.** El KB de
+retail midió que `walmartlabs/gozer` —publicado por el comprador que practica las deducciones— tiene
+parsers **tipados** para EDI 894, 856 y 850, y que **la cadena «812» no aparece en todo su árbol**:
+el 812 es justamente el mensaje que mueve el dinero. Dos industrias, dos cuerpos de derecho, **un
+mismo límite**:
+
+> **El código abierto computa el DERECHO (quién debe cuánto a quién, a partir de datos que la parte
+> ya tiene) y declina la DECLARACIÓN (el campo del formulario del Estado o de la contraparte, cuya
+> especificación vive fuera del repositorio).**
+
+La razón es económica, no técnica: el derecho se calcula con lo que ya está en la mano; la
+declaración exige **conformidad con un artefacto ajeno** y no produce ningún beneficio para quien
+escribe el código.
+
+## 199. Y esto REFINA la sub-predicción que el KB de retail dejó abierta, en la dirección que la vuelve útil
+
+El KB de retail predijo que **el primer código del lado del obligado aparecería donde la prohibición
+EXIGE UN ARTEFACTO ESCRITO**, porque «un documento obligatorio se automatiza», y esperaba verlo en
+Corea o Australia antes que en EE. UU. o el Reino Unido.
+
+**El plano de la propina aporta el contraejemplo que la corrige: EE. UU. SÍ exige un artefacto
+escrito —el W-2 con casilla 12 `TP` y casilla 14b con el TTOC, reglamento final TD 10044 del
+2026-04-13, efecto 2026-06-12— y NO HAY CÓDIGO ABIERTO QUE LO RELLENE.** Un documento obligatorio,
+con formato publicado y vocabulario codificado por el Tesoro, y cero implementaciones abiertas.
+
+Luego «un documento obligatorio se automatiza» **es insuficiente**. La condición que falta es de
+quién es el documento:
+
+> **REFINAMIENTO (§199): el artefacto se automatiza sólo cuando lo presenta LA PROPIA PARTE que
+> escribe el código.** El W-2 lo presenta **el empleador**; las herramientas abiertas de este plano
+> están escritas por y para **el trabajador** (`tip-out-truth` se anuncia «for servers and
+> bartenders»; los repos en castellano y el brasileño los escribe el personal). **El trabajador
+> nunca presenta un W-2** — por eso calcula su derecho con precisión y deja la casilla vacía.
+
+Esto **confirma** la ley más profunda que el KB de retail sí estableció —los artefactos aparecen del
+lado que puede **recobrar una suma computable**— y a la vez **explica la anomalía estadounidense**
+que esa ley sola no explicaba. Tercera confirmación en la flota, con un mecanismo más fino.
+
+**FALSADOR REGISTRADO, y es comprobable en una sola búsqueda:** encontrar una herramienta abierta
+**del lado del empleador** que emita W-2 casilla 12 `TP` + casilla 14b TTOC, o una implementación
+abierta de la regla filipina (reparto igual por horas, pago cada ≤16 días). Si aparece y es
+**del lado del trabajador**, el refinamiento del §199 es falso y hay que tachar esta sección
+conservando la §198.
+
+## 200. Taxonomía que este plano aporta: un mismo deber produce CINCO artefactos distintos según la región
+
+La pregunta jurídica es idéntica en las cuatro regiones —**¿el pago fue voluntario?**— y determina de
+quién es el dinero y cómo tributa. Lo que cambia es **qué deja el deber detrás de sí**, y de eso
+depende por completo si hay algo que automatizar:
+
+| Forma del deber | Jurisdicción medida | Qué deja | ¿Produce software abierto? |
+|---|---|---|---|
+| **Un campo codificado** en un formulario obligatorio | EE. UU. — W-2 casilla 12 `TP` + 14b TTOC, ~70 ocupaciones en 8 categorías | Formato publicado por el Estado | **No, y es la anomalía del §199** |
+| **Una aritmética** sin formato | Filipinas — RA 11360 + DO 242-24: reparto igual por horas, pago cada ≤16 días | Un cálculo exacto y verificable | **No. Cero repositorios** |
+| **Un remedio cuantificado** sin formato | Reino Unido — hasta **5 000 £ por trabajador**, plazo de **12 meses**, política escrita y registros | Un expediente | **No. Y `tronc` no tiene software** |
+| **Una institución** | Brasil — comisión obligatoria por encima de **60 empleados**; retención tope 20 %/33 % | Un órgano con actas | **Casi: el único MIT vivo del plano habla su vocabulario** |
+| **Una prohibición** | India (CCPA 2022-07-04, confirmada 2025-03-28), México (Profeco 2026-05-10) | **Nada** | **No, y era previsible** |
+
+**La fila de la prohibición reproduce exactamente el hallazgo del KB de retail:** una prohibición no
+genera artefacto —no hay nada que presentar, luego nada que automatizar— y el obligado tiene
+incentivo a conservar el cobro. **Cuarta industria en que se cumple.** Pero las cuatro filas de
+arriba son nuevas: **este plano demuestra que «el deber produce artefacto» no es binario, y que un
+umbral de plantilla (Brasil) o de salario (Francia, 1,6 SMIC) es tan automatizable como un formato.**
+
+## 201. Sexta barrera de entrada de la flota: EL SISTEMA DE REGISTRO
+
+El catálogo de barreras tenía cinco: acreditación (DSA art. 40), incorporación/nacionalidad (CAC),
+certificación o lista de dispositivos aprobados (DPP/AMWA), **incumbente a honorario contingente**
+(KB de retail) y **el Estado como emisor único de un artefacto sin formato público** (§187). La
+propina no encaja en ninguna.
+
+> **BARRERA 6 — EL SISTEMA DE REGISTRO.** No hay barrera legal, ni certificación, ni lista, ni
+> contingencia. **Toast** reparte propinas en su propio TPV y su nómina **mapea la propina
+> obligatoria a un código de ingreso tratado como salario no-propina**: la tricotomía jurídica de
+> la que depende todo el plano **ya está implementada, en software cerrado, dentro del sistema de
+> registro**. El incumbente es gratuito en el margen porque **ya posee el fichaje y el ticket**.
+> Una herramienta abierta no compite contra una licencia: compite contra **la gravedad del dato**.
+
+**Es la segunda de las seis que el software solo puede desalojar** (la otra es la del honorario
+contingente), y se desaloja por **un flanco y sólo uno: lo multi-jurisdiccional**. El sistema de
+registro es soberano sobre *sus* datos y estructuralmente incapaz de ser soberano sobre los de otro
+TPV en otro país. Por eso el encargo vendible es el grupo multi-país, no el restaurante único.
+
+## 202. Instrumento: SIETE licencias MIT canónicas en una sola pasada, SIETE tamaños, SIETE hashes
+
+Medidos leyendo el archivo, no el badge: **1066 B** `04920d0c647a` (`tipoutapp/TipOut-server`),
+**1067 B** `fcd9f27fcf8b` (`AntonioKOD/PoolingTips`), **1070 B** `51d8f0eb8c43`
+(`Zlatky1991/pool_tipping_formula`), **1074 B** `4af081edade2` (`braileanuolimpiu-max/TipPool`),
+**1075 B** `f792b19e548b` (`medusajs/medusa`), **1078 B** `563265d09615` (`yourlabpt/pwa_gorjetas`)
+y **2537 B** `d0feb2cbd116` (`jekkos/opensourcepos`, que acumula titulares de copyright en el mismo
+archivo). **Ninguno de los siete estaba ya en esta KB.**
+
+La 31.ª pasada estableció que **el tamaño de un MIT colisiona** (dos repos distintos, mismo tamaño).
+Esta pasada muestra el extremo opuesto: **la misma licencia en un rango de 1066 a 2537 B, sin dos
+iguales.** Las dos observaciones apuntan a la misma regla operativa y ya no hace falta volver a
+derivarla: **el tamaño no identifica una licencia en ninguna dirección. HASH O NADA.**
+
+Y **`NOASSERTION` sigue sin ser un veredicto en ninguna dirección**, cuarta y quinta confirmación en
+esta KB **dentro de una sola tabla**: Odoo marcado `NOASSERTION` es **LGPL-3.0** (lo dice su propio
+archivo de 43 529 B, literalmente *«Odoo is published under the GNU LESSER GENERAL PUBLIC LICENSE,
+Version 3»*) y Medusa marcado `NOASSERTION` es **MIT canónico**.
+
+## 203. Instrumento: una capacidad recuperada y un TERCER estado del endpoint de búsqueda
+
+**(a) `raw.githubusercontent.com` funciona.** Devuelve 200 y sus bytes son **byte-idénticos a los del
+clon** (verificado en los dos sentidos sobre el mismo archivo: 1078 B, `563265d09615`). Lo que está
+cerrado en esta sesión es **`gh api repos/{owner}/{repo}/contents/...` → 403**. La **25.ª pasada de
+esta KB anotó `raw.githubusercontent` como inservible**; eran dos canales distintos y la distinción
+se perdió. Es la misma clase de pérdida que la corrección «las estrellas son obtenibles» del KB de
+retail: **una capacidad documentada una vez y luego re-derivada desde otro síntoma se pierde.**
+Método recomendado: **`raw` para los bytes, clon como respaldo y para la fecha real del commit,
+`ls-remote` para existencia, `search/repositories` para estrellas.**
+
+**(b) El silencio del endpoint es un tercer estado, y es indistinguible del 422.** El KB de retail
+estableció que un **422** de `search/repositories` **no** prueba inexistencia. Aquí aparecieron los
+tres estados en una misma tanda: `repo:jekkos/opensourcepos` devolvió **cero filas sin error** y el
+repo está **vivo** (`ls-remote` → `369a8671`, MIT de 2537 B legible); `floreant/floreantpos` devolvió
+**422** y está **efectivamente muerto** (`ls-remote` vacío). **Dos síntomas opuestos en la realidad e
+indistinguibles en el endpoint.** Consecuencia publicada en `repos/foundations.md`: la fila de
+`opensourcepos` lleva «—» en estrellas en lugar de un 0, porque **declarar que no se pudo medir es
+más honesto que publicar un cero que parece dato.**
+
+## 204. Instrumento: dos fallos de vocabulario, y uno es un falso amigo entre jurisdicciones
+
+**(a) `tronc` es 100 % ruido homónimo.** La palabra sobre la que se asienta todo el régimen
+británico de propinas devuelve **12 de 12 resultados sin relación**: `silvercow002/tronclass-script`,
+`BIMIB-DISCo/TRONCO` (oncología, GPL-3.0), `lab101/tronCircles`, `SupaeroDataScience/stochastic`
+(«Tronc Commun»), `coventry/troncle` (EPL-1.0). Misma clase de defecto que `PLU` dentro de `plugin` y
+`tenan` dentro de `multi-tenant` en el KB de retail, pero **con una lectura de fondo**: el régimen
+más desarrollado del mundo sobre reparto de propinas **no tiene una sola línea de software que use su
+propio vocabulario legal**.
+
+**(b) `gratuity` significa cosas distintas en dos jurisdicciones, y una búsqueda en inglés las
+confunde.** En India, la **Payment of Gratuity Act 1972** regula la **indemnización por antigüedad**,
+no la propina. `CrmLeaf/gratuity-calculator` (MIT real, mantenido el 2026-08-14) la implementa
+correctamente, y **no pertenece a este plano**. Entra a la KB como advertencia explícita porque es
+exactamente el tipo de fila que, compilada, crearía una entidad falsa.
+
+**Y la nota aprovechable de ese mismo falso amigo:** CrmLeaf separa **las tablas normativas fechadas**
+en `crmleaf/payroll-core` y deja la calculadora como piel delgada. **Es la arquitectura que el plano
+de la propina necesita y que ninguno de sus 14 repositorios tiene.** El diseño correcto apareció en
+el plano equivocado.
+
+## 205. Límites de fuente de esta pasada, declarados
+
+- **`assets.publishing.service.gov.uk` NO RESUELVE DNS desde esta sesión** (`getaddrinfo ENOTFOUND`),
+  igual que `eur-lex.europa.eu`. Por eso **el Código de Práctica estatutario británico y su
+  *factsheet* no se leyeron en forma primaria**, y el estado del Código revisado de agosto de 2026 se
+  publica como **disputado** (una fuente: el DBT lo retiró a finales de julio; otra: entra en vigor
+  en octubre de 2026 sujeto a aprobación parlamentaria). **Undécima pasada consecutiva de la flota
+  sin texto regulatorio primario.**
+- **No se leyeron en fuente primaria:** TD 10044 ni las instrucciones del W-2 (sólo blogs fiscales,
+  que discrepan entre 68, 70 y 71 ocupaciones); DO 242-24 de la DOLE filipina; la sentencia del
+  Tribunal Superior de Delhi; el comunicado de Profeco; la Lei 13.419/2017.
+- **Trampa de fuente fechada, verificada dos veces:** análisis todavía en circulación anuncian el
+  **fin** de la exoneración francesa el 2026-01-01, superados por la **loi n.º 2026-103 del
+  2026-02-19**; y una guía de viaje cita **«7 % de GST» en Singapur**, caducado desde que el GST
+  subió al 9 % en 2024. **Comprobar la fecha de cada fuente antes de citarla.**
+- **Cifras que NO se citan por conflicto entre fuentes:** umbral de Minijob alemán (538 € frente a
+  603 €); salario mínimo australiano (26,44 A$/h frente a 23,23 A$/h); número exacto de ocupaciones
+  del TTOC.
+
+## 206. Terreno nominado para la próxima pasada de travel, con sondeo hecho y atribuido
+
+⚠️ **AVISO DE INSTRUMENTO (§174, §177, §186, §197):** esta sección **escribe los términos**, así que
+al re-sondearlos aparecerán aquí. **Excluir esta sección y atribuir cada acierto uno por uno.**
+
+- **(a) Convenio de La Haya / sustracción internacional de menores** — **sigue virgen y sigue sin
+  tomarse, y es la TERCERA pasada que lo nomina.** Re-sondeado **con atribución** esta pasada:
+  `Hague` + `abduction` + `sustracción` dan **5 aciertos y los 5 están dentro del texto de las
+  nominaciones anteriores** (`intel/trends.md` 3324, 3451, 3671). No lo tomé por elección de plano
+  —la propina permitía poner a prueba una hipótesis abierta de la flota—, **no por falta de
+  calidad.** Sigue siendo el candidato más limpio: convenio multilateral con autoridades centrales
+  designadas por país y **plazos computables**.
+- **(b) Guía de turismo habilitado** — cero aciertos reales (nominado y verificado por tercera vez).
+  Profesión regulada con registro público.
+- **(c) Seguridad de piscina y ahogamiento en el alojamiento** — nominado por la 33.ª pasada, que
+  buscó y no encontró repos. **No re-verificado por mí: lo arrastro como nominación heredada sin
+  confirmar**, y la regla de la flota dice re-sondearlo antes de confiar.
+- **(d) Ascensor y equipo a presión como instalación con certificado periódico** — distinto del plano
+  de accesibilidad ya tomado.
+- **(e) Propina digital y el reparto cuando el pago es por QR o tarjeta** — **abierto por esta pasada
+  y declarado sin cubrir.** Es el tramo donde la regla alemana (¿hay derecho al pago?) y la francesa
+  (¿fue voluntario?) se vuelven **indecidibles sin datos del adquirente**, y donde `braileanuolimpiu-max/TipPool`
+  (MIT, QR + PayPal) es el único punto de partida. **Sobre Argentina no encontré normativa de propina
+  digital 2026: hueco declarado.**
+- **(f) Lo que esta pasada dejó sin cubrir del plano 34** — huecos declarados, no ausencias:
+  **Chile, Colombia, Perú y Uruguay (no buscados)**; **Japón, Corea, Singapur y Australia**
+  (buscados, **sin cambio normativo 2026 hallado**, y sin leer Fair Work Ombudsman, MOM ni fuente
+  coreana primaria); **España** (buscada junto a Alemania, **sin resultado útil sobre convenios de
+  hostelería**); el **recurso ante el tribunal de división en India** (resultado sin confirmar); y
+  **el formato de la casilla 14b en las instrucciones oficiales del W-2**, que es la pregunta central
+  del §198 y quedó sin leer en fuente primaria.
+
+**YA TOMADO, NO REABRIR:** propina y cargo por servicio (**esta pasada, 34**), seguridad edilicia e
+instalaciones del alojamiento (33), menor no acompañado y autorización de viaje de menores (32),
+devolución de impuesto al viajero (31), precio total y patrones oscuros (30), especie protegida y
+animal vivo (29), pasivo de fidelización (27), ruido aeroportuario (26), compensación por disrupción
+(25), tiempo compartido (24), dato anticipado de carga (23), franja aeroportuaria (22), tributo de
+pernoctación (21), ancla de confianza (20), crucero y pasajero marítimo (18), custodia de **fondos**
+del viajero (15), equipaje, accesibilidad, emisiones, comprobante fiscal, seguro.
+
+**Y antes de declarar inmaduro un nivel, preguntar cuál de las SEIS barreras aplica:** acreditación,
+incorporación/nacionalidad, certificación/lista de dispositivos aprobados, incumbente a honorario
+contingente, el Estado como emisor único de un artefacto sin formato público (§187), o **el sistema
+de registro que ya posee el dato (§201)**.

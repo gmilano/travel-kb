@@ -1673,3 +1673,65 @@ ninguna plataforma abierta tiene:
 ⚠️ **Cautela de licencia sobre el esqueleto:** Odoo Community es **LGPL-3.0**, no MIT. Un módulo
 Odoo es un derivado y hereda. Para un cliente que exija código propietario, el esqueleto correcto no
 es Odoo sino `ifc_checker` (MIT) más un modelo de datos propio.
+
+---
+
+## Capa vertical del plano de la propina (34.ª pasada, 2026-12-03)
+
+> **La pregunta de esta sección es la que el KB de retail dejó planteada para toda la flota: ¿hay una
+> plataforma abierta que ya opere el proceso, para montarle una capa agentic encima? Para la propina,
+> la respuesta medida es NO.** Y el nivel de entrada no está ocupado por un software gratuito
+> bendecido por el incumbente, ni por una firma a honorario contingente: está ocupado por
+> **el sistema de registro**, que ya tiene el dato.
+
+### Lo que se midió de primera mano, no deducido de resúmenes
+
+| Consulta a `search/repositories` | Resultados | Lectura |
+|---|---|---|
+| `odoo tip pool` | **0** | Ningún módulo Odoo abierto de reparto de propinas |
+| `odoo propinas` | **0** | Tampoco en castellano |
+| `erpnext tips` | **1, y es ruido** | `Yosef-AlSabbah/Docker-ERPNext-Cookbook`: recetario de Docker, el acierto está dentro de *«configuration tips»*. Tercera aparición en la flota del defecto de palabra compuesta (tras `PLU`⊂`plugin` y `tenan`⊂`multi-tenant`) |
+| `pos tip pool open source` | **0** | — |
+| `restaurant pos gratuity module` | **0** | — |
+
+**Ninguna plataforma vertical abierta modela una propina.** Ni Odoo (LGPL-3.0, verificado en el
+archivo), ni ERPNext/Frappe HRMS (GPL-3.0), ni Dolibarr (GPL-3.0). Declaro el alcance con precisión:
+**busqué por repositorio y por módulo; no auditué el código fuente de cada ERP función por función.**
+Si existe un `hr_tips` en algún repositorio corporativo de terceros, esta medición no lo vería.
+
+### Quién ocupa hoy el nivel de entrada — y es la parte comercialmente decisiva
+
+| Plataforma | Qué resuelve | Modelo | Por qué importa para un encargo |
+|---|---|---|---|
+| **Toast** (Tips Manager + Toast Payroll) | Pooling y *tip-out* dentro del propio TPV, y **mapeo de la propina obligatoria a un código de ingreso tratado como salario NO-propina** en la nómina | Cerrado, incluido en la suscripción del TPV | **La tricotomía jurídica sobre la que gira todo el plano ya está implementada — en software cerrado y dentro del sistema de registro.** El incumbente no tiene que convencer a nadie: ya posee el reloj y la venta |
+| **Gratuity Solutions / GratShare** | Motor dedicado de pools, *tip-outs*, cargos por servicio y exportación a nómina | Cerrado, SaaS | Es el especialista puro del plano; define el vocabulario de producto que un cliente va a citar |
+| **etip** | Reparto y distribución de propinas | Cerrado, SaaS | Competidor directo del anterior |
+| **Gusto** | Integra gestión de propinas con nómina y RR. HH. | Cerrado, SaaS | Es la ruta por la que el problema entra como «asunto de nómina» y no como «asunto de hostelería» |
+
+### La sexta barrera de entrada de esta flota: **el sistema de registro**
+
+El catálogo de barreras que esta flota viene construyendo tenía cinco entradas: acreditación
+(DSA art. 40), incorporación/nacionalidad (CAC), certificación o lista de dispositivos aprobados
+(DPP/AMWA), **el incumbente a honorario contingente** (KB de retail) y **el Estado como emisor único
+de un artefacto sin formato público** (§187 de esta KB). El plano de la propina no encaja en ninguna
+y aporta la sexta:
+
+> **Barrera 6 — EL SISTEMA DE REGISTRO.** No hay barrera legal, ni certificación, ni lista, ni
+> contingencia. El incumbente es gratuito *en el margen* porque **ya tiene el fichaje y ya tiene el
+> ticket**, y el reparto es una función derivada de dos datos que él custodia. Una herramienta
+> abierta no compite contra una licencia: compite contra **la gravedad del dato**, y antes de
+> calcular algo tiene que conseguir datos que no posee.
+
+**Cómo se vende contra esta barrera, concretamente.** No por precio ni por funcionalidad de reparto
+—eso ya viene incluido—, sino por las **dos cosas que el sistema de registro estructuralmente no
+hace**: (1) **ser multi-TPV y multi-país**, porque un grupo hotelero con Toast en EE. UU., otro TPV
+en España y un tercero en Brasil no tiene ningún sistema que reparta con la regla correcta en cada
+sitio; y (2) **defender el reparto ante un tercero** —tribunal británico, DOLE filipina, Profeco
+mexicana, comisión brasileña de más de 60 empleados—, que exige **tabla normativa fechada,
+trazabilidad y documento**, no un informe de TPV. El TPV calcula; **nadie adjudica**.
+
+⚠️ **Cautela de licencia sobre el esqueleto, repetida aquí porque aquí es donde se decide:** el reloj
+(Kimai) es **AGPL-3.0** y el copyleft alcanza el servicio; la nómina abierta (Frappe HRMS) es
+**GPL-3.0**. Para entregable propietario, los dos se **integran por API** y no se derivan. Los únicos
+permisivos verificados del substrato son `jekkos/opensourcepos` (MIT, 2537 B, `d0feb2cbd116`) y
+`medusajs/medusa` (MIT, 1075 B, `f792b19e548b`, marcado `NOASSERTION` por GitHub).

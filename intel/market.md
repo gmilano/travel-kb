@@ -1776,6 +1776,40 @@ egreso) es **exactamente** lo que `IfcOpenShell/voxelization_toolkit` (MIT, 96�
 (China), y ninguno de los dos se puede licenciar (ver `agents/top.md`, pasada 33). Es un hueco de
 implementación sobre una base permisiva y viva: el encargo más limpio de la región.
 
+
+#### Añadido 2026-12-03 (34.ª pasada) — plano de la propina: la única región que creó un campo legible por máquina
+
+**El hecho:** Estados Unidos es, de las cuatro regiones, **la única que convirtió el deber en un
+campo codificado de un formulario obligatorio**. La *One Big Beautiful Bill Act* (firmada en julio de
+2025) creó una deducción de hasta **25 000 USD de propinas declaradas por declaración**, para los
+ejercicios **2025 a 2028**. El Tesoro cerró la lista de ocupaciones con el reglamento final
+**TD 10044, publicado el 2026-04-13 y con efecto el 2026-06-12**: en torno a **70 ocupaciones
+agrupadas en 8 categorías**, y **cada una con un código de tres dígitos, el Treasury Tipped
+Occupation Code (TTOC)**. ⚠️ *Las fuentes discrepan en el número exacto —68, 70 o 71— y son todas
+blogs fiscales secundarios: publicar «en torno a 70», nunca una cifra exacta.*
+
+**Y esto es lo que lo vuelve un plano de software y no un plano de asesoría:** la propina deja de ser
+un importe y pasa a ser **un importe más un código**. El formulario **W-2** lo transporta en la
+**casilla 12 con el código `TP`** (total de propinas en efectivo declaradas al empleador) y en la
+**nueva casilla 14b**, que admite **hasta dos TTOC**, donde un **`000`** significa que parte de las
+propinas vienen de una ocupación no cualificada. El trabajador reclama en el **Schedule 1-A**. Un
+código publicado, un campo nuevo y una regla de relleno: eso es exactamente lo que el open source
+sabe implementar.
+
+**Capa estatal, y es la que de verdad decide el cálculo.** No hay marco federal de IA y se cuentan
+**38 estados con más de 100 leyes de IA**, lo que complica a cualquier operador multiestado; la
+**California AI Transparency Act** rige desde **enero de 2026**. Para este plano pesan más las normas
+laborales: la *Fair Workweek* de Nueva York y la ley estatal de Oregón condicionan la programación de
+turnos, que es el insumo del reparto. Y el mínimo con *tip credit* sigue fragmentado: **7,25 USD**
+federal de mínimo, **2,13 USD** de salario en efectivo para personal con propina, umbral federal de
+**30 USD/mes** de propinas frente a los **135 USD/mes de Pensilvania**.
+
+**La oportunidad, y es inmediata:** existe **un** repositorio que modela las 51 jurisdicciones
+estadounidenses con los tipos correctos (`Crunchospitality/tip-out-truth`), **conoce la OBBBA (61
+aciertos), el TTOC (26) y los 25 000 USD (7)** — y tiene **cero aciertos** en `Box 12`, `code TP`,
+`14b`, `Schedule 1-A` y `occupation code`. **Nadie, abierto, rellena el campo.** Y encima ese repo
+**no tiene licencia** y lleva muro de pago. El encargo de América del Norte es por tanto el más
+definido de las cuatro regiones: **emitir la casilla**, con tabla normativa fechada por estado.
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -3308,6 +3342,61 @@ documentada bajo la Directiva. El argumento es el plazo, no la eficiencia (ver P
 leída en primario. El reglamento turco y el ERP tipo O francés vienen de prensa y de una guía
 comercial francesa. La orden rusa se conoce **por el README de un repositorio**.
 
+
+#### Añadido 2026-12-03 (34.ª pasada) — plano de la propina: un remedio computable sin formato, y un umbral de nómina
+
+**Reino Unido — la región con el remedio más caro y sin ningún artefacto que lo canalice.** La norma
+es la **Employment (Allocation of Tips) Act 2023** —⚠️ **ése es su nombre formal; mucha fuente la cita
+como «Act 2024» por su entrada en vigor, y no conviene citar el 2024 como título oficial**— vigente
+desde el **2024-10-01**, junto con el **Código de Práctica estatutario** de la misma fecha. Obliga a
+reparto íntegro y justo, **política escrita** y **registros**. Lo que la vuelve interesante
+comercialmente es el remedio: el trabajador acude al *Employment Tribunal* con **12 meses** de plazo
+—frente a los 3 meses habituales— y el tribunal puede **ordenar revisar la asignación** y conceder
+**hasta 5 000 £ por trabajador**. Se informa que la supervisión pasó a la **Fair Work Agency**, que
+arrancó en **abril de 2026**, sin cambiar el fondo de la ley.
+
+⚠️ **Estado del Código revisado: DISPUTADO, y así hay que venderlo.** Hay un borrador de Código
+revisado fechado en **agosto de 2026** que, una vez en vigor, sustituiría al original conforme al
+art. 27Q de la *Employment Rights Act 1996*. Una fuente sostiene que el **Department for Business and
+Trade retiró el borrador a finales de julio** sin explicación pública; otra, que entraría en vigor en
+**octubre de 2026** sujeto a aprobación parlamentaria. **Son incompatibles y no lo pude resolver:**
+`assets.publishing.service.gov.uk` **no resuelve DNS desde esta sesión**, igual que
+`eur-lex.europa.eu`, así que **ni el Código ni el *factsheet* se leyeron en forma primaria**.
+Decirlo así ante un cliente es la postura correcta: «hay 5 000 £ por trabajador y 12 meses de plazo,
+y el Código aplicable está en revisión de estado incierto».
+
+**Francia — el deber como umbral aritmético sobre la nómina.** La **loi de finances pour 2026 = loi
+n.º 2026-103 du 19 février 2026, art. 5** prorrogó **tres años**, hasta el **2028-12-31**, la
+exoneración de impuesto sobre la renta y de cotizaciones sociales de los pourboires, cuando iba a
+expirar a fines de 2025. Dos condiciones, y las dos son computables: **sólo** empleados cuya
+remuneración mensual quede por debajo de **1,6 SMIC, que para 2026 son 2 916,85 € brutos** (sin
+contar los pourboires), y **el pago tiene que ser voluntario** — un «service» añadido automáticamente
+a la cuenta **no es un pourboire exonerado** y cotiza. Se implementa en nómina y en la **DSN**.
+⚠️ **Trampa de fuente fechada, verificada:** hay análisis todavía en circulación que anuncian **el
+fin del régimen el 2026-01-01**; quedaron superados por la prórroga. Comprobar la fecha de cada
+fuente antes de citarla.
+
+**Alemania — el test binario sin artefacto.** El **§ 3 Nr. 51 EStG** exime el Trinkgeld voluntario
+**sin tope de importe**, y sin cotizaciones. Pero si existe **derecho** a ese pago —por ejemplo
+porque figura en la carta o en el cartel de precios— es **íntegramente imponible y cotizable**, y un
+*service charge* obligatorio **no es Trinkgeld**. El **BFH** resolvió que la propina ingresada en el
+tronc es imponible. ⚠️ **Las fuentes discrepan abiertamente sobre los pools repartidos por el
+empleador** (unas los tratan como exentos si el dinero viene íntegro del cliente, otras avisan de que
+el reparto patronal pone en riesgo la exención): **publicar la discrepancia, no un criterio**. Y el
+umbral de Minijob apareció como **538 €** en una fuente y **603 €** en otra: **no lo cito**.
+
+**Capa de IA de la región, para contexto de encargo:** las obligaciones de transparencia del
+**Reglamento de IA (art. 50)** se aplican desde el **2026-08-02** —hay que avisar al huésped de que
+interactúa con un sistema de IA y etiquetar el contenido generado—; se informa de un diferimiento de
+las obligaciones de alto riesgo a **diciembre de 2027 y agosto de 2028** vía «Digital Omnibus»,
+**que no pude confirmar en fuente oficial**. El **EES** entró en servicio en **abril de 2026** y
+ETIAS añade el cribado previo.
+
+**Oportunidad EMEA:** es la única región donde **la obligación es documental** (política escrita +
+registros) y el remedio está **cuantificado por trabajador**. Eso convierte el entregable en un
+**generador de política y de expediente defendible**, no en una calculadora — y hoy, medido, **no
+existe un solo repositorio que produzca la política británica**. El término `tronc`, sobre el que se
+asienta todo el régimen, devuelve **12 de 12 resultados sin relación** en GitHub.
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -4716,6 +4805,60 @@ aritmética ya escrita por un practicante habilitado** — sin licencia. Reimple
 **clean-room** sobre `voxelization_toolkit` (MIT) y `ifc_checker` (MIT) es un encargo con demanda
 regulatoria fechada y especificación disponible. **No existe en ninguna otra región esa combinación.**
 
+
+#### Añadido 2026-12-03 (34.ª pasada) — plano de la propina: la regla más computable del plano está aquí, y no tiene una línea de código
+
+**Filipinas — la aritmética más limpia que este KB ha encontrado en cualquier plano.** La
+**Republic Act 11360**, aprobada el **2019-08-07**, modificó el **art. 96 del Código del Trabajo**:
+**el 100 % del cargo por servicio va a los empleados cubiertos**, frente al reparto anterior de
+**85 % empleados / 15 % dirección**, que quedó eliminado. El reglamento revisado es el
+**Department Order n.º 242, serie de 2024 (DO 242-24)**, que sustituyó al DO 206-19, y añade las
+reglas que hacen de esto un problema de software:
+
+| Regla de DO 242-24 / RA 11360 | Forma computable |
+|---|---|
+| Reparto «íntegro y **a partes iguales**, según **horas o días efectivamente trabajados**» | División exacta sobre el fichaje. No admite discrecionalidad |
+| Pago **al menos dos veces al mes**, con **no más de 16 días** entre pagos | Condición de calendario verificable sobre el historial de pagos |
+| Cubiertos los **no regulares** y los **desplegados por contratistas**; excluidos los **directivos** | Predicado sobre el padrón de personal, no sobre el contrato |
+| **No cuenta** para el cumplimiento del salario mínimo | Prohíbe exactamente la compensación que un sistema ingenuo haría |
+| Cláusula de **no disminución** de beneficios | Comparación contra el estado anterior: exige historial |
+
+**Y la medición que convierte esto en oportunidad: `service charge distribution employees` devuelve
+2 resultados en GitHub y los dos son basura** (unos términos de servicio de Swedbank y los de
+NiceHash). **La regla más adjudicable del plano entero tiene CERO software abierto.** Existe en
+cambio una calculadora **cerrada** de terceros (`sweldoph.com/calculators/service-charge`): el nivel
+de entrada está ocupado, pero por una página web, no por una plataforma.
+
+**India — prohibición, y por tanto ningún artefacto.** Las directrices de la **CCPA del
+2022-07-04** prohíben añadir el *service charge* de forma automática o por defecto, cobrarlo bajo otro
+nombre, obligar a pagarlo, negar el servicio a quien lo rechace y añadirlo antes del GST. El
+**Tribunal Superior de Delhi las confirmó el 2025-03-28** (jueza Prathiba M. Singh), desestimando los
+recursos de **FHRAI** y **NRAI**, calificando el cargo obligatorio de **práctica comercial desleal**
+porque induce a creer que es un impuesto, y condenando a **1 lakh de rupias a cada recurrente** para
+el fondo de bienestar del consumidor. En **abril de 2025** la CCPA actuó de oficio contra **cinco
+restaurantes de Delhi** que no habían devuelto el cargo. ⚠️ **Se informa de un recurso ante un
+tribunal de división cuyo resultado NO pude confirmar:** tratar la regla como vigente, pero no
+venderla como definitiva.
+
+⚠️ **Y la trampa terminológica de la región, que corrompería la KB si no se dice:** en India
+**«gratuity» NO significa propina**, sino la indemnización por antigüedad de la **Payment of Gratuity
+Act 1972**. Una búsqueda en inglés de herramientas de propina devuelve el ecosistema indio de
+liquidaciones —`CrmLeaf/gratuity-calculator`, MIT y bien hecho— que **no pertenece a este plano**.
+
+**Resto de APAC — hueco declarado, no ausencia.** Busqué cambio normativo 2026 en **Japón, Corea,
+Singapur y Australia y no encontré ninguno**: sólo normas de costumbre en blogs de viaje, que no son
+fuente para un encargo. Lo que sí quedó registrado, por regiones: en **Japón** la propina no es
+costumbre y el *service charge* suele venir incluido en hoteles y restaurantes; en **Corea** los
+establecimientos de gama alta suelen incluir un **10–15 %**; en **Singapur** la cuenta lleva
+habitualmente un **10 % de service charge** más GST. ⚠️ **Una de esas fuentes cita «7 % de GST», que
+está caducado —el GST singapurense está en el 9 % desde 2024—: ejemplo de por qué una guía de viaje
+no sirve como fuente normativa.** Las cifras de salario mínimo australiano aparecieron en conflicto
+(**26,44 A$/h** frente a **23,23 A$/h**) y **no las cito**. **No leí la Fair Work Ombudsman, ni el
+MOM singapurense, ni fuente coreana primaria: eso es cobertura que falta, y una próxima pasada la
+debe tomar.**
+
+**Suministro abierto medido en APAC: CERO repositorios.** Ninguno de los 14 repos del censo
+implementa la regla filipina, la india ni ninguna otra de la región.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -6281,6 +6424,49 @@ de la **Receta 105** (obligación / certificado / veredicto de tres valores), y 
 vencimiento. Y como en el resto del plano, **el competidor real es la carpeta compartida**, no un
 producto (Patrón 40).
 
+
+#### Añadido 2026-12-03 (34.ª pasada) — plano de la propina: LATAM es la única región cuyo deber crea una institución
+
+**Brasil — y es el caso más interesante del plano, porque la ley no produce un documento sino un
+órgano.** La **Lei 13.419/2017** modificó el **art. 457 de la CLT** para regular el reparto entre
+empleados del cargo añadido en bares, restaurantes, hoteles y similares. Los puntos medidos:
+
+| Elemento | Contenido verificado |
+|---|---|
+| El 10 % | **Es costumbre, no es ley.** La norma **no fija** el porcentaje, y el pago sigue siendo **opcional** para el cliente, que puede pedir que se retire de la cuenta |
+| Retención del empleador | Sólo para cubrir cargas sociales y laborales: **hasta el 20 % en Simples Nacional** y **hasta el 33 % en los demás regímenes**, mediante convenio colectivo |
+| Quién reparte y cómo | Lo fija el **convenio colectivo**. ⚠️ Las fuentes discrepan sobre si alcanza sólo a salón o a **todo** el personal del establecimiento |
+| **Empresas con más de 60 empleados** | **Obligación de constituir una comisión** que fiscalice y supervise la recaudación y el reparto |
+| Fiscalidad | Se informa de una transición del modelo tributario entre **2026 y 2032** por la reforma fiscal, sin alterar el carácter opcional del pago |
+
+**Por qué importa:** el deber brasileño es el único de las cuatro regiones que **crea un órgano
+permanente con función de fiscalización** a partir de un umbral de plantilla. Un órgano necesita
+**acta, trazabilidad y serie histórica** — es decir, software de expediente, no una calculadora. Y
+el único MIT vivo del plano, **`yourlabpt/pwa_gorjetas`** (1078 B, `563265d09615`, commit
+2026-11-29), es precisamente el que habla el vocabulario de esta ley. **Es la mejor coincidencia
+entre norma y repositorio de todo el plano, en cualquier región.**
+
+**México — prohibición sin reparto legal impuesto.** La propina es **voluntaria y pertenece al
+trabajador**; los **arts. 344 a 350 de la Ley Federal del Trabajo** siguen **sin cambios**, y
+⚠️ **no hay ninguna «ley de propinas» publicada en el DOF** (verificado como situación a octubre de
+2026): si se juntan, **el reparto lo acuerdan los propios trabajadores**. **Profeco**, en comunicado
+del **2026-05-10**, advirtió que algunos comercios siguen añadiendo cargos automáticos por servicio o
+sugiriendo montos obligatorios, contra la Ley Federal de Protección al Consumidor. ⚠️ Las multas que
+circulan en prensa —**desde unos 300 pesos hasta más de 3 millones**, según el supuesto— son **cifras
+periodísticas, no leídas en fuente oficial**: usarlas para dimensionar riesgo, nunca para cuantificar
+una exposición concreta.
+
+**Argentina — no hay norma.** Ni nacional ni local obliga al cliente a dejar un porcentaje, y la
+propina **no integra el precio del servicio**. ⚠️ **Sobre propinas digitales (tarjeta, QR) no
+encontré normativa específica para 2026: es hueco declarado de cobertura, no ausencia comprobada.**
+
+**Huecos declarados de la región, para que la próxima pasada los tome:** **Chile, Colombia, Perú y
+Uruguay no se buscaron** en este plano. **Suministro abierto medido en LATAM:** los repositorios en
+castellano existen y son reales —`juanjoseaguilarte/propinas`, `ivanaguirre171017-prog/tippool` (1350
+archivos), `JuancaVD20/propinas`, `LucaGutierrez/Gutip`, `alalvarez-arch/BahiaCash`— y **ninguno
+tiene licencia en la raíz**, lo que los vuelve inembarcables pese a ser el cuerpo de código más
+numeroso del plano en cualquier idioma. **LATAM tiene el código y no tiene las licencias; EE. UU.
+tiene el campo y no tiene quien lo rellene.**
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -6933,3 +7119,52 @@ extremo correcto (si no puede evaluar, rotula «checklist por información insuf
 «conforme»). `kpaeye/Firesafetrack`, el que tiene el mejor modelo de datos del plano, **no lo tiene**,
 y es precisamente por eso que registra hallazgos y no puede juzgarlos. En un plano donde el dato casi
 siempre falta, **el sistema de dos valores miente por omisión**.
+
+---
+
+### Añadido 2026-12-03 (34.ª pasada) — tamaño de mercado del plano de la propina y posicionamiento
+
+**Tamaño, publicado como rango y con el alcance nombrado, porque las tres firmas no miden lo mismo.**
+
+| Fuente | Cifra 2026 | Proyección | Observación |
+|---|---|---|---|
+| Global Growth Insights | **~1,74 Bn USD** | ~5,42 Bn USD en 2035, ~13,5 % anual | Es el extremo alto del rango |
+| Market Intelo | **~1,32 Bn USD** | — | Añade un dato útil: **los tres primeros proveedores concentran ~32 % de los ingresos** (junio de 2026), y nombra a **Gusto** entre ellos |
+| Market Research Intellect | **~1,0 Bn USD** | 3,26 Bn USD en 2035, ~9,5 % anual | ⚠️ **Internamente inconsistente: da 1,31 Bn USD para 2025 y 1,0 Bn USD para 2026**, es decir una caída que su propia tasa de crecimiento contradice |
+
+**Cómo citarlo:** «el software de reparto de propinas se estima entre **1,0 y 1,74 Bn USD en 2026**,
+con una horquilla de casi 2× entre tres firmas que definen el mercado de forma distinta, y con una de
+las tres contradiciéndose en su propia serie». El usuario final dominante en esos informes son
+**restaurantes y bares**; el hotel aparece sólo como un segmento. Esto reproduce, por tercer plano
+consecutivo en esta KB y en coincidencia con los KB de retail y de medios, la **propiedad permanente
+de la inteligencia de cumplimiento: los porcentajes y los tamaños de este tipo de mercado proceden de
+proveedores y no están auditados.** Sirven para dimensionar una conversación, nunca para fundamentar
+un caso de negocio.
+
+**Posicionamiento de Globant en este plano, en una frase:** el reparto de propinas ya viene
+*incluido* en el sistema de registro del cliente, así que **no se vende la calculadora: se vende la
+adjudicación multi-jurisdiccional y el expediente defendible**, que es exactamente lo que ni el TPV
+ni los 14 repositorios abiertos hacen.
+
+**Los tres encargos que esta pasada deja listos, por orden de cercanía:**
+
+1. **Grupo multi-país (el más vendible hoy).** Un grupo con Toast en EE. UU., otro TPV en España y
+   un tercero en Brasil **no tiene ningún sistema que aplique la regla correcta en cada sitio**. El
+   entregable es un motor de reglas con **tabla normativa fechada por jurisdicción**, alimentado por
+   API desde cada TPV y desde el reloj. Ninguna barrera legal lo impide; la barrera es **la gravedad
+   del dato** (barrera 6, ver `verticals/solutions.md`).
+2. **Emisor de la casilla estadounidense.** Rellenar **W-2 casilla 12 código `TP` + casilla 14b con
+   el TTOC** para los ejercicios 2025-2028. Medido: **nadie abierto lo hace**, ni siquiera el repo
+   que conoce la OBBBA y el TTOC. Es el único tramo del plano con **formato publicado por el
+   Estado**, lo que lo vuelve el más seguro de especificar.
+3. **Expediente de defensa británico y brasileño.** 5 000 £ por trabajador y 12 meses de plazo en el
+   Reino Unido; comisión obligatoria por encima de 60 empleados en Brasil. Los dos exigen
+   **documento**, no cálculo. ⚠️ En el británico hay que advertir al cliente de que **el Código
+   aplicable está en revisión de estado disputado** (ver bloque EMEA).
+
+**Lo que NO se debe prometer, y conviene decirlo antes de que lo pregunten:** no hay base abierta
+embarcable que resuelva esto de entrada. De los 14 repositorios del plano, **6 tienen licencia
+utilizable y todos son calculadoras de turno**; el único que acertó el modelo de datos
+(`tip-out-truth`, 51 jurisdicciones tipadas) **no tiene licencia y además lleva muro de pago**. La
+tabla normativa hay que escribirla de cero. Lo que se hereda es **el diseño**, no el código
+(`Patrón 37`).

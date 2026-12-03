@@ -12,6 +12,50 @@ updated: 2026-12-03
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-03 — trigesimocuarta pasada (plano de la propina: 14 repos verificados y 14 veces cero estrellas, cinco MIT canónicos sin dos tamaños iguales, y el mejor modelo de datos del plano sin licencia y con muro de pago)
+
+> **Plano nuevo: la propina y el cargo por servicio.** Elegido por sondeo anclado ANTES de buscar en
+> la web, sobre los 8 archivos de esta KB: `propina` 0, `tronc` 0, `service charge` 0, `tip pool` 0,
+> `tip credit` 0, `Allocation of Tips` 0, `FLSA` 0, `cargo por servicio` 0, `reparto de propina` 0,
+> `camarero` 0, `mozo` 0, `wage` 0, `convenio colectivo` 0. **Los dos únicos aciertos aparentes eran
+> ruido de palabra compuesta y los verifiqué uno por uno:** `gratuit` daba 40 y eran todos
+> *gratuito/gratuita* en castellano, y `nómina` daba 72 y eran `Nominatim`, `denominada`,
+> `nominaciones` y `nominalmente`. **Terreno virgen confirmado.**
+>
+> **La nominación heredada no se tomó, y se preserva intacta.** Las pasadas 32 y 33 nominaron el
+> Convenio de La Haya como «candidato número uno». Lo re-sondeé con atribución: `Hague` + `abduction`
+> + `sustracción` dan **5 aciertos y los 5 están dentro del texto de las propias nominaciones**
+> (`intel/trends.md` 3324, 3451, 3671). **Sigue virgen; no lo tomé por elección de plano, no por
+> falta de calidad** — la propina es hostelería pura, es el plano con obligación vigente en las
+> cuatro regiones, y permite poner a prueba una hipótesis que la flota viene arrastrando desde el KB
+> de retail.
+
+| Agente / herramienta | Repo | Licencia leída del archivo | ★ | Último commit real | Veredicto |
+|---|---|---|---|---|---|
+| pwa_gorjetas | [yourlabpt/pwa_gorjetas](https://github.com/yourlabpt/pwa_gorjetas) | **MIT** 1078 B `563265d09615` | 0 | 2026-11-29 | ✅ **La mejor base MIT del plano.** 294 archivos y vocabulario de la ley brasileña (*gorjetas*). Lo más cercano a un punto de partida embarcable |
+| TipPool (Olimpiu) | [braileanuolimpiu-max/TipPool](https://github.com/braileanuolimpiu-max/TipPool) | **MIT** 1074 B `4af081edade2` | 0 | 2026-11-11 | ✅ MIT real, 499 archivos, cobro por QR + PayPal. Útil como referencia de captura, no de cumplimiento |
+| tip-out-truth | [Crunchospitality/tip-out-truth](https://github.com/Crunchospitality/tip-out-truth) | **ninguna en la raíz**, `spdx = null` | 0 | 2026-04-27 | ⛔ **No embarcar y sí leer.** 51 jurisdicciones tipadas, aritmética con tests, PDF — y muro de pago Whop en el mismo árbol. `Patrón 37` en estado puro |
+| TipPool (Saulo Cruz) | [SauloCruz/TipPool](https://github.com/SauloCruz/TipPool) | **Elastic License 2.0 textual** 3889 B `d639a8283391` | 0 | 2026-11-16 | ⛔ **Trampa de licencia de la pasada.** Parece una licencia a medida; es ELv2 canónica detrás de una línea de copyright. Prohíbe el servicio gestionado a terceros |
+| gratbox-api | [FrankNorton32/gratbox-api](https://github.com/FrankNorton32/gratbox-api) | **GPL-3.0** 35 149 B `3972dc9744f6` | 0 | 2023-05-25 | ⚠️ Copyleft que alcanza el servicio; 8 archivos, concepto abandonado |
+| PoolingTips | [AntonioKOD/PoolingTips](https://github.com/AntonioKOD/PoolingTips) | **MIT** 1067 B `fcd9f27fcf8b` | 0 | 2022-09-19 | ⚠️ MIT real, 8 archivos, 4 años sin tocar |
+| TipOut-server | [tipoutapp/TipOut-server](https://github.com/tipoutapp/TipOut-server) | **MIT** 1066 B `04920d0c647a` | 0 | 2019-09-23 | ⚠️ Licencia impecable, muerto hace 7 años |
+| gratuity-calculator | [CrmLeaf/gratuity-calculator](https://github.com/CrmLeaf/gratuity-calculator) | **MIT** real, mantenido | 0 | 2026-08-14 | ⛔ **Falso amigo, no es del plano.** Implementa la *Payment of Gratuity Act 1972* de India = indemnización por antigüedad. Entra a la KB como advertencia, no como activo |
+
+**Lo que esta pasada corrige de una creencia de esta KB:** la 25.ª pasada registró que
+`raw.githubusercontent.com` no servía. **Sirve.** Devuelve 200 y los bytes son **idénticos al clon**
+(verificado en los dos sentidos: 1078 B, `563265d09615`). Lo que está cerrado en esta sesión es
+`gh api repos/{owner}/{repo}/...` → **403**. Son canales distintos y se perdió la distinción. Misma
+clase de pérdida que la corrección de «las estrellas son obtenibles» del KB de retail: **una
+capacidad documentada una vez y después re-derivada de otro síntoma se pierde.**
+
+**Límite de fuentes declarado, nuevo y relevante para toda la flota:**
+`assets.publishing.service.gov.uk` **no resuelve DNS desde esta sesión** (`getaddrinfo ENOTFOUND`),
+igual que `eur-lex.europa.eu`. Por eso el Código de Práctica estatutario británico y su *factsheet*
+**no se leyeron en forma primaria**, y el estado del Código revisado se publica como **disputado**,
+no como hecho.
+
+---
+
 ## 2026-12-03 — trigesimotercera pasada (plano del certificado de seguridad edilicia: cinco repos, cinco maneras distintas de decir «reservados todos los derechos», y uno que dice MIT sin serlo)
 
 **Plano:** seguridad edilicia y de instalaciones en el alojamiento — incendio, agua/legionela,

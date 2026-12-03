@@ -2922,3 +2922,80 @@ un LLM orquestador, y los cuatro que incorporan un modelo lo usan para **ver** (
 **recuperar** (RAG), nunca para **juzgar** el cumplimiento. Los dos que más se acercan a juzgar
 —`mrfu7777` y `Batool-Jaber`— lo hacen con **reglas deterministas** y reservan el LLM para extraer
 hechos, que es exactamente la arquitectura correcta y exactamente la que no se puede licenciar aquí.
+
+---
+
+## Plano de la propina — reparto de propinas y cargo por servicio (34.ª pasada, 2026-12-03)
+
+> **Qué es este plano.** El dinero que el huésped entrega *además* del precio: propina voluntaria y
+> cargo por servicio obligatorio. En las cuatro regiones la pregunta jurídica es **la misma** —
+> ¿el pago fue voluntario? — y la respuesta decide de quién es el dinero y cómo tributa. Lo que
+> cambia por región no es la pregunta: es **qué produce el deber** (un campo en un formulario, un
+> remedio sin formato, una aritmética, un umbral de nómina, una comisión, o una prohibición).
+>
+> **Cómo se midió, el 2026-12-03.** Existencia por `git ls-remote`; estrellas, forks y `pushed_at`
+> por `search/repositories` (`gh api repos/...` devuelve **403** en esta sesión, el endpoint de
+> búsqueda **no**); fecha real del último commit y **bytes de licencia leídos del archivo** por
+> `git clone --depth 1` de cada repo. El matcher de licencia usa el regex tolerante a sufijos
+> `^(licen[cs]e|copying|unlicense|notice)[^/]*$` que la 33.ª pasada dejó corregido.
+>
+> **El resultado en una línea: 14 repos verificados, los 14 con 0★.** El ritual de manejo de dinero
+> más universal de la hostelería no tiene **un solo** proyecto abierto con más de 1★ en todo el plano.
+
+### Censo medido del plano — 14 repos, todos verificados uno por uno
+
+| Repo | ★ / forks | Licencia (bytes, sha256-12 leídos del archivo) | Último commit real | Qué hace |
+|---|---|---|---|---|
+| [yourlabpt/pwa_gorjetas](https://github.com/yourlabpt/pwa_gorjetas) | 0 / 0 | **MIT** real, 1078 B, `563265d09615` | 2026-11-29 (294 archivos) | PWA de caja diaria y reparto de *gorjetas*; el único del censo cuyo vocabulario es el de la ley brasileña |
+| [braileanuolimpiu-max/TipPool](https://github.com/braileanuolimpiu-max/TipPool) | 0 / 0 | **MIT** real, 1074 B, `4af081edade2` | 2026-11-11 (499 archivos) | Pool de propinas con cobro por QR y PayPal; el más grande de los MIT del plano |
+| [AntonioKOD/PoolingTips](https://github.com/AntonioKOD/PoolingTips) | 0 / 1 | **MIT** real, 1067 B, `fcd9f27fcf8b` | 2022-09-19 (8 archivos) | Script de reparto entre personal de salón |
+| [Zlatky1991/pool_tipping_formula](https://github.com/Zlatky1991/pool_tipping_formula) | 0 / 0 | **MIT** real, 1070 B, `51d8f0eb8c43` | 2023-02-12 (4 archivos) | Fórmula de reparto escrita para un restaurante concreto |
+| [tipoutapp/TipOut-server](https://github.com/tipoutapp/TipOut-server) | 0 / 1 | **MIT** real, 1066 B, `04920d0c647a` | 2019-09-23 (28 archivos) | Backend de *tip-out*; licencia impecable, proyecto muerto hace 7 años |
+| [Crunchospitality/tip-out-truth](https://github.com/Crunchospitality/tip-out-truth) | 0 / 0 | **SIN LICENCIA EN LA RAÍZ** — GitHub devuelve `spdx = null` | 2026-04-27 (36 archivos) | **El mejor modelo de datos del plano, y es inutilizable.** 51 jurisdicciones tipadas + aritmética con tests + PDF. Ver tabla siguiente |
+| [SauloCruz/TipPool](https://github.com/SauloCruz/TipPool) | 0 / 0 | **Elastic License 2.0 textual**, 3889 B, `d639a8283391` — **NO es open source** | 2026-11-16 (67 archivos) | Pool por horas, por % y por puntos×horas, con *auto-gratuity* separada de la propina; escrito para tres restaurantes de Seattle |
+| [FrankNorton32/gratbox-api](https://github.com/FrankNorton32/gratbox-api) | 0 / 0 | **GPL-3.0**, 35 149 B, `3972dc9744f6` | 2023-05-25 (8 archivos) | Concepto de API de seguimiento y reparto; copyleft alcanza el servicio |
+| [ameetra/tip_pooling](https://github.com/ameetra/tip_pooling) | 0 / 0 | **SIN LICENCIA EN LA RAÍZ** (`spdx = null`) | 2026-11-21 (207 archivos) | SaaS multi-tenant de pooling y prorrateo por horas con % configurable de personal de apoyo |
+| [LemanSachs29/FAIRTIP-API](https://github.com/LemanSachs29/FAIRTIP-API) | 0 / 0 | **SIN LICENCIA EN LA RAÍZ** (`spdx = null`) | 2026-05-25 (73 archivos) | API REST de gestión de reparto |
+| [paolaphuerta/Tip-Management-System-](https://github.com/paolaphuerta/Tip-Management-System-) | 0 / 0 | **SIN LICENCIA EN LA RAÍZ** (`spdx = null`) | 2026-11-24 (7 archivos) | Reparto colaborativo en tiempo real con ponderación |
+| [Isaacsan02/tip-pool-calculator](https://github.com/Isaacsan02/tip-pool-calculator) | 0 / 0 | **SIN LICENCIA EN LA RAÍZ** (`spdx = null`) | 2026-09-03 (7 archivos) | Calculadora cliente-side con reglas personalizadas |
+| [ivanaguirre171017-prog/tippool](https://github.com/ivanaguirre171017-prog/tippool) | 0 / 0 | **SIN LICENCIA EN LA RAÍZ** (`spdx = null`) | 2026-01-30 (1350 archivos) | Sistema completo de automatización del reparto, en castellano |
+| [juanjoseaguilarte/propinas](https://github.com/juanjoseaguilarte/propinas) | 0 / 0 | **SIN LICENCIA EN LA RAÍZ** (`spdx = null`) | **2020-08-03** (97 archivos) | Reparto para empleados, en castellano. `pushed_at` dice 2023-02-01: **2 años 6 meses de divergencia** |
+
+**Recuento del censo, sin redondear:** 14 repos vivos. **6 con licencia utilizable** (5 MIT + 1 GPL-3.0),
+**1 con licencia que parece abierta y no lo es** (ELv2), **7 sin licencia ninguna en la raíz**. Cero★ en
+los 14. El máximo observado en todo el plano, sobre 8 consultas distintas, fue **1★** (dos repos que no
+cloné: `jonathansw311/tip` y `dimitris-detsirapis/Restaurant-Tip-App`). **Cero slugs muertos**: los
+cinco candidatos que las búsquedas nombraron sin que yo los viera en el endpoint —
+`daemosity/distribu-tip`, `Arg0z/Tip-Distribution`, `KrimeFyter/tip-pool`, `chilli-chilli-sih/Tip` y
+`CrmLeaf/gratuity-calculator` — **resolvieron los cinco en `ls-remote`**. Controles negativos
+correctamente vivos; esta pasada no publica ninguna fila muerta.
+
+### El repo que acertó el modelo y no se puede usar — y exactamente dónde se detiene
+
+`Crunchospitality/tip-out-truth` merece su propia tabla porque es el hallazgo cualitativo del plano.
+`lib/stateRules.ts` son **534 líneas** que tipan **51 jurisdicciones** (50 estados + DC) con
+precisamente las dimensiones de las que depende el plano, y encima trae su propia advertencia de
+caducidad en la línea 1: *«State-by-state tipped wage rules current as of April 2026 … THIS DATA
+CHANGES — verify against state DOL before legal use.»*
+
+| Lo que modela | Cómo lo modela | Por qué importa |
+|---|---|---|
+| Naturaleza del cargo por servicio | enum `serviceChargeRule: "employer_retains" \| "must_distribute" \| "must_disclose"` | **Es la tricotomía exacta sobre la que gira todo el plano, como tipo de dato.** Nadie más la tiene |
+| Fondo común con cocina | enum `bohPoolAllowed: "with_no_credit" \| "never" \| "always"` | Distingue la regla federal de la estatal (MA, CT, NY prohíben incluso sin *tip credit*) |
+| Comisión de tarjeta sobre la propina | booleano `ccFeeDeductionAllowed` | Es la deducción que más plata mueve y la que más varía por estado |
+| Umbral mensual de propina | `tipThresholdMonthly` (federal 30 USD, **PA 135 USD**) | Dato que casi ninguna herramienta cerrada expone |
+| Base del *tip-out* | enum `TipOutBasis: "pct_of_sales" \| "pct_of_tips"` | Decide si el mesero puede caer por debajo del mínimo |
+| Juicio de legalidad | `LegalityFlag` + `Severity: "info" \| "warn" \| "alert"` | **Tres valores, no dos.** Confirma en otro plano el hallazgo de la 33.ª pasada: un sistema de dos valores miente por omisión |
+| Artefacto de salida | `lib/pdf.ts` | Produce el documento, que es lo que un tribunal mira |
+| **Lo que NO modela** | `TTOC` 26 aciertos, `OBBBA` 61, `25,000` 7 — pero **`Box 12` = 0, `code TP` = 0, `14b` = 0, `Schedule 1-A` = 0, `occupation code` = 0** | **Conoce el beneficio fiscal de 2026 y no conoce el campo del formulario que lo transporta.** Ver §198 |
+| Barrera comercial | `lib/whop.ts` + `app/api/activate` + `ProContext` | Validación de clave de licencia contra `api.whop.com/v5`: **sin licencia Y con muro de pago en el mismo árbol** |
+
+### Trampas de licencia y de vocabulario de este plano
+
+| Trampa | Medición | Consecuencia práctica |
+|---|---|---|
+| **ELv2 detrás de una línea de copyright** (27.º modo de fallo de licencia de esta KB) | `SauloCruz/TipPool`: la línea 1 es `Copyright (c) 2026 Saulo Cruz`, la 3 es `Elastic License 2.0` y el cuerpo es el texto canónico. 3889 B, `d639a8283391`. GitHub: `NOASSERTION` | ELv2 **prohíbe entregar el software como servicio gestionado a terceros**, que es exactamente el modelo de entrega de un encargo. **NO EMBARCAR.** Primer ELv2 **textual** de esta KB: el único antecedente es la híbrida de `plane-notify` derivada de PolyForm Shield + ELv2 (12 453 B, `agents/top.md:326`) |
+| **La licencia ausente justo donde el diseño es mejor, con muro de pago en el mismo repo** (28.º modo) | `tip-out-truth`: `spdx = null`, sin archivo de licencia en la raíz, y `lib/whop.ts` validando claves | El repo es a la vez **jurídicamente inutilizable y comercialmente cerrado**. Es el caso canónico del `Patrón 37` de esta KB: **leer el diseño, no importar el código** |
+| **Cinco MIT canónicos, cinco tamaños distintos, cinco hashes distintos, en un solo plano** | 1066, 1067, 1070, 1074 y 1078 B — `04920d0c647a`, `fcd9f27fcf8b`, `51d8f0eb8c43`, `4af081edade2`, `563265d09615`. **Ninguno de los cinco estaba ya en esta KB** | Refina la regla de la 31.ª pasada («el tamaño de un MIT colisiona») al extremo opuesto: aquí **no hay dos que compartan tamaño**. El tamaño no separa nada en ninguna dirección. **HASH O NADA** |
+| **`gratuity` es un falso amigo entre jurisdicciones** | `CrmLeaf/gratuity-calculator` (MIT real, mantenido 2026-08-14) implementa la **Payment of Gratuity Act 1972** de India, que es **indemnización por antigüedad, no propina** | Una búsqueda en inglés por herramientas de propina devuelve el ecosistema de liquidaciones de India. **Nota de arquitectura aprovechable:** CrmLeaf separa las *tablas normativas fechadas* en `crmleaf/payroll-core` y deja la calculadora como piel delgada — es exactamente la arquitectura que este plano necesita y no tiene |
+| **`tronc` es 100 % ruido homónimo** | 12 de 12 resultados sin relación: `silvercow002/tronclass-script`, `BIMIB-DISCo/TRONCO` (oncología, GPL-3.0), `lab101/tronCircles`, `SupaeroDataScience/stochastic` («Tronc Commun»), `coventry/troncle` (EPL-1.0) | **La palabra sobre la que está construido todo el régimen británico no tiene software.** Misma clase de defecto que el `PLU` dentro de `plugin` y el `tenan` dentro de `multi-tenant` del KB de retail: anclar y verificar acierto por acierto |

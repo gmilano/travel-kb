@@ -4776,3 +4776,158 @@ no tiene formato se vende **por el plazo**, no por la eficiencia.
 donde el Estado **ya digitalizó la emisión** (portales de fire NOC estatales en India, trámites del
 소방시설법 coreano) y no donde el certificado es un papel firmado por una comisión (Francia, México).
 Si sale de Francia o México primero, el patrón está mal fundado.
+
+---
+
+## Patrón 41 — «El motor de propina multi-jurisdiccional»: la única receta que el sistema de registro no puede copiar
+
+**Cuándo.** Grupo hotelero o de restauración con operación en más de un país y más de un TPV. Es el
+encargo más vendible del plano 34, porque es el **único flanco** por el que se desaloja la barrera 6
+(el sistema de registro, §201): Toast reparte perfectamente… dentro de Toast.
+
+**Receta, con licencias verificadas el 2026-12-03 leyendo el archivo:**
+
+```
+CAPTURA (permisiva, elegir una)
+  jekkos/opensourcepos     MIT 2537 B d0feb2cbd116   <- TPV propio
+  medusajs/medusa          MIT 1075 B f792b19e548b   <- si el cobro ya es digital
+  + API de Toast / TPV del cliente                   <- NO derivar, integrar
+        |
+RELOJ (copyleft: integrar por API, nunca derivar)
+  kimai/kimai              AGPL-3.0                  <- horas por persona y turno
+        |                                               (insumo de RA 11360 y del 1,6 SMIC)
+MOTOR DE REGLAS  <- SE ESCRIBE DE CERO. No hay nada que heredar.
+  arquitectura copiada de crmleaf/payroll-core (NO su código: es otro plano)
+    tablas normativas FECHADAS  ||  calculadora delgada
+  modelo de datos LEÍDO de Crunchospitality/tip-out-truth (SIN LICENCIA: leer, no importar)
+        |
+BASE DE APLICACIÓN
+  yourlabpt/pwa_gorjetas   MIT 1078 B 563265d09615   <- único MIT vivo del plano
+        |
+LIQUIDACIÓN (copyleft: integrar por API)
+  frappe/hrms              GPL-3.0                   <- nómina
+```
+
+**El punto exacto donde se enchufa cada pieza.** `kimai` entrega horas por empleado y turno vía su
+API REST; el motor de reglas consume esas horas y el ticket del TPV y produce **una asignación por
+empleado con la regla de su jurisdicción**; `pwa_gorjetas` es la piel (ya habla de *gorjetas* y de
+caja diaria); `frappe/hrms` recibe el importe por API como concepto de nómina. **Los dos copyleft
+(`kimai` AGPL-3.0, `frappe/hrms` GPL-3.0) quedan al otro lado de una frontera de proceso**, así que
+el derivado entregable al cliente no hereda.
+
+**Las cinco reglas que el motor tiene que distinguir, y son datos, no código:**
+
+| Jurisdicción | Regla a implementar | Forma |
+|---|---|---|
+| Filipinas | 100 % a cubiertos, **reparto igual por horas/días efectivos**, pago cada **≤16 días**, no cuenta para mínimo | Aritmética + condición de calendario |
+| EE. UU. | Por estado: `employer_retains \| must_distribute \| must_disclose`, *tip credit*, umbral mensual (30 USD federal, **135 USD PA**), deducción de comisión de tarjeta | Tabla fechada de 51 jurisdicciones |
+| Francia | Exento sólo si **voluntario** y si la paga mensual < **1,6 SMIC = 2 916,85 € (2026)** | Umbral sobre la nómina, en DSN |
+| Brasil | Retención tope **20 % Simples / 33 % otros**; reparto por convenio; **comisión obligatoria >60 empleados** | Tope + órgano con actas |
+| Alemania | Exento **sin tope** si es voluntario; si hay **derecho** al pago, imponible y cotizable | Test binario sobre el origen del cobro |
+
+⛔ **No usar `SauloCruz/TipPool`** aunque sea el que mejor separa *auto-gratuity* de propina: son
+3889 B de **Elastic License 2.0 textual** (`d639a8283391`) y **prohíbe entregar el software como
+servicio gestionado a terceros**, que es este encargo exactamente.
+
+## Patrón 42 — «Emitir la casilla»: el único tramo del plano con formato publicado por el Estado
+
+**Cuándo.** Cliente con operación en EE. UU. y personal con propina, ejercicios **2025-2028**.
+
+**Por qué este patrón existe.** Es el hallazgo del §198: **nadie, abierto, rellena el campo.**
+`tip-out-truth` conoce la OBBBA (61 aciertos), el TTOC (26) y los 25 000 USD (7), y tiene **cero**
+aciertos en `Box 12`, `code TP`, `14b`, `Schedule 1-A` y `occupation code`. Y es el tramo **más
+seguro de especificar** de todo el plano, porque el Tesoro publicó el vocabulario: reglamento final
+**TD 10044** (publicado 2026-04-13, efecto 2026-06-12), ~70 ocupaciones en 8 categorías, cada una con
+su **TTOC de tres dígitos**.
+
+**Receta:**
+
+```
+1. Tabla TTOC  <- de TD 10044. Es un vocabulario cerrado y fechado: va en datos, con
+                  fecha de vigencia, NUNCA incrustado en el código (lección de payroll-core)
+2. Clasificador ocupación -> TTOC, por empleado y por periodo
+3. Agregador de propinas DECLARADAS al empleador (sólo lo declarado es deducible)
+4. Emisor: W-2 casilla 12 código `TP` + casilla 14b con hasta DOS TTOC
+           `000` cuando parte de las propinas vienen de ocupación no cualificada
+5. Informe al trabajador para su Schedule 1-A (tope 25 000 USD por declaración)
+```
+
+⚠️ **Advertencia obligatoria al cliente, y va en la propuesta:** el número de ocupaciones aparece
+como **68, 70 y 71** según la fuente, y **TD 10044 y las instrucciones del W-2 no se leyeron en
+fuente primaria** (sólo blogs fiscales secundarios). **Antes de emitir un solo formulario hay que
+leer las instrucciones oficiales del W-2.** Decirlo de entrada es parte del entregable.
+
+## Patrón 43 — «El expediente, no la calculadora»: cómo se cobra donde el remedio está cuantificado
+
+**Cuándo.** Reino Unido (empleador alcanzado por la *Employment (Allocation of Tips) Act 2023*) y
+Brasil (más de 60 empleados). En los dos la obligación es **documental**, y el TPV no produce
+documentos: produce informes.
+
+**La aritmética comercial que justifica el encargo en el Reino Unido:** el tribunal puede conceder
+**hasta 5 000 £ por trabajador**, el plazo es de **12 meses** —cuatro veces el habitual— y el
+tribunal puede **ordenar revisar la asignación**. Para una plantilla de 200 personas la exposición
+teórica es de **1 000 000 £**, y eso es lo que se compara con el coste del expediente. Es el mismo
+mecanismo que el KB de retail estableció para toda la flota: **una suma computable y recobrable es lo
+que recluta a un desarrollador** — sólo que aquí **nadie lo ha hecho todavía**, y `tronc` devuelve
+12 de 12 resultados sin relación.
+
+**Receta:**
+
+```
+yourlabpt/pwa_gorjetas (MIT) como base de registro diario
+  + motor de reglas del Patrón 41
+  + generador de POLÍTICA ESCRITA versionada (requisito británico)
+  + registro inmutable de asignaciones  <- conservar y poder exhibir a 12 meses
+  + lib/pdf.ts  <- LEER el enfoque de tip-out-truth, escribir el propio
+  + para Brasil: actas de la comisión >60 empleados, con serie histórica
+```
+
+⚠️ **Y la salvedad que hay que poner por escrito:** el **Código de Práctica aplicable está en
+revisión de estado disputado** (borrador de agosto de 2026; una fuente dice que el DBT lo retiró a
+finales de julio, otra que entra en vigor en octubre de 2026 sujeto a aprobación parlamentaria), y
+**no se pudo resolver porque `assets.publishing.service.gov.uk` no resuelve DNS desde este entorno**.
+Se vende el expediente, **no** la conformidad con un Código cuyo texto vigente no se ha leído.
+
+**Predicción que este patrón arriesga (§199):** la primera herramienta abierta **del lado del
+empleador** aparecerá en **Filipinas o Brasil**, no en EE. UU. ni el Reino Unido — porque en esos dos
+el obligado tiene que **operar un procedimiento** (reparto igual cada ≤16 días; una comisión con
+actas) y no sólo **presentar un campo**. Si la primera aparece del lado del **trabajador**, el
+refinamiento del §199 es falso y hay que tachar la §199 conservando la §198.
+
+## Patrón 44 — «Leer el diseño cuando el diseño está mejor que la ley»: aplicación del Patrón 37 a `tip-out-truth`
+
+**Este patrón es una instancia, no una regla nueva**, y se registra porque es el caso más puro que
+esta KB ha medido del `Patrón 37` («leer el diseño, no importar el código»).
+
+**Qué se lee y qué se tira.** De `Crunchospitality/tip-out-truth` —**sin licencia en la raíz**,
+`spdx = null`, y con muro de pago Whop en el mismo árbol— se **lee** la forma del modelo y se
+**escribe de cero**:
+
+```
+ENUMS QUE HAY QUE REPRODUCIR (son la ontología del plano, no código):
+  serviceChargeRule : employer_retains | must_distribute | must_disclose
+  bohPoolAllowed    : with_no_credit  | never            | always
+  TipOutBasis       : pct_of_sales    | pct_of_tips
+  Severity          : info            | warn             | alert
+CAMPOS QUE HAY QUE TENER:
+  ccFeeDeductionAllowed, tipThresholdMonthly, citation, url, minWage, tippedMinWage
+PROPIEDAD QUE HAY QUE COPIAR SIN DUDARLO:
+  la advertencia de caducidad del dato en la línea 1 del archivo de reglas
+```
+
+**Las dos lecciones de diseño, y las dos están validadas en otros planos de esta KB:**
+
+1. **`Severity` tiene TRES valores, no dos.** La 33.ª pasada concluyó que, en un plano donde el dato
+   casi siempre falta, **un sistema de dos valores miente por omisión**. Aquí un repositorio
+   independiente llegó al mismo diseño en otro plano: `info | warn | alert`, y `LegalityFlag`
+   separado de `Warning`. **Nunca emitir «conforme»: emitir el aviso con su severidad.**
+2. **Las tablas normativas se fechan y se separan.** `tip-out-truth` fecha sus reglas en la línea 1
+   («current as of April 2026 … THIS DATA CHANGES») pero las mantiene **dentro** del código;
+   `crmleaf/payroll-core` —del plano equivocado— las tiene **fuera**, como paquete propio. **La
+   arquitectura correcta es la de CrmLeaf con el modelo de datos de `tip-out-truth`**, y esa
+   combinación no existe hoy en ningún repositorio.
+
+**Lo que NO se puede heredar de nadie, en ninguna de las seis regiones medidas:** la regla filipina
+(cero repositorios), la emisión de la casilla estadounidense (cero), la política escrita británica
+(cero) y las actas de la comisión brasileña (cero). **La tabla normativa se escribe. Lo que se
+hereda es la forma.**

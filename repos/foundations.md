@@ -3177,3 +3177,63 @@ Las dos únicas piezas permisivas con utilidad real —`voxelization_toolkit` (M
 `voxelization_toolkit` + `ifc_checker` (ambos MIT), usa `IfcOpenShell` **enlazado** sin derivar de él
 (LGPL), y **no** usa `BIMserver` (AGPL alcanza el servicio). Toda la lógica normativa hay que
 escribirla de cero: no hay nada que heredar sin infringir.
+
+---
+
+## Substrato del plano de la propina (34.ª pasada, 2026-12-03)
+
+> **Hallazgo de capa, y es el que decide la arquitectura del encargo: el plano de la propina no tiene
+> capa fundacional propia.** Los 14 repos del plano son calculadoras de turno (ver `agents/top.md`);
+> ninguno es una base. Lo que sí existe, y hay que construir encima, son las **dos** piezas de las que
+> depende cualquier reparto defendible: **el reloj** (horas efectivamente trabajadas) y **la nómina**
+> (donde el importe se liquida y se declara). Ambas están vivas y mantenidas.
+>
+> **Y las dos son copyleft.** Es la misma forma que la 28.ª pasada midió en el plano del animal vivo:
+> la capa que hace falta está sana, mantenida… e íntegramente copyleft. Aquí no hay una sola
+> alternativa permisiva que haga el trabajo del reloj o de la nómina.
+
+| Repo | ★ | Licencia (verificada leyendo el archivo) | `pushed_at` | Qué aporta a un reparto de propinas |
+|---|---|---|---|---|
+| [frappe/erpnext](https://github.com/frappe/erpnext) | 41 837 | **GPL-3.0** | 2026-12-03 | ERP completo. El libro mayor donde la propina deja de ser efectivo y pasa a ser un pasivo con el empleado |
+| [frappe/hrms](https://github.com/frappe/hrms) | 9 183 | **GPL-3.0** | 2026-12-03 | **La pieza más cercana al problema: RR. HH. y nómina abiertos.** Es donde tendría que vivir la asignación por empleado, y hoy no vive en ningún sitio |
+| [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) | 7 923 | **GPL-3.0** | 2026-12-03 | ERP/CRM con nómina y terceros; alternativa a Frappe con menos acoplamiento |
+| [kimai/kimai](https://github.com/kimai/kimai) | 5 200 | **AGPL-3.0** | 2026-12-03 | **El reloj.** Registro de tiempo por persona y turno. Es el insumo exacto que exige la regla filipina («horas o días efectivamente trabajados») y la francesa (umbral de 1,6 SMIC). ⚠️ AGPL: el copyleft **alcanza el servicio**, no sólo el binario |
+| [odoo/odoo](https://github.com/odoo/odoo) | 56 304 | **LGPL-3.0** — GitHub dice `NOASSERTION`; el archivo (43 529 B) dice literalmente *«Odoo is published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3»* | 2026-12-03 | POS + nómina + contabilidad en un solo esqueleto. Un módulo Odoo es derivado y hereda LGPL |
+| [jekkos/opensourcepos](https://github.com/jekkos/opensourcepos) | — (ver nota) | **MIT real, 2537 B, `d0feb2cbd116`** | — | **El único punto de venta permisivo del substrato.** No modela propina, pero es el único lugar donde se puede *capturar* el cargo sin heredar copyleft |
+| [medusajs/medusa](https://github.com/medusajs/medusa) | 37 601 | **MIT real, 1075 B, `f792b19e548b`** — GitHub dice `NOASSERTION` | 2026-12-03 | Plataforma de comercio permisiva; sirve como capa de cobro y de pedido, no de reparto |
+
+**Dos lecciones de instrumento que salieron de armar esta tabla, y las dos refinan reglas heredadas:**
+
+1. **El silencio de `search/repositories` no es un certificado de defunción, igual que el 422.** El KB
+   de retail estableció que un **422** de ese endpoint no prueba inexistencia. Aquí apareció el
+   tercer estado: `repo:jekkos/opensourcepos` devolvió **cero filas, sin error**, y el repo está
+   **vivo** (`ls-remote` → `369a8671`, y su MIT se lee sin problema). En la misma tanda,
+   `floreant/floreantpos` devolvió **422 y está efectivamente muerto** (`ls-remote` vacío). Los dos
+   síntomas son indistinguibles en el endpoint y opuestos en la realidad. **`ls-remote` es la única
+   autoridad sobre existencia; el endpoint lo es sobre estrellas, y sobre nada más.** Por eso la
+   fila de `opensourcepos` lleva «—» en estrellas: no las pude medir, y **declararlo es más honesto
+   que poner un 0 que parecería un dato.**
+2. **`NOASSERTION` sigue sin ser un veredicto en ninguna dirección, cuarta y quinta confirmación en
+   esta KB.** Odoo marcado `NOASSERTION` es **LGPL-3.0**; Medusa marcado `NOASSERTION` es **MIT
+   canónico**. En una sola tabla, la misma marca esconde copyleft débil y permisiva pura.
+
+**Y el dato que cierra el método de hashes de esta KB: en esta sola pasada se midieron SIETE MIT
+canónicos con SIETE tamaños distintos y SIETE hashes distintos** — 1066 B `04920d0c647a`,
+1067 B `fcd9f27fcf8b`, 1070 B `51d8f0eb8c43`, 1074 B `4af081edade2`, 1075 B `f792b19e548b`,
+1078 B `563265d09615` y **2537 B `d0feb2cbd116`** (`opensourcepos`, que acumula titulares de
+copyright en el mismo archivo). La 31.ª pasada avisó de que **el tamaño de un MIT colisiona**; esta
+muestra el extremo contrario, un rango de **1066 a 2537 B para la misma licencia**. La conclusión es
+la misma por los dos lados: **el tamaño no identifica nada. Hash o nada.**
+
+**Slug muerto de esta pasada, publicado como código y no como enlace:** `floreant/floreantpos`
+—el POS de restaurante abierto más citado históricamente— **404 en `ls-remote`**. Quien lo busque
+por reputación no lo va a encontrar; no hay nada que clonar ahí.
+
+**Consecuencia de arquitectura, concreta y embarcable.** Para un cliente que exija código propietario
+el esqueleto **no puede ser** Frappe HRMS (GPL-3.0) ni Kimai (AGPL-3.0, alcanza el servicio). La
+composición correcta es: **capturar** en `jekkos/opensourcepos` o `medusajs/medusa` (MIT reales,
+verificados), **partir de `yourlabpt/pwa_gorjetas`** (MIT, 1078 B, el único MIT vivo del plano con
+vocabulario legal), **leer el diseño de `tip-out-truth` sin importar una línea** (sin licencia), y
+**escribir la tabla normativa fechada de cero** copiando la *arquitectura* —no el código— de
+`crmleaf/payroll-core`: tablas con fecha de vigencia separadas de la calculadora. El reloj se
+**integra por API**, no se deriva, y así el AGPL de Kimai queda fuera del derivado.
