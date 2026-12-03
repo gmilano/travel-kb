@@ -3094,3 +3094,42 @@ un array `SOURCES` con 8 URLs oficiales, y las reglas **en código con tests**. 
 no se pueden abrir desde aquí, pero **las reglas se pueden leer del código**, y ahí confirmé la
 abolición del tope de ¥500.000 que ninguna búsqueda web me confirmó. **Cuando el primario está
 cerrado, buscar quien lo haya compilado en código y citado con fecha.**
+
+## Pasada 32 — capa fundacional del menor que cruza la frontera: hay documento, hay tarifa y no hay base
+
+**No existe un repo fundacional de este plano.** Lo que sigue es lo que sí puede servir de base,
+separado por lo que realmente aporta, con el método de medición declarado (`search/repositories`
+para metadatos, `ls-remote` con conteo de refs para existencia, clon `--depth 1` + `grep` plano para
+contenido, `wc -c < fichero` + `sha256sum` para licencias).
+
+| Repo | Licencia (bytes, sha256) | ★ | Último commit | Para qué sirve de base |
+|---|---|---|---|---|
+| [`anhanga-tech/simulador-sabre`](https://github.com/anhanga-tech/simulador-sabre) | MIT | 0 | 2026-09-06 | **Como especificación de interfaz, no como código.** Documenta que los SSR (`UMNR`, `VGML`, `WCHR`) «seguem o padrão IATA, válido para qualquer GDS». Un HTML sin dependencias: se lee en una tarde. |
+| [`AlanMFortunaR/PNRGOVParser`](https://github.com/AlanMFortunaR/PNRGOVParser) | Unlicense (1 211 B, `6b0382b16279`) | 0 | 2023-10-04 | **Sólo por el fixture.** `Examples/example1.pnr` son 97 líneas de PNRGOV EDIFACT real con `SSR+DOCS`, `SSR+INFT`, `SSR+BSCT`, `FQTV`, `FQTS`. Dominio público, así que el fixture es reutilizable sin condiciones. No hay parser que heredar. |
+| [`apostille-me/apme-api`](https://github.com/apostille-me/apme-api) | MIT (1 069 B, `2fe55bdfa333`) | 0 | 2026-09-30 | **La única base permisiva viva y con fuentes del plano adyacente** (61 ficheros, Rust). Es la pieza de *legalización* del documento notarial para que cruce fronteras — y **no sabe nada de menores** (grep literal: 0). Hueco de producto, no de tecnología. |
+| [`massimosbarbaro/unaccompanied-minors-monitoring-db`](https://github.com/massimosbarbaro/unaccompanied-minors-monitoring-db) | MIT (1 073 B, `8dff3ea002fb`) | 0 | 2026-10-15 | **Como modelo de datos.** `docs/schema.md` y 132 ficheros de formularios exportados; trae `CITATION.cff` y `.zenodo.json`, así que está pensado para citarse. El motor es **MS Access** (`database/MSNA.accdb`): el esquema es el activo, el runtime no. |
+| [`resolvists/pfa_gl_minor_travel_authorization_letter`](https://github.com/resolvists/pfa_gl_minor_travel_authorization_letter) | AGPL-3.0 raíz (34 523 B, `8486a10c4393`) + **GPL-3.0 en `en/`** (35 106 B, `59fe68519eb3`) | 0 | 2026-07-22 | **Como diseño del documento, no como dependencia.** Plantilla LaTeX parametrizada (`variables.tex`). Con dos copyleft contradictorios en dos rutas, importarlo es un riesgo innecesario: leer la estructura y escribir la propia. Patrón 37 de este KB. |
+
+**Son cinco bases reales y ninguna es del plano.** Dos son del sentido migratorio, una es un
+entrenador, una es un fixture huérfano y una es la apostilla genérica. **Se declara explícitamente:
+no se alcanzó el mínimo de cinco repos fundacionales *del plano* porque no existen**, y lo que se
+buscó para comprobarlo está en la tabla de ausencias de `agents/top.md` (seis búsquedas, cinco a
+cero repos).
+
+### La capa de identidad del firmante existe y es estatal
+
+Lo que en otros planos sería «la librería» aquí es **un monopolio notarial o estatal**, y por eso no
+hay repos:
+
+| Esquema | Jurisdicción | Artefacto | Por qué no hay código abierto |
+|---|---|---|---|
+| **AEV** vía e-Notariado (CNJ Provimento 103/2020) | Brasil | Autorización electrónica de viaje, con videollamada notarial de identificación | La emisión es acto notarial; sólo el Colégio Notarial del Brasil la expide. `AEV autorizacao eletronica` = **0 repos**. |
+| **Formato SAM** (Portal de Servicios del INM) | México | Formato de salida de menores, **inválido sin sello del INM** | El sello es un acto de Estado no replicable. `formato SAM INM` = **0 repos**. |
+| **Permiso de salida del país** (art. 110 Ley 1098) | Colombia | Permiso autenticado ante notario o consulado; el ICBF lo otorga en casos de paradero desconocido | Autenticación notarial o consular obligatoria. 0 repos. |
+| **Apostilla** (Convenio de La Haya de 1961) | Multilateral | Legalización del documento para uso en el extranjero | Única capa **con** un repo permisivo vivo (`apme-api`), y es la más alejada del menor. |
+
+**Los dos esquemas estatales más maduros del mundo en este plano —Brasil y México— no tienen una
+sola línea de código abierto.** El plano confirma la regla de datos públicos de la pasada 8 por la
+vía contraria: aquí el dato **sí** se produce en volumen (163 autorizaciones en un mes sólo en las
+notarías del Distrito Federal brasileño, junio de 2026), pero **no se publica y la emisión es un
+monopolio**, así que no hay nada que envolver.

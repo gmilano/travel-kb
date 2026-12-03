@@ -3311,3 +3311,162 @@ marítimo (18).
 **Y la lección de sondeo que sigue vigente:** `viaje combinado` y `2015/2302` daban 0 y el plano
 **estaba tomado bajo su nombre castellano**. Sondear el **nombre del plano**, no sólo el número de
 la norma — y ahora también: **atribuir cada acierto antes de creerlo.**
+
+## 177. El sondeo con atribución confirmó un terreno virgen por tercera vez, y el único acierto externo era un homónimo
+
+El terreno nominado por las pasadas 30 y 31 se re-sondeó aplicando §174 (**excluir la sección que
+nominó y atribuir cada acierto**). Resultado: de 24 términos, los no-cero fueron 12, y **todos los
+aciertos salvo uno estaban dentro de las dos secciones de nominación** (`intel/trends.md`
+3137-3141 y 3293-3300). El único acierto externo fue `permiso de salida` en
+`repos/foundations.md:706`, y allí significa **permiso de salida de red** («la sesión no tenía
+permiso de salida»). **Un homónimo perfecto en el término más central del plano.**
+
+Y un cero que vale más que los otros: **`Hague` da 0 y `Haya` da 32 — las 32 son el subjuntivo
+castellano «haya»**, no La Haya. El **Convenio de La Haya no tiene una sola mención real en este
+KB**, ni el de 1980 (sustracción internacional de menores) ni el de 1961 (apostilla). Es el mismo
+defecto de clase que `tenan`/«multi-tenant» en retail y `PLU` dentro de «plugin»: **un recuento alto
+en una palabra corta de una lengua flexiva no es señal de nada.**
+
+## 178. Un repositorio puede existir y estar vacío, y la comprobación de existencia de esta flota no lo distingue
+
+`saunak14/unaccompanied-minor-tracking-android-app` devuelve `git ls-remote` con **código de salida
+0 y cero refs**. Los dos controles negativos de la pasada devuelven error. Hay **tres** estados:
+
+| Estado | `ls-remote` código de salida | refs | Ejemplo medido |
+|---|---|---|---|
+| Inexistente | ≠ 0 | — | `gmilano/umnr-adjudicator-kit` (control negativo) |
+| **Existe y vacío** | **0** | **0** | `saunak14/unaccompanied-minor-tracking-android-app` |
+| Vivo | 0 | ≥ 1 | los otros 15 del censo |
+
+La regla heredada de retail —«ls-remote es autoritativo para la existencia»— **es correcta e
+insuficiente**: lo es para la existencia, **no para la presencia de contenido**. **Contar refs.**
+
+## 179. ★★★ Los bytes de licencia que registra esta flota no son comparables entre pasadas: la causa es la sustitución de órdenes
+
+Estuve a punto de publicar dos colisiones de tamaño MIT entre planos distintos —hallazgo vistoso— y
+**las dos eran artefactos del instrumento.** Medido: este KB registra `pgr0ss/pgledger` en **1 066 B**
+y `norman-finance/norman-mcp-server` en **1 070 B**; yo mido **1 067 B** y **1 071 B**. **Un byte,
+las dos, en la misma dirección.** Demostración directa:
+
+```
+wc -c < LICENSE          -> 1067
+v=$(cat LICENSE); ${#v}  -> 1066    # $(...) descarta el \n final
+```
+
+Las pasadas anteriores midieron por **sustitución de órdenes**, que elimina el salto de línea final;
+esta midió por **redirección**, que no. Un byte de diferencia en **todo fichero de texto terminado
+en nueva línea**. Dos consecuencias:
+
+1. **Mis «colisiones» no existían.** Bajo método único los ficheros ajenos miden 1 067 y 1 071
+   frente a mis 1 066 y 1 070: distintos tamaños **y** distintos ficheros.
+2. **Ninguna comparación de bytes entre pasadas vale sin declarar el método**, y parte de la
+   «colisión de tamaños MIT» de la pasada 31 podría ser esto.
+
+**Corolario que ya era regla y ahora tiene demostración: hash o nada.** `sha256sum` no depende del
+método. Y **regla nueva: toda cifra de bytes publicada debe venir con su método o con su hash.**
+
+## 180. `search/code` no hace coincidencia literal, y para un token corto el resultado es ruido puro
+
+`search/code` con `UMNR` devolvió **2 021 376 resultados**: una tabla de entrada de emacs, listas de
+nombres de usuario, un volcado de exploits y `Miss-harrison/-umnr-saas-platform`, que es **una
+plataforma de moda**. Cero valor. El hallazgo central del plano se encontró con
+**`search/repositories` + clon `--depth 1` + `grep` plano**. Y conviene notar que `search/code`
+**sí** devolvió el repo correcto entre el ruido: el problema no es la cobertura, es la **precisión**.
+
+## 181. ★ Quinta forma de puerta del catálogo de la flota: la red credencial privada
+
+Aplicando N110 antes de llamar inmaduro a este tier, la puerta de entrada **no** es ninguna de las
+cuatro conocidas. No hay acreditación (DSA art. 40), ni nacionalidad/incorporación (CAC), ni
+certificación o lista de dispositivos aprobados (DPP/AMWA), ni incumbente a comisión de éxito
+(deducciones en retail). Aquí **la transacción simplemente no es alcanzable sin una credencial
+comercial**: el `UMNR` se opera dentro del GDS/PSS detrás de un **PCC** de agencia.
+
+**Firma diagnóstica de esta puerta, y es inconfundible: el open source produce ENTRENADORES Y
+SIMULADORES en vez de implementaciones.** `anhanga-tech/simulador-sabre` lo dice en su README —
+«O Sabre fica atrás de credenciais de agência (PCC), então não há um playground público» — y es, él
+solo, toda la oferta abierta del plano en sentido aeronáutico.
+
+| Puerta | Barrera | Qué produce el open source | Puede desplazarla el software solo |
+|---|---|---|---|
+| Acreditación | Acto administrativo | Clientes del dato acreditado | No |
+| Incorporación / nacionalidad | Domicilio legal | Nada local | No |
+| Certificación / lista aprobada | Ensayo y lista | Implementaciones no certificables | No |
+| Incumbente a comisión de éxito | Precio, no derecho | Herramientas que compiten con «gratis hasta cobrar» | **Sí** |
+| **Red credencial privada** | **Credencial comercial (PCC)** | **Simuladores de la interfaz** | **No, pero sí la capa de decisión alrededor** |
+
+**Falsador registrado:** encontrar una implementación abierta que **transaccione** realmente una
+reserva con `UMNR` contra un GDS/PSS vivo. Si aparece, esta puerta no es una puerta.
+
+## 182. La forma del deber predijo la forma del código por tercer plano consecutivo, y aquí se separó en tres
+
+Las tres formas del deber del plano y lo que produjo cada una, medido:
+
+| Forma del deber | Jurisdicciones | Artefacto | Código abierto medido |
+|---|---|---|---|
+| Esquema estatal con artefacto digital obligatorio | Brasil (AEV), México (SAM), Colombia | Sí, y se verifica en frontera | **0 repos** — la emisión es monopolio |
+| Documento sólo recomendado | EE. UU., Canadá, UE (sin regla común) | No obligatorio | **2 repos, los dos embudos de notaría, los dos sin licencia** |
+| Servicio privado tras credencial | Global (`SSR UMNR`) | Transacción de pago | **1 repo, y es un simulador** |
+
+La regla de retail decía que una **prohibición** no produce artefacto y por tanto no produce código.
+Este plano añade el caso complementario: **una obligación con artefacto tampoco produce código si la
+emisión es un monopolio.** Lo que recluta a un desarrollador no es que exista un deber ni que exista
+un documento: es que **alguien fuera del monopolio tenga que producir algo computable**. Aquí nadie
+lo tiene, y de ahí las **5 estrellas sumadas en 16 repos**.
+
+## 183. Segunda vez que el fixture abierto del Estado omite justo el campo del plano
+
+El único PNRGOV abierto (`AlanMFortunaR/PNRGOVParser`, `Examples/example1.pnr`, 97 líneas) contiene
+**cinco** SSR distintos —`BSCT`, `DOCS`, `FQTS`, `FQTV`, `INFT`— y **ninguno es `UMNR`** (0
+apariciones en los tres ficheros del repo, releído sin filtro por §173). **Trae la cuna y el
+infante; no trae al niño que viaja solo.** La pasada 23 midió exactamente esta forma con ACAS. Dos
+planos, dos mensajes, un mecanismo: **el fixture abierto cubre lo que el transportista ya enviaba y
+omite lo que exige una decisión.**
+
+## 184. La ventana de `grep` de ancho fijo volvió a ocultar el hallazgo, esta vez en la dirección contraria
+
+§173 registró que una ventana fija inventa **ausencias**. Hoy pasó con una **presencia**: mi
+`grep -ohiE '.{90}(umnr|...).{110}'` sobre `simulador-sabre` devolvió **vacío**, y el `grep -n`
+plano del mismo término en el mismo fichero devolvió `index.html:495` con `3UMNR1` — **el hallazgo
+central de la pasada.** La causa es que la coincidencia no tenía 90 caracteres por delante dentro de
+su línea. **Regla endurecida: la ventana de ancho fijo sirve para LEER un acierto, nunca para
+DECIDIR si existe.** Y se suma a la regla de retail de no derivar slugs de ventanas fijas.
+
+## 185. Acceso a primarios: duodécima pasada consecutiva sin texto regulatorio en forma primaria
+
+No se leyó ni el Provimento CNJ 103/2020, ni la Resolução 131/2011, ni el art. 110 de la Ley 1098
+colombiana, ni la reforma japonesa del 1 de abril de 2026, ni páginas del INM, CBP o Home Affairs.
+Todo el material regional de esta pasada es **secundario**, y en varios puntos las fuentes
+**se contradicen entre sí** (notarización del DS-3053; costo del SAM; uno o ambos progenitores en
+México; vigencia de la declaración jurada sudafricana, 3 o 6 meses; requisito de consentimiento en
+Japón). **Cada contradicción quedó marcada con ⚠️ en `intel/market.md` en vez de resolverse a favor
+de la fuente más cómoda.** La mitigación de §175 (buscar quien haya compilado el primario en código
+con fechas y fuentes) **no se pudo aplicar: no existe ese repo en este plano.**
+
+## 186. Terreno nominado para la próxima pasada de travel, con sondeo hecho y atribuido
+
+⚠️ **AVISO DE INSTRUMENTO (§174, §177):** esta sección **escribe los términos**, así que al
+re-sondear aparecerán aquí. **Excluir esta sección y atribuir cada acierto.**
+
+- **(a) Convenio de La Haya / sustracción internacional de menores** — el más limpio y además
+  **adyacente a lo ya tomado, no dentro**: `Hague` 0, `abduction` 0, `sustracción` 0,
+  `familia monoparental` 0, y las 32 de `Haya` son el subjuntivo castellano (verificado uno a uno).
+  Tiene la forma que este KB explota: **convenio multilateral con autoridades centrales designadas
+  por país y plazos computables**.
+- **(b) Seguridad edilicia hotelera** — sigue virgen tras dos nominaciones: `legionella`,
+  `sprinkler`, `fire safety` **cero reales** (sólo dentro de las nominaciones). Deber técnico con
+  inspección periódica y **certificado** como artefacto.
+- **(c) Guía de turismo habilitado** — cero reales. Profesión regulada con registro público.
+- **(d) Huéspedes menores en el alojamiento** — abierto por esta pasada y **no cubierto**: si el
+  deber japonés recae en el hotelero (§APAC), ninguna plataforma PMS abierta modela huésped menor
+  con adulto responsable. Es el único tramo del plano 32 sin monopolio.
+- **(e) Lo que esta pasada dejó sin cubrir del plano 32** — huecos declarados, no ausencias:
+  **China, India, Corea, Argentina, Chile, Perú, Uruguay**, cualquier Estado miembro de la UE en
+  particular, Reino Unido, Golfo, cruceros y la frontera terrestre México-EE. UU.
+
+**YA TOMADO, NO REABRIR:** menor no acompañado y autorización de viaje de menores (**esta pasada,
+32**), devolución de impuesto al viajero (31), precio total y patrones oscuros (30), especie
+protegida y animal vivo (29), pasivo de fidelización (27), ruido aeroportuario (26), compensación por
+disrupción (25), tiempo compartido (24), dato anticipado de carga (23), franja aeroportuaria (22),
+tributo de pernoctación (21), ancla de confianza (20), crucero y pasajero marítimo (18), custodia de
+**fondos** del viajero (15, y ojo: *custodia* en este KB es de dinero, no de hijos), equipaje,
+accesibilidad, emisiones, comprobante fiscal, seguro.

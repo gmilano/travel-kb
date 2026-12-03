@@ -1604,3 +1604,28 @@ permiso a nadie:
   se reintegra (Japón). Un POS que no conserve la composición del ticket destruye el derecho.
 
 Lo que **no** se puede construir: el sello. Ahí se detiene todo el software abierto del plano.
+
+## Pasada 32 — plataformas sobre las que se puede montar el plano del menor que cruza la frontera
+
+**Ninguna plataforma abierta del vertical modela al menor no acompañado.** Medido, no supuesto: la
+capa de reserva abierta no tiene el concepto, y la que lo tiene está detrás de una credencial.
+
+| Plataforma | Licencia | Qué aporta al plano | Qué le falta |
+|---|---|---|---|
+| **HAIP PMS** (canónico en GitHub, org `TelivityAI`) | Apache-2.0 (según su propia ficha) | PMS hotelero autoalojado completo: reservas, folio, facturación, auditoría nocturna | No tiene concepto de huésped menor ni de adulto responsable. Un hotel **no puede registrar a un menor solo**, y eso es precisamente lo que obliga a la carta en Japón. |
+| **QloApps** | **OSL-3.0** (no MIT/Apache) | La opción autoalojada más recomendada para hotel pequeño/mediano con motor de reserva directa | Licencia no permisiva; sin modelo de acompañante. |
+| **HotelDruid** | **AGPL-3.0** | PMS veterano autoalojado | Copyleft de red; sin modelo de acompañante. |
+| **Sabre / GDS** (vía `simulador-sabre`) | Propietario; el simulador es MIT | **Es el único lugar donde el menor no acompañado es una entidad de primera clase**: `3UMNR1` como SSR sobre un segmento | Inaccesible sin **PCC** (credencial de agencia). Lo abierto imita las teclas, no transacciona. |
+| **e-Notariado / AEV** (Brasil) | Estatal-notarial, cerrado | El único flujo del mundo donde la autorización del menor es **nativamente digital y aceptada en frontera** (Policía Federal, desde febrero de 2023) | Sin API pública documentada que se haya podido encontrar; la emisión exige videollamada notarial. |
+| **Portal de Servicios del INM** (México) | Estatal, cerrado | Trámite en línea del Formato SAM | **Sin el sello del INM el documento no es válido.** El último tramo es un acto de Estado. |
+
+**Advertencia de abastecimiento que conviene conservar:** una auditoría de 2026 citada por
+Stayntouch —**proveedor, y por tanto parte interesada**— sostiene que la mayoría de los
+repositorios hoteleros abiertos están abandonados, sin licencia o sin commits recientes. Coincide
+con lo que este KB mide pasada tras pasada, pero la fuente es comercial: úsese como hipótesis a
+verificar repo por repo, no como dato.
+
+**Lo que sí se puede construir encima, y es el único tramo libre:** el **expediente probatorio
+previo al viaje** (qué documentos exige cada país para este menor, este acompañante y esta ruta) y
+su verificación de completitud. No la emisión, que es estatal; no la reserva, que está tras el PCC.
+Ver `compose/patterns.md`, Recetas 101-104.

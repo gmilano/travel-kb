@@ -2730,3 +2730,76 @@ Sintonia de la Receita), no por contrato con un operador. **Espérese la primera
 publicada en BRASIL o AUSTRALIA, no en Japón ni en la UE**, donde un operador intermedia. Señal de
 cierre a vigilar: la propuesta de la ACCI de **externalizar** el TRS australiano a comisión — si se
 aprueba, Australia pierde el incentivo y queda sólo Brasil.
+
+## Pasada 32 — el plano del menor que cruza la frontera: no hay agentes, hay un simulador de teclas
+
+**Plano elegido por sondeo anclado con atribución** (ver `intel/trends.md` §174 y §177): el terreno
+nominado por las pasadas 30 y 31 se re-sondeó hoy y **los doce términos siguen en cero fuera de las
+propias secciones que los nominaron**. El único acierto externo —`permiso de salida` en
+`repos/foundations.md:706`— es un **homónimo**: allí significa *permiso de salida de red*. Plano
+virgen confirmado por atribución, no por recuento.
+
+**El censo completo del plano son 16 repos, 5 estrellas sumadas, 0 forks en los 16 y 9 sin licencia
+alguna.** No hay un solo agente. Lo que hay se reparte en cuatro cosas distintas, y ninguna decide.
+
+| Repo | Licencia (bytes, sha256) | ★ | Push | Qué es realmente |
+|---|---|---|---|---|
+| [`anhanga-tech/simulador-sabre`](https://github.com/anhanga-tech/simulador-sabre) | MIT | 0 | 2026-10-03 | **El único artefacto abierto que modela al menor como concepto aeronáutico** — y es un simulador de comandos Sabre para entrenar personas. Codifica `3UMNR1`. |
+| [`AlanMFortunaR/PNRGOVParser`](https://github.com/AlanMFortunaR/PNRGOVParser) | Unlicense (1 211 B, `6b0382b16279`) | 0 | 2023-10-04 | Nombre de parser **sin parser**: 3 ficheros, ningún fuente. La implementación es un endpoint Azure cerrado. |
+| [`resolvists/pfa_gl_minor_travel_authorization_letter`](https://github.com/resolvists/pfa_gl_minor_travel_authorization_letter) | AGPL-3.0 raíz (34 523 B, `8486a10c4393`) **+ GPL-3.0 en `en/`** (35 106 B, `59fe68519eb3`) | 0 | 2026-07-22 | Plantilla **LaTeX** de carta de autorización. Dos copyleft distintos en dos rutas. |
+| [`minutenotary/travel-consent-letter`](https://github.com/minutenotary/travel-consent-letter) | **Sin licencia** (8 nombres probados) | 0 | 2026-11-18 | Sitio estático de una notaría de Ottawa con un `llms.txt` dirigido a los modelos. Embudo de leads. |
+| [`massimosbarbaro/unaccompanied-minors-monitoring-db`](https://github.com/massimosbarbaro/unaccompanied-minors-monitoring-db) | MIT (1 073 B, `8dff3ea002fb`) | 0 | 2026-10-15 | 132 ficheros, base **MS Access** (`MSNA.accdb`) para centros de acogida italianos. Sentido migratorio, no aeronáutico. |
+| [`apostille-me/apme-api`](https://github.com/apostille-me/apme-api) | MIT (1 069 B, `2fe55bdfa333`) | 0 | 2026-10-03 | Servicio Rust de apostilla (61 ficheros). **Grep literal: cero menciones de menores.** La legalización existe; no sabe de niños. |
+| [`sahil-gaund03/HHS_Unaccompanied_Alien_Children_Program`](https://github.com/sahil-gaund03/HHS_Unaccompanied_Alien_Children_Program) | **Sin licencia** | 3 | 2026-05-27 | **El más estrellado de todo el plano, con 3 estrellas**, y es análisis del programa UAC de HHS. |
+| [`ameliefawson/va-unaccompanied-minors-analysis`](https://github.com/ameliefawson/va-unaccompanied-minors-analysis) | MIT (1 070 B, `39279b89a934`) | 1 | 2025-11-04 | Análisis y mapeo de colocaciones de menores en Virginia. |
+| [`MariachiMES/UACTracker3000`](https://github.com/MariachiMES/UACTracker3000) | **Sin licencia** | 1 | 2023-11-12 | Gestión de datos de menores no acompañados (migratorio). |
+| [`ali384744/unaccompanied_minors_in_france`](https://github.com/ali384744/unaccompanied_minors_in_france) | MIT (1 066 B, `5214ea552adc`) | 0 | 2025-07-18 | Datos de menores no acompañados en Francia. |
+| [`rszarf-1/eurostat-asylum-minors-dashboard`](https://github.com/rszarf-1/eurostat-asylum-minors-dashboard) | **Sin licencia** | 0 | 2026-02-17 | Tablero Eurostat de solicitantes de asilo menores no acompañados. |
+| [`devsharmacodes/UAC-Care-System`](https://github.com/devsharmacodes/UAC-Care-System) | **Sin licencia** | 0 | 2026-09-23 | Marco cuantitativo de utilización de capacidad de acogida. |
+| [`iremotenotary1/family-travel-consent-resources`](https://github.com/iremotenotary1/family-travel-consent-resources) | **Sin licencia** | 0 | 2026-09-03 | Recursos «educativos» de una notaría remota. Segundo embudo. |
+| [`Junior2099/Travel-authorization`](https://github.com/Junior2099/Travel-authorization) | **Sin licencia** | 0 | 2025-11-29 | «travel authorization for minors». Sin licencia y sin tracción. |
+| [`ali384744/unaccompanied_minors_backend`](https://github.com/ali384744/unaccompanied_minors_backend) | **Sin licencia** | 0 | 2025-07-18 | Backend del anterior, del mismo autor. |
+
+**Decimosexto repo, y es un estado nuevo:**
+`saunak14/unaccompanied-minor-tracking-android-app` **existe y está vacío** — `git ls-remote`
+devuelve **código 0 con CERO refs**. No es un 404 y no es un repo vivo: es un tercer estado que una
+comprobación de existencia por código de salida clasifica como vivo. Ver `intel/trends.md` §178.
+
+### El hallazgo del plano, y está en una sola línea de un solo fichero
+
+`anhanga-tech/simulador-sabre` es un simulador **offline** del GDS Sabre, en un único HTML, MIT, 0
+estrellas, último commit 2026-09-06. En `index.html:495` enseña a teclear:
+
+```
+{q:"Informe <b>menor desacompanhado</b> (código UMNR) no <b>segmento 1</b>.", answer:"3UMNR1",
+ ex:"<b>UMNR</b> = unaccompanied minor. Exige idade e documentação adicional conforme a cia."}
+```
+
+Y su propio README explica, sin querer, **por qué es lo único que existe**:
+
+> «O Sabre fica atrás de credenciais de agência (PCC), então não há um "playground" público para
+> praticar. Este projeto preenche essa lacuna.»
+
+**La transacción del menor no acompañado existe, se cobra y se opera todos los días — detrás de una
+credencial comercial (PCC).** Lo único que el código abierto puede producir contra una red
+credencial es una **imitación de la interfaz**. De ahí que el plano entero haya producido
+plantillas, trackers y un entrenador, y ni un motor. Es la **quinta forma de puerta** del catálogo
+de la flota: ver `intel/trends.md` §181.
+
+### Lo que se buscó y no existe (ausencias releídas sin filtro, §173)
+
+| Búsqueda | Resultado medido | Lectura |
+|---|---|---|
+| `SSR UMNR` en `search/repositories` | **0 repos** | El código IATA del plano no nombra ningún repositorio. |
+| `UM service airline booking` | **0 repos** | No hay capa de reserva abierta para el servicio. |
+| `guardianship consent api` | **0 repos** | Nadie expone la custodia como servicio. |
+| `autorizacao de viagem menor` / `travel consent minor` | **0 repos cada uno** | Ni en portugués ni acotado en inglés. |
+| `formato SAM INM` / `AEV autorizacao eletronica` | **0 repos cada uno** | **Los dos esquemas estatales más maduros del mundo no tienen una sola línea de código abierto.** |
+| `UMNR` en el fixture PNRGOV abierto | **0 apariciones** en los 3 ficheros | El fixture trae `BSCT`, `DOCS`, `FQTS`, `FQTV`, `INFT`. Ver abajo. |
+
+**El fixture abierto modela al bebé y no al niño que viaja solo.** El único PNRGOV abierto
+(`Examples/example1.pnr`, 97 líneas) contiene cinco SSR distintos —entre ellos `INFT` (infante) y
+`BSCT` (cuna)— y **ninguno es `UMNR`**. El niño que viaja en el regazo está modelado; el que viaja
+solo, no. **Es la segunda vez que este KB mide exactamente esta forma**: la pasada 23 registró que
+el único fixture ACAS abierto no traía el campo que la regla volvió obligatorio. Dos planos, dos
+mensajes, un mecanismo.

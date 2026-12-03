@@ -1695,6 +1695,47 @@ esquema con el que integrarse**, de modo que cualquier proyecto de esta materia 
 norteamericano es, en realidad, **un proyecto EMEA o APAC ejecutado desde NA**. Dimensionar el
 equipo contra la jurisdicción de la *tienda*, no contra la del cliente.
 
+
+#### Añadido 2026-12-03 (pasada 32) — el menor que cruza la frontera: documento recomendado, no exigido, y por eso no hay esquema
+
+**El hecho estructural de la región: no hay obligación federal.** En EE. UU. **ninguna ley federal
+exige una carta de consentimiento notarial** para un menor que viaja al extranjero con un solo
+progenitor o con un tercero; en Canadá el Gobierno **recomienda** la carta y **no la exige**
+legalmente, aunque aplica **en la frontera terrestre con EE. UU. incluso en una excursión de un
+día**. Sin deber no hay artefacto obligatorio, sin artefacto no hay nada que presentar, y sin
+presentación no hay nada que automatizar: **la capa abierta que aparece es un embudo de notarías**
+(`minutenotary/travel-consent-letter`, `iremotenotary1/family-travel-consent-resources`, ambos **sin
+licencia**).
+
+**La confusión documental más extendida de la región, y vale como producto:** el **DS-3053** es un
+formulario del **pasaporte** (consentimiento de un progenitor que no puede comparecer, menores de
+16), **no** una carta de autorización de viaje. Se citan como si fueran lo mismo. El Departamento de
+Estado acepta declaraciones de consentimiento **notarizadas electrónicamente** donde la ley estatal
+lo permite, y pide copia impresa con la solicitud. ⚠️ Las fuentes **se contradicen** sobre si la
+notarización del DS-3053 es obligatoria; no se leyó la página oficial (ver §182 sobre acceso a
+primarios).
+
+**La tarifa, que es el único número firme del plano:** el servicio de menor no acompañado se cobra
+por tramo. Reportado por guías comerciales, **no auditado**: American, Delta, United y JetBlue en
+**150 USD** por tramo; Southwest **100 USD** (**35 USD** entre islas de Hawái); Alaska **50 USD**
+directo y **75 USD** con conexión, **exento** para niveles MVP. Edades: servicio **obligatorio**
+típicamente de 5 a 14 años y **opcional** de 15 a 17. ⚠️ Las fuentes **discrepan** sobre la
+cobertura de hermanos y sobre la estructura de United. Una guía afirma que **Spirit cesó operaciones
+el 2 de mayo de 2026** y que su servicio ya no existe: **fuente única, verificar antes de citar.**
+
+**Magnitud de demanda, con la cautela que corresponde:** se reporta que hasta **7 millones de
+niños** al año usan programas de menor no acompañado **sólo en EE. UU.** Es un **conteo de
+pasajeros, no un ingreso**, y proviene de una fuente secundaria.
+
+**Oportunidad, y es de decisión, no de documento:** nadie adjudica. La notaría dice por escrito que
+**no interpreta una orden de custodia, no firma por el progenitor ausente y no garantiza la
+aceptación en el extranjero**. El producto defendible es el **verificador de expediente previo al
+viaje** por país de destino, aerolínea y situación familiar — exactamente lo que el embudo hace a
+mano y vende por 24,95 CAD la visita.
+
+**Hueco declarado de esta pasada en la región:** no se investigaron las reglas de salida de menores
+de **México hacia EE. UU. por vía terrestre** ni los requisitos de **cruceros** desde puerto
+estadounidense (el formulario de Royal Caribbean apareció en las búsquedas y **no se leyó**).
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -3141,6 +3182,45 @@ brasileña secundaria, no verificado en fuente británica.*
 obligaciones nacionales fechadas en 2026 y **ni una línea de código abierto** que las implemente.
 Es el desajuste oferta/deber más limpio que ha medido este KB en la región.
 
+
+#### Añadido 2026-12-03 (pasada 32) — el menor que cruza la frontera: la única región que digitalizó el control y dejó el consentimiento sin armonizar
+
+**El hecho que ordena la región: no hay regla europea.** Según *Your Europe*, **no existen normas de
+la UE sobre documentos de autorización parental**: **cada Estado miembro decide por su cuenta**, y
+los países de tránsito, las aerolíneas y las navieras pueden añadir las suyas. Son **27 regímenes
+sin armonizar** sobre un espacio de libre circulación. Es el contraste más fuerte del plano: **la UE
+armonizó la lectura biométrica del niño y no armonizó el permiso para llevárselo.**
+
+**Lo que sí está armonizado y es de 2026:** el **EES** quedó plenamente operativo el **10 de abril
+de 2026**. Los menores de 12 años **están exentos de huella dactilar**, pero **se les toma imagen
+facial y se registran los datos del pasaporte**; y **cada menor necesita su propio documento de
+viaje** — un niño que sólo figure en el pasaporte de un progenitor **no puede registrarse**. El
+**ETIAS** es un trámite distinto, **no lanzado**, esperado en **2027**. ⚠️ Las fuentes de EES son
+blogs de viaje; la fecha del 10 de abril de 2026 proviene de una guía comercial y **no se confirmó
+en páginas oficiales**.
+
+**Sudáfrica, el régimen documental más exigente medido en esta pasada:** certificado de nacimiento
+**no abreviado** que muestre a ambos progenitores —**no exigible si el pasaporte del menor ya
+contiene los datos de ambos**— más **declaración jurada de consentimiento** del progenitor que no
+viaja y copia de su documento. ⚠️ **Conflicto directo entre fuentes sobre la vigencia de la
+declaración: una dice «no más de 3 meses» y otra «no más de 6 meses».** Para un menor no acompañado
+se exige además **nombre, dirección y documento de quien lo recibe** en Sudáfrica. Citar la
+ventana corta como supuesto prudente y verificar con Home Affairs.
+
+**Oferta abierta de la región:** una sola pieza con licencia y es **un documento**, no un motor —
+`resolvists/pfa_gl_minor_travel_authorization_letter`, plantilla LaTeX con **AGPL-3.0 en la raíz y
+GPL-3.0 dentro de `en/`**, donde vive todo el contenido. Con dos copyleft contradictorios, se lee el
+diseño y no se importa (Patrón 37).
+
+**Oportunidad, y es la más clara de las cuatro regiones:** una **matriz de requisitos por Estado
+miembro** mantenida con fecha. Al no haber regla europea, el coste de equivocarse recae en el
+transportista y en la familia, y **nadie publica la matriz**. Es un activo de datos, no de
+algoritmo, y la pasada 31 ya demostró en este KB que un repo con reglas fechadas, tests y fuentes
+citadas funciona como **primario de segundo orden** (§175).
+
+**Hueco declarado:** no se midió ningún Estado miembro en particular (España, Francia, Italia,
+Polonia), ni Reino Unido, ni Turquía, ni Golfo. La afirmación «27 regímenes» descansa en la página
+agregadora de *Your Europe*, **no en 27 lecturas**.
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -4432,6 +4512,54 @@ concreta, aparece código.
 ⚠️ **Hueco declarado:** **China e India no se investigaron** en esta pasada, ni el formato EDI
 doméstico del reintegro coreano. No son ausencias: es cobertura pendiente.
 
+
+#### Añadido 2026-12-03 (pasada 32) — el menor que cruza la frontera: la región donde cambió la ley de origen, no la de frontera
+
+**★ El hecho fechado más importante del plano en cualquier región: Japón cambió su derecho de
+familia el 1 de abril de 2026.** La **patria potestad conjunta pasó a ser legalmente posible por
+primera vez en el Japón de posguerra**. Hasta entonces **un progenitor podía llevarse a un hijo al
+extranjero sin el consentimiento del otro**, porque la potestad era de uno solo. Eso **ya no es un
+supuesto seguro**. Es el único cambio normativo de 2026 que este plano encontró que altera la
+pregunta *en origen* en lugar de en la frontera: no cambia qué documento se pide, cambia **quién
+tiene que firmarlo**. ⚠️ Las fuentes **discrepan sobre su alcance** y son secundarias; el texto
+legal **no se leyó**. No venderlo como régimen cerrado.
+
+**Entrada en Japón: las fuentes se contradicen de frente.** Una guía afirma que un menor de 16 años
+que viaje sin ambos progenitores **debe** portar carta de consentimiento; otra afirma que **Japón no
+tiene requisito formal** de consentimiento parental. Una tercera, basada en material de embajada,
+sostiene que **no es un requisito legal estricto de entrada** y da la razón práctica que importa
+para el producto: **un menor no puede registrarse solo en un alojamiento**, así que **lo pide el
+hotel**, no la frontera. Si esa lectura es la correcta, el deber real del plano en Japón **es del
+hotelero** — y ninguna de las plataformas PMS abiertas medidas en `verticals/solutions.md` modela un
+huésped menor con adulto responsable.
+
+**Australia, y es de visado, no de salida:** el **Formulario 1229**, «Consent to grant an Australian
+visa to a child under the age of 18 years», debe completarse **por ambos progenitores**. Es un
+trámite **de entrada a Australia** para el menor extranjero; no se encontró página oficial
+australiana con requisitos **de salida** de menores.
+
+**La tarifa del transportista, por si sirve de mapa de umbrales:**
+
+| Aerolínea | Servicio obligatorio | Opcional | Nota medida |
+|---|---|---|---|
+| Air China | 5 a menos de 12 años | — | **No acepta menores de 5 años.** El adulto que recoge debe tener 18+. |
+| Cathay Pacific | 6 a menos de 12 años | 12 a menos de 18 | Obligatorio salvo acompañamiento por adulto de 18+. |
+| IndiGo | desde 5 años | 13 a 18 («Flying Solo») | Permite viajar solo desde los 13. |
+| Air India | desde 5 años | 12 a 17 («young passengers») | Categoría propia para adolescentes. |
+| Akasa / SpiceJet | desde 5 años | — | Menores de 5 deben ir con adulto. |
+
+**Oferta abierta de la región: CERO repositorios.** Medido, no inferido: ninguna de las dieciséis
+piezas del censo es de APAC, y las seis búsquedas de ausencia de `agents/top.md` no devolvieron nada
+regional.
+
+**Oportunidad:** el **registro del acompañante responsable en el alojamiento**, si se confirma que
+el deber japonés recae en el hotelero. Es un módulo sobre PMS, no un trámite de Estado, y por tanto
+**es el único tramo de este plano en toda la región que no está detrás de un monopolio** —ni
+estatal, ni de credencial GDS.
+
+**Huecos declarados, y son grandes:** **no se confirmó ninguna norma oficial de China ni de India**
+sobre permiso de salida de menores; **Corea no se sondeó**; Japón se apoya en fuentes secundarias.
+La región queda cubierta por el lado del transportista y **abierta por el lado del Estado**.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -5885,6 +6013,69 @@ concesionario con la factura y la mercancía**; salida **aérea o marítima**; e
 digitalizado y otro en diseño— y **ni una línea de código abierto**. ⚠️ **Hueco declarado:** Chile,
 Perú y Uruguay no se investigaron en esta pasada.
 
+
+#### Añadido 2026-12-03 (pasada 32) — el menor que cruza la frontera: la región con el artefacto más maduro del mundo y cero código
+
+**LATAM va por delante de su propio relato por séptima pasada consecutiva en este KB, y esta vez el
+margen es el mayor medido.** Es la única región del mundo donde la autorización de viaje de un menor
+es **un artefacto digital, obligatorio y aceptado en frontera**. Y tiene **cero repositorios**.
+
+**BRASIL — el único flujo nativamente digital del plano en el mundo.** La **AEV** (Autorização
+Eletrônica de Viagem) se emite por **e-Notariado** al amparo del **Provimento CNJ 103/2020**, con
+**videollamada notarial** para verificar identidad. El marco de fondo son la **Resolução CNJ
+131/2011** (salida al exterior, menores de 18) y la **295/2019** (viajes nacionales, menores de 16).
+Dos datos que valen más que el resto:
+
+- **Aceptación en frontera, con fecha:** la AEV internacional es aceptada por el control migratorio
+  de la **Polícia Federal en vuelos internacionales desde febrero de 2023**, por acuerdo con el
+  **Colégio Notarial do Brasil**. El artefacto digital **no es un piloto**: lleva casi tres años
+  operando en frontera.
+- **★ El límite que mata la vía fácil, y es una consulta formal de 2025:** ante consulta de
+  **febrero de 2025**, el CNJ respondió que **la firma con certificado digital o gov.br NO sustituye
+  el reconocimiento de firma por tabelião**. Es decir: **la identidad digital del Estado brasileño no
+  basta**; hace falta el acto notarial. Cualquier propuesta de «firmar la autorización con gov.br»
+  está descartada **por escrito y por la autoridad competente**. Vigencia: **2 años** si el
+  formulario no especifica plazo.
+- Volumen, como indicio de escala y no como estadística nacional: las notarías del **Distrito
+  Federal** reportaron un récord de **163 autorizaciones en junio de 2026**.
+
+**MÉXICO — el esquema estatal con el último tramo cerrado.** El **Formato SAM** se inicia en línea
+en el **Portal de Servicios del INM** y **sin el sello del INM no es válido**: el menor no sale.
+Alcance medido: aplica a menores **mexicanos, con doble nacionalidad y extranjeros residentes**
+(temporal, temporal estudiante o permanente) y **NO aplica a menores con condición de visitante
+—turistas—**. Un formato **por cada menor y por cada salida**; vigencia **6 meses / 180 días**.
+⚠️ **Dos conflictos sin resolver entre fuentes: el costo (294 MXN frente a «gratuito») y si basta la
+autorización de un progenitor o hacen falta ambos cuando los dos ejercen la patria potestad.** No
+citar ninguno de los dos como dato firme.
+
+**COLOMBIA — el más explícito en el procedimiento.** Permiso de salida del país autenticado **ante
+notario o ante consulado colombiano** (art. **110 de la Ley 1098**). El **ICBF** lo otorga cuando se
+desconoce el paradero de un progenitor, cuando no está en condiciones de autorizar o cuando el menor
+carece de representante legal. La fecha puede ser **exacta, un rango no superior a un mes, o el mes
+del viaje**. Y el punto que convierte esto en problema de decisión y no de formulario: **el permiso
+de un solo progenitor NO basta si hay conflicto entre ellos — ahí debe otorgarlo un juez de
+familia.** Costo reportado para 2026: **2 800 COP más IVA** y **4 800 COP** de biometría (fuente
+comercial).
+
+**ARGENTINA — hueco declarado, no ausencia.** La única fuente hallada (diario regional, **sin fecha
+clara**) indica que **desde los 13 años el menor debe dar consentimiento expreso** para viajar al
+exterior y que dentro del Mercosur basta DNI o pasaporte. **Fuente única y de baja autoridad: no
+citar.** Debe leerse Migraciones directamente en una pasada futura.
+
+**CHILE, PERÚ, URUGUAY, BRASIL-interno: huecos declarados.** No se investigaron en esta pasada.
+Coincide con lo que este propio fichero ya registraba para Perú y Uruguay.
+
+**Oferta abierta: CERO repositorios en toda la región.** `formato SAM INM` = 0 repos.
+`AEV autorizacao eletronica` = 0 repos. `autorizacao de viagem menor` = 0 repos. **La región que
+resolvió el problema institucionalmente es la que menos código tiene** — porque la emisión es un
+monopolio notarial o estatal y el dato no se publica.
+
+**Oportunidad, y es la más cercana del plano en cualquier región:** no emitir, sino **decidir antes
+de emitir**. Colombia pone por escrito el caso que ningún software cubre —**conflicto entre
+progenitores ⇒ juez de familia**— y Brasil pone por escrito el que todos intentarían mal —**gov.br
+no sirve, hace falta tabelião**. Un **clasificador de ruta de trámite** (qué vía corresponde a esta
+familia, con esta custodia, para este destino, y qué la invalida) es construible sin tocar el
+monopolio, y es exactamente lo que hoy se resuelve en una consulta de abogado. Ver Receta 103.
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -6436,3 +6627,54 @@ así que ofrecer el circuito completo es prometer lo que no se puede entregar. L
 abierto; «reintegro sin colas en el aeropuerto» (lo promete `codesleeps/tax_free` y **ninguna
 jurisdicción medida lo permite**: todas exigen validación física de exportación); y cualquier cosa
 que dependa de generar el mensaje de confirmación aduanera.
+
+### Añadido 2026-12-03 (pasada 32) — posicionamiento en el plano del menor que cruza la frontera
+
+**Tamaño, con el alcance nombrado y el hueco declarado.** Tres cifras distintas de tres firmas
+distintas, y **ninguna mide este plano**:
+
+| Magnitud | Cifra 2026 | Fuente / alcance | Cautela |
+|---|---|---|---|
+| Servicios auxiliares aéreos (global) | **~164,38** y **~164,53 mil M USD** | Dos firmas, alcance «airline ancillary services» | Las dos casi coinciden; una tercera firma da **150,0 mil M USD para 2025**. Publicar como rango. |
+| Ingreso auxiliar récord | **157 mil M USD (2025) = 15,7 % del ingreso aéreo** | IdeaWorks, vía fuente secundaria | No auditado aquí. |
+| Viajero familiar / ocio | **38,42 %** del mercado global de ocio; ocio = **1,43 billones USD (2026)** | Mordor Intelligence | El **~550 mil M USD** implícito es **aritmética propia, no una cifra reportada.** |
+| IA en turismo, LATAM | 93,7 M USD (2024) → **372,6 M USD (2029)**, 25,9 % CAGR | Firma de investigación | Estimación de proveedor. |
+| **Servicio de menor no acompañado** | **NO EXISTE CIFRA** | — | **Ausencia declarada:** ninguna fuente da ingreso ni tamaño. Lo único hallado es un conteo (hasta 7 M de niños/año en EE. UU.). |
+
+**Contexto del vertical que sí está medido y conviene tener a mano** (de las búsquedas generales de
+esta pasada): IATA *Global Passenger Survey* 2026 da **31 % de viajeros usando IA** para planificar
+y reservar; Phocuswright sitúa 2026 como el paso de la experimentación a la ejecución y proyecta que
+los agentes podrían reservar **entre el 15 % y el 50 %** de los billetes aéreos en dos años;
+Oliver Wyman mide el contrapeso: **sólo el 7 %** dejaría que un asistente lo gestione todo.
+Trip.com reporta **~+400 % interanual** en volumen de órdenes asistidas por IA. APAC lidera en
+adopción (Booking.com: **64 %** de viajeros; Expedia: **79 %** de empresas de viaje ya usan IA y
+**97 %** piensa usarla). En EMEA, las startups de IA en viajes levantaron **158 M USD** en los tres
+primeros trimestres de 2026, **más del 20 %** del capital riesgo europeo divulgado del año. Barreras
+declaradas por hoteleros (ATM Yearbook 2026): **privacidad y seguridad del dato 46 %, coste 42 %,
+integración con sistemas heredados 40 %**.
+
+**Dónde está Globant en este plano, y hay que decirlo sin adornos: en el único tramo libre.** El
+plano tiene tres formas de deber y **las tres están cerradas en su tramo final**:
+
+1. **Esquema estatal con artefacto digital** (Brasil AEV, México SAM, Colombia permiso): la emisión
+   es monopolio notarial o estatal. **No se puede emitir.**
+2. **Documento recomendado sin esquema** (EE. UU., Canadá, UE): no hay nada obligatorio que
+   presentar. **No hay nada que automatizar.**
+3. **Servicio privado detrás de credencial** (el `UMNR` del GDS): existe y se cobra, pero vive tras
+   un **PCC**. **No se puede transaccionar.**
+
+**Lo que queda, y es defendible precisamente porque nadie lo ocupa: la decisión previa.** Ningún
+artefacto del plano lleva una determinación de si *este* adulto puede cruzar *esta* frontera con
+*este* niño. Lo dice por escrito la propia notaría («no interpreta una orden de custodia, no firma
+por el progenitor ausente, no garantiza la aceptación en el extranjero») y lo confirman los dos
+casos límite que sí están codificados en derecho: **Colombia** (conflicto entre progenitores ⇒ juez
+de familia) y **Brasil** (gov.br no sustituye al tabelião). Soporte a la decisión, matriz de
+requisitos fechada por país, y verificación de completitud del expediente **antes** de que la
+familia pague un trámite que puede ser el equivocado.
+
+**Honestidad comercial sobre el tamaño:** este plano **no tiene cifra de mercado propia** y su
+tarifa visible son 50-150 USD por tramo. **No se vende como mercado; se vende como riesgo
+operativo** del transportista y del hotelero (embarque denegado, menor no admitido, registro
+imposible) y como **reducción de fricción** en un trámite que en LATAM ya es digital y obligatorio.
+Quien lo presente como un mercado de miles de millones estará usando la cifra de *ancillary* entera,
+que es otra cosa.

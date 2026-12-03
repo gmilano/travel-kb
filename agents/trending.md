@@ -12,6 +12,46 @@ updated: 2026-12-03
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-03 — trigesimosegunda pasada (plano del menor que cruza la frontera: el único artefacto abierto que conoce al menor no acompañado es un simulador de teclas, y el fixture del Estado trae la cuna pero no al niño solo)
+
+**Lo nuevo de la semana en este plano: nada que sea un agente, y está medido.** Censo completo: **16
+repos, 5 estrellas sumadas, 0 forks en los 16, 9 sin licencia.** Cero agentes, cero MCP, cero
+motores de decisión.
+
+| Agente / artefacto | Licencia | ★ | Push | Nota |
+|---|---|---|---|---|
+| [`anhanga-tech/simulador-sabre`](https://github.com/anhanga-tech/simulador-sabre) | MIT | 0 | 2026-10-03 | Entrena a un humano a teclear `3UMNR1`. Es **todo** lo que el open source sabe del menor no acompañado en aviación. |
+| [`minutenotary/travel-consent-letter`](https://github.com/minutenotary/travel-consent-letter) | **Sin licencia** | 0 | 2026-11-18 | Embudo de notaría con `llms.txt` **escrito para que lo lean los modelos**. Novedad real de la semana. |
+| [`resolvists/pfa_gl_minor_travel_authorization_letter`](https://github.com/resolvists/pfa_gl_minor_travel_authorization_letter) | AGPL-3.0 raíz **+ GPL-3.0 en `en/`** | 0 | 2026-07-22 | Plantilla LaTeX. Dos copyleft distintos en el mismo repo. |
+| [`massimosbarbaro/unaccompanied-minors-monitoring-db`](https://github.com/massimosbarbaro/unaccompanied-minors-monitoring-db) | MIT | 0 | 2026-10-15 | Lo más sustancial con licencia del plano… y es una base **MS Access** de acogida migratoria. |
+| [`sahil-gaund03/HHS_Unaccompanied_Alien_Children_Program`](https://github.com/sahil-gaund03/HHS_Unaccompanied_Alien_Children_Program) | **Sin licencia** | 3 | 2026-05-27 | El techo de estrellas del plano entero son **3**. |
+
+**El término está ocupado por otro plano.** En GitHub, «unaccompanied minor» **no significa el
+servicio aeronáutico**: significa **menor migrante o solicitante de asilo**. De los 15 primeros
+resultados de `search/repositories`, **15 son de asilo, frontera o acogida** (HHS UAC, Eurostat,
+Border Patrol, centros italianos) y **ninguno sirve al transportista**. Misma clase de defecto que
+«crew» dejando de significar tripulación (pasada 14) y que `tenan`/«multi-tenant» en retail.
+
+**El embudo de leads evolucionó y conviene mirarlo de frente.** `minutenotary` no es un repo de
+software: es un sitio estático cuyo `llms.txt` es **una tabla de decisión correcta y completa** de
+quién firma en cada situación familiar (un progenitor, separados, fallecido, abuelos, grupo
+escolar, niño volando solo, menor bajo tutela, consentimiento negado) y que termina en dirección,
+teléfono, precio (desde **24,95 CAD**), enlace de reserva y nueve perfiles sociales. **Sin
+licencia.** La pasada 24 registró que el reclamo recuperable produce *embudos de leads en vez de
+adjudicadores*; aquí el embudo ya viene **empaquetado para agentes**, no para buscadores. Un agente
+que lo ingiera obtiene reglas de dominio correctas y, en el mismo fichero, el teléfono de un
+proveedor — sin permiso de reutilización.
+
+**Y la frase que delimita todo el plano la escribe la propia notaría:**
+
+> «A notary checks ID, watches the signature and records it under seal. **A notary does not interpret
+> a parenting order, sign for an absent parent, or guarantee acceptance abroad.**»
+
+Eso es el plano en una línea: **nadie adjudica.** El notario atestigua una firma, la aerolínea cobra
+una tarifa y transporta, el oficial de frontera decide en el acto. **Ningún artefacto del plano
+lleva una determinación** de si *este* adulto puede cruzar *esta* frontera con *este* niño. El hueco
+no es de generación de documentos —de eso hay plantillas— sino de **soporte a la decisión**.
+
 ## 2026-12-03 — trigesimoprimera pasada (plano de la devolución al viajero: diecisiete agentes calculan la deuda, cero pueden probar la salida)
 
 **Censo cerrado del plano, medido hoy:** **17 repos vivos** (`ls-remote`, 17/17), **cero muertos**,

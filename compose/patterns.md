@@ -4479,3 +4479,142 @@ prometa incumple en la primera transacción real.
 —`williamjiangsa/trs` y `Cyb3rlinx/reclaim`— **no tienen licencia alguna**, y 12 de 17 están en la
 misma situación. **Leer el diseño, no importar el código** (Patrón 37): aquí esa regla no es una
 precaución marginal, es **el modo normal de trabajar en este plano**.
+
+## Receta 101 — Verificador de expediente de salida de menor, por país y por situación familiar (la receta de NA/EMEA, y la que el embudo hace a mano)
+
+**Qué resuelve:** nadie adjudica si *este* adulto puede cruzar *esta* frontera con *este* niño. La
+notaría lo dice por escrito: no interpreta la orden de custodia ni garantiza la aceptación en el
+extranjero. En EE. UU., Canadá y la UE **no hay documento obligatorio**, así que el hueco no es
+emitir: es **saber qué hace falta y comprobar que está completo** antes de viajar.
+
+**Piezas concretas:**
+
+- **Matriz de requisitos** como dato versionado, con el patrón que la pasada 31 validó en este KB
+  (`RULES_AS_OF` + array `SOURCES` con URL oficial y fecha por regla). Ejes: país de salida, país de
+  destino, países de tránsito, edad, quién acompaña, régimen de custodia, modo (aéreo, terrestre,
+  crucero).
+- **Esqueleto del documento:** leer el diseño de
+  [`resolvists/pfa_gl_minor_travel_authorization_letter`](https://github.com/resolvists/pfa_gl_minor_travel_authorization_letter)
+  (`variables.tex` da los campos ya parametrizados) y **escribir el propio**. No importarlo: tiene
+  **AGPL-3.0 en la raíz y GPL-3.0 en `en/`**, donde vive el contenido (Patrón 37 de este KB).
+- **Tabla de decisión de firmantes:** el `llms.txt` de
+  [`minutenotary/travel-consent-letter`](https://github.com/minutenotary/travel-consent-letter)
+  enumera correctamente los nueve casos familiares (un progenitor, separados, fallecido, abuelos,
+  grupo escolar, niño solo, tutela, consentimiento negado, progenitor inalcanzable). **Sin licencia:
+  usarlo como lista de casos a cubrir, jamás como fuente copiada.**
+- **Umbrales de edad del transportista** desde la tabla de APAC/NA de `intel/market.md`: 5-14
+  obligatorio y 15-17 opcional en EE. UU.; Air China rechaza menores de 5; IndiGo permite solo desde
+  13. La edad **no** es un dato global: es por aerolínea.
+
+**Salida:** no un PDF, sino un **veredicto con causa** — «falta declaración jurada del progenitor no
+viajante con menos de 3 meses (Sudáfrica)», «este caso requiere juez de familia, no notario
+(Colombia, conflicto entre progenitores)». El PDF es subproducto.
+
+**Lo que NO hay que prometer:** aceptación en frontera. El oficial decide en el acto y ningún
+artefacto del plano lleva una determinación.
+
+## Receta 102 — Módulo de huésped menor con adulto responsable sobre PMS abierto (el único tramo sin monopolio del plano)
+
+**Qué resuelve:** si la lectura de fuentes de embajada es correcta, en Japón el consentimiento lo
+pide **el hotel**, no la frontera, porque **un menor no puede registrarse solo en un alojamiento**.
+Y ninguna plataforma PMS abierta medida en `verticals/solutions.md` modela un huésped menor con
+adulto responsable.
+
+**Piezas concretas:**
+
+- **Base:** **HAIP PMS** (Apache-2.0, org `TelivityAI`) por licencia — es la única permisiva del
+  trío. **QloApps** es OSL-3.0 y **HotelDruid** AGPL-3.0: sirven de referencia funcional, no de
+  base para producto cerrado.
+- **Modelo de datos:** tomar el esquema de
+  [`massimosbarbaro/unaccompanied-minors-monitoring-db`](https://github.com/massimosbarbaro/unaccompanied-minors-monitoring-db)
+  (MIT, `docs/schema.md`) — está pensado para acogida de menores, que es **el mismo problema de
+  datos**: menor, responsable, documento habilitante, vigencia, custodia. El runtime es MS Access y
+  **no** se hereda; el esquema sí.
+- **Reserva de identidad:** registrar al adulto responsable **y la vigencia de su habilitación**, que
+  es el campo que caduca y que nadie modela.
+
+**Por qué es el tramo bueno:** no toca el monopolio notarial (no emite), no toca el GDS (no
+transacciona) y resuelve un deber que, si se confirma, recae sobre un operador privado con
+presupuesto propio. ⚠️ **Condicionado:** la atribución del deber al hotelero en Japón proviene de
+fuentes secundarias (§185). **Verificar antes de construir.**
+
+## Receta 103 — Clasificador de ruta de trámite para LATAM (notario, consulado, ICBF o juez)
+
+**Qué resuelve:** en LATAM el artefacto existe, es obligatorio y se verifica en frontera — y la
+pregunta cara que nadie responde es **por qué vía corresponde tramitarlo**, porque equivocarse cuesta
+el viaje. Dos reglas están escritas en derecho y ningún software las aplica:
+
+- **Colombia:** el permiso de **un solo progenitor NO basta si hay conflicto** entre ellos ⇒ debe
+  otorgarlo un **juez de familia**. Y el **ICBF** es la vía cuando se desconoce el paradero de un
+  progenitor, no está en condiciones de autorizar, o el menor carece de representante legal
+  (art. 110, Ley 1098). Autenticación ante **notario o consulado**.
+- **Brasil:** la firma con **certificado digital o gov.br NO sustituye** el reconocimiento de firma
+  por **tabelião** (respuesta del CNJ a consulta de febrero de 2025). La vía digital legítima es la
+  **AEV** por **e-Notariado** (Provimento CNJ 103/2020), con **videollamada notarial**, aceptada por
+  la **Polícia Federal** en vuelos internacionales **desde febrero de 2023**.
+
+**Piezas concretas:** árbol de decisión con las aristas de invalidación como ciudadanas de primera
+clase (`gov.br ⇒ inválido en Brasil`, `un progenitor + conflicto ⇒ juez en Colombia`,
+`sin sello INM ⇒ inválido en México`, `visitante/turista ⇒ SAM no aplica`), más vigencias
+(**AEV 2 años** si no se especifica; **SAM 6 meses/180 días y uno por salida**) y la ventana de
+fechas colombiana (exacta, rango ≤ 1 mes, o el mes del viaje).
+
+**Marcar como no resuelto en el propio producto:** el **costo del SAM** (294 MXN frente a
+«gratuito») y si México exige **uno o ambos** progenitores. Las fuentes se contradicen (§185): el
+clasificador debe mostrar la duda, no inventar la respuesta.
+
+## Receta 104 — Lector de `SSR` sobre PNRGOV para detectar al menor que viaja solo (y el campo que habrá que añadir)
+
+**Qué resuelve:** el transportista ya envía al Estado un mensaje que describe al pasajero, y **el
+menor no acompañado no va en él** en el único ejemplo abierto que existe.
+
+**Piezas concretas:**
+
+- **Fixture:** `Examples/example1.pnr` de
+  [`AlanMFortunaR/PNRGOVParser`](https://github.com/AlanMFortunaR/PNRGOVParser) — 97 líneas de
+  PNRGOV EDIFACT real, **Unlicense (dominio público)**, así que reutilizable sin condiciones. Trae
+  `SSR+DOCS`, `SSR+INFT`, `SSR+BSCT`, `FQTV`, `FQTS`. **No hay parser en el repo** (3 ficheros; la
+  implementación es un endpoint Azure cerrado): se hereda el **fixture**, no el código.
+- **Código del concepto:** `3UMNR1` según
+  [`anhanga-tech/simulador-sabre`](https://github.com/anhanga-tech/simulador-sabre) (MIT) — campo 3
+  = SSR, `UMNR` = unaccompanied minor, sufijo = segmento. Su README confirma que los SSR «seguem o
+  padrão IATA, válido para qualquer GDS», así que el código es portable aunque el acceso no lo sea.
+- **Guía de implementación** citada por el propio README del fixture: *Passenger and Airport Data
+  Interchange Standards*, guía de implementación PNRGOV EDIFACT de IATA.
+
+**El entregable honesto es un detector con un hueco declarado:** parsea los SSR presentes y **avisa
+de que `UMNR` no aparece en ningún fixture abierto**, de modo que el campo se valide contra la guía
+IATA y contra el PSS del cliente, no contra un ejemplo público que no lo contiene.
+
+## Patrón 39 — «La red credencial privada»: cuando lo único que el open source puede producir es un simulador
+
+**El síntoma:** se busca la capa abierta de un proceso que claramente existe, se cobra y se opera a
+diario, y lo que aparece no son implementaciones a medio hacer — son **entrenadores, simuladores y
+material de estudio**. El censo entero de este plano en sentido aeronáutico es **un simulador de
+comandos de GDS**, MIT, 0 estrellas.
+
+**El diagnóstico:** la transacción vive detrás de una **credencial comercial**, no de una ley ni de
+una certificación. `anhanga-tech/simulador-sabre` lo escribe en su README: «O Sabre fica atrás de
+credenciais de agência (PCC), então não há um playground público para praticar.» **Donde no hay
+sandbox público, el open source enseña a teclear.**
+
+**Cómo distinguirlo de un tier inmaduro (N110):** un tier inmaduro tiene implementaciones parciales,
+abandonadas y con licencias rotas. Una red credencial tiene **cero implementaciones y artefactos
+pedagógicos de buena calidad**. Si lo que encuentras está bien hecho pero **no transacciona nada**,
+no es inmadurez: es una puerta.
+
+**Qué hacer, y qué no:**
+
+- **No** construir el cliente del protocolo cerrado como producto diferencial: el acceso, no el
+  código, es el activo, y lo tiene el incumbente.
+- **Sí** tomar el artefacto pedagógico como **especificación de interfaz** — es gratis, es legible y
+  suele estar más claro que la documentación oficial.
+- **Sí** construir **alrededor**: la capa de decisión, de expediente y de verificación previa, que
+  no necesita la credencial y que el incumbente no cubre porque su negocio es la transacción.
+- **Sí** registrar el **falsador**: una implementación abierta que transaccione de verdad contra la
+  red. Si aparece, no era una puerta.
+
+**Cuarta forma documentada en que un deber no produce código** (tras la prohibición sin artefacto de
+retail, el monopolio de emisión de este mismo plano, y el dato no publicado de la pasada 8): **el
+acceso credencial**. Las cuatro comparten una propiedad: **no hay nadie fuera del muro obligado a
+producir algo computable.**

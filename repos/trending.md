@@ -11,6 +11,99 @@ updated: 2026-12-03
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-03 — trigesimosegunda pasada (plano del menor que cruza la frontera: los modos 23.º y 24.º de fallo de licencia, un tercer estado de repositorio, y un artefacto de medición de esta flota que resultó estar mal calibrado)
+
+**Censo: 16 repos, 5 estrellas sumadas, 0 forks en los 16, 9/16 sin licencia.** Método declarado:
+`search/repositories` para metadatos (★, licencia, `pushed_at`), `git ls-remote` **contando refs**
+para existencia, clon `--depth 1` + `grep` plano para contenido, y `wc -c < fichero` + `sha256sum`
+para las licencias. El método importa: ver el último bloque de esta sección.
+
+### Modo 23.º de fallo de licencia — **dos copyleft distintos en dos rutas del mismo repo**
+
+`resolvists/pfa_gl_minor_travel_authorization_letter` lleva **en la raíz** un `LICENSE` que es
+**GNU AFFERO GPL v3** (34 523 B, sha256 `8486a10c4393`) y **en `en/`** un `LICENSE.md` que es
+**GNU GPL v3** (35 106 B, sha256 `59fe68519eb3`). No son la misma licencia: la AGPL añade la
+cláusula de uso en red (§13). GitHub informa **sólo `AGPL-3.0`**, la de la raíz. Y **todo el
+contenido entregable vive en `en/`**: `main.tex`, `sections/`, `variables.tex`, `styles.sty` y el
+PDF. El detector lee la raíz; el artefacto está junto al otro fichero. Es el inverso del caso
+OpenCPN de la pasada 18 (licencia correcta pero fuera de la raíz): aquí la raíz **sí** tiene
+licencia y hay **otra distinta** más abajo. **Regla: enumerar TODOS los ficheros de licencia del
+árbol, no sólo el de la raíz, y comparar sus hashes.**
+
+### Modo 24.º — **la licencia maximalmente permisiva sobre un repo sin fuentes**
+
+`AlanMFortunaR/PNRGOVParser` es **Unlicense** (1 211 B, `6b0382b16279`, dominio público). Contiene
+**tres ficheros**: `README.md`, `LICENSE` y `Examples/example1.pnr`. **No hay parser.** El propio
+README dice «This is a test project for a PNRGOV parser» y manda a probarlo en
+`pnrgovparser.azurewebsites.net/swagger` o por Postman: **la implementación es un endpoint alojado
+cerrado.** La concesión es total y **no transfiere nada**, porque no hay nada que transferir. Es el
+**inverso exacto** del modo 10.º que registró retail (la licencia que *parece* permisiva y no
+concede nada fuera de la plataforma): aquí la licencia es genuinamente permisiva y **el objeto está
+ausente**. **Regla: contar ficheros de fuente antes de puntuar una licencia como activo.**
+
+### Tercer estado de repositorio: existe y está vacío
+
+`saunak14/unaccompanied-minor-tracking-android-app` responde a `git ls-remote` con **código de
+salida 0 y CERO refs**. Los dos controles negativos de la pasada (`gmilano/umnr-adjudicator-kit`,
+`notaryglobal/minor-exit-permit-engine`) devuelven error. Así que hay **tres** estados, no dos:
+**404**, **existe-y-vacío** y **vivo**. La regla heredada de retail —«ls-remote es autoritativo para
+la existencia»— **es correcta y es insuficiente**: lo es para la *existencia*, no para la
+*presencia de contenido*. **Contar refs, no mirar el código de salida.**
+
+### ★★★ Corrección a un instrumento de esta flota: los bytes de licencia registrados no son comparables entre pasadas
+
+Iba a publicar dos «colisiones de tamaño MIT» entre planos —un hallazgo vistoso— y **las dos eran
+artefactos de medición.** Medido hoy:
+
+| Repo | Bytes que registra este KB | Bytes que mido con `wc -c < fichero` |
+|---|---|---|
+| `pgr0ss/pgledger` | 1 066 B | **1 067 B** |
+| `norman-finance/norman-mcp-server` | 1 070 B | **1 071 B** |
+
+**Las dos difieren en exactamente un byte, y en la misma dirección.** La causa, demostrada:
+
+```
+wc -c < LICENSE      -> 1067
+v=$(cat LICENSE); ${#v} -> 1066     # la sustitución de órdenes ELIMINA el \n final
+```
+
+Las pasadas anteriores midieron por sustitución de órdenes, que **descarta el salto de línea
+final**; yo medí con redirección, que no. Un byte menos en **todo fichero de texto que termine en
+nueva línea**. Consecuencias, y la segunda es la que importa:
+
+1. Mis «colisiones» con 1 066 B y 1 070 B **no existen**: bajo un método único los ficheros miden
+   1 067 y 1 071 frente a mis 1 066 y 1 070. **Eran distintos tamaños Y distintos ficheros.**
+2. **Ninguna comparación de bytes entre pasadas de esta flota es válida sin declarar el método.**
+   Parte de la «colisión de tamaños MIT» que registró la pasada 31 puede ser esto mismo.
+
+Y por eso **el hash es lo único que vale**: `sha256sum` no depende del método. Las cuatro MIT de
+este plano, medidas con un método único y declarado, son `5214ea552adc` (1 066 B),
+`2fe55bdfa333` (1 069 B), `39279b89a934` (1 070 B) y `8dff3ea002fb` (1 073 B) — **cuatro ficheros,
+cuatro hashes, ninguna colisión real.**
+
+### `search/code` no busca literalmente, y el resultado es inservible
+
+`search/code` con `UMNR` devolvió **2 021 376 resultados**, entre ellos una tabla de entrada de
+emacs, listas de nombres de usuario, un volcado de exploits y
+`Miss-harrison/-umnr-saas-platform`, que es **una plataforma de moda** cuyo nombre contiene «umnr»
+por casualidad. No hace coincidencia literal de subcadena. **Para censar un token corto:
+`search/repositories` + clon + `grep` plano.** El código del plano se encontró así, no con
+`search/code`.
+
+### `pushed_at` vuelve a divergir (5.ª vez en este KB), y a resolución de semanas
+
+`anhanga-tech/simulador-sabre`: `pushed_at` 2026-10-03 frente a último commit de la rama por
+defecto **2026-09-06** (~27 días). `apostille-me/apme-api`: 2026-10-03 frente a **2026-09-30**.
+Cuando la afirmación es «se mueve este mes», la divergencia de semanas es exactamente la que
+engaña.
+
+### Accesos de esta sesión, medidos
+
+`gh api repos/{owner}/{repo}` devuelve **403** para repos ajenos («not enabled for this session»):
+es **alcance de sesión**, no el proxy. `search/repositories` sí abre y da ★, forks, licencia y
+`pushed_at`. **`raw.githubusercontent.com` responde 200** y es por donde se leyeron todas las
+licencias. El clon `--depth 1` de repos públicos ajenos funciona.
+
 ## 2026-12-03 — trigesimoprimera pasada (plano de la devolución al viajero: el 22.º modo de fallo de licencia, y el tamaño de un MIT colisiona)
 
 ### Consolidado de licencias, leídas byte a byte
