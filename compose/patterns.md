@@ -3613,3 +3613,130 @@ La calculadora es la base técnica; el clasificador es el producto.
 **Falsador del patrón:** una herramienta abierta del lado del transportista en una jurisdicción de
 importe fijo, sin componente de clasificación. Si aparece, el «grado de libertad» no es el
 mecanismo y hay que volver a «el reclamo recluta, la prohibición no».
+
+## Receta 82 — El libro mayor de cuota de ruido nocturno (la receta que NO toca el modelo obligatorio)
+
+**Problema del cliente.** Un operador con banda nocturna sujeta a cuota no sabe su saldo hasta que
+el aeropuerto se lo factura. El presupuesto tiene unidad propia (puntos QC), se devenga por
+movimiento y se agota; nadie lo lleva en un libro mayor.
+
+**Por qué esta receta es la segura.** **No modela ruido.** El contorno sigue siendo del modelo
+obligatorio (AEDT en EE. UU., Doc 29 en la UE). Esto es contabilidad de un presupuesto, y por eso
+**no está gobernado por el portal de la herramienta obligatoria** (ver `intel/trends.md` §120).
+
+**Cómo se cablea, con los repos medidos:**
+
+1. **Entrada de movimientos reales** → [`xoolive/traffic`](https://github.com/xoolive/traffic)
+   (**MIT**, 529★, commit 2026-10-14): trayectorias ADS-B, con hora real de despegue/aterrizaje.
+   Es MIT, así que el resultado es distribuible.
+2. **Clasificación QC por tipo de aeronave** → tabla de certificación de ruido del operador. ⚠️ **No
+   derivarla de la ANP:** la ANP da curvas NPD para propagación, **no** la clase QC, que viene del
+   certificado de ruido (EPNdB). Confundirlas es el error de modelado del plano.
+3. **Devengo y saldo** → código propio, ~200 líneas: por cada movimiento dentro de la banda
+   (**23:30–06:00** donde rige la cuota), sumar el QC; comparar contra el presupuesto de temporada;
+   proyectar agotamiento por extrapolación de la media móvil.
+4. **Capa de agente (opcional)** → un único *tool-call* `saldo_de_cuota(temporada, aeropuerto)` y
+   una alerta. **No hay agentes en este plano** (ver `agents/top.md`); el agente es de Globant.
+
+**Entregable:** saldo, proyección, y la alerta «a este ritmo agotas la cuota el día X».
+**Lo que no se promete:** ningún contorno, ninguna cifra que compita con la oficial.
+
+## Receta 83 — El expediente del enfoque equilibrado, con el contrafactual calculado (la receta de EMEA)
+
+**Disparador dated.** La Comisión tumbó el tope nocturno de **Dublín** el **2026-02-10** porque se
+adoptó **sin evaluar los otros tres pilares** del enfoque equilibrado del Reglamento (UE) 598/2014.
+**El fondo no se discutió; faltaba el expediente.** La evaluación del propio Reglamento corre, según
+fuente secundaria, hasta el **Q1 de 2027**: hay ventana.
+
+**Lo que hay que producir, y es exactamente lo que falta:** para cada pilar alternativo
+(procedimientos operativos, planificación del uso del suelo, renovación de flota) **un
+contrafactual calculado** que muestre si habría alcanzado el objetivo — y sólo entonces la
+restricción, «como último recurso», proporcionada y no más allá de lo necesario.
+
+**Cableado:**
+
+1. **Escenario base y contrafactuales** → [`jmrplens/phonometry`](https://github.com/jmrplens/phonometry)
+   (**MIT**, 136★, commit 2026-12-02), **la única opción permisiva** de la capa. Cada pilar es un
+   escenario: mezcla de flota distinta, perfil de salida distinto, banda horaria distinta.
+2. **Tablas de aeronave** → base **ANP v2.3** que phonometry empaqueta, **con su atribución EASA
+   obligatoria** («Reproduction is authorised, provided the source is acknowledged»). La atribución
+   viaja con el entregable: es condición de la licencia de los datos, no cortesía.
+3. **Perfiles de rendimiento** → [`openap`](https://github.com/TuDelft-CNS-ATM/openap) (**LGPL-3.0**)
+   en lugar de `pybada`, **a propósito**: pybada es EUPL-1.2 **más una enmienda** que añade una
+   obligación de protección de datos personales y jurisdicción belga. Para un entregable de cliente,
+   LGPL dinámicamente enlazada es más barata de explicar que una EUPL enmendada.
+4. **Trayectorias observadas como validación** → `traffic` (MIT).
+5. **Salida** → el expediente por pilar, con supuestos versionados.
+
+⚠️ **Validación previa obligatoria:** phonometry documenta 4.ª y 5.ª edición, pero **no verifiqué su
+conformidad numérica con la 4.ª** —la que el Anexo II alinea—. Antes de firmar un informe hay que
+validarla contra las tablas de la edición que aplique.
+
+## Receta 84 — El preparador de entradas de AEDT (la receta de Norteamérica, y la única honesta allí)
+
+**Restricción que la define.** En EE. UU. **no se puede competir con el cálculo**: la FAA exige
+AEDT, en su última versión, y fuentes académicas describen **AEDT-R como el único modo regulatorio
+aprobado**, sin ningún modelo **BADA 4** aprobado para uso regulatorio. Las entradas no estándar y
+las sustituciones de aeronave **requieren aprobación previa de la FAA**.
+
+**Por tanto el producto es el expediente de entrada, no la salida.** Lo que hoy se arma a mano:
+
+1. **Inventario de operaciones auditable** → `traffic` (MIT) sobre ADS-B: cada movimiento con su
+   procedencia, en vez de una estimación agregada.
+2. **Registro de sustituciones** → qué tipo real se mapeó a qué aeronave del catálogo, con la
+   justificación y el estado de aprobación. Es una tabla con procedencia, y es exactamente lo que
+   la FAA pide aprobar **antes** del análisis.
+3. **Diferencial de supuestos entre versiones** → cuando cambia la versión exigida de AEDT, mostrar
+   qué entradas cambian y qué contorno se mueve. Nadie lo entrega.
+4. **Explicación del resultado** → traducir el contorno a lenguaje de audiencia pública.
+
+**No se promete** ni un contorno alternativo ni una revisión del modelo. **Se promete el
+expediente** — que es lo que se rechaza cuando se rechaza un estudio.
+
+## Receta 85 — El procedimiento de atenuación con fecha de entrada (la receta de LATAM)
+
+**Disparador dated y local.** La **AIC 10/2026 de la DGAC de Chile** establece que **desde el
+2026-07-14 a las 00:00 UTC y de forma permanente** todos los explotadores de aeronaves subsónicas a
+reacción por encima de cierto peso máximo de despegue aplican un **procedimiento de atenuación de
+ruido en la salida** en **Santiago (SCEL)** — derivado de una resolución de calificación ambiental
+de 2003. En **México**, la **Circular Obligatoria Av-036.01/26** de la AFAC fija límites máximos de
+ruido en **EPNdB** (lateral, sobrevuelo, aproximación). En **Brasil**, el marco es el **RBAC n.º
+161** de la ANAC, con curvas de ruido en los planes de zonificación: en Brasília se exigen
+**atenuadores de 25 dB en las viviendas dentro de la curva de 65 dB**.
+
+**Lo vendible, y es verificación de cumplimiento, no modelado:**
+
+1. **¿Se voló el procedimiento?** → `traffic` (MIT) + la geometría publicada del procedimiento:
+   por cada salida, conformidad sí/no, con la desviación medida.
+2. **¿Qué flota está dentro del umbral EPNdB mexicano?** → cruce del certificado de ruido de cada
+   matrícula contra los límites de la circular. Es una comparación de tabla, no un modelo.
+3. **¿Qué viviendas caen en la curva de 65 dB brasileña?** → aquí sí hace falta contorno, y es donde
+   entra phonometry (MIT) — con la validación previa declarada.
+
+⚠️ **Los tres documentos son de fuente secundaria:** `aipchile.dgac.gob.cl` **no resuelve desde este
+entorno** (código 000) y los PDF mexicano y brasileño llegaron por extractos de búsqueda,
+fragmentarios. **Confirmar cada cifra contra el documento oficial antes de usarla.**
+**Colombia: hueco declarado de cobertura, no ausencia de norma** — no encontré su normativa de ruido
+aeroportuario y no la busqué por separado.
+
+## Patrón 26 — «Lo que la norma nombra como documento se reimplementa; lo que nombra como programa sólo se usa»
+
+Generalización de las recetas 83 y 84, y la regla de decisión que esta pasada aporta a las doce KBs.
+
+**Antes de proponer un cálculo normativo abierto, leer la norma y clasificarla:**
+
+| La norma nombra… | Lo que existe en abierto | Lo que Globant puede vender |
+| --- | --- | --- |
+| **un MÉTODO** (documento publicado: Doc 29 en el Anexo II de la 2002/49/CE) | implementaciones — **4 medidas** | el cálculo mismo, más el expediente |
+| **una HERRAMIENTA** (ejecutable: AEDT para Part 150) | **ninguna, 0 medidas** | **sólo** lo que rodea al cálculo: entradas, supuestos, explicación |
+
+**Evidencia de la regla:** el mismo cálculo físico, dos jurisdicciones, medido el mismo día, 4 contra
+0. **Diagnóstico de dos preguntas:** ¿la norma cita un documento o un programa? Si cita un programa,
+¿quién lo distribuye y a qué precio? Si lo distribuye el regulador gratis, **el cálculo está cerrado
+y el expediente está abierto** — y el expediente es el entregable.
+
+**Relación con el catálogo de portales de la flota:** este patrón *es* el quinto portal (la
+herramienta obligatoria) visto desde el lado de la propuesta comercial. Los otros cuatro
+—acreditación, incorporación/nacionalidad, certificación/lista de aprobados, titular a honorarios de
+contingencia— dejan al menos una rendija que el software puede forzar. **Éste no: la rendija está en
+la norma, no en el mercado.**

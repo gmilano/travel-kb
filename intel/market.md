@@ -441,6 +441,32 @@ mantenida y la trazabilidad del veredicto**: poder mostrar contra qué CSCA, de 
 lista, con qué estado de revocación, se verificó cada documento. Eso no lo da ningún repo del
 censo.
 
+### El ruido, la cifra que ordena el vigesimosexto plano (2026-12-03)
+
+El plano del ruido aeroportuario no tiene una cifra de mercado limpia: tiene **tres editoriales con
+tres definiciones de alcance y un factor 2 entre ellas**. Se publica como rango, con el alcance
+nombrado, siguiendo la regla que esta flota ya aplicó en retail y en travel pass 8.
+
+| Editorial | Base 2025 | Proyección | Alcance declarado |
+| --- | --- | --- | --- |
+| Fortune Business Insights | **US$ 398,8 M** | ≈US$ 423,5 M (2026) → US$ 709,4 M (2034), CAGR 6,66 % | «airport noise monitoring market» |
+| Data Insights Reports | **≈US$ 620 M** | ≈US$ 660 M (2026) | ídem, sin definición publicada |
+| Market Intelo | **≈US$ 0,8 B** | US$ 1,3 B (2034), CAGR 6,2 % | «airport noise monitoring **system**» |
+| *(categoría más amplia, no comparable)* | US$ 1,64 B (2025) | — | «noise monitoring» en general |
+
+**Cómo citarlo:** «el mercado de monitorización de ruido aeroportuario se estima entre **US$ 0,4 y
+0,8 mil millones** en 2025 según el alcance, con crecimiento del orden del **6–7 % anual**». ⚠️
+**Ninguna de las tres fue auditada** y **ninguna búsqueda devolvió los nombres de los fabricantes de
+terminales** que esperaba (consulta explícita por tres fabricantes: cero resultados que los
+nombraran), así que **la concentración de proveedores de este plano queda como hueco declarado.**
+
+**La cifra que de verdad ordena el plano no es monetaria, es un cociente: 4 contra 0.** Cuatro
+implementaciones abiertas del método donde la norma obliga a un **documento** (UE), cero donde
+obliga a un **programa** (EE. UU.). Y dentro de esas cuatro: **una permisiva, una sin licencia, dos
+copyleft.** Ese reparto decide qué puede entregar Globant en cada región mejor que cualquier
+proyección de mercado.
+
+
 ## Opportunities by region
 
 ### North America
@@ -1373,6 +1399,39 @@ CA$250.000**. El **Proyecto de ley C-31** fue presentado el **2026-05-02**. La C
 2. **Canadá: triaje y derivación.** Con 97.000 expedientes y una reforma que apunta a ADR, el
    entregable es el **clasificador de admisibilidad y el enrutador** hacia la firma de ADR, con el
    escalonado por tamaño de transportista y los relojes del APPR como reglas de primera clase.
+#### Añadido 2026-12-03 (pasada 26) — el plano del ruido: el cálculo está cerrado por norma, y el expediente está abierto
+
+**El hecho que define la región: aquí no se compite con el cálculo.** La FAA exige **AEDT** para los
+contornos de la Part 150, y según los propios estudios Part 150 consultados, **«la última versión
+disponible»** del modelo. Un trabajo académico de validación describe **AEDT-R como el único modo
+regulatorio aprobado**, con **ningún modelo de aeronave BADA 4 aprobado para uso regulatorio**.
+Las entradas no estándar y las sustituciones de aeronave **requieren aprobación previa de la FAA**.
+Y el memorando de cribado de la FAA identifica AEDT como **el modelo actualmente aprobado** para
+ruido, consumo y emisiones en actuaciones sujetas a NEPA.
+
+**Implementaciones abiertas del modelo de ruido de aeronave de origen estadounidense medidas:
+CERO.** No es una laguna de mi búsqueda: es la consecuencia esperada de que la norma nombre un
+ejecutable en vez de un método. **Controles negativos:** `faa/AEDT` y `openaedt/openaedt` **404 en
+`ls-remote`** — la FAA no publica AEDT en GitHub.
+
+**El marco de restricciones, y por qué el portal es doble.** La **14 CFR Part 161** gobierna el aviso
+y la aprobación de restricciones de ruido y acceso, con subpartes separadas para aeronaves **Stage 2
+y Stage 3**; para Stage 2 el aviso y el análisis deben publicarse **no menos de 180 días antes** de
+la fecha de efecto. La **Orden 5190.6C de la FAA, capítulo 13 (fechada 2026-02-20)**, cubre las
+restricciones Part 161 y advierte algo que vale como argumento de venta: **una restricción puede
+satisfacer los criterios de la Part 150 sin satisfacer los de la Part 161.**
+⚠️ **No encontré** en esta pasada ninguna fuente que describa una vía de aprobación de un **modelo
+alternativo** a AEDT para la Part 150, ni ninguna novedad 2026 sobre **Stage 5** o sobre el umbral
+**DNL 65**. Se declara como **hueco de cobertura**, no como inexistencia.
+
+**Oportunidad, y es estrecha y honesta (receta 84 de `compose/patterns.md`):** el producto no es el
+contorno —es el **expediente de entrada**. Inventario de operaciones auditable desde ADS-B con
+[`xoolive/traffic`](https://github.com/xoolive/traffic) (**MIT**, 529★), registro de sustituciones de
+aeronave con justificación y estado de aprobación, diferencial de supuestos cuando cambia la versión
+exigida de AEDT, y traducción del contorno a lenguaje de audiencia pública. **Es lo que hoy se arma a
+mano y es lo que se rechaza cuando se rechaza un estudio.**
+
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -2522,6 +2581,64 @@ con los flujos ya adaptados. Es venta de preparación con plazo conocido, no de 
 (`getaddrinfo ENOTFOUND`, verificado con `getent hosts` y con `curl`). El texto adoptado **no fue
 leído en forma primaria**. Todos los datos de esta sección son secundarios. **Para cerrar el plano
 hay que habilitar `eur-lex.europa.eu` en la red de la sesión.**
+#### Añadido 2026-12-03 (pasada 26) — el plano del ruido: la única región donde el método es público, y la única con una fórmula que convierte decibelios en vuelos
+
+**Por qué EMEA es la región fuerte de este plano.** El **Anexo II de la Directiva 2002/49/CE** (END),
+en su versión modificada, alinea el modelo de ruido de aeronave con **ECAC Doc 29, 4.ª edición**, y
+las metodologías CNOSSOS-EU aplican a los mapas estratégicos **desde el 2018-12-31**; los indicadores
+son **Lden** (molestia) y **Lnight** (alteración del sueño). **La norma nombra un documento, así que
+cualquiera puede implementarlo — y cuatro lo han hecho** (ver `agents/top.md`). Nota histórica útil
+para fechar versiones: la Directiva de 2002 citaba la Doc 29 **de 1997**, y una recomendación de la
+Comisión de 2003 previó atender a la versión revisada cuando ECAC la adoptara.
+
+**★ Países Bajos: el reparto 50/50 es una fórmula, y es lo que se vuelve software.** El **Airport
+Traffic Decree (LVB)** de **Schiphol** está **en vigor desde el 2026-11-01**: máximo **478.000
+movimientos anuales**, **27.000 nocturnos**, objetivos de reducción de **≈20 % de día y 15 % de
+noche**, y el **enfoque equilibrado incorporado jurídicamente** al decreto. El crecimiento hacia
+**500.000** es condicional a que el ruido siga bajando, con decisión de **ambas cámaras** del
+parlamento, y **la mitad de cada reducción va a los residentes y la otra mitad es convertible en más
+vuelos**. En una evaluación intermedia de **agosto de 2026** el ministerio reportó una **caída del
+17 % de residentes gravemente afectados**. Antecedente procesal: el **2026-03-11** la Sección de
+Jurisdicción Administrativa del Consejo de Estado **anuló** una modificación anterior que fijaba el
+tope de 478.000 desde el 2025-11-01.
+⚠️ **Las fuentes discrepan sobre la redacción del objetivo diurno** (20 % de molestia vs. 15 % de
+molestia severa) y son **prensa y agregadores, no la publicación oficial neerlandesa**: citar como
+«≈20 % día / 15 % noche, redacción discrepante». Municipios del entorno, incluida Ámsterdam, piden
+**400.000** y cierre nocturno parcial.
+
+**★ Irlanda: la Comisión tumbó la restricción por el EXPEDIENTE, no por el fondo.** Decisión de la
+Comisión del **2026-02-10**: el tope nocturno de **Dublín** —**35.672 movimientos** entre 23:00 y
+07:00, ≈**98 por noche**— **no cumple** el Reglamento (UE) 598/2014, porque se adoptó **sin evaluar
+si medidas de los otros tres pilares** del enfoque equilibrado habrían logrado el objetivo. Bajo ese
+Reglamento las restricciones operativas son **último recurso**, proporcionadas y no más allá de lo
+necesario, y deben ir precedidas de la evaluación de alternativas (procedimientos operativos,
+planificación del uso del suelo, renovación de flota). Una resolución final de la capacidad de
+Dublín se esperaba **más adelante en 2026**.
+
+**Revisión del propio Reglamento 598/2014:** evaluación en curso con consulta pública —una fuente
+secundaria la data el **2026-08-27**— y el conjunto de la evaluación **hasta el Q1 de 2027**. **Hay
+ventana de influencia y de producto.**
+
+**Reino Unido: el presupuesto de cuota ya es un número publicado.** El sistema **Quota Count (QC)**
+rige en los aeropuertos londinenses **desde 1993**: cada aeronave recibe una puntuación por ruido,
+para desincentivar las más ruidosas. Para 2026, un aviso aeronáutico del Reino Unido da en
+**Heathrow** una **cuota de ruido de verano de 3.250** para movimientos y la documentación operativa
+del aeropuerto una **cuota de ruido de 2.735**; las cifras de invierno reportadas son **2.550
+movimientos y 2.415 puntos**, estas últimas **de un blog, no de fuente oficial**. El **periodo de
+cuota nocturna** que las cuotas vigilan es **23:30–06:00**; el periodo nocturno amplio para
+contornos es **23:00–07:00**. Una consulta de expansión de Heathrow propone un periodo global de
+cuota nocturna de **23:00–07:00**, sin fecha de cierre identificada.
+⚠️ Fuentes de consumo afirman una «prohibición voluntaria» de salidas 23:00–06:00 que **contradice**
+la línea oficial de que Heathrow no tiene prohibición formal: **no usar ese dato**.
+
+**Oportunidad (recetas 82 y 83):** (a) **el expediente del enfoque equilibrado con el contrafactual
+calculado por pilar** —exactamente lo que faltaba en Dublín—, construible sobre
+[`phonometry`](https://github.com/jmrplens/phonometry) (**MIT**, la única permisiva) con
+[`openap`](https://github.com/TuDelft-CNS-ATM/openap) (LGPL-3.0) en lugar de `pybada` por su enmienda
+EUPL; y (b) **el libro mayor de cuota QC** —devengo, saldo y proyección de agotamiento—, que no
+modela ruido y por tanto **no choca con ningún modelo obligatorio**.
+
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -3525,6 +3642,38 @@ aritmético o clasificatorio; en China es de **extracción documental**. Un sist
 condiciones generales archivadas de los transportistas chinos a una estructura comparable
 (disparador, umbral, importe, excepciones) es un activo que **hoy no existe en ninguna licencia** y
 que es precondición de cualquier agente que prometa decir a un pasajero chino qué le deben.
+#### Añadido 2026-12-03 (pasada 26) — el plano del ruido: curfews rígidos por ley, cero repositorios, y la peor calidad de fuente de las cuatro regiones
+
+**Lo que está sólido.** **Sídney** tiene un curfew de **23:00 a 06:00** fijado en **ley federal**,
+con el **Sydney Airport Curfew Act 1995** citado como base. Es el caso APAC más firme del plano: una
+restricción nocturna **legislada**, no negociada por el operador — lo contrario del modelo europeo
+de procedimiento. **Singapur (Seletar)** cierra de **22:00 a 07:00**, con exenciones sólo médicas y
+de emergencia.
+
+**Lo que NO está sólido, y se dice en lugar de presentarlo como dato.** Para **Narita** las fuentes
+**se contradicen entre sí**: «medianoche–06:00», «23:00–06:00» y «medianoche–05:00», en tres fuentes
+distintas. Para **Corea** el único dato disponible venía de una guía de aviación privada —**Gimpo**
+y **Gimhae** a **23:00–06:00**— y **no pude determinar si aplica a todo el tráfico o sólo a jets
+privados**. **Bangkok Don Mueang** y **Ho Chi Minh Tan Son Nhat** se describen **sin curfew**. Varias
+de estas fuentes son blogs o enciclopedias generadas automáticamente que **discrepan entre sí**:
+**se publican como pistas, no como reglas**, y **ninguna confirma un cambio normativo de 2026** para
+estos aeropuertos.
+
+**Lo que no existe: CERO repositorios.** No encontré ninguna implementación abierta de un método de
+ruido de aeronave, ni ninguna herramienta de cuota, de origen o enfoque APAC. **Y declaro un hueco
+concreto de método: no busqué los modelos de ruido nacionales de Japón, Corea ni China en su idioma
+local**, y el plano probablemente los tenga. Un silencio aquí no es cobertura.
+
+**Oportunidad, y es de forma distinta a EMEA.** Donde el curfew es **legislado y binario** (Sídney)
+no hay expediente de enfoque equilibrado que vender: **no hay procedimiento, hay una hora**. Lo
+vendible es lo operativo — **conformidad y predicción**: ¿este vuelo retrasado va a cruzar la hora?
+¿qué rotaciones están en riesgo de incumplir esta noche? Es cálculo sobre horarios y trayectorias
+(`traffic`, **MIT**), **no** modelado acústico, y por eso es la receta más portable de las cuatro
+regiones. ⚠️ **Antes de proponerlo hay que confirmar la hora exacta y el alcance** (todo el tráfico
+vs. aviación general) **contra el operador o la autoridad**, porque es precisamente el dato que mis
+fuentes contradicen.
+
+
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -4657,6 +4806,52 @@ supuesto sobre el que están construidas las siete herramientas europeas, que ca
 coordenadas públicas. **Quien resuelva la denominación por tarifa y la conversión DEG tiene la
 única implementación correcta de la región**, y el canal de entrada ya está publicado por el Estado
 en Argentina (conciliación ANAC), Brasil (`consumidor.gov.br`) y Colombia (Aerocivil).
+#### Añadido 2026-12-03 (pasada 26) — el plano del ruido: LATAM es la región con la obligación MÁS reciente y fechada, y otra vez por delante de su narrativa
+
+**Séptima pasada consecutiva de travel en que LATAM llega con norma dated y sin herramientas.**
+
+**★ Chile — la obligación más limpia del plano en cualquier región, por su fecha.** La **AIC 10/2026
+de la DGAC** establece que **desde el 2026-07-14 a las 00:00 UTC y de forma permanente**, todos los
+explotadores aéreos **nacionales e internacionales** de aeronaves subsónicas propulsadas por
+turborreactores por encima de cierto peso máximo de despegue aplican un **procedimiento de atenuación
+de ruido en la salida** en **Santiago (SCEL / Arturo Merino Benítez)**; deriva de una **resolución de
+calificación ambiental de 2003**. **Ya está vigente** — es venta de remediación, no de preparación.
+
+**México — un umbral en EPNdB, que es una comparación de tabla.** La **Circular Obligatoria
+Av-036.01/26** de la **AFAC** fija **límites máximos permisibles de ruido** para aeronaves de ala
+fija subsónicas a reacción, con valores en **EPNdB** para **ruido lateral, de sobrevuelo y de
+aproximación**. ⚠️ Los extractos recuperados son **fragmentarios**: las cifras exactas **no se
+publican aquí** y hay que leer el PDF oficial.
+
+**Brasil — el marco más desarrollado y el único con un número de obra.** El **RBAC n.º 161** de la
+**ANAC** gobierna la gestión del ruido aeronáutico, con **curvas de ruido** en los planes de
+zonificación, y el **RBAC n.º 91** prevé restricciones a aeronaves ruidosas. En **Brasília** se
+exigen **atenuadores de ruido de 25 dB en las viviendas situadas dentro de la curva de 65 dB**, y el
+aeropuerto convoca su **comisión de gestión de ruido (CGRA)** en 2026 —una reunión el
+**2026-09-10**—, con informes de monitoreo de 2025 comparados contra esas curvas. **Aena Brasil
+publica informes anuales de ruido aeronáutico por aeropuerto** (vistos para SBJU y SBKG).
+**Ese 25 dB dentro de la curva de 65 dB es la única obligación de este plano, en cualquier región,
+que se traduce en una intervención física por vivienda** — es decir, en un padrón de inmuebles
+calculable a partir de un contorno.
+
+**Colombia — hueco declarado de cobertura, no ausencia de norma.** No encontré su normativa de ruido
+aeroportuario y **no la busqué por separado**. Una pasada futura debe leer la Aerocivil directamente.
+**Argentina y Perú: no indagados en esta pasada.**
+
+**Suministro medido: CERO repositorios** de origen o enfoque LATAM en todo el plano.
+
+**Límite de fuente, declarado:** **`aipchile.dgac.gob.cl` no resuelve desde este entorno** (código
+000), y los documentos mexicano y brasileño llegaron por **extractos de búsqueda**. **Ninguno de los
+tres fue leído en forma primaria.**
+
+**Oportunidad (receta 85), y es la de mayor hueco competitivo del plano:** verificación de
+conformidad, que **no** requiere modelo obligatorio alguno — (a) ¿se voló el procedimiento de
+atenuación chileno?, por salida, con la desviación medida, sobre `traffic` (**MIT**); (b) ¿qué flota
+está dentro del umbral EPNdB mexicano?, cruce de certificados de ruido contra la circular; y (c) el
+padrón de viviendas dentro de la curva de 65 dB brasileña, que **sí** necesita contorno y por tanto
+`phonometry` (**MIT**) con la validación de edición declarada.
+
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -4936,3 +5131,44 @@ lo rodea se puede:** firma AGPL-3.0, CRM AGPL-3.0, llegada real GPL-3.0, orquest
 Sustainable Use License que **prohíbe expresamente el entregable facturado**. Aislar el cálculo en
 una librería propia y poner el resto detrás de una frontera de proceso o de componentes
 comerciales.
+
+
+### Añadido 2026-12-03 (pasada 26) — posicionamiento en el plano del ruido aeroportuario
+
+**Qué puede decir Globant que es verdad y que casi nadie está diciendo:** en este plano **la región
+decide el producto**, porque la forma de la norma cambia entre jurisdicciones aunque el cálculo
+físico sea el mismo.
+
+| Región | Forma de la obligación | Qué NO se puede vender | Qué SÍ se puede vender |
+| --- | --- | --- | --- |
+| **Norteamérica** | **una herramienta** (AEDT, exigida y gratuita) | el cálculo, el contorno, ninguna cifra que compita con la oficial | **el expediente de entrada**: inventario auditable, registro de sustituciones, diferencial de supuestos entre versiones, explicación pública |
+| **EMEA** | **un método** (Doc 29 vía Anexo II) + **un procedimiento** (Rgto. 598/2014) | nada estructuralmente vedado | **el expediente del enfoque equilibrado con contrafactual por pilar** (el que faltó en Dublín) y **el libro mayor de cuota QC** |
+| **APAC** | **una hora en una ley** (curfew) | el expediente — **no hay procedimiento que documentar** | **conformidad y predicción operativa**: riesgo de cruzar la hora, rotaciones en riesgo |
+| **LATAM** | **un procedimiento con fecha** (Chile), **un umbral** (México), **una curva con obra** (Brasil) | — | **verificación de conformidad**, que no toca modelo obligatorio; y el padrón de viviendas en Brasil |
+
+**El argumento de entrada, en una frase:** *«el contorno oficial no lo discutimos; lo que le
+entregamos es el expediente que lo sostiene y el libro mayor que su cuota no tiene.»* Separa
+limpiamente lo cerrado por norma de lo abierto por omisión, y es defendible en las cuatro regiones.
+
+**Las tres restricciones que Globant debe decir en voz alta antes de firmar:**
+
+1. **La capa permisiva es UNA.** [`phonometry`](https://github.com/jmrplens/phonometry) (MIT, 136★)
+   es la única implementación no copyleft del método. La alternativa de la 4.ª edición
+   ([`GRCDEV/ANCM`](https://github.com/GRCDEV/ANCM)) **no tiene fichero de licencia** y por tanto no
+   concede nada, y las dos activas son **GPL-3.0**. Un entregable cerrado para cliente **depende de
+   un solo repositorio**, y eso es un riesgo de proveedor que hay que declarar.
+2. **La validación de edición es trabajo real, no un trámite.** El Anexo II alinea la **4.ª
+   edición**; las implementaciones activas apuntan a la **5.ª**. Verifiqué que phonometry **documenta
+   ambas**; **no** verifiqué conformidad numérica con la 4.ª. **Eso se presupuesta.**
+3. **Los datos traen su propia licencia y su propia atribución.** La base **ANP v2.3 (2020-10-14)** es
+   redistribuible **con reconocimiento de la fuente**; la atribución EASA viaja con el entregable
+   como condición, no como cortesía. Y la alternativa de rendimiento `pybada` es **EUPL-1.2 más una
+   enmienda** que añade obligaciones de protección de datos y jurisdicción belga: para un cliente,
+   `openap` (**LGPL-3.0**) es más barato de explicar.
+
+**Y la honestidad que hace creíble el resto:** los cuatro dominios reguladores del plano
+(`eur-lex.europa.eu`, `www.easa.europa.eu`, `www.faa.gov`, `aipchile.dgac.gob.cl`) **no resuelven
+desde este entorno de ingesta**, de modo que **ninguna norma de esta pasada fue leída en forma
+primaria**. Cada cifra de cuota, umbral o fecha debe confirmarse contra la fuente oficial **antes**
+de comprometerla con un cliente. Se deja escrito porque un límite declarado es información y el
+silencio parece cobertura.

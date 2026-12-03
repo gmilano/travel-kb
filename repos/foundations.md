@@ -2558,3 +2558,154 @@ Eso convierte la regla «leer la licencia, no pesarla» en una operación de un 
 y elimina la excusa de inferirla del tamaño o del campo SPDX. Cautela medida: la ruta exige rama y
 nombre de fichero exactos — `camunda/camunda/main/LICENSE` dio **404** mientras el repo está vivo,
 así que **un 404 en raw no es ausencia de licencia**, es una ruta equivocada.
+
+## Fundacionales del plano del ruido aeroportuario (2026-12-03, pasada 26)
+
+La capa fundacional del plano está en `agents/top.md` de esta misma pasada (cinco implementadores
+del método, más cuatro horizontales de entrada). Aquí se registra **lo que la medición de licencias
+enseñó**, que es lo transferible a las otras once KBs.
+
+### ★★★ El hallazgo estructural del plano: **cuando el regulador obliga a un MÉTODO aparece código abierto; cuando obliga a una HERRAMIENTA, no aparece ninguno**
+
+Es la primera vez que esta flota puede contrastar las dos formas del mismo deber sobre el mismo
+cálculo físico, en dos jurisdicciones, el mismo día:
+
+| | **UE** | **EE. UU.** |
+| --- | --- | --- |
+| Qué obliga la norma | un **MÉTODO publicado**: el Anexo II de la Directiva 2002/49/CE alinea el modelo de ruido de aeronave con **ECAC Doc 29, 4.ª edición** (aplicable a los mapas estratégicos desde 2018-12-31) | una **HERRAMIENTA**: la FAA exige **AEDT**, y «la última versión disponible», para los contornos de la Part 150 |
+| ¿Se puede implementar? | Sí — el método es un documento que cualquiera puede programar | No — hay un binario y un modo: fuentes académicas describen **AEDT-R como el único modo regulatorio aprobado**, y **ningún modelo de aeronave BADA 4 aprobado para uso regulatorio** |
+| Implementaciones abiertas medidas | **4** (phonometry, aircraft-noise, acoustic-spaces, ANCM) | **0** |
+| Precio del titular | — | **gratis**: la FAA entrega AEDT sin coste |
+
+**El cociente 4 contra 0 es el hallazgo.** No es que en EE. UU. haya menos acústicos ni menos
+aeropuertos: es que **un método admite reimplementación y una herramienta admite sólo uso.**
+Incluso las entradas no estándar y las sustituciones de aeronave requieren **aprobación previa de
+la FAA** según los propios estudios Part 150 consultados.
+
+### ★★★ Un QUINTO tipo de portal para el catálogo de la flota: **LA HERRAMIENTA OBLIGATORIA**
+
+El catálogo venía con cuatro, de retail y media: **(1)** acreditación (DSA art. 40), **(2)**
+incorporación/nacionalidad (CAC), **(3)** certificación / lista de dispositivos aprobados
+(DPP/AMWA), **(4)** el titular a honorarios de contingencia (recuperación de deducciones).
+
+**El quinto es la HERRAMIENTA OBLIGATORIA, y es distinto de los cuatro:**
+
+- No es la lista de dispositivos aprobados (3): **no hay lista** — hay **un** binario.
+- No es el titular bendecido gratuito (el PEAT de media): PEAT está *bendecido*; AEDT está
+  **exigido**, y lo exige **el propio regulador que lo distribuye**.
+- No es el honorario de contingencia (4): aquí no se compite contra un precio, se compite contra
+  **la única salida que la autoridad acepta**.
+
+**Regla operativa que se deriva, y vale para las doce industrias:** antes de proponer un cálculo
+normativo abierto, preguntar **si la norma nombra un documento o nombra un programa.** Si nombra un
+documento, el open source es viable y probablemente ya existe. Si nombra un programa, **el producto
+no puede ser el cálculo** — tiene que ser lo que rodea al cálculo (preparación de entradas,
+auditoría de supuestos, explicación del resultado), porque la salida oficial no es disputable.
+
+### 14.º modo de fallo de metadatos de licencia: **EL PREÁMBULO DE EXCEPCIÓN QUE ANULA AL DETECTOR**
+
+`openscope/openscope`, 847 estrellas, GitHub `NOASSERTION`. `LICENSE.md`, 1.184 B, sha256
+`8747989c477b`. Leído: la **primera línea** dice
+
+> «All the files in this repository are licensed under the MIT License, unless specifically
+> mentioned below.»
+
+…y después viene el texto **MIT íntegro y canónico**. **La excepción anunciada está VACÍA: no hay
+nada «mentioned below».** Es decir: **una concesión MIT completa, marcada como sin licencia por un
+detector, a causa de una sola frase de cortesía.** Inverso exacto del 12.º modo (walmartlabs/gozer,
+que *parecía* no-Apache y era Apache completo por incorporación): allí el fichero era demasiado
+corto, aquí es demasiado **cuidadoso**. **Regla: leer la frase que precede al texto de la licencia,
+y comprobar si la excepción que anuncia existe de verdad.**
+
+### 15.º modo: **LA LICENCIA ENMENDADA POR UN FICHERO ADYACENTE, EN UN REPO QUE LA METADATA SE NIEGA A DESCRIBIR**
+
+`eurocontrol/pybada`. Dos defectos superpuestos:
+
+1. **`search/repositories` devuelve 422** → **cero metadata**: ni estrellas, ni SPDX, ni `pushed_at`.
+   Un barrido automático lo registraría como inexistente. Está vivo (154 ficheros, commit 2026-07-15).
+2. La raíz trae **`LICENCE.txt`** (EUPL-1.2, 13.826 B, sha256 `469bc06528d4`) **y además**
+   **`AMENDMENT_TO_EUPL_license.md`** (2.327 B), que **modifica la licencia** artículo por artículo:
+   fija a EUROCONTROL como licenciante, prohíbe el uso de **emblemas oficiales**, somete todo a
+   **jurisdicción y ley de Bélgica**, y —lo que importa— **añade un artículo 9a de PROTECCIÓN DE
+   DATOS PERSONALES** que obliga al licenciatario a «implementar medidas organizativas, técnicas y
+   físicas apropiadas» y mantenerlas actualizadas.
+
+**Una obligación operativa de protección de datos, dentro de una enmienda de licencia, en un
+fichero que ningún detector de licencias abre.** Es la misma familia que el 11.º modo (el
+consentimiento de telemetría en el `NOTICE` de Databricks), un paso más allá: allí la cláusula
+viajaba en un fichero de atribución, aquí **enmienda el instrumento mismo**.
+
+➡️ **El barrido de licencias de las doce KBs debe abrir, además de `LICENSE*`/`COPYING*`/`NOTICE`:
+todo fichero de raíz que contenga `AMENDMENT`, `EXCEPTION` o `ADDENDUM`.**
+
+### 16.º modo: **EL CÓDIGO Y LOS DATOS TIENEN LICENCIAS DISTINTAS, Y LA QUE IMPORTA ES LA DE LOS DATOS**
+
+`jmrplens/phonometry` es **MIT** — y trae un directorio **`LICENSES/`** al estilo REUSE con un
+único fichero: **`LicenseRef-EASA-ANP.txt`** (1.424 B). Leído, dice con precisión poco común:
+
+- Aplica a **las tablas de la base ANP (Aircraft Noise and Performance) de EASA/EUROCONTROL**
+  empaquetadas en `src/phonometry/aircraft/data/anp/` — los `.csv` de ese directorio. **Todo lo
+  demás de phonometry es MIT.**
+- Fuente: **base ANP de EASA, versión de archivo 2.3, publicada el 2020-10-14**.
+- Términos: el aviso de copyright de EASA — **«Reproduction is authorised, provided the source is
+  acknowledged, save where otherwise stated.»** El archivo **no fija términos propios**, así que ese
+  aviso es el que aplica.
+
+**Y el veredicto comercial es bueno, que es lo inesperado:** los datos que el cálculo necesita son
+**redistribuibles con atribución**. **El dato NO es el portal del plano** — el portal es la
+herramienta obligatoria del lado estadounidense. Pero la lección de método queda:
+
+➡️ **Cuando el artefacto es un CÁLCULO SOBRE UN CONJUNTO DE DATOS NORMATIVO, la licencia del repo
+no es la licencia del producto.** Hay que leer dos: la del código y la de las tablas. Ninguna de
+las once KBs restantes tiene esta comprobación escrita.
+
+### ★ Lección de instrumento: `raw.githubusercontent.com` SÍ resuelve — y el 404 que vi era MÍO
+
+Pass 25 recuperó para la flota que `raw.githubusercontent.com` resuelve. **Yo medí 404 y estuve a
+punto de publicar una regresión de capacidad.** Lo que pasó, medido:
+
+| URL probada | Resultado |
+| --- | --- |
+| `xoolive/traffic/master/README.md` | **404** |
+| `xoolive/traffic/master/LICENSE` (y `.txt`, `.md`, `COPYING`) | **404** (los 5 nombres) |
+| `jmrplens/phonometry/main/LICENSE` | **200** |
+| `openscope/openscope/develop/LICENSE.md` | **200** |
+| `torvalds/linux/master/README` | **200** |
+
+**Causa:** `xoolive/traffic` nombra sus ficheros **en minúsculas** — `license.md` y `readme.md`.
+Los cinco nombres que probé estaban en mayúsculas. **El host resuelve; las rutas son sensibles a
+mayúsculas.** Mi matcher de raíz sí lo detectó (`grep -iE`), pero la URL que construí no.
+
+➡️ **Dos reglas, y la segunda es la importante: (a) en `raw.githubusercontent.com` la ruta es
+case-sensitive — listar la raíz por git antes de construir la URL, nunca adivinar el nombre;
+(b) NUNCA generalizar una pérdida de capacidad desde UN SOLO repo.** Un 404 en un repo es una ruta
+mal escrita; una capacidad caída se demuestra con tres repos distintos. Es la misma disciplina que
+pass 23 de retail aplicó al 422, aplicada a mi propia conclusión.
+
+### Método reproducible de lectura de licencias usado en esta pasada
+
+Clon *blobless* y disperso — barato y suficiente para leer la raíz de un repo grande:
+
+```bash
+git clone --depth 1 --filter=blob:none --sparse https://github.com/OWNER/REPO dir
+git -C dir sparse-checkout set --no-cone '/*'
+ls -A dir | grep -iE '^(licen[cs]e|copying|unlicense|notice)[^/]*$'   # sufijos permitidos
+```
+
+El matcher con sufijos (regla heredada de retail pass 23, nacida del falso negativo
+`LICENSE-2.0.txt`) **cobró de nuevo**: capturó **`LICENCE.txt`** de pybada, con la **grafía
+británica**. Un matcher con `licens` y final exacto habría declarado pybada sin licencia — y pybada
+es el repo del que la metadata ya no dice nada.
+
+### ⚠️ Límite de fuente declarado — 11.ª pasada consecutiva de la flota sin texto normativo primario
+
+Medido el 2026-12-03, los cuatro dominios reguladores del plano **no resuelven desde este entorno**
+(código 000, fallo de conexión):
+
+`eur-lex.europa.eu`, `www.easa.europa.eu`, `www.faa.gov`, `aipchile.dgac.gob.cl`
+
+Por tanto **la Directiva 2002/49/CE, el Reglamento (UE) 598/2014, la Part 150/161 de la FAA y la AIC
+10/2026 de la DGAC chilena NO fueron leídos en forma primaria.** Todo lo que esta pasada afirma
+sobre ellos es de **fuente secundaria** (guías de agencias nacionales, estudios Part 150 de
+aeropuertos, prensa especializada) y está marcado donde se usa. **Antes de comprometer una cifra de
+cuota o un umbral con un cliente hay que confirmarlo contra el sitio oficial.**

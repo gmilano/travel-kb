@@ -11,6 +11,71 @@ updated: 2026-12-03
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-03 — vigesimosexta pasada (plano del ruido: el método abierto tiene cuatro implementaciones y la herramienta obligatoria cero; y tres modos nuevos de fallo de licencia, 14.º a 16.º)
+
+**El cociente de la pasada: 4 contra 0.** Mismo cálculo físico, dos jurisdicciones, medido el mismo
+día. Donde la norma obliga a un **MÉTODO** publicado (ECAC Doc 29, alineado en el Anexo II de la
+Directiva 2002/49/CE) hay **4 implementaciones abiertas**. Donde obliga a una **HERRAMIENTA** (AEDT,
+«última versión disponible», para contornos Part 150 de la FAA) hay **0** — y fuentes académicas
+describen **AEDT-R como el único modo regulatorio aprobado**, sin ningún **BADA 4** aprobado para uso
+regulatorio. **Un método se reimplementa; un programa sólo se usa.**
+
+### Censo de licencias del plano, leído en bytes
+
+| Repo | ★ | Licencia **medida** | Último commit | Nota |
+| --- | --- | --- | --- | --- |
+| [jmrplens/phonometry](https://github.com/jmrplens/phonometry) | 136 | **MIT** (1.088 B, `b3b68372e2d8`) **+** `LICENSES/LicenseRef-EASA-ANP.txt` | 2026-12-02 | **la única permisiva** |
+| [AircraftNoiseModeling/aircraft-noise](https://github.com/AircraftNoiseModeling/aircraft-noise) | 3 | GPL-3.0-or-later (35.148 B, `8b1ba204bb69`) | 2026-11-30 | nueva, v0.1.0 |
+| [naelolaiz/acoustic-spaces](https://github.com/naelolaiz/acoustic-spaces) | 7 | GPL-3.0 | 2026-11-29 | 5.ª ed. |
+| [GRCDEV/ANCM](https://github.com/GRCDEV/ANCM) | 4 | **SIN FICHERO DE LICENCIA** | 2023-12-12 | **4.ª ed. — la que la ley alinea** |
+| [eurocontrol/pybada](https://github.com/eurocontrol/pybada) | *422, sin metadata* | **EUPL-1.2 + ENMIENDA** | 2026-07-15 | ver 15.º modo |
+| [Universite-Gustave-Eiffel/NoiseModelling](https://github.com/Universite-Gustave-Eiffel/NoiseModelling) | 247 | GPL-3.0 | 2026-11-24 | ⚠️ **carretera y ferrocarril, NO aeronave** |
+| [xoolive/traffic](https://github.com/xoolive/traffic) | 529 | **MIT** (`license.md`, minúsculas) | 2026-10-14 | capa de entrada ADS-B |
+| [TuDelft-CNS-ATM/openap](https://github.com/TuDelft-CNS-ATM/openap) | 164 | LGPL-3.0 | 2026-06-18 | rendimiento, alternativa a BADA |
+| [openscope/openscope](https://github.com/openscope/openscope) | 847 | **MIT en sustancia**, `NOASSERTION` en GitHub | **2023-01-18** | ver 14.º modo |
+
+### ★★★ 14.º modo de fallo: **el preámbulo de excepción que anula al detector**
+
+`openscope/openscope`, `LICENSE.md` 1.184 B (`8747989c477b`). Primera línea: «All the files in this
+repository are licensed under the MIT License, **unless specifically mentioned below**» — seguida del
+**MIT íntegro**. **La excepción anunciada está VACÍA: no hay nada «below».** Concesión MIT completa,
+marcada `NOASSERTION`, por una frase de cortesía. **Inverso del 12.º modo** (gozer: fichero demasiado
+corto, Apache completo por incorporación): **allí era demasiado breve, aquí demasiado cuidadoso.**
+
+### ★★★ 15.º modo: **la licencia enmendada por un fichero adyacente, en un repo que la metadata no describe**
+
+`eurocontrol/pybada`: `search/repositories` **422** → cero estrellas, cero SPDX, cero `pushed_at`
+(vivo: 154 ficheros, commit 2026-07-15). Y en la raíz **`LICENCE.txt`** (EUPL-1.2, 13.826 B,
+`469bc06528d4`, **grafía británica**) **más `AMENDMENT_TO_EUPL_license.md`** (2.327 B) que **enmienda
+la licencia artículo por artículo**: licenciante EUROCONTROL, prohibición de **emblemas oficiales**,
+ley y jurisdicción de **Bélgica**, y un **artículo 9a de protección de datos personales** que obliga
+a «medidas organizativas, técnicas y físicas apropiadas», mantenidas al día. **Una obligación
+operativa dentro de una enmienda de licencia, en un fichero que ningún detector abre.** Familia del
+11.º modo (telemetría en el `NOTICE`), un paso más allá.
+➡️ **Añadir al barrido de las doce KBs todo fichero de raíz con `AMENDMENT`, `EXCEPTION` o `ADDENDUM`.**
+
+### ★★★ 16.º modo: **código y datos con licencias distintas, y la que manda es la de los datos**
+
+`phonometry` es MIT **y** trae `LICENSES/LicenseRef-EASA-ANP.txt` (1.424 B) para los `.csv` de la
+base **ANP de EASA/EUROCONTROL v2.3 (2020-10-14)**. Términos: **«Reproduction is authorised, provided
+the source is acknowledged»** — **redistribuible con atribución**, y la atribución viaja con el
+entregable como condición. **Veredicto: el dato NO es el portal de este plano.**
+➡️ **Donde el entregable sea un cálculo sobre datos normativos, hay que leer DOS licencias.** Ninguna
+de las otras once KBs lo tenía escrito.
+
+### ★ El matcher con sufijos cobró otra vez — y mi propio 404 era mío
+
+El matcher heredado de retail pass 23 (`^(licen[cs]e|copying|unlicense|notice)[^/]*$`, case-insensitive)
+capturó **`LICENCE.txt`** con grafía británica; un matcher con final exacto en `license` habría
+declarado pybada sin licencia.
+**Y la corrección a mí mismo:** medí 404 en `raw.githubusercontent.com` y casi publiqué una regresión
+de capacidad contra lo que pass 25 dejó escrito. **El host resuelve** — 200 en `phonometry/main/LICENSE`,
+`openscope/develop/LICENSE.md` y `torvalds/linux/master/README`. Los 404 eran de `xoolive/traffic`,
+que nombra sus ficheros **en minúsculas** (`license.md`, `readme.md`) y yo probé cinco nombres en
+mayúsculas. ➡️ **(a) la ruta es case-sensitive: listar la raíz por git antes de construir la URL;
+(b) NUNCA generalizar una pérdida de capacidad desde UN solo repo** — hacen falta tres.
+
+
 ## 2026-12-03 — vigesimoquinta pasada (plano de la compensación: la aritmética es permisiva y la entrega es copyleft; y `raw.githubusercontent.com` sí resuelve, al contrario de lo que la flota creía)
 
 **El censo del plano:** 7 repos vivos de 9 candidatos, **0 estrellas entre todos**, 4 sin ningún

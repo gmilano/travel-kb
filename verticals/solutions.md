@@ -1292,3 +1292,50 @@ integración que una solución debe tomar en serio:
 oficial** — un sistema que arme el expediente con los plazos de cada canal como reloj de primera
 clase. El reloj argentino (10 + 5 días hábiles) y el canadiense (30 días de respuesta del
 transportista, 1 año para reclamar) son requisitos de producto, no notas al pie.
+
+## Plataformas del plano del ruido — el titular es un binario del regulador, y la capa abierta es de medición, no de adjudicación (2026-12-03, pasada 26)
+
+### Qué ocupa el nivel de entrada
+
+| Capa | Quién la ocupa | Licencia / precio | Qué se puede construir encima |
+| --- | --- | --- | --- |
+| **Modelo normativo (EE. UU.)** | **AEDT** de la FAA | Propietario, **gratuito**, exigido para contornos Part 150 | **Nada que lo sustituya.** Sólo preparación de entradas, auditoría de supuestos y explicación de resultados |
+| **Modelo normativo (UE)** | **Método ECAC Doc 29** (documento), alineado en el Anexo II de la 2002/49/CE | El método es público; las implementaciones comerciales no | **Implementación propia es legal y ya existe abierta** (ver `agents/top.md`) |
+| **Datos de aeronave** | Base **ANP** de EASA/EUROCONTROL, v2.3 (2020-10-14) | **«Reproduction is authorised, provided the source is acknowledged»** — redistribuible con atribución | Empaquetado, versionado y validación de tablas |
+| **Rendimiento de aeronave** | **BADA** de EUROCONTROL (vía `pybada`) | **EUPL-1.2 + enmienda** con obligación de protección de datos | Alternativa permisiva: `openap` (LGPL-3.0) |
+| **Monitorización física** | Terminales de medición de fabricantes especializados | Propietario, hardware | Integración, no reemplazo |
+
+### Lo que ninguna plataforma del vertical modela
+
+**Ningún PMS, ningún sistema de gestión aeroportuaria y ningún ERP abierto modela una CUOTA DE
+RUIDO.** Lo que falta, concretamente, es el objeto contable del plano:
+
+- **el presupuesto de cuota** (p. ej. el *noise quota* de Heathrow: **2.735 puntos** en verano y
+  **2.415** en invierno según documentación operativa y una fuente de blog respectivamente, con
+  **3.250** y **2.550** movimientos) y su **consumo acumulado** movimiento a movimiento;
+- la **clasificación QC** de cada aeronave y el **devengo** del punto al despegar o aterrizar dentro
+  de la banda nocturna (**23:30–06:00** para la cuota; **23:00–07:00** para contornos);
+- el **saldo** y la proyección de agotamiento — la pregunta que un operador hace de verdad:
+  *¿llego a fin de temporada con la cuota que me queda?*
+
+Es aritmética de libro mayor sobre un presupuesto con unidad propia, **y no hay ningún módulo
+abierto que la lleve.** La razón es la de pass 8 reproducida: **el presupuesto de cuota y su consumo
+son datos de relación entre aeropuerto, aerolínea y Estado, y no se publican** — así que no hay
+nada que envolver.
+
+### La plataforma que sí existe y no se debe confundir
+
+**`NoiseModelling` (Université Gustave Eiffel, GPL-3.0, 247 estrellas)** es una plataforma de
+modelado de ruido **madura y viva** — **de carretera y ferrocarril (CNOSSOS-EU)**. **No modela
+ruido de aeronave.** Se registra aquí porque es exactamente el resultado que devuelve una búsqueda
+por «open source noise modelling platform» y **no sirve para el Anexo II aéreo**. Para un estudio
+aeroportuario hay que ir a la capa Doc 29.
+
+### Cómo customizar con AI sobre esto, sin prometer lo que no se puede
+
+1. **No ofrecer «contornos alternativos» en EE. UU.** La salida oficial es AEDT y no es disputable.
+2. **Sí ofrecer la capa de supuestos:** de dónde salió cada movimiento, qué sustitución de aeronave
+   se usó, qué perfil, qué mezcla de flota — el expediente que el regulador pide aprobar **antes**
+   del análisis, y que hoy se arma a mano.
+3. **Sí ofrecer el libro mayor de cuota**, que no es modelado y por tanto no está gobernado por el
+   modelo obligatorio: devengo, saldo, proyección y alerta.

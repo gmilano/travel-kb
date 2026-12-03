@@ -2552,3 +2552,97 @@ la CAAC desde 2026-07-01, el primer corpus normalizado de tarifas de compensaci�
 **como dataset, no como agente** — porque es el único insumo del plano que es un documento público
 y repetido, y esta KB ya midió dos veces (tributo de pernoctación, franja aeroportuaria) que un
 documento público y repetido produce primero un dataset.
+
+## 119. Cuando la norma nombra un documento nace código abierto; cuando nombra un programa, no nace ninguno
+
+El contraste más limpio que esta KB ha podido montar: **el mismo cálculo físico, dos jurisdicciones,
+el mismo día de medición.** La UE obliga a un **método** (ECAC Doc 29, 4.ª ed., alineado en el
+Anexo II de la Directiva 2002/49/CE, aplicable a mapas estratégicos desde 2018-12-31) y existen
+**cuatro** implementaciones abiertas. EE. UU. obliga a una **herramienta** (AEDT, «última versión
+disponible», para contornos Part 150) y existen **cero**. Un método se reimplementa; un programa
+sólo se usa. **Regla para las doce industrias: antes de proponer un cálculo normativo abierto,
+leer si la norma nombra un documento o un ejecutable.**
+
+## 120. Quinto tipo de portal de entrada: la herramienta obligatoria
+
+Al catálogo de la flota —acreditación, incorporación/nacionalidad, certificación o lista de
+dispositivos aprobados, y el titular a honorarios de contingencia— se añade **la herramienta
+obligatoria**: no hay lista de aprobados, hay **un** binario; no está bendecido, está **exigido**;
+y lo distribuye **gratis el propio regulador**. Es el más cerrado de los cinco, porque no se compite
+contra un precio ni contra una certificación sino contra **la única salida que la autoridad
+acepta**. Corolario comercial: donde rige este portal, **el producto no puede ser el cálculo**, sino
+la preparación de entradas, la auditoría de supuestos y la explicación del resultado.
+
+## 121. La única implementación abierta de la edición que la ley exige es la que no tiene licencia
+
+De los cinco implementadores medidos del método de ruido de aeronave: **uno permisivo** (phonometry,
+MIT), **uno sin ningún fichero de licencia** (`GRCDEV/ANCM`, MATLAB, Doc 29 **4.ª ed. Vol. 2** — es
+decir **la edición que el Anexo II efectivamente alinea**), y **tres copyleft** (dos GPL-3.0 más
+`pybada` EUPL-1.2 enmendado). Las dos activas implementan la **5.ª edición**, que el Anexo II
+**todavía no referencia**. Dicho de la forma que un comité de arquitectura entiende: **la edición
+correcta está sin licencia, las licenciadas están en la edición que la norma aún no pide, y la
+salida permisiva es una sola.**
+
+## 122. El dato normativo no siempre es el portal — y aquí no lo es
+
+La base **ANP** de EASA/EUROCONTROL (v2.3, 2020-10-14) es imprescindible para cualquier cálculo
+Doc 29, y resultó **redistribuible con atribución**: «Reproduction is authorised, provided the
+source is acknowledged». Esta KB venía acumulando planos donde el dato era el cuello de botella
+(pass 8: lo comercialmente sensible no se publica, así que no hay nada que envolver). **Aquí el dato
+es abierto y el cuello de botella está más arriba, en la herramienta.** Lección: **medir el portal,
+no suponer dónde está.** Dos planos seguidos con el portal en sitios distintos.
+
+## 123. La licencia del código no es la licencia del producto cuando el producto es un cálculo sobre datos
+
+`phonometry` es MIT **y** trae `LICENSES/LicenseRef-EASA-ANP.txt` para los `.csv` de la ANP. Dos
+licencias, un repo, y la que gobierna la redistribución del entregable es **la de las tablas**.
+Ninguna de las otras once KBs tiene escrita esta comprobación. **Donde el entregable sea un cálculo
+sobre un conjunto de datos normativo, hay que leer dos licencias.**
+
+## 124. El repo que una búsqueda por palabra clave pone primero es el que no sirve
+
+`NoiseModelling` (247 estrellas, GPL-3.0, commit del 2026-11-24) es la plataforma abierta de
+modelado de ruido más visible del mundo — **y es de carretera y ferrocarril (CNOSSOS-EU), no de
+aeronave.** Un listado automático la pondría en la primera fila de una tabla de «ruido
+aeroportuario» y un informe Part 150 o Anexo II no podría usarla. **Clase de defecto gemela del
+`tenan`→«multi-tenant» de retail, un nivel más arriba: no es el término el que engaña, es el
+dominio del repo.**
+
+## 125. Países Bajos convirtió decibelios en movimientos, y eso es una fórmula
+
+El **Airport Traffic Decree (LVB)** de Schiphol, **en vigor desde el 2026-11-01**, fija **478.000
+movimientos anuales** y **27.000 nocturnos**, con objetivos de reducción de molestia del **20 % de
+día y 15 % de noche**, y permite subir hacia **500.000** sólo si el ruido sigue bajando — con
+**la mitad de cada reducción para los residentes y la otra mitad convertible en más vuelos**.
+**Ese reparto 50/50 es una función sobre datos de ruido**, y es exactamente la propiedad que esta KB
+busca (la misma que el «1,5× el exceso» de retail): **lo que la norma expresa como fórmula es lo que
+se vuelve software.** ⚠️ Las fuentes discrepan sobre la redacción del objetivo diurno (20 % de
+molestia vs. 15 % de molestia severa) — citar como «≈20 % de día, 15 % de noche, redacción
+discrepante entre fuentes».
+
+## 126. La Comisión frenó una restricción nocturna por saltarse el procedimiento, no por el fondo
+
+Decisión de la Comisión del **2026-02-10**: el tope nocturno planeado para **Dublín** —**35.672
+movimientos** entre 23:00 y 07:00, ≈98 por noche— **no cumple** el Reglamento (UE) 598/2014, porque
+se adoptó **sin evaluar si los otros tres pilares del enfoque equilibrado** habrían logrado el
+objetivo. **El fondo no se discutió: se discutió el expediente.** Es el patrón que esta KB ha visto
+en tres industrias: **cuando el deber es procedimental, el entregable vendible es el expediente**,
+y aquí el expediente tiene cuatro secciones obligatorias y una de ellas es un contrafactual
+calculado. La evaluación del propio Reglamento 598/2014 corre, según fuente secundaria, **hasta el
+Q1 de 2027**.
+
+## 127. Predicción falsable, para que la verifique la próxima pasada de travel
+
+**Predicción:** la próxima implementación abierta del método de ruido de aeronave aparecerá **en
+Europa y no en EE. UU.**, y **no** aparecerá ninguna implementación abierta aceptada por la FAA para
+un estudio Part 150. **Mecanismo:** el portal de la herramienta obligatoria no se abre por oferta de
+software — se abre sólo si el regulador acepta una segunda salida. **Sub-predicción, la mitad más
+afilada:** si aparece una implementación abierta **permisiva de la 4.ª edición** (la que la ley
+alinea), vendrá de un grupo académico europeo con financiación pública, no de un proveedor.
+**Indicio, declarado como indicio y no como dato:** tres de los cinco implementadores medidos tienen
+autoría de nombre hispanohablante y uno de ellos es citado por un trabajo del ensayo de ruido
+estatal español — **no verifiqué la afiliación institucional de ninguno**, así que esto es una
+inferencia a partir de nombres y citas, no una medición.
+**Falsificador:** un modelo de ruido abierto de origen estadounidense aceptado por la FAA para
+Part 150, o una implementación permisiva de la 4.ª edición publicada por un proveedor comercial.
+Si ocurre, **tachar la sección 120 y conservar la 119.**

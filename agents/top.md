@@ -2178,3 +2178,97 @@ diccionario que contamina tiene ~7.000 filas.
 **Y el acierto real que quedó tras limpiar el ruido:** el único `ANAC` verdadero del censo apunta a
 `formdigital.anac.pt` — **la ANAC portuguesa**. Tres reguladores distintos comparten el acrónimo
 ANAC: Brasil, Argentina y Portugal. Ver la trampa registrada en `intel/trends.md` § 112.
+
+## El plano del ruido aeroportuario — la capa de cálculo existe, y ningún elemento de ella es un agente (2026-12-03, pasada 26)
+
+Plano elegido por sondeo anclado **antes** de cualquier búsqueda web: `noise` 0, `curfew` 0,
+`toque de queda` 0, `1107/2006` 0, `mobility device` 0 — y `ruido` **32, todas metáfora**
+(«relación señal/ruido», «ruido del conteo crudo»). Misma clase de defecto que el `tenan`→
+«multi-tenant» de retail y el `plugin`→PLU de pass 10: **el término del plano estaba ocupado por
+el vocabulario con que esta KB habla de sus propios instrumentos.** Verificado leyendo las 32
+ocurrencias, no contándolas.
+
+**Hallazgo de forma, y es el que ordena el plano: aquí NO hay agentes. Hay implementaciones de un
+método de cálculo normativo.** Ninguno de los nueve repos medidos expone una herramienta, un
+*tool-call*, un servidor MCP ni un bucle de decisión. Son bibliotecas que convierten una
+trayectoria en un nivel sonoro. Se publican como **capa que un agente puede llamar**, no como
+agentes, y se dice explícitamente para que la próxima pasada no los cuente mal.
+
+### Los cinco implementadores del método de ruido de aeronave
+
+Medido el 2026-12-03. Licencia **leída en bytes** (no inferida de la metadata), estrellas y
+`pushed_at` por `search/repositories`, último commit y nº de ficheros por clon *blobless*.
+
+| Repo | Estrellas | Licencia medida | Último commit (rama por defecto) | Ficheros | Qué implementa |
+| --- | --- | --- | --- | --- | --- |
+| [jmrplens/phonometry](https://github.com/jmrplens/phonometry) | **136** (26f) | **MIT** (`LICENSE`, 1.088 B, sha256 `b3b68372e2d8`) **+ `LICENSES/LicenseRef-EASA-ANP.txt`** para los datos | 2026-12-02 | 7.035 | Cadena Doc 29 completa en Python: tablas NPD, correcciones por segmento, contornos de evento único. Documenta **4.ª y 5.ª edición** |
+| [AircraftNoiseModeling/aircraft-noise](https://github.com/AircraftNoiseModeling/aircraft-noise) | 3 (0f) | **GPL-3.0-or-later** (`LICENSE`, 35.148 B, sha256 `8b1ba204bb69`, texto canónico) | 2026-11-30 | 82 | Doc 29 **5.ª edición**; descarga la base ANP v2.3 en el primer uso; trae las 3 aeronaves de referencia del Vol. 3 |
+| [naelolaiz/acoustic-spaces](https://github.com/naelolaiz/acoustic-spaces) | 7 (0f) | **GPL-3.0** | 2026-11-29 | 592 | Módulo `doc29` (5.ª ed.): SEL y LAmax en receptores |
+| [GRCDEV/ANCM](https://github.com/GRCDEV/ANCM) | 4 (1f) | **SIN NINGÚN FICHERO DE LICENCIA** — raíz = `Matlab/`, `clib/`, `README.md` | 2023-12-12 | 94 | Doc 29 **4.ª edición, Vol. 2**, metodología de evento único del cap. 4, sobre la base ANP. MATLAB |
+| [eurocontrol/pybada](https://github.com/eurocontrol/pybada) | *sin metadata* (ver abajo) | **EUPL-1.2** (`LICENCE.txt`, 13.826 B, sha256 `469bc06528d4`) **+ `AMENDMENT_TO_EUPL_license.md`** (2.327 B) | 2026-07-15 | 154 | Rendimiento de aeronave BADA — la entrada de perfil que el modelo de ruido necesita |
+
+**Son cinco filas porque encontré cinco implementadores reales. No hay sexta fila.** Lo que no
+apareció se declara abajo, no se rellena.
+
+### ★★★ El veredicto de licencia del plano, y es el dato comercial de la pasada
+
+**De los cinco, exactamente UNO es permisivo (phonometry, MIT); UNO no tiene licencia en absoluto;
+tres son copyleft (dos GPL-3.0, uno EUPL-1.2 enmendado).** Y el reparto no es aleatorio — se
+alinea con la edición del método:
+
+- **La única implementación abierta de la edición que la ley europea efectivamente exige (Doc 29
+  4.ª ed., alineada en el Anexo II de la Directiva 2002/49/CE) y que está escrita *sólo* contra esa
+  edición es `GRCDEV/ANCM`, y NO TIENE LICENCIA.** Sin fichero de licencia no hay concesión: es
+  inusable para Globant por mucho que el código sea correcto. Último commit 2023-12-12.
+- **Las dos activas (aircraft-noise, acoustic-spaces) implementan la 5.ª edición**, que el Anexo II
+  todavía **no** referencia, y ambas son GPL-3.0.
+- **`phonometry` es la salida: MIT y documenta ambas ediciones** (21 menciones de la 5.ª, 9 de la
+  4.ª en `docs/` y `src/`). **Límite declarado:** verifiqué que documenta la 4.ª edición, **no**
+  verifiqué conformidad numérica con ella. Antes de usarla para un informe normativo hay que
+  validarla contra las tablas del Doc 29 que correspondan.
+
+Consecuencia de ingeniería, en una frase: **el camino permisivo del plano es uno y se llama
+phonometry; todo lo demás obliga a copyleft, a pedir permiso, o a validar una edición distinta de
+la que pide la norma.**
+
+### La capa de entrada — trayectorias y rendimiento (horizontal, no del plano)
+
+| Repo | Estrellas | Licencia medida | Último commit | `pushed_at` | Para qué sirve aquí |
+| --- | --- | --- | --- | --- | --- |
+| [xoolive/traffic](https://github.com/xoolive/traffic) | **529** (100f) | **MIT** (`license.md`, **en minúsculas**) | 2026-10-14 | 2026-11-28 | ADS-B / trayectorias reales: la entrada que convierte un modelo en una medición |
+| [TuDelft-CNS-ATM/openap](https://github.com/TuDelft-CNS-ATM/openap) | 164 (28f) | **LGPL-3.0** | 2026-06-18 | 2026-06-18 | Rendimiento de aeronave abierto (alternativa no-EUPL a BADA) |
+| [Universite-Gustave-Eiffel/NoiseModelling](https://github.com/Universite-Gustave-Eiffel/NoiseModelling) | **247** (105f) | **GPL-3.0** | 2026-11-24 | 2026-12-01 | CNOSSOS-EU para **carretera y ferrocarril**. ⚠️ **NO es un modelo de aeronave** — no sirve para el Anexo II aéreo |
+| [openscope/openscope](https://github.com/openscope/openscope) | **847** (224f) | **MIT en sustancia**, `NOASSERTION` en GitHub (`LICENSE.md`, 1.184 B, sha256 `8747989c477b`) | **2023-01-18** | 2026-09-10 | Simulador ATC: útil para escenarios de procedimiento, **no** calcula ruido |
+
+⚠️ **`NoiseModelling` es la trampa del plano para quien busque por palabra clave:** 247 estrellas,
+el nombre exacto que uno teclearía, mantenimiento vivo — y **no modela ruido de aeronave**. Es el
+repo que un listado automático pondría primero y el que un informe aeroportuario no puede usar.
+
+### ⚠️ Regla de pass 8 reproducida a resolución sub-mensual: 4 de 9 repos divergen
+
+| Repo | `pushed_at` | Último commit en rama por defecto | Divergencia |
+| --- | --- | --- | --- |
+| **openscope/openscope** | 2026-09-10 | **2023-01-18** | **≈3 años 8 meses** |
+| naelolaiz/acoustic-spaces | 2026-12-03T05:37 | 2026-11-29 | 4 días |
+| xoolive/traffic | 2026-11-28 | 2026-10-14 | ≈1,5 meses |
+| Universite-Gustave-Eiffel/NoiseModelling | 2026-12-01 | 2026-11-24 | 7 días |
+
+**`openscope` es el caso extremo que esta KB ha medido en el plano:** 847 estrellas, `pushed_at` de
+hace tres meses, y la rama por defecto parada desde enero de 2023. **Y `acoustic-spaces` traía un
+`pushed_at` de dos horas antes de la medición: estuve a punto de escribir «commiteado hoy» cuando
+su mainline es del 29 de noviembre.** Quinta reproducción de la regla en esta KB.
+
+### ⚠️ 5 slugs muertos, el 10.º al 14.º de esta KB — controles negativos, publicados como código
+
+`flightpathnoise/flightpathnoise`, `GRCDEV/ANCM-python`, `faa/AEDT`, `easa/anp-database`,
+`openaedt/openaedt`. Los cinco **404 en `ls-remote`**. Los dos últimos son los controles que
+importan: **ni la FAA publica AEDT en GitHub ni EASA publica la base ANP como repo.** Se escriben
+como código inline y nunca como enlace.
+
+### ★ Lección de instrumento: un 422 no es un certificado de defunción (confirmado 2.ª vez)
+
+`eurocontrol/pybada` devuelve **HTTP 422** en `search/repositories` («cannot be searched») y está
+**vivo**: `ls-remote` responde, 154 ficheros, último commit 2026-07-15. Retail pass 23 registró
+exactamente esta regla; aquí se reproduce en otra industria. **`ls-remote` es autoritativo para
+existencia; el endpoint de búsqueda lo es para estrellas. Nunca inferir existencia de la búsqueda.**
+Consecuencia concreta: de pybada **no hay estrellas publicables**, y se dice en lugar de poner 0.

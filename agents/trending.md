@@ -12,6 +12,44 @@ updated: 2026-12-03
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-03 — vigesimosexta pasada (plano del ruido aeroportuario: no hay agentes, hay cinco implementaciones de un método — y la única que cubre la edición que la ley exige no tiene licencia)
+
+**Plano:** cuotas de ruido, restricciones nocturnas y el modelo de cálculo obligatorio. Elegido por
+sondeo anclado **antes** de buscar: `noise` 0, `curfew` 0, `toque de queda` 0, y `ruido` **32 — todas
+metáfora** («relación señal/ruido»), verificadas una por una.
+
+**Novedad real de la semana, y es de hace tres días:**
+
+| Repo | Publicado | Estrellas | Licencia medida | Qué es |
+| --- | --- | --- | --- | --- |
+| [AircraftNoiseModeling/aircraft-noise](https://github.com/AircraftNoiseModeling/aircraft-noise) | **v0.1.0 el 2026-11-30** (commit del 2026-11-30) | **3** (0f) | **GPL-3.0-or-later** (`LICENSE` 35.148 B, sha256 `8b1ba204bb69`, canónico) | Doc 29 **5.ª ed.** en Python; baja la base **ANP v2.3** al primer uso; 3 aeronaves de referencia del Vol. 3; 82 ficheros |
+| [jmrplens/phonometry](https://github.com/jmrplens/phonometry) | commit del **2026-12-02** | **136** (26f) | **MIT** + `LICENSES/LicenseRef-EASA-ANP.txt` para los datos | Cadena Doc 29 completa; **la única opción permisiva del plano**; 7.035 ficheros |
+| [naelolaiz/acoustic-spaces](https://github.com/naelolaiz/acoustic-spaces) | commit del **2026-11-29** | 7 (0f) | **GPL-3.0** | Módulo `doc29` (5.ª ed.): SEL y LAmax en receptores |
+
+**Tres repos con commits de los últimos cinco días en un plano que esta KB no había abierto nunca.**
+Es el plano con más actividad reciente por implementador que travel ha medido: 3 de 5 moviéndose
+esta semana, contra los 7 reclamantes a cero estrellas del plano de la compensación (pasada 25).
+
+**Y la asimetría que importa: de los cinco implementadores, UNO es permisivo, UNO no tiene licencia
+y tres son copyleft.** El sin licencia es [`GRCDEV/ANCM`](https://github.com/GRCDEV/ANCM) (4★,
+MATLAB, commit 2023-12-12) — **y es el único escrito contra la Doc 29 4.ª edición Vol. 2, que es la
+edición que el Anexo II de la Directiva 2002/49/CE efectivamente alinea.** Las dos activas
+implementan la **5.ª**, que el Anexo II todavía no referencia.
+
+### ⚠️ Divergencia `pushed_at` a resolución sub-mensual — 4 de 9, y una de 3 años 8 meses
+
+`openscope/openscope`: 847★, `pushed_at` 2026-09-10, **último commit en la rama por defecto
+2023-01-18**. `naelolaiz/acoustic-spaces`: `pushed_at` de **dos horas antes de la medición** y
+mainline del 2026-11-29 — **estuve a punto de escribir «commiteado hoy»**. `traffic` ≈1,5 meses,
+`NoiseModelling` 7 días. Quinta reproducción de la regla de pass 8 en esta KB.
+
+### ⚠️ 5 controles negativos, los 5 muertos
+
+`flightpathnoise/flightpathnoise`, `GRCDEV/ANCM-python`, `faa/AEDT`, `easa/anp-database`,
+`openaedt/openaedt` — **404 en `ls-remote`**. Los dos últimos confirman lo que el plano afirma:
+**ni la FAA publica AEDT ni EASA publica la ANP como repositorio.**
+
+
 ## 2026-12-03 — vigesimoquinta pasada (plano de la compensación por disrupción: el reclamo computable reclutó siete desarrolladores y ninguna estrella, y el mejor motor del plano no tiene licencia)
 
 **Lo nuevo de la semana, medido:** el plano de la compensación por denegación de embarque y gran
