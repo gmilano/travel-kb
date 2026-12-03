@@ -12,6 +12,45 @@ updated: 2026-12-03
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-03 — vigesimotercera pasada (plano del dato anticipado de carga: no hay agentes, hay traductores de formato; y el único fixture ACAS del open source no trae el campo que la regla volvió obligatorio)
+
+**Ausencia primero, porque es la señal de la semana.** Buscado expresamente agente o MCP para
+declaración anticipada de carga: **cero**. `ACAS` **0 repos**, `ICS2` **0 repos**, `PLACI` **0**,
+`manifiesto aéreo` **0**. Lo que existe son **librerías de conversión y validación** entre dos
+formatos privados — y se publican como tales, sin llamarlas «agentes», para no inflar la tabla.
+
+### Lo nuevo y vivo de la semana
+
+- [`riege/one-record-converter`](https://github.com/riege/one-record-converter) — **UPL-1.0**, 13★,
+  commit **2026-11-27**, 35 ficheros. XFWB3/XFZB3 → ONE Record, **con validación**
+  (`ValidationResult`, y un fixture dedicado a desajuste pieza/bulto). Es el mejor código del plano.
+- [`lambda-twelve/one-record`](https://github.com/lambda-twelve/one-record) — **Apache-2.0**, 1★,
+  commit 2026-10-07, **503 ficheros**. Cliente **y** servidor PHP para API 2.2.0/2.3.0. Su práctica de
+  procedencia es **ejemplar y vale copiarla**: el vocabulario generado anota **el commit exacto de la
+  ontología IATA de origen en cada fichero generado**.
+- [`fabio-rovai/cargo-semantics`](https://github.com/fabio-rovai/cargo-semantics) — MIT, 0★,
+  `pushed_at` 2026-08-20. Semántica de carga, de una sola persona.
+
+### ★ El hallazgo que vale una receta: el fixture ACAS y su campo ausente
+
+`888-11111111_XFWB_ACAS_US.xml`, **14.910 B**, dentro del converter. Medido:
+**`ACAS` 0 apariciones literales** dentro del fichero (está en el nombre, no en el contenido),
+**6 teléfonos**, **0 emails**.
+
+Contra eso, el régimen vigente: la **regla interina final del 2025-11-21** hizo del **email del
+consignatario un elemento obligatorio** del Enhanced ACAS. ⇒ **el único fixture ACAS abierto del
+mundo no contiene el campo que la regla volvió obligatorio.** Es un hueco de una tarde de trabajo y
+un entregable con nombre propio. ⚠️ Clon `--depth 1`: **no pude datar el fixture**, así que no se
+afirma que sea «viejo», sino que **su contenido es anterior en sustancia a la regla**.
+
+### Lo que `NOTICE` enseñó esta semana
+
+El `NOTICE` de `lambda-twelve/one-record` (1.117 B, sha256 `0928897b53c4`) **dio la licencia de un
+repo que mi red no alcanza**: NE:ONE está, según ese texto, bajo **Open Logistics Foundation License
+1.3**, y se usa **sólo como oráculo de comparación** en las pruebas, sin incluir su código. Retail
+enseñó a leer `NOTICE` buscando obligaciones escondidas; **aquí `NOTICE` fue una fuente de procedencia
+aguas arriba.** Las dos cosas a la vez: **leer siempre `NOTICE`, y leerlo por dos razones.**
+
 ## 2026-12-03 — vigesimosegunda pasada (plano de la franja aeroportuaria: lo permisivo describe el vuelo, lo que mueve el derecho es GPL y está quieto)
 
 Segunda pasada del mismo día calendario. La pasada 21 cubrió el **tributo de pernoctación** y

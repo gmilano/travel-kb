@@ -1223,6 +1223,47 @@ modo que **el aviso no fue leído en forma primaria**; todo lo anterior es de fu
 
 **Oferta abierta medida en la región: cero repositorios de franjas.** Los siete repos de
 «optimización» hallados son trabajo de curso sin licencia, y **seis optimizan puertas, no franjas.**
+
+#### Añadido 2026-12-03 (pasada 23) — el dato anticipado de carga: el deber es federal, el campo nuevo es dato personal y el open source tiene cero
+
+**La obligación, fechada.** El **Enhanced Air Cargo Advance Screening (ACAS)** se amplió por una
+**regla interina final publicada en el Federal Register el 2025-11-21**, que modifica **19 CFR
+122.48b**. Pasó de pedir *qué va en la caja* a pedir **quién la recibe**:
+
+| Tramo | Elementos (según el aviso y su cobertura secundaria) |
+|---|---|
+| Ya exigidos | Nombre y dirección de expedidor y consignatario, descripción de la mercancía, cantidad por bulto exterior mínimo, peso, número de guía aérea |
+| **Nuevos obligatorios** | **Email del consignatario**, teléfono del consignatario, lugar de embalaje o de recogida |
+| Condicionales | Contacto del expedidor, datos de cuenta de cliente, costo del envío, **direcciones IP y MAC**, número de guía máster, datos biográficos cuando el expedidor **no** es *Verified Known Consignor* |
+| Opcionales | Origen del envío, valor declarado, código armonizado, tipo de transacción, tipo de manejo especial |
+
+**El *Verified Known Consignor*** es la válvula de escape: un socio comercial verificado puede aportar
+un código reconocido **en lugar de** la mayoría de los elementos ampliados. ⇒ **el incentivo
+comercial no es declarar mejor, es calificar**; quien califica se ahorra el campo.
+
+⚠️ **Fecha de exigibilidad: discrepan las fuentes y hay que decirlo.** Una guía de filers sitúa la
+exigibilidad en **2027-05-01** citando el CSMS 69486540; una nota anterior describía un periodo de
+cumplimiento hasta **2026-11-21**. **La de 2027-05-01 es la más reciente, no fue confirmada contra un
+CSMS leído en primera fuente, y el aviso del Federal Register no pudo leerse** (ver límites de
+sourcing). **Vender la regla como vigente desde 2025-11-21; no vender una fecha de enforcement.**
+
+**La colisión, y la reconoce el regulador.** El FAQ del propio CBP trae una sección **«Privacy
+Concerns»** que **nombra el GDPR** y admite que algunos elementos ampliados pueden entrar en
+conflicto con leyes nacionales de protección de datos. Un comentario de operador en el expediente
+sostiene que esas leyes **prohíben** recoger o conservar algunos de esos elementos y que los
+requisitos para expedidores no verificados son una carga alta para transportistas que **no tienen
+acceso a ese dato**. ⇒ **el problema no es técnico, es de base jurídica.**
+
+**El estándar comercial, también fechado:** **ONE Record es, desde el 2026-01-01, el método preferente
+de intercambio de datos de carga de IATA**, con adopción desigual. ⚠️ **«Preferente» no es
+obligatorio** — es una práctica recomendada del sector, no una norma estatal; **no presentarlo como
+mandato.** Fuente secundaria.
+
+**Oferta abierta medida en la región: 0 repos** para ACAS. El único artefacto abierto del mundo que
+menciona ACAS es un fixture de 14.910 B dentro de `riege/one-record-converter` **que no contiene ni la
+cadena `ACAS` ni un solo campo de email** — justo el campo que la regla volvió obligatorio. **Ése es
+el entregable de la región** (Receta 71).
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -2249,6 +2290,38 @@ resuelve.** Ni los avisos de sanción ni el texto del 95/93 fueron leídos en fo
 **Oferta abierta medida: los cuatro repos del formato SSIM son europeos en origen y los tres
 fixtures de coordinador son de Austria, Bélgica y Países Bajos.** EMEA es, con diferencia, la región
 con más oferta — y aun así **nadie implementa el 80 % ni el reloj de bloques.**
+
+#### Añadido 2026-12-03 (pasada 23) — el dato anticipado de carga: el aéreo ya pasó su fase y la oportunidad se mudó a privacidad
+
+**Corrección a un error que es fácil cometer y que casi cometí.** El ICS2 está en boca de todos por
+sus plazos de 2026, **y esos plazos no son del aéreo**. Medido: el **aéreo entró en el Release 2,
+obligatorio desde el 2024-03-01**; el **Release 3 cubre marítimo, carretera y ferrocarril**. Las
+fechas que circulan para 2026 —mensajería v3 obligatoria el **2026-02-03**, y prórrogas nacionales
+hasta el **2026-05-31** con go-live completo el **2026-06-01**— **corresponden a esos modos, no al
+aéreo**, y además **las fuentes discrepan entre sí**. ⚠️ **No vender «el plazo ICS2 de 2026» a un
+cliente de carga aérea: para el aéreo la obligación lleva más de dos años vigente.** La venta aérea en
+EMEA es de **remediación**, no de preparación.
+
+**Dónde está entonces la oportunidad europea: en el choque con ACAS.** Un forwarder europeo que
+embarca a EE. UU. debe transferir **email y teléfono del consignatario** —y, en el tramo condicional,
+**IP y MAC**— a una autoridad de un tercer país. El propio CBP admite el conflicto con el **GDPR** en
+su FAQ. Y el hueco real está declarado: **ninguna de las fuentes consultadas explica cómo se satisface
+la base jurídica ni el mecanismo de transferencia** (cláusulas contractuales tipo u otro). ⇒ **es
+trabajo de consultoría de privacidad con un entregable técnico detrás, y hoy no lo cubre nadie.**
+
+**La capa de coordinación sectorial, fechada.** IATA lanzó en **marzo de 2026** un **Air Cargo AI
+Excellence Hub** que reúne aerolíneas, handlers, forwarders, proveedores y **reguladores**, y una
+herramienta de *AI Subject Matter Expert* que arranca por la **DGR** y el **ICHM**. Su
+**Digital Cargo Program** de **Budapest, 23-24 de septiembre de 2026** incluye una **encuesta EMEA de
+madurez de digitalización** y sesiones de adopción de ONE Record. ⚠️ Son fuentes del propio organismo
+y prensa sectorial: **compromiso declarado, no adopción medida.**
+
+**Oferta abierta medida en la región: 0 repos** de declaración ICS2/ENS. Y el dato de la región es de
+otro orden: **el servidor de referencia europeo del estándar, NE:ONE del consorcio DTAC, está en el
+GitLab de la Open Logistics Foundation y no en GitHub**, con licencia **Open Logistics Foundation
+License 1.3** según el `NOTICE` de un repo aguas abajo. **No fue leída.** ⇒ **el activo europeo más
+importante del plano es invisible a un censo de GitHub y su licencia está sin verificar.**
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -3117,6 +3190,42 @@ vertical entero** es **indio**: [`Kamra-PMS/kamra-pms`](https://github.com/Kamra
 y OAuth propio, e interfaz en **siete lenguas de India** además de otras nueve. ⇒ **No se puede
 decir «APAC no produce software abierto de travel». Sí se puede decir «no produce software de
 franjas», que es una afirmación distinta y más chica.**
+
+#### Añadido 2026-12-03 (pasada 23) — el dato anticipado de carga: hueco de cobertura declarado, no región inactiva
+
+**Se declara el hueco antes de los hallazgos, porque el hueco es más grande que los hallazgos.**
+Buscado expresamente un mandato de guía aérea electrónica o de manifiesto anticipado en **China
+(CAAC)** y **India (DGCA)** para 2026: **no se encontró ninguno**. Lo que devolvió la búsqueda es de
+otro asunto y **no se presenta como si fuera del plano**:
+
+- **China:** la Ley de Aviación Civil revisada entra en vigor el **2026-07-01**, y las reglas de
+  drones de la CAAC el **2026-05-01**. **Ninguna de las dos fuentes las vincula a documentación de
+  carga.**
+- **India:** la DGCA publicó en **marzo de 2026** un borrador de circular que llevaría a las
+  aerolíneas extranjeras a un sistema digital por el portal **eGCA**. Es **borrador** y es de
+  **registro de aerolíneas**, no de documentación de carga.
+
+⚠️ **Esto es un hueco de MI cobertura, no una afirmación de ausencia.** Lo que **no** se buscó y una
+pasada futura debe buscar, nombrado para que no se re-descubra: el régimen de **manifiesto anticipado
+de las aduanas de China**, el de **ICEGATE** en India, el japonés y el coreano, y la **Resolución 672
+de IATA** por jurisdicción. Tres de los cuatro planos recientes de esta KB encontraron que APAC era
+**la región más activamente aplicada** una vez que se buscó en los términos locales — **no asumir
+calma por silencio de búsqueda en inglés.**
+
+**Lo que sí está fechado y es sectorial, no estatal.** IATA explora **agentes AI para carga
+interline**, de modo que aerolíneas con sistemas distintos coordinen reservas, disrupciones y
+cancelaciones; su radar de tecnología 2026 califica la AI de impacto **muy alto** con adopción
+mayoritaria esperada **en cinco años o menos**. Un análisis regional de julio de 2026 describe un
+mercado presionado a dejar atrás la comunicación fragmentada, con AI interpretando consultas no
+estructuradas para acelerar cotización. ⚠️ **Esa última es la visión de una sola empresa citada por
+prensa sectorial, no dato independiente.**
+
+**Adopción del e-AWB, con su cautela:** ~**85 %** en rutas factibles, y el objetivo de «100 % e-AWB»
+**se ha pospuesto repetidamente**. ⚠️ **Dos fuentes secundarias, la más reciente de 2025, ninguna
+citando un dataset primario de IATA.** Úsese como orden de magnitud, no como cifra.
+
+**Oferta abierta medida: 0 repos** del plano con origen identificable en la región.
+
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -4078,6 +4187,50 @@ herramienta. No es baja actividad; es que **no los busqué uno por uno en este p
 ⚠️ **Nada de esto fue leído en el DOF ni en el sitio de ANAC.** `irglobal.com` **no resuelve** desde
 esta sesión. Las cifras y fechas provienen de prensa especializada y firmas de abogados, que
 **discrepan entre sí en fechas y detalles**. **Confirmar en el DOF antes de citar en una propuesta.**
+
+#### Añadido 2026-12-03 (pasada 23) — el dato anticipado de carga: México nombra el artefacto y el canal, y es la ventana más corta del plano
+
+**México es el hallazgo de la región, y es el más concreto de las cuatro.** Las **Reglas Generales de
+Comercio Exterior para 2026** establecen que **la información de la Guía Aérea Máster y del manifiesto
+de carga aéreo debe transmitirse por la Ventanilla Digital**, conforme a los lineamientos de la
+**ANAM**. La **VUCEM** describe que documentos de transporte y manifiestos se presentan a la autoridad
+aduanera de forma electrónica, y un extracto publicado en el **DOF en febrero de 2026** dispone que
+las empresas de transporte transmitan el manifiesto por el **Sistema Electrónico Aduanero** en los
+términos y plazos que fijen las reglas.
+
+⇒ **Deber escrito + artefacto nombrado + canal nombrado = lo que esta KB explota.** Y es **la sexta
+pasada consecutiva de travel** en que LATAM aparece por delante de su propio relato.
+
+⚠️ **Dos cautelas que hay que respetar al vender esto.** (1) El plazo de **24 horas de anticipación**
+que circula proviene del **art. 17-A del Reglamento de la Ley Aduanera para tráfico MARÍTIMO**, y la
+fuente es secundaria: **no presentarlo como plazo aéreo.** (2) Parte del material localizado son
+páginas de reglas con unos cinco años de antigüedad que describen el mismo procedimiento, así que
+**puede no reflejar la versión vigente**. **Confirmar en el DOF y en los lineamientos de ANAM antes
+de comprometer un plazo.**
+
+**Brasil: hueco de cobertura declarado, no inactividad.** No se encontró regla de manifiesto
+anticipado **aéreo**. Lo que apareció es de otro régimen y **no se presenta como del plano**: el
+calendario de documentos fiscales del Acto Conjunto RFB/CGIBS n.º 4/2026 (18 documentos en cuatro
+olas; **transporte aéreo de pasajeros desde el 2026-12-01** — es pasajeros y es fiscal), el **MDF-e**
+de carga **por carretera** (sin código de operación de transporte desde el 2026-11-23), y el **e-DBV**
+de viajeros. **Una pasada futura debe leer Siscomex Carga y el régimen de manifiesto aéreo de la
+Receita Federal directamente.** Argentina, Chile y Colombia: **no buscados en este plano.**
+
+**La capa sectorial, fechada y con sede en la región.** El **World Cargo Symposium 2026** de IATA se
+celebró en **Lima, Perú, del 10 al 12 de marzo de 2026**, anfitrión **LATAM Cargo** — **primera vez en
+Sudamérica**. LATAM Cargo combina herramientas digitales con su recertificación **CEIV Pharma** para
+manejo de carga sensible (⚠️ prensa sectorial citando a IATA, no verificado en IATA directamente).
+Del lado pasajeros, LATAM informa que la AI **identifica ~90 % de los clientes** que llaman sin pedir
+datos de reserva, con **−20 % de tiempo de atención**, y sitúa su propio ritmo de AI frente a los
+ciclos regulatorios de **ANAC** e **ICAO**. ⚠️ **Son cifras de la compañía.**
+
+**Restricción de capital, que es la que decide el tamaño del proyecto:** un informe regional señala
+que el capital para pilotos de AI es escaso, **sobre todo para operadores logísticos pequeños** frente
+a competidores establecidos. ⇒ **en LATAM el entregable de este plano debe ser corto y de retorno
+inmediato** — un validador antes de transmitir, no una plataforma.
+
+**Oferta abierta medida en la región: 0 repos** del plano.
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -4222,3 +4375,41 @@ jurisdicción.**
   operativo: **4.694 de 290.677 franjas devueltas en Heathrow en verano 2026 (1,6 %)**. El
   **US$178 bn** de ACI-LAC para aeropuertos de LATAM es **infraestructura, no franjas: no
   conflatear.**
+
+### Añadido 2026-12-03 (pasada 23) — posicionamiento en el plano del dato anticipado de carga
+
+**El tamaño del mercado, como rango y con el alcance nombrado**, porque las firmas definen cosas
+distintas y el rango es de casi 3,5×:
+
+| Alcance declarado por la firma | Cifra 2026 | Nota |
+|---|---|---|
+| Software de freight forwarding (categoría ancha) | **~US$ 5,40 mm** | Desde 4,82 mm en 2025; ~9,8 % CAGR a 2035 |
+| *Air freight software* (estimación baja) | **~US$ 1,9 mm** | A ~3,8 mm en 2033, ~10,2 % CAGR |
+| *Air freight software* (estimación alta) | **~US$ 6,46 mm** | ~2,59 % CAGR a 2034 |
+| *Air freight software* (tercera firma) | **~US$ 6,28 mm** | A 8,43 mm en 2033, 4,3 % CAGR |
+| *Air cargo management* (incluye servicios) | **~US$ 7,95 mm** | **No es software puro** |
+| Plataformas de capacidad y allotment | **~US$ 0,6 mm** | 13,3 % CAGR a 2036 — **el nicho que más crece** |
+
+⚠️ **Publicar como rango de ~US$ 2 a 8 mm para software aéreo en 2026, con el alcance a la vista.**
+Tres firmas dan 1,9 / 6,28 / 6,46 mm **para la misma etiqueta**: la etiqueta no informa, el alcance
+sí. Cuarta pasada de la flota que llega a este veredicto sobre porcentajes y tamaños de mercado —
+**ya es propiedad estable de esta KB.** No se encontró cifra de **gasto en digitalización** de
+forwarders: los informes la citan como motor sin cuantificarla. **Hueco declarado.**
+
+**Dónde entra Globant, y dónde no.**
+
+**Sí:** (1) el **validador previo a la transmisión** sobre librerías UPL-1.0 vivas, que es la Receta 71
+y cabe en semanas; (2) la **migración Cargo-XML → ONE Record con procedencia auditable**, Receta 72,
+que es el proyecto grande y tiene calendario sectorial a favor desde el 2026-01-01; (3) **privacidad
+de dato de carga** para forwarders europeos que embarcan a EE. UU. — el hueco que **el propio CBP
+reconoce** y que ninguna fuente consultada resuelve.
+
+**No:** construir el **filer**. El canal es estatal, cerrado y acreditado; el esquema normativo no es
+redistribuible; y una transmisión mal hecha es una sanción del cliente. **El Patrón 23 es la frontera
+comercial del plano, no una cautela técnica.**
+
+**La ventaja competitiva real, y es de instrumento:** este plano premia a quien **lee licencias y
+sabe en qué forja mirar**. Cuatro repos de IATA que *se ejecutan* no tienen licencia; el servidor de
+referencia no está en GitHub; el esquema del formato incumbente no se publica; y la licencia más viva
+del plano (UPL-1.0) es la primera de su familia en esta KB. **Un competidor que mida estrellas
+entregará ERPNext (GPL-3.0) o Fleetbase (AGPL-3.0) y lo descubrirá en la auditoría del cliente.**

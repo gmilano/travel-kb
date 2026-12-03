@@ -2329,3 +2329,108 @@ original**. Antes de usarlo como requisito contractual hay que abrir la guía de
   marcado como tal fila por fila.
 - **`minical/minical`: muerto.** Aparecía recomendado como PMS abierto en los listados; **404 en
   `ls-remote`**. Control negativo correcto. Publicado como código en línea, nunca como enlace.
+
+## Capa fundacional del plano del dato anticipado de carga (2026-12-03, pasada 23)
+
+La capa fundacional de este plano son **tres cosas**: una ontología MIT, una familia de librerías
+UPL-1.0 de un implementador real, y un conjunto de buenas prácticas **CC-BY-4.0 que es documentación,
+no código**. Lo que **no** está en la capa fundacional es el servidor de referencia (ver abajo).
+
+### El censo completo, por capa y por licencia
+
+| Capa | Repos | Licencias medidas | ¿Tomable en un entregable? |
+|---|---|---|---|
+| Estándar / ontología (IATA) | 1 | **MIT** | **Sí** |
+| Librerías del implementador (riege) | 6 | **UPL-1.0** × 6 | **Sí** (permisiva, compatible Apache) |
+| Onboarding ejecutable (IATA) | 4 | **ninguna** × 4 | **No** |
+| Utilidades y tutoriales de comunidad | 4 | MIT × 3, CC0-1.0 × 1 | Sí (CC0 es documentación) |
+| Buenas prácticas (digital-cargo) | 5 | **CC-BY-4.0** × 5 | Sí, como **texto**; no es código |
+| Servidor de referencia (NE:ONE) | 1 | **OLFL 1.3** — *no leída* | **No, sin leerla** |
+
+### Los repos fundacionales, medidos uno a uno
+
+| Repo | Licencia | ★ | forks | `pushed_at` | Nota medida |
+|---|---|---|---|---|---|
+| [`IATA-Cargo/ONE-Record`](https://github.com/IATA-Cargo/ONE-Record) | **MIT** 1.067 B `ab47bc573d9e` | **147** | 63 | 2026-11-23 | El estándar. Versiona por carpeta: `2021-06-standard`, `2022-05`, `2022-12`, `2023-12`, `working_draft` |
+| [`riege/one-record-converter`](https://github.com/riege/one-record-converter) | **UPL-1.0** 1.873 B `a217930c3503` | 13 | 5 | 2026-11-30 | 35 ficheros; commit real **2026-11-27** |
+| [`riege/one-record-ontologymodel`](https://github.com/riege/one-record-ontologymodel) | **UPL-1.0** | 5 | 0 | 2026-11-25 | Clases de la ontología hasta datamodel 2.0 |
+| [`riege/one-record-ontologydatamodel`](https://github.com/riege/one-record-ontologydatamodel) | **UPL-1.0** | 2 | 0 | 2026-11-30 | Desde datamodel 2.1; **es quien fija la versión de ontología** |
+| [`riege/cargoxml-jaxb`](https://github.com/riege/cargoxml-jaxb) | **UPL-1.0** 1.873 B `a217930c3503` | 2 | 2 | 2026-11-24 | 17 ficheros, commit **2026-11-24**, **0 `.xsd`** |
+| [`riege/one-record-jsonutils`](https://github.com/riege/one-record-jsonutils) | **UPL-1.0** | 0 | 0 | 2026-11-30 | Utilidades JSON-LD |
+| [`lambda-twelve/one-record`](https://github.com/lambda-twelve/one-record) | **Apache-2.0** 11.357 B `c71d239df917` | 1 | 0 | 2026-10-07 | 503 ficheros, commit **2026-10-07**. SDK PHP cliente+servidor |
+| [`IATA-Cargo/one-record-server-java`](https://github.com/IATA-Cargo/one-record-server-java) | **MIT** 1.067 B `1c9e1fa78bb3` | 20 | 18 | 2024-05-17 | **Archivado**; aún así es la fuente de las clases `org.iata.cargo` |
+| [`ddoeppner/one-record-server-first-steps`](https://github.com/ddoeppner/one-record-server-first-steps) | MIT | 10 | 0 | 2025-02-25 | Tutorial de conexión a NE:ONE |
+| [`ddoeppner/awesome-one-record`](https://github.com/ddoeppner/awesome-one-record) | **CC0-1.0** 7.048 B `a2010f343487` | 12 | 2 | 2025-03-11 | Índice |
+| [`ddoeppner/one-record-python`](https://github.com/ddoeppner/one-record-python) | MIT | 3 | 0 | 2022-10-17 | Cliente Python; **4 años sin empujar** |
+| [`IATA-Cargo/one-record-ontologies-widoco`](https://github.com/IATA-Cargo/one-record-ontologies-widoco) | MIT | 2 | 2 | 2022-05-10 | Documentación generada de la ontología |
+| [`IATA-Cargo/one-record-security-net`](https://github.com/IATA-Cargo/one-record-security-net) | MIT | 1 | 1 | 2022-12-08 | Capa de seguridad .NET |
+| [`IATA-Cargo/one-record-security-java`](https://github.com/IATA-Cargo/one-record-security-java) | MIT | 0 | 1 | 2021-04-07 | Capa de seguridad Java |
+| [`digital-cargo/good-practice-shipment-tracking`](https://github.com/digital-cargo/good-practice-shipment-tracking) | **CC-BY-4.0** 18.655 B `fe7b4ce83b83` | 12 | 5 | 2024-03-08 | Buena práctica de seguimiento |
+| [`digital-cargo/good-practice-eCommerce`](https://github.com/digital-cargo/good-practice-eCommerce) | CC-BY-4.0 | 2 | 0 | 2026-06-11 | La más reciente del grupo |
+| [`digital-cargo/good-practice-truck-preadvice`](https://github.com/digital-cargo/good-practice-truck-preadvice) | CC-BY-4.0 | 2 | 1 | 2024-09-05 | Preaviso de camión |
+| [`digital-cargo/good-practice-shipment-record`](https://github.com/digital-cargo/good-practice-shipment-record) | CC-BY-4.0 | 0 | 0 | 2025-05-05 | — |
+| [`digital-cargo/glossary`](https://github.com/digital-cargo/glossary) | CC-BY-4.0 | 0 | 0 | 2025-05-15 | Glosario |
+| [`fabio-rovai/cargo-semantics`](https://github.com/fabio-rovai/cargo-semantics) | MIT | 0 | 0 | 2026-08-20 | Semántica de carga, individual |
+| [`DrPhilippBillion/Checks-in-ONE-Record`](https://github.com/DrPhilippBillion/Checks-in-ONE-Record) | **ninguna** | 3 | 1 | 2022-10-05 | Chequeos sobre ONE Record |
+
+**Las 20 URL publicadas arriba fueron re-resueltas con `git ls-remote` al momento de publicar: 20
+vivas, 0 muertas.**
+
+### ★★★ El servidor de referencia **no está en GitHub**, y eso rompe el instrumento de la flota
+
+El servidor ONE Record que **IATA misma recomienda** —y al que remite el README del repo archivado de
+IATA— es **NE:ONE**, del consorcio DTAC, y vive en el **GitLab de la Open Logistics Foundation**:
+`git.openlogisticsfoundation.org/wg-digitalaircargo/ne-one`. **No está en GitHub.**
+
+Consecuencia para el método de toda la flota: **el prompt de este trabajo manda buscar
+«github trending {industria}», y en este plano esa búsqueda es estructuralmente ciega al único
+artefacto que importa.** Un censo que mida sólo GitHub concluye «el plano tiene 20 repos y ningún
+servidor», y la conclusión correcta es «el plano tiene 20 repos en GitHub **y su servidor de
+referencia está en otra forja**». ⇒ **Antes de declarar que falta una capa, preguntar en qué forja
+vive.** GitLab autoalojado, Gitea, Codeberg y SourceForge no aparecen en ninguna de las búsquedas que
+este trabajo tiene prescritas.
+
+### Tres hallazgos de metadato de licencia, medidos de primera mano
+
+**(13) Dos MIT del MISMO TAMAÑO con sha DISTINTA.** `IATA-Cargo/ONE-Record` y
+`IATA-Cargo/one-record-server-java` tienen los dos un `LICENSE` de **exactamente 1.067 B** y sus sha
+son **`ab47bc573d9e`** y **`1c9e1fa78bb3`**. La única diferencia material es el año del copyright
+(**2025** vs **2020**). ⇒ **prueba nueva y limpia de que el tamaño no separa nada**: aquí el tamaño es
+*idéntico* y el contenido difiere. Retail lo demostró con cuatro tallas de Apache; esto lo demuestra
+con **una sola talla y dos contenidos**. **Hash o nada.**
+
+**(14) La misma licencia con dos nombres de fichero.** `riege/one-record-converter` la llama
+`LICENSE.md` y `riege/cargoxml-jaxb` la llama `LICENSE`, y **las dos miden 1.873 B con sha256
+`a217930c3503`**: bytes idénticos. Confirma por tercera vez el arreglo del matcher que retail dejó
+anotado — un patrón que exija `LICENSE` exacto **pierde** `LICENSE.md`. El patrón correcto, que usé:
+`^(licen[cs]e|copying|unlicense|notice)[^/]*$`.
+
+**(15) Primera UPL-1.0 del registro de esta KB, y su cláusula distintiva está INERTE.** La
+*Universal Permissive License 1.0* es permisiva y concede además **patentes**, pero su rasgo propio es
+la cláusula de **«Larger Works»**: extiende la concesión a lo que esté listado en un fichero
+`lrgrwrks.txt` *«if one is included with the Software»*. **Comprobado: `lrgrwrks.txt` NO existe en
+ninguno de los dos repos** (grep negativo sobre `git ls-files`). ⇒ la cláusula de Larger Works
+**no tiene efecto aquí**; lo que queda es, en sustancia, **MIT + concesión expresa de patentes**.
+**Leer si el fichero existe, no asumir que la cláusula opera.**
+
+### El reparto de licencias de IATA, que es el dato incómodo del plano
+
+IATA publica **MIT** la especificación, la ontología y las capas de seguridad — y deja **sin ninguna
+licencia** los cuatro repos que *se ejecutan para adoptar el estándar*:
+
+| Repo de IATA sin licencia | ★ | Para qué sirve |
+|---|---|---|
+| [`IATA-Cargo/one-record-first-steps`](https://github.com/IATA-Cargo/one-record-first-steps) | 8 | Los primeros pasos recomendados |
+| [`IATA-Cargo/ONE-Record-Adoption`](https://github.com/IATA-Cargo/ONE-Record-Adoption) | 7 | El canal de adopción y sus incidencias |
+| [`IATA-Cargo/one-record-demonstrator`](https://github.com/IATA-Cargo/one-record-demonstrator) | 3 | Entorno completo: dos NE:ONE + tres ONExplorer |
+| [`IATA-Cargo/one-record-two-nodes`](https://github.com/IATA-Cargo/one-record-two-nodes) | 2 | Docker Compose de dos nodos para pub/sub |
+
+**Verificación negativa, no inferencia:** se probaron **7 nombres de fichero**
+(`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `license`, `license.txt`, `COPYING`, `NOTICE`) **× 2 ramas**
+(`main`, `master`) **para cada uno de los cuatro**: ninguna respuesta 200. Y en `one-record-two-nodes`,
+clonado, **0 de 16 ficheros** casan el patrón de licencia.
+
+⇒ **La especificación es MIT; el camino para adoptarla no tiene licencia.** Para un entregable de
+cliente esto es lo que manda: se puede construir sobre la ontología, y **no** se puede empaquetar el
+demostrador ni el docker-compose de dos nodos. **Es tomable lo que describe el estándar; no es tomable
+lo que lo pone a andar.**

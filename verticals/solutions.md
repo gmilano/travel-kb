@@ -1161,3 +1161,49 @@ mencionan MCP contra **194** de Kamra, así que su etiqueta de «AI platform» e
 ⚠️ **Procedencia de HAIP:** llegó por un listado de ProductHunt/SourceForge y por un artículo de
 `dev.to` firmado `dusan_telivity` — **la misma organización que publica el repo** (`TelivityAI`).
 Es **autopromoción**, lo cual no lo invalida pero obliga a medir en el árbol, que es lo que hice.
+
+## Plataformas del plano del dato anticipado de carga — y la que no existe (2026-12-03, pasada 23)
+
+**El veredicto primero: ninguna plataforma abierta declara carga a una aduana.** Lo que hay son
+plataformas de transporte genéricas, y el módulo de carga aérea no está en ninguna.
+
+### Las plataformas medidas
+
+| Plataforma | Repo | Licencia | ★ | ¿Sirve de base? |
+|---|---|---|---|---|
+| **Apache OFBiz** | [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | **Apache-2.0** | 1.155 | **Sí** — la única con tracción y licencia permisiva. Trae pedidos, inventario y envíos; **no** trae guía aérea ni manifiesto |
+| **ERPNext** | [`frappe/erpnext`](https://github.com/frappe/erpnext) | **GPL-3.0** | 41.815 | **No para un entregable propietario.** Tiene módulo de stock y entregas |
+| **Fleetbase** | [`fleetbase/fleetbase`](https://github.com/fleetbase/fleetbase) | **AGPL-3.0** | 5.050 | **No** — copyleft con disparador de red, igual de inservible que el OSL-3.0 de la pasada 22 |
+| **dambro-freightbroker** | [`mdambro/dambro-freightbroker`](https://github.com/mdambro/dambro-freightbroker) | **Apache-2.0** | 0 | Sólo como referencia: TMS de corretaje, 0★ |
+| **Awesome-Air-Cargo-Management** | [`ishandutta2007/Awesome-Air-Cargo-Management`](https://github.com/ishandutta2007/Awesome-Air-Cargo-Management) | MIT | 1 | **No es plataforma, es un índice** — y su propia conclusión es que los sistemas de producción de carga aérea son **casi exclusivamente comerciales** |
+
+### Lo que esto significa, dicho sin adornos
+
+El plano tiene **ontología abierta** (MIT), **conversores abiertos** (UPL-1.0) y **cero plataforma**.
+No hay un «Odoo de la carga aérea». La comparación con los otros planos de esta KB es útil:
+
+- En hotelería (pasada 22) **sí** hay plataforma abierta: dos Apache-2.0 y un OSL-3.0 con 14.538★.
+- En carga aérea **no hay ninguna**, y el índice MIT del propio nicho lo dice en voz alta.
+
+**Causa medida, no especulada:** el sistema de producción de carga aérea tiene que hablar con
+**canales de Estado cerrados** (ACAS en EE. UU., ICS2 en la UE, VUCEM en México) y validar contra un
+**esquema que no se publica** (Cargo-XML, detrás del portal de IATA). Un proyecto abierto puede
+escribir el modelo de datos — y lo hizo, es MIT — pero **no puede incluir ni el canal ni el esquema**.
+Eso explica por qué la capa de plataforma quedó comercial mientras la capa de modelo quedó abierta.
+
+### Cómo customizar con AI sobre lo que sí existe
+
+La base utilizable es **OFBiz (Apache-2.0) + las librerías UPL-1.0 de riege**, y la capa AI va encima
+de la **traducción y la validación**, no de la declaración:
+
+1. **OFBiz** como maestro de envíos, partes y consignatarios.
+2. **`riege/cargoxml-jaxb`** para parsear XFWB/XFZB entrantes.
+3. **`riege/one-record-converter`** para llevarlos a ONE Record y **obtener `ValidationResult`**.
+4. El agente actúa **sobre los `ValidationMessage`**: explica el defecto, propone el campo que falta,
+   y **no firma ni transmite** la declaración.
+5. La transmisión al Estado queda en el conector comercial acreditado. **Es un límite de diseño, no
+   una carencia del prototipo** — ver el patrón de baranda de la pasada 22.
+
+⚠️ **No usar `IATA-Cargo/one-record-demonstrator` ni `one-record-two-nodes` como base de un
+entregable**: ejecutan, son el camino que IATA recomienda, y **no tienen licencia** (verificado: 7
+nombres × 2 ramas, ninguna respuesta 200). Sirven para aprender en local; no para entregar.

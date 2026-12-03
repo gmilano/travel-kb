@@ -3243,3 +3243,105 @@ emitir** el mensaje que cede, devuelve o renuncia a una franja.
 bloques, el agente **no emite cifra de cumplimiento** — devuelve «indeterminable por fuente» y
 nombra la fuente que le falta. **Un número con el reloj equivocado es peor que ningún número**,
 porque se defiende igual de bien ante el cliente y igual de mal ante el coordinador.
+
+## Receta 71 — El fixture que le falta al único conversor abierto (la receta más corta del plano, y es de North America)
+
+**Qué es.** Completar `888-11111111_XFWB_ACAS_US.xml` para que cubra el Enhanced ACAS vigente, y
+añadir la validación que hoy no existe.
+
+**El hueco, medido:** el fixture mide 14.910 B, la cadena `ACAS` **no aparece dentro** (está en el
+nombre), trae **6** `DirectTelephoneCommunication` y **0** elementos de email — y la regla interina
+final del **2025-11-21** hizo del **email del consignatario** un elemento **obligatorio**.
+
+**Cómo se arma, concreto:**
+
+1. `git clone https://github.com/riege/one-record-converter` — **UPL-1.0**, 35 ficheros, commit
+   2026-11-27. Permisiva con patentes; **sin `lrgrwrks.txt`**, así que la cláusula de Larger Works
+   está inerte y en la práctica se comporta como MIT + patentes.
+2. Añadir fixtures nuevos junto al existente, en `src/test/resources/`: uno con email de
+   consignatario presente, uno con email **ausente** y uno con *Verified Known Consignor* en lugar de
+   los elementos ampliados.
+3. Extender `ValidationMessage`/`ValidationResult` con una regla por elemento del conjunto
+   obligatorio de ACAS. El converter **ya tiene** el andamio de validación —el fixture
+   `pieceQuantityItemCountMismatch` lo demuestra—, así que esto es **añadir reglas, no construir el
+   marco**.
+4. Encima, el agente: lee el `ValidationResult` y redacta en lenguaje natural qué falta y a quién
+   pedírselo.
+
+**Lo que esta receta NO hace, y es deliberado:** no transmite a CBP. Valida **antes** de que el
+conector acreditado transmita. Ver el Patrón 23.
+
+**Por qué es entregable ya:** es una contribución aguas arriba a un repo vivo, de licencia
+permisiva, mantenido por un implementador comercial que empujó cuatro repos la semana pasada.
+⚠️ Y el límite: **el clon fue `--depth 1`, así que no se pudo datar el fixture**; confirmar su
+historia antes de afirmar en público que estaba desactualizado.
+
+## Receta 72 — El traductor de la migración, con la procedencia pegada (la receta de EMEA)
+
+**Qué es.** Un servicio que recibe Cargo-XML XFWB3/XFZB3 y entrega ONE Record, dejando rastro
+auditable de **qué versión de ontología** produjo cada salida.
+
+**Los repos, nombrados:**
+
+- [`riege/cargoxml-jaxb`](https://github.com/riege/cargoxml-jaxb) (UPL-1.0) — parsea el XML entrante.
+- [`riege/one-record-converter`](https://github.com/riege/one-record-converter) (UPL-1.0) — convierte
+  y valida.
+- [`riege/one-record-ontologydatamodel`](https://github.com/riege/one-record-ontologydatamodel)
+  (UPL-1.0) — **es quien fija la versión de ontología**: la versión del converter sigue a esta
+  librería, no al revés.
+- [`IATA-Cargo/ONE-Record`](https://github.com/IATA-Cargo/ONE-Record) (**MIT**) — la ontología
+  normativa, versionada por carpeta (`2022-05-standard`, `2022-12`, `2023-12`, `working_draft`).
+
+**El detalle que hay que copiar, y viene de otro repo:** `lambda-twelve/one-record` (Apache-2.0)
+**anota el commit exacto de la ontología IATA de origen en cada fichero generado**. Hacer lo mismo:
+cada salida ONE Record lleva la versión de ontología **y** el commit. En un plano donde la ontología
+versiona por carpeta y el converter recomienda explícitamente «3.0 o superior porque 3.0 añadió
+mejoras mayores para campos de e-AWB», **una salida sin procedencia no es auditable.**
+
+⚠️ **El límite de diseño, textual del repo:** `cargoxml-jaxb` **no incluye los esquemas** Cargo-XML
+(0 `.xsd`). No se puede validar contra el artefacto normativo sin el toolkit de IATA. **Decirlo en la
+propuesta** en lugar de descubrirlo en la auditoría del cliente.
+
+## Receta 73 — El lector del manifiesto mexicano (la receta de LATAM, y la de ventana más corta)
+
+**Qué es.** Un asistente que prepara y revisa, **antes** de transmitir, la información de la **Guía
+Aérea Máster** y el **manifiesto de carga aéreo** que las Reglas Generales de Comercio Exterior 2026
+obligan a transmitir por la **Ventanilla Digital (VUCEM)** conforme a los lineamientos de **ANAM**.
+
+**Por qué LATAM primero, otra vez:** es la región donde el deber está **escrito, vigente y nombra el
+artefacto y el canal**. Sexta pasada consecutiva de esta KB en que LATAM va por delante de su propio
+relato.
+
+**Cómo se arma:** OFBiz (Apache-2.0) como maestro de envíos → `cargoxml-jaxb` para el XFWB entrante →
+reglas de completitud sobre los campos que exige la regla mexicana → el agente redacta las omisiones.
+**La transmisión por VUCEM queda fuera**: es canal de Estado.
+
+⚠️ **Verificar antes de vender:** el plazo anticipado de 24 horas que circula proviene del art. 17-A
+del Reglamento de la Ley Aduanera **para tráfico marítimo**, y la fuente es secundaria. **No
+presentarlo como plazo aéreo.** Confirmar en el DOF y en los lineamientos de ANAM.
+
+## Patrón 23 — «El agente valida la declaración; el canal acreditado la transmite»
+
+**El problema.** En este plano la tentación es construir el filer: el agente arma la declaración ACAS
+o ICS2 y la manda. **No se hace**, y la razón no es técnica: el canal es cerrado y acreditado, el
+esquema normativo no es redistribuible, y una declaración mal transmitida es una sanción del cliente,
+no un bug.
+
+**La baranda, concreta:**
+
+1. El agente opera **sobre el mensaje comercial** (XFWB/XFZB/ONE Record), que es de privado a privado
+   y tiene librerías permisivas.
+2. Produce **un `ValidationResult`**, no una transmisión. Objeto tipado, no prosa.
+3. **Nunca firma ni transmite.** El conector acreditado del cliente transmite.
+4. Todo campo que el agente **añade o normaliza** queda marcado con su origen, y el humano aprueba
+   antes de que salga.
+5. Los campos de **dato personal** del régimen ampliado (email y teléfono del consignatario, y en el
+   tramo condicional IP y MAC) se tratan como datos personales desde el primer día: base jurídica y
+   mecanismo de transferencia **antes** del conector. El propio CBP admite en su FAQ, en una sección
+   «Privacy Concerns», que pueden chocar con el GDPR.
+
+**Es el mismo patrón que la pasada 22 encontró en la franja** («el agente propone la devolución, el
+coordinador la acepta»): donde hay un canal de Estado, el software abierto se queda **un paso antes**
+y entrega un objeto verificable. **Dos planos, dos cuerpos normativos, una misma baranda** — y en los
+dos casos es lo que vuelve vendible al prototipo, porque mueve el riesgo regulatorio fuera del
+entregable.

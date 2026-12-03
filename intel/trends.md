@@ -2165,3 +2165,117 @@ México, ANAC en Brasil. Propiedades que lo distinguen de los otros cinco:
 
 **Consecuencia de método: antes de declarar inmadura una capa, preguntar cuál de las seis barreras
 aplica — y si es ésta, la pregunta siguiente no es técnica sino de jurisdicción.**
+
+## 89. La obligación que va al Estado no produce código abierto, aunque sea escrita y fechada
+
+Retail dejó dicho que una prohibición no genera artefacto y que **el artefacto obligatorio sí se
+automatiza**. Este plano lo pone a prueba con un caso límite: el Enhanced ACAS es **escrito, fechado,
+federal y sancionable**, y el ICS2 europeo igual. Medido: **0 repos abiertos** para ACAS, **0** para
+ICS2, **0** para el manifiesto aéreo de VUCEM. En cambio los mensajes que van **de privado a privado**
+(XFWB, XFZB, ONE Record) tienen **once repos con licencia y cuatro empujados esta semana**.
+
+⇒ La regla se corrige: **«artefacto obligatorio ⇒ código» sólo vale cuando el destinatario es otro
+privado.** Cuando el destinatario es el Estado, el canal es cerrado y acreditado, y el deber no
+produce repos. **Tercer plano de esta KB que llega a esa frontera por un camino distinto.**
+
+## 90. Quinto tipo de barrera: el esquema propietario del estándar de pago
+
+Catálogo de la flota hasta hoy: acreditación (DSA art. 40), incorporación/nacionalidad (CAC),
+certificación/lista de dispositivos aprobados (DPP/AMWA), incumbente a honorario de éxito (retail).
+Se añade el quinto, medido aquí textualmente: **el esquema contra el que habría que validar no es
+redistribuible.** `riege/cargoxml-jaxb` publica las clases generadas y dice **«the IATA Cargo-XML
+schema files are not part of this respository»** (0 `.xsd` en 17 ficheros); el esquema vive en el
+portal de validación de IATA.
+
+Propiedad distintiva, y es la que lo hace peligroso: **el repo se ve permisivo y lo es.** Lo que está
+cerrado está *fuera* del repo, así que ningún detector de licencias lo ve. Es la barrera **más barata
+de rodear** de las cinco —se compra el toolkit— y **la más fácil de no ver**.
+
+## 91. En este vertical, la tracción y la permisividad están anticorreladas en la capa de plataforma
+
+Dos pasadas consecutivas, dos capas distintas. Pasada 22, hotelería: `Qloapps/QloApps` **14.538★** y
+**OSL-3.0**, mientras los dos Apache-2.0 suman 184★. Pasada 23, logística: `frappe/erpnext`
+**41.815★ GPL-3.0** y `fleetbase/fleetbase` **5.050★ AGPL-3.0**, mientras el único Apache-2.0 con
+tracción (`apache/ofbiz-framework`) tiene **1.155★** y no trae módulo de carga.
+
+**Se declara como propiedad candidata, no como ley**: hacen falta tres planos para sostenerla, y van
+dos. La consecuencia operativa ya vale igual: **en travel, el más estrellado del listado casi nunca es
+el que se puede entregar — comprobar la licencia antes de diseñar sobre él.**
+
+## 92. ★ El servidor de referencia de un estándar puede vivir fuera de GitHub, y el método de la flota no lo ve
+
+NE:ONE, el servidor ONE Record que **IATA misma recomienda**, está en el **GitLab de la Open Logistics
+Foundation**, no en GitHub. Las búsquedas que este trabajo tiene prescritas («github trending
+{industria}», censos por `search/repositories`) **son estructuralmente ciegas** a él, y a Gitea,
+Codeberg, SourceForge y cualquier GitLab autoalojado.
+
+⇒ **Antes de escribir «no existe esta capa», preguntar en qué forja vive.** La conclusión correcta de
+un censo de GitHub no es «no hay servidor», es «no hay servidor **en GitHub**».
+
+## 93. `NOTICE` es también la fuente de procedencia aguas arriba
+
+Retail enseñó a barrer `NOTICE` porque puede esconder un término vinculante (un consentimiento de
+telemetría). Aquí hizo lo contrario y más útil: el `NOTICE` de `lambda-twelve/one-record` (1.117 B,
+sha256 `0928897b53c4`) **declaró la licencia de NE:ONE — Open Logistics Foundation License 1.3 — que mi
+red no podía alcanzar**, y precisó que NE:ONE se usa **sólo como oráculo de comparación**, sin incluir
+código.
+
+⇒ **Leer `NOTICE` por dos razones: obligaciones ocultas y procedencia de lo que no podés leer.** Y el
+límite honesto: una licencia **declarada por un tercero aguas abajo** se registra sin bytes y sin sha,
+y **no autoriza a empaquetar** el artefacto de aguas arriba.
+
+## 94. El tamaño de una licencia no separa nada: la prueba en una sola talla
+
+La flota tenía cuatro tallas de Apache-2.0 y la lección «leer, no medir». Este plano añade la prueba
+limpia: `IATA-Cargo/ONE-Record` y `IATA-Cargo/one-record-server-java` tienen `LICENSE` de
+**exactamente 1.067 B los dos**, y sha256 **`ab47bc573d9e`** y **`1c9e1fa78bb3`**. Difiere el año del
+copyright (2025 vs 2020). **Tamaño idéntico, contenido distinto.** Hash o nada.
+
+## 95. El dato de seguridad de carga se volvió dato personal, y ahí choca con la UE
+
+El Enhanced ACAS estadounidense pasó de pedir *qué va en la caja* a pedir **quién la recibe y desde
+qué aparato se pidió**: email y teléfono del consignatario como obligatorios, y en el tramo
+condicional **direcciones IP y MAC** y datos biográficos cuando el expedidor no es *Verified Known
+Consignor*. **Y el conflicto lo reconoce el propio CBP**: su FAQ tiene una sección «Privacy Concerns»
+que nombra el **GDPR** y admite que algunos elementos pueden chocar con leyes nacionales de
+protección de datos. Un comentario de operador en el expediente sostiene que esas leyes
+**prohíben** recoger o conservar algunos de esos elementos.
+
+⇒ **La función de cumplimiento de carga dejó de ser logística y pasó a ser de privacidad.** Para un
+forwarder europeo que embarca a EE. UU. el problema no es técnico, es de base jurídica y de
+transferencia internacional. **Es la oportunidad de consultoría más clara del plano, y no se resuelve
+con un conector.**
+
+## 96. Predicción falsable, para que la verifique la próxima pasada de travel
+
+Si la barrera del plano es el **esquema cerrado** (tendencia 90) y no la dificultad del código,
+entonces **el primer implementador abierto de una declaración al Estado aparecerá contra la
+especificación que el Estado publica gratis, no contra Cargo-XML**. Concretamente: **antes** veremos
+un filer ACAS abierto construido sobre los documentos públicos de CBP que un validador Cargo-XML
+abierto.
+
+**Falsificador:** si el primer artefacto abierto de declaración envuelve Cargo-XML, el mecanismo del
+esquema cerrado es equivocado y hay que tachar la tendencia 90 y conservar la 89.
+
+## 97. Límites de sourcing de la pasada 23 — cuatro hosts sin resolver, y la racha de la flota llega a once
+
+**Se declara porque cambia lo que las afirmaciones de arriba pueden sostener.** Cuatro hosts **no
+resuelven** desde la red de esta sesión (`getaddrinfo ENOTFOUND`), y se dejó de insistir tras el
+cuarto en lugar de seguir probando sitios:
+
+| Host | Qué se habría leído | Consecuencia |
+|---|---|---|
+| `git.openlogisticsfoundation.org` | **NE:ONE**: licencia, actividad, versiones | Su licencia (OLFL 1.3) consta **sólo por el `NOTICE` de un repo aguas abajo**: sin bytes, sin sha |
+| `www.federalregister.gov` | El aviso del **Enhanced ACAS** del 2025-11-21 | La lista de elementos obligatorios consta por cobertura secundaria |
+| `www.iata.org` | ONE Record como método preferente; Resolución 672 | «Preferente desde el 2026-01-01» y el ~85 % de e-AWB son **secundarios** |
+| `iata-cargo.github.io` | La especificación ONE Record publicada | Las versiones se tomaron del README del converter, no de la espec |
+
+⇒ **Undécima pasada consecutiva de la flota sin texto regulatorio en forma primaria.** Lo que esta
+pasada añade al patrón es que **esta vez faltó también la forja**: no sólo no se pudo leer la norma,
+tampoco el repositorio del servidor de referencia. **Ninguna cifra ni fecha de esta pasada debe
+citarse a un cliente como verificada en fuente primaria.**
+
+**Lo que sí es de primera mano, y conviene distinguirlo con nitidez:** todo lo medido sobre los repos
+—licencias leídas byte a byte con sha256, conteos de ficheros, commits reales, greps negativos,
+existencia por `ls-remote`— **se midió en esta sesión sobre clones y endpoints que sí respondieron**.
+La debilidad de esta pasada está en el **derecho**, no en el **código**.

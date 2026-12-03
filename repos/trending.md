@@ -11,6 +11,82 @@ updated: 2026-12-03
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-03 — vigesimotercera pasada (plano del dato anticipado de carga: el censo son 21 repos en GitHub, el servidor de referencia está en otra forja, y lo que va al Estado tiene cero)
+
+### El censo del plano, por destinatario del mensaje
+
+| Grupo | Cuántos | Licencias medidas | Veredicto |
+|---|---|---|---|
+| Estándar y ontología (IATA) | 1 | **MIT** | Tomable |
+| Librerías del implementador (riege) | 6 | **UPL-1.0** × 6 | Tomables; **primera UPL de esta KB** |
+| Onboarding ejecutable (IATA) | 4 | **ninguna** × 4 (verificado) | **No tomables** |
+| Comunidad (SDK, clientes, índices) | 5 | Apache-2.0, MIT × 3, CC0-1.0 | Tomables |
+| Buenas prácticas (digital-cargo) | 5 | **CC-BY-4.0** × 5 | Texto, no código |
+| **Declaración al Estado (ACAS, ICS2, VUCEM)** | **0** | — | **No existe** |
+
+**Las 20 URL de este bloque se re-resolvieron con `ls-remote` al publicar: 20 vivas, 0 muertas.**
+
+### Lo que se movió esta semana, y es un solo actor
+
+**riege empujó cuatro repos del plano entre el 2026-11-24 y el 2026-11-30.** Es el único movimiento
+real del censo: `one-record-converter` (2026-11-30), `one-record-ontologydatamodel` (2026-11-30),
+`one-record-jsonutils` (2026-11-30), `cargoxml-jaxb` (2026-11-24), `one-record-ontologymodel`
+(2026-11-25). **Un implementador comercial sostiene solo la capa permisiva de este plano**, con
+licencia uniforme UPL-1.0 en **16 de sus 18 repos públicos**.
+
+Divergencia `pushed_at` vs commit real (regla de la pasada 8, cuarta reproducción en esta KB):
+
+| Repo | `pushed_at` | Último commit medido | Divergencia |
+|---|---|---|---|
+| `riege/one-record-converter` | 2026-11-30 | **2026-11-27 09:37 +0100** | ~3 días (sana) |
+| `riege/cargoxml-jaxb` | 2026-11-24 | 2026-11-24 10:38 +0100 | ninguna |
+| `lambda-twelve/one-record` | 2026-10-07 | 2026-10-07 12:16 +0300 | ninguna |
+| `IATA-Cargo/one-record-two-nodes` | 2026-09-08 | 2026-09-08 16:56 +0200 | ninguna |
+
+Esta vez **no hubo divergencia grande, y conviene decirlo**: igual que en la pasada 22, la regla de la
+pasada 8 es una advertencia, no una ley. **Lo que sí hay que decir es lo contrario de lo habitual:**
+aquí `pushed_at` **subestimó** nada y los repos están genuinamente vivos — el riesgo del plano no es
+un repo que parece vivo y está muerto, es **un repo vivo que no hace lo que hace falta**.
+
+### ★★★ El estándar es MIT y el esquema del formato que de verdad circula **no** se publica
+
+Éste es el hallazgo estructural de la pasada, y está citado textualmente del repo:
+`riege/cargoxml-jaxb` dice en su README **«Please note that the IATA Cargo-XML schema files are not
+part of this respository»**, y el grep lo confirma: **0 ficheros `.xsd` en 17**. El
+`one-record-converter` lo repite y señala a dónde fue a parar el esquema: al **IATA Cargo-XML
+validation portal** (`cargo-xml-autocheck.iata.org`).
+
+⇒ **Se publican las clases Java generadas a partir del esquema; no se publica el esquema.** Con eso
+podés *parsear*, y **no** podés regenerar las clases, ni validar contra el artefacto normativo, ni
+verificar que tu salida es conforme. El estándar nuevo (ONE Record) es MIT; **el formato incumbente,
+que es el que mueve el tráfico real, tiene su esquema detrás de un portal.**
+
+**Es el quinto tipo de barrera para el catálogo de la flota.** Tras (1) acreditación (DSA art. 40),
+(2) incorporación/nacionalidad (CAC), (3) certificación/lista de dispositivos aprobados (DPP/AMWA) y
+(4) el incumbente a honorario de éxito (retail), éste es **el esquema propietario del estándar de
+pago**: no hay barrera legal para escribir el código, pero **el documento normativo contra el que
+habría que validar no es redistribuible**. Es la más barata de rodear de las cinco —se rodea
+comprando el toolkit— y la más fácil de no ver, porque **el repo se ve permisivo y lo es**: lo que no
+es abierto está *fuera* del repo.
+
+### La trampa del vertical, reproducida por segunda pasada consecutiva
+
+Pasada 22: el PMS abierto más estrellado del vertical (`Qloapps/QloApps`, 14.538★) es **OSL-3.0** y no
+se puede empaquetar. Pasada 23, mismo patrón en la capa de logística:
+
+| Plataforma | ★ | Licencia | ¿Empaquetable? |
+|---|---|---|---|
+| [`frappe/erpnext`](https://github.com/frappe/erpnext) | **41.815** | **GPL-3.0** | No |
+| [`fleetbase/fleetbase`](https://github.com/fleetbase/fleetbase) | **5.050** | **AGPL-3.0** | No — copyleft de red |
+| [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | 1.155 | **Apache-2.0** | **Sí** |
+| [`mdambro/dambro-freightbroker`](https://github.com/mdambro/dambro-freightbroker) | 0 | **Apache-2.0** | Sí, pero 0★ |
+
+⇒ **Los dos más estrellados de la capa de plataforma suman 46.865★ y ninguno es tomable; el único
+Apache con tracción tiene 1.155★ y no trae módulo de carga aérea.** Es la misma forma que el plano de
+la franja encontró en hotelería, y van **dos planos consecutivos**: en este vertical, la tracción y la
+permisividad están anticorrelacionadas en la capa de plataforma. **Propiedad candidata de la KB, no
+ley: hace falta un tercer plano para sostenerla.**
+
 ## 2026-12-03 — vigesimosegunda pasada (plano de la franja: el censo son 13 repos, el mejor activo es un corpus de fixtures y el más estrellado del vertical es OSL-3.0)
 
 ### El censo completo del plano, por licencia

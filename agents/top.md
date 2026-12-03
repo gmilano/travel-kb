@@ -1892,3 +1892,94 @@ solucionador de uno no sirve para el otro.
    el conjunto MIT/Apache/BSD sobre el que Globant construye**, y es el primer OSL-3.0 que esta KB
    registra. Es exactamente el mismo patrón que la pasada 21 encontró en el plano del tributo: lo
    que tiene tracción está fuera de alcance, y lo permisivo tiene dos estrellas.
+
+## Dato anticipado de carga — el plano de lo que hay que contarle al Estado antes de volar (2026-12-03, pasada 23)
+
+**El plano.** Quién tiene el deber de declarar *qué va dentro del avión* y *a quién pertenece*, antes
+de que el avión cargue o aterrice. No es el plano de la franja (pasada 22, el derecho a aterrizar) ni
+el del equipaje (ya cubierto): es el **dato de carga transmitido a una autoridad**, y su artefacto es
+la guía aérea más el manifiesto.
+
+**Censo anclado hecho ANTES de buscar en la web**, para no revender terreno ya ocupado. Virgen de
+verdad: `ONE Record` **0**, `ICS2` **0**, `ACAS` **0**, `AWB`/`air waybill` **0**, `CargoXML` **0**,
+`PLACI` **0**, `manifiesto de carga` **0**, `e-AWB` **0**. **Y se declara lo que NO era virgen en vez
+de revenderlo:** `equipaje` 99 con 14 cabeceras, `crucero` 49 con 12, `accesibilidad` 63 con 12 y
+`wheelchair` 23 (el plano de accesibilidad **ya está tomado**), `EU 261` **27** con la Receta 10 ya
+escrita (el plano de compensación al pasajero **ya está tomado**), `EASA` 45 — todas del plano de
+tripulación (FTL), no de aeronavegabilidad.
+
+⚠️ **Dos trampas del censo, documentadas porque casi me cuestan la pasada.** (1) Busqué
+`denied boarding` 0, `sobreventa` 0, `embarque denegado` 0 y concluí que la compensación al pasajero
+estaba virgen — **y está tomada desde hace pasadas**: la KB la escribe «EU261». *Un sinónimo que la KB
+no usa mide cero y no prueba nada.* (2) `overbooking` daba 6 y las seis son **revenue management**
+(`overbooking_limit()`, EMSR, newsvendor): el término existe como palanca de venta de la aerolínea, no
+como derecho del pasajero. Misma clase de ruido que el `tenan`→«multi-tenant» de retail.
+
+### El hallazgo principal, y **refina** la regla de retail en vez de confirmarla
+
+Retail dejó esta sub-predicción: *el código aparece donde la obligación exige un artefacto escrito,
+porque un documento obligatorio se automatiza.* Aquí el artefacto obligatorio existe, está fechado y
+es federal — **y el código abierto no lo toca**. Medido:
+
+| Mensaje | ¿A quién va? | Repos abiertos medidos | Veredicto |
+|---|---|---|---|
+| Guía aérea / casa (XFWB, XFZB) | De privado a privado (forwarder ↔ aerolínea) | **4 con licencia, 3 de ellos vivos este mes** | Implementado y mantenido |
+| ONE Record (ontología y API) | De privado a privado | **1 estándar MIT 147★ + 6 librerías** | Implementado |
+| Declaración ACAS (EE. UU.) | **Del privado al Estado** | **0** | Nadie |
+| Declaración ICS2 / ENS (UE) | **Del privado al Estado** | **0** | Nadie |
+| Manifiesto aéreo VUCEM (México) | **Del privado al Estado** | **0** | Nadie |
+
+⇒ **La regla no es «artefacto obligatorio ⇒ código». Es «artefacto obligatorio ENTRE PRIVADOS ⇒
+código».** Cuando el destinatario es el Estado, el canal es cerrado y acreditado, y la obligación —
+aun siendo escrita, fechada y sancionable — **no produce ni un repo**. Tercer plano de esta KB que
+llega a la misma frontera por otro camino.
+
+### Lo que sí hay: los agentes y librerías reales del plano
+
+Ninguno es un «agente AI». Se publican como lo que son — librerías de conversión y validación — para
+no inflar la tabla: **el plano no tiene agentes, tiene traductores de formato.**
+
+| Nombre | Repo | Licencia (medida) | ★ | Último commit | Qué hace, medido |
+|---|---|---|---|---|---|
+| one-record-converter | [`riege/one-record-converter`](https://github.com/riege/one-record-converter) | **UPL-1.0** (`main/LICENSE.md`, 1.873 B, sha256 `a217930c3503`) | 13 | **2026-11-27** | Convierte Cargo-XML **XFWB3** (guía máster) y **XFZB3** (guía casa) a ONE Record. 35 ficheros. Trae `ValidationResult`/`ValidationMessage` y un fixture de desajuste pieza/bulto: **valida, no sólo traduce** |
+| cargoxml-jaxb | [`riege/cargoxml-jaxb`](https://github.com/riege/cargoxml-jaxb) | **UPL-1.0** (`main/LICENSE`, 1.873 B, sha256 `a217930c3503` — **los mismos bytes**) | 2 | 2026-11-24 | Clases JAXB generadas para mensajes Cargo-XML. 17 ficheros. **0 ficheros `.xsd`** (grep negativo) |
+| ONE-Record (el estándar) | [`IATA-Cargo/ONE-Record`](https://github.com/IATA-Cargo/ONE-Record) | **MIT** (`master/LICENSE`, 1.067 B, sha256 `ab47bc573d9e`, «Copyright (c) 2025 IATA-Cargo») | **147** | — (`pushed_at` 2026-11-23) | Ontología de carga, ontología de API y listas de códigos. **El estándar mismo es MIT** |
+| one-record (SDK PHP) | [`lambda-twelve/one-record`](https://github.com/lambda-twelve/one-record) | **Apache-2.0** (`LICENSE` 11.357 B, sha256 `c71d239df917`, con APPENDIX; **+ `NOTICE` 1.117 B `0928897b53c4`**) | 1 | 2026-10-07 | Cliente **y** servidor para API 2.2.0/2.3.0. 503 ficheros. Vocabulario generado desde las ontologías IATA **anotando el commit exacto de origen en cada fichero** |
+| one-record-server-java | [`IATA-Cargo/one-record-server-java`](https://github.com/IATA-Cargo/one-record-server-java) | **MIT** (1.067 B, sha256 `1c9e1fa78bb3`, «Copyright (c) 2020») | 20 | — (`pushed_at` 2024-05-17) | Sandbox de API, **archivado**; su propio README remite a NE:ONE para desplegar |
+| awesome-one-record | [`ddoeppner/awesome-one-record`](https://github.com/ddoeppner/awesome-one-record) | **CC0-1.0** (7.048 B, sha256 `a2010f343487`) | 12 | — (`pushed_at` 2025-03-11) | Índice de recursos. **Es documentación, no código** |
+
+### ★★★ El artefacto más valioso de la pasada: el fixture ACAS, y lo que le falta
+
+`riege/one-record-converter` trae
+`src/test/resources/888-11111111_XFWB_ACAS_US.xml`: **14.910 B**, el **único** artefacto abierto medido
+en todo el plano que conecta el mensaje comercial con el régimen regulatorio estadounidense. Y hay que
+leerlo, no celebrarlo:
+
+- La cadena literal **`ACAS` aparece 0 veces dentro del fichero** (grep negativo). La conciencia ACAS
+  está **en el nombre del fichero**, no en el contenido.
+- Contiene **6** `DirectTelephoneCommunication` con `CompleteNumber`.
+- Contiene **0** elementos de email (`email`, `URIID`, `URICommunication`: cero).
+
+**Y eso es exactamente el hueco:** la regla interina final del **2025-11-21** convirtió el **email del
+consignatario en elemento OBLIGATORIO**. El único fixture ACAS del open source lleva teléfonos y
+**ningún email**, es decir **es anterior en sustancia a la regla vigente**. ⚠️ **Honestidad de método:
+el clon es `--depth 1`, así que NO pude datar cuándo se añadió el fixture** — la fecha que da
+`git log` sobre ese path es el commit somero, no su autoría real. Se afirma lo que el contenido dice,
+no cuándo se escribió.
+
+### El NOTICE que resolvió lo que la red no pudo — y es una lección de instrumento
+
+Retail dejó la lección 11: *leer `NOTICE`, porque puede esconder un término vinculante* (allí, un
+consentimiento de telemetría). Aquí `NOTICE` hizo **lo contrario y más útil**: el de
+`lambda-twelve/one-record` **documenta la licencia de un repo que mi red no puede alcanzar**. Dice,
+textual, que **NE:ONE** (`git.openlogisticsfoundation.org/wg-digitalaircargo/ne-one`) está
+«licensed under the **Open Logistics Foundation License 1.3**», que se usa **sólo como oráculo de
+comparación** en las pruebas de interoperabilidad y que **no se incluye código de NE:ONE**.
+
+⇒ **`NOTICE` no es sólo donde se esconden obligaciones: es donde se declara la procedencia.** Un
+`NOTICE` aguas abajo puede darte la licencia de un artefacto aguas arriba que no podés leer.
+**Extensión de la lección 11 de retail, no su repetición.**
+
+⚠️ **Lo que esto NO autoriza a decir:** la licencia OLFL 1.3 **no fue leída** (ver límites de
+sourcing). Se registra como *declarada por un tercero aguas abajo*, **sin bytes ni sha**, y **fuera**
+del conjunto MIT/Apache/BSD. **No empaquetar NE:ONE en un entregable sin leer su licencia.**
