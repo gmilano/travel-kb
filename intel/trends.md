@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -1867,3 +1867,164 @@ capacidad**. Un repo sin issues cerrados de este tipo no ha demostrado que la ca
 funcione; ha demostrado que **nadie la ha ejercido contra el mundo real**. Y en este plano «el
 mundo real» son 581 certificados de 112 países de los que **~1% no parsea** por el camino
 primario.
+
+## 69. La obligación no recluta al desarrollador; la fragmentación sí. Y el portal público la ahuyenta
+
+Retail pasada 23 estableció que una **prohibición** no produce artefacto y por tanto no produce
+código, mientras que un deber que **exige un documento** se automatiza. Este plano es el caso
+límite favorable —el deber de cobrar y remitir un tributo de pernoctación produce una declaración
+periódica obligatoria, con vencimiento y sanción, en las cuatro regiones— y **la predicción se
+cumple sólo a medias**, lo que obliga a añadirle una condición.
+
+Medido: donde hay **muchas** autoridades sin ventanilla común, la capa abierta se formó
+—Italia, con ~1.409 comuni según una fuente sectorial sin confirmar, tiene protocolo XML y una
+docena de herramientas de envío; Alemania, que pasó de 42 a **59** ciudades con tributo entre 2025
+y 2026 según el Steuerzahlerbund, recibió un dataset de 351 localidades—. Donde el Estado
+construyó **un** portal, no se formó: Escocia tiene `visitorlevy.scot` para todos los councils y
+**el único artefacto abierto es el prototipo de la propia Welsh Revenue Authority, MIT, 0★, y
+archivado**.
+
+**El mecanismo, enunciado para que se pueda matar:** el artefacto obligatorio recluta a un
+desarrollador **sólo cuando el número de autoridades distintas supera lo que una ventanilla puede
+servir**. Un portal único **absorbe** la integración y la capa abierta no nace. **Falsador:** que
+aparezca una librería abierta del levy escocés o galés mientras el portal nacional siga en pie. No
+cuenta como falsador un plugin comercial de PMS: ya existe, y es la forma que el mercado eligió.
+
+## 70. El portal público es el quinto tipo de barrera, y es el único que no cierra el mercado sino que lo mueve
+
+Al catálogo de la flota —acreditación, incorporación o nacionalidad, certificación o lista de
+dispositivos aprobados, y el incumbente a honorario contingente— este plano añade **el portal
+público gratuito**. Es distinto de los otros cuatro en una propiedad decisiva: **no se le puede
+quitar el nivel de entrada con software**, porque no cobra nada.
+
+Pero no cierra el mercado: lo **desplaza**. El portal resuelve el tramo alojador→autoridad
+**dentro de una jurisdicción** y deja intactos los dos problemas que de verdad cuestan: el
+operador con propiedades en **muchas** jurisdicciones enfrenta ahora **N portales**, y **decidir
+qué cifra declarar sigue siendo suyo**. El portal recibe el número; no lo calcula ni lo defiende
+ante una inspección. **Lo vendible no es el envío: es la agregación y la prueba.**
+
+## 71. La primera obligación de cumplimiento que esta flota mide que PAGA al obligado por cumplirla
+
+El esquema de Edimburgo **le devuelve al alojador el 2 % de lo recaudado**, y VisitScotland lista
+otros esquemas escoceses al **1,5 % o 2 %**. Es el primer caso en toda la flota de un deber
+regulatorio con **retención administrativa a favor del obligado**.
+
+Cambia el argumento de venta y le pone techo al precio. El argumento deja de ser «evitá la multa»
+y pasa a ser «cobrá la retención que te corresponde y que hoy no estás calculando». Y el techo es
+aritmético: **una herramienta que cueste más que el 2 % de lo remitido no tiene caso** para el
+alojador pequeño. Conviene medir ese 2 % contra el volumen real del cliente antes de cotizar.
+
+## 72. El tributo se engancha a la fecha de RESERVA, y por eso hay obligaciones ya vencidas hoy
+
+El dato operativo más valioso del plano. En Escocia el levy no se dispara con la estadía sino con
+**la fecha en que se tomó la reserva**, y cada council eligió un disparador distinto: Glasgow
+obliga a aplicar el 5 % a reservas tomadas **desde abril de 2026** para estadías desde
+2027-01-25, y Aberdeen el **7 %** a reservas **desde el 2026-10-01** para estadías desde
+2027-04-01.
+
+**Medido contra el calendario de hoy, 2026-12-03: los dos disparadores ya vencieron.** Un PMS o
+una OTA que no esté aplicando el 7 % de Aberdeen a las reservas de octubre ya está incumpliendo,
+aunque la estadía caiga dentro de cuatro meses. **Eso no es una venta de preparación, es una
+remediación** — el mismo patrón que retail halló cuando el código australiano de abastecimiento
+alcanzó a los acuerdos preexistentes. Y gov.scot atribuye a la reforma de 2026 dos cambios con
+consecuencia directa de software: la declaración **sigue la fecha de la estadía**, y el alojador
+**puede rectificar** lo ya enviado.
+
+## 73. Siete formas de tarifa, y cada una rompe un modelo de datos distinto
+
+La razón técnica por la que las calculadoras no escalan y por la que `Map<Ciudad, Decimal>` está
+mal: **el tributo no tiene una forma, tiene siete**, todas medidas esta pasada en regímenes
+vivos. Porcentaje del precio (Edimburgo 5 %, Aberdeen 7 %, Amsterdam 12,5 % sin IVA). Monto fijo
+por persona y noche con **zonas dentro del mismo municipio** y temporadas (Kurzone I y II en
+Alemania). Monto fijo **por habitación** (Highland, propuesto). **Banda según el precio de la
+habitación** (Kioto desde 2026-03-01, cinco bandas de ¥200 a ¥10.000 por persona y noche). Monto
+único **por estadía** sin importar las noches (Teresópolis, Visitax, Bali). **Según la antelación
+de la reserva** (Venecia: 5 € con 4+ días de anticipación, 10 € sin ella). Y **según el canal de
+venta**.
+
+Más los modificadores transversales: tope de noches —Edimburgo cobra sólo las **primeras cinco**—,
+si cuentan los días de llegada y salida, exenciones por edad con el corte redactado como «el día
+anterior al tercer cumpleaños», exención por discapacidad contra credencial, y la retención del
+alojador. **Un agente de este plano se juzga por cuántas de las siete formas modela, no por si
+suma bien.**
+
+## 74. En LATAM la tarifa depende de quién vendió, y ningún modelo abierto del mundo lo contempla
+
+El hallazgo técnico más distintivo de la región, y va por delante de las otras tres en un sentido
+preciso. En México 2026 varios estados cobran al **canal** una tarifa distinta que al hotel:
+según una guía fiscal sectorial, CDMX aplica **5 % a plataformas frente a 3,5 % a hoteles**, y
+Baja California y Guerrero **5 % a plataformas**; Hidalgo incorporó formalmente a las plataformas
+y Quintana Roo endureció obligaciones.
+
+**Eso convierte la tarifa en función del canal de distribución, no de la jurisdicción.** Los siete
+modelos de datos abiertos que medí —incluido el alemán, que es el mejor— indexan por municipio,
+temporada, zona y edad. **Ninguno tiene un eje de canal.** Un operador mexicano que venda por
+hotel propio y por plataforma necesita **dos tarifas para la misma noche en la misma habitación**,
+y no hay código abierto que lo represente. Fuentes: guías fiscales, **no** boletines oficiales
+estatales; verificar en las leyes de ingresos antes de cotizar.
+
+## 75. Brasil está corriendo ahora mismo una obligación que es puro software y no mueve dinero
+
+La reforma tributaria brasileña sustituye ISS y PIS/Cofins por **IBS y CBS**, y la **LC 214/2025
+equiparó la locación por temporada (menos de 90 días) al servicio de hospedaje**. El punto que
+importa para el plano: **2026 es la fase de prueba, con CBS al 0,9 % e IBS al 0,1 % y sin efecto
+financiero real**.
+
+Es decir: durante todo este año los sistemas brasileños de alojamiento deben **emitir los campos
+del nuevo tributo sin que el dinero se mueva**. Es la obligación más limpiamente *de software* que
+esta KB ha encontrado en cualquier plano: no hay caja que conciliar, sólo emisión correcta — y por
+eso es el momento exacto para intervenir, antes de que las tarifas plenas lleguen. Sobre la carga
+final las fuentes **divergen** (de 5,65–8,65 % hoy a ~15,9–16,7 % según una, ~16–17 % según otra);
+el sector obtuvo una reducción del 40 % en la alícuota **y la ley prohibió que el comprador de
+hospedaje recupere el impuesto pagado**. Publicar como rango con la fuente nombrada.
+
+## 76. No existe una cifra de mercado del tributo de alojamiento, y conviene decirlo en lugar de inventar una
+
+Buscado explícitamente. **No hay ninguna estimación de mercado específica del cumplimiento de
+tributos de alojamiento.** Lo que devuelven las búsquedas son informes de «tax management» y «tax
+compliance software» genéricos cuyas cifras para 2026 van **de ~11 millones de dólares a ~30 mil
+millones** según la firma y la definición: tres órdenes de magnitud de diferencia, con
+definiciones incompatibles entre sí y publicadas por firmas que venden los informes.
+
+**Ninguna de esas cifras se puede usar para dimensionar este plano.** Pasadas 8, 10 y 23 de retail
+llegaron al mismo veredicto sobre porcentajes y tamaños de mercado; **ya es una propiedad estable
+de la inteligencia de cumplimiento de esta flota: dimensionar con el conteo de autoridades y el
+volumen del cliente, nunca con un informe de mercado comprado.** Para este plano el denominador
+honesto es el que sí está medido: **~4.000 ± tributos de administración local en ~30 estados** de
+EE. UU. según el State Tax Research Institute vía Avalara, 59 de 200 ciudades alemanas, y el 2 %
+de retención como techo de precio.
+
+## 77. Una resolución judicial puede borrar el artefacto que una herramienta abierta existe para producir
+
+El riesgo estructural del modelo «el artefacto obligatorio produce código», y aparece medido en
+este plano. `gianpietrocollavini/tassa-soggiorno` es una PWA offline cuya salida principal es **el
+Modello 21**, el conto della gestione de la imposta di soggiorno italiana. Una fuente fiscal
+sectorial sostiene que **el Modello 21 ya no debe presentarse a los Comuni tras la ordenanza de la
+Cassazione n. 1527 del 23 de enero de 2026**, quedando sólo la obligación ante la Agenzia delle
+Entrate.
+
+**Ese punto no está confirmado** —las otras fuentes que encontré no lo mencionan, y hay que
+verificarlo antes de usarlo—. Pero la lección vale igual y es nueva para la flota: **el artefacto
+que justifica una herramienta puede ser abolido por vía judicial, y la herramienta no se
+entera.** El repo registra su último commit el **2026-10-25**, nueve meses después de la fecha de
+esa ordenanza. Consecuencia de diseño: **una herramienta de cumplimiento debe declarar qué norma
+la hace necesaria y comprobar que siga en pie**, exactamente lo que el campo `verifiedOn` del
+dataset alemán hace por cada tarifa.
+
+## 78. El dato de cumplimiento sin cita ni hash del documento que lo fija no es un dato
+
+La regla de diseño que sale de este plano y que la flota debería aplicar a todos. Dos piezas
+independientes resolvieron el mismo problema de fondo —no codificar tarifas, sino **referirse a la
+norma**— y lo hicieron de dos maneras complementarias: `connectis/ricestat` **como consulta**, con
+un criterio `<ImpostaSoggiorno Comune="409052015" />` que pide al servidor **el reglamento** del
+tributo de ese comune por código ISTAT; y `keysethq/kurtaxe-daten` **como dato con procedencia**,
+con la frase literal de la Satzung, el enlace al PDF, su **sha256** y la fecha de verificación por
+cada tarifa y cada exención.
+
+**En una inspección, una tarifa sin la cita y el hash del documento que la fija no se puede
+defender.** Es la misma disciplina que esta KB se impone para medir licencias por bytes, hallada
+en producción y por terceros. Y marca el límite de lo reutilizable: el que lo hizo **como
+consulta** tiene 13★, 8 forks y **ninguna licencia en 159 ficheros**; el que lo hizo **como dato**
+es **CC-BY-4.0 con uso comercial explícito**. Se imita el patrón del primero y se toma el dato del
+segundo.
+

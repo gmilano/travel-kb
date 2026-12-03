@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -10,6 +10,164 @@ updated: 2026-12-02
 > Este archivo sigue **repos de infraestructura y plataforma**. Para agentes y skills ver
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
+
+## 2026-12-03 — vigesimoprimera pasada (plano del tributo de pernoctación: el censo completo son 23 repos, el mejor es un dataset alemán CC-BY y el más estrellado no tiene licencia)
+
+**El censo, no una muestra.** Barrido `in:name` sobre catorce términos en cinco idiomas
+(`soggiorno`, `tourist-tax`, `touristtax`, `lodging-tax`, `occupancy-tax`, `visitor-levy`,
+`city-tax`, `alloggiati`, `hospedajes`, `stay-tax`, `kurtaxe`, `visitax`, `pernottamento`,
+`ricestat`), más el barrido `in:name,description,readme` que descarté por ruido. **Licencias
+leídas del fichero con el emparejador corregido de retail** —`^(licen[cs]e|copying|unlicense|notice)[^/]*$`—
+y último commit tomado de la **rama default** de un clon `--depth 1`, no de `pushed_at`.
+
+### Los permisivos: ocho, y uno vale más que los otros siete juntos
+
+| Repo | Licencia (**fichero leído**) | ★ | Rama | Último commit | Qué es |
+|---|---|---|---|---|---|
+| [`keysethq/kurtaxe-daten`](https://github.com/keysethq/kurtaxe-daten) | **CC-BY-4.0** (18.657 B `9ba9550ad484`) | 0★ | `main` | **2026-12-01** | **351 localidades alemanas** medidas, JSON y CSV, con cita literal de la Satzung, sha256 del PDF y fecha de verificación por tarifa |
+| [`benstaydev/japan-stay-tax`](https://github.com/benstaydev/japan-stay-tax) | **MIT** (1.069 B `4db239105de4`) | 1★ | `main` | **2026-12-02** | 宿泊税 japonés por municipio. **Se movió desde la pasada 20**, que lo registró al 2026-11-03 |
+| [`tmillan123/SES-hospedajes-assistant`](https://github.com/tmillan123/SES-hospedajes-assistant) | **MIT** (1.067 B) | 1★ | `main` | 2026-08-21 | Valida datos de registro de huéspedes y genera el envío a **SES.HOSPEDAJES** (RD 933/2021 español) |
+| [`fracabu/tassa-soggiorno-calculator`](https://github.com/fracabu/tassa-soggiorno-calculator) | **MIT** (1.074 B `2dca8c8d0f29`) | 1★ | `main` | 2025-12-19 | Imposta di soggiorno de Roma, 70 ficheros |
+| [`fracabu/tassa_soggiorno_app`](https://github.com/fracabu/tassa_soggiorno_app) | **MIT** (1.074 B `2dca8c8d0f29`, **bytes idénticos al anterior**) | 1★ | `main` | 2025-12-19 | La misma cuenta, en Streamlit, 6 ficheros |
+| [`zumatt/generatore-schedine-alloggiati-web`](https://github.com/zumatt/generatore-schedine-alloggiati-web) | **MIT** (1.069 B `714b499b936c`) | 1★ | `main` | 2025-04-18 | Genera las *schedine* en txt para el portal de la Questura. **Nada sale del navegador** |
+| [`casazen/backend`](https://github.com/casazen/backend) | **MIT** (1.063 B `be850e8d4cfc`) | 0★ | **`develop`** | **2026-12-02** | Backend de gestión de alojamiento con imposta por comune. 107 MB de árbol |
+| [`dxw/visitor-levy-prototypes`](https://github.com/dxw/visitor-levy-prototypes) | **MIT** (`LICENCE.txt` 1.105 B `6dc768320ae8`) | 0★ | `main` | 2025-09-18 | **ARCHIVADO.** Diseño del levy galés por la Welsh Revenue Authority |
+
+### El copyleft y los sin licencia: donde está la masa y por qué no sirve
+
+| Repo | Licencia (**fichero leído**) | ★ | Último commit | Qué es |
+|---|---|---|---|---|
+| [`connectis/ricestat`](https://github.com/connectis/ricestat) | **NINGUNA** (0 ficheros de licencia en 159) | **13★**, 8 forks | 2026-08-27 | **El protocolo XML** del movimiento turístico: Istat **e imposta di soggiorno** |
+| [`pvilas/hospedajes`](https://github.com/pvilas/hospedajes) | **GPL-3.0** (35.149 B `3972dc9744f6`) | 6★ | 2023-05-12 | Sistema español de información de hospedajes y alquiler de vehículos |
+| [`SergioArc69/invio_schedine-alloggiatiweb`](https://github.com/SergioArc69/invio_schedine-alloggiatiweb) | **GPL-3.0** (35.149 B `3972dc9744f6`, **idéntico al anterior**) | 4★ | 2026-03-31 | Envío de schedine y descarga del recibo |
+| [`darkrei08/cron-alloggiati-web-worker`](https://github.com/darkrei08/cron-alloggiati-web-worker) | **AGPL-3.0** (34.523 B `0d96a4ff68ad`) | 0★ | **2026-12-02**, rama `dev` | Worker Python de recuperación y archivo de recibos |
+| [`marcuson/alloggiatiweb-helpers`](https://github.com/marcuson/alloggiatiweb-helpers) | **GPL-3.0 ALTERADA** (34.887 B `45f905a3ad35`) | 0★ | 2023-10-06 | Helpers. **Documento de licencia modificado**, ver `agents/trending.md` |
+| [`gianpietrocollavini/tassa-soggiorno`](https://github.com/gianpietrocollavini/tassa-soggiorno) | **NINGUNA** (0 en 11 ficheros) | 0★ | 2026-10-25 | PWA offline: registra estadías, calcula, **emite el Modello 21** y el resumen trimestral |
+| [`ettorepuccetti/ricestat-integration`](https://github.com/ettorepuccetti/ricestat-integration) | **NINGUNA** | 0★ | 2024-01-30 | Cliente de ricestat: lee un XML y llama al webservice |
+| [`Timon-max/City-Tax-Checker---Programming-Foundations-Project`](https://github.com/Timon-max/City-Tax-Checker---Programming-Foundations-Project) | **NINGUNA** (0 en 20) | 0★ | **2026-12-02** | Proyecto de curso: cruza el listado del PMS contra las fichas. **La tarifa de 4,20 CHF está marcada como supuesto a confirmar por el propio autor** |
+| [`craftdesignweb/swiss-tourist-tax`](https://github.com/craftdesignweb/swiss-tourist-tax) | **NINGUNA** | 0★ | 2026-10-14 | Tasa suiza, 25 ficheros |
+| [`rudrakashsinghsolanki1931-cmdi/Tourist-Tax`](https://github.com/rudrakashsinghsolanki1931-cmdi/Tourist-Tax) | **NINGUNA** | 0★ | 2026-04-11 | «Auto-collects tourist tax per night for municipal governments», 10 ficheros |
+| [`nicolapiccolboni/verona-tassa-soggiorno`](https://github.com/nicolapiccolboni/verona-tassa-soggiorno) | **NINGUNA** | 0★ | 2026-01-24 | Verona. **2 ficheros** |
+| [`MicheleCoppola17/TouristTaxManager`](https://github.com/MicheleCoppola17/TouristTaxManager) | **NINGUNA** | 0★ | 2026-01-21 | 22 ficheros |
+| [`2scocx/TouristTaxVenice`](https://github.com/2scocx/TouristTaxVenice) | **NINGUNA** | 0★ | 2024-04-18 | Calcula la tasa de un alojamiento concreto en Venecia |
+| [`Kenneth-Rakentine/30_Night_Occupancy_Tax_Calculator`](https://github.com/Kenneth-Rakentine/30_Night_Occupancy_Tax_Calculator) | **NINGUNA** (3 ficheros) | 0★ | 2026-02-12 | **El único repo de NA del plano**: elegibilidad de la exención de 30 noches parseando el folio |
+| [`AOP90/canton-lodging-tax-redesign`](https://github.com/AOP90/canton-lodging-tax-redesign) | **NINGUNA** (**1 fichero**) | 0★ | 2026-10-26 | — |
+| [`csabasidor/occupancy_tax_payers_identifier`](https://github.com/csabasidor/occupancy_tax_payers_identifier) | **NINGUNA** | 1★ | pushed 2019-10-14 | **Del lado de la autoridad**: scripts Python y pgsql para detectar alojadores no declarados |
+
+**Lectura de las dos tablas juntas: 23 repos vivos, 8 permisivos, y el techo de estrellas de todo
+el plano es 13★ — que es justamente el que no tiene licencia.** La masa de forks (8, todos sobre
+`ricestat`) está sobre el único artefacto que no se puede reutilizar legalmente.
+
+### ★★★ El artefacto de la pasada: alguien construyó el dataset que la flota venía declarando imposible
+
+`keysethq/kurtaxe-daten` resuelve el problema duro del plano, y lo resuelve con **exactamente la
+disciplina que esta KB predica**. Medido, no citado:
+
+- **351 localidades** en `v1/orte.json` (el README dice «más de 340»; el conteo real es 351).
+- Campos por localidad: `slug`, `name`, `ags` (clave oficial del municipio), `state`, `district`,
+  `sources`, `levy`, `lodgingTax`, `registration`, `checked`, `url`, `calculation`.
+- **`sources` es un mapa de documentos tipados**, y cada uno trae `title`, `url`,
+  `kind` (`municipality` / `gazette` / `federal`), `inForce`, **`sha256`**, `verifiedOn` y
+  `changedOn`. Binz tiene **seis**: la Satzung consolidada, tres Änderungssatzungen del boletín
+  oficial, la lista federal de la Bundesnetzagentur y la Fremdenverkehrsabgabe.
+- **Cada tarifa y cada exención llevan la frase literal de la Satzung** en un campo `quote`:
+  «Die Kurabgabe beträgt pro kurabgabepflichtiger Person und Aufenthaltstag: 3,40 EUR», y la
+  exención de menores «Kinder bis zur Vollendung des 3. Lebensjahres (3. Geburtstag - 1 Tag)».
+- **`calculation`** es la reducción ejecutable de esa prosa: `countsDepartureDay`, `maxDays`,
+  `maxPerStay`, `childLimits`, periodos con rangos `MM-DD` y montos **en céntimos**.
+- **`aenderungen.json` trae 24 cambios YA DECIDIDOS con fecha futura**, con `before`/`after` en
+  céntimos y la cita del boletín: p. ej. Bad Bocklet 280→290 céntimos **desde 2027-01-01** por la
+  Verordnung bávara del **2026-09-03** (Bayerisches GVBl. 18/2026, p. 593).
+- El `v1/orte.csv` baja al grano operativo: una fila **por localidad Y temporada**, con
+  `bezirk` (Kurzone I / Kurzone II), `zeitraeume`, `erwachsene_eur`, bandas de edad
+  (`0-11: 0.00; 12-17: 1.31`), `an_und_abreisetag_zaehlen`, `hoechstens`, `gilt_ab` y
+  `geprueft_am`.
+- **Es un espejo diario** de `keyset.cloud/kurtaxe/v1/` por GitHub Action que **commitea sólo si
+  algo cambió**, así que el historial de git **es** el registro de cambios normativos.
+- Sin clave, sin registro, **CORS para cualquier origen**, servible por jsDelivr.
+- **CC-BY-4.0, comercial permitido**, atribución «Keyset, keyset.cloud/kurtaxe».
+
+**Esto refuta localmente la regla de la pasada 8 de retail** («sin dataset público no hay nada que
+envolver»): aquí el dataset público **no existía y alguien lo fabricó**, documento por documento,
+con hash. **Para Globant es la pieza de partida más valiosa de cualquier plano de cumplimiento de
+esta KB** — y cubre **un** país.
+
+### El protocolo que ya resolvió el problema hace diez años, y no se puede usar
+
+`connectis/ricestat` nació del proyecto **UPI Toscana** para unificar el intercambio del
+movimiento turístico con Questura, Istat y Comuni. Lo medido en el repo:
+
+- **`webci.xsd`, 41.586 B**, con tipos `ImpostaSoggiornoType`, `ValoreImpostaUnitaria` y
+  `CodiceImpostaSoggiorno`.
+- Las especificaciones de **AlloggiatiWeb** son «la ossatura» de la que parte, y las
+  codificaciones de naciones y comuni son las de AlloggiatiWeb.
+- **El primitivo que nadie más tiene:** `esempio_lettura_regolamento_imposta` contiene una
+  consulta cuyo criterio es `<ImpostaSoggiorno Comune="409052015" />` — es decir, **se le pide al
+  servidor EL REGLAMENTO del tributo de un comune**, indexado por código ISTAT de nueve cifras.
+  Nadie codifica 8.000 tarifas: **se pregunta por la norma.**
+- Y modela la **tardanza**: el `CriterioEventiType` documenta que la respuesta trae la fecha en
+  que cada declaración mensual fue registrada, «che è ciò che distingue una dichiarazione
+  tempestiva da una tardiva».
+- «Il protocollo è in esercizio da oltre dieci anni.»
+
+**Dos razones por las que, pese a todo eso, no es una dependencia:** no tiene **ninguna
+licencia** —nada en 159 ficheros— y su propio README **declara obsoleto el material del repo** y
+manda la documentación viva a un portal (`ws.unicom.uno`). **El formato de cable del plano existe,
+está tipado, lleva diez años en producción, y está fuera de alcance legal.**
+
+### La capa horizontal, que sí es usable
+
+[`invopop/gobl`](https://github.com/invopop/gobl) — **Apache-2.0** (`LICENSE` 11.357 B
+`c71d239df917`), **323★**, 92 forks, commit en `main` **2026-12-02** — es la librería de
+documentos fiscales (GOBL, Go Business Language) con modelo de impuestos por jurisdicción. **No
+sabe nada de pernoctaciones**, igual que en la pasada 10 los motores de precio horizontales no
+sabían de viajes. Es el sustrato correcto para **emitir** el comprobante con la línea de tributo;
+no resuelve **qué** tributo.
+
+**Y su `NOTICE` (1.130 B `27d6d5d23524`) es el contraejemplo limpio del modo 11 de retail:** sólo
+atribución y lista de componentes de terceros, **sin un solo término vinculante**. Retail halló un
+consentimiento de telemetría escondido en un `NOTICE`; aquí el `NOTICE` hace exactamente lo que
+debe. **La regla «barrer siempre el NOTICE» queda confirmada con los dos signos.**
+
+### Controles de bytes de la pasada
+
+**Siete ficheros MIT, cinco tamaños, seis hashes.** La calibración más fina que ha hecho esta KB:
+
+| Bytes | sha256 | Repo | Titular |
+|---|---|---|---|
+| 1.063 | `be850e8d4cfc` | `casazen/backend` | — |
+| 1.067 | — | `tmillan123/SES-hospedajes-assistant` | `2026 tmillan123` |
+| **1.069** | `4db239105de4` | `benstaydev/japan-stay-tax` | `2026 Ben Stay Dev` |
+| **1.069** | `714b499b936c` | `zumatt/generatore-schedine-alloggiati-web` | `2025 Matteo Subet` |
+| 1.074 | `2dca8c8d0f29` | `fracabu/tassa-soggiorno-calculator` | `2025 Francesco Capurso` |
+| 1.074 | `2dca8c8d0f29` | `fracabu/tassa_soggiorno_app` | `2025 Francesco Capurso` |
+| 1.105 | `6dc768320ae8` | `dxw/visitor-levy-prototypes` | `2014 Crown Copyright (GDS)` |
+
+**Las dos filas de 1.069 B son la prueba más limpia que esta flota va a conseguir de que el tamaño
+no identifica una concesión:** el `diff` entre ambas es **una sola línea**, la del titular, y
+coincide en longitud por casualidad —«2026 Ben Stay Dev» y «2025 Matteo Subet» miden lo mismo—.
+Y las dos filas de 1.074 B son **bytes idénticos en dos repos distintos**, lo que valida el método
+por el otro lado. **Hash o nada**, quinta pasada consecutiva.
+
+**La cadena AGPL gana un cuarto eslabón, y es una identidad entre industrias.** El `LICENSE` de
+`darkrei08/cron-alloggiati-web-worker` mide **34.523 B** `0d96a4ff68ad` y es **byte-idéntico** al
+AGPL-3.0 que la KB de automotive registró en `OCA/fleet`. Contra `liketrek/TREK` (34.522 B
+`4df3c306ddda`, registrado por la pasada 20 de esta misma KB) hay **un byte y un hash distinto**.
+Cuatro ficheros AGPL-3.0, tres tamaños en un rango de 263 B, **y dos de ellos idénticos a través
+de dos industrias, alcanzados por separado.**
+
+**GPL-3.0:** 35.149 B `3972dc9744f6` **repetido exacto** en un repo italiano de la Questura y en
+un sistema español de hospedajes —dos repos sin relación, mismos bytes— frente a los 34.887 B
+`45f905a3ad35` del documento alterado.
+
+### Ruido de instrumento: `soggiorno` es un homógrafo, y arruina el conteo
+
+**`soggiorno` significa «estadía» en *imposta di soggiorno* y «residencia» en *permesso di
+soggiorno*.** De los diez primeros resultados de `soggiorno in:name`, **cuatro son herramientas
+de permiso de residencia** y no tienen nada que ver con el tributo. Misma clase de defecto que el
+`tenan` → «multi-tenant» de retail y el PLU dentro de «plugin»: **anclar las dos mitades del
+término y no fiarse del conteo crudo.** Con el ruido descontado, el plano es más virgen de lo que
+el barrido sugiere.
 
 ## 2026-12-02 — vigésima pasada (plano del ancla de confianza: el ecosistema rico está del lado doméstico y el hueco está del lado internacional)
 

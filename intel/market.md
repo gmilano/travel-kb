@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -1133,6 +1133,63 @@ normalizado y la procedencia del ancla registrada en cada decisión**. El difere
 no es leer el chip —eso lo hace un repo de 869★ gratis— es **sostener el ancla y poder mostrar
 contra qué CSCA, de qué fecha, se verificó cada pasaporte.** Ver `compose/patterns.md`,
 Receta 60.
+#### Añadido 2026-12-03 (pasada 21) — el tributo de pernoctación: la región con más autoridades del mundo y cero oferta abierta
+
+**La cifra que ordena la región, y viene con su propia advertencia.** El State Tax Research
+Institute, citado por Avalara, estima **~4.000 ± tributos de alojamiento de administración local
+en ~30 estados**, y la propia fuente dice que **no es un conteo preciso**. Avalara añade dos
+matices que cambian el problema de naturaleza: la administración local suele recaer en
+**organismos de turismo y no en recaudadores**, y **el Comptroller de Texas ha declarado que no
+existe un listado completo de tarifas locales de su propio estado**.
+
+**No confundir tres cifras distintas que circulan juntas:** «miles de jurisdicciones únicas de
+occupancy tax» (Avalara), **~4.000** tributos de alojamiento de administración local (STRI), y
+**12.000+** jurisdicciones de sales and use tax (Avalara) — **esta última mide otra cosa** y no
+sirve para dimensionar este plano.
+
+**La oferta abierta, medida: tres repos y ninguno utilizable.**
+
+| Repo | Licencia | ★ | Ficheros | Qué es |
+|---|---|---|---|---|
+| `Kenneth-Rakentine/30_Night_Occupancy_Tax_Calculator` | **ninguna** | 0★ | **3** | Elegibilidad de la exención de 30 noches parseando el folio |
+| `csabasidor/occupancy_tax_payers_identifier` | **ninguna** | 1★ | — | **Del lado de la autoridad**: detectar alojadores no declarados |
+| `AOP90/canton-lodging-tax-redesign` | **ninguna** | 0★ | **1** | — |
+
+**Cero repos permisivos en la región con un orden de magnitud más autoridades que Alemania**, que
+sí tiene un dataset de 351 localidades hecho por una empresa pequeña. **La oferta no sigue al
+tamaño del problema** — es el hallazgo central del plano en esta región.
+
+**Obligaciones con fecha, medidas.**
+
+- **Hawái:** la **Act 96 (2025)** subió el transient accommodations tax estatal del **10,25 % al
+  11 % el 2026-01-01**, con el excedente destinado a resiliencia climática. Afar calcula que, con
+  el 3 % de alojamiento y el 4,712 % de general excise, el visitante paga **~18,7 %** en total.
+  ⚠️ **La parte de cruceros está en disputa en las fuentes**: una reporta que un juez federal
+  rechazó el grueso de las demandas de CLIA y otra que **bloqueó** la porción que grava la tarifa
+  de crucero al 11 %. **No modelar el 11 % sobre crucero como vigente** sin leer la causa.
+- **Toronto:** el MAT subió temporalmente a **8,5 % del 2025-06-01 al 2026-07-31** (By-law
+  1259-2024) y **volvió al 6 % el 2026-08-01** para hoteles y alquileres de corto plazo. **El HST
+  se paga sobre el MAT**, y la mora corre al **1,25 % mensual**. Varios medios vincularon la
+  suba al Mundial 2026; **las páginas de la ciudad no dan ese motivo** y conviene no atribuirlo.
+- **Facilitador de mercado:** los estados siguen nombrando a las plataformas en el texto legal.
+  Casos reportados: Indiana obliga a los marketplaces de alquiler corto a recaudar; la definición
+  ampliada de Illinois **rige desde el 2026-07-01** (boletín FY 2026-33 del DOR). Kansas
+  **excluye** a quien facilita habitaciones de hotel pero **incluye** a quien facilita
+  habitaciones que no son de hotel; California y Nevada **no** aplican sales tax al alojamiento de
+  corto plazo. **La reserva directa en el sitio propio queda fuera de estas reglas**, lo que
+  traslada la obligación al alojador.
+
+**La consecuencia comercial de la región.** La tarifa que cambia a mitad de año y vuelve —Toronto
+en 2026— es precisamente lo que una tabla codificada calcula mal en las dos direcciones: de menos
+mientras sube y **de más** después de bajar. La receta 65 existe por esto: el detector de
+obligación vencida y de **remisión en exceso** es una venta de auditoría con cifra, no de
+preparación.
+
+**Huecos declarados de la región.** No medí el formato de cable de ningún portal municipal
+estadounidense ni canadiense; no busqué las tarifas estado por estado (las leyes de ingresos son
+la fuente, no las guías); y las cifras de Toronto provienen de páginas de la ciudad actualizadas
+en **agosto de 2026**, así que no puedo confirmar si algo cambió desde entonces.
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -2046,6 +2103,70 @@ para ETIAS.
 la CRL** —precisamente lo que `gmrtd` todavía no hace, issue #86 **abierto**— y expone un
 veredicto de autenticación pasiva auditable. Es la pieza que falta en las dos mitades del plano y
 la única región que ya tiene la materia prima publicada. Ver `compose/patterns.md`, Receta 59.
+#### Añadido 2026-12-03 (pasada 21) — el tributo de pernoctación: la única región con ecosistema abierto, y el único Estado que escribió código lo archivó
+
+**Es la región del plano.** Dieciséis de los veintitrés repos vivos del censo son europeos, y
+**ocho de los ocho permisivos** también. La razón medida no es cultural: es **el conteo de
+autoridades sin ventanilla común**. Italia aplicaría el tributo en **~1.409 comuni** según una
+fuente sectorial —**sin confirmar, y el MEF o la Corte dei conti son la fuente que falta**— y
+Alemania pasó de **42 a 59** de 200 ciudades comparadas entre 2025 y 2026 según el
+Steuerzahlerbund (DEHOGA dice «unos 60»).
+
+**Alemania: el mejor artefacto del plano, y cuatro capitales nuevas en un año.** Nuevas en 2026
+según el Steuerzahlerbund: **Kiel, Saarbrücken, Mainz y Stuttgart** —Stuttgart con **3 € por
+persona y noche desde el 2026-07-01**—, más Kassel, Königswinter y Ringsheim; para 2027 se
+anuncian Bielefeld (3 €) y Hürth (2,50 €). Las tarifas van en general del **5 % al 7,5 %** del
+precio (Berlín, Dortmund y Flensburg al 7,5 %), con modelos fijos como Düsseldorf (3 €, menores
+exentos) y escalonados como Hannover (libre hasta 25 € por persona y noche). **Sobre eso,
+[`keysethq/kurtaxe-daten`](https://github.com/keysethq/kurtaxe-daten) (CC-BY-4.0, uso comercial
+explícito) publica 351 localidades con cita literal de la Satzung, sha256 del PDF y fecha de
+verificación por tarifa, y 24 cambios ya decididos a futuro.** Es la pieza de partida más valiosa
+de cualquier plano de cumplimiento de esta KB.
+
+**Italia: el artefacto obligatorio, con su vencimiento y su sanción.** La declaración es **anual,
+al 30 de junio** (la de 2026 cubre el año fiscal 2025), **sólo telemática**, con el modelo
+ministerial del **DM 29 de abril de 2022** por el área reservada de la Agenzia delle Entrate o por
+entratel y fisconline. Alcanza también a las **locaciones breves**. **Sanción del 100 % al 200 %**
+del tributo por omisión, y **hay que declarar incluso con cero presencias**. ⚠️ Una fuente
+sostiene que **el Modello 21 dejó de presentarse a los Comuni tras la ordenanza de la Cassazione
+n. 1527 del 23 de enero de 2026**; **las demás fuentes no lo mencionan y queda sin confirmar** —
+pero es justamente la salida principal de una herramienta abierta del plano (tendencia 77).
+
+**Reino Unido: el Estado construyó el portal y el único código abierto está archivado.**
+`visitorlevy.scot`, operado por el **Improvement Service** con los councils y lanzado —según el
+Improvement Service— en **abril de 2026**, cubre registro, declaración y pago de todos los
+esquemas aprobados. Y el levy **se engancha a la fecha de reserva**:
+
+| Council | Tarifa | Estadías desde | Reservas desde | Estado al 2026-12-03 |
+|---|---|---|---|---|
+| Edinburgh | 5 %, **primeras 5 noches** | **2026-07-24** | — | Vivo. Primer periodo 24-jul a 30-sep-2026; retención del alojador **2 %** |
+| Glasgow | 5 %, estadía completa | 2027-01-25 | **abril de 2026** | **Disparador vencido** |
+| Aberdeen | **7 %**, estadía completa | 2027-04-01 | **2026-10-01** | **Disparador vencido** |
+| Highland | £5 por habitación y noche **propuesto** (£2 hostels y campings) | sin aprobar | — | Cierre de consulta **en disputa**: 2026-11-30 vs 2026-12-10 |
+
+La **Visitor Levy (Amendment) (Scotland) Act 2026** —cuyo nombre exacto varía entre fuentes—
+habilita tarifas fijas además de porcentuales y, según gov.scot, exige que **la declaración siga
+la fecha de la estadía** y permite **rectificar** lo ya enviado. ⚠️ El vencimiento del primer pago
+de Edimburgo (declaración al 31-oct-2026, pago al 13-nov-2026) viene de **una fuente de baja
+autoridad**; la retención del 2 % sí está en el esquema del council.
+
+**El resto de EMEA, con las divergencias a la vista.**
+
+| Jurisdicción | Lo medido | Cautela |
+|---|---|---|
+| **Cataluña** | Duplica desde abril de 2026: **6 €** por persona y noche en 5 estrellas, 2,40 € en 4, 1,20–4 € en el resto. Barcelona suma **+1 € por año hasta 8 € en 2029** | Es un **calendario de tarifas futuras**, no una tarifa |
+| **España (IVA, no tributo turístico)** | El alquiler turístico de corta estancia **paga IVA desde el 2026-12-01**; las fuentes más recientes dicen **10 %** para estadías de hasta 30 noches, y **21 %** al arrendar a empresa que resubarrienda | **El 21 % general fue una propuesta de junio de 2026, no es ley.** Y una fuente condiciona el 10 % a **que el Congreso ratifique el decreto**, lo que **no pude confirmar**. **No conflacionar IVA con tributo de pernoctación** |
+| **Grecia** | La tasa de resiliencia climática sustituyó al impuesto de pernoctación | **Rangos incompatibles entre fuentes**: 1,50–10 € por habitación y noche en una, 2–15 € en invierno y 4–15 € de abril a octubre en otra. **Publicar como disputado** |
+| **Venecia** | Contributo di accesso de **5 € con 4+ días de antelación, 10 € sin ella**, en días seleccionados | Una fuente habla de 60 días (abr–jul) y otra de 72 días aprobados para 2027: **el calendario 2027 no está confirmado** |
+| **Ámsterdam** | **12,5 %** del precio sin IVA en 2026. Y el **IVA de la estancia corta subió del 9 % al 21 % el 2026-01-01** | Las tarifas de 16 % y 20 % para 2027 y después **están discutidas, no adoptadas** |
+| **Portugal** | Taxa municipal turística con reglamentación municipal de 2026 (p. ej. Regulamento n.º 831/2026 del 3 de julio) | **No medí tarifas ni cobertura municipal**: hueco declarado |
+
+**La lectura comercial de la región.** EMEA es el único sitio donde se puede **construir sobre
+algo**: el dataset alemán CC-BY da el esquema, el protocolo italiano da el patrón de «pedir el
+reglamento», y el calendario de obligaciones está fechado. Pero la venta no es el envío —el
+portal escocés lo hace gratis— sino **la agregación entre jurisdicciones y la prueba de con qué
+norma se calculó cada noche** (recetas 63 y 64).
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -2816,6 +2937,60 @@ pasajeros de veinte emisores, un servicio de autenticación pasiva con ancla pro
 que dé `VÁLIDO / INVÁLIDO / INDETERMINADO` **con INDETERMINADO como salida de primera clase**
 cuando el CSCA del emisor no está en la lista — que es el caso normal, no la excepción, para
 media Asia. Ver `compose/patterns.md`, Receta 61.
+#### Añadido 2026-12-03 (pasada 21) — el tributo de pernoctación: la región que más autoridades sumó en 2026, con un (1) repo
+
+**La asimetría más aguda del plano.** Japón incorporó municipios al tributo de alojamiento a lo
+largo de todo 2026, y la oferta abierta de la región entera es **un repo, de un autor, con 1★**.
+
+**Japón, con las fechas medidas.** La reforma de **Kioto rige desde el 2026-03-01**: cinco bandas
+según el precio de la habitación, de **¥200** por debajo de ¥6.000 hasta **¥10.000** para
+habitaciones de ¥100.000 o más, **por persona y noche** —la banda alta es por persona, no por
+habitación, y **la edad no exime automáticamente**—. La ciudad proyecta unos **¥12.600 millones
+anuales**. Y es sólo una de las altas del año: **Sendai desde el 2026-01-13** (¥0–300), un lote de
+municipios de **Hokkaidō desde el 2026-04-01** (Sapporo, Otaru, Hakodate), la **prefectura de
+Hiroshima desde el 2026-04-01**, **Kumamoto en julio de 2026** (¥200 por persona y noche) y
+**Hakuba en junio de 2026**. Aparte, el impuesto de salida habría pasado de ¥1.000 a **¥3.000
+desde el 2026-07-01**, cobrado dentro del billete.
+
+⚠️ **Todo lo anterior proviene de guías y blogs de viaje, no de páginas oficiales.** Las bandas de
+Kioto son consistentes entre fuentes; la fecha y el monto del impuesto de salida, de una sola
+fuente. **Verificar contra Kioto y la Japan Tourism Agency antes de cotizar.**
+
+**La oferta de la región, completa.**
+
+| Repo | Licencia (**leída**) | ★ | Rama | Último commit | Qué es |
+|---|---|---|---|---|---|
+| [`benstaydev/japan-stay-tax`](https://github.com/benstaydev/japan-stay-tax) | **MIT** (1.069 B `4db239105de4`) | 1★ | `main` | **2026-12-02** | 宿泊税 por municipio y banda de precio: Tokio, Osaka, Kioto, Niseko y 20+ |
+
+**Una fila. Es el censo entero de APAC.** Y se movió: la pasada 20 de esta KB lo registró con
+commit al 2026-11-03; hoy está al **2026-12-02**, con `pushed_at` al 2026-12-01 — **el commit de
+la rama default es POSTERIOR al push**, por la zona horaria japonesa (+09:00). Detalle menor que
+conviene no leer como incoherencia.
+
+**Bali, donde el dato interesante es el cumplimiento y no la tarifa.** El levy al visitante
+extranjero sigue en **IDR 150.000** por visita desde febrero de 2024; la suba a IDR 300.000 **se
+discutió a nivel de gobierno y no se promulgó**. Lo medido que importa: el cumplimiento llegó al
+**43 % entre enero y agosto de 2026**, desde el 35,4 % del mismo periodo del año anterior, y desde
+finales de agosto de 2026 **todos los vuelos internacionales hacia Bali anuncian el levy**. Las
+fuentes coinciden en que **no hay multa ni detención por impago**, y que la provincia declaró que
+avanzaría despacio en lugar de añadir sanciones.
+
+**Un tributo con 43 % de cumplimiento y sin sanción no es un problema de software del alojador: es
+un problema de cobro del Estado.** Conviene no venderlo como obligación de cumplimiento, porque
+no lo es todavía.
+
+**Huecos declarados de la región, y son grandes.** **Corea, Vietnam, Tailandia y Nueva Zelanda no
+fueron medidos**: la consulta regional devolvió únicamente material de Bali, así que la tasa
+tailandesa de 300 baht, el IVL neozelandés y cualquier régimen coreano o vietnamita quedan **sin
+cubrir por mí**, no declarados inexistentes. Tampoco busqué si algún portal municipal japonés
+publica esquema de envío.
+
+**La lectura comercial de la región.** APAC es donde la demanda crece más rápido y la oferta es
+una sola pieza de 1★: un operador con presencia en Kioto, Sapporo, Hiroshima y Kumamoto necesita
+hoy cuatro regímenes nuevos de 2026 y **no hay nada permisivo que los modele salvo ese repo**.
+Es el mejor argumento de la región y conviene decirlo con el 1★ delante: **es un punto de partida,
+no una dependencia de producción.**
+
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -3661,6 +3836,68 @@ lists* publicadas, fecharlas y servirlas— que hoy no existe para nadie y que e
 materia prima. **Advertencia de alcance que va en el SOW: agregar y servir anclas no convierte a
 nadie en autoridad de certificación ni en participante del PKD; se consume lectura pública y se
 publica un espejo fechado.** Ver `compose/patterns.md`, Receta 62.
+#### Añadido 2026-12-03 (pasada 21) — el tributo de pernoctación: cero repos, y a la vez el rasgo técnico que ningún modelo abierto del mundo contempla
+
+**La oferta: cero.** Barrido `in:name` en cinco idiomas, incluidos `visitax` y `hospedajes`.
+**Ningún repositorio del plano en la región.** Lo único que apareció bajo `visitax` fue
+`FionaBerner/visitax-guide`, que es **información para viajeros, no código**. Séptima vez que esta
+KB mide cero oferta en LATAM en un plano de cumplimiento.
+
+**Y aun así LATAM va por delante en una cosa concreta: la tarifa depende de quién vendió.** En
+México 2026, según una guía fiscal sectorial, varios estados cobran al canal una tarifa distinta
+que al hotel:
+
+| Jurisdicción | Hotel | Plataforma | Nota |
+|---|---|---|---|
+| Ciudad de México | **3,5 %** | **5 %** | La misma noche, dos tarifas según el canal |
+| Baja California | — | **5 %** | Reportada sólo la de plataformas |
+| Guerrero | — | **5 %** | Reportada sólo la de plataformas |
+| Hidalgo | — | — | **Incorporó formalmente a las plataformas** en 2026 |
+| Quintana Roo | — | — | **Endureció obligaciones** en 2026 |
+
+**Eso convierte la tarifa en función del canal de distribución, y ningún modelo de datos abierto
+del plano —incluido el alemán, que es el mejor— tiene un eje de canal.** Todos indexan por
+municipio, temporada, zona y edad. Un operador mexicano que venda por web propia y por plataforma
+necesita **dos tarifas para la misma habitación en la misma noche**. Es el hueco de modelado más
+específico que esta pasada encontró, y está en LATAM (tendencia 74).
+
+⚠️ **Todas las tarifas de arriba vienen de guías fiscales, no de boletines oficiales estatales.**
+La fuente correcta son las **leyes de ingresos estatales** publicadas en los periódicos
+oficiales. **Verificar antes de cotizar.**
+
+**Lo demás que está medido en la región.**
+
+- **Visitax de Quintana Roo:** monto **por estadía**, no por noche, y **las fuentes no coinciden
+  en el valor para 2026**: 285 MXN (varias, que dicen que el estado confirmó que no subía), 293
+  MXN (una, «vigente desde el 2026-02-01»), 283 MXN y 300 MXN en otras. **La tarifa se fija en
+  UMA**, así que el valor en pesos se mueve con esa unidad. Pagan los turistas extranjeros;
+  mexicanos y residentes están exentos. **Publicar como rango con la fuente, nunca una cifra
+  sola.** El ISH estatal (3 % sobre la habitación, más un derecho ambiental en algunos casos) es
+  **otro tributo** y no debe sumarse al Visitax como si fuera uno.
+- **Brasil, y es la ventana de la región:** la reforma sustituye ISS y PIS/Cofins por **IBS y
+  CBS**, y la **LC 214/2025** equiparó la locación por temporada de menos de 90 días al servicio
+  de hospedaje. **2026 es la fase de prueba: CBS al 0,9 % e IBS al 0,1 %, sin efecto financiero
+  real.** O sea: hay que **emitir los campos del nuevo tributo sin que el dinero se mueva**, que
+  es la obligación más limpiamente de software de todo el plano, y por eso el momento de
+  intervenir. Sobre la carga final las fuentes **divergen**: de 5,65–8,65 % hoy a ~15,9–16,7 %
+  según una y ~16–17 % según otra; el sector logró una **reducción del 40 %** en la alícuota y
+  **la ley prohibió que el comprador de hospedaje recupere el impuesto pagado**.
+- **Tasas municipales brasileñas, dadas:** **Teresópolis (RJ)** creó una Taxa de Turismo que se
+  cobra **desde 2026**, con **valor único por hospedaje, independiente de la cantidad de noches**;
+  **Armação dos Búzios (RJ)** cobra por persona (~R$ 14,80); **Fernando de Noronha (PE)** tiene la
+  Taxa de Preservação Ambiental con valor diario progresivo.
+
+**Huecos declarados, y hay que decirlos como huecos y no como inactividad.** **Argentina y
+Colombia: buscados explícitamente, cero resultados relevantes** — ni obligación fechada ni
+herramienta. No medí Chile, Perú ni Uruguay en este plano. Y no busqué si algún municipio
+brasileño o estado mexicano publica esquema de envío telemático, que es la pregunta que decide si
+la receta 64 tiene adaptador en la región.
+
+**La lectura comercial.** LATAM tiene **la obligación más accionable del plano ahora mismo**
+—la fase de prueba brasileña, que es puro software y no mueve dinero— y **cero** oferta abierta
+que la sirva. Y tiene el único rasgo —la tarifa por canal— que obliga a extender el mejor modelo
+de datos del mundo antes de poder usarlo aquí.
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -3696,3 +3933,57 @@ publica un espejo fechado.** Ver `compose/patterns.md`, Receta 62.
 e identidad, también una vez por región, el 2026-11-23. Las cifras sin fuente primaria
 localizable están marcadas **[sin verificar]** a propósito, y los límites de alcance del
 entorno de ingesta están declarados arriba en lugar de omitidos.*
+
+### Añadido 2026-12-03 (pasada 21) — posicionamiento en el plano del tributo de pernoctación
+
+**Lo que este plano le da a Globant, dicho sin adorno.** Un deber idéntico en las cuatro regiones,
+un artefacto obligatorio con vencimiento y sanción, **siete formas de tarifa que rompen siete
+modelos de datos**, un dataset CC-BY de referencia que cubre **un** país, y **cero** oferta
+permisiva en las dos regiones con más autoridades. No es un plano donde se compita con un
+incumbente: es uno donde **no hay capa**.
+
+**Las tres ventas, en orden de cercanía temporal.**
+
+| Venta | Región | Por qué ahora | Qué se entrega |
+|---|---|---|---|
+| **Remediación por disparador vencido** | EMEA (Escocia) | Glasgow y Aberdeen tienen **disparadores por fecha de reserva ya vencidos al 2026-12-03** | Receta 65: barrido de cartera, tres cubetas, exposición en dinero |
+| **Emisión en fase de prueba** | LATAM (Brasil) | **2026 es la fase de prueba de IBS y CBS**: hay que emitir bien y el dinero no se mueve. La ventana se cierra | Receta 66 sobre `invopop/gobl` (Apache-2.0) |
+| **Agregación multi-jurisdicción** | EMEA y APAC | El portal público resuelve una jurisdicción; el operador tiene N | Recetas 63 y 64: registro de regímenes con validez temporal y prueba auditable |
+
+**El activo reutilizable, y es concreto.** El modelo de datos de
+[`keysethq/kurtaxe-daten`](https://github.com/keysethq/kurtaxe-daten) —**CC-BY-4.0, uso comercial
+explícito, atribución «Keyset, keyset.cloud/kurtaxe»**— es adoptable tal cual: `sources` como mapa
+de documentos tipados con `sha256`, `verifiedOn` y `changedOn`; periodos con rangos `MM-DD`;
+bandas de edad; `countsDepartureDay`; topes; y **`quote` con la frase literal de la norma por cada
+tarifa y exención**. Lo que Globant aporta encima son **los dos ejes que no tiene** —banda por
+precio de habitación y **canal de venta**— y **la cobertura geográfica**, que es la parte que se
+vende.
+
+**El argumento comercial que este plano regala y ningún otro de esta KB tenía.** El esquema de
+Edimburgo **le devuelve al alojador el 2 % de lo recaudado** (otros esquemas escoceses, 1,5 % o
+2 %). Se vende «cobrá la retención que ya te corresponde y hoy no calculás», no «evitá la multa».
+Y fija el techo honesto del precio: **más del 2 % de lo remitido no tiene caso** para el alojador
+pequeño. Cotizar contra ese 2 % y contra el conteo de autoridades del cliente, **nunca contra un
+informe de mercado**: no existe ninguna estimación específica de este segmento, y los informes
+genéricos de tax software dan **de ~11 millones a ~30 mil millones de dólares** para 2026 según la
+definición (tendencia 76).
+
+**Contra qué se compite, para no prometer de más.** El mercado ya eligió el **plugin de PMS
+comercial** (hay software de visitor levy para autoalojamiento escocés) y el **contenido de
+tarifas como servicio** (Avalara vende tax content de alojamiento y MyLodgeTax). Y el nivel de
+entrada en Escocia lo ocupa **el Estado con un portal gratuito y obligatorio**, que es el quinto
+tipo de barrera del catálogo de la flota y **el único que no se puede desplazar con software**
+(tendencia 70). Globant no compite con el portal: **se pone antes de él.**
+
+**La baranda que hay que poner en el contrato.** El Patrón 21: el agente calcula, **no certifica**.
+Afirma consistencia con la norma que registró y el hash que verificó, no corrección. No liquida
+sobre una tarifa sin `quote` ni `sha256`. Y **falla ruidosamente cuando el régimen venció** — la
+razón está medida: una ordenanza de la Cassazione de enero de 2026 pudo dejar sin objeto al
+Modello 21 italiano (**punto no confirmado**) y la herramienta abierta que lo produce siguió
+commiteando en octubre.
+
+**Lo que no se debe vender, y es la mitad del valor de esta sección.** No hay capa agentic en este
+plano —**cero agentes medidos**— así que no se ofrece «un agente que liquida». No hay cobertura
+fuera de Alemania y Japón, así que no se promete multi-país sin construirlo. Y en Bali, con **43 %
+de cumplimiento y sin sanción**, no hay obligación que vender: es un problema de cobro del Estado,
+no de cumplimiento del alojador.

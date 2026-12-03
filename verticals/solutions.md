@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -994,3 +994,93 @@ permisiva.** Vale como prueba de que se puede hacer, y como advertencia de lo qu
 - **`ZeroPass/dmrtd` (98★) NO es una opción de plataforma** aunque su tracción lo sugiera: es
   **LGPL-3.0 o comercial de pago**, y la rama de pago **prohíbe redistribuir**. Ver
   `agents/top.md`, pase 20.
+
+## Lo que agregó la vigesimoprimera pasada del 2026-12-03 — el tributo de pernoctación: ninguna plataforma abierta lo liquida, y la que más se acerca lo trata como un bug
+
+**El hallazgo de plataforma, y es incómodo.** Ninguna de las plataformas abiertas de alojamiento
+que esta KB ya tiene registradas **liquida** el tributo de pernoctación. Lo cobran como una línea
+más del folio; ninguna modela la norma, la vigencia, la exención ni la declaración periódica.
+
+### Las plataformas, contra lo que este plano necesita
+
+| Plataforma | Licencia | ★ | Qué hace con el tributo | Veredicto para este plano |
+|---|---|---|---|---|
+| [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | **OSL-3.0** | **14.538★** | Tiene tributo turístico como cargo configurable. **El resumen de búsqueda describe un PR #1901, «Apply tourism tax based on individual room occupancy», es decir el tributo por ocupación de la habitación tratado como corrección** | **Copyleft recíproco en red.** Y el matiz revela el nivel de madurez: por-persona es un *fix*, no el modelo |
+| [`invopop/gobl`](https://github.com/invopop/gobl) | **Apache-2.0** (11.357 B leídos) | 323★ | Emite el documento con la línea de impuesto por jurisdicción | **La pieza permisiva correcta para la EMISIÓN.** No tiene concepto de noche ni de huésped |
+| [`casazen/backend`](https://github.com/casazen/backend) | **MIT** (1.063 B leídos) | 0★ | Gestión de alojamiento con imposta **por comune**, con pagos y recibos | 0★ y rama `develop`: producto en curso, no plataforma |
+| [`pvilas/hospedajes`](https://github.com/pvilas/hospedajes) | **GPL-3.0** (35.149 B leídos) | 6★ | Registro de huéspedes español, no tributo | Referencia de modelo de datos. **Copyleft** |
+
+**Nota de honestidad sobre la fila de QloApps:** el endpoint `/pulls/{n}` devuelve **403** para
+repos no adjuntos a esta sesión, así que **no pude verificar el estado de ese PR**. Queda como
+descrito por el resumen de búsqueda y **no comprobado**. Lo que **sí** está medido con el endpoint
+abierto es el repo: OSL-3.0, 14.538★, 847 forks, push 2026-11-20.
+
+### El sistema real que se puede customizar con AI encima, y no es un PMS
+
+**`keysethq/kurtaxe-daten` (CC-BY-4.0) funciona como la «plataforma de datos» de este plano** del
+mismo modo que Odoo funciona para ERP u OpenMRS para salud: es el sistema de referencia sobre el
+que se construye, y está publicado con permiso comercial explícito. Expone:
+
+- `https://keyset.cloud/kurtaxe/v1/<localidad>.json` **sin clave, sin registro y con CORS
+  abierto**, o el mismo fichero por jsDelivr desde el repo.
+- `v1/orte.json` con las 351 localidades, `v1/orte.csv` con una fila por localidad **y
+  temporada**, `v1/aenderungen.json` con **24 cambios ya decididos a futuro**, y
+  `v1/kurtaxe.js`, **el propio calculador como módulo JavaScript**, el mismo que corre en las
+  páginas del sitio.
+- Montos en **céntimos**, y por cada tarifa la cita literal de la Satzung más el **sha256** del
+  PDF y la fecha de verificación.
+
+**Eso es customizable con AI encima de inmediato y sin negociar licencia**: el modelo de datos ya
+separa norma, vigencia, zona, temporada, banda de edad y tope. Lo que falta es **cobertura
+geográfica**, y ésa es la parte que se vende.
+
+### Lo que ocupa el nivel de entrada, y es el quinto tipo de barrera del catálogo de la flota
+
+En Escocia el nivel de entrada **no** lo ocupa software libre ni un proveedor bendecido por el
+incumbente: lo ocupa **el Estado**. `visitorlevy.scot`, operado por el **Improvement Service** con
+los councils y lanzado —según el Improvement Service— en **abril de 2026**, cubre registro,
+declaración y pago para todos los esquemas aprobados, gratis para el alojador.
+
+Retail dejó cuatro tipos de barrera: acreditación (DSA art. 40), incorporación o nacionalidad
+(CAC), certificación o lista de dispositivos aprobados (DPP/AMWA) y **el incumbente a honorario
+contingente**. **Éste es el quinto: EL PORTAL PÚBLICO GRATUITO.** Propiedades que conviene
+distinguir de las otras cuatro:
+
+- **No se puede desplazar con software**, porque no cobra: competir con gratis-y-obligatorio no
+  tiene caso.
+- **No cierra el mercado, lo desplaza**: resuelve el tramo alojador→autoridad **dentro de una
+  jurisdicción** y deja intacto el problema del operador con propiedades en **muchas**
+  jurisdicciones, que ahora enfrenta **N portales**.
+- **Y deja un hueco propio que el portal no cubre**: decidir *qué* declarar —la imponibilidad,
+  la tarifa vigente a la fecha de la noche, la exención, el tope— sigue siendo del alojador. El
+  portal recibe la cifra; no la calcula ni la defiende.
+
+**Consecuencia comercial, y es la del plano entero: no se vende un portal, se vende la
+AGREGACIÓN y la PRUEBA.** El producto vendible es el que atraviesa jurisdicciones y deja rastro
+auditable de con qué norma se calculó cada noche.
+
+### Las piezas que se ensamblan encima, por función
+
+| Función | Pieza | Licencia | Límite honesto |
+|---|---|---|---|
+| La norma como dato | `keysethq/kurtaxe-daten` | **CC-BY-4.0** | Alemania solamente |
+| El cálculo por banda | `benstaydev/japan-stay-tax` | **MIT** | Japón; 1★, un autor |
+| El formato de cable y el patrón «pedir el reglamento» | `connectis/ricestat` | **ninguna** | **Imitar el patrón, no tomar el código** |
+| La emisión del comprobante | `invopop/gobl` | **Apache-2.0** | Ignora el vertical |
+| El registro de huéspedes (ES) | `tmillan123/SES-hospedajes-assistant` | **MIT** | Registro policial, no tributo |
+| El registro de huéspedes (IT) | `zumatt/generatore-schedine-alloggiati-web` | **MIT** | Sólo genera el txt |
+
+### Lo que NO se nombra como plataforma, y por qué
+
+- **Ningún ERP abierto modela este tributo.** No lo busqué en Odoo ni en ERPNext módulo por
+  módulo: **declarado como hueco de cobertura mío**, no como ausencia en el producto. Lo que sí
+  está medido es que ninguna de las plataformas de alojamiento que esta KB ya registró lo
+  liquida.
+- **Las herramientas comerciales existen y conviene nombrarlas para no prometer de más**: hay
+  software de visitor levy para autoalojamiento escocés en el mercado (Bookster), y Avalara
+  vende contenido de tarifas de alojamiento y MyLodgeTax. **El mercado eligió el plugin de PMS
+  comercial.** Que exista no falsa el hallazgo del plano —sigue sin haber capa abierta— pero sí
+  fija contra qué se compite.
+- **TaxLens** apareció como «API gratuita de impuesto de alojamiento» en una nota de prensa; **su
+  listado no declara licencia**, así que **no entra** como pieza abierta.
+

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -2895,3 +2895,173 @@ junio de 2026 que no miraba las fechas de validez (#329) y que no condicionaba e
 autenticidad a la pasiva (#349). **Los ocho repos del censo que declaran la misma capacidad con
 0–2★ no tienen ese historial — y eso no prueba que funcionen, prueba que nadie los ha ejercido
 contra 581 certificados de 112 países de los que ~1% no parsea.**
+
+## Receta 63 — El registro de regímenes con validez temporal, copiando el método alemán (la receta transversal del plano)
+
+**El problema.** El tributo de pernoctación no se puede resolver con una tabla de tarifas. Hay que
+responder: *para una noche del 2027-03-14, en este municipio, a este precio, vendida por este
+canal, con este huésped — qué tarifa, qué base, qué exención, qué tope, y con qué documento se
+prueba.* Las siete formas de tarifa medidas en la pasada 21 (tendencia 73) rompen siete modelos
+distintos.
+
+**Las piezas, con licencia leída por bytes.**
+
+| Pieza | Licencia | Rol en la receta |
+|---|---|---|
+| [`keysethq/kurtaxe-daten`](https://github.com/keysethq/kurtaxe-daten) | **CC-BY-4.0** (18.657 B `9ba9550ad484`) | **El esquema y el dato de Alemania.** Se adopta su modelo tal cual |
+| [`invopop/gobl`](https://github.com/invopop/gobl) | **Apache-2.0** (11.357 B `c71d239df917`) | Emite el comprobante con la línea de tributo |
+| [`benstaydev/japan-stay-tax`](https://github.com/benstaydev/japan-stay-tax) | **MIT** (1.069 B `4db239105de4`) | El cálculo por banda de precio, para Japón |
+| `connectis/ricestat` | **ninguna** | **Se imita el patrón, no se toma el código** |
+
+**El cableado.**
+
+1. **Adoptar el esquema de `kurtaxe-daten` como modelo canónico**, no reinventarlo. Los campos que
+   hay que conservar porque cada uno corresponde a una forma de tarifa real: `sources` como **mapa
+   de documentos tipados** con `kind`, `inForce`, **`sha256`**, `verifiedOn` y `changedOn`;
+   `levy.periods[]` con rangos `MM-DD`; `adult.cents` y `children[].underAge`;
+   `counting.countsDepartureDay`; `maxNights`; `exemptions[]`. Y por cada tarifa y exención, el
+   campo **`quote`** con la frase literal de la norma.
+2. **Añadir los dos ejes que el modelo alemán no necesita y otras regiones sí.** `band` para la
+   tarifa escalonada por precio de habitación (Kioto, cinco bandas de ¥200 a ¥10.000) y
+   **`channel`** para la tarifa diferenciada por canal de venta (CDMX 5 % plataforma vs 3,5 %
+   hotel). Sin el eje de canal el modelo da el número equivocado en México, y ningún modelo
+   abierto lo tiene (tendencia 74).
+3. **Sembrar con lo que ya existe y es tomable:** las 351 localidades alemanas por jsDelivr o
+   desde `keyset.cloud/kurtaxe/v1/` (sin clave, CORS abierto), más `japan-stay-tax` para Japón.
+   **Atribución obligatoria: «Keyset, keyset.cloud/kurtaxe».**
+4. **Para Italia, imitar el primitivo de `ricestat`**: en vez de codificar ~1.409 tarifas, una
+   operación `getRegolamento(codiceIstat)` que devuelva el régimen vigente. El código de `ricestat`
+   **no se puede usar** —sin licencia en 159 ficheros— pero el patrón es libre de imitar.
+5. **Emitir con `gobl`**, que ya modela impuestos por jurisdicción, y dejar el cálculo del tributo
+   fuera de él.
+
+**La baranda.** Toda tarifa que entre al registro sin `quote` y sin `sha256` del documento fuente
+**se marca como no apta para liquidar** y se usa sólo para estimar. Es la regla de la tendencia 78.
+
+**Lo que esta receta NO hace.** No declara ni paga: eso es la receta 64. Y no cubre Estados
+Unidos, donde el conteo de autoridades (~4.000 ± según el State Tax Research Institute vía
+Avalara) y la inexistencia de un listado completo —el Comptroller de Texas lo ha dicho de su
+propio estado— hacen que el método alemán **no esté demostrado a esa escala**.
+
+## Receta 64 — El agregador multi-jurisdicción, que es lo único que el portal público no hace (la receta de EMEA)
+
+**Por qué existe.** Escocia construyó `visitorlevy.scot`, un portal nacional gratuito operado por
+el Improvement Service con los councils. Competir con él es absurdo. Pero el portal resuelve
+**una** jurisdicción: el operador con propiedades en Edimburgo, en doce comuni italianos y en
+cuarenta localidades alemanas enfrenta **N portales, N calendarios y N formatos**, y eso nadie lo
+resuelve (tendencia 70).
+
+**El cableado.**
+
+1. **El registro de la receta 63 como fuente de verdad** de qué se debe a quién y cuándo.
+2. **Un calendario de obligaciones por jurisdicción**, sembrado con las fechas medidas: la
+   declaración italiana **anual, al 30 de junio**, telemática, por el modelo del **DM 29 de abril
+   de 2022**, con sanción del **100 % al 200 %** y **obligatoria incluso con cero presencias**; la
+   escocesa **trimestral en mora** por el portal nacional; y los disparadores **por fecha de
+   reserva** de Glasgow (abril de 2026) y Aberdeen (2026-10-01).
+3. **Un adaptador por portal, no un adaptador universal.** Para Italia, el formato de cable existe
+   y está tipado (`webci.xsd`, 41.586 B, con `ImpostaSoggiornoType`); el patrón se imita. Para
+   Escocia **no medí si el portal publica esquema** — hueco declarado: la señal indirecta es que
+   el Estado ofrece el portal, no el formato.
+4. **Calcular la retención del alojador y mostrarla como ingreso**: 2 % en Edimburgo, 1,5 % o 2 %
+   en otros esquemas escoceses. Es el argumento de venta y a la vez el techo del precio
+   (tendencia 71).
+5. **Rectificación como operación de primera clase.** La reforma escocesa de 2026 permite
+   **enmendar una declaración ya enviada**, según gov.scot; el adaptador debe soportarlo desde el
+   día uno en vez de tratarlo como excepción.
+
+**La prueba de aceptación, y es dura a propósito:** reproducir, para una noche cualquiera ya
+declarada, **la norma exacta con la que se calculó** —cita, enlace y hash— sin consultar a una
+persona. Si no se puede, el agregador no sirve para una inspección.
+
+## Receta 65 — El detector de obligación vencida por fecha de reserva (la receta de North America, y sirve igual en Escocia)
+
+**El problema, que es de hoy y no de preparación.** Un disparador por fecha de reserva ya vencido
+significa que **la reserva se tomó sin el cargo**. El dinero no se cobró al huésped y la
+obligación existe igual. Medido al 2026-12-03: Glasgow y Aberdeen están en ese estado. Y en
+Estados Unidos el equivalente son los cambios de tarifa con efecto retroactivo o de mitad de
+periodo —Hawái pasó del 10,25 % al **11 %** el **2026-01-01** por la Act 96 de 2025, y Toronto
+subió a 8,5 % y **volvió al 6 % el 2026-08-01**, con la tarifa alta corriendo del 2025-06-01 al
+2026-07-31.
+
+**El cableado.**
+
+1. **Un barrido sobre la cartera de reservas** que, por cada reserva no cancelada, evalúe el
+   régimen vigente **a la fecha de la reserva** y **a la fecha de la estadía** por separado, y
+   marque las divergencias.
+2. **Clasificar el resultado en tres cubetas, porque el remedio de cada una es distinto:**
+   cobrable al huésped todavía (estadía futura, se puede notificar), **no cobrable pero debido**
+   (el operador absorbe y remite), y **ya remitido de más** (Toronto entre agosto y hoy: se
+   reclama).
+3. **Parsear el folio para las exenciones de larga estadía**, que es exactamente lo que hace el
+   único repo de North America del plano —`Kenneth-Rakentine/30_Night_Occupancy_Tax_Calculator`,
+   **3 ficheros, 0★, sin licencia**—. **No es una dependencia:** se cita como evidencia de que el
+   problema es real y de que nadie lo resolvió de forma reutilizable.
+4. **Cuantificar la exposición en dinero** y presentarla contra la retención: en Toronto el
+   interés de mora corre al **1,25 % mensual** y el HST se paga **sobre** el MAT, así que el error
+   se compone.
+
+**La cautela que hay que decirle al cliente.** El estado judicial de la parte de cruceros de la
+ley hawaiana **está en disputa en las fuentes** —una reporta que un juez federal rechazó el grueso
+de las demandas de CLIA, otra que bloqueó la porción de cruceros— así que **el 11 % sobre tarifa
+de crucero no se modela como vigente** sin verificar la causa.
+
+## Receta 66 — El emisor del campo que todavía no cobra (la receta de LATAM, con fecha de caducidad)
+
+**La ventana.** Brasil está en **fase de prueba** de IBS y CBS durante 2026, con **CBS al 0,9 % e
+IBS al 0,1 % y sin efecto financiero real**, y la **LC 214/2025** equiparó la locación por
+temporada de menos de 90 días al servicio de hospedaje. Es una obligación **puramente de
+software**: hay que emitir bien, y no hay caja que conciliar (tendencia 75). Esa condición no se
+repite.
+
+**El cableado.**
+
+1. **`invopop/gobl`** (**Apache-2.0**, 11.357 B `c71d239df917`) como emisor: ya modela impuestos
+   por jurisdicción y es la única pieza permisiva madura del plano.
+2. **Mapear la línea de hospedaje a IBS y CBS** con la equiparación de la temporada corta, y
+   emitir los campos en paralelo a la facturación vigente durante toda la fase de prueba.
+3. **Reconciliar contra cero**: la prueba de que el mapeo está bien es que el efecto financiero
+   sea nulo mientras las alícuotas de prueba estén vigentes. **Es el único periodo en que un error
+   de mapeo no cuesta dinero** — y por eso es cuando hay que encontrarlos.
+4. **Para México, añadir el eje de canal** de la receta 63: dos tarifas para la misma noche según
+   si vendió el hotel o la plataforma. Sin ese eje el número sale mal.
+5. **Para el monto único por estadía** —Teresópolis desde 2026, Visitax de Quintana Roo, levy de
+   Bali— no acumular por noche: es un cargo por estadía, y el modelo por noche lo multiplica.
+
+**El límite declarado.** Las alícuotas plenas brasileñas **divergen entre fuentes** (de 5,65–8,65 %
+hoy a ~15,9–16,7 % según una y ~16–17 % según otra) y las tarifas del ISH mexicano vienen de guías
+fiscales, **no de boletines oficiales estatales**. Se emite contra la fase de prueba, que está
+dada; **no se cotiza contra las alícuotas plenas** hasta leer la ley de ingresos.
+
+## Patrón 21 — «El agente calcula, el agente no certifica»: la baranda propia del plano del tributo
+
+El plano del ancla de confianza dejó «el agente dictamina, el agente no admite». Éste deja su
+gemelo fiscal, y la razón es que **la autoridad es el municipio, el cálculo es del alojador, y la
+sanción italiana medida va del 100 % al 200 % del tributo**.
+
+**Lo que el agente puede hacer.** Decidir la imponibilidad de una noche, elegir la tarifa vigente
+**a la fecha que corresponda** —reserva o estadía, según el régimen—, aplicar exenciones y topes,
+acumular el periodo, calcular la retención del alojador, preparar la declaración y **exhibir por
+cada noche la cita y el hash del documento que fija la tarifa**.
+
+**Lo que el agente no debe hacer, y conviene que esté en el contrato.**
+
+1. **No afirmar que una declaración es correcta**, sólo que es **consistente con la norma que
+   registró y con el hash que verificó**. La diferencia es exactamente lo que se defiende en una
+   inspección.
+2. **No calcular sobre una tarifa sin `quote` ni `sha256`.** Una tarifa sin procedencia sirve para
+   estimar, no para liquidar (tendencia 78).
+3. **No presumir que la norma sigue vigente.** El Modello 21 italiano pudo haber quedado sin
+   objeto por una ordenanza de la Cassazione de enero de 2026 **—punto no confirmado—** y la
+   herramienta abierta que lo produce siguió commiteando en octubre. Un régimen vencido debe
+   **fallar ruidosamente**, no calcular con lo último que vio (tendencia 77).
+4. **No tratar la rectificación como un error del sistema.** Escocia la permite explícitamente; un
+   agente que no pueda enmendar fuerza a salir del flujo justo cuando hay un hallazgo.
+5. **No prometer cobertura que es de un país.** El dataset bueno cubre **Alemania**; el cálculo
+   por banda cubre **Japón**; LATAM y North America tienen **cero** repos permisivos. Decirlo
+   antes, no después.
+
+**Y el límite comercial que define el plano:** donde el Estado puso un portal gratuito y
+obligatorio, **el agente no compite con el portal** — se pone antes, decide qué declarar, y deja
+rastro de por qué.
+

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -1712,3 +1712,86 @@ tenga: ha demostrado que no la ha probado contra el mundo real.** Detalle comple
 - **Útil precisamente por ser copyleft, como oráculo de pruebas fuera de proceso:**
   [`hddotdev/passport-emu`](https://github.com/hddotdev/passport-emu) (GPL-3.0) **emula un chip
   eMRTD por NFC**, que es cómo se prueba un lector sin andar con pasaportes ajenos.
+
+## El tributo de pernoctación — no hay agentes, y conviene decirlo con los términos de búsqueda a la vista (2026-12-03, vigesimoprimera pasada)
+
+**Declaración de ausencia, con el barrido que la sostiene.** No existe un agente del tributo de
+pernoctación: nada que, dada una reserva, decida si la noche es imponible, elija la tarifa
+**vigente a esa fecha**, aplique la exención, acumule el periodo y emita la declaración al
+organismo que corresponda. Términos corridos `in:name` sobre catorce variantes en cinco idiomas
+(`soggiorno`, `tourist-tax`, `touristtax`, `lodging-tax`, `occupancy-tax`, `visitor-levy`,
+`city-tax`, `alloggiati`, `hospedajes`, `stay-tax`, `kurtaxe`, `visitax`, `pernottamento`,
+`ricestat`) y cuatro búsquedas web dirigidas. **Cero agentes.** Las dos pasadas previas de esta KB
+que tocaron el tributo de refilón ya habían registrado `lodging tax occupancy tax calculator` = 0
+y `tourist tax calculation` = 1 irrelevante; **esta pasada abre el plano y confirma el hueco con
+el censo entero delante**.
+
+**Lo que sí existe, y la distinción es comercialmente importante:** hay **calculadoras** (una
+tarifa, una ciudad, sin estado) y hay **trabajadores de envío** (un portal, un formulario, sin
+criterio). Ninguna de las dos cosa es un agente. Vender una calculadora como agente en este plano
+es especialmente arriesgado porque **la decisión difícil no es la aritmética**, es elegir qué
+norma estaba vigente en la fecha de la noche y probarlo después ante una inspección.
+
+### Las piezas reales del plano, con licencia leída por bytes
+
+Siete piezas utilizables, con lo que cada una **hace** y lo que **no**. Todas verificadas con
+`ls-remote` al momento de publicar.
+
+| Pieza | Licencia (**leída**) | ★ | Qué resuelve | Qué NO resuelve |
+|---|---|---|---|---|
+| [`keysethq/kurtaxe-daten`](https://github.com/keysethq/kurtaxe-daten) | **CC-BY-4.0** (18.657 B `9ba9550ad484`) | 0★ | **La norma como dato**: 351 localidades alemanas con tarifa, temporada, zona, bandas de edad, tope, cita literal de la Satzung y **sha256 del PDF** | Un solo país. No declara ni remite |
+| [`benstaydev/japan-stay-tax`](https://github.com/benstaydev/japan-stay-tax) | **MIT** (1.069 B `4db239105de4`) | 1★ | El 宿泊税 por municipio japonés, por banda de precio | Un autor, 1★. **Punto de partida, no dependencia de producción** |
+| [`invopop/gobl`](https://github.com/invopop/gobl) | **Apache-2.0** (11.357 B `c71d239df917`) | **323★** | Emitir el documento fiscal con la línea de tributo, modelo de impuestos por jurisdicción | **No sabe nada de pernoctaciones**: no tiene el concepto de noche, huésped ni exención por edad |
+| [`tmillan123/SES-hospedajes-assistant`](https://github.com/tmillan123/SES-hospedajes-assistant) | **MIT** (1.067 B) | 1★ | Validar el dato de huésped y armar el envío a **SES.HOSPEDAJES** español | Es registro policial, **no** liquidación de tributo |
+| [`zumatt/generatore-schedine-alloggiati-web`](https://github.com/zumatt/generatore-schedine-alloggiati-web) | **MIT** (1.069 B `714b499b936c`) | 1★ | Genera las *schedine* txt de la Questura **sin que el dato salga del navegador** | Sólo el fichero; no envía ni calcula imposta |
+| [`fracabu/tassa-soggiorno-calculator`](https://github.com/fracabu/tassa-soggiorno-calculator) | **MIT** (1.074 B `2dca8c8d0f29`) | 1★ | La cuenta de Roma | Una ciudad, tarifas embebidas |
+| [`casazen/backend`](https://github.com/casazen/backend) | **MIT** (1.063 B `be850e8d4cfc`) | 0★ | Gestión de alojamiento con imposta **por comune**, pagos y recibos | 0★, rama `develop`, árbol de 107 MB: es un producto en curso, no una librería |
+
+### El primitivo que hay que copiar, de donde sea
+
+Dos de las piezas del plano resolvieron, por separado, **el mismo problema de fondo: no codificar
+las tarifas, sino referirse a la norma.**
+
+- `connectis/ricestat` lo hizo **como consulta**: `<ImpostaSoggiorno Comune="409052015" />` le
+  pide al servidor el **reglamento** del tributo de ese comune, por código ISTAT. Pero **el repo
+  no tiene licencia** (0 ficheros en 159), así que el patrón se puede imitar y el código no se
+  puede tomar.
+- `keysethq/kurtaxe-daten` lo hizo **como dato con procedencia**: cada tarifa trae la frase
+  textual de la Satzung, el enlace al PDF y su **sha256**, más la fecha de verificación. Y es
+  **CC-BY-4.0**, o sea tomable con atribución.
+
+**La regla de diseño que sale de este plano, y vale para cualquier plano de cumplimiento de la
+flota:** una tarifa sin la cita y el hash del documento que la fija **no es un dato, es un
+rumor** — y en una inspección no se puede defender. `kurtaxe-daten` es la primera
+implementación de esa regla que esta KB encuentra **en producción y hecha por un tercero**.
+
+### Lo que un agente de este plano tendría que modelar, medido contra seis regímenes reales
+
+Ésta es la razón por la que las calculadoras no escalan: **la forma del tributo cambia de
+régimen a régimen**, y cada variante rompe un modelo de datos distinto.
+
+| Forma del tributo | Dónde, medido esta pasada | Qué rompe |
+|---|---|---|
+| **% del precio del alojamiento** | Edinburgh y Glasgow 5 %, Aberdeen 7 %, Amsterdam 12,5 % sin IVA, Berlín y Dortmund 7,5 % | Exige el precio neto correcto; depende de la base imponible |
+| **Monto fijo por persona y noche, con zonas y temporadas** | Alemania (Düsseldorf 3 €, Stuttgart 3 € desde 2026-07-01); Kurzone I y II dentro de **un mismo municipio** | Un municipio **no** es una tarifa: hay zonas y calendario |
+| **Monto fijo por habitación y noche** | Highland, **propuesto** £5 por habitación y £2 hostels y campings | Rompe el modelo «por persona» de raíz |
+| **Banda según el precio de la habitación** | Kioto desde **2026-03-01**: cinco bandas, de ¥200 a **¥10.000** por persona y noche | La tarifa es función del precio: tabla escalonada, no escalar |
+| **Monto único por estadía, sin importar las noches** | Teresópolis (RJ, Brasil) desde 2026; Visitax de Quintana Roo; levy de Bali IDR 150.000 | No se acumula por noche: se cobra una vez |
+| **Según antelación de la reserva** | Venecia: **5 € si se reservó con 4+ días**, 10 € si no | La tarifa depende de **cuándo se reservó**, no de cuándo se duerme |
+| **Tarifa distinta según el canal de venta** | México 2026: CDMX **5 % a plataformas vs 3,5 % a hoteles**; Baja California y Guerrero 5 % a plataformas | La tarifa es función de **quién vendió**. Ningún modelo abierto lo contempla |
+
+**Siete formas, y cada fila es una tarifa que un `Map<Ciudad, Decimal>` calcula mal.** Más los
+modificadores transversales: tope de noches (Edimburgo cobra sólo las **primeras 5**), si cuentan
+los días de llegada y salida, exenciones por edad con el corte expresado como «el día anterior al
+tercer cumpleaños», exención por discapacidad contra presentación de credencial, y la retención
+del **1,5–2 %** que el alojador se queda.
+
+### La trampa de licencia de este plano, y es la de más estrellas
+
+**El repo más estrellado del plano (13★, 8 forks) no tiene licencia alguna**, y es además el único
+que resolvió el problema de fondo. La segunda y tercera masa (6★ y 4★) son **GPL-3.0**, y el
+worker más reciente es **AGPL-3.0**. Es decir: **todo lo que tiene tracción en este plano está
+fuera de alcance para un entregable de cliente**, y lo permisivo son piezas de 0★ y 1★ más un
+dataset de un país. Orden de preferencia para construir: el **dataset CC-BY**, la **Apache-2.0
+horizontal**, y el **patrón** —no el código— de `ricestat`.
+

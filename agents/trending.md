@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -11,6 +11,177 @@ updated: 2026-12-02
 > para registrar.
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
+
+## 2026-12-03 — vigesimoprimera pasada (plano del tributo de pernoctación: no hay agente, hay recaudadores; y el único artefacto del Estado está archivado)
+
+**La medición de la pasada.** El deber de este plano es idéntico en las cuatro regiones —el
+alojador **cobra** el tributo al huésped y lo **remite** a la autoridad— y el artefacto es
+**obligatorio y periódico**: una declaración con su vencimiento. Retail pasada 23 predijo que
+*un deber que exige un artefacto escrito se automatiza*. **Este plano confirma la predicción y
+le pone la condición que faltaba: el artefacto recluta a un desarrollador sólo cuando las
+autoridades son MUCHAS. Donde el Estado construyó UN portal, la capa abierta no se formó.**
+
+**Capa agentic: cero.** Buscado y declarado: no existe un agente que decida si una noche es
+imponible, elija la tarifa vigente, aplique la exención y emita la declaración. Lo que existe son
+**calculadoras** (una tarifa, una ciudad) y **trabajadores de envío** (un portal, un formulario).
+Ninguna de las dos cosas es un agente, y conviene no venderlas como tal.
+
+### La asimetría, medida en una sola tabla
+
+El conteo de autoridades contra el código abierto que las sirve. Las cifras de autoridades son de
+terceros y están atribuidas; las de repos son medidas por mí esta pasada.
+
+| Región | Autoridades que fijan el tributo | Repos abiertos del plano | Licenciado permisivo | Lectura |
+|---|---|---|---|---|
+| EMEA | ~1.409 comuni italianos (blog sectorial, sin confirmar) + 59 de 200 ciudades alemanas comparadas (Steuerzahlerbund) + 3 councils escoceses aprobados | **16** | **8** | La única región con ecosistema |
+| North America | **~4.000 ± tributos de alojamiento de administración local en ~30 estados** (State Tax Research Institute vía Avalara) | **3**, todos de un archivo | **0** | Máxima fragmentación, cero oferta |
+| APAC | Japón suma municipios en 2026 (Sendai, Sapporo, Otaru, Hakodate, Hiroshima pref., Kumamoto, Hakuba) | **1** | **1** | Un repo, un autor, 1★ |
+| LATAM | ISH estatal mexicano 2–5 % + tasas municipales brasileñas | **0** | **0** | Cero oferta medida |
+
+**Lo que esta tabla dice y no conviene suavizar:** la región con MÁS autoridades —North
+America, con un orden de magnitud más que Alemania— tiene **cero** repos permisivos del plano,
+y la que tiene el dataset más completo del mundo lo recibió de **una empresa pequeña**, no de un
+Estado ni de un proveedor. La oferta no sigue al tamaño del problema.
+
+### El hallazgo del plano: el Estado escribió el prototipo y después lo archivó
+
+[`dxw/visitor-levy-prototypes`](https://github.com/dxw/visitor-levy-prototypes) —
+«We are a team at the Welsh Revenue Authority; tasked with implenting Wales' first ever visitor
+levy» (el error de tipeo es del original)— es **MIT**, **0★**, **222 ficheros**, último commit en
+rama default `main` **2025-09-18**, y está **ARCHIVADO (solo lectura)**. Es el único artefacto de
+una autoridad fiscal que esta flota ha encontrado en cualquier plano de cumplimiento, y está
+congelado.
+
+**Y su licencia es un modo nuevo.** El fichero no se llama `LICENSE` sino **`LICENCE.txt`**
+(ortografía británica, 1.105 B, sha256 `6dc768320ae8`) y dice:
+
+> `Copyright (C) 2014 Crown Copyright (Government Digital Service)`
+
+Es decir: el equipo galés **heredó la licencia MIT del GOV.UK Prototype Kit de 2014** y no
+escribió ninguna propia. La concesión MIT es real y permisiva, pero **el titular nombrado no es
+el autor del contenido**: el diseño del servicio de 2025, las plantillas y la copia bilingüe
+galés/inglés quedan cubiertos por un aviso que nombra a GDS en 2014. **Modo nuevo, el cuarto de
+esta KB: LA LICENCIA DE PLANTILLA HEREDADA** — concesión válida, procedencia del contenido sin
+declarar. Es primo del «incorporation by reference» de retail, pero el defecto está en el
+**titular**, no en el texto.
+
+### Por qué la capa está vacía en Escocia aunque el tributo esté vivo: el Estado absorbió la integración
+
+Escocia construyó **un** servicio nacional. **visitorlevy.scot** lo opera el **Improvement
+Service** junto a los councils y cubre registro, declaraciones y pagos para todos los que tengan
+esquema aprobado; según el Improvement Service la plataforma **se lanzó en abril de 2026**. Con un
+portal único, el alojador no necesita integrar nada: entra y declara. **El hueco de integración
+que en Italia y Alemania produjo una docena de herramientas, en Escocia lo llenó el Estado — y lo
+que quedó del lado abierto fue un prototipo archivado.**
+
+**La predicción falsable, anotada para que una pasada futura la mate:** si aparece una librería
+abierta del levy escocés o galés **mientras el portal nacional siga existiendo**, el mecanismo
+«fragmentación recluta, portal único no» es falso y hay que tachar la tendencia 69. Lo que NO
+cuenta como falsador: un plugin comercial de PMS (ya existe, y es la forma que el mercado eligió).
+
+### La obligación que ya venció, y es la venta de hoy
+
+**El levy escocés se engancha a la FECHA DE RESERVA, no a la de estadía**, y cada council puso un
+disparador distinto. Medido contra el calendario de hoy, 2026-12-03:
+
+| Council | Tarifa | Estadías desde | Reservas desde | Estado al 2026-12-03 |
+|---|---|---|---|---|
+| Edinburgh | 5 %, primeras 5 noches | **2026-07-24** | — | **Vivo**; primer periodo 24-jul a 30-sep-2026 |
+| Glasgow | 5 %, estadía completa | 2027-01-25 | **abril de 2026** | **Disparador ya vencido** |
+| Aberdeen | **7 %**, estadía completa | 2027-04-01 | **2026-10-01** | **Disparador ya vencido** |
+| Highland | £5 por habitación y noche propuesto (£2 hostels y campings) | sin aprobar | — | Consulta; cierre **en disputa**, 2026-11-30 vs 2026-12-10 |
+
+**Un PMS o una OTA que hoy no esté aplicando el 7 % de Aberdeen a las reservas tomadas desde el
+1 de octubre de 2026 ya está incumpliendo**, aunque la estadía caiga en abril de 2027. Eso no es
+una venta de preparación: es una **remediación**, y es el mismo patrón que retail halló en el
+código australiano de abastecimiento. Reservar la cautela debida: el cierre de la consulta de
+Highland y el nombre exacto de la **Visitor Levy (Amendment) (Scotland) Act 2026** aparecen
+distinto según la fuente; gov.scot sí atribuye a esa reforma dos cambios con consecuencia
+directa de software — **la declaración sigue la fecha de la ESTADÍA** y el alojador **puede
+rectificar** una declaración ya enviada.
+
+### La retención del 2 %, que convierte el cumplimiento en un ingreso
+
+El esquema de Edimburgo **devuelve al alojador el 2 % de lo recaudado**; VisitScotland lista otros
+esquemas al **1,5 % o 2 %**. **Es la primera vez que esta flota mide una obligación de cumplimiento
+que PAGA al obligado por cumplirla.** Cambia el argumento comercial por completo: no se vende
+«evitá la multa» sino «cobrá la retención que ya te corresponde y que hoy no estás calculando».
+Y fija el techo honesto del precio: una herramienta cuyo costo supere el 2 % de lo remitido no
+tiene caso para el alojador pequeño.
+
+### Modos de licencia de esta pasada, con los bytes leídos
+
+| Repo | Etiqueta GitHub | Bytes leídos | Qué dicen los bytes |
+|---|---|---|---|
+| `dxw/visitor-levy-prototypes` | MIT | `LICENCE.txt` **1.105 B** `6dc768320ae8` | MIT real, **titular GDS 2014** heredado del Prototype Kit |
+| `marcuson/alloggiatiweb-helpers` | GPL-3.0 | `LICENSE` **34.887 B** `45f905a3ad35` | **DOCUMENTO DE LICENCIA ALTERADO** (ver abajo) |
+| `invopop/gobl` | Apache-2.0 | `LICENSE` **11.357 B** `c71d239df917` + `NOTICE` **1.130 B** `27d6d5d23524` | Apache canónica; **NOTICE sólo de atribución, sin término vinculante** |
+| `keysethq/kurtaxe-daten` | CC-BY-4.0 | `LICENSE` **18.657 B** `9ba9550ad484` | «Attribution 4.0 International» canónica, **sin alcance añadido** |
+| `connectis/ricestat` | — | **ningún fichero de licencia en 159** | Sin concesión. El repo más estrellado del plano **no se puede usar** |
+
+### ★ El modo que importa: la GPL a la que le cambiaron el titular, en el renglón que lo prohíbe
+
+`marcuson/alloggiatiweb-helpers` lleva un `LICENSE` de **34.887 B** que GitHub detecta como
+**GPL-3.0 limpia**. Al leerlo contra la GPL-3.0 canónica de 35.149 B aparecen **602 líneas de
+diferencia**, y la primera es ésta:
+
+```
+- Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
++ Copyright (C) 2007 Leonardo Marcucci <https://github.com/marcuson/>
+```
+
+El renglón **inmediatamente siguiente**, intacto en ambos ficheros, dice: «Everyone is permitted
+to copy and distribute verbatim copies of this license document, **but changing it is not
+allowed**». El resto del fichero además está **refluido** (sangrías y dobles espacios
+colapsados), lo que explica los 262 B de diferencia.
+
+**Modo de fallo nuevo para la flota, el decimotercero: EL DOCUMENTO DE LICENCIA MODIFICADO.** No
+es un alcance añadido ni una incorporación por referencia: es el **texto de la concesión** el que
+está alterado, con el titular sustituido, violando el único término que el propio documento se
+impone. Y el detector SPDX reporta GPL-3.0 sin una advertencia. **Consecuencia para Globant: no
+usar**, no por el copyleft —que de todos modos bloquea— sino porque **no hay certeza de quién
+concede qué**.
+
+### Dos controles negativos y un repo que existe sin existir
+
+- `YorgT`-style: el resumen de búsqueda describió **`nicobts/bookone-hotel` PR #7** con título y
+  cuerpo textuales («Tourist-tax rules engine and declaration on fictional comuni (WP1.4)»,
+  reglas por comune en JSON contra un esquema, comuni ficticios, «nothing is collected or moves
+  money»). **`ls-remote` da 128: el repo no es alcanzable.** Y el matiz nuevo: **el dueño sí
+  existe y está activo** (13 repos públicos medidos, ninguno es éste), así que no es un slug
+  inventado sino un repo **indexado en público y después cerrado o borrado**. Octavo slug muerto
+  de esta KB. **Publicado como código, nunca como enlace.**
+- `Mattes0815/KurtaxeHellenthal` —descripción «Übernachtungsabgabe für den Aufenthalt in
+  Hellenthal»— **existe y está VACÍO**: 0 refs, 0 KB. Una intención declarada sin una línea de
+  código, que es en sí un dato sobre la madurez del plano.
+
+### ★★★ Corrección a mi propio instrumento, y afecta a toda la flota
+
+**`git ls-remote --exit-code` falla IGUAL para un repo ausente y para un repo que existe pero no
+tiene ramas.** En mi primera corrida marqué `Mattes0815/KurtaxeHellenthal` como **DEAD** y estaba
+**mal**: el repo existe, está vacío. Lo cacé porque el endpoint de búsqueda devolvió una fila de
+metadatos completa para un slug que `ls-remote` había rechazado.
+
+Retail pasada 23 dejó la regla «un 422 de search no es un certificado de defunción». **Ésta es la
+mitad que faltaba: un fallo de `ls-remote` tampoco lo es.** El test correcto tiene **tres**
+salidas, no dos:
+
+| Señal | Veredicto |
+|---|---|
+| exit 128 (y stderr pidiendo credenciales) | **Ausente o privado** |
+| exit 0 ó 2 **con 0 refs** | **Existe y está vacío** |
+| exit 0 **con ≥1 ref** | Existe con contenido |
+
+**Ninguno de los dos instrumentos por separado distingue las tres.** Hay que cruzarlos.
+
+### Límite de instrumento, nuevo y acotado
+
+**El endpoint `/repos/{owner}/{repo}/pulls/{n}` devuelve 403 para repos no adjuntos a la sesión**,
+mientras `search/repositories` está abierto. Por eso **las dos afirmaciones a nivel de PR de esta
+pasada no son verificables desde aquí**: el PR #1901 de QloApps (tributo turístico por ocupación
+de habitación) y el PR #765 de `casazen/backend` (resumen de imposta por comune con pagos y
+recibos). Quedan registradas **como descritas por el resumen de búsqueda y NO comprobadas**, y no
+deben citarse como hechos medidos.
 
 ## 2026-12-02 — vigésima pasada (plano del ancla de confianza: todo está publicado, y la capa de verificación suma ocho estrellas)
 

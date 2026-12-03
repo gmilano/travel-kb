@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -2182,3 +2182,72 @@ dio «NO LICENSE FILE» para `ZeroPass/dmrtd` y `ZeroPass/pymrtd`, que llevan **
 listando el árbol de raíz** (`git ls-tree --name-only HEAD`), nunca enumerando nombres. Con ese
 método, las ausencias de `E3V3A/JMRTD`, `nicocha/CSCA-masterlist`, `theinfinityway/csca` y del
 único repo de DTC quedan **probadas**, no supuestas.
+
+## El tributo de pernoctación — la capa fundacional son un dataset, un esquema y una librería horizontal (2026-12-03, vigesimoprimera pasada)
+
+**Qué cuenta como fundacional en este plano.** No un PMS ni una calculadora, sino las tres cosas
+sobre las que se puede apoyar algo que dure: **la norma como dato**, **el formato de cable** y
+**la emisión del comprobante**. Medidas las tres, con licencia leída del fichero y último commit
+de la rama default.
+
+| Repo | Licencia (**fichero leído**) | ★ | Rama | Último commit | Capa |
+|---|---|---|---|---|---|
+| [`keysethq/kurtaxe-daten`](https://github.com/keysethq/kurtaxe-daten) | **CC-BY-4.0** (`LICENSE`, 18.657 B `9ba9550ad484`) | 0★ | `main` | **2026-12-01** | **La norma como dato.** 351 localidades alemanas, JSON y CSV, cita literal y sha256 del PDF por tarifa |
+| [`connectis/ricestat`](https://github.com/connectis/ricestat) | **NINGUNA** (0 ficheros de licencia en 159) | **13★**, 8 forks | `master` | 2026-08-27 | **El formato de cable.** `webci.xsd` de 41.586 B con `ImpostaSoggiornoType` |
+| [`invopop/gobl`](https://github.com/invopop/gobl) | **Apache-2.0** (`LICENSE`, 11.357 B `c71d239df917`) + `NOTICE` (1.130 B `27d6d5d23524`) | **323★**, 92 forks | `main` | **2026-12-02** | **La emisión.** Documento fiscal con impuestos por jurisdicción |
+| [`benstaydev/japan-stay-tax`](https://github.com/benstaydev/japan-stay-tax) | **MIT** (`LICENSE`, 1.069 B `4db239105de4`) | 1★ | `main` | **2026-12-02** | **El único cálculo de APAC.** 宿泊税 por municipio y banda |
+| [`pvilas/hospedajes`](https://github.com/pvilas/hospedajes) | **GPL-3.0** (`LICENSE`, 35.149 B `3972dc9744f6`) | 6★ | `main` | 2023-05-12 | Registro de huéspedes español (RD 933/2021). **Copyleft: referencia, no dependencia** |
+
+**Son cinco filas y sólo tres son usables en un entregable de cliente** —el dataset CC-BY, la
+Apache-2.0 y la MIT de 1★—. El esquema que resolvió el problema de fondo no tiene concesión y el
+registro español es GPL.
+
+### El tamaño real de la capa, y la comparación que la ordena
+
+Medido sobre los clones, no estimado:
+
+| Artefacto | Tamaño medido | Qué significa |
+|---|---|---|
+| `kurtaxe-daten` | **360 ficheros**, de los cuales **353 JSON**; 17 MB | Un fichero por localidad más el agregado y el calculador |
+| `ricestat` | **159 ficheros**; `webci.xsd` de 41.586 B | Esquema más una veintena de ejemplos de petición por operación |
+| `gobl` | 12,8 MB de árbol, 323★ | Librería madura, ajena al vertical |
+| `japan-stay-tax` | 279 KB | Un autor |
+| El resto del plano | **de 1 a 70 ficheros** | `AOP90/canton-lodging-tax-redesign` tiene **un (1) fichero**; `nicolapiccolboni/verona-tassa-soggiorno`, **dos** |
+
+**La capa fundacional de este plano pesa, en lo utilizable, menos que un PMS pequeño** — y la
+mitad de ese peso es **un país**.
+
+### La pieza que falta, nombrada con precisión
+
+Lo que no existe en ninguna licencia, ningún idioma y ninguna región: **un registro de regímenes
+de tributo de pernoctación con validez temporal**. Es decir, una estructura que responda «para una
+noche del 2027-03-14 en este municipio, con este precio, este canal de venta y este huésped: qué
+tarifa, qué base, qué exención, qué tope, y **con qué documento se prueba**».
+
+`kurtaxe-daten` **es exactamente eso para Alemania** —incluido el calendario futuro en
+`aenderungen.json`, con 24 cambios ya decididos—. Nadie lo ha hecho para Italia (donde una fuente
+sectorial habla de ~1.409 comuni, sin confirmar), ni para los **~4.000 ± tributos de alojamiento
+de administración local en ~30 estados** que el State Tax Research Institute estima para Estados
+Unidos vía Avalara, ni para el ISH mexicano estado por estado.
+
+**La forma de construirlo ya está demostrada y es copiable con atribución.** Lo que no está
+demostrado es que se pueda mantener: `kurtaxe-daten` sostiene 351 localidades con un espejo
+diario automatizado; el mismo método sobre ~4.000 jurisdicciones estadounidenses administradas
+—según Avalara— con frecuencia por **organismos de turismo y no por recaudadores, y sin que
+exista un listado completo** (el Comptroller de Texas lo ha dicho de su propio estado) es un
+problema de otro orden, y es honesto decir que no sabemos si cierra.
+
+### Huecos de esta capa, buscados y declarados
+
+- **Corea, Vietnam, Tailandia y Nueva Zelanda: no medidos.** La búsqueda de APAC devolvió
+  únicamente material de Bali. No es ausencia de tributo, es **ausencia de cobertura mía**.
+- **Argentina y Colombia: buscados, cero resultados relevantes.** La consulta por tasa turística
+  en ambos países no devolvió ni norma dada ni herramienta.
+- **El formato de cable de los portales no italianos: no buscado.** `ricestat` cubre Italia.
+  No medí si `visitorlevy.scot`, el SES.HOSPEDAJES español o los portales municipales alemanes
+  publican un esquema; para Escocia la señal indirecta es que el Estado ofrece el portal, no el
+  formato.
+- **El historial de `kurtaxe-daten` como registro de cambios: afirmado por su README, no
+  verificado por mí.** Lo cloné con `--depth 1`, así que la afirmación «el historial es el
+  changelog» queda **sin comprobar**; los campos `changedOn` y `verifiedOn` sí los leí.
+
