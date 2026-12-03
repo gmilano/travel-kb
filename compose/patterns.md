@@ -3065,3 +3065,181 @@ cada noche la cita y el hash del documento que fija la tarifa**.
 obligatorio, **el agente no compite con el portal** — se pone antes, decide qué declarar, y deja
 rastro de por qué.
 
+
+## Receta 67 — El validador de SCR que no hereda la licencia (la receta de EMEA)
+
+**Problema.** Hay que leer, validar y emitir mensajes de franja (SCR/SHL/SMA) en un entregable de
+cliente, y lo único que implementa la gramática es **GPL-3.0**.
+
+**Piezas, con licencia leída.**
+
+| Pieza | Repo | Licencia | Rol en la receta |
+|---|---|---|---|
+| Gramática de referencia | [`rok/ssim`](https://github.com/rok/ssim) | **GPL-3.0** | **Oráculo de prueba, nunca dependencia** |
+| Corpus de mensajes reales | `rok/ssim` → `test/data/slots_{austria,belgium,netherlands}.yml` | GPL-3.0 (datos) | **Las pruebas** |
+| Base tipada permisiva | [`skhrvg/iata-ssim`](https://github.com/skhrvg/iata-ssim) | **MIT** | El esqueleto: vocabulario cap. 2, validación, `utils/slice.ts` |
+
+**Cómo se cablea, y el orden importa.**
+
+1. **No enlazar `rok/ssim`.** Se lo corre **como proceso aparte**, por CLI, sólo en el banco de
+   pruebas. Es el oráculo contra el que se compara, y nunca entra al artefacto entregado.
+2. **Implementar `src/scr/` dentro de la base MIT**, que es el submódulo que su propio README ya
+   declara *planned*. Se reutiliza de ahí el vocabulario del capítulo 2 y los helpers de corte de
+   bytes (`utils/slice.ts`, `date.ts`, `days.ts`), que **son los mismos para el capítulo 6**.
+3. **Los ocho tipos de mensaje a soportar**, tomados de la gramática observada:
+   `SAL | SAQ | SCR | SHL | SIR | SMA | WCR | WIR`. Encabezado: tipo, referencia del creador,
+   temporada (`S17`/`W26`), día y mes, aeropuerto, `REYT/` opcional.
+4. **Validar contra el corpus**: parsear los tres ficheros de coordinador con ambas
+   implementaciones y **exigir árboles equivalentes**. Un fixture que difiere es un bug propio, no
+   del oráculo.
+5. **Publicar el submódulo aguas arriba.** Es el hueco que el mantenedor **pidió por escrito** en
+   su hoja de ruta; es contribución, no fork.
+
+**Por qué es limpia la separación.** La GPL se dispara por **distribución de obra derivada**. Un
+oráculo de prueba ejecutado como binario separado en CI, cuyos bytes no se entregan, no crea obra
+derivada del artefacto. ⚠️ **Esto es razonamiento de ingeniería, no asesoría legal: hay que pasarlo
+por legales del cliente antes de facturarlo**, y la ruta conservadora es reimplementar desde el
+manual IATA (de pago, **no leído en esta pasada**).
+
+## Receta 68 — El contador de la serie, con el reloj correcto (la receta que vale en las cuatro regiones)
+
+**Problema.** Decir, antes del cierre de temporada y con rastro auditable, si una **serie** de
+franjas va a cruzar el umbral de uso que preserva la precedencia histórica.
+
+**Esto no es un solucionador.** Es aritmética sobre un calendario, y por eso **ninguno de los siete
+repos de «optimización de franjas» sirve**: seis optimizan **puertas**, que es un recurso del día,
+y la franja es un **derecho de temporada**.
+
+**Cómo se cablea.**
+
+1. **Entrada: la serie asignada**, parseada con la Receta 67 — no el horario publicado. El horario
+   es lo que se vendió; la serie es lo que se asignó.
+2. **⚠️ El reloj: off-block / on-block.** Según la guía de ACL de junio de 2026, el horario de
+   franja **no** es despegue ni aterrizaje. **Si la fuente del cumplimiento es ADS-B o una hora de
+   pista, el resultado está sistemáticamente mal** por los minutos de rodaje. La fuente correcta es
+   el dato de bloques del operador (ACARS/OOOI), no una API de seguimiento de vuelos.
+3. **El umbral, por jurisdicción y parametrizado — nunca una constante:**
+
+| Jurisdicción | Umbral | Estado a 2026-12-03 |
+|---|---|---|
+| UE (Reg. 95/93 art. 10) | **80 %** | Vigente. *Fitness check* con consulta cerrada 2025-10-28, **sin conclusiones publicadas**; reforma reportada **estancada** |
+| Reino Unido | **80 %**, con devolución de hasta el **10 %** en S26 y W26/27 | Vigente, con alivio |
+| EE. UU. (JFK, LGA) | **80 %** de base, **waived** hasta octubre de 2027 | **Suspendido**; devolución de hasta el 10 %, **sin reasignación** |
+| México (AFAC, Nivel 3) | **80 %** ⚠️ **fuentes en conflicto** (una dice «≥80 % en la temporada equivalente anterior», otra dice «reducido de 85 % a 80 %») | Bases Generales **2026-08-13** |
+| Brasil (ANAC) | no medido | Resolución **682 de junio de 2022**; sin cambios 2026 hallados |
+
+4. **Salida: el expediente, no el número.** Por cada franja de la serie: la norma aplicada con cita,
+   el umbral usado, el dato de bloques, y el **sha256** del documento que fija el umbral. **Una
+   cifra sin la cita y el hash del documento que la fija no es un dato** — regla de la pasada 21,
+   y acá es lo único defendible ante un coordinador.
+
+**Lo que esta receta NO hace, y hay que decirlo en la propuesta:** no decide. Propone. Ver Patrón 22.
+
+## Receta 69 — El lector del registro público mexicano (la receta de LATAM, y es la de ventana más corta)
+
+**Problema.** México es **la única jurisdicción de las cuatro regiones** que obliga a publicar un
+registro auditable de franjas solicitadas, asignadas, modificadas, devueltas y canceladas (Bases
+Generales de AFAC, **2026-08-13**). **El dato está mandatado; la herramienta no existe: cero
+repositorios de franjas en LATAM.**
+
+**Cómo se cablea.**
+
+1. **Ingesta del registro de AFAC** con el patrón de procedencia de `keysethq/kurtaxe-daten`
+   (CC-BY-4.0, hallado en la pasada 21): por cada registro, **la cita, el enlace, el sha256 del
+   documento y la fecha de verificación**. Es el único patrón de esta KB que sobrevive a una
+   auditoría.
+2. **Reconstruir la serie y el histórico** desde los eventos del registro (solicitada → asignada →
+   modificada → devuelta/cancelada). El registro es **por diseño** una fuente de eventos: eso es
+   exactamente lo que hace computable la precedencia sin tener acceso al sistema del coordinador.
+3. **Aplicar las reglas mexicanas, que no son las del WASG** y por eso no se puede reusar un modelo
+   europeo tal cual:
+   - **Nuevo entrante = aerolínea con menos de SIETE franjas programadas** en el aeropuerto el día
+     de la solicitud (decreto de junio de 2026).
+   - **Al menos el 50 %** de las franjas del *pool* de reserva va a nuevos entrantes.
+   - **Transferencia bloqueada** hasta operar la franja **dos temporadas equivalentes**, y **cuatro**
+     si se obtuvo como nuevo entrante.
+4. **El producto vendible: el detector de elegibilidad y el reloj de transferencia.** Las dos reglas
+   de arriba son **condiciones aritméticas sobre el propio registro público** — se pueden computar
+   sin datos privados, y nadie las computa.
+
+⚠️ **Caducidad y cautelas.** AICM es **el único aeródromo comercial mexicano declarado saturado**
+(a agosto de 2026); su capacidad se reporta en **44 → 46 operaciones/hora** con fuentes en
+conflicto. Las Guías de Nivel 2 son del **2026-09-04**. El DOT de EE. UU. **revocó su Orden 213-2 el
+2026-10-16**. **Nada de esto fue leído en el DOF**: `irglobal.com` no resuelve desde esta sesión y
+no hubo acceso a texto primario. **Confirmar en el DOF antes de citar cifras en una propuesta.**
+
+## Receta 70 — El agente de hotel que hereda la baranda en lugar de construirla (la receta de APAC)
+
+**Problema.** Poner un agente sobre operación hotelera real sin construir primero autenticación,
+autorización, auditoría y guardarraíles de precio — que es donde mueren estos proyectos.
+
+**Pieza central.** [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms), **Apache-2.0**
+(11.358 B, sha256 `cfc7749b96f6`), 121★, 2.167 ficheros, commit **2026-12-02**, v1.0 del
+**2026-07-05**. Sobre Frappe.
+
+**Lo que ya trae, y por eso no se construye.**
+
+1. **178 herramientas MCP gobernadas** — cifra **verificada contando los 178 encabezados**
+   `### \`nombre()\`` de `docs-site/mcp-tools.md`, que se **genera** desde `kamra/mcp_tools.py`
+   (2.845 líneas, tupla `TOOLS`, `TOOL_COUNT = len(TOOLS)`, índice `BY_NAME`). No es la cifra del
+   README.
+2. **OAuth para MCP como entidad de primera clase**: doctypes `mcp_oauth_client` y `mcp_oauth_grant`,
+   `mcp_access.py` con **dos roles** que abren el servidor, asignados por un admin del hotel, y
+   `require_roles` en cada endpoint. **El agente corre como la persona conectada; no tiene carril
+   propio.**
+3. **Un solo camino de escritura** para mostrador, REST, asistente y clientes MCP, con **Activity
+   Log de quién, qué y por qué** en cada cambio.
+4. **La baranda de precio ya implementada:** «*Prices always come from Kamra … it never invents a
+   number, and rate guardrails refuse anything outside the floor and ceiling.*»
+
+**Cómo se conecta, literal:**
+
+```bash
+claude mcp add --transport http kamra https://pms.tuhotel.example/mcp
+```
+
+**Qué se construye encima.** Sólo lo que el PMS no sabe: el plano del tributo de pernoctación
+(pasada 21) y el de la franja, si el cliente opera vuelos. **La baranda no se reimplementa: se
+hereda.**
+
+**Alternativa y advertencia.** [`TelivityAI/haip`](https://github.com/TelivityAI/haip) es también
+**Apache-2.0** (10.760 B, `856482d34bf7`, **sin alcance añadido ⇒ concesión completa**) con 1.878
+ficheros, pero **sólo 2 ficheros mencionan MCP** contra **194** de Kamra: ahí la capa de gobierno
+**hay que construirla**. Y **no usar [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps)** en un
+entregable pese a sus **14.538★**: es **OSL-3.0**, copyleft con disparador por uso en red.
+
+## Patrón 22 — «El agente propone la devolución, el coordinador la acepta»: la baranda propia del plano de la franja
+
+Cada plano de esta KB deja una baranda. El del tributo dejó «el agente calcula, el agente no
+certifica». **Éste es más estricto, porque el objeto en juego no es una cifra: es un derecho
+heredable que, perdido, no se recompra.**
+
+**La regla.** Un agente de este plano puede **parsear, computar, proyectar y redactar**. **No puede
+emitir** el mensaje que cede, devuelve o renuncia a una franja.
+
+**Por qué, y no es timidez.**
+
+- **La acción es irreversible y asimétrica.** Devolver una franja de más cuesta el **derecho
+  histórico**; devolver una de menos cuesta una multa de **£2.000** (medida: ACL a British Airways,
+  una operación, verano 2026). **Cuatro órdenes de magnitud entre los dos errores.** Ante esa
+  asimetría, el agente debe equivocarse **siempre** hacia la inacción.
+- **La aceptación es de un tercero con estatuto.** La franja la confirma el **coordinador
+  designado** (ACL, JSC, AFAC, ANAC) — la sexta barrera del catálogo de la flota. El agente no es
+  parte del acto administrativo.
+- **El reloj es de bloques**, y el agente casi nunca tiene la fuente correcta. Si su dato viene de
+  seguimiento de vuelos, **su cifra está mal y no lo sabe**.
+
+**Cómo se implementa la baranda, concretamente.**
+
+| Capacidad | Permitida al agente | Reservada a la persona |
+|---|---|---|
+| Parsear SCR/SIR, reconstruir la serie | **Sí** | — |
+| Computar uso contra umbral y proyectar cierre | **Sí** | — |
+| Redactar el SCR de devolución **en borrador** | **Sí** | — |
+| **Transmitir** al coordinador | **No** | **Sí, con doble confirmación** |
+| Aceptar una reasignación | **No** | **Sí** |
+
+**Y la condición de parada que hay que codificar:** si la fuente del dato de uso **no** es de
+bloques, el agente **no emite cifra de cumplimiento** — devuelve «indeterminable por fuente» y
+nombra la fuente que le falta. **Un número con el reloj equivocado es peor que ningún número**,
+porque se defiende igual de bien ante el cliente y igual de mal ante el coordinador.

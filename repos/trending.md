@@ -11,6 +11,94 @@ updated: 2026-12-03
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-03 — vigesimosegunda pasada (plano de la franja: el censo son 13 repos, el mejor activo es un corpus de fixtures y el más estrellado del vertical es OSL-3.0)
+
+### El censo completo del plano, por licencia
+
+| Grupo | Cuántos | Licencias medidas | Veredicto para un entregable |
+|---|---|---|---|
+| Formato de cable SSIM | 4 | 2 × **GPL-3.0**, 2 × **MIT** | Los MIT **no** hablan SCR; los GPL sí |
+| Optimización (franja/puerta/pista) | 7 | **0 licencias**, 7 sin fichero | **Ninguno tomable** |
+| Plataforma PMS abierta | 3 vivos + 1 muerto | **Apache-2.0**, Apache-2.0, **OSL-3.0** | Dos tomables, el más estrellado no |
+
+### Los permisivos del formato de cable: dos, y ninguno hace lo que hace falta
+
+- [`skhrvg/iata-ssim`](https://github.com/skhrvg/iata-ssim) — **MIT**, 2★, 75 ficheros, commit
+  2026-05-14. TypeScript, tipado, con validación y vocabulario de Chapter 2. **Es el mejor código
+  del plano y sólo cubre el capítulo 7.** Su hoja de ruta promete SSM (cap. 4), ASM (cap. 5) y
+  **SCR (cap. 6)** como submódulos; hoy `src/` sólo tiene `src/sds/`.
+- [`ezzaze/ssim-parser`](https://github.com/ezzaze/ssim-parser) — **MIT**, 3★, 31 ficheros, commit
+  2026-04-03. PHP, extrae horarios. Curiosidad de metadato: su `LICENSE.md` dice
+  `Copyright (c) ezzaze <me@ezzaze.com>` **sin año**, con lo que el cómputo de plazos es
+  indeterminable desde el fichero.
+
+### El copyleft, que es donde está la capacidad
+
+- [`rok/ssim`](https://github.com/rok/ssim) — **GPL-3.0**, 23 ficheros, commit **2023-03-08**,
+  estrellas **no obtenibles (422)** y **vivo**. Añade `ssim/regexes.py` (que el original no tiene)
+  con los ocho tipos de mensaje `SAL|SAQ|SCR|SHL|SIR|SMA|WCR|WIR`, más fixtures de tres
+  coordinadores.
+- [`ramonvanschaik/ssim`](https://github.com/ramonvanschaik/ssim) — **GPL-3.0**, **0★ / 28 forks**,
+  20 ficheros, commit **2017-05-23**. La relación 0★/28f es el dato: **la gente lo forkea para
+  usarlo y no lo marca**. En este plano las estrellas no miden adopción.
+- Licencia **byte a byte idéntica** entre original y fork: 35.134 B, sha256 `8cb3fb032c19`, texto
+  canónico GPL-3.0 «Version 3, 29 June 2007». Una sola sha para los dos.
+
+### ★★★ Calibración de sha **entre industrias**, y es la primera de la flota
+
+El `license.txt` de [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) mide
+**11.358 B, sha256 `cfc7749b96f6`** — **los mismos bytes exactos** que la KB de **retail** registró
+de forma independiente en `hzbarcea/x12-parser` (plano de fondos comerciales) y, antes, en su plano
+de valor almacenado. **Dos industrias, tres planos, tres caminos independientes, una sha.** Hasta
+ahora la calibración cruzada se había logrado *dentro* de una KB; ésta es **entre KBs**, y confirma
+el método: **hash o nada**.
+
+Y confirma además el arreglo del matcher que retail dejó anotado: el fichero se llama
+`license.txt` **en minúscula y con sufijo**. Un matcher que exija `LICENSE` exacto lo pierde. El
+patrón correcto, que usé: `^(licen[cs]e|copying|unlicense|notice)[^/]*$`.
+
+### Quinta talla de Apache-2.0 en el registro de la flota, y hay que leerla
+
+[`TelivityAI/haip`](https://github.com/TelivityAI/haip) — **Apache-2.0**, 63★, 1.878 ficheros,
+commit 2026-11-29. Su `LICENSE` mide **10.760 B, sha256 `856482d34bf7`**: talla **nueva**, no
+vista antes en la flota. `grep APPENDIX` = **0** (sin apéndice) pero **sí** trae la estrofa
+«you may not use this file except in compliance with the License» incorporada. Buscadas
+expresamente cláusulas de alcance añadido (`you may not use ... except in connection with`,
+`customer`, `consent`, `telemetry`): **ninguna**. ⇒ **concesión completa.** Quinta talla distinta en
+el registro y la talla **sigue sin separar nada**: hay que leer por dos cosas, alcance añadido y si
+apunta al texto canónico.
+
+### Refinamiento de la lección 11 de retail (NOTICE), porque genera falsos positivos
+
+Retail dejó dicho: «añadir `NOTICE` a todo barrido de licencias». Correcto, **pero hay que anclarlo
+a la raíz**. En `Kamra-PMS/kamra-pms` el barrido por ruta encontró **12 ficheros con «notice»** y
+**nueve con lenguaje de consentimiento** — y **ninguno es un NOTICE de licencia**: son
+`PrivacyNotice.tsx` y sus traducciones i18n (`bn`, `hi`, `kn`, `ml`, `mr`, `ta`, `te`), es decir
+**avisos de privacidad del producto**. No hay NOTICE en la raíz. ⇒ **barrer `^notice[^/]*$` en la
+raíz; un `notice` en cualquier ruta es interfaz de producto, no término vinculante.**
+
+### El más estrellado del vertical, y la trampa
+
+[`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) — **14.538★ / 847 forks**, `pushed_at`
+2026-11-20, y **OSL-3.0**. *Open Software License 3.0*: copyleft fuerte, con disparador por **uso
+en red**. **Primer OSL-3.0 del registro de esta KB** y **fuera** del conjunto MIT/Apache/BSD.
+El PMS abierto con más tracción del vertical no se puede empaquetar en un entregable, y los dos
+que sí (Apache-2.0) suman 184★ entre ambos.
+
+### Divergencia `pushed_at` vs último commit real (regla de la pasada 8, reproducida)
+
+| Repo | `pushed_at` | Último commit en la rama por defecto | Divergencia |
+|---|---|---|---|
+| `ezzaze/ssim-parser` | 2026-04-04 | 2026-04-03 | ~1 día (sano) |
+| `skhrvg/iata-ssim` | 2026-05-14 | 2026-05-14 | ninguna |
+| `Kamra-PMS/kamra-pms` | 2026-12-02T17:28 | 2026-12-02 22:58 +0530 | ninguna; **vivo hoy** |
+| `TelivityAI/haip` | n/d (no leído) | 2026-11-29 | no medida |
+| `ramonvanschaik/ssim` | 2017-05-23 | 2017-05-23 | ninguna |
+
+Esta vez **no** hubo divergencia grande, y conviene decirlo: la regla de la pasada 8 es una
+advertencia, no una ley. Lo que **sí** se repitió es el otro riesgo: `Kamra-PMS` tenía `pushed_at`
+de **hace horas** y estuve a punto de escribir «commiteado hoy» sin comprobar la rama.
+
 ## 2026-12-03 — vigesimoprimera pasada (plano del tributo de pernoctación: el censo completo son 23 repos, el mejor es un dataset alemán CC-BY y el más estrellado no tiene licencia)
 
 **El censo, no una muestra.** Barrido `in:name` sobre catorce términos en cinco idiomas

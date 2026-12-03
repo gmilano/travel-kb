@@ -1084,3 +1084,80 @@ auditable de con qué norma se calculó cada noche.
 - **TaxLens** apareció como «API gratuita de impuesto de alojamiento» en una nota de prensa; **su
   listado no declara licencia**, así que **no entra** como pieza abierta.
 
+
+## Plataformas del plano de la franja, y la que resultó ser el hallazgo (2026-12-03, pasada 22)
+
+### No hay plataforma de franjas. Hay dos PMS Apache-2.0 y una trampa de licencia
+
+Buscando plataforma vertical para este plano el resultado es claro y negativo: **ninguna plataforma
+abierta modela una franja aeroportuaria.** Lo que sí hay, medido y con licencia leída:
+
+| Plataforma | Repo | Licencia (leída en bytes) | ★ | Ficheros | Commit | Veredicto |
+|---|---|---|---|---|---|---|
+| **Kamra PMS** | [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | **Apache-2.0** (11.358 B, `cfc7749b96f6`) | 121★ | 2.167 | 2026-12-02 | **Tomable y es el hallazgo del plano** |
+| **HAIP** | [`TelivityAI/haip`](https://github.com/TelivityAI/haip) | **Apache-2.0** (10.760 B, `856482d34bf7`, sin alcance añadido) | 63★ | 1.878 | 2026-11-29 | Tomable; **sólo 2 ficheros mencionan MCP** |
+| **QloApps** | [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | **OSL-3.0** | **14.538★** / 847f | n/m | 2026-11-20 | ⚠️ **copyleft con disparador de red — no empaquetable** |
+| miniCal | — | — | — | — | — | **MUERTO**: 404 en `ls-remote`. Control negativo |
+
+**La forma de la capa, en una línea: el 98 % de las estrellas está en la licencia que no se puede
+usar.** QloApps solo tiene 14.538★; los dos Apache-2.0 suman 184★.
+
+### ★★★ Kamra PMS: un tercero implementó, en producción y con licencia, la baranda que esta KB derivó
+
+Esto es el equivalente del hallazgo de `kurtaxe-daten` en la pasada 21, y es más fuerte.
+
+Esta KB viene sosteniendo, pasada tras pasada, una regla de diseño propia: **el agente calcula y
+propone, pero no fija el precio ajeno ni certifica** (Patrón 17 «el agente que no fija el precio
+ajeno», Patrón 21 «el agente calcula, el agente no certifica»). Era **nuestra** regla, derivada de
+los planos normativos.
+
+`Kamra-PMS` la tiene **escrita en su README y respaldada por el código**, y lo dice así:
+
+> «**Prices always come from Kamra.** Quotes, tax, deposits and availability are computed by
+> Kamra's pricing code. An AI can ask for a quote or post a charge; **it never invents a number**,
+> and rate guardrails refuse anything outside the floor and ceiling.»
+
+Y la arquitectura que lo hace cumplir, medida en el árbol, no en el README:
+
+- **Un solo camino de escritura.** El mostrador, la API REST, el asistente y los clientes MCP
+  llaman a las **mismas funciones gobernadas**; cada llamada se verifica contra los roles y la
+  propiedad de la persona, y **todo cambio queda en el Activity Log con quién, qué y por qué**.
+- **178 herramientas MCP gobernadas**, y **el número es verificable**: `docs-site/mcp-tools.md` se
+  **genera** desde `kamra/mcp_tools.py` con `gen_mcp_tools.py`, y tiene **exactamente 178
+  encabezados** `### \`nombre()\``. Conté los encabezados del artefacto generado; no cité la cifra
+  del README. (El registro vive en la tupla `TOOLS` de `mcp_tools.py`, 2.845 líneas, con
+  `TOOL_COUNT = len(TOOLS)` y un índice `BY_NAME`.)
+- **OAuth propio para MCP**, como entidades de primera clase: doctypes `mcp_oauth_client` y
+  `mcp_oauth_grant`, más `mcp_access.py` con **dos roles** que abren el servidor, asignados por un
+  admin del hotel, y `require_roles` en cada endpoint. **El agente hereda los permisos de una
+  persona; no tiene un carril propio.**
+- Conexión declarada para Claude y ChatGPT: `claude mcp add --transport http kamra https://pms.<host>/mcp`.
+- v1.0 publicada el **2026-07-05**. Su propia afirmación de ser el primer PMS abierto, gratuito y
+  MCP-nativo es **suya y no la verifiqué**; lo que sí verifiqué es la licencia, el recuento de
+  herramientas y la capa OAuth.
+
+**Por qué importa comercialmente:** es la primera plataforma del vertical sobre la que se puede
+poner un agente **sin construir primero la capa de gobierno**, y con licencia Apache-2.0. Para una
+conversación de hospitality es el punto de partida por defecto desde esta pasada.
+
+### Señal regional que no esperaba, y vale para APAC
+
+`Kamra` es **india**: su i18n trae interfaces en **siete lenguas de India** (`bn`, `hi`, `kn`, `ml`,
+`mr`, `ta`, `te`) además de inglés, alemán, español, árabe RTL, portugués de Brasil, indonesio,
+filipino, vietnamita, suajili y chino simplificado.
+
+Esto corrige, en parte, el hueco de APAC de esta pasada: **la búsqueda de franjas en APAC devolvió
+cero repositorios, pero el PMS abierto más vivo del vertical es de la región.** La oferta de APAC
+existe **una capa por encima** del plano de la franja. No se puede decir «APAC no produce software
+de travel»; sí se puede decir «no produce software de franjas», que es otra cosa.
+
+### Cómo se customiza con AI encima, concretamente
+
+Sobre `Kamra` **no hay que construir la baranda**: ya está. Lo que se construye encima es lo que el
+PMS no sabe, y en este plano es todo lo de la franja. Receta en `compose/patterns.md` (Recetas 67 a
+70). Sobre `HAIP` hay que construir **también** la capa de gobierno: tiene **2 ficheros** que
+mencionan MCP contra **194** de Kamra, así que su etiqueta de «AI platform» es, hoy, de marca.
+
+⚠️ **Procedencia de HAIP:** llegó por un listado de ProductHunt/SourceForge y por un artículo de
+`dev.to` firmado `dusan_telivity` — **la misma organización que publica el repo** (`TelivityAI`).
+Es **autopromoción**, lo cual no lo invalida pero obliga a medir en el árbol, que es lo que hice.

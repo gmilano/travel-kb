@@ -12,6 +12,59 @@ updated: 2026-12-03
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-03 — vigesimosegunda pasada (plano de la franja aeroportuaria: lo permisivo describe el vuelo, lo que mueve el derecho es GPL y está quieto)
+
+Segunda pasada del mismo día calendario. La pasada 21 cubrió el **tributo de pernoctación** y
+avanzó el puntero sin registrarlo; esta abre un plano nuevo, así que **suma en lugar de duplicar**.
+
+**El plano:** la franja (*slot*) en aeropuerto Nivel 3 — el derecho a usar la pista en una ventana,
+heredado por **precedencia histórica** y perdido por una **condición aritmética** (uso < 80 % de la
+temporada). Elegido con un censo anclado **antes** de buscar en la web: `slot` 0, `SCR` 0, `WASG` 0,
+`use-it-or-lose-it` 0, `80/20` 0, `coordinated airport` 0, `EUACA` 0, `historic precedence` 0,
+`grandfather` 0 — contra `EU261` 24 y `accessib` 21, que **sí** están tomados y no se reabren.
+
+### El hallazgo, en una frase
+
+**El mensaje que describe el vuelo tiene implementación permisiva; el mensaje que mueve el derecho
+tiene implementación GPL-3.0 y nueve años de quietud en el original.** SSIM capítulo 7 (horarios)
+está en MIT; SSIM **capítulo 6, el SCR — Slot Clearance Request**, sólo en `ssim` de
+`ramonvanschaik` (2017) y su fork `rok/ssim` (2023), ambos GPL-3.0 con **licencia byte a byte
+idéntica** (35.134 B, sha256 `8cb3fb032c19`).
+
+| Lo que se mueve | Capítulo SSIM | Implementación abierta | Licencia |
+|---|---|---|---|
+| El **horario** del vuelo | 7 (SDS, `.ssim`) | `skhrvg/iata-ssim`, `ezzaze/ssim-parser` | **MIT** |
+| La **franja** (pedir, ceder, devolver, confirmar) | **6 (SCR)** | `rok/ssim`, `ramonvanschaik/ssim` | **GPL-3.0** |
+
+### Instrumento: por qué contar menciones habría dado lo contrario
+
+`skhrvg/iata-ssim` menciona «SCR» en **37 ficheros**. Parece implementado. No lo está: `src/`
+contiene sólo `src/sds/`, **no hay `src/scr/`**, y su README lo lista como *planned* 🟡. Las 37
+menciones son README y hoja de ruta. **Evidencia de árbol negativa > conteo de menciones**, y es la
+misma clase de defecto que el `tenan`→«multi-tenant» de retail: la palabra está, el hecho no.
+
+### Lo que sí hay, y es el corpus que nadie había registrado
+
+`rok/ssim` trae **fixtures reales de tres coordinadores europeos** (`slots_austria.yml`,
+`slots_belgium.yml`, `slots_netherlands.yml`) con mensajes SIR auténticos de Schiphol, temporada
+`S17`. **Es el único corpus abierto de mensajes de franja que esta KB ha encontrado**, y vale más
+que el parser: el parser se reescribe, el corpus de prueba no se consigue.
+
+### 422 no es certificado de defunción (regla de retail, reproducida acá)
+
+`rok/ssim`, `yealexchen/flyai` y `Aadya2007/AI-Airport-Gate-Optimization-Simulator` devuelven
+**422** en `search/repositories` y **están vivos** por `ls-remote`. `minical/minical`, en cambio,
+**está muerto** (404 en `ls-remote`) y aparecía recomendado como PMS abierto en los listados.
+**`ls-remote` manda para existencia; el endpoint de búsqueda manda para estrellas. Nunca inferir
+existencia de la búsqueda.**
+
+### La capa de optimización, y el desplazamiento del objeto que la invalida
+
+Siete repos de «optimización de franjas» verificados: **máximo 1★, cero ficheros de licencia**. Y
+**seis de los siete optimizan PUERTAS o pista, no franjas**. La puerta es un recurso del día; la
+franja es un **derecho de temporada**. Quien busque «airport slot optimization» en GitHub va a
+encontrar trabajo de curso sobre otro problema.
+
 ## 2026-12-03 — vigesimoprimera pasada (plano del tributo de pernoctación: no hay agente, hay recaudadores; y el único artefacto del Estado está archivado)
 
 **La medición de la pasada.** El deber de este plano es idéntico en las cuatro regiones —el

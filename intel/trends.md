@@ -2028,3 +2028,140 @@ consulta** tiene 13★, 8 forks y **ninguna licencia en 159 ficheros**; el que l
 es **CC-BY-4.0 con uso comercial explícito**. Se imita el patrón del primero y se toma el dato del
 segundo.
 
+
+## 79. El mensaje que describe el activo es permisivo; el que lo mueve es copyleft y está quieto
+
+SSIM de IATA tiene nueve capítulos. El **7** describe el vuelo (horarios, `.ssim`); el **6** es el
+**SCR — Slot Clearance Request**, que pide, cede, devuelve y confirma **la franja**. Medido esta
+pasada: el capítulo 7 tiene dos implementaciones **MIT** (`skhrvg/iata-ssim` 2★,
+`ezzaze/ssim-parser` 3★); el capítulo 6 tiene **dos, ambas GPL-3.0**, con el original quieto desde
+**2017** y el fork desde **2023**.
+
+**La regla, que ya es transversal a la flota:** cuando una capa abierta implementa el mensaje
+*descriptivo* y omite el *dispositivo*, no es inmadurez — es que **el mensaje descriptivo lo
+necesitan muchos y el dispositivo lo necesitan pocos y caros**. La KB de retail halló la forma
+idéntica en los fondos comerciales: siete librerías X12 abiertas, **una sola** modelaba el 812
+(el ajuste de débito que se lleva el dinero), y era CDDL de diez años. **Dos industrias, dos
+cuerpos normativos, un mecanismo.**
+
+## 80. En este plano las estrellas no miden adopción, y hay una prueba limpia
+
+`ramonvanschaik/ssim` tiene **0 estrellas y 28 forks**. No es un error de medición: es un repo de
+nicho profesional, donde quien lo usa **lo forkea para adaptarlo** y no tiene incentivo social
+para marcarlo. Su fork `rok/ssim` devuelve **422** en el endpoint de búsqueda y **está vivo**.
+
+**Consecuencia de instrumentación:** en planos B2B profundos, **el ratio forks/estrellas es mejor
+señal de uso que las estrellas**, y un conteo de estrellas igual a cero no autoriza a decir
+«nadie lo usa». Compárese con el plano del tributo (pasada 21), donde el repo más estrellado
+tenía 13★: **los órdenes de magnitud de este vertical son pequeños y hay que leerlos en relativo.**
+
+## 81. 422 no es certificado de defunción — y ahora hay cuatro casos
+
+Retail lo estableció; esta pasada lo reproduce con tres positivos y un negativo limpio:
+`rok/ssim`, `yealexchen/flyai` y `Aadya2007/AI-Airport-Gate-Optimization-Simulator` devuelven
+**422** en `search/repositories` y **viven** (`ls-remote`). `minical/minical`, recomendado como PMS
+abierto por varios listados, **está muerto** (404 en `ls-remote`).
+
+**`ls-remote` manda para existencia; el endpoint de búsqueda manda para estrellas y licencia.
+Nunca inferir existencia de la búsqueda, ni muerte del 422.**
+
+## 82. Contar menciones mide la hoja de ruta, no la implementación
+
+`skhrvg/iata-ssim` menciona «SCR» en **37 ficheros** y «chapter 6» en **5**, y **no implementa
+SCR**: `src/` contiene sólo `src/sds/`, **no existe `src/scr/`**, y su README lo marca *planned*.
+Las menciones son promesa.
+
+**Regla de instrumento, tercera variante de la misma familia** (tras el `tenan`→«multi-tenant» y el
+`PLU`→«plugin» de retail): **la presencia de un término mide intención; sólo el árbol mide
+capacidad.** Para «¿implementa X?» la consulta correcta es por **ruta de directorio**, no por
+contenido.
+
+## 83. El plano tiene un corpus de prueba abierto, y vale más que el parser
+
+`rok/ssim` trae `test/data/slots_austria.yml`, `slots_belgium.yml` y `slots_netherlands.yml`:
+mensajes **SIR auténticos** de tres coordinadores europeos, con temporada `S17`, origen `AMS`,
+línea `REYT/`, códigos de acción y series con rango de fechas y patrón de día semanal.
+
+**Un parser se reescribe en una semana; un corpus de mensajes reales de coordinador no se
+consigue**, porque los mensajes circulan entre aerolínea y coordinador y no se publican. Es el
+activo reutilizable del plano **incluso aceptando que el código es GPL-3.0**: los datos de prueba
+y el código no tienen que compartir destino.
+
+## 84. El reloj de este plano es el de bloques, y ninguna herramienta abierta lo sabe
+
+La guía de ACL de **junio de 2026** interpreta los horarios de franja como **off-block y on-block**,
+no como despegue y aterrizaje, y espera vuelo **exacto** al horario asignado.
+
+Toda herramienta que calcule cumplimiento desde ADS-B, desde horas de pista o desde un horario
+publicado **computa la cifra equivocada de forma silenciosa**: el desfase es el rodaje, que varía
+por aeropuerto y por hora. **Es el requisito más importante del plano y el único que no se puede
+descubrir leyendo código abierto, porque ningún código abierto lo implementa.**
+⚠️ Leído en resumen de fuente secundaria: **`acl-uk.org` da 403 en el CONNECT del proxy** y no
+abrí el PDF.
+
+## 85. La multa no es el incentivo; el activo sí — y hay cuatro órdenes de magnitud de diferencia
+
+**ACL multó a British Airways con £2.000** por **una** operación sin franja en Heathrow (temporada
+de verano 2026, Reglamento 16 de las *Airports Slot Allocation Regulations 2006*), y abrió un aviso
+separado por **17 operaciones significativamente fuera de horario** de la misma aerolínea. En 2026
+también sancionó a Croatia Airlines y Tunisair por operaciones del invierno 2025.
+
+Contra eso, el valor de un par de franjas en Heathrow se reporta en **~US$60 m** ⚠️ (**blog de baja
+autoridad, no auditado — úsese sólo como orden de magnitud**).
+
+**La conclusión comercial, y es contraintuitiva: nadie automatiza para evitar una multa de £2.000.
+Se automatiza para no perder el derecho histórico.** El argumento de venta de este plano **no** es
+la sanción: es la **precedencia**. Cualquier propuesta que lidere con «evite multas» está vendiendo
+el número cuatro órdenes de magnitud más chico.
+
+## 86. La obligación que se automatiza es la que está vigente, y en Norteamérica está suspendida
+
+La FAA extendió el **waiver** del requisito de uso de franjas en **DCA, JFK y LGA** por dos
+temporadas más: **invierno 2026/27** (2026-10-25 → 2027-03-27) y **verano 2027**
+(2027-03-28 → 2027-10-30), por escasez de controladores en el TRACON de Nueva York (N90), que **no
+espera resolver antes de 2027**. Las aerolíneas pueden **devolver hasta el 10 %** de sus franjas en
+JFK y LGA, y **lo devuelto no se reasigna**, porque el objetivo declarado es **bajar el volumen** de
+la región. En DCA el alivio es **estrecho**: sólo para vuelos afectados por operaciones a/desde JFK
+o LGA.
+
+**Esto invierte el argumento de venta por región:** donde el 80 % está **waived**, un calculador de
+cumplimiento no tiene comprador. Lo que sí tiene comprador es **la decisión de devolución** —qué
+10 % entregar— y **el acantilado** de octubre de 2027, cuando la obligación vuelve.
+⚠️ Fecha límite de devolución reportada para invierno 2026/27: **2026-08-15**, ya pasada, y **no
+confirmada contra el aviso**. Una fuente (AGL News) **sigue describiendo el waiver con fin en
+2026-10-24**: es la extensión anterior, está **desactualizada**.
+
+## 87. ★ México es la única jurisdicción de las cuatro regiones que obliga al Estado a publicar el registro
+
+El decreto de **junio de 2026** que reformó el Reglamento de la Ley de Aeropuertos creó tres
+categorías (Nivel 1 no saturado, Nivel 2 saturación potencial, **Nivel 3 saturación declarada**), y
+las **Bases Generales** de AFAC del **2026-08-13** para Nivel 3 incluyen **un registro público y
+digital que permite la revisión histórica y la auditoría de franjas solicitadas, asignadas,
+modificadas, devueltas y canceladas.**
+
+**La regla de la pasada 8 de esta flota dice que donde el Estado publica el conjunto de datos,
+aparece la herramienta.** Acá el dato está **mandatado y la herramienta no existe**: cero
+repositorios de franjas en LATAM. Es el hueco más fechado, más nombrado y más construible del plano
+en cualquier región — y es **LATAM, por sexta vez consecutiva adelantada a su propio relato.**
+
+## 88. Sexto tipo de barrera del catálogo de la flota: el coordinador designado y su monopolio de datos
+
+El catálogo iba en cinco: acreditación (DSA art. 40), incorporación o nacionalidad (CAC),
+certificación o lista de dispositivos aprobados (DPP/AMWA), **el incumbente a honorario
+contingente** (retail) y **el portal público gratuito** (pasada 21, `visitorlevy.scot`).
+
+**Éste es el sexto: EL COORDINADOR DESIGNADO POR LEY.** ACL en el Reino Unido, JSC en Japón, AFAC en
+México, ANAC en Brasil. Propiedades que lo distinguen de los otros cinco:
+
+- **No es un competidor ni un proveedor: es la fuente de verdad por estatuto.** No se lo desplaza
+  con software porque no vende software.
+- **La barrera no es el precio ni la certificación: es que el registro no es público.** La
+  condición del 80 % no se puede computar sin las tenencias, y las tenencias las tiene un
+  monopolista designado. A diferencia del portal público gratuito —que **resuelve** el tramo del
+  obligado y deja el hueco de la agregación—, el coordinador **ni resuelve ni publica**.
+- **Y es el único de los seis que un regulador puede abrir por decreto.** México acaba de hacerlo
+  exactamente (nota 87). ⇒ **la barrera es dependiente de jurisdicción**: cerrada en EMEA, NA y
+  APAC; **abriéndose en LATAM.**
+
+**Consecuencia de método: antes de declarar inmadura una capa, preguntar cuál de las seis barreras
+aplica — y si es ésta, la pregunta siguiente no es técnica sino de jurisdicción.**

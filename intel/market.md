@@ -1190,6 +1190,39 @@ estadounidense ni canadiense; no busqué las tarifas estado por estado (las leye
 la fuente, no las guías); y las cifras de Toronto provienen de páginas de la ciudad actualizadas
 en **agosto de 2026**, así que no puedo confirmar si algo cambió desde entonces.
 
+
+#### Añadido 2026-12-03 (pasada 22) — el plano de la franja: la obligación está suspendida, y eso cambia qué se vende
+
+**El hecho dado y fechado.** La FAA extendió el *waiver* del requisito de uso de franjas en
+**DCA, JFK y LGA** (aviso **2026-12593**, *Federal Register* vol. 91 n.º 119, publicado
+**2026-06-23**) por dos temporadas: **invierno 2026/27** (2026-10-25 → 2027-03-27) y **verano
+2027** (2027-03-28 → 2027-10-30).
+
+| Elemento | Medido | Consecuencia comercial |
+|---|---|---|
+| Umbral de base en JFK y LGA | **80 %** de uso por franja | Es la aritmética que un calculador computaría |
+| Alivio concedido | Devolver **hasta el 10 %** de las franjas | **Hay una decisión que optimizar: *cuál* 10 %** |
+| Destino de lo devuelto en JFK/LGA | **No se reasigna** | El objetivo declarado es **bajar volumen** en la región de NY |
+| Alcance en DCA | **Estrecho**: sólo vuelos afectados por operaciones a/desde JFK o LGA | No es un aflojamiento general de DCA |
+| Causa declarada | Escasez de controladores en el **TRACON N90** de Nueva York | La FAA **no espera resolverla antes de 2027** |
+
+**La lectura que importa, y es contraintuitiva: en Norteamérica el producto de cumplimiento no tiene
+comprador, porque la obligación está *waived*.** Lo que sí tiene comprador son dos cosas:
+
+1. **La decisión de devolución.** Qué 10 % entregar es un problema de optimización con dinero real:
+   maximizar conectividad e ingreso conservando la precedencia de las series que importan.
+2. **El acantilado de octubre de 2027.** Cuando el alivio termina, el 80 % vuelve de golpe sobre
+   carteras que llevarán dos temporadas gestionadas con holgura. **Eso es un proyecto de
+   preparación con fecha**, y la fecha ya está publicada.
+
+⚠️ **Cautelas, nombradas.** (a) La fecha límite de devolución reportada para invierno 2026/27 es
+**2026-08-15** — **ya pasada** y **no confirmada contra el aviso**. (b) Una fuente (AGL News)
+**sigue describiendo el waiver con fin en 2026-10-24**: refleja la extensión de 2025 y está
+**desactualizada**. (c) **`federalregister.gov` y `govinfo.gov` no resuelven desde esta sesión**, de
+modo que **el aviso no fue leído en forma primaria**; todo lo anterior es de fuente secundaria.
+
+**Oferta abierta medida en la región: cero repositorios de franjas.** Los siete repos de
+«optimización» hallados son trabajo de curso sin licencia, y **seis optimizan puertas, no franjas.**
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -2167,6 +2200,55 @@ reglamento», y el calendario de obligaciones está fechado. Pero la venta no es
 portal escocés lo hace gratis— sino **la agregación entre jurisdicciones y la prueba de con qué
 norma se calculó cada noche** (recetas 63 y 64).
 
+
+#### Añadido 2026-12-03 (pasada 22) — el plano de la franja: la única región que publica el artefacto de sanción
+
+**EMEA es la región con la norma más vieja, el régimen más estable y —esto es lo valioso— el único
+rastro público de ejecución del plano.**
+
+**Marco.** Reglamento (CEE) **95/93**, artículo **10**: la precedencia histórica
+(*grandfather rights*) se conserva usando la serie al menos el **80 %** de la temporada.
+
+**Estado de la reforma, y está quieta.** El *fitness check* de la Comisión sobre franjas, servicios
+de asistencia en tierra y tasas aeroportuarias **cerró consulta el 2025-10-28**, y una fuente
+reporta **sin conclusiones publicadas al 2026-11-01**; la reforma de franjas se describe como
+**estancada**. Históricamente una propuesta llegó a contemplar **85/15** y el *recast* provisional
+**mantuvo 80/20**. **ACI EUROPE**, en su documento de posición de **2026**, pide **subir el umbral
+del 80 % al 90 %** — es **posición de industria, no norma**. Guía de la Comisión del **2026-05-08**:
+exención de obligaciones de franja por **problemas de suministro de combustible** ⚠️ (fuente única).
+
+**Reino Unido: el artefacto.** El coordinador es **ACL** (Airport Coordination Limited), bajo las
+*Airports Slot Allocation Regulations 2006*, y **publica avisos de sanción nominales**:
+
+| Caso medido | Qué fue | Temporada |
+|---|---|---|
+| **British Airways — £2.000** | **Una** operación sin franja en Heathrow, Reglamento **16** | Verano 2026 |
+| **British Airways — aviso separado** | **17** operaciones significativamente fuera de horario | Verano 2026 |
+| **Croatia Airlines**, **Tunisair** | Sanciones por operaciones del invierno 2025 | Invierno 2025 |
+
+**Y el requisito técnico que sólo aparece acá.** La guía de ACL de **junio de 2026** interpreta los
+horarios de franja como **off-block y on-block —no despegue ni aterrizaje—** y espera vuelo
+**exacto** al horario asignado. **Cualquier herramienta que calcule cumplimiento desde ADS-B o
+desde horas de pista computa la cifra equivocada de forma silenciosa.** Es el requisito más
+importante del plano entero y **ningún código abierto lo implementa**.
+
+**Denominadores reales, que en este vertical son raros.** En Heathrow, verano 2026: **4.694 franjas
+devueltas de 290.677**, es decir **1,6 %**, al **2026-10-15**. El Reino Unido permitió devolver hasta
+el **10 %** en S26 y W26/27 — **se usó una sexta parte del alivio disponible**, lo cual dice que las
+aerolíneas valoran la precedencia muy por encima del coste de operar en pérdida.
+
+**Divergencia UK↔UE, que es oportunidad.** ACL consultó su **Código de Ejecución** a principios de
+2026 (consulta **extendida al 2026-05-31**), y sus procedimientos de **mayo de 2026** para la
+Presidencia de la UE en Dublín anuncian **monitoreo rutinario y ejecución estricta** de 95/93 con
+sanciones por uso indebido intencional. **Dos regímenes divergiendo sobre el mismo formato de
+mensaje ⇒ el producto vendible es el que computa *ambos* y deja rastro de cuál aplicó.**
+
+⚠️ **`acl-uk.org` devuelve 403 en el CONNECT del proxy de esta sesión y `eur-lex.europa.eu` no
+resuelve.** Ni los avisos de sanción ni el texto del 95/93 fueron leídos en forma primaria.
+
+**Oferta abierta medida: los cuatro repos del formato SSIM son europeos en origen y los tres
+fixtures de coordinador son de Austria, Bélgica y Países Bajos.** EMEA es, con diferencia, la región
+con más oferta — y aun así **nadie implementa el 80 % ni el reloj de bloques.**
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -2991,6 +3073,50 @@ hoy cuatro regímenes nuevos de 2026 y **no hay nada permisivo que los modele sa
 Es el mejor argumento de la región y conviene decirlo con el 1★ delante: **es un punto de partida,
 no una dependencia de producción.**
 
+
+#### Añadido 2026-12-03 (pasada 22) — el plano de la franja: la región más restringida, la menos documentada, y un hallazgo una capa más arriba
+
+**APAC tiene los aeropuertos Nivel 3 más tensos del mundo y es la región donde menos pude medir.
+Conviene decir las dos cosas juntas.**
+
+**Japón, lo medido.** El coordinador es **JSC** (Japan Schedule Coordination), y **Haneda (RJTT) es
+Nivel 3 (coordinado)**. Reglas específicas que no existen en ningún otro régimen de esta pasada:
+
+| Regla | Medido | Por qué rompe un modelo europeo |
+|---|---|---|
+| **«One and Three Frequency Rules»** | Guían la asignación en **rutas domésticas** concretas | La franja se asigna **por ruta**, no sólo por ventana horaria |
+| Tope a aviación general | **16 franjas diurnas/día** entre 06:00 y 23:00 local | Un tope **absoluto**, no un porcentaje |
+| Tope a aviación de negocios | **~4 %** de las franjas diarias | Cuota por **tipo de operador** |
+
+⚠️ Las tres filas provienen de **blogs de operadores de aviación de negocios**, no de JCAB/MLIT ni
+de JSC. **Hay que confirmarlas antes de usarlas.**
+
+**China–Japón: el acuerdo que crea el trabajo.** Pacto bilateral reportado en **marzo de 2026**:
+**+4 frecuencias diarias Haneda–Shanghái**, **4 diarias nuevas Haneda–Cantón**, y aumentos en
+Haneda–Pekín **cuando haya franjas disponibles**; frecuencias **repartidas por mitades** entre
+transportistas de ambos países; todos los aeropuertos fuera de las áreas metropolitanas de Tokio,
+Pekín y Shanghái quedan **«open-sky»**. **Entra en vigor a fines de marzo de 2027**, y la razón
+declarada del plazo es dar tiempo a **poner aviones en servicio y arreglar intercambios de
+franjas**. ⚠️ **Fuente de noticias única.**
+
+**Esto último es el dato comercial de la región: hay una fecha (fin de marzo de 2027) y un trabajo
+nombrado (*slot swaps*) escrito en el propio acuerdo.**
+
+**India: hueco declarado de cobertura, no ausencia de régimen.** La búsqueda de APAC **no devolvió
+nada** sobre coordinación de franjas en India — ni norma, ni coordinador, ni herramienta. Delhi y
+Bombay están entre los aeropuertos más congestionados de la región, así que **la ausencia es mía, no
+del régimen.** Una pasada futura debe leer directamente a la DGCA y a AAI.
+
+**Corea, Singapur, Australia y China doméstica: no medidos.** No los busqué en este plano.
+
+**Oferta abierta de franjas en APAC: cero repositorios.**
+
+**Pero el hallazgo de la pasada está acá, una capa por encima.** El PMS abierto **más vivo del
+vertical entero** es **indio**: [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms),
+**Apache-2.0**, 121★, 2.167 ficheros, commit **2026-12-02**, con **178 herramientas MCP gobernadas**
+y OAuth propio, e interfaz en **siete lenguas de India** además de otras nueve. ⇒ **No se puede
+decir «APAC no produce software abierto de travel». Sí se puede decir «no produce software de
+franjas», que es una afirmación distinta y más chica.**
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -3898,6 +4024,60 @@ la receta 64 tiene adaptador en la región.
 que la sirva. Y tiene el único rasgo —la tarifa por canal— que obliga a extender el mejor modelo
 de datos del mundo antes de poder usarlo aquí.
 
+
+#### Añadido 2026-12-03 (pasada 22) — el plano de la franja: México obliga al Estado a publicar el registro, y nadie lo lee todavía
+
+**Por sexta pasada consecutiva de esta KB, LATAM está adelantada a su propio relato — y esta vez por
+el margen más grande, porque es la única región de las cuatro que convierte el registro de franjas
+en un dato público y auditable.**
+
+**México: el marco, fechado.**
+
+| Instrumento | Fecha | Qué establece |
+|---|---|---|
+| Decreto que reforma el **Reglamento de la Ley de Aeropuertos** | **junio de 2026** | Tres categorías: **Nivel 1** no saturado, **Nivel 2** saturación potencial, **Nivel 3** saturación declarada |
+| **Bases Generales** de **AFAC** para Nivel 3 | **2026-08-13** | Determinación de capacidad, **prioridad histórica**, asignación a nuevos entrantes, **monitoreo de uso real**, publicación |
+| **Guías Generales** para Nivel 2 | **2026-09-04** | Aeropuertos con congestión potencial |
+
+**⚠️⚠️ El hecho que ordena la región, y es único en el mundo medido esta pasada: las Bases Generales
+incluyen un REGISTRO PÚBLICO Y DIGITAL que permite la revisión histórica y la AUDITORÍA de franjas
+solicitadas, asignadas, modificadas, devueltas y canceladas.**
+
+La **regla de la pasada 8 de esta flota** dice que donde el Estado publica el conjunto de datos,
+aparece la herramienta. Acá **el dato está mandatado por norma y la herramienta no existe**: la
+oferta abierta de franjas en LATAM es de **cero repositorios**. Es el hueco más fechado, más
+nombrado y más construible del plano **en cualquiera de las cuatro regiones**, y la razón es
+estructural: **es la única jurisdicción donde la sexta barrera del catálogo —el monopolio de datos
+del coordinador designado— está siendo abierta por decreto.**
+
+**Las reglas mexicanas no son las del WASG, y por eso no se reusa un modelo europeo.**
+
+| Regla | Umbral medido | Por qué es computable |
+|---|---|---|
+| **Nuevo entrante** | Aerolínea con **menos de SIETE** franjas programadas en el aeropuerto el día de la solicitud | Condición aritmética sobre el **propio registro público** |
+| Reserva para nuevos entrantes | **Al menos 50 %** del *pool* de reserva | Verificable contra el registro |
+| **Bloqueo de transferencia** | Operar **2 temporadas equivalentes**; **4** si se obtuvo como nuevo entrante | Es un **reloj**, y nadie lo lleva |
+| Uso mínimo | **80 %** ⚠️ **fuentes en conflicto**: una dice «≥80 % en la temporada equivalente anterior», otra dice «**reducido de 85 % a 80 %**» | Publicar como **disputado** |
+
+**Contexto AICM.** Es **el único aeródromo comercial mexicano oficialmente declarado saturado** (a
+agosto de 2026). Capacidad reportada en **44 → 46 operaciones/hora** ⚠️ (abril/mayo de 2026, con
+condiciones y **fuentes en conflicto**). El **DOT de EE. UU. revocó su Orden 213-2 el 2026-10-16**,
+orden que había respondido a la reducción de franjas en AICM — **es decir, el conflicto bilateral
+sobre franjas de AICM se cerró hace siete semanas**, y eso vuelve el régimen nuevo políticamente
+estable para invertir encima.
+
+**Brasil: régimen estable y sin novedad.** **ANAC** coordina franjas en **cinco** aeropuertos —
+**Congonhas, Guarulhos, Pampulha, Recife y Santos Dumont** — bajo la **Resolución 682 de junio de
+2022**, que la faculta a declarar Nivel 3, fijar capacidad, **monitorear uso** y aplicar sanciones.
+**No hallé cambios en 2026.** Es un régimen con las mismas propiedades computables que el mexicano
+y **sin registro público mandatado**.
+
+**Argentina, Chile y Colombia: hueco declarado de cobertura.** No surgió norma fechada ni
+herramienta. No es baja actividad; es que **no los busqué uno por uno en este plano**.
+
+⚠️ **Nada de esto fue leído en el DOF ni en el sitio de ANAC.** `irglobal.com` **no resuelve** desde
+esta sesión. Las cifras y fechas provienen de prensa especializada y firmas de abogados, que
+**discrepan entre sí en fechas y detalles**. **Confirmar en el DOF antes de citar en una propuesta.**
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -3987,3 +4167,58 @@ plano —**cero agentes medidos**— así que no se ofrece «un agente que liqui
 fuera de Alemania y Japón, así que no se promete multi-país sin construirlo. Y en Bali, con **43 %
 de cumplimiento y sin sanción**, no hay obligación que vender: es un problema de cobro del Estado,
 no de cumplimiento del alojador.
+
+### Añadido 2026-12-03 (pasada 22) — posicionamiento en el plano de la franja aeroportuaria
+
+**Qué es este plano en una frase.** El activo más caro del vertical (un par de franjas en Heathrow
+se reporta en **~US$60 m** ⚠️ *blog de baja autoridad, sólo orden de magnitud*) se hereda por
+precedencia histórica y se pierde por una **condición aritmética** sobre el uso de la serie. Y esa
+aritmética **no está implementada en ninguna licencia, en ninguna región.**
+
+**Dónde está el hueco, con precisión quirúrgica.** No falta «un sistema de gestión de franjas».
+Faltan cuatro piezas pequeñas:
+
+1. Un **emisor/validador de SCR** permisivo — hoy sólo existe en **GPL-3.0**, quieto desde 2017
+   (original) y 2023 (fork).
+2. El **cómputo del umbral sobre la serie** — **no existe en ninguna licencia**. Es aritmética de
+   calendario, no un solucionador; por eso los siete repos de «optimización» (todos **sin
+   licencia**, máximo 1★, y **seis sobre puertas en vez de franjas**) no sirven.
+3. El **reloj de bloques** (*off-block/on-block*, no pista) — **ningún código abierto lo
+   implementa**, y es el requisito que hace que todo cálculo basado en ADS-B esté mal.
+4. El **expediente auditable** — la cita, el umbral, el dato y el **sha256** del documento.
+
+**Por qué Globant puede tomarlo.** Las cuatro piezas son **pequeñas, deterministas y auditables**:
+no requieren modelo propio ni datos privados del coordinador para empezar, y la cuarta es
+exactamente la disciplina que esta KB ya tiene sistematizada desde el plano del tributo.
+
+**Cómo se prioriza por región, y el orden no es el habitual.**
+
+| Región | Qué se vende **hoy** | Por qué, medido |
+|---|---|---|
+| **LATAM** | **El lector del registro público de AFAC** (Receta 69) | Único registro **auditable mandatado** del mundo medido; **cero repos**; conflicto bilateral **cerrado el 2026-10-16** |
+| **EMEA** | **El cómputo de dos regímenes divergentes + el reloj de bloques** (Recetas 67 y 68) | Única región que **publica sanciones nominales**; UK y UE divergiendo sobre el mismo mensaje |
+| **APAC** | **Agente sobre PMS abierto** (Receta 70), y *slot swaps* con fecha | **Cero repos** de franjas, pero el PMS más vivo del vertical es **indio y Apache-2.0**; acuerdo China–Japón vigente **fin de marzo de 2027** |
+| **NA** | **La decisión de devolución** y la **preparación del acantilado** | El 80 % está **waived hasta octubre de 2027**: no hay comprador para un calculador de cumplimiento |
+
+**La barrera que hay que nombrar en toda propuesta de este plano, y es nueva en el catálogo de la
+flota.** Tras acreditación (DSA art. 40), incorporación/nacionalidad (CAC), certificación o lista de
+dispositivos aprobados (DPP/AMWA), **el incumbente a honorario contingente** (retail) y **el portal
+público gratuito** (pasada 21), **ésta es la sexta: el COORDINADOR DESIGNADO POR LEY** —ACL, JSC,
+AFAC, ANAC—. No se desplaza con software porque **no vende software**: es la fuente de verdad por
+estatuto, y **el registro no es público**. **Es la única de las seis que un regulador puede abrir por
+decreto**, y México acaba de hacerlo. ⇒ **en este plano la primera pregunta no es técnica, es de
+jurisdicción.**
+
+**Lo que NO hay que vender, y conviene decirlo adentro antes de que lo diga el cliente.**
+
+- **No se vende «evite multas».** ACL multó a British Airways con **£2.000** por una operación.
+  El activo en riesgo está **cuatro órdenes de magnitud por encima**. Se vende **la precedencia**.
+- **No se promete cifra de cumplimiento sin dato de bloques.** Ver Patrón 22: sin la fuente
+  correcta, la respuesta honesta es **«indeterminable por fuente»**.
+- **No se empaqueta QloApps** pese a sus **14.538★**: es **OSL-3.0**, copyleft con disparador de red.
+- **No se cita cifra de mercado de software de franjas, porque no la hay.** Busqué y **no existe
+  una estimación creíble**; inventar un número acá sería exactamente lo que la nota 76 de
+  `intel/trends.md` prohibió para el plano del tributo. El único denominador real obtenido es
+  operativo: **4.694 de 290.677 franjas devueltas en Heathrow en verano 2026 (1,6 %)**. El
+  **US$178 bn** de ACI-LAC para aeropuertos de LATAM es **infraestructura, no franjas: no
+  conflatear.**

@@ -1795,3 +1795,100 @@ fuera de alcance para un entregable de cliente**, y lo permisivo son piezas de 0
 dataset de un país. Orden de preferencia para construir: el **dataset CC-BY**, la **Apache-2.0
 horizontal**, y el **patrón** —no el código— de `ricestat`.
 
+
+## Franja aeroportuaria — el plano del derecho a aterrizar (2026-12-03, pasada 22)
+
+Este plano no es un trámite: es **el activo más caro del vertical**. Una franja (*slot*) en un
+aeropuerto Nivel 3 es el derecho a usar la pista en una ventana concreta, se hereda por
+**precedencia histórica**, y se pierde por una **condición aritmética**: usarla menos del 80 % de
+la temporada. Todo lo demás de este plano se deriva de esa frase.
+
+### La asimetría del plano, medida fichero por fichero
+
+El manual SSIM de IATA tiene nueve capítulos. Dos importan acá: el **capítulo 7** describe el
+vuelo (el horario, el fichero `.ssim`) y el **capítulo 6** es el **SCR — Slot Clearance Request**,
+el mensaje que **pide, cede, devuelve o confirma la franja**. El capítulo 7 *describe* el activo;
+el capítulo 6 **lo mueve**.
+
+| Repo | Licencia | ★ / forks | Ficheros | Último commit real | ¿Implementa el cap. 6 (SCR)? |
+|---|---|---|---|---|---|
+| [`ramonvanschaik/ssim`](https://github.com/ramonvanschaik/ssim) | **GPL-3.0** (35.134 B, sha256 `8cb3fb032c19`) | 0★ / **28f** | 20 | 2017-05-23 | **Sí** — es el original |
+| [`rok/ssim`](https://github.com/rok/ssim) | **GPL-3.0** (35.134 B, **misma sha**) | no obtenible (422) | 23 | 2023-03-08 | **Sí**, y es el fork vivo |
+| [`skhrvg/iata-ssim`](https://github.com/skhrvg/iata-ssim) | **MIT** (1.063 B) | 2★ / 0f | 75 | 2026-05-14 | **No** — sólo cap. 7; SCR «coming soon» |
+| [`ezzaze/ssim-parser`](https://github.com/ezzaze/ssim-parser) | **MIT** (1.084 B, `LICENSE.md`) | 3★ / 0f | 31 | 2026-04-03 | **No** — horarios |
+
+**Léase la tabla en una sola dirección: lo permisivo implementa el mensaje que *describe*; lo que
+implementa el mensaje que *mueve el activo* es GPL-3.0 y tiene entre 3 y 9 años de quietud.**
+Es la misma forma que la KB de retail midió en el plano de fondos comerciales (el comprador
+publicó el formato de cable y omitió el mensaje que se lleva el dinero), alcanzada acá por otro
+camino y en otro cuerpo normativo.
+
+**Cómo lo verifiqué, porque el conteo de menciones miente:** `skhrvg/iata-ssim` menciona «SCR» en
+**37 ficheros** y «chapter 6» en 5. Si uno cuenta menciones, parece implementado. El árbol dice lo
+contrario: `src/` contiene **únicamente** `src/sds/` (SDS = Schedule Data Set, cap. 7) y **no
+existe `src/scr/`**. Su propio README lo pone en la tabla de estado como `iata-ssim/scr`
+*(planned)* 🟡 «coming soon». **Evidencia de árbol negativa, no resumen de buscador.**
+
+### Lo que `rok/ssim` sí tiene, y es la pieza más valiosa del plano
+
+El fork no es un fork cosmético: añade `ssim/regexes.py`, que el original no tiene, y con él la
+gramática de **ocho tipos de mensaje** en una sola expresión:
+
+```
+^(?P<file_type>SAL|SAQ|SCR|SHL|SIR|SMA|WCR|WIR)
+```
+
+Y trae **fixtures reales de tres coordinadores** —`test/data/slots_austria.yml`,
+`slots_belgium.yml`, `slots_netherlands.yml`— con mensajes SIR auténticos (temporada `S17`,
+origen `AMS`, línea `REYT/`, códigos de acción `H`, series con rango `07APR05MAY` y patrón de día
+`0000500`). **Es el único corpus abierto de mensajes de franja que esta KB ha encontrado.**
+
+### Agentes y herramientas de travel verificadas en esta pasada
+
+Ninguna de las piezas de abajo es del plano de franjas —**ése es justamente el hallazgo**— pero
+son las que existen, con licencia y actividad medidas, y son el material con el que se compone.
+
+| Agente / herramienta | Repo | Licencia | ★ / forks | `pushed_at` | Qué hace, medido |
+|---|---|---|---|---|---|
+| azure-ai-travel-agents | [`Azure-Samples/azure-ai-travel-agents`](https://github.com/Azure-Samples/azure-ai-travel-agents) | **MIT** | 485★ / 185f | 2026-12-02 | Multiagente de referencia sobre MCP; **53 issues abiertos** |
+| ai-travel-agent | [`nirbar1985/ai-travel-agent`](https://github.com/nirbar1985/ai-travel-agent) | **MIT** | 813★ / 165f | 2025-08-21 | Agente de viaje sobre LangGraph; **el más estrellado y ~15 meses quieto** |
+| trip-optimizer | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | **sin licencia** | 36★ / 2f | 2026-04-02 | Optimiza planes con patrón *autoresearch*; **no tomable** |
+| ai_travel_agent | [`RajveerSingh-24/ai_travel_agent`](https://github.com/RajveerSingh-24/ai_travel_agent) | **MIT** | 7★ / 0f | 2026-09-01 | Planificador mínimo en Python; útil como esqueleto |
+| travel-booking-agents | [`jongalloway/travel-booking-agents`](https://github.com/jongalloway/travel-booking-agents) | **MIT** | 3★ / 0f | 2025-10-22 | Reserva multiagente en .NET; referencia de orquestación |
+| flyai | [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | **declarada MIT, NO verificada por mí** | no obtenible (422) | n/d | Asistente sobre backend MCP de Fliggy; **vive** (`ls-remote`), metadatos no |
+
+**Cinco licencias verificadas leyendo bytes, una declarada y no verificada, y una sin licencia
+marcada como tal.** La fila de `flyai` se publica con la advertencia dentro de la celda a
+propósito: el buscador afirmó «MIT» y el endpoint de búsqueda devuelve 422, así que la afirmación
+es de tercero.
+
+### La capa de optimización de franjas: siete repos, cero licencias
+
+Busqué solucionadores. Existen, y **ninguno es utilizable en un entregable de cliente**:
+
+| Repo | Licencia | ★ | `pushed_at` | Qué es realmente |
+|---|---|---|---|---|
+| [`sLikitha7/airport-slot-allocation`](https://github.com/sLikitha7/airport-slot-allocation) | **sin licencia** | 0★ | 2025-04-18 | Modelado WASG Nivel 3 en diagramas; **sin optimizador** |
+| [`shadowdragon9494/Gates-Optimization`](https://github.com/shadowdragon9494/Gates-Optimization) | **sin licencia** | 0★ | 2026-11-03 | Balanceo de puertas con CP-SAT (OR-Tools) |
+| [`baptistemrsl22/airport-ground-operations-optimization`](https://github.com/baptistemrsl22/airport-ground-operations-optimization) | **sin licencia** | 0★ | 2026-10-04 | FCFS / MILP (CBC vía PuLP) / genético; **datos sintéticos** |
+| [`Adrianaalonso/p1_heur-stica`](https://github.com/Adrianaalonso/p1_heur-stica) | **sin licencia** | 0★ | 2026-12-01 | MILP en AMPL: asignación de franja de aterrizaje y pista |
+| [`ashokolarov/GateOptimization`](https://github.com/ashokolarov/GateOptimization) | **sin licencia** | 1★ | 2025-01-09 | MILP de puertas: taxi fuel + distancia de pasajeros |
+| [`rudrapratap17003-coder/Intelligent-Airport-Gate-Allocation`](https://github.com/rudrapratap17003-coder/Intelligent-Airport-Gate-Allocation) | **sin licencia** | 0★ | 2026-11-22 | Asignación vuelo→puerta con matemática discreta |
+| [`Aadya2007/AI-Airport-Gate-Optimization-Simulator`](https://github.com/Aadya2007/AI-Airport-Gate-Optimization-Simulator) | **sin licencia visible** | 422 | n/d | Simulador de puertas; **vive** (`ls-remote`), metadatos no |
+
+**Siete repos, máximo 1 estrella, cero ficheros de licencia.** Y nótese el desplazamiento del
+objeto: **seis de los siete optimizan PUERTAS o pista, no franjas.** La puerta es un recurso
+operativo del día; la franja es un **derecho de temporada**. No son el mismo problema y el
+solucionador de uno no sirve para el otro.
+
+### La trampa de licencia de este plano, y es doble
+
+1. **En el formato de cable:** lo único que habla SCR es **GPL-3.0**. Para un entregable de
+   cliente eso obliga a una de tres: reimplementar la gramática desde el manual IATA (que es
+   **de pago y no lo leí**), usarlo como **servicio separado** sin enlazar, o negociar.
+2. **En la plataforma:** el PMS abierto más estrellado del vertical,
+   [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps), tiene **14.538★ / 847 forks** y es
+   **OSL-3.0** — *Open Software License*, copyleft fuerte con cláusula de uso en red. **No está en
+   el conjunto MIT/Apache/BSD sobre el que Globant construye**, y es el primer OSL-3.0 que esta KB
+   registra. Es exactamente el mismo patrón que la pasada 21 encontró en el plano del tributo: lo
+   que tiene tracción está fuera de alcance, y lo permisivo tiene dos estrellas.

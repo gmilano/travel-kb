@@ -2251,3 +2251,81 @@ problema de otro orden, y es honesto decir que no sabemos si cierra.
   verificado por mí.** Lo cloné con `--depth 1`, así que la afirmación «el historial es el
   changelog» queda **sin comprobar**; los campos `changedOn` y `verifiedOn` sí los leí.
 
+
+## Capa fundacional del plano de la franja aeroportuaria (2026-12-03, pasada 22)
+
+Lo que hay que tener clonado antes de entrar a una conversación sobre franjas, con licencia leída
+en bytes y existencia confirmada por `ls-remote` al momento de publicar.
+
+| Repo | Licencia (leída) | ★ / forks | Ficheros | Commit real | Para qué sirve exactamente |
+|---|---|---|---|---|---|
+| [`rok/ssim`](https://github.com/rok/ssim) | **GPL-3.0**, 35.134 B, sha256 `8cb3fb032c19` | 422 / n/d | 23 | 2023-03-08 | **La única gramática abierta del SCR.** Ocho tipos de mensaje + fixtures de 3 coordinadores |
+| [`ramonvanschaik/ssim`](https://github.com/ramonvanschaik/ssim) | **GPL-3.0**, 35.134 B, **misma sha** | 0★ / **28f** | 20 | 2017-05-23 | El original. Referencia histórica; el fork lo supera |
+| [`skhrvg/iata-ssim`](https://github.com/skhrvg/iata-ssim) | **MIT**, 1.063 B | 2★ / 0f | 75 | 2026-05-14 | **El mejor código del plano** y el único permisivo con tipos: cap. 7 |
+| [`ezzaze/ssim-parser`](https://github.com/ezzaze/ssim-parser) | **MIT**, 1.084 B (`LICENSE.md`) | 3★ / 0f | 31 | 2026-04-03 | Horarios en PHP; útil si el cliente ya es PHP |
+| [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | **Apache-2.0**, 11.358 B, sha256 `cfc7749b96f6` | 121★ | 2.167 | 2026-12-02 | PMS completo sobre Frappe con **178 herramientas MCP** gobernadas |
+| [`TelivityAI/haip`](https://github.com/TelivityAI/haip) | **Apache-2.0**, 10.760 B, sha256 `856482d34bf7` | 63★ | 1.878 | 2026-11-29 | PMS autoalojado; reservas, facturación, tarifas, motor directo |
+
+**Seis repos, seis licencias leídas byte a byte, seis existencias confirmadas.** Dos permisivos
+útiles (MIT, cap. 7), dos GPL que son los únicos capaces, dos plataformas Apache-2.0.
+
+### El tamaño real de la capa, y la comparación que la ordena
+
+La capa del formato de cable **completa** son cuatro repos y **149 ficheros entre todos**. Para
+calibrar: un solo PMS abierto de esta misma pasada (`Kamra-PMS`) tiene **2.167 ficheros**. Es decir:
+**el formato que gobierna el activo más caro del vertical tiene el 7 % del código de un PMS de
+hotel.** No es que la capa sea inmadura; es que **casi no existe**.
+
+### La pieza que falta, nombrada con precisión
+
+No falta «un sistema de gestión de franjas». Falta algo mucho más pequeño y concreto:
+
+**Un emisor y validador de SCR, con licencia permisiva, que compute la condición del 80 % sobre una
+serie y sepa qué cuenta como uso.** Las cuatro partes, y por qué cada una es necesaria:
+
+1. **Parsear y emitir SCR/SHL/SMA** — existe sólo en GPL-3.0.
+2. **Computar el uso de la serie contra el umbral** — no existe en ninguna licencia. Es aritmética
+   sobre un calendario de temporada, no un solucionador.
+3. **Saber que el reloj correcto es el de *bloques*** — ver abajo; es el error que invalida
+   cualquier cálculo hecho con datos de vuelo.
+4. **Dejar rastro auditable de con qué norma y qué datos se calculó** — la regla que la pasada 21
+   dejó sentada para todo plano de cumplimiento de esta KB: una cifra sin la cita y el hash del
+   documento que la fija **no es un dato**.
+
+### ⚠️ El error de ingeniería que invalida el cálculo, y está documentado
+
+La guía de **ACL** (Airport Coordination Limited, el coordinador del Reino Unido) de **junio de
+2026** establece que los horarios de franja se interpretan como **horas de *off-block* y *on-block*
+—no de despegue y aterrizaje—** y que espera que los operadores vuelen **exactamente** a su horario
+asignado.
+
+**Consecuencia directa:** cualquier herramienta que calcule cumplimiento de franjas desde ADS-B,
+desde horas de aterrizaje, o desde los campos de un horario publicado, **computa la cifra
+equivocada**, y lo hace de forma silenciosa y sistemática (el desfase bloques↔pista son los minutos
+de rodaje, que varían por aeropuerto y hora del día). **Es el único requisito de este plano que no
+se puede descubrir leyendo código abierto, porque ningún código abierto lo implementa.**
+
+⚠️ **Procedencia honesta:** esta regla la leí en el resumen de buscador de documentos publicados por
+ACL. **`acl-uk.org` devuelve 403 en el CONNECT del proxy de esta sesión**, así que **no leí el PDF
+original**. Antes de usarlo como requisito contractual hay que abrir la guía de ACL directamente.
+
+### Huecos de esta capa, buscados y declarados
+
+- **El manual SSIM de IATA: no leído.** Es un producto de pago. Toda la estructura del cap. 6 que
+  describo viene de **código abierto que lo implementa** (`rok/ssim`) y de su propia tabla de
+  estado, no de la norma. Los nombres de campo pueden no coincidir con la edición vigente — el
+  propio README de `skhrvg/iata-ssim` advierte que ediciones nuevas «casi con certeza añaden
+  códigos DEI y pueden revisar asignaciones de bytes».
+- **Formato de los coordinadores no europeos: no buscado.** Los fixtures abiertos son de Austria,
+  Bélgica y Países Bajos. **No medí** si JSC (Japón), AFAC (México) o ANAC (Brasil) publican
+  esquema propio o usan SSIM tal cual.
+- **India: buscada, cero resultados sobre coordinación de franjas.** La consulta de APAC no
+  devolvió ni norma ni herramienta. **Es hueco de mi cobertura, no ausencia de régimen** — Delhi y
+  Bombay son aeropuertos severamente congestionados.
+- **El texto normativo primario: no leído, en ninguna región.** `eur-lex.europa.eu`,
+  `federalregister.gov`, `govinfo.gov`, `acl-uk.org` e `irglobal.com` **no son alcanzables desde
+  esta sesión** (ENOTFOUND o 403 en el CONNECT). **Undécima pasada consecutiva de la flota sin
+  texto regulatorio primario.** Todo lo normativo de esta pasada es de fuente secundaria y está
+  marcado como tal fila por fila.
+- **`minical/minical`: muerto.** Aparecía recomendado como PMS abierto en los listados; **404 en
+  `ls-remote`**. Control negativo correcto. Publicado como código en línea, nunca como enlace.
