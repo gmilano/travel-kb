@@ -3158,3 +3158,128 @@ esta evidencia que el fleet ha obtenido, por el estándar metodológico que fij�
 **Conteo honesto: 10 filas reales, ninguna de relleno.** Ocho de las diez tienen 0 o 1 estrella;
 la única con tracción (ClinicCases, 61*) no conoce el Convenio.
 
+
+## Plano del teleférico — instalaciones de transporte por cable (37.ª pasada, 2026-12-03)
+
+**Plano elegido por sondeo anclado antes de buscar en la web.** Primer anillo, 25 términos sobre los
+8 archivos del KB: `telef[eé]ric` 0, `telesilla` 0, `remonte` 0, `ski lift` 0, `cable car` 0,
+`2016/424` 0, `1371/2007` 0, `2021/782` 0, `96/67` 0, `parque nacional` 0, `cupo de visitant` 0,
+`salvamento` 0, `tasa aeroportuaria` 0, `milla aérea` 0. Segundo anillo de confirmación, 19
+términos, **los 19 en cero**: `cableway`, `funicular`, `ropeway`, `B77`, `tramway`, `esquí`,
+`avalanch`, `metrocable`, `cablebús`, `Mi Teleférico`, `montaña`, `organismo notificado`,
+`notified body`, `marcado CE`, `análisis de seguridad`, `2000/9`, `Mottarone`, `arrastre`,
+`estación de esquí`. **Que `notified body` y `marcado CE` estén en cero significa que toda la
+maquinaria de evaluación de la conformidad entra hoy por primera vez en este KB.**
+
+**Terreno descartado por estar ya ocupado:** la fidelización quedó medida en `fidelizaci` 32 cuerpo /
+**10 cabeceras**, `loyalty` 62 y `breakage` 28 — es un plano tomado, no se reabre. El ferroviario
+quedó en `ferroviari` 32 / 1 cabecera y se descartó por riesgo de solape pese a que el reglamento de
+pasajeros ferroviarios no aparece.
+
+### Veredicto de la capa de agentes: 10 de 12 consultas devuelven CERO repos en todo GitHub
+
+Medido con `search/repositories` sobre el total de GitHub, no sobre una lista curada:
+
+| Consulta | Repos en todo GitHub | Lectura |
+|---|---|---|
+| `cableway safety report` | **0** | el artefacto que exige el art. 8 no tiene implementación |
+| `safety analysis cableway` | **0** | tampoco el análisis que lo precede |
+| `ropeway inspection` | **0** | la inspección periódica no tiene herramienta abierta |
+| `ropeway maintenance log` | **0** | ni el registro de mantenimiento |
+| `cableway conformity` | **0** | la conformidad no tiene verificador abierto |
+| `aerialway operator` | **0** | el operador no es sujeto de ningún repo |
+| `chairlift safety` | **0** | la seguridad en embarque sólo existe en vendors |
+| `ANSI B77` | **0** | la norma estadounidense no produjo código en décadas |
+| `teleferico operacion` | **0** | y tampoco en español |
+| `gondola transit gtfs` | **0** | nadie publica la góndola como transporte |
+| `EN 12927` | 1 | **falso positivo**, ver abajo |
+| `passenger ropeway` | 2 | toda la oferta mundial del lado del deber |
+
+⚠️ **El único acierto de `EN 12927` es ruido de número desnudo:** `Criis70/Proyecto-Ley-12927.`
+(0★, MIT, *pushed* 2026-01-02) es un repositorio sobre un **proyecto de ley** que coincide con el
+entero 12927 y no tiene relación alguna con la norma de cables. **Una norma citada sólo por su
+número colisiona con cualquier ley que lleve ese número** — cuarta lección de ruido de este KB tras
+`plugin`/PLU, `multi-tenant`/`tenan` y la metáfora-de-instrumento de la pasada 35. **Nunca sondear
+una norma por su número solo.** (Nótese además el punto final dentro del propio nombre del repo.)
+
+### ★★★ El hallazgo de la pasada: el único repo del mundo que modela el lado del deber existe, es sustantivo y es legalmente inutilizable
+
+`passenger ropeway` devuelve exactamente dos repositorios en todo GitHub, y uno de ellos lo cambia
+todo. **`wyw14/cry-117`** — 0★, 0 forks, `spdx = null`, *pushed* 2026-08-24T20:02:37Z, último commit
+2026-08-24T20:00:11Z, **95 ficheros versionados, 76 de ellos Go** — es un servicio real. Sus 14
+paquetes internos son exactamente el dominio operativo de un teleférico:
+
+| Paquete `internal/` | Qué modela |
+|---|---|
+| `brake/` (`emergency.go`, `release.go`, `service.go`, 147 líneas) | **el freno de emergencia** |
+| `grip/` | la pinza (desembragable) |
+| `interlock/` | los enclavamientos de seguridad |
+| `rescue/` | la recuperación y evacuación de pasajeros |
+| `weather/` (`listener`, `receiver`, `window`, 239 líneas) | la ventana meteorológica y el cierre por viento |
+| `journal/` (`snapshot`, `store`, 260 líneas) | el diario de eventos y los snapshots |
+| `cabin/` (`assignment`, `maintenance`, `registry`, `sequence`, `spacing`) | parque de cabinas y espaciado |
+| `drive/`, `line/`, `station/`, `operation/`, `monitor/`, `model/`, `api/` | accionamiento, línea, estación, ciclo, monitorización, modelo, API JSON |
+
+**Y es inutilizable por tres razones medidas, no inferidas.** (1) **No tiene licencia en ningún
+sitio**: `find -maxdepth 3` con el matcher tolerante a sufijos `^(licen[cs]e|copying|unlicense|notice)[^/]*$`
+devuelve **NINGUNA** — todos los derechos reservados, Globant no puede construir sobre él. (2) **Es
+indescubrible por su nombre**: `cry-117` no contiene «cable», «ropeway» ni «teleférico»; el único
+camino hasta él es el campo `description`. (3) **No tiene README en inglés**: el único README es
+`BENZHI_README.md` y está **en chino** — «基于 Go 实现的 CableRide 项目，一款客运索道运行与救援联控服务»
+(«proyecto CableRide implementado en Go, un servicio de control conjunto de operación y rescate de
+teleféricos de pasajeros, que coordina estación, cabina, línea, accionamiento, frenado, enclavamiento
+meteorológico y toma de control de rescate»). Expone `/healthz`, `/api/operations`, `/api/line-status`
+y `/api/rescue`, y persiste eventos y snapshots en ficheros locales.
+
+**★ LECCIÓN DE INSTRUMENTO PARA TODA LA FLOTA: un plano puede estar ocupado en un idioma que no se
+buscó.** Diez consultas en inglés dieron cero del lado del deber. El único repo existe, es
+sustantivo, y **sólo aparece porque su campo `description` está en inglés mientras su documentación
+está en chino**. Los sondeos inglés/español de este KB pierden sistemáticamente la oferta en chino.
+
+**Y el detalle que conecta con la regulación:** `cry-117` **no cita ni una sola norma**. Un grep de
+`EN 1[0-9]{3}`, `EN 12927`, `B77`, `2016/424`, `ISO [0-9]{4,5}` y `regulation` sobre todo el árbol Go
+y Markdown devuelve **cero aciertos**. Modela el freno, la pinza, el enclavamiento y el rescate sin
+referirse a ninguna especificación — que es precisamente lo que produce una norma de pago: **se
+puede escribir el código, no se puede citar la conformidad.** Ver el quinto portón en `intel/trends.md`.
+
+**El detalle que no hay que perder:** `brake/emergency.go` exige un `reason` no vacío para disparar
+una parada de emergencia y construye un `attemptID` idempotente (`operationID:emergency:reason`).
+**Exigir un motivo registrado para desactivar o disparar el freno es exactamente la propiedad de la
+que careció Stresa-Mottarone**, donde el freno de emergencia se inhabilitó sin registro alguno.
+
+### La oferta abierta que SÍ existe, y está entera del lado del pasajero
+
+Ningún repositorio de esta tabla sirve al operador obligado. Todos sirven al esquiador o al viajero.
+**13 repos verificados uno a uno con `ls-remote` y con el endpoint de búsqueda.**
+
+| Repo | ★ | Licencia (verificada) | Qué hace |
+|---|---|---|---|
+| https://github.com/pirxpilot/liftie | 105★ / 54f | BSD-3-Clause (`License.md` 1.484 B, `291e5d0e3b82`) | **el único con adopción real del plano**: estado de remontes por estación |
+| https://github.com/russellporter/openskimap.org | 117★ / 15f | Apache-2.0 **canónica** (11.357 B, `c71d239df917`) | front-end y pipeline OSM→MVT/GeoJSON por pista y remonte |
+| https://github.com/Chaim-Gluck/SkiWays | 0★ | MIT (1.068 B, `16983b9d5c9b`) | ruteo A→B combinando pistas y remontes, filtrado por nivel |
+| https://github.com/RHerAle/SkiNav | 0★ | AGPL-3.0 (34.523 B, `0d96a4ff68ad`) + datos CC-BY-SA-4.0 ⚠️ | motor de ruteo, Dijkstra multicriterio, 82 estaciones |
+| https://github.com/eamag/openski | 0★ | AGPL-3.0 | mapa de esquí mejorable vía OSM |
+| https://github.com/OpenSnowMap-org/mapnik-opensnowmap.org | 10★ / 4f | **sin fichero de licencia** (`spdx = null`) | estilo Mapnik y scripts de opensnowmap.org |
+| https://github.com/Maar10Herr/japan-rail-water-atlas | 0★ | GPL-3.0 (35.149 B) + `NOTICE.md` | **la única capa de teleférico de APAC**: atlas de Japón con capa *ropeway* |
+| https://github.com/blip456/openskimap-planner | 0★ | sin licencia | planificador sobre datos OpenSkiMap |
+| https://github.com/AntonyM71/ski-altitude-explorer | 0★ | sin licencia | dominios ordenados por km de pista sobre la cota de nieve |
+| https://github.com/Baptiste-Sys32/Lift-Co | 0★ | sin licencia | simulador 3D (Three.js) de góndolas, telesillas, funitels y teleféricos |
+| https://github.com/FATMAP/liftie | — | — (archivado) | fork de liftie; **el endpoint de búsqueda devuelve `null` y `ls-remote` dice ALIVE** |
+| https://github.com/SuperQuentin/UnitSportSwitzerland | 1★ | NOASSERTION | issue #912 **propone** líneas de teleférico desde swissTLM3D: propuesta, no release |
+| https://github.com/aleccaputo/ski-lift | 0★ | sin licencia | ⚠️ **sólo colisión de nombre**: app de *ride-sharing* de 2018, no es un remonte |
+
+⚠️ **`ls-remote` es autoritativo para la existencia, el endpoint de búsqueda para las estrellas, y
+nunca al revés.** `FATMAP/liftie` lo vuelve a demostrar: el endpoint devuelve `null` en estrellas,
+forks, licencia y `pushed_at`, y `ls-remote` lo declara vivo. Reconfirmación directa de la regla que
+retail dejó escrita; **un `null` o un 422 del endpoint no es un certificado de defunción.**
+
+### Dos cadáveres y un falso amigo
+
+- `BalazsGyulai/ski-pass-map` — **404 en `ls-remote`**, y lo que lo surfaceó fue la URL de un **pull
+  request** (`.../pull/1`, «Interactive 2026/27 ski pass map»). **Un resultado de búsqueda puede
+  ofrecer la URL de un PR de un repo que ya no existe.** Publicado como código en línea, nunca como
+  enlace.
+- `soplinger/catenary` — **vivo pero sin licencia en ningún nivel** (`find -maxdepth 2`, matcher
+  tolerante a sufijos: NINGUNA). Planificador offline de cable colgante con salida de flecha,
+  tensión, longitud, holgura y coeficiente de seguridad. **Todos los derechos reservados: no se puede
+  usar.**

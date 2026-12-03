@@ -1842,3 +1842,75 @@ mi medición:** no sondeé los sistemas judiciales nacionales de expediente elec
 portales de los tribunales de familia de cada Estado), así que la afirmación «ninguna plataforma»
 está medida **sobre software abierto descubrible**, no sobre el parque instalado de los tribunales.
 
+
+## Capa vertical del plano del teleférico (37.ª pasada, 2026-12-03)
+
+**Veredicto de la capa: no existe plataforma vertical abierta para operar un teleférico, y la que el
+sector llama «plataforma abierta» no es software libre.** La capa vertical de este plano se reparte
+entre un producto propietario del fabricante, una capa de visión por computador que ya está
+desplegada, y un substrato de transporte público que sí es abierto pero sirve al pasajero.
+
+### Lo que el fabricante vende como «plataforma abierta» — y la cautela que exige
+
+**Leitner-Poma describe su `Skadii` como una plataforma de software abierta** para gestión de
+operaciones de teleféricos y estaciones. ⚠️ **La página no dice en ningún momento que esté licenciada
+como open source.** «Abierta» ahí significa *interoperable / extensible*, no *libre*. **No tratarla
+como una base sobre la que construir sin un contrato**, y no citarla ante un cliente como
+alternativa open source. Es el mismo patrón de lenguaje que este KB ya ha corregido en otros planos:
+*abierto* en marketing de vendor describe integraciones, no derechos.
+
+### La capa de IA del plano está desplegada, y es visión por computador en la estación
+
+Esto no es una promesa de hoja de ruta: está en operación.
+
+| Qué | Dónde / quién | Estado medido |
+|---|---|---|
+| Telesillas operadas por IA | **ocho ubicaciones en Suiza y Austria** (abstract OITAF) | **desplegado** |
+| Cámaras en estación de desembarque | evalúan el proceso **muchas veces por segundo** y disparan ralentizaciones o paradas de emergencia | desplegado |
+| Operación no atendida | **Zermatt Bergbahnen**, adoptante temprano, resultados positivos declarados | desplegado |
+| Detección de situaciones críticas en embarque | **Mantis Ropeway Technologies** (vendor) | producto comercial |
+| Pasajeros sin sentar / barra de seguridad sobre cámaras ya instaladas | **Bar-Down.AI** | ⚠️ **en desarrollo, no producto probado** |
+
+**★ La frase del vendor que hay que citar porque fija el techo honesto del plano:** Mantis declara
+que su sistema **aumenta la seguridad en la estación de embarque pero NO puede automatizar
+completamente el telesilla.** Un proveedor delimitando por escrito el límite de su propia
+tecnología es el mejor argumento disponible contra una venta de «estación autónoma», y conviene
+usarlo tal cual.
+
+⚠️ **Lo que NO se encontró, y es el hueco comercial:** ni un solo caso de estudio específico de
+teleférico con **resultados medidos** de mantenimiento predictivo. Lo que existe son informes de
+mercado (HTF Market Intelligence, 360iResearch) de **baja autoridad** que afirman que la IA es un
+habilitador en mantenimiento predictivo sin aportar un caso. **El mantenimiento predictivo de
+teleféricos es, a fecha de hoy, una afirmación de informe de mercado, no una práctica documentada.**
+Las restricciones que los propios informes citan — certificación de seguridad, equipamiento
+heredado, clima extremo, ciberseguridad y necesidad de control *fail-safe* — son reales y explican
+por qué.
+
+### La plataforma que sí es abierta sirve al pasajero, no al operador
+
+| Plataforma | Licencia | Qué cubre | Qué NO cubre |
+|---|---|---|---|
+| https://github.com/russellporter/openskimap.org | Apache-2.0 canónica | pipeline OSM + Skimap.org → MVT/GeoJSON por pista y remonte | nada del lado de seguridad ni conformidad |
+| https://github.com/pirxpilot/liftie | BSD-3-Clause | **estado de remontes**, el único con adopción real (105★) | es un agregador de estado, no un sistema de control |
+| https://github.com/OpenSnowMap-org/mapnik-opensnowmap.org | **sin fichero de licencia** | estilo Mapnik y scripts; datos OSM diarios | el sitio declara GPL para código y CC-BY-SA para contenido, **el repo no lo materializa** |
+| https://github.com/Maar10Herr/japan-rail-water-atlas | GPL-3.0 + `NOTICE.md` ejemplar | atlas de Japón con **capa de teleférico** entre rail, tranvía, monorraíl y ferry | no es operación: es cartografía |
+
+⚠️ **`mapnik-opensnowmap.org` es un desajuste sitio/repo:** la web de OpenSnowMap declara GPL para
+el código y CC-BY-SA para el contenido, pero **el repositorio no lleva fichero de licencia** y el
+endpoint de búsqueda devuelve `spdx = null`. La declaración vive en la web, no en el árbol. **Una
+licencia anunciada en el sitio del proyecto no es una licencia concedida en el repositorio**; pedirla
+por escrito antes de usarlo.
+
+### El hueco de plataforma, nombrado con precisión
+
+No hay ERP ni plataforma vertical abierta que modele: el **análisis de seguridad** y el **informe de
+seguridad** del art. 8 del Reglamento (UE) 2016/424; el expediente de **conformidad** de subsistemas
+y componentes de seguridad; el **registro de inspección periódica**; el ciclo de vida del **cable**
+(instalación, empalme, END magnético, retirada); ni el **plan de evacuación y rescate**. Lo único
+que existe en todo GitHub es `wyw14/cry-117` — y no tiene licencia (ver `agents/top.md`).
+
+**La causa es estructural y está en `intel/trends.md`:** el artefacto que la norma obliga a producir
+es **confidencial por el propio instrumento**, y la especificación contra la que se presume la
+conformidad **se vende**. Sin corpus público y sin especificación legible no hay nada que envolver.
+Es la misma conclusión a la que llegó retail —ninguna herramienta del lado del obligado— **por el
+camino opuesto**: allí no había artefacto; aquí el artefacto es obligatorio y está sellado.

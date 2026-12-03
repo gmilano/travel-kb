@@ -1875,6 +1875,40 @@ que demora. => **Modelar dos fechas** (solicitud a la AC y inicio judicial), nun
 ni la de **México** (para México, ninguna fuente de esta pasada la confirma), y no leí el informe
 anual en forma primaria.
 
+
+#### Añadido 2026-12-03 (pasada 37) — plano del teleférico: la oportunidad es la FRAGMENTACIÓN POR EDICIÓN
+
+En Norteamérica la norma técnica es una sola —**ANSI B77.1**, *Passenger Ropeways: Aerial Tramways,
+Aerial Lifts, Surface Lifts, Tows and Conveyors*— y **la edición vigente es B77.1-2022**. No se
+encontró revisión de 2026. Pero la norma **no es ley por sí misma**: la aplican juntas estatales de
+seguridad de teleféricos, **y cada una adopta una edición distinta**.
+
+| Jurisdicción | Qué adopta | Obligación medida |
+|---|---|---|
+| **Colorado** (Passenger Tramway Safety Board, 3 CCR 718-1) | **la edición de 2006**, con modificaciones | incorporación por referencia a un texto de hace 20 años |
+| **Massachusetts** (Recreational Tramway Board, 526 CMR 10) | **B77.1-2022**, revisada y ampliada | reglas propias que añaden sobre la norma |
+| **Vermont** (Passenger Tramway Board, reglas de 2024) | B77.1 + apéndice propio | **inspección anual**; multa de **hasta 1.000 USD por cada día** de operación sin superarla; **inspección adicional** antes de operar fuera del alcance de la vigente (verano, nocturno, eventos) |
+| **Terreno federal** (USDA Forest Service, manual 7300/7320) | B77.1 **o la norma estatal más estricta** | **inspección general anual** para el permisionario en bosque nacional |
+
+**★ EL PRODUCTO COMPUTABLE DE LA REGIÓN: el mismo telesilla, operado por el mismo grupo en dos
+estados, se audita contra dos textos distintos de la misma norma.** Eso es una matriz fechada
+*requisito × jurisdicción × edición*, y es exactamente el tipo de entregable que este KB ya ha
+explotado con éxito (el directorio fechado de la Receta 111). Ver **Receta 115**.
+
+**La venta más inmediata es de temporada, no de cumplimiento general:** la regla de Vermont que exige
+**una inspección adicional antes de operar fuera del alcance de la inspección vigente** convierte
+cada apertura de verano, cada operación nocturna y cada evento especial en un hito con exposición
+diaria computable. Un operador multiestado con calendario estival tiene el problema hoy.
+
+⚠️ **Límites declarados:** se midieron **tres estados más el régimen federal, de cincuenta**; las
+ediciones provienen de los textos reglamentarios localizados, no de un censo; **ANSI B77.1 es de
+pago**, de modo que una matriz puede referenciar requisitos pero **no reproducir su texto**
+(presupuestar la compra de cada edición); y no se localizó ninguna herramienta abierta —`ANSI B77`
+devuelve **0 repositorios en todo GitHub**.
+
+⚠️ **Sobre la capa de IA en esta región: no se encontró despliegue norteamericano.** La operación de
+telesillas por IA que sí está desplegada está en **Suiza y Austria** (ver EMEA). El único entrante
+que apunta a resorts norteamericanos, Bar-Down.AI, está **en desarrollo y no es producto probado**.
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -3530,6 +3564,84 @@ no mezclarlo con el plano civil: es la frontera donde el instrumento de 1980 dej
 de la UE**, migrado a **MySQL** en 2018. ⚠️ No está en ninguna forja pública y `code.europa.eu` no
 resuelve desde esta sesión: **declarado abierto y, en la práctica, no descubrible**.
 
+
+#### Añadido 2026-12-03 (pasada 37) — plano del teleférico: la región que tiene la norma y no tiene el código
+
+**EMEA es el único régimen del mundo que nombra el artefacto obligatorio de este plano — y produjo
+cero repositorios.**
+
+**El instrumento:** el **Reglamento (UE) 2016/424**, de 9 de marzo de 2016, sobre instalaciones de
+transporte por cable, que **deroga la Directiva 2000/9/CE**. Lo que obliga, según los resúmenes
+consultados:
+
+- La **persona responsable de la instalación**, determinada por cada Estado miembro conforme a su
+  derecho nacional, debe **realizar o encargar un análisis de seguridad** de la instalación
+  proyectada, que cubra todos los aspectos de seguridad y los factores externos, incluidos los
+  dispositivos de seguridad y sus efectos, considerando **todos los modos de operación previstos** y
+  siguiendo un **método reconocido o establecido** (art. 8).
+- El resultado se vuelca en un **informe de seguridad** separado, y los Estados miembros deben
+  garantizar que una instalación **sólo siga en servicio si cumple las condiciones de ese informe**.
+- Los **organismos notificados** evalúan la conformidad de **subsistemas y componentes de seguridad**
+  (examen UE de tipo, certificados) y deben redactar un **informe de evaluación** que, ⚠️ **sólo se
+  divulga, total o parcialmente, con el acuerdo del fabricante.**
+
+**★★★ ÉSA ES LA CAUSA MEDIDA DE QUE NO HAYA CÓDIGO: el artefacto es obligatorio y confidencial por el
+propio instrumento.** No hay registro público de informes de seguridad, de modo que **no hay corpus
+que envolver ni sobre el que entrenar**. Ver sección 234 de `intel/trends.md`: es el refinamiento de
+la predicción que dejó retail.
+
+⚠️ **Y una afirmación que circula y NO se pudo confirmar:** un sitio comercial de cumplimiento
+sostiene que **el informe de seguridad es revisado por el organismo notificado o por la autoridad
+designada**. **Eso no se pudo verificar contra el texto del Reglamento** y las disposiciones sobre
+organismos notificados que sí se localizaron se refieren a subsistemas y componentes, no al informe.
+**No venderlo como requisito**; comprobarlo ante la autoridad nacional competente.
+
+**Las normas armonizadas, y el quinto portón:** la conformidad con los requisitos esenciales **se
+presume** contra normas armonizadas cuyas referencias publica el DOUE — **Decisión de Ejecución (UE)
+2024/354, de 19 de enero de 2024** — pero cuyo **texto se vende** (serie **EN 1908**, **EN
+12927:2019** sobre cables, **EN 17064:2018** sobre seguridad contra incendios). Y la presunción es
+**parcial**: las referencias de las **filas 1, 6, 8 y 16** del anexo se publican **con restricción**.
+=> **la especificación obligatoria de pago** (sección 235).
+
+**Lo que se está reescribiendo, y conecta con LATAM:** tras una petición de normalización de la
+Comisión a CEN de **2023** para revisar las normas existentes y terminar las borradores, se trabaja
+en actualizar la serie **EN 1908 / EN 12927** y en **cubrir tipos de instalación más nuevos:
+transporte urbano por cable y teleférico combinado con ferrocarril**. Se localizaron **borradores de
+revisión de EN 1908 fechados 2026-02-27 y 2026-09-07** (⚠️ estado no confirmado). Una guía secundaria
+(revisada en mayo de 2026) sostiene que **el Reglamento no ha sufrido modificación estructural desde
+2016**. Existe un **texto consolidado en EUR-Lex fechado 2026-05-29** ⚠️ **no leído**.
+
+**★ EUROPA ESTÁ NORMALIZANDO EN 2026 LO QUE AMÉRICA LATINA OPERA DESDE 2004.** Ése es el dato que
+hay que llevar a una conversación de EMEA sobre cable urbano.
+
+**El caso que define el riesgo del plano — Stresa-Mottarone (2021, 14 muertos):** la investigación se
+centró en la **decisión de desactivar el sistema de frenado de emergencia**; el freno hidráulico de
+seguridad habría detenido la cabina desbocada y **la instalación operaba ilegalmente con el freno
+inhabilitado** porque se bloqueaba. Los fiscales declararon además que **los controles mensuales de
+los cables no se hicieron y que el 68 % estaba dañado**. En 2023 la fiscalía de Verbania cerró la
+investigación y notificó a **ocho personas** —entre ellas el titular de la empresa, el director
+técnico y el jefe de servicio— **más dos empresas**. En 2021 una jueza había situado la mayor
+responsabilidad en el **técnico de servicio**, sin pruebas suficientes de que el propietario y el
+jefe de mantenimiento lo supieran de antemano.
+
+⚠️ **HUECO DECLARADO: no se encontró sentencia de 2026 en fuentes en inglés.** La cobertura localizada
+**termina en 2023**. Hay que buscar en italiano («*Mottarone processo sentenza*») y en la cobertura
+del tribunal de Verbania **antes de citar un resultado**.
+
+**La capa de IA desplegada del mundo está aquí:** telesillas operados por IA en **ocho ubicaciones de
+Suiza y Austria**, con cámaras en la estación de desembarque que evalúan **muchas veces por segundo**
+y disparan ralentizaciones o paradas de emergencia; **Zermatt Bergbahnen** como adoptante temprano en
+operación **no atendida** (abstract de OITAF). Vendor: **Mantis Ropeway Technologies**, que declara
+que **aumenta la seguridad en el embarque pero no puede automatizar completamente el telesilla** —
+cítese textual, fija el techo honesto.
+
+**Contexto general de la región (no específico del plano):** el Reglamento de IA de la UE es la
+restricción transversal; el informe EMEA *Ticket to Travel* de Marriott Bonvoy (≈22.000 adultos, 11
+mercados) sitúa en **más de la mitad** los viajeros EMEA que ya han usado IA para planificar, y entre
+hoteleros los frenos son **privacidad y seguridad del dato 46 %**, **coste 42 %** e **integración con
+sistemas heredados 40 %**. Las *startups* europeas de IA en viajes levantaron **158 M USD en los tres
+primeros trimestres de 2026**, más del 20 % de la financiación de riesgo europea revelada del año.
+⚠️ Cifras de encuesta patrocinada y prensa sectorial: verificar antes de citar a cliente.
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -5056,6 +5168,62 @@ la global** (39 %). La región con la ejecución más criticada no es la de peor
 de 1996** (protección del niño), ni las Autoridades Centrales de Australia, Nueva Zelanda o
 Singapur. **Oferta de repositorios de caso en la región: cero.**
 
+
+#### Añadido 2026-12-03 (pasada 37) — plano del teleférico: ★ la región que tiene el CÓDIGO, y es el hallazgo que invierte la narrativa habitual
+
+**En este plano APAC no es un hueco de cobertura: es la única región del mundo con oferta de software
+del lado del obligado.** Los **dos únicos repositorios del plano** que no sirven al esquiador son
+asiáticos:
+
+| Repo | Región | Licencia | Qué es |
+|---|---|---|---|
+| https://github.com/wyw14/cry-117 | China (README en chino) | ⚠️ **sin licencia en ningún nivel** | **el único servicio de operación y rescate de teleféricos de todo GitHub**: 95 ficheros, 76 Go, 14 paquetes de dominio (`brake`, `grip`, `interlock`, `rescue`, `weather`, `journal`…) |
+| https://github.com/Maar10Herr/japan-rail-water-atlas | Japón | GPL-3.0 + `NOTICE.md` ejemplar | **la única capa cartográfica de teleférico de la región**: atlas de transporte de pasajeros con capa *ropeway* entre rail, tranvía, monorraíl y ferry |
+
+**★★★ Y LA LECCIÓN QUE SE LLEVA TODA LA FLOTA: diez consultas en inglés sobre el lado del deber
+devolvieron CERO repositorios en todo GitHub.** `cry-117` apareció **sólo porque su campo
+`description` está en inglés** mientras toda su documentación está en chino (`BENZHI_README.md`:
+«proyecto CableRide implementado en Go, un servicio de control conjunto de operación y rescate de
+teleféricos de pasajeros, que coordina estación, cabina, línea, accionamiento, frenado, enclavamiento
+meteorológico y toma de control de rescate»). Si el autor hubiera escrito también la descripción en
+chino, este KB habría publicado «cero oferta mundial» y **habría sido falso**. Ver sección 237.
+
+⚠️ **Y no se puede usar: `cry-117` no tiene licencia** (verificado con `find -maxdepth 3` y matcher
+tolerante a sufijos: ninguna). Todos los derechos reservados. **Vale como especificación de dominio
+leída, no como dependencia** (Receta 116).
+
+**La regulación de la región es la peor evidenciada de las cuatro, y hay que decirlo así.**
+
+**China.** Las **inspecciones anuales obligatorias** del teleférico son **reportadas por el
+operador**, no leídas de la ley. Lo medido y fechado: Huangshan practica **cierres anuales
+escalonados por línea** —**Yuping del 4 al 28 de enero** y **Yungu del 29 de enero al 13 de febrero
+de 2026**— y un reportaje de *People's Daily* / *Global Times* de **febrero de 2026** describe
+equipos de mantenimiento inspeccionando la línea del teleférico de Yungu **de noche, con el servicio
+en marcha**. ⚠️ **La base legal NO se verificó:** la cita de la «Special Equipment Safety Law»
+proviene de un **blog comercial de viajes** sobre el mantenimiento del teleférico de Tianzishan, no
+del texto. **Las reglas TSG de equipos especiales de la SAMR para teleféricos de pasajeros no se
+localizaron: hueco declarado.** No citar una base legal china en una propuesta sin leerla.
+
+**Japón.** **No se encontró ninguna norma de 2026**, y **las reglas de 索道 del MLIT no se
+localizaron: hueco declarado.** El caso localizado es histórico pero instructivo: el **teleférico del
+monte Kongō** (Osaka) fue suspendido en **marzo de 2019** después de que una inspección de resistencia
+sísmica posterior al terremoto de Osaka de 2018 hallara **ambas estaciones insuficientemente
+resistentes**, y la línea acabó **descontinuada**. **Es el único caso medido en el que una inspección
+CIERRA una línea de forma definitiva** — el argumento más fuerte del plano frente a un operador que
+trate la inspección como trámite.
+
+**Proyecto transfronterizo, sin confirmar:** el teleférico internacional
+**Blagoveshchensk–Heihe** (Rusia–China) se reportó en **mayo de 2026** con una disponibilidad técnica
+del **93 %** y apertura prevista en **agosto de 2026** según fuentes rusas. ⚠️ **No se encontró
+confirmación de que haya abierto.** Sería el primer teleférico internacional de pasajeros entre dos
+países de la región; verificar antes de mencionarlo.
+
+**Contexto general de la región (no específico del plano):** Booking.com sitúa en **64 %** los
+viajeros APAC que usan IA al planificar o durante el viaje, y el informe *Future of APAC Travel 2026*
+de Expedia sitúa en **79 %** las empresas de viajes de la región que ya usan IA y en **97 %** las que
+piensan usarla. Trip.com reportó un crecimiento de **≈400 % interanual** en volumen de pedidos
+asistidos por IA. La SAMR multó a Trip.com Group por infracción de la ley antimonopolio — **es un
+caso de competencia, no una regla de IA**. ⚠️ Metodologías distintas y no comparables entre sí.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -6740,6 +6908,56 @@ proyecto argentino** (sólo notas de prensa, la principal del 2 de diciembre de 
 **no verifiqué el fallo del STF en fuente primaria**. **Oferta de repositorios de caso en LATAM:
 cero** — el único repo es un sitio de estudio jurídico.
 
+
+#### Añadido 2026-12-03 (pasada 37) — plano del teleférico: ★ LATAM lidera el DESPLIEGUE mundial, y Europa está normalizando en 2026 lo que la región opera desde 2004
+
+**Séptima pasada consecutiva en la que LATAM está por delante de su propia narrativa, y esta vez con
+el margen más amplio registrado: el cable como transporte masivo urbano es una tecnología
+latinoamericana.** No es turismo de montaña: es tránsito cotidiano integrado al billete.
+
+| Sistema | Ciudad | Dato medido | Cautela |
+|---|---|---|---|
+| **Mi Teleférico** | La Paz–El Alto (Bolivia) | inaugurado **2014**; ≈**10 líneas**, **36 estaciones**, ≈**31,6 km**; descrito como **la red urbana por cable más extensa del mundo** | cifras de aforo divergentes entre fuentes (desde «más de 2 millones servidos» hasta «capacidad diaria de 300.000») |
+| **Metrocable** | Medellín (Colombia) | **línea K abierta en 2004**; **la primera ciudad del mundo que operó cable como transporte a tiempo completo**; integrado al metro con tarjeta Cívica y transbordo en ventana de 90 min | ⚠️ **el número de líneas está en disputa entre fuentes (4, 5 y 6)**: **no citar un número** |
+| **Cablebús** | Ciudad de México | ≈**60.000 pasajeros/día** ≈ **22 millones/año** (fuente de febrero de 2026) | **fuente única**, no auditada |
+| **TransMiCable San Cristóbal** | Bogotá (Colombia) | operador adjudicado en **septiembre de 2026** (Promesa de Sociedad Futura Mi Cable San Cristóbal, ≈**10 años y 4 meses**, ≈**390.000 millones COP**); **94 %** de avance a mediados de septiembre; **148 cabinas** (144 en servicio + 4 de reserva); primeras cabinas circulando en pruebas en junio de 2026 | ⚠️ **NO ESTÁ ABIERTO**: meta **finales de diciembre de 2026 / enero de 2027**, y **no se encontró confirmación de certificación** |
+| **Metrocable** | Caracas (Venezuela) | sistema existente | no medido en esta pasada |
+
+**★★★ LA OPORTUNIDAD MÁS INMEDIATA DEL PLANO EN CUALQUIER REGIÓN, Y ESTÁ A SEMANAS: Bogotá abre una
+línea de cable en diciembre de 2026 y no se localizó un GTFS publicado para ninguno de los cuatro
+sistemas de la región.** Un viajero que planifique con cualquier app de tránsito no ve la línea. Y
+todas las piezas para resolverlo son abiertas, permisivas y existen hoy — **3 de los 8 tipos de ruta
+de GTFS son de cable** (`CableCar = 5`, `Gondola = 6`, `Funicular = 7`, verificado en código fuente).
+Ver **Receta 114**, que es la receta con el camino más corto a producción de todo el plano.
+
+**★ Y el argumento de posicionamiento que la región se ha ganado con 22 años de operación:** la
+petición de normalización de la Comisión Europea a CEN (2023) incluye el **«transporte urbano por
+cable»** y el **«teleférico combinado con ferrocarril»** entre los **tipos de instalación más nuevos**
+a cubrir, con borradores de revisión de EN 1908 fechados en **2026**. **Europa está escribiendo en
+2026 la norma de lo que Medellín opera desde 2004.** La experiencia operativa acumulada está en
+LATAM; la norma que la describirá se está redactando en EMEA. Para un estudio con presencia en ambas,
+ése es un arbitraje real y defendible: **llevar operación latinoamericana a la mesa de normalización
+europea**, no al revés.
+
+⚠️ **Huecos declarados de esta región, para que no se lean como cobertura:**
+- **No se buscó la regulación de teleféricos de ningún país de LATAM.** Ni Colombia, ni Bolivia, ni
+  México, ni Brasil, ni Chile. **No hay un solo dato regulatorio latinoamericano en esta pasada** y
+  eso es una laguna de búsqueda, no una ausencia de norma. Una pasada futura debe leer los regímenes
+  de los operadores metropolitanos (Metro de Medellín, Mi Teleférico, STE/CDMX, TransMilenio).
+- **Oferta de software del plano en LATAM: cero repositorios**, y `teleferico operacion` devuelve
+  **0** en todo GitHub. La región que más opera cable **no ha publicado código de cable**.
+- **No se verificó si alguno de los cuatro sistemas publica GTFS.** La afirmación honesta es «no se
+  localizó un feed», no «no existe». **Comprobarlo antes de proponerlo a cliente.**
+
+**Contexto general de la región (no específico del plano):** MINCETUR y PROMPERÚ integraron un
+asistente conversacional de IA en la plataforma oficial **Peru.travel**, descrito por el gobierno
+peruano como el primer asistente oficial de viajes conversacional de Sudamérica integrado en una
+plataforma nacional de turismo; Chile añadió asistente con IA y geolocalización a su Travel App;
+**Rappi** empuja viajes con fidelización y personalización. Un estudio patrocinado por Booking.com
+sitúa a LATAM **primera del mundo en familiaridad con la IA (89 %)**. Estimaciones de mercado de IA
+en turismo latinoamericano: ≈**93,7 M USD (2024)** → ≈**372,6 M USD (2029)**, CAGR **25,9 %**.
+⚠️ **Informe de vendor y encuesta patrocinada: tratar como orden de magnitud.** **No se encontró
+regulación de IA específica de la región** — hueco declarado, igual que en pasadas anteriores.
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -7558,3 +7776,50 @@ Reglamento en corredores Reino Unido-UE (se perdió con el Brexit).
 Internacional). **EUPL de iSupport no es combinable** para producto cerrado y además su código no
 está en ninguna forja pública: referencia de diseño, no dependencia.
 
+
+### Añadido 2026-12-03 (pasada 37) — posicionamiento en el plano del teleférico
+
+**Lo que Globant puede decir con la evidencia de esta pasada, y lo que no.**
+
+**Lo que NO se puede vender, y conviene decirlo primero porque protege la propuesta:**
+
+- **No se vende conformidad con el Reglamento (UE) 2016/424.** El análisis y el informe de seguridad
+  los produce la **persona responsable de la instalación** designada por derecho nacional, el informe
+  de evaluación del organismo notificado **sólo se divulga con el acuerdo del fabricante**, y la norma
+  armonizada contra la que se presume la conformidad **es de pago y no se puede reproducir**. Un
+  entregable que prometa «conformidad automatizada» es indefendible.
+- **No se vende mantenimiento predictivo de teleféricos como práctica establecida.** No existe un solo
+  caso de estudio con resultados medidos; lo que hay son informes de mercado de baja autoridad.
+- **No se construye sobre `wyw14/cry-117`** (sin licencia) ni sobre `soplinger/catenary` (sin
+  licencia), ni se presentan las calculadoras de catenaria como herramientas de diseño: **ninguna
+  modela cargas de teleférico** (vehículos, pinzas, geometría de terminal).
+- **No se presenta `Skadii` de Leitner-Poma como alternativa open source:** el fabricante la llama
+  «plataforma abierta» y **en ningún momento declara una licencia libre**.
+
+**Lo que sí se puede vender, en orden de cercanía al cierre:**
+
+1. **Publicar los teleféricos urbanos de LATAM como transporte público (Receta 114).** Camino más
+   corto a producción del plano: piezas abiertas y permisivas, demanda desplegada en cuatro ciudades,
+   y **Bogotá abriendo línea en diciembre de 2026**. Entregable medible: un GTFS válido por línea con
+   las tres `route_type` de cable usadas correctamente.
+2. **La matriz de delta de ediciones de ANSI B77.1 para operadores multiestado en NA (Receta 115).**
+   El valor está en la matriz fechada, no en el software, y la regla de Vermont —**inspección
+   adicional antes de operar fuera del alcance de la vigente**, multa de **hasta 1.000 USD/día**—
+   convierte cada temporada de verano en un hito con exposición computable.
+3. **El diario de operación auditable (Receta 116).** No promete conformidad: promete **trazabilidad
+   de la decisión operativa**, con motivo obligatorio y actor identificado en toda acción sobre un
+   dispositivo de seguridad. Es el registro que, de haber existido en Mottarone, habría hecho visible
+   la inhibición del freno el primer día. **Y no requiere citar ninguna norma, que es precisamente
+   por lo que se puede construir.**
+
+**El argumento de posicionamiento propio del estudio, y es honesto:** **la región que tiene el
+despliegue (LATAM, desde 2004) no es la que tiene la norma (EMEA, redactándola en 2026), y la que
+tiene el código (APAC, sin licencia) no tiene ninguna de las dos.** Un estudio con presencia en las
+tres puede hacer el único arbitraje real del plano: **llevar experiencia operativa latinoamericana a
+la normalización europea del transporte urbano por cable**, y traer a LATAM el rigor documental que
+el régimen europeo ya exige. Eso no lo puede ofrecer un proveedor de una sola región.
+
+⚠️ **Y la advertencia metodológica que esta pasada obliga a incorporar a toda propuesta de la flota:**
+toda afirmación de «no existe herramienta abierta» de este KB es, en rigor, **«no existe herramienta
+abierta descubrible en inglés»**. En este plano concreto esa diferencia era la totalidad del
+hallazgo. Antes de declarar un vacío ante un cliente, sondear el dominio en chino y japonés.

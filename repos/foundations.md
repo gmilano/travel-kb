@@ -3430,3 +3430,86 @@ retail y `defunción`/metáfora-de-instrumento de la pasada 35.
 2 slugs inventados, ambos correctamente muertos en `ls-remote`, publicados **sólo como código
 inline y nunca como enlace**: `hcch/incadat-return-tracker`, `familylawtech/hague-six-week-clock`.
 
+
+## Substrato del plano del teleférico (37.ª pasada, 2026-12-03)
+
+**La asimetría que ordena todo el substrato: la misma instalación física es dos objetos distintos
+para dos cuerpos de código distintos.** Como *máquina regulada* no tiene una línea de código abierto
+y su artefacto está sellado por ley. Como *línea de transporte público* **el estándar de datos ya la
+modela como modo de primera clase** — y ahí sí hay substrato maduro.
+
+### ★ El dato duro que habilita la mitad buena del plano: 3 de los 8 tipos de ruta de GTFS son de cable
+
+Verificado **de primera mano en el código fuente**, no en documentación: `gtfs.org` no resuelve desde
+la red de esta sesión, así que se leyó el enum directamente en `hiposfer/o2g`
+(`o2g/gtfs/gtfs_misc.py`, clonado y leído):
+
+| `route_type` | Nombre en GTFS | ¿Tracción por cable? |
+|---|---|---|
+| 0 | Tram | no |
+| 1 | Subway | no |
+| 2 | Rail | no |
+| 3 | Bus | no |
+| 4 | Ferry | no |
+| **5** | **CableCar** | **sí** |
+| **6** | **Gondola** | **sí** |
+| **7** | **Funicular** | **sí** |
+
+Y el mapeo OSM→GTFS del mismo fichero es explícito: `'cableCar': 5`, `'gondola': 6`,
+`'funicular': 7`. **Tres de los ocho tipos base del vocabulario original de GTFS son instalaciones de
+cable.** El estándar de transporte público del mundo trató el teleférico como modo de primera clase
+desde el principio; la regulación de seguridad europea está apenas ahora redactando la norma para el
+«transporte urbano por cable» (ver `intel/market.md`, EMEA). **El dato va por delante de la norma.**
+
+### Substrato de transporte: maduro, permisivo y ya apto para publicar un teleférico urbano
+
+| Repo | ★ | Licencia | Rol en el plano |
+|---|---|---|---|
+| https://github.com/graphhopper/graphhopper | 6.844★ / 1.987f | Apache-2.0 | ruteo multimodal sobre OSM; la opción permisiva |
+| https://github.com/opentripplanner/OpenTripPlanner | 2.791★ / 1.162f | NOASSERTION ⚠️ | ruteo GTFS+OSM; **verificar la licencia antes de empaquetar** |
+| https://github.com/MobilityData/awesome-transit | 1.873★ / 283f | CC0-1.0 | catálogo de APIs, datasets y software de tránsito |
+| https://github.com/ad-freiburg/pfaedle | 302★ / 41f | GPL-3.0 | *map-matching* de shapes GTFS sobre geometría OSM |
+| https://github.com/andredarcie/awesome-gtfs | 104★ / 15f | sin licencia | colección de librerías y recursos GTFS |
+| https://github.com/grote/osm2gtfs | 103★ / 31f | GPL-3.0 | OSM (Overpass) + horarios → GTFS; *pushed* 2024-04-04 |
+| https://github.com/CUTR-at-USF/GTFS-OSM-Sync | 97★ / 19f | NOASSERTION ⚠️ | sincroniza GTFS con OSM; *pushed* 2023-08-06 |
+| https://github.com/hiposfer/o2g | 13★ / 2f | MIT (1.064 B, `6aee6d5e8875`) | **extrae GTFS de OSM y contiene el mapeo góndola→6 verificado** |
+
+⚠️ **`o2g` es la pieza correcta y está detenida:** último commit 2019-08-13, siete años y cuatro
+meses. Su README advierte además que OSM **no contiene todos los campos** necesarios para un GTFS y
+que rellena huecos con datos *dummy*. **Es la referencia del mapeo, no un pipeline de producción.**
+Caso notable para la regla de `pushed_at` de la pasada 8: aquí `pushed_at` (2019-08-13T13:39:53Z) y
+el último commit (2019-08-13T15:39:48+02:00) **son el mismo instante** en husos distintos —
+**divergencia cero**. Se registra el caso que confirma la regla por el lado negativo.
+
+### Substrato de ingeniería: existe, es genérico, y NINGUNO modela un teleférico
+
+El cálculo de catenaria es el único substrato de ingeniería abierto que toca este plano, y hay que
+venderlo por lo que es.
+
+| Repo | ★ | Licencia | Alcance real |
+|---|---|---|---|
+| https://github.com/QF-CRS/catenary-lab | 0★ | MIT (1.082 B, `9388835b35af`) | vano único, carga uniforme, apoyos a distinta cota; sin dependencias, Python ≥3.10 |
+| https://github.com/Nargog/catenary | 0★ | MIT | **sólo catenaria simétrica** (apoyos a igual cota); resolución numérica de raíces |
+| https://github.com/jiayunwork-dotcom/catenary-sag | 0★ | MIT | Go; resuelve tensión desde longitud o ratio de flecha objetivo |
+| https://github.com/ddjokic/pyCatenary-NoElast | 0★ / 2f | NOASSERTION ⚠️ | 2013; **sin elasticidad**, orientado a fondeo |
+
+⚠️ **ADVERTENCIA QUE DEBE VIAJAR CON LA TABLA: ninguno de estos modela cargas específicas de
+teleférico** — vehículos, pinzas, geometría de terminal, ni efectos de temperatura en varios casos.
+**No presentarlos como herramientas de diseño ante un cliente.** Son calculadoras de vano, útiles
+para una comprobación de orden de magnitud y nada más. Y `soplinger/catenary`, que es el más completo
+en prestaciones declaradas (flecha, tensión, longitud, holgura, coeficiente de seguridad, longitudes
+de corte, perfiles ASCII, códigos de salida para CI), **no tiene licencia: queda fuera.**
+
+### Lo que NO existe, medido y declarado
+
+**El software de inspección magnética de cable (MRT) es íntegramente propietario y va atado al
+hardware.** Siete productos localizados, cero abiertos: AMC Rope-Lift Monitor (Unique Group), la base
+de datos con software de evaluación de vida residual de TÜV Austria MRT, NDT_CARE 3.0 (NDT
+Technologies), el software del defectógrafo MD120 de Zawada NDT, WINTROS (Intron Plus), TCK.W y el
+sistema de Mantis. **Ninguno se distribuye por separado del instrumento.** El único trabajo
+académico localizado (un paper alojado en CDC/NIOSH sobre análisis asistido por ordenador de END
+electromagnético de cable) es antiguo y **no publicó código**.
+
+⚠️ **Hueco declarado de cobertura, no ausencia comprobada:** no se buscaron firmas LMA/LF ni
+procesamiento de señal de cable en repositorios académicos (Zenodo, OSF) ni en GitLab. La afirmación
+honesta es **«no hay producto abierto de MRT»**, no «no hay código de señal de cable en el mundo».

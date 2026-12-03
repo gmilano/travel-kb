@@ -5188,3 +5188,138 @@ judiciales y culturales, no de software. Un sistema no sube esa tasa.
 limpio. **EUPL (iSupport) no**: es copyleft europeo y además el código no está en ninguna forja
 pública — sirve como referencia de diseño, no como dependencia.
 
+
+## Patrón 49 — El tamiz del artefacto sellado: antes de prometer automatización, preguntar si el documento se publica
+
+Este patrón se deriva de la sección 234 de `intel/trends.md` y sirve para **cualquier** plano
+regulado de cualquier industria de la flota. Se aplica en cuatro preguntas, en este orden:
+
+1. **¿La norma obliga a producir un documento?** Si no, no hay nada que automatizar (caso retail:
+   una prohibición enforced por denuncia no produce artefacto).
+2. **¿Ese documento se PUBLICA o se PRESENTA ante un registro común?** Si sí → **hay corpus**, y el
+   código aparece o aparecerá. Si no → seguir.
+3. **¿La confidencialidad la impone el propio instrumento?** En el plano del teleférico, sí: el
+   informe de evaluación del organismo notificado se divulga **sólo con el acuerdo del fabricante**,
+   y no hay registro público de informes de seguridad. => **no habrá corpus nunca**, y por tanto no
+   habrá herramienta abierta ni modelo entrenado sobre esos documentos.
+4. **¿Cuántos obligados hay?** Unos pocos miles de operadores en el mundo, uno por instalación, no
+   millones de declarantes. => **ni siquiera hay volumen que justifique un producto horizontal.**
+
+**Cómo se usa comercialmente:** si las respuestas son «sí / no / sí / pocos», **no se vende un
+generador de documentos**. Se vende **trabajo por instalación**: el documento se produce con el
+cliente, no para el mercado. Y se dice así en la propuesta, porque es la diferencia entre un
+servicio que se cobra y un producto que no se puede construir.
+
+## Patrón 50 — Cómo leer la licencia de un repositorio que lleva datos (el procedimiento tras los modos 37 y 38)
+
+Un repo de datos tiene **al menos dos licencias** y el campo `spdx` de GitHub describe **una sola**,
+sin decir cuál. Procedimiento medido en esta pasada contra un repo que lo hace mal (`SkiNav`) y uno
+que lo hace bien (`japan-rail-water-atlas`):
+
+1. **Enumerar TODOS los ficheros de licencia de la raíz** con el matcher tolerante a sufijos
+   `^(licen[cs]e|copying|unlicense|notice)[^/]*$`. El matcher que exige terminar en
+   `license`+extensión pierde `LICENSE-DATA`, que es donde vive el defecto.
+2. **Leer `NOTICE*` siempre.** Es el único fichero que distingue al repo que acertó del que falló, y
+   ningún detector lo lee. (En retail escondía un consentimiento de telemetría; aquí, la matriz de
+   atribución correcta.)
+3. **Hashear cada fichero** (`sha256`) y comparar contra los hashes ya registrados en el KB. 31
+   coincidencias previas identifican una Apache-2.0 canónica con certeza; el **tamaño no identifica
+   nada** (tres MIT canónicas con 1.064, 1.068 y 1.082 B esta misma pasada).
+4. **Contrastar la prosa del README con los bytes del fichero que enlaza.** Si discrepan, anotar
+   ambas y **resolver por la licencia de origen aguas arriba**, no por la del repo.
+5. **Para cualquier derivado de OpenStreetMap: cumplir ODbL con independencia de lo que el repo
+   entregue.** Un proyecto derivado no tiene potestad para relicenciar los datos de OSM.
+
+**Regla de decisión para Globant:** si el repo lleva datos y no hay `NOTICE` ni declaración explícita
+por artefacto, **tratar los datos como no licenciados** y pedir los términos por escrito.
+
+## Receta 114 — Publicar un teleférico urbano como transporte público (el entregable que LATAM puede usar ya)
+
+**Es la receta con el camino más corto a producción de todo el plano**, porque todas las piezas son
+abiertas, permisivas y existen, y porque la demanda está desplegada en la región. **No toca
+seguridad ni conformidad: publica servicio al pasajero.**
+
+**Problema que resuelve:** La Paz, Medellín, Ciudad de México y —desde finales de diciembre de
+2026— Bogotá operan cable como transporte masivo, y **no se localizó un GTFS publicado para
+ninguno**. Un viajero que planifica con cualquier app de tránsito no ve la línea.
+
+**Cableado concreto, con los repos verificados de esta pasada:**
+
+1. **Extraer la línea de OSM.** Las instalaciones están etiquetadas con la clave `aerialway`
+   (`cable_car`, `gondola`, `chair_lift`, `t-bar`, `platter`, `rope_tow`, `magic_carpet`,
+   `mixed_lift`), y el embarque con `aerialway:access`.
+2. **Mapear al tipo de ruta correcto** usando el enum verificado de
+   https://github.com/hiposfer/o2g (MIT) — `cableCar → 5`, `gondola → 6`, `funicular → 7`. ⚠️ **Usar
+   `o2g` como REFERENCIA del mapeo, no como pipeline**: último commit 2019-08-13 y rellena huecos con
+   datos *dummy*.
+3. **Construir el GTFS real** con https://github.com/grote/osm2gtfs (GPL-3.0) — que combina OSM vía
+   Overpass con la información de horarios, que es exactamente lo que OSM no tiene — o escribir el
+   feed a mano desde el cuadro de servicio del operador, que para una línea de cable es corto.
+4. **Ajustar las `shapes`** a la geometría real con https://github.com/ad-freiburg/pfaedle (GPL-3.0).
+5. **Servir el ruteo** con https://github.com/graphhopper/graphhopper (**Apache-2.0**, la opción
+   permisiva) o https://github.com/opentripplanner/OpenTripPlanner (⚠️ NOASSERTION: verificar la
+   licencia antes de empaquetar).
+6. **Publicar el feed** y registrarlo en el catálogo de https://github.com/MobilityData/awesome-transit
+   (CC0-1.0).
+
+⚠️ **Dos cautelas de licencia que hay que respetar en el entregable:** `osm2gtfs` y `pfaedle` son
+**GPL-3.0** — afectan a la distribución del pipeline, no al feed resultante, pero hay que decidir la
+arquitectura en consecuencia (ejecutarlos como herramienta interna, no empotrarlos en un producto
+cerrado). Y el feed deriva de OSM: **cumplir ODbL y conservar la atribución.**
+
+**Entregable:** un GTFS válido por línea, con las tres `route_type` de cable usadas correctamente, y
+el feed publicado. **Es medible, es barato y nadie lo ha hecho.**
+
+## Receta 115 — La matriz de delta de ediciones de ANSI B77.1 (el producto computable de Norteamérica)
+
+**El hallazgo que la habilita:** en EE. UU. la norma es una sola —ANSI B77.1— pero **los estados la
+adoptan en ediciones distintas**. Colorado trabaja desde la **edición de 2006**; Massachusetts revisa
+y añade sobre **B77.1-2022**; Vermont mantiene reglas propias de 2024 como apéndice a B77.1. En
+terreno federal, el manual 7320 del USDA Forest Service exige B77.1 **o la norma estatal más
+estricta**, con inspección general anual. => **el mismo telesilla, operado por el mismo grupo en dos
+estados, se audita contra dos textos distintos de la misma norma.**
+
+**Qué se construye:** una matriz fechada *requisito × jurisdicción × edición*, que para cada
+requisito indique la edición vigente en cada estado, la delta respecto a 2022 y la regla estatal
+añadida. **El trabajo valioso no es el software: es la matriz.** Es el mismo patrón que este KB ya ha
+explotado —el directorio fechado como entregable que habilita lo demás (Receta 111)—.
+
+**Por qué es vendible hoy:** Vermont penaliza operar sin pasar la inspección anual con una multa de
+**hasta 1.000 USD por cada día** de operación, y exige **una inspección adicional antes de operar
+fuera del alcance de la inspección vigente** — verano, nocturno, eventos especiales. Un operador
+multiestado con calendario de verano tiene una exposición computable y fechada.
+
+⚠️ **Límites que deben figurar en la propuesta:** no se encontró revisión de B77.1 en 2026 (la
+vigente es **B77.1-2022**); las ediciones estatales se tomaron de los textos reglamentarios
+localizados y **hay 50 estados, de los que aquí sólo se midieron tres más el régimen federal**; y
+**la norma es de pago**, de modo que la matriz no puede reproducir su texto, sólo referenciar
+requisitos. Presupuestar la compra de las ediciones.
+
+## Receta 116 — El diario de operación auditable, o cómo convertir Mottarone en un requisito
+
+**La lección del plano, en una línea de código.** En Stresa-Mottarone el freno de emergencia se
+inhabilitó **sin registro**, los controles mensuales del cable no se hicieron y se reportó que el 68 %
+de los cables estaba dañado. El único repo del mundo del lado del deber, `wyw14/cry-117`, hace
+precisamente lo que faltó: `brake/emergency.go` **exige un `reason` no vacío** para disparar una
+parada y construye un `attemptID` idempotente; el paquete `journal/` persiste eventos y snapshots.
+
+⚠️ **Y no se puede usar: `cry-117` NO TIENE LICENCIA en ningún nivel** (verificado con
+`find -maxdepth 3` y matcher tolerante a sufijos). **Todos los derechos reservados.** Se cita como
+**especificación de dominio leída**, no como dependencia. Su valor para Globant es que **enumera, en
+código ya escrito y testeado, los 14 paquetes que un sistema de este plano necesita**: `brake`,
+`grip`, `interlock`, `rescue`, `weather`, `journal`, `cabin`, `drive`, `line`, `station`, `operation`,
+`monitor`, `model`, `api`.
+
+**Qué se construye, y es original porque el original no se puede usar:** un **diario de operación
+append-only** para una instalación, con (a) **motivo obligatorio** y actor identificado en toda
+acción sobre un dispositivo de seguridad —en especial inhibición, prueba y disparo de freno—;
+(b) **ventana meteorológica** con su umbral y la decisión de cierre registrada; (c) **vencimientos**
+de inspección de cable y de componentes con alerta por antelación; (d) **snapshots** firmados para
+que el registro sea exhibible ante la autoridad.
+
+**La venta honesta, que es la única posible aquí:** **no se vende conformidad.** El informe de
+seguridad del art. 8 lo produce la persona responsable de la instalación y es confidencial; la norma
+contra la que se presume la conformidad es de pago y no se puede reproducir (sección 235). **Lo que
+se vende es la trazabilidad de la decisión operativa** — el registro que, de haber existido en
+Mottarone, habría hecho visible la inhibición del freno el primer día. Eso no requiere citar ninguna
+norma, y es exactamente por eso que se puede construir.

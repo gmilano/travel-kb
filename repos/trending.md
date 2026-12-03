@@ -11,6 +11,77 @@ updated: 2026-12-03
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-03 — trigesimoséptima pasada (plano del teleférico: los modos 37.º y 38.º de fallo de licencia, medidos por primera vez en sus DOS extremos, y el ruido de número de norma desnudo)
+
+**La serie de modos de fallo de metadato de licencia de este KB estaba en 36.** Los dos nuevos salen
+del mismo sitio —repos que llevan **datos** y **código** bajo términos distintos— y lo notable es que
+esta pasada midió **el caso que lo hace mal y el caso que lo hace ejemplarmente, en el mismo plano**.
+
+### Modo 37.º — la prosa nombra una licencia de datos y el fichero al que enlaza es OTRA
+
+`RHerAle/SkiNav`, **línea 136 de su README**, dice que los datos topológicos de `data/*.json` derivan
+de OpenStreetMap *«under the Open Database License 1.0»* y **enlaza `LICENSE-DATA`**. Ese fichero
+**no es ODbL**: 20.138 B, sha256 `28a9529c7d0b`, primera línea *«Attribution-ShareAlike 4.0
+International»*, con **cero** apariciones de «Open Database» u «ODbL» y una de «Creative Commons
+Attribution-ShareAlike 4.0». **Tres fuentes, tres respuestas para un solo repo:** `spdx` de GitHub =
+AGPL-3.0 y nada más; prosa = AGPL-3.0 + ODbL-1.0; **bytes = AGPL-3.0 + CC-BY-SA-4.0**.
+
+⚠️ **El punto sustantivo es peor que el metadato:** los datos de OSM **son ODbL aguas arriba** y un
+derivado **no tiene potestad para relicenciarlos** a CC-BY-SA. El fichero entregado pretende conceder
+términos que el proyecto no podía conceder. **Para cualquier derivado de OSM, cumplir ODbL con
+independencia de lo que el repo entregue.** Por una vez **la prosa tiene razón y el fichero no** —
+inverso del modo 34, donde la intención vivía en texto libre y el identificador era inválido.
+
+### Modo 38.º — un solo `spdx` para un repo con DOS ficheros de licencia raíz que gobiernan artefactos distintos
+
+`SkiNav` tiene `LICENSE` (código, AGPL-3.0, 34.523 B, `0d96a4ff68ad`, **2 coincidencias previas en
+este KB**) y `LICENSE-DATA` (datos, 20.138 B). El endpoint devuelve **AGPL-3.0** y la licencia de
+datos es **invisible**. => **En cualquier repo que lleve datos, enumerar TODOS los ficheros de
+licencia de la raíz: un único campo `spdx` no puede describir un repo de doble artefacto.**
+
+### ★★★ El extremo opuesto, en el mismo plano, y valida la regla del `NOTICE` de retail
+
+`Maar10Herr/japan-rail-water-atlas` también reporta **un** `spdx` (GPL-3.0, `LICENSE` 35.149 B) — y
+su **`NOTICE.md` (5.733 B, `166f685233e3`) es una matriz de atribución de 15 filas** que separa
+código (GPL-3.0 *only*), base de datos derivada de OSM (**ODbL-1.0**), geometría de ferry aguas
+arriba, referencia de MLIT, naeboworks (CC-BY-4.0), OpenHistoricalMap (CC0), MapLibre GL JS
+(BSD-3-Clause) y teselas del GSI, y declara: *«The repository's GPL license does **not** relicense
+the database, third-party renderer, source material or map tiles»*. Precisa incluso que los datos
+N05 del MLIT **no se incluyen ni se redistribuyen**.
+
+=> **LA REGLA, CON LOS DOS EXTREMOS YA MEDIDOS: el campo `spdx` de GitHub no transporta NINGUNA
+información sobre la licencia de los datos — ni cuando el repo se equivoca ni cuando acierta. Lo
+único que distingue al que acertó del que falló es el `NOTICE` y la prosa. HAY QUE LEERLOS.**
+
+### El matcher tolerante a sufijos vuelve a ganar, y ahora en el fichero donde está el defecto
+
+`^(licen[cs]e|copying|unlicense|notice)[^/]*$` capturó `License.md` (`pirxpilot/liftie`, 1.484 B,
+`291e5d0e3b82`), `LICENSE-DATA` y `NOTICE.md`. **El matcher heredado que exigía terminar en
+`license`+extensión habría perdido `LICENSE-DATA` entero** — justo donde vive el modo 37.
+
+### Calibración de hashes: 31 coincidencias previas, y tres MIT canónicas con tres tamaños distintos
+
+`russellporter/openskimap.org`: Apache-2.0 **11.357 B / `c71d239df917`**, con **31 apariciones
+previas en este KB** en planos sin relación con el teleférico. Y tres MIT canónicas medidas esta
+pasada con **tres tamaños distintos**: `o2g` 1.064 B `6aee6d5e8875`, `SkiWays` 1.068 B
+`16983b9d5c9b`, `catenary-lab` 1.082 B `9388835b35af`. **El tamaño no identifica una licencia; el
+hash sí. Hash o nada.**
+
+### Ruido de instrumento: un número de norma es un entero desnudo
+
+`EN 12927` devuelve **1** acierto en todo GitHub y es `Criis70/Proyecto-Ley-12927.` (0★, MIT), un
+repo sobre un **proyecto de ley** que coincide con el entero 12927 — sin relación con la norma de
+cables. Cuarta lección de ruido de este KB tras `plugin`/PLU, `multi-tenant`/`tenan` y la
+metáfora-de-instrumento de la pasada 35. **Nunca sondear una norma sólo por su número.** (Nótese el
+punto final dentro del propio nombre del repo.)
+
+### `pushed_at` vs. último commit: el caso negativo que calibra la regla
+
+De 21 repos medidos, `hiposfer/o2g` tiene `pushed_at` 2019-08-13T13:39:53Z y último commit
+2019-08-13T15:39:48+02:00: **el mismo instante en husos distintos, divergencia cero** — y el motivo
+es que lleva **siete años y cuatro meses** sin un solo push. **La divergencia la produce la actividad
+de ramas fuera de la principal, no el paso del tiempo.**
+
 ## 2026-12-03 — trigesimosexta pasada (plano de la sustracción de menores: los modos 34.º a 36.º de fallo de licencia, el matcher heredado falla el caso PREFIJO, y la causa real del fallo de regex de la pasada 35 queda medida y corregida)
 
 ### ★★★ Corrección a la pasada 35, con la causa medida: no era el espaciado, era la clase de corchetes

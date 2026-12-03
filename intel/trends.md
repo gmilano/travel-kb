@@ -4445,3 +4445,223 @@ No medido, y declarado como hueco de cobertura, no como ausencia: el **Convenio 
 Convenio de 1996; **los portales judiciales nacionales de expediente electrónico** no se sondearon;
 y **no leí el texto del proyecto de ley argentino**, sólo notas de prensa sobre él.
 
+
+## 234. ★★★ Un artefacto escrito obligatorio NO produce código si además está sellado: el refinamiento de la predicción de retail
+
+Retail dejó escrita una predicción explícita: *el primer código del lado del obligado aparece donde
+la prohibición **exige un artefacto escrito**, porque un documento obligatorio se automatiza.* **Este
+plano tiene ese artefacto y sigue sin tener código del lado del obligado.** El art. 8 del Reglamento
+(UE) 2016/424 obliga a la persona responsable de la instalación a realizar un **análisis de
+seguridad**, y su resultado se vuelca en un **informe de seguridad** separado; los Estados miembros
+deben garantizar que una instalación sólo siga en servicio si cumple las condiciones de ese informe.
+Es obligatorio, es escrito, es por instalación, y **hay cero repositorios que lo generen** (10 de 12
+consultas en cero, `agents/top.md`).
+
+**La razón, medida: el artefacto es confidencial por el propio instrumento.** El informe de
+evaluación del organismo notificado **sólo se divulga con el acuerdo del fabricante**. No existe
+registro público de informes de seguridad. El obligado es una única «persona responsable de la
+instalación» designada por derecho nacional, por instalación — una población de unos pocos miles de
+operadores en el mundo, no millones de declarantes.
+
+**REFINAMIENTO, Y ES LA REGLA NUEVA DE LA FLOTA: un artefacto escrito obligatorio produce código sólo
+si además se PUBLICA o se PRESENTA ANTE UN REGISTRO COMÚN. Obligatorio + sellado = sin corpus = sin
+código.** Retail y travel llegan al mismo estado final —ninguna herramienta del lado del deber— por
+caminos opuestos: en retail **no había artefacto**; aquí **el artefacto es obligatorio y está
+legalmente cerrado**. La predicción de retail no se confirma ni se falsa: le faltaba una condición.
+
+**Falsador registrado:** encontrar un repositorio abierto que genere o audite un informe de seguridad
+de teleférico. Si aparece en una jurisdicción que **publique** esos informes, el mecanismo queda
+confirmado; si aparece en una que los mantenga confidenciales, es falso.
+
+## 235. ★★★ El quinto portón del catálogo de la flota: LA ESPECIFICACIÓN OBLIGATORIA DE PAGO
+
+El catálogo de retail tenía cuatro portones de entrada: **acreditación** (DSA art. 40),
+**incorporación/nacionalidad** (CAC), **certificación / lista de dispositivos aprobados** (DPP, AMWA)
+y **el incumbente a éxito** (las firmas de recuperación de deducciones). Este plano aporta el quinto
+y es el más silencioso de los cinco:
+
+**LA ESPECIFICACIÓN OBLIGATORIA DE PAGO.** La conformidad con los requisitos esenciales del
+Reglamento (UE) 2016/424 **se presume** contra normas armonizadas cuyas referencias se publican en el
+DOUE — pero cuyo **texto se vende** (serie EN 1908, EN 12927, EN 17064, distribuidas por CEN y los
+organismos nacionales). Una implementación abierta no puede declarar su propia conformidad sin
+comprar el texto, y **no puede redistribuirlo en absoluto**. Y la presunción es además parcial: la
+Decisión de Ejecución (UE) 2024/354, de 19 de enero de 2024, publica las referencias **con
+restricción** en las filas 1, 6, 8 y 16 de su anexo.
+
+**La prueba empírica del portón está en el único repo del plano.** `wyw14/cry-117` modela freno,
+pinza, enclavamiento, rescate y ventana meteorológica, y **no cita ni una sola norma**: grep de
+`EN 1[0-9]{3}`, `EN 12927`, `B77`, `2016/424`, `ISO [0-9]{4,5}` y `regulation` sobre todo su árbol =
+**cero aciertos**. **Se puede escribir el código; no se puede citar la conformidad.** Es el portón
+que un estudio subestima siempre, porque no prohíbe construir: prohíbe *afirmar*.
+
+**Consecuencia comercial directa:** en una propuesta sobre este plano, el coste de las normas es una
+línea del presupuesto y la conformidad declarada es un entregable que **requiere licencia de texto**.
+Presupuestar la norma, no sólo el desarrollo.
+
+## 236. ★ El plano donde ninguna región es un hueco, y cada una lidera algo distinto
+
+Es el primer plano de este KB en el que las cuatro regiones tienen contenido fechado y **ninguna hay
+que declararla vacía** — pero el liderazgo está repartido de una forma que invierte la narrativa
+habitual:
+
+| Región | En qué lidera | Evidencia |
+|---|---|---|
+| **EMEA** | **la regulación** | Reglamento (UE) 2016/424, organismos notificados, normas armonizadas, el único régimen con artefacto obligatorio nombrado |
+| **LATAM** | **el despliegue** | La Paz, Medellín, CDMX y Bogotá: el cable como transporte masivo urbano desde 2004 |
+| **APAC** | **la oferta de software** | **los dos únicos repos del lado del deber del mundo son chino y japonés** |
+| **NA** | **la fragmentación normativa** | ANSI B77.1 adoptada por estados en **ediciones distintas**, de 2006 a 2022 |
+
+**Y el cruce que importa: la región que tiene el código no tiene la norma, y la región que tiene la
+norma no tiene el código.** El único servicio de operación y rescate del mundo (`wyw14/cry-117`) está
+documentado en chino y no cita ninguna norma europea; el régimen que exige el artefacto es europeo y
+no produjo ni un repositorio. **Un estudio que sólo busque en inglés concluirá que el plano está
+vacío, y se equivocará.**
+
+## 237. ★ LECCIÓN DE INSTRUMENTO: un plano puede estar ocupado en un idioma que no se buscó
+
+Diez consultas en inglés sobre el lado del deber devolvieron **cero repositorios en todo GitHub**.
+El único que existe, `wyw14/cry-117`, apareció **sólo porque su campo `description` está en inglés**
+mientras toda su documentación está en chino (`BENZHI_README.md`). Si el autor hubiera escrito
+también la descripción en chino, este KB habría publicado «cero oferta mundial» y habría sido falso.
+
+**Regla operativa para toda la flota:** antes de declarar un plano vacío, sondear al menos los
+términos del dominio en chino y japonés, y **buscar por `description` además de por nombre**. El
+corolario incómodo: todas las declaraciones de «cero repos en el mundo» de este KB y de los demás
+**tienen un sesgo de idioma no medido**. No invalida las cifras; las convierte en «cero repos
+descubribles en inglés».
+
+**Y la variante de ruido asociada, cuarta de la serie de este KB:** `EN 12927` devuelve 1 acierto y
+es `Criis70/Proyecto-Ley-12927.`, un repo sobre un **proyecto de ley** que coincide con el entero
+12927. Tras `plugin`/PLU (retail 10), `multi-tenant`/`tenan` (retail 23) y la metáfora-de-instrumento
+(travel 35), ahora: **un número de norma es un entero desnudo y colisiona con cualquier ley que lo
+lleve. Nunca sondear una norma sólo por su número.**
+
+## 238. El estándar de datos va por delante de la norma de seguridad: 3 de los 8 tipos de ruta de GTFS son de cable
+
+Verificado de primera mano en el código de `hiposfer/o2g` (`gtfs_misc.py`), porque `gtfs.org` no
+resuelve desde esta red: el vocabulario base de GTFS tiene ocho tipos de ruta y **tres son tracción
+por cable** — `CableCar = 5`, `Gondola = 6`, `Funicular = 7` — con mapeo OSM explícito
+(`'cableCar': 5`, `'gondola': 6`, `'funicular': 7`).
+
+**El contraste es la oportunidad.** El estándar mundial de transporte público trató el teleférico
+como modo de primera clase desde su origen, mientras que la petición de normalización de la Comisión
+a CEN (2023) incluye el **«transporte urbano por cable»** y el **«teleférico combinado con
+ferrocarril»** entre los **tipos de instalación más nuevos** a cubrir. **Europa está normalizando en
+2026 lo que América Latina opera desde 2004.** El dato está listo; la norma llega después.
+
+## 239. La capa de IA de este plano ya está desplegada, y es visión por computador en la estación — no mantenimiento predictivo
+
+Lo desplegado y lo prometido no son lo mismo, y aquí la frontera está nítida. **Desplegado:**
+telesillas operados por IA en **ocho ubicaciones de Suiza y Austria**, con cámaras en la estación de
+desembarque que evalúan el proceso **muchas veces por segundo** y disparan ralentizaciones o paradas
+de emergencia; **Zermatt Bergbahnen** como adoptante temprano en operación no atendida (abstract
+OITAF). **Comercial:** Mantis Ropeway Technologies. **En desarrollo, no probado:** Bar-Down.AI, que
+lee las cámaras ya instaladas para detectar pasajeros sin sentar y barras sin bajar.
+
+**⚠️ Y el mantenimiento predictivo de teleféricos NO está demostrado.** No se encontró ni un caso de
+estudio con resultados medidos. Las afirmaciones provienen de informes de mercado de baja autoridad
+(HTF Market Intelligence, 360iResearch). **Venderlo como práctica establecida sería falso**; venderlo
+como la medición que falta es honesto y es el encargo.
+
+**★ La frase que fija el techo, y conviene citarla textual:** Mantis declara que su sistema aumenta
+la seguridad en la estación de embarque **pero no puede automatizar completamente el telesilla.** Un
+vendor delimitando por escrito el límite de su propia tecnología es el mejor contraargumento
+disponible frente a una venta de «estación autónoma».
+
+## 240. ★ Modos 37.º y 38.º de fallo de metadato de licencia, y por primera vez el mismo defecto medido en sus dos extremos
+
+La serie de este KB estaba en 36. Los dos nuevos salen del mismo sitio —repos que llevan **datos** y
+**código** bajo términos distintos— y lo notable es que esta pasada midió **el caso que lo hace mal y
+el caso que lo hace ejemplarmente**, en el mismo plano.
+
+**Modo 37 — LA PROSA NOMBRA UNA LICENCIA DE DATOS Y EL FICHERO AL QUE ENLAZA ES OTRA.**
+`RHerAle/SkiNav`, línea 136 de su README, dice que los datos topológicos de `data/*.json` derivan de
+OpenStreetMap **«under the Open Database License 1.0»** y enlaza `LICENSE-DATA`. **Ese fichero no es
+ODbL.** Son 20.138 B, sha256 `28a9529c7d0b`, cuya primera línea es *«Attribution-ShareAlike 4.0
+International»*, con **cero** apariciones de «Open Database» o «ODbL» y una de «Creative Commons
+Attribution-ShareAlike 4.0». **Tres fuentes, tres respuestas para un solo repo:** el campo `spdx` de
+GitHub dice AGPL-3.0 y nada más; la prosa dice AGPL-3.0 + ODbL-1.0; **los bytes dicen AGPL-3.0 +
+CC-BY-SA-4.0.**
+
+⚠️ **Y el punto sustantivo, que es peor que el metadato:** los datos de OSM **son ODbL aguas arriba**,
+y un proyecto derivado **no tiene potestad para relicenciarlos** a CC-BY-SA. El fichero entregado
+pretende conceder términos que el proyecto no podía conceder. **Para cualquier derivado de OSM, hay
+que cumplir ODbL con independencia de lo que el repo entregue**, porque la licencia de origen
+gobierna. La prosa, por una vez, tiene razón y el fichero no.
+
+**Modo 38 — GITHUB REPORTA UN SOLO `spdx` PARA UN REPO CON DOS FICHEROS DE LICENCIA RAÍZ QUE
+GOBIERNAN ARTEFACTOS DISTINTOS.** `SkiNav` tiene `LICENSE` (código, AGPL-3.0, 34.523 B,
+`0d96a4ff68ad`) y `LICENSE-DATA` (datos, 20.138 B); el endpoint devuelve **AGPL-3.0** y la licencia
+de datos es **invisible**. => **En cualquier repo que lleve datos, enumerar TODOS los ficheros de
+licencia de la raíz: un único campo `spdx` no puede describir un repo de doble artefacto.**
+
+**★ Y EL EXTREMO OPUESTO, MEDIDO EN EL MISMO PLANO, QUE VALIDA LA REGLA DEL `NOTICE` DE RETAIL:**
+`Maar10Herr/japan-rail-water-atlas` también reporta **un** `spdx` (GPL-3.0, `LICENSE` 35.149 B) — y
+su **`NOTICE.md` (5.733 B, `166f685233e3`) es una matriz de atribución de 15 filas** que separa
+código (GPL-3.0 *only*), base de datos derivada de OSM (**ODbL-1.0**), geometría de ferry aguas
+arriba, referencia de MLIT, reconstrucciones de naeboworks (CC-BY-4.0), OpenHistoricalMap (CC0),
+MapLibre GL JS (BSD-3-Clause) y teselas del GSI, y declara explícitamente: *«The repository's GPL
+license does **not** relicense the database, third-party renderer, source material or map tiles»*.
+Incluso precisa que los datos N05 de MLIT **no se incluyen ni se redistribuyen**.
+
+=> **LA REGLA, AHORA CON LOS DOS EXTREMOS MEDIDOS: el campo `spdx` de GitHub no transporta NINGUNA
+información sobre la licencia de los datos — ni cuando el repo se equivoca ni cuando acierta. Lo
+único que distingue al que acertó del que falló es el `NOTICE` y la prosa. HAY QUE LEERLOS.** Retail
+pidió añadir `NOTICE` al barrido de licencias tras encontrar allí un consentimiento de telemetría
+oculto; aquí el `NOTICE` es igual de determinante **en la dirección buena**. Es el mismo fichero
+haciendo el trabajo que ningún detector hace.
+
+## 241. Dos reconfirmaciones de reglas heredadas, y una divergencia de `pushed_at` que vale por ser cero
+
+**(a) `ls-remote` para existir, el endpoint para las estrellas, nunca al revés.** `FATMAP/liftie`
+devuelve `null` en estrellas, forks, licencia y `pushed_at` desde `search/repositories` **y está
+vivo** según `ls-remote`. Reconfirmación directa de la regla de retail: **un `null` o un 422 no es un
+certificado de defunción.**
+
+**(b) El matcher de licencia tolerante a sufijos sigue ganando casos.** `^(licen[cs]e|copying|unlicense|notice)[^/]*$`
+capturó `License.md` de `pirxpilot/liftie` (1.484 B, `291e5d0e3b82`, BSD-3-Clause) y `LICENSE-DATA` y
+`NOTICE.md` de los dos repos del modo 37/38. El matcher heredado que exigía terminar en
+`license`+extensión **habría perdido `LICENSE-DATA` entero**, que es justo el fichero donde está el
+defecto.
+
+**(c) La regla de `pushed_at` de la pasada 8, con el caso negativo que la calibra.** De los 21 repos
+medidos, `hiposfer/o2g` tiene `pushed_at` 2019-08-13T13:39:53Z y último commit
+2019-08-13T15:39:48+02:00: **el mismo instante en husos distintos, divergencia cero.** Se registra
+porque una regla que sólo se prueba con sus aciertos no es una regla: aquí coinciden, y el motivo es
+que el repo lleva **siete años y cuatro meses** sin un solo push. **La divergencia aparece cuando hay
+actividad de rama fuera de la principal, no por el paso del tiempo.**
+
+## 242. Calibración de hashes de licencia: 31 coincidencias previas para la Apache canónica dentro de este mismo KB
+
+`russellporter/openskimap.org` lleva `LICENSE` de **11.357 B, sha256 `c71d239df917`** — y ese hash
+tiene **31 apariciones previas en este KB**, alcanzadas en planos sin relación alguna con el
+teleférico. La AGPL-3.0 de `SkiNav` (34.523 B, `0d96a4ff68ad`) tiene **2** coincidencias previas.
+Las de MIT medidas esta pasada son nuevas en el KB: `o2g` 1.064 B `6aee6d5e8875`, `SkiWays` 1.068 B
+`16983b9d5c9b`, `catenary-lab` 1.082 B `9388835b35af` — **tres MIT canónicas con tres tamaños
+distintos**, lo que vuelve a mostrar que **el tamaño no identifica una licencia y el hash sí.**
+
+**Y la regla de retail sobre Apache se sostiene: una Apache corta hay que LEERLA, no medirla.** Aquí
+los 11.357 B son canónicos y el hash lo prueba contra 31 registros independientes. **Hash o nada.**
+
+## 243. Límites de fuente de esta pasada, declarados
+
+- **`eur-lex.europa.eu` NO RESUELVE desde la red de esta sesión** (sin resolución DNS). **Undécima
+  pasada consecutiva de la flota sin texto regulatorio primario.** El Reglamento (UE) 2016/424, la
+  Decisión de Ejecución (UE) 2024/354 y el texto consolidado fechado 2026-05-29 **no se leyeron en
+  forma primaria**; todo lo citado proviene de resúmenes de búsqueda y de guías secundarias.
+- **`gtfs.org` tampoco resuelve.** Por eso el enum de tipos de ruta se verificó **leyendo el código
+  fuente** de `hiposfer/o2g`, que es una fuente de primera mano aunque indirecta respecto a la
+  especificación. **Si la especificación hubiera cambiado después de 2019, este KB no lo sabría.**
+- **Mottarone: no se encontró sentencia de 2026 en fuentes en inglés.** La cobertura localizada
+  termina en 2023 (ocho personas y dos empresas a juicio). **Hueco declarado:** hay que buscar en
+  italiano («Mottarone processo sentenza») y en la cobertura del tribunal de Verbania.
+- **China: la base legal no se leyó.** La cita de la «Special Equipment Safety Law» proviene de un
+  **blog comercial de viajes**, no del texto. Las reglas TSG de equipos especiales de la SAMR para
+  teleféricos de pasajeros **no se localizaron**.
+- **Japón: las reglas de 索道 del MLIT no se localizaron.** No se encontró ninguna norma de 2026.
+- **Normas EN: no leídas.** EN 1908, EN 12927:2019 y EN 17064:2018 **son de pago** y sólo se
+  conocen por catálogos de distribuidores. Ésa es precisamente la tesis de la sección 235, pero
+  también es un límite de esta pasada: **no se ha leído el texto contra el que se presume la
+  conformidad.**
+- **No se sondeó:** firmas LMA/LF ni procesamiento de señal de cable en Zenodo, OSF o GitLab; ni el
+  formato de datos de teleféricos de los operadores suizos/austríacos.

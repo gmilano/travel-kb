@@ -12,6 +12,46 @@ updated: 2026-12-03
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-03 — trigesimoséptima pasada (plano del teleférico: 10 de 12 consultas devuelven CERO repos en todo GitHub, el único servicio del lado del deber está en chino y sin licencia, y 3 de los 8 tipos de ruta de GTFS son de cable)
+
+**Plano virgen confirmado con dos anillos de sondeo anclado:** 19 de 19 términos del segundo anillo
+en cero (`cableway`, `funicular`, `ropeway`, `B77`, `tramway`, `esquí`, `Mottarone`, `notified body`,
+`marcado CE`, `análisis de seguridad`…). Que `notified body` y `marcado CE` estén en cero significa
+que **toda la maquinaria de evaluación de la conformidad entra hoy por primera vez en este KB**.
+
+**La oferta del lado del obligado, medida sobre el total de GitHub:** 10 de 12 consultas devuelven
+**exactamente cero repositorios** (`cableway safety report` 0, `safety analysis cableway` 0,
+`ropeway inspection` 0, `ropeway maintenance log` 0, `cableway conformity` 0, `aerialway operator` 0,
+`chairlift safety` 0, `ANSI B77` 0, `teleferico operacion` 0, `gondola transit gtfs` 0).
+
+**★★★ Y el único que existe lo cambia todo:** `wyw14/cry-117` — 0★, **sin licencia en ningún nivel**,
+95 ficheros (76 Go), último commit 2026-08-24 — es un servicio real de operación y rescate de
+teleféricos con **14 paquetes de dominio** (`brake`, `grip`, `interlock`, `rescue`, `weather`,
+`journal`, `cabin`, `drive`, `line`, `station`, `operation`, `monitor`, `model`, `api`). Su
+`brake/emergency.go` **exige un motivo registrado** para disparar una parada de emergencia — **la
+propiedad exacta que faltó en Stresa-Mottarone**, donde el freno se inhabilitó sin registro. **Es
+indescubrible por su nombre, su README está en chino (`BENZHI_README.md`) y no cita ni una sola
+norma** (grep de `EN 1[0-9]{3}`, `B77`, `2016/424`, `ISO` = cero).
+
+**★ LECCIÓN DE INSTRUMENTO PARA LA FLOTA: un plano puede estar ocupado en un idioma que no se buscó.**
+Diez consultas en inglés dieron cero; el repo apareció **sólo porque su `description` está en
+inglés**. Todas las afirmaciones de «cero repos en el mundo» de esta flota tienen un **sesgo de
+idioma no medido**: son «cero repos descubribles en inglés».
+
+**13 repos del lado del pasajero verificados uno a uno** (`ls-remote` para existir, endpoint de
+búsqueda para estrellas): `pirxpilot/liftie` 105★ BSD-3-Clause es **el único con adopción real**;
+`russellporter/openskimap.org` 117★ Apache-2.0 canónica (11.357 B, `c71d239df917`, **31
+coincidencias previas en este KB**); `Chaim-Gluck/SkiWays` MIT; `RHerAle/SkiNav` AGPL-3.0 + datos
+⚠️; `Maar10Herr/japan-rail-water-atlas` GPL-3.0 es **la única capa de teleférico de APAC**. Y
+`aleccaputo/ski-lift` es **sólo una colisión de nombre** (app de ride-sharing de 2018).
+
+**Un cadáver y un falso amigo:** `BalazsGyulai/ski-pass-map` **404 en `ls-remote`** y lo que lo
+surfaceó fue **la URL de un pull request** — un resultado de búsqueda puede ofrecer el PR de un repo
+que ya no existe. `soplinger/catenary` está vivo y **sin licencia en ningún nivel**: inutilizable.
+
+**Reconfirmación:** `FATMAP/liftie` devuelve `null` en el endpoint de búsqueda **y está vivo** según
+`ls-remote`. **Un `null` o un 422 no es un certificado de defunción.**
+
 ## 2026-12-03 — trigesimosexta pasada (plano de la sustracción internacional de menores: cuatro convenios de La Haya comparten Autoridades Centrales, tres tienen código, y el del niño no; el sistema del Estado británico existe, está mantenido y no tiene licencia)
 
 **Plano:** sustracción internacional de menores — Convenio de La Haya de 1980 y Reglamento (UE)
