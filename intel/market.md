@@ -502,6 +502,24 @@ reportó **cero pérdidas, cero lesiones y cero muertes para el mes de viaje de 
 —fuente no oficial—; el total anual exigiría sumar los PDF mensuales del DOT, que esta sesión no
 pudo descargar (ver brechas de fuente abajo).
 
+### El comercio de especies, la cifra que ordena el 29.º plano — y se reescribió en octubre de 2026
+
+| Cifra | Fuente | Alcance declarado — **no conflatar** |
+| --- | --- | --- |
+| **US$34.000 M/año** (rango **28.400–39.500**) | Estudio liderado por la Universidad de Melbourne, *Science Advances*, **30-oct-2026** | Comercio **ILEGAL**, estimado sobre decomisos reportados **2016-2021** |
+| **US$220.000–300.000 M/año** | mismo estudio | **TODO** el comercio de fauna y flora, **mayoritariamente LEGAL** |
+| US$7.000–23.000 M/año | UNODC | Comercio ilegal; cifra **anterior** y más baja, aún muy repetida |
+| «al menos US$20.000 M/año» | Interpol | Comercio ilegal; la propia Interpol dice que la cifra real es probablemente mayor |
+
+**Tres lecturas que importan comercialmente:**
+
+1. **El estudio de octubre de 2026 multiplica por ~1,5 la estimación oficial previa.** Citar UNODC en 2026 es citar una cifra superada; citar el estudio nuevo sin su rango (28,4-39,5) es falsa precisión. **Publicar siempre como rango y con la unidad.**
+2. **La cifra grande es la LEGAL, y es la que genera trabajo.** Entre US$220.000 y 300.000 M de comercio mayoritariamente lícito **requiere permisos, certificados y declaraciones**. El mercado direccionable del plano no es la interdicción criminal: es **la documentación del comercio legal**, que es entre 6 y 9 veces mayor.
+3. **La base del cálculo ilegal son DECOMISOS**, es decir lo que se detectó. Por construcción es un suelo, no una medida. Y como mostró Lima (ver LATAM), **parte del volumen decomisado no es ni siquiera CITES**, así que el denominador y el numerador no son la misma población.
+
+⚠️ Fuentes secundarias (blogs y agregadores de estadísticas) reciclan estas cifras sin verificar el estudio original. **No usar agregadores como fuente de la cifra.**
+
+
 ## Opportunities by region
 
 ### North America
@@ -1566,6 +1584,25 @@ a operaciones de aeropuerto y a *ground handling*, no a marketing.
 ATCR se leyeron en forma primaria**; todo lo anterior proviene de citas verbatim en resultados de
 búsqueda y de las páginas de los CDC. Hay que habilitar ese dominio en la configuración de red de la
 sesión para cerrar la brecha.
+
+#### Añadido 2026-12-03 (pasada 29) — plano de la especie protegida: la declaración sigue admitiendo papel, y ahí está la oportunidad
+
+**La obligación.** El formulario **3-177** («Declaration for Importation or Exportation of Fish or Wildlife») del US Fish and Wildlife Service se puede presentar por el sistema electrónico **eDecs**, pero el USFWS **«strongly encourages»** su uso: **no es obligatorio**. La versión aprobada por OMB (control **1018-0012**, rev. **08/2023**) conserva instrucciones para presentadores en papel, que entregan el original y hasta dos copias. Régimen base: **50 CFR parte 14**.
+
+⚠️ **Actividad regulatoria pendiente, NO CONFIRMADA:** existe un ítem en reginfo.gov titulado «Electronic Declarations For the Importation or Exportation of Fish or Wildlife», que sugiere una norma en trámite sobre obligatoriedad electrónica. **Sin fecha verificada y sin texto leído. No vender contra ella.** Si se adopta, el flujo de declaraciones pasa a ser estructurado en origen y el plano cambia de forma — es el principal evento a vigilar en la región.
+
+**La oferta, y es la región mejor servida del plano.** NA es la única región con un dataset de declaraciones publicado (**LEMIS**) y, en consecuencia, la única con tres repos:
+
+| Repo | Licencia | Último commit | Qué aporta |
+| --- | --- | --- | --- |
+| https://github.com/eveskew/lemis | MIT (vía `DESCRIPTION`) | 2023-07-17 | Empaqueta los registros LEMIS como datos consultables |
+| https://github.com/liaobin665/wildlife-import-triage | MIT | **2026-11-01** | Ranking de declaraciones **+ cuota de inspección** bajo razón coste-inspección/coste-omisión; 17 módulos, curvas de beneficio neto |
+| https://github.com/AniMadurkar/Machine-Learning-for-Global-Wildlife-Trafficking | **sin licencia** | 2021-12-24 | Modela importaciones con LEMIS + Panjiva. **No reutilizable sin permiso** |
+
+**Oportunidad concreta:** `wildlife-import-triage` resuelve la pregunta que ningún producto comercial del plano responde — **«cuánto del flujo inspecciono», no sólo «qué abro primero»**. Está bajo MIT, tiene un mes de vida y cero estrellas. Es el mejor punto de partida identificado en cualquier región, y la conversación con un cliente público se abre con sus curvas de beneficio neto, no con una demo.
+
+**Cautela de sesgo que hay que declarar en propuesta:** el modelo aprende del **sesgo de inspección del USFWS**, porque la etiqueta es el rechazo que el USFWS registró. Trasplantado a otra jurisdicción, reproduce criterios estadounidenses. Reentrenar o declararlo.
+
 
 ### EMEA
 
@@ -2865,6 +2902,29 @@ transitorias del 2026/705). Eso es **texto primario por canal secundario**: más
 comercial, más débil que una lectura primaria, porque no permite verificar numeración de artículos ni
 el contexto que rodea la cita. Hay que habilitar el dominio en la configuración de red de la sesión.
 
+#### Añadido 2026-12-03 (pasada 29) — plano de la especie protegida: la única región cuyo libro de reglas se reescribió este año, con fechas
+
+**El instrumento, fechado.** Reglamento (UE) **2026/1383** de la Comisión, de **22 de junio de 2026**, publicado en el DOUE del **26 de junio**, **en vigor el 29 de junio de 2026**: revisa los anexos del Reglamento (CE) **338/97** para incorporar los resultados de CoP20.
+
+**★★★ La brecha de 16 semanas, que es el hecho operativo de la región.** Hasta el **28 de junio de 2026** las autoridades europeas **no podían exigir el permiso de importación del 338/97 para especies del Anexo B**. Entre el **5 de marzo** (efecto CITES global) y el **29 de junio** (exigibilidad UE) la misma especie estuvo listada internacionalmente y no exigible en la UE. **En 2026 el régimen de una especie cambió dos veces, en dos fechas, según la jurisdicción.**
+
+Cambios concretos reportados del 2026/1383: *Gazella dorcas* e *Hyaena hyaena* salen del Anexo C; *Damaliscus pygargus pygargus* sale del Anexo B; *Ailurus styani* y *Neomonachus* spp. entran en el Anexo A por nomenclatura; *Santalum album* entra en el Anexo D, *Othonna clavifolia* sale; se corrige la grafía de *Adenia pechuelli*; se modifica la nota 12 de las notas de interpretación. **Hay enmiendas con aplicación diferida**, con taxones en el Anexo B sujetos a esas fechas diferidas.
+
+**Reino Unido, instrumento separado:** «The Control of Trade in Endangered Species (Amendment and Revocation) Regulations **2026**» (legislation.gov.uk). ⚠️ **No leído en texto primario** — legislation.gov.uk no resuelve desde esta sesión. Tratarlo como existente y sin detalle verificado.
+
+**La oferta EMEA, y es la mejor ingenierizada del plano:**
+
+| Repo | Licencia | Último commit | Geografía |
+| --- | --- | --- | --- |
+| https://github.com/wildlife-dynamics/wwf-traffic | BSD-3-Clause | 2026-10-01 | Greater Virunga Landscape: **Ruanda, Uganda, RDC** (buffer 30 km) |
+| https://github.com/dataforgoodfr/exotic-trade-monitor | MIT | **2026-12-02** | **Francia** — Data For Good Saison 15, pipeline `dbt` |
+| https://github.com/stuartemiddleton/floraguard_crawler | **CC-BY-4.0** (no apta para software) | 2025-06-19 | **Reino Unido** — Univ. Southampton + RBG Kew; crawler de comercio ilegal de flora |
+
+**Oportunidad concreta:** la brecha de fechas de efecto es un producto. Ningún repo del plano modela fechas de efecto (`2026/1383`: 0 de 12; `338/97`: 0 de 12). Un servicio que responda «¿necesito permiso para este taxón, en esta jurisdicción, en esta fecha?» tiene en EMEA el caso de uso más agudo y la base normativa más movida — y se construye con la Receta 90, sobre `rcites`, que **ya expone `spp_eu_legislation()` junto a `spp_cites_legislation()`**.
+
+**Y una advertencia de entrega:** `wwf-traffic` es un workflow `ecoscope-workflows` listo para reapuntar a otra geografía cambiando el alcance de países y el límite geográfico en `spec.yaml`. Es la vía más rápida a una línea base para una propuesta en África oriental.
+
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -4009,6 +4069,31 @@ del lado del obligado debería aparecer para Japón, no para Singapur.** Si apar
 mandato de agente de Singapur, el mecanismo del artefacto escrito queda mal especificado y el
 predictor correcto es la barrera del intermediario obligatorio: en ese caso hay que tachar esta
 oportunidad y conservar la de la barrera.
+
+#### Añadido 2026-12-03 (pasada 29) — plano de la especie protegida: la región con más interdicción medida y CERO repositorios
+
+**Enforcement 2026, fechado donde la fuente lo permite:**
+
+| Hecho | Fecha | Detalle medido |
+| --- | --- | --- |
+| **Operación Mekong Dragon**, 8.ª fase | **abr-sep 2026** | Iniciativa conjunta de aduanas de **China y Vietnam**, lanzada en 2018. En reunión de **Chengdu (junio)** se reportó un decomiso de **3.000 kg de marfil** por aduanas de Vietnam |
+| **Indonesia** | **2026-02-18** | **3.053 kg de escamas de pangolín**, **declaradas oficialmente como pepino de mar y fideos instantáneos** |
+| **Laos** | **16 de agosto** | ~**1,8 t** de presunto marfil y dos cadáveres semejantes a panteras negras; **11 extranjeros detenidos** en Bolikhamxay |
+| **India** (DRI) | finales de septiembre 2026 | Tres operaciones de tráfico de fauna desmanteladas en Maharashtra; marfil, pangolines y oro |
+| **Vietnam** | sin fecha en la fuente | 242,92 kg de marfil y 240 kg de escamas de pangolín en un almacén de Quang Ninh |
+| **Vietnam → Senegal**, caso judicial | detención en **2026** | Decomiso de 2023 en aduanas de Hanói (54,16 kg de marfil, 22,63 kg de cuerno de rinoceronte) acabó con **el transportista y dos empleados de aeropuerto condenados a 5-6 años cada uno** |
+
+**★ El dato que contradice la premisa aérea del plano, y se publica igual:** la Wildlife Justice Commission sostiene que **no se ha reportado ningún decomiso significativo de escamas de pangolín africano en un aeropuerto, en ningún lugar del mundo, en más de siete años**, y que el tráfico se estaría desplazando a **rutas marítimas**. El EIA reporta que Nigeria persiste como centro de exportación hacia Asia. **Conclusión de segmentación: el canal correcto depende del commodity, no del modo. Pangolín y marfil a granel → marítimo; fauna viva e invertebrados exóticos → aéreo de pasajeros.**
+
+**LA OFERTA APAC: CERO REPOSITORIOS.** Medido, no supuesto: ninguno de los 12 repos del plano tiene origen, geografía o dataset de APAC.
+
+**Brechas declaradas de mi cobertura, no ausencias del mundo:**
+- **No encontré cambios regulatorios de 2026 sobre marfil o pangolín en China, Vietnam ni India.** Requiere búsqueda dirigida en fuentes nacionales.
+- **No busqué los formatos de declaración aduanera nacionales** de ningún país de APAC.
+- El caso del empleado de aeropuerto condenado en Vietnam es el **único** indicio medido de responsabilidad penal de personal de transporte en el plano, y procede de una nota de prensa, no de una sentencia leída.
+
+**Oportunidad concreta:** el **fraude de descripción de mercancía** (Indonesia) es la condición computable más limpia del plano y opera sobre datos que el transportista ya tiene — descripción declarada, peso, densidad implícita, ruta, expedidor. **Nadie lo implementa.** Ver Receta 92. APAC es donde el caso está documentado y donde no hay competencia abierta alguna.
+
 
 ### LATAM
 
@@ -5292,6 +5377,38 @@ el trámite digitalizado del lado argentino, tiene reglas de fecha estrictas y v
 ruleset pequeño, fechado y de alto volumen estacional. Se construye sobre PetWaymark
 (Apache-2.0 + CC-BY-4.0 para los datos) y **no existe hoy**.
 
+#### Añadido 2026-12-03 (pasada 29) — plano de la especie protegida: LATAM tiene el único instrumento VIVO del lado transportista, y el hallazgo que invalida el cribado por CITES
+
+**★★★ El hallazgo más importante de la pasada, y es de esta región.** Dos decomisos en el aeropuerto **Jorge Chávez de Lima** en noviembre de 2026:
+
+| Fecha | Decomiso | Detalle |
+| --- | --- | --- |
+| **4 de noviembre** | **>3.000 tarántulas** | Ocultas en el equipaje de tres ciudadanos **europeos**; incautadas por aduanas y **SERFOR** |
+| **finales de noviembre** | **677 animales vivos** | Tarántulas, escorpiones, ciempiés y lagartijas, en dos maletas con destino a **China**; dos ciudadanos chinos detenidos; valor estimado por prensa local ~**US$100.000** |
+
+**Mongabay reporta que ninguna de las especies incautadas en el caso de las tarántulas está protegida internacionalmente por CITES**, y un reporte relacionado precisa que **menos de 40 ejemplares** están protegidos por CITES. ⚠️ Las dos formulaciones aparecen en notas distintas y **no está claro cuál corresponde a cuál decomiso**: se publica la ambigüedad, no una cifra limpia.
+
+**Consecuencia comercial directa: un cribado construido sobre los apéndices CITES — es decir, sobre Species+ — HABRÍA DEJADO PASAR AMBOS ENVÍOS.** La autoridad operativa es la **lista nacional** (SERFOR), no CITES. El **invertebrado exótico** es el punto ciego del régimen internacional: alto valor unitario, demanda europea y asiática, y mayoritariamente fuera de apéndices. Ver **Receta 91**, que cablea lista nacional **y** CITES, en ese orden de obligatoriedad.
+
+**Brasil:** en el aeropuerto internacional de **Guarulhos** (São Paulo) se incautaron **cactus de especies en peligro endémicas de Rio Grande do Sul**, caso de **biopiratería** con extranjeros detenidos (Mongabay). **No apareció mención de IBAMA** en lo que alcancé: es una brecha de mi cobertura. Nótese que es **flora**, no fauna — el mismo punto ciego de especie no carismática.
+
+**★★★ Avianca + WCS: el único instrumento VIVO del lado transportista en cualquier región.** Firmado **junio de 2023** (comunicado de Avianca 11-jul-2023), **extendido en 2024** a Colombia y la región, con trabajo en **Colombia y Ecuador**. Contenido medido:
+- **Capacitación del personal en aeropuertos** sobre detección y prevención, y sobre las políticas de la aerolínea.
+- **Revisión de las políticas y procedimientos internos en Colombia** para mejorar la **detección y el reporte de casos a las autoridades**.
+- Apoyo al Proyecto Vida Silvestre de WCS para aves amenazadas; Avianca fue aerolínea aliada de la **COP16** (Cali, 2024) con acciones en Putumayo.
+
+⚠️ Las fuentes son **comunicados de Avianca y WCS**: los resultados reportados **no están verificados de forma independiente**.
+
+**Y el contraste que define la oportunidad:** este convenio es **capacitación y procedimiento, no software**. Hay un operador aéreo regional comprometido, con políticas internas ya revisadas y personal ya formado — **y sin una sola herramienta**. Es el comprador mejor preparado del plano entero. Y la región tiene el antecedente de lo que pasa cuando el instrumento es un programa: la **Alianza por la Fauna Silvestre y los Bosques** (Perú, con delegación UE) **finalizó sus acciones**.
+
+**LA OFERTA LATAM: CERO REPOSITORIOS.** Medido. Ninguno de los 12 repos del plano tiene origen o dataset latinoamericano.
+
+**Brechas declaradas, no baja actividad:**
+- **Colombia:** sólo datos de 2022 (reporte WCS: 1.617 animales vivos decomisados entre jul-dic 2022 en Colombia, Ecuador, Perú, Bolivia y zonas fronterizas de Brasil, con operativos en Bogotá y Leticia). **Nada de 2026.**
+- **No alcancé fuentes oficiales de IBAMA, SERFOR ni CITES** con detalle de 2026: todo lo anterior procede de prensa y ONG. Una próxima pasada debe leer IBAMA y SERFOR directamente.
+- **Argentina, Chile, México: sin cobertura en esta pasada.**
+
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -5712,3 +5829,21 @@ designado obligatorio** (quinta del catálogo de la flota, tras acreditación,
 incorporación/nacionalidad, certificación/lista aprobada y el incumbente a honorarios contingentes).
 Es la única que **no se gana con producto** — y por eso mismo la que convierte al obligado en
 comprador. Se cotiza coordinación, no autoservicio.
+
+### Añadido 2026-12-03 (pasada 29) — posicionamiento Globant en el plano de la especie protegida
+
+**Lo que el plano es, en una línea:** un régimen de permisos con **cuatro registros publicados**, **doce repos** que los envuelven, **una plataforma de la ONU gratis para el regulador**, y **cero software para la aerolínea que mueve el ejemplar**.
+
+**Las tres ofertas, ordenadas por cercanía al cierre:**
+
+1. **El lado transportista, donde no hay competencia abierta ni plataforma.** Comprador identificado y preparado: **Avianca**, que ya revisó políticas internas de detección y reporte en Colombia y ya formó a su personal de aeropuertos con WCS, **sin herramienta alguna**. El argumento no depende de ninguna norma nueva: **tres de los cinco instrumentos del sector ya caducaron** (ROUTES cerró en 2022, Wildlife Sentinel quedó dentro de ese programa, la Alianza peruana finalizó), y el software abierto no caduca con la subvención. Es el argumento comercial más fuerte del plano.
+2. **Cribado por lista nacional + CITES (Receta 91).** Lo justifica un hecho medido, no una hipótesis: los dos decomisos de Lima de noviembre de 2026 habrían pasado un filtro CITES. Vender el cribado como «cumplimiento CITES» es vender el producto equivocado; la capa nacional es la que atrapa el volumen.
+3. **Detector de inconsistencia de manifiesto (Receta 92).** La condición computable más limpia del plano (Indonesia: 3.053 kg de escamas declaradas como pepino de mar y fideos instantáneos), sobre datos que el transportista ya posee, y **nadie la implementa**.
+
+**Qué NO hacer:** competir con **eCITES BaseSolution** en emisión de permisos. Es la **sexta puerta** del catálogo de la flota — **el incumbente soberano financiado por donante** — y combina precio cero para la Parte, aval del Comité Permanente e integración con ASYCUDA. Ni ser mejor ni ser gratis alcanza.
+
+**Qué mantener, y es barato:** la capa de datos de comercio CITES está **sin dueño** (`ropensci-archive/citesdb`, 14★, archivado; `pycites` autodeclarado «work in progress»). Adoptar el mantenimiento es visibilidad académica a bajo coste — **y un compromiso real** si se pone bajo un entregable de cliente.
+
+**El riesgo técnico que hay que cotizar explícitamente:** el entregable es un **cliente delgado sobre un registro soberano** (Patrón 34). La norma no vence dentro del repo — `338/97` y `2026/1383` aparecen en **0 de 12 repos** porque no hay nada que copiar. Lo que vence es el **esquema**: `rcites` 1.4.0 (2026-10-15) existe porque Species+ cambió la forma de las listas tras CoP20 (2026-03-05), **≈7 meses de desfase**. El compromiso que se firma no es «la norma al día» sino «el parser al día frente a un proveedor que cambia el esquema sin aviso».
+
+**Segmentación que corrige el instinto:** el mercado no es la interdicción criminal (**US$28.400-39.500 M** de comercio ilegal) sino la **documentación del comercio legal** (**US$220.000-300.000 M**), entre 6 y 9 veces mayor. Y el canal se elige por **commodity**, no por modo: marfil y escamas a granel se habrían mudado al mar; fauna viva e invertebrados exóticos siguen en el aéreo de pasajeros — que es exactamente donde está Avianca.

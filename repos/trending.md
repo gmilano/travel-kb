@@ -11,6 +11,48 @@ updated: 2026-12-03
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-03 — vigesimonovena pasada (plano de la especie protegida: el plano más limpio en licencias que ha medido este KB, y dos modos nuevos de fallo, 19.º y 20.º)
+
+**Consolidado de licencias, 12 repos distintos, todas leídas byte a byte:** 7 MIT (4 de ellos **invisibles para GitHub**), 1 BSD-3-Clause, 1 CC-BY-4.0 (no apta para software), 1 sin licencia alguna. **Cero GPL, cero copyleft de fichero, cero licencias condicionadas a plataforma.** Es lo contrario del plano del animal vivo de la pasada 28, cuya capa de identificación era íntegramente copyleft.
+
+| Repo | Fichero | Bytes | sha256 (12) | Veredicto |
+| --- | --- | --- | --- | --- |
+| `ropensci/rcites` | `LICENSE` | 82 | `fffc5dea63b0` | MIT completo vía `DESCRIPTION`; GitHub dice NOASSERTION |
+| `ecohealthalliance/cites` | `LICENSE` | 48 | `ffac31e4e27b` | ídem |
+| `eveskew/lemis` | `LICENSE` | 48 | `ffac31e4e27b` | ídem — **byte-idéntico al anterior** |
+| `ropensci-archive/citesdb` | `LICENSE` / `LICENSE.md` | 48 / 1.078 | `7f2ea82e107d` / `d8c566f08564` | MIT; el `.md` sí lleva el texto completo |
+| `WildlifeTradeNetworks/pycites` | `LICENSE` | 1.054 | `bd4eb5088c11` | MIT canónico |
+| `wildlife-dynamics/wwf-traffic` | `LICENSE` | 1.504 | `650e6d8373bb` | BSD-3-Clause |
+| `liaobin665/wildlife-import-triage` | `LICENSE` | 1.056 | `1126322e2cc8` | MIT |
+| `chhatrapathisivaji/wildlife-trafficking-detection` | `LICENSE` | 1.088 | `1f17ac1ab892` | MIT |
+| `dataforgoodfr/exotic-trade-monitor` | `LICENSE` | 1.058 | `84562b219d20` | MIT (cuerpo verificado) |
+| `sn4k3/SpeciesDatabaseApi` | `LICENSE.txt` | 1.064 | `5003f43cd161` | MIT |
+| `stuartemiddleton/floraguard_crawler` | `LICENSE` | 18.657 | `9ba9550ad484` | **CC-BY-4.0 — ver modo 20.º** |
+| `AniMadurkar/Machine-Learning-for-Global-Wildlife-Trafficking` | — | — | — | **No existe fichero de licencia en la raíz** |
+
+### Modo de fallo 19.º — la licencia por convención de empaquetado: 48 bytes que SÍ son MIT completo
+
+Cuatro repos llevan un fichero de licencia **sin texto de licencia**, sólo `YEAR:` y `COPYRIGHT HOLDER:`. GitHub los puntúa **NOASSERTION**. Son **MIT completo**, porque la concesión vive en `DESCRIPTION`: `License: MIT + file LICENSE`, la forma que **CRAN exige** (el texto canónico lo aporta la plantilla de CRAN).
+
+Es incorporación por referencia, como el Apache de 563 B de retail pasada 23 — pero **peor de detectar**: aquel fichero *apuntaba* al texto canónico; éste **no apunta a nada** y sólo es interpretable conociendo la convención del ecosistema.
+
+**Regla: ante un fichero de licencia de menos de ~200 B, leer el MANIFIESTO DE EMPAQUETADO** (`DESCRIPTION`, `pyproject.toml`, `package.json`, `*.csproj`). Un lector de bytes que sólo mire la raíz descarta **la capa de datos entera de este plano** como no licenciada.
+
+**Calibración cruzada que valida el método:** `ecohealthalliance/cites` y `eveskew/lemis` comparten `LICENSE` **y** `LICENSE.md` byte a byte (`ffac31e4e27b` / `8e12e688c3c3`). Dos repos, misma plantilla de organización, detectado por hash sin leer prosa.
+
+### Modo de fallo 20.º — la licencia de CONTENIDO sobre CÓDIGO, autoproclamada «open source» en el README
+
+`stuartemiddleton/floraguard_crawler`: `LICENSE` de **18.657 B**, «Attribution 4.0 International» = **CC-BY-4.0** completo. GitHub lo detecta bien; el problema es lo que el README **afirma**: «This software is released royalty-free under a creative commons attribution license (CC-BY) **open source license**».
+
+CC-BY-4.0 **no es licencia de software**: no está aprobada por la OSI, **no concede derechos de patente**, y **Creative Commons recomienda explícitamente no usarla para software**. Y el mismo README se declara **«mixed IPR repository»**, con partes de la Univ. de Southampton y partes **co-creadas** con el Royal Botanic Gardens, Kew, remitiendo a las cabeceras de copyright por fichero.
+
+**Regla: una licencia Creative Commons sobre un árbol de código es un hallazgo, no una licencia permisiva; el README que la llame «open source» no la convierte en una. Y si el repo se autodeclara «mixed IPR», la unidad de diligencia es el FICHERO, no el repositorio.** Primera CC-BY sobre código en el registro de esta flota.
+
+### El dato estructural del plano: el paquete canónico está ARCHIVADO y el único cliente Python apunta a él
+
+`citesdb` (14★, el más citado del plano) tiene por slug canónico **`ropensci-archive/citesdb`** — la convención con que rOpenSci marca paquetes **retirados del mantenimiento**. Último commit 2023-05-11. Y el README de `pycites` remite a «[citesdb](https://github.com/ropensci/citesdb)», enlace que **resuelve silenciosamente al archivo**: quien siga la recomendación del único cliente Python del plano aterriza en un paquete archivado **sin advertencia alguna en el camino**.
+
+
 ## 2026-12-03 — vigesimoctava pasada (plano del animal vivo: la capa de identificación está viva, mantenida y es íntegramente copyleft; y dos modos nuevos de fallo de licencia, 17.º y 18.º)
 
 | Repo | Licencia (leída en bytes + sha256) | ★ | Último commit | Por qué está acá |

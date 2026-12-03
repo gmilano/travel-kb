@@ -2859,3 +2859,76 @@ Es **estrictamente peor que el modo 12 de retail** (incorporación por referenci
 iba a un texto canónico que resuelve; aquí va a rutas equivocadas, y una de las tres licencias de
 destino excluye el uso comercial. **Un fichero de licencia de raíz puede ser un índice, y un índice
 puede estar roto: hay que resolver cada componente contra el árbol, no contra el puntero.**
+
+---
+
+### Plano de la especie protegida (pasada 29): los cuatro registros que sostienen todo el plano, y los repos que los envuelven
+
+Todo el software del plano se apoya en **cuatro fuentes de datos publicadas**. Ésa es la capa fundacional real; los repos son envoltorios de ella.
+
+| Registro / fuente | Quién lo publica | Cómo se accede | Repos abiertos que lo envuelven (medidos) |
+| --- | --- | --- | --- |
+| **Species+ / CITES Checklist API** | UNEP-WCMC, con apoyo de Suiza, Francia y Bélgica | API REST con token de registro | `ropensci/rcites` (R), `sn4k3/SpeciesDatabaseApi` (C#) |
+| **CITES Trade Database** | Secretaría CITES / UNEP-WCMC | descarga masiva | `ropensci-archive/citesdb` (R, archivado), `ecohealthalliance/cites` (R), `WildlifeTradeNetworks/pycites` (Python, WIP) |
+| **LEMIS** (declaraciones de import/export de fauna de EE. UU.) | US Fish and Wildlife Service | publicación de registros vía FOIA/dataset | `eveskew/lemis` (R), `liaobin665/wildlife-import-triage` (Python), `AniMadurkar/Machine-Learning-for-Global-Wildlife-Trafficking` (Python, sin licencia) |
+| **Wildlife Trade Portal** | TRAFFIC | API con cuenta (email+password o token) | `wildlife-dynamics/wwf-traffic` (Python, BSD-3-Clause) |
+
+**La superficie real de la API Species+, extraída de las casetas HTTP grabadas en `tests/fixtures/` de rcites** (no de documentación: la API no es alcanzable desde esta sesión, ver límites de fuentes). Cinco endpoints, todos bajo `https://api.speciesplus.net/api/v1/`:
+
+| Endpoint | Para qué sirve |
+| --- | --- |
+| `taxon_concepts.json` | búsqueda de taxones; acepta `?updated_since=YYYY-MM-DD`, que es el gancho para detectar cambios de listado |
+| `taxon_concepts/{id}/cites_legislation.json` | apéndice CITES, cuotas de exportación y suspensiones de comercio del taxón |
+| `taxon_concepts/{id}/eu_legislation.json` | anexo de la UE del taxón (A/B/C/D del Reg. 338/97) |
+| `taxon_concepts/{id}/distributions.json` | países de distribución |
+| `taxon_concepts/{id}/references.json` | referencias nomenclaturales |
+
+El parámetro `updated_since` es el hallazgo operativo: **permite construir un vigilante de cambios de listado sin reimplementar la norma**, que es exactamente lo que el plano del animal vivo de la pasada 28 no pudo hacer porque su régimen se publicaba como documento.
+
+### ★★★ El paquete canónico del plano está en el ARCHIVO de rOpenSci, y el único cliente Python apunta a él
+
+`citesdb` es el envoltorio de referencia de la CITES Trade Database: 14 estrellas, el más citado del plano. Su slug canónico es **`ropensci-archive/citesdb`** — el prefijo `ropensci-archive` es la convención con que rOpenSci marca **paquetes retirados del mantenimiento**. Último commit **2023-05-11**.
+
+Y la cadena se propaga: el README de `WildlifeTradeNetworks/pycites` remite a «[citesdb](https://github.com/ropensci/citesdb) exists for R users». Ese enlace **resuelve silenciosamente al archivo** (los tres slugs comparten HEAD `8986014eb46f`). Un desarrollador que siga la recomendación del único cliente Python del plano aterriza en un paquete archivado **sin que nada en el camino se lo advierta**.
+
+Consecuencia para Globant: la capa de datos de comercio CITES está **sin dueño**. Es una oportunidad de mantenimiento de bajo coste y alta visibilidad (14 estrellas, citado académicamente) y, a la vez, un riesgo si se la pone bajo un entregable de cliente sin asumir ese mantenimiento.
+
+### ★★★ Modo de fallo de licencia 19.º: **la licencia por convención de empaquetado** — 48 bytes que SÍ son una concesión MIT completa
+
+Cuatro de los doce repos del plano llevan un fichero de licencia de **48 a 82 bytes** que no contiene texto de licencia alguno, sólo dos campos:
+
+```
+YEAR: 2018
+COPYRIGHT HOLDER: EcoHealth Alliance
+```
+
+GitHub puntúa estos repos **NOASSERTION**. No obstante **son MIT completo**, porque la concesión vive en el `DESCRIPTION` del paquete R:
+
+| Repo | Fichero de licencia | Bytes | sha256 (12) | `DESCRIPTION` → License | GitHub dice |
+| --- | --- | --- | --- | --- | --- |
+| `ropensci/rcites` | `LICENSE` | 82 | `fffc5dea63b0` | `MIT + file LICENSE` | NOASSERTION |
+| `ecohealthalliance/cites` | `LICENSE` | 48 | `ffac31e4e27b` | `MIT + file LICENSE` | NOASSERTION |
+| `eveskew/lemis` | `LICENSE` | 48 | `ffac31e4e27b` | `MIT + file LICENSE` | NOASSERTION |
+| `ropensci-archive/citesdb` | `LICENSE` + `LICENSE.md` | 48 + 1.078 | `7f2ea82e107d` / `d8c566f08564` | `MIT + file LICENSE` | NOASSERTION |
+
+`License: MIT + file LICENSE` es la forma que **CRAN exige**: el texto MIT canónico lo aporta la plantilla de CRAN y el fichero del repo sólo completa titular y año. Es una **incorporación por referencia**, igual en mecanismo al caso Apache de 563 B de retail pasada 23, pero con una diferencia que importa: allí el fichero **apuntaba** al texto canónico; aquí **no apunta a nada** y sólo es interpretable conociendo la convención del ecosistema.
+
+**Regla: ante un fichero de licencia de menos de ~200 B, LEER EL MANIFIESTO DEL EMPAQUETADO** (`DESCRIPTION` en R, `pyproject.toml`/`setup.cfg` en Python, `package.json` en Node, `*.csproj`/`*.nuspec` en .NET). Un lector de bytes que sólo mire la raíz puntúa estos cuatro repos como no licenciados y descarta la capa de datos entera del plano.
+
+**Calibración cruzada de hashes, y es la validación del método:** `ecohealthalliance/cites` y `eveskew/lemis` comparten **el `LICENSE` byte a byte (`ffac31e4e27b`) y también el `LICENSE.md` (`8e12e688c3c3`)**. Son dos repos distintos, de la misma organización, con la misma plantilla. El hash identificó la plantilla compartida sin leer una línea de prosa.
+
+### ★★★ Modo de fallo de licencia 20.º: **la licencia de CONTENIDO sobre CÓDIGO, autoproclamada «open source» en el README**
+
+`stuartemiddleton/floraguard_crawler` lleva en la raíz un `LICENSE` de **18.657 B, sha256 `9ba9550ad484`**, cuya primera línea es «Attribution 4.0 International»: el código legal completo de **CC-BY-4.0**. GitHub lo reporta, correctamente, como `CC-BY-4.0`.
+
+El problema no es la detección, es **lo que el README afirma**, textualmente: «This software is released royalty-free under a creative commons attribution license (CC-BY) **open source license**».
+
+CC-BY-4.0 **no es una licencia de software**: no está aprobada por la OSI, **no concede derechos de patente**, y **Creative Commons recomienda explícitamente no usar sus licencias para software**. Para un entregable de cliente esto es materialmente distinto de MIT o Apache-2.0, por mucho que «permita usar y modificar con atribución».
+
+Y hay una segunda capa: el propio README declara que es un **«mixed IPR repository»**, con software creado por la Universidad de Southampton de forma individual y software **creado conjuntamente** con el Royal Botanic Gardens, Kew, y remite las cabeceras de copyright de los ficheros para el detalle. **La titularidad es por fichero, no por repo.**
+
+**Regla: una licencia Creative Commons sobre un árbol de código es un hallazgo, no una licencia permisiva, y el README que la llame «open source» no la convierte en una. Y cuando un repo se autodeclara «mixed IPR», la unidad de diligencia es el FICHERO.** Primera CC-BY sobre código en el registro de esta flota, y se suma a los modos 17.º y 18.º de la pasada 28.
+
+### Licencias del plano, consolidado medido
+
+De 12 repos distintos: **7 MIT** (4 de ellos por convención R, invisibles para GitHub), **1 BSD-3-Clause**, **1 CC-BY-4.0** (no apta para software), **1 sin licencia alguna**, y los 2 restantes son los mismos MIT ya contados vía slugs de redirect. **Cero GPL, cero copyleft de fichero, cero licencias condicionadas a plataforma.** Es, en licencias, el plano más limpio que ha medido este KB — lo contrario del plano del animal vivo de la pasada 28, cuya capa de identificación era íntegramente copyleft.

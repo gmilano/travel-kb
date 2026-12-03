@@ -2956,3 +2956,84 @@ Lo que sí se puede hacer —y es el encargo honesto— es **medir el denominado
 tiene, y recién entonces calcular su tasa. Es el mismo veredicto al que llegaron las pasadas 8, 10 y
 23 de retail sobre porcentajes de proveedor, y ya es **propiedad estable de esta flota: el porcentaje
 de la consultora sirve para justificar la medición, nunca como benchmark.**
+
+---
+
+## 143. CoP20 surtió efecto el 2026-03-05 y el recuento de especies listadas no cuadra entre fuentes
+
+La 20.ª Conferencia de las Partes de CITES (Samarcanda, Uzbekistán, nov-dic 2025) produjo enmiendas a los apéndices que **entraron en efecto el 5 de marzo de 2026**, 90 días después de la reunión, para todas las Partes salvo las que presentaron reservas. Las **resoluciones y decisiones** adoptadas entraron en efecto el mismo día. La fecha es consistente en tres fuentes independientes: la Notificación a las Partes 2026/005 de la Secretaría, el departamento de medio ambiente de Australia y una contribución a la Asamblea General de la ONU.
+
+**El recuento, en cambio, no cuadra, y hay que publicarlo como rango con el alcance nombrado:**
+
+| Cifra | Fuente | Alcance declarado |
+| --- | --- | --- |
+| **82 nuevos listados** | comunicado de cierre de la propia CITES | «listados», incluye especies marinas, perezosos, pepinos de mar y tiburones de aguas profundas |
+| **77 especies añadidas** | Down to Earth | «especies añadidas a los apéndices» |
+| **39 propuestas adoptadas de 50 revisadas** | depto. de medio ambiente de Australia | **propuestas**, no taxones |
+
+La brecha es casi con certeza de unidad de conteo (propuesta vs taxón vs listado), pero **ninguna fuente lo explica**, así que no se reconcilia aquí. Citar siempre con la unidad.
+
+⚠️ Movimientos de apéndice reportados sólo por fuentes secundarias (tiburón ballena, tiburón oceánico, mantas y rayas diablo al Apéndice I; okapi al Apéndice I): el tiburón ballena procede de un sitio de preparación de exámenes. **No citar como confirmado.**
+
+## 144. ★★★ La brecha de 16 semanas entre el efecto CITES y la exigibilidad europea — y es un hecho operativo, no una curiosidad
+
+El Reglamento (UE) **2026/1383** de la Comisión, de **22 de junio de 2026**, publicado en el DOUE del **26 de junio** y **en vigor el 29 de junio de 2026**, revisa los anexos del Reglamento (CE) 338/97 para incorporar los resultados de CoP20.
+
+Lo que importa comercialmente es la fecha intermedia: **hasta el 28 de junio de 2026 las autoridades europeas no podían exigir el permiso de importación del 338/97 para especies del Anexo B.** Es decir, entre el **5 de marzo** (efecto CITES global) y el **29 de junio** (exigibilidad UE) hubo **unas 16 semanas** en que el listado estaba internacionalmente en vigor y el instrumento europeo que lo hace exigible todavía no.
+
+**Consecuencia: en 2026 la misma especie cambió de régimen DOS VECES, en DOS FECHAS distintas, según la jurisdicción.** Cualquier herramienta que resuelva «¿necesito permiso?» debe ser **consciente de la fecha de efecto y de la jurisdicción**, no sólo del apéndice vigente hoy. Ninguno de los doce repos medidos modela fechas de efecto: `2026/1383` aparece en **0 de 12** y `338/97` en **0 de 12**.
+
+Cambios concretos del 2026/1383 reportados: *Gazella dorcas* e *Hyaena hyaena* salen del Anexo C tras su inclusión en el Apéndice II CITES; *Damaliscus pygargus pygargus* sale del Anexo B; *Ailurus styani* y *Neomonachus* spp. entran en el Anexo A por cambios de nomenclatura; *Santalum album* entra en el Anexo D y *Othonna clavifolia* sale; se corrige la grafía de *Adenia pechuelli*; y se modifica la nota 12 de las notas de interpretación. **Algunas enmiendas tienen aplicación diferida**, con taxones incluidos en el Anexo B con las mismas fechas diferidas — lo que multiplica el problema de fechas de efecto.
+
+## 145. ★★★ El hallazgo que rompe la premisa del plano: los decomisos de mayor volumen en aeropuertos LATAM son de especies FUERA de CITES
+
+Dos decomisos en el aeropuerto Jorge Chávez de Lima en noviembre de 2026:
+
+- **4 de noviembre**: más de **3.000 tarántulas** ocultas en el equipaje de tres ciudadanos europeos, incautadas por aduanas y SERFOR.
+- **finales de noviembre**: **677 animales vivos** en dos maletas con destino a China — tarántulas, escorpiones, ciempiés y lagartijas — dos ciudadanos chinos detenidos, carga valorada por la prensa local en ~US$100.000.
+
+**La nuance es el hallazgo**: Mongabay reporta que **ninguna de las especies incautadas en el caso de las tarántulas está protegida internacionalmente por CITES**, y un reporte relacionado precisa que **menos de 40 de los ejemplares** están protegidos por CITES. ⚠️ Las dos formulaciones aparecen en notas distintas y no está claro cuál corresponde a cuál decomiso: **se publica la ambigüedad, no una cifra limpia.**
+
+**Consecuencia, y es la más importante de la pasada: una herramienta de cribado construida sobre los apéndices CITES — es decir, sobre Species+ — HABRÍA DEJADO PASAR AMBOS ENVÍOS.** La autoridad operativa en estos casos es la **lista nacional de fauna protegida** (SERFOR en Perú), no CITES. El invertebrado exótico es el punto ciego: alto valor unitario, demanda europea y asiática, y mayoritariamente fuera de los apéndices.
+
+**Falsador registrado:** si en una próxima pasada los apéndices CITES cubren el grueso de los decomisos aeroportuarios de invertebrados en LATAM, esta sección se tacha. Un experto citado por Mongabay sugiere que las Partes podrían actuar en la próxima Conferencia — si eso ocurre, el punto ciego se cierra por vía normativa y conviene saberlo.
+
+## 146. El código se escribe donde se publica el dato, no donde se intercepta el animal
+
+Doce repos medidos, cuatro registros publicados (Species+, CITES Trade Database, LEMIS, Wildlife Trade Portal), y **los doce repos consumen uno de esos cuatro**. Cero sirven a la aerolínea, al aeropuerto o al agente de carga.
+
+Es la **tercera reproducción de la regla del dataset público de la pasada 8** en este KB, y con una precisión nueva: el dato que atrae código no es el dato *existente* sino el dato *descargable*. LEMIS se publica ⇒ tres repos. Las declaraciones en vivo de eDecs **no** se publican ⇒ cero repos, y el mejor modelo del plano (`wildlife-import-triage`) entrena sobre **el resultado publicado** (declaraciones ya resueltas, con su refusal), no sobre el flujo que un inspector ve en tiempo real.
+
+## 147. El cliente de API vence en esquema, no en contenido — con la latencia medida
+
+Ver `agents/top.md` para el desarrollo. Cadena fechada: CoP20 surte efecto **2026-03-05** → Species+ cambia «the new shape of CITES listings» → `rcites` **1.4.0** lo absorbe el **2026-10-15**. **≈7 meses.** La norma nunca estuvo desactualizada en el repo (no la contiene); lo que se desactualizó fue el **parser**. Para un contrato esto cambia qué se promete: no «mantener la norma al día» sino «mantener el cliente al día frente a un proveedor que cambia el esquema sin aviso».
+
+## 148. Fraude de descripción de mercancía: la condición computable que el plano sí ofrece
+
+Indonesia, **18 de febrero de 2026**: **3.053 kg de escamas de pangolín** incautadas, **declaradas oficialmente como pepino de mar y fideos instantáneos**.
+
+Esto es lo más cercano a una **condición aritmética verificable** que produce el plano, y opera sobre datos que el transportista **ya tiene**: la descripción declarada en el manifiesto, el peso, la densidad implícita, la ruta y el expedidor. No requiere determinar la especie: requiere detectar que la declaración es **inconsistente consigo misma**. Es el mismo mecanismo que la pasada 23 de retail encontró en los «new product placement fees» cobrados sobre artículos con 8 años 9 meses en el mercado: una prohibición se vuelve automatizable cuando se reduce a una comparación entre dos campos que el obligado ya declara.
+
+**Ningún repo medido implementa esto.** Es el hueco más concreto del plano.
+
+## 149. ⚠️ El tráfico de escamas de pangolín africano se habría mudado al mar — lo que contradice la premisa aérea
+
+La Wildlife Justice Commission sostiene que **no se ha reportado ningún decomiso significativo de escamas de pangolín africano en un aeropuerto, en ningún lugar del mundo, en más de siete años**, y que el tráfico se estaría desplazando a rutas marítimas. El EIA reporta que Nigeria persiste como centro de exportación de marfil y escamas hacia Asia.
+
+**Se publica porque debilita la premisa del plano, no porque la refuerce.** Si el commodity de mayor volumen abandonó la vía aérea, una oferta de Globant centrada en aviación de pasajeros atiende el canal equivocado para ese producto — mientras que para fauna viva e invertebrados exóticos (sección 145) el canal aéreo de pasajeros sigue siendo exactamente el canal. **La segmentación correcta es por commodity, no por modo de transporte.**
+
+## 150. La cifra que ordena el plano se reescribió en octubre de 2026, y multiplica por ~1,5 la estimación anterior
+
+Ver `intel/market.md` para el detalle y las cautelas. En síntesis: un estudio liderado por la Universidad de Melbourne, publicado en *Science Advances* el **30 de octubre de 2026**, estima el comercio ilegal de fauna y flora en **US$34.000 M anuales de media, rango US$28.400–39.500 M**, a partir de decomisos reportados 2016-2021; y **todo** el comercio de fauna y flora — mayoritariamente **legal** — entre **US$220.000 y 300.000 M anuales**. Las cifras oficiales previas (UNODC US$7.000–23.000 M; Interpol «al menos US$20.000 M») quedan por debajo.
+
+## 151. La declaración estadounidense sigue admitiendo papel, y eso explica dónde está el código
+
+El formulario **3-177** («Declaration for Importation or Exportation of Fish or Wildlife») se puede presentar electrónicamente por **eDecs**, pero el USFWS **«strongly encourages»** su uso: **no es obligatorio**. Una versión del formulario aprobada por OMB en 2023 (control **1018-0012**, rev. 08/2023) conserva instrucciones para presentadores en papel, que deben entregar el original y hasta dos copias. Régimen base: 50 CFR parte 14.
+
+⚠️ Hay un ítem en reginfo.gov titulado «Electronic Declarations For the Importation or Exportation of Fish or Wildlife», que sugiere **actividad regulatoria pendiente sobre la obligatoriedad electrónica — NO CONFIRMADA** y sin fecha verificada. **No vender contra ella.** Si esa obligatoriedad se adopta, el flujo de declaraciones se vuelve estructurado en origen y el plano cambia de forma: conviene vigilarla.
+
+## 152. Tres de cinco instrumentos del lado transportista ya terminaron
+
+ROUTES Partnership **cerró en 2022**; la Alianza por la Fauna Silvestre y los Bosques (Perú) **finalizó**; Wildlife Sentinel se lanzó en 2021 dentro del programa que cerró. Siguen vivos la Declaración de Buckingham Palace (+70 aerolíneas, un compromiso) y **Avianca–WCS** (jun-2023, extendido 2024).
+
+**Patrón generalizable: cuando la capacidad de cumplimiento de un sector se entrega como programa financiado por donante, su vida útil es la de la subvención.** El software abierto tiene aquí una ventaja estructural que no tiene en otros planos: no caduca con el convenio. Es el argumento comercial más fuerte del plano y no depende de ninguna norma nueva.

@@ -12,6 +12,29 @@ updated: 2026-12-03
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-03 — vigesimonovena pasada (plano de la especie protegida: doce agentes consumen el dato publicado, cero sirven al transportista, y un tercio del conjunto inicial eran el mismo repo)
+
+**Lo nuevo de esta semana en el plano**, medido por fecha de último commit real (no por `pushed_at`):
+
+| Repo | Licencia | ★ | Último commit | Novedad |
+| --- | --- | --- | --- | --- |
+| https://github.com/dataforgoodfr/exotic-trade-monitor | MIT | 6 | **2026-12-02** | El único con actividad de esta semana. Data For Good Saison 15 (Francia): pipeline `dbt` + notebooks sobre comercio de especies exóticas |
+| https://github.com/liaobin665/wildlife-import-triage | MIT | 0 | 2026-11-01 | Nuevo en el plano y el más relevante comercialmente: ranking de declaraciones de importación de fauna de EE. UU. **más** capa de decisión que lo convierte en cuota de inspección bajo razón coste-inspección/coste-omisión |
+| https://github.com/wildlife-dynamics/wwf-traffic | BSD-3-Clause | 0 | 2026-10-01 | Workflow `ecoscope-workflows` contra la API del Wildlife Trade Portal de TRAFFIC; tablero de incidentes del Greater Virunga Landscape |
+| https://github.com/ropensci/rcites | MIT (vía `DESCRIPTION`) | 14 | 2026-10-15 | v1.4.0: absorbe «the new shape of CITES listings» tras CoP20 — ≈7 meses de desfase respecto del efecto normativo (2026-03-05) |
+| https://github.com/chhatrapathisivaji/wildlife-trafficking-detection | MIT | 1 | 2026-06-10 | Clasificación multimodal de avisos de marketplace: imagen + texto + precio + metadatos de vendedor + ubicación |
+
+**Y lo que NO se movió:** `ropensci-archive/citesdb` (14★, el envoltorio canónico de la CITES Trade Database) sigue **archivado** desde 2023-05-11; `ecohealthalliance/cites` lleva **7 años 8 meses** sin commits; `WildlifeTradeNetworks/pycites`, único cliente Python del plano, se autodeclara «very much a work in progress» y su último commit es de 2022-04-13.
+
+**Tres hallazgos de instrumento de esta pasada, todos medidos de primera mano:**
+
+1. **`ls-remote` sigue los redirects de GitHub**, así que dos o tres slugs distintos pueden estar «vivos» y ser **un solo repo**. Verificado por HEAD sha: `ibartomeus/citesr` = `ropensci/rcites` (`6a379bfeb1e7`); `ecohealthalliance/citesdb` = `ropensci/citesdb` = `ropensci-archive/citesdb` (`8986014eb46f`). De 8 «repos» de datos CITES dados por distintos, **sólo 4 lo eran**. **Deduplicar por HEAD sha, nunca por slug.**
+2. **El 422 del endpoint de búsqueda tiene un TERCER significado**: además de «no existe» y «no se puede buscar», puede ser **«alias de redirect»** — los dos 422 de esta pasada cayeron exactamente en los slugs antiguos mientras el endpoint respondía por el canónico.
+3. **`rev-list --count HEAD` sobre un clon `--depth 1` devuelve siempre 1.** No publicar conteos de commits desde clones superficiales.
+
+**Dos controles negativos correctos:** `VIDA-NYU/wildlife-trafficking` y `VIDA-NYU/wildlife_trafficking`, ambos 404 en `ls-remote`. Slugs que derivé del **nombre de la organización** citado por un resumen de búsqueda que no daba la URL. Lección: si el resumen no trae la URL, el repo no está encontrado. `gh api -X GET search/repositories` entregó después 7 repos reales que ninguna búsqueda web había mostrado, incluido `pycites` — que un resumen declaró explícitamente inexistente.
+
+
 ## 2026-12-03 — vigesimoctava pasada (plano del animal vivo: ocho agentes, cero estrellas, y el que acierta la norma es el único que nadie mira)
 
 Censo anclado previo a la búsqueda: 26 términos del plano, 23 en cero exacto, y los 3 no-ceros

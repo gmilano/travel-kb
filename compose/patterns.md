@@ -4070,3 +4070,125 @@ reporta «licencia desconocida» sobre una Apache-2.0 perfecta.
 **Y el ancla que faltaba:** GPL-3.0 canónica = **35.149 B / `3972dc9744f6`**, verificada por
 duplicado independiente (`decrazyo/fdxb` y `Minorplanets76/Open-Tag-Reader`, dos autores sin
 relación). La flota tenía cuatro anclas de Apache y ninguna de GPL; ahora tiene una.
+
+---
+
+## Receta 90 — Vigilante de cambios de listado CITES/UE con conciencia de fecha de efecto
+
+**Problema que resuelve:** en 2026 la misma especie cambió de régimen dos veces en fechas distintas (CITES 2026-03-05, UE 2026-06-29). Ningún repo del plano modela fechas de efecto (`2026/1383`: 0 de 12 repos; `338/97`: 0 de 12).
+
+**Piezas, todas verificadas:**
+
+| Pieza | Repo / fuente | Licencia | Rol |
+| --- | --- | --- | --- |
+| `rcites` | https://github.com/ropensci/rcites | MIT (vía `DESCRIPTION`) | cliente de Species+; `spp_cites_legislation()` y `spp_eu_legislation()` dan apéndice CITES y anexo UE del mismo taxón |
+| API Species+ | `https://api.speciesplus.net/api/v1/taxon_concepts.json?updated_since=YYYY-MM-DD` | token de registro | el parámetro `updated_since` es el gancho de detección de cambios |
+| `SpeciesDatabaseApi` | https://github.com/sn4k3/SpeciesDatabaseApi | MIT | si el stack es .NET en lugar de R |
+
+**Cableado:**
+
+1. Programar una llamada diaria a `taxon_concepts.json?updated_since=<última corrida>`. Devuelve sólo los taxones tocados: el delta, no el catálogo.
+2. Para cada taxón del delta, pedir `cites_legislation` **y** `eu_legislation`. **Las dos, siempre**: el objetivo es detectar la divergencia entre ambas, que es el hecho operativo.
+3. Persistir cada observación con tres fechas: fecha de consulta, fecha de efecto CITES y fecha de efecto UE. Nunca sobreescribir el estado anterior — el histórico ES el producto.
+4. Alertar en dos condiciones distintas: (a) el apéndice CITES cambió; (b) **CITES y UE discrepan** — el caso de la ventana 5-mar/29-jun de 2026.
+
+**Lo que esta receta NO hace, y hay que decirlo al cliente:** no cubre especies protegidas sólo por legislación nacional. Ver Receta 91, que es la que cierra ese hueco y, según lo medido en Lima, es la que atrapa el volumen real en LATAM.
+
+⚠️ **Advertencia de verificación:** `api.speciesplus.net` **no es alcanzable desde esta sesión** (ver límites de fuentes). Los cinco endpoints y el parámetro `updated_since` se extrajeron de las casetas HTTP grabadas en `tests/fixtures/` de rcites, no de la documentación oficial. **Validar la superficie contra la API real antes de comprometer estimaciones.**
+
+## Receta 91 — Cribado por lista nacional + CITES, no por CITES solo
+
+**Problema que resuelve:** el hallazgo 145. Los dos decomisos de Lima de noviembre de 2026 (>3.000 tarántulas; 677 animales vivos) involucran especies **mayoritariamente fuera de los apéndices CITES**. Un cribado basado en Species+ los deja pasar.
+
+**Piezas:**
+
+| Pieza | Repo / fuente | Licencia | Rol |
+| --- | --- | --- | --- |
+| `rcites` | https://github.com/ropensci/rcites | MIT | capa CITES/UE del taxón |
+| lista nacional | SERFOR (Perú), IBAMA (Brasil), autoridad CITES nacional | — | **capa obligatoria**; no existe envoltorio abierto, hay que ingerirla |
+| `wildlife-import-triage` | https://github.com/liaobin665/wildlife-import-triage | MIT | `src/labels.py` y `src/strata.py` como referencia de estratificación y etiquetado |
+
+**Cableado:**
+
+1. Resolver el nombre declarado a un taxón (`spp_taxonconcept`).
+2. Consultar **en paralelo** apéndice CITES, anexo UE y **lista nacional del país de origen y del de destino**. Cuatro respuestas, no una.
+3. El veredicto es el **máximo de restricción** de las cuatro, y la salida debe decir **cuál** capa disparó. «Protegido por SERFOR, no por CITES» es una decisión operativa distinta de «Apéndice I».
+4. Marcar explícitamente el caso **invertebrado exótico**: alto valor unitario, fuera de apéndices, demanda europea y asiática.
+
+**Por qué importa el orden:** si CITES se consulta primero y se devuelve «no listado», el sistema ya falló. **Las cuatro capas se consultan siempre, y la ausencia en CITES no es una respuesta.**
+
+## Receta 92 — Detector de inconsistencia en la descripción de mercancía (sin determinar la especie)
+
+**Problema que resuelve:** el hallazgo 148. 3.053 kg de escamas de pangolín **declarados como pepino de mar y fideos instantáneos** (Indonesia, 2026-02-18). Ningún repo medido implementa esto, y es el hueco más concreto del plano.
+
+**La idea central: no hay que saber qué va dentro. Hay que detectar que la declaración es inconsistente consigo misma** — con datos que el transportista ya posee.
+
+**Piezas:**
+
+| Pieza | Repo | Licencia | Rol |
+| --- | --- | --- | --- |
+| `wildlife-import-triage` | https://github.com/liaobin665/wildlife-import-triage | MIT | `src/model.py`, `src/model_zoo.py` (ranking con gradient boosting) y `src/boot_rule5.py` (regla de operación con bootstrap) |
+| `lemis` | https://github.com/eveskew/lemis | MIT (vía `DESCRIPTION`) | etiquetas de entrenamiento: declaraciones ya resueltas con su rechazo |
+| `wwf-traffic` | https://github.com/wildlife-dynamics/wwf-traffic | BSD-3-Clause | plantilla de incidentes del Wildlife Trade Portal para enriquecer con ruta/especie/categoría |
+
+**Cableado:**
+
+1. Rasgos **sólo del manifiesto**: descripción declarada, peso bruto y neto, número de bultos, **densidad implícita** (peso/volumen declarado), par origen-destino, expedidor y consignatario, y recurrencia histórica del par.
+2. Entrenar el ranking sobre LEMIS, que trae el desenlace (rechazo de entrada) como etiqueta.
+3. **No parar en el ranking.** Añadir la capa de decisión de `wildlife-import-triage`: convertir el ranking en una **cuota de inspección** bajo una razón explícita coste-de-inspeccionar / coste-de-omitir. Es lo que distingue «qué abro primero» de «cuánto del flujo abro», y es el diferencial del repo.
+4. Reportar con las curvas de beneficio neto que el repo ya produce (`figures/fig04_net_benefit_curves/`, `fig05_operating_rule/`).
+
+**Honestidad del alcance:** LEMIS son declaraciones **estadounidenses**. El modelo trasplantado a otra jurisdicción **hereda el sesgo de inspección del USFWS**, no la realidad local. Reentrenar, o declarar el sesgo.
+
+## Receta 93 — Tablero de incidentes de tráfico por geografía, en un día
+
+**Problema que resuelve:** una propuesta de engagement necesita una línea base de incidentes en la geografía del cliente antes de prometer nada.
+
+**Pieza única y es suficiente:** `wildlife-dynamics/wwf-traffic` — https://github.com/wildlife-dynamics/wwf-traffic — **BSD-3-Clause**, último commit 2026-10-01.
+
+**Cableado:**
+
+1. El workflow ya llama la API del Wildlife Trade Portal de TRAFFIC (requiere cuenta: email+password o token) y **no necesita exportar CSV a mano ni navegador**.
+2. Cambiar dos cosas en `spec.yaml`: el **alcance de países** (por defecto Ruanda, Uganda y RDC) y el **límite geográfico** (por defecto buffer de 30 km del Greater Virunga Landscape). Sustituir por la geografía del cliente.
+3. Elegir la estrategia de agrupación: por especie, por país, o vista combinada.
+4. Entrega inmediata: totales, incidentes año actual vs anterior, especie más traficada, detenidos, condenados, **tasa de condena**, kg de marfil decomisado, mapas de incidentes y de especies, series temporales, tabla filtrable y export CSV por grupo.
+
+**Dos trampas medidas:** (a) `Category of Incident`, `Country of Incident` y `Date of Incident` llegan en más de uno de los tres exports del portal y tras el merge **sólo sobrevive la versión del primero descargado**, con sufijo interno `_x` — si una de esas columnas sale rara, es esto. (b) El `README.html` es el `README.md` compilado con pandoc: editar el markdown.
+
+## Patrón 34 — «El cliente delgado sobre registro soberano»: cómo no heredar el mantenimiento de la norma
+
+**Cuándo aplica:** cuando el regulador publica un registro consultable (API) en lugar de sólo un documento.
+
+**La regla:** **no copiar la norma al repositorio.** Si existe API, el entregable es un cliente; la norma se queda aguas arriba y el repo no puede vencer en contenido. La pasada 28 de este KB midió el caso contrario: régimen publicado como documento ⇒ la regla se copió a `data/` ⇒ derecho derogado dentro del repo. Este plano midió el caso favorable: `338/97` y `2026/1383` aparecen en **0 de 12 repos** porque no hay nada que copiar.
+
+**Lo que SÍ se hereda, y es lo que se cotiza:** el **esquema**. `rcites` 1.4.0 (2026-10-15) existe porque Species+ cambió «the new shape of CITES listings» tras CoP20 (2026-03-05): **≈7 meses de desfase**. El compromiso contractual correcto no es «la norma estará al día» — eso lo garantiza el registro — sino «el cliente seguirá parseando cuando el proveedor cambie el esquema sin aviso».
+
+**Prueba de aplicabilidad, un comando:** si `grep -ric '<número de la norma>'` sobre los repos del plano da **cero**, es que hay registro y los autores hicieron lo correcto. Si da un número alto, hay documento y **alguien está manteniendo derecho a mano** — buscar si está vencido.
+
+## Patrón 35 — «La puerta del incumbente soberano financiado por donante»: no competir, construir al lado
+
+**Cuándo aplica:** el nivel de entrada lo ocupa software que un organismo internacional regala al regulador. Caso medido: **eCITES BaseSolution** (Secretaría CITES + UNCTAD/ASYCUDA, desarrollo pagado por Suiza, **no se cobra a la Parte**, ~US$105k/año de soporte core, y el Comité Permanente pide a las Partes «take note» de él).
+
+**Por qué es la más dura de las seis puertas del catálogo:** combina **precio cero** con **aval del propio regulador** e **integración con la aduana ya instalada**. Ni ser mejor ni ser gratis alcanza.
+
+**La jugada: ceder la emisión del permiso y tomar las dos capas que el incumbente no cubre.**
+
+1. **El lado del transportista**, que no tiene software alguno: ROUTES cerró en 2022, Wildlife Sentinel quedó dentro del programa cerrado, la Declaración de Buckingham Palace es un compromiso y Avianca–WCS es capacitación. **Cero repos, cero plataforma, y los convenios caducan.**
+2. **La analítica sobre el dato ya publicado**, donde los doce repos del plano demuestran que hay comunidad pero ningún producto: el envoltorio canónico está **archivado** (`ropensci-archive/citesdb`) y el único cliente Python se autodeclara «work in progress».
+
+**Checklist antes de declarar inmaduro un nivel de entrada** — aplicar N110 y preguntar **cuál de las seis puertas** opera: acreditación; incorporación/nacionalidad; certificación o lista de dispositivos aprobados; el incumbente a honorarios contingentes; el intermediario designado obligatorio; **y ahora el incumbente soberano financiado por donante**.
+
+## Patrón 36 — «Deduplicar por HEAD sha, no por slug» (y leer el manifiesto de empaquetado antes de declarar sin licencia)
+
+**El defecto que previene:** publicar el mismo repositorio varias veces, con varios juegos de estrellas, como si fueran proyectos distintos.
+
+**Medido en esta pasada:** `ls-remote` **sigue los redirects de renombrado y transferencia de GitHub**, así que un slug viejo responde ALIVE y es el repo nuevo. `ibartomeus/citesr` = `ropensci/rcites` (HEAD `6a379bfeb1e7`). `ecohealthalliance/citesdb` = `ropensci/citesdb` = `ropensci-archive/citesdb` (HEAD `8986014eb46f`). **De 8 «repos» dados por distintos, sólo 4 lo eran.**
+
+**Procedimiento:**
+
+1. `ls-remote` para **existencia**.
+2. **`git ls-remote <url> | awk '$2=="HEAD"{print $1}'` para IDENTIDAD**, y agrupar por ese sha antes de contar nada.
+3. Endpoint de búsqueda para **estrellas** — y recordar el tercer significado del 422: además de «no existe» y «no se puede buscar», puede ser **«alias de redirect»**, que es exactamente dónde cayeron los dos 422 de esta pasada.
+4. Si el slug canónico contiene `-archive`, el paquete está **retirado del mantenimiento**: dato de primera línea, no nota al pie.
+5. Antes de escribir «sin licencia», **leer el manifiesto de empaquetado**: `DESCRIPTION` (R), `pyproject.toml`/`setup.cfg` (Python), `package.json` (Node), `*.csproj` (.NET). Cuatro repos de este plano llevan un `LICENSE` de 48–82 B con sólo `YEAR` y `COPYRIGHT HOLDER`, GitHub los marca **NOASSERTION**, y son **MIT completo** vía `License: MIT + file LICENSE`.
+6. Y al revés: si la licencia es **Creative Commons** sobre un árbol de código, eso es un hallazgo y no una licencia permisiva de software — aunque el README la llame «open source license» (caso `floraguard_crawler`, CC-BY-4.0, 18.657 B).

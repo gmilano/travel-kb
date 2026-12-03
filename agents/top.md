@@ -2492,3 +2492,62 @@ Un probe por acrónimo que no separe región **mezcla dos obligaciones de dos co
 fila**. Añádase a los homónimos ya registrados (`tenan`, PLU en `plugin`, `breakage`): esta es la
 primera **colisión geográfica**, y no se resuelve anclando: se resuelve **leyendo y etiquetando la
 región**.
+
+---
+
+### ★★★ Plano de la especie protegida (pasada 29, 2026-12-03): once repos consumen el dato publicado y **cero sirven al transportista**
+
+Plano elegido por sondeo anclado de 25 términos **antes** de cualquier búsqueda web, todos en cero: `CITES` 0, `Species+` 0, `wildlife` 0, `vida silvestre` 0, `especies` 0, `endangered` 0, `en peligro` 0, `ivory` 0, `marfil` 0, `trafficking` 0, `tráfico de especies` 0, `ROUTES Partnership` 0, `338/97` 0, `Lacey` 0, `USFWS` 0, `3-177` 0, `eCITES` 0, `CoP20` 0, `Samarkand` 0, `IBAMA` 0, `coral` 0, `taxidermy` 0, `souvenir` 0, `personal effects` 0, `exot` 0. Terreno virgen sin ruido que leer: ni un solo término exigió desambiguación.
+
+**Tesis de la pasada: el código está donde se PUBLICA EL DATO, no donde se INTERCEPTA EL ANIMAL.** Los doce repos medidos abajo consumen datasets publicados — la CITES Trade Database, LEMIS, el Wildlife Trade Portal de TRAFFIC, la API Species+. Ninguno sirve a la aerolínea ni al aeropuerto que mueve físicamente el ejemplar. El lado del transportista se atiende con **convenios y capacitación, no con software** — y los convenios caducan (ver `repos/foundations.md` y la sección LATAM de `intel/market.md`).
+
+| Agente / herramienta | Repo | Licencia (cómo se verificó) | ★ | Último commit (medido) | Qué hace, medido en el árbol |
+| --- | --- | --- | --- | --- | --- |
+| rcites | https://github.com/ropensci/rcites | MIT por convención R (leída: `DESCRIPTION` → `License: MIT + file LICENSE`; GitHub dice NOASSERTION) | 14 | 2026-10-15 | Cliente R de la API Species+. `NAMESPACE` exporta 7 funciones: `spp_taxonconcept`, `spp_cites_legislation`, `spp_eu_legislation`, `spp_distributions`, `spp_references`, `set_token`, `forget_token`. v1.4.0 |
+| citesdb | https://github.com/ropensci-archive/citesdb | MIT (leída: `LICENSE.md` 1.077 B, texto MIT completo) | 14 | 2023-05-11 | Carga la CITES Trade Database completa a nivel de envío en una base local. **El slug dice `ropensci-archive`: está ARCHIVADO** |
+| cites | https://github.com/ecohealthalliance/cites | MIT por convención R (`DESCRIPTION`; `LICENSE` 48 B sólo YEAR+HOLDER) | 9 | 2019-03-16 | Acceso rápido a la CITES Wildlife Trade Database. Sin commits en 7 años 8 meses |
+| lemis | https://github.com/eveskew/lemis | MIT por convención R (`DESCRIPTION`; `Title: The LEMIS Wildlife Trade Database`) | 14 | 2023-07-17 | Empaqueta los registros LEMIS del USFWS (declaraciones de importación/exportación de fauna de EE. UU.) como datos consultables |
+| pycites | https://github.com/WildlifeTradeNetworks/pycites | MIT (leída: `LICENSE` 1.054 B, «Copyright 2020 Lee S. Tirrell») | 4 | 2022-04-13 | Único cliente Python del plano. Su propio README se autodeclara: «Currently very much a work in progress. Currently only downloads and loads data» |
+| wwf-traffic | https://github.com/wildlife-dynamics/wwf-traffic | BSD-3-Clause (leída: `LICENSE` 1.504 B) | 0 | 2026-10-01 | **El mejor ingenierizado del plano.** Workflow `ecoscope-workflows` que llama la API del Wildlife Trade Portal de TRAFFIC, filtra incidentes a 30 km del límite del Greater Virunga Landscape (Ruanda, Uganda, RDC) y arma un tablero: mapas de incidentes y de especies, serie temporal, tasa de condena, kg de marfil decomisado |
+| wildlife-import-triage | https://github.com/liaobin665/wildlife-import-triage | MIT (leída: `LICENSE` 1.056 B) | 0 | 2026-11-01 | **El más relevante comercialmente.** 17 módulos en `src/`. Modelo de ranking con gradient boosting sobre declaraciones de importación de fauna de EE. UU. + una capa de decisión que convierte el ranking en una **CUOTA DE INSPECCIÓN** bajo una razón explícita coste-de-inspeccionar / coste-de-omitir. Publica curvas de beneficio neto y una «regla de operación» |
+| wildlife-trafficking-detection | https://github.com/chhatrapathisivaji/wildlife-trafficking-detection | MIT (leída: `LICENSE` 1.088 B) | 1 | 2026-06-10 | Clasificación multimodal de avisos de marketplace (imagen + texto + precio + metadatos de vendedor + ubicación). 30 ficheros, con `src/`, `notebooks/`, `models/`, `reports/` |
+| floraguard_crawler | https://github.com/stuartemiddleton/floraguard_crawler | **CC-BY-4.0** (leída: `LICENSE` 18.657 B, «Attribution 4.0 International») — ver modo de fallo 20.º | 2 | 2025-06-19 | Crawler de foros y marketplaces ligados al comercio ilegal de flora, construido sobre el undercrawler de DARPA MEMEX. Financiado por ESRC/Darwin/DEFRA; copyright compartido Univ. Southampton + RBG Kew |
+| exotic-trade-monitor | https://github.com/dataforgoodfr/exotic-trade-monitor | MIT (leída: `LICENSE` 1.058 B, cuerpo MIT confirmado) | 6 | 2026-12-02 | **El único con actividad de esta semana.** Data For Good Saison 15 (Francia): pipeline `dbt` (`dbt_ETM/`) + notebooks sobre comercio de especies exóticas |
+| SpeciesDatabaseApi | https://github.com/sn4k3/SpeciesDatabaseApi | MIT (leída: `LICENSE.txt` 1.064 B) | 0 | 2023-08-20 | Cliente C# multiproveedor: Species+/CITES junto a IUCN, WoRMS y otros. 150 ficheros |
+| Machine-Learning-for-Global-Wildlife-Trafficking | https://github.com/AniMadurkar/Machine-Learning-for-Global-Wildlife-Trafficking | **Sin licencia** (verificado: NO existe fichero de licencia en la raíz; GitHub coincide) | 1 | 2021-12-24 | Modela importaciones de fauna y productos derivados a EE. UU. con datos LEMIS + Panjiva. 9 ficheros. **No reutilizable sin permiso del autor** |
+
+Doce filas, doce repos reales, todas las URL re-resueltas con `ls-remote` al momento de publicar.
+
+### ★★★ El hallazgo que INVIERTE la pasada 28, y es el mecanismo más generalizable que ha producido este KB
+
+La pasada 28 (plano del animal vivo) cerró con **«derecho vencido como código»**: repos que habían copiado el Reglamento (UE) 576/2013 — derogado — dentro de `data/`. Este plano produce el resultado **opuesto**, y la diferencia no está en la calidad de los programadores sino en **la forma en que el regulador publica la norma**:
+
+- **CITES publica un REGISTRO CONSULTABLE** (Species+, con token). El código resultante es un **cliente delgado**: `rcites` no lleva ni una lista de apéndices propia. Medido: `338/97` aparece en **0 de 12** repos y `2026/1383` en **0 de 12**. No es negligencia — es que **no hay nada que copiar**: la norma vive aguas arriba, en UNEP-WCMC.
+- **La UE publicaba el régimen de mascotas como DOCUMENTO**. El código no tenía dónde consultar, así que copió la regla a `data/` — y se podreció.
+
+**Regla, y es falsable: donde el regulador publica una API, el código es cliente y NO PUEDE VENCER EN CONTENIDO; donde publica un documento, el código copia la regla y se podrece.** Dos planos del mismo KB, dos cuerpos normativos, un mecanismo. Esto **refina la regla del dataset público de la pasada 8**: lo que decide no es si el dato es público, sino si es público **como API consultable o como documento**.
+
+**Pero el cliente no es inmune — vence en ESQUEMA, no en contenido.** `NEWS.md` de rcites, v1.4.0: «`spp_taxonconcept()` handles the new shape of CITES listings (see #70)». Cadena causal fechada y medida: CoP20 surte efecto **2026-03-05** → Species+ cambia la forma de las listas → el cliente se adapta el **2026-10-15**. **≈7 meses de desfase del cliente respecto del registro.** Eso es lo que hay que monitorear, y es un contrato de mantenimiento, no un parche de datos.
+
+### ★★★ Instrumento: `ls-remote` SIGUE LOS REDIRECTS DE GITHUB, así que dos o TRES slugs pueden estar «vivos» y ser UN SOLO REPO
+
+El `ls-remote` que esta flota usa como autoridad de existencia **resuelve los redirects de renombrado y transferencia de GitHub**. Verificado comparando el HEAD sha, no el slug:
+
+| Slugs que parecían distintos | HEAD sha medido | Veredicto |
+| --- | --- | --- |
+| `ibartomeus/citesr` y `ropensci/rcites` | ambos `6a379bfeb1e7` | **UN repo.** Mismos refs de rama, mismo `LICENSE` (82 B, sha `fffc5dea63b0`), mismo `Package: rcites` en ambos `DESCRIPTION` |
+| `ecohealthalliance/citesdb`, `ropensci/citesdb` y `ropensci-archive/citesdb` | los tres `8986014eb46f` | **UN repo, tres slugs** |
+
+De los 8 «repos» de datos CITES que mis primeras búsquedas dieron por distintos, **sólo 4 eran distintos**: un tercio del conjunto inicial era duplicado. **DEDUPLICAR POR HEAD SHA, NUNCA POR SLUG.** Una tabla construida sobre slugs habría publicado el mismo paquete tres veces con tres juegos de estrellas.
+
+**Y esto refina la regla del 422 de la pasada 23 de retail.** Aquel hallazgo fue: un 422 del endpoint de búsqueda no es certificado de defunción. Se reproduce aquí y se precisa: los 422 llegaron **exactamente en los slugs ANTIGUOS** (`ibartomeus/citesr`, `ecohealthalliance/citesdb`) mientras el endpoint respondía con normalidad por el canónico. Es decir, **un 422 puede señalar «alias de redirect», un tercer significado** junto a «no existe» y «no se puede buscar». La jerarquía queda: `ls-remote` es autoridad de **existencia**, el endpoint de búsqueda es autoridad de **estrellas**, y **sólo el HEAD sha es autoridad de IDENTIDAD**.
+
+### ★ Instrumento menor pero que habría ensuciado la tabla: no publicar conteos de commits desde un clon superficial
+
+`git rev-list --count HEAD` sobre un clon `--depth 1` devuelve **siempre 1**. Mis cinco primeros clones reportaron «commits=1» de forma uniforme y eso es un artefacto del clon, no una propiedad de los repos. En las tablas publico **fecha del último commit** (que sí es correcta en un clon superficial) y nunca número de commits.
+
+### ★ Dos controles negativos correctos, y la lección que los produjo
+
+Los resúmenes de búsqueda nombraron un proyecto de **VIDA-NYU** sobre tráfico de fauna en marketplaces (ligado al paper «A Cost-Effective LLM-based Approach to Identify Wildlife Trafficking in Online Marketplaces») **sin dar el slug**. Derivé dos candidatos del nombre de la organización y ambos resultaron 404 en `ls-remote`: `VIDA-NYU/wildlife-trafficking` y `VIDA-NYU/wildlife_trafficking`. Se publican como código inline, nunca como enlaces.
+
+**La lección es una vuelta de tuerca a la regla de la pasada 23 de retail** («nunca derivar un slug de una ventana de grep»): tampoco se deriva un slug del **nombre de la organización** que menciona un resumen. Si el resumen no trae la URL, el repo no está encontrado todavía. La herramienta correcta resultó ser `gh api -X GET search/repositories`, que entregó 7 repos reales que ninguna búsqueda web había mostrado — incluido `pycites`, que un resumen declaró explícitamente inexistente («did not surface a comprehensive Python client»).

@@ -1446,3 +1446,55 @@ llama como un concepto de ingeniería, **el conteo no sirve y hay que leer**.
 GPL-2.0** —el único de su lista con licencia declarada— y **da 404 en `git ls-remote`**. Se publica
 como código en línea y nunca como enlace. Noveno caso de la flota y el patrón no se agota: **el
 resumen de búsqueda inventa el campo que más confianza transmite, la licencia.**
+
+---
+
+### Plano de la especie protegida (pasada 29): la capa de plataforma existe, es de la ONU, y es gratis para el regulador
+
+A diferencia de casi todos los planos que ha abierto este KB, aquí **sí hay una plataforma vertical madura** para el obligado principal (la Autoridad Administrativa CITES de cada país). No es abierta, y eso define la oportunidad.
+
+| Plataforma | Quién la hace | Modelo | Qué cubre | Estado medido |
+| --- | --- | --- | --- | --- |
+| **eCITES BaseSolution** | Secretaría CITES + UNCTAD (programa ASYCUDA de automatización aduanera), desarrollo financiado por Suiza | **Gratis para la Parte**: el desarrollo «has already been paid for and is therefore not charged to the Party». Soporte core ~US$105k/año | Solicitud, tramitación, emisión y reporte de permisos CITES | Desplegada en **Mozambique y Sri Lanka** según documento de la Secretaría. Dirigida a las Partes que no tienen sistema electrónico de permisos |
+| **Species+ / CITES Checklist** | UNEP-WCMC | API pública con token | Taxonomía, apéndices, cuotas de exportación, suspensiones de comercio, anexos UE | Activa; es la base de `rcites` |
+| **CITES Trade Database** | Secretaría CITES / UNEP-WCMC | descarga pública | Comercio declarado a nivel de envío | Activa; su envoltorio canónico está **archivado** |
+| **Wildlife Trade Portal** | TRAFFIC | API con cuenta | Incidentes de tráfico: especies, categoría, detenidos, condenas, decomisos | Activa; la consume `wwf-traffic` |
+
+### ★★★ Sexta puerta del catálogo de la flota: **EL INCUMBENTE SOBERANO FINANCIADO POR DONANTE**
+
+Aplicando N110 antes de declarar inmaduro el nivel de entrada: **no lo está**. Pero la puerta es de un tipo que esta flota no había catalogado.
+
+El nivel de entrada lo ocupa `eCITES BaseSolution`, y sus propiedades son:
+
+1. **Precio cero para el comprador.** El desarrollo lo pagó un donante bilateral (Suiza); a la Parte no se le cobra.
+2. **Aval del propio regulador.** Una decisión del Comité Permanente pide a las Partes «take note of the eCITES BaseSolution as an automated permit management system option that is now available to Parties for implementation».
+3. **Integración con la infraestructura aduanera ya instalada**, ASYCUDA, que es el sistema de aduanas de referencia en gran parte del sur global.
+4. **El comprador es un Estado**, con ciclos de compra y requisitos de soberanía de datos propios.
+
+Es la **sexta puerta**, tras: acreditación (DSA art. 40), incorporación/nacionalidad (CAC), certificación o lista de dispositivos aprobados (DPP/AMWA), el incumbente a honorarios contingentes (recuperación de deducciones en retail), y el intermediario designado obligatorio (pasada 28 de travel).
+
+**Y es la puerta más difícil de las seis para el software abierto**, porque combina precio cero con aval normativo: no basta con ser mejor ni con ser gratis. **La estrategia viable no es competir con eCITES: es construir en las capas que eCITES no cubre** — el lado del transportista (ver abajo) y la analítica sobre el dato ya publicado.
+
+### ★★★ El vacío de plataforma, y es el más nítido del plano: **CERO software para el transportista**
+
+eCITES sirve al **Estado que emite el permiso**. Los doce repos sirven al **analista que estudia el dato publicado**. Nadie sirve a la **aerolínea o al aeropuerto que mueve el ejemplar** — que es precisamente donde ocurre la interdicción.
+
+Lo que el transportista recibe en lugar de software son **convenios y capacitación, y caducan**:
+
+| Instrumento del lado transportista | Alcance | Estado medido |
+| --- | --- | --- |
+| **ROUTES Partnership** (Reducing Opportunities for Unlawful Transport of Endangered Species), financiado por USAID, con IATA, ACI y TRAFFIC | Formación y guías para personal de aviación | **TERMINÓ EN 2022.** IATA lo dice en su propia página. Los materiales siguen descargables en TRAFFIC, ACI e IATA, pero **sin dueño que los actualice** |
+| **Wildlife Sentinel**, app de reporte para personal de aviación (ROUTES + Crime Stoppers International) | Reporte de sospechas por el personal | Lanzada en 2021, dentro del programa que cerró en 2022. **No se encontró repositorio abierto** |
+| **Declaración de Buckingham Palace** | Compromiso de la industria del transporte | **+70 aerolíneas** firmantes junto a IATA. Es un compromiso, no un sistema |
+| **Avianca + WCS** | Capacitación de personal en aeropuertos y revisión de políticas internas de detección y reporte, Colombia y Ecuador | **VIVO.** Firmado jun-2023, extendido en 2024 a Colombia y la región (ver LATAM en `intel/market.md`) |
+| **Alianza por la Fauna Silvestre y los Bosques** (Perú, con delegación UE) | Programa regional | **FINALIZÓ** sus acciones |
+
+**Patrón: en el lado del transportista los instrumentos son acuerdos con fecha de caducidad y material de capacitación huérfano. Tres de los cinco ya terminaron.** Ninguno dejó código abierto detrás.
+
+Esto es lo contrario del patrón habitual de este KB. En la mayoría de los planos el defecto es «nadie escribió esto». Aquí **sí se escribió — pero se escribió como PDF de capacitación financiado por un donante, y el donante se fue.** Un entregable que caduca con la subvención no es infraestructura.
+
+### ★ Un homónimo que estuvo a punto de entrar en la tabla, y cómo se descartó
+
+`wildlife-dynamics/wwf-traffic` llegó por una búsqueda de «wildlife seizure» y el nombre invitaba a leer «traffic» como **tráfico vehicular o movimiento animal** — la organización `wildlife-dynamics` es la de `ecoscope`/EarthRanger, que hace analítica de **movimiento** de fauna. Habría sido un falso positivo exacto del tipo que esta flota ya registró (el `tenan` = «multi-tenant» de retail, el `MAPA` = «mapa» de la pasada 28).
+
+Se resolvió **leyendo el README.md** (no el `README.html`, que es el mismo documento compilado por pandoc): el workflow «connects directly to the TRAFFIC Wildlife Trade Portal to download wildlife trafficking incident reports». Es **TRAFFIC la ONG**, y el tema es tráfico ilegal. **Entra en la tabla con razón.** Regla: ante un nombre ambiguo, el desempate es el README en su forma fuente, y verificarlo cuesta un comando.
