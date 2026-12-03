@@ -3470,3 +3470,232 @@ disrupción (25), tiempo compartido (24), dato anticipado de carga (23), franja 
 tributo de pernoctación (21), ancla de confianza (20), crucero y pasajero marítimo (18), custodia de
 **fondos** del viajero (15, y ojo: *custodia* en este KB es de dinero, no de hijos), equipaje,
 accesibilidad, emisiones, comprobante fiscal, seguro.
+
+## 187. El quinto tipo de barrera: el Estado emite el artefacto y no publica su formato
+
+La flota lleva un catálogo de **barreras de entrada** que explican por qué un plano con deber vigente
+no produce código abierto: **acreditación** (DSA art. 40), **incorporación/nacionalidad** (CAC),
+**certificación / lista de dispositivos aprobados** (DPP, AMWA) y **el incumbente a honorario
+contingente** (retail, recuperación de deducciones). Este plano aporta el **quinto, y es el más
+simple de todos**:
+
+> **El artefacto que el deber exige sólo lo puede emitir el Estado, y el Estado no publica su
+> formato.**
+
+El certificado de conformidad contra incendios lo emite el cuerpo de bomberos, la comisión de
+seguridad o protección civil. El hotelero **no puede generarlo**: sólo **tenerlo** y **exhibirlo**.
+Y en las cuatro regiones medidas **no existe un esquema abierto y legible por máquina** de ese
+certificado: es PDF, o papel firmado.
+
+Por eso el software abierto de este plano se queda, en los cinco casos medidos, en **gestionar el
+calendario y la evidencia alrededor de un documento que nunca puede producir ni validar**. Y como
+gestionar un calendario es poco defendible comercialmente, nadie lo termina: **cinco repos, cero
+estrellas, cero licencias usables.**
+
+Esto contrasta de frente con la pasada 31 (devolución de impuesto al viajero), donde el Estado
+publica **el derecho** y se reserva **la codificación**: allí hay 17 agentes que calculan la deuda.
+Aquí **no hay nada que calcular hasta que exista el formato**. Diferencia entre un plano con hueco de
+implementación y un plano con **vacío de formato**.
+
+## 188. La capa con estrellas y la capa con el deber no son la misma, y están en licencias opuestas
+
+Medido sobre el censo de 21 repos: **4 893 de las 4 912 estrellas del plano (99,6 %) están en la capa
+de geometría IFC**, y esa capa es **copyleft fuerte** — `IfcOpenShell` LGPL-3.0 (3 014★),
+`BIMserver` AGPL-3.0 (1 783★). La capa que sostiene el deber del hotelero tiene **5 repos y 0
+estrellas**, y **ninguno tiene licencia usable**.
+
+Las únicas dos piezas **permisivas y útiles** suman **96 estrellas**:
+`IfcOpenShell/voxelization_toolkit` (MIT, 96★, **sin push desde 2025-04-02**) y
+`MariaLysiukq/ifc_checker` (MIT, 0★, vivo).
+
+**Inversión respecto del resto de esta KB:** en vuelo, pago e identidad lo fundacional es permisivo y
+lo vertical es cerrado. Aquí lo fundacional es copyleft y **lo vertical no tiene licencia en
+absoluto**. Consecuencia de arquitectura, no de preferencia: un encargo cerrado puede **enlazar**
+IfcOpenShell (LGPL lo permite) pero **no** exponer BIMserver como servicio (AGPL alcanza el uso en
+red).
+
+## 189. Cinco repos, cinco maneras distintas de decir «reservados todos los derechos», y una de ellas dice MIT
+
+Los cinco repos de la capa de cumplimiento del operador son inusables, y **cada uno lo comunica de
+forma distinta**. Sólo **uno** lo dice en palabras que un parser podría leer; **uno afirma lo
+contrario de la verdad**; y **tres callan**:
+
+1. **Badge mentiroso** — `Batool-Jaber/ifc-compliance-checker`: `badge/license-MIT-green` en el
+   README, **ningún archivo de licencia en 92 ficheros**, `spdx = null`, sin sección «License».
+2. **Reserva explícita** — `mrfu7777/...`: «No open-source license has been selected yet. Until a
+   license is added, all rights are reserved.»
+3. **Copyright con titular** — `Fantasm50/firecheck`: «© 2026 Kirill Pak. All rights reserved.»
+4. **El TODO del autor sin tachar** — `beachlifeindeathwill-byte/ifc-compliance-rag`: «Add a license
+   file before publishing if you want others to reuse or modify the project under explicit terms.»
+5. **Silencio** — `audreeedale`, `kpaeye`, `pefp96-web`: ni archivo, ni badge, ni sección.
+
+**Un badge de shields.io no es una concesión de licencia: es una URL de imagen.** El caso 1 es el
+peligroso porque engaña al lector humano **y** a cualquier herramienta que raspe badges, y porque
+produce exactamente el dato erróneo que esta flota se dedica a no publicar.
+
+## 190. Modo 25.º de fallo de licencia: una palabra cambiada dentro de la limitación de responsabilidad
+
+`benjaminxie1/sentinel-app`, `LICENSE` de **10 767 B** (`c21bdb9f341c`), clasificado por GitHub como
+**`Apache-2.0` limpio**. En el **§8, Limitation of Liability**, dice `exemplary` donde el texto
+servido por apache.org dice `consequential`:
+
+```
+apache.org : "...incidental, or consequential damages of any character..."
+este repo  : "...incidental, or exemplary  damages of any character..."
+```
+
+Sustituir «consequential» por «exemplary» **saca los daños consecuentes de la lista de daños
+excluidos**: el descargo queda **más débil que el Apache-2.0 canónico**, en la única cláusula que
+reparte el riesgo económico. Pasa el detector porque **la detección de licencia es coincidencia
+difusa, no comparación exacta**, y los mismos bytes viajan al fork `aivisual-cyber/sentinel-app`.
+
+**Regla:** en una licencia permisiva, los §§ 7–8 (garantía y responsabilidad) son los que hay que
+diffear carácter a carácter. Son los que un autor retoca y los que ningún detector verifica.
+
+## 191. Modo 26.º: la única licencia del árbol pertenece a una dependencia vendorizada
+
+`pefp96-web/fire-safety-tools` no tiene licencia propia —11 nombres probados, 0 coincidencias en 73
+ficheros— pero sí contiene `assets/vendor/jsQR-LICENSE.txt`, el Apache-2.0 de **jsQR**.
+
+Un detector recursivo (`find -iname '*LICENSE*'`) habría declarado el repo **Apache-2.0**. Lo está la
+librería de terceros; **la obra del autor no está licenciada en absoluto.**
+
+**Regla:** la detección recursiva debe **excluir** `vendor/`, `node_modules/`, `third_party/`,
+`assets/vendor/`. Es el complemento exacto del error de retail pasada 23 (un matcher que exigía que
+el nombre terminara en `license` rechazó `LICENSE-2.0.txt`): **ahí se perdió una licencia real por
+ser demasiado estricto; aquí se inventa una por ser demasiado laxo.**
+
+## 192. Corrección a «HASH OR NOTHING»: hay que hashear el texto **normalizado**, no los bytes
+
+Retail pasada 23 fijó el Apache-2.0 canónico en **11 358 B / `cfc7749b96f6`**. Esta pasada midió el
+fichero servido por apache.org y **coincide al byte** — calibración cruzada entre dos industrias,
+alcanzada de forma independiente. **La regla se sostiene y a la vez necesita una corrección**, porque
+el hash **crudo** sobre-reporta diferencia:
+
+| Fichero | Bytes | sha256 crudo | sha256 normalizado | Diferencia real |
+|---|---|---|---|---|
+| apache.org (servido) | 11 358 | `cfc7749b96f6` | `283ea6cc2997` | referencia |
+| `iaac-maai/structure_compliance_check` | **11 357** | `c71d239df917` | **`283ea6cc2997`** | **sólo blanco inicial → canónico** |
+| jsQR vendorizado en `pefp96-web` | **11 358** | `c6596eb7be85` | `6dc0e068dcf3` | apéndice `[]`→`{}` + newline movida; **términos operativos idénticos** |
+| `benjaminxie1/sentinel-app` | 10 767 | `c21bdb9f341c` | `d0611918d62b` | **§8 alterado** (ver §190) |
+
+Tres conclusiones, las tres medidas:
+
+1. **El tamaño no separa nada en ninguna dirección**: dos ficheros de 11 358 B exactos hashean
+   distinto, y dos ficheros con el mismo hash normalizado miden 11 357 y 11 358.
+2. **El hash crudo publicado como identidad de licencia mete datos falsos en la KB**: el mismo Apache
+   aparecería como dos licencias distintas por una newline desplazada.
+3. **El procedimiento correcto son dos pasos**: hash del texto normalizado (`strip()`) para separar
+   cosmético de sustantivo, **y** diff de las secciones operativas 1–9 para detectar el §190.
+
+## 193. Corea es la única región donde el deber se mueve y el código que lo implementa ya existe
+
+En las cuatro regiones el deber existe. En **una sola** existe además, abierto, el código que hace la
+aritmética de ese deber — y están en el mismo idioma:
+
+- **El deber se mueve:** tras el incendio de un hotel cápsula en Sogong-dong (Seúl, marzo 2026, con
+  una turista japonesa fallecida y **sin rociadores**, no exigidos cuando se terminó el edificio), el
+  Ministerio del Interior y la Agencia Nacional de Bomberos inspeccionaron **7 338 alojamientos de
+  Seúl en cuatro días**; Seúl propuso al gobierno central **clasificar estos alojamientos como
+  `다중이용업소` (establecimiento de uso múltiple)**, lo que exigiría rociadores
+  **independientemente de la superficie**; y en noviembre 2026 designó **27 emplazamientos** sin
+  rociador (o con rociador simplificado) como objetivo prioritario de gestión.
+  ⚠️ **La reclasificación es una PROPUESTA: no encontré confirmación de que se haya promulgado.**
+  Dato de contexto: **más del 90 % de los alojamientos de Seúl no tiene rociadores.**
+- **El código existe:** `pefp96-web/fire-safety-tools` implementa los números del NFTC 101 y 203 como
+  chequeos geométricos sobre PDF, y menciona **`다중이용업소` 590 veces** — exactamente la categoría
+  que el regulador propone extender.
+
+**Es el emparejamiento deber↔oferta más fuerte que esta KB ha medido en cualquier plano.** Y el
+código **no tiene licencia**, así que el emparejamiento es una oportunidad de construcción, no de
+adopción.
+
+## 194. Dos de los artefactos más relevantes del plano no tienen README, y eso sesga todo censo
+
+`pefp96-web/fire-safety-tools` (73 ficheros, producto terminado, APK compilado incluido) y
+`kpaeye/Firesafetrack` (19 ficheros, PWA funcional con Supabase) devuelven **404 en `README.md`,
+`readme.md`, `README_EN.md` y `README.rst`**. Sólo aparecen clonando y leyendo el árbol.
+
+**Si el censo de un plano se arma leyendo descripciones y READMEs, está sesgado en contra del
+producto terminado por un practicante** —el que escribe código y no documentación— y a favor del
+proyecto de portafolio, que siempre trae README con badges. En este plano el sesgo es máximo: el
+mejor artefacto lo firma un gestor de seguridad contra incendios habilitado y **no tiene una línea de
+README**, mientras que el que **sí** anuncia licencia MIT en un badge **no tiene licencia** (§189).
+
+## 195. El deber de este plano recae sobre el operador y aun así no produce código: por qué, y en qué se diferencia de retail
+
+Retail pasada 23 estableció: **una prohibición no produce artefacto** (nada que presentar, nada que
+automatizar), y el código aparece del lado que puede **recuperar una suma computable**.
+
+Este plano es el **caso de control** que esa regla pedía, y **la refina**: aquí el deber **sí** produce
+un artefacto obligatorio (el certificado), **sí** recae sobre quien opera, y **sí** tiene plazo
+computable — y **tampoco** produce código utilizable. La razón no es el incentivo: es que
+**el artefacto no es generable por el obligado** (§187).
+
+**Regla acumulada de la flota, en tres condiciones:** para que un deber produzca software abierto hace
+falta que (1) exista un artefacto, (2) el obligado pueda **producirlo o validarlo**, y (3) el formato
+del artefacto sea **público**. Retail falla (1). Este plano cumple (1), falla (2) y (3).
+**La condición (3) es nueva y es la que este plano aporta.**
+
+**Predicción falsable:** el primer artefacto abierto y usable de este plano será un **esquema de
+certificado**, y aparecerá donde el Estado ya digitalizó la emisión —los portales de fire NOC de los
+estados de India, los trámites del 소방시설법 coreano— y **no** donde el certificado es un papel
+firmado por una comisión (Francia, el visto bueno mexicano). **Si el primer esquema abierto sale de
+Francia o de México, el mecanismo del §187 es falso: tachar esta sección y conservar la §195.**
+
+## 196. Acceso a primarios: decimotercera pasada consecutiva sin texto regulatorio en forma primaria
+
+`eur-lex.europa.eu` **no resuelve por DNS desde esta sesión** y el túnel CONNECT del proxy devuelve
+**403**. La **Directiva (UE) 2020/2184** (valor paramétrico de *Legionella* < 1 000 UFC/l en sistemas
+de distribución domiciliaria; comunicación de resultados a la Comisión **antes del 12-01-2026**;
+hoteles dentro de *priority premises*) se cita en esta pasada **a través de resúmenes de búsqueda que
+citan EUR-Lex**, no leída en primario.
+
+Lo mismo aplica a todo lo demás de la pasada: el reglamento turco, el ERP tipo O francés, la Lei
+13.425/2017 brasileña, el GB 55037-2022 chino, la NTE-001-CGPC-2016 del Estado de México y la orden
+525 del EMERCOM ruso **se conocen por fuente secundaria**. La orden rusa, de hecho, se conoce **por
+el README de un repositorio** (`Fantasm50/firecheck`) — es decir, por la declaración de un
+practicante, que es mejor que un blog de proveedor y peor que el boletín oficial.
+
+**Capacidad nueva y registrada:** `raw.githubusercontent.com` **sí responde** (200), lo que permite
+leer bytes de licencia y README sin clonar. No constaba como disponible: media pasada 71 registró 403
+en `api.github.com`, en el HTML de github.com y en codeload, y **`raw` es otra ruta**. Es el segundo
+caso en esta flota de una capacidad perdida por haberse derivado de un síntoma distinto.
+
+## 197. Terreno nominado para la próxima pasada de travel, con sondeo hecho y atribuido
+
+⚠️ **AVISO DE INSTRUMENTO (§174, §177, §186):** esta sección **escribe los términos**, así que al
+re-sondear aparecerán aquí. **Excluir esta sección y atribuir cada acierto uno por uno.**
+
+- **(a) Convenio de La Haya / sustracción internacional de menores** — sigue virgen y **sigue sin
+  tomarse**: `Hague` 0, `abduction` 0, `sustracción` 0 reales. La pasada 32 lo nominó como el más
+  limpio; yo no lo tomé por adyacencia temporal, no por falta de calidad. **Es el candidato número
+  uno.** Forma que esta KB explota: convenio multilateral con autoridades centrales designadas por
+  país y plazos computables.
+- **(b) Guía de turismo habilitado** — cero reales (verificado de nuevo esta pasada). Profesión
+  regulada con registro público.
+- **(c) Seguridad de piscina y ahogamiento en el alojamiento** — **abierto por esta pasada y
+  declarado sin cubrir**: `pool safety` 0, `ahogamiento` 0, y la única `piscina` estaba dentro de una
+  nominación. Busqué y no encontré repos. Deber técnico con inspección y, en varias jurisdicciones,
+  requisito de personal.
+- **(d) Ascensor y equipo a presión como instalación con certificado periódico** — distinto del
+  plano de accesibilidad **ya tomado**: el único `elevator` de esta KB es `DisabilityFeature_Enum` de
+  OTA 2.0, el ascensor como **prestación**, no como equipo inspeccionado.
+- **(e) Lo que esta pasada dejó sin cubrir del plano 33** — huecos declarados, no ausencias:
+  **Australia (NCC 2026, clase 3 — buscado y no hallado; la ABCB no fue leída)**, **Japón a nivel
+  nacional (la FDMA no fue leída; sólo avisos por propiedad)**, **ERPNext `Maintenance Schedule` /
+  `Maintenance Visit` (no verificado de primera mano)**, **Argentina, Chile, Perú, Colombia,
+  Uruguay**, Reino Unido más allá del ACOP L8, Golfo, y **el formato del certificado en cualquier
+  jurisdicción** (la pregunta central del §187, sin responder).
+
+**YA TOMADO, NO REABRIR:** seguridad edilicia e instalaciones del alojamiento (**esta pasada, 33**),
+menor no acompañado y autorización de viaje de menores (32), devolución de impuesto al viajero (31),
+precio total y patrones oscuros (30), especie protegida y animal vivo (29), pasivo de fidelización
+(27), ruido aeroportuario (26), compensación por disrupción (25), tiempo compartido (24), dato
+anticipado de carga (23), franja aeroportuaria (22), tributo de pernoctación (21), ancla de confianza
+(20), crucero y pasajero marítimo (18), custodia de **fondos** del viajero (15), equipaje,
+accesibilidad, emisiones, comprobante fiscal, seguro.
+
+**Y antes de declarar inmaduro un nivel, preguntar cuál de las CINCO barreras aplica:** acreditación,
+incorporación/nacionalidad, certificación/lista de dispositivos aprobados, incumbente a honorario
+contingente, o **el Estado como emisor único de un artefacto sin formato público** (§187).

@@ -12,6 +12,49 @@ updated: 2026-12-03
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-03 — trigesimotercera pasada (plano del certificado de seguridad edilicia: cinco repos, cinco maneras distintas de decir «reservados todos los derechos», y uno que dice MIT sin serlo)
+
+**Plano:** seguridad edilicia y de instalaciones en el alojamiento — incendio, agua/legionela,
+estructura. Elegido del terreno (b) nominado por las pasadas 30, 31 y 32, y **re-sondeado con
+atribución una por una**: los 9 aciertos de `legionella`/`sprinkler`/`fire safety` están todos dentro
+de las propias nominaciones. Tomé (b) y **no** (a) La Haya porque (a) es adyacente al plano que la
+pasada 32 abrió hace una hora.
+
+**Cero agentes.** Ninguno de los 21 repos del censo decide, ninguno expone herramientas a un
+orquestador, y los cuatro que llevan modelo lo usan para **ver** (visión) o **recuperar** (RAG),
+nunca para **juzgar**. Lo más parecido a un agente de cumplimiento en todo el plano es una
+**calculadora de plazos** sin licencia.
+
+### Lo nuevo de esta semana, medido hoy
+
+| Repo | Licencia (leída) | ★ | Push | Qué cambia |
+|---|---|---|---|---|
+| [`pefp96-web/fire-safety-tools`](https://github.com/pefp96-web/fire-safety-tools) | **Sin licencia** (11 nombres probados; **0 en todo el árbol**) | 0 | **2026-12-03 (hoy)** | El artefacto más completo del plano en cualquier región, y **se movió hoy**. Checker de plano PDF contra NFTC, calculadora de plazo de inspección, calculadora de extintor/detector, PWA de campo de 30 páginas y un **APK compilado versionado en el repo**. Autor con habilitación coreana 소방안전관리자 1급. |
+| [`kpaeye/Firesafetrack`](https://github.com/kpaeye/Firesafetrack) | **Sin licencia** | 0 | 2026-11-24 | Modelo de datos más cercano al plano (equipo / inspección / desviación / acción correctiva) y **sin una sola referencia normativa**: registra y no juzga. |
+| [`Fantasm50/firecheck`](https://github.com/Fantasm50/firecheck) | **«© 2026 Kirill Pak. All rights reserved.»** | 0 | 2026-11-20 | Autochequeo con priorización por riesgo que corre **entero en el navegador** (`stlite`/Pyodide): el dato de cumplimiento **no sale del dispositivo**. Patrón de privacidad reutilizable aunque el código no lo sea. |
+| [`Jayashini/FiremeX`](https://github.com/Jayashini/FiremeX) | **Sin licencia** | 2 | 2026-11-19 | Detección de incendio sobre CCTV. |
+| [`MariaLysiukq/ifc_checker`](https://github.com/MariaLysiukq/ifc_checker) | MIT (1 069 B, `f679d81d0619`) | 0 | 2026-11-16 | **La única pieza permisiva, viva y con arquitectura de plugins para reglas.** El enganche limpio del plano. |
+| [`maicen/bim-guard`](https://github.com/maicen/bim-guard) | **Sin licencia** | 2 | 2026-11-09 | ISO 19650 + IFC/BCF/IDS + LLM sobre FastAPI/Svelte 5. |
+
+### El hallazgo de licencia de la pasada: cinco negativas, cinco formas, una mentira
+
+Los cinco repos de la capa de cumplimiento del operador están **todos inusables**, y cada uno lo
+comunica de una manera distinta. **Sólo uno lo dice en palabras que un scraper pueda leer, y otro
+afirma lo contrario de la verdad:**
+
+| Repo | Cómo expresa la negativa | Detectable por |
+|---|---|---|
+| `Batool-Jaber/ifc-compliance-checker` | ⚠️ **badge `license-MIT-green` en el README, sin archivo de licencia en 92 ficheros, `spdx = null`, sin sección «License»** | **nada — y engaña al lector y al scraper de badges** |
+| `mrfu7777/AI-Automated-...` | «No open-source license has been selected yet. Until a license is added, all rights are reserved.» | texto explícito (el único parseable) |
+| `Fantasm50/firecheck` | «© 2026 Kirill Pak. All rights reserved.» | texto con titular nombrado |
+| `beachlifeindeathwill-byte/ifc-compliance-rag` | «Add a license file before publishing if you want others to reuse or modify…» — **el TODO del autor sigue puesto** | texto, honesto |
+| `audreeedale/Fire-Equipment-Inspection`, `kpaeye/Firesafetrack`, `pefp96-web/fire-safety-tools` | **silencio total**: ni archivo, ni badge, ni sección | sólo por ausencia |
+
+**Regla operativa que sale de esto:** un badge de shields.io **no es una concesión de licencia** — es
+una URL de imagen. Hay que leer el árbol. El barrido de licencia de esta flota debe ahora (a) probar
+sufijos (`^(licen[cs]e|copying|unlicense|notice)[^/]*$`), (b) mirar **todo el árbol** y no sólo la
+raíz, (c) leer la **sección «License» del README**, y (d) **desconfiar activamente del badge**.
+
 ## 2026-12-03 — trigesimosegunda pasada (plano del menor que cruza la frontera: el único artefacto abierto que conoce al menor no acompañado es un simulador de teclas, y el fixture del Estado trae la cuna pero no al niño solo)
 
 **Lo nuevo de la semana en este plano: nada que sea un agente, y está medido.** Censo completo: **16

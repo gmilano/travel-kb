@@ -4618,3 +4618,161 @@ no es inmadurez: es una puerta.
 retail, el monopolio de emisión de este mismo plano, y el dato no publicado de la pasada 8): **el
 acceso credencial**. Las cuatro comparten una propiedad: **no hay nadie fuera del muro obligado a
 producir algo computable.**
+
+## Receta 105 — Registro multijurisdiccional de certificados de seguridad edilicia (el que no existe)
+
+**El trabajo.** Un grupo hotelero con propiedades en varias jurisdicciones tiene que demostrar, en
+cualquier momento y por propiedad, que cada instalación regulada tiene certificado vigente. Hoy eso
+vive en carpetas y correos. **No existe ningún producto abierto que lo haga** (§187): los cinco
+intentos medidos están sin licencia y ninguno modela la obligación legal.
+
+**Por qué esta receta y no adoptar algo.** Medido: `kpaeye/Firesafetrack` tiene el modelo de datos
+más cercano y **cero referencias normativas** — registra la desviación y no puede decidir si
+incumple. `audreeedale/Fire-Equipment-Inspection` tiene la agenda recurrente correcta
+(anual/semestral/mensual con historial por activo) y **ninguna licencia**. Hay que construir.
+
+**Las piezas, todas con licencia verificada:**
+
+| Pieza | Licencia | Rol |
+|---|---|---|
+| **Odoo Community** `maintenance` | **LGPL-3.0** | Esqueleto: `maintenance.equipment` como instalación, plan preventivo, calendario recurrente |
+| `MariaLysiukq/ifc_checker` | MIT (1 069 B, `f679d81d0619`) | Motor de reglas por plugins, si el alcance incluye validar el modelo del edificio |
+| Modelo propio (a escribir) | de Globant | Las tres entidades que **ninguna plataforma abierta tiene** |
+
+**El cableado, concreto.** Extender Odoo con tres modelos nuevos:
+
+```
+obligacion
+  jurisdiccion (ISO 3166-2)   norma_citada ("NFTC 203 tabla 2.4.1", "NFPA 25", "ERP type O")
+  alcance (tipo de instalacion)  periodicidad (meses)  umbral_aplicabilidad (altura/plantas/m2/camas)
+  emisor_esperado (bomberos | comision_seguridad | proteccion_civil | organismo_acreditado)
+
+certificado
+  obligacion_id  equipment_id  emisor  fecha_emision  fecha_vencimiento
+  documento (adjunto)  estado (vigente | vencido | en_tramite | no_aplica)
+
+veredicto   # TRES valores, no dos
+  conforme | no_conforme | NO_EVALUABLE
+```
+
+**El detalle que decide la receta:** el tercer valor del veredicto. `Batool-Jaber/ifc-compliance-checker`
+lo acierta (`PASS` / `FAIL` / `CANNOT_BE_EVALUATED`) y `mrfu7777/...` lo lleva más lejos: **si no
+puede evaluar, rotula la salida «checklist por información insuficiente», nunca «conforme»**. Un
+sistema de cumplimiento que sólo tiene conforme/no-conforme **miente por omisión** cada vez que le
+falta un dato, y en este plano falta un dato casi siempre (§187: el formato del certificado no es
+público, así que el vencimiento se teclea a mano).
+
+**Lo que la receta NO puede hacer, y hay que decirlo al cliente en la primera reunión:** no puede
+**validar** el certificado contra el emisor. No hay API, no hay esquema, no hay registro consultable
+en ninguna de las cuatro regiones. El sistema gestiona **la evidencia y el plazo**, no la
+autenticidad.
+
+⚠️ **Licencia del esqueleto:** un módulo Odoo es derivado y hereda **LGPL-3.0**. Si el cliente exige
+código propietario, el esqueleto no es Odoo: es `ifc_checker` (MIT) más modelo propio.
+
+## Receta 106 — Revisor geométrico de evacuación sobre IFC, con trazabilidad de cláusula
+
+**El trabajo.** Dado el modelo IFC de un hotel (nuevo o en reforma), decir si las distancias de
+recorrido, los anchos de salida y la cobertura de detección cumplen la norma aplicable, **citando la
+cláusula y mostrando la evidencia**.
+
+**Las piezas, con la decisión de licencia explícita:**
+
+| Pieza | Licencia | Rol | Decisión |
+|---|---|---|---|
+| `IfcOpenShell/IfcOpenShell` | **LGPL-3.0** (`COPYING`, 32 473 B) | Leer y recorrer el IFC | **enlazar, no derivar** |
+| `IfcOpenShell/voxelization_toolkit` | **MIT** (1 087 B, `165b16f08276`) | **Distancia de evacuación por vóxeles** — el cálculo central | usar; ⚠️ **sin push desde 2025-04-02, asumir mantenimiento propio** |
+| `MariaLysiukq/ifc_checker` | **MIT** (1 069 B) | Armazón de reglas por plugins + validación de salud del modelo | usar como host de las reglas |
+| `opensourceBIM/BIMserver` | **AGPL-3.0** | servidor de modelos | **NO usar** si el entregable se expone como servicio |
+
+**El cableado.**
+
+1. `ifc_checker` valida primero la **salud** del modelo. Un chequeo normativo sobre un IFC
+   incompleto produce «conforme» falso: si faltan `IfcDoor` o los espacios no están cerrados, el
+   resultado correcto es **NO_EVALUABLE**, no «cumple».
+2. `voxelization_toolkit` voxeliza y calcula **distancia de recorrido real** desde cada punto
+   ocupable hasta la salida más próxima — no distancia en línea recta, que es el error habitual.
+3. Las reglas entran como **plugins de `ifc_checker`**, una por cláusula, cada una devolviendo
+   `{veredicto, clausula_citada, valor_medido, valor_exigido, evidencia}`.
+4. El reporte sale en **BCF** (`ifc_checker` ya lo genera) para que el arquitecto lo abra en su
+   propia herramienta.
+
+**De dónde salen los números de las reglas.** Esta es la parte honesta de la receta:
+`pefp96-web/fire-safety-tools` ya codificó los del NFTC coreano y `mrfu7777/...` los del
+GB 55037-2022 chino — y **ninguno de los dos se puede usar** (sin licencia y todos los derechos
+reservados, respectivamente). Sirven como **especificación legible de qué hay que implementar**, y
+la implementación debe ser **clean-room**: leer la norma, no copiar el código. Las cifras citables
+del repo coreano (pulsador ≤ 25 m, extintor ≤ 20 m de marcha, unidades de capacidad ×2 en
+construcción resistente al fuego, superficie por detector según altura de montaje) **remiten a tablas
+del NFTC**, que es la fuente a implementar.
+
+## Receta 107 — Legionela: convertir dos papers en un plan de seguridad del agua
+
+**El trabajo.** La Directiva (UE) 2020/2184 fija un valor paramétrico de *Legionella*
+**< 1 000 UFC/l** en sistemas de distribución domiciliaria y mete a los hoteles en *priority
+premises*; en el Reino Unido el ACOP L8 / HSG274 exige evaluación por **persona competente**,
+**esquema escrito**, responsable designado y registros. Un grupo hotelero necesita el plan, el
+muestreo y la bitácora.
+
+**Lo que hay abierto, medido:** **nada operativo.** Dos repos de código **R** de sendos papers, los
+dos **sin licencia**:
+
+| Repo | Licencia | Push | Qué es |
+|---|---|---|---|
+| [`EawagPHH/QMRA_Legionella`](https://github.com/EawagPHH/QMRA_Legionella) | **Sin licencia** | 2025-11-19 | QMRA de *L. pneumophila* en duchas públicas suizas; genera mapas de riesgo para agua fría y caliente |
+| [`awilson12/legionella_models`](https://github.com/awilson12/legionella_models) | **Sin licencia** | **2022-07-05** | Compara dos modelos de exposición en ducha (Schoen & Ashbolt 2011 y otro) y relaciona el monitoreo con riesgo de infección |
+
+Todo lo operativo es **SaaS propietario** (TEAMS, LegionellaDossier, L8MS WebRAS).
+
+**La receta, por tanto, es de método y no de código.** Los dos papers aportan **la función que falta**:
+traducir un resultado de laboratorio (UFC/l en un punto de uso) a **riesgo estimado**, que es
+exactamente lo que un umbral binario de 1 000 UFC/l no dice. El cableado:
+
+1. **Inventario de puntos de uso** sobre la Receta 105 (`maintenance.equipment`: ducha, grifo,
+   torre de refrigeración, spa, fuente — todo lo que aerosoliza).
+2. **Esquema escrito y responsable designado** como campos obligatorios de la obligación: el ACOP L8
+   los exige **nominalmente**, así que son datos, no documentos adjuntos.
+3. **Bitácora de monitoreo** (temperatura, muestreo, remediación) con retención **≥ 5 años**.
+4. **Capa de riesgo**: reimplementar el modelo de exposición **desde el paper** (no desde el código
+   sin licencia) para ordenar los puntos de uso por riesgo y no por orden alfabético.
+
+⚠️ **Dos cautelas que hay que decir:** (a) el intervalo de revisión de la evaluación en el Reino
+Unido **está en disputa entre fuentes** (una dice «sin intervalo fijo, cuando deje de ser válida»,
+otra «mínimo cada 2 años») — hay que resolverlo contra el texto del HSE antes de cablear un plazo;
+(b) los umbrales de temperatura que suelen citarse (frío < 20 °C, caliente > 50 °C) vienen de fuente
+**secundaria**, no del texto de la Directiva.
+
+## Patrón 40 — «El Estado emite y no publica formato»: qué se puede construir cuando el artefacto es un papel
+
+**Cuándo aplica.** El deber del cliente se acredita con un documento que **sólo una autoridad puede
+emitir**, y esa autoridad **no publica un esquema legible por máquina**. Medido en las cuatro
+regiones de este plano: certificado de conformidad contra incendios, visto bueno de protección civil,
+constancia de seguridad estructural, fire NOC, informe aprobado por bomberos.
+
+**Qué NO se puede prometer, nunca:**
+
+- **Validar** el certificado contra el emisor. No hay API ni registro consultable.
+- **Generar** el certificado. El obligado no lo emite.
+- **Interoperar** entre jurisdicciones por formato. No hay formato.
+
+**Qué sí, y es un producto defendible:**
+
+| Capa | Qué hace | Por qué es defendible |
+|---|---|---|
+| **Calendario de vencimientos** | plazo por obligación × propiedad × instalación | es el dolor real: lo que cierra un hotel es el **vencimiento**, no el incumplimiento técnico |
+| **Evidencia** | el documento, versionado, con quién lo subió y cuándo | sobrevive a una inspección; las carpetas compartidas no |
+| **Aritmética previa** | los números que la norma sí publica (distancias, superficies, unidades) | el certificado no tiene formato, **la tabla de la norma sí** |
+| **Veredicto de tres valores** | conforme / no conforme / **no evaluable** | el honesto; ver Receta 105 |
+
+**La regla comercial del patrón.** En los otros cuatro tipos de barrera hay un incumbente a
+desplazar (un tool bendecido por el regulador, una firma a honorario contingente). **Aquí no hay
+incumbente: hay un vacío de formato.** Eso significa que no se compite contra un precio — se compite
+contra **la carpeta compartida y el correo**, que es gratis y que funciona hasta el día de la
+inspección. **Por tanto el argumento de venta no es ahorro: es la fecha.** Turquía puso una
+(2026-05-31) y venció; la Directiva de agua puso otra (2026-01-12) y venció. Un plano cuyo artefacto
+no tiene formato se vende **por el plazo**, no por la eficiencia.
+
+**Predicción que este patrón arriesga** (§195): el primer esquema abierto de certificado aparecerá
+donde el Estado **ya digitalizó la emisión** (portales de fire NOC estatales en India, trámites del
+소방시설법 coreano) y no donde el certificado es un papel firmado por una comisión (Francia, México).
+Si sale de Francia o México primero, el patrón está mal fundado.

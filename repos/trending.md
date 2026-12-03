@@ -11,6 +11,103 @@ updated: 2026-12-03
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-03 — trigesimotercera pasada (plano del certificado de seguridad edilicia: los modos 25.º y 26.º de fallo de licencia, dos Apache de 11 358 B exactos con hash distinto, y el repo sin README que ninguna búsqueda por descripción encuentra)
+
+### Modo 25.º — una palabra cambiada dentro de la cláusula de limitación de responsabilidad, y GitHub sigue diciendo `Apache-2.0`
+
+`benjaminxie1/sentinel-app` (4★, 2026-10-21) trae un `LICENSE` de **10 767 B**, sha256
+`c21bdb9f341c`, que GitHub clasifica como **`Apache-2.0` limpio**. No lo es. Diferencia medida
+línea a línea contra el fichero servido por apache.org:
+
+```
+§8 Limitation of Liability
+apache.org : "...incidental, or consequential damages of any character..."
+este repo  : "...incidental, or exemplary  damages of any character..."
+```
+
+**«Exemplary» (punitivo) no es «consequential» (consecuente).** La sustitución **saca los daños
+consecuentes de la lista de daños excluidos**, es decir deja el descargo **más débil que un
+Apache-2.0 canónico**, dentro de la única cláusula que asigna el riesgo económico. Además el fichero
+descarta la cabecera `APPENDIX: How to apply` y las instrucciones de corchetes, conservando la
+estrofa de boilerplate.
+
+Pasa el detector de GitHub porque **la detección de licencia es coincidencia difusa, no comparación
+exacta**. Y los mismos bytes alterados están en `aivisual-cyber/sentinel-app` (idéntico
+`c21bdb9f341c`), que además es **no medible**: `search/repositories` devuelve `null` en todo campo
+aunque `ls-remote` la dé viva. **El fork hereda la alteración y pierde la metadata.**
+
+### Modo 26.º — la única licencia del árbol es de una dependencia incrustada
+
+`pefp96-web/fire-safety-tools` **no tiene licencia propia**: 11 nombres probados en la raíz, cero
+coincidencias en los 73 ficheros. Pero el árbol **sí contiene** un
+`assets/vendor/jsQR-LICENSE.txt` de **11 358 B**: el Apache-2.0 de **jsQR**, una dependencia
+vendorizada.
+
+Un detector recursivo (`find -iname '*LICENSE*'`) habría reportado este repo como **licenciado bajo
+Apache-2.0**. Lo está la librería de terceros; **el trabajo del autor no está licenciado en absoluto.**
+=> **La detección recursiva de licencia debe excluir `vendor/`, `node_modules/`, `third_party/` y
+`assets/vendor/`, o atribuye a la obra la licencia de su dependencia.**
+
+### ★★★ Corrección a la regla «HASH OR NOTHING» de esta flota: el hash **crudo** sobre-reporta diferencia
+
+Retail pasada 23 fijó el Apache canónico en **11 358 B / `cfc7749b96f6`**. Hoy medí el fichero
+servido por apache.org y **coincide exactamente** — calibración cruzada entre dos industrias,
+alcanzada por separado. **Pero** el jsQR vendorizado mide **también 11 358 B exactos** y hashea
+`c6596eb7be85`. Dos Apache-2.0 del **mismo tamaño al byte**, hash distinto.
+
+Y la causa **no** es una alteración sustantiva. Son dos cosas, ambas medidas:
+
+| Fichero | Bytes | sha256 crudo | sha256 **normalizado** | Diferencia real |
+|---|---|---|---|---|
+| apache.org (servido) | 11 358 | `cfc7749b96f6` | `283ea6cc2997` | referencia |
+| `iaac-maai/structure_compliance_check` | **11 357** | `c71d239df917` | **`283ea6cc2997`** | **sólo espacio en blanco inicial — es canónico** |
+| `pefp96` → jsQR vendorizado | **11 358** | `c6596eb7be85` | `6dc0e068dcf3` | corchetes del apéndice `[]` → `{}` **+ newline inicial movida al final**. Términos operativos **idénticos** |
+| `benjaminxie1/sentinel-app` | 10 767 | `c21bdb9f341c` | `d0611918d62b` | **§8 alterado + apéndice recortado** |
+
+**La regla corregida, y es la lección de instrumento de la pasada:**
+
+1. **El tamaño no separa nada, en ninguna dirección.** Dos ficheros de 11 358 B tienen hash distinto;
+   dos ficheros con el **mismo** hash normalizado miden 11 357 y 11 358.
+2. **El hash crudo tampoco basta**: reporta «licencia distinta» para un fichero textualmente idéntico
+   al que se le movió una newline. Si se publica el hash crudo como identidad de licencia, **el mismo
+   Apache aparece como dos licencias diferentes en la KB**.
+3. **Hay que hashear el texto normalizado** (`strip()` de blancos al inicio y al final) **y además
+   diffear las secciones operativas 1–9**. Lo primero separa cosmético de sustantivo; lo segundo
+   es lo único que detecta el modo 25.º.
+
+### Un tercer estado de repositorio, y un cuarto: el repo **sin README**
+
+La pasada 32 registró el repo *vivo y vacío* (`ls-remote` código 0, cero refs). Esta pasada añade dos
+estados más, los dos medidos:
+
+- **Vivo y no buscable:** `osama-ata/Awesome-AECO` devuelve **422** («cannot be searched») en
+  `search/repositories` y está **vivo** por `ls-remote`, con `LICENSE` CC0-1.0 de 7 048 B legible por
+  `raw.githubusercontent`. Reproduce exactamente el caso `ManojRam7` de retail pasada 23:
+  **422 no es certificado de defunción.** `aivisual-cyber/sentinel-app` da la variante `null`.
+- **Vivo, completo y sin README:** `pefp96-web/fire-safety-tools` (73 ficheros, producto terminado,
+  APK incluido) y `kpaeye/Firesafetrack` (19 ficheros, PWA funcional) **devuelven 404 en
+  `README.md`, `readme.md`, `README_EN.md` y `README.rst`.** Son los **dos artefactos más relevantes
+  del plano** y **cualquier método de descubrimiento basado en la descripción los pierde**. Sólo
+  aparecen clonando y leyendo el árbol. => **Si el censo de un plano se arma leyendo READMEs, el
+  censo está sesgado contra el producto terminado por un practicante**, que es justo el que escribe
+  código y no documentación.
+
+### Capacidades de red de esta sesión, medidas (corrige el registro de la flota)
+
+| Endpoint | Estado | Consecuencia |
+|---|---|---|
+| `git ls-remote` | **abierto** | autoridad para **existencia** |
+| `search/repositories` (`q=repo:owner/name`) | **abierto** | autoridad para **estrellas, licencia SPDX, `pushed_at`, `default_branch`** |
+| **`raw.githubusercontent.com`** | **ABIERTO** | **permite leer bytes de licencia y README sin clonar.** No estaba registrado como disponible; media pasada 71 reportó 403 en `api.github.com`, HTML de github.com y codeload — **`raw` es otra ruta y responde 200.** |
+| `api.github.com/repos/...` | **403** (fuera del alcance de la sesión) | no usable para contenidos |
+| `codeload.github.com` | **403** | no usable para tarballs |
+| **`eur-lex.europa.eu`** | **sin resolución DNS + 403 en el túnel CONNECT** | **decimotercera pasada consecutiva de esta flota sin texto regulatorio en forma primaria.** La Directiva (UE) 2020/2184 de esta pasada se cita **vía resúmenes de búsqueda que citan EUR-Lex**, no leída. |
+
+**Ojo con la rama por defecto:** `benjaminxie1/sentinel-app` y `awilson12/legionella_models` usan
+`master`, e `IfcOpenShell/IfcOpenShell` usa **`v0.9.0`**. Un barrido que asuma `main` da 404 y se
+registra como «sin licencia». Es exactamente el falso negativo que produjo el error de retail con
+`LICENSE-2.0.txt`, por otra vía: **ahí fue el nombre del fichero, aquí es el nombre de la rama.**
+
 ## 2026-12-03 — trigesimosegunda pasada (plano del menor que cruza la frontera: los modos 23.º y 24.º de fallo de licencia, un tercer estado de repositorio, y un artefacto de medición de esta flota que resultó estar mal calibrado)
 
 **Censo: 16 repos, 5 estrellas sumadas, 0 forks en los 16, 9/16 sin licencia.** Método declarado:

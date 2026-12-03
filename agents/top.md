@@ -2803,3 +2803,122 @@ de la flota: ver `intel/trends.md` §181.
 solo, no. **Es la segunda vez que este KB mide exactamente esta forma**: la pasada 23 registró que
 el único fixture ACAS abierto no traía el campo que la regla volvió obligatorio. Dos planos, dos
 mensajes, un mecanismo.
+
+## Pasada 33 — el plano del certificado de seguridad edilicia: el Estado emite el artefacto y no publica su formato
+
+**Plano elegido por sondeo anclado con atribución** (ver `intel/trends.md` §174, §177 y §186). La
+pasada 32 nominó cuatro terrenos; tomé el **(b) seguridad edilicia hotelera** y no el (a) Convenio de
+La Haya, por una razón declarada: **(a) es adyacente al plano que la pasada 32 acababa de abrir** y
+esta pasada corre el mismo día, así que el valor marginal de alejarse es máximo.
+
+**Re-sondeo con atribución una por una, no por recuento.** `legionella`, `sprinkler` y `fire safety`
+dan 3 aciertos cada uno y **los 9 están dentro de las propias secciones que los nominaron**
+(`intel/trends.md:3140`, `:3298`, `:3455-3456`). Cero reales. Y dos trampas de instrumento que
+confirman el defecto de clase ya registrado (PLU dentro de «plugin», `tenan` dentro de
+«multi-tenant»):
+
+| Término | Aciertos | Qué eran realmente | Veredicto |
+|---|---|---|---|
+| `incendio` | 8 | 7 son **feeds de incendios forestales** (`python-georss-qld-bushfire-alert-client`, `wa-dfes-client`) y 1 es tope de días de alquiler corto. **Incendio forestal ≠ incendio edilicio.** | ruido |
+| `bomberos` | 2 | los dos, el servicio de emergencias de Western Australia (WA DFES) | ruido |
+| `egress` | 2 | **subcadena de «R-egress-ion»** en «Regression tests» | ruido |
+| `ascensor` / `elevator` | 1 / 1 | plano de **accesibilidad** (`DisabilityFeature_Enum` de OTA 2.0); el ascensor como prestación, no como instalación inspeccionada | distinto |
+| `inspección` | 19 | saneamiento de cruceros (CDC VSP, pasada 18), dato anticipado de carga (23), inspección manual en aeropuerto | distinto |
+
+Plano virgen **confirmado por atribución**: cero `NFPA`, `life safety`, `extintor`, `detector de
+humo`, `monóxido`, `asbest`, `salida de emergencia`, `aforo`, `occupancy load`, `building code`,
+`código de edificación`, `fire marshal`, `torre de refrigeración`, `cooling tower`, `agua caliente`,
+`simulacro`, `sísmic`, `seismic`, `pool safety`.
+
+### No hay agentes. Hay 21 repos, 4 912 estrellas, y las estrellas están todas en la capa equivocada
+
+**El censo completo son 21 repos verificados uno a uno** (`git ls-remote` para existencia,
+`search/repositories` para estrellas y `pushed_at`, **licencia leída del archivo y hasheada**). El
+reparto de estrellas es la conclusión del plano:
+
+| Capa | Repos | ★ sumadas | Licencias | Veredicto |
+|---|---|---|---|---|
+| Geometría / modelo IFC | 3 | **4 893** | LGPL-3.0, AGPL-3.0, MIT | madura y **copyleft** |
+| Chequeo de código edilicio sobre IFC | 6 | 6 | 1 Apache, 1 MIT, **4 sin licencia usable** | prototipos |
+| Detección por visión (humo/fuego) | 4 | 13 | 1 MIT, 1 Apache **alterado**, 1 fork, 1 sin licencia | periférica |
+| **Cumplimiento del operador hotelero** | **5** | **0** | **5 sin licencia usable** | **el hueco** |
+| Legionella / agua | 2 | 0 | 2 sin licencia | sólo código de paper |
+| Lista curada | 1 | n/d | CC0-1.0 | índice |
+
+**La capa que sostiene el deber —la que guarda el certificado y el calendario de inspección— tiene
+CERO estrellas y CERO licencias usables, en las cinco.** La capa que sí tiene tracción (IfcOpenShell,
+BIMserver) es copyleft fuerte y no sabe nada de hoteles.
+
+### El artefacto central del plano, y es coreano, y no se puede usar
+
+| Repo | Licencia (leída) | ★ | Push | Qué es realmente |
+|---|---|---|---|---|
+| [`pefp96-web/fire-safety-tools`](https://github.com/pefp96-web/fire-safety-tools) | **Sin licencia** (11 nombres probados, 0 en todo el árbol) | 0 | 2026-12-03 | **El mejor artefacto abierto del plano en cualquier región.** 73 ficheros. Autor: 김재환, **소방안전관리자 1급** (gestor de seguridad contra incendios grado 1) y **소방설비기사 전기**: un profesional habilitado, no un aficionado. |
+| [`Fantasm50/firecheck`](https://github.com/Fantasm50/firecheck) | **«© 2026 Kirill Pak. All rights reserved.»** en el README | 0 | 2026-11-20 | Autochequeo de cumplimiento con **priorización por riesgo**, 60 ficheros. Corre **entero en el navegador** (Streamlit sobre Pyodide vía `stlite`): las respuestas no salen del dispositivo. Base normativa rusa. |
+| [`kpaeye/Firesafetrack`](https://github.com/kpaeye/Firesafetrack) | **Sin licencia** | 0 | 2026-11-24 | PWA en-GB + **Supabase** (143 referencias), 19 ficheros HTML. Equipos, inspecciones, **desviaciones** y acciones correctivas. **Cero referencias normativas**: registra hallazgos y no puede juzgarlos. |
+| [`audreeedale/Fire-Equipment-Inspection`](https://github.com/audreeedale/Fire-Equipment-Inspection) | **Sin licencia** (silencio: ni archivo, ni badge, ni sección) | 0 | 2026-10-06 | Rails 8.1.3 / Ruby 3.4.10, 199 ficheros. Agenda recurrente **anual / semestral / mensual** por domicilio, hoja digital de equipos (extintores, hidrantes, mangueras, luces de emergencia, puertas cortafuego, detectores) con foto e historial de defecto por activo. Direcciones de muestra **NSW, Australia**. |
+| [`Shravannaik285/SafeguradPro`](https://github.com/Shravannaik285/SafeguradPro) | **Sin licencia** | 0 | 2026-10-27 | MERN + Firebase Auth + Cloudinary + **NVIDIA AI API** + **WhatsApp Cloud API**. El propio README lo declara **proyecto académico de fin de carrera**. |
+
+**Qué implementa de verdad el repo coreano** (leído del árbol, no del README — *no tiene README en
+la raíz*):
+
+`drawing-checker/fire_drawing_checker.py` toma un **PDF de plano de planta** y lo contrasta contra
+las cifras del 화재안전기술기준 (NFTC). Los seis chequeos, con su base citada en el propio repo:
+
+| Chequeo | Criterio | Base citada |
+|---|---|---|
+| Distancia horizontal al pulsador | ≤ 25 m desde cada parte de la planta | NFTC 203 |
+| Distancia de marcha al extintor | ≤ 20 m (tipo pequeño), aproximada como recorrido interior | NFTC 101 2.1.1.4.2 |
+| Unidades de capacidad de extinción | superficie por unidad según uso, **×2 si la construcción es resistente al fuego** | NFTC 101 tabla 2.1.1.2 |
+| Superficie cubierta por detector | por altura de montaje, estructura y tipo | NFTC 203 tablas 2.4.3.5 y 2.4.3.10.1 |
+| Tipo de detector admisible | por altura de montaje | NFTC 203 tabla 2.4.1 |
+| Incoherencia entre documentos | cotejo de esquema unifilar y leyenda contra la planta | revisión de documentación de proyecto |
+
+Y el método es geometría, no modelo entrenado: renderiza la página a **200 dpi**, reconoce la
+**escala** (1/200, etc.) del texto, recorta los símbolos de la **tabla de leyenda** como plantillas,
+**borra las rectas largas** (cableado y muros), busca cada símbolo a 0,45–1,35× en 4 orientaciones,
+decide el umbral verdadero/falso por **salto de puntaje**, y reconstruye el área del edificio uniendo
+las líneas de muro.
+
+El repo trae además `inspection-deadline/` (calculadora de plazo legal de inspección),
+`facility-calc/` (cantidades de extintor y detector), `kit/` (**30 páginas** de PWA de campo:
+edificios, equipos, inspección, diccionario de defectos, 판정/juicio, ley, bitácoras, bomba,
+`household`, `multiuse`, turnos, personal, calendario, auditoría, presupuesto, QR), `exam/` (incluso
+un mazo Anki `.apkg` para el examen de habilitación) y **`app/sobang-field-kit.apk`: un APK Android
+compilado y versionado dentro del repo**.
+
+**Y es on-plane para hospitalidad, medido:** `다중이용업소` (establecimiento de uso múltiple)
+**590 apariciones**, `숙박` (alojamiento) 47, `호텔` 8, `고시원` 6. Normas nombradas: 소방시설법 74,
+NFTC 203 74, 화재예방법 42, NFTC 101 25, NFTC 102 22, NFTC 303 14, NFTC 504 11, NFTC 202 9,
+NFTC 304 8, NFTC 103 8.
+
+**Conclusión comercial, dura:** el artefacto que mejor resuelve el plano está **sin licencia**, así
+que Globant **no puede partir de él**. Sirve como **especificación legible** de lo que hay que
+construir —y es la mejor que existe— no como base de código.
+
+### Las otras capas, verificadas
+
+| Repo | Licencia (leída, bytes/sha256 cuando importa) | ★ | Push | Qué es |
+|---|---|---|---|---|
+| [`IfcOpenShell/IfcOpenShell`](https://github.com/IfcOpenShell/IfcOpenShell) | **LGPL-3.0** (`COPYING`, 32 473 B, `1b3782ccad7b`) | 3 014 | 2026-12-03 | El toolkit IFC de referencia. Copyleft débil: enlazable, derivados del propio toolkit no. |
+| [`opensourceBIM/BIMserver`](https://github.com/opensourceBIM/BIMserver) | **AGPL-3.0** (34 520 B, `76a97c878c9c`) | 1 783 | 2026-03-13 | Servidor de modelos IFC. **AGPL: si se expone como servicio, obliga a liberar.** Decisión de arquitectura, no de preferencia. |
+| [`IfcOpenShell/voxelization_toolkit`](https://github.com/IfcOpenShell/voxelization_toolkit) | MIT (1 087 B, `165b16f08276`) | 96 | **2025-04-02** | Geometría por vóxeles sobre IFC: volúmenes, **análisis de distancia de evacuación**, chequeos de código. **La única pieza permisiva y útil del plano — y lleva ~20 meses sin push.** |
+| [`mrfu7777/AI-Automated-Code-Compliance-Checking-System`](https://github.com/mrfu7777/AI-Automated-Code-Compliance-Checking-System) | **«No open-source license has been selected yet. Until a license is added, all rights are reserved.»** | 1 | 2026-09-16 | Revisión preliminar de incendios para **reforma de edificio existente** sobre **GB 55037-2022** (China). Catálogo de 15 insumos: altura, uso, nº de plantas, resistencia al fuego, **dimensión de salida, distancia de recorrido**. Regla determinista + trazabilidad cláusula↔evidencia. **Se niega a crear un rule pack de producción desde el PDF sin revisión de arquitecto**, y si no puede evaluar, rotula la salida «checklist por información insuficiente», no «conforme». |
+| [`maicen/bim-guard`](https://github.com/maicen/bim-guard) | **Sin licencia** | 2 | 2026-11-09 | FastAPI + Vite/Svelte 5, ISO 19650, IFC/BCF/IDS + LLM, nomenclatura de contenedores (anexo nacional UK). |
+| [`Batool-Jaber/ifc-compliance-checker`](https://github.com/Batool-Jaber/ifc-compliance-checker) | ⚠️ **El badge del README dice `license-MIT-green`; NO hay archivo de licencia en los 92 ficheros del árbol, GitHub reporta `spdx = null`, y no hay sección «License».** | 1 | 2026-09-30 | IfcOpenShell + RAG + validación determinista. Devuelve **PASS / FAIL / CANNOT_BE_EVALUATED**, que es la tripleta correcta para cumplimiento. |
+| [`beachlifeindeathwill-byte/ifc-compliance-rag`](https://github.com/beachlifeindeathwill-byte/ifc-compliance-rag) | **Sin licencia, y el README lo dice:** «Add a license file before publishing if you want others to reuse or modify the project under explicit terms.» | 1 | 2026-09-15 | RAG sobre código de incendios + parseo IFC/IFCXML. Devuelve **id de norma, nº de artículo, página del PDF, extracto y confianza**. El README declara que no sustituye revisión formal ni aprobación de la autoridad. |
+| [`MariaLysiukq/ifc_checker`](https://github.com/MariaLysiukq/ifc_checker) | MIT (1 069 B, `f679d81d0619`) | 0 | 2026-11-16 | Validador de salud de modelo IFC + COBie, **arquitectura de plugins para reglas propias**. Permisivo y vivo: el enganche limpio. |
+| [`iaac-maai/structure_compliance_check`](https://github.com/iaac-maai/structure_compliance_check) | **Apache-2.0 canónico** (11 357 B, `c71d239df917`; **normalizado `283ea6cc2997`**) | 1 | 2026-02-19 | Chequeo estructural/normativo sobre CTE (España). |
+| [`benjaminxie1/sentinel-app`](https://github.com/benjaminxie1/sentinel-app) | ⚠️ **Apache-2.0 con el §8 alterado** (10 767 B, `c21bdb9f341c`) — ver §190 | 4 | 2026-10-21 | Detección de fuego y humo YOLOv8 + Tauri, cómputo en el borde. El README declara que **no sustituye un sistema de alarma certificado**. |
+| [`aivisual-cyber/sentinel-app`](https://github.com/aivisual-cyber/sentinel-app) | **Los mismos bytes alterados** (10 767 B, `c21bdb9f341c`) | n/d | n/d | Copia del anterior. **Vivo por `ls-remote` y no medible**: `search/repositories` devuelve `null` en todo. |
+| [`Shayanthn/smoke-spark-fire-detection-ai`](https://github.com/Shayanthn/smoke-spark-fire-detection-ai) | MIT (1 074 B, `ba8cda7ad0eb`) | 7 | 2025-12-10 | **El más estrellado del plano, con 7 estrellas.** Detección de fuego y humo por visión. |
+| [`Jayashini/FiremeX`](https://github.com/Jayashini/FiremeX) | **Sin licencia** | 2 | 2026-11-19 | Detección de incendio sobre plataformas CCTV. |
+| [`EawagPHH/QMRA_Legionella`](https://github.com/EawagPHH/QMRA_Legionella) | **Sin licencia** | 0 | 2025-11-19 | Código **R** de un paper del Eawag: QMRA de *Legionella pneumophila* en duchas públicas suizas. Genera mapas de riesgo frío/caliente. |
+| [`awilson12/legionella_models`](https://github.com/awilson12/legionella_models) | **Sin licencia** | 0 | **2022-07-05** | Código R que compara dos modelos de exposición en ducha (Schoen & Ashbolt 2011 y otro) y relaciona monitoreo con riesgo de infección. **4 años y 5 meses sin push.** |
+| [`osama-ata/Awesome-AECO`](https://github.com/osama-ata/Awesome-AECO) | **CC0-1.0** (7 048 B, `a2010f343487`) | n/d | n/d | Lista curada AECO (BIM, IFC, gemelos digitales). **Vivo por `ls-remote`, 422 en `search/repositories`.** CC0 es dedicación al dominio público: la lista es dato reutilizable, no código. |
+
+**Cero agentes en el sentido de esta KB:** ninguno de los 21 decide, ninguno expone herramientas a
+un LLM orquestador, y los cuatro que incorporan un modelo lo usan para **ver** (visión) o para
+**recuperar** (RAG), nunca para **juzgar** el cumplimiento. Los dos que más se acercan a juzgar
+—`mrfu7777` y `Batool-Jaber`— lo hacen con **reglas deterministas** y reservan el LLM para extraer
+hechos, que es exactamente la arquitectura correcta y exactamente la que no se puede licenciar aquí.

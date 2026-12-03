@@ -1629,3 +1629,47 @@ verificar repo por repo, no como dato.
 previo al viaje** (qué documentos exige cada país para este menor, este acompañante y esta ruta) y
 su verificación de completitud. No la emisión, que es estatal; no la reserva, que está tras el PCC.
 Ver `compose/patterns.md`, Recetas 101-104.
+
+## Pasada 33 — plataformas sobre las que montar el certificado: el PMS abierto no modela la instalación, y el CMMS que la modela no es hotelero
+
+El plano de la seguridad edilicia necesita un sistema que sostenga **activo → plan de inspección →
+hallazgo → acción correctiva → certificado con vencimiento**. Medido: **ninguna plataforma vertical
+abierta de hospitalidad modela nada de eso**, y las que lo modelan no saben qué es un hotel.
+
+### Lo que hay, con su licencia y su límite
+
+| Plataforma | Licencia | Qué aporta al plano | Límite medido |
+|---|---|---|---|
+| **Odoo Community** — módulo `maintenance` | **LGPL-3.0** (el núcleo Community; **no es MIT**) | Equipo, solicitud de mantenimiento, plan preventivo y calendario recurrente. Es el esqueleto correcto. | **No modela obligación legal ni certificado con vencimiento.** Lo que falta se vende como add-on **propietario (OPL-1)**: `maintenance_inspection_forms` (8cells) hace inspección con plantilla reutilizable, bloquea la inspección cerrada contra edición y borrado, y escala al responsable si falla — **pagado y cerrado**; `cs_maintenance_inspections` añade calibración y reporte para auditoría, también de pago. **El patrón de retail se repite exacto: la capacidad de cumplimiento existe sólo como add-on pagado de terceros.** |
+| **ERPNext** — `Maintenance Schedule` / `Maintenance Visit` | **GPL-3.0** | Doctypes de plan y visita de mantenimiento. | **Hueco declarado de mi cobertura, no ausencia en el producto:** no verifiqué de primera mano si modela certificado ni vencimiento normativo. Una pasada futura debe leer los doctypes. |
+| `kpaeye/Firesafetrack` | **Sin licencia** | El modelo de datos **más cercano al plano** que existe abierto: equipos, tipos de equipo, ubicaciones, inspecciones, **desviaciones**, acciones correctivas, reportes. PWA offline + Supabase. | Sin licencia → inusable. Y **cero referencias normativas**: registra la desviación y no puede decidir si incumple. |
+| `audreeedale/Fire-Equipment-Inspection` | **Sin licencia** | Agenda recurrente **anual/semestral/mensual** por domicilio y cliente, con historial de defecto **por activo** y foto. Rails 8.1.3. | Sin licencia. Su propio README lo declara «early draft, set up for local development only». Sesgado a NSW (Australia). |
+| `pefp96-web/fire-safety-tools` (`kit/`) | **Sin licencia** | 30 páginas de PWA de campo con **diccionario de defectos** y pantalla de **판정 (juicio)**: es el único abierto que llega a emitir un veredicto. | Sin licencia, y la base normativa es sólo coreana. |
+
+### Lo que ninguna plataforma hotelera abierta hace
+
+Verificado contra las plataformas que esta KB ya tiene registradas en este mismo fichero: **ningún
+PMS abierto modela la instalación de protección contra incendios como activo con régimen de
+inspección.** Un PMS abierto modela habitación, tarifa, reserva, huésped y folio. La instalación
+—rociador, detector, pulsador, puerta cortafuego, bomba, torre de refrigeración— **no existe como
+entidad en ninguno.**
+
+Esto es consistente con el resultado de la pasada 32 (ninguna plataforma PMS abierta modela huésped
+menor con adulto responsable) y apunta a la misma causa estructural: **el PMS abierto modela el
+ingreso, no el deber.**
+
+### La recomendación, y es de construcción, no de adopción
+
+No hay nada que adoptar. La ruta defendible es **Odoo Community `maintenance` (LGPL-3.0) como
+esqueleto de activo y plan**, extendido con un módulo propio que aporte las tres entidades que
+ninguna plataforma abierta tiene:
+
+1. **Obligación** (jurisdicción, norma citada, alcance, periodicidad, umbral de aplicabilidad).
+2. **Certificado** (emisor, fecha de emisión, **vencimiento**, documento adjunto, estado).
+3. **Veredicto** con tres valores, no dos: **conforme / no conforme / no evaluable** — la tripleta que
+   `Batool-Jaber/ifc-compliance-checker` acierta (`PASS` / `FAIL` / `CANNOT_BE_EVALUATED`) y que
+   `kpaeye/Firesafetrack` no tiene, que es precisamente por lo que no puede juzgar.
+
+⚠️ **Cautela de licencia sobre el esqueleto:** Odoo Community es **LGPL-3.0**, no MIT. Un módulo
+Odoo es un derivado y hereda. Para un cliente que exija código propietario, el esqueleto correcto no
+es Odoo sino `ifc_checker` (MIT) más un modelo de datos propio.

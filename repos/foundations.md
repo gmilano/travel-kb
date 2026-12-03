@@ -3133,3 +3133,47 @@ sola línea de código abierto.** El plano confirma la regla de datos públicos 
 vía contraria: aquí el dato **sí** se produce en volumen (163 autorizaciones en un mes sólo en las
 notarías del Distrito Federal brasileño, junio de 2026), pero **no se publica y la emisión es un
 monopolio**, así que no hay nada que envolver.
+
+## Pasada 33 — capa fundacional del certificado de seguridad edilicia: la geometría existe y es copyleft; el certificado no tiene formato
+
+El plano de la seguridad edilicia en el alojamiento (incendio, agua/legionela, estructura) tiene una
+capa fundacional **real y madura**, y está entera en el mundo AECO/BIM, no en travel. El problema no
+es que falte base: es que **la base es copyleft fuerte y no sabe qué es un hotel**, y que el artefacto
+que el deber exige —el certificado— **no tiene esquema abierto en ninguna región medida**.
+
+### La base utilizable, con la licencia leída del archivo
+
+| Repo | Licencia (archivo leído) | ★ | Push | Para qué sirve aquí |
+|---|---|---|---|---|
+| [`IfcOpenShell/IfcOpenShell`](https://github.com/IfcOpenShell/IfcOpenShell) | **LGPL-3.0** (`COPYING`, 32 473 B, `1b3782ccad7b`) | 3 014 | 2026-12-03 | Leer, escribir y recorrer IFC. Es la base de hecho. **LGPL: enlazar está bien; un derivado del toolkit obliga.** Rama por defecto `v0.9.0`, no `main`. |
+| [`IfcOpenShell/voxelization_toolkit`](https://github.com/IfcOpenShell/voxelization_toolkit) | MIT (1 087 B, `165b16f08276`) | 96 | **2025-04-02** | **La pieza clave y la más frágil**: vóxeles sobre IFC con **análisis de distancia de evacuación** — justo la aritmética que pide NFPA 101 cap. 28, el NFTC 203 coreano y el GB 55037-2022 chino. MIT, reutilizable sin condiciones, y **~20 meses sin push**. Riesgo de mantenimiento, no de licencia. |
+| [`opensourceBIM/BIMserver`](https://github.com/opensourceBIM/BIMserver) | **AGPL-3.0** (34 520 B, `76a97c878c9c`) | 1 783 | 2026-03-13 | Servidor de modelos. **Decisión de arquitectura: AGPL alcanza el uso en red**, así que exponerlo como SaaS a un cliente obliga a liberar el servicio. Para un encargo cerrado, descartar o aislar por proceso. |
+| [`MariaLysiukq/ifc_checker`](https://github.com/MariaLysiukq/ifc_checker) | MIT (1 069 B, `f679d81d0619`) | 0 | 2026-11-16 | Validador de salud IFC + COBie con **arquitectura de plugins para reglas**. Permisivo, vivo y pensado para que le cuelguen reglas: **el punto de enganche limpio de todo el plano.** |
+| [`iaac-maai/structure_compliance_check`](https://github.com/iaac-maai/structure_compliance_check) | **Apache-2.0 canónico** (11 357 B, `c71d239df917`; normalizado `283ea6cc2997`) | 1 | 2026-02-19 | Precedente de chequeo normativo sobre CTE español. Vale como **patrón de implementación**, no como motor. |
+| [`osama-ata/Awesome-AECO`](https://github.com/osama-ata/Awesome-AECO) | **CC0-1.0** (7 048 B, `a2010f343487`) | n/d | n/d | Índice curado de herramientas AECO. **CC0 = dominio público**, así que la lista se puede incorporar como dato. Vivo por `ls-remote`, **422 en `search/repositories`**. |
+
+### Lo que NO existe, medido y no supuesto
+
+Seis ausencias comprobadas con búsqueda dirigida, no inferidas del silencio:
+
+| Lo que haría falta | Estado medido |
+|---|---|
+| **Esquema abierto de certificado de seguridad contra incendios** | **No existe en ninguna de las cuatro regiones.** Ni una AHJ publica formato legible por máquina. El certificado es PDF o papel firmado. |
+| Base de datos de obligaciones por jurisdicción (plazo, alcance, umbral) | No existe. Lo más cercano es `pefp96-web/fire-safety-tools/inspection-deadline/` — **una sola jurisdicción (Corea) y sin licencia.** |
+| Modelo de datos de instalación inspeccionable | Sólo dentro de aplicaciones sin licencia (`audreeedale`, `kpaeye`). Ninguno extraíble. |
+| Herramienta operativa de plan de seguridad del agua / legionela | **Cero.** Lo único abierto es código R de dos papers (`EawagPHH/QMRA_Legionella`, `awilson12/legionella_models`), **ambos sin licencia**, uno con 4 años y 5 meses sin push. Busqué «water safety plan», «legionella risk assessment», «legionella management»: todo lo operativo es SaaS propietario (TEAMS, LegionellaDossier, L8MS WebRAS). |
+| Seguridad de piscina / ahogamiento | **Cero repos y cero búsqueda productiva.** Hueco declarado. |
+| Inspección de ascensor como instalación regulada | **Cero.** El único `elevator` de esta KB es `DisabilityFeature_Enum` de OTA 2.0, es decir el ascensor como **prestación de accesibilidad**, no como equipo con certificado periódico. |
+
+### La asimetría que define la capa
+
+La capa fundacional del plano está **invertida respecto del resto de esta KB**: en vuelo, pago o
+identidad, lo fundacional es permisivo y lo vertical es cerrado. Aquí **lo fundacional es copyleft
+(LGPL/AGPL, 4 797 de las 4 912 estrellas del plano) y lo vertical no tiene licencia en absoluto**.
+Las dos únicas piezas permisivas con utilidad real —`voxelization_toolkit` (MIT) y `ifc_checker`
+(MIT)— suman **96 estrellas** y una de las dos está estancada.
+
+**Consecuencia de arquitectura, concreta:** un encargo cerrado se construye sobre
+`voxelization_toolkit` + `ifc_checker` (ambos MIT), usa `IfcOpenShell` **enlazado** sin derivar de él
+(LGPL), y **no** usa `BIMserver` (AGPL alcanza el servicio). Toda la lógica normativa hay que
+escribirla de cero: no hay nada que heredar sin infringir.

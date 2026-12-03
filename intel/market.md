@@ -1736,6 +1736,46 @@ mano y vende por 24,95 CAD la visita.
 **Hueco declarado de esta pasada en la región:** no se investigaron las reglas de salida de menores
 de **México hacia EE. UU. por vía terrestre** ni los requisitos de **cruceros** desde puerto
 estadounidense (el formulario de Royal Caribbean apareció en las búsquedas y **no se leyó**).
+
+#### Añadido 2026-12-03 (pasada 33) — plano del certificado de seguridad edilicia: el deber es federal y no obliga; obliga el estado, y la oferta abierta es CERO
+
+**La estructura del deber, y es la que explica la ausencia de producto.** La norma federal es la
+**Hotel and Motel Fire Safety Act of 1990**, cuyas directrices (codificadas en **15 U.S.C. 2225**)
+piden **detector de humo cableado en cada habitación** y **rociadores automáticos** (NFPA 13 o 13R)
+en los establecimientos de alojamiento público, **con excepción de los edificios de 3 plantas o
+menos**. Pero son **directrices**: lo que vincula es el código adoptado por cada estado y las
+enmiendas locales. La palanca federal real es **la lista FEMA** de hoteles conformes, que condiciona
+el alojamiento con fondos federales — un mecanismo de **mercado**, no de sanción.
+
+**Lo que sí tiene fecha.** Florida exige rociadores en buena parte del alojamiento público de
+**3 plantas o más** (§ 509.215), y se espera que un ciclo de código con fecha **2026-12-31** mueva el
+estado a ediciones NFPA más nuevas. ⚠️ **A noviembre de 2026 las reglas de 9.ª edición del State
+Fire Marshal seguían en estado de PROPUESTA: no vender la adopción como hecha.**
+
+**La pila técnica que un operador norteamericano debe sostener en paralelo:** NFPA 25 (rociadores),
+NFPA 72 (alarma), NFPA 101 (medios de egreso e iluminación de emergencia; **cap. 28 para hoteles**),
+NFPA 10 (extintores). Intervalos citados por proveedores: comprobación semanal de manómetros, prueba
+trimestral de alarma de flujo, inspección anual completa, **inspección interna de tubería y prueba de
+flujo a los 5 años**.
+
+**El dato comercialmente más interesante de la región, y es [sin verificar]:** varias fuentes de
+proveedor coinciden en que **la infracción más citada en inspección de fire marshal es documental, no
+de equipo** — y dan retención esperada de **3 a 5 años**. Todas son fuentes comerciales, ninguna
+auditada. **Úsese para justificar que se mida la tasa documental del propio cliente, nunca como
+referencia citable.** Si es cierto, el producto que importa en EE. UU. no es el que inspecciona: es
+el que **archiva y vence** (Receta 105).
+
+**OFERTA ABIERTA MEDIDA: CERO REPOSITORIOS.** De los 21 repos verificados del plano, **ninguno** es de
+jurisdicción estadounidense o canadiense. Hay repos coreanos, rusos, chinos, españoles, australianos
+(NSW) y de Reino Unido, y **ni uno** que codifique NFPA. Es la región con el deber más documentado y
+**la única con oferta nula**. Dato duro, no impresión.
+
+**Oportunidad, concreta:** la aritmética de NFPA 101 cap. 28 (distancia de recorrido, ancho de
+egreso) es **exactamente** lo que `IfcOpenShell/voxelization_toolkit` (MIT, 96★) calcula sobre IFC, y
+**nadie la ha escrito para NFPA**. Lo que existe la escribió para NFTC (Corea) y GB 55037-2022
+(China), y ninguno de los dos se puede licenciar (ver `agents/top.md`, pasada 33). Es un hueco de
+implementación sobre una base permisiva y viva: el encargo más limpio de la región.
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -3221,6 +3261,53 @@ citadas funciona como **primario de segundo orden** (§175).
 **Hueco declarado:** no se midió ningún Estado miembro en particular (España, Francia, Italia,
 Polonia), ni Reino Unido, ni Turquía, ni Golfo. La afirmación «27 regímenes» descansa en la página
 agregadora de *Your Europe*, **no en 27 lecturas**.
+
+#### Añadido 2026-12-03 (pasada 33) — plano del certificado: la única región con DOS plazos ya VENCIDOS, y por eso la venta es de remediación, no de preparación
+
+**EMEA es la región donde este plano ya pasó de «prepararse» a «estar en falta».** Cuatro deberes
+fechados, dos de ellos con plazo **cumplido y vencido**:
+
+| Jurisdicción | Deber | Fecha | Estado |
+|---|---|---|---|
+| **Turquía** | Enmienda (enero 2026, Gaceta Oficial) al régimen de licencias de apertura: los establecimientos de alojamiento deben **demostrar conformidad con el Reglamento de Protección contra Incendios de Edificios mediante un informe aprobado por el cuerpo de bomberos**, o enfrentar **suspensión y luego cierre** | **plazo 2026-05-31** | ⚠️ **VENCIDO.** No pude confirmar cómo se ejecutó |
+| **UE (agua)** | **Directiva (UE) 2020/2184**, anexo I parte D: *Legionella* **< 1 000 UFC/l** en sistemas de distribución domiciliaria; los Estados miembros debían **comunicar los resultados de la evaluación de riesgo a la Comisión** | **plazo 2026-01-12** | ⚠️ **VENCIDO.** Hoteles dentro de *priority premises* |
+| **Francia** | Hoteles = **ERP tipo O**. Desde **2026-07-01** los hoteles de **5.ª categoría** deben además verificar sus instalaciones **al menos cada 3 años**. El dictamen final sigue en la comisión de seguridad, un organismo de inspección acreditado o un técnico competente | **vigente desde 2026-07-01** | nuevo, en curso |
+| **Rusia** | **Orden 525 del EMERCOM de 2026-07-14** introdujo una **lista de verificación oficial única** de inspección; el **Decreto 1479 de 2020-09-16** (Reglas del Régimen contra Incendios) **expira el 2026-12-31** | **expira en 28 días** | ⚠️ sucesor no identificado |
+
+**Reino Unido, agua:** no hay intervalo legal. El deber nace de la HSWA y COSHH, con **ACOP L8** y
+**HSG274** como código de práctica: evaluación por **persona competente** (el ACOP evita
+deliberadamente prescribir titulación), **esquema escrito**, responsable designado, registros
+—citados en ≥ 5 años— y revisión. ⚠️ **El intervalo de revisión está en disputa entre fuentes** (una:
+«sin intervalo fijo, cuando deje de ser válida»; otra: «mínimo cada 2 años»). **No citar ninguno como
+el correcto.**
+
+**El driver político de la región tiene nombre y cifra.** El incendio del hotel de **Kartalkaya**
+(enero 2025, **78 muertos**) produjo el reglamento turco. La investigación encontró lo que convierte
+esto en un mercado: **los hoteles estaban clasificados como «bajo riesgo» y por eso no tenían
+prioridad de inspección**; el hotel **no había sido inspeccionado desde 2021**; y los equipos de
+inspección **carecían de especialistas en seguridad contra incendios, ingenieros civiles o
+eléctricos**. ⚠️ **Las fuentes se contradicen**: el ministro declaró que el establecimiento pasó
+inspecciones en 2021 **y 2024** sin observaciones. Una comisión parlamentaria publicó informe en
+marzo de 2026 y **fue criticada**. También se cuestionó públicamente la certificación «Sustainable
+Tourism Program» del hotel — es decir, **el sello existía y no midió el riesgo**.
+
+**Oferta abierta de EMEA: es la región con más repos del plano y ninguno sirve.**
+`Fantasm50/firecheck` (Rusia) es el único que modela **priorización por riesgo** de violaciones —y
+dice «© 2026 Kirill Pak. All rights reserved.»—; `iaac-maai/structure_compliance_check` (España,
+**Apache-2.0 canónico**, 11 357 B / normalizado `283ea6cc2997`) y `MariaLysiukq/ifc_checker` (**MIT**)
+son permisivos y **no son de incendios**; `maicen/bim-guard` (ISO 19650, anexo nacional UK) y
+`beachlifeindeathwill-byte/ifc-compliance-rag` **no tienen licencia**.
+
+**Oportunidad, y es la más inmediata del plano en cualquier región:** dos plazos **ya vencidos** y uno
+que **expira en 28 días**. Eso no es una venta de preparación, es una de **remediación con fecha en la
+mano**: inventario de propiedades turcas sin informe aprobado, y de sistemas de agua sin evaluación
+documentada bajo la Directiva. El argumento es el plazo, no la eficiencia (ver Patrón 40).
+
+⚠️ **Límite de fuente, declarado:** **eur-lex.europa.eu no resuelve desde esta sesión** (sin DNS,
+403 en el túnel CONNECT). La Directiva 2020/2184 se cita **vía resúmenes que citan EUR-Lex**, no
+leída en primario. El reglamento turco y el ERP tipo O francés vienen de prensa y de una guía
+comercial francesa. La orden rusa se conoce **por el README de un repositorio**.
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -4560,6 +4647,75 @@ estatal, ni de credencial GDS.
 **Huecos declarados, y son grandes:** **no se confirmó ninguna norma oficial de China ni de India**
 sobre permiso de salida de menores; **Corea no se sondeó**; Japón se apoya en fuentes secundarias.
 La región queda cubierta por el lado del transportista y **abierta por el lado del Estado**.
+
+#### Añadido 2026-12-03 (pasada 33) — plano del certificado: la ÚNICA región donde el deber se mueve y el código que lo implementa ya existe (y no tiene licencia)
+
+**Corea es el mejor emparejamiento deber↔oferta que esta KB ha medido en cualquier plano.**
+
+**El deber se está moviendo, con hechos fechados.** Tras el incendio de un **hotel cápsula** en
+Sogong-dong (Seúl, **marzo de 2026**), con una **turista japonesa fallecida** y el edificio **sin
+rociadores** —no exigidos cuando se terminó—:
+
+- **Mediados de marzo de 2026:** el Ministerio del Interior y Seguridad y la Agencia Nacional de
+  Bomberos inspeccionaron **7 338 alojamientos de Seúl en cuatro días**.
+- **Mayo de 2026:** Seúl **propuso al gobierno central** clasificar estos alojamientos como
+  **`다중이용업소` (establecimiento de uso múltiple)**, lo que exigiría **rociadores
+  independientemente de la superficie**. ⚠️ **ES UNA PROPUESTA: no hallé confirmación de
+  promulgación. No venderla como ley.**
+- **Noviembre de 2026:** Seúl designó **27 emplazamientos** —hoteles cápsula incluidos— sin rociador
+  o con rociador simplificado como **objetivo prioritario de gestión**, con inspección in situ del
+  alcalde Oh Se-hoon.
+- **El denominador que define el mercado: más del 90 % de los alojamientos de Seúl no tiene
+  rociadores**, y muchas propiedades pequeñas **no están legalmente obligadas** a tenerlos.
+
+**Y el código ya existe, en coreano.** `pefp96-web/fire-safety-tools` (pusheado **hoy**) implementa
+los números del **NFTC 101 y 203** como chequeos geométricos sobre PDF de plano, trae calculadora de
+**plazo legal de inspección**, PWA de campo de 30 páginas y APK compilado — y menciona
+**`다중이용업소` 590 veces**, `숙박` 47, `호텔` 8, `고시원` 6. **Es exactamente la categoría que el
+regulador propone extender.** Normas nombradas en el árbol: 소방시설법 (74), 화재예방법 (42),
+NFTC 203 (74), NFTC 101 (25), NFTC 102 (22), NFTC 303 (14).
+
+⚠️ **Y no tiene licencia alguna** (11 nombres probados, 0 coincidencias en 73 ficheros; la única
+licencia del árbol es la de una dependencia vendorizada, jsQR). **Especificación legible, no base de
+código.**
+
+**India — 36 regímenes y el deber se endureció este año.** Los servicios de bomberos son **materia
+estatal**, así que el **fire NOC** se tramita y renueva por estado:
+
+- **Goa, enero de 2026:** se hizo **obligatorio** un NOC vigente de la Directorate of Fire and
+  Emergency Services **para casas de huéspedes y homestays**, y los documentos para registro nuevo de
+  hotel pasaron de **3 a 7**.
+- **Jammu, junio de 2026:** se dio a hospitales, hoteles y hospedajes **7 días** para presentar NOC.
+- ⚠️ **Los umbrales se contradicen entre fuentes** (Delhi > 12 m o 4 plantas; Rajastán desde 9 m o
+  500 m² por planta; Goa a cualquier tamaño; otra fuente «más de 20 habitaciones») **y también los
+  plazos de renovación** (3 años vs 1 año). **No citar un umbral único para India.**
+- ⚠️ **Una sola fuente de proveedor** afirma que el NBC 2016 fue reemplazado por **NBCS 2026** y que
+  una reforma ≥ 1 000 m² dispara los estándares vigentes. **Fuente de baja autoridad: no publicar
+  como hecho.**
+
+**Japón — el deber existe y el artefacto es por propiedad.** La Ley de Servicio contra Incendios se
+aplica por **cuerpos de bomberos locales**, de forma **independiente de la autoridad que registra el
+alojamiento**, y las solicitudes de licencia de ryokan requieren **visita de preinspección antes de
+emitir la licencia**. El artefacto observable son **avisos por propiedad**: HOTEL MYSTAYS publicó
+inspecciones de equipo contra incendios para Kanazawa Katamachi (**2026-07-15/16**), Nagoya Nishiki
+(**2026-07-31** y **2026-01-08**), Soga (**2026-05-22**) y Ueno East (**2026-05-12**), cubriendo
+megafonía, megafonía de emergencia y alarma, con **entrada a cada habitación en presencia de personal
+de recepción**. ⚠️ **Sin dato nacional agregado: la FDMA no fue leída. Hueco declarado.**
+
+**China:** **GB 55037-2022** está implementado en el catálogo de reglas de
+`mrfu7777/AI-Automated-Code-Compliance-Checking-System` (altura, uso, nº de plantas, resistencia al
+fuego, **dimensión de salida, distancia de recorrido**) — con **todos los derechos reservados**.
+
+**Australia:** `audreeedale/Fire-Equipment-Inspection` sembra direcciones **NSW**, y su agenda
+anual/semestral/mensual refleja práctica local. ⚠️ **NCC 2026 y clase 3 (alojamiento): buscado y no
+hallado; la ABCB no fue leída. Hueco declarado, no ausencia.**
+
+**Oportunidad, y es la de mayor valor del plano:** Corea tiene **el deber en movimiento**, **el
+denominador** (>90 % sin rociadores; 7 338 propiedades ya inspeccionadas en una sola ciudad) y **la
+aritmética ya escrita por un practicante habilitado** — sin licencia. Reimplementar esas tablas
+**clean-room** sobre `voxelization_toolkit` (MIT) y `ifc_checker` (MIT) es un encargo con demanda
+regulatoria fechada y especificación disponible. **No existe en ninguna otra región esa combinación.**
+
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -6076,6 +6232,55 @@ progenitores ⇒ juez de familia**— y Brasil pone por escrito el que todos int
 no sirve, hace falta tabelião**. Un **clasificador de ruta de trámite** (qué vía corresponde a esta
 familia, con esta custodia, para este destino, y qué la invalida) es construible sin tocar el
 monopolio, y es exactamente lo que hoy se resuelve en una consulta de abogado. Ver Receta 103.
+
+#### Añadido 2026-12-03 (pasada 33) — plano del certificado: el deber es municipal, el artefacto se llama «visto bueno», y la oferta abierta es CERO
+
+**La región donde el plano está más fragmentado y peor documentado en fuente primaria.**
+
+**Brasil — la ley tiene nombre propio y clasifica al hotel.** La **Lei 13.425/2017** («Lei Kiss»),
+dictada tras el incendio de la discoteca Kiss en Santa Maria, fija directrices generales de
+prevención de incendio y desastres para establecimientos, edificaciones y áreas de reunión de
+público. La clasificación de ocupación pone al hotel en el grupo **Hospedagem**: **B-1 hotéis**
+(hoteles, moteles, pensiones, posadas, hostales, *guesthouses*, y divisiones A-3 con **más de 16
+camas**), con categoría separada para hoteles residenciales con cocina en la unidad. Contexto de
+ejecución: el incendio de una pensión en **Porto Alegre el 2024-04-26**, con al menos **10 muertos**.
+Un comentario de 2026 indica que la ley fue **enmendada en materia de sanciones** y sigue vigente.
+
+**México — no hay NOM federal de incendios para hoteles; el artefacto es estatal y municipal.** Lo
+que opera, y se llama por su nombre:
+
+| Jurisdicción | Artefacto | Alcance declarado |
+|---|---|---|
+| **CDMX** | **Constancia de Seguridad Estructural** | Grupo **A** y **B1**: hoteles, hospitales, escuelas, centros comerciales y edificios de gran aforo. Las consultoras sostienen que **sin ella es imposible obtener el visto bueno del Programa Interno de Protección Civil (PIPC)** |
+| **Estado de México** | **Dictamen** de seguridad estructural bajo **NTE-001-CGPC-2016** | inmuebles de riesgo medio y alto, incluidos establecimientos comerciales con afluencia de público |
+| **Guadalajara** | distintivo **«Hotel Seguro»** | revisa los PIPC, que incluyen **dictámenes estructural, eléctrico y de gas**. **139 hoteles** con PIPC registrado y vigente |
+| **Benito Juárez / Cancún** | **visto bueno** municipal de auto-refugio | **15 a 20 hoteles** cumplen criterios: estructura anticiclónica, planta de luz, agua y alimentos |
+| **Acapulco** | **dictamen estructural** tras sismo | hoteles, condominios e inmuebles de alta afluencia |
+
+⚠️ **Advertencia de fuente, y es fuerte: TODO el bloque mexicano proviene de páginas de consultoría
+comercial y prensa local, NO de gacetas oficiales.** Varias **mezclan requisitos de estados
+distintos**. Antes de citar cualquiera de estos artefactos en una propuesta hay que confirmarlo en la
+**gaceta oficial local** o con la dirección de Protección Civil correspondiente. Busqué una NOM
+federal de incendios para hoteles y **no apareció**.
+
+**OFERTA ABIERTA MEDIDA: CERO REPOSITORIOS.** De los 21 repos verificados, **ninguno** es de
+jurisdicción latinoamericana y ninguno cita norma brasileña o mexicana. El más cercano
+geográficamente es `iaac-maai/structure_compliance_check` (**España**, Apache-2.0, chequeo
+estructural sobre CTE) — útil como **patrón de implementación** y nada más.
+
+⚠️ **Huecos declarados, no baja actividad: Argentina, Chile, Perú, Colombia y Uruguay no fueron
+cubiertos.** No busqué sus regímenes de habilitación ni sus certificados de bomberos. Una pasada
+futura debe leerlos directamente.
+
+**Oportunidad, y es la que mejor encaja con el patrón regional de esta KB:** el artefacto mexicano
+—**el PIPC con sus dictámenes**— es **compuesto**: estructural + eléctrico + gas, cada uno con su
+emisor y su vigencia, y el conjunto condiciona el visto bueno. Eso es exactamente el modelo de datos
+de la **Receta 105** (obligación / certificado / veredicto de tres valores), y la cifra de Guadalajara
+—**139 hoteles con PIPC vigente** en una sola ciudad— da un denominador contable para un piloto.
+**Es construible sin tocar el monopolio de emisión:** no se emite el dictamen, se gestiona su
+vencimiento. Y como en el resto del plano, **el competidor real es la carpeta compartida**, no un
+producto (Patrón 40).
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -6678,3 +6883,53 @@ operativo** del transportista y del hotelero (embarque denegado, menor no admiti
 imposible) y como **reducción de fricción** en un trámite que en LATAM ya es digital y obligatorio.
 Quien lo presente como un mercado de miles de millones estará usando la cifra de *ancillary* entera,
 que es otra cosa.
+
+### Añadido 2026-12-03 (pasada 33) — posicionamiento en el plano del certificado de seguridad edilicia
+
+**Qué encontró esta pasada, en una frase:** el deber existe y está fechado en las cuatro regiones, el
+obligado es el hotelero, y **no hay nada que adoptar** — 21 repos verificados, **4 893 de 4 912
+estrellas en una capa copyleft que no sabe qué es un hotel**, y los **5 repos que sí modelan el deber
+del operador tienen 0 estrellas y 0 licencias usables**.
+
+**La razón estructural, y es nueva para el catálogo de la flota** (§187): el artefacto que acredita el
+deber —el certificado— **sólo lo puede emitir el Estado, y el Estado no publica su formato** en
+ninguna de las cuatro regiones. El obligado no puede generarlo ni validarlo: sólo tenerlo y
+exhibirlo. **Quinto tipo de barrera**, después de acreditación, incorporación/nacionalidad,
+certificación/lista de dispositivos aprobados y el incumbente a honorario contingente. Y es el único
+de los cinco **sin incumbente**: el competidor es la carpeta compartida.
+
+**Dónde está el dinero, por orden de cercanía:**
+
+1. **EMEA — remediación con fecha vencida.** Turquía (plazo **2026-05-31**, vencido) y la Directiva
+   (UE) 2020/2184 (**2026-01-12**, vencido), más Rusia expirando el **2026-12-31**. Se vende el
+   plazo, no la eficiencia.
+2. **APAC — Corea, el mejor emparejamiento del plano.** Deber en movimiento (propuesta de
+   reclasificación a `다중이용업소`), denominador medido (**>90 %** de los alojamientos de Seúl sin
+   rociadores; **7 338** propiedades inspeccionadas en 4 días) y **la aritmética ya escrita** por un
+   practicante habilitado — sin licencia, luego reimplementable clean-room.
+3. **LATAM — el artefacto compuesto.** El PIPC mexicano (estructural + eléctrico + gas, cada uno con
+   emisor y vigencia) **es** el modelo de datos de la Receta 105. Denominador: **139 hoteles** con
+   PIPC vigente sólo en Guadalajara.
+4. **NA — el hueco de implementación más limpio.** La aritmética de **NFPA 101 cap. 28** es lo que
+   `voxelization_toolkit` (MIT, 96★) ya calcula sobre IFC, y **nadie la ha escrito para NFPA**:
+   existe para NFTC (Corea) y GB 55037-2022 (China), ambos inusables. **Cero oferta abierta en la
+   región con el deber mejor documentado.**
+
+**Cómo entrar sin infringir, decidido y no sugerido:** `voxelization_toolkit` (MIT) +
+`ifc_checker` (MIT) como base; `IfcOpenShell` **enlazado, no derivado** (LGPL-3.0); **`BIMserver`
+descartado** si el entregable se expone como servicio (AGPL-3.0 alcanza el uso en red); Odoo
+Community `maintenance` (**LGPL-3.0**, no MIT) como esqueleto de activo y plan sólo si el cliente
+acepta heredar LGPL. Toda la lógica normativa se escribe de cero: **no hay nada que heredar sin
+infringir**, y los dos repos que ya la escribieron (Corea, China) están sin licencia y con todos los
+derechos reservados.
+
+**Las tres cosas que no hay que prometer** (Patrón 40): validar el certificado contra el emisor,
+generarlo, o interoperar entre jurisdicciones por formato. No hay API, no hay registro consultable,
+no hay formato.
+
+**El diferenciador honesto:** un veredicto de **tres** valores —conforme / no conforme /
+**no evaluable**. `Batool-Jaber/ifc-compliance-checker` lo acierta y `mrfu7777/...` lo lleva al
+extremo correcto (si no puede evaluar, rotula «checklist por información insuficiente», nunca
+«conforme»). `kpaeye/Firesafetrack`, el que tiene el mejor modelo de datos del plano, **no lo tiene**,
+y es precisamente por eso que registra hallazgos y no puede juzgarlos. En un plano donde el dato casi
+siempre falta, **el sistema de dos valores miente por omisión**.
