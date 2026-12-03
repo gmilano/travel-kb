@@ -12,6 +12,71 @@ updated: 2026-12-03
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-03 — trigesimoquinta pasada (plano del viajero fallecido: siete consultas devuelven CERO repos en todo GitHub, el único producto del plano es propietario, y tres repos que GitHub marca «sin licencia» son en realidad CC0)
+
+**Plano:** traslado y repatriación transfronteriza de restos humanos. Virgen confirmado por sondeo
+anclado propio: **26 de 27 términos en cero** (`restos mortales`, `human remains`, `mortal remains`,
+`funeral`, `embalming`, `corpse`, `laissez-passer`, `Strasbourg`, `ETS 080`, `coffin`, `zinc`,
+`CRDA`, `mortuary`, `cremation`…), y los no-cero **atribuidos uno a uno y descartados como ruido**:
+los **9** aciertos de `defunción` son todos la **metáfora de instrumento** «un 422 no es un
+certificado de defunción», y los **2** de `repatriaci` son **huecos que este KB se había declarado
+a sí mismo** (`repos/foundations.md:1449`, `verticals/solutions.md:500`) y nunca abrió.
+
+### Cero agentes, y la medida de la nada es exacta
+
+| Consulta a `search/repositories` | Total en GitHub |
+|---|---|
+| `repatriation of remains` | **0** |
+| `body repatriation` | **0** |
+| `mortal remains transport` | **0** |
+| `laissez-passer corpse` | **0** |
+| `Strasbourg agreement corpses` | **0** |
+| `consular mortuary certificate` | **0** |
+| `death abroad assistance` | **0** |
+| `coffin import permit` | **0** |
+| `embalming certificate` | 2 (duplicados, 0★, sin licencia, README de **23 B**) |
+| `funeral logistics` | 6 (ninguno cruza frontera) |
+
+**Un tratado con el formulario publicado desde 1973 y cero implementaciones en 53 años.**
+
+### El producto del plano existe y es propietario
+
+`rickjeffsolutions/repatria-desk` — 0★, `spdx = null`, `pushed_at` 2026-07-16 — se describe como
+*«Repatriation case management for mortuary logistics coordinators, consular liaisons, and licensed
+funeral directors»* y declara en el README línea 146 **«Proprietary. © RepatriaDesk contributors.
+All rights reserved.»**. `LICENSE`, `LICENSE.md`, `LICENCE`, `COPYING`: **404 los cuatro.**
+Acompañado de `rickjeffsolutions/lychgate-pro` (0★, mismo autor, misma declaración).
+**Se leen como especificación funcional; no se importa una línea.**
+
+### Lo que SÍ se puede tomar (16 filas verificadas, licencia leída del archivo)
+
+| Herramienta | Licencia medida | ★ | `pushed_at` |
+|---|---|---|---|
+| `nightingaleproject/vrdr-dotnet` | **Apache-2.0** 11 351 B `9f2822819277` | 13★ | 2026-11-30 |
+| `nightingaleproject/canary` | **Apache-2.0** 11 351 B `9f2822819277` | 11★ | 2026-02-14 |
+| `nightingaleproject/Reference-NCHS-API` | **Apache-2.0** 11 357 B `c71d239df917` | 10★ | 2026-03-12 |
+| `nightingaleproject/vital-records-dotnet` | **Apache-2.0** 11 351 B `9f2822819277` | 3★ | 2026-11-24 |
+| `nightingaleproject/VRDR_javalib` | **Apache-2.0** 11 357 B `c71d239df917` | 3★ | 2025-05-09 |
+| `nightingaleproject/vital_records_fhir_messaging_ig` | **MIT** 1 075 B `3d1c9aa6a48c` | 3★ | 2026-10-19 |
+| `HL7/vrdr` | **CC0-1.0** (sólo en `sushi-config.yaml`) | 7★ | 2026-12-01 |
+| `cityssm/sunrise-cms` | **MIT** 1 106 B `db5b54219eed`, © **un municipio** | 21★ | **2026-12-03** |
+| `CDCgov/National-Vital-Statistics-Mortality-Data` | **Apache-2.0** 11 357 B `c71d239df917` | 5★ | 2019-12-12 |
+| `PaddyGilliland1/after-death-assistant` | **MIT** 1 072 B `c4a82072e283` | 0★ | 2026-07-25 |
+
+**Controles negativos:** `funeralnet/repatriation-tracker` y `mortuarytech/laissez-passer-generator`
+— **404 ambos** en `ls-remote`. 2/2 correctamente muertos, publicados como código inline.
+
+### El hallazgo que vale para toda la flota
+
+**Tres repos que GitHub puntúa `spdx = null` son CC0-1.0, dominio público** (`HL7/vrdr`,
+`HL7/fhir-mdi-ig`, `HL7/fhir-bfdr`): la licencia vive **sólo** en `sushi-config.yaml`, campo
+restringido por el value set SPDX de HL7. **Primer modo de fallo de la flota que va en la dirección
+«parece inservible y es lo más reutilizable que hay»** — el coste del falso negativo es comercial,
+no jurídico: se descarta por precaución el mejor activo del plano. **Aplica directo a healthcare.**
+
+Y el inverso, en el mismo plano: **`magnusdv/dvir` parece sin licencia y es `License: GPL-3`**
+declarado en el `DESCRIPTION` de R. **Copyleft viral invisible para GitHub.**
+
 ## 2026-12-03 — trigesimocuarta pasada (plano de la propina: 14 repos verificados y 14 veces cero estrellas, cinco MIT canónicos sin dos tamaños iguales, y el mejor modelo de datos del plano sin licencia y con muro de pago)
 
 > **Plano nuevo: la propina y el cargo por servicio.** Elegido por sondeo anclado ANTES de buscar en

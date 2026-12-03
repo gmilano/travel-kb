@@ -1810,6 +1810,37 @@ aciertos), el TTOC (26) y los 25 000 USD (7)** — y tiene **cero aciertos** en 
 `14b`, `Schedule 1-A` y `occupation code`. **Nadie, abierto, rellena el campo.** Y encima ese repo
 **no tiene licencia** y lleva muro de pago. El encargo de América del Norte es por tanto el más
 definido de las cuatro regiones: **emitir la casilla**, con tabla normativa fechada por estado.
+
+#### Añadido 2026-12-03 (pasada 35) — plano del viajero fallecido: el país de destino se descarta en el byte 3535
+
+**La cifra que ordena la región: `XX`.** En el registro nacional de mortalidad de EE. UU. (formato
+IJE, campo `DISPSTATECD`, byte **3535**, longitud **2**), toda repatriación a un país que no sea
+Canadá se codifica con los mismos dos caracteres: `XX` = *«ANY COUNTRY THAT IS KNOWN, BUT NOT U.S.
+OR CANADA»*, y el literal contiguo queda **en blanco**. **No existe, por tanto, serie oficial de
+cuerpos salidos de EE. UU. por país de destino.** Verificado en la tabla de mapeo oficial del propio
+estándar HL7 (fila 214, CC0-1.0).
+
+| Hecho | Dato | Fuente |
+|---|---|---|
+| Documentos de salida (desde México) | **consular mortuary certificate** + declaración jurada del director funerario + permiso de tránsito | Embajada de EE. UU. en México, vía resumen de búsqueda |
+| Financiación | **el Departamento de Estado NO tiene fondos** para repatriar restos de ciudadanos estadounidenses; el oficial consular no puede crear obligaciones financieras | ídem |
+| Registro de la muerte | **Consular Report of Death Abroad**, emitido tras existir el certificado local; requiere prueba original de ciudadanía y certificado de defunción original | ídem |
+| Canadá, coste | **hasta ~CAD 10 000** repatriar restos | guía gubernamental canadiense citada |
+| Canadá, requisito sanitario | puede exigirse certificación de **ausencia de enfermedad transmisible** para que la CBSA libere el cuerpo; copia del certificado de defunción **con causa de muerte** | ídem |
+| México, restricción dura | **si la muerte no fue natural, no se autoriza la cremación**; autopsia puede ser obligatoria; sólo el familiar legal puede autorizar | ídem |
+
+**Oportunidad, y es la de mayor valor de la región:** el corredor EE. UU.→México/Centroamérica es
+el de mayor volumen del mundo occidental y **es exactamente el que el formato nacional borra**. Un
+operador que capture el país de destino en el expediente de la funeraria (Receta 109) **acumula el
+único dataset existente del corredor**. No hay competencia: `repatriation of remains` → **0 repos en
+todo GitHub**.
+
+**Contexto de mercado AI de la región, para encuadrar la venta:** Deloitte reporta cerca de **una
+cuarta parte** de los viajeros usando IA generativa para planificar; Phocuswright proyecta que los
+agentes podrían reservar **15–50 %** de los billetes aéreos en dos años, y señala que **las empresas
+van por detrás de los viajeros** en preparación. ⚠️ Cifras de prensa sectorial y consultoría, no
+auditadas. Un reclamo de blog según el cual la FTC emitió guía de consentimiento en enero
+**no pudo corroborarse: no citarlo.**
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -3397,6 +3428,39 @@ registros) y el remedio está **cuantificado por trabajador**. Eso convierte el 
 **generador de política y de expediente defendible**, no en una calculadora — y hoy, medido, **no
 existe un solo repositorio que produzca la política británica**. El término `tronc`, sobre el que se
 asienta todo el régimen, devuelve **12 de 12 resultados sin relación** en GitHub.
+
+#### Añadido 2026-12-03 (pasada 35) — plano del viajero fallecido: la región con el formulario publicado desde 1973 y cero software
+
+**La cifra que ordena la región: 53 años.** El *laissez-passer* para cadáver del **Acuerdo de
+Estrasburgo (26.X.1973, ETS 080)** tiene **modelo de formulario publicado en el anexo del tratado**
+—identidad, datos de nacimiento, causa de muerte (en inglés, francés **o código numérico de la
+OMS**), ruta de traslado, y el texto de los **arts. 3 y 5 al reverso**— y su art. **4** prohíbe a
+los Estados de destino y tránsito exigir documentos adicionales. **Medición: `laissez-passer corpse`
+→ 0 repos; `Strasbourg agreement corpses` → 0 repos.** Un formato público durante 53 años que no
+produjo una sola implementación abierta.
+
+| País / nivel | Obligación medida | Plazo | ⚠️ |
+|---|---|---|---|
+| **UE** | **no hay procedimiento uniforme**: se propuso y **no se adoptó**; «Your Europe» indica que **cada país aplica sus propias reglas** | — | registros del PE citados dicen que el Convenio de 1973 **«no ha resuelto el problema»** |
+| **Reino Unido** | **Form 104** (notificación de intención de retirar un cuerpo de Inglaterra y Gales) + **autorización firmada del coroner** antes de volar; cenizas **exentas** | **4 días**, acortable por el coroner | las fuentes discrepan entre «4 días hábiles» y «4 días claros» |
+| **Alemania** | para traslados **hacia** Alemania se aplica el **Acuerdo de Berlín de 1937**, no el de 1973 | — | fuente: página gubernamental flamenca citada; **no verificado en texto primario** |
+| **España** | parte del Acuerdo de **1973** | — | ídem |
+| **Polonia** | permiso del **inspector sanitario de distrito**; certificado de traslado emitido por el **cónsul** al amparo del **art. 14 de la ley de cementerios de 1959** | **3 días** para emitir el permiso | un permiso adicional del *starosta* aparece en una fuente y **no pudo confirmarse** |
+| **Países Bajos** | si el país no ratificó el Convenio, se exige **certificado de la autoridad competente** nombrando al fallecido y el destino | — | define la **rama residual** del resolvedor de corredores |
+
+**Oportunidad:** la **Receta 108** (resolvedor corredor → instrumento aplicable). El art. 4 es una
+**defensa jurídica que hoy nadie puede invocar en el mostrador** porque nadie sabe si el corredor
+está bajo el régimen de 1973. **El troceado no se está armonizando** —la propuesta uniforme fracasó—
+así que **el estado fragmentado es estable y por eso el resolvedor es vendible**, no un parche
+transitorio. ⚠️ **La tabla de ratificaciones vive en `coe.int`, que esta sesión no resuelve:
+hay que cargarla manualmente una vez y fecharla.**
+
+**Contexto AI de la región:** Marriott Bonvoy (22 000+ adultos, 11 mercados) reporta que **más de la
+mitad** de los viajeros EMEA ya usó IA para planificar; las *startups* de AI en viajes en Europa
+levantaron **USD 158 M** en los tres primeros trimestres de 2026, **>20 %** del capital de riesgo
+europeo revelado del año. Barreras citadas por hoteleros: privacidad/seguridad **46 %**, coste
+**42 %**, integración con sistemas heredados **40 %**. ⚠️ Encuestas de proveedor; verificar
+metodología antes de citar.
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -4859,6 +4923,36 @@ debe tomar.**
 
 **Suministro abierto medido en APAC: CERO repositorios.** Ninguno de los 14 repos del censo
 implementa la regla filipina, la india ni ninguna otra de la región.
+
+#### Añadido 2026-12-03 (pasada 35) — plano del viajero fallecido: la región que regula la ENTRADA del cuerpo, no su salida
+
+**La asimetría que ordena la región:** en NA y EMEA la norma pesa sobre **la salida** (coroner,
+permiso de exportación, *laissez-passer*). En APAC lo medido pesa sobre **la entrada**, y en un caso
+la prohíbe de hecho.
+
+| País | Obligación medida | ⚠️ |
+|---|---|---|
+| **Singapur** | **Coffin (Import) Permit** de la **NEA**, emitido junto al permiso de cremar o inhumar. **A extranjeros no se les suele permitir el ingreso del cuerpo para INHUMACIÓN por falta de espacio**: la vía real es la cremación. Aduana: **sin permiso ni GST** para restos, huesos o cenizas | la exención aduanera **no** exime el permiso de la NEA: son dos trámites |
+| **Australia** | restos completos: contenedor **herméticamente sellado**, bajo dirección o control de **un coroner o un director funerario australiano**; si falta documentación, se puede pedir permiso a un oficial de bioseguridad. **Cenizas: sin restricción alguna** — ni permiso, ni certificado de defunción, ni certificado de cremación | cenizas mezcladas con tierra **sí** activan requisitos |
+| **Japón** | la embajada australiana en Tokio afirma que **no hay leyes japonesas, nacionales ni locales, que regulen la EXPORTACIÓN de restos**; las transportistas exigen de hecho **ataúd forrado en metal** | ⚠️ **conflicto de fuentes declarado**: un proveedor comercial afirma que el **MHLW** publicó un documento al respecto. **No resuelto; no citar una versión como oficial** |
+| **Corea del Sur** | **nada encontrado** | ⚠️ **hueco de cobertura declarado, no ausencia**: se buscó junto a Japón, Singapur y Australia y **no devolvió resultado alguno**. Una pasada futura debe ir a fuente coreana directa |
+| **Filipinas (origen de flujo)** | el caso se opera por **OWWA**, **DMW** y las **Migrant Workers Offices**; en 2026 se repatriaron restos desde Arabia Saudí, Kuwait y EAU con el **empleador** costeando el traslado | **ninguna norma ni plazo 2026 hallado**: son notas de prensa, no regulación |
+
+**Oportunidad, y es distinta a la de las otras regiones:** el corredor **Golfo → Filipinas /
+Indonesia** es de altísimo volumen, está **operado por agencias estatales de origen** y la
+contraparte que paga es **el empleador**. Eso convierte el caso en un **expediente laboral**, no
+funerario: salario pendiente, beneficio de fin de servicio y traslado se liquidan juntos
+(documentado en los casos de 2026). **Un expediente que una las tres cosas no existe en software
+abierto** — y el comprador natural es la agencia estatal de origen, no la funeraria.
+⚠️ En marzo de 2026 el secretario filipino de Trabajadores Migrantes declaró estar preparado para
+ordenar la **repatriación obligatoria de ~2,4 millones** de trabajadores en Medio Oriente si
+escalaba el conflicto: **es una contingencia declarada, NO una norma vigente. No venderla como tal.**
+
+**Contexto AI de la región:** Booking.com sitúa en **~64 %** los viajeros APAC que usan IA; Expedia
+reporta **79 %** de las empresas de viajes de la región ya usando IA y **97 %** con planes de
+hacerlo; Trip.com reporta pedidos asistidos por IA creciendo **~400 %** interanual. ⚠️ Encuestas de
+distinta metodología, no comparables entre sí. En julio de 2026 el regulador chino multó a Trip.com
+Group con **USD 763 M** por infracciones antimonopolio.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -6467,6 +6561,46 @@ archivos), `JuancaVD20/propinas`, `LucaGutierrez/Gutip`, `alalvarez-arch/BahiaCa
 tiene licencia en la raíz**, lo que los vuelve inembarcables pese a ser el cuerpo de código más
 numeroso del plano en cualquier idioma. **LATAM tiene el código y no tiene las licencias; EE. UU.
 tiene el campo y no tiene quien lo rellene.**
+
+#### Añadido 2026-12-03 (pasada 35) — plano del viajero fallecido: la región donde el cuello de botella es la APOSTILLA
+
+**La cifra que ordena la región: 4 de 4.** La **apostilla** aparece como requisito en **Perú,
+Argentina, Colombia y México** a la vez — es el único requisito común a los cuatro— **tiene plazo
+propio** y **se tramita en el país donde se emitió el documento**, es decir lejos de la familia.
+**Todo calendario de repatriación que no modele la apostilla como paso con plazo independiente
+subestima el total.** Es el hallazgo operativo más accionable de la región.
+
+| País | Documentos medidos | ⚠️ |
+|---|---|---|
+| **Perú** | acta o certificado de defunción **apostillado**, constancia de **embalsamamiento**, certificado de **ausencia de enfermedad contagiosa** — **todos apostillados o legalizados**; **certificado de autopsia si la muerte fue violenta**. Cenizas: acta consular + constancia de cremación apostillada | página consular con fecha de actualización **2026-10-21**: la fuente más reciente de la región |
+| **México** | **permiso de exportación**, certificado de defunción mexicano, certificado de **embalsamamiento**, certificado de **ausencia de infección**; visado consular de documentos **gratuito**; para mexicanos es **obligatorio** tramitar el acta de defunción mexicana vía consulado | el trámite toma **hasta 2 días hábiles**: la guía consular pide **no comprar vuelos** hasta recuperar la documentación original. **La página consular citada tiene ~800 días**: reverificar |
+| **Argentina** | ⚠️ **el consulado NO otorga permisos de repatriación**: el trámite va **directo con la funeraria**; documentación extranjera **apostillada** | invierte el supuesto por defecto del producto: **no hay acto consular que esperar** |
+| **Colombia** | certificado de defunción **apostillado**, certificado de embalsamamiento, **permiso de traslado internacional**, coordinación con funeraria en destino | fuente de agregador, no gubernamental |
+| **Guatemala** | existe **asistencia económica consular** para repatriación en casos de vulnerabilidad | fuente de ONG estadounidense citada |
+
+**Oportunidad, y es la más cercana del plano en cualquier región:** el corredor **EE. UU. →
+México/Guatemala/Honduras/El Salvador** combina (a) el mayor volumen, (b) el extremo de EE. UU. que
+**borra el país de destino** en el byte 3535, y (c) **el requisito común de apostilla con plazo
+propio**. Un **planificador de expediente con calendario de apostilla por país** es construible hoy
+con piezas **MIT y CC0** (Recetas 109 y 110) y **no tiene competencia abierta ni propietaria
+verificable**: el único producto del plano, `rickjeffsolutions/repatria-desk`, es **propietario,
+0★, y sus badges de «52 países / 31 aerolíneas» apuntan a un host `.internal` no resoluble**.
+
+**LATAM adelantada a su narrativa, séptima pasada consecutiva de travel:** la página consular
+peruana **actualizada el 2026-10-21** es, de todas las fuentes de las cuatro regiones de este plano,
+**la más reciente y la más explícita sobre el conjunto documental completo** — por delante de las
+páginas estadounidenses y europeas consultadas. **La región no va por detrás en esta materia: va
+por delante en precisión documental publicada.**
+
+⚠️ **Huecos declarados, no ausencias:** **Brasil, Chile y Uruguay no fueron buscados** en este
+plano; de Argentina y Colombia sólo se obtuvieron páginas consulares y de agregador, **sin norma
+nacional citada**. **Oferta de software en la región: CERO repositorios.**
+
+**Contexto AI de la región:** un informe de mercado proyecta la IA en turismo en LATAM de
+**~USD 93,7 M (2024) a ~USD 372,6 M (2029)**, **25,9 % CAGR**; un estudio patrocinado por
+Booking.com sitúa a LATAM **primera del mundo en familiaridad con la IA** (**89 %**). Perú integró
+un asistente de viaje con IA en **Peru.travel** (MINCETUR/PROMPERÚ), en vivo desde el **2026-04-07**.
+⚠️ Informe de mercado de proveedor y estudio patrocinado: citar con la fuente a la vista.
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -7168,3 +7302,73 @@ utilizable y todos son calculadoras de turno**; el único que acertó el modelo 
 (`tip-out-truth`, 51 jurisdicciones tipadas) **no tiene licencia y además lleva muro de pago**. La
 tabla normativa hay que escribirla de cero. Lo que se hereda es **el diseño**, no el código
 (`Patrón 37`).
+
+### Añadido 2026-12-03 (pasada 35) — tamaño de mercado del plano del viajero fallecido y posicionamiento Globant
+
+#### Tamaño: publicar el rango con el alcance nombrado, porque los alcances no coinciden
+
+⚠️ **No existe cifra de mercado para «repatriación de restos».** Se buscó explícitamente y **no se
+encontró ninguna**: declarado como hueco, no suplido por una aproximación. Lo que hay es el mercado
+funerario, con **tres alcances distintos y un rango de casi 2,6×**:
+
+| Cifra 2026 | Alcance declarado por la fuente | Nota |
+|---|---|---|
+| **~USD 31,4 bn** | «funeral services», alcance estrecho | el más bajo de los tres |
+| **~USD 60,4 bn** | «funeral and cremation services» | Grand View Research |
+| **~USD 79,9 bn** | «funeral services», ~6,8 % anual | el más alto del mismo nombre |
+| **~USD 127,9 bn** | «death care», alcance ancho | **no comparable con los anteriores** |
+
+**Publicar como rango con el alcance a la vista; nunca una sola cifra.** Costes unitarios citados
+(EE. UU.): inhumación **~USD 9 135**, cremación **~USD 6 645**; repatriación a Canadá **hasta
+~CAD 10 000**. ⚠️ Todas son cifras de informes de proveedor y agregadores con metodologías distintas.
+**Esto reproduce, cuarta industria consecutiva de la flota, la regla de que los porcentajes y
+tamaños de este tipo sirven para MEDIR AL CLIENTE, no para citarse como referencia.**
+
+#### La barrera de entrada de este plano es la SÉPTIMA del catálogo de la flota
+
+A las seis conocidas —acreditación; incorporación/nacionalidad; certificación/lista de dispositivos
+aprobados; incumbente a honorario contingente; el Estado emisor único sin formato público (§187); el
+sistema de registro que ya posee el dato (§201)— esta pasada añade:
+
+**7.ª — EL FORMATO PUBLICADO SIN INGESTOR OBLIGADO.** No hay barrera legal, ni certificación, ni
+lista, ni incumbente: **el formato está publicado desde 1973 y es gratuito**. Y aun así hay **cero**
+software, porque **nadie está obligado a recibir el artefacto a escala**. Es la **única** de las
+siete que no protege a nadie: no hay titular que defender su posición. **Es, por tanto, la más
+atractiva de las siete y la que más se confunde con «mercado inmaduro».** El contraste medido en el
+mismo plano lo demuestra: el registro de defunción de EE. UU. tiene formato publicado **y** un
+ingestor federal financiado (NCHS, vía MITRE) → **≥20 repos, 7 con Apache-2.0 vivo**. El
+*laissez-passer* tiene formato publicado **y ningún ingestor** → **0 repos en 53 años**.
+
+#### Posicionamiento Globant en el plano
+
+**Lo que hace vendible este plano no es que falte software: es que el dato que el negocio necesita se
+destruye por diseño en un value set de dos caracteres, y hay una norma CC0 que ya modela a los
+actores.**
+
+| Activo | Licencia verificada | Por qué importa comercialmente |
+|---|---|---|
+| `HL7/vrdr` (`SD_FuneralHome`, `SD_Mortician`, `SD_DispositionLocation`) | **CC0-1.0** (en `sushi-config.yaml`) | **dominio público**: el modelo de dominio sale gratis y sin obligación alguna |
+| `nightingaleproject/vrdr-dotnet` · `canary` · `Reference-NCHS-API` | **Apache-2.0** (bytes leídos) | serialización, validación y envío ya resueltos y vivos (2026-11-30) |
+| `cityssm/sunrise-cms` | **MIT**, © un municipio, `pushed_at` **2026-12-03** | base vertical mantenida y en producción real, **sin incentivo a internacionalizar** |
+
+**Tres ofertas, en orden de cercanía:**
+1. **Planificador de expediente con calendario de apostilla** (Receta 110) — LATAM/NA primero,
+   porque la apostilla es el requisito común a cuatro países y el que descarrila el calendario.
+   **Es la venta más cercana del plano.**
+2. **Resolvedor de corredor → instrumento aplicable** (Receta 108) — EMEA, donde el art. 4 del
+   Acuerdo de 1973 es una defensa que hoy nadie puede invocar. ⚠️ Requiere cargar a mano la tabla de
+   ratificaciones: `coe.int` no es alcanzable desde esta sesión.
+3. **Parche de dos bytes** (Receta 109) — NA, para acumular el dataset de corredor que el formato
+   nacional impide. **Véndase como activo de datos propio, nunca como «mejor cumplimiento»**: el
+   envío federal seguirá perdiendo el país y eso es correcto.
+
+**Competencia, medida:** `repatriation of remains`, `body repatriation`, `mortal remains transport`,
+`laissez-passer corpse`, `consular mortuary certificate`, `death abroad assistance` y
+`coffin import permit` → **0 repositorios cada uno en todo GitHub**. El único producto público del
+plano es **propietario, 0★, con métricas inauditables** (`ci.repatria.internal` no resuelve).
+**No hay incumbente abierto al que desplazar: hay un plano vacío con norma gratuita.**
+
+**Y la advertencia que debe acompañar toda propuesta de este plano:** el cliente opera un proceso que
+toca **cuerpos de personas y familias en duelo**. Ningún artefacto de esta pasada debe venderse como
+automatización del trato con la familia. Lo automatizable es **el expediente documental y el
+calendario**; el resto no.

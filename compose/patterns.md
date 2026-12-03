@@ -4931,3 +4931,141 @@ PROPIEDAD QUE HAY QUE COPIAR SIN DUDARLO:
 (cero repositorios), la emisión de la casilla estadounidense (cero), la política escrita británica
 (cero) y las actas de la comisión brasileña (cero). **La tabla normativa se escribe. Lo que se
 hereda es la forma.**
+
+## Patrón 45 — «El formato publicado sin ingestor»: cómo decidir si un artefacto estatal merece código
+
+**Regla de decisión, derivada de §208 y aplicable a cualquier industria de la flota.** Ante un
+artefacto que el Estado exige (un permiso, un pase, un certificado), no preguntar si el formato está
+publicado: **preguntar quién está obligado a RECIBIRLO a escala, y si alguien pagó por recibirlo.**
+
+| Señal | Diagnóstico | Qué hacer |
+|---|---|---|
+| Formato publicado **+ ingestor central obligado + financiación** | caso IJE/VRDR: hay ecosistema abierto | **integrarse**, no reimplementar |
+| Formato publicado **sin ingestor central** | caso *laissez-passer* 1973: 53 años, 0 repos | **construir: no hay competencia y la demanda es real** |
+| Formato **no publicado** + emisor único estatal (§187) | caso certificado edilicio (plano 33) | calcular hasta el sello, no emitirlo |
+| El dato ya lo tiene el sistema de registro (§201) | — | integrarse al registro |
+
+**Test de dos minutos antes de cotizar:** `gh api -X GET search/repositories -f q='<nombre del
+artefacto>' --jq '.total_count'`. Si es **0** y el formato está publicado, **el patrón dice
+construir**, y la razón por la que nadie lo hizo no es que sea difícil: es que **nadie lo recibe a
+escala**. Si es 0 y el formato **no** está publicado, el §187 dice que no se puede emitir — sólo
+calcular hasta el sello.
+
+## Receta 108 — Resolvedor de corredor → instrumento aplicable (el artefacto que no existe y es el más obvio del plano)
+
+**Qué hace:** dado `(país de salida, país de destino, países de tránsito)`, devuelve **qué
+instrumento rige** —Berlín 1937, Estrasburgo 1973, o ninguno— y, en consecuencia, **qué documentos
+pueden exigirse legalmente** y cuáles no.
+
+**Por qué es vendible:** el art. 4 del Acuerdo de 1973 **prohíbe** al Estado de destino y a los de
+tránsito exigir documentos más allá del *laissez-passer* (salvo los de los convenios generales de
+transporte). **Hoy ese límite no se puede invocar porque nadie sabe, en el mostrador, si el corredor
+está bajo el régimen de 1973.** El producto convierte una defensa jurídica en una respuesta
+automática.
+
+**Las piezas, con licencia verificada:**
+
+| Pieza | Repo / fuente | Licencia real | Punto de enchufe |
+|---|---|---|---|
+| Tabla de ratificaciones ETS 080 + Berlín 1937 | `coe.int` (**⚠️ no leíble desde esta sesión, §216**) | tratado | **el dato que falta**: hay que cargarlo a mano una vez |
+| Modelo de datos del fallecido y de la funeraria | https://github.com/HL7/vrdr → `SD_FuneralHome`, `SD_Mortician`, `SD_DispositionLocation` | **CC0-1.0** (`sushi-config.yaml`) | esquema de entrada; CC0 = sin fricción |
+| Causa de muerte como código OMS | el anexo de 1973 lo admite **como código numérico de la OMS** | tratado | reutilizar la codificación que ya trae el certificado |
+| Serialización e ida y vuelta | https://github.com/nightingaleproject/vrdr-dotnet | **Apache-2.0** 11 351 B `9f2822819277` | emisión del expediente |
+
+**Las cuatro reglas de implementación, y ninguna es opcional:**
+1. **El instrumento es función de AMBOS extremos**, no del de salida. Un corredor
+   España→Alemania no se resuelve con la ratificación española sola.
+2. **Si falta una ratificación, el resultado es «régimen residual»**, no «1973». La guía
+   neerlandesa indica que entonces hace falta un certificado de la autoridad competente nombrando
+   al fallecido y el destino: **es una rama distinta, no un error.**
+3. **No emitir el *laissez-passer*.** Lo emite la autoridad del Estado de partida (art. 3). El
+   producto **prepara el expediente y predice las exigencias**; el sello es acto de Estado
+   (Patrón 40 de este KB).
+4. **Registrar la fecha de la tabla de ratificaciones y mostrarla en pantalla.** Un resolvedor de
+   tratados con tabla sin fecha es un pasivo.
+
+**Lo que esta receta deja afuera a propósito:** el precio, el vuelo y el ataúd. No compite con el
+operador logístico; le quita el riesgo documental.
+
+## Receta 109 — El parche de dos bytes: recuperar el país de destino que el registro nacional descarta
+
+**El problema, medido (§209):** en el registro IJE de EE. UU., byte **3535**, campo `DISPSTATECD`,
+toda repatriación a un país distinto de Canadá se guarda como **`XX`** y el literal `DISPSTATE`
+queda **en blanco**. El país **se conoce** y **se descarta**.
+
+**Qué construir:** una **extensión FHIR de país de disposición** más el almacén paralelo que la
+conserva, en el único lugar donde el dato existe antes de perderse: **el expediente de la funeraria**.
+
+**Cómo se enchufa, pieza por pieza:**
+
+| Paso | Pieza | Licencia | Detalle |
+|---|---|---|---|
+| 1. Capturar | `SD_DispositionLocation` de https://github.com/HL7/vrdr | **CC0-1.0** | `address 1..1`; **poblar `address.country`**, que el perfil no prohíbe (hereda de `USCoreLocation`) |
+| 2. Serializar | https://github.com/nightingaleproject/vrdr-dotnet | **Apache-2.0** | emite el bundle conforme |
+| 3. Validar | https://github.com/nightingaleproject/canary | **Apache-2.0** | comprobar que el bundle sigue siendo **conforme** con la extensión puesta |
+| 4. Enviar | https://github.com/nightingaleproject/Reference-NCHS-API | **Apache-2.0** | el envío oficial **va a seguir perdiendo el país**: eso es correcto y esperado |
+| 5. Conservar | almacén propio, clave = identificador del caso | — | **aquí vive el dato que el Estado tira** |
+
+⚠️ **La regla honesta, y es la que hace la receta defendible:** esto **no** arregla la estadística
+nacional. El envío a NCHS pasa por el ancho fijo IJE, que **no tiene campo** (§210). Lo que la
+receta produce es **un registro privado, completo y exportable del corredor real**, propiedad del
+operador. **No se venda como «cumplimiento mejorado»: véndase como el activo de datos que el
+formato nacional no permite acumular** — y que, por la §209, **nadie más tiene.**
+
+**Por qué el cliente no lo tiene hoy:** porque su software (si lo tiene) implementa el value set tal
+cual, y el value set dice `XX`.
+
+## Receta 110 — Expediente de salida multirregión, con las fechas y los nombres de documento reales
+
+**Qué hace:** por corredor, produce la lista de documentos con su emisor y su plazo, y **bloquea la
+compra del vuelo** hasta que el documento que condiciona el embarque está en mano.
+
+**La regla de negocio que ordena todo, tomada de la guía forense británica:** *no reservar vuelo de
+repatriación hasta tener en mano la autorización firmada del coroner*. **Generalizada: el gatillo del
+vuelo es el documento de autorización de salida, no el certificado de defunción.** Es la única
+validación que ahorra dinero real, porque un vuelo de carga HUM reemitido se paga entero.
+
+| Región | Documento que condiciona la salida | Emisor | Plazo medido |
+|---|---|---|---|
+| **EMEA / Reino Unido** | **Form 104**, notificación de intención de retirar un cuerpo de Inglaterra y Gales, + **autorización firmada del coroner** | coroner | **4 días**; ⚠️ las fuentes discrepan entre «4 días hábiles» y «4 días claros», y el coroner **puede acortarlo**. Las cenizas **no** requieren autorización |
+| **EMEA / Polonia** | permiso de traslado + certificado del cónsul (art. 14 de la ley de cementerios de **1959**) | inspector sanitario de distrito | **3 días** para emitir |
+| **NA / EE. UU.** | **consular mortuary certificate** + declaración del director funerario + permiso de tránsito | consulado + funeraria | sin plazo publicado; ⚠️ el Departamento de Estado **no tiene fondos** para repatriar |
+| **NA / México** | permiso de exportación + certificado de embalsamamiento + certificado de ausencia de infección | autoridad mexicana | ⚠️ **si la muerte no fue natural, no se autoriza cremación**; sólo el familiar legal puede autorizar |
+| **APAC / Singapur** | **Coffin (Import) Permit** de la NEA | NEA | ⚠️ **a extranjeros no se les suele permitir el ingreso de cuerpo para INHUMACIÓN** (falta de espacio): la ruta real es cremación |
+| **APAC / Australia** | contenedor **herméticamente sellado**, bajo dirección o control de un coroner o director funerario australiano | biosecurity | cenizas: **sin permiso, sin certificado de defunción, sin certificado de cremación** |
+| **LATAM / Perú** | acta de defunción **apostillada** + constancia de embalsamamiento + certificado de ausencia de enfermedad contagiosa, **todos apostillados**; autopsia si muerte violenta | consulado | página consular actualizada **2026-10-21** |
+| **LATAM / Argentina** | ⚠️ **el consulado NO otorga permisos**: el trámite va directo con la funeraria; documentación extranjera **apostillada** | funeraria | — |
+
+**El cuello de botella real, y es el que hay que automatizar primero: LA APOSTILLA.** Es el único
+requisito que aparece en Perú, Argentina, Colombia y México a la vez, **tiene su propio plazo
+independiente**, y **se tramita en el país donde se emitió el documento** — es decir, lejos de la
+familia. Un expediente que no modela la apostilla como paso con plazo propio **subestima el
+calendario entero.**
+
+⚠️ **Todas las filas provienen de páginas gubernamentales y consulares citadas por terceros, no de
+texto primario (§216).** Re-verificar antes de usar en producción.
+
+## Patrón 46 — «Leer el badge es leer una afirmación»: qué hacer con el único producto del plano
+
+Aplicación del Patrón 37 («leer el diseño, no importar el código») al modo de fallo **29.º**.
+
+`rickjeffsolutions/repatria-desk` es **el producto exacto** de esta receta —*«Repatriation case
+management for mortuary logistics coordinators, consular liaisons, and licensed funeral
+directors»*— y es **propietario con todos los derechos reservados** (`LICENSE`, `LICENSE.md`,
+`LICENCE`, `COPYING`: **404 los cuatro**; README línea 146).
+
+**Qué se toma y qué no:**
+- **Se toma la DESCOMPOSICIÓN FUNCIONAL** que el README expone: caso, coordinador logístico, enlace
+  consular, director funerario habilitado. **Son los cuatro roles del dominio**, y coinciden con los
+  que la norma CC0 ya modela (`SD_FuneralHome`, `SD_Mortician`). **Convergencia independiente: dos
+  fuentes sin relación describen los mismos actores.** Eso valida el modelo de dominio.
+- **No se toma NADA de código**, ni se cita como referencia de capacidad.
+- **No se creen sus números.** `countries-52` y `airline_partners-31` son badges cuyo enlace de
+  build apunta a **`ci.repatria.internal`**, un host **no resoluble**. **Inauditables por
+  construcción.** Si un cliente los trae a una reunión como benchmark competitivo, **la respuesta
+  medida es que no son verificables**, y eso es información útil para el cliente.
+
+**Regla general para la flota:** un badge de shields.io es texto que el autor eligió. **No es
+metadato de licencia, no es una medición, y un badge cuyo destino es `()` o un host `.internal` es
+una afirmación sobre sí mismo.** Mídase con `ls-remote`, `search/repositories` y los bytes del
+archivo de licencia.

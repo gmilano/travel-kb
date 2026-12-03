@@ -3237,3 +3237,144 @@ vocabulario legal), **leer el diseño de `tip-out-truth` sin importar una línea
 **escribir la tabla normativa fechada de cero** copiando la *arquitectura* —no el código— de
 `crmleaf/payroll-core`: tablas con fecha de vigencia separadas de la calculadora. El reloj se
 **integra por API**, no se deriva, y así el AGPL de Kimai queda fuera del derivado.
+
+## Substrato del plano del viajero fallecido (35.ª pasada, 2026-12-03)
+
+### ★★★ EL HALLAZGO CENTRAL DE LA PASADA: EL FORMATO NACIONAL DE MORTALIDAD DE EE. UU. SABE DÓNDE NACISTE, DÓNDE VIVÍAS Y DÓNDE MORISTE — EN CUALQUIER PAÍS — PERO NO ADÓNDE FUE TU CUERPO, SALVO QUE FUERA A UN ESTADO DE EE. UU. O A UNA PROVINCIA CANADIENSE
+
+Esto no es una ausencia inferida de un corpus: es una **asimetría medida dentro de un único
+registro**, que es evidencia mucho más fuerte. Medido sobre
+`nightingaleproject/ruby-ije`, `lib/ije/mortality_format.rb` (el formato **IJE**, *Inter-Jurisdictional
+Exchange*, el ancho fijo con que las jurisdicciones de EE. UU. envían defunciones a NCHS):
+**248 campos declarados, registro de 4 999 caracteres.**
+
+**Hay SEIS campos de país en el registro:**
+
+| Campo | Posición | Qué ubica |
+|---|---|---|
+| `birthplace_country` | 212–213 | dónde **nació** |
+| `decedents_residence_country` | 226–227 | dónde **vivía** (código) |
+| `decedents_residence_country_name` | 1652–1679 | dónde **vivía** (literal, 28 car.) |
+| `country_of_death_code` | 4325–4326 | dónde **murió** (código) |
+| `country_of_death_literal` | 4327–4354 | dónde **murió** (literal, 28 car.) |
+| `ssa_foreign_country_indicator` | 4358 | indicador de país extranjero para la SSA |
+
+**Y NINGUNO está del lado de la disposición del cuerpo.** Los cuatro campos de destino son:
+
+| Campo | Posición | Alcance geográfico |
+|---|---|---|
+| `state_us_territory_or_canadian_province_of_disposition_code` | 3534–3535 | estado EE. UU., territorio o **provincia canadiense** |
+| `disposition_state_or_territory_literal` | 3536–3563 | ídem, literal |
+| `disposition_city_code` | 3564–3568 | ciudad |
+| `disposition_city_literal` | 3569–3596 | ciudad, literal |
+
+Los diseñadores **sabían** modelar un país extranjero: lo hicieron seis veces. **Eligieron no
+modelarlo para el destino del cuerpo.**
+
+### El dato exacto: toda repatriación fuera de Norteamérica se guarda como DOS BYTES — `XX`
+
+Verificado en la **tabla de mapeo oficial del propio estándar**,
+`HL7/vrdr` → `input/images/IJE_File_Layouts_and_FHIR_Mapping_24-06-21.csv` (378 353 B, 3 345 líneas,
+**CC0-1.0**). La fila 214 del mapeo, extraída con un parser CSV (no con grep, para no truncar):
+
+| Columna del mapeo | Valor verbatim |
+|---|---|
+| `Name` | `DISPSTATECD` |
+| `Field #` | `202` |
+| `Beginning Location` | `3535` |
+| `Length` | `2` |
+| `Contents` | `State, U.S. Territory or Canadian Province of Disposition - code` |
+| `Profile` / `Field` | `DispositionLocation` / `address.state` |
+| `Comments` | `[ValueSetStatesTerritoriesAndProvincesVitalRecords]` |
+| `Code Structure Description` | `ZZ = UNKNOWN OR BLANK U.S. STATE OR TERRITORY OR UNKNOWN/ UNCLASSIFIABLE COUNTRY` · **`XX = COUNTRY IS CANADA BUT UNKNOWN CANADIAN PROVINCE OR ANY COUNTRY THAT IS KNOWN, BUT NOT U.S. OR CANADA`** |
+
+**Léase despacio la definición de `XX`: «CUALQUIER PAÍS QUE SE CONOCE, PERO QUE NO ES EE. UU. NI
+CANADÁ».** México, Perú, Guatemala, Filipinas, Polonia, Nigeria: **los seis mismos dos caracteres,
+en el byte 3535 del registro nacional de mortalidad.** Y el campo literal contiguo, `DISPSTATE`,
+lleva la instrucción *«Valid state, U.S. territory or Canadian province literal, **otherwise
+blank**»* — es decir, **en blanco para todo destino extranjero**.
+
+**El dato no falta porque nadie lo sepa.** El director funerario que firma el certificado conoce el
+país de destino: lo necesita para el *laissez-passer*, para la aerolínea y para el consulado. **El
+value set lo descarta.** La búsqueda sobre el mapeo lo confirma por el lado positivo:
+`Birthplace--Country` (`BPLACE_CNT`) **sí** está mapeado; de las cuatro filas de disposición,
+**ninguna es de país**.
+
+**Consecuencia, y es la que explica todo el plano:** no existe —ni puede existir a partir de esta
+fuente— una estadística de cuántos cuerpos salieron de EE. UU. hacia cada país. Por la **regla del
+dato público de la pasada 8 de retail** (*donde no hay dataset publicado no hay nada que envolver,
+y por tanto no hay software*), la ausencia total de código del plano queda **explicada por un value
+set de dos caracteres**. Es la derivación más corta que este KB ha conseguido entre una decisión de
+formato y un vacío de mercado.
+
+### El lado FHIR repite la asimetría, pero es más matizado — y hay que decirlo con precisión
+
+`HL7/vrdr` → `input/fsh/profiles/SD_DispositionLocation.fsh`, íntegro y verbatim en lo relevante:
+`address 1..1` (**obligatorio**), `* address.city ^short = "City"`, `* address.state ^short =
+"State"`, `* type = LocationTypeCS#disposition`. **No hay ninguna restricción ni etiqueta para
+`address.country`.**
+
+⚠️ **Honestidad técnica, porque la afirmación fácil sería falsa:** el perfil hereda de
+`LocationVitalRecords`/`USCoreLocation`, y el tipo `Address` base de FHIR **sí tiene** elemento
+`country`; el perfil **no lo prohíbe**. Lo correcto es: **la norma no exige ni etiqueta un país de
+destino del cuerpo, y su única codificación de «salió» es de alcance estatal** — así que una
+implementación conforme no está obligada a transportarlo, y el viaje de ida y vuelta a IJE **no
+puede preservarlo** porque del otro lado no hay campo. **El cuello de botella es el ancho fijo
+heredado, y es demostrablemente lesivo para exactamente una cosa: adónde fue el cuerpo.**
+
+Y el value set lo remata — `input/fsh/valuesets/VS_MethodOfDisposition.fsh`, los siete códigos
+completos: `Entombment`, **`Removal from state`** (SNOMED `449941000124103`), `Donation`,
+`Cremation`, `…deceased and buried`, `OTH`, `UNK`. **La única manera normalizada de decir que un
+cuerpo se fue del país es un código que dice «removal from STATE».**
+
+### Capa fundacional utilizable, con licencia leída
+
+| Repo | Licencia real | ★ | Papel en el substrato |
+|---|---|---|---|
+| https://github.com/HL7/vrdr | **CC0-1.0** (`sushi-config.yaml`) | 7★ | el modelo de datos; incluye `SD_FuneralHome`, `SD_Mortician`, `SD_DispositionLocation` |
+| https://github.com/nightingaleproject/ruby-ije | Apache (gemspec, cadena no-SPDX) | 1★ | **la única implementación abierta del ancho fijo IJE**; 248 campos enumerados |
+| https://github.com/nightingaleproject/vrdr-dotnet | **Apache-2.0** 11 351 B | 13★ | ida y vuelta FHIR↔IJE en .NET |
+| https://github.com/nightingaleproject/Reference-NCHS-API | **Apache-2.0** 11 357 B | 10★ | el contrato del ingestor federal |
+| https://github.com/HL7/fhir-bfdr | **CC0-1.0** (`sushi-config.yaml`) | 4★ | nacimiento/muerte fetal; comparte el mapeo |
+| https://github.com/cityssm/sunrise-cms | **MIT** 1 106 B | 21★ | el extremo físico: parcela, inhumación, registro de cementerio |
+
+### ⚠️ El `README` de `ruby-ije` miente por omisión y el gem publicado NO PUEDE FUNCIONAR
+
+Defecto de empaquetado verificado, y es demostrable en dos líneas. El `ije.gemspec` declara
+`s.files = ["lib/ije.rb"]` —**un solo archivo**— mientras que el formato entero vive en
+`lib/ije/mortality_format.rb`, que queda **fuera del gem**. Y el contenido completo de `lib/ije.rb`
+es exactamente una línea:
+
+```ruby
+require_relative 'ije/mortality_format'
+```
+
+**El gem construido contiene un archivo cuya única instrucción es cargar un archivo que el gem no
+incluye.** Falla al requerirse. **Regla: el repo es utilizable; el artefacto publicado no. Clonar,
+no instalar.** (Extiende el Patrón 36 de este KB —leer el manifiesto de empaquetado— de *«sirve para
+la licencia»* a *«sirve para saber si lo publicado funciona»*.)
+
+### Autoría medida, y explica la existencia de toda la capa
+
+Dos artefactos independientes del mismo cuerpo de código apuntan al mismo financiador:
+el **apéndice** del Apache de `vrdr-dotnet` lleva relleno `Copyright 2019 **The MITRE Corporation**`,
+y el `ije.gemspec` declara `s.email = 'krautscheid@**mitre.org**'`. MITRE opera FFRDC para agencias
+federales de EE. UU. **Esta capa no existe porque la industria funeraria la pidiera: existe porque
+una agencia federal pagó a un FFRDC para construir el tramo de interoperabilidad que el ingestor
+necesita.** Y de ahí la forma del plano: **la aplicación murió y las librerías viven.**
+`nightingaleproject/nightingale` —literalmente *«An Open Source Next Generation Electronic Death
+Registration System»*, 13★— **no tiene archivo de licencia y su último empuje es 2023-03-08**,
+mientras `vrdr-dotnet` (2026-11-30) y `vital-records-dotnet` (2026-11-24) siguen vivos.
+**Lo que el ingestor consume se mantiene; lo que el usuario final operaría, no.**
+
+### La regla del `pushed_at` reproducida, 5.ª vez en este KB
+
+Medido por clon superficial y `git log -1` sobre la rama por defecto:
+
+| Repo | `pushed_at` (search) | Último commit real | Divergencia |
+|---|---|---|---|
+| `HL7/vrdr` | 2026-12-01 | **2026-05-27** | **~6 meses** |
+| `nightingaleproject/ruby-ije` | 2020-10-27 | 2020-10-27 | ninguna |
+
+**`HL7/vrdr` parece tocado anteayer y su línea principal lleva medio año quieta.** La norma del plano
+es el repo cuya frescura aparente engaña más. 1 de 2 medidos diverge; **medir, no suponer.**

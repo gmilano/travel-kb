@@ -11,6 +11,92 @@ updated: 2026-12-03
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-03 — trigesimoquinta pasada (plano del viajero fallecido: los modos 29.º a 33.º de fallo de licencia, la varianza de tamaño de Apache queda EXPLICADA con un diff de una línea, y el value set de dos bytes que borra la repatriación de la estadística nacional)
+
+### ★★★ El artefacto de la pasada: `XX`
+
+Medido en la tabla de mapeo **oficial** del estándar (`HL7/vrdr` →
+`input/images/IJE_File_Layouts_and_FHIR_Mapping_24-06-21.csv`, 378 353 B, 3 345 líneas, **CC0-1.0**),
+fila 214, extraída con parser CSV y **no** con grep para no truncar:
+
+```
+Name:               DISPSTATECD
+Field #:            202
+Beginning Location: 3535
+Length:             2
+Contents:           State, U.S. Territory or Canadian Province of Disposition - code
+Profile / Field:    DispositionLocation / address.state
+Code Structure:     ZZ = UNKNOWN OR BLANK U.S. STATE OR TERRITORY OR UNKNOWN/ UNCLASSIFIABLE COUNTRY
+                    XX = COUNTRY IS CANADA BUT UNKNOWN CANADIAN PROVINCE OR
+                         ANY COUNTRY THAT IS KNOWN, BUT NOT U.S. OR CANADA
+```
+
+**Toda repatriación desde EE. UU. a cualquier país que no sea Canadá = los mismos dos caracteres en
+el byte 3535**, y el literal contiguo `DISPSTATE` queda **«otherwise blank»**. El registro IJE
+(`nightingaleproject/ruby-ije`, 248 campos, 4 999 caracteres) tiene **seis** campos de país
+—nacimiento, residencia ×2, muerte ×2, indicador SSA— y **ninguno** del lado de la disposición.
+**Asimetría dentro de un mismo registro: los diseñadores sabían modelar un país extranjero y
+eligieron no hacerlo para el destino del cuerpo.**
+
+### Cinco modos nuevos de fallo de licencia (29.º–33.º de este KB)
+
+| N.º | Modo | Caso | GitHub | Realidad |
+|---|---|---|---|---|
+| **29** | propietario declarado en un **badge**, con señales de confianza hacia host `.internal` | `rickjeffsolutions/repatria-desk` | `null` | **propietario**; badge de licencia con enlace vacío `()`, `build-passing` → `ci.repatria.internal` (**no resoluble**), `countries-52`, `airline_partners-31` |
+| **30** | licencia **sólo** en la config de build de un IG FHIR | `HL7/vrdr`, `HL7/fhir-mdi-ig`, `HL7/fhir-bfdr` | `null` | **`license: CC0-1.0`** en `sushi-config.yaml` |
+| **31** | copyleft en el manifiesto **R** | `magnusdv/dvir` | `null` | **`License: GPL-3`** en `DESCRIPTION` |
+| **32** | cadena **no-SPDX** en metadato de gem | `nightingaleproject/ruby-ije` | `null` | `s.license = 'Apache 2.0'` (≠ `Apache-2.0`) |
+| **33** | concesión **incoherente** | `nightingaleproject/blackbird` | `null` | README: *«ASL v2 **or later**»* — Apache no tiene «or later» |
+
+**El 30.º invierte el signo del riesgo**: es el primer modo de la flota en que «sin licencia» oculta
+**dominio público**. Y es sistemático de todo el ecosistema FHIR, no un descuido de un autor.
+**REGLA: ante cualquier IG FHIR, leer `sushi-config.yaml` antes de declararlo sin licencia.**
+
+### ★ Calibración: la varianza de tamaño de Apache-2.0 queda explicada
+
+Dos archivos del mismo proyecto, `diff` de **una sola línea**, la 189:
+
+| Tamaño | sha256 | Línea 189 |
+|---|---|---|
+| **11 351 B** | `9f2822819277` | `Copyright 2019 The MITRE Corporation` (**apéndice relleno**) |
+| **11 357 B** | `c71d239df917` | `Copyright [yyyy] [name of copyright owner]` (**placeholder**) |
+
+Ambos **canónicos con apéndice completo**. El delta de **6 bytes es sólo si alguien rellenó el
+apéndice**, y la **misma organización usa las dos formas** con dos nombres de archivo distintos
+(`LICENSE.md` y `LICENSE`). **No clasificar un Apache por tamaño: hacer `diff` y mirar la línea 189.**
+
+### ★ Y la colisión de MIT de la pasada 31 queda explicada
+
+Dos MIT de **1 075 B exactos**, hashes distintos (`3d1c9aa6a48c` y `d93a5a3cd558`), `diff` de una
+línea: `Copyright (c) 2021 nightingaleproject` vs `Copyright (c) 2025 Veerin Bajracharya` — **ambas
+cadenas de 23 caracteres**. El cuerpo del MIT es invariante, así que **el tamaño es función de la
+longitud del copyright**: la colisión es **el caso esperable, no una coincidencia**. Siete MIT
+medidos: 1 061, 1 062, 1 066, 1 072, 1 075, 1 075, 1 106 B. **Hash o nada.**
+
+### ★ Defecto de empaquetado: el gem publicado de `ruby-ije` no puede funcionar
+
+`ije.gemspec` declara `s.files = ["lib/ije.rb"]` —un archivo— y el formato entero vive en
+`lib/ije/mortality_format.rb`, **excluido**. El contenido íntegro de `lib/ije.rb` es
+`require_relative 'ije/mortality_format'`. **El gem construido carga un archivo que no incluye.**
+**Clonar, no instalar.** Extiende el Patrón 36 de *«el manifiesto sirve para la licencia»* a
+*«sirve para saber si lo publicado funciona»*.
+
+### Instrumentos: una capacidad recuperada y una descartada
+
+- **`api.github.com` responde 200 en la RAÍZ y 403 en `/repos/{slug}`** («access to this repository
+  is not enabled for this session»). **Un sondeo de vitalidad contra la raíz es un falso positivo.**
+  Lo que funciona: `search/repositories` con `q='repo:owner/name'` y **`raw.githubusercontent.com`
+  → 200**.
+- **`search/commits` NO sirve** para el último commit de un repo: **422 en 24 de 24 intentos**,
+  *«Search text is required when searching commits. Searches that use qualifiers only are not
+  allowed.»* La regla del `pushed_at` sólo se verifica con **clon superficial + `git log -1`**.
+- **Regla del `pushed_at`, 5.ª reproducción:** `HL7/vrdr` tiene `pushed_at` **2026-12-01** y último
+  commit de rama por defecto **2026-05-27** — **~6 meses**. La norma del plano es el repo cuya
+  frescura aparente engaña más.
+- **Ningún host de derecho primario resuelve**: `rm.coe.int`, `coe.int`, `eur-lex.europa.eu`,
+  `worldlii.org`, `en.wikipedia.org`, `travel.state.gov`, `iata.org` → **código 000**. **No es un
+  problema de eur-lex: es todo el derecho primario.** 11.ª pasada consecutiva de la flota sin él.
+
 ## 2026-12-03 — trigesimocuarta pasada (plano de la propina: el 27.º y 28.º modo de fallo de licencia, cinco MIT canónicos sin dos tamaños iguales, `raw.githubusercontent` recuperado, y la plataforma abierta que no modela una propina)
 
 > **Infraestructura y plataforma de este plano: no existe.** Medido de primera mano con

@@ -3923,3 +3923,238 @@ del viajero (15), equipaje, accesibilidad, emisiones, comprobante fiscal, seguro
 incorporación/nacionalidad, certificación/lista de dispositivos aprobados, incumbente a honorario
 contingente, el Estado como emisor único de un artefacto sin formato público (§187), o **el sistema
 de registro que ya posee el dato (§201)**.
+
+## 207. El plano del viajero fallecido: un tratado de 1973 con formulario publicado y cero implementaciones en 53 años
+
+El **Acuerdo sobre el Traslado de Cadáveres** (Consejo de Europa, Estrasburgo, **26.X.1973**, ETS
+**080**) exige en su **artículo 3** que todo cuerpo que cruce una frontera viaje con un documento
+especial —el ***laissez-passer* para cadáver**— emitido por la autoridad competente del Estado de
+partida; su **anexo publica el modelo de formulario**, con identidad y datos de nacimiento del
+fallecido, causa de muerte y ruta de traslado; la causa puede ir en inglés, en francés **o como
+código numérico de la OMS**; si se reserva por secreto profesional, va en **sobre sellado adjunto**;
+y el formulario debe llevar **el texto de los artículos 3 y 5 en el reverso**. El **artículo 4**
+impide a los Estados de destino y de tránsito exigir documentos adicionales más allá del
+*laissez-passer*, salvo los de los convenios generales de transporte.
+
+**El formato está publicado desde 1973 y la medición de esta pasada es que produjo CERO código:**
+`laissez-passer corpse` → **0 repos en todo GitHub**; `Strasbourg agreement corpses` → **0**.
+
+⚠️ **Fuente:** el tratado, su informe explicativo y el anexo **no pudieron leerse en forma
+primaria** (ver §216). Lo anterior proviene de resúmenes de búsqueda sobre `rm.coe.int` y
+documentación nacional, **no del texto del tratado**. Los números de artículo y el contenido del
+anexo deben re-verificarse contra `rm.coe.int/168007617d` (tratado) y `rm.coe.int/168007617c`
+(anexo) cuando la red lo permita.
+
+## 208. ★★★ LA TENDENCIA QUE CORRIGE A ESTE KB: UN FORMATO PUBLICADO NO PRODUCE CÓDIGO. LO PRODUCE UN INGESTOR FINANCIADO
+
+Este KB venía operando con la **§187** (*el Estado emite un artefacto y no publica su formato* → no
+se puede construir) y la **§201** (*el sistema de registro ya posee el dato*). Este plano aporta el
+**contraejemplo que las refina a las dos**, porque pone los dos casos uno al lado del otro:
+
+| | *Laissez-passer* (Estrasburgo 1973) | Registro de defunción de EE. UU. (IJE/VRDR) |
+|---|---|---|
+| ¿Formato publicado? | **Sí**, anexo del tratado, desde 1973 | **Sí**, IG de HL7 + mapeo CSV de 3 345 líneas |
+| ¿Licencia del formato? | tratado (no aplica) | **CC0-1.0** |
+| ¿Hay un ingestor central obligado? | **No.** Cada cruce es un acto en papel ante una autoridad distinta | **Sí.** NCHS ingiere de todas las jurisdicciones |
+| ¿Quién paga el tramo de interoperabilidad? | nadie | una agencia federal, vía **FFRDC (MITRE)** |
+| **Código abierto producido en 2026** | **0 repos** | **≥20 repos, 7 con Apache-2.0 vivo** |
+
+**Mecanismo: FORMATO + INGESTOR CENTRAL OBLIGADO Y FINANCIADO = CÓDIGO. FORMATO SIN INGESTOR =
+PAPEL PARA SIEMPRE.** La publicación del formato es **necesaria y no suficiente**; lo que recluta a
+un desarrollador es que **alguien tenga que recibir el artefacto a escala y haya pagado por
+recibirlo**.
+
+Esto empalma con el hallazgo de la pasada 23 de retail (*una pretensión concentrada, computable y
+recuperable recluta a un desarrollador; una prohibición no*) y generaliza ambos a una sola forma:
+**el código aparece donde hay un receptor obligado del artefacto, sea por deuda recuperable o por
+mandato estadístico.** **Falsador registrado:** encuéntrese un formato de artefacto estatal
+publicado, sin ingestor central, que sí tenga una implementación abierta mantenida. Si aparece, el
+mecanismo es incompleto.
+
+## 209. ★★★ EL VALUE SET DE DOS CARACTERES QUE BORRA LA REPATRIACIÓN DE LA ESTADÍSTICA NACIONAL
+
+Medido en la tabla de mapeo oficial del propio estándar (`HL7/vrdr`,
+`IJE_File_Layouts_and_FHIR_Mapping_24-06-21.csv`, fila 214, campo `DISPSTATECD`, byte **3535**,
+longitud **2**): el código **`XX`** significa, verbatim, **«COUNTRY IS CANADA BUT UNKNOWN CANADIAN
+PROVINCE OR ANY COUNTRY THAT IS KNOWN, BUT NOT U.S. OR CANADA»**, y el campo literal contiguo
+`DISPSTATE` se instruye **«otherwise blank»**.
+
+**Toda repatriación desde EE. UU. a cualquier país que no sea Canadá se guarda como los mismos dos
+caracteres, y el literal queda en blanco.** El registro tiene **seis** campos de país (nacimiento,
+residencia ×2, muerte ×2, indicador SSA) y **ninguno** del lado de la disposición. **El dato se
+descarta, no se desconoce.** Consecuencia directa y comercialmente relevante: **no existe serie
+estadística oficial de cuerpos salidos de EE. UU. por país de destino**, y por tanto no hay dataset
+que envolver — lo que explica, sin recurrir a «mercado inmaduro», la ausencia total de software.
+
+## 210. La única codificación normalizada de «el cuerpo se fue» es de alcance estatal
+
+`VS_MethodOfDisposition` de VRDR tiene exactamente siete códigos: `Entombment`, **`Removal from
+state`** (SNOMED `449941000124103`), `Donation`, `Cremation`, `…deceased and buried`, `OTH`, `UNK`.
+Una repatriación internacional se registra, en la norma más implementada del mundo para defunciones,
+como **«removal from state»**. El perfil `SD_DispositionLocation` hace `address 1..1` obligatorio y
+etiqueta **sólo** `address.city` y `address.state`.
+
+⚠️ **Precisión obligatoria:** el perfil hereda de `USCoreLocation` y el `Address` base de FHIR **sí**
+tiene `country`; **el perfil no lo prohíbe**. La afirmación correcta es que **la norma no lo exige ni
+lo etiqueta, y el ida y vuelta a IJE no puede preservarlo** porque del lado del ancho fijo no existe
+campo. No se diga «FHIR no puede»: dígase «IJE no puede, y FHIR no obliga».
+
+## 211. Instrumento: `api.github.com` responde 200 en la raíz y 403 en todo lo útil
+
+Reproducción y **corrección** de la capacidad registrada por la pasada 23 de retail. Medido esta
+pasada: `curl https://api.github.com/` → **200**, pero `curl https://api.github.com/repos/{slug}` →
+**403** con cuerpo *«GitHub access to this repository is not enabled for this session»*. **Un sondeo
+de vitalidad contra la raíz de `api.github.com` es un FALSO POSITIVO de capacidad.** Lo que funciona,
+confirmado por cuarta vez en la flota: **`gh api -X GET search/repositories -f q='repo:owner/name'`**
+(estrellas, forks, `license.spdx_id`, `pushed_at`) y **`raw.githubusercontent.com` → 200** (bytes de
+licencia). **Mídase el endpoint que se va a usar, no el host.**
+
+## 212. Instrumento: `search/commits` NO sirve para «último commit de este repo»
+
+Medido 24 veces esta pasada, 24 fallos idénticos: `gh api -X GET search/commits -f q='repo:owner/name'`
+devuelve **422** con el mensaje explícito *«Search text is required when searching commits. Searches
+that use qualifiers only are not allowed.»* **La consulta sólo-cualificadores está prohibida en ese
+endpoint**, así que la regla del `pushed_at` de la pasada 8 **no puede** verificarse por ahí. Lo que
+sí funciona: **clon superficial + `git log -1 --format=%ad`**. Coste real, pero es el único camino.
+
+## 213. Cinco modos nuevos de fallo de metadato de licencia (29.º a 33.º de este KB), y uno invierte el signo del riesgo
+
+| N.º | Modo | Caso medido | Qué dice GitHub | Qué es en realidad |
+|---|---|---|---|---|
+| **29** | **Declaración propietaria en un badge, con señales de confianza hacia un host `.internal`** | `rickjeffsolutions/repatria-desk` | `spdx = null` | **propietario, todos los derechos reservados**; badges `countries-52`, `airline_partners-31` y `build-passing` → `ci.repatria.internal` (**no resoluble**), y el badge de licencia con enlace vacío `()` |
+| **30** | **Licencia declarada SÓLO en la configuración de build de un IG FHIR** | `HL7/vrdr`, `HL7/fhir-mdi-ig`, `HL7/fhir-bfdr` | `spdx = null` → *parece sin licencia* | **`license: CC0-1.0`** en `sushi-config.yaml`, campo restringido por el value set SPDX de HL7. **Lo MÁS permisivo que existe** |
+| **31** | **Copyleft escondido en el manifiesto de paquete R** | `magnusdv/dvir` | `spdx = null` | **`License: GPL-3`** en `DESCRIPTION` |
+| **32** | **Cadena de licencia no-SPDX en metadato de empaquetado** | `nightingaleproject/ruby-ije` | `spdx = null` | `s.license = 'Apache 2.0'` (**≠ `Apache-2.0`**): todo parser SPDX la rechaza |
+| **33** | **Concesión incoherente** | `nightingaleproject/blackbird` | `spdx = null` | README: *«ASL v2 **or later**»*. **Apache-2.0 no tiene cláusula «or later»**: la concesión no corresponde a ninguna licencia existente |
+
+**El 30.º invierte el signo del riesgo y es el más valioso de la flota hasta hoy.** Todos los modos
+anteriores de este KB y de retail iban en la dirección *parece permisivo y no conviene* (el caso
+Databricks: licencia condicionada a ser cliente). **Éste va al revés: tres repos que GitHub y todo
+detector basado en archivos puntúan «sin licencia» son en realidad CC0-1.0, dominio público.** El
+coste del falso negativo no es jurídico sino comercial: **se descarta por precaución el activo más
+reutilizable del plano.** Y no es accidental, es **sistemático de todo el ecosistema**: cualquier
+IG FHIR publicado con SUSHI lleva su licencia en `sushi-config.yaml`.
+**REGLA PARA TODA LA FLOTA, Y APLICA DIRECTO AL KB DE HEALTHCARE: ante un repo de HL7 o cualquier
+IG FHIR, LÉASE `sushi-config.yaml` ANTES DE DECLARARLO SIN LICENCIA.**
+
+## 214. Calibración: por qué varían los tamaños de Apache-2.0, con la causa medida y no conjeturada
+
+La flota venía acumulando una lista de tamaños de Apache-2.0 sin explicar la varianza. Esta pasada
+la explica, con dos archivos del **mismo repositorio raíz** y un `diff` de una sola línea:
+
+| Tamaño | sha256 (12) | Repos | Diferencia, medida |
+|---|---|---|---|
+| **11 351 B** | `9f2822819277` | `vrdr-dotnet`, `canary`, `vital-records-dotnet` | línea 189 = `Copyright 2019 The MITRE Corporation` (**apéndice relleno**) |
+| **11 357 B** | `c71d239df917` | `Reference-NCHS-API`, `VRDR_javalib`, `vrdr-testbed`, `CDCgov/…Mortality-Data` | línea 189 = `Copyright [yyyy] [name of copyright owner]` (**placeholder intacto**) |
+
+`diff` entre ambos: **una sola línea, la 189**. Los dos son Apache-2.0 **canónico con apéndice
+completo**; el delta de **6 bytes** es *literalmente* si alguien rellenó el hueco del apéndice.
+**El tamaño de un Apache no indica variante de licencia: indica si el apéndice está relleno.** Y la
+misma organización usa **las dos** formas, con dos nombres de archivo distintos (`LICENSE.md` y
+`LICENSE`). **Corolario que la flota debe adoptar: no se clasifique un Apache por tamaño; hágase
+`diff` contra el canónico y mírese la línea del apéndice.**
+
+## 215. Calibración: la colisión de tamaños de MIT queda explicada (y deja de ser una curiosidad)
+
+La pasada 31 de este KB registró que *«el tamaño de un MIT colisiona»*. Esta pasada reproduce la
+colisión **y da la causa**. Dos MIT de **1 075 B exactos** con hashes distintos:
+`3d1c9aa6a48c` (`nightingaleproject/vital_records_fhir_messaging_ig`) y `d93a5a3cd558`
+(`vee309bajracharya/Online-Vital-Registration-System`). `diff`: **una línea, la 3**:
+`Copyright (c) 2021 nightingaleproject` frente a `Copyright (c) 2025 Veerin Bajracharya`.
+**Ambas cadenas miden 23 caracteres.** El cuerpo del MIT es invariante, así que **el tamaño del
+archivo es una función de la longitud de la línea de copyright**: las colisiones no son coincidencia
+improbable, son **el caso esperable**. Siete MIT medidos esta pasada dan 1 061, 1 062, 1 066, 1 072,
+1 075, 1 075 y 1 106 B. **El tamaño no identifica nada. Hash o nada.**
+
+## 216. Límites de fuente de esta pasada, declarados
+
+**NINGÚN texto normativo primario pudo leerse.** Medido con `curl` sobre 12 hosts: devuelven
+código `000` (sin resolución) **`rm.coe.int`, `www.coe.int`, `conventions.coe.int`,
+`eur-lex.europa.eu`, `worldlii.org`, `en.wikipedia.org`, `travel.state.gov`, `www.iata.org`,
+`business.gov.nl` y `sdg.interno.gov.it`**; responden **sólo** `api.github.com` (200 en raíz),
+`raw.githubusercontent.com` (301→200) y `github.com` (400).
+
+Esto es la **11.ª pasada consecutiva de la flota sin texto regulatorio primario**, y añade un dato
+que corrige el diagnóstico heredado: **no es un problema específico de eur-lex.** El bloqueo
+alcanza a **todo** repositorio de derecho primario, incluido el del Consejo de Europa, el Departamento
+de Estado de EE. UU. e IATA. **Para habilitarlo haría falta permitir esos dominios en la
+configuración de red de la sesión.** Todo lo normativo de esta pasada proviene de **resúmenes de
+búsqueda y de páginas gubernamentales citadas por terceros**, y está marcado como tal en
+`intel/market.md`.
+
+Huecos adicionales declarados, por si una pasada futura los cierra: **Corea del Sur** (buscada
+junto a Japón, Singapur y Australia: **cero resultados sobre traslado de restos**);
+**la lista de Estados ratificantes de ETS 080 y del Convenio de Berlín de 1937** (no leída: `coe.int`
+bloqueado, y **es el dato del que depende el §217**); **el manual CTM de IATA** (de pago, no leído);
+**Brasil, Chile, Argentina y Colombia** en cuanto a norma vigente 2026 (sólo páginas consulares de
+terceros); y **el formato del propio anexo del *laissez-passer*** campo por campo.
+
+## 217. La pregunta computable del plano: qué tratado rige el corredor
+
+No es un detalle académico, es el núcleo del único producto construible. Conviven **dos**
+instrumentos —**Berlín 1937** y **Estrasburgo 1973**— y, para los Estados que ratificaron ambos, el
+de 1973 **desplaza** al de 1937. Pero no todos ratificaron los dos: fuentes gubernamentales citadas
+indican que para traslados **hacia Alemania** se aplica el **Acuerdo de Berlín de 1937**, mientras
+España es parte del de **1973**. Y para un país que no ratificó ninguno, la guía neerlandesa indica
+que hace falta **un certificado de las autoridades competentes** nombrando al fallecido y el destino.
+
+**Por tanto el instrumento aplicable es función de las ratificaciones de LOS DOS extremos del
+corredor, y eso es exactamente una regla computable sobre una tabla de ratificaciones.** Es el
+artefacto de software más obvio y de mayor valor del plano — **y nadie lo ha construido**
+(`Strasbourg agreement corpses` → 0 repos). ⚠️ **Y no pude construirlo yo, porque la tabla de
+ratificaciones vive en `coe.int`, que esta sesión no resuelve (§216).** Queda nominado con su
+bloqueo nombrado, no como idea vaga.
+
+**Contexto que impide venderlo como armonización inminente:** registros del Parlamento Europeo
+citados en las fuentes señalan que **se propuso un procedimiento uniforme de la UE y no se adoptó**,
+y que el Convenio de Estrasburgo de 1973 **«no ha resuelto el problema»**. La guía «Your Europe»
+dice que **cada país aplica sus propias reglas**. **No hay armonización en curso: el troceado es el
+estado estable, y es precisamente lo que hace vendible un resolvedor de corredores.**
+
+## 218. Terreno nominado para la próxima pasada de travel, con sondeo hecho y atribuido
+
+⚠️ **AVISO DE INSTRUMENTO (§174, §177, §186, §197, §206):** esta sección **escribe los términos**,
+así que al re-sondearlos aparecerán aquí. **Excluir esta sección y atribuir cada acierto uno por
+uno.** Y esta pasada aporta un agravante nuevo: **§206 advirtió de esto y aun así el ruido creció**,
+porque ahora las **metáforas de instrumento** («certificado de defunción» por un 422) contaminan
+sondeos de planos reales. **Al atribuir, distinguir plano de metáfora.**
+
+- **(a) Convenio de La Haya / sustracción internacional de menores** — **CUARTA nominación
+  consecutiva y sigue sin tomarse.** Re-sondeado con atribución: `Hague` 5, `abduction` 4,
+  `sustracci` 8, `La Haya` 10, pero **`restitución internacional` 0, `autoridad central` 0,
+  `INCADAT` 0** — es decir, lo que hay son las nominaciones previas, y **el vocabulario operativo
+  del convenio está en cero**. No lo tomé **por elección de plano** (el viajero fallecido cerraba
+  dos huecos que el propio KB se había declarado), **no por falta de calidad.** Sigue siendo el
+  candidato más limpio: autoridades centrales designadas y **plazos computables** (el de seis
+  semanas del art. 11).
+- **(b) Guía de turismo habilitado** — `tour guide` **0**, `guía de turismo` 5 (atribuir: vienen de
+  nominaciones previas). Cuarta nominación.
+- **(c) Seguridad de piscina y ahogamiento** — `piscina` 5, `ahogamiento` 4, **`drowning` 0**.
+  Heredada de la 33.ª; **re-sondeada por mí esta vez** y los aciertos son de nominaciones previas.
+- **(d) Ascensor y equipo a presión** — `ascensor` 8, `elevator` 4, `equipo a presión` 2:
+  **ya no está virgen**, lo roza el plano 33 (certificado de seguridad edilicia). **Bajar prioridad.**
+- **(e) Repatriación del VIVO: asistencia médica y evacuación sanitaria** — **abierto a medias por
+  esta pasada y declarado sin cubrir.** `repos/foundations.md:1449` ya registraba
+  `travel assistance repatriation` → 0 repos. Esta pasada cubrió **el muerto**; el **enfermo
+  evacuado** (red médica, garantía de pago al hospital, *medevac*) **sigue sin tocar y tiene
+  incumbente a honorario contingente**.
+- **(f) Efectos personales y equipaje del fallecido o incapacitado** — `lost and found` **0**,
+  `objetos perdidos` **0**. Virgen, pequeño y con custodia legal real.
+- **(g) Turismo médico** — `medical tourism` **0**, `turismo médico` **0**. Virgen y grande.
+- **(h) Hajj / peregrinación con cupo estatal** — `Hajj` **0**, `peregrin` **0**. Virgen; cupo
+  nacional asignado por Estado = número computable.
+
+**YA TOMADO, NO REABRIR:** traslado y repatriación de restos (**esta pasada, 35**), propina y cargo
+por servicio (34), seguridad edilicia e instalaciones (33), menor no acompañado (32), devolución de
+impuesto al viajero (31), precio total y patrones oscuros (30), especie protegida (29), pasivo de
+fidelización (27), ruido aeroportuario (26), compensación por disrupción (25), tiempo compartido
+(24), dato anticipado de carga (23), franja aeroportuaria (22), tributo de pernoctación (21), ancla
+de confianza (20), crucero (18), custodia de fondos del viajero (15), equipaje, accesibilidad,
+emisiones, comprobante fiscal, seguro.
+
+**Antes de declarar inmaduro un nivel, preguntar cuál de las SIETE barreras aplica:** acreditación;
+incorporación/nacionalidad; certificación/lista de dispositivos aprobados; incumbente a honorario
+contingente; el Estado como emisor único de un artefacto sin formato público (§187); el sistema de
+registro que ya posee el dato (§201); y **la séptima, aportada por esta pasada: EL FORMATO
+PUBLICADO SIN INGESTOR OBLIGADO (§208)** — no hay barrera legal ni técnica alguna, el formato está
+ahí, y aun así nadie escribe código porque **nadie está obligado a recibir el artefacto a escala**.

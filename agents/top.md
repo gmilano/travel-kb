@@ -2999,3 +2999,106 @@ CHANGES — verify against state DOL before legal use.»*
 | **Cinco MIT canónicos, cinco tamaños distintos, cinco hashes distintos, en un solo plano** | 1066, 1067, 1070, 1074 y 1078 B — `04920d0c647a`, `fcd9f27fcf8b`, `51d8f0eb8c43`, `4af081edade2`, `563265d09615`. **Ninguno de los cinco estaba ya en esta KB** | Refina la regla de la 31.ª pasada («el tamaño de un MIT colisiona») al extremo opuesto: aquí **no hay dos que compartan tamaño**. El tamaño no separa nada en ninguna dirección. **HASH O NADA** |
 | **`gratuity` es un falso amigo entre jurisdicciones** | `CrmLeaf/gratuity-calculator` (MIT real, mantenido 2026-08-14) implementa la **Payment of Gratuity Act 1972** de India, que es **indemnización por antigüedad, no propina** | Una búsqueda en inglés por herramientas de propina devuelve el ecosistema de liquidaciones de India. **Nota de arquitectura aprovechable:** CrmLeaf separa las *tablas normativas fechadas* en `crmleaf/payroll-core` y deja la calculadora como piel delgada — es exactamente la arquitectura que este plano necesita y no tiene |
 | **`tronc` es 100 % ruido homónimo** | 12 de 12 resultados sin relación: `silvercow002/tronclass-script`, `BIMIB-DISCo/TRONCO` (oncología, GPL-3.0), `lab101/tronCircles`, `SupaeroDataScience/stochastic` («Tronc Commun»), `coventry/troncle` (EPL-1.0) | **La palabra sobre la que está construido todo el régimen británico no tiene software.** Misma clase de defecto que el `PLU` dentro de `plugin` y el `tenan` dentro de `multi-tenant` del KB de retail: anclar y verificar acierto por acierto |
+
+## Plano del viajero fallecido — traslado y repatriación de restos (35.ª pasada, 2026-12-03)
+
+**Plano elegido por sondeo anclado antes de buscar en la web.** 27 términos medidos sobre los 8
+archivos del KB: `restos mortales` 0, `human remains` 0, `mortal remains` 0, `funeral` 0,
+`embalsam` 0, `embalming` 0, `corpse` 0, `laissez-passer` 0, `Estrasburgo` 0, `Strasbourg` 0,
+`Berlin Agreement` 0, `ETS 080` 0, `cremaci` 0, `cremation` 0, `ataúd` 0, `coffin` 0, `zinc` 0,
+`CRDA` 0, `DS-2060` 0, `mortuary` 0, `funeraria` 0, `tanatopraxia` 0, `inhumaci` 0, `sepel` 0,
+`necropsia` 0, `autops` 0 — y **26 de 27 en cero**. Los únicos no-cero fueron atribuidos uno por
+uno y **todos son ruido**: `defunción` da 9 aciertos y **los 9 son la metáfora «un 422 no es un
+certificado de defunción»** (instrumento, no plano); `cadáver` da 1 y es *dos cadáveres semejantes
+a panteras negras* en una incautación de marfil en Laos (plano 29); `repatriaci` da 2 y **ambos son
+huecos que este KB ya se había declarado a sí mismo** — `repos/foundations.md:1449`
+(«`travel assistance repatriation` → **0 repos**») y `verticals/solutions.md:500` («la repatriación
+[es] el corazón operativo del producto y **no tiene una línea** [abierta]»). **Se abre, entonces, un
+plano que el propio KB señaló dos veces como vacío y nunca tomó.** Tercera lección de ruido por
+composición, tras `plugin`/PLU (retail 10) y `multi-tenant`/`tenan` (retail 23): **ahora el ruido es
+una METÁFORA DE INSTRUMENTO escrita por las pasadas anteriores.** El KB se contamina a sí mismo.
+
+### Veredicto del plano: cero agentes AI, y el único producto que existe es propietario
+
+**No hay un solo agente AI en este plano.** No es una laguna de búsqueda: es el resultado de diez
+consultas a `search/repositories`, y **siete devuelven exactamente cero repositorios en todo GitHub**.
+
+| Consulta | Repos en todo GitHub | Lectura |
+|---|---|---|
+| `repatriation of remains` | **0** | el nombre del producto no existe como repo |
+| `body repatriation` | **0** | — |
+| `mortal remains transport` | **0** | — |
+| `laissez-passer corpse` | **0** | el artefacto del tratado no tiene implementación |
+| `Strasbourg agreement corpses` | **0** | el tratado de 1973 no produjo código en 53 años |
+| `consular mortuary certificate` | **0** | el documento que pide EE. UU. no tiene generador |
+| `coffin import permit` | **0** | el permiso de Singapur no tiene generador |
+| `death abroad assistance` | **0** | — |
+| `embalming certificate` | 2 | `anto1251/Embalming-certificate` y `…1`, **duplicados, 0★, sin licencia, README de 23 B** |
+| `funeral logistics` | 6 | ninguno cruza una frontera; el único que nombra el plano es propietario |
+
+**Y el hallazgo que cierra la capa de agentes: el único repositorio público del mundo cuyo producto
+ES este plano se declara propietario.** `rickjeffsolutions/repatria-desk` (0★, `spdx = null`,
+`pushed_at` 2026-07-16) se describe en su README línea 9 como *«Repatriation case management for
+mortuary logistics coordinators, consular liaisons, and licensed funeral directors»* — la definición
+exacta del plano — y en su línea 146 dice **«Proprietary. © RepatriaDesk contributors. All rights
+reserved.»**. Verificado: `LICENSE`, `LICENSE.md`, `LICENCE` y `COPYING` dan **404 los cuatro**.
+**No se puede construir sobre él; sólo leerlo como especificación funcional** (Patrón 37 de este KB).
+
+⚠️ **MODO DE FALLO DE LICENCIA N.º 29 DE ESTE KB — LA DECLARACIÓN PROPIETARIA EN UN BADGE, CON
+SEÑALES DE CONFIANZA QUE APUNTAN A UN HOST INTERNO.** El README de `repatria-desk` lleva en su línea
+6 `[![License](https://img.shields.io/badge/license-proprietary-red)]()` **con el enlace vacío**, y
+arriba tres badges más: `build-passing` apuntando a **`https://ci.repatria.internal/pipelines`**
+—un host `.internal`, **no resoluble desde ninguna red pública**—, `countries-52` y
+`airline_partners-31`. Un scraper de badges registraría «52 países, 31 aerolíneas socias, build
+passing» como capacidades verificadas de un proyecto abierto. **Las tres cifras son inauditables por
+construcción y la licencia es propietaria.** `rickjeffsolutions/lychgate-pro` (0★, 2026-07-05)
+repite el patrón: «Proprietary. All rights reserved.» en el README, cuatro nombres de licencia en
+404, y la afirmación de estar *«wired directly into municipal death registries»*. **Regla para la
+flota: un badge NO es metadato de licencia, y un badge cuyo enlace es `()` o `.internal` es una
+afirmación sobre sí mismo, no una medición.**
+
+### La capa que SÍ existe, y está del lado equivocado de la frontera
+
+Todo el código vivo de este plano pertenece al **registro de la defunción**, no al **traslado del
+cuerpo**. Las filas de abajo están verificadas: existencia y rama por `git ls-remote --symref`,
+estrellas/forks/`pushed_at` por `search/repositories`, y **licencia leyendo el archivo o el manifiesto
+de empaquetado**, nunca el badge.
+
+| Herramienta | Repo | Licencia real (medida) | ★/forks | `pushed_at` | Qué resuelve del plano |
+|---|---|---|---|---|---|
+| VRDR .NET | https://github.com/nightingaleproject/vrdr-dotnet | **Apache-2.0** `LICENSE.md` 11 351 B `9f2822819277` | 13★/13f | 2026-11-30 | produce y consume el registro FHIR de defunción de EE. UU.; la librería más viva del plano |
+| Canary | https://github.com/nightingaleproject/canary | **Apache-2.0** `LICENSE.md` 11 351 B `9f2822819277` | 11★/6f | 2026-02-14 | banco de pruebas FHIR VRDR para emisores y receptores |
+| Reference NCHS API | https://github.com/nightingaleproject/Reference-NCHS-API | **Apache-2.0** `LICENSE` 11 357 B `c71d239df917` | 10★/3f | 2026-03-12 | la API de referencia del **ingestor federal**: el extremo que explica por qué existe el resto |
+| VRDR Java | https://github.com/nightingaleproject/VRDR_javalib | **Apache-2.0** `LICENSE` 11 357 B `c71d239df917` | 3★/1f | 2025-05-09 | misma norma en Java |
+| Vital Records .NET | https://github.com/nightingaleproject/vital-records-dotnet | **Apache-2.0** `LICENSE.md` 11 351 B `9f2822819277` | 3★/1f | 2026-11-24 | sucesor generalizado de `vrdr-dotnet` (nacimiento + defunción) |
+| IG de mensajería | https://github.com/nightingaleproject/vital_records_fhir_messaging_ig | **MIT** `LICENSE` 1 075 B `3d1c9aa6a48c` | 3★/0f | 2026-10-19 | el sobre de mensajería entre jurisdicción y NCHS |
+| VRDR testbed | https://github.com/nightingaleproject/vrdr-testbed | **Apache-2.0** `LICENSE` 11 357 B `c71d239df917` | 1★/0f | 2025-06-12 | valida envíos jurisdiccionales |
+| IG VRDR (la norma) | https://github.com/HL7/vrdr | **CC0-1.0**, declarada **sólo en `sushi-config.yaml`** | 7★/7f | 2026-12-01 | **el modelo de datos del plano**, incluida la funeraria |
+| IG forense (MDI) | https://github.com/HL7/fhir-mdi-ig | **CC0-1.0** en `sushi-config.yaml` | 2★/0f | 2025-07-24 | muerte bajo investigación: el caso que bloquea el traslado |
+| Sunrise CMS | https://github.com/cityssm/sunrise-cms | **MIT** `LICENSE.md` 1 106 B `db5b54219eed`, © *City of Sault Ste. Marie* | 21★/9f | 2026-12-03 | gestión de cementerio mantenida por **un municipio**; el destino final del cuerpo |
+| NVSS mortalidad | https://github.com/CDCgov/National-Vital-Statistics-Mortality-Data | **Apache-2.0** `LICENSE` 11 357 B `c71d239df917` | 5★/6f | 2019-12-12 | análisis del microdato de mortalidad; **7 años sin empuje** |
+| `after-death-assistant` | https://github.com/PaddyGilliland1/after-death-assistant | **MIT** `LICENSE` 1 072 B `c4a82072e283` | 0★/0f | 2026-07-25 | sucesión y trámite posterior, lado familia |
+| Thanatos | https://github.com/SylvainBoudacher/Thanatos | **MIT** `LICENSE` 1 062 B `5fc489f0bae8` | 3★/2f | 2022-08-16 | marketplace funerario («uberización»); abandonado, útil como modelo de dominio |
+| `ume` | https://github.com/mwaurallan/ume | **MIT** `LICENSE` 1 061 B `8358344b4c1c` | 0★/0f | 2026-04-13 | gestión de morgue, MIT y mínimo |
+| DVI (Absentia) | https://github.com/lurume84/absentia-desktop | **MIT** `LICENSE` 1 066 B `45019714a94f` | 1★/0f | 2019-12-10 | identificación de víctimas en desastre |
+| Registro vital | https://github.com/vee309bajracharya/Online-Vital-Registration-System | **MIT** `LICENSE` 1 075 B `d93a5a3cd558` | 5★/0f | 2025-11-22 | registro civil de nacimiento/defunción/migración |
+
+**16 filas, 16 repos reales, 16 URLs re-resueltas con `ls-remote` al escribir. Cero filas de ejemplo.**
+
+### No tomar, y por qué (medido, no inferido)
+
+| Repo | Lo que dice GitHub | Lo que dice el archivo | Veredicto |
+|---|---|---|---|
+| https://github.com/magnusdv/dvir | `spdx = null` → *parece sin licencia* | `DESCRIPTION` → **`License: GPL-3`** | **copyleft viral escondido en el manifiesto R.** Parece libre de licencia y es lo más restrictivo del plano |
+| https://github.com/danieldurrans/Digital-Estate-Emergency-Kit | CC-BY-SA-4.0 | archivo **`LICENCE`** (ortografía británica), 20 138 B `187442db4df3` | licencia **de contenido**, no de software, y **ShareAlike**: documentación reutilizable, código no |
+| https://github.com/nightingaleproject/nightingale | `spdx = null` | README: estrofa Apache **por referencia** a apache.org | Apache-2.0 sustantivo, pero **el EDRS está muerto desde 2023-03-08** |
+| https://github.com/nightingaleproject/blackbird | `spdx = null` | README: *«ASL v2 **or later**»* | **concesión incoherente**: Apache no tiene cláusula «or later» |
+| https://github.com/nightingaleproject/ruby-ije | `spdx = null` | gemspec: `s.license = 'Apache 2.0'` | **cadena no-SPDX** (`Apache 2.0` ≠ `Apache-2.0`): todo parser SPDX la rechaza |
+| https://github.com/ICD-API/electronic-death-certificate-format | `spdx = null` | **nada** en `LICENSE*`, `COPYING*`, `NOTICE*` ni README | **sin licencia de verdad** = todos los derechos reservados. **No usar** |
+| https://github.com/gt-health/SmartHubVRDRExport | `spdx = null` | `pom.xml` sin bloque `<licenses>` | sin licencia. No usar |
+| https://github.com/rickjeffsolutions/repatria-desk | `spdx = null` | README: **«Proprietary … All rights reserved»** | **el producto del plano, y es propietario** |
+
+**Controles negativos de esta pasada:** `funeralnet/repatriation-tracker` y
+`mortuarytech/laissez-passer-generator` — **ambos 404 en `ls-remote`**, ambos inventados por mí para
+comprobar que el detector distingue. 2/2 correctamente muertos. **Publicados como código inline,
+nunca como enlace.**

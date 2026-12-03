@@ -1735,3 +1735,60 @@ trazabilidad y documento**, no un informe de TPV. El TPV calcula; **nadie adjudi
 **GPL-3.0**. Para entregable propietario, los dos se **integran por API** y no se derivan. Los únicos
 permisivos verificados del substrato son `jekkos/opensourcepos` (MIT, 2537 B, `d0feb2cbd116`) y
 `medusajs/medusa` (MIT, 1075 B, `f792b19e548b`, marcado `NOASSERTION` por GitHub).
+
+## Capa vertical del plano del viajero fallecido (35.ª pasada, 2026-12-03)
+
+**Pregunta de la capa: ¿qué plataforma abierta existente puede operar un caso de repatriación?**
+Respuesta medida: **ninguna lo hace hoy, y sólo dos pueden adoptarse como base.**
+
+| Plataforma | Repo | Licencia real (leída) | ★ | Qué opera hoy | Qué le falta para el plano |
+|---|---|---|---|---|---|
+| **Sunrise CMS** | https://github.com/cityssm/sunrise-cms | **MIT**, `LICENSE.md` 1 106 B `db5b54219eed` | 21★/9f, `pushed_at` **2026-12-03** | registros de cementerio, parcelas, inhumaciones, contratos — **en producción en un municipio real** | no conoce frontera, ni *laissez-passer*, ni aerolínea; es el **destino**, no el **tránsito** |
+| **`ume`** | https://github.com/mwaurallan/ume | **MIT**, `LICENSE` 1 061 B `8358344b4c1c` | 0★/0f, 2026-04-13 | gestión de morgue, mínima | todo el expediente documental |
+| **Thanatos** | https://github.com/SylvainBoudacher/Thanatos | **MIT**, `LICENSE` 1 062 B `5fc489f0bae8` | 3★/2f, **2022-08-16** | marketplace funerario («uberización del mercado mortuorio») | abandonado 4 años; **tómese el modelo de dominio, no el código** |
+| **`after-death-assistant`** | https://github.com/PaddyGilliland1/after-death-assistant | **MIT**, `LICENSE` 1 072 B `c4a82072e283` | 0★/0f, 2026-07-25 | sucesión e inventario patrimonial, lado familia | es *post-mortem administrativo*, no logístico |
+
+### ★ El hallazgo de la capa vertical: el mantenedor es un AYUNTAMIENTO
+
+`cityssm/sunrise-cms` lleva en su `LICENSE.md` **`Copyright (c) 2026 The Corporation of the City of
+Sault Ste. Marie`** — un municipio de Ontario— y su `pushed_at` es **hoy mismo, 2026-12-03**. Es,
+de todo lo medido en este plano, **el único software vertical que está mantenido, licenciado MIT y
+en operación real**, y lo sostiene un gobierno local, no un proveedor. Comercialmente esto cambia la
+conversación: la base no es un proyecto de hobby ni un producto con muro de pago, es
+**infraestructura municipal publicada**, y un municipio es un mantenedor estable pero **sin
+incentivo alguno a internacionalizar**: Sault Ste. Marie no repatría cuerpos a Oaxaca. **La
+extensión transfronteriza es territorio libre y no competido.**
+
+### Lo que los listados sugieren y NO conviene tomar (verificado uno por uno)
+
+| Candidato | Por qué aparece | Por qué no |
+|---|---|---|
+| `rickjeffsolutions/repatria-desk` | es **el producto exacto** del plano | **«Proprietary. All rights reserved.»**; `LICENSE`/`LICENSE.md`/`LICENCE`/`COPYING` **404 los cuatro** |
+| `rickjeffsolutions/lychgate-pro` | dice integrarse con registros municipales de defunción | **«Proprietary. All rights reserved.»**, 0★ |
+| `nightingaleproject/nightingale` | *«Next Generation Electronic Death Registration System»*, 13★ | **sin archivo de licencia** (sólo estrofa Apache por referencia en README) y **muerto desde 2023-03-08** |
+| `magnusdv/dvir` | identificación de víctimas, vivo (2026-11-13) | **`License: GPL-3`** en el `DESCRIPTION` de R: copyleft viral invisible para GitHub |
+| `danieldurrans/Digital-Estate-Emergency-Kit` | 63★, el más estrellado del plano | **CC-BY-SA-4.0**: licencia de **contenido** con ShareAlike. Documentación sí, código no |
+| `ICD-API/electronic-death-certificate-format` | formato internacional de certificado médico de causa de muerte, 7★ | **sin licencia en ningún archivo ni en el README**: todos los derechos reservados |
+
+### El PMS y el ERP abiertos no modelan la muerte del huésped — y esto importa más de lo que parece
+
+Un fallecimiento en alojamiento dispara, en el mundo real, una secuencia que ningún PMS abierto
+modela: precintar la habitación, notificar a la autoridad, retirar el cuerpo, custodiar el equipaje
+y los efectos personales, y notificar al siguiente de parentesco. **De los repos medidos en este
+plano, ninguno es hotelero, y de los módulos hoteleros ya registrados en este KB en pasadas
+anteriores, ninguno tiene estado de huésped «fallecido».** El resultado es que el caso se opera por
+correo electrónico y teléfono.
+
+⚠️ **Hueco de cobertura declarado, no ausencia comprobada:** **no sondeé** en esta pasada los PMS
+abiertos nombrados en pasadas anteriores de este KB buscando específicamente un estado de huésped
+fallecido o un flujo de efectos personales. **La afirmación anterior es una inferencia desde el
+conjunto que sí medí; no la cite como medición.** Una pasada futura debe abrirlo directamente.
+
+### La capa que hay que construir, y el único lugar donde enchufarla
+
+La vertical no necesita una plataforma nueva: necesita **un módulo de expediente transfronterizo**
+sobre `sunrise-cms` (MIT, vivo, municipal) para el extremo de destino, y el modelo de datos
+**CC0-1.0** de `HL7/vrdr` —que ya trae `SD_FuneralHome`, `SD_Mortician` y `SD_DispositionLocation`—
+para el extremo documental. **Las dos piezas son adoptables sin fricción de licencia: MIT y CC0.**
+Es, con diferencia, la combinación de licencias más limpia que este KB ha encontrado en un plano
+regulado.
