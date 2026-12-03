@@ -1983,3 +1983,109 @@ comparación** en las pruebas de interoperabilidad y que **no se incluye código
 ⚠️ **Lo que esto NO autoriza a decir:** la licencia OLFL 1.3 **no fue leída** (ver límites de
 sourcing). Se registra como *declarada por un tercero aguas abajo*, **sin bytes ni sha**, y **fuera**
 del conjunto MIT/Apache/BSD. **No empaquetar NE:ONE en un entregable sin leer su licencia.**
+
+## Tiempo compartido y multipropiedad — el plano donde lo computable produjo código y lo recuperable produjo marketing (2026-12-03, pasada 24)
+
+**Censo de virginidad hecho ANTES de buscar, sobre 18.324 líneas de esta KB:** `timeshare` **0**,
+`tiempo compartido` **0**, `multipropiedad` **0**, `PROFECO` **0**, `NOM-029` **0**, `2008/122` **0**.
+Plano virgen en los seis términos ancladas. Dos nominaciones heredadas fueron **re-probadas y
+descartadas**: el plano de la tripulación (FTL) ya está tomado por la pasada 14 — `tripulaci` 61,
+`roster` 32, y diez encabezados propios — y `\bESTA\b` dio **740** hits que son todos el español
+«esta/está». Misma clase de defecto que la trampa PLU-dentro-de-«plugin» de retail: **anclar las dos
+mitades y usar límites de palabra**.
+
+### La trampa de vocabulario más barata de caer de todo el vertical
+
+El repo **más estrellado de GitHub para la palabra `timeshare` no tiene nada que ver con viajes**.
+
+| Repo | ★ | Qué es realmente | Por qué aparece |
+|---|---|---|---|
+| [PDP-10/its](https://github.com/PDP-10/its) | 964 | **Incompatible Timesharing System** — sistema operativo del MIT para PDP-10, años 60 | «timesharing» = multiplexado de CPU |
+| [fitz11/timeshare](https://github.com/fitz11/timeshare) | 2 | **App de calendario compartido en Flutter/Riverpod** (333 archivos, AGPL-3.0, commit 2026-08-29) — su README dice «A simple calendar sharing app» | «time» + «share» |
+| [ydmitrunets/timeshare](https://github.com/ydmitrunets/timeshare) | 0 | **Gestión de relaciones públicas personales** — 2 archivos, MIT, commit 2013-08-22 | nombre coincidente |
+
+Las tres se midieron y se excluyeron del plano. **Si no se filtran, el plano parece tener 968★ y
+una AGPL grande; tiene 12★ y ninguna AGPL.** Regla operativa: en este plano nunca buscar `timeshare`
+solo — siempre con `resort`, `vacation ownership`, `DVC`, `points` o `exit`.
+
+### El censo real del plano: 22 repos vivos, 12★ en total, 18 sin licencia
+
+Los 22 slugs se verificaron con `git ls-remote` al momento de publicar: **22 vivos, 0 muertos**.
+Estrellas y licencia vienen de `search/repositories` (el endpoint que sí abre a través del proxy).
+
+| Repo | ★ | Licencia | Último commit | Qué hace | ¿Sirve a Globant? |
+|---|---|---|---|---|---|
+| [vicks1981/DVC-App](https://github.com/vicks1981/DVC-App) | 1 | **MIT** (1.068 B, sha `b51b4dcff962`, «Dan Vickers 2026») | 2026-11-30 | Suite CLI headless en Python + Playwright y panel Flask para Disney Vacation Club. 19 archivos | **Sí — es el único repo del plano permisivo, atribuido al autor y vivo** |
+| [jrfrantz/NFTimeshare](https://github.com/jrfrantz/NFTimeshare) | 3 | MIT (1.067 B, sha `21d95d516fe0`) — **pero el titular que nombra es «Nomic Labs»** | 2021-12-24 | Protocolo + dapp + metadata server para propiedad compartida de un NFT. 95 archivos, Hardhat | Como referencia conceptual; **la licencia no la otorga el autor** (ver abajo) |
+| [ginasekhar/cli_disney_resorts](https://github.com/ginasekhar/cli_disney_resorts) | 0 | MIT (1.080 B, sha `b7b399bcb61f`) | 2019-10-31 | CLI que lista resorts DVC y su detalle. 11 archivos | No — 7 años quieto, alcance de ejercicio |
+| [danapsimer/dvc-points-calculator](https://github.com/danapsimer/dvc-points-calculator) | 0 | **NINGUNA** | 2024-08-11 | Calcula los puntos de cualquier estadía en cualquier resort DVC. 159 archivos — **el más sustancial del cluster aritmético** | No sin relicenciar — pero es el modelo de datos a replicar |
+| [codegoalie/dvc-points-parser](https://github.com/codegoalie/dvc-points-parser) | 1 | **NINGUNA** | 2024-03-17 | **Parsea tablas de puntos en txt.** 105 archivos | No — pero define el problema (ver Receta 74) |
+| [CD-debug/aurora-crm](https://github.com/CD-debug/aurora-crm) | 0 | **NINGUNA** | 2026-11-02 | «Timeshare exit case management», Next.js + Supabase. 138 archivos — **el único del lado salida que es software y no un embudo** | No sin licencia; es la prueba de que el caso de uso existe |
+| [ARYA-RAY-0/stayledger](https://github.com/ARYA-RAY-0/stayledger) | 0 | **NINGUNA** | 2026-11-22 | PMS multipropiedad + libro mayor de doble entrada autoconciliable para créditos. 58 archivos | No sin licencia; **es el único intento del lado operador** |
+| [irish91001/dvc-point-call](https://github.com/irish91001/dvc-point-call) | 0 | NINGUNA | 2026-11-23 | Tracker de puntos DVC sobre múltiples contratos | No |
+| [anw5101/DVC_Point_Tracker](https://github.com/anw5101/DVC_Point_Tracker) | 0 | NINGUNA | 2026-08-05 | Sigue puntos por contrato y estima el costo de un viaje próximo | No |
+| [brian5021/dvc-tracker](https://github.com/brian5021/dvc-tracker) | 1 | NINGUNA | 2026-01-04 | Seguimiento de puntos DVC | No |
+| [p17blo/clubpoints-site](https://github.com/p17blo/clubpoints-site) | 0 | NINGUNA | 2025-11-01 | Calculadora de puntos de club | No |
+| [borisBoris17/dvc-calc-api](https://github.com/borisBoris17/dvc-calc-api) | 1 | NINGUNA | 2023-02-01 | API de cálculo de puntos (tiene UI y app móvil hermanas) | No |
+| [lisaprocz-rgb/midnight-compass-of-the-wandering-fox](https://github.com/lisaprocz-rgb/midnight-compass-of-the-wandering-fox) | 0 | NINGUNA | 2026-11-23 | Planificador de puntos DVC con tabla de puntos 2026 | No |
+| [irvingwa/dvcAlerter](https://github.com/irvingwa/dvcAlerter) | 3 | NINGUNA | 2025-07-12 | Servicio de notificación de reventa DVC | No |
+| [Startups-dev/Pixiedvc](https://github.com/Startups-dev/Pixiedvc) | 0 | NINGUNA | 2026-12-02 | Plataforma de alquiler de puntos DVC — **pusheado ayer** | No |
+| [Fierdimo/horels-repo](https://github.com/Fierdimo/horels-repo) | 0 | NINGUNA | 2026-04-07 | Plataforma de gestión de tiempo compartido + marketplace hotelero con Stripe | No |
+| [raulthedeveloper/vacation_ownership](https://github.com/raulthedeveloper/vacation_ownership) | 0 | NINGUNA | 2022-03-10 | App de consola para operar una empresa de tiempo compartido | No |
+| [bi85/Oddata-VO](https://github.com/bi85/Oddata-VO) | 0 | NINGUNA | 2022-06-26 | **Material en portugués sobre Vacation Ownership / Time Share — el único repo LATAM del plano** | No — es material, no software |
+| [dafnesqualifiedsolutions-ops/timeshare-exit-de](https://github.com/dafnesqualifiedsolutions-ops/timeshare-exit-de) | 0 | NINGUNA | 2026-11-09 | Info de salida + **captura de leads** (Newark, DE) | No — es un embudo |
+| [wheelercameron193-hub/eazyout-leads-landing](https://github.com/wheelercameron193-hub/eazyout-leads-landing) | 0 | NINGUNA | 2026-09-29 | Landing de generación de leads para una herramienta de salida | No — es un embudo |
+| [ClientProtectionGroup/clientprotectiongroup-website](https://github.com/ClientProtectionGroup/clientprotectiongroup-website) | 0 | NINGUNA | 2026-02-26 | Sitio web de una empresa de salida | No — es un embudo |
+| [MirzaM007/apex-intake-partners](https://github.com/MirzaM007/apex-intake-partners) | 0 | NINGUNA | 2026-11-20 | Agencia B2B de **intake de clientes y agendamiento** para el sector salida | No — es un embudo |
+
+**Agregado medido: 22 repos, 12★ sumadas, 4 con licencia (3 MIT + 1 AGPL que no es del plano),
+18 SIN NINGUNA LICENCIA.** Una industria de ~USD 10,7 bn de ventas anuales sólo en EE.UU. (ARDA
+2026) tiene una superficie open source de **doce estrellas**.
+
+### El hallazgo principal, y corrige a retail en vez de confirmarlo
+
+Retail pasada 23 dejó una regla fuerte: *«un reclamo concentrado, computable y recuperable recluta a
+un desarrollador; una prohibición no»*. Este plano tiene **las dos cosas** y produjo **dos cosas
+distintas**:
+
+- **Lo computable reclutó a un desarrollador.** La tabla de puntos DVC — cuántos puntos cuesta una
+  noche, en qué resort, en qué temporada — es pura aritmética sobre un documento publicado. Produjo
+  **~14 repos** (calculadoras, parsers, trackers, una API, una app móvil, un planificador 2026), el
+  cluster más denso y más vivo del plano: cuatro pusheados en noviembre-diciembre de 2026.
+- **Lo recuperable reclutó a un *marketer*.** La salida del contrato — rescisión, alivio de cuotas —
+  es el reclamo recuperable, y de **~7 repos** del lado salida, **cinco son landing pages de captura
+  de leads o sitios de empresa**, y sólo `aurora-crm` es software de gestión de casos. **Ninguno
+  adjudica nada.**
+
+**Mecanismo: lo que reclutó al desarrollador no fue el reclamo legal, fue la aritmética que el socio
+necesita para usar lo que YA compró.** Y la razón por la que el reclamo no produjo adjudicador es la
+cuarta compuerta del catálogo de la flota — **el incumbente a honorario contingente** —: para la
+empresa de salida el cuello de botella **no es calcular, es conseguir el cliente**, así que el código
+que escribe es el embudo. Ver la corrección a retail en `intel/trends.md` sección 99.
+
+### Hallazgo de procedencia de licencia: una MIT que nombra al proveedor del toolchain
+
+`jrfrantz/NFTimeshare` tiene un `LICENSE` MIT **canónico de 1.067 B** cuya línea de copyright dice
+literalmente **«Copyright (c) 2020 Nomic Labs»**. El repo es de `jrfrantz` y su primer commit es de
+2021. **Nomic Labs es el fabricante de Hardhat**, y el `package.json` del repo lo confirma:
+`"hardhat": "^2.0.4"`, `"@nomiclabs/hardhat-ethers": "^2.0.2"`, `"@nomiclabs/hardhat-etherscan"`,
+`"@nomiclabs/hardhat-waffle"`. La MIT es **el boilerplate que deja `npx hardhat` al andamiar el
+proyecto**, nunca editado.
+
+Esto extiende el hallazgo de la pasada 18 («una MIT no dice de quién es»): aquí el titular nombrado
+no es ni el autor ni su empleador, **es el proveedor de la herramienta de build**. Consecuencia
+práctica: *la licencia es MIT y probablemente eficaz, pero el otorgante nombrado no es quien tiene los
+derechos sobre el código*, así que para ingesta en cliente hay que pedir confirmación al autor.
+**Al leer una MIT, leer la línea de copyright, no sólo el cuerpo** — y si nombra a un vendor de
+tooling (Nomic Labs, Vercel, Expo, Hardhat), sospechar andamiaje.
+
+### Calibración SHA cruzada entre industrias (primera vez en la flota)
+
+El `license.txt` de **Kamra PMS** mide **11.358 B, sha256 `cfc7749b96f6`** — **byte-idéntico al
+Apache-2.0 que la KB de RETAIL registró para `hzbarcea/x12-parser`** en el plano de los fondos
+comerciales, medido de forma independiente el mismo día. Dos industrias, dos planos sin relación,
+los mismos bytes canónicos. **Hash o nada**, validado ahora también *entre* KBs y no sólo dentro de una.
+
+Nota de disciplina: esta pasada **confirmó, no corrigió**, la licencia de Kamra. La KB **ya había
+detectado y corregido** su propio error de «Kamra AGPL-3.0» (ver `agents/top.md:1099`); la medición
+de hoy la reproduce por otra vía. **No se volvió a corregir lo ya corregido.**

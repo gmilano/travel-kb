@@ -1207,3 +1207,33 @@ de la **traducción y la validación**, no de la declaración:
 ⚠️ **No usar `IATA-Cargo/one-record-demonstrator` ni `one-record-two-nodes` como base de un
 entregable**: ejecutan, son el camino que IATA recomienda, y **no tienen licencia** (verificado: 7
 nombres × 2 ramas, ninguna respuesta 200). Sirven para aprender en local; no para entregar.
+
+## Plataformas del plano del tiempo compartido — lo que se puede customizar y lo que hay que construir (2026-12-03, pasada 24)
+
+| Capa | Qué existe de verdad | Licencia | Veredicto para un engagement |
+|---|---|---|---|
+| PMS / reservas por noche | [Kamra PMS](https://github.com/Kamra-PMS/kamra-pms) (121★, 2.167 archivos, commit 2026-12-02) | **Apache-2.0** | **La base recomendada.** Permisiva, activísima, sin cuota por habitación. Hay que escribirle el intervalo encima |
+| PMS / reservas por noche | [QloApps](https://github.com/Qloapps/QloApps) (14.540★) | **OSL-3.0** | Copyleft incompatible con GPL; se corre como producto separado, no se embebe en entregable propietario |
+| PMS / reservas por noche | [HotelDruid](https://github.com/digital-druid/hoteldruid) (20★) | AGPL-3.0 | Sólo si el cliente acepta AGPL en red |
+| ERP debajo del PMS | [globcomqatar/hospitality_pms](https://github.com/globcomqatar/hospitality_pms) sobre Frappe v16 / ERPNext v16 | MIT (el módulo) | Ruta permisiva si hace falta contabilidad y CRM de verdad. **Ojo: ERPNext es GPL-3.0**; el módulo MIT no cambia la licencia del framework |
+| Inventario de intervalos / puntos | **NO EXISTE** en ninguna plataforma open source medida | — | **Hay que construirlo.** Es el núcleo del engagement |
+| Intercambio entre resorts (RCI / Interval International) | Redes propietarias, **sin esquema publicado** | — | Integración por acuerdo bilateral; no hay estándar abierto que implementar |
+| Gestión del caso de salida | [CD-debug/aurora-crm](https://github.com/CD-debug/aurora-crm) (Next.js + Supabase, 138 archivos) | **NINGUNA** | No ingestible. Prueba que el caso existe |
+| Libro mayor de créditos | [ARYA-RAY-0/stayledger](https://github.com/ARYA-RAY-0/stayledger) (58 archivos, doble entrada autoconciliable) | **NINGUNA** | No ingestible. Es el único intento del lado operador |
+
+### Lo que hay que decirle al cliente en la primera reunión
+
+1. **No hay un Odoo del tiempo compartido.** En otros planos de esta KB la respuesta era «tomá la
+   plataforma y ponele AI encima». Acá la plataforma no modela el activo. Lo que se customiza es un
+   PMS por noche; **el intervalo, el saldo de puntos y el año de uso son desarrollo nuevo**.
+2. **El activo es un derecho sobre un calendario, y en dos regiones es algo más.** En Australia el
+   tiempo compartido es un **managed investment scheme** bajo la Corporations Act 2001 — un producto
+   financiero, con el régimen de licencias y divulgación que eso implica. En México el contrato de
+   adhesión **debe estar registrado en PROFECO antes de poder vender** (art. 65 LFPC). En Brasil cada
+   fração de tempo lleva **matrícula propia** en el registro inmobiliario (Lei 13.777/2018). Un diseño
+   de datos que trate el intervalo como una reserva larga falla los tres.
+3. **La compuerta comercial del lado salida es un modelo de precio, no software.** Las empresas de
+   salida cobran a honorario contingente. Ver la corrección de la pasada 24 en `intel/trends.md` 99:
+   **acá el software solo no alcanza para desplazarlas**, porque su cuello de botella es la captación.
+4. **Elegir Kamra (Apache-2.0) y no QloApps (OSL-3.0)** si el entregable va a contener código propio
+   que el cliente quiera licenciar de forma cerrada.

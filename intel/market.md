@@ -1264,6 +1264,55 @@ menciona ACAS es un fixture de 14.910 B dentro de `riege/one-record-converter` *
 cadena `ACAS` ni un solo campo de email** — justo el campo que la regla volvió obligatorio. **Ése es
 el entregable de la región** (Receta 71).
 
+
+#### Añadido 2026-12-03 (pasada 24) — tiempo compartido: la ley que protege es un plazo de días, y lo federal sigue en comisión
+
+**Tamaño, de la fuente de la industria y con su exclusión declarada.** **ARDA, *2026 State of the
+Vacation Timeshare Industry (United States)***: ~**432.780 transacciones** a un precio promedio de
+**USD 24.740**, o sea **~USD 10,7 bn de volumen de ventas**, más **~USD 3,3 bn** de ingresos por alquiler
+(2025). El propio informe **excluye** los resorts que venden principalmente productos fraccionales y
+*private residence clubs* — citarlo con la exclusión, no como «el mercado de EE.UU.».
+
+**Lo que de verdad protege al comprador hoy: la ventana de rescisión estatal.** Rango medido de **3 días
+(Alabama)** a **15 (Alaska)**; **Florida 10**; **California 7** (Civil Code §1121). Las fuentes
+secundarias **no coinciden estado por estado**, así que para un engagement hay que leer el estatuto del
+estado y fechar la lectura.
+
+**Lo federal: dos proyectos gemelos, los dos en comisión, ninguno es ley.**
+
+| Proyecto | Promotores | Presentado | Estado medido |
+|---|---|---|---|
+| **S.3502** — Timeshare Transparency Act | Curtis (R-UT) y Schiff (D-CA) | 2025-12-16 | Leído dos veces y girado a **Commerce, Science & Transportation** |
+| **H.R.9255** — Timeshare Transparency Act | Thompson (R-PA) y Castor (D-FL) | 2026-06-10 | Girado a **Energy & Commerce**; sin audiencia registrada |
+
+Contenido de ambos: **derecho a cancelar sin penalidad durante 14 días** contados desde la fecha en que
+se celebra el acuerdo, con la obligación de que el acuerdo lo diga; **un único documento itemizado** de
+costos y opciones de salida; y **enforcement por la FTC** como acto desleal o engañoso bajo la FTC Act.
+Según resúmenes secundarios **no crea acción privada**. ⚠️ **`www.congress.gov` no resuelve desde esta
+sesión**, así que el texto **no se leyó en primario** y la acción más reciente registrada en la fuente
+secundaria es de diciembre de 2025 para S.3502: **verificar el estado antes de cotizar**.
+
+**El enforcement sí es real, y es contra el lado salida, no contra los vendedores.** FTC + estado de
+Wisconsin, caso **Square One Development Group Inc. et al.**: el **2026-04-20** el tribunal otorgó
+*summary judgment* contra el último demandado, **Christopher Carroll**, con **USD 95.243.688,50 de
+reparación a consumidores** y **USD 45.485.702 de penalidades civiles** (~USD 140 m) y **prohibición
+permanente** de publicitar, comercializar u ofrecer servicios de salida de tiempo compartido y de venta
+engañosa puerta a puerta. La FTC alegó que la operación tomó **más de USD 90 m** de consumidores, en su
+mayoría **adultos mayores**. ⚠️ El nombre «Consumer Law Protection» para el esquema aparece en
+secundarias y **no pude confirmarlo en material de la propia FTC** — citar el caso por *Square One*.
+
+**⚠️ Dato falso en circulación, corregido acá.** Páginas del sector de salida atribuyen a **«Florida HB
+429 (2026)»** cambios en ejecución hipotecaria y reventa de tiempo compartido. **No existe.** La CS/HB
+429 de 2026 es *Criteria for Determining Criminal Gang Membership* (**Chapter 2026-156**, aprobada
+2026-06-16, vigente 2026-10-01). La HB 429 de tiempo compartido fue de **2024** (vigente 2024-07-01).
+Lo vigente es el **Chapter 721** de los Estatutos de Florida, que exige acuerdo escrito de reventa
+firmado por el consumidor antes de prestar el servicio y trata la ejecución consolidada como una sola
+acción a efectos de tasas.
+
+**Oportunidad, y es de cumplimiento más que de producto:** el reloj de rescisión multi-estado
+(`compose/patterns.md` receta 76) y el documento itemizado único que ambos proyectos exigirían — que es
+**el mismo artefacto** y conviene construirlo ahora, porque si alguno de los dos avanza se vuelve
+obligatorio y si no avanza sigue siendo útil para defender una venta.
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -2322,6 +2371,42 @@ GitLab de la Open Logistics Foundation y no en GitHub**, con licencia **Open Log
 License 1.3** según el `NOTICE` de un repo aguas abajo. **No fue leída.** ⇒ **el activo europeo más
 importante del plano es invisible a un censo de GitHub y su licencia está sin verificar.**
 
+
+#### Añadido 2026-12-03 (pasada 24) — tiempo compartido: la UE reabrió el derecho de consumo hace tres semanas y dejó este producto afuera
+
+**La norma vigente del plano: Directiva 2008/122/CE.** Derecho de desistimiento de **14 días
+naturales**; durante ese período **el operador no puede exigir ningún pago anticipado ni depósito** —
+la prohibición de anticipo es la pieza con más dientes de toda la directiva; información precontractual
+obligatoria mediante **formulario normalizado**, gratuito y en una lengua oficial del Estado miembro del
+consumidor. El alcance incluye productos que no son el clásico: **contratos de menos de tres años** y
+**alojamiento móvil** (barcos de crucero y de canal).
+
+**★ El hecho fechado, y es de hace tres semanas: el paquete de consumo de la Comisión del 2026-11-11.**
+El **Digital Fairness Act** se propuso como **Reglamento que sustituye a la Directiva de Prácticas
+Comerciales Desleales**, alcanzando **todas** las prácticas B2C, offline y online, **incluidas las de
+operadores de fuera de la UE que apuntan a consumidores europeos**; trae un botón de **«terminar el
+contrato acá» (art. 23)**; su **art. 2 se declara sin perjuicio del derecho contractual** (validez,
+formación y efectos quedan intactos); y lo acompaña una **directiva de simplificación que modifica la
+Directiva de Derechos del Consumidor 2011/83/UE**, además de una revisión del Reglamento CPC.
+
+**Y la Directiva de Tiempo Compartido 2008/122/CE no aparece en el paquete en ninguna fuente que pude
+leer.** Es decir: **la UE reabrió el derecho de consumo y este producto quedó con su régimen de 2008
+intacto.**
+
+⚠️ **Límite declarado, y es importante para no vender una certeza que no tengo:** **`ec.europa.eu` no
+resuelve desde la red de esta sesión** y `eur-lex.europa.eu` ya estaba registrado como no resoluble. El
+texto del DFA **no se leyó en forma primaria**. Lo que afirmo es que **la ausencia del tiempo compartido
+es una ausencia en la cobertura secundaria**, no una ausencia verificada en el texto. Antes de
+presentarlo a un cliente: leer el paquete y confirmar.
+
+**Reino Unido:** la 2008/122 permanece como derecho retenido según su transposición (el texto sigue
+publicado en `legislation.gov.uk`); **no se encontró cambio en 2026** — y eso es una búsqueda sin
+resultado, no una confirmación de que no haya nada.
+
+**Oportunidad por región:** el verificador de información precontractual contra el **formulario
+normalizado** de la 2008/122, con la comprobación de que **no se solicitó anticipo durante los 14 días**
+— que es la cláusula cuya violación es más fácil de probar sobre datos de pago, y por lo tanto la más
+automatizable del régimen europeo.
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -3226,6 +3311,50 @@ citando un dataset primario de IATA.** Úsese como orden de magnitud, no como ci
 
 **Oferta abierta medida: 0 repos** del plano con origen identificable en la región.
 
+
+#### Añadido 2026-12-03 (pasada 24) — tiempo compartido: la única región donde esto es un producto financiero, y la única con rulemaking vivo
+
+**★ Australia es el hallazgo regulatorio de la pasada, en las cuatro regiones.** El tiempo compartido allí
+se regula como **managed investment scheme** bajo la **Corporations Act 2001** — un **producto
+financiero**, no un contrato de consumo. Es la única región medida donde eso es cierto, y cambia el
+modelo de datos y el régimen de divulgación por completo.
+
+| Hecho | Detalle medido | Estado |
+|---|---|---|
+| Instrumento que hace operable el régimen | **ASIC Corporations (Time-sharing Schemes) Instrument 2017/272** | **Expira 2027-04-01** |
+| Consulta para rehacerlo | **CS 71**, anunciada **2026-11-13**, junto con el instrumento de *on-market buy-backs* **2016/1159** | Abierta; **el instrumento modificatorio aún NO está registrado** |
+| Qué propone | Rehacerlo **en forma sustancialmente igual** con actualizaciones técnicas, **extendiendo el alivio 5 años** | Propuesta |
+| Qué cubre el alivio | Financiación, *hardship*, protección al consumidor, **divulgación de cuotas** y **valuaciones de propiedad** | Vigente hasta 2027-04-01 |
+| Guía vigente | **RG 160, Time-sharing schemes** (publicada 2020-12-11) | Vigente |
+
+**Dos cosas que NO hay que vender como si fueran de este plano:** (a) la **reforma de MIS del Treasury**
+(consulta de febrero de 2026, que cuestiona si el mínimo de **NTA de AUD 150.000** para *responsible
+entities* sigue siendo adecuado) es reforma **general** del sector MIS minorista, **no de tiempo
+compartido**; (b) ASIC rehizo **seis** instrumentos de MIS el **2026-09-28** (esquemas de caballos,
+recaudación caritativa, *strata* y alquiler de propiedad, AMIT) y **el de tiempo compartido no estaba
+entre ellos**.
+
+⚠️ **`www.asic.gov.au` no resuelve desde esta sesión.** CS 71 se leyó por **dos secundarias
+independientes que coinciden en la fecha del 2026-11-13** (un resumen de estudio jurídico y un
+*regulatory recap* del 2026-11-23). Una de ellas menciona «Instrument 2017/241» en el mismo párrafo, que
+**parece un error tipográfico por 2017/272** — no reproducirlo.
+
+**China y Japón: brecha de cobertura declarada, no ausencia de actividad.** No encontré **ninguna norma
+primaria** de tiempo compartido para ninguno de los dos. Lo único disponible fueron caracterizaciones de
+informes de mercado: que APAC es un entorno **regulatoriamente fragmentado**, que **China e India siguen
+desarrollando marcos integrales** y se apoyan en derecho de consumo general, y que Japón muestra un
+**giro hacia esquemas por puntos** — las tres son **afirmaciones de vendors de research, no fuentes
+legales**. Cifras del mismo origen y de la misma calidad: segmento China **~USD 1,72 bn (2026) → ~2,96 bn
+(2033)**; Japón **~5,26 % de participación global (2025)**. Una pasada futura tiene que leer la Consumer
+Affairs Agency de Japón y el MOFCOM chino directamente.
+
+**Oferta open source de APAC medida: CERO repositorios.**
+
+**Oportunidad por región:** el generador de expediente de divulgación australiano
+(`compose/patterns.md` receta 77), con **ventana corta y fecha dura**: el instrumento vigente expira el
+**2027-04-01** y el que lo reemplaza todavía no está registrado, así que los *responsible entities* están
+hoy sin certeza sobre bajo qué número emitirán en abril. Es una venta de **remediación con fecha**, no
+de preparación difusa.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -4231,6 +4360,59 @@ inmediato** — un validador antes de transmitir, no una plataforma.
 
 **Oferta abierta medida en la región: 0 repos** del plano.
 
+
+#### Añadido 2026-12-03 (pasada 24) — tiempo compartido: México tiene el régimen más prescriptivo del plano en cualquier región, y es comprobable por máquina
+
+**★ México, y conviene decirlo con todas las letras: de las cuatro regiones, la obligación más detallada
+y más automatizable de este plano está acá.** No es una prohibición de conducta, es **una lista de
+requisitos de contenido y de documentos anexos** — exactamente la forma que produce código.
+
+**La norma, con su trampa de versión medida.** La **NOM-029-SE-2021**, *Prácticas comerciales —
+Requisitos informativos para la prestación del servicio de tiempo compartido*, se publicó en el **DOF el
+2022-03-28** (nota **5646979**) y **cancela la NOM-029-SCFI-2010**. La ficha del Sistema de Información
+Comercial de la Secretaría de Economía la da como **Vigente**. ⚠️ Una tercera fuente da entrada en vigor
+el **2022-03-29**, un día después de la publicación — **no verificado en el DOF**, así que no citar esa
+fecha como firme. ⚠️ **Y la trampa que importa de verdad: el portal RCAL de PROFECO y varias páginas
+legales vigentes siguen citando la NOM de 2010.** Cualquier verificador tiene que apuntar a la de **2021**
+y declarar contra qué versión dictaminó.
+
+**Los requisitos, separados por lo que una máquina puede comprobar y lo que no:**
+
+| Requisito | Fuente | ¿Comprobable por máquina? |
+|---|---|---|
+| **Tamaño de letra mínimo 10 puntos** en el contrato | NOM-029-SE-2021 | **Sí** — se lee del PDF, no del texto |
+| Cláusula que aclare que firmar **no constituye derecho real** sobre el inmueble | NOM-029-SE-2021 (ya en el proyecto de 2021) | **Sí** — presencia y redacción |
+| Prevalencia del **texto en español** ante discrepancia | NOM-029 (también en la de 2010) | **Sí** |
+| Descripción **clara y detallada de todos los cobros y cuotas** al usuario | NOM-029-SE-2021 | Parcial — presencia sí, suficiencia no |
+| Mención y **anexo del Reglamento Interno** | NOM-029 | **Sí** — presencia del anexo |
+| **Registro del contrato de adhesión en PROFECO** antes de vender o preventa | **art. 65 LFPC** (con arts. 64 y 73 según el portal RCAL) | Sí, como verificación de estado |
+| **Póliza de seguro** contra daños y siniestros | NOM-029-SE-2021 | Sí, como documento anexo |
+| **Constancia de inscripción definitiva en el Registro Público de la Propiedad** acreditando que el inmueble está afecto al servicio | NOM-029-SE-2021 | Sí, como documento anexo |
+
+**Consecuencia comercial directa: la venta está bloqueada hasta que el contrato esté registrado.** No es
+una multa posible, es permiso de operar. Esa es la razón por la que esta es la oportunidad más vendible
+del plano en cualquier región (`compose/patterns.md` receta 75).
+
+**Brasil: el único régimen del mundo medido que le da al intervalo una matrícula propia.** La **Lei
+13.777/2018 (multipropriedade)** modificó el Código Civil y la Lei de Registros Públicos: además de la
+matrícula del inmueble hay **una matrícula por cada fração de tempo**; cada fracción funciona como unidad
+propia para tributos reales (**IPTU**); los dispositivos que hacían responder **solidariamente** a cada
+multiproprietário **fueron vetados**, así que el cobro queda individualizado **sin solidaridad**; y ante
+incumplimiento la ley prevé la **adjudicação** de la fração de tempo al condomínio edilício. **No se
+encontró novedad de 2026** — brecha declarada: haría falta leer Planalto, Receita Federal y actos de
+cartório.
+
+**Argentina, Chile, Colombia: brecha de cobertura declarada, no baja actividad.** No se encontró
+obligación fechada 2026-27 ni herramienta. Una pasada futura debe leerlas directamente.
+
+**Oferta open source de LATAM medida: UN repositorio, y no es software** —
+[bi85/Oddata-VO](https://github.com/bi85/Oddata-VO) (0★, **sin licencia**, último commit 2022-06-26),
+material en portugués sobre *Vacation Ownership* / Time Share para el mercado brasileño.
+
+**Oportunidad por región:** el verificador de contrato de adhesión mexicano, y **el modelo de datos
+brasileño como diseño de referencia para todo el plano**: Brasil ya resolvió en el registro público lo
+que ninguna plataforma open source modela — que el intervalo es una unidad con identidad propia, no una
+reserva larga.
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -4413,3 +4595,45 @@ sabe en qué forja mirar**. Cuatro repos de IATA que *se ejecutan* no tienen lic
 referencia no está en GitHub; el esquema del formato incumbente no se publica; y la licencia más viva
 del plano (UPL-1.0) es la primera de su familia en esta KB. **Un competidor que mida estrellas
 entregará ERPNext (GPL-3.0) o Fleetbase (AGPL-3.0) y lo descubrirá en la auditoría del cliente.**
+
+### Añadido 2026-12-03 (pasada 24) — posicionamiento en el plano del tiempo compartido
+
+**La frase de apertura, y es defendible con números:** una industria de **~USD 10,7 bn de ventas anuales
+sólo en EE.UU.** (ARDA 2026, excluyendo fraccional y PRC) y de **~USD 19–24 bn globales** tiene una
+superficie open source total de **22 repositorios y 12 estrellas**, con **18 de los 22 sin ninguna
+licencia** y **un único repo permisivo, atribuido y vivo** (`vicks1981/DVC-App`, 1★). No hay un agente AI
+en todo el plano. Es el hueco más limpio que esta KB midió en 24 pasadas.
+
+**Tamaño global, publicado como rango con el alcance nombrado** — tres firmas, tres definiciones:
+
+| Fuente | 2026 | Proyección | Alcance declarado |
+|---|---|---|---|
+| Global Market Insights | **USD 19,90 bn** (desde 19,13 bn en 2025) | — | *Vacation ownership (timeshare)* |
+| The Business Research Company | **USD 20,71 bn** | USD 27,73 bn a 2030, **7,6 % CAGR** | *Vacation ownership (timeshare)* global |
+| Business Research Insights | **USD 24,18 bn** | USD 44,67 bn a 2035 | ⚠️ **citado de segunda mano** por el blog de un prestamista; informe no leído |
+| ARDA (industria) | **USD 10,7 bn** | — | **Sólo EE.UU.**, volumen de ventas, **excluye fraccional y PRC** |
+
+**Cómo venderlo: no como «digitalización», como las tres cosas que el plano no tiene.**
+1. **El intervalo como entidad de datos.** Medido: ningún PMS open source lo modela. Kamra PMS
+   (Apache-2.0, 121★, 2.167 archivos, pusheado el 2026-12-02) tiene **0** hits de `timeshare`,
+   `vacation ownership`, `points balance`, `use year` y `member_contract`. Es desarrollo nuevo sobre una
+   base permisiva y activa.
+2. **La aritmética del socio.** 14 repos sin licencia prueban la demanda y ninguno es ingestible:
+   greenfield con demanda demostrada, que es la combinación más rara de todas.
+3. **El expediente regulatorio por región.** México bloquea la venta hasta el registro en PROFECO;
+   Australia exige divulgación de producto financiero con un instrumento que **expira el 2027-04-01**;
+   la UE exige formulario normalizado y **prohíbe el anticipo durante 14 días**; EE.UU. regula por
+   ventana de rescisión estatal de 3 a 15 días.
+
+**Lo que NO hay que prometer, y es la lección que esta pasada le devuelve a la flota:** no se le gana al
+sector de salida de tiempo compartido con mejor software. Cobran a **honorario contingente** y su cuello
+de botella es la **captación de clientes**, no el cálculo — por eso cinco de sus siete repos son landing
+pages de leads. Retail pasada 23 dijo que el incumbente a honorario contingente era la única de las
+cuatro compuertas que el software solo podía desplazar; **este plano lo mide y lo corrige**. Ver
+`intel/trends.md` 99.
+
+**Dónde entrar primero, ordenado por cercanía del dinero:** (1) **México** — la venta está bloqueada sin
+registro, es permiso de operar; (2) **Australia** — fecha dura 2027-04-01 e instrumento de reemplazo sin
+registrar; (3) **EE.UU.** — el documento itemizado que los dos proyectos federales exigirían es el mismo
+artefacto que hoy sirve para defender una venta; (4) **UE** — la prohibición de anticipo es la cláusula
+más fácil de probar sobre datos de pago.

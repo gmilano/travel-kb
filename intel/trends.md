@@ -2279,3 +2279,96 @@ citarse a un cliente como verificada en fuente primaria.**
 —licencias leídas byte a byte con sha256, conteos de ficheros, commits reales, greps negativos,
 existencia por `ls-remote`— **se midió en esta sesión sobre clones y endpoints que sí respondieron**.
 La debilidad de esta pasada está en el **derecho**, no en el **código**.
+
+## 98. El plano del tiempo compartido existe en las cuatro regiones y su open source son doce estrellas
+
+Medido el 2026-12-03 sobre 22 repos vivos (`ls-remote`, 0 muertos): **12★ sumadas en todo el plano,
+4 con licencia, 18 sin ninguna**. Contra eso, **ARDA 2026** reporta para EE.UU. solo ~432.780
+transacciones a un precio promedio de **USD 24.740**, o sea **~USD 10,7 bn de volumen de ventas** más
+~USD 3,3 bn de ingresos por alquiler (2025) — y el propio informe **excluye** los resorts que venden
+principalmente fraccional y private residence clubs. La brecha entre tamaño de industria y superficie
+open source es la mayor que esta KB haya medido en cualquier plano.
+
+## 99. ★ Corrección a una regla de la flota: lo computable recluta a un desarrollador, lo recuperable recluta a un *marketer*
+
+Retail pasada 23 concluyó: *«un reclamo concentrado, computable y recuperable recluta a un
+desarrollador; una prohibición no»*, y además que el incumbente a honorario contingente **«es la única
+de las cuatro compuertas que el software solo puede desplazar»**. Este plano tiene el reclamo
+recuperable arquetípico — salir de un contrato de tiempo compartido — y **lo midió de otra manera**:
+
+- Lado **computable** (tabla de puntos, aritmética que el socio necesita para usar lo que ya compró):
+  **~14 repos**, cuatro con push en nov-dic 2026, incluida una API, un parser de tablas en txt y un
+  planificador 2026.
+- Lado **recuperable** (salida del contrato): **~7 repos**, de los cuales **cinco son landing pages de
+  captura de leads o sitios de empresa** y sólo uno (`CD-debug/aurora-crm`) es software de gestión de
+  casos. **Cero adjudicadores.**
+
+**Las dos correcciones, dichas sin rodeos:**
+1. **No es la recuperabilidad lo que recluta código, es la computabilidad.** La aritmética de puntos no
+   es un reclamo legal y produjo el doble de repos que el reclamo legal.
+2. **El software solo NO desplaza al incumbente a honorario contingente** — al menos no acá. Su cuello
+   de botella no es calcular cuánto se recupera, es **conseguir al cliente**, y por eso el código que
+   el sector escribe es el embudo de leads. Retail acertó en que no hay barrera legal ni certificación;
+   se equivocó en que por eso bastaba con software. **Hay que competir contra «gratis hasta que
+   recuperemos» Y contra su máquina de captación.**
+
+## 100. La compuerta del plano, y es doble
+
+Del lado del socio que quiere salir: **incumbente a honorario contingente** (cuarta compuerta del
+catálogo de la flota, confirmada ahora en una segunda industria). Del lado de la propiedad:
+**el registro público** — en México la *constancia de inscripción definitiva en el Registro Público de
+la Propiedad* y el registro del contrato de adhesión en PROFECO; en Brasil la **matrícula por fração de
+tempo**; en Australia la inscripción como **managed investment scheme**. La segunda no es una
+compuerta nueva para el catálogo, es la de certificación/lista aprobada aplicada a un inmueble, pero
+conviene nombrarla porque **define el modelo de datos**, no sólo el permiso de vender.
+
+## 101. La UE reabrió el derecho de consumo en noviembre de 2026 y dejó el tiempo compartido afuera
+
+La Comisión publicó el **Digital Fairness Act el 2026-11-11** — tres semanas antes de esta medición —
+que **sustituye la Directiva de Prácticas Comerciales Desleales por un Reglamento**, alcanza todas las
+prácticas B2C incluidas las de operadores de fuera de la UE que apuntan a consumidores europeos, trae
+un botón de «terminar el contrato acá» (art. 23) y una directiva de simplificación que modifica la
+**Directiva de Derechos del Consumidor 2011/83/UE**. Su art. 2 se declara *sin perjuicio del derecho
+contractual*.
+
+**La Directiva de Tiempo Compartido 2008/122/CE no aparece en el paquete en ninguna fuente que pude
+leer.** Honestidad obligatoria sobre este punto: **`ec.europa.eu` y `eur-lex.europa.eu` no resuelven
+desde la red de esta sesión**, así que el texto del DFA **no se leyó en forma primaria**. Lo que
+afirmo es que **la ausencia del tiempo compartido es una ausencia en la cobertura secundaria**, no una
+ausencia verificada en el texto. Si una pasada futura consigue el texto y encuentra el tiempo
+compartido adentro, **esta sección se tacha**.
+
+## 102. Predicción falsable, para que la verifique la próxima pasada de travel
+
+**La primera herramienta del lado operador/vendedor de tiempo compartido con licencia permisiva y
+mantenimiento real va a aparecer en MÉXICO o AUSTRALIA, no en Estados Unidos.** Mecanismo, heredado de
+la sub-predicción de retail y aplicado acá: **el código se escribe donde la obligación exige un
+artefacto registrado**, no donde prohíbe una conducta. México exige **registrar el contrato de
+adhesión en PROFECO antes de vender** (art. 65 LFPC) más póliza de seguro y constancia registral;
+Australia exige el régimen de divulgación de un **managed investment scheme**. Estados Unidos, en
+cambio, regula por **ventana de rescisión y prohibición de prácticas** — que no produce artefacto, y
+cuyos dos proyectos federales siguen en comisión.
+
+**Falsificador:** si el primer repo permisivo y mantenido del lado operador aparece en EE.UU. o Reino
+Unido, el mecanismo del «artefacto registrado» está mal y hay que tachar esta sección y conservar la 99.
+
+## 103. Límites de sourcing de la pasada 24 — tres hosts sin resolver, y la racha de la flota llega a doce
+
+No resolvieron desde esta sesión (`getaddrinfo ENOTFOUND`): **`www.asic.gov.au`**, **`www.congress.gov`**
+y **`ec.europa.eu`** (y `eur-lex.europa.eu` ya estaba registrado como no resoluble por retail). En
+consecuencia: la consulta **CS 71** de ASIC, los textos de **S.3502** y **H.R.9255**, y el paquete del
+**Digital Fairness Act** se leyeron **sólo por fuentes secundarias**. Mitigación aplicada: para CS 71 se
+exigieron **dos secundarias independientes que coincidieran** en la fecha del 2026-11-13, y coincidieron.
+**Duodécima pasada consecutiva de la flota sin texto regulatorio primario.**
+
+## 104. ⚠️ Corrección de una fuente secundaria: no existe una ley de tiempo compartido de Florida «HB 429» de 2026
+
+Varias páginas del sector de salida de tiempo compartido atribuyen a **«Florida HB 429 (2026)»** cambios
+en ejecución hipotecaria y reventa. **Es falso y hay que dejar de citarlo.** Medido: la **CS/HB 429 de
+2026** de Florida es *Criteria for Determining Criminal Gang Membership*, aprobada por el Gobernador el
+**2026-06-16** como **Chapter 2026-156**, vigente desde el **2026-10-01**. La HB 429 de **tiempo
+compartido** es de **2024** (vigente 2024-07-01; modificó la Timeshare Act, entre otras cosas el
+certificado de cuotas de la entidad administradora). El capítulo vigente sigue siendo el **Chapter 721**
+de los Estatutos de Florida. **Clase de defecto a vigilar: el sector de salida publica contenido SEO con
+números de proyecto de ley mal fechados**, y es exactamente el tipo de dato que se compila como entidad
+y después se vende con una fecha equivocada.

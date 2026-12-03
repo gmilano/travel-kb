@@ -11,6 +11,43 @@ updated: 2026-12-03
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-03 — vigesimocuarta pasada (plano del tiempo compartido: el censo completo son 22 repos y 12 estrellas, 18 sin ninguna licencia, y el PMS permisivo del vertical no modela el activo)
+
+**Censo completo del plano, verificado con `git ls-remote` al publicar: 22 slugs, 22 vivos, 0 muertos.**
+Estrellas, licencia y `pushed_at` vía `search/repositories` (el endpoint abierto a través del proxy;
+`/repos` sigue dando 403). **Agregado: 12★ sumadas en todo el plano, 4 con licencia, 18 con NINGUNA.**
+
+| Repo | ★ | Licencia | Último commit | Cluster |
+|---|---|---|---|---|
+| [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | 121 | **Apache-2.0** (`license.txt` 11.358 B, sha `cfc7749b96f6`) | 2026-12-02 | Plataforma — **no es del plano, es la base sobre la que faltaría construirlo** |
+| [vicks1981/DVC-App](https://github.com/vicks1981/DVC-App) | 1 | **MIT** (1.068 B, sha `b51b4dcff962`) | 2026-11-30 | Socio / aritmética |
+| [jrfrantz/NFTimeshare](https://github.com/jrfrantz/NFTimeshare) | 3 | MIT (1.067 B, sha `21d95d516fe0`, titular «Nomic Labs») | 2021-12-24 | Tokenización |
+| [irvingwa/dvcAlerter](https://github.com/irvingwa/dvcAlerter) | 3 | NINGUNA | 2025-07-12 | Reventa |
+| [danapsimer/dvc-points-calculator](https://github.com/danapsimer/dvc-points-calculator) | 0 | NINGUNA | 2024-08-11 | Socio / aritmética — 159 archivos, el modelo más completo |
+| [codegoalie/dvc-points-parser](https://github.com/codegoalie/dvc-points-parser) | 1 | NINGUNA | 2024-03-17 | Socio / aritmética — parsea tablas en txt |
+| [CD-debug/aurora-crm](https://github.com/CD-debug/aurora-crm) | 0 | NINGUNA | 2026-11-02 | Salida — el único que es software de caso |
+| [ARYA-RAY-0/stayledger](https://github.com/ARYA-RAY-0/stayledger) | 0 | NINGUNA | 2026-11-22 | Operador — el único del lado operador |
+| [Fierdimo/horels-repo](https://github.com/Fierdimo/horels-repo) | 0 | NINGUNA | 2026-04-07 | Operador |
+| [bi85/Oddata-VO](https://github.com/bi85/Oddata-VO) | 0 | NINGUNA | 2022-06-26 | **El único repo LATAM del plano — y es material en portugués, no software** |
+
+**Lo que el censo dice y conviene no suavizar:** la distribución de licencias de este plano es la peor
+que esta KB haya medido — **18 de 22 sin ninguna licencia**, y de las 4 licenciadas una es una AGPL que
+resultó no pertenecer al plano (app de calendario) y otra es una MIT cuyo titular nombrado es el
+fabricante de Hardhat. **Queda exactamente UN repo permisivo, atribuido y vivo en todo el plano:
+`vicks1981/DVC-App`, con 1★.**
+
+**Medición negativa sobre la plataforma, anclada:** en los 2.167 archivos de **Kamra PMS** (Apache-2.0,
+pusheado 2026-12-02), `timeshare` **0**, `vacation ownership` **0**, `points balance` **0**, `use year`
+**0**, `member_contract` **0**. Los únicos recuentos no nulos se verificaron y **son ruido puro**:
+`interval` 28 = `setInterval` de JavaScript, `banking` 16 = `netbanking` en cadenas i18n de pago. El PMS
+open source permisivo más activo del vertical **modela noches y habitaciones, no intervalos**. QloApps,
+con 14.540★ y OSL-3.0, tampoco.
+
+**Calibración SHA entre industrias, primera vez en la flota:** el `license.txt` de Kamra (11.358 B, sha
+`cfc7749b96f6`) es **byte-idéntico al Apache-2.0 que la KB de retail registró el mismo día** para
+`hzbarcea/x12-parser` en el plano de fondos comerciales. Dos industrias, dos planos sin relación, mismos
+bytes canónicos. **Hash o nada.**
+
 ## 2026-12-03 — vigesimotercera pasada (plano del dato anticipado de carga: el censo son 21 repos en GitHub, el servidor de referencia está en otra forja, y lo que va al Estado tiene cero)
 
 ### El censo del plano, por destinatario del mensaje

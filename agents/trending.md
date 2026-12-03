@@ -12,6 +12,43 @@ updated: 2026-12-03
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-03 — vigesimocuarta pasada (plano del tiempo compartido: el repo más estrellado de «timeshare» es un sistema operativo de los años 60, y el reclamo recuperable produjo embudos de leads en vez de adjudicadores)
+
+**Censo previo a cualquier búsqueda, anclado sobre 18.324 líneas:** `timeshare` 0, `tiempo compartido` 0,
+`multipropiedad` 0, `PROFECO` 0, `NOM-029` 0, `2008/122` 0. Plano virgen en seis términos. Se
+**re-probaron y descartaron** dos nominaciones heredadas: el plano de tripulación/FTL ya está tomado
+(pasada 14; `tripulaci` 61, diez encabezados propios) y `\bESTA\b` dio 740 hits que son el español
+«está».
+
+**Lo nuevo de esta semana en el plano, medido y no inferido:**
+
+| Repo | ★ | Licencia | Push | Qué cambió |
+|---|---|---|---|---|
+| [Startups-dev/Pixiedvc](https://github.com/Startups-dev/Pixiedvc) | 0 | NINGUNA | 2026-12-02 | Plataforma de alquiler de puntos DVC — **el push más reciente del plano, de ayer** |
+| [vicks1981/DVC-App](https://github.com/vicks1981/DVC-App) | 1 | **MIT** | 2026-11-30 | **El único repo del plano permisivo, atribuido a su autor y vivo.** CLI Playwright + panel Flask, 19 archivos |
+| [irish91001/dvc-point-call](https://github.com/irish91001/dvc-point-call) | 0 | NINGUNA | 2026-11-23 | Tracker de puntos multi-contrato |
+| [lisaprocz-rgb/midnight-compass-of-the-wandering-fox](https://github.com/lisaprocz-rgb/midnight-compass-of-the-wandering-fox) | 0 | NINGUNA | 2026-11-23 | Planificador con tabla de puntos 2026 |
+| [ARYA-RAY-0/stayledger](https://github.com/ARYA-RAY-0/stayledger) | 0 | NINGUNA | 2026-11-21 | PMS multipropiedad + libro mayor de doble entrada — **el único intento del lado operador** |
+| [MirzaM007/apex-intake-partners](https://github.com/MirzaM007/apex-intake-partners) | 0 | NINGUNA | 2026-11-20 | Agencia de **intake y agendamiento** para el sector salida — no es software de caso, es captación |
+| [CD-debug/aurora-crm](https://github.com/CD-debug/aurora-crm) | 0 | NINGUNA | 2026-11-02 | Gestión de casos de salida, Next.js + Supabase, 138 archivos |
+
+**Los agentes que no hay:** cero. **No hay un solo agente AI en el plano** — ni del lado socio, ni del
+operador, ni de la salida. Lo que hay es aritmética (14 repos de puntos) y embudos (5 landings). El
+hueco agentic es total y está descrito en `compose/patterns.md` recetas 74-77.
+
+**La trampa de vocabulario de la semana, y es la más caras de este vertical:** buscar `timeshare` en
+GitHub devuelve primero **[PDP-10/its](https://github.com/PDP-10/its) con 964★ — el Incompatible
+Timesharing System del MIT, un SO de los años 60** — y después `fitz11/timeshare` (2★, **AGPL-3.0**,
+333 archivos), que es **una app de calendario compartido en Flutter** cuyo README dice «A simple
+calendar sharing app». Sin filtrar, el plano aparenta 968★ y un copyleft grande; filtrado, tiene 12★ y
+ningún copyleft. **Nunca buscar `timeshare` sin `resort`, `vacation ownership`, `DVC` o `exit`.**
+
+**Hallazgo de licencia de la semana:** `jrfrantz/NFTimeshare` trae una MIT canónica de 1.067 B cuya línea
+de copyright dice **«Copyright (c) 2020 Nomic Labs»** — el fabricante de **Hardhat**, confirmado por
+`"hardhat": "^2.0.4"` y `@nomiclabs/hardhat-*` en su `package.json`. Es **el boilerplate del andamiaje,
+nunca editado**. Extiende el hallazgo de la pasada 18: al leer una MIT **hay que leer la línea de
+copyright**, y si nombra a un vendor de tooling, sospechar.
+
 ## 2026-12-03 — vigesimotercera pasada (plano del dato anticipado de carga: no hay agentes, hay traductores de formato; y el único fixture ACAS del open source no trae el campo que la regla volvió obligatorio)
 
 **Ausencia primero, porque es la señal de la semana.** Buscado expresamente agente o MCP para

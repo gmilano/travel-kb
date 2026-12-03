@@ -2434,3 +2434,62 @@ clonado, **0 de 16 ficheros** casan el patrón de licencia.
 cliente esto es lo que manda: se puede construir sobre la ontología, y **no** se puede empaquetar el
 demostrador ni el docker-compose de dos nodos. **Es tomable lo que describe el estándar; no es tomable
 lo que lo pone a andar.**
+
+## Capa fundacional del plano del tiempo compartido — no hay substrato, hay un documento y una compuerta (2026-12-03, pasada 24)
+
+En los planos anteriores de esta KB el substrato existía y el problema era la licencia o la
+obligación. Acá **el substrato no existe**: no hay un formato de intercambio abierto para el
+inventario de intervalos, no hay una librería de referencia, y las dos redes de intercambio reales
+del mundo (RCI e Interval International) son propietarias y **no publican esquema**. Lo que hay es
+un documento PDF/TXT por resort y por año — la tabla de puntos — y aritmética encima.
+
+### Piso 1 — El cluster aritmético: denso, vivo y sin una sola licencia
+
+Es la capa más poblada del plano y la única con actividad de esta semana. **Ninguno de los 14 tiene
+licencia**, así que ninguno es ingestible; valen como **especificación del modelo de datos**.
+
+| Repo | ★ | Licencia | Último commit | Qué aporta a la capa |
+|---|---|---|---|---|
+| [danapsimer/dvc-points-calculator](https://github.com/danapsimer/dvc-points-calculator) | 0 | NINGUNA | 2024-08-11 | 159 archivos: el modelo más completo de resort × temporada × tipo de habitación × día de semana |
+| [codegoalie/dvc-points-parser](https://github.com/codegoalie/dvc-points-parser) | 1 | NINGUNA | 2024-03-17 | Parsea las tablas de puntos desde `txt` — **define el problema de extracción documental del plano** |
+| [borisBoris17/dvc-calc-api](https://github.com/borisBoris17/dvc-calc-api) | 1 | NINGUNA | 2023-02-01 | Separa cálculo (API) de presentación (UI y app móvil hermanas) |
+| [irish91001/dvc-point-call](https://github.com/irish91001/dvc-point-call) | 0 | NINGUNA | 2026-11-23 | Multi-contrato: el caso que las calculadoras de un solo contrato no cubren |
+| [anw5101/DVC_Point_Tracker](https://github.com/anw5101/DVC_Point_Tracker) | 0 | NINGUNA | 2026-08-05 | Saldo por contrato + estimación del costo de un viaje |
+
+### Piso 2 — El PMS permisivo del vertical, que no modela nada de este plano
+
+| Repo | ★ | Licencia | Último commit | Por qué está acá |
+|---|---|---|---|---|
+| [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | 121 | **Apache-2.0** (`license.txt`, 11.358 B, sha `cfc7749b96f6`) | 2026-12-02 | **El PMS permisivo más activo del vertical** — 2.167 archivos, pusheado hoy. Es la base sobre la que habría que construir el intervalo que no tiene |
+| [Qloapps/QloApps](https://github.com/Qloapps/QloApps) | 14540 | **OSL-3.0** (ya catalogada en esta KB) | 2026-11-20 | El más estrellado del vertical, y también por noche |
+| [digital-druid/hoteldruid](https://github.com/digital-druid/hoteldruid) | 20 | AGPL-3.0 | 2026-12-01 | PMS clásico, copyleft fuerte |
+| [globcomqatar/hospitality_pms](https://github.com/globcomqatar/hospitality_pms) | 2 | MIT | 2026-08-16 | PMS sobre Frappe v16 / ERPNext v16 — la ruta permisiva si se quiere ERP debajo |
+
+### La medición negativa, anclada, que define el hueco
+
+Sobre el clon de **Kamra PMS** (Apache-2.0, 121★, 2.167 archivos, último commit 2026-12-02):
+
+| Concepto del plano | Hits en 2.167 archivos | Veredicto |
+|---|---|---|
+| `timeshare` | **0** | ausente |
+| `vacation ownership` | **0** | ausente |
+| `points balance` | **0** | ausente |
+| `use year` | **0** | ausente |
+| `member_contract` | **0** | ausente |
+| `interval` | 28 | **ruido puro — es `setInterval`/`clearInterval` de JavaScript** |
+| `banking` | 16 | **ruido puro — es `netbanking` en cadenas i18n de pago** |
+| `fractional` | 1 | mención aislada |
+| `deed` | 1 | mención aislada |
+
+Los dos únicos recuentos no nulos **se verificaron uno por uno y son ruido**, exactamente la
+disciplina que retail impuso después del caso `tenan`/«multi-tenant». Así que la afirmación queda
+anclada y es segura de vender: **el PMS open source permisivo más activo del vertical, pusheado el
+mismo día de esta medición, no tiene ningún concepto de propiedad por intervalos** — ni semana, ni
+saldo de puntos, ni año de uso, ni «banking» de una semana no usada, ni contrato de socio. Modela
+noches y habitaciones. QloApps, con 14.540★, también.
+
+**El hueco corre toda la profundidad:** sin formato de intercambio, sin módulo de plataforma, sin
+herramienta del lado operador con licencia, y con el lado socio resuelto por aritmética sin licenciar.
+Aplica la regla de datasets públicos que esta KB ya usó: **las tablas de puntos se publican** (por eso
+hay 14 repos que las parsean) y **los términos del contrato y las cuotas de mantenimiento no**, por eso
+no hay nada que envolver del otro lado.

@@ -3345,3 +3345,110 @@ coordinador la acepta»): donde hay un canal de Estado, el software abierto se q
 y entrega un objeto verificable. **Dos planos, dos cuerpos normativos, una misma baranda** — y en los
 dos casos es lo que vuelve vendible al prototipo, porque mueve el riesgo regulatorio fuera del
 entregable.
+
+## Receta 74 — El extractor de tablas de puntos (la receta base del plano del tiempo compartido)
+
+**El problema, tal como lo definió el open source y nadie licenció.** Cada resort publica, por año, una
+tabla de puntos: temporada × tipo de habitación × día de semana → puntos por noche. Es un PDF o un txt.
+`codegoalie/dvc-points-parser` (105 archivos, **sin licencia**) existe exactamente para parsearlas, y
+`danapsimer/dvc-points-calculator` (159 archivos, **sin licencia**) modela el resultado. **Los dos son
+iningestibles**, así que esta receta los usa como especificación y no como dependencia.
+
+**Cómo se arma:**
+1. **Ingesta documental.** PDF/txt de la tabla de puntos → extracción con un modelo Claude a
+   `(resort, año_uso, temporada, tipo_habitación, día_semana) → puntos`. Es extracción de tabla, el caso
+   donde un LLM gana contra una regex, porque **cada cadena hotelera maqueta la grilla distinto**.
+2. **Validación aritmética, que es lo que hace confiable al agente.** Dos invariantes comprobables sin
+   intervención humana: (a) la suma de puntos de las siete noches de una semana tipo debe coincidir con el
+   total semanal publicado; (b) el total de puntos de todos los intervalos de una unidad en un año debe
+   cerrar contra la declaración del fideicomiso. **Si no cierra, la extracción se rechaza y no se publica.**
+3. **Persistencia** sobre [Kamra PMS](https://github.com/Kamra-PMS/kamra-pms) (**Apache-2.0**), en tablas
+   nuevas — `interval`, `points_chart`, `use_year`, `member_contract` — porque **Kamra no tiene ninguna de
+   las cuatro** (medido: 0 hits de `points balance`, `use year`, `member_contract`; los 28 de `interval`
+   son `setInterval`).
+4. **Exposición como MCP** con dos herramientas: `cotizar_estadia(resort, fechas, tipo)` → puntos, y
+   `saldo_socio(contrato, año_uso)` → disponible / banqueado / prestado.
+
+**Por qué esta receta y no «ponele un chatbot al PMS»:** el socio no pregunta «¿hay disponibilidad?»,
+pregunta **«¿me alcanzan los puntos y de qué año de uso salen?»**. Eso es aritmética sobre un documento,
+y es el único lugar del plano donde el open source demostró demanda real: 14 repos.
+
+## Receta 75 — El verificador de contrato de adhesión mexicano (la receta de LATAM, y la más vendible del plano)
+
+**La obligación es la más prescriptiva de las cuatro regiones y es comprobable por máquina.** La
+**NOM-029-SE-2021** (DOF 2022-03-28, nota 5646979; **cancela la NOM-029-SCFI-2010**) más el art. 65 LFPC
+exigen, antes de poder vender: contrato de adhesión **registrado en PROFECO**, **tamaño de letra mínimo
+10 puntos**, descripción clara y detallada de todos los cobros y cuotas, **póliza de seguro** contra daños
+y siniestros, **constancia de inscripción definitiva en el Registro Público de la Propiedad** que acredite
+que el inmueble está afecto al servicio, cláusula que aclare que firmar **no constituye derecho real**
+sobre el inmueble, y prevalencia del texto en español ante discrepancia.
+
+**Cómo se arma:**
+1. **Checklist tipado** con las cláusulas obligatorias y los documentos anexos requeridos.
+2. **Dos comprobaciones que son puramente mecánicas y que ningún humano quiere hacer dos veces:**
+   el **tamaño de fuente ≥ 10 pt** (se lee del PDF, no del texto) y la **presencia de la cláusula de «no
+   derecho real»** con su redacción.
+3. **Un agente que lee el contrato y emite un dictamen por cláusula** — cumple / no cumple / ambiguo —
+   citando la cláusula y el numeral de la NOM. **Nunca autoaprueba**: produce el expediente que firma el
+   abogado.
+4. **Trampa de datos a evitar, medida en esta pasada:** el portal **RCAL de PROFECO** y varias páginas
+   legales vigentes **siguen citando la NOM de 2010**. El verificador tiene que apuntar a la de **2021** y
+   decir contra qué versión dictaminó.
+
+**Por qué se vende:** la venta está **bloqueada** hasta que el contrato esté registrado. No es
+optimización, es permiso de operar.
+
+## Receta 76 — El reloj de rescisión multi-jurisdicción (la receta de NA, y la de ventana más corta)
+
+**Lo único que de verdad protege al comprador en EE.UU. hoy es un plazo de días, y varía por estado:**
+de **3 días (Alabama)** a **15 (Alaska)**, con **Florida en 10** y **California en 7** (Civil Code §1121).
+Los dos proyectos federales que armonizarían esto en **14 días** — **S.3502** (Curtis R-UT / Schiff D-CA,
+presentado 2025-12-16, girado a Commerce, Science & Transportation) y **H.R.9255** (Thompson R-PA /
+Castor D-FL, presentado 2026-06-10, girado a Energy & Commerce) — **siguen en comisión y no son ley**.
+
+**Cómo se arma:**
+1. **Tabla de plazos por estado, versionada y fechada**, con el estatuto citado y la fecha de última
+   verificación. **Es un dato que caduca**; el valor del entregable es que diga cuándo se miró.
+2. **Reglas de cómputo, que es donde está la dificultad real**: desde qué hecho corre el plazo (firma,
+   recepción de documentos), si son días corridos o hábiles, y cómo cae un vencimiento en fin de semana.
+3. **Un agente que, dada la fecha de firma y el estado, devuelve la fecha límite y el modo de envío
+   exigido**, y que **escala a humano cuando el estado es ambiguo** en lugar de adivinar.
+4. **No construir sobre fuentes del sector de salida.** Medido en esta pasada: atribuyen a una
+   «Florida HB 429 (2026)» cambios que no existen — la HB 429 de 2026 es de pandillas criminales
+   (Chapter 2026-156), la de tiempo compartido fue de 2024. **Citar Chapter 721 de los Estatutos.**
+
+## Receta 77 — El expediente de divulgación australiano (la receta de APAC, y la única con rulemaking vivo)
+
+**En Australia el tiempo compartido es un producto financiero**: un *managed investment scheme* bajo la
+Corporations Act 2001, con el régimen de divulgación que eso arrastra. El alivio que lo hace operable es
+el **ASIC Corporations (Time-sharing Schemes) Instrument 2017/272**, que **expira el 2027-04-01**, y ASIC
+anunció el **2026-11-13** la consulta **CS 71** para **rehacerlo en forma sustancialmente igual, con
+actualizaciones técnicas, extendiendo el alivio cinco años**. El alivio cubre, entre otros, financiación,
+*hardship*, protección al consumidor, divulgación de cuotas y valuaciones de propiedad. Guía vigente:
+**RG 160**.
+
+**Cómo se arma:** generador de expediente de divulgación que arma el paquete por esquema y por miembro
+(cuotas, valuación, condiciones de financiación, vía de *hardship*), con **trazabilidad de qué versión del
+instrumento aplicó** — porque el instrumento cambia de número al rehacerse y el expediente tiene que decir
+bajo cuál se emitió.
+
+**Dos honestidades que hay que trasladar al cliente:** (a) el instrumento modificatorio **todavía no está
+registrado** y el resultado de la consulta está abierto; (b) la reforma de MIS del Treasury (consulta de
+febrero de 2026, que cuestiona el mínimo de **NTA de AUD 150.000** para *responsible entities*) es reforma
+**general de MIS, no de tiempo compartido** — y ASIC rehizo **seis** instrumentos de MIS el 2026-09-28
+**sin incluir el de tiempo compartido**. No venderlo como si fuera lo mismo.
+
+## Patrón 24 — «La aritmética la hace el agente; el derecho lo registra el Estado»
+
+El patrón que ordena las cuatro recetas de arriba, y la lectura que esta pasada deja para el resto de la
+flota:
+
+- **Lo que un agente puede hacer solo**, porque es computable y verificable contra un invariante: cotizar
+  puntos, cerrar sumas de tablas, calcular una fecha límite de rescisión, comprobar un tamaño de fuente.
+  **Acá el open source demostró demanda sin que nadie lo organizara: 14 repos sin licencia.**
+- **Lo que un agente nunca cierra**, porque el derecho vive en un registro del Estado: la matrícula de la
+  fração de tempo (Brasil), el registro del contrato en PROFECO (México), la inscripción como MIS
+  (Australia). El agente **arma el expediente**; la inscripción la hace el registro.
+- **Y lo que no se resuelve con software**: desplazar al incumbente a honorario contingente del lado
+  salida. Su activo es la captación, no el cálculo. Si el engagement se vende como «le ganamos a las
+  empresas de salida con mejor software», **se pierde**. Ver `intel/trends.md` 99.
