@@ -1792,3 +1792,53 @@ sobre `sunrise-cms` (MIT, vivo, municipal) para el extremo de destino, y el mode
 para el extremo documental. **Las dos piezas son adoptables sin fricción de licencia: MIT y CC0.**
 Es, con diferencia, la combinación de licencias más limpia que este KB ha encontrado en un plano
 regulado.
+
+### Añadido 2026-12-03 (pasada 36) — la capa de plataforma del plano de la sustracción de menores
+
+#### ★ La HCCH SÍ construyó un sistema de gestión de casos para Autoridades Centrales — para el convenio equivocado
+
+**iSupport** es el sistema electrónico de gestión de casos y comunicación segura para el cobro
+transfronterizo de alimentos bajo el **Convenio de La Haya de 2007** y el Reglamento (CE) 4/2009.
+Propiedades medidas en fuentes de la propia HCCH:
+
+| Propiedad | Valor | Consecuencia comercial |
+|---|---|---|
+| Licencia | **EUPL** (iSupport y su capa e-CODEX) | Copyleft europeo; compatible con encargo público, incómodo para producto cerrado |
+| Distribución | «customizable & open source», gratis salvo mantenimiento y soporte | No hay barrera de precio |
+| Presencia en GitHub | **NINGUNA** — `iSupport maintenance convention` 0, `EUPL case management justice` 0, `e-CODEX` sólo ruido de OpenAI Codex | **Declarado abierto y, en la práctica, no descubrible** |
+| Base de datos | Migrado a **MySQL** en 2018 desde Oracle | Desplegable sin licencia propietaria |
+| Financiación | Cofinanciado por el **Programa de Justicia Civil de la UE** | Hubo un financiador obligado; eso produjo el software |
+| Alcance | 2007 (alimentos). **NO cubre el Convenio de 1980** | El hueco del plano, en una frase |
+
+⚠️ **Honestidad de fuente:** casi todo el material sobre iSupport es del período de desarrollo
+2014-2016 y `hcch.net` **no resuelve desde esta sesión** (código `000`), así que no pude leer el
+estado actual de licencia ni de hosting en forma primaria. Un gobierno que recomendó el modelo
+abierto dejó además la **propiedad del código y de las modificaciones** al acuerdo de subvención,
+no al repositorio: verificar antes de prometer reutilización.
+
+#### Plataformas adoptables, y la corrección de un dato que circula mal
+
+| Plataforma | Repo | Licencia real | Estado | Rol posible |
+|---|---|---|---|---|
+| **ClinicCases** | https://github.com/judsonmitchell/ClinicCases | **MIT**, en `MIT-LICENSE.txt` 1 136 B `e86c4d75cdd5`; **GitHub dice NOASSERTION** | 61*, 980 archivos, último commit 2023-09-30 | La base más madura y permisiva: expediente, documentos, contactos, plazos. Hay que **añadirle** el reloj del art. 11 |
+| ClinicCases en Docker | https://github.com/peculater/cliniccases-compose | ninguna | 3*, 2020-07-23 | Despliegue reproducible; sin licencia, tratar como referencia |
+| Sitio público de ClinicCases | https://github.com/judsonmitchell/cliniccases-site | Apache-2.0 | 1*, 2015-06-23 | Sólo marketing |
+| **Tipstaff** (UK MoJ) | https://github.com/ministryofjustice/Tipstaff | **NINGUNA** | 0*, 551 archivos, 2026-11-13 | Modelo de datos de **ejecución** (pasaportes, fuerzas policiales, órdenes) reutilizable **si se licenciara** |
+
+⚠️ **Dato corregido:** los directorios comerciales (Capterra y similares) presentan ClinicCases
+como «MIT» y GitHub lo marca `NOASSERTION`. **Ambos son defendibles y ninguno es completo**: la
+cesión MIT existe tres veces (raíz `MIT-LICENSE.txt`, `README` líneas 46-54, y
+`documentation/license.md`), pero con **dos líneas de copyright distintas** — `2012 R. Judson
+Mitchell, Jr., Three Pipe Problem, LLC` en el archivo y `2013 Judson Mitchell, Three Pipe Problem,
+LLC` en el README. Es MIT; la metadata es la que falla.
+
+#### Hueco declarado, no inferido
+
+**No existe ninguna plataforma — abierta ni cerrada, pública ni privada — que gestione un
+expediente del Convenio de 1980 como caso de Autoridad Central.** Lo que existe es: el sistema de
+alimentos (convenio equivocado), un sistema de ejecución estatal (sin licencia), dos tableros de
+familias concretas y una gestión de casos de clínica jurídica genérica. ⚠️ **Y declaro el límite de
+mi medición:** no sondeé los sistemas judiciales nacionales de expediente electrónico (p. ej. los
+portales de los tribunales de familia de cada Estado), así que la afirmación «ninguna plataforma»
+está medida **sobre software abierto descubrible**, no sobre el parque instalado de los tribunales.
+

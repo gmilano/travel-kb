@@ -5069,3 +5069,122 @@ directors»*— y es **propietario con todos los derechos reservados** (`LICENSE
 metadato de licencia, no es una medición, y un badge cuyo destino es `()` o un host `.internal` es
 una afirmación sobre sí mismo.** Mídase con `ls-remote`, `search/repositories` y los bytes del
 archivo de licencia.
+
+## Patrón 47 — «¿Hay un quantum?»: el tamiz que decide si un plano transfronterizo tendrá software
+
+Aplicar **antes** de prometer un producto sobre una obligación internacional. No preguntar quién
+tiene el deber ni cuán fuerte es el incentivo (este plano demuestra que el incentivo máximo —tu
+propio hijo— no basta). Preguntar si la obligación se expresa como **cantidad**.
+
+1. ¿La obligación produce una **cifra** que alguien pueda cobrar, deducir o reclamar? → Si **sí**,
+   esperar software y buscar del lado de quien cobra (retail 23: fondos comerciales; La Haya 2007:
+   iSupport).
+2. Si **no**, esperar **artesanía**: expedientes de casos concretos, construidos por los afectados,
+   sin licencia o con licencia permisiva accidental y sin reutilización entre ellos.
+3. En el caso «no», el entregable vendible **no es el sistema de gestión** — nadie lo financiará —
+   sino **el dato normalizado que todos los casos necesitan** (§232: el directorio de Autoridades
+   Centrales fechado) y **la medición del plazo** (§231).
+4. Comprobar los **ocho portales** antes de declarar inmadurez: acreditación; incorporación /
+   nacionalidad; certificación / lista de dispositivos aprobados; incumbente a comisión de éxito;
+   el Estado como emisor único sin formato público (§187); el sistema de registro que ya tiene el
+   dato (§201); el formato publicado sin ingestor obligado (§208); y **el artefacto estatal sin
+   licencia (§221)**.
+
+## Patrón 48 — Cómo leer una licencia después de 36 modos de fallo: el orden que hay que seguir
+
+Secuencia derivada de los 36 modos que este KB lleva medidos. **Ejecutar en este orden**; parar en
+cuanto una cesión canónica quede confirmada por bytes.
+
+1. **Listar nombres con prefijo Y sufijo permitidos**:
+   `^[a-z0-9._-]*licen[cs]e[^/]*$|^(copying|unlicense|notice)[^/]*$`. Atrapa `LICENSE`, `LICENCE`,
+   `LICENSE-2.0.txt` (retail 23) y **`MIT-LICENSE.txt` (§229)**. Anclar un extremo del nombre
+   cuesta un repositorio plenamente licenciado, tres industrias seguidas.
+2. **Leer, no medir.** Cuatro tamaños de Apache conviven y ninguno se separa por bytes (563 B
+   puntero = cesión completa; 953 B genuinamente limitada = no cede nada). En MIT el tamaño es
+   **función de la línea de copyright** (§230: delta de 10 bytes = 10 caracteres de titular).
+3. **Hash siempre.** `sha256` es el único identificador; la calibración cruzada entre planos de un
+   mismo KB ya validó el método.
+4. **Si no hay archivo, mirar el manifiesto**: `sushi-config.yaml` en IG de HL7/FHIR (modo 30, y
+   **ese campo está validado por un valueset SPDX, así que es evidencia**), `DESCRIPTION` en R
+   (modo 31), gemspec/`package.json` (modo 32).
+5. **Luego el README** (cesión por incorporación por referencia) y **sólo al final los comentarios
+   de código fuente** (modo 35: `(* License: MIT *)`).
+6. **Desconfiar de la cesión sin texto.** Un archivo de 7 bytes que dice `CC0 1.0` nombra una
+   licencia y **no cede nada**, y el identificador ni siquiera es SPDX válido (modo 34).
+7. **Leer `NOTICE`** (puede contener términos vinculantes de telemetría, modo 11) y **nunca leer un
+   badge como metadato** (modo 29: `.internal` y enlaces vacíos).
+8. **Verificar que lo anunciado existe.** Contar definiciones, no leer cabeceras (modo 36: una
+   «formalización» de 19 líneas con 0 definiciones Coq).
+
+## Receta 111 — El directorio fechado de Autoridades Centrales (el entregable que habilita todo lo demás)
+
+**Problema medido (§232):** no existe dataset abierto de ratificaciones ni de Autoridades
+Centrales, y la identidad del órgano competente **no es establecible desde fuentes secundarias** —
+para Brasil, cuatro fuentes dan SEDH, MDHC, ACAF y CNJ.
+
+**Montaje concreto:**
+
+| Pieza | Repo / fuente | Licencia | Rol |
+|---|---|---|---|
+| Esqueleto de expediente y documentos | https://github.com/judsonmitchell/ClinicCases | **MIT** (`MIT-LICENSE.txt`) | Base de gestión: partes, documentos, contactos, plazos |
+| Vocabulario jurídico del Convenio | https://github.com/Scottpedia0/Child-Abduction-Recovery-Hub | **MIT** | Tomar sus entidades: art. 11, Autoridad Central, residencia habitual, riesgo grave, orden de restitución |
+| Modelo de ejecución | https://github.com/ministryofjustice/Tipstaff | ⚠️ **sin licencia — pedirla antes de copiar** | Referencia de entidades de ejecución: pasaporte, fuerza policial, alerta portuaria |
+
+**Cableado:** una tabla `central_authority(estado, órgano, instrumento, fuente_url, fecha_de_lectura,
+confianza)` donde **`confianza` es obligatoria y `fecha_de_lectura` también**, porque la fuente
+primaria (`hcch.net`) no resuelve y las secundarias se contradicen. Cada fila nace con `confianza:
+baja` y sólo asciende cuando dos fuentes independientes coinciden **o** se lee la página oficial del
+Estado. Exponerla como CSV + JSON versionado en git, un commit por verificación. **El valor no es
+el software: es el hecho de que alguien se haga responsable de la fecha.**
+
+## Receta 112 — El reloj del art. 11, y la razón por la que nadie lo ha construido
+
+**Problema medido (§231):** el plazo de seis semanas es la obligación central del Convenio, el
+Reglamento (UE) 2019/1111 lo duplica (seis semanas en primera instancia **y** seis por cada
+apelación, procedimientos desde el 1-ago-2022, todos los Estados miembros salvo Dinamarca), y
+**no existe medición pública de cumplimiento**: el último estudio de la HCCH cubre solicitudes de
+**2021** y no publica duración media.
+
+**Cableado concreto sobre las piezas MIT de la Receta 111:**
+
+1. Entidad `proceeding(caso, instancia, fecha_de_inicio, jurisdicción)` — y **`fecha_de_inicio` es
+   el campo litigioso**: la jurisprudencia discutió si contactar a la Autoridad Central cuenta como
+   inicio del procedimiento (en *Wojcik*, E.D. Mich. 1997, el tribunal razonó que si contara, la
+   propia Autoridad Central sería la parte que demora). => **Modelar DOS fechas, no una**:
+   `fecha_de_solicitud_a_la_AC` y `fecha_de_inicio_judicial`, y computar el reloj sobre la segunda
+   declarando la primera.
+2. Reloj por instancia, no por caso: 6 semanas en primera + 6 por apelación bajo 2019/1111;
+   **6 semanas como referencia única** bajo el Convenio puro fuera de la UE.
+3. El vencimiento **no dispara una sanción** — dispara el **derecho a pedir las razones del
+   retraso** (art. 11). Así que el artefacto de salida es **un escrito**, no una multa: generar el
+   requerimiento de motivos con la cronología adjunta.
+4. Publicar el agregado anonimizado. **Ésa es la pieza que hoy no existe en ninguna fuente oficial**
+   y la que convierte la herramienta en dato de política pública.
+
+⚠️ **Por qué no se ha construido, dicho sin adornos (Patrón 47):** el incumplimiento del plazo no
+produce una cantidad. No hay nada que cobrar. Un despacho no lo financia y el Estado ya tiene
+sistema para la parte que le importa (§222: la recuperación física).
+
+## Receta 113 — Posicionamiento honesto con el Convenio de 1980: vender la medición, no la restitución
+
+**Qué NO prometer:** armonización ni un «resolvedor de corredor» completo. La tasa global de
+restitución **cayó de 51 % (2003) a 39 % (2021)**, LATAM está en **30 %**, y las causas son
+judiciales y culturales, no de software. Un sistema no sube esa tasa.
+
+**Qué sí es vendible, en orden de proximidad al ingreso:**
+
+1. **Remediación bajo designación de incumplimiento.** El informe anual del Departamento de Estado
+   de EE. UU. publica una **lista nominal y fechada** de países incumplidores. Argentina, Brasil,
+   Ecuador, Honduras y Perú están en la lista de 2026 — **cinco de LATAM**. Un Estado designado tiene
+   un motivo diplomático concreto y anual para mostrar mejora medible. **Ésa es la puerta de entrada,
+   y es la misma forma que COFECE/Walmart en retail: una orden final que nombra un programa.**
+2. **El directorio fechado** (Receta 111): barato, único y prerrequisito de todo lo demás.
+3. **El reloj y su agregado** (Receta 112): convierte la obligación en serie temporal.
+4. **Pedir la licencia de `Tipstaff`** (§221). Es un correo al Ministerio de Justicia del Reino
+   Unido. Si la concede, el fleet gana un modelo de datos de ejecución de 551 archivos mantenido
+   por un Estado; si la niega, se registra el portal. **Coste cercano a cero, opción asimétrica.**
+
+**Qué licencias se pueden combinar:** MIT (ClinicCases, Recovery Hub, Familia Internacional) es
+limpio. **EUPL (iSupport) no**: es copyleft europeo y además el código no está en ninguna forja
+pública — sirve como referencia de diseño, no como dependencia.
+

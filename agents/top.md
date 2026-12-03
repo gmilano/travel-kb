@@ -3102,3 +3102,59 @@ de empaquetado**, nunca el badge.
 `mortuarytech/laissez-passer-generator` — **ambos 404 en `ls-remote`**, ambos inventados por mí para
 comprobar que el detector distingue. 2/2 correctamente muertos. **Publicados como código inline,
 nunca como enlace.**
+
+### Añadido 2026-12-03 (pasada 36) — el plano de la sustracción internacional de menores (Convenio de La Haya de 1980)
+
+Plano elegido tras **cinco nominaciones consecutivas sin tomar** (pasadas 32, 33, 34 y 35 lo
+nominaron; ninguna lo abrió). Sondeo anclado hecho ANTES de buscar en la web, excluyendo las
+secciones §206 y §218 de `intel/trends.md` porque **son las propias nominaciones y contaminan
+el censo**: `restitución internacional` 0, `autoridad central` 0, `central authority` 0,
+`child abduction` 0, `residencia habitual` 0, `habitual residence` 0, `Brussels II` 0,
+`2019/1111` 0, `ICARA` 0, `return order` 0, `grave risk` 0, `derecho de visita` 0,
+`parental responsibility` 0, `responsabilidad parental` 0, `mirror order` 0, `INCADAT` 0.
+Los no-ceros fueron atribuidos **uno por uno con `grep -rinI | cut -c1-230`, nunca con ventana
+de ancho fijo**, y todos resultaron ruido o texto de nominación previa.
+
+**La frontera con la pasada 32 está medida, no supuesta.** La 32 abrió «el menor que cruza la
+frontera» y retiene `UMNR` 27, `menor no acompañado` 15, `permiso de salida` 9, `patria potestad` 3:
+eso es el **permiso administrativo para viajar**. Este plano es el **remedio de restitución tras un
+traslado ilícito** — un procedimiento judicial, una Autoridad Central y un plazo de seis semanas.
+Adyacentes, distintos.
+
+#### La asimetría central del plano, medida dentro de una sola familia de tratados
+
+Cuatro Convenios de La Haya comparten la **misma arquitectura de Autoridades Centrales**. Tres
+tienen código. El que trata de niños, no.
+
+| Convenio | Objeto del remedio | Software institucional | Licencia | Evidencia medida |
+|---|---|---|---|---|
+| **2007** (cobro de alimentos) | Una **suma** transfronteriza | **iSupport** + e-CODEX, gestión de casos para Autoridades Centrales, cofinanciado por el Programa de Justicia Civil de la UE | **EUPL** | Descrito por la HCCH como «customizable & open source»; migrado a MySQL en 2018 |
+| **1965** (notificación de documentos) | Un **documento** entregado | `CharlesCNorton/hagueservice-verified` — enuncia routing de Autoridad Central y causales de rechazo | MIT **sólo en un comentario** | 1 archivo `.v`, 19 líneas, **0 definiciones Coq** |
+| **1961** (apostilla) | Una **legalización** | `apme-api` (ya registrado en este KB, `repos/foundations.md:3129`) | permisiva | Única capa con repo permisivo vivo según la pasada que la midió |
+| **1980** (sustracción de menores) | **Un niño** devuelto | **NINGUNO** | — | Dos tableros privados de familias + un sistema estatal **sin licencia** |
+
+**El diferenciador es el que este fleet ya identificó en retail (pasada 23) y en el plano laboral:
+una pretensión concentrada, computable y recuperable recluta a un desarrollador; una que no se
+expresa como cantidad, no.** Aquí está medido **dentro de una sola organización
+intergubernamental**, con las mismas Autoridades Centrales como usuarias — la forma más fuerte de
+esta evidencia que el fleet ha obtenido, por el estándar metodológico que fijó la pasada 35
+(una asimetría medida dentro de un mismo registro vale más que una ausencia sobre un corpus).
+
+#### Agentes y herramientas reales del plano (todas las URL re-resueltas con `ls-remote` al publicar)
+
+| Agente / herramienta | Repo | Licencia | Estrellas | Último commit | Qué hace y por qué importa |
+|---|---|---|---|---|---|
+| Recovery Hub (IPCA) | https://github.com/Scottpedia0/Child-Abduction-Recovery-Hub | MIT (`LICENSE` 1 068 B `3636176679d0`) | 0* | 2026-11-30 | «Mission control» para el progenitor privado del menor. **29 archivos, y modelan el Convenio**: `Article 11` 4, `central authority` 4, `ICACU` 2, `habitual residence` 4, `return order` 4, `grave risk` 4 |
+| Tipstaff (UK MoJ) | https://github.com/ministryofjustice/Tipstaff | **NINGUNA** (0 archivos de licencia entre 551) | 0* | 2026-11-13 | Sistema del Estado para órdenes de sustracción y de detención. **551 archivos y cero Convenio**: `Hague` 0, `six week` 0, `central authority` 0, `ICACU` 0, frente a `abduction` 78, `warrant` 73, `collection` 94, `port alert` 2 |
+| Tablero de un caso US→Brasil | https://github.com/jamintrinidad92-stack/trinidad-litigation | **NINGUNA** | 0* | 2026-08-09 | 178 archivos, React/Node, de **una familia nombrada**: «Florida divorce · Brazilian family court · Hague C…», con `CP-004 (Federal Hague Return)` marcado `CLOSED. Petition dismissed on merits`. **El reclamante construyó software después de perder** |
+| Familia Internacional (Chile) | https://github.com/familiainternacional/Familiainternacional | MIT (`LICENSE` 1 078 B `dd2f6455c7e6`) | 0* | 2026-09-24 | Sitio Next.js de un estudio chileno «especializado en Derecho Internacional de Familia». Único activo LATAM del plano; es captación, no herramienta de caso |
+| Investigación 抢夺藏匿未成年子女 | https://github.com/YONHKAN11/child-abduction-family-law-research | **`CC0 1.0` en 7 bytes** (sin texto de cesión) | 1* | 2026-06-27 | Estudio de un abogado de Nanjing sobre sustracción/ocultación de hijos en derecho **interno chino** — China no es parte del Convenio de 1980 (sí Hong Kong y Macao) |
+| ClinicCases | https://github.com/judsonmitchell/ClinicCases | **MIT**, en `MIT-LICENSE.txt` (1 136 B `e86c4d75cdd5`) — GitHub reporta NOASSERTION | 61* | 2023-09-30 | Gestión de casos para clínicas jurídicas universitarias, 980 archivos. El activo permisivo más maduro adoptable como base |
+| Formalización del Convenio de 1965 | https://github.com/CharlesCNorton/hagueservice-verified | MIT **sólo en `(* License: MIT *)`** | 0* | 2026-01-06 | **No es una formalización**: 1 539 B, 19 líneas, **todas de comentario de cabecera, 0 definiciones**. Anuncia predicados de decisión que no existen |
+| Búsqueda de menores deportados | https://github.com/texty/missing-children-ai-search | NINGUNA | 1* | 2025-12-09 | Reconocimiento facial para identificar menores ucranianos trasladados a Rusia. Sustracción **de Estado**, fuera del mecanismo del Convenio |
+| for-child-abduction (KR) | https://github.com/jsontype/for-child-abduction | MIT | 1* | 2023-07-25 | Sitio de activismo coreano (아동 유괴 납치 탈취). Corea lleva **cinco años consecutivos** designada incumplidora por EE. UU. |
+| hrt-prototype | https://github.com/ialec39/hrt-prototype | MIT | 0* | 2016-12-12 | ⚠️ **FALSO AMIGO, NO USAR**: su «Habitual Residence Test» es el test británico de **prestaciones sociales**, no la residencia habitual del Convenio |
+
+**Conteo honesto: 10 filas reales, ninguna de relleno.** Ocho de las diez tienen 0 o 1 estrella;
+la única con tracción (ClinicCases, 61*) no conoce el Convenio.
+

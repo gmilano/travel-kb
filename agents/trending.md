@@ -12,6 +12,84 @@ updated: 2026-12-03
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-03 — trigesimosexta pasada (plano de la sustracción internacional de menores: cuatro convenios de La Haya comparten Autoridades Centrales, tres tienen código, y el del niño no; el sistema del Estado británico existe, está mantenido y no tiene licencia)
+
+**Plano:** sustracción internacional de menores — Convenio de La Haya de 1980 y Reglamento (UE)
+2019/1111. **Tomado tras CINCO nominaciones consecutivas sin abrir** (pasadas 32, 33, 34 y 35 lo
+nominaron; ninguna lo tomó, siempre por adyacencia con la pasada 32). Esa adyacencia está ahora
+**medida y descartada**: la 32 retiene el *permiso administrativo para viajar* (`UMNR` 27,
+`menor no acompañado` 15, `permiso de salida` 9); este plano es el *remedio de restitución tras un
+traslado ilícito*. Sondeo anclado propio con **§206 y §218 excluidas del corpus** porque son las
+nominaciones mismas: `restitución internacional` 0, `autoridad central` 0, `central authority` 0,
+`child abduction` 0, `habitual residence` 0, `ICARA` 0, `return order` 0, `grave risk` 0,
+`Brussels II` 0, `2019/1111` 0, `INCADAT` 0.
+
+★ **Y el no-cero más instructivo es un falso amigo entre dominios del propio KB:** `custodia` dio
+**79 aciertos y ninguno es la custodia de un niño** — son `custodia de fondos`, `custodia de
+equipaje`, `custodia de operador` (planos 15 y de equipaje). `relocation` dio 16 y son
+**`Pet relocation`**. Cuarta clase de ruido de este KB, y la primera que es **polisemia jurídica
+dentro del mismo idioma**, no colisión de acrónimo.
+
+### ★★★ El hallazgo: la asimetría está medida DENTRO de una sola familia de tratados
+
+| Convenio de La Haya | Qué recupera | Software institucional | Licencia |
+|---|---|---|---|
+| **2007** alimentos | una **suma** | **iSupport** + e-CODEX, para Autoridades Centrales, cofinanciado por la UE | EUPL |
+| **1965** notificación | un **documento** | un intento (1 archivo, 0 definiciones) | MIT sólo en un comentario |
+| **1961** apostilla | un **sello** | `apme-api`, ya en este KB | permisiva |
+| **1980 sustracción de menores** | **un niño** | **NINGUNO** | — |
+
+Mismas Autoridades Centrales, misma organización depositaria, mismo mecanismo de cooperación. **El
+único de los cuatro que no produjo software es el único cuyo remedio no se expresa como cantidad.**
+Esto refina retail §23: el factor no es «deber frente a pretensión» ni la fuerza del incentivo —el
+incentivo aquí es el máximo posible, un hijo propio— sino **si existe un quantum**.
+
+### El contraste que lo demuestra, medido el mismo día
+
+| | `ministryofjustice/Tipstaff` (UK MoJ) | `Scottpedia0/Child-Abduction-Recovery-Hub` |
+|---|---|---|
+| Autor | Ministerio de Justicia del Reino Unido | una persona |
+| Archivos | **551** | **29** |
+| Licencia | **ninguna** (0 de 551, matriz de 16 nombres) | **MIT** |
+| `abduction` | 78 | sí |
+| `Hague` / `six week` / `central authority` / `ICACU` | **0 / 0 / 0 / 0** | **4 / —  / 4 / 2** |
+| `warrant` / `collection` / `port alert` | 73 / 94 / 2 | — |
+
+El Estado modela **la recuperación física del menor** y descarta **el reloj del tratado**; el
+progenitor modela el tratado. Misma forma que el hallazgo de la pasada 35 en el formato nacional de
+mortalidad (seis campos de país, ninguno para el destino del cuerpo).
+
+### Agentes nuevos del plano (10 filas reales, 0 de relleno; todas re-resueltas con `ls-remote`)
+
+| Agente | Repo | Licencia | ★ | Último commit |
+|---|---|---|---|---|
+| Recovery Hub (IPCA) | https://github.com/Scottpedia0/Child-Abduction-Recovery-Hub | MIT 1 068 B `3636176679d0` | 0 | 2026-11-30 |
+| Tipstaff (UK MoJ) | https://github.com/ministryofjustice/Tipstaff | **ninguna** | 0 | 2026-11-13 |
+| Expediente US→Brasil de una familia | https://github.com/jamintrinidad92-stack/trinidad-litigation | **ninguna** | 0 | 2026-08-09 |
+| Familia Internacional (Chile) | https://github.com/familiainternacional/Familiainternacional | MIT 1 078 B `dd2f6455c7e6` | 0 | 2026-09-24 |
+| 抢夺藏匿未成年子女 (Nanjing) | https://github.com/YONHKAN11/child-abduction-family-law-research | **`CC0 1.0` en 7 bytes** | 1 | 2026-06-27 |
+| ClinicCases | https://github.com/judsonmitchell/ClinicCases | **MIT** en `MIT-LICENSE.txt` | 61 | 2023-09-30 |
+| «Formalización» del Convenio de 1965 | https://github.com/CharlesCNorton/hagueservice-verified | MIT en un comentario | 0 | 2026-01-06 |
+| Menores ucranianos deportados | https://github.com/texty/missing-children-ai-search | ninguna | 1 | 2025-12-09 |
+| Activismo coreano | https://github.com/jsontype/for-child-abduction | MIT | 1 | 2023-07-25 |
+| ⚠️ `hrt-prototype` — **falso amigo, no usar** | https://github.com/ialec39/hrt-prototype | MIT | 0 | 2016-12-12 |
+
+La última fila es una advertencia, no una recomendación: su «Habitual Residence Test» es el test
+británico de **prestaciones sociales**, no la residencia habitual del Convenio.
+
+### Octavo portal del catálogo del fleet: **el artefacto estatal sin licencia**
+
+`Tipstaff` no está protegido por un incumbente, una certificación, una lista de dispositivos ni una
+comisión de éxito. **Está protegido por la ausencia de una frase**, y su README añade que el sistema
+«*is only accessible within the DOM1 domain*» (la red interna del gobierno británico). Es **el más
+barato de desbloquear de los ocho**: el remedio es pedir la licencia, no construir.
+
+### Control negativo
+
+2 slugs inventados, ambos correctamente muertos, publicados sólo como código inline:
+`hcch/incadat-return-tracker`, `familylawtech/hague-six-week-clock`.
+
+
 ## 2026-12-03 — trigesimoquinta pasada (plano del viajero fallecido: siete consultas devuelven CERO repos en todo GitHub, el único producto del plano es propietario, y tres repos que GitHub marca «sin licencia» son en realidad CC0)
 
 **Plano:** traslado y repatriación transfronteriza de restos humanos. Virgen confirmado por sondeo

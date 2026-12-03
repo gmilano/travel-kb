@@ -11,6 +11,102 @@ updated: 2026-12-03
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-03 — trigesimosexta pasada (plano de la sustracción de menores: los modos 34.º a 36.º de fallo de licencia, el matcher heredado falla el caso PREFIJO, y la causa real del fallo de regex de la pasada 35 queda medida y corregida)
+
+### ★★★ Corrección a la pasada 35, con la causa medida: no era el espaciado, era la clase de corchetes
+
+La pasada 35 registró que su regex de la serie `Patrón` devolvió cero y culpó al espaciado
+(«*necesitan `+` y no ` ?`*»). **Es incorrecto.** Medido sobre el mismo archivo de este repo:
+
+| Patrón | Aciertos |
+|---|---|
+| `^#{2,4} ?Patrón [0-9]+` (literal, `' ?'`) | **31** |
+| `^#{2,4} +Patrón [0-9]+` (literal, `' +'`) | **31** |
+| `^#{2,4} ?Patr[oó]n [0-9]+` (clase, `' ?'`) | **0** |
+| `^#{2,4} +Patr[oó]n [0-9]+` (clase, `' +'`) | **0** |
+| `^#{2,4} +Patr(o\|ó)n [0-9]+` (alternancia) | **31** |
+
+El literal acierta con **ambos** espaciados y la clase falla con **ambos**: el espaciado nunca fue
+la causa. `od -c` sobre la línea da `P a t r 303 263 n` — **ó precompuesta (NFC), dos bytes** — y con
+`LC_ALL`/`LANG` vacíos (locale C) una expresión entre corchetes se evalúa **byte a byte**, así que
+`[oó]` consume **un** byte y nunca los dos de `ó`.
+=> **REGLA: NINGÚN CARÁCTER MULTIBYTE DENTRO DE UNA CLASE DE CORCHETES.** Usar alternancia o literal.
+Y la lección de método: **un diagnóstico equivocado se hereda igual de bien que uno correcto**.
+
+### ★★★ El matcher de licencias heredado falla el caso PREFIJO, y al corregirlo recupera un MIT completo
+
+Retail 23 arregló el **sufijo** (`LICENSE-2.0.txt`). El **prefijo** seguía abierto.
+`judsonmitchell/ClinicCases` (61*, la plataforma más madura del plano) guarda su cesión en
+**`MIT-LICENSE.txt`**, 1 136 B, `sha256 e86c4d75cdd5`, MIT canónica — y el matcher heredado
+`^(licen[cs]e|copying|unlicense|notice)[^/]*$` **la rechaza**, igual que **GitHub**, que reporta
+`NOASSERTION`. La cesión existe **tres veces** en el repo (raíz, README 46-54,
+`documentation/license.md`), con **dos líneas de copyright distintas** (`2012 R. Judson Mitchell,
+Jr.` en el archivo, `2013 Judson Mitchell` en el README).
+
+Calibración del matcher corregido
+`^[a-z0-9._-]*licen[cs]e[^/]*$|^(copying|unlicense|notice)[^/]*$`:
+
+| Nombre de archivo | Heredado | Corregido |
+|---|---|---|
+| `LICENSE`, `LICENCE`, `LICENSE.md`, `COPYING`, `NOTICE`, `UNLICENSE`, `license.md` | acierta | acierta |
+| `LICENSE-2.0.txt` | acierta | acierta |
+| **`MIT-LICENSE.txt`** | **falla** | **acierta** |
+| **`Apache-LICENSE-2.0.txt`** | **falla** | **acierta** |
+
+=> **PERMITIR PREFIJO Y SUFIJO.** Tercera iteración en tres industrias; cada anclaje de un extremo
+del nombre costó un repositorio plenamente licenciado.
+
+### Modos 34.º, 35.º y 36.º de fallo de metadato de licencia
+
+| # | Modo | Repo medido | Evidencia |
+|---|---|---|---|
+| **34** | **La cesión como identificador desnudo de 7 bytes** | `YONHKAN11/child-abduction-family-law-research` | `LICENSE` = **7 bytes, `CC0 1.0`**, `sha256 5ff11ab00565`. Sin texto de cesión, sin renuncia, sin enlace — y **`CC0 1.0` con espacio no es SPDX válido**. GitHub: NOASSERTION |
+| **35** | **Cesión declarada sólo en un comentario de código** | `CharlesCNorton/hagueservice-verified` | Única declaración: `(* License: MIT *)` en la cabecera de `HagueService.v`. Sin archivo de licencia |
+| **36** | **El repo que anuncia en su cabecera lo que no contiene** | el mismo | Se describe como formalización con «*Central Authority routing… refusal grounds… decision predicates*». Real: **1 539 B, 19 líneas, 0 definiciones Coq**. El archivo entero es el comentario |
+
+⚠️ **Y el matiz que corrige el optimismo del modo 30:** allí (`sushi-config.yaml` de los IG de
+HL7/FHIR) el nombre de licencia estaba en un **campo validado por un valueset SPDX** — eso es
+*evidencia de intención*. En el modo 34 está en texto libre.
+=> **UN NOMBRE DE LICENCIA EN UN CAMPO CON ESQUEMA ES EVIDENCIA; EN TEXTO LIBRE ES UNA ASEVERACIÓN.**
+
+### Calibración MIT reproducida de forma independiente
+
+| Repo | Bytes | sha256 | Titular | Longitud |
+|---|---|---|---|---|
+| `Scottpedia0/Child-Abduction-Recovery-Hub` | **1 068** | `3636176679d0` | `Scott Moran` | 11 |
+| `familiainternacional/Familiainternacional` | **1 078** | `dd2f6455c7e6` | `Familia Internacional` | 21 |
+
+**Delta de 10 bytes = los 10 caracteres de diferencia del titular.** Mismo año, mismo cuerpo. Sexta
+y séptima medición MIT de este KB. **HASH O NADA.**
+
+### ★ Instrumento: en este plano, `return` mide el lenguaje y no el derecho
+
+`return` es **el remedio** del Convenio de 1980 (*return of the child*) y la palabra reservada más
+frecuente de casi todo lenguaje. Medido en `trinidad-litigation`: **752 apariciones, 714 con forma
+de palabra reservada, 1 colocación jurídica** (`Return Proceeding`). 95 % ruido.
+=> Contar sólo colocaciones: `return of the child`, `return order`, `return application`.
+
+### ★ Tres colisiones de acrónimo, y una es con el tema más activo de GitHub en 2026
+
+| Sigla | Qué devuelve de verdad |
+|---|---|
+| **`e-CODEX`** (mensajería e-justicia de la UE) | El ecosistema **OpenAI Codex**: `stablyai/orca` **154 027***, plugins chinos, pipelines «by Codex» |
+| **`HCCH`** (Conferencia de La Haya) | 113 repos: chatbot Hypercare, reconocimiento de **手写汉字**, «Half Charge Check», un plugin de Vim. **Cero son la HCCH** |
+| **`INCADAT`** (jurisprudencia del Convenio) | 5 repos, todos del **Instituto Nacional de Câncer** (`incadata` en R, mirror CRAN, feedstock conda) |
+
+⚠️ Nótese que las pasadas 32-35 nominaron `INCADAT` como término de sondeo: **es un término
+envenenado** — da 5 aciertos y ninguno pertenece al plano. Y `hague convention` (11 repos) está
+**dominado por SEO de apostillas** (servicios en South Delhi, Bangalore, México en un día).
+
+### Capacidades, re-medidas
+
+`gh api -X GET search/repositories` sigue siendo la vía abierta para estrellas, forks, `spdx_id` y
+`pushed_at` (5.ª confirmación). Hosts medidos con `curl` en esta sesión: **`000` para
+`www.hcch.net`, `assets.hcch.net`, `code.europa.eu`, `travel.state.gov`, `eur-lex.europa.eu`**;
+`raw.githubusercontent.com` → 301. **12.ª pasada consecutiva del fleet sin texto normativo
+primario**, y esta vez la organización **depositaria del tratado** es inalcanzable.
+
+
 ## 2026-12-03 — trigesimoquinta pasada (plano del viajero fallecido: los modos 29.º a 33.º de fallo de licencia, la varianza de tamaño de Apache queda EXPLICADA con un diff de una línea, y el value set de dos bytes que borra la repatriación de la estadística nacional)
 
 ### ★★★ El artefacto de la pasada: `XX`

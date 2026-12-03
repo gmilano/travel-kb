@@ -3378,3 +3378,55 @@ Medido por clon superficial y `git log -1` sobre la rama por defecto:
 
 **`HL7/vrdr` parece tocado anteayer y su línea principal lleva medio año quieta.** La norma del plano
 es el repo cuya frescura aparente engaña más. 1 de 2 medidos diverge; **medir, no suponer.**
+
+### Añadido 2026-12-03 (pasada 36) — capas fundacionales del plano de la sustracción internacional de menores
+
+El plano tiene **cuatro capas** y el código se concentra en las que NO tratan del menor. Censo de
+oferta medido con `gh api -X GET search/repositories` (el endpoint que este KB confirmó abierto;
+`api.github.com/repos/{slug}` sigue devolviendo 403).
+
+| Capa | Instrumento | Repos permisivos vivos | Veredicto medido |
+|---|---|---|---|
+| Restitución del menor | Convenio de La Haya 1980 (art. 11: seis semanas) | **0 institucionales** | Sólo dos tableros privados de familias y un sistema estatal sin licencia |
+| Responsabilidad parental intra-UE | Reglamento (UE) 2019/1111 «Bruselas II ter» | **0** | Seis semanas por instancia (primera y apelación); ninguna implementación abierta |
+| Cobro de alimentos | Convenio de La Haya 2007 + Regl. (CE) 4/2009 | **iSupport** (EUPL), **no en GitHub** | La capa con dinero es la única con sistema para Autoridades Centrales |
+| Legalización documental | Convenio de La Haya 1961 (apostilla) | `apme-api` (ya en este KB) | La más alejada del menor y la única con repo permisivo vivo según la pasada que la midió |
+
+#### Censo de oferta, con los totales exactos
+
+| Consulta | `total_count` | Atribución medida |
+|---|---|---|
+| `international child abduction` | 2 | 1 real (`Child-Abduction-Recovery-Hub`), 1 paper de derecho internacional privado |
+| `child abduction` | 27 | Dominado por alertas tipo AMBER, visión por computador y TFGs; **1 solo** toca el Convenio |
+| `sustraccion internacional` | 1 | El estudio chileno `familiainternacional` |
+| `restitucion internacional menores` | **0** | — |
+| `Hague abduction` | **0** | — |
+| `cross-border family law` | **0** | — |
+| `child custody case management` | **0** | — |
+| `treaty ratification dataset` | **0** | La tabla computable del plano no existe como dato |
+| `conflict of laws dataset` | **0** | — |
+| `Hague Conference private international law` | **0** | La HCCH no tiene presencia propia en GitHub |
+
+#### ★ CUATRO CLASES DE RUIDO NUEVAS, TODAS ATRIBUIDAS, Y UNA ES LA PEOR QUE ESTE FLEET HA MEDIDO
+
+| Término | Aciertos | Qué son en realidad | Clase |
+|---|---|---|---|
+| `return` | 752 en un repo del plano | **714 son la palabra reservada del lenguaje**; exactamente **1** es la colocación jurídica (`Return Proceeding`) | **Término jurídico central = palabra reservada** |
+| `e-CODEX` | ruido total | El ecosistema **OpenAI Codex**: `stablyai/orca` 154 027*, plugins chinos de Codex, `codex-stata-for-economists` | Colisión con el tema más activo de GitHub en 2026 |
+| `HCCH` | 113 | Chatbot Hypercare, reconocimiento de **手写汉字**, «Half Charge Check», `healthcarechain`, un plugin de Vim | Colisión de acrónimo de 4 letras |
+| `INCADAT` | 5 | **Instituto Nacional de Câncer** (paquetes R `incadata`, mirror CRAN, feedstock conda) | Colisión con un registro oncológico |
+| `parental responsibility` | 9 | **Políticas de privacidad**: términos de NiceHash, plantillas COPPA, una app de fertilidad | Boilerplate legal |
+| `central authority child` | 2 | `turbo-garbanzo` (AppAuth) y **el guion de Bee Movie** (232*) | Reproduce el ruido que la pasada 35 midió en `HUM cargo` |
+
+**La primera fila es la más grave y es específica de este plano: `return` es EL remedio del
+Convenio de 1980 («return of the child») y a la vez la palabra reservada más frecuente de casi
+todo lenguaje de programación.** Cualquier censo de este plano que use `return` sin colocación
+(`return of the child`, `return order`, `return application`) mide el lenguaje, no el derecho.
+Cuarta, quinta y sexta clase de ruido de este KB, tras `plugin`/PLU y `multi-tenant`/`tenan` de
+retail y `defunción`/metáfora-de-instrumento de la pasada 35.
+
+#### Controles negativos
+
+2 slugs inventados, ambos correctamente muertos en `ls-remote`, publicados **sólo como código
+inline y nunca como enlace**: `hcch/incadat-return-tracker`, `familylawtech/hague-six-week-clock`.
+

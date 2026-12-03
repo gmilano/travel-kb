@@ -1841,6 +1841,40 @@ agentes podrían reservar **15–50 %** de los billetes aéreos en dos años, y 
 van por detrás de los viajeros** en preparación. ⚠️ Cifras de prensa sectorial y consultoría, no
 auditadas. Un reclamo de blog según el cual la FTC emitió guía de consentimiento en enero
 **no pudo corroborarse: no citarlo.**
+
+#### Añadido 2026-12-03 (pasada 36) — el plano de la sustracción internacional de menores
+
+**La oportunidad de la región es una lista nominal, anual y fechada que publica el propio Estado.**
+El Departamento de Estado de EE. UU. publica el **Informe Anual al Congreso sobre Sustracción
+Internacional de Menores** bajo ICAPRA; el de **2026** (sobre casos de 2025) se publicó en **abril
+de 2026** y designa países incumplidores por «**persistente incumplimiento**» de la obligación de
+restituir o de cooperar.
+
+| Dato | Valor medido | Uso comercial |
+|---|---|---|
+| Países designados incumplidores (2026) | **14**: Argentina, Bahamas, Belice, Brasil, Ecuador, Egipto, Honduras, India, Jordania, Corea, Perú, Polonia, Serbia, EAU | Lista de cuentas con motivo diplomático anual para mostrar mejora medible |
+| De ellos, en las Américas | **7 de 14** (5 de LATAM + Bahamas y Belice) | El plano es, en volumen regulatorio, americano |
+| Autoridad Central de EE. UU. | **Office of Children's Issues**, Departamento de Estado | Puede solicitar las **razones del retraso** del art. 11 pasadas las seis semanas, para informar a las Autoridades Centrales extranjeras |
+| Plazo de referencia | **seis semanas**; la guía para jueces del Departamento de Estado indica que la mayoría de los casos deberían resolverse en ese plazo | El reloj de la Receta 112 |
+| Ley de implementación | **ICARA** | Marco del procedimiento federal |
+
+⚠️ **CONFLICTO DE FUENTE DECLARADO, Y NO LO RESOLVÍ:** un comentario de agosto de 2026 afirma que
+el Departamento de Estado citó **cinco** países **no-Convenio** por patrón de incumplimiento
+(Egipto, India, Jordania, EAU y **China**), lista que **no coincide** con la de 14 y que **incluye
+China**, ausente de la otra. Son probablemente **dos listas distintas del mismo informe** (países
+Convenio incumplidores vs. países no-Convenio con patrón de incumplimiento), pero
+**`travel.state.gov` no resuelve desde esta sesión (código `000`)** y no pude leer el PDF original.
+=> **No citar una cifra de países sin decir de cuál de las dos listas se trata.**
+
+**Matiz jurídico que un producto debe modelar y casi nadie modela:** en *Wojcik* (E.D. Mich., 1997)
+se discutió si contactar a la Autoridad Central cuenta como «inicio del procedimiento» para el
+cómputo del art. 11 — el tribunal razonó que, si contara, la propia Autoridad Central sería la parte
+que demora. => **Modelar dos fechas** (solicitud a la AC y inicio judicial), nunca una.
+
+⚠️ **Huecos declarados de mi medición en esta región:** no resolví la Autoridad Central de **Canadá**
+ni la de **México** (para México, ninguna fuente de esta pasada la confirma), y no leí el informe
+anual en forma primaria.
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -3461,6 +3495,41 @@ levantaron **USD 158 M** en los tres primeros trimestres de 2026, **>20 %** del 
 europeo revelado del año. Barreras citadas por hoteleros: privacidad/seguridad **46 %**, coste
 **42 %**, integración con sistemas heredados **40 %**. ⚠️ Encuestas de proveedor; verificar
 metodología antes de citar.
+
+#### Añadido 2026-12-03 (pasada 36) — el plano de la sustracción internacional de menores
+
+**Es la única región con un plazo normativo más exigente que el propio Convenio, y es la región
+donde está el artefacto estatal sin licencia.**
+
+| Instrumento | Contenido medido | Consecuencia |
+|---|---|---|
+| **Reglamento (UE) 2019/1111** («Bruselas II ter») | **Seis semanas en primera instancia Y seis semanas en cada instancia de apelación**; aplicable a procedimientos iniciados desde el **1 de agosto de 2022**; **todos los Estados miembros salvo Dinamarca**; mantiene y complementa el mecanismo de restitución de 1980 | El reloj es **por instancia**, no por caso: un producto que modele un solo plazo está mal |
+| Audiencia del menor | El Reglamento da al niño **oportunidad de expresar su opinión** en casos de sustracción | Entidad obligatoria en el modelo de datos |
+| Mediación | **Fomentada** por el Reglamento, no obligatoria | Rama opcional del flujo |
+| Guía práctica de la Comisión | Fechada **2022**; explica el cómputo de las seis semanas y que puede requerirse explicación de los retrasos | Única fuente procedimental legible |
+| Reino Unido post-Brexit | Fuentes de práctica señalan que **el plazo de seis semanas del Reglamento se perdió para los casos RU-UE**; los casos intra-UE no se ven afectados | Un corredor RU-UE **no** tiene el plazo reforzado: no venderlo como si lo tuviera |
+| Autoridad Central (Inglaterra y Gales) | **ICACU** | No tiene sistema publicado |
+| Designados incumplidores por EE. UU. (2026) | **Polonia y Serbia** | Dos cuentas de remediación en la región |
+
+**El activo técnico de la región es, a la vez, el hallazgo del plano:**
+`ministryofjustice/Tipstaff` (https://github.com/ministryofjustice/Tipstaff) — del Ministerio de
+Justicia del Reino Unido, **551 archivos, mantenido (commit 2026-11-13), y sin una sola línea de
+licencia**. Modela la ejecución (`abduction` 78, `warrant` 73, `collection` 94, `Passport` 16,
+`port alert` 2) y **no modela el tratado** (`Hague` 0, `six week` 0, `central authority` 0,
+`ICACU` 0). Su README precisa que el sistema «*is only accessible within the DOM1 domain*».
+=> **Acción concreta y de coste casi nulo: pedir la licencia** (ver Receta 113, punto 4).
+
+**Sustracción de Estado, fuera del mecanismo del Convenio:**
+`texty/missing-children-ai-search` (https://github.com/texty/missing-children-ai-search, sin
+licencia, 1*, 2025-12-09) usa reconocimiento facial para identificar **menores ucranianos
+trasladados a Rusia**. No es un caso de Convenio —no hay Autoridad Central cooperante— y conviene
+no mezclarlo con el plano civil: es la frontera donde el instrumento de 1980 deja de aplicarse.
+
+**La capa con dinero sí tiene sistema:** **iSupport** (Convenio de La Haya de 2007, alimentos),
+**EUPL**, con **e-CODEX** como mensajería segura, cofinanciado por el **Programa de Justicia Civil
+de la UE**, migrado a **MySQL** en 2018. ⚠️ No está en ninguna forja pública y `code.europa.eu` no
+resuelve desde esta sesión: **declarado abierto y, en la práctica, no descubrible**.
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -4953,6 +5022,40 @@ reporta **79 %** de las empresas de viajes de la región ya usando IA y **97 %**
 hacerlo; Trip.com reporta pedidos asistidos por IA creciendo **~400 %** interanual. ⚠️ Encuestas de
 distinta metodología, no comparables entre sí. En julio de 2026 el regulador chino multó a Trip.com
 Group con **USD 763 M** por infracciones antimonopolio.
+
+#### Añadido 2026-12-03 (pasada 36) — el plano de la sustracción internacional de menores
+
+**La región se divide en dos mitades que piden productos distintos: Estados parte con ejecución
+cuestionada, y Estados no parte donde el Convenio simplemente no aplica.**
+
+| Estado | Situación medida | Qué implica para un producto |
+|---|---|---|
+| **Japón** | Parte desde el **1 de abril de 2014**. Reforma de custodia con **efecto 1 de abril de 2026** que introduce la autoridad parental conjunta tras el divorcio | ⚠️ **NO SOBREVENDER**: los comentaristas están **divididos**; uno sostiene que la reforma «no transforma fundamentalmente el modelo japonés de custodia residencial ni refuerza significativamente los mecanismos de ejecución» |
+| **Japón — ejecución** | Se señala la ausencia de sanción penal para la sustracción parental interna, con la ejecución dependiendo de cumplimiento voluntario | ⚠️ Fuente de **baja autoridad** (wiki no editorial). El MOFA afirma aplicar el Convenio «de forma sostenida» y el Ministerio de Justicia que trata los casos «apropiadamente». **No citar ninguna de las dos versiones como oficial** |
+| **Japón — aviso operativo útil** | El MOFA advierte que **tener una carta de consentimiento de viaje no exime del deber de restituir** bajo el Convenio | Regla de negocio directa: el permiso de viaje (plano de la pasada 32) **no es defensa** en este plano |
+| **Corea del Sur** | Designada incumplidora por EE. UU. **cinco años consecutivos** (la de 2026 es la quinta) | Cuenta de remediación con historial documentado y público |
+| **India** | **No es parte** del Convenio de 1980 y **no tiene ley interna específica**. El informe de EE. UU. la cita por patrón de incumplimiento. Los casos van por **habeas corpus ante un Tribunal Superior** | El producto **no es un expediente de Convenio**: es litigio constitucional. Modelo de datos distinto |
+| **India — historia legislativa** | **218.º informe de la Comisión de Derecho (2009)** recomendó la adhesión; **proyecto de 2016** («Civil Aspects of International Child Abduction Bill»); el Ministerio de la Mujer y la Infancia la rechazó: «*no vamos a firmar el Convenio de La Haya*» | No encontré evidencia de cambio en 2026. **No vender adhesión inminente** |
+| **China** | **No es parte** (sí **Hong Kong y Macao**) | Igual que India: fuera del mecanismo |
+
+**El único activo de código de la región es doctrina interna, no herramienta:**
+`YONHKAN11/child-abduction-family-law-research`
+(https://github.com/YONHKAN11/child-abduction-family-law-research) — estudio de un abogado de
+Nanjing sobre **抢夺藏匿未成年子女** (arrebato y ocultación de hijos menores) en derecho **interno**
+chino, con jurisprudencia de varios tribunales. **Su `LICENSE` son 7 bytes: `CC0 1.0`** — sin texto
+de cesión y con un identificador que **no es SPDX válido**. Y `jsontype/for-child-abduction`
+(https://github.com/jsontype/for-child-abduction, MIT, 1*, 2023-07-25) es activismo coreano, no
+software de caso.
+
+**Dato contraintuitivo que conviene usar:** según el quinto estudio estadístico de la HCCH
+(solicitudes de **2021**), la tasa de restitución de los **Estados de Asia-Pacífico fue SUPERIOR a
+la global** (39 %). La región con la ejecución más criticada no es la de peor tasa medida.
+⚠️ El estudio tiene cinco años y no publica duración media.
+
+⚠️ **Huecos declarados:** no resolví el estatus de Corea ni de Japón bajo el **Convenio de La Haya
+de 1996** (protección del niño), ni las Autoridades Centrales de Australia, Nueva Zelanda o
+Singapur. **Oferta de repositorios de caso en la región: cero.**
+
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -6601,6 +6704,42 @@ nacional citada**. **Oferta de software en la región: CERO repositorios.**
 Booking.com sitúa a LATAM **primera del mundo en familiaridad con la IA** (**89 %**). Perú integró
 un asistente de viaje con IA en **Peru.travel** (MINCETUR/PROMPERÚ), en vivo desde el **2026-04-07**.
 ⚠️ Informe de mercado de proveedor y estudio patrocinado: citar con la fuente a la vista.
+
+#### Añadido 2026-12-03 (pasada 36) — el plano de la sustracción internacional de menores
+
+**OCTAVA PASADA CONSECUTIVA DE TRAVEL EN QUE LATAM VA POR DELANTE DE SU NARRATIVA, y esta vez el
+hecho tiene dos días: Argentina metió un procedimiento de restitución en una ley de alianza
+estratégica.**
+
+| País | Dato medido y fechado | Consecuencia comercial |
+|---|---|---|
+| **Argentina** | Aplica el Convenio de 1980 **desde 1991** y además la **Convención Interamericana de Montevideo de 1989** (CIDIP-IV), y **nunca tuvo procedimiento propio** para cumplirlos | El vacío procedimental es el producto |
+| **Argentina — Autoridad Central** | **Dirección de Asistencia Jurídica Internacional**, Ministerio de Relaciones Exteriores. **Asesora y gestiona; no decide**: la restitución la resuelve un juez | El sistema tiene **dos actores** con roles distintos: modelarlos separados |
+| **Argentina — ★ hecho de hace dos días** | Proyecto enviado al **Senado el 1 de diciembre de 2026 por la noche**, dentro de un paquete de **2 086 páginas** llamado «**Ley de Fortalecimiento de la Alianza Estratégica República Argentina-Estados Unidos**». Crea un procedimiento propio y **obliga a la Autoridad Central** a asesorar al progenitor en la preparación de la documentación, **pedir medidas urgentes en el otro país** y **conseguir abogado sin costo** cuando haga falta | ⚠️ **NO ESTÁ APROBADO.** Pero la dirección es inequívoca y **el deber recae sobre la Autoridad Central**, es decir: por primera vez en el plano **el obligado es el organismo que podría operar un sistema** |
+| **Argentina — por qué dentro de esa ley** | Argentina está en la lista de **incumplidores de 2026** del Departamento de Estado de EE. UU. | El proyecto es legible como respuesta a la designación: **la lista de incumplimiento ya está produciendo legislación** |
+| **Argentina — jurisprudencia 2026** | Fallo de **septiembre de 2026** que ordenó una restitución a **Texas** y sostuvo que la restitución «es un mecanismo de cooperación que no se ve afectado por el estatus administrativo-migratorio de sus progenitores» | Regla de negocio: el estatus migratorio **no** es excepción |
+| **Argentina — límite** | Si el traslado fue **a otra provincia**, no aplica el Convenio: no hay Autoridad Central ni restitución internacional | Un producto debe distinguir traslado **interno** de **internacional** antes de abrir expediente |
+| **Brasil** | ⚠️ **LA IDENTIDAD DE LA AUTORIDAD CENTRAL NO ES ESTABLECIBLE DESDE FUENTES SECUNDARIAS: cuatro fuentes dan cuatro órganos** — **SEDH** (página de país del Departamento de Estado, fechada ~8 años atrás), **MDHC** (atribuida la función del art. 6), **ACAF** en el Ministerio de Justicia y Seguridad Pública, y **CNJ** | **Éste es el dato que bloquea el «resolvedor de corredor»** y la razón por la que el primer entregable es un **directorio fechado y versionado** (Receta 111) |
+| **Brasil — ★ el número que vende** | El informe de EE. UU. de 2026 señala que la Autoridad Central brasileña **demoró el trámite de algunos casos**; y en **agosto de 2025 el Supremo Tribunal Federal** instó al **CNJ** a acelerar los procedimientos del Convenio, con el objetivo de una decisión final **en menos de un año** | **El propio tribunal supremo fijó una meta ~8,7 veces más larga que el plazo del tratado** (365 días frente a 42). Es la brecha más citable del plano entero |
+| **Chile** | Único activo de código de la región: https://github.com/familiainternacional/Familiainternacional (MIT, 1 078 B `dd2f6455c7e6`, 421 archivos, 2026-09-24), sitio Next.js de un estudio «especializado en Derecho Internacional de Familia» | Es **captación de clientes**, no herramienta de caso. Señal de demanda, no de oferta |
+| **Designados incumplidores (2026)** | **Argentina, Brasil, Ecuador, Honduras y Perú** — **cinco de los catorce** | La concentración regulatoria del plano está en LATAM |
+| **Tasa de restitución** | Estados de LATAM: **30 %**, frente al **39 %** global (HCCH, solicitudes de 2021) | La región con más designaciones **también** tiene la tasa medida más baja |
+
+**Y hay un caso del corredor US-Brasil construido a mano, que es la prueba de demanda:**
+`jamintrinidad92-stack/trinidad-litigation`
+(https://github.com/jamintrinidad92-stack/trinidad-litigation, **sin licencia**, 178 archivos,
+2026-08-09) es el expediente de **una familia nombrada** — «*Florida divorce · Brazilian family
+court · Hague C…*» — con el hito `CP-004 (Federal Hague Return)` marcado
+**`CLOSED. Petition dismissed on merits; dismissal affirmed unanimously`**. Una familia perdió su
+petición de restitución en el corredor exacto donde la Autoridad Central no es identificable y el
+tribunal supremo fijó una meta de un año.
+
+⚠️ **Huecos declarados, no «poca actividad»:** no resolví las Autoridades Centrales de **México,
+Ecuador, Honduras ni Perú** (sólo su presencia en la lista de incumplidores), **no leí el texto del
+proyecto argentino** (sólo notas de prensa, la principal del 2 de diciembre de 2026), y
+**no verifiqué el fallo del STF en fuente primaria**. **Oferta de repositorios de caso en LATAM:
+cero** — el único repo es un sitio de estudio jurídico.
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -7372,3 +7511,50 @@ plano es **propietario, 0★, con métricas inauditables** (`ci.repatria.interna
 toca **cuerpos de personas y familias en duelo**. Ningún artefacto de esta pasada debe venderse como
 automatización del trato con la familia. Lo automatizable es **el expediente documental y el
 calendario**; el resto no.
+
+### Añadido 2026-12-03 (pasada 36) — posicionamiento en el plano de la sustracción internacional de menores
+
+**Mercado, con el alcance nombrado y el rango publicado (regla estándar de este KB).** No existe
+cifra para «software de restitución internacional de menores»: **lo busqué explícitamente y lo
+declaro como hueco, no lo sustituyo**. Las cifras adyacentes vienen en alcances que difieren hasta
+**~4,5x**:
+
+| Alcance | Cifra | Fuente |
+|---|---|---|
+| Legal case management software, 2026 | **~US$ 9,8 mm** (a US$ 13,4 mm en 2033) | Coherent Market Insights |
+| Legal case management software, 2025 | **~US$ 2,155 mm** (CAGR 13,6 % 2026-2035) | Spherical Insights |
+| Law case & practice management, 2026 | **~US$ 2 792 m** | Global Growth Insights |
+| Court case management software, 2026 | **~US$ 2,17 mm** | Mordor Intelligence |
+| LegalTech global, 2025 | **~US$ 33,97 mm** | Fortune Business Insights (vía terciaria) |
+
+⚠️ **Ninguna es auditada y ninguna segmenta derecho de familia** — ese corte **no existe** en las
+fuentes consultadas. **Quinta industria consecutiva del fleet llegando al mismo veredicto: estas
+cifras sirven para medir al cliente, no para citarlas.** Y la del propio Convenio es peor: la tasa
+de restitución **cayó de 51 % (2003) a 39 % (2021)** y **nadie publica duración media**.
+
+**La postura defendible de Globant en este plano, en una frase:** no vendemos restitución —la tasa
+cae por razones judiciales y culturales, no de software— **vendemos la medición de un plazo que es
+la obligación central del tratado y que nadie mide**.
+
+**Orden de ataque, por proximidad al ingreso:**
+
+1. **Remediación bajo designación.** La lista del Departamento de Estado es **nominal, anual y
+   fechada**, y ya está produciendo legislación (el proyecto argentino del 1 de diciembre de 2026).
+   Es la misma forma que COFECE/Walmart en retail: **una decisión final que nombra un programa como
+   remedio es un encargo**. Siete de los catorce designados están en las Américas.
+2. **El directorio fechado de Autoridades Centrales** (Receta 111). Brasil demuestra la necesidad:
+   cuatro fuentes, cuatro órganos. Barato, único, y prerrequisito de todo lo demás.
+3. **El reloj del art. 11 y su agregado anonimizado** (Receta 112), con **dos fechas de inicio**
+   por *Wojcik* y **plazo por instancia** bajo el Reglamento (UE) 2019/1111.
+4. **Pedir la licencia de `Tipstaff`** al Ministerio de Justicia del Reino Unido (§221). Coste casi
+   nulo, resultado asimétrico: un modelo de datos de ejecución de 551 archivos mantenido por un
+   Estado, o un portal documentado.
+
+**Lo que NO se debe prometer:** armonización procedimental, adhesión de India o China, efectos de la
+reforma japonesa de abril de 2026 (los comentaristas están divididos), ni el plazo reforzado del
+Reglamento en corredores Reino Unido-UE (se perdió con el Brexit).
+
+**Licencias combinables:** MIT en las tres piezas útiles (ClinicCases, Recovery Hub, Familia
+Internacional). **EUPL de iSupport no es combinable** para producto cerrado y además su código no
+está en ninguna forja pública: referencia de diseño, no dependencia.
+

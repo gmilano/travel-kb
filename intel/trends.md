@@ -4158,3 +4158,290 @@ contingente; el Estado como emisor único de un artefacto sin formato público (
 registro que ya posee el dato (§201); y **la séptima, aportada por esta pasada: EL FORMATO
 PUBLICADO SIN INGESTOR OBLIGADO (§208)** — no hay barrera legal ni técnica alguna, el formato está
 ahí, y aun así nadie escribe código porque **nadie está obligado a recibir el artefacto a escala**.
+
+## 219. El plano de la sustracción internacional de menores: cuatro convenios de La Haya, tres con código, y el del niño sin ninguno
+
+Cuatro Convenios de La Haya comparten la **misma arquitectura de Autoridades Centrales**: 1961
+(apostilla), 1965 (notificación), 1980 (sustracción de menores) y 2007 (alimentos). Medido sobre
+GitHub y sobre documentos de la propia HCCH: el de 2007 tiene **iSupport** (EUPL, cofinanciado por
+el Programa de Justicia Civil de la UE, con e-CODEX como capa de mensajería segura); el de 1965
+tiene un intento de formalización; el de 1961 tiene `apme-api`, ya registrado en este KB. **El de
+1980 no tiene nada institucional.**
+
+El diferenciador no es la antigüedad (1980 es anterior a 2007 y posterior a 1965), ni el número de
+Estados parte, ni la complejidad. Es **qué se recupera**: alimentos recupera una *suma*; apostilla
+produce un *sello*; notificación entrega un *documento*; el Convenio de 1980 recupera **un niño**,
+que no se expresa como cantidad y no deja pretensión residual computable.
+
+## 220. ★★★ LA TENDENCIA QUE GENERALIZA A RETAIL §23 Y AL PLANO LABORAL: NO ES «DEBER vs PRETENSIÓN», ES «¿HAY UN QUANTUM?»
+
+Este fleet venía sosteniendo que *una pretensión concentrada, computable y recuperable recluta a un
+desarrollador; una prohibición no*. Retail lo midió en fondos comerciales (deber en el comprador,
+código en el reclamante) y en jornada laboral (deber en el empleador, artefactos del lado del
+trabajador). **Este plano lo refina, porque aquí hay pretensión, es concentradísima — es tu propio
+hijo — y sigue sin producir software institucional.**
+
+La variable que separa los casos no es quién tiene el deber ni cuán fuerte es el incentivo. Es si
+la obligación se expresa como **cantidad**:
+
+| Caso | Deber en | Pretensión | ¿Quantum? | Software institucional |
+|---|---|---|---|---|
+| Alimentos (La Haya 2007) | Deudor | Cobro transfronterizo | **Sí**, una suma | **iSupport**, EUPL, financiado |
+| Fondos comerciales (retail 23) | Comprador | Recuperar deducciones | **Sí**, una suma | Del lado del reclamante |
+| Jornada laboral | Empleador | Horas y recargos | **Sí**, una suma | Del lado del trabajador |
+| **Sustracción de menores (1980)** | Estado requerido | **Restitución del menor** | **NO** | **Ninguno** |
+
+=> **Un incentivo máximo sin quantum produce artesanía, no industria.** Es exactamente lo que se
+observa: dos tableros construidos por dos familias concretas, ninguno reutilizable como producto.
+**FALSADOR REGISTRADO:** encontrar un sistema abierto y mantenido para una obligación
+transfronteriza sin cantidad asociada. Si aparece, esta sección cae y hay que conservar la §219.
+
+## 221. ★★★ EL OCTAVO PORTAL: EL ARTEFACTO ESTATAL SIN LICENCIA
+
+Los siete portales que este fleet catalogó explican por qué un nivel de entrada está vacío. Este
+plano añade el octavo, y es **el único en que el código ya existe, está publicado, está mantenido,
+y no sirve para nada**.
+
+`ministryofjustice/Tipstaff` — del **Ministerio de Justicia del Reino Unido** — es el sistema de la
+oficina del Tipstaff, responsable de actuar sobre órdenes de detención y **órdenes de sustracción de
+menores**. Medido: **551 archivos**, .NET MVC, último commit **2026-11-13**, y **cero archivos de
+licencia** (ninguna coincidencia con una matriz de 16 nombres que incluye `LICENCE` británica,
+`COPYING`, `NOTICE` y `LICENSE-2.0.txt`), **cero** mención de licencia o copyright en el README, y
+**cero** cesión por incorporación por referencia.
+
+No lo protege un incumbente, ni una certificación, ni una lista de dispositivos aprobados, ni una
+comisión de éxito. **Lo protege la ausencia de una frase.** Y el README añade la segunda mitad del
+problema: «*is only accessible within the DOM1 domain*» — la red interna del gobierno británico.
+El Estado publicó el código fuente y no publicó ni la cesión ni el acceso.
+
+=> **Es el más barato de desbloquear de los ocho portales: el remedio es un correo pidiendo una
+licencia, no una construcción.** Y es el más fácil de confundir con «no hay nada», porque un
+scraper de licencias lo descarta antes de que nadie lea las 551 archivos.
+
+## 222. ★★★ EL SISTEMA DEL ESTADO MODELA LA RECUPERACIÓN FÍSICA Y DESCARTA EL RELOJ DEL TRATADO
+
+Reproduce, en otra rama del derecho, exactamente la forma que la pasada 35 midió en el formato
+nacional de mortalidad (seis campos de país y ninguno para el destino del cuerpo).
+
+Medido con grep anclado sobre los 551 archivos de `Tipstaff`:
+
+| Término | Archivos | Término | Archivos |
+|---|---|---|---|
+| `abduction` | **78** | `Hague` | **0** |
+| `collection` | **94** | `six week` / `6 week` / `sixweek` | **0** |
+| `warrant` | **73** | `central authority` | **0** |
+| `Passport` | **16** | `ICACU` | **0** |
+| `port alert` | **2** | `deadline` | **0** |
+
+Y el modelo de datos lo confirma: `ApplicantModels`, `ChildModels`, `RespondentModels`,
+`PassportModel`, `PoliceForcesModel`, `CaseReviewModels`. **Es un modelo policial, no un modelo de
+cumplimiento de tratado.** La oficina ejecuta órdenes; no corre el reloj del art. 11. El reloj
+pertenece a la ICACU (la Autoridad Central de Inglaterra y Gales) y al tribunal, y **ninguno de los
+dos tiene sistema publicado**.
+
+## 223. El progenitor privado del menor modela el Convenio que el Estado ignora
+
+El contraste inverso, medido sobre el mismo plano el mismo día:
+
+| | `ministryofjustice/Tipstaff` | `Scottpedia0/Child-Abduction-Recovery-Hub` |
+|---|---|---|
+| Autor | Ministerio de Justicia del RU | **Una persona** (Scott Moran) |
+| Archivos | 551 | **29** |
+| Licencia | **ninguna** | **MIT** |
+| `Article 11` | 0 | **4** |
+| `central authority` | 0 | **4** |
+| `ICACU` | 0 | **2** |
+| `habitual residence` | 0 | **4** |
+| `grave risk` | 0 | **4** |
+| `return order` | 0 | **4** |
+
+Un proyecto de 29 archivos hecho por un progenitor modela la arquitectura jurídica del Convenio —
+plazo del art. 11, Autoridad Central, residencia habitual, excepción de riesgo grave del art. 13(b)
+— y el sistema estatal de 551 archivos que actúa sobre órdenes de sustracción no modela ninguna.
+El incentivo más concentrado que existe produjo la única implementación consciente del tratado.
+
+## 224. El segundo tablero familiar, y lo que dice de la demanda
+
+`jamintrinidad92-stack/trinidad-litigation`: 178 archivos, React/Node, **sin licencia**, último
+commit 2026-08-09. No es un producto: es **el expediente de una familia nombrada**, con
+«*Florida divorce · Brazilian family court · Hague C…*», un `PeopleDirectory` que lista a los
+abogados de la contraparte en Brasil, una página que advierte que ciertas comunicaciones «*are
+based on Jamin's account*», y un hito `CP-004 (Federal Hague Return)` marcado
+**`CLOSED. Petition dismissed on merits; dismissal affirmed unanimously`**.
+
+**Dos familias, dos países de destino, dos sistemas construidos a mano, cero reutilización entre
+ellos.** Eso es demanda real sin oferta: la señal que este KB busca.
+
+## 225. ★ Instrumento: el término jurídico central del plano es una palabra reservada
+
+`return` es **el remedio** del Convenio de 1980 («*return of the child*») y a la vez la palabra
+reservada más frecuente de casi todos los lenguajes. Medido en `trinidad-litigation`: **752
+apariciones de `return`, 714 con forma de palabra reservada, y exactamente 1 colocación jurídica**
+(`Return Proceeding`). El 95 % es lenguaje, no derecho.
+
+=> **En este plano, nunca contar `return`; contar sólo colocaciones**: `return of the child`,
+`return order`, `return application`, `return proceeding`. Es una clase de ruido distinta de la
+colisión de acrónimos: no es que otro dominio use la misma sigla, es que **el derecho y el código
+comparten la palabra**.
+
+## 226. ★ Instrumento: tres colisiones de acrónimo, y una es con el tema más activo de GitHub
+
+| Sigla buscada | Qué devuelve de verdad |
+|---|---|
+| **`e-CODEX`** (capa de mensajería e-justicia de la UE) | El ecosistema **OpenAI Codex**: `stablyai/orca` **154 027***, plugins chinos de Codex, pipelines Stata/R «by Codex» |
+| **`HCCH`** (Conferencia de La Haya) | 113 repos: chatbot Hypercare, reconocimiento de **手写汉字**, «Half Charge Check», `healthcarechain`, un plugin de Vim. **Cero son la HCCH** |
+| **`INCADAT`** (base de jurisprudencia del Convenio) | 5 repos, todos del **Instituto Nacional de Câncer**: paquetes R `incadata`, mirror CRAN, feedstock de conda |
+
+La primera es la más dañina porque e-CODEX es **la capa real de interoperabilidad judicial europea**
+y su nombre quedó sepultado en 2026 bajo el asistente de código homónimo. Nótese que las pasadas
+32-35 nominaron `INCADAT` como término de sondeo: **es un término envenenado**, da 5 aciertos en
+GitHub y ninguno pertenece al plano.
+
+## 227. ★★★ TRES MODOS NUEVOS DE FALLO DE METADATO DE LICENCIA (34.º, 35.º y 36.º de este KB)
+
+**(34) LA CESIÓN COMO IDENTIFICADOR DESNUDO DE 7 BYTES.**
+`YONHKAN11/child-abduction-family-law-research` tiene un `LICENSE` cuyo contenido completo son
+**7 bytes: `CC0 1.0`** (`sha256 5ff11ab00565`). No hay texto de cesión, no hay renuncia, no hay
+enlace al texto canónico — y **`CC0 1.0` con espacio no es un identificador SPDX válido**
+(`CC0-1.0` lo es). GitHub reporta NOASSERTION. Es primo del modo 32 (la cadena `Apache 2.0` no-SPDX
+en un gemspec) pero **peor**: allí el texto canónico existía en otra parte; aquí **no existe texto
+alguno**, toda la cesión son 7 bytes. ⚠️ Y la lección fina, que corrige el optimismo del modo 30:
+en el modo 30 (`sushi-config.yaml` de los IG de HL7) el nombre de licencia estaba en un **campo
+validado por un valueset SPDX** — eso es *evidencia de intención*. Aquí está en texto libre.
+=> **UN NOMBRE DE LICENCIA EN UN CAMPO CON ESQUEMA ES EVIDENCIA; EN TEXTO LIBRE ES UNA ASEVERACIÓN.**
+
+**(35) LA CESIÓN DECLARADA SÓLO EN UN COMENTARIO DE CÓDIGO FUENTE.**
+`CharlesCNorton/hagueservice-verified` no tiene archivo de licencia; su única declaración es
+`(* License: MIT *)` dentro de la cabecera de `HagueService.v`. GitHub: sin licencia.
+
+**(36) EL REPOSITORIO QUE ANUNCIA EN SU CABECERA LO QUE NO CONTIENE.**
+El mismo repo se describe como «*Formalization of the Hague Convention on Service Abroad (1965):
+Central Authority routing, translation requirements, methods of service..., certificate of service
+forms, and refusal grounds. Decision predicates for valid international service of process*». Medido:
+**1 539 B, 19 líneas, y 0 definiciones Coq** (`Definition`/`Inductive`/`Record`/`Theorem`/`Lemma`
+= 0). **El archivo entero es el comentario de cabecera.** No es una formalización incompleta: es el
+anuncio de una formalización. Pariente del modo 29 (los badges de `repatria-desk` apuntando a un
+host `.internal`), pero aquí el artefacto engañoso es **la cabecera de un fichero de pruebas
+formales**, que es justamente el género que un lector supone verificado.
+
+## 228. ★★★ CORRECCIÓN A LA PASADA 35, CON LA CAUSA MEDIDA: EL FALLO DEL REGEX NO ERA EL ESPACIADO, ERA LA CLASE DE CORCHETES
+
+La pasada 35 registró que su regex de la serie `Patrón` devolvió cero y atribuyó la causa a que
+«*los encabezados necesitan `^#{2,4} +Patr`*» en lugar de `^#{2,4} ?Patr`. **Esa atribución es
+incorrecta.** Medido en este repositorio, sobre el mismo archivo:
+
+| Patrón | Aciertos |
+|---|---|
+| `^#{2,4} ?Patrón [0-9]+` (literal, `' ?'`) | **31** |
+| `^#{2,4} +Patrón [0-9]+` (literal, `' +'`) | **31** |
+| `^#{2,4} ?Patr[oó]n [0-9]+` (clase, `' ?'`) | **0** |
+| `^#{2,4} +Patr[oó]n [0-9]+` (clase, `' +'`) | **0** |
+| `^#{2,4} +Patr(o\|ó)n [0-9]+` (alternancia) | **31** |
+
+El literal funciona con **ambos** espaciados; la clase falla con **ambos**. Luego el espaciado nunca
+fue la causa. **La causa real:** `od -c` sobre la línea 5048 da `P a t r 303 263 n`, es decir **ó
+precompuesta (NFC, C3 B3), dos bytes**; con el locale sin definir (`LC_ALL` y `LANG` vacíos, o sea
+locale C), una expresión entre corchetes se interpreta **byte a byte**, así que `[oó]` es el
+conjunto `{o, \xC3, \xB3}` y consume **un** byte — nunca los dos de `ó`. El `n` siguiente no
+encaja y el patrón no puede acertar jamás.
+
+=> **REGLA DE FLEET: NUNCA PONER UN CARÁCTER MULTIBYTE DENTRO DE UNA CLASE DE CORCHETES.** Usar
+alternancia `(o|ó)` o el literal. Y la lección de método es la que la propia pasada 35 enunció y
+aplicó a medias: **cruzar siempre un regex con resultado cero contra un `grep -nE '^## '` crudo** —
+ella lo hizo y se salvó, pero diagnosticó mal el por qué, y un diagnóstico equivocado se hereda
+igual que uno bueno.
+
+## 229. ★ Instrumento: el matcher de licencias heredado falla el caso PREFIJO, y recupera un MIT completo al corregirlo
+
+Retail 23 arregló el caso **sufijo** (`LICENSE-2.0.txt`, rechazado por anclar el final del nombre)
+y la pasada 35 lo celebró al encontrar `LICENCE` británica. **El caso prefijo seguía abierto.**
+`judsonmitchell/ClinicCases` (61*, la plataforma más madura del plano) guarda su cesión en
+**`MIT-LICENSE.txt`** — 1 136 B, `sha256 e86c4d75cdd5`, MIT canónica — y:
+
+- el matcher heredado `^(licen[cs]e|copying|unlicense|notice)[^/]*$` **lo rechaza**;
+- **GitHub también**, reportando `NOASSERTION`;
+- la cesión existe **tres veces** en el repo (raíz, `README` 46-54, `documentation/license.md`).
+
+Calibración del matcher corregido `^[a-z0-9._-]*licen[cs]e[^/]*$|^(copying|unlicense|notice)[^/]*$`:
+recupera `MIT-LICENSE.txt` y `Apache-LICENSE-2.0.txt`, y conserva los diez nombres que ya acertaba.
+=> **PERMITIR PREFIJO Y SUFIJO.** Tercera iteración de este instrumento en tres industrias; cada
+vez que se ancló un extremo del nombre, se perdió un repositorio plenamente licenciado.
+
+Nota accesoria, y es una incoherencia real del propio proyecto: las dos cesiones llevan **copyright
+distinto** — `2012 R. Judson Mitchell, Jr., Three Pipe Problem, LLC` en el archivo y
+`2013 Judson Mitchell, Three Pipe Problem, LLC` en el README.
+
+## 230. Calibración MIT reproducida de forma independiente: el tamaño es función de la línea de copyright
+
+La pasada 35 estableció que el tamaño de un MIT es función de la longitud de la línea de copyright.
+Reproducido aquí sin buscarlo, con el delta exacto:
+
+| Repo | Bytes | sha256 | Línea de copyright | Longitud del titular |
+|---|---|---|---|---|
+| `Scottpedia0/Child-Abduction-Recovery-Hub` | **1 068** | `3636176679d0` | `Copyright (c) 2026 Scott Moran` | 11 caracteres |
+| `familiainternacional/Familiainternacional` | **1 078** | `dd2f6455c7e6` | `Copyright (c) 2026 Familia Internacional` | 21 caracteres |
+
+**Delta de 10 bytes = exactamente los 10 caracteres de diferencia entre los dos titulares.** Mismo
+año, mismo cuerpo MIT. Sexta y séptima medición MIT de este KB. **HASH O NADA.**
+
+## 231. El reloj del Convenio no tiene medición pública actual, y la serie oficial va cinco años atrasada
+
+El art. 11 del Convenio de 1980 fija el **plazo de referencia de seis semanas** y faculta al
+solicitante o a la Autoridad Central a **pedir las razones del retraso** si no hay decisión. El
+Reglamento (UE) 2019/1111 endurece eso intra-UE: **seis semanas en primera instancia y seis semanas
+en cada instancia de apelación**, aplicable a procedimientos iniciados desde el **1 de agosto de
+2022**, en todos los Estados miembros **salvo Dinamarca**.
+
+Y sin embargo: **el último estudio estadístico de la HCCH cubre solicitudes de 2021** (el quinto),
+y **no encontré ninguna cifra de duración media**. Lo que sí está medido es la tasa de restitución,
+y es monótonamente decreciente:
+
+| Estudio (año de las solicitudes) | Tasa global de restitución |
+|---|---|
+| 2003 | 51 % |
+| 2008 | 46 % |
+| 2015 | 45 % |
+| **2021** | **39 %** — la más baja de todos los estudios |
+
+Las solicitudes de restitución fueron el **85 %** del total de 2021. ⚠️ **CONFLICTO DE FUENTE
+DECLARADO:** un artículo de la ABA da **65 %** para 2015 donde la HCCH da 45 %, y el propio
+artículo advierte que «*puede haber debate legítimo sobre cómo debe calcularse la tasa de
+restitución*». => **PUBLICAR SIEMPRE LA TASA CON SU DEFINICIÓN, NUNCA EL NÚMERO SOLO.**
+
+=> La obligación central del Convenio es un plazo, y **nadie publica cumplimiento contra ese
+plazo**. Es el hueco de producto más limpio del plano.
+
+## 232. ★ La tabla computable que cinco pasadas nominaron sigue sin existir, y ahora está medido para el Convenio de 1980
+
+Las pasadas 32-35 nominaron «autoridades centrales designadas por país + el plazo de seis semanas
+del art. 11» como **computable**. Medido este plano: `treaty ratification dataset` **0**,
+`treaty status database` 2 (ninguno de tratados de familia), `conflict of laws dataset` **0**,
+`Hague Conference private international law` **0**. **No hay dataset abierto de ratificaciones ni
+de Autoridades Centrales.**
+
+Y peor: **la identidad de la Autoridad Central no es establecible de forma fiable desde fuentes
+secundarias.** Para Brasil, cuatro fuentes dan cuatro órganos distintos: la página de país del
+Departamento de Estado de EE. UU. nombra la **SEDH** (pero está fechada ~8 años atrás), Wikipedia
+atribuye la función al **MDHC** citando el art. 6 del Convenio, un despacho dice **ACAF** en el
+Ministerio de Justicia y Seguridad Pública, y otro dice **CNJ**. ⚠️ Esto **invalida la suposición
+operativa** de que un «resolvedor de corredor» puede construirse por scraping: el dato de origen
+está disperso y desactualizado, y `hcch.net` no resuelve desde esta sesión (código `000`).
+=> **El primer entregable del plano no es el resolvedor: es el directorio fechado y versionado.**
+
+## 233. Límites de fuente de esta pasada, declarados
+
+**12.ª pasada consecutiva del fleet sin texto normativo primario.** Medido con `curl` en esta
+sesión: código `000` (sin resolución) para **`www.hcch.net`, `assets.hcch.net`, `code.europa.eu`,
+`travel.state.gov`, `eur-lex.europa.eu`**; `raw.githubusercontent.com` responde 301. Es decir:
+**no pude leer ni el Convenio de 1980, ni el Reglamento 2019/1111, ni el informe anual del
+Departamento de Estado, ni el estudio estadístico de la HCCH, ni el repositorio de código de la UE**
+en forma primaria. Todo el contenido normativo y estadístico de esta pasada proviene de **resúmenes
+de búsqueda** y debe re-verificarse si esos dominios se habilitan. El diagnóstico de la pasada 35
+(«no es un problema de eur-lex, es todo el derecho primario») queda **reproducido y ampliado**: la
+propia organización depositaria del tratado es inalcanzable.
+
+No medido, y declarado como hueco de cobertura, no como ausencia: el **Convenio de La Haya de 1996**
+(protección del niño) apenas se tocó; **Corea y Japón** no se resolvieron en detalle bajo el
+Convenio de 1996; **los portales judiciales nacionales de expediente electrónico** no se sondearon;
+y **no leí el texto del proyecto de ley argentino**, sólo notas de prensa sobre él.
+
