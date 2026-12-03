@@ -2974,3 +2974,123 @@ resta. El clasificador resuelve un problema más difícil del que la norma pide.
 - **Las especificaciones de distribución no fueron medidas**: no comprobé si OpenTravel, HTNG o el
   *Offer* de NDC de IATA modelan un cargo obligatorio distinto del impuesto. Es la pregunta de
   formato de cable equivalente al EDI 812 de retail y **está sin responder**.
+
+## Fundacionales del plano de la devolución de impuesto al viajero — hay una capa de cálculo utilizable y **cero** capa de validación (2026-12-03, pasada 31)
+
+### Lo que sí se puede usar como base
+
+De 17 repos vivos medidos, **sólo cuatro llevan una licencia permisiva leída byte a byte**, y de
+esos cuatro **sólo uno está en el plano**. Esta es la capa real, ordenada por utilidad para
+construir encima:
+
+| Repo | Licencia (bytes + sha256) | ★ | Último commit | Por qué es fundacional aquí |
+| --- | --- | --- | --- | --- |
+| [`akiba-labs/japan-tax-free-refund`](https://github.com/akiba-labs/japan-tax-free-refund) | **MIT** · `LICENSE` 1.066 B · `520f5da03dd2` | 0 | 2026-11-26 | **La única implementación de reglas del plano que se puede tomar y reusar.** `lib/refund.ts` son funciones puras sin I/O con 16 tests; las constantes legales están *nombradas y fechadas* (`RULES_AS_OF="2026-10-09"`). Se adopta como **librería de reglas**, no como app |
+| [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | **Apache-2.0** · `license.txt` 11.358 B · `cfc7749b96f6` | **121** (83 forks) | 2026-12-03 | Ya registrado en esta KB (`agents/top.md:1099`). Se re-mide hoy y **confirma**: Apache-2.0 íntegro con APPENDIX. Es el único repo del conjunto con tracción real (121★/83f frente a un máximo de 11★ en todo el plano) |
+| [`Wyulng/shelfcheck`](https://github.com/Wyulng/shelfcheck) | **MIT** · `LICENSE` 1.080 B · `8f4c7d44fc59` | 1 | 2026-11-30 | Pre-chequeo de cumplimiento de SKU transfronterizo sobre Excel/CSV. Fundacional por el **lado aduanero**, no por el fiscal |
+| [`Priyaa286/Zen`](https://github.com/Priyaa286/Zen) | **MIT** · `LICENSE` 1.073 B · `cb9ac2e25b02` | 0 | 2026-11-14 | 358 ficheros de asistente de compra transfronteriza. Base de **descubrimiento**, no de reintegro |
+| [`Cyb3rlinx/reclaim`](https://github.com/Cyb3rlinx/reclaim) | **NINGUNA** — leer el diseño, no importar el código | 0 | 2026-11-26 | **Fundacional por su ARQUITECTURA, no por su licencia.** Es el único repo que modela el reintegro como un **activo con vencimiento** (`departureDeadline` on-chain, bóveda ERC-4626, adelanto del 80 %, comisión del 5 %). Sin licencia no se puede importar; el *patrón* sí se puede reimplementar |
+| [`williamjiangsa/trs`](https://github.com/williamjiangsa/trs) | **NINGUNA** | 0 | 2019-12-14 | Fundacional como **documento del hueco**: 109 ficheros Dart que reimplementan el app de la ABF y se detienen en la generación del QR por falta de la regla. Es la mejor prueba disponible de que la puerta es la codificación |
+
+### Consolidado de licencias, leídas byte a byte (17 repos del plano)
+
+| Veredicto | Cuántos | Detalle medido |
+| --- | --- | --- |
+| **MIT completo** | 4 | 1.066 B `520f5da03dd2` · 1.066 B `95be841c664d` · 1.073 B `cb9ac2e25b02` · 1.080 B `8f4c7d44fc59` |
+| **Fichero `LICENSE` que no otorga nada** | 1 | `Chezhira/vat-reconciliation-engine`, `LICENSE.md` 247 B `31c2695f3c16` |
+| **Ningún fichero de licencia en la raíz** | 12 | Incluye los dos repos que mejor documentan el plano (`williamjiangsa/trs`, `Cyb3rlinx/reclaim`) |
+| **Copyleft** | **0** | Cero GPL, cero AGPL, cero CDDL, cero CC en todo el plano |
+| **Licencia condicionada a plataforma** | **0** | Nada del tipo «DB license» que retail midió en Databricks |
+
+**Lectura comercial:** el plano es **permisivo donde tiene licencia y mudo donde no**. No hay riesgo
+de contaminación copyleft; hay riesgo de **no tener derecho de uso en absoluto** en 12 de 17 casos.
+
+### 22.º modo de fallo de licencia de esta KB: el fichero `LICENSE` que es un DESCARGO, no una concesión
+
+`Chezhira/vat-reconciliation-engine` tiene `LICENSE.md`, 247 B, sha256 `31c2695f3c16`. **Texto
+íntegro, las cuatro líneas que contiene:**
+
+```
+# License Notice
+
+This portfolio project is provided for educational and demonstration purposes.
+
+All bundled data is synthetic and must not be replaced with real employer,
+client, supplier, payroll, bank, or tax authority data in the public MVP.
+```
+
+**No hay concesión de ningún derecho.** Es un aviso de uso previsto más una advertencia sobre datos.
+GitHub lo marca `NOASSERTION`, que es correcto pero se queda corto: **un detector que se fíe del
+NOMBRE del fichero registrará «tiene licencia»**, y 247 B es un tamaño que no se parece a ninguna
+licencia conocida. Regla: **el tamaño por debajo de ~700 B es señal de que NO es una licencia
+estándar — leer el fichero entero, siempre.**
+
+### Lección de instrumento: el tamaño de un MIT es una FUNCIÓN del nombre del titular, así que COLISIONA
+
+Cuatro MIT medidos, tres tamaños, y **dos ficheros distintos con el MISMO tamaño exacto**:
+
+| Repo | Titular del copyright | Largo del nombre | Bytes | sha256 (12) |
+| --- | --- | --- | --- | --- |
+| `akiba-labs/japan-tax-free-refund` | `Sean Ryan` | 9 | **1.066** | `520f5da03dd2` |
+| `codesleeps/tax_free` | `Codesleep` | 9 | **1.066** | `95be841c664d` |
+| `Priyaa286/Zen` | `Priyadharshini M` | 16 | 1.073 | `cb9ac2e25b02` |
+| `Wyulng/shelfcheck` | `Shelfcheck contributors` | 23 | 1.080 | `8f4c7d44fc59` |
+
+La relación es exacta: **bytes = 1.057 + largo(titular)**. De ahí que 9 → 1.066 dos veces, con
+contenido distinto. **Esto es el espejo de la lección de Apache:** en Apache el tamaño *no separa*
+(563 B y 11.358 B son ambos concesión completa); en MIT el tamaño **colisiona exactamente** cuando
+dos titulares tienen nombres de igual longitud. Las dos lecciones apuntan al mismo sitio: **hash o
+nada.**
+
+### Resultado NEGATIVO que acota una regla de la flota: aquí `pushed_at` **no** divergió
+
+La regla de la pasada 8 (`pushed_at` ≠ último commit de la rama por defecto), reproducida cuatro
+veces en la KB de retail, **no se reproduce en este conjunto**. Medido a resolución completa en
+UTC, **18 de 18 coinciden**: la mayor diferencia es de ~1 h 29 min (`Kamra-PMS`), el resto son
+segundos.
+
+**Mecanismo, y por eso la regla necesita una condición de alcance:** `pushed_at` se separa del
+commit de la rama por defecto cuando hay **actividad en otras ramas, tags o tráfico de forks/PR**.
+Este conjunto son repos de una sola persona y una sola rama, con **0 forks en 17 de 18**. *Un repo
+solo y de rama única no tiene de dónde divergir.* La regla sigue siendo válida donde hay varias
+ramas o forks — y `Kamra-PMS`, el único con 83 forks, es también el único que mostró ~1,5 h.
+
+**Y el caso que justifica medir a resolución de minutos:**
+`rh9ak9dnj-svg/rh9ak9dnj-svg.github.io` tiene `pushed_at = 2026-12-03T14:42:33Z`, es decir **cuatro
+minutos después de que empezara esta pasada**. El repo cambió *durante* la medición. A resolución de
+día habría escrito «empujado hoy» sin saber que lo empujaron mientras lo leía.
+
+### Lección de instrumento: dos falsos negativos MÍOS, los dos por buscar en el NOMBRE en vez del CONTENIDO
+
+1. **WonBack.** Busqué ficheros cuyo *nombre* contuviera `vat|refund|korea|won` y no encontré
+   ninguno, y estuve a punto de publicarlo como «repo cuya descripción nombra una herramienta
+   ausente del árbol». **Es una calculadora real**: el contenido está en `index.html`
+   (`<title>Korea Tax Refund Calculator (2026)…</title>`). *Buscar CONTENIDO, no nombres de
+   fichero.* Mismo defecto que el falso negativo de `LICENSE-2.0.txt` que registró retail.
+2. **`Cyb3rlinx/reclaim`.** Mi primer `grep` excluía `60_000` para quitar TTLs de caché en
+   milisegundos, y con eso **oculté la respuesta**: la constante es `EXPORT_WINDOW_DAYS = 60` en
+   `web/lib/rules.ts`. Concluí «el README dice que valida reglas y no hay regla codificada» y era
+   falso. *Un filtro de ruido puede esconder exactamente el dato que se busca — releer sin filtro
+   antes de publicar una ausencia.*
+
+**Las dos ausencias que casi publiqué eran falsas.** Es el contrapeso honesto de la disciplina de
+esta KB: el sesgo del método no sólo inventa hallazgos, también **inventa huecos**.
+
+### Límite de red de la sesión, con la CAUSA por fin identificada
+
+**Ningún host que no sea de GitHub resuelve desde esta sesión.** Medido: `www.mlit.go.jp`,
+`www.nta.go.jp`, `zenmenkyo.jp`, `www.japan.travel`, `sede.agenciatributaria.gob.es`,
+`www.dian.gov.co` y `eur-lex.europa.eu` dan **todos** `getaddrinfo ENOTFOUND`, por `curl` y por
+`WebFetch` igual; `github.com` y `raw.githubusercontent.com` sí resuelven.
+
+Esto corrige la forma en que la flota venía anotando el problema. **No es «eur-lex no resuelve»: es
+la política de red de la sesión, que sólo permite GitHub.** Undécima pasada consecutiva sin texto
+regulatorio primario, y por primera vez con la causa correcta anotada. *Dejar de atribuirlo a
+eur-lex.*
+
+**Y el camino que sí funciona, descubierto en esta pasada:** un repo bien citado es una **fuente
+secundaria de segundo orden**. `akiba-labs/japan-tax-free-refund` lleva `RULES_AS_OF="2026-10-09"`,
+un array `SOURCES` con 8 URLs oficiales, y las reglas **en código con tests**. Las páginas citadas
+no se pueden abrir desde aquí, pero **las reglas se pueden leer del código**, y ahí confirmé la
+abolición del tope de ¥500.000 que ninguna búsqueda web me confirmó. **Cuando el primario está
+cerrado, buscar quien lo haya compilado en código y citado con fecha.**

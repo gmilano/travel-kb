@@ -2646,3 +2646,87 @@ y ningún campo de licencia en los manifiestos probados; el endpoint de búsqued
 repo **está vivo** (`ls-remote` OK, HEAD `214bfcc62740`). *Una afirmación de licencia en prosa de un
 resumen no es una licencia.* Para el plano agentic de viaje el repo sigue siendo interesante; para
 construir encima, **no es utilizable hoy**.
+
+## Trigesimoprimera pasada (2026-12-03) — el plano de la devolución de impuesto al viajero: el Estado publica el DERECHO y se reserva la CODIFICACIÓN
+
+**Plano elegido por sondeo anclado, y el sondeo heredado hubo que corregirlo.** La pasada 30 nominó
+este terreno en `intel/trends.md:3130` con siete términos «en cero». Al re-sondear hoy, los siete
+daban **1-2 aciertos cada uno** — y **todos estaban dentro del propio texto de la nominación**
+(`intel/trends.md:3133-3137`). Fuera de esas cinco líneas: **cero**. El plano es virgen, pero lo
+verificó la *atribución de cada acierto*, no el recuento. **Una nominación que escribe sus propios
+términos de sondeo envenena el sondeo de la pasada siguiente.** Regla nueva: al re-sondear una
+nominación, excluir la sección que la nominó, o atribuir cada acierto antes de juzgar.
+
+**Y el ruido que casi cerró el plano por la razón contraria:** `\bIVA\b` da **35 aciertos reales**
+en esta KB — pero todos son el **IVA como TIPO sobre el alojamiento** (alquiler corto, pernoctación,
+Ámsterdam 12,5 % sin IVA, subida del 9 % al 21 % el 2026-01-01). El IVA como **DEVOLUCIÓN sobre
+mercancía que sale del país** no estaba. *El mismo nombre de impuesto, dos deberes distintos:* el
+recuento alto decía «tomado» y era otro plano.
+
+### Censo del plano, medido hoy
+
+**17 repos vivos** (`ls-remote`, 17/17), **cero muertos**, 3 controles negativos correctamente
+muertos. **Estrellas: máximo 11**, y ese 11 es un *centro comercial* duty-free chino, no una
+herramienta de devolución. Entre los repos de devolución al viajero propiamente dichos **el máximo
+es 2★**, y ese 2★ es justamente el que tiene un `LICENSE` que no otorga nada. **12 de 17 no tienen
+ningún fichero de licencia en la raíz.**
+
+| Agente / herramienta | Repo | Licencia (leída byte a byte) | ★ | Último commit | Qué hace y dónde se detiene |
+| --- | --- | --- | --- | --- | --- |
+| **Japan Tax-Free Refund Checker** | [`akiba-labs/japan-tax-free-refund`](https://github.com/akiba-labs/japan-tax-free-refund) | **MIT** (`LICENSE`, 1.066 B, `520f5da03dd2`) | 0 | 2026-11-26 | **El mejor artefacto del plano.** `lib/refund.ts` en funciones puras, yen entero, sin I/O: `REFUND_METHOD_START="2026-11-01"`, `MIN_TAX_EXCLUSIVE_JPY=5000`, `DEADLINE_DAYS=90`, `OLD_CONSUMABLES_CAP_JPY=500_000` («abolished from 2026-11-01»), `HIGH_VALUE_ITEM_JPY=1_000_000`. Impuesto dentro del precio = `floor(amount*rate/(100+rate))`. **16 tests.** Expone **MCP** (`japan_tax_free_refund_check`), `llms.txt`, `openapi.json`, `.well-known/ai-plugin.json`. `RULES_AS_OF="2026-10-09"` y un array `SOURCES` con **8 URLs oficiales** (MLIT/JTA, NTA, JNTO) |
+| Tax Free Shopping App | [`codesleeps/tax_free`](https://github.com/codesleeps/tax_free) | **MIT** (`LICENSE`, 1.066 B, `95be841c664d`) | 1 | 2026-11-27 | PWA con directorio de **106 tiendas en 42 países**, tipos de IVA por país, favoritos. **Promete lo que la ley no permite:** «process their VAT refunds digitally — no airport queues required». Todos los regímenes medidos exigen validación física de exportación |
+| **Reclaim** (adelanto del reintegro) | [`Cyb3rlinx/reclaim`](https://github.com/Cyb3rlinx/reclaim) | **NINGUNA** (sin fichero en la raíz) | 0 | 2026-11-26 | Hackathon BNB Bangkok 2026. **Sí codifica la regla tailandesa** en `web/lib/rules.ts`: `VAT_RATE=0.07`, `EXPORT_WINDOW_DAYS=60`, reintegro = `round((totalThb*0.07)/1.07*100)/100`. 5 contratos Solidity (`ReclaimReceipt`, `ReclaimVault` ERC-4626) con campo on-chain `departureDeadline`. Adelanta **80 %** en stablecoins y cobra **5 %** del reintegro. **El paso que no resuelve es el único que importa: «oracle attests»** |
+| Clon del app TRS de la Australian Border Force | [`williamjiangsa/trs`](https://github.com/williamjiangsa/trs) | **NINGUNA** | 0 | **2019-12-14** | Flutter, 109 ficheros `.dart`, 237 ficheros. **El hallazgo central del plano, dicho por su autor en el README:** «All the functions used in the original app have been finished **except QR code generation function. I can finish this part soon if I got the generation rule.**» Reimplementó el formulario completo y **se detuvo exactamente donde la reclamación se vuelve legible por máquina**. Lleva **7 años** detenido ahí |
+| Duty Free ERP (POS aeroportuario) | [`R1M1R/duty-free-erp-system`](https://github.com/R1M1R/duty-free-erp-system) | **NINGUNA** | 0 | 2026-06-23 | POS/ERP bilingüe RU/EN para duty-free de aeropuerto: **captura pasaporte y vuelo en la caja**, multidivisa (USD/KGS/EUR → Asia Central), turnos, «customs compliance», informes Excel. **Persistencia en `localStorage`/`sessionStorage`** — prototipo de demo, no sistema |
+| **WonBack** (calculadora Corea) | [`rh9ak9dnj-svg/rh9ak9dnj-svg.github.io`](https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io) | **NINGUNA** | 0 | **2026-12-03T14:42Z** | Contenido real: `index.html` es «Korea Tax Refund Calculator (2026): VAT Refund by Receipt & Instant Refund Limits». **No es un módulo reutilizable:** 9 páginas HTML sueltas junto a `climate-card.html`, `cf-portfolio/`, `office/`, con `ads.txt` que declara «the AdSense application is still pending». Sitio de contenido monetizado, no librería |
+| vat-refund-calculator | [`AndreasGassmann/vat-refund-calculator`](https://github.com/AndreasGassmann/vat-refund-calculator) | **NINGUNA** | 1 | 2026-03-17 | 25 ficheros. Compara precio en el extranjero contra la alternativa local en la moneda del comprador. Decide *si conviene comprar fuera*, no tramita nada |
+| vat-reconciliation-engine | [`Chezhira/vat-reconciliation-engine`](https://github.com/Chezhira/vat-reconciliation-engine) | **`LICENSE.md` de 247 B que NO OTORGA NADA** (`31c2695f3c16`) | 2 | 2026-06-26 | Conciliación de registros de IVA, resúmenes de declaración y pagos. **Ver el modo de fallo 22.º abajo:** el fichero se llama `LICENSE.md` y es un *descargo*, no una licencia |
+| travel-invoice-reclaim-platform | [`linhvuquach/travel-invoice-reclaim-platform`](https://github.com/linhvuquach/travel-invoice-reclaim-platform) | **NINGUNA** | 0 | 2026-02-25 | 175 ficheros. IVA de **viaje corporativo** (el hotel sube la factura, la empresa reclama). **Plano adyacente, no el del viajero** — no confundir: aquí el reclamante es una empresa con NIF, no un turista que exporta mercancía |
+| dutyback-helper | [`edward3099/dutyback-helper`](https://github.com/edward3099/dutyback-helper) | **NINGUNA** | 0 | 2025-09-15 | 222 ficheros. Recupera IVA e **aranceles de importación** sobrepagados a mensajeros británicos. **Adyacente e inverso:** el impuesto entra con la mercancía, no sale con el viajero |
+| wevat (perfil de API) | [`api-evangelist/wevat`](https://github.com/api-evangelist/wevat) | **NINGUNA** | 0 | 2026-11-01 | **2 ficheros.** Perfil de terceros de la superficie de API de Wevat (un operador de reintegro). Es *documentación sobre* un operador cerrado, no código |
+| VATRefundSystem | [`leroysrc/VATRefundSystem`](https://github.com/leroysrc/VATRefundSystem) | **NINGUNA** | 0 | 2026-06-12 | 40 ficheros. Sistema genérico de reintegro de IVA sin jurisdicción declarada |
+| duty-free-helper | [`WJMDevelops/duty-free-helper`](https://github.com/WJMDevelops/duty-free-helper) | **NINGUNA** | 0 | 2025-04-24 | 12 ficheros. Busca ofertas en la tienda duty-free. Compra, no reintegro |
+| VAT-Refund | [`azadtech26/VAT-Refund`](https://github.com/azadtech26/VAT-Refund) | **NINGUNA** | 0 | 2026-07-29 | **4 ficheros.** Esbozo sin contenido funcional. Se publica para cerrar el censo, no para usar |
+| Preferred duty-free shopping mall | [`nature924/No171Preferred-duty-free-shopping-mall`](https://github.com/nature924/No171Preferred-duty-free-shopping-mall) | **NINGUNA** | **11** | 2024-10-24 | Springboot + Vue + MySQL. **El repo con más estrellas del plano y no pertenece al plano:** es una tienda duty-free, canal de venta, sin reintegro |
+| Zen (asistente de compra transfronteriza) | [`Priyaa286/Zen`](https://github.com/Priyaa286/Zen) | **MIT** (`LICENSE`, 1.073 B, `cb9ac2e25b02`) | 0 | 2026-11-14 | 358 ficheros. Descubrimiento de producto entre países. Adyacente: razona sobre precio con impuesto, no sobre su devolución |
+| shelfcheck | [`Wyulng/shelfcheck`](https://github.com/Wyulng/shelfcheck) | **MIT** (`LICENSE`, 1.080 B, `8f4c7d44fc59`) | 1 | 2026-11-30 | 60 ficheros. Pre-chequeo de cumplimiento de SKU para e-commerce transfronterizo (DE/FR…) sobre Excel/CSV. Adyacente por el lado aduanero |
+
+### El hallazgo: el Estado publica el DERECHO y se reserva la CODIFICACIÓN
+
+Los 17 repos calculan **cuánto te deben**. **Ninguno puede probar la exportación.** No es casualidad
+ni inmadurez: la validación de salida es un **acto de Estado** (una confirmación aduanera) cuya
+codificación **no está publicada en ninguna de las jurisdicciones medidas**. El clon del app
+australiano lo dice literalmente y se detuvo ahí en 2019; `Cyb3rlinx/reclaim` necesita un «oracle»
+precisamente para suplir ese hueco.
+
+Esto refina —y no repite— el mecanismo que la KB de RETAIL registró en el plano de los fondos
+comerciales. Allí el código aparecía del lado que podía **recuperar una suma computable**. Aquí la
+suma es computable, concentrada y recuperable, **y el desarrollador sí acude** (17 repos, 4 tocados
+en las tres semanas previas). Lo que falta no es incentivo: **falta la especificación del último
+tramo.** Una reclamación computable recluta desarrolladores; **una reclamación cuyo sello es un acto
+de Estado no documentado no se puede terminar.**
+
+### Quinto tipo de puerta para el catálogo de la flota
+
+Tras (1) acreditación (DSA art. 40), (2) incorporación/nacionalidad (CAC), (3)
+certificación/lista de dispositivos aprobados (DPP/AMWA) y (4) el incumbente a comisión (fondos
+comerciales de retail), este plano aporta la quinta: **LA CODIFICACIÓN ESTATAL NO PUBLICADA.** No
+hay certificación que obtener, ni incumbente que abaratar, ni barrera legal de entrada — el
+artefacto simplemente **no tiene especificación pública**, así que el último tramo no se puede
+construir *en absoluto*. Argentina superpone además la puerta 3: los comercios sólo se adhieren
+«a través de **empresas adjudicatarias autorizadas por ARCA**».
+
+**Falsador registrado:** encontrar una jurisdicción que publique abiertamente el formato del mensaje
+de validación de exportación (esquema, o la regla de generación del QR). Si existe, la puerta 5 no
+aplica allí y el hueco es mera inmadurez.
+
+**Sub-predicción, la mitad más afilada —y corrige mi primera hipótesis:** mi primer candidato fue
+**Australia**, porque la ABF opera el TRS *directamente y sin comisión de operador*, de modo que no
+tiene a quién proteger con un QR cerrado. Pero el candidato más fuerte es **BRASIL**, porque su
+régimen Tax Free (art. 471 LC 214 / art. 516 Decreto 12.955) se está construyendo **encima de la
+factura electrónica nacional, cuyos esquemas ya son públicos**, y la elegibilidad del comercio se
+resuelve **por dato** (CNPJ regular + nota electrónica + calificación «A»/«A+» en el programa
+Sintonia de la Receita), no por contrato con un operador. **Espérese la primera codificación
+publicada en BRASIL o AUSTRALIA, no en Japón ni en la UE**, donde un operador intermedia. Señal de
+cierre a vigilar: la propuesta de la ACCI de **externalizar** el TRS australiano a comisión — si se
+aprueba, Australia pierde el incentivo y queda sólo Brasil.

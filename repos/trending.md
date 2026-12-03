@@ -11,6 +11,73 @@ updated: 2026-12-03
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-03 — trigesimoprimera pasada (plano de la devolución al viajero: el 22.º modo de fallo de licencia, y el tamaño de un MIT colisiona)
+
+### Consolidado de licencias, leídas byte a byte
+
+| Repo | Fichero | Bytes | sha256 (12) | Veredicto |
+| --- | --- | --- | --- | --- |
+| [`akiba-labs/japan-tax-free-refund`](https://github.com/akiba-labs/japan-tax-free-refund) | `LICENSE` | 1.066 | `520f5da03dd2` | **MIT completo** — titular `Sean Ryan` |
+| [`codesleeps/tax_free`](https://github.com/codesleeps/tax_free) | `LICENSE` | **1.066** | `95be841c664d` | **MIT completo** — titular `Codesleep`. **Mismo tamaño exacto que el anterior, contenido distinto** |
+| [`Priyaa286/Zen`](https://github.com/Priyaa286/Zen) | `LICENSE` | 1.073 | `cb9ac2e25b02` | MIT completo — titular `Priyadharshini M` |
+| [`Wyulng/shelfcheck`](https://github.com/Wyulng/shelfcheck) | `LICENSE` | 1.080 | `8f4c7d44fc59` | MIT completo — titular `Shelfcheck contributors` |
+| [`Chezhira/vat-reconciliation-engine`](https://github.com/Chezhira/vat-reconciliation-engine) | `LICENSE.md` | **247** | `31c2695f3c16` | **NO ES UNA LICENCIA** — descargo de uso educativo, cero concesión de derechos |
+| [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | `license.txt` | 11.358 | `cfc7749b96f6` | Apache-2.0 íntegro con APPENDIX — **confirmación**, ya registrado en esta KB |
+| 12 repos restantes del plano | — | — | — | **Ningún fichero de licencia en la raíz** |
+
+### 22.º modo de fallo: el `LICENSE` que es un DESCARGO
+
+`Chezhira/vat-reconciliation-engine`, 247 B. Dice «This portfolio project is provided for
+educational and demonstration purposes» y advierte de no sustituir los datos sintéticos por datos
+reales. **No otorga nada.** GitHub lo marca `NOASSERTION` —correcto pero insuficiente: un detector
+que se fíe del *nombre* del fichero contará «tiene licencia». **Umbral operativo nuevo: por debajo
+de ~700 B no hay licencia estándar posible; leer el fichero entero.**
+
+### El tamaño de un MIT es una función del titular — colisiona, no identifica
+
+**bytes = 1.057 + largo(nombre del titular)**, verificado en los cuatro MIT de arriba
+(9→1.066, 9→1.066, 16→1.073, 23→1.080). Dos titulares de nueve caracteres producen **el mismo
+tamaño con distinto contenido**. Es el **espejo** de la lección de Apache que lleva la flota: allí
+el tamaño *no separa* (563 B y 11.358 B son ambos concesión completa), aquí el tamaño **colisiona**.
+Las dos conducen a lo mismo: **hash o nada.**
+
+### Resultado negativo: la regla de `pushed_at` **no** aplica a repos de una rama
+
+Medido a resolución de minutos en UTC: **18 de 18 repos coinciden** entre `pushed_at` y el último
+commit de la rama por defecto (máxima diferencia ~1 h 29 min, en `Kamra-PMS`). La regla de la pasada
+8, reproducida cuatro veces en retail, **necesita una condición de alcance**: `pushed_at` se separa
+cuando hay actividad en otras ramas, tags o tráfico de forks/PR. **17 de 18 de estos repos tienen 0
+forks y una sola rama: no hay de dónde divergir.** El único con 83 forks es el único que mostró
+hora y media.
+
+### Instrumento: dos ausencias que casi publiqué y eran FALSAS, las dos por buscar en el nombre
+
+1. **WonBack** (`rh9ak9dnj-svg/rh9ak9dnj-svg.github.io`): busqué *nombres de fichero* con
+   `vat|refund|korea|won`, no hallé ninguno y estuve a punto de escribir que la herramienta no
+   estaba en el árbol. **Está en `index.html`** («Korea Tax Refund Calculator (2026)»). *Buscar
+   contenido, no nombres.* Mismo defecto que el falso negativo de `LICENSE-2.0.txt` de retail.
+2. **`Cyb3rlinx/reclaim`**: mi `grep` excluía `60_000` para quitar TTLs de caché y **ocultó
+   `EXPORT_WINDOW_DAYS = 60`**. Concluí «no hay regla codificada» y era falso: `web/lib/rules.ts`
+   lleva `VAT_RATE = 0.07` y la fórmula de extracción del IVA. *Un filtro de ruido puede esconder
+   el dato buscado.*
+
+**El sesgo del método no sólo inventa hallazgos: inventa huecos.** Dos de dos, en una sola pasada.
+
+### Por qué no hay texto regulatorio primario, y por fin con la causa correcta
+
+**Ningún host fuera de GitHub resuelve desde esta sesión.** `www.mlit.go.jp`, `www.nta.go.jp`,
+`zenmenkyo.jp`, `www.japan.travel`, `sede.agenciatributaria.gob.es`, `www.dian.gov.co` y
+`eur-lex.europa.eu`: **todos** `getaddrinfo ENOTFOUND`, por `curl` y por `WebFetch`.
+`github.com` y `raw.githubusercontent.com` sí. **No es «eur-lex no resuelve», como venía anotando la
+flota: es la política de red de la sesión.** Undécima pasada sin primario y primera con el
+diagnóstico correcto.
+
+**Mitigación descubierta hoy:** un repo con reglas en código y fuentes citadas con fecha es un
+**primario de segundo orden**. En `akiba-labs/japan-tax-free-refund` leí
+`OLD_CONSUMABLES_CAP_JPY = 500_000` con el comentario «abolished from 2026-11-01» — **el dato que
+ninguna búsqueda web me confirmó, confirmado desde el código.**
+
+
 ## 2026-12-03 — trigésima pasada (plano del precio total: el deber está en la especificación y no en el esquema; y el 21.º modo de fallo de licencia)
 
 ### Consolidado de licencias, leídas byte a byte

@@ -1665,6 +1665,36 @@ referencia citable.** Aquí hay un caso extremo que lo prueba: «menos del 6 % d
 cliente es una cadena de servicio selecto sin *resort fee*, la propuesta no es cumplimiento, es
 **ventaja competitiva mostrando el total**.
 
+
+#### Añadido 2026-12-03 (pasada 31) — plano de la devolución al viajero: la única región donde el deber NO EXISTE y además RETROCEDIÓ
+
+**El dato estructural:** Estados Unidos **no tiene IVA**. El impuesto a las ventas es estatal, así
+que **no existe un deber federal de devolución a la exportación** y no hay nada que automatizar del
+lado del reintegro. Es la única de las cuatro regiones en esa situación.
+
+**Y es la única que retrocedió.** Luisiana **cerró** su programa de tax-free para visitantes
+internacionales en 2024. ⚠️ *Las fuentes discrepan en la fecha exacta* (2024-07-01 frente a
+2024-06-25) y varias páginas todavía lo describen como activo, así que **la fecha debe verificarse
+antes de citarla**; el cierre, en cambio, lo coinciden todas.
+
+**Texas es hoy el único canal practicable, y lo operan privados:** el visitante paga el impuesto en
+caja y lo recupera en una oficina de reintegro antes de salir del estado. Condiciones reportadas:
+**mínimo ~US$12 de impuesto por tienda** y mercancía fuera del país, sin usar, **en 30 días**;
+mostradores en DFW, IAH y HOU. ⚠️ **Todo esto proviene de guías de viaje y de los propios
+operadores privados, no del Comptroller de Texas** — ninguna fuente oficial pudo leerse (ver el
+límite de red en `repos/trending.md`).
+
+El resto de los estados —Nueva York, California, Florida incluidos— **no ofrecen ningún programa**.
+
+**Hueco declarado, no ausencia:** **Canadá no se investigó en esta pasada.** No afirmo nada sobre el
+rebate de GST a visitantes; queda como cobertura pendiente.
+
+**Consecuencia comercial, y es contraintuitiva:** en NA el encargo **no es** construir un reintegro.
+Es el lado inverso — el comercio estadounidense que vende a un turista que se va **no tiene ningún
+esquema con el que integrarse**, de modo que cualquier proyecto de esta materia con cliente
+norteamericano es, en realidad, **un proyecto EMEA o APAC ejecutado desde NA**. Dimensionar el
+equipo contra la jurisdicción de la *tienda*, no contra la del cliente.
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -3071,6 +3101,46 @@ DFA fueron leídos en texto primario**; CMA209 tampoco se leyó del PDF de gov.u
 proviene de fuentes secundarias (despachos y prensa especializada) **salvo las citas textuales del
 artículo 23(1)**, que aparecieron literalmente en los resultados.
 
+
+#### Añadido 2026-12-03 (pasada 31) — plano de la devolución al viajero: la UE digitalizó todo MENOS esto, y las fechas son de 2026
+
+**El hallazgo de la región, y está buscado expresamente:** **no existe instrumento europeo** que
+digitalice la devolución al viajero. Lo que sí se adoptó es otra cosa:
+
+- **ViDA** — **Directiva (UE) 2025/516** y **Reglamento (UE) 2025/517**, adoptados en **marzo de
+  2025**: declaración digital, economía de plataformas y registro único de IVA. **No cubre la
+  exportación al por menor por viajeros.**
+- **Certificado electrónico de exención de IVA** — acuerdo político en el Consejo en **diciembre de
+  2024**: sustituye el papel en exenciones de embajadas y fuerzas armadas, con transición en que
+  conviven papel y electrónico. **Tampoco cubre al turista.**
+
+**Por tanto el deber sigue siendo NACIONAL: veintisiete sistemas, y cuatro de ellos cambian en
+2026.** Esto es lo que hace de EMEA la región con la mayor oportunidad a corto plazo del plano.
+
+| País | Qué cambia y cuándo | Base / sistema |
+| --- | --- | --- |
+| **Países Bajos** | **El sello de papel se suprime el 2026-01-01**; validación digital de exportación obligatoria | Art. 23a modificado del Decreto de aplicación del IVA de 1968 |
+| **Chequia** | El vendedor remite **electrónicamente los datos del viajero y de su documento de viaje**; el viajero confirma la salida en **kiosco aduanero**. Sistema de información **en marcha el 2026-04-01** | § 84 de la Ley del IVA |
+| **Italia** | Validación simplificada desde el **2026-07-01**: un control por pasaporte valida **varias facturas a la vez** y el plazo del sello aduanero pasa de **4 a 6 meses** | **OTELLO 2.0** |
+| **España** | Ya electrónico: documento de reintegro (DER/DIVA) validado en kioscos digitales o en la aduana | **DIVA** |
+| **Alemania** | **Sigue con sello aduanero en papel** | — |
+| **Irlanda** | El minorista **o el agente de reintegro** paga tras recibir prueba de exportación | *Retail Export Scheme* |
+
+⚠️ **Las fechas de Países Bajos y Chequia aparecen de forma inconsistente entre fuentes** (una nota
+de marzo de 2025 sitúa el cambio neerlandés «desde el inicio de 2026» y otra lo fija el
+2026-01-01). Citar como «2026, fecha exacta a confirmar en la fuente nacional».
+
+**Condiciones generales del modelo UE**, coincidentes entre fuentes: residente fuera de la UE, bienes
+de uso personal, y **exportación dentro de los 3 meses siguientes al mes de compra**.
+
+**Reino Unido:** abandonó este modelo de devolución en **2020** — ⚠️ *dato tomado de una fuente
+brasileña secundaria, no verificado en fuente británica.*
+
+**Oferta abierta medida en EMEA: CERO.** Las búsquedas de implementaciones de **OTELLO 2.0**,
+**DIVA/DER** y del sistema checo del § 84 devolvieron **cero repositorios** en GitHub. Hay cuatro
+obligaciones nacionales fechadas en 2026 y **ni una línea de código abierto** que las implemente.
+Es el desajuste oferta/deber más limpio que ha medido este KB en la región.
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -4306,6 +4376,61 @@ identificables**, y el regulador ya publicó que cuatro de cinco fallaban.
 - **No se encontró ninguna acción de 2026 contra un hotel o aerolínea coreanos o chinos** por cargos
   ocultos. Las fuentes para Corea son prensa (fnnews, EDaily, Kyunghyang) y no comunicados de la
   KFTC leídos en origen.
+
+
+#### Añadido 2026-12-03 (pasada 31) — plano de la devolución al viajero: la región que INVIRTIÓ el mecanismo, y la única con oferta de código
+
+**Japón, 2026-11-01: de «sin impuesto en caja» a «paga y te lo devuelven».** El cambio más grande
+del plano en cualquier región, y entró en vigor hace cinco semanas. Reglas medidas —y **confirmadas
+en código** en `akiba-labs/japan-tax-free-refund`, no sólo en prensa:
+
+| Regla | Valor |
+| --- | --- |
+| Régimen desde | **2026-11-01** (compras anteriores: régimen viejo «tax-off at till») |
+| Mínimo | **¥5.000 sin impuesto, por tienda y por día** |
+| Plazo | **90 días**, contados **desde el día siguiente** a la compra (ejemplo de la NTA: compra 2026-11-01 → 2027-01-30) |
+| Tope de consumibles | **¥500.000 ABOLIDO** desde el 2026-11-01 |
+| Distinción general/consumible | **Abolida**; sin tope de gasto, con el límite de lo que la persona pueda llevar consigo |
+| Artículos ≥ **¥1.000.000** sin impuesto | Pueden exigir certificado de autenticidad o garantía en aduana |
+| Confirmación | Aduana, en el **puerto o aeropuerto de salida FINAL**, **ANTES de facturar el equipaje** |
+| Todo o nada | **Si falta un artículo de un recibo, NADA de ese recibo se reintegra** |
+| Excluido | Bienes consumidos en Japón; oro/platino en lingote o moneda |
+| Comisión | **La ley japonesa NO regula la comisión de reintegro** — la tienda o el operador pueden deducir |
+
+**Visit Japan Web** permite la confirmación aduanera en línea en **siete** aeropuertos (Narita,
+Haneda, Kansai, Chubu, New Chitose, Fukuoka, Naha), y **sólo** para estatus *Temporary Visitor*,
+*Diplomat* u *Official*. ⚠️ **No confundir con otra cifra que circula:** Global Blue declara haber
+sido seleccionada para servicios de reintegro en aeropuerto en **seis** aeropuertos principales, y
+afirma poder gestionar reintegros superiores a **¥1.000.000**. **Son dos cosas distintas**
+—confirmación aduanera en línea frente a mostrador de operador— y no deben sumarse ni cruzarse.
+
+**Australia: el contraejemplo que prueba el mecanismo del plano.** El TRS lo opera **el propio
+Estado** (Australian Border Force), **sin comisión de operador**. Condiciones: **A$300 con GST
+incluido**, en un mismo **ABN**, sumando varias facturas aunque sean de días distintos, compradas
+**dentro de los 60 días previos** a la salida; la mercancía reingresada debe declararse. **No se
+confirmaron cambios normativos en 2026.** Y hay una propuesta que conviene vigilar: la presentación
+pre-presupuestaria **2026-2027 de la ACCI** llama al TRS «*outdated and unproductive*» y propone
+**externalizarlo a un modelo que cobre comisión** del reintegro. **Es una propuesta, no norma.**
+
+**Corea: la región donde el derecho también se ENCOGIÓ en una dimensión.** Mínimo **₩15.000** por
+transacción; el **reintegro inmediato en tienda sólo si la transacción es inferior a ₩1.000.000**,
+con **tope de ₩5.000.000 para toda la estancia**; elegibles los extranjeros con permanencia de hasta
+seis meses y sin renta coreana. Sobre un IVA del 10 %, el neto tras comisiones de agencia ronda el
+**5-8 %** del precio. **Y el reintegro de IVA a pacientes extranjeros por procedimientos médicos y
+estéticos venció el 2025-12-31 y no se renovó.** ⚠️ Una fuente discrepante da un mínimo de ₩30.000;
+se descarta frente a la guía oficial de turismo que da ₩15.000.
+
+**Tailandia:** IVA del **7 %**, ventana de **60 días**, reintegro en el aeropuerto el día de la
+salida. Constantes **verificadas en código** (`VAT_RATE=0.07`, `EXPORT_WINDOW_DAYS=60` en
+`Cyb3rlinx/reclaim`).
+
+**Oferta medida: APAC es la ÚNICA región con código propio del plano** — el verificador japonés
+(MIT), el adelanto tailandés (sin licencia) y la calculadora coreana (sin licencia). Tres regímenes
+con artefacto frente a **cero** en EMEA y **cero** en LATAM. Donde el deber cambia de fecha
+concreta, aparece código.
+
+⚠️ **Hueco declarado:** **China e India no se investigaron** en esta pasada, ni el formato EDI
+doméstico del reintegro coreano. No son ausencias: es cobertura pendiente.
 
 ### LATAM
 
@@ -5696,6 +5821,70 @@ consumidor argentina. Colombia y Perú no se buscaron en este plano. **Séptima 
 travel en que LATAM resulta estar por delante de su narrativa y a la vez con los tres mercados
 grandes fuera de cobertura.**
 
+
+#### Añadido 2026-12-03 (pasada 31) — plano de la devolución al viajero: LATAM por delante de su relato por séptima pasada consecutiva, y Brasil es la mejor oportunidad estructural de CUALQUIER región
+
+**Argentina ya digitalizó el sello, en 2026 y por etapas.** La **RG 5843/2026 de ARCA** sustituye al
+régimen de la RG 3.720 y reemplaza el sellado manual en aduana por validación electrónica en tiempo
+real. Vigencia: **tercer día hábil tras su publicación, ≈ 2026-05-06**. Despliegue escalonado:
+
+| Etapa | Puntos de salida |
+| --- | --- |
+| Primera | **Ezeiza** |
+| Desde **2026-06-02** | **Aeroparque** y **Terminal de Buquebus** |
+| Desde **2026-07-02** | **Mendoza**, **Colonia Express**, **Terminal de Cruceros Quinquela Martín** y puntos restantes |
+
+Condiciones: bienes **gravados y de producción nacional** (los **importados quedan excluidos**),
+compra mínima de **AR$70**, y comercios **responsables inscriptos en IVA** que se adhieran
+**«a través de empresas adjudicatarias autorizadas por ARCA»** — es decir, **una puerta de operador
+autorizado, igual que en EMEA**. Cobro en efectivo, con **tarjeta de crédito emitida en el exterior
+(no se aceptan argentinas)** o por giro al exterior. La norma prevé **suspensión** para los
+comercios que incumplan. Control aduanero efectivo si se asigna **canal rojo** de selectividad
+**o si faltan terminales de autogestión o conectividad** — *el régimen digital define su propio
+plan B en papel.*
+
+⚠️ **Dos cautelas que deben acompañar la cita:** (a) un **proyecto de ley de junio de 2026** para
+extender el reintegro a productos importados es **sólo una propuesta de diputados**; (b) **las
+fuentes consultadas tienen más de 200 días** y **no pude confirmar el estado del régimen a diciembre
+de 2026**.
+
+**BRASIL: el hallazgo de la pasada, y corrige una expectativa de hueco.** Brasil **no es** una
+región sin régimen: tendrá un programa **Tax Free** que devolverá **CBS e IBS** a turistas
+extranjeros, con base en el **art. 471 de la Ley Complementaria 214** y el **art. 516 del Decreto
+12.955**. Diseño reportado:
+
+- Cubre **sólo bienes físicos llevados en el equipaje**, con salida **aérea o marítima**.
+- El tope de reintegro **no podrá ser inferior a US$1.000** (~R$5.000); el máximo y la tasa de
+  conversión los deben fijar el **Ministerio de Hacienda** y el **Comité Gestor del IBS (CGIBS)**.
+- **Parte del reintegro se retendrá para financiar el propio sistema Tax Free Brasil** — *la
+  comisión del operador escrita dentro de la norma.*
+- **Elegibilidad del comercio resuelta POR DATO, no por contrato**: CNPJ regular, emisión de nota
+  electrónica y calificación **«A» o «A+» en el programa Sintonia** de la Receita Federal.
+- Calendario fiscal de fondo: **CBS desde 2027**, IBS escalonado **2029-2032**, pleno en **2033**;
+  en 2026 corren tasas de prueba de **0,9 % CBS y 0,1 % IBS**.
+
+⚠️ **Depende todavía de reglamentación conjunta Hacienda + CGIBS y NO tiene fecha de arranque
+confirmada.** No venderlo como régimen vigente.
+
+**Por qué Brasil es la mejor oportunidad estructural del plano en cualquier región:** es el único
+sitio donde el esquema **se está diseñando ahora, en digital, encima de una factura electrónica
+nacional cuyos esquemas ya son públicos**, y donde la puerta de entrada del comercio es **una
+calificación de datos** y no un contrato con un operador. Es el candidato más probable a **publicar
+la codificación** que ninguna otra jurisdicción publica (ver la sub-predicción en `agents/top.md`,
+pasada 31).
+
+**Colombia:** la **DIAN** gestiona la devolución en **aeropuertos, puentes internacionales y
+puertos**, y el trámite debe hacerse **antes de registrar el equipaje**. El **UVT 2026 = COP
+52.374**, que es lo que fija el tope máximo de devolución.
+
+**México:** la **Miscelánea Fiscal 2026 (regla 4.6.4)** exige que el turista **se presente ante el
+concesionario con la factura y la mercancía**; salida **aérea o marítima**; el reintegro se paga
+**en pesos mexicanos**. El concesionario es, de nuevo, **un operador autorizado**.
+
+**Oferta abierta medida en LATAM: CERO repositorios.** Cuatro países con régimen —uno recién
+digitalizado y otro en diseño— y **ni una línea de código abierto**. ⚠️ **Hueco declarado:** Chile,
+Perú y Uruguay no se investigaron en esta pasada.
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -6197,3 +6386,53 @@ autor del concepto en el vertical abierto.
 - **No citar las magnitudes como referencia.** Los ~3.000 M USD de *resort fees* y el «menos del
   6 % de los hoteles» son **secundarios y no auditados**; sirven para justificar **medir el embudo
   del cliente**, no para dimensionar un negocio.
+
+### Añadido 2026-12-03 (pasada 31) — tamaño del mercado del plano y posicionamiento Globant
+
+#### Dimensionamiento, con la cautela que corresponde
+
+| Magnitud | Cifra | Calidad de la fuente |
+| --- | --- | --- |
+| Procesamiento de reintegros tax-free, mundial | **~US$3.400 M (2024)** | ⚠️ **Una sola cifra, de un sitio agregador, y es de 2024 — no de 2026.** Publicar como orden de magnitud, nunca como dato de mercado actual |
+| Cuota de Global Blue | **70 %** | ⚠️ **Afirmación de la propia empresa en su sitio**, no medición independiente |
+| Propiedad de Global Blue | Parte de **Shift4 Payments Group** desde **2025** | Fuente propia de la empresa |
+| Planet (antes Premier Tax Free) | Respaldada por **Advent International**, **64 mercados** | Agregador |
+| Neto que recibe el viajero | **~12-14 %** sobre un IVA del 20 % (EMEA) · **5-8 %** sobre un IVA del 10 % (Corea) | ⚠️ **La cifra europea viene de un blog de baja autoridad y es UN ejemplo, no una media.** La coreana, de guías de viaje |
+
+**Y el dato que vale más que todos los anteriores, porque está confirmado en código:** **la ley
+japonesa no regula la comisión de reintegro.** El derecho lo crea el Estado; **el precio de
+ejercerlo lo pone el operador, sin tope legal.** Ahí está el margen de todo el sector.
+
+**Regla heredada que se vuelve a aplicar:** los porcentajes de este plano son de blogs de
+proveedores y consultoras, ninguno auditado. Igual que en los planos de retail, **sirven para
+justificar que se MIDA el caso del cliente, no para citarse como referencia.** Si un encargo
+necesita el número, se mide sobre los tickets del propio cliente.
+
+#### Posicionamiento Globant en el plano
+
+**El encargo vendible hoy no es «hacer un tax-free»: es el tramo anterior al sello.** La validación
+aduanera está cerrada en todas las jurisdicciones medidas (ver la quinta puerta en `agents/top.md`),
+así que ofrecer el circuito completo es prometer lo que no se puede entregar. Lo que sí se entrega:
+
+1. **Motor de elegibilidad en el punto de venta** sobre `akiba-labs/japan-tax-free-refund` (MIT):
+   agrupación por `(tienda, fecha)`, mínimo por jurisdicción, vencimiento por línea y la regla
+   todo-o-nada por ticket. Es el único componente del plano con licencia utilizable y tests.
+2. **Remediación EMEA con fecha encima**: cuatro países cambiaron o cambian en 2026 (NL 01-01,
+   CZ 04-01, IT 07-01, ES ya electrónico) y **no existe código abierto para ninguno**. Es venta de
+   adecuación, no de innovación, y el calendario la empuja.
+3. **Japón, ventana de cinco semanas**: el régimen cambió el 2026-11-01 y **los modelos de lenguaje
+   responden con el régimen viejo** — el propio repo MIT del plano existe para corregir eso. Un
+   comercio o un OTA con asistente conversacional está dando hoy información caducada a sus
+   clientes. Diagnóstico rápido, valor inmediato, riesgo reputacional concreto.
+4. **Brasil, posicionamiento anticipado**: el esquema se está diseñando ahora sobre nota electrónica
+   pública y elegibilidad por calificación Sintonia. Es el único sitio donde se puede llegar
+   **antes** de que el operador se instale.
+5. **El adelanto del reintegro como producto financiero**: `Cyb3rlinx/reclaim` identifica el negocio
+   correcto (el dinero del viajero está bloqueado hasta la salida) con la arquitectura correcta
+   (activo con vencimiento) y **sin licencia**. *Leer el diseño, no importar el código* — ver el
+   patrón correspondiente en `compose/patterns.md`.
+
+**Lo que NO hay que vender:** integración con Global Blue o Planet como si fuera un conector
+abierto; «reintegro sin colas en el aeropuerto» (lo promete `codesleeps/tax_free` y **ninguna
+jurisdicción medida lo permite**: todas exigen validación física de exportación); y cualquier cosa
+que dependa de generar el mensaje de confirmación aduanera.

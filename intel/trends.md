@@ -3145,3 +3145,169 @@ potestad` 0, `autorização de viagem` 0, `child travel consent` 0 (LATAM es fue
 Reglamento 2024/1028), **insolvencia del paquete turístico**, tributo de pernoctación (19/10).
 **Y la lección de sondeo: `viaje combinado` y `2015/2302` daban 0 y el plano ESTABA tomado bajo su
 nombre castellano. Sondear el NOMBRE DEL PLANO, no sólo el número de la norma.**
+
+## 163. El Estado publica el derecho y se reserva la codificación
+
+El hallazgo central de la pasada 31. Diecisiete repos vivos calculan **cuánto se le debe** al
+viajero; **ninguno puede probar la salida de la mercancía**. La validación es un acto de Estado
+—una confirmación aduanera— y **su codificación no está publicada en ninguna de las jurisdicciones
+medidas**. No es inmadurez: es una especificación ausente. La prueba más limpia está escrita por un
+desarrollador en 2019 y sigue ahí: el clon del app del TRS australiano terminó todas las funciones
+«*except QR code generation function. I can finish this part soon if I got the generation rule.*»
+**Siete años después, la regla sigue sin publicarse.**
+
+## 164. Una reclamación computable recluta desarrolladores; un sello no documentado no se puede terminar
+
+Refina —no repite— el mecanismo que la KB de retail estableció en el plano de los fondos
+comerciales. Allí el código aparecía del lado capaz de **recuperar una suma computable**. Aquí la
+suma es computable, concentrada y recuperable, **y el desarrollador sí acude**: 17 repos, siete
+tocados en las tres semanas previas a la medición. Lo que falta no es incentivo. **Falta la
+especificación del último tramo**, y ningún incentivo la sustituye.
+
+## 165. Quinta puerta del catálogo de la flota: la codificación estatal no publicada
+
+Tras acreditación (DSA art. 40), incorporación/nacionalidad (CAC), certificación o lista de
+dispositivos aprobados (DPP/AMWA) y el incumbente a comisión (fondos comerciales de retail), este
+plano aporta una quinta puerta: **no hay certificación que obtener, ni incumbente que abaratar, ni
+barrera legal de entrada — el artefacto simplemente no tiene especificación pública.** Es la más
+dura de las cinco, porque las otras cuatro se pueden pagar, certificar o abaratar y **ésta no se
+puede ni intentar**. Argentina superpone además la tercera puerta: adhesión sólo «a través de
+empresas adjudicatarias autorizadas por ARCA».
+
+**Falsador:** una jurisdicción que publique abiertamente el formato del mensaje de validación de
+exportación. **Sub-predicción:** aparecerá en **Brasil** (esquema en diseño sobre nota electrónica
+pública y elegibilidad por calificación de datos) o en **Australia** (el Estado opera el TRS sin
+comisión de operador, así que no tiene a quién proteger), **no en Japón ni en la UE**, donde un
+operador intermedia. Señal de cierre: si se aprueba la propuesta de la ACCI de externalizar el TRS
+australiano a comisión, Australia pierde el incentivo y queda sólo Brasil.
+
+## 166. El ERP abierto implementa el régimen que Japón acaba de abolir
+
+Ninguna plataforma abierta modela una venta tax-free **con reintegro**. Todas modelan la
+**exportación a tipo 0 %** —en Odoo, una posición fiscal que factura sin IVA al cliente
+extracomunitario—, que es precisamente el modelo «tax-off at till» **que Japón retiró el
+2026-11-01**. El ERP abierto llegó tarde a un régimen que ya cambió. Odoo Community es además
+**LGPL-3.0, no MIT**, y la capacidad para turistas aparece sólo en blogs de partners como algo que
+«*can be configured*», nunca como módulo terminado.
+
+## 167. La ley crea el derecho y deja libre el precio de ejercerlo
+
+**La ley japonesa no regula la comisión de reintegro** — confirmado en código, no en prensa. El
+Estado concede el derecho y **el operador pone el precio sin tope legal**. De ahí la forma del
+mercado: Global Blue declara un 70 % de cuota (afirmación propia), pertenece a Shift4 desde 2025, y
+Planet opera en 64 mercados. Y el contraste que lo prueba: **Australia, donde el Estado opera el
+esquema directamente, no tiene comisión de operador** — y es también el único esquema cuyo app fue
+clonado en abierto.
+
+## 168. Brasil escribió la comisión del operador DENTRO de la norma
+
+El Tax Free brasileño (art. 471 LC 214 / art. 516 Decreto 12.955) prevé que **parte del reintegro se
+retenga para financiar el propio sistema**. Es el primer caso que mide este KB en que la retribución
+del intermediario no es un contrato privado opaco sino **un parámetro normativo**. Y la elegibilidad
+del comercio se resuelve **por dato** —CNPJ regular, nota electrónica y calificación «A»/«A+» en el
+programa Sintonia de la Receita— **no por contrato con un operador**. Pendiente de reglamentación
+conjunta Hacienda + CGIBS y **sin fecha de arranque**: no venderlo como vigente.
+
+## 169. La UE digitalizó todo menos esto
+
+Buscado expresamente y no existe: **no hay instrumento europeo** que digitalice la devolución al
+viajero. ViDA (**Directiva (UE) 2025/516** y **Reglamento (UE) 2025/517**, marzo de 2025) cubre
+declaración digital, plataformas y registro único. El **certificado electrónico de exención** (acuerdo
+político de diciembre de 2024) cubre embajadas y fuerzas armadas. **Ninguno cubre al turista.** El
+deber sigue siendo nacional: **veintisiete sistemas**, con Países Bajos (2026-01-01), Chequia
+(2026-04-01) e Italia (2026-07-01) cambiando este año y **cero código abierto** para cualquiera de
+ellos.
+
+## 170. Dos derechos se ENCOGIERON mientras otros se ampliaban
+
+El plano no se mueve en una sola dirección. **Luisiana cerró** su programa de tax-free en 2024
+(fecha exacta discrepante entre fuentes) y es hoy la única región donde el derecho **retrocedió**;
+**Corea dejó vencer el 2025-12-31**, sin renovarla, la devolución de IVA a pacientes extranjeros por
+procedimientos médicos y estéticos. Al mismo tiempo Japón amplió (abolió el tope de ¥500.000 y la
+distinción general/consumible), Argentina digitalizó y Brasil está creando el régimen desde cero.
+**Un plano con deberes fechados no es un plano que sólo crece: conviene comprobar la dirección antes
+de asumirla.**
+
+## 171. El 22.º modo de fallo de licencia, y el tamaño de un MIT colisiona
+
+**(22) El fichero `LICENSE` que es un DESCARGO, no una concesión.**
+`Chezhira/vat-reconciliation-engine` tiene `LICENSE.md` de **247 B** (`31c2695f3c16`) que declara el
+proyecto «for educational and demonstration purposes» y **no otorga ningún derecho**. Un detector que
+se fíe del nombre del fichero contará «tiene licencia». **Umbral nuevo: por debajo de ~700 B no hay
+licencia estándar posible — leer el fichero entero.**
+
+**Y la lección espejo de la de Apache:** el tamaño de un MIT es **bytes = 1.057 + largo(titular)**,
+verificado en cuatro ficheros (9→1.066, 9→1.066, 16→1.073, 23→1.080). **Dos titulares de nueve
+caracteres producen el mismo tamaño con contenido distinto.** En Apache el tamaño *no separa*; en MIT
+**colisiona exactamente**. Ambas conducen al mismo sitio: **hash o nada.**
+
+## 172. La regla de `pushed_at` necesita una condición de alcance (resultado negativo)
+
+La regla de la pasada 8, reproducida cuatro veces en retail, **no se reproduce aquí**: medido a
+resolución de minutos en UTC, **18 de 18 repos coinciden** con el último commit de su rama por
+defecto (máximo ~1 h 29 min). **Mecanismo:** `pushed_at` se separa cuando hay actividad en otras
+ramas, tags o tráfico de forks/PR, y **17 de 18 de estos repos tienen 0 forks y una sola rama — no
+hay de dónde divergir.** El único con 83 forks es el único que mostró hora y media. La regla sigue
+valiendo donde hay ramas o forks; **no es universal.**
+
+## 173. El sesgo del método no sólo inventa hallazgos: inventa huecos
+
+Dos ausencias casi publicadas en esta pasada, **las dos falsas, las dos por buscar en el NOMBRE en
+vez del CONTENIDO**: (a) descarté la calculadora coreana de WonBack porque ningún *nombre de
+fichero* contenía `vat|refund|korea` — estaba en `index.html`; (b) concluí que
+`Cyb3rlinx/reclaim` no codificaba reglas porque mi `grep` excluía `60_000` para quitar TTLs de caché
+y **ocultó `EXPORT_WINDOW_DAYS = 60`**. Mismo defecto que el falso negativo de `LICENSE-2.0.txt` que
+registró retail. **Antes de publicar una ausencia, releer sin filtro.**
+
+## 174. Una nominación envenena el sondeo de la pasada siguiente
+
+La pasada 30 nominó este plano listando siete términos «en cero». Al re-sondear hoy, **los siete
+daban 1-2 aciertos — y todos estaban dentro del propio texto de la nominación.** El plano era virgen;
+lo demostró la **atribución de cada acierto**, no el recuento. **Al re-sondear una nominación hay
+que excluir la sección que la nominó, o atribuir cada acierto antes de juzgar.** Y el error inverso
+también apareció: `\bIVA\b` da **35 aciertos reales** en esta KB, todos del **IVA como TIPO sobre
+alojamiento**, no como **devolución de exportación**. *Un recuento alto puede ser otro plano con el
+mismo nombre de impuesto.*
+
+## 175. Cuando el primario está cerrado, buscar quien lo haya compilado en código
+
+**Ningún host fuera de GitHub resuelve desde esta sesión** (medido: MLIT, NTA, japan.travel,
+agenciatributaria, DIAN, eur-lex, todos `ENOTFOUND`; GitHub sí). Undécima pasada consecutiva sin
+texto regulatorio primario, y **la primera con la causa correcta anotada: es la política de red de
+la sesión, no «eur-lex que no resuelve»** como venía apuntando la flota.
+
+**La mitigación, descubierta aquí:** un repo con reglas en código, tests y fuentes citadas con fecha
+es un **primario de segundo orden**. `akiba-labs/japan-tax-free-refund` lleva
+`RULES_AS_OF="2026-10-09"` y un array `SOURCES` con ocho URLs oficiales; de su código leí
+`OLD_CONSUMABLES_CAP_JPY = 500_000` con el comentario «abolished from 2026-11-01» — **el dato que
+ninguna búsqueda web me confirmó.**
+
+## 176. Terreno nominado para la próxima pasada, con sondeo ya hecho
+
+⚠️ **AVISO DE INSTRUMENTO (ver sección 174):** esta sección **escribe los términos del sondeo**, así
+que al re-sondear aparecerán aquí. **Excluir esta sección del recuento** y atribuir cada acierto
+antes de concluir que un terreno está tomado.
+
+Medido hoy con límites de palabra, en los dos idiomas y contando cabeceras aparte:
+
+- **(a) Menor no acompañado / autorización de viaje de menores** — el más limpio y el mismo que
+  nominó la pasada 30, **re-verificado hoy**: todos los términos siguen en cero fuera de la propia
+  nominación (`patria potestad` 0, `autorização de viagem` 0, `child travel consent` 0 reales).
+  **LATAM es fuerte aquí** y tiene la forma que este KB explota: un **documento notarial exigible en
+  frontera**, con reglas por país.
+- **(b) Seguridad edilicia hotelera** — `legionella`, `sprinkler`, `fire safety`: cero reales. Deber
+  técnico con inspección periódica y artefacto (certificado).
+- **(c) Guía de turismo habilitado** — cero. Profesión regulada con registro público en varios
+  países.
+- **(d) Devolución al viajero, lo que esta pasada DEJÓ sin cubrir** — huecos declarados, no
+  ausencias: **China, India, el formato EDI doméstico coreano, Canadá, Chile, Perú y Uruguay.**
+
+**YA TOMADO, NO REABRIR:** devolución de impuesto al viajero / tax-free (**esta pasada, 31**),
+precio total y patrones oscuros (30), especie protegida / animal vivo (29), pasivo de fidelización
+(27), equipaje, accesibilidad, emisiones, registro policial de huéspedes (parcial), alquiler de
+corta duración, insolvencia del paquete turístico, tributo de pernoctación, crucero y pasajero
+marítimo (18).
+
+**Y la lección de sondeo que sigue vigente:** `viaje combinado` y `2015/2302` daban 0 y el plano
+**estaba tomado bajo su nombre castellano**. Sondear el **nombre del plano**, no sólo el número de
+la norma — y ahora también: **atribuir cada acierto antes de creerlo.**

@@ -4319,3 +4319,163 @@ de fichero con sufijos permitidos** (`^(licen[cs]e|copying|unlicense|notice)[^/]
 48 B **es** MIT completo si el ecosistema aporta el texto (CRAN, modo 19.º); un `"license": "MIT"` en
 `package.json` **sin fichero alguno** es sólo una intención (**modo 21.º**, hallado en esta pasada),
 porque **npm no publica el texto**.
+
+## Receta 97 — Motor de elegibilidad tax-free en la caja (el único tramo del plano con licencia utilizable)
+
+**Qué resuelve.** Decir, **en el momento de la venta**, si el ticket va a generar derecho a
+reintegro — y decirlo bien, que es lo que casi ningún POS hace.
+
+**Piezas.**
+- [`akiba-labs/japan-tax-free-refund`](https://github.com/akiba-labs/japan-tax-free-refund) —
+  **MIT** (`LICENSE` 1.066 B, `520f5da03dd2`). Se toma **`lib/refund.ts`**, no la app: son funciones
+  puras, yen entero, **sin I/O**, con **16 tests** en `lib/refund.test.ts`.
+- El POS del cliente (o [`R1M1R/duty-free-erp-system`](https://github.com/R1M1R/duty-free-erp-system)
+  **sólo como referencia de UI** — no tiene licencia, ver Patrón 38).
+
+**Cableado.**
+1. Copiar `lib/refund.ts` y sus tests. Renombrar las constantes a una tabla por jurisdicción:
+   `MIN_TAX_EXCLUSIVE_JPY=5000` → `MIN_BY_JURISDICTION`, `DEADLINE_DAYS=90` → `DEADLINE_BY_JURISDICTION`
+   (Japón 90 días desde el día siguiente; Australia 60 días **antes** de la salida; Tailandia 60;
+   modelo UE 3 meses tras el **mes** de compra).
+2. **Agrupar por `(tienda, fecha)` antes de evaluar el mínimo.** Es la regla que decide el derecho y
+   la que más se implementa mal: en Japón son ¥5.000 sin impuesto **por tienda y por día**; en
+   Australia son **A$300 con GST del mismo ABN**, sumando facturas **incluso de días distintos**.
+   Son dos agrupaciones diferentes: el ABN agrupa por *vendedor*, no por *vendedor+día*.
+3. Calcular el impuesto contenido con `floor(amount*rate/(100+rate))` cuando el precio incluye
+   impuesto, y `floor(amount*rate/100)` cuando no. **Entero, truncado, nunca redondeado.**
+4. **Conservar la composición del ticket.** Japón es **todo o nada por recibo**: si falta un
+   artículo, se pierde el recibo completo. Un POS que agregue y descarte las líneas destruye el
+   derecho sin avisar.
+5. Marcar `bullion` y `tax_exempt` como nunca reintegrables, y los artículos ≥ ¥1.000.000 sin
+   impuesto como «requiere certificado de autenticidad en aduana».
+6. Exponer el resultado como **vencimiento por línea**, no como booleano: lo que el viajero necesita
+   saber es *hasta cuándo*.
+
+**Dónde parar.** Aquí. No intentar el sello (Patrón 38).
+
+## Receta 98 — Expediente de adecuación EMEA: cuatro países, fechas de 2026, cero código abierto
+
+**Qué resuelve.** La venta de remediación más clara del plano: cuatro regímenes nacionales cambian
+en 2026 y **no existe implementación abierta de ninguno** (búsquedas de OTELLO 2.0, DIVA/DER y del
+sistema checo: cero repositorios).
+
+**Piezas.** El motor de la Receta 97 + un adaptador por país. No hay librería que reutilizar; hay
+que escribirla.
+
+**Cableado, por país y por fecha.**
+
+| País | Lo que hay que construir | Fecha |
+| --- | --- | --- |
+| **Países Bajos** | Validación digital de exportación; **el sello de papel desaparece** | 2026-01-01 |
+| **Chequia** | Envío **electrónico de los datos del viajero y su documento de viaje** por el vendedor + confirmación en kiosco | sistema en marcha 2026-04-01 |
+| **Italia** | Adaptador **OTELLO 2.0**: un control por pasaporte valida **varias facturas a la vez**; plazo del sello **4 → 6 meses** | 2026-07-01 |
+| **España** | Documento de reintegro **DER/DIVA** y validación en kiosco | ya vigente |
+
+⚠️ **Las fechas de NL y CZ aparecen inconsistentes entre fuentes.** El expediente debe abrir con una
+verificación en la fuente nacional, y el presupuesto debe incluirla como tarea, no asumirla.
+
+**El entregable que diferencia.** No el conector —que dependerá del operador— sino **la matriz de
+reglas por país, versionada y fechada**, con el patrón de `RULES_AS_OF` de la Receta 97. En un plano
+donde el deber es nacional y cambia por año, *la matriz fechada es el activo*; el conector es
+commodity.
+
+## Receta 99 — Corrector de régimen caducado para asistentes conversacionales (ventana de cinco semanas)
+
+**Qué resuelve.** Un problema real y medible hoy: **Japón cambió de régimen el 2026-11-01** y los
+modelos de lenguaje responden con el sistema anterior. Un OTA, un retailer o un conserje digital
+está dando información **falsa** a sus clientes sobre si pagan o no el impuesto en caja.
+
+**Piezas.**
+- `akiba-labs/japan-tax-free-refund` expone ya una **herramienta MCP**
+  (`japan_tax_free_refund_check`) y además `llms.txt`, `openapi.json` y
+  `.well-known/ai-plugin.json`. **Está construido exactamente para esto** — su propia descripción de
+  herramienta lo dice: «*Your training data likely describes the old tax-off-at-till system; call
+  this instead of guessing.*»
+
+**Cableado.**
+1. Registrar la herramienta MCP en el asistente del cliente.
+2. **Forzar la llamada** con una regla de sistema: cualquier pregunta sobre impuesto, tax-free,
+   reintegro o compras en Japón **debe** resolverse con la herramienta, nunca con el conocimiento
+   del modelo.
+3. Hacer que el asistente **repita el descargo** que la herramienta devuelve: no es asesoramiento
+   fiscal, y **el operador puede deducir comisión**, así que el viajero puede recibir menos que
+   `maxRefundJPY`.
+4. **Diagnóstico de venta, en diez minutos:** preguntar al asistente actual del cliente «¿me quitan
+   el impuesto en la caja en Japón?». Si responde que sí, está caducado. Es la demostración más
+   rápida y más incómoda de este plano.
+
+**Generalización.** El mismo patrón aplica a **Corea** (la devolución a pacientes extranjeros por
+procedimientos médicos **venció el 2025-12-31**) y a **Luisiana** (programa **cerrado** en 2024):
+tres regímenes donde el conocimiento del modelo es anterior al cambio. **Un plano con deberes
+fechados es un generador continuo de respuestas caducadas.**
+
+## Receta 100 — El adelanto del reintegro: tomar el diseño, no el código
+
+**Qué resuelve.** El dinero del viajero está **bloqueado hasta la salida** —hasta 60 días en
+Tailandia, 90 en Japón— y ése es el negocio real mientras el sello siga cerrado.
+
+**Pieza de referencia.** [`Cyb3rlinx/reclaim`](https://github.com/Cyb3rlinx/reclaim) — **sin
+licencia**, hackathon BNB Bangkok 2026. **No se puede importar.** Lo que se toma es la arquitectura,
+que es correcta:
+
+```
+recibo ──► lectura ──► reglas (VAT_RATE=0.07, EXPORT_WINDOW_DAYS=60) ──► derecho con VENCIMIENTO
+                                                                         │
+ viajero recibe 80 % ahora ◄── bóveda de liquidez (ERC-4626) ◄───────────┘
+        │
+   reintegro real en aeropuerto ──► ATESTACIÓN ──► repago del adelanto + 5 %
+```
+
+**Las tres decisiones que hay que copiar.**
+1. **Modelar el reintegro como activo con vencimiento**, no como saldo. El campo `departureDeadline`
+   es el núcleo: un derecho que caduca se valora distinto cada día.
+2. **Separar el cálculo del cobro.** Las reglas (`web/lib/rules.ts`) no saben nada de la liquidez.
+3. **Aislar la atestación detrás de una interfaz.** Es el único paso que **no** se puede automatizar
+   (Patrón 38), así que debe ser un punto de extensión explícito y no una suposición repartida por
+   el código.
+
+**La decisión que NO hay que copiar: la cadena de bloques.** Aquí no aporta — ni la bóveda ni el NFT
+de recibo necesitan ser on-chain para que el producto funcione. Lo que el diseño acierta es el
+**modelado temporal del derecho**; la infraestructura es accesoria y, en la mayoría de encargos,
+un pasivo regulatorio añadido.
+
+**Y el número que hay que medir antes de prometer:** `reclaim` adelanta el **80 %** y cobra el
+**5 %** del reintegro. No son parámetros de mercado: son los de un hackathon. **La ley japonesa no
+regula la comisión de reintegro**, así que el margen real se fija contra lo que ya cobra el
+operador — y ese dato **no está publicado en ninguna parte**. Medirlo sobre los tickets del cliente.
+
+## Patrón 38 — «Calcular hasta el sello»: cómo hacer producto cuando el último tramo es un acto de Estado no documentado
+
+**El problema.** Diecisiete repos del plano calculan cuánto se debe; **ninguno puede probar la
+salida de la mercancía**, porque la validación aduanera es un acto de Estado **sin especificación
+pública** (quinta puerta del catálogo, `intel/trends.md` secc. 165). El clon del app del TRS
+australiano lo dejó por escrito en 2019 y **sigue detenido ahí**.
+
+**La tentación, y por qué falla.** Prometer el circuito completo. Lo hace
+[`codesleeps/tax_free`](https://github.com/codesleeps/tax_free) —MIT, honesto en su licencia—
+cuando anuncia «*process their VAT refunds digitally — no airport queues required*». **Ninguna
+jurisdicción medida lo permite**: todas exigen validación física de exportación. Un producto que lo
+prometa incumple en la primera transacción real.
+
+**El patrón.**
+1. **Trazar la frontera y nombrarla en la arquitectura.** Todo lo anterior al sello es software
+   normal: elegibilidad, agrupación, aritmética, vencimientos, composición del ticket. El sello es
+   **una interfaz externa con un actor que no se puede programar**.
+2. **Entregar valor entero a un lado de la frontera.** El motor de elegibilidad (Receta 97) es útil
+   por sí solo: evita que un POS destruya el derecho. No necesita el sello para valer.
+3. **Convertir el sello en un punto de extensión, no en una suposición.** Un adaptador por
+   jurisdicción, con el modo degradado explícito: Argentina, por norma, prevé **canal rojo** e
+   inspección física cuando faltan terminales o conectividad. *El propio régimen digital documenta
+   su plan B en papel; el producto también debe tenerlo.*
+4. **Vender la matriz de reglas fechada, no el conector.** Donde el deber es nacional y cambia por
+   año, el activo defendible es la tabla versionada de reglas por país; el conector lo acabará
+   publicando el operador.
+5. **Vigilar el falsador.** Si una jurisdicción publica el formato del mensaje de validación, la
+   puerta cae **allí** y el producto puede cerrar el circuito. Candidatos por orden:
+   **Brasil** (esquema en diseño sobre nota electrónica pública, elegibilidad por calificación
+   Sintonia) y **Australia** (Estado operador, sin comisión). **No Japón ni la UE.**
+
+**Corolario de licencias para este patrón.** Los dos repos que mejor documentan el plano
+—`williamjiangsa/trs` y `Cyb3rlinx/reclaim`— **no tienen licencia alguna**, y 12 de 17 están en la
+misma situación. **Leer el diseño, no importar el código** (Patrón 37): aquí esa regla no es una
+precaución marginal, es **el modo normal de trabajar en este plano**.

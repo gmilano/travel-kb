@@ -1552,3 +1552,55 @@ que puede registrar el primer precio en el momento en que lo mostró.** Ahí est
   reservas, inventario y CRM: **404 en `ls-remote`**. No existe.
 - **OpenTravel / HTNG / NDC**: no se comprobó si el formato de cable distingue cargo obligatorio de
   impuesto. *Hueco declarado* — y es la pregunta más valiosa que queda abierta en el plano.
+
+## Plano de la devolución al viajero — el ERP abierto implementa el régimen que Japón acaba de ABOLIR (2026-12-03, pasada 31)
+
+### El hallazgo de la capa de plataforma
+
+Ninguna plataforma abierta modela una **venta tax-free con reintegro**. Lo que modelan todas, y
+modelan bien, es la **exportación a tipo 0 %**: en Odoo, una *posición fiscal* que mapea al cliente
+extracomunitario a un impuesto del 0 % y le factura sin IVA.
+
+**Y eso es exactamente el régimen que acaba de retirarse.** El sistema japonés anterior al
+2026-11-01 era «tax-off at till»: la tienda no cobraba el impuesto. Desde el 2026-11-01 el viajero
+**paga el precio con impuesto incluido** y lo recupera *después* de que aduana confirme la salida.
+El modelo del ERP abierto —quitar el impuesto en la caja— es el modelo **viejo**.
+
+| Plataforma | Licencia | Qué modela hoy | Qué le falta para este plano |
+| --- | --- | --- | --- |
+| **Odoo** (Community) | **LGPL-3.0** (no MIT) | Posiciones fiscales que aplican 0 % de exportación automáticamente a clientes fuera de la UE. Blogs de partners para EAU describen que el POS «**can be configured** to flag qualifying tourist transactions» y listan un código de régimen «*tax refunds to tourists scheme*» | **No existe módulo terminado.** Ninguna fuente encontrada muestra captura de pasaporte, documento de reintegro, ni registro de la validación aduanera. Es configuración y desarrollo a medida, no funcionalidad |
+| **ERPNext / Frappe** | GPL-3.0 | Facturas conformes a IVA. Una propuesta del foro Frappe sugiere **marcar la Sales Invoice para categorizar la venta como venta a turista** | La propuesta es de la era 2019 y **no consta implementada**. Declarado como hueco de mi cobertura, no como ausencia probada en el producto |
+| [`R1M1R/duty-free-erp-system`](https://github.com/R1M1R/duty-free-erp-system) | **NINGUNA** | **Lo único que sí captura pasaporte y vuelo en la caja**, con multidivisa USD/KGS/EUR y «customs compliance» | Persiste en `localStorage`/`sessionStorage`. Es una demo de front-end, sin API ni backend |
+| [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | **Apache-2.0** (11.358 B, `cfc7749b96f6`) | PMS hotelero completo, 121★/83 forks, empujado hoy | Fuera del plano: el alojamiento **no** genera derecho a reintegro de exportación (es consumo en destino) |
+
+### Por qué el hueco es estructural y no un retraso
+
+Tres razones medidas, no inferidas:
+
+1. **El dato del plano es el más sensible de la relación comercio–operador.** El documento de
+   reintegro, la comisión del operador y la tasa de conversión no se publican en ninguna parte.
+2. **La validación es un acto de Estado sin especificación pública** (ver `agents/top.md`, pasada
+   31): no hay esquema que un módulo pudiera implementar aunque quisiera.
+3. **El operador ya ocupa el hueco y cobra por ocuparlo.** Global Blue declara en su propio sitio
+   una cuota de mercado del **70 %** —*afirmación de la propia empresa, no cifra independiente*— y
+   desde 2025 forma parte de **Shift4 Payments Group**. Planet (antes Premier Tax Free), respaldada
+   por Advent International, declara operar en **64 mercados**. Un módulo abierto tendría que
+   hablar con su API cerrada para cerrar el circuito.
+
+### El puente que sí se puede construir hoy, y es pequeño
+
+El tramo abierto empieza y acaba **antes** de aduana. Lo que un vertical puede hacer sin pedir
+permiso a nadie:
+
+- **Elegibilidad en la caja**: tomar `akiba-labs/japan-tax-free-refund` (MIT) como librería de
+  reglas y evaluar, en el momento de la venta, si el ticket alcanzará el mínimo por tienda y día.
+- **Agrupación por (tienda, fecha)**: es la regla que decide el derecho en Japón (¥5.000 sin
+  impuesto) y en Australia (A$300 con GST, **mismo ABN**, sumando varias facturas incluso de días
+  distintos). Un ERP que no agrupe así calcula mal el derecho.
+- **El reloj**: 90 días en Japón, 60 días antes de la salida en Australia, 60 días en Tailandia,
+  3 meses tras el mes de compra en el modelo general de la UE. **Es un vencimiento por línea**, y
+  es exactamente lo que `Cyb3rlinx/reclaim` modela on-chain como `departureDeadline`.
+- **La regla todo-o-nada por ticket**: si falta un solo artículo de un recibo, *nada* de ese recibo
+  se reintegra (Japón). Un POS que no conserve la composición del ticket destruye el derecho.
+
+Lo que **no** se puede construir: el sello. Ahí se detiene todo el software abierto del plano.

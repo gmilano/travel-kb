@@ -12,6 +12,52 @@ updated: 2026-12-03
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-03 — trigesimoprimera pasada (plano de la devolución al viajero: diecisiete agentes calculan la deuda, cero pueden probar la salida)
+
+**Censo cerrado del plano, medido hoy:** **17 repos vivos** (`ls-remote`, 17/17), **cero muertos**,
+3 controles negativos correctamente muertos (`globalblue/taxfree-sdk`, `planetpayment/otello-client`,
+`arca-gov-ar/tax-free-digital`). **Estrellas: máximo 11**, y ese máximo es un centro comercial
+duty-free chino que no pertenece al plano; entre las herramientas de reintegro al viajero el máximo
+real es **2★**. **12 de 17 sin ningún fichero de licencia en la raíz**, 4 MIT leídos byte a byte,
+**cero copyleft y cero licencia condicionada a plataforma** en todo el plano.
+
+**Primera pasada en varios ciclos sin un solo slug fantasma:** todos los repos nombrados por las
+búsquedas existían. Se anota como resultado, no como rutina.
+
+**Lo nuevo de las tres semanas previas, con fecha de push:**
+`rh9ak9dnj-svg/rh9ak9dnj-svg.github.io` (2026-12-03T14:42Z — **empujado cuatro minutos después de
+que empezara esta pasada**), `Wyulng/shelfcheck` (2026-11-30), `codesleeps/tax_free` (2026-11-27),
+`Cyb3rlinx/reclaim` (2026-11-26), `akiba-labs/japan-tax-free-refund` (2026-11-26),
+`Priyaa286/Zen` (2026-11-14), `api-evangelist/wevat` (2026-11-01). **Siete repos tocados en las tres
+semanas anteriores a la medición y ninguno pasó de 1★.** El plano recluta desarrolladores y no
+recluta usuarios — mismo patrón que midió el plano del precio total la pasada 30.
+
+**El agente de la semana, y es el mejor artefacto que ha dado este plano:**
+[`akiba-labs/japan-tax-free-refund`](https://github.com/akiba-labs/japan-tax-free-refund), **MIT**
+(1.066 B, `520f5da03dd2`), 0★, commit 2026-11-26. Construido **para el cambio del 2026-11-01**, con
+las reglas en funciones puras y 16 tests, `RULES_AS_OF="2026-10-09"`, y expuesto como **herramienta
+MCP** (`japan_tax_free_refund_check`) además de `llms.txt`, `openapi.json` y
+`.well-known/ai-plugin.json`. Su propia descripción de la herramienta dice por qué existe: *«Your
+training data likely describes the old tax-off-at-till system; call this instead of guessing.»*
+**Un agente publicado explícitamente para corregir el conocimiento caducado de los modelos sobre un
+régimen que cambió hace cinco semanas.**
+
+**Lo que NO existe, enumerado para que la próxima pasada no lo vuelva a buscar:** ni un agente que
+produzca o valide el **mensaje de confirmación aduanera** en ninguna jurisdicción; ni una
+implementación abierta de **OTELLO 2.0** (Italia), **DIVA/DER** (España) ni del sistema checo del
+§ 84 (las tres búsquedas en GitHub devolvieron **cero resultados**); ni un cliente abierto de la API
+de Global Blue o Planet; ni un módulo de Odoo o ERPNext que capture pasaporte y registre la
+validación de exportación. **La regla de generación del QR del TRS australiano sigue sin publicarse
+siete años después de que un desarrollador la pidiera por escrito** en el README de
+[`williamjiangsa/trs`](https://github.com/williamjiangsa/trs).
+
+**Dirección del plano:** el único movimiento real de la semana está del lado del **adelanto
+financiero**, no de la tramitación. [`Cyb3rlinx/reclaim`](https://github.com/Cyb3rlinx/reclaim)
+(sin licencia, hackathon BNB Bangkok 2026) monetiza el **valor temporal** del reintegro bloqueado:
+adelanta el 80 % en stablecoins y cobra el 5 %. No resuelve el sello —necesita un «oracle» para
+suplirlo— pero identifica correctamente dónde está el dinero mientras el sello siga cerrado.
+
+
 ## 2026-12-03 — trigésima pasada (plano del precio total: trece agentes, trece a cero estrellas, once sin licencia alguna — y el único deber del KB que retrocedió en 2026)
 
 **Censo cerrado del plano, medido hoy:** 13 agentes vivos (`ls-remote`), **13 a 0★**, **11 sin
