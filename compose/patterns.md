@@ -4192,3 +4192,130 @@ relación). La flota tenía cuatro anclas de Apache y ninguna de GPL; ahora tien
 4. Si el slug canónico contiene `-archive`, el paquete está **retirado del mantenimiento**: dato de primera línea, no nota al pie.
 5. Antes de escribir «sin licencia», **leer el manifiesto de empaquetado**: `DESCRIPTION` (R), `pyproject.toml`/`setup.cfg` (Python), `package.json` (Node), `*.csproj` (.NET). Cuatro repos de este plano llevan un `LICENSE` de 48–82 B con sólo `YEAR` y `COPYRIGHT HOLDER`, GitHub los marca **NOASSERTION**, y son **MIT completo** vía `License: MIT + file LICENSE`.
 6. Y al revés: si la licencia es **Creative Commons** sobre un árbol de código, eso es un hallazgo y no una licencia permisiva de software — aunque el README la llame «open source license» (caso `floraguard_crawler`, CC-BY-4.0, 18.657 B).
+
+## Receta 94 — Auditor de precio total multirregión sobre el embudo propio (la receta de EMEA/Reino Unido)
+
+**Problema.** El CMA tiene casos abiertos de *drip pricing* contra **Ryanair, Secret Escapes,
+Caledonian Travel, Trainline y Virgin Atlantic**, y ya multó tres veces bajo la DMCCA (**4,2 M £** a
+AA driving schools en 2026-04, **720.000 £** a Marks Electrical y **~900.000 £** a StubHub en
+2026-06). Un operador necesita saber **hoy, en moneda**, cuánta brecha tiene entre el primer precio
+que muestra y el total que cobra, por mercado.
+
+**Piezas, todas verificadas el 2026-12-03.**
+
+| Pieza | Repo / licencia | Papel exacto |
+| --- | --- | --- |
+| Captura del embudo | [`microsoft/playwright`](https://github.com/microsoft/playwright) — **Apache-2.0** (11.601 B, sha `45873d00a0dd`) | Recorrer búsqueda → ficha → carrito → pago y capturar el precio mostrado en cada paso |
+| Patrón de tres puntos de control | [`anthonyrodrigues443/checkout-auditor`](https://github.com/anthonyrodrigues443/checkout-auditor) — **SIN LICENCIA** | **Leer el diseño, NO el código:** tres puntos (primer precio, carrito, total final) y **detenerse antes del pago**. Reimplementar; no se puede importar |
+| Informe revisable | [`stefan-mcf/shopify-revenue-leak-auditor`](https://github.com/stefan-mcf/shopify-revenue-leak-auditor) — **MIT** (1.073 B, sha `e6e3af7291c7`) | Esqueleto de auditoría de página pública con captura + chequeos heurísticos + informe |
+| Evaluación del detector | [`yamanalab/ec-darkpattern`](https://github.com/yamanalab/ec-darkpattern) — **Apache-2.0** | Verdad de terreno para medir falsos positivos **en uso interno** (ver la cautela de copyleft abajo) |
+
+**Cableado.**
+
+1. Playwright recorre el embudo **una vez por mercado** y guarda, en cada punto de control, el
+   **importe mostrado + la divisa + el DOM del bloque de precio**.
+2. Una función pura por jurisdicción decide el veredicto. **No es un clasificador: es aritmética con
+   una tabla de reglas.**
+   - **Reino Unido (CMA209):** `primer_precio == base + Σ(cargos inevitables) + Σ(impuestos) + tasas
+     locales extranjeras razonablemente calculables`, **y** el tipo de cambio debe estar **mostrado
+     junto al total**. Prohibida también la *partitioned pricing*.
+   - **UE (1008/2008 art. 23):** el final incluye lo inevitable y previsible, **los importes de cada
+     componente deben mostrarse**, y los **suplementos opcionales quedan FUERA**. *Tres condiciones,
+     una de ellas de exclusión.*
+   - **EE.UU. (16 CFR Part 464):** total con cargos obligatorios por adelantado, **sólo alojamiento
+     de corta estancia** (la regla aérea del DOT fue **anulada el 2026-02-03**).
+   - **Corea (Ley de Comercio Electrónico):** la **primera pantalla** muestra el importe total
+     pagadero, **incluidos cargos de hotel y tributos de alojamiento**.
+   - **Brasil:** además de lo anterior, **cada cargo necesita una contraprestación declarada**
+     (NT 40/2026) — ver Receta 96.
+3. Salida: una fila por mercado con `brecha_absoluta`, `brecha_%`, `veredicto_por_jurisdicción` y
+   **captura de pantalla como prueba**.
+
+**Cautela de licencia que hay que decir antes de escribir código.** `checkout-auditor` **no tiene
+fichero de licencia**: se puede leer su diseño y **no** copiar su código. Y el corpus canónico
+`aruneshmathur/dark-patterns` es **GPL-3.0**, del que derivan los positivos de `ec-darkpattern`: por
+eso **el producto se construye con reglas aritméticas** y el corpus se usa **sólo para evaluar**. En
+este plano la regla aritmética **basta**, porque el deber no es «detectar manipulación» sino
+«¿el primer precio es el total pagadero?».
+
+## Receta 95 — El par de números que convierte el cumplimiento en prueba (y que sólo el vendedor puede producir)
+
+**Problema.** Los trece verificadores del plano miran **desde afuera** y reconstruyen el precio a
+posteriori. El operador puede hacer algo que ninguno puede: **registrar el primer precio en el
+instante en que lo mostró**. Sin ese registro no hay prueba de cumplimiento, sólo una afirmación.
+
+**Piezas.** `TelivityAI/haip` (**Apache-2.0**, 63★, push 2026-11-30) como PMS/motor de reservas, y su
+propio `accepted-pricing-lock` como precedente de diseño.
+
+**Cableado, y es un cambio pequeño y medido.**
+
+1. **`is_unavoidable boolean not null default false`** en la entidad de cargo **y** en `tax_rules` —
+   el tributo de pernoctación **es** inevitable y CMA209 lo mete en el total anunciado.
+2. `displayed_total = base + Σ(cargos con is_unavoidable) + Σ(impuestos aplicables)`, servido como
+   **primer precio** en el motor de reservas y en el canal Connect: el punto de enganche existe y es
+   `apps/api/src/modules/connect/connect-booking.service.ts:130`, que ya calcula un total con
+   impuesto incluido.
+3. Persistir por reserva **`first_displayed_total`** junto a **`final_charged_total`**, la divisa, el
+   tipo de cambio mostrado y el sello de tiempo. **Ese par es el entregable regulatorio.**
+4. La comunicación de la Comisión del **2026-05-08** excluye la modificación **retroactiva** del
+   precio: tratar el par como **inmutable** tras la aceptación, no como estimación.
+
+**Por qué esto es un PR y no una negociación.** La especificación del propio HAIP ya enuncia el deber
+—`specs/domain-4-lodging-agents.md:175`: «*Must include ALL mandatory fees in total (resort fees,
+facility fees, destination fees often excluded from advertised rate)*»— y el esquema **no** lo
+implementa: `mandatoryFee`, `is_mandatory` y `unavoidable` están en **0 ficheros de 1.878**. Quien
+escribió la obligación y quien escribió el esquema son **el mismo proyecto permisivo**.
+
+## Receta 96 — El mapa cargo → contraprestación (la receta de LATAM, y la única que ningún software abierto hace)
+
+**Problema.** En Brasil, **divulgar no es defensa**: la **NT 40/2026 del DPDC/Senacon** (2026-11-23)
+sostiene que el cargo debe **corresponder a un servicio efectivamente prestado** y que la
+información previa **no excluye por sí sola la abusividad**. Un cargo perfectamente divulgado
+**pasa los trece verificadores del plano** y sigue siendo atacable. Y en México, PROFECO fijó en
+**septiembre de 2026** (caso Ticketmaster) que **los cargos por servicio son legales pero deben
+desglosarse antes del pago**, y que **el costo total debe verse antes de presionar comprar**.
+
+**Cableado — es un modelo de datos, no un modelo de ML.**
+
+1. Tabla `charge_justification`: por cada código de cargo, **el servicio concreto que lo
+   contraprende**, quién lo presta, y la evidencia (contrato, factura del proveedor, política
+   publicada). Un cargo sin fila **no se puede cobrar en Brasil**.
+2. Regla México: `total_visible_antes_del_botón == total_cobrado`, **más** desglose de cada cargo
+   por servicio **antes** del pago. Es la condición más fácil de implementar del plano: una
+   comparación entre el número del botón y la suma de los cargos.
+3. Regla Chile (art. 30 Ley del Consumidor): precios **en términos totales incluyendo los tributos
+   que procedan**; el reporte de publicidad de SERNAC califica de **«precio incompleto»** mostrar la
+   tarifa base sin el **cargo por emisión** y **nombra a Sky Airline**. Usar ese patrón como caso de
+   prueba: *tarifa base + cargo por emisión* debe ser el primer número.
+4. Salida: por cargo y por país, `cobrable | cobrable_con_desglose | no_cobrable`.
+
+**Lo que esta receta NO cubre, declarado:** la NT 40/2026 es de **entradas de espectáculos**; que su
+doctrina alcance a pasajes y hospedaje es **una inferencia razonable del CDC y no un hecho medido**.
+No se encontró acción de Senacon sobre pasajes ni hospedaje, ni acción de PROFECO contra cadenas
+hoteleras en 2026.
+
+## Patrón 37 — «Leer el diseño, no importar el código»: qué hacer con un repo sin licencia que acertó la arquitectura
+
+**Situación, medida y recurrente:** el repo que **mejor resolvió el problema** no tiene licencia. En
+este plano pasó en **once de trece** agentes, incluido el único con forma de verificador del lado
+vendedor (`anthonyrodrigues443/checkout-auditor`) y el mejor diseñado del conjunto
+(`cagataycode/dark-pattern-detector`: corre local, trae tienda de prueba EN/DE como verdad de
+terreno, **nombra el sesgo cognitivo** de cada patrón y **documenta su propio fallo** de parseo del
+total).
+
+**Regla.** Un repo sin fichero de licencia aporta **tres** cosas legítimas y una prohibida:
+
+1. **La descomposición del problema** (aquí: tres puntos de control y detenerse antes del pago).
+2. **El catálogo de casos límite** — el más valioso y el que nadie documenta: IVA británico mostrado
+   en el checkout leído como *drip pricing* (falso positivo corregido por un proyecto indio); un
+   total no parseado porque la etiqueta `Summe` iba pegada al importe; «18 % GST se añade en el
+   checkout» contando como divulgación **suficiente**.
+3. **La verdad de terreno** cuando trae tienda de prueba.
+4. **Prohibido: el código.** Sin licencia no hay concesión.
+
+**Y el corolario de licencia de esta pasada:** antes de concluir «sin licencia», probar **10 nombres
+de fichero con sufijos permitidos** (`^(licen[cs]e|copying|unlicense|notice)[^/]*$`) en `main` **y**
+`master`, **y leer los manifiestos de empaquetado**. Pero distinguir los dos modos: un `LICENSE` de
+48 B **es** MIT completo si el ecosistema aporta el texto (CRAN, modo 19.º); un `"license": "MIT"` en
+`package.json` **sin fichero alguno** es sólo una intención (**modo 21.º**, hallado en esta pasada),
+porque **npm no publica el texto**.

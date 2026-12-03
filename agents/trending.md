@@ -12,6 +12,40 @@ updated: 2026-12-03
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-03 — trigésima pasada (plano del precio total: trece agentes, trece a cero estrellas, once sin licencia alguna — y el único deber del KB que retrocedió en 2026)
+
+**Censo cerrado del plano, medido hoy:** 13 agentes vivos (`ls-remote`), **13 a 0★**, **11 sin
+ningún fichero de licencia en la raíz**, 2 con MIT leído byte a byte
+(`stefan-mcf/shopify-revenue-leak-auditor` 1.073 B `e6e3af7291c7`;
+`slasert/DarkPatternGuard` 1.087 B `7c206c3a11d2`), 1 con **MIT declarado sólo en `package.json` y
+sin fichero** (`nethradas03-eng/dark-pattern`). **Cero copyleft, cero CC, cero licencia condicionada
+a plataforma.** Es el plano con más oferta y menos derecho de uso que ha medido este KB.
+
+**Lo nuevo de la semana, con fecha de push:** `holybeefeater/zhapto` (2026-12-02, el día anterior a
+esta medición), `AbdullahShakir8/DarkPatternDetector` (2026-11-30),
+`stefan-mcf/shopify-revenue-leak-auditor` (2026-11-24), `cagataycode/dark-pattern-detector`
+(2026-11-24). **Cuatro repos tocados en los diez días previos a la medición y ninguno pasó de 0★**:
+el plano recluta desarrolladores y no recluta usuarios.
+
+**Lo que NO existe, enumerado para que la próxima pasada no lo vuelva a buscar:** ni un agente que
+sirva al **hotel, la aerolínea o la OTA** que tiene el deber; ni uno que lea la norma aplicable por
+jurisdicción; ni uno que trate el **tributo de pernoctación** como componente del precio anunciado,
+que es lo que el Reino Unido exige desde CMA209. Lo más cercano al lado vendedor es
+`anthonyrodrigues443/checkout-auditor` — tres puntos de control (primer precio, carrito, total
+final), se detiene antes del pago — y **no tiene licencia**.
+
+**El agente mejor diseñado del plano es el que menos se puede usar.**
+`cagataycode/dark-pattern-detector` corre **local**, trae **tienda de prueba en inglés y alemán**
+como verdad de terreno, y **nombra el sesgo cognitivo** que explota cada patrón. Su propio README
+registra un fallo honesto: un caso en que el total no se parseó (`Summe` pegado al importe) y por
+tanto *el drip pricing nunca se chequeó*. Ese nivel de honestidad instrumental es mejor que el de
+varios proveedores — y **no hay fichero de licencia**, así que Globant no puede construir encima.
+
+**Falsable, con fecha:** si en la próxima pasada de travel alguno de los once sin licencia **añade
+un fichero de licencia permisiva**, el plano pasa de «oferta inutilizable» a «oferta utilizable» y
+hay que rehacer la recomendación de esta pasada. Dos candidatos razonables por actividad reciente:
+`holybeefeater/zhapto` y `AbdullahShakir8/DarkPatternDetector`.
+
 ## 2026-12-03 — vigesimonovena pasada (plano de la especie protegida: doce agentes consumen el dato publicado, cero sirven al transportista, y un tercio del conjunto inicial eran el mismo repo)
 
 **Lo nuevo de esta semana en el plano**, medido por fecha de último commit real (no por `pushed_at`):

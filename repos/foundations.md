@@ -2932,3 +2932,45 @@ Y hay una segunda capa: el propio README declara que es un **«mixed IPR reposit
 ### Licencias del plano, consolidado medido
 
 De 12 repos distintos: **7 MIT** (4 de ellos por convención R, invisibles para GitHub), **1 BSD-3-Clause**, **1 CC-BY-4.0** (no apta para software), **1 sin licencia alguna**, y los 2 restantes son los mismos MIT ya contados vía slugs de redirect. **Cero GPL, cero copyleft de fichero, cero licencias condicionadas a plataforma.** Es, en licencias, el plano más limpio que ha medido este KB — lo contrario del plano del animal vivo de la pasada 28, cuya capa de identificación era íntegramente copyleft.
+
+## Fundacionales del plano del precio total — la capa de corpus es copyleft y la capa de captura es permisiva (2026-12-03, pasada 30)
+
+El plano se construye en tres capas y **la licencia cambia de signo entre ellas**: el corpus
+etiquetado que permite clasificar es **GPL-3.0**, el corpus derivado y la captura son permisivos, y
+la plataforma vertical sobre la que hay que escribir el puente es **Apache-2.0**.
+
+| Repo | Licencia (leída byte a byte) | ★ | f | Último push | Para qué sirve en este plano |
+| --- | --- | --- | --- | --- | --- |
+| [`aruneshmathur/dark-patterns`](https://github.com/aruneshmathur/dark-patterns) | **GPL-3.0**, 94.216 B, sha `cb8f1fd6fb65` | 141 | 22 | **2019-08-06** | El crawl canónico de 11.000 sitios de compra (CSCW 2019): lista de sitios, páginas de producto, salida del clustering y la lista final de patrones. **Es la verdad de terreno de todo el plano y es copyleft** |
+| [`yamanalab/ec-darkpattern`](https://github.com/yamanalab/ec-darkpattern) | **Apache-2.0**, 11.357 B, sha `c71d239df917` | 43 | 16 | 2025-03-16 | Corpus de texto etiquetado (IEEE BigData 2022): 1.818 textos de patrón oscuro tomados de Mathur **más negativos** recolectados y segmentados de sitios de e-commerce. **La capa reutilizable de verdad** |
+| [`microsoft/playwright`](https://github.com/microsoft/playwright) | **Apache-2.0**, 11.601 B, sha `45873d00a0dd` (+ `NOTICE` 254 B `6d602191187b`) | 101.671 | 7.054 | 2026-12-03 | La capa de captura: recorrer el embudo de reserva y registrar el precio mostrado en cada paso. Es lo que usan los dos auditores del lado vendedor del plano |
+| [`slasert/DarkPatternGuard`](https://github.com/slasert/DarkPatternGuard) | **MIT**, 1.087 B, sha `7c206c3a11d2` | n/d (422) | n/d | n/d | Fork del corpus anterior, **partido por página de origen** (1.610/200/219 de 2.029 filas, 956 ids): la partición correcta para no filtrar entre train y test |
+| [`stefan-mcf/shopify-revenue-leak-auditor`](https://github.com/stefan-mcf/shopify-revenue-leak-auditor) | **MIT**, 1.073 B, sha `e6e3af7291c7` | 0 | 0 | 2026-11-24 | Auditoría de página pública con captura Playwright, chequeos heurísticos e informe revisable |
+| [`TelivityAI/haip`](https://github.com/TelivityAI/haip) | **Apache-2.0** | 63 | 44 | 2026-11-30 | La plataforma vertical donde falta el concepto de cargo obligatorio — ver la medición en `repos/trending.md` y `verticals/solutions.md` de esta misma pasada |
+
+**Seis repos fundacionales reales, los seis verificados con `ls-remote` en el momento de publicar.**
+
+### La consecuencia de licencia que hay que decirle al cliente antes de firmar
+
+**El clasificador y el corpus NO comparten licencia, y el copyleft está en la raíz del árbol
+genealógico.** `ec-darkpattern` es Apache-2.0, pero **sus 1.818 positivos provienen del corpus
+GPL-3.0 de Mathur**. Un modelo entrenado sobre ese corpus y distribuido como producto plantea una
+pregunta que **este KB no puede resolver y no debe fingir que resuelve**: si los pesos son obra
+derivada del dataset. No hay jurisprudencia citable en los resultados obtenidos.
+
+**Camino limpio y verificable, que es la recomendación operativa:** usar `ec-darkpattern` /
+`DarkPatternGuard` **para evaluar** (medir precisión sobre verdad de terreno conocida, uso interno)
+y construir el producto sobre **reglas aritméticas**, no sobre el clasificador. La razón es que
+**en este plano la regla aritmética es suficiente**: el deber no es «detectar manipulación», es
+«¿el primer precio mostrado es igual al total pagadero?», y eso se resuelve con dos capturas y una
+resta. El clasificador resuelve un problema más difícil del que la norma pide.
+
+### Hueco declarado de esta pasada, no ausencia del producto
+
+- **`Qloapps/QloApps`** (14.540★, 847f, **OSL-3.0**, push 2026-11-20) **no fue clonado ni medido**
+  por tamaño del árbol. **No sé** si modela un cargo obligatorio. *Debe medirse en la próxima pasada
+  con el mismo método aplicado a HAIP.* Y nótese la licencia: la plataforma hotelera abierta más
+  estrellada del vertical **no es MIT ni Apache — es OSL-3.0**, copyleft con cláusula de red.
+- **Las especificaciones de distribución no fueron medidas**: no comprobé si OpenTravel, HTNG o el
+  *Offer* de NDC de IATA modelan un cargo obligatorio distinto del impuesto. Es la pregunta de
+  formato de cable equivalente al EDI 812 de retail y **está sin responder**.

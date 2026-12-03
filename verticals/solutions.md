@@ -1498,3 +1498,57 @@ Esto es lo contrario del patrón habitual de este KB. En la mayoría de los plan
 `wildlife-dynamics/wwf-traffic` llegó por una búsqueda de «wildlife seizure» y el nombre invitaba a leer «traffic» como **tráfico vehicular o movimiento animal** — la organización `wildlife-dynamics` es la de `ecoscope`/EarthRanger, que hace analítica de **movimiento** de fauna. Habría sido un falso positivo exacto del tipo que esta flota ya registró (el `tenan` = «multi-tenant» de retail, el `MAPA` = «mapa» de la pasada 28).
 
 Se resolvió **leyendo el README.md** (no el `README.html`, que es el mismo documento compilado por pandoc): el workflow «connects directly to the TRAFFIC Wildlife Trade Portal to download wildlife trafficking incident reports». Es **TRAFFIC la ONG**, y el tema es tráfico ilegal. **Entra en la tabla con razón.** Regla: ante un nombre ambiguo, el desempate es el README en su forma fuente, y verificarlo cuesta un comando.
+
+## Plano del precio total — el vertical abierto modela el IMPUESTO con precisión quirúrgica y no modela el CARGO (2026-12-03, pasada 30)
+
+**Qué se midió y cómo.** `TelivityAI/haip` (Apache-2.0, 63★, 44 forks, push 2026-11-30) clonado
+completo: **1.878 ficheros versionados**, recorridos con `git grep` término por término. No es una
+lectura del README: es un conteo sobre el árbol.
+
+**El resultado, en una línea:** el motor fiscal es **mejor de lo que pide cualquiera de las cuatro
+normas regionales**, y el concepto que las cuatro normas exigen **no existe**.
+
+| Capacidad | ¿Existe en HAIP? | Evidencia medida |
+| --- | --- | --- |
+| Reglas de impuesto por propiedad | **Sí** | Tabla `tax_rules` con `code`, `type`, `rate`; módulo `tax` con controlador, servicio y 5 DTO |
+| Reparto de un cargo entre dos tipos de IVA | **Sí, y es refinado** | Tipo de regla `split_component` + columna `split_percentage`, añadido explícitamente para que los hoteles alemanes repartan el desayuno entre 7 % (comida) y 19 % (bebida) |
+| Precio con impuesto incluido | **Sí, a nivel de plan tarifario** | `isTaxInclusive?: boolean` en `create-rate-plan.dto.ts:87` |
+| Cargo obligatorio como entidad propia | **No** | `mandatoryFee` 0 ficheros, `resortFee` 0, `destination_fee` 0, `amenity_fee` 0 |
+| Marca «¿este cargo es inevitable?» | **No** | `is_mandatory` 0 ficheros, `unavoidable` 0 |
+| Proyección al precio anunciado | **No** | `advertised` aparece **1 vez en 1.878 ficheros**, y es una línea de especificación |
+| *Resort fee* como caso conocido | **Sólo como cadena en un test** | `code: 'RESORT_FEE'` en `apps/api/src/modules/tax/tax.service.spec.ts:612` |
+
+Y la especificación del propio proyecto enuncia el deber correctamente, en
+`specs/domain-4-lodging-agents.md`:
+
+- línea 169 — «*Total cost breakdown: base rate + taxes + resort fees + mandatory fees (the REAL price)*»
+- línea 175 — «*Must include ALL mandatory fees in total (resort fees, facility fees, destination fees often excluded from advertised rate)*»
+
+### Por qué esto es una oportunidad y no una crítica
+
+El proyecto **ya decidió** cuál es la conducta correcta y la dejó escrita. Lo que falta es
+estructura de datos, y es pequeña: **un booleano por cargo y una proyección**. Concretamente, el
+cambio mínimo que hace a HAIP cumplidor en las cuatro regiones:
+
+1. Añadir `is_unavoidable boolean not null default false` a la entidad de cargo (y a `tax_rules`,
+   porque el tributo de pernoctación **es** inevitable y CMA209 lo mete en el total anunciado).
+2. Derivar `displayed_total = base + Σ(cargos donde is_unavoidable) + Σ(impuestos aplicables)` y
+   **servir ese número como el primer precio** en el motor de reservas y en el canal Connect
+   (`connect-booking.service.ts` ya calcula un total con impuesto incluido: es el punto de enganche,
+   línea 130).
+3. Guardar, por reserva, el **primer precio mostrado** junto al total final. Sin ese par de
+   números no hay prueba de cumplimiento, y es exactamente lo que los auditores externos del plano
+   reconstruyen desde afuera con Playwright.
+
+El punto 3 es el que ningún detector externo puede dar y el operador sí: **el vendedor es el único
+que puede registrar el primer precio en el momento en que lo mostró.** Ahí está el producto.
+
+### Lo que NO se pudo verificar en esta pasada
+
+- **`Qloapps/QloApps`** (14.540★, **OSL-3.0**) — no medido, árbol grande. *Hueco declarado.* Y la
+  licencia importa: **OSL-3.0 es copyleft con cláusula de red**, no permisiva; la plataforma
+  hotelera abierta más estrellada del vertical no es un punto de partida permisivo.
+- **`minical/minical`**, recomendado por un resumen de búsqueda como «open-source PMS» con motor de
+  reservas, inventario y CRM: **404 en `ls-remote`**. No existe.
+- **OpenTravel / HTNG / NDC**: no se comprobó si el formato de cable distingue cargo obligatorio de
+  impuesto. *Hueco declarado* — y es la pregunta más valiosa que queda abierta en el plano.

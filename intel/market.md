@@ -1604,6 +1604,67 @@ sesión para cerrar la brecha.
 **Cautela de sesgo que hay que declarar en propuesta:** el modelo aprende del **sesgo de inspección del USFWS**, porque la etiqueta es el rechazo que el USFWS registró. Trasplantado a otra jurisdicción, reproduce criterios estadounidenses. Reentrenar o declararlo.
 
 
+
+#### Añadido 2026-12-03 (pasada 30) — el plano del precio total: la única región del mundo donde el deber RETROCEDIÓ
+
+**El hecho que ordena la región, y es contraintuitivo:** en 2026 Estados Unidos es la **única**
+jurisdicción de las cuatro regiones de este KB donde la obligación de mostrar el precio total
+**se redujo**. Mientras el Reino Unido multaba y Australia e India legislaban, aquí un tribunal
+anuló la regla aérea y el regulador la borró del reglamento.
+
+| Instrumento | Estado al 2026-12-03 | Alcance en viaje | Fecha |
+| --- | --- | --- | --- |
+| **FTC Rule on Unfair or Deceptive Fees**, 16 CFR Part 464 | **Vigente** | **Alojamiento de corta estancia: hoteles y alquileres vacacionales** y entradas de espectáculos. Exige el **precio total con los cargos obligatorios por adelantado**; no prohíbe cobrarlos | Efectiva **2025-05-12** |
+| **Regla DOT 2024 de divulgación de cargos auxiliares** (aérea) | **ANULADA** | Aerolíneas | Anulada por el **Quinto Circuito en pleno el 2026-02-03** |
+| **«Increasing Flexibility on Disclosure of Airline Ancillary Fees»** (DOT) | **Vigente** | Aerolíneas | Firmada **2026-07-01**, publicada **2026-07-02**: implementa la anulación, **retira los requisitos de 2024 y restaura los estándares de 2011** |
+| **California SB 478** (+ AB 537 para alojamiento) | Vigente | Alquileres de corta estancia y hoteles | **2024-07-01** |
+
+**Por qué se cayó la regla aérea, y por qué importa para la propuesta:** el Quinto Circuito en pleno
+halló que el DOT **omitió el trámite de comentarios sobre un estudio económico** en que se apoyó.
+**El tribunal NO resolvió sobre el alcance de la potestad del Departamento** bajo 49 U.S.C. Es decir:
+**cayó por procedimiento, no por falta de competencia.** Consecuencia comercial directa — *no se debe
+vender a una aerolínea estadounidense que «la obligación desapareció»*: desapareció **este**
+reglamento, y la potestad para volver a dictarlo sigue intacta. Varias fuentes señalan que el DOT
+podría retomar la divulgación por una norma separada; **el estado de ese punto no está confirmado**.
+
+**Quién hace cumplir de verdad en EE.UU.: los fiscales generales estatales, no la FTC.** Esto es lo
+más accionable de la región.
+
+| Acción | Importe | Fecha | Conducta imputada |
+| --- | --- | --- | --- |
+| Texas vs **Booking Holdings** | **9,5 M USD** | **2025-08** | *Drip pricing*: agrupó *resort fees*, *amenity fees*, *destination fees* y *utility fees* en una línea «taxes and fees» en el checkout. El acuerdo **obliga a mostrar los cargos obligatorios por adelantado**. Booking negó la conducta y alegó que los hoteles fijan y retienen los *resort fees* |
+| Texas vs **Hyatt** | **1,25 M USD** | **2026-02** | No mostrar todos los cargos por adelantado al buscar tarifas en línea; demanda presentada en 2023 |
+
+El acuerdo con Hyatt es **el sexto** de la fiscalía de Texas en materia de precios; los anteriores
+involucraron a **Marriott, Choice Hotels, Hilton, Omni y Booking.com**. Paxton describió el de
+Booking como el mayor logrado por un estado de EE.UU. sobre *junk fees* contra un hotel u OTA.
+
+**La asimetría que define la oportunidad: la norma federal de alojamiento está vigente y, por lo que
+pude medir, sin un solo caso de aplicación contra alojamiento.** Una fuente comercial sostiene que
+al **2026-09-22** no había acción de la FTC bajo la regla de cargos dirigida a alojamiento. **No
+encontré ningún comunicado ni asiento de expediente de la FTC de finales de 2026 que confirme
+aplicación bajo la Part 464 contra un negocio de alojamiento** — se declara como límite de esta
+medición, no como certeza de que no exista. Separado y distinto: la FTC trabaja en una norma para
+**alquiler residencial de larga duración** (ANPRM; una fuente la fecha en **marzo de 2026**, otra la
+describe de otra forma — **las fuentes difieren en fecha y en forma**).
+
+**Magnitud, y hay que publicarla con la cautela que merece — todas las cifras son secundarias:**
+
+| Cifra | Valor | Fuente y cautela |
+| --- | --- | --- |
+| Ingresos anuales por *resort fees* en hoteles de EE.UU. | **~3.000 M USD** (otra lectura: >2.900 M incluyendo otros cargos y recargos) | Consumer Reports **citado por blogs**; el informe original no fue leído. Comparar con ~1.200 M en 2004 |
+| Recaudación de hoteles de EE.UU. incl. *resort fees* y recargos | 2.470 M USD (récord) en **2015** | Investigadores de DePaul, vía fuente secundaria. **Dato de hace una década** |
+| Hoteles de EE.UU. que cobran *resort fee* | **menos del 6 %** | Atribuido a la FTC vía fuente secundaria |
+| *Resort fee* media por noche | **33 USD** (NerdWallet, sobre los 30 que cobraban de 160 hoteles) frente a **43 USD** (guía comercial, «media 2026») | **Las dos cifras no son comparables: distinta base y distinto año.** Nunca citar una sola |
+| Ahorro de tiempo al consumidor estimado por la FTC para la regla | 702 M – 1.020 M USD | **Es un beneficio estimado al consumidor, NO una medida de los ingresos por cargos.** No confundirlas |
+
+**La regla permanente de este KB, por tercera vez (pasadas 8 y 10 de retail llegaron a lo mismo):
+usar estos porcentajes e importes para justificar MEDIR EL PROPIO EMBUDO DEL CLIENTE, nunca como
+referencia citable.** Aquí hay un caso extremo que lo prueba: «menos del 6 % de los hoteles» y
+«3.000 M USD al año» son ambas creíbles y, juntas, describen un mercado **muy concentrado** — si el
+cliente es una cadena de servicio selecto sin *resort fee*, la propuesta no es cumplimiento, es
+**ventaja competitiva mostrando el total**.
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -2925,6 +2986,91 @@ Cambios concretos reportados del 2026/1383: *Gazella dorcas* e *Hyaena hyaena* s
 **Y una advertencia de entrega:** `wwf-traffic` es un workflow `ecoscope-workflows` listo para reapuntar a otra geografía cambiando el alcance de países y el límite geográfico en `spec.yaml`. Es la vía más rápida a una línea base para una propuesta en África oriental.
 
 
+
+#### Añadido 2026-12-03 (pasada 30) — el plano del precio total: la región con el deber más antiguo, la aplicación más agresiva, y la que borró la frontera con el plano del tributo de pernoctación
+
+**El hecho que ordena la región:** en viaje aéreo, EMEA tiene el deber de precio total **desde
+2008** — dieciocho años antes de la regla estadounidense de alojamiento. Y en 2026 el Reino Unido
+pasó de tener la norma a **cobrarla**.
+
+**UE — el deber viejo y su jurisprudencia.** El **Reglamento (CE) n.º 1008/2008, artículo 23(1)**
+exige que **el precio final a pagar se indique en todo momento**, incluyendo la tarifa más todos los
+impuestos, cargos, recargos y tasas **inevitables y previsibles** en el momento de la publicación, y
+exige además **desglosar** tarifa, impuestos, tasas aeroportuarias y otros cargos (seguridad,
+combustible). El TJUE añadió lo que no se puede omitir: **no basta anunciar un precio final — hay
+que mostrar los IMPORTES de cada componente**. Y en sentido inverso, los **suplementos opcionales**
+(el equipaje facturado de pago es el caso discutido) **quedan fuera del precio final** y deben
+presentarse con claridad: no se pueden meter dentro ni tratar como parte de la tarifa.
+
+**Novedad de 2026 que conviene conocer porque fija una regla de arquitectura:** una comunicación de
+la Comisión de **2026-05-08** (contexto de la crisis de Oriente Medio, recargos de combustible)
+razona que, como la obligación se refiere **al precio final del billete a pagar**, **queda excluida
+toda modificación retroactiva del precio**: un recargo añadido después de la venta exigiría cambiar
+las condiciones del contrato. *Traducción para el diseño del sistema: el precio mostrado y aceptado
+es un compromiso inmutable, no una estimación.* Es el mismo principio que el `accepted-pricing-lock`
+que HAIP ya implementa (ver `verticals/solutions.md` de esta pasada) — **el vertical abierto ya tiene
+la pieza correcta para esto y le falta la de los cargos**.
+
+**Reino Unido — la jurisdicción más activa del mundo en este plano en 2026.** La DMCCA habilitó al
+CMA a sancionar directamente, y la guía **CMA209 «Unfair commercial practices: price transparency»**
+(**actualizada 2026-01-07**) establece lo que debe entrar en el total:
+
+- El total por adelantado **con los cargos obligatorios**, no añadidos después.
+- **Prohibida la «partitioned pricing»** (trocear el precio sin presentar el total), igual que el
+  *drip pricing*, salvo que sea **genuinamente imposible** calcular el total por anticipado.
+- Si de verdad no se puede calcular, hay que **dar al consumidor la información para calcularlo**.
+- **Y aquí está el borrado de frontera entre planos:** las **tasas locales devengadas en el
+  extranjero y no pagadas en la compra** se consideran normalmente **razonablemente calculables**, y
+  por tanto **deben incluirse en el total principal** — es decir, **el tributo de pernoctación
+  (plano 21 de este KB) y los *resort fees* entran en el precio anunciado**, con un **tipo de cambio
+  razonable y mostrado junto al total**.
+
+> **Consecuencia directa y es la mejor noticia de esta pasada para el KB:** el número que el plano
+> del tributo de pernoctación aprendió a calcular (pasada 21) **es ahora un insumo obligatorio del
+> precio anunciado en el Reino Unido**. Los dos planos dejaron de ser independientes. Quien ya
+> modeló la tasa turística tiene media implementación de CMA209 hecha.
+
+**La aplicación, con importes y fechas:**
+
+| Caso | Importe / estado | Fecha | Conducta |
+| --- | --- | --- | --- |
+| **AA driving schools** (y BSM) | **4,2 M £ de multa + 760.000 £ de reembolsos** | **2026-04** | **Primera multa por *drip pricing* bajo la DMCCA** |
+| **Marks Electrical** | 720.000 £ | 2026-06 | *Drip pricing* |
+| **StubHub** | ~900.000 £ | 2026-06 | *Drip pricing* |
+| **viagogo** | **Conclusión provisional** | **2026-11-19** | *Drip pricing*: ocultó impuestos y comisiones de reserva hasta fases posteriores del checkout |
+| **Ryanair** | Investigación abierta | 2026-06 | Cargo a adultos por sentarse con niños de 2 a 11 años, y si debe ir en el precio inicial |
+| **Secret Escapes** | Investigación abierta | 2026 (**fecha en disputa**) | Si los totales de paquetes omiten costes obligatorios como **cuotas ATOL y *resort fees*** |
+| **Caledonian Travel** | Investigación abierta | 2026 (**fecha en disputa**) | Si los totales por adelantado incluyen **suplementos individuales y tasas municipales** |
+| **Trainline, Virgin Atlantic, RED Driving School** | Investigaciones abiertas | **2026-08-18** según un despacho | *Drip pricing* |
+
+**Escala declarada por el CMA: casos contra 23 empresas, más de 12 M £ en multas y 2,3 M £ en
+reembolsos al consumidor.** Carta abierta del **2026-11-02**: los gastos de envío obligatorios deben
+ir en el total **en cada etapa en que se muestre un precio**.
+
+⚠️ **Discrepancia de fuentes que hay que declarar en propuesta:** un despacho fecha las
+investigaciones de **Trainline, Virgin Atlantic y RED** el **2026-08-18**, mientras otro fecha tres
+investigaciones (**Bannatyne, Secret Escapes, Caledonian Travel**) el **2026-11-18**. Podrían ser
+**dos oleadas distintas** y no pude confirmarlo. **Citar la conducta, no la fecha**, salvo para AA
+(abril), Marks y StubHub (junio) y viagogo (19 de noviembre), que son consistentes.
+
+**Lo que viene y NO es ley todavía — el DFA.** La Comisión publicó la propuesta de **Digital
+Fairness Act el 2026-11-11** (el KB ya la registra en `intel/trends.md`). Para este plano: el
+**Anexo I** incluiría el ***drip pricing* entre las prácticas desleales en toda circunstancia**, y el
+primer precio tendría que incluir **todos los cargos inevitables**. Es **sólo una propuesta**:
+Parlamento y Consejo deben acordar el texto y **las fuentes coinciden en que difícilmente se aplique
+antes de 2028**. Tres precisiones para no sobrevender: (a) **no hay prohibición general del precio
+personalizado** — sólo se veta el basado en perfilado que pueda dañar a menores o consumidores
+vulnerables cuando el comerciante tenga certeza razonable de esa condición (art. 13); (b) **no
+prohíbe el precio dinámico de entradas** — exige mostrar cuántas quedan al precio anunciado y el
+precio máximo (art. 18(1)), y en cola virtual el precio vivo y el máximo (art. 19); (c) restringe
+los precios tachados basados en PVP recomendado.
+
+**Límite de fuentes de esta pasada, y es el décimo primer caso consecutivo en la flota:**
+`eur-lex.europa.eu` aparece en los resultados pero **ni el Reglamento 1008/2008 ni la propuesta de
+DFA fueron leídos en texto primario**; CMA209 tampoco se leyó del PDF de gov.uk. Todo lo anterior
+proviene de fuentes secundarias (despachos y prensa especializada) **salvo las citas textuales del
+artículo 23(1)**, que aparecieron literalmente en los resultados.
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -4094,6 +4240,72 @@ oportunidad y conservar la de la barrera.
 
 **Oportunidad concreta:** el **fraude de descripción de mercancía** (Indonesia) es la condición computable más limpia del plano y opera sobre datos que el transportista ya tiene — descripción declarada, peso, densidad implícita, ruta, expedidor. **Nadie lo implementa.** Ver Receta 92. APAC es donde el caso está documentado y donde no hay competencia abierta alguna.
 
+
+
+#### Añadido 2026-12-03 (pasada 30) — el plano del precio total: la región donde el deber llega con FECHA FUTURA y, en India, llega como ARTEFACTO ESCRITO DEL VENDEDOR
+
+**El hecho que ordena la región:** APAC es la única región donde el deber de este plano tiene
+**fechas de entrada en vigor por delante** — 2027-01-01 en India, 2027-07-01 en Australia — y donde
+el deber, en un caso, **no se agota en mostrar: obliga a producir un documento**. Eso convierte a
+APAC en la región de **venta de preparación**, no de remediación.
+
+| País | Instrumento | Estado y fecha | Lo que exige |
+| --- | --- | --- | --- |
+| **Australia** | *Competition and Consumer Amendment (Unfair Trading Practices) Bill 2026* | **Aprobado a mediados de 2026** (una fuente dice **2026-07-02**, otra **2026-07-01** — **discrepan**), **entra en vigor 2027-07-01** | Prohibición general de conducta que manipula o distorsiona irrazonablemente la decisión del consumidor con perjuicio; **más requisitos de informar los cargos basados en transacción a lo largo del proceso de compra** |
+| **India** | *Consumer Protection (E-commerce) (Amendment) Rules, 2026* | **En vigor 2027-01-01** | Cumplimiento **obligatorio** de las Guidelines de Dark Patterns de 2023, **autoauditoría anual** y **exhibición destacada de un certificado de cumplimiento** |
+| **Corea del Sur** | Ley de Comercio Electrónico + criterio KFTC | **Vigente** | **La primera pantalla de precio en línea debe mostrar el importe total a pagar**; la KFTC sostiene que los **costes inevitables, incluidos cargos de hotel y tributos de alojamiento, van en el precio inicial**, y lo aplica a **paquetes y tours locales vendidos por OTA** |
+
+**Australia — penalidades que cambian la conversación de presupuesto.** Para sociedades, la máxima
+es **la mayor de: 100 M AUD, 3× el beneficio obtenido, o el 30 % de la facturación ajustada** del
+período de infracción; la ACCC podrá además emitir *infringement notices*. **Dos cautelas que hay que
+decir en propuesta:** (a) un despacho describe las reglas de *drip pricing* como **«bastante
+estrechas y específicas»** por los cargos excluidos y los requisitos limitados de divulgación — *no
+es un equivalente de CMA209*; (b) **la ley australiana vigente ya se aplica hoy**: la ACCC multó a
+**Dendy Cinemas con 19.800 AUD** a mediados de 2025 por presunto *drip pricing* y **persiguió a
+Webjet** — es decir, hay exposición **antes** de julio de 2027 bajo la ACL existente.
+
+**India — el único lugar del mundo, en las cuatro regiones, donde la prohibición produce un
+ARTEFACTO OBLIGATORIO DEL LADO DEL VENDEDOR.** Las *Guidelines* de 2023 definen *drip pricing* de
+forma utilizable por software: **retener elementos del precio por adelantado, cobrar más de lo
+divulgado en el checkout, o anunciar algo como gratis sin revelar que el uso continuado requiere
+pago**. Ejemplo expresamente relevante para viaje: **comisiones, cargos de gestión o de conveniencia
+revelados tarde**. Aplicación medida: en **agosto de 2026** el Gobierno informó a la **Rajya Sabha**
+que la **CCPA había sancionado a nueve plataformas digitales por ~20 lakh de rupias en total**; otra
+fuente habla de **requerimientos a once empresas** — **las cifras discrepan**. Entre las nombradas
+aparecen **Zepto, BookMyShow e IndiGo**; una penalización a **SpiceJet** aparece **sólo como titular
+y no pudo verificarse**. **Dos aerolíneas indias entre los nombres: este plano ya toca al vertical.**
+
+⚠️ **Fechas que no se pudieron reconciliar:** un aviso de la CCPA de **junio de 2025** dio tres
+meses para autoauditarse, y una fuente afirma que el plazo de cumplimiento **corre hasta el
+2026-12-31**, lo que **no encaja limpiamente** con la entrada en vigor del 2027-01-01 de las Rules.
+**No se leyó la notificación del gazette ni el texto de las órdenes de la CCPA.** Presentar como
+«vigor 2027-01-01 según comentarios de despachos, texto primario no leído».
+
+**Corea del Sur — la región con el diagnóstico empírico más limpio del plano.** La **Korea Consumer
+Agency**, en una revisión de **cinco plataformas globales de alojamiento**, encontró que **cuatro
+mostraban en la primera pantalla importes sin impuestos ni cargos**, con el total real en letra
+pequeña, y lo trató **como patrón oscuro**. Caso concreto citado: un hotel de **Jeju** que mostraba
+**363.000 ₩** y cobraba **399.300 ₩** al pagar (**+10,0 %**) — *aunque esa revisión es de 2023 y
+precede a las reglas actuales*. La prensa de 2026 documenta la brecha en términos de viajero:
+«*creí que eran 710.000 ₩ y en el checkout fueron 1.150.000 ₩*» (**+62 %**) y «*creí que el billete
+era 300.000 ₩…*». **Oportunidad concreta y es la más cuantificada de APAC:** la condición es
+aritmética y pública — *primera pantalla vs. importe pagadero* — sobre **cinco plataformas
+identificables**, y el regulador ya publicó que cuatro de cinco fallaban.
+
+**Huecos declarados de la región — son coberturas que faltan, no ausencias del derecho:**
+
+- **China: SIN COBERTURA.** Las búsquedas sobre despliegue de precio total devolvieron
+  **dumping de paquetes grupales hacia Corea**, no reglas de exhibición de precio. **No sé** qué
+  exige la *Ley de Precios* ni el Ministerio de Cultura y Turismo sobre el precio total en reservas.
+  Una próxima pasada debe ir a la SAMR directamente. (Dato colateral no verificado en primaria: una
+  fuente menciona una multa de ~763 M USD a **Trip.com Group** por antimonopolio, **sin relación con
+  el precio mostrado**; no usarlo en este plano.)
+- **Japón: no medido en este plano.** Nótese que Japón **sí** cambió su régimen de precio al viajero
+  el **2026-11-01** (ver nominación de terreno virgen en `intel/trends.md` de esta pasada), pero eso
+  es **devolución de impuesto al viajero**, un plano distinto que este KB **no** ha abierto.
+- **No se encontró ninguna acción de 2026 contra un hotel o aerolínea coreanos o chinos** por cargos
+  ocultos. Las fuentes para Corea son prensa (fnnews, EDaily, Kyunghyang) y no comunicados de la
+  KFTC leídos en origen.
 
 ### LATAM
 
@@ -5409,6 +5621,81 @@ ruleset pequeño, fechado y de alto volumen estacional. Se construye sobre PetWa
 - **Argentina, Chile, México: sin cobertura en esta pasada.**
 
 
+
+#### Añadido 2026-12-03 (pasada 30) — el plano del precio total: LATAM tiene la DOCTRINA MÁS EXIGENTE DEL MUNDO en este plano, y es la que ningún verificador implementa
+
+**El hecho que ordena la región, y es el hallazgo regional más importante de la pasada:** en el
+resto del mundo el remedio del plano es **divulgar**. En Brasil, **divulgar no es defensa**. Eso
+invierte el plano y **rompe todos los verificadores que existen**.
+
+**Brasil — la doctrina que invierte el plano.** La **Nota Técnica n.º 40/2026 del DPDC/Senacon**
+(**2026-11-23**) sostiene que la **taxa de arena** cobrada aparte en la entrada **puede ser
+abusiva**, con dos razonamientos:
+
+1. Los cargos adicionales deben **corresponder a un servicio efectivamente prestado**.
+2. **«La información previa sobre la existencia y el valor del cobro no excluye, por sí sola, la
+   eventual abusividad.»**
+
+**Live Nation retiró el cobro** tras la actuación del órgano.
+
+> **Consecuencia técnica, y es la razón por la que esta sección vale una propuesta:** los trece
+> verificadores del plano (ver `agents/top.md` de esta pasada) comprueban **una** condición —
+> ¿estaba el cargo en el primer precio? Un cargo **divulgado por adelantado pasa los trece** y
+> **sigue siendo ilícito en Brasil** si no corresponde a un servicio prestado. **Un verificador
+> construido para la FTC, el CMA o la KFTC da verde en Brasil y el cliente queda expuesto.**
+> Brasil exige una segunda condición que **ningún software abierto del plano modela**:
+> *la contraprestación del cargo*.
+
+Complementario y vigente: la **Portaria Senacon n.º 61/2026** obliga a las aplicaciones de
+**transporte y delivery** a detallar la composición del precio — **no alcanza a pasajes ni a
+hospedaje**, y no debe presentarse como si lo hiciera. Una nota técnica sobre esa portaria menciona
+que, en la regulación de aviación civil, **la exhibición del precio total convive con el deber de
+discriminar los componentes tarifarios** — es un fragmento sin contexto suficiente y **se registra
+como pista, no como norma citable**.
+
+⚠️ **Hueco declarado para Brasil:** **no encontré ninguna acción de 2026 de Senacon sobre pasajes
+aéreos u hospedaje.** La doctrina de la NT 40/2026 es de entradas de espectáculos. Que se aplique al
+viaje es **una inferencia razonable del CDC, no un hecho medido.** Una próxima pasada debe buscar
+«Senacon passagens aéreas taxas» y «Senacon hospedagem preço total», y leer la NT 40/2026 completa.
+
+**México — PROFECO, el deber más explícito y la aplicación más reciente.** El proveedor debe
+informar el **precio total en moneda nacional**, incluyendo **impuestos, comisiones, intereses,
+seguros y cualquier otro costo o cargo adicional**, y **no pueden existir cargos ocultos ni cambios
+sin previo aviso una vez realizada la reservación**. Aplicación fechada: en **septiembre de 2026**,
+en el caso **Ticketmaster**, PROFECO fijó el criterio operativo — **los cargos por servicio son
+legales, pero omitir su desglose antes del pago es una falta**, y **las boleterías deben mostrar el
+costo total antes de que el usuario presione comprar**. *Ese criterio es directamente transportable
+al motor de reservas de viaje y es la regla más fácil de implementar del plano: una comparación entre
+el número del botón y el número del cargo.*
+
+Contexto de hospedaje con fecha: con el **Mundial 2026**, PROFECO emitió recomendaciones sobre
+plataformas de alojamiento (**2026-06**), advirtiendo que precios excesivamente bajos pueden ser
+anuncios fraudulentos, y registró **106 llamadas de asesoría entre 2023 y 2026** sobre este tipo de
+hospedaje — principalmente por incumplimientos, devoluciones, **cobros indebidos** y cambios sin
+autorización. Y una alerta sobre vuelos y hoteles para el Mundial. ⚠️ **No encontré una acción de
+PROFECO contra cadenas hoteleras por cargos ocultos en 2026.**
+
+**Chile — el deber está en la ley y el regulador ya publicó quién falla.** El **artículo 30 de la
+Ley del Consumidor** exige informar precios **en términos totales, incluyendo todos los cargos
+adicionales que procedan, como los tributos**. Hay una **circular interpretativa de SERNAC sobre
+aerolíneas y agencias** apoyada en ese artículo, y en turismo SERNAC exige informar el **precio
+total del servicio incluyendo IVA, impuestos, pasajes, estadía, transporte y alimentación**.
+**Medición propia del regulador:** un **reporte de publicidad de aerolíneas** de SERNAC califica de
+**«precio incompleto»** la publicidad que muestra sólo la tarifa base y excluye el **cargo por
+emisión**, y **nombra el caso de Sky Airline**. *Esto es lo más parecido en LATAM a un caso
+testigo citable: el regulador ya publicó el patrón y el nombre.*
+
+Dato de 2026 que **no** es una resolución: en **noviembre de 2026** un diputado anunció que oficiaría
+a SERNAC por un alza de pasajes Calama–Santiago (de ~120.000 a hasta 600.000 CLP). **Es una denuncia
+parlamentaria, no una decisión** — no citarla como precedente.
+
+**Argentina, Colombia, Perú: HUECO DECLARADO DE COBERTURA, NO BAJA ACTIVIDAD.** La búsqueda de una
+norma o resolución argentina sobre precio final en publicidad de aerolíneas u hoteles **no devolvió
+nada**, y no busqué por separado en la Secretaría de Comercio ni en la normativa de defensa del
+consumidor argentina. Colombia y Perú no se buscaron en este plano. **Séptima pasada consecutiva de
+travel en que LATAM resulta estar por delante de su narrativa y a la vez con los tres mercados
+grandes fuera de cobertura.**
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -5847,3 +6134,66 @@ comprador. Se cotiza coordinación, no autoservicio.
 **El riesgo técnico que hay que cotizar explícitamente:** el entregable es un **cliente delgado sobre un registro soberano** (Patrón 34). La norma no vence dentro del repo — `338/97` y `2026/1383` aparecen en **0 de 12 repos** porque no hay nada que copiar. Lo que vence es el **esquema**: `rcites` 1.4.0 (2026-10-15) existe porque Species+ cambió la forma de las listas tras CoP20 (2026-03-05), **≈7 meses de desfase**. El compromiso que se firma no es «la norma al día» sino «el parser al día frente a un proveedor que cambia el esquema sin aviso».
 
 **Segmentación que corrige el instinto:** el mercado no es la interdicción criminal (**US$28.400-39.500 M** de comercio ilegal) sino la **documentación del comercio legal** (**US$220.000-300.000 M**), entre 6 y 9 veces mayor. Y el canal se elige por **commodity**, no por modo: marfil y escamas a granel se habrían mudado al mar; fauna viva e invertebrados exóticos siguen en el aéreo de pasajeros — que es exactamente donde está Avianca.
+
+### Añadido 2026-12-03 (pasada 30) — posicionamiento Globant en el plano del precio total
+
+**La frase que ordena la venta:** *una sola pantalla de precio, cuatro deberes incompatibles, y el
+único que retrocedió en 2026 es el estadounidense.* Un cliente global no tiene un problema de
+cumplimiento: tiene un problema de **variación por jurisdicción sobre un artefacto único**.
+
+**Por qué Globant puede entrar hoy y no es un argumento genérico.** Las tres barreras habituales no
+están:
+
+- **No hay incumbente a batir.** Los trece verificadores del plano están a **0 estrellas** y **once
+  no tienen licencia** (`agents/top.md`, pasada 30). No hay herramienta bendecida por el regulador
+  (a diferencia de PEAT en media) ni lista de aprobados.
+- **No hay puerta de entrada.** De los cuatro tipos de puerta que la flota tiene catalogados
+  —acreditación (DSA art. 40), incorporación/nacionalidad (CAC), certificación/lista de dispositivos
+  aprobados (DPP/AMWA) y el **incumbente a honorario contingente** (retail pasada 23)— **ninguno
+  aplica**. Este plano **no tiene puerta**: es el caso más abierto que ha medido este KB.
+- **El dato es público.** La página de precio es el artefacto, y se mide desde un navegador. No hace
+  falta acceso a dato comercialmente sensible, que es lo que vació el plano de fondos comerciales de
+  retail.
+
+**Lo que sí hay que batir, y es lo único:** la creencia del cliente de que esto lo resuelve su equipo
+de *pricing* con una hoja de cálculo. Se bate con una medición, no con una lámina: **correr el
+auditor de tres puntos de control contra su propio embudo en las cuatro regiones y mostrar la brecha
+en moneda.** El precedente coreano da el orden de magnitud a esperar (+10 % en el caso Jeju; +62 %
+en el caso de prensa de 2026) y el británico da el coste de no hacerlo (**4,2 M £ + 760.000 £ de
+reembolsos** a la primera multa).
+
+**Las tres ventas, ordenadas por cercanía de caja:**
+
+| # | Venta | Región | Por qué ahora | Entregable |
+| --- | --- | --- | --- | --- |
+| 1 | **Remediación bajo investigación abierta** | **EMEA / Reino Unido** | El CMA tiene **casos abiertos contra Ryanair, Secret Escapes, Caledonian Travel, Trainline y Virgin Atlantic**, y ya multó tres veces. **Hay compradores con expediente abierto hoy** | Auditoría CMA209 del embudo + el par «primer precio / total final» registrado por reserva como prueba de cumplimiento |
+| 2 | **Preparación con fecha** | **APAC** | **India 2027-01-01** (autoauditoría anual + certificado exhibido) y **Australia 2027-07-01**. Dos fechas futuras y dos aerolíneas indias ya nombradas por la CCPA | El generador del **artefacto**: la autoauditoría anual y el certificado, producidos desde el propio embudo |
+| 3 | **La segunda condición brasileña** | **LATAM** | Senacon **NT 40/2026**: divulgar no excluye la abusividad; el cargo debe **corresponder a un servicio prestado** | Mapa cargo → contraprestación: el único entregable del plano que **ningún** software abierto hace |
+
+**La venta nº 2 es la estratégicamente mejor y la nº 1 la de caja más rápida.** La nº 2 lo es porque
+India convierte la prohibición en **un documento que alguien debe producir cada año** — y un
+documento obligatorio se automatiza, mientras una prohibición sólo se teme. Es la misma apuesta que
+retail pasada 23 formuló para Corea y Australia en fondos comerciales; **este plano la pone a prueba
+un año antes y en otra rama del derecho.**
+
+**El activo técnico que Globant puede dejar y que hoy no existe en ninguna parte:** `is_unavoidable`
+como campo de primera clase por cargo, más la proyección al primer precio mostrado, **aportado como
+PR a `TelivityAI/haip`** (Apache-2.0, la especificación del propio proyecto ya enuncia el deber en
+`specs/domain-4-lodging-agents.md:175` y el esquema no lo implementa). Es un puente corto, en un
+proyecto permisivo, sobre una obligación que el proyecto **ya escribió** — y deja a Globant como
+autor del concepto en el vertical abierto.
+
+**Qué NO prometer, y hay que decirlo en la primera reunión:**
+
+- **No prometer cumplimiento estadounidense aéreo.** La regla del DOT de 2024 **fue anulada el
+  2026-02-03** y el propio DOT **retiró los requisitos el 2026-07-02**, restaurando los estándares de
+  2011. Vender «obligación» ahí es vender algo que no existe. Lo que sí existe en EE.UU. es
+  **alojamiento** (Part 464, vigente) y, sobre todo, **los fiscales generales estatales** —
+  **seis acuerdos de Texas**, Booking 9,5 M USD y **Hyatt 1,25 M USD en 2026-02**.
+- **No prometer un verificador universal.** Brasil exige la contraprestación del cargo; el Reino
+  Unido exige meter **la tasa turística extranjera** con **tipo de cambio mostrado**; la UE exige
+  **desglose de importes** y además **mantener los suplementos opcionales FUERA** del precio final.
+  Las reglas no son un superconjunto una de otra: **una pasa, otra falla.**
+- **No citar las magnitudes como referencia.** Los ~3.000 M USD de *resort fees* y el «menos del
+  6 % de los hoteles» son **secundarios y no auditados**; sirven para justificar **medir el embudo
+  del cliente**, no para dimensionar un negocio.

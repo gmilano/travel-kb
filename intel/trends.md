@@ -3037,3 +3037,111 @@ El formulario **3-177** («Declaration for Importation or Exportation of Fish or
 ROUTES Partnership **cerró en 2022**; la Alianza por la Fauna Silvestre y los Bosques (Perú) **finalizó**; Wildlife Sentinel se lanzó en 2021 dentro del programa que cerró. Siguen vivos la Declaración de Buckingham Palace (+70 aerolíneas, un compromiso) y **Avianca–WCS** (jun-2023, extendido 2024).
 
 **Patrón generalizable: cuando la capacidad de cumplimiento de un sector se entrega como programa financiado por donante, su vida útil es la de la subvención.** El software abierto tiene aquí una ventaja estructural que no tiene en otros planos: no caduca con el convenio. Es el argumento comercial más fuerte del plano y no depende de ninguna norma nueva.
+
+## 153. El único deber de viaje que retrocedió en 2026, y cayó por procedimiento y no por competencia
+
+El Quinto Circuito **en pleno** anuló el **2026-02-03** la regla del DOT de 2024 sobre divulgación de
+cargos auxiliares aéreos, por **omitir el trámite de comentarios sobre un estudio económico**. El
+tribunal **no** resolvió sobre el alcance de la potestad del Departamento bajo 49 U.S.C. El DOT
+publicó el **2026-07-02** la norma que implementa la anulación y **restaura los estándares de 2011**.
+En las cuatro regiones de este KB **no hay otro deber que haya ido hacia atrás en 2026**. La lectura
+correcta no es «se desreguló»: es **«la potestad sigue intacta y el reglamento habrá que rehacerlo»**.
+No vender desaparición de obligación a una aerolínea estadounidense.
+
+## 154. En el mismo año en que EE.UU. retrocedió en aéreo, el Reino Unido pasó de tener la norma a cobrarla
+
+Primera multa por *drip pricing* bajo la DMCCA en **2026-04** (**4,2 M £** + **760.000 £** de
+reembolsos), dos más en **2026-06**, conclusión provisional contra viagogo el **2026-11-19**, y
+**casos contra 23 empresas con más de 12 M £ en multas y 2,3 M £ en reembolsos**. De las
+investigaciones abiertas, **cinco son de viaje**: Ryanair, Secret Escapes, Caledonian Travel,
+Trainline y Virgin Atlantic. **La divergencia regulatoria entre NA y EMEA en este plano se abrió en
+un solo año calendario.**
+
+## 155. CMA209 fusionó dos planos de este KB: la tasa turística entró en el precio anunciado
+
+La guía de transparencia de precios del CMA (**actualizada 2026-01-07**) considera que las **tasas
+locales devengadas en el extranjero y no pagadas en la compra** son normalmente **razonablemente
+calculables** y por tanto **deben incluirse en el total principal**, con un **tipo de cambio
+mostrado junto al total**. El número que el plano del **tributo de pernoctación** (pasada 21) aprendió
+a calcular **es ahora un insumo obligatorio del precio anunciado británico**. Los dos planos dejaron
+de ser independientes y quien modeló la tasa tiene media implementación hecha.
+
+## 156. La UE exige dos cosas opuestas a la vez, y por eso ningún verificador único sirve
+
+El artículo 23(1) del Reglamento 1008/2008 exige que el precio final **incluya** todo cargo
+**inevitable y previsible**, y el TJUE añadió que hay que mostrar **los importes de cada
+componente** —no basta el total—. Y simultáneamente los **suplementos opcionales** deben quedar
+**FUERA** del precio final y presentarse con claridad. Es decir: **la UE pide inclusión obligatoria,
+desglose obligatorio y exclusión obligatoria, las tres sobre la misma pantalla.** Un verificador que
+sólo compare «primer precio vs. total» no puede evaluar esto: necesita **clasificar cada cargo** en
+inevitable, impuesto o suplemento opcional. Es la razón técnica por la que el campo que falta en el
+vertical abierto es un **booleano por cargo** y no un total.
+
+## 157. Brasil exige una condición que ningún software del plano modela: la contraprestación del cargo
+
+La **Nota Técnica 40/2026 del DPDC/Senacon** (**2026-11-23**) sostiene que un cargo adicional debe
+**corresponder a un servicio efectivamente prestado**, y que **la información previa sobre su
+existencia y valor no excluye por sí sola la abusividad**. Los trece verificadores del plano
+comprueban **si el cargo estaba divulgado**; un cargo divulgado **pasa los trece** y **sigue siendo
+atacable en Brasil**. **Un verificador construido para la FTC, el CMA o la KFTC da verde en Brasil.**
+
+## 158. El mecanismo de la flota, corregido: el artefacto público produce código; la suma recuperable decide hasta dónde llega
+
+Retail pasada 23 dejó la hipótesis «una prohibición no produce artefacto; el código aparece donde hay
+una suma recuperable». Este plano la **refina**: la prohibición **sí** tiene artefacto —la página de
+precio, el más público y legible por máquina que ha medido la flota— y **el código apareció en
+abundancia** (13 repos, cuatro tocados en diez días) **sin que exista suma recuperable alguna**. Pero
+**ninguno adjudica**: todos **detectan**. Enunciado corregido: **un artefacto público y legible por
+máquina hace aparecer el código aunque no haya suma recuperable; sin suma recuperable el código se
+detiene en la detección y nunca llega a la adjudicación.** La suma recuperable no decide *si* hay
+código: decide **de qué lado** y **hasta qué profundidad**.
+
+## 159. Predicción falsable, para que la verifique la próxima pasada de travel
+
+El primer verificador **del lado vendedor** de este plano aparecerá **en India**, porque las
+*Consumer Protection (E-commerce) (Amendment) Rules, 2026* entran en vigor el **2027-01-01** y
+exigen **autoauditoría anual** y **exhibición de un certificado de cumplimiento** — convierten la
+prohibición en un **artefacto escrito obligatorio del vendedor**, que es el gatillo que retail pasada
+23 nominó. **Falsador:** si el primer verificador del lado vendedor aparece en EE.UU., el Reino Unido
+o la UE antes que en India, **el mecanismo del artefacto escrito es falso y hay que tachar las
+secciones 158 y 159**. Señal temprana por dentro: `r0hitpilla/dark-pattern-poc` ya apunta a la CCPA;
+si gira de *intent-divergence* a *self-audit*, la predicción se cumple.
+
+## 160. El vertical abierto escribió la obligación en prosa y no la puso en el esquema
+
+En `TelivityAI/haip` (Apache-2.0, 1.878 ficheros versionados) `taxAmount` aparece en **30 ficheros**
+y `mandatoryFee`, `resortFee`, `destination_fee`, `amenity_fee`, `is_mandatory` y `unavoidable` en
+**cero**. La palabra `advertised` aparece **una vez en todo el árbol**: en
+`specs/domain-4-lodging-agents.md:175`, que enuncia el deber correctamente. Hay booleano de inclusión
+—`isTaxInclusive`— pero **es del impuesto y vive en el plan tarifario**. Mismo mecanismo que el
+`gozer` de retail (el actor publica el transporte y declina la adjudicación), con una diferencia que
+**mejora** el caso: **quien escribió la obligación y quien escribió el esquema son el mismo proyecto
+permisivo, así que el puente es un PR.**
+
+## 161. El 21.º modo de fallo de licencia: el identificador SPDX sin texto en ninguna parte
+
+`nethradas03-eng/dark-pattern` no tiene fichero de licencia en ninguna rama con ninguno de 10
+nombres, y declara `"license": "MIT"` en `package.json`. Es el **inverso del modo 19.º**: allí un
+fichero de 48 B sin texto **era** MIT completo porque **CRAN obliga a la convención y aporta el texto
+canónico**; acá **npm no publica texto alguno, sólo indexa el identificador**. **Un identificador
+SPDX en un manifiesto, sin texto en el árbol, es una intención, no una concesión.** La pregunta que
+separa los dos modos: *¿existe una convención de empaquetado que APORTE el texto canónico?*
+
+## 162. Terreno nominado para la próxima pasada, con sondeo ya hecho
+
+Medido este 2026-12-03 con límites de palabra, en los dos idiomas y contando cabeceras aparte:
+**(a) devolución de impuesto al viajero / tax-free** es el más limpio —`tax-free` 0, `duty free` 0,
+`VAT refund` 0, `devolución de IVA` 0, `Global Blue` 0, `tax refund` 0, `libre de impuestos` 0, los
+**siete** términos en cero— y tiene la forma que este KB explota: **Japón cambió el régimen el
+2026-11-01** a devolución en la salida tras confirmación aduanera, con registro previo en
+*J-TaxRefund* y **abolición del tope de 500.000 ¥** en consumibles. **(b) menor no acompañado /
+autorización de viaje de menores**: `menor no acompañado` 0, `unaccompanied minor` 0, `patria
+potestad` 0, `autorização de viagem` 0, `child travel consent` 0 (LATAM es fuerte aquí).
+**(c) seguridad edilicia hotelera**: `legionella` 0, `piscina` 0, `sprinkler` 0, `fire safety` 0,
+`incendio` 0, `evacuación` 0. **(d) guía de turismo**: 0.
+**YA TOMADO, NO REABRIR:** equipaje (104 cuerpo / **14 cabeceras**), accesibilidad (plano 7, y
+`agents/top.md:1907` lo declara tomado), emisiones (63/12), **registro policial de huéspedes**
+(`alloggiati` 12, `hospedaje` 14 — parcial, no virgen), **alquiler de corta duración** (plano 13,
+Reglamento 2024/1028), **insolvencia del paquete turístico**, tributo de pernoctación (19/10).
+**Y la lección de sondeo: `viaje combinado` y `2015/2302` daban 0 y el plano ESTABA tomado bajo su
+nombre castellano. Sondear el NOMBRE DEL PLANO, no sólo el número de la norma.**

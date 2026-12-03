@@ -11,6 +11,97 @@ updated: 2026-12-03
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-03 — trigésima pasada (plano del precio total: el deber está en la especificación y no en el esquema; y el 21.º modo de fallo de licencia)
+
+### Consolidado de licencias, leídas byte a byte
+
+| Repo | Fichero | Bytes | sha256 (12) | Veredicto |
+| --- | --- | --- | --- | --- |
+| [`aruneshmathur/dark-patterns`](https://github.com/aruneshmathur/dark-patterns) | `LICENSE` | 94.216 | `cb8f1fd6fb65` | **GPL-3.0 completo** — el corpus canónico del plano es copyleft |
+| [`yamanalab/ec-darkpattern`](https://github.com/yamanalab/ec-darkpattern) | `LICENSE` | 11.357 | `c71d239df917` | Apache-2.0 canónico |
+| [`microsoft/playwright`](https://github.com/microsoft/playwright) | `LICENSE` | 11.601 | `45873d00a0dd` | Apache-2.0 — **QUINTO tamaño Apache distinto en el registro de la flota** |
+| [`microsoft/playwright`](https://github.com/microsoft/playwright) | `NOTICE` | 254 | `6d602191187b` | Atribución a Puppeteer; **confirma la regla de retail (modo 11.º): el `NOTICE` entra en el barrido** |
+| [`slasert/DarkPatternGuard`](https://github.com/slasert/DarkPatternGuard) | `LICENSE` | 1.087 | `7c206c3a11d2` | MIT |
+| [`stefan-mcf/shopify-revenue-leak-auditor`](https://github.com/stefan-mcf/shopify-revenue-leak-auditor) | `LICENSE` | 1.073 | `e6e3af7291c7` | MIT |
+| [`nethradas03-eng/dark-pattern`](https://github.com/nethradas03-eng/dark-pattern) | — | — | — | **MIT sólo en `package.json`; ningún fichero (modo 21.º)** |
+| 10 detectores restantes | — | — | — | **Ningún fichero de licencia en la raíz** (10 nombres × `main`/`master`) |
+
+**El tamaño sigue sin separar nada: cinco tamaños Apache ya en el registro** — 563 B (puntero ⇒
+concesión completa), 953 B (genuinamente acotado ⇒ no concede nada), 10.733/10.786 B (canónico sin
+apéndice), 11.343-11.358 B (canónico), y ahora **11.601 B** (Playwright, canónico + encabezado
+propio). **Leer, no medir.**
+
+### Modo de fallo 21.º — la licencia que existe SÓLO como campo de manifiesto, sin ningún texto
+
+`nethradas03-eng/dark-pattern` **no tiene fichero de licencia en ninguna rama ni con ninguno de los
+10 nombres**, y su `package.json` dice `"license": "MIT"`. GitHub lo puntúa `null`.
+
+Es el **inverso exacto del modo 19.º de la pasada 29**: allí había un fichero de 48 B sin texto y la
+concesión vivía en `DESCRIPTION` **porque CRAN obliga a esa convención y aporta el texto canónico**.
+Acá **no hay convención que aporte texto alguno**: npm no publica el texto de la licencia, sólo
+indexa el identificador. Queda una **declaración de intención sin concesión escrita**.
+
+**Regla: un identificador SPDX en un manifiesto, sin texto de licencia en ninguna parte del árbol,
+no es una licencia utilizable — es una intención.** Tratarlo como el modo 19.º (donde sí había
+texto por convención del ecosistema) es el error que hay que evitar. Distinguir los dos exige
+preguntar: *¿existe una convención de empaquetado que APORTE el texto canónico?* Para CRAN, sí.
+Para npm, **no**.
+
+### El dato estructural del plano: el deber está escrito en la especificación y ausente del esquema
+
+Medido sobre `TelivityAI/haip` (Apache-2.0, 63★, 44f, push 2026-11-30), **1.878 ficheros versionados**,
+clonado y recorrido entero:
+
+| Término | Ficheros que lo contienen | Lectura |
+| --- | --- | --- |
+| `taxAmount` | 30 | El impuesto está modelado en toda la aplicación |
+| `mandatoryFee` | 0 | — |
+| `resortFee` | 0 | — |
+| `destination_fee` | 0 | — |
+| `amenity_fee` | 0 | — |
+| `is_mandatory` | 0 | — |
+| `unavoidable` | 0 | — |
+| `advertised` | **1** | **Y ese 1 es un documento de especificación, no código** |
+
+`resort_fee` aparece en **un** fichero y `RESORT_FEE` existe **sólo como valor de cadena en un
+fixture de test del módulo de impuestos** (`apps/api/src/modules/tax/tax.service.spec.ts:612`). El
+motor real es un **motor genérico de reglas de impuesto** (`tax_rules` con `code`, `type`, `rate`,
+y un tipo `split_component` añadido para que los hoteles alemanes repartan un desayuno entre IVA
+7 % y 19 % — es decir, **un motor fiscalmente sofisticado**). Hay un booleano de inclusión, pero
+**es para el impuesto y vive en el plan tarifario**: `isTaxInclusive?: boolean`
+(`apps/api/src/modules/rate-plan/dto/create-rate-plan.dto.ts:87`).
+
+Y la especificación **sí sabe exactamente cuál es el deber** — `specs/domain-4-lodging-agents.md:175`:
+«*Must include ALL mandatory fees in total (resort fees, facility fees, destination fees often
+excluded from advertised rate)*», y la línea 169 pide «*base rate + taxes + resort fees + mandatory
+fees (the REAL price)*».
+
+> **La obligación está escrita en prosa, en el repositorio, por el propio proyecto — y el esquema
+> ofrece un motor de impuestos y ningún concepto de cargo obligatorio.** La palabra `advertised`
+> aparece **una vez en 1.878 ficheros** y es esa línea de especificación.
+
+Es el mismo mecanismo que retail pasada 23 midió en `walmartlabs/gozer` (el comprador publicó el
+transporte y declinó la adjudicación, por escrito), con una diferencia que **mejora el caso
+comercial**: acá quien escribió la obligación y quien escribió el esquema son **el mismo proyecto
+abierto**, así que **el puente es un PR, no una negociación**. Falta un booleano por cargo
+(«¿inevitable?») y la proyección de ese booleano al primer precio mostrado.
+
+### Confirmaciones de instrumento de esta pasada
+
+1. **El 422 del endpoint de búsqueda NO es certificado de defunción** (regla de retail pasada 23,
+   reproducida aquí **tres veces**): `slasert/DarkPatternGuard`, `videoworkflow/cookiepopup` y
+   `yealexchen/flyai` devuelven 422 y **los tres están vivos** por `ls-remote`.
+   **`ls-remote` para existencia, `search/repositories` para estrellas. Nunca al revés.**
+2. **El `pushed_at` vuelve a divergir del commit de la rama por defecto** (5.ª vez en este KB):
+   `aruneshmathur/dark-patterns` tiene `pushed_at` 2019-08-06 — coherente —, pero
+   `yamanalab/ec-darkpattern` tiene `pushed_at` 2025-03-16 **y es el corpus que todo el plano usa**:
+   lo vivo del plano son los forks, no el corpus.
+3. **La ventana `grep` de ancho fijo volvió a fallar y esta vez sobre el propio KB**: un
+   `grep -o '.\{100\}2024/1028.\{140\}'` devolvió **cero** líneas para un término que tiene **7
+   apariciones**, porque los aciertos estaban a menos de 100 caracteres del inicio de línea. *Casi
+   declaré virgen un plano que el KB ya tenía (el del Reglamento 2024/1028, plano 13).*
+   **Usar `grep -n` y cortar, nunca una ventana de ancho fijo.**
+
 ## 2026-12-03 — vigesimonovena pasada (plano de la especie protegida: el plano más limpio en licencias que ha medido este KB, y dos modos nuevos de fallo, 19.º y 20.º)
 
 **Consolidado de licencias, 12 repos distintos, todas leídas byte a byte:** 7 MIT (4 de ellos **invisibles para GitHub**), 1 BSD-3-Clause, 1 CC-BY-4.0 (no apta para software), 1 sin licencia alguna. **Cero GPL, cero copyleft de fichero, cero licencias condicionadas a plataforma.** Es lo contrario del plano del animal vivo de la pasada 28, cuya capa de identificación era íntegramente copyleft.

@@ -2551,3 +2551,98 @@ De los 8 «repos» de datos CITES que mis primeras búsquedas dieron por distint
 Los resúmenes de búsqueda nombraron un proyecto de **VIDA-NYU** sobre tráfico de fauna en marketplaces (ligado al paper «A Cost-Effective LLM-based Approach to Identify Wildlife Trafficking in Online Marketplaces») **sin dar el slug**. Derivé dos candidatos del nombre de la organización y ambos resultaron 404 en `ls-remote`: `VIDA-NYU/wildlife-trafficking` y `VIDA-NYU/wildlife_trafficking`. Se publican como código inline, nunca como enlaces.
 
 **La lección es una vuelta de tuerca a la regla de la pasada 23 de retail** («nunca derivar un slug de una ventana de grep»): tampoco se deriva un slug del **nombre de la organización** que menciona un resumen. Si el resumen no trae la URL, el repo no está encontrado todavía. La herramienta correcta resultó ser `gh api -X GET search/repositories`, que entregó 7 repos reales que ninguna búsqueda web había mostrado — incluido `pycites`, que un resumen declaró explícitamente inexistente («did not surface a comprehensive Python client»).
+
+## Trigésima pasada (2026-12-03) — el plano del precio total: el deber está escrito en la especificación y ausente del esquema, y es el único deber del KB que RETROCEDIÓ en 2026
+
+**El plano.** Quién debe mostrar, en el primer precio que ve el viajero, los cargos que no puede
+evitar: *resort fee*, *facility fee*, *destination fee*, cargo por emisión, suplemento individual,
+tasa de arena. No es el tributo de pernoctación (plano 21, 10 cabeceras, ya tomado): ahí el cobro lo
+impone el Estado. Acá lo impone el vendedor. **La frontera entre los dos planos la borró el propio
+regulador británico** y eso se registra abajo.
+
+**Sondeo anclado de 20 términos ANTES de cualquier búsqueda web**, con límites de palabra y
+contando cabeceras por separado: `resort fee` 0, `junk fee` 0, `drip pricing` 0, `mandatory fee` 0,
+`cargo obligatorio` 0, `all-in pricing` 0, `tarifa total` 0, `precio total` 0, `precio final` 0,
+`total price` 0, `desglose de precio` 0, `transparencia de precios` 0, `price transparency` 0,
+`dark pattern` 0, `patrón oscuro` 0, `Part 464` 0, `SB 478` 0, `DMCCA` 0, `Webjet` 0,
+`unfair trading practices` 0. Sólo dos términos vecinos daban señal y **ninguno es este plano**:
+`16 CFR` 3 (todas la **Part 465**, la regla de reseñas falsas) y `Digital Fairness` 5 (el DFA ya
+está en el KB, `intel/trends.md:2327`). Cero cabeceras en los 20 términos.
+
+**Lección de instrumento, y corrige mi propio sondeo:** `viaje combinado` 0 y `2015/2302` 0 me
+hicieron creer que el plano del paquete turístico estaba virgen. **Está tomado** — vive bajo
+«insolvencia del paquete turístico» (`intel/market.md:2367`). *Sondear en un solo idioma y con el
+número de la directiva no alcanza: hay que sondear también el NOMBRE CASTELLANO DEL PLANO.*
+
+### Los agentes del plano, medidos uno por uno el 2026-12-03
+
+Existencia por `git ls-remote` (autoritativa), estrellas por `search/repositories` (autoritativa),
+**licencia leída byte a byte en la raíz probando 10 nombres × `main`/`master` + los manifiestos de
+empaquetado** (regla de la pasada 29).
+
+| Agente | Repo | Licencia (leída, no inferida) | ★ | Último push | Qué hace, medido |
+| --- | --- | --- | --- | --- | --- |
+| dark-pattern-detector | [`cagataycode/dark-pattern-detector`](https://github.com/cagataycode/dark-pattern-detector) | **Ningún fichero de licencia** | 0 | 2026-11-24 | Extensión Chrome local; marca *drip pricing* y add-ons pre-tildados y **nombra el sesgo cognitivo** que explota cada uno. Trae tienda de prueba EN/DE |
+| darksight | [`Vamp6969/darksight`](https://github.com/Vamp6969/darksight) | **Ningún fichero de licencia** | 0 | 2026-10-30 | Agente web encubierto; *drip pricing*, urgencia falsa, *basket sneaking*, trampas de suscripción |
+| dark-pattern-poc | [`r0hitpilla/dark-pattern-poc`](https://github.com/r0hitpilla/dark-pattern-poc) | **Ningún fichero de licencia** | 0 | 2026-10-19 | *Intent-divergence testing* contra las Guidelines CCPA 2023 de India con LLM locales; mide la brecha primer precio → total final |
+| Dark-Pattern-Hidden-Fee-Detector | [`Nitheesh222/Dark-Pattern-Hidden-Fee-Detector`](https://github.com/Nitheesh222/Dark-Pattern-Hidden-Fee-Detector) | **Ningún fichero de licencia** | 0 | 2026-09-22 | Detector de cargo oculto en checkout |
+| dark-pattern | [`nethradas03-eng/dark-pattern`](https://github.com/nethradas03-eng/dark-pattern) | **MIT SÓLO en `package.json`; ningún fichero** (modo 21.º) | 0 | 2026-10-26 | Extensión Chrome; urgencia/escasez/costes ocultos con *suspicion score* por página |
+| darkscan | [`vinnnnay/darkscan`](https://github.com/vinnnnay/darkscan) | **Ningún fichero de licencia** | 0 | 2026-10-19 | Escáner de patrones oscuros |
+| DarkPatternDetector | [`AbdullahShakir8/DarkPatternDetector`](https://github.com/AbdullahShakir8/DarkPatternDetector) | **Ningún fichero de licencia** | 0 | 2026-11-30 | Detector de patrones oscuros |
+| DARKROOM | [`kunal-jha-17/DARKROOM`](https://github.com/kunal-jha-17/DARKROOM) | **Ningún fichero de licencia** | 0 | 2026-10-25 | Detector de patrones oscuros |
+| ML_PBL | [`harisowmiyen-rgb/ML_PBL`](https://github.com/harisowmiyen-rgb/ML_PBL) | **Ningún fichero de licencia** | 0 | 2026-09-24 | Clasificador ML de patrones oscuros (trabajo académico) |
+| zhapto | [`holybeefeater/zhapto`](https://github.com/holybeefeater/zhapto) | **Ningún fichero de licencia** | 0 | 2026-12-02 | Detector de patrones oscuros; push del día anterior a esta medición |
+| checkout-auditor | [`anthonyrodrigues443/checkout-auditor`](https://github.com/anthonyrodrigues443/checkout-auditor) | **Ningún fichero de licencia** | 0 (1 fork) | 2026-09-23 | **Lo más cercano a un verificador del lado vendedor**: recorre el checkout y registra la factura visible en **tres puntos de control** (primer precio, carrito, total final), **se detiene antes del pago** y entrega los puntos a Python plano |
+| shopify-revenue-leak-auditor | [`stefan-mcf/shopify-revenue-leak-auditor`](https://github.com/stefan-mcf/shopify-revenue-leak-auditor) | **MIT**, 1.073 B, sha256 `e6e3af7291c7`; `pyproject.toml` declara `license = "MIT"` + `license-files` | 0 | 2026-11-24 | Auditoría de página pública con captura Playwright y chequeos heurísticos |
+| DarkPatternGuard | [`slasert/DarkPatternGuard`](https://github.com/slasert/DarkPatternGuard) | **MIT**, 1.087 B, sha256 `7c206c3a11d2` | n/d (422) | n/d (422) | Fork del corpus `ec-darkpattern`: 2.029 filas de 956 ids de origen, partido por página en 1.610/200/219 |
+
+**Trece agentes reales, trece a CERO ESTRELLAS, once de trece SIN NINGÚN FICHERO DE LICENCIA.**
+No hay relleno: son los trece que sobrevivieron a `ls-remote`. Dos murieron (abajo).
+
+### El hallazgo del plano: hay oferta, y se detuvo en DETECTAR
+
+Los trece miran la página **desde afuera**. Ninguno sirve al hotel, a la aerolínea ni a la OTA que
+tiene el deber. Y eso **refina —no confirma— la hipótesis que retail pasada 23 dejó a la flota**
+(«una prohibición no produce artefacto; el código aparece donde hay una suma recuperable»).
+
+Acá la prohibición **sí** tiene artefacto, y es el más público que ha medido esta flota: **la página
+de precio, renderizada, idéntica para el regulador y para cualquiera con un navegador.** El coste de
+construir es casi cero, y por eso **el código existe en abundancia** — trece repos en tres meses,
+contra los *cero* repos APAC/LATAM del plano de fondos comerciales de retail. Pero **ninguno
+adjudica**: no hay suma recuperable por consumidor (son 30-40 USD por noche, no una deducción de
+seis cifras), así que nadie construyó el lado que *justifica* un cargo, sólo el que lo *señala*.
+
+> **Mecanismo corregido, para toda la flota:** un artefacto PÚBLICO Y LEGIBLE POR MÁQUINA hace que
+> el código aparezca aunque no haya suma recuperable — pero **sin suma recuperable el código se
+> detiene en la DETECCIÓN y nunca llega a la ADJUDICACIÓN.** La suma recuperable no determina *si*
+> hay código: determina *de qué lado* y *hasta qué profundidad*.
+
+**Predicción falsable, fechada, para la próxima pasada de travel:** el primer verificador **del lado
+vendedor** aparecerá **en India**, porque las *Consumer Protection (E-commerce) (Amendment) Rules,
+2026* entran en vigor el **2027-01-01** y exigen al vendedor un **autoauditoría anual** y la
+**exhibición de un certificado de cumplimiento** — es decir, convierten la prohibición en un
+**artefacto escrito obligatorio del lado del vendedor**, exactamente la condición que retail pasada
+23 nominó como gatillo. Si el primer verificador del lado vendedor aparece en EE.UU., el Reino Unido
+o la UE antes que en India, **el mecanismo del artefacto escrito es falso y hay que tachar esta
+sección**. Señal temprana a vigilar: `r0hitpilla/dark-pattern-poc` ya apunta a la CCPA — si gira de
+*intent-divergence* a *self-audit*, la predicción se cumple por dentro.
+
+### Slugs muertos, publicados como código y nunca como enlace (8.º y 9.º de este KB)
+
+- `minical/minical` — un resumen de búsqueda lo describió como «open-source PMS» con motor de
+  reservas, control de inventario y módulo CRM. **404 en `ls-remote`.**
+- `citp/dark-patterns` — un resumen de búsqueda lo recomendó como el dataset de taxonomía de
+  «1.800 dark patterns». **404 en `ls-remote`.** El repo vivo es `aruneshmathur/dark-patterns`.
+
+**Dos controles negativos correctamente muertos.** Ambos venían *descritos funcionalidad por
+funcionalidad* por el resumen, uno de ellos con módulos enumerados. Décima pasada consecutiva de la
+flota en que un resumen de búsqueda describe en detalle un repositorio que no existe.
+
+### Corrección a una afirmación de resumen de búsqueda, medida
+
+Un resumen afirmó que `yealexchen/flyai` (asistente de viaje sobre Fliggy MCP) es «fully open source
+under the MIT license». **Medido: ningún fichero de licencia en la raíz** (10 nombres × `main`/`master`)
+y ningún campo de licencia en los manifiestos probados; el endpoint de búsqueda devuelve **422** y el
+repo **está vivo** (`ls-remote` OK, HEAD `214bfcc62740`). *Una afirmación de licencia en prosa de un
+resumen no es una licencia.* Para el plano agentic de viaje el repo sigue siendo interesante; para
+construir encima, **no es utilizable hoy**.
