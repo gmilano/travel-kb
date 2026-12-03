@@ -11,6 +11,46 @@ updated: 2026-12-03
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-03 — vigesimoquinta pasada (plano de la compensación: la aritmética es permisiva y la entrega es copyleft; y `raw.githubusercontent.com` sí resuelve, al contrario de lo que la flota creía)
+
+**El censo del plano:** 7 repos vivos de 9 candidatos, **0 estrellas entre todos**, 4 sin ningún
+fichero de licencia. Detalle completo en `agents/top.md`.
+
+**El movimiento real de la semana está en la capa de insumos, no en las herramientas.** Medido el
+sustrato que alimenta el cálculo, aparece una asimetría de licencia que decide la arquitectura:
+
+| Repo | Licencia (medida) | ★ | pushed_at | Rol en el plano |
+|---|---|---|---|---|
+| `davidmegginson/ourairports-data` | **Unlicense** | 539 | 2026-12-03 | Coordenadas — **la única fuente en dominio público**; commit del día |
+| `mwgg/Airports` | **MIT** | 810 | 2026-10-01 | ~28k aeropuertos en un JSON |
+| `jpatokal/openflights` | AGPL-3.0 | 1.687 | 2026-12-02 | El dataset más citado del vertical, y no es embebible |
+| `openskynetwork/opensky-api` | GPL-3.0 | 476 | 2026-11-28 | Llegada real (ADS-B) |
+| `docusealco/docuseal` | AGPL-3.0 | 19.214 | 2026-11-30 | Firma de la carta |
+| `documenso/documenso` | AGPL-3.0 | 15.989 | 2026-12-02 | Firma (alternativa) |
+| `n8n-io/n8n` | **Sustainable Use License v1.0** | 212.936 | 2026-12-03 | Orquestación — **no apta para entregable facturado** |
+| `espocrm/espocrm` | AGPL-3.0 | 3.694 | 2026-12-02 | Expediente del caso |
+| `camunda/camunda` | `spdx = null`, **sin leer** | 4.371 | 2026-12-03 | BPMN de adjudicación |
+
+**Las dos fuentes permisivas de coordenadas son el activo del plano** — y una de ellas
+(`ourairports-data`, Unlicense) tuvo push **hoy**. Todo lo demás que rodea al cálculo es copyleft
+o *source-available*.
+
+### ★★★ Corrección de capacidad que vale para las doce KBs
+
+La pasada 71 de *media* registró que las estrellas y los metadatos eran **inobtenibles** porque
+`api.github.com`, el HTML de `github.com` y `codeload.github.com` daban 403. La pasada 23 de
+*retail* ya había corregido la mitad: `gh api -X GET search/repositories -f q='repo:owner/name'`
+**sí** devuelve estrellas, forks, licencia y `pushed_at`. Esta pasada corrige la otra mitad:
+
+**`raw.githubusercontent.com` devuelve HTTP 200.** Una licencia se puede **leer entera**, con bytes
+y sha256, **sin clonar nada**. Verificado contra `n8n-io/n8n/master/LICENSE.md` (4.445 B, sha256
+`d2f621f59aa4`), que resultó no ser lo que GitHub dice (`NOASSERTION`) sino la Sustainable Use
+License v1.0 con **una restricción por rama** que ningún detector expresa.
+
+Cautela medida en la misma prueba: `camunda/camunda/main/LICENSE` dio **404** con el repo vivo.
+**Un 404 en `raw` es una ruta equivocada (rama o nombre), no la ausencia de licencia.** La
+existencia la sigue decidiendo `ls-remote`.
+
 ## 2026-12-03 — vigesimocuarta pasada (plano del tiempo compartido: el censo completo son 22 repos y 12 estrellas, 18 sin ninguna licencia, y el PMS permisivo del vertical no modela el activo)
 
 **Censo completo del plano, verificado con `git ls-remote` al publicar: 22 slugs, 22 vivos, 0 muertos.**

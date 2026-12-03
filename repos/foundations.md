@@ -2493,3 +2493,68 @@ herramienta del lado operador con licencia, y con el lado socio resuelto por ari
 Aplica la regla de datasets públicos que esta KB ya usó: **las tablas de puntos se publican** (por eso
 hay 14 repos que las parsean) y **los términos del contrato y las cuotas de mantenimiento no**, por eso
 no hay nada que envolver del otro lado.
+
+## Capa fundacional del plano de la compensación — la aritmética es permisiva, la entrega es copyleft (2026-12-03, pasada 25)
+
+La compensación por disrupción se calcula con **dos insumos**: la **distancia** entre origen y
+destino final (que fija la banda) y la **hora real de llegada** (que fija los minutos de demora).
+Medido el sustrato que provee cada uno, el resultado es una asimetría de licencia muy limpia.
+
+| Repo | Licencia (medida) | ★ | pushed_at | Qué aporta al plano | Apto para entregable comercial |
+|---|---|---|---|---|---|
+| [davidmegginson/ourairports-data](https://github.com/davidmegginson/ourairports-data) | **Unlicense** (dominio público) | 539 | 2026-12-03 | Coordenadas de aeropuertos en CSV. **La única fuente de coordenadas en dominio público** | **Sí, sin condiciones** |
+| [mwgg/Airports](https://github.com/mwgg/Airports) | **MIT** | 810 | 2026-10-01 | ~28k aeropuertos en un único JSON con lat/lon e ICAO/IATA | **Sí** |
+| [jpatokal/openflights](https://github.com/jpatokal/openflights) | **AGPL-3.0** | 1.687 | 2026-12-02 | El dataset de aeropuertos y rutas más citado del vertical | **No** — AGPL alcanza el servicio en red |
+| [openskynetwork/opensky-api](https://github.com/openskynetwork/opensky-api) | **GPL-3.0** | 476 | 2026-11-28 | ADS-B: posiciones y llegadas **reales**, el insumo que fija los minutos | **No** — copyleft fuerte |
+| [docusealco/docuseal](https://github.com/docusealco/docuseal) | **AGPL-3.0** | 19.214 | 2026-11-30 | Firma de documentos para la carta de reclamo | **No** sin licencia comercial |
+| [documenso/documenso](https://github.com/documenso/documenso) | **AGPL-3.0** | 15.989 | 2026-12-02 | Alternativa de firma | **No** sin licencia comercial |
+| [espocrm/espocrm](https://github.com/espocrm/espocrm) | **AGPL-3.0** | 3.694 | 2026-12-02 | Gestión de casos del expediente de reclamo | **No** sin licencia comercial |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | **Sustainable Use License v1.0** (GitHub reporta `NOASSERTION`) | 212.936 | 2026-12-03 | Orquestación del flujo de reclamo | **No** — ver abajo |
+| [camunda/camunda](https://github.com/camunda/camunda) | `spdx = null` — **sin medir** | 4.371 | 2026-12-03 | BPMN para el flujo de adjudicación | **Sin determinar; no usar hasta leerla** |
+
+### El hallazgo estructural de la capa
+
+**La aritmética se puede construir con licencia permisiva; la entrega no.** Las coordenadas
+(Unlicense + MIT) y el motor de reglas (`delay-pay`, MIT) cubren el cálculo completo de la banda y
+el importe. Pero **todas** las piezas que rodean al cálculo — llegada real (GPL-3.0), firma de la
+carta (AGPL-3.0 ×2), expediente (AGPL-3.0), orquestación (Sustainable Use) — son copyleft o
+*source-available*. Globant puede construir **el número**; no puede construir **el trámite** con
+estas piezas.
+
+La consecuencia de arquitectura es concreta: aislar el cálculo en una librería permisiva propia que
+dependa **sólo** de `ourairports-data` o `mwgg/Airports`, y dejar firma, CRM y orquestación detrás
+de una frontera de proceso, o sustituirlas por componentes con licencia comercial.
+
+### ⚠️ 13.º modo de fallo de metadatos de licencia de la flota: **LA CONCESIÓN CONDICIONADA A LA RAMA**
+
+`n8n-io/n8n` — `LICENSE.md` **leído**, 4.445 B, sha256 `d2f621f59aa4`. GitHub lo reporta como
+`NOASSERTION`. El texto real es la **Sustainable Use License v1.0** y trae dos restricciones que
+ningún detector de licencias expresa:
+
+1. **«Content of branches other than the main branch (i.e. "master") are not licensed.»** La
+   concesión depende de **de qué rama** se tomó el código. Un clon superficial de una rama de
+   trabajo, o un subdirectorio vendorizado desde otra rama, **no tiene licencia alguna** — y nada
+   en el árbol lo señala.
+2. Los ficheros con `.ee.` en el nombre o `.ee` en el directorio **quedan fuera** de la licencia y
+   exigen una n8n Enterprise License (`LICENSE_EE.md`).
+
+Y la limitación central, citada textualmente: *«You may use or modify the software only for your own
+internal business purposes or for non-commercial or personal use. You may distribute the software or
+provide it to others only if you do so free of charge for non-commercial purposes.»*
+
+=> **n8n no puede ser la capa de orquestación de un entregable que Globant factura.** Sirve para un
+piloto interno; no sirve para el cliente. La restricción de rama es el modo de fallo nuevo:
+los doce anteriores de la flota condicionaban la concesión al *uso*, a la *plataforma* o al
+*fichero*; este la condiciona al **punto del grafo de git** del que se copió.
+
+### ★★★ Capacidad de instrumento recuperada para toda la flota: **`raw.githubusercontent.com` SÍ RESUELVE**
+
+La pasada 71 de *media* registró que `api.github.com`, el HTML de `github.com` y
+`codeload.github.com` daban 403 a través del proxy. **`raw.githubusercontent.com` devuelve HTTP 200.**
+Medido esta pasada contra `n8n-io/n8n/master/LICENSE.md`.
+
+Consecuencia práctica: **una licencia se puede leer, con bytes y sha256, sin clonar el repo.**
+Eso convierte la regla «leer la licencia, no pesarla» en una operación de un solo `curl` por repo,
+y elimina la excusa de inferirla del tamaño o del campo SPDX. Cautela medida: la ruta exige rama y
+nombre de fichero exactos — `camunda/camunda/main/LICENSE` dio **404** mientras el repo está vivo,
+así que **un 404 en raw no es ausencia de licencia**, es una ruta equivocada.

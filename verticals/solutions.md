@@ -1237,3 +1237,58 @@ nombres × 2 ramas, ninguna respuesta 200). Sirven para aprender en local; no pa
    **acá el software solo no alcanza para desplazarlas**, porque su cuello de botella es la captación.
 4. **Elegir Kamra (Apache-2.0) y no QloApps (OSL-3.0)** si el entregable va a contener código propio
    que el cliente quiera licenciar de forma cerrada.
+
+## Plataformas del plano de la compensación — ninguna la modela, y el hueco tiene forma de expediente (2026-12-03, pasada 25)
+
+La pregunta de plataforma del plano es: **¿existe un sistema abierto que lleve el expediente de un
+reclamo de compensación aérea de punta a punta?** Medido: **no**. Lo que existe son piezas
+genéricas que habría que adaptar, y la adaptación tropieza con la licencia antes que con la
+funcionalidad.
+
+| Plataforma | Licencia (medida) | ★ | Qué resolvería del plano | El límite real |
+|---|---|---|---|---|
+| [espocrm/espocrm](https://github.com/espocrm/espocrm) | AGPL-3.0 | 3.694 | Expediente por reclamante, SLA de respuesta, historial | AGPL alcanza el servicio en red: contamina un SaaS de reclamos |
+| [docusealco/docuseal](https://github.com/docusealco/docuseal) | AGPL-3.0 | 19.214 | Firma del poder de representación y de la carta | Igual que arriba; licencia comercial disponible aparte |
+| [documenso/documenso](https://github.com/documenso/documenso) | AGPL-3.0 | 15.989 | Firma con trazabilidad | Igual |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | **Sustainable Use License v1.0** | 212.936 | Orquestar: detectar vuelo, calcular, enviar, escalar | **Prohibido en entregable facturado** — y las ramas distintas de `master` no están licenciadas |
+| [camunda/camunda](https://github.com/camunda/camunda) | `spdx = null`, **no leída** | 4.371 | BPMN del flujo de adjudicación y escalamiento al regulador | Licencia sin determinar: no usar hasta leerla |
+| [davidupdesign/eu261-delay-checker](https://github.com/davidupdesign/eu261-delay-checker) | GPL-2.0 | 0 | Lo más cercano a «plataforma»: plugin WordPress con REST API y WP-Cron | Copyleft + atado a WordPress + sólo EU261 |
+
+### Lo que ninguna plataforma del vertical modela
+
+Ningún PMS, GDS, OTA abierta ni CRM de viaje modela **la obligación de compensar** como entidad.
+No hay un campo «disrupción», ni «causa imputable al transportista», ni «importe debido». El
+expediente de reclamo vive hoy en hojas de cálculo de los despachos y en los paneles privados de
+las *claim farms* que cobran a comisión.
+
+**La compuerta del plano es la 4.ª del catálogo de la flota: el incumbente a honorarios de éxito.**
+Igual que en el plano de fondos comerciales de retail, el nivel de entrada está ocupado por un
+**modelo de precio**, no por software: las *claim farms* cobran entre el 25 % y el 50 % del importe
+recuperado y **no cobran nada si no recuperan**. No hay barrera legal, ni certificación, ni lista
+aprobada — hay un «gratis hasta que cobremos». Software abierto tiene que competir contra eso.
+
+La consecuencia comercial es la misma que registró retail: **tarificar contra una contingencia, no
+contra una licencia.** Y la lectura específica de este plano: el margen de la *claim farm* sale de
+la **asimetría de información**, no del trabajo — el cálculo que justifica su comisión son las 105
+líneas de `engine.js` que esta pasada midió. Cuando el cálculo es público y gratuito, lo que queda
+de la comisión es el trámite y el riesgo procesal.
+
+### La plataforma pública que sí existe, y es el canal, no el producto
+
+En tres de las cuatro regiones el **Estado** publica el canal de reclamo, y ése es el punto de
+integración que una solución debe tomar en serio:
+
+- **EMEA** — organismos nacionales de aplicación (NEB) por Estado miembro, más el procedimiento
+  europeo de escasa cuantía.
+- **NA** — formulario de DOT (EEUU) y la CTA canadiense, hoy con **97.000 reclamos acumulados** y
+  una reforma que propone derivarlos a firmas de ADR acreditadas.
+- **LATAM** — Argentina: **conciliación en línea y gratuita de la ANAC** (Res. 188/2026, Decreto
+  809/2024), con plazos duros: 10 días hábiles para aceptar y 5 más tras el segundo aviso.
+  Brasil: `consumidor.gov.br` y la ANAC. Colombia: Aerocivil, y el art. 3.10.2.18 del RAC 3 permite
+  reclamar **sin agotar** antes el reclamo directo ante la aerolínea.
+- **APAC** — China: línea **12326** de la CAAC.
+
+**Dónde está el entregable de plataforma:** no en otra calculadora, sino en el **conector al canal
+oficial** — un sistema que arme el expediente con los plazos de cada canal como reloj de primera
+clase. El reloj argentino (10 + 5 días hábiles) y el canadiense (30 días de respuesta del
+transportista, 1 año para reclamar) son requisitos de producto, no notas al pie.

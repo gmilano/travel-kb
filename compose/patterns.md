@@ -3452,3 +3452,164 @@ flota:
 - **Y lo que no se resuelve con software**: desplazar al incumbente a honorario contingente del lado
   salida. Su activo es la captación, no el cálculo. Si el engagement se vende como «le ganamos a las
   empresas de salida con mejor software», **se pierde**. Ver `intel/trends.md` 99.
+
+## Receta 78 — El cálculo permisivo aislado (la receta base del plano, y la única que sobrevive a una auditoría de licencias)
+
+**Problema:** calcular lo que un transportista debe, sin contaminar el entregable con copyleft.
+
+**Por qué esta receta existe:** la pasada 25 midió que la frontera de licencia del plano coincide
+exactamente con la frontera entre **cálculo** y **trámite**. Todo lo que calcula es permisivo; todo
+lo que tramita es AGPL/GPL/*source-available*. La receta consiste en no cruzar esa línea dentro de
+un mismo proceso.
+
+**Piezas, todas verificadas vivas y con licencia leída:**
+
+| Pieza | Licencia | Rol |
+|---|---|---|
+| [`davidmegginson/ourairports-data`](https://github.com/davidmegginson/ourairports-data) | **Unlicense** | CSV de coordenadas. Dominio público: sin obligación de atribución ni de apertura |
+| [`mwgg/Airports`](https://github.com/mwgg/Airports) | **MIT** | ~28k aeropuertos en un JSON; alternativa o cruce de control |
+| [`prathammukewar/delay-pay`](https://github.com/prathammukewar/delay-pay) → `js/rules.js` | **MIT** | Constantes de EU261, UK261, 14 CFR 250.5 y APPR **con URLs de cita a eCFR** |
+
+**Cableado:**
+
+1. Vendorizar `rules.js` y el CSV de `ourairports-data` dentro de una librería propia sin
+   dependencias de red. Conservar el campo `checked: '2026-09'` de `rules.js` y **convertirlo en
+   fecha de caducidad explícita**: si hoy − `checked` > 180 días, la librería devuelve el importe
+   **marcado como no verificado**.
+2. Haversine sobre las coordenadas → km → banda (1.500 / 3.500).
+3. Banda + minutos de demora → importe, por régimen.
+4. **No incluir en esta librería**: firma, CRM, orquestación, ni llamada a OpenSky. Ninguna.
+
+**La frontera, explícita:** la librería recibe `(origen, destino, minutos, régimen, tarifa?)` y
+devuelve `(importe, moneda, cita normativa, fecha de verificación)`. Todo lo demás vive en otro
+proceso. Esa firma es lo que mantiene el entregable auditable.
+
+**Lo que NO hay que hacer:** usar [`jpatokal/openflights`](https://github.com/jpatokal/openflights)
+por ser el dataset más citado del vertical (1.687★). Es **AGPL-3.0** y alcanza el servicio en red.
+
+## Receta 79 — El clasificador trazable de causa §511(b) (la receta de NA, y la única del plano que sirve al lado del transportista)
+
+**Problema:** desde la regla final de DOT del 2026-09-03, **10 causas** de demora salen del cubo
+«controlado por la aerolínea», y de ese cubo dependen comida y hotel. Hay que decidir el cubo y
+**poder defender la decisión**.
+
+**Por qué es la receta más defendible comercialmente:** es la única del plano cuyo comprador es el
+**deudor** de la obligación, que es quien tiene presupuesto. Las otras sirven al reclamante, que
+compite contra *claim farms* que no cobran si no recuperan.
+
+**Piezas:**
+
+- La taxonomía de 10 causas de §511(b) como **conjunto de etiquetas canónico** — es el único
+  artefacto regulatorio de las cuatro regiones que entrega etiquetas en lugar de una fórmula.
+- La taxonomía de `iLanis-agent/delaypay` → `engine.js` como **punto de partida conceptual**
+  (10 causas con bandera `extraordinary`, correctamente clasificando técnico/tripulación/
+  sobreventa/efecto cascada como **no** extraordinarias). ⚠️ **Sin licencia: leerla como
+  referencia, NO copiar código.**
+- Un LLM de Claude para la clasificación, con la cita normativa obligatoria en la salida.
+
+**Cableado:**
+
+1. Normalizar el registro de disrupción (causa declarada, hora programada, hora real, aeronave,
+   tripulación, meteorología del aeropuerto).
+2. Clasificar contra las 10 etiquetas de §511(b). **Salida obligatoria: etiqueta + extracto del
+   texto que la sustenta + nivel de confianza.** Sin la cita, la clasificación no se emite.
+3. Ruta de excepción: toda clasificación por debajo del umbral de confianza va a revisión humana.
+   El valor del sistema es el **registro de por qué**, no el ahorro de la decisión.
+4. Registrar la vigencia como **disputada**: 2026-10-19 según la publicación, 2027-02-01 según dos
+   fuentes posteriores tras el pedido de Airlines for America. El sistema debe poder correr ambas
+   fechas.
+
+## Receta 80 — Las dos denominaciones que rompen el supuesto europeo (la receta de LATAM, y la de mayor hueco competitivo)
+
+**Problema:** las siete herramientas abiertas del plano calculan todo con **coordenadas públicas**.
+Brasil y Colombia exigen insumos que una reserva no contiene, y por eso **ninguna** implementación
+correcta existe para la región.
+
+**Colombia — porcentaje de tarifa.** Según la propia Aerocivil: demora >5 h, sobreventa sin
+acuerdo, o cancelación imputable → **30 % del valor del trayecto**. El insumo es **la tarifa**, dato
+privado del boleto. Consecuencia de diseño: el cálculo **no puede** hacerse desde un identificador
+de vuelo; exige el documento de la reserva. ⚠️ Descartar la cifra de «hasta 50 % tras 3 h» de una
+calculadora de consumo: contradice la fuente oficial.
+
+**Brasil — unidad del FMI.** Preterição: **250 DEG** doméstico / **500 DEG** internacional. El
+importe está en Derechos Especiales de Giro, no en reales (~R$1.975 por 250 DEG en 2026).
+Consecuencia de diseño: **se necesita una cotización DEG del FMI a la fecha de pago**, y el importe
+debe recalcularse, no almacenarse.
+
+**Cableado:**
+
+1. Receta 78 como base, extendida con dos campos nuevos: `tarifa` (obligatorio para Colombia) y
+   `fecha_de_pago` (obligatorio para Brasil).
+2. Resolvedor de cotización DEG con **fecha**, no «la última»: el importe correcto depende del día
+   de pago.
+3. Relojes de cada canal estatal como reglas de primera clase, **no como notas**:
+   - **Argentina** (Res. ANAC 188/2026): aerolínea responde en **30 días hábiles**; conciliación
+     **10 días hábiles** para aceptar + **5** tras el segundo aviso. La ANAC **no** tramita daño
+     moral → Justicia Federal.
+   - **Brasil**: reembolso de asistencia material en **7 días**, y sólo en las tres hipótesis del
+     texto vigente desde 2026-10-26.
+   - **Colombia**: art. 3.10.2.18 del RAC 3 — se puede reclamar **sin agotar** el reclamo directo.
+4. Separar en el modelo lo **tarifado** de lo **judicial**: en Brasil el daño moral no tiene importe
+   automático y en Argentina queda fuera del canal administrativo. Un sistema que los mezcle
+   promete lo que el canal no puede dar.
+
+**Trampa obligatoria del cableado:** validar que toda referencia a «ANAC» lleve país. Brasil,
+Argentina y Portugal comparten el acrónimo, y esta pasada midió una fuente que atribuyó la
+Resolução brasileña **813/2026** a Argentina.
+
+## Receta 81 — El normalizador de tarifas archivadas de la CAAC (la receta de APAC, y la única que es extracción y no cálculo)
+
+**Problema:** en China no hay importe legal. Cada transportista declara en sus condiciones
+generales si compensa y cuánto (Air China: **RMB 200** por demora ≥4 h y <8 h; **RMB 400** por ≥8 h;
+China Eastern y China Southern con cláusulas propias; Spring sin compromiso). Según una fuente,
+desde el **2026-07-01** esas condiciones forman parte del contrato y **deben archivarse ante la
+CAAC** — ⚠️ **no confirmado contra texto oficial.**
+
+**Por qué es la receta más distinta del plano:** es un problema de **extracción documental**, no
+aritmético. No hay fórmula que implementar; hay documentos que normalizar.
+
+**Cableado:**
+
+1. Corpus: condiciones generales publicadas por transportista, con fecha de archivo y versión.
+2. Extracción a un esquema fijo: `(disparador, umbral_horas, importe, moneda, excepciones,
+   vigencia)`. Un LLM de Claude con salida estructurada y **cita literal del párrafo** por cada
+   campo extraído.
+3. Diff entre versiones archivadas: el valor del activo está en **detectar el cambio** de una
+   cláusula, no en leerla una vez.
+4. Degradación honesta: si el transportista no declara compensación (caso Spring), la salida es
+   **«sin compromiso contractual»**, nunca cero. No son lo mismo y el pasajero necesita la
+   diferencia.
+
+**Precondición declarada:** si el archivo obligatorio ante la CAAC **no** se confirma, el corpus no
+es público y la receta se reduce a raspar sitios de transportistas, con la fragilidad que eso
+implica. **Verificar la vigencia antes de prometer el activo.**
+
+## Patrón 25 — «Lo que el deudor puede clasificar a su favor, lo automatiza; lo que sólo puede pagar, lo deja sin software»
+
+Tres planos de esta KB y dos de retail convergen en una regla que ya predice y no sólo describe.
+
+**El cuerpo de evidencia medido:**
+
+| Plano | Obligación | Lado que produjo código | Resultado |
+|---|---|---|---|
+| Fondos comerciales (retail, 23) | Prohibición al comprador | Reclamante | 10 repos, 4 con licencia, 0★ |
+| *Fair workweek* (retail) | Deber del empleador | Trabajador | Todo artefacto del lado del trabajador |
+| Tiempo compartido (travel, 24) | Derecho de rescisión | Reclamante | Embudos de leads, no adjudicadores |
+| **Compensación por disrupción (travel, 25)** | **Importe debido por el transportista** | **Reclamante** | **7 repos, 2 con licencia, 0★, ningún adjudicador** |
+
+**La formulación, más fina que «el reclamo recluta a un desarrollador»:** el reclamante construye
+cuando el importe es **computable y recuperable**. El deudor construye **sólo cuando la obligación
+tiene un grado de libertad que el software puede mover a su favor.** Frente a un importe fijo
+(€250/400/600) el transportista sólo puede pagar o discutir: no hay nada que optimizar, y por eso
+no hay herramienta del lado del deudor en toda la UE. Frente a una **clasificación** (§511(b), 10
+causas, de la que dependen comida y hotel) sí lo hay, y es donde esta KB predice que aparecerá
+(§ 118).
+
+**Y el corolario que cambia a quién se le vende:** en este plano el reclamante ya tiene siete
+herramientas gratuitas y cero dispuesto a pagar; el deudor tiene cero herramientas y presupuesto.
+**La receta vendible del plano no es la calculadora (Receta 78) sino el clasificador (Receta 79).**
+La calculadora es la base técnica; el clasificador es el producto.
+
+**Falsador del patrón:** una herramienta abierta del lado del transportista en una jurisdicción de
+importe fijo, sin componente de clasificación. Si aparece, el «grado de libertad» no es el
+mecanismo y hay que volver a «el reclamo recluta, la prohibición no».

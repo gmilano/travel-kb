@@ -2372,3 +2372,183 @@ certificado de cuotas de la entidad administradora). El capítulo vigente sigue 
 de los Estatutos de Florida. **Clase de defecto a vigilar: el sector de salida publica contenido SEO con
 números de proyecto de ley mal fechados**, y es exactamente el tipo de dato que se compila como entidad
 y después se vende con una fecha equivocada.
+
+## 105. El reclamo computable y recuperable recluta desarrolladores en cantidad y no produce ninguna librería
+
+Retail formuló el mecanismo en su pasada 23: *un reclamo concentrado, computable y recuperable
+recluta a un desarrollador; una prohibición no*. El plano de la compensación por disrupción es el
+caso más puro que la flota ha medido, y lo confirma con N mayor: **7 repos vivos** frente a los 10
+del plano de fondos comerciales de retail, en un tercer cuerpo normativo.
+
+Pero lo refina donde importa: **los siete están a 0 estrellas y 0 forks.** El reclamo recluta
+desarrolladores en cantidad y **no produce ningún artefacto compartido**, porque cada herramienta
+es un producto completo de cara al consumidor que compite por el mismo reclamante, no una librería
+sobre la que otro construye. La pasada 24 de esta misma KB lo vio en el tiempo compartido («lo
+recuperable produjo embudos de leads en vez de adjudicadores»). **Tres planos, tres cuerpos de
+derecho, un mecanismo — y ahora también su límite: el reclamo produce PRODUCTOS, no COMUNES.**
+
+## 106. La predicción del lado del deudor se sostiene: ninguno de los siete es un adjudicador
+
+Ninguno de los siete repos decide si la causa fue extraordinaria y liquida. Son calculadoras y
+generadores de carta, **todos del lado del reclamante**. Nada del lado del transportista, que es
+quien debe el dinero. Es la misma forma que retail midió en fondos comerciales (todo del lado del
+proveedor, el deber sobre el comprador) y que su plano de *fair workweek* midió en derecho
+laboral. **El deudor de la obligación no publica la herramienta que le cuesta dinero.**
+
+## 107. ⚠️ Cautela de instrumento: para una herramienta de reclamo, las estrellas son el instrumento equivocado
+
+Las 0 estrellas de los siete repos **no** significan «nadie lo usa». Son webs de consumo: el
+reclamante usa el sitio y nunca ve el repositorio. Su tracción está en el tráfico, que desde esta
+sesión no es medible. **Se registra como límite de medición, no como conclusión sobre adopción.**
+Esto corrige la tentación de leer «0 estrellas» como «tier inmaduro» — el error que N110 existe
+para prevenir.
+
+## 108. ★★★ Hipótesis propia FALSADA y registrada: la reforma europea no derogó el derecho que las herramientas escriben
+
+Entré al plano con la hipótesis de que la reforma de 261/2004 cambiaría el modelo de compensación y
+dejaría a las siete herramientas escribiendo derecho derogado — un hallazgo comercialmente potente.
+**Es falso.** La reforma acordada en junio de 2026 **retuvo el umbral de 3 horas y los importes de
+€250/400/600**; la propuesta del Consejo de €300/€500 con umbrales de 4 o 6 horas **no sobrevivió**.
+Las herramientas no quedaron obsoletas.
+
+Se registra porque una hipótesis falsada y declarada vale más que una confirmada a medias: la
+próxima pasada no tiene que volver a probarla.
+
+## 109. ⚠️ Contradicción no resuelta entre fuentes secundarias sobre el modelo de compensación europeo
+
+Un boletín jurídico reporta que la reforma pasa a **«30 % del precio del vuelo»** para ≤1.500 km,
+con porcentajes mayores en rutas largas — un modelo de porcentaje de tarifa **incompatible** con
+los importes fijos que las demás fuentes dicen que se retuvieron. **Una de las dos lecturas está
+mal y no pude determinar cuál.** No construir precio ni producto sobre el 30 % hasta leer el texto
+adoptado. Si resultara cierto, Colombia y la UE compartirían denominación y la § 110 cambia.
+
+## 110. El hallazgo estructural del plano: cinco denominaciones incompatibles, y tres exigen un insumo que la reserva no tiene
+
+| Denominación | Jurisdicciones | Insumo |
+|---|---|---|
+| Importe fijo por banda de distancia | UE, Reino Unido | Coordenadas (**público**) |
+| Porcentaje de tarifa con tope | EEUU denegación de embarque, Colombia | **La tarifa** (privada) |
+| Nada + clasificación de causa | EEUU demora (§511(b)) | Etiqueta **inferida** |
+| Unidad del FMI (DEG/SDR) | Brasil preterição | **Cotización DEG** del día de pago |
+| Tarifa propia archivada ante el Estado | China | **Documento por transportista** |
+
+**No existe un «motor único de compensación».** Las siete herramientas medidas implementan sólo la
+primera, más la segunda parcialmente en EEUU. Las denominaciones 3, 4 y 5 **no están implementadas
+por nadie en ninguna licencia**, y las tres exigen un insumo externo a la reserva. Es la razón
+técnica por la que el plano sigue abierto pese a tener siete herramientas.
+
+## 111. ⚠️ Lección de instrumento nueva y severa: una tabla de aeropuertos embebida convierte cualquier término jurisdiccional en falso positivo
+
+Al verificar si alguna herramienta modela regímenes no europeos, el grep sobre el árbol completo
+dio `DES|SDR` 65, `CAAC|China` 6, `DGCA|India` 5, `Brasil` 3, `ANAC` 2, `Colombia` 1. **Todos
+falsos positivos:** `SDR` es el código IATA de Santander; `DES` sale de *Des Moines* y de *Île des
+Pins*; `CAAC` de *China Bay* (Trincomalee, Sri Lanka); `DGCA` e `India` de *Indianapolis* (IND) y
+*Indian Mountain LRRS*; `Brasil` del aeropuerto *Atlas Brasil Cantanhede*.
+
+Misma clase que el `PLU` dentro de `plugin` y el `tenan` dentro de `multi-tenant` de retail, con un
+amplificador propio del vertical: **el diccionario que contamina tiene ~7.000 filas y está en casi
+todo repo de viaje.** => **Anclar el grep a los ficheros de reglas (`rules.js`, `engine.js`), nunca
+al árbol.** Y en esta KB: los 8 aciertos de `overbooking` eran revenue management (Littlewood,
+EMSR), y los 8 de `APPR` eran subcadena de `approach`/`approved`.
+
+## 112. ⚠️ Trampa de acrónimo entre jurisdicciones: TRES reguladores se llaman ANAC
+
+Un documento atribuyó la **«Resolución ANAC 813/2026, en vigor el 26 de octubre de 2026»** a
+**Argentina**. Esa norma y esa fecha son **brasileñas**. Comparten el acrónimo:
+
+- **Brasil** — Agência Nacional de Aviação Civil
+- **Argentina** — Administración Nacional de Aviación Civil
+- **Portugal** — Autoridade Nacional da Aviação Civil
+
+El censo de repos produjo el tercer caso de forma independiente: el único `ANAC` real dentro de los
+árboles apuntaba a `formdigital.anac.pt`. **Nunca aceptar «ANAC» sin país.** Es el modo de fallo
+más peligroso del plano porque produce una entidad fechada, numerada y atribuida al país
+equivocado — exactamente lo que se compila sin que nadie lo note.
+
+## 113. La corrección que los resúmenes imponen sobre sí mismos: EEUU sí tiene compensación obligatoria, pero no por demora
+
+Los resúmenes repiten que «la ley de EEUU no exige compensación en efectivo». Es **cierto para la
+demora y falso para la denegación de embarque**: 14 CFR 250.5 obliga a **200 % / 400 % de la
+tarifa**, con topes de **US$1.075 / US$2.150** vigentes desde 2025-01-22. Lo verifiqué leyendo
+`js/rules.js` de `prathammukewar/delay-pay`, que trae los topes correctos y la URL de eCFR.
+**El código abierto corrigió al resumen de búsqueda.** Se registra como método: cuando un repo cita
+su fuente normativa, es un verificador y no sólo un artefacto.
+
+## 114. ⚠️ Casi-error propio: publiqué por poco una regla vigente desde 2004 como novedad de la reforma
+
+Una fuente presentaba la reducción del **50 %** por reencaminamiento como cambio de la reforma de
+2026. **Ya existe** en el Art. 7(2) de 261/2004, tiene **tres** escalones (2 h / 3 h / 4 h según
+banda) y está redactada para el reencaminamiento del Art. 8, no para la demora de la línea
+*Sturgeon*. Lo detecté porque los cuatro repos medidos **ya la implementaban** — si hubiera sido
+nueva, ninguno podría tenerla.
+
+=> **Un repo anterior a la reforma es un fechador: lo que ya está implementado no es novedad.**
+Y el defecto preciso que la misma medición reveló: `iLanis-agent/delaypay` implementa **un** escalón
+de los tres (`band === 3 && delayMin < 240`) y lo aplica a la demora pura. El motor más legible del
+censo tiene el derecho a medias.
+
+## 115. Límites de sourcing de la pasada 25 — la racha de la flota llega a once, y una capacidad recuperada
+
+**Sin texto primario, undécima pasada consecutiva de la flota:** `eur-lex.europa.eu`,
+`data.consilium.europa.eu` y `www.consilium.europa.eu` **no resuelven DNS** desde esta sesión
+(`getaddrinfo ENOTFOUND`, verificado con `getent hosts` y `curl`). El texto adoptado de la reforma
+europea **no fue leído en forma primaria**. Para cerrar el plano hay que habilitar
+`eur-lex.europa.eu` en la red de la sesión.
+
+**Pero una capacidad se recuperó, y vale para las doce KBs: `raw.githubusercontent.com` devuelve
+HTTP 200.** *Media* pasada 71 había registrado que los metadatos eran inobtenibles por el 403 de
+`api.github.com`, el HTML de `github.com` y `codeload.github.com`; *retail* pasada 23 corrigió la
+mitad (`search/repositories` sí da estrellas y licencia). Esta pasada corrige la otra mitad: **una
+licencia se lee entera, con bytes y sha256, sin clonar.** Cautela medida en la misma prueba:
+`camunda/camunda/main/LICENSE` dio **404** con el repo vivo — **un 404 en `raw` es una ruta
+equivocada, no la ausencia de licencia.** La existencia la sigue decidiendo `ls-remote`.
+
+## 116. 13.º modo de fallo de metadatos de licencia: la concesión condicionada a la RAMA
+
+`n8n-io/n8n`, `LICENSE.md` leído (4.445 B, sha256 `d2f621f59aa4`). GitHub dice `NOASSERTION`; el
+texto es la **Sustainable Use License v1.0** con dos restricciones que ningún detector expresa:
+
+1. **«Content of branches other than the main branch (i.e. "master") are not licensed.»** La
+   concesión depende **de qué rama** se tomó el código. Un clon superficial de una rama de trabajo,
+   o un subdirectorio vendorizado desde otra rama, **no tiene licencia alguna**, y nada en el árbol
+   lo señala.
+2. Los ficheros con `.ee.` en el nombre o `.ee` en el directorio quedan fuera y exigen una
+   Enterprise License.
+
+Y la limitación central: *«You may use or modify the software only for your own internal business
+purposes or for non-commercial or personal use.»* => **n8n no puede orquestar un entregable que
+Globant factura.** Los doce modos anteriores condicionaban la concesión al **uso**, a la
+**plataforma** o al **fichero**; éste la condiciona al **punto del grafo de git**.
+
+## 117. La asimetría de licencia del plano: la aritmética es permisiva, la entrega no
+
+El cálculo completo se puede construir permisivo: coordenadas en `ourairports-data` (**Unlicense**,
+dominio público) o `mwgg/Airports` (**MIT**), más el motor de `prathammukewar/delay-pay` (**MIT**).
+**Todo lo que rodea al cálculo es copyleft o *source-available*:** llegada real GPL-3.0
+(`opensky-api`), firma AGPL-3.0 (`docuseal`, `documenso`), expediente AGPL-3.0 (`espocrm`),
+orquestación Sustainable Use (`n8n`), BPMN sin licencia determinada (`camunda`).
+
+**Globant puede construir el número; no puede construir el trámite con estas piezas.** La
+consecuencia de arquitectura es aislar el cálculo en una librería permisiva que dependa sólo de las
+dos fuentes de coordenadas, y poner firma, CRM y orquestación detrás de una frontera de proceso o
+de componentes comerciales. **Es la primera vez que esta KB mide un plano donde la frontera de
+licencia coincide exactamente con la frontera entre cálculo y trámite.**
+
+## 118. Predicción falsable, para que la verifique la próxima pasada de travel
+
+**Predicción:** el primer adjudicador abierto del lado del transportista aparecerá **en EEUU**, no
+en la UE, y será un **clasificador de causa** y no una calculadora de importe — porque §511(b)
+publica una taxonomía oficial de 10 causas y de ese cubo depende un gasto real del transportista
+(comida y hotel). Donde la obligación es un importe fijo que el transportista sólo puede pagar o
+discutir (UE), no hay nada que optimizar con software y por lo tanto no habrá herramienta del lado
+del deudor.
+
+**Falsador:** si aparece primero una herramienta del lado del transportista en la UE, el mecanismo
+«el deudor sólo automatiza lo que puede clasificar a su favor» es incorrecto — tachar esta sección
+y conservar la § 106.
+
+**Sub-predicción, la mitad más dura:** si China confirma el archivo obligatorio de condiciones ante
+la CAAC desde 2026-07-01, el primer corpus normalizado de tarifas de compensación chinas aparecerá
+**como dataset, no como agente** — porque es el único insumo del plano que es un documento público
+y repetido, y esta KB ya midió dos veces (tributo de pernoctación, franja aeroportuaria) que un
+documento público y repetido produce primero un dataset.

@@ -1313,6 +1313,66 @@ acción a efectos de tasas.
 (`compose/patterns.md` receta 76) y el documento itemizado único que ambos proyectos exigirían — que es
 **el mismo artefacto** y conviene construirlo ahora, porque si alguno de los dos avanza se vuelve
 obligatorio y si no avanza sigue siendo útil para defender una venta.
+
+#### Compensación por disrupción — North America (2026-12-03, vigesimoquinta pasada)
+
+**La región se mueve en dirección contraria a EMEA: aquí la obligación se está estrechando.**
+
+**Estados Unidos — la distinción que los resúmenes borran.** No hay compensación en efectivo por
+**demora**; sí la hay, obligatoria y computable, por **denegación de embarque**:
+
+| Supuesto | Norma | Importe medido |
+|---|---|---|
+| Denegación de embarque involuntaria | 14 CFR 250.5 | **200 %** de la tarifa (tope **US$1.075**) o **400 %** (tope **US$2.150**), según el retraso de la reacomodación: 1–2 h doméstico / 1–4 h internacional el tramo bajo | 
+| Cancelación o demora ≥3 h doméstica / ≥6 h internacional | 14 CFR 260 | **Reembolso automático** si el pasajero no acepta reacomodación ni voucher. Tarjeta: 7 días hábiles; otros medios: 20 días corridos |
+| Demora (efectivo) | — | **Nada.** No existe obligación federal |
+
+Los topes de US$1.075 / US$2.150 rigen **desde 2025-01-22**. Nótese la denominación: es un
+**porcentaje de la tarifa con tope**, no un importe fijo.
+
+**El cambio de 2026, y es una reclasificación, no un importe.** DOT publicó regla final el
+**2026-09-03** creando la categoría **§511(b)**: **10 causas** de demora y cancelación salen del
+cubo «controlado por la aerolínea». Efecto práctico: menos comidas y hoteles debidos en esos
+supuestos. Vigencia **2026-10-19**, y dos fuentes posteriores dicen que se **postergó a
+2027-02-01** tras un pedido de prórroga de Airlines for America. ⚠️ **No pude confirmar la nueva
+fecha en fuente oficial de DOT; citar la vigencia como disputada.** Los derechos de reembolso
+quedan **intactos** por esta regla.
+
+**Canadá — la reforma lleva tres años anunciada y sigue sin texto final.** El marco vigente es el
+APPR (SOR/2019-150), y sus importes son los únicos de la región con escalonado por tamaño de
+transportista:
+
+| Supuesto | Transportista grande | Transportista pequeño |
+|---|---|---|
+| Demora 3–6 h | CA$400 | CA$125 |
+| Demora 6–9 h | CA$700 | CA$250 |
+| Demora ≥9 h | CA$1.000 | CA$500 |
+| Denegación de embarque | CA$900 / 1.800 / 2.400 según demora | ídem |
+
+Plazos del APPR: aviso 14 días, **1 año** para reclamar, **30 días** de respuesta del transportista.
+
+Pendiente y **no vigente**: enmiendas publicadas en Canada Gazette I (la CTA fecha la publicación
+en **diciembre de 2025**; un estudio jurídico la fecha en **diciembre de 2024** — fuentes en
+conflicto), que **eliminarían las tres categorías de disrupción**, estrecharían la excepción de
+«circunstancias excepcionales» y subirían el máximo de sanción administrativa de **CA$25.000 a
+CA$250.000**. El **Proyecto de ley C-31** fue presentado el **2026-05-02**. La CTA declara que
+**no hay plazo** para la publicación final. **No vender nada de esto como derecho vigente.**
+
+**El dato que define la oportunidad canadiense:** el atraso de reclamos de la CTA está en
+**97.000 y creciendo**, y una de las opciones en estudio es que los transportistas contraten
+**firmas de ADR acreditadas** para revisarlos.
+
+**Las dos oportunidades de software de la región, y ninguna es una calculadora:**
+
+1. **EEUU: clasificar, no calcular.** §511(b) publica una **taxonomía de 10 causas** — es decir,
+   un conjunto de etiquetas canónico y oficial contra el cual entrenar y auditar un clasificador de
+   causa de disrupción. Es el único artefacto regulatorio de las cuatro regiones que entrega un
+   **conjunto de etiquetas** en lugar de una fórmula. El entregable es un clasificador trazable que
+   explique por qué una demora cayó en un cubo y no en otro, porque de ese cubo depende la comida
+   y el hotel.
+2. **Canadá: triaje y derivación.** Con 97.000 expedientes y una reforma que apunta a ADR, el
+   entregable es el **clasificador de admisibilidad y el enrutador** hacia la firma de ADR, con el
+   escalonado por tamaño de transportista y los relojes del APPR como reglas de primera clase.
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -2407,6 +2467,61 @@ resultado, no una confirmación de que no haya nada.
 normalizado** de la 2008/122, con la comprobación de que **no se solicitó anticipo durante los 14 días**
 — que es la cláusula cuya violación es más fácil de probar sobre datos de pago, y por lo tanto la más
 automatizable del régimen europeo.
+
+#### Compensación por disrupción — EMEA (2026-12-03, vigesimoquinta pasada)
+
+**La única región de las cuatro cuyo libro de reglas se acaba de reescribir — y el resultado
+sorprende por lo que NO cambió.**
+
+**La reforma de 261/2004, cronología medida (toda de fuente secundaria):** acuerdo provisional el
+**2026-06-15** (una fuente lo fecha el **2026-06-13**, cuando los embajadores de la UE cerraron
+posición — **discrepancia registrada**); aprobación del Parlamento el **2026-07-07**; adopción del
+Consejo el **2026-07-13**; **aplicación esperada hacia 2027**. Documentos de rastro:
+`P10_TA(2026)0009` (resolución legislativa del PE) y `PE-CONS 39/2/26 REV 2` (texto acordado para
+adopción).
+
+**Lo que se mantuvo, y es el titular real:**
+
+| Elemento | Resultado de la reforma |
+|---|---|
+| Umbral de activación | **3 horas — RETENIDO** |
+| Importes | **€250 / €400 / €600 — RETENIDOS** |
+| Bandas de distancia | 1.500 km / 3.500 km |
+| Propuesta del Consejo de €300/€500 con umbral de 4 o 6 h | **NO sobrevivió** |
+| Equipaje de mano gratuito | Asegurado en el acuerdo |
+
+Es decir: **las siete herramientas de código abierto que esta pasada midió no quedaron obsoletas.**
+Entré a este plano con la hipótesis de que el cambio de modelo de compensación dejaría a todas
+escribiendo derecho derogado. **La hipótesis está falsada** y se registra como tal.
+
+⚠️ **CONTRADICCIÓN ENTRE FUENTES SECUNDARIAS QUE NO PUDE RESOLVER Y QUE NO HAY QUE VENDER:** un
+resumen de un boletín jurídico reporta que la compensación pasa a ser **«30 % del precio del
+vuelo»** para trayectos de ≤1.500 km, con porcentajes mayores en rutas largas — un modelo de
+**porcentaje de tarifa** incompatible con los importes fijos que las demás fuentes dicen que se
+retuvieron. **Una de las dos lecturas está mal y no puedo determinar cuál.** Citar como disputado;
+no construir precio ni producto sobre el 30 % hasta leer el texto adoptado.
+
+**El detalle del Art. 7(2) que casi publiqué como novedad y no lo es.** La reducción del **50 %**
+cuando el reencaminamiento llega dentro de cierto margen **ya existe** en 261/2004 y tiene **tres**
+escalones (2 h para ≤1.500 km, 3 h para 1.500–3.500 km, 4 h para el resto), y está redactada para
+el reencaminamiento del Art. 8, no para la demora pura de la línea *Sturgeon*. Una fuente la
+presentaba como cambio de la reforma. **No lo es.** Se registra el casi-error porque es
+exactamente el tipo de dato que se compila como entidad equivocada.
+
+**Reino Unido — régimen separado desde el Brexit, y con importes propios en libras:** UK261,
+**£220 / £350 / £520**, medidos dentro de `prathammukewar/delay-pay`. Un producto que trate
+«Europa» como una sola jurisdicción está mal por construcción.
+
+**La oportunidad de EMEA, y es una ventana con fecha:** la reforma **se adoptó pero aún no se
+aplica** (hacia 2027). Eso abre el único hueco de *readiness* de las cuatro regiones: los
+organismos nacionales de aplicación (NEB) y los transportistas tienen que llegar a la aplicación
+con los flujos ya adaptados. Es venta de preparación con plazo conocido, no de remediación.
+
+⚠️ **LÍMITE DE SOURCING, Y LA RACHA DE LA FLOTA LLEGA A ONCE:** `eur-lex.europa.eu`,
+`data.consilium.europa.eu` y `www.consilium.europa.eu` **no resuelven DNS desde esta sesión**
+(`getaddrinfo ENOTFOUND`, verificado con `getent hosts` y con `curl`). El texto adoptado **no fue
+leído en forma primaria**. Todos los datos de esta sección son secundarios. **Para cerrar el plano
+hay que habilitar `eur-lex.europa.eu` en la red de la sesión.**
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -3355,6 +3470,61 @@ Affairs Agency de Japón y el MOFCOM chino directamente.
 **2027-04-01** y el que lo reemplaza todavía no está registrado, así que los *responsible entities* están
 hoy sin certeza sobre bajo qué número emitirán en abril. Es una venta de **remediación con fecha**, no
 de preparación difusa.
+
+#### Compensación por disrupción — APAC (2026-12-03, vigesimoquinta pasada)
+
+**La región donde el importe no está en la norma sino en el contrato del transportista — y eso
+cambia por completo la forma del software.**
+
+**China — el único caso de las cuatro regiones en que la cifra es dato privado archivado ante el
+Estado.** No hay importe legal de compensación por demora. Ni las *Provisions on the Administration
+of Flight Regularity* ni el *Regulation on the Management of Public Air Transportation Services for
+Passengers* fijan una suma. Lo que la norma exige es que **cada transportista declare en sus
+propias condiciones generales publicadas si compensa y en qué términos**. Ejemplo medido:
+
+| Transportista | Condición publicada |
+|---|---|
+| Air China | **RMB 200** por demora ≥4 h y <8 h; **RMB 400** por demora ≥8 h, con condiciones |
+| China Eastern, China Southern | Cláusulas propias, con importes y disparadores distintos |
+| Spring | No se compromete a compensación adicional |
+
+**El cambio de 2026, y es el que importa para el software:** según una fuente, desde el
+**2026-07-01**, con la Ley de Aviación Civil revisada en vigor, esas condiciones **forman parte del
+contrato de transporte y deben archivarse ante la CAAC**. ⚠️ **No pude verificarlo contra el texto
+oficial; citar como no confirmado.** Si se confirma, convierte el plano chino en un **corpus de
+tarifas archivadas**: el importe debido se extrae de un documento por transportista, no se calcula
+con una fórmula. Deber de cuidado: comidas y alojamiento cuando la causa es operativa del
+transportista; a cargo del pasajero cuando es meteorología o control de tráfico. Canal de reclamo:
+línea **12326** de la CAAC.
+
+**India — importes que las fuentes contradicen entre sí.** Marco: CAR de la DGCA, **Sección 3,
+Serie M, Parte IV**.
+
+| Supuesto | Dato secundario | Estado |
+|---|---|---|
+| Demora | Sin efectivo fijo. Comidas desde ~2 h; hotel y reembolso o vuelo alternativo en demoras largas o nocturnas. Una fuente menciona que la DGCA puede ordenar compensación en demoras ≥24 h | Secundario |
+| Cancelación con <24 h de aviso | **₹5.000–10.000** más reembolso o vuelo alternativo | Secundario |
+| Fuerza mayor | Sin compensación monetaria separada | Secundario |
+| **Denegación de embarque** | ⚠️ **CIFRAS EN CONFLICTO:** una fuente da un **tope de ₹20.000**; otra da **₹2.000–8.000** | **No resuelto — no citar ninguna** |
+| Ventana de cancelación gratuita de 48 h desde 2026-03-26 | Un estudio jurídico la reporta; otras fuentes dicen que nada cambió desde 2024 | **No confirmado** |
+
+**Japón y Corea — HUECO DE COBERTURA DECLARADO, no ausencia de norma.** Se buscó explícitamente
+por reglas de denegación de embarque y compensación de Corea y Japón y **la búsqueda no devolvió
+nada utilizable**. Para Corea habría que leer directamente los estándares de resolución de
+disputas del consumidor del MOLIT y de la Korea Consumer Agency. **Se declara como gap de mi
+cobertura; una pasada futura debe cerrarlo.** Dado que el plano del tributo de pernoctación y el de
+fondos comerciales encontraron a Corea como la jurisdicción **más activa** en enforcement, la
+ausencia aquí es casi con certeza un defecto de mi búsqueda y no del país.
+
+**Oferta de código abierto medida en la región: CERO.** Ninguno de los siete repos del censo
+implementa China, India, Japón ni Corea (control negativo verificado; los aciertos de `CAAC` y
+`DGCA` en los árboles eran los aeropuertos *China Bay* e *Indianapolis*).
+
+**La oportunidad de APAC, y es la más distinta de las cuatro:** en EMEA y NA el problema es
+aritmético o clasificatorio; en China es de **extracción documental**. Un sistema que normalice las
+condiciones generales archivadas de los transportistas chinos a una estructura comparable
+(disparador, umbral, importe, excepciones) es un activo que **hoy no existe en ninguna licencia** y
+que es precondición de cualquier agente que prometa decir a un pasajero chino qué le deben.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -4413,6 +4583,80 @@ material en portugués sobre *Vacation Ownership* / Time Share para el mercado b
 brasileño como diseño de referencia para todo el plano**: Brasil ya resolvió en el registro público lo
 que ninguna plataforma open source modela — que el intervalo es una unidad con identidad propia, no una
 reserva larga.
+
+#### Compensación por disrupción — LATAM (2026-12-03, vigesimoquinta pasada)
+
+**La región con la norma más recién cambiada de las cuatro, y con las dos denominaciones de
+compensación más exóticas del plano.**
+
+**Brasil — reforma en vigor desde hace cinco semanas.** La directoría colegiada de la ANAC aprobó
+el texto el **2026-09-22** y rige **desde el 2026-10-26** (los 30 días intermedios fueron para
+adaptación de las compañías). Una fuente jurídica le asigna el número **Resolução 813/2026**, que
+modifica la Resolução 400 e incorpora un **art. 25-B** que mantiene la responsabilidad civil según
+la legislación y los tratados. Contenido medido:
+
+| Elemento | Dato |
+|---|---|
+| Reembolso de asistencia material | Nuevo, **sólo en tres hipótesis**: limitación de infraestructura aeroportuaria, falta comprobada de proveedor local, u otra situación emergencial imprevisible |
+| Plazo de devolución | **7 días** |
+| Demora >4 h | Art. 21: tres alternativas obligatorias — reacomodación, reembolso u otro transporte |
+| **Preterição (denegación de embarque)** | **250 DEG** doméstico / **500 DEG** internacional |
+| Daño moral | **No hay importe automático** en la Resolução 400 por el solo atraso; lo fija la Justicia |
+
+**La denominación brasileña es el hallazgo técnico de la región:** el importe está en **DEG/SDR**
+(Derechos Especiales de Giro, la unidad del FMI), no en reales. Una fuente estima 250 DEG en
+~R$1.975 para 2026. Eso significa que **un cálculo correcto para Brasil exige una cotización DEG
+del FMI a la fecha de pago** — una dependencia de dato externo que ninguna de las siete
+herramientas medidas tiene, y que no es un detalle de implementación sino la diferencia entre un
+importe correcto y uno desactualizado.
+
+**Argentina — el canal es el producto.** **Resolución ANAC 188/2026**, firmada el **2026-03-31** y
+publicada en el Boletín Oficial el **2026-04-01**, crea un servicio de **conciliación en línea y
+gratuito** (previsto por el **Decreto 809/2024**). Relojes medidos: el pasajero reclama primero a
+la aerolínea, que tiene **30 días hábiles** para responder; en la conciliación tiene **10 días
+hábiles** para aceptar y la ANAC envía un segundo aviso con **5 días** más. **La ANAC no tramita
+daño moral ni lucro cesante** — eso va a la Justicia Federal. Marco de fondo: Resolución ANAC
+**1532/98** (⚠️ una fuente la cita como «1532/2015»; **la numeración está en disputa, verificar
+antes de citar**). Vuelos internacionales: Convenio de Montreal.
+
+⚠️ **TRAMPA DE FUENTE MEDIDA ESTA PASADA, Y ES DE LAS QUE ENSUCIAN UNA KB ENTERA:** un documento
+atribuyó la **«Resolución ANAC 813/2026, en vigor el 26 de octubre de 2026»** a **Argentina**. Esa
+norma y esa fecha son **brasileñas**. **Tres reguladores distintos comparten el acrónimo ANAC:**
+Agência Nacional de Aviação Civil (Brasil), Administración Nacional de Aviación Civil (Argentina)
+y Autoridade Nacional da Aviação Civil (Portugal). El censo de repos produjo de forma
+independiente el tercer caso: el único `ANAC` real dentro de los árboles apuntaba a
+`formdigital.anac.pt`. **Nunca aceptar «ANAC» sin país.**
+
+**Colombia — la segunda denominación exótica: porcentaje de tarifa.** Marco: **RAC 3** de la
+Aerocivil. Según la **propia Aerocivil**:
+
+| Supuesto | Derecho |
+|---|---|
+| Demora >5 h, sobreventa sin acuerdo, o cancelación imputable a la aerolínea | **30 % del valor del trayecto**, en efectivo u otro beneficio acordado |
+| Demora 1–3 h | Refrigerio y llamada de hasta 3 minutos |
+| Demora 3–5 h | Se agrega comida |
+| Pernocte fuera del domicilio después de las 22:00 | Hotel y traslados |
+
+⚠️ **Dato contradictorio descartado:** una calculadora de consumo afirma que el RAC 3 permite
+reclamar **«hasta el 50 % de la tarifa»** por demoras de más de 3 h. **Contradice el 30 % y el
+umbral de 5 h de la fuente oficial.** Se descarta la calculadora y se cita Aerocivil.
+Procedimiento: el **art. 3.10.2.18** del RAC 3 permite reclamar ante la Aerocivil **sin agotar**
+antes el reclamo directo ante la aerolínea. No surgió nada sobre un rol de la Superintendencia de
+Transporte ni sobre cambios de 2026 al RAC 3 — **gap declarado**.
+
+**Chile, Perú, México — HUECO DE COBERTURA DECLARADO.** No se buscaron en esta pasada por límite
+de alcance. No es ausencia de norma.
+
+**Oferta de código abierto en LATAM: CERO repos.** Cuarta pasada consecutiva de esta KB con el
+mismo resultado en la región.
+
+**La oportunidad de LATAM, y es la más vendible del plano completo:** Colombia y Brasil requieren
+**insumos que la reserva no contiene** — Colombia necesita **la tarifa** (dato privado del boleto,
+no la distancia pública) y Brasil necesita **la cotización DEG del día de pago**. Eso rompe el
+supuesto sobre el que están construidas las siete herramientas europeas, que calculan todo con
+coordenadas públicas. **Quien resuelva la denominación por tarifa y la conversión DEG tiene la
+única implementación correcta de la región**, y el canal de entrada ya está publicado por el Estado
+en Argentina (conciliación ANAC), Brasil (`consumidor.gov.br`) y Colombia (Aerocivil).
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -4637,3 +4881,58 @@ registro, es permiso de operar; (2) **Australia** — fecha dura 2027-04-01 e in
 registrar; (3) **EE.UU.** — el documento itemizado que los dos proyectos federales exigirían es el mismo
 artefacto que hoy sirve para defender una venta; (4) **UE** — la prohibición de anticipo es la cláusula
 más fácil de probar sobre datos de pago.
+
+### Añadido 2026-12-03 (pasada 25) — posicionamiento en el plano de la compensación por disrupción
+
+**El hallazgo estructural: la obligación de compensar está denominada de CINCO maneras
+incompatibles, y eso hace imposible el «motor único de compensación».**
+
+| # | Denominación | Jurisdicciones | Insumo que exige | ¿Está en la reserva del pasajero? |
+|---|---|---|---|---|
+| 1 | **Importe fijo por banda de distancia** | UE (€250/400/600), Reino Unido (£220/350/520) | Coordenadas de los aeropuertos | **No, pero es dato público** (`ourairports-data`, Unlicense) |
+| 2 | **Porcentaje de tarifa con tope** | EEUU denegación de embarque (200 %/400 %, topes US$1.075/2.150), Colombia (30 % del trayecto) | **La tarifa pagada** | **Sí — y es dato privado del boleto** |
+| 3 | **Nada + clasificación de causa** | EEUU demora (§511(b), 10 causas) | Etiqueta de causa imputable | **No — hay que inferirla** |
+| 4 | **Unidad del FMI (DEG/SDR)** | Brasil preterição (250/500 DEG) | **Cotización DEG a la fecha de pago** | **No — exige feed externo** |
+| 5 | **Tarifa propia archivada ante el Estado** | China (condiciones generales por transportista, archivadas ante la CAAC) | **El documento del transportista** | **No — exige corpus documental** |
+
+Las siete herramientas abiertas que esta pasada midió implementan **sólo la denominación 1**, más
+la 2 parcialmente en el caso estadounidense (`prathammukewar/delay-pay`). **Las denominaciones 3, 4
+y 5 no están implementadas por nadie, en ninguna licencia.** Y las tres exigen un insumo que una
+reserva no contiene: una etiqueta inferida, una cotización del FMI, o un documento por
+transportista.
+
+**Dónde debe entrar Globant, por orden de cercanía al ingreso:**
+
+1. **LATAM primero, y es contraintuitivo.** Brasil y Colombia son las dos jurisdicciones cuyo
+   cálculo **rompe** el supuesto de las herramientas europeas (tarifa privada + conversión DEG),
+   el canal estatal de reclamo ya está publicado en los tres países, Brasil cambió la norma hace
+   cinco semanas, y la oferta de código abierto en la región es **cero repos por cuarta pasada
+   consecutiva**. Es el único lugar donde la implementación correcta no existe y la norma es nueva.
+2. **EEUU, como clasificador y no como calculadora.** §511(b) entrega una taxonomía oficial de 10
+   causas: el único conjunto de etiquetas canónico del plano en las cuatro regiones. El entregable
+   es un clasificador **trazable** — de ese cubo dependen comida y hotel — y la vigencia disputada
+   (2026-10-19 vs 2027-02-01) es una ventana de preparación, no un riesgo.
+3. **Canadá, como triaje.** 97.000 expedientes acumulados en la CTA y una reforma que apunta a
+   derivarlos a firmas de ADR acreditadas. El entregable es el enrutador de admisibilidad con el
+   escalonado por tamaño de transportista.
+4. **EMEA, como preparación con fecha.** La reforma está **adoptada y todavía no se aplica**
+   (hacia 2027). Es el único hueco de *readiness* puro del plano.
+5. **China, como extracción documental.** Precondición de cualquier agente que prometa decirle a
+   un pasajero chino qué le deben. Si se confirma el archivo obligatorio ante la CAAC desde
+   2026-07-01, el corpus se vuelve público y el activo es normalizarlo.
+
+**Cómo tarificar, y la lección viene de retail.** La compuerta de este plano es la **4.ª del
+catálogo de la flota: el incumbente a honorarios de éxito.** Las *claim farms* se quedan con el
+25–50 % de lo recuperado y no cobran si no recuperan. No hay barrera legal ni certificación: hay un
+«gratis hasta que cobremos». **Tarificar contra una contingencia, no contra una licencia.** Y el
+argumento específico de este plano: el margen de la *claim farm* descansa en una asimetría de
+información cuyo núcleo son **105 líneas de JavaScript** — lo que esta pasada midió en
+`iLanis-agent/delaypay`. Cuando el cálculo es público, lo que queda de la comisión es el trámite y
+el riesgo procesal, y eso **sí** se puede comprar por un precio fijo.
+
+**La restricción de arquitectura, no negociable:** el cálculo se puede construir con licencia
+permisiva (`ourairports-data` Unlicense + `mwgg/Airports` MIT + `delay-pay` MIT). **Nada de lo que
+lo rodea se puede:** firma AGPL-3.0, CRM AGPL-3.0, llegada real GPL-3.0, orquestación bajo
+Sustainable Use License que **prohíbe expresamente el entregable facturado**. Aislar el cálculo en
+una librería propia y poner el resto detrás de una frontera de proceso o de componentes
+comerciales.

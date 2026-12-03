@@ -2089,3 +2089,92 @@ los mismos bytes canónicos. **Hash o nada**, validado ahora también *entre* KB
 Nota de disciplina: esta pasada **confirmó, no corrigió**, la licencia de Kamra. La KB **ya había
 detectado y corregido** su propio error de «Kamra AGPL-3.0» (ver `agents/top.md:1099`); la medición
 de hoy la reproduce por otra vía. **No se volvió a corregir lo ya corregido.**
+
+## Compensación por disrupción — el plano donde el reclamo es computable, recuperable, y produjo siete herramientas sin una sola estrella (2026-12-03, pasada 25)
+
+El plano: **la compensación que el transportista debe cuando no transporta** — denegación de
+embarque, cancelación y gran demora. Elegido por sondeo anclado antes de buscar en la web:
+`compensación denegada` 0, `250 EUR` 0, `Resolución 400` 0, `gran demora` 0, `cancelación de
+vuelo` 0, `claim farm` 0, `reclamo de compensación` 0, **y cero cabeceras en los siete términos**.
+Los 8 aciertos de `overbooking` que aparecían en la KB son **ruido de revenue management**
+(Littlewood, EMSR-a/b, bid prices): la sobreventa como optimización de capacidad del
+transportista, nunca como derecho del pasajero. Los 8 de `APPR` eran subcadena dentro de
+`approach`/`approved`. Dos falsos positivos, mismo defecto de instrumento, ambos verificados a mano.
+
+### El censo completo, medido: 9 candidatos, 7 vivos, 0 estrellas
+
+Existencia por `git ls-remote` (autoritativa); estrellas, licencia y `pushed_at` por
+`gh api -X GET search/repositories -f q='repo:owner/name'`. Licencias **leídas**, no inferidas
+por tamaño, con matcher tolerante a sufijos `^(licen[cs]e|copying|unlicense|notice)[^/]*$`.
+
+| Repo | Licencia (medida) | ★ | pushed_at | Regímenes implementados | Nota medida |
+|---|---|---|---|---|---|
+| [prathammukewar/delay-pay](https://github.com/prathammukewar/delay-pay) | **MIT** (`LICENSE` 1.072 B, sha256 `5a68e24ea16a`) | 0 | 2026-11-21 | EU261, UK261, US DOT, Canada APPR | **El mejor artefacto del plano.** `js/rules.js` con URLs de cita a eCFR, suite propia en `test/test.mjs`, y un campo `checked: '2026-09'` que fecha la vigencia de los datos |
+| [romebkkk/vuelo-reclama](https://github.com/romebkkk/vuelo-reclama) | **MIT** (`LICENSE` 1.074 B, sha256 `cfe88ce9934c`) | 0 | 2026-10-12 | EU261 (+ mención UK261) | 8 KB en total: `eu261.js` + `index.html`. Haversine propio. Genera carta de reclamo |
+| [JuicyKebab/amiowedcompensation](https://github.com/JuicyKebab/amiowedcompensation) | **SIN LICENCIA** (medido: ningún fichero de licencia en raíz) | 0 | 2026-11-30 | UK261/EU261 | `lib/engine.js` determinista + `lib/reasons.js`. El **único** del censo que menciona de verdad los DEG/SDR del Convenio de Montreal |
+| [iLanis-agent/delaypay](https://github.com/iLanis-agent/delaypay) | **SIN LICENCIA** | 0 | 2026-09-24 | EU261 | `engine.js`, **105 líneas**, sin dependencias. Taxonomía de 10 causas con bandera `extraordinary` |
+| [davidupdesign/eu261-delay-checker](https://github.com/davidupdesign/eu261-delay-checker) | **GPL-2.0** | 0 | 2026-11-29 | EU261 | Plugin WordPress: REST API, bloque Gutenberg, shortcode, WP-Cron. Copyleft: no embebible |
+| [digomes87/SkyPulse](https://github.com/digomes87/SkyPulse) | **SIN LICENCIA** | 0 | 2026-10-21 | EU261 | Motor de reglas sin I/O; ingesta posiciones y meteorología y tarifa cada vuelo contra 261/2004 |
+| [klaschukk/flightpunctuality.online](https://github.com/klaschukk/flightpunctuality.online) | **SIN LICENCIA** | 0 | 2026-09-21 | EU261 | Estadísticas de puntualidad desde registros públicos + calculadora |
+
+**Siete repos vivos. Cero estrellas. Cero forks. Dos con licencia usable.** De los siete, **cuatro
+no tienen ningún fichero de licencia en la raíz** — es decir, son legalmente inutilizables por
+Globant pese a estar públicos.
+
+### Lo que el mejor artefacto tiene dentro, verificado leyendo el código
+
+`prathammukewar/delay-pay` → `js/rules.js`, constantes medidas línea por línea:
+
+| Régimen | Constantes medidas en el código | Correcto contra la norma |
+|---|---|---|
+| EU261 | `amounts: { short: 250, mid: 400, long: 600 }`, bandas 1500/3500 km | Sí |
+| UK261 | `amounts: { short: 220, mid: 350, long: 520 }` GBP | Sí (conversión británica a libras) |
+| US DOT denegación de embarque | `lowPct: 200` tope `1075`; `highPct: 400` tope `2150`; umbrales 60/120 min doméstico, 60/240 internacional | Sí — 14 CFR 250.5, topes vigentes desde 2025-01-22 |
+| Canada APPR | grande `400/700/1000` a 3/6/9 h; pequeño `125/250/500`; denegación `900/1800/2400`; `noticeDays: 14`, `claimWithinYears: 1`, `replyWithinDays: 30` | Sí — SOR/2019-150 s.19 y s.20 |
+
+**La corrección que impone el código sobre los resúmenes de búsqueda:** los resúmenes afirman que
+«la ley de EEUU no exige compensación en efectivo». Eso es **cierto para la demora y falso para la
+denegación de embarque**: 14 CFR 250.5 obliga a pagar **200 % / 400 % de la tarifa** con topes de
+US$1.075 / US$2.150. EEUU sí tiene una compensación denominada y computable; lo que no tiene es
+una por demora. No vender la frase corta.
+
+### El defecto preciso del motor más limpio
+
+`iLanis-agent/delaypay` implementa el Art. 7(2) de 261/2004 (reducción del 50 %) **sólo para la
+banda 3**: `if (b.band === 3 && delayMin < 240) return { amount: 300 }`. El Art. 7(2) tiene **tres**
+escalones de reducción (2 h para ≤1.500 km, 3 h para 1.500–3.500 km, 4 h para el resto), y además
+está redactado para el **reencaminamiento** del Art. 8, no para la demora pura de la línea
+*Sturgeon*. El repo aplica un escalón de tres y lo aplica a un supuesto distinto. Es el motor más
+legible del censo y tiene el derecho a medias.
+
+### ⚠️ Dos slugs muertos, el 8.º y 9.º de esta KB — descritos con lujo de detalle por los resúmenes
+
+Ambos **404 en `ls-remote`**. Se publican como código en línea y **nunca como enlace**:
+
+- `Matheshwaranpitchai/flight-compensation-checker` — descrito como «checker gratuito EU261/UK261,
+  cada respuesta cita su fuente».
+- `alphaparkinc/genpark-agentic-flight-delay-eu261-compensation-claimant-skill` — descrito con
+  arquitectura completa: «calcula distancias de círculo máximo por geometría de Haversine, aplica
+  los tramos legales de compensación (hasta EUR 600), filtra circunstancias extraordinarias».
+
+Un resumen capaz de describir la geometría y los tramos de un repo que no existe es el modo de
+fallo más caro de este plano. **`ls-remote` antes de escribir, siempre.**
+
+### ⚠️ El ruido que invalida el grep de jurisdicciones en repos de viaje — lección de instrumento
+
+Al buscar si alguna herramienta modela regímenes no europeos, el grep sobre el árbol completo dio:
+`DES|SDR` 65, `CAAC|China` 6, `DGCA|India` 5, `Brasil|Brazil` 3, `ANAC` 2, `Colombia` 1.
+**Todos falsos positivos, uno por uno:** `SDR` es el código IATA de Santander, `DES` sale de
+*Des Moines* y de *Île des Pins*, `CAAC` de *China Bay* (Trincomalee, Sri Lanka), `DGCA` e `India`
+de *Indianapolis* (IND) y de *Indian Mountain LRRS*, `Brasil` del aeropuerto *Atlas Brasil
+Cantanhede*.
+
+=> **Un repo de viaje que embebe una tabla de aeropuertos convierte CUALQUIER término
+jurisdiccional en falso positivo.** Hay que anclar el grep a los ficheros de reglas
+(`rules.js`, `engine.js`), nunca al árbol. Es la misma clase de defecto que el `PLU` dentro de
+`plugin` y el `tenan` dentro de `multi-tenant` de retail, con un amplificador nuevo: aquí el
+diccionario que contamina tiene ~7.000 filas.
+
+**Y el acierto real que quedó tras limpiar el ruido:** el único `ANAC` verdadero del censo apunta a
+`formdigital.anac.pt` — **la ANAC portuguesa**. Tres reguladores distintos comparten el acrónimo
+ANAC: Brasil, Argentina y Portugal. Ver la trampa registrada en `intel/trends.md` § 112.

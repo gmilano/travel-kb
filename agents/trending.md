@@ -12,6 +12,43 @@ updated: 2026-12-03
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-03 — vigesimoquinta pasada (plano de la compensación por disrupción: el reclamo computable reclutó siete desarrolladores y ninguna estrella, y el mejor motor del plano no tiene licencia)
+
+**Lo nuevo de la semana, medido:** el plano de la compensación por denegación de embarque y gran
+demora es el **caso más puro** que esta KB ha encontrado del mecanismo que retail formuló en su
+pasada 23 — *un reclamo concentrado, computable y recuperable recluta a un desarrollador* — y lo
+confirma con N mucho mayor: **siete repos vivos**, frente a los 10 (4 con licencia) del plano de
+fondos comerciales de retail.
+
+Y lo refina en el punto que importa: **los siete están a 0 estrellas y 0 forks.** El reclamo
+recluta desarrolladores **en cantidad** y no produce **ningún artefacto compartido**, porque cada
+herramienta es un producto completo de cara al consumidor que compite por el mismo reclamante, no
+una librería sobre la que otro construye. Es exactamente lo que la pasada 24 de esta misma KB vio
+en el plano del tiempo compartido («lo recuperable produjo embudos de leads en vez de
+adjudicadores»), ahora en un tercer cuerpo normativo.
+
+**La cautela de instrumento que corrige la lectura fácil:** 0 estrellas **no** significa aquí
+«nadie lo usa». Son webs de consumo — el reclamante usa el sitio y nunca ve el repo. **Para una
+herramienta de reclamo de cara al consumidor, las estrellas son el instrumento equivocado;** su
+tracción está en el tráfico, que desde esta sesión no es medible. Se registra como límite, no como
+conclusión.
+
+| Movimiento medido | Dato |
+|---|---|
+| Repos vivos del plano | **7** de 9 candidatos (2 slugs muertos) |
+| Estrellas sumadas de los 7 | **0** |
+| Con licencia usable (MIT) | **2** — `prathammukewar/delay-pay`, `romebkkk/vuelo-reclama` |
+| Sin ningún fichero de licencia | **4** |
+| Copyleft | **1** — GPL-2.0 (`davidupdesign/eu261-delay-checker`) |
+| Más activo | `JuicyKebab/amiowedcompensation`, pushed 2026-11-30 |
+| Único multi-régimen | `prathammukewar/delay-pay` — EU261 + UK261 + US DOT + Canada APPR |
+| Regímenes LATAM/APAC implementados por **cualquiera** de los 7 | **CERO** (control negativo verificado) |
+
+**El agente que no existe:** ninguno de los siete es un agente. Son calculadoras y generadores de
+carta. No hay **adjudicador** — nada del lado del transportista que decida si la causa es
+extraordinaria y liquide. La predicción de retail se mantiene en pie: el deudor de la obligación no
+publica la herramienta que le cuesta dinero.
+
 ## 2026-12-03 — vigesimocuarta pasada (plano del tiempo compartido: el repo más estrellado de «timeshare» es un sistema operativo de los años 60, y el reclamo recuperable produjo embudos de leads en vez de adjudicadores)
 
 **Censo previo a cualquier búsqueda, anclado sobre 18.324 líneas:** `timeshare` 0, `tiempo compartido` 0,
