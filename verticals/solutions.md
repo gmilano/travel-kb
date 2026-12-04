@@ -1985,3 +1985,33 @@ reporte post-temporada con resultados medidos ni cifras de 2026.** El único equ
 un paper descrito como «Drishti AI-Event Guardian» sobre monitorización de multitud en tiempo real
 para grandes concentraciones ⚠️ **cuyo URL de arXiv NO SE PUDO VERIFICAR desde esta red (HTTP 403 del
 proxy): se menciona sin enlace y sin dar por bueno su contenido.**
+
+## Añadido 2026-12-04 (pasada 39) — verticales del plano del traslado del paciente vivo
+
+**Resultado medido primero, porque es un cero y los ceros de esta capa se declaran:** **NINGÚN
+ERP/CRM abierto trae módulo de traslado sanitario, de aptitud para volar ni de garantía de pago.**
+El estado general es el de siempre y con los bloqueos de siempre (Odoo AGPL-3.0/dual, ERPNext
+GPL-3.0, Dolibarr, OFBiz Apache-2.0), y **ninguno tiene el módulo**. **SEXTA industria consecutiva
+con el mismo resultado** (enterprise 36 lo midió para Pilar Dos; media 73 fue la quinta).
+Búsquedas del lado vertical travel: `travel CRM open source` devuelve iCaro (GPLv2), Travilo y
+TravelCRM **sin licencia legible en el listado**; ninguno con nada clínico.
+**HUECO DECLARADO, NO AUSENCIA PROBADA:** OFBiz y Dolibarr **no** se buscaron módulo a módulo.
+
+**Dónde sí hay plataforma real que se puede personalizar con IA encima — y es la capa CLÍNICA, no la
+capa de viaje.** Esto es lo que diferencia este plano de los 38 anteriores de esta KB: el sistema de
+registro del expediente **no es un sistema de viaje**.
+
+| Plataforma | Licencia (verificada) | ★ | Vivo | Encaje en el plano, y la pega |
+|---|---|---|---|---|
+| [`medplum/medplum`](https://github.com/medplum/medplum) | Apache-2.0 | 2.840 | 2026-12-04 | **La recomendación por defecto.** FHIR-native, TypeScript, permisiva de verdad. Almacén del expediente de traslado y de los perfiles del IG. |
+| [`hapifhir/hapi-fhir`](https://github.com/hapifhir/hapi-fhir) | Apache-2.0 | 2.460 | 2026-12-04 | Servidor/cliente FHIR en Java. Elección si la casa es JVM; valida IGs directamente. |
+| [`Resgrid/Core`](https://github.com/Resgrid/Core) | Apache-2.0 | 240 | 2026-12-04 | **La capa de DESPACHO y AVL**, que ningún sistema clínico trae. C#. Es la pieza operativa del vuelo. |
+| [`openmrs/openmrs-core`](https://github.com/openmrs/openmrs-core) | **MPL-2.0** (no `NOASSERTION`: ver modo 45.º) | 2.010 | 2026-12-04 | HCE de referencia del sur global; encaje fuerte en LATAM y África. **Copyleft débil por fichero: lo que se modifique, se publica. Presupuéstalo.** |
+| [`openemr/openemr`](https://github.com/openemr/openemr) | **GPL-3.0** | 5.658 | 2026-12-04 | El HCE abierto más estrellado. **BLOQUEADO para producto propietario. Figura aquí para que nadie lo proponga por descuido.** |
+
+**La pieza que NO existe como plataforma, y es el centro del negocio:** **no hay sistema abierto de
+GARANTÍA DE PAGO** — el documento con el que la aseguradora o la compañía de asistencia autoriza al
+hospital extranjero a tratar y trasladar. Las fuentes lo describen como un mecanismo de ACCESO, no
+una decisión final de cobertura, y los hospitales lo exigen por delante (a veces con depósitos de
+cinco cifras). **Es el artefacto con más valor económico del plano y no tiene formato público, ni
+esquema, ni repo. Es el centro de la Receta 121.**

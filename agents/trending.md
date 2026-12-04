@@ -12,6 +12,59 @@ updated: 2026-12-04
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-04 — trigesimonovena pasada (plano del traslado del paciente vivo: la oferta abierta la construyó la parte PROTEGIDA por la norma, no ninguna de las dos obligadas, y la FORMA del artefacto lo delata)
+
+**El resultado que esta pasada aporta a la flota, y es una FORMA, no un recuento:** en el plano del
+paciente vivo existe un deber con nombre y formato (la No Surprises Act obliga al operador de
+ambulancia aérea a **remitir datos al HHS** sobre costes, bases, aeronaves, número de traslados,
+pagadores y denegaciones, y define un **IDR** federal para la disputa de pago). **La parte que debe
+PRESENTAR es el operador. La parte que debe PROCESAR es el HHS y las entidades IDR certificadas.
+NINGUNA DE LAS DOS HA PUBLICADO NADA ABIERTO.** Los cuatro repos del plano los construyó **el
+PACIENTE**, que es la parte a la que la norma PROTEGE y que no tiene deber de presentar nada.
+
+★ **Y LA FORMA DEL ARTEFACTO DELATA QUÉN LO CONSTRUYÓ, que es lo verdaderamente utilizable:**
+`nsahelper` genera una **CARTA DE RECLAMACIÓN en PDF**; `medbill-dispute-kit` es un **juego de
+instrucciones para un LLM**; `medbill-remedy-workbench` es un **banco de trabajo que LEE la factura**.
+**Son herramientas RETÓRICAS, no tuberías de integración.** Compárese con media 73, donde el lector
+construyó un **raspador defensivo**: en ambos casos el tercero construye, pero **el obligado produce
+ESQUEMAS, el procesador produce VALIDADORES y el protegido produce ARGUMENTOS.** Al mirar un plano
+nuevo, la forma del artefacto más estrellado dice en qué silla se sentó quien lo escribió.
+
+**FORMULACIÓN, como cuarto término de la ley de la flota** (enterprise 36: el artefacto obligatorio
+recluta a quien debe PROCESARLO; media 72: quien procesa construye para SU PROPIA admisión; media 73:
+la oferta abierta sigue a la existencia de un ESQUEMA CON NOMBRE, no de un deber):
+**cuando el DEBER de una norma corre entre dos partes comerciales (operador ↔ asegurador) y su
+PROTECCIÓN corre hacia una tercera (el paciente), el artefacto abierto lo construye la parte
+PROTEGIDA — y por eso es un generador de escritos y no una tubería de datos: no tiene esquema que
+satisfacer ni contraparte a la que agradar.**
+
+**FALSADOR REGISTRADO:** que un operador de ambulancia aérea o una entidad IDR certificada publique
+una herramienta permisiva de remisión al HHS; o que aparezca un ingestor abierto del formato de
+remisión y **no** lo haya escrito un paciente ni una clínica legal.
+
+**El dato temporal que hace vendible el plano AHORA, y es una fecha:** la tasa administrativa del IDR
+federal **bajó a 15 USD por parte para disputas iniciadas desde el 2026-06-11, desde 115 USD**
+(fuente secundaria de cumplimiento, **no verificada contra el texto final de la regla: no citar como
+hecho sin comprobarlo**). ★ **Si se confirma, es la PRIMERA VEZ que la flota observa MOVERSE uno de
+sus portones: el portón de COSTE POR UNIDAD (media 72) se abrió ~7,7x.** Y se mueve en la dirección
+que crea demanda de software: a 115 USD la disputa pequeña no vale la pena presentarla; a 15 USD sí,
+luego sube el VOLUMEN, y el volumen es lo único que justifica automatizar. **Los demás portones del
+catálogo se han observado siempre estáticos; éste tiene fecha.**
+
+**Agentes nuevos medidos (6 filas reales, tabla completa en `agents/top.md`):** `nsahelper` (MIT,
+2★), `medbill-dispute-kit` (MIT, 1★, push 2026-11-30, el más reciente), `medbill-remedy-workbench`
+(MIT real pese a `NOASSERTION`, 1★), `No_Surprises_Act_idr` (sin licencia, 0★, dormido desde
+2025-03-04), más dos andamios de viaje permisivos ajenos al plano
+(`Azure-Samples/azure-ai-travel-agents` MIT 485★ vivo hoy, `nirbar1985/ai-travel-agent` MIT 813★
+dormido ~15 meses).
+**Ninguno pasa de 2 estrellas en el lado del plano. Se dice que son cuatro y que son diminutos.**
+
+⚠️ **CONTROL NEGATIVO:** `yealexchen/flyai`, citado por un buscador web como asistente de viaje MIT,
+**NO EXISTE** (`repo:` → HTTP 422). No se escribió. **Y dos formas de ruido nuevas, documentadas en
+`agents/top.md`: `MEDIF` (5.212 aciertos, todos subcadena de marca médica: `mEDIFIER`, `Medify`,
+`MediFlow`) y `surprise billing` (151 aciertos, casi todos de facturas de NUBE, encabezados por
+`Logflare` con 1.006★).**
+
 ## 2026-12-04 — trigesimoctava pasada (plano del cupo de peregrinación: el primer plano de travel con código ABUNDANTE, y el badge de licencia de GitHub falla el 30% de las veces porque informa de la licencia del FRAMEWORK VENDORIZADO)
 
 **Lo nuevo de esta semana en el plano, y rompe la racha de cinco pasadas:** los cinco planos

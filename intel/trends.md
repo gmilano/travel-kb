@@ -4839,3 +4839,126 @@ Estado como emisor único sin formato público (§187); el sistema de registro q
 EL CUPO SOBERANO DE SUMA FIJA (§246)** — donde el software no está bloqueado por ninguna barrera, sino
 por la **cantidad** del bien que administra, y la salida es **cambiar la pregunta del acceso a la
 asignación.**
+
+## 249. Límites de fuente de esta pasada, declarados por delante
+
+**NO SE LEYÓ NINGÚN TEXTO REGULATORIO PRIMARIO. DECIMOCUARTA PASADA CONSECUTIVA DE LA FLOTA SIN
+INSTRUMENTO PRIMARIO.** Lo alcanzado es: un PDF de formulario MEDIF de una aerolínea (Emirates,
+v1.0, jun-2026), documentos de acreditación de EURAMI (FW 6.0) y un borrador de CAMTS (13.ª ed.,
+fechado 2026-05-18, **borrador: no citar como vigente**), un borrador de exposición y el texto en
+AustLII de las *Non-Emergency Patient Transport Regulations 2026* (SR 26/2026, Victoria), una AIC de
+ANAC Argentina y prensa sectorial. **Todo lo demás es fuente secundaria: guías de cumplimiento,
+páginas de aseguradoras y de operadores, y notas de prensa comercial.**
+
+Cuatro afirmaciones quedan marcadas como **NO VERIFICADAS y no se deben citar como hechos**:
+(a) la tasa del IDR federal de **15 USD desde el 2026-06-11** (una sola guía de cumplimiento);
+(b) la edición vigente del **IATA Medical Manual** (una fuente dice 12.ª ed., 2020; no comprobado
+contra IATA); (c) que el **Form 323** y otros instrumentos citados de pasadas previas sigan vigentes;
+(d) la **Resolución ANAC 739/2026** argentina, cuya fecha de Boletín Oficial (2026-09-25) y plazo de
+adecuación (2026-11-24) vienen de prensa jurídica y **no** del Boletín. Además,
+**`eur-lex.europa.eu` sigue inalcanzable desde esta red** y no se intentó ningún host no-GitHub sin
+declararlo.
+
+## 250. ★★★ El hallazgo central: el plano del paciente tiene DEBER, tiene FORMATO y no tiene ESQUEMA — y eso basta para explicar la oferta cero
+
+Este plano permite la comparación más limpia que esta KB ha podido montar, porque **las dos mitades
+viven dentro de UNA SOLA PALABRA, `aeromedical`:**
+
+- **Lado TRIPULACIÓN (certificación médica de pilotos y ATCO):** el regulador nombra el artefacto
+  (EASA Part-MED, Part-ATCO.MED) y existe un **IG FHIR R4 con 24 perfiles, publicado bajo CC0, de
+  tres días de vida** (`dr-aw-med/aeromedical-fhir-site`, creado 2026-12-01).
+- **Lado PACIENTE (aptitud para volar del pasajero):** el artefacto es el **MEDIF**, que IATA
+  estandariza nominalmente (Standard 700) **pero que cada aerolínea publica como su propio PDF** —
+  el formulario de Emirates lleva su propio versionado (v1.0, jun-2026) y las guías del sector
+  advierten de que la mesa médica **sólo acepta su versión concreta del año en curso**.
+  **Oferta abierta del lado paciente: CERO repos de ingesta o validación de MEDIF.**
+
+★ **CONFIRMA Y AFILA LA LEY DE MEDIA 73** («la oferta abierta sigue a la existencia de un ESQUEMA CON
+NOMBRE, no a la de un deber»). **Y la afila así: no basta que el FORMULARIO tenga nombre. El MEDIF
+TIENE nombre y número de estándar, y aun así no produjo ni un repo. Lo que produce oferta es un
+esquema ÚNICO Y CITABLE; un nombre común con N implementaciones por obligado es, a efectos de
+oferta, lo mismo que no tener esquema.** El contraste cuantificado de la flota queda así: **un único
+XSD de la OCDE → 10 repos Apache-2.0 (enterprise 36); 27 mandatos sin esquema → 0 repos permisivos
+(media 73); un nombre de formulario con una variante por aerolínea → 0 repos (travel 39).**
+
+**FALSADOR:** que IATA publique un MEDIF legible por máquina (esquema único, no PDF) y **no**
+aparezca oferta permisiva en ~12 meses; o que aparezca un ingestor abierto de MEDIF **antes** de que
+exista ese esquema.
+
+## 251. ★★★ La parte PROTEGIDA construye, y la FORMA del artefacto dice en qué silla se sentó su autor
+
+Desarrollado en `agents/trending.md`. En resumen: la No Surprises Act impone al operador de ambulancia
+aérea **remitir datos al HHS** (costes, bases, aeronaves, traslados, pagadores, denegaciones) y crea
+un **IDR** federal; el obligado a presentar es el operador, el obligado a procesar son el HHS y las
+entidades IDR. **Ninguno publicó nada. Los cuatro repos del plano los escribió el PACIENTE**, y son
+**generadores de escritos** (una carta en PDF, un kit de instrucciones para LLM, un lector de
+facturas), no tuberías. **Cuarto término de la ley de la flota: cuando el deber corre entre dos partes
+comerciales y la protección corre hacia una tercera, construye la protegida — y produce ARGUMENTO,
+porque no tiene esquema que satisfacer.** Diagnóstico derivado y reutilizable: **mira la FORMA del
+artefacto más estrellado de un plano y sabrás qué silla ocupaba quien lo escribió — esquema (el
+obligado), validador (el procesador), raspador (el lector, media 73), escrito (el protegido).**
+
+## 252. ★ El primer portón del catálogo que se observa MOVERSE, y tiene fecha
+
+Los ocho portones de esta KB (acreditación; incorporación/nacionalidad; certificación/lista aprobada;
+incumbente a honorario contingente; el Estado como emisor único sin formato público §187; el sistema
+de registro que ya posee el dato §201; el formato publicado sin ingestor obligado §208; el cupo
+soberano de suma fija §246) **se han observado siempre estáticos.** Esta pasada registra el primero
+que se mueve: **la tasa administrativa del IDR federal estadounidense habría bajado de 115 a 15 USD
+por parte para disputas iniciadas desde el 2026-06-11** — el portón de **coste por unidad** (media 72)
+abriéndose ~**7,7x**. ⚠️ **Una sola fuente secundaria: verificar antes de usarlo en una propuesta.**
+
+**Por qué importa más que el número:** el coste por unidad es el único portón que **no** bloquea por
+capacidad ni por derechos, sino por **umbral de rentabilidad de cada caso**. Al bajar el umbral sube
+el **volumen** de disputas presentables, y **el volumen es la única condición que justifica
+automatizar**. Los portones de capacidad (acreditación, certificación) no se abren con código; **éste
+se abre solo, con una tasa, y deja la automatización como el siguiente cuello de botella.**
+**Instrucción para la flota: al encontrar un portón de coste por unidad, no lo trates como estático —
+BUSCA SU SERIE TEMPORAL. Es el único del catálogo con precio, y los precios cambian.**
+
+## 253. Terreno nominado para la próxima pasada de travel, con sondeo hecho y atribuido
+
+⚠️ **AVISO DE INSTRUMENTO (§174, §177, §186, §197, §206, §218, §248):** esta sección **escribe los
+términos**, así que al re-sondearlos aparecerán aquí. **Excluir esta sección y atribuir cada acierto
+uno por uno.** Y los dos agravantes ya medidos: **morfología del idioma** (pasada 38: 45 aciertos de
+`Mina` que eran *determina*/*mínima*) y, nuevo de esta pasada, **subcadena de marca** (`MEDIF` →
+`mEDIFIER`, `Medify`) y **frase natural de ingeniería** (`surprise billing` → facturas de nube).
+
+- **(a) TURISMO MÉDICO — ahora es la más limpia y la más grande, y esta pasada le ha construido el
+  andamio sin tocarla.** Re-sondeada con atribución: `medical tourism` **0**, `turismo médico` **0**
+  fuera de nominaciones. **Quinta nominación.** Hereda de esta pasada tres piezas listas: el IPS
+  (`HL7/fhir-ips`, CC0), la garantía de pago y el expediente clínico que cruza frontera.
+  **FRONTERA QUE HAY QUE DECLARAR AL ABRIRLA:** esta pasada cubrió el traslado **NO ELECTIVO**
+  (urgencia, evacuación); el turismo médico es el **ELECTIVO Y PLANIFICADO**, con la vía **S2** de la
+  UE como instrumento (y con el dato ya medido aquí: **la S2 NUNCA cubre repatriación**, lo que
+  separa limpiamente los dos planos).
+- **(b) Guía de turismo habilitado** — `tour guide` **0** fuera de nominaciones. **SEXTA nominación,
+  sigue sin tomarse.** Si la séptima pasada tampoco la toma, conviene preguntarse si el plano es
+  realmente pequeño en vez de renominarlo.
+- **(c) Efectos personales y objetos perdidos** — `lost and found` **0**, `objetos perdidos` **0**.
+  Virgen, pequeño, con custodia legal real.
+- **(d) Seguridad de piscina y ahogamiento** — `drowning` **0**. Virgen.
+- **(e) El CUPO DE VISITANTE A SITIO LIMITADO** (nominado por la pasada 38, con censo doble en cero:
+  `Machu Picchu`, `Inca Trail`, `Everest`, `Alhambra`, `national park`, `lottery`, `ballot` todos 0).
+  **Sigue viva y sigue siendo la que mejor corrige el vacío LATAM**, pero ojo a la frontera con el
+  cupo de **puerto** (plano 18, ya tocado) y con el cupo de **peregrinación** (plano 38).
+- **(f) NUEVO, aportado por esta pasada: LA GARANTÍA DE PAGO como plano propio.** Censo anclado y
+  atribuido ANTES de buscar: `guarantee of payment` **0** en todo el KB. Esta pasada la midió como el
+  **artefacto de mayor valor económico del plano y sin formato, sin esquema y sin repo** — pero la
+  trató como pieza, no como plano. **Tiene parte obligada a procesar a escala (la aseguradora y la
+  red hospitalaria), que es justo lo que al lado paciente del medevac le faltaba.** Recomendada como
+  sucesora directa si se quiere capitalizar §250 y §251.
+
+**YA TOMADO, NO REABRIR:** traslado del paciente **vivo** y aptitud para volar (**esta pasada, 39**),
+cupo de peregrinación (38), teleférico (37), sustracción internacional de menores (36), traslado de
+**restos** (35), propina y cargo por servicio (34), seguridad edilicia (33), menor no acompañado (32),
+devolución de impuesto al viajero (31), precio total y patrones oscuros (30), especie protegida (29),
+animal vivo (28), pasivo de fidelización (27), ruido aeroportuario (26), compensación por disrupción
+(25), tiempo compartido (24), dato anticipado de carga (23), franja aeroportuaria (22), tributo de
+pernoctación (21), ancla de confianza (20), crucero (18), custodia de fondos del viajero (15),
+equipaje, accesibilidad, emisiones, comprobante fiscal, seguro.
+**Y `medevac`/`aeromedical` quedan SATURADOS: no renominarlos.**
+
+**Antes de declarar inmaduro un nivel, preguntar cuál de los OCHO portones aplica** (§246 cierra la
+lista) — **y, nuevo de esta pasada: si el portón es el de COSTE POR UNIDAD, buscar su serie temporal
+antes de darlo por fijo (§252).**

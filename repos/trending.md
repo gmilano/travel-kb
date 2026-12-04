@@ -11,6 +11,105 @@ updated: 2026-12-04
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-04 — trigesimonovena pasada (plano del traslado del paciente vivo: los modos 42.º a 45.º de fallo de licencia, y una hipótesis MÍA que mis propias mediciones REFUTARON dentro de la misma pasada)
+
+**Lo primero, porque es una corrección y esta KB exige honestidad analítica por delante:** a mitad de
+la pasada medí tres defectos seguidos que **subestimaban la concesión** y escribí la hipótesis de que
+«en planos de norma y cumplimiento el badge se equivoca SIEMPRE hacia lo restrictivo». **Luego abrí
+`openmrs/openmrs-core` y resolvió a MPL-2.0, es decir, en la dirección OPUESTA. La hipótesis queda
+REFUTADA por mi propia medición, en la misma pasada, con el mismo valor de API.**
+★ **Y el resultado neto es mejor que la hipótesis: REPRODUCE INDEPENDIENTEMENTE LA REGLA DE MEDIA 73
+(«`NOASSERTION` es una AUSENCIA DE INFORMACIÓN, no una señal con dirección; no se tría nunca, se abre
+cada instancia»), en otra industria, otra semana y con otro cuerpo de normas.** Media 73 la midió en
+una sola organización (`openownership`); aquí sale en **tres organizaciones distintas** (HL7, un
+autor individual, OpenMRS) resolviendo a **CC0, MIT y MPL-2.0**. **La regla ya no es una anécdota de
+una KB: es un resultado replicado. Apuntálala.**
+
+**Cohorte medida, y se declara entera para que el recuento sea auditable** (6 repos del mundo de las
+normas, `api_license` contra fichero leído por `raw.githubusercontent.com`): `HL7/fhir-ips`
+NOASSERTION → **CC0** (167 B); `HL7/fhir-ig-publisher` Apache-2.0 → **Apache-2.0** (11.356 B,
+correcto); `IHE/ITI.PDQm` CC-BY-4.0 → **CC-BY-4.0** (19.050 B, correcto); `HL7/fhir-ipa` NO-LIC →
+**sin fichero en `main` ni `master`** (correcto); `HL7/sdc` NO-LIC → **sin fichero** (correcto);
+`openmrs/openmrs-core` NOASSERTION → **MPL-2.0** (18.198 B). **Dos erróneos, dos correctos, dos
+ausencias reales. El badge acierta en 4 de 6: NO hay sesgo de población. Lo que esta pasada aporta no
+es una dirección, son TRES SITIOS NUEVOS DONDE MIRAR.**
+
+### Modo 42.º — LA LICENCIA COMO CAMPO TIPADO DEL PROPIO ARTEFACTO NORMATIVO, con cero ficheros de licencia
+
+`dr-aw-med/aeromedical-fhir-site`. La API dice `NO-LIC`. El matcher de ficheros de licencia heredado
+de retail (`^(licen[cs]e|copying|unlicense|notice)[^/]*$`) sobre los **7.140 ficheros** del árbol
+devuelve **NADA**. No hay `package.json`. **Y sin embargo el repo está licenciado: el recurso
+`ImplementationGuide` declara `"license": "CC0-1.0"` en el campo que el propio estándar FHIR define
+para eso, en 4 copias coincidentes** (`ig/easa/`, `ig/easa/en/`, `ig/easa/0.4.0/`,
+`ig/easa/0.4.0/en/`), con `publisher: "Medcore SAS"` y `status: "draft"`.
+
+★ **LA REGLA, y es la aportación de esta pasada a la flota: cuando el PRODUCTO del repo es un
+artefacto de norma (IG FHIR, OpenAPI, XSD, JSON Schema, DDEX, GTFS…), la licencia puede estar
+declarada DENTRO del artefacto, en el vocabulario de metadatos del propio estándar. Ningún
+clasificador que lea ficheros la verá nunca. ANTES de declarar un repo así sin licencia, hay que
+`grep` el campo de licencia del payload.** Dirección: **SUBESTIMA LA CONCESIÓN, y de la forma más
+cara posible — el badge dice «no tocar» y la licencia real es CC0-1.0, dedicación al dominio
+público, la más permisiva que existe.**
+
+⚠️ **LÍMITE DECLARADO, y matiza el valor:** CC0 cubre **el build publicado**. El **fuente** del IG
+no es público — la propia `package-registry.json` apunta a `build.fhir.org/ig/aeromedical-fhir/ig-easa`
+y `repo:aeromedical-fhir/ig-easa` devuelve **HTTP 422**. **Se puede copiar el resultado, no los medios
+de producción.** Con `HL7/fhir-ig-publisher` (Apache-2.0) se reconstruye.
+
+### Modo 43.º — EL FICHERO DE LICENCIA DE MENOS DE 200 BYTES QUE NOMBRA LA LICENCIA Y DELEGA EN UNA URL
+
+`HL7/fhir-ips`. API `NOASSERTION`. El fichero existe y son **167 B, sha `4bbeba0e466d`**:
+`Copyright (c) 2017, HL7` + *«licensed under the terms of HL7's FHIR license»* + la URL
+`hl7.org/fhir/license.html` + la frase *«Creative Commons "No Rights Reserved" (CC0)»`*. **Ni token
+SPDX ni texto de licencia: sólo un nombre en prosa y un puntero.** Por eso ningún clasificador casa.
+
+★ **Y ES UNA CALIBRACIÓN POSITIVA DEL INSTRUMENTO DE MEDIA 72/73, EN LA DIRECCIÓN CONTRARIA A LA QUE
+SE DISEÑÓ.** Esa regla («cribar por delta de tamaño, identificar sólo por sha256») se usó dos veces
+para cazar ficheros **DEMASIADO GRANDES** (el markdown de 31.729 B de `openownership/data-standard`).
+**Aquí caza uno DEMASIADO PEQUEÑO: 167 B está por debajo de CUALQUIER texto canónico** (MIT ~1.070,
+Apache ~11.356, CC-BY-4.0 ~19.050, MPL-2.0 ~18.198, CC0 completo ~7 KB). **Umbral utilizable: un
+fichero de licencia por debajo de ~900 B NO PUEDE contener un texto de licencia, así que es un aviso
+de LEER, no un dato. El delta de tamaño es un criba de DOS COLAS.**
+
+### Modo 44.º — TEXTO CANÓNICO ÍNTEGRO + DESCARGO DE «NO ES ASESORAMIENTO LEGAL» PEGADO DETRÁS
+
+`ZhenyuanPAN822/medbill-remedy-workbench`. API `NOASSERTION`. Fichero **1.319 B, sha
+`ec627dac111e`**. El delta contra la familia MIT canónica documentada por la flota
+(**{1.062, 1.068, 1.070, 1.072, 1.075}** — y esta pasada añade dos miembros medidos: **1.062** en
+`medbill-dispute-kit` y **1.075** en `nsahelper`) es de **~+250 B**, que es exactamente lo que ocupa
+el párrafo final: *«This software is a drafting aid and is not legal advice…»*. **El texto MIT está
+ÍNTEGRO; lo que rompe al clasificador es la prosa que viene DETRÁS.** Dirección: **SUBESTIMA LA
+CONCESIÓN — es MIT limpio y utilizable.**
+
+★ **LA REGLA, Y ES LA ÚNICA DE LAS CUATRO QUE PREDICE DÓNDE VOLVERÁ A PASAR: en todo plano cuyo
+software da orientación REGULATORIA O JURÍDICA, el autor añade un descargo de responsabilidad al
+FICHERO DE LICENCIA, y esa prosa final rompe la detección.** No es un accidente de un repo: es un
+reflejo profesional del dominio. **Predicción comprobable para la flota: este defecto debe
+CONCENTRARSE en `legal-kb`, `financial-kb`, `healthcare-kb` y en los planos de cumplimiento de
+`enterprise-kb`, y ser RARO en gaming, media o retail.** Quien pase por esas KBs: medidlo.
+
+### Modo 45.º — EL MISMO `NOASSERTION`, RESOLVIENDO HACIA MÁS RESTRICTIVO (el control negativo de los tres anteriores)
+
+`openmrs/openmrs-core`, 2.010★, push de hoy. API `NOASSERTION`. Fichero **18.198 B, sha
+`ccebd603da87`**: **Mozilla Public License 2.0** completa y canónica. **Copyleft débil a nivel de
+fichero.** Dirección: **SUBESTIMA LA RESTRICCIÓN.** Es el inverso exacto de los modos 42–44 y por eso
+cierra el cuarteto: **el mismo valor de API, la misma semana, el mismo plano, y resuelve a CC0, a MIT
+y a MPL-2.0.** Consecuencia práctica, no teórica: **quien monte sobre OpenMRS debe presupuestar la
+publicación de los ficheros MPL que modifique. El badge no se lo va a decir.**
+
+### Procedimiento actualizado (sustituye al del Patrón 48 sólo en el orden de los pasos 1 y 2)
+
+1. **`grep` el campo de licencia del PAYLOAD** si el producto del repo es un artefacto de norma
+   (modo 42). Es nuevo y va primero porque es el único caso en que **no hay fichero que leer**.
+2. Barrer ficheros con el matcher de retail en `main` **y** `master`.
+3. **Mirar el TAMAÑO antes del contenido, con las DOS colas:** `<900 B` → prosa que delega (modo 43);
+   delta positivo sobre la familia canónica → cláusula o descargo añadido (modos 18, 44); igual a la
+   familia → confirmar por sha256.
+4. Leer el fichero. **Nunca triar por el valor de la API** (modos 42–45, y la regla replicada de
+   media 73).
+5. Control negativo obligatorio: comprobar que no se ha leído la licencia de un framework vendorizado
+   (modos 39–41, pasada 38).
+
 ## 2026-12-04 — trigesimoctava pasada (plano del cupo de peregrinación: los modos 39.º a 41.º de fallo de licencia, TODOS con la misma causa raíz —el FRAMEWORK VENDORIZADO— y por primera vez una TASA DE ERROR DEL BADGE medida en ambas direcciones)
 
 **El resultado más importante que esta pasada aporta a la flota, y es un número, no una anécdota:**

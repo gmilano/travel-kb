@@ -5494,3 +5494,144 @@ medidos**. **No se compite con eso.** Lo que el operador necesita no es predecir
 no hay portón, no hay declaración, no hay plazo. Eso suele leerse como «plano pobre», y es lo
 contrario: **significa que no hay que pedir permiso a nadie para construir.** El valor es operativo y
 el comprador es el operador privado, que es quien tiene el dolor y el presupuesto.
+
+## Receta 120 — Expediente clínico de traslado sobre IPS: la pieza que existe, es CC0 y nadie del plano ha adoptado
+
+**Problema que resuelve:** un paciente se traslada entre jurisdicciones y su resumen clínico viaja en
+PDF, fax o adjunto de correo. No hay esquema del lado medevac (§250).
+
+**Qué se usa, y por qué estas piezas:**
+1. **Esquema:** [`HL7/fhir-ips`](https://github.com/HL7/fhir-ips) — International Patient Summary.
+   **CC0** (fichero de 167 B, sha `4bbeba0e466d`; la API dice `NOASSERTION`, ver modo 43.º). Es el
+   único esquema con nombre, citable y libre que cubre «el resumen clínico que cruza frontera».
+2. **Identificación del paciente:** [`IHE/ITI.PDQm`](https://github.com/IHE/ITI.PDQm) — CC-BY-4.0
+   (19.050 B, sha `344c32de7746`). **CC-BY obliga a ATRIBUCIÓN en el producto: ponla en los avisos.**
+3. **Almacén y API:** [`medplum/medplum`](https://github.com/medplum/medplum) (Apache-2.0, 2.840★,
+   push 2026-12-04) si la casa es TypeScript; [`hapifhir/hapi-fhir`](https://github.com/hapifhir/hapi-fhir)
+   (Apache-2.0, 2.460★, push 2026-12-04) si es JVM.
+4. **Validación del IG:** [`HL7/fhir-ig-publisher`](https://github.com/HL7/fhir-ig-publisher)
+   (Apache-2.0, 11.356 B, sha `43070e2d4e53`).
+
+**Cómo se cablea:** perfilar IPS con las extensiones del traslado (aeronave, escolta, nivel de
+cuidado, oxígeno, camilla) → publicar ese perfil como IG propio con `fhir-ig-publisher` → servirlo en
+Medplum → PDQm para resolver identidad en destino → el agente del plano (ver Patrón 52) **lee y
+propone, no decide**.
+
+**Lo que NO conviene prometer:** que esto sustituya al MEDIF. **No lo sustituye:** la mesa médica de
+la aerolínea exige **su** formulario, en **su** versión del año (§250). Lo que esto hace es
+**alimentar** el MEDIF desde datos estructurados y quedarse con el expediente defendible.
+
+## Receta 121 — La garantía de pago, que es el objeto facturable del plano
+
+**Por qué ésta es la receta con dinero:** la **garantía de pago** es el documento con el que la
+aseguradora o la compañía de asistencia autoriza al hospital extranjero a tratar y trasladar. Las
+fuentes la describen como un mecanismo de **ACCESO** y no una decisión final de cobertura, y los
+hospitales la exigen por delante. **No tiene formato público, ni esquema, ni un solo repo
+(`guarantee of payment` → 0 en GitHub y 0 en esta KB).** Es simultáneamente lo más valioso y lo menos
+construido del plano.
+
+**Cómo se construye, y el orden importa:**
+1. **El índice de obligados primero, no el software.** Quién puede emitir garantía en cada corredor
+   (aseguradora, asistencia, consulado, empleador) y qué exige cada red hospitalaria de destino.
+   **Esto es trabajo de campo y es el activo defendible; el código es la parte fácil.**
+2. Modelar la garantía como un recurso FHIR `Coverage` + `Claim` preautorizado, **no** como un PDF.
+3. Encadenar con la Receta 120 para que el expediente clínico y el financiero compartan identidad.
+4. Despacho operativo con [`Resgrid/Core`](https://github.com/Resgrid/Core) (Apache-2.0, 240★, push
+   2026-12-04): es la única capa de CAD/AVL permisiva, mantenida y de tamaño real.
+
+**Señal de precio, y es negativa, dicha por delante:** el mercado de SERVICIOS existe y es grande
+(§ `intel/market.md`), pero **no hay cifra de software** y **el objeto que se factura es el ÍNDICE DE
+OBLIGADOS y los DERECHOS, no la recogida de datos.**
+
+## Receta 122 — El lector de badge de licencia que no se puede engañar (implementación de los modos 42–45)
+
+**Problema:** cuatro defectos nuevos esta pasada y 45 acumulados. Cualquier automatismo que lea
+`license.spdx_id` de la API de GitHub para decidir si Globant puede construir sobre un repo **se
+equivoca en las dos direcciones**.
+
+**Implementación concreta, en este orden exacto:**
+1. **Si el producto del repo es un artefacto de norma** (IG FHIR, OpenAPI, XSD, JSON Schema, DDEX,
+   GTFS): `grep` el **campo de licencia del payload** antes de cualquier otra cosa. En FHIR es
+   `ImplementationGuide.license`. **Modo 42.º: aquí no hay fichero que leer.**
+2. Barrer ficheros con el matcher de retail `^(licen[cs]e|copying|unlicense|notice)[^/]*$` en
+   **`main` Y `master`**.
+3. **Criba por tamaño, DOS COLAS** (modo 43.º es la cola nueva): `< 900 B` → no cabe un texto de
+   licencia, es prosa que delega → LEER. Delta positivo sobre la familia canónica
+   (MIT **{1.062, 1.068, 1.070, 1.072, 1.075, 1.319}**, Apache **~11.356**, MPL-2.0 **~18.198**,
+   CC-BY-4.0 **~19.050**) → cláusula o descargo añadido → LEER.
+4. Identificar por **sha256**, nunca por detección de palabras clave (enterprise 36 la midió con 3
+   falsos positivos de 4).
+5. **Control negativo obligatorio:** ¿es la licencia de un **framework vendorizado**? (modos 39–41,
+   pasada 38, con tasa de error del badge medida al 30%).
+6. **Nunca triar por `NOASSERTION` ni por `NO-LIC`.** Replicado esta pasada en tres organizaciones:
+   resolvió a **CC0**, a **MIT** y a **MPL-2.0**.
+
+**Salida del automatismo:** no un booleano, sino `{spdx, bytes, sha256, fuente: payload|fichero|ausente, obligaciones}`.
+**`obligaciones` es el campo que importa**: CC-BY → atribuir; MPL-2.0 → publicar los ficheros
+modificados; GPL-3.0 → bloqueado para producto propietario.
+
+## Receta 123 — Reconstruir un IG publicado cuyo fuente no es público
+
+**Caso real y medido:** `dr-aw-med/aeromedical-fhir-site` publica el **build** de un IG de EASA bajo
+**CC0-1.0** (modo 42.º), pero el **fuente no existe públicamente**
+(`repo:aeromedical-fhir/ig-easa` → **HTTP 422**). CC0 permite copiar el resultado; no entrega los
+medios de producción.
+
+**Procedimiento:**
+1. Clonar **sin blobs** (`git clone --filter=blob:none --depth 1`) y medir con `git ls-tree -r -l HEAD`.
+   Así se midieron 7.140 ficheros y 26 MB en segundos.
+2. Extraer los **24 `StructureDefinition` canónicos en `.json`** (están publicados junto a sus
+   `.xml`, `.ttl`, `.csv` y `.xlsx`: el build trae el artefacto normativo, no sólo HTML).
+3. Reconstruir el proyecto IG con [`HL7/fhir-ig-publisher`](https://github.com/HL7/fhir-ig-publisher)
+   (Apache-2.0) a partir de esos perfiles.
+4. **Verificar la licencia del payload en cada versión**, no una sola vez: aquí coincide en las 4
+   copias, pero `status` es **`draft`** y un `draft` puede cambiar de licencia entre versiones.
+
+**Lo que NO conviene prometer:** que esto sea el IG de EASA. **No lo es.** El editor es **Medcore
+SAS**, una empresa privada, el `status` es `draft`, tiene **0 estrellas y 0 forks** y **tres días de
+vida**. **Es un borrador de un tercero sobre una norma pública, no un artefacto oficial. Dilo en la
+propuesta.**
+
+## Patrón 52 — «El agente lee el expediente, el agente no declara la aptitud»: la baranda propia del plano del paciente
+
+La baranda de este plano es más estricta que las de los 38 anteriores porque **la decisión es un acto
+médico y está nominativamente atribuida**: las fuentes del sector son explícitas en que **una carta
+de «apto para volar» de un médico NO despeja al pasajero — sólo el departamento médico de la
+aerolínea despeja, y lo hace sobre el MEDIF**, y puede despejar, despejar con condiciones, pedir más
+información o denegar.
+
+**Por tanto, y sin excepción:**
+- El agente **extrae y estructura** (del informe clínico al borrador de MEDIF), **propone** nivel de
+  cuidado, escolta y equipamiento, y **arma el expediente**.
+- El agente **NO** emite aptitud, **NO** firma, **NO** decide el medio de transporte y **NO** fija el
+  nivel de cuidado como dato final. Esos campos salen del expediente marcados como **propuesta**.
+- **Doble llave humana nombrada:** médico remitente **y** mesa médica de la aerolínea. Si el producto
+  no puede registrar las dos identidades, el producto no está terminado.
+- Todo lo que el agente redacte lleva el descargo del dominio. **Y ojo: ese descargo es exactamente
+  lo que rompe el clasificador de licencias si se pega al fichero LICENSE (modo 44.º) — va en el
+  README y en la salida, NO en el LICENSE.**
+
+**Es la aplicación directa de la familia de barandas 17–23 de esta KB**, con una diferencia
+registrada: aquí **la parte que decide no es el Estado ni un canal acreditado, es un médico empleado
+de la contraparte comercial.** No se puede «calcular hasta el sello» (Patrón 38): no hay sello
+público que calcular.
+
+## Patrón 53 — «Mira la forma del artefacto y sabrás quién lo escribió»: tamiz de un plano nuevo en una consulta
+
+**Para qué sirve:** decidir, antes de invertir en un plano, **qué silla está vacía** — que es lo que
+determina si hay negocio y de qué tipo.
+
+**El tamiz, derivado de cuatro pasadas de la flota y aplicable en una sola consulta:** busca el
+artefacto abierto más estrellado del plano y clasifica su **FORMA**:
+
+| Forma del artefacto | Quién lo escribió | Qué significa para la venta |
+|---|---|---|
+| **Esquema** (XSD, IG, JSON Schema) | El obligado o su regulador | Hay formato único → habrá oferta; llega tarde. Enterprise 36: un XSD de la OCDE → 10 repos Apache-2.0. |
+| **Validador / herramienta de admisión** | La parte que debe PROCESAR | Construye para **su propia** admisión, no para el caso más duro del obligado (media 72). El hueco es el caso duro. |
+| **Raspador defensivo** | El LECTOR (prensa, academia, sociedad civil) | Los datos son accesibles pero no hay esquema ni derechos. El hueco **no es de código, es de derechos** (media 73). |
+| **Generador de escritos** (carta, kit de LLM, lector de factura) | La parte **PROTEGIDA** por la norma | El deber corre entre dos comerciales y la protección hacia un tercero. **No hay tubería y por eso no hay esquema: el hueco es la INTEGRACIÓN, y el comprador es el obligado, no el protegido** (travel 39). |
+| **Nada** | Nadie | Pregunta cuál de los OCHO portones aplica (§246) **antes** de llamarlo inmaduro. |
+
+**Cómo se usa en una propuesta:** si lo único que existe son **escritos**, como aquí, entonces
+**el software que falta es el del obligado, y el obligado es un cliente solvente que todavía no
+tiene proveedor abierto**. Eso es exactamente la oportunidad de North America de esta pasada.

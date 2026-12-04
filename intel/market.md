@@ -520,6 +520,43 @@ pudo descargar (ver brechas de fuente abajo).
 ⚠️ Fuentes secundarias (blogs y agregadores de estadísticas) reciclan estas cifras sin verificar el estudio original. **No usar agregadores como fuente de la cifra.**
 
 
+
+### El traslado del paciente, la cifra que ordena el 39.º plano (2026-12-04) — y es el PEOR dispersión que esta KB ha medido
+
+**Se dice el número y se dice el problema del número, en ese orden.** Para el **mismo año base 2026**
+y el mismo nombre de mercado («air ambulance services»), ocho casas publican:
+
+| Casa | 2026 | Horizonte | CAGR declarada |
+|---|---|---|---|
+| Fact.MR | **27,9 MM USD** | 84,9 MM USD (2036) | 8,5% |
+| Research and Markets | 22,67 MM USD | 27,79 MM USD (2030) | 5,2% |
+| Precedence Research | 18,78 MM USD | 34,56 MM USD (2035) | inconsistente en su propia página |
+| Mordor Intelligence | 14,55 MM USD | 23,54 MM USD (2031) | ~10,1% |
+| Emergen Research | 13,13 MM USD | 20,70 MM USD (2035) | 5,2% |
+| Persistence Market Research | 11,4 / 7,9 MM USD | — | **se contradice a sí misma** |
+| Straits Research | 9,73 MM USD | 16,98 MM USD (2034) | 7,2% |
+| Market Reports World | **7,58 MM USD** | — | 10,4% |
+
+★ **DISPERSIÓN DE 3,68x EN UN MISMO AÑO BASE (27,9 contra 7,58). Es la MAYOR que esta KB y la flota
+han registrado** — media 73 midió 1,45x en RegTech y lo llamó inaceptable. **Dos casas se contradicen
+dentro de su propia publicación.** Las CAGR van de **5,2% a 10,4%**, casi el doble, así que
+**componer la equivocada domina el error igual que en media 73.**
+
+**LA CAUTELA QUE DECIDE SI SE USA O NO, Y ES LA DE SIEMPRE EN ESTA KB (regla retail 8/10/23, SÉPTIMA
+confirmación): ninguna de estas cifras es una cifra de SOFTWARE.** Todas dimensionan el **servicio de
+volar pacientes** — aeronaves, tripulaciones, horas de vuelo. **No existe dimensionamiento del
+software de gestión de traslado sanitario, de aptitud para volar, ni de garantía de pago. No se
+rellenó el hueco: se declara.**
+
+**Si el cliente pide dimensión, se mide SU universo, no el mercado:** traslados/año x corredores x
+ciclos de disputa; y para el lado estadounidense, **número de remisiones al HHS obligatorias al año x
+número de disputas IDR presentables** — que es la cifra que la bajada de tasa del 2026-06-11 mueve
+(§252), si se confirma.
+
+**Única señal de precio localizada, y es del lado del paciente:** los hospitales extranjeros exigen
+pago por adelantado **«a veces de diez mil dólares o más»** o una garantía de pago de una aseguradora
+que conozcan. **No es un precio de software; es la medida del dolor que el software alivia.**
+
 ## Opportunities by region
 
 ### North America
@@ -1947,6 +1984,41 @@ licenciamiento de operadores de Hajj en EE.UU. ni Canadá (ni a nivel federal ni
 y **no se buscó en los registros de seller-of-travel de California, Florida, Washington ni Hawái**,
 que es donde esa obligación viviría si existe. No se consultó a CAIR, ISNA ni ninguna federación
 islámica norteamericana.
+
+#### Añadido 2026-12-04 (pasada 39) — el traslado del paciente vivo: LA ÚNICA REGIÓN CON DEBER DE DATOS, Y LA SILLA DEL OBLIGADO ESTÁ VACÍA
+
+**Es la mejor oportunidad del plano y la razón es estructural, no de tamaño de mercado.** La **No
+Surprises Act** hace tres cosas que ninguna otra región hace: (a) **prohíbe el saldo-facturación a
+los operadores de ambulancia AÉREA** — y explícitamente **no** a los terrestres; (b) obliga al
+operador aéreo a **remitir datos al HHS**: costes, bases, aeronaves, número de traslados, datos de
+pagador y denegaciones de reclamación; (c) crea un **IDR** federal, con un periodo de negociación
+abierta de **30 días hábiles** desde el pago inicial o la denegación antes de poder acudir a una
+entidad IDR certificada.
+
+★ **Y LA OFERTA ABIERTA DEL LADO OBLIGADO ES CERO, MEDIDA.** `No Surprises Act` → 26 repos, y los
+reales son **cuatro, todos del lado del PACIENTE**: `nsahelper` (MIT, 2★), `medbill-dispute-kit`
+(MIT, 1★), `medbill-remedy-workbench` (MIT real, 1★), `No_Surprises_Act_idr` (sin licencia, 0★,
+dormido desde 2025-03-04). `air ambulance billing` → **1**. `independent dispute resolution
+healthcare` → **1**. `qualifying payment amount` → **4**. **Ni el operador ni el asegurador ni
+ninguna entidad IDR ha publicado nada.** (`surprise billing` → 151 es ruido de facturas de nube:
+ver `agents/top.md`.)
+
+**La oportunidad, nombrada:** **el sistema de remisión al HHS y de gestión del IDR del lado
+OPERADOR.** El comprador es el operador de ambulancia aérea: tiene deber legal, volumen, y **cero
+proveedores abiertos**. Lo que existe son herramientas con las que su contraparte le escribe cartas.
+
+**El dato temporal que lo hace vendible ahora:** la tasa administrativa del IDR federal habría caído
+a **15 USD por parte** para disputas iniciadas desde el **2026-06-11**, desde **115 USD**, tras la
+reforma del proceso IDR finalizada en 2026 por HHS, Trabajo y Tesoro. ⚠️ **Fuente secundaria única,
+NO verificada: compruébese antes de ponerlo en una propuesta.** Si se confirma, **el volumen de
+disputas presentables sube y con él la única condición que justifica automatizar** (§252).
+
+**Lo que NO hay que vender aquí:** un producto de **aptitud para volar**. El deber estadounidense es
+de **facturación y datos**, no de transparencia clínica; el MEDIF sigue siendo cosa de la aerolínea.
+Y el DOT no registró quejas de ambulancia aérea de enero a agosto de 2025 según una de las fuentes
+secundarias, lo que sugiere que **el dolor está en el circuito pagador-operador, no en el del
+consumidor.**
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -3729,6 +3801,40 @@ Tampoco se localizó el reparto de cupo de ningún Estado miembro de la UE, ni d
 Nigeria ni Marruecos. **No se leyó ninguna fuente primaria saudí** (ni `haj.gov.sa` ni
 `hajj.nusuk.sa` se consultaron directamente): todo el material de esta región procede de prensa y de
 blogs de agencias. **Duodécima pasada consecutiva de la flota sin texto regulatorio primario.**
+
+#### Añadido 2026-12-04 (pasada 39) — el traslado del paciente vivo: LA REGIÓN QUE EXCLUYE LA REPATRIACIÓN DEL SISTEMA PÚBLICO, Y POR ESO NO TIENE OFERTA ABIERTA
+
+**El dato que explica la región entera, y es una exclusión, no un mandato:** en la UE **la
+repatriación está estructuralmente FUERA del sistema público.** La **TSE/EHIC** cubre la asistencia
+necesaria durante una estancia temporal **pero no cubre rescate ni repatriación** y no es sustituto
+de un seguro de viaje; la vía **S2** (tratamiento programado con autorización previa) **nunca cubre
+costes de repatriación**, ni viaje ni alojamiento, y además **no cubre tratamiento programado bajo
+EHIC**. ★ **Consecuencia: no hay parte pública obligada, luego no hay artefacto obligatorio, luego no
+hay oferta abierta. La ausencia es la respuesta correcta de mercado, no un retraso** — el mismo
+encuadre que media 73 midió en LATAM, aquí aplicado a EMEA.
+
+**Lo que SÍ hay en EMEA, y es el mejor artefacto de la pasada — pero del lado TRIPULACIÓN:**
+`dr-aw-med/aeromedical-fhir-site`, un **IG FHIR R4 para EASA Part-MED / Part-ATCO.MED** con 24
+perfiles, 7.140 ficheros, 26 MB, **CC0-1.0 declarada dentro del payload** (modo 42.º), **creado el
+2026-12-01 y publicado el 2026-12-02**, `status: draft`, editor **Medcore SAS** (empresa privada, **no**
+EASA), **0 estrellas, 0 forks**. **Es la prueba viva de §250: donde el regulador nombra el artefacto,
+aparece esquema abierto en días; donde el formulario lo publica cada obligado (el MEDIF), no aparece
+nada en años.**
+
+**Portón de la región: CERTIFICACIÓN.** **EURAMI** (alemana) exige, en sus estándares de ala fija
+v6.0, **≥25 misiones completadas en 12 meses** para solicitar acreditación (y **≥15 de larga
+distancia** para el endoso correspondiente), **100% de cumplimiento de los estándares «must-have»** y
+**≥90% en cada una de las cinco categorías**, con validez de **tres años**. **No se abre con
+software: es capacidad operativa acreditada.** Lo que el software puede hacer es **producir la
+evidencia de las 25 misiones y del 90% por categoría** — ése es el producto vendible, y es el mismo
+patrón de «expediente defendible» que esta KB ya identificó en los planos 33 y 35.
+
+**Huecos EMEA declarados:** no se leyó ningún texto primario (`eur-lex.europa.eu` **inalcanzable
+desde esta red**); el estudio del Parlamento Europeo de 2026 sobre derechos del paciente
+transfronterizo **se localizó y NO se leyó — lectura obligada de la próxima pasada que toque el
+plano**; no se buscó normativa nacional de transporte sanitario de **ningún** Estado miembro; Oriente
+Medio y África **no alcanzados** (y hay operadores acreditados relevantes allí).
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -5372,6 +5478,39 @@ mundo), ni **Irán**, **Turquía** (ver EMEA), **Nigeria** ni **Egipto**. No se 
 de la Ley 14/2025** indonesia, ni la fórmula exacta de proporcionalidad (sólo su descripción en
 prensa y en un portal de Kemenag). No se consultó `haji.kemenag.go.id/eis` más allá de su aparición
 en resultados de búsqueda.
+
+#### Añadido 2026-12-04 (pasada 39) — el traslado del paciente vivo: REGULACIÓN SÍ, MONOPSONIO ESTATAL, Y CONTRATOS A DIEZ AÑOS
+
+**La región tiene lo que a EMEA le falta (deber público) y lo que a North America le falta
+(coordinación clínica centralizada), y aun así la oferta abierta es cero. La razón es el COMPRADOR.**
+
+**Australia, y es donde está todo lo medible:**
+- **Victoria:** las **Non-Emergency Patient Transport Regulations 2026** (**SR 26/2026**, texto en
+  AustLII, borrador de exposición publicado en enero de 2026) **definen en la norma** el
+  *«aeromedical service»* como un servicio de transporte no urgente de pacientes **por vía aérea** y
+  le dedican regulación propia, con remisión a **CASA**. ⚠️ **No se leyó el instrumento completo ni
+  se comprobó contra la gaceta oficial.**
+- **Queensland:** una directiva sanitaria **en vigor desde el 2026-06-19** obliga a toda instalación
+  del sistema con capacidad de ingreso a usar **Retrieval Services Queensland** para la
+  **coordinación clínica de TODO traslado y recuperación aeromédica.** ★ **Esto es un sistema de
+  registro único y obligatorio por decreto: el portón §201 de esta KB («el sistema de registro que ya
+  posee el dato») en su forma más pura.**
+- **Territorio del Norte:** el **RFDS** (SA/NT) ganó el contrato del *Top End Medical Retrieval
+  Service*, **10 años desde el 2027-07-01**; **CareFlight perdió en 2026** la renovación y seguirá
+  cubriendo evacuaciones interestatales.
+
+★ **LA LECTURA COMERCIAL, Y ES UNA ADVERTENCIA MÁS QUE UNA OPORTUNIDAD: el comprador no es un mercado,
+son tres o cuatro servicios estatales de salud que adjudican por licitación a DIEZ AÑOS.** Eso
+explica la oferta abierta cero mejor que cualquier inmadurez técnica: **con un adjudicatario único por
+década, nadie tiene incentivo para publicar nada, y el ciclo de venta es el de la licitación, no el
+del producto.** Es el portón de **incumbente** de esta KB, con el plazo más largo que la flota ha
+registrado. **La vía de entrada es ser el proveedor técnico del adjudicatario, no competir con él.**
+
+**Huecos APAC declarados, y son grandes:** **no se localizó ninguna regla de CASA específica de 2026**
+(sólo la mención de que un operador opera «conforme a estándares CASA»); **Japón, China, India, Corea,
+Singapur, Indonesia, Malasia, Filipinas, Tailandia, Taiwán y Nueva Zelanda NO ALCANZADOS** en el
+plano. **El `aeromedical` indio y japonés son terreno sin medir, no terreno vacío.**
+
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -7152,6 +7291,44 @@ confundiría con cobertura:**
 - **La afirmación defendible es «no se localizó esquema nacional latinoamericano de Hajj», NO «no
   existe».** Es la advertencia metodológica que esta KB ya se impuso: todo «no existe» de este
   archivo es en rigor un «no descubrible en los idiomas que se buscaron».
+
+#### Añadido 2026-12-04 (pasada 39) — el traslado del paciente vivo: EL HUECO ES NORMATIVO Y NO SE PUDO CERRAR, Y SE DICE ASÍ
+
+**Resultado honesto por delante: ésta es la región peor servida por esta pasada, y no por falta de
+búsqueda.** Se buscó en español (`traslado sanitario aéreo`, `ambulancia aérea`, `regulación América
+Latina`, `ANAC`, `ANVISA`) y lo único que apareció fue **adyacente, antiguo o irrelevante al plano**:
+
+- **Argentina:** la **Resolución ANAC 739/2026** reemplazó el régimen de 2023 (deroga la 522/2023) y
+  fija exigencias de personal, equipamiento y ambulancias **según categoría de aeródromo**, con
+  publicación en Boletín Oficial el **2026-09-25** y **60 días corridos** de adecuación, es decir
+  hasta el **2026-11-24**, plazo **ya vencido**. ⚠️ **Fechas de prensa jurídica, NO del Boletín.**
+  ★ **Y LA DISTINCIÓN QUE HAY QUE RESPETAR: es regulación de SERVICIOS MÉDICOS AEROPORTUARIOS, NO de
+  transporte sanitario aéreo. NO la vendas como marco de ambulancia aérea: no lo es.**
+- **México:** el Reglamento de la Ley de Aviación Civil **define** la ambulancia aérea nacional e
+  internacional como **servicio no regular** que debe realizarse con aeronaves con servicios médicos
+  a bordo. **Es una definición, es antigua, y no es un régimen operativo moderno.**
+- **Brasil:** **no se localizó ninguna norma de ANVISA sobre transporte sanitario aéreo.** Lo único
+  recuperado es una nota de agenda institucional de la agencia para 2026 (reducir colas de análisis),
+  **sin relación con el plano.**
+
+**Oferta abierta regional: CERO, y no se encontró ni un repo latinoamericano del plano.**
+`ambulancia aérea` → 0 en esta KB y sin hallazgos de código; `patient transport` → 0.
+
+**Dónde está la única apertura real, y es la pieza clínica, no la aeronáutica:**
+[`openmrs/openmrs-core`](https://github.com/openmrs/openmrs-core) (**MPL-2.0**, 2.010★, push
+2026-12-04) tiene implantación real en el sur global y es el sistema de registro plausible del
+expediente. **Pero su licencia es copyleft débil por fichero (modo 45.º): lo que se modifique, se
+publica. Presupuéstalo desde la propuesta, no al final.**
+
+**HUECOS LATAM DECLARADOS, EXPLÍCITAMENTE, PORQUE UN HUECO INFORMADO ES INFORMACIÓN Y EL SILENCIO
+PARECE COBERTURA:** no se leyó **ningún** texto legal primario de **ningún** país; **Chile, Colombia,
+Perú, Uruguay, Paraguay, Ecuador, Bolivia, Venezuela, Centroamérica y el Caribe NO ALCANZADOS**; no se
+localizó el régimen de habilitación de operadores de ambulancia aérea de **ninguna** jurisdicción
+latinoamericana; y **no se midió si existe deber alguno de transparencia de costes de traslado**.
+**LECTURA OBLIGADA DE LA PRÓXIMA PASADA QUE TOQUE ESTE PLANO: el régimen brasileño (ANVISA + ANAC
+brasileña) y el chileno, que son las dos economías con sistema de salud privado grande y ninguna
+cobertura aquí.**
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,

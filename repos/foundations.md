@@ -3579,3 +3579,35 @@ repositorios académicos (Zenodo, OSF), ni en **árabe** (`حج`, `عمرة`) ni
 KB ya se impuso la regla de que un plano puede estar ocupado en un idioma que no se buscó (§237).
 Dado que el plano es mayoritariamente indonesio y árabe, **el sondeo en árabe es la deuda más
 probable de esta pasada.** Tampoco se consultó `haji.kemenag.go.id/eis` como fuente de datos.
+
+## Substrato del plano del traslado del paciente vivo (39.ª pasada, 2026-12-04)
+
+**El resultado que ordena toda esta sección:** el plano del paciente VIVO **no tiene esquema propio**
+(el MEDIF de IATA es un PDF y cada aerolínea publica su propia versión), así que **no tiene repos
+propios**. Lo que sí hay es **un esquema vecino, de tres días de vida, bajo CC0 — y es del lado
+TRIPULACIÓN, no del lado paciente.** Esa asimetría es el hallazgo de la pasada: ver §249–§252 de
+`intel/trends.md`.
+
+| Repo | Licencia (verificada, no el badge) | ★ | Último push | Por qué está en la capa fundacional |
+|---|---|---|---|---|
+| [`dr-aw-med/aeromedical-fhir-site`](https://github.com/dr-aw-med/aeromedical-fhir-site) | **CC0-1.0** — declarada en el campo `license` del recurso `ImplementationGuide` (4 copias coincidentes). **NO HAY NINGÚN FICHERO DE LICENCIA EN EL ÁRBOL** y la API dice `NO-LIC`. **Modo 42.º** | 0 | **2026-12-02** (creado 2026-12-01) | **EL ARTEFACTO DE LA PASADA.** IG FHIR R4 publicado para **EASA Part-MED / Part-ATCO.MED**: 7.140 ficheros, 24 perfiles (`aircraft-crew-member`, `aeromedical-examiner`, `aeromedical-centre`, `fitness-assessment`, `easa-form-questionnaire`, `adverse-decision-presence`…), 26 MB, `status: draft`, editor **Medcore SAS**, canónica `aeromedical-fhir.org`. **Es la certificación médica de TRIPULACIÓN, no la aptitud del PASAJERO.** |
+| [`HL7/fhir-ips`](https://github.com/HL7/fhir-ips) | **CC0** — fichero de **167 B**, sha `4bbeba0e466d`, que NOMBRA la licencia en prosa y remite a `hl7.org/fhir/license.html`; sin token SPDX y sin texto. La API dice `NOASSERTION`. **Modo 43.º** | 23 | 2026-06-18 | **International Patient Summary.** Es el esquema con nombre más cercano a lo que un traslado transfronterizo necesita: el resumen clínico que viaja con el paciente. **Nadie en el plano del medevac lo ha adoptado — ahí está la Receta 120.** |
+| [`hapifhir/hapi-fhir`](https://github.com/hapifhir/hapi-fhir) | Apache-2.0 | 2.460 | **2026-12-04 (hoy)** | Servidor y cliente FHIR de referencia en Java. La base sobre la que se valida e ingiere cualquier IG, el de EASA incluido. |
+| [`medplum/medplum`](https://github.com/medplum/medplum) | Apache-2.0 | 2.840 | **2026-12-04 (hoy)** | Plataforma clínica FHIR-native en TypeScript. **El repo permisivo más estrellado y vivo de toda la capa**; sirve de almacén del expediente de traslado. |
+| [`HL7/fhir-ig-publisher`](https://github.com/HL7/fhir-ig-publisher) | Apache-2.0 (fichero 11.356 B, sha `43070e2d4e53`) | 109 | **2026-12-04 (hoy)** | La herramienta que **construye** un IG. Relevante porque el IG de EASA publica el build y **no el fuente** (`aeromedical-fhir/ig-easa` no existe públicamente: HTTP 422): con esto se reconstruye. |
+| [`Resgrid/Core`](https://github.com/Resgrid/Core) | Apache-2.0 | 240 | **2026-12-04 (hoy)** | CAD (despacho asistido), AVL, personal y turnos, en C#. **El único despacho permisivo, mantenido y de tamaño real de toda la capa.** Base del lado operativo del traslado. |
+| [`IHE/ITI.PDQm`](https://github.com/IHE/ITI.PDQm) | CC-BY-4.0 (fichero 19.050 B, sha `344c32de7746`) | 4 | 2026-07-13 | Perfil IHE de consulta demográfica de paciente. Pieza de identificación cuando el paciente cruza jurisdicción. **CC-BY obliga a atribución: es permisiva, no es MIT.** |
+| [`openmrs/openmrs-core`](https://github.com/openmrs/openmrs-core) | **MPL-2.0** (fichero 18.198 B, sha `ccebd603da87`) — la API dice `NOASSERTION`. **Modo 45.º** | 2.010 | **2026-12-04 (hoy)** | HCE de referencia del sur global. **Copyleft débil a nivel de FICHERO: se puede enlazar, pero los ficheros MPL que se modifiquen hay que publicarlos. NO es MIT/Apache: presupuéstalo.** |
+| [`LinuxForHealth/FHIR`](https://github.com/LinuxForHealth/FHIR) | Apache-2.0 | 378 | 2024-04-18 | Servidor FHIR alternativo en Java. **Dormido ~20 meses: referencia, no base.** |
+| [`openmymed/open-fleetr`](https://github.com/openmymed/open-fleetr) | MIT | 3 | 2020-04-07 | Gestión y despacho de ambulancias. **Dormido ~6,7 años y su propio README se declara «work in progress». Se registra por honestidad de censo, no como opción.** |
+| [`EMSTrack/EMS-Simulator`](https://github.com/EMSTrack/EMS-Simulator) | MIT | 0 | 2019-11-20 | Simulador de despacho de ambulancias en Python. **Dormido ~7 años.** Útil sólo para dimensionar flota en una propuesta. |
+| [`openemr/openemr`](https://github.com/openemr/openemr) | **GPL-3.0** | 5.658 | **2026-12-04 (hoy)** | El HCE abierto más estrellado y vivo. **BLOQUEADO para producto propietario: copyleft fuerte. Está aquí para que nadie lo proponga por descuido.** |
+
+**Son 12 filas y son 12 repos reales, todos re-resueltos con `git ls-remote` al publicar: 18/18 URLs
+de esta pasada vivas, 0 muertas.**
+
+**Reparto de licencias, que es la cifra que decide la venta:** de los 12, **6 son Apache-2.0 o MIT y
+están vivos** (hapi-fhir, medplum, ig-publisher, Resgrid + los dos MIT dormidos), **2 son CC0**
+(los dos esquemas, y son justo lo que Globant necesita poder copiar), **1 CC-BY-4.0**, **1 MPL-2.0**,
+**1 GPL-3.0 bloqueado** y **1 sin licencia**. **La capa de ESQUEMA del plano vecino es libre; la capa
+de DESPACHO es permisiva y viva; la que no existe es la capa del PACIENTE.**

@@ -3362,3 +3362,62 @@ sitio. **Pero sin licencia: todos los derechos reservados. Se usa como REFERENCI
   y `README.md`. CERO ficheros de código.** Es un andamio con licencia. **Es el aviso de por qué la
   verificación de contenido tiene que ser independiente de la de licencia: habría pasado los dos
   filtros clásicos (vivo + permisivo) estando vacío.**
+
+## Pasada 39 — el plano del traslado del paciente VIVO: evacuación sanitaria, aptitud para volar y la factura que lo paga
+
+> **FRONTERA DECLARADA, Y ES LA PRIMERA COSA QUE HAY QUE LEER.** Este plano es el **paciente
+> VIVO**: evacuación sanitaria (*medevac*), traslado interhospitalario, escolta médica, aptitud
+> para volar (MEDIF) y la liquidación de la factura del vuelo. **NO es el plano 35** (traslado y
+> repatriación de **restos**), que ya está cubierto y no se reabre. El censo previo de `repatriation`
+> daba **18 apariciones y todas son del plano 35 o de secciones de nominación** — verificado línea
+> por línea, no por recuento.
+> **TAMPOCO es el plano 14** (tripulación). Y aquí hay que tener especial cuidado, porque el mejor
+> artefacto de esta pasada **está en el lado tripulación**: ver la Pasada 39 de `repos/foundations.md`.
+
+**Censo anclado EN LA KB ANTES de tocar la web, y ATRIBUIDO acierto por acierto** (la regla de la
+pasada 38: las secciones de nominación *escriben* los términos, así que al re-sondearlos aparecen
+ahí): `medevac` 3, `MEDIF` 2, `FREMEC` 2, `air ambulance` 1, `fitness to fly` 1, `aeromedical` 1,
+`EURAMI` 2, `CAMTS` 2, `evacuación sanitaria` 2 — **y los 16 aciertos están TODOS en
+`intel/trends.md`, dentro de las secciones de nominación §218 y §248, comprobado por script que
+busca la cabecera `## ` más cercana hacia atrás.** `guarantee of payment` **0**, `medical escort`
+**0**, `patient transport` **0**, `ambulancia aérea` **0**, `stretcher` **0**.
+**Cero cobertura sustantiva: el plano estaba virgen, tras CINCO nominaciones consecutivas.**
+
+### Los agentes reales del plano, medidos — y son 6, y se dice que son 6
+
+**Lo que estas seis filas tienen en común es el hallazgo, no un detalle:** las cuatro primeras las
+construyó **el PACIENTE** (o alguien que le ayuda a pelear la factura), no el obligado a declarar ni
+el obligado a pagar. **Ninguna es una tubería de datos; todas son generadores de ARGUMENTO.**
+
+| Agente / repo | Licencia (verificada) | ★ | Último push | Qué hace, medido |
+|---|---|---|---|---|
+| [`sboghossian/nsahelper`](https://github.com/sboghossian/nsahelper) | MIT (fichero 1.075 B, sha `b18ca116d8f7`) | 2 | 2026-05-18 | Generador de **carta de reclamación** bajo la No Surprises Act; produce un PDF. HTML, 454 KB. El artefacto es un ESCRITO, no una integración. |
+| [`k3rt4s/medbill-dispute-kit`](https://github.com/k3rt4s/medbill-dispute-kit) | MIT (fichero 1.062 B, sha `49a64df79ea8`) | 1 | 2026-11-30 | Kit de instrucciones **para que un LLM** analice facturas médicas de EE.UU. y arme la disputa. Python, 1,2 MB. El más reciente del plano. |
+| [`ZhenyuanPAN822/medbill-remedy-workbench`](https://github.com/ZhenyuanPAN822/medbill-remedy-workbench) | **MIT** — la API dice `NOASSERTION`; el fichero son 1.319 B, sha `ec627dac111e`, MIT íntegro **más un descargo de «no es asesoramiento legal»**. Ver **modo 44.º** en `repos/trending.md` | 1 | 2026-05-02 | Banco de trabajo local-first que lee facturas médicas estadounidenses. Python, 48 KB. |
+| [`reachosen/No_Surprises_Act_idr`](https://github.com/reachosen/No_Surprises_Act_idr) | **SIN FICHERO DE LICENCIA** (matcher `^(licen[cs]e\|copying\|unlicense\|notice)[^/]*$`, ramas `main` y `master`) | 0 | 2025-03-04 | Soporte al **IDR** (resolución de disputas) de la No Surprises Act. Jupyter, 27 KB. **El único repo del plano que se pone del lado del PROCEDIMIENTO, y es el único sin licencia y el más dormido.** |
+| [`Azure-Samples/azure-ai-travel-agents`](https://github.com/Azure-Samples/azure-ai-travel-agents) | MIT (API) | 485 | **2026-12-04 (hoy)** | Muestra empresarial multi-agente de operaciones de viaje. **No es del plano**, pero es el único andamio de agentes de viaje permisivo y VIVO HOY: sirve de arnés, no de solución. |
+| [`nirbar1985/ai-travel-agent`](https://github.com/nirbar1985/ai-travel-agent) | MIT (API) | 813 | 2025-08-21 | Agente de viaje sobre LangGraph. **El más estrellado del lado «agente de viaje» y lleva ~15 meses sin push:** úsese como referencia de diseño, no como base. |
+
+**Controles negativos de esta pasada, declarados:** `yealexchen/flyai` apareció en resultados de
+búsqueda web como «asistente de viaje MIT sobre Fliggy MCP» y **NO EXISTE**: `search/repositories`
+con `repo:yealexchen/flyai` devuelve **HTTP 422**. **No se escribió la fila. Un 404 no es un
+hallazgo, y una cita de un buscador tampoco.**
+
+### ⚠️ DOS FORMAS DE RUIDO NUEVAS, Y NINGUNA ES UN HOMÓNIMO
+
+**(a) `MEDIF` devuelve 5.212 repos y el recuento es 100% basura.** No es un homónimo: **`MEDIF` es
+SUBCADENA de la morfología de marca médica inglesa.** Los ocho aciertos más estrellados son
+`mEDIFIER` (146★, altavoces), `MediFHECloudPlatform`, `mediforce`, `Medify`, `Mediffusion`,
+`medifor` (análisis forense de medios), `MediFlow`, `MediFlow-Assistant`. **Regla: un acrónimo
+regulatorio de cinco letras o menos que empieza por un prefijo de dominio productivo (`medi-`,
+`aero-`, `pharma-`) no se puede contar NUNCA; sólo muestrear.** Es la hermana inglesa del aviso de la
+pasada 38 sobre `Mina` (45 aciertos que eran morfología española: *determina*, *mínima*).
+
+**(b) `surprise billing` devuelve 151 repos y casi todos son de FACTURAS DE NUBE.** Los más
+estrellados son `Logflare` (1.006★, Apache-2.0, *«never get surprised by a logging bill again»*),
+`aws-turn-off-my-account`, `api-token-usage-alert`, `cloudflare-billing-kill-switch`. **Forma nueva:
+un término técnico-jurídico que es TAMBIÉN una frase natural de ingeniería de software.** Distinto
+del documento legal largo (media 73) y del acrónimo-subcadena de (a). **Serie de la flota:** `tenan`
+(retail 23), `egress` (enterprise 35), `GloBE` (enterprise 36), `EAD`/`AtoM` (media 72), un DOCUMENTO
+entero (media 73), `Mina` por morfología (travel 38), y ahora **subcadena de marca** y **frase
+natural de ingeniería** (travel 39).
