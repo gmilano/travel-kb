@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -3513,3 +3513,69 @@ electromagnético de cable) es antiguo y **no publicó código**.
 ⚠️ **Hueco declarado de cobertura, no ausencia comprobada:** no se buscaron firmas LMA/LF ni
 procesamiento de señal de cable en repositorios académicos (Zenodo, OSF) ni en GitLab. La afirmación
 honesta es **«no hay producto abierto de MRT»**, no «no hay código de señal de cable en el mundo».
+
+---
+
+## Añadido 2026-12-04 (pasada 38) — base del plano del cupo de peregrinación
+
+**La capa fundacional de este plano no es AI y tampoco es routing: es un PADRÓN NOMINAL CON ORDEN.**
+El problema de fondo no es mover al peregrino, es **decidir quién va este año** sobre una lista de
+espera de décadas y un cupo de suma fija. Las bases utilizables, por lo tanto, son de gestión de
+expediente y de grupo.
+
+### Repos fundacionales utilizables — 3 filas, y son 3 porque hay 3
+
+**Honestidad de conteo, explícita: el listón de este KB son 5 filas «cuando existen». En este plano
+NO existen 5.** El suministro es de miles de repos (`hajj` 3.483, `umrah` 2.466) pero al aplicar los
+tres filtros —vivo, **licencia permisiva leída del fichero y concedida por el autor**, y **código real
+verificado en el árbol**— quedan **tres**. Las razones de exclusión están medidas una por una más
+abajo. **Tres filas reales valen más que cinco con relleno.**
+
+| Repo | Licencia (leída) | Por qué es base | Ficheros | Último commit |
+|---|---|---|---|---|
+| [imrdwi/smart-hajj](https://github.com/imrdwi/smart-hajj) | **MIT**, `Copyright (c) 2026 Rizki Kur…` (autor) | **La base del plano.** Modelo de datos completo de operación: `pilgrims`, `agencies`, `groups`, `flight_groups`, `schedules`, `meals`, `prayers`, `devices`, `location_reports`. API de app de peregrino (`Api/V1/PilgrimAppController`). Auth moderna (`passkeys`, 2FA). CI propio. | 395 | **2026-10-30** |
+| [AbdulrahmanAlkhathlan/Manasik](https://github.com/AbdulrahmanAlkhathlan/Manasik) | **MIT**, `Copyright (c) 2025 Abdulrahma…` (autor) | Base de **capa ritual** separada de la operativa: backend Python + frontend React, desplegable (Firebase, 2 workflows). Autoría saudí, lo que importa para vocabulario y dirección del texto. | 52 | 2025-05-26 |
+| [shabnam-tech/crowd-management](https://github.com/shabnam-tech/crowd-management) | **MIT**, `Copyright (c) 2025 Shab…` (autor) | Base de **riesgo de multitud**: `extract_frames`, `extract_features`, `evaluate_model`. Es lo único abierto de su categoría en el plano. ⚠️ Parcialmente entrenado con **Reddit**; prototipo. | 19 | 2025-07-21 |
+
+### El dataset fundacional, y es el activo con más valor por byte del plano
+
+[`tdenof/nusuk-packages`](https://github.com/tdenof/nusuk-packages) — **SIN LICENCIA**, por lo que
+entra como **referencia de modelo de datos y no como dependencia**. 404 filas, `packages.json`
+2.785.185 B. Su esquema **es** la estructura de oferta del emisor y no se publica en otro sitio:
+`Fournisseur, Code, Prix, Durée, Début, Fin, Catégorie, Zone, Camp Mina, lien Nusuk`.
+
+**Lo que ese esquema enseña y ningún informe dice:** un paquete de Hajj se indexa por **zona** y por
+**campamento de Mina**, no por hotel. **La unidad de inventario del plano es una parcela de
+campamento con fecha, no una habitación.** Cualquier modelo de datos que trate el Hajj como
+alojamiento convencional está mal desde el primer día.
+
+### Exclusiones medidas, una por una (por qué sólo hay 3 filas)
+
+| Repo | Motivo exacto de exclusión |
+|---|---|
+| [KOSASIH/Hajj-Umrah-Zone](https://github.com/KOSASIH/Hajj-Umrah-Zone) | Apache-2.0 **canónico y correcto**, 3★ — **pero sus 16 ficheros son workflows, plantillas de issue, `CODE_OF_CONDUCT.md`, `LICENSE` y `README.md`. CERO código.** Andamio con licencia. |
+| [bgyuds72/haji-umroh](https://github.com/bgyuds72/haji-umroh) | Badge MIT **falso**: la licencia es la de CodeIgniter/BCIT. Sin concesión del autor (modo 39.º). |
+| [AbdullahAflahaAslam/SISHU](https://github.com/AbdullahAflahaAslam/SISHU) | Ídem, CodeIgniter 3.1.4, hash de licencia idéntico al anterior (modo 39.º). |
+| [ridhoafnidev/Haji-dan-Umrah](https://github.com/ridhoafnidev/Haji-dan-Umrah) | Badge BSD-3-Clause **falso**: es la licencia de **Yii Software LLC** (modo 40.º). |
+| [adhanchan/simuh](https://github.com/adhanchan/simuh) | Apache-2.0 real, pero **6 años sin commit** (2020-09-16) y 10.918 ficheros que son casi todos framework CodeIgniter 3.1.11. Referencia histórica, no base. |
+| [wayzid/nusuk-business-os](https://github.com/wayzid/nusuk-business-os) | MIT real del autor, pero **5 ficheros y uno es `booking.html`**. No hay sistema. |
+| [Why4real/Hajj-Guide](https://github.com/Why4real/Hajj-Guide) | MIT real del autor, **3 ficheros**. Ejercicio académico. |
+| [Algy-setiawan/…-Panmas-Travel](https://github.com/Algy-setiawan/Sistem-Informasi-Haji-dan-Umroh-Panmas-Travel) · [RaselEmran/Hajj-Travel-Management-laravel](https://github.com/RaselEmran/Hajj-Travel-Management-laravel) · [jivimuz/Haji-Umrah-Management-System](https://github.com/jivimuz/Haji-Umrah-Management-System) · [tawafmesar/UmrahEasier](https://github.com/tawafmesar/UmrahEasier) · [rafiudd/hajiku-api](https://github.com/rafiudd/hajiku-api) · [JSOS-SA/jedco-smart-ops](https://github.com/JSOS-SA/jedco-smart-ops) | **SIN NINGÚN FICHERO DE LICENCIA** (verificado `-maxdepth 2`, no por badge). Entre los seis suman **>3.300 ficheros de código inutilizables.** |
+
+### Lo que NO existe como base, medido
+
+- **No hay implementación abierta del reparto de cupo.** `siskohat` **4** repos en todo GitHub,
+  `hajj quota` **1**, `haji kuota` **1**. **El artefacto computable del plano —la fórmula proporcional
+  indonesia de la Ley 14/2025 sobre el padrón SISKOHAT con fecha de corte— no tiene código abierto.**
+- **No hay SDK ni cliente abierto de Nusuk.** Lo único que toca la plataforma del emisor es un bot de
+  registro masivo sin licencia que la maneja por **emulador Android** (ADB + uiautomator2), es decir
+  **no hay API pública que envolver: se automatiza la INTERFAZ porque no hay interfaz de máquina.**
+  Esa ausencia es el dato estructural del plano.
+- **Ningún repo del plano procede de LATAM.** Autoría medida: indonesia, bengalí, árabe/saudí y
+  francófona.
+
+⚠️ **Huecos declarados de cobertura, no ausencias comprobadas:** no se buscó en **GitLab**, ni en
+repositorios académicos (Zenodo, OSF), ni en **árabe** (`حج`, `عمرة`) ni en **urdu/bengalí**, y este
+KB ya se impuso la regla de que un plano puede estar ocupado en un idioma que no se buscó (§237).
+Dado que el plano es mayoritariamente indonesio y árabe, **el sondeo en árabe es la deuda más
+probable de esta pasada.** Tampoco se consultó `haji.kemenag.go.id/eis` como fuente de datos.

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -5323,3 +5323,174 @@ contra la que se presume la conformidad es de pago y no se puede reproducir (sec
 se vende es la trazabilidad de la decisión operativa** — el registro que, de haber existido en
 Mottarone, habría hecho visible la inhibición del freno el primer día. Eso no requiere citar ninguna
 norma, y es exactamente por eso que se puede construir.
+
+## Patrón 51 — Cómo leer la licencia de un repo que vendoriza un framework (el procedimiento tras los modos 39, 40 y 41)
+
+**Cuándo aplicarlo: SIEMPRE que el repo sea PHP, y en general en cualquier largo plazo de industria de
+mercado emergente.** Es donde la flota mide su tasa de error más alta: **30% de falsos positivos de
+licencia en este plano.**
+
+```
+  Para cada repo candidato:
+    1. find -maxdepth 2 -iname 'licen[cs]e*' -o -iname 'copying*' \
+                        -o -iname 'unlicense*' -o -iname 'notice*'
+       -> recoger TODOS, no el primero
+    2. Para cada fichero: extraer (a) FAMILIA y (b) LÍNEA DE COPYRIGHT
+    3. Descartar los ficheros cuyo TITULAR sea un tercero:
+         "British Columbia Institute of Technology"  -> CodeIgniter
+         "Yii Software LLC"                          -> Yii
+         "Taylor Otwell" (en /vendor)                -> Laravel
+         ...cualquier titular != autor del repo
+    4. ¿Queda alguno cuyo titular sea el autor del repo?
+         SÍ  -> ésa es la licencia
+         NO  -> EL REPO NO TIENE LICENCIA, diga lo que diga el badge
+    5. CONTROL: ¿el hash del fichero coincide con el de otro repo no relacionado?
+         -> casi seguro vendorizado. Volver al paso 3.
+```
+
+**Por qué el paso 5 funciona:** en MIT lo único variable es la línea de copyright, luego **dos MIT
+con hash idéntico son el mismo fichero copiado.** En esta pasada, `63ba77c896d8` apareció en dos
+repos de autores sin relación: era CodeIgniter en ambos.
+
+**Y el control negativo del paso 4, que es el que evita el error inverso (modo 41):** un repo puede
+tener la licencia correcta del autor en `LICENSE` **y además** la del framework en `license.txt` al
+mismo nivel. **No basta con encontrar un titular ajeno para descartar el repo: hay que comprobar si
+TAMBIÉN hay uno propio.**
+
+## Receta 117 — El validador de pre-expediente, o cómo convertir SAR 67,85 en el caso de negocio
+
+**El problema, y es el único del plano con precio unitario verificado:** Arabia Saudí descuenta una
+**tasa de servicio electrónico de SAR 67,85 por peregrino cuando el Ministerio del Interior RECHAZA
+el permiso**. El operador paga por la denegación. Con miles de expedientes por temporada, la tasa de
+rechazo es una línea de P&L.
+
+**Por qué no se puede resolver integrándose con el emisor:** medido — **no hay API pública de Nusuk**.
+La prueba es negativa pero concluyente: el único repo del plano que opera la plataforma del emisor
+(`workfadilramadhan-boop/nusuk-autoreg`) lo hace **conduciendo la app Android en un emulador MEmu por
+ADB + uiautomator2**. *Nadie automatiza por emulador una plataforma que ofrece API.* **Por lo tanto el
+sistema vive ENTERAMENTE del lado del operador, antes del envío.**
+
+**Las piezas, todas verificadas en esta pasada:**
+
+```
+   Expediente del peregrino (pasaporte, visado, datos, fotos)
+            |
+            v
+   [ imrdwi/smart-hajj ]  MIT, concesión del autor
+     modelo `pilgrims` + `agencies` + `groups` ya existente
+     -> se extiende con una tabla `submission_attempts`
+            |
+            v
+   [ reglas de validación previa ]  <- SE CONSTRUYE (no existe en abierto)
+     completitud documental, vigencia de pasaporte contra la ventana
+     de la temporada, coherencia de datos entre documentos,
+     requisitos por nacionalidad (126+ países tratados distinto)
+            |
+            v
+   [ esquema de paquete ]  <- tdenof/nusuk-packages SÓLO COMO REFERENCIA
+     campos reales: Zone, Camp Mina, Catégorie, Début, Fin, Prix
+     *** SIN LICENCIA: se copia la FORMA del modelo, NO los datos ***
+            |
+            v
+   Expediente marcado VERDE / ÁMBAR / ROJO antes de pagar el envío
+```
+
+**El entregable que se factura:** no «menos rechazos» (no se puede garantizar, el criterio es del
+Ministerio del Interior saudí y no es público) sino **la tasa de rechazo medida, atribuida a una causa
+y comparada con la temporada anterior**. Eso es auditable y es lo que el operador no tiene hoy.
+
+**Lo que esta receta NO hace, y hay que decirlo en la primera reunión:** no envía nada, no se conecta
+a Nusuk, no promete plazas. **Se detiene exactamente donde empieza el soberano.**
+
+## Receta 118 — El motor de reparto de lista de espera (el único artefacto computable del plano)
+
+**El artefacto, y es obligación legal vigente:** la **Ley indonesia 14/2025** manda repartir el cupo
+nacional entre provincias con una **fórmula proporcional a la longitud de la lista de espera**; el
+reparto de 2026 se hizo con los inscritos de **SISKOHAT a fecha de corte 16-sep-2025**, sobre un cupo
+de **221.000** (203.320 regular + 17.680 especial), y el Ministerio declara que el método se usará
+**al menos tres años**.
+
+**Por qué es el mejor hueco del plano:** `siskohat` **4** repos en todo GitHub, `hajj quota` **1**,
+`haji kuota` **1**. **Una obligación legal, anual, con fórmula pública, padrón nominal estatal y
+horizonte de tres años, sin una sola implementación abierta.**
+
+```
+   Padrón de inscritos (una fila por peregrino, con fecha de inscripción)
+            |
+            v
+   [ corte reproducible ]   <- la pieza que da defensibilidad
+     congelar el padrón a la fecha oficial (p.ej. 16-sep)
+     y GUARDAR EL HASH DEL PADRÓN CONGELADO
+            |
+            v
+   [ motor de reparto ]  <- SE CONSTRUYE
+     proporcional a longitud de lista de espera por provincia
+     + redondeo declarado y auditable (el reparto de enteros
+       sobre 38 provincias NO es neutral: el método de resto
+       decide plazas reales)
+     + reserva de cupo especial (17.680 de 221.000)
+            |
+            v
+   [ simulador de escenarios ]
+     ¿qué pasa si Arabia Saudí sube el cupo a mitad de ciclo?
+     (el emisor puede subirlo o bajarlo cada año)
+            |
+            v
+   Acta de reparto: entrada, fórmula, versión, hash del padrón, salida
+```
+
+**★ El detalle técnico que es el verdadero producto, y que ningún informe de mercado menciona:** el
+reparto proporcional de **enteros** entre provincias **no tiene solución única** — el método de resto
+(mayor resto, D'Hondt, Sainte-Laguë) **cambia quién viaja**. Con una lista de espera de décadas, una
+plaza de diferencia es una persona que espera un año más. **Lo que se vende es que el método esté
+escrito, versionado y sea reproducible contra el padrón congelado**, no que sea «el mejor» método.
+Es, literalmente, el mismo problema que el reparto de escaños, y tiene la misma solución: **publicar
+el algoritmo.**
+
+**Reutilizable fuera de Indonesia tal cual:** Malasia (Tabung Haji, espera de 30–40 años) e **India**
+(sorteo de la Haj Committee, con fecha verificable: solicitudes 2027 del 22-jun al 24-jul-2026 y
+**sorteo el 30-jul-2026** — un sorteo auditable es el mismo entregable con otra función de orden).
+
+## Receta 119 — Operación de grupo y trazabilidad del peregrino (la receta de Norteamérica y LATAM)
+
+**Cuándo se usa esta y no la 118:** cuando **no hay Estado asignador**. En EE.UU. y Canadá no existe
+cupo de gobierno —la asignación la hace Arabia Saudí directamente vía Nusuk— y en LATAM no se localizó
+esquema nacional alguno. **Sin asignador no hay fórmula que implementar; el problema es operar grupos
+multinacionales contra un portal extranjero.**
+
+```
+   [ imrdwi/smart-hajj ]  MIT — base real, 395 ficheros, commit 2026-10-30
+     ya trae: pilgrims, groups, flight_groups, schedules, meals,
+              prayers, devices, location_reports
+     ya trae: Api/V1/PilgrimAppController  (app del peregrino)
+     ya trae: passkeys + 2FA
+            |
+            +--> capa de idioma  <- SE CONSTRUYE
+            |     es/pt del peregrino  <->  ar/en del emisor
+            |     (el caso LATAM: peregrino hispanohablante,
+            |      operador estadounidense, portal árabe/inglés)
+            |
+            +--> [ AbdulrahmanAlkhathlan/Manasik ]  MIT
+            |     capa ritual separada de la operativa
+            |
+            +--> localización en masa
+                  location_reports + devices ya modelados
+                  *** el problema real: 1,7 M de personas entre
+                      Mina, Arafat y Muzdalifah ***
+```
+
+**La frontera con la capa de IA, y es una renuncia deliberada:** la monitorización de densidad de
+multitud **ya la opera el Estado saudí** (IA de densidad en tiempo real, wearables, drones,
+reconocimiento facial, 127 clínicas) ⚠️ **con evidencia que son planes anunciados, no resultados
+medidos**. **No se compite con eso.** Lo que el operador necesita no es predecir la multitud, sino
+**saber dónde están SUS 300 peregrinos** — que es un problema de flota, ya modelado en
+`smart-hajj`, y que no requiere ni visión por computador ni acuerdo con el emisor.
+
+**Si el cliente insiste en la capa de multitud:** el único abierto es
+`shabnam-tech/crowd-management` (MIT, 19 ficheros, **parcialmente entrenado con datos de Reddit**).
+**Sirve para un prototipo y se presenta como prototipo.**
+
+**La venta honesta de esta receta:** en NA y LATAM **no hay artefacto regulatorio que automatizar** —
+no hay portón, no hay declaración, no hay plazo. Eso suele leerse como «plano pobre», y es lo
+contrario: **significa que no hay que pedir permiso a nadie para construir.** El valor es operativo y
+el comprador es el operador privado, que es quien tiene el dolor y el presupuesto.

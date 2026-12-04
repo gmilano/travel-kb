@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -1909,6 +1909,44 @@ devuelve **0 repositorios en todo GitHub**.
 ⚠️ **Sobre la capa de IA en esta región: no se encontró despliegue norteamericano.** La operación de
 telesillas por IA que sí está desplegada está en **Suiza y Austria** (ver EMEA). El único entrante
 que apunta a resorts norteamericanos, Bar-Down.AI, está **en desarrollo y no es producto probado**.
+
+#### Añadido 2026-12-04 (pasada 38) — el cupo de peregrinación asignado por el Estado
+
+**Norteamérica es la región SIN ESQUEMA NACIONAL, y eso define la oportunidad.** Estados Unidos y
+Canadá **no operan cuota de gobierno**: la asignación la gestiona directamente Arabia Saudí a través
+de la plataforma **Nusuk Hajj**, y el peregrino norteamericano trata con operadores privados o con el
+portal saudí, sin intermediación estatal. Dos fuentes describen el mecanismo de forma no del todo
+consistente (una dice «todo operador privado, sin esquema de gobierno»; otra, que los países sin
+esquema nacional robusto —EE.UU., Reino Unido, Canadá, Australia— los atiende Arabia Saudí
+directamente vía Nusuk). **Lo que ambas comparten, y es lo que importa: no hay un ministerio
+norteamericano que asigne, ni lista de espera estatal, ni formula de reparto.**
+
+⚠️ **NO COTIZAR NINGUNA CIFRA DE CUPO NORTEAMERICANO. Las fuentes alcanzadas se contradicen de
+forma grosera y TODAS son blogs comerciales de agencias, no fuentes oficiales:** EE.UU. **9.500**
+(hajj.to, «Nusuk Hajj direct quota») vs **~18.000** vs **10.000**; Canadá **1.951** vs **~6.000** vs
+**1.500–2.000**. El diferencial de EE.UU. es de **~1,9x** y el de Canadá de **~3,1x**. No se localizó
+publicación oficial saudí ni norteamericana con el reparto por país. **Esto es exactamente el caso
+que la regla heredada de retail 8/10/23 cubre: rango con el alcance nombrado, o ninguna cifra. Aquí
+la respuesta correcta es NINGUNA CIFRA.**
+
+**La clave de asignación que sí está documentada, y es la única con fundamento declarado:** la regla
+de la **OIC de 1987**, aproximadamente **un peregrino por cada 1.000 musulmanes** del país, con
+Arabia Saudí fijando el cupo final cada año y pudiendo subirlo o bajarlo. Es una fórmula
+*demográfica*, no de lista de espera — y ésa es la diferencia estructural con APAC (ver esa región).
+
+**Oportunidad real en NA, y es de software, no de cumplimiento:** al no haber asignador estatal, **no
+hay artefacto regulatorio que automatizar** — no hay portón de acreditación, no hay declaración que
+presentar. Lo que hay es un mercado de **operadores privados fragmentados** que gestionan grupos
+contra un portal extranjero del que no controlan ni el calendario ni el formato. El entregable
+vendible es **gestión de grupo y trazabilidad del peregrino** (ver `agents/top.md`:
+`imrdwi/smart-hajj`, MIT, con `pilgrims`, `groups`, `flight_groups` y `location_reports` verificados
+en el árbol), no un motor de cuota.
+
+⚠️ **Hueco declarado de cobertura, no ausencia comprobada:** no se localizó regulación específica de
+licenciamiento de operadores de Hajj en EE.UU. ni Canadá (ni a nivel federal ni estatal/provincial),
+y **no se buscó en los registros de seller-of-travel de California, Florida, Washington ni Hawái**,
+que es donde esa obligación viviría si existe. No se consultó a CAIR, ISNA ni ninguna federación
+islámica norteamericana.
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -3642,6 +3680,55 @@ hoteleros los frenos son **privacidad y seguridad del dato 46 %**, **coste 42 %*
 sistemas heredados 40 %**. Las *startups* europeas de IA en viajes levantaron **158 M USD en los tres
 primeros trimestres de 2026**, más del 20 % de la financiación de riesgo europea revelada del año.
 ⚠️ Cifras de encuesta patrocinada y prensa sectorial: verificar antes de citar a cliente.
+
+#### Añadido 2026-12-04 (pasada 38) — el cupo de peregrinación asignado por el Estado
+
+**EMEA contiene al EMISOR ÚNICO del artefacto, y eso hace a la región estructuralmente distinta de
+todas las demás de este plano: Arabia Saudí no es un mercado del plano, es el plano.**
+
+**El artefacto y su canal único.** El permiso de Hajj se emite **sólo** por canales oficiales saudíes
+y se materializa dentro de las apps **Nusuk** o **Tawakkalna**. Dos portales, dos poblaciones:
+- **Peregrino internacional** → `hajj.nusuk.sa` (**Nusuk Hajj**), descrito como el portal usado
+  **sólo** por peregrinos internacionales de **126+ países** para registrarse y contratar paquetes
+  aprobados. La reserva **no existe hasta el pago**, y el registro es por **orden de llegada
+  (first-come, first-served)**: *registrarse no significa ser aceptado*.
+- **Peregrino doméstico** (ciudadanos y residentes saudíes) → plataforma **Nusuk Masar**, con
+  autenticación por **Nafath** (la identidad digital nacional saudí).
+
+**El dato operativo más duro del plano, y el que revela el modelo de negocio del emisor: el rechazo
+se cobra.** Se reporta una **tasa de servicio electrónico de SAR 67,85 por peregrino que se descuenta
+cuando el Ministerio del Interior RECHAZA el permiso**. Es decir: **el solicitante paga por la
+denegación.** Para un operador que tramita miles de expedientes, el coste del rechazo es una línea
+de P&L, y **eso convierte la validación previa en un entregable con retorno calculable** — el único
+caso de este plano donde el valor de un software se puede expresar en una moneda concreta sin
+suponer nada. (Ver `compose/patterns.md`, Receta 117.)
+
+**Cierre de temporada 1447 AH medido:** Arabia Saudí dio por concluida la temporada **Hajj 2026** tras
+**más de 1,7 millones de peregrinos** completando el Tawaf de Despedida, y el Ministerio de Hajj y
+Umrah instó a las **oficinas nacionales de Hajj** a iniciar **anticipadamente los procedimientos
+organizativos y contractuales** de la temporada siguiente. **Ese «anticipadamente» es la ventana
+comercial del plano: el ciclo de contratación entre el emisor y las oficinas nacionales se abre
+inmediatamente después del cierre, no meses después.** Fechas de la temporada: Día de Arafah
+reportado el **26-may-2026** y Eid al-Adha el **27-may-2026** ⚠️ **otra fuente da 5 y 6 de junio; las
+fuentes discrepan y son blogs comerciales — VERIFICAR CONTRA FUENTE SAUDÍ OFICIAL ANTES DE CITAR.**
+
+**La capa de IA del plano está desplegada AQUÍ, es estatal y es propietaria.** Se reportan sistemas
+de IA que siguen **densidad de multitud en Mina, Arafat y Muzdalifah en tiempo real**, tecnología
+**wearable** distribuida a peregrinos para localizarlos y enviarles alertas, **drones** y
+**reconocimiento facial** para control de acceso, drones para abastecer las **127 clínicas**
+repartidas entre Makkah, Mina y Arafat, y datos instantáneos de estrés térmico del centro nacional
+de meteorología hacia las agencias de salud y logística. ⚠️ **ADVERTENCIA DE EVIDENCIA, Y ES SERIA:
+casi todas estas fuentes son explicativos PRE-temporada o reescrituras de anuncios de gobierno. NO se
+localizó ni un solo reporte POST-temporada con resultados medidos, ni cifras de fallecidos por calor
+de 2026. Son PLANES ANUNCIADOS, no resultados verificados, y así hay que presentarlos.**
+
+⚠️ **Huecos declarados de EMEA, y el primero es grande:** **Turquía no se localizó** — la Diyanet
+(Presidencia de Asuntos Religiosos) opera el esquema turco por sorteo y es uno de los cupos más
+grandes del mundo, pero **no se encontró material de 2026 en esta pasada: HUECO, no ausencia**.
+Tampoco se localizó el reparto de cupo de ningún Estado miembro de la UE, ni de Reino Unido, Egipto,
+Nigeria ni Marruecos. **No se leyó ninguna fuente primaria saudí** (ni `haj.gov.sa` ni
+`hajj.nusuk.sa` se consultaron directamente): todo el material de esta región procede de prensa y de
+blogs de agencias. **Duodécima pasada consecutiva de la flota sin texto regulatorio primario.**
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -5224,6 +5311,67 @@ de Expedia sitúa en **79 %** las empresas de viajes de la región que ya usan I
 piensan usarla. Trip.com reportó un crecimiento de **≈400 % interanual** en volumen de pedidos
 asistidos por IA. La SAMR multó a Trip.com Group por infracción de la ley antimonopolio — **es un
 caso de competencia, no una regla de IA**. ⚠️ Metodologías distintas y no comparables entre sí.
+
+#### Añadido 2026-12-04 (pasada 38) — el cupo de peregrinación asignado por el Estado
+
+**APAC ES EL PLANO.** Concentra los tres cupos mayores del mundo, es la única región con una
+**fórmula de reparto escrita en ley**, y es **la única región donde existe código de este plano**.
+Ninguna otra región de este KB había reunido las tres cosas a la vez.
+
+**Cupos 1447 AH / 2026, con su grado de confianza declarado uno por uno:**
+
+| País | Cupo 2026 | Mecanismo de asignación | Confianza |
+|------|-----------|-------------------------|-----------|
+| Indonesia | **221.000** (203.320 regular + 17.680 especial) | Fórmula proporcional por **longitud de lista de espera**, Ley **14/2025** | **Alta** — múltiples fuentes concuerdan, incluido Kemenag |
+| Pakistán | **179.210** | ~**60% esquema de gobierno / 40% operadores privados**; solicitudes abiertas ago-2026, reportado *first-come, first-served* | Media — cifra consistente, mecanismo de prensa |
+| India | **175.025** | **Haj Committee of India** (cuota de gobierno) + operadores privados el resto; **sorteo** | Media — cifra consistente |
+| Malasia | **31.600** (una fuente da ~31.000) | **Tabung Haji**, por depósito y antigüedad | Media-baja — dos valores |
+
+⚠️ **Discrepancia estructural que hay que decir antes de usar la tabla: varias fuentes etiquetan las
+cifras de India y Pakistán indistintamente como 2026 o 2027, y algunos sitios las redondean a
+180.000 / 175.000 / 179.000.** Un agregador admite explícitamente que sus puestos 11–25 vienen de una
+fuente secundaria y **no son cifras de 2026 confirmadas**. Las tres cifras más consistentes entre
+fuentes son Indonesia 221.000, Pakistán 179.210 e India 175.025. **Ninguna procede de publicación
+oficial saudí.**
+
+**★★★ EL ARTEFACTO COMPUTABLE DEL PLANO ESTÁ EN INDONESIA, ES NUEVO, Y NO TIENE IMPLEMENTACIÓN
+ABIERTA.** Por **primera vez** el reparto provincial indonesio se hizo con una **fórmula proporcional
+basada en la longitud de la lista de espera**, por mandato de la **Ley n.º 14 de 2025**; el cupo
+regular se distribuyó a cada provincia **según los datos de inscritos registrados en el sistema
+SISKOHAT** (Sistem Komputerisasi Haji Terpadu) del Ministerio de Asuntos Religiosos **con fecha de
+corte 16-sep-2025**; y el Ministerio declara que el reparto por lista de espera se usará **al menos
+tres años**. La oficina de Kemenag Aceh Tengah verificó candidatos contra SISKOHAT para la asignación
+2026, fijada en el **80% del cupo provincial**.
+
+**Por qué esto importa más que cualquier cifra de mercado del plano:** es una **fórmula pública, con
+fecha de corte, sobre un padrón nominal estatal, con horizonte declarado de tres años y efecto
+distributivo entre 38 provincias**. Es decir, **exactamente la forma de artefacto que este KB sabe
+explotar** (regla de la pasada 8: una obligación que se paga con un cálculo produce código). Y el
+censo dice que **ese código no existe en abierto**: `siskohat` devuelve **4 repos** en todo GitHub,
+`hajj quota` **1** y `haji kuota` **1**. **Hueco limpio y fechado.**
+
+**APAC es también donde está TODO el suministro de código del plano, y es un suministro de una forma
+muy concreta:** el largo plazo indonesio/bengalí de aplicaciones de agencia en **Laravel y
+CodeIgniter**, con 0–6 estrellas y **mayoritariamente sin licencia** (ver `repos/foundations.md` y la
+auditoría de licencias de `repos/trending.md` de esta pasada). **No hay un solo repo de plataforma
+del plano con tracción: el máximo medido en todo el plano es 6★.**
+
+**Malasia, el número que convierte el plano en un problema de asignación y no de reserva:** la espera
+por Tabung Haji se reporta en **30–40 años**. Una fuente recoge que en **oct-2026** el ministro habló
+de un plan para recortar la espera **«de unos 150 años a menos de 70»** con depositantes necesitando
+**RM 15.000** de ahorro ⚠️ **la cita está TRUNCADA en la fuente y la cifra de 150 años no se pudo
+confirmar: NO CITAR SIN VERIFICAR.** Pero la dirección es inequívoca y es la tesis del plano: **el
+cuello de botella no es vender el viaje, es repartir un bien soberano de suma fija.**
+
+**India, el único calendario de este plano con fechas futuras verificables:** solicitudes de Hajj
+**2027** del **22-jun-2026 al 24-jul-2026**, con **sorteo el 30-jul-2026**. Es el artefacto más
+cercano a un «plazo computable» que ofrece la región fuera de Indonesia.
+
+⚠️ **Huecos declarados de APAC:** no se localizó el cupo de **Bangladesh** (uno de los mayores del
+mundo), ni **Irán**, **Turquía** (ver EMEA), **Nigeria** ni **Egipto**. No se leyó el **texto primario
+de la Ley 14/2025** indonesia, ni la fórmula exacta de proporcionalidad (sólo su descripción en
+prensa y en un portal de Kemenag). No se consultó `haji.kemenag.go.id/eis` más allá de su aparición
+en resultados de búsqueda.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -6958,6 +7106,52 @@ sitúa a LATAM **primera del mundo en familiaridad con la IA (89 %)**. Estimacio
 en turismo latinoamericano: ≈**93,7 M USD (2024)** → ≈**372,6 M USD (2029)**, CAGR **25,9 %**.
 ⚠️ **Informe de vendor y encuesta patrocinada: tratar como orden de magnitud.** **No se encontró
 regulación de IA específica de la región** — hueco declarado, igual que en pasadas anteriores.
+
+#### Añadido 2026-12-04 (pasada 38) — el cupo de peregrinación asignado por el Estado
+
+**LATAM es, en este plano, el hueco mejor definido que ha producido este KB — y conviene decir por
+qué es un hueco ESTRUCTURAL y no una falta de búsqueda.**
+
+**Lo medido, y es poco pero es preciso:**
+- **No existe esquema nacional de Hajj en ningún país latinoamericano** localizado en esta pasada.
+  No se encontró cupo asignado a Brasil, Argentina, México ni ningún otro país de la región, ni
+  ministerio, comité o fundación estatal que reparta plazas.
+- **La región se atiende desde FUERA, y agrupada con Norteamérica.** El operador localizado
+  (`hajjlatinos.com`, «Hajj Para Latinos») comercializa un paquete con cobertura conjunta de
+  **«USA y América Latina»**. Es oferta comercial privada, **no información oficial de cupo**.
+- **Cero repos de origen latinoamericano en todo el plano.** El censo de suministro (ver
+  `repos/foundations.md`) no devolvió ni un repositorio del plano con autoría o localización
+  latinoamericana. El largo plazo del plano es indonesio, bengalí, árabe y francófono.
+- Contexto regional recogido en español: el cierre de la temporada 2026 con **más de 1,7 millones**
+  de peregrinos se reportó en prensa en español (Prensa Latina, Bernama ES), es decir **el plano SÍ
+  tiene cobertura informativa en la región, pero no tiene infraestructura en la región.**
+
+**La causa es demográfica y es la propia clave de asignación de la OIC: ~1 peregrino por cada 1.000
+musulmanes.** Con poblaciones musulmanas de orden de cientos de miles en Brasil y Argentina —frente a
+las decenas o cientos de millones de Indonesia, Pakistán, India y Bangladesh— **el cupo
+latinoamericano es aritméticamente marginal, y por eso ningún Estado de la región monta un sistema de
+reparto: no hay nada que racionar.** Ésta es la explicación honesta, y es más útil para una propuesta
+que un «no encontramos nada».
+
+**Consecuencia operativa para Globant, y es una posición distinta a la de las otras tres regiones:**
+en LATAM **no hay cupo que optimizar ni lista de espera que ordenar**. Lo que hay es **peregrino
+latinoamericano atendido por operador estadounidense**, es decir, un problema de **gestión de grupo
+multinacional y multilingüe** (español/portugués contra un portal saudí en árabe e inglés), no de
+asignación. Si un cliente latinoamericano pide este plano, **el entregable es el mismo que en
+Norteamérica** (trazabilidad de grupo y validación previa del expediente), no un motor de cuota.
+
+⚠️ **HUECOS DECLARADOS DE LATAM, EXPLÍCITOS, porque esta sección es corta y el silencio se
+confundiría con cobertura:**
+- **No se consultó a ninguna federación islámica de la región** — ni la Federação das Associações
+  Muçulmanas do Brasil (FAMBRAS), ni el Centro Islámico de la República Argentina (CIRA), ni sus
+  equivalentes en Chile, Colombia, Venezuela o Panamá. **Son exactamente las entidades que
+  gestionarían el cupo si existiera, y no se buscaron.**
+- No se buscó en portugués más allá de un resultado incidental; **el sondeo en portugués de este
+  plano NO se hizo** y Brasil es el país con mayor población musulmana de la región.
+- No se verificó si Arabia Saudí publica reparto por país (que resolvería la pregunta de una vez).
+- **La afirmación defendible es «no se localizó esquema nacional latinoamericano de Hajj», NO «no
+  existe».** Es la advertencia metodológica que esta KB ya se impuso: todo «no existe» de este
+  archivo es en rigor un «no descubrible en los idiomas que se buscaron».
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -7823,3 +8017,51 @@ el régimen europeo ya exige. Eso no lo puede ofrecer un proveedor de una sola r
 toda afirmación de «no existe herramienta abierta» de este KB es, en rigor, **«no existe herramienta
 abierta descubrible en inglés»**. En este plano concreto esa diferencia era la totalidad del
 hallazgo. Antes de declarar un vacío ante un cliente, sondear el dominio en chino y japonés.
+
+### Añadido 2026-12-04 (pasada 38) — tamaño de mercado del plano del cupo de peregrinación y posicionamiento Globant
+
+**EL PLANO NO TIENE CIFRA DE MERCADO PROPIA, Y SE DICE EN VEZ DE RELLENARLA.** No se localizó ningún
+dimensionamiento de software de gestión de Hajj/Umrah en las fuentes alcanzadas: ni analista, ni
+informe sectorial, ni estimación de proveedor. **Lo único cuantificado del plano son los VOLÚMENES
+FÍSICOS, no el gasto en tecnología:** >1,7 M de peregrinos en la temporada 2026, cupos nacionales de
+221.000 (Indonesia), 179.210 (Pakistán), 175.025 (India) y 31.600 (Malasia), y 127 clínicas
+desplegadas en Makkah/Mina/Arafat. **Un volumen de personas no es un mercado de software y no se
+puede presentar como tal.** Quinta confirmación en la flota de la regla de retail 8/10/23, y aquí en
+su forma más fuerte: **declarar la ausencia de cifra.**
+
+**Si el cliente pide dimensión, se mide SU universo, con los multiplicadores del plano:** peregrinos
+gestionados por temporada × tasa de rechazo de permiso × **SAR 67,85 por rechazo** (el único precio
+unitario verificado del plano) + coste de expediente manual por peregrino. Esa cuenta se puede hacer
+con datos que el operador ya tiene, y **no depende de ninguna cifra de analista**.
+
+**Dónde está Globant en este plano, en orden de defendibilidad:**
+
+1. **El motor de asignación de lista de espera (APAC, y sobre todo Indonesia).** Es el único artefacto
+   genuinamente computable del plano: fórmula proporcional por longitud de lista de espera, mandato de
+   la Ley 14/2025, padrón nominal en SISKOHAT, fecha de corte anual y horizonte declarado de tres
+   años. El censo mide **4 repos para `siskohat` y 1 para `hajj quota` en todo GitHub**. Es un hueco
+   limpio sobre una obligación legal vigente y recurrente. **Es la pieza más vendible del plano.**
+2. **La validación previa del expediente (EMEA, y replicable a NA).** El rechazo se cobra a
+   **SAR 67,85 por peregrino**: un validador que reduzca la tasa de rechazo tiene **retorno
+   calculable sin suponer nada**, que es una propiedad rarísima en los planos de este KB.
+3. **La trazabilidad del peregrino en grupo (NA y LATAM).** Donde no hay Estado asignador no hay
+   artefacto que automatizar, pero sí hay grupos multinacionales contra un portal extranjero.
+   `imrdwi/smart-hajj` (MIT, autoría propia verificada) ya trae `pilgrims`, `groups`, `flight_groups`,
+   `schedules`, `devices` y `location_reports` — es base real, no andamio.
+
+**LO QUE NO SE PUEDE VENDER, Y HAY QUE DECIRLO ANTES DE QUE LO PREGUNTEN:**
+- **No se puede vender un cupo.** El permiso es un bien soberano de suma fija emitido por un tercer
+  Estado. **Ningún software crea una plaza**, y cualquier propuesta que insinúe acceso preferente es
+  falsa. Esto es el **portón nuevo que esta pasada aporta al catálogo de la flota** (ver
+  `intel/trends.md` §246).
+- **No se puede construir sobre la automatización de acceso existente.** El único repo del plano que
+  automatiza el portal (`workfadilramadhan-boop/nusuk-autoreg`) registra cuentas en masa en la app
+  Nusuk mediante emulador MEmu + ADB + uiautomator2 y **cosecha OTP de buzones desechables
+  (mail.tm)**. **Sin licencia, y operativamente incompatible con los términos de la plataforma del
+  emisor** — su propio README pide «respetar los ToS de Nusuk» mientras crea cuentas con correos
+  temporales, lo que es contradictorio en sus propios términos. **Referencia como señal de mercado;
+  jamás como componente.**
+- **No se puede prometer la capa de IA de multitud.** Está desplegada, es estatal, es propietaria y
+  su evidencia pública es de **planes anunciados, no de resultados medidos**. El único equivalente
+  abierto del plano (`shabnam-tech/crowd-management`, MIT) es un pipeline de 19 ficheros entrenado en
+  parte con datos de **Reddit**: sirve de prototipo, no de producto.

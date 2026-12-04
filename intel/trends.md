@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -4665,3 +4665,177 @@ los 11.357 B son canónicos y el hash lo prueba contra 31 registros independient
   conformidad.**
 - **No se sondeó:** firmas LMA/LF ni procesamiento de señal de cable en Zenodo, OSF o GitLab; ni el
   formato de datos de teleféricos de los operadores suizos/austríacos.
+
+## 244. ★★★ El hallazgo central: la calidad del licenciamiento es función de QUIÉN construye, no de cuánto se construye
+
+Los cinco planos anteriores de travel terminaron con la misma frase —«cero o casi cero repos en todo
+GitHub»— y enterprise 36 cerró con un enjambre de singletons permisivos pero diminutos. **Este plano
+rompe el patrón por el extremo opuesto y permite formular la regla que los explica todos.**
+
+**Lo medido:** `hajj` **3.483** repos, `umrah` **2.466**, `manasik` **194**, `pilgrimage management`
+**84**, `tabung haji` **30**. Hay suministro abundante. **Y el estado de licenciamiento es el peor que
+ha medido este KB:** de 15 repos auditados leyendo el fichero, **6 no tienen ninguna licencia**, **3
+tienen una licencia que no es del autor sino del framework vendorizado**, y sólo **5** traen concesión
+limpia del autor. **El máximo de estrellas de TODO el plano es 6.**
+
+**La formulación, y contrasta directamente con enterprise 36:**
+
+> En Pilar Dos el código era **escaso y bien licenciado**, porque quien construía era una
+> **administración tributaria con política de «coding in the open»** (HMRC: 10 repos Apache-2.0).
+> Aquí el código es **abundante y mal licenciado**, porque quien construye es una **agencia de viajes
+> pequeña de mercado emergente**, que publica en GitHub como portafolio y nunca piensa en la
+> licencia.
+>
+> **EL VOLUMEN DE CÓDIGO MIDE CUÁNTA GENTE TIENE EL PROBLEMA. LA CALIDAD DE LA LICENCIA MIDE QUIÉN
+> ES ESA GENTE.** Son dos ejes independientes, y este KB los había estado confundiendo en un solo
+> juicio de «madurez».
+
+**Consecuencia operativa inmediata:** un plano con mucho código y malas licencias **no es un plano
+maduro**: es un plano con **demanda demostrada y oferta inutilizable**, que es la mejor situación
+comercial posible —el problema está validado por miles de implementaciones y no hay nada que
+reutilizar, así que no hay incumbente abierto que desplazar. **Es mejor punto de partida que un plano
+vacío, y hay que decirlo así en la propuesta.**
+
+**FALSADOR REGISTRADO:** un plano construido mayoritariamente por pymes de mercado emergente cuyo
+suministro esté, aun así, limpiamente licenciado (>60% de concesiones del autor verificadas en
+fichero). Si aparece, la causa no es «quién construye» y habrá que buscarla en la plataforma o en la
+cultura del lenguaje.
+
+## 245. ★★★ La escasez soberana produce automatización de ACCESO, no software de cumplimiento
+
+Enterprise 36 formuló que «el artefacto obligatorio recluta a la parte que debe PROCESARLO, no a la
+que debe presentarlo». **Este plano es el caso que delimita esa regla, porque aquí NO HAY parte
+obligada a procesar a escala salvo el propio emisor soberano — y el emisor no publica código.**
+
+**Qué apareció en su lugar, medido en el censo de `nusuk` (252 repos):** no herramientas de gestión,
+sino **automatización de acceso y mercadeo de invitaciones**. El repo central del fenómeno
+(`workfadilramadhan-boop/nusuk-autoreg`, **sin licencia**) registra cuentas **en masa** en la app
+Nusuk conduciendo un **emulador MEmu por ADB + uiautomator2**, con **Excel donde una fila = una
+cuenta** y **cosecha automática del OTP desde buzones desechables (mail.tm)**. Alrededor, directorios
+de **códigos de invitación** del «Free Umrah Competition».
+
+**La formulación nueva:**
+
+> **Cuando el artefacto es un bien de SUMA FIJA asignado por un Estado extranjero POR ORDEN DE
+> LLEGADA, no se escribe código para cumplir un deber —no hay deber— sino para LLEGAR ANTES.** El
+> esfuerzo se desplaza del cumplimiento a la carrera.
+
+**Y el corolario que lo hace predictivo:** el mecanismo que decide qué se construye es **la forma de
+la cola, no la existencia de la norma**. Primera llegada ⇒ bots. Sorteo (India) ⇒ nada, porque
+adelantarse no sirve. Lista de espera por antigüedad (Indonesia, Malasia) ⇒ **software de reparto, que
+es justamente lo que no existe todavía.** Tres mecanismos de asignación, tres respuestas distintas de
+la oferta de código, **todas observadas en la misma pasada.**
+
+**Consecuencia ética y comercial, y no es negociable:** esa automatización **no es un componente
+reutilizable**. Sin licencia, y operativamente incompatible con los términos del emisor —su propio
+README pide «respetar los ToS de Nusuk» mientras crea cuentas con correos temporales, lo que es
+contradictorio en sus propios términos. **Se cataloga como señal de demanda, jamás como pieza.**
+
+## 246. ★★★ El OCTAVO portón del catálogo de la flota: EL CUPO SOBERANO DE SUMA FIJA
+
+Los siete portones heredados eran: acreditación; incorporación/nacionalidad; certificación/lista de
+dispositivos aprobados; incumbente a honorario contingente; el Estado como emisor único de un
+artefacto sin formato público (§187); el sistema de registro que ya posee el dato (§201); y el formato
+publicado sin ingestor obligado (§208). **Enterprise 36 añadió el artefacto de esquema controlado por
+un tercero. Éste es distinto de todos ellos.**
+
+> **PORTÓN: EL BIEN RACIONADO POR UN SOBERANO EXTRANJERO.** No hay barrera de acreditación, ni de
+> certificación, ni de formato: **cualquiera puede escribir software del plano, y miles lo han
+> hecho.** La barrera es que **el objeto que el software administra tiene oferta fija fijada por un
+> Estado que no es el del cliente ni el del proveedor, se agota, y ninguna cantidad de software crea
+> una unidad más.**
+
+**Cómo se reconoce:** (a) el artefacto lo emite un solo Estado; (b) su cantidad anual es un número
+publicado y finito; (c) la demanda lo excede en uno o dos órdenes de magnitud (esperas de 30–40 años
+en Malasia); (d) existe una **clave de reparto exógena** —la regla de la OIC de ~**1 peregrino por
+1.000 musulmanes**— que ni el cliente ni el proveedor pueden discutir.
+
+**Cómo se desaloja — y es lo que lo hace vendible:** **no se desaloja; se cambia de pregunta.** No
+«cómo consigo una plaza» (insoluble por software) sino **«cómo reparto con defensibilidad las plazas
+que me han asignado»**. Ahí sí hay artefacto computable, y es precisamente el que Indonesia acaba de
+convertir en obligación legal (Ley 14/2025). **El portón no bloquea el negocio: lo redirige del
+acceso a la asignación.**
+
+**Diferencia con el portón de §187 (Estado emisor único sin formato público), con el que se confunde:**
+en §187 el problema era **la ausencia de formato**. Aquí **el formato existe y es irrelevante**: el
+problema es **la cantidad**. Un portón de formato se resuelve con ingeniería; uno de cantidad, no se
+resuelve.
+
+## 247. Límites de fuente de esta pasada, declarados
+
+- **Cero fuentes primarias. Duodécima pasada consecutiva de la flota sin texto regulatorio primario.**
+  No se leyó la **Ley 14/2025** de Indonesia, ni la **Ley del Hajj** saudí, ni se consultó
+  directamente `haj.gov.sa`, `hajj.nusuk.sa` ni `haji.kemenag.go.id`. Todo el material regulatorio de
+  esta pasada procede de **prensa y de blogs de agencias de viajes**, que es la categoría de fuente
+  más débil con la que ha trabajado este KB.
+- **`arxiv.org` NO RESUELVE DESDE ESTA RED** (HTTP 403 del proxy, «no rule or network setting allows
+  this host»). Se renuncia a verificar el paper «Drishti AI-Event Guardian» y **se cita sin enlace**.
+  Nuevo host bloqueado para el registro de la flota, junto a `eur-lex.europa.eu`.
+- **`gh api repos/{owner}/{repo}` y `/contents` dan 403 para repos no adjuntos a la sesión.** Límite
+  nuevo y grave; detalle y la regla que produce, en `repos/trending.md` de esta pasada.
+- **Discrepancias de cifras sin resolver, listadas para que nadie las cite a la ligera:** cupo de
+  EE.UU. 9.500 vs ~18.000 vs 10.000; Canadá 1.951 vs ~6.000 vs 1.500–2.000; Malasia 31.600 vs ~31.000;
+  Día de Arafah 26-may-2026 vs 5-jun-2026; espera malasia «150 años» en una cita **truncada** en la
+  fuente. India y Pakistán aparecen etiquetados indistintamente como 2026 y 2027 según el sitio.
+- **No se sondeó en árabe (`حج`, `عمرة`), urdu ni bengalí**, y el plano es mayoritariamente árabe e
+  indonesio: **es la deuda más probable de esta pasada** (§237 ya advirtió de este fallo exacto).
+  Tampoco GitLab, Zenodo ni OSF.
+- **No se midió el censo de Odoo/ERPNext para este plano**, al contrario que en las cuatro industrias
+  anteriores. Declarado en `verticals/solutions.md` como primera tarea del próximo pase.
+
+## 248. Terreno nominado para la próxima pasada de travel, con sondeo hecho y atribuido
+
+⚠️ **AVISO DE INSTRUMENTO (§174, §177, §186, §197, §206, §218):** esta sección **escribe los
+términos**, así que al re-sondearlos aparecerán aquí. **Excluir esta sección y atribuir cada acierto
+uno por uno.** Esta pasada añade un agravante propio: **mi censo contó 45 aciertos de `Mina` que eran
+morfología española** (*determina*, *mínima*). **Al atribuir, distinguir plano, metáfora Y MORFOLOGÍA
+DEL IDIOMA DEL PROPIO KB.**
+
+- **(a) Repatriación del VIVO: evacuación sanitaria y *medevac*** — **QUINTA nominación y la más
+  limpia que queda.** Re-sondeada con atribución esta pasada: `medevac` **0**, `MEDIF` **0**,
+  `FREMEC` **0**, `air ambulance` **0**, `fitness to fly` **0**, `aeromedical` **0**, `guarantee of
+  payment` **0**, `EURAMI` **0**, `CAMTS` **0** en todo el KB. **Nueve términos operativos, nueve
+  ceros.** `repatriation` da 16 **pero son todos del plano 35 (el FALLECIDO): la frontera hay que
+  declararla al abrirlo.** Tiene las dos propiedades que este KB explota: **artefacto escrito
+  estandarizado** (el formulario MEDIF/FREMEC de IATA, que el escritorio médico de la aerolínea debe
+  ingerir — es decir, **SÍ tiene parte obligada a procesar a escala**, lo que lo hace el complemento
+  exacto del plano de esta pasada) y **portón de certificación** (EURAMI, CAMTS).
+- **(b) Turismo médico** — `medical tourism` **0**, `turismo médico` **0** (los 2 aciertos de `ALL`
+  son de nominaciones previas). **Virgen y grande.** Cuarta nominación.
+- **(c) Guía de turismo habilitado** — `tour guide` **0** fuera de nominaciones. Quinta nominación,
+  sigue sin tomarse.
+- **(d) Efectos personales y objetos perdidos** — `lost and found` **0**, `objetos perdidos` **0**.
+  Virgen, pequeño, con custodia legal real.
+- **(e) Seguridad de piscina y ahogamiento** — `drowning` **0**; `piscina` y `ahogamiento` sólo en
+  nominaciones. Virgen.
+- **(f) NUEVO, aportado por esta pasada: el CUPO DE VISITANTE A SITIO LIMITADO como plano
+  transversal.** No es exclusivo del Hajj: permisos de trekking con cupo (Inca Trail, Everest),
+  entradas con cupo a patrimonio (Alhambra, Machu Picchu), franjas de parques nacionales, visados por
+  lotería. **Censo anclado y ATRIBUIDO esta pasada, sobre el corpus previo y excluyendo las secciones
+  de nominación: `lista de espera` 0, `waiting list` 0, `lottery` 0, `ballot` 0, `Machu Picchu` 0,
+  `Galápagos` 0, `Inca Trail` 0, `Everest` 0, `Alhambra` 0, `national park` 0.** Y **doble
+  confirmación independiente: `agents/top.md` ya traía de una pasada anterior `cupo de visitant` 0 y
+  `parque nacional` 0** — es decir, **dos pasadas distintas han medido este terreno en cero.**
+  ⚠️ **FRONTERA QUE HAY QUE DECLARAR AL ABRIRLO:** el plano del **crucero (18)** ya tocó
+  «cupos de puerto, límites de volumen en Alaska y el Caribe» (`intel/market.md`): el cupo **de
+  puerto** está tocado; el cupo **de sitio terrestre** no. Comparte el portón del §246 y, a diferencia
+  de este plano, **tiene cliente en LATAM** (Machu Picchu y Galápagos son cupo soberano con demanda
+  que lo excede, y el Estado que lo raciona ES el del cliente). **Recomendado como sucesor directo si
+  se quiere capitalizar el §246 y corregir el vacío latinoamericano de esta pasada.**
+
+**YA TOMADO, NO REABRIR:** cupo de peregrinación asignado por el Estado (**esta pasada, 38**),
+teleférico (37), sustracción internacional de menores (36), traslado y repatriación de **restos** (35),
+propina y cargo por servicio (34), seguridad edilicia (33), menor no acompañado (32), devolución de
+impuesto al viajero (31), precio total y patrones oscuros (30), especie protegida (29), animal vivo
+(28), pasivo de fidelización (27), ruido aeroportuario (26), compensación por disrupción (25), tiempo
+compartido (24), dato anticipado de carga (23), franja aeroportuaria (22), tributo de pernoctación
+(21), ancla de confianza (20), crucero (18), custodia de fondos del viajero (15), equipaje,
+accesibilidad, emisiones, comprobante fiscal, seguro.
+
+**Antes de declarar inmaduro un nivel, preguntar cuál de los OCHO portones aplica:** acreditación;
+incorporación/nacionalidad; certificación/lista aprobada; incumbente a honorario contingente; el
+Estado como emisor único sin formato público (§187); el sistema de registro que ya posee el dato
+(§201); el formato publicado sin ingestor obligado (§208); y **el octavo, aportado por esta pasada:
+EL CUPO SOBERANO DE SUMA FIJA (§246)** — donde el software no está bloqueado por ninguna barrera, sino
+por la **cantidad** del bien que administra, y la salida es **cambiar la pregunta del acceso a la
+asignación.**

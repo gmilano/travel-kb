@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -11,6 +11,68 @@ updated: 2026-12-03
 > para registrar.
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
+
+## 2026-12-04 — trigesimoctava pasada (plano del cupo de peregrinación: el primer plano de travel con código ABUNDANTE, y el badge de licencia de GitHub falla el 30% de las veces porque informa de la licencia del FRAMEWORK VENDORIZADO)
+
+**Lo nuevo de esta semana en el plano, y rompe la racha de cinco pasadas:** los cinco planos
+anteriores de travel (teleférico, sustracción de menores, viajero fallecido, propina, seguridad
+edilicia) terminaron todos con «cero o casi cero repos en todo GitHub». **Éste tiene 3.483 para
+`hajj` y 2.466 para `umrah`. Y es el peor licenciado que ha medido este KB.**
+
+**★★★ LA TRAMPA DE HOMÓNIMO DE ESTA PASADA ES DE UN TIPO NUEVO: EL ANTROPÓNIMO.** `hajj` ordenado por
+estrellas devuelve **12 de 12 aciertos que son el apellido árabe Hajjar/Hajj**, no la peregrinación:
+el más estrellado (54★) son apuntes de *Programming Massively Parallel Processors* «by Hwu, Kirk, and
+Hajj» —un **autor de libro de texto de computación paralela**— y **un solo usuario
+(`Eng-Hasan-Hajjar`) posee 10 de los 12**, todos apps Laravel de inmobiliaria y e-commerce. Serie de
+la flota: `tenan`→multi-tenant (retail 23), `egress`→egreso de red (enterprise 35), `GloBE`→el icono
+(enterprise 36), y ahora **`hajj`→un apellido**. Y se repite dentro de la misma pasada: `manasik`
+(194) está contaminado por el nombre propio indio **Manasi/Manasik** (`manasikamble26`,
+`ManasiKalbhor`, `Manasik222`).
+
+**REGLA NUEVA PARA LA FLOTA: si el término central de un plano puede ser también un NOMBRE DE
+PERSONA, ordenar por estrellas devuelve el antropónimo con práctica certeza, porque las personas
+acumulan estrellas en repos que no son del plano.** El control tiene que ser un término que **no
+pueda ser nombre propio**: aquí `miqat` (131) y `mutawwif` (**11**). Y el acierto operativo se
+encuentra con `umrah`, no con `hajj`.
+
+### Agentes y skills nuevos o medidos esta semana
+
+| Repo | Licencia (leída del fichero) | Qué cambió / qué es | ★ |
+|---|---|---|---|
+| [imrdwi/smart-hajj](https://github.com/imrdwi/smart-hajj) | MIT, concesión del autor | **El hallazgo de la semana.** Commit **2026-10-30**, el más reciente de los utilizables. Gestión de peregrinos con `location_reports` y API de app de peregrino. | 0 |
+| [wayzid/nusuk-business-os](https://github.com/wayzid/nusuk-business-os) | MIT, `Copyright (c) 2026 wayzid` | Nuevo (commit 2026-09-04). Se anuncia «Agentic OS … passport vision»; **el árbol son 5 ficheros y uno es `booking.html`**. | 1 |
+| [wayzid/NusukPay](https://github.com/wayzid/nusuk-business-os) | — (mismo autor, repo hermano) | Se describe como «Protecting 3.6M pilgrims with 4 AI agents \| All Things Agentic Hackathon»: **entrada de hackathon**, no producto. | 3 |
+| [shabnam-tech/crowd-management](https://github.com/shabnam-tech/crowd-management) | MIT, concesión del autor | Riesgo de multitud multimodal. **Entrenado en parte con Reddit.** Es el único abierto de su categoría en el plano. | 1 |
+| [AbdulrahmanAlkhathlan/Manasik](https://github.com/AbdulrahmanAlkhathlan/Manasik) | MIT, concesión del autor | React + Python + Firebase, autoría saudí, 52 ficheros. | 1 |
+
+### ★★★ El mercado gris del cupo: lo que la escasez soberana produjo NO es software de cumplimiento
+
+El censo de `nusuk` (**252** repos) no devuelve herramientas de gestión: devuelve **automatización de
+acceso y reventa de invitaciones**. Esto es, por sí solo, el diagnóstico del plano.
+
+| Repo | Licencia | Qué es, leído en el árbol |
+|---|---|---|
+| [workfadilramadhan-boop/nusuk-autoreg](https://github.com/workfadilramadhan-boop/nusuk-autoreg) | **NINGUNA** (`find -maxdepth 2`: ningún fichero) | **Bot de registro masivo de cuentas en la app Nusuk (International Visitor)**, verificado en `src/`: `adb.py`, `nusuk_flow.py`, `mailtm.py`, `excel_io.py`. Corre sobre **emulador MEmu** vía **ADB + uiautomator2**, lee un **Excel donde una fila = una cuenta** (pasaporte, visa, fecha de nacimiento, teléfono) y **cosecha el OTP automáticamente de buzones desechables mail.tm** (30 apariciones de `otp`). Deps: `uiautomator2`, `adbutils`, `tenacity`. |
+| [islamafridi/free-nusukkey](https://github.com/islamafridi/free-nusukkey) | **NINGUNA** | **Un solo fichero.** Sitio comunitario para compartir **códigos de invitación** del «Free Umrah Competition». |
+| [jafranonline/nusuk-auto](https://github.com/jafranonline/nusuk-auto) | **NINGUNA** | ⚠️ **CORRECCIÓN DE MI PROPIA LECTURA, y se registra porque cambia el método.** Por el nombre lo clasifiqué como bot de registro. **Leer el árbol lo desmintió:** es una app Android (121 ficheros, `AndroidManifest.xml`, `quiz_seed.json`, widget) que «introduce códigos y juega al quiz de la puerta en el *Nusuk Umrah challenge*». Es un **asistente de un concurso promocional**, no del cupo. |
+
+**LECCIÓN DE INSTRUMENTO, Y ES SOBRE MÍ: estuve a punto de publicar que `nusuk-auto` era un bot de
+registro basándome EN SU NOMBRE.** El nombre de un repo no es evidencia de su función, igual que el
+badge no es evidencia de su licencia. **En este plano fallaron las dos señales baratas a la vez.**
+
+**Lo que el conjunto dice, y es la tesis de la pasada:** cuando el artefacto es un **bien soberano de
+suma fija por orden de llegada**, el código que aparece no automatiza el **deber** (no hay deber que
+automatizar) sino el **acceso**. Compárese con la formulación de enterprise 36 («el artefacto
+obligatorio recluta a la parte que debe PROCESARLO»): aquí **no hay parte obligada a procesar nada a
+escala fuera del propio emisor soberano, que no publica código** — y por eso lo único que se
+construye es para colarse antes en la cola.
+
+**NO SON COMPONENTES.** Se registran como señal de mercado. Sin licencia, y `nusuk-autoreg` es
+además operativamente incompatible con los términos de la plataforma que automatiza: su README pide
+«respetar los ToS de Nusuk» **mientras crea cuentas con correos temporales**, que es contradictorio
+en sus propios términos.
+
+---
 
 ## 2026-12-03 — trigesimoséptima pasada (plano del teleférico: 10 de 12 consultas devuelven CERO repos en todo GitHub, el único servicio del lado del deber está en chino y sin licencia, y 3 de los 8 tipos de ruta de GTFS son de cable)
 

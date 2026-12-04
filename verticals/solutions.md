@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -1914,3 +1914,74 @@ es **confidencial por el propio instrumento**, y la especificación contra la qu
 conformidad **se vende**. Sin corpus público y sin especificación legible no hay nada que envolver.
 Es la misma conclusión a la que llegó retail —ninguna herramienta del lado del obligado— **por el
 camino opuesto**: allí no había artefacto; aquí el artefacto es obligatorio y está sellado.
+
+---
+
+## Añadido 2026-12-04 (pasada 38) — verticales del plano del cupo de peregrinación
+
+### La plataforma del plano existe, es estatal, y NO es open source — pero su estructura es conocida
+
+**El vertical de este plano tiene una propiedad que ninguno de los planos anteriores de este KB
+tenía: la plataforma dominante no es un producto de un proveedor, es EL SISTEMA DE UN ESTADO, y es de
+uso OBLIGATORIO.** No hay alternativa comercial a evaluar porque no hay mercado: hay un canal único.
+
+| Plataforma | Operador | Naturaleza | Rol en el plano |
+|---|---|---|---|
+| **Nusuk Hajj** (`hajj.nusuk.sa`) | Ministerio de Hajj y Umrah, **Arabia Saudí** | Estatal, propietaria, **canal único** | Registro y contratación de paquetes aprobados para peregrinos **internacionales de 126+ países**. Reserva sólo tras **pago**; **orden de llegada**; registrarse **no** garantiza plaza. |
+| **Nusuk Masar** | Ministerio de Hajj y Umrah, Arabia Saudí | Estatal, propietaria | Peregrinos **domésticos** (ciudadanos y residentes), autenticación por **Nafath** (identidad digital nacional). |
+| **Tawakkalna** | Arabia Saudí | Estatal, propietaria | Portador alternativo del permiso: un permiso válido es visible **en Nusuk o en Tawakkalna**. |
+| **SISKOHAT** (Sistem Komputerisasi Haji Terpadu) | Ministerio de Asuntos Religiosos, **Indonesia** | Estatal, propietaria | **El padrón nominal que decide el reparto.** El cupo regular se distribuyó por provincia con los inscritos de SISKOHAT **a fecha 16-sep-2025**, bajo la fórmula proporcional de la **Ley 14/2025**. |
+| **Tabung Haji** | **Malasia** | Fondo estatal | Asignación por depósito y antigüedad; espera reportada de **30–40 años**. |
+| **Haj Committee of India** | **India** | Organismo estatal | Cuota de gobierno por **sorteo**; operadores privados el resto. Hajj 2027: solicitudes 22-jun→24-jul-2026, **sorteo 30-jul-2026**. |
+
+### Lo que se puede customizar con una capa agentic arriba — y lo que no
+
+**NO SE PUEDE: integrarse con el emisor.** Medido y es el hecho que ordena todo el vertical: **no
+existe API pública de Nusuk, ni SDK, ni cliente abierto.** La prueba es negativa pero fuerte — el
+único repo del plano que opera la plataforma del emisor (`workfadilramadhan-boop/nusuk-autoreg`) la
+maneja **conduciendo la app Android dentro de un emulador MEmu por ADB + uiautomator2**. **Nadie
+automatiza por emulador una plataforma que ofrece API.** Por lo tanto: cualquier propuesta que
+prometa «integración con Nusuk» es falsa, y el límite del sistema es **lo que ocurre ANTES de
+presentar el expediente y DESPUÉS de obtener el permiso.**
+
+**SÍ SE PUEDE, y es donde está todo el valor del vertical:**
+
+1. **El pre-expediente (antes del emisor).** Validar pasaporte, visado, datos del peregrino y
+   completitud documental **antes** de enviar, porque **el rechazo se cobra: SAR 67,85 por peregrino
+   rechazado**, descontados cuando el Ministerio del Interior deniega. Es el único precio unitario
+   verificado del plano y convierte la validación en un entregable con ROI aritmético.
+2. **El reparto de lista de espera (Indonesia, y por extensión Malasia).** La fórmula es pública, el
+   padrón es estatal y nominal, la fecha de corte es anual y el horizonte declarado es de **tres
+   años**. **No hay implementación abierta** (`siskohat` 4 repos, `hajj quota` 1).
+3. **La operación de grupo en destino (todas las regiones).** `imrdwi/smart-hajj` (MIT) ya modela
+   `groups`, `flight_groups`, `schedules`, `meals`, `devices` y **`location_reports`** — localización
+   de peregrino, que es el problema real cuando se mueven **1,7 M de personas** entre Mina, Arafat y
+   Muzdalifah.
+
+### Comparación con el patrón base del vertical de este KB
+
+**Este plano NO admite el modelo «partir de Odoo/ERPNext y poner AI arriba», y el motivo es
+estructural, no de madurez.** El inventario del plano **no es una habitación de hotel ni una línea de
+pedido**: el esquema real del emisor (leído en `tdenof/nusuk-packages`) se indexa por
+`Zone` + `Camp Mina` + ventana de fechas + categoría, es decir **una parcela de campamento asignada
+administrativamente**. Un ERP genérico no tiene ese objeto, y el objeto no es configurable: lo define
+el emisor soberano cada temporada.
+
+⚠️ **Hueco declarado, y es el que más se parece a un error de cobertura:** **NO se midió si Odoo o
+ERPNext tienen módulo o add-on de Hajj/Umrah.** Las cuatro industrias anteriores de la flota midieron
+ese censo explícitamente y esta pasada no lo hizo. **Es la primera tarea del próximo pase de travel
+sobre este plano**, y hasta entonces la afirmación defendible es «el modelo de datos del plano no
+encaja en un ERP genérico», **no** «no existe add-on de ERP para Hajj».
+
+### La capa de IA del vertical: desplegada por el Estado, propietaria, y sin resultados publicados
+
+Se reportan en Arabia Saudí sistemas de IA de **densidad de multitud en tiempo real en Mina, Arafat y
+Muzdalifah**, **wearables** para localizar peregrinos y enviarles alertas, **drones** y
+**reconocimiento facial** de control de acceso, drones de abastecimiento a **127 clínicas** y datos
+de estrés térmico del centro nacional de meteorología. ⚠️ **TODO ESTO SON PLANES ANUNCIADOS: las
+fuentes son explicativos pre-temporada y reescrituras de anuncios oficiales, y NO se localizó ni un
+reporte post-temporada con resultados medidos ni cifras de 2026.** El único equivalente abierto es
+`shabnam-tech/crowd-management` (MIT, 19 ficheros, parcialmente entrenado con Reddit). Existe además
+un paper descrito como «Drishti AI-Event Guardian» sobre monitorización de multitud en tiempo real
+para grandes concentraciones ⚠️ **cuyo URL de arXiv NO SE PUDO VERIFICAR desde esta red (HTTP 403 del
+proxy): se menciona sin enlace y sin dar por bueno su contenido.**

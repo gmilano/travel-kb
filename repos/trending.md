@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -10,6 +10,118 @@ updated: 2026-12-03
 > Este archivo sigue **repos de infraestructura y plataforma**. Para agentes y skills ver
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
+
+## 2026-12-04 — trigesimoctava pasada (plano del cupo de peregrinación: los modos 39.º a 41.º de fallo de licencia, TODOS con la misma causa raíz —el FRAMEWORK VENDORIZADO— y por primera vez una TASA DE ERROR DEL BADGE medida en ambas direcciones)
+
+**El resultado más importante que esta pasada aporta a la flota, y es un número, no una anécdota:**
+
+> **De 10 repos del plano a los que la API de GitHub atribuye una licencia, TRES la tienen mal: 30%
+> de falsos positivos. De 5 repos a los que la API atribuye NINGUNA licencia, los 5 están
+> correctos: 0% de falsos negativos.**
+>
+> **El error del badge en este plano es UNIDIRECCIONAL: inventa concesiones, nunca las oculta.**
+> Y las tres equivocaciones tienen **una sola causa raíz: el badge está leyendo la licencia del
+> FRAMEWORK PHP VENDORIZADO dentro del repo, no una concesión del autor.**
+
+Medido clonando los 15 repos en superficial, uno por directorio aislado, y **leyendo los ficheros de
+licencia** con el matcher corregido heredado de retail (`^(licen[cs]e|copying|unlicense|notice)[^/]*$`,
+tolerante a prefijo y sufijo, `-maxdepth 2`). **Ninguna conclusión de esta sección sale de la API.**
+
+### Modo 39.º — EL BADGE INFORMA DE LA LICENCIA DEL FRAMEWORK VENDORIZADO (y el autor no concede nada)
+
+| Repo | Badge de GitHub | Lo que dice el fichero | Veredicto |
+|---|---|---|---|
+| [bgyuds72/haji-umroh](https://github.com/bgyuds72/haji-umroh) | **MIT** | Único fichero de licencia: `license.txt`, 1.114 B, hash `63ba77c896d8` — «The MIT License (MIT) / **Copyright (c) 2014 - 2017, British Columbia Institute of Technology**». Árbol con `system/` + `application/` y `CI_VERSION = '3.1.3'` | **FALSO POSITIVO. Es la licencia de CodeIgniter 3.1.3. El autor no ha concedido NADA. No se puede forkear.** |
+| [AbdullahAflahaAslam/SISHU](https://github.com/AbdullahAflahaAslam/SISHU) | **MIT** | `license.txt`, 1.114 B, hash **`63ba77c896d8` — IDÉNTICO al anterior**. Mismo titular BCIT. `CI_VERSION = '3.1.4'` | **FALSO POSITIVO, misma causa.** |
+
+**★ LA FIRMA QUE LO DELATA, Y ES UN INSTRUMENTO REUTILIZABLE: el hash del fichero de licencia es
+IDÉNTICO en dos repos de autores distintos y sin relación.** La pasada 36 de enterprise explicó que en
+MIT lo único variable es la línea de copyright, luego **dos MIT con el mismo hash NO son dos autores
+que eligieron MIT: son el mismo fichero copiado — la firma de un framework vendorizado.**
+**REGLA: hash de licencia repetido entre repos no relacionados ⇒ sospechar vendorizado y buscar al
+titular.**
+
+### Modo 40.º — EL MISMO FALLO EN OTRA FAMILIA DE LICENCIA: el BSD de Yii
+
+| Repo | Badge de GitHub | Lo que dice el fichero | Veredicto |
+|---|---|---|---|
+| [ridhoafnidev/Haji-dan-Umrah](https://github.com/ridhoafnidev/Haji-dan-Umrah) | **BSD-3-Clause** | `LICENSE.md`, 1.524 B: «**Copyright © 2008 by Yii Software LLC** (http://www.yiisoft.com) / All rights reserved.» …«Neither the name of **Yii Software LLC**…» | **FALSO POSITIVO. Es la licencia BSD-3 del framework Yii.** |
+
+**Por qué se registra como modo aparte y no como una repetición del 39:** demuestra que el fallo **no
+es específico de CodeIgniter ni de MIT**. Es una propiedad de **cualquier repo que vendorice un
+framework que trae su propia licencia en la raíz**, y afecta a **familias de licencia distintas**. Con
+dos frameworks (CodeIgniter, Yii) y dos familias (MIT, BSD-3) en una sola pasada, **es un patrón, no
+un caso.**
+
+**⚠️ CONSECUENCIA PARA TODA LA FLOTA, Y ES GRANDE:** el software vertical de industria de mercado
+emergente **es** el largo plazo PHP — Laravel, CodeIgniter, Yii. Es exactamente el material que este
+KB cataloga en salud, educación, retail y travel. **Un barrido de licencias que acepte el badge
+sobre ese corpus producirá un porcentaje de dos cifras de concesiones inexistentes.**
+
+**EL DISCRIMINADOR ES EL TITULAR DEL COPYRIGHT, NO LA FAMILIA DE LICENCIA.** «British Columbia
+Institute of Technology» y «Yii Software LLC» no son el autor del repo. **Añadir al procedimiento:
+tras identificar la familia, extraer la línea de copyright y preguntarse si el titular es quien
+publica el repo. Si no lo es, el repo no tiene concesión.**
+
+### Modo 41.º — DOS LICENCIAS DE TITULARES DISTINTOS AL MISMO NIVEL, y el badge acierta mientras el barrido por fichero puede errar
+
+| Repo | Badge | Ficheros de licencia hallados | Veredicto |
+|---|---|---|---|
+| [adhanchan/simuh](https://github.com/adhanchan/simuh) | **Apache-2.0** | **`LICENSE`** 11.357 B hash `c71d239df917` (**Apache-2.0 canónico**, sin línea de copyright) **Y ADEMÁS** `license.txt` 1.114 B (MIT de **BCIT/CodeIgniter 3.1.11**) **Y** `user_guide/license.html` 35.112 B (el mismo MIT de BCIT) | **BADGE CORRECTO.** El proyecto es Apache-2.0; los otros dos son del framework. |
+
+**Es el inverso exacto de los modos 39 y 40, y por eso cierra el trío:** aquí **la API acierta y es el
+lector de ficheros el que puede equivocarse**, porque encuentra **tres** ficheros de licencia y dos
+son ajenos. Un barrido que tome «el primero que casa» o «el de nombre `license.txt`» concluiría MIT
+sobre un proyecto Apache-2.0.
+
+**REGLA COMBINADA QUE SALE DE LOS TRES MODOS:** ni el badge ni el primer fichero de licencia bastan.
+**El procedimiento correcto es: (1) recoger TODOS los ficheros de licencia hasta `-maxdepth 2`;
+(2) para cada uno, extraer familia Y TITULAR; (3) descartar los titulares que son frameworks o
+terceros; (4) si no queda ninguno, EL REPO NO TIENE LICENCIA, diga lo que diga el badge.**
+(Formalizado como Patrón 51 en `compose/patterns.md`.)
+
+### Calibración de hashes, acumulada en este KB
+
+- **`c71d239df917`** (Apache-2.0 canónico, 11.357 B): **32.ª coincidencia** registrada en este KB,
+  rederivada esta pasada en **dos** repos del plano (`KOSASIH/Hajj-Umrah-Zone`, `adhanchan/simuh`).
+- **`63ba77c896d8`** (MIT de BCIT/CodeIgniter, 1.114 B): **nueva entrada en el catálogo de hashes, y
+  es una ENTRADA DE ALERTA, no de confianza.** Dos apariciones, ambas falsos positivos.
+- **MIT con concesión real del autor, cuatro tamaños distintos y cuatro hashes distintos:** 1.072 B
+  `89b584fe825a` (smart-hajj, «Rizki Kur…»), 1.079 B `a0f4ffb988f5` (Manasik), 1.066 B `c9f049437297`
+  (crowd-management), 1.063 B `d85accccdb48` (nusuk-business-os), 1.058 B `8dcc3bf4aa08` (Hajj-Guide).
+  **Confirma por quinta vez la regla explicada en enterprise 36: en MIT el tamaño es función de la
+  longitud del nombre del titular.** Nótese que **1.072 B ya había aparecido en la flota con OTRO
+  hash**: el tamaño no discrimina, **hash o nada**.
+
+### Repos de plataforma del plano, medidos y sin licencia
+
+| Repo | Licencia (leída) | Ficheros | Último commit |
+|---|---|---|---|
+| [Algy-setiawan/Sistem-Informasi-Haji-dan-Umroh-Panmas-Travel](https://github.com/Algy-setiawan/Sistem-Informasi-Haji-dan-Umroh-Panmas-Travel) | **NINGUNA** | 1.842 | 2022-12-23 |
+| [RaselEmran/Hajj-Travel-Management-laravel](https://github.com/RaselEmran/Hajj-Travel-Management-laravel) | **NINGUNA** | 1.054 | **2019-10-12** |
+| [jivimuz/Haji-Umrah-Management-System](https://github.com/jivimuz/Haji-Umrah-Management-System) | **NINGUNA** | 277 | 2024-12-22 |
+| [tawafmesar/UmrahEasier](https://github.com/tawafmesar/UmrahEasier) | **NINGUNA** | 155 | 2024-08-01 |
+| [rafiudd/hajiku-api](https://github.com/rafiudd/hajiku-api) | **NINGUNA** | 21 | 2020-03-07 |
+| [JSOS-SA/jedco-smart-ops](https://github.com/JSOS-SA/jedco-smart-ops) | **NINGUNA** | 5 | 2026-08-22 |
+
+**Los seis fueron verificados leyendo el árbol, y los seis confirman el badge: `find -maxdepth 2` no
+encuentra ningún fichero de licencia. 5 de ellos son los que sostienen el 0% de falsos negativos.**
+Son **miles de ficheros de código del plano que no se pueden usar** — `RaselEmran` tiene 1.054
+ficheros y lleva **7 años** sin un commit.
+
+### ⚠️ Límite de instrumento nuevo y serio, declarado para la flota
+
+**`gh api repos/{owner}/{repo}` y `gh api repos/{owner}/{repo}/contents` devuelven HTTP 403 para todo
+repositorio NO adjunto a la sesión.** Sólo funcionan los endpoints de **búsqueda**
+(`search/repositories`) y **git** (`ls-remote`, `clone`). Mi primer barrido de licencias dio
+«`<none-in-root>`» para los 13 repos —**incluidos los que sí tienen `LICENSE`**— y ese resultado
+uniforme era el 403, no un hallazgo. **Un falso «ningún repo tiene licencia» es exactamente el tipo
+de dato que se habría publicado como descubrimiento.** La vía que sí funciona, y que además es más
+estricta porque lee el fichero: **`git clone --depth 1` en un directorio aislado por repo.**
+**REGLA: un resultado NEGATIVO IDÉNTICO en el 100% de los casos es una avería del instrumento, no un
+hallazgo. Comprobarlo contra un caso que se sepa positivo antes de escribir nada.**
+
+---
 
 ## 2026-12-03 — trigesimoséptima pasada (plano del teleférico: los modos 37.º y 38.º de fallo de licencia, medidos por primera vez en sus DOS extremos, y el ruido de número de norma desnudo)
 

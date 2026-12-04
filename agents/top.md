@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -3283,3 +3283,82 @@ retail dejó escrita; **un `null` o un 422 del endpoint no es un certificado de 
   tolerante a sufijos: NINGUNA). Planificador offline de cable colgante con salida de flecha,
   tensión, longitud, holgura y coeficiente de seguridad. **Todos los derechos reservados: no se puede
   usar.**
+
+---
+
+## 2026-12-04 (pasada 38) — el plano del cupo de peregrinación asignado por el Estado (Hajj / Umrah)
+
+> **Frontera declarada antes de empezar, porque este KB ya tocó algo contiguo:** la pasada 35 cubrió
+> **el viajero FALLECIDO** (traslado y repatriación de restos) y el censo de esta pasada midió
+> `repatriation` con 16 apariciones previas. **Este plano NO es ése.** Aquí el sujeto está vivo y el
+> artefacto es **un permiso administrativo de un Estado extranjero con oferta de suma fija**. Cero
+> solape de vocabulario operativo, comprobado: `Hajj` 0 apariciones fuera de las secciones de
+> nominación, `Umrah` **0**, `Nusuk` **0**, `SISKOHAT` **0**, `Arafat` **0**, `ihram` **0**,
+> `mutawwif` **0** en todo el KB.
+>
+> ⚠️ **TRAMPA DE HOMÓNIMO DE MI PROPIO CENSO, Y LA CAZÉ:** el término `Mina` (el valle donde se
+> acampa) daba **45 apariciones** en el censo previo. **Las 45 son morfología española**
+> (*determina*, *mínima*, *examina*…), ni una es el plano. El término sí pertenece al plano —aparece
+> como columna `Camp Mina` en el dataset de `tdenof/nusuk-packages`—, pero **un censo que lo hubiera
+> contado habría declarado cubierto un plano que estaba en cero.**
+
+### El hallazgo que cambia la forma de este plano frente a los cinco anteriores de travel
+
+**Este plano NO está vacío. Es el primero en varias pasadas con suministro ABUNDANTE de código — y
+con el peor estado de licenciamiento medido hasta ahora.** Censo de GitHub: `hajj` **3.483** repos,
+`umrah` **2.466**, `manasik` **194**, `pilgrimage management` **84**, `tabung haji` **30**.
+
+Pero el suministro tiene una forma muy concreta, y medirla es lo que lo hace utilizable: **largo
+plazo de aplicaciones de agencia en Laravel/CodeIgniter, de 0 a 6 estrellas, mayoritariamente sin
+licencia.** **El máximo de estrellas de TODO el plano es 6.** No hay un solo proyecto con tracción.
+
+**La inversión respecto a los planos de cumplimiento de la flota, que es la lección vendible:** en
+Pilar Dos (enterprise 36) el código era escaso y las licencias limpias, porque quien construía era un
+**regulador con política de código abierto**. Aquí el código es abundante y las licencias un
+desastre, porque quien construye es una **agencia de viajes pequeña de mercado emergente**, que
+publica su trabajo en GitHub sin pensar en la licencia. **La calidad del licenciamiento es función de
+QUIÉN construye, no de cuánto se construye.**
+
+### Agentes y sistemas del plano — 6 filas, y son 6 porque hay 6 utilizables
+
+**Criterio de inclusión, estricto:** existencia re-resuelta con `git ls-remote` el 2026-12-04,
+**licencia LEÍDA DEL FICHERO** (no del badge de GitHub, que en este plano miente el 30% de las
+veces — ver `repos/trending.md`), **y contenido verificado en el árbol de ficheros**, no en el README.
+
+| Agente / sistema | Repo | Licencia (leída) | Qué es, verificado en el árbol | ★ |
+|---|---|---|---|---|
+| smart-hajj | [imrdwi/smart-hajj](https://github.com/imrdwi/smart-hajj) | **MIT** (`LICENSE` 1.072 B, `Copyright (c) 2026 Rizki Kur…` — **concesión del autor**) | **La mejor base permisiva del plano.** Laravel, 395 ficheros, CI en `.github/workflows/tests.yml`. Migraciones verificadas: `pilgrims`, `agencies`, `flight_groups`, `groups`, `schedules`, `meals`, `prayers`, `devices`, **`location_reports`**. Controladores `PilgrimController`, `FlightGroupController`, `Api/V1/PilgrimAppController`. Trae `passkeys` y 2FA. | 0 |
+| Manasik | [AbdulrahmanAlkhathlan/Manasik](https://github.com/AbdulrahmanAlkhathlan/Manasik) | **MIT** (`LICENSE` 1.079 B, `Copyright (c) 2025 Abdulrahma…`) | App real de ritual, 52 ficheros: `Backend/main.py` (Python) + `Frontend/App.jsx` (React), despliegue Firebase con dos workflows. Autoría saudí. | 1 |
+| MM-CrowdNet | [shabnam-tech/crowd-management](https://github.com/shabnam-tech/crowd-management) | **MIT** (`LICENSE` 1.066 B, `Copyright (c) 2025 Shab…`) | **El único equivalente abierto de la capa de IA del plano.** Pipeline multimodal de riesgo de multitud, 19 ficheros: `extract_frames.py`, `extract_features.py`, `evaluate_model.py`. ⚠️ **Entrenado en parte con datos de Reddit** (`extract_reddit.py`, `clean_reddit_data.py`) y el README menciona HAJJ sólo 2 veces: **prototipo, no producto.** | 1 |
+| Hajj-Guide | [Why4real/Hajj-Guide](https://github.com/Why4real/Hajj-Guide) | **MIT** (`LICENSE` 1.058 B, `Copyright (c) 2025 Y…`) | Gestión básica de Hajj, versión OOP. **3 ficheros**: es un ejercicio, se incluye por ser concesión limpia del autor y por su variante con GUI. | 1 |
+| simuh | [adhanchan/simuh](https://github.com/adhanchan/simuh) | **Apache-2.0** (`LICENSE` 11.357 B, hash `c71d239df917` — **canónico**) ⚠️ **pero ver abajo** | Sistema de información de Umroh y Haji en **CodeIgniter 3.1.11**. 10.918 ficheros (casi todos framework). Último commit **2020-09-16: 6 años sin tocar.** ⚠️ Lleva **además** `license.txt` con el **MIT de CodeIgniter/BCIT**: el fichero que un barrido ingenuo elegiría es el del framework, no el del proyecto. | 0 |
+| nusuk-business-os | [wayzid/nusuk-business-os](https://github.com/wayzid/nusuk-business-os) | **MIT** (`LICENSE` 1.063 B, `Copyright (c) 2026 wayzid`) | ⚠️ **SE INCLUYE CON SU DESMENTIDO MEDIDO.** Se describe como «Agentic OS for Umrah agencies with passport vision». El árbol tiene **5 ficheros: `README.md`, `LICENSE`, `booking.html`, `.gitignore` y `NusukPay/README.md`.** **No hay agente, no hay visión de pasaporte: es una landing.** Se publica como calibración de cuánto exagera la descripción en este plano. | 1 |
+
+### El dataset del plano, que no es un agente pero es el artefacto más valioso que encontré
+
+[`tdenof/nusuk-packages`](https://github.com/tdenof/nusuk-packages) — **el único artefacto legible por
+máquina de todo el plano**, y **NO TIENE NINGÚN FICHERO DE LICENCIA** (`find -maxdepth 2`: ninguno).
+
+Verificado abriendo los ficheros, no el README: **404 filas**, `packages.json` **2.785.185 B** y
+`packages.csv` **98.636 B**, con cabeceras en francés y datos reales de la temporada 2024:
+`Fournisseur, Code, Prix, Durée, Début, Fin, Catégorie, Zone, Camp Mina, lien Nusuk`. Primera fila:
+`Al Bait Guests for Pilgrims Services, Al Bait Gustes Z1000, 15950.07, 27, 2024-05-28, 2024-06-24,
+Standard, Zone D, AlMuaisim Camp, https://hajj.nusuk.sa/sp/package/summary/…`.
+
+**Por qué importa:** contiene **precio, zona, campamento de Mina y enlace directo al paquete oficial**
+— es decir, la estructura de oferta del emisor en forma tabular, que no se publica en ningún otro
+sitio. **Pero sin licencia: todos los derechos reservados. Se usa como REFERENCIA de modelo de datos
+—qué campos tiene un paquete de Hajj— y NO se redistribuye ni se empotra.**
+
+### Lo que este plano NO tiene, medido y dicho
+
+- **No existe implementación abierta del reparto de cupo.** `siskohat` **4** repos en todo GitHub,
+  `hajj quota` **1**, `haji kuota` **1**. El artefacto computable del plano (la fórmula proporcional
+  indonesia de la Ley 14/2025 sobre el padrón SISKOHAT) **no tiene código abierto.**
+- **No existe agente conversacional de peregrinación con tracción.** Lo que aparece son apps de
+  agencia y guías rituales.
+- **`KOSASIH/Hajj-Umrah-Zone`** (Apache-2.0 canónico, 3★) **se excluyó de la tabla tras leer el
+  árbol: sus 16 ficheros son `.github/workflows`, plantillas de issue, `CODE_OF_CONDUCT.md`, `LICENSE`
+  y `README.md`. CERO ficheros de código.** Es un andamio con licencia. **Es el aviso de por qué la
+  verificación de contenido tiene que ser independiente de la de licencia: habría pasado los dos
+  filtros clásicos (vivo + permisivo) estando vacío.**
