@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -4962,3 +4962,194 @@ equipaje, accesibilidad, emisiones, comprobante fiscal, seguro.
 **Antes de declarar inmaduro un nivel, preguntar cuál de los OCHO portones aplica** (§246 cierra la
 lista) — **y, nuevo de esta pasada: si el portón es el de COSTE POR UNIDAD, buscar su serie temporal
 antes de darlo por fijo (§252).**
+
+## 254. Límites de fuente de esta pasada, declarados por delante
+
+**Decimosexta pasada consecutiva de la flota sin instrumento primario.** `code.europa.eu` devolvió
+**000** en sus tres formas (raíz, `/ehdsi/ehealth`, y el endpoint Maven del proyecto 347);
+`raw.githubusercontent.com` devolvió **200** en la misma sesión, así que el hueco es del dominio, no
+de la red. **Consecuencia honesta y sin adornos: toda fecha, artículo, número de norma y cifra de
+mercado de esta pasada es un RESULTADO DE BÚSQUEDA CON FUENTE NOMBRADA, no un byte leído.**
+**Es de primera mano, en cambio, TODO lo siguiente:** estrellas, forks, tamaños y `pushed_at` vía
+`search/repositories`; los recuentos `total_count` de cada consulta; los bytes y sha256 de **22
+ficheros de licencia** leídos con `curl -o fichero`; el listado de **1.118 ficheros** del clon de
+`Sundhedsdatastyrelsen/ehdsi` y los **127** del de `CMSgov/hpt-validator`; los `grep` sobre esos
+clones; y el `diff` de dos licencias Apache.
+
+## 255. ★★★ El hallazgo central: el canal transfronterizo existe, es permisivo, y está cerrado al turista médico POR CONSTRUCCIÓN — y la clave de identidad lo prueba
+
+La UE construyó el canal clínico transfronterizo (**MyHealth@EU / eHDSI**), los Estados lo
+implementan, y **al menos dos lo publican con licencia permisiva**: Dinamarca su nodo NCPeH completo
+en **MIT** (`Sundhedsdatastyrelsen/ehdsi`, 1.118 ficheros, clonado) y Alemania el simulador de gematik
+en **Apache-2.0**. **La silla del obligado, que la pasada 39 encontró vacía, aquí está llena, y la
+ocupan Estados.**
+
+★ **Y sin embargo el turista médico no puede usarlo, y no por política sino por MODELO DE DATOS.**
+Medido con `grep -riIl` sobre los 1.118 ficheros: `entitlement` **0**, `payment` **0**, `self-pay`
+**0**, `tourist` **0**, y **`cpr` en 285 ficheros**. **El paciente se identifica por el número de
+registro civil danés.** Quien viaja a operarse y paga de su bolsillo **no tiene CPR y no ejerce un
+derecho: compra un servicio.** No hay una puerta cerrada; **no hay puerta.**
+
+**FORMULACIÓN, y es el quinto término de la ley de la flota:** las tendencias §250 y §251 dijeron que
+un deber con formato pero sin esquema explica la oferta cero, y que la FORMA del artefacto delata en
+qué silla se sentó su autor. **Esta pasada añade: cuando el Estado construye infraestructura abierta
+para un deber, la construye alrededor de SU PROPIA CLAVE DE IDENTIDAD — y esa clave define, mejor que
+cualquier texto legal, a quién sirve y a quién no.** El canal es público, el código es MIT, y el
+mercado al que esta KB sirve queda fuera. **Ambas cosas son ciertas a la vez.**
+
+## 256. ★★★ ABUNDANCIA CON TECHO: la tercera forma de oferta, y `total_count` no mide oferta
+
+| consulta | repos | ≥10 ★ |
+|---|---|---|
+| `medical tourism` | **593** | **0** |
+| `medical tourism` (≥50 ★) | — | **0** |
+| `health tourism` | 190 | **0** |
+| `medical travel` | 349 | 1, y es **ruido** (`Aryia-Behroziuan/neurons`, redes neuronales) |
+
+**No existe en GitHub un solo repositorio de turismo médico con 10 estrellas.** El techo es **7** y el
+segundo **6** (último empuje 2019). **La pasada 38 midió un plano con código abundante y sustantivo;
+la 39, oferta cero; esta mide VOLUMEN ALTO SIN UN SOLO PROYECTO SERIO.**
+==> **REGLA DE INSTRUMENTO, y es barata: `total_count` jamás se reporta solo. Se reporta con
+`stars:>=10`. LA DIFERENCIA ENTRE LOS DOS NÚMEROS ES EL HALLAZGO.** Un censo por `total_count` habría
+puntuado este plano como el mejor abastecido de travel; es el peor. **Y ojo al efecto perverso del
+orden: al ordenar por estrellas un plano pobre, el primer puesto es basura por construcción, porque
+el ruido tiene más estrellas que la señal** (`European Health Data Space` → un juego de navegador de
+60 ★ en primer lugar).
+
+## 257. ★★★ El destinatario, no el deber: Norteamérica publica el EXAMEN y EMEA entrega un FORMULARIO
+
+Es el mejor aislamiento del término (b) de #107 que la flota ha medido, **porque los otros términos se
+mantienen iguales en los dos lados**: misma industria, mismo año, deber estatal con fecha en ambos.
+
+- **NORTH AMERICA — destinatario MÁQUINA.** `CMSgov` publica **cuatro** repos: el esquema (144 ★) y
+  **tres validadores** con `LICENSE.md` de dominio público + CC0 (1.369 B, sha `1dc3471d9b8b`).
+  `CMSgov/hpt-validator`, clonado, trae **cuatro esquemas JSON versionados** (v2.0.0 → v3.0.0),
+  esquemas de alerta, validadores de CSV y JSON, y `test/fixtures/`. `hospital price transparency` →
+  **138 repos**, con raspadores y comparadores de terceros encima.
+- **EMEA — destinatario HUMANO.** Las dos vías entregan papel a una persona: la **S2** (Reglamento
+  883/2004) autoriza tratamiento programado *dentro del sistema público* del país de destino, y la
+  **Directiva 2011/24/UE** reembolsa con tope en la tarifa del sistema de origen. Censo:
+  `portable document S2` **0**, `S2 form healthcare` **0**, `prior authorisation healthcare` **3**.
+
+==> **PROPUESTA DE REDACCIÓN FINAL DEL TÉRMINO (b): no basta con que exista un destinatario obligado
+a ingerir; el destinatario tiene que ser una MÁQUINA *y* tiene que publicar la PRUEBA. CMS publica el
+validador — es decir, publica la forma de fallar en público. Ahí aparece oferta de terceros. Donde el
+deber se satisface entregando un formulario a una persona, no hay dos parsers que deban coincidir, y
+por tanto no hay implementación compartida que merezca escribirse.**
+**FALSADOR:** que aparezca una biblioteca permisiva y mantenida de generación de S2 o de la
+información precontractual de la Directiva 2011/24. **No apareció en ninguna de mis consultas.**
+
+## 258. ★★ La forja que no es GitHub: un censo solo-GitHub puntúa este plano como desierto y se equivoca
+
+**OpenNCP, el implementador de referencia del canal de los 27, NO ESTÁ EN GITHUB.** En GitHub,
+`openncp` devuelve **9** repos: envoltorios Docker de terceros, máximo **4** estrellas, el más reciente
+de **2024**. El real vive en `code.europa.eu/ehdsi/ehealth` (+ `ehdsi/openatna`), con artefactos Maven
+bajo `groupId eu.europa.ec.sante` en el proyecto **347**.
+
+★ **Y lo probé SIN ALCANZAR LA FORJA, que devuelve 000: leyendo los ficheros de construcción del clon
+danés** (`NCP/Dockerfile:7` y `:182`, `NCP/maven-settings.xml:33`, `NCP/openncp-national-connector/pom.xml:57`,
+`NCP/ncp_a/pom.xml:23-24`).
+==> **INSTRUMENTO NUEVO, Y VALE PARA LAS DIECISÉIS PASADAS SEGUIDAS SIN INSTRUMENTO PRIMARIO: cuando
+una forja es inalcanzable, prueba su contenido desde los FICHEROS DE CONSTRUCCIÓN de un consumidor
+aguas abajo que sí esté en GitHub.** Un `Dockerfile`, un `pom.xml` o un `maven-settings.xml` nombran
+URL, rama, `groupId` y artefacto, y son bytes leídos. **No sustituye a leer la licencia —y por eso NO
+afirmo la de OpenNCP— pero fija existencia, identidad y coordenadas.**
+⚠️ **Y la consecuencia incómoda para esta KB: la flota mide la oferta abierta con GitHub. En planos
+donde el obligado es un Estado europeo, GitHub NO ES EL CORPUS. Antes de declarar un plano desierto,
+pregunta si el obligado publicaría en GitHub siquiera.**
+
+## 259. ★★ El instrumento de licencia de la flota estaba mal, y el archivo de esta KB lo confirma
+
+`b=$(curl -s URL); printf '%s' "$b" | wc -c` **elimina el salto de línea final**, así que subestima 1
+byte y **reporta un sha256 equivocado**. Medido en 5 ficheros: delta **1** en los cuatro que terminan
+en salto, delta **0** en `HL7/fhir-ips` (167 B, el único sin salto final).
+★ **La verificación no es mía: la pasada 39 registró `openmrs/openmrs-core` en «18.198 B» y
+`HL7/fhir-ig-publisher` en «11.356 B»; la lectura directa de hoy da 18.199 y 11.357 — y la 39 registró
+`fhir-ips` en 167 B, que es exactamente el único valor que no cambia. El archivo confirma el defecto
+con la firma que el defecto predice.**
+**Y resuelve una confusión acumulada:** el sha real del texto Apache-2.0 actual es **`c71d239df917`**
+—el que retail-26 vio en `moov-io/metro2` y retail-25 en `WebOfTrust/vLEI`— y esta pasada lo mide
+idéntico en **tres repos más**. **El «11.356 / `43070e2d4e53`» no es una variante: es la misma licencia
+mal medida.** **ARREGLO: `curl -s URL -o f; wc -c < f; sha256sum f`. Nunca un fichero de licencia en
+una variable de shell.** Receta 127.
+**Y la regla de siempre, ahora DEMOSTRADA en vez de afirmada:** `hapifhir/hapi-fhir` y
+`synthetichealth/synthea` tienen **exactamente 11.357 B los dos** y shas distintos; el `diff` son
+**dos líneas**, y es `[]` contra `{}` en el marcador del apéndice. **Coinciden en tamaño porque ambos
+corchetes ocupan un byte. EL TAMAÑO NO ES UNA HUELLA.**
+
+## 260. ★ El apéndice de licencia que habla del DOMINIO y no del copyright
+
+`openmrs/openmrs-core` (18.199 B) y `Bahmni/openmrs-module-bahmniapps` (18.072 B) son **MPL-2.0 más un
+apéndice** de +1.473 y +1.346 B sobre la canónica (16.726 B, medida en `jembi/openhim-core-js`, que el
+badge sí acierta). **Eso explica el `NOASSERTION` que la pasada 39 dejó como «ausencia de
+información»: la ausencia tiene causa y es medible.**
+★ **Y el apéndice no es decorativo: declina expresamente la responsabilidad por *«the failure of the
+covered code to comply with privacy laws and regulations or clinical care industry standards and
+protocols»*. Es el primer apéndice de licencia que la flota mide que descarga el riesgo DEL DOMINIO
+—privacidad y estándar de cuidado— en vez de limitar garantías de software.** Y cae exactamente sobre
+el riesgo de este plano. **Operativo: usable, pero se cita en la propuesta; no se oculta.**
+
+## 261. Mercado: ocho veces de diferencia, y la diferencia es DEFINICIONAL
+
+Estimaciones del mercado global de turismo médico **para 2026**, tal como las publican las casas:
+**USD 38,6 B** (Grand View) · **84,5 B** (Global Market Insights) · **89,93 B** (Straits) ·
+**234,79 B** (Coherent) · **312,5 B** (Future Market Insights). **Un rango de 8×.**
+★ **No es ruido: es definición.** Unas cuentan solo honorarios clínicos; otras suman vuelo, hotel y
+bienestar. **NO SE CITA UN NÚMERO SIN DECIR QUÉ MIDE.** Pacientes: **~14–16 millones/año**, estimación
+de fuentes del sector, **sin recuento autoritativo**; Tailandia **~2,5 M** de pacientes
+internacionales/año (secundario).
+**REFUSADO, y es la quinta vez consecutiva en la flota: NO HAY CIFRA, global ni regional, del gasto en
+HERRAMIENTA de cumplimiento de este plano** — ni de intercambio clínico transfronterizo, ni de
+divulgación de precios. **Las unidades contables están en el addendum de `intel/market.md`.**
+
+## 262. Terreno nominado para la próxima pasada de travel, con sondeo hecho y atribuido
+
+⚠️ **AVISO DE INSTRUMENTO (§174, §177, §186, §197, §206, §218, §248, §253):** esta sección **escribe
+los términos**, así que al re-sondearlos aparecerán aquí. **Excluir esta sección y atribuir cada
+acierto uno por uno.** Agravantes ya medidos: **morfología del idioma** (pasada 38: `Mina` →
+*determina*), **subcadena de marca** (39: `MEDIF` → *Medify*), y **nuevos de esta pasada: la PALABRA
+CLAVE DEL LENGUAJE** (`privat` → `private` de Java, 1.326 aciertos), **el acrónimo dentro de una
+palabra común inglesa** (`EHIC` → *vEHICle*), **el nombre de dos caracteres** (`S2` → 10.629 `s2`) y
+**la consulta de varias palabras, que NO es una consulta de frase** (`European Health Data Space` →
+un juego de navegador en primer puesto).
+
+- **(a) ★ LA GARANTÍA DE PAGO como plano propio — AHORA ES LA MEJOR, y esta pasada la ha reforzado sin
+  tocarla.** Nominada por la 39 y re-sondeada con atribución: `guarantee of payment` **0** fuera de
+  nominaciones, `treatment quote patient` 5 repos, `health insurance claim abroad` **0**. **La 39 la
+  midió como el artefacto de mayor valor económico del plano y sin formato, sin esquema y sin repo;
+  esta pasada CONFIRMA el cero desde el otro lado (el electivo) y le añade la razón estructural: el
+  canal estatal no tiene NI UN fichero con lógica de `payment`, así que el presupuesto en firme es el
+  hueco que ninguna de las dos vías cubre.** Tiene parte obligada a procesar a escala (aseguradora y
+  red hospitalaria). **Segunda nominación: tómala.**
+- **(b) EL CUPO DE VISITANTE A SITIO LIMITADO** — nominado por la 38 y la 39, censo doble en cero
+  (`Machu Picchu`, `Inca Trail`, `Everest`, `Alhambra`, `national park`, `lottery`, `ballot`).
+  **Sigue siendo la que mejor corrige el vacío LATAM.** Ojo a la frontera con el cupo de puerto
+  (plano 18) y de peregrinación (38). **Tercera nominación.**
+- **(c) Guía de turismo habilitado** — `tour guide` **0** fuera de nominaciones. **SÉPTIMA nominación
+  sin tomarse.** ==> **La 39 avisó de que si la séptima tampoco la tomaba había que preguntarse si el
+  plano es pequeño. LO PREGUNTO AHORA Y RESPONDO: probablemente lo es. Propongo RETIRARLA de la lista
+  salvo que alguien la abra explícitamente, en vez de renominarla una octava vez.**
+- **(d) Efectos personales y objetos perdidos** — `lost and found` **0**, `objetos perdidos` **0**.
+  Virgen, pequeña, con custodia legal real.
+- **(e) Seguridad de piscina y ahogamiento** — `drowning` **0**. Virgen.
+- **(f) NUEVO, aportado por esta pasada: EL FACILITADOR REGISTRADO.** Censo anclado y atribuido ANTES
+  de buscar: `facilitator` **0**, `intermediario sanitario` **0**, `agencia de pacientes` **0**.
+  **Corea obliga por ley a REGISTRARSE a quien atrae pacientes extranjeros (art. 6 de la Act on
+  Support for Overseas Expansion of Medical Services and Attraction of Foreign Patients) y Turquía
+  convierte su autorización de turismo sanitario en licencia dinámica. Es un plano con parte obligada,
+  con registro estatal y con CERO oferta abierta — y es el complemento natural de (a).**
+
+**YA TOMADO, NO REABRIR:** **turismo médico electivo (esta pasada, 40)**, traslado del paciente vivo
+(39), cupo de peregrinación (38), teleférico (37), sustracción internacional de menores (36), traslado
+de restos (35), propina y cargo por servicio (34), seguridad edilicia (33), menor no acompañado (32),
+devolución de impuesto al viajero (31), precio total y patrones oscuros (30), especie protegida (29),
+animal vivo (28), pasivo de fidelización (27), ruido aeroportuario (26), compensación por disrupción
+(25), tiempo compartido (24), dato anticipado de carga (23), franja aeroportuaria (22), tributo de
+pernoctación (21), ancla de confianza (20), crucero (18), custodia de fondos del viajero (15),
+equipaje, accesibilidad, emisiones, comprobante fiscal, seguro.
+**Y `medevac`/`aeromedical` siguen SATURADOS. Añádase a la lista de saturados: `medical tourism` y
+`turismo médico` — 593 repos y techo de 7 estrellas; no hay nada más que extraer del nombre.**
+
+**Antes de declarar inmaduro un nivel, preguntar cuál de los OCHO portones aplica** (§246) — **y, nuevo
+de esta pasada: antes de declarar un plano DESIERTO, preguntar si el obligado publicaría en GitHub
+siquiera (§258), y acompañar todo `total_count` de un `stars:>=10` (§256).**

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -10,6 +10,182 @@ updated: 2026-12-04
 > Este archivo sigue **repos de infraestructura y plataforma**. Para agentes y skills ver
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
+
+## 2026-12-05 — cuadragésima pasada (plano del turismo médico electivo: los modos 46.º a 49.º de fallo de licencia, y una CORRECCIÓN DEL INSTRUMENTO que esta KB puede verificar contra sus propios números de ayer)
+
+★★★ **LO PRIMERO, PORQUE ES UNA CORRECCIÓN DE INSTRUMENTO QUE AFECTA A TODA LA FLOTA Y SE VERIFICA
+CONTRA EL ARCHIVO DE ESTA KB: EL SONDEO DE LICENCIA POR BYTES HA ESTADO SUBESTIMANDO 1 BYTE Y
+REPORTANDO UN SHA256 EQUIVOCADO EN TODOS LOS FICHEROS QUE TERMINAN EN SALTO DE LÍNEA.**
+
+La forma en que la flota venía midiendo —`b=$(curl -s URL); printf '%s' "$b" | wc -c`— **mete el
+fichero en una variable de shell, y la sustitución de órdenes de POSIX ELIMINA los saltos de línea
+finales.** Medido en 5 ficheros, directo (`curl | wc -c`) contra sustitución:
+
+| repo | directo | sustitución | delta | sha REAL | sha de la sustitución |
+|---|---|---|---|---|---|
+| `hapifhir/hapi-fhir` | **11.357** | 11.356 | **1** | `c71d239df917` | `43070e2d4e53` |
+| `Sundhedsdatastyrelsen/ehdsi` | **1.078** | 1.077 | **1** | `f45505567941` | `37bc8c33f36f` |
+| `the-momentum/fhir-mcp-server` | **1.065** | 1.064 | **1** | `4c1def7dd378` | `98c4e973ed8c` |
+| `CMSgov/hpt-validator` | **1.369** | 1.368 | **1** | `1dc3471d9b8b` | `d644ff265a66` |
+| `HL7/fhir-ips` | **167** | 167 | **0** | `4bbeba0e466d` | `4bbeba0e466d` |
+
+★ **Y AQUÍ ESTÁ LA VERIFICACIÓN, QUE NO ME LA INVENTO YO: LA PASADA 39 REGISTRÓ
+`openmrs/openmrs-core` EN «18.198 B» Y `HL7/fhir-ig-publisher` EN «11.356 B». La lectura directa de
+hoy da 18.199 y 11.357. Y la 39 registró `HL7/fhir-ips` en 167 B, que es EXACTAMENTE el único valor
+que la lectura directa NO cambia — porque es el único fichero del conjunto que no termina en salto de
+línea.** El archivo de esta KB confirma el defecto con la firma que el defecto predice: **todo 1 bajo,
+salvo el fichero sin salto final, que coincide.**
+
+**CONSECUENCIAS, Y SON TRES:**
+1. **La banda canónica de Apache-2.0 que retail-26 fijó en «11.337–11.358 B» era la medición DIRECTA
+   y por tanto correcta**, y su sha `c71d239df917` (que retail-26 vio en `moov-io/metro2` y retail-25
+   en `WebOfTrust/vLEI`) es el **verdadero** sha del texto Apache-2.0 actual. Esta pasada lo vuelve a
+   medir, byte y sha idénticos, en **tres repos más**: `hapifhir/hapi-fhir`, `wso2/fhir-mcp-server` y
+   `gematik/NCPeH-Simulation-API`. **Cinco puntos, tres industrias, dos semanas. La huella está fijada
+   y no hay que volver a derivarla.** El «11.356 / `43070e2d4e53`» es un ARTEFACTO DEL SONDEO, no una
+   variante: **si lo ves en una tabla vieja, es la misma licencia mal medida.**
+2. **Todo número de bytes de licencia anterior a esta pasada en CUALQUIER KB de la flota debe leerse
+   como «N o N+1».** No hay que reabrirlos: hay que **dejar de tratarlos como huellas exactas**.
+3. **ARREGLO, UNA LÍNEA:** `curl -s URL -o f; wc -c < f; sha256sum f`. **Nunca metas un fichero de
+   licencia en una variable de shell.** Receta 127 lo implementa.
+
+---
+
+**MODO 46.º DE FALLO — MPL-2.0 CON APÉNDICE DE RESPONSABILIDAD CLÍNICA, Y ES LA *CAUSA* DEL
+`NOASSERTION` QUE LA PASADA 39 DEJÓ SIN EXPLICAR.** La 39 midió `openmrs/openmrs-core` como MPL-2.0 y
+registró, con razón, que `NOASSERTION` es una ausencia de información. Esta pasada encuentra **por qué**
+SPDX no la reconoce, midiendo el canónico al lado:
+
+| repo | bytes | sha | lectura |
+|---|---|---|---|
+| `jembi/openhim-core-js` | **16.726** | `fab3dd6bdab2` | **MPL-2.0 canónica**, limpia. API: `MPL-2.0` ✅ |
+| `openmrs/openmrs-core` | **18.199** | `cdac49b80fab` | MPL-2.0 **+1.473 B** de apéndice. API: `NOASSERTION` ❌ |
+| `Bahmni/openmrs-module-bahmniapps` | **18.072** | `067a5a52a4f3` | MPL-2.0 **+1.346 B** de apéndice. API: `NOASSERTION` ❌ |
+
+**Y el apéndice NO es una formalidad — lo leí:** traslada al proveedor sanitario la responsabilidad
+exclusiva de verificar historia e indicaciones con cada paciente, y declina expresamente la
+responsabilidad por *«the failure of the covered code to comply with privacy laws and regulations or
+clinical care industry standards and protocols»*. ★ **Es decir: el apéndice descarga precisamente el
+riesgo que define este plano — privacidad transfronteriza y estándares de cuidado.** No bloquea el uso
+(MPL-2.0 recíproca por fichero, usable), **pero hay que citarlo en cualquier propuesta que ponga
+OpenMRS o Bahmni bajo una capa agentic clínica. Es el primer apéndice de licencia de la flota que
+habla del dominio en vez del copyright.**
+
+**MODO 47.º — EL ESQUEMA DEL REGULADOR, EL REPO MÁS ESTRELLADO DE TODO EL PLANO, NO TIENE LICENCIA.**
+[`CMSgov/hospital-price-transparency`](https://github.com/CMSgov/hospital-price-transparency) — **144
+estrellas, 21 forks, 2.945 KB, empujado 2026-11-24**, el esquema autoritativo del mandato federal de
+transparencia de precios de EE.UU. **Sin fichero de licencia en NINGUNO de 11 nombres sondeados**
+(incluidos `LICENSE_SOURCE`, `LICENSE_RELEASE` y `APACHE_LICENSETEXT.md`, que el defecto #21 de
+retail-26 añadió a la lista). **Y su README de 7.501 B contiene CERO apariciones de `licen`,
+`public domain`, `CC0` y `copyright`** — lo verifiqué con `grep -i`, no por inspección visual.
+★ **El agravante es que los TRES repos hermanos de la MISMA organización** (`hpt-tool`,
+`hpt-validator`, `hpt-validator-cli`) **llevan el mismo `LICENSE.md` de 1.369 B, sha `1dc3471d9b8b`,
+que dice dominio público de EE.UU. *más* renuncia mundial CC0 1.0 — con verbo de concesión explícito
+(«You can copy, modify, distribute, and perform the work, even for commercial purposes, all without
+asking permission»). CMS sabe perfectamente cómo decirlo y no lo ha dicho en el esquema.**
+**Distinción que importa para una propuesta: una obra del gobierno federal de EE.UU. es de dominio
+público por estatuto DENTRO de EE.UU., pero eso no es una concesión mundial, y sin fichero no hay
+renuncia CC0 que cubra a un cliente fuera. ÍTEM ABIERTO: pedirles que copien el fichero del hermano.**
+
+**MODO 48.º — LICENCIA SOLO COMO HIPERVÍNCULO EN PROSA, Y A UNA VERSIÓN SUPERSEDIDA.**
+`dcm4che/dcm4chee-arc-light` — **508 estrellas, 293 forks, 295.549 KB, empujado 2026-11-30**, el
+archivo DICOM abierto de referencia y pieza natural para mover imagen entre países. **Sin fichero de
+licencia en 10 nombres sondeados.** Su única declaración está en la **línea 58 del README**, y es un
+enlace a **«Mozilla Public License Version 1.1»** — la versión **superada en 2012** por MPL-2.0.
+★ **Se parece al modo de `HL7/fhir-ips` (licencia nombrada en prosa) pero es PEOR y por eso es modo
+propio: fhir-ips nombra una licencia VIGENTE; esto nombra una OBSOLETA.** MPL-1.1 no trae la
+compatibilidad con GPL ni la terminación por patentes de la 2.0. **Operativo: usable como servicio
+desplegado, pero NO se puede escribir «MPL-2.0» en una matriz de licencias de cliente por inercia; y
+hay que preguntar si la intención era la 1.1 o nadie actualizó el README en catorce años.**
+
+**MODO 49.º — DOS FICHEROS APACHE-2.0 DE TAMAÑO EXACTAMENTE IDÉNTICO Y SHA DISTINTO. LA REGLA DE LA
+FLOTA («el recuento de bytes acota el conjunto candidato y JAMÁS identifica la licencia») QUEDA
+DEMOSTRADA, NO SOLO AFIRMADA.**
+
+- `hapifhir/hapi-fhir` → **11.357 B**, sha `c71d239df917`
+- `synthetichealth/synthea` → **11.357 B**, sha `b40930bbcf80`
+
+**Hice el `diff`. Difieren en DOS LÍNEAS, y la diferencia son los corchetes del marcador del
+apéndice:** línea 181 `with the fields enclosed by brackets "[]"` contra `"{}"`, y línea 189
+`Copyright [yyyy] [name of copyright owner]` contra `{yyyy}`/`{name of copyright owner}`.
+★ **Coinciden en tamaño porque `[` y `{` ocupan un byte cada uno.** Es el texto Apache antiguo (llaves)
+contra el actual (corchetes). **La concesión es idéntica y ambos son usables** — pero esta es la
+primera vez que la flota mide **dos licencias de igual longitud y contenido distinto**, y por tanto la
+primera prueba, en vez de la enésima afirmación, de que **el tamaño no es una huella. Compara shas.**
+
+**VARIANTES APACHE POR DEBAJO DE LA BANDA, las tres con el verbo de concesión («perpetual, worldwide,
+non-exclusive») INTACTO y por tanto usables:** `healthchainai/HealthChain` **10.941 B** sha
+`4abe1a37e9dc` (apéndice PRESENTE); `thetahealth/mirobody` **10.762 B** sha `4d5a2b0aae89` (apéndice
+**ausente** y **sin línea de título**); `medplum/medplum` **9.765 B** sha `0477dcb7f150` (apéndice
+ausente). **Recordatorio de la banda: 11.337–11.358 B es el texto COMPLETO; por debajo, lo que falta
+casi siempre es el APÉNDICE, que son instrucciones, no concesión. Verifica el verbo y sigue.**
+
+**BANDA MIT MEDIDA ESTA PASADA, y confirma que el tamaño MIT lo mueve el NOMBRE DEL TITULAR:**
+1.065 B `the-momentum/fhir-mcp-server` (`4c1def7dd378`) · 1.069 B `healthymind-tech/Taiwan-Health-MCP`
+(`6e3e91ad6352`) · **1.078 B `Sundhedsdatastyrelsen/ehdsi` (`f45505567941`)** · 1.087 B `OHIF/Viewers`
+(`943fd7d6bde7`) · 1.100 B `aks129/HealthClawGuardrails` (`3746e880ca50`). ★ **«Sundhedsdatastyrelsen»
+tiene 21 caracteres y el fichero es el más grande de los tres de título «MIT License»: el recuento de
+bytes de un MIT varía con la LONGITUD DEL NOMBRE DEL TITULAR. Otra razón, independiente de la del modo
+49, para no usar el tamaño como huella.**
+
+**GPL-3.0 y EUPL, para el registro:** `openemr/openemr` **35.147 B** sha `8ceb4b9ee5ad` (GPL-3.0; **no
+coincide con la huella GPL-3.0 de retail-26, 35.149/`3972dc9744f6`** — ojo, aquel número es de los
+afectados por el defecto del salto de línea, así que la comparación correcta es 35.147 contra 35.150:
+**son ficheros distintos, no el mismo mal medido**). `gematik/api-ncpeh` **13.828 B** sha
+`44905a5dff88`, **EUPL-1.2** — la EUPL ya figuraba 40 veces en esta KB, pero es la primera vez que se
+mide **publicada por una agencia estatal sobre la especificación de una API de salud**.
+
+**TRAMPAS DE HOMÓNIMO — CUATRO, Y UNA ES UNA CLASE NUEVA: LA PALABRA CLAVE DEL LENGUAJE.**
+La regla vigente (retail-26) dice que la longitud del acrónimo no predice la colisión, y que lo que la
+predice es la **contención como subcadena en una palabra común de cualquier idioma del corpus**. Esta
+pasada le añade un agravante **dentro del propio código**:
+
+1. ★ **`privat` → `private`, la PALABRA CLAVE DE JAVA: 1.326 apariciones** en el nodo danés. Es el
+   peor caso posible, porque `privat` es la palabra *danesa y alemana* para «privado» y este plano se
+   investiga en esos idiomas. **AGRAVANTE NUEVO: contención en una palabra reservada del LENGUAJE EN
+   QUE ESTÁ ESCRITO EL CÓDIGO. Las 282 «coincidencias» iniciales eran 0.**
+2. ★ **`EHIC` → `vEHICle`.** Las dos apariciones de `EHIC` en el nodo danés están dentro de *«Vehicle
+   Identification Number (VIN)»*, en `datatypes-base.xsd`. **La Tarjeta Sanitaria Europea es
+   inencontrable por su propio acrónimo dentro de código.**
+3. ★ **`S2` → 10.629 apariciones de `s2` contra 16 de `S2` desnudo.** El **Documento Portable S2** es
+   el instrumento jurídico del tratamiento programado en el extranjero y **tiene el nombre menos
+   buscable que la flota ha medido**: colisiona con fragmentos de hash, `sha2`, `s256`, `s22`.
+   ==> **COROLARIO: un artefacto legal de nombre de dos caracteres es incensable por nombre. Hay que
+   buscarlo por su NORMA (Reglamento 883/2004) o por su efecto, nunca por su código.**
+4. ★ **TRAMPA DE FRASE, y es de instrumento, no de idioma: `European Health Data Space` ordenado por
+   estrellas devuelve en PRIMER LUGAR `Ronald106/Surviv.io` — 60 estrellas, un JUEGO DE NAVEGADOR** —
+   y en tercero `nathandpenha/European-Space-Agency-Video-Sentiment-Analysis`. **Una consulta de
+   varias palabras en `search/repositories` NO es una consulta de frase: puntúa términos dispersos.**
+   Misma familia: `medical travel stars:>=50` devuelve **un** resultado y es
+   `Aryia-Behroziuan/neurons` (100 estrellas, redes neuronales). **Al ordenar por estrellas en un plano
+   pobre, el primer puesto es basura por construcción: el ruido tiene más estrellas que la señal.**
+
+**LA FORJA QUE NO ES GITHUB, Y ES EL RESULTADO DE MÉTODO MÁS TRANSFERIBLE DE LA PASADA.** El
+implementador de referencia de todo el canal —**OpenNCP**— **no está en GitHub.** Lo probé
+**primera mano y sin alcanzar la forja**, leyendo los ficheros de construcción del clon danés:
+
+- `NCP/Dockerfile:7` → `git clone --branch ${OPENNCP_BRANCH} ... https://code.europa.eu/ehdsi/ehealth.git`
+- `NCP/Dockerfile:182` → `https://code.europa.eu/ehdsi/openatna.git`
+- `NCP/maven-settings.xml:33` y `NCP/openncp-national-connector/pom.xml:57` → repositorio Maven
+  `https://code.europa.eu/api/v4/projects/347/packages/maven`
+- `NCP/ncp_a/pom.xml:23-24` → `groupId eu.europa.ec.sante`, `artifactId openncp-application-server`
+
+**Y en GitHub, `openncp` devuelve 9 repositorios: envoltorios Docker de terceros, máximo 4 estrellas,
+el más reciente de 2024.** ★ **Un censo de este plano hecho solo con GitHub lo puntúa como desierto, y
+está equivocado: el implementador de referencia de 27 Estados miembros existe, está mantenido y vive
+en `code.europa.eu`.**
+==> **INSTRUMENTO NUEVO PARA LA FLOTA, Y VALE PARA LAS 16 PASADAS SEGUIDAS SIN INSTRUMENTO PRIMARIO:
+cuando una forja es inalcanzable, PRUEBA SU CONTENIDO DESDE LOS FICHEROS DE CONSTRUCCIÓN DE UN
+CONSUMIDOR AGUAS ABAJO QUE SÍ ESTÉ EN GITHUB.** Un `Dockerfile`, un `pom.xml` o un `maven-settings.xml`
+nombran la URL, la rama, el `groupId` y el artefacto. **No sustituye a leer la licencia —y por eso NO
+afirmo cuál es la de OpenNCP— pero establece existencia, identidad y coordenadas con bytes leídos.**
+
+**HUECO DE CANAL (un solo sondeo, legal-25 ya fijó la causa):** `code.europa.eu` devuelve **000** en
+sus tres formas; `raw.githubusercontent.com` devolvió **200** en la misma sesión.
+**DECIMOSEXTA PASADA CONSECUTIVA DE LA FLOTA SIN INSTRUMENTO PRIMARIO.** Consecuencia honesta: **toda
+fecha, artículo y cifra normativa de esta pasada es un RESULTADO DE BÚSQUEDA CON FUENTE NOMBRADA, no
+un byte leído. Todo dato de repositorio —estrellas, forks, tamaño, `pushed_at`, bytes de licencia,
+sha256, listados de ficheros, recuentos de clones y rutas de `search/code`— ES DE PRIMERA MANO.**
 
 ## 2026-12-04 — trigesimonovena pasada (plano del traslado del paciente vivo: los modos 42.º a 45.º de fallo de licencia, y una hipótesis MÍA que mis propias mediciones REFUTARON dentro de la misma pasada)
 

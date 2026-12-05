@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -2015,3 +2015,32 @@ hospital extranjero a tratar y trasladar. Las fuentes lo describen como un mecan
 una decisión final de cobertura, y los hospitales lo exigen por delante (a veces con depósitos de
 cinco cifras). **Es el artefacto con más valor económico del plano y no tiene formato público, ni
 esquema, ni repo. Es el centro de la Receta 121.**
+
+## Añadido 2026-12-05 (pasada 40) — verticales del plano del turismo médico electivo
+
+> **El modelo de esta KB es partir de algo que ya OPERA.** En este plano lo que ya opera no es un PMS
+> hotelero: es un **sistema de información hospitalaria**. Y aquí aparece el hallazgo vertical de la
+> pasada: **las tres plataformas clínicas abiertas serias son COPYLEFT, y dos de ellas llevan un
+> apéndice de responsabilidad CLÍNICA encima del copyleft.** No hay un «Odoo de la salud» permisivo.
+
+| Plataforma | Licencia (leída por bytes) | ★ / forks | Tamaño / push | Qué opera de verdad | Veredicto para un encargo |
+|---|---|---|---|---|---|
+| [`openemr/openemr`](https://github.com/openemr/openemr) | **GPL-3.0** — 35.147 B, sha `8ceb4b9ee5ad` | 5.662 / 3.165 | 1.194.285 KB · **2026-12-05 (hoy)** | Historia clínica y gestión de consulta completas, desplegada en miles de clínicas. | ⚠️ **GPL-3.0: copyleft fuerte.** Sirve como **sistema que el cliente ya tiene**, no como base de un producto Globant cerrado. **Integrar por API, no derivar.** |
+| [`openmrs/openmrs-core`](https://github.com/openmrs/openmrs-core) | ⚠️ **MPL-2.0 + APÉNDICE DE RESPONSABILIDAD CLÍNICA** — 18.199 B, sha `cdac49b80fab` (canónica MPL-2.0 = 16.726 B). API: `NOASSERTION`. **Modo 46.º** | 2.011 / 4.511 | 247.833 KB · 2026-12-04 | El HIS abierto de referencia del Sur global; la base instalada más grande en destinos de turismo médico. | ✅ **Usable** (MPL recíproca por fichero). **PERO el apéndice declina expresamente la responsabilidad por el incumplimiento de leyes de privacidad y de estándares de cuidado — que es EXACTAMENTE el riesgo de este plano. Hay que citarlo en la propuesta.** |
+| [`Bahmni/openmrs-module-bahmniapps`](https://github.com/Bahmni/openmrs-module-bahmniapps) | ⚠️ **MPL-2.0 + apéndice** — 18.072 B, sha `067a5a52a4f3`. API: `NOASSERTION` | 160 / — | 2026 | La capa clínica sobre OpenMRS usada en hospitales de India — **el mayor destino de turismo médico por volumen**. | ✅ Usable con la misma advertencia. **Es el vertical con mejor encaje geográfico del plano.** |
+| [`OHIF/Viewers`](https://github.com/OHIF/Viewers) | **MIT** — 1.087 B, sha `943fd7d6bde7` | 4.435 / 4.405 | 544.098 KB · 2026-12-04 | Visor DICOM web de grado clínico. | ✅✅ **La ÚNICA pieza clínica de peso del plano con licencia PERMISIVA.** Para un segundo diagnóstico transfronterizo (el paciente manda su imagen antes de viajar) es la pieza central. |
+| [`dcm4che/dcm4chee-arc-light`](https://github.com/dcm4che/dcm4chee-arc-light) | 🔴 **SIN FICHERO en 10 nombres. Única declaración: README línea 58 → enlace a «Mozilla Public License Version 1.1», SUPERSEDIDA en 2012. Modo 48.º** | 508 / 293 | 295.549 KB · 2026-11-30 | El archivo DICOM abierto: lo que *guarda y sirve* la imagen que OHIF muestra. | ⚠️ **Desplegable como servicio. NO escribir «MPL-2.0» en una matriz de licencias por inercia: la declarada es la 1.1, sin compatibilidad GPL ni terminación por patentes.** |
+| [`jembi/openhim-core-js`](https://github.com/jembi/openhim-core-js) | **MPL-2.0 CANÓNICA Y LIMPIA** — 16.726 B, sha `fab3dd6bdab2`. API: `MPL-2.0` ✅ | 97 / 83 | 11.307 KB · 2026-09-25 | **Middleware de interoperabilidad sanitaria** (OpenHIE): enruta, audita y media entre sistemas. | ✅ **La pieza de integración del plano, y el PATRÓN DE CONTROL del modo 46.º: la misma licencia, sin apéndice, y el badge acierta. Sirve para demostrar que el `NOASSERTION` de OpenMRS es el apéndice y no la MPL.** |
+
+### Lo que NO existe, dicho porque un hueco medido es información
+
+- **No hay plataforma vertical de turismo médico.** `medical tourism stars:>=10` → **0**. Las 593
+  candidatas son sitios-folleto. **El facilitador —que en Corea es una figura REGISTRADA por ley— no
+  tiene ni un sistema abierto con 10 estrellas.**
+- **No hay plataforma del presupuesto clínico transfronterizo.** `treatment quote patient` **5**,
+  `health insurance claim abroad` **0**, `patient journey abroad` **0**, `teleconsultation second
+  opinion` **0**. **El artefacto de mayor valor económico del plano —el presupuesto en firme y su
+  garantía de pago— sigue sin formato, sin esquema y sin repo, igual que lo midió la pasada 39.**
+- **No hay un «Odoo de la salud» permisivo.** El único peso clínico con MIT es un **visor**, no un
+  sistema de gestión. **Consecuencia comercial directa: en este plano Globant integra y compone; no
+  parte de una base propia permisiva, porque no existe.**

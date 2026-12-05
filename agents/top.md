@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -3421,3 +3421,76 @@ del documento legal largo (media 73) y del acrónimo-subcadena de (a). **Serie d
 (retail 23), `egress` (enterprise 35), `GloBE` (enterprise 36), `EAD`/`AtoM` (media 72), un DOCUMENTO
 entero (media 73), `Mina` por morfología (travel 38), y ahora **subcadena de marca** y **frase
 natural de ingeniería** (travel 39).
+
+## Pasada 40 — el plano del TURISMO MÉDICO electivo: el paciente que elige, planifica y paga de su bolsillo
+
+> **FRONTERA DECLARADA, Y ES LO PRIMERO QUE HAY QUE LEER, porque la nominación (a) de §253 la exigía
+> explícitamente.** La pasada 39 cubrió el traslado **NO ELECTIVO** (urgencia, evacuación, medevac,
+> aptitud para volar) y la 35 el traslado de **restos**. Este plano es el **ELECTIVO Y PLANIFICADO**:
+> cirugía, odontología, fertilidad, bariátrica y trasplante buscados *a propósito* en otro país.
+> **El separador no es clínico, es QUIÉN PAGA Y POR QUÉ DERECHO:** el paciente de la 39 ejerce una
+> cobertura; el turista médico **compra un servicio**. La medición de abajo demuestra que el software
+> trata esa diferencia como una frontera dura, no como un matiz.
+> **Y el dato ya medido por la 39 que cierra la frontera: la vía S2 de la UE NUNCA cubre repatriación.**
+
+**Censo anclado EN LA KB ANTES de tocar la web, y atribuido acierto por acierto** (regla de la pasada
+38: las secciones de nominación *escriben* los términos, así que al re-sondearlos aparecen ahí):
+`medical tourism` **3** y `turismo médico` **6** — **y los 9 aciertos están TODOS en `intel/trends.md`,
+en las secciones de nominación §4143, §4803 y §253**, comprobado línea por línea, no por recuento.
+`JCI` **0**, `elective`/`electiva` **0**, `dental` **0**, `fertility` **0**, `IVF` **0**, `bariatric`
+**0**, `transplant`/`trasplante` **0**, `second opinion` **0**, `cross-border healthcare` **0**,
+`Directive 2011/24` **0**, `reimbursement` **0**, `cost estimate` **0**, `presupuesto médico` **0**,
+`accreditation` **1** (y es `IATA accreditation`, del plano de pago, verificado).
+`EHIC` **2** (y son prosa de la pasada 39 sobre el plano medevac, que es justo lo que fija la frontera).
+Y todo el racimo del canal europeo, **virgen sin excepción**: `MyHealth@EU` **0**, `NCPeH` **0**,
+`openncp` **0**, `eHDSI` **0**, `XCPD` **0**, `epSOS` **0**, `Sundhedsdatastyrelsen` **0**,
+`gematik` **0**, `Joint Commission` **0**, `Bahmni` **0**, `synthea` **0**.
+**Cero cobertura sustantiva: el plano estaba virgen tras CINCO nominaciones consecutivas.**
+
+### El recuento que hay que leer antes de la tabla, porque reordena lo que la tabla significa
+
+| consulta | repos |
+|---|---|
+| `medical tourism` | **593** |
+| `medical tourism stars:>=10` | **0** |
+| `medical tourism stars:>=50` | **0** |
+| `health tourism stars:>=10` | **0** |
+| `medical travel` | 349 |
+| `health tourism` | 190 |
+| `turismo medico` | 20 |
+
+★★★ **NO EXISTE EN GITHUB UN SOLO REPOSITORIO DE TURISMO MÉDICO CON 10 ESTRELLAS O MÁS.** El techo
+del plano, por `sort=stars`, es **7** (`Sumbal-Naz23/Medical-Tourism`, sin licencia) y el segundo **6**
+(`aashutoshrathi/medtour`, MIT, último empuje **2019-11-08**). El resto son sitios-folleto en HTML,
+trabajos de curso y planes de negocio. **Es la tercera FORMA de oferta que registra la flota: la
+pasada 38 midió abundancia sustantiva, la 39 oferta cero, y esta ABUNDANCIA CON TECHO.**
+==> **POR ESO LAS FILAS DE ABAJO NO SON «AGENTES DE TURISMO MÉDICO»: NO HAY NINGUNO QUE MEREZCA UNA
+FILA. Lo que se tabla es la capa REAL que un estudio puede componer para este plano — acceso agentic
+al dato clínico, barandas, y el único corpus de precios hospitalarios legible por máquina del mundo.
+Se dice que son 6 filas y que ninguna es del plano, en vez de rellenar con los 593.**
+
+### Los 6 agentes componibles del plano, medidos — existencia por `git ls-remote`, licencia LEÍDA POR BYTES
+
+| Agente / repo | Licencia (leída, bytes + sha256) | ★ | Último push | Qué hace, medido | Región |
+|---|---|---|---|---|---|
+| [`healthchainai/HealthChain`](https://github.com/healthchainai/HealthChain) | **Apache-2.0** — 10.941 B, sha `4abe1a37e9dc`. Apéndice PRESENTE, verbo de concesión intacto | 232 | 2026-12-04 | SDK de Python para IA sanitaria: FHIR tipado y validado como objetos nativos. **La pieza que convierte un expediente en algo que un agente puede manipular sin inventar.** | Global |
+| [`healthymind-tech/Taiwan-Health-MCP`](https://github.com/healthymind-tech/Taiwan-Health-MCP) | **MIT** — 1.069 B, sha `6e3e91ad6352` | 173 | 2026-12-01 | **63 herramientas MCP** sobre el perfil sanitario nacional de Taiwán: validación FHIR R4 / TW Core. ★ **El único artefacto del plano atado a un perfil NACIONAL concreto, y es de APAC.** | **APAC** |
+| [`wso2/fhir-mcp-server`](https://github.com/wso2/fhir-mcp-server) | **Apache-2.0** — 11.357 B, sha `c71d239df917` (huella canónica) | 139 | 2026-11-06 | Expone cualquier servidor FHIR como servidor MCP. Mantenido por un proveedor de integración, no por un aficionado. | Global |
+| [`the-momentum/fhir-mcp-server`](https://github.com/the-momentum/fhir-mcp-server) | **MIT** — 1.065 B, sha `4c1def7dd378` (MIT canónico) | 102 | 2025-10-23 | Segundo servidor MCP de FHIR, licencia más permisiva. **Lleva ~14 meses sin push: referencia de diseño, no base.** | Global |
+| [`aks129/HealthClawGuardrails`](https://github.com/aks129/HealthClawGuardrails) | **MIT** — 1.100 B, sha `3746e880ca50` | 35 | 2026-12-04 | **Barandas entre un agente y el dato clínico FHIR.** Pequeño y vivo hoy. ★ **Es la pieza que el Patrón 52 de la pasada 39 pedía y no tenía: el agente lee el expediente y NO declara la aptitud.** | Global |
+| [`CMSgov/hpt-validator-cli`](https://github.com/CMSgov/hpt-validator-cli) | **Dominio público EE.UU. + renuncia CC0 1.0** — `LICENSE.md` 1.369 B, sha `1dc3471d9b8b`. **La API dice `NOASSERTION`: es un FALSO NEGATIVO del badge** | 10 | 2026-11-05 | CLI del validador del fichero legible por máquina de transparencia de precios hospitalarios de CMS. **Lo publica EL REGULADOR.** | **North America** |
+
+**Nota de honestidad sobre las dos últimas columnas:** estrellas, forks y `pushed_at` vienen de
+`search/repositories` (`gh api repos/{owner}/{repo}` sigue bloqueado para repos fuera de ámbito, y el
+sustituto con `repo:` concatenado resolvió todo en una llamada). **Las licencias NO vienen de la API:
+están leídas del fichero con `curl -s -o f; wc -c < f; sha256sum f` — la forma CORREGIDA del sondeo,
+ver la corrección de instrumento al principio de `repos/trending.md`.**
+
+### Lo que NO se tabla, y por qué se dice
+
+- **`thetahealth/mirobody`** (1.937 ★, Apache-2.0 **10.762 B** sha `4d5a2b0aae89`, **sin apéndice y sin
+  línea de título**): es agregación de datos corporales personales, **no cruza frontera ni modela
+  prestación**. Es el repo más estrellado que toqué y **no es del plano**; se nombra para que nadie lo
+  «descubra» como solución.
+- **Los 593 repos de `medical tourism`:** ninguno pasa el umbral. **No se rellena la tabla con ellos.**
+- **`realactivity/tula`** (51 ★, Apache-2.0 por API): **no verificado por bytes, no tablado.**

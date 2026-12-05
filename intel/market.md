@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -2019,6 +2019,50 @@ Y el DOT no registró quejas de ambulancia aérea de enero a agosto de 2025 seg�
 secundarias, lo que sugiere que **el dolor está en el circuito pagador-operador, no en el del
 consumidor.**
 
+
+#### Añadido 2026-12-05 (pasada 40) — el turismo médico electivo: ★ LA ÚNICA REGIÓN DONDE EL REGULADOR PUBLICA EL EXAMEN, Y NO TIENE RÉGIMEN DE TURISMO MÉDICO
+
+**El hecho que ordena la región:** Norteamérica **no regula el turismo médico** —no hay régimen federal
+de facilitadores, Medicare no cubre tratamiento electivo en el extranjero— **y a la vez es la única
+región del mundo con un corpus de precios hospitalarios legible por máquina, publicado por mandato y
+con validador oficial.** La oportunidad está en el segundo hecho, no en el primero.
+
+**Lo que existe y es de primera mano** (estrellas y fechas por `search/repositories`; licencias leídas
+por bytes; `CMSgov/hpt-validator` **clonado**):
+
+| artefacto | medida |
+|---|---|
+| [`CMSgov/hospital-price-transparency`](https://github.com/CMSgov/hospital-price-transparency) | **144 ★**, 21 forks, 2.945 KB, push 2026-11-24. **El repo más estrellado de todo el plano. 🔴 SIN LICENCIA en 11 nombres sondeados y sin mención en su README de 7.501 B.** |
+| [`CMSgov/hpt-validator`](https://github.com/CMSgov/hpt-validator) | **CLONADO: 127 ficheros**, TypeScript v2.6.1, **4 esquemas JSON** (v2.0.0, v2.1.0, v2.2.0, v3.0.0), esquemas de alerta, validadores CSV+JSON, `test/fixtures/`. Dominio público EE.UU. + CC0, 1.369 B sha `1dc3471d9b8b`. |
+| `CMSgov/hpt-tool` · `CMSgov/hpt-validator-cli` | 20 ★ y 10 ★; mismo fichero de licencia, mismo sha. |
+| `hospital price transparency` (censo) | **138 repos**, con raspadores y comparadores de terceros encima (`nathansutton/...` Apache-2.0, 758 MB de datos raspados). |
+
+★ **Y es la confirmación más limpia de #107 que la flota ha medido** (§257): artefacto legible por
+máquina + destinatario máquina + **prueba públicamente fallable** + el obligado a definir el formato
+es él mismo productor de software. **Donde el regulador publica el validador, aparece oferta de
+terceros. Es el contraste exacto con EMEA en la misma pasada.**
+
+**Calendario, FUENTE SECUNDARIA y marcado como tal:** la aplicación de los requisitos revisados del
+fichero legible por máquina se trasladó a **2026-04-01** (regla final OPPS CY2026), y la *affirmation*
+pasó a **attestation** firmada por un directivo nombrado, que debe confirmar que el fichero contiene
+toda la información necesaria para derivar un importe en dólares. **⚠️ No verificado contra el Federal
+Register — se cita como plan, no como obligación cerrada.**
+
+**El flujo de salida, con la cautela que corresponde:** la demanda estadounidense de cuidado electivo
+en el extranjero es el motor del plano (odontología, bariátrica, fertilidad). El dato más citado es
+**Los Algodones (Baja California) con más de 1 millón de visitantes/año**, en buena parte
+estadounidenses sin seguro o con cobertura insuficiente — **⚠️ fuente secundaria de prensa sectorial,
+sin recuento oficial. No se usa como base de dimensionamiento.**
+
+**Oportunidad, y es concreta:** **el comparador de coste de procedimiento con procedencia** (Receta
+125). Es la única región donde el lado de origen tiene fichero auditable; **el lado de destino no
+tiene equivalente, y ese asimetría ES el entregable y el límite a la vez. Se le dice al cliente que
+media mitad.** Segunda oportunidad: **normalización entre hospitales** — el fichero puede ser válido y
+aun así incomparable entre centros, y eso CMS no lo resuelve.
+
+**HUECO DECLARADO:** no alcancé **Canadá** (ni provincias, ni cobertura de tratamiento fuera de
+provincia). No hay en esta pasada ninguna medición canadiense. **Dicho para que el silencio no se lea
+como cobertura.**
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -3835,6 +3879,67 @@ transfronterizo **se localizó y NO se leyó — lectura obligada de la próxima
 plano**; no se buscó normativa nacional de transporte sanitario de **ningún** Estado miembro; Oriente
 Medio y África **no alcanzados** (y hay operadores acreditados relevantes allí).
 
+
+#### Añadido 2026-12-05 (pasada 40) — el turismo médico electivo: ★ LA REGIÓN QUE CONSTRUYÓ EL CANAL, LO PUBLICÓ EN MIT, Y LO COSIÓ A UNA CLAVE QUE EL TURISTA MÉDICO NO TIENE
+
+**El hallazgo regional, y es de bytes clonados:** EMEA es la única región con **infraestructura
+clínica transfronteriza pública, operativa y con licencia PERMISIVA** — y **el turista médico electivo
+es exactamente el paciente que no puede atravesarla.**
+
+| quién | artefacto | licencia leída |
+|---|---|---|
+| **Sundhedsdatastyrelsen** (autoridad sanitaria danesa) | [`Sundhedsdatastyrelsen/ehdsi`](https://github.com/Sundhedsdatastyrelsen/ehdsi) — su nodo **NCPeH** completo de **MyHealth@EU**; **CLONADO, 1.118 ficheros**, con `ncp_a`/`ncp_b`, ATNA, TSAM, SMP y `national-connector` | **MIT**, 1.078 B, sha `f45505567941` |
+| **gematik** (agencia alemana de salud digital) | [`gematik/NCPeH-Simulation-API`](https://github.com/gematik/NCPeH-Simulation-API) | **Apache-2.0**, 11.357 B, sha `c71d239df917` |
+| **gematik** | [`gematik/api-ncpeh`](https://github.com/gematik/api-ncpeh) — la especificación de la API | ⚠️ **EUPL-1.2 (recíproca)**, 13.828 B, sha `44905a5dff88` |
+| **Comisión Europea** | **OpenNCP** en `code.europa.eu/ehdsi/ehealth` y `/openatna`, Maven `groupId eu.europa.ec.sante`, proyecto **347** | ⚠️ **NO MEDIDA: la forja devuelve 000 en esta sesión.** Existencia y coordenadas probadas desde los ficheros de construcción del clon danés |
+
+★ **Y la medición que cierra el caso:** sobre esos 1.118 ficheros, `entitlement` **0**, `payment`
+**0**, `self-pay` **0**, `tourist` **0**, y **`cpr` en 285 ficheros**. **El canal identifica al paciente
+por el número de registro civil nacional. Quien paga de su bolsillo no tiene esa clave y no ejerce un
+derecho: compra.** No hay puerta cerrada; **no hay puerta** (§255, Patrón 54).
+
+**LAS DOS VÍAS, Y NO SON INTERCAMBIABLES — ES EL ERROR DE PROPUESTA MÁS CARO DE ESTA REGIÓN**
+(todo de fuente secundaria oficial: páginas de la Comisión, *Your Europe*, y el briefing del
+Parlamento Europeo **ECTI_BRI(2026)790558**):
+
+- **Vía S2** (coordinación de seguridad social, Reglamento 883/2004): el paciente recibe el tratamiento
+  **DENTRO del sistema público** del país de destino. **Autorización previa obligatoria**, y debe
+  concederse cuando el paciente tiene derecho a la prestación y **no puede recibirla en su país en un
+  plazo médicamente justificable**.
+- **Vía Directiva 2011/24/UE**: el paciente paga y pide **reembolso**, **con tope en lo que su propio
+  sistema pagaría** por la prestación equivalente y **nunca por encima del coste real**. La
+  autorización previa es la **excepción** (pernocta, equipo altamente especializado y costoso, o
+  riesgo particular).
+- ★ **El briefing del PE de 2026 señala que la Directiva NO DISTINGUE entre tratamiento programado y no
+  programado, y que eso deja un posible hueco de cobertura** — y recomienda que la autorización previa
+  se aplique de forma restrictiva. **Es un hueco RECONOCIDO POR EL LEGISLADOR, no una queja de sector.**
+- **Y el dato que fija la frontera con la pasada 39: la S2 NUNCA cubre repatriación.**
+
+**CENSO DE CÓDIGO DEL LADO DEL DEBER, y es CERO:** `portable document S2` **0 repos**,
+`S2 form healthcare` **0**, `prior authorisation healthcare` **3**, `cross-border healthcare` **24**.
+**El artefacto se entrega a una PERSONA, y donde el destinatario es humano no hay dos parsers que
+deban coincidir. La oferta sigue al destinatario (§257).**
+⚠️ **Y `S2` es incensable por nombre: 10.629 apariciones de `s2` contra 16 de `S2` desnudo. Búsquese
+por su reglamento, nunca por su código.**
+
+**TURQUÍA — el mayor mercado de la región y el de peor evidencia.** El **certificado de autorización
+de turismo sanitario internacional** del Ministerio de Sanidad pasaría de permiso estático a
+**licencia dinámica**, con criterios endurecidos, más obligaciones financieras y auditorías más
+frecuentes, y sería **reemplazado por la acreditación SAS emitida por TÜSKA hacia 2026-12-31**.
+🔴 **UNA SOLA FUENTE SECUNDARIA (una consultoría). NO CONFIRMADO contra publicación del Ministerio. NO
+SE PROMETE EN UNA PROPUESTA; se nombra como riesgo de calendario y se verifica antes de cotizar.**
+Recuentos de hospitales JCI en Turquía: entre **35+** y **42** según la fuente — **inconsistentes.**
+
+**Oportunidad:** **el adaptador que falta** (Patrón 54). El canal es MIT y su arquitectura —NCP-A /
+NCP-B, auditoría ATNA, sincronización de terminología— es un plano gratis. **Globant puede replicar
+esa FORMA en un canal privado que use los MISMOS perfiles (IPS, CC0) y por tanto sea interoperable el
+día que la vía privada se admita.** Segunda: **el registro de requisitos de autorización del
+facilitador** (Receta 126), facturable como retainer **porque Turquía está en transición ahora mismo**.
+
+⚠️ **Y UN AVISO DE LICENCIA QUE ES ESPECÍFICO DE ESTA REGIÓN: gematik regala el simulador en
+Apache-2.0 y protege la especificación de la API en EUPL-1.2. Se puede derivar del simulador; NO de la
+especificación sin heredar reciprocidad. Léase artefacto por artefacto, nunca organización por
+organización.**
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -5511,6 +5616,54 @@ registrado. **La vía de entrada es ser el proveedor técnico del adjudicatario,
 Singapur, Indonesia, Malasia, Filipinas, Tailandia, Taiwán y Nueva Zelanda NO ALCANZADOS** en el
 plano. **El `aeromedical` indio y japonés son terreno sin medir, no terreno vacío.**
 
+
+#### Añadido 2026-12-05 (pasada 40) — el turismo médico electivo: ★ LA REGIÓN DEL VOLUMEN, Y LA ÚNICA QUE REGULA AL FACILITADOR POR LEY
+
+**El hecho que ordena la región:** APAC concentra el volumen de pacientes del plano y es **la única
+región que regula a la figura del INTERMEDIARIO**, no solo al hospital. Para un encargo eso cambia el
+sujeto de la propuesta: **el cliente obligado puede ser la agencia, no el centro.**
+
+**COREA DEL SUR — el régimen más explícito del mundo sobre el facilitador** (fuente secundaria citando
+normas oficiales): **quien atrae pacientes extranjeros DEBE REGISTRARSE ante el gobierno**, por el
+**art. 6 de la *Act on Support for Overseas Expansion of Medical Services and Attraction of Foreign
+Patients*** — y eso alcanza a agencias, facilitadores y servicios de concierge. Instituciones médicas
+designadas: **de 90 a 112 desde 2026-10-01** (anuncio del Ministerio de Justicia de 2026-09-21).
+Enmienda a la ley de pacientes extranjeros promulgada **2026-05-26**, con efecto **un año después**.
+Visado **C-3-3** para quien no entra sin visado o cuyo tratamiento excede la estancia permitida; la
+**exención de K-ETA** para nacionales de países exentos se extendió a **2027-12-31** (confirmación KTO
+de 2026-11-24). ⚠️ **Todo esto viene de un blog sectorial que cita las fuentes oficiales; no pude
+abrir las originales. Verificar antes de cotizar.**
+
+**INDIA — el mayor volumen y la barrera administrativa más baja:** desde **2019-08-30** un extranjero
+puede recibir **cualquier tratamiento salvo trasplante de órgano SIN visado médico**; categoría de
+visado **Ayush** creada en 2023; acreditación local **NABH** junto a JCI. **Y es la región donde el
+vertical abierto encaja mejor: [`Bahmni/openmrs-module-bahmniapps`](https://github.com/Bahmni/openmrs-module-bahmniapps)
+(160 ★, MPL-2.0 + apéndice clínico, 18.072 B sha `067a5a52a4f3`) está desplegado en hospitales indios.**
+
+**TAILANDIA y MALASIA:** Tailandia supervisa por Ministerio de Salud Pública y Consejo Médico, con
+acreditación nacional **HA / Advanced HA** sobre JCI, y ~**2,5 M** de pacientes internacionales/año
+(secundario). Malasia opera el **MHTC** bajo el Ministerio de Salud, con acreditación **MSQH**, y
+lanzó el **Malaysia Year of Medical Tourism 2026**. **Recuentos de hospitales JCI inconsistentes entre
+fuentes (Tailandia: «62+» contra «más de 60»); no se citan como dato.**
+
+★ **EL DATO DE CÓDIGO DE LA REGIÓN, Y ES EL ÚNICO ARTEFACTO DEL PLANO ATADO A UN PERFIL NACIONAL:**
+[`healthymind-tech/Taiwan-Health-MCP`](https://github.com/healthymind-tech/Taiwan-Health-MCP) — **MIT**
+(1.069 B, sha `6e3e91ad6352`), **173 ★**, push 2026-12-01: **63 herramientas MCP** sobre validación
+**FHIR R4 / TW Core**. **Es la demostración de que el acoplamiento agente↔perfil nacional de salud ya
+se construye en APAC y con licencia permisiva, mientras el resto del plano no pasa de 7 estrellas.**
+
+**Marco de IA que cae sobre el mismo motor de decisión** (de pasadas anteriores de la flota, no
+re-medido aquí): ley marco de IA de Corea en vigor en enero de 2026 (2026 año piloto), ley de IA de
+Vietnam desde 2026-03-01, Ley Básica de IA de Taiwán aprobada en diciembre de 2025.
+
+**Oportunidad:** **el sistema del facilitador registrado** — hay obligación legal, hay registro
+estatal y hay **cero oferta abierta** (`medical tourism stars:>=10` = **0**, `facilitator` **0**).
+Es la nominación (f) de §262 y el complemento natural de la garantía de pago.
+
+**HUECOS DECLARADOS, sin maquillaje:** **no corrí NINGUNA consulta en japonés, coreano, chino ni
+árabe** — exactamente el hueco que healthcare-22 encontró decisivo en APAC, dejado abierto a
+conciencia. **No alcancé** Japón (Ley de Ventas a Plazos ni régimen de visado médico), Indonesia,
+Filipinas, Tailandia a nivel normativo primario, Singapur, Vietnam, Hong Kong ni Nueva Zelanda.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -7329,6 +7482,59 @@ latinoamericana; y **no se midió si existe deber alguno de transparencia de cos
 brasileña) y el chileno, que son las dos economías con sistema de salud privado grande y ninguna
 cobertura aquí.**
 
+
+#### Añadido 2026-12-05 (pasada 40) — el turismo médico electivo: ★ EL DESTINO NATURAL DEL MAYOR MERCADO DE ORIGEN, Y CERO CÓDIGO CON LICENCIA. EL HUECO SE MIDE Y SE DICE
+
+**El hecho que ordena la región, y es favorable:** LATAM es el destino de proximidad del mayor mercado
+de origen del mundo (EE.UU.), con la barrera de entrada más baja del plano — **nacionales de EE.UU. y
+Canadá no necesitan visado para tratamiento en México, Colombia, Costa Rica, Panamá ni Brasil**
+(fuente secundaria). México lidera, con **Los Algodones** citado en **más de 1 millón de
+visitantes/año**, en buena parte estadounidenses sin seguro suficiente ⚠️ **(prensa sectorial, sin
+recuento oficial)**.
+
+**Y AQUÍ ESTÁ EL HUECO, MEDIDO, NO SUPUESTO.** Censo de código de interoperabilidad clínica en los
+idiomas de la región, con estrellas y licencia:
+
+| consulta | repos | el mejor resultado |
+|---|---|---|
+| `historia clinica electronica FHIR` | **8** | `DiegoTorresUSA/Python_FHIR_MS` — **0 ★, SIN LICENCIA** |
+| `HL7 FHIR Brasil` | **2** | `HL7-BR/br.org.hl7.fhir.signature` — **1 ★, SIN LICENCIA** |
+| `expediente clinico electronico NOM-024` | **1** | `Bolito10/ExpedienteFEMECI` — **0 ★, SIN LICENCIA** |
+| `RNDS Brasil saude FHIR` | **0** | — |
+| `CONECTATHON LATAM FHIR` | **0** | — |
+
+★ **No hay UN SOLO repositorio de interoperabilidad clínica en español o portugués con licencia y con
+tracción.** Y el dato más elocuente: **la guía IPS de Brasil existe en GitHub como
+`bfleao/https-github.com-HL7-BR-br.org.hl7.fhir.ips` — 0 estrellas, sin licencia, y con el NOMBRE DEL
+REPOSITORIO siendo una URL pegada en el campo equivocado.** La organización **HL7-BR** existe y
+trabaja; **el resultado publicado no es utilizable por un tercero.**
+
+**CONSECUENCIA, Y ES LO CONTRARIO DE LAS DOS ÚLTIMAS PASADAS DE retail:** retail-24 y retail-25
+encontraron que **LATAM sostenía motores MIT que las regiones con más deberes no tenían**. **En este
+plano la región NO tiene la pieza.** Es la región con el mejor encaje comercial del plano y la peor
+oferta abierta. **Se dice así, sin convertir el hueco en oportunidad retórica.**
+
+**Normativa:** ninguno de los resultados devolvió cambio normativo de 2026 sobre pacientes extranjeros
+en México, Colombia, Costa Rica o Brasil. Se nombran los reguladores sin describirles obligación:
+**COFEPRIS** (México), ministerio de salud de Colombia, **CCSS** y ministerio de Costa Rica,
+**ANVISA** (Brasil). **No hay régimen de facilitador equivalente al coreano en ninguno de los cinco, y
+no afirmo que no exista: afirmo que mis consultas no lo devolvieron.**
+Acreditación JCI, **recuentos INCONSISTENTES entre fuentes y por eso no se usan como dato**: ~9 México,
+5–6 Colombia, 4–6 Brasil, 2 Panamá, 2 Costa Rica. Un informe de mercado regional señala que **la
+desigualdad de regulación y acreditación entre países es el freno del crecimiento de la región** — lo
+que coincide con lo que mide el censo de código.
+
+**Oportunidad, y es la más grande de las cuatro regiones precisamente por el hueco:** **el adaptador y
+el perfil IPS regional**. Las piezas son **CC0 y Apache-2.0** y están disponibles
+([`HL7/fhir-ips`](https://github.com/HL7/fhir-ips), [`hapifhir/hapi-fhir`](https://github.com/hapifhir/hapi-fhir),
+[`synthetichealth/synthea`](https://github.com/synthetichealth/synthea)); **lo que no existe es el
+perfil de la región ni el canal.** Un estudio que publique un perfil IPS LATAM usable —con licencia,
+con pruebas y con datos sintéticos— **ocupa un hueco que hoy está literalmente vacío**, y lo hace del
+lado DESTINO del flujo más grande del mundo.
+
+**HUECOS DECLARADOS:** no alcancé Argentina, Chile, Perú, Uruguay, Paraguay, Ecuador, Bolivia,
+Venezuela, Centroamérica ni el Caribe. **No se corrió ninguna consulta de normativa primaria en
+portugués.**
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -8242,3 +8448,94 @@ con datos que el operador ya tiene, y **no depende de ninguna cifra de analista*
   su evidencia pública es de **planes anunciados, no de resultados medidos**. El único equivalente
   abierto del plano (`shabnam-tech/crowd-management`, MIT) es un pipeline de 19 ficheros entrenado en
   parte con datos de **Reddit**: sirve de prototipo, no de producto.
+
+### Añadido 2026-12-05 (pasada 40) — posicionamiento que se sigue del plano del turismo médico electivo
+
+**La posición defendible, y se sigue de una medición, no de una ambición:** en este plano **no hay
+base permisiva de la que partir** —el único peso clínico con MIT es un **visor** de imagen
+([`OHIF/Viewers`](https://github.com/OHIF/Viewers)), no un sistema de gestión— y **no hay competidor
+abierto**: 593 repositorios y **ninguno con 10 estrellas**. Globant entra como **integrador y
+compositor**, y eso hay que decirlo en la primera página de la propuesta en vez de insinuar un
+producto.
+
+**Las tres cosas que esta pasada hace vendibles, en orden de cercanía al dinero:**
+
+1. **El comparador de coste con procedencia (Receta 125, North America).** Es el único punto del plano
+   con esquema, validador oficial y corpus real. **Se vende con su límite incluido: el lado de destino
+   no tiene fichero equivalente, así que la comparación cubre media mitad.**
+2. **El registro de requisitos del facilitador por jurisdicción (Receta 126, retainer).** Vendible
+   **porque los requisitos se mueven ahora**: Corea amplió designaciones en octubre de 2026, Turquía
+   está transformando su autorización, la exención K-ETA se extendió a 2027. **Y el campo `confirmado:
+   sí|no` ES el producto: esta pasada deja la mitad en `no` y eso es honesto, no un defecto.**
+3. **El perfil IPS de LATAM (Receta 124 aplicada a la región).** Las piezas son CC0 y Apache-2.0 y
+   están disponibles; **el perfil regional no existe.** Es el único de los tres donde Globant podría
+   publicar algo que ocupe un hueco vacío en vez de competir.
+
+**Lo que NO se puede prometer, y es más largo que lo que sí:**
+- **No se puede prometer uso de MyHealth@EU.** El canal es MIT y está cosido al identificador nacional
+  del residente asegurado (`cpr` en 285 de 1.118 ficheros; `self-pay` en 0). **Se usa como PLANO
+  ARQUITECTÓNICO, no como vía de transporte.**
+- **No se puede derivar de `gematik/api-ncpeh`** sin heredar reciprocidad (**EUPL-1.2**). Del simulador
+  Apache-2.0, sí.
+- **No se puede garantizar la procedencia de `CMSgov/hospital-price-transparency`**: 144 ★ y **sin
+  fichero de licencia**. Se usa como referencia normativa; su contenido no se redistribuye sin aclarar
+  la licencia. **Y la obra federal de EE.UU. es de dominio público DENTRO de EE.UU. por estatuto, que
+  no es una concesión mundial.**
+- **No se puede poner OpenMRS o Bahmni bajo una capa agentic clínica sin citar su apéndice**, que
+  declina expresamente la responsabilidad por el incumplimiento de leyes de privacidad y de estándares
+  de cuidado (modo 46.º). **Ese riesgo pasa al integrador.**
+- **No se puede escribir «MPL-2.0» junto a `dcm4chee-arc-light`**: su única declaración es un enlace a
+  **MPL 1.1**, superada en 2012 (modo 48.º).
+- **Ningún repositorio de esta pasada fue EJECUTADO.** Todo está clonado o listado. **La primera hora
+  facturable de la Receta 124 es una prueba de viabilidad, no una construcción.**
+
+## Market size — addendum de la pasada 40 (turismo médico electivo)
+
+**La regla de esta KB se aplica sin excepción: o se dice la medida, o se dice el rango.** Aquí hay que
+decir las dos cosas, porque **el rango es de 8× y es DEFINICIONAL, no ruido.**
+
+| casa | tamaño del mercado global 2026 |
+|---|---|
+| Grand View Research | **USD 38,6 B** |
+| Global Market Insights | **USD 84,5 B** |
+| Straits Research | **USD 89,93 B** |
+| Coherent Market Insights | **USD 234,79 B** |
+| Future Market Insights | **USD 312,5 B** |
+
+★ **La dispersión la explica la definición: unas cuentan solo honorarios clínicos, otras suman vuelo,
+alojamiento y bienestar.** Una recopilación de prensa sectorial sitúa el rango habitual en
+**USD 34 B – 115 B+** y atribuye la brecha exactamente a eso. **No se cita un número de esta tabla sin
+decir qué mide.**
+
+**Unidades contables, que es lo que de verdad se puede dimensionar:**
+- **~14–16 millones** de pacientes que cruzan frontera por cuidado al año — **estimación del sector,
+  sin recuento autoritativo.**
+- Tailandia: **~2,5 M** de pacientes internacionales/año (secundario).
+- Los Algodones (México): **>1 M** de visitantes/año (prensa sectorial, sin recuento oficial).
+- Corea: instituciones médicas designadas **90 → 112** desde 2026-10-01 — **y esta sí es una unidad
+  contable dura y con fecha, porque es un acto administrativo enumerable.**
+- Hospitales acreditados JCI por país: **se omiten como dato.** Las fuentes se contradicen (Turquía
+  «35+» contra «42»; Tailandia «62+» contra «más de 60»).
+
+🔴 **REFUSADO, y es la QUINTA vez consecutiva en la flota que un plano se niega a dar una cifra de
+cumplimiento: NO EXISTE cifra, global ni regional, del gasto en HERRAMIENTA de este plano** — ni
+intercambio clínico transfronterizo, ni divulgación de precios hospitalarios, ni acreditación. **Lo
+medible es el mercado REGULADO, no el coste de regularlo. Son dos números distintos y se citan
+separados.**
+
+### Gap register — pasada 40
+
+| hueco | estado | por qué importa |
+|---|---|---|
+| `code.europa.eu` inalcanzable (000 en tres formas) | **ABIERTO, 16.ª pasada consecutiva de la flota sin instrumento primario** | OpenNCP, el implementador de referencia de los 27, no se pudo leer. Existencia y coordenadas probadas **desde los ficheros de construcción del clon danés**; **su LICENCIA no se afirma.** |
+| Licencia de `CMSgov/hospital-price-transparency` | **ABIERTO — ítem de acción** | 144 ★, sin fichero en 11 nombres, sin mención en el README. **Los tres repos hermanos llevan el fichero correcto. Pedirles que lo copien: arreglo de un fichero.** |
+| Versión de licencia de `dcm4chee-arc-light` | **ABIERTO — ítem de acción** | 508 ★ y la única declaración es un enlace a **MPL 1.1** (superada en 2012). **Preguntar si es intención o README sin actualizar en catorce años.** |
+| Turquía: licencia dinámica + acreditación SAS/TÜSKA hacia 2026-12-31 | **NO CONFIRMADO — una sola fuente secundaria** | Es el mayor mercado de EMEA del plano y una fecha a 26 días. **No se promete; se verifica antes de cotizar.** |
+| Calendario CMS 2026-04-01 y *attestation* | **SECUNDARIO** | Verificar contra el Federal Register / regla final OPPS CY2026. |
+| Ninguna consulta en japonés, coreano, chino ni árabe | **ABIERTO A CONCIENCIA** | Es el hueco que healthcare-22 encontró decisivo en APAC. **Dejado abierto, no omitido.** |
+| Ninguna consulta de normativa primaria en portugués | **ABIERTO** | Brasil es destino grande del plano y su guía IPS existe solo como repo de 0 ★ sin licencia. |
+| Canadá, Japón, Indonesia, Filipinas, Singapur, Vietnam, Hong Kong, Nueva Zelanda | **NO ALCANZADOS** | Dicho para que el silencio no se lea como cobertura. |
+| Argentina, Chile, Perú, Uruguay, Paraguay, Ecuador, Bolivia, Venezuela, Centroamérica, Caribe | **NO ALCANZADOS** | Ídem. |
+| `CKP` (Bélgica) y `FICP` (Francia) | **SIGUEN SIN BUSCAR** | Ítem abierto heredado de retail-26; **no es de este plano y no lo toqué. Se traslada intacto.** |
+| Ningún repositorio fue EJECUTADO | **DECLARADO** | Todo clonado o listado. **No se afirma conformidad funcional de ninguna pieza con ningún perfil.** |
+| `woocommerce`, `magento2` y similares de otras KBs | **NO APLICA** | — |

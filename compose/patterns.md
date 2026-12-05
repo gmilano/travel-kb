@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -5635,3 +5635,152 @@ artefacto abierto más estrellado del plano y clasifica su **FORMA**:
 **Cómo se usa en una propuesta:** si lo único que existe son **escritos**, como aquí, entonces
 **el software que falta es el del obligado, y el obligado es un cliente solvente que todavía no
 tiene proveedor abierto**. Eso es exactamente la oportunidad de North America de esta pasada.
+
+## Receta 124 — El expediente que cruza la frontera cuando el canal estatal no es para tu paciente
+
+**El problema, exacto:** el turista médico electivo necesita que su historia clínica llegue al
+hospital de destino antes de viajar, y **MyHealth@EU no lo transporta** — está cosido al identificador
+nacional del residente asegurado (medido: `cpr` en 285 de los 1.118 ficheros de
+`Sundhedsdatastyrelsen/ehdsi`; `self-pay` en 0). **Así que hay que construir el canal privado usando
+los MISMOS esquemas que el canal público, para que sea interoperable el día que se abra.**
+
+**Piezas, con licencia leída por bytes:**
+
+1. **Esquema del expediente:** [`HL7/fhir-ips`](https://github.com/HL7/fhir-ips) — International
+   Patient Summary. **CC0** (167 B, sha `4bbeba0e466d`). Es el **mismo** perfil que usa el canal
+   estatal: no se inventa nada.
+2. **Motor:** [`hapifhir/hapi-fhir`](https://github.com/hapifhir/hapi-fhir) — **Apache-2.0** (11.357 B,
+   sha `c71d239df917`). O [`medplum/medplum`](https://github.com/medplum/medplum) — **Apache-2.0**
+   (9.765 B, sha `0477dcb7f150`) si se quiere auth y suscripciones ya resueltas.
+3. **Imagen, que es la mitad del caso:** [`OHIF/Viewers`](https://github.com/OHIF/Viewers) — **MIT**
+   (1.087 B, sha `943fd7d6bde7`) para mostrarla, y las guías de implementación
+   [`oijauregui/ehdsimaging-r4`/`-r5`](https://github.com/oijauregui/ehdsimaging-r4) — **CC0-1.0**
+   (7.048 B, sha `a2010f343487`) para perfilarla como la perfila eHDSI.
+4. **Acceso agentic con baranda:** [`healthchainai/HealthChain`](https://github.com/healthchainai/HealthChain)
+   (**Apache-2.0**, 10.941 B) para tipar y validar, y
+   [`aks129/HealthClawGuardrails`](https://github.com/aks129/HealthClawGuardrails) (**MIT**, 1.100 B)
+   entre el agente y el dato clínico.
+5. **Demo sin exposición:** [`synthetichealth/synthea`](https://github.com/synthetichealth/synthea)
+   (**Apache-2.0**, 11.357 B, sha `b40930bbcf80`). ★ **Obligatorio en este plano: se demuestra un flujo
+   transfronterizo sin tocar un dato real de paciente.**
+6. **Referencia de arquitectura, no dependencia:** el clon de
+   [`Sundhedsdatastyrelsen/ehdsi`](https://github.com/Sundhedsdatastyrelsen/ehdsi) (**MIT**). Se lee su
+   separación **NCP-A / NCP-B**, su auditoría ATNA y su sincronización de terminología, y se replica la
+   FORMA en privado. **Es el plano arquitectónico de un Estado, gratis.**
+
+**Dónde se enchufa cada pieza:** IPS como contrato de datos → HAPI/Medplum como repositorio → OpenHIM
+([`jembi/openhim-core-js`](https://github.com/jembi/openhim-core-js), **MPL-2.0 canónica**, 16.726 B
+sha `fab3dd6bdab2`) como mediador y auditor entre origen y destino → OHIF sobre dcm4chee para imagen →
+HealthChain + HealthClawGuardrails como única vía por la que el agente toca el dato.
+
+⚠️ **LA BARANDA QUE NO ES NEGOCIABLE, y viene del Patrón 52 de la pasada 39:** el agente **resume y
+traduce**; el agente **no declara aptitud, no indica tratamiento y no acepta el presupuesto**. En este
+plano hay un agravante propio: **el apéndice de licencia de OpenMRS/Bahmni declina expresamente la
+responsabilidad por incumplimiento de leyes de privacidad y estándares de cuidado** (modo 46.º), así
+que esa responsabilidad **es del integrador**. Se escribe en la propuesta, no se descubre en auditoría.
+
+**Primera hora facturable: una PRUEBA DE VIABILIDAD de IPS entre dos jurisdicciones con datos de
+Synthea, no una construcción.** Nada de esto se ha ejecutado: todos los repos están clonados o
+listados, no corridos.
+
+## Receta 125 — El comparador de precio hospitalario de EE.UU., que es el único corpus de precios legible por máquina del mundo
+
+**Por qué existe esta receta y no su equivalente europea:** CMS obliga a publicar un fichero legible
+por máquina **y publica el validador**. Es el único punto del plano con artefacto, destinatario máquina
+y **prueba públicamente fallable** (§257).
+
+1. **Esquema:** [`CMSgov/hospital-price-transparency`](https://github.com/CMSgov/hospital-price-transparency)
+   (144 ★). 🔴 **SIN LICENCIA — modo 47.º.** Úsese como **referencia normativa**; **no se redistribuye
+   su contenido a un cliente sin aclarar la licencia.**
+2. **Validación, y aquí sí hay licencia limpia:**
+   [`CMSgov/hpt-validator`](https://github.com/CMSgov/hpt-validator) (biblioteca, **127 ficheros
+   clonados**, 4 esquemas JSON v2.0.0→v3.0.0, `test/fixtures/`) y
+   [`CMSgov/hpt-validator-cli`](https://github.com/CMSgov/hpt-validator-cli) (CLI).
+   **Dominio público EE.UU. + renuncia CC0 1.0**, `LICENSE.md` 1.369 B sha `1dc3471d9b8b`.
+   **GitHub los marca `NOASSERTION`: es un falso negativo del badge, no un problema de licencia.**
+3. **Normalización entre hospitales:** la parte que CMS **no** resuelve y que es el trabajo real. El
+   fichero es válido y aun así incomparable entre centros.
+4. **Capa agentic:** el **CLI** dentro de la tubería, de modo que el agente **nunca** afirma un precio
+   que no haya pasado el validador. **La prueba es la baranda.**
+
+**El producto:** un comparador de coste de procedimiento **con procedencia por fichero y fecha**, que
+es exactamente lo que un paciente estadounidense necesita para decidir entre su hospital local y un
+destino extranjero — **y el lado extranjero NO tiene fichero equivalente, lo que convierte la
+comparación en el entregable y en el límite a la vez. Se dice al cliente: media mitad.**
+
+⚠️ **Dato de calendario, de fuente secundaria:** la aplicación de los requisitos revisados del fichero
+se trasladó a **2026-04-01** (regla final OPPS CY2026) y la *affirmation* pasó a ser una **attestation**
+firmada por un directivo nombrado. **Verificar contra el Federal Register antes de citarlo en una
+propuesta.**
+
+## Receta 126 — El registro de requisitos del FACILITADOR por jurisdicción (producto de retainer, no de proyecto)
+
+**La observación que lo hace vendible:** la figura del facilitador de turismo médico **está regulada y
+registrada en origen** en varias jurisdicciones, y **no tiene ni un sistema abierto con 10 estrellas**
+(`facilitator` 0, `medical tourism stars:>=10` **0**).
+
+**Contenido del registro, por jurisdicción:** la obligación de registro (Corea: obligatoria para quien
+atrae pacientes extranjeros, **art. 6** de la *Act on Support for Overseas Expansion of Medical
+Services and Attraction of Foreign Patients*; instituciones designadas **90 → 112 desde 2026-10-01**);
+la autorización (Turquía: el certificado de **autorización de turismo sanitario internacional**, que
+según **una sola fuente secundaria** pasa de permiso estático a **licencia dinámica** y sería
+reemplazado por acreditación **SAS/TÜSKA** hacia **2026-12-31** — ⚠️ **NO CONFIRMADO, no se promete**);
+el visado (India: desde **2019-08-30** cualquier tratamiento salvo trasplante de órgano **sin visado
+médico**; visado **Ayush** desde 2023); la acreditación exigida (JCI, MSQH en Malasia, NABH en India,
+HA en Tailandia); y la vía de reembolso cuando el paciente es europeo (**S2** contra **Directiva
+2011/24/UE**, que no son intercambiables).
+
+**Cómo se construye:** un esquema por jurisdicción con `vigente_desde`, `fuente`, `confirmado:
+sí|no` — **y el campo `confirmado` es el producto.** Esta pasada deja la mitad en `no`.
+**Se factura como RETAINER precisamente porque los requisitos se mueven** (Corea amplió designaciones
+en octubre de 2026; Turquía está en transición; la exención K-ETA se extendió a **2027-12-31**).
+
+⚠️ **REGLA DE PRECIO, heredada de retail-26 y que aquí vuelve a aplicar con fuerza: SE PRECIA LA
+JURISDICCIÓN, NUNCA EL PRODUCTO.** El mismo paquete de cirugía electiva es un servicio **libre** en
+Ciudad de México y una actividad **registrada por ley** en Seúl.
+
+## Receta 127 — El lector de licencia corregido (implementa §259 y los modos 46–49)
+
+**Reemplaza al lector de la Receta 122.** Cuatro defectos medidos esta pasada, cuatro reglas:
+
+1. **NUNCA metas el fichero en una variable de shell.** `curl -s URL -o f; wc -c < f; sha256sum f`.
+   La sustitución de órdenes elimina los saltos finales: **1 byte y un sha256 equivocados**, verificado
+   en 4 de 5 ficheros (el quinto, `fhir-ips`, no termina en salto y por eso coincide).
+2. **Compara shas, no tamaños.** `hapi-fhir` y `synthea`: **11.357 B los dos**, shas distintos, `diff`
+   de **dos líneas** (`[]` contra `{}`). Y el tamaño de un MIT **varía con la longitud del nombre del
+   titular** (1.065 B con titular corto, **1.078 B** con «Sundhedsdatastyrelsen»).
+3. **Si no hay fichero, LEE EL README y mira la VERSIÓN que nombra.** `dcm4chee-arc-light` nombra
+   **MPL 1.1**, superada en 2012 (modo 48.º). **Nombrar una licencia en prosa no es lo mismo que
+   nombrar una licencia VIGENTE.**
+4. **Si el tamaño excede el canónico, lee el EXCEDENTE, no solo el título.** MPL-2.0 canónica = 16.726 B;
+   OpenMRS = 18.199 B y el excedente es un **descargo de responsabilidad CLÍNICA** (modo 46.º). **El
+   excedente puede cambiar el riesgo del encargo sin cambiar la licencia.**
+5. **Y el aviso que esta pasada añade a la lista de nombres de fichero del defecto #21 de retail-26:**
+   cuando un repositorio de una AGENCIA ESTATAL no tiene licencia, mira los **repos hermanos de la
+   misma organización** antes de concluir nada. Los tres hermanos de
+   `CMSgov/hospital-price-transparency` llevan el fichero correcto; **el buque insignia no** (modo 47.º).
+
+## Patrón 54 — «Mide el canal por su CLAVE DE IDENTIDAD, no por su discurso»
+
+**La formulación:** cuando hay que decidir si una infraestructura pública sirve al mercado de un
+cliente, **no se lee su documentación: se cuenta su clave de identidad.**
+
+**El procedimiento, y cuesta tres minutos:** clónalo, y sobre el árbol corre `grep -riIl` de (a) la
+clave por la que identifica a la persona, (b) `payment`, (c) `entitlement`, (d) el término del mercado
+al que quieres servir. **Luego ATRIBUYE cada acierto antes de usarlo.**
+
+**El caso que lo fundó:** `Sundhedsdatastyrelsen/ehdsi`, 1.118 ficheros, **MIT**. `cpr` **285**;
+`payment`, `entitlement`, `self-pay` y `tourist` **0**. **Veredicto en tres minutos: el canal es para
+el residente asegurado y no para el turista médico.** Ninguna página de proyecto dice eso; el código
+sí.
+
+⚠️ **Y el patrón trae su propia trampa, porque los cuatro términos «positivos» de ese mismo censo eran
+RUIDO:** `privat` 282 → **`private` de Java** (1.326 apariciones); `S2` 87 → 10.629 `s2` de hashes
+contra 16 `S2` desnudos; `EHIC` 2 → **las dos dentro de `vEHICle`**. ==> **UN CENSO DENTRO DE UN
+CODEBASE TIENE UN RIESGO QUE UN CENSO SOBRE PROSA NO TIENE: LAS PALABRAS RESERVADAS DEL LENGUAJE. Haz
+`grep -o` y mira las formas antes de creerte un recuento.**
+
+**Dónde más aplicarlo ya, sin esperar una pasada nueva:** cualquier registro estatal que esta KB ha
+tratado como oportunidad — el CKP belga, el FICP francés, los registros de cupo, los registros de
+operador. **Si la clave es un identificador nacional, el extranjero no está en el modelo, y eso suele
+SER la oportunidad: el adaptador que falta.**

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -11,6 +11,96 @@ updated: 2026-12-04
 > para registrar.
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
+
+## 2026-12-05 — cuadragésima pasada (plano del turismo médico electivo: el canal ESTATAL existe, es PERMISIVO y está cerrado al turista médico POR CONSTRUCCIÓN — y la clave de identidad del código lo demuestra)
+
+**Frontera declarada por delante, como exigía la nominación (a) de §253:** la pasada 39 cubrió el
+traslado **NO ELECTIVO** (urgencia, evacuación, repatriación). Esta pasada cubre el **ELECTIVO Y
+PLANIFICADO**: el paciente que elige, planifica y **paga de su bolsillo** un tratamiento en otro país.
+Son planos distintos y la medición de abajo prueba que **el software los separa aún más que la norma**.
+
+★ **EL HALLAZGO CENTRAL, Y ES UNA MEDICIÓN SOBRE BYTES CLONADOS, NO UN ARGUMENTO: la UE construyó el
+canal clínico transfronterizo, lo publicó con licencia PERMISIVA, y el turista médico es exactamente
+el único paciente que ese canal NO PUEDE TRANSPORTAR.**
+Clonado y listado: `Sundhedsdatastyrelsen/ehdsi` — la implementación del **National Contact Point for
+eHealth (NCPeH) de Dinamarca**, parte de **MyHealth@EU**, mantenida por la **autoridad sanitaria
+danesa**, **MIT**, **1.118 ficheros**, con `NCP/ncp_a` (país de origen), `NCP/ncp_b` (país de
+tratamiento), ATNA de auditoría, terminología TSAM, SMP de confianza y un `national-connector`.
+**Y dentro de esos 1.118 ficheros medí, con `grep -riIl`:**
+
+| término | ficheros | lectura honesta |
+|---|---|---|
+| `entitlement` | **0** | no hay lógica de derecho a prestación |
+| `payment` | **0** | no hay lógica de pago |
+| `self-pay` | **0** | el que paga de su bolsillo no existe en el modelo |
+| `tourist` | **0** | — |
+| `cpr` | **285** | ★ el paciente se identifica por el **número de registro civil danés** |
+
+**El canal está cosido a la identidad del residente asegurado. El turista médico no tiene CPR y no
+ejerce un derecho: compra un servicio. Por eso no cabe.** El Estado pavimentó la carretera para el
+paciente con derecho, y el turista médico es el viajero para el que la carretera no se hizo.
+
+**SEGUNDO HALLAZGO, Y ES UN RECUENTO DURO QUE DEFINE UNA TERCERA FORMA DE OFERTA PARA LA FLOTA:**
+
+- `medical tourism` → **593 repositorios**
+- `medical tourism stars:>=10` → **0**
+- `medical tourism stars:>=50` → **0**
+- `health tourism stars:>=10` → **0**
+
+**NO HAY UN SOLO REPOSITORIO EN GITHUB SOBRE TURISMO MÉDICO CON 10 ESTRELLAS O MÁS.** El techo
+absoluto del plano, medido por `sort=stars`, es **7 estrellas** (`Sumbal-Naz23/Medical-Tourism`, sin
+licencia, TypeScript) y el segundo es **6** (`aashutoshrathi/medtour`, MIT, último empuje 2019-11-08).
+La cola son sitios-folleto en HTML, trabajos de curso y planes de negocio.
+★ **FORMA NUEVA, Y ES LA TERCERA QUE LA FLOTA REGISTRA: la ABUNDANCIA CON TECHO.** La pasada 38
+midió un plano con código **abundante y sustantivo**; la 39, un plano con **oferta cero**; esta mide
+**volumen alto sin un solo proyecto serio**. **Un censo por `total_count` habría puntuado este plano
+como el mejor abastecido de travel. Es el peor.** ==> **REGLA OPERATIVA: `total_count` no mide oferta.
+Acompáñalo SIEMPRE de `stars:>=10`; la diferencia entre los dos números ES el hallazgo.**
+
+**TERCER HALLAZGO — LA SILLA DEL OBLIGADO, QUE LA PASADA 39 ENCONTRÓ VACÍA, ESTÁ LLENA AQUÍ, Y LA
+OCUPAN TRES ESTADOS:**
+
+| quién | qué publica | licencia (leída por bytes) |
+|---|---|---|
+| **Sundhedsdatastyrelsen** (autoridad sanitaria danesa) | [`Sundhedsdatastyrelsen/ehdsi`](https://github.com/Sundhedsdatastyrelsen/ehdsi) — su nodo NCPeH completo | **MIT**, 1.078 B, sha `f45505567941`, «Copyright (c) 2024 Sundhedsdatastyrelsen» |
+| **gematik** (agencia alemana de salud digital) | [`gematik/NCPeH-Simulation-API`](https://github.com/gematik/NCPeH-Simulation-API) — simulador del NCPeH | **Apache-2.0**, 11.357 B, sha `c71d239df917` |
+| **gematik** | [`gematik/api-ncpeh`](https://github.com/gematik/api-ncpeh) — la especificación de la API | **EUPL-1.2**, 13.828 B, sha `44905a5dff88` |
+| **CMS** (regulador federal de EE.UU.) | [`CMSgov/hpt-validator`](https://github.com/CMSgov/hpt-validator) + `hpt-validator-cli` + `hpt-tool` | **dominio público EE.UU. + renuncia CC0**, 1.369 B, sha `1dc3471d9b8b`, **idéntico en los tres** |
+
+★ **Y LA MISMA AGENCIA USA DOS LICENCIAS DISTINTAS PARA DOS ARTEFACTOS DEL MISMO PLANO:** gematik
+publica el **simulador** en Apache-2.0 (permisiva, Globant puede construir encima) y la
+**especificación de la API** en **EUPL-1.2 (recíproca)**. **No es un descuido: el código de prueba se
+regala y el contrato de interfaz se protege.** Consecuencia para una propuesta: *se puede derivar del
+simulador y NO se puede derivar de la especificación sin heredar la reciprocidad.* **Léelo artefacto
+por artefacto, nunca organización por organización.**
+
+**CUARTO — EL REGULADOR DE NORTEAMÉRICA NO SOLO PUBLICA EL ESQUEMA: PUBLICA EL EXAMEN.** Clonado:
+`CMSgov/hpt-validator`, **127 ficheros**, TypeScript, v2.6.1, con **cuatro esquemas JSON versionados**
+(`src/schemas/v2.0.0.json`, `v2.1.0`, `v2.2.0`, `v3.0.0`), `src/alert-schemas/`, validadores de CSV y
+de JSON, `src/errors/` y `test/fixtures/`.
+==> **ES LA CONFIRMACIÓN MÁS LIMPIA DE #107 QUE LA FLOTA HA MEDIDO, con los cuatro términos a la vez:
+artefacto legible por máquina, destinatario máquina, PRUEBA PÚBLICAMENTE FALLABLE, y el obligado a
+definir el formato ES ÉL MISMO productor de software.** Y el espejo está en la misma pasada: la vía
+EMEA (**S2** y la Directiva 2011/24/UE) entrega **un formulario a una persona** → `portable document
+S2` **0 repos**, `S2 form healthcare` **0 repos**. **Mismo año, misma industria, mismo tipo de deber;
+destinatario máquina en un lado y humano en el otro. La oferta sigue al destinatario.**
+
+**AGENTES TABLADOS ESTA PASADA (6 filas, todas verificadas por `git ls-remote` y licencia LEÍDA):**
+ver `agents/top.md`. Ninguno es un agente «de turismo médico» — **no existe uno con 10 estrellas** —
+así que lo que se tabla es la capa que un estudio SÍ puede componer: servidores MCP de FHIR,
+barandas entre agente y dato clínico, y el CLI del validador de precios de CMS.
+
+**LO QUE ESTA PASADA CONFIRMA DE LA PASADA 39, Y LO DIGO PORQUE CONFIRMAR TAMBIÉN ES RESULTADO:**
+re-medí `HL7/fhir-ips` a ciegas y salió **167 B, sha `4bbeba0e466d`**, exactamente lo que la 39
+registró. **La pasada 39 tenía razón.** Lo que esta pasada le AÑADE es la *causa* del `NOASSERTION`
+de `openmrs/openmrs-core`: no es una ausencia de información, es **MPL-2.0 con un apéndice de
+responsabilidad clínica** (ver `repos/trending.md`, defecto #23).
+
+**FALSADOR REGISTRADO, para que esto se pueda romper:** que aparezca un repositorio de turismo médico
+con ≥10 estrellas; o que un nodo NCPeH incorpore identidad **no** nacional (un identificador de
+paciente extranjero autopagador). Lo segundo convertiría MyHealth@EU en infraestructura de turismo
+médico y volvería obsoleta la mitad de esta pasada. **Mídelo con `grep -c` sobre la clave de
+identidad, no leyendo el README.**
 
 ## 2026-12-04 — trigesimonovena pasada (plano del traslado del paciente vivo: la oferta abierta la construyó la parte PROTEGIDA por la norma, no ninguna de las dos obligadas, y la FORMA del artefacto lo delata)
 

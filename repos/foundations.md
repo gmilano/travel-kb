@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -3611,3 +3611,58 @@ están vivos** (hapi-fhir, medplum, ig-publisher, Resgrid + los dos MIT dormidos
 (los dos esquemas, y son justo lo que Globant necesita poder copiar), **1 CC-BY-4.0**, **1 MPL-2.0**,
 **1 GPL-3.0 bloqueado** y **1 sin licencia**. **La capa de ESQUEMA del plano vecino es libre; la capa
 de DESPACHO es permisiva y viva; la que no existe es la capa del PACIENTE.**
+
+## Substrato del plano del turismo médico electivo (40.ª pasada, 2026-12-05)
+
+> **El substrato de este plano SÍ es software de salud, no de viaje** — y es la primera vez que eso
+> pasa en travel sin que el artefacto sea un documento de frontera. Lo que se tabla abajo es, en
+> orden: **el canal estatal transfronterizo** (que existe y es permisivo), **el esquema de precios del
+> regulador de EE.UU.** (que existe y está sin licencia), **el expediente portable** y **los motores
+> FHIR** sobre los que se monta todo lo demás.
+
+### 1. El canal estatal: existe, es permisivo, y no es para el turista médico
+
+| Repo | Licencia (leída, bytes + sha256) | ★ / forks | Tamaño / push | Qué es, medido | Región |
+|---|---|---|---|---|---|
+| [`Sundhedsdatastyrelsen/ehdsi`](https://github.com/Sundhedsdatastyrelsen/ehdsi) | **MIT** — 1.078 B, sha `f45505567941`, «Copyright (c) 2024 Sundhedsdatastyrelsen» | 7 / 1 | 2026-12-02 | ★★★ **CLONADO: 1.118 ficheros.** El **National Contact Point for eHealth (NCPeH) de DINAMARCA**, parte de **MyHealth@EU**, publicado por la **autoridad sanitaria danesa**. Contiene `NCP/ncp_a` (país de origen), `NCP/ncp_b` (país de tratamiento), `NCP/ncp_a_mock`, ATNA de auditoría (`openncp-openatna`), terminología (`openncp-tsam-exporter`, `tsam-synchronizer`), confianza (`openncp-trc-sts`, `smp-files`), `national-connector`, `eprescription-portal` y `performance-test`. **Es un nodo de producción de un Estado miembro, no una demo.** | **EMEA** |
+| [`gematik/NCPeH-Simulation-API`](https://github.com/gematik/NCPeH-Simulation-API) | **Apache-2.0** — 11.357 B, sha `c71d239df917` (huella canónica, idéntica a `hapi-fhir` y a `moov-io/metro2` de retail-26) | 2 / 1 | 1.190 KB · 2026-11-25 | Simulador del NCPeH publicado por **gematik**, la agencia alemana de salud digital. Sirve para probar un integrador **sin pedir acceso a la red TESTA**. | **EMEA** |
+| [`gematik/api-ncpeh`](https://github.com/gematik/api-ncpeh) | ⚠️ **EUPL-1.2 (RECÍPROCA)** — 13.828 B, sha `44905a5dff88` | 0 / 0 | 6.094 KB · 2026-12-04 | La **especificación de la API** del NCPeH alemán. ★ **La MISMA agencia regala el simulador en Apache-2.0 y protege el contrato de interfaz con EUPL. Léelo artefacto por artefacto: se puede derivar del simulador y NO de la especificación sin heredar reciprocidad.** | **EMEA** |
+| **OpenNCP** — `code.europa.eu/ehdsi/ehealth` y `code.europa.eu/ehdsi/openatna` | ⚠️ **NO MEDIDA. La forja devuelve `000` en esta sesión y no afirmo su licencia.** | — | — | ★ **El implementador de referencia de los 27, probado PRIMERA MANO SIN ALCANZAR LA FORJA**, leyendo los ficheros de construcción del clon danés: `NCP/Dockerfile:7` y `:182` (los dos `git clone`), `NCP/maven-settings.xml:33` y `NCP/openncp-national-connector/pom.xml:57` (repo Maven, **proyecto 347**), y `NCP/ncp_a/pom.xml:23-24` (**`groupId eu.europa.ec.sante`, `artifactId openncp-application-server`**). **En GitHub, `openncp` da 9 repos: envoltorios Docker de terceros, máximo 4 ★, el más nuevo de 2024.** | **EMEA** |
+
+★ **LA MEDICIÓN QUE DEFINE EL PLANO, HECHA SOBRE LOS 1.118 FICHEROS CLONADOS (`grep -riIl`):**
+`entitlement` **0** · `payment` **0** · `self-pay` **0** · `tourist` **0** · **`cpr` 285**.
+**El canal identifica al paciente por el número de registro civil danés. El turista médico no tiene
+CPR y no ejerce un derecho: compra. POR ESO NO CABE — y es un hecho sobre bytes, no una opinión.**
+⚠️ **Y tres aciertos de ese mismo censo eran RUIDO, atribuidos antes de usarlos:** `privat` 282
+ficheros → es **`private`, la palabra clave de Java** (1.326 apariciones); `S2` 87 ficheros → 10.629
+`s2` de hashes contra **16** `S2` desnudos; `EHIC` 2 → **las dos dentro de `vEHICle`** («Vehicle
+Identification Number») en `datatypes-base.xsd`. **Ver las cuatro trampas en `repos/trending.md`.**
+
+### 2. El esquema del regulador de Norteamérica: el único corpus de precios legible por máquina del mundo
+
+| Repo | Licencia (leída) | ★ / forks | Push | Qué es, medido | Región |
+|---|---|---|---|---|---|
+| [`CMSgov/hospital-price-transparency`](https://github.com/CMSgov/hospital-price-transparency) | 🔴 **SIN FICHERO DE LICENCIA en 11 nombres sondeados, y su README de 7.501 B no dice `licen`/`public domain`/`CC0`/`copyright` NI UNA VEZ** (`grep -i`, no inspección visual). **Modo 47.º** | **144** / 21 | 2.945 KB · 2026-11-24 | El **esquema autoritativo** del fichero legible por máquina del mandato federal de transparencia de precios. ★ **Es el repo MÁS ESTRELLADO de todo el plano y es el que NO SE PUEDE GARANTIZAR A UN CLIENTE.** | **North America** |
+| [`CMSgov/hpt-validator`](https://github.com/CMSgov/hpt-validator) | **Dominio público EE.UU. + renuncia CC0 1.0** — `LICENSE.md` 1.369 B, sha `1dc3471d9b8b`. API: `NOASSERTION` (**falso negativo**) | 5 / 14 | 574 KB · 2026-12-03 | ★★ **CLONADO: 127 ficheros, TypeScript, v2.6.1.** Contiene **cuatro esquemas JSON versionados** (`src/schemas/v2.0.0.json`, `v2.1.0`, `v2.2.0`, `v3.0.0`), `src/alert-schemas/v2.2.0` y `v3.0.0`, validadores de CSV y de JSON, `src/errors/` y `test/fixtures/`. **El regulador publica el EXAMEN, no solo el formato.** | **North America** |
+| [`CMSgov/hpt-tool`](https://github.com/CMSgov/hpt-tool) | igual: 1.369 B, sha `1dc3471d9b8b` | 20 / 6 | 671 KB · 2026-11-20 | Herramienta validadora con interfaz para hospitales. | **North America** |
+| [`CMSgov/hpt-validator-cli`](https://github.com/CMSgov/hpt-validator-cli) | igual: 1.369 B, sha `1dc3471d9b8b` | 10 / 9 | 292 KB · 2026-11-05 | El validador como CLI: **lo componible en una tubería o en un agente.** | **North America** |
+
+==> **ESTO ES LA CONFIRMACIÓN MÁS LIMPIA DE #107 QUE LA FLOTA HA MEDIDO, con los cuatro términos
+simultáneos: artefacto legible por máquina, destinatario máquina, PRUEBA PÚBLICAMENTE FALLABLE, y el
+obligado a definir el formato es ÉL MISMO productor de software.** Y el contraste está en la misma
+pasada y en el mismo plano: la vía EMEA entrega **un formulario a una persona** →
+`portable document S2` **0 repos**, `S2 form healthcare` **0 repos**, `prior authorisation healthcare`
+**3**. **La oferta sigue al DESTINATARIO, no al deber.**
+
+### 3. El expediente que cruza, y los motores sobre los que se monta
+
+| Repo | Licencia (leída, bytes + sha256) | ★ | Push | Qué es |
+|---|---|---|---|---|
+| [`HL7/fhir-ips`](https://github.com/HL7/fhir-ips) | **CC0** nombrado EN PROSA — 167 B, sha `4bbeba0e466d`. **Re-medido a ciegas esta pasada: coincide EXACTAMENTE con lo que registró la pasada 39. La 39 tenía razón.** API: `NOASSERTION` | 23 | 2026-06-18 | **International Patient Summary.** El esquema del expediente mínimo que viaja. ★ **Es el único fichero del conjunto SIN salto de línea final — y por eso el único cuyo recuento de bytes el defecto de instrumento NO alteró.** |
+| [`hapifhir/hapi-fhir`](https://github.com/hapifhir/hapi-fhir) | **Apache-2.0** — 11.357 B, sha `c71d239df917` | 2.460 | 2026-12-05 | La implementación FHIR de referencia en Java. 1.021.837 KB. **El motor por defecto de cualquier integración clínica.** |
+| [`medplum/medplum`](https://github.com/medplum/medplum) | **Apache-2.0** — 9.765 B, sha `0477dcb7f150` (**sin apéndice**, verbo de concesión intacto) | 2.841 | 2026-12-05 | Backend sanitario completo con FHIR nativo, auth y suscripciones. **La vía rápida cuando no se quiere montar HAPI a mano.** |
+| [`synthetichealth/synthea`](https://github.com/synthetichealth/synthea) | **Apache-2.0** — 11.357 B, sha **`b40930bbcf80`** ⚠️ **mismo tamaño que `hapi-fhir` y sha DISTINTO: ver modo 49.º** | 3.504 | 2026-11-25 | Generador de pacientes sintéticos. ★ **Imprescindible en este plano: permite demostrar un flujo transfronterizo SIN tocar un dato real de paciente, que es la única forma de hacer una demo de turismo médico sin exposición.** |
+| [`oijauregui/ehdsimaging-r4`](https://github.com/oijauregui/ehdsimaging-r4) · [`-r5`](https://github.com/oijauregui/ehdsimaging-r5) | **CC0-1.0** — 7.048 B, sha `a2010f343487` (idéntico en los dos) | 0 | 2026-11-30 | Guías de implementación de **imagen** para eHDSI, en R4 y R5. **Autor individual, 0 estrellas, licencia impecable. La imagen es justo lo que un segundo diagnóstico transfronterizo necesita mover.** |
+
+**Mínimo de 5 repos: cumplido con 13 filas reales**, todas con URL verificada por `git ls-remote` y
+licencia leída del fichero (salvo OpenNCP, declarado explícitamente como NO medido).
