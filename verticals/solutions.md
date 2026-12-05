@@ -2044,3 +2044,59 @@ esquema, ni repo. Es el centro de la Receta 121.**
 - **No hay un «Odoo de la salud» permisivo.** El único peso clínico con MIT es un **visor**, no un
   sistema de gestión. **Consecuencia comercial directa: en este plano Globant integra y compone; no
   parte de una base propia permisiva, porque no existe.**
+
+## Añadido 2026-12-05 (pasada 41) — verticales del plano del cupo de visitante a sitio limitado
+
+### El nivel de plataforma: 24 consultas de código, 23 ceros exactos y UN acierto que NO es del plano
+
+**Instrumento heredado de retail-27 y aplicado a las plataformas que ESTA KB ya tiene tabladas** (no a
+las de otra industria): `gh api -X GET search/code -f q='repo:owner/name "término"'`.
+
+| Plataforma | `timed entry` | `visitor quota` | `capacity limit` | `permit lottery` |
+|---|---|---|---|---|
+| [Qloapps/QloApps](https://github.com/Qloapps/QloApps) | 0 | 0 | 0 | 0 |
+| [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | 0 | 0 | **1** | 0 |
+| [digital-druid/hoteldruid](https://github.com/digital-druid/hoteldruid) | 0 | 0 | 0 | 0 |
+| [odoo/odoo](https://github.com/odoo/odoo) | 0 | 0 | 0 | 0 |
+| [frappe/erpnext](https://github.com/frappe/erpnext) | 0 | 0 | 0 | 0 |
+| [opentripplanner/OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner) | 0 | 0 | 0 | 0 |
+
+★ **ATRIBUÍ EL ÚNICO ACIERTO EN VEZ DE CONTARLO: el `capacity limit` de Kamra está en
+`docs-site/go-live.md`, un documento de despliegue** (límites de capacidad del servidor). **No es el
+plano.** ⇒ **24 consultas, 24 ceros efectivos. OCTAVA industria consecutiva de la flota con el mismo
+resultado en el nivel de plataforma, y la segunda establecida por búsqueda de CÓDIGO en vez de por
+inferencia.**
+
+### Lo que el nivel de plataforma SÍ aporta, y es más de lo que el cero sugiere
+
+El cero **no** significa que las plataformas sean inútiles aquí. Significa algo más preciso y más
+vendible: **la plataforma trae el modelo de datos de INVENTARIO Y RESERVA —unidad, fecha, franja,
+titular, precio, cancelación— y no trae NADA de la asignación REGULADA de ese inventario.**
+
+| Plataforma | Qué se reutiliza tal cual | Qué hay que construir encima |
+|---|---|---|
+| **QloApps** (reservas, 8 menciones previas en este KB) | Inventario por fecha, tarifas, reserva, titular, cancelación | **Aforo duro por franja**, sorteo, nominatividad, antibot, no-show |
+| **Kamra PMS** | Calendario y disponibilidad | Lo mismo; y ⚠️ **esta plataforma ya cambió de licencia en 48 h una vez (pasada 2 de este KB): verificar antes de cotizar** |
+| **hoteldruid** | Reserva simple autoalojada, PHP | Todo lo regulado |
+| **Odoo / ERPNext** | Facturación, caja, el ticket como producto | Todo lo regulado |
+| **OpenTripPlanner** | **El trayecto HASTA la puerta** — y en este plano importa: un cupo con hora obliga a llegar a una hora | Nada del cupo; es la pieza complementaria |
+| **WeLibAppt / WeTravel** (APAC) | **El modelo de gestor de cupo YA MODELADO** (dos perfiles, 门票预约) | ⛔ **Nada: SIN LICENCIA. Se lee como especificación, no se usa como código** |
+
+### La capa que ninguna plataforma trae y que es el producto
+
+1. **Aforo duro por franja horaria**, no por día. Machu Picchu vende **circuitos con hora**; el Fuji
+   tiene **tope diario de 4.000 en Yoshida** con control en el **punto de entrada al sendero**.
+2. **Nominatividad.** El sistema *Tu Boleto* de Perú emite **el billete a nombre del comprador** y da
+   **15 minutos para pagar**. Eso es una regla de negocio, no un detalle de UI.
+3. **Reparto cuando la demanda supera la oferta**: sorteo, cola, o liberación por tramos. **Cero código
+   abierto en el mundo** (`park permit lottery` 0; `recgov-lottery` sólo ANALIZA las probabilidades y
+   está sin licencia).
+4. **Integridad frente a automatización.** `rmccrystal/recreation-gov-bot` (26 ★, sin licencia) **crea
+   reservas automáticamente**, y 22 de los 30 repos principales del plano son del lado de la demanda.
+   **Si el cliente es el sitio, su estate open source es ADVERSARIO.**
+5. **Reventa y traspaso.** El billete nominativo sólo funciona si el traspaso está modelado.
+
+⇒ **PATRÓN DE ENTRADA: NO se parte de un framework vacío. Se parte de QloApps o del PMS que el sitio ya
+opera para el inventario y la caja, se lee `WeLibAppt` como ESPECIFICACIÓN del perfil de gestor, y se
+construye la capa 1–5 como desarrollo nuevo.** Es la reformulación, en este plano, de la ley que esta
+KB ya tiene: **el libro mayor es gratis; la computación regulada es desarrollo nuevo.**

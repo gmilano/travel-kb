@@ -2063,6 +2063,54 @@ aun así incomparable entre centros, y eso CMS no lo resuelve.
 **HUECO DECLARADO:** no alcancé **Canadá** (ni provincias, ni cobertura de tratamiento fuera de
 provincia). No hay en esta pasada ninguna medición canadiense. **Dicho para que el silencio no se lea
 como cobertura.**
+
+#### Añadido 2026-12-05 (pasada 41) — NORTH AMERICA · el cupo de visitante: ★ LA ÚNICA REGIÓN CON EL CÓDIGO, Y ESTÁ DESMONTANDO LA MITAD DE LA NORMA QUE LO PRODUJO
+
+**Es la región del plano en oferta de código y la única con una API pública documentada — y en 2026 el
+Servicio de Parques está RETIRANDO la reserva de entrada en sus parques más saturados.** Las dos cosas a
+la vez, y la combinación es la oportunidad.
+
+**La norma, con fecha y con el conflicto declarado:**
+- **Arches** no implementa entrada con hora en 2026. **Yosemite** termina su sistema de reserva.
+  **Glacier** no exige reserva de vehículo para todo el parque, **pero sí billete anticipado para el
+  shuttle de Going-to-the-Sun Road, desde los 2 años de edad.**
+- **Rocky Mountain CONSERVA** su sistema en meses de pico, **desde el 22 de mayo**. ⚠️ **CONFLICTO DE
+  FUENTES REGISTRADO, NO PROMEDIADO: una fuente da fin el 12 de octubre y otra el 19 de octubre de 2026.**
+- ⚠️ **Mount Rainier: SIN RESOLVER.** Usa entrada con hora en accesos selectos desde 2024; un medio
+  informó de su retirada para 2026 y **el NPS cambió después la redacción de su página y declaró que las
+  decisiones sobre entrada con hora en parques concretos siguen EN DISCUSIÓN y no están finalizadas.**
+  **No se cotiza sobre esto.**
+- **Reservas dirigidas que siguen en pie:** Cadillac Summit (Acadia) y Angel's Landing (Zion).
+- **No hay una norma federal única de entrada con hora: la decisión es parque por parque**, y en 2026 la
+  anunció el Departamento del Interior. **Eso es una unidad de venta: 400+ unidades del sistema, cada una
+  decidiendo por su cuenta.**
+
+**La oferta, medida:** `recreation.gov` **165 repos / 9 con ≥10 ★**, `national park reservation`
+**163 / 2**, `campground reservation` **105 / 2**, `RIDB` **13 / 2**. **De los 30 primeros: 22 del lado de
+la DEMANDA, 0 del lado del ASIGNADOR, 8 clientes de API neutros.**
+
+★★★ **EL HALLAZGO REGIONAL, Y ES UN EXPERIMENTO NATURAL QUE REFINA LA TENDENCIA 114 HEREDADA DE
+retail-27:** si la oferta sigue al artefacto con fecha que un portero comprueba, **retirar la entrada con
+hora de Yosemite debería haber matado el estate. No lo hizo:** `camply` tiene commit humano del
+**2026-11-20**, `Campertron` commiteó **hoy**, `lookout_hunter` y `x402-campsites` el **2026-11-19**.
+⇒ **Porque lo que la retirada elimina es una VENTANA DE ADMISIÓN («puedes entrar entre 9 y 11»), y lo que
+produce la oferta es la UNIDAD NOMINADA DE INVENTARIO ESCASO («parcela 42 el día D», «permiso del sendero
+X el día D»), que NO se ha retirado.** Confirmación por medición: `timed entry reservation` **35 / 2** y
+`yosemite reservation` **8 / 0** contra `recreation.gov` **165 / 9**. **La ventana no genera código porque
+no hay nada que perder frente a un competidor; la parcela sí.**
+
+**Oportunidad NA, en orden de cobrabilidad:**
+1. **Auditoría de integridad de cola para el gestor del sitio.** Su estate open source es **adversario**:
+   22 de 30 repos sirven al contendiente y uno (`recreation-gov-bot`, 26 ★) **crea reservas solo**.
+   **La primera hora facturable es enseñarle al cliente lo que ya existe contra él.**
+2. **El motor de asignación**, que **no existe** (`recreation-gov/allocation-engine`, control negativo,
+   muerto). Sorteo auditable, liberación por tramos, antibot, nominatividad.
+3. **Saneamiento de dependencia:** quien use `camply` hereda una **credencial de cuenta de servicio
+   compartida** y una dependencia del **endpoint de reserva no documentado**. Trabajo acotado, caro de
+   descubrir en producción.
+4. **Unidad de facturación de la región: parque × temporada × ciclo de decisión anual**, porque la
+   política se decide parque por parque y cambió en 2026.
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -3940,6 +3988,52 @@ facilitador** (Receta 126), facturable como retainer **porque Turquía está en 
 Apache-2.0 y protege la especificación de la API en EUPL-1.2. Se puede derivar del simulador; NO de la
 especificación sin heredar reciprocidad. Léase artefacto por artefacto, nunca organización por
 organización.**
+
+#### Añadido 2026-12-05 (pasada 41) — EMEA · el cupo de visitante: LA REGIÓN CON LA NORMA DE AI, LA PRESIÓN DE AFORO Y CERO CÓDIGO DE SITIO
+
+**EMEA tiene el marco regulatorio más denso del mundo para la capa AI y prácticamente nada publicado
+para la capa de cupo.** Es la región donde el plano se vende como gobernanza, no como herramienta.
+
+**La norma:**
+- **Reglamento (UE) 2024/1689 (Ley de AI)** exige **transparencia, evaluación de riesgo y supervisión
+  humana**, y aplica a cualquiera que opere en la región. En un sistema que **reparte un bien escaso entre
+  personas**, eso es directamente pertinente: un sorteo o una cola priorizada es una decisión automatizada
+  sobre personas.
+- **Reglamento (UE) 2024/1028** sobre plataformas de alquiler de corta duración, **con efecto en mayo de
+  2026**: es la pieza de datos de alojamiento que acompaña a la presión de aforo.
+- El material de la **senda de transición turística de la UE** sitúa explícitamente la AI como
+  herramienta frente al **exceso de turismo**, y a la vez abre las preguntas de **gobernanza de datos**.
+
+**La demanda, medida por encuesta (y se dice que es encuesta):** **EY** informa de que **más del 80 % de
+los viajeros** declaran que el exceso de turismo influye en sus decisiones, y la respuesta más común es
+**desplazar el viaje a temporada baja** — es decir, **el propio mercado está pidiendo gestión de aforo.**
+**Marriott (EMEA)** sitúa en **la mitad** los viajeros que ya usan AI para planificar, **frente al 26 %
+de hace dos años.**
+
+**El mercado de la capa AI, y aquí sí hay cifra:** las startups europeas de AI en viajes levantaron
+**USD 158 M en los tres primeros trimestres de 2026**, **más del 20 % de toda la financiación de riesgo
+europea divulgada del año** en el sector. **Booking Holdings** supera el **70 % de cuota OTA** en Europa y
+está **designada gatekeeper**.
+
+⚠️ **LA OFERTA DE SITIO ES ESENCIALMENTE CERO, Y LO MEDÍ SITIO POR SITIO:** `Pompeii tickets` **2 / 1**,
+`Acropolis tickets` **1 / 0**, `Sagrada Familia tickets` **7 / 0**, `entradas Alhambra` **2 / 0**,
+`Alhambra entradas` **2 / 0**. **Ni un repo con tracción para los sitios de aforo más tensionados del
+mundo.** ⚠️ **Y un límite propio declarado: NO lancé consultas en alemán, francés, italiano ni griego.
+Los ceros de EMEA son ceros de consulta en inglés y español. Más débiles que los de NA.**
+
+★ **EL HALLAZGO QUE CAMBIA EL PITCH EN ESTA REGIÓN:** la Ley de AI convierte el reparto automatizado de
+un cupo en **un sistema que debe poder explicarse**. Y lo que el mercado abierto ofrece para ese reparto
+es **nada**, mientras el estate que sí existe (165 repos en NA) está construido **para ganarle a la cola**.
+⇒ **En EMEA no se vende «un sistema de reservas». Se vende EL EXPEDIENTE DEFENDIBLE DEL REPARTO: la
+regla, la trazabilidad, la supervisión humana y la prueba de que el sorteo fue el sorteo.** Es la
+transposición a este plano de la línea que esta KB ya ha escrito en otros: **se vende el registro
+defendible.**
+
+**Oportunidad EMEA:** (1) expediente de conformidad de la asignación bajo 2024/1689 para sitios y
+ciudades; (2) gestión de aforo con desplazamiento a temporada baja, que es lo que el 80 % de los viajeros
+pide; (3) la capa de datos de 2024/1028 con efecto mayo 2026; (4) **unidad de facturación: sitio ×
+temporada × expediente de conformidad**, con renovación anual.
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -5664,6 +5758,58 @@ Es la nominación (f) de §262 y el complemento natural de la garantía de pago.
 árabe** — exactamente el hueco que healthcare-22 encontró decisivo en APAC, dejado abierto a
 conciencia. **No alcancé** Japón (Ley de Ventas a Plazos ni régimen de visado médico), Indonesia,
 Filipinas, Tailandia a nivel normativo primario, Singapur, Vietnam, Hong Kong ni Nueva Zelanda.
+
+#### Añadido 2026-12-05 (pasada 41) — APAC · el cupo de visitante: ★ LA ÚNICA REGIÓN QUE ESTÁ CONSTRUYENDO EL PORTERO EN 2026, Y LA TENDENCIA 114 PREDICE QUE LA OFERTA LLEGARÁ DESPUÉS
+
+**Mientras NA y LATAM desmontan la capa de asignación anticipada, APAC la está levantando.** Es la
+inversión regional de esta pasada y es un test prospectivo con fecha.
+
+**La norma, con fecha:**
+- **Monte Fuji.** Tasa de **¥4.000** por escalador, **en las cuatro rutas**, y **proceso de entrada
+  obligatorio** por **Yamanashi o Shizuoka** antes de pasar los **controles del punto de entrada al
+  sendero**. **Tope diario de 4.000 escaladores en la ruta Yoshida** (excluidos huéspedes de refugio).
+  Pago en efectivo *in situ* o por adelantado en el **sistema de reserva en línea**. Y un rasgo que
+  conviene no pasar por alto: **el acceso exige además superar una prueba.**
+  ⚠️ **CONFLICTO DE FUENTES REGISTRADO:** una fuente sostiene que los ¥4.000 aplican a las cuatro rutas
+  desde 2026; otra que desde el **2025-05-09** aplican a Fujinomiya, Gotemba y Subashiri. **Y una cifra de
+  ~240.000 escaladores en 2026 que NO pude verificar contra recuento oficial: no se cita como dato.**
+- **China** opera reserva de área escénica (**景区预约**) y de entrada (**门票预约**) a gran escala. ⚠️
+  **No alcancé normativa primaria china: lo que sigue es evidencia de CÓDIGO, no de norma.**
+
+**La oferta — y aquí hay que leer dos veces, porque el número crudo MIENTE:**
+Crudo: **`景区预约` 123 / 25**, **`门票预约` 70 / 18**, **`入山料` 46 / 14**. Leído así, APAC superaría a
+NA. 🔴 **Es ruido: los primeros puestos de las tres consultas son IDÉNTICOS entre sí Y con el control
+negativo `冰箱修理` («reparación de refrigeradores»): `Dujltqzv/Some-Many-Books` 26.942 ★,
+`cirosantilli/china-dictatorship` 3.397 ★, `gege-circle/.github` 2.141 ★. Son repos con bloques enormes
+de texto CJK que casan con CUALQUIER consulta CJK** (mecanismo completo en `repos/trending.md` y §267).
+⛔ **Y `stars:>=10` AMPLIFICA el error en vez de corregirlo: todos los repos-blob son de estrellas altas.**
+
+**Oferta APAC REAL tras atribuir: DOS repos**, `nanbouking/WeTravel` (**383 ★**, 540 ficheros, portal de
+景区 con 景点预约 y 停车预约) y `nanbouking/WeLibAppt` (**138 ★**, 468 ficheros, 门票预约 de museo **con
+perfil de VISITANTE y perfil de GESTOR**). **Mismo autor (`易公子`), mismo día (2024-12-28), y LOS DOS SIN
+FICHERO DE LICENCIA en 11 variantes.** `富士山 登山` **2 / 0**, `入場予約` **7 / 1**,
+`예약 국립공원` **1 / 0**.
+
+★★ **EL TEST PROSPECTIVO, Y ES EL ENTREGABLE DE ESTA REGIÓN: el Fuji creó en 2025–2026 las DOS
+condiciones de la Tendencia 114 —un artefacto con fecha (el proceso de entrada pagado) y un portero que
+lo comprueba (los controles del sendero)— y la oferta japonesa SIGUE EN CERO (`富士山 登山` 2 / 0, `入山料`
+cero real tras atribuir).** ⇒ **PREDICCIÓN REGISTRADA: si la 114 es correcta, debe aparecer oferta
+japonesa permisiva alrededor de la temporada de escalada de 2027. Si la temporada 2027 pasa con la tasa,
+el tope y los controles en vigor y la oferta sigue en cero, LA 114 ESTÁ INCOMPLETA en su término de
+portero y habrá que añadir el término que falta: probablemente QUIÉN está obligado a publicar.**
+
+⚠️ **La hipótesis competidora, dicha por delante para que no se pueda ganar por ambigüedad:** el obligado
+japonés es una **prefectura**, y la pasada 40 de este KB ya estableció (§258) que **hay que preguntar si
+el obligado publicaría en GitHub siquiera.** **Una prefectura japonesa probablemente no.** Si eso es lo
+que explica el cero, **el cero NO refuta la 114: la limita a obligados que publican.** Las dos lecturas se
+distinguen en 2027 mirando **dónde** aparece el código, no si aparece.
+
+**Oportunidad APAC:** (1) **es la región donde se construye el asignador**, porque es donde el portero se
+está creando; (2) `WeLibAppt` se lee como **especificación del perfil de gestor** —la mejor que existe en
+abierto— y **no se usa como código**; (3) **regularización de derechos**: 521 ★ de oferta regional sin
+licencia, y pedir un fichero de licencia es el arreglo más barato del plano; (4) **unidad de facturación:
+sitio × temporada × tope diario**, porque el tope es el parámetro que el regulador mueve.
+
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -7535,6 +7681,61 @@ lado DESTINO del flujo más grande del mundo.
 **HUECOS DECLARADOS:** no alcancé Argentina, Chile, Perú, Uruguay, Paraguay, Ecuador, Bolivia,
 Venezuela, Centroamérica ni el Caribe. **No se corrió ninguna consulta de normativa primaria en
 portugués.**
+
+#### Añadido 2026-12-05 (pasada 41) — LATAM · el cupo de visitante: ★ EL RÉGIMEN DE CUPO MÁS RICO DEL MUNDO, EL REGULADOR DE AI MÁS AVANZADO DE LA REGIÓN, Y CERO CÓDIGO. ES LA MEJOR OPORTUNIDAD DEL PLANO
+
+**Esta es la región que mejor corrige el hueco que las pasadas 38, 39 y 40 señalaron, y el motivo es que
+aquí coinciden tres cosas que no coinciden en ninguna otra parte: el cupo más tensionado del planeta, un
+Estado que acaba de REESCRIBIR cómo lo vende, y una ley de AI con reglamento ya publicado.**
+
+**La norma, con fecha y con lo que está en conflicto marcado:**
+- **Machu Picchu.** Tope diario **5.600 en temporada alta** y **4.500 en temporada baja**; **Red de
+  Caminos Inca 750/día**. Temporada alta: **19 de junio a 2 de noviembre**, más **1 de enero** y **30–31 de
+  diciembre**. ⇒ **Hoy, 5 de diciembre, rige el tope de 4.500.**
+- **Sistema nuevo:** venta directa en la plataforma **Tu Boleto** desde el **2026-09-22** como **piloto de
+  30 días**, con **15 minutos para pagar** y **billete emitido A NOMBRE DEL COMPRADOR**. El Ministerio de
+  Cultura precisa que **cambia CÓMO se vende, no CUÁNTOS entran.**
+- **Se eliminó el modelo de reserva anticipada** y se liberaron **más de 90.000 entradas** para el resto
+  de 2026. ⚠️ **FUENTE ÚNICA: las resoluciones ministeriales N° 333-2026-MC y 334-2026-MC las da un solo
+  medio y NO pude confirmarlas en fuente oficial. No se cita como hecho establecido.**
+- **1.000 entradas/día** se venden en persona en la oficina de **Machu Picchu Pueblo**.
+- **Estudio técnico de capacidad PENDIENTE**, anunciado para fijar un límite nuevo en 2026 y **sin
+  resultado publicado**. ⇒ **El parámetro central del plano está, hoy, abierto.**
+- **AI:** ★ **Perú es el regulador de AI más avanzado de la región** — ley de 2023 con **reglamento de
+  septiembre de 2025** y **niveles de riesgo al estilo de la Ley de AI de la UE** — y el Estado afirma
+  haber lanzado **el primer asistente de viaje conversacional oficial de Sudamérica** en su plataforma
+  nacional de turismo.
+- **Brasil:** Embratur introdujo formación en AI en **marzo de 2026** y el país aprobó su **Programa de
+  Innovación y Competitividad Turística en abril de 2026**; **sin norma de AI específica de turismo**.
+  **México:** estrategia turística de **junio de 2026** con datos y tecnología entre cinco prioridades y
+  modelos de destino inteligente; **sin norma de AI de turismo**.
+
+**La oferta, medida y en cero:** `boleto Machu Picchu` **1 / 0**; **`Machu Picchu` 191 repos y CERO con
+≥10 ★**; `Inca Trail` **11 / 0**; `Galapagos permit` **0**; `Torres del Paine reserva` **0**;
+`Iguazu reserva` **0**; `reserva parque nacional` **4 / 0**; `capacidad de carga turistica` **0**;
+`aforo turistico` **1 / 0**. ★ **Corrí las consultas EN ESPAÑOL antes de declarar la región vacía, que es
+la regla que retail-27 estableció: los ceros de LATAM son CEROS INFORMADOS, no silencio.** ⚠️ **No corrí
+portugués para normativa primaria brasileña: hueco declarado, heredado de la pasada 40.**
+
+★★★ **EL HALLAZGO DE LA REGIÓN, Y ES EL MÁS VENDIBLE DEL PLANO: el sitio con el cupo más disputado del
+mundo acaba de poner en producción un sistema con reglas de negocio DURAS —nominatividad, ventana de pago
+de 15 minutos, tope por circuito y hora, venta presencial reservada— y el mercado abierto tiene UN repo
+sobre su billete y NINGUNO con tracción.** Y a diferencia de NA, **aquí el Estado no está retirando el
+régimen: está reconstruyendo el CANAL** (piloto de 30 días, estudio de capacidad abierto). ⇒ **Un canal
+recién estrenado, con piloto, es exactamente el momento en que un cliente estatal compra.**
+🔴 **Y la 114 lo explica sin contradicción: Perú eliminó LA RESERVA ANTICIPADA (una ventana) y conservó LA
+ENTRADA NOMINATIVA CON CIRCUITO Y HORA (la unidad nominada). Misma distinción que explicó Yosemite, en el
+hemisferio opuesto y con el signo político contrario.**
+
+**Oportunidad LATAM:** (1) **el asignador auditable para un Estado que YA regula AI por niveles de
+riesgo** — Perú es el único sitio del mundo donde el dueño del cupo y el regulador de AI son el mismo
+Estado, y eso hace que el expediente de explicabilidad sea requisito y argumento a la vez; (2)
+**antirreventa sobre el billete nominativo**, que es la regla que Tu Boleto acaba de introducir; (3)
+**el estudio de capacidad pendiente**: quien construya el modelo de aforo entra antes de que el parámetro
+se fije; (4) Galápagos, Torres del Paine, Iguazú: **cupo soberano, cero código, cero repos**;
+(5) **unidad de facturación: sitio × circuito × franja horaria × temporada**, porque así está definido el
+tope en la resolución peruana.
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -8489,6 +8690,42 @@ producto.
 - **Ningún repositorio de esta pasada fue EJECUTADO.** Todo está clonado o listado. **La primera hora
   facturable de la Receta 124 es una prueba de viabilidad, no una construcción.**
 
+
+### Añadido 2026-12-05 (pasada 41) — posicionamiento que se sigue del plano del cupo de visitante a sitio limitado
+
+**La frase de apertura, y es la única del plano que se sostiene en las cuatro regiones:**
+> *«Hay 165 repositorios abiertos sobre el sistema de cupo de sus parques. Veintidós de los treinta
+> principales están construidos para GANARLE a su cola, uno reserva solo, y ninguno —cero— sirve para
+> REPARTIR. Su estate open source es su adversario. Empecemos midiéndolo.»*
+
+**Por qué funciona:** es verificable en una tarde por el propio cliente, no pide creer nada, y **convierte
+la primera hora facturable en una AUDITORÍA en vez de un BUILD** — el mismo movimiento que retail-27
+encontró en su plano (la auditoría de cobertura de listas antes del desarrollo).
+
+**Posicionamiento por región, sin repetir el pitch:**
+- **NA — vender la INTEGRIDAD y el saneamiento.** El cliente es el gestor del sitio y la política cambió
+  en 2026 parque por parque. Entregables: auditoría de abuso de cola, motor de asignación (no existe),
+  saneamiento de la credencial compartida y de la dependencia del endpoint no documentado de `camply`.
+- **EMEA — vender el EXPEDIENTE.** El Reglamento (UE) 2024/1689 convierte el reparto automatizado en una
+  decisión que hay que poder explicar. No se vende software de reservas, se vende la trazabilidad del
+  sorteo y la supervisión humana.
+- **APAC — vender la CONSTRUCCIÓN y los DERECHOS.** Es la única región levantando el portero (Fuji 2026).
+  Y hay 521 ★ de oferta regional sin licencia: pedir el fichero de licencia es el arreglo más barato que
+  este KB puede recomendar.
+- **LATAM — vender el CANAL RECIÉN ESTRENADO.** Perú es el único Estado del mundo que es a la vez dueño
+  del cupo más disputado y regulador de AI por niveles de riesgo. El estudio de capacidad está abierto.
+
+**La objeción que llegará, y la respuesta medida:** *«esto ya está resuelto, hay cientos de repos».*
+**Respuesta: 165 repos, 9 con diez estrellas o más, 22 de los 30 principales del lado de la demanda, CERO
+del lado del asignador, y el repo que debería existir (`recreation-gov/allocation-engine`) no existe —lo
+comprobé como control negativo.** Y la pieza con más tracción (`camply`, 657 ★, MIT impecable) **no es
+desplegable tal cual.**
+
+⚠️ **LO QUE NO SE PROMETE:** ningún repositorio fue EJECUTADO en esta pasada; no se afirma conformidad
+funcional de ninguna pieza con ningún régimen; y la medición de oferta en CJK quedó **corregida a la
+baja** después de atribuir el ruido — **si alguien citó «25 repos chinos de reserva» desde este KB, es
+falso: son dos.**
+
 ## Market size — addendum de la pasada 40 (turismo médico electivo)
 
 **La regla de esta KB se aplica sin excepción: o se dice la medida, o se dice el rango.** Aquí hay que
@@ -8539,3 +8776,65 @@ separados.**
 | `CKP` (Bélgica) y `FICP` (Francia) | **SIGUEN SIN BUSCAR** | Ítem abierto heredado de retail-26; **no es de este plano y no lo toqué. Se traslada intacto.** |
 | Ningún repositorio fue EJECUTADO | **DECLARADO** | Todo clonado o listado. **No se afirma conformidad funcional de ninguna pieza con ningún perfil.** |
 | `woocommerce`, `magento2` y similares de otras KBs | **NO APLICA** | — |
+
+
+## Market size — addendum de la pasada 41 (cupo de visitante a sitio limitado)
+
+**La regla de esta KB se aplica otra vez sin excepción, y es la NOVENA confirmación consecutiva de la
+regla de retail 8/10/23: NO EXISTE cifra, global ni regional, del gasto en HERRAMIENTA de este plano.**
+Ni de software de gestión de aforo, ni de asignación de permisos, ni de entrada con hora. **Lo buscado y
+no encontrado se dice, para que el silencio no se lea como cobertura.**
+
+**Lo único que sí es contable son los PARÁMETROS DEL RÉGIMEN, y son duros porque son actos
+administrativos enumerables:**
+
+| unidad contable | valor | fuente |
+|---|---|---|
+| Machu Picchu, tope diario temporada alta | **5.600** | Ministerio de Cultura (vía Andina) |
+| Machu Picchu, tope diario temporada baja | **4.500** | ídem — **es el que rige hoy** |
+| Red de Caminos Inca | **750/día** | ídem |
+| Machu Picchu, venta presencial | **1.000/día** en Machu Picchu Pueblo | ídem |
+| Entradas liberadas al eliminar la reserva anticipada | **>90.000** para el resto de 2026 | ⚠️ **fuente única** |
+| Ventana de pago de *Tu Boleto* | **15 minutos**, billete nominativo | Ministerio de Cultura (vía Andina) |
+| Monte Fuji, tasa | **¥4.000** por escalador | prensa sectorial, **conflicto de alcance registrado** |
+| Monte Fuji, tope diario ruta Yoshida | **4.000** escaladores (excl. huéspedes de refugio) | ídem |
+| Repos abiertos sobre `recreation.gov` | **165**, de los cuales **9** con ≥10 ★ | medición propia, `search/repositories` |
+| Reparto demanda/asignador en los 30 principales | **22 / 0** (+8 clientes neutros) | medición propia, clasificada por script y a mano |
+
+**Cifras de mercado ADYACENTE, citadas sólo con su dispersión y nunca como cifra del plano:**
+- **Financiación de startups europeas de AI en viajes: USD 158 M en 9M-2026**, **>20 %** de la
+  financiación de riesgo europea divulgada del sector. **Es la cifra más sólida y NO es del plano.**
+- **AI en turismo en LATAM: USD 93,7 M (2024) → USD 372,6 M (2029)** (MarketsandMarkets).
+  ⚠️ **INTERNAMENTE INCONSISTENTE Y SE REGISTRA COMO CONFLICTO, NO SE PROMEDIA: la página de México da
+  base 2024 de USD 25,3 M mientras la tabla por país sitúa a México en USD 107,3 M para 2025.** Una casa,
+  dos números incompatibles. **No se cita ninguno sin esta advertencia.**
+- **Adopción (encuestas, y se dice que son encuestas):** Marriott EMEA, **la mitad** de los viajeros usan
+  AI para planificar (**26 %** hace dos años); EY, **>80 %** dice que el exceso de turismo influye en su
+  decisión; Deloitte, el uso de AI generativa en planificación **se triplicó de 2023 a 2025**.
+
+🔴 **LA LECTURA HONESTA, Y ES LA MISMA QUE retail-27 FORMULÓ: un segmento sin proveedores y sin cifra no
+está sin medir, está SIN FORMAR. La prueba es la oferta: el artefacto más cercano al asignador que existe
+en el mundo es un mini-programa de WeChat SIN LICENCIA, y el segundo es un explorador de probabilidades de
+sorteo de 0 ★ también sin licencia.** Lo medible es el **régimen regulado** (topes, tasas, entradas), no
+el coste de operarlo. **Son dos números distintos y se citan separados.**
+
+### Gap register — pasada 41
+
+| hueco | estado | por qué importa |
+|---|---|---|
+| Resoluciones ministeriales peruanas **N° 333-2026-MC y 334-2026-MC** | **ABIERTO — FUENTE ÚNICA** | Son la base de «se eliminó la reserva anticipada», el hecho normativo central de LATAM en este plano. **Un solo medio. Verificar en El Peruano antes de cotizar.** |
+| Estudio técnico de capacidad de Machu Picchu | **ABIERTO — SIN RESULTADO PUBLICADO** | Fija el tope diario, que es **el parámetro central del plano**. Quien llegue antes de su publicación entra en el diseño. |
+| **Mount Rainier**: ¿conserva o retira la entrada con hora en 2026? | **SIN RESOLVER — EL NPS DICE QUE NO ESTÁ FINALIZADO** | Un medio informó de la retirada y el NPS reescribió la página. **No se cotiza sobre esto.** |
+| Rocky Mountain: fin de temporada **12 vs. 19 de octubre** de 2026 | **CONFLICTO DE FUENTES REGISTRADO** | Dos fuentes, dos fechas. No se promedia. |
+| Monte Fuji: ¥4.000 ¿en las cuatro rutas desde 2026 o en tres desde 2025-05-09? | **CONFLICTO DE FUENTES REGISTRADO** | Define el alcance del régimen de APAC. |
+| ~240.000 escaladores del Fuji en 2026 | **NO VERIFICADO** | Sin recuento oficial. **No se cita como dato.** |
+| Licencia de `USDA/RIDB` | **ABIERTO — ÍTEM DE ACCIÓN** | 40 ★, sin fichero en 11 variantes, **sin mención en el README**. Es el repo del gobierno que publica la base. **Pedir un fichero de licencia: arreglo de un fichero.** |
+| Licencia de `nanbouking/WeTravel` y `WeLibAppt` | **ABIERTO — ÍTEM DE ACCIÓN** | **521 ★ entre las dos y son TODA la oferta real de APAC.** Un solo autor: **un solo correo electrónico.** |
+| Consultas en **alemán, francés, italiano, griego** | **ABIERTO A CONCIENCIA** | Por eso los ceros de EMEA son **más débiles** que los de NA y LATAM. Dicho, no omitido. |
+| Normativa primaria **china** de reserva de 景区 | **NO ALCANZADA** | La evidencia de APAC/China es de **código**, no de norma. |
+| Normativa primaria en **portugués** (Brasil) | **ABIERTO** | Hueco heredado de la pasada 40, no cerrado. |
+| Atribución de los **153 repos** de `guarantee of payment` | **ABIERTO — Y ES UNA TRAMPA PARA LA PRÓXIMA PASADA** | La pasada 40 anotó **0**, pero era un cero **de censo del KB**, no de GitHub. **Quien tome la nominación (a) debe atribuir los 153 antes de escribir una fila.** |
+| `CKP` (Bélgica) y `FICP` (Francia) | **SIGUEN SIN BUSCAR** | Ítem abierto heredado de retail-26 y de la pasada 40. **No es de este plano. Se traslada intacto.** |
+| Informe **Linux Foundation / FINOS 2026** sobre AI y open source | **ABIERTO, SÉPTIMA PASADA CONSECUTIVA DE LA FLOTA** | Es el documento más directamente relacionado con el objeto de esta flota. **Alguien debería leerlo.** |
+| Ningún repositorio fue **EJECUTADO** | **DECLARADO** | Todo clonado, listado o leído. **No se afirma conformidad funcional de ninguna pieza.** |
+| Valor del token embebido de `camply` | **OMITIDO A PROPÓSITO** | Es una credencial viva de un tercero. **Verificado su formato (36 caracteres, forma UUID) y NO usado ni publicado.** |

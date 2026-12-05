@@ -3494,3 +3494,94 @@ ver la corrección de instrumento al principio de `repos/trending.md`.**
   «descubra» como solución.
 - **Los 593 repos de `medical tourism`:** ninguno pasa el umbral. **No se rellena la tabla con ellos.**
 - **`realactivity/tula`** (51 ★, Apache-2.0 por API): **no verificado por bytes, no tablado.**
+
+## Pasada 41 — el plano del CUPO DE VISITANTE a sitio limitado: la entrada con fecha y hora a un aforo cerrado
+
+> **FRONTERA DECLARADA ANTES DE EMPEZAR, y son cuatro, porque este KB ya tocó cosas contiguas:**
+> **(1) vs. la pasada 38 (cupo de PEREGRINACIÓN Hajj/Umrah):** allí el cupo lo asigna un Estado a OTRO
+> Estado y el software es de agencia de viajes (Laravel/CodeIgniter, 0–6 ★). Aquí el cupo se asigna a
+> **una persona para una FECHA Y UNA HORA** y lo controla un portero en un torniquete.
+> **(2) vs. la pasada 22 (franja aeroportuaria):** la franja se asigna a una AEROLÍNEA por temporada.
+> **(3) vs. la pasada 18 (crucero y cupo de puerto):** el sujeto es el BUQUE.
+> **(4) vs. la pasada 33 (seguridad edilicia):** allí `aforo` es un límite de OCUPACIÓN estructural; aquí
+> es un límite de VISITANTES vendido como inventario.
+> **Censo de vocabulario hecho ANTES de buscar y ATRIBUIDO uno por uno:** `Machu Picchu`, `Inca Trail`,
+> `Alhambra`, `national park`, `lottery`, `ballot`, `cupo de visitante` dan apariciones **sólo en
+> secciones de nominación de `intel/trends.md` (§249, §253, §262)**, y **la mayoría de esas apariciones
+> son una pasada anterior anotando que el término daba CERO**. `timed entry` **0**, `timed-entry` **0**,
+> `recreation.gov` **0**, `carrying capacity` **0**, `capacidad de carga` **0** en todo el KB.
+> ⇒ **PLANO VIRGEN.** Nominado por las pasadas 38, 39 y 40 y no tomado hasta hoy.
+
+### Por qué tomé ESTE plano y no el que la pasada 40 me dejó indicado — dicho de frente
+
+La pasada 40 nominó **(a) la garantía de pago** con la palabra «tómala». **No la tomé, y la razón es
+metodológica, no de gusto:** sería **el tercer plano consecutivo de travel dentro de la misma materia**
+(39 traslado del paciente vivo, 40 turismo médico electivo), y el propio censo de la 40 la medía en
+**cero oferta**. Apliqué en su lugar la **Tendencia 114 heredada de retail-27** —*¿hay un artefacto con
+fecha que un portero comprueba en una transacción?*— y este plano la contesta **sí** en las cuatro
+regiones, lo que lo convierte en un **test** de esa ley y no en una instancia confirmatoria más.
+**La nominación (a) queda viva y la paso adelante con medición nueva y una corrección** (ver
+`intel/trends.md` §270): la 40 anotó `guarantee of payment` **0**, pero ése era un **cero de censo DEL
+KB**, no de GitHub. En GitHub da **153 repos / 6 con ≥10 ★** — y casi con certeza son **homónimos de
+financiación de comercio** (garantía de pago en trade finance), no el artefacto clínico. **Quien la tome
+tiene que atribuir esos 153 antes de escribir una sola fila.**
+
+### El hallazgo que ordena el plano: hay oferta, y está TODA en el lado del CONTENDIENTE
+
+**Censo de GitHub, cada total con su variante `stars:>=10` según §256:** `recreation.gov` **165 / 9**,
+`national park reservation` **163 / 2**, `campground reservation` **105 / 2**, `trail permit` **50 / 1**,
+`timed entry reservation` **35 / 2**, `RIDB` **13 / 2**, `carrying capacity tourism` **15 / 0**,
+`visitor quota` **4 / 0**, `park permit lottery` **0 / 0**, `wilderness permit` **9 / 0**,
+`quota permit river` **0 / 0**, `ticket quota heritage site` **0 / 0**.
+
+**Clasifiqué los 30 primeros repos de `recreation.gov` por A QUIÉN SIRVEN, con script y luego a mano:
+22 son del lado de la DEMANDA, 0 del lado del ASIGNADOR, 8 son clientes de API neutros.** Leídos a
+mano, los 8 neutros son clientes o scrapers, así que **el recuento del lado del asignador es CERO por
+las dos vías**. Y el control negativo que lo cierra: inventé `recreation-gov/allocation-engine` junto a
+`nps/timed-entry-api` y `sernanp/machupicchu-aforo` — **los tres MUERTOS, correctamente.**
+🔴 **El repo que debería existir no existe: nadie ha publicado el motor que REPARTE el cupo. Lo que hay
+publicado son 165 herramientas para GANARLE al reparto.**
+
+### Agentes y sistemas del plano — 19 filas, y son 19 porque hay 19 verificables
+
+**Criterio estricto, idéntico al de la pasada 38:** existencia **re-resuelta con `git ls-remote` el
+2026-12-05** (19/19 vivos, más 3 controles negativos inventados correctamente muertos), **licencia LEÍDA
+DEL FICHERO POR BYTES** con `sha256` y **con los controles positivos en el mismo bucle**, y **contenido
+contado en el árbol** con `git clone --filter=blob:none` + `ls-tree`, no en el README.
+**Constantes establecidas en esta pasada:** MIT filtrado **1.020 B / `fe2a9817987f`** (control
+`rust-lang/rust` LICENSE-MIT, 1.068 B en crudo) — **el mismo valor que midió retail-27**;
+Apache-2.0 **11.357 B en crudo → 10.221 B / `0ffddef9e48f`** (control `apache/.github`);
+BSD-3-Clause control `freeCodeCamp` **1.462 B / `f22b1d4d9fce`**.
+⚠️ **«Último commit» es `git log -1` en la rama por defecto verificada, NO `pushed_at`** (ver §268).
+
+| Agente / sistema | Repo | Licencia (leída por bytes) | Qué es, contado en el árbol | ★ |
+|---|---|---|---|---|
+| camply | [juftin/camply](https://github.com/juftin/camply) | **MIT** (`LICENSE` 1.072 B → **1.020 B / `fe2a9817987f`**, idéntico byte a byte al control) | **El buque insignia del plano.** 240 ficheros; CLI que busca y vigila inventario agotado. Usa la **API RIDB oficial** (`ridb.recreation.gov/api/v1`) **y además el endpoint de reserva NO documentado** (`www.recreation.gov`). ⛔ **Trae una CREDENCIAL COMPARTIDA EMBEBIDA** — ver §265 | 657 |
+| recreation-gov-campsite-checker | [banool/recreation-gov-campsite-checker](https://github.com/banool/recreation-gov-campsite-checker) | **Apache-2.0** (`LICENSE.md` 11.357 B → **10.221 B / `0ffddef9e48f`**, idéntico a `apache/.github`) | 22 ficheros; scraper de disponibilidad. **Último commit 2024-08-18** (committer `Nic Doorlay`, **que no es el dueño**): 15 meses parado | 362 |
+| WeTravel | [nanbouking/WeTravel](https://github.com/nanbouking/WeTravel) | ⛔ **SIN FICHERO** en 11 variantes (rama `master`) | 540 ficheros; mini-programa WeChat de portal de 景区 con **景点预约** y **停车预约**. **La mitad de TODA la oferta real de APAC** | 383 |
+| WeLibAppt | [nanbouking/WeLibAppt](https://github.com/nanbouking/WeLibAppt) | ⛔ **SIN FICHERO** en 11 variantes | 468 ficheros; **门票预约** de museo, dos perfiles (visitante y gestor). **Mismo autor (`易公子`) y mismo día que WeTravel** | 138 |
+| campsite-checker | [webrender/campsite-checker](https://github.com/webrender/campsite-checker) | ⛔ **SIN FICHERO** en 11 variantes | El tercero más estrellado del plano y **muerto desde 2018-02**. 116 ★ sobre código inutilizable | 116 |
+| RIDB | [USDA/RIDB](https://github.com/USDA/RIDB) | ⛔ **SIN FICHERO** en 11 variantes (rama `gh-pages`) **ni mención alguna en el README** | 27 ficheros; **el repo del PROPIO GOBIERNO** que publica la base de datos. **Muerto desde 2018-10-13** (committer `Dan Parker`). Ver §266 | 40 |
+| lookout_hunter | [mileswwatkins/lookout_hunter](https://github.com/mileswwatkins/lookout_hunter) | **MIT** (1.070 B → 1.020 B / `fe2a9817987f`) | 45 ficheros; nicho real: **torres de vigilancia de incendios desafectadas**. Vivo (2026-11-19, humano) | 28 |
+| recreation-gov-bot | [rmccrystal/recreation-gov-bot](https://github.com/rmccrystal/recreation-gov-bot) | ⛔ **SIN FICHERO** | **Crea reservas automáticamente.** El artefacto que define el problema de integridad del plano | 26 |
+| opencamp cli | [opencamp-hq/cli](https://github.com/opencamp-hq/cli) | **MIT** (1.065 B → 1.020 B / `fe2a9817987f`) | 16 ficheros; CLI sobre la API. Vivo (2026-10-24, `Kyle Chadha`) | 22 |
+| find-campsite | [awhitty/find-campsite](https://github.com/awhitty/find-campsite) | **MIT** (`LICENSE` 1.072 B → 1.020 B / `fe2a9817987f`) | Script pequeño y honesto sobre la API; su propio README dice que existe para «ahorrarte minutos de clics». Último commit 2023-08-30 | 32 |
+| node-ridb | [mheadd/node-ridb](https://github.com/mheadd/node-ridb) | **BSD-3-Clause** (`LICENSE` 1.516 B → **1.456 B / `88368f65694a`**) | Módulo Node para RIDB. De 2015, pero es **la licencia más permisiva del plano con texto canónico** | 11 |
+| x402-campsites | [nirholas/x402-campsites](https://github.com/nirholas/x402-campsites) | **Apache-2.0** (11.358 B en crudo → **10.221 B / `0ffddef9e48f`**: **UN byte más en crudo, contenido operativo IDÉNTICO**) | 46 ficheros; búsqueda **cobrada por consulta sobre x402**. **Enlaza este plano con el de pago agentic (pasada 3)** | 8 |
+| recgov_daemon | [rmjacobson/recgov_daemon](https://github.com/rmjacobson/recgov_daemon) | **MIT** (1.067 B → 1.020 B / `fe2a9817987f`) | 9 ficheros; demonio que consulta RIDB por conjunto variable de sitios | 6 |
+| Campertron | [ShaunAnthonyHathaway/Campertron](https://github.com/ShaunAnthonyHathaway/Campertron) | **MIT** (1.071 B → 1.020 B / `fe2a9817987f`) | 883 ficheros; **commit de HOY, 2026-12-05T09:16:42-07:00**, humano. Lo más vivo del plano | 4 |
+| recdotgov-client | [juftin/recdotgov-client](https://github.com/juftin/recdotgov-client) | **MIT** (1.072 B → 1.020 B / `fe2a9817987f`) | Cliente de API **autogenerado** de RIDB. Útil como tipado, no como producto | 3 |
+| ridb (cliente) | [ships/ridb](https://github.com/ships/ridb) | **AGPL-3.0** (`LICENSE` 34.523 B → **33.690 B / `2cd0fb7883a3`**) | Cliente generado. ⚠️ **Copyleft de red: contamina un SaaS. Única pieza AGPL del plano** | 3 |
+| recgov-lottery | [ggearheart/recgov-lottery](https://github.com/ggearheart/recgov-lottery) | ⛔ **SIN FICHERO** | 50 ficheros; **explorador de probabilidades de los SORTEOS de permisos**, derivado de RIDB. Conceptualmente lo más cercano al lado del asignador que existe — y sin licencia | 0 |
+| mcp-recreation-gov | [pipeworx-io/mcp-recreation-gov](https://github.com/pipeworx-io/mcp-recreation-gov) | **MIT** (1.070 B → 1.020 B / `fe2a9817987f`, `Copyright (c) 2026 Mojibake Inc.`) | 9 ficheros; **el ÚNICO servidor MCP del plano.** Envuelve RIDB v1. 2026-11-09. **Es la pieza de composición agentic del plano** | 0 |
+| ridb-normalizer | [gpgoodman/ridb-normalizer](https://github.com/gpgoodman/ridb-normalizer) | ⛔⛔ **PROHIBICIÓN EXPRESA en un fichero llamado `LICENSE`** (458 B → **421 B / `2745fa9fc284`**) | 60 ficheros; normaliza RIDB a Postgres. **La API de GitHub dice `NOASSERTION`. Ver §264: es el modo de fallo más peligroso del plano** | 1 |
+
+### Lo que estas 18 filas dicen a un estudio, en una línea cada cosa
+
+- **Para CONSTRUIR sobre algo:** `camply` (MIT canónico) es la única base con tracción real, **y no es
+  desplegable tal cual** por la credencial embebida — el arreglo es una variable de entorno, pero hay que
+  saberlo. `mcp-recreation-gov` (MIT, 2026) es el adaptador agentic y `node-ridb` (BSD-3) el más limpio.
+- **Para NO tocar:** `ridb-normalizer` (prohibición expresa), `ships/ridb` (AGPL en un SaaS), y las
+  cinco piezas sin licencia — **entre ellas las dos de APAC, que son el 83 % de las estrellas de la
+  región en este plano.**
+- **Lo que no existe y hay que construir:** el asignador. **Cero repos.**

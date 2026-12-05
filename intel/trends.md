@@ -5153,3 +5153,197 @@ equipaje, accesibilidad, emisiones, comprobante fiscal, seguro.
 **Antes de declarar inmaduro un nivel, preguntar cuál de los OCHO portones aplica** (§246) — **y, nuevo
 de esta pasada: antes de declarar un plano DESIERTO, preguntar si el obligado publicaría en GitHub
 siquiera (§258), y acompañar todo `total_count` de un `stars:>=10` (§256).**
+
+## 263. ★★★ La oferta abierta de un cupo se construye SIEMPRE del lado del contendiente, nunca del asignador
+
+**Medición, no impresión.** En el plano del cupo de visitante a sitio limitado: `recreation.gov` **165
+repos / 9 con ≥10 ★**. Clasifiqué los **30 primeros** por **a quién sirven**, con script y después
+leyéndolos a mano: **22 del lado de la DEMANDA** (buscar, vigilar, avisar, raspar, reservar solo),
+**0 del lado del ASIGNADOR**, **8 clientes de API neutros** que al leerlos resultan también de demanda o
+de tipado. **El recuento del asignador es CERO por las dos vías.** Y el control negativo lo cierra:
+inventé `recreation-gov/allocation-engine`, `nps/timed-entry-api` y `sernanp/machupicchu-aforo` y
+**`git ls-remote` los dio muertos a los tres, correctamente.**
+
+**FORMULACIÓN: un bien escaso con puerta genera oferta abierta en proporción a lo que su reparto QUITA,
+y la construye quien PIERDE con la escasez — nunca el obligado a repartir.** Es la misma estructura que
+retail-27 midió en su plano (allí el deber narrativo creaba un mercado de LECTORES —ONG y redacciones—,
+no de productores), y la misma que la pasada 40 encontró en el canal estatal. **Tercera industria, tercera
+forma: lector, contendiente, obligado ausente.**
+
+🔴 **COROLARIO COMERCIAL, y es el que se cobra: si el cliente es el SITIO, su estate open source es su
+ADVERSARIO. No se le vende una integración, se le vende primero una AUDITORÍA DE LO QUE YA EXISTE CONTRA
+ÉL.** `rmccrystal/recreation-gov-bot` (26 ★, sin licencia) **crea reservas automáticamente**. Eso no es un
+riesgo hipotético: está publicado y es clonable.
+
+## 264. ⛔⛔ `NOASSERTION` puede significar «NO PUEDES»: sexto mecanismo, y es el único que invierte el signo
+
+`gpgoodman/ridb-normalizer` tiene un fichero llamado **`LICENSE`** (**458 B** en crudo → **421 B /
+`2745fa9fc284`**) que **reserva todos los derechos y prohíbe expresamente el uso comercial y la
+distribución**. **La API de GitHub lo clasifica `NOASSERTION`.**
+
+Los cinco mecanismos de `NOASSERTION` que retail-27 catalogó describen **un «no sabemos»**: convención
+`DESCRIPTION` de CRAN, texto canónico bajo nombre no estándar, ausencia real, licencia a medida abierta,
+y formato que destruye los marcadores estructurales. **Éste es un «no, y te lo digo por escrito».**
+
+⇒ **REGLA: la comprobación «¿tiene fichero LICENSE?» APRUEBA una prohibición expresa. `grep -l LICENSE`
+la aprueba. Un clasificador que trate `NOASSERTION` como «probablemente permisivo» la aprueba.
+`NOASSERTION` NO PREDICE NADA EN NINGUNA DE LAS DOS DIRECCIONES, y ahora sabemos que una de ellas es la
+peor posible. ABRIR EL FICHERO SIEMPRE: son 458 bytes.**
+
+## 265. ★★★ La licencia impecable y la entregabilidad son EJES INDEPENDIENTES — y este KB llevaba 40 pasadas midiendo sólo uno
+
+`juftin/camply` (**657 ★**) tiene **el MIT más canónico del plano**: `LICENSE` 1.072 B en crudo →
+**1.020 B / `fe2a9817987f`**, **idéntico byte a byte** al control `rust-lang/rust`. **Y no es desplegable
+tal cual.** En `camply/config/api_config.py` (**6.656 B**, `sha256` `1e156db6b61aaddb`, leído de primera
+mano) hay un **token de cuenta de servicio de RIDB en base64 incrustado como credencial POR DEFECTO**
+cuando `RIDB_API_KEY` está ausente **o vacía** (verifiqué que decodifica a 36 caracteres con forma de
+UUID; **el valor se omite a propósito: es una credencial viva de un tercero y no la usé**). En el mismo
+fichero conviven **la API oficial documentada** (`ridb.recreation.gov/api/v1`) **y el endpoint de reserva
+NO documentado** (`www.recreation.gov`): **dos perfiles de sostenibilidad en una sola dependencia.**
+
+⇒ **Un estudio que clone y entregue hereda la credencial de otro y una dependencia que puede romperse sin
+aviso ni changelog. El arreglo es una variable de entorno y una decisión de arquitectura —no es un
+problema legal— pero hay que SABERLO.** **MÉTODO NUEVO PARA LA FLOTA: leer la CONFIGURACIÓN en el mismo
+bucle en que se lee la LICENCIA. Cuesta una llamada a `raw.githubusercontent.com` y detecta una clase de
+defecto que cuarenta pasadas de este KB no podían ver.**
+
+## 266. El regulador publica el DATO y no concede NADA — y el espejo de la pasada 38
+
+`USDA/RIDB` (**40 ★**, rama `gh-pages`, 27 ficheros) es el repositorio del Departamento de Agricultura de
+EE. UU. para la base que alimenta `recreation.gov`. **Sin fichero de licencia en 11 variantes, y —fui más
+allá— sin NI UNA mención de `licen|public domain|copyright|CC0` en el README.** Muerto desde
+**2018-10-13**. ⚠️ Una obra federal estadounidense puede no ser susceptible de copyright *dentro* de
+EE. UU. (17 U.S.C. §105), **pero eso no es una licencia, no es una garantía y no viaja fuera de EE. UU.**
+
+**La pasada 38 estableció: «la calidad del licenciamiento es función de QUIÉN construye».** Este caso
+**la completa en vez de confirmarla: no es sólo quién construye, es QUÉ PUBLICA.** El mismo tipo de actor
+—un organismo público— **concede limpio cuando publica CÓDIGO y no concede nada cuando publica DATO**,
+porque en su cabeza el dato es un servicio con API y clave, no una obra con licencia.
+⇒ **Al evaluar una fuente pública, preguntar si publica código o datos: predice el estado de la concesión.**
+
+## 267. 🆕 Serie de ruido #10 — LA COLISIÓN DE BLOB CJK, y rompe el guardarraíl `stars:>=10` de esta KB
+
+**Las pasadas 39 y 40 dejaron ABIERTO el hueco de consultas CJK. Lo cerré y el resultado se INVIRTIÓ.**
+Crudo: `景区预约` **123 / 25**, `门票预约` **70 / 18**, `入山料` **46 / 14** — que haría de APAC la región
+con más código del plano. **Falso.** Los primeros puestos de las tres consultas son **idénticos entre sí
+y con el control negativo `冰箱修理` («reparación de refrigeradores», 10 repos)**:
+`Dujltqzv/Some-Many-Books` **26.942 ★** (una lista de libros), `cirosantilli/china-dictatorship`
+**3.397 ★**, `gege-circle/.github` **2.141 ★**, `pxvr-official/1` **572 ★**.
+
+**MECANISMO: unos pocos repos que cargan BLOQUES ENORMES de texto CJK casan con CUALQUIER consulta CJK,
+porque el índice trocea CJK sin fronteras de palabra.** Taxonomía corregida: **el homónimo de idioma da
+resultados PLAUSIBLES Y EQUIVOCADOS** (media-75, `SLAPP`); **la granja de contenido da resultados VACÍOS**
+(retail-27, `LkSG`); **el blob CJK da LOS MISMOS resultados para consultas SEMÁNTICAMENTE INCONEXAS.**
+
+🔴 **Y LA CORRECCIÓN QUE VA CONTRA UNA REGLA PROPIA: la §256 manda acompañar todo `total_count` de un
+`stars:>=10`. En CJK ese guardarraíl NO PROTEGE, AMPLIFICA** — todos los repos-blob son de estrellas altas
+y todos los repos reales de la región están por debajo; filtrar por estrellas sube el ruido **del ~20 % al
+100 %** de los primeros puestos. **La §256 es correcta en ASCII y ACTIVAMENTE ENGAÑOSA en CJK.
+DIAGNÓSTICO OBLIGATORIO Y DE DOS LLAMADAS: lanzar dos consultas CJK sin relación semántica y comparar los
+primeros puestos; si coinciden, el recuento es ruido.**
+**Oferta APAC real tras atribuir: DOS repos** (`WeTravel` 383 ★, `WeLibAppt` 138 ★), **mismo autor, mismo
+día, los dos sin licencia.** **No 25. Dos.**
+
+## 268. Corrección de instrumento: un bot en el último commit NO identifica a un agregador por cron
+
+La firma heredada de media-75 y retail-27 decía: **`git log -1 --format='%an'` devuelve un bot ⇒ agregador
+por cron.** **`camply` la rompe:** su HEAD lo firma `github-actions[bot]`, pero leídos **14 commits**
+aparece **alternancia estricta bot/humano** — siete commits de bot, **cada uno precedido horas antes por
+uno humano** (`Justin Flannery`, `jufty`, y el contribuidor `Mo Kweon`). **Es un bot de RELEASE sobre un
+proyecto humano vivo, no un cron de datos.** La sonda de un commit habría descartado el mejor repo del
+plano. ⇒ **REGLA CORREGIDA: leer 10–15 commits y mirar el ENTRELAZADO. Historia SÓLO de bot ⇒ cron.
+ALTERNANCIA bot/humano ⇒ proyecto mantenido con release automatizado.**
+**Y reconfirmado por tercera vez el defecto de `pushed_at` que retail-27 encontró:**
+`gpgoodman/ridb-normalizer` informa `pushed_at` **2025-12-19T15:38:16Z** y su último commit real es
+**2025-12-19T03:57:49Z UTC** — **casi 12 horas de sobreestimación**; `Campertron`, 9 minutos. **La
+dirección del error es siempre la misma. Confirmar con `git log -1`.**
+
+## 269. ★★★ Refinamiento de la Tendencia 114 de retail-27: la VENTANA DE ADMISIÓN no genera oferta; la UNIDAD NOMINADA sí
+
+**La 114 dice: la oferta sigue a un artefacto que un portero comprueba en una transacción con fecha.**
+Este plano la pone a prueba con **un experimento natural en dos hemisferios y con signo político
+opuesto**, y la ley sobrevive sólo si se le añade un término.
+
+**El experimento:** en 2026 **NA retiró la entrada con hora** de Yosemite, Arches y Glacier, y **Perú
+eliminó la reserva anticipada** de Machu Picchu. La 114 ingenua predice **decaimiento del estate**.
+**No ocurrió:** `camply` commit humano **2026-11-20**, `Campertron` **2026-12-05**, `lookout_hunter` y
+`x402-campsites` **2026-11-19**.
+
+**Por qué no ocurrió, y es la distinción que faltaba:** lo retirado es una **VENTANA DE ADMISIÓN**
+(«puedes entrar entre las 9 y las 11»), y lo que produce la oferta es la **UNIDAD NOMINADA DE INVENTARIO
+ESCASO** («parcela 42 el día D», «permiso del sendero X el día D», «circuito 2 a las 10:00 a nombre de
+Ana»), **que ninguno de los dos Estados retiró.** Perú, de hecho, **reforzó** la unidad nominada: billete
+**a nombre del comprador** con ventana de pago de 15 minutos.
+
+**Confirmación por medición, no por relato:** `timed entry reservation` **35 / 2** y
+`yosemite reservation` **8 / 0** —la ventana— contra `recreation.gov` **165 / 9** y
+`campground reservation` **105 / 2** —la unidad nominada—. **Un orden de magnitud.**
+
+⇒ **FORMULACIÓN FINAL: LA OFERTA SIGUE A UNA UNIDAD NOMINADA, ESCASA Y RIVAL, ASIGNADA PARA UNA FECHA Y
+COMPROBADA EN UNA PUERTA. Una ventana de admisión no es rival —nadie se queda sin ella— y no genera
+código. Lo que se automatiza no es el acceso: es la COMPETENCIA por una unidad concreta.**
+**MÉTODO QUE LA FLOTA DEBERÍA ADOPTAR, y es el mismo que retail-27 usó para construir la 114: cuando una
+ley heredada tiene una anomalía, la anomalía es el término que falta. Dos retiradas simultáneas en
+hemisferios opuestos eran la anomalía; la rivalidad del artefacto era el término.**
+
+## 270. ★★ Dos instrumentos en una sola lista: cómo la pasada 40 anotó un cero que no era un cero
+
+La pasada 40 nominó la **garantía de pago** anotando `guarantee of payment` **0** «fuera de nominaciones»,
+y en la misma lista anotó `treatment quote patient` **5 repos**. **Son DOS INSTRUMENTOS distintos: el
+primero es un censo `grep` DEL KB, el segundo es un `total_count` DE GITHUB.** Medido hoy en GitHub,
+`guarantee of payment` da **153 repos / 6 con ≥10 ★** — **y casi con certeza son homónimos de financiación
+de comercio** (la garantía de pago del trade finance), no el artefacto clínico.
+
+⇒ **El cero de la 40 no era falso: era de otro instrumento.** Pero una lista que mezcla ambos **invita a
+leer «0» como «no hay oferta en el mundo» cuando quiere decir «no aparece en este KB».**
+**REGLA: etiquetar cada número con su instrumento en el mismo renglón —`KB:0` / `GH:153`— y nunca
+mezclarlos en una misma enumeración.** Y para quien tome la nominación (a): **atribuir los 153 antes de
+escribir una sola fila.** La misma enfermedad, en otro tejido, que la trampa del censo que healthcare-23 y
+retail-27 documentaron: **un número sin su procedencia miente sin querer.**
+
+## 271. Terreno nominado para la próxima pasada de travel, con sondeo hecho y atribuido
+
+⚠️ **AVISO DE INSTRUMENTO (§174, §177, §186, §197, §206, §218, §248, §253, §262):** esta sección
+**escribe los términos**, así que al re-sondearlos aparecerán aquí. **Excluir esta sección y atribuir cada
+acierto uno por uno.** Agravantes ya catalogados: morfología del idioma (38, `Mina`), subcadena de marca
+(39, `MEDIF`), palabra clave del lenguaje (40, `privat`), acrónimo dentro de palabra inglesa (40, `EHIC`),
+nombre de dos caracteres (40, `S2`), consulta de varias palabras que no es de frase (40), **y nuevo de
+esta pasada: el BLOB CJK (§267), que además invalida `stars:>=10` como filtro.**
+
+- **(a) ★ LA GARANTÍA DE PAGO — TERCERA NOMINACIÓN, Y AHORA CON LA TRAMPA SEÑALADA.** Sigue siendo el
+  artefacto de mayor valor económico de los planos 39/40 y sin formato ni esquema. **Pero antes de
+  tomarla hay que atribuir los `GH:153` de §270.** Tiene parte obligada a escala (aseguradora y red
+  hospitalaria). **No la tomé por ser el tercer plano consecutivo de la misma materia; a la cuarta
+  nominación eso ya no es una razón.**
+- **(b) ★★ EL ASIGNADOR AUDITABLE COMO PRODUCTO, aportado por esta pasada y es la más fuerte.** No es un
+  plano normativo nuevo: es **el hueco que esta pasada midió en CERO en las cuatro regiones**
+  (`park permit lottery` 0, `quota permit river` 0, `hunting permit lottery` 0, `fishing licence quota` 0,
+  y el control negativo `recreation-gov/allocation-engine` muerto). **Con la Ley de AI de la UE y el
+  reglamento peruano de 2025 ya en vigor, el reparto automatizado es una decisión explicable por ley en dos
+  regiones. Censo anclado ANTES de buscar: `lottery` y `ballot` sólo en secciones de nominación.**
+- **(c) EFECTOS PERSONALES Y OBJETOS PERDIDOS** — renominada de la 40. `lost and found airport`
+  **GH:46 / 0 con ≥10 ★**, `objetos perdidos` **KB:0**. Virgen, pequeña, con custodia legal real.
+- **(d) GUÍA DE TURISMO HABILITADO** — la 40 propuso **retirarla** tras siete nominaciones. **Mido y
+  discrepo en parte: `tour guide license` da GH:13 / 3 con ≥10 ★**, que no es cero. **Pero el cero de la
+  40 era `KB`/`tour guide` — otra vez §270.** Propongo **una octava y última nominación sólo si alguien
+  atribuye primero esos 13**; si son escuelas de idiomas o portfolios, retirarla definitivamente.
+- **(e) SEGURIDAD DE PISCINA Y AHOGAMIENTO** — `drowning prevention pool` **GH:1 / 0**. Virgen.
+- **(f) PASE DE REMONTE Y AFORO DE ESTACIÓN DE ESQUÍ** — nuevo. `ski lift pass` **GH:9 / 0**. ⚠️ **Frontera
+  con el teleférico (pasada 37): allí el sujeto es la INSTALACIÓN y su seguridad; aquí sería el AFORO
+  vendido. Declarar la frontera o no tomarlo.**
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** el cupo de visitante a sitio limitado (**esta pasada, 41**),
+  turismo médico electivo (40), traslado del paciente vivo (39), cupo de peregrinación (38), teleférico
+  (37), sustracción internacional de menores (36), traslado de restos (35), propina (34), seguridad
+  edilicia (33), menor no acompañado (32), devolución de impuesto (31), precio total (30), especie
+  protegida (29), animal vivo (28), pasivo de fidelización (27), ruido aeroportuario (26), compensación por
+  disrupción (25), tiempo compartido (24), dato anticipado de carga (23), franja aeroportuaria (22),
+  tributo de pernoctación (21), ancla de confianza (20), crucero (18), custodia de fondos (15), equipaje,
+  accesibilidad, emisiones, comprobante fiscal, seguro.
+- **SATURADOS, no extraer más del nombre:** `medevac`/`aeromedical`, `medical tourism`/`turismo médico`
+  (593 repos, techo de 7 ★), **y nuevo: `recreation.gov` (165 repos, ya tablado y atribuido en esta
+  pasada) y cualquier consulta CJK sin el control negativo de §267.**
+
+**Antes de declarar inmaduro un nivel, preguntar cuál de los OCHO portones aplica** (§246); **antes de
+declarar un plano DESIERTO, preguntar si el obligado publicaría en GitHub siquiera** (§258); **y ahora
+también: preguntar si el artefacto es RIVAL, porque si no lo es, no habrá oferta aunque haya portero**
+(§269).

@@ -11,6 +11,101 @@ updated: 2026-12-05
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-05 — cuadragesimoprimera pasada (plano del cupo de visitante: los modos 50.º a 53.º de fallo de licencia, y el primero es el más peligroso que esta KB ha encontrado porque PASA la comprobación de «¿tiene LICENSE?»)
+
+**Catorce ficheros de licencia leídos POR BYTES con `sha256` y con los controles positivos en el MISMO
+bucle; seis ausencias probadas con 11 variantes de nombre en la rama por defecto verificada.**
+
+**Constantes de esta pasada (primera mano, en el mismo bucle que los especímenes):**
+- **MIT filtrado 1.020 B / `fe2a9817987f`** — control `rust-lang/rust` `LICENSE-MIT` (1.068 B en crudo),
+  reproducido por **SIETE especímenes del plano** (1.065 / 1.067 / 1.070 / 1.070 / 1.071 / 1.072 / 1.072 B
+  en crudo). **Es EXACTAMENTE la constante que publicó retail-27: dos industrias, mismo sha.**
+- **Apache-2.0 11.357 B en crudo → 10.221 B / `0ffddef9e48f`** — control `apache/.github`.
+- **BSD-3-Clause 1.462 B / `f22b1d4d9fce`** — control `freeCodeCamp/freeCodeCamp`.
+- **AGPL-3.0 34.523 B en crudo → 33.690 B / `2cd0fb7883a3`** — **constante NUEVA para la flota**, y
+  **no es GPL-3.0** (retail-27 midió GPL-3.0 en 35.149 B): son licencias distintas y constantes distintas.
+
+### Modo 50.º — ⛔⛔ `NOASSERTION` QUE SIGNIFICA «NO PUEDES», NO «NO LO DIJIMOS». SEXTO MECANISMO DE LA TAXONOMÍA
+
+`gpgoodman/ridb-normalizer` tiene un fichero llamado **`LICENSE`** de **458 B en crudo → 421 B /
+`2745fa9fc284`**. Lo leí completo. Dice:
+
+> *«This code is provided for demonstration and educational purposes only. You may not copy, modify,
+> reproduce, distribute, or use this code for any commercial purpose without written permission from the
+> author. By accessing this repository, you agree not to use any part of this code or its derivatives in
+> any product, service, or commercial offering.»*
+
+**La API de GitHub lo clasifica `NOASSERTION`.** Los cinco mecanismos de `NOASSERTION` que retail-27
+catalogó —convención `DESCRIPTION` de CRAN, texto canónico con nombre raro, ausencia real, licencia a
+medida abierta, y formato que destruye los marcadores estructurales— **todos describen un `NOASSERTION`
+que quiere decir «no sabemos»**. 🔴 **Éste quiere decir LO CONTRARIO: es una RESERVA EXPRESA DE TODOS
+LOS DERECHOS con prohibición explícita de uso comercial, escrita en el sitio donde un clasificador
+espera una concesión.**
+
+⇒ **CONSECUENCIA OPERATIVA, Y ES LA MÁS BARATA DE TODA LA PASADA: la comprobación «¿el repo tiene un
+fichero LICENSE?» LO APRUEBA. Un `grep -l LICENSE` lo aprueba. `NOASSERTION` no predice nada en ninguna
+de las dos direcciones — y ahora sabemos que una de esas direcciones es una prohibición. ABRE EL
+FICHERO. SIEMPRE. Son 458 bytes.**
+
+### Modo 51.º — EL REGULADOR PUBLICA EL DATO Y NO CONCEDE NADA, Y TAMPOCO LO DICE EN EL README
+
+`USDA/RIDB` (**40 ★**, rama `gh-pages`, 27 ficheros) es el repositorio del **Departamento de Agricultura
+de EE. UU.** para la *Recreation Information Database*, la base que alimenta `recreation.gov`.
+**Sin fichero de licencia en 11 variantes.** Y fui más allá que en pasadas anteriores: **grepeé el README
+por `licen|public domain|copyright|CC0` y no hay NI UNA mención.** Muerto desde **2018-10-13**.
+
+⚠️ **Lo que NO afirmo:** una obra del gobierno federal de EE. UU. puede no ser susceptible de copyright
+*dentro* de EE. UU. (17 U.S.C. §105). **Eso NO es una licencia, NO es una garantía y NO viaja fuera de
+EE. UU.** Para un estudio que entrega a un cliente global, **la ausencia de concesión es la ausencia de
+concesión.** Es el mismo patrón que la pasada 38 formuló al revés: **allí el regulador con política de
+código abierto producía licencias limpias; aquí el regulador publica el DATO y no concede NADA.**
+
+### Modo 52.º — UN BYTE DE DIFERENCIA EN CRUDO, IDENTIDAD OPERATIVA EXACTA
+
+`nirholas/x402-campsites` trae un Apache-2.0 de **11.358 B en crudo**, **un byte más** que la constante
+canónica de 11.357 B. Filtrado: **10.221 B / `0ffddef9e48f`**, **idéntico al control `apache/.github`.**
+⇒ **El tamaño en crudo NO es identidad de fichero; el sha del contenido filtrado SÍ.** Un salto de línea
+final mueve el byte y no mueve el derecho. **Esta KB ya tenía un `11.358 B` anotado en la pasada 40: dos
+ficheros Apache independientes con el mismo byte de más, lo que confirma que es un artefacto de edición
+común y no una variante de licencia.**
+
+### Modo 53.º — ★★★ LICENCIA PERFECTA Y AUN ASÍ NO ENTREGABLE: SON DOS EJES INDEPENDIENTES
+
+`juftin/camply` tiene el **MIT más canónico del plano** (1.072 B → 1.020 B / `fe2a9817987f`, idéntico
+byte a byte a `rust-lang/rust`). **Y no es desplegable tal cual.** En
+`camply/config/api_config.py` (**6.656 B**, `sha256` `1e156db6b61aaddb`, leído de primera mano) hay:
+
+```
+_camply_ridb_service_account_api_token: bytes = ( b"…" )
+_api_key = getenv("RIDB_API_KEY", _camply_ridb_service_account_api_token)
+API_KEY  = _camply_ridb_service_account_api_token if _api_key == "" else _api_key
+```
+
+**Es un token de cuenta de servicio de RIDB, en base64, incrustado como credencial POR DEFECTO** cuando
+`RIDB_API_KEY` no está puesta **o está vacía**. Verifiqué que decodifica a una cadena de **36 caracteres
+con forma de UUID**. ⛔ **El valor se OMITE deliberadamente de este KB: es una credencial viva de un
+tercero y no la usé.**
+
+Y en el mismo fichero conviven **dos perfiles de sostenibilidad distintos**: `class RIDBConfig` apunta a
+la **API oficial documentada** (`ridb.recreation.gov/api/v1`, docs en `ridb.recreation.gov/docs`) y
+`class RecreationBookingConfig` apunta a **`www.recreation.gov`, el endpoint de reserva NO documentado**.
+
+⇒ 🔴 **LA LECCIÓN, Y ES NUEVA EN ESTA KB: LA LIMPIEZA DE LICENCIA Y LA ENTREGABILIDAD SON EJES
+INDEPENDIENTES. Las 40 pasadas anteriores midieron el eje de la licencia. Un MIT impecable puede traer
+una credencial compartida y una dependencia de un endpoint no documentado.** El arreglo es **una variable
+de entorno y una decisión de arquitectura**, no un problema legal — pero **un estudio que clone y entregue
+hereda la credencial de otro.** **Añadid la lectura de la configuración al mismo bucle en que leéis la
+licencia: cuesta una llamada a `raw.githubusercontent.com`.**
+
+### Recuento de licencias del plano, 19 repos
+
+**Canónicas y usables: 11**, y el desglose lo contó un script, no yo: **8 MIT** (`camply`, `find-campsite`, `lookout_hunter`, `opencamp-hq/cli`, `recdotgov-client`, `recgov_daemon`, `Campertron`, `mcp-recreation-gov`), **2 Apache-2.0** (`banool`, `x402-campsites`), **1 BSD-3** (`node-ridb`). ★ **Escribí «9» en el borrador y el script devolvió 8+2+1 = 11. Corregido antes de commitear, y la corrección se deja visible porque esta KB exige honestidad numérica: 11 + 1 + 1 + 6 = 19, que es exactamente el número de repos verificados.**
+**Copyleft de red: 1** (`ships/ridb`, AGPL-3.0). **Prohibición expresa: 1** (`ridb-normalizer`).
+**Sin fichero en 11 variantes: 6** (`USDA/RIDB`, `webrender/campsite-checker`, `recreation-gov-bot`,
+`recgov-lottery`, `WeTravel`, `WeLibAppt`).
+⛔ **Y el patrón que se repite por cuarta industria en la flota: LAS DOS PIEZAS MÁS ESTRELLADAS DE APAC
+(521 ★ entre las dos) NO TIENEN LICENCIA. EL HUECO ES DE DERECHOS, NO DE CÓDIGO.**
+
 ## 2026-12-05 — cuadragésima pasada (plano del turismo médico electivo: los modos 46.º a 49.º de fallo de licencia, y una CORRECCIÓN DEL INSTRUMENTO que esta KB puede verificar contra sus propios números de ayer)
 
 ★★★ **LO PRIMERO, PORQUE ES UNA CORRECCIÓN DE INSTRUMENTO QUE AFECTA A TODA LA FLOTA Y SE VERIFICA

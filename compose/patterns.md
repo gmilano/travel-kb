@@ -5784,3 +5784,145 @@ CODEBASE TIENE UN RIESGO QUE UN CENSO SOBRE PROSA NO TIENE: LAS PALABRAS RESERVA
 tratado como oportunidad — el CKP belga, el FICP francés, los registros de cupo, los registros de
 operador. **Si la clave es un identificador nacional, el extranjero no está en el modelo, y eso suele
 SER la oportunidad: el adaptador que falta.**
+
+## Receta 128 — La auditoría de integridad de cola (el primer entregable, y NO es un build)
+
+**Cuándo:** el cliente opera un sitio con aforo y cupo (parque, ciudadela, museo, montaña) y quiere «un
+sistema de reservas con AI». **Se vende ANTES otra cosa**, porque el hallazgo se paga solo.
+
+**La tesis, verificable por el cliente en una tarde:** su propio estate open source está construido
+**contra** su cola. Medido en este plano: **165 repos sobre `recreation.gov`, 22 de los 30 principales del
+lado de la demanda, 0 del lado del asignador** (§263).
+
+**Cómo se arma, con piezas nombradas:**
+
+1. **Inventario de adversarios.** `gh api -X GET search/repositories -f q='<su dominio o plataforma>'`
+   y clasificar por **a quién sirve** la descripción. Ejemplares reales del plano para el informe:
+   - [`rmccrystal/recreation-gov-bot`](https://github.com/rmccrystal/recreation-gov-bot) — 26 ★,
+     **sin licencia**, **crea reservas automáticamente**.
+   - [`juftin/camply`](https://github.com/juftin/camply) — 657 ★, MIT, vigila inventario agotado con
+     **reintentos y backoff exponencial** (`RETRY_MAX_API_ATTEMPTS: 10`).
+   - [`ggearheart/recgov-lottery`](https://github.com/ggearheart/recgov-lottery) — **analiza las
+     probabilidades de los sorteos** desde los datos del propio regulador.
+2. **Reproducir un caso.** Clonar uno **sin ejecutarlo contra producción** y documentar la superficie:
+   qué endpoint toca, con qué cadencia, qué señal de cliente envía.
+3. **Medir la asimetría.** Cuántas de sus unidades de inventario se agotan en menos de N segundos, y
+   cuántas de esas reservas terminan en **no-show**. Es el número que convierte la auditoría en proyecto.
+4. **Entregable:** mapa de abuso, superficie expuesta, y las tres contramedidas que no requieren rediseño
+   (nominatividad, ventana de pago, límite por identidad).
+
+**Por qué se cobra:** el cliente no sabía que existía. Y el informe lo escribe **su propio ecosistema**.
+
+## Receta 129 — El asignador auditable, que es el repo que NO existe
+
+**Cuándo:** hay que repartir más demanda que oferta y —en EMEA y en Perú— **la decisión debe poder
+explicarse por ley** (Reglamento (UE) 2024/1689; reglamento peruano de AI de septiembre de 2025, con
+niveles de riesgo).
+
+**Punto de partida, y es honesto: no hay dónde partir.** `park permit lottery` **0**,
+`quota permit river` **0**, `hunting permit lottery` **0**, `fishing licence quota` **0**, y el control
+negativo [`recreation-gov/allocation-engine`] **no existe** (`git ls-remote`, muerto). **Es desarrollo
+nuevo y hay que decirlo en la propuesta.**
+
+**Cómo se arma:**
+
+1. **Inventario y caja: NO se construyen.** Se parte de [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps)
+   o del PMS que el sitio ya opera. **Medido: 24 consultas de código en 6 plataformas dieron 24 ceros
+   efectivos en términos del plano** — las plataformas traen el modelo de **inventario, fecha, titular,
+   precio, cancelación** y **nada** de la asignación regulada.
+2. **Especificación del perfil de GESTOR:** leer
+   [`nanbouking/WeLibAppt`](https://github.com/nanbouking/WeLibAppt) (468 ficheros, **门票预约** con perfil
+   de visitante **y de gestor**). ⛔ **SIN LICENCIA: se lee como especificación, NO se copia código.**
+   Es la mejor descripción abierta que existe del lado del asignador.
+3. **La unidad de asignación es NOMINADA, ESCASA Y RIVAL** (§269): *circuito × franja × titular × fecha*.
+   Modelo tomado del régimen real de Machu Picchu (topes **5.600 / 4.500**, Camino Inca **750/día**).
+4. **El reparto:** sorteo con **semilla publicada de antemano** y verificable después, o cola con
+   liberación por tramos. **La semilla y el registro son el producto**, no el algoritmo.
+5. **La nominatividad y la ventana:** billete **a nombre del comprador** y **15 minutos para pagar** —
+   las dos reglas que *Tu Boleto* introdujo el 2026-09-22. Van en el dominio, no en la UI.
+6. **El expediente:** por cada adjudicación, qué regla aplicó, con qué datos, quién puede revisarla. **Eso
+   es lo que 2024/1689 exige y lo que el mercado abierto no tiene.**
+7. **Datos de origen:** API **RIDB oficial** (`ridb.recreation.gov/api/v1`) con **clave propia**, mediada
+   por [`mheadd/node-ridb`](https://github.com/mheadd/node-ridb) (BSD-3) o
+   [`juftin/recdotgov-client`](https://github.com/juftin/recdotgov-client) (MIT) como contrato tipado.
+   ⛔ **NO usar [`gpgoodman/ridb-normalizer`](https://github.com/gpgoodman/ridb-normalizer): su `LICENSE`
+   es una prohibición expresa de uso comercial** (§264). ⛔ **NO usar
+   [`ships/ridb`](https://github.com/ships/ridb) en un SaaS: AGPL-3.0.**
+
+## Receta 130 — El agente de cupo, y la capa agentic tiene exactamente UNA pieza
+
+**Cuándo:** el cliente quiere que un agente consulte y gestione disponibilidad de cupo.
+
+```
+  Agente (MCP host)
+        |
+        +-- pipeworx-io/mcp-recreation-gov   [MIT, 2026-11-09, 9 ficheros]
+        |     unico servidor MCP del plano -> envuelve RIDB v1
+        |
+        +-- juftin/camply                    [MIT canonico, 240 ficheros]
+        |     busqueda y vigilancia multi-proveedor
+        |     !! poner RIDB_API_KEY PROPIA: trae credencial compartida embebida
+        |     !! usa ademas el endpoint de reserva NO documentado -> aislar
+        |
+        +-- nirholas/x402-campsites          [Apache-2.0, 46 ficheros]
+              cobro POR CONSULTA sobre x402 -> enlaza con el plano de pago
+              agentic de la pasada 3 de este KB
+```
+
+**Los tres puntos de enchufe, concretos:**
+1. **`mcp-recreation-gov` es el adaptador.** MIT limpio (`Copyright (c) 2026 Mojibake Inc.`), 9 ficheros:
+   **se audita en una mañana.** Es el único MCP del plano, así que no hay alternativa que comparar.
+2. **`camply` es el motor** — y **lo primero que se hace es poner `RIDB_API_KEY` propia**, porque si falta
+   **o está vacía** usa un **token de cuenta de servicio compartido embebido** (§265). Segundo: **aislar
+   las llamadas al endpoint no documentado** detrás de una interfaz, para que su rotura no se propague.
+3. **`x402-campsites` es la capa de monetización** si el agente es de terceros: cobro por consulta.
+
+⛔ **Lo que NO se enchufa:** `ridb-normalizer` (prohibición expresa), `ships/ridb` (AGPL en SaaS),
+`WeTravel`/`WeLibAppt` (sin licencia), `webrender/campsite-checker` (muerto desde 2018).
+
+## Receta 131 — El lector de licencia y configuración en un solo bucle (implementa §264 y §265)
+
+**El cambio respecto a la receta de lectura de licencias de la pasada 40: se lee también la CONFIGURACIÓN,
+porque un MIT impecable puede traer una credencial compartida.**
+
+1. **Resolver existencia:** `git ls-remote --exit-code -h https://github.com/<o>/<r>` **y meter 2–3
+   controles negativos inventados en el mismo bucle.** Si un inventado vive, el bucle está mal.
+2. **Rama por defecto:** leerla del payload de `search/repositories`. ⛔ **`gh api repos/{o}/{r}` sigue
+   fuera de alcance en esta red: error de permiso, NO un 404.**
+3. **Licencia por BYTES, 11 variantes** (`LICENSE`, `LICENSE.md`, `.txt`, `LICENCE`, `LICENCE.md`,
+   `COPYING`, `COPYING.txt`, `LICENSE-MIT`, `LICENSE.rst`, `LICENSE_SOURCE`, `DESCRIPTION`), filtrando
+   `^\s*(The )?MIT Licen[sc]e( \(MIT\))?\s*$` y `^Copyright`, colapsando blancos, y con `sha256`.
+   **Controles positivos EN EL MISMO BUCLE** — MIT **1.020 B / `fe2a9817987f`**, Apache-2.0 **11.357 B
+   crudo → 10.221 B / `0ffddef9e48f`**, BSD-3 **1.462 B / `f22b1d4d9fce`**, AGPL-3.0 **34.523 B crudo →
+   33.690 B / `2cd0fb7883a3`**.
+4. **LEER el fichero si es corto.** 458 bytes bastaron para descubrir una **prohibición expresa** que la
+   API etiqueta `NOASSERTION` (§264). **Nunca clasificar por etiqueta.**
+5. 🆕 **LEER LA CONFIGURACIÓN:** `curl` sobre `*/config/*.py`, `settings.*`, `.env.example`,
+   `docker-compose.yml`; grepear `token|api_key|secret|getenv|NET_LOC|BASE_URL`. **Buscar dos cosas: una
+   credencial por defecto, y si el código apunta a un endpoint documentado o a uno que no lo está.**
+6. **Vitalidad:** `git clone --filter=blob:none --depth 1`, `ls-tree -r --name-only HEAD | wc -l`, y
+   **`git log -1`** para la fecha real. **Luego 10–15 commits para ver el ENTRELAZADO bot/humano** (§268).
+   ⛔ **`pushed_at` NO es la fecha del último commit: medido aquí con ~12 h de desvío.**
+
+## Patrón 55 — «Pregunta si el artefacto es RIVAL antes de prometer que habrá código»
+
+**Patrón de decisión, anterior a cualquier estimación, y refina el Patrón 54 y la Tendencia 114.**
+
+Antes de decirle a un cliente «esto ya está medio resuelto en open source», o a un estudio «aquí hay
+oferta que reutilizar», hacer **tres preguntas en este orden**:
+
+1. **¿Hay un artefacto con FECHA que un PORTERO comprueba?** Si no, esperar **cero** oferta: el deber se
+   analiza, no se implementa (Tendencia 114, retail-27).
+2. 🆕 **¿Es el artefacto RIVAL — se queda alguien sin él porque otro lo tomó?** Una **ventana de
+   admisión** no es rival y **no genera código**: `timed entry reservation` **35 / 2**,
+   `yosemite reservation` **8 / 0**. Una **unidad nominada** sí: `recreation.gov` **165 / 9**,
+   `campground reservation` **105 / 2**. **Un orden de magnitud entre las dos.** (§269)
+3. **¿Quién PIERDE con el reparto, y publicaría en GitHub?** Porque **ése** es quien construye —**nunca el
+   obligado a repartir** (§263). Si quien pierde es un consumidor con cuenta de GitHub, habrá estate y
+   será **adversario** del cliente. Si es una prefectura o un ministerio, habrá **cero** (§258).
+
+**Las tres respuestas juntas dan el presupuesto:** rival + perdedor que publica ⇒ **hay estate, se empieza
+por una auditoría** (Receta 128). Rival + perdedor que no publica ⇒ **no hay estate, es build** (Receta
+129). No rival ⇒ **no prometer oferta, vender el registro defendible y decirlo en una línea en vez de
+rellenar.**
+

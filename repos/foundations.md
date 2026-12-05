@@ -3666,3 +3666,62 @@ pasada y en el mismo plano: la vía EMEA entrega **un formulario a una persona**
 
 **Mínimo de 5 repos: cumplido con 13 filas reales**, todas con URL verificada por `git ls-remote` y
 licencia leída del fichero (salvo OpenNCP, declarado explícitamente como NO medido).
+
+## Substrato del plano del cupo de visitante a sitio limitado (41.ª pasada, 2026-12-05)
+
+**La capa fundacional de este plano NO es AI y tampoco es ruteo: es UNA BASE DE DATOS DE INVENTARIO
+PÚBLICO con una API documentada.** Todo lo demás del plano se monta encima de ella, y eso es lo que la
+hace la pieza que un estudio debe entender primero.
+
+### Nivel 0 — el dato de origen, y es el eslabón débil del plano
+
+| Pieza | Repo / endpoint | Licencia (leída por bytes) | Qué aporta | ★ |
+|---|---|---|---|---|
+| **RIDB** (*Recreation Information Database*) | [USDA/RIDB](https://github.com/USDA/RIDB) · API en `ridb.recreation.gov/api/v1` (docs en `ridb.recreation.gov/docs`) | ⛔ **SIN FICHERO** en 11 variantes (rama `gh-pages`) **y sin mención en el README** | **La fuente canónica de instalaciones, áreas recreativas, campamentos y tours de EE. UU.** La API está documentada y tiene clave. **El repo está muerto desde 2018-10-13** | 40 |
+| node-ridb | [mheadd/node-ridb](https://github.com/mheadd/node-ridb) | **BSD-3-Clause** (1.516 B → 1.456 B / `88368f65694a`) | Cliente Node. **La licencia más limpia del substrato**; el código es de 2015 | 11 |
+| recdotgov-client | [juftin/recdotgov-client](https://github.com/juftin/recdotgov-client) | **MIT** (1.072 B → 1.020 B / `fe2a9817987f`) | Cliente **autogenerado** de RIDB: sirve como **tipado y contrato**, no como producto | 3 |
+| ridb (cliente) | [ships/ridb](https://github.com/ships/ridb) | **AGPL-3.0** (34.523 B → 33.690 B / `2cd0fb7883a3`) | Cliente generado alternativo. ⚠️ **Copyleft de red: descartado para SaaS** | 3 |
+| ridb-normalizer | [gpgoodman/ridb-normalizer](https://github.com/gpgoodman/ridb-normalizer) | ⛔⛔ **PROHIBICIÓN EXPRESA** (458 B → 421 B / `2745fa9fc284`) | Normaliza RIDB a Postgres/Supabase — **exactamente la pieza que haría falta, y es la única legalmente inutilizable del plano** | 1 |
+
+🔴 **LA ASIMETRÍA QUE DEFINE EL SUBSTRATO Y QUE HAY QUE DECIR EN LA PRIMERA REUNIÓN: el dato público
+tiene API documentada y estable; el REPO del organismo que lo publica está muerto y sin concesión de
+derechos; y el normalizador que convierte ese dato en algo operable es el único artefacto del plano con
+prohibición expresa de uso comercial.** El substrato se consume **por API, no por repo.**
+
+### Nivel 1 — los motores de búsqueda y vigilancia de inventario (lo que SÍ está construido)
+
+| Pieza | Repo | Licencia | Qué aporta | ★ |
+|---|---|---|---|---|
+| camply | [juftin/camply](https://github.com/juftin/camply) | **MIT** canónico (`fe2a9817987f`) | 240 ficheros. **La base de facto.** Proveedores múltiples, reintentos con backoff exponencial (`RETRY_API_MULTIPLIER`, `RETRY_MAX_API_ATTEMPTS: 10`), notificaciones. ⛔ **credencial compartida embebida** | 657 |
+| recreation-gov-campsite-checker | [banool/recreation-gov-campsite-checker](https://github.com/banool/recreation-gov-campsite-checker) | **Apache-2.0** canónico (`0ffddef9e48f`) | 22 ficheros. Implementación mínima y legible: **el mejor material de LECTURA del plano**; parado desde 2024-08 | 362 |
+| opencamp cli | [opencamp-hq/cli](https://github.com/opencamp-hq/cli) | **MIT** canónico | 16 ficheros, vivo (2026-10-24). El más pequeño que sigue mantenido | 22 |
+| recgov_daemon | [rmjacobson/recgov_daemon](https://github.com/rmjacobson/recgov_daemon) | **MIT** canónico | 9 ficheros. **El patrón de demonio**: conjunto variable de sitios, consulta periódica | 6 |
+| Campertron | [ShaunAnthonyHathaway/Campertron](https://github.com/ShaunAnthonyHathaway/Campertron) | **MIT** canónico | 883 ficheros, **commit de hoy**. El más activo | 4 |
+
+### Nivel 2 — la capa agentic y la capa de pago, que tienen UNA pieza cada una
+
+| Pieza | Repo | Licencia | Qué aporta | ★ |
+|---|---|---|---|---|
+| mcp-recreation-gov | [pipeworx-io/mcp-recreation-gov](https://github.com/pipeworx-io/mcp-recreation-gov) | **MIT** canónico, `Copyright (c) 2026 Mojibake Inc.` | **El único servidor MCP del plano.** 9 ficheros; envuelve RIDB v1. **Es el punto de enchufe agentic y nació el 2026-11-09** | 0 |
+| x402-campsites | [nirholas/x402-campsites](https://github.com/nirholas/x402-campsites) | **Apache-2.0** (11.358 B crudo → `0ffddef9e48f`) | 46 ficheros; **búsqueda cobrada POR CONSULTA sobre x402.** Une este plano con el **plano de pago agentic de la pasada 3** | 8 |
+
+### Nivel 3 — APAC, y es una persona
+
+| Pieza | Repo | Licencia | Qué aporta | ★ |
+|---|---|---|---|---|
+| WeTravel | [nanbouking/WeTravel](https://github.com/nanbouking/WeTravel) | ⛔ **SIN FICHERO** (11 variantes) | 540 ficheros; portal de 景区 con **景点预约** (reserva de atracción) y **停车预约** (reserva de aparcamiento). **Modelo de datos completo de cupo por atracción** | 383 |
+| WeLibAppt | [nanbouking/WeLibAppt](https://github.com/nanbouking/WeLibAppt) | ⛔ **SIN FICHERO** (11 variantes) | 468 ficheros; **门票预约** de museo con **DOS perfiles: visitante y gestor.** Es lo más parecido al lado del ASIGNADOR que hay publicado en el mundo — y no se puede usar | 138 |
+
+**Mismo committer (`易公子`), mismo día (2024-12-28), minutos de diferencia.** ⇒ 🔴 **La única
+implementación publicada que modela el lado del gestor del cupo existe, es sustantiva (1.008 ficheros
+entre las dos) y es legalmente inutilizable. Es, literalmente, la misma forma que la pasada 38 encontró
+en su propio plano: el repo que modela el deber existe y no se puede usar.**
+
+### Lo que NO existe en el substrato, medido y con control negativo
+
+**El motor de asignación.** Inventé tres repos que *deberían* existir —
+`recreation-gov/allocation-engine`, `nps/timed-entry-api`, `sernanp/machupicchu-aforo` — y
+**`git ls-remote` los dio MUERTOS a los tres, correctamente.** Búsquedas de respaldo:
+`park permit lottery` **0**, `quota permit river` **0**, `ticket quota heritage site` **0**,
+`hunting permit lottery` **0**, `fishing licence quota` **0**, `cruise port quota` **0**.
+⇒ **Para el asignador no hay substrato. Hay que construirlo, y ésa es la oportunidad del plano.**

@@ -12,6 +12,71 @@ updated: 2026-12-05
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-05 — cuadragesimoprimera pasada (plano del cupo de visitante a sitio limitado: hay 165 repos y NINGUNO es del asignador — y una especie NUEVA de ruido que invalida el guardarraíl `stars:>=10` de esta KB)
+
+**Lo nuevo de esta semana en el plano, con fecha y medido de primera mano.**
+
+### Lo que se movió en los últimos siete días
+
+- 🆕 **`ShaunAnthonyHathaway/Campertron` (MIT, 4 ★, 883 ficheros) commiteó HOY**,
+  `2026-12-05T09:16:42-07:00`, committer humano. **Es el repo más vivo del plano** y es un seguidor de
+  disponibilidad de campamentos. Nada en el lado del asignador se movió en el mismo periodo.
+- **`juftin/camply` (MIT, 657 ★)**: último commit `2026-11-21T05:44:00+00:00` por `github-actions[bot]`,
+  **y el último commit HUMANO es `2026-11-20T22:43:17-07:00` de Justin Flannery.** Proyecto vivo y
+  mantenido. **Ver abajo: esto corrige una regla heredada.**
+- **`mileswwatkins/lookout_hunter` (MIT, 28 ★)** y **`nirholas/x402-campsites` (Apache-2.0, 8 ★)**
+  ambos con commits del **2026-11-19**. El segundo cobra **por consulta sobre x402** y es el enlace
+  natural con el **plano de pago agentic de la pasada 3**.
+- **`pipeworx-io/mcp-recreation-gov` (MIT, 0 ★, 2026-11-09)**: **el único servidor MCP del plano**,
+  `Copyright (c) 2026 Mojibake Inc.`, 9 ficheros. **La capa agentic de este plano tiene exactamente una
+  pieza y nació hace cuatro semanas.**
+- ⛔ **Lo que NO se movió: `USDA/RIDB`, el repo del propio gobierno, lleva parado desde 2018-10-13.**
+
+### 🆕 ESPECIE NUEVA DE RUIDO (serie #10) — LA COLISIÓN DE BLOB CJK, Y ROMPE UN GUARDARRAÍL DE ESTA KB
+
+**Las pasadas 39 y 40 declararon ABIERTO el hueco de consultas en CJK. Lo cerré, y el resultado es el
+contrario del que sugería el número crudo.**
+
+Crudo: `景区预约` (reserva de área escénica) **123 repos / 25 con ≥10 ★**; `门票预约` (reserva de
+entrada) **70 / 18**; `入山料` (tasa japonesa de entrada a la montaña) **46 / 14**. Leído así, **APAC
+sería la región con más código del plano, por encima de `recreation.gov` (165 / 9)**.
+
+**Es falso, y el diagnóstico es de dos llamadas.** Los primeros puestos de las TRES consultas son
+**IDÉNTICOS**: `Dujltqzv/Some-Many-Books` **26.942 ★** (una lista de libros), `cirosantilli/china-dictatorship`
+**3.397 ★**, `gege-circle/.github` **2.141 ★**, `pxvr-official/1` **572 ★**. **Y el control negativo lo
+remata: `冰箱修理` —«reparación de refrigeradores», 10 repos— devuelve LOS MISMOS CUATRO PRIMEROS.**
+
+⇒ **MECANISMO: un puñado de repos que cargan BLOQUES ENORMES de texto CJK casan con CUALQUIER consulta
+CJK, porque el índice trocea CJK sin fronteras de palabra.** No es un homónimo de idioma (media-75,
+`SLAPP`) ni una granja de contenido (retail-27, `LkSG`): **el homónimo da resultados PLAUSIBLES Y
+EQUIVOCADOS, la granja da resultados VACÍOS, y el blob CJK da LOS MISMOS resultados para consultas
+SEMÁNTICAMENTE INCONEXAS.**
+
+🔴 **Y AQUÍ ESTÁ LA CORRECCIÓN QUE IMPORTA, PORQUE VA CONTRA UNA REGLA PROPIA DE ESTA KB: `stars:>=10`
+—el guardarraíl que la §256 manda acompañar a todo `total_count`— NO PROTEGE DE ESTO, LO AMPLIFICA.**
+Todos los repos-blob son de estrellas altas y todos los repos reales del plano en APAC están por debajo.
+Filtrar por estrellas **sube el ruido del 20 % al 100 %** de los primeros puestos. **La §256 sigue siendo
+correcta para ruido amateur en ASCII y es ACTIVAMENTE ENGAÑOSA en CJK. Diagnóstico barato y obligatorio:
+lanza DOS consultas CJK sin relación semántica y compara los primeros puestos. Si coinciden, el recuento
+es ruido.**
+
+**Oferta APAC real tras atribuir, y es el dato que vale: DOS repos**, `nanbouking/WeTravel` (383 ★, 540
+ficheros) y `nanbouking/WeLibAppt` (138 ★, 468 ficheros), **del MISMO autor (`易公子`), subidos el mismo
+día (2024-12-28) y los DOS SIN FICHERO DE LICENCIA.** Una persona es toda la oferta abierta de la región.
+
+### 🆕 CORRECCIÓN DE INSTRUMENTO a la firma de «cron-agregador» heredada de media-75 / retail-27
+
+La regla heredada decía: **`git log -1 --format='%an'` devuelve un bot ⇒ es un agregador por cron, y la
+vitalidad es una métrica de cron.** **La sonda de UN commit está INDETERMINADA y `camply` lo prueba:**
+su HEAD lo firma `github-actions[bot]`, pero leídos **14 commits** aparece **ALTERNANCIA ESTRICTA
+bot/humano** — siete commits de bot, cada uno precedido horas antes por uno humano (`Justin Flannery`,
+`jufty`, y el contribuidor `Mo Kweon`). **Es un bot de RELEASE sobre un proyecto humano, no un cron de
+datos.**
+
+⇒ **REGLA CORREGIDA: lee 10–15 commits y mira el ENTRELAZADO, no el último autor. Historia SÓLO de bot
+⇒ agregador por cron. ALTERNANCIA bot/humano ⇒ proyecto mantenido con release automatizado.** La sonda
+de un commit habría descartado el mejor repo del plano.
+
 ## 2026-12-05 — cuadragésima pasada (plano del turismo médico electivo: el canal ESTATAL existe, es PERMISIVO y está cerrado al turista médico POR CONSTRUCCIÓN — y la clave de identidad del código lo demuestra)
 
 **Frontera declarada por delante, como exigía la nominación (a) de §253:** la pasada 39 cubrió el
