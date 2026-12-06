@@ -6165,3 +6165,187 @@ autoridad.**
 
 ✅ **Esta KB ya lo hacía con los ceros (atribución línea por línea) y NO lo hacía con los valores
 propios de sus recetas. Queda adoptado.**
+
+## Receta 138 — El puente de la garantía de pago transfronteriza (la receta central del plano, y la única que no compite con nadie)
+
+**El problema, dicho como lo dice el cliente:** «nuestro asegurado está en un hospital de otro país, el
+hospital no lo atiende hasta tener una garantía de pago, y emitirla nos lleva horas de teléfono y fax».
+
+**Por qué esta receta existe:** el riel doméstico de autorización previa está lleno (768 repos creados en
+2026) **y el transfronterizo está en cero** (`guarantee of payment travel insurance` 0,
+`medical repatriation claim` 0). **No hay nada que customizar: hay que construir el cruce sobre sustrato
+permisivo.**
+
+**Piezas, con licencia verificada:**
+1. **Contrato de datos:** [`HL7/davinci-pas`](https://github.com/HL7/davinci-pas) — **CC0** (167 B,
+   `4bbeba0e466d`). Se copian y se derivan los perfiles **sin ninguna obligación**. Es la mejor licencia
+   de todo este plano y conviene usarla como base del esquema propio.
+2. **Servidor:** [`hapifhir/hapi-fhir`](https://github.com/hapifhir/hapi-fhir) (**Apache-2.0**, 11.357 B
+   `c71d239df917`) si el cliente es Java, o [`medplum/medplum`](https://github.com/medplum/medplum)
+   (**Apache-2.0**, 9.765 B `0477dcb7f150`) para un PoC rápido con auth y bots incluidos.
+3. **Motor de autorización:** [`Nirmitee-tech/fhir-prior-auth-engine`](https://github.com/Nirmitee-tech/fhir-prior-auth-engine)
+   (**Apache-2.0**, 11.341 B `1257eb878c61`) para la orquestación CRD→DTR→PAS.
+4. **Consumo por agente:** [`dylanmarks/fhir-prior-auth-eval`](https://github.com/dylanmarks/fhir-prior-auth-eval)
+   (**MIT**, 1.068 B `e4ca5ebcbb8d`) — **trae servidor MCP**, que es la vía por la que un agente de
+   Globant habla con el riel sin pegamento propio.
+
+**Cómo se cablean, y dónde está el trabajo de verdad:**
+```
+Agente de asistencia (MCP) ──► fhir-prior-auth-eval (MCP server)
+                                      │
+                                      ▼
+                          fhir-prior-auth-engine  (CRD → DTR → PAS)
+                                      │
+                                      ▼
+                          HAPI FHIR / Medplum  (perfiles derivados de davinci-pas, CC0)
+                                      │
+                   ┌──────────────────┴──────────────────┐
+                   ▼                                     ▼
+       **CAPA DE FRONTERA — NO EXISTE,                prestador local
+         ES EL ENTREGABLE**                           (riel doméstico)
+   · mapeo de catálogo (TUSS↔CPT↔ICD)
+   · moneda y tipo de cambio a fecha de servicio
+   · idioma del diagnóstico y del consentimiento
+   · prueba de cobertura **a la fecha del hecho**, no a la de consulta
+   · el techo monetario de la carta y su caducidad
+```
+**Los cinco puntos de la capa de frontera son el alcance facturable.** Ninguno está implementado en
+ningún repo que esta pasada midió, y los cuatro primeros son los que hoy se resuelven por teléfono.
+
+⚠️ **Decisión de licencia a tomar el día uno:** **todo el sustrato elegido aquí es Apache-2.0, MIT o CC0
+a propósito.** Si el cliente ya opera **openIMIS**, se entra en **AGPL-3.0 + cláusula de foro en Berna**
+(ver Receta 141) y esta receta **deja de ser válida tal como está escrita**.
+
+## Receta 139 — El riel brasileño del TISS, montado sólo con lo permisivo y sólo con lo vivo
+
+**Para quién:** operadora, hospital o aseguradora de viaje con exposición en Brasil que debe emitir y
+validar **guias de solicitação/autorização** del padrón TISS de la ANS.
+
+**La trampa que esta receta evita, y está medida:** los repos TISS más estrellados (**18★, 10★, 7★**)
+**no tienen un commit desde 2016–2017**, y la ANS **republicó el Componente Organizacional cuatro veces
+en 2026** (202601, 202607, 202609, 202611). **Elegir por estrellas aquí es elegir un validador de nueve
+años contra un esquema que cambió este año** (§302).
+
+**Piezas, en este orden:**
+1. **Motor vivo:** [`Voa-Health/tiss`](https://github.com/Voa-Health/tiss) — **Apache-2.0** (11.357 B,
+   `c71d239df917`), empujado **2026-12-05**. Valida, genera, audita y lee demostrativos. **Es la pieza
+   que se mantiene.**
+2. **Catálogos:** [`arielff3/br-health-kit`](https://github.com/arielff3/br-health-kit) — **MIT**
+   (1.596 B, `ab777ed1f0fa`; **la API de GitHub dice `NOASSERTION` y se equivoca**). Trae **CID-10, TUSS,
+   SIGTAP, TISS y ANS** en una librería TypeScript. **Resuelve el mapeo de catálogo que la Receta 138
+   deja como entregable.**
+3. **Conformidad histórica, como referencia y con commit fijado:**
+   [`abinoam/tiss_validator`](https://github.com/abinoam/tiss_validator) (**MIT**, 1.089 B,
+   `d5ddf57d3659`) para los XSD, y [`dalencar/ans-tiss`](https://github.com/dalencar/ans-tiss)
+   (**BSD-2-Clause**, 1.321 B) como referencia del contrato SOAP. **Vendorizar, no depender.**
+4. ⛔ **Lo que NO se usa:** [`Ohnitiel/Validador-TISS`](https://github.com/Ohnitiel/Validador-TISS) es el
+   validador más reciente con tracción (2024-11-27) **pero es GPL-3.0** (35.129 B, `605e9047a563`): **no
+   entra en un entregable propietario.** Si se necesita, **aislar como proceso separado detrás de una
+   frontera de red**, nunca enlazar.
+
+**Paso cero, no técnico:** determinar **qué versión del Componente Organizacional rige** (esta pasada
+midió cuatro de 2026 y **no pudo determinarlo**) y **quién fija la fecha de obligación** — el COPISS
+documentó un cambio cuya vigencia la fijó **la Receita Federal, no la ANS** (§303).
+
+## Receta 140 — Adoptar el riel estatal indio: fork mantenido del HCX más el conector que el programa declara faltante
+
+**Para quién:** aseguradora, TPA o cadena hospitalaria con operación en India, o un cliente de travel que
+necesite cursar siniestros por el **NHCX**.
+
+**Por qué es la receta de APAC y por qué es limpia:**
+[`Swasth-Digital-Health-Foundation/hcx-platform`](https://github.com/Swasth-Digital-Health-Foundation/hcx-platform)
+es **MIT verificado** (1.089 B, `d3d50d3073bf`), tiene **10★ y 14 forks** — demanda probada — es **la
+implementación de referencia del riel de siniestros respaldado por un programa estatal nacional**, y
+**no tiene un commit desde 2025-06-19**, dieciocho meses, **mientras el programa se relanzaba**.
+
+**La receta, en tres movimientos:**
+1. **Fork con commit fijado** y un ciclo de mantenimiento propio. MIT permite cerrar el derivado; la
+   obligación es sólo conservar el aviso de copyright.
+2. **Construir el conector del lado HOSPITAL.** El propio *NHCX Innovation Meet* del IIT Hyderabad
+   (marzo de 2026) dedicó una jornada a **las barreras de la adopción hospitalaria**, y la prensa
+   sectorial indica que **las aseguradoras ya están integradas y los hospitales no**. ⇒ **El hueco está
+   declarado por el programa, no inferido por nosotros.**
+3. **Instrumentar el plazo.** ⚠️ **Sólo después de confirmarlo**: si la regla de **3 horas desde la
+   autorización de alta** es real, el entregable es un **reloj con alertas y prueba de cumplimiento**, que
+   es la forma de producto que esta flota mejor ejecuta. **Si no se confirma, este paso NO se vende**
+   (§305(a)).
+
+**Riesgo a declarar al cliente:** `NHCX health claims exchange` y `HCX health claim exchange` dan **3
+repos cada uno**. El ecosistema es minúsculo; **Globant sería uno de los pocos mantenedores, lo que es
+a la vez la oportunidad y el riesgo.**
+
+## Receta 141 — La puerta de conformidad CMS-0057-F: vender una fecha, y vender el riel que el regulador permite NO construir
+
+**Para quién:** pagador estadounidense afectado por CMS-0057-F, con la **Prior Authorization API
+obligatoria el 2027-01-01** y **cuatro trimestres de ventana** desde esta fecha.
+
+**El entregable es un criterio de aceptación, no un producto:**
+1. **[`inferno-framework/davinci-pas-test-kit`](https://github.com/inferno-framework/davinci-pas-test-kit)**
+   — **Apache-2.0** (11.357 B, `b40930bbcf80`). Se instala como **puerta de CI y como cláusula
+   contractual**: «la entrega se considera conforme cuando pasa esta suite». **Es la única pieza del
+   plano que define qué es estar bien.**
+2. **[`Aidentech-com/davinci-mock`](https://github.com/Aidentech-com/davinci-mock)** — **MIT** (1.065 B,
+   `b673106f4e60`). Mock nativo de los 6 servicios CRD→DTR→PAS **sin contenedores**: permite correr la
+   puerta **offline**, lo que en un pagador con red cerrada es la diferencia entre poder y no poder.
+3. **Servidor del lado pagador:** [`Nirmitee-tech/davinci-pas-server`](https://github.com/Nirmitee-tech/davinci-pas-server)
+   — **Apache-2.0** (11.357 B, `b40930bbcf80`) **+ `NOTICE` de 3.051 B (`299c8bd1a78f`)**. ⚠️ **El
+   `NOTICE` activa Apache-2.0 §4(d): hay que propagarlo en toda redistribución.** Declara pasar la suite
+   Inferno — **verificarlo con la puerta del punto 1, no con el README.**
+4. **Elegibilidad previa:** [`SmartHealthNetwork/shn-sdk`](https://github.com/SmartHealthNetwork/shn-sdk)
+   — **Apache-2.0** (11.350 B, `6e40a2f1aede`), Go. Responde «¿estaba cubierto en esta fecha?» antes de
+   pedir autorización.
+
+**★★★ EL ARGUMENTO COMERCIAL QUE CASI NADIE ESTÁ DANDO:** la regla establece que quien implemente la API
+**enteramente en FHIR y NO use X12 278** **no será objeto de acción de cumplimiento** bajo HIPAA
+Administrative Simplification. ⇒ **Ir FHIR-only por defecto**, y usar
+[`upwardsolutions-inc/clearpa-engine`](https://github.com/upwardsolutions-inc/clearpa-engine)
+(**Apache-2.0**, 11.357 B, `c71d239df917`) **sólo como puente de retrocompatibilidad** donde el cliente
+ya tenga 278 en producción. **Un presupuesto con pasarela EDI nueva es un presupuesto con trabajo que la
+regla permite no hacer.**
+
+⚠️ **Deuda que acompaña a esta receta y debe ir en la propuesta:** las fechas y la discrecionalidad sobre
+X12 278 se tomaron de **hoja informativa citada por buscador**; `www.cms.gov` no resuelve desde este
+entorno y **CMS advierte que algunos IG derivan de normas que expiran el 2026-01-01 (89 FR 1192)**.
+**Confirmar la versión exigida de PAS/CRD/DTR y el texto contra el Federal Register antes de firmar.**
+
+## Anti-patterns added 2026-12-06 (pasada 44)
+
+1. ⛔ **Buscar este plano por el nombre del documento.** `guarantee of payment` devuelve **153 repos y
+   0 útiles**; `letter of guarantee insurance` y `GOP letter insurance` devuelven **0**. Se busca por
+   **proceso** (autorización previa, elegibilidad, intercambio de siniestros) o por **estatuto**
+   (CMS-0057, TISS, NHCX). §295.
+2. ⛔ **Medir `EESSI`.** 7 de los 8 primeros son una pila de software de HPC. El EESSI de seguridad social
+   tiene **un** artefacto y está muerto desde 2021. §296.
+3. ⛔ **Afirmar una licencia por el tamaño del fichero.** Cuatro empates de tamaño con hashes distintos en
+   esta sola pasada, en Apache-2.0 **y** MIT. Sólo el `sha256`. §297.
+4. ⛔ **Registrar «sin licencia» porque la API dice `NOASSERTION`.** Ocultó un **CC0** y un **MIT** en esta
+   pasada. §298.
+5. ⛔ **Dar por buena una familia de licencia sin leer hasta el final del fichero.** openIMIS concede
+   AGPL-3.0 **y después** fija foro en Berna bajo derecho público suizo. §299.
+6. ⛔ **Ordenar por estrellas en este plano.** Selecciona `arcward/edx12` (13★, **sin licencia**) y los
+   validadores TISS de 2016–2017 contra un esquema republicado cuatro veces en 2026. §300, §302.
+7. ⛔ **Prometer «cumplimiento ESSPASS» a un cliente europeo.** Es **COM(2026) 980, propuesta de
+   2026-09-15**; el reloj no ha empezado. Véndase el riel **A1**, que es el primero de la cola.
+8. ⛔ **Presupuestar una pasarela X12 278 nueva en un proyecto CMS-0057-F** sin decirle al cliente que la
+   regla permite FHIR-only. §301.
+
+## Method notes added 2026-12-06 (pasada 44)
+
+- **Portón noveno de la serie §246: ¿EL CÓDIGO CRUZA LA FRONTERA?** Un plano puede tener 768 repos y
+  servir a otro cliente. **Un `total_count` alto no es madurez del plano; puede ser madurez del vecino.**
+  §294.
+- **Etiquetar el instrumento de cada cifra, y ahora también la FORMA de la consulta.** §270 obligó a
+  distinguir `KB:` de `GH:`; esta pasada añade que **`total_count` sin cualificador y con `in:…` no son
+  comparables**: `guarantee of payment` da **153** y `guarantee of payment in:name,description,readme` da
+  **153.420**. El cualificador **ensancha**.
+- **Leer completo el fichero de licencia cuando es corto.** Los **167 B** de `HL7/davinci-pas` sólo dicen
+  CC0 si se leen los 167. Un `head` habría visto «licensed under the terms of HL7's FHIR license» y
+  habría registrado una licencia propietaria inexistente.
+- **Preguntar quién fija la fecha de obligación.** En TISS la fijó **la Receita Federal**, no la ANS.
+  §303.
+- **Inventar los controles negativos ANTES de buscar.** 6 de 6 muertos esta pasada, y **dos
+  informativos**: ni la ANS ni la NHA publican en GitHub el riel que operan, y **HL7 no tiene nada para
+  la garantía de pago transfronteriza** aunque modele la doméstica.
+- **Atribuir un censo heredado antes de usarlo.** Las 8 apariciones de `guarantee of payment` en esta KB
+  eran **todas** nominaciones o notas de instrumento: **cero filas sustantivas.** Sin atribuirlas, el
+  plano habría parecido ya trabajado.

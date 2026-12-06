@@ -3755,3 +3755,107 @@ registra como coincidencia observada, **no** como ley.)
   las cuatro regiones: `pool safety inspection app` **0**, `aquatic operator certification` **0**,
   `pool operator log` **0**, `swimming pool compliance australia` **0**,
   `pool inspection data county health` **0**.
+
+## Pasada 44 — el plano de la GARANTÍA DE PAGO: el plano está LLENO, y está lleno del lado EQUIVOCADO DE LA FRONTERA
+
+> **Nominación (b) de §293, quinta vez nominada, TOMADA.** travel-41 dijo que a la cuarta nominación
+> ya no era una razón; travel-42 la renominó sin tomarla; §293 ordenó **tomarla o retirarla en la 44**.
+> Queda **TOMADA Y CERRADA**.
+
+### ⛔ FRONTERA DECLARADA, PORQUE SIN ELLA ESTE PLANO NO ES NUEVO
+
+La pasada **39** hizo el **traslado del paciente vivo** (medevac, aptitud para volar, quién paga la
+factura) y la **40** el **turismo médico electivo** (el paciente que elige y paga de su bolsillo). La
+duodécima pasada hizo el **seguro**. **Este plano NO vuelve a ninguno de los tres.** Aquí el objeto es
+**un solo artefacto documental: la carta por la que un pagador se obliga ANTE EL PRESTADOR a pagar una
+atención que todavía no ocurrió** — *guarantee of payment*, GOP, carta de garantía — y el **riel
+legible por máquina** que la transporta. No es el traslado, no es la elección del paciente y no es la
+póliza: es **la promesa de pago al tercero que atiende**.
+
+### ★★★ EL HALLAZGO CENTRAL DE LA PASADA, Y ES UNA FORMA NUEVA PARA ESTA KB
+
+Cuarenta y tres pasadas de travel vienen midiendo planos **desiertos**: el deber existe y el código no.
+**Este plano es el primero que está LLENO — 768 repos de autorización previa creados sólo en 2026 — y
+sin embargo no sirve al viajero.** La razón está medida, no inferida:
+
+| Lado del artefacto | Consulta (GitHub, 2026-12-06) | `total_count` |
+|---|---|---|
+| Pagador ↔ prestador **domésticos** | `prior authorization created:>2026-01-01` | **768** |
+| Pagador ↔ prestador **domésticos**, riel FHIR | `prior authorization FHIR` | **102** |
+| Pagador ↔ prestador **domésticos**, riel EDI | `X12 270 271 eligibility` | **14** |
+| Pagador ↔ prestador **domésticos**, riel EDI | `X12 278 prior authorization` | **6** |
+| **Viajero transfronterizo** | `travel medical insurance claim` | **2** |
+| **Viajero transfronterizo** | `medical repatriation claim` | **0** |
+| **Viajero transfronterizo** | `guarantee of payment travel insurance` | **0** |
+
+⇒ **LEY DE ESTA PASADA: el código de la garantía de pago se concentra donde el pagador y el prestador
+comparten jurisdicción, regulador y catálogo — y el viajero es, por definición, el único caso en que
+NINGUNA de las tres cosas se comparte.** El riel existe; termina en la frontera. **Y el viajero es
+además el único que NO PUEDE elegir un prestador en red**, que es el supuesto sobre el que están
+construidos los 768.
+
+### Agentes y servidores verificados de este plano
+
+**Instrumento declarado:** existencia por `git ls-remote`; estrellas, forks y `pushed_at` por
+`search/repositories`; **licencia leyendo el fichero de licencia en CRUDO** (`raw.githubusercontent.com`),
+con **bytes en crudo y `sha256` en crudo**, sondeando `LICENSE`/`LICENSE.md`/`LICENSE.txt`/`COPYING`/`NOTICE`
+en `main` **y** `master`. Ninguna fila usa el badge de GitHub.
+
+| Agente / servidor | Repo | Licencia (leída del fichero) | ★ / forks | Último push | Qué hace y por qué importa aquí |
+|---|---|---|---|---|---|
+| **Inferno PAS Test Kit** | [inferno-framework/davinci-pas-test-kit](https://github.com/inferno-framework/davinci-pas-test-kit) | **Apache-2.0** (11.357 B, `b40930bbcf80`) | 5★ / 8f | 2026-11-24 | Suite de conformidad del IG Da Vinci PAS sobre el framework Inferno. **Es la única pieza del plano que define QUÉ ES ESTAR BIEN**: sirve de criterio de aceptación contractual, no de producto. |
+| **Nirmitee Da Vinci PAS Server** | [Nirmitee-tech/davinci-pas-server](https://github.com/Nirmitee-tech/davinci-pas-server) | **Apache-2.0** (11.357 B, `b40930bbcf80`) **+ NOTICE 3.051 B** (`299c8bd1a78f`) | 0★ / 0f | 2026-11-14 | Servidor PAS del lado **pagador**, en Go y .NET. Declara pasar la suite Inferno. ⚠️ **El `NOTICE` activa Apache-2.0 §4(d) en toda redistribución.** |
+| **FHIR Prior-Auth Engine** | [Nirmitee-tech/fhir-prior-auth-engine](https://github.com/Nirmitee-tech/fhir-prior-auth-engine) | **Apache-2.0** (11.341 B, `1257eb878c61`) | 2★ / 1f | 2026-08-31 | Motor de flujo de autorización previa nativo FHIR. Implementación de referencia de la orquestación CRD→DTR→PAS. |
+| **ClearPA Engine** | [upwardsolutions-inc/clearpa-engine](https://github.com/upwardsolutions-inc/clearpa-engine) | **Apache-2.0** (11.357 B, `c71d239df917`) | 0★ / 0f | 2026-08-08 | Pasarela **FHIR→EDI** de autorización previa, escrita explícitamente contra CMS-0057-F. **Es la única pieza que traduce entre los dos rieles**, que es exactamente el empalme que la regla permite evitar (ver §2 de abajo). |
+| **SHN SDK** | [SmartHealthNetwork/shn-sdk](https://github.com/SmartHealthNetwork/shn-sdk) | **Apache-2.0** (11.350 B, `6e40a2f1aede`) | 2★ / 0f | **2026-12-06 (el día de esta pasada)** | SDK y CLI en Go para participantes: elegibilidad **y** autorización previa Da Vinci. La pieza más nueva del plano. |
+| **Prior-Auth Co-Pilot** | [rtmalikian/prior-auth-copilot](https://github.com/rtmalikian/prior-auth-copilot) | **MIT** (1.073 B, `9a5f27638725`) | 1★ / 0f | 2026-10-30 | Ensamblado del paquete de autorización con AI. Es el agente propiamente dicho: redacta y arma, no decide. |
+| **FHIR Prior-Auth Eval + MCP** | [dylanmarks/fhir-prior-auth-eval](https://github.com/dylanmarks/fhir-prior-auth-eval) | **MIT** (1.068 B, `e4ca5ebcbb8d`) | 1★ / 0f | 2026-10-29 | Banco de evaluación FHIR R4 sintético **y servidor MCP**. Único MCP del plano: es la vía por la que un agente de Globant lo consume. |
+| **Da Vinci Mock (CRD→DTR→PAS)** | [Aidentech-com/davinci-mock](https://github.com/Aidentech-com/davinci-mock) | **MIT** (1.065 B, `b673106f4e60`) | 0★ / 0f | 2026-09-30 | Mock nativo de 6 servicios del flujo completo, **sin contenedores**. Es la pieza de CI offline del plano. |
+| **Prior-Auth Portal** | [jordon-byers/prior-auth-portal](https://github.com/jordon-byers/prior-auth-portal) | **MIT** (1.069 B, `9e39cae96240`) | 2★ / 0f | 2026-08-01 | Portal full-stack que modela el flujo B2B prescriptor↔pagador. Útil como maqueta de UX, no como motor. |
+| **HCX Platform (India)** | [Swasth-Digital-Health-Foundation/hcx-platform](https://github.com/Swasth-Digital-Health-Foundation/hcx-platform) | **MIT** (1.089 B, `d3d50d3073bf`) | 10★ / **14f** | ⚠️ **2025-06-19 (18 meses quieto)** | **Implementación de referencia del Health Claims Data Exchange**, el riel del NHCX indio. **Es el ÚNICO artefacto abierto del mundo en este plano respaldado por un programa estatal nacional** — y lleva año y medio sin un commit mientras el programa se relanzaba. |
+| **TISS (Brasil)** | [Voa-Health/tiss](https://github.com/Voa-Health/tiss) | **Apache-2.0** (11.357 B, `c71d239df917`) | 2★ / 2f | **2026-12-05 (ayer)** | Librería Python para **validar, generar, auditar y leer** demostrativos del padrón TISS de la ANS. La pieza viva del único plano regional con oferta real (ver LATAM). |
+
+**Once filas, once repos reales, cero filas de ejemplo.** Las once existen por `git ls-remote` y las
+once tienen licencia **leída**.
+
+### ⚠️ Lo que NO es un agente de este plano, y hay que decirlo
+
+- [arcward/edx12](https://github.com/arcward/edx12) — **13★, el parser X12 en Go más estrellado del
+  riel de elegibilidad, y NO TIENE FICHERO DE LICENCIA** (8 sondas: `LICENSE`, `LICENSE.md`,
+  `LICENSE.txt`, `COPYING` × `main`/`master`, todas distintas de 200). Último push **2023-10-08**.
+  ⛔ **Legalmente inutilizable por Globant, y es la pieza que cualquiera elegiría primero.**
+- [ishandutta2007/Awesome-Prior-Authorization-Automation](https://github.com/ishandutta2007/Awesome-Prior-Authorization-Automation)
+  — **MIT** (1.068 B, `68c2844b7dc2`), 1★. **Es una LISTA, no código.** Se registra como mapa del
+  plano, no como pieza componible.
+- `azizjonrahimov/speedhacks-priorauth-pilot`, `Sakshi3027/prior-auth-assistant`,
+  `venneladavunuri98-cloud/prior-authorization-approval` — 2★/2★/1★ y **ninguno tiene licencia**.
+  El último es un flujo n8n con Epic FHIR + GPT-4o. **Patrón del plano: lo que usa LLM es lo que no
+  tiene licencia.**
+
+### 🔴 LA ATRIBUCIÓN QUE §270 ORDENÓ, HECHA — Y §270 SE EQUIVOCÓ EN LA ESPECIE
+
+§270 midió `guarantee of payment` en **153 repos / 6 con ≥10★** y conjeturó que eran «**casi con
+certeza homónimos de financiación de comercio**». **Medido hoy: 153 otra vez — la cifra se reprodujo
+EXACTA un mes después — y la conjetura es FALSA.** Atribuidos los 20 primeros por estrellas, uno por uno:
+
+| Especie | Cuántos de los 20 | Ejemplos |
+|---|---|---|
+| **README/descripción que ES el texto de una licencia GNU** | **6** | `frankmalcolmkembery/GNU-GENERAL-PUBLIC-LICENSE…`, `Noykarde/NoykardeRepository`, `BoysGmNg/EksvancRawGithubLicense`, `dulanaDias/login-screen`, `Mr033/-1123`, `Kancllo/License` |
+| Cripto / minería / DeFi / token | 5 | `Rastaman4e/-1` (84★, términos de NiceHash), `Cryptoaj-hack/DFDTOKEN`, `ArconaEcosystem/arcona-system`, `minecraft77/blk-stealthspider`, `vulcoo/gunbot1` |
+| Pagos / e-commerce genérico | 3 | `payMeQuiz/payMe-Project`, `jennywelson123/8-Best-Online-Payment-Solutions…`, `itsystematic/optima_payment` |
+| ML de fraude / seguros | 2 | `Kasyfil97/Fraud-Transaction-Detection…`, `Vetrivel-PS/AV-JanataHack-Insurance-Cross-Sell` |
+| Sin relación alguna | 3 | `darshankparmar/HostelManagementSystem`, `yeramy/Supreme-Bot` (bot de sneakers), `GoldstonianConcordanceBible/402` |
+| **Financiación de comercio — la hipótesis de §270** | **1** | `Tradewindfinance2/Why-is-International-Trade-Finance-Important-to-SMEs` |
+| **CLÍNICO / asegurador del plano** | **0** | — |
+
+⇒ **UNO de 20 era trade finance. CERO de 20 son del plano.** La especie dominante no es un homónimo de
+negocio: son **repos cuyo texto indexado es una licencia**, es decir, **ruido de licencia que contamina
+una búsqueda de producto**. ⛔ **`guarantee of payment` queda RETIRADO como término de censo de esta KB:
+no mide el plano en ningún idioma.** `letter of guarantee insurance` **0**, `GOP letter insurance` **0**,
+`guarantee of payment medical` **12**. **El plano se busca por PROCESO (autorización previa,
+elegibilidad, intercambio de siniestros) o por ESTATUTO, nunca por el nombre del documento.**
+
+**Y una trampa de instrumento, nueva y grave:** `guarantee of payment` da **153**, pero
+`guarantee of payment in:name,description,readme` da **153.420** — **mil veces más**. El cualificador no
+restringe: **ENSANCHA**, porque mete el cuerpo del README. ⚠️ **REGLA: en esta KB `total_count` sin
+cualificador y con `in:…` NO SON COMPARABLES; etiquetar cuál se usó, como §270 ordenó para `KB:` / `GH:`.**

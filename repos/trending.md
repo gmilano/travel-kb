@@ -11,6 +11,76 @@ updated: 2026-12-06
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-06 — cuadragesimocuarta pasada (plano de la garantía de pago: el defecto del «59.º modo» de la pasada 43 se REPRODUCE CUATRO VECES y en DOS familias de licencia; y la plataforma del plano trae un rider de foro en Berna)
+
+**Instrumento declarado:** todas las cifras son **bytes EN CRUDO** y **`sha256` EN CRUDO** del fichero
+tal como lo entrega `raw.githubusercontent.com`, sin normalizar. **No comparables con la constante
+filtrada de esta KB** — y esta pasada demuestra que esa constante no existe.
+
+### 🔴 EL TAMAÑO NO IDENTIFICA EL TEXTO, Y EL TEXTO NO TIENE UN TAMAÑO — CUATRO EMPATES EN UNA PASADA
+
+| Tamaño | Familia | `sha256` distintos medidos | Repos |
+|---|---|---|---|
+| **11.357 B** | Apache-2.0 | **2** — `b40930bbcf80` / `c71d239df917` | davinci-pas-test-kit, davinci-pas-server / clearpa-engine, Voa-Health/tiss, hapi-fhir |
+| **1.089 B** | MIT | **2** — `d3d50d3073bf` / `d5ddf57d3659` | hcx-platform (India) / tiss_validator (Brasil) |
+| **1.068 B** | MIT | **2** — `e4ca5ebcbb8d` / `68c2844b7dc2` | fhir-prior-auth-eval / Awesome-Prior-Authorization-Automation |
+| **1.073 B** | MIT | **2** — `9a5f27638725` / `9bfd558e8967` | prior-auth-copilot / codifyre-ai-eligibility-270-271 |
+
+Y la simétrica: **Apache-2.0 en CUATRO tamaños** — 9.765 (medplum), 11.341 (fhir-prior-auth-engine),
+11.350 (shn-sdk), 11.357 (cinco repos / dos textos). ⇒ **La pasada 43 midió un triple empate y lo llamó
+modo 59.º; esta pasada lo eleva a LEY: sólo el `sha256` identifica. Cualquier fila de esta KB que
+afirme una licencia por tamaño está sin verificar.**
+
+### ⚠️ MODO NUEVO DE FALLO DE LICENCIA: EL RIDER DE JURISDICCIÓN SOBRE UN COPYLEFT DE RED
+
+**openIMIS** — los tres repos (`openimis-dist_dkr` 19★, `openimis-be_py` 13★, `openimis-fe_js` 6★) —
+lleva un `LICENSE.md` de **1.852 B / `aaff36f690e0`, byte a byte idéntico en los tres**, que concede
+**AGPL-3.0** y después añade: *«it is subject to the **public law of Switzerland**. The place of
+jurisdiction is **Berne**.»*
+
+**Por qué es un modo nuevo y no «otro copyleft»:** no falta la concesión y no está mal declarada —
+**está AMPLIADA con una restricción adicional sobre un texto cuyo §7 limita precisamente las
+restricciones adicionales**, y el foro queda fijado bajo **derecho público** suizo, no privado.
+**GitHub informa `NOASSERTION`: acierta en que no es un texto estándar y no dice por qué.** ⛔ Ítem de
+legales, no de arquitectura.
+
+### La forma inversa, y van dos en esta pasada: la API dice `NOASSERTION` y hay concesión real
+
+- **`HL7/davinci-pas` → CC0.** 167 B, `4bbeba0e466d`, leídos completos: *«Creative Commons "No Rights
+  Reserved" (CC0)»* sobre el **IG normativo del plano**. La API dice `NOASSERTION`.
+- **`arielff3/br-health-kit` → MIT.** 1.596 B, `ab777ed1f0fa`. La API dice `NOASSERTION`.
+
+⇒ **DOS en una sola pasada.** **NUNCA registres un hallazgo negativo de licencia sólo con la API** —
+y nótese que en el mismo barrido la API acertó con openIMIS. **El `NOASSERTION` no significa «sin
+licencia»: significa «no es un texto que sepa reconocer», y eso cae en los dos lados.**
+
+### El repo más estrellado del riel, y es inutilizable
+
+**`arcward/edx12` — 13★, parser/validador/transformador X12 en Go, SIN FICHERO DE LICENCIA**: 8 sondas
+(`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING` × `main`/`master`), ninguna devolvió 200. Último
+push **2023-10-08**. **Es la primera pieza que cualquiera elegiría para el riel de elegibilidad y
+Globant no puede tocarla.** Las alternativas con licencia leída son todas de 0★ y de 2026:
+`X12-Parser-Encoder` (MIT 1.075 B), `codifyre-ai-eligibility-270-271` (MIT 1.073 B),
+`eligibility-service` (MIT 1.070 B).
+
+### Lo nuevo y usable de esta pasada
+
+- `SmartHealthNetwork/shn-sdk` — Apache-2.0 (11.350 B / `6e40a2f1aede`), push **2026-12-06**.
+- `Voa-Health/tiss` — Apache-2.0 (11.357 B / `c71d239df917`), push **2026-12-05**.
+- `Nirmitee-tech/davinci-pas-server` — Apache-2.0 (11.357 B / `b40930bbcf80`) **+ NOTICE 3.051 B /
+  `299c8bd1a78f`** ⇒ **Apache-2.0 §4(d) se activa en toda redistribución.**
+- `upwardsolutions-inc/clearpa-engine` — Apache-2.0 (11.357 B / `c71d239df917`), la única pasarela
+  **FHIR→EDI** del plano.
+
+### Controles negativos inventados ANTES de buscar: 6 de 6 muertos
+
+`iata/guarantee-of-payment`, `ans-gov-br/tiss-reference`, `nha-india/nhcx-reference`,
+`ec-europa/esspass-schema`, `hl7/davinci-gop`, `travel-assistance/gop-schema` — **ninguno existe.**
+**Los dos informativos: ni la ANS brasileña ni la NHA india publican en GitHub el riel que operan**
+(los validadores TISS son todos de terceros, y el HCX indio lo publica una fundación, Swasth, no el
+Estado), **y HL7 modela la autorización previa DOMÉSTICA y no tiene nada para la garantía de pago
+transfronteriza.**
+
 ## 2026-12-06 — cuadragesimotercera pasada (plano de la piscina: los modos 59.º a 62.º de fallo de licencia, y el 59.º **RESUELVE** el modo 54.º de la pasada anterior — la constante MIT no se reproduce porque **1.068 B NO IDENTIFICA UN TEXTO**: medí un TRIPLE empate con tres hashes distintos)
 
 **Instrumento declarado (modo 54.º):** **todas** las cifras de esta sección son **bytes EN CRUDO** y

@@ -12,6 +12,86 @@ updated: 2026-12-06
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-06 — cuadragesimocuarta pasada (plano de la garantía de pago: el primer plano LLENO de travel — 768 repos creados en 2026 — y el riel termina exactamente en la frontera; más la atribución que desmiente la hipótesis de §270)
+
+### ⛔ FRONTERA DECLARADA
+
+Las pasadas **39** (traslado del paciente vivo), **40** (turismo médico electivo) y la **duodécima**
+(seguro) ya se hicieron. **Aquí el objeto es UN artefacto: la carta por la que un pagador se obliga
+ante el PRESTADOR a pagar una atención futura** (*guarantee of payment* / GOP) **y el riel legible por
+máquina que la lleva.** No el traslado, no la elección del paciente, no la póliza.
+
+### Lo que se movió en los últimos siete días
+
+- **`SmartHealthNetwork/shn-sdk`** (Apache-2.0, 11.350 B / `6e40a2f1aede`) — empujado **2026-12-06, el
+  día de esta pasada**. SDK y CLI en Go de elegibilidad **y** autorización previa Da Vinci.
+- **`Voa-Health/tiss`** (Apache-2.0, 11.357 B / `c71d239df917`) — **2026-12-05, ayer**. Validar,
+  generar y auditar el padrón TISS brasileño en Python. **La pieza más nueva del único plano regional
+  con oferta real.**
+- **`inferno-framework/davinci-pas-test-kit`** (Apache-2.0, 11.357 B / `b40930bbcf80`) — **2026-11-24**.
+  La suite de conformidad; es el criterio de aceptación del plano.
+- **`iamjohnyogesh-bit/codifyre-ai-eligibility-270-271`** (MIT, 1.073 B / `9bfd558e8967`) — 2026-11-29.
+- **`Nirmitee-tech/davinci-pas-server`** (Apache-2.0 **+ NOTICE** 3.051 B) — 2026-11-14.
+- ⛔ **Y lo que NO se movió: `Swasth-Digital-Health-Foundation/hcx-platform`, MIT, 10★ y 14 forks, la
+  implementación de referencia del riel de siniestros de la India, SIN UN COMMIT DESDE 2025-06-19** —
+  dieciocho meses, **mientras el programa estatal que la respalda se relanzaba en junio de 2026.**
+
+### ★★★ EL HALLAZGO DE LA SEMANA: UN PLANO PUEDE ESTAR LLENO Y SER INÚTIL, Y LA VARIABLE ES LA FRONTERA
+
+Medido de primera mano con `search/repositories` el 2026-12-06:
+
+| Consulta | `total_count` |
+|---|---|
+| `prior authorization created:>2026-01-01` | **768** |
+| `prior authorization FHIR` | **102** |
+| `CMS-0057` | **48** |
+| `CRD DTR PAS` | **19** |
+| `X12 270 271 eligibility` | **14** |
+| `davinci-pas` | **11** |
+| `X12 278 prior authorization` | **6** |
+| `travel medical insurance claim` | **2** |
+| `CoverageEligibilityRequest` | **1** |
+| `medical repatriation claim` | **0** |
+| `guarantee of payment travel insurance` | **0** |
+| `S2 cross-border healthcare` | **0** |
+
+⇒ **Cuarenta y tres pasadas midiendo planos desiertos, y el primero que está LLENO no sirve al
+viajero.** Los 768 suponen que pagador y prestador comparten jurisdicción, regulador y catálogo, y
+**el viajero es por definición el único caso en que no se comparte ninguna de las tres** — ni puede
+elegir un prestador en red. **El riel existe y termina en la frontera.**
+
+### 🔴 LA ATRIBUCIÓN DE §270, HECHA: LA CIFRA SE REPRODUJO Y LA ESPECIE ERA OTRA
+
+§270 midió `guarantee of payment` **153** y conjeturó «homónimos de financiación de comercio».
+**Hoy: 153 otra vez, exacto, un mes después. Atribuidos los 20 primeros: UNO es trade finance, CERO son
+del plano, y la especie dominante son SEIS repos cuya descripción es literalmente el texto de una
+licencia GNU**, más cinco de cripto. ⛔ **`guarantee of payment` RETIRADO como término de censo.**
+
+⚠️ **Y una trampa de instrumento nueva: `guarantee of payment` = 153, pero
+`guarantee of payment in:name,description,readme` = 153.420.** El cualificador **ensancha mil veces**
+en vez de restringir. **Las dos formas NO son comparables; hay que etiquetar cuál se usó.**
+
+### La trampa de conteo de esta pasada: DOS homónimos, y uno es institucional
+
+- **`EESSI` → 123 repos, y SIETE de los OCHO primeros son «European Environment for Scientific Software
+  Installations»**, una pila de software de HPC con licencia GPL-2.0, **sin ninguna relación con el
+  Electronic Exchange of Social Security Information.** Mismo acrónimo, misma procedencia europea.
+  **El único repo real del EESSI de seguridad social es `thomsonreuters/eessi-as4.net` (EUPL-1.1,
+  13.386 B / `70b1a5257aad`, 11★), y lleva quieto desde 2021-10-21.** Y `EESSI social security
+  exchange` → **0**: la consulta precisa no encuentra nada y la imprecisa encuentra otra cosa.
+- **`davinci-pas` → 11, y TRES de los 10 primeros son herramientas para pegar imágenes en DaVinci
+  Resolve** (`Jude-sigma/Davinci-image-pasting`, `logankocon/DaVinciImagePaste`,
+  `Abdussalam-popsy/davinci-resolve-clipboard-paste`). **«pas» coincide con «paste».**
+
+### Lo que esta pasada mide como tendencia
+
+**El LLM entró en el plano por el lado sin licencia.** De los repos de autorización previa con AI
+explícita en la descripción, los que NO tienen fichero de licencia son
+`azizjonrahimov/speedhacks-priorauth-pilot` (2★), `Sakshi3027/prior-auth-assistant` (2★) y
+`venneladavunuri98-cloud/prior-authorization-approval` (1★, n8n + Epic FHIR + GPT-4o); los que SÍ la
+tienen son los de infraestructura (Apache-2.0, MIT). **Patrón: el prototipo agentic del plano se
+publica sin licencia y el motor se publica con ella.**
+
 ## 2026-12-06 — cuadragesimotercera pasada (plano de la piscina de uso público: 289 repos miran al bañista con una cámara y CERO miran el expediente que obliga al hotel — y el único artefacto que cita la norma por artículo es un widget para dueños de casa)
 
 ### ⛔ FRONTERA DECLARADA, PORQUE SIN ELLA ESTE PLANO NO ES NUEVO

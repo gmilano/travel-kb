@@ -3863,3 +3863,62 @@ son exactamente lo que debería existir:**
 instalación acuática y su acta».** Es el mismo vacío de forma que la pasada 42 encontró en el objeto
 perdido, en un plano sin relación: **dos planos consecutivos de travel sin esquema. Vale registrarlo
 como patrón del vertical, no como coincidencia.**
+
+## Substrato del plano de la garantía de pago (44.ª pasada, 2026-12-06)
+
+> La capa fundacional de este plano **no es AI y no es travel**: es un **servidor FHIR**, un **riel de
+> mensajería firmada** y los **esquemas nacionales de siniestro**. El agente se monta arriba. Filas
+> verificadas el 2026-12-06 con bytes y `sha256` en crudo.
+
+### El riel normativo — y es CC0, lo más permisivo posible
+
+| Repo | Licencia (leída del fichero) | ★ / forks | Último push | Por qué es la base | ¿Base para AI? |
+|---|---|---|---|---|---|
+| [HL7/davinci-pas](https://github.com/HL7/davinci-pas) | **CC0** — «Creative Commons *No Rights Reserved*» (**167 B**, `4bbeba0e466d`). **GitHub informa `NOASSERTION` y SE EQUIVOCA.** | 11★ / 13f | 2026-10-29 | **Es el IG normativo del plano**: define los perfiles FHIR con que se pide y se concede una autorización previa. Que sea CC0 significa que **el esquema se puede copiar, vendorizar y derivar sin ninguna obligación**. | Sí — es el contrato de datos, no código ejecutable |
+| [hapifhir/hapi-fhir](https://github.com/hapifhir/hapi-fhir) | **Apache-2.0** (11.357 B, `c71d239df917`) | — | 2026-12 | La implementación FHIR de referencia en Java. El servidor sobre el que se levanta cualquier endpoint PAS propio. | Sí — permisiva, sin copyleft |
+| [medplum/medplum](https://github.com/medplum/medplum) | **Apache-2.0** (**9.765 B**, `0477dcb7f150`) | — | 2026-12 | Backend FHIR con autenticación, suscripciones y bots. Alternativa de arranque rápido a HAPI cuando el entregable es un PoC. | Sí |
+
+### El riel de mensajería de EMEA — existe, es institucional y está MUERTO
+
+| Repo | Licencia (leída del fichero) | ★ / forks | Último push | Por qué importa | ¿Base para AI? |
+|---|---|---|---|---|---|
+| [thomsonreuters/eessi-as4.net](https://github.com/thomsonreuters/eessi-as4.net) | **EUPL-1.1** (13.386 B, `70b1a5257aad`) | 11★ / 7f | ⚠️ **2021-10-21 (cinco años quieto)** | **Es el ÚNICO artefacto abierto del EESSI real** — el intercambio electrónico de información de seguridad social de la UE — e implementa **AS4**, el protocolo que EESSI usa de verdad. | Con cautela — **EUPL-1.1 es copyleft con cláusula de compatibilidad**; aísla como servicio |
+| [duuba/xades](https://github.com/duuba/xades) | **LGPL-3.0** | 10★ / 1f | 2026-09-09 | Firmas XAdES, que es lo que AS4 exige para que el mensaje sea no repudiable. **Sin firma, el riel no es prueba de nada.** | Sí con cuidado — LGPL permite enlazar, no derivar |
+
+### Los esquemas nacionales de siniestro — LATAM es la capa fundacional más rica del plano
+
+| Repo | Licencia (leída del fichero) | ★ / forks | Último push | Por qué importa | ¿Base para AI? |
+|---|---|---|---|---|---|
+| [dudanogueira/tiss](https://github.com/dudanogueira/tiss) | **MIT** (1.095 B, `8b68ad7b5d46`) | **18★** / 4f | ⚠️ **2017-03-23** | El repo más estrellado del padrón TISS brasileño: análisis y validación. **Nueve años quieto, y sigue siendo el primero.** | Sí — MIT, pero vendorizar con commit fijado |
+| [abinoam/tiss_validator](https://github.com/abinoam/tiss_validator) | **MIT** (**1.089 B**, `d5ddf57d3659`) | 10★ / 2f | ⚠️ **2017-03-22** | Valida XML contra los XSD del TISS de la ANS. Es la pieza de **conformidad** del riel brasileño. | Sí |
+| [dalencar/ans-tiss](https://github.com/dalencar/ans-tiss) | **BSD-2-Clause** (1.321 B, `c5a70ea6fcf5`) | 7★ / 0f | ⚠️ 2016-10-20 | Clases generadas del webservice TISS. Útil como referencia del contrato SOAP, no como dependencia. | Sí |
+| [arielff3/br-health-kit](https://github.com/arielff3/br-health-kit) | **MIT** (1.596 B, `ab777ed1f0fa`). **GitHub informa `NOASSERTION` y SE EQUIVOCA.** | 3★ / 0f | 2026-08-26 | Toolkit TypeScript de salud brasileña: **CID-10, TUSS, SIGTAP, TISS, ANS** en una sola librería. Es el catálogo, que es la mitad del problema de una autorización. | Sí — MIT verificado |
+| [Ohnitiel/Validador-TISS](https://github.com/Ohnitiel/Validador-TISS) | ⛔ **GPL-3.0** (35.129 B, `605e9047a563`) | 6★ / 0f | 2024-11-27 | Validador XML TISS más reciente que los MIT de 2017. **Pero GPL-3.0: no entra en un entregable propietario.** Aísla como proceso separado o usa los MIT. | No para producto cerrado |
+
+### El riel de elegibilidad de EE. UU. — hay MIT nuevo y el más estrellado no sirve
+
+| Repo | Licencia (leída del fichero) | ★ | Último push | Por qué importa | ¿Base para AI? |
+|---|---|---|---|---|---|
+| [Kartik-Hirijaganer/X12-Parser-Encoder](https://github.com/Kartik-Hirijaganer/X12-Parser-Encoder) | **MIT** (1.075 B, `8fa4bfd41460`) | 0★ | 2026-09-13 | Convierte una hoja de cálculo en peticiones X12 270 y valida. Entrada práctica al riel EDI. | Sí |
+| [iamjohnyogesh-bit/codifyre-ai-eligibility-270-271](https://github.com/iamjohnyogesh-bit/codifyre-ai-eligibility-270-271) | **MIT** (1.073 B, `9bfd558e8967`) | 0★ | 2026-11-29 | Construye 270 desde CSV y parsea 271 a cobertura y deducibles. | Sí |
+| [armaangulati1/eligibility-service](https://github.com/armaangulati1/eligibility-service) | **MIT** (1.070 B, `fbe00e451525`) | 0★ | 2026-08-07 | «¿Estaba esta persona cubierta en esta fecha?» — GraphQL y 270/271 sobre PostgreSQL. **Esa pregunta es exactamente el paso previo a una garantía de pago.** | Sí |
+| [arcward/edx12](https://github.com/arcward/edx12) | ⛔ **SIN FICHERO DE LICENCIA** — 8 sondas, 8 fallos | **13★** | 2023-10-08 | Parser, validador y transformador X12 en Go. **El más estrellado del riel y el único legalmente inutilizable.** | **No** |
+
+### 🔴 LA MEDICIÓN DE INSTRUMENTO DE ESTA PASADA: EL DEFECTO «59.º MODO» DE LA PASADA 43 SE REPRODUCE CUATRO VECES, Y EN DOS FAMILIAS DE LICENCIA A LA VEZ
+
+La pasada 43 estableció que **el tamaño en bytes NO IDENTIFICA UN TEXTO DE LICENCIA** y lo probó con un
+triple empate. **Esta pasada lo reproduce en un plano sin relación, en DOS familias y CUATRO veces, con
+los hashes delante:**
+
+| Tamaño | Familia | `sha256` distintos | Repos |
+|---|---|---|---|
+| **11.357 B** | Apache-2.0 | **DOS** — `b40930bbcf80` y `c71d239df917` | `b40930bbcf80`: davinci-pas-test-kit, davinci-pas-server · `c71d239df917`: clearpa-engine, Voa-Health/tiss, **hapi-fhir** |
+| **1.089 B** | MIT | **DOS** — `d3d50d3073bf` y `d5ddf57d3659` | hcx-platform (India) · tiss_validator (Brasil) |
+| **1.068 B** | MIT | **DOS** — `e4ca5ebcbb8d` y `68c2844b7dc2` | fhir-prior-auth-eval · Awesome-Prior-Authorization-Automation |
+| **1.073 B** | MIT | **DOS** — `9a5f27638725` y `9bfd558e8967` | prior-auth-copilot · codifyre-ai-eligibility-270-271 |
+
+Y al revés: **Apache-2.0 aparece en CUATRO tamaños distintos** — 9.765 (medplum), 11.341
+(fhir-prior-auth-engine), 11.350 (shn-sdk), 11.357 (cinco repos, dos textos). ⇒ **CONFIRMADO Y
+GENERALIZADO: ni el tamaño identifica el texto, ni el texto tiene un tamaño. Sólo el `sha256` vale, y
+esta KB debe seguir registrando los dos.** La constante filtrada de 1.068/1.089 B que esta KB venía
+tratando como «el MIT canónico» **no existe como constante.**

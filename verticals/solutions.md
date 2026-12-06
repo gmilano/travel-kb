@@ -2204,3 +2204,48 @@ con ninguno de los doce: se enchufa debajo.
 - ⚠️ **Y la pieza que NO hay que montar sobre Home Assistant:** la cartera. Las seis integraciones
   modelan **una** piscina de **un** dueño. Un hotel necesita **sitio, turno, acta y auditoría**, y eso
   no está en ninguna.
+
+## Añadido 2026-12-06 (pasada 44) — verticales del plano de la garantía de pago
+
+> **Primera vez en travel que la capa de plataforma del plano EXISTE, es PURPOSE-BUILT y la licencia es
+> el problema.** En los planos 39–43 la capa de plataforma estaba en cero o había que empalmar un PMS
+> genérico. Aquí hay un sistema construido exactamente para esto, lo operan esquemas nacionales de
+> seguro de salud, y **su licencia no es una licencia estándar.**
+
+### 🔴 openIMIS — la plataforma del plano, y trae un RIDER DE JURISDICCIÓN
+
+| Plataforma | Repos | Licencia (leída del fichero) | ★ | Stack | Caso de uso |
+|---|---|---|---|---|---|
+| **openIMIS** | [openimis/openimis-dist_dkr](https://github.com/openimis/openimis-dist_dkr) (19★, push 2026-12-03) · [openimis-be_py](https://github.com/openimis/openimis-be_py) (13★, 2026-12-03) · [openimis-fe_js](https://github.com/openimis/openimis-fe_js) (6★, 2026-12-05) | ⚠️ **AGPL-3.0 + CLÁUSULA DE LEY Y FORO AÑADIDA** — `LICENSE.md`, **1.852 B**, `aaff36f690e0`, **idéntico en los tres repos**. GitHub informa `NOASSERTION`, **y esta vez acierta en el hecho y falla en la razón: no es que falte concesión, es que la concesión trae un añadido.** | 19★ el más alto | Python/Django + React, Docker | **Sistema de información de gestión de seguro de salud**: afiliación, póliza, prestador, **siniestro y su adjudicación**. Es el único open source del mundo diseñado para operar un esquema nacional de seguro de salud, y se usa como tal. |
+
+**El texto, leído completo y citado:** tras conceder **GNU AGPL v3**, el fichero añade un apartado
+propio y cierra con: *«In case of dispute arising out or in relation to the use of the program, it is
+subject to the **public law of Switzerland**. The place of jurisdiction is **Berne**.»*
+
+⚠️ **DOS CONSECUENCIAS, Y LAS DOS SON DE COMPRA, NO TÉCNICAS:**
+1. **AGPL-3.0 es copyleft DE RED.** Si Globant ofrece openIMIS modificado **como servicio** a un
+   cliente, el fuente modificado se debe publicar. Para este plano eso es casi inevitable: una
+   garantía de pago se consume por API.
+2. **La cláusula de ley y foro es una RESTRICCIÓN ADICIONAL** sobre un texto que en su §7 limita
+   justamente las restricciones adicionales, **y fija el foro en Berna bajo *derecho público* suizo**
+   — no derecho privado. ⛔ **ESTO NO LO DECIDE UN ARQUITECTO.** Ítem de compra: legales antes de la
+   primera línea.
+
+### Las plataformas de empalme — permisivas, y ninguna es del plano
+
+| Plataforma | Repo | Licencia (verificada) | Stack | Para qué sirve aquí |
+|---|---|---|---|---|
+| **HAPI FHIR** | [hapifhir/hapi-fhir](https://github.com/hapifhir/hapi-fhir) | **Apache-2.0** (11.357 B, `c71d239df917`) | Java | Levantar el endpoint PAS propio sin heredar copyleft. **Es la salida limpia de openIMIS.** |
+| **Medplum** | [medplum/medplum](https://github.com/medplum/medplum) | **Apache-2.0** (9.765 B, `0477dcb7f150`) | TypeScript, PostgreSQL | Backend FHIR con auth y bots para PoC de dos semanas. |
+| **OpenMRS** | [openmrs/openmrs-core](https://github.com/openmrs/openmrs-core) | **MPL-2.0** (18.199 B, `cdac49b80fab`) | Java | El lado **prestador**: historia clínica. MPL-2.0 es copyleft **por fichero**, mucho más llevadero que AGPL. |
+| **Odoo** | [odoo/odoo](https://github.com/odoo/odoo) | **LGPL-3.0** (ya registrado por esta KB) | Python, PostgreSQL | Facturación y cobro al asegurador. **Las reglas de aislamiento LGPL-3.0 del Pattern 11 se aplican sin cambios.** |
+
+### ⛔ EL CERO QUE HAY QUE DECIR: NO EXISTE PLATAFORMA DE ASISTENCIA EN VIAJE
+
+`travel assistance company` da **18** repos en GitHub y **ninguno es una plataforma de asistencia**:
+son sitios de agencia, trabajos prácticos y páginas corporativas. `travel medical insurance claim`
+**2**. ⇒ **La compañía de asistencia en viaje — la que de hecho EMITE la garantía de pago al hospital
+extranjero — no tiene NI UN artefacto abierto en el mundo.** Esto no es un hueco de esta pasada: es
+**el hueco central del plano**, y la razón por la que la entrega de Globant aquí es **construir el
+puente**, no customizar una plataforma. El sustrato se toma del lado clínico (FHIR/PAS) y la lógica de
+la frontera **no existe en ningún sitio y hay que escribirla.**

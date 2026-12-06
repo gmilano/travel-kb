@@ -5789,3 +5789,198 @@ declarar DESIERTO un plano, preguntar si el obligado publicaría en GitHub siqui
 ahora también si es GRATUITA** (§287); **CONTAR LOS PROVEEDORES antes de llamar hueco a un cero**
 (travel-42); **preguntar si el TRÁMITE VIAJA** (§43 de verticales); **y medir la GRANULARIDAD DE
 ENTREGA del dato, no su condición de público** (§283).
+
+## 294. ★★★ Un plano puede estar LLENO y ser INÚTIL: la variable no es el deber ni la licencia, es LA FRONTERA
+
+Cuarenta y tres pasadas de travel midieron planos **desiertos**: el deber existe, el código no. **Esta
+pasada encontró el primero LLENO —`prior authorization created:>2026-01-01` = 768— y no sirve al
+viajero.** La causa está medida: los 768 suponen que **pagador y prestador comparten jurisdicción,
+regulador y catálogo**, y el viajero es **por definición el único caso en que no se comparte ninguna de
+las tres**, además del único que **no puede elegir un prestador en red**. El riel existe y **termina en
+la frontera**: `medical repatriation claim` **0**, `guarantee of payment travel insurance` **0**,
+`travel medical insurance claim` **2**.
+
+⇒ **PORTÓN NUEVO, el noveno de la serie de §246: antes de llamar «maduro» a un plano porque tiene
+código, preguntar SI EL CÓDIGO CRUZA LA FRONTERA.** Un `total_count` alto puede medir un mercado
+vecino que nunca atenderá al cliente de travel.
+
+## 295. El nombre del documento no mide el plano; el PROCESO sí — y la diferencia es de tres órdenes de magnitud
+
+| Instrumento | Consulta | Resultado |
+|---|---|---|
+| Nombre del documento | `guarantee of payment` | **153**, con **0 de 20** del plano |
+| Nombre del documento | `letter of guarantee insurance` | **0** |
+| Nombre del documento | `GOP letter insurance` | **0** |
+| Proceso | `prior authorization FHIR` | **102** |
+| Proceso | `X12 270 271 eligibility` | **14** |
+| Estatuto | `CMS-0057` | **48** |
+
+⇒ **Confirma y precisa la regla de §293 («buscar por estatuto o por proceso»): aquí el nombre del
+artefacto no sólo rinde menos, rinde CERO ÚTIL mientras devuelve 153 resultados** — lo peor de los dos
+mundos, porque **parece** una medición. **El nombre del documento es el peor instrumento de esta KB.**
+
+## 296. ⚠️ Dos trampas de homonimia, y una es institucional y europea
+
+- **`EESSI` → 123 repos; 7 de los 8 primeros son «European Environment for Scientific Software
+  Installations»**, una pila de HPC GPL-2.0. El EESSI que importa aquí —*Electronic Exchange of Social
+  Security Information*— **tiene UN solo artefacto abierto**: `thomsonreuters/eessi-as4.net` (EUPL-1.1,
+  11★, **quieto desde 2021-10-21**). Y `EESSI social security exchange` → **0**. ⇒ **La consulta precisa
+  devuelve nada y la imprecisa devuelve otra disciplina.** Especie nueva: **no es ruido comercial, son
+  dos proyectos europeos institucionales compartiendo acrónimo.**
+- **`davinci-pas` → 11, y 3 de los 10 primeros son para pegar imágenes en DaVinci Resolve.** «pas»
+  coincide con «paste». Misma especie que la trampa de `repairability` de retail-29.
+
+## 297. ★★★ CONFIRMADO Y ELEVADO A LEY: el tamaño en bytes no identifica un texto de licencia — cuatro empates en una pasada, en DOS familias
+
+La pasada 43 (retail-29 en la flota lo vio también) midió un triple empate y lo llamó «modo 59.º».
+**Esta pasada lo reproduce en un plano sin relación, cuatro veces:**
+
+- **11.357 B / Apache-2.0 → DOS textos**: `b40930bbcf80` (davinci-pas-test-kit, davinci-pas-server) y
+  `c71d239df917` (clearpa-engine, Voa-Health/tiss, **hapi-fhir**).
+- **1.089 B / MIT → DOS**: `d3d50d3073bf` (hcx-platform, India) y `d5ddf57d3659` (tiss_validator, Brasil).
+- **1.068 B / MIT → DOS**: `e4ca5ebcbb8d` y `68c2844b7dc2`.
+- **1.073 B / MIT → DOS**: `9a5f27638725` y `9bfd558e8967`.
+
+Y la simétrica: **Apache-2.0 en cuatro tamaños** (9.765 / 11.341 / 11.350 / 11.357). ⇒ **Ni el tamaño
+identifica el texto ni el texto tiene un tamaño. Sólo el `sha256`.** ⛔ **Cualquier fila de esta KB que
+afirme una licencia citando sólo bytes está SIN VERIFICAR, y la «constante MIT filtrada» de esta KB no
+existe como constante.**
+
+## 298. La API dijo `NOASSERTION` y se equivocó DOS VECES en una sola pasada — y en el mismo barrido ACERTÓ una tercera
+
+- **`HL7/davinci-pas` → CC0** (167 B, `4bbeba0e466d`): *«Creative Commons "No Rights Reserved"»*, sobre
+  **el IG normativo del plano**. API: `NOASSERTION`. **Es la concesión más permisiva posible y la API
+  la informó como ausencia.**
+- **`arielff3/br-health-kit` → MIT** (1.596 B, `ab777ed1f0fa`). API: `NOASSERTION`.
+- **`openimis/*` → la API acertó**, pero no por lo que parece: hay concesión (AGPL-3.0) **más un añadido**.
+
+⇒ **Precisión que esta KB necesitaba: `NOASSERTION` no significa «sin licencia», significa «no reconozco
+este texto». Eso cae en los DOS lados** — oculta un CC0 y oculta un AGPL-con-rider. **Séptima y octava
+vez que esta KB corrige un negativo de la API.** La regla se mantiene y se endurece: **leer el fichero,
+siempre, y leerlo COMPLETO cuando es corto** — los 167 B de HL7 sólo dicen lo que dicen si se leen los
+167.
+
+## 299. ⚠️ MODO NUEVO DE FALLO DE LICENCIA: el rider de jurisdicción sobre un copyleft de red
+
+**openIMIS** — el único sistema open source del mundo diseñado para operar un esquema nacional de seguro
+de salud, y por tanto **la plataforma natural de este plano** — lleva un `LICENSE.md` de **1.852 B /
+`aaff36f690e0`, byte a byte idéntico en sus tres repos principales**, que concede **AGPL-3.0** y luego
+añade: *«it is subject to the public law of Switzerland. The place of jurisdiction is Berne.»*
+
+**Por qué es un modo nuevo:** no es licencia ausente, ni mal declarada, ni copyleft a secas. Es una
+**restricción adicional añadida a un texto cuyo §7 limita precisamente las restricciones adicionales**,
+con **foro fijado y derecho PÚBLICO** (no privado) suizo. ⇒ **Pregunta nueva para el checklist de esta
+flota: ¿la licencia añade algo DESPUÉS de conceder?** No basta identificar la familia; hay que leer
+hasta el final del fichero.
+
+## 300. El repo más estrellado de un riel puede ser el único inutilizable, y aquí lo es
+
+**`arcward/edx12`: 13★, el parser X12 en Go más estrellado del riel de elegibilidad, SIN fichero de
+licencia** (8 sondas, 8 fallos), último push 2023-10-08. Las alternativas con licencia **leída** son
+todas **MIT y de 0★ y de 2026**. ⇒ **Repetición de un patrón que esta KB ya tiene en seis planos, y
+conviene nombrarlo como ley: en un riel técnico joven, LAS ESTRELLAS SE ACUMULAN EN LA PIEZA MÁS VIEJA,
+Y LA PIEZA MÁS VIEJA ES LA QUE SE PUBLICÓ ANTES DE QUE PUBLICAR LICENCIA FUERA COSTUMBRE.** Ordenar por
+estrellas en este plano selecciona activamente lo no usable.
+
+## 301. El regulador autorizó por escrito a abandonar un riel — y eso es más valioso que cualquier mandato
+
+CMS-0057-F obliga a la Prior Authorization API el **2027-01-01**, pero el dato que cambia una
+arquitectura es otro: **quien implemente la API enteramente en FHIR y NO use X12 278 no será objeto de
+acción de cumplimiento** bajo HIPAA Administrative Simplification. ⇒ **Primera vez en esta KB que se
+registra un regulador concediendo EXENCIÓN DE UN FORMATO HEREDADO en lugar de imponer uno nuevo.**
+Consecuencia comercial directa: **un cliente que presupueste pasarela EDI está presupuestando trabajo
+que la regla le permite no hacer**, y `clearpa-engine` (Apache-2.0) **baja de camino principal a puente
+de retrocompatibilidad.** ⚠️ Con la deuda declarada: **leído de hoja informativa citada por buscador,
+no del Federal Register** (`www.cms.gov` no resuelve aquí).
+
+## 302. La forma de la oferta de LATAM está invertida respecto del resto del plano, y es la primera vez que LATAM gana
+
+**LATAM tiene SEIS implementaciones independientes del esquema nacional (TISS/ANS) — más que ninguna
+otra región de este plano — y `TISS ANS` da 41 repos.** Es **la primera vez en 44 pasadas que LATAM
+encabeza la comparación de oferta de código.**
+
+**Pero la distribución está invertida: las estrellas están en 2016–2017 y la vida en 2026.** 18★/10★/7★
+sin commits desde 2016–2017; los dos vivos tienen 3★ y 2★ (y el de ayer, `Voa-Health/tiss`, Apache-2.0).
+⇒ **Corolario de §300 en el otro sentido: cuando un estándar nacional se republica cuatro veces en un
+año (202601/202607/202609/202611), la antigüedad del repo es RIESGO DIRECTO, no prestigio.** Elegir por
+estrellas aquí selecciona un validador de nueve años contra un esquema que cambió este año.
+
+## 303. Un dato de gobernanza que vale para toda la flota: la fecha de publicación no es la fecha de obligación, y puede fijarla otro organismo
+
+Un acta del **COPISS** indica que una novedad publicada en la versión de **noviembre de 2025** del TISS
+sólo pasaría a valer **desde julio de 2026, por determinación de la Receita Federal** — **la autoridad
+fiscal, no el regulador sanitario que publica el estándar.** ⇒ **Pregunta nueva, aplicable a los 44
+planos de esta KB: ¿quién fija la fecha de obligación, y es el mismo que publica el formato?** Esta KB
+ha venido asumiendo que sí. **Aquí, documentadamente, no.**
+
+## 304. ⚠️ Vacío de fuente primaria — 20.ª pasada consecutiva de la flota, y esta vez se sabe exactamente qué invalida
+
+**Intentos de lectura primaria de esta pasada y su resultado:** `www.cms.gov` → **no resuelve**;
+`employment-social-affairs.ec.europa.eu` → **no resuelve**; `eur-lex.europa.eu` → **no resuelve** (deuda
+heredada de retail-29); `hl7.org/fhir/license.html`, citado por el propio `LICENSE` de HL7 → **no leído**.
+
+**Qué invalida exactamente, dicho sin diluir:**
+- Las **tres fechas** de CMS-0057-F (2027-01-01, 2026-01-01, 2026-03-31) y **la discrecionalidad sobre
+  X12 278** son **secundarias**. El §301 entero descansa sobre una hoja informativa.
+- El escalonado del **ESSPASS** («A1 a un año, EHIC a tres») es **secundario**, y **COM(2026) 980 /
+  2026/0271(COD)** no se verificó contra el documento.
+- **Qué NO está afectado, y es la mayor parte de esta pasada:** todas las cifras de `total_count`, todas
+  las licencias (bytes y `sha256` en crudo), los 6 controles negativos y las dos trampas de homonimia son
+  **mediciones de primera mano de esta pasada**.
+
+⇒ **ÍTEMS DE CONFIGURACIÓN DE RED DE ESTA KB, ahora cuatro:** `eur-lex.europa.eu`, **`www.cms.gov`**,
+**`employment-social-affairs.ec.europa.eu`** y `hl7.org`, más los heredados `www.abc.org.uk` (media-77).
+
+## 305. Terreno nominado para la próxima pasada de travel, con sondeo hecho y atribuido
+
+⚠️ **AVISO DE INSTRUMENTO (§174, §177, §186, §197, §206, §218, §248, §253, §262, §271, §282, §293):**
+esta sección **escribe los términos**, así que al re-sondearlos aparecerán aquí. **Excluir esta sección y
+atribuir cada acierto uno por uno.** **Novena prueba de que el aviso funciona: `guarantee of payment`
+medía 8 apariciones en esta KB antes de esta pasada y LAS OCHO eran nominaciones, actas de hueco o notas
+de instrumento — CERO filas sustantivas.** El censo previo quedó atribuido entero antes de buscar.
+
+- **(a) ★★★ EL RELOJ DE LAS TRES HORAS DEL CASHLESS INDIO — aportado por esta pasada y es el más
+  fuerte.** Si se confirma que todo siniestro cashless debe resolverse en **3 h desde la autorización de
+  alta**, APAC es **la única región con un plazo citable sobre la garantía de pago**, y esta flota sabe
+  modelar relojes (retail-29, travel-43). Censo anclado ANTES de buscar: en esta KB `cashless` **0**,
+  `preauthorization` **0**, `third party administrator` **0**; en GitHub `NHCX health claims exchange`
+  **3**. **Primer paso obligatorio: confirmar la regla contra NHA/IRDAI.** Si no se confirma, **no es
+  plano: es un rumor.**
+- **(b) ★★ EL CONECTOR DEL LADO HOSPITALARIO DEL NHCX.** El propio programa declara la adopción
+  hospitalaria como su cuello de botella, y `hcx-platform` (MIT, 14 forks) está huérfano desde
+  2025-06-19. **Pequeño, medible, con demanda probada y licencia limpia.** Riesgo: ecosistema de 3 repos
+  y bus factor de un dígito.
+- **(c) ★★ EL ESQUEMA DE INTERCAMBIO DEL OBJETO EN CUSTODIA** — heredada de §282(a) y §293(c),
+  **tercera nominación, NO tomada por esta pasada**. **Conserva intacta la advertencia de §293:
+  preguntar si el trámite VIAJA antes de tomarla.** ⛔ **A la cuarta hay que tomarla o retirarla, como se
+  hizo aquí con la garantía de pago.**
+- **(d) ★ EL FALSO POSITIVO COMO MÉTRICA DE PRODUCTO EN DETECCIÓN ACUÁTICA** (§293(d)) — sigue abierta y
+  sin degradar. No la tocó esta pasada.
+- **(e) EL REGISTRO DE PISCINA DE NSW (§293(a))** — ⚠️ **CONFLICTO DECLARADO, Y NO LO RESUELVO A FAVOR:**
+  §293 la nominó ★★★ **y en el mismo párrafo** cerró «seguridad de piscina» como trabajada (§293(e)) y
+  declaró `pool` **vocabulario SATURADO**. **Quien la tome debe justificar primero, por escrito, que un
+  registro con certificado caducable es un plano distinto de la seguridad de la piscina.** Si no puede,
+  **retírese.**
+- **(f) GARANTÍA DE PAGO — ⛔ CERRADA POR ESTA PASADA. No reabrir.** Cinco nominaciones y por fin
+  trabajada, con la atribución de §270 hecha.
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** la garantía de pago (**esta pasada, 44**), la piscina de uso
+  público (43), el objeto perdido en custodia (42), el cupo de visitante (41), turismo médico (40),
+  traslado del paciente vivo (39), cupo de peregrinación (38), teleférico (37), sustracción internacional
+  de menores (36), traslado de restos (35), propina (34), seguridad edilicia hotelera **incluida
+  legionela** (33), menor no acompañado (32), devolución de impuesto (31), precio total (30), especie
+  protegida (29), animal vivo (28), pasivo de fidelización (27), ruido aeroportuario (26), compensación
+  por disrupción (25), tiempo compartido (24), dato anticipado de carga (23), franja aeroportuaria (22),
+  tributo de pernoctación (21), ancla de confianza (20), crucero (18), custodia de fondos (15), equipaje,
+  accesibilidad, emisiones, comprobante fiscal, seguro.
+- **SATURADOS, no extraer más del nombre:** `medevac`/`aeromedical`, `medical tourism`/`turismo médico`,
+  `recreation.gov`, `lost and found`/`objetos perdidos`/`lost property`, `lifeguard`/`pool safety`/`pool`,
+  `VGBA`, **y nuevos: `guarantee of payment` / `letter of guarantee` / `GOP` (retirados en §295 — 153
+  resultados, 0 útiles), `EESSI` (homónimo de HPC, §296) y `davinci-pas` sin cualificar (§296).**
+
+**Antes de declarar inmaduro un nivel, preguntar cuál de los NUEVE portones aplica** (§246 + **§294: ¿el
+código CRUZA LA FRONTERA?**); **antes de declarar DESIERTO un plano, preguntar si el obligado publicaría
+en GitHub siquiera** (§258); **preguntar si el artefacto es RIVAL** (§269); **si la NORMA es direccionable
+por máquina** (§272) **y si es GRATUITA** (§287); **CONTAR LOS PROVEEDORES antes de llamar hueco a un
+cero** (travel-42); **preguntar si el TRÁMITE VIAJA** (§43 de verticales); **medir la GRANULARIDAD DE
+ENTREGA del dato** (§283); **preguntar si la licencia AÑADE ALGO DESPUÉS DE CONCEDER** (§299); **y
+preguntar QUIÉN FIJA LA FECHA DE OBLIGACIÓN, porque puede no ser quien publica el formato** (§303).

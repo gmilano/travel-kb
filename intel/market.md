@@ -2192,6 +2192,44 @@ hotel de Myrtle Beach por una niña de 4 años, con alegación de **no haber cá
 piscina**. ⚠️ **Ambos de fuente secundaria.** ⇒ **El comprador de este plano es el DIRECTOR DE RIESGOS
 o la aseguradora, no el jefe de mantenimiento.**
 
+
+#### Añadido 2026-12-06 (pasada 44) — North America · la garantía de pago: ★★★ LA ÚNICA REGIÓN DEL MUNDO CON UN MANDATO FECHADO Y LEGIBLE POR MÁQUINA — Y EL REGULADOR AUTORIZÓ POR ESCRITO A ABANDONAR EL RIEL VIEJO
+
+**Lo que hay (fuente nombrada, NO lectura primaria — `www.cms.gov` no resuelve desde este entorno, ver
+el registro de huecos):** la regla final **CMS-0057-F**, *CMS Interoperability and Prior Authorization
+Final Rule*, obliga a los pagadores afectados a **implementar una Prior Authorization API** que publique
+la lista de ítems y servicios cubiertos, identifique los requisitos de documentación y soporte el
+intercambio de petición y respuesta.
+
+**Las fechas, que son lo accionable del plano entero:**
+- **2027-01-01** — Prior Authorization API, Provider Access API y Payer-to-Payer API obligatorias; y la
+  información de autorización previa debe aparecer en la Patient Access API.
+- **2026-01-01** — entran las políticas **operativas** (plazos de decisión), no las de API.
+- **2026-03-31** — fecha del **primer reporte de métricas**.
+
+**Normas citadas por CMS para la API:** FHIR **R4.0.1** + US Core, con los IG **Da Vinci PAS** (versiones
+**2.0.1** y **2.1.0**), **CRD** y **DTR**. ⚠️ CMS advierte que algunos de esos IG derivan de normas que
+**expiran el 2026-01-01 (89 FR 1192)**: **hay que confirmar la versión exigida antes de construir.**
+
+**★★★ EL DATO ARQUITECTÓNICO MÁS VALIOSO DE LA PASADA:** las entidades que implementen una Prior
+Authorization API **enteramente en FHIR y NO usen el X12 278** *no serán objeto de acción de
+cumplimiento* bajo HIPAA Administrative Simplification. ⇒ **El regulador autorizó por escrito a saltarse
+el riel EDI.** Esto cambia la recomendación técnica por defecto: **un entregable nuevo va FHIR-only**, y
+`upwardsolutions-inc/clearpa-engine` (Apache-2.0) **pasa de ser el camino a ser el puente de
+retrocompatibilidad** — valioso sólo donde el cliente ya tiene 278 en producción.
+
+**La oferta de código está aquí y es permisiva:** `inferno-framework/davinci-pas-test-kit` (Apache-2.0),
+`Nirmitee-tech/davinci-pas-server` (Apache-2.0 + NOTICE), `SmartHealthNetwork/shn-sdk` (Apache-2.0,
+empujado el día de esta pasada), `clearpa-engine` (Apache-2.0). **`CMS-0057` da 48 repos y
+`prior authorization created:>2026-01-01` da 768: la regla fabricó un mercado de software en 23 meses.**
+
+⛔ **Y EL LÍMITE QUE DEFINE EL PLANO: todo esto es pagador↔prestador DOMÉSTICO.** CMS-0057-F no alcanza
+al viajero extranjero ni a la compañía de asistencia que emite la garantía de pago al hospital
+estadounidense. Esta KB ya registró que **EE. UU. no tiene esquema federal de protección de insolvencia
+de viaje** (`intel/market.md:1054`); **ahora se registra la simétrica: tiene el riel de autorización más
+avanzado del mundo y no toca al visitante.** La prensa sectorial lo dice del lado del dolor: los
+hospitales de EE. UU. **a menudo no tratan sin una garantía de pago del asegurador o de la familia**, y
+los retrasos en emitirla son un punto de fricción conocido (ITIJ).
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -4191,6 +4229,49 @@ existe y lo que ningún proveedor vende. Se construye una vez y se vende en cada
 chokepoint europeo es la habilitación sanitaria autonómica, que cambia de comunidad en comunidad**
 (Madrid acaba de reescribir la suya en 2024).
 
+
+#### Añadido 2026-12-06 (pasada 44) — EMEA · la garantía de pago: ⛔ LA MAQUINARIA JURÍDICA TRANSFRONTERIZA MÁS ELABORADA DEL MUNDO, Y SU ÚNICO ARTEFACTO ABIERTO LLEVA CINCO AÑOS MUERTO
+
+**Lo que hay (fuente nombrada, NO lectura primaria — `employment-social-affairs.ec.europa.eu` no resuelve
+desde este entorno):** EMEA es la única región donde la garantía de pago **ya es un derecho
+transfronterizo** y no un favor comercial. Tres instrumentos, y conviene no confundirlos:
+
+- **La TSE/EHIC** cubre la atención **no programada** durante una estancia temporal.
+- **El formulario S2** es la **autorización previa** del asegurador nacional para recibir tratamiento
+  programado en otro Estado miembro — **es, literalmente, una garantía de pago emitida por un Estado.**
+- **EESSI** es el canal de intercambio **institución a institución** que mueve esos documentos.
+
+**⚠️ EL DATO QUE CAMBIA LA CONVERSACIÓN COMERCIAL, Y ES UNA FECHA QUE AÚN NO EXISTE:** el **ESSPASS**
+(European Social Security Pass), que digitalizaría estos documentos, **NO ES LEY: es una PROPUESTA** —
+**COM(2026) 980, de 2026-09-15, expediente 2026/0271 (COD)**. El despliegue previsto es **escalonado**:
+primero el **documento portable A1** de trabajadores desplazados, **un año después de la entrada en vigor
+del Reglamento**, y la **TSE/EHIC y los demás documentos dentro de los tres años siguientes**. EESSI
+**sigue siendo** el canal entre instituciones, y **se mantienen los formatos en papel seguro**.
+
+⇒ **CONSECUENCIA DE VENTA, DICHA DE FRENTE: EMEA no tiene todavía una fecha de obligación contra la que
+vender un entregable.** El reloj no ha empezado: **empieza cuando el Reglamento entre en vigor, y la
+propuesta es de hace tres meses.** Cualquier propuesta a un cliente europeo que prometa «cumplir el
+ESSPASS» está vendiendo una norma inexistente. **Lo que SÍ se puede vender hoy es la preparación del
+riel A1, porque es el PRIMERO de la cola y es el de plazo más corto.**
+
+**La oferta de código es un desierto con una lápida:** `EESSI social security exchange` → **0** repos.
+`S2 cross-border healthcare` → **0**. `EHIC european health insurance card` → **3**, ninguno sustantivo.
+El único artefacto real del EESSI de seguridad social es **`thomsonreuters/eessi-as4.net`** (**EUPL-1.1**,
+13.386 B / `70b1a5257aad`, 11★ / 7f), que implementa **AS4**, el protocolo que EESSI usa de verdad — y
+**no tiene un commit desde 2021-10-21**. Adyacente y vivo: `duuba/xades` (LGPL-3.0, 10★, 2026-09-09),
+las firmas XAdES **sin las que el mensaje AS4 no es prueba de nada**.
+
+⚠️ **Y LA TRAMPA QUE SE COMIÓ ESTA MEDICIÓN: `EESSI` da 123 repos y SIETE de los OCHO primeros son
+«European Environment for Scientific Software Installations»**, una pila de software de HPC GPL-2.0 sin
+relación alguna. **Mismo acrónimo, misma procedencia europea, materia opuesta.** Quien mida este plano
+por el acrónimo **medirá un proyecto de supercomputación.**
+
+**Contexto AI de la región, que sí tiene cifras:** las startups europeas de travel AI levantaron
+**158 M USD en los tres primeros trimestres de 2026**, más del 20 % de la financiación de riesgo europea
+declarada del año; más de la mitad de los viajeros EMEA ya usó AI para planificar (Marriott Bonvoy,
+22.000+ adultos en 11 mercados), y entre los de 55–64 años el uso subió del **18 % (2024) al 29 %**. Las
+barreras que declaran los hoteleros son **privacidad y seguridad del dato (46 %)**, coste (42 %) e
+**integración con sistemas legados (40 %)** — **las tres son exactamente los obstáculos de este plano.**
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -6054,6 +6135,47 @@ viaje; y **35 % declara que los sistemas heredados frenan la adopción** — que
 situación de una cadena hotelera con piscinas en varios estados australianos y una carpeta por
 instalación.
 
+
+#### Añadido 2026-12-06 (pasada 44) — APAC · la garantía de pago: ★★★ LA ÚNICA REGIÓN DEL MUNDO CON UN RIEL ESTATAL NACIONAL RESPALDANDO UNA IMPLEMENTACIÓN DE REFERENCIA ABIERTA — Y LLEVA DIECIOCHO MESES SIN UN COMMIT
+
+**Lo que hay (fuente nombrada, no lectura primaria):** la India construyó lo que ninguna otra región
+tiene: el **NHCX (National Health Claims Exchange)**, de la **National Health Authority** dentro de la
+**ABDM (Ayushman Bharat Digital Mission)** — un intercambio nacional de siniestros de salud **con
+implementación de referencia abierta**.
+
+- **Lanzamiento reportado: 2026-06-29**, junto con otras plataformas de ABDM.
+- **Lado asegurador: prácticamente completo** — una fuente sectorial afirma que **todas las aseguradoras
+  ya están en NHCX**. Una fuente anterior y sin fecha habla de 12 aseguradoras y 1 TPA integrados.
+- **Lado hospitalario: ES EL CUELLO DE BOTELLA, y está dicho por el propio programa** — el *NHCX
+  Innovation Meet* del **IIT Hyderabad (marzo de 2026)** dedicó una jornada a **las barreras y
+  facilitadores de la adopción hospitalaria**.
+- **Escala del sustrato (ABDM, a mayo de 2026):** **880 M+ cuentas ABHA**, **500.000+ instalaciones
+  sanitarias registradas** y **860.000+ profesionales**; la propia fuente advierte que las cifras
+  **requieren interpretación cuidadosa** y que la mayor caída del embudo de adopción está **entre M2 y M3**.
+
+**★★★ LA OPORTUNIDAD, Y ES LA MÁS LIMPIA DE LAS CUATRO REGIONES:**
+**`Swasth-Digital-Health-Foundation/hcx-platform` — MIT verificado (1.089 B / `d3d50d3073bf`), 10★ y
+14 forks, y SIN UN COMMIT DESDE 2025-06-19.** Dieciocho meses quieto **mientras el programa estatal que
+lo usa se relanzaba**. ⇒ Es **el único artefacto abierto del mundo en este plano respaldado por un
+programa estatal nacional**, es **MIT** (Globant puede construir encima y cerrar el derivado), **tiene
+14 forks que prueban demanda real**, y **está huérfano**. **La entrega es un fork mantenido con commit
+fijado, más el conector del lado hospital que el propio programa declara faltante.** Riesgo a decir:
+`NHCX health claims exchange` y `HCX health claim exchange` dan **3 repos cada uno** — **el ecosistema
+de código es minúsculo y el bus factor es de un dígito.**
+
+⚠️ **UN DATO DE ALTO VALOR SIN CONFIRMAR, Y NO SE USA COMO ANCLA:** una fuente secundaria afirma que
+**todo siniestro cashless debe procesarse en TRES HORAS desde la autorización de alta**. **No se pudo
+confirmar contra fuente oficial.** Si es cierto, **APAC pasa a ser la única región con un RELOJ sobre la
+garantía de pago** — y esta flota sabe modelar relojes. **Es el ítem de mayor valor del plano: queda
+anotado como pregunta, no como hecho.**
+
+**El resto de APAC no tiene riel propio de este plano**, y conviene decirlo: no se encontró instrumento
+equivalente en Japón, Corea, Australia ni el sudeste asiático. Lo que sí hay es **la demanda más alta
+del mundo del lado del viajero**: **64 % de los viajeros APAC usan AI** para planificar o durante el
+viaje (Booking.com), **79 % de los negocios de travel de APAC ya usan AI y 97 % planea hacerlo**
+(Expedia Group), y Trip.com reportó **~+400 % interanual** en volumen de órdenes asistidas por AI. Nota
+de riesgo regulatorio **no específico de AI**: el regulador chino multó a Trip.com Group con **~763 M USD**
+por infracciones antimonopolio (julio de 2026).
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -8071,6 +8193,54 @@ PROMPERÚ en `peru.travel`, y una app estatal chilena con asistente). ⇒ **El c
 región y es el que regula las piscinas: la venta puede entrar por la autoridad sanitaria, no sólo por
 el hotel.**
 
+
+#### Añadido 2026-12-06 (pasada 44) — LATAM · la garantía de pago: ★★★ LA REGIÓN CON MÁS CÓDIGO DEL PLANO, Y LA PRIMERA VEZ EN 44 PASADAS QUE LATAM GANA ESTA COMPARACIÓN
+
+**Lo que hay (fuente nombrada, no lectura primaria):** Brasil tiene el **padrón TISS** (*Troca de
+Informação em Saúde Suplementar*) de la **ANS**, el regulador de la salud suplementar — **un estándar
+nacional de intercambio de siniestros, publicado, versionado por fecha y de cumplimiento obligatorio**.
+La **guia de solicitação/autorização** del TISS **es el artefacto de la garantía de pago** en el riel
+brasileño.
+
+- **Versionado real y medido en la propia página de la ANS:** *Componente Organizacional* en versiones
+  **202601, 202607, 202609 y 202611** — **cuatro publicaciones en 2026.** No se pudo confirmar cuál es
+  la vigente hoy.
+- **Tipos de guía** del riel: **consulta, SP/SADT, resumo de internação, odontológico y honorários.**
+- ⚠️ **Un dato de gobernanza que importa para planificar:** un acta del **COPISS** indica que una novedad
+  publicada en la versión de **noviembre de 2025** sólo pasaría a valer **desde julio de 2026, por
+  determinación de la Receita Federal.** ⇒ **En TISS, la fecha de publicación NO es la fecha de
+  obligación, y quien la fija puede ser un organismo distinto del regulador sanitario.**
+- **Monitoreo:** un oficio circular de marzo de 2026 fija una meta de **90 % de completitud** de los
+  datos TISS frente al DIOPS.
+
+**★★★ Y AQUÍ ESTÁ LA INVERSIÓN: LATAM tiene SEIS implementaciones independientes del esquema nacional,
+más que cualquier otra región de este plano**, con licencia **leída** una por una: `dudanogueira/tiss`
+(**MIT**, 18★ — **el repo más estrellado del plano entero en cualquier región**),
+`abinoam/tiss_validator` (**MIT**, 10★), `dalencar/ans-tiss` (**BSD-2-Clause**, 7★),
+`Ohnitiel/Validador-TISS` (**GPL-3.0**, 6★), `arielff3/br-health-kit` (**MIT**, 3★, con CID-10, TUSS,
+SIGTAP y TISS juntos) y **`Voa-Health/tiss` (Apache-2.0, 2★, empujado AYER, 2026-12-05)**.
+`TISS ANS` → **41** repos; `padrao TISS` → **36**.
+
+⚠️ **PERO LA FORMA DE LA OFERTA TIENE UN DEFECTO Y HAY QUE DECIRLO: las estrellas están en 2016–2017 y
+la vida está en 2026.** Los tres más estrellados (18★, 10★, 7★) **no tienen un commit desde 2016–2017**;
+los dos vivos (`br-health-kit`, `Voa-Health/tiss`) tienen **3★ y 2★**. ⇒ **Elegir por estrellas en este
+plano lleva a un repo de nueve años de antigüedad contra un estándar que la ANS republicó cuatro veces
+en 2026.** Y **el único validador reciente con tracción (`Ohnitiel`, 2024-11-27) es GPL-3.0**: no entra
+en un entregable propietario.
+
+**Resto de LATAM: hueco declarado, no silencio.** No se encontró un instrumento equivalente al TISS en
+México, Argentina, Chile ni Colombia para este plano, ni código asociado. **El Mercosur tiene acuerdo de
+seguridad social, pero no se localizó riel técnico abierto.** Esto es una medición negativa, no una
+ausencia de búsqueda.
+
+**Contexto AI de la región:** LATAM **lidera el mundo en familiaridad declarada con AI** — 89 % dice
+saber cómo funciona (estudio patrocinado por Booking.com, trátese como tal); Perú lanzó un asistente de
+viaje con AI en **Peru.travel el 2026-04-07** (MINCETUR/PROMPERÚ); Rappi empuja travel con AI y
+fidelización. El mercado de AI en turismo de LATAM se proyecta de **~93,7 M USD (2024) a 372,6 M USD
+(2029), 25,9 % CAGR** — **estimación de un solo proveedor, sin corroborar.** Phocuswright advierte que
+el récord de reservas brutas de 2025 fue **~la mitad efecto de tipo de cambio** y no de volumen de
+viajeros. **Y el dato que conecta con este plano: LATAM está entre las regiones más preocupadas por el
+fraude en pagos online** — que es precisamente el riesgo que una garantía de pago transfiere.
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -9141,6 +9311,43 @@ instalación del hotel que una autoridad puede APAGAR el mismo día, y el expedi
   infringe en Alemania por un factor de 5 a 10.** Decirlo en la primera reunión demuestra el plano
   mejor que cualquier demo.
 
+
+### Añadido 2026-12-06 (pasada 44) — posicionamiento que se sigue del plano de la garantía de pago
+
+**La tesis, en una frase: Globant no debe vender «autorización previa» — ese mercado ya tiene 768 repos
+y cuatro proveedores por región — debe vender EL CRUCE DE FRONTERA, que no tiene ninguno.**
+
+**Por qué esa es la posición defendible, con la medición delante:** el riel doméstico está lleno
+(`prior authorization FHIR` 102, `CMS-0057` 48, 768 repos creados en 2026) **y es permisivo**
+(Apache-2.0 y MIT en todas las piezas que esta pasada verificó). Competir ahí es competir con un
+mercado que el regulador estadounidense fabricó y que los integradores de salud ya ocupan. **Pero el
+lado del viajero mide `medical repatriation claim` 0, `guarantee of payment travel insurance` 0,
+`travel medical insurance claim` 2, y `travel assistance company` 18 sin una sola plataforma real.**
+
+**Las tres piezas que Globant puede vender HOY, por orden de madurez del comprador:**
+
+1. **El puente de frontera (todas las regiones).** Tomar el riel clínico abierto —`HL7/davinci-pas`
+   **CC0** como contrato de datos, HAPI FHIR o Medplum **Apache-2.0** como servidor— y escribir encima
+   lo que no existe en ningún sitio: **la traducción entre el esquema del pagador de origen y el del
+   prestador de destino, con catálogo, moneda, idioma y prueba de cobertura a fecha.** Es desarrollo a
+   medida sobre sustrato permisivo, que es el mejor terreno comercial de esta flota.
+2. **La puerta de conformidad (North America, y es un entregable de dos semanas).** `inferno-framework/davinci-pas-test-kit`
+   (**Apache-2.0**) convertido en **criterio de aceptación contractual** frente al **2027-01-01**. Se
+   vende como reducción de riesgo de una fecha, no como software. **Y el argumento técnico que casi
+   nadie está dando: la regla autoriza FHIR-only sin X12 278** — un cliente que hoy presupueste una
+   pasarela EDI está presupuestando trabajo que el regulador le permite no hacer.
+3. **La adopción del riel estatal (APAC, India).** Fork mantenido de `Swasth-…/hcx-platform` (**MIT**,
+   huérfano desde 2025-06-19, 14 forks de demanda probada) **más el conector del lado hospitalario**,
+   que es la brecha que el propio programa declara en su *Innovation Meet*.
+
+**Y una posición que NO se debe tomar, para que nadie la tome por omisión:** no vender «cumplimiento
+ESSPASS» en EMEA. **Es COM(2026) 980, una propuesta de 2026-09-15; el reloj no ha empezado.** Lo
+vendible en EMEA es el **riel A1**, porque es el primero de la cola escalonada, y la **auditoría de
+sistemas legados**, que es la barrera que el 40 % de los hoteleros europeos declara.
+
+**El ítem de legales que precede a todo lo anterior:** si el cliente ya opera **openIMIS**, el proyecto
+nace con **AGPL-3.0 más una cláusula de foro en Berna bajo derecho público suizo**. **Eso se resuelve
+antes de la primera línea de código, no durante.**
 ## Market size — addendum de la pasada 40 (turismo médico electivo)
 
 **La regla de esta KB se aplica sin excepción: o se dice la medida, o se dice el rango.** Aquí hay que
@@ -9357,3 +9564,46 @@ cifra citable. «Existe el informe» no es «existe el dato». Registrar la dife
 | 9 | ★★★ **NADIE EN 43 PASADAS DE travel HA PEDIDO UNA RELICENCIA** | ⛔ **Deuda abierta** | **Y esta pasada da un objetivo DISTINTO del habitual: `Nico31415/Drowning-Detector` tiene 174 ★, es el primer resultado del plano y lleva SIETE AÑOS muerto sin licencia. ⚠️ Un autor ausente quizá no responda nunca — lo que lo convierte en el caso de prueba de si la deuda es accionable. También `rjsears/Pool_Fill_Control` y `ccpk1/esphome-nidec-neptune-pool-controller`** |
 | 10 | **La garantía de pago** | ⛔ **QUINTA nominación sin tomar** | §293(b): **tomarla o retirarla en la 44** |
 | 11 | **Consulta alemana del plano** | ✅ **EJECUTADA esta pasada** | `Schwimmbad Betrieb` 0, `Badeaufsicht` 0, `DIN 19643` 1 — medidos, no heredados |
+
+## Market size — addendum de la pasada 44 (garantía de pago / autorización previa transfronteriza)
+
+**Lo que se puede afirmar con la fuente delante, y lo que no.**
+
+- **El mercado del riel doméstico de EE. UU. no hay que estimarlo: está fechado.** CMS-0057-F obliga a
+  los pagadores afectados a tener la Prior Authorization API el **2027-01-01**, con políticas operativas
+  desde **2026-01-01** y **primer reporte de métricas el 2026-03-31**. **Una fecha de obligación es
+  mejor que un TAM**: define cuántos trimestres quedan de ventana de integración (a esta fecha, **cuatro**).
+- **El tamaño del ecosistema de software, medido y no estimado:** **768** repos de autorización previa
+  **creados en 2026**, **102** en el riel FHIR, **48** citando CMS-0057, **19** citando CRD/DTR/PAS.
+  ⇒ La regla **fabricó una industria de software en 23 meses**. Instrumento: `search/repositories`,
+  `total_count`, 2026-12-06.
+- **El lado transfronterizo no tiene mercado de software que medir, y eso ES el hallazgo:**
+  `guarantee of payment travel insurance` **0**, `medical repatriation claim` **0**,
+  `travel medical insurance claim` **2**.
+- **APAC: la escala del sustrato está publicada, la del plano no.** ABDM declara **880 M+ ABHA**,
+  **500.000+ instalaciones** y **860.000+ profesionales** a mayo de 2026, con la advertencia de la propia
+  fuente de que **requieren interpretación cuidadosa**. **No hay cifra pública de siniestros cursados por
+  NHCX ni de porcentaje de hospitales en vivo** — se buscó y no está.
+- **LATAM: cifra de un solo proveedor, marcada como tal.** AI en turismo de LATAM de **~93,7 M USD (2024)
+  a 372,6 M USD (2029), 25,9 % CAGR**. ⚠️ **Estimación de proveedor único, sin corroborar.** Y la
+  cautela de Phocuswright que ya lleva esta KB: el récord de reservas brutas de 2025 fue **~la mitad
+  efecto de tipo de cambio**.
+- **EMEA: inversión sí, mercado del plano no.** **158 M USD** levantados por startups europeas de travel
+  AI en los tres primeros trimestres de 2026, **>20 %** de la financiación de riesgo europea declarada
+  del año. **Del plano en sí: 0 repos vivos.**
+
+### Gap register — pasada 44
+
+| Hueco | Estado | Qué falta exactamente |
+|---|---|---|
+| Atribución de los **153 repos** de `guarantee of payment` (abierto por §270, exigido a esta pasada) | ✅ **CERRADO** | Hecho, los 20 primeros uno por uno. **La hipótesis de §270 era falsa**: 1/20 trade finance, 0/20 del plano, 6/20 son repos cuya descripción es texto de licencia GNU. Término **retirado** del censo. |
+| Nominación **(b) garantía de pago**, quinta vez nominada | ✅ **CERRADA POR TOMA** | §293 ordenó tomarla o retirarla en la 44. **Tomada y trabajada.** No renominar. |
+| Lectura primaria de **CMS-0057-F** | 🔴 **ABIERTO — BLOQUEO DE RED** | `www.cms.gov` **no resuelve desde este entorno**. Las fechas 2027-01-01 / 2026-01-01 / 2026-03-31 y la discrecionalidad sobre X12 278 vienen de **la hoja informativa citada por buscador, no del Federal Register**. **Confirmar contra 89 FR 1192 antes de usarlas en una propuesta firmada.** |
+| Lectura primaria del **ESSPASS / COM(2026) 980** | 🔴 **ABIERTO — BLOQUEO DE RED** | `employment-social-affairs.ec.europa.eu` **no resuelve**; `eur-lex.europa.eu` **tampoco** (deuda heredada de retail-29). El escalonado «A1 a un año, EHIC a tres» es **secundario**. |
+| Versión **vigente** del Componente Organizacional del TISS | ⚠️ ABIERTO | Se midieron cuatro versiones de 2026 (202601/202607/202609/202611) y **no se pudo determinar cuál rige hoy**. Abrir la página de la ANS y el Componente de Comunicação. |
+| **Regla de las 3 horas** del cashless indio | ⚠️ ABIERTO — **ÍTEM DE MAYOR VALOR DEL PLANO** | Una fuente secundaria afirma 3 h desde la autorización de alta. **Si se confirma, APAC es la única región con un RELOJ sobre la garantía de pago.** Confirmar contra NHA/IRDAI. |
+| Si el **NHCX** se lanzó efectivamente el 2026-06-29 | ⚠️ ABIERTO | Las fuentes dicen «estaba previsto para»; **ninguna confirma que ocurriera.** |
+| Compatibilidad de la **cláusula de Berna de openIMIS** con AGPL-3.0 §7 | 🔴 ABIERTO — **LEGALES** | No es pregunta de ingeniería. Debe contestarla un abogado antes de comprometer arquitectura. |
+| Esquema del **objeto en custodia** (§293(c), heredado) | ⚠️ **NO TOMADO** — sigue vivo | Esta pasada no lo tocó. **Conserva la advertencia de §293: preguntar antes si el trámite VIAJA.** |
+| Registro obligatorio de piscina de NSW (§293(a)) | ⚠️ **NO TOMADO** | Nominado como ★★★ por la 43. **Conflicto declarado: §293(e) cerró «seguridad de piscina» y el vocabulario `pool` está SATURADO.** Quien lo tome debe justificar que el registro es un plano distinto de la seguridad. |
+| Falso positivo como métrica en detección acuática (§293(d)) | ⚠️ **NO TOMADO** | Sigue abierto, sin degradar. |
