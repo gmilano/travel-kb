@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -2100,3 +2100,53 @@ titular, precio, cancelación— y no trae NADA de la asignación REGULADA de es
 opera para el inventario y la caja, se lee `WeLibAppt` como ESPECIFICACIÓN del perfil de gestor, y se
 construye la capa 1–5 como desarrollo nuevo.** Es la reformulación, en este plano, de la ley que esta
 KB ya tiene: **el libro mayor es gratis; la computación regulada es desarrollo nuevo.**
+
+## Añadido 2026-12-06 (pasada 42) — verticales del plano del objeto perdido
+
+> **Este plano es el primero de travel donde la capa vertical es ÍNTEGRAMENTE PROPIETARIA Y ESTÁ
+> CONSOLIDÁNDOSE EN 2026.** No es un hueco por desinterés: es un mercado con proveedores, clientes
+> aeroportuarios nombrados y operaciones de M&A. Hay que decirlo así, porque cambia la conversación de
+> «construyamos esto» a «¿por qué compraríamos en lugar de construir?».
+
+### La capa propietaria — con nombres, clientes y la fecha de la consolidación
+
+| Plataforma | Qué es | Evidencia (fuente nombrada, NO primaria) | Open source |
+|---|---|---|---|
+| **Lost and Found Software** | El proveedor más citado del segmento aeroportuario | **Smarte Carte anunció su ADQUISICIÓN el 2026-02-09.** Un informe de 2024 le atribuía **15 aeropuertos**, entre ellos **Dallas-Fort Worth, Denver y Ámsterdam** | ⛔ Ninguno |
+| **Chargerback** | Lost-and-found en nube para aerolíneas, aeropuertos, casinos y hoteles | Citado con **Austin-Bergstrom (AUS)** y **Alaska Airlines** | ⛔ `Chargerback` → 3 repos, **ninguno de la empresa** |
+| **Boomerang** | Plataforma AI de lost-and-found | Sumó **Savannah/Hilton Head** y **Syracuse Hancock** en enero | ⛔ Ninguno |
+| **NetTracer / Reunitus / FindMyLost / Lost Returns / Traista** | Resto del tier, en directorios de software | Listados en G2 / Capterra / Software Advice | ⛔ Ninguno |
+| **SITA WorldTracer** | El sistema de referencia del sector — ⛔ **pero es del plano del EQUIPAJE, no de éste** | Frontera declarada: `WorldTracer` 6 en esta KB | ⛔ `sita/worldtracer` **MUERTO** |
+| **Fundbüro de Múnich** | Instancia alojada por proveedor en un aeropuerto europeo grande | `fundbuero-test.munich-airport.de` apareció en el sondeo | ⛔ Ninguno |
+
+### ★★★ LA FORMA DE OFERTA: UN TIER PROPIETARIO EN DISPUTA. ES LA **QUINTA** FORMA DE LA TAXONOMÍA DE LA FLOTA, Y NO ES LA DE retail-28
+
+La taxonomía que la flota viene construyendo tenía cuatro formas: **cementerio** (media-75), **ecosistema
+sano** (media-76), **montón de primeros borradores** (media-77) y **MERCADO ABSORBIDO** (retail-28: un
+intermediario privado DOMINANTE —Google Merchant Center— ya hizo la integración, así que la oferta
+abierta es cero aunque el deber, el registro y el cuello de botella existan).
+
+**Este plano NO es un mercado absorbido, y la diferencia es operativa, no semántica:** en retail había
+**UN** absorbedor y nadie podía bifurcarlo. Aquí hay **SEIS proveedores compitiendo y una adquisición en
+febrero de 2026**. ⇒ ★★★ **QUINTA FORMA: EL TIER PROPIETARIO EN DISPUTA. Y es un disuasorio MÁS FUERTE
+que el monopolio, no más débil: un monopolista deja huecos y cobra renta, lo que invita a bifurcar; un
+mercado competitivo demuestra que el deber ya es RENTABLE y que seis equipos financiados lo atienden.
+La señal correcta para un estudio no es "hay hueco", es "hay mercado".**
+🔴 **Regla para la flota: antes de llamar hueco a un cero de GitHub, CUENTE LOS PROVEEDORES. Cero repos
+con seis proveedores y un M&A no es un hueco — es una decisión de comprar o construir.**
+
+### Sobre qué montar, si el cliente decide construir
+
+1. **`krll-dev/wieder-da` (MIT)** — el único esqueleto de operador con licencia usable. Su propio README
+   dice el problema del sector con una precisión que ningún analista mejora: *«Die Verwaltung von
+   Fundsachen erfolgt bei vielen Verkehrsunternehmen noch mit **Excel-Listen oder handschriftlichen
+   Aufzeichnungen**»*. Modela `Fundsachen`, `Verlustmeldungen` y el estado **«zur Versteigerung
+   vorbereitet»** (preparado para subasta), y trae una página DSGVO completa.
+   ⚠️ **Su hueco está MEDIDO: `§ 978` y `978 BGB` dan 0 ficheros. Sabe de protección de datos y no sabe
+   de derecho de hallazgo.** Último push 2026-06-23: hay que adoptarlo, no esperarlo.
+2. **`akiba-labs/japan-lost-item` (MIT)** como **motor de reglas** del lado APAC, ya con MCP.
+3. **QloApps / Odoo** (ya tablados en esta KB) para el inventario y la caja si el cliente es un hotel o
+   una agencia: **el objeto en custodia es un ítem de inventario con un reloj y un dueño desconocido**,
+   y eso un ERP abierto lo modela. **Lo que no modela es el reloj ni el sumidero.**
+4. ⛔ **Lo que NINGÚN vertical abierto modela, y es el corazón del deber: el PLAZO, el SUMIDERO y el
+   AVISO.** Ver `intel/market.md` de esta pasada: los tres varían por jurisdicción **y por instalación**.

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -5347,3 +5347,244 @@ esta pasada: el BLOB CJK (§267), que además invalida `stars:>=10` como filtro.
 declarar un plano DESIERTO, preguntar si el obligado publicaría en GitHub siquiera** (§258); **y ahora
 también: preguntar si el artefacto es RIVAL, porque si no lo es, no habrá oferta aunque haya portero**
 (§269).
+
+## 272. ★★★ La ley de la flota gana un SÉPTIMO término, y es el que reordena los seis anteriores: lo que recluta código no es el REGISTRO, es la DIRECCIONABILIDAD DE LA NORMA
+
+La flota venía afinando una sola ley. retail-27: *el código aparece donde una LISTA CRIBABLE se encuentra
+con una CONSECUENCIA EN UN CUELLO DE BOTELLA*. retail-28 añadió el quinto término (*«cribable» debe
+querer decir CRIBABLE POR API; una lista publicada no es una lista cribable*) y el sexto (*un deber sólo
+recluta código si NINGÚN intermediario privado dominante ha hecho ya el trabajo*). travel-41 añadió que
+**la ventana de admisión no genera oferta; la UNIDAD NOMINADA sí** (§269).
+
+**Este plano falsifica la forma fuerte del quinto término, y lo hace con una medición limpia.**
+
+**No hay NINGÚN registro cribable por API de objetos perdidos en el mundo.** La búsqueda de la policía
+japonesa son consultas web por prefectura; TfL no publica API; `sita/worldtracer`, `tfl/lost-property`,
+`npa-go-jp/ishitsubutsu` y `chargerback/api` están **muertos** como controles negativos. **Y aun así este
+plano tiene TRES repos que modelan el deber, los tres japoneses.** Si el registro fuera la variable,
+Japón tendría cero.
+
+**Lo que Japón sí tiene, y nadie más:** la **法令API v2 de e-Gov**, con **identificador permanente por
+ley** (遺失物法 = `418AC0000000073`) y **granularidad de artículo, párrafo e inciso** — y encima
+**TRES servidores MCP ya construidos sobre ella** (`kannkyo/e-gov-law-mcp` MIT,
+`shuji-bonji/houki-egov-mcp` MIT, `groundcobra009/hourei-mcp-server` 49 ★ sin licencia) más un archivo
+histórico vivo (`kissge/elaws-history`, push del 2026-12-05).
+
+⇒ ★★★ **SÉPTIMO TÉRMINO: UN DEBER RECLUTA CÓDIGO CUANDO SU REGLA ES DIRECCIONABLE POR MÁQUINA —
+AUNQUE NO HAYA NINGÚN REGISTRO QUE CRIBAR.** No hace falta una lista cribable si **la NORMA es cribable**.
+Una ley con ID permanente y cita por artículo es, ella misma, el activo que recruta a los
+desarrolladores, porque es lo que permite escribir una baranda que se puede auditar contra la fuente.
+🔴 **Consecuencia práctica e inmediata para toda la flota: al abrir un plano nuevo, CENSAR PRIMERO si la
+norma de la jurisdicción tiene API con ID estable. Es más predictivo del volumen de oferta abierta que el
+tamaño del mercado, que el número de obligados y que la dureza del cuello de botella.**
+
+## 273. ★★★ El modelo correcto del estatuto lo escribió un EDUCADOR, y es mejor que el de cualquier producto del mercado
+
+`satou-aaaaa/otoshimono-kimari` (47 ficheros, 658.890 B, **0 ★**, **sin licencia** bajo 15 variantes en
+`main`, creado el 2026-11-17) es **un juego de cinco preguntas al día para enseñar a un niño qué hacer si
+encuentra una cartera.** Leído de su `data.js`, codifica: plazo de entrega **24 h** (instalación) /
+**1 semana** (vía pública) con la consecuencia del art. 34(3) (**se pierde el derecho al premio**);
+premio **5–20 %** del valor **a mitades con la instalación** y **caducidad a 1 mes** (arts. 28, 29);
+**3 meses** de公告 para que el objeto pase al hallador (Código Civil 240/241), **6 meses** si es tesoro,
+**2 meses** para retirarlo (art. 36); **la excepción de que un documento de identidad NUNCA pasa al
+hallador**; y el **Código Penal art. 254**. Cita cada artículo y **registra la fecha en que leyó las
+normas (2026年11月17日)** con URLs de e-Gov.
+
+**Ningún producto propietario del plano publica nada parecido, y los seis proveedores del tier comercial
+no publican una línea.** ⇒ **Confirma y generaliza el patrón de retail-28 (donde el cliente de la API lo
+había escrito una ONG, no un obligado): 🔴 CUANDO BUSQUES QUIÉN MODELÓ UN DEBER, BUSCA A QUIEN LO ENSEÑA.
+El obligado trata la norma como coste y no la publica; el educador la trata como PRODUCTO, y por eso la
+modela completa, citada y fechada.** ⛔ **Y el precio de la lección: no tiene licencia. Es la mejor
+especificación del plano y es legalmente intocable.**
+
+## 274. ★★★ El hueco del lado del deber tiene FECHA DE CADUCIDAD, y es la segunda vez que la flota lo mide
+
+Las tres piezas que modelan el deber se **crearon** el **2026-10-15** (`hakata-lost-found-auction`), el
+**2026-11-03** (`akiba-labs/japan-lost-item`) y el **2026-11-17** (`otoshimono-kimari`): **una ventana de
+33 días**, las tres a 0 estrellas. El resto del plano está muerto (`melodyne/laf-server` 2019,
+`stfalcon-studio` 2017, `lwhb/lawhub` 2020).
+
+**retail-28 midió exactamente la misma forma en su propio plano**: `Facilo-es/labelfill`, la única
+implementación del lado del comerciante en el mundo, tenía **22 días de vida**. ⇒ ★★★ **DOS INDUSTRIAS,
+MISMO RESULTADO: en un plano normativo virgen, el código del lado del deber no tiene años, tiene SEMANAS.
+El hueco es real y se está cerrando EN TIEMPO REAL por terceros.** 🔴 **Regla comercial, y es la que hay
+que llevar a la primera reunión: no se vende «no existe». Se vende «no existía hace seis semanas, existe
+una pieza de 0 estrellas hoy, y la ventana se mide en semanas». Un hueco DATADO vale más que un hueco.**
+
+## 275. ★★ Las dos mitades del deber están escritas por separado y NADIE tiene las dos — medido en ambas direcciones
+
+Un teléfono olvidado es dos cosas a la vez: **una cosa bajo el derecho de hallazgo** y **un contenedor de
+datos personales de un tercero bajo el RGPD**. Las dos obligaciones corren simultáneas sobre el mismo
+objeto. **Medí qué mitad conoce cada repo, grepeando los árboles clonados:**
+
+| Repo | Derecho de hallazgo | Protección de datos |
+|---|---|---|
+| `krll-dev/wieder-da` (alemán, MIT) | ⛔ **`§ 978` 0 ficheros, `978 BGB` 0 ficheros** | ✅ Página DSGVO con **Art. 6(1)(b)(c)(f), 15, 16, 17, 28** y «gesetzliche Aufbewahrungsfristen» |
+| `akiba-labs/japan-lost-item` (MIT) + `otoshimono-kimari` | ✅ **arts. 4/7/9/17/28/29/34 + 施行令 5–6 + Civil 240/241 + Penal 254** | ⛔ **`GDPR` 0, `erase` 0, `retention` 0 en los seis clones** |
+
+⇒ **El sistema europeo sabe de datos y no sabe de hallazgo. Los japoneses saben de hallazgo y no saben de
+datos. NINGUNO tiene las dos mitades, y las dos son obligatorias a la vez.** ★★ **Ése es el entregable
+del plano, y está medido en las dos direcciones, no supuesto.** ⚠️ **Con una advertencia honesta: busqué
+una regla que fije el plazo de conservación de un dispositivo no reclamado o la borradura exigible antes
+de disponer de él, y NO LA ENCONTRÉ en ninguna fuente. La pregunta parece genuinamente ABIERTA ante los
+reguladores, no sólo sin resolver en el código. Eso la vuelve un asunto de criterio defendible, no de
+cumplimiento mecánico — y hay que venderla así.**
+
+## 276. ★★★ El plazo de retención es el parámetro del plano, y en las Américas lo fija la INSTALACIÓN, no el país
+
+**Medido, fuente nombrada en cada celda (ninguna es lectura primaria — ver §279):**
+
+| Jurisdicción | Quién fija el plazo | Plazo | Sumidero |
+|---|---|---|---|
+| **Japón** | **Estatuto nacional** (遺失物法) | **3 meses** uniformes (paraguas y ropa: 2 semanas) | Hallador, luego la prefectura |
+| **Reino Unido (TfL)** | **London Transport Act 1982** + London Cab Order 1934 | **3 meses** | **Propiedad de TfL**; tasa de £4–£20 |
+| **Alemania** | **§ 978 BGB** (entrega), **§ 979** (subasta) | premio desde **50 €**, a la mitad; caducidad **3 años** | Subasta pública |
+| **India** | **Commercial Manual cap. XXII** de los ferrocarriles | **7 días** en estación terminal, **48 h** en el resto, luego LPO **6 meses** | **Subasta** |
+| **EE. UU.** | ⚠️ **LA INSTALACIÓN** | **Pittsburgh 30 días**, **Norfolk 60 días** | Caridad, o subasta anual |
+| **Brasil** | ⚠️ **LA INSTALACIÓN** | **Confins 30 d · Guarulhos 60 d · Brasília 90 d · Viracopos 6 meses · Azul 30+60 d** | ⚠️ **Y distinto en cada uno:** Guarulhos al **fondo social municipal**, Confins al **Juizado Especial**, documentos a **Correios** 60 días más |
+| **México (AICM)** | ⚠️ **LA INSTALACIÓN** | **15 días hábiles** (fuente de 2026-10) / 15 naturales (2023) / 90 días | Donación |
+| **Perú (Jorge Chávez)** | ⚠️ **LA INSTALACIÓN** | **30 días** / **60 días hábiles** (fuentes en conflicto) | Donación / **Sociedad de Beneficencia del Callao** |
+
+⇒ ★★★ **EN JAPÓN, ALEMANIA, REINO UNIDO E INDIA EL RELOJ ES ESTATUTARIO Y UNIFORME. EN LAS AMÉRICAS LO
+FIJA CADA TERMINAL, Y BRASIL TIENE UNA DISPERSIÓN DE 6× (30 días en Confins, 180 en Viracopos) DENTRO DEL
+MISMO PAÍS.** Y es exactamente la geografía de la oferta abierta: **los cuatro de reloj estatutario son
+los únicos con repos; las Américas tienen cero.** Confirma §272 desde el otro lado.
+🔴 **REQUISITO DE PRODUCTO QUE SE SIGUE DE ESTO Y NO ES NEGOCIABLE: el plazo NO SE PUEDE CODIFICAR DURO.
+El deber tiene TRES EJES INDEPENDIENTES — el RELOJ, el SUMIDERO y el AVISO — y no hay dos jurisdicciones
+que compartan los tres. Quien modele «retentionDays: 90» ya construyó mal.**
+
+## 277. 🆕 Serie de ruido #14 — EL ENUNCIADO DE PRÁCTICA ESCOLAR, Y SU FIRMA DIAGNÓSTICA ES EL TECHO DE ESTRELLAS
+
+`"lost and found"` devuelve **19.462 repos**. Atribuí el top 20 por estrellas uno por uno: **cero son del
+lado del deber.** Son portales de campus (`AvinashAnand02`, `gongsir0630`, `bsxj02`, `arjuncvinod`,
+`upes-open`, `nature924`, `eswarupkumar`, `shobithirunavukarasu`), mini-programas de WeChat
+(`JJLi0427` 250 ★, `yangxuechen`, `suemor233`) **y homónimos puros: `lorenzovaquero/BUSCA` (el paper de
+seguimiento multiobjeto de ECCV 2024 se TITULA «Lost and Found»), `hollance/lost-and-found-piano` (un
+plug-in VST), `mikemybytes/awesome-lost-and-found` (recursos de ingeniería) y `Flowtyio/lost-and-found`
+(un contrato de Flow para tokens no entregables).**
+
+**No es homonimia (serie #1–#9) ni entrada de diccionario (retail-28b): «sistema de objetos perdidos» es
+uno de los enunciados de trabajo práctico más asignados del mundo**, así que el corpus son decenas de
+miles de reimplementaciones independientes del MISMO CRUD. 🔴 **FIRMA DIAGNÓSTICA, Y ES BARATA: recuento
+enorme + TECHO DE ESTRELLAS PLANO + la misma app en todos los idiomas.** Medido: 19.462 repos / **49 con
+≥10 ★** / máximo **250**; `objetos perdidos` **453** con techo de **3 ★**; `Fundbuero` **46** cuyos 0 ★
+son `fundbuero1`, `fundbuero2`, `fundbuero123`, `Fundbueroyolo`. ⇒ **MIDA EL TECHO, NO EL RECUENTO.**
+⚠️ **Sub-mecanismo de deduplicación: de los 16 repos de `Fundsachen`, NUEVE son de `schwarni6`
+(`-V2`…`-V5`, `-Hg-V1`…`-Hg-V4`) y TRES de `kiehnema`: 16 repos, SEIS autores.** En recuentos pequeños,
+deduplicar por autor **antes** de informar un número.
+
+## 278. ★★★ Serie de ruido #15 — EL SUELO DE RUIDO CJK ES UN CONJUNTO FIJO DE REPOS. §267 ASCIENDE DE OBSERVACIÓN A INSTRUMENTO, CON LISTA DE EXCLUSIÓN
+
+§267 (pasada 41) y retail-28b atribuyeron el ruido CJK a «entradas dentro de corpus de listas de
+palabras». **Lo medí sobre un término SEMÁNTICAMENTE INCONEXO y volvieron LOS MISMOS REPOS.**
+
+`失物认领 stars:>=10`, top por estrellas: **`Dujltqzv/Some-Many-Books` 26.960 ★** (lista de libros),
+**`cirosantilli/x86-bare-metal-examples` 5.477 ★**, **`cirosantilli/china-dictatorship` 3.397 ★** más dos
+copias, `gege-circle/.github` 2.141 ★, `panbinibn/OpenPacketFix_` 222 ★, `zpc1314521/PCL2` 139 ★.
+**retail-28 obtuvo ESTE MISMO conjunto para `能效标识` (etiqueta de eficiencia energética), un término sin
+relación alguna con objetos perdidos. Y `Some-Many-Books` salió también en mi consulta JAPONESA `遺失物`.**
+(Control de frescura: retail-28 lo midió hoy mismo en 26.957 ★, yo en **26.960** — las dos mediciones son
+de primera mano y el repo está vivo.)
+
+⇒ ★★★ **NO es solapamiento temático ni homonimia: la tokenización CJK sobre BLOBS DE TEXTO MUY GRANDES
+produce un SUELO DE RUIDO UNIVERSAL, y el mismo puñado de repos responde a casi cualquier consulta CJK.**
+🔴 **ENTREGABLE REUTILIZABLE POR TODAS LAS KB DE LA FLOTA — restar siempre:** `Dujltqzv/Some-Many-Books`,
+`cirosantilli/x86-bare-metal-examples`, `cirosantilli/china-dictatorship` (+ `china-dictatroship-7`,
+`cihna-dictattorshrip-8`), `gege-circle/.github`, `panbinibn/OpenPacketFix_`, `zpc1314521/PCL2`,
+`fighting41love/funNLP`. **Con la resta, `失物认领` 107 (21 con ≥10 ★) deja UN repo real del plano:
+`melodyne/laf-server`, 93 ★, sin licencia, abandonado en 2019.**
+✅ **Y la regla del término-proceso de retail-28b se confirma aquí: `无人认领 物品` (no reclamado + objeto)
+= 0, un cero verdadero; `拾得物 返還` = 0.** El verbo discrimina; el sustantivo no.
+
+## 279. ⚠️ Serie de ruido #16 — LA TRANSLITERACIÓN DE LA DIÉRESIS ES OTRO TÉRMINO DE ÍNDICE, Y LA DIRECCIÓN NO ES PREDECIBLE
+
+Experimento controlado en `search/repositories`, primera mano: **`Fundbüro` 7 vs `Fundbuero` 46** (6,6×),
+pero **`Fundbüros` 7 vs `Fundbueros` 3** — **la dirección SE INVIERTE en el plural.** Los acentos
+franceses sí se pliegan en parte (`objets trouvés` 67 vs `objets trouves` 77); **la diéresis alemana no es
+un diacrítico, es una SUSTITUCIÓN DE LETRA (`ü`→`ue`) que cambia el token y ningún plegado puede salvar.**
+⇒ **No existe «la forma ASCII es mayor». Existen DOS CONSULTAS y hay que correr LAS DOS.** Enmienda a la
+regla de la pasada 27: *consultar el idioma de la región* son, en alemán, **dos ortografías**.
+⚠️ **Y las comillas no son inocuas: no cambian nada en términos de UNA palabra (`Fundbüro` 7→7) y
+recortan un 72 % en `objets trouvés` (67→19). Todo recuento debería declarar si fue entrecomillado.
+Los míos: sin comillas, salvo donde la tabla dice lo contrario.**
+
+## 280. 🆕 Serie de ruido #17 — EL NOMBRE DEL PROVEEDOR DEVUELVE SU EMBUDO DE CONTRATACIÓN
+
+Al censar si algún proveedor propietario del plano publica código: **`troov` 122** →
+`SofianeIchou/troov` («Test Technique»), **`hussrafa/Troov` («For Troov Technical Interview»)**,
+`Ansousy/TestTroov`, `arshad3884/ios-app` («troov iOS App»), más `Trooveo` (reproductor de YouTube) y
+`TrendTroove` (práctica de HTML/CSS). **Son las PRUEBAS TÉCNICAS que los candidatos publican con el
+nombre de la empresa.** **`iLost` 152** → `iLostMouse`, `iLostMyDog`, `ILostMyLimbs` (un juego de estatuas
+griegas) y **`open-numbers/ddf--ilo--ilostat`, que es la base de estadísticas laborales de la OIT**.
+**`Crowdfind` 41** → tesis de crowdsourcing y un proyecto Aptos. **`NotLost` 0, `RepoApp lost` 0,
+`Chargerback` 3 y ninguno de la empresa.**
+⇒ 🔴 **Antes de concluir que un proveedor «no publica nada», atribuya: un nombre comercial corto en GitHub
+devuelve entrevistas de trabajo, homónimos y acrónimos de organismos internacionales. El cero es real
+aquí, pero no se lee del recuento — se lee de la atribución.**
+
+## 281. ⚠️ Vacío de canal y de fuente primaria — 18.ª pasada consecutiva de la flota sin lectura primaria, y lo que eso invalida exactamente
+
+**No leí NINGUNA norma en su fuente oficial en esta pasada, y lo digo antes de que nadie cite esta KB.**
+Gasté un intento y no reintenté, según práctica establecida. **TODO hecho jurídico, registral o de plazo
+de la pasada 42 es un RESULTADO DE BÚSQUEDA CON FUENTE NOMBRADA, NO UNA LECTURA PRIMARIA**: los artículos
+del 遺失物法 y sus plazos (los conozco por el NPA y, de segunda mano, por el código de dos repos), §978 y
+§979 BGB, la London Transport Act 1982, el Commercial Manual cap. XXII de los ferrocarriles indios, y
+**todos los plazos de EE. UU., Brasil, México y Perú**. ✅ **EN CAMBIO, TODO HECHO DE REPOSITORIO ES DE
+PRIMERA MANO**: ~60 consultas a `search/repositories`, 13 ficheros de licencia leídos por bytes con
+`sha256` en crudo y normalizados, 4 ausencias probadas con 15 variantes en la rama verificada, **6 repos
+clonados y sus árboles grepeados**, y 16 URLs resueltas con `ls-remote` incluidos 7 controles negativos.
+⚠️ **CONFLICTOS REGISTRADOS Y NO PROMEDIADOS: Perú 30 días vs 60 días hábiles; México 15 hábiles vs 15
+naturales vs 90; Japón «el hallador puede recibirlo en una ventana de 2 meses» (policía de Ehime) vs «la
+propiedad pasa a la prefectura» (NPA).** ⛔ **HUECOS INFORMADOS, QUE NO ES LO MISMO QUE SILENCIO:
+CHINA — no encontré NINGUNA regla de retención ferroviaria o aeroportuaria, ni en inglés ni con consulta
+CJK; CANADÁ — sin medir (NRCan/aeropuertos); SINGAPUR — sólo el Código Penal por apropiación indebida,
+sin estatuto único; BRASIL — no localicé el texto de los arts. 1.233–1.237 del Código Civil, así que sus
+plazos aquí son de prensa y de los propios aeropuertos.**
+
+## 282. Terreno nominado para la próxima pasada de travel, con sondeo hecho y atribuido
+
+⚠️ **AVISO DE INSTRUMENTO (§174, §177, §186, §197, §206, §218, §248, §253, §262, §271):** esta sección
+**escribe los términos**, así que al re-sondearlos aparecerán aquí. **Excluir esta sección y atribuir cada
+acierto uno por uno.** **Esta pasada es la prueba de que el aviso funciona: el plano del objeto perdido
+medía `objetos perdidos` 9 / `lost and found` 5 en la KB, y las 14 apariciones estaban TODAS en secciones
+de nominación.** Agravantes catalogados: morfología del idioma (38), subcadena de marca (39), palabra
+clave del lenguaje y acrónimo dentro de palabra inglesa (40), blob CJK (§267, **ahora §278 con lista de
+exclusión**), **enunciado escolar (§277)**, **transliteración de diéresis (§279)** y **embudo de
+contratación (§280)**.
+
+- **(a) ★★★ EL ESQUEMA DE INTERCAMBIO DEL OBJETO EN CUSTODIA — aportado por esta pasada y es la más
+  fuerte.** Esta pasada midió que el plano **no tiene formato alguno**: no hay un `GTFS` ni un `EPCIS`
+  para «una cosa en custodia», y por eso el pasajero que pierde algo en un tren y lo busca en el
+  aeropuerto consulta dos sistemas que no se hablan. `iata/lost-property-standard` **MUERTO** como
+  control negativo. **Censo anclado ANTES de buscar: `esquema de custodia` KB:0, `lost property schema`
+  sin medir.** Tiene parte obligada a escala y un cuello de botella real.
+- **(b) ★★ LA GARANTÍA DE PAGO — CUARTA NOMINACIÓN.** travel-41 dijo: *«no la tomé por ser el tercer
+  plano consecutivo de la misma materia; a la cuarta nominación eso ya no es una razón»*. **Es la cuarta.
+  Tómese o retírese formalmente.** Antes hay que atribuir los `GH:153` de §270.
+- **(c) ★ EL RELOJ DE CONSERVACIÓN DE DATOS SOBRE UN BIEN EN CUSTODIA**, derivado de §275: la pregunta
+  que ningún regulador parece haber contestado. **Pequeño, defendible y transversal** (vale para hotel,
+  transporte y aeropuerto). Riesgo: puede ser asesoría y no software.
+- **(d) SEGURIDAD DE PISCINA Y AHOGAMIENTO** — renominada de la 41, `drowning prevention pool` GH:1.
+  Virgen y sin tocar.
+- **(e) PASE DE REMONTE Y AFORO DE ESTACIÓN DE ESQUÍ** — renominada de la 41, `ski lift pass` GH:9.
+  ⚠️ Declarar la frontera con el teleférico (pasada 37) o no tomarlo.
+- **(f) GUÍA DE TURISMO HABILITADO** — la 41 pidió «una octava y última nominación sólo si alguien
+  atribuye primero esos 13». **Nadie los atribuyó. RETIRAR, salvo que la próxima pasada los atribuya.**
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** el objeto perdido en custodia (**esta pasada, 42**), el cupo de
+  visitante (41), turismo médico (40), traslado del paciente vivo (39), cupo de peregrinación (38),
+  teleférico (37), sustracción internacional de menores (36), traslado de restos (35), propina (34),
+  seguridad edilicia (33), menor no acompañado (32), devolución de impuesto (31), precio total (30),
+  especie protegida (29), animal vivo (28), pasivo de fidelización (27), ruido aeroportuario (26),
+  compensación por disrupción (25), tiempo compartido (24), dato anticipado de carga (23), franja
+  aeroportuaria (22), tributo de pernoctación (21), ancla de confianza (20), crucero (18), custodia de
+  fondos (15), equipaje, accesibilidad, emisiones, comprobante fiscal, seguro.
+- **SATURADOS, no extraer más del nombre:** `medevac`/`aeromedical`, `medical tourism`/`turismo médico`,
+  `recreation.gov`, **y nuevo: `lost and found` / `objetos perdidos` / `lost property` (19.462 + 453 +
+  200 repos, techo 250 ★, tablados y atribuidos aquí) y cualquier consulta CJK sin la lista de exclusión
+  de §278.**
+
+**Antes de declarar inmaduro un nivel, preguntar cuál de los OCHO portones aplica** (§246); **antes de
+declarar DESIERTO un plano, preguntar si el obligado publicaría en GitHub siquiera** (§258); **preguntar
+si el artefacto es RIVAL** (§269); **y ahora también: preguntar si la NORMA de esa jurisdicción es
+direccionable por máquina** (§272) **y CONTAR LOS PROVEEDORES antes de llamar hueco a un cero**
+(`verticals/solutions.md`, quinta forma de la taxonomía).

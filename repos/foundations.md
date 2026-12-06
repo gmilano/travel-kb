@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -3725,3 +3725,62 @@ en su propio plano: el repo que modela el deber existe y no se puede usar.**
 `park permit lottery` **0**, `quota permit river` **0**, `ticket quota heritage site` **0**,
 `hunting permit lottery` **0**, `fishing licence quota` **0**, `cruise port quota` **0**.
 ⇒ **Para el asignador no hay substrato. Hay que construirlo, y ésa es la oportunidad del plano.**
+
+## Substrato del plano del objeto perdido (42.ª pasada, 2026-12-06)
+
+> **El substrato de este plano NO es un registro — es el ESTATUTO LEGIBLE POR MÁQUINA.** Eso es el
+> hallazgo estructural de la pasada y cambia dónde hay que mirar. Cifras **en crudo** y cuerpos
+> normalizados con el comando publicado en `repos/trending.md` (modo 58.º). Existencia por
+> `git ls-remote`; **controles negativos inventados `egov/hourei-api` y `mlit/lost-property`
+> correctamente MUERTOS.**
+
+### Capa 1 — EL CORPUS NORMATIVO DIRECCIONABLE POR ARTÍCULO (y es lo que explica toda la geografía del plano)
+
+Japón publica sus leyes en la **API 法令API v2 de e-Gov**, con **identificador permanente por ley**
+(遺失物法 = `418AC0000000073`) y **granularidad de artículo, párrafo e inciso**. Censo: `法令API` **95**
+repos, `e-gov 法令API` **24**. **Y la comunidad ya lo envolvió para agentes: hay TRES servidores MCP.**
+
+| Repo | Licencia (leída) | Stars | Último push | Por qué importa | ¿Base para AI? |
+|---|---|---|---|---|---|
+| [kannkyo/e-gov-law-mcp](https://github.com/kannkyo/e-gov-law-mcp) | ✅ **MIT** (1.085 B crudo / `82f6a2c5d9ec`; **cuerpo 1.037 B / `c9b7c49cdeb4`**) | 4 | **2026-11-04** | **Servidor MCP sobre 法令API v2.** Un agente puede CITAR la norma, no parafrasearla | **Sí — es la pieza de cita normativa** |
+| [shuji-bonji/houki-egov-mcp](https://github.com/shuji-bonji/houki-egov-mcp) | ✅ **MIT** (1.068 B crudo / `73aba9da6574`; **cuerpo idéntico al anterior**) | 2 | 2026-10-11 | MCP que devuelve **条・項・号 con número de ley Y URL** — la unidad exacta que una baranda necesita | **Sí — el más preciso de los tres** |
+| [groundcobra009/hourei-mcp-server](https://github.com/groundcobra009/hourei-mcp-server) | ⛔ **SIN LICENCIA** (0 de 15 variantes en `main`) | **49** | 2025-10-28 | El más estrellado de los tres MCP, **y el único inutilizable** | ⛔ No adoptable |
+| [kissge/elaws-history](https://github.com/kissge/elaws-history) | ⛔ **SIN LICENCIA** (0 de 15 en **`master`**, no `main`) | 16 | **2026-12-05** | **Archiva periódicamente TODOS los datos de leyes de e-Gov.** Resuelve el versionado: permite responder «¿qué decía la norma el día del hallazgo?» | ⛔ No adoptable, pero **imitable**: el patrón es el valor |
+| [lwhb/lawhub](https://github.com/lwhb/lawhub) | ⛔ **SIN LICENCIA** (0 de 15 en `master`) | **151** | 2020-11-17 ⛔ | Ley japonesa en texto plano versionada en git. **Abandonado hace 6 años** | ⛔ No |
+| [hordruma/elaws_scraper](https://github.com/hordruma/elaws_scraper) | ✅ **MIT** (1.065 B crudo / `886d96bc1e3f`; cuerpo `c9b7c49cdeb4`) | 9 | 2025-12-03 | **El CONTRASTE que prueba la tesis: en Ontario (Canadá) no hay API — hay que RASPAR.** Mismo problema, instrumento peor | Sí, para NA |
+
+★★★ **LEA ESTA TABLA COMO UN MAPA, NO COMO UNA LISTA.** Japón tiene **API con ID permanente + tres
+envoltorios MCP + un archivo histórico**, y es **la única jurisdicción del mundo con repos que modelan
+este deber** (las tres piezas de `agents/top.md` son japonesas). Canadá tiene un **raspador**. Brasil,
+México, Perú, EE. UU. y el resto de EMEA **no tienen ni raspador**. ⇒ **El substrato de un plano
+normativo es la DIRECCIONABILIDAD DE LA NORMA, y predice la oferta mejor que el tamaño del mercado.**
+
+### Capa 2 — EMPAREJAMIENTO DEL OBJETO CON LA DENUNCIA DE PÉRDIDA (lo único del plano que ya es AI maduro)
+
+El problema operativo real no es almacenar: es **casar «paraguas negro mango de madera» con la foto de un
+paraguas en una estantería**. Es recuperación multimodal y está resuelto, con licencia permisiva.
+
+| Repo | Licencia (leída) | Stars | Último push | Por qué importa | ¿Base para AI? |
+|---|---|---|---|---|---|
+| [rom1504/clip-retrieval](https://github.com/rom1504/clip-retrieval) | ✅ **MIT** (1.072 B crudo / `910ed2834edc`; cuerpo `c9b7c49cdeb4`) | **2.802** | 2026-03-28 | Embeddings CLIP + índice knn servible. **Es el emparejador foto↔texto del plano, listo** | **Sí — la capa de matching, sin escribir modelo** |
+| [OFA-Sys/Chinese-CLIP](https://github.com/OFA-Sys/Chinese-CLIP) | **MIT** (por API; **no leído por bytes — se dice**) | **6.065** | — | El mismo problema cuando la denuncia se escribe en chino | Sí, para APAC |
+
+⚠️ **Y aquí está la asimetría que hay que decirle al cliente: la capa de AI de este plano está MADURA y
+es GRATIS; la capa que falta es la REGLA JURÍDICA. Al revés de lo que todo el mundo asume al entrar.**
+
+### Lo que NO existe en el substrato, medido y con control negativo
+
+- **El registro del operador con reloj, sumidero y aviso configurables.** `police lost property register`
+  **0**, `lost property retention period` **0**, `lost property disposal` **0**, `lost property auction`
+  **0**, `Fundsachen Versteigerung` **0**, `lost property chain of custody` **0**,
+  `unclaimed consignment railway` **0**, `lost property register station` **0**,
+  `lost property office railway india` **0**.
+- **Controles negativos inventados, los cinco MUERTOS y los cinco informativos**: `sita/worldtracer`,
+  `tfl/lost-property`, `npa-go-jp/ishitsubutsu`, `iata/lost-property-standard`, `chargerback/api`.
+  ⇒ **Ni el sistema de referencia del sector (WorldTracer), ni la oficina más famosa del mundo (TfL), ni
+  el registro policial japonés, ni un estándar IATA, ni la API del proveedor líder tienen repo público.
+  Los cinco son exactamente lo que debería existir.**
+- ⛔ **NO HAY NINGÚN ESQUEMA DE INTERCAMBIO.** El plano no tiene un `GTFS`, un `EPCIS` ni un `EPREL`:
+  no existe formato para «un objeto en custodia» que dos operadores puedan intercambiar. **Por eso el
+  pasajero que pierde algo en un tren y lo busca en el aeropuerto consulta dos sistemas que no se
+  hablan — y por eso el entregable natural es el ESQUEMA, antes que la app.**

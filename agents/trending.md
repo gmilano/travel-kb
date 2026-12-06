@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -11,6 +11,120 @@ updated: 2026-12-05
 > para registrar.
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
+
+## 2026-12-06 — cuadragesimosegunda pasada (plano del objeto perdido en custodia: 19.462 repos del lado de quien PERDIÓ, y el único modelo correcto del DEBER es un juego para niños de 0 estrellas y sin licencia)
+
+**Lo nuevo de esta semana en el plano, con fecha y medido de primera mano.** El plano estaba nominado
+**cuatro veces** (pasadas 40 como (d) y (f), 41 como (c), y una anterior) y nunca se había tomado.
+**Censo de la KB antes de buscar: `objetos perdidos` 9 y `lost and found` 5, y las 14 apariciones están
+TODAS dentro de secciones de nominación** (`intel/trends.md` 4141-42, 4807, 4938, 5132, 5324-25) —
+es exactamente el aviso de instrumento de §271 disparándose. **Excluidas ésas, el plano era un CERO real.**
+
+### ⛔ FRONTERA DECLARADA, PORQUE SIN ELLA ESTE PLANO NO ES NUEVO
+
+`equipaje` **122** / `baggage` **67** / `WorldTracer` **6** en la KB: **el plano del EQUIPAJE MAL MANEJADO
+(Convenio de Montreal, WorldTracer, el equipaje que el transportista perdió) YA ESTÁ CUBIERTO y NO SE
+REABRE.** Este plano es el otro: **el objeto que el pasajero DEJÓ OLVIDADO y que el operador, el aeropuerto
+o la policía RETIENE EN CUSTODIA sin saber de quién es** — gobernado por derecho de hallazgo, no por
+responsabilidad del transportista. También distinto de `escheat` (2, referencia cruzada a retail): allí el
+bien es financiero e intangible; aquí es **una cosa física con un reloj encima.**
+
+### Lo que se movió en los últimos siete días
+
+- 🆕 **`Gaku1205/hakata-lost-found-auction` commiteó el 2026-12-05 (AYER)** — `pushed_at`
+  `2026-12-05T01:42:58Z`, rama por defecto **`master` y NO hay `main`**. Es el **repo más vivo del plano**
+  y es la **SUBASTA de objetos perdidos de Hakata** (React + AWS CDK / Lambda / Cognito / **Bedrock**):
+  el lado de la DISPOSICIÓN, no el de la búsqueda. **Sin licencia** (0 ficheros bajo 15 variantes).
+  ⚠️ Nótese: `lost property auction` en inglés da **0** repos; la subasta existe y está en japonés.
+- **`satou-aaaaa/otoshimono-kimari`** — `pushed_at` `2026-11-30T16:39:41Z`, último commit humano
+  `2026-11-30 16:01:13 +0000`. **Creado el 2026-11-17: 19 DÍAS DE VIDA.**
+- **`akiba-labs/japan-lost-item` (MIT)** — `pushed_at` `2026-11-26T01:25:51Z`, commit humano
+  `2026-11-26 10:25:51 +0900` («Add a GitHub Pages static export beside the Vercel app»).
+  **Creado el 2026-11-03: 33 DÍAS DE VIDA.**
+- **Nada más se movió.** `krll-dev/wieder-da` (MIT) último push **2026-06-23** (~6 meses);
+  `Samba3c/...` (Apache-2.0) **2025-04-03**; `melodyne/laf-server` (93 ★) **2019-11-14**;
+  `stfalcon-studio/lost-and-found` (22 ★) **2017-05-10**. **El lado del deber está vivo; el lado
+  histórico está muerto.**
+
+### ★★★ EL HALLAZGO DE LA SEMANA, Y ES DE FORMA, NO DE VOLUMEN: TODA LA OFERTA DEL DEBER NACIÓ EN 60 DÍAS
+
+Las tres piezas que modelan el deber se crearon **`2026-10-15`, `2026-11-03` y `2026-11-17`** — dentro de
+una ventana de **33 días**, las tres **japonesas**, las tres a **0 estrellas**. No es un ecosistema
+maduro ni un cementerio: es un **ARRANQUE EN CURSO**. ⇒ **Y confirma en travel lo que retail-28 midió en
+su propio plano con `Facilo-es/labelfill` (22 días de vida): en un plano virgen, el código del lado del
+deber no tiene años, tiene SEMANAS. El hueco es real y está DATADO. La ventana comercial de este plano se
+mide en semanas, no en trimestres** — y eso vale más en una primera reunión que el hueco mismo.
+
+### ★★★ Y EL QUE HUMILLA A LA PASADA: EL ÚNICO MODELO CORRECTO DEL ESTATUTO ES UN JUEGO EDUCATIVO SIN LICENCIA
+
+`satou-aaaaa/otoshimono-kimari` (47 ficheros, 658.890 B, 0 ★, **sin fichero de licencia bajo 15
+variantes en `main`**) es **un juego de 5 preguntas al día para que un niño aprenda qué hacer si
+encuentra una cartera** — y es, medido fichero por fichero, **la codificación más rigurosa del deber que
+existe en open source en el mundo.** Leído de su `data.js`:
+
+- `i28: ["遺失物法 第28条（報労金）"]` y `i29: 第29条（...期間の制限）` — **cita por ARTÍCULO.**
+- `kigen: { sub: "24時間・1週間" }` — **plazo de entrega: 24 h si se halló en una instalación, 1 semana
+  si fue en la vía pública** (art. 4), y art. 34(3): **incumplirlo EXTINGUE el derecho al premio.**
+- `okane: { sub: "5〜20%・半分ずつ・1か月" }` — **premio del 5 % al 20 % del valor, A MITADES con la
+  instalación, y caduca 1 mes después de la devolución** (arts. 28, 29).
+- `shoyu: { sub: "3か月・6か月・2か月・放棄" }` — **3 meses de公告 y el objeto pasa al hallador
+  (Código Civil 240/241), 6 meses si es tesoro, y 2 meses para retirarlo o se pierde** (art. 36).
+- **La excepción sustantiva:** `"免許証は自分のものにできない"` — **un documento de identidad NUNCA pasa
+  al hallador**, pasen los 3 meses o no.
+- Y cita **Código Penal art. 254** (apropiación de cosa perdida) y **dice la fecha en que leyó las
+  normas: `2026年11月17日`**, con URLs de e-Gov.
+
+⇒ **El deber está correctamente modelado, con artículos, plazos, porcentajes, el reparto del premio, la
+caducidad, la excepción documental Y el delito — en un juego para niños, a 0 estrellas, que legalmente no
+se puede usar.** 🔴 **REGLA PARA LA FLOTA: cuando busques quién modeló un deber, busca al EDUCADOR.
+retail-28 encontró que el cliente de la API lo había escrito una ONG; aquí el especificador es un maestro.
+El obligado no publica; quien ENSEÑA la norma, sí — y lo hace mejor, porque su producto ES la norma.**
+
+### ✅ LA PIEZA ADOPTABLE, Y ES AGENTIC POR CONSTRUCCIÓN
+
+**`akiba-labs/japan-lost-item` — MIT leído por bytes (1.066 B en crudo / `520f5da03dd2`), 48 ficheros,
+387.113 B, 0 ★.** Es el único repo del plano que es a la vez **del lado del deber, con licencia
+permisiva y consumible por un agente**. Leído de su árbol:
+
+- `lib/lost.ts`: *«Educational reading of 遺失物法 (Lost Property Act, 平成18年法律第73号) arts. 4, 7, 9,
+  17, 28, 29, 34, 遺失物法施行令 arts. 5–6»*.
+- Modela la categoría estatutaria **`特例施設占有者`** (ocupante de instalación de régimen especial):
+  **ferrocarriles de pasajeros, autobuses de línea, ferries y aerolíneas regulares Y AEROPUERTOS pueden
+  QUEDARSE el objeto si lo declaran en 2 semanas** (施行令 5条1–4号); **comercios, hoteles y taxis deben
+  entregarlo a la policía en 1 semana**; **lo que vale ¥100.000 o más va a la policía en 1 semana.**
+- **Paraguas y ropa pueden destruirse 2 semanas después del aviso** — un reloj CORTO dentro del reloj largo.
+- Devuelve un veredicto TIPADO: `act_now | in_window | window_closing | likely_gone`, con
+  `dates {safeLastClaimDate, daysLeft, likelyGoneAfter, shortHoldDisposalFrom}`, `reward {minJPY, maxJPY}`
+  y `facility {kind, toPoliceWithinDays, highValue}`.
+- **`/api/check` SIN CLAVE y con CORS abierto, `openapi.json`, `llms.txt`, `.well-known/ai-plugin.json`
+  y una herramienta MCP `japan_lost_item_check`.** Tiene `lib/api.test.ts`.
+- ⚠️ **Él mismo se declara educativo y no oficial, y dice que NO puede buscar tu objeto.** Es un
+  **motor de REGLAS**, no un registro. Para un engagement eso es lo correcto: la regla es lo que falta.
+
+### Tabla del plano — 6 filas reales, verificadas, y se dice que son seis
+
+**Existencia por `git ls-remote` (11/11 vivos; 5/5 controles negativos inventados correctamente MUERTOS:
+`sita/worldtracer`, `tfl/lost-property`, `npa-go-jp/ishitsubutsu`, `iata/lost-property-standard`,
+`chargerback/api`).** Licencias **leídas por bytes con sha256**, ausencias probadas con **15 variantes**
+en la rama que `ls-remote` devolvió.
+
+| Agente / sistema | Repo | Licencia (leída) | Qué modela del deber | ★ |
+|---|---|---|---|---|
+| japan-lost-item | [akiba-labs/japan-lost-item](https://github.com/akiba-labs/japan-lost-item) | **MIT** (1.066 B / `520f5da03dd2`) | ✅ **La pieza del plano.** 遺失物法 arts. 4/7/9/17/28/29/34 + 施行令 5–6; 特例施設占有者; ¥100.000; premio 5–20 %; API sin clave + OpenAPI + **MCP** | 0 |
+| otoshimono-kimari | [satou-aaaaa/otoshimono-kimari](https://github.com/satou-aaaaa/otoshimono-kimari) | ⛔ **SIN LICENCIA** (0/15 variantes en `main`) | ★★★ **El modelo más completo del estatuto que existe, y es un juego infantil.** Plazos 24 h/1 semana, premio 5–20 % a mitades, 3/6/2 meses, excepción documental, Penal 254 | 0 |
+| hakata-lost-found-auction | [Gaku1205/hakata-lost-found-auction](https://github.com/Gaku1205/hakata-lost-found-auction) | ⛔ **SIN LICENCIA** (0/15 en `master`) | **El lado de la DISPOSICIÓN**: subasta del objeto no reclamado. React + AWS CDK + Bedrock. **Rama `master`, no `main`** | 0 |
+| wieder-da | [krll-dev/wieder-da](https://github.com/krll-dev/wieder-da) | **MIT** (1.066 B / `3ff65f8990b5`) | **El único del lado del OPERADOR europeo.** Fundsachen + Verlustmeldungen, estado «*zur Versteigerung vorbereitet*», DSGVO completa — **y NO cita §978 BGB (0 ficheros)** | 0 |
+| Lost-and-Found-Bulletin-Board | [Samba3c/Lost-and-Found-Bulletin-Board-Management-System](https://github.com/Samba3c/Lost-and-Found-Bulletin-Board-Management-System) | **Apache-2.0** (11.357 B / `c71d239df917`, **byte-idéntico al control `apache/.github`**) | Tablón + gestión (Taiwán). Licencia impecable, **último push 2025-04-03** | 0 |
+| laf-server | [melodyne/laf-server](https://github.com/melodyne/laf-server) | ⛔ **NONE** (API) | El más estrellado genuinamente del plano en chino; modela `认领打赏` (reclamo + propina). **Abandonado: 2019-11-14** | 93 |
+
+**Lo que estas seis filas dicen a un estudio, en una línea cada cosa:**
+- **Para CONSTRUIR:** `akiba-labs/japan-lost-item` (MIT) es la única base adoptable, y ya es agentic
+  (MCP + OpenAPI). Cubre **Japón y nada más.**
+- **Para LEER COMO ESPECIFICACIÓN y no tocar:** `otoshimono-kimari` — mejor especificación que cualquier
+  producto, legalmente inutilizable. **Es el mejor objetivo de relicenciamiento que la flota ha visto
+  después del de retail-28: 19 días de vida, un solo autor, un solo correo.**
+- **Lo que no existe y hay que construir:** el registro del operador con **reloj + sumidero + aviso**
+  configurables por jurisdicción. **Cero repos en las Américas y cero en el resto de EMEA.**
 
 ## 2026-12-05 — cuadragesimoprimera pasada (plano del cupo de visitante a sitio limitado: hay 165 repos y NINGUNO es del asignador — y una especie NUEVA de ruido que invalida el guardarraíl `stars:>=10` de esta KB)
 

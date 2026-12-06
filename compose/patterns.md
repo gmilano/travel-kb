@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -5926,3 +5926,141 @@ por una auditoría** (Receta 128). Rival + perdedor que no publica ⇒ **no hay 
 129). No rival ⇒ **no prometer oferta, vender el registro defendible y decirlo en una línea en vez de
 rellenar.**
 
+
+## Receta 132 — El registro de objeto en custodia con RELOJ, SUMIDERO y AVISO configurables (el entregable del plano)
+
+**Por qué existe esta receta:** §276 midió que el plazo de retención lo fija el ESTATUTO en Japón,
+Alemania, Reino Unido e India, y **la INSTALACIÓN en toda América** — con 6× de dispersión dentro de
+Brasil (Confins 30 días, Viracopos 6 meses). ⇒ **Codificar `retentionDays: 90` es construir mal.**
+
+**Piezas, todas verificadas en esta pasada:**
+
+| Capa | Pieza | Licencia | Dónde se enchufa |
+|---|---|---|---|
+| Esqueleto del operador | [krll-dev/wieder-da](https://github.com/krll-dev/wieder-da) | **MIT** (cuerpo `c9b7c49cdeb4`) | Base: ya modela `Fundsachen`, `Verlustmeldungen` y el estado «*zur Versteigerung vorbereitet*» |
+| Motor de reglas (APAC) | [akiba-labs/japan-lost-item](https://github.com/akiba-labs/japan-lost-item) | **MIT** (cuerpo `c9b7c49cdeb4`) | Se consume por su `/api/check` sin clave, o se **forkea `lib/lost.ts`** como tabla de reglas |
+| Cita normativa | [kannkyo/e-gov-law-mcp](https://github.com/kannkyo/e-gov-law-mcp) o [shuji-bonji/houki-egov-mcp](https://github.com/shuji-bonji/houki-egov-mcp) | **MIT** ambos | **Herramienta MCP del agente**: cada decisión cita artículo + número de ley + URL |
+| Versionado de la norma | patrón de [kissge/elaws-history](https://github.com/kissge/elaws-history) | ⛔ sin licencia — **imitar, no copiar** | Responde «¿qué decía la norma el DÍA del hallazgo?», que es la pregunta de una auditoría |
+| Emparejamiento foto↔texto | [rom1504/clip-retrieval](https://github.com/rom1504/clip-retrieval) | **MIT** | Casa «paraguas negro mango de madera» con la foto de la estantería |
+| Especificación del deber | [satou-aaaaa/otoshimono-kimari](https://github.com/satou-aaaaa/otoshimono-kimari) | ⛔ **SIN LICENCIA — LEER, NO USAR** | Tabla de plazos, porcentajes y excepciones, citada por artículo |
+
+**El cableado, y el punto exacto donde va la regla:**
+
+```
+[Alta del hallazgo] --- foto + texto libre
+      |
+      v
+[clip-retrieval]  embeddings + knn  -----> candidatos de Verlustmeldung    (MIT)
+      |
+      v
+[wieder-da]  item en custodia, estado, titular desconocido                 (MIT)
+      |
+      +--> [MOTOR DE REGLAS POR JURISDICCION]   <-- LA PIEZA QUE NO EXISTE Y SE CONSTRUYE
+      |        reloj   : dias | habiles | desde_aviso | corto(paraguas=14d)
+      |        sumidero: hallador | subasta | caridad | fisco | juzgado | beneficencia
+      |        aviso   : publico | registro | ninguno
+      |        premio  : min% max% reparto caducidad
+      |
+      +--> [e-gov-law-mcp]  cada veredicto sale con su articulo citado      (MIT)
+      |
+      v
+[Expediente de disposicion]  reloj vencido -> sumidero correcto -> prueba
+```
+
+⚠️ **Las tres cosas que esta receta hace y que ningún producto del tier propietario publica:** (1) el
+reloj es **dato, no código**; (2) **cada veredicto arrastra su cita de artículo** vía MCP, así que la
+decisión es auditable contra la fuente; (3) el **sumidero es un enum con seis valores reales medidos**
+—hallador, subasta, caridad, fisco/prefectura, **Juizado Especial (Confins)**, **Sociedad de Beneficencia
+(Callao)**— y no un booleano «donar sí/no».
+
+## Receta 133 — El expediente de borradura del dispositivo no reclamado (la mitad que a Europa le falta)
+
+**Por qué existe:** §275 midió que `krll-dev/wieder-da` cita **DSGVO Art. 6(1)(b)(c)(f), 15, 16, 17 y 28**
+y **no cita `§ 978 BGB` ni una vez (0 ficheros)**; y que los repos japoneses citan siete artículos del
+遺失物法 y **no dicen `GDPR` ni `erase` ni una vez (0 ficheros en seis clones)**. **Nadie tiene las dos
+mitades, y un teléfono olvidado las necesita a la vez.**
+
+**Qué se construye, y es pequeño:**
+
+1. **Clasificador de contenedor de datos**: al dar de alta el objeto, marcar si es **portador de datos
+   personales de un tercero** (teléfono, portátil, tablet, memoria, cámara, documento). Nada de AI: es
+   una taxonomía de 12 entradas.
+2. **Dos relojes sobre el mismo objeto, y es el núcleo técnico:** el **reloj de hallazgo** (§276, lo fija
+   la jurisdicción/instalación) y el **reloj de minimización** (RGPD Art. 5(1)(e)). **Pueden vencer en
+   orden distinto, y el expediente tiene que decir qué se hizo en cada vencimiento.**
+3. **Prueba de borradura antes del sumidero**: si el sumidero es **subasta** (Alemania §979, India,
+   Pittsburgh, Hakata) o **donación** (Guarulhos, AICM, Jorge Chávez), el dispositivo **sale de la
+   custodia con datos dentro** salvo que se acredite la borradura. **Registrar método, operador, fecha y
+   verificación** — porque el Art. 5(2) exige demostrar, no asegurar.
+4. **Salida**: un expediente por objeto, firmado, con las dos líneas de tiempo y la cita de los dos
+   cuerpos normativos (el estatuto por MCP, el RGPD por artículo).
+
+⚠️ **Honestidad comercial obligatoria al vender esto, y está medida en §275: NO ENCONTRÉ ninguna regla
+que fije el plazo de conservación de un dispositivo no reclamado ni la borradura exigible antes de
+disponer de él. La pregunta parece genuinamente ABIERTA ante los reguladores.** ⇒ **Se vende como
+CRITERIO DEFENDIBLE y documentado, no como cumplimiento de una cláusula. Prometer un número de artículo
+aquí sería inventarlo** — exactamente la disciplina que retail ya fijó para PCI DSS.
+
+## Receta 134 — El tamiz de licencia que SÍ se puede comprobar (implementa los modos 54.º a 58.º)
+
+**Por qué existe:** el modo 54.º midió que **ninguna** cifra filtrada de esta KB reproduce, en ninguna de
+las tres licencias con control, con ninguna de las dos definiciones plausibles de «filtrar»; y el modo
+58.º encontró la causa raíz: **`rust-lang/rust` `LICENSE-MIT`, el control de la flota, es un especimen
+ATÍPICO** (cuerpo 1.024 B frente al cuerpo modal de 1.037 B que comparten 8 de 11 concesiones).
+
+```bash
+# 1) la rama. NUNCA suponer main: en este plano la mitad de los repos usan master.
+BR=$(git ls-remote --symref "https://github.com/$REPO" HEAD | awk '/^ref:/{sub("refs/heads/","",$2);print $2}')
+
+# 2) barrido de 15 variantes de nombre. Un 404 en LICENSE es un fallo de NOMBRE, no una ausencia.
+for V in LICENSE LICENSE.md LICENSE.txt LICENCE LICENCE.md LICENCE.txt license license.md \
+         license.txt COPYING COPYING.txt LICENSE-MIT LICENSE-APACHE MIT-LICENSE.txt LICENSE.rst; do
+  curl -fsS "https://raw.githubusercontent.com/$REPO/$BR/$V" -o /tmp/l.bin 2>/dev/null || continue
+
+  # 3) CRUDO: estable en cinco industrias para Apache. Citar SIEMPRE esto.
+  echo "crudo $(wc -c </tmp/l.bin)B $(sha256sum /tmp/l.bin | cut -c1-12)"
+
+  # 4) CUERPO: invariante al titular Y al final de linea. Normalizador publicado, no folclore.
+  tr -d '\r' < /tmp/l.bin | awk 'BEGIN{d=0} /[Cc]opyright/ && d==0 {d=1; next} {print}' > /tmp/l.body
+  echo "cuerpo $(wc -c </tmp/l.body)B $(sha256sum /tmp/l.body | cut -c1-12)"
+done
+```
+
+**Las cinco barandas, cada una pagada por un error real de esta pasada:**
+- ⛔ **NUNCA `grep -vi copyright`** (modo 55.º): en el MIT casa **tres** líneas y dos son **el requisito
+  de inclusión y la exención de responsabilidad**. Un filtro «inocente» borra las cláusulas operativas.
+- ⛔ **NUNCA concluir de un tamaño** (modos 56.º–58.º): el crudo del MIT varía por **tres** causas
+  independientes —longitud del titular, ajuste de línea y CRLF— y **`JJLi0427` tiene el mismo tamaño de
+  cuerpo que el modal con hash distinto.** El tamaño nunca identifica; el hash sí.
+- ✅ **Constantes utilizables, primera mano:** **Apache-2.0 crudo 11.357 B / `c71d239df917`** (cinco
+  industrias, sin deriva; `Samba3c` es byte-idéntico) y **cuerpo MIT 1.037 B / `c9b7c49cdeb4`**
+  (ocho repos de esta pasada, con el comando que lo produce).
+- ⚠️ **Declarar el instrumento en cada número**: crudo o cuerpo, y con comillas o sin ellas (§279).
+- ⚠️ **`gh api repos/{owner}/{repo}` está fuera de alcance** (error de PERMISSION, no 404): usar
+  `search/repositories -f q='repo:owner/name'`.
+
+## Patrón 56 — «Censa la NORMA antes de censar el código»
+
+**Enunciado.** Al abrir un plano normativo, la primera medición no es cuántos repos hay: es **si la norma
+de esa jurisdicción es direccionable por máquina** — API, identificador permanente, cita por artículo.
+
+**Por qué, y es §272 medido:** este plano **no tiene ningún registro cribable por API en el mundo entero**
+(cuatro controles negativos muertos, incluida la policía japonesa) y **sí tiene tres repos que modelan el
+deber, los tres japoneses** — porque Japón publica la 法令API v2 con ID permanente por ley
+(`418AC0000000073`) y granularidad de artículo, y ya hay **tres servidores MCP encima**. Canadá tiene un
+**raspador** (`hordruma/elaws_scraper`). Brasil, México, Perú y EE. UU. no tienen ni raspador — **y
+tienen cero repos del plano.**
+
+**Cómo se corre, en cuatro consultas y un minuto:**
+1. ¿Tiene la jurisdicción una API de legislación? (`法令API`, `elaws`, `legislation api`, el equivalente
+   local).
+2. ¿La cita es **por artículo** o sólo por documento? La granularidad es lo que permite una baranda.
+3. ¿Hay ya un envoltorio **MCP** o un cliente con licencia permisiva?
+4. ¿Existe un **archivo histórico** de versiones? Sin él no se puede responder «¿qué decía la norma el día
+   del hecho?», que es la única pregunta que importa en una auditoría.
+
+**Predicción falsable, para que la próxima pasada la mate o la confirme:** en cualquier plano nuevo, **la
+oferta abierta del lado del deber se concentrará en las jurisdicciones con API de legislación por
+artículo, con independencia del tamaño de su mercado.** ⚠️ **Nótese que esto compite con §258 («preguntar
+si el obligado publicaría en GitHub siquiera») y lo refina: el obligado no publica en ninguna
+jurisdicción. Quien publica es el tercero que PUEDE CITAR la norma.**

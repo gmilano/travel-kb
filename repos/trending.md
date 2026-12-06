@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -10,6 +10,235 @@ updated: 2026-12-05
 > Este archivo sigue **repos de infraestructura y plataforma**. Para agentes y skills ver
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
+
+## 2026-12-06 — cuadragesimosegunda pasada (plano del objeto perdido: los modos 54.º a 58.º de fallo de licencia, y el 54.º es el más incómodo que esta KB ha publicado porque **la constante MIT de esta KB NO SE REPRODUCE DESDE SU PROPIO CONTROL**)
+
+**Trece ficheros de licencia leídos POR BYTES con `sha256`, en crudo Y filtrados, con los tres controles
+positivos en el MISMO bucle; cuatro ausencias probadas con 15 variantes de nombre en la rama que
+`ls-remote` devolvió de verdad.**
+
+**Controles positivos de esta pasada (primera mano, mismo bucle que los especímenes):**
+- **Apache-2.0: 11.357 B en crudo / `c71d239df917`** — control `apache/.github`. ✅ **EXACTAMENTE la
+  constante que publicaron retail-27, retail-28 y travel-41. QUINTA industria, mismo sha, sin deriva.**
+  Y **`Samba3c/Lost-and-Found-Bulletin-Board-Management-System` es BYTE-IDÉNTICO al control** — un
+  Apache-2.0 prístino, plantilla sin tocar.
+- **MIT en crudo: `rust-lang/rust` `LICENSE-MIT` = 1.068 B / `b71bd43a069c`.** ✅ Coincide con el crudo
+  que publicó retail-28.
+- **BSD-3-Clause: `freeCodeCamp/freeCodeCamp` `LICENSE.md` = 1.513 B en crudo / `e2a20708d0fd`.**
+  travel-41 publicó **1.462 B / `f22b1d4d9fce`** sin decir si era crudo o filtrado. **Era filtrado** —
+  y ni así cuadra: ver el modo 54.º.
+
+### ⛔⛔ Modo 54.º — LA CONSTANTE PUBLICADA NO SE REPRODUCE DESDE SU PROPIO CONTROL DECLARADO. SÉPTIMO MECANISMO, Y ES CONTRA NOSOTROS MISMOS
+
+`repos/trending.md` de la pasada 41 publica: **«MIT filtrado 1.020 B / `fe2a9817987f` — control
+`rust-lang/rust` `LICENSE-MIT` (1.068 B en crudo)»**, y retail-27 publicó la misma pareja.
+**El crudo lo reproduje exacto. El filtrado NO.**
+
+**Y NO ES UN CASO AISLADO: LO MEDÍ EN LAS TRES LICENCIAS CON CONTROL, EN EL MISMO BUCLE.**
+
+| Licencia / control | Crudo medido | Crudo publicado por la KB | Filtrado publicado | Quitando 1.ª línea copyright | `grep -vi copyright` |
+|---|---|---|---|---|---|
+| MIT — `rust-lang/rust` | **1.068** `b71bd43a069c` | 1.068 ✅ | **1.020** `fe2a9817987f` | **1.024** `26c7a9f0d7d5` ❌ | **913** `c8b7e7cfa95d` ❌ |
+| Apache-2.0 — `apache/.github` | **11.357** `c71d239df917` | 11.357 ✅ | **10.221** | **11.285** ❌ | **10.544** ❌ |
+| BSD-3 — `freeCodeCamp` | **1.513** `e2a20708d0fd` | (no publicó crudo) | **1.462** | **1.479** `64e4221c36e6` ❌ | **1.108** ❌ |
+
+⇒ **TODOS LOS NÚMEROS EN CRUDO DE ESTA KB REPRODUCEN EXACTO. NINGUNO DE LOS FILTRADOS REPRODUCE, EN
+NINGUNA DE LAS TRES LICENCIAS, CON NINGUNA DE LAS DOS DEFINICIONES PLAUSIBLES DE «FILTRAR».** Y retail-28
+informó **1.023 B** para la operación del MIT, un cuarto valor. El filtro que produce `fe2a9817987f`
+**no está documentado en ninguna parte de esta KB ni de retail**, y sin él las constantes filtradas no son
+verificables por nadie, ni por nosotros. 🔴 **REGLA: una constante de licencia es una PAREJA (fichero, filtro). Publicar el número
+sin el filtro convierte un instrumento en folclore. Y hay una causa estructural además del filtro: la
+constante está anclada a un fichero VIVO de un repo VIVO — la línea de copyright de rust ha cambiado de
+redacción con los años, así que UNA CONSTANTE ANCLADA A UPSTREAM MUTABLE NO ES UNA CONSTANTE.** La
+reparación es barata y la dejo escrita: **(1) usar SIEMPRE las cifras en crudo, que son sólidas en cinco
+industrias; (2) publicar el comando exacto del filtro junto a cualquier cifra filtrada, o retirarla; (3)
+anclar el control a un sha de commit, no a una rama.** ⚠️ **Hasta que eso se haga, NINGUNA cifra
+filtrada de esta KB debe citarse a un cliente. Las crudas, sí.**
+
+### ⛔⛔ Modo 55.º — EL NORMALIZADOR POR LÍNEAS BORRA LAS CLÁUSULAS OPERATIVAS DEL MIT
+
+Mi primer filtro fue `grep -vi copyright`, que parece inocente. **Sobre el MIT de rust casa TRES líneas,
+y las leí:**
+
+```
+ 1:Copyright (c) The Rust Project Contributors
+13:The above copyright notice and this permission notice
+21:SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+```
+
+**La 1 es atribución. La 13 es el REQUISITO DE INCLUSIÓN. La 21 es la EXENCIÓN DE RESPONSABILIDAD.**
+Es decir: **dos de las tres líneas que un filtro «quita-copyright» elimina son el contenido NORMATIVO
+de la licencia.** Resultado medido: 1.068 → **913 B / `c8b7e7cfa95d`** (−155 B), no −44.
+⇒ **Un normalizador de licencias NUNCA debe filtrar por la palabra «copyright». Debe quitar exactamente
+la PRIMERA línea de atribución y nada más.** Este modo explica por qué la constante de la flota es
+frágil: la operación «filtrar» no está definida, y las dos definiciones plausibles difieren en 111 bytes.
+
+### ⚠️ Modo 56.º — EL TAMAÑO CRUDO DEL MIT VARÍA POR EL SALTO DE LÍNEA, NO SÓLO POR EL NOMBRE DEL TITULAR
+
+retail-28 concluyó que *«el tamaño crudo del MIT es ruido porque su texto variable es la línea 1, el
+titular, así que los MIT se dispersan por la LONGITUD DE UN NOMBRE»*, midiendo **9 B de dispersión en
+siete concesiones.** **Mido 43 B en seis** — casi cinco veces más — y la causa extra está identificada
+y leída:
+
+**`JJLi0427/MQTT_LostFind_WXAPP` `LICENSE.txt` = 1.093 B / `4be920f026b7`. LO ABRÍ: es un MIT real y
+correcto, pero SIN AJUSTE DE LÍNEA** — cada cláusula es un párrafo de una sola línea larga. Filtrarlo por
+líneas se llevó **644 B** (1.093 → 449 B / `e62891cc55e9`), porque desaparecieron párrafos enteros.
+
+Dispersión cruda medida en el plano, seis concesiones MIT: **1.063 / 1.063 / 1.066 / 1.066 / 1.093 /
+1.106 B.** El extremo alto es `josephabbey/PAPICompetition-LostProperty` (1.106 B), y lo leí: **`Copyright
+(c) 2022 JosephAbbey, BenjaminJones07` — DOS titulares en una línea.** ⇒ **El tamaño crudo del MIT tiene
+DOS causas independientes de varianza (longitud del titular Y ajuste de línea), y por eso es irreparable
+como etiqueta. Confirma la conclusión de retail-28 y REFUTA su mecanismo único.**
+
+### ★★ Modo 57.º — DOS MIT DEL MISMO TAMAÑO CON HASH DISTINTO, Y LA DEMOSTRACIÓN CONSTRUCTIVA DE POR QUÉ
+
+retail-28 halló *«dos concesiones MIT no relacionadas, tamaño idéntico, contenido distinto»* y lo llamó
+decisivo. **Reproducido en una segunda industria:**
+
+- `akiba-labs/japan-lost-item` → **1.066 B / `520f5da03dd2`**
+- `krll-dev/wieder-da` → **1.066 B / `3ff65f8990b5`**
+
+**Mismo tamaño, hash distinto, repos sin relación alguna (uno japonés, uno alemán).** Y esta vez con la
+prueba del mecanismo: **filtrando la primera línea de copyright, AMBOS colapsan a `887 B /
+40f274c27dc2` — y `Flowtyio/lost-and-found` (1.063 B / `6deb605e7f54`) colapsa al MISMO hash.**
+⇒ **Tres cuerpos MIT byte-idénticos; toda la diferencia cruda era la línea del titular.** Es la
+demostración CONSTRUCTIVA de lo que retail-28 sólo pudo inferir: 🔴 **el hash FILTRADO es un
+identificador de licencia utilizable; el tamaño CRUDO del MIT no lo es nunca. Apache sí tolera el tamaño
+crudo (cinco industrias, mismo byte). No se tratan las dos licencias con el mismo instrumento.**
+
+### ★★★ Modo 58.º — EL FINAL DE LÍNEA (CRLF) ES LA TERCERA CAUSA DE VARIANZA, Y AQUÍ ESTÁ EL NORMALIZADOR QUE SÍ FUNCIONA
+
+Dos servidores MCP sobre la misma API de leyes, dos MIT, **17 B de diferencia en crudo**:
+
+| Repo | Crudo | CR en el fichero | Cuerpo tras `tr -d '\r'` + 1.ª línea |
+|---|---|---|---|
+| `shuji-bonji/houki-egov-mcp` | **1.068 B** / `73aba9da6574` | **0** (LF) | **1.037 B / `c9b7c49cdeb4`** |
+| `kannkyo/e-gov-law-mcp` | **1.085 B** / `82f6a2c5d9ec` | **21** (CRLF) | **1.037 B / `c9b7c49cdeb4`** |
+
+**Mismo fichero de 21 líneas; uno trae 21 retornos de carro. Normalizando el CRLF y quitando sólo la
+primera línea de atribución, los dos cuerpos son BYTE-IDÉNTICOS.** ⚠️ **Y de paso, otro par del modo
+57.º y el más incómodo posible: `shuji-bonji/houki-egov-mcp` pesa en crudo 1.068 B, EXACTAMENTE lo mismo
+que el control MIT de la flota (`rust-lang/rust`), con hash distinto (`73aba9da6574` vs `b71bd43a069c`).
+El tamaño crudo del MIT llega a colisionar con el propio control de esta KB.**
+
+⇒ **TRES CAUSAS INDEPENDIENTES de varianza del MIT en crudo, las tres medidas en esta pasada: (1) la
+longitud del titular (modo 56.º, `josephabbey` con dos titulares → 1.106 B), (2) el AJUSTE DE LÍNEA
+(modo 56.º, `JJLi0427` sin wrapping → 1.093 B), (3) el FINAL DE LÍNEA (este modo, +1 B por línea).**
+Por eso el tamaño crudo del MIT es irreparable como etiqueta: no tiene una causa de ruido, tiene tres.
+
+🔴 **EL NORMALIZADOR QUE ESTA FLOTA DEBE USAR, PUBLICADO COMO COMANDO Y NO COMO NÚMERO** — es la
+reparación del modo 54.º y se puede correr tal cual:
+
+```bash
+# huella del CUERPO de una licencia: invariante a titular y a final de línea
+curl -sS "$RAW_URL" | tr -d '\r' \
+  | awk 'BEGIN{d=0} /[Cc]opyright/ && d==0 {d=1; next} {print}' \
+  | tee >(wc -c) | sha256sum
+```
+
+**Constante MIT de CUERPO, primera mano, reproducida por OCHO repos en un solo bucle** — `akiba-labs`,
+`krll-dev`, `Flowtyio`, `shuji-bonji`, `kannkyo`, `hordruma`, `rom1504/clip-retrieval` y `josephabbey`:
+**cuerpo = 1.037 B / `c9b7c49cdeb4`, byte-idéntico en los ocho, con tamaños CRUDOS que van de 1.063 a
+1.106 B (43 B de dispersión).** ⚠️ **No es la constante `fe2a9817987f` que esta KB viene publicando: es
+una constante NUEVA, acompañada del comando que la produce, y por tanto la primera que alguien puede
+comprobar.**
+
+**Y las DOS EXCEPCIONES del bucle son las que cierran el caso del modo 54.º:**
+
+| Especimen | Crudo | Cuerpo normalizado | Lectura |
+|---|---|---|---|
+| **`rust-lang/rust` — EL CONTROL DE LA FLOTA** | 1.068 B | **1.024 B / `26c7a9f0d7d5`** | ⚠️ **13 B MENOS que el cuerpo modal** |
+| `stfalcon-studio/lost-and-found` | 1.063 B | **1.024 B / `786d4f063bdc`** | mismo tamaño que rust, **hash distinto** |
+| `JJLi0427/MQTT_LostFind_WXAPP` | 1.093 B | **1.037 B / `61757c61c7da`** | ⚠️ **mismo TAMAÑO que el modal, hash distinto** (es el MIT sin ajuste de línea) |
+
+⇒ ★★★ **ESTA ES LA CAUSA RAÍZ DE TODO EL MODO 54.º, Y NO ERA EL FILTRO: `rust-lang/rust` `LICENSE-MIT`
+ES UN ESPECIMEN ATÍPICO.** Ocho de once concesiones comparten un cuerpo de 1.037 B — el que emite el
+propio selector de licencias de GitHub — y **el fichero que esta flota eligió como control difiere del
+cuerpo modal en 13 bytes.** Se ancló la constante a una rareza, y por eso ninguna cifra filtrada
+reprodujo nunca. 🔴 **RECOMENDACIÓN OPERATIVA: re-anclar el control MIT de la flota al cuerpo modal
+`1.037 B / c9b7c49cdeb4`, y conservar rust sólo como control de regresión EN CRUDO (1.068 B /
+`b71bd43a069c`), que sí es estable en cinco industrias.**
+⚠️ **Y la advertencia que sobrevive incluso al normalizador correcto: `JJLi0427` tiene el MISMO tamaño
+de cuerpo que el modal con hash distinto. EL TAMAÑO NUNCA IDENTIFICA UNA LICENCIA, NI NORMALIZADO.
+El hash, sí.**
+
+### Ausencias probadas con las 15 variantes (y por qué importan aquí)
+
+| Repo | Rama verificada | Resultado |
+|---|---|---|
+| `satou-aaaaa/otoshimono-kimari` | `main` | ⛔ **0 de 15 variantes.** El mejor modelo del estatuto del mundo, sin concesión alguna |
+| `Gaku1205/hakata-lost-found-auction` | **`master`** (no existe `main`) | ⛔ **0 de 15** |
+| `upes-open/OSoC-Lost-And-Found-WebApp` | `main` | ⛔ **0 de 15** |
+| `mattwagl/fundbuero` | **`master`** | ⛔ **0 de 15** |
+
+⚠️ **TRAMPA DE RAMA VIVA EN ESTE PLANO, Y ES LA MITAD DE LOS CASOS: `Gaku1205/hakata-lost-found-auction`
+y `mattwagl/fundbuero` tienen `master` y NO `main`; `stfalcon-studio/lost-and-found` tiene `develop` Y
+`master`; `akiba-labs/japan-lost-item` tiene `main` más una rama `cursor/...`; `krll-dev/wieder-da` tiene
+VEINTE ramas (18 de dependabot) además de `main` y `gh-pages`.** Leer la rama de `ls-remote` o del payload
+de búsqueda, nunca suponer `main`. **`gh api repos/{owner}/{repo}` SIGUE FUERA DE ALCANCE (error de
+PERMISSION, no 404)** — confirmado otra vez esta pasada.
+
+### 🆕 Serie de ruido #11 — LA TRANSLITERACIÓN DE LA DIÉRESIS ES OTRO TÉRMINO DE ÍNDICE, Y LA DIRECCIÓN ES IMPREDECIBLE
+
+Experimento controlado, `search/repositories`, primera mano:
+
+| Término | Sin comillas | Con comillas |
+|---|---|---|
+| `Fundbüro` | **7** | 7 |
+| `Fundbuero` | **46** | 46 |
+| `Fundbüros` | **7** | 7 |
+| `Fundbueros` | **3** | 3 |
+| `objets trouvés` | 67 | **19** |
+| `objets trouves` | 77 | **27** |
+
+**Dos conclusiones, y la segunda mata la regla fácil:** (1) **`ü` y `ue` son términos DISTINTOS: 6,6× de
+diferencia en el singular.** La diéresis alemana no es un diacrítico que el índice pliegue, es una
+**SUSTITUCIÓN DE LETRA** que cambia el token; los acentos franceses (`é`/`e`) sí se pliegan en parte
+(67 vs 77, no 7 vs 46). (2) ⚠️ **PERO EN EL PLURAL LA DIRECCIÓN SE INVIERTE (7 vs 3).** ⇒ **No existe
+«la forma ASCII es mayor». Existe «son dos consultas y hay que correr LAS DOS».** Añádase a la enmienda
+de la regla de la pasada 27: *consultar el idioma de la región* son, en alemán, **dos ortografías**.
+⚠️ **Y las comillas NO son inocuas: no hacen nada en términos de una palabra, y recortan un 72 % en
+`objets trouvés`. Todo recuento de esta KB debería decir si fue entrecomillado. Los míos: todos sin
+comillas salvo donde la tabla lo dice.**
+
+### 🆕 Serie de ruido #12 — EL SUELO DE RUIDO CJK ES UN CONJUNTO FIJO DE REPOS, NO UN SOLAPAMIENTO TEMÁTICO. **ESTO ASCIENDE §267 DE OBSERVACIÓN A INSTRUMENTO**
+
+§267 de esta KB (pasada 41) y retail-28b describieron un ruido CJK por «entrada de diccionario».
+**Lo medí en un término SEMÁNTICAMENTE INCONEXO y salieron LOS MISMOS REPOS:**
+
+`失物认领 stars:>=10`, top por estrellas: **`Dujltqzv/Some-Many-Books` 26.960 ★** (lista de libros),
+**`cirosantilli/x86-bare-metal-examples` 5.477 ★**, **`cirosantilli/china-dictatorship` 3.397 ★** y dos
+copias más, `gege-circle/.github` 2.141 ★, `panbinibn/OpenPacketFix_` 222 ★, `zpc1314521/PCL2` 139 ★.
+**retail-28 obtuvo ESTE MISMO conjunto para `能效标识` (etiqueta de eficiencia energética) — un término
+sin ninguna relación con objetos perdidos.** (Y `Some-Many-Books` salió también en mi consulta japonesa
+`遺失物`. Control de frescura: retail-28 lo midió en 26.957 ★ hace unas horas, yo en **26.960** — ambas
+mediciones son de primera mano y el repo está vivo.)
+
+⇒ **NO es que el término esté en una lista de palabras. Es que la tokenización CJK sobre BLOBS DE TEXTO
+MUY GRANDES produce un SUELO DE RUIDO UNIVERSAL: el mismo puñado de repos responde a casi cualquier
+consulta CJK.** 🔴 **ENTREGABLE REUTILIZABLE PARA TODA LA FLOTA — lista de exclusión CJK, restar siempre:**
+`Dujltqzv/Some-Many-Books`, `cirosantilli/x86-bare-metal-examples`, `cirosantilli/china-dictatorship`
+(+ `china-dictatroship-7`, `cihna-dictattorshrip-8`), `gege-circle/.github`, `panbinibn/OpenPacketFix_`,
+`zpc1314521/PCL2`, `fighting41love/funNLP`. **Con esa resta, `失物认领` 107 (21 con ≥10 ★) deja UN solo
+repo del plano: `melodyne/laf-server`, 93 ★, sin licencia, abandonado en 2019.**
+
+### 🆕 Serie de ruido #13 — EL NOMBRE DEL PROVEEDOR DEVUELVE SU EMBUDO DE CONTRATACIÓN
+
+Al censar los proveedores propietarios del plano para ver si alguno publica algo:
+
+- **`troov` 122** → `TestTroov`, `SofianeIchou/troov` («Test Technique»), **`hussrafa/Troov` («For Troov
+  Technical Interview»)**, `arshad3884/ios-app` («troov iOS App»), más `Trooveo` (reproductor de YouTube)
+  y `TrendTroove` (práctica de HTML/CSS). ⇒ **son las PRUEBAS TÉCNICAS que los candidatos publican con el
+  nombre de la empresa.**
+- **`iLost` 152** → `iLostMouse`, `iLostMyDog`, `ilostthegame`, `ILostMyLimbs` (un juego sobre estatuas
+  griegas) y **`open-numbers/ddf--ilo--ilostat`, que es la base de estadísticas laborales de la OIT
+  (`ILOSTAT`)**. ⇒ subcadena de marca + acrónimo ajeno.
+- **`Crowdfind` 41** → `Crowdfinding` (tesis de crowdsourcing), `crowdfinding-aptos` (blockchain).
+- **`NotLost` 0**, **`RepoApp lost` 0**, **`Chargerback` 3** (nada de la empresa).
+
+⇒ **CERO de los proveedores propietarios de este plano tiene presencia open source, y buscar sus nombres
+mide su RECLUTAMIENTO, no su producto.** 🔴 **Antes de contar la «oferta abierta» de un proveedor,
+atribuir: un nombre comercial corto en GitHub devuelve entrevistas, homónimos y acrónimos de terceros.**
 
 ## 2026-12-05 — cuadragesimoprimera pasada (plano del cupo de visitante: los modos 50.º a 53.º de fallo de licencia, y el primero es el más peligroso que esta KB ha encontrado porque PASA la comprobación de «¿tiene LICENSE?»)
 

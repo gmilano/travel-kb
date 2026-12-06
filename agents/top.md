@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -3585,3 +3585,74 @@ BSD-3-Clause control `freeCodeCamp` **1.462 B / `f22b1d4d9fce`**.
   cinco piezas sin licencia — **entre ellas las dos de APAC, que son el 83 % de las estrellas de la
   región en este plano.**
 - **Lo que no existe y hay que construir:** el asignador. **Cero repos.**
+
+## Pasada 42 — el plano del OBJETO PERDIDO en custodia: el deber de quien HALLA y RETIENE una cosa ajena
+
+> **Qué es este plano y qué NO es.** Es el objeto que el pasajero **dejó olvidado** en un andén, una
+> cabina, un vestíbulo, un taxi o una habitación, y que el operador, el aeropuerto o la policía
+> **retiene en custodia sin saber de quién es**: el deber de declararlo, el **plazo de retención**, el
+> **premio al hallador**, el **sumidero de disposición** y el **aviso**. ⛔ **NO es el plano del equipaje
+> mal manejado** (Convenio de Montreal, WorldTracer, `equipaje` 122 / `baggage` 67 en esta KB): allí el
+> transportista perdió una cosa que él tenía y responde por ella. Aquí **nadie es responsable y hay una
+> cosa física con un reloj encima.** ⛔ **Tampoco es `escheat`** (bien financiero intangible, retail).
+>
+> **Nominado cuatro veces (pasadas 40 (d) y (f), 41 (c), y una anterior) y nunca tomado.** Censo previo
+> de la KB: `objetos perdidos` **9**, `lost and found` **5**, y **las 14 apariciones están TODAS dentro de
+> secciones de nominación** — es §271 avisando de sí mismo. Excluidas, el plano era **0**.
+> `lost property` **0**, `found property` **0**, `unclaimed` **0**, `遺失物法` **0**, `報労金` **0**,
+> `978 BGB` **0**, `Fundbüro` **0**, `特例施設占有者` **0**.
+
+### La tabla — SEIS filas reales, y se dice que son seis
+
+**Método:** existencia por **`git ls-remote`** (11/11 candidatos vivos; **5/5 controles negativos
+inventados correctamente MUERTOS**: `sita/worldtracer`, `tfl/lost-property`, `npa-go-jp/ishitsubutsu`,
+`iata/lost-property-standard`, `chargerback/api`). Estrellas, `pushed_at`, `created_at` y rama por
+defecto por **`search/repositories`**. **Licencia leyendo el fichero POR BYTES con `sha256`** (cifras
+**en crudo**, por el modo 54.º); ausencias probadas con **15 variantes** en la rama que `ls-remote`
+devolvió. Ningún badge de GitHub fue usado como fuente.
+
+| Agente / sistema | Repo | Licencia (leída por bytes) | Qué modela del DEBER | ★ | Vivo |
+|---|---|---|---|---|---|
+| **japan-lost-item** | [akiba-labs/japan-lost-item](https://github.com/akiba-labs/japan-lost-item) | ✅ **MIT** (1.066 B / `520f5da03dd2`) | **La única pieza adoptable del plano.** 遺失物法 arts. 4/7/9/17/28/29/34 + 施行令 5–6; categoría **特例施設占有者**; umbral ¥100.000; premio 5–20 %; veredicto tipado; **API sin clave + OpenAPI + MCP** | 0 | **2026-11-26** |
+| **otoshimono-kimari** | [satou-aaaaa/otoshimono-kimari](https://github.com/satou-aaaaa/otoshimono-kimari) | ⛔ **SIN LICENCIA** (0 de 15 variantes en `main`) | ★★★ **El modelo más completo y correcto del estatuto que existe en open source — y es un juego infantil.** Plazos 24 h / 1 semana; premio 5–20 % **a mitades**; caducidad 1 mes; 3 meses / 6 meses / 2 meses; **excepción documental**; **Código Penal 254** | 0 | **2026-11-30** |
+| **hakata-lost-found-auction** | [Gaku1205/hakata-lost-found-auction](https://github.com/Gaku1205/hakata-lost-found-auction) | ⛔ **SIN LICENCIA** (0 de 15 en **`master`**, no existe `main`) | **El lado de la DISPOSICIÓN**, que es el que nadie modela: subasta del objeto no reclamado. React + AWS CDK + Lambda + Cognito + **Bedrock** | 0 | **2026-12-05** |
+| **wieder-da** | [krll-dev/wieder-da](https://github.com/krll-dev/wieder-da) | ✅ **MIT** (1.066 B / `3ff65f8990b5`) | **El único del lado del OPERADOR europeo.** `Fundsachen` + `Verlustmeldungen`, estado «*zur Versteigerung vorbereitet*», página DSGVO con Art. 6(1)(b)(c)(f), 15, 16, 17, 28 — ⚠️ **y `§ 978` / `978 BGB` dan 0 ficheros** | 0 | 2026-06-23 |
+| **Lost-and-Found-Bulletin-Board** | [Samba3c/Lost-and-Found-Bulletin-Board-Management-System](https://github.com/Samba3c/Lost-and-Found-Bulletin-Board-Management-System) | ✅ **Apache-2.0** (11.357 B / `c71d239df917` — **byte-idéntico al control `apache/.github`**) | Tablón de anuncios + gestión (Taiwán), 13 ficheros. Licencia impecable, **plantilla sin tocar** | 0 | 2025-04-03 |
+| **laf-server** | [melodyne/laf-server](https://github.com/melodyne/laf-server) | ⛔ **NONE** (vía API; no leído por bytes) | El más estrellado genuinamente on-plane en chino. Modela `认领打赏` — **reclamo + propina**, que es el premio por otro nombre | **93** | 2019-11-14 ⛔ |
+
+### ⚠️ Lo que NO es un agente de este plano, aunque la búsqueda lo devuelva
+
+**`"lost and found"` da 19.462 repos y el techo es 250 ★.** Atribuí el top 20 uno por uno y **ninguno es
+del lado del deber**: portales de campus (`AvinashAnand02`, `gongsir0630`, `bsxj02`, `arjuncvinod`,
+`upes-open`, `nature924`, `eswarupkumar`, `shobithirunavukarasu`…), mini-programas de WeChat
+(`JJLi0427` 250 ★, `yangxuechen`, `suemor233`), **y homónimos puros: `lorenzovaquero/BUSCA` (¡el paper
+de seguimiento multiobjeto de ECCV 2024 se titula «Lost and Found»!), `hollance/lost-and-found-piano`
+(un plug-in VST), `mikemybytes/awesome-lost-and-found` (una lista de recursos de ingeniería) y
+`Flowtyio/lost-and-found` (un contrato de Flow para tokens no entregables).**
+
+🆕 **ESPECIE DE RUIDO NUEVA Y VALE PARA TODA LA FLOTA — EL ENUNCIADO DE PRÁCTICA ESCOLAR.** No es
+homonimia ni entrada de diccionario (retail-28b): es que **«sistema de objetos perdidos» es uno de los
+enunciados de trabajo práctico más asignados del mundo**, así que el corpus son **decenas de miles de
+reimplementaciones independientes del mismo CRUD.** Firma diagnóstica medida: **recuento enorme con techo
+de estrellas bajísimo** (19.462 repos / 49 con ≥10 ★ / máximo 250) **y la misma app en todos los
+idiomas** — `objetos perdidos` **453** con techo de **3 ★**; `Fundbuero` **46**, donde los 0 ★ son
+`fundbuero1`, `fundbuero2`, `fundbuero123`, `Fundbueroyolo`, `fundbueroki`. 🔴 **Regla: recuento alto +
+techo de estrellas plano + presencia en todos los idiomas = enunciado escolar. No es oferta. Mídase el
+TECHO, no el recuento.**
+⚠️ **Y un sub-mecanismo de deduplicación: de los 16 repos de `Fundsachen`, NUEVE son de `schwarni6`
+(`-V2`…`-V5`, `-Hg-V1`…`-Hg-V4`) y TRES de `kiehnema` — 16 repos, 6 autores.** En recuentos pequeños,
+deduplicar por autor antes de informar.
+
+### ★★★ Lo que estas seis filas dicen a un estudio
+
+- **Para CONSTRUIR:** `akiba-labs/japan-lost-item` (MIT, agentic por construcción: MCP + OpenAPI + API sin
+  clave). **Cubre Japón y sólo Japón.** Es un **motor de REGLAS**, no un registro — y él mismo lo dice.
+- **Para LEER COMO ESPECIFICACIÓN:** `otoshimono-kimari`. Mejor especificación que cualquier producto del
+  mercado, **legalmente inutilizable**. El estudio lo lee, no lo copia.
+- **Para el lado europeo:** `wieder-da` (MIT) es el esqueleto del operador, **y su hueco está medido**:
+  sabe de protección de datos y **no sabe de derecho de hallazgo.**
+- **Lo que NO EXISTE y es el entregable:** el registro del operador con **reloj, sumidero y aviso
+  configurables por jurisdicción**. **Cero repos en las Américas, cero en EMEA fuera de Alemania, cero
+  en APAC fuera de Japón.**
+- ⚠️ **Y el dato comercial que manda sobre todos los demás: las tres piezas del deber se crearon el
+  2026-10-15, el 2026-11-03 y el 2026-11-17. El hueco es real y tiene FECHA DE CADUCIDAD.**

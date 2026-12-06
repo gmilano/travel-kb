@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -2111,6 +2111,38 @@ no hay nada que perder frente a un competidor; la parcela sí.**
 4. **Unidad de facturación de la región: parque × temporada × ciclo de decisión anual**, porque la
    política se decide parque por parque y cambió en 2026.
 
+
+#### Añadido 2026-12-06 (pasada 42) — NORTH AMERICA · el objeto perdido en custodia: ⚠️ LA ÚNICA REGIÓN DONDE EL PLAZO NO LO FIJA NINGUNA NORMA, Y DONDE EL MERCADO YA SE ESTÁ CONSOLIDANDO
+
+**El hecho que ordena la región: aquí el reloj lo fija la TERMINAL, no el Estado.** Medido, fuente
+nombrada: **Pittsburgh (PIT) 30 días** y luego donación a caridad o subasta anual; **Norfolk (ORF)
+60 días** y lo recaudado va al fondo general de la autoridad aeroportuaria. **No encontré ningún estatuto
+estatal ni política TSA que fije plazo, aviso o transferencia de título para objetos perdidos** — y lo
+busqué. Pensilvania canaliza por su programa de bienes excedentes los artículos entregados en el filtro
+TSA y lo no reclamado del lost-and-found aeroportuario. ⇒ **Dos aeropuertos del mismo país con el doble
+de plazo uno que otro, y ninguna norma por encima.**
+
+**Y es la región donde el tier propietario se está consolidando, con fecha:** **Smarte Carte anunció el
+2026-02-09 la ADQUISICIÓN de Lost and Found Software**, el proveedor más citado del segmento (un informe
+de 2024 le atribuía 15 aeropuertos, entre ellos **Dallas-Fort Worth** y **Denver**). **Chargerback**
+atiende **Austin-Bergstrom** y **Alaska Airlines**; **Boomerang** sumó **Savannah/Hilton Head** y
+**Syracuse Hancock** en enero. **Ninguno publica una línea de código** (`NotLost` 0, `Chargerback` 3 y
+nada de la empresa, `chargerback/api` **muerto** como control negativo).
+
+**Oferta abierta de la región: CERO.** No hay un solo repo norteamericano del lado del deber en este
+plano. Lo más cercano es `hordruma/elaws_scraper` (**MIT**, Ontario, Canadá) y **es un RASPADOR**: en
+Norteamérica la legislación no se cita, se raspa — que es exactamente el mecanismo de §272.
+⛔ **Canadá sin medir** (NRCan y aeropuertos): hueco informado, no silencio.
+
+**La oportunidad, y es de arbitraje normativo:** ⚠️ **la ausencia de norma es el argumento de venta, no el
+obstáculo.** Donde el plazo lo fija cada terminal, el operador **no tiene defensa escrita** si un
+pasajero reclama un objeto subastado al día 31. **El entregable es el expediente de disposición
+defendible** (Receta 132): reloj por instalación, sumidero correcto y prueba del aviso. **Y el contexto
+de AI de la región ya paga por esto:** Phocuswright 2026 estima que los agentes podrían reservar
+**15–50 %** de los billetes aéreos en dos años, y la Casa Blanca publicó en **marzo de 2026**
+recomendaciones legislativas para un marco federal de AI — un agente que conteste «¿dónde está mi
+paraguas?» **necesita un plazo citable y aquí no lo hay.**
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -4034,6 +4066,43 @@ ciudades; (2) gestión de aforo con desplazamiento a temporada baja, que es lo q
 pide; (3) la capa de datos de 2024/1028 con efecto mayo 2026; (4) **unidad de facturación: sitio ×
 temporada × expediente de conformidad**, con renovación anual.
 
+
+#### Añadido 2026-12-06 (pasada 42) — EMEA · el objeto perdido en custodia: ★ LA REGIÓN CON LA NORMA MÁS VIEJA Y MÁS CLARA DEL MUNDO, Y SU ÚNICO SISTEMA ABIERTO NO LA CITA NI UNA VEZ
+
+**El hecho que ordena la región: aquí el deber está escrito en el Código Civil desde el siglo XIX y
+NADIE lo ha programado.** Medido, fuente nombrada: **§ 978 BGB** obliga a quien halla algo en los locales
+o vehículos de una autoridad o de una empresa de transporte a **entregarlo sin demora**, y excluye
+expresamente el régimen general de hallazgo (§§ 965–967, 969–977); el premio es **la mitad del usual y
+sólo desde 50 €**, se excluye si el hallador es empleado del operador, y **caduca a los 3 años**
+(§ 978(2)-(3)); la **subasta** vive en el **§ 979**; y la **§ 13 BefBedV** repite el deber de entrega
+inmediata al personal. En el Reino Unido, **TfL** opera bajo la **London Transport Act 1982** y la
+**London Cab Order 1934**: **3 meses** y luego **el objeto pasa a ser propiedad de TfL**, con tasa
+administrativa (reportada entre **£4 y £20**) y **un recargo extra en los objetos de taxi que va al
+conductor como premio**.
+
+★★ **Y aquí está el hallazgo de la región, y es una medición, no una impresión:
+`krll-dev/wieder-da` (MIT, 1.066 B crudo / `3ff65f8990b5`) es el ÚNICO sistema abierto del lado del
+operador europeo — y `§ 978` y `978 BGB` dan CERO ficheros en todo su árbol.** En cambio **sí** trae una
+página DSGVO completa citando **Art. 6(1)(b)(c)(f), 15, 16, 17 y 28** y los «gesetzliche
+Aufbewahrungsfristen». ⇒ **El sistema europeo sabe de protección de datos y no sabe de derecho de
+hallazgo.** Su propio README dice el problema del sector mejor que cualquier analista: *«Die Verwaltung
+von Fundsachen erfolgt bei vielen Verkehrsunternehmen noch mit **Excel-Listen oder handschriftlichen
+Aufzeichnungen**»*. ⚠️ Último push **2026-06-23**: hay que adoptarlo, no esperarlo.
+
+**El resto de la oferta europea es el enunciado escolar de §277:** `Fundbüro` **7** / `Fundbuero` **46**
+(la transliteración es otro término de índice, §279) y los 0 ★ son `fundbuero1`, `fundbuero2`,
+`Fundbueroyolo`; de los 16 repos de `Fundsachen`, **nueve son del mismo autor**. `"objets trouvés"` **19**.
+`Fundsachen Versteigerung` **0**. `tfl/lost-property` **muerto** como control negativo.
+
+**La oportunidad, y es la más nítida de las cuatro regiones:** **cerrar la mitad que falta.** Europa tiene
+el deber de hallazgo codificado y exigible, el RGPD encima del mismo objeto, y **un esqueleto MIT que
+sólo conoce una de las dos mitades**. Es la **Receta 133** y es pequeña. **Contexto regulatorio que lo
+acelera:** las obligaciones de transparencia de AI de la UE **son exigibles desde agosto de 2026** y
+aplican a toda empresa que venda en Europa, con el Reino Unido en una vía más liviana; **Booking
+Holdings, con más del 70 % de cuota OTA en Europa, está designado gatekeeper.** ⚠️ **Y el hueco de
+alcance que se dice: medí Alemania y Reino Unido. Francia, España, Italia y los Países Bajos NO están
+medidos en su norma, sólo en su oferta de GitHub.**
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -5809,6 +5878,50 @@ está creando; (2) `WeLibAppt` se lee como **especificación del perfil de gesto
 abierto— y **no se usa como código**; (3) **regularización de derechos**: 521 ★ de oferta regional sin
 licencia, y pedir un fichero de licencia es el arreglo más barato del plano; (4) **unidad de facturación:
 sitio × temporada × tope diario**, porque el tope es el parámetro que el regulador mueve.
+
+
+#### Añadido 2026-12-06 (pasada 42) — APAC · el objeto perdido en custodia: ★★★ LA ÚNICA REGIÓN DEL MUNDO CON CÓDIGO DEL LADO DEL DEBER, Y LA CAUSA ESTÁ MEDIDA: SU NORMA ES DIRECCIONABLE POR MÁQUINA
+
+**El hecho que ordena la región, y ordena el plano entero: las TRES piezas de software que modelan este
+deber en todo el mundo son japonesas.** `akiba-labs/japan-lost-item` (**MIT**),
+`satou-aaaaa/otoshimono-kimari` (sin licencia) y `Gaku1205/hakata-lost-found-auction` (sin licencia, el
+lado de la **subasta**). Creadas el **2026-11-03**, el **2026-11-17** y el **2026-10-15**: **una ventana
+de 33 días.**
+
+★★★ **Y la causa NO es el registro — es la NORMA.** Japón **no** tiene registro cribable por API (la
+búsqueda policial son consultas web por prefectura; `npa-go-jp/ishitsubutsu` **muerto** como control
+negativo). Lo que tiene es la **法令API v2 de e-Gov**, con **identificador permanente por ley**
+(遺失物法 = `418AC0000000073`) y **cita por artículo, párrafo e inciso** — y **tres servidores MCP ya
+construidos encima** (`kannkyo/e-gov-law-mcp` **MIT**, `shuji-bonji/houki-egov-mcp` **MIT**,
+`groundcobra009/hourei-mcp-server` 49 ★ **sin licencia**) más un archivo histórico vivo
+(`kissge/elaws-history`, push del **2026-12-05**). ⇒ **Es el séptimo término de la ley de la flota
+(§272), y esta región es su prueba.**
+
+**El deber japonés, tal como está codificado en esos repos (leído de su código, no de la ley):** entrega
+en **24 h** si se halló en una instalación y **1 semana** en la vía pública, y el incumplimiento
+**extingue el derecho al premio** (art. 34(3)); **3 meses** de公告 y el objeto pasa al hallador (Civil
+240/241), **6 meses** si es tesoro, **2 meses** para retirarlo (art. 36); **premio 5–20 %** del valor,
+**a mitades con la instalación**, caduco al mes (arts. 28-29); **paraguas y ropa destruibles a las
+2 semanas**; **¥100.000** como umbral de alto valor; y la categoría **特例施設占有者**, que permite a
+**ferrocarriles, autobuses de línea, ferries, aerolíneas regulares y AEROPUERTOS quedarse el objeto** si
+lo declaran en 2 semanas. ⚠️ **Un documento de identidad NUNCA pasa al hallador.**
+
+**El resto de APAC, medido:** **India** tiene deber codificado y en inglés — **Commercial Manual cap.
+XXII** de los ferrocarriles: **7 días** en estación terminal, **48 h** en el resto, luego Lost Property
+Office **6 meses** y **subasta** — y **cero repos** (`lost property office railway india` 0,
+`unclaimed consignment railway` 0). **Singapur** no tiene estatuto único: la apropiación se persigue por
+el Código Penal. ⛔ **CHINA: HUECO INFORMADO. No encontré NINGUNA regla de retención ferroviaria o
+aeroportuaria, ni en inglés ni con consulta CJK**, y la oferta china es el enunciado escolar más el suelo
+de ruido de §278 — restándolo queda **un** repo real, `melodyne/laf-server` (93 ★, sin licencia,
+abandonado en **2019**).
+
+**La oportunidad:** **Japón es el único sitio del mundo donde este plano se puede entregar con cita
+normativa automática desde el primer sprint** — y el adoptable es MIT. **India es el hueco grande de la
+región**: deber escrito, en inglés, con subasta, operador estatal único y cero código. **Contexto de
+adopción que lo sostiene:** Booking.com midió que **64 %** de los viajeros de APAC usa AI para planificar
+o durante el viaje y Expedia que **79 %** de los negocios de viaje de la región ya usa AI; Trip.com
+reportó un crecimiento de **~400 %** interanual en volumen de pedidos asistidos por AI; y Fliggy lanzó
+una *skill* de agente de viaje para incrustar reservas sin integración compleja.
 
 ### LATAM
 
@@ -7736,6 +7849,53 @@ se fije; (4) Galápagos, Torres del Paine, Iguazú: **cupo soberano, cero códig
 (5) **unidad de facturación: sitio × circuito × franja horaria × temporada**, porque así está definido el
 tope en la resolución peruana.
 
+
+#### Añadido 2026-12-06 (pasada 42) — LATAM · el objeto perdido en custodia: ⚠️ LA MAYOR DISPERSIÓN DE PLAZOS DEL MUNDO —6× DENTRO DE UN SOLO PAÍS— Y EL HUECO SE MIDE Y SE DICE
+
+**El hecho que ordena la región: el plazo no sólo lo fija la instalación, sino que VARÍA 6× ENTRE
+TERMINALES DEL MISMO PAÍS.** Medido, fuente nombrada en cada celda (**ninguna es lectura primaria**):
+
+- **Brasil, cuatro aeropuertos y una aerolínea, cinco plazos distintos:** **Confins 30 días** y luego al
+  **Juizado Especial de Pedro Leopoldo** (¡los documentos a **Correios** por 60 días más!);
+  **Guarulhos 60 días** y luego **donación al fondo social municipal**; **Brasília 90 días**;
+  **Viracopos hasta 6 meses**; **Azul 30 días** en el aeropuerto del hallazgo **+ 60 días** en su
+  depósito de Viracopos. **Y la ANAC atribuye los objetos olvidados DENTRO de la aeronave a la compañía,
+  no al aeropuerto** — así que el mismo vuelo tiene dos custodios según el objeto quedara en el asiento
+  o en el vestíbulo.
+- **México (AICM):** **15 días hábiles** según una nota de **octubre de 2026**, que además precisa que
+  Objetos Perdidos sólo resguarda lo hallado en dependencias terrestres y vehículos autorizados; una nota
+  de 2023 decía **15 días naturales** y otra fuente **90 días** antes de la donación. Lo dejado en el
+  avión va al mostrador de la aerolínea.
+- **Perú (Jorge Chávez):** **30 días** y donación según varias notas; **60 días hábiles** y entrega a la
+  **Sociedad de Beneficencia del Callao** según El Comercio.
+
+⚠️ **CONFLICTOS REGISTRADOS Y NO PROMEDIADOS: Perú 30 vs 60 días hábiles; México 15 hábiles vs 15
+naturales vs 90.** ⛔ **Y un hueco informado, no silencio: NO localicé el texto de los arts. 1.233–1.237
+del Código Civil brasileño, así que todo plazo brasileño de esta celda es de prensa y de los propios
+aeropuertos, no de la norma.**
+
+**Oferta abierta de la región: CERO del lado del deber, y el ruido es instructivo.** `"objetos perdidos"`
+**453 repos con un TECHO DE 3 ESTRELLAS** — el top 10 son apps de clase y de ciudad
+(`mmassetti/perdidosbahia` para Bahía Blanca, `fmoorenoo/perdidasLanzarote` «proyecto de clase»,
+`nkmelndz/objetos-perdidos-epis` de una escuela de ingeniería, `eduardodev001-ctrl/app-achei`). ★★
+**Y esto importa como corrección de instrumento: la regla de la pasada 27 —consultar el idioma de la
+región— se corrió y NO produjo un contraejemplo esta vez.** En retail-28 la primera consulta en español
+reveló `Facilo-es/labelfill` y refutó una conclusión inglesa. Aquí el español devolvió **la misma especie
+que el inglés**, con techo más bajo todavía. ⇒ 🔴 **La regla sigue siendo obligatoria, pero lo que
+garantiza es una MEDICIÓN, no un hallazgo. Correrla y no encontrar nada es un resultado que hay que
+escribir — es lo que separa un hueco medido de un hueco supuesto.**
+
+**La oportunidad, y es la de mayor valor por unidad de esfuerzo del plano:** **la dispersión ES el
+producto.** Un grupo aeroportuario brasileño con cuatro terminales a 30/60/90/180 días, dos custodios por
+vuelo y **cuatro sumideros distintos** (juzgado, fondo social municipal, donación, depósito de aerolínea)
+no tiene ningún sistema que modele eso — y el **enum de sumidero de la Receta 132 salió de medir
+precisamente esta región.** **Contexto:** se proyecta que el mercado de AI en turismo de América Latina
+pase de **~93,7 M USD (2024)** a **~372,6 M USD (2029)**, con un CAGR citado del **25,9 %**; un estudio
+patrocinado por Booking.com sitúa a la región **primera del mundo en familiaridad con la AI (89 %)**;
+**Perú** integró un asistente conversacional oficial en Peru.travel vía MINCETUR y PROMPERÚ, y **Rappi**
+está construyendo oferta de viaje regional. ⚠️ **Las cifras de mercado son de un solo informe y
+patrocinadas en parte: úsese la dirección, nunca el punto.**
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -8726,6 +8886,51 @@ funcional de ninguna pieza con ningún régimen; y la medición de oferta en CJK
 baja** después de atribuir el ruido — **si alguien citó «25 repos chinos de reserva» desde este KB, es
 falso: son dos.**
 
+
+### Añadido 2026-12-06 (pasada 42) — posicionamiento que se sigue del plano del objeto perdido en custodia
+
+**La frase de apertura, y es la que cambia la conversación:** *«Su aeropuerto tiene un plazo de retención
+y no está escrito en ninguna norma. Su sistema europeo sabe de RGPD y no sabe de derecho de hallazgo. Y
+las dos obligaciones corren sobre el mismo teléfono al mismo tiempo.»*
+
+**Lo que Globant puede decir con medición propia, no con opinión:**
+
+1. **Que el reloj no se puede codificar duro, con la tabla delante** (§276): estatutario y uniforme en
+   Japón, Alemania, Reino Unido e India; **fijado por la terminal en toda América**, con **6× de
+   dispersión dentro de Brasil** y **cuatro sumideros distintos** medidos (juzgado, fondo social
+   municipal, caridad, beneficencia). **Cualquier propuesta con `retentionDays` fijo está mal construida,
+   y lo podemos demostrar en una diapositiva.**
+2. **Que falta exactamente una mitad, y en qué dirección** (§275): el único sistema abierto del operador
+   europeo (`krll-dev/wieder-da`, MIT) cita **DSGVO Art. 6, 15, 16, 17, 28** y **cero veces el § 978 BGB**;
+   los repos japoneses citan **siete artículos** del estatuto y **cero veces el RGPD**. **Nadie tiene las
+   dos. Ése es el entregable** (Receta 133).
+3. **Que es decisión de COMPRAR O CONSTRUIR, no un hueco** (quinta forma de la taxonomía): **seis
+   proveedores propietarios, clientes aeroportuarios nombrados y una adquisición el 2026-02-09**
+   (Smarte Carte / Lost and Found Software). **Decirlo primero nos da la credibilidad que se pierde
+   cuando el cliente nombra a Boomerang y nosotros no lo habíamos oído.**
+4. **Que en Japón se entrega con cita normativa automática desde el primer sprint** — 法令API v2 con ID
+   permanente, **tres servidores MCP, dos de ellos MIT** — y que **en Norteamérica la ley hay que
+   RASPARLA** (`hordruma/elaws_scraper`). **La misma propuesta tiene coste distinto por región, y sabemos
+   cuál y por qué.**
+5. **Que la capa de AI está resuelta y la jurídica no.** El emparejamiento foto↔texto es
+   `rom1504/clip-retrieval` (**MIT**, 2.802 ★) y es gratis. **Al revés de lo que el cliente asume al
+   entrar, el riesgo del proyecto no es el modelo: es el plazo.**
+
+**La forma del encargo que se sigue de todo lo anterior:**
+- **Fase 1 (semanas, no meses):** inventario del reloj, el sumidero y el aviso **por instalación** del
+  cliente. **Es un entregable de retainer y es el que nadie tiene**, porque exige leer la práctica de cada
+  terminal, no una norma.
+- **Fase 2:** motor de reglas + expediente de disposición sobre `wieder-da` (MIT) y, en APAC, consumiendo
+  `akiba-labs/japan-lost-item` (MIT) con MCP de cita normativa.
+- **Fase 3:** el **esquema de intercambio**, que es lo que convierte el proyecto en producto — hoy **no
+  existe formato alguno** para «una cosa en custodia» y `iata/lost-property-standard` está **muerto**.
+
+⚠️ **Lo que NO debemos prometer, y está medido:** no existe regla publicada que fije el plazo de
+conservación de un dispositivo no reclamado ni la borradura exigible antes de disponer de él.
+**Se vende criterio defendible y documentado, no cumplimiento de una cláusula. Citar un artículo aquí
+sería inventarlo.** ⚠️ **Y no debemos usar `satou-aaaaa/otoshimono-kimari`: es la mejor especificación
+del plano y NO tiene licencia. Se lee, no se copia.**
+
 ## Market size — addendum de la pasada 40 (turismo médico electivo)
 
 **La regla de esta KB se aplica sin excepción: o se dice la medida, o se dice el rango.** Aquí hay que
@@ -8838,3 +9043,61 @@ el coste de operarlo. **Son dos números distintos y se citan separados.**
 | Informe **Linux Foundation / FINOS 2026** sobre AI y open source | **ABIERTO, SÉPTIMA PASADA CONSECUTIVA DE LA FLOTA** | Es el documento más directamente relacionado con el objeto de esta flota. **Alguien debería leerlo.** |
 | Ningún repositorio fue **EJECUTADO** | **DECLARADO** | Todo clonado, listado o leído. **No se afirma conformidad funcional de ninguna pieza.** |
 | Valor del token embebido de `camply` | **OMITIDO A PROPÓSITO** | Es una credencial viva de un tercero. **Verificado su formato (36 caracteres, forma UUID) y NO usado ni publicado.** |
+
+
+## Market size — addendum de la pasada 42 (objeto perdido en custodia)
+
+⚠️ **NO HAY SIZING, Y ES LA 11.ª CONFIRMACIÓN CONSECUTIVA DE LA LEY DE retail 8/10/23.** Busqué y **no
+existe ninguna cifra, estimación de analista ni dato de gasto para software de objetos perdidos**. No es
+que no la encontrara: **es que el gasto se contabiliza como servicios al pasajero y operación de
+terminal**, nunca como una línea de software. **Un plano cuyo software lo venden seis proveedores
+privados a aeropuertos no aparece en ninguna tabla de mercado.**
+
+**Lo que SÍ es sólido es OPERATIVO y REGULATORIO, no de mercado:**
+- **TfL: 3 meses de retención**, luego el objeto pasa a ser propiedad de TfL; tasa administrativa
+  reportada entre **£4 y £20**, con recargo en objetos de taxi que va al conductor. TfL publica **datos
+  de transparencia** de su Lost Property Office (FY2019-2022 y FY2022-23-24) — **el único conjunto de
+  datos público del plano que encontré.**
+- **Alemania: premio a la mitad y sólo desde 50 €**, excluido para empleados del operador, **caduco a los
+  3 años** (§ 978(2)-(3) BGB); subasta por § 979.
+- **Japón: premio 5–20 %** del valor (a mitades con la instalación), **3 meses**, **¥100.000** de umbral
+  de alto valor, **2 semanas** para paraguas y ropa.
+- **India: 7 días / 48 h / 6 meses y subasta** (Commercial Manual cap. XXII).
+- **Sídney: más de 2.300 objetos** en su subasta de 2026, desde **10 AUD**, a beneficio de caridad — la
+  única magnitud física publicada que hallé.
+- **Consolidación con fecha: 2026-02-09**, Smarte Carte adquiere Lost and Found Software (15 aeropuertos
+  atribuidos en un informe de 2024).
+
+**Y tres RATIOS de primera mano, que valen más que cualquier cifra de mercado:**
+- **Oferta del lado del deber : oferta del lado de quien perdió = 6 : 19.462.** Y de esos seis, **dos
+  tienen licencia usable**.
+- **Jurisdicciones con repos del plano : jurisdicciones con deber codificado = 1 : 5** (sólo Japón, de
+  Japón / Alemania / Reino Unido / India / Brasil-México-Perú).
+- **Techo de estrellas del plano = 250**, y ese repo es un mini-programa de WeChat de campus. **El techo
+  del lado del DEBER es 0 estrellas.**
+
+**Contexto de mercado de la industria, para encuadrar (direccional, de informes de proveedor):** se
+proyecta el mercado de AI en turismo de LATAM de **~93,7 M USD (2024)** a **~372,6 M USD (2029)**, CAGR
+**25,9 %**; Phocuswright estima que los agentes podrían reservar **15–50 %** de los billetes aéreos en dos
+años; **64 %** de los viajeros de APAC ya usa AI para planificar y **79 %** de los negocios de viaje de
+la región la usa; startups europeas de AI en viajes levantaron **158 M USD** en los tres primeros
+trimestres de 2026. ⚠️ **Todas de encuestas de proveedor con metodologías distintas: dirección, nunca
+punto.**
+
+### Gap register — pasada 42
+
+| # | Hueco | Estado | Qué lo cerraría |
+|---|---|---|---|
+| 1 | **Ninguna lectura primaria de norma.** 18.ª pasada consecutiva de la flota | ⛔ **No cerrado. Un intento, sin reintento** | Habilitar en la red `laws.e-gov.go.jp`, `gesetze-im-internet.de`, `legislation.gov.uk`, `planalto.gov.br`. **Todo plazo y artículo de esta pasada es fuente nombrada, no lectura** |
+| 2 | **China**: ninguna regla de retención hallada, ni en inglés ni en CJK | ⛔ **Hueco informado** | Fuentes del Ministerio de Transporte / China Railway en chino, con la lista de exclusión de §278 |
+| 3 | **Canadá**: sin medir | ⛔ No medido | NRCan y los cinco aeropuertos mayores |
+| 4 | **Brasil**: arts. 1.233–1.237 del Código Civil no localizados | ⛔ Hueco informado | Lectura en Planalto. Hoy los plazos brasileños son de prensa |
+| 5 | **EMEA fuera de DE/UK**: Francia, España, Italia, Países Bajos sin medir en su NORMA | ⛔ No medido | Sólo medí su oferta en GitHub |
+| 6 | **Perú 30 vs 60 días hábiles; México 15 hábiles vs 15 naturales vs 90** | ⚠️ **Conflicto registrado, NO promediado** | Confirmación con el operador |
+| 7 | **Japón: ¿el hallador recibe el objeto o pasa a la prefectura?** Ehime y el NPA lo dicen distinto | ⚠️ **Conflicto registrado** | Lectura del art. 36 y del art. 37 |
+| 8 | **¿Funciona alguno de estos repos?** | ⛔ **NO VERIFICADO Y SE DICE** | **No ejecuté nada. Leí árboles y ficheros.** Las licencias, los tamaños y los artículos citados son de primera mano; el comportamiento, no |
+| 9 | **`OFA-Sys/Chinese-CLIP` MIT por API, no leído por bytes** | ⚠️ Declarado | Leerlo con el comando de la Receta 134 |
+| 10 | **El informe FINOS/Linux Foundation 2026 sobre AI y open source** | ⛔ **OCHO pasadas diferido en la flota** | **LEERLO O RETIRARLO FORMALMENTE. Llevarlo a una novena es peor que cualquiera de las dos cosas** |
+| 11 | **Apache OFBiz y Dolibarr módulo por módulo** | ⛔ Heredado, nunca abierto en travel | Clonar y leer |
+| 12 | ★★★ **NADIE EN 42 PASADAS DE travel HA PEDIDO UNA RELICENCIA** | ⛔ **Deuda abierta, y esta pasada da el mejor objetivo de la flota** | **`satou-aaaaa/otoshimono-kimari`: la mejor especificación del plano, 19 días de vida, un autor, sin licencia. UN CORREO.** También `Gaku1205/hakata-lost-found-auction` (el único repo de subasta) y `groundcobra009/hourei-mcp-server` (49 ★, el MCP más usado y el único inutilizable) |
+| 13 | **Consulta en alemán**: ejecutada por fin esta pasada (§279) | ✅ **CERRADA** | Era deuda de la pasada 28. `Fundbüro`/`Fundbuero`/`Fundsachen`/`Verlustmeldung` medidos |
