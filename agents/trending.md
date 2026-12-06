@@ -12,6 +12,124 @@ updated: 2026-12-06
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-06 — cuadragesimotercera pasada (plano de la piscina de uso público: 289 repos miran al bañista con una cámara y CERO miran el expediente que obliga al hotel — y el único artefacto que cita la norma por artículo es un widget para dueños de casa)
+
+### ⛔ FRONTERA DECLARADA, PORQUE SIN ELLA ESTE PLANO NO ES NUEVO
+
+La pasada **33** ya hizo la **seguridad edilicia hotelera**: incendio, estructura y **agua/legionela**
+(`legionella` 12 en esta KB, Receta 107, Directiva (UE) 2020/2184). **Este plano NO vuelve allí.** Aquí
+el objeto es **el cuerpo del bañista y el acta que acredita que la piscina puede abrirse**: vallado,
+sumidero anti-atrapamiento, vigilancia, aforo e **inspección**. La química entra **sólo** donde decide
+la conformidad; cuando toca legionela, se atribuye a la 33.
+
+### Lo que se movió en los últimos siete días
+
+- **`alecc08/homepool`** (MIT, 1.064 B / `2d87131be453`) — empujado el **2026-12-04, hace dos días**.
+  Química de piscina autoalojada con integración en Home Assistant. Es la pieza más nueva del plano.
+- **`randhana/Drowning-Detection-`** (MIT) — empujado el **2026-11-08**. Es **el único detector con
+  licencia, con estrellas de dos cifras y vivo** a la vez.
+- **`laboratoryyingong/splashme-home-assistant`** (Apache-2.0, 11.358 B / `c95bae1d1ce0`) — **2026-11-09**.
+- **`wilsto/pool-monitor-card`** (MIT, 130 ★) — **2026-10-17**. El flagship del plano.
+- ⛔ **Y lo que NO se movió: `Nico31415/Drowning-Detector`, el repo más estrellado del plano con 174 ★,
+  no tiene un commit desde 2019-10-01 y NO TIENE LICENCIA** (0 de 15 variantes en `master`; no existe
+  `main`). **Siete años muerto, primer resultado de la búsqueda.**
+
+### ★★★ EL HALLAZGO DE LA SEMANA, Y CASI LO PUBLIQUÉ AL REVÉS: LA VARIABLE NO ES EL DEBER NI EL ACCESO, ES LA **FORMA DE PUBLICACIÓN**, Y LA ELIGE LA MISMA OFICINA POR MATERIA
+
+Medido de primera mano con `search/repositories`:
+
+| Materia | Repos |
+|---|---|
+| **Inspección de RESTAURANTES** (`restaurant inspection`) | **1.056** — y 13 raspadores explícitos |
+| **Inspección de PISCINAS** (`pool inspection data county health`) | **0** |
+
+Mi primera lectura fue «mismo publicador, misma materia regulada, cero código ⇒ a nadie le importa».
+**Fui a comprobar el publicador antes de escribirlo y la comprobación me corrigió.** Lo que hay,
+atribuido:
+
+- **Cuatro de esos raspadores nombran el MISMO condado** — `rwisecar/basic_scraper`,
+  `owy1/basic-scraper`, `ellezv/basic_scraper`, `tpeek/basic-scraper` raspan la inspección sanitaria de
+  **King County**.
+- **King County regula e inspecciona también las piscinas: más de 1.800 piscinas y spas**, el MISMO
+  departamento (Public Health – Seattle & King County, salud ambiental). **El deber existe, el
+  inspector es el mismo, la jurisdicción es la misma.**
+- ⚠️ **Y AQUÍ ESTÁ LA DIFERENCIA, QUE NO ES DE INTERÉS SINO DE FORMATO:** la inspección de
+  restaurantes se publica como **conjunto de datos descargable en `data.kingcounty.gov`** (desde 2006,
+  una fila por infracción, con número de serie de inspección compartido). La inspección de **piscina
+  NO es un conjunto de datos**: una copia **se pide por solicitud de registros públicos** indicando
+  dirección y periodo, y los formularios de piscina se consultan **de uno en uno en un portal con un
+  número de permiso de 7 dígitos**.
+
+⇒ ★★★ **OCTAVO TÉRMINO DE LA LEY DE LA FLOTA, Y CONFIRMA EL QUINTO DE retail-28 DESDE UNA TERCERA
+INDUSTRIA: no basta con que el dato sea PÚBLICO; tiene que ser publicado EN BLOQUE.** retail-28 dijo
+*«una lista publicada no es una lista cribable»* comparando registros de países distintos. **Aquí no
+cambia el país, ni el regulador, ni el inspector, ni la ley de acceso: la MISMA oficina publica una
+materia a granel y la otra de a una, por solicitud.** 🔴 **Regla: medir la GRANULARIDAD DE ENTREGA, no
+la condición de público. Un portal de consulta por identificador es, para efectos de oferta abierta,
+indistinguible de un dato cerrado — y produce exactamente los mismos ceros.**
+
+⚠️ **HIPÓTESIS, NO MEDICIÓN, Y SE MARCA COMO TAL:** por qué la misma oficina elige a granel para el
+restaurante y por solicitud para la piscina. Lo plausible es que la nota del restaurante **es una señal
+de compra** —la gente elige restaurante por la letra del escaparate— y el acta de una piscina no lo es:
+nadie elige hotel por el acta de su piscina. **No lo he verificado y no debe citarse como hecho.** Lo
+que sí es medición es el par 1.056 / 0 y las dos formas de entrega.
+(NOTE) **Y un sub-mecanismo de §277: los cuatro `basic_scraper`/`basic-scraper` son UNA MISMA práctica
+de curso — uno se describe literalmente como «a tutorial to build a script». Deduplicar por enunciado
+antes de contar oferta: 13 raspadores no son 13 equipos.**
+
+### ★★★ Y EL QUE HUMILLA A LA PASADA: IBA A ESCRIBIR QUE NADA CITA LA NORMA, Y LO DESMINTIÓ MI PROPIO GREP
+
+Clonadas **5 repos / 250 ficheros** y rastreadas 15 términos regulatorios. `VGBA` **0 ficheros**,
+`Graeme` **0**, `15288` **0**, `CPSC` **0**, `drain cover` **0**, `entrapment` **0**, `regulation` **0**,
+`statute` **0**, `HSG` **0**. Tenía el cero limpio y la frase escrita.
+**Y entonces `MAHC` dio 34 aciertos en 3 ficheros.**
+
+**`wilsto/pool-monitor-card`, en `src/sensors.ts`, cita el Model Aquatic Health Code POR NÚMERO DE
+SECCIÓN, con URL resoluble:**
+
+- **MAHC 5.7.3.1.1.2.1** — mínimo **1,0 ppm** de cloro libre en recinto **sin** ácido cianúrico ·
+  `https://cmahc.org/mahc_sections/1723`
+- **MAHC 5.7.3.1.1.2.2** — mínimo **2,0 ppm** **con** ácido cianúrico · `.../1724`
+- **MAHC 5.7.3.1.1.2.3** — mínimo **3,0 ppm** en spa · `.../1725`
+
+⇒ ★★★ **EL ÚNICO ARTEFACTO ABIERTO DEL PLANO QUE LEE EL CÓDIGO POR ARTÍCULO ES UNA TARJETA DE INTERFAZ
+DE HOME ASSISTANT PARA EL DUEÑO DE UNA PISCINA PARTICULAR — Y EL CÓDIGO QUE CITA REGULA PISCINAS DE USO
+PÚBLICO, QUE NO SON LA SUYA.** El obligado no tiene nada; el no obligado escribió la lectura del
+estatuto. **Y confirma §272 con el mecanismo a la vista: el MAHC es GRATUITO y direccionable por
+sección; la EN 15288 se VENDE (BSI, ANSI, NSAI, iTeh) y da 0 ficheros en 250.** El código cita la norma
+que puede enlazar.
+
+### ⚠️ Y LA SEGUNDA MITAD DEL MISMO HALLAZGO, QUE ES UNA ADVERTENCIA DIRECTA PARA UN ESTUDIO DE AI
+
+El plano tiene **dos** artefactos relevantes y se reparten así:
+
+| | `pool-monitor-card` (interfaz) | `pool-chemistry-advisor` (**el agente**) |
+|---|---|---|
+| Qué es | tarjeta Lovelace, 153 ficheros | **skill de Claude Code + proyecto + GPT**, 10 ficheros |
+| `MAHC` | **34 aciertos, por sección** | **0** |
+| `VGBA` | 0 | **0** |
+| `DIN` (con frontera de palabra) | **presente, DIN 19643 con fuente** | **0** |
+| Se apoya en | **el código sanitario publicado** | ⚠️ **TFP, una metodología de FORO** (77 aciertos) y `api.poolmathapp.com` |
+
+⇒ ★★★ **EN ESTE PLANO, CUANTO MÁS AGENTIC ES EL ARTEFACTO, MENOS CITA LA LEY.** El widget lee el
+estatuto; el agente lee un foro y una API de consumo propietaria. 🔴 **Para la flota: el nivel agentic
+es precisamente donde desaparece el anclaje normativo. Al auditar una pieza agentic, no preguntar si
+funciona — preguntar QUÉ cita.**
+
+### ✅ LA PIEZA ADOPTABLE, Y LO QUE HAY QUE REPONERLE
+
+`kevinrossen/pool-chemistry-advisor` (**MIT, 1.069 B / `3c303e6d18c5`**, 10 ficheros / 64.259 B) es
+**multi-arnés de fábrica**: `claude-code/SKILL.md`, `claude-project/project-instructions.md`,
+`chatgpt/gpt-instructions.md` y `chatgpt/pool-math-action.yaml`. Se adopta tal cual **y se le repone la
+norma** (Receta 135). ⚠️ **Su `SKILL.md` trae un perfil con marcadores `YOUR_CITY`, `YOUR_VOLUME`: está
+pensado para UNA piscina, no para una cartera de hoteles.**
+
+### Tabla del plano — 7 filas reales, verificadas, y se dice que son siete
+
+Ver `agents/top.md`, pasada 43. **16/16 URLs vivas por `ls-remote`; 5/5 controles negativos muertos;
+12 licencias MIT y 2 Apache leídas POR BYTES con los dos controles positivos acertando en el mismo
+bucle.**
+
 ## 2026-12-06 — cuadragesimosegunda pasada (plano del objeto perdido en custodia: 19.462 repos del lado de quien PERDIÓ, y el único modelo correcto del DEBER es un juego para niños de 0 estrellas y sin licencia)
 
 **Lo nuevo de esta semana en el plano, con fecha y medido de primera mano.** El plano estaba nominado

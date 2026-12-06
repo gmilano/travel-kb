@@ -5588,3 +5588,204 @@ declarar DESIERTO un plano, preguntar si el obligado publicaría en GitHub siqui
 si el artefacto es RIVAL** (§269); **y ahora también: preguntar si la NORMA de esa jurisdicción es
 direccionable por máquina** (§272) **y CONTAR LOS PROVEEDORES antes de llamar hueco a un cero**
 (`verticals/solutions.md`, quinta forma de la taxonomía).
+
+## 283. ★★★ La ley de la flota gana un OCTAVO término, y es el que corrige el quinto de retail-28: no basta con que el dato sea público, tiene que publicarse EN BLOQUE
+
+Experimento natural, medido de primera mano y **casi publicado al revés**. `restaurant inspection`
+**1.056** repos frente a `pool inspection data county health` **0**. Mi primera lectura fue «a nadie le
+importa la piscina». **Comprobé el publicador antes de escribirlo y la comprobación me corrigió:**
+**King County regula e inspecciona más de 1.800 piscinas y spas, con el MISMO departamento** (Public
+Health – Seattle & King County). Mismo deber, mismo inspector, misma jurisdicción, misma ley de acceso.
+
+⚠️ **La diferencia es de FORMA DE ENTREGA:** la inspección de restaurantes es un **conjunto de datos
+descargable** (`data.kingcounty.gov`, desde 2006, una fila por infracción); la de piscinas **se pide
+por solicitud de registros públicos** con dirección y periodo, y los formularios se consultan **de uno
+en uno con un número de permiso de 7 dígitos**.
+
+⇒ **retail-28 dijo «una lista publicada no es una lista cribable» comparando países distintos. Esto lo
+confirma desde una tercera industria y lo endurece: la MISMA oficina publica una materia a granel y la
+otra de a una.** 🔴 **Medir la GRANULARIDAD DE ENTREGA, no la condición de público. Un portal de
+consulta por identificador produce los mismos ceros que un dato cerrado.**
+⚠️ **Hipótesis NO verificada, y se marca:** que la nota del restaurante sea **señal de compra** y el
+acta de la piscina no lo sea. Es plausible y explicaría la elección de la oficina. **No lo medí; no se
+cita como hecho.**
+
+## 284. ★★★ El único artefacto que lee el estatuto por artículo es un widget para dueños de casa — y el que SÍ es un agente perdió la norma
+
+Clonados **5 repos / 250 ficheros**, rastreados 15 términos regulatorios. `VGBA` **0 ficheros**,
+`Graeme` **0**, `15288` **0**, `CPSC` **0**, `drain cover` **0**, `entrapment` **0**, `regulation`
+**0**, `statute` **0**, `HSG` **0**. Tenía el cero y la conclusión escrita. **`MAHC` dio 34 aciertos en
+3 ficheros y me obligó a reescribirla.**
+
+`wilsto/pool-monitor-card` (MIT, 130 ★) cita en `src/sensors.ts` **MAHC 5.7.3.1.1.2.1 / .2 / .3** con
+URL por sección (`cmahc.org/mahc_sections/1723`, `1724`, `1725`) **y** DIN 19643 con la tabla del
+Landesamt. **Es una tarjeta de interfaz de Home Assistant para un particular, y el código que cita
+regula piscinas de USO PÚBLICO, que no son la suya.**
+
+★★★ **Y la segunda mitad, que es la advertencia:** el único artefacto **agentic** del plano,
+`kevinrossen/pool-chemistry-advisor`, da `MAHC` **0**, `VGBA` **0**, `DIN` **0** (con frontera de
+palabra), `public pool` **0**, `commercial` **0**, y **`TFP` 77** — se apoya en una metodología de
+**foro** y en `api.poolmathapp.com`. ⇒ 🔴 **En este plano, cuanto más agentic es el artefacto, menos
+cita la ley. Al auditar una pieza agentic no preguntar si funciona: preguntar QUÉ CITA.**
+
+## 285. ★★★ El mismo producto químico, regímenes opuestos: un defecto global es no conforme en Alemania por un factor de 5 a 10
+
+De primera mano, leído en el código y en las fuentes que él mismo enlaza: **el MAHC publica MÍNIMOS**
+(1,0 ppm sin ácido cianúrico, 2,0 con, 3,0 en spa); **la DIN 19643 publica una BANDA CON TECHO**
+(0,3–0,6 mg/l en vaso, 0,7–1,0 en vaso caliente, tope 1,2). **El defecto del flagship, 3,0 ppm, es «de
+cinco a diez veces el requisito alemán» — lo dice su propio comentario.**
+
+⇒ **Dos consecuencias, y la segunda es la que un equipo no ve:** (a) un agente con un solo juego de
+defectos **infringe en Alemania**; (b) ⚠️ **un motor de reglas escrito sólo contra MÍNIMOS no puede
+expresar un incumplimiento POR EXCESO, así que no puede implementar Alemania en absoluto. Es un cambio
+de TIPO, no de configuración.** (Receta 137.)
+★★ **Y el guardarraíl operativo (Receta 136): el MAHC DUPLICA su mínimo en cuanto hay ácido cianúrico,
+así que el veredicto de cloro es función de DOS sensores. Un agente que ve sólo cloro debe responder
+INDETERMINADO, nunca CUMPLE.**
+
+## 286. ★★ Detección 289 : expediente 0 — toda la oferta del plano mira al bañista con una cámara, y ninguna mira el acta
+
+`drowning detection` **289** repos, con YOLOv5/v7/v8 y estimación de pose. Frente a eso:
+`Virginia Graeme Baker` **0**, `Model Aquatic Health Code` **0**, `pool safety inspection app` **0**,
+`aquatic operator certification` **0**, `pool operator log` **0**, `swimming pool compliance australia`
+**0**, `piscina Colombia normativa` **0**.
+⇒ **El plano tiene oferta madura para el INSTANTE del accidente y cero para el EXPEDIENTE que la ley
+exige antes de abrir.** ⚠️ **Y la capa de detección tiene un sesgo que ningún repo declara: son
+proyectos de curso y competición, sin métrica de FALSO POSITIVO publicada — que para una piscina de
+hotel es el coste dominante, porque cada alarma mueve personal.**
+
+## 287. ★★ La norma que se vende no recluta código: 0 ficheros para la EN 15288, 34 para el MAHC
+
+**Mecanismo a la vista, y confirma §272 (direccionabilidad) con una causa más dura: el precio.** El
+**MAHC es gratuito y direccionable por sección**, con URL estable por artículo. La **EN 15288-1/-2 se
+VENDE** (BSI, ANSI, NSAI, iTeh) y **no puede enlazarse ni en un comentario ni en un prompt**. Resultado
+medido en los mismos 250 ficheros: **`15288` → 0, `MAHC` → 34.**
+⇒ 🔴 **Añadir al tamiz de §272: antes de preguntar si la norma es direccionable por máquina, preguntar
+si es GRATUITA. Una norma de pago es, para el código abierto, inexistente — y eso predice el cero de
+EMEA mejor que cualquier rasgo del mercado europeo.**
+
+## 288. 🆕 Serie de ruido #18 — `DIN` es un sufijo del gerundio inglés, y es una inevitabilidad gramatical, no un accidente
+
+Buscando la norma alemana en el repo del agente: **`DIN` 21 aciertos por subcadena, 0 con frontera de
+palabra.** Atribuidos: `readings` (6), `including` (4), `reading` (2), `providing` (2), `feeding`,
+`embedding`, `building`, `adding`.
+⇒ **Peor que `eprel` dentro de `ePreload` (retail-28b), y por una razón estructural: aquél era una
+colisión camelCase rara; `-ding` es el gerundio de todo verbo inglés terminado en `d`.** 🔴 **Un
+acrónimo de tres letras de un organismo de normalización (DIN, BSI, UNE, AFNOR) es INBUSCABLE en
+`search/code` de GitHub, que no tiene fronteras de palabra. Consultar la norma CON SU NÚMERO:
+`DIN 19643` da 1.**
+
+## 289. 🆕 Serie de ruido #19 — la metáfora de seguridad como nombre de producto, y las DOS palabras de este plano están tomadas
+
+`lifeguard` **903**: nº 1 **`zslayton/lifeguard`, 198 ★, MIT, «an object pool manager in Rust»**; nº 2
+**`meta/Lifeguard`, 159 ★**, analizador estático de Meta. `pool safety` **243**: nº 1
+`Fdhvdu/ThreadPool`, «exception-safety and pure C++17 thread pool».
+⇒ 🔴 **«Socorrista» es la metáfora estándar del software para «lo que te protege de ti mismo», y «pool»
+es término de arte de concurrencia. LAS DOS PALABRAS DEL PLANO SON VOCABULARIO DE INFRAESTRUCTURA, y
+colisionan en el MISMO repo: un gestor de POOL llamado LIFEGUARD.** Un acierto (`Hexcede/chlorine`)
+bromea con ello en su descripción: *«usually found in pool water, not codebases»*.
+⚠️ **Variante del acrónimo partido:** `VGBA` **38**, cero del plano — `pld-linux/VGBA` es un **emulador
+de GameBoy Advance**: «V» + «GBA». El estatuto escrito entero, `Virginia Graeme Baker`, da **0**.
+⇒ **Cuando el vocabulario de un plano es vocabulario de infraestructura, buscar por el ESTATUTO o por
+el PROCESO, nunca por la materia.**
+
+## 290. ★★ Metrología de licencia: el modo 54.º queda RESUELTO — 1.068 B no identifica un texto MIT
+
+**Doce concesiones MIT leídas por bytes en un bucle, con los dos controles positivos acertando**
+(`apache/.github` 11.357 B / `c71d239df917`; `rust-lang/rust` MIT **1.068 B / `b71bd43a069c`**).
+**Recorrido 1.056 → 1.089 = 33 BYTES**, casi cuatro veces los 9 B que retail-28 midió sobre siete.
+
+★★★ **Y el resultado que cierra la anomalía de la pasada 42: TRES ficheros de exactamente 1.068 B con
+TRES hashes distintos — y uno de los tres es el control que esta KB publica como constante**
+(`b71bd43a069c`, `3c88d3e53e9f`, `96379942337b`). ⇒ **El modo 54.º («la constante publicada no se
+reproduce desde su propio control») no era un error de medición: es que NO HAY NADA QUE REPRODUCIR.
+1.068 B es una coincidencia de longitud.** Segundo empate en la misma tabla a **1.069 B** con hashes
+distintos; **sumados a los dos de retail-28, la flota conoce CUATRO textos MIT distintos de 1.069 B.**
+✅ **Apache reproducido dos veces aquí: 11.357 B byte-idéntico al control, y 11.358 B a UN byte.** 🔴
+**Tamaño crudo Apache = etiqueta débil utilizable; tamaño crudo MIT = ruido.**
+
+## 291. ⚠️ Vacío de canal y de fuente primaria — 19.ª pasada consecutiva de la flota, y lo que invalida exactamente
+
+**Gasté un intento y no reintenté**, por práctica establecida. **TODO hecho regulatorio de esta pasada
+es un resultado de búsqueda con fuente nombrada, NO una lectura primaria:** la VGBA y su aplicación por
+la CPSC, la facultad de cierre inmediato, el aviso del Federal Register de 2026-03-16 y el vencimiento
+de la aprobación OMB el 2026-03-31, el proyecto S.3467 y sus 2.500.000 USD anuales FY2026-2030, el
+carácter de GUÍA (no ley) del MAHC 2023 4.ª edición, la EN 15288-1:2018+A1:2024 y su alcance a hoteles,
+la HSG179, la DIN 19643 como «regla técnica generalmente reconocida», el RD 742/2013 y el Decreto
+99/2024 de Madrid, el régimen del registro de Nueva Gales del Sur y sus plazos de 3 y 1 años, la
+Resolución 929 de 2026 de Colombia, el Decreto 209 de Chile, las 1.800 piscinas de King County y sus
+dos formas de publicación, y toda cifra de siniestralidad o de veredicto.
+✅ **TODO HECHO DE REPOSITORIO ES DE PRIMERA MANO**: 16/16 URLs por `ls-remote` con 5 controles
+negativos, ~60 consultas a `search/repositories`, 14 licencias leídas por bytes con `sha256`, 3
+ausencias probadas con 15 variantes, 5 repos clonados y 250 ficheros rastreados.
+⚠️ **Lo que esto invalida: no afirmo el TEXTO de ningún artículo del MAHC por lectura propia. Las
+cifras 1,0/2,0/3,0 ppm y 0,3–0,6 mg/l las leí EN EL CÓDIGO de `pool-monitor-card`, que las cita con
+fuente — es una lectura de segunda mano de buena calidad, pero de segunda mano. Para un entregable,
+abrir `cmahc.org` y la tabla del Landesamt.**
+
+## 292. ⛔ Sin dimensionamiento — 11.ª confirmación consecutiva, pero con un matiz NUEVO que hay que decir
+
+**Ninguna cifra de gasto en software de cumplimiento de piscina.** ⚠️ **Y el matiz, que distingue este
+plano de retail-28: aquí la CATEGORÍA SÍ EXISTE con nombre de analista** — hay un informe titulado
+*«Aquatic Facility Compliance Software Market»* y una lista de proveedores principales. **No obtuve
+ninguna cifra, y la casa que lo publica es un agregador de baja autoridad, así que no se cita.**
+⇒ **Novedad para la flota: una categoría puede estar NOMBRADA por el mercado de informes y seguir sin
+cifra citable. «Existe el informe» no es «existe el dato».**
+**Lo sólido es REGULATORIO o FÍSICO:** más de **1.800** piscinas y spas reguladas sólo en King County;
+**3 años** de vigencia del certificado de conformidad en Nueva Gales del Sur (**1 año** el de no
+conformidad); **2.500.000 USD** anuales propuestos en S.3467; y una media de **376** ahogamientos
+anuales de menores de 15 años en piscina o spa en EE. UU. (2021-2023, CPSC vía fuente secundaria).
+★★ **Y tres ratios de primera mano que valen más que cualquier cifra de mercado: detección : expediente
+= 289 : 0; inspección de restaurante : de piscina = 1.056 : 0; y norma gratuita : norma de pago en 250
+ficheros = 34 : 0.**
+
+## 293. Terreno nominado para la próxima pasada de travel, con sondeo hecho y atribuido
+
+⚠️ **AVISO DE INSTRUMENTO (§174, §177, §186, §197, §206, §218, §248, §253, §262, §271, §282):** esta
+sección **escribe los términos**, así que al re-sondearlos aparecerán aquí. **Excluir esta sección y
+atribuir cada acierto uno por uno.** **Esta pasada es la octava prueba de que el aviso funciona: la
+piscina medía `piscina` 13 / `ahogamiento` 12 / `drowning` 6 / `pool safety` 2, y las 33 apariciones
+estaban TODAS en nominaciones, en una lista de términos o en una fila de hueco declarado.**
+
+- **(a) ★★★ EL REGISTRO OBLIGATORIO DE PISCINA DE NUEVA GALES DEL SUR COMO PLANO PROPIO — aportado por
+  esta pasada y es la más fuerte.** Es lo que el resto del mundo no tiene: **registro obligatorio,
+  certificado con CADUCIDAD (3 años; 1 el de no conformidad), certificadores privados habilitados y un
+  chokepoint real (no se puede ARRENDAR con certificado de no conformidad)**. Censo anclado ANTES de
+  buscar: `swimming pool register` **7**, `pool certifier` **26**, `swimming pool compliance australia`
+  **0**, y en esta KB `pool compliance certificate` **0**. **Es un RELOJ, que es lo que esta flota sabe
+  modelar.**
+- **(b) ★★ LA GARANTÍA DE PAGO — QUINTA NOMINACIÓN.** travel-41 dijo *«a la cuarta nominación eso ya no
+  es una razón»*; travel-42 la renominó y **tampoco la tomó**. ⛔ **TÓMESE O RETÍRESE FORMALMENTE EN LA
+  44. Una sexta nominación sería peor que cualquiera de las dos cosas.** Antes hay que atribuir los
+  `GH:153` de §270.
+- **(c) ★★ EL ESQUEMA DE INTERCAMBIO DEL OBJETO EN CUSTODIA** — heredada de §282(a), **y esta pasada le
+  añade una razón y una advertencia**: encontró el MISMO vacío de esquema en un plano sin relación
+  (`verticals/solutions.md`, pasada 43), lo que la refuerza; **pero también encontró la causa posible —
+  un trámite PRESENCIAL no engendra esquema.** ⚠️ **Antes de tomarla, preguntar si el trámite viaja.**
+- **(d) ★ EL FALSO POSITIVO COMO MÉTRICA DE PRODUCTO EN DETECCIÓN ACUÁTICA**, derivado de §286: 289
+  repos y ninguno publica tasa de falsos positivos. **Pequeño, medible y defendible**, y es asesoría
+  técnica con entregable. Riesgo: requiere datos que el cliente quizá no tenga.
+- **(e) SEGURIDAD DE PISCINA — ⛔ CERRADA POR ESTA PASADA. No reabrir.** Ocho nominaciones y por fin
+  trabajada.
+- **(f) GUÍA DE TURISMO HABILITADO** — la 41 pidió atribuir 13 aciertos, la 42 ordenó **RETIRAR salvo
+  atribución**, y **nadie los atribuyó otra vez.** ⛔ **RETIRADA FORMALMENTE EN ESTA PASADA.**
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** la piscina de uso público (**esta pasada, 43**), el objeto
+  perdido en custodia (42), el cupo de visitante (41), turismo médico (40), traslado del paciente vivo
+  (39), cupo de peregrinación (38), teleférico (37), sustracción internacional de menores (36),
+  traslado de restos (35), propina (34), seguridad edilicia hotelera **incluida legionela** (33), menor
+  no acompañado (32), devolución de impuesto (31), precio total (30), especie protegida (29), animal
+  vivo (28), pasivo de fidelización (27), ruido aeroportuario (26), compensación por disrupción (25),
+  tiempo compartido (24), dato anticipado de carga (23), franja aeroportuaria (22), tributo de
+  pernoctación (21), ancla de confianza (20), crucero (18), custodia de fondos (15), equipaje,
+  accesibilidad, emisiones, comprobante fiscal, seguro.
+- **SATURADOS, no extraer más del nombre:** `medevac`/`aeromedical`, `medical tourism`/`turismo
+  médico`, `recreation.gov`, `lost and found`/`objetos perdidos`/`lost property`, **y nuevo:
+  `lifeguard` / `pool safety` / `pool` en cualquier combinación, y `VGBA`** — son vocabulario de
+  infraestructura y de emuladores (§289). Buscar por estatuto o por proceso.
+
+**Antes de declarar inmaduro un nivel, preguntar cuál de los OCHO portones aplica** (§246); **antes de
+declarar DESIERTO un plano, preguntar si el obligado publicaría en GitHub siquiera** (§258);
+**preguntar si el artefacto es RIVAL** (§269); **si la NORMA es direccionable por máquina** (§272) **y
+ahora también si es GRATUITA** (§287); **CONTAR LOS PROVEEDORES antes de llamar hueco a un cero**
+(travel-42); **preguntar si el TRÁMITE VIAJA** (§43 de verticales); **y medir la GRANULARIDAD DE
+ENTREGA del dato, no su condición de público** (§283).

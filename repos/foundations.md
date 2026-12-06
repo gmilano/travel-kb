@@ -3784,3 +3784,82 @@ es GRATIS; la capa que falta es la REGLA JURÍDICA. Al revés de lo que todo el 
   no existe formato para «un objeto en custodia» que dos operadores puedan intercambiar. **Por eso el
   pasajero que pierde algo en un tren y lo busca en el aeropuerto consulta dos sistemas que no se
   hablan — y por eso el entregable natural es el ESQUEMA, antes que la app.**
+
+## Substrato del plano de la piscina de uso público (43.ª pasada, 2026-12-06)
+
+**Todo lo de esta sección es de primera mano:** 16/16 URLs vivas por `git ls-remote` con 5/5 controles
+negativos muertos; licencias **leídas por bytes** con `sha256` (en crudo, modo 54.º) y dos controles
+positivos acertando; **5 repos clonados, 250 ficheros rastreados** por 15 términos regulatorios.
+
+### Capa 1 — EL NIVEL DE OFERTA REAL, Y NO ES EL DEL OBLIGADO: ES HOME ASSISTANT
+
+★★★ **El hallazgo estructural de la capa: toda la oferta de operación de piscina en abierto está
+construida para el DUEÑO DE UNA PISCINA PARTICULAR, sobre un substrato domótico.** Seis integraciones
+medidas, cinco MIT y una Apache, todas vivas:
+
+| Repo | Licencia (bytes crudos / `sha256`) | Qué aporta | ★ | Empujado |
+|---|---|---|---|---|
+| [wilsto/pool-monitor-card](https://github.com/wilsto/pool-monitor-card) | ✅ **MIT** (1.068 B / `3c88d3e53e9f`) | **El flagship.** 28 presets de sensor; **la única lectura por artículo de MAHC y DIN 19643 del plano**; 153 ficheros / 2.862.704 B | **130** | 2026-10-17 |
+| [joyfulhouse/ha-poolchem](https://github.com/joyfulhouse/ha-poolchem) | ✅ **MIT** (1.089 B / `eaa54d916085`) | Análisis de química **y recomendación de dosificación**. 41 ficheros | 5 | 2026-09-13 |
+| [laboratoryyingong/splashme-home-assistant](https://github.com/laboratoryyingong/splashme-home-assistant) | ✅ **Apache-2.0** (11.358 B / `c95bae1d1ce0`) | Control **local** de química y bomba (controlador SplashMe) | 4 | 2026-11-09 |
+| [svangsgaard/ha-poolcopilot](https://github.com/svangsgaard/ha-poolcopilot) | ✅ **MIT** (1.056 B / `06dcddbb6908`) | Monitorización + control de bombas (Pool Copilot) | 3 | 2026-05-21 |
+| [igorek24/waterguru-home-assistant](https://github.com/igorek24/waterguru-home-assistant) | ✅ **MIT** (1.071 B / `fe8d2075bb32`) | Lectura de sondas WaterGuru (**rama `master`**) | 2 | 2026-08-04 |
+| [alecc08/homepool](https://github.com/alecc08/homepool) | ✅ **MIT** (1.064 B / `2d87131be453`) | Química **autoalojada** con integración HA. **Lo más nuevo del plano** | 6 | **2026-12-04** |
+
+⇒ **Para un estudio: el substrato existe, es permisivo y está vivo — pero su usuario modelado es un
+particular con una piscina, no una cadena con cuatrocientas.** `pool controller home assistant` **61**,
+`chlorine dosing` **30**, `pool water chemistry` **20**, `pool chemistry calculator` **10**. ⚠️ **Nada
+de esto tiene concepto de SITIO, de CARTERA, de TURNO DE PERSONAL ni de ACTA.**
+
+### Capa 2 — LA DETECCIÓN DEL CUERPO, QUE ES LA ÚNICA CAPA MADURA (289 repos)
+
+`drowning detection` **289**. Es visión por computador y está resuelta en lo esencial: YOLOv5/v7/v8,
+estimación de pose, metraje de dron. Las piezas con licencia están en `agents/top.md`.
+⛔ **Pero su artefacto líder es inadoptable:** `Nico31415/Drowning-Detector`, **174 ★, sin licencia,
+muerto desde 2019-10-01**. ⚠️ **Y la capa entera tiene un sesgo de evaluación que nadie declara: son
+proyectos de curso y de competición, con conjuntos de prueba pequeños y sin métrica de FALSO POSITIVO
+publicada.** Para una piscina de hotel el falso positivo es el coste dominante —cada alarma mueve
+personal— y **ninguno de los repos leídos lo reporta.**
+
+### Capa 3 — EL EXPEDIENTE DE CONFORMIDAD: ⛔ VACÍO, Y ES EL ENTREGABLE
+
+Censo de primera mano, con el control positivo al lado para que el cero sea interpretable:
+
+| Consulta | Repos |
+|---|---|
+| `Virginia Graeme Baker` (el estatuto escrito entero) | **0** |
+| `Model Aquatic Health Code` / `MAHC aquatic` | **0** / **0** |
+| `pool safety inspection app` | **0** |
+| `aquatic operator certification` | **0** |
+| `pool operator log` | **0** |
+| `pool inspection data county health` | **0** |
+| `swimming pool compliance australia` | **0** |
+| `piscina Colombia normativa` | **0** |
+| `Schwimmbad Betrieb` / `Badeaufsicht` (alemán) | **0** / **0** |
+| `游泳池 安全监控` (chino) | **0** |
+| `プール 安全` (japonés) | **1** |
+| `piscina normativa` / `piscina socorrista` / `piscina seguranca` | **1** / **1** / **3** |
+| `swimming pool inspection` / `aquatic facility inspection` / `pool compliance certificate` | **1** / **1** / **1** |
+| `swimming pool register` | **7** |
+| `pool certifier` | **26** |
+| `DIN 19643` | **1** |
+| — control positivo, misma oficina, otra materia: `restaurant inspection` | **1.056** |
+
+⇒ ★★★ **El contraste 1.056 / 0 no se explica por el deber ni por el acceso, sino por la FORMA DE
+PUBLICACIÓN** (ver `agents/trending.md`, pasada 43, octavo término).
+
+### Lo que NO existe en el substrato, medido y con control negativo
+
+**Cinco controles negativos inventados, los cinco correctamente MUERTOS por `ls-remote` — y los cinco
+son exactamente lo que debería existir:**
+
+- `cdc/model-aquatic-health-code` ⛔ — **el código sanitario modelo de EE. UU. no tiene repositorio**,
+  aunque sea el único texto del plano que publica sus secciones con URL estable.
+- `nsw-gov/swimming-pool-register` ⛔ — **el registro público de piscinas de Nueva Gales del Sur no
+  tiene repositorio ni API publicada**, aunque sea el registro obligatorio más claro del mundo.
+- `cpsc/vgba-compliance` ⛔ · `poolsafely/drain-cover-registry` ⛔ · `openpool/pool-inspection-schema` ⛔.
+
+⚠️ **Y no hay ningún formato de intercambio del plano: no existe un `GTFS` ni un `EPCIS` para «una
+instalación acuática y su acta».** Es el mismo vacío de forma que la pasada 42 encontró en el objeto
+perdido, en un plano sin relación: **dos planos consecutivos de travel sin esquema. Vale registrarlo
+como patrón del vertical, no como coincidencia.**

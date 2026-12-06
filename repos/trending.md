@@ -11,6 +11,122 @@ updated: 2026-12-06
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-06 — cuadragesimotercera pasada (plano de la piscina: los modos 59.º a 62.º de fallo de licencia, y el 59.º **RESUELVE** el modo 54.º de la pasada anterior — la constante MIT no se reproduce porque **1.068 B NO IDENTIFICA UN TEXTO**: medí un TRIPLE empate con tres hashes distintos)
+
+**Instrumento declarado (modo 54.º):** **todas** las cifras de esta sección son **bytes EN CRUDO** y
+**`sha256` EN CRUDO** del fichero tal como lo entrega `raw.githubusercontent.com`, sin normalizar. **No
+son comparables con la constante filtrada de esta KB.** Dos controles positivos en el MISMO bucle, y
+**los dos acertaron**: `apache/.github` LICENSE = **11.357 B / `c71d239df917`**; `rust-lang/rust`
+LICENSE-MIT = **1.068 B / `b71bd43a069c`**.
+
+### ★★★ Modo 59.º — **1.068 BYTES NO IDENTIFICA UN TEXTO MIT: TRES CONCESIONES INDEPENDIENTES, EL MISMO TAMAÑO EXACTO, TRES HASHES DISTINTOS. Y UNA DE LAS TRES ES EL CONTROL DECLARADO DE ESTA KB**
+
+Doce concesiones MIT leídas por bytes en un bucle:
+
+| Bytes | `sha256` (12) | Repo |
+|---|---|---|
+| **1.056** | `06dcddbb6908` | `svangsgaard/ha-poolcopilot` |
+| 1.061 | `0d2b61eaeb2a` | `esonhjz/H20Saver` |
+| 1.064 | `2d87131be453` | `alecc08/homepool` |
+| **1.068** | `b71bd43a069c` | **`rust-lang/rust` — EL CONTROL** |
+| **1.068** | `3c88d3e53e9f` | `wilsto/pool-monitor-card` |
+| **1.068** | `96379942337b` | `yashpotdar-py/drowning-detection-system` |
+| **1.069** | `8545d4308a38` | `Dhavalnvm/Poseidon-Watch` |
+| **1.069** | `3c303e6d18c5` | `kevinrossen/pool-chemistry-advisor` |
+| 1.071 | `fe8d2075bb32` | `igorek24/waterguru-home-assistant` |
+| 1.078 | `6a5646869bc3` | `randhana/Drowning-Detection-` |
+| 1.086 | `104a13da2c60` | `FrankSalad/spot-the-drowning-child` |
+| **1.089** | `eaa54d916085` | `joyfulhouse/ha-poolchem` |
+
+🔴 **TRES ficheros de 1.068 B con TRES hashes distintos, y el tercero es el control que esta KB publica
+como constante.** La pasada 42 escribió el modo 54.º —*«la constante publicada no se reproduce desde su
+propio control»*— y lo dejó como anomalía incómoda. ⇒ **ESTO LO EXPLICA Y LO CIERRA: no hay nada que
+reproducir. 1.068 B es una COINCIDENCIA DE LONGITUD, no una firma.** El control no está mal medido; es
+que **el tamaño crudo del MIT no es identificador.**
+★★ **Y hay un segundo empate en la misma tabla: 1.069 B dos veces, con hashes distintos entre sí.**
+Sumado a retail-28, que midió otro par a 1.069 B (`a3d3f8233615`, `4b1108741b68`), **la flota conoce
+ahora CUATRO textos MIT distintos de exactamente 1.069 bytes.** El tamaño no discrimina ni a cuatro.
+
+### ⚠️ Modo 60.º — LA DISPERSIÓN DEL MIT ES **33 BYTES** SOBRE 12 CONCESIONES: CASI CUATRO VECES LA DE retail-28, Y EN LA DIRECCIÓN QUE SU MECANISMO PREDICE
+
+**1.056 → 1.089 = 33 B de recorrido.** retail-28 midió **9 B sobre 7** concesiones MIT; media-77 midió
+**±3 B sobre 5** Apache. ⇒ **Confirmado y extendido con la muestra más grande que la flota ha medido:
+el texto variable del MIT es la LÍNEA 1 (el titular del copyright), así que dispersa con la longitud de
+un nombre; el del Apache-2.0 vive en un APÉNDICE que casi nadie toca.** 🔴 **TAMAÑO CRUDO APACHE =
+etiqueta débil UTILIZABLE. TAMAÑO CRUDO MIT = RUIDO. No usar el mismo instrumento con las dos.**
+✅ **Control Apache reproducido por CUARTA vez en la flota y por SEGUNDA en esta pasada:**
+`FranklineMisango/Drowning_Detection` = **11.357 B / `c71d239df917`, byte-idéntico** al control; y
+`laboratoryyingong/splashme-home-assistant` = **11.358 B / `c95bae1d1ce0`** — **UN byte de diferencia,
+hash distinto.** Dos concesiones Apache, 1 B de recorrido, frente a 33 B en doce MIT.
+
+### ⛔ Modo 61.º — EL REPO MÁS ESTRELLADO DEL PLANO NO TIENE LICENCIA, Y LLEVA SIETE AÑOS ASÍ
+
+`Nico31415/Drowning-Detector`: **174 ★**, **0 de 15 variantes** de nombre de fichero en **`master`**
+(no existe `main`), **sin un commit desde 2019-10-01**. No es un olvido reciente que un correo
+arregle: **es un repo abandonado cuyo autor puede no responder nunca.** ⚠️ **Y es el primer resultado
+que cualquiera encuentra al buscar el plano**, así que el modo de fallo real no es jurídico sino de
+selección: **el artefacto más visible del plano es el menos adoptable.** Compañeros del mismo modo:
+`rjsears/Pool_Fill_Control` (26 ★, sin licencia) y `ccpk1/esphome-nidec-neptune-pool-controller`.
+🔴 **Regla: en un plano cuyo repo líder está muerto y sin licencia, el ORDEN DE BÚSQUEDA es una trampa.
+Ordenar por `pushed_at`, no por estrellas, antes de proponer nada.**
+
+### 🆕 Modo 62.º — LA TRAMPA DE RAMA, EN SU FORMA MÁS PURA: UNA ÚNICA RAMA LLAMADA `V3.5`
+
+`rjsears/Pool_Fill_Control` **no tiene `main` ni `master`: su única rama es `V3.5`.** Un sondeo de
+licencia contra `main` o `master` habría devuelto 404 en las 15 variantes y yo habría escrito «sin
+licencia» **por la razón equivocada** (resulta que tampoco la tiene, pero eso es suerte, no método).
+Compañeros medidos en esta pasada: `randhana/Drowning-Detection-` tiene `master` **y** `lightweight`,
+sin `main`; `igorek24/waterguru-home-assistant` y `wilsto/pool-monitor-card` son `master`;
+`Nico31415/Drowning-Detector` es `master`. ⇒ 🔴 **Leer la rama de `ls-remote` SIEMPRE. Una rama con
+número de versión por nombre es la señal de que el repo es anterior al cambio de `master` a `main` y de
+que nadie lo ha tocado desde entonces.**
+
+### Ausencias probadas con las 15 variantes (y en la rama que `ls-remote` devolvió)
+
+| Repo | Rama probada | Resultado |
+|---|---|---|
+| `Nico31415/Drowning-Detector` | `master` | ⛔ **0 de 15** |
+| `rjsears/Pool_Fill_Control` | **`V3.5`** | ⛔ **0 de 15** |
+| `ccpk1/esphome-nidec-neptune-pool-controller` | `main` | ⛔ **0 de 15** |
+
+### 🆕 Serie de ruido #18 — **`DIN` ES UN SUFIJO DEL GERUNDIO INGLÉS, Y ESO NO ES UN ACCIDENTE SINO UNA INEVITABILIDAD GRAMATICAL**
+
+Rastreando `kevinrossen/pool-chemistry-advisor` por `DIN` (la norma alemana DIN 19643): **21 aciertos
+por subcadena, 0 con frontera de palabra.** Atribuidos uno por uno: **`readings` (6), `including` (4),
+`reading` (2), `providing` (2), `feeding`, `embedding`, `building`, `adding`.**
+🔴 **El mecanismo es PEOR que el `eprel` dentro de `ePreload` de retail-28b, y hay que decir por qué:
+aquél era una colisión camelCase rara; `-ding` es una de las secuencias más frecuentes del inglés
+escrito, porque es el gerundio de todo verbo terminado en `d`.** ⇒ **Un acrónimo de tres letras de un
+organismo de normalización (DIN, BSI, AFNOR, UNE) NO PUEDE buscarse nunca sin frontera de palabra, y
+en `search/code` de GitHub —que no tiene fronteras de palabra— es INBUSCABLE: hay que consultar la
+norma CON SU NÚMERO (`DIN 19643`, que da **1**).**
+
+### 🆕 Serie de ruido #19 — **LA METÁFORA DE SEGURIDAD COMO NOMBRE DE PRODUCTO, Y LAS DOS PALABRAS DEL PLANO ESTÁN TOMADAS**
+
+`lifeguard` **903** repos. Top atribuido: **nº 1 `zslayton/lifeguard`, 198 ★, MIT, «an object pool
+manager in Rust»**; **nº 2 `meta/Lifeguard`, 159 ★, el analizador estático de Meta**; nº 3 un
+recuperador de mensajes de Telegram. `pool safety` **243**: nº 1 `Fdhvdu/ThreadPool`, «exception-safety
+and pure C++17 thread pool».
+🔴 **Mecanismo: en software, «socorrista» es la metáfora estándar de «lo que te protege de ti mismo», y
+«pool» es un término de arte de concurrencia. LAS DOS PALABRAS DEL VOCABULARIO DE ESTE PLANO SON
+VOCABULARIO DEL SOFTWARE, y colisionan en el MISMO repo: un gestor de POOL llamado LIFEGUARD.** Un
+acierto (`Hexcede/chlorine`) **bromea con la colisión en su propia descripción**: *«usually found in
+pool water, not codebases»*. ⇒ **Cuando el vocabulario de un plano es vocabulario de infraestructura,
+el recuento no significa nada: hay que buscar por el ESTATUTO (`Virginia Graeme Baker` → 0) o por el
+proceso, nunca por la materia.**
+⚠️ **Y una variante del acrónimo partido:** `VGBA` **38**, cero del plano — `pld-linux/VGBA` es un
+**emulador de GameBoy Advance**: el acrónimo se parte en **«V» + «GBA»**. Distinto de retail-28b
+(subcadena accidental): aquí el acrónimo contiene otro acrónimo más famoso.
+
+### Series por tipo, acumuladas
+
+retail 23 (`tenan`), enterprise 35 (`egress`), enterprise 36 (`GloBE`), media 72 (`EAD`/`AtoM`),
+media 73 (documento legal largo), media 74 (`DSA`), media 75 (`SLAPP`), media 76 (`UPEPA`),
+media 77 (`jornaleiro`), retail 28a (`eprel` en `ePreload`), retail 28b (`能效标识`, entrada de
+diccionario), travel 42 (#14 enunciado escolar, #15 suelo CJK, #16 diéresis, #17 embudo de
+contratación), **travel 43 (#18 `DIN` en `readings` — inevitabilidad gramatical; #19 la metáfora de
+seguridad como marca, con las DOS palabras del plano tomadas)**.
+
 ## 2026-12-06 — cuadragesimosegunda pasada (plano del objeto perdido: los modos 54.º a 58.º de fallo de licencia, y el 54.º es el más incómodo que esta KB ha publicado porque **la constante MIT de esta KB NO SE REPRODUCE DESDE SU PROPIO CONTROL**)
 
 **Trece ficheros de licencia leídos POR BYTES con `sha256`, en crudo Y filtrados, con los tres controles

@@ -2143,6 +2143,55 @@ de AI de la región ya paga por esto:** Phocuswright 2026 estima que los agentes
 recomendaciones legislativas para un marco federal de AI — un agente que conteste «¿dónde está mi
 paraguas?» **necesita un plazo citable y aquí no lo hay.**
 
+
+#### Añadido 2026-12-06 (pasada 43) — North America · la piscina de uso público: ★★★ LA ÚNICA REGIÓN CON UN ESTATUTO FEDERAL Y FACULTAD DE CIERRE INMEDIATO, Y SU CÓDIGO MODELO ES EL ÚNICO DEL MUNDO QUE EL OPEN SOURCE CITA
+
+**Lo que hay (fuente nombrada, no lectura primaria — ver §291):** la **Virginia Graeme Baker Pool and
+Spa Safety Act** es la norma federal del plano; la **CPSC** la aplica e **inspecciona piscinas y spas
+de uso público «directamente o mediante empleados contratados por los Estados»**, y ⚠️ **la CPSC y los
+fiscales generales estatales pueden ordenar el CIERRE INMEDIATO hasta que se logre la conformidad** —
+el chokepoint más duro que esta KB ha medido en travel, porque **no es una multa: es la instalación
+apagada en temporada alta**. El alcance cubre la piscina de hotel (sirve a más de un hogar). Vivo en
+2026: un aviso del **Federal Register del 2026-03-16** sobre el formulario de verificación de
+conformidad de la VGBA, con **vencimiento de la aprobación OMB el 2026-03-31** (⚠️ **no confirmé la
+renovación**), y el proyecto de ley del Senado **S.3467**, que reautorizaría la ley con **2.500.000 USD
+anuales para los ejercicios 2026-2030** (⚠️ **estado desconocido**).
+
+⚠️ **Y el matiz que decide la arquitectura: el Model Aquatic Health Code es GUÍA, NO LEY.** Es el CDC
+quien lo publica (2023, 4.ª edición) y son los Estados los que deciden adoptarlo, en parte o del todo.
+⇒ **Un producto no puede prometer «cumple el MAHC» como si fuera conformidad legal. El MAHC es el
+denominador común técnico; la ley aplicable es estatal o del condado.**
+
+★★★ **LA OPORTUNIDAD, Y ES LA MEJOR DE LAS CUATRO REGIONES, por una razón medida:** el MAHC es
+**gratuito y direccionable por sección** (`cmahc.org/mahc_sections/1723`, `1724`, `1725`), y es **el
+único régimen del mundo que un repositorio abierto cita por artículo** — `wilsto/pool-monitor-card` lo
+hace, y `15288` da 0 ficheros en 250 (§287). **La norma de esta región ya está en una forma que un
+agente puede consumir. Eso no hay que construirlo.**
+
+⛔ **Y el hueco, con el publicador comprobado:** `Virginia Graeme Baker` **0 repos**,
+`Model Aquatic Health Code` **0**, `pool inspection data county health` **0**,
+`aquatic operator certification` **0**. **King County regula más de 1.800 piscinas y spas y publica la
+inspección de RESTAURANTES como conjunto de datos descargable, mientras la de piscina se pide por
+solicitud de registros públicos y se consulta de a una con un número de permiso de 7 dígitos**
+(§283). ⇒ **El dato existe, es público y NO es cribable. 1.056 repos frente a 0.**
+
+⚠️ **Y la capa propietaria está ocupada por los DOS lados:** **Inspect2go vende al departamento de
+salud versiones del propio CDC-MAHC**, y **GovOwl** vende al inspector municipal una herramienta que
+funciona **sin conexión**; del lado del operador están HydroApps (Counsilman-Hunsaker), DigiQuatics,
+Aqua Mage, Pool Shark H2O. ⇒ **No vender «software de inspección»: está vendido a ambas partes. Vender
+la PARAMETRIZACIÓN POR JURISDICCIÓN, que es lo que esos proveedores explícitamente NO garantizan** (sus
+propias advertencias dicen que el operador sigue siendo responsable y que el software no establece los
+requisitos locales).
+
+**Siniestralidad, como argumento de apertura y con la cautela puesta:** una media de **376**
+ahogamientos anuales en piscina o spa de menores de 15 años en EE. UU. (2021-2023, CPSC vía fuente
+secundaria); la CPSC publica un informe anual de sumersión (edición 2026 existe, **no leída**). Y dos
+casos con cifra: un **veredicto de jurado federal de 7.500.000 USD** en Alabama por el ahogamiento de
+un joven de 18 años, con alegación de **no haber dos socorristas de servicio**, y un acuerdo en un
+hotel de Myrtle Beach por una niña de 4 años, con alegación de **no haber cámaras ni personal en la
+piscina**. ⚠️ **Ambos de fuente secundaria.** ⇒ **El comprador de este plano es el DIRECTOR DE RIESGOS
+o la aseguradora, no el jefe de mantenimiento.**
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -4103,6 +4152,45 @@ Holdings, con más del 70 % de cuota OTA en Europa, está designado gatekeeper.*
 alcance que se dice: medí Alemania y Reino Unido. Francia, España, Italia y los Países Bajos NO están
 medidos en su norma, sólo en su oferta de GitHub.**
 
+
+#### Añadido 2026-12-06 (pasada 43) — EMEA · la piscina de uso público: ⛔ LA REGIÓN CON LA NORMA MÁS DETALLADA Y CERO CÓDIGO, Y LA CAUSA ESTÁ MEDIDA Y NO ES CULTURAL: LA NORMA SE VENDE
+
+**Lo que hay (fuente nombrada, no lectura primaria):** la **EN 15288** en dos partes —**-1 (diseño)**,
+cuya versión vigente es **EN 15288-1:2018+A1:2024**, y **-2 (operación)**— y su alcance **incluye
+expresamente la piscina de hotel y de casa de huéspedes**. Encima van las normas nacionales: **Reino
+Unido, HSG179** de la HSE; **Alemania, DIN 19643**, a la que la ley remite como **«regla técnica
+generalmente reconocida»** para el agua de piscina; **España, RD 742/2013** más desarrollo autonómico
+—**Madrid, Decreto 99/2024, que deroga el 80/1998**, y **Baleares**, donde la piscina de hotel es
+servicio complementario y se cita **un socorrista cada 20 m**.
+
+★★★ **LA CAUSA DEL CERO, Y ES EL HALLAZGO REGIONAL DE LA PASADA: la norma europea de este plano NO SE
+PUEDE ENLAZAR.** La EN 15288-1/-2 **se vende** (BSI, ANSI, NSAI, iTeh). Medido en los mismos 250
+ficheros clonados: **`15288` → 0 ficheros; `MAHC` → 34.** ⇒ 🔴 **No es que a Europa le interese menos:
+es que una norma de pago es, para el código abierto, inexistente — no cabe en un comentario, en un
+`README` ni en un prompt.** (§287.) **Corolario comercial: en EMEA, la licencia de la norma es una
+PARTIDA DEL PRESUPUESTO, y un lead-time, no un detalle.**
+
+⚠️ **Y la asimetría de FORMA que rompe los motores de reglas, que es lo que de verdad hay que presupuestar:
+el MAHC publica MÍNIMOS; la DIN 19643 publica una BANDA CON TECHO** (0,3–0,6 mg/l en vaso; 0,7–1,0 en
+vaso caliente; **tope 1,2**). **Un motor escrito contra mínimos no puede expresar un incumplimiento POR
+EXCESO y por tanto no puede implementar Alemania en absoluto: es un cambio de TIPO, no de
+configuración.** ★★★ **Y el número que lo vuelve facturable: el valor por defecto del artefacto más
+usado del plano (3,0 ppm) es «de cinco a diez veces el requisito alemán», según su propio comentario.
+Un agente con un solo juego de defectos INFRINGE en Alemania.** (Recetas 136 y 137.)
+
+⛔ **El hueco, medido en la lengua de la región — y la consulta alemana se ejecutó, no se heredó:**
+`Schwimmbad Betrieb` **0**, `Badeaufsicht` **0**, `DIN 19643` **1**, `EN 15288` **0 en esta KB**,
+`piscina normativa` **1**, `piscina socorrista` **1**. ⇒ **Ni Alemania, ni España, ni el Reino Unido
+tienen una sola pieza abierta del expediente.** ✅ **La única pieza europea útil del plano es la mitad
+alemana de `wilsto/pool-monitor-card`** (su autor cargó DIN 19643 con la tabla del Landesamt) — **y es
+una tarjeta de interfaz, no un registro.**
+
+**La oportunidad, dicha con precisión:** el entregable de EMEA **no** es un producto de inspección —es
+**el traductor entre regímenes de forma distinta** (mínimo contra banda), que es exactamente lo que no
+existe y lo que ningún proveedor vende. Se construye una vez y se vende en cada país, porque **el
+chokepoint europeo es la habilitación sanitaria autonómica, que cambia de comunidad en comunidad**
+(Madrid acaba de reescribir la suya en 2024).
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -5922,6 +6010,49 @@ adopción que lo sostiene:** Booking.com midió que **64 %** de los viajeros de 
 o durante el viaje y Expedia que **79 %** de los negocios de viaje de la región ya usa AI; Trip.com
 reportó un crecimiento de **~400 %** interanual en volumen de pedidos asistidos por AI; y Fliggy lanzó
 una *skill* de agente de viaje para incrustar reservas sin integración compleja.
+
+
+#### Añadido 2026-12-06 (pasada 43) — APAC · la piscina de uso público: ★★★ LA ÚNICA REGIÓN DEL MUNDO CON REGISTRO OBLIGATORIO Y CERTIFICADO CON CADUCIDAD — UN RELOJ, QUE ES LO QUE ESTA FLOTA SABE MODELAR, Y SIGUE SIN UNA LÍNEA DE CÓDIGO
+
+**Lo que hay (fuente nombrada, no lectura primaria):** **Nueva Gales del Sur (Australia) opera el
+Swimming Pool Register, un registro PÚBLICO y CONSULTABLE**, y su régimen es el más nítido del plano:
+
+| Pieza | Qué dice |
+|---|---|
+| **Registro** | obligatorio, **y es previo**: la piscina debe estar registrada **antes** de que pueda emitirse cualquier certificado |
+| **Certificado de conformidad** | **vigencia de 3 AÑOS** |
+| **Certificado de NO conformidad** | **vigencia de 1 AÑO**, o hasta que se emita uno de conformidad |
+| **Quién inspecciona** | el **municipio** o un **certificador privado habilitado** |
+| ⚠️ **El chokepoint** | se exige para **VENDER y para ARRENDAR** — y **con un certificado de no conformidad NO se puede arrendar** |
+| **Barrera** | **AS 1926.1** |
+
+★★★ **POR QUÉ ESTO ES LA MEJOR OPORTUNIDAD DEL PLANO EN TODA LA KB: es un RELOJ, no una química.**
+Registro previo + caducidad de 3 años + caducidad de 1 año + un acto prohibido mientras el reloj esté
+en rojo. ⚠️ **Y el arrendamiento es precisamente el acto del alojamiento turístico**: una propiedad con
+piscina que se alquila a visitantes **está exactamente en el chokepoint**. **La flota lleva pasadas
+modelando relojes de retención, de caducidad y de plazo; este es el mismo objeto.**
+
+⛔ **Y el cero, que es el más desconcertante de la pasada:** `swimming pool compliance australia`
+**0 repos**; `swimming pool register` **7** (ninguno es el de NSW); `pool certifier` **26**; y el
+control negativo inventado **`nsw-gov/swimming-pool-register` está MUERTO** — **el registro
+obligatorio más claro del mundo no tiene repositorio ni API publicada.** ⇒ **Hay registro, hay
+caducidad, hay chokepoint, hay certificadores privados que son un mercado, y no hay una línea de
+código abierto.** ⚠️ **Antes de llamarlo hueco de mercado, aplicar §283: no he comprobado si el
+registro de NSW entrega EN BLOQUE o sólo de a una consulta. Si es lo segundo, el cero está explicado y
+el entregable es del lado del certificador, no del consultante. ES LA PRIMERA COMPROBACIÓN DE LA
+PASADA 44.**
+
+**El resto de la región, medido y declarado como hueco informado:** `プール 安全` **1** (japonés),
+`游泳池 安全监控` **0** (chino). ⚠️ **No encontré régimen de piscina de uso público para Japón, China,
+India, Singapur ni Nueva Zelanda, ni en inglés ni en lengua propia. NO afirmo que no exista: afirmo que
+este sondeo no lo encontró, y que la región está medida sólo en Australia.** Es un hueco de
+investigación, no un hallazgo.
+
+**Contexto de adopción de AI en la región, que es el que paga la conversación:** 79 % de las empresas
+de viaje de APAC ya usan AI y 97 % prevé usarla; 64 % de los viajeros usa AI al planificar o durante el
+viaje; y **35 % declara que los sistemas heredados frenan la adopción** — que es exactamente la
+situación de una cadena hotelera con piscinas en varios estados australianos y una carpeta por
+instalación.
 
 ### LATAM
 
@@ -7896,6 +8027,50 @@ patrocinado por Booking.com sitúa a la región **primera del mundo en familiari
 está construyendo oferta de viaje regional. ⚠️ **Las cifras de mercado son de un solo informe y
 patrocinadas en parte: úsese la dirección, nunca el punto.**
 
+
+#### Añadido 2026-12-06 (pasada 43) — LATAM · la piscina de uso público: ⚠️ LA NORMA ACABA DE REESCRIBIRSE EN COLOMBIA (2026) Y EL VACÍO DE CÓDIGO ES TOTAL — MÁS UN CONFLICTO DE FUENTES QUE SE REGISTRA SIN PROMEDIAR
+
+**Lo que hay (fuente nombrada, no lectura primaria):**
+
+- **Colombia — ★★★ el disparador está VIVO:** la **Resolución 929 de 2026** del Ministerio de Salud y
+  Protección Social adopta **criterios técnicos y de seguridad para piscinas**, con disposiciones de
+  socorrismo. ⚠️ **Es de ESTE AÑO**, y uno de los documentos que encontré sobre la materia **seguía
+  siendo borrador**, así que hay que leer el texto final antes de prometer nada. **Una norma recién
+  publicada es el mejor momento comercial de un plano: todo operador del país tiene que reacreditarse.**
+- **Chile — ⚠️ CONFLICTO DE FUENTES, REGISTRADO COMO CONFLICTO Y NO PROMEDIADO:** el **Decreto 209**
+  del Ministerio de Salud es la norma base de piscinas de uso público y de uso restringido. **Una
+  fuente dice que hoteles, moteles y establecimientos similares, en piscinas de uso restringido, pueden
+  estar EXENTOS de personal de vigilancia y rescate; otra dice que se exige socorrista certificado
+  durante todo el horario de funcionamiento, incluso en muchas de uso restringido.** ⛔ **NO SE CITA
+  NINGUNA DE LAS DOS DESDE ESTA KB. Hay que leer el decreto.** ⇒ **Y el punto comercial no se pierde
+  con el conflicto, sino que nace de él: la clasificación «uso público / uso restringido» es el
+  parámetro que decide el coste de personal de un hotel chileno, y está en disputa entre dos fuentes
+  secundarias. Eso ES el trabajo de parametrización.**
+- **Y el resto de la región, declarado como hueco de investigación:** ⚠️ **no encontré régimen de
+  piscina de uso público para Brasil, México ni Argentina** —ni por ANVISA, ni por COFEPRIS o las
+  autoridades sanitarias estatales, ni por los ministerios provinciales—. **No afirmo que no exista:
+  afirmo que este sondeo no lo encontró.** Es el mismo hueco informado que la pasada declaró en APAC
+  fuera de Australia.
+
+⛔ **El cero de oferta, medido en las dos lenguas de la región:** `piscina Colombia normativa` **0**,
+`piscina normativa` **1**, `piscina socorrista` **1**, `piscina seguranca` **3** (portugués),
+`Resolucion 929 piscinas` **1**. ⇒ **Nada del expediente, en ninguna de las dos lenguas.**
+
+⚠️ **Y la advertencia que esta región se ha ganado en la flota: NO escribir una sección LATAM-sólo ni
+tratar el vacío como oportunidad automática.** Aquí el vacío de código coexiste con **vacío de
+investigación propia**: tengo una norma nueva (Colombia), un conflicto sin resolver (Chile) y tres
+países sin medir. **La honestidad es el entregable: un estudio que llega a una cadena hotelera
+regional diciendo «su parámetro de socorrista en Chile está en disputa entre dos lecturas y la norma
+colombiana se reescribió este año» vale más que cualquier cifra de mercado.**
+
+**Contexto de adopción, que sí está medido por terceros:** LATAM **lidera el mundo en familiaridad con
+AI** (89 % declara conocerla y saber cómo funciona), el mercado regional de AI en turismo se proyecta
+de **93,7 millones USD (2024) a 372,6 millones (2029)** —⚠️ **una sola casa, úsese la dirección, nunca
+el punto**— y hay precedente de **sector público** construyendo asistentes de viaje (MINCETUR y
+PROMPERÚ en `peru.travel`, y una app estatal chilena con asistente). ⇒ **El canal público existe en la
+región y es el que regula las piscinas: la venta puede entrar por la autoridad sanitaria, no sólo por
+el hotel.**
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -8931,6 +9106,41 @@ conservación de un dispositivo no reclamado ni la borradura exigible antes de d
 sería inventarlo.** ⚠️ **Y no debemos usar `satou-aaaaa/otoshimono-kimari`: es la mejor especificación
 del plano y NO tiene licencia. Se lee, no se copia.**
 
+
+### Añadido 2026-12-06 (pasada 43) — posicionamiento que se sigue del plano de la piscina de uso público
+
+**La frase de apertura, y sale de una medición, no de una opinión:** *«Su piscina es la única
+instalación del hotel que una autoridad puede APAGAR el mismo día, y el expediente que lo evita es el
+único del vertical que no tiene software abierto en ninguna de las cuatro regiones.»*
+
+- **A quién se le vende:** ⚠️ **al director de RIESGOS o a la aseguradora, no al jefe de
+  mantenimiento.** Las cifras que mueven la conversación son un **veredicto de 7.500.000 USD** por no
+  tener dos socorristas y la **facultad de cierre inmediato** de la CPSC — no el coste del cloro.
+- **Qué NO vender:** ⛔ **«software de inspección de piscinas». Está vendido a AMBAS partes del
+  trámite**: Inspect2go y GovOwl al regulador (y el primero **vende versiones del propio CDC-MAHC**),
+  y una decena de proveedores al operador. Entrar por ahí es competir con doce productos maduros.
+- ★★★ **Qué SÍ vender, y es el hueco exacto que esos doce declaran no cubrir: LA PARAMETRIZACIÓN POR
+  JURISDICCIÓN.** Los propios proveedores advierten que **el operador sigue siendo responsable de su
+  jurisdicción** y que su software **no establece los requisitos locales ni garantiza que la
+  inspección lo acepte.** **Ese descargo de responsabilidad es la especificación del entregable.**
+- **Por qué Globant puede hacerlo y un proveedor de piscinas no:** el trabajo **no es de piscinas, es
+  de motores de reglas multijurisdicción con procedencia por cifra** — lo mismo que esta KB ha hecho
+  en los planos de retención, caducidad y plazo. **Y el primer cliente natural es una cadena con
+  instalaciones en varias jurisdicciones**, que es precisamente quien no puede usar ninguna de las seis
+  integraciones domóticas existentes (modelan **una** piscina de **un** dueño).
+- **Por dónde entrar en cada región, en una línea cada una:** **North America**, el MAHC ya está en
+  forma consumible por un agente (gratuito, direccionable por sección) — se construye encima, no se
+  transcribe. **EMEA**, el entregable es **el traductor entre régimen de MÍNIMO y régimen de BANDA CON
+  TECHO**, y la licencia de la EN 15288 es una partida del presupuesto. **APAC**, modelar **el reloj de
+  Nueva Gales del Sur** (registro previo, 3 años, 1 año, prohibición de arrendar). **LATAM**, entrar
+  por la **reacreditación** que abre la Resolución 929 de 2026 de Colombia, y por la **clasificación
+  «uso público / uso restringido»** chilena, que decide el coste de personal y está en disputa.
+- ⚠️ **Y el guardarraíl que hay que poner en la propuesta, porque es el que un competidor no pondrá:**
+  **un agente que juzga una lectura de cloro sin conocer el ácido cianúrico se equivoca** —el MAHC
+  duplica su mínimo cuando hay cianúrico— **y un agente con un solo juego de valores por defecto
+  infringe en Alemania por un factor de 5 a 10.** Decirlo en la primera reunión demuestra el plano
+  mejor que cualquier demo.
+
 ## Market size — addendum de la pasada 40 (turismo médico electivo)
 
 **La regla de esta KB se aplica sin excepción: o se dice la medida, o se dice el rango.** Aquí hay que
@@ -9101,3 +9311,49 @@ punto.**
 | 11 | **Apache OFBiz y Dolibarr módulo por módulo** | ⛔ Heredado, nunca abierto en travel | Clonar y leer |
 | 12 | ★★★ **NADIE EN 42 PASADAS DE travel HA PEDIDO UNA RELICENCIA** | ⛔ **Deuda abierta, y esta pasada da el mejor objetivo de la flota** | **`satou-aaaaa/otoshimono-kimari`: la mejor especificación del plano, 19 días de vida, un autor, sin licencia. UN CORREO.** También `Gaku1205/hakata-lost-found-auction` (el único repo de subasta) y `groundcobra009/hourei-mcp-server` (49 ★, el MCP más usado y el único inutilizable) |
 | 13 | **Consulta en alemán**: ejecutada por fin esta pasada (§279) | ✅ **CERRADA** | Era deuda de la pasada 28. `Fundbüro`/`Fundbuero`/`Fundsachen`/`Verlustmeldung` medidos |
+
+## Market size — addendum de la pasada 43 (piscina de uso público)
+
+⛔ **SIN DIMENSIONAMIENTO — 11.ª confirmación consecutiva de travel 8/10/23, pero con un matiz NUEVO que
+hay que decir.** No obtuve ninguna cifra de gasto en software de cumplimiento de piscina.
+⚠️ **El matiz, y distingue este plano de retail-28: aquí la CATEGORÍA EXISTE con nombre de analista** —
+hay un informe titulado *«Aquatic Facility Compliance Software Market»* y una lista de proveedores
+principales (Pool Safe Inc., Aquatic Informatics, HydroApps, Pooltrackr, DigiQuatics, FacilityDude).
+**No obtuve cifra alguna y la casa que lo publica es un agregador de baja autoridad: no se cita.**
+⇒ 🔴 **Novedad para la flota: una categoría puede estar NOMBRADA por el mercado de informes y seguir sin
+cifra citable. «Existe el informe» no es «existe el dato». Registrar la diferencia.**
+
+**Lo sólido es REGULATORIO, FÍSICO o DE SINIESTRALIDAD** (todo de fuente nombrada, no primaria):
+
+| Cifra | Qué es | Cautela |
+|---|---|---|
+| **> 1.800** | piscinas y spas regulados **sólo en King County** (un condado) | Fuente secundaria |
+| **3 años / 1 año** | vigencia del certificado de conformidad / de NO conformidad en Nueva Gales del Sur | El dato más duro del plano |
+| **2.500.000 USD/año** | propuesto en S.3467 (EE. UU.) para FY2026-2030 | ⚠️ Estado del proyecto desconocido |
+| **376** | media anual de ahogamientos en piscina o spa de menores de 15 años, EE. UU. 2021-2023 | CPSC **vía fuente secundaria** |
+| **7.500.000 USD** | veredicto de jurado federal (Alabama), alegación de no haber dos socorristas | Fuente secundaria |
+| **1,0 / 2,0 / 3,0 ppm** | mínimos MAHC (sin cianúrico / con / spa) | ⚠️ **Leídos EN EL CÓDIGO de `pool-monitor-card`, que los cita con fuente — segunda mano** |
+| **0,3–0,6 mg/l**, tope **1,2** | banda DIN 19643 (vaso / tope) | ⚠️ Igual: segunda mano |
+| **93,7 M → 372,6 M USD** | AI en turismo LATAM, 2024 → 2029 | ⚠️ **Una sola casa. Dirección, nunca el punto** |
+
+★★ **Y los TRES RATIOS DE PRIMERA MANO, que valen más que cualquier cifra de mercado porque los medí yo:**
+
+- **detección : expediente = 289 : 0** (`drowning detection` contra el expediente de conformidad)
+- **inspección de restaurante : de piscina = 1.056 : 0** (misma oficina, distinta forma de publicación)
+- **norma gratuita : norma de pago = 34 : 0** aciertos en los mismos 250 ficheros clonados (`MAHC` contra `15288`)
+
+### Gap register — pasada 43
+
+| # | Deuda | Estado | Qué hacer |
+|---|---|---|---|
+| 1 | ★★★ **¿El registro de NSW entrega EN BLOQUE o sólo consulta de a una?** | ⛔ **Abierta — y es la PRIMERA comprobación de la 44** | Decide si el cero de APAC es hueco de mercado o §283. Sin esto, la mejor oportunidad del plano no está calificada |
+| 2 | **Texto primario del MAHC y de la tabla DIN 19643** | ⚠️ Leídos de segunda mano (vía código que los cita) | Abrir `cmahc.org/mahc_sections/1723-1725` y la tabla del Landesamt |
+| 3 | **Chile, Decreto 209: ¿exención de socorrista para hotel en uso restringido?** | ⛔ **Conflicto entre dos fuentes secundarias, NO promediado** | Leer el decreto. Es el parámetro de coste de personal |
+| 4 | **Colombia, Resolución 929 de 2026: ¿texto final o borrador?** | ⚠️ Un documento de la materia seguía siendo borrador | Leer el texto adoptado antes de prometer reacreditación |
+| 5 | **Brasil, México, Argentina, Japón, China, India, Singapur, Nueva Zelanda** | ⛔ **Hueco de investigación declarado, no hallazgo** | Ningún sondeo encontró su régimen. **No afirmar que no exista** |
+| 6 | **Tasa de FALSOS POSITIVOS en los 289 detectores** | ⛔ Ninguno la publica | Es el coste dominante en una piscina de hotel. §286, nominación (d) |
+| 7 | **El informe FINOS/Linux Foundation 2026 sobre AI y open source** | ⛔ **NUEVE pasadas diferido en la flota** | **LEERLO O RETIRARLO FORMALMENTE. Una décima es peor que cualquiera de las dos cosas** |
+| 8 | **Apache OFBiz y Dolibarr módulo por módulo** | ⛔ Heredado, nunca abierto en travel | Clonar y leer |
+| 9 | ★★★ **NADIE EN 43 PASADAS DE travel HA PEDIDO UNA RELICENCIA** | ⛔ **Deuda abierta** | **Y esta pasada da un objetivo DISTINTO del habitual: `Nico31415/Drowning-Detector` tiene 174 ★, es el primer resultado del plano y lleva SIETE AÑOS muerto sin licencia. ⚠️ Un autor ausente quizá no responda nunca — lo que lo convierte en el caso de prueba de si la deuda es accionable. También `rjsears/Pool_Fill_Control` y `ccpk1/esphome-nidec-neptune-pool-controller`** |
+| 10 | **La garantía de pago** | ⛔ **QUINTA nominación sin tomar** | §293(b): **tomarla o retirarla en la 44** |
+| 11 | **Consulta alemana del plano** | ✅ **EJECUTADA esta pasada** | `Schwimmbad Betrieb` 0, `Badeaufsicht` 0, `DIN 19643` 1 — medidos, no heredados |

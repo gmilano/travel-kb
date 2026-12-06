@@ -6064,3 +6064,104 @@ oferta abierta del lado del deber se concentrará en las jurisdicciones con API 
 artículo, con independencia del tamaño de su mercado.** ⚠️ **Nótese que esto compite con §258 («preguntar
 si el obligado publicaría en GitHub siquiera») y lo refina: el obligado no publica en ninguna
 jurisdicción. Quien publica es el tercero que PUEDE CITAR la norma.**
+
+## Receta 135 — Reponerle la norma al único agente del plano (el entregable más rápido)
+
+**El trabajo.** `kevinrossen/pool-chemistry-advisor` (MIT, 1.069 B / `3c303e6d18c5`, 10 ficheros /
+64.259 B) es la única pieza agentic del plano y está **multi-arnés de fábrica**: `claude-code/SKILL.md`,
+`claude-project/project-instructions.md`, `chatgpt/gpt-instructions.md`, `chatgpt/pool-math-action.yaml`.
+⚠️ **Y no cita ninguna norma: `MAHC` 0, `VGBA` 0, `DIN` 0 con frontera de palabra, `public pool` 0,
+`commercial` 0 — se apoya en TFP (77 aciertos), que es una metodología de FORO, y en
+`api.poolmathapp.com`, una API de consumo de un tercero.**
+
+**Cómo se cablea, concretamente:**
+
+1. **Tomar la tabla de normas de `wilsto/pool-monitor-card`, no escribirla de nuevo.** Su
+   `src/sensors.ts` ya trae, con URL por sección: **MAHC 5.7.3.1.1.2.1 → 1,0 ppm** (sin ácido
+   cianúrico), **5.7.3.1.1.2.2 → 2,0 ppm** (con), **5.7.3.1.1.2.3 → 3,0 ppm** (spa), y **DIN 19643 →
+   0,3–0,6 mg/l** en vaso, **0,7–1,0** en vaso caliente, tope **1,2**. Ambos MIT: se copia con
+   atribución.
+2. **Sustituir el perfil de piscina única por un perfil de SITIO.** El `SKILL.md` trae marcadores
+   `YOUR_CITY`, `YOUR_VOLUME`, `YOUR_SURFACE`: eso es una piscina de una casa. Un hotel necesita
+   `site_id`, `jurisdiccion`, `tipo_de_vaso` (vaso / spa / infantil) y `regimen` (MAHC / DIN / local).
+3. ⛔ **Cortar la dependencia de `api.poolmathapp.com`** o declararla. Es una API de consumo de un
+   tercero sin acuerdo: vale para una demo, **no** para un expediente.
+4. **Marcar la procedencia de cada cifra como lo hace el flagship.** Ver Patrón 57.
+
+**Lo que entrega:** un agente que, dada una lectura de sensor, dice **qué régimen aplica, qué exige ese
+régimen por artículo, y si la lectura cumple** — y que **no inventa el número cuando no lo sabe**.
+
+## Receta 136 — El guardarraíl del cloro: por qué un agente que lee cloro sin leer cianúrico se equivoca
+
+★★★ **Esta receta existe por un hecho medido en el código del flagship, y es el guardarraíl más
+concreto que esta KB puede dar en el plano.** `src/sensors.ts` lo dice así: **el MAHC DUPLICA su propio
+mínimo de cloro libre, de 1,0 a 2,0 ppm, en cuanto hay ácido cianúrico presente.** El comentario del
+autor es la frase que hay que llevarse: *«una lectura de cloro no puede juzgarse sin saber si la
+piscina está estabilizada»*.
+
+**El antipatrón, y es el que un equipo escribe sin pensar:** un agente que recibe `free_chlorine: 1.4`
+y responde «cumple». **Cumple si no hay cianúrico y NO cumple si lo hay.** Con un solo sensor la
+respuesta correcta no es un veredicto, es **«faltan datos»**.
+
+**Cómo se cablea:**
+
+1. **El veredicto de cloro es una función de DOS sensores, no de uno.** Si `cya` es desconocido, el
+   veredicto tipado es `INDETERMINADO`, nunca `CUMPLE`.
+2. **El umbral depende del tipo de vaso:** vaso 1,0/2,0 ppm; **spa 3,0 ppm** (MAHC 5.7.3.1.1.2.3).
+3. ⚠️ **Y la trampa regional, que es la de la Receta 137:** este par de umbrales es estadounidense.
+   **En Alemania el régimen corre al revés** (DIN 19643: 0,3–0,6 mg/l, **tope 1,2**), así que
+   `free_chlorine: 1.4` **incumple por EXCESO**. El mismo número: cumple en un sitio, infringe en otro.
+4. **Registrar la pareja (lectura, régimen) en el acta, no sólo la lectura.** Un acta con un número sin
+   régimen no es auditable.
+
+## Receta 137 — El tamiz de jurisdicción, y el número que lo demuestra
+
+★★★ **El hecho, de primera mano, leído en los comentarios y las fuentes citadas del flagship: el valor
+por defecto del artefacto más usado del plano (3,0 ppm de cloro libre) es «de cinco a diez veces el
+requisito alemán».** Y su autor **rastreó su propio defecto hasta el primer commit, `19a1b08`, sin
+justificación, y la página publicada lo arrastró dieciocho meses** antes de que alguien supusiera que
+tenía fuente.
+
+**Lo que esto significa para un cliente, y es facturable:** **un agente de química de piscina con UN
+solo juego de valores por defecto es no conforme en Alemania por un factor de 5 a 10.** No es un matiz
+de localización: es el parámetro central del plano.
+
+**Cómo se cablea:**
+
+1. **El régimen es un parámetro de entrada obligatorio, no una constante.** Mínimo: `MAHC` (EE. UU.,
+   mínimos), `DIN 19643` (Alemania, **banda con tope**), `local` (todo lo demás, con el texto cargado a
+   mano).
+2. ⚠️ **Y respetar la diferencia de FORMA, que importa más que las cifras: el MAHC publica MÍNIMOS; la
+   DIN 19643 publica una BANDA CON TECHO.** Un motor de reglas escrito sólo contra mínimos **no puede
+   expresar un incumplimiento por exceso**, y por tanto no puede implementar Alemania en absoluto.
+   **Es un cambio de tipo, no de configuración.**
+3. **Para EMEA, presupuestar la norma como coste.** ⛔ **La EN 15288-1/-2 se VENDE** (BSI, ANSI, NSAI):
+   no se puede enlazar en un comentario ni en un prompt. **El MAHC es gratuito y direccionable por
+   sección** (`cmahc.org/mahc_sections/…`), y por eso es el único que el código abierto cita. **Dato
+   medido: `15288` da 0 ficheros en los 250 clonados; `MAHC`, 34.**
+4. **Para APAC, el tamiz es distinto y más fácil:** Nueva Gales del Sur tiene **registro obligatorio** y
+   **certificado con caducidad** (3 años; el de no conformidad, 1 año) — es un **reloj**, no una
+   química. Modelar el reloj.
+
+## Patrón 57 — «Marca la procedencia de cada cifra, o tu defecto se volverá doctrina»
+
+🔴 **Este patrón no lo inventó la KB: lo leí en un repositorio y es mejor que lo que hacíamos.**
+`wilsto/pool-monitor-card`, en `src/sensors.ts`, anota **al lado de cada valor** si es **publicado** o
+**propio**, literalmente `OURS`, y cuando es propio **lo dice sin adornos**: *«the doubling above is
+published, this figure is not: no document read here puts a target on it»*.
+
+**Por qué importa, con el caso a la vista:** el defecto de 3,0 ppm **entró con el primer commit, sin
+razón escrita, y dieciocho meses después un lector asumió que tenía fuente.** Ese es el modo de fallo
+completo: **un número sin procedencia se convierte, por el solo paso del tiempo, en un número con
+autoridad.**
+
+**La regla, en tres líneas, aplicable a cualquier pasada de esta flota y a cualquier entregable:**
+
+1. **Cada cifra lleva su procedencia pegada:** `PUBLICADO <norma, artículo, URL>` o `NUESTRO <por qué>`.
+2. **Si es NUESTRO, decir también qué NO se encontró** («ningún documento leído fija un objetivo»), que
+   es lo que impide que el hueco se lea como respaldo.
+3. **Un defecto sin procedencia es deuda, y envejece hacia arriba.** Revisarlos por fecha de entrada,
+   no por importancia aparente.
+
+✅ **Esta KB ya lo hacía con los ceros (atribución línea por línea) y NO lo hacía con los valores
+propios de sus recetas. Queda adoptado.**

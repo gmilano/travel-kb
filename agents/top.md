@@ -3656,3 +3656,102 @@ deduplicar por autor antes de informar.
   en APAC fuera de Japón.**
 - ⚠️ **Y el dato comercial que manda sobre todos los demás: las tres piezas del deber se crearon el
   2026-10-15, el 2026-11-03 y el 2026-11-17. El hueco es real y tiene FECHA DE CADUCIDAD.**
+
+## Pasada 43 — el plano de la PISCINA DE USO PÚBLICO en el alojamiento: el expediente que debe existir ANTES de que un huésped pueda bañarse
+
+> **Qué es este plano y qué NO es.** Es la piscina del hotel, el apartahotel, el camping y el crucero
+> **como instalación reglada**: el **vallado** y la barrera, el **sumidero anti-atrapamiento**, el
+> **deber de vigilancia** (socorrista o no), el **aforo de bañistas**, y sobre todo **el expediente de
+> inspección que la autoridad sanitaria o el certificador exige para que la piscina pueda abrirse**.
+> ⛔ **NO es el plano de la seguridad edilicia hotelera de la pasada 33** (incendio, estructura y
+> **agua/legionela**: `legionella` 12 en esta KB, Receta 107, Directiva (UE) 2020/2184 con su valor
+> paramétrico). Allí el riesgo es **microbiológico y del circuito de agua caliente sanitaria**; aquí es
+> **el cuerpo del bañista y el acta que lo acredita**. La química del agua entra sólo donde decide la
+> conformidad, y se atribuye a la 33 cuando toca legionela.
+> ⛔ **Tampoco es el plano del deber de cuidado del decimosexto** ni el salvamento en playa (no hay
+> titular obligado de una playa en el mismo sentido).
+>
+> **Nominado SIETE veces y nunca tomado** (pasadas 33, 35, 36, 38, 39, 40 (c), 41 (e), 42 (d)). Censo
+> previo de la KB, con atribución línea por línea: `piscina` **13**, `ahogamiento` **12**,
+> `drowning` **6**, `pool safety` **2** — y **las 33 apariciones están TODAS** en secciones de
+> nominación, en una lista de términos (`agents/top.md:2831`) o en una fila de hueco declarado
+> (`repos/foundations.md:3165`). Es §271 avisando de sí mismo por séptima vez. **Excluidas, el plano
+> era 0.** Y en términos propios: `VGBA` **0**, `Virginia Graeme Baker` **0**,
+> `Model Aquatic Health Code` **0**, `MAHC` **0**, `EN 15288` **0**, `lifeguard` **0**,
+> `socorrista` **0**, `guardavidas` **0**, `pool fence` **0**, `pool barrier` **0**,
+> `anti-entrapment` **0**, `drain cover` **0**, `pool inspection` **0**, `aquatic facility` **0**,
+> `natatorium` **0**, `cryptosporidium` **0**, `chlorine` **0**, `cloro` **0**, `hot tub` **0**.
+
+### La tabla — SIETE filas reales, y se dice que son siete
+
+**Método:** existencia por **`git ls-remote`** (16/16 candidatos vivos; **5/5 controles negativos
+inventados correctamente MUERTOS**: `cdc/model-aquatic-health-code`, `nsw-gov/swimming-pool-register`,
+`cpsc/vgba-compliance`, `poolsafely/drain-cover-registry`, `openpool/pool-inspection-schema` — y los
+cinco son **exactamente lo que debería existir**). Estrellas, `pushed_at` y rama por defecto por
+**`search/repositories`**. **Licencia leyendo el fichero POR BYTES con `sha256`, cifras EN CRUDO**;
+ausencias probadas con **15 variantes** en la rama que `ls-remote` devolvió. **Cinco repos CLONADOS y
+leídos (250 ficheros).** Ningún badge de GitHub fue usado como fuente.
+
+| Agente / sistema | Repo | Licencia (leída por bytes) | Qué modela del DEBER | ★ | Vivo |
+|---|---|---|---|---|---|
+| **pool-monitor-card** | [wilsto/pool-monitor-card](https://github.com/wilsto/pool-monitor-card) | ✅ **MIT** (1.068 B / `3c88d3e53e9f`) | ★★★ **LA ÚNICA PIEZA DEL PLANO QUE CITA LA NORMA POR ARTÍCULO, y es un widget de interfaz.** 28 presets de sensor en `src/sensors.ts`; **MAHC 5.7.3.1.1.2.1/.2/.3** con URL resoluble por sección; **DIN 19643** con la tabla del Landesamt; y **marca sus propios valores como «OURS» frente a lo publicado** | **130** | **2026-10-17** |
+| **pool-chemistry-advisor** | [kevinrossen/pool-chemistry-advisor](https://github.com/kevinrossen/pool-chemistry-advisor) | ✅ **MIT** (1.069 B / `3c303e6d18c5`) | **La única pieza AGENTIC por construcción** — `claude-code/SKILL.md` + `claude-project/` + `chatgpt/` con `pool-math-action.yaml`. ⚠️ **Y es la que PERDIÓ la norma:** `TFP` **77** aciertos, `MAHC` **0**, `VGBA` **0**, `DIN` **0** con frontera de palabra, `public pool` **0**, `commercial` **0** | 1 | **2026-03-19** |
+| **Drowning-Detection-** | [randhana/Drowning-Detection-](https://github.com/randhana/Drowning-Detection-) | ✅ **MIT** (1.078 B / `6a5646869bc3`) | El detector **vivo** mejor estrellado con licencia: OpenCV + aprendizaje profundo. 33 ficheros / **126.481.466 B** (pesos vendorizados). Ramas `master` y `lightweight`, **no existe `main`** | **49** | **2026-11-08** |
+| **H20Saver** | [esonhjz/H20Saver](https://github.com/esonhjz/H20Saver) | ✅ **MIT** (1.061 B / `0d2b61eaeb2a`) | Detección de objetivo de ahogamiento de alta eficiencia. **El MIT más pequeño del plano** | 24 | 2026-07-30 |
+| **drowning-detection-system** | [yashpotdar-py/drowning-detection-system](https://github.com/yashpotdar-py/drowning-detection-system) | ✅ **MIT** (1.068 B / `96379942337b`) | YOLOv8 sobre **metraje de dron**, y es el único que distingue **ahogamiento PASIVO** de nado — la distinción que importa clínicamente | 9 | 2024-10-28 |
+| **Poseidon-Watch** | [Dhavalnvm/Poseidon-Watch](https://github.com/Dhavalnvm/Poseidon-Watch) | ✅ **MIT** (1.069 B / `8545d4308a38`) | Detección en tiempo real con **estimación de POSE** (YOLOv8-pose), no sólo caja: el único que mira la postura del cuerpo | 1 | 2025-05-06 |
+| **Drowning_Detection** | [FranklineMisango/Drowning_Detection](https://github.com/FranklineMisango/Drowning_Detection) | ✅ **Apache-2.0** (11.357 B / `c71d239df917` — **byte-idéntico al control `apache/.github`**) | YOLOv7 + YOLOv8. Licencia impecable, **plantilla sin tocar** | 12 | 2023-05-05 |
+
+⛔ **NO ADOPTABLES, y el primero es el más estrellado del plano entero:**
+`Nico31415/Drowning-Detector` — **174 ★, SIN LICENCIA** (0 de 15 variantes en `master`, no existe
+`main`) **y sin un commit desde 2019-10-01**. Siete años muerto y sigue siendo el primer resultado que
+cualquiera encuentra. `rjsears/Pool_Fill_Control` — 26 ★, **SIN LICENCIA**, y ⚠️ **su única rama es
+`V3.5`: no hay `main` ni `master`**. `ccpk1/esphome-nidec-neptune-pool-controller` — **SIN LICENCIA**.
+
+### ⚠️ Lo que NO es un agente de este plano, aunque la búsqueda lo devuelva
+
+🆕 **ESPECIE DE RUIDO NUEVA Y VALE PARA TODA LA FLOTA — LA METÁFORA DE SEGURIDAD COMO NOMBRE DE
+PRODUCTO.** `lifeguard` da **903 repos** y atribuí el top 8 uno por uno: **el nº 1 es
+`zslayton/lifeguard`, 198 ★, MIT, «an object pool manager in Rust»**, y el nº 2 es **`meta/Lifeguard`,
+159 ★, el analizador estático de Meta para Lazy Imports**. Ninguno de los ocho primeros es del plano.
+🔴 **El mecanismo: «socorrista» significa en software «lo que te protege de ti mismo», así que la
+palabra está TOMADA como marca.** Y el remate, que es el que hay que recordar: **`pool` y `lifeguard`
+son AMBAS palabras de arte del software, y colisionan en el MISMO repo — un gestor de POOL de objetos
+llamado LIFEGUARD.** `pool safety` **243** lo confirma: el nº 1 es `Fdhvdu/ThreadPool`, «a fastest,
+exception-safety and pure C++17 thread pool», y uno de los aciertos (`Hexcede/chlorine`) **bromea con
+esta misma colisión en su descripción**: *«usually found in pool water, not codebases»*.
+
+⚠️ **Y el acrónimo del estatuto es un emulador.** `VGBA` **38** y **ninguno es del plano**:
+`pld-linux/VGBA` es un **emulador de GameBoy Advance**, hay cuatro repos llamados `vgba` más,
+`gauravims/VGBankProject` es un banco y `vgbalaji91` son las iniciales de una persona. 🔴 **El
+mecanismo es nuevo y distinto del `eprel` dentro de `ePreload` de retail-28: ahí el acrónimo era una
+subcadena accidental; aquí el acrónimo se PARTE en prefijo + otro acrónimo — «V» + «GBA».** El
+estatuto escrito entero, `Virginia Graeme Baker`, da **0**: un cero verdadero.
+
+⚠️ **El enunciado escolar otra vez (§277), y con firma limpia:** `drowning prevention` **23**, techo de
+**2 ★**, y entre los aciertos hay **un póster** (`AdityaYe/Drowning-Prevention`, «this is a poster to
+spread awareness»), dos juegos educativos y varios proyectos de curso. Recuento bajo + techo plano =
+no es oferta.
+
+✅ **Y una pieza honesta que no es ni ruido ni plano:** `FrankSalad/spot-the-drowning-child`, **90 ★,
+MIT (1.086 B / `104a13da2c60`)**, es un **juego de entrenamiento de la mirada del socorrista**. No
+modela el deber, pero es el artefacto con más estrellas del plano **que tiene licencia** y sirve como
+material de formación. ⚠️ **Y está parado desde 2018-08-02: ocho años.** (Que el segundo artefacto más estrellado y licenciado del plano sea un juego
+**repite el patrón de la pasada 42**, donde el mejor modelo del estatuto era un juego infantil; se
+registra como coincidencia observada, **no** como ley.)
+
+### ★★★ Lo que estas siete filas dicen a un estudio
+
+- **Para CONSTRUIR la lectura de la norma:** `wilsto/pool-monitor-card` (MIT). Es un widget, pero **su
+  `src/sensors.ts` es la mejor codificación de dos regímenes que existe en abierto** y se lee como
+  especificación, no como interfaz.
+- **Para CONSTRUIR el agente:** `kevinrossen/pool-chemistry-advisor` (MIT, multi-arnés). ⚠️ **Y hay que
+  reponerle la norma, porque la perdió**: se apoya en **TFP, una metodología de FORO**, y en
+  `api.poolmathapp.com`, una **API de consumo de un tercero**.
+- **Para la detección:** `randhana/Drowning-Detection-` (MIT, vivo) o
+  `yashpotdar-py/drowning-detection-system` (MIT, ahogamiento pasivo). **No tomar el de 174 ★.**
+- **Lo que NO EXISTE y es el entregable:** ⛔ **el expediente de conformidad de la piscina — vallado,
+  sumidero, vigilancia, aforo y acta de inspección, parametrizado por jurisdicción.** Cero repos en
+  las cuatro regiones: `pool safety inspection app` **0**, `aquatic operator certification` **0**,
+  `pool operator log` **0**, `swimming pool compliance australia` **0**,
+  `pool inspection data county health` **0**.

@@ -2150,3 +2150,57 @@ con seis proveedores y un M&A no es un hueco — es una decisión de comprar o c
    y eso un ERP abierto lo modela. **Lo que no modela es el reloj ni el sumidero.**
 4. ⛔ **Lo que NINGÚN vertical abierto modela, y es el corazón del deber: el PLAZO, el SUMIDERO y el
    AVISO.** Ver `intel/market.md` de esta pasada: los tres varían por jurisdicción **y por instalación**.
+
+## Añadido 2026-12-06 (pasada 43) — verticales del plano de la piscina de uso público
+
+**Orden cumplida: CONTÉ LOS PROVEEDORES ANTES DE LLAMAR HUECO AL CERO** (pasada 42, quinta forma de la
+taxonomía). El resultado cambia el diagnóstico.
+
+### La capa propietaria — y está absorbida POR LOS DOS LADOS DE LA MISMA INSPECCIÓN
+
+★★★ **LA FORMA DE OFERTA DE ESTE PLANO ES LA SEXTA DE LA TAXONOMÍA DE LA FLOTA, Y ES NUEVA: UN MERCADO
+ABSORBIDO A AMBOS LADOS DE UN MISMO TRÁMITE.** No es el cementerio de media-75, ni el ecosistema sano
+de media-76, ni el montón de primeros borradores de media-77, ni el **mercado absorbido por un
+intermediario** de retail-28 (que era **un** absorbedor, en **un** lado del canal), ni el tier
+propietario en disputa de travel-42. **Aquí hay DOS poblaciones de proveedores que venden a las DOS
+PARTES de la inspección y que no necesitan hablarse nunca:**
+
+| Lado | Quién compra | Proveedores nombrados (fuente: búsquedas atribuidas, no leídos de primera mano) |
+|---|---|---|
+| **El OBLIGADO** (hotel, club, parque acuático) | el operador | **HydroApps** (de Counsilman-Hunsaker), **DigiQuatics**, **Aqua Mage**, **Pool Shark H2O**, **SwimmingPoolLog**, **Pooltrackr**, **Pool Safe Inc.**, **Aquatic Informatics**, **FacilityDude**, **Limparo** (prelanzamiento 2026) |
+| ⚠️ **EL REGULADOR** | el departamento de salud del condado | **Inspect2go** — ★★★ **y vende versiones del propio CDC-MAHC** — y **GovOwl**, para inspectores municipales, **con funcionamiento sin conexión** |
+
+⇒ ★★★ **ESTO EXPLICA LOS DOS CEROS MÁS DESCONCERTANTES DE LA PASADA, Y NO ERAN DOS MISTERIOS SINO UNO:**
+**(a) por qué no hay implementación abierta del MAHC** — porque **un proveedor ya se la vendió al
+regulador**; **(b) por qué el plano NO TIENE FORMATO DE INTERCAMBIO** — porque **no hace falta: la
+inspección ocurre EN PERSONA, y el software de cada lado sustituye una carpeta, no un mensaje.** El
+inspector llega con su tableta (que funciona sin conexión, por diseño) y el operador tiene su registro;
+**nada tiene que viajar entre los dos sistemas, así que nadie ha escrito un esquema.**
+🔴 **Regla para la flota: cuando los dos lados de un trámite tienen software propietario y el trámite
+es PRESENCIAL, no habrá esquema de intercambio ni oferta abierta — y la ausencia no indica inmadurez
+del plano, indica que el trámite no es telemático. Preguntar SIEMPRE si el trámite viaja.**
+
+⚠️ **Y la letra pequeña de la capa propietaria, que es un argumento de venta para un estudio:** los
+propios proveedores advierten que **el operador sigue siendo el responsable del cumplimiento de su
+jurisdicción**, y que elegir un software **no establece los requisitos locales ni garantiza que la
+inspección lo acepte.** ⇒ **Nadie en esta capa vende la pieza que de verdad hace falta: la
+PARAMETRIZACIÓN POR JURISDICCIÓN.** Eso es exactamente lo que un estudio puede construir, y no compite
+con ninguno de los doce: se enchufa debajo.
+
+### Sobre qué montar, si el cliente decide construir
+
+- **Para el registro de operación (la carpeta):** ✅ [wilsto/pool-monitor-card](https://github.com/wilsto/pool-monitor-card)
+  (MIT) como **lectura de la norma**, no como interfaz final — su `src/sensors.ts` es la única
+  codificación abierta de dos regímenes (MAHC y DIN 19643).
+- **Para el agente:** ✅ [kevinrossen/pool-chemistry-advisor](https://github.com/kevinrossen/pool-chemistry-advisor)
+  (MIT, `SKILL.md` + GPT + proyecto). ⚠️ **Reponer la norma: hoy se apoya en un foro.**
+- **Para la detección:** ✅ [randhana/Drowning-Detection-](https://github.com/randhana/Drowning-Detection-) (MIT, vivo).
+- **Para la base domótica/telemetría:** ✅ [joyfulhouse/ha-poolchem](https://github.com/joyfulhouse/ha-poolchem) (MIT) ·
+  ✅ [alecc08/homepool](https://github.com/alecc08/homepool) (MIT, autoalojado) ·
+  ✅ [laboratoryyingong/splashme-home-assistant](https://github.com/laboratoryyingong/splashme-home-assistant) (Apache-2.0, control local).
+- ⛔ **NO MONTAR SOBRE:** `Nico31415/Drowning-Detector` (174 ★, **sin licencia, muerto desde 2019**),
+  `rjsears/Pool_Fill_Control` (sin licencia, rama única `V3.5`),
+  `ccpk1/esphome-nidec-neptune-pool-controller` (sin licencia).
+- ⚠️ **Y la pieza que NO hay que montar sobre Home Assistant:** la cartera. Las seis integraciones
+  modelan **una** piscina de **un** dueño. Un hotel necesita **sitio, turno, acta y auditoría**, y eso
+  no está en ninguna.
