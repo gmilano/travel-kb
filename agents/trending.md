@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -11,6 +11,69 @@ updated: 2026-12-06
 > para registrar.
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
+
+## 2026-12-08 — cuadragesimoquinta pasada (plano del tiempo de conducción y descanso en el transporte discrecional de viajeros: 160 repos leen el registro, 22 calculan la regla, y la excepción que existe SÓLO para el turismo la nombran DOS artefactos, los dos para decir que NO la implementan)
+
+**Qué sigue este fichero:** agentes y skills. Infraestructura, en `repos/trending.md`.
+**Instrumento:** existencia por `git ls-remote --exit-code`; licencia leída **en bytes crudos**; censo de
+GitHub por `gh api -X GET search/repositories` **sin cualificador** (etiquetado, como ordena esta KB).
+⚠️ **PROVENIENCIA DE LAS CIFRAS:** todas las mediciones de esta pasada (censos, `ls-remote`, metadatos y
+lecturas de licencia) se tomaron el **2026-12-07**; el bloque se publica el **2026-12-08**. Donde una fila
+dice `push = 2026-12-07` significa *el mismo día de la medición*, no «hoy».
+
+### Lo nuevo de esta semana en el plano, por fecha de push medida
+
+| Agente / artefacto | Licencia (leída) | ★ | Push | Novedad |
+|---|---|---|---|---|
+| 🥇 [`CSOAI-ORG/meok-eu-mobility-package-mcp`](https://github.com/CSOAI-ORG/meok-eu-mobility-package-mcp) | **MIT** (1.090 B · `877954ab0553`) | 0 | 2026-12-07 | **La capa agentic del plano, y es un servidor MCP**: expone 561/2006, Smart Tachograph 2, cabotaje 3-en-7, retorno a base de 4 semanas, Posted Workers e IMI sobre 27 EM + UK/EFTA/EEE. **Un agente puede consultar la norma como herramienta** |
+| ★★★ [`Syax89/DDDTachograph_Reader`](https://github.com/Syax89/DDDTachograph_Reader) | **MIT** (1.063 B · `dd8709ad37f8`) | **19** | 2026-12-07 | El analizador `.ddd` más estrellado y vivo: decodificación completa, **verificación de firma**, G1/G2/G2.2 |
+| ★★★ [`flespi-software/TachoBox`](https://github.com/flespi-software/TachoBox) | **MIT** (1.063 B · `6ec1796d8b0e`) | 3 | 2026-12-03 | Visor `.ddd`→JSON **con motor 561/2006**, demo en vivo y documentación de **embedding**. Publicado por un **proveedor de telemática** |
+| ★★★ [`Cristina-Ch-Dr/Mi-Tacografo`](https://github.com/Cristina-Ch-Dr/Mi-Tacografo) | **MIT** (1.088 B · `ce7ef3934e5d`) | 0 | 2026-12-03 | Creado el **2026-11-04**: cinco semanas de vida. Motor de reglas en **Kotlin puro** separado de Android; reporta **«No verificado»** en vez de adivinar |
+| ⛔ [`SamPerCap/fleet-dispatchguard`](https://github.com/SamPerCap/fleet-dispatchguard) | **ANTI-LICENCIA** (864 B · `2ed86de383e4`) | 0 | 2026-12-01 | El único del plano que **impide** la infracción antes de guardar la asignación. **Y el único que prohíbe expresamente usarlo** |
+| 🥇 [`assettrackhq/dddparser`](https://github.com/assettrackhq/dddparser) | **MIT** (1.079 B · `1c8834c1319e`) | 3 | 2026-11-30 | Creado el **2026-11-30**: una semana. Cobertura más amplia del plano **y la declaración de alcance más honesta** |
+| ⚠️ [`GeorgeTzan/optimal-bus-scheduling`](https://github.com/GeorgeTzan/optimal-bus-scheduling) | **MIT** (1.103 B · `688597aaabe8`) | 0 | 2026-11-16 | **El único artefacto del plano cuyo sujeto es un AUTOBÚS** (operadores KTEL griegos). La comprobación legal de horas **la promete la descripción y el README no la sustancia** |
+| ⚠️ [`canicboban-source/Tacho-Command`](https://github.com/canicboban-source/Tacho-Command) | **sin licencia** (11 variantes 404, 3 controles 200) | 0 | 2026-11-27 | 353 tests y despliegue real, y **declara en su README que la validación de firma del `.ddd` NO está implementada** |
+| ⚠️ [`kothanromeo/tacho-ddd-tools`](https://github.com/kothanromeo/tacho-ddd-tools) | **MIT** (1.070 B · `1a032916b9af`) | 0 | 2026-11-12 | FR; creado el 2026-11-11 |
+
+🟢 **SIETE de los NUEVE artefactos de arriba se crearon o se tocaron en las últimas cinco semanas, y DOS se
+pushearon el 2026-12-07.** La oferta de este plano no es antigua: **`tachograph created:>2026-01-01` da 80 de 160
+(50 %)** y **`561/2006 created:>2026-01-01` da 18 de 22 (82 %)**.
+
+### 🥇 LA TENDENCIA, Y ES DATABLE: LA OFERTA ABIERTA SIGUE A LOS PLAZOS DE RETROADAPTACIÓN CON UN RETARDO DE MESES
+
+Los plazos del **tacógrafo inteligente de 2.ª generación** (Rgto. (UE) 165/2014, art. 3(4) y 3(4a)) cayeron
+el **2024-12-31** (analógicos y digitales no inteligentes en transporte transfronterizo; **sin sanción hasta
+el 2025-02-28**) y en **agosto de 2025** para los inteligentes de 1.ª generación — ⚠️ **y las fuentes
+discrepan en la fecha exacta: 18, 19 o 21 de agosto de 2025, con la guía de la Comisión en el 18. No se
+promedia: se registra la discrepancia.** El siguiente es el **2026-07-01**, para furgonetas de 2,5 a 3,5 t
+en transporte internacional (art. 2(1)(aa) del 561/2006). ⇒ **El 82 % del código de reglas y el 50 % del
+código de lectura de este plano nacieron DESPUÉS de los dos primeros plazos y ANTES del tercero.**
+**Es una afirmación causal con fecha, y es re-medible el mes que viene con dos consultas.**
+
+### ⛔ LO QUE NO ES TENDENCIA, Y HAY QUE DECIRLO: LA EXCEPCIÓN DEL TURISMO NO TIENE NI UN IMPLEMENTADOR
+
+| Censo (GH, sin cualificador) | Resultado | Lectura |
+|---|---|---|
+| `tachograph` | **160** | El **registro** está resuelto |
+| `561/2006` | **22** | La **regla general** está resuelta |
+| `coach driver hours` | **3** | ⚠️ atribuidos: 1 *skill* de bot, 1 perfil de API de terceros y **1 anuncio de clases de matemáticas**. **Reales: 1** |
+| `occasional passenger transport` | **0** | 🔴 **El término legal exacto de la excepción del turismo** |
+| `12 day derogation` | **0** | 🔴 La excepción por su nombre corriente |
+| `2024/1258` | **6**, **los 6 ruido** | 🔴 Cero reales (ver `repos/trending.md`, modo 64.º) |
+
+⇒ ***!!! **160 : 22 : 0. Y el 0 no es silencio: `assettrackhq/dddparser` (MIT) escribe **«Not handled: … the
+12-day coach exception»** y `shayanmohd/dutyclock` escribe **«No optional derogation is applied (… the coach
+12-day rule …)»**. LOS DOS ÚNICOS ARTEFACTOS QUE NOMBRAN LA EXCEPCIÓN LA NOMBRAN PARA EXCLUIRLA. Un cero
+declarado por el implementador vale mucho más que un cero de censo, porque **viene con la causa puesta**: la
+excepción depende del itinerario, y el itinerario no está en el fichero del tacógrafo.*** !!!***
+
+### Auditoría de la pasada 44, como manda este fichero
+
+La 44 publicó el plano de la garantía de pago con **9 repos** y declaró el plano «lleno del lado equivocado
+de la frontera». **No se re-auditan aquí sus filas** (le toca a la pasada que vuelva a ese plano), pero sí se
+confirma por reproducción independiente una de sus reglas de instrumento: **`gh api -X GET
+search/repositories -f q='repo:<slug>'` devolvió VACÍO para `jinzo/esm-parser`, un repo que `ls-remote`
+confirma VIVO.** ⇒ **Un vacío de la API es «NO MEDIDO», nunca «no existe». Segunda confirmación, otro plano.**
 
 ## 2026-12-06 — cuadragesimocuarta pasada (plano de la garantía de pago: el primer plano LLENO de travel — 768 repos creados en 2026 — y el riel termina exactamente en la frontera; más la atribución que desmiente la hipótesis de §270)
 

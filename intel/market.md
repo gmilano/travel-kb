@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -2230,6 +2230,46 @@ de viaje** (`intel/market.md:1054`); **ahora se registra la simétrica: tiene el
 avanzado del mundo y no toca al visitante.** La prensa sectorial lo dice del lado del dolor: los
 hospitales de EE. UU. **a menudo no tratan sin una garantía de pago del asegurador o de la familia**, y
 los retrasos en emitirla son un punto de fricción conocido (ITIJ).
+#### Añadido 2026-12-08 (pasada 45) — North America · el tiempo de conducción del autocar: ⚠️ LA REGIÓN PRUEBA EL CUMPLIMIENTO CON UN DISPOSITIVO EN UN REGISTRO, NO CON UN FICHERO FIRMADO — Y ESO HACE QUE SU REGISTRO NO SEA AUDITABLE POR CÓDIGO ABIERTO
+
+**El deber, medido en fuentes secundarias (⚠️ ver el bloqueo de red abajo).** Los conductores de vehículos
+**de pasajeros** van por el **49 CFR Parte 395** con límites PROPIOS, distintos de los de carga: **10 h de
+conducción** y **15 h de servicio**, y —el detalle que importa al turismo— **el tiempo fuera de servicio
+durante la jornada, como esperar a un grupo estando relevado de toda tarea, NO cuenta contra las 15 h**.
+Sobre el registro: el conductor de autocar necesita **ELD registrado** salvo que aplique una excepción
+(**corto radio**, **motor anterior al año 2000**, *driveaway-towaway*, uso limitado). ⚠️ **CONFLICTO DE
+FUENTES, REGISTRADO SIN PROMEDIAR: unas dicen que bajo la excepción de corto radio no hace falta ni RODS ni
+ELD; otras dicen que sigue exigiendo una ficha de control en papel.** Estado 2026: las reglas de HOS
+**no cambiaron**; se reportan **revocaciones de dispositivos con períodos de gracia que terminaron el
+2026-02-07**; y hay una solicitud de exención en el *Federal Register* de **julio de 2026** (CCS
+Transportation) que **es de carga, no de autocar**.
+
+**🥇 LA ASIMETRÍA REGIONAL, Y ES EL HALLAZGO DE NA EN ESTE PLANO.** La UE prueba el cumplimiento con un
+**fichero binario firmado criptográficamente** (`.ddd`) que el operador puede descargar y que **cualquiera
+puede verificar**. EE. UU. lo prueba con un **dispositivo autocertificado por su fabricante e inscrito en
+un registro de la FMCSA**. ⇒ ***!!! **EL HECHO QUE DECIDE EN LA UE ES UN FICHERO; EN NA ES LA VALIDEZ DE UNA
+INSCRIPCIÓN. Esta KB ya registró ese mismo diseño en `intel/market.md:4980` —VLTD+VAHAN en India y el
+registro de dispositivos de la FMCSA— con la misma consecuencia: **UNA IMPLEMENTACIÓN ABIERTA Y
+ARITMÉTICAMENTE CORRECTA SIGUE SIENDO NO CONCLUYENTE.** Por eso el `.ddd` tiene 160 repos y el ELD tiene
+88 (`electronic logging device`, GH sin cualificador) sin que ninguno pueda cerrar una auditoría: en NA el
+código abierto no puede verificar, sólo puede estimar.*** !!!***
+
+**Cifras de censo de la región (GH, sin cualificador, 2026-12-07):** `electronic logging device` **88**,
+`hours of service FMCSA` **90**. ⇒ **La población es comparable a la europea en VOLUMEN (88+90 frente a
+160+22) y radicalmente distinta en VALOR PROBATORIO.** ⚠️ **No se atribuyeron una por una: se publican como
+CENSO, no como hallazgo.**
+
+**La oportunidad concreta de NA, y es de producto, no de compliance:** al no contar el tiempo relevado
+contra las 15 h, **el turismo de autocar en NA tiene una palanca de planificación que el de la UE no tiene**
+—y aprovecharla exige saber, minuto a minuto, cuándo el conductor está *relevado de toda tarea* durante una
+visita guiada. **Ese dato lo tiene el programa del tour, no el ELD.** Mismo puente que en EMEA, distinta
+norma: **el sistema de travel sabe algo que el sistema de flota necesita.**
+
+⛔ **LÍMITE DECLARADO, Y ES UN ÍTEM DE CONFIGURACIÓN, NO DE DISCIPLINA: `www.ecfr.gov` NO RESUELVE DESDE
+ESTE ENTORNO.** Se intentó leer el **49 CFR 395.5** directamente y falló por DNS, igual que
+`transport.ec.europa.eu` y `eur-lex.europa.eu`. **Todo lo anterior es secundario: verificar contra el eCFR
+antes de usarlo en una propuesta firmada.**
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -4272,6 +4312,47 @@ declarada del año; más de la mitad de los viajeros EMEA ya usó AI para planif
 22.000+ adultos en 11 mercados), y entre los de 55–64 años el uso subió del **18 % (2024) al 29 %**. Las
 barreras que declaran los hoteleros son **privacidad y seguridad del dato (46 %)**, coste (42 %) e
 **integración con sistemas legados (40 %)** — **las tres son exactamente los obstáculos de este plano.**
+#### Añadido 2026-12-08 (pasada 45) — EMEA · el tiempo de conducción del autocar: ★★★ LA ÚNICA REGIÓN DEL MUNDO CON UNA EXCEPCIÓN ESCRITA EXPRESAMENTE PARA EL TURISMO — Y LA COMISIÓN ADMITE QUE NO DEFINIÓ EL TÉRMINO QUE LA ACTIVA
+
+**EMEA ES EL PLANO.** El **Reglamento (UE) 2024/1258** modificó el **561/2006** para crear derogaciones
+**exclusivas del transporte discrecional de viajeros** —es decir, del autocar de turismo. Lo medido:
+
+| Pieza de la excepción | Contenido medido (fuentes secundarias + guía de la Comisión) |
+|---|---|
+| **Aplazamiento del descanso diario** | En un **único servicio discrecional de al menos 6 períodos de 24 h**, un descanso diario puede tomarse **dentro de 25 h** desde el anterior, **si la conducción acumulada del día no pasa de 7 h** |
+| **Doble uso** | Se puede usar **dos veces** en un servicio discrecional de **al menos 8 períodos consecutivos de 24 h** |
+| ⚠️ **Exclusión por conducción en equipo** | **No aplica en multi-manning**: ahí sigue exigiéndose un **nuevo descanso diario de 9 h dentro de 30 h** (guía de la **RSA** irlandesa) |
+| **Descanso semanal: la regla de los 12 días** | El aplazamiento del descanso semanal hasta **12 días**, antes **sólo internacional**, **se extiende a los servicios discrecionales NACIONALES** |
+| **Pausas** | La Comisión declara que **las duraciones mínimas de pausa NO cambiaron**: sólo se añadió flexibilidad de programación |
+| **Documento a bordo** | El **formulario de viaje original** sigue siendo obligatorio a bordo en los servicios discrecionales internacionales, por el **Rgto. (CE) 1073/2009** |
+
+🔴🔴 **Y EL DEFECTO NORMATIVO QUE DEFINE TODO EL PLANO, Y LO DICE LA PROPIA COMISIÓN: el 561/2006 modificado
+NO DEFINE «single occasional passenger service».** ⇒ ***!!! **LA CONDICIÓN QUE ENCIENDE LA ÚNICA EXCEPCIÓN
+TURÍSTICA DEL DERECHO DE TRANSPORTE EUROPEO ES UN TÉRMINO SIN DEFINICIÓN LEGAL. Esta KB ha registrado
+deberes sin formato (33) y deberes sin reloj (42); **ESTE ES UN DEBER CON RELOJ, CON FORMATO FIRMADO Y CON
+EL PREDICADO DE ENTRADA INDEFINIDO.** Para un cliente eso no es un detalle académico: es QUIÉN ASUME EL
+RIESGO de decidir que un circuito de 7 días es «un único servicio». **Y la respuesta por defecto —que lo
+decida el conductor en la carretera— es la peor posible.*** !!!***
+
+**El calendario del tacógrafo, que es lo que explica la oferta de código (ver `agents/trending.md`):**
+retroadaptación al **tacógrafo inteligente 2** para analógicos y digitales no inteligentes en transporte
+transfronterizo el **2024-12-31** (sin sanción hasta el **2025-02-28**, art. 3(4) y 3(4a) del Rgto. (UE)
+165/2014); para inteligentes de 1.ª generación en **agosto de 2025** — ⚠️ **las fuentes dan 18, 19 o 21 de
+agosto; la guía de la Comisión dice 18. Se registra la discrepancia, no se promedia**; y para furgonetas de
+**2,5 a 3,5 t** en internacional el **2026-07-01** (art. 2(1)(aa) del 561/2006). La **Implementing Reg. (UE)
+2023/980** previó una versión transitoria para vehículos matriculados entre **2019-06-15** y **2023-08-20**.
+
+**GB como jurisdicción separada, y un detalle que vale como advertencia de ingeniería:** el motor más
+completo del plano (`shayanmohd/dutyclock`) construye sus *golden tests* con los ejemplos resueltos de la
+guía **GOV.UK «Drivers' hours and tachographs: GOODS vehicles» (ex-GV262)**. ⇒ **EL ORÁCULO DE PRUEBAS DEL
+MEJOR MOTOR DEL PLANO ES LA GUÍA DE MERCANCÍAS. Un motor validado contra la guía de camiones no está
+validado para un autocar**, y eso no se ve leyendo el código: se ve leyendo de dónde salen sus tests.
+
+⛔ **LÍMITE DECLARADO: `transport.ec.europa.eu` y `eur-lex.europa.eu` NO RESUELVEN DESDE ESTE ENTORNO.**
+Se intentó leer la página oficial de la Comisión sobre la excepción y el texto del 2024/1258 en el DOUE;
+ambas fallaron por DNS. **Todas las cifras de esta sección son SECUNDARIAS y deben confirmarse contra el
+DOUE antes de una propuesta firmada.**
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -6176,6 +6257,61 @@ viaje (Booking.com), **79 % de los negocios de travel de APAC ya usan AI y 97 % 
 (Expedia Group), y Trip.com reportó **~+400 % interanual** en volumen de órdenes asistidas por AI. Nota
 de riesgo regulatorio **no específico de AI**: el regulador chino multó a Trip.com Group con **~763 M USD**
 por infracciones antimonopolio (julio de 2026).
+#### Añadido 2026-12-08 (pasada 45) — APAC · el tiempo de conducción del autocar: ⚠️ LA REGIÓN DONDE EL REGISTRO SIGUE SIENDO PAPEL POR DEFECTO — Y POR ESO SU CERO DE CÓDIGO TIENE UNA CAUSA, NO UN MISTERIO
+
+**Japón — el único régimen del mundo que regula el autocar por «tiempo de SUJECIÓN», no por tiempo de
+conducción.** El **改善基準告示** (notificación de estándares de mejora para conductores profesionales) se
+aplica a conductores de **autobús** desde **abril de 2024** (Reiwa 6), y lo medido es:
+
+| Magnitud | Límite medido |
+|---|---|
+| Sujeción (**拘束時間**) mensual | **≤ 281 h**; caso especial **3.300 h/año** con hasta **310 h** en un mes |
+| Sujeción diaria | **≤ 13 h** en general, **máximo 16 h**, y **más de 15 h sólo dos veces por semana** |
+| Descanso | **≥ 9 h consecutivas**; fraccionable **sólo** en servicio de larga distancia con pernocta |
+| Conducción continuada | **≤ 4 h** |
+| Ventana de cómputo | 4 semanas (28 días) **o** el mes natural, **el período más corto** |
+
+⚠️ **FUENTE SECUNDARIA DECLARADA: esto viene de una guía Q&A de un tercero, NO de la notificación del
+MHLW.** Y ⚠️ **la consulta específica de 貸切バス (autocar de fletamento) no devolvió nada propio: las cifras
+de arriba son las GENERALES de conductor de autobús, no una regla de autocar turístico.** **No se presenta
+como regla del fletamento.**
+
+⇒ **Y la consecuencia de diseño, que es lo que hay que llevarse: el concepto japonés no es «horas al
+volante» sino «horas sujeto al empleador». Un motor 561/2006 —que modela conducción, pausa y descanso— NO
+calcula 拘束時間, porque la magnitud primaria es distinta.** Ningún artefacto medido en este plano lo
+implementa. **El régimen japonés exige un modelo propio, no una traducción del europeo.**
+
+**Australia — el **HVNL** y la pieza que explica el cero.** Los conductores de autobús regulado por fatiga
+deben registrar trabajo y descanso en un **National Driver Work Diary en PAPEL** o en un **Electronic Work
+Diary (EWD)**; el diario viaja con el conductor y los registros llegan al *record keeper* en **21 días**;
+obliga a quien trabaja **a 100 km o más de su base** bajo horas estándar, y a cualquier distancia bajo BFM,
+AFM, ACA-Fatigue o exención. **Cobertura: NSW, VIC, QLD, SA, TAS y ACT — NO WA ni NT.**
+⚠️ **CONFLICTO DE FUENTES REGISTRADO: las fuentes comerciales dicen que el EWD es VOLUNTARIO; el propio
+NHVR dice que «se está desarrollando un enfoque de adopción nacional del EWD» por NHVR y NTC para los
+ministros de transporte, y una tercera fuente sitúa mejoras del EWD de nueva generación «desde mediados de
+2026». Se registra la discrepancia; la página del NHVR es la más autorizada.** Modificaciones de 2026 en los
+reglamentos de NSW y QLD (texto de QLD vigente a **2026-08-01**) tocan precisamente **el registro mediante
+EWD**; y hay avisos de exención de 2026 (**NSW Work Diary Exemption Notice 2026 (No.2)** y
+**Emergency Services … 2026 (No.3)**).
+
+⇒ ***!!! **AQUÍ ESTÁ LA CAUSA DEL CERO, Y ES LA PREGUNTA §258 BIEN HECHA: `work diary NHVR` DA **0 REPOS EN
+GITHUB**, Y NO PORQUE NADIE QUIERA LA HERRAMIENTA, SINO PORQUE **EL INSTRUMENTO PROBATORIO ES UN CUADERNO DE
+PAPEL CON PÁGINAS NUMERADAS QUE EMITE EL REGULADOR.** No hay fichero que parsear. En la UE el código abierto
+tiene 160 repos porque hay un binario firmado; en Australia no hay 160 porque **no hay binario**. **ANTES DE
+LLAMAR INMADURO A UN MERCADO, PREGUNTAR SI EXISTE UN ARTEFACTO DIGITAL QUE LEER.*** !!!***
+
+**La oportunidad de APAC, y es de secuencia:** la adopción nacional del EWD **está en diseño ahora mismo**.
+⇒ **Es la única región del mundo donde todavía se puede influir en el FORMATO en vez de sufrirlo**, y la
+flota ya sabe lo que vale eso (travel-43, retail-30). **Entrada natural: un EWD de referencia y abierto para
+autocar turístico, construido mientras NHVR y NTC deciden.** ⚠️ **Falsador: si los ministros aprueban un
+formato cerrado y certificado por dispositivo —el patrón FMCSA—, APAC se vuelve NA y la ventana se cierra.**
+
+**Contexto de adopción AI de la región, para encuadre comercial:** **64 %** de los viajeros de APAC usan AI
+al planificar o durante el viaje (Booking.com, trátese como estudio patrocinado); **79 %** de las empresas de
+viaje de APAC usan AI hoy y **97 %** piensa usarla (Expedia Group, informe de proveedor); Agoda sitúa en
+**~63 %** los viajeros de Asia que probablemente usen AI en su próximo viaje. **Cifras de proveedor: citar
+con su dueño y su fecha, nunca sueltas.**
+
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -8241,6 +8377,53 @@ fidelización. El mercado de AI en turismo de LATAM se proyecta de **~93,7 M USD
 el récord de reservas brutas de 2025 fue **~la mitad efecto de tipo de cambio** y no de volumen de
 viajeros. **Y el dato que conecta con este plano: LATAM está entre las regiones más preocupadas por el
 fraude en pagos online** — que es precisamente el riesgo que una garantía de pago transfiere.
+#### Añadido 2026-12-08 (pasada 45) — LATAM · el tiempo de conducción del autocar: 🔴 LA LEY CUBRE AL CONDUCTOR DE PASAJEROS EXPRESAMENTE, Y LAS FUENTES SE CONTRADICEN EN TRES DIRECCIONES SOBRE SI EL TACÓGRAFO SIRVE DE PRUEBA
+
+**Brasil — la **Lei 13.103/2015** («Lei do Motorista») regula la jornada y el tiempo de dirección de los
+conductores profesionales **de carga Y DE PASAJEROS**, y el texto de la ley menciona expresamente el
+**fretamento e turismo** de larga distancia. El control de jornada es **obligatorio**, y el instrumento que
+la ley nombra es el **diário de bordo** («registro fidedigno em diário de bordo»), más la jornada especial
+**12 × 36** por convenio o acuerdo colectivo. Fiscalizan **PRF**, **Ministério do Trabalho** y **ANTT**, y
+hay una decisión del **STF de 2023** sobre el **tempo de espera**.
+
+🔴🔴 **Y AQUÍ ESTÁ EL HALLAZGO DE LATAM, QUE SE REGISTRA SIN PROMEDIAR PORQUE PROMEDIARLO SERÍA INVENTAR UN
+DATO.** Sobre si el **tacógrafo** sirve como instrumento de control de jornada, las fuentes consultadas
+dicen **tres cosas incompatibles**:
+
+| Postura | Qué afirma |
+|---|---|
+| **A** | El tacógrafo es obligatorio en vehículos de carga y pasajeros y **su registro es el principal instrumento de comprobación** del cumplimiento de la jornada |
+| **B** | El equipo **no es reconocido por la ley como instrumento legal suficiente** para la gestión de jornada |
+| **C** | El tacógrafo **no está discriminado en la ley** como una de las formas de registro de jornada |
+
+⇒ ***!!! **B y C NO SON LA MISMA AFIRMACIÓN: C dice que la ley NO LO MENCIONA y B dice que la ley NO LO
+ACEPTA. Entre «no nombrado» y «nombrado e insuficiente» hay una diferencia que decide si un proyecto puede
+construirse sobre el tacógrafo o tiene que construirse sobre el diário de bordo.** ⛔ **CONSECUENCIA
+OPERATIVA DIRECTA: NO SE PUEDE ESCOPAR UN PROYECTO DE JORNADA EN BRASIL SOBRE ESTE FICHERO. Resolver contra
+el texto en Planalto y la Resolución vigente de la ANTT ANTES de cotizar, y si el cliente opera fretamento,
+preguntar qué acepta su fiscalización LOCAL.*** !!!*** ⚠️ **Casi todas las fuentes son blogs comerciales, y
+una trae una tabla de multas de 2026 sin fuente oficial.**
+
+**Y el dato de oferta, que es el más duro de la región:** el **único** artefacto abierto de este plano con
+origen LATAM es [`lfeabreu/cronotacografoAPI`](https://github.com/lfeabreu/cronotacografoAPI) —
+**GPL-3.0** (35.149 B · `3972dc9744f6`), **18 KB**, y **creado el 2024-01-29 y pusheado el 2024-01-29**.
+⇒ ***!!! **EL ÚNICO ARTEFACTO LATINOAMERICANO DEL PLANO VIVIÓ UN (1) DÍA. No está abandonado desde hace dos
+años: nunca tuvo un segundo día.** Y además es copyleft, así que ni siquiera entraría en un entregable. El
+censo lo confirma: `cronotacografo` **GH: 7** y `diario de bordo motorista` **GH: 7**, frente a 160 de
+`tachograph`.*** !!!***
+
+**Lo que NO se midió, y se dice en vez de callarlo:** **México, Argentina, Chile, Colombia y Perú quedan SIN
+MEDIR en este plano** — no hay instrumento identificado para ninguno, y eso es **una medición no realizada,
+no una ausencia**. ⚠️ **México es el hueco más caro: es un mercado de autocar turístico grande y no se
+identificó su NOM aplicable.**
+
+**Contexto AI de la región, para encuadre:** adopción avanzada de herramientas AI en búsqueda, comparación y
+pago durante la temporada 2025; **Brasil y México dominan** el mercado de AI en turismo de LATAM (resumen de
+investigación de mercado, **sin verificar**); Skift describe el viaje de planificación de LATAM como **más
+abierto y menos dependiente de plataforma**, apoyado en buscadores — lo que **favorece la adopción de
+descubrimiento guiado por AI**. ⚠️ **Y la advertencia que esta KB ya traía: el récord de reservas brutas se
+explicó ~a la mitad por tipo de cambio, no por volumen de viajeros.**
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -9348,6 +9531,45 @@ sistemas legados**, que es la barrera que el 40 % de los hoteleros europeos decl
 **El ítem de legales que precede a todo lo anterior:** si el cliente ya opera **openIMIS**, el proyecto
 nace con **AGPL-3.0 más una cláusula de foro en Berna bajo derecho público suizo**. **Eso se resuelve
 antes de la primera línea de código, no durante.**
+### Añadido 2026-12-08 (pasada 45) — posicionamiento que se sigue del plano del tiempo de conducción y descanso en transporte discrecional
+
+1. **Vender el PUENTE, no el parser ni el motor.** Seis de las siete capas del plano ya existen con licencia
+   permisiva y verificada (`verticals/solutions.md`). La única vacía es la que convierte **el itinerario del
+   circuito** en **el predicado que enciende la excepción del autocar**. ⇒ **El entregable es una función de
+   `(servicio, programa del circuito, registros .ddd)` a `(¿aplica la derogación?, qué descanso toca, cuándo)`.
+   Nadie la vende porque está justo entre la práctica de travel y la de flota, y Globant tiene las dos.**
+
+2. **Entrar por donde el riesgo es del CLIENTE y no del conductor.** La Comisión **no definió** «single
+   occasional passenger service». Hoy ese juicio lo hace, de facto, **el conductor en la carretera**. ⇒
+   **Posicionar el producto como el sitio donde la empresa TOMA Y DOCUMENTA esa decisión, con su rastro.** Es
+   el argumento de venta más fuerte del plano y no es técnico: es de asignación de responsabilidad.
+
+3. **No prometer «cumplimiento»: prometer DECIDIBILIDAD y dejar el resto en «no verificado».**
+   `Cristina-Ch-Dr/Mi-Tacografo` ya hace lo correcto —reporta **«No verificado»** en vez de adivinar— y
+   `assettrackhq/dddparser` dice **«indicative, not certified analysis software»**. ⇒ **Copiar esa postura
+   literalmente en el SOW.** El plano no admite una promesa de certificación, y el que la haga perderá la
+   discusión con el regulador.
+
+4. **El comprador no es el que esperábamos.** No es la OTA ni el hotel: es el **operador de autocar** y, más
+   arriba, el **turoperador que diseña el programa** — que es quien crea la exposición sin verla. ⇒
+   **En el descubrimiento, preguntar primero QUIÉN FIJA EL ITINERARIO.** En el fletamento turístico casi nunca
+   es el transportista, y eso cambia a quién se le factura.
+
+5. **Una región, un modelo distinto — y decirlo antes de vender un producto único.** UE: fichero firmado +
+   excepción turística indefinida. NA: dispositivo en registro, y el tiempo relevado NO cuenta contra las 15 h
+   (palanca de producto, no de compliance). Japón: **tiempo de SUJECIÓN**, magnitud que ningún motor abierto
+   calcula. Australia: **cuaderno de papel** y formato nacional **en diseño ahora**. Brasil: tres lecturas
+   incompatibles sobre el valor probatorio del tacógrafo. ⇒ ***!!! **NO HAY UN PRODUCTO GLOBAL EN ESTE PLANO,
+   PERO SÍ HAY UN NÚCLEO GLOBAL: el modelo de «servicio, itinerario y período de 24 h». Las reglas son
+   regionales; el OBJETO es el mismo en las cinco jurisdicciones. Vender el objeto, regionalizar las reglas.*** !!!***
+
+6. **El activo reutilizable más barato de construir, y es de marketing técnico:** un **banco de pruebas
+   abierto** de `.ddd` sintéticos de servicios discrecionales (6, 7, 8 y 9 períodos de 24 h), que hoy **no
+   existe en ningún sitio**. Con `way-platform/tachograph-go` (MIT) se puede **generar** binario válido
+   (`marshal`) y **anonimizar** (`anonymize`). ⇒ **Es el único artefacto del plano que se puede publicar sin
+   tocar un dato personal ni un cliente, y pone a Globant en el centro de un plano con 160 repos y ningún
+   fixture.**
+
 ## Market size — addendum de la pasada 40 (turismo médico electivo)
 
 **La regla de esta KB se aplica sin excepción: o se dice la medida, o se dice el rango.** Aquí hay que
@@ -9607,3 +9829,40 @@ cifra citable. «Existe el informe» no es «existe el dato». Registrar la dife
 | Esquema del **objeto en custodia** (§293(c), heredado) | ⚠️ **NO TOMADO** — sigue vivo | Esta pasada no lo tocó. **Conserva la advertencia de §293: preguntar antes si el trámite VIAJA.** |
 | Registro obligatorio de piscina de NSW (§293(a)) | ⚠️ **NO TOMADO** | Nominado como ★★★ por la 43. **Conflicto declarado: §293(e) cerró «seguridad de piscina» y el vocabulario `pool` está SATURADO.** Quien lo tome debe justificar que el registro es un plano distinto de la seguridad. |
 | Falso positivo como métrica en detección acuática (§293(d)) | ⚠️ **NO TOMADO** | Sigue abierto, sin degradar. |
+
+## Market size — addendum de la pasada 45 (tiempo de conducción y descanso en transporte discrecional de viajeros)
+
+⛔ **SIN DIMENSIONAMIENTO, Y SE DICE ASÍ: no se localizó NINGUNA cifra de mercado para software de
+cumplimiento de jornada en autocar de turismo** — ni global, ni por región. **No se publica una estimación
+propia.** Es la **12.ª confirmación consecutiva** de este vacío en la KB, y el matiz nuevo de esta pasada es
+que **sí hay sustitutos medibles del tamaño del problema**, que no son el tamaño del mercado:
+
+| Proxy medible | Valor | Qué sustituye y qué NO |
+|---|---|---|
+| Repos de lectura del registro (`tachograph`, GH sin cualif.) | **160** (80 creados en 2026) | Mide **actividad de desarrollo**, no gasto |
+| Repos de reglas (`561/2006`) | **22** (18 creados en 2026) | Mide **demanda declarada por desarrolladores** |
+| Repos de la excepción turística | **0** | Mide el **hueco**, y es el dato vendible |
+| Repos permisivos del registro | **38 MIT + 5 Apache-2.0** de 160 (**27 %**) | Mide **cuánto se puede tomar**, no cuánto vale |
+| Jurisdicciones con deber medido esta pasada | **5** (UE/GB, EE. UU., Japón, Australia, Brasil) | Mide **alcance**, no cobertura: ninguna cubre la excepción en código |
+
+⇒ **El argumento de inversión de este plano no se construye con un TAM: se construye con un 0 junto a un
+160.** Y ese par **es re-medible en dos consultas**, lo que lo hace más defendible ante un cliente que una
+cifra de proveedor sin fuente.
+
+### Gap register — pasada 45
+
+| Ítem | Estado | Detalle |
+|---|---|---|
+| **Lectura de TEXTO NORMATIVO PRIMARIO** | 🔴 **ABIERTO — BLOQUEO DE RED, Y ESTA PASADA LO RE-DIAGNOSTICA** | Fallaron por DNS **`transport.ec.europa.eu`**, **`eur-lex.europa.eu`** y **`www.ecfr.gov`**. ⇒ ***!!! **LA CAUSA HEREDADA DE retail-30 ERA «LOS DOMINIOS DE LA UE NO RESUELVEN». ES MÁS AMPLIA: UN DOMINIO DE NORMATIVA DE EE. UU. FALLA IDÉNTICAMENTE. NO ES UN PROBLEMA EUROPEO, ES UN BLOQUEO DE FUENTES PRIMARIAS.*** !!!*** **Ítem de configuración: permitir `eur-lex.europa.eu`, `transport.ec.europa.eu`, `ecfr.gov`, `federalregister.gov`, `nhvr.gov.au`, `mhlw.go.jp`, `planalto.gov.br`, `gov.uk`, `rsa.ie`** |
+| **Texto del Rgto. (UE) 2024/1258** | 🔴 ABIERTO | Las condiciones (25 h / 7 h / ≥6 / ≥8 períodos, 12 días nacional) son **secundarias**. **Confirmar en el DOUE antes de una propuesta firmada** |
+| **Fecha del plazo de agosto de 2025** | ⚠️ ABIERTO — **conflicto registrado** | **18, 19 o 21 de agosto de 2025** según la fuente; la guía de la Comisión dice **18**. No promediado |
+| **Valor probatorio del tacógrafo en Brasil** | 🔴 **ABIERTO — ÍTEM DE MAYOR VALOR DEL PLANO** | **Tres posturas incompatibles** (principal medio de prueba / insuficiente / no mencionado). **Decide si un proyecto brasileño se construye sobre tacógrafo o sobre diário de bordo.** Resolver en Planalto + ANTT |
+| **Regla de autocar de fletamento en Japón (貸切バス)** | ⚠️ ABIERTO | Las cifras publicadas son las **generales de conductor de autobús**; la consulta específica de fletamento **no devolvió regla propia**. Confirmar contra el MHLW |
+| **Estado real del EWD australiano** | ⚠️ ABIERTO — **conflicto registrado** | Fuentes comerciales: **voluntario**. NHVR: **adopción nacional en desarrollo**. Tercera: mejoras **desde mediados de 2026**. Abrir las páginas del NHVR |
+| **México, Argentina, Chile, Colombia, Perú** | 🔴 **NO MEDIDOS** | **Medición no realizada, NO ausencia.** México es el hueco más caro del plano |
+| **India, China, Corea, Singapur; África y el Golfo** | 🔴 NO MEDIDOS | **África y el Golfo: séptima pasada consecutiva sin alcanzar** |
+| **Canadá** | 🔴 NO MEDIDO | Y es contiguo a NA, así que el hueco es barato de cerrar |
+| **`GeorgeTzan/optimal-bus-scheduling`: ¿comprueba horas legales?** | ⚠️ ABIERTO | **La descripción lo promete y el README no lo sustancia.** Es el único artefacto permisivo del plano cuyo sujeto es un autobús: **vale la pena abrir su código** |
+| **Esquema interno de los motores** | ⚠️ **NO TOMADO** | El ítem (i) heredado de retail-30 **vuelve a no ejecutarse**: no se clonó ni se grepeó el esquema de `rucinpk/driver-hours` ni de `Mi-Tacografo` para ver si existe el concepto «servicio» u «itinerario». **Es barato y decide la Receta 142** |
+| **`jinzo/esm-parser`: metadatos** | ⚠️ ABIERTO | La API devolvió **vacío**; `ls-remote` lo da **vivo**. **No medido, no ausente** |
+| **Modo de licencia 63.º sin número en la pasada 44** | ⚠️ ABIERTO | El *rider* de jurisdicción de la 44 **quedó sin numerar**. Esta pasada usó **63.º y 64.º**. **No reasignar** |

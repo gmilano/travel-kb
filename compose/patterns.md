@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -6349,3 +6349,197 @@ entorno y **CMS advierte que algunos IG derivan de normas que expiran el 2026-01
 - **Atribuir un censo heredado antes de usarlo.** Las 8 apariciones de `guarantee of payment` en esta KB
   eran **todas** nominaciones o notas de instrumento: **cero filas sustantivas.** Sin atribuirlas, el
   plano habría parecido ya trabajado.
+
+## Receta 142 — El predicado de la derogación del autocar (la receta central del plano, **Y LA ÚNICA EJECUTADA DE PUNTA A PUNTA EN VARIAS PASADAS**)
+
+**Qué resuelve.** La única pieza del plano que no existe en el código abierto: decidir si a un servicio
+discrecional de viajeros le aplica la derogación del **Rgto. (UE) 2024/1258**, y cuánto descanso toca.
+
+**Piezas, con licencia leída en bytes:**
+
+```
+[.ddd del conductor]  assettrackhq/dddparser (MIT 1.079·1c8834c1319e)   -> actividades, pausas, descansos
+                      way-platform/tachograph-go (MIT 1.081·f3fe3e99f1c9) -> authenticate + anonymize
+          +
+[itinerario]          tchophel/fds (SIN LICENCIA: leer el modelo, NO el codigo) | Odoo flota (LGPL-3.0)
+          ↓
+[PREDICADO 2024/1258] ███ ESTA RECETA ███  (no existe en ningun repo del mundo)
+          ↓
+[reglas generales]    rucinpk/driver-hours (Apache-2.0 11.358·cfc7749b96f6)  <- alcance CAMION, medido
+          ↓
+[turno]               TimefoldAI/timefold-solver (Apache-2.0)  <- las reglas son restricciones duras
+```
+
+**🟢 EJECUTADA. No especificada: CORRIDA.** Se implementó el predicado como función pura y se pasó una
+batería de **13 casos de aceptación**. Resultado real: **13 casos, 0 fallos, código de salida 0.**
+
+| Caso de aceptación | Veredicto |
+|---|---|
+| 7 períodos de 24 h, 6,5 h de conducción acumulada, primer uso | **APLICA** (aplazable a 25 h) |
+| ≥8 períodos, segundo uso | **APLICA** |
+| ≥8 períodos, tercer uso | **NO_APLICA** (máximo dos) |
+| <8 períodos, segundo uso | **NO_APLICA** (máximo uno) |
+| 5 períodos (<6) | **NO_APLICA** |
+| 7,1 h de conducción (>7 h) | **NO_APLICA** — frontera estricta, probada |
+| Conducción en equipo (*multi-manning*) | **NO_APLICA** — rige 9 h dentro de 30 h (RSA) |
+| **Servicio NO calificado por el cliente** | **NO_VERIFICABLE** — ⚠️ **no adivina** |
+| Falta el número de períodos | **NO_VERIFICABLE** |
+| Descanso semanal de 12 días, servicio **NACIONAL** | **APLICA** — es lo que añadió el 2024/1258 |
+
+⇒ ***!!! **EL TERCER VEREDICTO ES EL DISEÑO, NO UN DETALLE: `NO_VERIFICABLE`. Como la norma **no define**
+«single occasional passenger service» (§308), el predicado **se niega a inferirlo** y devuelve una tercera
+respuesta. Es exactamente la postura que `Cristina-Ch-Dr/Mi-Tacografo` toma con su «No verificado» y
+`assettrackhq/dddparser` con su «indicative, not certified». **UN MOTOR DE CUMPLIMIENTO CON DOS VALORES DE
+VERDAD MIENTE; HACEN FALTA TRES.*** !!!***
+
+⚠️ **LÍMITE DECLARADO DE ESTA RECETA: la regla codificada viene de FUENTE SECUNDARIA** (guía de la Comisión
+y RSA de Irlanda), **no del DOUE**, porque `eur-lex.europa.eu` no resuelve desde este entorno (§316).
+**Los tests prueban que la implementación respeta la regla que se le dio; NO prueban que la regla sea la
+vigente.** Confirmar los umbrales (25 h / 7 h / ≥6 / ≥8 / 12 días) contra el texto antes de facturar.
+
+## Receta 143 — El banco de pruebas abierto de `.ddd` discrecionales (el activo que NO necesita cliente, ni dato personal, ni credencial)
+
+**El hueco:** hay **160** repos que leen `.ddd` y **cero** ficheros de prueba públicos de un servicio
+discrecional. Cada equipo del mundo prueba con volcados reales de conductores reales — **dato personal de
+categoría laboral**.
+
+**Cómo se construye con lo medido:** `way-platform/tachograph-go` (**MIT**) es el único del plano con
+**round-trip**: `unmarshal` → modificar → **`marshal` de vuelta a binario**, más **`anonymize`** de serie.
+⇒ **Generar volcados sintéticos válidos de 6, 7, 8 y 9 períodos de 24 h, con y sin multi-manning, y
+publicarlos.** Verificación cruzada gratis: pasarlos por `assettrackhq/dddparser` (MIT, otra
+implementación, otro lenguaje) y por `Syax89/DDDTachograph_Reader` (MIT, Python) y exigir que **las tres
+coincidan**; discrepancia = defecto de alguna, y eso también es publicable.
+
+**Aserción de aceptación:** para cada fichero sintético, **todo requisito de descanso que aplique produce
+exactamente una ventana, y el predicado de la Receta 142 devuelve el veredicto esperado.**
+⚠️ **NO EJECUTADA en esta pasada: exigiría clonar y compilar Go, y esta pasada no clonó ningún repo
+objetivo ni ejecutó nada de terceros. Es el ítem (a) de la nominación §319.**
+
+## Receta 144 — El tamiz de licencia e instrumento v13 (implementa los modos 63.º y 64.º) — **EJECUTADA**
+
+**Esta receta sí se ejecutó íntegra en esta pasada**, y es lo que produjo los hallazgos de licencia.
+
+1. **Existencia:** `git ls-remote --exit-code <url> HEAD` **sin `-h`**. ⛔ **Nunca `curl -sI` sobre
+   `github.com`: devuelve 403 a un repo vivo y 403 a uno inventado.** Resultado: **25/27 vivos, 8/8 controles
+   negativos muertos** (6 inventados antes de buscar + 2 frescos).
+2. **Metadatos:** `gh api -X GET search/repositories -f q='repo:<slug>'`. **Un vacío o un 422 es
+   `NO_MEDIDO`, nunca `no existe`** (confirmado otra vez con `jinzo/esm-parser`: API vacía, repo vivo).
+3. **Licencia:** leer el fichero **en bytes crudos** por `raw.githubusercontent.com`, y **auto-probar el
+   lector antes de usarlo** (un 200 sobre fichero existente y un 404 sobre ruta inventada).
+4. **Nombre del fichero: una LISTA, no un nombre.** 🔴 **`traccar` (8.278★) y `timefold-solver` (1.893★) dan
+   404 en `LICENSE` y 200 en `LICENSE.txt`.** Sin la lista, esta pasada publica dos ausencias falsas.
+5. **Ausencia: exigir ≥1 ruta de control en 200** antes de afirmarla (README.md, .gitignore, package.json,
+   go.mod, build.gradle.kts…). Las 4 ausencias de esta pasada tienen 2-4 controles en 200.
+6. **🆕 MODO 63.º — leer la FRASE DE CONCESIÓN, no el fichero.** Un `LICENSE` de 864 B puede decir
+   **«No licence is granted»** y acto seguido copiar el párrafo de garantía de MIT.
+7. **🆕 Leer también el README, y leer el ACIERTO.** En transporte `licen` encuentra **permisos de
+   conducir** (`/drivers/alerts/license-expiry`), no concesiones.
+8. **🆕 MODO 64.º — no censar números de norma.** `2024/1258` → 6 aciertos, **0 reales**; `1073/2009` → 5,
+   **0 reales** (prefijo DOI `10.1073/pnas`). **Censar la norma por su nombre en prosa.**
+9. **🆕 Censar con la API de GitHub, no con el buscador web** (§317): el buscador inventó 2 de 15 repos y
+   omitió los 4 mejores del plano.
+10. **Publicar bytes y `sha256` EN CRUDO.** Y si se publica un hash normalizado, **publicar el
+    normalizador al lado** — y recordar que **ni siquiera un hash por palabras identifica una concesión**
+    (§315).
+
+## Receta 145 — Reponerle el sujeto correcto al único motor permisivo del plano (el entregable más rápido)
+
+`Cristina-Ch-Dr/Mi-Tacografo` (**MIT**, 1.088 B · `ce7ef3934e5d`) tiene **el dominio en Kotlin puro,
+separado de Android por arquitectura hexagonal** — es decir, **el motor de reglas se puede extraer y probar
+sin emulador**, por diseño de su autora. Y su alcance declarado es **camión**.
+⇒ **Receta: extraer el módulo de dominio, añadirle el predicado de la Receta 142 como una restricción más, y
+contribuirlo de vuelta.** Coste: días, no meses, porque la frontera ya está dibujada.
+⚠️ **Antes de prometerlo, ejecutar el ítem (b) de §319: grepear el esquema y comprobar si existe un concepto
+de «servicio» o «viaje» al que colgar el predicado. Si no existe, esto es un fork y no una contribución.**
+
+## Receta 146 — La puerta de conformidad del tacógrafo inteligente 2: vender una FECHA
+
+**Lo que un cliente compra aquí no es software: es una fecha.** Las fechas medidas: **2024-12-31**
+(analógicos y digitales no inteligentes, transfronterizo; sin sanción hasta **2025-02-28**), **agosto de
+2025** (inteligentes de 1.ª gen. — ⚠️ **18, 19 o 21 según la fuente; la guía de la Comisión dice 18**), y
+**2026-07-01** (furgonetas de 2,5-3,5 t en internacional).
+⇒ **Receta: un informe de exposición por vehículo que cruce (matrícula, generación de tacógrafo, fecha de
+primera matriculación, si opera transfronterizo) contra esas fechas, y devuelva días de exposición.** Las
+piezas: `traccar` (Apache-2.0) para el parque, `assettrackhq/dddparser` (MIT) para leer qué generación
+reporta cada volcado — **porque el campo que dice la generación está EN el fichero, y es la única fuente que
+no depende de lo que diga el taller.**
+⚠️ **El valor de esta receta CADUCA: dos de las tres fechas ya pasaron. Re-verificar antes de proponerla.**
+
+## Patrón 58 — «Si el lado técnico del plano está lleno y el tuyo vacío, el predicado de la norma es un dato de tu industria»
+
+**Enunciado.** Cuando un plano mide muchos artefactos en la capa técnica y **cero** en la capa que
+pertenece a tu industria, no concluyas «nadie lo ha hecho todavía». **Comprueba si la CONDICIÓN DE ENTRADA
+del deber es un dato que vive en tus sistemas y no en los suyos.** Si lo es, el hueco es **estructural**:
+los implementadores técnicos no pueden cerrarlo porque no tienen el dato, y lo dicen por escrito.
+
+**Evidencia (travel-45).** 160 repos leen el `.ddd`, 22 calculan el 561/2006, **0** implementan la
+derogación del autocar. Los dos artefactos que la nombran la nombran **para excluirla**. La condición de
+entrada —«¿es un único servicio discrecional de ≥6 o ≥8 períodos de 24 h?»— vive en **el programa del
+circuito y el formulario de viaje**, no en el tacógrafo.
+
+**Cómo se aplica en cinco minutos.** (1) Lee la lista de «not handled» de los dos mejores artefactos del
+plano. (2) Por cada exclusión, pregunta **de qué sistema saldría el dato que falta**. (3) Si la respuesta es
+«del sistema de mi cliente», eso es el entregable, y no compite con nadie.
+
+## Patrón 59 — «Un motor de cumplimiento necesita tres valores de verdad, y el tercero es el producto»
+
+**Enunciado.** Un motor que sólo puede responder *cumple* / *no cumple* **miente en todos los casos en que
+le falta un dato o la norma es indefinida**, y los disfraza del valor por defecto. **Exige un tercer
+veredicto explícito —`NO_VERIFICABLE`— y haz que el producto sea el flujo que lo resuelve.**
+
+**Evidencia convergente, de tres fuentes independientes.** `Cristina-Ch-Dr/Mi-Tacografo` reporta
+**«No verificado»** y su README promete que **«nunca invente un dato que no tiene»**;
+`assettrackhq/dddparser` se declara **«indicative, not certified analysis software»**;
+`canicboban-source/Tacho-Command` declara que **«DDD signature/certificate validation is not implemented»**.
+Y retail-30 encontró lo mismo en otro plano: un catálogo CC-BY con `legal_review_status: "draft"` en 215 de
+215 filas. ⇒ **Cuatro artefactos, dos industrias, misma conclusión: los buenos publican su incertidumbre.**
+
+**Consecuencia de ingeniería:** el tercer valor **se propaga**, así que el tipo de retorno es
+`(veredicto, motivo)` desde la hoja hasta la UI, y **el build se corta si una política convierte
+`NO_VERIFICABLE` en `cumple`**. La Receta 142 lo implementa así y sus 13 tests lo cubren (3 de los 13 casos
+son exactamente `NO_VERIFICABLE`).
+
+## Anti-patterns added 2026-12-08 (pasada 45)
+
+- ⛔ **Aceptar un motor 561/2006 permisivo para un autocar sin mirar de dónde salen sus tests.** Los dos
+  mejores del plano están validados contra la guía de **MERCANCÍAS** (GOV.UK ex-GV262) y uno declara
+  alcance **camión**. **Pasan sus tests y no sirven para tu caso.**
+- ⛔ **Comprobar «¿tiene `LICENSE`?» y dar por hecho que hay concesión.** Un fichero `LICENSE` de 864 B
+  puede prohibir expresamente y copiar el párrafo de garantía de MIT para parecer lo contrario (modo 63.º).
+- ⛔ **Censar una norma por su número.** `2024/1258` encuentra un CVE, un timestamp de VPS y «$1258.5
+  million»; `1073/2009` encuentra el prefijo DOI de *PNAS*. **Cero reales en ambos casos** (modo 64.º).
+- ⛔ **Censar una población de repos con un buscador web.** Inventa (2 de 15 muertos) **y** omite (no citó
+  ninguno de los 4 mejores artefactos del plano).
+- ⛔ **Ordenar un censo de GitHub por estrellas sin filtrar dominio.** En `561/2006` el resultado más
+  estrellado (**79★**) es **una lista de IPTV**.
+- ⛔ **Grepear `licen` en el README de un repo de transporte y contar los aciertos.** Son **permisos de
+  conducir**.
+- ⛔ **Dejar que el predicado indefinido lo resuelva el conductor en la carretera.** Es el valor por defecto
+  del plano hoy, y es el peor sitio posible para alojar el riesgo del cliente.
+- ⛔ **Prometer un producto global en este plano.** La magnitud primaria cambia de región: la UE mide
+  conducción, **Japón mide SUJECIÓN (拘束時間)**. No es una traducción: es otro dominio.
+
+## Method notes added 2026-12-08 (pasada 45)
+
+- **Censar la KB antes de elegir plano, y atribuir los aciertos uno por uno.** Las 4 apariciones de
+  `tachograph`/`driver hours` eran **especímenes de licencia citados por automotive**: cero filas
+  sustantivas. **Sin atribuirlas, el plano habría parecido trabajado.**
+- **Grepear las notas de método y las listas de candidatos rechazados antes de elegir** (ítem (l) heredado
+  de retail-30): **funcionó y mató un candidato**. El registro de huéspedes ante autoridad policial
+  (`alloggiati` **21**, `SES.HOSPEDAJES` **3**, `933/2021` **2**) **ya estaba trabajado**, y era mi primera
+  idea. **El plano elegido fue el segundo.**
+- **Nunca censar un acrónimo — y ahora tampoco un número.** `ETA` midió **1.804** apariciones en esta KB,
+  `ESTA` **3.412**, `EES` **97** y `ELD` **91**: **todas subcadenas del castellano** («esta», «beta»,
+  «celdas», «Düsseldorf», «field»). Quinta pasada consecutiva de la flota con esta trampa.
+- **Auto-probar cada instrumento antes de apuntarlo a un dato real.** El lector de licencias se probó con
+  un 200 y un 404; el detector de salto de línea final se probó con un fichero con y otro sin.
+- **Inventar los controles negativos ANTES de buscar.** 6/6 muertos, más 2 frescos al publicar.
+- **Probar la hipótesis propia dentro de la misma pasada.** La mía sobre el Apache de 10.273 B («puro
+  re-maquetado») **era falsa por cuatro palabras**, y localizarlas —los marcadores `(a)`-`(d)` de la
+  Sección 4— produjo un resultado mejor que el acierto: **ni el tamaño, ni el hash crudo, ni un hash por
+  palabras identifican un *grant*.**
+- **Distinguir «no medido» de «ausente», por escrito y en la tabla.** México y cuatro países de LATAM, más
+  Canadá, India, China, Corea, Singapur, África y el Golfo, quedan **NO MEDIDOS** en este plano, y se dice.
+- **Y ejecutar al menos una receta.** La 142 se corrió: **13 casos, 0 fallos, exit 0.** La flota llevaba
+  varias pasadas especificando recetas sin ejecutar ninguna; **el coste real fueron dos ficheros y un
+  minuto**, porque se eligió la receta que no necesita cliente, ni credencial, ni dato personal.

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -3922,3 +3922,77 @@ Y al revés: **Apache-2.0 aparece en CUATRO tamaños distintos** — 9.765 (medp
 GENERALIZADO: ni el tamaño identifica el texto, ni el texto tiene un tamaño. Sólo el `sha256` vale, y
 esta KB debe seguir registrando los dos.** La constante filtrada de 1.068/1.089 B que esta KB venía
 tratando como «el MIT canónico» **no existe como constante.**
+
+## Substrato del plano del tiempo de conducción en transporte discrecional (45.ª pasada, 2026-12-08)
+
+**Instrumento:** bytes **en crudo** y `sha256` **en crudo** del fichero de licencia, leídos por
+`raw.githubusercontent.com` con el lector **auto-probado** (200/404 discriminados) antes de apuntarlo a
+ningún repo real. Existencia por `git ls-remote --exit-code`.
+⚠️ **PROVENIENCIA DE LAS CIFRAS:** todas las mediciones de esta pasada (censos, `ls-remote`, metadatos y
+lecturas de licencia) se tomaron el **2026-12-07**; el bloque se publica el **2026-12-08**. Donde una fila
+dice `push = 2026-12-07` significa *el mismo día de la medición*, no «hoy».
+
+### La capa fundacional de este plano no es AI, y tampoco es telemática: es un FORMATO BINARIO FIRMADO
+
+El substrato del plano es el **fichero `.ddd`** del tacógrafo digital: un volcado binario de tarjeta de
+conductor o de unidad de vehículo, **con firma criptográfica**, cuya estructura publica la UE en el
+**Anexo 1C** del régimen del Reglamento (UE) 165/2014. ⇒ **Es el caso más limpio que ha medido esta KB de
+un deber cuyo soporte probatorio es un fichero legible por máquina Y verificable sin confiar en quien lo
+entrega.** Comparado con los planos anteriores: el de la garantía de pago (44) no tenía formato publicado
+del lado de la frontera; el del certificado edilicio (33) tenía artefacto sin formato; **aquí hay formato,
+hay firma y hay seis implementaciones permisivas.**
+
+| Base | Licencia (bytes · `sha256`) | ★ | Último push | Por qué es base | ¿Permisiva? |
+|---|---|---|---|---|---|
+| [`assettrackhq/dddparser`](https://github.com/assettrackhq/dddparser) | **MIT** (1.079 · `1c8834c1319e`) | 3 | 2026-11-30 | Cobertura más amplia medida: 4 tipos de tarjeta × G1/G2/G2v2, 4 extensiones, **firma** | **SÍ** |
+| [`way-platform/tachograph-go`](https://github.com/way-platform/tachograph-go) | **MIT** (1.081 · `f3fe3e99f1c9`) | 18 (18 forks) | 2026-10-14 | El único con **round-trip** (`marshal` de vuelta a binario) y **`anonymize`** de serie | **SÍ** |
+| [`Syax89/DDDTachograph_Reader`](https://github.com/Syax89/DDDTachograph_Reader) | **MIT** (1.063 · `dd8709ad37f8`) | 19 | **2026-12-07** | Python; el más estrellado **vivo** del plano; verificación de firma | **SÍ** |
+| [`flespi-software/TachoBox`](https://github.com/flespi-software/TachoBox) | **MIT** (1.063 · `6ec1796d8b0e`) | 3 | 2026-12-03 | Publicado por un **proveedor de telemática**, con demo en vivo y docs de **embedding** | **SÍ** |
+| [`rucinpk/driver-hours`](https://github.com/rucinpk/driver-hours) | **Apache-2.0** (11.358 · `cfc7749b96f6`) | 0 | 2026-09-17 | Motor de reglas **sin dependencias**: 561/2006 + 2002/15/CE | **SÍ** |
+| [`traccar/traccar`](https://github.com/traccar/traccar) | **Apache-2.0** (11.358 · `cfc7749b96f6`, en **`LICENSE.txt`**) | **8.278** | **2026-12-07** | La capa de posición y flota sobre la que se cuelga todo lo anterior | **SÍ** |
+| [`TimefoldAI/timefold-solver`](https://github.com/TimefoldAI/timefold-solver) | **Apache-2.0** (11.358 · `cfc7749b96f6`, en **`LICENSE.txt`**) | **1.893** | **2026-12-07** | El solver con el que se planifica el turno **sujeto a** las restricciones del 561/2006 | **SÍ** |
+| [`jugglingcats/tachograph-reader`](https://github.com/jugglingcats/tachograph-reader) | **MIT en el README**; `LICENSE` ausente (11 variantes, 2 controles 200) | 95 (64 forks) | 2020-12-07 | **El ancestro**: `way-platform/tachograph-go` declara inspirarse en él | **SÍ, leyendo el README** |
+| [`mbolaric/esm-parser`](https://github.com/mbolaric/esm-parser) · [`jinzo/esm-parser`](https://github.com/jinzo/esm-parser) | **GPL-3.0** (35.149 · `3972dc9744f6`, **byte-idénticos entre sí**) | 0 | 2026-10-23 | Rust + WASM | **NO — copyleft** |
+
+### 🟢🟢 CONFIRMACIÓN CRUZADA QUE CIERRA UN ÍTEM ABIERTO DE LA FLOTA: LAS CIFRAS EN CRUDO VIAJAN, Y ESTA VEZ POR TRES INDUSTRIAS
+
+`alexgoldhoorn/legal-eta` lleva **AGPL-3.0 de 34.523 B · `0d96a4ff68ad`**. Esta flota ya había registrado
+**34.523 B · `0d96a4ff68ad`** en **`AiSophical/FairCancel`** (retail-30) y en **Open Food Facts** (pasada
+anterior de retail), **en planos sin relación entre sí**. ⇒ ***!!! **TERCER REPO, TERCERA INDUSTRIA, MISMOS
+BYTES Y MISMO HASH EN CRUDO. La recomendación de retail-30 —publicar SIEMPRE bytes en crudo y `sha256` en
+crudo, y publicar un hash normalizado SÓLO junto a su normalizador— queda CONFIRMADA por reproducción
+independiente, no por argumento.*** !!!***
+
+Y lo mismo por el lado Apache: **11.358 B · `cfc7749b96f6`** aparece hoy en **`rucinpk/driver-hours`**,
+**`traccar`** y **`timefold-solver`**, y la KB ya lo tenía en `nadir-core`. **Cuatro repos, dos industrias,
+fichero byte-idéntico.** La cadena canónica se sostiene **cuando el fichero es el canónico** — y el
+apartado siguiente muestra qué pasa cuando no lo es.
+
+### ⚠️ DOS PROYECTOS DE 8.278★ Y 1.893★ DEVUELVEN 404 EN `LICENSE` — LA REGLA DE LA LISTA DE RUTAS, OTRA VEZ
+
+`traccar/traccar` y `TimefoldAI/timefold-solver` dan **404 en `LICENSE`** y **200 en `LICENSE.txt`**.
+⇒ **Si la comprobación hubiera sido `LICENSE` a secas, los dos proyectos más grandes del substrato habrían
+quedado registrados como SIN LICENCIA.** La regla corregida en retail-30 —**probar una LISTA de nombres y
+exigir al menos un 200 antes de afirmar una ausencia**— no es una precaución teórica: **sin ella esta
+pasada habría publicado dos ausencias falsas sobre 10.171 estrellas combinadas.**
+
+### 🔴 TRAMPA SEMÁNTICA NUEVA, BARATA Y ESPECÍFICA DE ESTA INDUSTRIA: `licence` EN UN REPO DE TRANSPORTE NO ES UNA LICENCIA DE SOFTWARE
+
+Al buscar concesión en el README de [`tchophel/fds`](https://github.com/tchophel/fds) (plataforma de
+operador de autocar, **sin fichero de licencia**, README 200 ⇒ **ausencia afirmable**), los aciertos de
+`licen` eran todos **del permiso de conducir**: «*A licence that has expired removes a driver from the
+schedulable list*», `/drivers/alerts/license-expiry`. ⇒ ***!!! **EN TRANSPORTE LA PALABRA «LICENCIA» ESTÁ
+SOBRECARGADA: GREPEAR `licen` EN EL README DEVUELVE LICENCIAS DE CONDUCTOR, NO CONCESIONES DE SOFTWARE. Hay
+que leer el acierto, no contarlo** — y esta es la industria donde más fácil es publicar «tiene licencia»
+por un aviso de caducidad del carnet.*** !!!***
+
+### El cero que hay que decir: NO EXISTE SUBSTRATO DEL ITINERARIO
+
+Lo que falta no es un parser ni un solver: **falta el dato que decide la excepción.** La excepción del
+autocar se activa si el servicio es un «single occasional passenger service» de **≥6** (o **≥8**) períodos
+de 24 h — y **eso no está en el `.ddd`**: está en el programa del circuito, en el contrato de fletamento y
+en el **formulario de viaje (journey form)** que el Rgto. (CE) 1073/2009 sigue exigiendo a bordo.
+`journey form` da **GH: 1.493** y es ruido genérico; `1073/2009` da **GH: 5 y los CINCO son ruido** (cuatro
+son el prefijo DOI `10.1073/pnas`, ver `repos/trending.md`). ⇒ **CERO artefactos abiertos del formulario de
+viaje. El substrato que falta es el del lado TRAVEL, no el del lado vehículo** — y por eso el puente lo
+puede construir una práctica de travel y no una de telemática.

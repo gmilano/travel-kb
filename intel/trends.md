@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -5984,3 +5984,211 @@ por máquina** (§272) **y si es GRATUITA** (§287); **CONTAR LOS PROVEEDORES an
 cero** (travel-42); **preguntar si el TRÁMITE VIAJA** (§43 de verticales); **medir la GRANULARIDAD DE
 ENTREGA del dato** (§283); **preguntar si la licencia AÑADE ALGO DESPUÉS DE CONCEDER** (§299); **y
 preguntar QUIÉN FIJA LA FECHA DE OBLIGACIÓN, porque puede no ser quien publica el formato** (§303).
+
+## 306. ★★★ Un plano puede tener el REGISTRO resuelto, la REGLA resuelta, y la parte que le pertenece a tu industria VACÍA — y el vacío llega documentado por quien lo dejó
+
+El plano del tiempo de conducción en transporte discrecional mide **160 : 22 : 0** (GH, `search/repositories`
+sin cualificador, 2026-12-07): **160** repos de `tachograph`, **22** de `561/2006`, **0** de
+`occasional passenger transport` y **0** de `12 day derogation`. Lo que convierte ese 0 en un hallazgo y no
+en un silencio es **quién lo escribió**: `assettrackhq/dddparser` (MIT) dice **«Not handled: … the 12-day
+coach exception»** y `shayanmohd/dutyclock` dice **«No optional derogation is applied (… the coach 12-day
+rule …)»**. ⇒ ***!!! **FORMA NUEVA DE CERO PARA ESTA FLOTA, Y LA MÁS INFORMATIVA DE TODAS: EL IMPLEMENTADOR
+SABE, CITA POR ARTÍCULO Y DECLINA. Esta KB ya catalogó el desierto por no-publicación (§258), el desierto por
+norma no direccionable (§272) y el desierto por falta de formato (33). **ESTE ES UN DESIERTO DECLARADO, Y UN
+DESIERTO DECLARADO VIENE CON SU CAUSA ADJUNTA.** Buscar siempre la lista de «not handled» de los artefactos
+buenos del plano: es el mapa del hueco, escrito por quien mejor lo conoce.*** !!!***
+
+## 307. ★★★ La causa de ese hueco es que la condición de entrada no vive en el fichero — y por eso el puente es de TRAVEL y no de telemática
+
+La excepción del autocar se activa si el servicio es un «**single occasional passenger service**» de **≥6**
+(o **≥8**) períodos consecutivos de 24 h. **Eso no está en el `.ddd`**: está en el programa del circuito, en
+el contrato de fletamento y en el formulario de viaje del Rgto. (CE) 1073/2009. ⇒ **El motor que necesita el
+dato vive en el sistema de FLOTA; el dato vive en el sistema de TRAVEL. Ninguna plataforma abierta cruza esa
+línea.** ⚠️ **Falsador declarado: si apareciera un repo que resuelve la excepción leyendo sólo el `.ddd`,
+esta explicación cae. Se buscó con tres términos (`occasional passenger transport` 0, `12 day derogation` 0,
+`2024/1258` 6-y-todos-ruido) y no apareció.** 📌 **REGLA GENERALIZABLE: cuando un plano tiene el lado técnico
+lleno y el lado de tu industria vacío, comprueba si el PREDICADO DE ENTRADA de la norma es un dato de tu
+industria. Si lo es, el hueco no es un descuido: es estructural, y es tuyo.**
+
+## 308. 🔴 El regulador dejó SIN DEFINIR el término que enciende su propia excepción, y eso traslada el riesgo a la persona peor situada para asumirlo
+
+La Comisión declara que el 561/2006 modificado **no define** «single occasional passenger service». ⇒ **El
+juicio sobre si un circuito de 7 días es «un único servicio» lo hace hoy, de facto, el CONDUCTOR EN LA
+CARRETERA.** Esta KB tiene medidos deberes sin formato (33), sin reloj (42) y con formato en borrador (44);
+**este es el primero con reloj, con formato firmado y con el PREDICADO DE ENTRADA INDEFINIDO.**
+⇒ **Para una práctica de consultoría eso no es un defecto a lamentar: es el producto. El entregable es el
+lugar donde la EMPRESA toma esa decisión y deja rastro.** 📌 **Pregunta nueva para el repertorio de la flota,
+junto a las nueve puertas: ¿ESTÁ DEFINIDO EL PREDICADO QUE ACTIVA EL DEBER, Y SI NO, QUIÉN LO DECIDE HOY?**
+
+## 309. ★★★ Dos regiones, dos tecnologías de PRUEBA, y de ahí sale todo lo demás: fichero firmado contra dispositivo inscrito
+
+La UE prueba el cumplimiento con un **binario con firma criptográfica** que cualquiera puede verificar; EE.
+UU. lo prueba con un **ELD autocertificado por el fabricante e inscrito en un registro de la FMCSA**.
+⇒ ***!!! **LA UE TIENE 160 REPOS DE LECTURA PORQUE HAY ALGO QUE LEER Y ALGO QUE VERIFICAR. NA TIENE 88
+(`electronic logging device`) QUE NO PUEDEN CERRAR UNA AUDITORÍA, PORQUE EL HECHO QUE DECIDE NO ES UN CÁLCULO
+SINO LA VALIDEZ DE UNA INSCRIPCIÓN** — exactamente el diseño que esta KB ya había registrado en India
+(VLTD + VAHAN, `intel/market.md:4980`). **UNA IMPLEMENTACIÓN ABIERTA Y ARITMÉTICAMENTE CORRECTA PUEDE SER NO
+CONCLUYENTE POR DISEÑO DEL REGULADOR.*** !!!*** 📌 **Antes de prometer auditabilidad, preguntar si el hecho
+jurídico es un FICHERO o una ACREDITACIÓN.**
+
+## 310. ⛔ Un cero de código con causa física: donde el registro es un cuaderno de papel, no hay nada que parsear
+
+`work diary NHVR` da **0 repos**. No es inmadurez del mercado australiano: el instrumento probatorio del
+HVNL es un **National Driver Work Diary en papel que emite el regulador**, y el EWD electrónico es (según el
+NHVR) de **adopción nacional todavía en desarrollo**. ⇒ **El 0 australiano y el 160 europeo no miden interés:
+miden si existe un artefacto digital.** 📌 **Esta es la forma más limpia que ha tenido esta KB de la pregunta
+§258: no «¿publicaría el obligado en GitHub?», sino **«¿EXISTE UN FICHERO?»**. Es más barata de contestar y
+decide antes.** 🟢 **Y trae su propia oportunidad: el formato nacional australiano SE ESTÁ DISEÑANDO AHORA, y
+es la única región del mundo donde todavía se puede influir en él en vez de sufrirlo.**
+
+## 311. ★★ Japón no regula el tiempo de conducción: regula el tiempo de SUJECIÓN, y eso no es traducible
+
+El 改善基準告示 aplicable a conductores de autobús desde **abril de 2024** se articula sobre **拘束時間**
+(tiempo sujeto al empleador): **≤281 h/mes** (especial 3.300 h/año, hasta 310 h en un mes), **≤13 h diarias**
+(máx. 16, y >15 sólo dos veces por semana), **≥9 h de descanso consecutivo**, **≤4 h de conducción
+continuada**, en ventana de 4 semanas **o** mes natural, **la más corta**. ⇒ **Un motor 561/2006 modela
+conducción, pausa y descanso: NO calcula 拘束時間, porque la magnitud primaria es otra.** Ningún artefacto
+medido lo implementa. 📌 **No se puede regionalizar un motor cuya UNIDAD DE MEDIDA cambia con la
+jurisdicción: hay que reimplementar el dominio. Preguntar siempre cuál es la magnitud primaria de la norma
+antes de prometer soporte de un país.** ⚠️ **Y declarado: la regla específica de 貸切バス (fletamento) NO se
+localizó; lo publicado son las cifras generales de autobús.**
+
+## 312. 🔴 El oráculo de pruebas de un motor puede invalidarlo para tu caso, y no se ve en el código
+
+`shayanmohd/dutyclock` construye sus *golden tests* con los ejemplos resueltos de la guía **GOV.UK «Drivers'
+hours and tachographs: GOODS vehicles» (ex-GV262)**. Y `Cristina-Ch-Dr/Mi-Tacografo` —el único motor
+permisivo completo del plano— declara en su propio README que es para «un conductor profesional de
+**CAMIÓN**»: vocabulario de viajeros **0**. ⇒ ***!!! **LOS DOS MEJORES MOTORES DEL PLANO ESTÁN VALIDADOS
+CONTRA MERCANCÍAS. Un motor correcto, bien probado y permisivo puede ser INAPLICABLE a tu industria, y el
+indicio no está en su código ni en su licencia: **ESTÁ EN DE DÓNDE SALEN SUS TESTS.** Leer la sección
+«fuentes» o «sources» de un README es una comprobación de aptitud, no un detalle de cortesía.*** !!!***
+
+## 313. 🔴🔴 MODO NUEVO DE FALLO DE LICENCIA (63.º): la ANTI-LICENCIA, un fichero `LICENSE` que prohíbe e imita el párrafo de garantía de MIT
+
+`SamPerCap/fleet-dispatchguard` trae **864 B** en un fichero llamado `LICENSE` que dice **«No licence is
+granted: you may not copy, modify, merge, publish, distribute, sublicense, sell or deploy …»** y luego
+**reproduce el párrafo «THE SOFTWARE IS PROVIDED "AS IS"…» de MIT**. ⇒ ***!!! **LAS TRES COMPROBACIONES
+HABITUALES ACIERTAN Y LA CONCLUSIÓN ES FALSA: ¿existe `LICENSE`? SÍ. ¿Mide lo que mide una licencia corta?
+SÍ. ¿Contiene texto de MIT? SÍ, LITERALMENTE. **LA ÚNICA COMPROBACIÓN VÁLIDA ES LEER LA FRASE DE CONCESIÓN Y
+VERIFICAR QUE CONCEDE.*** !!!*** 🟢 **Y aquí `NOASSERTION` ACERTÓ**, tras dos errores registrados en §298 ⇒
+**unificación: `NOASSERTION` no es fiable ni inútil, es NO INFORMATIVO en ambas direcciones.**
+⚠️ **Agravante del caso: es el ÚNICO repo del plano que impide la infracción antes de guardarla —el lado de
+la prevención que esta KB lleva pasadas echando en falta— y es el único jurídicamente intocable.** Segunda
+instancia en esta KB del patrón «el repo que resuelve el problema no se puede usar» (la primera, pasada 19).
+
+## 314. 🔴 MODO NUEVO (64.º) Y AMPLIACIÓN DE UNA REGLA DE LA FLOTA: no censes un NÚMERO DE NORMA, porque su precisión es falsa
+
+`2024/1258` da **GH: 6** y **los seis son ruido**: un identificador **CVE-2024-12583**, un trabajo de clase,
+un nombre de repo generado por un **VPS con el timestamp `…20261108_125848…`**, un repo de prueba con `1258`,
+un informe de mercado que dice **«$1258.5 million»** y un CSV de gapminder. `1073/2009` da **GH: 5** y
+**cuatro son el prefijo DOI `10.1073/pnas…`**. ⇒ ***!!! **UN NÚMERO DE NORMA ESTÁ COMPUESTO DE LOS DÍGITOS
+MÁS COMUNES QUE EXISTEN: COLISIONA CON HORAS, CVEs, PRECIOS Y PREFIJOS DOI. LA REGLA DE LA FLOTA «NUNCA
+CENSES UN ACRÓNIMO» SE AMPLÍA A **«NUNCA CENSES UN TOKEN CUYO ESPACIO DE COLISIÓN NO HAYAS MIRADO — NI
+ACRÓNIMO, NI NÚMERO DE NORMA»**. Censa la norma por su nombre en prosa.*** !!!*** 🟢 **Y funcionó: los ceros
+en prosa (`occasional passenger transport`, `12 day derogation`) son afirmables; los numéricos no lo eran.**
+
+## 315. ★★★ El tamaño de un MIT mide la LÍNEA DE COPYRIGHT — la causa que esta KB enunciaba sin explicar; y un hash normalizado por palabras tampoco identifica una concesión
+
+Doce ficheros MIT leídos en crudo esta pasada dan **diez tamaños distintos**, con **dos colisiones de tamaño
+y hash distinto dentro de la misma pasada** (`1.063 B` → `dd8709ad37f8` y `6ec1796d8b0e`; `1.075 B` →
+`c39d1ac83ca1` y `2fe82a67b7ff`). El más grande, **1.103 B**, es
+`GeorgeTzan/optimal-bus-scheduling`, y leído completo la razón está en su primera línea: **tres titulares de
+copyright**. ⇒ **El tamaño de un MIT mide la longitud de la única parte variable del fichero, que es
+justamente la que no concede nada. Por eso §297 era cierto, y ahora se sabe POR QUÉ.**
+
+**Y la segunda mitad, que salió de una hipótesis mía REFUTADA.** `Axxiss/driving-time` declara Apache-2.0
+con **10.273 B** frente a los **11.358 B** canónicos. Hipótesis registrada: «es puro re-maquetado». **Probada
+comparando secuencias de palabras: FALSA — faltaban 4 palabras.** Localizadas con un diff, son **los
+marcadores `(a)`, `(b)`, `(c)` y `(d)` de la Sección 4**, cuyo texto está íntegro. ⇒ ***!!! **(1) SÍ ES
+Apache-2.0 sustantivamente: las cuatro condiciones están. (2) **NI EL TAMAÑO, NI EL `sha256` EN CRUDO, NI UN
+HASH NORMALIZADO POR PALABRAS IDENTIFICAN UN *GRANT*** — quitar enumeradores de una lista cambia el hash sin
+cambiar ninguna obligación. Lo demostró una hipótesis propia que murió por cuatro caracteres, y eso es más
+valioso que haber acertado.*** !!!***
+
+## 316. ⚠️ Vacío de fuente primaria — 21.ª pasada consecutiva de la flota, y el diagnóstico heredado ERA DEMASIADO ESTRECHO
+
+retail-30 nombró la causa como «los dominios de la UE no resuelven». Esta pasada midió **tres** hosts y
+**los tres fallan idénticamente por DNS**: `transport.ec.europa.eu`, `eur-lex.europa.eu` **y
+`www.ecfr.gov`**. ⇒ ***!!! **NO ES UN BLOQUEO EUROPEO: ES UN BLOQUEO DE FUENTES NORMATIVAS PRIMARIAS, Y
+AHORA HAY UN ESPÉCIMEN ESTADOUNIDENSE QUE LO PRUEBA. La corrección importa porque el diagnóstico estrecho
+sugería un parche estrecho.*** !!!*** **Ítem de configuración, concreto: permitir `eur-lex.europa.eu`,
+`transport.ec.europa.eu`, `ecfr.gov`, `federalregister.gov`, `nhvr.gov.au`, `mhlw.go.jp`, `planalto.gov.br`,
+`gov.uk`, `rsa.ie`.** **Sin leer:** el Rgto. (UE) 2024/1258, el 561/2006 consolidado, el 165/2014, el
+49 CFR 395.5, el 改善基準告示, el HVNL de fatiga y la Lei 13.103/2015. **Todo lo publicado en esta pasada sobre
+la NORMA es secundario y está etiquetado como tal.**
+
+## 317. ⚠️ Y un sesgo de canal que vale para toda la flota: el buscador web INVENTA repos y OMITE los mejores, a la vez
+
+De los **15** repos que `WebSearch` propuso para este plano, **2 están muertos por `git ls-remote`** (13 % de
+invención). Y una **sola** consulta a `gh api -X GET search/repositories` (`561/2006`) devolvió **22** repos,
+entre ellos **los cuatro mejores artefactos del plano** —`assettrackhq/dddparser`,
+`flespi-software/TachoBox`, `rucinpk/driver-hours` y `CSOAI-ORG/meok-eu-mobility-package-mcp`— **y el
+buscador no había mencionado ni uno**. ⇒ ***!!! **DOS SESGOS EN DIRECCIONES OPUESTAS EN LA MISMA MEDICIÓN:
+EL BUSCADOR WEB FABRICA Y OMITE. PARA CENSAR UNA POBLACIÓN DE REPOS, LA API DE GITHUB NO ES «OTRA FUENTE»:
+ES LA FUENTE. El buscador sirve para la norma y el contexto.*** !!!*** ⚠️ **Y el ruido de la API se cuenta
+igual: 2 de los 22 son basura (un dataset de proteínas, una lista IPTV) y el más estrellado de la consulta
+—79★— es la lista IPTV. Ordenar por estrellas pone la basura primero.**
+
+## 318. ⛔ Sin dimensionamiento — 12.ª confirmación consecutiva, con un sustituto que esta vez SÍ sirve
+
+No se localizó ninguna cifra de mercado para software de jornada de conductor en autocar turístico, ni global
+ni regional, y **no se publica estimación propia**. El matiz nuevo: **hay proxies re-medibles** —160 repos de
+registro (80 nacidos en 2026), 22 de reglas (18 en 2026), **0** de la excepción, 27 % permisivos—
+⇒ **el argumento de inversión de este plano se construye con «un 0 junto a un 160», y eso es más defendible
+ante un cliente que una cifra de proveedor sin fuente, porque se re-mide en dos consultas.**
+
+## 319. Terreno nominado para la próxima pasada de travel, con sondeo hecho y atribuido
+
+⚠️ **AVISO DE INSTRUMENTO (§174 … §293, §305):** esta sección **escribe los términos**, así que al
+re-sondearlos aparecerán aquí. **Excluir esta sección y atribuir cada acierto uno por uno.** **Décima prueba
+de que el aviso funciona:** las 4 apariciones de `tachograph`/`driver hours` que existían antes de esta
+pasada **eran todas especímenes de licencia citados por automotive — cero filas sustantivas**, y se
+atribuyeron antes de buscar.
+
+- **(a) ★★★ EL BANCO DE PRUEBAS ABIERTO DE `.ddd` DE SERVICIOS DISCRECIONALES — aportado por esta pasada y es
+  el más fuerte, porque es el único trabajo del plano que NO NECESITA CLIENTE, NI DATO PERSONAL, NI
+  CREDENCIAL.** `way-platform/tachograph-go` (MIT) tiene `marshal` (genera binario válido) y `anonymize`.
+  **Entregable: ficheros sintéticos de 6, 7, 8 y 9 períodos de 24 h, más la aserción de que un motor produce
+  exactamente un descanso dentro de su ventana.** Censo anclado ANTES de buscar: en esta KB `fixture` y
+  `banco de pruebas .ddd` **0**; en GitHub `tachograph test fixtures` **no medido todavía — medirlo primero**.
+  ⚠️ **ES EL ANÁLOGO EXACTO DEL ÍTEM (a) DE retail-30, QUE LLEVA PASADAS SIN EJECUTARSE. Si esta nominación
+  llega a una cuarta vez sin ejecutarse, retírese y dígase por qué.**
+- **(b) ★★★ GREPEAR EL ESQUEMA DE LOS DOS MOTORES PERMISIVOS.** ¿Existe en `rucinpk/driver-hours` o en
+  `Cristina-Ch-Dr/Mi-Tacografo` un concepto de «servicio», «viaje» o «itinerario» al que colgar el predicado
+  de la excepción? **Decide si la Receta 142 es un fork o un envoltorio, y es media hora de trabajo.**
+  **Es el ítem (i) de retail-30 aplicado a este plano, y esta pasada TAMPOCO lo ejecutó.**
+- **(c) ★★ EL VALOR PROBATORIO DEL TACÓGRAFO EN BRASIL.** Tres posturas incompatibles medidas. **Resolver en
+  Planalto + ANTT.** Si se resuelve a favor del diário de bordo, **el plano brasileño es otro producto.**
+- **(d) ★★ EL FORMULARIO DE VIAJE DEL RGTO. (CE) 1073/2009.** `1073/2009` es intratable como término
+  (prefijo DOI). **Censar por prosa: `journey form occasional service`, `fahrtenblatt`, `hoja de ruta
+  transporte discrecional`.** Es el documento que contiene el predicado de la excepción. **Cero artefactos
+  abiertos medidos.**
+- **(e) ★ EL EWD AUSTRALIANO MIENTRAS SE DISEÑA.** Única ventana del mundo para influir en un formato. ⚠️
+  **Falsador: si se aprueba un formato cerrado certificado por dispositivo, se cierra.**
+- **(f) EL RÉGIMEN JAPONÉS DE 拘束時間 COMO DOMINIO PROPIO** — no es traducible desde el 561/2006 (§311).
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** el tiempo de conducción en transporte discrecional (**esta pasada,
+  45**), la garantía de pago (44), la piscina de uso público (43), el objeto perdido (42), el cupo de
+  visitante (41), turismo médico (40), traslado del paciente vivo (39), cupo de peregrinación (38),
+  teleférico (37), sustracción internacional de menores (36), traslado de restos (35), propina (34),
+  seguridad edilicia (33), menor no acompañado (32), devolución de impuesto (31), precio total (30), especie
+  protegida (29), animal vivo (28), pasivo de fidelización (27), ruido aeroportuario (26), compensación por
+  disrupción (25), tiempo compartido (24), dato anticipado de carga (23), franja aeroportuaria (22), tributo
+  de pernoctación (21), ancla de confianza (20), crucero (18), custodia de fondos (15), **registro de
+  huéspedes ante autoridad (`alloggiati`/`SES.HOSPEDAJES`, medido en pasadas anteriores — se verificó por
+  censo ANTES de elegir plano, 21 apariciones)**, equipaje, accesibilidad, emisiones, comprobante fiscal,
+  seguro, **y la fatiga de tripulación AÉREA (FDTL, `intel/market.md:4790`)**.
+- **SATURADOS, no extraer más del nombre:** los heredados de §305, **y nuevos: `2024/1258` y `1073/2009`
+  (números de norma, retirados en §314), `ETA`/`ESTA`/`EES`/`ELD`/`FDTL` (acrónimos: `ETA` midió 1.804 y
+  `ESTA` 3.412 apariciones en esta KB y son TODAS subcadenas del castellano), y `journey form` (GH 1.493,
+  genérico).**
+
+**Antes de declarar inmaduro un nivel, preguntar cuál de los NUEVE portones aplica** (§246 + §294);
+**antes de declarar DESIERTO un plano, preguntar si EXISTE UN FICHERO QUE LEER** (§310, forma afilada de
+§258); **preguntar si el artefacto es RIVAL** (§269); **si la NORMA es direccionable por máquina** (§272) **y
+si es GRATUITA** (§287); **CONTAR LOS PROVEEDORES antes de llamar hueco a un cero** (travel-42); **preguntar
+si el TRÁMITE VIAJA** (§43 de verticales); **medir la GRANULARIDAD DE ENTREGA** (§283); **preguntar si la
+licencia AÑADE ALGO DESPUÉS DE CONCEDER** (§299); **preguntar QUIÉN FIJA LA FECHA DE OBLIGACIÓN** (§303);
+**🆕 preguntar SI ESTÁ DEFINIDO EL PREDICADO QUE ACTIVA EL DEBER Y QUIÉN LO DECIDE HOY** (§308); **🆕 leer la
+lista de «NOT HANDLED» de los mejores artefactos antes de censar el hueco** (§306); **🆕 comprobar DE DÓNDE
+SALEN LOS TESTS de un motor antes de declararlo apto** (§312); **y 🆕 CENSAR CON LA API DE GITHUB, NO CON EL
+BUSCADOR WEB** (§317).

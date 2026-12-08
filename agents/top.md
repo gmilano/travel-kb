@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -3859,3 +3859,125 @@ elegibilidad, intercambio de siniestros) o por ESTATUTO, nunca por el nombre del
 `guarantee of payment in:name,description,readme` da **153.420** — **mil veces más**. El cualificador no
 restringe: **ENSANCHA**, porque mete el cuerpo del README. ⚠️ **REGLA: en esta KB `total_count` sin
 cualificador y con `in:…` NO SON COMPARABLES; etiquetar cuál se usó, como §270 ordenó para `KB:` / `GH:`.**
+
+## Pasada 45 — el plano del TIEMPO DE CONDUCCIÓN Y DESCANSO en el transporte discrecional de viajeros: la excepción que existe SÓLO para el turismo es la única pieza que nadie implementó
+
+**Instrumento declarado:** existencia por **`git ls-remote --exit-code <url> HEAD`** (13/15 especímenes vivos,
+**6/6 controles negativos inventados ANTES de buscar, muertos**, y 2 controles frescos más al publicar);
+metadatos por **`gh api -X GET search/repositories -f q='repo:<slug>'`**; licencia **leyendo el fichero en
+crudo** por `raw.githubusercontent.com`, **bytes en crudo y `sha256` en crudo**, con el instrumento
+**auto-probado antes de apuntarlo a un repo real** (200 sobre un fichero existente, 404 sobre una ruta
+inventada). ⛔ **`curl -sI https://github.com/...` NO SE USÓ: esta flota ya midió dos veces que devuelve
+403 tanto a un repo vivo como a uno inventado y por tanto no transporta información.**
+
+⚠️ **Proveniencia:** mediciones tomadas el **2026-12-07**; bloque publicado el **2026-12-08**.
+
+### El plano, y por qué es de travel y no de automotive
+
+El **transporte discrecional de viajeros** —el autocar de turismo, el circuito, el traslado— es el único
+modo de transporte al que la UE le escribió una **excepción propia** a las reglas de conducción y descanso:
+el **Reglamento (UE) 2024/1258**, que modifica el 561/2006. Esta KB ya tenía el plano **aéreo** de la fatiga
+de tripulación (FDTL de la DGCA, `intel/market.md:4790`). **El plano de CARRETERA nunca se había medido**, y
+el censo lo confirma: `tiempo de descanso` **0**, `transporte discrecional` **0**, `occasional passenger
+transport` **0**, `smart tachograph` **0**, `561/2006` **0**, `AETR` **0**, `2024/1258` **0** en toda la KB
+antes de esta pasada. Las **4 apariciones** de `tachograph`/`driver hours` que sí existían **se atribuyeron
+una por una y NINGUNA es una fila sustantiva**: son `jugglingcats/tachograph-reader`, `mbolaric/esm-parser`,
+`lfeabreu/cronotacografoAPI` y `rucinpk/driver-hours` **citados como especímenes de licencia por la KB de
+automotive**, en cadenas de bytes y en modos de fallo. ⇒ **El plano estaba nombrado y no estaba trabajado.**
+
+### 🥇🥇 EL HALLAZGO CENTRAL: LA EXCEPCIÓN DEL AUTOCAR APARECE EXACTAMENTE DOS VECES EN TODO EL CÓDIGO ABIERTO, Y LAS DOS SON UNA LISTA DE «NO IMPLEMENTADO»
+
+| Artefacto | Licencia (leída) | Qué dice, literal | Consecuencia |
+|---|---|---|---|
+| [`assettrackhq/dddparser`](https://github.com/assettrackhq/dddparser) | **MIT** (1.079 B · `1c8834c1319e`) | «**Not handled**: ferry/train interruptions (Art. 9), exemptions and derogations (Art. 3, 12, 13), compensation of reduced weekly rests, **the 12-day coach exception**» | El mejor parser+comprobador del plano **excluye la excepción por escrito** |
+| [`shayanmohd/dutyclock`](https://github.com/shayanmohd/dutyclock) | **NINGUNA** (ausencia probada: 11 variantes 404, 4 rutas de control 200, y **cero concesión en el README**) | «**No optional derogation is applied** (ferry or train interruptions, multi-manning, **the coach 12-day rule**, consecutive reduced weekly rests abroad)» | El único motor que cubre 561/2006 + AETR + GB + tiempo de trabajo **es jurídicamente intocable** |
+
+⇒ ***!!! **ESTO NO ES UN CERO: ES UN CERO DOCUMENTADO Y DELIBERADO. El código abierto de este plano
+CONOCE la excepción del autocar, la CITA POR SU NOMBRE Y POR SU ARTÍCULO, y la DEJA FUERA A PROPÓSITO. Esta
+KB ha registrado planos desiertos porque el obligado no publica (§258) y planos donde el deber no es
+direccionable por máquina (§272). **ESTA ES UNA FORMA NUEVA Y MÁS INFORMATIVA: EL IMPLEMENTADOR SABE,
+NOMBRA Y DECLINA.** Un cero así viene con su propia causa adjunta, y la causa es medible.*** !!!***
+
+**Y la causa, como hipótesis con falsador declarado:** la excepción depende de hechos que **el fichero del
+tacógrafo no contiene** — si el servicio es un «**single occasional passenger service**» de **≥6** o **≥8**
+períodos consecutivos de 24 h. La propia Comisión declara que el 561/2006 modificado **NO DEFINE** «single
+occasional passenger service». ⇒ **La regla no es computable desde el registro; necesita el ITINERARIO.**
+⚠️ **FALSADOR: si apareciera un repo que implementa la excepción leyendo sólo el `.ddd`, esta explicación
+cae. Buscado con `occasional passenger transport` (GH: 0), `12 day derogation` (GH: 0) y `2024/1258`
+(GH: 6, **los 6 ruido, atribuidos uno por uno**) — no apareció.**
+
+### El lado del REGISTRO: rico, vivo y permisivo (el `.ddd` está resuelto)
+
+| Agente / herramienta | Licencia (bytes · `sha256`) | ★ | Último push | Qué hace |
+|---|---|---|---|---|
+| 🥇 [`assettrackhq/dddparser`](https://github.com/assettrackhq/dddparser) | **MIT** (1.079 · `1c8834c1319e`) | 3 | 2026-11-30 | TS/Node+navegador; `.ddd`/`.v1b`/`.c1b`/`.tgd`; **todas** las tarjetas (conductor, taller, control, empresa), G1/G2/G2v2; **verificación de firma**; comprueba Art. 6-8 y gradúa por **Anexo I del Rgto. (UE) 2016/403** |
+| 🥇 [`way-platform/tachograph-go`](https://github.com/way-platform/tachograph-go) | **MIT** (1.081 · `f3fe3e99f1c9`) | 18 (**18 forks**) | 2026-10-14 | SDK Go + CLI: `unmarshal` → `authenticate` → `parse` → **`anonymize`** → `marshal` de vuelta a binario. Declara inspirarse en `jugglingcats` |
+| ★★★ [`Syax89/DDDTachograph_Reader`](https://github.com/Syax89/DDDTachograph_Reader) | **MIT** (1.063 · `dd8709ad37f8`) | 19 | **2026-12-07** | Analizador Python: decodificación completa, **verificación de firma**, G1/G2/G2.2, explorador en árbol |
+| ★★★ [`flespi-software/TachoBox`](https://github.com/flespi-software/TachoBox) | **MIT** (1.063 · `6ec1796d8b0e`) | 3 | 2026-12-03 | Visor web `.ddd`→JSON **con motor 561/2006 incorporado**; publicado por **flespi, un proveedor real de telemática** — no un aficionado |
+| ★ [`kothanromeo/tacho-ddd-tools`](https://github.com/kothanromeo/tacho-ddd-tools) | **MIT** (1.070 · `1a032916b9af`) | 0 | 2026-11-12 | FR; lee tarjeta de conductor y controla conducción/descanso |
+| ★ [`89transfers/tachocheck`](https://github.com/89transfers/tachocheck) | **MIT** (1.077 · `5a1ab83a9ece`) | 0 | 2026-09-01 | Go; ES; `.ddd`/`.tgd`; hallazgos **con gravedad según 2016/403** |
+| ⚠️ [`jugglingcats/tachograph-reader`](https://github.com/jugglingcats/tachograph-reader) | **MIT, SÓLO EN EL README** — `LICENSE` **ausente** sobre **11 variantes**, con **2 rutas de control en 200** | **95** (**64 forks**) | 2020-12-07 | C#; **el ancestro del plano** (cita la EEC 3821/85). Lo heredó de su padrino fallecido, James «Walter» Boyle |
+| ⚠️ [`mbolaric/esm-parser`](https://github.com/mbolaric/esm-parser) | **GPL-3.0** (35.149 · `3972dc9744f6`) | 0 | 2026-10-23 | Rust + CLIs; G1/G2; compila a WASM. **Copyleft: no entra en el entregable** |
+| ⚠️ [`jinzo/esm-parser`](https://github.com/jinzo/esm-parser) | **GPL-3.0** (35.149 · `3972dc9744f6`) | **metadatos NO MEDIDOS** (la API devolvió vacío) | — | Fork byte-idéntico en licencia al anterior. **Vivo por `ls-remote`; un vacío de la API NO es una ausencia** |
+| ⛔ [`Kinglong84/TachoVision-Pro`](https://github.com/Kinglong84/TachoVision-Pro) | **sin fichero de licencia** | 4 | 2026-10-20 | IT; Python; analizador de tarjeta. Sin concesión ⇒ **no usable** |
+
+**Siete filas MIT y una MIT-en-README sobre el registro. El `.ddd` no hay que escribirlo: hay que elegirlo.**
+
+### El lado de la REGLA: existe, es permisivo, y está escrito para el CAMIÓN
+
+| Motor | Licencia (bytes · `sha256`) | Último push | Alcance **medido**, no supuesto |
+|---|---|---|---|
+| 🥇 [`rucinpk/driver-hours`](https://github.com/rucinpk/driver-hours) | **Apache-2.0** (11.358 · `cfc7749b96f6`) | 2026-09-17 | Python puro, **cero dependencias**; 561/2006 **y 2002/15/CE**: turnos, pausas, infracciones, factibilidad. **Esta KB ya lo tenía como espécimen de licencia por automotive; hoy pasa a ser fila sustantiva** |
+| ★★★ [`Cristina-Ch-Dr/Mi-Tacografo`](https://github.com/Cristina-Ch-Dr/Mi-Tacografo) | **MIT** (1.088 · `ce7ef3934e5d`) | 2026-12-03 | Kotlin, **arquitectura hexagonal con el dominio en Kotlin puro** (el motor se prueba sin emulador). Diaria/semanal/bisemanal, pausas, descansos **fraccionado 3+9**, reducidos y **compensaciones**. 🔴 **Su propio README dice «conductor profesional de CAMIÓN»: vocabulario de viajeros = 0** |
+| ★★★ [`CSOAI-ORG/meok-eu-mobility-package-mcp`](https://github.com/CSOAI-ORG/meok-eu-mobility-package-mcp) | **MIT** (1.090 · `877954ab0553`) | **2026-12-07** | **Servidor MCP** — la capa agentic del plano. 561/2006, **Smart Tachograph 2**, cabotaje 3-en-7, retorno a base de 4 semanas, Posted Workers, declaraciones IMI; 27 EM + UK/EFTA/EEE. **Todo concepto de MERCANCÍA/cabotaje; nada de viajeros** |
+| ⚠️ [`alexgoldhoorn/legal-eta`](https://github.com/alexgoldhoorn/legal-eta) | **AGPL-3.0** (34.523 · `0d96a4ff68ad`) | 2026-10-19 | Planificador: inserta pausas y descansos en una ruta y devuelve una **ETA legal**. **AGPL ⇒ fuera del entregable; úsese como oráculo de pruebas** |
+| ⛔ [`SamPerCap/fleet-dispatchguard`](https://github.com/SamPerCap/fleet-dispatchguard) | **ANTI-LICENCIA** (864 · `2ed86de383e4`) | 2026-12-01 | **Rechaza una asignación ilegal ANTES de guardarla** — el lado de la PREVENCIÓN que esta KB lleva pasadas echando en falta. Y es **el único repo que no se puede ni tocar** (ver abajo) |
+| ⚠️ [`GeorgeTzan/optimal-bus-scheduling`](https://github.com/GeorgeTzan/optimal-bus-scheduling) | **MIT** (1.103 · `688597aaabe8`) | 2026-11-16 | Python; **programación de autobuses y conductores para los KTEL griegos** con solver de optimización. 🔴 **La comprobación legal de horas la promete la DESCRIPCIÓN y el README NO la sustancia: queda NO VERIFICADA** |
+| ⛔ [`hugodscarvalho/drivtime`](https://github.com/hugodscarvalho/drivtime) | **MIT** (1.075 · `c39d1ac83ca1`) | **2021-12-08** | **6 KB**. Resume las reglas; no calcula. **Muerto hace 5 años** |
+| ⛔ [`fewieden/AoA-Generator`](https://github.com/fewieden/AoA-Generator) | **MIT** (1.075 · `2fe82a67b7ff`) | **2016-05-21** | Genera el **formulario de Atestación de Actividades** (561/2006 o AETR). Muerto hace 10 años, **pero es el único artefacto del plano que produce un DOCUMENTO OFICIAL** |
+| ⛔ [`Axxiss/driving-time`](https://github.com/Axxiss/driving-time) | **Apache-2.0** (10.273 · `73ba74dfaa52`) | **ARCHIVADO**, 2014-06-23 | Java. Su licencia es el hallazgo, no el código (ver `repos/trending.md`) |
+| ⛔ [`skanderk/driver-breaks`](https://github.com/skanderk/driver-breaks) | **sin fichero de licencia** | 2026-02-05 | TS; **sólo el Art. 7** (pausas) |
+| ⛔ [`Vols40/561_2006_expert`](https://github.com/Vols40/561_2006_expert) | **sin fichero de licencia** | 2026-09-09 | JS; **sin descripción**. Se lista por honestidad del censo, no como hallazgo |
+
+### 🔴 EL REPO QUE RESUELVE EL PROBLEMA Y NO SE PUEDE USAR — SEGUNDA INSTANCIA EN ESTA KB, Y ESTA VEZ EL FICHERO SE LLAMA `LICENSE`
+
+`SamPerCap/fleet-dispatchguard` trae un fichero **llamado `LICENSE`, de 864 bytes**, que dice literalmente:
+**«No licence is granted: you may not copy, modify, merge, publish, distribute, sublicense, sell or deploy
+this software or any part of it, nor use it to provide a service, without prior written permission»** — y
+después **copia el párrafo de garantía de MIT**, con lo que *parece* MIT a ojo y a `head`. La API dice
+`NOASSERTION`. ⇒ ***!!! **UN FICHERO `LICENSE` PUEDE SER UNA ANTI-LICENCIA: UNA PROHIBICIÓN VESTIDA CON EL
+NOMBRE DE FICHERO DE UNA CONCESIÓN. La comprobación «¿tiene LICENSE?» da **SÍ**. La comprobación «¿tiene
+`LICENSE` con texto de garantía MIT?» da **SÍ**. Y no hay concesión ninguna.*** !!!*** 🟢 **Y la cara buena:
+aquí `NOASSERTION` ACERTÓ** — esta KB registró en §298 dos veces que se equivocaba. **La etiqueta no es
+fiable en ninguna dirección; sólo leer los bytes lo es.**
+
+### ⛔ UNA FILA QUE NO ES DE ESTE PLANO, Y SE DICE EN VEZ DE CALLARLA
+
+[`hmatthias25/TruckSimDispatcher`](https://github.com/hmatthias25/TruckSimDispatcher) (**sin licencia**,
+push 2026-11-22) salió en la búsqueda de «motor 561/2006» y **es una herramienta para un VIDEOJUEGO**
+(American Truck Simulator / ETS2): su *issue* #270 propone construir el motor de horas de la UE **para el
+juego**. ⇒ **ESPECIE NUEVA DE RUIDO EN ESTA KB: EL SIMULADOR. El motor de cumplimiento más deseado del
+plano se está escribiendo para un juego antes que para una empresa de autocares** — lo cual es a la vez
+ruido de censo y un dato sobre dónde está la energía de los desarrolladores.
+
+### ⚠️ Y UN ARTEFACTO QUE SE AUTOCALIFICA, COMO EL CATÁLOGO CC-BY DE retail-30
+
+[`canicboban-source/Tacho-Command`](https://github.com/canicboban-source/Tacho-Command) (**sin licencia**,
+push 2026-11-27, 353 tests, despliegue real en Cloudflare) declara en su propio README:
+**«DDD signature/certificate validation is not implemented»** y **«CSV is a user overview, not an official
+signed DDD file»**, y marca la verificación física como **«Pending»**. ⇒ **Segundo artefacto que esta flota
+encuentra que PUBLICA SU PROPIO ESTADO DE CONFIANZA. Es razón para fiarse del publicador y razón para NO
+meterlo en una decisión de cumplimiento. La regla de retail-30 se aplica sin cambios: pon el campo en el
+pipeline y corta el build con él.**
+
+### Lo que el censo mide, con el cualificador etiquetado
+
+**GH: `search/repositories` SIN cualificador** (nombre/descripción/temas), medido el 2026-12-07:
+`tachograph` **160** · `561/2006` **22** · `DDD tachograph` **17** · `coach driver hours` **3** ·
+`passenger transport compliance` **2** · `smart tachograph` **1** · `work diary fatigue` **1** ·
+**`occasional passenger transport` 0** · **`12 day derogation` 0**.
+⇒ ***!!! **EL REGISTRO TIENE 160 REPOS, LA REGLA TIENE 22, Y LA EXCEPCIÓN QUE EXISTE SÓLO PARA EL TURISMO
+TIENE 0. 160 : 22 : 0.** La parte del plano que pertenece a travel es exactamente la parte vacía.*** !!!***
+🟢 **Y es un plano JOVEN y en crecimiento medible: `tachograph created:>2026-01-01` = **80 de 160 (50 %)** y
+`561/2006 created:>2026-01-01` = **18 de 22 (82 %)**. La oferta abierta de este plano se escribió **este
+año**, después de que cayeran los plazos de retroadaptación del tacógrafo inteligente 2.**

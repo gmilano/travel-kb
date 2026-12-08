@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -10,6 +10,124 @@ updated: 2026-12-06
 > Este archivo sigue **repos de infraestructura y plataforma**. Para agentes y skills ver
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
+
+## 2026-12-08 — cuadragesimoquinta pasada (plano del tiempo de conducción en transporte discrecional: el modo 63.º es una ANTI-LICENCIA llamada `LICENSE`, el 64.º es un número de norma que colisiona con un prefijo DOI, y una hipótesis MÍA sobre Apache-2.0 murió por cuatro palabras)
+
+**Instrumento declarado:** todas las cifras son **bytes EN CRUDO** y **`sha256` EN CRUDO** del fichero de
+licencia. Lector **auto-probado antes de usarlo** (200 sobre fichero existente, 404 sobre ruta inventada).
+Existencia por **`git ls-remote --exit-code <url> HEAD`**: **13/15 + 12/12 especímenes vivos**, **6/6
+controles negativos inventados ANTES de buscar + 2/2 frescos, muertos**. ⛔ `curl -sI` no se usó.
+⚠️ **PROVENIENCIA DE LAS CIFRAS:** todas las mediciones de esta pasada (censos, `ls-remote`, metadatos y
+lecturas de licencia) se tomaron el **2026-12-07**; el bloque se publica el **2026-12-08**. Donde una fila
+dice `push = 2026-12-07` significa *el mismo día de la medición*, no «hoy».
+
+**Estado del contador de modos:** la serie llega a **62 numerados**; la pasada 44 describió un modo nuevo
+(rider de jurisdicción sobre copyleft de red) **sin numerarlo**. Esta pasada **no se lo asigna** y añade
+los suyos como **63.º y 64.º**. ⚠️ **Sucesor: el rider de la 44 sigue SIN NÚMERO — no lo asignes dos veces.**
+
+### 🔴🔴 MODO 63.º — LA ANTI-LICENCIA: UN FICHERO LLAMADO `LICENSE` QUE PROHÍBE EN VEZ DE CONCEDER, Y QUE IMITA EL PÁRRAFO DE GARANTÍA DE MIT
+
+[`SamPerCap/fleet-dispatchguard`](https://github.com/SamPerCap/fleet-dispatchguard) — **864 B ·
+`2ed86de383e4`**, API: `NOASSERTION`. Texto completo leído. Dice:
+
+> «Copyright (c) 2026 Samuel P.C. All rights reserved. This repository is published so that its code,
+> tests and documentation can be **read and evaluated**. **No licence is granted**: you may not copy,
+> modify, merge, publish, distribute, sublicense, sell or deploy this software or any part of it, nor use
+> it to provide a service, without prior written permission from the copyright holder.»
+
+Y **a continuación reproduce el párrafo «THE SOFTWARE IS PROVIDED "AS IS"…» de MIT**, que es exactamente la
+parte de MIT que un lector apresurado reconoce.
+
+⇒ ***!!! **POR QUÉ ES UN MODO Y NO «UN REPO PROPIETARIO»: LAS TRES COMPROBACIONES QUE ESTA KB USA DAN TODAS
+EL RESULTADO EQUIVOCADO. «¿Existe un fichero `LICENSE`?» → **SÍ**. «¿Mide lo que mide una licencia corta?»
+→ **SÍ** (864 B, orden de magnitud de MIT). «¿Contiene el texto de garantía de MIT?» → **SÍ, LITERALMENTE**.
+La única comprobación que acierta es **LEER LA FRASE DE CONCESIÓN Y COMPROBAR QUE CONCEDE**. Un fichero
+`LICENSE` no es una licencia: es un fichero con ese nombre.*** !!!***
+
+🟢 **Y el contrapunto que hay que registrar porque corrige a esta KB: aquí `NOASSERTION` ACERTÓ.** El §298
+registró dos veces que `NOASSERTION` se equivocaba. **Conclusión unificada: `NOASSERTION` no es ni fiable ni
+inútil — es NO INFORMATIVO, y en las dos direcciones. Leer los bytes es el único canal.**
+
+### 🔴 MODO 64.º — EL HOMÓNIMO NUMÉRICO: UN NÚMERO DE NORMA QUE COLISIONA CON TIMESTAMPS, CVEs, PRECIOS Y PREFIJOS DOI
+
+Esta flota lleva cuatro pasadas repitiendo «**nunca censes un acrónimo**». Esta pasada encuentra la versión
+**numérica** del mismo defecto, y es peor porque un número de norma *parece* un término de alta precisión.
+
+| Término censado | GH (sin cualificador) | Atribución uno por uno | Reales |
+|---|---|---|---|
+| **`2024/1258`** (el Rgto. de la excepción del autocar) | **6** | `CVE-2024-12583` · `infor2024-125804` (trabajo de clase) · `adibcloud2024_20261108_125848_794347` (**timestamp de un VPS**) · `testrepo_2024-04-21_1258` · informe de mercado donde pone **«$1258.5 million»** · CSV de gapminder con un `1258` dentro | **0** |
+| **`1073/2009`** (el Rgto. del formulario de viaje) | **5** | **cuatro son el prefijo DOI `10.1073/pnas…`** · dos volcados de `dxdiag` | **0** |
+
+⇒ ***!!! **`2024/1258` ENCUENTRA LA HORA `12:58:48`, UN IDENTIFICADOR CVE Y UN PRECIO EN MILLONES; `1073/2009`
+ENCUENTRA EL PREFIJO DOI DE *PNAS*. **UN NÚMERO DE NORMA ESTÁ HECHO DE LOS DÍGITOS MÁS COMUNES QUE EXISTEN,
+ASÍ QUE SU PRECISIÓN APARENTE ES FALSA.** Censa la norma **por su nombre en prosa** (`occasional passenger
+transport`, `12 day derogation` — ambos **0**, y ESE cero sí es afirmable), nunca por su número.*** !!!***
+📌 **AMPLIACIÓN DE LA REGLA DE LA FLOTA: «nunca censes un acrónimo» pasa a ser «NUNCA CENSES UN TOKEN CUYO
+ESPACIO DE COLISIÓN NO HAYAS MIRADO — ni acrónimo, NI NÚMERO DE NORMA».**
+
+### 🔴🔴 UNA HIPÓTESIS MÍA SOBRE Apache-2.0 MURIÓ DENTRO DE LA MISMA PASADA, Y ES LA PARTE QUE HAY QUE IMITAR
+
+`Axxiss/driving-time` declara Apache-2.0 y su fichero mide **10.273 B · `73ba74dfaa52`** — **1.085 B MENOS**
+que la cadena canónica de **11.358 B · `cfc7749b96f6`**. Leí la cabecera y la cola: empieza bien y acaba con
+el boilerplate correcto, pero **el sangrado es distinto y las líneas están re-ajustadas**.
+
+**HIPÓTESIS QUE REGISTRÉ: «el déficit es puro espacio en blanco; es un Apache-2.0 re-maquetado».**
+**LA PROBÉ en vez de publicarla:** normalicé los dos ficheros a su **secuencia de palabras** (`[A-Za-z0-9]+`,
+minúsculas) y comparé.
+
+| | bytes en crudo | palabras | hash de la secuencia de palabras |
+|---|---|---|---|
+| `Axxiss/driving-time` | **10.273** | **1.604** | `a6fb6ca70ec9` |
+| canónico (`rucinpk/driver-hours`) | **11.358** | **1.608** | `95f35d79ea3b` |
+
+**LA HIPÓTESIS ERA FALSA: faltan CUATRO PALABRAS.** Las localicé con un diff de secuencias y son
+**exactamente los marcadores de lista `(a)`, `(b)`, `(c)` y `(d)` de la Sección 4** —las cuatro condiciones
+de redistribución—, cuyo **texto está íntegro y palabra por palabra**. El fichero perdió **1.081 B de
+sangrado + 4 B de enumeradores**.
+
+⇒ ***!!! **DOBLE LECCIÓN. (1) SUSTANTIVAMENTE SÍ ES Apache-2.0: las cuatro condiciones están, así que el
+repo es usable por licencia (y no por código: está ARCHIVADO desde 2014-06-23). (2) **Y UN HASH NORMALIZADO
+POR PALABRAS TAMPOCO IDENTIFICA UNA CONCESIÓN**, porque quitar los enumeradores de una lista cambia el hash
+**sin cambiar ninguna obligación**. Esta KB elevó a ley en §297 que «el tamaño no identifica el texto».
+**HOY SE EXTIENDE: NI EL TAMAÑO EN BYTES, NI EL HASH EN CRUDO, NI UN HASH NORMALIZADO POR PALABRAS
+IDENTIFICAN UN *GRANT*. Sólo leer la cláusula lo hace.** Y lo que lo demostró no fue un acierto: fue una
+hipótesis mía refutada por su propia prueba, por un margen de cuatro caracteres.*** !!!***
+
+### 🟢 CONFIRMACIONES DE CADENA, CONTADAS UNA POR UNA
+
+- **AGPL-3.0 34.523 B · `0d96a4ff68ad`** en `alexgoldhoorn/legal-eta`. **Tercer repo y TERCERA INDUSTRIA**
+  con el mismo par (retail: `AiSophical/FairCancel` y Open Food Facts). **Las cifras en crudo viajan.**
+- **GPL-3.0 35.149 B · `3972dc9744f6`** en `mbolaric/esm-parser`, `jinzo/esm-parser` y
+  `lfeabreu/cronotacografoAPI`. Esta KB ya lo tenía en **siete** repos y tres industrias ⇒ **ahora DIEZ
+  repos y CUATRO industrias**, y los tres de hoy contados uno por uno.
+- **Apache-2.0 11.358 B · `cfc7749b96f6`** en `rucinpk/driver-hours`, `traccar` y `timefold-solver`
+  (los dos últimos en **`LICENSE.txt`**, con **404 en `LICENSE`**).
+- **MIT: DOCE ficheros, DIEZ tamaños distintos, y DOS COLISIONES DE TAMAÑO CON HASH DISTINTO EN LA MISMA
+  PASADA.** `1.063 B` sale dos veces con hashes **`dd8709ad37f8`** (Syax89) y **`6ec1796d8b0e`** (TachoBox);
+  `1.075 B` sale dos veces con **`c39d1ac83ca1`** (drivtime) y **`2fe82a67b7ff`** (AoA-Generator). Los otros:
+  1.067 · 1.070 · 1.077 · 1.079 · 1.081 · 1.088 · 1.090 · 1.103. ⇒ **§297 reproducido DOS veces dentro de
+  una sola pasada, sin salir del plano.**
+- 🟢 **Y POR FIN UNA CAUSA, QUE ESTA KB ENUNCIABA SIN EXPLICAR:** el MIT más grande medido hoy es el de
+  `GeorgeTzan/optimal-bus-scheduling`, **1.103 B**, y leído completo la razón está en la primera línea:
+  **«Copyright (c) 2026 Georgios Tzanopoulos, Christos Gogos, valouxis» — TRES titulares en una línea.**
+  ⇒ ***!!! **EL TAMAÑO DE UN MIT MIDE LA LONGITUD DE LA LÍNEA DE COPYRIGHT, NO EL TEXTO DE LA CONCESIÓN. Por
+  eso el tamaño nunca podía identificar el texto: la única parte variable del fichero es la que no concede
+  nada.*** !!!*** 🟢 **Comprobación de recortes (defecto de media) hecha en los 12 MIT: todos terminan en
+  «SOFTWARE.» y ninguno añade nada después de conceder.**
+
+### ⚠️ EL CANAL DE BÚSQUEDA WEB DEVOLVIÓ DOS REPOS QUE NO EXISTEN, Y SE PERDIÓ LOS CUATRO MEJORES
+
+De los **15** repos que `WebSearch` propuso, **2 están MUERTOS por `ls-remote`** (`Jah-yee/esm-parser`,
+`IgorK834/AI_Dispatcher`) — **13 % de invención**. Y al censar con `gh api -X GET search/repositories` una
+sola consulta (`561/2006`) devolvió **22** repos, entre ellos **`assettrackhq/dddparser`,
+`flespi-software/TachoBox`, `rucinpk/driver-hours` y `CSOAI-ORG/meok-eu-mobility-package-mcp`** —
+**los cuatro mejores artefactos del plano, y `WebSearch` no había mencionado NI UNO**.
+⇒ ***!!! **PARA CENSAR UNA POBLACIÓN DE REPOS, LA API DE GITHUB NO ES «OTRA FUENTE»: ES LA FUENTE. EL
+BUSCADOR WEB SIRVE PARA LA NORMA Y PARA EL CONTEXTO, Y PARA REPOS INVENTA Y OMITE A LA VEZ.** Dos sesgos en
+direcciones opuestas en la misma medición.*** !!!***
+⚠️ **Y el ruido de la API también se cuenta: de los 22 de `561/2006`, **2 son ruido puro** (un dataset de
+proteínas y una lista IPTV) **y el más estrellado de la consulta —79★— es la lista IPTV**. Ordenar por
+estrellas habría puesto la basura primero.
 
 ## 2026-12-06 — cuadragesimocuarta pasada (plano de la garantía de pago: el defecto del «59.º modo» de la pasada 43 se REPRODUCE CUATRO VECES y en DOS familias de licencia; y la plataforma del plano trae un rider de foro en Berna)
 

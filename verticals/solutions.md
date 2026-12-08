@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -2249,3 +2249,58 @@ extranjero — no tiene NI UN artefacto abierto en el mundo.** Esto no es un hue
 **el hueco central del plano**, y la razón por la que la entrega de Globant aquí es **construir el
 puente**, no customizar una plataforma. El sustrato se toma del lado clínico (FHIR/PAS) y la lógica de
 la frontera **no existe en ningún sitio y hay que escribirla.**
+
+## Añadido 2026-12-08 (pasada 45) — verticales del plano del tiempo de conducción y descanso en transporte discrecional
+
+**Pregunta de esta sección, y es la de siempre:** ¿hay algo que YA OPERE una empresa de autocares de
+turismo y sobre lo que se pueda poner una capa agentic, o hay que construir? **Respuesta medida: hay dos
+plataformas horizontales permisivas y enormes, una plataforma vertical real SIN LICENCIA, y ninguna que
+modele la excepción del autocar.**
+
+⚠️ **Proveniencia:** mediciones tomadas el **2026-12-07**; bloque publicado el **2026-12-08**.
+
+| Plataforma | Repo | Licencia (verificada, bytes · `sha256`) | ★ | Stack | Qué aporta a este plano |
+|---|---|---|---|---|---|
+| 🥇 **Traccar** | [`traccar/traccar`](https://github.com/traccar/traccar) | **Apache-2.0** (11.358 · `cfc7749b96f6`, en **`LICENSE.txt`**) | **8.278** | Java, PostgreSQL/MySQL | La capa de **posición, vehículo y conductor** ya operada en producción por flotas reales. **Es el sitio natural donde colgar el motor de horas**, y es permisiva |
+| 🥇 **Timefold Solver** | [`TimefoldAI/timefold-solver`](https://github.com/TimefoldAI/timefold-solver) | **Apache-2.0** (11.358 · `cfc7749b96f6`, en **`LICENSE.txt`**) | **1.893** | Java | El solver con el que se arma el **turno del conductor sujeto a restricciones duras**. Las reglas del 561/2006 son restricciones duras: **encajan sin traducción conceptual** |
+| ★★ **Odoo** | [`odoo/odoo`](https://github.com/odoo/odoo) | **LGPL-3.0** (ya registrada por esta KB) | — | Python, PostgreSQL | Módulo de **flota** y la facturación del fletamento. **Las reglas de aislamiento LGPL-3.0 del Pattern 11 se aplican sin cambios** |
+| ⛔ **`fds`** (operador de autocar) | [`tchophel/fds`](https://github.com/tchophel/fds) | **NINGUNA** — `LICENSE` 404, **README 200 ⇒ ausencia afirmable** | 0 | NestJS, Next.js, PostgreSQL/Prisma | **La plataforma vertical más completa que ha medido esta KB para este plano**: autobuses, conductores, revisores, rutas, paradas, **mapas de asientos**, viajes, **manifiesto**, ticketing, pagos **y formulario de petición de fletamento**. Y **alertas de caducidad del permiso de conducir**. **Sin concesión ⇒ no se puede entregar** |
+| ⚠️ **`optimal-bus-scheduling`** | [`GeorgeTzan/optimal-bus-scheduling`](https://github.com/GeorgeTzan/optimal-bus-scheduling) | **MIT** (1.103 · `688597aaabe8`) | 0 | Python + solver | **El único artefacto permisivo del plano cuyo sujeto es un autobús**: programación de vehículos y conductores para los **KTEL** griegos. ⚠️ **Su comprobación legal de horas está en la DESCRIPCIÓN y no en el README: NO VERIFICADA** |
+
+### ⛔ EL CERO QUE HAY QUE DECIR: NO HAY PMS NI ERP DE TURISMO QUE CONOZCA LA JORNADA DEL CONDUCTOR
+
+Esta KB ya tiene medida la capa vertical de alojamiento (PMS abiertos) y la de agencia. **Ninguna de ellas
+modela al conductor.** Y a la inversa: la capa que modela al conductor (Traccar, Timefold, los motores
+561/2006) **no sabe qué es un circuito, un fletamento ni un grupo**. ⇒ ***!!! **EL PLANO ESTÁ PARTIDO
+EXACTAMENTE POR DONDE PASA LA FRONTERA ENTRE DOS PRÁCTICAS: el dato que activa la excepción del autocar
+—¿es este servicio un «single occasional passenger service» de ≥6 o ≥8 períodos de 24 h?— **VIVE EN EL
+SISTEMA DE TRAVEL** (programa del circuito, contrato de fletamento, formulario de viaje del Rgto. (CE)
+1073/2009), **y el motor que lo necesita VIVE EN EL SISTEMA DE FLOTA**. Ninguna plataforma abierta cruza esa
+línea. **Esa línea es el entregable.*** !!!***
+
+**Y una consecuencia comercial, no técnica:** el comprador de este plano **no es el director de IT de un
+hotel ni el de una OTA**: es el **operador de autocar de turismo** y el **turoperador que le subcontrata**,
+que es quien firma el programa del circuito y por tanto quien fija, sin saberlo, si el servicio cae dentro
+de la excepción. ⚠️ **Preguntar en el descubrimiento QUIÉN diseña el itinerario, porque es quien crea la
+exposición** — y en el fletamento turístico casi nunca es el transportista.
+
+### El substrato que sí se puede tomar hoy, por capas y con licencia leída
+
+```
+[Lectura del registro]   assettrackhq/dddparser · way-platform/tachograph-go   (MIT / MIT)
+          ↓              (firma verificada; G1/G2/G2v2; 4 tipos de tarjeta)
+[Reglas generales]       rucinpk/driver-hours · Cristina-Ch-Dr/Mi-Tacografo    (Apache-2.0 / MIT)
+          ↓              (561/2006 + 2002/15/CE — alcance CAMIÓN, medido)
+[Excepción del autocar]  ███ NO EXISTE ███  ← hay que escribirla (Receta 142)
+          ↓
+[Itinerario y servicio]  tchophel/fds (SIN LICENCIA) · Odoo flota (LGPL-3.0)
+          ↓
+[Planificación]          TimefoldAI/timefold-solver                            (Apache-2.0)
+          ↓
+[Operación y posición]   traccar/traccar                                       (Apache-2.0)
+          ↓
+[Capa agentic]           CSOAI-ORG/meok-eu-mobility-package-mcp                (MIT, servidor MCP)
+```
+
+⇒ **Seis de las siete capas se pueden tomar con licencia permisiva y verificada. La séptima —la única que
+es específicamente de turismo— está vacía, y es la que hay que construir.**
