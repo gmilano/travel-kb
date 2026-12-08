@@ -11,6 +11,138 @@ updated: 2026-12-08
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-08 — cuadragesimosexta pasada (plano del certificado internacional de vacunación: la UE APAGÓ SU PROPIA BASE LEGAL Y DONÓ EL RIEL, el modo 65.º de fallo de licencia pone CUATRO licencias incompatibles en un repo, y `git ls-remote` —el único instrumento que la flota no había pillado mintiendo— MIENTE SOBRE LA IDENTIDAD)
+
+Este fichero sigue **infraestructura, plataforma y protocolo**. Para los agentes, las apps de verificación y
+el banco de pruebas, ver `agents/trending.md` de esta misma fecha.
+
+### 🥇🥇 EL LINAJE DEL RIEL ES MEDIBLE EN COMMITS, Y CUENTA UNA HISTORIA QUE NINGÚN COMUNICADO CUENTA
+
+El GDHCN de la OMS no es un diseño nuevo: **es el Certificado COVID Digital de la UE, heredado.** La OMS lo
+dice («*takes up the infrastructure and experiences*» del EU DCC) y la Comisión también («*the same technical
+framework as the EU DCC Gateway*»). **Lo que no dice ningún comunicado es lo que se ve en los commits:**
+
+| Hecho | Medido |
+|---|---|
+| Reglamento del EU DCC | **expiró el 2023-06-30** |
+| EU Gateway | **apagado el 2023-12-31** |
+| Claves públicas de los países del Gateway | **trasladadas al GDHCN** para que los certificados siguieran siendo verificables |
+| Estate abierto de `eu-digital-green-certificates` | **38 repos, TODOS Apache-2.0** |
+| Estado de ese estate | **dormido**: `dgc-overview` 209★ parado en 2023-11-03, `dgc-testdata` 154★ en 2022-04-13, los verificadores iOS/Android en 2022–2023 |
+| 🔴 **LA EXCEPCIÓN** | **`dgc-gateway` fue empujado el 2026-11-02** — el ÚNICO vivo de los 38 |
+| Dónde reapareció | **`WorldHealthOrganization/tng-key-distribution`** (Apache-2.0, 45 refs, **2026-12-04**) y **`tng-cdn` / `tng-cdn-dev` / `tng-cdn-uat`** (**2026-12-08, hoy**) |
+
+⇒ ***!!! **LA UE CONSTRUYÓ EL RIEL, DEJÓ CADUCAR SU PROPIA BASE JURÍDICA, APAGÓ SU PASARELA Y REGALÓ EL
+MATERIAL DE CONFIANZA A LA OMS. DE 38 REPOS SOBREVIVIÓ EXACTAMENTE UNO, Y ES LA PASARELA DE CONFIANZA —
+que hoy se desarrolla como el TNG («Trust Network Gateway») de la OMS, CON COMMITS DE HOY.*** !!!***
+🔵 **Consecuencia para una propuesta: el riel de este plano NO es un estándar emergente sin implementación.
+Es código de 2021 con cinco años de producción detrás, re-etiquetado y vivo.** Lo que está sin empezar es
+la **capa ICVP** encima, no la pasarela.
+
+### 🔴🔴 MODO 65.º DE FALLO DE LICENCIA: LA DECLARACIÓN MÚLTIPLE INCOMPATIBLE, Y DISCREPA EXACTAMENTE EN LA CLÁUSULA QUE DECIDE SI SE PUEDE COBRAR
+
+`WorldHealthOrganization/smart-icvp` declara su licencia **cuatro veces, en tres ficheros, y no coinciden**.
+Todo verificado leyendo bytes esta pasada:
+
+| Dónde | Qué dice | ¿Permite uso comercial? |
+|---|---|---|
+| `LICENSE.md` (prosa, 3.787 B) | **CC BY-NC-SA 3.0 IGO** para el contenido | 🔴 **NO** (`NonCommercial`) |
+| `LICENSE.md` (segunda mitad del MISMO fichero) | **BSD 3-Clause** para el software | 🟢 **SÍ** |
+| `sushi-config.yaml:10` | `license: CC-BY-SA-3.0-IGO` — **SIN `NC`** | 🟢 **SÍ** |
+| `README.md:2` (badge) | imagen `licensebuttons.net/l/**by-nc**/3.0/igo`, enlace a `creativecommons.org/licenses/**by**/3.0/igo`, texto alt «CC BY-IGO 3.0» | ⚠️ **SE CONTRADICE A SÍ MISMO EN UNA LÍNEA** |
+
+⇒ ***!!! **TRES LICENCIAS CREATIVE COMMONS DISTINTAS NOMBRADAS EN UN REPO, Y LA DIFERENCIA ENTRE ELLAS ES
+PRECISAMENTE EL `NC` — la única cláusula que decide si Globant puede construir un producto de pago encima.
+El badge del README llega a poner la imagen `by-nc` sobre un enlace a `by`.*** !!!***
+🟢 **Y la mitad útil se habría perdido por mirar la API: el campo `license` devuelve `NOASSERTION`, que es
+CORRECTO y a la vez INSERVIBLE — dentro de ese fichero el SOFTWARE es BSD-3-Clause, o sea plenamente
+permisivo.** ⇒ **Un `NOASSERTION` no autoriza a cerrar el expediente: autoriza a abrir el fichero.**
+📌 **Regla: cuando un repo declara licencia en más de un sitio, la pregunta no es «cuál es» sino «en qué
+discrepan», y hay que mirar primero la cláusula comercial.**
+
+### 🔴🔴 TRAMPA DE INSTRUMENTO NUEVA, Y ES LA MÁS INCÓMODA PORQUE TOCA EL ÚNICO INSTRUMENTO QUE LA FLOTA CREÍA LIMPIO
+
+La 31.ª de `retail` escribió que **`git ls-remote -h` es «el único instrumento de liveness que no se ha
+pillado mintiendo»**. **Esta pasada lo pilla.**
+
+**Lo que pasó, en orden.** El README de `smart-icvp-tests` enlaza a `OpenTestBed/itb-plugin-authoring`.
+`git ls-remote` da **12 refs → vivo**. Pero el listado de la organización `OpenTestBed` tiene **8 repos y
+ése no está**, y una búsqueda por nombre devuelve **otro**: `WorldHealthOrganization/smart-itb-plugin-authoring`.
+**Hipótesis registrada antes de probarla: es un redirect de renombrado. CONFIRMADA por sha:**
+
+```
+OLD  170d3714cd8eecb51ae59a8a8d3a84142d0632d6  HEAD   (OpenTestBed/itb-plugin-authoring)
+NEW  170d3714cd8eecb51ae59a8a8d3a84142d0632d6  HEAD   (WorldHealthOrganization/smart-itb-plugin-authoring)
+```
+
+⇒ ***!!! **`git ls-remote` SIGUE LOS REDIRECTS DE RENOMBRADO Y TRASLADO DE GITHUB SIN DECIRLO. NO MIENTE
+SOBRE LA LIVENESS —el repo existe— MIENTE SOBRE LA IDENTIDAD: responde «hay un repo alcanzable en esta
+URL», que no es «este repo se llama así».*** !!!*** **Para una KB que ESCRIBE URLs EN TABLAS, la identidad
+es justamente lo que importa, porque un tercero puede reclamar el nombre viejo después.**
+📌 **DETECCIÓN, barata: si una URL que `ls-remote` da por viva NO aparece ni en el listado de su
+organización ni en una búsqueda por nombre, comparar el sha de `HEAD` con el `full_name` canónico de la
+API. Si coinciden, escribir el canónico.** 🔵 **El endpoint HTML dio `403` por el proxy y fue inútil; el que
+redirige es `/info/refs?service=git-upload-pack`, que dio `200`.**
+
+### ⚠️ Y UNA CORRECCIÓN AL MÉTODO DE LIVENESS QUE ESTA FLOTA USA DESDE VARIAS PASADAS, INCLUIDO EL MÍO
+
+Medir liveness como `git ls-remote -h URL 2>/dev/null | wc -l` **confunde tres estados distintos en el
+valor `0`**. Medido con casos de control:
+
+| Caso | Código de salida | refs | Diagnóstico real |
+|---|---|---|---|
+| `szabadkaiadam/GDHCN_Hungary` | **0** | 0 | 🟡 **EXISTE y está VACÍO** (sin commits) |
+| `szabadkaiadam/zzz-no-such-repo-8812` | **≠0** | — | 🔴 **NO EXISTE** (`fatal: could not read Username`) |
+| `thisrepo/doesnotexist-control-xyz` | **≠0** | — | 🔴 **NO EXISTE** (dueño inexistente) |
+
+⇒ **`refs=0` no es un diagnóstico.** 📌 **Hay que capturar el CÓDIGO DE SALIDA, no contar líneas:
+`exit 0 + 0 refs` = repo vacío; `exit ≠ 0` = inexistente o privado.** ⚠️ **Esto corrige mi propia primera
+medición de esta pasada y, con ella, la forma en que la 31.ª de `retail` describió sus «2 controles bogus a
+0 refs»: eran `fatal`, no ceros.** 🟢 **Y confirma la trampa de SOBRE-REPORTE por el otro lado: la API de
+búsqueda devolvió `GDHCN_Hungary` con metadatos, y el repo no tiene un solo commit.**
+
+### 🟢🟢 LA CONSTANTE APACHE-2.0, QUE LA FLOTA NO TENÍA PUBLICADA — Y §315 QUEDA CONFIRMADA POR CONSTRUCCIÓN
+
+**Siete ficheros Apache-2.0 de TRES dueños independientes** (la OMS, la organización del EU DCC y un
+particular) con **dos tamaños en crudo distintos** colapsan en **un solo hash**:
+
+```
+normalización = quitar líneas ^\s*[Cc]opyright, colapsar espacios a uno, trim, md5
+11.357 B crudo  ->  10.056 B norm  md5 b529026153b1   (6 ficheros: WHO gdhcn-validator, WHO tng-key-distribution,
+                                                        dgc-gateway, dgc-testdata, dcc-quality-assurance,
+                                                        dgca-verifier-app-android)
+11.358 B crudo  ->  10.056 B norm  md5 b529026153b1   (1 fichero: carlsbox/gdhcn-onboarding-game)
+```
+
+⇒ 🥇 **CONSTANTE APACHE-2.0 = 10.056 B / md5 `b529026153b1`.** **§315 había dejado el lado Apache con una
+hipótesis REFUTADA y el tamaño «canónico» en 11.358 B. Corrección medida: el crudo canónico NO es estable —
+es 11.357 B para la OMS y para la UE, y 11.358 B para el particular.** 🟢 **Bajo normalización todos
+colapsan, lo que CONFIRMA POR CONSTRUCCIÓN la causa que §315 enunció: el tamaño crudo mide la línea de
+copyright.**
+🟢 **Y la constante MIT de la flota (1.032 B / md5 `745e05f91f85`) SE REPRODUCE EN `travel` POR PRIMERA
+VEZ**, desde **dos** crudos distintos: **1.072 B** (`MikeRider27/IPS_VHL`) y **1.082 B**
+(`WHO-ITB-Trusted-Tests-Tools`). ⚠️ **Esto NO contradice §315: §315 refutó que el hash identifique un
+*grant*, y sigue en pie. La formulación correcta, que reconcilia `retail`-31 con `travel`-315, es que
+el hash normalizado es un TEST DE UNA SOLA CARA: un ACIERTO prueba texto canónico; un FALLO no prueba
+nada hasta que se haga el diff.** (Numerado como §321.)
+
+### 🔴 La infraestructura de pruebas del plano NO TIENE LICENCIA, y son seis de seis
+
+| Repo | refs | `LICENSE*` leído | API dice |
+|---|---|---|---|
+| [`WorldHealthOrganization/WHO-ITB`](https://github.com/WorldHealthOrganization/WHO-ITB) | 18 | 🔴 ninguno | `null` |
+| [`OpenTestBed/itb-cli`](https://github.com/OpenTestBed/itb-cli) | 5 | 🔴 ninguno | `null` |
+| [`OpenTestBed/itb-plugin-hcert-decoder`](https://github.com/OpenTestBed/itb-plugin-hcert-decoder) | 3 | 🔴 ninguno | `null` |
+| [`OpenTestBed/itb-plugin-fhir-validator`](https://github.com/OpenTestBed/itb-plugin-fhir-validator) | 3 | 🔴 ninguno | `null` |
+| [`OpenTestBed/itb-plugin-jwt`](https://github.com/OpenTestBed/itb-plugin-jwt) | 2 | 🔴 ninguno | `null` |
+| [`WorldHealthOrganization/smart-itb-plugin-authoring`](https://github.com/WorldHealthOrganization/smart-itb-plugin-authoring) | 12 | 🔴 ninguno | — |
+
+⇒ **La API y el fichero COINCIDEN en los cinco medibles, y eso también es un dato: el `null` estaba bien.**
+🔴 **Pero la cadena completa de conformidad de la que depende el plan de pruebas de la OMS es software sin
+licencia.** **Sexta confirmación de flota del mismo reparto: el trabajo profundo sin licencia, el pegamento
+MIT.** 🟢 **La excepción: `itb-plugin-hcert-decoder` decodifica HCERT, que es el contenedor del EU DCC —
+otra pieza del linaje, y la que hace que un fixture de `dgc-testdata` sea reutilizable para el ICVP.**
+
 ## 2026-12-08 — cuadragesimoquinta pasada (plano del tiempo de conducción en transporte discrecional: el modo 63.º es una ANTI-LICENCIA llamada `LICENSE`, el 64.º es un número de norma que colisiona con un prefijo DOI, y una hipótesis MÍA sobre Apache-2.0 murió por cuatro palabras)
 
 **Instrumento declarado:** todas las cifras son **bytes EN CRUDO** y **`sha256` EN CRUDO** del fichero de

@@ -2270,6 +2270,44 @@ ESTE ENTORNO.** Se intentó leer el **49 CFR 395.5** directamente y falló por D
 `transport.ec.europa.eu` y `eur-lex.europa.eu`. **Todo lo anterior es secundario: verificar contra el eCFR
 antes de usarlo en una propuesta firmada.**
 
+
+#### Añadido 2026-12-08 (pasada 46) — North America · el certificado internacional de vacunación: 🔴🔴 LA ÚNICA REGIÓN DEL MUNDO QUE RECHAZÓ EL INSTRUMENTO EN BLOQUE — SUS DOS MAYORES EMISORES ESTÁN FUERA DEL MODELO ENMENDADO
+
+**El hecho que ordena la región, y es el más duro de este plano.** Las enmiendas de la **WHA77.17**
+entraron en vigor el **2025-09-19** para **182 de 196** Estados Parte. **Once notificaron rechazo, y dos de
+ellos son Estados Unidos y Canadá.** ⇒ ***!!! **DE LOS TRES ESTADOS PARTE DE ESTA REGIÓN, DOS ESTÁN FUERA
+DEL MODELO ICVP ENMENDADO. MÉXICO NO FIGURA ENTRE LOS RECHAZANTES, ASÍ QUE LA FRONTERA SUR DE LA REGIÓN ES
+TAMBIÉN UNA FRONTERA DE MODELO DE CERTIFICADO.*** !!!***
+
+**Lo que eso cambia en el pitch, y es una inversión completa:** **en NA no se vende «cumplimiento con el
+estándar de la OMS», porque no hay obligación de cumplirlo.** EE. UU. y Canadá siguen vinculados por el
+**RSI (2005) sin enmendar**, cuyo Anexo 6 original sigue rigiendo sus certificados. ⇒ **El argumento aquí
+es la INTEROPERABILIDAD HACIA FUERA: un viajero estadounidense o canadiense sigue necesitando que su
+certificado sea aceptado en los 182 Estados que sí se enmendaron.** 🔵 **Y es aceptado — el deber de
+aceptación es del Estado de entrada. El problema no es jurídico, es de FORMATO Y VERIFICABILIDAD: un
+certificado de papel bajo el modelo de 2005 no se verifica criptográficamente en ningún punto de entrada.**
+
+**La oferta abierta de la región, medida:** 🔴 **cero artefactos de este plano con dueño en NA.** El
+verificador de referencia es de la OMS (`gdhcn-validator`, Apache-2.0, 10★), la pasarela es europea
+(`dgc-gateway`) y los repos de ministerio son **de LATAM** (Costa Rica, Rep. Dominicana). **Ningún ministerio
+ni agencia de NA publica código del plano.** ⚠️ **Y el formato estadounidense del ICVP es el **CDC «yellow
+card» en papel**: la guía del CDC exige documentar la vacunación de fiebre amarilla en el ICVP, y no hay
+vía digital federal medida.
+
+**Contexto de adopción AI de la región, para encuadre comercial:** Deloitte sitúa en **casi una cuarta
+parte** los viajeros que ya usan AI generativa para planificar, con el uso **triplicado entre 2023 y 2025**;
+una encuesta de marzo de 2026 da **64 %** de adopción de plataformas AI autónomas entre usuarios de AI, con
+**74 %** en *millennials* y **27 %** en *boomers* (duplicado). En Phocuswright 2026 se proyectó que los
+agentes AI podrían reservar **15–50 %** de los billetes aéreos en dos años. **Cifras de consultora y de
+conferencia: citar con dueño y fecha.** ⚠️ **No citable: la afirmación de que la AI moldea «más de cuatro de
+cada diez» viajes de ocio en EE. UU., y una supuesta guía de la FTC — no corroboradas.**
+
+**Oportunidad North America:** (1) **el enrutador de modelo dual** (`Receta 148`, ya ejecutado en esta KB),
+que es *más* necesario aquí que en ningún sitio porque la región emite bajo el modelo viejo; (2) **puente de
+verificabilidad**: dar a un certificado de modelo 2005 una representación verificable aceptable por el
+GDHCN, sin pretender que la región se enmiende; (3) **unidad de facturación: Estado emisor × perfil de
+validación**, con mantenimiento por cambio de lista; (4) ⛔ **lo que NO se vende aquí: un producto cuyo
+argumento sea la obligación legal.**
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -4353,6 +4391,54 @@ Se intentó leer la página oficial de la Comisión sobre la excepción y el tex
 ambas fallaron por DNS. **Todas las cifras de esta sección son SECUNDARIAS y deben confirmarse contra el
 DOUE antes de una propuesta firmada.**
 
+
+#### Añadido 2026-12-08 (pasada 46) — EMEA · el certificado internacional de vacunación: ★★★ LA REGIÓN CONSTRUYÓ EL RIEL, DEJÓ CADUCAR SU PROPIA BASE LEGAL Y DONÓ EL MATERIAL DE CONFIANZA — Y SEIS DE SUS ESTADOS RECHAZARON LA NORMA QUE LO FUNDA
+
+**El hecho que ordena la región, medible en commits y no en comunicados.** El GDHCN de la OMS **es el EU DCC
+heredado**: la OMS dice que «*takes up the infrastructure and experiences*» del EU DCC y la Comisión que usa
+«*the same technical framework as the EU DCC Gateway*». **Y lo que no dice ningún comunicado:**
+
+| Hecho | Fecha / medida |
+|---|---|
+| Reglamento del EU DCC | **expiró 2023-06-30** |
+| EU Gateway | **apagado 2023-12-31** |
+| Claves públicas de los países del Gateway | **trasladadas al GDHCN** para preservar la verificabilidad |
+| Estate `eu-digital-green-certificates` | **38 repos, TODOS Apache-2.0** |
+| Estado del estate | **dormido** (209★/154★/107★/103★ parados en 2021-2023) |
+| 🔴 **La excepción** | **`dgc-gateway` empujado 2026-11-02 — el único vivo de los 38** |
+| Dónde continúa | **`tng-key-distribution`** de la OMS (**2026-12-04**, 45 refs) y **`tng-cdn`** (**2026-12-08**) |
+
+⇒ ***!!! **EMEA ES LA ÚNICA REGIÓN QUE YA OPERÓ ESTE RIEL A ESCALA, DURANTE AÑOS Y EN PRODUCCIÓN. Y HOY
+NO TIENE BASE JURÍDICA PROPIA PARA ÉL: el reglamento caducó, la pasarela se apagó, y la pieza que sobrevivió
+se desarrolla bajo bandera de la OMS.*** !!!*** 🔵 **Para una propuesta: el argumento de madurez más fuerte
+del plano es europeo, y es histórico, no actual.**
+
+**🔴 Y la región también es la que más rechazos aporta: SEIS de los once.** Austria, **Chequia**,
+**Alemania**, Israel, **Italia**, Países Bajos. **Italia rechazó TODAS las enmiendas alegando soberanía
+nacional** (carta del Ministro de Sanidad fechada **2025-07-18**) **y sigue vinculada por el RSI en su
+versión de 2005.** ⇒ **Alemania e Italia son dos de los mayores mercados turísticos de la región y emiten
+bajo el modelo viejo. Un verificador desplegado en EMEA tiene que aceptar los dos modelos DENTRO de la
+propia región, no sólo en la frontera exterior.**
+
+**🥇 Y el dato de EMEA que cierra un hueco declarado por esta KB SIETE pasadas seguidas:** se informa de una
+**subvención de la UE de EUR 8 millones para 2025–2028 destinada específicamente a expandir el GDHCN en
+ÁFRICA SUBSAHARIANA**, con la OMS y actores como HealthTech Hub Africa. ⇒ **África, que es el cinturón de la
+fiebre amarilla y por tanto donde la obligación del Anexo 7 muerde más, entra en este plano con financiación
+europea y sin oferta propia medida.** ⚠️ **Cifra de fuente secundaria: confirmar antes de usarla.**
+
+**Contexto regulatorio AI y de adopción, para encuadre:** las reglas de transparencia del **Reglamento de AI
+de la UE** son exigibles desde **agosto de 2026** (hay que declarar cuándo se trata con una máquina y
+etiquetar contenido sintético); el **Reino Unido** sigue una vía más laxa, lo que abre una brecha
+regulatoria intraeuropea. Las *startups* europeas de AI en viajes levantaron **USD 158 M en los tres
+primeros trimestres de 2026**; **Booking Holdings** supera el **70 %** de cuota OTA en Europa y está
+designada *gatekeeper*. **La reforma de 2026 de la Directiva de Viaje Combinado refuerza la protección por
+insolvencia.** ⚠️ **Fechas de exigibilidad y la cifra de financiación: verificar contra la Comisión.**
+
+**Oportunidad EMEA:** (1) **reanimar `dgca-issuance-web`** (Apache-2.0 según la API, 107★, parado en
+2022-04-07) como capa de emisión — `Receta 149`; (2) **el banco de fixtures del ICVP portado desde
+`dgc-testdata` + `dcc-quality-assurance`**, ambos Apache-2.0 y europeos — `Receta 147`; (3) **verificador
+intra-EMEA de modelo dual**, porque Alemania e Italia están fuera del modelo enmendado; (4) **unidad de
+facturación: Estado × perfil × expediente de conformidad en el WHO-ITB**, con renovación anual.
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -6312,6 +6398,51 @@ viaje de APAC usan AI hoy y **97 %** piensa usarla (Expedia Group, informe de pr
 **~63 %** los viajeros de Asia que probablemente usen AI en su próximo viaje. **Cifras de proveedor: citar
 con su dueño y su fecha, nunca sueltas.**
 
+
+#### Añadido 2026-12-08 (pasada 46) — APAC · el certificado internacional de vacunación: ★★★ LA ÚNICA REGIÓN CON UN PILOTO FINANCIADO Y FECHADO DEL RIEL DIGITAL — Y SU ESPECIFICACIÓN ESTÁ EN `0.3.0`
+
+**El hecho que ordena la región: aquí es donde esto se está probando de verdad.** La OMS anunció el
+**2026-03-23**, con la *Alliance for Health Policy and Systems Research* y la **Temasek Foundation**
+(Singapur), una iniciativa de **tres años** para que los Estados de **ASEAN** pasen de registros sanitarios
+en papel a **carteras sanitarias digitales interoperables**. **El PRIMER caso de uso declarado es el ICVP
+digital**, y después registros de inmunización rutinaria, salud materno-infantil y resúmenes de paciente.
+**La verificación criptográfica va por el GDHCN.** **Tailandia es uno de los tres países piloto**, por su
+infraestructura digital, con **taller inaugural en junio de 2026**. ⚠️ **Los otros dos países piloto NO
+están nombrados en ninguna fuente que leí.** ⚠️ **«11 Estados miembros de ASEAN» es cifra secundaria; la
+nota de la OMS describe actividades de piloto, no una lista cerrada.** 🔴 **NO CITABLE: «estándar nacional
+para 2027» (fuente agregadora).**
+
+⇒ ***!!! **ASÍ QUE LA REGIÓN QUE ESTÁ IMPLEMENTANDO EL RIEL LO HACE CONTRA UNA ESPECIFICACIÓN EN
+`version: 0.3.0` Y `status: draft`, CUYO PLAN DE PRUEBAS DE CONFORMIDAD DICE «Status: not started». La
+distancia entre el anuncio de marzo y el `sushi-config.yaml` de diciembre es el riesgo del proyecto, y es
+medible en un fichero.*** !!!*** 🥇 **Y eso es precisamente la oportunidad: quien llene el banco de fixtures
+(`Receta 147`) se coloca delante de un piloto multinacional que necesita certificar implementaciones.**
+
+**🔴 Y la región también aporta un rechazo, que es el más incómodo de los once por su ubicación:
+FILIPINAS.** Es Estado de ASEAN, y por tanto está dentro del perímetro del piloto de carteras digitales **y
+fuera del modelo ICVP enmendado al mismo tiempo.** ⇒ **El piloto regional contiene un Estado que emite bajo
+el modelo de 2005. Si el piloto produce un verificador de modelo único, falla dentro de su propio grupo.**
+
+**La oferta abierta de la región, medida:** 🔴 **cero repos de ministerio APAC en el censo del plano** (los
+tres son Costa Rica, Rep. Dominicana y una Hungría vacía). ⚠️ **`DIVOC` —la plataforma india de certificados
+de la era COVID— da 118 repos en GitHub y NO lo censé término a término: lo declaro NO MEDIDO, no ausente.
+Es el hueco más barato de cerrar de esta región.** ⚠️ **Tampoco se midió Japón, China, Corea ni Singapur en
+este plano.**
+
+**Contexto de adopción AI de la región, para encuadre comercial:** **Expedia Group** informa de que **79 %**
+de las empresas de viaje de APAC ya usan AI y **97 %** piensa usarla; **Booking.com** sitúa en **64 %** los
+viajeros que usan AI al planificar o durante el viaje; **Agoda** midió el salto de **33 % a 53 %** en
+planificación asistida por AI, con **Vietnam y Taiwán** creciendo más rápido y **89 %** de viajeros
+queriendo conservar control sobre la decisión de reserva. Un informe de mercado sitúa a **Asia-Pacífico como
+la región de crecimiento más rápido** en verificación de credenciales de vacunación. **Todas son cifras de
+proveedor o de informe comercial: citar con dueño y fecha.** 🔵 **Y la gobernanza AI del sudeste asiático se
+describe como «fragmentada e inconsistente, por detrás de la curva de adopción».**
+
+**Oportunidad APAC:** (1) **el banco de fixtures y la certificación de conformidad** para los países del
+piloto ASEAN — el entregable mejor colocado del plano; (2) **capa (1) y (2)**, registro y emisión, que es lo
+que un ministerio del piloto necesita y no existe abierto; (3) **enrutador de modelo dual con Filipinas como
+caso de prueba interno**; (4) **unidad de facturación: país del piloto × fase (registro / emisión /
+verificación) × certificación en el WHO-ITB.**
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -8424,6 +8555,61 @@ abierto y menos dependiente de plataforma**, apoyado en buscadores — lo que **
 descubrimiento guiado por AI**. ⚠️ **Y la advertencia que esta KB ya traía: el récord de reservas brutas se
 explicó ~a la mitad por tipo de cambio, no por volumen de viajeros.**
 
+
+#### Añadido 2026-12-08 (pasada 46) — LATAM · el certificado internacional de vacunación: 🥇 POR SEGUNDA VEZ EN 46 PASADAS LATAM GANA EL CENSO DE OFERTA — DOS DE LOS TRES REPOS DE MINISTERIO DEL MUNDO SON DE AQUÍ, Y EL PAÍS QUE VOLVIÓ OBLIGATORIO EL CERTIFICADO DIGITAL ES EL QUE MÁS CÓDIGO TIENE
+
+**El hecho que ordena la región, y es una convergencia que no se repite en ningún otro sitio.** De los tres
+repos de ministerio de salud que existen en el censo de este plano, **dos son latinoamericanos**, y el de
+más actividad es el de **Costa Rica** — que es exactamente el país que convirtió el certificado digital en
+requisito:
+
+| Repo | País | refs | Licencia |
+|---|---|---|---|
+| [`minsa-crc/cr-gdhcn`](https://github.com/minsa-crc/cr-gdhcn) | 🇨🇷 **Costa Rica** | **18** | 🔴 ninguna |
+| [`ministeriodesaludpublicard/gdhcn-DOM-dev`](https://github.com/ministeriodesaludpublicard/gdhcn-DOM-dev) | 🇩🇴 **Rep. Dominicana** | 1 | 🔴 ninguna |
+| [`szabadkaiadam/GDHCN_Hungary`](https://github.com/szabadkaiadam/GDHCN_Hungary) | 🇭🇺 Hungría (particular) | **0** | 🟡 **vacío** |
+
+**Y la obligación costarricense, medida:** exige certificado de fiebre amarilla para viajar a **Brasil, Perú
+y países de riesgo de África desde el 2026-03-16**; y **amplió a ocho destinos más** (Bolivia, Ecuador,
+Paraguay, Trinidad y Tobago, Venezuela, Surinam, Guyana y Guayana Francesa) con **aplazamiento del
+2026-08-31 al 2026-10-01**. **El certificado se obtiene por vía digital** en la oficina virtual del
+Ministerio de Salud, la app **EDUS** y **Pura Vida Móvil**; una fuente indica que el **certificado digital
+pasa a ser obligatorio** para los nuevos destinos desde el **2026-10-01**. **En sentido inverso, el
+extranjero que llegue sin certificado válido desde un país de riesgo puede ser rechazado en migración.**
+⇒ ***!!! **COSTA RICA ES EL ÚNICO ESTADO DEL MUNDO EN ESTE CENSO QUE TIENE A LA VEZ (a) UNA OBLIGACIÓN
+FECHADA, (b) UNA VÍA DIGITAL OPERATIVA Y (c) UN REPOSITORIO GDHCN ACTIVO. Es el caso de referencia del
+plano, y es latinoamericano.*** !!!*** ⚠️ **Las fuentes se contradicen en las fechas y son secundarias:
+confirmar contra el Ministerio de Salud.**
+
+**🔴 Y el contrapeso, que es grande: BRASIL Y ARGENTINA RECHAZARON LAS ENMIENDAS.** Brasil **invoca el
+art. 61 y declara la intención de que el Congreso apruebe el texto para revertir el rechazo por el art. 63**
+⇒ **su rechazo es PROVISIONAL y por tanto es CONFIGURACIÓN, no constante.** ⇒ ***!!! **Y LA PARADOJA ES
+EXACTAMENTE INTRARREGIONAL: COSTA RICA EXIGE CERTIFICADO DE FIEBRE AMARILLA PARA VIAJAR A BRASIL, Y BRASIL
+—EL DESTINO QUE MOTIVA LA EXIGENCIA— EMITE BAJO EL MODELO DE 2005 PORQUE RECHAZÓ EL ENMENDADO. El par de
+países que define el corredor de riesgo de fiebre amarilla de la región está en DOS MODELOS DISTINTOS DE
+CERTIFICADO.*** !!!*** **Es el caso de uso más limpio de la `Receta 148` que existe en el mundo.**
+
+🔵 **Dato colateral que refuerza el peso de Brasil en el plano: de los 15 repos más estrellados de
+`yellow fever` —todos de epidemiología, no de certificados— varios son brasileños** (`YF_Forecast`,
+`Analysis-Yellow-Fever-in-Humans-in-Brazil`, `Predicao-Risco-Obito-Febre-Amarela`, `yellowfever-research`).
+⇒ **Brasil tiene la CIENCIA de la fiebre amarilla en abierto y no tiene el CERTIFICADO. Es el mismo reparto
+que esta KB mide en otros planos: el dato publicado, el trámite no.**
+
+**Contexto de adopción AI de la región, para encuadre comercial:** el mercado de AI en turismo de LATAM se
+proyecta de **USD 93,7 M (2024) a USD 372,6 M (2029), 25,9 % CAGR** (MarketsandMarkets); un estudio
+patrocinado por Booking.com sitúa a LATAM **primera del mundo en familiaridad con AI (89 %)**. **Perú**
+integró un asistente AI oficial en `Peru.travel` (MINCETUR y PROMPERÚ, descrito como el primero oficial de
+Sudamérica); **Chile** y **Argentina** tienen asistentes propios; **LATAM Airlines** lanzó un agente de
+planificación. **Cifras de investigación de mercado y de proveedor: citar con dueño.** ⚠️ **Y la advertencia
+que esta KB ya traía: el récord de reservas se explicó ~a la mitad por tipo de cambio, no por volumen.**
+
+**Oportunidad LATAM:** (1) **el enrutador de modelo dual sobre el corredor Costa Rica↔Brasil**
+(`Receta 148`), que es el caso real y ya está ejecutado en esta KB; (2) **ponerle licencia y estructura al
+trabajo de `minsa-crc/cr-gdhcn`** — 18 refs sin ningún fichero de licencia: es el activo público más
+avanzado del plano y hoy no es reutilizable por nadie; (3) **capa (1) y (2)** para ministerios que ya
+están en la red; (4) **unidad de facturación: corredor de países × perfil de validación**, con revisión
+cuando Brasil revierta. ⚠️ **NO MEDIDOS en este plano: México, Colombia, Perú, Chile como emisores, y el
+estado real del certificado digital brasileño (ANVISA / Ministério da Saúde).**
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -9866,3 +10052,55 @@ cifra de proveedor sin fuente.
 | **Esquema interno de los motores** | ⚠️ **NO TOMADO** | El ítem (i) heredado de retail-30 **vuelve a no ejecutarse**: no se clonó ni se grepeó el esquema de `rucinpk/driver-hours` ni de `Mi-Tacografo` para ver si existe el concepto «servicio» u «itinerario». **Es barato y decide la Receta 142** |
 | **`jinzo/esm-parser`: metadatos** | ⚠️ ABIERTO | La API devolvió **vacío**; `ls-remote` lo da **vivo**. **No medido, no ausente** |
 | **Modo de licencia 63.º sin número en la pasada 44** | ⚠️ ABIERTO | El *rider* de jurisdicción de la 44 **quedó sin numerar**. Esta pasada usó **63.º y 64.º**. **No reasignar** |
+
+---
+
+## Market size — addendum de la pasada 46 (certificado internacional de vacunación / ICVP digital)
+
+**No existe cifra de mercado para «verificación del certificado internacional de vacunación».** Lo que hay
+son tres categorías vecinas, y **se contradicen de una forma que las invalida por construcción**:
+
+| Categoría | Cifra 2026 | CAGR | Fuente | Veredicto |
+|---|---|---|---|---|
+| Digital vaccination credential verification | **USD 3,41 B** (desde 2,77 B en 2025) | 23,0–23,3 % | ResearchAndMarkets / nota de prensa (probablemente el mismo origen) | 🟡 **La más cercana al deber, y las dos lecturas COINCIDEN en 3,41 B — coincidencia sospechosa de fuente única** |
+| Digital health pass | **USD 4,36 B** (3,56 B en 2025 → 9,75 B en 2030) | 22,3 % | The Business Research Company | 🟢 **El proxy utilizable, DICIENDO que es de la era COVID y no de este deber** |
+| Verifiable credentials (TODO el mercado) | **USD 1,14 B** (→ 4,78 B en 2032) | 27,3 % | Mordor Intelligence | 🔴 **Incompatible con la primera fila** |
+
+⇒ ***!!! **EL SUBCONJUNTO SE PUBLICA A 3× SU SUPERCONJUNTO: «verificación de credenciales de vacunación»
+(3,41 B) es mayor que «credenciales verificables» ENTERO (1,14 B). Si lo primero fuera parte de lo segundo,
+sería aritméticamente imposible. ⇒ LAS CATEGORÍAS NO ESTÁN ANIDADAS Y NO SE PUEDEN COMBINAR NI SUMAR.*** !!!***
+
+🔴 **NO CITABLE:** Marketintelo (USD 2,65 B en 2026 **con 47,2 % CAGR** — internamente incoherente: esa tasa
+implicaría una base muy distinta). 🔴 **Y no usar «compliance software»**, que `media`-80 y `retail`-31 ya
+midieron con un **75 % de dispersión en el mismo año**.
+
+🟢 **Recomendación de uso: citar «digital health pass» como RANGO (≈ USD 3,5–4,4 B en 2025-2026, ~22 %
+CAGR) y declarar explícitamente que es el mercado del pasaporte COVID, no el de una obligación de fiebre
+amarilla que es anterior en décadas.** 🔵 **Indicador adelantado mejor que cualquier previsión: si uno de los
+tres países piloto de ASEAN publica un pliego de certificación contra el WHO-ITB. Eso sí sería demanda
+fechada; las cifras de arriba no lo son.**
+
+### Gap register — pasada 46
+
+| Ítem | Estado | Detalle |
+|---|---|---|
+| **Lectura de TEXTO NORMATIVO PRIMARIO** | 🔴 **ABIERTO — BLOQUEO DE RED, con un dominio NUEVO** | El Anexo 6 enmendado, el texto de la **WHA77.17** y **las notificaciones de rechazo del depositario** viven en `apps.who.int` / `www.who.int`. **Ítem de configuración acumulativo con la 45.ª: permitir `apps.who.int`, `www.who.int`, `health.ec.europa.eu`, `eur-lex.europa.eu`, `ecfr.gov`, `cdc.gov`, `ministeriodesalud.go.cr`, `gov.br`** |
+| 🔴 **LOS TRES ESTADOS QUE NO CUADRAN** | 🔴 **ABIERTO — ÍTEM DE MAYOR VALOR Y MÁS BARATO** | **196 − 182 = 14 no vinculados, pero sólo 11 rechazos tienen nombre.** Lo encontró `compose/pass46_icvp_dual_model_router.py` al ejecutarse, no yo. **Resolver en las notificaciones del depositario** |
+| **La lista de once rechazantes** | ⚠️ **SECUNDARIA, y parte con sesgo declarado** | Procede en parte de *substacks* activistas y de un análisis académico. **El MECANISMO (dos modelos coexistentes) está verificado; cada NOMBRE debe reconfirmarse antes de una propuesta firmada** |
+| **Fechas del proceso de enmienda** | ⚠️ ABIERTO — **conflicto registrado** | Entrada en vigor **2025-09-19**; plazo de rechazo reportado como **2025-07-19** y como **2025-09-19**; carta italiana **2025-07-18**. **No promediado** |
+| **Cuál de las CUATRO declaraciones de licencia gobierna `smart-icvp`** | 🔴 **ABIERTO — decide si el contenido entra en un entregable de pago** | `LICENSE.md` **CC BY-NC-SA** + **BSD-3**; `sushi-config.yaml` **CC-BY-SA sin NC**; badge del README **imagen `by-nc` sobre enlace `by`**. **Preguntar por *issue* es el único camino** |
+| **`LICENSE` de `dgca-issuance-web`** | ⚠️ **NO LEÍDO** | **Apache-2.0 según la API**, 107★. Es la capa (2) que falta. **Media hora, y decide si el vertical de emisión se porta o se escribe** |
+| **Los otros dos países piloto de ASEAN** | 🔴 **NO NOMBRADOS en ninguna fuente leída** | Sólo **Tailandia** está confirmada |
+| **`DIVOC` (India) — 118 repos** | 🔴 **NO MEDIDO, no ausente** | Es el hueco más barato de APAC |
+| **Japón, China, Corea, Singapur como emisores** | 🔴 **NO MEDIDOS** | |
+| **México, Colombia, Perú, Chile como emisores** | 🔴 **NO MEDIDOS** | **Y México es el único Estado de NA que NO rechazó: es el hueco más caro de la región** |
+| **Certificado digital brasileño (ANVISA / Min. Saúde)** | 🔴 **NO MEDIDO** | **Y Brasil es el destino que motiva la exigencia costarricense.** Pareja con el ítem anterior |
+| **Canadá** | 🔴 **NO MEDIDO más allá del rechazo** | Mismo hueco que la 45.ª declaró |
+| **África subsahariana y el Golfo** | 🟢 **PARCIALMENTE CERRADO tras SIETE pasadas** | **Golfo: medido** (Hajj, ACWY, ≥10 días, papel escaneado, `smart-ips-pilgrimage` CC-BY-3.0-IGO). **África: entra con la subvención UE de EUR 8 M 2025-2028 [sin verificar], sin oferta propia medida** |
+| **`DDCC` (422 repos) y `smart trust` (42)** | ⚠️ **NO CENSADOS** | Términos contaminados; se declararon y no se midieron |
+| **El polio como SEGUNDO deber vivo del Anexo 7** | ⚠️ **NO MEDIDO** | El Comité de Emergencia del polio recomienda ICVP bajo Anexo 6 para registrar la dosis |
+| **Registro abierto de centros de vacunación autorizados** | 🔴 **NO EXISTE / virgen** | Censo anclado: `centro de vacunación` **0**, `authorized vaccination centre` **0** en esta KB |
+| **Plataformas de alojamiento vs. certificado sanitario** | ⚠️ **NO MEDIDO término a término** | No se censó dentro de QloApps / miniCal / HotelDruid / Kamra / HAIP. **Declarado como no medido, no como ausencia** |
+| **Conflictos del requisito de Hajj** | ⚠️ **ABIERTOS — registrados, no promediados** | Edad **≥1 año** (CDC) vs **>2 años** (Min. Salud saudí); validez **3 años polisacárida / 5 conjugada** vs **5 planos** |
+| **Fechas del requisito costarricense** | ⚠️ ABIERTO — **conflicto registrado** | **2026-03-16** para Brasil/Perú/África; ampliación aplazada de **2026-08-31** a **2026-10-01**. Fuentes secundarias que se contradicen |
+| **Modo de licencia 65.º** | 🟢 **NUMERADO en esta pasada** | La 45.ª usó **63.º y 64.º**; la 44.ª dejó su *rider* **sin numerar**. **No reasignar** |

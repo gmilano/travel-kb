@@ -6192,3 +6192,190 @@ licencia AÑADE ALGO DESPUÉS DE CONCEDER** (§299); **preguntar QUIÉN FIJA LA 
 lista de «NOT HANDLED» de los mejores artefactos antes de censar el hueco** (§306); **🆕 comprobar DE DÓNDE
 SALEN LOS TESTS de un motor antes de declararlo apto** (§312); **y 🆕 CENSAR CON LA API DE GITHUB, NO CON EL
 BUSCADOR WEB** (§317).
+
+## 320. ★★★ Una obligación de entrada puede tener DOS MODELOS VÁLIDOS A LA VEZ, y el verificador de modelo único es el defecto
+
+Las enmiendas de la **WHA77.17** entraron en vigor el **2025-09-19** para **182 de 196** Estados Parte, y
+desde entonces el ICVP de un Estado vinculado debe seguir el **Modelo del Anexo 6 enmendado**. **Once
+Estados rechazaron**, y siguen bajo el **RSI (2005) sin enmendar**: **EE. UU., Canadá** (North America);
+Austria, Chequia, Alemania, Israel, Italia, Países Bajos (EMEA); Filipinas (APAC); Argentina, **Brasil**
+(LATAM). ⇒ **Coexisten dos modelos.** Y como **el deber de ACEPTACIÓN es del Estado de ENTRADA**, un
+verificador que sólo valide el modelo enmendado **rechaza certificados legítimos**. **Ejecutado y
+commiteado** en `compose/pass46_icvp_dual_model_router.py`. 🔵 **Generalización para la flota: cuando una
+norma internacional admite rechazo por Estado, el número de perfiles de validación NO es uno, y la lista de
+rechazantes es un dato de ingeniería, no de contexto político.**
+
+## 321. ★★★ El hash normalizado de una licencia es un TEST DE UNA SOLA CARA — y así se reconcilia §315 con la constante de la flota
+
+**Establecido esta pasada: constante Apache-2.0 = 10.056 B / md5 `b529026153b1`**, desde **siete ficheros de
+tres dueños independientes** (OMS, organización del EU DCC, un particular) y **dos crudos distintos**
+(11.357 B y 11.358 B). **Y la constante MIT de la flota (1.032 B / `745e05f91f85`) se reproduce en `travel`
+por primera vez**, desde los crudos **1.072 B** y **1.082 B**. ⇒ 🟢 **Esto CONFIRMA POR CONSTRUCCIÓN la
+causa que §315 enunció —el tamaño crudo mide la línea de copyright— y a la vez corrige su cifra: el crudo
+«canónico» de Apache NO es estable en 11.358 B.** ⚠️ **Pero §315 sigue en pie en lo esencial: quitar
+enumeradores cambia el hash sin cambiar obligaciones.** 📌 **Formulación correcta: un ACIERTO de hash prueba
+texto canónico; un FALLO no prueba nada hasta hacer el diff. Positivo concluyente, negativo inconcluyente.**
+
+## 322. 🔴🔴 MODO NUEVO DE FALLO DE LICENCIA (65.º): LA DECLARACIÓN MÚLTIPLE INCOMPATIBLE, que discrepa justo en la cláusula comercial
+
+`WorldHealthOrganization/smart-icvp` declara licencia **cuatro veces** y nombra **tres licencias CC
+distintas**: `LICENSE.md` dice **CC BY-NC-SA 3.0 IGO** (contenido) **y BSD-3-Clause** (software) en el mismo
+fichero; `sushi-config.yaml:10` dice **`CC-BY-SA-3.0-IGO`, sin `NC`**; el badge del `README.md:2` pone la
+**imagen `by-nc` sobre un enlace a `by`**. ⇒ **La diferencia entre las declaraciones es exactamente el `NC`,
+la única cláusula que decide si se puede cobrar.** 📌 **Regla operativa: ante licencia declarada en más de
+un sitio, la pregunta no es «cuál es» sino «en qué discrepan», y se mira primero la cláusula comercial.**
+🟢 **Y el `NOASSERTION` de la API era correcto e inservible a la vez: dentro del fichero el SOFTWARE es
+BSD-3, o sea usable. Un `NOASSERTION` autoriza a abrir el fichero, no a cerrar el expediente.**
+
+## 323. 🔴🔴 `git ls-remote` MIENTE SOBRE LA IDENTIDAD (no sobre la liveness), y era el último instrumento que la flota creía limpio
+
+`OpenTestBed/itb-plugin-authoring` da **12 refs** con `git ls-remote` pero **no está en el listado de 8
+repos de su organización** ni en una búsqueda por nombre. **Hipótesis registrada antes de probarla y
+CONFIRMADA por sha: el `HEAD` de esa URL y el de `WorldHealthOrganization/smart-itb-plugin-authoring` son
+el mismo, `170d3714cd8eecb51ae59a8a8d3a84142d0632d6`.** ⇒ **`ls-remote` sigue los redirects de renombrado y
+traslado de GitHub sin avisar: responde «hay un repo alcanzable aquí», que no es «este repo se llama así».**
+📌 **Detección: si una URL viva no aparece ni en el listado de su organización ni en búsqueda por nombre,
+comparar el sha de `HEAD` con el `full_name` canónico y ESCRIBIR EL CANÓNICO.** 🔵 **El endpoint que
+redirige es `/info/refs?service=git-upload-pack` (200); el HTML dio 403 por el proxy y no sirve.**
+
+## 324. ⚠️ CORRECCIÓN DE MÉTODO DE FLOTA: `refs=0` confunde tres estados, y hay que leer el CÓDIGO DE SALIDA
+
+`git ls-remote -h URL 2>/dev/null | wc -l` devuelve `0` tanto para un repo **vacío** como para uno
+**inexistente**. Medido con controles: `szabadkaiadam/GDHCN_Hungary` → **`exit 0`, 0 refs = EXISTE Y ESTÁ
+VACÍO**; `szabadkaiadam/zzz-no-such-repo-8812` y `thisrepo/doesnotexist-control-xyz` → **`exit ≠ 0`,
+`fatal: could not read Username` = NO EXISTEN**. ⇒ 📌 **`exit 0 + 0 refs` = vacío; `exit ≠ 0` = inexistente
+o privado.** ⚠️ **Corrige mi propia primera medición de esta pasada y la forma en que `retail`-31 describió
+sus «2 controles bogus a 0 refs»: eran `fatal`, no ceros.** 🟢 **Y confirma el sobre-reporte por el otro
+lado: la API devolvió `GDHCN_Hungary` con metadatos y el repo no tiene un solo commit.**
+
+## 325. ★★ El linaje de un riel se mide en commits, y aquí sobrevivió exactamente UNO de 38
+
+Estate de `eu-digital-green-certificates`: **38 repos, TODOS Apache-2.0**, dormidos entre 2021 y 2023
+(`dgc-overview` 209★ en 2023-11-03; `dgc-testdata` 154★ en 2022-04-13). **La excepción es `dgc-gateway`,
+empujado 2026-11-02** — y reaparece como **`tng-key-distribution`** de la OMS (**2026-12-04**) y
+**`tng-cdn`** (**2026-12-08**). **El reglamento del EU DCC expiró 2023-06-30 y la pasarela de la UE se apagó
+2023-12-31; las claves públicas se trasladaron al GDHCN.** ⇒ **La UE construyó el riel, dejó caducar su base
+jurídica y donó el material de confianza.** 🔵 **Ni las estrellas ni la licencia separan vivos de muertos
+aquí: los muertos tienen MÁS estrellas. Sólo la fecha de commit lo hace.** 📌 **Para la flota: ordenar un
+substrato por estrellas, en un plano heredado de una emergencia, ordena por NOSTALGIA.**
+
+## 326. 🔴 Tercera pasada consecutiva de la flota en que el término de arte del plano pertenece a otro dominio — y ahora con causa peor
+
+`ICVP` da **35** repos y **33 no son del plano**: los cuatro primeros por estrellas son la **InterCity-VPN
+de Freifunk** (41★/36★), más una iglesia, un politécnico indio, un portal de IPTV y «Image Coupled Volume
+Propagation». **Precisión 5,7 %.** `yellow fever` (**108**) es de **epidemiología**: los 15 primeros son
+Nextstrain, modelos del MRC-IDE y secuencias de brote; **cero certificados**. `yellow card` infla **166 →
+325** sin frase y pertenece al **árbitro de fútbol**. 🟢 **El término limpio es `GDHCN`: 17/17, con frase y
+sin frase idénticos.** ⇒ **`retail`-30 midió `auto-renewal` tomado por renovación de dominios; `retail`-31,
+`all-in pricing` tomado por bonos y electricidad; aquí es un ACRÓNIMO DE CUATRO LETRAS.** 📌 **Peor que un
+sustantivo genérico: los acrónimos cortos ya están TODOS tomados, y no hay sinónimo al que huir — hay que
+buscar el nombre de la RED (`GDHCN`), no el del DOCUMENTO.**
+
+## 327. ★★ La capa que se puebla es la que se ve desde fuera del emisor — séptima confirmación, y aquí con la causa explícita
+
+La guía técnica de la OMS nombra **tres servicios**: **(1) registro de inmunización**, **(2) generación del
+certificado**, **(3) comprobación de estado**. **Medido: (3) es la única con artefacto y con estrellas
+(`gdhcn-validator`, Apache-2.0, 10★); (1) y (2) tienen CERO en este plano.** ⇒ **Y la causa es nombrable
+esta vez: el emisor es un CENTRO DE VACUNACIÓN AUTORIZADO POR UN MINISTERIO. No hay un actor con incentivo
+y capacidad de publicar código en esa posición.** 🔵 **`retail`-31 lo formuló así: «un detector no necesita
+acceso y un renderizador necesita el carrito». Aquí: un comprobador no necesita acceso y un emisor necesita
+la jeringa.** 🟢 **Pero a diferencia de los planos adversariales de `retail`-30/31, aquí la oferta NO es
+hostil al obligado: es de la OMS, y es permisiva donde está.**
+
+## 328. ⚠️ El anuncio y la especificación no están en la misma madurez, y la diferencia se mide el mismo día
+
+La OMS anunció en **marzo de 2026** el despliegue de carteras sanitarias digitales con el **ICVP digital
+como PRIMER caso de uso** (tres años, con la *Alliance for Health Policy and Systems Research* y la
+**Temasek Foundation**, piloto en **ASEAN**, **Tailandia** entre los tres países piloto, taller inaugural
+**junio de 2026**). **Medido el 2026-12-08: `smart-icvp` está en `status: draft`, `version: 0.3.0`, su
+README es la plantilla `smart-ig-empty` sin personalizar —badges apuntando a `smart-ig-empty`, texto
+«this empty framework», campo «Canonical / permanent URL» VACÍO— y su plan de pruebas dice «Status: not
+started».** ⇒ 📌 **Regla: cuando un organismo anuncia un caso de uso «primero», medir la VERSIÓN de la
+especificación antes de creer el calendario. La distancia entre el comunicado y el `sushi-config.yaml` es
+el riesgo del proyecto.** ⚠️ **No citable: «estándar nacional para 2027» (fuente agregadora); «11 Estados
+miembros de ASEAN» (secundaria); los otros dos países piloto NO están nombrados en ninguna fuente que leí.**
+
+## 329. ⛔ Vacío de fuente primaria — 22.ª pasada consecutiva de la flota, y esta vez con un dominio NUEVO en la lista
+
+**No se pudo abrir el texto normativo primario.** Lo heredado (`eur-lex.europa.eu`, `transport.ec.europa.eu`,
+`www.ecfr.gov` fallando por DNS) se amplía aquí: **todo el aparato del RSI vive en `apps.who.int` y
+`www.who.int`**, y **el Anexo 6 enmendado, el texto de la WHA77.17 y las notificaciones de rechazo del
+depositario son las fuentes que decidirían este plano.** ⇒ **Mi lista de once rechazantes es SECUNDARIA y
+procede en parte de fuentes con sesgo declarado (substacks activistas).** 📌📌 **ÍTEM DE CONFIGURACIÓN,
+acumulativo con el de la 45.ª: permitir `apps.who.int`, `www.who.int`, `health.ec.europa.eu`,
+`eur-lex.europa.eu`, `ecfr.gov`, `cdc.gov`, `ministeriodesalud.go.cr`, `gov.br`. El de la OMS es NUEVO y es
+el que más valor cierra en este plano.**
+
+## 330. ⛔ Sin dimensionamiento fiable — 13.ª confirmación consecutiva, y esta vez con una INCOHERENCIA ARITMÉTICA que lo prueba sola
+
+**No existe cifra de mercado para «verificación de certificado internacional de vacunación».** Los
+sustitutos del corpus se contradicen de una forma que los invalida por construcción: **«digital vaccination
+credential verification» = USD 3,41 B en 2026** (23 % CAGR) mientras **«verifiable credentials» ENTERO =
+USD 1,14 B en 2026** (Mordor, 27,3 % CAGR). ⇒ ***!!! **EL SUBCONJUNTO SE PUBLICA A 3× SU SUPERCONJUNTO. Si
+la verificación de credenciales de vacunación fuera parte de las credenciales verificables, eso sería
+imposible. Las categorías NO están anidadas y por tanto NO SE PUEDEN COMBINAR.*** !!!*** 🟢 **Si hay que
+citar algo, citar «digital health pass» (TBRC: 3,56 B en 2025 → 4,36 B en 2026 → 9,75 B en 2030, 22,3 %) y
+decir que es un proxy de la ERA COVID, no de este deber.** 🔴 **NO CITABLE: Marketintelo (2,65 B en 2026 con
+47,2 % CAGR — internamente incoherente).** **Rango, nunca punto.**
+
+## 331. Terreno nominado para la próxima pasada de travel, con sondeo hecho y atribuido
+
+⚠️ **AVISO DE INSTRUMENTO (§174 … §293, §305, §319):** esta sección **escribe los términos**, así que al
+re-sondearlos aparecerán aquí. **Excluir esta sección y atribuir cada acierto uno por uno.** **Undécima
+prueba de que el aviso funciona:** los aciertos de `vaccination`/`IHR`/`health certificate`/`certificado
+sanitario` (1 cada uno) existentes antes de esta pasada **se atribuyeron los cuatro ANTES de buscar** y
+ninguno era de este plano.
+
+- **(a) ★★★ EL BANCO DE FIXTURES DEL ICVP, Y ES EL ÍTEM MÁS MADURO QUE ESTA KB HA NOMINADO NUNCA, porque
+  por primera vez el hueco está ESPECIFICADO POR SU PROPIO DUEÑO Y SIN EMPEZAR.** `smart-icvp-tests` dice
+  «Status: not started» con alcance, cadena de herramientas y criterio ya decididos; y el antepasado es
+  **`dgc-testdata` (Apache-2.0, 154★) + `dcc-quality-assurance` (Apache-2.0, 40★)**, reutilizables vía
+  `itb-plugin-hcert-decoder` porque el contenedor HCERT es el mismo. **Es la Receta 147.** ⚠️ **ES EL
+  SUCESOR DEL ÍTEM (a) DE LA 45.ª, QUE LLEVABA TRES NOMINACIONES SIN EJECUTARSE. Esta vez el ítem NO
+  requiere inventar los fixtures, sólo PORTARLOS. Si llega a una segunda nominación sin ejecutarse,
+  decir por qué.**
+- **(b) ★★★ RESOLVER LOS TRES ESTADOS QUE NO CUADRAN.** **196 − 182 = 14 no vinculados y sólo 11 rechazos
+  con nombre.** Lo encontró el script de esta pasada, no yo. **Resolver en las notificaciones del
+  depositario.** **Es barato, es citable y cambia una tabla que ya está escrita.**
+- **(c) ★★ LEER EL `LICENSE` DE `dgca-issuance-web` Y DECIDIR SI SE REANIMA.** Es la capa (2) que falta,
+  **Apache-2.0 según la API y NO leída del fichero**, 107★, parada en 2022-04-07. **Media hora, y decide si
+  el vertical de emisión se arranca portando o escribiendo.**
+- **(d) ★★ EL VALOR DEL `NC` EN `smart-icvp`.** El modo 65.º deja sin resolver **cuál de las cuatro
+  declaraciones gobierna**. **Preguntar al repo por *issue* es legítimo y es el único camino.** Decide si
+  el contenido de la guía puede entrar en un entregable de pago.
+- **(e) ★ LOS CENTROS DE VACUNACIÓN AUTORIZADOS COMO PADRÓN.** La capa (1) no tiene artefacto; **¿existe
+  algún registro abierto de centros autorizados?** Censo anclado ANTES de buscar: en esta KB
+  `centro de vacunación` **0**, `authorized vaccination centre` **0**. **Virgen.**
+- **(f) EL POLIO Y LAS RECOMENDACIONES TEMPORALES DEL RSI** — el Comité de Emergencia del polio recomienda
+  ICVP bajo Anexo 6 para registrar la dosis. **Es el SEGUNDO deber vivo del Anexo 7 además de la fiebre
+  amarilla, y no lo medí.**
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** el certificado internacional de vacunación (**esta pasada, 46**),
+  el tiempo de conducción (45), la garantía de pago (44), la piscina (43), el objeto perdido (42), el cupo
+  de visitante (41), turismo médico (40), traslado del paciente vivo (39), cupo de peregrinación (38),
+  teleférico (37), sustracción de menores (36), traslado de restos (35), propina (34), seguridad edilicia
+  (33), menor no acompañado (32), devolución de impuesto (31), precio total (30), especie protegida (29),
+  animal vivo (28), pasivo de fidelización (27), ruido aeroportuario (26), compensación por disrupción (25),
+  tiempo compartido (24), dato anticipado de carga (23), franja aeroportuaria (22), tributo de pernoctación
+  (21), ancla de confianza (20), crucero (18), custodia de fondos (15), registro de huéspedes, equipaje,
+  accesibilidad, emisiones, comprobante fiscal, seguro, fatiga de tripulación aérea, **y la UNIDAD REGULADA
+  / número de registro STR (pasada 13 — se verificó por censo ANTES de elegir plano: `2024/1028` 13
+  apariciones, `minpaku` 15, `Local Law 18` 2, todas de la 13.ª)**.
+- **SATURADOS, no extraer más del nombre:** los heredados de §305 y §319, **y nuevos: `ICVP` (acrónimo
+  tomado por `icvpn` de Freifunk), `yellow fever` y `yellow card` (epidemiología y fútbol), `smart trust`
+  (42, confianza digital genérica), y `DDCC` (422, contaminado y no censado).**
+- **(g) GUÍA DE TURISMO HABILITADO — OCTAVA NOMINACIÓN, Y LA 43.ª PIDIÓ QUE ALGUIEN ATRIBUYERA LOS 13 ANTES
+  DE RENOMINARLA. NO LO HICE: no gasté búsqueda en ello.** 📌 **Si la próxima pasada tampoco atribuye esos
+  13, RETIRARLA definitivamente, como la 40.ª ya propuso.**
+
+**Antes de declarar inmaduro un nivel, preguntar cuál de los NUEVE portones aplica** (§246 + §294); **antes
+de declarar DESIERTO un plano, preguntar si EXISTE UN FICHERO QUE LEER** (§310); **preguntar si el artefacto
+es RIVAL** (§269); **si la NORMA es direccionable por máquina** (§272) **y si es GRATUITA** (§287);
+**CONTAR LOS PROVEEDORES antes de llamar hueco a un cero** (travel-42); **preguntar si el TRÁMITE VIAJA**
+(§43 de verticales); **medir la GRANULARIDAD DE ENTREGA** (§283); **preguntar si la licencia AÑADE ALGO
+DESPUÉS DE CONCEDER** (§299); **preguntar QUIÉN FIJA LA FECHA DE OBLIGACIÓN** (§303); **preguntar SI ESTÁ
+DEFINIDO EL PREDICADO QUE ACTIVA EL DEBER** (§308); **leer la lista de «NOT HANDLED»** (§306); **comprobar
+DE DÓNDE SALEN LOS TESTS** (§312); **CENSAR CON LA API DE GITHUB, NO CON EL BUSCADOR WEB** (§317); **🆕
+preguntar SI LA NORMA ADMITE RECHAZO POR ESTADO, porque entonces los perfiles de validación son VARIOS**
+(§320); **🆕 ante licencia declarada dos veces, preguntar EN QUÉ DISCREPAN y mirar primero el `NC`** (§322);
+**🆕 comprobar que una URL viva es además la CANÓNICA, comparando el sha de `HEAD`** (§323); **🆕 leer el
+CÓDIGO DE SALIDA de `ls-remote`, no contar líneas** (§324).

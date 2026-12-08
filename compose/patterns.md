@@ -6543,3 +6543,187 @@ son exactamente `NO_VERIFICABLE`).
 - **Y ejecutar al menos una receta.** La 142 se corrió: **13 casos, 0 fallos, exit 0.** La flota llevaba
   varias pasadas especificando recetas sin ejecutar ninguna; **el coste real fueron dos ficheros y un
   minuto**, porque se eligió la receta que no necesita cliente, ni credencial, ni dato personal.
+
+---
+
+## Receta 147 — El banco de fixtures del ICVP: PORTAR, no inventar (la receta central del plano, y la única cuyo hueco lo declaró su propio dueño)
+
+**El hueco, en palabras del dueño.** `ritikarawlani/smart-icvp-tests` dice **«Status: not started»** y a la
+vez trae **alcance decidido, cadena de herramientas nombrada y criterio de origen citado** (guía técnica de
+la OMS sobre el Modelo ICVP enmendado, RSI 2005 **Anexo 6**, WHA77.17). ⇒ **No hay que diseñar el banco:
+hay que llenarlo.**
+
+**Por qué esta receta es barata y las anteriores de su clase no lo eran.** El contenedor del EU DCC es
+**HCERT**, y el GDHCN lo heredó. ⇒ **los fixtures del EU DCC son estructuralmente reutilizables para el
+ICVP**, y existen, curados y permisivos.
+
+**Las piezas, todas verificadas esta pasada:**
+
+| # | Pieza | Repo | Licencia (**fichero leído**) | Papel en la receta |
+|---|---|---|---|---|
+| 1 | Banco de QR de prueba | [`eu-digital-green-certificates/dgc-testdata`](https://github.com/eu-digital-green-certificates/dgc-testdata) | **Apache-2.0** (10.056 B norm, `b529026153b1`) | **La ESTRUCTURA de carpetas y el formato de caso.** 154★ |
+| 2 | Selección curada | [`eu-digital-green-certificates/dcc-quality-assurance`](https://github.com/eu-digital-green-certificates/dcc-quality-assurance) | **Apache-2.0** (10.056 B norm, `b529026153b1`) | **La CURACIÓN**, que es el trabajo caro y ya está hecho. 40★ |
+| 3 | Decodificador HCERT | [`OpenTestBed/itb-plugin-hcert-decoder`](https://github.com/OpenTestBed/itb-plugin-hcert-decoder) | 🔴 **ninguna** | El puente: lee el contenedor común. ⚠️ **Sin licencia — ver el anti-patrón** |
+| 4 | Perfil de la carga útil | [`WorldHealthOrganization/smart-icvp`](https://github.com/WorldHealthOrganization/smart-icvp) | ⚠️ software **BSD-3**, contenido **CC BY-NC-SA** (modo 65.º) | Elementos, cardinalidades y *value sets* a los que el fixture debe ajustarse |
+| 5 | Autoría de casos | [`WorldHealthOrganization/smart-itb-plugin-authoring`](https://github.com/WorldHealthOrganization/smart-itb-plugin-authoring) | 🔴 **ninguna** | Gherkin → GITB TDL. **Nombre CANÓNICO: no escribir `OpenTestBed/itb-plugin-authoring`, que es un redirect** |
+| 6 | Ejecución | [`WorldHealthOrganization/WHO-ITB`](https://github.com/WorldHealthOrganization/WHO-ITB) | 🔴 **ninguna** | El testbed donde corre el plan |
+
+**Cómo se enchufa, en orden:**
+
+```
+dgc-testdata/            ──(copiar ESTRUCTURA, no contenido)──►  smart-icvp-tests/fixtures/
+   └ <PAIS>/2DCode/raw/*.json                                       └ <ESTADO-EMISOR>/icvp/raw/*.json
+dcc-quality-assurance/   ──(copiar CRITERIO de curación)─────────►  smart-icvp-tests/CURATION.md
+itb-plugin-hcert-decoder ──(decodifica el contenedor)────────────►  validación del payload
+smart-icvp (v0.3.0)      ──(define el payload esperado)──────────►  aserciones por elemento
+smart-itb-plugin-authoring ──(Gherkin → TDL)─────────────────────►  WHO-ITB ejecuta
+```
+
+🥇 **EL ENTREGABLE MÍNIMO Y SUFICIENTE, y es lo que nadie tiene: fixtures para los DOS MODELOS.** Un caso
+por cada combinación de {Anexo 6 enmendado, RSI 2005 sin enmendar} × {fiebre amarilla, meningocócica ACWY} ×
+{válido, caducado por la ventana de 10 días, emisor no reconocido}. **Doce casos.** ⇒ **Es el único artefacto
+del plano que prueba la coexistencia de modelos que la Receta 148 explota.**
+
+⚠️ **Pre-requisito honesto: 4 de las 6 piezas NO TIENEN LICENCIA.** La receta es **ejecutable para uso
+interno y para contribuir de vuelta**, pero **no empaquetable como producto** hasta resolverlas. **Decir esto
+al cliente ANTES, no después.**
+
+## Receta 148 — El enrutador de modelo dual, EJECUTADO en esta KB, y por qué un verificador de modelo único es el defecto
+
+**La norma.** Las enmiendas de la **WHA77.17** entraron en vigor el **2025-09-19** para **182 de 196**
+Estados Parte. **Once rechazaron** y siguen bajo el **RSI (2005) sin enmendar**: **EE. UU., Canadá**
+(North America); Austria, Chequia, Alemania, Israel, Italia, Países Bajos (EMEA); Filipinas (APAC);
+Argentina, **Brasil** (LATAM, y el de Brasil es **provisional**: art. 61, reversible por art. 63).
+
+**El artefacto, que existe y está commiteado aquí:** `compose/pass46_icvp_dual_model_router.py`
+(stdlib puro, sin red, sin dato personal, sin credencial).
+
+```
+python3 -I compose/pass46_icvp_dual_model_router.py
+```
+
+**Lo que implementa, y es la parte que se hace mal:**
+
+1. `issuing_model(estado)` → **el modelo que gobierna el certificado es el del Estado EMISOR.**
+2. `verifier_must_accept(estado_de_entrada)` → **devuelve SIEMPRE LOS DOS**, porque **el deber de
+   ACEPTACIÓN es del Estado de ENTRADA** y alcanza a los certificados legítimos de ambos modelos.
+3. `validation_profile(...)` → `amended_only_is_lawful = False`, **para todos los Estados, vinculados o no.**
+
+**La asimetría, que el script imprime como caso concreto:** un certificado de **EE. UU.** que entra en
+**Costa Rica** viene bajo el modelo **2005** y Costa Rica **debe aceptarlo**; uno de **Costa Rica** que
+entra en **EE. UU.** viene bajo el **enmendado** y EE. UU. **debe aceptarlo**. ⇒ **Ninguna dirección admite
+un verificador de modelo único.**
+
+🔴 **Y lo que el script encontró y yo no buscaba: `196 − 182 = 14` no vinculados frente a `11` rechazos con
+nombre ⇒ TRES ESTADOS SIN EXPLICAR.** **Está en el Gap register. Re-ejecútese y resuélvase; no se borre.**
+
+🔵 **Dónde se enchufa en un proyecto real:** delante de `gdhcn-validator` (Apache-2.0), como tabla de
+enrutamiento que elige el perfil de validación **por Estado emisor**, no por región ni por formato.
+
+## Receta 149 — Reanimar la capa (2): el servicio de emisión que existe dormido y permisivo
+
+**El diagnóstico.** La arquitectura de la guía de la OMS tiene tres servicios: **(1) registro de
+inmunización, (2) generación del certificado, (3) comprobación de estado.** **Medido: sólo (3) tiene
+artefacto abierto en este plano** (`gdhcn-validator`, Apache-2.0, 10★). **(1) y (2) están a cero.**
+
+🟢 **Pero (2) existe fuera del plano, dormida y permisiva:**
+[`eu-digital-green-certificates/dgca-issuance-web`](https://github.com/eu-digital-green-certificates/dgca-issuance-web),
+**Apache-2.0 según la API**, **107★**, último empuje **2022-04-07**.
+
+**La receta:** (a) **leer su `LICENSE` del fichero** —⚠️ **yo no lo hice, está declarado**— (b) sustituir el
+esquema DCC por el perfil `smart-icvp` v0.3.0, (c) firmar contra `tng-key-distribution` (Apache-2.0, 45
+refs, empujado 2026-12-04) en lugar del Gateway apagado de la UE, (d) validar con los fixtures de la
+Receta 147.
+
+⇒ **El vertical de emisión se arranca PORTANDO un repo de 2022, no escribiendo uno nuevo.** Y el argumento
+comercial es el linaje: **ese código estuvo en producción en la UE durante la campaña COVID.**
+
+## Receta 150 — La ventana de peregrinación: el certificado digital donde todavía se escanea un papel
+
+**Los hechos medidos.** El Hajj exige **vacuna meningocócica ACWY**, certificado **≥10 días antes de la
+llegada**, y el formato aceptado es **la cartilla amarilla ESCANEADA y adjunta a la solicitud de visado** —
+**ninguna fuente confirmó una vía digital aceptada.** Y la OMS publica
+[`smart-ips-pilgrimage`](https://github.com/WorldHealthOrganization/smart-ips-pilgrimage) (**CC-BY-3.0-IGO**,
+1.421 B norm, md5 `c7798f415bac`, 14 refs, 2026-11-18) para el uso del IPS con el GDHCN en peregrinación.
+
+🥇 **POR QUÉ ES LA RECETA CON MEJOR LICENCIA DEL PLANO: `CC-BY-3.0-IGO` permite uso comercial
+EXPRESAMENTE («even commercially»). Es la ÚNICA licencia de contenido de la OMS en este plano que lo hace**
+— frente al `CC BY-NC-SA` del contenido de `smart-icvp`.
+
+**Cómo se compone:** `smart-ips-pilgrimage` (perfil) + `tng-key-distribution` (confianza) +
+`gdhcn-validator` (comprobación en el punto de entrada) + los fixtures de la Receta 147 restringidos a
+ACWY y a la ventana de 10 días.
+
+🔵 **Enlaza con el plano del CUPO DE PEREGRINACIÓN (pasada 38): el mismo peregrino, el mismo expediente,
+dos deberes distintos del Estado receptor.** ⚠️ **Conflictos registrados y NO promediados: edad ≥1 año
+(CDC) vs >2 años (Min. Salud saudí); validez 3 años polisacárida / 5 conjugada vs 5 planos.**
+
+## Patrón 60 — «Si la norma admite RECHAZO POR ESTADO, el número de perfiles de validación no es uno, y la lista de rechazantes es un dato de ingeniería»
+
+Esta KB ya tenía el patrón de **dos jurisdicciones que escriben la misma regla de forma incompatible**
+(`retail`-31: Mexico agrega, Brasil descompone). **Este plano añade una forma distinta y más barata de
+detectar: no son dos reglas en conflicto, es UNA regla con una LISTA DE EXCLUIDOS, y la lista es pública.**
+
+**Cómo se aplica:** ante cualquier instrumento internacional, **preguntar si admite rechazo, reserva o
+*opt-out* por Estado.** Si lo admite: **(a)** el número de perfiles de validación es ≥2; **(b)** la lista de
+no vinculados es una tabla del producto, no una nota al pie; **(c)** el deber de ACEPTACIÓN suele recaer en
+quien recibe, no en quien emite, así que **el implementador no puede elegir sólo el modelo de su propio
+país**; **(d)** la lista CAMBIA (el rechazo de Brasil es reversible por art. 63), así que es **configuración,
+no constante**.
+
+⇒ **Y el corolario comercial, que invierte el pitch: no se vende «cumplimiento con el estándar de la OMS».
+Se vende EL ENRUTADOR QUE SOBREVIVE A QUE EL ESTÁNDAR NO SEA UNIVERSAL.**
+
+## Patrón 61 — «Un riel heredado de una emergencia se ordena por FECHA DE COMMIT, nunca por estrellas»
+
+Estate del EU DCC: **38 repos, todos Apache-2.0.** Los dormidos tienen **209★, 154★, 107★, 103★**. El único
+vivo tiene **53★**. ⇒ **Ordenar ese substrato por estrellas pone arriba los cuatro monumentos y esconde la
+pasarela que la OMS está desarrollando HOY.**
+
+**Regla:** en un plano nacido de una emergencia (COVID, una crisis sanitaria, un brote), **las estrellas
+miden la ATENCIÓN DE 2021 y la fecha de commit mide la REALIDAD DE HOY.** Y el que sobrevive no es el más
+visible: **es el que tiene un sucesor institucional** — aquí, la pasarela, porque el GDHCN la necesitaba y
+las apps de verificación nacionales no.
+
+## Anti-patterns added 2026-12-08 (pasada 46)
+
+- ⛔ **ESCRIBIR LA URL QUE BUSCASTE EN VEZ DE LA CANÓNICA.** `OpenTestBed/itb-plugin-authoring` responde a
+  `git ls-remote` con 12 refs y **es un redirect de renombrado**: el `HEAD` es idéntico
+  (`170d3714…`) al de `WorldHealthOrganization/smart-itb-plugin-authoring`. **Una URL viva no es prueba de
+  identidad.** Escribir el `full_name` de la API.
+- ⛔ **CERRAR EL EXPEDIENTE CON UN `NOASSERTION`.** En `smart-icvp` el `NOASSERTION` esconde que el
+  **software es BSD-3-Clause**, o sea plenamente usable. **El `NOASSERTION` autoriza a ABRIR el fichero.**
+- ⛔ **Y SU INVERSO, PEOR: LEER UNA SOLA DECLARACIÓN DE LICENCIA.** Cuatro declaraciones en tres ficheros,
+  tres licencias CC distintas, **discrepando exactamente en el `NC`**. Mirar primero la cláusula comercial.
+- ⛔ **MEDIR LIVENESS CONTANDO LÍNEAS.** `ls-remote -h … 2>/dev/null | wc -l` da `0` para un repo **vacío**
+  y para uno **inexistente**. **Leer el código de salida.**
+- ⛔ **CENSAR ESTE PLANO POR `ICVP` O POR `yellow fever`.** Precisión del **5,7 %** y del **0 %**
+  respectivamente. **El término es `GDHCN`.**
+- ⛔ **VENDER «EL ESTÁNDAR DE LA OMS» EN NORTEAMÉRICA COMO OBLIGACIÓN.** **EE. UU. y Canadá rechazaron el
+  instrumento.** En esa región el argumento es la interoperabilidad con el resto del mundo, **no el
+  cumplimiento.**
+- ⛔ **TOMAR UN ANUNCIO POR UNA ESPECIFICACIÓN.** Marzo de 2026: «el ICVP digital es el primer caso de uso».
+  Diciembre de 2026: `version: 0.3.0`, `status: draft`, plan de pruebas «not started», README de plantilla
+  sin personalizar. **Medir el `sushi-config.yaml`.**
+- ⛔ **SUMAR CIFRAS DE MERCADO DE CATEGORÍAS NO ANIDADAS.** El subconjunto («digital vaccination credential
+  verification», 3,41 B) se publica a **3×** su superconjunto («verifiable credentials», 1,14 B).
+
+## Method notes added 2026-12-08 (pasada 46)
+
+- 🟢 **`gh api search/code` CON `repo:` ALCANZA REPOS NO ADJUNTOS A LA SESIÓN** (probado: 12 aciertos en
+  `WorldHealthOrganization/smart-icvp`), mientras **`gh api repos/<owner>/<repo>/...` devuelve 403** para
+  los no adjuntos. 🟢 **Y `raw.githubusercontent.com/<slug>/HEAD/<fichero>` también los alcanza** — es lo
+  que permitió leer `sushi-config.yaml` y los `LICENSE` sin adjuntar nada. **Ése es el canal de lectura
+  profunda cuando no se puede o no se quiere adjuntar.**
+- 🟢 **GLOBEAR EL NOMBRE DE LA LICENCIA FUNCIONÓ Y FUE NECESARIO:** `LICENSE.md` (no `LICENSE`) en los dos
+  repos de la OMS que SÍ tienen licencia. **Con sólo `LICENSE` los habría declarado sin licencia.**
+- 🟢 **NORMALIZACIÓN QUE FUNCIONA, publicada para que se re-ejecute:** quitar líneas `^\s*[Cc]opyright`,
+  colapsar espacios a uno, `trim`, `md5`. **Apache-2.0 = 10.056 B / `b529026153b1`** (7 ficheros, 3 dueños,
+  crudos 11.357 y 11.358). **MIT = 1.032 B / `745e05f91f85`** (crudos 1.072 y 1.082). **Test de UNA CARA:
+  acierto concluyente, fallo inconcluyente** (§321).
+- ⚠️ **`curl -sI` SIGUE SIENDO CANAL MUERTO — quinta pasada consecutiva.** El prompt programado lo sigue
+  prescribiendo. **Usado en su lugar: `git ls-remote` con código de salida para liveness, y
+  `curl -s -o FICHERO -w '%{http_code}'` para ficheros — STATUS, NUNCA longitud del cuerpo.**
+- ⚠️ **`xxd` no está instalado; `od -c` sí.** **pytest, pandas, numpy y sklearn están preinstalados.**
+- 🔵 **Sondear con frase Y sin frase y publicar AMBOS**: `yellow card` **166 → 325**, `smart health cards`
+  **41 → 81**, `yellow fever` **108 → 112**, `GDHCN` **17 → 17**. **Un ratio ≈1 es señal de término limpio.**

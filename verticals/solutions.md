@@ -2304,3 +2304,58 @@ exposición** — y en el fletamento turístico casi nunca es el transportista.
 
 ⇒ **Seis de las siete capas se pueden tomar con licencia permisiva y verificada. La séptima —la única que
 es específicamente de turismo— está vacía, y es la que hay que construir.**
+
+---
+
+## Añadido 2026-12-08 (pasada 46) — verticales del plano del certificado internacional de vacunación
+
+> **La pregunta de §43 de este fichero —¿el trámite VIAJA?— aquí tiene una respuesta incómoda: el trámite
+> NO viaja, viaja el PORTADOR.** No hay portal al que subir nada ni contraparte que acuse recibo. El
+> certificado se emite en el país A y se presenta en el país B, y lo único que cruza la frontera es un QR
+> en el bolsillo de una persona. ⇒ **La plataforma vertical de este plano no es un sistema de reservas ni
+> un PMS: es la PASARELA DE CONFIANZA que permite a B verificar lo que A firmó.**
+
+### Las plataformas reales del vertical, por lo que operan hoy
+
+| Plataforma | Qué es, de verdad | Licencia (**fichero leído**) | Estado medido | Customizable con AI encima? |
+|---|---|---|---|---|
+| **GDHCN / TNG de la OMS** ([`tng-key-distribution`](https://github.com/WorldHealthOrganization/tng-key-distribution)) | La red de confianza multinacional: distribución de claves + CDN. **45 refs, empujado 2026-12-04** | **Apache-2.0** (10.056 B norm, md5 `b529026153b1`) | 🟢 **VIVO, commits de esta semana** | 🟢 Sí: es infraestructura, no producto. La AI va en la capa de decisión encima |
+| **EU DCC Gateway** ([`dgc-gateway`](https://github.com/eu-digital-green-certificates/dgc-gateway)) | La pasarela de la UE, con **cinco años de producción real** detrás. Empujada **2026-11-02** | **Apache-2.0** (10.056 B norm, md5 `b529026153b1`) | 🟡 **VIVA pero SIN BASE LEGAL**: el reglamento expiró 2023-06-30 y la pasarela de la UE se apagó 2023-12-31 | 🟢 Sí, y es el punto de partida más maduro del plano |
+| **WHO-ITB** ([`WHO-ITB`](https://github.com/WorldHealthOrganization/WHO-ITB)) | El banco de pruebas de conformidad donde un país valida su implementación antes de entrar en la red | 🔴 **NINGUNA** | 🟢 vivo, 18 refs | ⛔ **No sin resolver la licencia.** Es la pieza de la que depende la certificación |
+| **`smart-icvp`** ([repo](https://github.com/WorldHealthOrganization/smart-icvp)) | El perfil FHIR del certificado: elementos, cardinalidades, *value sets* | ⚠️ **CUATRO declaraciones incompatibles** (modo 65.º) — el software es BSD-3, el contenido CC **BY-NC**-SA | 🟡 **`draft`, `version: 0.3.0`** | 🟡 Sí para el software; **el contenido NO para uso comercial sin resolver el `NC`** |
+
+### 🥇 La plataforma que un cliente de hospitalidad o transporte ya PODRÍA comprar, y no existe
+
+**Lo que falta no es una plataforma más: es la capa (2) de la arquitectura de la OMS —el servicio de
+generación del certificado— y la capa (1), el registro.** Medido: **cero artefactos abiertos para ambas**
+en este plano. 🟢 **Pero la capa (2) existe dormida y permisiva en el estate de la UE**
+([`dgca-issuance-web`](https://github.com/eu-digital-green-certificates/dgca-issuance-web), **Apache-2.0
+según la API**, 107★, parado en 2022-04-07). ⇒ **El vertical de emisión se arranca reanimando un repo de
+2022, no escribiendo uno nuevo.** ⚠️ **Licencia de esa fila NO leída del fichero — verificarla antes de
+construir.**
+
+### ⛔ Lo que este plano NO es, para que nadie lo venda mal
+
+- **No es un PMS ni un *channel manager*.** Ninguna de las plataformas de alojamiento que este fichero ya
+  lista (QloApps, miniCal, HotelDruid, Kamra PMS, HAIP) toca el certificado sanitario. **No lo censé término
+  a término dentro de ellas: lo declaro como no medido, no como ausencia.**
+- **No es identidad del viajero.** El plano de la **ancla de confianza** (pasada 20) y el de **frontera e
+  identidad** son vecinos y distintos: allí el sujeto es **quién es** la persona; aquí es **qué le
+  inyectaron, cuándo y quién lo firmó**.
+- 🔴 **Y no es un producto COVID reciclado, aunque el código lo sea.** La obligación que lo sostiene es de
+  **fiebre amarilla** y es anterior en décadas; lo que se recicló es la pasarela, no el deber.
+
+### 🕌 El vertical de peregrinación, que cierra un hueco declarado SIETE pasadas seguidas
+
+| Pieza | Medido | Lectura |
+|---|---|---|
+| [`WorldHealthOrganization/smart-ips-pilgrimage`](https://github.com/WorldHealthOrganization/smart-ips-pilgrimage) | **CC-BY-3.0-IGO** (`LICENSE.md`, 1.434 B → **1.421 B norm**, md5 `c7798f415bac`), 2★, 14 refs, empujado 2026-11-18 | 🥇 **La ÚNICA licencia de contenido de la OMS en este plano que permite uso comercial EXPRESAMENTE** («even commercially») |
+| Requisito saudí para el Hajj | **Vacuna meningocócica cuadrivalente ACWY OBLIGATORIA**, certificado emitido **≥10 días antes de la llegada** | Es deber **de Anexo 7**, como la fiebre amarilla |
+| Formato aceptado | 🔴 **PAPEL: la cartilla amarilla ESCANEADA y adjunta a la solicitud de visado** | **Ningún resultado confirmó una vía digital aceptada** |
+
+⇒ ***!!! **LA OMS ESTÁ CONSTRUYENDO LA VÍA DIGITAL DE PEREGRINACIÓN —y la publica bajo la única licencia
+suya que admite producto de pago— MIENTRAS EL ESTADO QUE RECIBE A LOS PEREGRINOS SIGUE ACEPTANDO UN PDF
+ESCANEADO.*** !!!*** 🔵 **Enlaza con el plano del CUPO DE PEREGRINACIÓN (pasada 38): allí el Estado asigna
+la plaza, aquí condiciona la entrada a un certificado. Es el mismo expediente y la misma ventana comercial.**
+⚠️ **Conflictos registrados, no promediados: edad mínima ≥1 año (CDC) vs >2 años (Min. Salud saudí); validez
+3 años polisacárida / 5 años conjugada (CDC y Min. Salud) vs 5 años planos (varias guías comerciales).**

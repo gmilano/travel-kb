@@ -3996,3 +3996,69 @@ en el **formulario de viaje (journey form)** que el Rgto. (CE) 1073/2009 sigue e
 son el prefijo DOI `10.1073/pnas`, ver `repos/trending.md`). ⇒ **CERO artefactos abiertos del formulario de
 viaje. El substrato que falta es el del lado TRAVEL, no el del lado vehículo** — y por eso el puente lo
 puede construir una práctica de travel y no una de telemática.
+
+---
+
+## Substrato del plano del certificado internacional de vacunación (46.ª pasada, 2026-12-08)
+
+> **Ordenado por FECHA DEL ÚLTIMO EMPUJE, porque en este plano la fecha de commit es lo que distingue un
+> riel vivo de un monumento.** De los 38 repos del estate del EU DCC, 37 están dormidos desde 2021-2023 y
+> **uno** sigue vivo — y ése es exactamente el que la OMS heredó. Ninguna otra variable (estrellas,
+> licencia, dueño) separa esos dos grupos: **todas las licencias son Apache-2.0 y los muertos tienen MÁS
+> estrellas que el vivo.**
+
+**Licencias leídas del FICHERO esta pasada, con hash normalizado. Liveness por CÓDIGO DE SALIDA de
+`git ls-remote` (ver la corrección de método en `repos/trending.md` de esta fecha).**
+
+### Capa viva: la pasarela de confianza (el riel real del plano)
+
+| Repo | Licencia (**fichero leído**) | ★ | refs | Último empuje | Papel |
+|---|---|---|---|---|---|
+| [`WorldHealthOrganization/tng-cdn`](https://github.com/WorldHealthOrganization/tng-cdn) | 🔴 **ninguna** bajo `LICENSE LICENSE.md LICENSE.txt` | 0★ | 1 | **2026-12-08** | CDN del GDHCN. **Empujado HOY** |
+| [`WorldHealthOrganization/tng-key-distribution`](https://github.com/WorldHealthOrganization/tng-key-distribution) | **Apache-2.0** (11.357 B → **10.056 B norm**, md5 `b529026153b1`) | 0★ | **45** | **2026-12-04** | **Servicio de distribución de claves del GDHCN.** El corazón del riel |
+| [`eu-digital-green-certificates/dgc-gateway`](https://github.com/eu-digital-green-certificates/dgc-gateway) | **Apache-2.0** (11.357 B → **10.056 B norm**, md5 `b529026153b1`) | 53★ | 3 | **2026-11-02** | 🥇 **EL ÚNICO VIVO DE LOS 38 DEL ESTATE DE LA UE.** El antepasado directo del TNG |
+| [`WorldHealthOrganization/gdhcn-validator`](https://github.com/WorldHealthOrganization/gdhcn-validator) | **Apache-2.0** (11.357 B → **10.056 B norm**, md5 `b529026153b1`) | **10★** | 11 | 2026-11-19 | Verificador Android. **El artefacto con más estrellas del plano** |
+
+### Capa heredada y PERMISIVA: los bancos de fixtures, que son el activo reutilizable
+
+| Repo | Licencia (**fichero leído**) | ★ | refs | Último empuje | Por qué importa aquí |
+|---|---|---|---|---|---|
+| [`eu-digital-green-certificates/dgc-testdata`](https://github.com/eu-digital-green-certificates/dgc-testdata) | **Apache-2.0** (11.357 B → **10.056 B norm**, md5 `b529026153b1`) | **154★** | 1 | 2022-04-13 | 🥇 **Banco de datos de QR generados para pruebas.** Es el ANTEPASADO del banco ICVP que no existe |
+| [`eu-digital-green-certificates/dcc-quality-assurance`](https://github.com/eu-digital-green-certificates/dcc-quality-assurance) | **Apache-2.0** (11.357 B → **10.056 B norm**, md5 `b529026153b1`) | 40★ | 6 | 2023-03-07 | **Selección CURADA de datos de prueba verificados.** La curación es el trabajo caro, y está hecho |
+| [`eu-digital-green-certificates/dgca-verifier-app-android`](https://github.com/eu-digital-green-certificates/dgca-verifier-app-android) | **Apache-2.0** (11.357 B → **10.056 B norm**, md5 `b529026153b1`) | 103★ | 4 | 2023-07-28 | Verificador de referencia. **Dormido, pero es el diseño que `gdhcn-validator` continúa** |
+| [`eu-digital-green-certificates/dgca-issuance-web`](https://github.com/eu-digital-green-certificates/dgca-issuance-web) | **Apache-2.0** (declarado por la API; **NO leí su fichero**) | 107★ | no medido | 2022-04-07 | **La capa (2) «generación del certificado» que el plano ICVP NO tiene.** Existe, dormida, y es permisiva |
+
+⚠️ **`dgca-issuance-web` es la única fila de esta sección cuya licencia NO verifiqué leyendo bytes. Está
+marcada. No la trate la próxima pasada como medida.**
+
+### Capa de conformidad: viva, necesaria y SIN LICENCIA (seis de seis)
+
+| Repo | refs | `LICENSE*` | API | Papel |
+|---|---|---|---|---|
+| [`WorldHealthOrganization/WHO-ITB`](https://github.com/WorldHealthOrganization/WHO-ITB) | 18 | 🔴 ninguno | `null` | El *testbed* de la OMS |
+| [`WorldHealthOrganization/smart-itb-plugin-authoring`](https://github.com/WorldHealthOrganization/smart-itb-plugin-authoring) | 12 | 🔴 ninguno | — | Gherkin → GITB TDL. **Nombre canónico; `OpenTestBed/itb-plugin-authoring` es un redirect** |
+| [`OpenTestBed/itb-cli`](https://github.com/OpenTestBed/itb-cli) | 5 | 🔴 ninguno | `null` | CLI del testbed |
+| [`OpenTestBed/itb-plugin-hcert-decoder`](https://github.com/OpenTestBed/itb-plugin-hcert-decoder) | 3 | 🔴 ninguno | `null` | 🥇 **Decodifica HCERT — el contenedor del EU DCC. Es la pieza que hace reutilizable un fixture de `dgc-testdata`** |
+| [`OpenTestBed/itb-plugin-fhir-validator`](https://github.com/OpenTestBed/itb-plugin-fhir-validator) | 3 | 🔴 ninguno | `null` | Validación FHIR |
+| [`WorldHealthOrganization/WHO-ITB-Trusted-Tests-Tools`](https://github.com/WorldHealthOrganization/WHO-ITB-Trusted-Tests-Tools) | 1 | 🟢 **MIT** (1.082 B → **1.032 B norm**, md5 `745e05f91f85`) | `MIT` | **La única pieza permisiva de toda la cadena de pruebas** |
+
+### Capa de Estado: los ministerios que YA tienen repo (el dato regional que nadie publica)
+
+| Repo | País | refs | Licencia | Lectura |
+|---|---|---|---|---|
+| [`minsa-crc/cr-gdhcn`](https://github.com/minsa-crc/cr-gdhcn) | 🇨🇷 **Costa Rica** | **18** | 🔴 ninguna | **El ministerio con más refs de los tres.** Y es el país que volvió obligatorio el certificado digital |
+| [`ministeriodesaludpublicard/gdhcn-DOM-dev`](https://github.com/ministeriodesaludpublicard/gdhcn-DOM-dev) | 🇩🇴 **Rep. Dominicana** | 1 | 🔴 ninguna | Entorno de desarrollo |
+| [`szabadkaiadam/GDHCN_Hungary`](https://github.com/szabadkaiadam/GDHCN_Hungary) | 🇭🇺 Hungría (particular) | **0** | — | 🟡 **EXISTE Y ESTÁ VACÍO** — `exit 0`, cero commits. La API lo devuelve con metadatos |
+
+⇒ 🥇 **DOS de los tres repos de ministerio del plano son de LATAM.** En 45 pasadas anteriores esta KB
+registró LATAM como la región con menos oferta casi siempre; **aquí tiene la mayoría del censo estatal.**
+
+### Lo que NO existe, dicho como ausencia medida y no como silencio
+
+- 🔴 **Cero artefactos abiertos para la capa (1), el registro de inmunización**, que es la que está dentro
+  del emisor. **Buscado por `GDHCN` (17/17 atribuidos), `ICVP` (35, 33 ajenos), `international certificate
+  of vaccination` (3), `vaccination certificate verifier` (0), `yellow fever certificate` (2).**
+- 🔴 **Cero artefactos que implementen el DOBLE MODELO** (Anexo 6 enmendado + RSI 2005 sin enmendar). Es el
+  hueco que el script de esta pasada demuestra que existe y que nadie llena.
+- ⚠️ **`trust network gateway` como frase da 3 repos**, y es el término correcto del riel; **`smart trust`
+  da 42** y está contaminado por el dominio de confianza digital genérico. **No censé los 42.**

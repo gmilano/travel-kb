@@ -12,6 +12,81 @@ updated: 2026-12-08
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-08 — cuadragesimosexta pasada (plano del certificado internacional de vacunación como CONDICIÓN DE ENTRADA: el banco de pruebas de conformidad está DECLARADO Y SIN EMPEZAR, su antepasado reutilizable es Apache-2.0 con 154★, y el acrónimo del artefacto central lo posee una VPN de redes libres)
+
+**El plano.** El ICVP —*International Certificate of Vaccination or Prophylaxis*, la «cartilla amarilla»— es
+el único documento sanitario que el Reglamento Sanitario Internacional (2005) permite exigir **como
+condición de entrada**. Censo anclado ANTES de buscar, y atribuido: en esta KB `ICVP` **0**, `GDHCN` **0**,
+`DIVOC` **0**, `yellow fever` **0**, `fiebre amarilla` **0**, `Annex 7` **0**, `Reglamento Sanitario
+Internacional` **0**; `vaccination` **1**, `IHR` **1**, `health certificate` **1**, `certificado sanitario`
+**1** — los cuatro aciertos atribuidos uno por uno (`agents/top.md:2455`, `verticals/solutions.md:1414`,
+`compose/patterns.md:3978`, `intel/market.md:5489`) y **ninguno es de este plano**. Virgen.
+
+⚠️ **PRIMERA CORRECCIÓN, Y ES A MI PROPIO ENCUADRE: SON DOS ANEXOS Y CONFUNDIRLOS ES EL PRIMER ERROR.**
+Abrí el plano llamándolo «Anexo 7». **Es incorrecto.** El **Anexo 7** dice QUÉ ENFERMEDADES pueden exigirse
+(la fiebre amarilla es la única); el **Anexo 6** contiene el **MODELO de certificado**. El deber de forma
+—el que genera software— vive en el **Anexo 6**. Lo corrigió una fuente del propio plano
+(`ritikarawlani/smart-icvp-tests`, que cita «IHR (2005), Annex 6, as amended through WHA77.17 (2024)»).
+⇒ **Quien censa este plano por «Annex 7» mide la lista de enfermedades y cree haber medido el certificado.**
+
+### 🥇 El hallazgo de agentes: el banco de pruebas está ESCRITO COMO PLAN Y VACÍO COMO CÓDIGO
+
+`ritikarawlani/smart-icvp-tests` es el plan de pruebas de conformidad del ICVP digital. Dice, textual:
+**«Status: not started.»** Y sin embargo tiene **alcance decidido, cadena de herramientas nombrada y
+criterio de origen citado**:
+
+| Pieza del plan | Estado medido | Detalle |
+|---|---|---|
+| Plan de pruebas | **declarado, sin empezar** | Un único `TestPlan` FHIR con todos los casos ICVP debajo |
+| Autoría de casos | **obligatoria en Gherkin** | OTB Gherkin → GITB TDL |
+| Fuente de criterios | **citada** | Guía técnica de la OMS sobre el Modelo ICVP enmendado (RSI 2005, **Anexo 6**, WHA77.17) |
+| Carga útil | **existe** | `smart-icvp` es autoritativo para elementos, cardinalidades y *bindings* |
+| Papel | **FUERA DE ALCANCE** | «Digital format only: paper certificates are out of scope» |
+
+⇒ 🟢 **ÉSTE ES EL ANÁLOGO EXACTO DEL ÍTEM (a) NOMINADO POR LA 45.ª —un banco de pruebas que no necesita
+cliente, ni dato personal, ni credencial— Y ESTA VEZ NO HAY QUE INVENTARLO: está especificado y sin
+escribir.** Y, a diferencia de la 45.ª, **tiene antepasado reutilizable y permisivo** (ver la Receta 147).
+
+### Los artefactos agénticos del plano, verificados esta pasada
+
+**Liveness por `git ls-remote` LEYENDO EL CÓDIGO DE SALIDA (no contando líneas — ver el método abajo);
+licencia leyendo el FICHERO, nunca el badge ni el campo de la API.**
+
+| Artefacto | Repo | Licencia (**fichero leído**) | ★ | refs | Qué hace |
+|---|---|---|---|---|---|
+| Verificador de credencial (Android) | [`WorldHealthOrganization/gdhcn-validator`](https://github.com/WorldHealthOrganization/gdhcn-validator) | **Apache-2.0** (`LICENSE`, 11.357 B → **10.056 B norm**, md5 `b529026153b1`) | 10★ | 11 | App Android de verificación sobre el DDCC de la OMS. **El artefacto con más estrellas del plano** |
+| Guía SMART del ICVP | [`WorldHealthOrganization/smart-icvp`](https://github.com/WorldHealthOrganization/smart-icvp) | ⚠️ **CUATRO DECLARACIONES INCOMPATIBLES** — ver el modo 65.º en `repos/trending.md` | 1★ | 18 | IG FHIR 4.0.1, `status: draft`, **`version: 0.3.0`** |
+| Plan de pruebas de conformidad | [`ritikarawlani/smart-icvp-tests`](https://github.com/ritikarawlani/smart-icvp-tests) | 🔴 **NINGUNA** bajo `LICENSE LICENSE.md LICENSE.txt LICENCE COPYING` | 0★ | 1 | «Status: not started» |
+| Banco de pruebas de la OMS | [`WorldHealthOrganization/WHO-ITB`](https://github.com/WorldHealthOrganization/WHO-ITB) | 🔴 **NINGUNA** | 3★ | 18 | El *testbed* donde corren los casos |
+| Utilidades de pruebas confiables | [`WorldHealthOrganization/WHO-ITB-Trusted-Tests-Tools`](https://github.com/WorldHealthOrganization/WHO-ITB-Trusted-Tests-Tools) | **MIT** (`LICENSE`, 1.082 B → **1.032 B norm**, md5 `745e05f91f85`) | 0★ | 1 | **La única pieza MIT de toda la cadena de pruebas** |
+| IPS + enlace verificable | [`MikeRider27/IPS_VHL`](https://github.com/MikeRider27/IPS_VHL) | **MIT** (`LICENSE`, 1.072 B → **1.032 B norm**, md5 `745e05f91f85`) | 1★ | 1 | Laravel: consulta/comparte IPS sobre FHIR con QR VHL firmado |
+| Simulador de incorporación | [`carlsbox/gdhcn-onboarding-game`](https://github.com/carlsbox/gdhcn-onboarding-game) | **Apache-2.0** (`LICENSE`, 11.358 B → **10.056 B norm**, md5 `b529026153b1`) | 0★ | 1 | Simulación en navegador de la incorporación de un país al GDHCN |
+| Asistente de incorporación | [`WorldHealthOrganization/GDHCNOnboardingWizard`](https://github.com/WorldHealthOrganization/GDHCNOnboardingWizard) | 🔴 **NINGUNA** | 0★ | 4 | — |
+
+**Son ocho filas reales. No hay fila de ejemplo y no se rellenó para llegar a un mínimo.**
+
+### 🔴 La arquitectura que la guía de la OMS nombra, y el hueco está en el medio
+
+La guía técnica nombra **tres servicios digitales**: **(1) un registro de inmunización o profilaxis**,
+**(2) un servicio de generación del certificado** y **(3) una aplicación de comprobación de estado.**
+⇒ **Medido: (3) existe y es el que tiene estrellas (`gdhcn-validator`, 10★). (1) y (2) no tienen artefacto
+abierto en este plano.** Es el mismo reparto que esta KB ya escribió en otros planos: **lo que se ve desde
+fuera del obligado se puebla; lo que necesita estar DENTRO del emisor, no.** Aquí el emisor es un **centro
+de vacunación autorizado por un ministerio**, y no publica código.
+
+### ⚠️ Contaminación de acrónimo, y es de las peores que esta KB ha medido
+
+**`ICVP` como término de búsqueda NO ES DE ESTE PLANO.** `search/repositories` da **35** repos con la
+frase. **Los cuatro primeros por estrellas son `icvpn` — la InterCity-VPN de Freifunk** (41★, 36★, 6★, 4★).
+El resto incluye una iglesia (`Iglesia-Centro-Vida-Peniel/pagina-icvp`), un politécnico indio, un portal de
+IPTV para LG webOS y «Image Coupled Volume Propagation». **Sólo 2 de 35 son el certificado sanitario**
+(`WorldHealthOrganization/smart-icvp` y `ritikarawlani/smart-icvp-tests`). ⇒ **Precisión del 5,7 %.**
+🟢 **`GDHCN` es el término limpio: 17 de 17 son el plano, con frase y sin frase idénticos (17/17).**
+⛔ **Y `yellow fever` tampoco sirve: 108 repos, y los 15 primeros por estrellas son TODOS epidemiología y
+virología** (Nextstrain, modelos de carga del MRC-IDE, secuencias del brote de Nigeria 2018, simulaciones de
+mosquito). **Cero certificados.** ⚠️ **`yellow card` infla 166 → 325 sin frase, y en código abierto ese
+término es del ÁRBITRO DE FÚTBOL.**
+
 ## 2026-12-08 — cuadragesimoquinta pasada (plano del tiempo de conducción y descanso en el transporte discrecional de viajeros: 160 repos leen el registro, 22 calculan la regla, y la excepción que existe SÓLO para el turismo la nombran DOS artefactos, los dos para decir que NO la implementan)
 
 **Qué sigue este fichero:** agentes y skills. Infraestructura, en `repos/trending.md`.

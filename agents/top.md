@@ -3981,3 +3981,89 @@ TIENE 0. 160 : 22 : 0.** La parte del plano que pertenece a travel es exactament
 🟢 **Y es un plano JOVEN y en crecimiento medible: `tachograph created:>2026-01-01` = **80 de 160 (50 %)** y
 `561/2006 created:>2026-01-01` = **18 de 22 (82 %)**. La oferta abierta de este plano se escribió **este
 año**, después de que cayeran los plazos de retroadaptación del tacógrafo inteligente 2.**
+
+---
+
+## Pasada 46 — el plano del CERTIFICADO INTERNACIONAL DE VACUNACIÓN como condición de entrada: el riel existe, está heredado de la UE, y el instrumento que lo funda lo RECHAZÓ TODA NORTEAMÉRICA
+
+**La forma del deber, y es nueva en esta KB: TRES PARTES Y NINGUNA ES EL OBLIGADO HABITUAL.** En los 45
+planos anteriores el deber recaía sobre un operador turístico, un alojamiento, un transportista o un
+Estado. Aquí: **el viajero PORTA**, un **centro de vacunación autorizado por un ministerio EMITE**, y un
+**Estado de ENTRADA VERIFICA** — y el deber que genera software es el del tercero, que no contrató a nadie.
+⇒ **No hay cliente natural en la cadena.** Ésa es la causa de la asimetría de oferta que se mide abajo.
+
+**El artefacto:** el **ICVP** (*International Certificate of Vaccination or Prophylaxis*, la «cartilla
+amarilla»). **El RSI (2005) lo admite como CONDICIÓN DE ENTRADA, y es el único documento sanitario del que
+eso es cierto.** Dos anexos, y **confundirlos es el primer error del plano**: el **Anexo 7** dice qué
+enfermedades pueden exigirse (**la fiebre amarilla es la única**); el **Anexo 6** contiene el **MODELO de
+certificado**, que es donde vive el deber de forma.
+
+### 🥇🥇🥇 EL HALLAZGO CENTRAL: EL MODELO ENMENDADO NO ES UNIVERSAL, Y LOS HUECOS TIENEN NOMBRE
+
+Las enmiendas de la **WHA77.17** (adoptadas en junio de 2024) **entraron en vigor el 2025-09-19** para
+**182 de 196** Estados Parte. Desde esa fecha un ICVP emitido por un Estado vinculado **debe ajustarse al
+Modelo ICVP enmendado del Anexo 6**. **Pero once Estados notificaron su RECHAZO** y siguen vinculados por
+el **RSI (2005) sin enmendar**:
+
+| Región | Rechazantes | Nº |
+|---|---|---|
+| **North America** | **Estados Unidos, Canadá** | **2 de 3** Estados Parte de la región |
+| **EMEA** | Austria, Chequia, **Alemania**, Israel, **Italia**, Países Bajos | 6 |
+| **APAC** | Filipinas | 1 |
+| **LATAM** | Argentina, **Brasil** | 2 |
+
+⇒ ***!!! **EL RIEL DIGITAL GLOBAL SE ESTÁ CONSTRUYENDO SOBRE UN INSTRUMENTO QUE NORTEAMÉRICA RECHAZÓ EN
+BLOQUE. Los dos mayores mercados emisores de la región están FUERA del modelo enmendado; México NO figura
+entre los rechazantes.*** !!!*** 🔵 **El rechazo de Brasil es PROVISIONAL: invoca el art. 61 y declara la
+intención de que el Congreso apruebe el texto para revertirlo por el art. 63.** ⚠️ **Italia rechazó TODAS
+las enmiendas, alegando soberanía nacional, y sigue vinculada por el RSI en su versión de 2005.**
+
+### 🔴 LA CONSECUENCIA DE INGENIERÍA, Y LA EJECUTÉ EN LUGAR DE AFIRMARLA
+
+**Coexisten DOS modelos de certificado.** Y el deber de **ACEPTACIÓN** recae en el Estado de **ENTRADA**,
+no en el de emisión ⇒ **un verificador que sólo valide el Anexo 6 enmendado rechazaría certificados
+legítimos, y eso no es un defecto de experiencia de usuario: es incumplimiento.**
+
+**Escrito, EJECUTADO y commiteado en esta KB** como `compose/pass46_icvp_dual_model_router.py`
+(stdlib puro, sin red, sin dato personal; `python3 -I compose/pass46_icvp_dual_model_router.py`).
+**La próxima pasada puede RE-EJECUTARLO en vez de creerme.** Lo que imprime:
+
+- Un certificado de **EE. UU.** que entra en **Costa Rica** → emitido bajo el modelo **2005**, y Costa Rica
+  **debe aceptarlo**. Un certificado de **Costa Rica** que entra en **EE. UU.** → emitido bajo el modelo
+  **enmendado**, y EE. UU. **debe aceptarlo**. ⇒ **Ninguna dirección admite un verificador de modelo único.**
+- **El número de perfiles no baja a uno si Brasil revierte: quedarían diez.**
+- 🔴 **Y EL SCRIPT ENCONTRÓ ALGO QUE YO NO BUSCABA: 196 − 182 = 14 no vinculados, pero sólo 11 rechazos
+  tienen nombre. TRES ESTADOS NO ESTÁN EXPLICADOS por la lista.** Puede ser que la cifra 182 sea de otra
+  fecha, que haya rechazos no recogidos por mis fuentes, o un recuento distinto de Partes. **No lo resolví:
+  está en el Gap register. Es el ítem más barato y más citable del plano.**
+
+### Los agentes y artefactos del plano, verificados esta pasada
+
+**Ocho filas reales, licencia leída del fichero y liveness por código de salida de `git ls-remote`.** La
+tabla completa con hashes normalizados está en `agents/trending.md` de esta fecha. Resumen por utilidad:
+
+| Capa de la arquitectura de la OMS | ¿Hay artefacto abierto? | El mejor, medido |
+|---|---|---|
+| **(3) Aplicación de comprobación de estado** | 🟢 **SÍ, y es el único con estrellas** | [`WorldHealthOrganization/gdhcn-validator`](https://github.com/WorldHealthOrganization/gdhcn-validator) — **Apache-2.0**, 10★, 11 refs |
+| **(2) Servicio de generación del certificado** | 🔴 **NO en este plano** | — (el antepasado sí existe: `dgca-issuance-web`, Apache-2.0, 107★, parado en 2022) |
+| **(1) Registro de inmunización o profilaxis** | 🔴 **NO** | — el emisor es un centro de vacunación ministerial, y no publica código |
+| Carga útil / perfil FHIR | 🟡 **SÍ, en borrador** | [`WorldHealthOrganization/smart-icvp`](https://github.com/WorldHealthOrganization/smart-icvp) — **`version: 0.3.0`, `status: draft`**, 18 refs |
+| Conformidad | 🟡 **declarada y SIN EMPEZAR** | [`ritikarawlani/smart-icvp-tests`](https://github.com/ritikarawlani/smart-icvp-tests) — «Status: not started», sin licencia |
+| Peregrinación | 🟢 **SÍ, y es la ÚNICA licencia de contenido de la OMS que permite uso comercial** | [`WorldHealthOrganization/smart-ips-pilgrimage`](https://github.com/WorldHealthOrganization/smart-ips-pilgrimage) — **CC-BY-3.0-IGO**, 14 refs |
+
+⇒ 🥇 **La OMS anunció en marzo de 2026 que el ICVP digital es el PRIMER caso de uso del despliegue de
+carteras sanitarias. Medido el mismo día: la especificación de esa carga útil está en `0.3.0` y en
+`draft`.** ⚠️ **Y su README está copiado de la plantilla `smart-ig-empty`: los badges apuntan a
+`smart-ig-empty`, el texto habla de «this empty framework» y el campo «Canonical / permanent URL» está
+VACÍO. No es un insulto, es una medida de madurez — y es la que hay que decirle a un cliente.**
+
+### ⚠️ Lo que NO se puede buscar por su propio nombre
+
+**`ICVP` tiene precisión del 5,7 %**: 35 repos, de los que **33 no son del plano** — los cuatro primeros por
+estrellas son la **InterCity-VPN de Freifunk** (`icvpn`, 41★/36★), y el resto incluye una iglesia, un
+politécnico, un portal de IPTV y «Image Coupled Volume Propagation». **`GDHCN` es el término limpio: 17/17.**
+**`yellow fever` (108 repos) es de epidemiología: los 15 primeros son Nextstrain, modelos del MRC-IDE y
+secuencias de brote. Cero certificados.** ⇒ **Tercera pasada consecutiva de la flota en que el término de
+arte del plano pertenece a otro dominio** (`retail`-30: `auto-renewal`; `retail`-31: `all-in pricing`;
+aquí: `ICVP` y `yellow fever`). 📌 **Y ahora con una causa distinta y peor: aquí no es un sustantivo
+genérico, es un ACRÓNIMO DE CUATRO LETRAS, y los acrónimos cortos ya están todos tomados.**
