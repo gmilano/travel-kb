@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -2359,3 +2359,65 @@ ESCANEADO.*** !!!*** 🔵 **Enlaza con el plano del CUPO DE PEREGRINACIÓN (pasa
 la plaza, aquí condiciona la entrada a un certificado. Es el mismo expediente y la misma ventana comercial.**
 ⚠️ **Conflictos registrados, no promediados: edad mínima ≥1 año (CDC) vs >2 años (Min. Salud saudí); validez
 3 años polisacárida / 5 años conjugada (CDC y Min. Salud) vs 5 años planos (varias guías comerciales).**
+
+## Añadido 2026-12-09 (pasada 47) — verticales del plano de los derechos del pasajero aéreo
+
+**Por qué este plano toca a las verticales de alojamiento y no solo a las aéreas.** El art. 9 de
+261/2004 obliga a la aerolínea a **alojamiento y transporte al hotel** cuando el retraso cruza la
+noche, y el Reglamento (UE) 2026/2202 mantiene el deber. ⇒ **El deber de cuidado aterriza en un PMS,
+no en un motor de reservas**: alguien tiene que recibir un bloque de habitaciones a las 23:00 h,
+facturarlo a la aerolínea y no al huésped, y justificarlo después. Esa es la integración que ninguna
+de las plataformas de abajo trae hecha.
+
+### Las plataformas, con la licencia LEÍDA (cerrando una brecha que la 46.ª declaró sin medir)
+
+`travel`-46 dejó escrito que las plataformas de alojamiento que este KB ya lista estaban
+**DECLARADAS NO MEDIDAS**. Las medí. Y había dos disputas de licencia circulando en fuentes
+secundarias que ahora quedan resueltas por lectura del fichero:
+
+| Plataforma | Repo | Licencia **medida** | ★ | Rama por defecto | Estado |
+| --- | --- | --- | --- | --- | --- |
+| Kamra PMS | **https://github.com/Kamra-PMS/kamra-pms** ⟵ **canónico** | **Apache-2.0 CANÓNICO** — `license.txt`, raw **11.358 B**, ns **10.056**, md5 **`b529026153b1`**, verificado en el slug canónico | **131** (94 forks) | **`develop`** | ✅ **Permisivo y verificado byte a byte.** Sobre Frappe; push 2026-12-09. Promete **«governed MCP so Claude or ChatGPT can run the desk»** ⇒ el PMS abierto más explícitamente agéntico del censo. 🔴 **NO escribas `bvisible/kamra`: es un FORK con 0★ en la rama `version-15` y sha de HEAD distinto. Casi lo publiqué yo** |
+| Odoo PMS (OCA) | https://github.com/OCA/pms | **AGPL-3.0** — fichero leído, ns **33.449**, md5 **`a830dd6ec0a4`** | **94** (117 forks) | **`19.0`** | ⛔ Copyleft de red. 🔴 **Y corrijo a la fuente secundaria: se publica que OCA/pms es «solo Odoo 14»; la rama por defecto es `19.0` y el último push es 2026-12-08** |
+| QloApps | — | **NO MEDIDA** | — | — | ⚠️ Las fuentes secundarias discrepan (**OSL-3.0** frente a **GPL**) y **no resolví el slug**: `Qloapps/hotelcommerce` devolvió 422 en `search/repositories`. **Declarado no medido, no ausente** |
+| HotelDruid | — | **NO MEDIDA** | — | — | ⚠️ Discrepancia secundaria **AGPL-3.0 frente a GPL**; slug no resuelto. **Declarado no medido** |
+| miniCal | — | **NO MEDIDA** | — | — | Slug no resuelto (422) |
+| HAIP | https://sourceforge.net/projects/haip-pms/ | **Apache-2.0 declarado**, no verificado por fichero | ~27 (según auditoría ajena) | — | ⚠️ Vive en SourceForge; **no apliqué la metrología** |
+
+🔵 **Dos de cinco plataformas medidas, y el diagnóstico del fallo lo RESOLVÍ en vez de dejarlo en
+«no sé».** Los tres slugs que no resolví devuelven `422 Validation Failed` en `search/repositories`.
+**El mismo síntoma lo daba `bvisible/kamra`, y ahí la causa era otra: GitHub search EXCLUYE LOS
+FORKS POR DEFECTO**, y con `fork:true` aparece al instante. ⇒ ***UNA SOLA BANDERA SEPARA LAS DOS
+CAUSAS: si `fork:true` lo resuelve, es un fork; si sigue en `422`, el slug está mal.*** **Probado en
+ambos sentidos: resolvió `kamra` y NO resolvió estos tres** ⇒ **sus slugs están equivocados, y eso es
+una tarea de búsqueda, no un límite del instrumento.** Queda como `G47-3`, ahora con la causa acotada.
+
+### La plataforma vertical del plano agéntico
+
+| Plataforma | Repo | Licencia | ★ | Qué es |
+| --- | --- | --- | --- | --- |
+| Open Travel AI Platform | https://github.com/TelivityAI/otaip | **Apache-2.0** (badge) | **48** (20 forks) | «domain-specific AI agent orchestration for the travel industry», push 2026-12-01. **El único orquestador de agentes específico del vertical turístico que apareció en el censo.** No trae la regla 261: trae el bus donde conectarla |
+
+### El compilador de reglas, que es la pieza vertical que nadie espera
+
+| Herramienta | Repo | Licencia | Estado | Por qué importa aquí |
+| --- | --- | --- | --- | --- |
+| `rulec` | https://github.com/i2y/rulec | **Apache-2.0** | 🔴 **ARCHIVADO** (push 2026-10-14) | «A little language for business rules — fees, taxes, discounts, eligibility… **proves there are no gaps, overlaps or dead rows**, returns the exact input when there are, and only then generates dependency-free code in **12 languages**. Built for AI agents» |
+
+⇒ **Las bandas del art. 7(1) (≤1.500 / intra-UE >1.500 / 1.500-3.500 / >3.500 km) cruzadas con los
+umbrales y con las reducciones forman exactamente una tabla de decisión con riesgo de huecos y
+solapes** — y desde el 2027-10-23 la reducción del 50 % deja de aplicarse a dos de las tres bandas,
+que es precisamente el tipo de cambio que abre un hueco. **`rulec` es el probador de completitud que
+este plano necesita, está archivado, es Apache-2.0 y por tanto forkeable.** Es `Receta 152`.
+
+### El dato maestro, donde la licencia invierte el ranking
+
+Para liquidar un importe hace falta la distancia por círculo máximo **entre el punto inicial de
+salida y el destino final** (art. 7(5)). El padrón:
+
+- ⛔ **`jpatokal/openflights` — 1.688★ y AGPL-3.0.** Es el líder del sub-plano y es inutilizable para
+  un servicio alojado.
+- ✅ **`davidmegginson/ourairports-data` — 541★, Unlicense (dominio público), push 2026-12-09.**
+  Segundo por estrellas y es la respuesta correcta.
+
+📌 **ORDENA EL DATO MAESTRO POR LICENCIA PRIMERO. Las estrellas eligen el AGPL.**

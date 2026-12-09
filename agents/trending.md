@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -11,6 +11,57 @@ updated: 2026-12-08
 > para registrar.
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
+
+## 2026-12-09 — cuadragesimoséptima pasada (plano de los DERECHOS DEL PASAJERO AÉREO COMO CÓDIGO: el artículo 6 del Reglamento 261/2004 NO concede compensación y la regla que implementa todo el plano es JURISPRUDENCIA, pero los 4 repos con licencia ya lo saben —4 de 4 citan *Sturgeon*—, así que el hueco está en el corpus jurídico y no en el código)
+
+Este fichero sigue **agentes y skills**. Para los espejos de Derecho, el sustrato de datos y la
+metrología de instrumentos, ver `repos/trending.md` de esta misma fecha.
+
+**El censo agéntico del plano, con control de contaminación.** `EU261` es un **término LIMPIO**:
+entrecomillado **69** repos, sin entrecomillar **69** — ratio **1,00**, la señal que `travel`-46
+estableció. En cambio `passenger rights` da **24 / 36** (ratio 1,5) y se descompone.
+
+🥇 **EL PAQUETE DE SKILLS COMO PRODUCTO JURÍDICO LLEGA A ESCALA, Y ES LA CONFIRMACIÓN DE LA CLASE
+QUE `retail`-32 NOMBRÓ HACE UNA PASADA.** `retail`-32 encontró dos proveedores pequeños eligiendo
+un paquete de skills —no un SaaS, no una librería— como unidad de distribución de un producto de
+cumplimiento. Aquí la misma clase aparece con **tracción real**:
+
+| Artefacto | ★ | Forks | Licencia | Señal |
+| --- | --- | --- | --- | --- |
+| `Klotzkette/claude-fuer-deutsches-recht` | **2.031** | **288** | Apache-2.0 | Skills de Derecho alemán; push 2026-12-08 |
+| `ThomasMoreAI/legal-skills-open` | **157** | 21 | Apache-2.0 | **18.000+ skills, 54 jurisdicciones**, con `eu/aviation/skills/` |
+| `neubauerwilli/reise-skill` | 3 | 0 | MIT | Once skills de viaje **con una de compensación por retraso** |
+
+⇒ **Tres paquetes, dos idiomas, un solo formato, y el más grande tiene 288 forks.** 📌 **Es el
+formato más barato que Globant puede igualar: sin hosting, sin compromiso de disponibilidad, sin
+discusión de residencia de datos. `retail`-32 lo propuso; *travel* lo confirma con un caso de
+2.031★ y con la instancia sectorial propia.**
+
+🥇 **Y EL ARTEFACTO MÁS VALIOSO QUE ENCONTRÉ NO ES UN AGENTE: ES UNA FICHA DE FUENTES.** Dentro de
+`legal-skills-open` hay `eu/aviation/skills/pruefen-quellenkarte/SKILL.md` —literalmente «comprobar
+la ficha de fuentes»—. Y por separado, `davidupdesign/eu261-delay-checker` publica en su README una
+**tabla de procedencia por PARÁMETRO**:
+
+| Parámetro | Fuente que el propio repo le atribuye |
+| --- | --- |
+| Distancia | art. 7(4) |
+| Importe | art. 7(1) |
+| **Umbral** | **TJUE, *Sturgeon* (C-402/07)** |
+| Reducción | art. 7(2)(c) |
+
+⇒ ***!!! **TRES DE LOS CUATRO PARÁMETROS VIENEN DEL ESTATUTO Y UNO DE UNA SENTENCIA — Y EL DE LA
+SENTENCIA ES EL DISPARADOR, EL QUE DECIDE SI SE DEBE ALGO. LA TABLA DE PROCEDENCIA POR PARÁMETRO ES
+LA UNIDAD DE TRAZABILIDAD DE *LAW-AS-CODE*, Y ESTE PLANO LA TIENE INVENTADA YA.*** !!!
+⚠️ **La tensión de aprovisionamiento: el repo mejor documentado del plano es GPL-2.0, y los dos
+permisivos (MIT) son los más delgados. La calidad documental y la permisividad están
+inversamente correlacionadas aquí — cópiale el ARTEFACTO (la tabla), no el código.**
+
+🧪 **Un agente de este plano tiene una obligación con PLAZO que ninguno implementa.** El nuevo
+art. 7(4) del Reglamento (UE) 2026/2202 obliga a informar electrónicamente, en soporte duradero,
+del derecho a compensación **y de cómo pedirla, dentro de 96 HORAS** del fin del viaje, desde el
+**2027-10-23**. 🔵 **Y la compensación sigue siendo «upon request» (5 apariciones en el texto): el
+cálculo es la parte fácil; la notificación con plazo es la parte vendible.**
+
 
 ## 2026-12-08 — cuadragesimosexta pasada (plano del certificado internacional de vacunación como CONDICIÓN DE ENTRADA: el banco de pruebas de conformidad está DECLARADO Y SIN EMPEZAR, su antepasado reutilizable es Apache-2.0 con 154★, y el acrónimo del artefacto central lo posee una VPN de redes libres)
 

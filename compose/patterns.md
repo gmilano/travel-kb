@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -6727,3 +6727,259 @@ las apps de verificación nacionales no.
 - ⚠️ **`xxd` no está instalado; `od -c` sí.** **pytest, pandas, numpy y sklearn están preinstalados.**
 - 🔵 **Sondear con frase Y sin frase y publicar AMBOS**: `yellow card` **166 → 325**, `smart health cards`
   **41 → 81**, `yellow fever` **108 → 112**, `GDHCN` **17 → 17**. **Un ratio ≈1 es señal de término limpio.**
+
+## Receta 151 — Leer Derecho de la UE vigente combinando DOS espejos, porque ninguno solo basta
+
+**Problema.** `eur-lex.europa.eu`, `data.consilium.europa.eu`, `oeil.europarl.europa.eu`,
+`www.europarl.europa.eu` y `transport.ec.europa.eu` fallan `getaddrinfo` (control positivo:
+`raw.githubusercontent.com` resuelve). `retail`-32 resolvió esto con un espejo en GitHub. **Pero un
+solo espejo devuelve Derecho sustituido en silencio.**
+
+**Piezas (reales, con licencia leída).**
+- `https://github.com/lexifina/european-union-law` — un fichero por **ARTÍCULO**, 316.190 `.md`,
+  235 actos. `LICENSE`: **Decisión 2011/833/UE** sobre reutilización de documentos de la Comisión.
+- `https://github.com/legalize-dev/legalize-eu` — un fichero por **ACTO**, frontmatter ELI/CELEX.
+  `LICENSE`: pipeline **MIT**, textos **CC BY 4.0**, metadatos **CC0 1.0**.
+
+**Cableado.**
+1. `git clone --depth 1` de **los dos**.
+2. En Lexifina, **lee primero `<acto>/README.md`** y extrae el tramo:
+   `N versions, from AAAA-MM-DD (latest in force: AAAA-MM-DD)`. **Esa segunda fecha es el indicador
+   de obsolescencia.** Si está lejos de hoy, el texto consolidado es histórico.
+3. Localiza los actos modificadores: `gh api -X GET search/code -f q='"<nº del acto>" repo:legalize-dev/legalize-eu'`.
+   Lexifina los guarda **sin fusionar** en `regulation/<año>/<nº>/` y **solo con las provisiones
+   propias del modificador** — la sustitución de un artículo del acto base vive dentro del **art. 1
+   del modificador**, en otro directorio.
+4. Toma de Legalize el acto modificador **entero** y monta la versión consolidada a mano.
+5. **Etiqueta el resultado CASI PRIMARIO**, nombra el espejo y la fecha de recuperación del Cellar,
+   y di qué no pudiste comprobar.
+
+**Verificación ejecutada en la 47.ª.** Montado para 261/2004 + 2026/2202: Lexifina da el art. 7 de
+2005 y Legalize da el art. 7 sustituido. La referencia de manuscrito del acto, **`PE 39 REV2 2026`**,
+coincide con el documento `PE-CONS 39/2/26 REV 2` del dominio **bloqueado** `data.consilium.europa.eu`
+⇒ confirmación cruzada entre un canal permitido y uno prohibido.
+
+⚠️ **Lo que esta receta NO te da:** jurisprudencia. Ningún directorio de sentencias existe en
+ninguno de los dos espejos (`find -type d -iname '*judgment*' -o -iname '*case*'` ⇒ vacío). **Ver
+`Patrón 63`.**
+
+---
+
+## Receta 152 — Un motor EU261 con las bandas DEMOSTRADAS sin huecos y con procedencia por parámetro
+
+**Piezas.**
+| Pieza | Repo | Licencia | Papel |
+| --- | --- | --- | --- |
+| Probador de tablas de decisión | https://github.com/i2y/rulec | Apache-2.0 (**archivado**, forkeable) | «proves there are no gaps, overlaps or dead rows»; genera código sin dependencias en 12 lenguajes |
+| Padrón de aeropuertos | https://github.com/davidmegginson/ourairports-data | **Unlicense** | coordenadas para el círculo máximo del art. 7(5) |
+| Tabla de procedencia | README de https://github.com/davidupdesign/eu261-delay-checker | GPL-2.0 | **copia el ARTEFACTO, no el código**: parámetro → fuente |
+| Ficha de fuentes como skill | `eu/aviation/skills/pruefen-quellenkarte/SKILL.md` en https://github.com/ThomasMoreAI/legal-skills-open | Apache-2.0 | el mismo artefacto, empaquetado como skill |
+| Orquestador del vertical | https://github.com/TelivityAI/otaip | Apache-2.0 | el bus donde conectar el motor |
+
+**Cableado.**
+1. Codifica en `rulec` **tres perfiles** (ver `Patrón 63`): `UK261`, `EU261<2027-10-23`,
+   `EU261>=2027-10-23`. Las dimensiones son `distancia × tipo_de_incidencia × horas_de_retraso_a_la_llegada × reubicado`.
+2. Deja que `rulec` **demuestre** la ausencia de huecos y solapes **por perfil**. El cambio del
+   art. 7(2) —de tres bandas con ventanas 2/3/4 h a **solo la banda (c) con ventana única de 4 h**—
+   es exactamente el tipo de edición que abre un hueco.
+3. Mide la distancia **extremo a extremo del viaje**, no por tramo: el art. 7(5) dice «only the
+   initial point of departure and the final destination». Para un itinerario con conexión, el
+   cálculo por tramo da **otra banda y otro importe**.
+4. Adjunta a cada constante su fuente: importes → **art. 7(1)**; distancia → **art. 7(5)**;
+   umbral → **art. 6(4) de 2026/2202** si la fecha es ≥ 2027-10-23, y **TJUE *Sturgeon*
+   (C-402/07, C-432/07)** si es anterior. **Ese condicional es el corazón de la receta.**
+5. Añade el deber del **art. 7(4)**: notificación electrónica en soporte duradero **dentro de 96 h**
+   del fin del viaje, con instrucciones de cómo pedir la compensación.
+
+**Mínimo entregable suficiente.** `{3 perfiles} × {denegación, cancelación, retraso} × {banda a, b, c}
+× {reubicado sí/no}` = **54 casos**, cada uno con su cita. ✅ **Ninguna pieza necesita cliente, datos
+personales ni credencial.**
+
+---
+
+## Receta 153 — Banco de evaluación con decisiones ADR reales en vez de casos inventados
+
+**El hueco.** Toda calculadora del plano se autoevalúa con ejemplos propios. Nadie usa resultados
+**adjudicados**.
+
+**La pieza, y es abierta.** `https://github.com/hans-chr-f/Transportklagenmenda` — **MIT**, corpus
+del **Transportklagenemnda** (órgano ADR noruego de transporte) en texto plano, ficheros
+`transportklagenmnda_txt/AAAA-NNNNN.txt`. Lo encontré **buscando el número del caso
+`"C-402/07"` en `search/code`**, no por su nombre.
+
+**Cableado.** 1) Clonar. 2) Extraer de cada resolución: ruta, incidencia, horas, defensa invocada,
+resultado. 3) Etiquetar con el perfil aplicable del `Patrón 63`. 4) Correr el motor de la
+`Receta 152` y comparar contra el resultado real. 5) Cada divergencia es **o un bug o una cuestión
+jurídica abierta** — y distinguir las dos cosas es el entregable.
+
+⚠️ **Prerrequisitos honestos.** El repo tiene **0★** y su último push es **2025-01-16**. **No conté
+los casos, no los atribuí y no verifiqué la procedencia del volcado.** El EEE aplica 261/2004, pero
+**no comprobé** si Noruega está vinculada por 2026/2202 ni desde cuándo. Hazlo antes de prometer el
+banco a un cliente.
+
+---
+
+## Receta 154 — El parche aguas arriba fechado: convertir una lectura de norma en una contribución de 20 líneas
+
+**El caso concreto, medido.** `romebkkk/vuelo-reclama` (**MIT canónico**, 1.032/`745e05f91f85`)
+hace bien lo difícil —`if (inc === "retraso" && Number(p.horasRetraso) < 3)` con el mensaje «el
+retraso **a la llegada** es inferior a 3 horas», es decir el umbral de *Sturgeon*, plano y a la
+llegada— y hace según el texto **de 2004** lo que cambia:
+
+```js
+// eu261.js, tal como está hoy: reducción del 50 % en LAS TRES bandas
+var limite = km <= 1500 ? 2 : (intra || km <= 3500 ? 3 : 4);
+if (Number(r) <= limite) { final = base / 2; }
+```
+
+**Lo que el art. 7(2) de 2026/2202 dice desde el 2027-10-23:** reducir «the compensation provided
+for in paragraph 1, **point (c)**» —solo 600 €— «if the arrival time does not exceed … by **four
+hours**», y alcanzando también el caso de **retraso**, no solo el de reubicación.
+
+⇒ **Dos divergencias de signo opuesto:** de más en las bandas (a) y (b) (ya no cabe reducción) y de
+menos en el retraso de la banda (c) (ahora sí cabe). **El parche es un condicional por fecha más un
+estrechamiento de banda.** Trae la norma citada, el día de aplicación y una prueba por cada lado.
+
+📌 **Generalización: el entregable más barato de un plano normativo no es un producto, es un PARCHE
+FECHADO sobre código permisivo que hoy es correcto y mañana no.** Para encontrarlos: lee la norma
+nueva, haz el diff contra la vieja, y busca la constante del diff **en el código**, no en el README.
+
+---
+
+## Patrón 62 — «Ordena el sustrato de datos por LICENCIA primero; las estrellas eligen el AGPL»
+
+`travel`-46 estableció (Patrón 61) que un riel nacido de una emergencia se ordena por **fecha de
+commit** y nunca por estrellas, porque las estrellas miden la atención de un año pasado. **Aquí la
+misma inversión aparece por otra causa y sin ninguna emergencia detrás:**
+
+| Dataset de aeropuertos | ★ | Licencia | Último push | Usable en servicio alojado |
+| --- | --- | --- | --- | --- |
+| `jpatokal/openflights` | **1.688** | **AGPL-3.0** | 2026-12-03 | ⛔ **no** |
+| `davidmegginson/ourairports-data` | 541 | **Unlicense** | 2026-12-09 | ✅ **sí** |
+
+⇒ **El líder por estrellas es copyleft de red y el correcto es el segundo.** 📌 **Y el corolario que
+vale para los doce KB: en un plano cuyo producto es un SERVICIO, la cláusula que decide no es la
+del copyleft clásico sino el §13 de AGPL (uso en red). Ordena por licencia, luego por frescura, y
+usa las estrellas solo para redactar el párrafo de contexto.** 🔵 **Lo mismo pasó con el código del
+plano: el repo **mejor documentado** (`eu261-delay-checker`, con tabla de procedencia por parámetro)
+es **GPL-2.0**, y los dos permisivos son los más delgados ⇒ **copia el ARTEFACTO del copyleft, no su
+código.**
+
+---
+
+## Patrón 63 — «Si el instrumento tiene FECHA DE APLICACIÓN DIFERIDA, los perfiles son ≥2 y el conmutador es una FECHA»
+
+`travel`-46 abrió la pregunta de flota (§320): *¿admite el instrumento **RECHAZO POR ESTADO**?* Si
+sí, los perfiles de validación son ≥2 y la lista de rechazantes es una tabla de producto, no una nota
+al pie. **Este es su hermano, y se instancia en el mismo KB una pasada después:**
+
+> **¿Separa el instrumento su ENTRADA EN VIGOR de su FECHA DE APLICACIÓN?** Si sí, el número de
+> perfiles de reglas es ≥2 y lo que los selecciona es **una fecha**, no una bandera de configuración.
+
+**Instancia medida.** Reglamento (UE) 2026/2202: en vigor **2026-10-22**, aplicable **2027-10-23**
+(su art. 3) ⇒ **366 días de diferimiento**. Con el Reino Unido fuera, salen **tres** perfiles:
+
+| Perfil | Umbral de compensación por retraso | Reducción del 50 % | Circunstancias extraordinarias |
+| --- | --- | --- | --- |
+| `UK261` | *Sturgeon* (jurisprudencia retenida) | 3 bandas, 2/3/4 h | sin lista |
+| `EU261` hasta 2027-10-22 | *Sturgeon* (jurisprudencia) | 3 bandas, 2/3/4 h | sin lista |
+| `EU261` desde 2027-10-23 | **art. 6(4), en el estatuto** | **solo banda (c), 4 h** | **Anexo I, 19 supuestos** |
+
+📌 **La diferencia práctica con el §320 es la forma del conmutador: el de la 46.ª es una LISTA
+(qué Estado), el de esta es un ESCALÓN TEMPORAL (qué día). Un escalón temporal es peor para el
+software, porque no se ve en los datos de entrada: dos solicitudes idénticas con fechas de vuelo
+distintas deben resolverse con cuerpos normativos distintos, y nada en la solicitud lo señala.**
+
+---
+
+## Patrón 64 — «Un espejo de legislación es ciego a la jurisprudencia que reescribe la legislación»
+
+**La constatación.** `retail`-32 cerró una brecha de siete pasadas al demostrar que el Derecho es
+legible desde un espejo en un dominio permitido. **Esta pasada encuentra su condición límite, y es
+dura:** la regla **más implementada del turismo** —compensación por 3 h de retraso a la llegada— **no
+está en ninguna legislación** entre 2009 y 2027. Es *Sturgeon* (C-402/07, C-432/07). Y un espejo de
+legislación no puede contenerla: medido, **0 ficheros de sentencia en 316.190 ficheros**, ningún
+directorio de casos.
+
+**La prueba de que el commons ya lo sabe.** Formulé la hipótesis de que los implementadores
+codificarían el umbral de **salida** del art. 6 (el que está en el texto) y **la falsifiqué**: los
+**4** repos con licencia del plano citan *Sturgeon* — **4 de 4**. ⇒ **El hueco no está en el código:
+está en el corpus.**
+
+📌 **La regla operativa para los doce KB:** antes de prometer que «leemos la norma primaria», haz
+**una** pregunta: *¿la regla que el software ejecuta está en el ARTÍCULO, o en una SENTENCIA que lo
+interpreta?* Si es lo segundo, el espejo te da el importe y no el disparador, y **ninguna cantidad de
+ficheros de legislación lo arregla**. 🔵 **Señal de detección barata, medida aquí: si al leer el
+artículo que *debería* contener la regla el término clave aparece **0 veces** —«compensation» en el
+art. 6— y aun así el mercado entero aplica la regla, estás ante Derecho judicial.**
+
+---
+
+## Anti-patterns added 2026-12-09 (pasada 47)
+
+- ⛔ **Citar `art-NNN.md` de un espejo no consolidado sin leer el `README` del acto.** El fichero no
+  te avisa de que fue sustituido. `air-passenger-rights/art-007.md` muestra el texto de 2005 y el
+  sustituto vive en otro directorio bajo otra numeración.
+- ⛔ **Deducir «no existe» de un `422` o de un `0` de `search/repositories` — pero TAMPOCO deducir
+  «falso negativo».** Son dos causas distintas y **una sola bandera las separa**: si `fork:true`
+  resuelve el slug, es un **FORK** (GitHub search los excluye por diseño: así reapareció
+  `bvisible/kamra`, `fork=true`, 0★, rama `version-15`); si sigue en `422`, **el slug está mal**
+  (así siguieron `Qloapps/hotelcommerce`, `hoteldruid/hoteldruid`, `minical/minical`).
+  **Falso cero REAL hay uno solo y es de token:** `"C-402/07"` = **0** en `search/repositories`
+  frente a **4.048** en `search/code`.
+- ⛔ **Escribir en una tabla la URL por la que llegaste, sin preguntar si es la CANÓNICA.** Medí la
+  licencia de Kamra en `bvisible/kamra` (fork, 0★, `version-15`) cuando el proyecto es
+  `Kamra-PMS/kamra-pms` (**131★, 94 forks, rama `develop`**). Los sha de HEAD difieren, así que no
+  era ni un redirect: eran dos repos. **`travel`-46 avisó de que la identidad es lo que importa en un
+  KB que escribe URLs; esta pasada casi lo demuestra por las malas.**
+- ⛔ **`jq '.a.b // "DEFAULT"'` sobre un FLUJO.** No sustituye por elemento: si algún elemento
+  produce valor, los `null` se descartan **en silencio**. Me borró **66 repos sin licencia** del
+  censo (8 filas frente a 20 sobre los mismos datos). Usa interpolación por elemento:
+  `.items[] | "\(.license.spdx_id // "NONE")"`, **y publica el total de filas junto al histograma.**
+- ⛔ **Buscar jurisprudencia por el NOMBRE del caso.** `"Sturgeon"` devuelve **301** repos: es un pez
+  y es una política escocesa. Busca el **número** (`"C-402/07"`) **y solo en `search/code`**.
+- ⛔ **Un grupo de corchetes con una letra acentuada en `grep`.** `Patr[oó]n` **no encuentra nada**
+  porque en la locale C se comparan **bytes** y `ó` son dos (`303 263`). Verificado con `od -c`.
+  ⚠️ **Y `Patr.n` TAMPOCO sirve, porque `.` casa UN byte y `ó` son dos — lo comprobé después de
+  escribirlo mal en esta misma página. Lo que funciona es `Patr[^ ]*`.** **Es la misma clase que el
+  `\b` dentro de `método` de la 46.ª.**
+- ⛔ **Medir la cobertura de un artefacto en el fichero equivocado.** Iba a publicar que el README de
+  `vuelo-reclama` exagera su «50 aeropuertos» porque medí `index.html` (6.326 B, 0 coordenadas). La
+  tabla está en `eu261.js`, cargado por `<script src>`: **48 entradas reales**. El README exagera en
+  **dos**, no inventa.
+- ⛔ **Fiarse del campo derivado por encima del título del acto.** 2026/2202 trae
+  `eea_relevance: "false"` y `resource_legal_in-force: 0` mientras su título dice «(Text with EEA
+  relevance)» y su `status` dice `in_force`.
+- ⛔ **Prometer «cumplimiento EU261» con un motor de un solo perfil.** Desde el 2027-10-23 hacen
+  falta tres (`Patrón 63`), y el selector es una fecha invisible en la solicitud.
+
+## Method notes added 2026-12-09 (pasada 47)
+
+- 🟢 **Liveness por CÓDIGO DE SALIDA, nunca por conteo de líneas** (heredado de la 46.ª): 6 repos a
+  `exit=0`, **2 controles bogus a `exit=128`**. `curl -sI` sigue muerto: **sexta pasada consecutiva**
+  y el prompt programado lo sigue prescribiendo.
+- 🟢 **Borrar el fichero en todo `curl` que no devuelva 200.** Mata la clase del fingerprint de
+  cuerpo 404 (`10715a69ef79`, 12 normalizados). No apareció ni una vez.
+- 🟢 **Globear el nombre del fichero de licencia.** Kamra usa **`license.txt`** en minúsculas: con
+  solo `LICENSE` lo habría declarado sin licencia.
+- 🟢 **Preguntar `fork:true` ANTES de escribir una URL.** Un `0★` con `fork=true` junto a un homónimo
+  de 131★ es la señal de identidad. 🔵 **Las estrellas no sirven para rankear calidad (Patrón 62) pero
+  SÍ sirven para desempatar identidad entre un fork y su upstream.**
+- 🥇🥇 **Y EL INSTRUMENTO DE IDENTIDAD MÁS BARATO QUE EXISTE ES EL PROPIO KB, QUE NO SE ME OCURRIÓ
+  USAR HASTA EL FINAL.** Antes de escribir la URL de un proyecto, **`grep` el nombre del proyecto en
+  el KB**: una pasada anterior puede haber registrado ya el slug canónico. **Medido: el slug
+  `Kamra-PMS/kamra-pms` ya aparecía 30 veces en 7 de los 8 ficheros ANTES de esta pasada.** ⇒ **Si
+  hubiera publicado `bvisible/kamra` no solo habría escrito un fork: habría CONTRADICHO el registro
+  del propio KB, creando dos slugs para una plataforma.** 📌 **Un KB acumulativo es un instrumento de
+  identidad y de liveness, y es gratis consultarlo. Úsalo ANTES de la API, no después.**
+- 🟢 **Nunca hardcodear `main`, y el muestrario de esta pasada es el más rico que la flota ha
+  publicado.** De 100 repos del censo: 89 `main`, **7 `master`**, 1 `react-migration` y **3 ramas
+  `claude/…`** (repos cuya rama por defecto es la de trabajo de un agente de código — **causa
+  nueva**). Fuera del censo: `OCA/pms` → **`19.0`** (número de versión), `Kamra-PMS/kamra-pms` →
+  **`develop`**, `bvisible/kamra` → **`version-15`**. ⇒ **Siete formas distintas de rama por
+  defecto en una sola pasada.** `raw.../HEAD/...` resuelve la rama por defecto y evita el problema.
+- 🟢 **Ratio entrecomillado/sin entrecomillar como señal de término limpio** (heredado de la 46.ª):
+  `EU261` **69/69 = 1,00** ⇒ limpio. `passenger rights` **24/36 = 0,67** ⇒ contaminado.
+- 🟢 **Volcar el *ground truth* antes de publicar una afirmación sobre un artefacto.** Es lo que
+  convirtió un hallazgo falso en una nota de método. **Cuando un detector contradice al artefacto,
+  sospecha del detector — cuarta pasada consecutiva de la flota.**

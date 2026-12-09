@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -4067,3 +4067,76 @@ secuencias de brote. Cero certificados.** ⇒ **Tercera pasada consecutiva de la
 arte del plano pertenece a otro dominio** (`retail`-30: `auto-renewal`; `retail`-31: `all-in pricing`;
 aquí: `ICVP` y `yellow fever`). 📌 **Y ahora con una causa distinta y peor: aquí no es un sustantivo
 genérico, es un ACRÓNIMO DE CUATRO LETRAS, y los acrónimos cortos ya están todos tomados.**
+
+## Pasada 47 — el plano de los DERECHOS DEL PASAJERO AÉREO COMO CÓDIGO
+
+> **Ordenado por SI EL ARTEFACTO ES UTILIZABLE COMERCIALMENTE, porque en este plano la licencia
+> —y no las estrellas— es lo que decide si Globant puede construir encima: el conjunto de 100 repos
+> del plano tiene 66 SIN LICENCIA, y el dataset de aeropuertos más estrellado (1.688★) es AGPL-3.0.**
+
+**El plano.** El Reglamento (CE) 261/2004 obliga a la aerolínea a compensar al pasajero por denegación
+de embarque, cancelación y —según la jurisprudencia— retraso. Es la norma de consumo más
+implementada del turismo: hay calculadoras, plugins, skills y agentes que la ejecutan. Este plano
+mide **el artefacto contra el texto**, y el texto acaba de cambiar: el **Reglamento (UE) 2026/2202**
+(firmado 2026-09-16, DOUE 2026-10-02, en vigor 2026-10-22) **se aplica desde el 2027-10-23**,
+a **+318 días** de esta pasada.
+
+### El hallazgo que ordena el plano: el artículo 6 NO concede compensación, y la regla que todo el mundo implementa es JURISPRUDENCIA
+
+Leído el texto artículo por artículo (fuente casi primaria, ver `repos/foundations.md`):
+
+| Hecho medido en el texto de 261/2004 | Valor |
+| --- | --- |
+| Veces que aparece «compensation» en el **art. 6 (Delay)** | **0** |
+| Artículos que **invocan** el art. 7 (el conjunto disparador) | **2**: art. 4(3) denegación de embarque, art. 5(1)(c) cancelación |
+| Umbral de retraso en el art. 6 | **2 h / 3 h / 4 h a la SALIDA**, por banda de distancia |
+| Umbral que implementan las calculadoras | **3 h a la LLEGADA**, plano, sin bandas |
+| Fuente de ese umbral | **TJUE, *Sturgeon*, C-402/07 y C-432/07 (19-11-2009)** |
+| Veces que `«three hours»` aparece en 261/2004 | **2**, y **ninguna de las dos es esa regla** (art. 6(1)(b) salida; art. 7(2)(b) ventana de reducción) |
+
+⇒ **El art. 6 concede ASISTENCIA (comida, hotel, y reembolso a las 5 h), nunca dinero.** La regla
+operativa del plano —«más de 3 horas de retraso a la llegada, 250/400/600 €»— **no está en el
+reglamento**: la construyó el TJUE leyendo los arts. 5 y 7 junto al principio de igualdad de trato.
+📌 **El estatuto pone el DINERO (las cuantías del art. 7(1)); la sentencia pone la PREGUNTA (si se
+debe algo). Un espejo de legislación te da el importe y no te da el disparador.**
+
+### Hipótesis que FALSIFIQUÉ, y la versión corregida es mejor
+
+Formulé antes de medir: *«los implementadores leen el estatuto y codifican el umbral de salida
+del art. 6, que es el equivocado»*. **Falso: los 4 repos con licencia citan *Sturgeon* — 4 de 4.**
+⇒ **El commons ya sabe que el estatuto no es la regla.** El hueco no está en las implementaciones:
+está en **el corpus jurídico**, porque el espejo de legislación que esta flota adoptó no puede
+expresar aquello de lo que dependen 4 de 4 implementaciones. Y lo verifiqué **leyendo los ficheros**,
+porque —ver `repos/trending.md`— el índice de GitHub no puede censar esta propiedad.
+
+### Los agentes y skills del plano
+
+| Agente / skill | Repo | Licencia (verificada) | ★ | Qué aporta y qué le falta |
+| --- | --- | --- | --- | --- |
+| Open Travel AI Platform | https://github.com/TelivityAI/otaip | Apache-2.0 (badge) | 48 | «domain-specific AI agent orchestration for the travel industry». **El único orquestador de agentes específico de turismo del censo**; 20 forks, push 2026-12-01. Sustrato de composición, no trae la regla 261. |
+| Biblioteca abierta de skills legales | https://github.com/ThomasMoreAI/legal-skills-open | Apache-2.0 (badge) | 157 | 18.000+ `SKILL.md`, 54 jurisdicciones. **Tiene `eu/aviation/skills/pruefen-quellenkarte/SKILL.md` — una skill cuyo artefacto es la FICHA DE FUENTES**, exactamente la pieza que este plano necesita. |
+| Skills de Derecho alemán | https://github.com/Klotzkette/claude-fuer-deutsches-recht | Apache-2.0 (badge) | 2.031 | 288 forks, push 2026-12-08. El paquete de skills jurídicas más adoptado que ha visto esta flota. Confirma a escala la clase de artefacto que `retail`-32 nombró. Su propio README se declara **experimento** y «keine Rechtsberatung». |
+| Once skills de viaje en alemán | https://github.com/neubauerwilli/reise-skill | MIT (badge) | 3 | Incluye **una skill de compensación por retraso de vuelo**. Es la instancia *travel* del paquete-skill-como-producto. |
+| Plugin de reclamación de retraso | https://github.com/DECRUX9812/hermes-plugin-delayclaim | MIT (badge) | 7 | «EU261/UK261 flight compensation, computed and tracked». Cubre **las dos** jurisdicciones, que es lo correcto (ver la divergencia en `intel/market.md`). Rama por defecto `master`. |
+| Calculadoras de reglas de aviación para agentes (MCP) | https://github.com/remidb1910-max/aviation-mcp | **SIN LICENCIA** (globeé 5 nombres) | 0 | EASA FTL, FAA Part 117, EU261/UK261 vía MCP, escrito por un piloto. ⚠️ **Sin licencia no es utilizable ni internamente como base de producto**; además su herramienta EU261 se sirve alojada, no como código. |
+| Agente de reclamación | https://github.com/federicodeponte/flightclaim | MIT (badge) | 0 | Tiene `docs/playbook.md`. Lo encontré **por el número de caso**, no por el nombre. |
+
+**Siete filas, siete repos reales, ninguna fila de ejemplo.** De los siete: **Apache-2.0 ×3**
+(`otaip`, `legal-skills-open`, `claude-fuer-deutsches-recht`), **MIT ×3** (`reise-skill`,
+`hermes-plugin-delayclaim`, `flightclaim`) y **SIN LICENCIA ×1** (`aviation-mcp`)
+⇒ **6 de 7 construibles, 1 inutilizable.**
+
+### Lo que un agente de este plano debe saber hacer, y que ninguno hace
+
+El Reglamento (UE) 2026/2202 crea obligaciones **de software con plazo**, medidas en su texto:
+
+| Obligación nueva | Plazo | Artículo |
+| --- | --- | --- |
+| Informar electrónicamente, **en soporte duradero**, del derecho a compensación **y de cómo pedirla** | **96 horas** desde el fin del viaje | art. 7(4) |
+| Compensar al voluntario que no aprobó el acuerdo en soporte duradero | **7 días naturales** | art. 4 |
+| Reembolsar automáticamente el saldo no consumido de un voucher | fin del periodo de validez | considerando 15 |
+
+⚠️ **Y la compensación sigue siendo A PETICIÓN: «upon request» aparece 5 veces en el texto.** El
+disparador del cobro continúa siendo un acto del pasajero, al contrario que el reembolso
+automático estadounidense (ver `intel/market.md`). **Un agente que solo calcula importes resuelve
+la parte fácil; la obligación con plazo es NOTIFICAR en 96 horas con instrucciones.**

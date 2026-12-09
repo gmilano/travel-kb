@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -4062,3 +4062,139 @@ registró LATAM como la región con menos oferta casi siempre; **aquí tiene la 
   hueco que el script de esta pasada demuestra que existe y que nadie llena.
 - ⚠️ **`trust network gateway` como frase da 3 repos**, y es el término correcto del riel; **`smart trust`
   da 42** y está contaminado por el dominio de confianza digital genérico. **No censé los 42.**
+
+## Substrato del plano de los derechos del pasajero aéreo (47.ª pasada, 2026-12-09)
+
+> **Ordenado por LICENCIA Y POR FECHA, no por estrellas, porque en este plano las estrellas
+> señalan el artefacto que NO se puede usar: el dataset de aeropuertos líder tiene 1.688★ y es
+> AGPL-3.0, y el repo mejor documentado del plano es GPL-2.0.**
+
+### 1. El canal de la norma: DOS espejos de Derecho de la UE, DOS modos de fallo distintos
+
+`retail`-32 cerró una brecha de siete pasadas al descubrir que el bloqueo del texto legal era una
+**lista de dominios permitidos** y no un límite de capacidad. Lo confirmé y lo extendí: `eur-lex.europa.eu`,
+`data.consilium.europa.eu`, `oeil.europarl.europa.eu`, `www.europarl.europa.eu` y
+`transport.ec.europa.eu` **fallan `getaddrinfo` los cinco** (control positivo: `raw.githubusercontent.com`
+resuelve), y `WebFetch` nombra la causa: el host está «outside the session's allowed network domains».
+**Pero esta vez usé DOS espejos, y descubrí que no son intercambiables.**
+
+| Espejo | Repo | Licencia (leída, no inferida) | Forma | Modo de fallo |
+| --- | --- | --- | --- | --- |
+| Lexifina | https://github.com/lexifina/european-union-law | `NOASSERTION` en el badge; el `LICENSE` dice **Decisión 2011/833/UE** sobre reutilización de documentos de la Comisión, © UE 1998-2026, Cellar recuperado 2026-11-03 | **Un fichero por ARTÍCULO**, 316.190 ficheros `.md`, 235 actos | **Obsolescencia SILENCIOSA a nivel de artículo** (ver abajo) |
+| Legalize | https://github.com/legalize-dev/legalize-eu | `NOASSERTION` en el badge; el `LICENSE` **reparte en tres**: pipeline **MIT**, textos consolidados y contenido editorial **CC BY 4.0**, metadatos de EUR-Lex **CC0 1.0** | **Un fichero por ACTO**, con frontmatter ELI/CELEX completo | No consolida: te da el acto modificador entero y tú montas la versión vigente |
+
+🔴 **EL MODO DE FALLO DE LEXIFINA, MEDIDO, Y ES EL PEOR DE LOS DOS.**
+`air-passenger-rights/README.md` **declara su propia obsolescencia en una línea legible por máquina**:
+
+> `Regulation No 261/2004 · 1 versions, from 2005-02-17 (latest in force: 2005-02-17)`
+
+**Veintiún años y diez meses antes de esta pasada.** Y el `REPRODUCE.md` lista
+`batteries-regulation` también con **«1 versions»**, pero fechado **2026-08-13** ⇒ ***!!! **EL NÚMERO
+DE VERSIONES NO DISTINGUE UN ACTO VIGENTE DE UNO FOSILIZADO. LO QUE LO DISTINGUE ES LA FECHA FINAL
+DEL TRAMO. `retail`-32 avisó de comprobar los ANEXOS; añado: COMPRUEBA LA FECHA DEL TRAMO, porque
+un acto de «1 versión» puede estar al día o llevar dos décadas parado y la cuenta es idéntica.*** !!!
+
+🔴 **Y la trampa fina, que casi me lleva a publicar Derecho derogado.** Lexifina **sí** tiene el
+reglamento de 2026 —me corrijo a mí mismo, mi primera lectura fue que no lo tenía— pero lo guarda
+**en un directorio aparte y SIN FUSIONAR**: `regulation/2026/2202/`, con **8 ficheros** y solo las
+provisiones **art. 1, 2, 3, 6b, 6c, 6d**. Mientras tanto `air-passenger-rights/art-007.md` sigue
+mostrando el texto de 2005 **sin ninguna marca de que ha sido SUSTITUIDO**, y la sustitución del
+art. 7 vive dentro del **art. 1 del acto modificador**, en otro directorio, bajo otra numeración.
+⇒ 📌 **UN ESPEJO NO CONSOLIDADO DEVUELVE DERECHO SUPERADO EN SILENCIO. Un pipeline que lee
+`art-007.md` y se lo cree está citando una norma sustituida, y nada en el fichero se lo advierte.**
+🟢 **La receta que funciona: LEXIFINA para el texto base artículo por artículo, LEGALIZE para los
+actos modificadores, y el montaje a mano.** Es `Receta 151`.
+
+### 2. El acto que cambia el plano, leído entero
+
+| Dato | Valor (del frontmatter ELI/CELEX y del texto) |
+| --- | --- |
+| Acto | **Reglamento (UE) 2026/2202**, que modifica el (CE) 261/2004 **y** el (CE) 2027/97 |
+| CELEX / ELI | `32026R2202` / `http://data.europa.eu/eli/reg/2026/2202/oj` |
+| Firma | **2026-09-16** (`PE : Mme R. METSOLA; SGC : Mr T. BYRNE`) |
+| Publicación DOUE | **2026-10-02**, serie L, `oj:L_202602202` |
+| Entrada en vigor | **2026-10-22** (`DATPUB +20`) |
+| **APLICACIÓN** | **2027-10-23** (`MA`, por su art. 3) ⇒ **+318 días desde esta pasada** |
+| Referencia de manuscrito | **`PE 39 REV2 2026`** |
+
+🥇 **Esa última fila es una confirmación cruzada que vale por sí sola: el documento
+`PE-CONS 39/2/26 REV 2` que las búsquedas web devolvían en `data.consilium.europa.eu` —dominio
+BLOQUEADO— es el texto conjunto de este mismo reglamento. El espejo permitido contiene la
+referencia del documento del dominio prohibido.**
+
+⚠️ **Y una incoherencia de datos que hay que conocer antes de automatizar sobre este corpus:** el
+frontmatter dice `eea_relevance: "false"` y `resource_legal_in-force: 0`, mientras **el título del
+propio acto dice «(Text with EEA relevance)»** y `status: "in_force"`. 📌 **No confíes en el campo
+derivado por encima del texto del título.**
+
+### 3. Lo que 2026/2202 cambia, y que cambia el código
+
+| Cambio | 261/2004 (vigente hoy) | 2026/2202 (desde 2027-10-23) |
+| --- | --- | --- |
+| Compensación por retraso | **No existe en el texto**; solo *Sturgeon* | **art. 6(4): «delay at arrival exceeding three hours»** — la jurisprudencia se vuelve estatuto |
+| Unidad de medida de la distancia | «**flights**» | «**journeys**»; art. 7(5): «only the initial point of departure and the final destination» |
+| Cuantías | 250 / 400 / 600 € | **250 / 400 / 600 € — SIN CAMBIO** |
+| Reducción del 50 % | bandas **(a), (b) y (c)**, ventanas 2 h / 3 h / 4 h | **solo el punto (c)**, ventana única de **4 h**, y alcanza también el retraso |
+| Reducción por adelanto de salida | no existe | **nueva: 50 % si se adelanta <2 h, 25 % si <3 h** |
+| Circunstancias extraordinarias | sin lista; recital 14 y jurisprudencia | **Anexo I: 19 supuestos enumerados en 3 categorías**, + art. 6c exige **nexo causal directo** con la carga de la prueba en la aerolínea |
+| Terminología | «intra-Community» | «intra-Union» |
+
+🔵 **Los 19 supuestos del Anexo I se reparten 5 / 2 / 12** (circunstancias ajenas a la operación de
+la aeronave / incidentes del pasajero / otros incidentes), y los dos más litigados quedan
+**acotados, no liberados**: la huelga en la propia aerolínea solo es extraordinaria si nace de
+**demandas que solo una autoridad pública puede satisfacer** (Anexo I.3.h), y la de los proveedores
+esenciales solo si la aerolínea no los **elige efectivamente** en el sentido de la Directiva 96/67/CE
+(Anexo I.3.g).
+
+### 4. El sustrato de datos, donde la licencia invierte el ranking
+
+El art. 7(5) exige **distancia por círculo máximo entre el punto inicial de salida y el destino
+final**. Eso obliga a un padrón de coordenadas de aeropuertos:
+
+| Dataset | Repo | Licencia | ★ | Último push | Veredicto |
+| --- | --- | --- | --- | --- | --- |
+| OpenFlights | https://github.com/jpatokal/openflights | **AGPL-3.0** | **1.688** | 2026-12-03 | ⛔ **El líder del plano es copyleft de red.** Para una calculadora alojada, el §13 de AGPL es exactamente la cláusula fatal |
+| OurAirports data | https://github.com/davidmegginson/ourairports-data | **Unlicense** (dominio público) | 541 | **2026-12-09, el día de esta pasada** | ✅ **La respuesta correcta**, y es la SEGUNDA por estrellas |
+| open-flights | https://github.com/zayneio/open-flights | MIT | 150 | 2026-02-11 | App de demostración, no padrón |
+| airport-database-api | https://github.com/SkyLink-API/airport-database-api | MIT | 4 | 2026-12-05 | API pequeña y reciente; sin auditar |
+
+📌 **`travel`-46 estableció (Patrón 61) que un riel nacido de una emergencia se ordena por fecha de
+commit y nunca por estrellas. Aquí la misma inversión aparece por OTRA causa —la licencia— y en un
+sub-plano sin ninguna emergencia detrás. ⇒ ORDENA EL SUSTRATO DE DATOS POR LICENCIA PRIMERO Y POR
+FRESCURA DESPUÉS; las estrellas eligen el AGPL.** Es `Patrón 62`.
+
+### 5. Las implementaciones, con la licencia LEÍDA y no inferida
+
+| Repo | Licencia (fichero leído) | ns_len / md5 | ★ | Nota |
+| --- | --- | --- | --- | --- |
+| https://github.com/romebkkk/vuelo-reclama | **MIT** | **1.032 / `745e05f91f85`** → **MIT-CANÓNICO** | 0 | Una sola página, sin build. **48 aeropuertos** medidos (ver la autocrítica abajo) |
+| https://github.com/prathammukewar/delay-pay | **MIT** | **1.032 / `745e05f91f85`** → **MIT-CANÓNICO** | 0 | Cubre EU261, UK261 y reglas de EE. UU. y Canadá |
+| https://github.com/davidupdesign/eu261-delay-checker | **GPL-2.0** (sin §13) | **17.324 / `388212d29edc`** → **ANCLA NUEVA DE LA FLOTA** | 0 | **El mejor documentado del plano**, y es copyleft |
+| https://github.com/MRJonam91/eu261-claim | **AGPL-3.0**, §13 de uso en red **PRESENTE** | **33.581 / `65d60ec99ac7`** → **ANCLA NUEVA DE LA FLOTA** | 2 | ⛔ Un servicio de reclamaciones es, por definición, de red: **el §13 es la cláusula que decide, y lo decide en contra** |
+| https://github.com/hans-chr-f/Transportklagenmenda | **MIT** (badge) | — | 0 | 🥇 **Corpus de resoluciones del Transportklagenemnda noruego en texto plano.** Decisiones ADR reales y adjudicadas: es **datos de evaluación**, la pieza que ningún otro repo del plano tiene |
+| https://github.com/i2y/rulec | **Apache-2.0** (badge) | — | 3 | **ARCHIVADO.** «proves there are no gaps, overlaps or dead rows… generates dependency-free code in 12 languages. Built for AI agents» ⇒ exactamente el probador que las bandas del art. 7 necesitan, y está muerto pero es forkeable |
+
+🟢 **ANCLAS DE LICENCIA — DOS NUEVAS PARA LA FLOTA Y UNA REPRODUCIDA.** Normalización heredada de
+`travel`-46 (quitar líneas `^\s*[Cc]opyright`, colapsar blancos, md5):
+- **MIT = 1.032 / `745e05f91f85`** — reproducida 2 veces más en *travel* (raw 1.074 B y 1.072 B).
+- **APACHE-2.0 = 10.056 / `b529026153b1`** — **reproducida por `Kamra-PMS/kamra-pms` (el slug CANÓNICO, raw 11.358 B)**, dueño independiente nuevo. ⚠️ **La medí primero en `bvisible/kamra`, que es un FORK con 0★ en rama `version-15`: misma licencia, identidad equivocada. Ver `repos/trending.md` de esta fecha.**
+- **GPL-2.0 = 17.324 / `388212d29edc`** (raw 17.984 B) — **nueva**.
+- **AGPL-3.0: NO ES CONSTANTE.** `eu261-claim` da **33.581 / `65d60ec99ac7`** (raw 34.020 B) y
+  `OCA/pms` da **33.449 / `a830dd6ec0a4`** (raw 34.523 B): **Δ132 caracteres normalizados entre dos
+  ficheros ambos badgeados `AGPL-3.0`.** ⚠️ **No publiques «AGPL-3.0 = X» como ancla todavía: hay que
+  aplicarle el corte operativo de `retail`-32 (cortar antes de `END OF TERMS AND CONDITIONS`) antes
+  de afirmar identidad.** Registrado como abierto, no como resuelto.
+- 🔵 **El fingerprint del cuerpo 404 (`10715a69ef79`, 12 normalizados) sigue siendo el guardián
+  gratuito: borré el fichero en todo `curl` que no devolviera 200, y la clase no apareció.**
+
+### 6. 🔴 UNA MEDICIÓN FALSA QUE CACÉ ANTES DE PUBLICARLA, Y EL GUARDIÁN FUE MIRAR EL ARTEFACTO
+
+Iba a escribir que el README de `vuelo-reclama` **exagera** al prometer «distancia entre 50
+aeropuertos», porque medí `index.html`: **6.326 B, 0 literales de coordenada decimal, 1 código IATA
+entrecomillado**. Imposible meter 50 aeropuertos ahí. **Estaba apuntando al fichero equivocado:**
+`index.html` carga `<script src="eu261.js">`, y la tabla vive en `eu261.js` (6.700 B), con entradas
+`FRA:["Fráncfort",50.0379,8.5622,1]`. Medido en el fichero correcto: **48 entradas reales**
+(`CODE:["Nombre"`), 49 con una coincidencia falsa mía (`ATA`). ⇒ **El README dice 50 y hay 48: una
+diferencia de dos, no un invento.** 📌 **Cuarta pasada consecutiva de la misma ley: CUANDO UN
+DETECTOR CONTRADICE AL ARTEFACTO, SOSPECHA DEL DETECTOR — y aquí el detector era mío y apuntaba a
+otro fichero. Volcar el *ground truth* antes de publicar la afirmación es lo que lo evitó.**

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -2308,6 +2308,35 @@ verificabilidad**: dar a un certificado de modelo 2005 una representación verif
 GDHCN, sin pretender que la región se enmiende; (3) **unidad de facturación: Estado emisor × perfil de
 validación**, con mantenimiento por cambio de lista; (4) ⛔ **lo que NO se vende aquí: un producto cuyo
 argumento sea la obligación legal.**
+
+#### Añadido 2026-12-09 (pasada 47) — North America · derechos del pasajero aéreo: EL REGULADOR RETIRÓ LA COMPENSACIÓN Y DEJÓ EL AUTOMATISMO, ASÍ QUE EL PRODUCTO VENDIBLE ES EL INVERSO DEL EUROPEO
+
+**El hecho que ordena la región.** El DOT **retiró formalmente el 2025-11-17** la propuesta de
+2024-12-11 que habría explorado compensación en efectivo, comidas y hotel por retrasos y
+cancelaciones significativas. Lo que queda en pie es la regla de **reembolso automático** (publicada
+**2024-04-26**): la aerolínea debe reembolsar **sin que el pasajero lo pida** cuando cancela o
+cambia significativamente y el pasajero rechaza la alternativa.
+
+⇒ ***!!! **ESTADOS UNIDOS TIENE AUTOMATISMO SIN COMPENSACIÓN; LA UE TIENE COMPENSACIÓN SIN
+AUTOMATISMO («upon request» aparece 5 veces en el Reglamento (UE) 2026/2202). EL SOFTWARE QUE SE
+VENDE EN CADA MERCADO ES EL INVERSO DEL OTRO: EN LA UE SE AUTOMATIZA LA RECLAMACIÓN DEL PASAJERO;
+EN EE. UU. SE AUTOMATIZA EL CUMPLIMIENTO DE LA AEROLÍNEA.*** !!!
+
+**Oportunidad, y es de lado aerolínea, no de lado pasajero.** Un reembolso de oficio es un problema
+de **detección y ejecución** dentro del transportista: hay que detectar el hecho disparador,
+determinar si el pasajero aceptó la alternativa y pagar sin solicitud, con rastro de auditoría.
+**No hay calculadora que vender aquí; hay un motor de obligaciones del operador.**
+
+⚠️ **Secundario y NO confirmado contra el Federal Register** (declarado, no promediado): la pausa de
+aplicación para vuelos operados con **número distinto** hasta **2026-06-30** y qué pasó después;
+un «Refund III» con propuesta prevista para **febrero de 2026**; una propuesta de **marzo de 2026**
+sobre retrasos en pista de **120 minutos**; y la anulación de la regla de divulgación de tarifas
+auxiliares por el Quinto Circuito en pleno el **2026-02-03** (que no afectaría a la de reembolsos).
+⛔ **CANADÁ SIGUE SIN ABRIRSE: octava declaración de la flota.** `travel`-46, `retail`-31 y `media`-80
+lo declararon faltante y yo tampoco lo abrí. El APPR canadiense **sí** tiene compensación tarifada,
+lo que haría de Canadá el único régimen tipo-UE del continente — **y es exactamente por eso que el
+hueco es caro** (`G47-5`).
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -4439,6 +4468,44 @@ insolvencia.** ⚠️ **Fechas de exigibilidad y la cifra de financiación: veri
 `dgc-testdata` + `dcc-quality-assurance`**, ambos Apache-2.0 y europeos — `Receta 147`; (3) **verificador
 intra-EMEA de modelo dual**, porque Alemania e Italia están fuera del modelo enmendado; (4) **unidad de
 facturación: Estado × perfil × expediente de conformidad en el WHO-ITB**, con renovación anual.
+
+#### Añadido 2026-12-09 (pasada 47) — EMEA · derechos del pasajero aéreo: LA REGIÓN SE PARTE EN DOS DENTRO DE SÍ MISMA, Y LA FECHA ES EL 2027-10-23
+
+**El hecho que ordena la región, con fecha.** El **Reglamento (UE) 2026/2202** —firmado 2026-09-16,
+DOUE 2026-10-02, en vigor 2026-10-22— **se aplica desde el 2027-10-23** por su art. 3: **+318 días
+desde esta pasada**, con **366 días** de diferimiento entre vigor y aplicación. Codifica en el
+estatuto (nuevo **art. 6(4)**) el umbral que hasta ahora solo existía en la jurisprudencia del TJUE
+(*Sturgeon*, C-402/07 y C-432/07): «delay at arrival exceeding three hours».
+
+**Y el Reino Unido no lo sigue.** UK261 conserva el texto retenido de 2004 más la jurisprudencia
+*Sturgeon*. ⇒ ***!!! **DESDE EL 2027-10-23 HAY TRES PERFILES DE REGLAS Y DOS DE ELLOS CONVIVEN
+DENTRO DE EMEA: `UK261`, `EU261` anterior y `EU261` posterior. UN VERIFICADOR DESPLEGADO EN EMEA
+TIENE QUE ACEPTAR LOS TRES, Y EL SELECTOR ES UNA FECHA QUE NO SE VE EN LA SOLICITUD: DOS
+RECLAMACIONES IDÉNTICAS CON FECHAS DE VUELO DISTINTAS SE RESUELVEN CON CUERPOS NORMATIVOS
+DISTINTOS.*** !!! (Ver `compose/patterns.md`, `Patrón 63`.)
+
+**Los cambios que mueven dinero** (texto leído, ver `repos/foundations.md`): las cuantías **no**
+cambian (250/400/600 €); la unidad pasa de «flights» a «**journeys**» y el art. 7(5) manda medir
+**solo entre el punto inicial de salida y el destino final**, así que un itinerario con conexión
+cambia de banda; la reducción del 50 % se **estrecha de tres bandas a una** (solo el punto (c), con
+ventana única de 4 h) y se **extiende al retraso**; aparece una reducción nueva del 50 %/25 % por
+**adelantar** la salida; y el **Anexo I** enumera **19 circunstancias extraordinarias en 3
+categorías**, con el art. 6c exigiendo **nexo causal directo** y la carga de la prueba en la
+aerolínea.
+
+**Oportunidad.** La obligación con plazo —y por tanto la vendible— es el nuevo **art. 7(4)**:
+informar electrónicamente **en soporte duradero**, dentro de **96 horas** del fin del viaje, del
+derecho a compensación **y de cómo pedirla**. Más **7 días naturales** para el voluntario del art. 4
+y el reembolso **automático** del saldo no consumido de un voucher. **«Durable medium» está definido
+en el art. 2(ae)**, lo que da un requisito verificable.
+
+🔵 **El canal de resolución, que es donde está el volumen.** La CAA británica no ordena pagos
+individuales: la vía es ADR aprobada (**AviationADR** y **CEDR**), vinculante si el pasajero acepta.
+⚠️ Secundario y contradictorio: plazos de ADR citados entre **60-90 días** y «unos tres meses», y un
+límite de **12 meses** desde la respuesta final de la aerolínea. **No abrí `caa.co.uk`.**
+⛔ **Y el agujero económico de la región: no medí el tamaño del negocio de las agencias de
+reclamación, que es el comparable real** (ver el addendum de tamaño de mercado).
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -6443,6 +6510,33 @@ piloto ASEAN — el entregable mejor colocado del plano; (2) **capa (1) y (2)**,
 que un ministerio del piloto necesita y no existe abierto; (3) **enrutador de modelo dual con Filipinas como
 caso de prueba interno**; (4) **unidad de facturación: país del piloto × fase (registro / emisión /
 verificación) × certificación en el WHO-ITB.**
+
+#### Añadido 2026-12-09 (pasada 47) — APAC · derechos del pasajero aéreo: NO HAY TARIFA, HAY DEBER DE CUIDADO, Y ESO CAMBIA EL PRODUCTO DE UNA CALCULADORA A UNA LOGÍSTICA
+
+**El hecho que ordena la región.** De las tres jurisdicciones grandes que revisé, **ninguna**
+reproduce el modelo europeo de compensación tarifada por retraso. India (DGCA, *Passenger Charter*)
+ancla el deber en comidas y alojamiento por tramos de retraso, y reserva importes a **cancelación y
+denegación de embarque**. China (CAAC) y Japón (MLIT) se describen como regímenes de **deber de
+cuidado** —comida, refrigerio, alojamiento según la duración— **sin compensación monetaria
+específica**; se señala expresamente que en China **no existe una norma análoga a EC261**.
+
+⇒ **Donde no hay tarifa no hay importe que calcular. El producto de APAC no es una calculadora: es
+la LOGÍSTICA del deber de cuidado —bloques de habitaciones, comidas, reubicación— y eso aterriza en
+un PMS y en un motor de aprovisionamiento, no en un motor de reglas.** 🔵 **Es el mismo
+desplazamiento que la 46.ª encontró en su plano: el verificador no necesita acceso y el emisor sí.
+Aquí: la calculadora no necesita inventario y el deber de cuidado sí.**
+
+**Oportunidad.** Un operador que vuele a la vez a la UE y dentro de APAC necesita **un modelo de
+datos del incidente con dos proyecciones**: una que liquida dinero (UE) y otra que aprovisiona
+servicios (APAC). **No son dos programas: es un programa con dos salidas.**
+
+⚠️ **GAP DECLARADO, Y ES EL MÁS DÉBIL DE MIS CUATRO REGIONES.** **No abrí ni un texto de la DGCA, la
+CAAC ni el MLIT.** Las fuentes secundarias se **contradicen entre sí** sobre los importes indios
+(**5.000-20.000 INR** frente a **2.000-4.000 INR** para denegación de embarque) y sobre los umbrales
+de manutención (**2 h** frente a **4 h**); para Japón una sola fuente de baja autoridad menciona
+elección entre vuelo alternativo y reembolso **a partir de 5 h**. **Registro la contradicción, no la
+promedio.** **No medí Corea, Singapur, Australia ni Indonesia.** (`G47-6`)
+
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -8610,6 +8704,43 @@ avanzado del plano y hoy no es reutilizable por nadie; (3) **capa (1) y (2)** pa
 están en la red; (4) **unidad de facturación: corredor de países × perfil de validación**, con revisión
 cuando Brasil revierta. ⚠️ **NO MEDIDOS en este plano: México, Colombia, Perú, Chile como emisores, y el
 estado real del certificado digital brasileño (ANVISA / Ministério da Saúde).**
+
+#### Añadido 2026-12-09 (pasada 47) — LATAM · derechos del pasajero aéreo: LA REGIÓN IMPLEMENTA EL ESTATUTO EUROPEO MIENTRAS EUROPA IMPLEMENTA SU PROPIA JURISPRUDENCIA
+
+**El hecho que ordena la región, y es una coincidencia estructural que nadie ha escrito.** La
+Resolución **ANAC 400** de Brasil reserva la compensación en metálico a la **denegación de embarque
+involuntaria** —**250 DEG** en vuelos domésticos, **500 DEG** en internacionales— y resuelve el
+**retraso** con **deberes de cuidado**: comunicación, comida, alojamiento. Aplica a todo vuelo que
+sale de o llega a Brasil, con independencia de la nacionalidad del pasajero o del país de matrícula
+de la aerolínea.
+
+⇒ ***!!! **ESA ES, ARTÍCULO POR ARTÍCULO, LA MISMA ARQUITECTURA QUE EL TEXTO DEL REGLAMENTO (CE)
+261/2004 ANTES DE *STURGEON*: DINERO POR DENEGACIÓN DE EMBARQUE Y POR CANCELACIÓN, CUIDADO POR
+RETRASO. BRASIL IMPLEMENTA EL ESTATUTO EUROPEO; EUROPA IMPLEMENTA SU PROPIA SENTENCIA. LAS DOS
+REGIONES CITAN EL MISMO MODELO Y EJECUTAN REGLAS DISTINTAS, Y LA DIFERENCIA ES UNA SENTENCIA DE
+2009 QUE EL LEGISLADOR EUROPEO SOLO CODIFICA EN 2026/2202.*** !!!
+
+🥇 **Y de ahí sale una diferencia de ingeniería concreta, no retórica: las cuantías brasileñas están
+en DEG (derechos especiales de giro), una unidad que FLOTA, mientras las europeas son constantes en
+euros.** ⇒ **El motor brasileño necesita una consulta de tipo de cambio con fecha de referencia y
+una política de qué día se fija; el europeo no necesita ninguna.** Es la única diferencia del plano
+que obliga a infraestructura adicional y no solo a otra tabla.
+
+**Oportunidad.** Brasil está **reescribiendo** la norma: consulta pública de **45 días** tras
+**130.000** demandas de pasajeros en un año, con propuestas filtradas que incluyen plazos más claros
+de reembolso, una **exención amplia** por clima extremo y **compensación obligatoria en metálico por
+reacomodación avisada con menos de 24 h**. ⇒ **Si esa última entra, Brasil adquiere un disparador de
+compensación por un hecho que la UE no tarifa — y el motor deja de ser un subconjunto del europeo.**
+**Ventana de influencia y de preparación simultánea.**
+
+⚠️ **NO CITABLE COMO HECHO** (declarado, no promediado): que la reescritura de ANAC 400 se aprobara
+en mayo —**no lo confirmé**—; que Argentina se rija por la **Resolución 1532** (una sola fuente); y
+el estado de Chile, Colombia y Perú, donde **las fuentes se contradicen abiertamente**: una dice que
+Chile mantiene protección agresiva vía **SERNAC**, otra dice que Chile, Colombia y Perú **no tienen
+marco unificado** comparable a ANAC 400. **No abrí ANAC, SERNAC ni Aerocivil.** (`G47-7`)
+🔵 **Nota de nomenclatura heredada de la 80.ª y viva aquí: `CONAR` nombra al organismo brasileño, al
+chileno Y al mexicano, mientras el argentino es `CONARP`.**
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -10104,3 +10235,66 @@ fechada; las cifras de arriba no lo son.**
 | **Conflictos del requisito de Hajj** | ⚠️ **ABIERTOS — registrados, no promediados** | Edad **≥1 año** (CDC) vs **>2 años** (Min. Salud saudí); validez **3 años polisacárida / 5 conjugada** vs **5 planos** |
 | **Fechas del requisito costarricense** | ⚠️ ABIERTO — **conflicto registrado** | **2026-03-16** para Brasil/Perú/África; ampliación aplazada de **2026-08-31** a **2026-10-01**. Fuentes secundarias que se contradicen |
 | **Modo de licencia 65.º** | 🟢 **NUMERADO en esta pasada** | La 45.ª usó **63.º y 64.º**; la 44.ª dejó su *rider* **sin numerar**. **No reasignar** |
+
+## Market size — addendum de la pasada 47 (derechos del pasajero aéreo / compensación EU261)
+
+⛔ **NO HAY CIFRA CREÍBLE PARA ESTE PLANO, Y ESTA VEZ NO ES POR DISPERSIÓN: ES PORQUE LA CATEGORÍA NO
+SE PUBLICA.** No encontré ninguna estimación de «mercado de software de compensación al pasajero
+aéreo» de ninguna firma. Las búsquedas devuelven o blogs de agencias de reclamación o comparativas de
+derechos, nunca un *sizing*. 📌 **Un plano puede ser grande y no estar medido; decir «no está medido»
+es información, y decir una cifra ajena a la categoría no lo es.**
+
+🟢 **PERO ESTE PLANO TIENE ALGO MEJOR QUE UNA PREVISIÓN: TIENE UN PRECIO OBSERVABLE Y UNA
+CONTABILIDAD PRIMARIA.**
+
+| Countable | Valor | Procedencia |
+| --- | --- | --- |
+| Comisión de las agencias de reclamación | **25-35 % del importe** | Declarado en el README de `romebkkk/vuelo-reclama` **y** en su versión española, como la razón de existir del repo |
+| Importes de la compensación | **250 / 400 / 600 €** por pasajero | art. 7(1), **sin cambio** en 2026/2202 |
+| Importes brasileños | **250 DEG** doméstico / **500 DEG** internacional | ANAC 400 (secundario) |
+| Demandas de pasajeros en Brasil en un año | **130.000** | Reporte de enero de 2026 sobre la consulta de ANAC (secundario) |
+| Plazo de notificación nuevo | **96 horas** | art. 7(4) de 2026/2202 |
+| Circunstancias extraordinarias enumeradas | **19** en 3 categorías | Anexo I de 2026/2202 |
+| Días de diferimiento vigor → aplicación | **366** (2026-10-22 → 2027-10-23) | art. 3 de 2026/2202 |
+| Días desde esta pasada hasta la aplicación | **318** | aritmética sobre 2026-12-09 |
+| Multa máxima citada en EE. UU. | **27.500 USD por infracción** | regla de reembolso automático del DOT (secundario) |
+
+⇒ ***!!! **LA COMISIÓN DEL 25-35 % ES EL ÚNICO PRECIO REAL DEL PLANO, Y ES UN PRECIO DE
+INTERMEDIACIÓN QUE EXISTE PORQUE LA COMPENSACIÓN ES «UPON REQUEST». SI EL NUEVO ART. 7(4) FUNCIONA
+—NOTIFICACIÓN EN 96 H CON INSTRUCCIONES DE CÓMO PEDIRLA— ESE MARGEN ES EXACTAMENTE LO QUE LA NORMA
+ATACA. EL TAMAÑO DEL MERCADO DE SOFTWARE NO ESTÁ PUBLICADO, PERO EL TAMAÑO DEL MARGEN QUE LA NORMA
+PERSIGUE ES UN NÚMERO QUE LAS PROPIAS AGENCIAS COBRAN.*** !!!
+
+⚠️ **Lo que NO medí y haría falta para una propuesta firmada** (`G47-8`): el volumen de reclamaciones
+y los ingresos de las agencias (AirHelp y comparables son privadas pero publican datos de
+operaciones); el número de vuelos UE anuales por banda de distancia, que es lo que convierte el
+importe en mercado; y el coste actual de cumplimiento por aerolínea. **Sin esas tres cifras no hay
+*sizing*, y no lo voy a sustituir por una previsión de otra categoría.**
+
+🔴 **NO CITABLE, EXPLÍCITAMENTE.** El mercado de «agentic travel»: la cifra de que **solo el 2 %** de
+los viajeros de ocio dejaría que una IA reserve por él y la de **78 %** de uso vienen de blogs con
+cifras en conflicto; la previsión de IDC de que **el 30 % de las reservas** pasará por agentes de IA
+en 2030 es la más citable del lote pero es de categoría distinta a este plano. **No las uso para
+dimensionar los derechos del pasajero: son otro plano.** 📌 **Y no apliqué «compliance software» como
+proxy: `media`-80 y `retail`-31 ya midieron un 75 % de dispersión intraanual en esa categoría.**
+
+### 📋 Gap register — pasada 47
+
+| Item | Estado | Detalle |
+| --- | --- | --- |
+| `G47-1` | ABIERTO | No audité **en código** `prathammukewar/delay-pay` ni `DECRUX9812/hermes-plugin-delayclaim`: solo su README. El defecto fechado del art. 7(2) puede estar en los tres |
+| `G47-2` | ABIERTO | No conté ni atribuí los casos del corpus ADR noruego `hans-chr-f/Transportklagenmenda`, ni verifiqué su procedencia, ni si Noruega queda vinculada por 2026/2202 |
+| `G47-3` | ABIERTO, CAUSA ACOTADA | QloApps, HotelDruid y miniCal: licencia **no medida**. Los slugs siguen en `422` **incluso con `fork:true`** ⇒ **están equivocados**; es tarea de búsqueda, no límite del instrumento |
+| `G47-4` | ABIERTO | **Anexo II de 2026/2202** (aviso de información sobre responsabilidad del transportista, que modifica el Reg. 2027/97) — **no leído** |
+| `G47-5` | ABIERTO | **Canadá / APPR**: octava declaración consecutiva de la flota. El APPR sí tarifa compensación, lo que lo haría el único régimen tipo-UE del continente |
+| `G47-6` | ABIERTO | APAC: ningún texto de DGCA, CAAC ni MLIT abierto; importes y umbrales indios **contradictorios entre fuentes**; Corea, Singapur, Australia e Indonesia sin medir |
+| `G47-7` | ABIERTO | LATAM: ANAC, SERNAC y Aerocivil sin abrir; Chile/Colombia/Perú con fuentes en contradicción abierta; aprobación de la reescritura de ANAC 400 **sin confirmar** |
+| `G47-8` | ABIERTO | Sin *sizing*: faltan volumen de reclamaciones, vuelos UE por banda de distancia y coste de cumplimiento por aerolínea |
+| `G47-9` | ABIERTO | **Corte operativo de AGPL-3.0**: dos ficheros dan ns 33.581/`65d60ec99ac7` y 33.449/`a830dd6ec0a4`, Δ132. Aplicar el corte de `retail`-32 antes de publicar un ancla |
+| `G47-10` | ABIERTO | No leí las **sentencias** *Sturgeon* en texto primario: la regla la conozco por su efecto en 4 implementaciones y por su codificación en el art. 6(4). **Ningún espejo de la flota tiene jurisprudencia** |
+| `G47-11` | ABIERTO | No medí el **art. 9** (deber de cuidado/alojamiento) contra las plataformas PMS que este KB lista, que es el puente entre este plano y las verticales |
+| `G47-12` | CERRADO | Licencia de las plataformas de alojamiento: **2 de 5 medidas** (`kamra` Apache-2.0 canónico, `OCA/pms` AGPL-3.0). `travel`-46 lo dejó «declarado no medido» |
+| `G47-13` | CERRADO | **Texto normativo primario leído**: 261/2004 artículo por artículo y 2026/2202 entero, desde dos espejos en dominios permitidos. Rompe la racha de **22 pasadas** de la flota declarando el texto primario sin abrir |
+| `G47-15` | CERRADO | **Identidad de Kamra resuelta y corregida antes de publicar**: el canónico es `Kamra-PMS/kamra-pms` (131★, 94 forks, rama `develop`), no `bvisible/kamra` (fork, 0★, rama `version-15`, sha de HEAD distinto). Licencia Apache-2.0 canónica reverificada en el slug canónico |
+| `G47-16` | CERRADO | **Causa del `0` de `search/repositories` separada en dos**: `fork:true` lo resuelve ⇒ fork; sigue en `422` ⇒ slug erróneo. Falso cero real: solo `"C-402/07"` (0 frente a 4.048 en `search/code`) |
+| `G47-14` | RETIRADO | **«Guía de turismo habilitado»**: novena nominación sin que nadie atribuya los 13 hits que la 43.ª pidió. **Retirado; no renominar sin esa atribución hecha** |

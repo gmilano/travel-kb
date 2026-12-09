@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -6379,3 +6379,141 @@ preguntar SI LA NORMA ADMITE RECHAZO POR ESTADO, porque entonces los perfiles de
 (§320); **🆕 ante licencia declarada dos veces, preguntar EN QUÉ DISCREPAN y mirar primero el `NC`** (§322);
 **🆕 comprobar que una URL viva es además la CANÓNICA, comparando el sha de `HEAD`** (§323); **🆕 leer el
 CÓDIGO DE SALIDA de `ls-remote`, no contar líneas** (§324).
+
+## 332. El estatuto pone el dinero y la sentencia pone la pregunta: la regla más implementada del turismo no está en la norma que todos citan
+
+Medido artículo por artículo sobre el texto del Reglamento (CE) 261/2004: **«compensation» aparece
+0 veces en el art. 6 (Delay)**, y el art. 7 solo se dispara desde **dos** sitios —art. 4(3)
+(denegación de embarque) y art. 5(1)(c) (cancelación)—. El art. 6 concede **asistencia**: comida y
+bebida, alojamiento si la salida se va al día siguiente, y reembolso a partir de las **5 h**. Nunca
+dinero. La regla operativa que ejecuta todo el mercado —**3 h de retraso a la LLEGADA ⇒
+250/400/600 €**— la construyó el **TJUE en *Sturgeon*, C-402/07 y C-432/07 (19-11-2009)**.
+⚠️ **Y la trampa para quien busque en el texto: `«three hours»` aparece 2 veces en 261/2004 y
+NINGUNA de las dos es esa regla** (art. 6(1)(b), umbral de **salida** solo para la banda
+1.500-3.500 km; art. 7(2)(b), ventana de la reducción del 50 %). ⇒ **Quien *grep*ea el estatuto
+encuentra dos aciertos y los dos son la regla equivocada.**
+
+## 333. El Reglamento (UE) 2026/2202 codifica la jurisprudencia, y la fecha convierte un principio en un conmutador
+
+El acto que modifica 261/2004 —firmado **2026-09-16**, DOUE **2026-10-02**, en vigor **2026-10-22**—
+**se aplica desde el 2027-10-23** por su art. 3: **+318 días desde esta pasada**. Su nuevo
+**art. 6(4)** dice que el pasajero tiene derecho a compensación «**when they reach their final
+destination with a delay at arrival exceeding three hours**». ⇒ ***!!! **LA REGLA JUDICIAL DE 2009
+SE VUELVE LETRA DE ESTATUTO. ⇒ PARA EU261, UN PIPELINE QUE SOLO LEA LEGISLACIÓN ES INSUFICIENTE HOY
+Y SUFICIENTE EN 318 DÍAS. NO ES UNA MIGRACIÓN: ES UN CONMUTADOR POR FECHA, Y UN MOTOR DE REGLAS
+TIENE QUE LLEVAR LOS DOS CUERPOS NORMATIVOS A LA VEZ.*** !!!
+🔵 **Las cuantías NO cambian (250/400/600 €). Lo que cambia es la UNIDAD: «flights» pasa a
+«journeys», e «intra-Community» a «intra-Union».**
+
+## 334. La reducción del 50 % se estrecha de tres bandas a una, y eso convierte código correcto de hoy en código que paga de menos
+
+El art. 7(2) de 261/2004 permite reducir un 50 % en **las tres** bandas, con ventanas de
+**2 h / 3 h / 4 h**. El art. 7(2) de 2026/2202 solo permite reducir **«the compensation provided for
+in paragraph 1, point (c)»** —la banda de 600 €— y con **una sola ventana de 4 h**, extendida además
+al caso de **retraso** y no solo al de reubicación. ⇒ **Dos divergencias de signo opuesto en el
+mismo párrafo: desde el 2027-10-23, una implementación del texto de 2004 REDUCE de más en las bandas
+de 250 € y 400 € (donde ya no cabe reducción) y REDUCE de menos en los retrasos de la banda de
+600 € (donde ahora sí cabe).** 🥇 **Y hay un concepto completamente nuevo: el art. 7(3) introduce una
+reducción del 50 % / 25 % cuando la reubicación ADELANTA la salida menos de 2 h / 3 h — un supuesto
+que no existía.**
+
+## 335. Las circunstancias extraordinarias pasan de ser jurisprudencia a ser una lista de 19 supuestos, y las dos huelgas quedan acotadas
+
+El Anexo I de 2026/2202 enumera **19 supuestos en 3 categorías** (5 ajenos a la operación de la
+aeronave, 2 de incidentes del pasajero, 12 «otros»), y el nuevo **art. 6c** exige un **nexo causal
+directo** con la carga de la prueba sobre la aerolínea. En 261/2004 no había lista alguna: solo el
+recital 14 y la jurisprudencia. ⚠️ **La lista es «include, but are not limited to», así que acota sin
+cerrar.** 🔵 **Los dos supuestos más litigados quedan LIMITADOS, no liberados: la huelga en la propia
+aerolínea solo cuenta si nace de demandas «that only public authorities can satisfy» (I.3.h), y la de
+los proveedores esenciales solo si la aerolínea no los «effectively choose» en el sentido de la
+Directiva 96/67/CE (I.3.g).**
+
+## 336. La obligación que genera software no es calcular: es notificar en 96 horas
+
+El nuevo **art. 7(4)** obliga a la aerolínea a facilitar **electrónicamente, en soporte duradero,
+dentro de 96 HORAS** del fin del viaje, la información sobre el derecho a compensación **y las
+instrucciones claras de cómo solicitarla**. Hay más plazos duros: **7 días naturales** para compensar
+al voluntario que no aprobó el acuerdo en soporte duradero (art. 4), y el reembolso **automático** del
+saldo no consumido de un voucher al expirar (considerando 15). Y «**durable medium**» está **definido**
+en el art. 2(ae). ⇒ **El cálculo del importe es la parte fácil y ya está resuelta por el commons; la
+parte con plazo, con soporte probatorio y con definición legal es la notificación.**
+
+## 337. Europa paga a petición, Estados Unidos reembolsa de oficio: dos cargas de automatización opuestas
+
+«**upon request**» aparece **5 veces** en 2026/2202: el derecho a compensación sigue necesitando un
+acto del pasajero. En Estados Unidos ocurre lo contrario y por partida doble: la regla de
+**reembolso automático** (publicada 2024-04-26) obliga al reembolso sin solicitud, y el DOT
+**retiró formalmente el 2025-11-17** la propuesta que habría explorado compensación en efectivo por
+retrasos. ⇒ ***!!! **LA UE TIENE COMPENSACIÓN SIN AUTOMATISMO Y EE. UU. TIENE AUTOMATISMO SIN
+COMPENSACIÓN. El producto que se vende en cada mercado es el inverso del otro: en la UE se
+automatiza la RECLAMACIÓN; en EE. UU. se automatiza el REEMBOLSO.*** !!!
+⚠️ Secundario y no confirmado contra el Federal Register: la pausa de aplicación para vuelos
+renumerados hasta **2026-06-30** y su estado posterior, un «Refund III» con propuesta prevista para
+febrero de 2026, y una propuesta de marzo de 2026 sobre retrasos en pista de 120 minutos.
+
+## 338. Desde el 2027-10-23 hay TRES perfiles de reglas donde hoy hay dos, y la UE se separa del Reino Unido dentro de la propia región
+
+| Perfil | Cuerpo normativo | Vigencia |
+| --- | --- | --- |
+| UK261 | texto retenido de 2004 **+** *Sturgeon* | hoy y después |
+| EU261 «antiguo» | 261/2004 **+** *Sturgeon* | hasta 2027-10-22 |
+| EU261 «nuevo» | **2026/2202** (umbral en el estatuto, Anexo I de 19 supuestos, 96 h) | desde 2027-10-23 |
+
+⇒ **Un verificador europeo tiene que llevar tres perfiles y un conmutador de fecha.** 📌 **Y esto es
+el hermano del §320 de la 46.ª pasada.** Allí la pregunta nueva era: *¿admite el instrumento RECHAZO
+POR ESTADO?* Si sí, los perfiles de validación son ≥2 y la lista de rechazantes es una tabla de
+producto. **Aquí la pregunta es: ¿tiene el instrumento una FECHA DE APLICACIÓN DIFERIDA respecto a su
+entrada en vigor? Si sí, los perfiles son ≥2 y el conmutador es una FECHA, no una bandera** — y en
+este caso el diferimiento es de **366 días** (2026-10-22 → 2027-10-23).
+
+## 339. América Latina implementa el ESTATUTO europeo y Europa implementa la SENTENCIA
+
+La Resolución **ANAC 400** de Brasil reserva la compensación en metálico a la **denegación de
+embarque involuntaria**, con **250 DEG** en vuelos domésticos y **500 DEG** en internacionales,
+mientras el retraso genera **deberes de cuidado** (comunicación, comida, alojamiento) y no dinero.
+⇒ ***!!! **ESA ES, ESTRUCTURALMENTE, LA MISMA ARQUITECTURA QUE EL TEXTO DE 261/2004 ANTES DE
+*STURGEON*: DINERO POR DENEGACIÓN DE EMBARQUE, CUIDADO POR RETRASO. BRASIL IMPLEMENTA EL ESTATUTO
+EUROPEO; EUROPA IMPLEMENTA SU PROPIA JURISPRUDENCIA.*** !!! 🥇 **Y hay una diferencia de ingeniería
+que se deriva de ahí: las cuantías brasileñas están en DEG (derechos especiales de giro), una unidad
+que FLOTA, mientras las europeas son constantes en euros ⇒ el motor brasileño necesita una consulta
+de tipo de cambio con fecha de referencia y el europeo no.** ⚠️ Secundario: la consulta pública de
+45 días de ANAC para reescribir la Resolución 400 tras **130.000** demandas de pasajeros en un año,
+con texto final previsto para aprobación en mayo — **no confirmé si se aprobó**.
+
+## 340. APAC no tiene compensación en metálico: tiene deber de cuidado, y eso cambia qué software se vende
+
+De las tres jurisdicciones grandes que revisé, **ninguna** reproduce el modelo de compensación
+tarifada europeo. India (DGCA, Passenger Charter) ancla el deber en comidas y alojamiento por tramos
+de retraso y reserva cantidades a cancelación y denegación de embarque; China (CAAC) y Japón (MLIT)
+se describen como regímenes de **deber de cuidado** sin compensación monetaria específica.
+⇒ **Donde no hay tarifa no hay calculadora que vender: el producto es la LOGÍSTICA del deber de
+cuidado —hoteles, comidas, reubicación— que es precisamente lo que aterriza en un PMS.**
+⚠️ **Y lo declaro como débil: las fuentes secundarias se contradicen entre sí sobre los importes
+indios (5.000-20.000 INR frente a 2.000-4.000 INR) y sobre los umbrales (2 h frente a 4 h), y no
+abrí ni un texto de la DGCA, la CAAC o el MLIT.**
+
+## 341. Nominaciones de la 47.ª pasada, con censos anclados
+
+- **(a) 🥇🥇🥇 EL PARCHE AGUAS ARRIBA MÁS ESPECIFICADO QUE ESTE KB HA PRODUCIDO.** `romebkkk/vuelo-reclama`
+  (MIT canónico) implementa **correctamente** el umbral de *Sturgeon* (3 h a la llegada, plano) pero
+  su reducción del 50 % usa `limite = km <= 1500 ? 2 : (intra || km <= 3500 ? 3 : 4)` sobre **las tres
+  bandas** — el texto de 2004. **Desde el 2027-10-23 eso paga de menos en 250 € y 400 €.** Es un
+  parche pequeño, fechado, con la norma citada, sobre licencia MIT y en un repo de un solo fichero.
+  **Lo mismo hay que comprobar en `prathammukewar/delay-pay` y `DECRUX9812/hermes-plugin-delayclaim`,
+  que NO audité en código** (`G47-1`).
+- **(b) 🥇🥇 EL BANCO DE PRUEBAS, CON DATOS DE EVALUACIÓN REALES Y YA ABIERTOS.**
+  `hans-chr-f/Transportklagenmenda` (MIT) es un corpus de resoluciones del órgano ADR noruego en
+  texto plano: **decisiones adjudicadas de verdad**. Cruzarlo con los tres perfiles del §338 da un
+  conjunto de evaluación que no hay que inventar. **No conté los casos ni los atribuí** (`G47-2`).
+- **(c) 🥇 CERRAR EL CORTE OPERATIVO DE AGPL-3.0.** Dos ficheros `AGPL-3.0` dan ns 33.581/`65d60ec99ac7`
+  y 33.449/`a830dd6ec0a4`, **Δ132**. Aplicar el corte de `retail`-32 antes de publicar un ancla.
+- **(d) MEDIR QloApps, HotelDruid y miniCal.** Los tres slugs dieron 422; **no concluyas que no
+  existen** (`G47-3`).
+- **(e) LEER EL ANEXO II de 2026/2202** (el aviso de información sobre responsabilidad del
+  transportista, que modifica el Reglamento 2027/97) — **no lo leí** (`G47-4`).
+- **(f) CANADÁ, octava nominación en la flota y sigue sin abrirse** (APPR / CTA): `travel`-46,
+  `retail`-31 y `media`-80 lo declararon faltante. **Sigue faltando** (`G47-5`).
+- 🗑️ **RETIRO DEFINITIVO DE «GUÍA DE TURISMO HABILITADO».** Llegó a su **novena** nominación. La 43.ª
+  pidió que alguien **atribuyera** los 13 hits de GitHub antes de renominarlo; la 46.ª no lo hizo y
+  **yo tampoco**. La 40.ª ya propuso retirarlo. **Retirado: no volver a nominarlo sin una atribución
+  de esos 13 hits hecha y escrita.**

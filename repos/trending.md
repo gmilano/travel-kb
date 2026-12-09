@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -10,6 +10,145 @@ updated: 2026-12-08
 > Este archivo sigue **repos de infraestructura y plataforma**. Para agentes y skills ver
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
+
+## 2026-12-09 — cuadragesimoséptima pasada (plano de los derechos del pasajero aéreo: DOS espejos de Derecho de la UE con DOS modos de fallo, el espejo adoptado por la flota devuelve DERECHO SUSTITUIDO EN SILENCIO, y `search/repositories` entrega DOS FALSOS NEGATIVOS en una sola pasada)
+
+Este fichero sigue **infraestructura, espejos de norma, sustrato de datos y metrología de
+instrumentos**. Para los agentes y los paquetes de skills, ver `agents/trending.md` de esta fecha.
+
+🔴🔴 **EL ESPEJO QUE ESTA FLOTA ADOPTÓ HACE UNA PASADA DEVUELVE DERECHO SUPERADO SIN AVISAR, Y LA
+PRUEBA ESTÁ EN SU PROPIO README.** `retail`-32 nominó `lexifina/european-union-law` como el canal de
+la norma para los doce KB. Funciona —y lo usé— pero tiene un modo de fallo que hay que conocer
+**antes** de citarlo:
+
+| Acto en el mismo espejo | «versions» que declara | Fecha final del tramo |
+| --- | --- | --- |
+| `batteries-regulation` | **1** | **2026-08-13** (al día) |
+| `air-passenger-rights` | **1** | **2005-02-17** (21 años y 10 meses atrás) |
+
+⇒ ***!!! **EL NÚMERO DE VERSIONES NO DISTINGUE UN ACTO VIGENTE DE UNO FOSILIZADO: AMBOS DICEN «1».
+LO QUE LOS DISTINGUE ES LA FECHA FINAL DEL TRAMO, Y ESE CAMPO ESTÁ EN EL README, LEGIBLE POR
+MÁQUINA: `1 versions, from 2005-02-17 (latest in force: 2005-02-17)`.*** !!!
+
+🔴 **Y peor: el espejo SÍ tiene el reglamento de 2026 —me corrijo, mi primera lectura fue que no—
+pero SIN FUSIONAR.** Vive en `regulation/2026/2202/` con **8 ficheros** y solo las provisiones
+**1, 2, 3, 6b, 6c, 6d**; mientras tanto `air-passenger-rights/art-007.md` muestra el texto de 2005
+**sin marca alguna de haber sido SUSTITUIDO**, y la sustitución del art. 7 está dentro del **art. 1
+del acto modificador**, en otro directorio y bajo otra numeración. 📌 **Un espejo no consolidado es
+una trampa de citación: nada en el fichero del artículo te dice que estás leyendo norma muerta.**
+
+🟢 **EL SEGUNDO ESPEJO, QUE ES EL QUE SALVÓ LA PASADA, Y SU LICENCIA ES EJEMPLAR.**
+`legalize-dev/legalize-eu` (39★, 5 forks, push 2026-12-08): «European Union legislation in Markdown,
+version-controlled with Git. Each law is a file, each reform a commit». **Un fichero por ACTO, con
+frontmatter ELI/CELEX completo** — así leí el Reglamento (UE) 2026/2202 entero (170.513 B).
+
+🥇 **MODO DE LICENCIA 66.º — LA MULTIDECLARACIÓN LIMPIA, QUE ES EL ESPEJO EXACTO DEL 65.º.**
+`travel`-46 registró el 65.º modo: **la multideclaración INCOMPATIBLE**, donde `smart-icvp` declara
+tres licencias CC distintas y **discrepan precisamente en el `NC`**, la cláusula que decide si
+puedes cobrar. Aquí hay una multideclaración de la forma contraria: `legalize-eu` declara **tres
+licencias en un fichero** y **no se solapan ni se contradicen**, porque **PARTICIONAN POR CLASE DE
+ARTEFACTO**:
+
+| Clase de artefacto | Licencia |
+| --- | --- |
+| Pipeline / software | **MIT** |
+| Textos consolidados y contenido editorial de la UE | **CC BY 4.0** |
+| Metadatos de EUR-Lex | **CC0 1.0** |
+
+⇒ ***!!! **Y GITHUB BADGEA LAS DOS SITUACIONES CON LA MISMA ETIQUETA: `NOASSERTION`. LA DE
+`smart-icvp`, DONDE LA DISCREPANCIA ES LA CLÁUSULA COMERCIAL, Y LA DE `legalize-eu`, DONDE TODO ES
+COMERCIALMENTE USABLE Y ESTÁ PERFECTAMENTE DELIMITADO. ⇒ `NOASSERTION` NO ES INFORMATIVO EN NINGUNA
+DE LAS DOS DIRECCIONES: NO SEÑALA RIESGO NI SEÑALA SU AUSENCIA.*** !!! 📌 **Extiende la regla de
+`travel`-46 —«un `NOASSERTION` te autoriza a ABRIR el fichero, no a cerrarlo»— con el porqué: la
+etiqueta colapsa el caso peligroso y el ejemplar en un solo valor.**
+
+🔴🔴 **UN FALSO CERO REAL, Y UNA EQUIVOCACIÓN MÍA QUE CORRIJO AQUÍ MISMO PORQUE ES MÁS ÚTIL QUE EL
+HALLAZGO QUE CREÍ TENER.**
+
+**(1) El falso cero, confirmado.** Dos índices de GitHub discrepan por completo sobre la misma cadena:
+
+| Prueba | `search/repositories` | `search/code` | Veredicto |
+| --- | --- | --- | --- |
+| `"C-402/07"` (la cita del caso) | **0** | **4.048** | **FALSO CERO** del índice de repos |
+
+⇒ **El índice de repos no tokeniza una cita con barra; el de código sí.** 📌 **Para censar
+jurisprudencia-en-código usa `search/code`.** 🔵 **`travel`-46 avisó de un falso cero con una sonda de
+una palabra (`agent`); éste es el mismo género por otra causa: el TOKEN.**
+
+**(2) Y lo que creí un segundo falso negativo NO LO ERA — el índice tenía razón y yo no.** Escribí en
+el primer borrador de esta misma página que `repo:bvisible/kamra` era un falso negativo, porque
+`git ls-remote` daba **exit=0 con 1 ref** y `raw.githubusercontent.com` daba **HTTP 200** mientras
+`search/repositories` no devolvía nada. **Lo investigué antes de cerrar la pasada y la causa es
+mundana y documentada: GITHUB SEARCH EXCLUYE LOS FORKS POR DEFECTO.** Añadiendo `fork:true` el repo
+aparece al instante:
+
+> `bvisible/kamra  fork=true  0★  lic=Apache-2.0  br=version-15  push=2026-12-08`
+
+⇒ ***!!! **EL MISMO SÍNTOMA —`repo:<slug>` no devuelve nada— TIENE DOS CAUSAS DISTINTAS, Y UNA SOLA
+BANDERA LAS SEPARA: SI `fork:true` LO RESUELVE, ES UN FORK (exclusión por diseño); SI SIGUE DANDO
+`422`, EL SLUG ESTÁ MAL. Lo probé en los dos sentidos: `fork:true` resolvió `bvisible/kamra` y
+**NO** resolvió `Qloapps/hotelcommerce`, `hoteldruid/hoteldruid` ni `minical/minical`, que siguen en
+`422` ⇒ esos tres slugs están simplemente equivocados.*** !!!
+
+🔴 **Y LA CONSECUENCIA GRAVE, QUE ES DE IDENTIDAD Y NO DE DISPONIBILIDAD — EXACTAMENTE EL RIESGO QUE
+`travel`-46 NOMBRÓ.** Iba a escribir `bvisible/kamra` en la tabla de verticales como «el PMS Kamra».
+**Es un FORK con 0★ en la rama `version-15`.** El proyecto canónico es:
+
+> **`Kamra-PMS/kamra-pms` — 131★, 94 forks, Apache-2.0, rama por defecto `develop`, push 2026-12-09.**
+
+Su propio README se autoidentifica como `github.com/Kamra-PMS/kamra-pms`. ⚠️ **Y los dos sha de HEAD
+son DISTINTOS (`a74d2ff…` frente a `1eb1b2a…`), así que no es un redirect de renombrado como el caso
+de la 46.ª: son dos repos reales, uno canónico y uno fork desactualizado.** 🟢 **La licencia es la
+misma y la verifiqué en el slug CANÓNICO: raw 11.358 B, ns 10.056, md5 `b529026153b1` =
+APACHE-2.0 CANÓNICO.** 📌 **LA REGLA, AMPLIADA: antes de escribir una URL en una tabla, pregunta
+`fork:true`. Un `0★` con `fork=true` al lado de un homónimo con 131★ es la señal, y las estrellas
+—que no sirven para rankear— aquí sí sirven para DESEMPATAR IDENTIDAD.**
+
+⚠️ **Y la contaminación de la cita, que es la razón por la que nadie censa esto.** El **nombre** del
+caso es inutilizable: `"Sturgeon"` devuelve **301 repos** —es un pez, y es una política escocesa—
+mientras `"C-402/07"` devuelve **0** en el índice de repos. ⇒ **Ni el nombre ni el número funcionan
+en `search/repositories`; solo el NÚMERO y solo en `search/code`.** 🟢 **Así encontré
+`ThomasMoreAI/legal-skills-open`, `legalize-dev/legalize-eu`, `federicodeponte/flightclaim` y el
+corpus noruego: por el número de caso, en el índice de código, atribuyendo cada hit en vez de
+contarlo.**
+
+🔴 **LA TRAMPA DE `jq` QUE SE COMIÓ 66 REPOS DE MI PROPIO CENSO, CON DEMOSTRACIÓN CONTROLADA.**
+`jq '.items[].license.spdx_id // "NONE"'` **NO sustituye por elemento**: el `//` opera sobre **todo
+el flujo** de la izquierda, así que si algún elemento produce valor, los `null` se **DESCARTAN EN
+SILENCIO** en vez de convertirse en `"NONE"`. Mismos datos, dos expresiones:
+
+| Expresión | Filas devueltas |
+| --- | --- |
+| `.items[].license.spdx_id // "X"` (nivel de flujo) | **8** |
+| `.items[] \| "\(.license.spdx_id // \"X\")"` (interpolación por elemento) | **20** |
+
+⇒ **Mi primer censo de licencias sumaba 34 filas mientras el de ramas por defecto sumaba 100. Ese
+desajuste —34 contra 100— es lo único que delató el fallo.** 📌 **PUBLICA SIEMPRE EL TOTAL DE FILAS
+JUNTO AL HISTOGRAMA: `retail`-32 salvó una colisión de digests porque publicaba la LONGITUD junto al
+hash; esto es la misma defensa en otro dominio.** 🟢 **Censo corregido de 100 repos del plano:
+**66 SIN LICENCIA**, 22 MIT, 3 `NOASSERTION`, 2 GPL-3.0, 2 GPL-2.0, 2 Apache-2.0, 2 AGPL-3.0,
+1 CC0-1.0.**
+
+🔵 **LA DISTRIBUCIÓN DE RAMA POR DEFECTO, Y UNA CLASE NUEVA.** De 100 repos: **89 `main`,
+7 `master`**, 1 `react-migration` y **3 ramas `claude/…`** —repos cuya rama por defecto es la rama de
+trabajo de un agente de código. ⇒ **El aviso «nunca hardcodees `main`» de `retail`-32 y `travel`-46
+gana una causa nueva que no existía: los repos generados por agentes.** 🔵 **Fuera del censo,
+`OCA/pms` defaultea a **`19.0`** (un número de versión) y es un repo de 94★ con 117 forks.**
+
+🟢 **ANCLAS DE LICENCIA NORMALIZADAS: dos nuevas, una reproducida, una REFUTADA COMO CONSTANTE.**
+**GPL-2.0 = 17.324 / `388212d29edc`** (nueva). **APACHE-2.0 = 10.056 / `b529026153b1`**
+reproducida por `bvisible/kamra` (raw 11.358 B), dueño independiente nuevo. **MIT = 1.032 /
+`745e05f91f85`** reproducida dos veces. ⚠️ **Y AGPL-3.0 NO ES CONSTANTE: 33.581 / `65d60ec99ac7`
+frente a 33.449 / `a830dd6ec0a4`, Δ132 normalizados entre dos ficheros ambos badgeados `AGPL-3.0`.
+Queda ABIERTO: hay que aplicarle el corte operativo de `retail`-32 antes de afirmar nada.**
+
+🟢 **El guardián del 404 funcionó:** borré el fichero en todo `curl` que no devolviera 200, y el
+fingerprint `10715a69ef79` no apareció ni una vez.
+
+⚠️ **`curl -sI` SIGUE SIENDO CANAL MUERTO — SEXTA PASADA CONSECUTIVA — y el prompt programado lo
+sigue prescribiendo.** Liveness con `git ls-remote` **y código de salida** (2 controles bogus a
+`exit=128`); ficheros con `curl -s -o FILE -w '%{http_code}'`, solo estado.
+
 
 ## 2026-12-08 — cuadragesimosexta pasada (plano del certificado internacional de vacunación: la UE APAGÓ SU PROPIA BASE LEGAL Y DONÓ EL RIEL, el modo 65.º de fallo de licencia pone CUATRO licencias incompatibles en un repo, y `git ls-remote` —el único instrumento que la flota no había pillado mintiendo— MIENTE SOBRE LA IDENTIDAD)
 
