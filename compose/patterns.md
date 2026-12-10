@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -6983,3 +6983,108 @@ art. 6— y aun así el mercado entero aplica la regla, estás ante Derecho judi
 - 🟢 **Volcar el *ground truth* antes de publicar una afirmación sobre un artefacto.** Es lo que
   convirtió un hallazgo falso en una nota de método. **Cuando un detector contradice al artefacto,
   sospecha del detector — cuarta pasada consecutiva de la flota.**
+
+## Receta 155 — `starRating.provenance`: el par que la norma exige y que no existe en ningún repo (2026-12-10, pasada 48)
+
+**Qué resuelve.** Dos deberes de divulgación que caen sobre el mismo dato: el fallo del **College
+van Beroep** neerlandés (no mostrar estrellas autoasignadas sin advertirlo) y los **Lineamientos
+SECTUR** mexicanos (**DOF 27-06-2024**: no exhibir estrellas sin autoevaluación, con la opción
+expresa **«Sin categoría»**). **Censo: 0 repos modelan el par, y los 6 PMS abiertos del vertical no
+tienen el campo.**
+
+**Por qué es barata.** No hay que construir un clasificador. Hay que **propagar una procedencia**
+que el suministrador ya conoce y que la capa agentic descarta.
+
+### Piezas, todas verificadas esta pasada
+
+| # | Papel | Pieza | Licencia **medida en raíz de rama por defecto** |
+| --- | --- | --- | --- |
+| 1 | Sistema de registro | [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) (rama **`develop`**) | ✅ Apache-2.0 (`license.txt`) |
+| 2 | Borde agentic hacia el PMS | [`Mik2503/hospitality-mcp`](https://github.com/Mik2503/hospitality-mcp) | ✅ MIT (`LICENSE`) |
+| 3 | Orquestación multiagente | [`Azure-Samples/azure-ai-travel-agents`](https://github.com/Azure-Samples/azure-ai-travel-agents) (push **2026-12-09**) | ✅ MIT (`LICENSE.md`) |
+| 4 | Motor de criterios/puntos | [`MRJonam91/OpenBureaucracy`](https://github.com/MRJonam91/OpenBureaucracy) | ✅ Apache-2.0 (`LICENSE`) |
+| 5 | Alternativa de PMS *API-first* | [`TelivityAI/haip`](https://github.com/TelivityAI/haip) | ✅ Apache-2.0 (`LICENSE`) |
+| — | ⛔ **NO USAR** | `Qloapps/QloApps` (14.600★) | ⚠️ **OSL-3.0: recíproca y alcanza el uso en red** |
+| — | ⛔ **NO USAR** | `truestars-vn`, `dnsw`, `Travel-Recommend-System`, `huyens-hotels-stays`, `SKANDI-TRAVELS`, `tourism-accommodation-grading-ml` | 🔴 **SIN LICENCIA (6 de 6)** |
+
+### El contrato — cópielo, es el entregable
+
+El tipo que sustituye al `integer`. **Es el artefacto, no el código:**
+
+```yaml
+# starRating: de entero a par (valor, procedencia). Deber EMEA + LATAM.
+StarRating:
+  type: object
+  required: [value, source]          # 'source' OBLIGATORIO: es lo que el fallo exige
+  properties:
+    value:    { type: integer, minimum: 1, maximum: 5, nullable: true }
+    source:
+      type: string
+      enum:
+        - official_award             # otorgada por organismo con criterios objetivos
+        - self_declared              # la puso el alojamiento  -> EXIGE AVISO AL USUARIO
+        - ota_assigned               # la puso el canal
+        - uncategorised              # MX «Sin categoría»: NO puede exhibir estrellas
+        - unknown                     # procedencia perdida -> trátese como self_declared
+    scheme:                          # régimen, porque 5 regímenes NO son comparables
+      type: string
+      enum: [hotelstars_union, mx_sectur_sch, cn_gbt_14308, br_sbclass, in_hracc, private_program]
+    verifiedBy: { type: string, nullable: true }   # organismo o programa
+    verifiedAt: { type: string, format: date, nullable: true }
+    disclosureRequired:              # derivado, no almacenado
+      type: boolean
+      description: >-
+        true si source != official_award. Si true, la UI y la respuesta del agente DEBEN
+        decir que la estrella puede no estar verificada oficialmente.
+```
+
+### Cableado, paso a paso
+
+1. **Añada el tipo al borde, no al modelo.** En `hospitality-mcp`, envuelva la herramienta que
+   devuelve propiedades para que **nunca** emita `starRating` como entero desnudo. Si la fuente no
+   trae procedencia ⇒ `source: unknown`, **que deriva `disclosureRequired: true`**. 📌 **El valor
+   por defecto tiene que ser el que obliga a avisar, no el que exime.**
+2. **Persista en el PMS.** En `kamra-pms` (rama `develop`), la categoría oficial es un atributo de
+   la propiedad, no de la tarifa ni de la habitación: **sobrevive a los cambios de inventario**.
+3. **Imponga la divulgación en la orquestación.** En `azure-ai-travel-agents`, el agente que
+   redacta la recomendación recibe `disclosureRequired` y **no puede** omitir la advertencia. ⚠️ **Y
+   en EMEA se acumula con el deber del Reglamento de IA de la UE (exigible desde agosto de 2026) de
+   decir que quien habla es una máquina: son DOS avisos en el mismo turno de diálogo, no uno.**
+4. **Cargue el catálogo de criterios como DATO, no como código.** `OpenBureaucracy` es un motor de
+   listas de verificación genérico (Apache-2.0): aliméntelo con el catálogo del régimen y los
+   umbrales. Para HSU: **95 / 180 / 270 / 410 / 610**, máximo **988**, obligatorios **49 / 52 / 74 /
+   91 / 113**. ⚠️ **[SECUNDARIO: el PDF oficial no abrió en esta sesión — `G48-1`. Verifique contra
+   `hotelstars.eu` antes de facturar un número de criterio.]**
+5. **Nunca compare entre regímenes.** `scheme` existe para **prohibir** la comparación: un 4★ HSU y
+   un 4★ SECTUR no miden lo mismo. 📌 **Un agente que ordene hoteles por estrellas a través de
+   regímenes está fabricando un ranking que ninguna norma respalda.**
+
+### ⚠️ Dónde se rompe, medido
+
+- 🔴 **El clasificador NO debe predecir.** `tourism-accommodation-grading-ml` estima la categoría con
+  Extra Trees + SHAP. **La categoría es el resultado de un procedimiento administrativo con umbrales
+  fijos: predecirla es fabricarla.** Es el mismo error que `travel`-6 nombró en emisiones — **el
+  único plano donde el agente debe negarse a estimar** — y aquí vale igual: **si no hay constancia,
+  la respuesta es `unknown`, no una estimación.**
+- 🔴 **No copie `truestars-vn` aunque resuelva el problema.** Sin licencia ⇒ sin concesión. **Mire
+  el artefacto, escriba el suyo.**
+- ⚠️ **No tome la licencia de un `LICENSE` anidado** (modo 68.º): `dnsw` «tiene» Apache-2.0 en
+  `./.claude/skills/flowchart/LICENSE`, que es de una *skill* vendorizada. **El repo no tiene licencia.**
+- ⚠️ **Resuelva la rama por defecto antes de verificar** (`git ls-remote --symref … HEAD`) **y
+  compare el nombre del fichero sin distinguir mayúsculas** (modos 66.º y 67.º): `kamra-pms` es
+  `develop` + `license.txt` y los dos sondeos ingenuos lo declaran sin licencia.
+
+### Instrumento de verificación de esta receta (reutilizable)
+
+```bash
+# licencia = fichero de la RAIZ de la rama POR DEFECTO, case-insensitive.
+# Ni adivinar rutas (falsos negativos 66/67) ni barrer el arbol (falso positivo 68).
+d=$(mktemp -d); git clone -q --depth 1 "https://github.com/$1" "$d" || exit 1
+echo "rama: $(cd "$d" && git rev-parse --abbrev-ref HEAD)"
+find "$d" -maxdepth 1 -type f \( -iname 'licen[cs]e*' -o -iname 'copying*' \) \
+  -exec sh -c 'echo "raiz: $1"; head -3 "$1"' _ {} \;
+rm -rf "$d"
+```
+
+📌 **Validado con 4 controles que dieron licencia correcta (`kamra-pms` Apache-2.0, `haip`
+Apache-2.0, `hospitality-mcp` MIT, `open-hotel-pms` MIT) y 6 que dieron ausencia correcta.**

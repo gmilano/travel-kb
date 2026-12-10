@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -4198,3 +4198,46 @@ entrecomillado**. Imposible meter 50 aeropuertos ahí. **Estaba apuntando al fic
 diferencia de dos, no un invento.** 📌 **Cuarta pasada consecutiva de la misma ley: CUANDO UN
 DETECTOR CONTRADICE AL ARTEFACTO, SOSPECHA DEL DETECTOR — y aquí el detector era mío y apuntaba a
 otro fichero. Volcar el *ground truth* antes de publicar la afirmación es lo que lo evitó.**
+
+## Clasificación hotelera — el sustrato que sí existe, y el catálogo que nadie cargó (2026-12-10, pasada 48)
+
+> Licencia **medida por clonado en la raíz de la rama por defecto** (ver modos 66.º–68.º en
+> `repos/trending.md`). Existencia por `git ls-remote`. Estrellas y `pushed_at` por
+> `search/repositories?q=repo:…`, porque `gh api repos/{o}/{r}` está fuera de alcance en esta sesión.
+
+**La capa fundacional de este plano no es AI ni es clasificación: es el PMS.** La estrella se gana
+con atributos de la propiedad (superficie de habitación, horario de recepción, servicio de
+desayuno), y esos atributos viven en el PMS. Un clasificador que no lee el PMS no tiene de dónde
+sacar los datos.
+
+| Repo | ★ | Forks | Licencia **leída en raíz** | Rama | `pushed_at` | Papel en el plano |
+| --- | --- | --- | --- | --- | --- | --- |
+| [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | **14.600** | 850 | ⚠️ **OSL-3.0** (`LICENSE.md`) | `master` | **2026-12-10** | PMS + motor de reservas más adoptado. **Licencia que bloquea producto cerrado** |
+| [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | 132 | 95 | ✅ **Apache-2.0** (`license.txt`) | **`develop`** | 2026-12-09 | PMS permisivo vivo **con capa MCP**. El mejor punto de partida del vertical |
+| [`TelivityAI/haip`](https://github.com/TelivityAI/haip) | 65 | 46 | ✅ Apache-2.0 (`LICENSE`) | `main` | 2026-11-30 | PMS *API-first* TypeScript: reservas, folios, facturación, *night audit* |
+| [`peeraseepat-cell/open-hotel-pms`](https://github.com/peeraseepat-cell/open-hotel-pms) | 7 | 4 | ✅ MIT (`LICENSE`) | `main` | 2026-10-09 | PMS «operations-first» para hotel independiente |
+| [`sensepraxis/fangmanle-ai-native-pms`](https://github.com/sensepraxis/fangmanle-ai-native-pms) | 4 | 1 | ✅ Apache-2.0 (`LICENSE`) | `main` | 2026-10-07 | PMS *AI-native* autoalojado, núcleo abierto |
+| [`Mik2503/hospitality-mcp`](https://github.com/Mik2503/hospitality-mcp) | 2 | 0 | ✅ MIT (`LICENSE`) | `main` | 2026-11-13 | **MCP de hospitalidad**: el borde donde un agente lee el PMS |
+| [`MartDevelopers-Inc/KEA-Hotel-ERP`](https://github.com/MartDevelopers-Inc/KEA-Hotel-ERP) | 15 | 12 | ✅ MIT (`LICENSE`) | `master` | **2021-02-05** | ⚠️ **ERP hotelero MIT pero SIN PUSH EN 5 AÑOS.** No partir de aquí |
+| [`roomnexa-official/awesome-hotel-technology`](https://github.com/roomnexa-official/awesome-hotel-technology) | 1 | 1 | ✅ MIT (`LICENSE`) | `main` | 2026-10-08 | Índice curado de tecnología hotelera. Útil como mapa, no como código |
+| [`MRJonam91/OpenBureaucracy`](https://github.com/MRJonam91/OpenBureaucracy) | 2 | 0 | ✅ Apache-2.0 (`LICENSE`) | `main` | 2026-11-07 | **Motor de listas de verificación** genérico: el esqueleto del clasificador |
+
+⇒ 🥇 **Seis permisivos vivos contra un OSL-3.0 de 14.600★.** La asimetría del vertical se repite:
+**el líder en adopción es el que no se puede incorporar a un producto cerrado.** Para Globant el
+par aprovechable es **`kamra-pms` (Apache-2.0, rama `develop`) + `hospitality-mcp` (MIT)**.
+
+⚠️ **Lo que NO está en esta tabla y por qué:**
+
+| Candidato | Motivo de exclusión |
+| --- | --- |
+| `minical/minical` | 🔴 **404.** `git ls-remote` MISSING en tres grafías. Lo listaba una fuente secundaria |
+| `yealexchen/flyai` | 🔴 **`"private": true` y sin fichero de licencia.** Una fuente lo daba por MIT |
+| `Experience-Team/dnsw` | 🔴 **Sin licencia en raíz.** Su único `LICENSE` es de una *skill* vendorizada (modo 68.º) |
+| `hoteldruid`, `Kamra` fork `bvisible/kamra` | AGPL-3.0 / fork no canónico (ya resuelto en `travel`-47, `G47-15`) |
+
+**El hueco fundacional del plano, nombrado:** no existe **ningún** repo que contenga el catálogo de
+criterios de clasificación como **dato estructurado**. Ni Hotelstars Union (17 países), ni
+GB/T 14308 (China), ni los Lineamientos SECTOR/SECTUR de México, ni SBClass (Brasil), ni HRACC
+(India). ⇒ 📌 **El dato fundacional de este plano no está en GitHub en ningún idioma. Es la
+oportunidad más barata y más limpia que ha identificado este KB: una aritmética pública, cerrada y
+sin implementar.**

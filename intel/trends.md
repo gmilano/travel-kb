@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -6517,3 +6517,85 @@ abrí ni un texto de la DGCA, la CAAC o el MLIT.**
   pidió que alguien **atribuyera** los 13 hits de GitHub antes de renominarlo; la 46.ª no lo hizo y
   **yo tampoco**. La 40.ª ya propuso retirarlo. **Retirado: no volver a nominarlo sin una atribución
   de esos 13 hits hecha y escrita.**
+
+## 342. La estrella deja de ser un número y pasa a ser un par `(valor, procedencia)` — 2026-12-10, pasada 48
+
+**Evidencia.** El **College van Beroep** neerlandés resolvió en 2026 que mostrar estrellas
+**autoasignadas** sin advertirlo **induce a engaño**, porque *el consumidor medio espera que la
+estrella la otorgue un organismo independiente con criterios objetivos*. Remedio: **divulgación
+obligatoria** de que la estrella puede no estar verificada. Obligado: **Booking.com**, que además
+tiene **>70 % de cuota OTA** en Europa y designación de *gatekeeper*. ⚠️ **Fecha en disputa entre
+secundarias; decisión primaria no leída (`G48-3`).**
+
+**Por qué es una tendencia y no una anécdota jurisdiccional.** México ya exigía lo mismo por otra
+vía y **dos años antes**: los Lineamientos del Sistema de Clasificación Hotelera (**DOF
+27-06-2024**) **prohíben exhibir estrellas** sin haber completado la autoevaluación obligatoria, y
+ofrecen la categoría **«Sin categoría»** como alternativa expresa. ⇒ **Dos continentes, dos
+fundamentos jurídicos distintos —publicidad engañosa en EMEA, norma sectorial de turismo en
+LATAM— y la misma obligación operativa: que la estrella diga de dónde viene.**
+
+**Fortaleza de la evidencia: ALTA en la obligación, BAJA en las fechas.** Cuatro secundarias
+concuerdan en fundamento y remedio del fallo; discrepan en la fecha. El instrumento mexicano tiene
+cita de DOF y habilitación reglamentaria (art. 85 del Reglamento de la LGT), **pero no fue leído en
+primario**.
+
+**Lo que esto le exige a un agente, y nadie lo implementa.** `starRating` pasa de `integer` a
+`{ value, source, verifiedBy, verifiedAt }`. Censo: **0 repos** modelan ese par. Los 6 PMS abiertos
+del vertical: **6 veces «no tiene campo de categoría oficial»**.
+
+---
+
+## 343. El plano cuya aritmética es pública, cerrada y aun así no tiene implementación abierta — 2026-12-10, pasada 48
+
+**Evidencia.** Catálogo **Hotelstars Union 2025–2030** (17 países): umbrales **95 / 180 / 270 / 410
+/ 610** puntos, **máximo 988**, criterios obligatorios **49 / 52 / 74 / 91 / 113**. México: **50
+variables en 5 ejes**. China: **GB/T 14308**. Todas publicadas. Y: `"Hotelstars Union"` → **0
+repos**, `"GB/T 14308"` → **0**, `"clasificacion hotelera"` → **0**, `HRACC hotel` → **0**,
+`SBClass hotel` → **0**, `"criteria catalogue" hotel` → **0**. **Once denominaciones, once ceros.**
+
+**Es la tercera vez que este KB encuentra esta forma exacta.** `travel`-25 la encontró en EU261
+(aritmética pequeña, cerrada, pública, sin implementación permisiva) y `travel`-17 en la
+liquidación interlineal. ⇒ 📌 **Regularidad del vertical, ya con tres instancias: cuando la norma
+publica una ARITMÉTICA, el open source no la implementa; cuando publica un FORMATO o un DOCUMENTO,
+sí. El código abierto del viaje sabe parsear y no sabe calcular deberes.**
+⚠️ **Fortaleza: MEDIA.** Los umbrales son secundarios concordantes; el PDF oficial **no abrió**
+(`G48-1`), y el nº de criterios está en contradicción (**239 vs 247**).
+
+---
+
+## 344. Dos homónimos en un solo plano: «classification» es estadística y «star rating» es videojuego — 2026-12-10, pasada 48
+
+**Evidencia medida.** `hotel classification` sin entrecomillar **1.055** repos / entrecomillada
+**39** ⇒ **ratio 27,1, el peor registrado por este KB** (`travel`-46 fijó 1,00 como señal limpia).
+**Enumeré los 39: 39 de 39 son machine learning** — MobileNetV2 y AlexNet/GoogLeNet sobre fotos,
+la cohorte `INN-Hotels` de predicción de cancelación (≥9 repos del mismo ejercicio), sentimiento de
+reseñas. **Cero regulatorios.** Y en `search/code`, `starRating*` (**33 + 27 + 12 + 12** hits) es
+mayoritariamente **`osu!`**, donde «star rating» significa **dificultad de un *beatmap***
+(`Rhythm-Mania`, `WuxinBot`, `Ez2Lazer`, `mosu`). `hotelstars` → **6 hits, 5 de ellos sitios web de
+hotel de estudiante** y ninguno relacionado con la Hotelstars Union.
+
+⇒ 📌 **Lección de instrumento, acumulable con la trampa de acrónimo de `travel`-25 (tres
+reguladores llamados ANAC): en este vertical hay que desambiguar en DOS direcciones — contra el
+sentido estadístico del término y contra el nombre propio de otro dominio. Un censo de este plano
+hecho sin entrecomillar y sin enumerar publica una cohorte de ML y de videojuegos de ritmo como
+oferta de travel.**
+
+---
+
+## 345. La oferta está donde la obligación no está — 2026-12-10, pasada 48
+
+**Evidencia.** De los 6 artefactos del censo mundial del plano, **4 son APAC** (3 Vietnam, 1
+Australia), **1 EMEA** (nórdico, 1★) y **0 LATAM**, **0 Norteamérica**. Y la obligación de
+procedencia recién dictada es **EMEA**; la obligación de clasificación más estricta del mundo es
+**LATAM (México)**. ⇒ ***!!! **LA REGIÓN CON MÁS CÓDIGO ES LA QUE MENOS DEBER TIENE, Y LAS DOS
+REGIONES CON DEBER EXIGIBLE APORTAN UN REPO DE 1★ ENTRE AMBAS.*** !!!
+
+**Y el remate: 6 de 6 sin licencia.** `truestars-vn` —un *watchdog* para **detectar estrellas
+falsas en Agoda y Booking.com**, es decir **exactamente el auditor de procedencia que el fallo
+neerlandés vuelve necesario**— existe, está vivo (push 2026-11-16) y **no tiene licencia**.
+📌 **No es un plano copyleft: es un plano sin concesión. La distinción importa porque copyleft se
+puede cumplir y la ausencia de licencia no se puede negociar con el código, solo con el autor.**
+
+**Fortaleza: ALTA.** Licencias medidas por clonado en la raíz de la rama por defecto, con **4
+controles que dieron licencia correcta** y tres modos de fallo del instrumento identificados y
+corregidos en la misma pasada (modos 66.º–68.º).

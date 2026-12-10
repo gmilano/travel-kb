@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -2421,3 +2421,32 @@ salida y el destino final** (art. 7(5)). El padrón:
   Segundo por estrellas y es la respuesta correcta.
 
 📌 **ORDENA EL DATO MAESTRO POR LICENCIA PRIMERO. Las estrellas eligen el AGPL.**
+
+## Clasificación hotelera — plataformas donde enchufar el clasificador (2026-12-10, pasada 48)
+
+> Licencia medida por clonado en la **raíz de la rama por defecto**. Las tres columnas de
+> verificación (existencia, metadatos, licencia) salen de instrumentos distintos; ver
+> `repos/trending.md` de hoy para por qué.
+
+**El modelo de este plano:** la clasificación no es un producto, es una **capa de cumplimiento
+sobre un PMS que ya opera**. Ninguna de estas plataformas tiene un campo de categoría oficial ni de
+procedencia de la estrella — **y ese es el espacio del encargo**.
+
+| Plataforma | Qué opera hoy | ★ | Licencia **medida** | Customizable con capa agentic | ¿Tiene campo de categoría oficial? |
+| --- | --- | --- | --- | --- | --- |
+| [`QloApps`](https://github.com/Qloapps/QloApps) | PMS + motor de reservas + *channel manager* | **14.600** | ⚠️ OSL-3.0 | Sí (PrestaShop *modules*) | 🔴 **No** |
+| [`Kamra PMS`](https://github.com/Kamra-PMS/kamra-pms) | PMS completo, sin coste por habitación, **con MCP propio** | 132 | ✅ Apache-2.0 | **Sí, por MCP — el mejor encaje** | 🔴 **No** |
+| [`HAIP`](https://github.com/TelivityAI/haip) | PMS *API-first*: reservas, folios, facturación, *night audit*, gobernanta, tarifas | 65 | ✅ Apache-2.0 | Sí (API REST) | 🔴 **No** |
+| [`open-hotel-pms`](https://github.com/peeraseepat-cell/open-hotel-pms) | PMS de operación para hotel independiente | 7 | ✅ MIT | Sí | 🔴 **No** |
+| [`fangmanle-ai-native-pms`](https://github.com/sensepraxis/fangmanle-ai-native-pms) | PMS autoalojado de núcleo abierto, diseño *AI-native* | 4 | ✅ Apache-2.0 | Sí, por diseño | 🔴 **No** |
+| [`hospitality-mcp`](https://github.com/Mik2503/hospitality-mcp) | Servidor MCP que deja a un asistente hablar con el PMS | 2 | ✅ MIT | **Es la capa** | 🔴 **No** |
+
+⇒ ***!!! **SEIS PLATAFORMAS, SEIS VECES «NO». NINGÚN PMS ABIERTO DEL VERTICAL MODELA LA CATEGORÍA
+OFICIAL DEL ESTABLECIMIENTO, QUE EN MÉXICO ES OBLIGATORIA Y EN ESPAÑA ES CONDICIÓN DE APERTURA. El
+dato que el regulador exige no tiene columna en el sistema que lo tendría que llevar.*** !!!
+
+📌 **Recomendación de partida para un encargo de este plano:** `kamra-pms` (Apache-2.0, rama
+`develop`) como sistema de registro + `hospitality-mcp` (MIT) como borde agentic + el catálogo de
+criterios como dato propio. **Evitar `QloApps` pese a sus 14.600★ si el entregable es cerrado:
+OSL-3.0 es una licencia recíproca y alcanza el uso en red.** Evitar `KEA-Hotel-ERP` (MIT pero sin
+push desde **2021-02-05**).

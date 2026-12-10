@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -11,6 +11,72 @@ updated: 2026-12-09
 > para registrar.
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
+
+## 2026-12-10 — cuadragesimoctava pasada (plano de la CLASIFICACIÓN HOTELERA OFICIAL: las once denominaciones del regulador dan CERO repos, «hotel classification» da 1.055 y **39 de 39 son machine learning**, y los 6 artefactos reales del plano están **6 de 6 sin licencia** — mientras la obligación de PROCEDENCIA ya es firme en EMEA)
+
+Este fichero sigue **agentes y skills**. Para el sustrato PMS, los modos de fallo de licencia y la
+metrología de instrumentos, ver `repos/trending.md` de esta misma fecha.
+
+🥇🥇🥇 **EL PLANO MÁS VACÍO QUE HA MEDIDO ESTE KB EN 48 PASADAS, Y ES UN PLANO CON OBLIGACIÓN
+LEGAL VIGENTE.** `"Hotelstars Union"` → **0**. `"GB/T 14308"` → **0**. `"clasificacion hotelera"`
+→ **0**. `HRACC hotel` → **0**. `SBClass hotel` → **0**. `"accommodation classification"` → **0**.
+`"criteria catalogue" hotel` → **0**. **Once denominaciones regulatorias, once ceros.** Y el único
+término que devuelve volumen —`hotel classification`, 1.055 repos— está capturado por el sentido
+**estadístico** de «classification»: enumeré los 39 entrecomillados y **39 de 39 son ML** (MobileNetV2
+sobre fotos de hotel, la cohorte `INN-Hotels` de predicción de cancelación, análisis de sentimiento).
+📌 **Ratio de contaminación 27,1 — el peor que ha registrado este KB. `travel`-46 estableció que 1,00
+es señal limpia.**
+
+🥇 **LA OBLIGACIÓN YA LLEGÓ Y NO HAY NI UN REPO QUE LA IMPLEMENTE.** El **College van Beroep**
+—instancia de apelación de la Reclame Code Commissie neerlandesa— resolvió en 2026, a instancia de
+las asociaciones hoteleras **de Países Bajos y Alemania**, que Booking.com **induce a engaño** al
+mostrar estrellas **autoasignadas** sin decir que no fueron verificadas oficialmente. El
+razonamiento es el que importa: *el consumidor medio espera que la estrella sea una clasificación
+otorgada por un organismo independiente con criterios objetivos*, y una página de ayuda **no
+disipa** esa expectativa. ⇒ **La estrella deja de ser un número y pasa a ser un número CON
+PROCEDENCIA.** [fuentes secundarias concordantes; **fecha exacta en disputa** entre ellas — ver
+`intel/trends.md`]
+
+🧪 **Y el campo de procedencia ya existe en el código del vertical — pero no donde hace falta.**
+`search/code`: `star_rating_source` **33**, `starRatingSource` **27**, `officialStarRating` **12**,
+`isOfficialRating` **12**. ⚠️ **Antes de celebrarlo: la mayoría son `osu!`**, donde «star rating»
+es la **dificultad de un *beatmap*** (`Rhythm-Mania` 9 ficheros, `WuxinBot` 7, `Ez2Lazer`, `mosu`).
+📌 **Segundo homónimo del plano, y es el que convierte una búsqueda de código en una cohorte de
+videojuegos de ritmo.**
+
+| Artefacto | Región | ★ | Licencia **medida por clonado** |
+| --- | --- | --- | --- |
+| `kylechoidev/truestars-vn` | APAC (VN) | 0 | 🔴 SIN LICENCIA |
+| `NguyenNhat4/Travel-Recommend-System` | APAC (VN) | 0 | 🔴 SIN LICENCIA |
+| `Experience-Team/dnsw` | APAC (AU) | 0 | 🔴 SIN LICENCIA EN RAÍZ |
+| `anhthuanhp/huyens-hotels-stays` | APAC (VN) | 0 | 🔴 SIN LICENCIA |
+| `skanditravels/SKANDI-TRAVELS` | EMEA | 1 | 🔴 SIN LICENCIA |
+| `GHBhaumika/tourism-accommodation-grading-ml` | APAC (IN) | 0 | 🔴 SIN LICENCIA |
+
+⇒ ***!!! **SEIS DE SEIS SIN LICENCIA. Y CUATRO DE SEIS SON APAC, mientras la obligación de
+procedencia recién dictada es de EMEA, que aporta UN repo de 1★. LA OFERTA ESTÁ DONDE LA
+OBLIGACIÓN NO ESTÁ.*** !!!
+
+⚠️ **CASI-ERROR PROPIO, CORREGIDO ANTES DE PUBLICAR.** Iba a escribir que
+`Travel-Recommend-System` «modela la procedencia de la estrella». Leí el `search.yaml` en vez del
+nombre del campo: los valores de `starRatingSource` son **`param | query`** — **de dónde vino el
+FILTRO, no de dónde vino la ESTRELLA**. ⇒ **El censo de repos que modelan procedencia legal es
+CERO, no uno.** 🥇 **Pero el mismo texto trae el premio:** su verbo es **`KHAI` = declarar**
+(«unit **khai** sao» / «unit **không khai** sao»). **El esquema ya sabe que la estrella es una
+autodeclaración del alojamiento y no tiene un solo campo donde guardar ese hecho.**
+
+🥇 **EL ARTEFACTO MÁS VALIOSO DEL PLANO ES UNA ARITMÉTICA PUBLICADA QUE NADIE HA CODIFICADO.** El
+catálogo Hotelstars Union **2025–2030** es cerrado y numérico: umbrales **95 / 180 / 270 / 410 /
+610** puntos para 1★…5★, **máximo 988**, y criterios obligatorios **49 / 52 / 74 / 91 / 113** por
+nivel. 📌 **Es la misma forma que `travel`-25 encontró en EU261: aritmética pequeña, cerrada,
+pública y sin una sola implementación abierta.** ⚠️ **Marcado [fuente secundaria]:**
+`hotelstars.eu` y los espejos `horesta.dk` / `ehrl.ee` / `wko.at` **no resuelven DNS** desde esta
+sesión — el PDF oficial **no fue leído**. Dos secundarias discrepan en el número de criterios
+(**239 vs 247**). **No publico el catálogo criterio por criterio sin abrir el PDF.**
+
+⇒ 📌 **La receta está en `compose/patterns.md` de hoy: el campo `starRating.provenance` como
+contrato, sobre `Mik2503/hospitality-mcp` (MIT) y `Azure-Samples/azure-ai-travel-agents` (MIT,
+pusheado ayer). Es barato y no existe en ningún sitio.**
 
 ## 2026-12-09 — cuadragesimoséptima pasada (plano de los DERECHOS DEL PASAJERO AÉREO COMO CÓDIGO: el artículo 6 del Reglamento 261/2004 NO concede compensación y la regla que implementa todo el plano es JURISPRUDENCIA, pero los 4 repos con licencia ya lo saben —4 de 4 citan *Sturgeon*—, así que el hueco está en el corpus jurídico y no en el código)
 

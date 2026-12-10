@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -4140,3 +4140,120 @@ El Reglamento (UE) 2026/2202 crea obligaciones **de software con plazo**, medida
 disparador del cobro continúa siendo un acto del pasajero, al contrario que el reembolso
 automático estadounidense (ver `intel/market.md`). **Un agente que solo calcula importes resuelve
 la parte fácil; la obligación con plazo es NOTIFICAR en 96 horas con instrucciones.**
+
+## Clasificación hotelera oficial — la estrella como unidad regulada (2026-12-10, cuadragesimoctava pasada)
+
+> **Plano nuevo: nunca medido en las 47 pasadas anteriores.** Verificación: existencia por
+> `git ls-remote`, estrellas / `pushed_at` por `search/repositories?q=repo:…`, y **licencia por
+> `git clone --depth 1` leyendo el fichero de la RAÍZ de la rama POR DEFECTO** — no por sondeo de
+> rutas, que esta pasada demostró que falla en tres direcciones distintas (modos 66.º a 68.º).
+
+**El censo del plano, con control de contaminación.** `search/repositories`, 2026-12-10:
+
+| Consulta | Sin entrecomillar | Entrecomillada | Ratio | Veredicto |
+| --- | --- | --- | --- | --- |
+| `hotel classification` | **1.055** | **39** | **27,1** | 🔴 **TÉRMINO SUCIO** |
+| `hotel star rating` | 84 | 9 | 9,3 | 🔴 sucio |
+| `hotelstars` | 6 | — | — | 🔴 **homónimo puro** |
+| `"Hotelstars Union"` | — | **0** | — | ⬛ cero |
+| `"GB/T 14308"` | — | **0** | — | ⬛ cero |
+| `"accommodation classification"` | — | **0** | — | ⬛ cero |
+| `"clasificacion hotelera"` | — | **0** | — | ⬛ cero |
+| `"criteria catalogue" hotel` | — | **0** | — | ⬛ cero |
+| `"fake star rating"` | — | **0** | — | ⬛ cero |
+| `HRACC hotel` / `SBClass hotel` | — | **0 / 0** | — | ⬛ cero |
+| `AAA Diamond hotel rating` | — | **0** | — | ⬛ cero |
+| `"hotel grading"` | — | 4 | — | 🟡 mínimo |
+| `"tourism accommodation grading"` | — | 1 | — | 🟡 mínimo |
+
+⇒ 🥇🥇🥇 **LAS ONCE DENOMINACIONES REGULATORIAS DEL PLANO DEVUELVEN CERO. Y el término que sí
+devuelve 1.055 repos no habla de este plano en absoluto.** Enumeré **los 39** hits de
+`"hotel classification"` uno por uno: **39 de 39 son *machine learning*** — clasificación de
+imágenes (`stephenadhi/hotel-classification`: MobileNetV2; `tzhao458/Hotel_classification`:
+AlexNet/GoogLeNet), predicción de cancelación (la cohorte `INN-Hotels`, ≥9 repos del mismo
+ejercicio de curso) y análisis de sentimiento de reseñas. **CERO implementan la clasificación
+por estrellas del regulador.** La palabra «classification» del vertical está capturada por el
+sentido estadístico, no por el administrativo.
+
+⚠️ **Y `hotelstars` es el homónimo más limpio que ha medido este KB.** Los 6 hits son **5 sitios
+web de hotel de estudiante** —tres con la descripción literal «Site web d'un hotel»— y **1 repo de
+middleware Java sin relación alguna**. **Ninguno** tiene que ver con la Hotelstars Union, que es
+el organismo que publica el catálogo de criterios de 17 países europeos. 📌 **El nombre propio del
+régimen más grande del plano es, en GitHub, un nombre de proyecto de clase.**
+
+### El plano a nivel de CÓDIGO — donde sí hay algo, y donde está el segundo homónimo
+
+`search/repositories` dice cero; `search/code` no. El campo existe:
+
+| Identificador | Hits en `search/code` | Qué son realmente |
+| --- | --- | --- |
+| `star_rating_source` | **33** | **mayoría `osu!`** (dificultad de *beatmap*) |
+| `starRatingSource` | **27** | **mayoría `osu!`** |
+| `officialStarRating` | **12** | mixto |
+| `isOfficialRating` | **12** | mixto |
+
+⇒ 🔴 **SEGUNDO HOMÓNIMO, Y ES PEOR QUE EL PRIMERO: en `osu!` «star rating» es la DIFICULTAD de un
+*beatmap*.** `yumo-ymspace/Rhythm-Mania` (9 ficheros), `GH-Wuxin/WuxinBot` (7), `SK-la/Ez2Lazer`,
+`Thearthman/mosu` — videojuegos de ritmo, todos. 📌 **Una búsqueda de código por `starRating*` en
+este vertical devuelve mayoritariamente videojuegos. Quien la use sin desambiguar publicará una
+cohorte de `osu!` como oferta de *travel*.**
+
+### Los 6 artefactos reales del plano — **y la licencia los invalida a todos**
+
+Tras descontar los dos homónimos quedan seis. Licencia medida por clonado, raíz de la rama por
+defecto:
+
+| Artefacto | Región | ★ | Rama | Licencia **medida** | Qué hace |
+| --- | --- | --- | --- | --- | --- |
+| [`kylechoidev/truestars-vn`](https://github.com/kylechoidev/truestars-vn) | APAC (VN) | 0 | `master` | 🔴 **SIN LICENCIA** | *Watchdog* y motor de auditoría para **detectar estrellas falsas** en Agoda y Booking.com |
+| [`NguyenNhat4/Travel-Recommend-System`](https://github.com/NguyenNhat4/Travel-Recommend-System) | APAC (VN) | 0 | `main` | 🔴 **SIN LICENCIA** | Único con `starRatingSource` en un **contrato OpenAPI** (`src/shared/contracts/schemas/search.yaml`) |
+| [`Experience-Team/dnsw`](https://github.com/Experience-Team/dnsw) | APAC (AU) | 0 | `main` | 🔴 **SIN LICENCIA EN RAÍZ** | `starRatingSource` en `contract/types/product.ts` |
+| [`anhthuanhp/huyens-hotels-stays`](https://github.com/anhthuanhp/huyens-hotels-stays) | APAC (VN) | 0 | `master` | 🔴 **SIN LICENCIA** | Campo `officialStarRating` instalado por `install-hotel-fields.cjs` |
+| [`skanditravels/SKANDI-TRAVELS`](https://github.com/skanditravels/SKANDI-TRAVELS) | EMEA (nórdico) | 1 | `main` | 🔴 **SIN LICENCIA** | `officialStarRating` + `inventoryFieldVerification.js` |
+| [`GHBhaumika/tourism-accommodation-grading-ml`](https://github.com/GHBhaumika/tourism-accommodation-grading-ml) | APAC (IN) | 0 | `main` | 🔴 **SIN LICENCIA** | **Predice** la categoría con Extra Trees + SHAP |
+
+⇒ ***!!! **SEIS ARTEFACTOS, SEIS VECES CERO ESTRELLAS, Y SEIS VECES SIN LICENCIA. NO ES QUE LA
+OFERTA DE ESTE PLANO SEA COPYLEFT: ES QUE NO EXISTE COMO OFERTA. Globant no puede partir de
+ninguno de los seis, y los seis son el censo COMPLETO.*** !!!
+⇒ 📌 **Y cuatro de los seis son APAC.** El único régimen con obligación de **procedencia** recién
+dictada es EMEA (fallo neerlandés, abajo) y EMEA aporta **un** repo de 1★. **La oferta está donde
+la obligación no está.**
+
+### ⚠️ Casi-error propio, corregido antes de publicar: `starRatingSource` NO es procedencia
+
+Leí el `search.yaml` de `Travel-Recommend-System` (línea 191) en vez de fiarme del nombre del
+campo. Dice, en vietnamita:
+
+> `Từ 1.15.0: starRatingMin + starRatingSource (param | query) — unit KHAI sao thấp hơn bị loại,`
+> `unit không khai sao được giữ và xếp sau các unit thoả.`
+
+Los valores de `starRatingSource` son **`param | query`**: es **de dónde vino el FILTRO**, no de
+dónde vino la ESTRELLA. 🔴 **Estuve a punto de publicar el único repo del censo que «modela
+procedencia», y no modela procedencia.** ⇒ **El censo correcto de repos que modelan la procedencia
+legal de la estrella es CERO, no uno.**
+⇒ 🥇 **Pero el mismo texto contiene el hallazgo:** el verbo es **`KHAI` = *declarar*** («unit
+**khai** sao» = la unidad **declara** estrellas; «unit **không khai** sao» = la que **no declara**).
+📌 **El esquema ya trata la estrella como AUTODECLARACIÓN del alojamiento — y no tiene ni un campo
+para registrar ese hecho. Sabe que es una declaración y no lo guarda.** Eso es exactamente lo que
+el fallo neerlandés de 2026 convierte en obligación.
+
+### Lo que sí es aprovechable, verificado esta pasada
+
+Ninguno resuelve el plano; los tres son permisivos y reales, y son el sustrato sobre el que habría
+que montarlo:
+
+| Repo | ★ | Forks | Licencia **leída** | `pushed_at` | Papel |
+| --- | --- | --- | --- | --- | --- |
+| [`nirbar1985/ai-travel-agent`](https://github.com/nirbar1985/ai-travel-agent) | **813** | 167 | MIT (`LICENSE`) | 2025-08-21 | Agente de viaje LangGraph; el más estrellado permisivo del vertical |
+| [`Azure-Samples/azure-ai-travel-agents`](https://github.com/Azure-Samples/azure-ai-travel-agents) | **485** | 187 | MIT (`LICENSE.md`) | **2026-12-09** | Multiagente de referencia, **vivo**; el andamio de orquestación |
+| [`Mik2503/hospitality-mcp`](https://github.com/Mik2503/hospitality-mcp) | 2 | 0 | MIT (`LICENSE`) | 2026-11-13 | **MCP de hospitalidad**: el punto exacto donde enchufar un campo de procedencia |
+
+### ⚠️ Dos fuentes secundarias FALSADAS esta pasada — no las propague
+
+| Afirmación de la fuente | Medición | Veredicto |
+| --- | --- | --- |
+| `minical/minical` es un PMS open source (listado como resultado de búsqueda) | `git ls-remote` **MISSING** en 3 grafías (`minical/minical`, `minical/miniCal`, `MiniCal/minical`) | 🔴 **404. NO ESCRITO.** Cierra `G47-3` por la vía del slug erróneo |
+| `yealexchen/flyai` es «el único proyecto de *travel* confirmado como MIT» | **EXISTE**, pero `package.json` dice `"private": true`, **no hay fichero de licencia en toda la rama `main`**, y `search/repositories` devuelve `422` | 🔴 **NO ES MIT. NO ES PÚBLICO COMO PAQUETE.** |
+
+📌 **Las dos fuentes afirmaban una licencia permisiva; las dos mentían en la misma dirección.** El
+sesgo de los agregadores es hacia declarar MIT, no hacia declarar copyleft.

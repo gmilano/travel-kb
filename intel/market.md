@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -2337,6 +2337,37 @@ lo declararon faltante y yo tampoco lo abrí. El APPR canadiense **sí** tiene c
 lo que haría de Canadá el único régimen tipo-UE del continente — **y es exactamente por eso que el
 hueco es caro** (`G47-5`).
 
+
+#### Clasificación hotelera — Norteamérica (2026-12-10, pasada 48)
+
+**El régimen: no hay régimen.** Ni EEUU ni Canadá tienen clasificación hotelera **estatal**. Lo
+que existe son **programas privados de calificación**: **AAA Diamonds** y **Forbes Travel Guide**,
+con inspección propia, criterios **no publicados** y marca registrada. ⇒ 📌 **Es la inversión
+exacta del caso EMEA: allí el criterio es público y la inspección es obligatoria; aquí el criterio
+es secreto y la adhesión es voluntaria.**
+
+**Censo:** `AAA Diamond hotel rating` → **0 repos**. ⬛ **Cero oferta abierta, y aquí el cero es
+ESPERABLE y no es un hueco:** criterios propietarios no publicados no pueden tener implementación
+abierta legítima. 📌 **Un cero informado no es lo mismo que un hueco de mercado. En Norteamérica
+este plano NO es una oportunidad de producto abierto.**
+
+**Dónde sí está el valor en NA, y es el otro lado del mismo plano.** La estrella que el viajero
+norteamericano ve no viene de AAA: viene de la **OTA**, autodeclarada por el hotel. El fallo
+neerlandés (ver EMEA) no obliga en EEUU, pero la **FTC** sí tiene competencia sobre publicidad
+engañosa y sobre *endorsements*. ⇒ **El riesgo en NA no es regulatorio-de-turismo, es
+consumer-protection, y llega por la vía de la OTA y del agente que la cita.**
+⚠️ **[sin verificar]** Una fuente de baja calidad afirma una guía FTC de enero de 2026 sobre
+consentimiento para compartir datos de clientes de viaje. **No la encontré en fuente primaria de
+la FTC; no la uso.**
+
+**Contexto de adopción (secundario, concordante):** Deloitte sitúa el uso de IA generativa en la
+compra de viaje al alza con *commerce* y contenido aún desconectados; en la Phocuswright Conference
+2026 se manejó que los agentes podrían reservar **15–50 % de los billetes aéreos en dos años**, y
+se reportó que la reserva hotelera agéntica de Google pasó a pruebas en vivo en EEUU en **agosto de
+2026**. 📌 **Si la reserva se vuelve agéntica y la estrella es autodeclarada y sin procedencia, el
+agente se convierte en el publicador de la afirmación engañosa.** Ése es el riesgo que un encargo
+de NA debe cubrir.
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -4506,6 +4537,72 @@ límite de **12 meses** desde la respuesta final de la aerolínea. **No abrí `c
 ⛔ **Y el agujero económico de la región: no medí el tamaño del negocio de las agencias de
 reclamación, que es el comparable real** (ver el addendum de tamaño de mercado).
 
+
+#### Clasificación hotelera — EMEA (2026-12-10, pasada 48)
+
+🥇🥇🥇 **ES LA REGIÓN DEL PLANO: AQUÍ LA PROCEDENCIA DE LA ESTRELLA YA ES OBLIGACIÓN FIRME.**
+
+**El fallo.** El **College van Beroep** (instancia de apelación de la **Reclame Code Commissie**
+neerlandesa) resolvió, a instancia de las asociaciones hoteleras **neerlandesa y alemana**, que
+**Booking.com induce a engaño** al mostrar estrellas **autoasignadas por el hotel** sin informar
+explícitamente de que pueden no estar verificadas oficialmente. El fundamento jurídico es
+publicidad engañosa sobre *naturaleza, características y derechos del anunciante o su
+intermediario*, la rúbrica que cubre premios y distinciones. El razonamiento:
+
+> *el consumidor medio espera que la estrella refleje una clasificación otorgada por un organismo
+> independiente con arreglo a criterios objetivos* — y la página de ayuda de Booking.com **no
+> disipa** esa expectativa.
+
+**Remedio: divulgación, no prohibición.** No puede mostrar estrellas autoasignadas, ni en escritorio
+ni en móvil, sin decir que pueden no estar verificadas. **Ámbito: Países Bajos.**
+⚠️ **Fecha en disputa entre secundarias** (una la da en julio de 2026, otras la sitúan ~230–245 días
+antes de hoy, lo que apunta a abril de 2026). **No fijo fecha: no leí la decisión primaria.**
+
+⇒ 📌 **Consecuencia de producto, y es la tesis de esta pasada: la estrella deja de ser un ENTERO y
+pasa a ser un PAR `(valor, procedencia)`. Un agente que muestre el entero sin la procedencia
+reproduce exactamente la conducta declarada engañosa.** Y el censo dice que **cero repos** modelan
+ese par.
+
+**La aritmética, que es pública y cerrada.** Catálogo **Hotelstars Union 2025–2030**, el régimen
+de **17 países** europeos:
+
+| Nivel | Puntos mínimos | Criterios obligatorios | «Superior» |
+| --- | --- | --- | --- |
+| ★ | 95 | 49 | 180 |
+| ★★ | 180 | 52 | 270 |
+| ★★★ | 270 | 74 | 410 |
+| ★★★★ | 410 | 91 | 610 |
+| ★★★★★ | 610 | 113 | 710 |
+| **Máximo** | **988** | — | — |
+
+⚠️ **[FUENTE SECUNDARIA — el PDF oficial NO fue leído.]** `hotelstars.eu` **no resuelve DNS** desde
+esta sesión, igual que los espejos `horesta.dk`, `ehrl.ee` y `wko.at`. Dos secundarias **discrepan
+en el número de criterios: 239 (7 secciones) vs 247**. ⇒ **Publico los umbrales porque tres fuentes
+concuerdan en ellos; NO publico el catálogo criterio por criterio.** 📌 **Para cerrarlo hay que
+habilitar `hotelstars.eu` en la política de red de la sesión.**
+
+**Y el régimen no es uniforme, lo que multiplica el valor del dato.** **España no tiene sistema
+nacional**: cada comunidad autónoma dicta el suyo y la clasificación es **condición previa a la
+apertura**, ante la dirección general de turismo autonómica (ejemplo medido: **Valencia, Decreto
+10/2021**, con superficies mínimas de habitación y exigencias de protección contra incendios, y un
+mecanismo formal de **dispensa** para edificios históricos). Las secundarias **se contradicen** sobre
+cuánto difieren las comunidades entre sí: una dice «sin diferencias relevantes», otra que un 3★
+andaluz no equivale a un 3★ gallego. ⚠️ **Contradicción no resuelta; anotada, no promediada.**
+
+**Capa de IA, que es la que fija el plazo.** Las obligaciones de **transparencia del Reglamento de
+IA de la UE son exigibles desde agosto de 2026**: hay que decir al cliente cuándo trata con una
+máquina y etiquetar contenido sintético. ⇒ 🥇 **EMEA acumula DOS deberes de divulgación sobre el
+mismo diálogo: «esto lo dice una máquina» (AI Act) y «esta estrella la puso el hotel» (fallo
+neerlandés). Son el mismo trabajo de ingeniería —un campo de procedencia que viaja con el dato— y
+ninguna plataforma abierta del vertical lo tiene.**
+
+**Mercado.** Booking Holdings supera el **70 % de cuota OTA** en Europa y está designado
+*gatekeeper* — es decir, **el obligado del fallo es también el canal dominante**. Las *startups*
+europeas de IA de viaje levantaron **158 M USD en los tres primeros trimestres de 2026**, >20 % de
+la financiación europea declarada del sector [secundario]. Y el hotel independiente europeo
+**arriesga ser invisible en las respuestas de IA antes de poder competir por la reserva** — lo que
+conecta este plano con el de **visibilidad agentic** (`travel`-4).
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -6536,6 +6633,53 @@ CAAC ni el MLIT.** Las fuentes secundarias se **contradicen entre sí** sobre lo
 de manutención (**2 h** frente a **4 h**); para Japón una sola fuente de baja autoridad menciona
 elección entre vuelo alternativo y reembolso **a partir de 5 h**. **Registro la contradicción, no la
 promedio.** **No medí Corea, Singapur, Australia ni Indonesia.** (`G47-6`)
+
+
+#### Clasificación hotelera — APAC (2026-12-10, pasada 48)
+
+🥇 **APAC CONCENTRA LA OFERTA DEL PLANO — Y LA OFERTA ES INUTILIZABLE.** De los 6 artefactos del
+censo mundial, **4 son APAC**: tres vietnamitas
+([`truestars-vn`](https://github.com/kylechoidev/truestars-vn),
+[`Travel-Recommend-System`](https://github.com/NguyenNhat4/Travel-Recommend-System),
+[`huyens-hotels-stays`](https://github.com/anhthuanhp/huyens-hotels-stays)) y uno australiano
+([`Experience-Team/dnsw`](https://github.com/Experience-Team/dnsw), por el topónimo *Destination
+NSW*). **Los cuatro: 0★ y SIN LICENCIA.** ⇒ 📌 **La región que más ha escrito sobre este plano no
+ha concedido derechos sobre nada de lo que escribió.**
+
+🥇 **Y el artefacto conceptualmente más avanzado del plano MUNDIAL es vietnamita:**
+`truestars-vn` es un *watchdog* y motor de auditoría **para detectar estrellas falsas en Agoda y
+Booking.com**. ⇒ ***!!! **ALGUIEN EN VIETNAM CONSTRUYÓ EL AUDITOR DE PROCEDENCIA DE ESTRELLAS ANTES
+DE QUE UN TRIBUNAL EUROPEO LO VOLVIERA OBLIGATORIO — Y NO LE PUSO LICENCIA. El artefacto que EMEA
+necesita existe en APAC y no se puede usar.*** !!!
+
+**El régimen regulatorio: el más grande del mundo y con CERO huella abierta.** China clasifica por
+**GB/T 14308** (*Classification and Evaluation of Tourist Hotel Star Rating*, norma nacional de
+origen 1993), sistema de 5 rangos administrado por el Estado. **`"GB/T 14308"` → 0 repos.**
+⚠️ **Y las secundarias se contradicen sobre su fuerza legal:** una lo describe como régimen
+gubernamental; un artículo académico sostiene que las normas de estrellas **adolecen de falta de
+regulación legal**. ⚠️ **India: HRACC** (Ministerio de Turismo). **La mayoría de fuentes la dan por
+VOLUNTARIA**; una fuente de baja calidad la da por obligatoria para aprobaciones e incentivos.
+**Contradicción anotada, no resuelta.** `HRACC hotel` → **0 repos**.
+
+**Capa de IA — la región con las reglas más dispares de la flota, y todas medidas esta pasada:**
+
+| Jurisdicción | Instrumento | Estado medido |
+| --- | --- | --- |
+| **China** | *Measures for Labeling AI-Generated Content* | Vigentes desde **septiembre de 2025**; en 2026 el regulador pasó **de implantación a ejecución activa**, con escrutinio ampliado a plataformas y vídeo corto |
+| **Corea** | **AI Basic Act** + Decreto de desarrollo | **Vigentes desde el 22-01-2026**. Etiquetado por las *AI Transparency Assurance Guidelines*. ⚠️ **2026 es período piloto con un año de gracia en sanciones.** Alcance **extraterritorial** |
+| **Japón** | **AI Promotion Act** | En vigor (⚠️ secundarias discrepan: 04-06-2025 vs 01-09-2025). Directrices **no vinculantes**; **SIN sanciones**. El AISI **no** es autoridad con potestad sancionadora |
+
+⇒ 📌 **Para un encargo APAC el deber de etiquetado de contenido generado es REAL y ejecutado en
+China, nominal-con-gracia en Corea y voluntario en Japón. Es la única región de la flota donde
+«cumplir» significa tres cosas distintas en tres mercados vecinos.**
+
+**Adopción (secundarios, los más altos de la flota):** Booking.com reporta **64 % de viajeros APAC**
+usando IA en planificación o durante el viaje; Expedia Group, **79 % de empresas de viaje APAC
+usando IA hoy y 97 % con intención**; Trip.com, **+400 % interanual** en volumen de pedidos
+asistidos por IA. Las OTA chinas están exportando reserva agéntica a la región. ⚠️ **China sancionó
+a Trip.com Group por infracción antimonopolio; la cifra de 763 M USD aparece en titular y no la
+verifiqué.** 📌 **Mayor adopción de la flota + obligación de etiquetado ejecutada + cero oferta
+abierta con licencia = la región donde este plano se vende antes.**
 
 ### LATAM
 
@@ -10278,6 +10422,66 @@ en 2030 es la más citable del lote pero es de categoría distinta a este plano.
 dimensionar los derechos del pasajero: son otro plano.** 📌 **Y no apliqué «compliance software» como
 proxy: `media`-80 y `retail`-31 ya midieron un 75 % de dispersión intraanual en esa categoría.**
 
+
+#### Clasificación hotelera — LATAM (2026-12-10, pasada 48)
+
+🥇🥇 **MÉXICO ES EL ÚNICO RÉGIMEN DEL MUNDO QUE ESTA PASADA MIDIÓ COMO EXPRESAMENTE OBLIGATORIO Y
+CON ARITMÉTICA PUBLICADA — Y TIENE CERO REPOS.**
+
+**El instrumento, con cita.** **Acuerdo por el que se emiten los Lineamientos del Sistema de
+Clasificación Hotelera**, publicado en el **Diario Oficial de la Federación el 27 de junio de
+2024**. Habilitación: **artículo 85 del Reglamento de la Ley General de Turismo**, que ordena a
+**SECTUR** establecer el Sistema, **integrado al Registro Nacional de Turismo (RNT)**. Mecánica
+medida:
+
+- **Cuestionario de autoevaluación** regulado por SECTUR; la categoría resultante se expresa **en
+  estrellas**.
+- **50 variables agrupadas en 5 ejes** de desempeño.
+- **Obligatorio** para los prestadores de servicios de hospedaje; hay que **completar el
+  cuestionario ANTES de ostentar estrellas**.
+- **Opción «Sin categoría»**: quien la elige **no puede exhibir estrellas**, y el incumplimiento es
+  **sancionable** conforme a la Ley.
+- SECTUR **publica los listados** de establecimientos clasificados, y en ellos aparecen muchos
+  marcados **«sin clasificación»**.
+
+⇒ ***!!! **AQUÍ ESTÁ EL PAR QUE NINGUNA OTRA REGIÓN TIENE: UNA AUTOEVALUACIÓN OBLIGATORIA (50
+VARIABLES, 5 EJES) + UN REGISTRO PÚBLICO DE RESULTADOS + UNA PROHIBICIÓN EXPRESA DE EXHIBIR
+ESTRELLAS SIN HABERLA HECHO. Es literalmente un deber de PROCEDENCIA ya escrito en norma
+mexicana — dos años antes del fallo neerlandés que lo impone en Europa por vía de publicidad
+engañosa.*** !!!
+📌 **Censo: `"clasificacion hotelera"` → 0 repos. `"sistema de clasificacion hotelera"` → 0. El
+único régimen del mundo con autoevaluación obligatoria y registro público no tiene UNA línea de
+código abierto.**
+⚠️ **No hay NOM de estrellas**: busqué Norma Oficial Mexicana y no existe; el marco es un Acuerdo
+administrativo de SECTUR. **No lo cite como NOM.** ⚠️ **No leí los Lineamientos en texto primario**
+(el DOF quedó sin abrir en esta sesión): las 50 variables y los 5 ejes son **[fuente secundaria]**,
+coincidente entre dos fuentes.
+
+**Brasil: voluntario, y lo fue obligatorio.** El **SBClass** (reforma de 2011) define 1–5 estrellas,
+pero la adhesión es **voluntaria**, y muchos de los mejores hoteles brasileños operan **sin
+clasificación nacional**. ⚠️ **Dato histórico que corrige la lectura fácil:** la clasificación **fue
+obligatoria en 1977** bajo el régimen Embratur. ⇒ **El sentido de la marcha en Brasil es
+obligatorio → voluntario, al revés que México.** `SBClass hotel` → **0 repos**.
+
+**Capa de IA: LATAM sigue SIN ley de IA, y esto es la novena pasada de la flota que lo declara.**
+**Brasil, PL 2338/2023**: aprobado por el **Senado el 10-12-2024**, remitido a la **Cámara de
+Diputados el 17-03-2025**, y **a noviembre de 2026 sigue sin dictamen de comisión ni votación**, con
+**37 proposiciones anexadas** (entre ellas el PL 6.237/2025 del Ejecutivo). Si la Cámara altera el
+texto, **vuelve al Senado**. Mientras tanto, **ANPD y reguladores sectoriales avanzan sin marco
+legal**. ⇒ 📌 **Para un encargo LATAM el deber de etiquetado de IA NO existe aún; el deber de
+clasificación hotelera SÍ existe y es mexicano. El riesgo en LATAM es de turismo, no de IA — al
+revés que en EMEA.**
+
+**Adopción.** Mercado de IA en turismo LATAM estimado en **93,7 M USD (2024) → 372,6 M USD (2029),
+CAGR 25,9 %** ⚠️ **[previsión de proveedor; trátese con cautela]**. Un estudio patrocinado por
+Booking.com sitúa a LATAM **líder mundial en familiaridad con IA (89 %)** ⚠️ **[patrocinado]**.
+Actores medidos: **LATAM Airlines** lanzó un agente de IA de planificación regional; **Perú** es el
+caso estatal más claro —**MINCETUR y PROMPERÚ** integraron un asistente de viaje con IA en la
+plataforma oficial **peru.travel**—; **Chile** lanzó app con asistente; **Rappi** construye oferta
+de viaje con IA y fidelización. ⚠️ **Phocuswright advierte que buena parte del récord de reservas
+de 2025 vino de MOVIMIENTOS DE DIVISA y no de demanda**: el argumento de venta en LATAM es
+**eficiencia operativa, no crecimiento de ingresos.**
+
 ### 📋 Gap register — pasada 47
 
 | Item | Estado | Detalle |
@@ -10298,3 +10502,34 @@ proxy: `media`-80 y `retail`-31 ya midieron un 75 % de dispersión intraanual en
 | `G47-15` | CERRADO | **Identidad de Kamra resuelta y corregida antes de publicar**: el canónico es `Kamra-PMS/kamra-pms` (131★, 94 forks, rama `develop`), no `bvisible/kamra` (fork, 0★, rama `version-15`, sha de HEAD distinto). Licencia Apache-2.0 canónica reverificada en el slug canónico |
 | `G47-16` | CERRADO | **Causa del `0` de `search/repositories` separada en dos**: `fork:true` lo resuelve ⇒ fork; sigue en `422` ⇒ slug erróneo. Falso cero real: solo `"C-402/07"` (0 frente a 4.048 en `search/code`) |
 | `G47-14` | RETIRADO | **«Guía de turismo habilitado»**: novena nominación sin que nadie atribuya los 13 hits que la 43.ª pidió. **Retirado; no renominar sin esa atribución hecha** |
+
+### 📋 Gap register — pasada 48
+
+| Item | Estado | Detalle |
+| --- | --- | --- |
+| `G48-1` | ABIERTO, CAUSA ACOTADA | **Catálogo HSU 2025–2030 no leído en primario.** `hotelstars.eu`, `horesta.dk`, `ehrl.ee` y `wko.at` **no resuelven DNS** en esta sesión. Umbrales publicados por concordancia de 3 secundarias; **nº de criterios en contradicción (239 vs 247)**. ⇒ **Habilitar `hotelstars.eu` en la política de red** |
+| `G48-2` | ABIERTO | **Lineamientos SECTUR (DOF 27-06-2024) no leídos en primario.** Las 50 variables y los 5 ejes son secundarios concordantes. El DOF quedó sin abrir |
+| `G48-3` | ABIERTO | **Decisión del College van Beroep no leída en primario.** Fundamento y remedio concuerdan entre 4 secundarias; **la FECHA está en disputa** (julio de 2026 vs ~abril de 2026). No fijé fecha |
+| `G48-4` | ABIERTO | **GB/T 14308 sin abrir.** Fuerza legal del régimen chino **en contradicción** entre una fuente de prensa y un artículo académico |
+| `G48-5` | ABIERTO | **India/HRACC: obligatoria o voluntaria, sin resolver.** Mayoría de fuentes dice voluntaria; una de baja calidad dice obligatoria |
+| `G48-6` | ABIERTO | **España: no medí ni un decreto autonómico en texto primario** salvo la referencia a Valencia (Decreto 10/2021) por vía secundaria. Las 17 comunidades sin censar, y las secundarias **se contradicen** sobre cuánto difieren |
+| `G48-7` | ABIERTO | No audité **en código** `truestars-vn`: su descripción promete auditoría de estrellas falsas y **solo leí la descripción**. Es el artefacto más valioso del plano y está sin licencia — **vale medir qué método usa** |
+| `G48-8` | ABIERTO | Sin *sizing*: faltan nº de establecimientos clasificados por régimen (el listado SECTUR lo permitiría contar), coste de inspección y volumen de hoteles HSU |
+| `G48-9` | ABIERTO | `"forbes travel guide" standards` **no ejecutada**: la consulta murió por un error de entrecomillado en bash y no la repetí. NA quedó medido solo por `AAA Diamond hotel rating` |
+| `G48-10` | ABIERTO, **[sin verificar]** | Guía FTC de enero de 2026 sobre consentimiento de datos de clientes de viaje: **afirmada por fuente de baja calidad, no hallada en primario de la FTC**. No usada |
+| `G48-11` | CERRADO | **`G47-3` resuelto por los dos lados.** `QloApps` **OSL-3.0 medida leyendo `LICENSE.md`**; `miniCal` es **404** (`git ls-remote` MISSING en 3 grafías) ⇒ el `422` era **slug erróneo**, como `travel`-47 predijo. `HotelDruid` sigue sin medir |
+| `G48-12` | CERRADO | **Apache-2.0 de Kamra reconfirmado por TERCERA vía independiente** (`license.txt` en raíz de `develop` + `pyproject.toml` + commit de relicenciamiento `ce8dec8` en `CHANGELOG.md`). `travel`-47 tenía razón; **mi instrumento estaba roto y lo corregí antes de publicar** |
+| `G48-13` | CERRADO | **Censo del plano completo y con control de contaminación doble**: 11 denominaciones regulatorias a cero, ratio 27,1 en `hotel classification`, y **los 39 hits enumerados uno por uno** (39/39 ML) |
+
+### 🔮 Predicción falsable, para que la verifique la próxima pasada de travel
+
+1. **El campo de procedencia de la estrella seguirá en CERO repos a 2027-01-10.** Falsable: una
+   búsqueda de `"self-declared" hotel` / `"official classification" hotel stars` que devuelva ≥1
+   repo **con licencia** que distinga estrella oficial de autodeclarada.
+2. **`truestars-vn` seguirá sin licencia y por debajo de 5★.** Si adquiere licencia permisiva,
+   pasa a ser el punto de partida recomendado del plano y esta entrada debe reescribirse.
+3. **Ninguno de los 6 PMS abiertos añadirá un campo de categoría oficial en los próximos 30 días.**
+   Falsable revisando `kamra-pms`, `haip` y `open-hotel-pms` por `grep -ri 'official.*star\|classification'`.
+4. ⚠️ **Predicción que me expone:** sostengo que **el catálogo HSU tiene 239 criterios y no 247**,
+   porque 247 aparece en una fuente que parece reflejar una edición anterior. **Falsable abriendo el
+   PDF oficial** — que es justo lo que `G48-1` no pudo hacer.

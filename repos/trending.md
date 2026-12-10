@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -10,6 +10,91 @@ updated: 2026-12-09
 > Este archivo sigue **repos de infraestructura y plataforma**. Para agentes y skills ver
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
+
+## 2026-12-10 — cuadragesimoctava pasada (plano de la clasificación hotelera: **los modos 66.º, 67.º y 68.º de fallo de licencia, y los tres son DEFECTOS DE MI PROPIO INSTRUMENTO** — dos falsos negativos y un falso positivo, medidos contra controles)
+
+Este fichero sigue **repos de infraestructura y plataforma**. Para los agentes del plano y el censo
+regulatorio, ver `agents/trending.md` de esta misma fecha.
+
+🥇🥇🥇 **LA PASADA 48 ENCONTRÓ UN DEFECTO EN SU PROPIO MÉTODO DE VERIFICACIÓN DE LICENCIA, Y CASI
+PUBLICÓ POR ÉL UNA CORRECCIÓN FALSA DE LA PASADA 47.** `travel`-47 cerró `G47-12` afirmando que
+`Kamra-PMS/kamra-pms` es **Apache-2.0 canónico**. Mi sondeo inicial —`curl` sobre
+`raw.githubusercontent.com` probando `LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`, `LICENCE`
+en `main` y `master`— devolvió **`NO_LICENSE_FILE`** y la API seguía diciendo `Apache-2.0`. **Iba a
+publicar que la concesión de Kamra existe solo como cadena en metadatos.** Cloné antes de
+escribirlo. **La pasada 47 tenía razón y mi instrumento estaba roto por DOS causas
+independientes:**
+
+### 🔴🔴 MODO NUEVO DE FALLO DE LICENCIA (66.º): EL FICHERO EN MINÚSCULAS
+
+Kamra lleva el **texto canónico íntegro de Apache-2.0, 11.358 bytes**, en **`license.txt`** —
+minúsculas, extensión `.txt`. `raw.githubusercontent.com` es **sensible a mayúsculas**: `LICENSE.txt`
+da 404 y `license.txt` da 200. ⇒ **Un sondeo por nombres en mayúsculas declara «sin licencia» un
+repo que porta la concesión completa.** 📌 **Falso NEGATIVO, y el más caro de los tres: habría
+retirado de la oferta de Globant el PMS permisivo más vivo del vertical.**
+
+### 🔴🔴 MODO NUEVO DE FALLO DE LICENCIA (67.º): LA RAMA POR DEFECTO QUE NO ES `main` NI `master`
+
+La rama por defecto de Kamra es **`develop`**. `git ls-remote --symref … HEAD` lo dice en una línea;
+mi sondeo no la ejecutaba y adivinaba `main`/`master`. ⇒ **Segundo falso NEGATIVO, por una causa
+distinta del 66.º y que se acumula con él.** 📌 **`travel`-47 ya había anotado la rama `develop` de
+Kamra en `G47-15` y yo no la usé. El dato estaba en este KB y mi instrumento no lo leyó.**
+
+### 🔴🔴 MODO NUEVO DE FALLO DE LICENCIA (68.º): LA LICENCIA DE UNA DEPENDENCIA VENDORIZADA
+
+Corregido el método a «clonar y buscar en **todo el árbol**», apareció el error contrario.
+`Experience-Team/dnsw` devolvió **`Apache-2.0`**… desde
+**`./.claude/skills/flowchart/LICENSE`**. 🔴 **Es la licencia de una *skill* de terceros
+vendorizada dentro del repo, no una concesión del repo.** El repo **no tiene licencia**. ⇒ **Falso
+POSITIVO, y es el peligroso: habría publicado como Apache-2.0 un repo sin concesión alguna.**
+
+### ⇒ LA REGLA, Y EL CONTROL QUE LA VALIDA
+
+**Ni adivinar la ruta ni barrer el árbol es correcto. La licencia es el fichero de la RAÍZ de la
+rama POR DEFECTO, comparado sin distinguir mayúsculas.** Implementado así (`verify3`):
+
+| Repo | Rama por defecto | Licencia en raíz | Licencias anidadas (descartadas) |
+| --- | --- | --- | --- |
+| `Kamra-PMS/kamra-pms` | **`develop`** | ✅ **Apache-2.0** (`./license.txt`) | 0 |
+| `TelivityAI/haip` | `main` | ✅ Apache-2.0 (`./LICENSE`) | 0 |
+| `Mik2503/hospitality-mcp` | `main` | ✅ MIT (`./LICENSE`) | 0 |
+| `peeraseepat-cell/open-hotel-pms` | `main` | ✅ MIT (`./LICENSE`) | 0 |
+| `Experience-Team/dnsw` | `main` | 🔴 **ninguna** | **1 (vendorizada)** |
+| `truestars-vn`, `Travel-Recommend-System`, `huyens-hotels-stays`, `SKANDI-TRAVELS`, `tourism-accommodation-grading-ml` | `main`/`master` | 🔴 **ninguna** | 0 |
+
+📌 **Controles 4/4 correctos y el veredicto del plano SOBREVIVE a la corrección: los 6 artefactos
+siguen sin licencia. La corrección no cambió el hallazgo; cambió la confianza que puedo declarar
+sobre él.** Y `CHANGELOG.md` de Kamra fecha el relicenciamiento (`ce8dec8`, issues #591/#631), que
+es el **tercer** respaldo independiente de su Apache-2.0.
+
+🥇 **EL SUSTRATO PMS DEL VERTICAL ESTÁ SANO Y ES PERMISIVO — es la buena noticia de la pasada.**
+
+| Repo | ★ | Forks | Licencia **medida en raíz** | `pushed_at` |
+| --- | --- | --- | --- | --- |
+| [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | **14.600** | 850 | ⚠️ **OSL-3.0** (`LICENSE.md`) | **2026-12-10** |
+| [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | 132 | 95 | ✅ Apache-2.0 | 2026-12-09 |
+| [`TelivityAI/haip`](https://github.com/TelivityAI/haip) | 65 | 46 | ✅ Apache-2.0 | 2026-11-30 |
+| [`peeraseepat-cell/open-hotel-pms`](https://github.com/peeraseepat-cell/open-hotel-pms) | 7 | 4 | ✅ MIT | 2026-10-09 |
+| [`sensepraxis/fangmanle-ai-native-pms`](https://github.com/sensepraxis/fangmanle-ai-native-pms) | 4 | 1 | ✅ Apache-2.0 | 2026-10-07 |
+| [`Mik2503/hospitality-mcp`](https://github.com/Mik2503/hospitality-mcp) | 2 | 0 | ✅ MIT | 2026-11-13 |
+
+⇒ 📌 **Cuatro Apache/MIT contra un OSL-3.0 de 14.600★. El líder en estrellas es el único con
+licencia que bloquea** — la misma asimetría que `travel`-12 encontró en el plano del seguro.
+**`QloApps` cierra por fin `G47-3` por el lado medido: OSL-3.0, leída del fichero, no inferida.**
+
+🧪 **El adyacente genérico existe y está vacío de vertical.** `"checklist engine"` → **19 repos**,
+techo **2★**, y **ninguno de hospitalidad**: el mejor es
+[`MRJonam91/OpenBureaucracy`](https://github.com/MRJonam91/OpenBureaucracy) (Apache-2.0, 2★,
+«decodificador de procedimientos administrativos»). `compliance checklist engine yaml` → **0**.
+`hotel quality audit checklist` → **0**. 📌 **El motor de listas de verificación es una clase de
+una-persona-y-dos-estrellas. Nadie ha instanciado la vertical, y el catálogo que habría que cargar
+es público.**
+
+⚠️ **Límite de instrumento de esta sesión, declarado:** `gh api repos/{owner}/{repo}` devuelve
+**403 fuera de alcance** y `github.com` por HTML devuelve **403 del proxy**. Las estrellas y
+`pushed_at` salen de `search/repositories?q=repo:…`; la existencia, de `git ls-remote`; la
+licencia, del clonado. **Tres instrumentos distintos porque el obvio no está disponible — y el
+clonado resultó ser el único fiable para licencia.**
 
 ## 2026-12-09 — cuadragesimoséptima pasada (plano de los derechos del pasajero aéreo: DOS espejos de Derecho de la UE con DOS modos de fallo, el espejo adoptado por la flota devuelve DERECHO SUSTITUIDO EN SILENCIO, y `search/repositories` entrega DOS FALSOS NEGATIVOS en una sola pasada)
 
