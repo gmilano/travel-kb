@@ -4438,3 +4438,89 @@ toda pertenencia a convenio de esta pasada es **secundario o leído de código d
 comercialmente más importante del plano. Ver `intel/market.md`.
 🔴 `G49-3` **Ningún verificador fue ejecutado.** Todo sale de leer fuente. Las constantes son
 literales, lo que es evidencia fuerte; del comportamiento en ejecución no afirmo nada.
+
+## El plano del INTERCAMBIO DE DISTRIBUCIÓN como código — y el agente que no se puede usar (2026-12-10, quincuagésima pasada)
+
+> **Plano de la pasada 50**, nominado por `retail` pasada 34 como prueba directa de su ley de
+> modo-de-licencia: la capa de **intercambio de distribución** de travel (IATA NDC, ONE Order,
+> OpenTravel/OTA, acceso GDS) y la capa **agéntica de compra** que se monta encima (MCP, AP2, ACP,
+> UCP). Todas las filas: existencia por `search/repositories` o `git ls-remote`, y **licencia leída
+> del fichero, con cuatro números** (bytes crudos · caracteres normalizados de la concesión ·
+> desplazamiento del ancla · `sha256[:12]`), según la receta v14 + el añadido de `retail` `T34-4`.
+
+### 🔴🔴🔴 LO PRIMERO, PORQUE CUESTA DINERO: el agente de viaje más activo del plano PROHÍBE LA CONSULTORÍA
+
+[`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl) — **102★**, `pushed_at` **2026-12-10T20:04Z**,
+el servidor MCP de viaje **más recientemente actualizado y de mayor cobertura** del censo (vuelos,
+hoteles, trenes, coches, ferries en un solo binario Go, sin claves de API) — **no es open source.**
+
+Su `LICENSE` (4.623 B, 3.883 caracteres normalizados) **no contiene ninguna de las ocho anclas OSI**
+que prueba el instrumento. Es la **PolyForm Noncommercial License 1.0.0**. Y su `COMMERCIAL.md`
+(presente, HTTP 200) enumera lo que exige licencia comercial separada, literalmente:
+
+> «A company uses `trvl` internally for agent workflows, travel search, travel operations, demos,
+> **or consulting**.»
+
+⛔ **Nombra la consultoría. Es exactamente la actividad de AI Studios.** Un repo así no se puede
+clonar dentro de un entregable de cliente, ni usar en una demo comercial, sin comprar licencia.
+🔵 **El badge de GitHub dice `NOASSERTION`, que es la respuesta CORRECTA** (confirma `retail` `T34-9`:
+cuando ninguna licencia única gobierna, GitHub se calla, y callarse es seguro). 🔴 **Lo que NO es
+seguro es el buscador: la propia síntesis de búsqueda web lo recomendó como primera opción** («I'd
+start with trvl for the broadest coverage without keys»). **Ordenar este plano por estrellas, por
+actividad o por recomendación de buscador mete una licencia no comercial en un build de cliente.**
+
+### Los agentes y skills del plano, verificados fila por fila
+
+| Agente / servidor | Licencia **leída** (4 números) | ★ | `pushed_at` | Qué hace |
+| --- | --- | --- | --- | --- |
+| [`nirbar1985/ai-travel-agent`](https://github.com/nirbar1985/ai-travel-agent) | ✅ **MIT** · 1.066 B · 859 ch · off 4,0% · `eaf9b7a559ea` | **813** | 2025-08-21 | Agente de viaje sobre LangGraph. El más estrellado del plano con licencia canónica |
+| [`Azure-Samples/azure-ai-travel-agents`](https://github.com/Azure-Samples/azure-ai-travel-agents) | ⚠️ **MIT con el DIGEST ROTO** · `LICENSE.md` 1.140 B · **858 ch** · off 4,8% · `ca46018cfdd8` | **485** | 2026-12-09 | Multiagente de operaciones de viaje (Microsoft). Ver el hallazgo `T50-2`: **le falta el punto final** |
+| [`zero-to-mastery/travel-guide`](https://github.com/zero-to-mastery/travel-guide) | ✅ **MIT** · 1.072 B · 859 ch · off 4,3% · `eaf9b7a559ea` | 120 | 2026-12-01 | Sugiere actividades en destino. TypeScript |
+| [`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl) | ⛔ **PolyForm Noncommercial 1.0.0** · 4.623 B · **sin ancla OSI** · + `COMMERCIAL.md` | 102 | **2026-12-10** | Vuelos/hoteles/trenes/coches/ferries, binario Go único. **NO USAR** |
+| [`gs-ysingh/travel-mcp-server`](https://github.com/gs-ysingh/travel-mcp-server) | ⚠️ **ISC**, declarada en `package.json` (711 B); **sin fichero de licencia** | 16 | 2026-02-20 | Vuelos, alojamiento, divisa, clima, presupuesto. Requiere claves Amadeus/Booking |
+| [`prakashsanker/flights-mcp-server`](https://github.com/prakashsanker/flights-mcp-server) | ⚠️ **MIT**, declarada en `package.json` (1.133 B); **sin fichero de licencia** | 9 | 2025-03-17 | Planificación de viaje; reseñas de hotel aún como plan |
+| [`tanayshah11/travel-mcp-server`](https://github.com/tanayshah11/travel-mcp-server) | ⚠️ **MIT**, declarada en `pyproject.toml` (`license = {text = "MIT"}`); **sin fichero** | 5 | 2026-05-09 | Vuelos/hoteles/clima con caché TTL por herramienta en MongoDB |
+| [`Spoofkapoof/travel-mcp-server`](https://github.com/Spoofkapoof/travel-mcp-server) | ✅ **MIT** · 1.080 B · 859 ch · off 5,2% · `eaf9b7a559ea` | 4 | 2026-06-26 | Vuelos+hoteles+seguimiento en vivo sobre Amadeus y AviationStack |
+| [`sandraschi/travelprep-mcp`](https://github.com/sandraschi/travelprep-mcp) | ✅ **MIT** · 1.068 B · 859 ch · off 4,0% · `eaf9b7a559ea` | 1 | 2026-12-08 | Estancias (Airbnb/Booking) y extras. **Su propio README admite que la herramienta es frágil y que el módulo de cuenta NO fue probado en vivo** |
+| [`mtnrabi/google-flights-mcp`](https://github.com/mtnrabi/google-flights-mcp) | ✅ **MIT** · 1.067 B · 859 ch · off 3,9% · `eaf9b7a559ea` | 1 | 2026-11-23 | Tarifas de Google Flights y precios Booking.com vía RapidAPI |
+| [`stevenmichiels/travel-mcp`](https://github.com/stevenmichiels/travel-mcp) | ✅ **MIT** · 1.072 B · 859 ch · off 4,4% · `eaf9b7a559ea` | 0 | 2026-12-06 | Google Flights/Hotels vía SerpAPI + horarios de ferry de Canarias. **README: «not maintained»** |
+| [`alibaba-flyai/flyai`](https://github.com/alibaba-flyai/flyai) | 🔴 **SIN LICENCIA** — 14 nombres probados; `package.json` 699 B **sin campo `license`** | 16 | 2026-04-01 | Skill de viaje de la familia Fliggy/Alibaba. **Renombrado**: ver `T50-1` |
+
+🟢 **Doce filas reales, cero filas de ejemplo.** Ocho con fichero de licencia leído (siete MIT
+canónicas + una MIT con digest roto), **tres con licencia sólo declarada en el manifiesto**, una sin
+licencia alguna y una no comercial. 📌 **El mínimo de cinco agentes del prompt se cumple con holgura,
+pero sólo 7 de 12 son citables sin reserva ante un cliente.**
+
+### ⚠️ Dos repos que el buscador citó y que NO EXISTEN
+
+| Slug citado por la fuente | Veredicto | Prueba |
+| --- | --- | --- |
+| `Travel-Code-Inc/mcp-travelcode` | 🔴 **MUERTO** | `search/repositories` 422 **y** `git ls-remote` sin HEAD |
+| `minical/minical` | 🔴 **MUERTO** | Igual. **Lo cita una guía comercial de 2026 sobre motores de reserva open source** |
+
+📌 **Un 404 no es un hallazgo.** Las dos citas vienen de material de 2026 que las presenta como
+opciones vivas; las dos están muertas hoy, verificadas por dos vías independientes.
+
+### El censo de acrónimos: por qué este plano es el peor medido de la flota
+
+Siguiendo la nominación (d) de `retail` pasada 34, que predijo que `ETA` y `OTA` serían peores que su
+récord (`POS`, 933.119). **Lo son por tres órdenes de magnitud.** Totales de `search/code`:
+
+| Token | Total crudo | Con calificadores | Factor de rescate |
+| --- | --- | --- | --- |
+| **`ETA`** | 🔴 **1.784.676.352** | — | — |
+| **`OTA`** | 🔴 **882.900.992** | `OTA OpenTravel hotel availability schema` → **3.368** | **262.000×** |
+| **`NDC`** | 🔴 **220.463.104** | `NDC IATA new distribution capability airline` → **149** | **1.479.000×** |
+| `GDS` | 12.517.376 | `GDS global distribution system travel booking` → **12.389** | 1.010× |
+| `PNR` | 12.779.520 | `PNR passenger name record airline` → **16.352** | 781× |
+| `IATA` | 9.912.320 | — | — |
+| `zzqqxx-invented-token-control` | 🟢 **0** | — | control negativo |
+
+🥇 **`ETA` a 1.780 millones es el récord absoluto de la flota, 1.912× el peor de `retail`.** 📌 **Y la
+causa NO es la que `retail` diagnosticó.** `retail` concluyó que `GTIN` quedó limpio «porque no es
+también una palabra inglesa». **En travel el contaminante no es el inglés: es el VOCABULARIO DE
+PROGRAMACIÓN.** `ETA` es la tasa de aprendizaje η de todo optimizador de ML; `OTA` es
+*over-the-air*, firmware; `NDC` colisiona en ecosistemas JS/.NET. **Ninguno de los tres es una
+palabra inglesa corriente, y los tres son peores que `POS`.** 🔵 **Corolario operativo: la prueba de
+«¿es también una palabra inglesa?» NO predice la contaminación. La que sí la predice es «¿es también
+un identificador frecuente en código?», y ésa hay que medirla, no razonarla.**

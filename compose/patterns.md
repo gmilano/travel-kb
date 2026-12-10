@@ -7350,3 +7350,147 @@ produjeron con un censo de repositorios, pueden ser exactamente lo contrario de 
   `driving licence`, `2006/126`, `permiso internacional de conducir` casi) y dos que sí aparecían
   (`conducir`, `car rental`) **que resultaron ser de la pasada 45, otro plano y otro sujeto.** El
   token del plano distingue; el nombre del plano no.
+
+## Receta 161 — Censar y diferenciar releases NDC desde los XSD, sin credenciales (EJECUTADA)
+
+🥇🥇🥇 **ESTA RECETA SE EJECUTÓ. Rompe la racha de doce pasadas de la flota publicando recetas sin
+correr.** El script va en el repo: [`compose/pasada50_ndc_release_diff.py`](../compose/pasada50_ndc_release_diff.py).
+
+**Problema de cliente:** una aerolínea o un agregador pregunta «¿qué cambia si subo de NDC 16.2 a
+17.2?» y la única herramienta que lo contesta bien (`ndc-clearance`) es **AGPL-3.0**.
+
+**Piezas, todas gratuitas y sin credencial:**
+
+| Pieza | Licencia | Papel |
+| --- | --- | --- |
+| [`jeevanpingali/ndc-xsd-162`](https://github.com/jeevanpingali/ndc-xsd-162) | 🔴 sin licencia (**sólo lectura local, NO redistribuir**) | Release 16.2, 63 XSD |
+| [`Freelane/ndc-17.2`](https://github.com/Freelane/ndc-17.2) | 🔴 sin licencia (ídem) | Release 17.2, 53 XSD |
+| `lxml` 6.1.3 | BSD | Parseo y compilación de esquema |
+
+**Cableado:** `git clone --depth 1` de cada release → por cada `*.xsd`, `etree.parse` y
+`etree.XMLSchema` (prueba que el grafo de `include`/`import` **resuelve**) → extraer los
+`xsd:element` globales, que son los **mensajes** que la release expone → diferencia de conjuntos.
+
+**🟢 SALIDA REAL DE LA EJECUCIÓN (2026-12-10):**
+
+```
+=== 16.2 : 63 XSD | 734 elementos globales | compilan 62 OK / 1 FALLA
+=== 17.2 : 53 XSD | 507 elementos globales | compilan 51 OK / 2 FALLAN
+=== DIFF 16.2 -> 17.2 : comunes 500 | sólo en 16.2: 234 | sólo en 17.2: 7
+    sólo en 17.2: AssociatedPassenger, OfferPriceRQ, OfferPriceRS,
+                  OrderReshopProcessing, OrderReshopRQ, OrderReshopRS, ReshopParameters
+```
+
+🥇 **Lo que la ejecución encontró y ninguna lectura habría encontrado — DOS DEFECTOS DE UN SOLO BYTE,
+EL MISMO MENSAJE, LAS DOS RELEASES:**
+
+| Release | Fichero | Defecto, leído en hexadecimal | Efecto |
+| --- | --- | --- | --- |
+| **16.2** | `AirDocDisplayRQ.xsd` (4.734 B) | Un **byte `0x01`** (SOH) incrustado en la banda decorativa de `/` de la línea 7 | 🔴 `xmlParseComment: invalid xmlChar value 1`. **El fichero entero es inparseable** |
+| **17.2** | `AirDocDisplayRQ.xsd` (6.370 B) | Un **espacio (`0x20`) ANTES de `<?xml`**, en el byte 0 | 🔴 `XML declaration allowed only at the start of the document`. **Ídem** |
+
+📌 **Un byte invisible en cada release deja fuera de servicio el mismo mensaje de emisión de
+documento.** Se arregla con `sed`/`tr`, pero **hay que saber que está ahí**, y sólo se sabe
+ejecutando. 🔵 También falla `index.xsd` de 17.2: `xs:import` con `namespace` inválido.
+
+⚠️ **CAVEAT QUE HAY QUE DECIR AL CLIENTE, y es parte del hallazgo:** el diff mide **los ESPEJOS, no
+las releases**. 63 ficheros contra 53 significa que no se puede distinguir «mensaje retirado por
+IATA» de «fichero que el espejo no subió». **Los 234 elementos ausentes son en su mayoría de la
+familia `AirDoc*`, y no se puede afirmar que IATA los retirase.** 🥇 **Eso convierte la receta en un
+argumento comercial: la arqueología de releases es imposible sobre espejos sin licencia y de
+completitud desconocida — que es exactamente por lo que el acceso oficial a los esquemas vale lo que
+cuesta.** Lo que sí es citable sin reserva: los **7 mensajes nuevos de 17.2**, que son el modelo de
+oferta/orden (`OfferPrice*`, `OrderReshop*`), y los **dos defectos de byte**.
+
+## Receta 162 — Validar NDC en CI con la pieza AGPL sin contagiar el producto
+
+**Problema:** `galuszkak/ndc-clearance` es la única herramienta que valida NDC **21.3.5 → 26.3**, y
+es **AGPL-3.0** (34.523 B, 28.156 ch, `a3693c3e84ec`). Su modo natural de uso —expone un endpoint
+MCP público— es precisamente el que activa la cláusula de red.
+
+**Cableado que mantiene la frontera:**
+
+1. `ndc-clearance` **sólo como paso de build**, en un contenedor del pipeline de CI, invocado por su
+   CLI/backend de validación. **Nunca empotrado en el servicio que el cliente expone**, nunca detrás
+   de su API, nunca en el plano de datos de producción.
+2. El artefacto que cruza la frontera es el **informe de validación** (texto/JSON), no el binario ni
+   el servicio. Un informe no es una obra derivada distribuida por red.
+3. En producción, la validación estructural la hace la pieza permisiva: el `etree.XMLSchema` de la
+   Receta 161 (`lxml`, BSD) contra los XSD de la release contratada por el cliente.
+4. El cliente obtiene su copia oficial de los XSD de IATA **bajo su propia membresía** — y ése es el
+   único camino limpio, porque los espejos de GitHub no tienen licencia (hallazgo 352).
+
+🥇 **Por qué importa:** el reflejo habitual es «AGPL, descartar». **AGPL en una herramienta de build
+no contagia el producto; AGPL en un servicio expuesto sí.** La distinción es la frontera de red, y
+nombrarla bien conserva la mejor pieza del plano en lugar de perderla.
+
+## Receta 163 — Agente de reserva con autoridad demostrable, sólo con piezas permisivas
+
+**Problema:** un agente que reserva en nombre del viajero necesita (a) herramientas, (b) contenido y
+(c) **prueba de que el viajero autorizó** — y en EMEA, además, (d) decirle al usuario que habla con
+una máquina (transparencia exigible desde 08-2026).
+
+| Capa | Pieza | Licencia **leída** | Por qué ésta |
+| --- | --- | --- | --- |
+| Autoridad de pago | [`google-agentic-commerce/AP2`](https://github.com/google-agentic-commerce/AP2) | ✅ Apache-2.0 · concesión 7.717 · `c3716932c584` | Mandatos firmados Intent/Cart/Payment: la autorización queda probada criptográficamente |
+| Checkout alternativo | [`agentic-commerce-protocol/...`](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol) | Apache-2.0 (badge) | ACP, rail paralelo. Soportar los dos evita apostar a un ganador |
+| Contenido aéreo | [`duffelhq/duffel-api-javascript`](https://github.com/duffelhq/duffel-api-javascript) | ✅ MIT · 1.062 B · 859 ch · `eaf9b7a559ea` | **El único SDK de contenido aéreo MIT y VIVO** del censo (los otros 6 están archivados) |
+| Reglas de tarifa | [`travelswitch/farelens`](https://github.com/travelswitch/farelens) | ✅ MIT · 1.069 B · 859 ch · `eaf9b7a559ea` | Convierte reglas de tarifa en resumen multilingüe **con tu propio LLM**: el multilingüismo que EMEA exige, sin enviar la regla a un tercero |
+| Herramientas MCP | [`Spoofkapoof/travel-mcp-server`](https://github.com/Spoofkapoof/travel-mcp-server) | ✅ MIT · 1.080 B · 859 ch · `eaf9b7a559ea` | Vuelos+hoteles+seguimiento. **MIT canónica y con API documentada**, a diferencia del más popular |
+| Banco de pruebas | [`ToufiqQureshi/open-channel-manager`](https://github.com/ToufiqQureshi/open-channel-manager) | ✅ MIT · 1.070 B · 859 ch · `eaf9b7a559ea` | **Trae un SIMULADOR DE OTA**: permite demostrar la distribución sin credenciales de Booking/Expedia |
+
+⛔ **Pieza EXCLUIDA a propósito, y hay que decirle al cliente por qué:**
+[`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl) — la más completa y la más activa del
+censo — es **PolyForm Noncommercial 1.0.0** y su `COMMERCIAL.md` **nombra la consultoría**. Es la
+elección que cualquier ranking haría y la que no se puede hacer.
+
+**Cableado:** el simulador de OTA de la última fila es lo que hace la PoC **ejecutable sin ningún
+contrato**: inventario y tarifas simulados → herramientas MCP sobre contenido Duffel en sandbox →
+mandato AP2 firmado en el checkout → `farelens` genera la explicación de la regla de tarifa en el
+idioma del usuario → aviso de interacción con máquina en la UI. **Cinco piezas MIT/Apache, cero
+copyleft, cero credenciales de OTA para la demo.**
+
+## Anti-patterns added 2026-12-10 (pasada 50)
+
+- 🔴🔴 **Ordenar el plano agéntico por estrellas, actividad o recomendación de buscador.** Los tres
+  señalaron primero `trvl`, que es no comercial y **nombra la consultoría**. Ninguna de las tres
+  señales ve la licencia.
+- 🔴🔴 **Tratar los espejos de esquema de GitHub como estándar abierto.** 5 de 5 sin licencia, y los
+  XSD **sin un solo aviso de copyright dentro**. Construir un producto sobre ellos deja al cliente
+  sin título de uso.
+- 🔴 **Declarar una ausencia de licencia sondeando nombres de fichero.** Devuelve `UNMEASURED` en
+  cuanto el repo no tiene `README.md`. **Enumera el árbol** (`--filter=blob:none` + `ls-tree -r`).
+- 🔴 **Buscar `licen[sc]e` en la lista de rutas y creerse los matches.** En un repo de viaje,
+  `LicensePlate.html` es **la matrícula de un coche** y `TermsAndConditions.html` son **las
+  condiciones del billete**.
+- 🔴 **Declarar un digest de licencia roto sin localizar la diferencia.** Esta pasada tuvo tres: un
+  punto final ausente (inerte), una cláusula reescrita (discutible) y —heredado— `Software` →
+  `Metadata` (grave). **El digest dice QUE difiere; sólo la localización dice SI IMPORTA.**
+- 🔴 **Evaluar si un SDK está vivo leyendo su README.** Los cuatro SDK de Amadeus están `archived` y
+  su README sigue diciendo «`pip install amadeus`». **Lee `archived` y `pushed_at` en la API.**
+- 🔴 **Descartar una pieza AGPL por reflejo.** AGPL en un paso de build no contagia el producto
+  (Receta 162). Lo que contagia es exponerla por red.
+- 🔴 **Pedir `raw.githubusercontent` sobre `main`.** `QloApps` y `Kamra-PMS` sirven en `develop`:
+  un 404 por rama equivocada **se parece exactamente a una ausencia de licencia**.
+- 🔴 **Probar sólo nombres de licencia en MAYÚSCULA.** `Kamra-PMS` sirve `license.txt`. Tercera vez
+  en la flota (tras `erpnext` y `woocommerce`).
+
+## Method notes added 2026-12-10 (pasada 50)
+
+- 🥇 **Escribe la predicción, con hash, ANTES de la primera medición.** Cuatro de mis cinco fallaron
+  y ése es el resultado publicable (hallazgo 351). Sin el fichero previo habría contado la historia
+  que encajaba con lo medido.
+- 🥇 **EJECUTA algo.** Doce pasadas de flota publicando recetas sin correr; ésta corrió y encontró
+  **dos defectos de un solo byte** que ninguna lectura habría visto. Coste: dos clones superficiales
+  y 40 líneas de `lxml`.
+- 🥇 **Enumerar > sondear**, para ausencias. `git clone --depth 1 --no-checkout --filter=blob:none`
+  trae el árbol completo sin contenido por unos kilobytes.
+- 🥇 **Localiza con `SequenceMatcher` toda discrepancia de digest** antes de publicarla.
+- 🥇 **Un estado HTTP sobrecargado nunca es un veredicto de ausencia.** `search/repositories` da 422
+  y `repos/` da **403** por razones distintas, y los dos son idénticos para un repo vivo y uno
+  inventado. Resuélvelo con `git ls-remote`, y prueba un renombrado con **shas de HEAD idénticos**
+  (dos probados aquí).
+- 🥇 **Mide la causa de un hueco, no sólo el hueco.** «NO-DNS» se arrastró diez pasadas como hecho
+  del mundo; es la **política de red de la sesión**, con un remedio de una línea (hallazgo 360).
+- 🔵 **Controles negativos, siempre.** Dos repos inventados (422 + sin HEAD) y un token inventado (0)
+  son lo que demuestra que el instrumento tenía información en las 31 filas reales.

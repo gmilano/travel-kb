@@ -12,6 +12,88 @@ updated: 2026-12-10
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-10 — quincuagésima pasada (plano del INTERCAMBIO DE DISTRIBUCIÓN: el agente de viaje más activo del censo **PROHÍBE LA CONSULTORÍA POR ESCRITO**; el esquema que funda toda la distribución está **5 de 5 SIN LICENCIA**; y la asimetría regulatoria **SE INVIERTE RESPECTO DE LA FLOTA** — APAC tiene gobernanza de AGENTES y EMEA sólo transparencia general)
+
+Este fichero sigue **agentes y skills**: la obligación, la asimetría regional y el censo de producto.
+Para metrología, señuelos y correcciones de instrumento ver `repos/trending.md`.
+
+### La obligación de este plano, y por qué es de la industria y no del viajero
+
+El plano de la pasada 50 no nace de una norma de frontera como los nueve anteriores, sino de un
+**contrato de datos**: para vender un vuelo o una habitación hay que hablar el esquema del emisor
+(IATA NDC, OpenTravel OTA) y, desde 2026, además el esquema del **agente comprador** (MCP para la
+herramienta, AP2/ACP/UCP para probar la autorización de pago). La obligación recae sobre el
+distribuidor, no sobre el viajero: **quien no habla el esquema no aparece en la respuesta del
+agente**, y en 2026 eso dejó de ser hipotético.
+
+🔴 **El dato de mercado que lo fija:** Phocuswright proyecta que los agentes de IA podrían reservar
+entre el **15% y el 50% de los billetes aéreos en dos años**. Es un rango enorme —y así hay que
+citarlo— pero su extremo inferior ya obliga a replantear la distribución.
+
+### ⛔ EL CENSO DE PRODUCTO EMPIEZA CON UNA EXCLUSIÓN, Y ES LA FILA QUE MÁS VALE
+
+[`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl): **102★**, el `pushed_at` más reciente
+de todo el censo (**2026-12-10T20:04Z**, horas antes de esta pasada), la cobertura más amplia
+(vuelos, hoteles, trenes, coches, ferries en un binario Go sin claves de API). **Y su licencia es
+PolyForm Noncommercial 1.0.0**, con un `COMMERCIAL.md` que exige licencia de pago cuando «a company
+uses `trvl` internally for agent workflows, travel search, travel operations, demos, **or
+consulting**».
+
+🔴 **Nombra la consultoría explícitamente.** Para AI Studios esto no es un matiz jurídico: es la
+descripción de nuestro trabajo. **Cualquier uso en una demo de cliente ya requiere licencia.**
+📌 **Y el mecanismo por el que entra al build es el ranking:** es el más activo, el más completo y
+el que la síntesis de búsqueda recomienda primero. **Ni las estrellas, ni la actividad, ni el
+buscador ven la licencia. Sólo leer el fichero la ve.**
+
+### 🥇🥇🥇 LA ASIMETRÍA REGIONAL SE INVIERTE: APAC REGULA **AGENTES**, EMEA SÓLO **TRANSPARENCIA**
+
+Nueve pasadas de esta KB encontraron el mismo gradiente: EMEA regula primero y con más detalle,
+LATAM después, Norteamérica casi nunca. **En el plano agéntico ese orden se rompe.**
+
+| Región | Instrumento vigente sobre AGENTES | Alcance |
+| --- | --- | --- |
+| 🥇 **APAC** | **Japón**: *AI Business Guidelines* **v1.2**, MIC + METI, **31-03-2026** — su anexo incluye ejemplos de **IA autónoma en viajes** y gestión de riesgo de agentes. **Singapur**: IMDA *Model AI Governance Framework for Agentic AI*, **22-01-2026**; adenda de CSA sobre seguridad de IA agéntica a consulta (10-2025) | 🥇 **Lo más específico del mundo sobre agentes, y nombra el caso de uso de viaje** |
+| **EMEA** | Obligaciones de **transparencia** del Reglamento de IA de la UE, exigibles desde **agosto de 2026**: decir al cliente que habla con una máquina y etiquetar contenido sintético | Transversal, **no específico de agentes ni de viaje** |
+| **Norteamérica** | Sin ley federal de IA. **Recomendaciones legislativas** de la Casa Blanca para un marco nacional, **marzo de 2026** | 🔴 **Recomendaciones, no obligaciones** |
+| **LATAM** | 🔴 **Nada específico de IA en turismo en ningún país.** Chile **aplazó** la Ley 21.719 de datos hasta el **15-10-2027** (Ley 21.855, publicada 23-11); Brasil: *sandbox* de IA y datos de la ANPD con primer informe parcial; México/Argentina/Perú/Chile reconocen derechos frente a decisiones automatizadas | Protección de datos y decisión automatizada, **no agentes ni turismo** |
+
+🥇 **La frase que vende, y que invierte el guion habitual:** un cliente **japonés o singapurense**
+tiene hoy una **guía oficial escrita para agentes**, con la que se puede demostrar conformidad; un
+cliente **europeo** tiene una obligación de transparencia general que no dice nada sobre mandatos de
+pago ni sobre autoridad delegada; y un cliente **norteamericano** no tiene obligación alguna, sólo la
+presión comercial de Google. **Vender «cumplimiento del Reglamento de IA» como el argumento global es
+el error: en APAC hay algo más concreto que vender, y en Norteamérica el argumento es de canal, no
+de norma.**
+
+### Lo que se mueve en el canal, por región
+
+- **Norteamérica — el canal se mueve por producto, no por norma.** Google llevó la reserva agéntica
+  de hoteles a pruebas en vivo en EEUU (08-2026) y **nombró los hoteles como el siguiente vertical
+  de su Universal Commerce Protocol** (Skift, 19-05-2026), con los **paquetes de viaje excluidos**
+  del checkout UCP. El hotel sigue siendo *merchant of record*.
+- **EMEA — concentración y visibilidad.** Booking Holdings supera el **70% de cuota OTA** europea y
+  está designado *gatekeeper*. El informe *Ticket to Travel* EMEA de Marriott Bonvoy (**+22.000
+  adultos, 11 mercados**) reporta que **más de la mitad** ya usó IA para planificar y que el **50%**
+  aceptaría usarla para reservar. Las startups europeas de IA de viaje levantaron **158 M$ en los
+  tres primeros trimestres de 2026**, **>20%** de la financiación europea de viaje declarada.
+- **APAC — la adopción más alta del mundo.** Entre **64% y 67%** de los viajeros de la región ya usan
+  IA para planificar (Booking.com; las dos cifras son de encuestas distintas y no son comparables
+  entre sí). Las OTA chinas despliegan IA para su expansión global; **Fliggy/Alibaba publicó un skill
+  de viaje para empotrar reserva en agentes** — y ese skill es [`alibaba-flyai/flyai`](https://github.com/alibaba-flyai/flyai), **sin licencia alguna**.
+- **LATAM — el Estado llegó antes que el canal.** **Perú** integró un asistente de viaje con IA en la
+  plataforma oficial `Peru.travel` (MINCETUR + PROMPERÚ, **04-2026**); Argentina y Chile tienen
+  planificador/asistente oficiales según un recopilatorio sectorial (fuente débil, declarado en
+  `G50-7`). Rappi empuja viaje con IA y fidelización. Un informe de proveedor sitúa el mercado
+  LATAM de IA en turismo en **~93,7 M$ (2024) → ~372,6 M$ (2029), 25,9% CAGR** — cifra de proveedor,
+  no independiente.
+
+🔵 **Y la asimetría de PRODUCTO, que no coincide con la de norma:** de los 12 agentes del censo, **10
+son de origen norteamericano o indeterminado, 1 es europeo** (`stevenmichiels/travel-mcp`, con
+horarios de ferry de Canarias — el único artefacto del censo con dato local europeo) **y 1 es APAC**
+(`alibaba-flyai/flyai`, sin licencia). **Cero LATAM.** ⛔ **LATAM NO MEDIDO como origen de producto
+en este plano: no se encontró ningún agente ni servidor MCP de viaje de autoría latinoamericana, y
+eso es una ausencia medida sobre el censo, no una afirmación sobre la región.**
+
 ## 2026-12-10 — cuadragesimonovena pasada (plano de la HABILITACIÓN PARA CONDUCIR DEL VISITANTE: el censo de repositorios da **CERO** para los dos convenios y el de código da **274 y 1.826**; los cuatro artefactos del plano eligieron **tres denominadores distintos** y el más exacto **no tiene licencia**; y la cobertura regional del único corpus MIT es **EMEA 276 / APAC 188 / LATAM 44 / Norteamérica 31**)
 
 Este fichero sigue **agentes y skills**: la obligación, la asimetría regional y el censo de producto.

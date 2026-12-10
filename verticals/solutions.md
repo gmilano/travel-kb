@@ -2554,3 +2554,40 @@ validar que el agente no afirme lo que la tabla desmiente. **Evitar los tres ver
 sin licencia pese a sus estrellas, y evitar `car-rental-php` y `Car-Rental-App-UI-Flutter` por
 abandono.** 📌 **Y no prometer la tabla de partes contratantes como derivable de datos abiertos: no lo
 es (`G49-6`).**
+
+## Dónde se enchufa el intercambio de distribución (2026-12-10, pasada 50)
+
+> Plataformas verticales reales, con licencia **leída del fichero**, sobre las que montar la capa
+> agéntica de distribución. El criterio de esta pasada: **que el repo esté vivo, que la licencia sea
+> citable y que la pieza ya opere un negocio** — no frameworks vacíos.
+
+| Plataforma | Licencia **leída** (4 números) | ★ | `pushed_at` | Rama | Qué opera y dónde se enchufa el agente |
+| --- | --- | --- | --- | --- | --- |
+| [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | 🟠 **OSL-3.0** · `LICENSE.md` 10.365 B · 8.618 ch · `46bcf3893338` | 🥇 **14.605** | **2026-12-10** | `develop` | PMS + motor de reserva + web hotelera, linaje PrestaShop. **La plataforma hotelera open source más estrellada que existe.** El agente entra por el motor de reserva |
+| [`aelassas/bookcars`](https://github.com/aelassas/bookcars) | ✅ **MIT** · 1.076 B · 859 ch · off 4,8% · `eaf9b7a559ea` | **647** | 2026-11-29 | `main` | Alquiler de coches con app móvil. **El vertical vivo, popular y permisivo del terreno** (ya registrado en la pasada 49; re-verificado hoy) |
+| [`aelassas/movinin`](https://github.com/aelassas/movinin) | ✅ **MIT** · 1.076 B · 859 ch · off 4,8% · `eaf9b7a559ea` | 234 | 2026-12-02 | `main` | Alquiler de propiedades (estancias) del mismo autor. **Mismo stack: un equipo que aprende uno opera el otro** |
+| [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | ✅ **Apache-2.0** · **`license.txt`** 11.358 B · concesión 7.717 · `c3716932c584` **MATCH** | 133 | **2026-12-10** | `develop` | PMS de hotel y alquiler corto con motor de reserva. **Licencia cambiada otra vez: las fuentes lo dan AGPL-3.0, el fichero dice Apache-2.0** |
+| [`TelivityAI/haip`](https://github.com/TelivityAI/haip) | 🟠 **Apache-2.0 de badge, TEXTO MODIFICADO** · 10.760 B · 8.182 ch · `0c21304771a1` | 65 | 2026-11-30 | `main` | PMS autoalojado: folio, tarifas, limpieza, auditoría nocturna, distribución y reserva directa. **Ver `T50-2` antes de adoptarlo** |
+| [`viljemd-hub/channel-manager`](https://github.com/viljemd-hub/channel-manager) | 🟠 **AGPL-3.0** · 34.523 B · 28.156 ch · `a3693c3e84ec` | 7 | 2026-12-03 | `main` | Channel manager autoalojado para alojamientos pequeños. **AGPL sobre un servicio alcanzado por red: léase antes de ofrecerlo como SaaS** |
+| [`ToufiqQureshi/open-channel-manager`](https://github.com/ToufiqQureshi/open-channel-manager) | ✅ **MIT** · 1.070 B · 859 ch · off 4,3% · `eaf9b7a559ea` | 0 | 2026-12-01 | `main` | Mapeo de habitaciones y tarifas, sincronización de inventario **y un simulador de OTA**. Cero dependencias externas, SQLite |
+| [`akaniklaus/channelmanager`](https://github.com/akaniklaus/channelmanager) | 🟠 **GPL-2.0** · 18.047 B · 14.590 ch · `583bd6314d72` | 84 | 🔴 **2017-04-28** | `master` | Channel manager PHP/Laravel. **Nueve años sin commits: histórico, no base** |
+
+🥇 **La pieza más infravalorada de la tabla es la de 0★:** `open-channel-manager` **trae un simulador
+de OTA**. Para construir y demostrar una integración de distribución sin credenciales de Booking ni
+de Expedia, un simulador MIT vale más que un channel manager AGPL con conexiones reales que no se
+pueden obtener en una PoC. 📌 **Y es la pieza que hace ejecutable la Receta 161.**
+
+### ⚠️ Lo que NO es open source, y se presenta como si lo fuera
+
+| Producto | Realidad medida |
+| --- | --- |
+| **PHPTRAVELS** («Travel CRM Open Source: Self-Hosted, Full Code») | 🔴 **No es OSI.** Es *source-available* y autoalojado. Su propio marketing usa «open source» en la URL |
+| `minical/minical` | 🔴 **El repo está MUERTO** (`ls-remote` sin HEAD), y una guía comercial de 2026 lo sigue listando |
+| **e-Bridge Tour** (SourceForge, soporta mensajería OTA de OpenTravel) | 🟠 Listado de **~10 años**. No verificado como vivo en esta pasada: `G50-8` |
+
+🔵 **Nota de alcance honesta:** el prompt pide verticales «como Odoo (ERP), OpenMRS (salud), Moodle
+(educación)». **En travel no existe un equivalente de ese tamaño y ese es el hecho a comunicar:** la
+plataforma hotelera open source más grande del mundo (`QloApps`, 14.605★) es **OSL-3.0**, licencia
+recíproca que muchas revisiones legales corporativas tratan como copyleft, y el resto del terreno
+vive entre 0 y 650★. **No hay un Odoo del viaje. Hay un PMS grande con licencia incómoda y un
+conjunto de piezas pequeñas con licencia limpia.**

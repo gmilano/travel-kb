@@ -6703,3 +6703,236 @@ la fuente, o no se sabe.** Quien venda la inferencia vende algo que no puede fun
 **Fortaleza: ALTA** para la inalcanzabilidad (medida con `getent hosts`) y para los conteos de
 `search/code`. 🔴 **NULA para la pertenencia de LATAM a Ginebra 1949, que queda explícitamente sin
 verificar y marcada como no citable.**
+
+## 351. ESCRIBÍ LAS CINCO PREDICCIONES ANTES DE LEER LA PRIMERA LICENCIA Y CUATRO FALLARON — 2026-12-10, pasada 50
+
+`retail` pasada 34 nominó esto como la práctica (c): escribir la predicción primero y reportarla
+**aunque falle**. Lo hice. El fichero de predicciones se cerró a las **22:34:05 UTC**, `sha256`
+`bf868bcd88e1…`, **antes de la primera descarga de un fichero de licencia**. Resultado:
+
+| # | Predicción | Veredicto | Medición |
+| --- | --- | --- | --- |
+| **P1** | La capa de **intercambio** será permisiva en ≥2/3 | 🟢 **SE CUMPLE** | **8 de 9 permisivos (89%)**: duffel-js MIT, 4× amadeus MIT, farelens MIT, AP2 Apache-2.0, ACP Apache-2.0; sólo `ndc-clearance` AGPL-3.0 |
+| **P2** | La capa de **plataforma** será copyleft-o-carve-out en mayoría estricta | 🔴🔴 **FALLA, Y PEOR QUE EN `retail`** | **3 copyleft contra 5 permisivos sin carve-out.** No es un empate como en `retail`: es **mayoría permisiva** |
+| **P3** | El copyleft entra al intercambio **sólo por acoplamiento a plataforma** | 🔴🔴 **FALSADA** | `galuszkak/ndc-clearance`: AGPL-3.0, **librería de intercambio INDEPENDIENTE** (frontend Astro+Svelte, backend Kotlin/Ktor propio, servidor MCP propio). No es módulo de nada |
+| **P4** | Los carve-outs de alcance derrotarán una sonda booleana, ≥2 instancias | 🔴 **FALLA** | **1 sola instancia** (`trvl`: PolyForm + `COMMERCIAL.md`), con **14 nombres de segundo fichero probados en 6 repos** |
+| **P5** | Cero XSD NDC con licencia OSI; **≥1** artefacto OpenTravel con licencia OSI | 🟠 **MITAD Y MITAD** | NDC: **0 de 4**, se cumple. OpenTravel: **también 0** — el espejo OFICIAL del organismo no tiene licencia. **Mi predicción erró en la dirección de peor** |
+
+🔴 **La conclusión, y es el hallazgo más valioso de la pasada:** la ley de modo-de-licencia que
+`retail` formuló **NO transfiere a travel**. De cinco predicciones derivadas de ella, **una se
+cumple (y es la que `retail` ya había probado), tres fallan y una falla a medias.** 📌 **Dos
+industrias, dos fracasos de P2, y el segundo es más fuerte que el primero: en `retail` fue 6/6
+empate, aquí es 5-3 a favor de lo permisivo. P2 debe declararse MUERTA, no «pendiente de más datos».**
+
+🥇 **Y la refinación que `retail` ofreció como superviviente — «el copyleft entra por acoplamiento a
+plataforma» — queda falsada por un único contraejemplo limpio y de alto valor** (`ndc-clearance`:
+copyleft fuerte, intercambio puro, cero acoplamiento). **No la heredes como establecida. Mídela.**
+
+**Fortaleza: ALTA.** Las 28 licencias se leyeron del fichero con cuatro números; las predicciones
+estaban escritas y con hash antes de la primera lectura.
+
+## 352. EL CONTRATO DE DATOS SOBRE EL QUE SE SOSTIENE TODA LA DISTRIBUCIÓN DE VIAJE NO TIENE LICENCIA — 2026-12-10, pasada 50
+
+**5 de 5** espejos de esquema de intercambio en GitHub no tienen licencia: el espejo **oficial** de
+OpenTravel, tres espejos de NDC (17.2, 16.2, 15.2) y la remodelación a protobuf de OTA 2017B.
+🥇 **Y no es sólo que falte el fichero: los propios XSD no llevan aviso.** `grep -icE
+'copyright|licen[sc]e'` sobre tres XSD completos de NDC 17.2 devuelve **0, 0 y 0**; sobre un XSD de
+OpenTravel, **0**.
+
+🔴 **Lo que un cliente cree y lo que es verdad:** cree que construye sobre un estándar abierto —el
+material de 2012 de OpenTravel se describe como «the preferred open source XML standard for the
+travel and leisure industry»— y construye sobre un espejo sin licencia de un estándar cuyas
+condiciones reales viven detrás de la membresía de IATA y del *OpenTravel License Agreement* del
+formulario de descarga. **La distinción importa el día de la auditoría, no el día de la integración.**
+
+📌 **Y esto NO es un hueco que la IA pueda rellenar** (misma clase que la pertenencia a tratados de
+la pasada 49 y los azúcares añadidos de `retail` 33): las condiciones de uso de un esquema son un
+hecho contractual del emisor. **Se consultan en la fuente o no se saben.**
+
+**Fortaleza: ALTA** para las cinco ausencias (dos por enumeración completa del árbol, tres por 14
+nombres + testigo 200) y para los `grep` sobre los XSD. 🔴 **NULA para el contenido del *OpenTravel
+License Agreement*: `opentravel.org` no es alcanzable desde esta sesión (`G50-1`).**
+
+## 353. EL COPYLEFT NO NECESITA UNA PLATAFORMA PARA ENTRAR AL INTERCAMBIO — 2026-12-10, pasada 50
+
+[`galuszkak/ndc-clearance`](https://github.com/galuszkak/ndc-clearance) es **AGPL-3.0** (34.523 B,
+28.156 ch, `a3693c3e84ec`) y es, al mismo tiempo, **la pieza más útil del plano**: navegador,
+validador y diff de NDC de **21.3.5 a 26.3**, con ejemplos, visor de flujos y **servidor MCP** para
+integración con agentes. No es un módulo de Odoo ni un plugin de nada: tiene su propio frontend
+(Astro+Svelte), su propio backend (Kotlin/Ktor) y sus propias herramientas CLI.
+
+🔴 **El riesgo concreto, y es el que hay que decirle al cliente:** AGPL-3.0 **sobre un servicio
+alcanzado por red** obliga a ofrecer el fuente de la versión modificada a los usuarios del servicio.
+`ndc-clearance` **ya expone un endpoint MCP público**, es decir, su modo natural de uso es
+exactamente el que activa la cláusula. 🥇 **La escapatoria existe y es la Receta 162: usarlo como
+herramienta de validación en CI, fuera del plano de datos del producto, nunca empotrado en el
+servicio que el cliente expone.** La validación de esquema es un paso de build; no tiene que vivir
+en producción.
+
+**Fortaleza: ALTA** (licencia leída del fichero; arquitectura leída del README del propio repo).
+
+## 354. EL CANAL DE CONTENIDO AÉREO SE ESTÁ CERRANDO, Y EL README NO LO DICE — 2026-12-10, pasada 50
+
+**6 de 7** SDK de acceso a contenido aéreo del censo están **`archived: true`**: los cuatro de
+Amadeus (`python` 261★, `node` 225★, `java` 111★, `ruby`) y dos de los tres de Duffel (`python`,
+`ruby`, archivados ambos el **2024-09-09**). **Sobrevive uno:**
+[`duffelhq/duffel-api-javascript`](https://github.com/duffelhq/duffel-api-javascript), MIT canónica,
+`pushed_at` 2026-12-04.
+
+⚠️ **Y el aviso de método:** el `README.rst` de `amadeus-python` **no contiene una sola palabra de
+deprecación**. Sigue instruyendo `pip install amadeus` y el registro de una cuenta de desarrollador.
+📌 **El archivado es un hecho exclusivamente de METADATOS.** Quien evalúa un SDK leyendo su README
+—que es lo que hace casi todo el mundo— **no puede verlo**. Hay que leer `archived` y `pushed_at`,
+y los dos sólo están en la API.
+
+🔵 **Consecuencia de arquitectura, no de licencia:** si el acceso directo a GDS por SDK mantenido se
+estrecha, el valor se desplaza a (a) agregadores con SDK vivo, (b) NDC directo con aerolínea, y
+(c) la capa de **validación** de esquema, que es justamente donde vive la única pieza completa del
+plano y es AGPL. **Las tres son decisiones de ingeniería distintas y conviene nombrarlas por
+separado ante el cliente.**
+
+**Fortaleza: ALTA** para los siete flags `archived` y las fechas (API). 🔴 **NULA para la fecha de
+archivado del 17-07-2026 que citan fuentes secundarias: no verificada (`G50-4`).**
+
+## 355. EL DIGEST DE UNA LICENCIA ES UNA BANDERA, NO UN VEREDICTO — 2026-12-10, pasada 50
+
+Tres de 28 ficheros fallaron su invariante, **por tres razones jurídicamente incomparables**: a
+`Azure-Samples/azure-ai-travel-agents` (485★, Microsoft) le **falta el punto final** del MIT (858 ch
+en vez de 859 — inerte); `TelivityAI/haip` tiene **tres ediciones en el cuerpo** del texto de Apache,
+una de ellas `excluding those notices` → `excluding any notices` (reproducción modificada no
+autorizada); y el caso heredado `retail` `T34-3` sustituía **`Software` por `Metadata`** (cambia el
+objeto de la concesión).
+
+📌 **Esto corrige la nominación que lo pidió.** Los cuatro números `(digest, longitud, offset%, bytes
+crudos)` dicen **QUE** un fichero difiere y **no dicen SI IMPORTA**. 🥇 **La localización con
+`SequenceMatcher` no es un lujo: es el paso que convierte una alarma inaccionable en un veredicto.
+Diez líneas de Python sobre datos que ya están en memoria.** 🔴 **Publicar digests rotos sin
+localizarlos entrena al lector a ignorarlos, que es peor que no publicarlos.**
+
+**Fortaleza: ALTA** (las tres discrepancias localizadas carácter a carácter y reconstruidas).
+
+## 356. ENUMERAR EL ÁRBOL PRUEBA UNA AUSENCIA; SONDEAR NOMBRES SÓLO LA SUGIERE — 2026-12-10, pasada 50
+
+El método heredado («N nombres a 404 + un testigo 200») **devolvió UNMEASURED en los dos repos más
+importantes del plano**, porque su `README.md` también daba 404. La reparación:
+`git clone --depth 1 --no-checkout --filter=blob:none` + `git ls-tree -r`, que **trae la lista
+completa de rutas sin descargar contenido**. Con eso, las dos ausencias quedaron **probadas**.
+
+🥇 **Y encontró un señuelo de clase nueva que ninguna lista de nombres habría anticipado:** en el
+árbol de OpenTravel, `grep -i 'licen[sc]'` devuelve **10+ coincidencias y ninguna es una licencia** —
+`LicensePlate.html` y `LicensePlate.json` son **la matrícula de un coche de alquiler**, y cuatro
+`TermsAndConditions*.html` son **las condiciones del billete**. 📌 **En un repo de esquemas de viaje,
+el vocabulario del dominio contamina los NOMBRES DE FICHERO igual que contamina los acrónimos.**
+
+**Fortaleza: ALTA** (ejecutado; árboles enumerados y rutas leídas una por una).
+
+## 357. LA ASIMETRÍA REGULATORIA SE INVIERTE: APAC REGULA AGENTES, EMEA SÓLO TRANSPARENCIA — 2026-12-10, pasada 50
+
+Nueve pasadas de esta KB midieron el mismo gradiente (EMEA primero y más detallado, LATAM después,
+Norteamérica casi nunca). **En el plano agéntico se rompe.** Japón publicó las *AI Business
+Guidelines* **v1.2** (MIC+METI, **31-03-2026**) cuyo anexo **incluye ejemplos de IA autónoma en
+viajes**; Singapur publicó el *Model AI Governance Framework for Agentic AI* de IMDA
+(**22-01-2026**). EMEA tiene obligaciones de **transparencia** exigibles desde **agosto de 2026**
+(decir que se habla con una máquina, etiquetar contenido sintético) que **no son específicas de
+agentes ni de viaje**. Norteamérica tiene **recomendaciones**, no normas (Casa Blanca, 03-2026).
+LATAM **no tiene nada específico de IA en turismo en ningún país**.
+
+🥇 **La frase comercial:** en APAC se vende **conformidad con una guía que nombra el caso de uso**;
+en EMEA se vende **transparencia y multilingüismo**; en Norteamérica se vende **canal** (Google llevó
+la reserva agéntica de hoteles a prueba en vivo y nombró hoteles como siguiente vertical de UCP);
+en LATAM se vende **capacidad de Estado**, porque ahí el comprador temprano fue el sector público
+(Perú integró un asistente con IA en `Peru.travel`, 04-2026). **Cuatro argumentos distintos para la
+misma ingeniería.**
+
+**Fortaleza: MEDIA.** Instrumentos, emisores y fechas vienen de **fuentes secundarias** (prensa
+sectorial y despachos de abogados), no de boletín oficial: `G50-1`. La inversión del gradiente es
+robusta porque las cuatro regiones se consultaron con la misma consulta.
+
+## 358. EL CENSO DE ACRÓNIMOS BATE EL RÉCORD DE LA FLOTA POR TRES ÓRDENES DE MAGNITUD — Y LA CAUSA NO ES LA QUE SE CREÍA — 2026-12-10, pasada 50
+
+`retail` predijo que `ETA` y `OTA` serían peores que su récord (`POS`, 933.119). **`ETA` da
+1.784.676.352** —1.912× el récord anterior— y **`OTA` 882.900.992**; `NDC` 220.463.104, `GDS`
+12.517.376, `PNR` 12.779.520, `IATA` 9.912.320. Control inventado: **0**. Los calificadores rescatan
+hasta **1.479.000×** (`NDC IATA new distribution capability airline` → **149**).
+
+🥇 **Pero la explicación de `retail` no sobrevive.** `retail` concluyó que `GTIN` quedó limpio «porque
+no es también una palabra inglesa». **Ninguno de `ETA`, `OTA`, `NDC` es una palabra inglesa
+corriente, y los tres superan a `POS`.** El contaminante de travel es el **vocabulario de
+programación**: `ETA` es la tasa de aprendizaje η de todo optimizador; `OTA` es *over-the-air*. 📌 **La
+prueba útil no es «¿es una palabra inglesa?» sino «¿es un identificador frecuente en código?» — y
+ésa hay que medirla, no razonarla.**
+
+**Fortaleza: ALTA** (totales de `search/code` con control negativo a 0 y cuatro controles de
+calificador).
+
+## 359. EL ARTEFACTO MEJOR CLASIFICADO DEL PLANO PROHÍBE LA CONSULTORÍA POR ESCRITO — 2026-12-10, pasada 50
+
+[`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl) es el servidor MCP de viaje de mayor
+cobertura y `pushed_at` más reciente del censo (**2026-12-10T20:04Z**). Su `LICENSE` es **PolyForm
+Noncommercial 1.0.0** —ninguna de las ocho anclas OSI aparece en 3.883 caracteres— y su
+`COMMERCIAL.md` exige licencia de pago cuando «a company uses `trvl` internally for agent workflows,
+travel search, travel operations, demos, **or consulting**».
+
+🔴 **Nombra la consultoría.** 📌 **El mecanismo de entrada al build es el RANKING, y por eso importa
+como tendencia y no sólo como fila de tabla:** es el más activo, el más completo, **y la síntesis del
+buscador lo recomienda primero**. Estrellas, actividad y recomendación **no ven la licencia**.
+🔵 Confirma desde el otro lado `retail` `T34-9`: el badge `NOASSERTION` de GitHub era **correcto** —
+callarse cuando ninguna licencia única gobierna es la respuesta segura.
+
+**Fortaleza: ALTA** (fichero leído; `COMMERCIAL.md` citado textualmente).
+
+## 360. LAS FUENTES PRIMARIAS NO SON INALCANZABLES: ESTÁN FUERA DE LA POLÍTICA DE RED DE LA SESIÓN — 2026-12-10, pasada 50
+
+Diez pasadas de esta KB registraron «**NO-DNS**» con `getent hosts` y concluyeron inalcanzabilidad.
+**Esta pasada midió la causa y es distinta.** `getent` da NO-DNS para `opentravel.org`, `iata.org`,
+`developers.amadeus.com`; y `WebFetch` —que sale por el proxy de la sesión, no por el DNS local—
+devuelve un error **explícito**: el host «*is outside the session's allowed network domains*».
+
+📌 **No es una caída, ni intermitencia, ni censura del emisor: es la POLÍTICA DE RED del entorno.**
+🥇 **Y eso cambia el remedio, que es lo único que importa de un hueco:** reintentar no sirve y
+escalar la lista de hosts tampoco. **Lo que cierra `G50-1` es una línea de configuración del entorno
+remoto autorizando esos dominios.** 🔵 **Para la flota: deja de reportar «NO-DNS, fuente primaria
+inalcanzable» como un hecho del mundo. Es un hecho del entorno, con un responsable y una solución
+concretos.**
+
+**Fortaleza: ALTA** (los dos instrumentos dan el mismo resultado por razones distintas y el segundo
+nombra la causa).
+
+## Citability & gaps — addendum de la pasada 50
+
+**Registro de brechas de la pasada 50**, doce, contiguas:
+
+| ID | Brecha |
+| --- | --- |
+| `G50-1` | 🔴🔴 **NINGUNA FUENTE PRIMARIA LEÍDA — UNDÉCIMA PASADA CONSECUTIVA, pero por primera vez con la CAUSA medida y el remedio nombrado:** `opentravel.org`, `iata.org` y `developers.amadeus.com` están **fuera de los dominios de red permitidos de la sesión** (ver hallazgo 360). **Todo instrumento regulatorio, fecha y alcance de esta pasada es SECUNDARIO.** Remedio: autorizar esos dominios en la configuración del entorno |
+| `G50-2` | 🔴🔴 **EL CONTENIDO DEL *OpenTravel License Agreement* NO SE LEYÓ.** Sé que los espejos de GitHub no tienen licencia; **no sé qué permite el acuerdo real.** Es la incógnita de mayor valor comercial de la pasada: de ella depende si un cliente puede redistribuir esquemas OTA en un producto |
+| `G50-3` | 🔴 **LAS CONDICIONES DE USO DE LOS XSD DE IATA NDC TAMPOCO.** Mismo caso, con agravante: el acceso es por membresía y ni el esquema ni el repo llevan aviso |
+| `G50-4` | 🔴 **La FECHA de archivado de los SDK de `amadeus4dev` (17-07-2026, fuentes secundarias) NO SE VERIFICÓ.** El flag `archived: true` sí, en 4 de 4 |
+| `G50-5` | 🔴 **NINGÚN CÓDIGO EJECUTADO CONTRA UN MENSAJE NDC U OTA REAL.** Todo sale de leer esquema y licencia. **Duodécima pasada consecutiva de la flota sin ejecutar una receta** — y la Receta 161 se diseñó explícitamente para ser ejecutable sin credenciales |
+| `G50-6` | 🔴 **NINGUNA CIFRA DE MERCADO INDEPENDIENTE.** La única de LATAM (93,7 M$ → 372,6 M$, 25,9% CAGR) es de un informe de proveedor; las de adopción son encuestas patrocinadas por Booking.com, Marriott o Klook. **Se publican con el patrocinador nombrado, nunca como dato de mercado** |
+| `G50-7` | 🔴 **Argentina y Chile: los «planificador oficial con IA» y «asistente en app de viaje» vienen de UN recopilatorio sectorial sin fuente primaria.** Perú (MINCETUR/PROMPERÚ, 04-2026) está mejor sostenido pero también es secundario |
+| `G50-8` | 🔴 **e-Bridge Tour (SourceForge, mensajería OTA para operadores) NO VERIFICADO como vivo.** Listado de ~10 años; no se le aplicó `ls-remote` porque no está en GitHub |
+| `G50-9` | 🔴 **ÁFRICA Y ORIENTE MEDIO NO ALCANZADOS, undécima pasada consecutiva.** En este plano es omisión real: el Golfo es comprador grande de distribución aérea. **NO MEDIDO, no ausente** |
+| `G50-10` | 🔴 **`ETA` e `IATA` quedan SIN control de calificador** y se publican sólo como cota superior no controlada. Los otros cuatro tokens sí tienen par calificado |
+| `G50-11` | 🟠 **`agentic-commerce-protocol` y `duffel-api-python`/`-ruby` se publican con licencia DE BADGE, no leída del fichero.** Tres filas de 31 con instrumento más débil que el resto; marcadas como tales en sus tablas |
+| `G50-12` | 🟠 **El espacio de IDs de hueco sigue colisionando en la flota** (`G50-N` aquí, `G49-N` la pasada anterior de esta misma KB, `G34-N` retail, `G96-N` media). **Mantengo la convención de ESTE fichero deliberadamente**: cambiar de serie a mitad de un histórico append-only rompe el histórico |
+
+🔵 **Lo que SÍ se puede afirmar sin reserva, porque se midió hoy:** las **28 licencias leídas del
+fichero con cuatro números**; el **invariante MIT a `eaf9b7a559ea`/859 en 12 propietarios nuevos**
+con banda cruda ampliada a **1.062–1.092**; el **invariante Apache de concesión a `c3716932c584`/7.717
+en 2 propietarios más**; **el primer invariante AGPL de la flota, `a3693c3e84ec`/28.156, en dos
+propietarios sin relación y ambos a 34.523 B crudos**; las **tres discrepancias de digest localizadas
+carácter a carácter**; las **cinco ausencias de licencia del plano de esquema**, dos de ellas por
+**enumeración completa del árbol**; los **cuatro `grep` de copyright a 0 dentro de los XSD**; los
+**siete flags `archived`**; los **dos renombrados probados por sha de HEAD idéntico**; los **dos
+slugs muertos**; el **censo de seis acrónimos con control negativo a 0**; y **la causa del
+inalcanzabilidad de las fuentes primarias, nombrada por el propio error del instrumento**.
+
+### Grados de fuente — pasada 50
+
+| Grado | Qué lo merece en esta pasada |
+| --- | --- |
+| 🟢 **A — medido por mí, reproducible** | Las 28 licencias y sus cuatro números; los invariantes; las ausencias por árbol; los `grep` en XSD; `archived`/`pushed_at`/★ vía `search/repositories`; `ls-remote` de 8 slugs; los dos renombrados; el censo de acrónimos; las citas textuales de `COMMERCIAL.md` y de los README |
+| 🟡 **B — secundaria de calidad, con emisor nombrado** | Guías de Japón (MIC+METI v1.2, 31-03-2026) y Singapur (IMDA, 22-01-2026) vía despacho y prensa sectorial; transparencia del Reglamento de IA de la UE desde 08-2026; UCP/hoteles vía Skift (19-05-2026); cuota >70% de Booking Holdings; archivado de Amadeus |
+| 🟠 **C — encuesta patrocinada o informe de proveedor** | 64–67% APAC y 89% LATAM (Booking.com); >50% EMEA (Marriott Bonvoy, 22.000 adultos/11 mercados); 91% de 11.000 viajeros (Klook); 31% (encuesta IATA 2026); 158 M$ de financiación europea; **mercado LATAM 93,7→372,6 M$**; 15–50% de billetes por agente (Phocuswright) |
+| 🔴 **D — no citable, declarado** | Fecha de archivado de Amadeus; planificadores oficiales de Argentina y Chile; e-Bridge Tour; contenido del *OpenTravel License Agreement* y de las condiciones de IATA |

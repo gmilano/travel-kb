@@ -11,6 +11,118 @@ updated: 2026-12-10
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-10 — quincuagésima pasada (plano del intercambio de distribución: **el digest de licencia es una BANDERA, NO UN VEREDICTO** — tres discrepancias medidas, tres significados jurídicos distintos; un instrumento NUEVO que convierte «404 repetidos» en ausencia PROBADA; y el 403 de `repos/` resulta tan ambiguo como el 422 de `search/`)
+
+Este fichero sigue **repos de infraestructura y plataforma** más la **metrología del instrumento**.
+Para la obligación y el censo de producto ver `agents/trending.md`.
+
+### 🥇🥇🥇 `T50-2` — EL DIGEST ES UNA BANDERA, NO UN VEREDICTO: TRES DISCREPANCIAS, TRES SIGNIFICADOS
+
+`retail` pasada 34 cerró con la nominación (a): publicar `(digest, longitud, offset%, bytes crudos)`
+para toda licencia. **Lo hice en 28 repos, y el resultado obliga a refinar la propia nominación.**
+Tres ficheros fallaron el invariante. **Los tres por razones jurídicamente incomparables:**
+
+| Caso | Medición | Qué era, localizado con `SequenceMatcher` | ¿Importa? |
+| --- | --- | --- | --- |
+| `retail` `T34-3` — `agent-central-mcp` | 859 ch ✅, digest `2f46eda6c3f4` ❌ | **`Software` → `Metadata`**, 9 veces. Sustitución de término, **neutra en longitud por construcción** | 🔴 **SÍ. Cambia el objeto de la concesión.** La longitud no lo ve |
+| 🥇 **NUEVO — [`Azure-Samples/azure-ai-travel-agents`](https://github.com/Azure-Samples/azure-ai-travel-agents)** (485★, Microsoft) | **858 ch** ❌, digest `ca46018cfdd8` ❌ | **Falta el PUNTO FINAL.** `...DEALINGS IN THE SOFTWARE.` → `...DEALINGS IN THE SOFTWARE`. Una sola supresión de 1 carácter al final | 🟢 **NO. Jurídicamente inerte.** Es MIT |
+| 🥇 **NUEVO — [`TelivityAI/haip`](https://github.com/TelivityAI/haip)** (badge Apache-2.0) | concesión **8.182 ch** ❌, digest `0c21304771a1` ❌ | **Tres ediciones en el CUERPO** + 461 ch de aviso añadidos al final: dos inserciones de `the` (definiciones de *Contribution*/*Contributor*) y **`excluding those notices` → `excluding any notices`** en la cláusula 4(d) del aviso NOTICE | 🟠 **INTERMEDIO.** Semánticamente casi equivalente, pero es **reproducción MODIFICADA del texto de Apache**, no autorizada |
+
+📌 **LA LECCIÓN, Y ES UNA CORRECCIÓN A LA NOMINACIÓN QUE LA PIDIÓ:** los cuatro números dicen **QUE**
+un fichero difiere; **NO dicen SI IMPORTA**. Un digest roto cubrió aquí un punto final ausente
+(irrelevante), una cláusula reescrita (discutible) y un objeto de concesión sustituido
+(grave). 🥇 **Por tanto la localización con `SequenceMatcher` NO es opcional: es el paso que separa
+«le falta un punto» de «cambiaron la palabra Software». Publicar un digest roto sin localizarlo
+produce una alarma que el cliente no puede accionar — y, peor, invita a descartarla.**
+🔵 **Coste del paso: diez líneas de Python y una descarga que ya tenías en memoria.**
+
+⚠️ **Y el aviso sobre el badge, que confirma `retail` `T34-9` desde el otro lado:** GitHub badgeó
+`haip` como **Apache-2.0 limpio** pese a las tres ediciones del cuerpo, y badgeó el Azure como **MIT**
+pese al carácter ausente. **El badge tolera la edición del cuerpo. La longitud tolera la sustitución
+de término. Sólo el digest ve las tres — y sólo la localización las clasifica.**
+
+### 🥇🥇🥇 `T50-5` — EL INSTRUMENTO NUEVO: ENUMERAR EL ÁRBOL PRUEBA LA AUSENCIA; 404 REPETIDOS SÓLO LA SUGIEREN
+
+La flota lleva varias pasadas declarando ausencia de licencia con «N nombres a 404 + un testigo 200».
+**Esta pasada chocó con su límite y lo resolvió.** `OpenTravel/OpenTravel-Specifications` y
+`jeevanpingali/ndc-xsd-162` dieron **404 también en el testigo `README.md`** — es decir, el método
+devolvió **UNMEASURED** justo en los dos repos más importantes del plano.
+
+🟢 **La reparación, y es barata:**
+
+```
+git clone --depth 1 --no-checkout --filter=blob:none "https://github.com/$OWNER/$REPO" dir
+git -C dir ls-tree -r HEAD --name-only | grep -iE 'licen[sc]|copying|notice'   # revisar la RUTA, no el match
+```
+
+`--filter=blob:none` **descarga el árbol sin el contenido de los ficheros**. Resultado: la lista
+COMPLETA de rutas del repo por unos kilobytes. **Enumerar no es sondear: una ausencia sobre el árbol
+completo es una ausencia PROBADA, no inferida de una lista de nombres adivinados.**
+
+🥇 **Y encontró de paso un señuelo que ninguna lista de nombres habría previsto.** El `grep` de
+`licen[sc]` sobre el árbol de OpenTravel devuelve **10+ coincidencias y NINGUNA es una licencia**:
+
+| Ruta hallada | Qué es en realidad |
+| --- | --- |
+| `.../documentation/Ground_2_0_0/LicensePlate.html` | 🔴 **La MATRÍCULA de un vehículo** de alquiler |
+| `.../json/examples/Ground_2_0_0/LicensePlate.json` | 🔴 Ídem, ejemplo JSON |
+| `.../Order_3_0_0/TermsAndConditions*.html` (4 ficheros) | 🔴 **Condiciones del billete**, no del software |
+
+📌 **Señuelo de clase nueva: en un repo de esquemas de VIAJE, `licen[sc]e` significa `LicensePlate`
+y `TermsAndConditions` significa condiciones comerciales de la reserva.** El dominio contamina el
+nombre del fichero igual que contamina el acrónimo. **Hay que mirar la ruta completa, no el match.**
+
+### 🔴 `T50-1` — EL 403 DE `repos/` ES TAN AMBIGUO COMO EL 422 DE `search/`, Y DOS RENOMBRADOS MÁS
+
+`retail` `T34-1` midió que `search/repositories?q=repo:OWNER/NAME` devuelve **422 idéntico** para un
+repo inventado, un slug equivocado y un repo vivo cuyo propietario fue renombrado. **Esta pasada
+reproduce eso y añade el gemelo:**
+
+🔴 **`gh api repos/OWNER/NAME` devuelve un 403 LITERALMENTE IDÉNTICO** para
+`duffelhq/duffel-api-javascript` (vivo, 61★) y para un repo inventado. Es el ámbito de GitHub de la
+sesión, no una afirmación sobre el repo. **Por eso la flota usa `search/repositories`: no es
+preferencia, es la única vía no rechazada.** 📌 **Dos endpoints, dos códigos de estado, la misma
+patología: un estado sobrecargado que no distingue «no existe» de «no puedes verlo».**
+
+**Censo de 422 de esta pasada: 8 slugs. 4 VIVOS, 2 MUERTOS, 2 controles inventados (muertos).**
+
+| Slug con 422 | `git ls-remote` | Veredicto |
+| --- | --- | --- |
+| `amadeus4dev/amadeus-ruby` | HEAD `856cba06d592` | 🟢 **VIVO**, ausente del índice |
+| `travelswitch/farelens` | HEAD `58fd4dc5d1d2` | 🟢 **VIVO**, y sin resultados ni por palabra clave |
+| `shokki-engineering/protobuf-ota` | HEAD `0ea88dca1693` | 🟢 **VIVO — RENOMBRADO** |
+| `yealexchen/flyai` | HEAD `214bfcc62740` | 🟢 **VIVO — RENOMBRADO** |
+| `minical/minical` | sin HEAD | 🔴 MUERTO (citado por una guía comercial de 2026) |
+| `Travel-Code-Inc/mcp-travelcode` | sin HEAD | 🔴 MUERTO |
+| 2 controles inventados | sin HEAD | 🟢 **Controles correctos** |
+
+🟢 **Los dos renombrados, PROBADOS por sha de HEAD idéntico** (el método de `retail` para `vendure`):
+
+- `shokki-engineering/protobuf-ota` == `shokki-technologies/protobuf-ota` → **ambos `0ea88dca1693…`**
+- `yealexchen/flyai` == `alibaba-flyai/flyai` → **ambos `214bfcc62740…`**
+
+⚠️ **El segundo tiene consecuencia editorial real: la búsqueda web atribuyó el mismo repo a un
+individuo (`yealexchen`) y a una organización corporativa (`alibaba-flyai`) en dos resultados
+distintos, sin señalar que son el mismo árbol.** Citar `yealexchen/flyai` es citar un redirect; el
+slug indexado es `alibaba-flyai/flyai`. 🔵 **Quinta pasada consecutiva de la flota en que un control
+negativo salva una publicación: mis dos controles dieron 422 Y los cuatro vivos también, que es la
+señal de que el código de estado está sobrecargado.**
+
+### ⚠️ Correcciones de canal: tres repos que una fuente de 2026 presentó como vivos
+
+| Lo que dice la fuente | Lo medido |
+| --- | --- |
+| `minical/minical` — «PMS open source con motor de reserva» (guía comercial 2026) | 🔴 **MUERTO** |
+| `Kamra-PMS/kamra-pms` — **AGPL-3.0** (resultado de búsqueda web) | 🟠 **Apache-2.0 hoy**, leída de `license.txt`, concesión 7.717 `c3716932c584`. **Esta KB ya registró un cambio de licencia de Kamra en 48 h; es el segundo** |
+| «HAIP es el único PMS Apache-2.0» (ProductHunt/SourceForge) | 🟠 Apache-2.0 **de badge**, pero **texto modificado en tres puntos del cuerpo** (`T50-2`) |
+
+🥇 **`T50-6` — EL TESTIGO EN MINÚSCULA VUELVE A PAGAR, TERCERA VEZ EN LA FLOTA.** `Kamra-PMS`
+sirve **`license.txt` en minúscula**; una sonda sólo en mayúsculas lo publica como sin licencia.
+`retail` `T34-8` lo midió en `erpnext` y `woocommerce`. **Confirmado en una tercera industria: probar
+SIEMPRE en los dos casos.** ⚠️ **Y `default_branch` volvió a atrapar: `Qloapps/QloApps` y
+`Kamra-PMS/kamra-pms` sirven en `develop`, no en `main`/`master`** — un `raw.githubusercontent` a
+`main` devuelve 404 en los dos y simula una ausencia.
+
 ## 2026-12-10 — cuadragesimonovena pasada (plano de la habilitación para conducir: **tres clases de señuelo nuevas y las tres son colisiones de ACRÓNIMO O DE DOMINIO, no de tema**; el invariante MIT v14 reproduce en una **tercera** industria y su banda de bytes crudos se ENSANCHA; y el modo 63.º de fallo de licencia **se reproduce textualmente**)
 
 Este fichero sigue **repos de infraestructura y plataforma** más la **metrología del instrumento**.

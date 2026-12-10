@@ -2406,6 +2406,46 @@ de parámetros falla en LATAM. Ninguna arregla la otra.**
    con los DMV es trabajo de campo acotado y es el insumo de un producto.
 4. 🔴 **No vendible todavía:** ninguna cifra de mercado, licitación ni precio se encontró para este
    plano en la región (`G49-5`).
+
+#### Añadido 2026-12-10 (pasada 50) — el intercambio de distribución en North America: el canal se mueve por PRODUCTO, no por norma
+
+**La región no tiene obligación y tiene la mayor presión comercial del mundo.** No existe ley federal
+de IA; lo que hay son **recomendaciones legislativas** de la Casa Blanca para un marco nacional
+(**marzo de 2026**) — recomendaciones, no obligaciones. Entretanto el canal se movió solo: Google
+llevó la **reserva agéntica de hoteles a prueba en vivo en EEUU** (08-2026) y **nombró los hoteles
+como el siguiente vertical de su Universal Commerce Protocol** (Skift, 19-05-2026), con los
+**paquetes de viaje excluidos** del checkout UCP y el hotel como *merchant of record*. Phocuswright
+proyecta que los agentes podrían reservar entre el **15% y el 50%** de los billetes aéreos en dos
+años; Deloitte sitúa el uso de IA generativa en **~1 de cada 4 viajeros**, con el uso en
+planificación **triplicado entre 2023 y 2025**.
+
+**Censo de la región.** 🔵 **Es la región con más producto y la que más expuesta queda al cierre del
+canal.** De los 12 agentes y servidores MCP del censo, **10 son de origen norteamericano o
+indeterminado**. Y los **6 de 7 SDK de contenido aéreo archivados** (4 de Amadeus, 2 de Duffel) son
+exactamente las piezas sobre las que se construyeron las integraciones de esta región.
+
+##### Oportunidades — intercambio de distribución · North America
+
+1. 🥇🥇🥇 **Migración de SDK archivado a vía viva, como oferta con fecha.** Hay **597★ acumuladas**
+   en SDK de Amadeus en sólo-lectura (`python` 261, `node` 225, `java` 111) cuyo README **no dice que
+   estén archivados**. El argumento no es de cumplimiento, es de riesgo operativo: un SDK en
+   sólo-lectura no recibirá el próximo cambio de la API. Destino limpio:
+   [`duffelhq/duffel-api-javascript`](https://github.com/duffelhq/duffel-api-javascript), **MIT
+   verificada en bytes y el único vivo**.
+2. 🥇🥇 **Preparación para UCP/AP2 en hoteles, mientras la ventana está abierta.** Google nombró
+   hoteles como el siguiente vertical y los **paquetes siguen fuera**: un operador de paquetes tiene
+   margen, un hotelero no. Piezas: [`AP2`](https://github.com/google-agentic-commerce/AP2)
+   (Apache-2.0, concesión `c3716932c584`) y ACP en paralelo, para no apostar a un rail.
+3. 🥇 **Auditoría de licencia del stack agéntico, vendible en una semana.** En esta región está el
+   artefacto que **prohíbe la consultoría** (`trvl`, PolyForm Noncommercial) y el sample de Microsoft
+   con el **digest MIT roto**. Un informe con los cuatro números por dependencia es un entregable
+   corto y defendible.
+4. 🔴 **No vendible como cumplimiento.** Sin norma federal, el discurso regulatorio **no cierra una
+   venta aquí**; cierra en APAC. El argumento de esta región es canal y riesgo de SDK.
+
+⛔ **NO MEDIDO en esta región:** ninguna cifra de licitación, contrato ni precio; y el calendario real
+de UCP para hoteles más allá del anuncio (fuente secundaria). Silencio aquí significa **no medido**,
+no ausencia.
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -4702,6 +4742,51 @@ en inglés: los cuatro tokens locales del plano (`internationaler fuehrerschein`
 5. 🔴 **No citable:** toda la tabla de arriba es **terciaria** (leída de código sin licencia de un
    tercero). Ninguna fila puede marcarse `primary`: `eur-lex.europa.eu` no fue consultado
    directamente y los seis hosts oficiales del plano dieron NO-DNS (`G49-1`).
+
+#### Añadido 2026-12-10 (pasada 50) — el intercambio de distribución en EMEA: la única región con obligación exigible, y la más concentrada
+
+**EMEA es la única de las cuatro con una obligación ya exigible sobre el agente**, aunque sea
+genérica: las **obligaciones de transparencia** del Reglamento de IA de la UE son exigibles desde
+**agosto de 2026** — decir al cliente que está hablando con una máquina y etiquetar el contenido
+sintético. **No son específicas de agentes ni de viaje** (a diferencia de APAC, ver su sección).
+El Reino Unido mantiene un enfoque más ligero.
+
+**La estructura del mercado es el otro hecho:** Booking Holdings supera el **70% de cuota OTA**
+europea y está designado *gatekeeper*. El informe *Ticket to Travel* EMEA de Marriott Bonvoy
+(**+22.000 adultos, 11 mercados**) reporta que **más de la mitad** de los viajeros EMEA ya usó IA
+para planificar y que el **50%** aceptaría usarla para reservar. Las startups europeas de IA de viaje
+levantaron **158 M$ en los tres primeros trimestres de 2026**, **más del 20%** de la financiación
+europea de viaje declarada en el año. 🔴 **Y el riesgo que la prensa sectorial señala con nombre: los
+hoteles independientes europeos pueden quedar invisibles en la respuesta del agente antes de haber
+competido por la reserva.**
+
+**Censo de la región.** 🔵 **EMEA aporta exactamente UN artefacto al censo de 12**, y es revelador:
+[`stevenmichiels/travel-mcp`](https://github.com/stevenmichiels/travel-mcp) (MIT, 1.072 B) — **el
+único del censo que incorpora un dato local europeo** (horarios de ferry de Canarias) — y su propio
+README dice **«not maintained»**.
+
+##### Oportunidades — intercambio de distribución · EMEA
+
+1. 🥇🥇🥇 **Transparencia y multilingüismo como un mismo entregable.** La obligación de agosto de 2026
+   y la realidad de una docena de idiomas se resuelven en la misma capa. Pieza exacta:
+   [`travelswitch/farelens`](https://github.com/travelswitch/farelens) (**MIT**, 1.069 B, 859 ch,
+   `eaf9b7a559ea`), que convierte reglas de tarifa en explicación multilingüe **con el LLM del
+   cliente** — es decir, sin enviar la regla a un tercero, que es el otro problema europeo.
+2. 🥇🥇 **Visibilidad agéntica para el hotel independiente, como producto de asociación hotelera.**
+   El comprador natural no es el hotel suelto sino el consorcio o la asociación regional. Base
+   técnica: `ToufiqQureshi/open-channel-manager` (**MIT**, trae **simulador de OTA**) para demostrar
+   el alta de inventario sin credenciales de Booking.
+3. 🥇 **Due diligence de copyleft, que aquí es más pesada que en otras regiones.** El único validador
+   NDC completo es **AGPL-3.0** y el channel manager europeo del censo
+   ([`viljemd-hub/channel-manager`](https://github.com/viljemd-hub/channel-manager)) **también**
+   (34.523 B, `a3693c3e84ec`). La Receta 162 es la respuesta vendible: AGPL en build, no en servicio.
+4. 🟠 **Cautela con la cifra de adopción.** El >50% de EMEA es de una encuesta **patrocinada por una
+   cadena hotelera**; úsese con el patrocinador nombrado (`G50-6`).
+
+⛔ **NO MEDIDO en esta región:** el texto primario del Reglamento de IA no se leyó (`G50-1`); el
+alcance exacto de la obligación de etiquetado aplicado a una respuesta de agente de viaje es
+**interpretación secundaria**, no criterio de un regulador. **África y Oriente Medio, dentro del
+nombre «EMEA», NO FUERON ALCANZADOS** (`G50-9`) — y en este plano el Golfo es comprador grande.
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -6837,6 +6922,51 @@ jurisdicciones aquí (Japón, Australia, Nueva Zelanda).
 5. 🔴 **No citable:** las sanciones de Taiwán y Vietnam vienen del **canon de un tercero** que a su vez
    cita fuentes secundarias (`G49-4`). Japón y Corea no fueron consultados en fuente oficial:
    `www.jaf.or.jp` dio NO-DNS.
+
+#### Añadido 2026-12-10 (pasada 50) — el intercambio de distribución en APAC: 🥇 LA ÚNICA REGIÓN CON GOBERNANZA ESCRITA PARA AGENTES, Y NOMBRA EL CASO DE USO DE VIAJE
+
+🥇🥇🥇 **Esto invierte el gradiente regional que esta KB midió durante nueve pasadas** (EMEA primero
+y más detallado, LATAM después, Norteamérica casi nunca). **En el plano agéntico, APAC va delante:**
+
+| Jurisdicción | Instrumento | Fecha | Por qué importa en travel |
+| --- | --- | --- | --- |
+| 🥇 **Japón** | *AI Business Guidelines* **v1.2**, MIC + METI | **31-03-2026** | **Su anexo incluye ejemplos de IA autónoma en VIAJES** y gestión de riesgo de agentes. **Es el único instrumento del mundo que nombra este caso de uso** |
+| 🥇 **Singapur** | IMDA, *Model AI Governance Framework for Agentic AI* | **22-01-2026** | Marco específico de agentes. Singapur **no tiene ley de IA**: gobierna por guía sectorial |
+| Singapur | CSA, adenda de seguridad de IA agéntica (consulta pública) | 10-2025 | Seguridad del agente, no sólo gobernanza |
+| Australia | *AI Safety Institute* anunciado | 11-2025, operación a inicios de 2026 | Evaluación y pruebas de riesgo. **No específico de viaje** |
+
+**Y la adopción es la más alta del mundo:** entre el **64% y el 67%** de los viajeros de la región ya
+usan IA para planificar (Booking.com; dos encuestas distintas, no comparables entre sí). Las OTA
+chinas despliegan IA para su expansión global, y **Fliggy/Alibaba publicó un skill de viaje para
+empotrar reserva en agentes de terceros**.
+
+**Censo de la región.** 🔴 **APAC aporta UN artefacto al censo de 12, es el skill de Fliggy, y NO
+TIENE LICENCIA:** [`alibaba-flyai/flyai`](https://github.com/alibaba-flyai/flyai) — 14 nombres de
+fichero probados, `package.json` de 699 B **sin campo `license`**. ⚠️ **Además está RENOMBRADO:** la
+búsqueda web lo atribuye a `yealexchen/flyai` y a `alibaba-flyai/flyai` como si fueran dos cosas;
+son el mismo árbol, **probado por sha de HEAD idéntico (`214bfcc62740…`)**.
+
+##### Oportunidades — intercambio de distribución · APAC
+
+1. 🥇🥇🥇 **Conformidad agéntica demostrable, que sólo se puede vender aquí.** Japón y Singapur dan
+   algo que ni EMEA ni Norteamérica tienen: **un documento oficial contra el que auditar un agente de
+   viaje**. Entregable: matriz de control agente-por-agente contra las guías de MIC+METI v1.2 y de
+   IMDA, con los mandatos de [`AP2`](https://github.com/google-agentic-commerce/AP2) (Apache-2.0)
+   como evidencia técnica de autoridad delegada. 📌 **El argumento que en Norteamérica no cierra
+   nada, aquí es el argumento principal.**
+2. 🥇🥇 **El hueco de licencia del skill de Fliggy es una oportunidad, no un defecto ajeno.** El único
+   artefacto APAC del censo no es adoptable por una ingeniería corporativa. Construir el equivalente
+   permisivo —adaptador MCP de reserva para superapp— es trabajo acotado con comprador identificado.
+3. 🥇 **Integración con superapps, que es el canal propio de la región.** La reserva no empieza en
+   una OTA sino dentro de una superapp; el adaptador MCP es la pieza que falta y
+   `Spoofkapoof/travel-mcp-server` (**MIT**, 1.080 B) es la base permisiva más limpia del censo.
+4. 🟠 **Cautela de fuente.** Las cuatro fechas regulatorias vienen de **prensa sectorial y notas de
+   despacho**, y la guía japonesa se leyó **a través de un resumen en japonés traducido**, no del
+   original (`G50-1`).
+
+⛔ **NO MEDIDO en esta región:** India, Corea e Indonesia **no aparecieron** en ninguna consulta de
+este plano; la sanción a Trip.com que citan las fuentes es de **derecho de competencia, no de IA**, y
+no se usa aquí; ningún dato de contrato o licitación. **Silencio = no medido.**
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -9103,6 +9233,56 @@ Norteamérica está aún más desatendida.
    **Hueco limpio y acotado.**
 6. 🔴 **No vendible todavía:** ni cifra de mercado, ni licitación, ni precio en la región (`G49-5`);
    y la pertenencia de Argentina a cualquiera de los dos convenios es **desconocida** (`G49-13`).
+
+#### Añadido 2026-12-10 (pasada 50) — el intercambio de distribución en LATAM: el Estado llegó antes que el canal, y el censo de producto da CERO
+
+**Ningún país latinoamericano tiene norma específica de IA en turismo.** Lo que hay es protección de
+datos y derecho frente a decisiones automatizadas, y una pieza de calendario que sí afecta a un
+proyecto: 🔴 **Chile APLAZÓ la entrada en vigor de la Ley 21.719 de protección de datos hasta el
+15-10-2027** (por la Ley 21.855, publicada el **23-11**), lo que mueve el cronograma de cualquier
+despliegue que contaba con ella. Brasil: la **ANPD** presentó el primer informe parcial de su
+*sandbox* regulatorio de IA y datos. **México, Argentina, Perú y Chile** reconocen derechos frente a
+decisiones automatizadas, prohibiendo la decisión sin intervención humana cuando produce efectos
+jurídicos no deseados — 🥇 **y ése, no la IA, es el gancho jurídico real de este plano: un agente que
+confirma o deniega una reserva automáticamente está tomando una decisión automatizada.**
+
+**El comprador temprano fue público.** **Perú** integró un asistente de viaje con IA en la plataforma
+oficial `Peru.travel` (MINCETUR + PROMPERÚ, **04-2026**). Argentina y Chile tienen planificador y
+asistente oficiales según un recopilatorio sectorial (**fuente débil**, `G50-7`). En privado, Rappi
+empuja viaje con IA y fidelización. Un informe **de proveedor** sitúa el mercado LATAM de IA en
+turismo en **~93,7 M$ (2024) → ~372,6 M$ (2029), 25,9% CAGR**; una encuesta **patrocinada por
+Booking.com** da a LATAM la **mayor familiaridad con IA del mundo (89%)**, y Skift atribuye la
+adopción rápida a un recorrido de planificación más guiado por búsqueda y menos por plataforma.
+
+**Censo de la región.** 🔴🔴 **CERO.** De los 12 agentes y servidores MCP verificados, **ninguno es de
+autoría latinoamericana**; de las 8 plataformas verticales, **ninguna**. **Es una ausencia MEDIDA
+sobre el censo de esta pasada, no una afirmación sobre la capacidad de la región** — pero es la
+cuarta vez que esta KB la mide y conviene decirla sin adornos.
+
+##### Oportunidades — intercambio de distribución · LATAM
+
+1. 🥇🥇🥇 **La decisión automatizada es el encuadre jurídico correcto, y es el que nadie está
+   usando.** Vender «cumplimiento de IA» en LATAM no tiene norma detrás; vender **intervención
+   humana demostrable sobre una reserva denegada** sí la tiene, en cuatro países. Pieza técnica:
+   mandatos de [`AP2`](https://github.com/google-agentic-commerce/AP2) (Apache-2.0) + registro de
+   decisión con punto de intervención humana explícito.
+2. 🥇🥇 **El Estado como comprador de referencia, que aquí es un hecho y no una hipótesis.** Perú ya
+   compró (`Peru.travel`, 04-2026). Un asistente oficial de destino, con el corpus de reglas del
+   viajero y el simulador de OTA (`ToufiqQureshi/open-channel-manager`, **MIT**) para integrar
+   inventario local, es un entregable replicable ministerio a ministerio.
+3. 🥇 **El cronograma chileno es una conversación comercial inmediata.** El aplazamiento de la Ley
+   21.719 a **octubre de 2027** cambia la planificación de cualquier cliente chileno que la tuviera
+   en su hoja de ruta para 2026: hay que decírselo, y es un motivo legítimo de contacto.
+4. 🥇 **Cerrar el cero del censo.** No hay un solo artefacto de viaje agéntico de autoría
+   latinoamericana con licencia citable. **Publicar uno —adaptador MCP para distribución regional,
+   MIT— es barato, visible y es posicionamiento de estudio, no sólo código.**
+5. 🔴 **No vendible todavía:** ninguna cifra independiente de mercado. La única disponible es de
+   proveedor y la de adopción está patrocinada por un operador (`G50-6`).
+
+⛔ **NO MEDIDO en esta región:** Brasil y México **no aportaron ningún instrumento específico de
+turismo** a este plano pese a consulta directa en español; el estado del expediente legislativo
+mexicano de IA quedó **sin detalle**; y no se verificó ninguno de los asistentes oficiales de
+Argentina y Chile en fuente primaria.
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -10869,3 +11049,69 @@ confirmadas con testigo 200 en 5 de 5**; **los tres señuelos leídos resultado 
 (`IDP` 10/10 identidad, `1949_geneva` derecho humanitario y mods, `internationalDrivingPermit` 9/12
 nombres de dominio); **el badge correcto en 6 de 6**; y **que China no es parte de ningún convenio,
 verificado por dos vías independientes, una de ellas el código de un tercero**.
+
+## Market size — addendum de la pasada 50 (intercambio de distribución y capa agéntica)
+
+🔴 **ESTA PASADA NO PUBLICA UNA CIFRA DE MERCADO PARA SU PLANO, Y DECLARA POR QUÉ.** Lo que se
+encontró no es dimensionamiento:
+
+| Cifra hallada | Por qué NO es un tamaño de mercado |
+| --- | --- |
+| **15–50% de los billetes aéreos reservados por agentes en dos años** (Phocuswright) | Es una **proyección de cuota de canal** con un rango de 35 puntos. Un rango así no dimensiona: acota una incertidumbre |
+| **64–67% / >50% / 89% / 91% / 31%** de viajeros usando IA (Booking.com, Marriott, Klook, IATA) | Son **encuestas de intención y familiaridad**, cinco metodologías distintas, tres de ellas patrocinadas por operadores que venden el canal medido |
+| **158 M$** levantados por startups europeas de IA de viaje (9M 2026) | Es **inversión**, no gasto del comprador. Mide apetito de capital |
+| **~93,7 M$ (2024) → ~372,6 M$ (2029), 25,9% CAGR** — IA en turismo LATAM | **Informe de proveedor**, sin metodología verificable en esta sesión. Es la única cifra con forma de mercado y es la menos sostenida |
+
+📌 **Decisión: se publican las cinco con el emisor y el patrocinador nombrados, y ninguna como dato
+de mercado de Globant.** 🔵 Es la misma decisión que `retail` pasada 34 (`G34-10`) y por la misma
+razón: un conteo de países, una proyección de cuota o una ronda de inversión **no son un TAM**, y
+presentarlos como tal destruye la citabilidad del resto del fichero.
+
+## Regional-insert pointer — pasada 50
+
+Medido **después** de insertar, no predicho. Las cuatro cabeceras canónicas de región son **las
+cuatro ÚNICAS coincidencias** de `^### (North America|EMEA|APAC|LATAM)\s*$` en este fichero
+(censo verificado: **4 antes y 4 después** de mi inserción; esta KB no tiene el problema de `media`,
+que necesita una regla de «las cuatro primeras»).
+
+- **Puntos usados por esta pasada** (insertar **después** de la línea N, **de abajo arriba**):
+  **LATAM 9105 · APAC 6839 · EMEA 4704 · North America 2408**, con las cuatro aserciones verificadas
+  antes de escribir un byte (9106 = `## Posicionamiento Globant`; 6840 = `### LATAM`;
+  4705 = `### APAC`; 2409 = `### EMEA`).
+- **Cabeceras de partida para re-derivar**, medidas con `wc -l` **antes** de esta pasada: bare
+  `## Opportunities by region` **560**, NA **562**, EMEA **2409**, APAC **4705**, LATAM **6840**,
+  `## Posicionamiento Globant` **9106**, EOF **10871**. Cada punto es `(cabecera siguiente) − 1`.
+- ⚠️ **NO USES ESTOS NÚMEROS TAL CUAL: re-derívalos.** Mi inserción los desplazó todos. La pasada 49
+  publicó los suyos (LATAM 8887 · APAC 6683 · EMEA 4605 · NA 2370) y hoy **ninguno** sigue siendo
+  válido, precisamente porque la 49 insertó después de medirlos.
+- 🟢 **Verificado tras insertar:** los cuatro bloques nuevos caen **dentro** de su región (se caminó
+  hacia arriba desde cada cabecera nueva hasta su `###` de región: censo 1/1/1/1), hay **exactamente
+  un** `## Opportunities by region` sin adornos, y **las 10.871 líneas originales sobreviven en orden
+  como subsecuencia**.
+- ⚠️ **`read().split(chr(10))` devuelve UN elemento más que `wc -l`** en un fichero terminado en
+  nueva línea. En el ancla de EOF es inocuo; **en un ancla regional te mete el bloque en la región
+  equivocada.** Por eso las cuatro aserciones se comprueban contra el texto de la cabecera esperada,
+  no contra el número.
+- 🔵 Este bloque se llama `## Regional-insert pointer — pasada 50` para que **no pueda confundirse
+  con un segundo** `## Opportunities by region`. Haz lo mismo.
+
+## Citability & gaps — addendum de la pasada 50
+
+**Lo citable ante un cliente sin reserva alguna**, porque se midió hoy en esta sesión: las **28
+licencias leídas del fichero** con cuatro números cada una; el **invariante MIT `eaf9b7a559ea`/859 en
+12 propietarios nuevos** (banda cruda **1.062–1.092**); el **invariante de concesión Apache
+`c3716932c584`/7.717** en dos propietarios más; el **primer invariante AGPL de la flota
+`a3693c3e84ec`/28.156**, en dos propietarios sin relación y **ambos a 34.523 B crudos**; las **cinco
+ausencias de licencia** del plano de esquema, dos por **enumeración completa del árbol**; los
+**cuatro `grep` de copyright a 0 dentro de los XSD**; los **siete flags `archived`**; los **dos
+renombrados probados por sha de HEAD idéntico**; los **dos slugs muertos**; el **censo de seis
+acrónimos con control negativo a 0**; y **la ejecución de la Receta 161**, con sus **dos defectos de
+un solo byte** (`0x01` incrustado en 16.2, espacio previo a `<?xml` en 17.2).
+
+🔴 **Lo NO citable, y está declarado en `intel/trends.md` como `G50-1`..`G50-12`:** todo instrumento
+regulatorio de las cuatro regiones es **secundario** (las fuentes primarias están **fuera de los
+dominios de red permitidos de la sesión**, no caídas); el contenido del *OpenTravel License
+Agreement* y de las condiciones de IATA **no se leyó** y es la incógnita de más valor comercial de la
+pasada; la fecha de archivado de los SDK de Amadeus **no se verificó**; **África y Oriente Medio no
+se alcanzaron**, undécima pasada consecutiva; y **ninguna cifra de mercado independiente** se
+encontró en ninguna de las cuatro regiones.

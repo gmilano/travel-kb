@@ -4396,3 +4396,85 @@ dato estructurado que no tenían.**
 **8,9×** por debajo de EMEA. ⇒ 🟢 **Contribuir `us`/`ca`/`mx` a `deadends.dev` es la aportación más
 barata y más limpia identificable hoy: licencia MIT, esquema publicado, revisión humana ya establecida
 como norma del repo y un hueco medido, no supuesto.**
+
+## Substrato del plano del intercambio de distribución (50.ª pasada, 2026-12-10)
+
+> La capa fundacional de la distribución de viaje son **esquemas y SDK**, no modelos. Y el hallazgo
+> que ordena toda la sección: **el esquema, que es la pieza imprescindible, es la única que NO tiene
+> licencia abierta — ni en el fichero, ni dentro del propio XSD.**
+
+### 🥇🥇🥇 `T50-3` — LOS CINCO ESPEJOS DEL ESQUEMA DE INTERCAMBIO ESTÁN **5 DE 5 SIN LICENCIA**, Y LOS XSD TAMPOCO LLEVAN AVISO
+
+| Repo | ★ | `pushed_at` | Licencia | Cómo se midió la ausencia |
+| --- | --- | --- | --- | --- |
+| [`OpenTravel/OpenTravel-Specifications`](https://github.com/OpenTravel/OpenTravel-Specifications) — **el espejo OFICIAL del organismo** | 7 | 2024-11-26 | 🔴 **NINGUNA** | **Árbol completo enumerado**: raíz = `.gitignore`, `CodeLists`, `OTA1.0`, `OTA2.0`. Cero ficheros de licencia en todo el repo |
+| [`Freelane/ndc-17.2`](https://github.com/Freelane/ndc-17.2) | 1 | 2018-11-30 | 🔴 **NINGUNA** | 14 nombres 404; **y `grep` de `copyright\|licen[sc]e` sobre 3 XSD completos = 0, 0, 0** |
+| [`jeevanpingali/ndc-xsd-162`](https://github.com/jeevanpingali/ndc-xsd-162) | 2 | 2017-04-06 | 🔴 **NINGUNA** | Árbol completo enumerado: sólo XSD desnudos, cero ficheros de licencia recursivos |
+| [`jmsanchez/ndc-XMLSchemas`](https://github.com/jmsanchez/ndc-XMLSchemas) | 0 | 2016-01-20 | 🔴 **NINGUNA** | 14 nombres 404 + testigo `README.md` **200** |
+| [`shokki-technologies/protobuf-ota`](https://github.com/shokki-technologies/protobuf-ota) | 0 | 2026-10-26 | 🔴 **NINGUNA** | 14 nombres 404 + testigo `README.md` **200**. OTA 2017B remodelado a protobuf/AIP de Google |
+
+🔴 **Consecuencia comercial, y es la frase más vendible de la pasada:** el contrato de datos sobre el
+que se construye TODA la distribución aérea y hotelera **no está disponible bajo ninguna licencia
+abierta en GitHub**. Las condiciones reales viven detrás de la membresía de IATA y del *OpenTravel
+License Agreement* del formulario de descarga de `opentravel.org`. **Un cliente que cree estar
+construyendo sobre un estándar abierto está construyendo sobre un espejo sin licencia.** 📌 **No es
+un hueco que la IA rellene: es un hecho contractual del organismo emisor. Se consulta o no se sabe.**
+
+🥇 **Y el avisado: la ausencia aquí se midió con un instrumento NUEVO y mejor** (ver `T50-5`), no con
+la sonda de 404 + testigo. Enumerar el árbol prueba la ausencia; 404 repetidos sólo la sugieren.
+
+### 🥇🥇 `T50-4` — EL CANAL SE ESTÁ CERRANDO: LOS CUATRO SDK DE AMADEUS ESTÁN **ARCHIVADOS**, Y SU README NO LO DICE
+
+| Repo | Licencia leída | ★ | `pushed_at` | `archived` |
+| --- | --- | --- | --- | --- |
+| [`amadeus4dev/amadeus-python`](https://github.com/amadeus4dev/amadeus-python) | ✅ MIT · 1.085 B · 859 ch · off 5,5% · `eaf9b7a559ea` | **261** | 2025-03-11 | 🔴 **true** |
+| [`amadeus4dev/amadeus-node`](https://github.com/amadeus4dev/amadeus-node) | ✅ MIT · 1.085 B · 859 ch · off 5,5% · `eaf9b7a559ea` | **225** | 2025-02-19 | 🔴 **true** |
+| [`amadeus4dev/amadeus-java`](https://github.com/amadeus4dev/amadeus-java) | ✅ MIT · 1.092 B · 859 ch · off 5,5% · `eaf9b7a559ea` | 111 | 2025-01-13 | 🔴 **true** |
+| [`amadeus4dev/amadeus-ruby`](https://github.com/amadeus4dev/amadeus-ruby) | ✅ MIT · 1.092 B · 859 ch · off 5,5% · `eaf9b7a559ea` | n/d (422) | n/d | 🔴 **true** (vía UI/API) |
+| [`duffelhq/duffel-api-python`](https://github.com/duffelhq/duffel-api-python) | MIT (badge) | 20 | 2024-09-09 | 🔴 **true** |
+| [`duffelhq/duffel-api-ruby`](https://github.com/duffelhq/duffel-api-ruby) | MIT (badge) | 6 | 2024-09-09 | 🔴 **true** |
+| [`duffelhq/duffel-api-javascript`](https://github.com/duffelhq/duffel-api-javascript) | ✅ MIT · **1.062 B** · 859 ch · off 3,6% · `eaf9b7a559ea` | 61 | **2026-12-04** | 🟢 false — **el único vivo** |
+
+🔴🔴 **Seis de siete SDK de acceso a contenido aéreo que una ingeniería alcanzaría primero están
+ARCHIVADOS, es decir en sólo-lectura.** Duffel consolidó en JS/TS y archivó Python y Ruby el mismo
+día (2024-09-09). Amadeus archivó los cuatro.
+
+⚠️ **Y el aviso de instrumento, que es el hallazgo real:** el `README.rst` de `amadeus-python` **no
+contiene ni una palabra de deprecación**. Sigue diciendo «`pip install amadeus`» y «regístrate para
+una cuenta de desarrollador». **El archivado es un hecho SÓLO DE METADATOS** (`archived: true` en la
+API, y el banner de la UI). 📌 **Leer el README para saber si un SDK está vivo es un método roto.
+Hay que leer `archived` y `pushed_at`, y los dos sólo están en la API.** 🔵 Fuentes secundarias
+fechan el archivado de `amadeus4dev` el **17 de julio de 2026**; **esa fecha NO se verificó** y queda
+como hueco `G50-4` (el flag se confirmó, la fecha no).
+
+### Lo que sí se puede construir: el substrato con licencia leída
+
+| Repo | Licencia **leída** (4 números) | ★ | `pushed_at` | Papel en el plano |
+| --- | --- | --- | --- | --- |
+| [`google-agentic-commerce/AP2`](https://github.com/google-agentic-commerce/AP2) | ✅ **Apache-2.0** · 11.359 B · concesión **7.717 ch** · `c3716932c584` **MATCH** | **3.298** | 2026-06-17 | Mandatos firmados (Intent/Cart/Payment): prueba criptográfica de que el viajero autorizó |
+| [`agentic-commerce-protocol/agentic-commerce-protocol`](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol) | **Apache-2.0** (badge) | **1.615** | 2026-07-18 | ACP (OpenAI/Stripe): checkout iniciado por agente, rail paralelo a AP2 |
+| [`duffelhq/duffel-api-javascript`](https://github.com/duffelhq/duffel-api-javascript) | ✅ **MIT** · 1.062 B · 859 ch · off 3,6% · `eaf9b7a559ea` | 61 | 2026-12-04 | **La única vía de contenido aéreo MIT y VIVA** del censo |
+| [`galuszkak/ndc-clearance`](https://github.com/galuszkak/ndc-clearance) | 🟠 **AGPL-3.0** · 34.523 B · 28.156 ch · off 0,0% · `a3693c3e84ec` | 21 | 2026-10-18 | Navegador, **validador** y diff de NDC **21.3.5 → 26.3**, con servidor MCP propio |
+| [`travelswitch/farelens`](https://github.com/travelswitch/farelens) | ✅ **MIT** · 1.069 B · 859 ch · off 4,2% · `eaf9b7a559ea` | n/d (422, **vivo**) | n/d | Reglas de tarifa de Amadeus/Sabre/Travelport a resumen multilingüe con tu propio LLM |
+| [`damadov/iata-ndc-solidity-library`](https://github.com/damadov/iata-ndc-solidity-library) | ⚠️ **MIT sólo de badge — 14 nombres probados, NINGÚN fichero** | 2 | 2022-08-24 | NDC 21.3.3 a contratos Solidity. Curiosidad, no cimiento |
+
+🥇 **`ndc-clearance` es la pieza más valiosa del plano y la más incómoda: es lo único que valida NDC
+contra las versiones que los clientes usan hoy (26.3), y es AGPL-3.0 sobre un despliegue alcanzado
+por red.** 📌 **Es también la falsación de la predicción P3 de esta pasada: una librería de
+intercambio INDEPENDIENTE (no un módulo de plataforma) con copyleft fuerte. Ver `intel/trends.md`
+hallazgo 353.**
+
+### 🟢 Metrología: invariantes de licencia confirmados y DOS NUEVOS publicados
+
+| Licencia | `sha256[:12]` de la concesión | Caracteres | Propietarios medidos en esta pasada | Estado |
+| --- | --- | --- | --- | --- |
+| **MIT** | `eaf9b7a559ea` | **859** | 12 nuevos propietarios, **12/12 MATCH** | ✅ Confirmado. **Banda de bytes crudos ampliada a 1.062–1.092** (antes 1.067–1.086): `duffel-api-javascript` 1.062 por abajo, `amadeus-java`/`amadeus-ruby` 1.092 por arriba |
+| **Apache-2.0** (ancla `ApacheLicense`, corte en `APPENDIX`) | `c3716932c584` | **7.717** | `Kamra-PMS` (11.358 B) y `AP2` (11.359 B) | ✅ Confirmado en 2 propietarios más. **Bytes crudos adyacentes pero distintos: 11.358 vs 11.359** |
+| **AGPL-3.0** | 🥇 **`a3693c3e84ec`** | 🥇 **28.156** | `galuszkak/ndc-clearance` y `viljemd-hub/channel-manager`, **ambos 34.523 B crudos** | 🥇 **NUEVO — primer invariante AGPL publicado por la flota.** Y `retail` pasada 34 midió `OCA/l10n-brazil` también a **34.523 B**: el valor crudo AGPL es estable en dos industrias |
+| **GPL-2.0** | 🥇 `583bd6314d72` | 🥇 14.590 | `akaniklaus/channelmanager`, 18.047 B | 🥇 **NUEVO** (una sola medición: no es aún invariante, es un punto) |
+| **OSL-3.0** | 🥇 `46bcf3893338` | 🥇 8.618 | `Qloapps/QloApps`, 10.365 B | 🥇 **NUEVO** (un punto) |
+
+📌 **Lo que hace invariante al MIT y no suma de comprobación se vuelve a ver aquí: la banda cruda
+creció 20 → 30 bytes de rango y el valor normalizado no se movió ni un carácter.** 🔵 **Los dos
+valores AGPL coincidentes en 34.523 B crudos sobre propietarios sin relación (un validador NDC en
+Kotlin y un channel manager en Python) son el mejor control positivo de la pasada.**
