@@ -4257,3 +4257,184 @@ que montarlo:
 
 📌 **Las dos fuentes afirmaban una licencia permisiva; las dos mentían en la misma dirección.** El
 sesgo de los agregadores es hacia declarar MIT, no hacia declarar copyleft.
+
+## Habilitación para conducir del visitante — el permiso como PAR (documento, destino) (2026-12-10, cuadragesimonovena pasada)
+
+**El plano.** ¿Puede este viajero conducir legalmente un coche en este país? La pregunta parece
+documental y es relacional: depende del **permiso que lleva**, del **país que lo emitió**, del
+**destino**, de la **fecha de entrada** y de la **edad**. Es el primer plano de esta KB cuya
+aritmética no es un número sino un **JOIN**, y los cuatro artefactos que lo implementan en el mundo
+eligieron **cuatro denominadores distintos**.
+
+> **Virginidad medida antes de abrir el plano**, no asumida: `Ginebra 1949` 0 ficheros,
+> `Viena 1968` 0, `IDP` 0, `driving permit` 0, `driving licence` 0, `2006/126` 0 en toda la KB.
+> La pasada 45 tocó «tiempo de conducción» (horas de descanso del conductor profesional, Reg.
+> 561/2006): **otro plano, otro sujeto**.
+
+### 🥇 El censo a nivel de REPOSITORIO dice que el plano está muerto. A nivel de CÓDIGO se invierte
+
+Adopté la nominación (a) de `retail` pasada 33 y **reprodujo el resultado en una segunda industria**:
+
+| Token | `search/repositories` | `search/code` | Lectura |
+| --- | --- | --- | --- |
+| `"1968 Vienna Convention" road` / `"1968 Vienna Convention"` | **0** | **274** | Cero absoluto arriba, centenares abajo |
+| `"1949 Geneva Convention" road` / `"1949 Geneva Convention"` | **0** | **1.826** | Idem |
+| `"permiso internacional de conducir"` | **0** | **133** | El castellano existe solo dentro de los ficheros |
+| `"permissao internacional para dirigir"` | **0** | **90** (`"carteira internacional"`) | Idem en portugués |
+| `"internationaler fuehrerschein"` | **0** | — | No medido a nivel de código |
+| `"permis de conduire international"` | **0** | — | No medido a nivel de código |
+| `"international driving permit"` | **9** | **6.856** | Ratio ≈ 1:762 |
+
+**Controles:** token inventado `zzqxwv-invented-token-9f3a` = **0** en ambos niveles; control positivo
+`MIT license` = **5.407** repos y `"Permission is hereby granted"` = **32.636.928** ficheros. La
+consulta corría; el cero era del corpus, no del instrumento.
+
+📌 **Un censo de repositorios mide la AUTODESCRIPCIÓN. Los cuatro artefactos de este plano viven en
+repos cuyo nombre y cuya descripción no mencionan conducir, ni un tratado, ni un país.**
+
+### Los cuatro artefactos del plano, verificados esta pasada
+
+Licencia **leída en bytes**, no del badge. Existencia por `git ls-remote -h`. Metadatos por
+`search/repositories` (`gh api repos/{owner}/{repo}` sigue devolviendo 403 para terceros).
+
+| Repo | Licencia (**archivo leído**) | ★ | `pushed_at` | Qué modela, y con qué denominador |
+| --- | --- | --- | --- | --- |
+| [`AnslationDev/altftool`](https://github.com/AnslationDev/altftool) | 🔴 **NINGUNA.** Sin `LICENSE`/`LICENSE.md`/`LICENSE.txt`/`LICENCE`/`COPYING` (404 los cinco); `package.json` de **18.920 B** **sin campo `license`**. Testigo de alcanzabilidad: `.../idp-requirement-checker-japan/lib.js` **200** ⇒ **ausencia CONFIRMADA** | 0★ | 2026-08-22 | **El DESTINO.** `ACCEPTED_IDP_FORMATS` por país. **10 verificadores `idp-requirement-checker-*`** (usa, uk, canada, australia, new-zealand, japan, france, germany, italy, uae) + 10 explicadores `driving-in-*`. **El modelo más exacto del plano, y es el único inutilizable por licencia** |
+| [`huy-hoangnguyen/TripGuard`](https://github.com/huy-hoangnguyen/TripGuard) | 🔴 **NINGUNA.** Cinco ficheros 404; `package.json` de **74 B** sin `license`. Testigo: `docs/api-contract.ts` **200** ⇒ **ausencia CONFIRMADA** | 0★ | 2026-03-29 | **El DOCUMENTO, pero mezclado.** `enum IdpType` — el **único** `geneva1949`∩`vienna1968` del planeta (1 resultado en `search/code`). Incoherente: ver abajo |
+| [`Ian-q/Destified`](https://github.com/Ian-q/Destified) | ✅ **MIT** (`LICENSE`, 1.068 B, invariante v14 `eaf9b7a559ea` a **859 caracteres** — MATCH) | 0★ | 2026-11-18 | **El DOCUMENTO, limpio.** `pgEnum('idp_convention', ['1949','1968'])` + `idp_expiry` en Drizzle/Postgres. **El único campo tipado con concesión de uso del plano** |
+| [`dbwls99706/deadends.dev`](https://github.com/dbwls99706/deadends.dev) | ✅ **MIT** (`LICENSE`, 1.067 B, invariante v14 `eaf9b7a559ea` a **859 caracteres** — MATCH) | 0★ | 2026-12-07 | **LA REGLA, por país.** 4 cánones exactamente en el plano: `idp-geneva-only-gaimen-kirikae/jp`, `idp-requires-home-license/vn`, `international-driving-permit-needs-endorsement/tw`, `foreign-license-two-week-limit/et` |
+| [`manaswakchaure/japan-driving-mock-test`](https://github.com/manaswakchaure/japan-driving-mock-test) | 🔴 **NINGUNA.** Cinco ficheros 404 y **sin `package.json`**. Testigo: `script.js` **200** ⇒ **ausencia CONFIRMADA** | 0★ | 2026-07-14 | Examen teórico japonés (50 preguntas V/F, aprobado 45/50). Adyacente al plano, no lo implementa |
+| [`RCushmaniii/expat-driver-license-prep`](https://github.com/RCushmaniii/expat-driver-license-prep) | 🔴 **ANTI-CONCESIÓN.** `LICENSE` de **767 B** que dice `All Rights Reserved` / `PROPRIETARY AND CONFIDENTIAL` / `UNAUTHORIZED COPYING ... IS STRICTLY PROHIBITED`. Badge `NOASSERTION` ⇒ **el badge acierta** | 1★ | 2026-11-01 | Preparación de examen para expatriados. **Propietario declarado** |
+
+🔴 **4 de 6 artefactos sin concesión de uso, y los dos más exactos son dos de esos cuatro.**
+Las dos únicas licencias permisivas del plano (`Destified`, `deadends.dev`) están **las dos a 0★**.
+
+### 🥇🥇🥇 El hallazgo estructural: el plano tiene TRES denominadores posibles y cada implementación eligió uno distinto
+
+Esto no es una opinión sobre estilo: determina **qué preguntas el esquema puede responder**.
+
+| Artefacto | Dónde pone el campo | Valores | ¿Puede responder «¿puede este alemán conducir en Japón?» |
+| --- | --- | --- | --- |
+| `Destified` | En el **usuario** (`traveler_profiles.idp_convention`) | `'1949'`, `'1968'` | ❌ **No.** Sabe qué lleva el viajero y nada del destino |
+| `TripGuard` | En el **usuario** (`user_profile.idp_type`) | `Vienna1968`, `Geneva1949`, `ASEAN`, `Bilateral`, `None` | ❌ **No, y además es incoherente** — ver abajo |
+| `altftool` | En el **destino** (`ACCEPTED_IDP_FORMATS`) + `LICENCE_ORIGINS` por origen | `geneva-1949`, `vienna-1968`, `translation`, `domestic`, `none` | ✅ **Sí.** Es el único que modela el par |
+
+📌 **LA ARITMÉTICA DE ESTE PLANO ES UN JOIN, NO UN CAMPO.** Validez = f(documento que lleva, país
+emisor, formatos que acepta el destino, fecha de entrada, duración de la estancia, edad). **Cualquier
+esquema que guarde un único `idp_convention` en el perfil del viajero ya perdió**: no puede resolver
+sin la fila del destino, y ninguno de los dos que lo hacen tiene la tabla del destino.
+
+### 🔴 El defecto de `TripGuard`, leído literal del fuente
+
+```
+export enum IdpType {
+  Vienna1968  = "1968 Vienna Convention",   // valid in Vietnam
+  Geneva1949  = "1949 Geneva",              // NOT valid in Vietnam
+  ASEAN       = "ASEAN",                    // valid under ASEAN agreement
+  Bilateral   = "Bilateral",                // Japan, South Korea
+  None        = "None",                     // no IDP / no driving
+}
+```
+
+El comentario del propio fichero dice que son `los valores exactos que el SYSTEM_PROMPT del backend
+recibe vía user_profile.idp_type`. Es decir: **una propiedad del viajero**.
+
+1. 🔴 **Mezcla dos dominios en un solo tipo.** `Vienna1968`, `Geneva1949` y `None` son **documentos
+   que una persona lleva**. `ASEAN` y `Bilateral` son **relaciones entre dos países**. Nadie «lleva
+   un Bilateral». Tres valores son del viajero y dos son del par origen-destino.
+2. 🔴 **Y por eso clasifica Japón mal.** Marca Japón como `Bilateral`. **Japón es parte del
+   Convenio de Ginebra de 1949** y reconoce ese PDI: `altftool` lo cita contra el **artículo 107-2
+   de la Ley de Tráfico Vial**. El régimen de traducción japonés **no es bilateral-genérico**: aplica
+   a una lista cerrada de ocho países que **no** son parte de Ginebra 1949. Un viajero con PDI de
+   Ginebra rumbo a Tokio queda etiquetado `Bilateral` y el enum **no tiene forma de expresar lo
+   correcto**.
+3. ✅ **Lo que sí acierta, y conviene no tirarlo:** Vietnam. `Vienna1968` válido / `Geneva1949` no
+   válido en Vietnam es **correcto** — Vietnam se adhirió al Convenio de Viena de 1968 y no al de
+   Ginebra. Y el acuerdo ASEAN de reconocimiento de permisos domésticos **existe**.
+
+### 🔴 El defecto de `deadends.dev`, también leído literal — y es un documento IMPOSIBLE
+
+El canon `legal/idp-geneva-only-gaimen-kirikae/jp` es correcto en su núcleo: *«Japan only recognises
+IDPs issued under the 1949 Geneva Convention; permits under the 1968 Vienna Convention are invalid»*.
+Pero su primer `dead_end` dice:
+
+> `"action": "Drive on a 1968 Vienna Convention IDP (e.g. issued in Germany, China mainland, or Vietnam)"`
+
+🔴 **China continental no puede emitir un PDI de Viena 1968, porque no es parte de ese convenio —
+ni del de Ginebra 1949, ni del de París 1926.** El ejemplo describe un documento que no existe.
+Verificado por dos vías independientes: la búsqueda web (*«China has never signed either the 1949
+Geneva Convention or the 1968 Vienna Convention»*) y **el propio corpus de `altftool`**, cuya entrada
+`china` lleva `rule: "none"` y la nota *«China belongs to neither road-traffic convention and is not
+on Japan's translation list»*. 📌 **Alemania en esa misma lista también está mal por otra razón: no
+es parte de Ginebra 1949 y por eso está en la lista de traducción — tampoco emite PDI válido en
+Japón, pero su ruta es la traducción, no «un PDI de Viena».**
+
+🔵 **La dirección del error es la inversa de la de `retail` pasada 33.** Allí la ley estaba mal y las
+constantes también. Aquí **la regla operativa es correcta y el EJEMPLO es imposible** — un fallo que
+ningún test de umbrales detecta, porque no hay umbral que comprobar.
+
+### 🥇 Lo mejor del plano es lo que no se puede usar: `altftool` leído línea a línea
+
+El fichero `idp-requirement-checker-japan/lib.js` resuelve de primera mano algo que la búsqueda web
+**no pudo cerrar**: la lista de traducción japonesa. La web devolvió seis países y dijo
+explícitamente que Eslovenia y Estonia no aparecían en ninguna fuente. El fuente dice **ocho**:
+
+```
+export const TRANSLATION_LIST_COUNTRIES = [
+  "Switzerland", "Germany", "France", "Belgium",
+  "Monaco", "Taiwan", "Slovenia", "Estonia",
+];
+```
+
+Y su taxonomía del destino tiene **cinco** familias, no dos:
+
+| `rule` | Significado (comentario del fuente) | Ejemplos que da |
+| --- | --- | --- |
+| `domestic` | Permiso del propio país | Japón |
+| `geneva` | Parte de Ginebra 1949, su PDI se reconoce | UK, Irlanda, EEUU, Canadá, Australia, NZ, Corea, India, Tailandia, Singapur, Malasia, Filipinas, Italia, España, Países Bajos |
+| `translation` | Fuera del sistema de permisos: licencia + traducción JAF o consular | Los ocho de arriba |
+| `vienna-only` | Parte **solo** de Viena 1968 ⇒ **no existe permiso válido** | Rusia, Ucrania, Kazajistán, Vietnam |
+| `none` | Ni convenio ni lista ⇒ ningún documento de origen sirve | China |
+
+Y el lado del documento tiene **seis** valores, incluido el convenio que nadie recuerda:
+
+```
+export const IDP_HELD_OPTIONS = [
+  { id: "none",            label: "No permit or translation" },
+  { id: "geneva-1949",     label: "1949 Geneva Convention IDP" },
+  { id: "vienna-1968",     label: "1968 Vienna Convention IDP" },
+  { id: "paris-1926",      label: "1926 Paris Convention IDP" },
+  { id: "jaf-translation", label: "Official Japanese translation from JAF or an embassy" },
+  { id: "japanese-licence", label: "A Japanese driving licence" },
+];
+```
+
+📌 **Corrijo mi propia hipótesis de entrada.** Abrí el plano suponiendo **dos** familias no
+convertibles (Ginebra 1949 / Viena 1968). Medido: **cinco en el destino y seis en el documento, con
+París 1926 todavía vivo como valor y un régimen de traducción que no es un permiso en absoluto.**
+La hipótesis de dos familias era demasiado limpia.
+
+### 🥇🥇 La asimetría que ningún campo único captura: el plano es DIRECCIONAL
+
+**Alemania acepta los dos convenios como DESTINO** (`ACCEPTED_IDP_FORMATS = ["geneva-1949",
+"vienna-1968"]`) **y está en la lista de traducción de Japón como ORIGEN**, precisamente porque no es
+parte de Ginebra 1949. 📌 **La regla de entrada de un país no dice NADA de la posición de sus
+licencias en el exterior.** Permisivo hacia dentro, problemático hacia fuera. Un `country.idp_policy`
+de un solo valor es, por construcción, incapaz de representar esto.
+
+Lo mismo con la edad, que tampoco es un número sino una función del par: **el Reino Unido emite
+licencia de coche a los 17**; Alemania, Francia, Italia y EAU la fijan en **18**; y el
+**§ 29(3) n.º 1 FeV alemán retira el reconocimiento** a una licencia extranjera cuya titular
+estuviera por debajo del mínimo alemán cuando se emitió. ⇒ **Un titular británico de 17 años es
+legal en su país e ilegal en Alemania con el mismo plástico.**
+
+### Lo que esta pasada NO puede afirmar
+
+🔴 `G49-1` **Ninguna lista de partes contratantes fue leída en fuente primaria.** `treaties.un.org`,
+`unece.org`, `en.wikisource.org`, `en.wikipedia.org`, `www.arac.pt` y `www.jaf.or.jp` **no resuelven
+DNS** en esta sesión (verificado con `getent hosts`, seis de seis `NO-DNS`). Todo número de partes y
+toda pertenencia a convenio de esta pasada es **secundario o leído de código de terceros**.
+🔴 `G49-2` **La pertenencia de LATAM a Ginebra 1949 queda SIN VERIFICAR**, y es la incógnita
+comercialmente más importante del plano. Ver `intel/market.md`.
+🔴 `G49-3` **Ningún verificador fue ejecutado.** Todo sale de leer fuente. Las constantes son
+literales, lo que es evidencia fuerte; del comportamiento en ejecución no afirmo nada.

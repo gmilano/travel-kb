@@ -6599,3 +6599,107 @@ puede cumplir y la ausencia de licencia no se puede negociar con el código, sol
 **Fortaleza: ALTA.** Licencias medidas por clonado en la raíz de la rama por defecto, con **4
 controles que dieron licencia correcta** y tres modos de fallo del instrumento identificados y
 corregidos en la misma pasada (modos 66.º–68.º).
+
+## Añadido 2026-12-10 (pasada 49) — tendencias del plano de la habilitación para conducir del visitante
+
+## 346. El censo de repositorios mide autodescripción, y en un plano de cumplimiento da la respuesta contraria — 2026-12-10, pasada 49
+
+A nivel de repositorio, los dos convenios que gobiernan el plano dan **cero**: `"1968 Vienna
+Convention" road` = 0, `"1949 Geneva Convention" road` = 0, y las cuatro grafías locales
+(castellano, portugués, alemán, francés) **también cero**. A nivel de código los mismos tokens dan
+**274** y **1.826**, y el castellano **133**. Con el token inventado a 0 y los controles positivos en
+5.407 y 32,6 millones, la consulta funcionaba: el cero era del corpus consultado, no del instrumento.
+
+**Los cuatro artefactos del plano viven en repos que no nombran el dominio.** El caso límite es
+`dbwls99706/deadends.dev`, cuyos `topics` declarados son `docker`, `kubernetes`, `debugging`,
+`error-database`, `llm` y `troubleshooting` — y que contiene 539 cánones legales por país. 📌 **No es
+silencio: es una declaración de OTRO dominio.** El segundo caso, `AnslationDev/altftool`, no tiene
+descripción y es una granja de utilidades (`base64-to-pdf`, `ludo-multiplayer`, `rug-size-selector`)
+con la modelización jurídica más exacta del plano enterrada dentro.
+
+**Fortaleza: ALTA.** Censo corrido en ambos niveles con control negativo (token inventado) y positivo
+(indexación) en los dos. Confirma `T33-METHOD` de `retail` pasada 33 en una segunda industria y añade
+el grado de la declaración contraria.
+
+## 347. Cuando la aritmética de un plano es un JOIN, un campo en el perfil del usuario es un error de diseño, no una simplificación — 2026-12-10, pasada 49
+
+Tres de los cuatro artefactos guardan la familia de convenio **en el perfil del viajero**:
+`Destified` como `pgEnum('idp_convention',['1949','1968'])`, `TripGuard` como
+`user_profile.idp_type`. El cuarto, `altftool`, la guarda **en el destino**, como
+`ACCEPTED_IDP_FORMATS` por país. **Solo el cuarto puede responder la pregunta del plano**, porque
+validez = f(documento, país emisor, formatos que acepta el destino, fecha de entrada, duración, edad).
+
+Y el plano es **direccional**, lo que ningún campo único captura: **Alemania acepta los dos convenios
+como destino y está en la lista de traducción de Japón como origen**, precisamente por no ser parte
+de Ginebra 1949. La regla de entrada de un país no dice nada de la posición de sus licencias fuera.
+Lo mismo con la edad: el Reino Unido emite a los **17**, el continente a los **18**, y el
+**§ 29(3) n.º 1 FeV** alemán **retira el reconocimiento** a la licencia emitida por debajo del mínimo
+alemán ⇒ **un titular británico de 17 años es legal en casa e ilegal en Alemania con el mismo
+plástico.** La edad tampoco es un número: es una función del par.
+
+**Fortaleza: ALTA.** Los cuatro esquemas leídos literalmente del fuente; la asimetría Alemania
+destino/origen medida en dos ficheros independientes del mismo repo.
+
+## 348. En este plano la calidad jurídica y la licencia están ANTI-CORRELACIONADAS — 2026-12-10, pasada 49
+
+Ordenados por exactitud jurídica medida leyendo el fuente:
+
+| Puesto | Artefacto | Licencia | Exactitud |
+| --- | --- | --- | --- |
+| 1.º | `AnslationDev/altftool` | 🔴 **ninguna** | Cita el art. 107-2; cinco familias de destino; seis de documento **incluido París 1926**; lista de traducción de **ocho** países; cierre del agujero de reentrada |
+| 2.º | `dbwls99706/deadends.dev` | ✅ MIT | Regla correcta, **pero un ejemplo imposible** (un PDI de Viena «emitido en China continental») |
+| 3.º | `Ian-q/Destified` | ✅ MIT | Estructuralmente limpio y **sub-modelado**: dos valores donde el mundo tiene seis |
+| 4.º | `huy-hoangnguyen/TripGuard` | 🔴 **ninguna** | **Incoherente**: mezcla documentos del viajero (`Geneva1949`) con relaciones entre países (`ASEAN`, `Bilateral`) en un solo enum, y por eso clasifica Japón como `Bilateral` cuando Japón **es parte de Ginebra 1949** |
+
+📌 **El artefacto más exacto del plano es el único que es legalmente intocable, y el único enum
+copiable es el que sub-modela.** Quien quiera construir aquí tiene que **leer el bueno para aprender
+y re-derivar la tabla desde cero**. 🔵 **Es la forma inversa de la pasada 48, donde 6 de 6 artefactos
+estaban sin licencia por igual: aquí hay licencias permisivas, pero no en los sitios donde está el
+conocimiento.**
+
+**Fortaleza: ALTA** para la ordenación por exactitud (todo leído de literales del fuente y los dos
+defectos verificados contra fuentes independientes). **Media** para la generalización.
+
+## 349. Norteamérica, no LATAM, es el hueco regional de este plano — y es la primera vez en esta KB — 2026-12-10, pasada 49
+
+En el único corpus MIT, revisado por humanos, de reglas legales del viajero que existe
+(`deadends.dev`, 539 ficheros con código de país y 52 países), la cobertura regional es
+**EMEA 276 · APAC 188 · LATAM 44 · North America 31**. Norteamérica es la **peor cubierta**, con tres
+países, un factor **8,9×** por debajo de EMEA. Y la tabla de parámetros de `altftool` cubre **10
+jurisdicciones con 0 en LATAM** pero **2 en Norteamérica**.
+
+📌 **Las dos capas tienen huecos en regiones DISTINTAS: el corpus de reglas falla en Norteamérica, la
+tabla de parámetros falla en LATAM.** Ninguna de las dos se arregla con la otra. 🔵 **Ocho pasadas de
+`retail` encontraron LATAM por delante de su narrativa; esta pasada encuentra LATAM (44) por delante
+de Norteamérica (31) en un corpus construido sin intención regional alguna** — lo que apoya el mismo
+punto desde el otro lado: la distribución del commons no sigue el PIB.
+
+**Fortaleza: ALTA** para los conteos (medidos con `python3 -I` sobre el clon, agrupando por código
+ISO). **Media** para la interpretación: el corpus tiene un solo autor y su sesgo puede ser personal
+antes que estructural.
+
+## 350. La pertenencia a un tratado es el dato más barato y más inalcanzable del plano — 2026-12-10, pasada 49
+
+Todo el plano se deriva de dos tablas de pertenencia de dos columnas: qué países son parte de Ginebra
+1949 y cuáles de Viena 1968. **No existen en GitHub en forma utilizable**: la consulta precisa
+`"road traffic convention" 1968 parties list` da **11** resultados y ninguno es una lista legible por
+máquina, mientras las consultas amplias (778, 898, 2.048) están contaminadas por el Convenio de Viena
+sobre Derecho de los Tratados y por el IV Convenio de Ginebra.
+
+Y **no se pudieron leer de fuente primaria**: `treaties.un.org`, `unece.org`, `en.wikisource.org`,
+`en.wikipedia.org`, `www.arac.pt` y `www.jaf.or.jp` dan **NO-DNS** en esta sesión, seis de seis.
+
+🔴 **Consecuencia comercial directa y sin resolver:** Brasil, Chile, México y Perú figuran como partes
+de **Viena 1968**; Japón, EEUU y Canadá aceptan **solo Ginebra 1949**. **Si esos cuatro países
+latinoamericanos no son además partes de Ginebra 1949, sus viajeros no pueden conducir legalmente en
+Japón, EEUU ni Canadá con ningún permiso.** Es una pregunta de una línea, afecta a millones de viajes
+al año y **esta pasada no pudo contestarla** (`G49-2`).
+
+📌 **La distinción que importa, y que repite el hallazgo de `retail` pasada 33 sobre azúcares
+añadidos: esto NO es un hueco que la IA pueda rellenar.** La pertenencia a un tratado es un hecho
+registral del depositario. No se infiere, no se estima y no se deriva de otra tabla: **se consulta en
+la fuente, o no se sabe.** Quien venda la inferencia vende algo que no puede funcionar.
+
+**Fortaleza: ALTA** para la inalcanzabilidad (medida con `getent hosts`) y para los conteos de
+`search/code`. 🔴 **NULA para la pertenencia de LATAM a Ginebra 1949, que queda explícitamente sin
+verificar y marcada como no citable.**

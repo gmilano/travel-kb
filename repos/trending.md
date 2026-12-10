@@ -11,6 +11,193 @@ updated: 2026-12-10
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-10 — cuadragesimonovena pasada (plano de la habilitación para conducir: **tres clases de señuelo nuevas y las tres son colisiones de ACRÓNIMO O DE DOMINIO, no de tema**; el invariante MIT v14 reproduce en una **tercera** industria y su banda de bytes crudos se ENSANCHA; y el modo 63.º de fallo de licencia **se reproduce textualmente**)
+
+Este fichero sigue **repos de infraestructura y plataforma** más la **metrología del instrumento**.
+Para la obligación y el censo de producto ver `agents/trending.md`.
+
+### 🔴🔴 Señuelo nuevo n.º 1: `IDP` significa *Identity Provider*, y la contaminación es TOTAL
+
+`"acceptsIDP"` en `search/code` = **37**. Los diez primeros, leídos uno a uno:
+`DavideCarvalho/adonis-agora-authkit` (`idp_session_bridge.ts`), `aojald/entra-collect`,
+`mackhaymond/dotfiles` (cinco ficheros de `seasnet-vpn/signin/`),
+`peacecheejecake/workout-manager` (`NativeAuth.swift`). **Diez de diez son SSO, SAML, Entra o VPN.**
+Cero son permisos de conducir.
+
+📌 **No hay cualificador que lo rescate, igual que `HFSS` en `retail` pasada 33.** La diferencia es
+la causa: `HFSS` colisionaba con un **producto** (un simulador electromagnético); `IDP` colisiona con
+un **concepto central de la propia disciplina del lector**. 🔵 **Regla general que esto añade a la
+flota: un acrónimo de tres o cuatro letras que ya significa algo en INGENIERÍA DE SOFTWARE es peor
+que uno que significa algo en otro dominio, porque GitHub es un corpus de software y el señuelo tiene
+la ventaja de campo.** La KB ya tenía medido `IDP` = 0 a nivel de repositorio en travel; el riesgo
+estaba a nivel de código y ahora está acotado.
+
+### 🔴 Señuelo nuevo n.º 2: `1949_geneva` es derecho humanitario y mods de wargame
+
+`"1949_geneva"` = **27**. Los ocho primeros: `elebras1/Projet-Guerre-Froide`
+(`assets/common/events/fourth_geneva_convention.json`), `koltoast/Complete-Edition-PLUS` y
+`ryan404000/EastvsWest_No_Mods` (ficheros `FourthGenevaConvention_decisions.txt` y `_events.txt`),
+`bendyline/knowledge` (volcado de Wikipedia), `KaraZajac/TERRAN`.
+
+📌 **Son el IV Convenio de Ginebra (protección de civiles) y partidas de estrategia de Guerra Fría.**
+«Ginebra 1949» es, en GitHub, **mayoritariamente derecho humanitario**; el convenio de tráfico vial
+del mismo año y la misma ciudad es el significado minoritario. 🔵 **Es el espejo de `retail`: allí los
+tokens sucios eran los STATUTARIOS y los limpios las marcas acuñadas. Aquí el token sucio es el
+PAR (año, ciudad) porque 1949 en Ginebra produjo cuatro tratados famosos y uno olvidado.**
+
+### 🔴 Señuelo nuevo n.º 3, y es el más instructivo: `internationalDrivingPermit` son NOMBRES DE DOMINIO
+
+`"internationalDrivingPermit"` = **194**. Los doce primeros resultados distintos:
+`cirosantilli/expired-domain-names-by-day-2010` / `-2012` / `-2013` / `-2014` (cinco ficheros),
+`swrdfgd/RandomWebsite` (`site269a.js`, `site920.js`), `oopir/os_fingerprinting`
+(`data/hostnames/hosts_7945`), `AfnanBinAbbas/PrivaDB` (`domains2scan/chunk_1843`),
+`ONTHEREIN/bettersearch-rules` (`sites/7cf.txt`). **Nueve de doce son corpus de nombres de dominio**
+—dominios caducados, listas de bloqueo, datos de fingerprinting— que contienen
+`internationaldrivingpermit.com` y variantes.
+
+📌 **LA LECCIÓN DE INSTRUMENTO: escribir el token en camelCase NO PROTEGE, porque la búsqueda de
+código de GitHub es INSENSIBLE A MAYÚSCULAS.** Un identificador camelCase parece una garantía de que
+se está buscando un nombre de campo; en realidad empata con la concatenación sin espacios que produce
+un nombre de dominio. 🔵 **Y el señuelo es estructuralmente peor que un homónimo temático: un corpus
+de dominios caducados contiene TODO término comercializable del idioma, de modo que CUALQUIER token
+de tres o más palabras que alguien haya querido vender como servicio tiene un piso de ruido no nulo.**
+Los dos únicos tokens limpios medidos en el plano fueron **`"gaimen"`** (11 resultados, 8 repos
+distintos, **ninguno falso**) y **`"geneva1949" OR "vienna1968"`** (1 resultado, el enum de
+`TripGuard`). 🟢 **Lo limpio fue el término TÉCNICO EN IDIOMA LOCAL —外免切替 romanizado— y el
+identificador COMPUESTO de dos tokens de tratado. Lo sucio fue el nombre comercial en inglés.**
+
+### 🥇🥇 El invariante MIT v14 reproduce en una TERCERA industria, y su banda de bytes crudos se ensancha
+
+Copiado de `media` pasada 94 vía `retail` pasada 33 **sin re-derivarlo**, exactamente como pedía la
+nominación (c). Receta: decodificar UTF-8 → plegar U+201C/201D/2018/2019 → borrar **todo** espacio en
+blanco → tomar desde `Permissionisherebygranted` en adelante → `sha256[:12]`, longitud en
+**CARACTERES**.
+
+| Repo | Bytes crudos de `LICENSE` | Caracteres normalizados | `sha256[:12]` |
+| --- | --- | --- | --- |
+| [`dbwls99706/deadends.dev`](https://github.com/dbwls99706/deadends.dev) | **1.067** | 859 | `eaf9b7a559ea` ✅ |
+| [`Ian-q/Destified`](https://github.com/Ian-q/Destified) | **1.068** | 859 | `eaf9b7a559ea` ✅ |
+| [`aelassas/bookcars`](https://github.com/aelassas/bookcars) | **1.076** | 859 | `eaf9b7a559ea` ✅ |
+
+🔵 **Tres propietarios nuevos (11.º, 12.º y 13.º de la flota). `retail` publicó la banda de bytes
+crudos como 1.071–1.086; `deadends.dev` a 1.067 y `Destified` a 1.068 la ENSANCHAN por abajo ⇒ banda
+acumulada 1.067–1.086, 20 bytes de rango sobre un valor normalizado constante de 859 caracteres.**
+📌 **Eso es precisamente lo que lo convierte en invariante y no en una suma de comprobación: el rango
+crudo crece con cada medición y el normalizado no se mueve.** Tres industrias, trece propietarios,
+cero falsos positivos.
+
+### El testigo de alcanzabilidad: 5 de 5, y las cinco ausencias quedan CONFIRMADAS
+
+Adoptado de `retail` `T33-5`. Para cada repo sin licencia visible probé `LICENSE`, `LICENSE.md`,
+`LICENSE.txt`, `LICENCE`, `COPYING` y `package.json`, **más un fichero cuyo 200 ya tenía en la mano**
+de `search/code`:
+
+| Repo | Ficheros de licencia | Testigo | Veredicto |
+| --- | --- | --- | --- |
+| `huy-hoangnguyen/TripGuard` | 5×404; `package.json` 74 B **sin `license`** | `docs/api-contract.ts` **200** | 🔴 Ausencia **CONFIRMADA** |
+| `AnslationDev/altftool` | 5×404; `package.json` 18.920 B **sin `license`** | `.../idp-requirement-checker-japan/lib.js` **200** | 🔴 Ausencia **CONFIRMADA** |
+| `manaswakchaure/japan-driving-mock-test` | 5×404 **y sin `package.json`** | `script.js` **200** | 🔴 Ausencia **CONFIRMADA** |
+| `Ian-q/Destified` | `LICENSE` **200**, 1.068 B | `src/lib/db/schema.ts` **200** | ✅ MIT por bytes |
+| `RCushmaniii/expat-driver-license-prep` | `LICENSE` **200**, 767 B | `docs/BACKLINK_OUTREACH.md` **200** | 🔴 **Anti-concesión** |
+
+🟢 **El testigo salió de la propia lista de rutas de `search/code`, que es gratis: toda ruta que la
+búsqueda devolvió es por construcción un 200 que ya se posee.** `retail` lo dijo y es cierto: la
+lista de testigos no necesita ser perfecta, porque una lista incompleta produce **UNMEASURED**, que
+bloquea la publicación, nunca una ausencia falsa.
+
+### El modo 63.º de fallo de licencia SE REPRODUCE TEXTUALMENTE, y no reclamo novedad
+
+La pasada 45 de esta misma KB catalogó el **modo 63.º: una ANTI-LICENCIA en un fichero llamado
+`LICENSE`**. `RCushmaniii/expat-driver-license-prep` lo reproduce palabra por palabra:
+
+```
+Copyright (c) 2026 Robert Cushman. All Rights Reserved.
+
+PROPRIETARY AND CONFIDENTIAL
+...
+UNAUTHORIZED COPYING, MODIFICATION, DISTRIBUTION, OR USE OF THIS SOFTWARE,
+VIA ANY MEDIUM, IS STRICTLY PROHIBITED.
+```
+
+📌 **No es el modo 69.º. Es el 63.º por segunda vez, en otra industria y otro plano.** Lo registro
+como **reproducción**, que es más valioso que un modo nuevo: significa que el catálogo de la flota
+predice. 🟢 **Y el badge de GitHub ACERTÓ: `NOASSERTION`.** Primera vez en varias pasadas que el badge
+se registra como correcto sobre una forma rara. **Exactitud del badge en este plano: 6 de 6
+correctos** (`Destified` MIT ✅, `deadends.dev` MIT ✅, `bookcars` MIT ✅, `TripGuard` NULL ✅,
+`altftool` NULL ✅, `expat-driver-license-prep` NOASSERTION ✅). 🔵 **`media` midió 5 de 7 mal y
+`retail` 4 de 8 mal; aquí 0 de 6 mal. El badge no tiene signo, pero tampoco es uniformemente malo:
+falla sobre corpus regulatorios con notas partidas y acierta sobre repos de aplicación normales.**
+
+### `git ls-remote` y el control inventado: una corrección al procedimiento de `retail`
+
+`retail` pasada 33 publicó que la vivacidad se mide con `git ls-remote -h` y que un repo inventado
+devuelve **0 refs**. **Medido aquí, no es eso lo que pasa:** `git ls-remote -h
+https://github.com/dbwls99706/zzqxwv-not-a-repo-9f3a` devuelve
+`fatal: could not read Username for 'https://github.com': terminal prompts disabled`, es decir
+**falla con error, no con una lista vacía**. 📌 **El discriminador correcto es «refs > 0» frente a
+«comando con estado de salida distinto de cero», no «refs > 0» frente a «refs == 0».** Los seis repos
+reales dieron refs no nulas: `altftool` **38**, `expat-driver-license-prep` **7**, `TripGuard` **5**,
+`Destified` **4**, `japan-driving-mock-test` **1**, `deadends.dev` muchas (ramas `canon/*` por día).
+⚠️ **Y `curl -sI https://github.com/<slug>` sigue siendo inadmisible para vivacidad: SÉPTIMA pasada
+consecutiva de la flota que lo registra, y el brief sigue prescribiéndolo. Lo digo en lugar de
+fingir que el paso se hizo.**
+
+### Infraestructura del plano: el vertical sí existe, vivo y MIT
+
+| Repo | Licencia (**bytes**) | ★ | `pushed_at` | Qué es |
+| --- | --- | --- | --- | --- |
+| [`aelassas/bookcars`](https://github.com/aelassas/bookcars) | ✅ **MIT** (1.076 B, invariante v14 MATCH) | **646★** | **2026-11-29** | Plataforma de alquiler de coches con app móvil. **El único vertical del plano vivo, popular y permisivo** |
+| [`iamareebjamal/car-rental-php`](https://github.com/iamareebjamal/car-rental-php) | Apache-2.0 (badge) | 172★ | **2022-03-29** | PHP. **Sin push desde hace 4,7 años** |
+| [`MonsieurZbanowanYY/Car-Rental-App-UI-Flutter`](https://github.com/MonsieurZbanowanYY/Car-Rental-App-UI-Flutter) | Apache-2.0 (badge) | 108★ | **2023-01-26** | Solo UI Flutter, sin backend |
+| [`AbdullahShahid01/Rent-a-Car-Management-System`](https://github.com/AbdullahShahid01/Rent-a-Car-Management-System) | 🔴 NULL (badge) | 203★ | 2025-01-29 | Proyecto de asignatura en Java |
+| [`Amine-Smahi/CarRental`](https://github.com/Amine-Smahi/CarRental) | 🔴 NULL (badge) | 128★ | 2024-07-08 | Proyecto de asignatura en PHP |
+| [`jeevan-aj/Rent-a-Ride`](https://github.com/jeevan-aj/Rent-a-Ride) | 🔴 NULL (badge) | 95★ | 2025-05-29 | Full-stack con 3 módulos |
+
+🟢 Control de presencia: `topic:car-rental` = **559** repos; el filtro `stars:>80` dejó **6**.
+📌 **De los seis con más de 80 estrellas, tres no tienen licencia y dos están dormidos más de dos
+años. `bookcars` no es la mejor opción: es la ÚNICA.**
+
+### 🔴🔴 El modo 69.º, y este SÍ es nuevo: un slug inexistente NO devuelve cero, devuelve un ERROR CON CUERPO
+
+Lo encontré en mi propia reconciliación de slugs, al final de la pasada, y es el fallo de instrumento
+con mayor capacidad de meter un repositorio inventado en una KB.
+
+`gh api -X GET search/repositories -f q="repo:owner/name"` sobre un repositorio **que no existe**
+**no** devuelve `total_count: 0`. Devuelve **HTTP 422** con este cuerpo:
+
+```
+{"message":"Validation Failed","errors":[{"message":"The listed users and repositories
+cannot be searched either because the resources do not exist or you do not have
+permission to view them.","resource":"Search","field":"q","code":"invalid"}],
+"status":"422"}
+```
+
+📌 **Y `gh` imprime ese cuerpo en la salida estándar.** De modo que el patrón natural
+
+```
+r=$(gh api -X GET search/repositories -f q="repo:$s" --jq '.items[].full_name')
+if [ -n "$r" ]; then echo FOUND; fi
+```
+
+**declara FOUND para un repositorio inventado**, porque `--jq` no encuentra `.items` pero el JSON de
+error se emite igual y `$r` queda **no vacío**. **Lo reproduje tres veces con tres slugs inventados y
+las tres dieron FOUND.** 🔴 **Un verificador de existencia construido así valida cualquier slug
+fabricado, incluidos los que un modelo alucine.**
+
+🟢 **El discriminador correcto es parsear el JSON y exigir la CLAVE `total_count`:**
+
+```
+gh api -X GET search/repositories -f q="repo:$s" \
+ | python3 -I -c "import sys,json; d=json.load(sys.stdin); \
+   print(d['total_count'] if 'total_count' in d else 'ERROR_'+str(d.get('status')))"
+```
+
+**Resultado tras corregirlo: 12 de 12 slugs citados devuelven `total_count=1`, y 3 de 3 controles
+inventados devuelven `ERROR_422`.** 🔵 **Es el hermano del hallazgo de la pasada 48 sobre
+`git ls-remote`: ambos instrumentos fallan hacia el FALSO POSITIVO, que es la dirección peligrosa.
+La regla de la flota se endurece: NUNCA pruebes la existencia con «la salida no está vacía»; exige una
+CLAVE ESPERADA en una respuesta PARSEADA.**
+
 ## 2026-12-10 — cuadragesimoctava pasada (plano de la clasificación hotelera: **los modos 66.º, 67.º y 68.º de fallo de licencia, y los tres son DEFECTOS DE MI PROPIO INSTRUMENTO** — dos falsos negativos y un falso positivo, medidos contra controles)
 
 Este fichero sigue **repos de infraestructura y plataforma**. Para los agentes del plano y el censo

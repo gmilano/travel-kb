@@ -2450,3 +2450,107 @@ dato que el regulador exige no tiene columna en el sistema que lo tendría que l
 criterios como dato propio. **Evitar `QloApps` pese a sus 14.600★ si el entregable es cerrado:
 OSL-3.0 es una licencia recíproca y alcanza el uso en red.** Evitar `KEA-Hotel-ERP` (MIT pero sin
 push desde **2021-02-05**).
+
+## Habilitación para conducir — dónde se enchufa el verificador (2026-12-10, pasada 49)
+
+### 🥇 El vertical del plano: `bookcars`, y es el único candidato real
+
+| Plataforma | Licencia (**archivo leído**) | ★ | Rama | `pushed_at` | Qué opera |
+| --- | --- | --- | --- | --- | --- |
+| [`aelassas/bookcars`](https://github.com/aelassas/bookcars) | ✅ **MIT** — `LICENSE` **1.076 B**, invariante v14 `eaf9b7a559ea` a **859 caracteres**, MATCH | **646★** | `main` | **2026-11-29** | Plataforma de alquiler de coches completa: backend Node/Mongoose, frontend, panel de administración y app móvil |
+
+🟢 **Control de presencia e indexación, obligatorio desde `retail` `G33-11`:** `topic:car-rental` =
+**559** repos en total; con `stars:>80` quedan **6**; y `repo:aelassas/bookcars booking` = **160**
+resultados en `search/code`, de modo que **el repositorio está indexado** y los ceros de abajo son
+ceros reales.
+
+📌 **De los 6 repos de alquiler de coches con más de 80★: tres sin licencia
+(`Rent-a-Car-Management-System` 203★, `CarRental` 128★, `Rent-a-Ride` 95★) y dos dormidos más de dos
+años (`car-rental-php` 2022-03-29, `Car-Rental-App-UI-Flutter` 2023-01-26). `bookcars` no es la mejor
+opción del vertical: es la única opción del vertical.**
+
+### 🥇🥇🥇 La prueba decisiva: `bookcars` tiene el DATO y no tiene el DEBER
+
+Esta es la cuarta vez que la flota corre este experimento y la cuarta vez que sale igual. Censo
+`search/code` acotado al repo:
+
+| Token | Resultados | Lectura |
+| --- | --- | --- |
+| `booking` | **160** | 🟢 control positivo de indexación — pasa |
+| `license` | 95 | Mayoría son cabeceras y dependencias |
+| `driverLicense` | **10** | **Existe un componente dedicado** |
+| `birthDate` | **31** | **La fecha de nacimiento SÍ está modelada** |
+| `idp` | 6 | Ninguno es permiso internacional de conducir |
+| `passport` | **1** | Prácticamente ausente |
+| `licence` (grafía británica) | **0** | — |
+| `nationality` | 🔴 **0** | **El campo del que depende TODO el cálculo no existe** |
+
+**Y ahora el modelo, leído literal de `backend/src/models/User.ts`:**
+
+```
+    birthDate: {
+      type: Date,
+    },
+...
+    licenseRequired: {
+      type: Boolean,
+      default: false,
+    },
+    license: {
+      type: String,
+    },
+```
+
+**Y el componente `frontend/src/components/DriverLicense.tsx`:** importa `Upload as UploadIcon`,
+`Delete as DeleteIcon`, `Visibility as ViewIcon`, instancia un `FileReader` y llama a
+`UserService.updateLicense(user._id, file)`.
+
+🔴 **Veredicto: en la única plataforma de alquiler de coches abierta, viva y permisiva del mundo, la
+licencia de conducir es (a) un BOOLEANO que dice si el proveedor pide subirla y (b) un STRING que
+guarda el NOMBRE DE UN FICHERO SUBIDO.** Cero hechos tipados sobre la habilitación: **ni país emisor,
+ni convenio, ni número, ni fecha de caducidad, ni categorías**. Y `nationality` = **0**: la plataforma
+no almacena siquiera el campo con el que empieza el cálculo.
+
+🥇 **EL LÍMITE ES EXACTO, Y ES EL MISMO LÍMITE DE `retail` PASADA 33 EN OTRO DOMINIO: una licencia
+subida es un DOCUMENTO QUE SE CONSERVA (descarga el deber de archivo del proveedor); una habilitación
+para conducir es un VEREDICTO QUE SE CALCULA a partir de (país emisor × destino × convenio × fechas ×
+edad). Ninguna plataforma abierta lo calcula.** 🔵 **Cuarto plano consecutivo de la flota con esta
+forma: pasada 29 reparabilidad, pasada 31 precio total, `retail` 33 sellos nutricionales, y ahora
+habilitación para conducir. La plataforma tiene el dato de forma fiable y carece del deber de forma
+fiable.**
+
+🟢 **Lo bueno de la noticia: `birthDate` YA está.** Las reglas de edad medidas —mínimo 17 en el Reino
+Unido, 18 en Francia, Alemania, Italia, EAU y Japón, 21 de alquiler en seis jurisdicciones, recargo de
+conductor joven— **son computables hoy sobre el esquema existente sin migración alguna**. Lo que falta
+es el par: `issuingCountry` y `idpConvention`. **Dos columnas.**
+
+### El borde agentic del plano, y de dónde sacar el esquema
+
+- **El campo tipado, con concesión:** [`Ian-q/Destified`](https://github.com/Ian-q/Destified)
+  (**MIT**, 1.068 B, invariante MATCH, `pushed_at` 2026-11-18) aporta
+  `pgEnum('idp_convention', ['1949','1968'])` + `idp_expiry` sobre Drizzle/Postgres. **Es el único
+  campo tipado del plano que se puede copiar legalmente.** 🔴 **Pero sub-modela el mundo en los tres
+  sitios exactos donde el plano muerde:** no tiene valor para **«ningún permiso»** (el caso del Reino
+  Unido, donde no se pide), ni para el **régimen de traducción** (los ocho países de Japón, donde no
+  hay permiso en absoluto), ni para **China** (ni convenio). ⇒ **Copiar el enum y ampliarlo a seis
+  valores**, que es lo que `altftool` ya descubrió: `none`, `geneva-1949`, `vienna-1968`,
+  `paris-1926`, `jaf-translation`, `domestic`.
+- **El guardarraíl, con concesión:** [`dbwls99706/deadends.dev`](https://github.com/dbwls99706/deadends.dev)
+  (**MIT**, 1.067 B, invariante MATCH) aporta **539 cánones revisados por humanos en 52 países**, cada
+  uno con un `error.regex` que detecta la respuesta legal equivocada de un agente. **Es la pieza que
+  convierte un chatbot de viajes en algo auditable.**
+- 🔴 **Lo que NO se puede usar:** `AnslationDev/altftool` (la tabla de 10 jurisdicciones) y
+  `huy-hoangnguyen/TripGuard` (el enum de familias) **no tienen concesión de uso**, con ausencia
+  confirmada por testigo de alcanzabilidad 200. **Se pueden LEER para entender el plano; no se pueden
+  copiar.** La tabla hay que re-derivarla de fuente primaria — que es justamente lo que `G49-1`
+  impidió a esta pasada.
+
+### Recomendación de partida para un encargo de este plano
+
+**`bookcars` (MIT, 646★, vivo) como sistema de registro** + **el enum de `Destified` ampliado a seis
+valores** como tipo del documento + **una tabla propia de destino** (`accepted_idp_formats` por
+jurisdicción, re-derivada de fuente primaria) + **`deadends.dev` como banco de guardarraíles** para
+validar que el agente no afirme lo que la tabla desmiente. **Evitar los tres verticales de más de 90★
+sin licencia pese a sus estrellas, y evitar `car-rental-php` y `Car-Rental-App-UI-Flutter` por
+abandono.** 📌 **Y no prometer la tabla de partes contratantes como derivable de datos abiertos: no lo
+es (`G49-6`).**

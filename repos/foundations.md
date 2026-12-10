@@ -4241,3 +4241,158 @@ GB/T 14308 (China), ni los Lineamientos SECTOR/SECTUR de México, ni SBClass (Br
 (India). ⇒ 📌 **El dato fundacional de este plano no está en GitHub en ningún idioma. Es la
 oportunidad más barata y más limpia que ha identificado este KB: una aritmética pública, cerrada y
 sin implementar.**
+
+## Substrato del plano de la habilitación para conducir del visitante (49.ª pasada, 2026-12-10)
+
+**Qué sería el substrato de este plano.** Tres capas, y solo una existe:
+
+1. **La lista de partes contratantes de los tres convenios** (París 1926, Ginebra 1949, Viena 1968),
+   como dato estructurado. **NO EXISTE en GitHub en ninguna forma utilizable.**
+2. **La tabla de parámetros por jurisdicción** (formatos aceptados, ventana de visitante, edades,
+   plazos de conversión). **EXISTE, es buena, y no tiene concesión de uso.**
+3. **El corpus de reglas legales del viajero por país.** **EXISTE y es MIT.** Es el hallazgo
+   transversal de la pasada.
+
+### 🔴 Capa 1: la lista de partes NO está en GitHub, y el hueco es exacto
+
+Medido en `search/code`, con el ruido ya descontado por lectura de los primeros resultados:
+
+| Consulta | Total | Qué devuelve de verdad |
+| --- | --- | --- |
+| `"road traffic convention" 1968 parties list` | **11** | La consulta precisa. Ningún resultado es una lista de partes legible por máquina |
+| `"contracting parties" "road traffic" convention filename:csv` | 778 | Contaminado: `"contracting parties"` es fórmula de todo tratado |
+| `"vienna convention" parties filename:json road` | 898 | Contaminado: Convenio de Viena sobre **Derecho de los Tratados** y sobre **Relaciones Diplomáticas** |
+| `"geneva convention" "road traffic" parties` | 2.048 | Contaminado: derecho humanitario |
+
+📌 **El dato fundacional de este plano es una lista de ~100 y ~80 nombres de país que vive en los
+registros del depositario de la ONU y en ningún repositorio.** Es la misma forma de hueco que la
+pasada 48 nombró para el catálogo de criterios hoteleros: **una aritmética pública, cerrada y sin
+implementar**. Aquí es incluso más barato: **no es aritmética, es una tabla de pertenencia de dos
+columnas**, y de ella se deriva todo lo demás del plano.
+
+🔴 **Y esta pasada NO pudo construirla.** `getent hosts` dio **NO-DNS** en seis de seis hosts
+necesarios: `treaties.un.org`, `unece.org`, `en.wikisource.org`, `en.wikipedia.org`, `www.arac.pt`,
+`www.jaf.or.jp`. Solo `raw.githubusercontent.com` y `api.github.com` resuelven. ⇒ **`G49-1`: ninguna
+pertenencia a convenio de esta pasada es de fuente primaria. Todas son secundarias o leídas del
+código de un tercero.** Lo digo en lugar de presentar la tabla como verificada.
+
+### 🥇🥇 Capa 2: la tabla de parámetros existe y es inutilizable — `AnslationDev/altftool`
+
+**10 jurisdicciones**, cada una en su propio módulo `idp-requirement-checker-<país>/lib.js`, con las
+constantes exportadas como literales. Leído del fuente, no de documentación:
+
+| Jurisdicción | Región | `ACCEPTED_IDP_FORMATS` | **Familia** | Ventana del visitante | Edad mín. conducir | Edad mín. alquiler | Norma citada en el fuente |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Japón** | APAC | `["geneva-1949"]` | **A — solo Ginebra** | 12 meses desde emisión **o desde la entrada, la que acabe antes** | 18 | 18 | **Ley de Tráfico Vial art. 107-2** |
+| **EEUU** | North America | `["geneva-1949"]` | **A — solo Ginebra** | PDI 12 meses desde emisión | — | **21** | ley estatal; excepciones obligan a alquilar desde 18 |
+| **Canadá** | North America | `["geneva-1949"]` | **A — solo Ginebra** | PDI 12 meses desde emisión | mínimo provincial | **21** | normativa provincial |
+| **Australia** | APAC | `["geneva-1949","vienna-1968"]` | **B — los dos** | — | mínimo estatal | **21** | normativa estatal |
+| **Nueva Zelanda** | APAC | `["geneva-1949","vienna-1968"]` | **B — los dos** | 12 meses desde la última llegada | — | **21** | límite de aliento **250 µg/L** |
+| **EAU** | EMEA | `["geneva-1949","vienna-1968"]` | **B — los dos** | — | 18 | **21** (25 para premium) | ventana de puntos negros 12 meses |
+| **Francia** | EMEA | `["geneva-1949","vienna-1968"]` | **B — los dos** | 12 meses de residente; residencia normal **185 días** | 18 | **21** | **arrêté du 12 janvier 2012** |
+| **Alemania** | EMEA | `["geneva-1949","vienna-1968"]` | **B — los dos** | **6 meses** de gracia de residente; residencia ordinaria **185 días** | 18 | **21** | **§ 29(3) n.º 1 FeV** |
+| **Italia** | EMEA | `["geneva-1949","vienna-1968"]` | **B — los dos** | 12 meses de residente; visita larga **90 días** | 18 | **21** | Codice della Strada (categoría B) |
+| **Reino Unido** | EMEA | 🥇 **NINGUNO — no se pide permiso** | **C — sin permiso** | **12 meses desde la última entrada a Gran Bretaña** | **17** | **21** | licencia UE/EEE válida **hasta los 70** |
+| **China** | APAC | 🔴 **ninguno sirve** | **D — ni convenio** | solo permiso temporal chino | — | — | ni París 1926, ni Ginebra 1949, ni Viena 1968 |
+| **LATAM** (todas) | LATAM | 🔴 **NO CUBIERTA** | — | — | — | — | **0 de 10 jurisdicciones de `altftool`** |
+
+🔴 **La tabla NO TIENE LICENCIA.** Cinco ficheros de licencia 404 y un `package.json` de 18.920 B sin
+campo `license`, con testigo de alcanzabilidad 200 ⇒ **ausencia confirmada, no un fallo de lectura.**
+📌 **Es el activo más valioso del plano y es legalmente intocable. Hay que re-derivarlo.**
+
+🥇 **Las cuatro familias, que es la columna que más importa y que ninguna fuente secundaria nombra:**
+
+- **A — solo Ginebra 1949:** Japón, EEUU, Canadá. **Un PDI de Viena 1968 confiere CERO.**
+- **B — los dos convenios:** Australia, NZ, EAU, Francia, Alemania, Italia. Cualquiera de los dos PDI vale.
+- **C — sin permiso:** Reino Unido. *«the permit adds nothing to that»*, literal del fuente.
+- **D — ni convenio:** China. Ningún documento de origen habilita; solo conversión local.
+- **Más el régimen de TRADUCCIÓN, que no es un permiso:** Japón acepta la licencia de **Suiza,
+  Alemania, Francia, Bélgica, Mónaco, Taiwán, Eslovenia y Estonia** con traducción oficial JAF o
+  consular. **Ocho países.** La búsqueda web devolvió **seis** y dijo expresamente que Eslovenia y
+  Estonia no figuraban en ninguna fuente: **el código de un tercero resolvió lo que la web no pudo.**
+
+🔵 **No hay conversión entre A y B en ninguna dirección, y no por falta de datos: un PDI es un
+documento físico emitido bajo un tratado concreto. No se «convierte» — se emite de nuevo en origen, y
+solo si el país de origen es parte del tratado que el destino reconoce.** De ahí que Alemania, parte
+de Viena y no de Ginebra, necesite una vía **completamente distinta** (traducción) para Japón.
+
+### 🥇🥇🥇 Capa 3: el corpus de reglas del viajero EXISTE, es MIT, y sirve a toda la KB
+
+[`dbwls99706/deadends.dev`](https://github.com/dbwls99706/deadends.dev) — **MIT** (`LICENSE` 1.067 B,
+invariante v14 `eaf9b7a559ea` a 859 caracteres, MATCH), **0★**, `pushed_at` **2026-12-07**, creado
+2026-02-10, rama `main`, **32 MB** clonados.
+
+| Medida (clon local, `python3 -I`) | Valor |
+| --- | --- |
+| Ficheros de canon con nombre ISO de 2 letras, en los 10 dominios de travel | **539** |
+| Países distintos | **52** |
+| `review_status` | **`human_reviewed`, 539 de 539** |
+| `generated_by` | **`manual`, 539 de 539 — cero generado por LLM** |
+| Cánones legales (directorios) | **75** |
+| Ficheros de canon totales en el repo (incluye dominios técnicos) | **2.725** |
+| Por región | **EMEA 276 · APAC 188 · LATAM 44 · North America 31** |
+
+**El esquema de un canon**, leído de `idp-geneva-only-gaimen-kirikae/jp.json` (`schema_version 1.0.0`):
+
+```
+{
+  "schema_version", "id", "url",
+  "error":       { "signature", "regex", "domain", "category",
+                   "first_seen", "last_confirmed" },
+  "environment": { "runtime", "os",
+                   "additional": { "country", "country_name",
+                                   "jurisdiction_level", "audience" } },
+  "verdict":     { "resolvable", "fix_success_rate", "confidence",
+                   "last_updated", "summary" },
+  "dead_ends":   [ { "action", "why_fails", "fail_rate", "sources",
+                     "condition", "common_misconception" } ],
+  "workarounds": [ { "action", "success_rate", "how", "sources",
+                     "condition", "tradeoff" } ],
+  "transition_graph": { "leads_to", "preceded_by",
+                        "frequently_confused_with" },
+  "metadata":    { "generated_by", "review_status", "evidence_count",
+                   "last_verification" }
+}
+```
+
+🥇🥇 **Y aquí está lo que lo hace único, no solo útil: el campo `error.regex`.** No es un corpus
+jurídico. Es un **corpus de GUARDARRAÍLES DE AGENTE**: cada canon lleva la expresión regular que
+detecta **la respuesta equivocada de una IA**. El de Japón:
+
+```
+(japan|japanese).{0,50}(international driving permit|idp|drive with.{0,20}licen[cs]e|licen[cs]e conversion|gaimen)
+```
+
+y su `error.signature` es, literalmente, *«AI says any International Driving Permit or home license
+lets you drive in Japan»*. 📌 **ESTE ES EL ÚNICO ARTEFACTO QUE ESTA KB HA ENCONTRADO EN 49 PASADAS
+DISEÑADO PARA ATRAPAR A UN AGENTE DE VIAJES DICIENDO UNA FALSEDAD LEGAL, con licencia permisiva,
+revisión humana declarada en 539 de 539 ficheros y un `confidence` numérico por canon.**
+
+**Los 4 cánones de este plano**, con su `confidence` leído:
+
+| Canon | País | `confidence` | Qué fija |
+| --- | --- | --- | --- |
+| `legal/idp-geneva-only-gaimen-kirikae` | `jp` | **0,7** | Ginebra 1949 exclusivo; 外免切替 exige 3+ meses de estancia en el país emisor tras la emisión |
+| `legal/idp-requires-home-license` | `vn` | **0,75** | Viena 1968 (adhesión por Resolución 141/NQ-CP, efectiva **2014-08-20**); PDI **sin** licencia doméstica ⇒ multa Decreto **168/2024/ND-CP** |
+| `legal/international-driving-permit-needs-endorsement` | `tw` | **0,8** | Reglas de Seguridad del Tráfico art. 55: sin endoso solo **≤30 días**; endoso máximo **1 año** |
+| `legal/foreign-license-two-week-limit` | `et` | **0,65** | Etiopía: licencia extranjera válida **2 semanas** |
+
+**Otros cánones legales directamente aprovechables por planos anteriores de esta KB** (de los 75):
+`migration-registration-host-duty`, `foreign-arrival-declaration-required`, `anmeldung-14-day-deadline`,
+`hotel-marriage-certificate-no-longer-required`, `biosecurity-declare-strict-penalties`,
+`drone-import-requires-authorization`, `fideicomiso-required-restricted-zone`,
+`record-suspension-not-recognized-at-us-border`, `recording-conversation-all-party-consent`,
+`no-statutory-right-to-roam`, `coca-products-illegal-abroad`, `drug-death-penalty`.
+📌 **El plano 15 (custodia), el 13 (unidad regulada) y el 32 (menor que cruza la frontera) tienen aquí
+dato estructurado que no tenían.**
+
+### 🔴 La brecha fundacional del plano, nombrada
+
+`G49-6` **No existe ningún repositorio que contenga la pertenencia a los tres convenios como dato.**
+`G49-7` **La tabla de parámetros por jurisdicción existe una sola vez en el mundo y no tiene licencia.**
+`G49-8` **Ninguna de las dos capas cubre LATAM**: `altftool` 0 de 10 jurisdicciones; `deadends.dev`
+44 ficheros sobre 5 países (`br`, `ar`, `cl`, `co`, `pe`) frente a 276 de EMEA.
+`G49-9` **Norteamérica es la región peor cubierta** del corpus MIT: **31 ficheros, 3 países**, factor
+**8,9×** por debajo de EMEA. ⇒ 🟢 **Contribuir `us`/`ca`/`mx` a `deadends.dev` es la aportación más
+barata y más limpia identificable hoy: licencia MIT, esquema publicado, revisión humana ya establecida
+como norma del repo y un hueco medido, no supuesto.**

@@ -12,6 +12,118 @@ updated: 2026-12-10
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-10 — cuadragesimonovena pasada (plano de la HABILITACIÓN PARA CONDUCIR DEL VISITANTE: el censo de repositorios da **CERO** para los dos convenios y el de código da **274 y 1.826**; los cuatro artefactos del plano eligieron **tres denominadores distintos** y el más exacto **no tiene licencia**; y la cobertura regional del único corpus MIT es **EMEA 276 / APAC 188 / LATAM 44 / Norteamérica 31**)
+
+Este fichero sigue **agentes y skills**: la obligación, la asimetría regional y el censo de producto.
+Para metrología, señuelos y correcciones de instrumento ver `repos/trending.md`.
+
+### La obligación, y por qué es de la industria y no del viajero
+
+Un motor de reservas que vende un coche a una viajera **le está vendiendo la capacidad de conducirlo**.
+Si el par (documento, destino) no habilita, lo vendido es inejecutable: el mostrador rechaza la
+entrega y, peor, quien conduce comete conducción sin permiso. Las sanciones medidas esta pasada no
+son administrativas menores:
+
+- **Taiwán** — Ley de Gestión y Sanción del Tráfico, art. 21: **NT$ 36.000–60.000** para coche
+  (**NT$ 18.000–36.000** para motocicleta) y **vehículo incautado en el acto**. Leído del canon
+  `international-driving-permit-needs-endorsement/tw` de `deadends.dev`.
+- **Vietnam** — Decreto **168/2024/ND-CP**: **6–8 millones de VND** para motocicleta de más de 125 cc
+  y **8–10 millones de VND** para coche, por llevar el PDI **sin la licencia doméstica emparejada**.
+- **Japón** — conducir con un PDI de Viena 1968 no es un defecto de papeleo: **es conducción sin
+  permiso**, porque el documento no confiere privilegio alguno.
+
+📌 **El deber es del proveedor, y por eso el software abierto no lo implementa.** Reproduce la regla
+superviviente de `retail` pasada 33: *un plazo coordina voluntarios solo cuando el artefacto es un
+bien público que el voluntario consume*. Un verificador de PDI **sí** es algo que una persona quiere
+—y de hecho los cuatro artefactos existen—, pero **ninguno llegó a 2★**, porque quien lo necesita lo
+necesita **una vez por viaje** y nunca vuelve.
+
+### 🥇🥇🥇 El hallazgo del censo: el repositorio miente por omisión, no por error
+
+Los cuatro artefactos del plano viven en repos cuyo nombre y descripción **no mencionan conducir, ni
+un tratado, ni un país**. El caso extremo:
+
+| Repo | Lo que su descripción y sus `topics` declaran | Lo que contiene |
+| --- | --- | --- |
+| [`dbwls99706/deadends.dev`](https://github.com/dbwls99706/deadends.dev) | *«Structured failure knowledge infrastructure for AI agents»*; `topics`: `docker`, `kubernetes`, `debugging`, `error-database`, `llm`, `python`, `troubleshooting` | **539 cánones legales por país** sobre visados, aduana, sanidad, cultura y tráfico, incluidos **4 exactamente sobre PDI** |
+| [`AnslationDev/altftool`](https://github.com/AnslationDev/altftool) | **Sin descripción.** Es una granja de utilidades: `base64-to-pdf`, `ludo-multiplayer`, `rug-size-selector`, `contraction-timer`, `gym-rest-timer` | **10 verificadores `idp-requirement-checker-*`** y 10 explicadores `driving-in-*`, con la modelización más exacta del plano |
+
+📌 **`deadends.dev` no es simplemente silencioso sobre el dominio: sus `topics` APUNTAN AL CONTRARIO.**
+Un censo por nombre y descripción sobre cualquier token de travel o de derecho **no puede** encontrarlo.
+Esto refuerza `T33-METHOD` de `retail` y añade un grado: no es solo que el repo se llame como el
+proyecto, es que **el proyecto puede declarar otro dominio entero**.
+
+🟢 **Control positivo de indexación, obligatorio desde `retail` `G33-11`:** `repo:AnslationDev/altftool
+export` = **24.832**. El repo **está indexado**, de modo que su cobertura de **cero jurisdicciones
+LATAM** es un cero REAL y no un artefacto de indexación.
+
+### 🥇🥇 El censo de producto: 539 cánones, 52 países, y la asimetría regional es el entregable
+
+`deadends.dev` es el hallazgo transversal de esta pasada y **sirve a toda la KB, no solo a este plano**.
+Medido con `python3 -I` sobre el clon, contando solo ficheros con nombre ISO de dos letras en los diez
+dominios relevantes para travel (`legal`, `visa`, `safety`, `culture`, `food-safety`, `medical`,
+`emergency`, `disaster`, `policy`, `communication`):
+
+| Medida | Valor |
+| --- | --- |
+| Ficheros de canon con código de país | **539** |
+| Países distintos | **52** |
+| `review_status` | **`human_reviewed` 539 de 539** |
+| `generated_by` | **`manual` 539 de 539 — cero generación por LLM** |
+| Por dominio | `legal` 73, `culture` 64, `visa` 59, `medical` 59, `safety` 54, `emergency` 53, `communication` 47, `food-safety` 45, `disaster` 43, `policy` 42 |
+
+**Y por región:**
+
+| Región | Ficheros de canon | Lectura |
+| --- | --- | --- |
+| **EMEA** | **276** | Mejor cubierta con diferencia |
+| **APAC** | **188** | Japón solo ya son 26 ficheros, el país más cubierto del corpus |
+| **LATAM** | **44** | 5 países: `br`, `ar`, `cl`, `co`, `pe` |
+| **North America** | **31** | 🔴 **La PEOR cubierta del corpus, con 3 países** |
+
+🔴 **Norteamérica es la región menos cubierta del único corpus MIT revisado por humanos que existe
+sobre reglas legales del viajero.** No es una intuición: son 31 ficheros contra 276 de EMEA, un factor
+de **8,9×**. 📌 **Esto invierte el supuesto habitual de la flota.** Ocho pasadas consecutivas de
+`retail` encontraron LATAM por delante de su narrativa; aquí **LATAM (44) está por delante de
+Norteamérica (31)** en un corpus construido sin ninguna intención regional. La oportunidad de
+contribución más limpia y más barata del plano está en **EEUU, Canadá y México**, y está abierta
+porque la licencia es MIT y el esquema está publicado.
+
+### El producto en las cuatro regiones, colocado
+
+- **North America** — EEUU y Canadá son **ambos familia Ginebra-1949 exclusiva** según
+  `ACCEPTED_IDP_FORMATS` leído de `altftool`. Consecuencia dura: **un PDI de Viena 1968 no sirve en
+  ninguno de los dos.** Edad mínima de alquiler **21** en los dos, con excepciones donde la ley
+  estatal obliga a alquilar desde los 18. EEUU **no emite PDI a visitantes**, de modo que el
+  documento ha de traerse de origen o no existe.
+- **EMEA** — Familia mixta (acepta los dos convenios) en Francia, Alemania, Italia y EAU. 🥇 **El
+  Reino Unido es una familia propia: NO PIDE PERMISO ALGUNO.** El fuente lo dice sin ambigüedad:
+  *«No International Driving Permit is needed to drive in the UK ... and the permit adds nothing to
+  that»* — licencia extranjera válida sola durante **12 meses desde la última entrada a Gran
+  Bretaña**. Residencia normal fijada en **185 días** en Francia y Alemania; gracia de residente
+  **6 meses** en Alemania frente a **12** en Francia e Italia.
+- **APAC** — **Japón es la jurisdicción más dura del plano en el mundo**, y la mejor documentada:
+  Ginebra 1949 exclusivo (art. 107-2), lista de traducción de **ocho** países, validez de **12 meses
+  desde emisión o desde la entrada, la que acabe antes**, y **el agujero de la reentrada está cerrado**
+  (quien lleva 3 meses o más en Japón y sale menos de 3 meses **no obtiene fecha de entrada nueva**).
+  **China no es parte de ningún convenio**: solo permiso temporal chino. **Taiwán** exenta del endoso
+  solo hasta **30 días** de estancia; **Vietnam** exige PDI de 1968 **más** la licencia doméstica.
+- **LATAM** — 🔴 **La región donde el plano está a la vez más desatendido y menos verificable.**
+  `altftool` cubre **0 de 10** jurisdicciones en LATAM. Brasil, Chile, México y Perú aparecen como
+  partes de **Viena 1968**; **si no son además partes de Ginebra 1949, sus viajeros NO PUEDEN conducir
+  legalmente en Japón, EEUU ni Canadá con ningún permiso.** Esa pertenencia **no pudo verificarse**
+  (`G49-2`): el depositario es `treaties.un.org` y no resuelve DNS aquí. **Es la pregunta de una
+  línea con mayor valor comercial que esta KB ha dejado abierta.**
+
+### Lo que NO es citable a cliente desde esta sección
+
+🔴 `G49-1` ninguna lista de partes leída en fuente primaria (6 de 6 hosts oficiales sin DNS).
+🔴 `G49-2` pertenencia de LATAM a Ginebra 1949 sin verificar.
+🔴 `G49-4` las sanciones de Taiwán y Vietnam provienen del **canon de un tercero** (`deadends.dev`),
+que a su vez cita fuentes secundarias; son **cifras de segunda mano**, no boletín oficial.
+🔴 `G49-5` **ninguna cifra de mercado, licitación ni precio** se encontró para este plano en ninguna
+región — quinta pasada consecutiva de la flota con esta misma ausencia.
+
 ## 2026-12-10 — cuadragesimoctava pasada (plano de la CLASIFICACIÓN HOTELERA OFICIAL: las once denominaciones del regulador dan CERO repos, «hotel classification» da 1.055 y **39 de 39 son machine learning**, y los 6 artefactos reales del plano están **6 de 6 sin licencia** — mientras la obligación de PROCEDENCIA ya es firme en EMEA)
 
 Este fichero sigue **agentes y skills**. Para el sustrato PMS, los modos de fallo de licencia y la

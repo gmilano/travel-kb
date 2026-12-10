@@ -7088,3 +7088,265 @@ rm -rf "$d"
 
 📌 **Validado con 4 controles que dieron licencia correcta (`kamra-pms` Apache-2.0, `haip`
 Apache-2.0, `hospitality-mcp` MIT, `open-hotel-pms` MIT) y 6 que dieron ausencia correcta.**
+
+## Pasada 49 (2026-12-10) — recetas del plano de la habilitación para conducir del visitante (P156–P160)
+
+Todos los repos citados fueron verificados esta pasada: existencia por `git ls-remote -h`, metadatos
+por `search/repositories`, **licencia leyendo los bytes del fichero** y toda ausencia de licencia
+confirmada con un **testigo de alcanzabilidad 200**.
+
+## Receta 156 — El verificador del par (documento, destino), que es la única forma correcta del plano
+
+**Problema.** Un motor de reservas vende un coche a una viajera. ¿Puede conducirlo legalmente? Tres
+de los cuatro artefactos del mundo contestan mal porque guardan la respuesta en el sitio equivocado.
+
+**Piezas, todas con concesión de uso verificada:**
+
+| Pieza | Repo | Licencia (**bytes leídos**) | Papel |
+| --- | --- | --- | --- |
+| Sistema de registro | [`aelassas/bookcars`](https://github.com/aelassas/bookcars) | **MIT**, 1.076 B, invariante v14 MATCH | Reserva, usuario, `birthDate` ya modelado |
+| Tipo del documento | [`Ian-q/Destified`](https://github.com/Ian-q/Destified) | **MIT**, 1.068 B, invariante v14 MATCH | `pgEnum('idp_convention', ...)` + `idp_expiry` |
+| Guardarraíl del agente | [`dbwls99706/deadends.dev`](https://github.com/dbwls99706/deadends.dev) | **MIT**, 1.067 B, invariante v14 MATCH | 539 cánones, 52 países, `error.regex` por canon |
+
+**Cableado.**
+
+1. **Amplía el enum de `Destified` de dos valores a seis.** Dos no alcanzan. Los seis que el plano
+   necesita, descubiertos leyendo `altftool` (que no se puede copiar, pero sí leer):
+
+```
+CREATE TYPE idp_document AS ENUM (
+  'none',            -- ningun permiso ni traduccion
+  'geneva-1949',
+  'vienna-1968',
+  'paris-1926',      -- sigue vivo como valor
+  'jaf-translation', -- traduccion oficial: NO es un permiso
+  'domestic'         -- licencia del propio pais de destino
+);
+```
+
+2. **Añade a `bookcars` las dos columnas que le faltan**, sobre el esquema Mongoose existente de
+   `backend/src/models/User.ts`, que hoy solo tiene `license: String` (un nombre de fichero) y
+   `licenseRequired: Boolean`:
+
+```
+issuingCountry: { type: String },   // ISO 3166-1 alpha-2
+idpDocument:    { type: String },   // uno de los seis valores de arriba
+idpExpiry:      { type: Date },
+```
+
+3. **Crea la tabla del DESTINO, que es la pieza que no existe con licencia y hay que re-derivar:**
+
+```
+CREATE TABLE jurisdiction_driving_rule (
+  country              char(2) PRIMARY KEY,
+  accepted_idp_formats idp_document[] NOT NULL,
+  family               char(1) NOT NULL,  -- A solo Ginebra | B ambos | C sin permiso | D ninguno
+  visitor_window_months int,
+  window_starts_from   text,   -- 'issue' | 'entry' | 'earlier-of-both'
+  min_driving_age      int,
+  rental_min_age       int,
+  translation_accepted_from char(2)[],
+  source_quality       text NOT NULL,  -- 'primary' | 'third-party-code' | 'secondary'
+  source_citation      text NOT NULL
+);
+```
+
+4. **El veredicto es un JOIN, nunca una lectura de campo:**
+
+```
+habilitado(viajero, destino, llegada) :=
+     destino.family = 'C'                                        -- Reino Unido: no se pide permiso
+  OR viajero.idpDocument = ANY(destino.accepted_idp_formats)
+  OR (viajero.idpDocument = 'jaf-translation'
+      AND viajero.issuingCountry = ANY(destino.translation_accepted_from))
+  AND edad(viajero, llegada) >= destino.min_driving_age
+  AND viajero.idpExpiry  > fin_de_estancia
+  AND ventana(destino, llegada) > fin_de_estancia
+```
+
+🔴 **El `source_quality` no es decorativo: ninguna fila de esta tabla puede marcarse `primary` con lo
+que esta pasada logró medir.** Seis de seis hosts oficiales dieron NO-DNS (`G49-1`). **Las diez filas
+derivables hoy son `third-party-code`, leídas de `altftool`, que no tiene licencia** ⇒ sirven para
+dimensionar el trabajo, **no para publicarlas como dato propio.**
+
+## Receta 157 — El guardarraíl que atrapa al agente diciendo una falsedad legal
+
+**Problema.** Un asistente de viajes afirma con total soltura que «con tu permiso internacional
+puedes conducir en Japón». Para un alemán, un brasileño o un chino **eso es falso**, y la
+consecuencia es conducción sin permiso, no un malentendido.
+
+**Pieza.** `dbwls99706/deadends.dev` (**MIT**, 1.067 B). Cada canon trae un `error.regex` pensado
+exactamente para esto. El de Japón, literal del fichero
+`data/canons/legal/idp-geneva-only-gaimen-kirikae/jp.json`:
+
+```
+(japan|japanese).{0,50}(international driving permit|idp|drive with.{0,20}licen[cs]e|licen[cs]e conversion|gaimen)
+```
+
+**Cableado.** Post-procesador sobre la salida del agente, antes de mostrarla:
+
+1. Clona el corpus y carga los **539** cánones con código de país (`legal`, `visa`, `safety`,
+   `culture`, `food-safety`, `medical`, `emergency`, `disaster`, `policy`, `communication`).
+2. Indexa por `environment.additional.country` y compila cada `error.regex`.
+3. Para cada respuesta del agente, aplica los regex de los países mencionados en el itinerario.
+4. En caso de acierto, **no bloquees: inyecta el `verdict.summary` y los `dead_ends` del canon** y
+   haz que el agente reformule. El canon trae `confidence` numérico (0,65–0,8 en los cuatro de este
+   plano) y `metadata.review_status`, de modo que el umbral es tuyo.
+5. Haz que el `transition_graph.frequently_confused_with` alimente las desambiguaciones: el canon de
+   Japón apunta a `safety/drive-on-left-look-right/jp` y aclara *«este canon es sobre validez de
+   licencia; el otro es sobre el peligro físico del tráfico por la izquierda»*.
+
+🟢 **Por qué esta receta es inusualmente sólida:** `generated_by: manual` y
+`review_status: human_reviewed` en **539 de 539** ficheros, medido, no declarado en el README.
+🔴 **Y por qué hay que auditarla antes de confiar:** un canon de los cuatro de este plano contiene un
+**ejemplo imposible** (ver Receta 159). **Revisión humana no equivale a corrección.**
+
+## Receta 158 — Contribuir `us`, `ca` y `mx` al corpus: la aportación medida como más barata
+
+**Problema.** La cobertura regional de `deadends.dev` es **EMEA 276 · APAC 188 · LATAM 44 ·
+North America 31**. Un encargo norteamericano está servido **8,9× peor** que uno europeo por el único
+corpus abierto del dominio.
+
+**Por qué es barato.** Licencia **MIT** (verificada en bytes), esquema `schema_version 1.0.0`
+publicado y estable, convención del repo ya establecida (`generated_by: manual`,
+`review_status: human_reviewed` en 539 de 539), y el repo tiene **push del 2026-12-07**, de modo que
+está activo.
+
+**Cableado.** Un fichero por `(canon, país)` en `data/canons/<dominio>/<canon-slug>/<iso2>.json`, con
+el esqueleto completo de la Receta 156 de `repos/foundations.md`. Candidatos de arranque, todos con
+regla dura y verificable y **ninguno presente hoy**:
+
+- `legal/idp-geneva-only.../us` y `/ca` — **ambos son familia A (solo Ginebra 1949)**: un PDI de
+  Viena 1968 no sirve en ninguno de los dos, y **EEUU no emite PDI a visitantes**.
+- `legal/rental-age-21-not-law/us` — los 21 son **política de empresa**, no ley, y hay estados cuya
+  ley obliga a alquilar desde los 18. La confusión es sistemática.
+- `legal/non-english-licence-needs-translation/us` — varios estados exigen PDI o traducción
+  certificada cuando la licencia no está en inglés. 🔴 **La lista concreta de estados que vi procede
+  de blogs y queda sin verificar (`G49-10`): hay que cerrarla con los DMV antes de escribir el canon.**
+
+📌 **No inventes el canon: el repo pide `sources` por `dead_end` y `evidence_count` en `metadata`.
+Sin fuente, no hay fichero.**
+
+## Receta 159 — La auditoría de dos defectos, que es la demostración comercial
+
+**Problema.** Un cliente pregunta por qué pagar por derecho codificado si ya hay repos que lo hacen.
+**Respuesta: enséñale los dos defectos, leídos en voz alta del fuente.** No es un argumento, es una
+lectura.
+
+**Defecto 1 — el ejemplo imposible (`deadends.dev`, MIT).** El canon de Japón acierta en la regla
+(*«Japan only recognises IDPs issued under the 1949 Geneva Convention»*) y su primer `dead_end` dice:
+
+```
+"action": "Drive on a 1968 Vienna Convention IDP (e.g. issued in Germany, China mainland, or Vietnam)"
+```
+
+**China continental no es parte de Viena 1968, ni de Ginebra 1949, ni de París 1926: no puede emitir
+ese documento.** Verificado por dos vías independientes, y **una de ellas es el propio corpus de
+`altftool`**, cuya entrada `china` lleva `rule: "none"`. Alemania en esa misma lista también está mal,
+por otra razón: no es parte de Ginebra 1949 y su vía es la **traducción**, no «un PDI de Viena».
+📌 **Un error que ningún test de umbrales detecta, porque no hay umbral: la regla es correcta y el
+ejemplo describe un documento que no existe.**
+
+**Defecto 2 — el enum incoherente (`TripGuard`, sin licencia).**
+
+```
+export enum IdpType {
+  Vienna1968  = "1968 Vienna Convention",
+  Geneva1949  = "1949 Geneva",
+  ASEAN       = "ASEAN",
+  Bilateral   = "Bilateral",      // Japan, South Korea
+  None        = "None",
+}
+```
+
+El propio fichero dice que son los valores de `user_profile.idp_type`, **una propiedad del viajero**.
+`Vienna1968`, `Geneva1949` y `None` son documentos que una persona lleva; **`ASEAN` y `Bilateral` son
+relaciones entre dos países.** Nadie lleva un `Bilateral`. Y por eso marca Japón como `Bilateral`
+cuando **Japón es parte de Ginebra 1949** y reconoce ese PDI contra el art. 107-2: el régimen de
+traducción japonés aplica a **ocho países que no son parte de Ginebra**, no a Japón.
+
+🥇 **La demostración, en una frase: los dos defectos son del MISMO tipo —confundir una propiedad del
+documento con una propiedad de la relación entre países— y por eso ninguna cantidad de pruebas
+unitarias los habría encontrado. Es un error de denominador, no de constante.** 🔵 **Misma clase que
+`retail` pasada 33, donde el denominador era «por 100 g» frente a «porcentaje de la energía total».
+Dos industrias, dos planos, un solo modo de fallo.**
+
+## Receta 160 — Cómo censar un plano de cumplimiento sin publicar un cero falso
+
+**Problema.** Esta KB ha emitido veredictos de «la capa de agentes de este deber está vacía». Si se
+produjeron con un censo de repositorios, pueden ser exactamente lo contrario de la verdad.
+
+**Procedimiento, con los cuatro controles que esta pasada corrió:**
+
+1. **Censa a nivel de repositorio** (`search/repositories`) y **anota el número**.
+2. **Censa el MISMO token a nivel de código** (`search/code`). Si el repositorio da 0 y el código da
+   centenares, **el cero era de autodescripción**. Aquí: 0 → 274 y 0 → 1.826.
+3. **Control negativo:** un token inventado (`zzqxwv-invented-token-9f3a`) debe dar **0** en los dos
+   niveles. Prueba que la consulta corre.
+4. **Control positivo de indexación:** en toda consulta con `repo:`, lleva un token que **tiene** que
+   estar. `repo:AnslationDev/altftool export` = **24.832** y `repo:aelassas/bookcars booking` =
+   **160**. **Sin esto, un repositorio no indexado es indistinguible de uno vacío** (`retail` `G33-11`).
+5. **Lee los diez primeros resultados, nunca el número.** Así se cazaron los tres señuelos:
+   `IDP` → *Identity Provider* (10 de 10 son SSO/SAML/VPN); `1949_geneva` → IV Convenio de Ginebra y
+   mods de wargame; `internationalDrivingPermit` → **corpus de nombres de dominio** (9 de 12), porque
+   **la búsqueda de código de GitHub es insensible a mayúsculas y camelCase no protege de la
+   concatenación de un dominio**.
+6. **Prefiere el término técnico en idioma local o el identificador compuesto.** Los dos únicos
+   tokens limpios del plano fueron `"gaimen"` (11 resultados, ningún falso) y
+   `"geneva1949" OR "vienna1968"` (1 resultado, correcto). ⚠️ **Y recuerda que el `OR` de GitHub
+   liga solo los términos entrecomillados** (`retail` pasada 33): un `OR` mal formado no falla, devuelve
+   un número grande, confiado e inútil.
+7. **Toda ausencia de licencia, con testigo.** Prueba `LICENSE`, `LICENSE.md`, `LICENSE.txt`,
+   `LICENCE`, `COPYING`, `package.json` **y un fichero cuyo 200 ya tengas** de la propia lista de
+   rutas de `search/code` — es gratis. Sin testigo, el veredicto es **UNMEASURED**, que bloquea la
+   publicación; nunca una ausencia falsa. Esta pasada: **5 de 5 testigos a 200 ⇒ 5 ausencias
+   confirmadas.**
+
+## Anti-patterns added 2026-12-10 (pasada 49)
+
+- 🔴 **Guardar `idp_convention` en el perfil del usuario y creer que ya está.** Es la mitad del par.
+  Sin la fila del destino no hay veredicto, y **tres de los cuatro artefactos del mundo cometen este
+  error**.
+- 🔴 **Suponer que la regla de entrada de un país describe la posición de sus licencias fuera.**
+  Alemania acepta los dos convenios y **sus propias licencias no valen en Japón**. El plano es
+  direccional.
+- 🔴 **Tratar la edad mínima como un número del destino.** El **§ 29(3) n.º 1 FeV** alemán retira el
+  reconocimiento a la licencia emitida por debajo del mínimo alemán: la edad es una función del par
+  (origen, destino), y un británico de 17 años lo demuestra.
+- 🔴 **Escribir el token en camelCase creyendo que así se busca un nombre de campo.** `search/code` es
+  insensible a mayúsculas: `internationalDrivingPermit` empata con `internationaldrivingpermit.com` en
+  corpus de dominios caducados.
+- 🔴 **Usar `IDP` como token de búsqueda en cualquier contexto de software.** Significa *Identity
+  Provider* y la contaminación fue de 10 sobre 10.
+- 🔴 **Usar `curl -sI https://github.com/<slug>` como prueba de vivacidad.** Séptima pasada
+  consecutiva de la flota que lo registra como inadmisible. Y ⚠️ **el control inventado de
+  `git ls-remote` no devuelve «0 refs» como publicó `retail`: falla con error de credenciales.** El
+  discriminador es «refs > 0» frente a «salida distinta de cero».
+- 🔴 **Prometer la tabla de partes contratantes como derivable de datos abiertos.** No lo es: 11
+  resultados en la consulta precisa, ninguno legible por máquina, y seis de seis hosts oficiales sin
+  DNS. **Es consulta registral o es desconocido.**
+- 🔴 **Confundir «revisado por humanos» con «correcto».** 539 de 539 cánones de `deadends.dev` llevan
+  `review_status: human_reviewed` y uno de los cuatro del plano contiene un documento imposible.
+
+## Method notes added 2026-12-10 (pasada 49)
+
+- 🥇 **El invariante MIT v14 se copia, no se re-deriva.** Tercera industria, tres propietarios nuevos
+  (11.º–13.º): `deadends.dev` 1.067 B, `Destified` 1.068 B, `bookcars` 1.076 B, **los tres a 859
+  caracteres y `eaf9b7a559ea`**. **Banda de bytes crudos de la flota ensanchada a 1.067–1.086.** Que
+  el rango crudo crezca y el normalizado no se mueva **es** lo que lo hace invariante.
+- 🥇 **El código de un tercero puede ser mejor fuente que la web para un hecho jurídico cerrado.** La
+  búsqueda web dio **seis** países en la lista de traducción japonesa y dijo expresamente que
+  Eslovenia y Estonia no aparecían en ninguna fuente. `altftool` da **ocho**, como literal exportado.
+  📌 **Un literal en un fuente es una afirmación comprobable y datada; un resumen de blog no lo es.**
+  ⚠️ **Pero sigue siendo terciario: no lo marques `primary`.**
+- 🔵 **El badge de licencia acertó 6 de 6 en este plano**, frente a 5 de 7 mal en `media` pasada 94 y
+  4 de 8 mal en `retail` pasada 33. **El badge no tiene signo, pero su error no es uniforme: falla
+  sobre corpus regulatorios con notas partidas y acierta sobre repos de aplicación normales.**
+- 🔵 **El modo 63.º de fallo de licencia (anti-concesión en un fichero llamado `LICENSE`) se
+  reprodujo textualmente** en `RCushmaniii/expat-driver-license-prep`. **Registrado como
+  reproducción, no como modo nuevo:** que el catálogo prediga vale más que alargarlo.
+- 🔵 **Comprobar la virginidad del plano ANTES de abrirlo, con los tokens del plano y no con su
+  nombre.** Siete tokens a cero (`Ginebra 1949`, `Viena 1968`, `IDP`, `driving permit`,
+  `driving licence`, `2006/126`, `permiso internacional de conducir` casi) y dos que sí aparecían
+  (`conducir`, `car rental`) **que resultaron ser de la pasada 45, otro plano y otro sujeto.** El
+  token del plano distingue; el nombre del plano no.

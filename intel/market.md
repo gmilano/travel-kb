@@ -2368,6 +2368,44 @@ se reportó que la reserva hotelera agéntica de Google pasó a pruebas en vivo 
 agente se convierte en el publicador de la afirmación engañosa.** Ése es el riesgo que un encargo
 de NA debe cubrir.
 
+
+#### Añadido 2026-12-10 (pasada 49) — North America · habilitación para conducir: LAS DOS JURISDICCIONES SON FAMILIA GINEBRA-1949 EXCLUSIVA, Y LA REGIÓN ES LA PEOR CUBIERTA DEL ÚNICO CORPUS ABIERTO DEL DOMINIO
+
+**El régimen.** EEUU y Canadá aceptan **solo** permisos del Convenio de Ginebra de 1949
+(`ACCEPTED_IDP_FORMATS = ["geneva-1949"]` en los dos, leído del fuente de `AnslationDev/altftool`).
+⇒ 🔴 **Un PDI de Viena 1968 no confiere nada en Norteamérica.** No hay regla federal única en EEUU: la
+habilitación es estatal, y **EEUU no emite PDI a visitantes**, de modo que el documento se trae de
+origen o no existe. La edad mínima de alquiler es **21** en las dos, con excepciones donde la ley
+estatal obliga a alquilar desde los **18** — 📌 **y eso significa que «21» es política de empresa, no
+ley, una confusión sistemática que ningún canon abierto corrige hoy.**
+
+**Censo de la región.** 🔴 **Norteamérica es la peor cubierta de las cuatro** en
+[`dbwls99706/deadends.dev`](https://github.com/dbwls99706/deadends.dev) (MIT, el único corpus de
+reglas legales del viajero revisado por humanos que existe): **31 ficheros de canon y 3 países**,
+frente a **276 de EMEA** — un factor de **8,9×**. En la tabla de parámetros de `altftool`, en cambio,
+la región **sí** está: 2 de 10 jurisdicciones.
+
+📌 **Las dos capas fallan en regiones distintas: el corpus de reglas falla en Norteamérica, la tabla
+de parámetros falla en LATAM. Ninguna arregla la otra.**
+
+##### Oportunidades — habilitación para conducir · North America
+
+1. 🥇🥇 **Contribuir `us`, `ca` y `mx` al corpus MIT.** Es la aportación más barata y limpia que esta
+   KB ha identificado en este plano: licencia **MIT verificada en bytes**, `schema_version 1.0.0`
+   publicado, convención del repo ya establecida (`generated_by: manual` y
+   `review_status: human_reviewed` en **539 de 539** ficheros) y `pushed_at` **2026-12-07**.
+   Candidatos con regla dura y hoy ausentes: *familia Ginebra-1949 exclusiva en EEUU y Canadá*,
+   *los 21 del alquiler son política de empresa y no ley*, *estados que exigen traducción certificada
+   para licencia no inglesa*.
+2. 🥇 **El verificador para el OTA que vende coche en EEUU a viajero no norteamericano.** La regla
+   dura es que un PDI de Viena 1968 **no vale**: eso convierte en inejecutable toda venta a viajeros
+   de Brasil, Chile, México, Perú, Rusia, Ucrania, Kazajistán o Vietnam **si esos países no son además
+   parte de Ginebra 1949**. ⚠️ **Y ese «si» es `G49-2`, sin verificar.**
+3. 🔵 **El dato que falta es el estatal, no el federal.** La lista de estados que exigen PDI o
+   traducción certificada procede de blogs de proveedor y queda **sin verificar** (`G49-10`). Cerrarla
+   con los DMV es trabajo de campo acotado y es el insumo de un producto.
+4. 🔴 **No vendible todavía:** ninguna cifra de mercado, licitación ni precio se encontró para este
+   plano en la región (`G49-5`).
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -4603,6 +4641,67 @@ la financiación europea declarada del sector [secundario]. Y el hotel independi
 **arriesga ser invisible en las respuestas de IA antes de poder competir por la reserva** — lo que
 conecta este plano con el de **visibilidad agentic** (`travel`-4).
 
+
+#### Añadido 2026-12-10 (pasada 49) — EMEA · habilitación para conducir: LA REGIÓN ES LA MEJOR CUBIERTA Y LA MÁS HETEROGÉNEA, EL REINO UNIDO ES UNA FAMILIA DE UNO, Y LA NORMA NUEVA DELEGA EL PARÁMETRO A ACTOS QUE NO EXISTEN AÚN
+
+**El régimen, medido jurisdicción por jurisdicción** (fuente: literales exportados de
+`AnslationDev/altftool`, **terciario: leído de código de terceros, no de boletín oficial**):
+
+| Jurisdicción | Formatos aceptados | Familia | Ventana | Edad mín. | Norma citada en el fuente |
+| --- | --- | --- | --- | --- | --- |
+| **Reino Unido** | 🥇 **ninguno: no se pide permiso** | **C — sin permiso** | **12 meses desde la última entrada a Gran Bretaña** | **17** | licencia UE/EEE válida **hasta los 70** |
+| **Francia** | Ginebra 1949 + Viena 1968 | **B — ambos** | 12 meses de residente; residencia normal **185 días** | 18 | **arrêté du 12 janvier 2012** |
+| **Alemania** | Ginebra 1949 + Viena 1968 | **B — ambos** | **6 meses** de gracia de residente; residencia ordinaria **185 días** | 18 | **§ 29(3) n.º 1 FeV** |
+| **Italia** | Ginebra 1949 + Viena 1968 | **B — ambos** | 12 meses de residente; visita larga **90 días** | 18 | Codice della Strada, categoría B |
+| **EAU** | Ginebra 1949 + Viena 1968 | **B — ambos** | — | 18 | puntos negros, ventana 12 meses |
+
+🥇 **El Reino Unido es una familia de uno, y el fuente lo dice sin ambigüedad:** *«No International
+Driving Permit is needed to drive in the UK ... and the permit adds nothing to that»*. Cualquier
+licencia completa y válida **de cualquier país** sirve sola durante 12 meses desde la última entrada.
+📌 **Para un producto esto es decisivo: en el mercado europeo más grande para el alquiler de entrada,
+el verificador debe responder «no hace falta nada» — y un sistema que exige el campo
+`idp_convention` como obligatorio FALLA en el caso del Reino Unido.**
+
+🔴 **Y la asimetría direccional que rompe los modelos de un solo campo: Alemania acepta los dos
+convenios como destino y, como origen, está en la lista de traducción de Japón** —precisamente porque
+**no** es parte de Ginebra 1949. Permisivo hacia dentro, problemático hacia fuera.
+
+**Lo nuevo de la norma, y es la novedad regulatoria del plano esta pasada.** La **Directiva (UE)
+2025/2205, de 22 de octubre de 2025**, sustituye a la Directiva 2006/126/CE y entró en vigor en
+noviembre de 2025. Lo relevante aquí: hoy una licencia emitida por un Estado miembro **en canje de una
+de un tercer país** lleva el **código 70** de la Unión y **los demás Estados miembros no están
+obligados a reconocerla**. La nueva Directiva extiende el reconocimiento a escala de la Unión para los
+canjes procedentes de terceros países **con un nivel comparable de seguridad vial**, y esos países se
+identifican mediante **actos de ejecución de la Comisión**. 🔴 **Esos actos NO EXISTEN TODAVÍA** — el
+texto da a la Comisión **18 meses desde la adopción** para los relativos al permiso móvil. ⇒ 📌 **El
+parámetro no es desconocido: es INEXISTENTE. No se puede poblar la tabla con la lista de terceros
+países reconocidos porque la lista aún no ha sido escrita.** Es el primer parámetro de esta KB cuyo
+valor correcto hoy es «pendiente de acto de ejecución», y hay que modelarlo como tal, no como nulo.
+
+**Censo de la región.** EMEA es la **mejor cubierta** del corpus MIT: **276 ficheros de canon**, con
+Bélgica (14), Suiza (11), Alemania (11), Grecia (11), Austria (11), Reino Unido (11) e Irlanda (11)
+entre los más densos. 🔵 **Y, como en `retail` pasada 33, el commons europeo es alcanzable sobre todo
+en inglés: los cuatro tokens locales del plano (`internationaler fuehrerschein`,
+`permis de conduire international`, y los dos ibéricos) dieron CERO a nivel de repositorio.**
+
+##### Oportunidades — habilitación para conducir · EMEA
+
+1. 🥇🥇 **Modelar el «pendiente de acto de ejecución» como estado de primera clase.** La Directiva
+   2025/2205 crea una categoría de parámetro que no es nulo ni valor: es *aún no escrito*. Quien
+   construya la tabla ahora y deje `NULL` tendrá que migrar; quien la modele como estado tendrá el
+   único esquema correcto el día que la Comisión publique. **Ventana de 18 meses desde octubre de 2025.**
+2. 🥇 **El caso del Reino Unido como prueba de corrección del producto.** Si el verificador no puede
+   emitir «no se requiere permiso», está mal construido. Es un test de aceptación de una línea y
+   descarta tres de los cuatro artefactos existentes.
+3. 🥇 **El código 70 es un dato que ya está impreso en el plástico y nadie lo lee en software.** Censo
+   `"2006/126"` = **0 ficheros** en toda esta KB antes de esta pasada. Un decodificador de códigos de
+   la Unión sobre licencias europeas es acotado, verificable y no existe.
+4. 🔵 **La ventana de residencia es el parámetro que más varía dentro de la región** —6 meses en
+   Alemania frente a 12 en Francia e Italia, con el umbral de residencia en **185 días** en ambos— y
+   es exactamente el tipo de constante que un motor de reservas no tiene y una aseguradora sí necesita.
+5. 🔴 **No citable:** toda la tabla de arriba es **terciaria** (leída de código sin licencia de un
+   tercero). Ninguna fila puede marcarse `primary`: `eur-lex.europa.eu` no fue consultado
+   directamente y los seis hosts oficiales del plano dieron NO-DNS (`G49-1`).
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -6681,6 +6780,63 @@ a Trip.com Group por infracción antimonopolio; la cifra de 763 M USD aparece en
 verifiqué.** 📌 **Mayor adopción de la flota + obligación de etiquetado ejecutada + cero oferta
 abierta con licencia = la región donde este plano se vende antes.**
 
+
+#### Añadido 2026-12-10 (pasada 49) — APAC · habilitación para conducir: LA REGIÓN CONTIENE LAS CUATRO FAMILIAS A LA VEZ, Y JAPÓN ES LA JURISDICCIÓN MÁS DURA DEL PLANO EN EL MUNDO
+
+**El régimen: APAC es el único lugar donde conviven las cuatro familias.**
+
+| Jurisdicción | Formatos aceptados | Familia | Regla que define la jurisdicción |
+| --- | --- | --- | --- |
+| **Japón** | `["geneva-1949"]` | **A — solo Ginebra** | **Ley de Tráfico Vial art. 107-2.** Viena 1968 y París 1926 **no confieren nada** |
+| **China** | 🔴 ninguno | **D — ni convenio** | Ni París 1926, ni Ginebra 1949, ni Viena 1968. **Solo permiso temporal chino** |
+| **Australia / Nueva Zelanda** | `["geneva-1949","vienna-1968"]` | **B — ambos** | NZ: 12 meses desde la última llegada; límite de aliento **250 µg/L** |
+| **Taiwán** | PDI de país recíproco | **B con endoso** | Reglas de Seguridad del Tráfico **art. 55**: sin endoso solo **≤30 días**; endoso máximo **1 año** |
+| **Vietnam** | Viena 1968 | **B, emparejado** | Adhesión por **Resolución 141/NQ-CP**, efectiva **2014-08-20**. PDI **sin** licencia doméstica ⇒ multa |
+
+🥇🥇 **Japón es la jurisdicción mejor documentada y más dura del plano, y los cinco parámetros fueron
+leídos de literales del fuente:**
+
+- **Ginebra 1949 exclusivo** (`ACCEPTED_IDP_FORMATS = ["geneva-1949"]`), contra el **art. 107-2**.
+- **Lista de traducción de OCHO países** —Suiza, Alemania, Francia, Bélgica, Mónaco, Taiwán,
+  Eslovenia y Estonia— cuya licencia se acepta con traducción oficial **JAF** o consular.
+  📌 **No es un permiso: es un régimen paralelo fuera del sistema de permisos.** La búsqueda web dio
+  **seis** y negó expresamente tener fuente para Eslovenia y Estonia; **el código lo resolvió**.
+- **Validez: 12 meses desde la emisión o desde la entrada, la que acabe antes.**
+- **El agujero de la reentrada está CERRADO:** quien lleva 3 meses o más en Japón y sale menos de
+  3 meses **no obtiene fecha de entrada nueva**. Una escapada corta ya no reinicia el año.
+- **Conversión (外免切替, *gaimen kirikae*):** exige probar **3+ meses de estancia en el país emisor
+  después** de obtener la licencia. Unos treinta países están exentos de los exámenes; **EEUU, China,
+  Brasil, Rusia, India y Vietnam NO lo están.**
+
+🔴 **Las sanciones de la región son severas y están cuantificadas:** Taiwán, Ley de Gestión y Sanción
+del Tráfico **art. 21**, **NT$ 36.000–60.000** para coche y **NT$ 18.000–36.000** para motocicleta,
+con **vehículo incautado en el acto**; Vietnam, **Decreto 168/2024/ND-CP**, **6–8 millones de VND**
+(motocicleta >125 cc) y **8–10 millones de VND** (coche) por llevar el PDI sin la licencia emparejada.
+
+**Censo de la región.** **188 ficheros de canon** en el corpus MIT, y **Japón con 26 es el país más
+cubierto de los 52** — coherente con ser la jurisdicción más difícil. `altftool` cubre 3 de 10
+jurisdicciones aquí (Japón, Australia, Nueva Zelanda).
+
+##### Oportunidades — habilitación para conducir · APAC
+
+1. 🥇🥇 **El verificador japonés es el producto de mayor valor por unidad de esfuerzo del plano
+   entero.** Los parámetros ya están medidos y son cinco; la regla es dura; la sanción es conducción
+   sin permiso; y el volumen de turismo de entrada a Japón hace que el caso «el cliente trae el
+   documento equivocado» sea cotidiano. ⚠️ **Y los parámetros hay que re-derivarlos: `altftool` no
+   tiene licencia.**
+2. 🥇 **El detector del documento inútil.** Un viajero de Rusia, Ucrania, Kazajistán, Vietnam —y, si
+   `G49-2` se resuelve mal, de Brasil, Chile, México o Perú— llega a Japón con un PDI de Viena 1968
+   **que no confiere nada**. El aviso correcto se da **en el momento de la reserva**, no en el
+   mostrador. 📌 **Es el único punto del plano donde el software evita un daño que ya está ocurriendo.**
+3. 🥇 **El par Taiwán/30 días como regla de calendario.** El endoso se vuelve obligatorio por cruzar
+   un umbral de **duración de estancia**, no por el documento: es lógica de fechas sobre el itinerario,
+   exactamente el tipo de cálculo que un motor de reservas ya hace para otras cosas.
+4. 🔵 **China es la excepción que simplifica:** ningún documento de origen sirve, de modo que la
+   respuesta correcta es siempre la misma y el producto es un enlace al trámite temporal local, no un
+   verificador. **Modelar `family = 'D'` evita construir lógica que no puede existir.**
+5. 🔴 **No citable:** las sanciones de Taiwán y Vietnam vienen del **canon de un tercero** que a su vez
+   cita fuentes secundarias (`G49-4`). Japón y Corea no fueron consultados en fuente oficial:
+   `www.jaf.or.jp` dio NO-DNS.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -8885,6 +9041,68 @@ marco unificado** comparable a ANAC 400. **No abrí ANAC, SERNAC ni Aerocivil.**
 🔵 **Nota de nomenclatura heredada de la 80.ª y viva aquí: `CONAR` nombra al organismo brasileño, al
 chileno Y al mexicano, mientras el argentino es `CONARP`.**
 
+
+#### Añadido 2026-12-10 (pasada 49) — LATAM · habilitación para conducir: LA REGIÓN ESTÁ AUSENTE DE LA TABLA DE PARÁMETROS, Y LA PREGUNTA QUE DECIDE SI SUS VIAJEROS PUEDEN CONDUCIR EN JAPÓN, EEUU Y CANADÁ QUEDA SIN RESPONDER
+
+**El régimen, hasta donde esta pasada pudo medirlo.** Brasil, Chile, México y Perú aparecen en listas
+de partes del **Convenio de Viena de 1968** (también Costa Rica, Ecuador, Cuba, Venezuela y Guyana).
+**Argentina no apareció en ninguna lista consultada.** Y Brasil opera además una ventana doméstica
+clara: **hasta 180 días desde la entrada** con licencia extranjera válida, atribuida a la
+**Resolución CONTRAN 933/2022** —con una fuente que menciona una **Resolución 1020, de 1 de diciembre
+de 2025**, que no pudo corroborarse.
+
+🔴🔴 **Y aquí está el hueco, que es el de mayor valor comercial que esta KB deja abierto en esta
+pasada.** Japón, EEUU y Canadá son **familia A: aceptan SOLO permisos de Ginebra 1949**. Si Brasil,
+Chile, México y Perú **no son además** partes de Ginebra 1949, entonces **sus viajeros no pueden
+conducir legalmente en Japón, EEUU ni Canadá con ningún permiso** — ni siquiera llevando un PDI
+perfectamente emitido en su país. 📌 **Es una pregunta de una línea, afecta a millones de viajes al
+año, y esta pasada NO PUDO CONTESTARLA:** la fuente es el registro del depositario en
+`treaties.un.org`, que **no resuelve DNS** en esta sesión, igual que `unece.org` y los otros cuatro
+hosts oficiales (`G49-1`, `G49-2`).
+
+📌 **Lo que sí se puede afirmar sin reserva, porque lo impone la estructura y no el dato que falta:**
+la respuesta no se puede inferir. **La pertenencia a un tratado es un hecho registral**: no se deriva
+de otra tabla, no se estima a partir de la pertenencia a Viena 1968 —son tratados independientes y
+varios países son parte de los dos— y no la produce ningún modelo. 🔵 **Es la misma clase de hueco que
+`retail` pasada 33 encontró con los azúcares añadidos: un dato que hay que IR A BUSCAR, y quien venda
+la inferencia vende algo que no puede funcionar.**
+
+**Censo de la región.** 🔴 **`AnslationDev/altftool` cubre 10 jurisdicciones y NINGUNA es
+latinoamericana** — y el cero es real, no un artefacto: el control positivo de indexación
+(`repo:AnslationDev/altftool export` = **24.832**) pasa. En el corpus MIT `deadends.dev`, LATAM tiene
+**44 ficheros de canon sobre 5 países** (`br`, `ar`, `cl`, `co`, `pe`). 🔵 **Y por una vez el
+comparativo regional favorece a LATAM: 44 contra los 31 de Norteamérica.** Es la primera vez en esta
+KB que LATAM no es la región peor servida de un corpus abierto — no por abundancia propia, sino porque
+Norteamérica está aún más desatendida.
+
+##### Oportunidades — habilitación para conducir · LATAM
+
+1. 🥇🥇🥇 **Resolver `G49-2` y publicarlo.** Un estudio con acceso al registro del depositario cierra
+   en una tarde la pertenencia de Brasil, México, Chile, Perú y Argentina a Ginebra 1949 y **a Viena
+   1968**, con cita registral. **Eso es un activo propio, defendible y que hoy no existe en ningún
+   repositorio del mundo** (`G49-6`: la consulta precisa da 11 resultados y ninguno es legible por
+   máquina). 📌 **Y es el insumo del que depende todo producto de alquiler de coches de salida de la
+   región.**
+2. 🥇🥇 **El aviso de salida, que es el producto natural de un estudio latinoamericano.** La asimetría
+   de este plano va **a favor** de la región como vendedora de software: los viajeros latinoamericanos
+   son los que más probablemente lleven un documento de la familia equivocada hacia los tres destinos
+   de familia A, y nadie ha construido el aviso. ⚠️ **Condicionado a (1).**
+3. 🥇 **Las 10 filas latinoamericanas de la tabla de destino.** `altftool` demuestra que una
+   jurisdicción cabe en un módulo de constantes verificables. Brasil tiene ya el parámetro más claro
+   de la región —**180 días desde la entrada**— y nadie lo ha puesto en una tabla con
+   `source_quality`. 🔴 **Ojo: la base jurídica está DISPUTADA entre `CONTRAN 933/2022` y una
+   `Resolución 1020/2025` no corroborada (`G49-11`). La fila se escribe cuando se lea el texto, no
+   antes.**
+4. 🥇 **Contribuir `br`, `mx`, `ar`, `cl`, `co`, `pe` al corpus MIT con los cánones del plano.** La
+   región ya tiene 44 ficheros, de modo que la convención está establecida y el umbral de entrada es
+   bajo: licencia MIT verificada en bytes y esquema publicado.
+5. 🔵 **El acuerdo del Mercosur sobre reconocimiento recíproco es el candidato obvio a familia
+   regional propia** —el análogo del acuerdo ASEAN que `TripGuard` sí modela—. **No se encontró ningún
+   resultado que lo describa como regla de reconocimiento de permisos** (`G49-12`): las fuentes solo
+   mencionan reciprocidad para **exención de examen práctico en la conversión**, que es otra cosa.
+   **Hueco limpio y acotado.**
+6. 🔴 **No vendible todavía:** ni cifra de mercado, ni licitación, ni precio en la región (`G49-5`);
+   y la pertenencia de Argentina a cualquiera de los dos convenios es **desconocida** (`G49-13`).
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -10533,3 +10751,121 @@ de 2025 vino de MOVIMIENTOS DE DIVISA y no de demanda**: el argumento de venta e
 4. ⚠️ **Predicción que me expone:** sostengo que **el catálogo HSU tiene 239 criterios y no 247**,
    porque 247 aparece en una fuente que parece reflejar una edición anterior. **Falsable abriendo el
    PDF oficial** — que es justo lo que `G48-1` no pudo hacer.
+
+## Tabla de parámetros por jurisdicción — habilitación para conducir del visitante (pasada 49, 2026-12-10)
+
+**La forma que `retail` pasada 33 nominó como (b) y que seis planos de cinco industrias ya han
+convergido: una fila por jurisdicción, con columna `Familia` y columna `source_quality`.** La columna
+`Familia` importa más que cualquier número, porque **entre familias no hay conversión**: un PDI es un
+documento físico emitido bajo un tratado concreto, y no se transforma — se emite de nuevo en origen, y
+solo si el país de origen es parte del tratado que el destino reconoce.
+
+| Jurisdicción | Región | Formatos aceptados | **Familia** | Ventana del visitante | Edad mín. conducir | Edad mín. alquiler | Norma | `source_quality` |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Japón | APAC | Ginebra 1949 | **A — solo Ginebra** | 12 meses desde emisión **o** desde la entrada, la que acabe antes | 18 | 18 | Ley de Tráfico Vial **art. 107-2** | `third-party-code` |
+| EEUU | North America | Ginebra 1949 | **A — solo Ginebra** | PDI 12 meses desde emisión | ley estatal | 21 (excepciones a 18) | ley estatal | `third-party-code` |
+| Canadá | North America | Ginebra 1949 | **A — solo Ginebra** | PDI 12 meses desde emisión | mínimo provincial | 21 | norma provincial | `third-party-code` |
+| Australia | APAC | Ginebra 1949 + Viena 1968 | **B — ambos** | — | mínimo estatal | 21 | norma estatal | `third-party-code` |
+| Nueva Zelanda | APAC | Ginebra 1949 + Viena 1968 | **B — ambos** | 12 meses desde la última llegada | — | 21 | aliento 250 µg/L | `third-party-code` |
+| EAU | EMEA | Ginebra 1949 + Viena 1968 | **B — ambos** | — | 18 | 21 (25 premium) | puntos negros, 12 meses | `third-party-code` |
+| Francia | EMEA | Ginebra 1949 + Viena 1968 | **B — ambos** | 12 meses residente; residencia normal **185 días** | 18 | 21 | **arrêté du 12 janvier 2012** | `third-party-code` |
+| Alemania | EMEA | Ginebra 1949 + Viena 1968 | **B — ambos** | **6 meses** gracia residente; residencia ordinaria **185 días** | 18 | 21 | **§ 29(3) n.º 1 FeV** | `third-party-code` |
+| Italia | EMEA | Ginebra 1949 + Viena 1968 | **B — ambos** | 12 meses residente; visita larga **90 días** | 18 | 21 | Codice della Strada, cat. B | `third-party-code` |
+| Reino Unido | EMEA | **ninguno — no se pide** | **C — sin permiso** | **12 meses desde la última entrada a GB** | **17** | 21 | licencia UE/EEE hasta los 70 | `third-party-code` |
+| Taiwán | APAC | PDI de país recíproco, **con endoso >30 días** | **B con endoso** | sin endoso **≤30 días**; endoso máx. **1 año** | — | — | Reglas de Seguridad del Tráfico **art. 55** | `secondary` |
+| Vietnam | APAC | Viena 1968 **+ licencia doméstica emparejada** | **B, emparejado** | — | — | — | adhesión **Res. 141/NQ-CP**, efectiva **2014-08-20**; multas **Decreto 168/2024/ND-CP** | `secondary` |
+| China | APAC | 🔴 **ninguno** | **D — ni convenio** | solo permiso temporal chino (3 meses, hasta 1 año) | — | — | ni París 1926, ni Ginebra 1949, ni Viena 1968 | `secondary` |
+| Etiopía | EMEA | licencia extranjera **2 semanas** | **E — ventana ultracorta** | **2 semanas** | — | — | aviso FCDO del Reino Unido | `secondary` |
+| Brasil | LATAM | Viena 1968 (pertenencia a Ginebra 1949 **desconocida**) | ⚠️ **sin determinar** | **180 días desde la entrada** | — | — | **CONTRAN 933/2022** (disputada con una «Res. 1020/2025» no corroborada) | `secondary` |
+| Chile · México · Perú | LATAM | Viena 1968 (Ginebra 1949 **desconocida**) | ⚠️ **sin determinar** | — | — | — | — | `secondary` |
+| Argentina | LATAM | 🔴 **desconocido en los dos convenios** | 🔴 **desconocida** | — | — | — | — | `unmeasured` |
+| **UE (transversal)** | EMEA | **Directiva (UE) 2025/2205**, de 22-10-2025, sustituye a 2006/126/CE | — | canje de tercer país marcado con **código 70**; reconocimiento ampliado **sujeto a actos de ejecución de la Comisión** | 17 (conducción acompañada, cat. B) | — | en vigor desde noviembre de 2025 | `secondary` |
+
+🔴 **NINGUNA FILA ES `primary`, y eso es el resultado, no una omisión.** `treaties.un.org`,
+`unece.org`, `en.wikisource.org`, `en.wikipedia.org`, `www.arac.pt` y `www.jaf.or.jp` dieron
+**NO-DNS** en los seis casos (`getent hosts`). Las diez filas marcadas `third-party-code` se leyeron
+de **literales exportados** en `AnslationDev/altftool`, que **no tiene licencia** ⇒ sirven para
+dimensionar el trabajo, **no para publicarse como dato propio**.
+
+🥇 **El parámetro que no es nulo ni valor:** la lista de terceros países cuyos canjes reconocerá toda
+la UE **aún no ha sido escrita** — la Directiva 2025/2205 la delega a actos de ejecución con un plazo
+de **18 meses desde la adopción**. **Hay que modelarlo como estado «pendiente de acto de ejecución»,
+no como `NULL`.** Es el primer parámetro de esta KB con esa propiedad.
+
+## Market size — addendum de la pasada 49 (habilitación para conducir del visitante)
+
+🔴 **Ninguna cifra de mercado, licitación, concurso o precio se encontró para este plano en ninguna de
+las cuatro regiones** (`G49-5`). Lo que sí se pudo cuantificar es **la sanción**, que es el sustituto
+honesto del tamaño de mercado cuando el mercado no se publica:
+
+| Jurisdicción | Sanción medida | Fuente |
+| --- | --- | --- |
+| **Taiwán** | **NT$ 36.000–60.000** (coche) · **NT$ 18.000–36.000** (motocicleta) · **vehículo incautado en el acto** | Ley de Gestión y Sanción del Tráfico **art. 21**, vía canon de tercero |
+| **Vietnam** | **6–8 millones de VND** (motocicleta >125 cc) · **8–10 millones de VND** (coche) | **Decreto 168/2024/ND-CP**, vía canon de tercero |
+| **Japón** | Conducir con PDI de Viena 1968 **es conducción sin permiso**, no una infracción de papeleo | Ley de Tráfico Vial **art. 107-2**, vía literal de código |
+
+🔵 **Contexto de adopción del vertical, de la investigación global de esta pasada** (encuestas de
+proveedor, **direccional y no comparable entre sí**): IATA *Global Passenger Survey 2026* da **31 %**
+de viajeros usando IA para planificar y reservar en 2026; Booking.com da **64 %** en APAC; Expedia
+**79 %** ya usándola en APAC; Marriott Bonvoy **más de la mitad** en EMEA sobre 22.000 adultos en 11
+mercados; y del lado empresarial **solo el 2 %** de directivos de viajes declara uso generalizado de
+IA agentic frente a **más del 61 %** experimentando o escalando. 📌 **La brecha entre 64 % de
+viajeros y 2 % de despliegue generalizado es el mercado de este plano: el agente ya está respondiendo
+preguntas legales que no sabe contestar.**
+
+## Regional-insert pointer — pasada 49
+
+Medido **después** de insertar, no predicho. Las cuatro cabeceras canónicas de región son **las
+cuatro PRIMERAS coincidencias** de este patrón:
+
+```
+^### (North America|EMEA|APAC|LATAM)\s*$
+```
+
+Y el final de cada región, para que la pasada 50 inserte dentro de la región correcta:
+
+- ⚠️ **La pasada 48 colocó su bloque «LATAM» en la línea 10426, FUERA de la región LATAM canónica
+  (que terminaba en 8887) y después de `## Posicionamiento Globant`.** Esta pasada colocó **los
+  cuatro bloques dentro de su región**, insertando de abajo hacia arriba y afirmando la cabecera
+  esperada en cada punto. **La pasada 50 debe comprobar esto antes de confiar en los punteros.**
+- Puntos usados por esta pasada (insertar **después** de la línea N, de abajo arriba):
+  **LATAM 8887 · APAC 6683 · EMEA 4605 · North America 2370**, con las cuatro aserciones verificadas
+  (8887 en blanco y 8888 = `## Posicionamiento Globant`; 6684 = `### LATAM`; 4606 = `### APAC`;
+  2371 = `### EMEA`).
+- **Exactamente UN `## Opportunities by region` sin adornos** en el fichero: verificado 1 antes y 1
+  después. Este bloque se llama `## Regional-insert pointer — pasada 49` precisamente para que **no
+  pueda confundirse con un segundo**.
+- **Los números medidos después de la inserción se publican en `rotation.json` como `last_status`**,
+  no aquí, para que no queden obsoletos dentro del fichero.
+
+## Citability & gaps — addendum de la pasada 49
+
+**Registro de brechas de la pasada 49**, trece, contiguas:
+
+| ID | Brecha |
+| --- | --- |
+| `G49-1` | 🔴 **Ninguna lista de partes contratantes leída en fuente primaria.** Seis de seis hosts oficiales con **NO-DNS**: `treaties.un.org`, `unece.org`, `en.wikisource.org`, `en.wikipedia.org`, `www.arac.pt`, `www.jaf.or.jp` |
+| `G49-2` | 🔴🔴 **Pertenencia de Brasil, Chile, México y Perú al Convenio de Ginebra de 1949: SIN VERIFICAR.** De ella depende si sus viajeros pueden conducir en Japón, EEUU y Canadá. **La incógnita de mayor valor comercial de la pasada** |
+| `G49-3` | 🔴 **Ningún verificador fue ejecutado.** Todo sale de leer fuente. Las constantes son literales (evidencia fuerte); del comportamiento en ejecución no se afirma nada |
+| `G49-4` | 🔴 Las sanciones de **Taiwán y Vietnam** vienen del canon de un tercero que cita fuentes secundarias: **cifras de segunda mano**, no boletín oficial |
+| `G49-5` | 🔴 **Ninguna cifra de mercado, licitación ni precio** en ninguna de las cuatro regiones |
+| `G49-6` | 🔴 **La lista de partes no existe en GitHub como dato utilizable.** Consulta precisa `"road traffic convention" 1968 parties list` = **11**, ninguno legible por máquina |
+| `G49-7` | 🔴 **La tabla de parámetros existe una sola vez en el mundo (`altftool`) y no tiene licencia**, con ausencia confirmada por testigo 200 |
+| `G49-8` | 🔴 **LATAM ausente de la tabla de parámetros:** `altftool` 0 de 10 jurisdicciones (cero real: control de indexación = 24.832) |
+| `G49-9` | 🔴 **Norteamérica es la región peor cubierta del corpus MIT:** 31 ficheros y 3 países, factor **8,9×** por debajo de EMEA (276) |
+| `G49-10` | 🔴 **La lista de estados de EEUU que exigen PDI o traducción certificada procede de blogs de proveedor: sin verificar.** Hay que cerrarla con los DMV |
+| `G49-11` | 🔴 **La base jurídica brasileña de los 180 días está disputada:** `CONTRAN 933/2022` frente a una `Resolución 1020, de 1-12-2025` que no pudo corroborarse |
+| `G49-12` | 🔴 **El acuerdo del Mercosur NO se encontró descrito como regla de reconocimiento de permisos.** Las fuentes solo citan reciprocidad para exención de examen práctico en la conversión: **es otra cosa** |
+| `G49-13` | 🔴 **Argentina: pertenencia desconocida en AMBOS convenios.** No apareció en ninguna lista consultada |
+
+🔵 **Lo que SÍ se puede afirmar sin reserva, porque se midió hoy:** la inversión censo
+repositorio/código (0 → 274 y 0 → 1.826) con **control negativo a 0 en los dos niveles** y controles
+positivos de 5.407 y 32,6 millones; **el control positivo de indexación por repo** en `altftool`
+(24.832) y `bookcars` (160); **las constantes de las diez jurisdicciones leídas de literales**; **el
+invariante MIT v14 a `eaf9b7a559ea` y 859 caracteres en tres propietarios nuevos**, con banda cruda
+ensanchada a **1.067–1.086**; **las 539 cánones del corpus contadas por región con `python3 -I` sobre
+el clon, con `human_reviewed` y `manual` en 539 de 539**; **las cinco ausencias de licencia
+confirmadas con testigo 200 en 5 de 5**; **los tres señuelos leídos resultado por resultado**
+(`IDP` 10/10 identidad, `1949_geneva` derecho humanitario y mods, `internationalDrivingPermit` 9/12
+nombres de dominio); **el badge correcto en 6 de 6**; y **que China no es parte de ningún convenio,
+verificado por dos vías independientes, una de ellas el código de un tercero**.
