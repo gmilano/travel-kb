@@ -2625,3 +2625,32 @@ plano no ofrece una plataforma cuya licencia uno quiera heredar.**
 abiertos que esta KB ya midió (`QloApps`, `Kamra-PMS`, `open-hotel-pms`) **no son el sitio**: no
 conocen el billete. El sitio es el planificador de itinerarios y el OBT corporativo, donde el
 segmento aéreo y la actividad viven en el mismo registro.
+
+## Dónde se enchufa el *gate* de franja horaria (2026-12-11, pasada 52)
+
+🔴 **Primero el hecho que decide la arquitectura: en este plano NO HAY PLATAFORMA ABIERTA QUE
+COORDINE FRANJAS.** La coordinación es producto propietario. Por tanto Globant **no sustituye al
+coordinador**: se enchufa **al lado** de él, como verificador y como reconciliador. Lo que sigue son
+plataformas reales donde ese enchufe existe.
+
+| Plataforma | Repo / sitio | Licencia (medida) | ★ | Qué es | Dónde entra la AI |
+|---|---|---|---|---|---|
+| QloApps | https://github.com/Qloapps/QloApps | **OSL-3.0** (`LICENSE.md`, 10.365 B, rama `develop`) | 14.617 | PMS + motor de reserva + web de hotel, en PHP | Capa de concierge y de reconciliación de inventario. ⚠️ **Recíproca y GPL-incompatible: desplegar a distancia, NUNCA vendorizar en un entregable permisivo.** |
+| Kamra-PMS | https://github.com/Kamra-PMS/kamra-pms | **Apache-2.0** | 135 | PMS de hotel sin coste por habitación, rama `develop`, push 2026-12-11 | La opción **permisiva** del tier plataforma: es la que se puede extender y entregar al cliente. |
+| HAIP (Hotel AI Platform) | https://github.com/TelivityAI/haip | **Apache-2.0** | 66 | Plataforma de hotel API-first pensada para AI | Punto de montaje directo para agentes; joven (66★) ⇒ evaluar antes de comprometer. |
+| NetLine/Slot (Lufthansa Systems) | https://www.lhsystems.com/product-brands/netline/netline-slot | **Propietaria** | — | El producto incumbente de gestión de franjas de extremo a extremo | **No se sustituye: se le habla.** El entregable es el verificador que consume su salida. |
+| TAV Technologies — Slot Coordination & Capacity Mgmt | https://www.tav.aero | **Propietaria** | — | Sistema de coordinación de franjas y capacidad | Mismo papel que el anterior. Relevante por su presencia en EMEA/Oriente Medio. |
+| SLOTX (AICM, México) | https://www.aicm.com.mx/aicm/negocios/slots | **Pública/estatal, no abierta** | — | Sistema digital de gestión de franjas del AICM, implantado en 2026 | 🥇 **El único del mundo cuyo RESULTADO se publica en abierto** (listas SAL por aerolínea, actualizadas lunes/miércoles/viernes). Es un substrato de datos que un agente puede leer hoy. |
+
+### ⚠️ Lo que un listado recomendaría aquí y no conviene tomar
+
+- 🔴 **QloApps por ser el más estrellado.** 14.617★ y **OSL-3.0**: licencia recíproca aprobada por
+  OSI pero **incompatible con GPL** y con cualquier entregable MIT/Apache. Sirve como sistema
+  desplegado del cliente; **no** como código embarcado. (Misma trampa que `akeneo` en `retail`.)
+- 🔴 **Cualquier repo de «airport slot management» de GitHub como base de producto.** Los cuatro que
+  devuelve el censo (`mabuljadayel/Airport-Slot-Managemnt`, `prakash2903/AirportSlotScheduler`,
+  `tunjikunn-ux/Airport-slot-coordination-exchange`, `iSEV3N/Slot-Coordination`) suman **≤2★ cada
+  uno** y **ninguno tiene fichero de licencia**. Son proyectos de curso.
+- ⚠️ **`talifire/OpenSky2025_Airport_Slot_Adherence` es el único trabajo empírico de adherencia a
+  franjas que encontré, y NO tiene licencia.** Es **citable** en un informe y **no reutilizable** en
+  código. La distinción importa y hay que decírsela al cliente.

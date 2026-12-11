@@ -11,6 +11,38 @@ updated: 2026-12-11
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-11 — quincuagesimosegunda pasada (plano de la franja horaria aeroportuaria: **EL NORMALIZADOR MIT DE LA FLOTA ESTABA ROTO, NO EL REPO** — y la «clase cerrada» de GPL no lo está)
+
+- 🥇 **Hallazgo principal, derivado en código: el normalizador MIT de la flota es CIEGO AL
+  MARKDOWN.** `sthonnard/ssimparser` (13★, el lector de SSIM más estrellado) daba cuerpo
+  **1.034 B / `064d87473d0f`** contra la constante publicada **1.020 B / `fe2a9817987f`**.
+  `difflib` da la diferencia exacta: **inserción de 14 caracteres, `'# MIT License '`**. La regla
+  publicada quita el título sólo si coincide **exactamente**; aquí es un **encabezado ATX**.
+  **Reparación: quitar `^#+\s*` antes de comparar.** El censo pasa de **6/7 a 7/7**.
+  📌 **Inverso de `T36-3` de `retail`: allí el instrumento acertó y el repo falló; aquí el
+  instrumento falló y los siete repos estaban bien.** Nuevo hábito obligatorio: **ante una
+  divergencia, DIFERENCIA contra el canónico antes de acusar al repo.**
+- 🟢 **Invariante MIT: 7/7 tras la reparación, sobre 5 tamaños crudos distintos (1.063–1.084 B).**
+  Cuarto plano consecutivo de acuerdo; con `retail` (9/9) y los anteriores, sigue siendo el
+  instrumento más fiable de la flota — pero ahora **con la regla corregida**.
+- 🔴 **La clase GPL que `retail` declaró cerrada (`T36-6`) NO está cerrada.**
+  `ramonvanschaik/ssim` da **35.134 B**: un **cuarto recuento** (flota: 35.147, 35.149, 35.129), con
+  **4 × `http://` y 0 × `https://`**. El mecanismo publicado (+4 por esquema, −2 por ruta de
+  referencia) **no produce 35.134 desde 35.129**: sobran **5 bytes**. Queda como `G52-7`.
+- ⚠️ **Dos defectos de atribución, de clases opuestas.** `ezzaze/ssim-parser`: cuerpo MIT canónico y
+  atribución **sin año** (`Copyright (c) ezzaze <me@ezzaze.com>`) — subclase nueva de `T36-4`.
+  `cran/ssimparser`: `LICENSE` de **47 B** que es **sólo** `YEAR:` + `COPYRIGHT HOLDER:` —
+  **atribución perfecta y cero concesión**, con la concesión en `DESCRIPTION`. ⇒ **En R el permiso
+  está partido en dos ficheros y ninguno basta solo.**
+- 🔴 **El plano no tiene producto abierto: `slotfile IATA` = 0 repos.** `airport slot allocation
+  optimization` = 2, ambos 0★ y sin licencia. La coordinación real es propietaria (NetLine/Slot,
+  TAV). **Lo abierto es la capa de FORMATO (lectores de SSIM), no la de DECISIÓN.**
+- ⚠️ **El ordenamiento por estrellas vuelve a mentir, como en `retail`:** el repo más estrellado
+  cercano al plano es `Qloapps/QloApps` (**14.617★**) y es **OSL-3.0**, recíproco y
+  **GPL-incompatible** — la misma licencia que `retail` midió en `akeneo/pim-community-dev`.
+  **Segunda industria, misma licencia inusual en el tier plataforma: no es casualidad, es el patrón
+  de quien quiere apertura sin permitir un fork propietario.**
+
 ## 2026-12-11 — quincuagesimoprimera pasada (plano del intervalo de superficie antes de volar: **RECUPERÉ EN CÓDIGO EL NORMALIZADOR DE LICENCIAS QUE ESTA KB NUNCA DEFINIÓ** y, al hacerlo, descubrí que **sus dos invariantes publicados usan normalizaciones DISTINTAS**; más una clase de señuelo nueva —el epónimo personal— y un alias de slug que casi me hace publicar un hallazgo falso)
 
 ### 🥇🥇🥇 `T51-1` — EL NORMALIZADOR ESTABA PUBLICADO POR SUS RESULTADOS PERO NUNCA POR SU DEFINICIÓN, Y LOS DOS INVARIANTES DE LA FLOTA NO SON COMPARABLES ENTRE SÍ

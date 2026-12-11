@@ -2472,6 +2472,40 @@ inmersión convierte una exención frágil en un expediente. (3) ⚠️ **Lo que
 «cumplimiento normativo»**: no hay norma que cumplir, y decirlo al revés quema la credibilidad en la
 primera pregunta del cliente.
 
+#### Pasada 52 — la franja horaria: 🔴 LA REGIÓN ESCRIBE EL ESTÁNDAR, NO LO IMPONE, Y AHORA SU REGULADOR REASIGNA CAPACIDAD CON UN MODELO
+
+🔵 **La asimetría de este plano, y es la misma forma que la pasada 51 encontró en el *gate* de
+superficie: la REGLA es norteamericana y la OBLIGACIÓN GENERAL no.** Estados Unidos **no tiene un
+equivalente al Reglamento 95/93**: no hay una norma federal única de asignación de franjas con
+derechos históricos y umbral de uso. Hay **restricciones por aeropuerto** (las *slot-controlled* y
+las de nivel 2 facilitado), y el marco operativo lo aporta la **WASG**, que es un documento de
+**IATA/ACI/WWACG** — industria, no Estado.
+
+🥇 **Y aquí está el hecho nuevo de 2026, que cambia la pregunta comercial de la región: la FAA está
+desplegando `SMART`, un sistema de AI de ~875 M USD, a escala del espacio aéreo nacional.** Según el
+reportaje, considera todos los vuelos planificados más meteorología y viento y **retoca los horarios
+para reducir la congestión**, con los controladores conservando la decisión final y un periodo de
+prueba de 90 días antes del despliegue completo. El administrador de la FAA lo enmarcó como dejar de
+depender de que las aerolíneas **programen como quieran**. ⚠️ **Fuentes en conflicto: un medio
+sostiene que el alcance se recortó a tareas administrativas tras presión de las aerolíneas. No pude
+corroborarlo (`G52-4`): no afirmar el alcance en un entregable.**
+
+📌 **La consecuencia de arquitectura, que es lo vendible.** Si el regulador **reasigna de hecho
+capacidad con un modelo**, aparece una obligación que hoy nadie cubre: **reconciliar lo que la
+aerolínea tenía programado con lo que el modelo del regulador devolvió**. ⇒ **El entregable de esta
+región no es cumplimiento, es un LIBRO DE DIFERENCIAS entre horario comercial y horario retocado,
+con la versión del modelo y la hora de la decisión citadas.** Eso es defendible ante un regulador y
+ante un seguro, y es exactamente lo que `xoolive/traffic` (MIT, 529★) permite comprobar contra el
+vuelo realmente operado.
+
+⚠️ **Lo que NO hay que vender aquí: «cumplimiento de la WASG».** La WASG no es ley en esta región y
+decirlo al revés quema la credibilidad en la primera pregunta del cliente — misma advertencia que la
+pasada 51 dejó para el *gate* de superficie, y por el mismo motivo.
+
+⛔ **NO MEDIDO en esta región:** ninguna cifra de contrato, licitación ni precio; el alcance final de
+`SMART`; y el listado vigente de aeropuertos con control de franjas por nivel. Silencio aquí
+significa **no medido**, no ausencia.
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -4843,6 +4877,43 @@ el Mar Rojo se vende en paquete con vuelo chárter de regreso, de modo que el *g
 conflicto directo con el itinerario del turoperador — y **es el turoperador, no el centro de buceo,
 quien tiene el billete**.
 
+#### Pasada 52 — la franja horaria: ★★★ LA ÚNICA REGIÓN CON DEBER ESTATUTARIO, Y SU REFORMA LLEVA QUINCE AÑOS ATASCADA MIENTRAS EL REINO UNIDO LEGISLA SOLO
+
+★★★ **EMEA es la única región del mundo donde la franja horaria es DERECHO PÚBLICO VINCULANTE.** El
+**Reglamento (CEE) 95/93** sigue gobernando los aeropuertos de la UE, con el umbral de uso y los
+derechos históricos **en el texto de la norma**, no en una guía de industria. Su último alivio de la
+era Covid, el **Reglamento (UE) 2022/2038**, se aplicó **hasta el 2023-10-28**.
+
+🔴 **Y la reforma está atascada desde 2011.** La refundición (`2011/0391(COD)`) sigue en grupos de
+trabajo del Consejo, con deliberaciones registradas **hasta abril de 2026**. **Quince años de
+procedimiento legislativo abierto sobre el mismo expediente**: es el dato que mejor describe la
+región, y el que explica por qué el Reino Unido legisla por su cuenta.
+
+🥇 **El movimiento real de 2026 es británico y es medible.** Las *Airports Slot Allocation
+(Alleviation of Usage Requirements) Regulations 2026* (**SI 2026/657**) modifican el cálculo del uso
+de franjas para las temporadas de **verano e invierno de 2026**, **sustituyen el artículo 10(3)** —la
+provisión del *pool*— por una **franquicia temporal de devolución**, y permiten a las aerolíneas
+**devolver hasta el 10% de sus franjas sin perder derechos futuros**. En vigor desde el
+**2026-06-19**. ⚠️ **Las fuentes discrepan en la fecha de aprobación (17 vs 19 de junio): `G52-5`.**
+🔴 **Y el dato con fecha de caducidad: las potestades de la *Retained EU Law Act 2023* que
+permitieron el cambio de febrero de 2025 EXPIRAN en junio de 2026** ⇒ **la ventana para más
+legislación secundaria se cierra**, y eso convierte «qué pasa en la temporada siguiente» en una
+pregunta abierta y fechada, que es el mejor gancho de conversación que da este plano.
+
+📌 **Lo que pide el sector, y por qué es una oportunidad de modelado.** ACI EUROPE, en su documento
+de posición de 2026, pide que la revisión declare que una franja es **el permiso Y LA OBLIGACIÓN** de
+usar la infraestructura. ⇒ **Si la obligación entra en la norma, hace falta un artefacto que PRUEBE
+el uso, no que lo declare.** Ese artefacto es exactamente la receta 167 de esta KB.
+
+**Oportunidad.** (1) **Motor de umbral multirrégimen**: la misma serie evaluada bajo 95/93 puro y
+bajo la franquicia del 10% británica da **resultados distintos** —medido: 72 operadas sobre 100
+planificadas **retiene** con franquicia y **no retiene** sin ella—. Un cliente con red UE+RU
+necesita las dos y hoy las lleva en hoja de cálculo. (2) **Vigilancia de la ventana REUL**: un aviso
+fechado cuando expiren las potestades. (3) ⚠️ **No prometer la refundición UE**: lleva quince años.
+
+⛔ **NO MEDIDO:** el texto primario de 95/93 (bloqueado por la política de red, `G52-1`); el listado
+de aeropuertos de nivel 3 de la UE; y **África subsahariana**, que sigue sin medir (`G52-9`).
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -7055,6 +7126,40 @@ vuelo doméstico cuenta igual para el *gate* de 12/18 h. ⚠️ `G51-2`: **Indon
 la busqué explícitamente en la misma consulta que Tailandia y **no devolvió ni una fuente
 regulatoria**, sólo avisos comerciales de centros PADI en Bali y Gili. **APAC se sostiene aquí sobre
 Australia y Tailandia, y lo digo en vez de rellenar.**
+
+#### Pasada 52 — la franja horaria: EL ARTEFACTO LEGIBLE POR MÁQUINA DEL PLANO ES UN .XLSX, Y LOS NIVELES DE APAC ESTÁN DENTRO
+
+🥇 **El hallazgo más útil del plano para construir, y está en APAC por densidad: la tabla de NIVELES
+DE COORDINACIÓN de la WASG se publica como HOJA DE CÁLCULO** (`wasg-annex-12.7.xlsx`, anexo 12.7).
+Es decir: **el único artefacto verdaderamente legible por máquina de este dominio no es un esquema
+XML ni una API — es un Excel anexo a una guía de industria.** Dentro, la estructura medida en las
+citas disponibles es `Región | País | Aeropuerto | Código | nivel | nivel | nivel` (un nivel por
+temporada), con **Haneda (HND) en `3 | 3 | 3`** y **Delhi (DEL) en `3 | 3 | 3`**.
+
+📌 **Por qué eso es la oportunidad y no una curiosidad.** Un `.xlsx` anexo **no tiene contrato de
+API, ni versionado semántico, ni aviso de cambio**. ⇒ **El producto es el DIFERENCIAL: vigilar el
+anexo, detectar cuándo un aeropuerto cambia de nivel 2 a nivel 3, y avisar — porque ese cambio
+altera la obligación operativa de toda aerolínea que vuele allí.** Es el mismo patrón que la pasada
+50 aplicó al diferencial de *releases* de NDC, y aquí el substrato es más pobre y por tanto el
+diferencial vale más.
+
+**Japón, el régimen mejor documentado de la región.** Haneda es **nivel 3, plenamente coordinado**, y
+las franjas son **obligatorias para toda operación, incluida la aviación de negocios**. La
+coordinación la lleva **Japan Schedule Coordination (JSC)**. ⚠️ **Los plazos de presentación
+DISCREPAN entre fuentes** —una describe el cierre de la temporada de verano el primer viernes de
+diciembre (D−6 meses) y otra un proceso **mensual** con límite el último día hábil antes del día 15
+del mes anterior a la operación—: `G52-6`, **no citar un plazo a un cliente sin el coordinador
+oficial delante**. Una fuente señala además que las franjas de Haneda se han **saturado
+crecientemente** desde el inicio de la temporada S25.
+
+⚠️ **China e India: cobertura pobre y asimétrica.** Para **Pekín (ZBAA)** la única fuente localizada
+es un blog de *handling* de ~1.200 días de antigüedad que afirma que **el permiso de aterrizaje hace
+de confirmación de franja** — mecanismo distinto al de nivel 3 clásico, y **sin corroborar**
+(`G52-6`). Para **Delhi**, nada más allá del nivel 3 del anexo. ⇒ **El mapa por país × temporada ×
+nivel es el entregable, y hoy no existe fuera de ese Excel.**
+
+⛔ **NO MEDIDO:** el contenido del `.xlsx` (host bloqueado, `G52-2`); regulación nacional de China o
+India; ninguna cifra de mercado.
 
 ### LATAM
 
@@ -9402,6 +9507,48 @@ Cozumel ni del Parque Nacional Marino** (el único resultado de la isla era la p
 centro de buceo); y **Brasil, Honduras (Roatán) y el Caribe insular quedaron SIN MEDIR** en este
 plano, pese a concentrar buena parte del buceo de la región.
 
+#### Pasada 52 — la franja horaria: 🥇🥇 LATAM VUELVE A INVERTIR LA HISTORIA — ES LA ÚNICA REGIÓN DEL MUNDO QUE PUBLICA SUS FRANJAS ASIGNADAS EN ABIERTO
+
+🥇🥇 **Tercera vez en esta KB que LATAM sale de la narrativa de «región rezagada», y esta vez con el
+hecho más fuerte del plano completo: el AICM PUBLICA LA ASIGNACIÓN DE FRANJAS, por aerolínea, en la
+web abierta, y la actualiza LUNES, MIÉRCOLES Y VIERNES.** La *Lista de Asignación Inicial de Slots*
+(**SAL**) de verano e invierno 2026 está en el portal del aeropuerto, con **un fichero por
+transportista** (por ejemplo `ava.pdf` para Avianca, `dlh.pdf` para Lufthansa). 📌 **Ninguna otra de
+las cuatro regiones medidas publica el resultado de su coordinación de este modo: en EMEA es el
+coordinador quien lo guarda, en Norteamérica no hay norma general que lo exija y en APAC el único
+artefacto abierto es el nivel del aeropuerto, no la asignación.** ⇒ **LATAM es el único sitio del
+mundo donde hoy se puede construir un verificador de adherencia a franjas CONTRA DATOS PÚBLICOS.**
+
+**El régimen, y confirma el umbral.** La **AFAC** (dependiente de la SICT) emitió en 2026 nuevas
+reglas de asignación para aeropuertos con **saturación de nivel 3** como el AICM, con mecanismos más
+estrictos de fiscalización y transparencia. 🔴 **Las aerolíneas que no usen al menos el 80% de sus
+franjas en una temporada PIERDEN AUTOMÁTICAMENTE sus derechos históricos sobre ellas.** ⇒ **El 80/20
+no es una convención europea: está operativo en México con pérdida automática.** (Predicción `52-P8`
+acertada: el umbral es del tipo 80/20 y la serie **no es una clave primaria estable**.)
+
+**La infraestructura.** El AICM implantó en **abril de 2026** el sistema **SLOTX** (Gestión de Slots
+Aeroportuarios) para la asignación, presentado como garantía de imparcialidad y transparencia. En
+**mayo de 2026** la AFAC anunció el aumento de capacidad de **44 a 46 operaciones por hora**, que un
+analista calificó de **marginal** «aunque va por el camino adecuado».
+
+⚠️ **Y el antecedente que convierte esto en riesgo geopolítico, no sólo operativo:** el recorte de
+franjas del AICM de 2022-2023 derivó en que el **DOT de Estados Unidos acusara al Gobierno de México
+de incumplir el Acuerdo Bilateral de 2015**. ⇒ **En esta región una franja no es sólo un activo
+comercial: es un instrumento de política exterior.** Un cliente aéreo con red transfronteriza
+necesita el libro de diferencias por motivos de tratado, no de eficiencia.
+
+**Oportunidad.** (1) 🥇 **El verificador de adherencia sobre datos públicos**: leer la SAL del AICM,
+cruzarla con operación real (`xoolive/traffic`, MIT) y emitir el cociente de uso por serie con la
+receta 167. **Es el único lugar del mundo donde esto se puede hacer sin un contrato de datos.**
+(2) **Vigilancia del diferencial de la SAL** tres veces por semana: quién ganó y quién perdió
+franjas, dato que hoy nadie agrega. (3) **Alerta de riesgo de pérdida de derechos históricos** a
+mitad de temporada, cuando aún se puede corregir.
+
+⛔ **NO MEDIDO en esta región:** 🔴 **Brasil por completo — ni GRU ni la regulación de la ANAC
+fueron alcanzadas** (`G52-3`), y es la brecha más valiosa del plano porque Brasil tiene el otro gran
+sistema aeroportuario de la región; la fecha exacta de entrada en vigor de las reglas de la AFAC; y
+el resto de LATAM fuera de México.
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -11303,3 +11450,79 @@ artículo, profundidad, umbral y plazo de este addendum es secundario**; el **es
 **Brasil**, **Roatán** y **el Caribe insular**; **cualquier cifra de mercado** (dispersión de 20×) y
 las **certificaciones por año**; la **cláusula de credencial de guía** mexicana; y **África
 subsahariana y Oriente Medio**, duodécima pasada consecutiva sin alcanzar.
+
+## Market size — addendum de la pasada 52 (coordinación de franjas horarias)
+
+🔴 **NO EXISTE UNA CIFRA DE MERCADO UTILIZABLE PARA ESTE PLANO, y la declaro en vez de inventarla.**
+Busqué y no encontré ningún dimensionamiento del software de coordinación de franjas. Los informes
+cercanos miden **otra cosa** (software de gestión aeroportuaria en general, o planificación de red de
+aerolínea), de modo que atribuir cualquiera de sus cifras a «coordinación de franjas» sería inventar
+dato. Mismo resultado que `retail` declaró en `G36-9` para su plano, y por el mismo motivo.
+
+**Los únicos números con magnitud que puedo citar de esta pasada, y lo que miden de verdad:**
+
+| Número | Qué mide exactamente | Fuente | Fiabilidad |
+|---|---|---|---|
+| ~875 M USD | Coste del sistema de AI `SMART` de la FAA, no un mercado | Prensa general y técnica (2026-09) | Secundaria, y el ALCANCE está en disputa (`G52-4`) |
+| 44 → 46 ops/hora | Capacidad declarada del AICM tras el ajuste de la AFAC (2026-05) | Prensa sectorial mexicana | Secundaria; un analista la llama marginal |
+| 10% | Franquicia de devolución de franjas sin pérdida de derechos, SI 2026/657 (RU), temporadas 2026 | Legislación británica vía fuentes secundarias | Secundaria, pero la cifra es consistente en varias |
+| 80% | Umbral de uso que preserva derechos históricos (95/93; AFAC nivel 3 en México) | Secundarias, dos regiones independientes | **La cifra más sólida del plano**: coincide entre regímenes |
+| 14.617 ★ | `Qloapps/QloApps`, mayor repo cercano al plano — y **OSL-3.0** | API de GitHub, medido | Medido en esta sesión |
+| 0 repos | `slotfile IATA` en GitHub: **no hay coordinador de franjas abierto** | API de GitHub, medido | Medido en esta sesión |
+
+⇒ **Para un cliente: vender por OBLIGACIÓN FECHADA y por riesgo de pérdida de derechos históricos,
+nunca por tamaño de mercado. En este plano el tamaño de mercado no es un argumento disponible.**
+
+## Regional-insert pointer — pasada 52
+
+Medido **después** de insertar, no predicho, con la convención que fijó la pasada 50 (este bloque se
+llama así para que **no pueda confundirse con un segundo** `## Opportunities by region`).
+
+- **Cabeceras de partida medidas ANTES de esta pasada (1-indexadas):** bare
+  `## Opportunities by region` **560**, NA **562**, EMEA **2475**, APAC **4846**, LATAM **7059**,
+  `## Posicionamiento Globant` **9405**, EOF **11305**.
+- **Puntos usados por esta pasada** (insertar **después** de la línea N, **de abajo arriba**):
+  **LATAM 9404 · APAC 7058 · EMEA 4845 · North America 2474**. Cada punto es `(cabecera siguiente) − 1`.
+- 🔴 **NO USES ESTOS NÚMEROS TAL CUAL: RE-DERÍVALOS.** Mi inserción desplazó los cuatro, igual que la
+  51 desplazó los de la 52. **Ninguno seguirá siendo válido para la pasada 53.** Y la pasada 51 lo
+  demostró midiendo sus propias predicciones: se equivocó por 2, 1, 2, 3 y 46 líneas.
+- 🟢 **Verificado tras insertar, en código:** hay **exactamente un** `## Opportunities by region` sin
+  adornos; las **4** cabeceras canónicas siguen siendo las 4 únicas coincidencias de
+  `^### (North America|EMEA|APAC|LATAM)\s*$`; y los cuatro bloques nuevos caen **dentro** de su
+  región, comprobado **caminando hacia arriba** desde cada `#### Pasada 52` (censo **1/1/1/1**).
+- ⚠️ **Las aserciones se comprueban contra el TEXTO de la cabecera esperada, no contra el número**,
+  porque `read().split(chr(10))` devuelve un elemento más que `wc -l` en un fichero terminado en
+  nueva línea, y en un ancla regional ese desfase mete el bloque en la región equivocada.
+- ✅ **AUDITORÍA DE DERIVA, informada en los dos sentidos:** antes de escribir, las **cuatro**
+  regiones leían `#### Pasada 51` — **ninguna rezagada, ninguna mal archivada**; las cuatro leen
+  ahora 52. 🟢 **Y las dos mitades del fichero partido están al día**: a diferencia del defecto que
+  `retail` heredó (addenda EOF saltando de 34 a 36), aquí la pasada 51 **sí** dejó su trío de
+  addenda EOF, de modo que la serie 49 → 50 → 51 → 52 es continua en **ambas** mitades.
+
+## Citability & gaps — addendum de la pasada 52
+
+**Citable ante un cliente sin reserva, porque se midió en código en esta sesión:** el censo de
+**30 + 8 términos** sobre esta KB con límites de palabra y **dos controles negativos a 0**; las
+**11 licencias leídas por bytes** con sus cuatro números cada una; el **fallo del normalizador MIT
+de la flota ante encabezados ATX de Markdown**, localizado con `difflib` al carácter
+(**+14 = `'# MIT License '`**) y la **reparación verificada 7/7** sobre 5 tamaños crudos
+(1.063–1.084 B); el **cuarto recuento de GPL (35.134 B, 4×`http://`, 0×`https://`)** y los **5 bytes
+que el mecanismo publicado por `retail` no explica**; la **ausencia de fichero de licencia** en
+`yealexchen/flyai` y `OrbisAPI/travel-mcp` (5 nombres × 2 ramas, y `flyai` **vivo** por
+`ls-remote`); el **`LICENSE` de 47 B de `cran/ssimparser`** citado literalmente; el censo de ruido
+**#101–#108** con sus recuentos y su proporción on-plane; y la **ejecución de la receta 167**, con
+**11 aserciones en verde y 4 controles negativos que fallan correctamente**.
+
+🔴 **NO citable, declarado como `G52-1`..`G52-9`:** **todo** instrumento regulatorio de las cuatro
+regiones es **secundario** —`G52-1`: ninguna fuente primaria fue alcanzable (`www.iata.org`,
+`store.aci.aero`, `eur-lex.europa.eu`, `www.govinfo.gov`, `www.caat.or.th` → **HTTP 000 /
+`connect_rejected, HTTP 403`**), **decimotercera pasada consecutiva de la flota**—; `G52-2`: el
+contenido del anexo `wasg-annex-12.7.xlsx`, que es **el artefacto clave del plano**; `G52-3`:
+**Brasil entero (GRU, ANAC)**, la brecha más valiosa; `G52-4`: el **alcance final de `SMART`**,
+contradicho entre fuentes; `G52-5`: la **fecha de aprobación del SI 2026/657** (17 vs 19 de junio);
+`G52-6`: los **plazos de presentación de Haneda** (discrepantes) y el **mecanismo de Pekín** (blog de
+~1.200 días, sin corroborar); `G52-7`: los **5 bytes de GPL sin explicar**, que reabren `T36-6`;
+`G52-8`: **cualquier cifra de mercado de este plano, que no existe**; y `G52-9`: **África
+subsahariana, decimotercera pasada consecutiva sin alcanzar** — 🟢 **pero Oriente Medio SÍ entra esta
+vez**, con `AM-Aerolyze/dxb-aeroschedule-engine` (DXB, push 2026-12-08) y la presencia de TAV en la
+región, de modo que la racha se rompe **a medias** y queda dicho cuál es la mitad que no cierro.

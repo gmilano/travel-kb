@@ -12,6 +12,30 @@ updated: 2026-12-11
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-11 — quincuagesimosegunda pasada (plano de la FRANJA HORARIA AEROPORTUARIA: **el agente que todo listado recomienda no se puede facturar, y el que dicen que es MIT no tiene licencia**)
+
+- 🔴 **Dos repos de agente de viaje que un listado te haría usar y que NO son usables.**
+  `yealexchen/flyai` fue presentado por un buscador secundario como «fully open source under the MIT
+  license»; el repo está **vivo** (`git ls-remote` OK) y **no tiene fichero de licencia** en 5
+  nombres × 2 ramas. `OrbisAPI/travel-mcp` (3★, «500+ travel APIs for AI agents»), igual. **Sin
+  concesión, por defecto es *all rights reserved*.** ⇒ La afirmación de licencia de un buscador es
+  una hipótesis, no un dato; el fichero es el dato.
+- ⚠️ **`MikkoParkkola/trvl` sigue siendo el agente MCP de viaje más activo del censo (102★, push
+  2026-12-11) y sigue siendo PolyForm Noncommercial** (medido en la pasada 51): **prohíbe la
+  consultoría**. Es el caso puro de «lo más vivo del plano es lo único que no podemos vender».
+- 🟢 **Lo que sí es permisivo, vivo y estrellado**, con licencia leída por bytes:
+  `borski/travel-hacking-toolkit` (1.105★ MIT, push 2026-12-08),
+  `nirbar1985/ai-travel-agent` (812★ MIT), `openbnb-org/mcp-server-airbnb` (574★ MIT, push 2026-12-08),
+  `xoolive/traffic` (529★ MIT), `Azure-Samples/azure-ai-travel-agents` (485★ MIT, push 2026-12-11).
+- 📌 **La forma del tier de agentes en este plano: todo es BUSCAR, casi nada es RESERVAR, y nada es
+  COMPROBAR.** `jongalloway/travel-booking-agents` (3★ MIT) interesa desproporcionadamente a sus 3
+  estrellas porque modela el paso de **aprobación**, que es el único sitio donde encaja un *gate*
+  regulatorio como el de la franja horaria.
+- 🌍 **Oriente Medio aparece en el censo por primera vez en doce pasadas**, y aparece como código:
+  `AM-Aerolyze/dxb-aeroschedule-engine` (DXB, push 2026-12-08, **sin licencia**) — planificación de
+  horarios de pasaje y carga. 0★ y sin concesión, así que **no es una dependencia**; es la prueba de
+  que el plano tiene actividad en la región que la flota lleva doce pasadas sin medir.
+
 ## 2026-12-11 — quincuagesimoprimera pasada (plano del INTERVALO DE SUPERFICIE ANTES DE VOLAR: la comunidad escribió la FISIOLOGÍA —1.400 repos de descompresión— y **CERO** la restricción de itinerario; `fly after dive` devuelve **2 repos y los 2 son FALSOS**; y el apellido del algoritmo colisiona con **otros dos Bühlmann epónimos**, 61 de 112)
 
 🥇🥇 **El titular: el hueco no está en la aritmética, está en la junta.** `decompression algorithm`

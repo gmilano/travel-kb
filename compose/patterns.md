@@ -7651,3 +7651,122 @@ el texto completo de GPL/AGPL/LGPL es de la FSF y hay que conservarlo.**
 - 🔵 **Controles negativos, siempre.** Repo inventado → rc=128; término inventado → 0 repos; y una
   fila `primary` inyectada → rechazada. Es lo que demuestra que las 13 licencias y los 11 censos
   tenían información.
+
+## Receta 167 — El *gate* de uso de franja (80/20) multirrégimen, EJECUTADO en esta sesión
+
+**Problema que resuelve.** Una aerolínea con red UE + Reino Unido + México tiene que saber, **a
+mitad de temporada**, qué series de franjas va a perder. El umbral es el mismo (80%) pero el
+**denominador no**: el SI 2026/657 británico permite **devolver hasta el 10%** sin que cuente como
+no-uso, y el 95/93 puro no. Hoy eso se lleva en hoja de cálculo.
+
+**Cableado concreto, con los repos medidos en esta pasada:**
+
+1. **Entrada de horario** → `skhrvg/iata-ssim` (MIT, 1.063 B, `master`) o
+   `wcagreen/rusty-ssim` (MIT, `main`) si hace falta rendimiento, o
+   `sthonnard/ssimparser` (MIT, 13★) si el equipo es de R. Los tres leen **SSIM**, que es el formato
+   en que la aerolínea ya tiene sus horarios.
+2. **Entrada de operación real** → `xoolive/traffic` (MIT, 529★, `master`) contra
+   `openskynetwork/opensky-api` (**GPL-3.0**, 476★). 🔴 **Consumir OpenSky COMO SERVICIO, nunca
+   vendorizar: es copyleft y contaminaría el entregable.**
+3. **Entrada de asignación oficial** → 🥇 **sólo en LATAM existe en abierto**: las listas **SAL** del
+   AICM, por transportista, actualizadas lunes/miércoles/viernes. En EMEA/APAC/NA hay que pedirlas
+   al coordinador o al cliente.
+4. **Motor de umbral** → `compose/pasada52_slot_8020_usage.py` de esta KB: **sólo biblioteca
+   estándar**, sin instalaciones (la pasada 36 documentó que `pip install` fue **denegado** por el
+   clasificador del entorno, así que el motor se diseñó para no necesitarlo).
+5. **Salida** → libro de diferencias por serie: cociente de uso, régimen aplicado, veredicto de
+   retención y los días que faltan para que sea irreversible.
+
+**El núcleo, que es el detalle que la gente se come.** Las franjas devueltas al amparo de la
+franquicia salen del **DENOMINADOR**; no cuentan como usadas:
+
+```python
+covered = min(returned, int(planned * allowance + 1e-9))
+denom   = planned - covered
+retiene = (operated / denom) >= threshold - 1e-9
+```
+
+✅ **EJECUTADO, no sólo escrito** (`python3 -I compose/pasada52_slot_8020_usage.py`, salida 0):
+**11 aserciones en verde, 0 en rojo, y 4/4 controles negativos fallando como deben** (serie vacía,
+operadas > planificadas, operadas negativas, devueltas > planificadas).
+
+🥇 **Y el caso que justifica la receta entera, medido:** **72 operadas sobre 100 planificadas con 10
+devueltas RETIENE bajo el régimen británico (ratio 0,8000) y NO RETIENE bajo el 95/93 puro (0,7200).**
+**La misma serie, dos veredictos opuestos.** Por eso el régimen tiene que ser un parámetro explícito
+y no una constante enterrada en el código. ⚠️ **Y la trampa de redondeo: con `allowance=0.10` y una
+serie de 100, `int(100*0.10+1e-9)` = 10; sin el épsilon, la aritmética de coma flotante puede dar 9 y
+cambiar el veredicto de una serie real.**
+
+## Receta 168 — Clasificar una licencia en CINCO hechos, en este orden (corrige la receta 166)
+
+La pasada 51 publicó «verificar la familia de una licencia en cuatro hechos». Esta pasada midió
+**tres defectos que los cuatro hechos no detectan**. Orden corregido:
+
+1. **¿Existe el fichero?** Probar **≥5 nombres × la rama REAL** (`LICENSE`, `LICENSE.md`,
+   `LICENSE.txt`, `COPYING`, `licence`). 🔴 **La rama se obtiene con
+   `gh api -X GET search/repositories -f q='repo:owner/name'` → `default_branch`; `repos/{owner}/{repo}`
+   da 403 para repos no adjuntos.** Esta pasada: **5 de 11 repos no estaban en `main`**.
+   ⇒ `yealexchen/flyai` y `OrbisAPI/travel-mcp`: **sin fichero**, aunque un buscador afirmara MIT.
+2. **¿El manifiesto dice otra cosa?** `composer.json`, `DESCRIPTION`, `Cargo.toml`, `package.json`.
+   ⇒ `cran/ssimparser`: el `LICENSE` son **47 B de pura atribución** y la concesión está en
+   `DESCRIPTION`. **En R hay que unir los dos ficheros.**
+3. **¿El cuerpo es canónico?** Hash tras normalizar — y 🔴 **con el normalizador REPARADO: quitar
+   `^#+\s*` antes de comparar el título, porque un `LICENSE.md` puede titular con un encabezado ATX.**
+   Sin la reparación, un MIT perfecto se informa como divergente (así ocurrió con
+   `sthonnard/ssimparser`). **Ante una divergencia: `difflib` ANTES de acusar al repo.**
+4. **¿La atribución es válida?** Comprobación **separada** de que la línea `^Copyright (c)` lleva
+   **año Y nombre**: el hash del cuerpo es ciego a ella por construcción.
+   ⇒ `ezzaze/ssim-parser`: cuerpo canónico, **sin año**.
+5. **¿La familia se decide por la PRIMERA FRASE DECLARATIVA?** No por `grep`.
+   ⇒ `Qloapps/QloApps` es **OSL-3.0** (`LICENSE.md`, 10.365 B) y su ecosistema menciona también
+   AFL-3.0; `grep AGPL` sobre un fichero largo inventa concesiones (sexto caso de la flota).
+
+## Anti-patterns added 2026-12-11 (pasada 52)
+
+- 🔴 **Escribir una fila de agente porque un buscador dijo la licencia.** `yealexchen/flyai` fue
+  presentado como «fully open source under the MIT license» y **no tiene fichero de licencia** en
+  5 nombres × 2 ramas, estando el repo vivo. **La afirmación de un buscador es una hipótesis.**
+- 🔴 **Recomendar el repo más vivo del plano sin leer su licencia.** `MikkoParkkola/trvl` (102★, push
+  2026-12-11) es **PolyForm Noncommercial**: **prohíbe la consultoría**. Es literalmente el repo que
+  Globant no puede facturar y el que todo listado «top travel MCP» pone primero.
+- 🔴 **Vendorizar `Qloapps/QloApps` por ser el más estrellado (14.617★).** Es **OSL-3.0**: recíproca y
+  **GPL-incompatible**. Desplegar a distancia; nunca embarcar en un entregable MIT/Apache.
+- 🔴 **Vender «cumplimiento de la WASG» en Norteamérica.** La WASG es un documento de industria
+  (IATA/ACI/WWACG), **no ley**, y EE. UU. no tiene equivalente al 95/93. Se quema la credibilidad en
+  la primera pregunta del cliente.
+- 🔴 **`PRIMARY KEY (slot)` o `PRIMARY KEY (aeropuerto, día, hora)`.** El umbral del 80% hace que una
+  serie se pierda, vuelva al *pool* y se **reasigne**: el mismo identificador designa a dos titulares
+  en dos temporadas. Clave subrogada + franja como atributo acotado en el tiempo.
+- 🔴 **Buscar `SSIM` o `PNR` en GitHub y creerse el recuento.** `SSIM` = 2.932 repos con **0 de 4**
+  en el plano (es *Structural Similarity Index*); `PNR` = 2.971 con los primeros de
+  *place-and-route*. **Buscar el artefacto, no el acrónimo.**
+- ⚠️ **Dimensionar este plano con un informe de «software de gestión aeroportuaria».** Mide otra
+  cosa. **No hay cifra de mercado para la coordinación de franjas**; vender por obligación fechada.
+- ⚠️ **Tratar la WASG gratuita como redistribuible.** Es **gratis**, lo cual no es lo mismo que
+  **sublicenciable** — la distinción que hundió el plano de GS1 en `retail`. Cargarla en tiempo de
+  ejecución como activo del cliente hasta que alguien lea el aviso de copyright.
+
+## Method notes added 2026-12-11 (pasada 52)
+
+- 🥇 **Ante una divergencia de un invariante, DIFERENCIA ANTES DE ACUSAR.** `retail` concluyó «un
+  invariante que marca un fichero está funcionando»; esta pasada midió el caso inverso, donde el
+  **instrumento** estaba roto (ciego a encabezados ATX de Markdown). Una llamada a `difflib`
+  distingue los dos casos y **la conclusión opuesta cuesta lo mismo**.
+- 🔴 **«Clase cerrada» es una afirmación fuerte y `retail` la emitió con n=2.** El quinto fichero GPL
+  (35.134 B) la rompió con 5 bytes sin explicar. **Decir «consistente con n=2», no «cerrada».**
+- 🔴 **Una predicción debe nombrar CÓMO SE MEDIRÁ.** `52-P4` (la constante BSD-3) resultó **no
+  probable** porque **no hay ningún repo BSD-3 en el plano**. Se declara no probable; no se fuerza.
+- ⚠️ **No poner umbrales numéricos redondos adivinados en una predicción.** `52-P6` predijo
+  `slot` > 100.000 y midió **94.697**: fallo real y evitable. La parte **comparativa** de la misma
+  predicción («no bate el récord de `POS`») **sí** acertó. **Predecir órdenes y comparaciones, no
+  fronteras redondas.**
+- 🟢 **Invertir controles negativos ANTES de registrar cualquier número.** Dos controles inventados
+  (`slot zebra quixote pelican`, `airport vocabulary unicorn quantum`) dieron **0**, y un repo
+  inventado (`gmilano/invented-dead-control-p52`) dio **DEAD** frente a 16/16 vivos. El contador se
+  sabía bueno antes de usarlo.
+- 🟢 **Medir las convenciones del KB destino en código, nunca copiarlas de la industria anterior.**
+  `travel` está **en español**, numera los hallazgos en una **serie global** (369 tras la 368, sin
+  huecos en 1–368) y las recetas en **`## Receta NNN`** — todo distinto de `retail`. El test de
+  porcentajes separó limpiamente **6 ficheros que añaden al final (97,8–99,0%)**, **2 registros que
+  PREFIJAN (0,1–0,2%)** y **`intel/market.md`, que hace las dos cosas** (4 interiores al
+  20,9/41,6/60,9/81,6% + un trío de addenda al final).

@@ -7072,3 +7072,232 @@ terceros.** El fichero quedó escrito y sin correr; **no lo cuento como verifica
 | 🟠 **B — documento secundario con cita localizable** | `29 CFR 1910.401(a)(3)` y Apéndice C (regla final 2004-02-17); Reglamento SL 2024-0100 y Código de Prácticas 2024 de Queensland (vigor 2024-08-01); medidas tailandesas (vigor 2025-04-22, 5 años); EN ISO 24803:2017 y serie ISO 24801; NOM-012-TUR-2016 (DOF 2016-09-02, vigor 2016-11-01); requisitos CDWS de marzo de 2026; MAIB (16 accidentes / 5 años) |
 | 🟠 **C — guía de autoridad técnica, no norma** | DAN 12 h / 18 h (taller 2002); «>18 h prudente» para inmersiones con descompresión; casos de cámara por debajo de 17 h; USAF 24 h; PADI 12/18 h con 24 h ideal |
 | 🔴 **D — no citable, declarado** | Toda cifra de mercado; certificaciones por año; estado del `PROY-NOM-012-TUR-2022`; resultado de la revisión egipcia; cláusula de credencial de guía mexicana; Indonesia, Brasil, Roatán, Caribe insular, Cozumel local; África y Oriente Medio; y el invariante Apache-2.0 canónico (el mío y el de la pasada 50 difieren por `T51-1`) |
+
+## 369. LA LEY DE CONTENIDO TIENE UNA CUARTA FORMA, Y MI PROPIA PREDICCIÓN SELLADA FALLÓ CONTRA ELLA — 2026-12-11, pasada 52
+
+🔴 **`52-P1` FALLÓ, y el fallo es el hallazgo.** Predije que la *Worldwide Airport Slot Guidelines*
+(WASG) se **vendería** —la «forma healthcare»: cerrada y de pago— porque IATA vende sus listas de
+códigos. **Medido: es gratuita.** La WASG y sus anexos están publicados como **PDF descargables en
+`iata.org`** (`wasg-edition-2-english-version.pdf`, `wasg-annex-12.4.pdf`), la tienda de **ACI la
+lista a US$ 0,00**, y la **autoridad de aviación civil de Tailandia (CAAT) rehospeda la Edición
+1.1** en su propio sitio.
+
+📌 **Las cuatro formas que la flota lleva medidas, ahora ordenadas:** (1) **healthcare** —
+propietaria y de pago; (2) **retail/GS1** — gratuita en dinero pero **NO SUBLICENCIABLE**, y por eso
+inembarcable en un entregable MIT/Apache; (3) **pública** — derecho abierto tipo EUR-Lex;
+(4) 🥇 **NUEVA, y es la de este plano: GUÍA PRIVADA DE DISTRIBUCIÓN GRATUITA Y TOLERADA.** No es ley,
+no la emite un Estado, no cuesta dinero, y un **regulador nacional la rehospeda sin objeción** — lo
+cual es evidencia *de conducta* sobre la redistribución, no una licencia.
+
+⚠️ **Y aquí está el límite honesto: NO PUDE LEER EL AVISO DE COPYRIGHT.** `www.iata.org` y
+`store.aci.aero` están bloqueados por la política de red (`G52-1`), así que **no sé si la WASG
+concede derecho de redistribución o simplemente lo tolera.** ⇒ **La diferencia es exactamente la que
+hundió el plano de `retail`: gratis ≠ sublicenciable.** **Regla operativa: tratar la WASG como la
+GS1 —cargarla en tiempo de ejecución como activo del cliente, nunca vendorizarla— hasta que alguien
+lea el aviso.** Pedirlo como `G52-2`.
+
+## 370. EL ÚNICO ARTEFACTO LEGIBLE POR MÁQUINA DE ESTE DOMINIO ES UN EXCEL ANEXO A UNA GUÍA — 2026-12-11, pasada 52
+
+🥇 La tabla de **niveles de coordinación** —qué aeropuerto es nivel 1, 2 o 3, por temporada— se
+publica como **`wasg-annex-12.7.xlsx`**. No hay API, no hay esquema, no hay versionado semántico, no
+hay aviso de cambio. **Y esa tabla determina la obligación operativa de toda aerolínea que vuele a
+cada aeropuerto.**
+
+📌 **Consecuencia de producto, y es la mejor de la pasada: el entregable no es leer el Excel, es el
+DIFERENCIAL del Excel.** Vigilar el anexo y avisar cuando un aeropuerto pasa de nivel 2 a nivel 3
+—porque ese salto convierte una recomendación en una franja obligatoria— es un producto pequeño,
+defendible y que hoy nadie vende. Mismo patrón que la pasada 50 aplicó al diferencial de *releases*
+de NDC; aquí el substrato es **más pobre**, y por eso el diferencial vale **más**.
+
+## 371. EL INVARIANTE MIT DE LA FLOTA ES CIEGO AL MARKDOWN: EL INSTRUMENTO ESTABA ROTO, NO EL REPO — 2026-12-11, pasada 52
+
+🥇🥇 **El hallazgo instrumental de la pasada, y corrige una regla publicada.** `sthonnard/ssimparser`
+(13★) daba cuerpo **1.034 B / `064d87473d0f`** contra la constante de la flota **1.020 B /
+`fe2a9817987f`**. En vez de acusar al repo, **diferencié contra el canónico**: `difflib` devuelve una
+sola **inserción de 14 caracteres al principio — `'# MIT License '`**.
+
+🔴 **Causa: la regla publicada quita la línea de título sólo si coincide EXACTAMENTE con
+`MIT License`, y aquí el título es un ENCABEZADO ATX de Markdown (`# MIT License`).** La regla nació
+midiendo ficheros `LICENSE` en texto plano y **nunca se probó contra `LICENSE.md` con encabezado**.
+**Reparación: quitar `^#+\s*` antes de comparar el título.** Con ella el censo pasa de **6/7 a 7/7**,
+sobre **5 tamaños crudos distintos (1.063–1.084 B)**.
+
+📌 **Y el contraste que lo hace valioso: es el INVERSO EXACTO de `T36-3` de `retail`.** Allí el
+instrumento marcó un fichero y **el repo estaba mal** (`gorules/zen`), y `retail` concluyó, con
+razón, que «un invariante que marca un fichero está funcionando». **Aquí el instrumento marcó un
+fichero y el INSTRUMENTO estaba mal.** ⇒ **Ley nueva: una divergencia del invariante es una
+PREGUNTA, no un veredicto. Diferencia antes de acusar.** Las dos conclusiones sólo se distinguen
+mirando *dónde* cae la diferencia, y eso cuesta una llamada a `difflib`.
+
+## 372. LA CLASE GPL QUE `retail` DECLARÓ CERRADA NO ESTÁ CERRADA: SOBRAN CINCO BYTES — 2026-12-11, pasada 52
+
+🔴 `ramonvanschaik/ssim` da **35.134 B**, un **cuarto recuento** frente a `retail` (35.147 y 35.149),
+`media` (35.149) y `healthcare` (35.129). Medido en el fichero: **4 × `http://`, 0 × `https://`**
+(edición de esquema antiguo), `gnu.org/philosophy` ×1, `gnu.org/licenses` ×2. El mecanismo publicado
+por `T36-6` (+4 B por `http`→`https`, −2 B por el cambio de ruta) **no genera 35.134 desde 35.129**:
+**sobran 5 bytes sin explicar**. ⇒ **Existe al menos una quinta variable.** `G52-7`; no lo resuelvo
+porque exige los bytes del fichero de `healthcare`, que es justo lo que `G36-6` dejó abierto.
+🟢 **Lo que sí se sostiene, y es lo importante: un recuento de bytes de GPL NO es una identidad.**
+⚠️ **Lección de método: «clase cerrada» es una afirmación fuerte. `retail` la emitió con n=2 y el
+quinto fichero la rompió.**
+
+## 373. EN R EL PERMISO ESTÁ PARTIDO EN DOS FICHEROS Y NINGUNO BASTA SOLO — 2026-12-11, pasada 52
+
+🥇 El `LICENSE` de `cran/ssimparser` son **47 bytes** y es, literalmente,
+`YEAR: 2026\nCOPYRIGHT HOLDER: Sebastien Thonnard`. **Atribución perfecta y CERO concesión.** La
+concesión vive en `DESCRIPTION` (`License: MIT + file LICENSE`).
+
+📌 **Es el INVERSO del defecto de `T36-4`:** allí había **concesión canónica sin atribución válida**;
+aquí **atribución válida sin concesión alguna**. ⇒ **Un probador que sólo lea `LICENSE` informará
+«sin licencia» de un paquete MIT perfectamente válido**, y uno que sólo lea el manifiesto no verá
+quién es el licenciante. **Para R/CRAN hay que leer los dos ficheros y unirlos.** Y explica el
+`NOASSERTION` **sin suponer descuido**: es la plantilla de CRAN funcionando como está diseñada —
+tercer caso en la flota en que `NOASSERTION` significa **«aún no medido»**, nunca «sin licencia».
+
+## 374. UNA ATRIBUCIÓN SIN AÑO, CON CUERPO CANÓNICO: LA SUBCLASE QUE EL DIGEST NO PUEDE VER — 2026-12-11, pasada 52
+
+⚠️ `ezzaze/ssim-parser` tiene cuerpo MIT **canónico byte a byte** (1.020 B / `fe2a9817987f`) y su
+atribución es `Copyright (c) ezzaze <me@ezzaze.com>`: **nombre y correo reales, SIN AÑO.** El digest
+del cuerpo es **ciego a esto por construcción**, porque se calcula borrando esa línea. `retail`
+encontró una **plantilla sin rellenar** (`[year] [fullname]`); esto es una **subclase nueva**:
+parcialmente rellenada. 🟢 **La regla de dos comprobaciones de `T36-4` aguanta en un plano nuevo:
+hash del cuerpo + aserción separada de que la atribución lleva año Y nombre.** 6 de 7 ficheros MIT
+del censo pasan la segunda; éste no.
+
+## 375. EL PLANO NO TIENE PRODUCTO ABIERTO, Y LO ABIERTO ES LA CAPA DE FORMATO, NO LA DE DECISIÓN — 2026-12-11, pasada 52
+
+🔴 **Medido: `slotfile IATA` devuelve 0 repos en GitHub.** `airport slot allocation optimization`
+devuelve **2**, ambos **0★ y sin licencia**. La coordinación real corre sobre producto propietario
+(NetLine/Slot de Lufthansa Systems; TAV Technologies) y sobre investigación con código atado a un
+*paper*. 🟢 **Lo que sí existe, permisivo y vivo, son los LECTORES DE SSIM**: cinco repos MIT con
+invariante exacto, en PHP, R, Rust, .NET y Python.
+
+📌 **La forma, y es la misma que `retail` midió al revés: aquí el CÓDIGO DE FORMATO es abundante y
+permisivo, y la DECISIÓN es cerrada.** ⇒ **Globant no sustituye al coordinador: se enchufa al lado
+como VERIFICADOR y RECONCILIADOR.** Es una posición más pequeña y mucho más defendible que
+«plataforma de *slots*», y el cliente ya tiene el coordinador comprado.
+
+## 376. EL ORDENAMIENTO POR ESTRELLAS MIENTE OTRA VEZ, Y LA LEY ESTRUCTURAL SÓLO SE SOSTIENE SI SE PESA POR ESTRELLAS — 2026-12-11, pasada 52
+
+⚠️ **`52-P2` sale PARCIAL y conviene decirlo con precisión.** Predije que la ley de la flota
+—plataforma mayoritariamente copyleft / librería mayoritariamente permisiva— aguantaría un cuarto
+plano. **Por RECUENTO el tier plataforma sale mayoritariamente permisivo: `Kamra-PMS` Apache-2.0
+(135★) y `TelivityAI/haip` Apache-2.0 (66★) frente a `Qloapps/QloApps` OSL-3.0.** **Por ESTRELLAS la
+ley aguanta de forma aplastante: la única recíproca tiene 14.617★, 73 veces más que las dos
+permisivas juntas.** ⇒ **La ley es real pero es una ley PONDERADA: el software que el cliente ya
+tiene instalado es el recíproco.**
+
+🥇 **Y el dato cruzado que vale más que la ley: `QloApps` es OSL-3.0, la MISMA licencia inusual que
+`retail` midió en `akeneo/pim-community-dev`.** Dos industrias, dos planos sin relación, misma
+licencia rara en el tier plataforma. **No es casualidad: es la elección de quien quiere apertura
+—OSI— y a la vez impedir un fork propietario. Cuando aparezca OSL-3.0, esperar un modelo de negocio
+de alojamiento detrás.** 🟢 **El tier librería confirma la otra mitad sin matices: 7 de 7 MIT.**
+
+## 377. DOS ACRÓNIMOS DE ESTE PLANO COLISIONAN CON ESTÁNDARES DE OTROS CAMPOS, Y PIERDEN — 2026-12-11, pasada 52
+
+🥇 **`SSIM` = 2.932 repos y 0 de los 4 primeros están en el plano.** Los cuatro son *Structural
+Similarity Index Measure*, de procesamiento de imagen (`pytorch-ssim` 1.949★, `pytorch-msssim`
+1.256★, `fused-ssim` 248★). **El *Standard Schedules Information Manual* de IATA pierde su propio
+acrónimo contra una métrica de visión por computador.**
+
+🥇 **`PNR` = 2.971 y los primeros son *place-and-route* de diseño de circuitos** (`arachne-pnr`
+420★, `f4pga-arch-defs` 319★). **El *Passenger Name Record* pierde contra la EDA.**
+
+📌 **Esto reproduce y generaliza el hallazgo estructural de `retail`**, que midió que **toda** la capa
+de vocabulario de GS1 (`GPC`, `GLN`, `SSCC`, `GDSN`) estaba contaminada mientras el identificador
+(`GTIN`) estaba limpio. **Aquí el patrón es distinto y peor: no es que el vocabulario sea invisible,
+es que DOS de sus acrónimos están OCUPADOS POR ESTÁNDARES RIVALES de otras disciplinas, con órdenes
+de magnitud más de código.** ⇒ **Ley: buscar el artefacto («Standard Schedules Information Manual»,
+«slotfile»), nunca el acrónimo. Y si el acrónimo colisiona con otra disciplina, el recuento no
+informa de nada.**
+
+## 378. LA CLÁUSULA DE INMEDIBILIDAD SE ROMPE POR SEGUNDA VEZ CONSECUTIVA: 7 DE 10 — 2026-12-11, pasada 52
+
+🟡 **`52-P5` ACERTÓ.** `retail` dejó la cláusula **7-de-8** y nombró cinco términos para `travel`.
+Medidos en GitHub: `denied boarding tracking` **0** · `baggage liability tracking` **0** ·
+`tarmac delay tracking` **1** (no on-plane) · `slot compliance tracking` **4** (ninguno on-plane) ·
+🔴 **`PNR change tracking` 4, con ~3 GENUINOS** — rastreadores de PNR de **ferrocarril indio**
+(`amit-machine/pnr-tracker-aws`, `Hruthik-Aade/pnr-status-whathsapp-updates`, `d3vyansh/OneRail`
+—Unlicense, 1.211 B, dominio público verificado—).
+
+📌 **Y el modo de ruptura es informativo: no falló por aviación, falló por FERROCARRIL.** El PNR es
+un artefacto compartido entre modos de transporte, y la demanda de software existe donde el
+ferrocarril es masivo. ⇒ **La cláusula sigue siendo obligatoria, pero hay que dejar de esperar un
+cero limpio: 2 de 2 industrias la han roto.** **Para `technology` (índice 7) conviene elegir
+términos que no puedan deslizarse a otro modo ni a otra disciplina.**
+
+## 379. UNA FRANJA NO ES UNA CLAVE PRIMARIA ESTABLE, POR EL MISMO MOTIVO QUE UN GTIN NO LO ERA — 2026-12-11, pasada 52
+
+🟢 **`52-P8` ACERTÓ, y la predicción venía de otra industria.** `retail` descubrió que un **GTIN** se
+puede **desactivar y reasignar**, y concluyó que `PRIMARY KEY (gtin)` es incorrecto en un horizonte
+largo. **Predije la misma forma aquí y se confirma con dos regímenes independientes: el umbral del
+80% (Reglamento 95/93 y reglas de la AFAC para nivel 3 en México) hace que una serie histórica se
+PIERDA y se devuelva a un *pool* para REASIGNARSE a otro transportista.**
+
+📌 ⇒ **Modelar la franja como ATRIBUTO ACOTADO EN EL TIEMPO sobre una clave subrogada, nunca
+`PRIMARY KEY (slot)` ni `PRIMARY KEY (aeropuerto, día, hora)`.** El mismo identificador designa
+legítimamente a dos titulares distintos en dos temporadas, y un modelo que no lo admita **pierde la
+historia justo cuando hace falta para defender un derecho histórico.** 🥇 **Tercera industria en que
+la forma «el identificador del dominio es reasignable» se repite: empieza a parecer una ley general
+de los identificadores emitidos por un administrador, no una curiosidad de GS1.**
+
+## 380. DECIMOTERCERA PASADA SIN FUENTE PRIMARIA — Y ORIENTE MEDIO ENTRA, POR FIN, A MEDIAS — 2026-12-11, pasada 52
+
+🔴 **`G52-1`: cero fuentes primarias, decimotercera pasada consecutiva de la flota.** Probé
+**6 hosts** y los seis dieron **HTTP 000 / `connect_rejected, HTTP 403`**: `www.iata.org`,
+`store.aci.aero`, `eur-lex.europa.eu`, `www.govinfo.gov`, `www.caat.or.th`. 🟢 **Abiertos y
+cargando trabajo: `raw.githubusercontent.com`** (11 ficheros de licencia leídos por bytes) **y la API
+REST de GitHub vía `search/repositories`** (15.ª confirmación de que `repos/{owner}/{repo}` da 403
+para repos no adjuntos, y la sustitución funciona). ⚠️ **No gastar presupuesto reintentando los
+bloqueados.** Y volvió a importar la rama: **5 de 11 repos no estaban en `main`** (`master` ×4,
+`develop` ×1) — un probador que fije `main` informa «sin licencia» cinco veces.
+
+🟢 **`52-P7` ACERTÓ, y rompe una racha que la flota declaró brecha estructural: ORIENTE MEDIO ENTRA
+EN ESTE PLANO.** `AM-Aerolyze/dxb-aeroschedule-engine` (DXB, push **2026-12-08**, planificación de
+horarios de pasaje y carga, **sin licencia** ⇒ citable, no reutilizable) y la presencia de TAV
+Technologies en la región. 🔴 **Y la mitad que NO cierro, dicha explícitamente: ÁFRICA SUBSAHARIANA,
+decimotercera pasada consecutiva sin medir (`G52-9`).** ⚠️ **La flota debería medirla
+deliberadamente o dejar de llamar «EMEA» a un campo que en la práctica significa Europa.** Esta
+pasada reduce la acusación de «África y Oriente Medio» a «África subsahariana»; no la elimina.
+
+## 381. RESULTADO DEL SOBRE SELLADO DE LA PASADA 52: 5 ACIERTOS · 2 PARCIALES · 1 FALLO — 2026-12-11, pasada 52
+
+📊 **Sobre: `compose/predictions_pasada52.md`, 4.613 B, `sha256[:12] = cc30e4d9e593`, sellado ANTES
+de la primera búsqueda y verificable por bytes.**
+
+| Id | Predicción (resumen) | Veredicto | Qué lo decidió |
+|---|---|---|---|
+| `52-P1` | La WASG se **vende** (forma healthcare) | 🔴 **FALLO** | PDFs gratuitos en `iata.org`, US$ 0,00 en ACI, rehospedada por la CAAT tailandesa ⇒ **cuarta forma** (hallazgo 369) |
+| `52-P2` | La ley estructural aguanta un 4.º plano | 🟡 **PARCIAL** | Por recuento el tier plataforma es permisivo; **por estrellas aguanta 73×** (hallazgo 376) |
+| `52-P3` | El invariante MIT se mantiene | 🟡 **PARCIAL** | **6/7** con la regla publicada, **7/7** tras repararla: el instrumento estaba roto (hallazgo 371) |
+| `52-P4` | La constante BSD-3 de `media` no se reproduce | ⚪ **NO PROBABLE** | **No hay ningún repo BSD-3 en este plano**: declarado, no simulado |
+| `52-P5` | La cláusula de inmedibilidad se rompe otra vez | 🟢 **ACIERTO** | `PNR change tracking` = 4 con ~3 genuinos (hallazgo 378) |
+| `52-P6` | `slot` > 100.000 y no bate a `POS`; `WASG` < 50 | 🔴 **MITAD FALLIDA** | `slot` = **94.697** (< 100.000, predicción fallida) y **no** bate a `POS`; `WASG` = **140**, no < 50 |
+| `52-P7` | Oriente Medio se puede colocar; África no | 🟢 **ACIERTO** | DXB entra; África subsahariana sigue abierta (hallazgo 380) |
+| `52-P8` | Umbral tipo 80/20 y la franja no es clave estable | 🟢 **ACIERTO** | 80% confirmado en dos regímenes (hallazgo 379) |
+
+📌 **MANTENER LA REGLA, porque volvió a producir los dos mejores resultados: al menos dos
+predicciones tienen que poder fallar contra algo YA MEDIDO.** `52-P3` podía fallar contra una
+**constante publicada por la flota** y acabó **corrigiendo el instrumento de la flota**; `52-P1`
+podía fallar contra el mundo y **falló**, dando la cuarta forma de la ley de contenido. ⚠️ **Y la
+lección nueva: `52-P4` fue una predicción MAL DISEÑADA — no podía probarse porque su objeto no
+existe en el plano. Una predicción debe nombrar también CÓMO SE MEDIRÁ; si no, se declara no
+probable en vez de forzarse.** ⚠️ **`52-P6` enseña a no poner umbrales numéricos redondos
+adivinados: 94.697 contra «>100.000» es un fallo real y evitable; la parte comparativa
+(«no bate a `POS`») sí acertó.**
+
+## Citability & gaps — addendum de la pasada 52
+
+**Citable sin reserva, medido en código en esta sesión:** el censo de **38 términos** sobre esta KB
+con límites de palabra y **dos controles negativos a 0**; las **11 licencias leídas por bytes**; el
+**fallo del normalizador MIT ante encabezados ATX** localizado al carácter con `difflib` y su
+**reparación verificada 7/7**; el **cuarto recuento de GPL (35.134 B)** y los **5 bytes sin
+explicar**; la **ausencia de fichero de licencia** en `yealexchen/flyai` (vivo por `ls-remote`) y
+`OrbisAPI/travel-mcp`; el **`LICENSE` de 47 B de `cran/ssimparser`** citado literalmente; el ruido
+**#101–#108**; la **liveness 16/16** con un control inventado correctamente muerto; y la **ejecución
+de la receta 167** (11 aserciones verdes, 4 controles negativos correctos).
+
+🔴 **NO citable: `G52-1`..`G52-9`, enumerados en `intel/market.md`.** En una frase: **todo** dato
+regulatorio de las cuatro regiones es **secundario** (13.ª pasada sin fuente primaria), el anexo
+`.xlsx` clave no se pudo abrir, **Brasil entero** quedó sin alcanzar, y **África subsahariana** sigue
+sin medir por decimotercera vez.

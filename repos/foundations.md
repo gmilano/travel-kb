@@ -4514,3 +4514,64 @@ es justo la que un cliente quiere propia. **El substrato está partido en la lí
 10/10 con sha. El control inventado `NEGCTL51/does-not-exist-xyzzy` falló correctamente con
 **rc=128**. ⚠️ **`subsurface-divelog/subsurface` y `subsurface/subsurface` devuelven el MISMO sha de
 HEAD `a156ece900edc21e` ⇒ ALIAS, no dos repos** (`T51-5`); el índice sólo conoce el canónico.
+
+## Substrato del plano de la franja horaria aeroportuaria (52.ª pasada, 2026-12-11)
+
+🔴 **El hallazgo estructural del plano: NO EXISTE NINGÚN COORDINADOR DE FRANJAS DE CÓDIGO ABIERTO.**
+`slotfile IATA` devuelve **0** repos en GitHub; `airport slot allocation optimization` devuelve **2**,
+ambos de 0★ y **sin licencia**. La coordinación real corre sobre producto propietario
+(NetLine/Slot de Lufthansa Systems, TAV Technologies) y sobre investigación académica con código
+atado a un *paper*. **Lo que sí existe, y es permisivo y utilizable, es la capa de FORMATO: los
+lectores de SSIM.** Ésa es la puerta de entrada de Globant a este plano.
+
+| Repo | Licencia (leída por bytes) | ★ | Rama | Último push | Papel en el plano |
+|---|---|---|---|---|---|
+| https://github.com/skhrvg/iata-ssim | MIT — 1.063 B crudos, cuerpo **1.020 B / `fe2a9817987f`** | 3 | `master` | 2026-05-14 | Lector de SSIM (Standard Schedules Information Manual). Invariante MIT exacto. |
+| https://github.com/ezzaze/ssim-parser | MIT — 1.084 B crudos, cuerpo **1.020 B / `fe2a9817987f`** | 3 | `main` | 2026-04-04 | Lector de SSIM en PHP. ⚠️ Su línea de atribución **no lleva año** (ver abajo). |
+| https://github.com/Avionworx/Gna.Iata | MIT — 1.066 B crudos, cuerpo **1.020 B / `fe2a9817987f`** | 6 | `master` | 2026-11-30 | Librería .NET de formatos IATA. El más mantenido de la capa de formato. |
+| https://github.com/sthonnard/ssimparser | MIT — 1.077 B crudos, cuerpo **1.020 B / `fe2a9817987f`** (tras reparar el normalizador) | 13 | `main` | 2026-02-01 | Lector de SSIM en R. El más estrellado de la capa. |
+| https://github.com/wcagreen/rusty-ssim | MIT — 1.065 B crudos, cuerpo **1.020 B / `fe2a9817987f`** | 3 | `main` | 2026-10-28 | Lector de SSIM en Rust. El más nuevo; útil si hace falta rendimiento. |
+| https://github.com/ramonvanschaik/ssim | **GPL-3.0** — 35.134 B crudos | 0 | `master` | 2017-05-23 | El lector de *slotfiles* original (2017). 🔴 **Copyleft y muerto**: cita obligada, dependencia prohibida. |
+| https://github.com/xoolive/traffic | MIT — cuerpo **1.020 B / `fe2a9817987f`** | 529 | `master` | 2026-11-28 | Datos reales de tráfico aéreo: el contraste entre franja asignada y vuelo operado. |
+| https://github.com/openskynetwork/opensky-api | **GPL-3.0** | 476 | `master` | 2026-11-28 | API de OpenSky. Fuente de operación real; copyleft ⇒ consumir por servicio, no vendorizar. |
+| https://github.com/talifire/OpenSky2025_Airport_Slot_Adherence | **sin fichero de licencia** (8 rutas probadas) | 2 | `main` | 2025-11-17 | Datos y scripts R de **adherencia a franjas**: el único trabajo empírico del plano. Citable, no reutilizable. |
+| https://github.com/cran/ssimparser | `NOASSERTION` — LICENSE de **47 B** | 0 | `master` | 2026-02-01 | Espejo CRAN. Ver el hallazgo del «permiso partido en dos ficheros». |
+
+### Tres defectos de licencia medidos en este plano, cada uno de una clase distinta
+
+1. 🥇 **El normalizador MIT de la flota es CIEGO AL MARKDOWN — y el repo estaba bien, el
+   INSTRUMENTO estaba roto.** `sthonnard/ssimparser` daba cuerpo **1.034 B / `064d87473d0f`**
+   contra la constante de la flota (1.020 B / `fe2a9817987f`). El `difflib` localiza la diferencia
+   exacta: una **inserción de 14 caracteres al principio**, `'# MIT License '`. La regla publicada
+   quita la línea de título sólo si coincide **exactamente** con `MIT License`, y aquí el título es
+   un **encabezado ATX de Markdown** (`# MIT License`), que no coincide. **Reparación: quitar
+   `^#+\s*` antes de comparar el título.** Con la reparación el censo pasa de **6/7 a 7/7**.
+   📌 **Es el inverso exacto de `T36-3` de `retail`, donde el instrumento acertó y el repo falló.
+   Aquí el instrumento falló y los siete repos estaban bien. Un invariante que marca un fichero
+   puede estar informando de SÍ MISMO: antes de acusar al repo, dife­rencia contra el canónico.**
+2. ⚠️ **`ezzaze/ssim-parser`: cuerpo MIT canónico byte a byte, y atribución `Copyright (c) ezzaze
+   <me@ezzaze.com>` — SIN AÑO.** Reproduce en un plano nuevo la clase `T36-4` de `retail` (el digest
+   del cuerpo es ciego a la atribución **por construcción**, porque se calcula borrando esa línea) y
+   añade una **subclase nueva**: `retail` encontró una plantilla sin rellenar (`[year] [fullname]`);
+   esto es un nombre real **sin año**. La regla de dos comprobaciones aguanta: *hash del cuerpo* +
+   *aserción separada de que la atribución tiene año y nombre*.
+3. 🥇 **`cran/ssimparser`: el permiso está PARTIDO EN DOS FICHEROS Y NINGUNO BASTA SOLO.** Su
+   `LICENSE` son **47 bytes** y es, literalmente,
+   `YEAR: 2026\nCOPYRIGHT HOLDER: Sebastien Thonnard`: **atribución perfecta y CERO concesión.** La
+   concesión vive en `DESCRIPTION` (`License: MIT + file LICENSE`). 📌 **Es el INVERSO del defecto 2:
+   allí había concesión sin atribución; aquí atribución sin concesión. Y explica el `NOASSERTION`
+   sin necesidad de suponer descuido: es la plantilla de CRAN funcionando como está diseñada.**
+   ⇒ **Para paquetes de R, leer SIEMPRE los dos ficheros; un probador que sólo mire `LICENSE`
+   informará «sin licencia» de un paquete MIT perfectamente válido.**
+
+### 🔬 La «clase cerrada» de GPL de `retail` NO está cerrada — y lo digo con el número
+
+`ramonvanschaik/ssim` da **35.134 B**, un **cuarto recuento distinto** frente a los de la flota
+(`retail` 35.147 y 35.149, `media` 35.149, `healthcare` 35.129). Medido en este fichero:
+**4 × `http://` y 0 × `https://`** (⇒ es una **edición de esquema antiguo**), con `gnu.org/philosophy`
+×1 y `gnu.org/licenses` ×2. La explicación publicada por `retail` (`http`→`https` = +4 B; cambio de
+ruta de referencia cruzada = −2 B) **no genera 35.134 a partir de 35.129**: sobran **5 bytes sin
+explicar**. ⇒ 🔴 **`T36-6` declaró la clase cerrada demasiado pronto: existe al menos una quinta
+variable.** Lo dejo como `G52-7`, no lo resuelvo: cerrarlo exige los bytes del fichero de
+`healthcare`, que es justo lo que `G36-6` dejó abierto. **La ley que sí se sostiene es la otra:
+un recuento de bytes de GPL NO es una identidad.**

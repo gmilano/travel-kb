@@ -4604,3 +4604,38 @@ limpio), nunca la persona. Misma lección que `media` con `OPIF`/`LUC` y que `re
 pero por **primera vez en la flota con una colisión de PERSONA en lugar de ACRÓNIMO** — y con la
 agravante de que los tres homónimos son autoridades reales en su campo, así que **ninguna heurística
 de «parece serio» los separa.**
+
+## El plano de la FRANJA HORARIA AEROPORTUARIA — el censo de agentes, y el repo que *dice* MIT sin tener licencia (2026-12-11, quincuagesimosegunda pasada)
+
+Plano elegido **midiendo esta KB en código**, no por intuición: el plano heredado de la pasada 50
+(intercambio de distribución) está descargado (`IATA` 270 menciones, `NDC` 96, `OpenTravel` 73,
+`SSIM` 74, `GDS` 45), mientras el plano del *slot* estaba **nombrado pero nunca trabajado** —
+`WASG` 4, `95/93` 4, `Nivel 3` 12, pero la mecánica operativa **a cero**: `slot coordinat*` 0,
+`capacity declaration` 0, `declaración de capacidad` 0, `historical precedence` 0,
+`use it or lose it` 0, `slot pool` 0, `remedy slot` 0, `banco de franjas` 0, `slot sitting` 0.
+Dos controles negativos a 0 antes de registrar cualquier número.
+
+### Agentes y herramientas verificados — licencia leída por BYTES, no por la API
+
+| Agente / herramienta | Repo | Licencia (medida) | ★ | Rama | Último push | Qué hace y por qué sirve aquí |
+|---|---|---|---|---|---|---|
+| ai-travel-agent | https://github.com/nirbar1985/ai-travel-agent | MIT (invariante 1.020 B) | 812 | `main` | 2025-08-21 | Agente de viaje sobre LangGraph. El esqueleto de orquestación más estrellado y permisivo del plano; se le puede colgar el *gate* de franjas como herramienta. |
+| azure-ai-travel-agents | https://github.com/Azure-Samples/azure-ai-travel-agents | MIT | 485 | `main` | 2026-12-11 | Muestra multiagente de nivel empresa (desplegada en ACA). Útil como patrón de despliegue, **no** como producto. |
+| mcp-server-airbnb | https://github.com/openbnb-org/mcp-server-airbnb | MIT | 574 | `main` | 2026-12-08 | Servidor MCP de búsqueda de alojamiento; el ejemplo más limpio de «MCP de viaje que sólo busca». |
+| travel-hacking-toolkit | https://github.com/borski/travel-hacking-toolkit | MIT | 1.105 | `main` | 2026-12-08 | El repo más estrellado del censo de agentes de viaje. Búsqueda con efectivo/puntos; permisivo y vivo. |
+| TRAVEL-PLANNER-MCP-Server | https://github.com/GongRzhe/TRAVEL-PLANNER-MCP-Server | MIT | 97 | `main` | 2025-03-12 | Planificador por MCP. Permisivo, pero **sin push desde marzo de 2025**: sirve de referencia, no de dependencia. |
+| travel-booking-agents | https://github.com/jongalloway/travel-booking-agents | MIT (invariante 1.020 B) | 3 | `main` | 2025-10-22 | Flujo de agente para reserva **y aprobación**. Interesa por el paso de aprobación, que es lo que falta en casi todo lo demás. |
+| xoolive/traffic | https://github.com/xoolive/traffic | MIT (invariante 1.020 B) | 529 | `master` | 2026-11-28 | Caja de herramientas de datos de tráfico aéreo. Es lo que permite **comprobar** contra la realidad lo que una franja prometía. |
+
+### ⛔ Lo que NO escribo como agente, y por qué — la fila que la barra de calidad existe para impedir
+
+- 🔴 **`yealexchen/flyai` — un buscador secundario afirmó «FlyAI is fully open source under the MIT
+  license». Lo verifiqué: el repo está VIVO (`git ls-remote` OK) y NO TIENE FICHERO DE LICENCIA
+  en 5 nombres × 2 ramas (`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`, `licence`;
+  `main` y `master`).** Sin concesión no hay permiso: por defecto es *all rights reserved*.
+  **No es utilizable por Globant y no entra en la tabla como MIT.**
+- 🔴 **`OrbisAPI/travel-mcp` (3★, «500+ travel APIs for AI agents»): igual, sin fichero de licencia.**
+- ⚠️ **`MikkoParkkola/trvl` (102★, `NOASSERTION`, push 2026-12-11): es el agente de viaje MCP más
+  activo del censo y la pasada 51 ya midió que es PolyForm Noncommercial — PROHÍBE el uso en
+  consultoría.** Es exactamente el repo que un listado «top travel MCP» recomendaría y que Globant
+  **no puede** facturar. Sigue siendo el mejor sitio donde leer cómo se modela el dominio.
