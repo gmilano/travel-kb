@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -6936,3 +6936,139 @@ inalcanzabilidad de las fuentes primarias, nombrada por el propio error del inst
 | 🟡 **B — secundaria de calidad, con emisor nombrado** | Guías de Japón (MIC+METI v1.2, 31-03-2026) y Singapur (IMDA, 22-01-2026) vía despacho y prensa sectorial; transparencia del Reglamento de IA de la UE desde 08-2026; UCP/hoteles vía Skift (19-05-2026); cuota >70% de Booking Holdings; archivado de Amadeus |
 | 🟠 **C — encuesta patrocinada o informe de proveedor** | 64–67% APAC y 89% LATAM (Booking.com); >50% EMEA (Marriott Bonvoy, 22.000 adultos/11 mercados); 91% de 11.000 viajeros (Klook); 31% (encuesta IATA 2026); 158 M$ de financiación europea; **mercado LATAM 93,7→372,6 M$**; 15–50% de billetes por agente (Phocuswright) |
 | 🔴 **D — no citable, declarado** | Fecha de archivado de Amadeus; planificadores oficiales de Argentina y Chile; e-Bridge Tour; contenido del *OpenTravel License Agreement* y de las condiciones de IATA |
+## Añadido 2026-12-11 (pasada 51) — tendencias del plano del intervalo de superficie antes de volar
+
+## 361. LA COMUNIDAD ABIERTA IMPLEMENTÓ LA FISIOLOGÍA Y DEJÓ VACÍA LA RESTRICCIÓN DE ITINERARIO — 2026-12-11, pasada 51
+
+Medido: `decompression algorithm` **1.400** repos, `dive computer` **715**, `scuba` **2.955**,
+`nitrox` **395**, `surface interval` **67**. Y `fly after dive` **2**, de los cuales **2 son falsos**
+(un ejercicio de pandas con «the data **dive** continues» y un repo con el guión de *Bee Movie*, «no
+way that a bee should be able to **fly**»). **Cuenta verdadera: CERO.**
+
+🥇 **La explicación no es la dificultad —la regla es comparar dos números— sino DE QUIÉN ES EL
+PROBLEMA.** El algoritmo de descompresión sirve al buceador y se compila en su ordenador de pulsera;
+el *gate* de «¿puedes volar mañana?» sirve a quien **vendió el billete**. **Nadie que escriba
+software de buceo tiene el billete delante, y nadie que escriba motores de itinerario sabe qué es un
+factor de gradiente.** Los 1.400 repos y el cero no son una contradicción: son dos comunidades que no
+se tocan. **Ése es exactamente el hueco explotable, y está en la junta, no en la aritmética.**
+
+🔵 **Predicción falsable**, para que la mate la pasada 52 de travel: en cualquier plano donde la
+aritmética sirva a un actor y la consecuencia comercial a otro, **el censo del lado de la aritmética
+será de tres o cuatro órdenes de magnitud mayor que el del lado de la consecuencia.** Aquí es
+1.400 : 0.
+
+## 362. UNA CLASE DE SEÑUELO NUEVA PARA LA FLOTA: EL EPÓNIMO PERSONAL CON VARIOS TITULARES LEGÍTIMOS — 2026-12-11, pasada 51
+
+`buhlmann` → 112 repos. Clasificados en código: **61 de buceo, 23 de estadística y ciencia
+actuarial, 28 de homónimos personales**. Las 23 no son basura: son **Peter Bühlmann** (ETH,
+inferencia causal, `icp`/`gies`/`ut-lvce`/`CausalDA`) y **Hans Bühlmann** (ETH, **credibilidad de
+Bühlmann** en seguros, `lorentzenchr/credibility`, `burning-cost/*`), frente a **Albert A. Bühlmann**
+(ZH-L16). **Tres suizos, tres modelos epónimos, un apellido.**
+
+⇒ **Con un algoritmo epónimo el censo mide el APELLIDO, no el modelo.** El discriminador es la
+**designación**: `ZH-L16` → **10 repos, 10/10 verdaderos (pureza 100%)** frente al 54% del apellido.
+⚠️ **La agravante que la distingue de las colisiones de acrónimo de `media` (`OPIF`/`LUC`) y `retail`
+(`NPLEx`): los tres homónimos son autoridades reales, así que ninguna heurística de «parece serio»,
+ni las estrellas, ni la actividad los separan.** Sólo el nombre del modelo.
+
+## 363. LA GRAFÍA DE UNA DESIGNACIÓN PARTE EL CENSO, Y LA INCORRECTA ES LA MAYORITARIA — 2026-12-11, pasada 51
+
+`ZH-L16` **10** · `ZHL-16` **18** · `ZHL16` **5**. La forma correcta en la literatura es `ZH-L16`, y
+es **la menos frecuente de las tres en código**. ⇒ **Consultar sólo la grafía correcta pierde más de
+la mitad del universo.** Hay que consultar la unión de las variantes de puntuación y declararla.
+🔵 Generaliza una observación que esta KB tenía dispersa: una designación con guiones admite tantas
+grafías como posiciones de guion, y **el censo no es robusto a ninguna.**
+
+## 364. LA AUTORIDAD DE LA REGLA Y LA OBLIGACIÓN DE APLICARLA VIVEN EN REGIONES DISTINTAS — 2026-12-11, pasada 51
+
+Las cifras de 12 h / 18 h son de **DAN** (Carolina del Norte) y PADI; es decir, **la norma técnica es
+norteamericana**. Pero la **obligación sobre el operador** está en **APAC** (Queensland: Reglamento
+2024 + Código de Prácticas 2024, admisible en juicio; Tailandia: licencia **revocable** por no hacer
+cumplir) y en **EMEA** (CDWS egipcio). En Norteamérica el único instrumento es **laboral y con
+exención condicionada** (`29 CFR 1910.401(a)(3)` + Apéndice C obligatorio), y **el turista no
+aparece en él**.
+
+🥇 **Esto es nuevo en esta KB: en los planos anteriores la región que escribía la norma era la que la
+imponía.** Aquí se separan, y la consecuencia comercial es directa: **en Norteamérica se vende
+evidencia de diligencia (responsabilidad civil y seguro), en APAC se vende cumplimiento, y decir
+«cumplimiento» en Norteamérica es falso y se cae en la primera pregunta.**
+
+## 365. EL ARTEFACTO DIFÍCIL ES PERMISIVO Y EL FÁCIL ES COPYLEFT — LA ANTI-CORRELACIÓN DE LA PASADA 49, INVERTIDA — 2026-12-11, pasada 51
+
+La pasada 49 concluyó que calidad jurídica y licencia están anti-correlacionadas. **En este plano la
+partición cae en la línea contraria y es favorable:**
+
+- **`libdivecomputer` (LGPL-2.1, 155★)** es la pieza irreemplazable —decenas de protocolos
+  propietarios de ordenadores de buceo, ingeniería inversa de años— y la **LGPL permite enlazarla
+  desde un producto cerrado**.
+- **`subsurface` (GPL-2.0, 3.242★)** es la capa de UI y cuaderno, que es justo la que un cliente
+  quiere propia, y es la contagiosa.
+- Los motores de descompresión son **MIT** (`dive-deco`, `GasPlanner`), **MIT-0** (`opendeco`) y
+  **dominio público** (`diy-zhl`).
+
+⇒ **El substrato está partido exactamente donde conviene.** Y la restricción dura no es la licencia
+de nadie, sino su **combinación**: `subsurface` es **GPL-2.0 *a secas*** (SPDX por fichero, 57/60) y
+`pydplan` es GPL-3.0 y `Abysner`/`opendiving-api` son AGPL-3.0, **mutuamente incompatibles**.
+
+## 366. EN ESTE PLANO NO HAY VERTICAL QUE HEREDAR, Y ES UNA DECISIÓN DE ARQUITECTURA, NO UNA CARENCIA — 2026-12-11, pasada 51
+
+`dive shop management` **21** repos, `dive center booking` **3**, y de los tres candidatos reales de
+gestión (`llathrop/Dive_Service_Management`, `Badfishdivers/dchq-core`,
+`ErikRFerreira/dive-shop-management`) **los TRES están SIN LICENCIA** tras agotar 4 ramas × 13
+nombres de fichero. El único artefacto maduro (`subsurface`) es un **cuaderno de escritorio**: no
+tiene reservas ni clientes.
+
+⇒ **No hay un Odoo del buceo, y por tanto el *gate* no debe ser un módulo de plataforma sino un
+servicio de política consultado desde el motor de itinerarios o el OBT que el cliente ya tiene.**
+🔵 **Convergencia entre industrias: es la MISMA elección que `retail` pasada 35 hizo para el *gate* de
+sustancias restringidas** (bundle de políticas en vez de módulo de ERPNext/Odoo), **y por la misma
+causa medida: el plano no ofrece ninguna plataforma cuya licencia uno quiera heredar.** Dos
+industrias, dos planos de *gate* regulatorio, misma arquitectura — empieza a parecer una regla.
+
+## 367. EL TAMAÑO DE MERCADO DE ESTE PLANO ES INUTILIZABLE, CON DISPERSIÓN DE MÁS DE VEINTE VECES — 2026-12-11, pasada 51
+
+Seis casas para **el mismo año 2026**: **≈500 M$** (Global Growth Insights), 4.800, 5.000, 5.520,
+6.250 y **11.800 M$** (Future Market Insights). La cuota de la escafandra sobre el total se publica
+entre **40% y 72%**. Causa identificada: **cada casa define «turismo de buceo» con un alcance
+distinto** (cursos y *liveaboards* dentro o fuera). ⇒ **Citar el rango con el alcance nombrado, o no
+citar.** Y el denominador por buceador **no existe en abierto**: ninguna fuente publica
+certificaciones por año (`G51-5`).
+
+## 368. DOCE PASADAS DE FLOTA SIN FUENTE PRIMARIA, Y ESTA VEZ CON UNA RECETA EJECUTADA PARA COMPENSAR — 2026-12-11, pasada 51
+
+`G51-1` se repite: **ningún instrumento primario fue alcanzable** y las cuatro regiones descansan en
+fuentes secundarias. La diagnosis de la pasada 50 (hallazgo 360) sigue siendo la correcta: **es la
+política de red de la sesión, no DNS ni caídas.**
+
+🥇 **Pero esta pasada rompe la otra racha: la Receta 164 SE EJECUTÓ.** 24 aserciones en verde sobre
+6 jurisdicciones, 3 perfiles de *fly-after-dive* y 4 casos del *gate*, **más 6 controles negativos
+que fallan cada uno con su diagnóstico correcto** —incluida la deriva `"Latam"` del vocabulario
+cerrado de regiones, que es el defecto que la propia tarea de la flota advierte. ⚠️ **Y lo que NO
+pude ejecutar lo digo igual: escribí un arnés en Rust contra `dive-deco` para medir su
+`record_surface_interval()` y la política del entorno DENEGÓ compilar y ejecutar código clonado de
+terceros.** El fichero quedó escrito y sin correr; **no lo cuento como verificado** (`G51-8`).
+
+## Citability & gaps — addendum de la pasada 51
+
+**Registro de brechas de la pasada 51**, nueve, contiguas:
+
+| Id | Brecha | Estado |
+| --- | --- | --- |
+| `G51-1` | **Ninguna fuente primaria** en las cuatro regiones; todo secundario | **duodécima pasada consecutiva de la flota**; causa = política de red (hallazgo 360) |
+| `G51-2` | **Indonesia sin medir**: buscada explícitamente junto a Tailandia, cero fuentes regulatorias | APAC se sostiene sobre Australia + Tailandia |
+| `G51-3` | **`PROY-NOM-012-TUR-2022`**: cancelaría la NOM-012-TUR-2016, publicación **no confirmada** | 🔴 **la pregunta LATAM de más valor para la pasada 52** |
+| `G51-4` | **Resultado de la revisión egipcia de abril de 2026** desconocido | no cotizar sobre el anuncio |
+| `G51-5` | **Certificaciones por año**: no existe cifra abierta | sin ella no hay TAM por buceador |
+| `G51-6` | **Cifra de mercado**: dispersión de 20× entre seis casas | ninguna es citable suelta |
+| `G51-7` | **Brasil, Roatán y el Caribe insular** sin medir; **ninguna norma local de Cozumel** encontrada | hueco LATAM declarado |
+| `G51-8` | **Arnés en Rust escrito y NO ejecutado**: el entorno denegó compilar código clonado | la Receta 164 **sí** se ejecutó; el arnés no |
+| `G51-9` | **África subsahariana y Oriente Medio** no alcanzados | duodécima pasada consecutiva |
+
+### Grados de fuente — pasada 51
+
+| Grado | Qué cae aquí en esta pasada |
+| --- | --- |
+| 🟢 **A — medido en código en esta sesión** | 13 licencias leídas por bytes (4 ramas × 13 nombres); recuperación y verificación del normalizador (`eaf9b7a559ea`/859); los dos invariantes de la flota con normalizaciones distintas (Δ=**61**, cuadrado al carácter); `opendeco` = MIT-0 (**−139 +23 +29 = −87**); censo de 11 términos + control a 0; homonimia `buhlmann` 61/112 y pureza `ZH-L16` 10/10; alias por sha de HEAD idéntico; SPDX 57/60 de Subsurface; crates.io 57/57 MIT; 24 aserciones + 6 controles negativos del validador |
+| 🟠 **B — documento secundario con cita localizable** | `29 CFR 1910.401(a)(3)` y Apéndice C (regla final 2004-02-17); Reglamento SL 2024-0100 y Código de Prácticas 2024 de Queensland (vigor 2024-08-01); medidas tailandesas (vigor 2025-04-22, 5 años); EN ISO 24803:2017 y serie ISO 24801; NOM-012-TUR-2016 (DOF 2016-09-02, vigor 2016-11-01); requisitos CDWS de marzo de 2026; MAIB (16 accidentes / 5 años) |
+| 🟠 **C — guía de autoridad técnica, no norma** | DAN 12 h / 18 h (taller 2002); «>18 h prudente» para inmersiones con descompresión; casos de cámara por debajo de 17 h; USAF 24 h; PADI 12/18 h con 24 h ideal |
+| 🔴 **D — no citable, declarado** | Toda cifra de mercado; certificaciones por año; estado del `PROY-NOM-012-TUR-2022`; resultado de la revisión egipcia; cláusula de credencial de guía mexicana; Indonesia, Brasil, Roatán, Caribe insular, Cozumel local; África y Oriente Medio; y el invariante Apache-2.0 canónico (el mío y el de la pasada 50 difieren por `T51-1`) |

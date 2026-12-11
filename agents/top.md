@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -4524,3 +4524,83 @@ PROGRAMACIÓN.** `ETA` es la tasa de aprendizaje η de todo optimizador de ML; `
 palabra inglesa corriente, y los tres son peores que `POS`.** 🔵 **Corolario operativo: la prueba de
 «¿es también una palabra inglesa?» NO predice la contaminación. La que sí la predice es «¿es también
 un identificador frecuente en código?», y ésa hay que medirla, no razonarla.**
+## El plano del INTERVALO DE SUPERFICIE ANTES DE VOLAR — la aritmética que une una actividad con un billete, y que nadie implementó (2026-12-11, quincuagesimoprimera pasada)
+
+**Por qué es un plano de viaje y no de buceo.** Todo lo demás en este plano es fisiología; una sola
+regla es *itinerario*: tras bucear hay que esperar antes de subir a un avión. Es la única regla del
+catálogo de esta KB que **acopla una actividad reservada con un billete reservado**, y por tanto la
+única que un motor de itinerarios puede violar sin que nadie se dé cuenta hasta el embarque. Un
+planificador que pone una inmersión la mañana del vuelo no comete un error de UX: comete un error
+clínico.
+
+### La aritmética, con su autoridad y su hueco declarado
+
+| Perfil | Intervalo mínimo | Autoridad | `source_quality` |
+| --- | --- | --- | --- |
+| Una sola inmersión sin descompresión | **12 h** | DAN, taller de 2002 | `secondary` |
+| Varias inmersiones al día, o varios días | **18 h** | DAN, taller de 2002 | `secondary` |
+| Inmersión **con paradas de descompresión** | 🔴 **NO EXISTE CIFRA** — «sustancialmente más de 18 h parece prudente» | revisión StatPearls | `secondary` |
+
+🔵 **Tres matices que cambian el diseño del producto.** (1) Las cifras son **mínimos que no garantizan
+la ausencia de enfermedad descompresiva**, así que el campo correcto es un *gate* con motivo, no un
+booleano silencioso. (2) Los datos de cámara registran **casos con intervalos inferiores a 17 h** en
+inmersiones repetitivas sin paradas, es decir el propio 18 h está cerca del borde medido. (3) Las
+autoridades **no coinciden**: la USAF recomienda 24 h y PADI publica 12/18 h como mínimos con 24 h
+como ideal. ⇒ **El parámetro es por autoridad, no universal; modélalo como tabla versionada.**
+
+### El censo, y el resultado que es el titular de la pasada
+
+| Consulta | Repos | Verdaderos | Lectura |
+| --- | --- | --- | --- |
+| `fly after dive` | **2** | 🔴 **0 de 2** | Un ejercicio de pandas («the data dive continues») y un repo con el guión de *Bee Movie* («no way that a bee should be able to fly»). **La regla que acopla buceo y vuelo no tiene NINGUNA implementación abierta.** |
+| `ZH-L16` | 10 | ✅ **10 de 10** | La designación del modelo es un discriminador perfecto |
+| `ZHL-16` | 18 | — | La grafía **incorrecta** es la más frecuente en código |
+| `ZHL16` | 5 | — | Tercera grafía; el censo se parte en tres |
+| `buhlmann` | 112 | ⚠️ **61 de 112 (54%)** | Colisión de apellido, ver abajo |
+| `decompression algorithm` | 1.400 | — | La fisiología sí tiene comunidad |
+| `dive computer` | 715 | — | La descarga del ordenador también |
+| `surface interval` | 67 | — | El primitivo existe… |
+| `decompression sickness` | 5 | — | …pero la patología casi no se nombra |
+| `NEGCTL51zzz-nonexistent-topic-xyzzy` | **0** | ✅ control | El instrumento tenía información |
+
+🥇🥇 **EL HALLAZGO: LA COMUNIDAD IMPLEMENTÓ LA FISIOLOGÍA Y NO IMPLEMENTÓ LA RESTRICCIÓN DE
+ITINERARIO.** 1.400 repos calculan descompresión y **cero** responden «¿puede esta persona volar
+mañana a las 07:00?». La causa no es dificultad —la regla es una comparación de dos números— sino
+**de quién es el problema**: el algoritmo sirve al buceador, y el *gate* sirve a quien vende el
+billete. **Nadie que escriba software de buceo tiene el billete delante.** Ahí está exactamente el
+hueco de Globant: no en la aritmética, en la junta.
+
+### Los artefactos reales del plano, con licencia leída por bytes
+
+Normalización publicada y reproducible (ver `repos/trending.md`, `T51-1`): quitar la línea de título,
+quitar la primera línea de atribución, eliminar **todo** el espacio en blanco, `sha256[:12]`.
+
+| Agente / biblioteca | Licencia **medida** | ★ | Último push | Qué aporta al plano |
+| --- | --- | --- | --- | --- |
+| [`jirkapok/GasPlanner`](https://github.com/jirkapok/GasPlanner) | ✅ **MIT** · 1.065 B · 859 ch · `eaf9b7a559ea` — **MATCH invariante v14** | 61 | 2026-12-07 | Planificador de gases y descompresión en TypeScript. **El más activo del plano y con la licencia más limpia.** |
+| [`KG32/dive-deco`](https://github.com/KG32/dive-deco) | ✅ **MIT** · 1.072 B · 859 ch · `eaf9b7a559ea` — **MATCH** · y **MIT en 57 de 57 versiones publicadas** en crates.io (0.1.0→6.1.2) | 24 | 2026-08-20 | Biblioteca Rust ZH-L16C. Expone **`record_surface_interval(time)`** — el primitivo exacto del *gate*, sin el *gate*. `no-std` opcional. |
+| [`NeoTech-Software/Abysner`](https://github.com/NeoTech-Software/Abysner) | 🟠 **AGPL-3.0** · 34.523 B · 28.095 ch · `d9495c1d38a2` | 43 | 2026-10-29 | Planificador móvil Kotlin Multiplatform (Android + iOS). **AGPL: contagia si se expone por red.** |
+| [`eianlei/pydplan`](https://github.com/eianlei/pydplan) | 🟠 **GPL-3.0** · 35.147 B · 28.578 ch · `1af0854c0f26` | 33 | 2025-10-10 | Planificador Python/PyQt5 con ZH-L16. **GPL-3.0, NO AGPL** — ver `T51-2`. |
+| [`dmaziuk/diy-zhl`](https://github.com/dmaziuk/diy-zhl) | ✅ **Unlicense** · 1.210 B · 949 ch · `baaa47264b81` | 17 | 2026-01-11 | ZH-L16 en Python puro, dominio público. **La referencia más barata para portar.** |
+| [`tsegers/opendeco`](https://github.com/tsegers/opendeco) | ✅ **MIT-0** (*MIT No Attribution*) · 939 B · 772 ch · `744958847158` — la API de GitHub la etiqueta `NOASSERTION` | 8 | 2023-01-07 | ZH-L16 con factores de gradiente en C. **La licencia MÁS permisiva del plano: ni obliga a atribuir.** Ver `T51-3`. |
+| [`Jens-Horstmann/Buhlmann-ZHL-16`](https://github.com/Jens-Horstmann/Buhlmann-ZHL-16) | 🔴 **SIN LICENCIA** (4 ramas × 13 nombres de fichero, nada) | 19 | 2016-11-13 | Implementación citada a menudo. **Sin concesión: no se puede usar.** |
+| [`oliverjohnstone/npm-buhlmann-ZH-L16`](https://github.com/oliverjohnstone/npm-buhlmann-ZH-L16) | 🔴 **SIN LICENCIA** (4 × 13) | 5 | 2015-03-15 | Módulo node de 2015. Mismo problema, y además abandonado. |
+
+### 🔴🔴 Colisión de apellido — una clase NUEVA para esta KB: TRES epónimos legítimos
+
+`buhlmann` devuelve 112 repos y **sólo 61 son de buceo**. Los otros no son ruido tonto: son **otros
+dos Bühlmann suizos igual de epónimos**.
+
+| Bühlmann | Campo | Modelo epónimo | Qué aparece en el censo |
+| --- | --- | --- | --- |
+| **Albert A.** | fisiología hiperbárica | **ZH-L16** | `GasPlanner`, `dive-deco`, `pydplan`, `opendeco`… |
+| **Peter** | estadística (ETH) | inferencia causal / alta dimensión | `juangamella/icp`, `gies`, `ut-lvce`, `CausalDA` |
+| **Hans** | ciencia actuarial (ETH) | **credibilidad de Bühlmann** | `lorentzenchr/credibility`, `burning-cost/*`, `credibilidade-mortalidade-efpc` |
+
+**Medido: 61 buceo / 23 estadística-actuarial / 28 otros** (homónimos personales: archivos
+familiares, webs personales, una empresa de productos de acero). ⇒ **Con un algoritmo epónimo, el
+censo mide el APELLIDO, no el modelo.** El discriminador es la **designación** (`ZH-L16`, 10/10
+limpio), nunca la persona. Misma lección que `media` con `OPIF`/`LUC` y que `retail` con `NPLEx`,
+pero por **primera vez en la flota con una colisión de PERSONA en lugar de ACRÓNIMO** — y con la
+agravante de que los tres homónimos son autoridades reales en su campo, así que **ninguna heurística
+de «parece serio» los separa.**

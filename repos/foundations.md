@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -4478,3 +4478,39 @@ hallazgo 353.**
 creció 20 → 30 bytes de rango y el valor normalizado no se movió ni un carácter.** 🔵 **Los dos
 valores AGPL coincidentes en 34.523 B crudos sobre propietarios sin relación (un validador NDC en
 Kotlin y un channel manager en Python) son el mejor control positivo de la pasada.**
+## Substrato del plano del intervalo de superficie antes de volar (51.ª pasada, 2026-12-11)
+
+**La forma del substrato, y es la inversa de la habitual en esta KB.** En casi todos los planos
+anteriores lo maduro venía con licencia incómoda y lo permisivo era pequeño e inmaduro. Aquí la
+anti-correlación de la pasada 49 **se parte en dos capas con consecuencias opuestas**, y esa
+partición es el hallazgo comercial del substrato.
+
+| Repo | Licencia **medida por bytes** | ★ | Último push | Capa | Lectura para Globant |
+| --- | --- | --- | --- | --- | --- |
+| [`subsurface/subsurface`](https://github.com/subsurface/subsurface) | 🟠 **GPL-2.0** · `LICENSE` 18.092 B · 14.572 ch · `84fe79f0967d` · y **`SPDX-License-Identifier: GPL-2.0` en 57 de 60** ficheros fuente muestreados | **3.242** | 2026-12-09 | aplicación / UI | **El artefacto grande del plano.** GPL-2.0 **a secas**: ver el aviso de `T51-6`, el «any later version» del fichero es plantilla, **no concesión**. |
+| [`libdivecomputer/libdivecomputer`](https://github.com/libdivecomputer/libdivecomputer) | 🟢 **LGPL-2.1** · `COPYING` 26.434 B · 21.423 ch · `0f541e8101ee` · concesión confirmada en cabecera de `src/device.c` | 155 | 2026-12-10 | **descarga del ordenador de buceo** | 🥇 **LA PIEZA CLAVE, Y SU LICENCIA LO PERMITE.** Es el trabajo irreemplazable (decenas de protocolos propietarios) y es **LGPL**: se **enlaza** desde un producto cerrado. |
+| [`KG32/dive-deco`](https://github.com/KG32/dive-deco) | ✅ **MIT** · 1.072 B · 859 ch · `eaf9b7a559ea` · **57/57 versiones MIT** en crates.io | 24 | 2026-08-20 | motor de descompresión | Rust, `no-std` opcional. **El motor que se puede incrustar sin preguntar a nadie.** |
+| [`jirkapok/GasPlanner`](https://github.com/jirkapok/GasPlanner) | ✅ **MIT** · 1.065 B · 859 ch · `eaf9b7a559ea` | 61 | 2026-12-07 | planificación | TypeScript; reutilizable tal cual en un front de reservas. |
+| [`tsegers/opendeco`](https://github.com/tsegers/opendeco) | ✅ **MIT-0** · 939 B · 772 ch · `744958847158` | 8 | 2023-01-07 | motor en C | Sin obligación de atribuir. Útil para firmware/edge. |
+| [`opendiving/opendiving-api`](https://github.com/opendiving/opendiving-api) | 🔴 **AGPL-3.0** · 34.523 B · 28.095 ch · `d9495c1d38a2` | 4 | 2026-12-08 | backend de cuaderno | FastAPI. **AGPL en un backend = el modo de uso natural es el que contagia.** |
+| [`opendiving/opendiving-ios`](https://github.com/opendiving/opendiving-ios) | 🟢 **Apache-2.0** · 11.344 B · 8.574 ch · `4abe94c24e18` | 4 | 2026-12-06 | cliente iOS | **La misma familia mezcla licencias**: el cliente es Apache-2.0 y el backend AGPL-3.0. |
+| [`eianlei/pydplan`](https://github.com/eianlei/pydplan) | 🟠 **GPL-3.0** · 35.147 B · 28.578 ch · `1af0854c0f26` | 33 | 2025-10-10 | planificación | Referencia legible; **incompatible con GPL-2.0-a-secas** (abajo). |
+
+### 🥇🥇 La restricción de composición que decide la arquitectura, y es dura
+
+**`subsurface` es GPL-2.0 *a secas* (SPDX por fichero), y `pydplan` es GPL-3.0, y `Abysner`/
+`opendiving-api` son AGPL-3.0. GPL-2.0-only y GPL-3.0 son MUTUAMENTE INCOMPATIBLES.** No es una
+preferencia: **no se pueden combinar en un mismo binario.** ⇒ **Cualquier recorrido que intente
+«partir de Subsurface y añadirle el planificador de pydplan» es ilegal antes de escribir una línea.**
+
+🟢 **Y el camino que sí existe, por eso merece la pena medir en vez de descartar por reflejo:**
+`libdivecomputer` (**LGPL-2.1**) + `dive-deco` o `opendeco` (**MIT / MIT-0**) se enlazan desde un
+producto propietario **sin contagio**. La capa difícil es permisiva; la capa contagiosa es la UI, que
+es justo la que un cliente quiere propia. **El substrato está partido en la línea correcta.**
+
+### Verificación de existencia, con control negativo
+
+**10 slugs del plano verificados con `git ls-remote --exit-code … HEAD` SIN TUBERÍA** (ver `T51-4`):
+10/10 con sha. El control inventado `NEGCTL51/does-not-exist-xyzzy` falló correctamente con
+**rc=128**. ⚠️ **`subsurface-divelog/subsurface` y `subsurface/subsurface` devuelven el MISMO sha de
+HEAD `a156ece900edc21e` ⇒ ALIAS, no dos repos** (`T51-5`); el índice sólo conoce el canónico.

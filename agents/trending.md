@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -11,6 +11,45 @@ updated: 2026-12-10
 > para registrar.
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
+
+## 2026-12-11 — quincuagesimoprimera pasada (plano del INTERVALO DE SUPERFICIE ANTES DE VOLAR: la comunidad escribió la FISIOLOGÍA —1.400 repos de descompresión— y **CERO** la restricción de itinerario; `fly after dive` devuelve **2 repos y los 2 son FALSOS**; y el apellido del algoritmo colisiona con **otros dos Bühlmann epónimos**, 61 de 112)
+
+🥇🥇 **El titular: el hueco no está en la aritmética, está en la junta.** `decompression algorithm`
+devuelve **1.400** repos y `dive computer` **715**, así que la fisiología del buceo tiene una
+comunidad abierta sana. `fly after dive` devuelve **2**, y los dos son falsos positivos verbales: un
+ejercicio de pandas («the data **dive** continues») y un repositorio con el guión de *Bee Movie*
+(«there is no way that a bee should be able to **fly**»). ⇒ **La única regla del plano que es de
+ITINERARIO y no de fisiología —esperar 12 o 18 h antes de volar— no tiene ninguna implementación
+abierta.** Y la causa es de incentivos, no de dificultad: **el algoritmo sirve al buceador y el
+*gate* sirve a quien vende el billete, y quien escribe software de buceo no tiene el billete
+delante.**
+
+| Agente / biblioteca | Licencia medida | ★ | Push | Nota |
+| --- | --- | --- | --- | --- |
+| [`jirkapok/GasPlanner`](https://github.com/jirkapok/GasPlanner) | ✅ MIT · 859 ch · `eaf9b7a559ea` | 61 | 2026-12-07 | El más activo y el más limpio |
+| [`NeoTech-Software/Abysner`](https://github.com/NeoTech-Software/Abysner) | 🟠 AGPL-3.0 · 28.095 ch · `d9495c1d38a2` | 43 | 2026-10-29 | Móvil KMP; AGPL contagia por red |
+| [`eianlei/pydplan`](https://github.com/eianlei/pydplan) | 🟠 **GPL-3.0, no AGPL** · `1af0854c0f26` | 33 | 2025-10-10 | Mi detector dijo AGPL y se equivocó (`T51-2`) |
+| [`KG32/dive-deco`](https://github.com/KG32/dive-deco) | ✅ MIT · `eaf9b7a559ea` · **57/57 versiones MIT** en crates.io | 24 | 2026-08-20 | Expone `record_surface_interval()` **sin** el *gate* |
+| [`dmaziuk/diy-zhl`](https://github.com/dmaziuk/diy-zhl) | ✅ Unlicense · `baaa47264b81` | 17 | 2026-01-11 | Dominio público, Python puro |
+| [`tsegers/opendeco`](https://github.com/tsegers/opendeco) | ✅ **MIT-0** · `744958847158` | 8 | 2023-01-07 | La API dice `NOASSERTION`; es MIT **sin atribución** |
+| [`Jens-Horstmann/Buhlmann-ZHL-16`](https://github.com/Jens-Horstmann/Buhlmann-ZHL-16) | 🔴 sin licencia | 19 | 2016-11-13 | Muy citado, inusable |
+
+🔴🔴 **Clase de señuelo NUEVA para la flota: el EPÓNIMO PERSONAL con varios titulares legítimos.**
+`buhlmann` → 112 repos, **61 de buceo (54%)**, **23 de estadística y ciencia actuarial** y 28 de
+personas homónimas. No es ruido: son **Peter Bühlmann** (ETH, inferencia causal) y **Hans Bühlmann**
+(ETH, *credibilidad de Bühlmann* en seguros), ambos epónimos reales, frente a **Albert A. Bühlmann**
+(ZH-L16). **Los tres son autoridades, así que ninguna heurística de prestigio los separa.** El
+discriminador es la designación del modelo: `ZH-L16` → **10 repos, 10/10 verdaderos**. ⚠️ **Y la
+grafía parte el censo en tres: `ZH-L16` 10, `ZHL-16` 18, `ZHL16` 5 — la grafía INCORRECTA es la más
+frecuente en código, así que consultar sólo la correcta pierde más de la mitad.**
+
+📍 **La aritmética que habría que implementar, con su hueco:** 12 h una inmersión sin descompresión,
+18 h varias inmersiones o varios días (DAN, taller 2002), y **ninguna cifra publicada** para
+inmersiones con paradas de descompresión. Los datos de cámara registran casos **por debajo de 17 h**,
+y las autoridades discrepan (USAF 24 h; PADI 12/18 h con 24 h «ideal»). ⇒ **Tabla versionada por
+autoridad, nunca una constante.**
+
+---
 
 ## 2026-12-10 — quincuagésima pasada (plano del INTERCAMBIO DE DISTRIBUCIÓN: el agente de viaje más activo del censo **PROHÍBE LA CONSULTORÍA POR ESCRITO**; el esquema que funda toda la distribución está **5 de 5 SIN LICENCIA**; y la asimetría regulatoria **SE INVIERTE RESPECTO DE LA FLOTA** — APAC tiene gobernanza de AGENTES y EMEA sólo transparencia general)
 

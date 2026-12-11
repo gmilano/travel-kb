@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -2446,6 +2446,32 @@ exactamente las piezas sobre las que se construyeron las integraciones de esta r
 ⛔ **NO MEDIDO en esta región:** ninguna cifra de licitación, contrato ni precio; y el calendario real
 de UCP para hoteles más allá del anuncio (fuente secundaria). Silencio aquí significa **no medido**,
 no ausencia.
+#### Pasada 51 — el *gate* de superficie antes de volar: la autoridad es norteamericana y la obligación no
+
+🔵 **La asimetría más limpia del plano, y es nueva en esta KB: la REGLA la escribe Norteamérica y la
+OBLIGACIÓN no existe ahí.** Las cifras de 12 h / 18 h que todo el mundo usa son del taller de **DAN
+(Divers Alert Network, Durham, Carolina del Norte)** de 2002, y PADI —que publica 12/18 h con 24 h
+«ideal»— es también estadounidense. Pero **no hay norma federal de turismo que obligue a un operador
+a comprobarlas.**
+
+**Lo que sí hay, y es una obligación LABORAL con una exención condicionada.** `29 CFR 1910.401(a)(3)`
+exime al **empleador** de instructores y guías de buceo recreativo de los requisitos de cámara
+hiperbárica **sólo si cumple todas** las condiciones del Apéndice C (obligatorio) de la Subparte T:
+bucear **dentro de los límites sin descompresión**, nitrox con **más del 22% de O₂**, y escafandra de
+circuito abierto o rebreather. Origen medido: regla final de **2004-02-17**, que generalizó una
+*permanent variance* concedida antes a un operador (Dixie Divers). ⇒ **El sujeto obligado es el
+empleador, el bien protegido es el trabajador, y el turista no aparece.** El estándar que afecta al
+turista lo ponen agencias privadas (PADI, SSI, NAUI), no el Estado.
+
+**Oportunidad.** (1) **El paquete de evidencia de diligencia**, que aquí vale por responsabilidad
+civil y seguro, no por cumplimiento: registro de que el *gate* de 12/18 h se comprobó, con autoridad
+y versión citadas — es exactamente lo que un abogado defensor quiere y nadie emite hoy. (2) **La
+exención del Apéndice C es una lista de condiciones comprobables en software** (perfil dentro de
+NDL, mezcla, tipo de equipo): un verificador que demuestre que las tres se cumplieron en cada
+inmersión convierte una exención frágil en un expediente. (3) ⚠️ **Lo que NO hay que vender aquí es
+«cumplimiento normativo»**: no hay norma que cumplir, y decirlo al revés quema la credibilidad en la
+primera pregunta del cliente.
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -4787,6 +4813,36 @@ README dice **«not maintained»**.
 alcance exacto de la obligación de etiquetado aplicado a una respuesta de agente de viaje es
 **interpretación secundaria**, no criterio de un regulador. **África y Oriente Medio, dentro del
 nombre «EMEA», NO FUERON ALCANZADOS** (`G50-9`) — y en este plano el Golfo es comprador grande.
+#### Pasada 51 — el *gate* de superficie antes de volar: la única región con norma de producto, y la única con muertos contados
+
+**La capa de estándar.** **EN ISO 24803:2017** fija los requisitos del **proveedor** de buceo
+recreativo (actividades de iniciación, excursiones de *snorkel*, formación, buceo guiado para
+titulados, alquiler de equipo; **excluye la apnea**) y **sustituye a EN 14467:2004**. La serie
+**ISO 24801-1/-2/-3** cubre la formación en tres niveles —**buceador supervisado, buceador autónomo,
+guía de buceo**— y se apila *sobre* 24803, no en su lugar. ⚠️ **Es norma voluntaria salvo adopción
+nacional**, y mi tabla lo marca así (`binding: false`).
+
+**Egipto, que es el mercado y el problema.** El **CDWS** (*Chamber of Diving and Watersports*), bajo
+el **MOTA**, publica requisitos propios; su documento de buceo técnico es de **marzo de 2026** y fija
+**45 m** para *Decompression Procedures Diver*. En recreativo: **40 m** con titulación adecuada,
+compañero titulado y seguro que cubra esa profundidad, **sin buceo en solitario y sin buceo con
+descompresión**. Para *liveaboards*: **dos capitanes, uno con título de Capitán de la Marina
+Mercante, y dos mecánicos navales**. El **MAIB británico** cuenta **16 accidentes en 5 años** con
+*liveaboards* del Mar Rojo y advierte que **la mayoría quedan FUERA del ámbito del SOLAS**. En
+**abril de 2026** el ministerio anunció una **revisión** del marco; **no está confirmada como cambio
+normativo** (`G51-4`).
+
+🥇 **Oportunidad, y es la mejor del plano porque hay un denominador de dolor.** (1) **El manifiesto
+de tripulación verificable del *liveaboard***: «2 capitanes + 2 mecánicos» es una condición
+booleana, comprobable antes de zarpar y auditable después; **16 accidentes en 5 años es la cifra que
+abre la conversación**, y la ausencia de SOLAS explica por qué no lo cubre nadie más. (2) **El
+paquete de conformidad ISO 24803 + 24801** como producto de certificación para cadenas de centros
+multi-país: el valor está en que los tres niveles de 24801 son **vocabulario cerrado**, así que el
+modelo de datos no se discute. (3) **El acoplamiento con el vuelo es aquí donde más dinero mueve**:
+el Mar Rojo se vende en paquete con vuelo chárter de regreso, de modo que el *gate* de 18 h entra en
+conflicto directo con el itinerario del turoperador — y **es el turoperador, no el centro de buceo,
+quien tiene el billete**.
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -6967,6 +7023,39 @@ son el mismo árbol, **probado por sha de HEAD idéntico (`214bfcc62740…`)**.
 ⛔ **NO MEDIDO en esta región:** India, Corea e Indonesia **no aparecieron** en ninguna consulta de
 este plano; la sanción a Trip.com que citan las fuentes es de **derecho de competencia, no de IA**, y
 no se usa aquí; ningún dato de contrato o licitación. **Silencio = no medido.**
+#### Pasada 51 — el *gate* de superficie antes de volar: la región con obligación real sobre el OPERADOR
+
+**Queensland (Australia) — la norma más específica del mundo en este plano.** La **Safety in
+Recreational Water Activities Regulation 2024** (SL 2024-0100) y el **Recreational Diving,
+Recreational Technical Diving and Snorkelling Code of Practice 2024** entraron en vigor el
+**2024-08-01**, rehaciendo el régimen de 2011. El Código responde a **recomendaciones del forense**
+(*coronial recommendations*) y aprieta en **evaluación de riesgos, supervisión de buceadores NO
+titulados y mantenimiento e inspección del equipo**. ⚠️ **Dato jurídico que cambia la venta: el
+Código NO es ley, pero es ADMISIBLE en un procedimiento judicial.** Es decir, su valor es
+probatorio: **el producto que se vende contra él es un expediente, no un certificado.**
+
+**Tailandia — la obligación con sanción más dura.** Medidas más estrictas de buceo y *snorkel* en
+vigor desde el **2025-04-22** bajo la **Marine and Coastal Resources Management Act**, declaradas con
+**cinco años** de vigencia. Contenido medido: mantenerse **al menos 2 m por encima de las cabezas de
+coral**, restricciones de **fotografía submarina a buceadores de nivel inicial**, y exención para
+investigación, educación y conservación bajo supervisión oficial. 🔴 **La sanción es la que importa:
+operadores, supervisores y asistentes que no HAGAN CUMPLIR las reglas pueden ver REVOCADA su
+titulación o su licencia de operación**, sobre la licencia de turoperador ordinaria (validez **2
+años**). ⇒ **Aquí el sujeto obligado no es el buceador: es el operador, y por un deber de
+HACER CUMPLIR a terceros.**
+
+**Oportunidad.** (1) 🥇 **El registro de supervisión de buceadores no titulados (Queensland) es el
+artefacto de software más claro del plano entero**: la norma nombra la obligación, el forense explica
+por qué, y el valor es admisibilidad — un registro firmado y con sello de tiempo por inmersión y por
+supervisor. (2) **El registro de cumplimiento forzado (Tailandia)**: con la licencia en juego, el
+operador necesita demostrar que *hizo cumplir* los 2 m y la restricción de cámara; eso es
+instrumentación de briefing + evidencia, no un chatbot. (3) **Y el acoplamiento con el vuelo también
+muerde aquí**: Tailandia e Indonesia se venden como paquete isla + vuelo doméstico de regreso, y el
+vuelo doméstico cuenta igual para el *gate* de 12/18 h. ⚠️ `G51-2`: **Indonesia quedó SIN MEDIR** —
+la busqué explícitamente en la misma consulta que Tailandia y **no devolvió ni una fuente
+regulatoria**, sólo avisos comerciales de centros PADI en Bali y Gili. **APAC se sostiene aquí sobre
+Australia y Tailandia, y lo digo en vez de rellenar.**
+
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -9283,6 +9372,36 @@ cuarta vez que esta KB la mide y conviene decirla sin adornos.
 turismo** a este plano pese a consulta directa en español; el estado del expediente legislativo
 mexicano de IA quedó **sin detalle**; y no se verificó ninguno de los asistentes oficiales de
 Argentina y Chile en fuente primaria.
+#### Pasada 51 — el *gate* de superficie antes de volar: norma federal propia, y una norma sucesora en el limbo
+
+**México es la única jurisdicción LATAM del plano con norma federal medida.** La
+**NOM-012-TUR-2016**, publicada en el DOF el **2016-09-02** y en vigor desde el **2016-11-01**, fija
+**especificaciones de información y de seguridad** para la prestación de servicios turísticos de
+buceo. Contenido medido: el prestador **responde de la vida e integridad del usuario** y debe
+**informar de la capacidad de carga de los sitios** para no dañar los ecosistemas. ⚠️ Una cláusula de
+credencial de guía expedida por la Secretaría aparece en un **instrumento anterior** y **no la doy
+por vigente**.
+
+🔴 **Y el dato que decide si se puede cotizar: existe el `PROY-NOM-012-TUR-2022`, que CANCELARÍA la
+NOM-012-TUR-2016, y NO pude confirmar si llegó a publicarse como norma definitiva** (`G51-3`). ⇒
+**No se puede fijar precio a un proyecto de cumplimiento mexicano sobre la 2016 sin verificar antes
+el DOF.** Es exactamente la trampa que `retail` `G35-5` nombró para el Reino Unido, repetida aquí.
+
+**Oportunidad.** (1) **El paquete de deberes de información de la NOM-012** es el más mecanizable de
+las cuatro regiones, porque la norma obliga a *entregar información* y eso se audita con un acuse
+firmado: informe de capacidad de carga del sitio + constancia de briefing + perfil declarado. (2)
+🥇 **El acoplamiento con el vuelo es estructuralmente peor en el Caribe mexicano que en ningún otro
+sitio y por eso es la mejor venta regional**: Cozumel y la Riviera Maya son destinos de **vuelo de
+regreso mayoritariamente de largo radio y con salidas de media mañana**, así que la inmersión del
+último día choca de frente con el mínimo de 18 h. Un *gate* en el motor de reservas del turoperador
+—no en el centro de buceo— es el producto. (3) **La capacidad de carga es un dato público por sitio**
+y nadie lo sirve como API; es un activo reutilizable para el cliente y para el regulador.
+
+⚠️ **Huecos LATAM declarados, para que no se lean como cobertura:** **no encontré regulación local de
+Cozumel ni del Parque Nacional Marino** (el único resultado de la isla era la página comercial de un
+centro de buceo); y **Brasil, Honduras (Roatán) y el Caribe insular quedaron SIN MEDIR** en este
+plano, pese a concentrar buena parte del buceo de la región.
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -11115,3 +11234,72 @@ Agreement* y de las condiciones de IATA **no se leyó** y es la incógnita de m�
 pasada; la fecha de archivado de los SDK de Amadeus **no se verificó**; **África y Oriente Medio no
 se alcanzaron**, undécima pasada consecutiva; y **ninguna cifra de mercado independiente** se
 encontró en ninguna de las cuatro regiones.
+## Market size — addendum de la pasada 51 (buceo recreativo y el *gate* de superficie)
+
+🔴🔴 **NO HAY CIFRA DE MERCADO CITABLE PARA ESTE PLANO, Y LA DISPERSIÓN ES DE MÁS DE VEINTE VECES.**
+Lo escribo como resultado medido porque la tentación de elegir una es grande:
+
+| Fuente | Tamaño 2026 | Proyección |
+| --- | --- | --- |
+| Fortune Business Insights | **6.250 M$** (tras 5.590 M$ en 2025) | 15.330 M$ en 2034; escafandra ≈ **72%** |
+| Future Market Insights | **11.800 M$** | 19.500 M$ en 2036; incluye tasas de operador, alquiler, *liveaboards* y cursos |
+| The Business Research Company | **5.000 M$** (tras 4.500 M$ en 2025) | — |
+| Research and Markets | **5.520 M$** | 10.770 M$ en 2032 |
+| MarkWide Research | **4.800 M$** (y 8.700 M$ para un «mercado scuba» aparte) | — |
+| Global Growth Insights | **≈500 M$** | definición mucho más estrecha |
+
+**De 500 M$ a 11.800 M$ para el mismo año.** La causa está identificada: **cada casa define «turismo
+de buceo» con un alcance distinto** (unas incluyen cursos y *liveaboards*, otras sólo la actividad), y
+la cuota de la escafandra sobre el total se publica entre **40% y 72%** según la fuente. ⇒ **Regla
+para una propuesta: citar el RANGO con el alcance nombrado, o no citar nada.** Un número suelto de
+esta tabla es indefendible en la primera pregunta.
+
+🔴 **Y un denominador que buscué expresamente y NO existe en abierto: certificaciones por año**
+(`G51-5`). Ninguna de las seis fuentes lo publica; sólo una lo *menciona* como métrica sin dar cifra.
+Vendría de PADI o SSI, que no lo publican. **Sin ese número no hay TAM defendible por buceador.**
+
+## Regional-insert pointer — pasada 51
+
+Medido **después** de insertar, no predicho, y con la convención que fijó la pasada 50 (este bloque
+se llama así para que **no pueda confundirse con un segundo** `## Opportunities by region`).
+
+- **Cabeceras de partida medidas con `wc -l` ANTES de esta pasada:** bare `## Opportunities by
+  region` **560**, NA **562**, EMEA **2449**, APAC **4790**, LATAM **6970**,
+  `## Posicionamiento Globant` **9286**, EOF **11117**.
+- **Puntos usados por esta pasada** (insertar **después** de la línea N, **de abajo arriba**):
+  **LATAM 9285 · APAC 6969 · EMEA 4789 · North America 2448**. Cada punto es `(cabecera siguiente) − 1`.
+- ⚠️ **NO USES ESTOS NÚMEROS TAL CUAL: RE-DERÍVALOS.** Mi inserción los desplazó todos, igual que la
+  49 desplazó los de la 50. **Ninguno de los cuatro seguirá siendo válido para la pasada 52.**
+- 🟢 **Verificado tras insertar:** hay **exactamente un** `## Opportunities by region` sin adornos;
+  las **4** cabeceras canónicas de región siguen siendo las 4 únicas coincidencias de
+  `^### (North America|EMEA|APAC|LATAM)\s*$` (**4 antes y 4 después**); y los cuatro bloques nuevos
+  caen **dentro** de su región, comprobado **caminando hacia arriba** desde cada `#### Pasada 51`
+  hasta su `###` de región (censo **1/1/1/1**).
+- ⚠️ **Las aserciones se comprueban contra el TEXTO de la cabecera esperada, no contra el número**,
+  porque `read().split(chr(10))` devuelve un elemento más que `wc -l` en un fichero terminado en
+  nueva línea (aquí: 11.118 frente a 11.117) y en un ancla regional eso mete el bloque en la región
+  equivocada.
+
+## Citability & gaps — addendum de la pasada 51
+
+**Citable ante un cliente sin reserva, porque se midió en código en esta sesión:** las **13
+licencias leídas por bytes** sobre 4 ramas × 13 nombres de fichero, con sus cuatro números cada una;
+la **recuperación del normalizador de licencias de esta KB** y su verificación exacta contra
+`eaf9b7a559ea`/859; la **demostración de que los invariantes MIT y AGPL de la flota usan
+normalizaciones distintas**, con la diferencia cuadrada al carácter (**61** = longitud sin espacios
+de la línea de copyright de la FSF); la identificación de **`tsegers/opendeco` como MIT-0** con la
+aritmética del digest cerrada (**−139 +23 +29 = −87**); el **censo de 11 términos** con control
+negativo a 0; la **tasa de homonimia de `buhlmann`** (61/112) y la **pureza de `ZH-L16`** (10/10); la
+**identidad de alias** `subsurface/subsurface` ≡ `subsurface-divelog/subsurface` por sha de HEAD
+idéntico; el **SPDX por fichero de Subsurface** (57/60 `GPL-2.0`); la **verificación registro-primero
+en crates.io** (`dive-deco` MIT en 57/57 versiones); y la **ejecución del validador de la Receta 156**
+con **24 aserciones en verde y 6 controles negativos que fallan correctamente**.
+
+🔴 **NO citable, declarado como `G51-1`..`G51-9` en `intel/trends.md`:** **todo** instrumento
+regulatorio de las cuatro regiones es **secundario** —ninguna fuente primaria era alcanzable desde la
+política de red de la sesión, duodécima pasada consecutiva de la flota—, así que **cada fecha,
+artículo, profundidad, umbral y plazo de este addendum es secundario**; el **estado del
+`PROY-NOM-012-TUR-2022`**; el **resultado de la revisión egipcia de abril de 2026**; **Indonesia**,
+**Brasil**, **Roatán** y **el Caribe insular**; **cualquier cifra de mercado** (dispersión de 20×) y
+las **certificaciones por año**; la **cláusula de credencial de guía** mexicana; y **África
+subsahariana y Oriente Medio**, duodécima pasada consecutiva sin alcanzar.

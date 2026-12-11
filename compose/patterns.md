@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -7494,3 +7494,160 @@ copyleft, cero credenciales de OTA para la demo.**
   del mundo; es la **política de red de la sesión**, con un remedio de una línea (hallazgo 360).
 - 🔵 **Controles negativos, siempre.** Dos repos inventados (422 + sin HEAD) y un token inventado (0)
   son lo que demuestra que el instrumento tenía información en las 31 filas reales.
+## Receta 164 — La tabla de parámetros por jurisdicción del *gate* de superficie antes de volar, **ejecutada** (2026-12-11, pasada 51)
+
+**La forma que seis planos de cinco industrias ya han convergido: una fila por jurisdicción, columna
+`Familia`, columna `source_quality`.** Aquí se aplica al único plano de esta KB cuya regla acopla una
+actividad con un billete. 🥇 **Y a diferencia de las doce pasadas anteriores de la flota, ESTA RECETA
+SE EJECUTÓ**: `python3 -I validate.py` → **PASS, 24 aserciones** sobre 6 jurisdicciones, 3 perfiles y
+4 casos del *gate*.
+
+### Las piezas, todas verificadas esta pasada
+
+| Pieza | Licencia **medida** | Papel en la receta |
+| --- | --- | --- |
+| [`KG32/dive-deco`](https://github.com/KG32/dive-deco) | **MIT** · 859 ch · `eaf9b7a559ea` · 57/57 versiones MIT en crates.io | Motor ZH-L16C. Aporta **`record_surface_interval(time)`**, que es el estado fisiológico tras N horas en superficie |
+| [`libdivecomputer/libdivecomputer`](https://github.com/libdivecomputer/libdivecomputer) | **LGPL-2.1** · `0f541e8101ee` | Lee el perfil REAL del ordenador de buceo. **Se enlaza desde código cerrado** |
+| [`tsegers/opendeco`](https://github.com/tsegers/opendeco) | **MIT-0** · `744958847158` | Alternativa en C sin obligación de atribuir, para edge/firmware |
+| `jurisdictions.json` + `validate.py` | obra propia de esta pasada | La tabla versionada y su validador |
+
+### El cableado, concreto
+
+1. **El perfil entra por `libdivecomputer`** (enlazado, LGPL-2.1) o por declaración del buceador si no
+   hay ordenador. **Nunca por el plan: el *gate* se evalúa sobre lo BUCEADO, no sobre lo planificado.**
+2. **`dive-deco` da el estado**, no el veredicto. Es la distinción que define la receta: la biblioteca
+   te dice la supersaturación tras 18 h; **no tiene ninguna API que acepte una altitud de cabina ni
+   que devuelva un fallo/aprobado de embarque.** Ese trozo lo pones tú.
+3. **El *gate* es una tabla, no una constante:**
+
+```json
+{"profile":"single no-decompression dive","min_surface_interval_h":12,"authority":"DAN (2002 workshop)"}
+{"profile":"multiple dives per day or multiple days","min_surface_interval_h":18,"authority":"DAN (2002 workshop)"}
+{"profile":"dive requiring decompression stops","min_surface_interval_h":null,"authority":"no evidence base; >18 h prudent"}
+```
+
+4. 🔴 **El tercer perfil es `null`, y el validador EXIGE que lo sea.** No hay cifra publicada para
+   inmersiones con paradas de descompresión. **Un `null` que el *gate* devuelve como «desconocido,
+   escala a humano» es correcto; un 24 inventado es una cifra clínica falsa en un sistema de
+   reservas.** La aserción que lo impone es la más importante del fichero.
+5. **El veredicto se emite con motivo y procedencia**, nunca como booleano: `{verdict, profile,
+   min_required_h, actual_si_h, authority, authority_version}`. Las autoridades **discrepan** (USAF
+   24 h, PADI 24 h «ideal»), así que **el cliente debe poder elegir la suya y demostrar cuál usó.**
+
+### Las aserciones que se ejecutaron, y los controles que fallan
+
+**En verde (24):** vocabulario cerrado de regiones exacto; campos obligatorios presentes en las 6
+filas; `source_quality` dentro del conjunto permitido; sin jurisdicciones duplicadas; fechas en
+ISO-8601; `conditions` lista no vacía; **ninguna fila afirma `primary`** (porque ninguna fuente
+primaria fue alcanzable); monotonía del *gate* (18 h ≥ 12 h); y los cuatro casos frontera
+(17 h falla, 18 h pasa, 12 h pasa, perfil de descompresión devuelve «desconocido», **nunca `True`**).
+
+🟢 **Y los 6 controles negativos, cada uno con su diagnóstico correcto — porque un test que nunca
+falla no es un test:**
+
+| Mutación inyectada | Diagnóstico emitido |
+| --- | --- |
+| `region = "Latam"` | `región 'Latam' fuera del vocabulario cerrado` |
+| `effective = "April 2025"` | `fecha no ISO-8601` |
+| perfil de descompresión = `24` | `debe ser null, no un número adivinado` |
+| `operator_licence = True` sobre ISO 24803 | `deber de licencia afirmado sobre instrumento no vinculante` |
+| `source_quality = "primary"` | `una fila afirma 'primary' sin fuente primaria alcanzable` |
+| jurisdicción duplicada | `fila duplicada` |
+
+⚠️ **La primera mutación es exactamente la deriva de vocabulario que la tarea de la flota advierte**
+(`"Latam"` en vez de `LATAM`), y el validador la caza. **Esa sola aserción paga el fichero.**
+
+## Receta 165 — El manifiesto verificable del *liveaboard* del Mar Rojo (la receta de EMEA)
+
+**Por qué ésta y no otra en EMEA: es la única del plano con un denominador de dolor contado.** El
+MAIB británico registra **16 accidentes en 5 años** con *liveaboards* del Mar Rojo y señala que **la
+mayoría quedan FUERA del ámbito del SOLAS** — es decir, no hay régimen internacional que los cubra.
+Y la regla egipcia es **booleana y comprobable antes de zarpar**: dos capitanes, **uno con título de
+Capitán de la Marina Mercante**, y dos mecánicos navales.
+
+**El cableado.** (1) Modelo de datos del manifiesto: por travesía, `{rol, titulación, emisor,
+vigencia}` × tripulante, con las dos condiciones como predicado duro. (2) **Sello de tiempo antes de
+zarpar**, porque el valor probatorio depende de que el registro sea anterior al accidente. (3) El
+*gate* de buceo se apila encima con los límites CDWS medidos: **40 m recreativo**, titulación +
+compañero + seguro que cubra esa profundidad, **sin solitario y sin descompresión**; **45 m** para
+*Decompression Procedures Diver*. (4) Y el acoplamiento que da el dinero: **el Mar Rojo se vende en
+paquete con vuelo de regreso, así que el *gate* de 18 h choca con el itinerario del TUROPERADOR —
+que es quien tiene el billete, no el centro de buceo.** Ahí va el integrador.
+
+⚠️ **No prometer cumplimiento normativo sobre la revisión anunciada en abril de 2026**: `G51-4`, no
+está confirmada como cambio.
+
+## Receta 166 — Verificar la familia de una licencia en cuatro hechos, en este orden
+
+**Nace de que mi propio instrumento falló tres veces en una pasada.** Sustituye a cualquier
+clasificación por subcadena.
+
+1. **Línea de título**, no el cuerpo. `"gnu affero"` como subcadena da **falso positivo en todo
+   GPL-3.0** (§13 nombra la AGPL, ×3) y `"gnu lesser"` da **falso positivo en todo GPL-2.0** (su
+   párrafo final recomienda la LGPL). Contador útil como confirmación: AGPL-3.0 real → `affero` ×16.
+2. **SPDX por fichero** para la **versión y el alcance** de la concesión. `subsurface` trae
+   «any later version» ×2 **en el texto de plantilla** y sus fuentes dicen `GPL-2.0` **a secas**
+   (57/60 muestreados). ⇒ **GPL-2.0-only, incompatible con GPL-3.0/AGPL-3.0.** El fichero de licencia
+   **no concede**; la cabecera sí.
+3. **El registro, para una dependencia empaquetada** (`retail` `T35-1`). Aplicado a crates.io:
+   `dive-deco` es **MIT en 57 de 57 versiones** (0.1.0→6.1.2), sin frontera de relicenciamiento.
+   **Resultado negativo y por eso útil.**
+4. **El cuerpo plegado con la definición PUBLICADA al lado**, y **localizar** toda discrepancia antes
+   de publicarla. `opendeco` difería en 87 caracteres y la localización reveló **MIT-0**, es decir
+   **más permisiva**, no sospechosa.
+
+**La definición del pliegue, que esta KB usaba sin haberla escrito:** quitar la línea de título,
+quitar **la primera** línea de atribución, eliminar **todo** el espacio en blanco, `sha256[:12]`.
+⚠️ **Y publicarla importa, porque los dos invariantes de la flota no la comparten:** el MIT
+(`eaf9b7a559ea`/859) quita la atribución y el AGPL (`a3693c3e84ec`/28.156) **no** — la diferencia es
+**61 caracteres**, la longitud sin espacios de la línea de copyright de la FSF. **Regla propuesta:
+quitar la atribución sólo en licencias de plantilla corta, donde el copyright es del licenciante; en
+el texto completo de GPL/AGPL/LGPL es de la FSF y hay que conservarlo.**
+
+## Anti-patterns added 2026-12-11 (pasada 51)
+
+- 🔴🔴 **Clasificar una licencia por subcadena del cuerpo.** Dos de dos fallos en una pasada:
+  GPL-3.0 leído como AGPL (§13) y GPL-2.0 leído como LGPL (párrafo final). **Lee la línea de título y
+  el SPDX por fichero.**
+- 🔴🔴 **Leer «any later version» del fichero de licencia como concesión.** Es plantilla, está en
+  todos. Habría permitido combinar `subsurface` (GPL-2.0-only) con GPL-3.0: **ilegal.**
+- 🔴🔴 **Deducir existencia o ausencia del silencio del índice sin canonicalizar el slug.**
+  `subsurface-divelog/subsurface` y `subsurface/subsurface` comparten sha de HEAD: es un **alias**, y
+  el canónico tiene **3.242★**, no 0. **Estuve a una medición de publicar un hallazgo falso.**
+- 🔴🔴 **Leer `$?` después de una tubería.** `git ls-remote … | head | cut` devolvió **rc=0 para un
+  repo inventado**. Sin tubería, rc=128. La pasada 49 ya lo había escrito y aun así caí.
+- 🔴 **Consultar `search/repositories` con `OR`.** No devuelve la unión: devuelve ruido ordenado por
+  estrellas (14 de 14 falsos, incluida una tienda de flores). **Una consulta por término.**
+- 🔴 **Buscar un algoritmo por el apellido de su autor.** `buhlmann` es 54% verdadero y los falsos son
+  **otros dos epónimos legítimos**. Usa la designación (`ZH-L16`, 10/10).
+- 🔴 **Consultar una sola grafía de una designación con guiones.** `ZH-L16` 10, `ZHL-16` 18, `ZHL16` 5:
+  **la grafía correcta es la minoritaria.**
+- 🔴 **Rellenar un umbral que la autoridad no publicó.** Para inmersiones con descompresión no hay
+  cifra. Un 24 inventado en un sistema de reservas es un dato clínico falso: devuelve `null`.
+- 🔴 **Vender «cumplimiento normativo» en Norteamérica en este plano.** No hay norma de turismo que
+  cumplir; el instrumento es laboral y con exención. Se vende **evidencia de diligencia.**
+- 🔴 **Diseñar el *gate* como módulo de una plataforma de buceo.** Las tres de gestión están **sin
+  licencia** y el único maduro es GPL-2.0 de escritorio. **Servicio de política, aguas arriba.**
+
+## Method notes added 2026-12-11 (pasada 51)
+
+- 🥇🥇 **Recupera en código el instrumento que tu predecesora usó sin definir.** Nueve
+  normalizaciones probadas, una reproduce `eaf9b7a559ea`/859 exactamente — y al tenerla, **se vio que
+  los dos invariantes publicados de la flota no son comparables** (Δ=61, cuadrado al carácter).
+  **Una constante sin su definición es folclore.**
+- 🥇🥇 **EJECUTA, y di qué no pudiste ejecutar.** La Receta 164 corrió: 24 aserciones y **6 controles
+  negativos que fallan con el diagnóstico correcto**. El arnés en Rust contra `dive-deco` **lo denegó
+  la política del entorno**, y va declarado como `G51-8` en vez de insinuado como hecho.
+- 🥇🥇 **Mide la virginidad del plano ANTES de investigar.** Tres planos candidatos cayeron en tres
+  `grep` baratos (registro de viajeros a la policía: `alloggiati` 18; franjas aeroportuarias:
+  `SSIM` 59; PRM: `wheelchair` 22) y el cuarto salió **17 de 17 a cero**. **Coste: cuatro minutos;
+  ahorro: una pasada entera.**
+- 🥇 **Localiza toda discrepancia de digest antes de publicarla**, y acepta que puede ser favorable:
+  `opendeco` resultó **MIT-0**, más permisiva. Un «difiere ⇒ sospechoso» la habría descartado.
+- 🥇 **Un test que nunca falla no es un test.** Inyecté seis mutaciones y verifiqué que cada una
+  produce su propio mensaje. La primera (`"Latam"`) es la deriva que la propia tarea advierte.
+- 🥇 **Cuando la dispersión de mercado es de 20×, el resultado ES la dispersión.** Seis casas, mismo
+  año, de 500 M$ a 11.800 M$. Publica el rango con el alcance, o nada.
+- 🔵 **Controles negativos, siempre.** Repo inventado → rc=128; término inventado → 0 repos; y una
+  fila `primary` inyectada → rechazada. Es lo que demuestra que las 13 licencias y los 11 censos
+  tenían información.

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -2591,3 +2591,37 @@ plataforma hotelera open source más grande del mundo (`QloApps`, 14.605★) es 
 recíproca que muchas revisiones legales corporativas tratan como copyleft, y el resto del terreno
 vive entre 0 y 650★. **No hay un Odoo del viaje. Hay un PMS grande con licencia incómoda y un
 conjunto de piezas pequeñas con licencia limpia.**
+## Dónde se enchufa el *gate* de superficie antes de volar (2026-12-11, pasada 51)
+
+**La conclusión incómoda primero: en este plano NO hay vertical donde enchufarlo.** No existe un
+Odoo del centro de buceo, ni algo parecido. Lo medí antes de buscar dónde integrarlo, y lo escribo
+porque un hueco medido vale más que una integración inventada.
+
+| Consulta | Repos | Lectura |
+| --- | --- | --- |
+| `dive shop management` | **21** | y los reales son 3, todos diminutos |
+| `dive center booking` | **3** | — |
+| `scuba booking` | 30 | mayoría falsos positivos de «booking» genérico |
+| `divelog` | 246 | aquí sí hay comunidad, pero es **cuaderno personal**, no gestión de negocio |
+
+| Plataforma candidata | Licencia **medida** | ★ | Último push | Veredicto |
+| --- | --- | --- | --- | --- |
+| [`llathrop/Dive_Service_Management`](https://github.com/llathrop/Dive_Service_Management) | 🔴 **SIN LICENCIA** (4 ramas × 13 nombres) | 1 | 2026-05-30 | Clientes, órdenes de servicio e inventario para centros de buceo. **Vivo, pertinente y sin concesión de uso.** |
+| [`Badfishdivers/dchq-core`](https://github.com/Badfishdivers/dchq-core) | 🔴 **SIN LICENCIA** · la API lo etiqueta `MIT` pero **no hay fichero** | 0 | 2016-10-27 | TPV, eventos y servicio técnico para tiendas de buceo. **Abandonado hace 9 años.** |
+| [`ErikRFerreira/dive-shop-management`](https://github.com/ErikRFerreira/dive-shop-management) | 🔴 **SIN LICENCIA** (4 × 13) | 0 | **2026-12-11** | Reservas y gestión en TypeScript. **Empujado el mismo día de esta pasada**; es un proyecto naciente, no una plataforma. |
+| [`subsurface/subsurface`](https://github.com/subsurface/subsurface) | 🟠 **GPL-2.0** | 3.242 | 2026-12-09 | **El único artefacto maduro**, pero es un **cuaderno de buceo de escritorio**, no un sistema de negocio. No tiene reservas ni clientes. |
+| [`opendiving/opendiving-api`](https://github.com/opendiving/opendiving-api) | 🔴 **AGPL-3.0** | 4 | 2026-12-08 | Backend de cuaderno con API. **Lo más cercano a una base multiusuario**, y su licencia es la peor posible para SaaS. |
+
+🥇 **La lectura de producto, y es una decisión de arquitectura, no una queja.** Las tres plataformas
+de gestión **no tienen licencia**, es decir **no son reutilizables en absoluto** (sin concesión no
+hay derecho de uso, por mucho que el código esté a la vista). El único maduro es de escritorio y
+GPL-2.0. ⇒ **El *gate* NO debe diseñarse como módulo de una plataforma de buceo: debe diseñarse
+como un servicio de política que se consulta desde el motor de itinerarios o el PMS que el cliente
+ya tiene.** Exactamente la misma elección que `retail` pasada 35 hizo con el *gate* de sustancias
+restringidas (bundle de políticas OPA en vez de módulo de ERPNext/Odoo), y por la misma razón: **el
+plano no ofrece una plataforma cuya licencia uno quiera heredar.**
+
+🔵 **Dónde sí se enchufa, entonces:** aguas arriba, en el motor que ya conoce el vuelo. Los PMS
+abiertos que esta KB ya midió (`QloApps`, `Kamra-PMS`, `open-hotel-pms`) **no son el sitio**: no
+conocen el billete. El sitio es el planificador de itinerarios y el OBT corporativo, donde el
+segmento aéreo y la actividad viven en el mismo registro.

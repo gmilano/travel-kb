@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -10,6 +10,139 @@ updated: 2026-12-10
 > Este archivo sigue **repos de infraestructura y plataforma**. Para agentes y skills ver
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
+
+## 2026-12-11 — quincuagesimoprimera pasada (plano del intervalo de superficie antes de volar: **RECUPERÉ EN CÓDIGO EL NORMALIZADOR DE LICENCIAS QUE ESTA KB NUNCA DEFINIÓ** y, al hacerlo, descubrí que **sus dos invariantes publicados usan normalizaciones DISTINTAS**; más una clase de señuelo nueva —el epónimo personal— y un alias de slug que casi me hace publicar un hallazgo falso)
+
+### 🥇🥇🥇 `T51-1` — EL NORMALIZADOR ESTABA PUBLICADO POR SUS RESULTADOS PERO NUNCA POR SU DEFINICIÓN, Y LOS DOS INVARIANTES DE LA FLOTA NO SON COMPARABLES ENTRE SÍ
+
+La pasada 50 dejó escrito que «la operación *filtrar* no está definida». Lo tomé como tarea y
+**resolví la definición por fuerza bruta contra un especimen conocido** (`nirbar1985/ai-travel-agent`,
+1.066 B, publicado como **859 ch / `eaf9b7a559ea`**). Probé nueve normalizaciones; ocho fallaron.
+**La que reproduce el invariante exactamente es:**
+
+> 1. quitar la línea de **título** (`MIT License` y variantes),
+> 2. quitar **la primera** línea de atribución (la que contiene `copyright`),
+> 3. eliminar **todo** el espacio en blanco (no colapsarlo),
+> 4. `sha256` de lo que queda, 12 hex.
+
+**Verificado: 859 caracteres, `eaf9b7a559ea`. MATCH exacto.** Reproducido después en dos repos nuevos
+de este plano (`GasPlanner` 1.065 B y `dive-deco` 1.072 B — **7 B de diferencia en crudo, el MISMO
+cuerpo plegado**), que es la enésima confirmación de que **la banda de bytes crudos no identifica
+nada y el cuerpo plegado sí**.
+
+🔴🔴 **Y aquí el defecto que sólo aparece al tener la definición: el invariante AGPL de la pasada 50
+NO está calculado con esa definición.** Medí el **mismo fichero del mismo repo** que ella publicó:
+
+| Especimen | Con la línea de atribución **quitada** | Con la línea de atribución **conservada** |
+| --- | --- | --- |
+| `galuszkak/ndc-clearance` (AGPL-3.0, 34.523 B) | **28.095 ch** · `d9495c1d38a2` | **28.156 ch** · `a3693c3e84ec` ← **lo publicado en la pasada 50** |
+
+**La diferencia es exactamente 61 caracteres, y 61 es la longitud sin espacios de
+`Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>`.** ⇒ **El invariante MIT de
+la flota quita la atribución y el invariante AGPL no.** Ninguno está mal; **no son comparables**, y
+nada publicado decía cuál era cuál.
+
+🥇 **Y hay una razón de fondo que obliga a que la regla sea DEPENDIENTE DE FAMILIA, lo cual nadie
+había notado:** en el MIT la línea de copyright es **del licenciante** (dato variable, hay que
+quitarla); en el texto completo de GPL/AGPL/LGPL la primera línea de copyright es **de la FSF sobre
+el texto de la licencia** (constante, quitarla no aporta y rompe la comparación con quien no la
+quitó). **Publico mis cifras con la definición explícita al lado y recomiendo fijar: quitar
+atribución sólo en licencias de plantilla corta.**
+
+### 🥇🥇 `T51-2` — DETECTAR LA FAMILIA DE UNA LICENCIA POR SUBCADENA PRODUCE FALSOS POSITIVOS SISTEMÁTICOS, Y ME PILLÓ DOS VECES EN LA MISMA PASADA
+
+Mi detector buscaba `"gnu affero"` y `"gnu lesser"` en el cuerpo. **Falló en los dos sentidos:**
+
+| Repo | Mi veredicto por subcadena | Verdad (línea de **título** + SPDX) | Por qué falla |
+| --- | --- | --- | --- |
+| `eianlei/pydplan` | 🔴 «AGPL-3.0» | **GPL-3.0** | El texto de **GPL-3.0 nombra la AGPL 3 veces** (§13, «Use with the GNU Affero…») |
+| `subsurface/subsurface` | 🔴 «LGPL» | **GPL-2.0** | El texto de **GPL-2.0 recomienda la LGPL** en su párrafo final («use the GNU Lesser…») |
+
+**Contador medido como discriminador: un AGPL-3.0 real contiene `affero` ×16; un GPL-3.0 ×3; un
+GPL-2.0 ×0.** ⇒ **Nunca clasifiques por presencia de subcadena. Clasifica por la LÍNEA DE TÍTULO, y
+confirma con el SPDX por fichero.** Dos licencias de este plano habrían salido mal etiquetadas en
+una tabla que un cliente iba a leer.
+
+### 🥇🥇 `T51-3` — `tsegers/opendeco` NO ES «NOASSERTION» NI MIT: ES **MIT-0**, Y LA ARITMÉTICA DEL DIGEST LO DEMUESTRA
+
+La API de GitHub la etiqueta `NOASSERTION`. El fichero (939 B) pliega a **772 ch**, **87 por debajo**
+del MIT canónico (859). **Localicé la diferencia con `SequenceMatcher` antes de publicarla** (regla
+de la pasada 50) y cierra **exactamente**:
+
+| Operación | Δ caracteres |
+| --- | --- |
+| Título `MIT No Attribution Licence` en lugar de `MIT License` | **+23** |
+| 🔴 **Borrado de `,subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software`** | **−139** |
+| Línea añadida `SPDX-License-Identifier: MIT-0` | **+29** |
+| **Total** | **−87** ✅ cuadra con 859 → 772 |
+
+🟢 **Y el sentido jurídico es favorable, no adverso:** lo que falta es **toda la obligación de
+atribución**, así que MIT-0 es **más permisiva que MIT**. Es la licencia más cómoda del plano. ⚠️
+**Pero nótese el riesgo del atajo: un «digest distinto ⇒ sospechoso» la habría descartado.** El
+digest dice **que** difiere; sólo la localización dice **si importa** — y aquí importaba al revés.
+
+### 🔴🔴 `T51-4` — `$?` DESPUÉS DE UNA TUBERÍA ES EL ESTADO DEL ÚLTIMO MANDATO, Y MI PRIMER BARRIDO DE EXISTENCIA DIO rc=0 PARA UN REPO INVENTADO
+
+Escribí `git ls-remote … | head -1 | cut -c1-12` y leí `$?`. **El control negativo
+`NEGCTL51/does-not-exist-xyzzy` devolvió `rc=0`**, igual que los 10 repos vivos: el 0 era de `cut`.
+Repetido **sin tubería**, el control da **rc=128** y los 10 reales rc=0. ⇒ La pasada 49 ya había
+escrito «unpiped» en `T96-7` y **aun así caí**; lo dejo aquí con el número del control para que la 52
+lo vea ejecutado y no sólo recomendado. **La columna de rc de mi primer barrido no contenía
+información; sólo la de sha.**
+
+### 🥇🥇 `T51-5` — EL AUSENTE DEL ÍNDICE ERA UN **ALIAS**, NO UN REPO SIN INDEXAR, Y ESTUVE A UNA MEDICIÓN DE PUBLICAR LO CONTRARIO
+
+Un lote de 5 slugs a `search/repositories?q=repo:…` devolvió `total_count: 4`. Siguiendo
+`T34-1`/`T35-2` lo iba a anotar como «índice meramente obsoleto», **cuarta acepción conocida**.
+**Lo medí antes:**
+
+```
+subsurface/subsurface          HEAD a156ece900edc21e
+subsurface-divelog/subsurface  HEAD a156ece900edc21e   <- sha IDÉNTICO
+```
+
+⇒ **Es un alias/redirección** (prueba de renombrado de la pasada 50: shas de HEAD idénticos), y el
+índice conoce **sólo el canónico** — `total_count: 1` para un lote de esos dos slugs. **Mi hallazgo
+habría sido falso.** ⚠️ **Regla: CANONICALIZA EL SLUG antes de deducir cualquier cosa del silencio
+del índice.** Y además la cifra importa: el canónico tiene **3.242★**, no los 0 que yo tenía
+apuntados del slug alias.
+
+### 🔴 `T51-6` — «any later version» DENTRO DEL FICHERO DE LICENCIA ES PLANTILLA, NO CONCESIÓN
+
+`subsurface` trae `LICENSE` con el texto de GPL-2.0, que contiene **«any later version» ×2**. Leerlo
+como concesión daría «GPL-2.0-or-later» y **permitiría combinarlo con GPL-3.0**. La concesión real
+está en el **SPDX por fichero**: muestreé 60 ficheros fuente y **57 dicen `GPL-2.0` a secas** (3 sin
+etiqueta). ⇒ **GPL-2.0-only, y por tanto INCOMPATIBLE con `pydplan` (GPL-3.0) y con
+`Abysner`/`opendiving-api` (AGPL-3.0).** Esa frase de plantilla está en *todos* los ficheros
+GPL completos del mundo; **no concede nada.**
+
+### 🔴 `T51-7` — `OR` EN UNA CONSULTA DE `search/repositories` NO DEVUELVE LA UNIÓN: DEVUELVE RUIDO ORDENADO POR ESTRELLAS
+
+`q="dive log OR divelog OR dive shop in:name,description"` devolvió **14 de 14 falsos**: repos de
+propaganda política con miles de estrellas, una tienda de flores, un clon de Sephora y **otra vez el
+repo del guión de *Bee Movie***. Las tres consultas **por separado** devolvieron resultados limpios
+(`divelog` → `subsurface/subsurface` en el puesto 1). ⇒ **Una consulta por término, siempre.** Y
+nótese el patrón: **`danderfer/Comp_Sci_Sem_2` (guión de *Bee Movie*, 236★) es un falso positivo
+UNIVERSAL para cualquier plano que contenga «fly» o «dive».**
+
+### 🟢 Higiene de la pasada
+
+- **Invariante MIT v14** `eaf9b7a559ea`/859 reproducido en **2 propietarios nuevos** (`GasPlanner`,
+  `dive-deco`), banda cruda 1.065–1.072 B.
+- **Invariante AGPL-3.0** (con **mi** definición) `d9495c1d38a2`/28.095 en **5 repos / 3
+  propietarios** (`Abysner`, `ndc-clearance`, `opendiving`, `-web`, `-api`), todos a 34.523 B crudos.
+- **Apache-2.0**: `opendiving-ios` 11.344 B → **8.574 ch / `4abe94c24e18`**. ⚠️ **No coincide con el
+  `c3716932c584`/7.717 de la pasada 50, y por `T51-1` eso era esperable**: declaro el mío con su
+  definición y **no afirmo cuál es el canónico**.
+- **13 licencias leídas por bytes** desde `raw.githubusercontent.com` sobre **4 ramas × 13 nombres de
+  fichero**; **5 ausencias de licencia** declaradas sólo tras agotar las 52 combinaciones.
+- **Verificación registro-primero (`retail` `T35-1`) aplicada a un registro NUEVO, crates.io:**
+  `dive-deco` es **MIT en 57 de 57 versiones publicadas** (0.1.0 → 6.1.2), sin frontera de
+  relicenciamiento. **Resultado negativo y por eso útil: aquí el repo y el registro coinciden.**
+- **Control negativo de existencia** `NEGCTL51/does-not-exist-xyzzy` → rc=128; **control negativo de
+  censo** `NEGCTL51zzz-nonexistent-topic-xyzzy` → 0 repos.
+
+---
 
 ## 2026-12-10 — quincuagésima pasada (plano del intercambio de distribución: **el digest de licencia es una BANDERA, NO UN VEREDICTO** — tres discrepancias medidas, tres significados jurídicos distintos; un instrumento NUEVO que convierte «404 repetidos» en ausencia PROBADA; y el 403 de `repos/` resulta tan ambiguo como el 422 de `search/`)
 
