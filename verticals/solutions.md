@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -2654,3 +2654,41 @@ plataformas reales donde ese enchufe existe.
 - ⚠️ **`talifire/OpenSky2025_Airport_Slot_Adherence` es el único trabajo empírico de adherencia a
   franjas que encontré, y NO tiene licencia.** Es **citable** en un informe y **no reutilizable** en
   código. La distinción importa y hay que decírsela al cliente.
+
+## Dónde se enchufa el *gate* de indemnización por retraso ferroviario (2026-12-12, pasada 53)
+
+El *gate* de este plano responde a una sola pregunta: **dado (trayecto, operador, jurisdicción,
+minutos de retraso, precio pagado), ¿cuánto se debe?** No hay plataforma vertical ferroviaria con
+licencia que lo resuelva — así que se enchufa sobre tres capas que **sí** existen y están verificadas
+por bytes.
+
+| Capa | Plataforma real | Licencia (leída por bytes) | ★ | Qué aporta al *gate* |
+|---|---|---|---|---|
+| Itinerario **previsto** | [opentripplanner/OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner) | **LGPL-3.0-or-later** + atribución Apache-2.0 heredada (2.195 B, badge `NOASSERTION`) | 2.801 | La llegada **programada**, que es el minuto 0 del cálculo |
+| Llegada **real** | [MobilityData/gtfs-realtime-bindings](https://github.com/MobilityData/gtfs-realtime-bindings) | **Apache-2.0** | 446 | El retraso observado, en el único formato que casi todo operador publica |
+| Dato **del operador** | [public-transport/hafas-client](https://github.com/public-transport/hafas-client) | **ISC** | 374 | DB/ÖBB y otros HAFAS: la llegada que el operador reconocerá en una reclamación |
+| Venta y lugares | [mainmatter/reStations](https://github.com/mainmatter/reStations) | **Apache-2.0** | 8 | **La única implementación OSDM que existe**: `osdm rail` devuelve **1 repo en todo GitHub** |
+| Expediente de reclamación | [zammad/zammad](https://github.com/zammad/zammad) | **AGPL-3.0** | 6.199 | *Helpdesk* abierto donde vive el caso, el plazo y la prueba |
+| ERP / facturación del abono | [frappe/erpnext](https://github.com/frappe/erpnext) | **GPL-3.0** | 42.102 | Nota de crédito o reembolso contabilizado |
+
+### 🔴 La restricción que decide la arquitectura, y es dura
+
+**Ninguna de las seis es permisiva.** Dos copyleft fuertes (AGPL-3.0, GPL-3.0), dos débiles
+(LGPL-3.0), dos Apache-2.0/ISC en las capas de **formato**, no de decisión. ⇒ 📌 **El motor de
+reglas de indemnización hay que escribirlo NUEVO y mantenerlo PERMISIVO, y hablar con las
+plataformas por API/proceso separado.** Si el cálculo se mete dentro de Zammad como *plugin*, el
+resultado es AGPL-3.0 y **el cliente no se queda el motor**. Es la misma conclusión que esta KB
+publicó para otros planos, y aquí se repite con seis filas medidas.
+
+### ⚠️ Lo que un listado recomendaría aquí y no conviene tomar
+
+- **`odoo/odoo` (56.452★)** — badge **`NOASSERTION`**; su `LICENSE` en la rama **`20.0`** (⚠️ **no
+  `main`**) son **43.529 B** y empieza por *«For copyright information, please see the COPYRIGHT
+  file»*: **LGPL para Community, y Odoo Enterprise es propietario**. Es el recorte de siempre:
+  **preguntar qué licencia cubre el módulo que se entrega**, no la que cubre el núcleo.
+- **No hay plataforma ferroviaria de *passenger rights*.** Lo buscado y no encontrado, dicho con los
+  términos a la vista para que la próxima pasada no lo repita: `rail passenger rights` **1 repo**
+  (0★, sin licencia), `TAP TSI` **5**, `UIC 918` **4**, y **ningún** producto instalable.
+- 🔴 **`OpenRailAssociation/osrd` (685★) NO se puede enchufar sin leer `REUSE.toml`**: la API dice
+  `NONE`, el badge del README enlaza a un **404**, y la concesión real es **`LGPL-3.0-only`** —
+  *only*, que prohíbe subir de versión. Ver `repos/foundations.md` de esta pasada.

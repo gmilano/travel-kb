@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -4639,3 +4639,79 @@ Dos controles negativos a 0 antes de registrar cualquier número.
   activo del censo y la pasada 51 ya midió que es PolyForm Noncommercial — PROHÍBE el uso en
   consultoría.** Es exactamente el repo que un listado «top travel MCP» recomendaría y que Globant
   **no puede** facturar. Sigue siendo el mejor sitio donde leer cómo se modela el dominio.
+
+## El plano de los DERECHOS DEL PASAJERO FERROVIARIO — el plano se llama por su nombre OPERATIVO, no por el legal (2026-12-12, quincuagesimotercera pasada)
+
+**Cómo elegí el plano, y por qué casi lo elijo mal.** Lo nominó esta misma KB: `agents/top.md:3177`
+dice que el de **«derechos de pasajeros ferroviarios no aparece»**. Censo propio con límites de
+palabra y **tres controles negativos a 0**: `rail passenger rights` **0**, `delay repay` **0**,
+`TAP TSI` **0**, `UIC 918` **0**, `through-ticket` **0**, `Fahrgastrechte` **0**, `2021/782` **1**.
+🔴 **Antes descarté tres planos POR MEDICIÓN, no por memoria**: el del Reglamento (UE) 2024/1028
+está **tomado** (plano 13), el de accesibilidad también (`:1907`) y el de liquidación interlineal
+también (`:1379`).
+
+### 🥇🥇🥇 El titular: el NOMBRE LEGAL del deber no encuentra el código. El nombre OPERATIVO sí, 53 veces mejor
+
+| Término de censo | Qué es | `search/repositories` |
+|---|---|---|
+| `rail passenger rights` | el nombre **legal** del deber | **1** |
+| `delay repay` | el nombre **operativo** que usa el pasajero británico | **53** |
+| `train delay prediction` | la capa **adyacente** de ML | **386** |
+
+**Proporción 53:1 entre el nombre operativo y el legal, sobre el mismo deber.** El único repo que
+devuelve el término legal (`sujaysurendran/L2_rail-rights-agent`) es, además, **exactamente** el
+agente del plano — y tiene **0★ y ninguna licencia**. ⇒ 📌 **REGLA PARA LA FLOTA: censar un plano
+regulatorio por el nombre de la norma mide la literatura, no el software. Hay que censar el verbo
+que usa quien reclama.** Esto rompe, en una dirección nueva, la regla de `retail` sobre clasificar
+la población: **clasifiqué bien el enjambre (386 medido vs 420 ± 100 predicho, 1,09×) y fallé las
+DOS patas del deber**, porque el tamaño de una capa de deber no lo fija la importancia del deber,
+**lo fija el vocabulario que eligen los aficionados**.
+
+### Agentes y herramientas verificados — existencia por `ls-remote`, licencia leída por BYTES
+
+**16/16 vivos por `git ls-remote`; 2/2 controles inventados correctamente muertos.**
+
+| Agente / herramienta | Repo | Licencia (leída por bytes) | ★ | Último push | Qué hace |
+|---|---|---|---|---|---|
+| hermes-plugin-delayclaim | [DECRUX9812/hermes-plugin-delayclaim](https://github.com/DECRUX9812/hermes-plugin-delayclaim) | **MIT** (`master/LICENSE` 1.082 B → 1.020 B `fe2a9817987f`) | 7 | 2026-11-10 | Indemnización EU261/UK261 **calculada y trazada** como plugin. El más estrellado *on-plane* de todo el plano — y el censo del plano **no lo encontró** |
+| L2_rail-rights-agent | [sujaysurendran/L2_rail-rights-agent](https://github.com/sujaysurendran/L2_rail-rights-agent) | **NINGUNA** (11 nombres × `main`) | 0 | 2026-08-29 | Agente de derechos de disrupción ferroviaria: corpus de reglas **acotado por jurisdicción** + recuperador en vivo. **Es el agente del plano y no se puede usar** |
+| delay-repay-bot | [robevansuk/delay-repay-bot](https://github.com/robevansuk/delay-repay-bot) | **MIT** (`master/LICENSE` 1.060 B → 1.020 B) | 2 | **2017-03-16** | Automatiza reclamaciones sobre OpenLDBWS. **Nueve años sin push** |
+| distant-signal | [Distant-Signal/distant-signal](https://github.com/Distant-Signal/distant-signal) | **AGPL-3.0** (34.523 B, texto canónico) | 2 | 2026-12-11 | Compañero ferroviario UK: estado de línea, seguimiento de tren y trayecto. **Vivo, y el copyleft más fuerte del plano** |
+| delay-repay-skill | [gereonelvers/delay-repay-skill](https://github.com/gereonelvers/delay-repay-skill) | **NINGUNA** | 1 | 2026-11-13 | *Agent Skill* que reclama Delay Repay por trenes demorados/cancelados |
+| niejedzie | [bitgeese/niejedzie](https://github.com/bitgeese/niejedzie) | **NINGUNA** | 0 | 2026-04-12 | Rastreador de retrasos de **PKP (Polonia)** en tiempo real. **El único artefacto no anglosajón del plano** |
+| northern-rail-delay-repay | [Spiruel/northern-rail-delay-repay](https://github.com/Spiruel/northern-rail-delay-repay) | **MIT** (1.072 B → 1.020 B) | 1 | 2026-12-01 | Delay Repay para Northern. **El push más reciente del *tier* aficionado** |
+| delay-repay-ledger | [suploket97/delay-repay-ledger](https://github.com/suploket97/delay-repay-ledger) | **MIT** (1.083 B → 1.020 B) | 0 | 2026-09-28 | Libro de reclamaciones presentadas |
+| delay-repay-sweeper | [ejwmcdonagh/delay-repay-sweeper](https://github.com/ejwmcdonagh/delay-repay-sweeper) | **MIT** (1.089 B → 1.020 B) | 0 | 2026-06-26 | Barrido de trayectos elegibles |
+| delay_repay_automation | [olethalai/delay_repay_automation](https://github.com/olethalai/delay_repay_automation) | **MIT** (1.073 B → 1.020 B) | 0 | **2016-12-11** | Automatización. **Diez años exactos sin push** |
+
+### ⛔ Lo que NO escribo como agente de este plano, y por qué
+
+- **`magnusmorton/DelayRepay` (2★, BSD-3-Clause)** — se llama *DelayRepay* y **no tiene nada que ver
+  con trenes**: es un reemplazo de NumPy para GPU que fusiona *kernels* por evaluación diferida.
+  **Homónimo exacto del término central del plano**, y sale **segundo por estrellas** en el censo.
+  Si se acepta el orden por estrellas sin leer la descripción, **el artefacto más visible del plano
+  es un compilador de álgebra lineal.**
+- **`PavanVkAlapati/Credit_EDA_Assigment` (3★)** — *primero* por estrellas en `delay repay`, y es un
+  trabajo de clase sobre **morosidad crediticia** (`repay loans`). **El techo nominal del plano es
+  un ejercicio de riesgo de crédito.**
+- **`alebelcor/amx-tracker` (1★)**, rastreador de tarifas de Aeroméxico: real y *on-plane* para
+  `travel`, pero **aéreo y de precio**, no ferroviario ni de indemnización.
+
+### 🔴 Una clase NUEVA para esta KB: el censo ya contiene repos ESCRITOS POR AGENTES, y se detectan por la RAMA POR DEFECTO
+
+**Dos de los 53 repos de `delay repay` tienen como rama por defecto una rama de sesión de agente**,
+que nunca se fusionó a una rama principal y quedó como `default_branch`:
+
+| Repo | Rama por defecto | Licencia |
+|---|---|---|
+| [samwarb/delay-repay](https://github.com/samwarb/delay-repay) | `claude/skip-permissions-check-srnws` | **NINGUNA** |
+| [whabbot/delay-repay-me](https://github.com/whabbot/delay-repay-me) | `claude/ecstatic-heisenberg-c1auf3` | **NINGUNA** |
+
+**Medido con las patas negativas puestas, que es lo que lo hace una medición y no una anécdota:**
+`delay repay` **2 de 53 (3,8%)**; `train delay prediction` **0 de 100**; `delay compensation
+tracking` **0 de 11**. ⇒ 🥇 **Los repos de autoría agentic se concentran en la capa del DEBER, no en
+la del ENJAMBRE**, y **2 de 2 no llevan licencia**. Lo reconocí porque el esquema de nombre
+`claude/<adjetivo>-<apellido>-<id>` **es el mismo que recibió la rama de esta sesión**. ⇒ 📌
+**INSTRUMENTO PARA LA FLOTA: `default_branch` que empieza por `claude/`, `codex/` o `cursor/` es un
+marcador barato de código agentic abandonado. Publicarlo junto al recuento, porque entra en los
+censos y baja la tasa de concesión sin que nadie lo note.**

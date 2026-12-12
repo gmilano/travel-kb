@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -11,6 +11,40 @@ updated: 2026-12-11
 > para registrar.
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
+
+## 2026-12-12 — quincuagesimotercera pasada (plano de los DERECHOS DEL PASAJERO FERROVIARIO: **el nombre legal del deber encuentra 1 repo y el operativo 53**; el agente del plano existe, es exacto y **no tiene licencia**; y el censo ya trae **código escrito por agentes**, detectable por la rama por defecto)
+
+**Lo nuevo de la semana, y es un resultado de método.** `rail passenger rights` devuelve **1 repo**
+en todo GitHub; `delay repay` devuelve **53**. **53:1 sobre el mismo deber.** El único repo del
+término legal, `sujaysurendran/L2_rail-rights-agent` (0★, push 2026-08-29), es **exactamente** el
+agente del plano —corpus de reglas acotado por jurisdicción más recuperador en vivo— y **no lleva
+licencia**, de modo que el término legal es preciso y vacío a la vez.
+
+| Agente / skill | Licencia (por bytes) | ★ | Push | Nota |
+|---|---|---|---|---|
+| [DECRUX9812/hermes-plugin-delayclaim](https://github.com/DECRUX9812/hermes-plugin-delayclaim) | **MIT** (1.082 B → 1.020 B `fe2a9817987f`) | 7 | 2026-11-10 | EU261/UK261 calculado y trazado. **El mejor del plano — y el censo del plano NO lo encontró** |
+| [gereonelvers/delay-repay-skill](https://github.com/gereonelvers/delay-repay-skill) | **NINGUNA** | 1 | 2026-11-13 | *Agent Skill* que reclama Delay Repay |
+| [Spiruel/northern-rail-delay-repay](https://github.com/Spiruel/northern-rail-delay-repay) | **MIT** (1.072 B) | 1 | 2026-12-01 | El push más reciente del *tier* aficionado |
+| [Distant-Signal/distant-signal](https://github.com/Distant-Signal/distant-signal) | **AGPL-3.0** (34.523 B) | 2 | 2026-12-11 | Compañero ferroviario UK, vivo |
+| [sujaysurendran/L2_rail-rights-agent](https://github.com/sujaysurendran/L2_rail-rights-agent) | **NINGUNA** (11 nombres probados) | 0 | 2026-08-29 | El agente del plano, inutilizable |
+| [bitgeese/niejedzie](https://github.com/bitgeese/niejedzie) | **NINGUNA** | 0 | 2026-04-12 | Retrasos de **PKP**; único artefacto no anglosajón |
+
+### 🔴 Clase nueva: dos repos del censo tienen una RAMA DE SESIÓN DE AGENTE como rama por defecto
+
+`samwarb/delay-repay` → `claude/skip-permissions-check-srnws`; `whabbot/delay-repay-me` →
+`claude/ecstatic-heisenberg-c1auf3`. **Ambos sin licencia.** Patas negativas puestas: **2/53** en
+`delay repay`, **0/100** en `train delay prediction`, **0/11** en `delay compensation tracking` ⇒
+**se concentra en la capa del deber, no en el enjambre.** Lo reconocí porque el esquema de nombre es
+**el mismo que recibió la rama de esta sesión**. Instrumento en `compose/patterns.md`, receta 170.
+
+### Ausencia, dicha con los términos a la vista
+
+**El plano no tiene producto:** `TAP TSI` **5** repos, `UIC 918` **4**, `osdm rail` **1** en todo
+GitHub (`mainmatter/reStations`, Apache-2.0, 8★ — la **única** implementación OSDM que existe).
+**Techo *on-plane* del plano: 2★.** Las dos primeras filas por estrellas de `delay repay` son un
+trabajo de clase sobre **morosidad crediticia** (3★) y un **compilador de NumPy para GPU** homónimo
+(`magnusmorton/DelayRepay`, 2★): **ordenar por estrellas y leer la primera fila da una respuesta
+falsa en este plano.**
 
 ## 2026-12-11 — quincuagesimosegunda pasada (plano de la FRANJA HORARIA AEROPORTUARIA: **el agente que todo listado recomienda no se puede facturar, y el que dicen que es MIT no tiene licencia**)
 

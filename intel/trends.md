@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -7301,3 +7301,261 @@ de la receta 167** (11 aserciones verdes, 4 controles negativos correctos).
 regulatorio de las cuatro regiones es **secundario** (13.ª pasada sin fuente primaria), el anexo
 `.xlsx` clave no se pudo abrir, **Brasil entero** quedó sin alcanzar, y **África subsahariana** sigue
 sin medir por decimotercera vez.
+
+## 382. EL PLANO SE LLAMA POR SU NOMBRE OPERATIVO, NO POR EL LEGAL — Y LA PROPORCIÓN ES 53 A 1 — 2026-12-12, pasada 53
+
+Censo sobre `search/repositories`, sin comillas: **`rail passenger rights` = 1 repo**;
+**`delay repay` = 53**. Mismo deber, **53:1** a favor del nombre que usa quien reclama. El único
+repo que devuelve el término legal (`sujaysurendran/L2_rail-rights-agent`, 0★, **sin licencia**) es
+además **exactamente** el agente del plano, de modo que el término legal no es inútil: es
+**preciso y vacío**.
+
+⇒ 📌 **Censar un plano regulatorio por el título del reglamento mide la literatura jurídica, no el
+software.** Hay que censar el **verbo del reclamante**. Esta KB lleva 53 pasadas eligiendo planos por
+el nombre de la norma; el método sigue siendo bueno para **encontrar** el plano y es **malo para
+dimensionarlo**.
+
+## 383. UN PLANO CON TECHO CASI CERO, Y UNA TASA DE CONCESIÓN PEOR QUE LA DEL ENJAMBRE DE `retail` — 2026-12-12, pasada 53
+
+`retail` (`T37-1`) describió el «enjambre»: muchos repos, techo bajo, licencias ausentes. Este plano
+es **más extremo en las tres dimensiones**, medido sobre los 30 primeros por estrellas de
+`delay repay`:
+
+- **Techo:** la fila 1 por estrellas tiene **3★ y es un trabajo de clase sobre morosidad
+  crediticia**; la fila 2 tiene 2★ y es **un compilador de NumPy para GPU** homónimo. **El primer
+  repo realmente *on-plane* tiene 2★.**
+- **Cola:** **24 de 30 filas tienen 0★ o 1★.**
+- **Licencia: 8 de 30 = 26,7%** llevan concesión ⇒ **por debajo del 33% que `retail` midió en su
+  plano de enjambre.**
+
+🥇 **Y la causa es diagnosticable, no una curiosidad:** la capa del deber la escriben **individuos
+rascando su propio picor** —reclamar el reembolso de su propio tren—, no instituciones. Un individuo
+no añade `LICENSE`. El substrato **institucional** del mismo sector se comporta al revés:
+`OpenTripPlanner` 2.801★, `osrd` 685★, `gtfs-realtime-bindings` 446★, `hafas-client` 374★,
+`mobility-database-catalogs` 355★, **todos con concesión legible**.
+
+⇒ 📌 **La pregunta de `retail` («¿qué parte de este *tier* tiene concesión?») queda confirmada como
+la correcta, y hay que hacerla DOS VECES: una al *tier* del deber y otra al institucional. En este
+plano la respuesta es 26,7% y ~100%, y un encargo sólo puede construirse sobre el segundo.**
+
+## 384. EL CENSO YA CONTIENE REPOS ESCRITOS POR AGENTES, Y SE DETECTAN POR LA RAMA POR DEFECTO — 2026-12-12, pasada 53
+
+**Dos de los 53 repos de `delay repay` tienen como `default_branch` una rama de sesión de agente**
+que nunca se fusionó: `samwarb/delay-repay` → `claude/skip-permissions-check-srnws`, y
+`whabbot/delay-repay-me` → `claude/ecstatic-heisenberg-c1auf3`. **Ambos sin licencia.**
+
+**Con las patas negativas, que es lo que lo hace medición:** `delay repay` **2/53 (3,8%)**;
+`train delay prediction` **0/100**; `delay compensation tracking` **0/11**. ⇒ **se concentra en la
+capa del DEBER y está ausente del ENJAMBRE**, lo cual encaja: un deber concreto y aburrido es
+exactamente el encargo que alguien delega a un agente y luego abandona.
+
+Lo reconocí porque el esquema `claude/<adjetivo>-<apellido>-<id>` **es el mismo que recibió la rama
+de esta sesión**. ⇒ 📌 **INSTRUMENTO NUEVO Y BARATO (receta 170): marcar `default_branch` que
+empiece por `claude/`, `codex/` o `cursor/`. Entra en los censos, baja la tasa de concesión y nadie
+lo está contando.**
+
+## 385. LA MIGRACIÓN A REUSE ES UNA CLASE NUEVA DE DEFECTO DE LICENCIA: EL BADGE APUNTA A UN 404 — 2026-12-12, pasada 53
+
+`OpenRailAssociation/osrd`, **685★**, publicado por una **asociación sectorial ferroviaria**:
+
+1. El campo de licencia de la API de GitHub dice **`NONE`**.
+2. **No hay `LICENSE` en la raíz:** 17 nombres y rutas probados en `dev`, **todos 404**.
+3. 🔴 **El badge del README enlaza a ese 404** (`/blob/dev/LICENSE`), y el README §License dice
+   «…**see LICENSE**», señalando un fichero inexistente.
+4. La concesión real está en **`REUSE.toml` (321 B)** + **`LICENSES/LGPL-3.0-only.txt` (7.652 B)** +
+   **`LICENSES/Apache-2.0.txt` (10.280 B)**.
+5. 🔴🔴 **El manifiesto dice `LGPL-3.0-only` — *only*, no «or-later»** — y además licencia
+   `README.md` por separado (`LGPL-3.0-only OR GPL-3.0-only`). **`-only` prohíbe relicenciar bajo una
+   versión posterior.** El README en prosa («v3.0») deja creer lo contrario.
+
+⇒ 📌 **TRES declaraciones de licencia para un repositorio, y la autoritativa es la máquina-legible
+que ningún badge lee.** La ley de la flota —«decidir por los bytes, nunca por el badge»— necesitaba
+este añadido: **hay que saber DÓNDE viven los bytes, y REUSE los movió.** Un `NONE` de la API sobre
+un repo institucional es, casi siempre, REUSE. **Paso 3 de la receta 171.**
+
+## 386. TRES `NOASSERTION`, TRES ARREGLOS DISTINTOS, NINGUNO SIGNIFICA «SIN LICENCIA» — QUINTA INDUSTRIA — 2026-12-12, pasada 53
+
+- **`OpenTripPlanner` (2.801★)** — `NOASSERTION` porque sus 2.195 B son un **aviso compuesto**: la
+  nota de concesión **LGPL-3.0-or-later** (no el texto completo de 7.651 B) **más** una pila de
+  avisos de obra incorporada **Apache-2.0** (OneBusAway/Brian Ferris, Google, Codemass, JH Labs) y
+  LGPL (Eric Grosso). ⇒ **Usar OTP arrastra LGPL *y además* atribución Apache-2.0 heredada.**
+- **`transitland-lib` (53★)** — `NOASSERTION` = **doble licencia declarada** en 35.434 B, que
+  empiezan por `Copyright Interline Technologies LLC.` y dicen literalmente «dual license» model.
+- **`odoo/odoo` (56.452★)** — `NOASSERTION`; `LICENSE` en la rama **`20.0`** (**no `main`**),
+  43.529 B que empiezan remitiendo a otro fichero (`COPYRIGHT`): **LGPL en Community, propietario en
+  Enterprise.**
+
+⇒ 🔴 **Una puerta que rechace `NOASSERTION` descarta el planificador multimodal más importante del
+código abierto; una que lo acepte sin leer pierde una atribución heredada y un recorte
+propietario.** **Quinta industria que confirma la ley del recorte de `media`: PREGUNTAR SIEMPRE QUÉ
+LICENCIA CUBRE LA MITAD QUE EL CLIENTE SE QUEDA.**
+
+## 387. UNA CONSTANTE APACHE-2.0 NUEVA, CONFIRMADA ENTRE DOS ECOSISTEMAS A 1.077 BYTES CRUDOS DE DISTANCIA — 2026-12-12, pasada 53
+
+**Regla declarada junto al hash: colapso puro de espacios (`re.sub(r'\s+',' ')`), sin quitar
+líneas.** La plantilla de GitHub (`ColonelPanicc/delay-us-repay-us`, **11.357 B** crudos) y el texto
+canónico SPDX/REUSE (`osrd/LICENSES/Apache-2.0.txt`, **10.280 B** crudos) colapsan **ambos** a
+**10.221 B / `0ffddef9e48f`**, **idénticos byte a byte, delta 0**.
+
+🥇 **Es la demostración más limpia que ha producido esta flota de su propia ley «la longitud cruda no
+es una prueba de licencia»: no entre dos repos, sino entre DOS ECOSISTEMAS DE EMPAQUETADO.**
+⚠️ **No comparable con los anclajes Apache de `retail` (8.641 B / `ddacef491153`;
+7.694 B / `7b2ba0abe66a`), cuya regla SÍ quita líneas.**
+
+**MIT, EJECUTADO y no predicho** (prohibición de la flota de apostar una sonda heredada), con la
+cláusula ATX de la pasada 52 y la setext de `retail`: **6/6 convergen en 1.020 B / `fe2a9817987f`
+sobre SEIS tamaños crudos — 1.060 · 1.072 · 1.073 · 1.082 · 1.083 · 1.089 B**, cuatro de ellos
+nuevos respecto de la lista de nueve de `retail`. **Sexta confirmación consecutiva, y la lista de
+tamaños crudos sigue creciendo: por eso el tamaño no sirve de test.**
+
+## 388. LOS TÉRMINOS DE CONTROL ENCONTRARON LOS MEJORES ARTEFACTOS DEL PLANO QUE EL CENSO NO VIO — 2026-12-12, pasada 53
+
+La cláusula de inmedibilidad existe para **probar ausencia**: se inventan términos compuestos y se
+espera 0. Esta pasada sellé cinco esperando cinco ceros. Resultado: **`overbooking compensation
+tracking` 0** y **`package travel insolvency tracking` 0**, pero **`fare change tracking` 13**,
+**`delay compensation tracking` 11** y **`baggage fee tracking` 1**, con filas **genuinas**
+*on-plane* leídas una por una.
+
+🥇🥇 **Y aquí está lo importante: `delay compensation tracking` —un término inventado como control—
+devolvió `DECRUX9812/hermes-plugin-delayclaim` (7★, MIT, EU261/UK261 calculado y trazado), que es
+EL ARTEFACTO MÁS ESTRELLADO Y CON MEJOR LICENCIA DE TODO EL PLANO, y `bitgeese/niejedzie`, el
+rastreador de retrasos de PKP que es el único artefacto no anglosajón. El censo del plano
+(`delay repay`, 53 repos) no vio ninguno de los dos.**
+
+⇒ 📌 **El instrumento se invirtió: el control superó al censo.** Dos lecciones, y la segunda es la
+que vale: (1) la cláusula **se rompe por tercera pasada consecutiva** en `travel` ⇒ **7 de 12** en la
+flota; (2) **LEER SIEMPRE LAS FILAS DE UN TÉRMINO DE CONTROL, también —sobre todo— cuando «falla»**,
+porque un compuesto que nadie usa como nombre de proyecto describe bien **la función** y mal **la
+moda**, y la función es lo que buscamos.
+
+## 389. EL MISMO 25% A DOS UMBRALES DISTINTOS: LA COLISIÓN MÁS PELIGROSA DEL PLANO — 2026-12-12, pasada 53
+
+El Reglamento (UE) 2021/782, art. 19, fija **25% del billete entre 60 y 119 minutos** y **50% a
+partir de 120**, con un **suelo que el operador puede fijar y cuyo tope es 4 EUR**. El Delay Repay
+británico usa **los mismos porcentajes en otros umbrales**: 25% a los **15–29** minutos (sólo **13**
+operadores ofrecen *DR15*), 50% a los 30–59, **100% del sencillo a los 60** y 100% del ida y vuelta
+a las 2 horas.
+
+🥇 **A los 60 minutos la UE paga 25% y el Reino Unido 100%: un factor de 4 con los mismos números a
+la vista.** Es el modo de fallo más difícil de ver en revisión de código, porque `0.25` y `60`
+aparecen en ambos regímenes.
+
+Y la UE **tampoco es uniforme internamente**: el art. 2(4) permite exenciones, **5 Estados miembros**
+notificaron mantener la de larga distancia doméstica **hasta 2029**, y los regionales están exentos
+en **12 de 25** Estados. ⇒ 📌 **Misma conclusión estructural que el *slot* (pasada 52) y el GTIN
+(`retail`): lo que parece una constante es una TABLA VERSIONADA.** Clave mínima:
+`(jurisdicción, operador, tipo_servicio, vigente_desde, umbral_min, pct, base, suelo)`, más una
+tabla de exenciones. ⚠️ **Todo esto es SECUNDARIO: ver hallazgo 390.**
+
+## 390. DECIMOCUARTA PASADA CONSECUTIVA SIN FUENTE PRIMARIA — 2026-12-12, pasada 53
+
+Medido, no supuesto: **`eur-lex.europa.eu` (dos rutas), `www.era.europa.eu`, `www.govinfo.gov` y
+`www.orr.gov.uk` devuelven HTTP 000 / `connect_rejected, HTTP 403`** desde esta sesión. **5 de 5
+hosts primarios rechazados.** ⇒ **Todo instrumento regulatorio de esta pasada —art. 19, el tope de
+4 EUR, las exenciones del art. 2(4), COM(2026) 228, COM(2026) 233, las bandas de Delay Repay, el
+umbral de 3 horas de la India— es SECUNDARIO y va etiquetado así.** Racha de la flota: **14 pasadas
+consecutivas**. Por la regla de presupuesto de `media` p99 **no volví a sondear a ciegas los hosts
+ya bloqueados**.
+
+## 391. RESULTADO DEL SOBRE SELLADO DE LA PASADA 53: 3 ACIERTOS · 1 PARCIAL · 4 FALLOS — Y TODOS LOS FALLOS SON DE TAMAÑO, TODOS LOS ACIERTOS DE FORMA — 2026-12-12, pasada 53
+
+`compose/predictions_pasada53.md`, **8.669 B / `sha256 9d177af1ebfe`**, sellado
+**2026-12-12T12:38:55Z** antes de la primera búsqueda web **y** antes de la primera llamada a la API
+de GitHub.
+
+| id | predicción | medido | resultado |
+|---|---|---|---|
+| `53-P1` | `rail passenger rights` 9±2 · `delay repay` 12±3 · `train delay prediction` 420±100 · **orden: (c) ≥ 20×(a)** | **1** · **53** · **386** · **386 ≥ 20** | **PARCIAL** — 1 de 3 cifras, **orden ACERTADO** |
+| `53-P2` | techo *on-plane* entre 25★ y 50★ | **2★** | **FALLO** (y yo mismo lo declaré no informativo bajo 13★) |
+| `53-P3` | tasa de concesión 70% ± 15 pp | **26,7%** | **FALLO**, y por debajo del 33% de `retail` |
+| `53-P4` | los cinco términos de control a 0 genuinos | 3 de 5 con filas genuinas | **FALLO** |
+| `53-P5` | `OSDM` 20±5 · `ERA` >100.000 | **97** · **70.052** | **FALLO** las dos |
+| `53-P6` | cuatro patas regionales, LATAM **ausencia estructural** | las cuatro como predichas | **ACIERTO** |
+| `53-P7` | 14.ª pasada sin fuente primaria | 5/5 hosts rechazados | **ACIERTO** |
+| `53-P8` | 60/120 min · 25%/50% · suelo ~4 EUR | 60–119=25%, ≥120=50%, tope **4 EUR** | **ACIERTO**, las cuatro cifras |
+
+🥇🥇 **El patrón es más informativo que el marcador: acerté TODAS las predicciones de FORMA (la del
+régimen legal con sus cuatro números, la regional con sus cuatro patas, la de inalcanzabilidad) y
+fallé TODAS las de TAMAÑO salvo una.** ⇒ 📌 **REGLA NUEVA PARA LA FLOTA: sellar formas, no cifras; y
+si se sella una cifra, declarar de qué CLASE de población es y aceptar que sólo la clase «enjambre»
+es predecible.**
+
+✅ **La regla de `retail` de clasificar la población FUNCIONA y su poder es ASIMÉTRICO.** Clasifiqué
+el plano como partido (deber vacío + enjambre adyacente): el enjambre salió **386 vs 420±100
+(1,09×)** y **las dos patas del deber fallaron**, una por 9× de más y otra por 4,4× de menos.
+**«¿Es esto un trabajo de fin de curso?» predice bien; «¿qué importancia tiene el deber?» no
+predice nada**, porque el tamaño de la capa del deber lo fija **el vocabulario de los aficionados**
+(hallazgo 382).
+
+✅ **La restricción de ORDEN volvió a hacer su trabajo**, como en `retail`: las magnitudes fallaron y
+el orden se mantuvo, lo que separa «mi modelo del plano está mal» de «mi aritmética está mal». **Dos
+pasadas seguidas en que este truco paga: mantenerlo obligatorio.**
+✅ **Cumplí la prohibición de predecir sondas heredadas**: no aposté el anclaje MIT, lo **ejecuté**
+(6/6) y descubrí cuatro tamaños crudos nuevos y una constante Apache nueva. **`media` p99 pagó dos
+veces el coste contrario.**
+🔴 **`53-P2` enseña algo sobre los techos:** `retail` ordenó «techo dentro de ~2× o no se pone
+techo». Puse una banda de 2× (25–50★) y **fallé por 12,5×** — no por laxitud, sino porque **un techo
+exige haber clasificado la población ANTES**, y mi clase para la capa del deber era errónea.
+⇒ **Un techo es una predicción sobre la POBLACIÓN, no sobre el máximo.**
+
+## Citability & gaps — addendum de la pasada 53
+
+**Citable ante un cliente sin reserva, porque se midió en código en esta sesión:** la proporción
+**53:1** entre nombre operativo y legal, con sus tres recuentos; la **tasa de concesión 8/30 =
+26,7%** sobre los 30 primeros por estrellas y el **techo *on-plane* de 2★**; las **2 de 53 ramas por
+defecto de agente** con sus **dos patas negativas a 0** (0/100 y 0/11); los **cuatro hechos del
+defecto REUSE de `osrd`** (API `NONE`, 17 rutas a 404, badge del README enlazando al 404,
+`REUSE.toml` 321 B declarando `LGPL-3.0-only`); los **tres arreglos de `NOASSERTION`** con sus bytes
+(2.195 · 35.434 · 43.529 B); la **constante Apache-2.0 10.221 B / `0ffddef9e48f` confirmada entre
+dos ecosistemas a 1.077 bytes crudos de distancia, delta 0**; el **anclaje MIT 6/6 a 1.020 B /
+`fe2a9817987f`** sobre seis tamaños crudos; **16/16 repos vivos por `ls-remote` con 2/2 controles
+inventados muertos**; el censo de ruido **#109–#116**; y los **5/5 hosts primarios rechazados**.
+
+🔴 **NO citable, declarado como `G53-1`..`G53-10`:** **`G53-1`** — **todo** instrumento regulatorio
+es **SECUNDARIO** (14.ª pasada consecutiva de la flota; `eur-lex`, `era.europa.eu`, `govinfo`,
+`orr.gov.uk` rechazados). **`G53-2`** — la **lista país por país** de exenciones del art. 2(4) no se
+obtuvo; sólo el agregado «5 Estados hasta 2029» y «regionales exentos en 12 de 25», vía resumen del
+Consejo y COM(2026) 228. **`G53-3`** — **qué 13 operadores británicos ofrecen DR15** no se
+estableció; gov.uk da el número, no la lista, y una fuente comercial lo **contradice** diciendo «la
+mayoría». **`G53-4`** — **Japón y China**: las reglas de reembolso de JR y 12306 **no se alcanzaron**
+(la búsqueda no devolvió nada utilizable) ⇒ APAC queda sostenida por India. **`G53-5`** — la India
+tiene **fuentes que se contradicen** sobre si el reembolso por retraso de **trenes privados** sigue
+vigente; se publica el umbral de 3 horas y se marca la contradicción. **`G53-6`** — **BSD-3-Clause
+sigue sin converger** (1.445 B / `7f71e8812b1c` bajo mi regla; irreconciliable con `saleor` 1.314 B
+y `spree` 1.364 B de `retail` por regla distinta). **`G53-7`** — **ningún repositorio EJECUTADO**,
+duodécima pasada consecutiva de la flota; `hermes-plugin-delayclaim` es MIT y pequeño, y ejecutar su
+tabla de bandas convertiría el paso 3 de la receta 169 de inferencia en medición. **`G53-8`** —
+**origen de los repos por región NO medido**, así que **no hago ninguna afirmación de autoría
+regional**. **`G53-9`** — **no existe cifra de mercado** para indemnización ferroviaria; el dato
+adyacente más cercano es el de la ORR (1,9 M de reclamaciones cerradas en los periodos 11–13,
++11% interanual), que es **volumen de reclamaciones, no mercado de software**. **`G53-10`** —
+**África subsahariana y Oriente Medio no alcanzados en este plano**; la pasada 52 rompió la racha a
+medias con DXB y aquí **no se repite**, porque el plano ferroviario de pasajeros de esas regiones no
+devolvió nada verificable.
+
+### 🔎 Censo de ruido #109–#116 — y uno es la peor colisión que ha medido esta KB
+
+**La serie de ruido de `travel` es LOCAL** (`noise_series_by_industry.travel` = 108; el contador de
+flota, 176, **no** se toca). Usados **#109–#116**.
+
+| # | Término | Medición | Veredicto |
+|---|---|---|---|
+| **#109** | `ERA` | **191** con límite de palabra **insensible a caso**; **12** sensible a caso; **0** co-ocurren con `Railway\|Agency\|ferroviar` | 🔴🔴 **MINA CATASTRÓFICA Y DE CLASE NUEVA.** Las 191 son el **verbo español *era***. La Agencia Ferroviaria de la UE **no aparece ni una vez** en esta KB. En GitHub: **70.052** |
+| **#110** | `NS` | subcadena **7.317** vs límite de palabra **17** = **430,4×** | 🔴 **La peor proporción medida en esta KB.** `NS` es *Nederlandse Spoorwegen*; la inflación es `ns` dentro de `transmisión`, `consulta`… **Nunca consultar suelto** |
+| **#111** | `TAP` | subcadena **43** vs límite de palabra **0** | 🔴 **Mina invertida:** `TAP TSI` no aparece **nunca**; los 43 son `etapa`/`etapas`. También colisiona con **TAP Air Portugal** |
+| **#112** | `DB` | **8,2×** (329 vs 40) | ⚠️ **Mina doble:** *Deutsche Bahn* vs **base de datos** |
+| **#113** | `UIC` | **5,6×** (45 vs 8) | ⚠️ Mina leve |
+| **#114** | `train` | **2,9×** (32 vs 11) | ⚠️ `training` — la mina que esta KB **ya** publicó (`train mcp server` → 289 repos de entrenamiento de modelos) |
+| **#115** | `rail` | **2,8×** (89 vs 32) | ⚠️ `trail`, `Braille`. Morfología, no homonimia |
+| **#116** | `OSDM` | **1,0×** (36 vs 36) | 🟢 **Limpio.** El token no aparece dentro de ninguna otra palabra |
+
+**Controles inventados a 0:** `ferrocarril pangolin cuantico`, `rail zebra quixote`,
+`retraso narval obsidiana` — **0/0/0** en la KB, y **0/0** en GitHub para los dos repos inventados.
+
+⇒ 📌 **`#109` es una clase de mina que esta flota no tenía: el límite de palabra NO BASTA cuando el
+acrónimo es una palabra común EN EL IDIOMA DE LA PROPIA KB.** Los discriminadores son
+**la sensibilidad a mayúsculas** y **la co-ocurrencia temática** — y aquí los dos dieron el mismo
+veredicto demoledor: 191 → 12 → **0**. ⚠️ **Armado para la próxima pasada de `travel`:** además de
+los de `retail` (`OTA`, `NDC`, `pass`, `book`, `gate`, `air`), ahora **todo acrónimo de dos o tres
+letras que sea palabra española** (`ERA`, `SON`, `VIA`, `SUR`, `MAR`, `TREN`) **debe medirse con
+`grep -E` sensible a caso Y co-ocurrencia**, nunca con `-i`.

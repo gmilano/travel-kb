@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -2506,6 +2506,28 @@ pasada 51 dejó para el *gate* de superficie, y por el mismo motivo.
 `SMART`; y el listado vigente de aeropuertos con control de franjas por nivel. Silencio aquí
 significa **no medido**, no ausencia.
 
+
+#### Pasada 53 — derechos del pasajero ferroviario: 🔴 NO HAY DEBER, HAY UNA PROMESA DISCRECIONAL — Y DOS PROYECTOS DE LEY QUE NO SON LEY
+
+**Estados Unidos no tiene régimen legal de indemnización por retraso ferroviario.** No existe un
+equivalente del Reglamento (UE) 2021/782: no hay umbral, ni porcentaje, ni plazo exigible. Lo que
+hay es el **compromiso de servicio de Amtrak**, y su verbo es decisivo: la compensación **«may» be
+offered** —puede ofrecerse— en forma de puntos *Guest Rewards*, un vale de transporte y/o un
+reembolso del tramo afectado. **Discrecional caso por caso, no un derecho.**
+
+📌 **La consecuencia para un encargo, y es lo contrario de lo que un listado diría.** En EMEA el
+entregable es un **motor de cumplimiento**; aquí **no hay nada que cumplir**, así que el entregable
+es **un motor de política comercial**: decidir a quién compensar, con cuánto y por qué, de forma
+consistente y auditable, porque **la discrecionalidad sin registro es el riesgo reputacional**. La
+unidad de facturación no es «reclamación procesada» sino **«regla de gracia aplicada y justificada»**.
+
+⚠️ **Hay movimiento legislativo y NO es ley** (declarado así a propósito): una propuesta de *rail
+passenger bill of rights* (Rep. Gottheimer) exigiría **reembolso íntegro automático** en cancelación
+o retraso **superior a 3 horas**, y la *Ending Passenger Rail Forced Arbitration Act* —reintroducida
+en ambas cámaras— prohibiría a Amtrak el arbitraje obligatorio. La Rail Passengers Association pide
+que la **FRA** asuma el papel que la FAA tiene en el aéreo y fije niveles de compensación.
+**Ninguna de las tres está aprobada**; las fuentes no confirman su estado y son **secundarias**
+(`G53-1`). ⇒ **Vender preparación aquí es legítimo sólo si se dice que el deber no existe todavía.**
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -4914,6 +4936,36 @@ fechado cuando expiren las potestades. (3) ⚠️ **No prometer la refundición 
 ⛔ **NO MEDIDO:** el texto primario de 95/93 (bloqueado por la política de red, `G52-1`); el listado
 de aeropuertos de nivel 3 de la UE; y **África subsahariana**, que sigue sin medir (`G52-9`).
 
+
+#### Pasada 53 — derechos del pasajero ferroviario: ★★★ LA ÚNICA REGIÓN CON DEBER DURO, Y DENTRO DE ELLA EL MISMO 25% SIGNIFICA DOS COSAS DISTINTAS
+
+**EMEA es la región del plano, y la única con obligación operativa.** El **Reglamento (UE)
+2021/782**, aplicable desde **2023-06-07** (derogó el 1371/2007), fija en su **art. 19** el mínimo:
+**25% del precio del billete para un retraso de 60 a 119 minutos** y **50% a partir de 120
+minutos**. El operador puede fijar un **umbral mínimo de pago, con tope de 4 EUR por billete**. No
+hay derecho si el pasajero fue informado del retraso **antes de comprar**.
+
+🥇🥇🥇 **El hallazgo que decide la arquitectura, y es una trampa de revisión de código: el Reino
+Unido usa LOS MISMOS PORCENTAJES EN OTROS UMBRALES.** *Delay Repay*: **25% a los 15–29 minutos**
+(sólo **13** operadores ofrecen *DR15*; los 30 minutos sí son universales), **50% a los 30–59**,
+**100% del billete sencillo a los 60** y **100% del de ida y vuelta a las 2 horas**.
+🔴 **A los 60 minutos la UE paga 25% y el Reino Unido 100%: un factor de 4 con `0.25` y `60`
+presentes en ambos regímenes.** ⇒ **Un `if (delay >= 60) return 0.25 * price` es correcto en la UE y
+se equivoca por 4× cruzando el Canal.**
+
+🔴 **Y la UE tampoco es uniforme por dentro, lo que mata la idea de «un motor para Europa».** El
+**art. 2(4)** permite exenciones: **5 Estados miembros** notificaron mantener la de **larga
+distancia doméstica hasta 2029**, y los **servicios regionales están exentos en 12 de 25** Estados
+(informe de implementación **COM(2026) 228**, 2026-05-13). Está además en curso **COM(2026) 233**
+sobre **billete único**, que toca la información de *through-ticketing*. ⚠️ **La lista país por país
+no se obtuvo (`G53-2`); todo esto es SECUNDARIO (`G53-1`).**
+
+📌 **Entregable de la región:** una **tabla de reglas versionada** con clave
+`(jurisdicción, operador, tipo_servicio, vigente_desde, umbral_min, pct, base, suelo)` **más una
+tabla de exenciones por Estado y tipo de servicio**. Sin la segunda, el motor promete indemnización
+donde el Estado la excluyó. **Volumen que demuestra que el mercado existe:** la ORR británica
+reporta **1,9 millones de reclamaciones de compensación cerradas** en los periodos 11–13
+(2026-01-04 a 2026-03-31), **+11% interanual**.
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -7161,6 +7213,33 @@ nivel es el entregable, y hoy no existe fuera de ese Excel.**
 ⛔ **NO MEDIDO:** el contenido del `.xlsx` (host bloqueado, `G52-2`); regulación nacional de China o
 India; ninguna cifra de mercado.
 
+
+#### Pasada 53 — derechos del pasajero ferroviario: 🟡 EL DEBER ES DEL OPERADOR, NO DEL LEGISLADOR — Y LA MITAD DE LA REGIÓN NO SE ALCANZÓ
+
+**En APAC el plano existe pero no es un régimen transfronterizo: es un reglamento de operador.** No
+hay nada equivalente al 2021/782; lo que hay son reglas de la empresa ferroviaria, con el Estado
+como propietario más que como regulador de consumo.
+
+**India es la pata firme.** El umbral de reembolso por retraso de **Indian Railways / IRCTC** es de
+**3 horas** en la estación de origen, y el reembolso se reclama presentando un **TDR (*Ticket
+Deposit Receipt*)** en línea; **si el pasajero sube al tren, no hay reembolso aunque vaya
+demorado**. En **abril de 2026** cambiaron además las reglas de **cancelación** (sin reembolso a
+menos de 8 horas de la salida, 50% de deducción entre 8 y 24 horas, 25% entre 24 y 72); los billetes
+*Tatkal* confirmados no devuelven nada en cancelación voluntaria. ⚠️ **Contradicción declarada
+(`G53-5`): hay fuentes que afirman que el reembolso por retraso se discontinuó para los TRENES
+PRIVADOS. No lo pude resolver; se publica el umbral y se marca el conflicto.**
+
+🔴 **Brecha honesta, no silencio: Japón y China NO se alcanzaron (`G53-4`).** Las reglas de reembolso
+de **JR** y de **12306** no devolvieron nada utilizable en esta pasada, de modo que **la región
+queda sostenida por un solo país** y no hago ninguna afirmación sobre los dos mercados ferroviarios
+más grandes de APAC. **Dicho explícitamente porque un hueco declarado es información y el silencio
+se lee como cobertura.**
+
+📌 **Entregable de la región:** el motor **no** se vende como cumplimiento sino como
+**automatización del expediente TDR** —detectar elegibilidad a las 3 horas, reunir la prueba y
+presentar— con la tabla de reglas **por operador**, que aquí es la clave primaria real. El adyacente
+verificado de la región es el *tier* de agentes MCP ferroviarios que esta KB ya tenía
+(`amith-vp/indian-railway-mcp`, **sin licencia** — ver `agents/top.md:201`).
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -9549,6 +9628,36 @@ fueron alcanzadas** (`G52-3`), y es la brecha más valiosa del plano porque Bras
 sistema aeroportuario de la región; la fecha exacta de entrada en vigor de las reglas de la AFAC; y
 el resto de LATAM fuera de México.
 
+
+#### Pasada 53 — derechos del pasajero ferroviario: 🔴🔴 NO HAY DEBER PORQUE NO HAY FERROCARRIL — Y ES LA ÚNICA REGIÓN DONDE SE PUEDE CONSTRUIR LA CAPA ANTES DE LA LEY
+
+**Resultado medido y negativo: no existe en LATAM un régimen de derechos del pasajero ferroviario.**
+Lo busqué por región y por país y no aparece ni en México ni en Brasil. Y la causa no es una laguna
+de búsqueda: **es estructural — la región casi no tiene ferrocarril interurbano de pasajeros que
+regular.** 🔴 **Sería la SEXTA vez que esta flota se caza a sí misma a punto de vender a LATAM un
+*compliance* que la ley no exige** (`financial` p33 reservas de Brasil; `legal` p37 Anexo III;
+`healthcare` p33 SIUD; `media` p99 etiquetado general de IA; `retail` p37 deber general de reseñas
+falsas; y aquí).
+
+🥇 **Pero este plano tiene algo que los cinco anteriores no tenían, y es la oportunidad real: el
+ferrocarril se está CONSTRUYENDO AHORA, así que la capa de deber es un greenfield.** México está
+ejecutando más de **3.000 km** de vía de pasajeros nueva con servicios de **160–200 km/h**; creó una
+agencia, **ATTRAPI**, que publicó su programa institucional **2026–2030**; la línea
+**Ciudad de México–Toluca** se completó en **febrero de 2026**, y hay contrato de estudio de
+factibilidad para reponer el largo recorrido **CDMX–Veracruz**. ⚠️ **Sobrecostes reales y citables
+como riesgo: el presupuesto de la CDMX–Toluca pasó de 2.860 a 6.850 M USD.**
+
+📌 **El entregable, y es distinto del de las otras tres regiones.** En EMEA se vende cumplimiento, en
+Norteamérica política comercial, en APAC automatización de expediente. **Aquí se vende el ESQUEMA:
+instrumentar desde el día uno el dato que cualquier futuro régimen va a exigir** —llegada
+programada, llegada real, precio pagado, causa, notificación al pasajero— **de modo que cuando
+ATTRAPI o el legislador fijen umbrales, el operador ya tenga la serie histórica.** Un operador que
+arranca en 2027 sin esa instrumentación tendrá que reconstruirla hacia atrás, y no podrá.
+
+⚠️ **Brasil: NO CITABLE (`G53-1`).** La única fuente sobre licitaciones ferroviarias brasileñas de
+2026 (≈8 licitaciones, >9.000 km, alta velocidad Rio–São Paulo hacia 2032) es **una publicación en
+LinkedIn** que no pude verificar contra fuente oficial. **No se usa en un entregable.** Tampoco se
+localizó norma de pasajeros de **ANTT** ni de **ATTRAPI**.
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -11526,3 +11635,80 @@ contradicho entre fuentes; `G52-5`: la **fecha de aprobación del SI 2026/657** 
 subsahariana, decimotercera pasada consecutiva sin alcanzar** — 🟢 **pero Oriente Medio SÍ entra esta
 vez**, con `AM-Aerolyze/dxb-aeroschedule-engine` (DXB, push 2026-12-08) y la presencia de TAV en la
 región, de modo que la racha se rompe **a medias** y queda dicho cuál es la mitad que no cierro.
+
+## Market size — addendum de la pasada 53 (indemnización por retraso ferroviario)
+
+🔴 **No existe cifra de mercado para este plano, y es un hueco declarado, no una omisión
+(`G53-9`).** No hay estimación pública del gasto en software de indemnización al pasajero
+ferroviario. Lo publico así en lugar de prestar una cifra adyacente como si fuera ésta.
+
+**El dato de volumen más cercano, y sí es citable porque es del regulador:** la **ORR** británica
+reporta **1,9 millones de reclamaciones de compensación por retraso cerradas** por los operadores en
+los periodos ferroviarios 11–13 (**2026-01-04 a 2026-03-31**), **+11% interanual**. Es **volumen de
+expediente, no mercado de software**, y así hay que presentarlo: dimensiona el **trabajo**, no el
+**gasto**.
+
+📌 **Lo que sí se puede argumentar con números medidos en esta sesión.** El plano tiene
+**53 repositorios** bajo su término operativo, un **techo *on-plane* de 2★** y una **tasa de
+concesión de licencia del 26,7%** (8 de 30) — mientras el *tier* institucional adyacente
+(`OpenTripPlanner` 2.801★, `osrd` 685★, `gtfs-realtime-bindings` 446★, `hafas-client` 374★,
+`mobility-database-catalogs` 355★) está **licenciado casi al 100%**. ⇒ **El argumento comercial no es
+«hay un mercado grande», es «hay una obligación exigible en EMEA, 1,9 M de expedientes por trimestre
+sólo en el Reino Unido, y CERO producto reutilizable en la capa que decide».** Esa es la frase
+defendible.
+
+## Regional-insert pointer — pasada 54
+
+Medido **después** de insertar, no predicho, con la convención que fijó la pasada 50 (este bloque se
+llama así para que **no pueda confundirse con un segundo** `## Opportunities by region`).
+
+- **Cabeceras medidas DESPUÉS de esta pasada (1-indexadas):** bare `## Opportunities by region`
+  **560**, NA **562**, EMEA **2531**, APAC **4969**, LATAM **7243**,
+  `## Posicionamiento Globant` **9661**, EOF **11638**.
+- **Puntos para la pasada 54** (insertar **después** de la línea N, **de abajo arriba**):
+  **LATAM 9660 · APAC 7242 · EMEA 4968 · North America 2530**. Cada punto es
+  `(cabecera siguiente) − 1`.
+- 🔴 **NO USES ESTOS NÚMEROS TAL CUAL: RE-DERÍVALOS.** La pasada 52 dejó 2474/4845/7058/9404 y mi
+  medición dio **2508/4916/7163/9551** — **desviados 34, 71, 105 y 147 líneas.** El puntero sirve
+  para saber **que hay cuatro y en qué orden**, no para saltarse la medición.
+- 🟢 **Verificado tras insertar, en código:** hay **exactamente un** `## Opportunities by region` sin
+  adornos como línea completa; las **4** cabeceras canónicas siguen siendo las 4 únicas
+  coincidencias de `^### (North America|EMEA|APAC|LATAM)\s*$`; y los cuatro bloques nuevos caen
+  **dentro** de su región, comprobado **caminando hacia arriba** desde cada `#### Pasada 53` hasta la
+  primera cabecera `###` (censo **1/1/1/1**, líneas 2510 · 4940 · 7217 · 9632).
+- ✅ **AUDITORÍA DE DERIVA, en los dos sentidos:** antes de escribir, las **cuatro** regiones leían
+  `#### Pasada 52` — **ninguna rezagada, ninguna mal archivada**; las cuatro leen ahora **53**.
+- ⚠️ **Anclar con regex de LÍNEA COMPLETA y aseverar `len(hits)==1`.**
+  `## Opportunities by region` coincide **una vez** como línea completa y **diez veces** como
+  subcadena suelta: un `str.index()` habría corrompido 900 KB.
+
+## Citability & gaps — addendum de la pasada 53
+
+**Citable sin reserva ante un cliente, porque se midió en código en esta sesión:** la proporción
+**53:1** entre el nombre operativo (`delay repay` = 53) y el legal (`rail passenger rights` = 1); el
+**techo *on-plane* de 2★** con sus dos primeras filas falsas identificadas (morosidad crediticia y
+un compilador de NumPy); la **tasa de concesión 8/30 = 26,7%**, por debajo del 33% de `retail`; las
+**2 de 53 ramas por defecto de agente** con patas negativas **0/100** y **0/11**; los **cuatro
+hechos del defecto REUSE de `osrd`**; los **tres arreglos distintos de `NOASSERTION`** con sus bytes;
+la **constante Apache-2.0 10.221 B / `0ffddef9e48f` entre dos ecosistemas, delta 0**; el **anclaje
+MIT 6/6 a 1.020 B / `fe2a9817987f`** sobre seis tamaños crudos; **16/16 repos vivos por `ls-remote`
+con 2/2 controles inventados muertos**; y el censo de ruido **#109–#116**.
+
+🔴 **NO citable, y cada hueco con su identificador:** `G53-1` todo instrumento regulatorio es
+**SECUNDARIO** (14.ª pasada consecutiva; `eur-lex` ×2, `era.europa.eu`, `govinfo`, `orr.gov.uk` →
+**HTTP 000 / `connect_rejected, HTTP 403`**, 5 de 5) · `G53-2` la **lista país por país** de
+exenciones del art. 2(4) no se obtuvo, sólo «5 Estados hasta 2029» y «regionales exentos en 12 de
+25» · `G53-3` **qué 13 operadores británicos ofrecen DR15** no se estableció, y una fuente comercial
+contradice el número · `G53-4` **Japón y China no alcanzados**: APAC queda sostenida por India sola ·
+`G53-5` **India se contradice** sobre el reembolso por retraso en **trenes privados** · `G53-6`
+**BSD-3-Clause sigue sin converger** y no debe reconciliarse entre reglas distintas · `G53-7`
+**ningún repositorio EJECUTADO**, duodécima pasada consecutiva de la flota —
+`hermes-plugin-delayclaim` es MIT, pequeño y **nominado** para romper la racha · `G53-8` **origen de
+los repos por región no medido**, así que **no se afirma nada de autoría regional** · `G53-9`
+**no existe cifra de mercado** del plano · `G53-10` **África subsahariana y Oriente Medio no
+alcanzados** en este plano: la pasada 52 rompió la racha a medias con DXB y **aquí no se repite**, y
+lo digo en vez de callarlo.
+
+⚠️ **Brasil, aparte y en rojo:** la única fuente sobre las licitaciones ferroviarias brasileñas de
+2026 es **una publicación de LinkedIn** sin corroboración oficial ⇒ **NO CITABLE**, no se usa en un
+entregable, y la cito en texto plano sin enlace deliberadamente.

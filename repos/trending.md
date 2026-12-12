@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -10,6 +10,58 @@ updated: 2026-12-11
 > Este archivo sigue **repos de infraestructura y plataforma**. Para agentes y skills ver
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
+
+## 2026-12-12 — quincuagesimotercera pasada (plano de los derechos del pasajero ferroviario: **una clase NUEVA de defecto de licencia — la migración a REUSE deja el badge apuntando a un 404** — y una constante Apache-2.0 confirmada entre DOS ECOSISTEMAS a 1.077 bytes crudos de distancia)
+
+### 🥇🥇🥇 `OpenRailAssociation/osrd` (685★): tres declaraciones de licencia, y la autoritativa no la lee ningún badge
+
+1. API de GitHub: **`NONE`**. 2. **Sin `LICENSE` en la raíz**: 17 rutas probadas en `dev`, **todas
+404**. 3. 🔴 **El badge del README enlaza a ese 404** y el README dice «…see LICENSE». 4. La
+concesión real: **`REUSE.toml` (321 B)** + **`LICENSES/LGPL-3.0-only.txt` (7.652 B)** +
+**`LICENSES/Apache-2.0.txt` (10.280 B)**. 5. 🔴🔴 **El manifiesto dice `LGPL-3.0-only` — *only*, no
+«or-later»**, y licencia `README.md` aparte (`LGPL-3.0-only OR GPL-3.0-only`).
+
+⇒ **La ley de la flota «decidir por los bytes, nunca por el badge» necesitaba este añadido: hay que
+saber DÓNDE viven los bytes, y REUSE los movió.** Un `NONE` sobre un repo institucional es, casi
+siempre, REUSE. Paso 3 nuevo de la receta 171.
+
+### 🥇🥇 Constante Apache-2.0 nueva, entre dos ecosistemas
+
+Regla declarada junto al hash: **colapso puro de espacios, sin quitar líneas.**
+
+| Fichero | Crudo | Normalizado | `sha256[:12]` |
+|---|---|---|---|
+| Plantilla de GitHub (`ColonelPanicc/delay-us-repay-us`) | **11.357 B** | **10.221 B** | `0ffddef9e48f` |
+| Canónico SPDX/REUSE (`osrd/LICENSES/Apache-2.0.txt`) | **10.280 B** | **10.221 B** | `0ffddef9e48f` |
+
+**1.077 bytes crudos de diferencia, delta 0 tras colapsar.** ⚠️ No comparable con los anclajes de
+`retail` (regla distinta: la suya quita líneas).
+
+**MIT ejecutado, no predicho: 6/6 a 1.020 B / `fe2a9817987f`** sobre **seis** tamaños crudos
+(1.060 · 1.072 · 1.073 · 1.082 · 1.083 · 1.089), cuatro nuevos respecto de la lista de nueve de
+`retail`. ⚠️ **BSD-3 sigue sin converger**: 1.445 B / `7f71e8812b1c` bajo mi regla.
+
+### Substrato institucional, que es el único reutilizable
+
+| Repo | Licencia (por bytes) | ★ | Push |
+|---|---|---|---|
+| [opentripplanner/OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner) | **LGPL-3.0-or-later** + atribución **Apache-2.0 heredada** (2.195 B, badge `NOASSERTION`) | 2.801 | 2026-12-11 |
+| [OpenRailAssociation/osrd](https://github.com/OpenRailAssociation/osrd) | **LGPL-3.0-only** vía REUSE (badge `NONE`) | 685 | 2026-12-12 |
+| [MobilityData/gtfs-realtime-bindings](https://github.com/MobilityData/gtfs-realtime-bindings) | **Apache-2.0** | 446 | 2026-11-30 |
+| [public-transport/hafas-client](https://github.com/public-transport/hafas-client) | **ISC** | 374 | 2026-08-23 |
+| [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs) | **Apache-2.0** | 355 | 2026-12-11 |
+| [interline-io/transitland-lib](https://github.com/interline-io/transitland-lib) | **DOBLE LICENCIA** declarada (35.434 B, badge `NOASSERTION`) | 53 | 2026-12-12 |
+| [mainmatter/reStations](https://github.com/mainmatter/reStations) | **Apache-2.0** | 8 | — |
+
+**Tasa de concesión: ~100% en el *tier* institucional vs 26,7% (8 de 30) en el *tier* del deber.**
+La pregunta de `retail` hay que hacerla **dos veces por plano**.
+
+### Mi propio error, publicado porque la lección es reutilizable
+
+Probé `main` en `DECRUX9812/hermes-plugin-delayclaim`, cuya rama es **`master`**, y concluí «sin
+fichero de licencia» para un repo **MIT**. Lo detecté porque **el badge decía MIT y mis bytes decían
+nada**. ⇒ 📌 **El badge no decide, pero AVISA: cuando badge y bytes discrepan, el sospechoso es la
+RAMA.** Un falso «sin licencia» falla en la dirección **permisiva**, que es la peligrosa.
 
 ## 2026-12-11 — quincuagesimosegunda pasada (plano de la franja horaria aeroportuaria: **EL NORMALIZADOR MIT DE LA FLOTA ESTABA ROTO, NO EL REPO** — y la «clase cerrada» de GPL no lo está)
 

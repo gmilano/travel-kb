@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -7770,3 +7770,129 @@ La pasada 51 publicó «verificar la familia de una licencia en cuatro hechos».
   porcentajes separó limpiamente **6 ficheros que añaden al final (97,8–99,0%)**, **2 registros que
   PREFIJAN (0,1–0,2%)** y **`intel/market.md`, que hace las dos cosas** (4 interiores al
   20,9/41,6/60,9/81,6% + un trío de addenda al final).
+
+## Receta 169 — El *gate* de indemnización por retraso ferroviario MULTIRRÉGIMEN (y por qué un `if` es un error de 4×)
+
+**El error que esta receta existe para impedir.** Escribir
+`if (delayMin >= 60) return 0.25 * price`. Es **correcto en la UE** y **se equivoca por 4× en el
+Reino Unido**, porque los dos regímenes usan **los mismos porcentajes en umbrales distintos**:
+
+| Régimen | 15–29 min | 30–59 min | 60–119 min | ≥120 min | Suelo |
+|---|---|---|---|---|---|
+| **UE — Reglamento (UE) 2021/782, art. 19** | — | — | **25%** | **50%** | el operador puede fijar un mínimo, **tope 4 EUR** |
+| **Reino Unido — Delay Repay** | **25%** (sólo **13** operadores, *DR15*) | **50%** | **100%** del billete sencillo | **100% del de ida y vuelta** | según operador |
+
+🥇 **A los 60 minutos la UE paga 25% y el Reino Unido paga 100%.** Mismo número, significado
+opuesto. Y *dentro* de la UE tampoco es uniforme: el art. 2(4) permite exenciones, **5 Estados
+miembros** notificaron mantener la de larga distancia doméstica **hasta 2029**, y los servicios
+regionales están exentos en **12 de 25** Estados (COM(2026) 228, 2026-05-13 — **fuente secundaria**).
+
+**Cómo se arma, con los repos de esta pasada:**
+
+1. **Llegada programada** ← `opentripplanner/OpenTripPlanner` (LGPL-3.0-or-later, 2.801★). Proceso
+   aparte, por API: **no enlazar en el binario propio**.
+2. **Llegada real** ← `MobilityData/gtfs-realtime-bindings` (Apache-2.0) y, donde el operador sea
+   HAFAS, `public-transport/hafas-client` (ISC). `MobilityData/mobility-database-catalogs`
+   (Apache-2.0) resuelve **qué alimentación** corresponde al operador.
+3. **Tabla de reglas** ← **código nuevo y permisivo**, con esta forma mínima:
+   `(jurisdiccion, operador, tipo_servicio, vigente_desde, vigente_hasta, umbral_min, pct, base, suelo_eur)`.
+   **`vigente_desde`/`vigente_hasta` no son opcionales**: el Reino Unido cambia el conjunto DR15 y
+   la UE revisa el régimen (COM(2026) 233, billete único).
+4. **Exenciones** ← tabla aparte `(estado_miembro, tipo_servicio, exento_hasta)`. Sin ella el motor
+   promete indemnización donde el Estado la excluyó.
+5. **Expediente** ← `zammad/zammad` (AGPL-3.0) por API. **Nunca como plugin**: ver
+   `verticals/solutions.md` de esta pasada.
+6. **Referencia de cálculo ya escrita** ← `DECRUX9812/hermes-plugin-delayclaim` (**MIT**, 7★,
+   `master`): hace EU261/UK261 aéreo, y es el **único** artefacto *on-plane* con licencia permisiva
+   y estrellas. Se adapta; no se parte de cero.
+
+⛔ **Lo que NO se usa:** `magnusmorton/DelayRepay` (BSD-3, 2★) — **es un compilador de NumPy para
+GPU**, homónimo exacto, y sale 2.º por estrellas en el censo del plano.
+
+## Receta 170 — Detectar código agentic abandonado en un censo, en una línea
+
+**Para qué.** Baja la tasa de concesión de licencia de un plano sin que nadie sepa por qué.
+
+**Cómo.** En la respuesta de `search/repositories`, marcar toda fila cuyo `default_branch` empiece
+por `claude/`, `codex/` o `cursor/`: es una **rama de sesión de agente que nunca se fusionó** y quedó
+como rama por defecto.
+
+```python
+agent = [r for r in items if r['default_branch'].split('/')[0] in ('claude','codex','cursor')]
+print(len(agent), 'de', len(items), '· sin licencia:', sum(1 for r in agent if not r.get('license')))
+```
+
+**Medido en esta pasada, con las patas negativas, que es lo que lo convierte en instrumento:**
+`delay repay` **2 de 53 (3,8%)**, ambos **sin licencia**; `train delay prediction` **0 de 100**;
+`delay compensation tracking` **0 de 11**. ⇒ **Se concentra en la capa del DEBER, no en el
+ENJAMBRE.** Publicar siempre el recuento **y** las patas a cero: sin ellas, «2 de 53» parece
+anécdota.
+
+## Receta 171 — Clasificar una licencia en SEIS hechos (corrige la receta 168, que tenía cinco)
+
+La receta 168 ordenaba cinco comprobaciones. Esta pasada encontró un repo de **685★** que las pasa
+todas y **sigue dando el resultado equivocado**, así que se inserta un paso **entre el 2 y el 3**.
+
+1. **Rama por defecto primero.** `search/repositories` → `default_branch`. 🔴 **Esta pasada probé
+   `main` en `DECRUX9812/hermes-plugin-delayclaim`, cuya rama es `master`, y concluí «sin fichero de
+   licencia» para un repo MIT.** Un falso «sin licencia» **falla en la dirección permisiva**.
+2. **Leer los bytes del fichero raíz**, en ambas cajas (`LICENSE`, `license`, `.md`, `.txt`,
+   `LICENCE`, `COPYING`).
+3. 🆕 **Si no hay fichero raíz, BUSCAR `REUSE.toml` (o `.reuse/dep5`) y `LICENSES/`.** Es el paso
+   nuevo. `OpenRailAssociation/osrd`: API `NONE`, badge del README enlazando a un **404**, y la
+   concesión real en `REUSE.toml` (321 B) + `LICENSES/LGPL-3.0-only.txt` (7.652 B). **Sin este paso
+   se publica «sin licencia» sobre un repo licenciado de una asociación sectorial.**
+4. **Comparar el identificador SPDX del manifiesto contra la prosa del README.** En `osrd` **no
+   coinciden**: `LGPL-3.0-only` (manifiesto, autoritativo) vs «v3.0» (README, ambiguo). **`-only`
+   prohíbe subir de versión; `-or-later` lo permite.** Es la diferencia jurídica, y gana el
+   manifiesto.
+5. **Normalizar y comparar contra el anclaje**, declarando la regla junto al hash. MIT = **1.020 B /
+   `fe2a9817987f`** (ejecutado **6/6** esta pasada, seis tamaños crudos). Apache-2.0 bajo **colapso
+   puro de espacios** = **10.221 B / `0ffddef9e48f`** (confirmado entre **dos ecosistemas**, a 1.077
+   bytes crudos de distancia). ⚠️ **BSD-3 no tiene constante: la cláusula 3 lleva el nombre del
+   titular dentro.**
+6. **Preguntar qué licencia cubre la mitad que el cliente se queda.** `transitland-lib` declara
+   **doble licencia** en 35.434 B; `odoo/odoo` es LGPL en Community y propietario en Enterprise;
+   `OpenTripPlanner` arrastra **atribución Apache-2.0 heredada** de obra incorporada.
+
+## Anti-patterns added 2026-12-12 (pasada 53)
+
+- ⛔ **Censar un plano regulatorio por el nombre de la norma.** `rail passenger rights` devuelve **1**
+  repo; `delay repay` devuelve **53**. **53:1 sobre el mismo deber.** Censar el **verbo del que
+  reclama**, no el título del reglamento.
+- ⛔ **Ordenar por estrellas y leer la primera fila.** En este plano las dos primeras son un trabajo
+  de clase sobre **morosidad crediticia** y un **compilador de NumPy**. El primer repo realmente
+  *on-plane* tiene **2★**.
+- ⛔ **Concluir «sin licencia» sin probar `REUSE.toml`** (paso 3 de la receta 171) ni la **rama
+  correcta** (paso 1). Los dos fallos van en direcciones opuestas y los dos se cometieron en esta
+  sesión.
+- ⛔ **Usar una ventana `grep` de ancho fijo para decidir si esta KB ya trabajó un término.** Volvió a
+  fallar: `grep -oE '.{90}2024/1028.{90}'` devolvió **0 líneas** para un término con **14**
+  apariciones, porque los aciertos estaban a menos de 90 caracteres del inicio de línea. **`grep -n`
+  y cortar.** Esta KB ya lo publicó en `repos/trending.md:2500` y **aun así me pasó**.
+- ⛔ **Prometer un *compliance* ferroviario a un cliente LATAM.** No existe el deber. Ver
+  `intel/market.md`, bloque LATAM de esta pasada.
+
+## Method notes added 2026-12-12 (pasada 53)
+
+- 🥇 **El badge de licencia sirve para algo nuevo: como SUMA DE CONTROL de tu propia elección de
+  rama.** La ley de la flota es «decidir por los bytes, nunca por el badge». Esta pasada añade el
+  recíproco: **cuando el badge dice MIT y tus bytes dicen "no hay fichero", el sospechoso es la
+  RAMA, no la licencia.** Así encontré mi propio error en `hermes-plugin-delayclaim`. El badge no
+  decide; **avisa**.
+- **La regla de `retail` de clasificar la población FUNCIONA, y su poder es ASIMÉTRICO.** Clasifiqué
+  este plano como partido (deber casi vacío + enjambre adyacente). El enjambre salió **386** contra
+  **420 ± 100** predicho (**1,09×**, acierto limpio); **las dos patas del deber fallaron**, una por
+  9× de más y otra por 4,4× de menos. ⇒ 📌 **Se puede predecir el tamaño de un enjambre
+  —«¿es esto un trabajo de fin de curso?»— y NO se puede predecir el de una capa de deber, porque lo
+  fija el vocabulario de los aficionados, no la importancia del deber.**
+- 🔴 **Los términos de control inventados para probar AUSENCIA encontraron los mejores artefactos del
+  plano.** `delay compensation tracking` (un término que sellé esperando **0**) devolvió
+  `DECRUX9812/hermes-plugin-delayclaim` (**7★, MIT**, el más estrellado *on-plane* del plano) y
+  `bitgeese/niejedzie` (rastreador de retrasos de **PKP**, el único artefacto no anglosajón). **El
+  censo del plano no vio ninguno de los dos.** ⇒ **Un término de control no es sólo un control:
+  LEER SUS FILAS SIEMPRE, también cuando «falla».**
+- **Todos mis aciertos fueron de FORMA y todos mis fallos de TAMAÑO.** Acerté la forma del régimen
+  legal (umbrales, porcentajes, suelo), la forma regional (cuatro patas) y la inalcanzabilidad de las
+  fuentes primarias; fallé **todas** las magnitudes salvo la del enjambre. ⇒ 📌 **Sellar formas,
+  no cifras — y cuando se sella una cifra, declarar de qué CLASE de población es.**

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -4575,3 +4575,95 @@ explicar**. ⇒ 🔴 **`T36-6` declaró la clase cerrada demasiado pronto: exist
 variable.** Lo dejo como `G52-7`, no lo resuelvo: cerrarlo exige los bytes del fichero de
 `healthcare`, que es justo lo que `G36-6` dejó abierto. **La ley que sí se sostiene es la otra:
 un recuento de bytes de GPL NO es una identidad.**
+
+## Substrato del plano de los derechos del pasajero ferroviario (53.ª pasada, 2026-12-12)
+
+La capa del deber no tiene substrato propio (ver `agents/top.md`: techo *on-plane* **2★**). El
+substrato real es **institucional y adyacente**: quien publica software ferroviario abierto con
+licencia es una **asociación sectorial, una agencia de transporte o un instituto**, no el
+reclamante. Las seis filas de abajo son las que sostienen un encargo.
+
+| Repo | Licencia (leída por bytes) | ★ | Último push | Papel en el plano |
+|---|---|---|---|---|
+| [opentripplanner/OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner) | **LGPL-3.0-or-later** — `dev-2.x/LICENSE` **2.195 B**, badge `NOASSERTION` | 2.801 | 2026-12-11 | El planificador multimodal de referencia. Calcula el itinerario **previsto** contra el que se mide el retraso |
+| [OpenRailAssociation/osrd](https://github.com/OpenRailAssociation/osrd) | **LGPL-3.0-only** vía **REUSE** — badge GitHub `NONE`, **sin `LICENSE` en la raíz** | 685 | 2026-12-12 | Diseño y simulación de infraestructura ferroviaria. Publicado por la **OpenRail Association** |
+| [MobilityData/gtfs-realtime-bindings](https://github.com/MobilityData/gtfs-realtime-bindings) | **Apache-2.0** | 446 | 2026-11-30 | El *binding* de GTFS-Realtime: de aquí sale el **minuto de retraso observado** |
+| [public-transport/hafas-client](https://github.com/public-transport/hafas-client) | **ISC** | 374 | 2026-08-23 | Cliente de las APIs HAFAS (DB, ÖBB y otros): el dato de llegada real **del operador** |
+| [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs) | **Apache-2.0** | 355 | 2026-12-11 | Catálogo de fuentes GTFS: resuelve **qué operador** publica qué alimentación |
+| [interline-io/transitland-lib](https://github.com/interline-io/transitland-lib) | **DOBLE LICENCIA** — `main/LICENSE` **35.434 B**, badge `NOASSERTION` | 53 | 2026-12-12 | Lectura/escritura/proceso de datos de tránsito. **Léase la licencia antes de facturar** |
+
+### 🥇🥇🥇 Tres defectos de licencia, cada uno de una clase distinta, y uno es una CLASE NUEVA para la flota
+
+**1. `osrd` (685★) — LA MIGRACIÓN A REUSE ROMPE TODO INSTRUMENTO QUE BUSQUE `LICENSE` EN LA RAÍZ.**
+Es el hallazgo nuevo de la pasada y tiene cuatro hechos medidos:
+
+- El campo de licencia de la API de GitHub dice **`NONE`**.
+- **No existe `LICENSE` en la raíz**: 17 nombres y rutas probados en `dev` (`LICENSE`, `.md`,
+  `.txt`, `LICENCE`, minúsculas, `COPYING`, `COPYING.LESSER`, `NOTICE`, `docs/LICENSE`…) ⇒ **todos
+  404**.
+- 🔴 **El badge del `README.md` ENLAZA a ese 404** (`/blob/dev/LICENSE` ⇒ **HTTP 404**), y el
+  `README` §License dice «OSRD is licensed under the GNU Lesser General Public License v3.0, **see
+  LICENSE**» — **señalando un fichero que no está**.
+- La concesión real vive en **`REUSE.toml` (321 B)** + **`LICENSES/LGPL-3.0-only.txt` (7.652 B)** +
+  **`LICENSES/Apache-2.0.txt` (10.280 B)**, leídos por bytes.
+
+🔴🔴 **Y el manifiesto dice algo que el README NO dice: `SPDX-License-Identifier = "LGPL-3.0-only"`
+— *only*, NO «or-later».** `LGPL-3.0-only` **prohíbe** relicenciar bajo una versión posterior; el
+«v3.0» en prosa del README deja creer lo contrario. **Además `README.md` está doblemente licenciado
+(`LGPL-3.0-only OR GPL-3.0-only`) y el resto no.** ⇒ 📌 **TRES declaraciones de licencia para un
+repo, y la autoritativa es la máquina-legible que ningún badge lee. Antes de concluir «sin
+licencia», BUSCAR `REUSE.toml` y `LICENSES/`. Un `NONE` de la API sobre un repo de una asociación
+sectorial es, casi siempre, REUSE.**
+
+**2. `OpenTripPlanner` (2.801★) — `NOASSERTION` porque el fichero es un AVISO COMPUESTO, no un texto
+canónico.** Sus 2.195 B son: la **nota de concesión LGPL-3.0-or-later** (no el texto completo, que
+son 7.651 B) **más una pila de avisos de obra incorporada** — Apache-2.0 de OneBusAway (Brian
+Ferris), Google, Codemass y JH Labs, y LGPL de Eric Grosso. ⇒ 🔴 **Consecuencia práctica que hay que
+decirle al cliente: usar OTP arrastra LGPL-3.0-or-later *y además* una obligación de atribución
+Apache-2.0 heredada.** Una puerta que rechace `NOASSERTION` descarta el planificador multimodal más
+importante del código abierto; una que lo acepte sin leer pierde la atribución heredada.
+
+**3. `transitland-lib` (53★) — `NOASSERTION` = DOBLE LICENCIA DECLARADA.** 35.434 B que empiezan por
+`Copyright Interline Technologies LLC.` y declaran literalmente un **«dual license» model**. Esta KB
+ya lo tenía como «GPL-3.0 con opción» (`agents/top.md:248`); ahora está **leído por bytes**. ⇒
+**Quinta industria que confirma la ley del recorte de `media`: PREGUNTAR SIEMPRE QUÉ LICENCIA CUBRE
+LA MITAD QUE EL CLIENTE SE QUEDA.**
+
+### 🟢 Metrología: un invariante Apache-2.0 NUEVO, confirmado ENTRE DOS ECOSISTEMAS
+
+**Regla declarada junto al hash, como exige esta KB: colapso puro de espacios en blanco
+(`re.sub(r'\s+',' ')`), sin quitar líneas.**
+
+| Fichero | Crudo | Normalizado | `sha256[:12]` |
+|---|---|---|---|
+| `ColonelPanicc/delay-us-repay-us/main/LICENSE` (plantilla de GitHub) | **11.357 B** | **10.221 B** | `0ffddef9e48f` |
+| `OpenRailAssociation/osrd/dev/LICENSES/Apache-2.0.txt` (canónico SPDX/REUSE) | **10.280 B** | **10.221 B** | `0ffddef9e48f` |
+
+🥇 **1.077 bytes crudos de diferencia, y son el MISMO fichero: idénticos byte a byte tras colapsar
+espacios, delta 0.** Es la demostración más limpia que ha producido esta flota de su propia ley
+**«LA LONGITUD CRUDA NO ES UNA PRUEBA DE LICENCIA»** — ahora no entre dos repos, sino **entre dos
+ecosistemas de empaquetado** (plantilla de GitHub vs texto canónico SPDX). ⚠️ **No es comparable con
+los anclajes Apache de `retail` (8.641 B / `ddacef491153` enteros, 7.694 B / `7b2ba0abe66a`
+operativos) porque esa regla SÍ quita líneas: regla distinta, constante distinta, comparación
+inválida.**
+
+**MIT, ejecutado y NO predicho** (prohibición de la flota de apostar una sonda heredada), con la
+regla de la pasada 52 —quitar encabezado ATX `^#+\s`— **más la cláusula setext de `retail`**
+(`^=+$`, `^-+$`), más título y `^Copyright (c)`, más colapso:
+
+**6/6 ficheros MIT convergen en 1.020 B / `fe2a9817987f`, sobre SEIS tamaños crudos distintos:
+1.060 · 1.072 · 1.073 · 1.082 · 1.083 · 1.089 B.** Cuatro de esos seis tamaños **no estaban** en la
+lista de nueve de `retail` ⇒ **sexta confirmación consecutiva del anclaje, y la lista de tamaños
+crudos sigue creciendo, que es exactamente el motivo por el que el tamaño no sirve de test.**
+
+⚠️ **BSD-3-Clause sigue SIN converger (`G53-6`).** `magnusmorton/DelayRepay`: 1.527 B crudos →
+**1.445 B / `7f71e8812b1c`** bajo **mi** regla. `retail` midió `saleor` 1.314 B y `spree` 1.364 B
+bajo **la suya**. **No se reconcilian y no deben reconciliarse: la cláusula 3 lleva el nombre del
+titular DENTRO del texto operativo, así que la igualdad es el test equivocado.** Tercer plano
+consecutivo que lo confirma.
+
+### Verificación de existencia, con control negativo
+
+**16/16 repos citados vivos por `git ls-remote`** (el instrumento que `financial` `T256` dejó
+probado como el único que discrimina); **2/2 inventados —`ferrocarril/pangolin-cuantico-inventado`,
+`railrights/narwhal-obsidian-invented`— correctamente MUERTOS.**
