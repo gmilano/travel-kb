@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -11,6 +11,73 @@ updated: 2026-12-12
 > para registrar.
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
+
+## 2026-12-13 — quincuagesimocuarta pasada (plano de la ALEGACIÓN AMBIENTAL: **la casilla vacía del 2×2 de la flota sale POBLADA y una FECHA mueve código SIN especificación**; el *tier* sólo se encuentra **por el número de la directiva**; y la constante MIT de la flota **se reproduce al byte** tras tres pasadas fallando)
+
+**Lo nuevo de la semana, y es el resultado que la flota llevaba cuatro industrias persiguiendo.**
+`retail` dejó nominada la única casilla sin medir del cruce *especificación × fecha*: **(sin
+especificación + fecha próxima)**. La medí con la **Directiva (UE) 2024/825**, aplicable desde el
+**2026-09-27**, cuyo procedimiento de prueba **no existe** porque la Green Claims Directive quedó
+**listada para retirada el 2026-11-04**. **Sale POBLADA: 6 repos MIT vivos, CUATRO creados en las
+ocho semanas posteriores a la fecha de aplicación.** ⇒ 📌 **Una FECHA mueve código aunque no haya
+NINGUNA especificación; lo que la especificación aporta es interoperabilidad, no existencia. El
+orden de los factores es FECHA > OBSERVABILIDAD > ESPECIFICACIÓN.**
+
+🔴🔴 **Y el hallazgo de método que condiciona todo censo futuro: EL NOMBRE DEL ASUNTO ES CIEGO.**
+`greenwashing hotel` **0** · `greenwashing travel` **0** · `greenwashing tourism` **0** ·
+`ecolabel hotel` **0** · `carbon neutral claim` **0** · `greenwashing detection` **101** (todo
+informes ESG corporativos) · **`2024/825` → 20, y ahí dentro está el *tier* entero.**
+
+| Agente / skill | Licencia (por bytes) | ★ | Push | Nota |
+|---|---|---|---|---|
+| [bonnflow-53/empco-check](https://github.com/bonnflow-53/empco-check) | **MIT** (1.068 B → 1.020 B `fe2a9817987f`) | 7 | 2026-11-19 | **El mejor del plano.** *Skill* EmpCo DE/EN, 20 códigos C11–C33, prefiltro de 1.980 líneas |
+| [red-room-marketing/detector-greenwashing](https://github.com/red-room-marketing/detector-greenwashing) | **MIT** (1.088 B → 1.020 B) | 0 | 2026-11-21 | **El único en español** |
+| [manea/empcokit](https://github.com/manea/empcokit) | **MIT** (1.072 B → 1.020 B) | 0 | 2026-11-24 | EN/AR; el más construido (56 ficheros) |
+| [walterHwhite1/esg-greenwashing-detector](https://github.com/walterHwhite1/esg-greenwashing-detector) | **MIT** (1.070 B → 1.020 B) | 2 | 2026-10-23 | **El único de todo el plano que menciona AEROLÍNEAS** |
+| [freddy-schuetz/empco-lupe](https://github.com/freddy-schuetz/empco-lupe) | **MIT** (1.075 B → 1.020 B) | 0 | 2026-05-20 | Extensión de navegador, EmpCo + UWG |
+| [0lucamarangon-qhse/green-claims-it](https://github.com/0lucamarangon-qhse/green-claims-it) | 🔴 **DOBLE: MIT (`scripts/`) + CC BY 4.0 (el resto)**, badge `NOASSERTION` | 0 | 2026-11-27 | **La licencia que importa está en el `.md`** |
+| [khoa252000/attesta-scanner](https://github.com/khoa252000/attesta-scanner) | 🔴 **NINGUNA** (8 rutas × 2 ramas) | 1 | 2026-12-09 | Busca redacción de alegación verde de la UE. Vivo e inutilizable |
+
+### 🥇 La constante MIT de la flota se reproduce AL BYTE, y la cláusula que decidía no estaba escrita
+
+Tras **tres pasadas** de constantes que no se regeneraban, **ejecuté** (no aposté) el normalizador
+sobre **8 ficheros MIT de 8 propietarios**: con la regla tal como estaba descrita, **8 clases sobre
+8 ficheros, NO CONVERGE**; **quitando la línea `Copyright (c) …`, 8/8 → 1.036 B / `ac94220a7c12`**;
+y la celda completa de la rejilla —quitar copyright + quitar título + descartar vacías + **unir con
+ESPACIO**— da **1.020 B / `fe2a9817987f`, EXACTAMENTE la constante de la pasada 53.** 🔴 **Las 8
+celdas que no quitan el copyright fallan TODAS.** ⚠️ **Y `join='\n'` da los MISMOS 1.020 B con hash
+`ee796286d939`: la longitud NO confirma la implementación** (replica la Headline 6 de `retail` con
+otro parámetro libre). Función completa en `compose/patterns.md`, receta 174.
+
+### 🎯 Resultado del sobre sellado — `efc4fbffc6bb`, 12.183 B, sellado 2026-12-13T00:37:18Z
+
+| id | Qué sellé | Resultado |
+|---|---|---|
+| `54-P1` | Tamaños de las tres capas + orden (c)>(a)>(b) | 🔴 **FALLO total 4/4.** 101 / 0 / 53; el orden real es (a)>(c)>(b) |
+| `54-P2` | 3–9 *on-plane* permisivos, **mayoría vigilantes** | 🟡 **PARCIAL.** Banda acertada por el canto (**9**); **dirección INVERTIDA: son herramientas DEL OBLIGADO** |
+| `54-P3` | Concesión de licencia 40% ± 12 pp | 🟢 **ACIERTO.** **9/30 = 30,0%** (23,3% si `NOASSERTION` no cuenta) |
+| `54-P4` | Par excluyente: texto vs aritmética de compensación | 🟢 **ACIERTO**, y **por primera vez en 4 industrias el par se resuelve DENTRO** |
+| `54-P5` | Cláusula de inmedibilidad, los cinco a 0 | 🔴 **FALLO.** `environmental claim verification` tiene un acierto genuino (Apache-2.0) |
+| `54-P6` | `verde` > 20.000 y `greenwashing` < 300 | 🔴 **FALLO en las dos.** 14.279 y 679 |
+| `54-P7` | Las cuatro regiones, LATAM **con** instrumento | 🟢 **ACIERTO 4/4**, con dos matices declarados (CONAR es autorregulación; PROFECO a medias) |
+| `54-P8` | Decimoquinta pasada sin fuente primaria | 🟢 **ACIERTO.** 4 de 4 hosts rechazados |
+| `54-P9` | La prohibición es tabla de excepciones, no booleano | 🟢 **ACIERTO.** C12 y C13 traen excepción literal |
+
+**4 ACIERTOS · 2 PARCIALES · 4 FALLOS.** 📌 **Los cuatro fallos son de TAMAÑO y los cuatro aciertos
+de ESTRUCTURA — exactamente el mismo reparto que la pasada 53.** Dos pasadas seguidas diciendo lo
+mismo: **esta KB sabe predecir la FORMA de un plano y no sabe predecir su TAMAÑO.** ⇒ La corrección
+para la 55 no es volver a bajar la cifra (la 53 ya lo intentó y falló), es **predecir el ORDEN de
+las capas y justificarlo antes de predecir magnitudes**.
+
+🎯 **NOMINACIÓN PARA LA PASADA 55 (`technology`, índice 7).** La casilla del 2×2 está completa, así
+que lo que queda abierto es **el eje del TIEMPO**: los seis repos MIT nacieron **después** de la
+fecha; ninguna pasada de la flota ha medido **cuánto tarda** un *tier* en formarse tras una fecha de
+aplicación. **Mídase un deber cuya fecha esté a 3–9 meses EN EL FUTURO y cuéntese el *tier* hoy: si
+está vacío, la hipótesis «la fecha crea el *tier*» queda fechada y no sólo correlacionada.**
+⚠️ **Y compruébese contra la KB receptora antes de ejecutarla: mi propia primera idea (la tasa
+turística) estaba ya gastada en `travel` —`soggiorno` = 31, `visitor-levy` censado— y la descarté
+POR MEDICIÓN, no por memoria. Una nominación cruzada es una hipótesis sobre el vacío de la KB que
+la recibe.**
 
 ## 2026-12-12 — quincuagesimotercera pasada (plano de los DERECHOS DEL PASAJERO FERROVIARIO: **el nombre legal del deber encuentra 1 repo y el operativo 53**; el agente del plano existe, es exacto y **no tiene licencia**; y el censo ya trae **código escrito por agentes**, detectable por la rama por defecto)
 

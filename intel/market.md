@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -2528,6 +2528,34 @@ en ambas cámaras— prohibiría a Amtrak el arbitraje obligatorio. La Rail Pass
 que la **FRA** asuma el papel que la FAA tiene en el aéreo y fije niveles de compensación.
 **Ninguna de las tres está aprobada**; las fuentes no confirman su estado y son **secundarias**
 (`G53-1`). ⇒ **Vender preparación aquí es legítimo sólo si se dice que el deber no existe todavía.**
+
+#### Pasada 54 — alegación ambiental: 🔴 NO HAY LEY FEDERAL; LA FUERZA ES EL LITIGIO PRIVADO, Y YA GANÓ UNA RONDA CONTRA UNA AEROLÍNEA
+
+**Norteamérica no tiene una prohibición legal de la alegación ambiental genérica.** Lo que hay es
+una **guía no vinculante**: las *Green Guides* de la **FTC** (**16 CFR Part 260**, edición **2012**).
+Su revisión se propuso en **diciembre de 2022**, el plazo de comentarios cerró en **abril de 2023** y
+a finales de 2026 **sigue sin finalizarse** ⇒ **cuatro años de revisión abierta.** 📌 Para un encargo
+esto significa que **no existe un deber con fecha** que vender: la guía orienta, no obliga.
+
+🥇 **Donde sí hay fuerza es en el tribunal, y el caso es de aviación.** El **2026-07-28** un juez
+federal **rechazó desestimar** la demanda colectiva de California contra **Delta Air Lines** por su
+*marketing* «carbon neutral», y **rechazó la defensa de preemption** por la *Airline Deregulation
+Act*. ⚠️ **Lo que la resolución NO dice:** no declara que Delta engañara a nadie — sólo deja seguir
+el caso; y Delta **dejó de promocionarse como *carbon neutral* el 2022-03-31**, así que el tribunal
+no ordenó cambiar ninguna comunicación vigente. Que la preemption de la ADA no blinde la alegación
+ambiental de una aerolínea es, aun así, el hecho más explotable de la región.
+
+⇒ 📌 **LA VENTA EN NORTEAMÉRICA NO ES CUMPLIMIENTO, ES DEFENDIBILIDAD.** Sin formato ni deber, el
+entregable es el **rastro de prueba**: qué se afirmó, en qué medio, con qué base y en qué fecha,
+reconstruible años después. Es exactamente lo que un demandado necesita y lo que el *tier* abierto
+del plano **no** hace (todos sus repos puntúan textos, ninguno archiva evidencia con sello de
+tiempo). ⚠️ **Y la regla del estado más estricto se aplica aquí igual que en `retail`:** una cadena
+nacional queda atada por la ley estatal más dura (California), no por la federal inexistente.
+
+⛔ **NO MEDIDO en esta región:** ninguna cifra de mercado del plano; si la FTC abrió expediente a
+alguna aerolínea u hotel por alegaciones de compensación (no se localizó ninguno); el estado de
+transposición estatal fuera de California; y Canadá entero, que **no se alcanzó** (`G54-6`).
+Silencio aquí significa **no medido**, no ausencia.
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -4966,6 +4994,46 @@ tabla de exenciones por Estado y tipo de servicio**. Sin la segunda, el motor pr
 donde el Estado la excluyó. **Volumen que demuestra que el mercado existe:** la ORR británica
 reporta **1,9 millones de reclamaciones de compensación cerradas** en los periodos 11–13
 (2026-01-04 a 2026-03-31), **+11% interanual**.
+
+#### Pasada 54 — alegación ambiental: ★★★ LA ÚNICA REGIÓN CON DEBER DURO Y FECHA CUMPLIDA — Y EL FORMATO SE CAYÓ SEIS SEMANAS ANTES DE ESTA PASADA
+
+**EMEA es la región del plano y la razón por la que el plano existe.** La **Directiva (UE) 2024/825**
+(«empoderamiento de los consumidores para la transición verde», *EmpCo*), que modifica la
+**2005/29/CE** (prácticas comerciales desleales) y la **2011/83/UE**, tuvo **transposición el
+2026-03-27** y **se aplica desde el 2026-09-27** ⇒ **en vigor desde hace once semanas al cerrar esta
+pasada.** Prohíbe: la **alegación ambiental genérica** («eco», «verde», «respetuoso con el clima»)
+salvo excelencia ambiental reconocida y demostrada; la **neutralidad en carbono basada en
+compensación**; y los **sellos de sostenibilidad sin esquema de certificación de tercero o
+establecido por autoridad pública**. ⚠️ **FUENTE SECUNDARIA** (`G54-1`): `eur-lex.europa.eu` y
+`commission.europa.eu` **rechazados por la política de red** (HTTP 000 / `connect_rejected, 403`).
+
+🔴🔴 **Y AQUÍ ESTÁ EL HECHO QUE CONVIERTE A ESTE PLANO EN EL CASO LÍMITE DE LA FLOTA: el formato NO
+va a llegar.** La **Green Claims Directive** (COM(2023) 166), que era la pieza que habría fijado el
+**procedimiento de sustanciación y verificación** de una alegación, quedó **estancada desde junio de
+2025** tras dos *trílogos* y aparece **listada para retirada el 2026-11-04** en el programa de
+trabajo de la Comisión para 2027. ⚠️ Las fuentes **se contradicen** sobre si la retirada es ya formal
+(`G54-2`). ⇒ 📌 **Queda un deber EXIGIBLE Y CON FECHA CUMPLIDA cuyo MÉTODO DE PRUEBA no está escrito
+en ninguna parte.** Esa es, literalmente, la casilla que `retail` dejó sin medir.
+
+🥇 **La aviación ya está dentro, y por acuerdo, no por sentencia.** En **noviembre de 2025**,
+**21 aerolíneas** —entre ellas **Air France, KLM, Lufthansa, Ryanair y easyJet— se comprometieron
+ante la Comisión** (red CPC) a **dejar de afirmar que las emisiones de un vuelo pueden compensarse o
+neutralizarse** pagando, y a usar «combustible de aviación sostenible» **sólo cuando esté
+sustanciado**. 🥇 **Y hay jurisprudencia utilizable:** el **BGH alemán**, en **I ZR 98/23
+(«klimaneutral», 2024)**, resolvió que un término ambiental ambiguo **debe explicarse en el propio
+anuncio** y que **un enlace o un código QR NO cumplen** ese deber — regla de diseño, no de texto.
+También consta un tribunal regional austriaco declarando a **Austrian Airlines** responsable por
+publicitar vuelos neutros con SAF, con **orden de retirar** la información de su web y **sin multa**.
+
+🔴 **El golpe al alojamiento es el sello.** El código **C13** del mejor artefacto del plano —sello sin
+esquema de certificación— apunta directamente a los **eco-sellos hoteleros** autoconcedidos: un
+hotel que se declara «eco» con una etiqueta propia queda del lado prohibido, y la prensa sectorial
+del **2026-09-29** ya lo trata como «algunos eco-sellos no sobrevivirán».
+
+⛔ **NO MEDIDO:** el texto primario de la 2024/825 (`G54-1`); **qué Estados miembros habían
+transpuesto realmente** al 2026-12-13 — las fuentes dicen que **no todos** cumplieron el plazo y
+ninguna da la lista (`G54-3`); el resultado final del caso austriaco; y si la retirada de la Green
+Claims es formal (`G54-2`).
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -7240,6 +7308,37 @@ se lee como cobertura.**
 presentar— con la tabla de reglas **por operador**, que aquí es la clave primaria real. El adyacente
 verificado de la región es el *tier* de agentes MCP ferroviarios que esta KB ya tenía
 (`amith-vp/indian-railway-mcp`, **sin licencia** — ver `agents/top.md:201`).
+
+#### Pasada 54 — alegación ambiental: 🟡 EL REGULADOR VA DELANTE PERO NO LEGISLA — GUÍA NUEVA DEL 2026-10-20 Y LA AVIACIÓN NOMBRADA
+
+**En APAC el plano lo lleva un regulador de competencia, no un legislador.** La **ACCC** australiana
+publicó el **2026-10-20** una **guía sobre alegaciones de emisiones de gases de efecto invernadero
+dirigidas a consumidores**, que cubre **créditos, compensaciones y objetivos futuros** y que se
+apoya en su guía general de alegaciones ambientales de **2023**. ⚠️ **No es una ley de reporte ni
+crea un formato:** explica **cómo se aplica el derecho de consumo vigente** cuando una empresa
+promociona sus credenciales ambientales voluntariamente. **FUENTE SECUNDARIA** (`G54-1`):
+`accc.gov.au` **rechazado por la política de red** (HTTP 000 / 403).
+
+🥇 **Lo que hace a Australia citable es que nombra el sector.** La ACCC declaró haber observado
+**cambios significativos en las alegaciones de sostenibilidad de grandes empresas en sectores como
+la AVIACIÓN**, energía, logística y telecomunicaciones desde que el *greenwashing* pasó a ser
+prioridad; mantiene el *greenwashing* entre sus **prioridades de cumplimiento 2026–27**; y lleva la
+**aviación como prioridad separada**. ⚠️ **PERO: no se localizó NINGUNA actuación de la ACCC contra
+una aerolínea por alegaciones ambientales** — los casos conocidos son de otros sectores (Clorox
+Australia, Australian Gas Networks, protectores solares). ⇒ 📌 **Hay vigilancia declarada y
+sectorialmente dirigida, sin caso aún. Para un encargo eso es la ventana buena: el deber de prueba
+ya se exige y todavía no hay precedente que fije el listón.**
+
+🔵 **ASIC** corre en paralelo sobre producto financiero, lo que importa a un grupo hotelero cotizado
+pero no a la venta de un billete.
+
+🔴🔴 **Y LA MITAD DE LA REGIÓN NO SE ALCANZÓ, QUE ES EL LÍMITE HONESTO DE ESTE BLOQUE.** **Japón,
+China, India, Corea y el sudeste asiático no devolvieron ningún instrumento verificable** sobre
+alegación ambiental en viajes (`G54-4`) ⇒ **APAC queda sostenida por Australia sola**, exactamente
+como la pasada 53 quedó sostenida por India sola. Lo digo en vez de presentar Australia como «APAC».
+
+⛔ **NO MEDIDO:** cualquier norma nacional de China, Japón, India o ASEAN en este plano (`G54-4`);
+ninguna cifra de mercado; y si la guía de octubre ha producido requerimientos.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -9658,6 +9757,46 @@ arranca en 2027 sin esa instrumentación tendrá que reconstruirla hacia atrás,
 2026 (≈8 licitaciones, >9.000 km, alta velocidad Rio–São Paulo hacia 2032) es **una publicación en
 LinkedIn** que no pude verificar contra fuente oficial. **No se usa en un entregable.** Tampoco se
 localizó norma de pasajeros de **ANTT** ni de **ATTRAPI**.
+
+#### Pasada 54 — alegación ambiental: 🟢🔴 POR PRIMERA VEZ EN ESTE EJE LATAM **NO** ES LA AUSENCIA — PERO EL BRAZO ESTATAL ES FINO Y HAY QUE DECIRLO
+
+**Resultado medido y, por una vez, positivo: LATAM tiene con qué atacar la alegación ambiental.** En
+los cinco planos regulatorios anteriores de esta KB la región entraba como laguna; aquí no.
+⚠️ Todo lo que sigue es **FUENTE SECUNDARIA** (`G54-1`).
+
+🥇 **Brasil, y es el instrumento más concreto de la región.** El **CONAR** actualizó su
+**artículo 36 y el Anexo U** el **2026-08-03** para exigir **prueba** en los anuncios ambientales,
+fijando **seis principios**: *veracidade, qualificação, exatidão, pertinência, relevância* y
+*concretude*. 🔴🔴 **PERO EL CONAR ES AUTORREGULACIÓN PUBLICITARIA, NO LEY DEL ESTADO** — y ésa es
+la distinción que un entregable no puede borrar: obliga a los anunciantes adheridos por vía
+sectorial, no por sanción administrativa. El brazo estatal es el **Código de Defensa del
+Consumidor** aplicado por **Senacon** y los tribunales. 🔵 **El caso más cercano al vertical es
+aéreo:** un fallo brasileño sancionó a **GOL** por engañar **a la sociedad en su conjunto** y no por
+daño a una persona concreta, lo que se presenta como precedente. ⚠️ **Fuente única y secundaria
+(`G54-5`): NO CITABLE como precedente firme ante un cliente**; la cifra de multa máxima (~US$360.000)
+que circula procede de la misma fuente y **tampoco se verificó contra la ley vigente**.
+
+🔴 **México: aquí el hallazgo es un HUECO LEGAL, no un deber.** La **Ley Federal de Protección al
+Consumidor NO tipifica expresamente la publicidad ambiental engañosa**, y son **dos iniciativas
+legislativas** —de **noviembre de 2025** y **febrero de 2026**— las que **lo señalan como laguna**.
+**PROFECO sostiene que ya tiene facultades** para actuar contra el etiquetado ambiental engañoso con
+la ley actual. ⚠️ **Ninguna de las dos iniciativas es ley: no se debe vender «cumplimiento
+PROFECO ambiental» con fecha.** 🔵 Y conviene no confundir planos: el operativo **«Mundial Social»**
+de PROFECO rumbo al **Mundial 2026** vigila **fraude en boletos y paquetes turísticos**, no
+alegaciones ambientales — es publicidad engañosa **general**, y es la pieza con fecha real que sí
+existe en México este año.
+
+⇒ 📌 **LA LECTURA COMERCIAL, Y ES DISTINTA A LA DE EMEA.** En EMEA se vende cumplir un deber vigente
+sin formato; en LATAM se vende **estar listo antes de que el deber llegue**, con el argumento de que
+el anunciante brasileño adherido al CONAR **ya** debe poder probar lo que dice. 🟢 **Y el dato de
+demanda es el más fuerte de la región:** investigación patrocinada por Booking.com sitúa a LATAM
+**primera del mundo en familiaridad con IA, 89%**, y el mercado de IA en turismo de la región se
+estima en **93,7 M USD (2024) → 372,6 M USD (2029), 25,9% CAGR** ⚠️ (**cifra de informe comercial,
+adyacente a este plano y NO de él** — `G54-8`).
+
+⛔ **NO MEDIDO:** el texto del artículo 36/Anexo U del CONAR (no alcanzado); el estado real de las
+dos iniciativas mexicanas; Argentina, Chile, Colombia y Perú, que **no devolvieron instrumento**
+en este plano (`G54-7`); y el resto de LATAM.
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -11712,3 +11851,106 @@ lo digo en vez de callarlo.
 ⚠️ **Brasil, aparte y en rojo:** la única fuente sobre las licitaciones ferroviarias brasileñas de
 2026 es **una publicación de LinkedIn** sin corroboración oficial ⇒ **NO CITABLE**, no se usa en un
 entregable, y la cito en texto plano sin enlace deliberadamente.
+## Market size — addendum de la pasada 54 (alegación ambiental en viajes)
+
+🔴 **No existe cifra de mercado para este plano, y es un hueco declarado, no una omisión
+(`G54-8`).** No hay estimación pública del gasto en software de verificación de alegaciones
+ambientales en viajes. Lo publico así en lugar de prestar una cifra adyacente como si fuera ésta —
+tercera pasada consecutiva en que esta KB toma esa decisión.
+
+**El dato de VOLUMEN más cercano, y es citable porque es del regulador:** **21 aerolíneas** —entre
+ellas Air France, KLM, Lufthansa, Ryanair y easyJet— se comprometieron ante la **Comisión Europea**
+(red CPC, **noviembre de 2025**) a dejar de afirmar que las emisiones de un vuelo se compensan o
+neutralizan. Es **número de obligados, no gasto en software**, y así hay que presentarlo:
+dimensiona **a cuántas marcas hay que ir**, no cuánto pagarán.
+
+📌 **Lo que sí se puede argumentar con números medidos en esta sesión, y es un argumento de
+ESCASEZ, no de tamaño.** El plano tiene **101 repos** bajo `greenwashing detection` y **20** bajo el
+número de la directiva; de todo ello **UNO SOLO (`walterHwhite1/esg-greenwashing-detector`, MIT,
+2★) menciona aerolíneas**, y **CERO** mencionan hoteles: `greenwashing hotel` = **0**,
+`greenwashing travel` = **0**, `greenwashing tourism` = **0**, `ecolabel hotel` = **0** (los cuatro
+verificados en los tres modos de *fork*, con controles positivos `hotel` = **404.088** y
+`travel` = **633.435**). ⇒ **El argumento comercial no es «hay un mercado grande», es «hay un deber
+exigible en EMEA desde el 2026-09-27, 21 aerolíneas ya comprometidas ante la Comisión, y CERO
+producto abierto que hable de un hotel o de un vuelo».** Esa es la frase defendible.
+
+⚠️ **Y la cifra que NO es de este plano, dicha aparte para que nadie la mueva:** el mercado de IA en
+turismo de LATAM, **93,7 M USD (2024) → 372,6 M USD (2029), 25,9% CAGR**, es de **informe
+comercial** y mide **IA en turismo**, no alegación ambiental (`G54-8`).
+
+## Regional-insert pointer — pasada 55
+
+Medido **después** de insertar, no predicho, con la convención que fijó la pasada 50 (este bloque se
+llama así para que **no pueda confundirse con un segundo** `## Opportunities by region`).
+
+- **Cabeceras medidas DESPUÉS de esta pasada (1-indexadas):** bare `## Opportunities by region`
+  **560**, NA **562**, EMEA **2559**, APAC **5037**, LATAM **7342**,
+  `## Posicionamiento Globant` **9800**, EOF **11854**.
+- **Puntos para la pasada 55** (insertar **después** de la línea N, **de abajo arriba**):
+  **LATAM 9799 · APAC 7341 · EMEA 5036 · North America 2558**. Cada punto es
+  `(cabecera siguiente) − 1`.
+- 🟢🟢 **EL PUNTERO DE LA PASADA 53 ACERTÓ 4 DE 4, Y ES LA CUARTA PASADA CONSECUTIVA QUE EL
+  MECANISMO AGUANTA.** Dejó **2530 · 4968 · 7242 · 9660** y mi medición independiente dio
+  **exactamente 2530 · 4968 · 7242 · 9660** — **desviación 0, 0, 0, 0**, frente a los 34/71/105/147
+  de la pasada 52. ⇒ 📌 **La deriva aparece cuando una pasada NO deja puntero o lo deja antes de
+  insertar; dejarlo MEDIDO DESPUÉS lo vuelve exacto.** Aun así: **RE-DERÍVALOS.** El puntero sirve
+  para saber **que hay cuatro, en qué orden y con qué geometría**, no para saltarse la medición.
+- 🟢 **Verificado tras insertar, en código:** hay **exactamente un** `## Opportunities by region`
+  sin adornos como línea completa (**y 14 veces como subcadena suelta**, así que un `str.index()`
+  habría corrompido 940 KB); las **4** cabeceras canónicas siguen siendo las 4 únicas coincidencias
+  de `^### (North America|EMEA|APAC|LATAM)\s*$`; y los cuatro bloques nuevos caen **dentro** de su
+  región, comprobado **caminando hacia arriba** hasta la primera cabecera `###` cuyo texto sea
+  **exactamente** un nombre de región (censo **1/1/1/1**, líneas 2532 · 4998 · 7312 · 9761).
+- ✅ **AUDITORÍA DE DERIVA, en los dos sentidos y ANTES de escribir:** las **cuatro** regiones leían
+  `#### Pasada 53` **exactamente una vez** y **ninguna** leía ya `#### Pasada 54` (control de doble
+  escritura) — ninguna rezagada, ninguna mal archivada; las cuatro leen ahora **54**.
+- ⚠️ **GEOMETRÍA DE `travel`, para que la pasada 55 no la deduzca de otra industria:** **CUATRO**
+  regiones a `###` bajo **un** `##` canónico, bloques de pasada a `####`, y el orden dentro de cada
+  región es **cronológico ascendente** (el bloque nuevo va al FINAL de su región, justo antes de la
+  cabecera `###` siguiente). `financial` tiene CINCO; `healthcare` cuatro a `####`; `gaming` cinco.
+
+## Citability & gaps — addendum de la pasada 54
+
+**Citable sin reserva ante un cliente, porque se midió en código en esta sesión:** los **cuatro
+ceros de viajes** (`greenwashing hotel`, `greenwashing travel`, `greenwashing tourism`,
+`ecolabel hotel`) **verificados en los tres modos de *fork*, 12 consultas, 12 ceros**, contra
+controles positivos `hotel` = **404.088** y `travel` = **633.435**; el cero de
+**`carbon neutral claim`** verificado en **tres modos más cuatro redacciones alternativas** (7
+consultas, 7 ceros); el desequilibrio **101 (`greenwashing detection`) vs 20 (`2024/825`) vs 0
+(viajes)**; la **identidad de modo de *fork*** replicada exacta en dos términos
+(**101+11=112** y **679+51=730**); la **reproducción EXACTA de la constante MIT de la flota**
+(**1.020 B / `fe2a9817987f`**) y la regla completa de cuatro cláusulas que la genera, con la
+**convergencia 8/8 a 1.036 B / `ac94220a7c12`** sobre 8 propietarios y 3 años de copyright
+distintos; la **no reproducción de la constante Apache** bajo esa misma regla (**10.041 B /
+`7fda3602fdf5`** frente a los 10.221 B publicados); la **licencia doble real de `green-claims-it`**
+bajo un badge `NOASSERTION`; los **recuentos de ficheros por clonación** de 6 repos (12–56, ninguno
+plantilla vacía); **17/17 repos vivos por `git ls-remote --exit-code` con 2/2 controles inventados
+muertos**; los **20 códigos C11–C33** del catálogo de `empco-check` y que **6 de los 20** son de
+producto físico; y el censo de ruido **#117–#124**.
+
+🔴 **NO citable, y cada hueco con su identificador:** **`G54-1`** — **todo** instrumento regulatorio
+es **SECUNDARIO**, **decimoquinta pasada consecutiva de la flota**: `eur-lex.europa.eu` ×2,
+`commission.europa.eu` y `accc.gov.au` → **HTTP 000 / `connect_rejected, HTTP 403`**, **4 de 4
+rechazados por la política de red del entorno**. **`G54-2`** — si la **retirada de la Green Claims
+Directive** es ya **formal** o sólo anunciada/listada: las fuentes **se contradicen** (listada
+2026-11-04 vs «pendiente» en el programa de 2026 vs «bloqueada» en el *Legislative Train*).
+**`G54-3`** — **qué Estados miembros habían transpuesto** la 2024/825 al 2026-12-13: las fuentes
+dicen que **no todos** y **ninguna da la lista**. **`G54-4`** — **Japón, China, India, Corea y
+ASEAN no alcanzados** en este plano ⇒ **APAC queda sostenida por Australia sola**. **`G54-5`** — el
+**caso GOL** de Brasil procede de **fuente única secundaria**: **NO CITABLE como precedente firme**,
+ni la multa máxima que se le atribuye. **`G54-6`** — **Canadá entero no alcanzado**. **`G54-7`** —
+**Argentina, Chile, Colombia y Perú** no devolvieron instrumento en este plano. **`G54-8`** — **no
+existe cifra de mercado** del plano; la de IA en turismo de LATAM es **adyacente y comercial**.
+**`G54-9`** — **ningún repositorio EJECUTADO**, **decimotercera pasada consecutiva de la flota**: lo
+intenté (cloné `empco-check` y fui a correr `scripts/empco_scan.py`) y **la política de seguridad de
+la sesión denegó ejecutar código descargado de terceros**; **no lo rodeé por otra vía** y lo analicé
+**estáticamente**. 📌 **Esto cambia la naturaleza del hueco: ya no es «no me acordé», es «no está
+permitido», y la pasada 55 no debe volver a nominarlo sin pedir permiso explícito primero.**
+**`G54-10`** — el endpoint **`repos/{owner}/{repo}/git/trees`** está **refusado** en este entorno, de
+modo que la cláusula «≥ 2 ficheros» de mi propio sobre **no se pudo evaluar por API**: la resolví
+**clonando 6 de los 9** finalistas permisivos, y de los **3 restantes no afirmo el recuento**.
+**`G54-11`** — **África subsahariana y Oriente Medio no alcanzados** en este plano (`empcokit` es
+bilingüe EN/AR, pero su autoría no establece jurisdicción y **no mido origen por región**).
+**`G54-12`** — el PMS **miniCal** quedó **sin localizar**: `minical/minical` da **muerto** por
+`ls-remote` y la recuperación por texto libre **falla** (el nombre tokeniza en `min`+`cal` y devuelve
+34.973 filas de ruido) ⇒ **lo publico sin enlace**, no con un enlace roto.

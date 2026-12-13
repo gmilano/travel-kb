@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -2692,3 +2692,47 @@ publicó para otros planos, y aquí se repite con seis filas medidas.
 - 🔴 **`OpenRailAssociation/osrd` (685★) NO se puede enchufar sin leer `REUSE.toml`**: la API dice
   `NONE`, el badge del README enlaza a un **404**, y la concesión real es **`LGPL-3.0-only`** —
   *only*, que prohíbe subir de versión. Ver `repos/foundations.md` de esta pasada.
+
+## Plano de la alegación ambiental (pasada 54, 2026-12-13) — la plataforma donde el deber se incumple existe; el campo donde se cumpliría, no
+
+**La pregunta de este archivo es siempre la misma: ¿sobre qué plataforma real se enchufa esto?** En
+este plano la respuesta es incómoda y hay que decirla entera: **la alegación ambiental de un hotel
+vive en el motor de reservas y en la ficha de la propiedad, y ninguna plataforma abierta del
+vertical tiene un campo para sustanciarla.**
+
+| Plataforma | Licencia | Dónde aparecería la alegación | ¿Hay campo para la prueba? |
+|---|---|---|---|
+| [Qloapps/QloApps](https://github.com/Qloapps/QloApps) | **OSL-3.0** (derivado de PrestaShop) | Descripción de la propiedad, servicios, *amenities* libres | 🔴 **No.** Texto libre y etiquetas sin esquema |
+| miniCal (PMS) | ⛔ **No publico enlace: `minical/minical` da MUERTO por `ls-remote`** y la recuperación por texto libre **falla** (`minical` → 34.973 filas de ruido: tokeniza en `min`+`cal`) | Ficha de propiedad, PMS, CRM | 🔴 **No** — y el repo no se pudo localizar (`G54-12`) |
+| Hoteldruid | Web, no verificada esta pasada | Reservas, tarifas, inventario | 🔴 **No** |
+| [HAIP](https://sourceforge.net/projects/haip-pms/) (Hotel AI Platform) | **Apache-2.0 según el proveedor** — ⚠️ **marketing, no verificado por bytes** | Reservas, facturación, limpieza | 🔴 **No** |
+| Odoo (módulos de hotel) | **LGPL-3.0** (Community) | Catálogo de producto/servicio | 🟡 Campos personalizados, sin semántica ambiental |
+
+⇒ 📌 **El patrón «no hay plataforma, hay plantilla» que esta KB ya nombró para emisiones,
+accesibilidad y reputación **se repite exacto** aquí, y con un agravante: en emisiones al menos
+existía un cálculo que colgar. Aquí lo que falta es el **lugar donde guardar la prueba**: el sello,
+quién lo certifica, la fecha, el alcance (¿el hotel entero o la toalla?) y el medio en que se
+publicó. Sin ese registro, el código C26 del catálogo —«alegación concreta sin prueba archivada»—
+es incumplible por construcción, no por descuido.**
+
+🥇 **Lo que sí es enchufable hoy, y es lo único:** `empco-check` (MIT) corre **sobre el HTML
+publicado**, y `empco-lupe` (MIT) es una **extensión de navegador**. ⇒ **No hace falta tocar el PMS
+para empezar: se audita la web que el PMS ya produjo.** Ése es el camino de menor resistencia y es
+la receta 173.
+
+⚠️ **Y la trampa comercial, distinta a la de `retail` y hay que marcarla:** `retail` descubrió que
+todo el *commons* del precio unitario estaba construido **contra** el minorista, de modo que
+«reutilizar lo abierto» era reutilizar un vigilante apuntado al cliente. **Aquí la polaridad es la
+contraria:** los 6 repos MIT del deber son **herramientas DEL anunciante** (pre-chequeo antes de
+publicar), no vigilantes. 🟢 **Eso hace este plano comercialmente limpio** — pero obliga al aviso
+simétrico: **`attesta-scanner` y `empco-lupe` escanean webs AJENAS**, y usarlos sobre la competencia
+de un cliente es una decisión del cliente, no del estudio.
+
+🔴 **Nota de método, y refina una regla de `retail`.** `retail` estableció que ante un `0 rows` o un
+404 hay que **recuperar el repo re-consultando el NOMBRE como texto libre**. Aquí esa recuperación
+**falla**: `minical` se descompone en `min` + `cal`, dos tokens cortísimos y comunísimos, y la
+consulta devuelve **34.973 filas** (clonación de voz, binarios de Rust, *polyfills* de CSS) sin el
+repo entre las primeras. ⇒ 📌 **LA RECUPERACIÓN POR TEXTO LIBRE SÓLO FUNCIONA SI EL NOMBRE ES UN
+TOKEN DISTINTIVO** (`OpenEPaperLink` lo era). **Para un nombre compuesto de subtokens comunes no hay
+recuperación, y entonces lo honesto es NO PUBLICAR LA FILA con enlace** — que es lo que hice:
+13 identificadores extraídos del diff, **12 vivos, 1 muerto, y el muerto va sin enlace y declarado.**

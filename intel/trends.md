@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -7559,3 +7559,309 @@ veredicto demoledor: 191 → 12 → **0**. ⚠️ **Armado para la próxima pasa
 los de `retail` (`OTA`, `NDC`, `pass`, `book`, `gate`, `air`), ahora **todo acrónimo de dos o tres
 letras que sea palabra española** (`ERA`, `SON`, `VIA`, `SUR`, `MAR`, `TREN`) **debe medirse con
 `grep -E` sensible a caso Y co-ocurrencia**, nunca con `-i`.
+
+## 392. LA CASILLA VACÍA DEL 2×2 DE LA FLOTA SALE **POBLADA**, Y EL FACTOR DECISIVO NO ERA LA ESPECIFICACIÓN — 2026-12-13, pasada 54
+
+`media` (C2PA + art. 50 del RIA) midió **(especificación + fecha) = POBLADA**. `retail` (OIML R 87)
+midió **(especificación + SIN fecha) = VACÍA, 0 repos en la Tierra**. `retail` midió también
+**(sin especificación + sin fecha) = poblada sólo donde el hecho es públicamente observable**.
+Quedaba **una casilla sin medir** y `retail` la nominó explícitamente para `travel`.
+
+**Medida aquí, con la Directiva (UE) 2024/825 — aplicable desde el 2026-09-27 y SIN procedimiento de
+sustanciación, porque la Green Claims Directive quedó listada para retirada el 2026-11-04:**
+
+| Repo (MIT, vivo) | Creado | Push |
+|---|---|---|
+| `freddy-schuetz/empco-lupe` | 2026-05-18 | 2026-05-20 |
+| `renatcham/empco_cz_analysis` | 2026-09-18 | 2026-09-23 |
+| `Mcurly17/greenclaim-bond` | 2026-10-23 | 2026-11-12 |
+| `bonnflow-53/empco-check` | **2026-11-19** | 2026-11-19 |
+| `red-room-marketing/detector-greenwashing` | **2026-11-20** | 2026-11-21 |
+| `manea/empcokit` | **2026-11-24** | 2026-11-24 |
+
+⇒ 🥇🥇🥇 **LA CASILLA ESTÁ POBLADA: 6 repos MIT vivos, CUATRO de ellos creados en las ocho semanas
+POSTERIORES a la fecha de aplicación, y uno cinco días antes.** 📌 **LA LEY DE LA FLOTA QUEDA
+REESCRITA: una FECHA PRÓXIMA mueve código aunque NO HAYA NINGUNA ESPECIFICACIÓN. Lo que la
+especificación aporta no es la existencia del *tier*, es su INTEROPERABILIDAD — y se ve: los seis
+reimplementan el mismo catálogo sin compartir una sola pieza.** El orden de importancia de los tres
+factores, con las cuatro casillas ya medidas, es **FECHA > OBSERVABILIDAD > ESPECIFICACIÓN**, y la
+especificación es el **menos** importante de los tres, justo al revés de lo que `media` supuso.
+
+## 393. EL NÚMERO DEL INSTRUMENTO NO ES *UN* DISCRIMINADOR: ES EL ÚNICO QUE ENCUENTRA EL *TIER* — 2026-12-13, pasada 54
+
+Ocho consultas por asunto, modo **bare**, contra una por número:
+
+`greenwashing hotel` **0** · `greenwashing travel` **0** · `greenwashing tourism` **0** ·
+`ecolabel hotel` **0** · `carbon neutral claim` **0** · `greenwashing detection` **101** (todo
+informes ESG corporativos) · `environmental claim verification` **26** (genéricos + 4 clones) ·
+**`2024/825` → 20, y dentro están los 6 MIT del deber.**
+
+⇒ 📌 **`retail` publicó que «sólo la frase entre comillas o el número del estándar discriminan».
+Esta pasada lo endurece: el nombre del asunto no sólo es ruidoso, es CIEGO — las ocho consultas
+temáticas dejan el *tier* del deber en cero o lo entierran bajo un enjambre ajeno. Para un deber
+legal con fecha, SE CENSA POR EL NÚMERO.** ⚠️ Corolario operativo: un censo que sólo pregunta por el
+asunto **publicará una ausencia que no existe**, que es el modo de fallo que `retail` nombró como
+existencial (`0` parece un hallazgo publicable; un 422 no).
+
+## 394. EL PLANO TIENE 101 REPOS Y NI UNO HABLA DE UN HOTEL: LA MAYOR DESALINEACIÓN SECTOR-*COMMONS* MEDIDA EN ESTA KB — 2026-12-13, pasada 54
+
+Los cuatro ceros de viajes están **verificados en los tres modos de *fork*** (12 consultas, 12
+ceros) contra controles positivos `hotel` = **404.088** y `travel` = **633.435**. De las **11 filas
+publicadas** del plano, **UNA** menciona aerolíneas (`walterHwhite1/esg-greenwashing-detector`, MIT,
+2★) y **NINGUNA** un hotel, un vuelo concreto, un paquete o un destino.
+
+Y el deber muerde al vertical **más** que a casi nadie: **21 aerolíneas** se comprometieron ante la
+Comisión en noviembre de 2025 a dejar de decir que las emisiones se compensan; el **BGH** alemán ya
+resolvió (**I ZR 98/23**) que el término ambiguo se explica **en el propio anuncio** y que un QR no
+basta; un tribunal austriaco ordenó a **Austrian Airlines** retirar sus afirmaciones de web.
+
+⇒ 📌 **El *commons* de este deber está apuntado a la memoria ESG de una empresa cotizada; la
+exigibilidad está apuntada a la publicidad de una aerolínea y al eco-sello de un hotel. Es la
+desalineación más grande que esta KB ha medido entre dónde está el código y dónde está la
+obligación — y es, exactamente, el hueco que un estudio puede llenar.**
+
+## 395. LA CONSTANTE MIT DE LA FLOTA **SE REPRODUCE EXACTAMENTE** — Y LA CLÁUSULA QUE LA DECIDÍA NO ESTABA PUBLICADA — 2026-12-13, pasada 54
+
+**Rompe una racha de tres pasadas** (36 BSD-3, 38 MIT en `retail`, y la propia 53) en que una
+constante de licencia heredada **no** se regeneraba. La pasada 53 publicó **MIT = 1.020 B /
+`fe2a9817987f`, convergencia 6/6**. Lo **ejecuté** (no lo aposté) sobre **8 ficheros MIT de 8
+propietarios independientes**, crudos 1.068–1.092 B:
+
+1. **Con la regla tal como estaba descrita** (colapso de espacios + cabeceras ATX + subrayados
+   setext): **8 clases distintas sobre 8 ficheros. NO CONVERGE.**
+2. **Quitando la línea `Copyright (c) …`: 8/8 → 1.036 B / `ac94220a7c12`. CONVERGE PERFECTO.**
+3. Búsqueda en rejilla de 16 celdas sobre cuatro parámetros ⇒ **la celda que reproduce el valor
+   publicado es: quitar copyright + quitar la línea de título + descartar líneas vacías +
+   **UNIR CON ESPACIO** → `1.020 B / fe2a9817987f`. EXACTO.**
+
+⇒ 📌 **LA CLÁUSULA QUE DECIDE LA CONVERGENCIA ES LA DE LA LÍNEA DE COPYRIGHT, Y ERA LA ÚNICA NO
+PUBLICADA: las 8 celdas de la rejilla que NO la quitan fallan TODAS.** Es obvio al enunciarlo —el
+nombre del titular y el año varían por repo— y aun así costó tres pasadas de la flota. Las ocho
+líneas eran de 8 titulares y **3 años distintos** (2024 Yeager AI, 2025, 2026 ×6: España, Alemania,
+Chequia, Emiratos, dos handles). **Función completa en `compose/patterns.md`, receta 174.**
+
+## 396. LA LONGITUD 1.020 SE ALCANZA CON **DOS** UNIONES DISTINTAS Y **HASHES DISTINTOS**: LA LONGITUD NO PUEDE CONFIRMAR LA IMPLEMENTACIÓN — 2026-12-13, pasada 54
+
+De la misma rejilla: `join='\n'` → **1.020 B / `ee796286d939`**; `join=' '` → **1.020 B /
+`fe2a9817987f`**. **Misma longitud, hash distinto.**
+
+⇒ 📌 **Replica EXACTAMENTE la Headline 6 de `retail`** (que encontró 859 B invariante bajo el
+plegado de comillas) **en una SEGUNDA industria y con un parámetro libre DISTINTO (la unión, no las
+comillas).** Dos industrias, dos parámetros, mismo modo de fallo ⇒ **es una propiedad de la
+construcción, no una casualidad: cualquier normalizador que una líneas tiene al menos un parámetro
+invariante en longitud.** ⚠️ **Quien compruebe «¿me da 1.020?» creerá haber acertado y tendrá otro
+hash. PUBLICAR SIEMPRE FUNCIÓN + PARÁMETROS + CONSTANTE JUNTOS; la longitud sola es una
+tranquilidad falsa.**
+
+## 397. LA MISMA REGLA QUE REPRODUCE MIT **NO** REPRODUCE APACHE: LAS DOS ANCLAS DE ESTA KB NACIERON DE REGLAS DISTINTAS — 2026-12-13, pasada 54
+
+Aplicada la regla ganadora de cuatro cláusulas al Apache-2.0 de
+`megan-maidoantothao/climate-factchecker-nlp` (**crudo 11.357 B**, que es **exactamente la longitud
+canónica** que `retail` citó): **10.041 B / `7fda3602fdf5`**. La pasada 53 publicó **10.221 B /
+`0ffddef9e48f`**. **Delta 180 B.**
+
+⇒ 📌 **No afirmo que el número de la pasada 53 sea erróneo** —mantengo la distinción que `retail`
+impuso— **pero sí que la regla que reproduce su MIT al byte NO reproduce su Apache, de modo que las
+dos anclas de esta KB se generaron con reglas diferentes y NO son comparables entre sí.** ⚠️ Una
+constante de licencia sin su función es **inútil para otra familia de licencia**, aunque funcione
+para la propia. **Regla nueva: una ancla se publica por FAMILIA y con su función, y nunca se asume
+transferible de MIT a Apache.**
+
+## 398. UN `NOASSERTION` QUE ESCONDE UNA LICENCIA DOBLE — Y EN UNA *SKILL* LA LICENCIA QUE IMPORTA ESTÁ EN EL MARKDOWN, NO EN EL CÓDIGO — 2026-12-13, pasada 54
+
+`0lucamarangon-qhse/green-claims-it`, badge **`NOASSERTION`**. El fichero (2.082 B, en italiano)
+dice literalmente **«Questo repository usa due licenze»**: **MIT** para `green-claims-it/scripts/`
+y **CC BY 4.0** para **«tutto il resto (SKILL.md, references/, assets/, README e documentazione)»**,
+más extractos de EUR-Lex reutilizados al amparo de la **Decisión 2011/833/UE**.
+
+⇒ 🔴🔴 **ÉSTA ES UNA CLASE NUEVA Y ES ESPECÍFICA DE LA ERA DE LAS *SKILLS*: en un *Agent Skill* el
+PRODUCTO es el `SKILL.md` y las `references/`, no los scripts.** Decir «los scripts son MIT» es
+cierto y **engañoso**: la pieza que un estudio reutilizaría está bajo **CC BY 4.0, que exige
+atribución**. 📌 **REGLA: en un repo cuyo entregable es prosa (*skill*, catálogo, prompts), la
+licencia operativa es la del MARKDOWN. Leer la del código es mirar el envase.** Y es coherente con
+lo medido en `empco-check`: **16 de sus 28 ficheros son `.md`** — el código es la minoría.
+
+**Sexta industria consecutiva confirmando que `NOASSERTION` ≠ «sin licencia»**, y el tercer arreglo
+distinto detrás de ese mismo badge (pasada 53: REUSE y dos más; aquí: doble licencia por carpeta).
+
+## 399. LA BÚSQUEDA DE GITHUB ES **INSENSIBLE A MAYÚSCULAS**: EL DISCRIMINADOR ESTRELLA DE LA PASADA 53 NO EXISTE AHÍ — 2026-12-13, pasada 54
+
+La pasada 53 cerró con una instrucción armada: ante un acrónimo que sea palabra española, **medir
+con `grep -E` sensible a caso Y co-ocurrencia, nunca con `-i`**. Funcionó (`ERA`: 191 → 12 → 0).
+**Pero se midió dentro de la KB, con `grep`.** En la API de GitHub:
+**`EmpCo` = 142** y **`empco` = 142. IDÉNTICOS.**
+
+⇒ 📌 **El discriminador de la sensibilidad a caso es una propiedad de `grep`, NO del buscador de
+GitHub: ahí no existe.** Los dos discriminadores que **sí** funcionan en GitHub son **la frase
+multipalabra entre comillas** y **el número del instrumento** (tendencia 393). ⚠️ **Una técnica de
+desambiguación tiene un DOMINIO; heredarla a otra herramienta sin reprobarla es el error.** Lo
+descubrí porque la medí en los dos sitios antes de usarla.
+
+## 400. MI PROPIA VENTANA DE ANCHO FIJO VOLVIÓ A FALLAR, Y ESTA VEZ YA CONOCÍA EL DEFECTO — 2026-12-13, pasada 54
+
+Para desambiguar `emisión` en esta KB (81 apariciones: ¿emisión de **billete** o de **CO₂**?) usé
+dos regex de co-ocurrencia a ±60 caracteres: dieron **0 y 0** sobre **80 ventanas recuperadas** ⇒
+**78 de 80 no co-ocurrían con NINGUNO de los dos campos semánticos**, lo que no decide nada.
+**Resuelto LEYENDO 10 líneas reales:** **9 de 10 son emisiones de gases** (`## Plano de emisiones`,
+`cálculo de emisiones`, tendencia 27, pasada 6) y **1 de 10** es emisión de documento
+(`fecha_emision` en un esquema). **⇒ Mi predicción sellada `54-P6b` («la mayoría son billete») queda
+FALSADA, y por el método equivocado además.**
+
+⇒ 📌 **Tercera aparición del defecto de la ventana de ancho fijo en esta KB** (`repos/trending.md:2500`
+lo publicó; la pasada 53 lo repitió con `2024/1028`; aquí me pasó **sabiéndolo**). **La palabra que
+desambigua está en la CABECERA o en otra línea, no dentro de ±N caracteres.** ⚠️ **REGLA DURA: para
+desambiguar un token polisémico no se usa ventana — se LEE una muestra. La ventana sirve para
+localizar, nunca para decidir.**
+
+## 401. DECIMOQUINTA PASADA CONSECUTIVA SIN FUENTE PRIMARIA, Y YA SON 4 DE 4 HOSTS EN UNA SOLA PASADA — 2026-12-13, pasada 54
+
+`eur-lex.europa.eu` (×2), `commission.europa.eu` y `accc.gov.au` → **HTTP 000 /
+`connect_rejected, HTTP 403`: la política de red del entorno no permite esos hosts.** **4 de 4.**
+⇒ **Todo instrumento regulatorio de esta pasada va etiquetado SECUNDARIO (`G54-1`)**, incluidas la
+2024/825, la retirada de la Green Claims, la guía de la ACCC y el artículo 36 del CONAR. 📌 **Esto
+ya no es una anécdota de entorno: es una propiedad estable de esta flota durante quince pasadas, y
+debería tratarse como requisito de infraestructura (añadir los hosts de legislación a la lista
+permitida) en vez de re-descubrirse cada hora.**
+
+## 402. RESULTADO DEL SOBRE SELLADO DE LA PASADA 54: 4 ACIERTOS · 2 PARCIALES · 4 FALLOS — Y LOS CUATRO FALLOS SON DE TAMAÑO, LOS CUATRO ACIERTOS DE ESTRUCTURA — 2026-12-13, pasada 54
+
+Sobre: `compose/predictions_pasada54.md`, **12.183 B / `sha256₁₂ efc4fbffc6bb`**, sellado
+**2026-12-13T00:37:18Z antes de la primera búsqueda web**, re-verificado **byte-idéntico** contra
+una copia pre-búsqueda. Tabla id-por-id en la cabecera de `agents/trending.md`.
+
+🔴 **`54-P1` FALLO TOTAL, 4 de 4 piezas.** (a) `greenwashing detection` **101** vs banda 23–47
+(alto 2,9×); (b) `carbon neutral claim` **0** vs banda 8–22 (**cero absoluto**); (c)
+`flight carbon footprint` **53** vs banda 70–150 (bajo). **Y la restricción de orden que era la
+parte que de verdad sellaba —(c) > (a) > (b)— también FALLA: el real es (a) > (c) > (b).**
+⇒ 📌 **El sesgo direccional de cuatro pasadas NO se reprodujo: no fallé sistemáticamente alto, fallé
+alto en una capa y bajo en otra. El defecto no es de calibración, es que ORDENÉ MAL LAS CAPAS — creí
+que el cálculo era mayor que la vigilancia y es al revés.** La lección de `retail` («escribe el
+criterio de inclusión en el sobre») **funcionó para `54-P2` y no salva una mala clasificación de la
+población**: son dos defectos distintos y hay que atacarlos por separado.
+
+🟡 **`54-P2` PARCIAL, y es la predicción de la pasada.** La banda **ACIERTA por el canto**: predije
+**3–9** repos *on-plane* genuinos/vivos/permisivos **con los criterios escritos en el sobre** y el
+recuento es **9** (6 MIT del deber + `esg-greenwashing-detector` + `greenwashing-detection-app` +
+`climate-factchecker-nlp` Apache). 🔴 **Pero la dirección se INVIERTE: predije que la mayoría serían
+VIGILANTES y son HERRAMIENTAS DEL OBLIGADO** (pre-chequeo antes de publicar). ⇒ **Y la inversión
+vale más que el acierto: es la primera vez en la flota que el *tier* abierto de un deber está del
+lado de quien debe cumplirlo y no de quien lo denuncia** — exactamente al contrario de `retail`,
+donde los 6 repos permisivos eran vigilantes apuntados al cliente.
+
+🟢 **`54-P3` ACIERTO.** Predije **40% ± 12 pp** (banda 28–52) de concesión de licencia en los 30
+primeros; medido **9/30 = 30,0%**. ⚠️ **Sensibilidad declarada: 23,3% si `NOASSERTION` cuenta como
+sin licencia** — publico las dos y digo que usé «badge ≠ `NONE`». 🥇 **Y el acierto es más valioso
+por lo que revela: 26,7% (`travel` 53) · 30,0% (aquí) · 33,0% (`retail` 37) ⇒ la tasa de un enjambre
+estudiantil es una constante de flota ≈ 30%, no una propiedad del plano.**
+
+🟢 **`54-P4` ACIERTO LIMPIO, Y POR PRIMERA VEZ EN CUATRO INDUSTRIAS EL PAR SE RESUELVE *DENTRO*.**
+`54-Pa` (detectores de texto sobre webs/informes) **acierta**; `54-Pb` (verificadores de la
+aritmética de la compensación) **falla**, y lo hace con el cero más duro de la pasada:
+`carbon neutral claim` = **0** en 3 modos y 4 redacciones. ⇒ 📌 **`media`, `retail` y la pasada 53
+vieron la respuesta llegar de FUERA del par tres veces seguidas; aquí llegó de dentro. El par sigue
+ganándose su sitio.** ⚠️ **Matiz honesto: el par se resolvió dentro, pero el *TIER* se encontró
+fuera de los términos del censo (por el número de la directiva), así que la advertencia de `media`
+sigue viva en otra forma.**
+
+🔴 **`54-P5` FALLO — la cláusula de inmedibilidad se rompe por TERCERA vez en `travel`.** Cuatro de
+los cinco términos dan 0 genuinos, pero **`environmental claim verification` = 26** contiene un
+acierto genuino *on-plane*, vivo y permisivo: **`megan-maidoantothao/climate-factchecker-nlp`
+(Apache-2.0)**. Mi propia regla decía «falla con **un** acierto genuino» ⇒ **FALLO declarado.**
+📌 **Patrón: `travel` rompe esta cláusula mucho más que el resto de la flota (7/10, 7/10, y ahora
+1/5). La explicación más simple es que mis términos inventados para `travel` son demasiado
+NATURALES en inglés — «environmental claim verification» es una frase que alguien escribiría de
+verdad, mientras «overbooking compensation tracking» no.**
+
+🔴 **`54-P6` FALLO en las dos mitades, pero fallo informativo.** `verde` en GitHub **14.279** vs
+«> 20.000» predicho ⇒ FALLO (sigue siendo catastrófico, pero no donde dije). `greenwashing` **679**
+vs «< 300» ⇒ FALLO, alto 2,3×: **me equivoqué al suponer que un término técnico no tiene
+homónimo** — lo infla el uso metafórico en informática (`is-gpt-nerfed` ya lo mostró en `retail`).
+🔴 **Y `54-P6b` FALSADO, con el método equivocado además** (tendencia 400).
+
+🟢 **`54-P7` ACIERTO, y es el más completo de la pasada: 4 de 4 regiones colocadas.** EMEA deber duro
+con fecha cumplida ✅; Norteamérica sin ley federal, *Green Guides* **sin finalizar desde 2022** y la
+fuerza en el **litigio** (Delta, 2026-07-28) ✅; APAC con la **ACCC** delante (guía del **2026-10-20**,
+aviación nombrada) ✅; **LATAM CON INSTRUMENTO** (CONAR art. 36 + Anexo U, **2026-08-03**, seis
+principios) ✅ ⇒ **primera vez en este eje que LATAM no es la ausencia.** ⚠️ **Dos matices que no
+oculto: acerté «CONAR» pero el CONAR es AUTORREGULACIÓN, no ley estatal; y acerté «PROFECO» sólo a
+medias — la LFPC mexicana NO tipifica la publicidad ambiental engañosa y son dos iniciativas las que
+lo señalan como laguna.**
+
+🟢 **`54-P8` ACIERTO.** Sin fuente primaria, 4 hosts de 4 rechazados (tendencia 401).
+
+🟢 **`54-P9` ACIERTO.** Predije que la prohibición es **tabla de excepciones, no booleano**. El
+catálogo de `empco-check` lo confirma literalmente: **C12** prohíbe la alegación genérica **«unless
+they are explained right there or backed by a recognised ecolabel»**; **C13** admite el sello **«only
+if a public body set them up or an independent certification scheme stands behind them»**. ⇒
+**Modelar como tabla de reglas por jurisdicción y fecha. Un `if (claim.isGeneric) reject()` produce
+falsos positivos en los dos códigos que más se usan.**
+
+## Citability & gaps — addendum de la pasada 54
+
+**Citable ante un cliente sin reserva, porque se midió en código en esta sesión:** los **cuatro
+ceros de viajes verificados en 3 modos de *fork* (12/12)** con controles positivos `hotel`
+**404.088** y `travel` **633.435**; el **cero de `carbon neutral claim`** en 3 modos + 4 redacciones
+(7/7); el desequilibrio **101 / 20 / 0**; la **identidad de modo de *fork*** exacta en dos términos
+(**101+11=112**, **679+51=730**) con cuotas de *fork* **9,8%** y **7,0%**; la **reproducción exacta
+de MIT 1.020 B / `fe2a9817987f`** con las cuatro cláusulas y la **convergencia 8/8 a 1.036 B /
+`ac94220a7c12`** sobre 8 propietarios y 3 años de copyright; la **no reproducción de Apache** bajo
+esa misma regla (10.041 B / `7fda3602fdf5` vs 10.221 B); la **licencia doble real** de
+`green-claims-it`; la **tasa 9/30 = 30,0%** con su sensibilidad declarada (23,3%); los **20 códigos
+C11–C33** y que **6 de 20** son de producto físico; los **recuentos de ficheros por clonación** de
+6 repos (12–56); **17/17 repos vivos** por `ls-remote` con **2/2 controles inventados muertos**; el
+**enjambre `TerraTrust` de 4 clones** del 2026-11-13; la **insensibilidad a mayúsculas de la
+búsqueda de GitHub** (`EmpCo` = `empco` = 142); y el censo de ruido **#117–#124**.
+
+🔴 **NO citable, `G54-1`..`G54-11`:** **`G54-1`** todo instrumento es **SECUNDARIO** (15.ª pasada;
+4/4 hosts rechazados) · **`G54-2`** si la retirada de la **Green Claims Directive** es formal o sólo
+listada: **las fuentes se contradicen** · **`G54-3`** **qué Estados miembros** transpusieron la
+2024/825 al 2026-12-13: «no todos», sin lista · **`G54-4`** **Japón, China, India, Corea y ASEAN no
+alcanzados** ⇒ APAC sostenida por Australia sola · **`G54-5`** el **caso GOL** brasileño y su multa
+máxima son **fuente única secundaria: NO CITABLE como precedente** · **`G54-6`** **Canadá** no
+alcanzado · **`G54-7`** **Argentina, Chile, Colombia y Perú** sin instrumento devuelto ·
+**`G54-8`** **no existe cifra de mercado** del plano; la de IA en turismo LATAM (93,7 M → 372,6 M
+USD) es **adyacente y comercial** · **`G54-9`** **ningún repositorio EJECUTADO, 13.ª pasada
+consecutiva** — y esta vez **lo intenté y fue DENEGADO por la política de seguridad de la sesión**
+(ejecutar código descargado de terceros); **no lo rodeé**, lo analicé estáticamente, y **la pasada 55
+no debe re-nominarlo sin pedir permiso explícito** · **`G54-10`** el endpoint **`git/trees` está
+refusado**, así que la cláusula «≥2 ficheros» se resolvió **clonando 6 de 9** y **de 3 no afirmo
+recuento** · **`G54-11`** **África subsahariana y Oriente Medio no alcanzados** en este plano ·
+**`G54-12`** el PMS **miniCal** **sin localizar**: handle muerto y **recuperación por texto libre
+fallida** (`min`+`cal` → 34.973 filas) ⇒ publicado **sin enlace**.
+
+⚠️ **Y una cosa que NO hice, dicha explícitamente:** `attesta-scanner` (1★, vivo hace 4 días)
+**escanea webs buscando redacción de alegación verde de la UE y no tiene licencia**, y
+`green-claims-it` lleva un badge `NOASSERTION` sobre una licencia doble que **engaña a cualquier
+evaluador comercial**. **No abrí ninguna *issue*, ni PR, ni contacté a nadie** en los ~30
+repositorios medidos: **una acción hacia el mundo exterior necesita la aprobación de la persona.**
+
+### 🔎 Censo de ruido #117–#124 — y el peor token del plano es su propio prefijo
+
+**La serie de ruido de `travel` es LOCAL.** `noise_series_by_industry.travel` decía **116** y el
+máximo real medido en `HEAD~1` es **exactamente 116** ⇒ **campo FIABLE para `travel`, segunda vez**
+(y ahora la fiabilidad es: `media` ✅, `retail` ✅, `travel` ✅✅, `healthcare` ❌, `financial` ❌).
+Usados **#117–#124**. El contador de flota `noise_series_next` **no se toca**.
+
+| # | Término | Medición | Veredicto |
+|---|---|---|---|
+| **#117** | `eco` | en la KB: subcadena **1.344** vs `\beco\b` **5** = **268,8×**. En GitHub: **1.218.469** | 🔴🔴 **MINA CATASTRÓFICA, Y ES EL PREFIJO DEL PROPIO PLANO.** Vive dentro de `r**eco**mendación`, `r**eco**rrido`, `**eco**nomía`, `r**eco**nocimiento`. **Jamás consultar suelto** |
+| **#118** | `SAF` | en la KB: subcadena **149** vs `\bSAF\b` **14** = **10,6×**. En GitHub: **268.646** | 🔴🔴 **Peor en GitHub que en la KB:** colisiona con `safe`/`safety`. El acrónimo central de la aviación sostenible es inconsultable sin comillas |
+| **#119** | `verde` | GitHub **14.279** | 🔴 Catastrófico pero **por debajo de lo que predije**: nombre propio y palabra en español, italiano y portugués |
+| **#120** | `claim` | KB `\bclaim\b` **50**; GitHub **99.530** | 🔴 Dominado por **reclamaciones de seguro**, no por alegaciones ambientales |
+| **#121** | `offset` | GitHub **14.458** | 🔴 **Homónimo puro de informática** (desplazamiento de bytes). La compensación de carbono es minoría absoluta |
+| **#122** | `EmpCo` | **142**, y `empco` **142** — **idénticos** | 🔴🔴 **Prueba de que la BÚSQUEDA DE GITHUB ES INSENSIBLE A MAYÚSCULAS**: el discriminador de la pasada 53 **no existe** en esa herramienta (tendencia 399) |
+| **#123** | `greenclaim` | **11** | 🟢 **Limpio y diminuto.** Pegado sin espacio, el token no tiene homónimo |
+| **#124** | `green claim travel` | **2**, y **las dos son `agar.io-Cheats` y `agarbot.js`** (2015) | 🔴🔴 **CLASE DE COLISIÓN NUEVA: la DESCRIPCIÓN del repo es el TEXTO ÍNTEGRO DE LA LICENCIA MIT.** «grant», «free of charge», «person obtaining» hacen coincidir cualquier consulta con palabras jurídicas. **Una descripción que contiene una licencia envenena el buscador** |
+
+**Controles inventados a 0:** en la KB `tasa unicornio basaltico`, `levy narwhal obsidian`,
+`pernoctacion quixote cuantico` → **0/0/0**; en GitHub `pangolin basaltico cuantico verde` y
+`narwhal obsidian greenclaim zebra` → **0/0**. Controles positivos `hotel` **404.088**, `travel`
+**633.435**.
+
+⇒ 📌 **`media` mostró que un ACENTO separa 0 de 80.866; `retail`, que un GUION hace lo mismo; la
+pasada 53, que un acrónimo que es palabra española da 191 → 12 → 0. Esta pasada añade dos clases:
+(1) un PREFIJO de tres letras que es sílaba común (`eco`, 268,8×) y (2) una DESCRIPCIÓN QUE CONTIENE
+UNA LICENCIA (#124).** ⚠️ **Armado para la pasada 55 de `travel`:** a la lista heredada (`OTA`,
+`NDC`, `pass`, `book`, `gate`, `air`, `ERA`, `NS`, `TAP`, `DB`, `UIC`, `train`, `rail`) añádase
+**`eco`, `SAF`, `verde`, `claim`, `offset`** — y recuérdese que **en GitHub el caso no discrimina**:
+allí sólo sirven **la frase entre comillas y el número del instrumento**.

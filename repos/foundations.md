@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -4667,3 +4667,84 @@ consecutivo que lo confirma.
 **16/16 repos citados vivos por `git ls-remote`** (el instrumento que `financial` `T256` dejó
 probado como el único que discrimina); **2/2 inventados —`ferrocarril/pangolin-cuantico-inventado`,
 `railrights/narwhal-obsidian-invented`— correctamente MUERTOS.**
+
+## Plano de la alegación ambiental (pasada 54, 2026-12-13) — no hay capa fundacional, y el «cimiento» del plano es un prefiltro dentro de una *skill*
+
+**Resultado estructural, medido antes de buscar cimientos:** este plano **no tiene capa fundacional**
+en el sentido en que la tienen los otros planos de esta KB. No hay un `OpenTripPlanner`, ni un
+`gtfs-realtime-bindings`, ni un organismo publicando una librería de referencia. Lo que hay es un
+conjunto de **aplicaciones completas y pequeñas**, cada una reimplementando el mismo catálogo de
+reglas, y **ningún artefacto compartido entre ellas**.
+
+### Lo que de hecho hace de cimiento, y es un fichero suelto
+
+| Pieza | Dónde vive | Licencia (por bytes) | Qué aporta |
+|---|---|---|---|
+| `references/en/catalog.md` + `references/de/katalog.md` | [bonnflow-53/empco-check](https://github.com/bonnflow-53/empco-check) | **MIT** (1.020 B `fe2a9817987f`) | **Los 20 códigos C11–C33** con definición y grupo. Es el único vocabulario común del plano |
+| `scripts/empco_scan.py` (**1.980 líneas**) | mismo repo | **MIT** | Prefiltro de frases candidatas, enlaces de salto, modo tabla, revisión por subagentes |
+| `references/en/wording.md` | mismo repo | **MIT** | Patrones de redacción roja y de reescritura — la parte que convierte un veredicto en texto publicable |
+| `references/workflow-split.md` | mismo repo | **MIT** | Partición de comprobaciones grandes (sitios web enteros) |
+
+⇒ 📌 **El cimiento reutilizable del plano son CUATRO FICHEROS MARKDOWN Y UN PYTHON DENTRO DE UN
+REPO DE 28 FICHEROS.** No es una librería, no tiene paquete, no tiene versión semántica y no se
+puede declarar como dependencia. **Se reutiliza copiándolo, y eso hace que la licencia del
+`.md` sea el hecho jurídico que decide el encargo** — ver el aviso de `green-claims-it` más abajo.
+
+### Censo de concesión de licencia del plano
+
+Sobre los **30 primeros por estrellas** de `greenwashing detection` (el pozo grande del plano):
+
+| Medida | Valor |
+|---|---|
+| Con **declaración** de licencia (badge ≠ `NONE`) | **9 / 30 = 30,0%** |
+| Con licencia **permisiva** (MIT/Apache/BSD) | **6 / 30 = 20,0%** |
+| `NOASSERTION` (≠ «sin licencia», hay que leer bytes) | **2 / 30** |
+| Copyleft (GPL-3.0) | **1 / 30** |
+| Techo de estrellas del pozo | **12★** |
+
+🔴 **Comparación con lo que la flota ya midió, que es lo que hace citable esta cifra:** `retail`
+midió **33%** en su plano de enjambre y esta KB midió **26,7%** en el ferroviario. **30,0% cae
+justo entre las dos** ⇒ 📌 **tres planos de enjambre en tres industrias dan 26,7% · 30,0% · 33,0%:
+la tasa de concesión de un enjambre estudiantil es una CONSTANTE DE LA FLOTA en torno al 30%, no una
+propiedad del plano.** Esa es una predicción barata y falsable para la pasada 55.
+
+⚠️ **Sensibilidad declarada:** si `NOASSERTION` se cuenta como «sin licencia», la tasa baja a
+**7/30 = 23,3%**. Publico las dos y digo cuál usé (badge ≠ `NONE`).
+
+### 🔴 El *tier* del deber, que es el que sirve, está FUERA de ese pozo
+
+Los **6 repos MIT vivos** del deber (`empco-check`, `detector-greenwashing`, `empcokit`,
+`empco-lupe`, `empco_cz_analysis`, `greenclaim-bond`) **no aparecen en `greenwashing detection`**.
+Su tasa de concesión es **6/6 = 100%** y su techo **7★**. ⇒ 📌 **Dos poblaciones con la misma
+materia y propiedades opuestas: el pozo del asunto (30% licenciado, 101 repos, nada del deber) y el
+*tier* del instrumento (100% licenciado, 20 repos, todo el deber). Censar el asunto y publicar su
+tasa habría descrito la población equivocada.**
+
+### Recuentos de ficheros, por clonación (porque la API no deja)
+
+El endpoint `repos/{owner}/{repo}/git/trees` está **refusado** en este entorno (`G54-10`), así que la
+cláusula «≥ 2 ficheros» del sobre se resolvió **clonando**:
+
+| Repo | Ficheros | `.md` | Veredicto |
+|---|---|---|---|
+| `empco-check` | **28** | 16 | 🟢 genuino; es una *skill* con documentación, no un cuaderno |
+| `empcokit` | **56** | 3 | 🟢 genuino; Docker + Wrangler + Vite, el más construido del plano |
+| `detector-greenwashing` | **27** | 3 | 🟢 genuino; trae `CITATION.cff` y `LICENCIA-DATOS.md` aparte |
+| `attesta-scanner` | **27** | 1 | 🟢 genuino (Next.js) pero **sin licencia** |
+| `esg-greenwashing-detector` | **26** | 1 | 🟢 genuino; incluye `esg.db` |
+| `green-claims-it` | **12** | 8 | 🟢 genuino; **licencia doble** |
+
+⚠️ **De los otros 3 finalistas permisivos (`empco-lupe`, `empco_cz_analysis`, `greenclaim-bond`,
+`greenwashing-detection-app`, `climate-factchecker-nlp`) NO afirmo recuento de ficheros**: no los
+cloné y la API no responde. Su licencia **sí** está leída por bytes.
+
+### 🔴 El enjambre de clones, replicado en un TERCER plano
+
+`environmental claim verification` (26 repos) contiene **cuatro repositorios byte-idénticos en
+descripción** llamados **`TerraTrust`**, de **cuatro propietarios distintos**
+(`srushtiik617`, `sivaranjinij12`, `manubeau7`, `eng25am0092-ship-it`), **todos creados el
+2026-11-13**, **todos sin licencia**. ⇒ 📌 **`retail` encontró el enjambre `apimart*` en el plano de
+precio unitario y lo replicó en el de cantidad neta; aparece aquí por TERCERA VEZ y en una industria
+distinta. Un recuento que no deduplica por descripción infla sistemáticamente los planos de
+enjambre.** ⚠️ Y no confundirlo con **colisión de nombre**: `ecoverify` / `EcoVerify` / `Ecoverify`
+aparece 3 veces con **descripciones distintas** y propietarios distintos — eso **no** es un enjambre.

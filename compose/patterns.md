@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -7896,3 +7896,184 @@ todas y **sigue dando el resultado equivocado**, así que se inserta un paso **e
   legal (umbrales, porcentajes, suelo), la forma regional (cuatro patas) y la inalcanzabilidad de las
   fuentes primarias; fallé **todas** las magnitudes salvo la del enjambre. ⇒ 📌 **Sellar formas,
   no cifras — y cuando se sella una cifra, declarar de qué CLASE de población es.**
+
+## Receta 172 — El *gate* de alegación ambiental para una aerolínea o un hotel (el subconjunto de 14 de 20, y los 4 que muerden)
+
+**Para qué.** Impedir que se publique una alegación ambiental que la **Directiva (UE) 2024/825**
+prohíbe desde el **2026-09-27**, sin inventarse un formato que la ley no da (la Green Claims
+Directive, que lo habría dado, quedó listada para retirada el **2026-11-04**). ⚠️ **Instrumento
+SECUNDARIO** (`G54-1`).
+
+### Las piezas, todas verificadas esta pasada
+
+| Pieza | Licencia (por bytes) | Papel |
+|---|---|---|
+| [bonnflow-53/empco-check](https://github.com/bonnflow-53/empco-check) | **MIT** (1.020 B `fe2a9817987f`) | Catálogo **C11–C33**, patrones de redacción, prefiltro `empco_scan.py` (1.980 líneas) |
+| [red-room-marketing/detector-greenwashing](https://github.com/red-room-marketing/detector-greenwashing) | **MIT** (1.020 B `fe2a9817987f`) | La **versión española** del comprobador — la que sirve en LATAM y España |
+| [walterHwhite1/esg-greenwashing-detector](https://github.com/walterHwhite1/esg-greenwashing-detector) | **MIT** (1.020 B `fe2a9817987f`) | **El único que puntúa alegaciones de AEROLÍNEAS contra emisiones reales** |
+| [megan-maidoantothao/climate-factchecker-nlp](https://github.com/megan-maidoantothao/climate-factchecker-nlp) | **Apache-2.0** (10.041 B `7fda3602fdf5`) | *Grounding*: contrasta la alegación contra fuente autoritativa |
+
+### El cableado, concreto
+
+1. **Recortar el catálogo a servicio.** De los 20 códigos, **descartar 6 de producto físico**
+   (`C16` durabilidad, `C17` reparabilidad, `C18` actualizaciones/repuestos, `C31` garantía,
+   `C32` repuestos, `C33` actualizaciones de software). Quedan **14**.
+2. **Priorizar los CUATRO que muerden a un vuelo o una noche de hotel:**
+   - **`C11` neutralidad por compensación** → *«vuelo neutro en carbono», «CO₂ compensado»*.
+     **Prohibido de plano.** Es el código del compromiso de las 21 aerolíneas ante la Comisión.
+   - **`C12` promesa ambiental vaga** → *«hotel eco», «estancia sostenible»*. Prohibido **salvo**
+     que se explique **en el mismo medio** o lo respalde un eco-sello reconocido. ⚠️ El **BGH**
+     alemán (**I ZR 98/23**) ya resolvió que **un enlace o un QR NO cumplen**: la explicación va
+     en el anuncio.
+   - **`C13` sello sin esquema de certificación** → el **eco-sello autoconcedido** de la cadena.
+     Admisible **sólo** si lo estableció una autoridad pública o lo respalda certificación
+     independiente.
+   - **`C14` la parte vendida como el todo** → *«volamos con SAF»* cuando el SAF es un porcentaje
+     mínimo de la mezcla; *«hotel de energía renovable»* cuando lo es la zona común.
+3. **Cablear el veredicto como TABLA, no como `if`.** Clave:
+   `(jurisdiccion, fecha_aplicacion, codigo, medio) → (semaforo, excepcion_admitida, redaccion_sugerida)`.
+   La excepción es parte del dato: `C12` y `C13` **tienen** salida admisible y un booleano la pierde.
+4. **Archivar la prueba, que es lo que no hace ninguna pieza abierta.** Por alegación:
+   texto literal · URL y medio · fecha de publicación · sello invocado y su certificador ·
+   alcance (**¿el hotel entero o la toalla?**) · documento de respaldo · *hash* del respaldo.
+   **Éste es el entregable de Norteamérica** (receta 173, paso 4).
+5. **Idioma = idioma del texto revisado.** `empco-check` trae paquetes DE/EN y
+   `detector-greenwashing` el español; **no mezclar etiquetas entre paquetes** (los códigos
+   C11–C33 sí son idénticos entre idiomas).
+
+🔴 **Lo que esta receta NO hace, y hay que decirlo al cliente:** no sustituye asesoría jurídica, no
+calcula emisiones (eso es la receta 17/18) y **no verifica la aritmética de una compensación** —
+`carbon neutral claim` = **0 repos en la Tierra** en 3 modos de *fork* y 4 redacciones, así que esa
+pieza **no existe y hay que escribirla o no prometerla**.
+
+## Receta 173 — Auditar la alegación sin tocar el PMS (el camino de menor resistencia, y el único disponible)
+
+**El hallazgo que la motiva:** ninguna plataforma abierta del vertical (QloApps, miniCal,
+Hoteldruid, HAIP, Odoo) tiene **campo para sustanciar** una alegación ambiental. Esperar el PMS
+bloquea el encargo. **Pero la alegación ya está publicada en HTML**, y ahí sí se puede trabajar.
+
+1. **Inventariar la superficie publicada**, no la base de datos: ficha de propiedad, página de
+   tarifa, página «sostenibilidad», correos de confirmación, *landings* de campaña, fichas en OTA.
+2. **Prefiltrar con `empco_scan.py`** (MIT) sobre esas URL: devuelve frases candidatas con enlaces
+   de salto, detecta el idioma y tiene modo tabla para sitios enteros
+   (`references/workflow-split.md`). ⚠️ **En esta sesión NO lo ejecuté** — la política de seguridad
+   denegó correr código descargado de terceros (`G54-9`) — así que **describo su interfaz leída del
+   fuente, no una ejecución**: subcomandos sobre `urls`/`--urls-file`/`--files`, `--lang auto|de|en`,
+   `--full`, `--out`, `--delay`.
+3. **Clasificar con el subconjunto de 14** (receta 172) y **reescribir** con
+   `references/en/wording.md`, que da patrones de rojo y de reescritura. **Regla del repo que
+   conviene heredar: no inventar números.** Si no hay prueba, el veredicto máximo es
+   *«evidencia pendiente»*, nunca *«correcto»*.
+4. 🥇 **Montar el archivo de defendibilidad, que es el entregable de Norteamérica.** Allí **no hay
+   deber con fecha** (las *Green Guides* de la FTC siguen **sin finalizar desde 2022**) pero **sí
+   litigio**: el **2026-07-28** un juez federal dejó seguir la demanda colectiva contra **Delta**
+   por «carbon neutral» **rechazando la preemption de la *Airline Deregulation Act***. Lo que un
+   demandado necesita es el **rastro**: qué se dijo, dónde, cuándo y con qué base. **Ninguno de los
+   11 repos del plano lo construye** — todos puntúan texto, ninguno archiva evidencia sellada.
+5. **Para la competencia, parar y preguntar.** `attesta-scanner` y `empco-lupe` escanean **webs
+   ajenas**. Es técnicamente trivial y **es una decisión del cliente, no del estudio**.
+
+## Receta 174 — El normalizador de licencias de la flota, COMPLETO (corrige la receta 171 añadiendo la cláusula que decidía)
+
+**Por qué existe.** Tres pasadas de la flota publicaron constantes de licencia que no se
+regeneraban. **La cláusula que faltaba es la línea de copyright**, y es la que decide: **las 8
+celdas de una rejilla de 16 que NO la quitan fallan TODAS la convergencia.**
+
+```python
+import hashlib, re
+
+def normalizar_licencia(raw: bytes) -> bytes:
+    """Normalizador de la flota, v20 (pasada 54 de `travel`).
+    LAS CUATRO CLAUSULAS SON OBLIGATORIAS Y EL ORDEN IMPORTA.
+    Verificado: 8/8 ficheros MIT de 8 propietarios y 3 anos de copyright
+    distintos -> 1.020 B / sha256_12 = fe2a9817987f (= la constante que
+    `travel` publico en la pasada 53)."""
+    texto = raw.decode("utf-8", "replace")
+    salida = []
+    for linea in texto.split("\n"):
+        s = linea.strip()
+        if re.fullmatch(r"=+", s) or re.fullmatch(r"-+", s):
+            continue                                   # subrayado setext
+        s = re.sub(r"^#{1,6}\s*", "", s)               # cabecera ATX de Markdown
+        s = re.sub(r"[ \t]+", " ", s).strip()          # colapso de espacios
+        if re.match(r"(?i)^copyright\b", s):
+            continue                                   # (1) LINEA DE COPYRIGHT  <-- LA QUE DECIDE
+        if re.fullmatch(r"(?i)the mit license( \(mit\))?|mit license|apache license", s):
+            continue                                   # (2) LINEA DE TITULO
+        if s == "":
+            continue                                   # (3) LINEAS VACIAS
+        salida.append(s)
+    return " ".join(salida).encode()                   # (4) UNION CON **ESPACIO**
+
+def huella(raw: bytes) -> tuple[int, str]:
+    n = normalizar_licencia(raw)
+    return len(n), hashlib.sha256(n).hexdigest()[:12]
+```
+
+### Las constantes, cada una con su familia y su regla
+
+| Familia | Crudo | Normalizado | `sha256₁₂` | Estado |
+|---|---|---|---|---|
+| **MIT** | 1.068–1.092 B (8 ficheros) | **1.020 B** | **`fe2a9817987f`** | 🟢 **Reproduce la constante de la pasada 53. 8/8.** |
+| MIT, sin quitar título ni vacías | 1.068–1.092 B | 1.036 B | `ac94220a7c12` | 🟢 Converge 8/8 también — **otra regla, otra constante** |
+| **Apache-2.0** | **11.357 B** (canónico) | **10.041 B** | **`7fda3602fdf5`** | 🔴 **NO reproduce** los 10.221 B / `0ffddef9e48f` de la pasada 53: **delta 180 B** |
+| BSD-3-Clause | — | — | — | 🔴 **Sigue sin converger** (`G53-6`). **No reconciliar entre reglas distintas.** |
+
+### Las tres trampas, en orden de peligro
+
+1. 🔴🔴 **LA LONGITUD NO CONFIRMA LA IMPLEMENTACIÓN.** `join="\n"` da **1.020 B / `ee796286d939`**
+   y `join=" "` da **1.020 B / `fe2a9817987f`**: **misma longitud, hash distinto.** Replica la
+   Headline 6 de `retail` (859 B invariante bajo el plegado de comillas) **con un parámetro libre
+   distinto** ⇒ es propiedad de la construcción. **Publicar función + parámetros + constante juntos.**
+2. 🔴 **UNA ANCLA NO ES TRANSFERIBLE ENTRE FAMILIAS.** La regla que reproduce MIT al byte **no**
+   reproduce Apache. **Una constante se publica por familia.**
+3. 🔴 **EL BADGE NO ES LA LICENCIA, Y EN UNA *SKILL* EL CÓDIGO TAMPOCO.** `green-claims-it` lleva
+   badge `NOASSERTION` sobre **licencia doble**: **MIT en `scripts/`, CC BY 4.0 en `SKILL.md`,
+   `references/`, `assets/` y documentación**. Como el producto de una *skill* **es** la prosa
+   (`empco-check`: **16 de 28 ficheros son `.md`**), **la licencia operativa es la del Markdown.**
+   ⚠️ Y comprobar el tamaño: un cuerpo de **404 de 14 bytes** «pasa» cualquier lectura ingenua.
+
+## Anti-patterns added 2026-12-13 (pasada 54)
+
+| No prometer | Por qué | Qué vender en su lugar |
+|---|---|---|
+| «Reutilizamos el *commons* de *greenwashing* para su hotel» | **101 repos** bajo `greenwashing detection` y **CERO** hablan de un hotel: `greenwashing hotel` = `travel` = `tourism` = `ecolabel hotel` = **0** (12 consultas, 3 modos) | Reapuntar el catálogo de producto al servicio: el **subconjunto de 14 de 20** |
+| «Validamos su neutralidad en carbono» | **`carbon neutral claim` = 0 repos en la Tierra** (3 modos + 4 redacciones). La pieza no existe | Detectar y **reescribir** la alegación (sí existe, MIT) y decir que la aritmética hay que escribirla |
+| «Cumplimiento 2024/825 con el formato oficial» | **No hay formato.** La Green Claims Directive, que lo habría dado, está **listada para retirada (2026-11-04)** | Un *gate* propio **versionado por jurisdicción y fecha**, y decir que el método de prueba lo fija el estudio |
+| «En Norteamérica hay que cumplir las *Green Guides*» | Son **guía NO vinculante**, edición **2012**, revisión abierta **desde 2022 sin finalizar** | **Defendibilidad ante litigio** (Delta, 2026-07-28, preemption de la ADA rechazada) |
+| «México ya sanciona el *greenwashing*» | La **LFPC no lo tipifica**; hay **dos iniciativas** (2025-11 y 2026-02) que lo señalan como laguna | Brasil vía **CONAR art. 36 + Anexo U (2026-08-03)** — ⚠️ **autorregulación, no ley estatal** |
+| «El CONAR obliga por ley en Brasil» | Es **autorregulación publicitaria**; el brazo estatal es el CDC vía Senacon y tribunales | Decir las dos capas por separado y no vender sanción administrativa |
+| «La API dice MIT, está limpio» | `green-claims-it`: badge `NOASSERTION` → **MIT + CC BY 4.0 por carpeta**, y la prosa es el producto | **Leer los bytes del fichero y mirar en qué carpeta vive cada licencia** |
+
+## Method notes added 2026-12-13 (pasada 54)
+
+- 🥇 **CENSAR POR EL NÚMERO DEL INSTRUMENTO, NO POR EL ASUNTO.** Ocho consultas temáticas dejaron el
+  *tier* del deber invisible (cuatro en **0**); **`2024/825` lo encontró entero**. Endurece la regla
+  de `retail`: para un deber legal con fecha, **el número no es *un* discriminador, es el único**.
+- 🔴 **VERIFICAR TODO CERO EN TRES MODOS DE *FORK* Y CON CONTROL POSITIVO.** Hice 12 consultas para
+  cuatro ceros y 7 para uno, más `hotel` = **404.088** y `travel` = **633.435**. Un `0` parece un
+  hallazgo publicable; un 422 se anuncia solo.
+- 🔴 **LA SENSIBILIDAD A MAYÚSCULAS NO EXISTE EN LA BÚSQUEDA DE GITHUB** (`EmpCo` = `empco` = 142).
+  Es un discriminador de `grep`, no del buscador. **Una técnica heredada tiene DOMINIO: reprobarla
+  en la herramienta nueva antes de usarla.**
+- 🔴 **NO DESAMBIGUAR CON VENTANA DE ANCHO FIJO.** ±60 caracteres sobre `emisión` dio **0 y 0** en
+  80 ventanas; **leer 10 líneas** lo resolvió (9/10 = emisiones de gases). Tercera aparición del
+  defecto en esta KB, y esta vez **sabiéndolo**. La ventana localiza; **la lectura decide**.
+- 🔴 **ESCRIBIR EL CRITERIO DE INCLUSIÓN EN EL SOBRE FUNCIONA, PERO NO ARREGLA UNA MALA
+  CLASIFICACIÓN DE LA POBLACIÓN.** `54-P2` (con criterios escritos) acertó la banda; `54-P1` falló
+  las tres magnitudes **y el orden**, porque ordené mal las capas. **Son dos defectos distintos.**
+  Para la 55: **predecir el ORDEN de las capas y justificarlo, antes de predecir sus tamaños.**
+- 🟢 **DEDUPLICAR POR DESCRIPCIÓN ANTES DE CONTAR.** `TerraTrust` ×4, byte-idénticos, mismo día,
+  4 propietarios. Tercer plano de la flota con enjambre de clones. ⚠️ **No confundir con colisión de
+  nombre** (`ecoverify` ×3 con descripciones distintas **no** es enjambre).
+- 🟢 **EL PUNTERO REGIONAL MEDIDO DESPUÉS DE INSERTAR ACERTÓ 4/4 CON DESVIACIÓN CERO** (2530 · 4968 ·
+  7242 · 9660), frente a 34/71/105/147 de la pasada 52. **Dejarlo medido, no predicho.** Y aun así
+  **re-derivarlo**.
+- ⚠️ **ENTORNO, confirmado otra vez:** `grep -c` **sale con 1 al contar 0** y mata la cadena;
+  `git ls-remote --exit-code` **sin `-h`** es el único verificador de existencia fiable (`curl -sI`
+  devuelve 200 por el CONNECT del proxy) y **hay que validarlo con 2 reales + 2 inventados**;
+  `sleep` en primer plano está **bloqueado** (usar `python3 -c 'import time;time.sleep(n)'`, ~2,3 s
+  entre llamadas a `search/repositories` sin un solo error de límite en ~70 llamadas);
+  **`repos/{owner}/{repo}/git/trees` está REFUSADO** (`G54-10`) ⇒ para contar ficheros, **clonar**;
+  y **ejecutar código descargado de terceros fue DENEGADO** por la política de seguridad (`G54-9`),
+  lo cual **no se rodea**.

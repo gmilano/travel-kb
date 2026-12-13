@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -10,6 +10,63 @@ updated: 2026-12-12
 > Este archivo sigue **repos de infraestructura y plataforma**. Para agentes y skills ver
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
+
+## 2026-12-13 — quincuagesimocuarta pasada (el *tier* del deber está **fuera** del pozo de su propio asunto: 30% licenciado vs **100%**, y el enjambre de clones aparece en un **tercer** plano)
+
+### 🥇🥇🥇 Dos poblaciones con la misma materia y propiedades opuestas
+
+| Población | Cómo se encuentra | Repos | Licenciado | Techo | ¿Contiene el deber? |
+|---|---|---|---|---|---|
+| **El pozo del ASUNTO** | `greenwashing detection` | **101** | **9/30 = 30,0%** | **12★** | 🔴 **No. Todo informes ESG corporativos** |
+| **El *tier* del INSTRUMENTO** | **`2024/825`** | **20** | **6/6 = 100%** (MIT) | **7★** | 🥇 **Sí, entero** |
+
+⇒ 📌 **Censar el asunto y publicar su tasa de concesión habría descrito la población equivocada: el
+30% es real y no dice nada del deber, cuyo *tier* está licenciado al 100%.** Y el techo va al revés
+de la intuición: la población **grande** tiene el techo **más alto** (12★ vs 7★) y **cero** utilidad.
+
+### 🥇 La tasa de concesión de un enjambre estudiantil es una CONSTANTE DE FLOTA ≈ 30%
+
+**26,7%** (`travel`, pasada 53, plano ferroviario) · **30,0%** (aquí) · **33,0%** (`retail`, pasada
+37). Tres planos de enjambre, tres industrias, **banda de 6,3 puntos**. ⇒ **Es propiedad del tipo de
+población, no del plano.** Predicción barata y falsable para la pasada 55.
+⚠️ **Sensibilidad declarada:** 23,3% si `NOASSERTION` se cuenta como «sin licencia».
+
+### 🔴 No hay capa fundacional: el «cimiento» del plano son cuatro `.md` y un Python dentro de una *skill*
+
+El plano **no tiene** un `OpenTripPlanner` ni un organismo publicando librería de referencia. Lo
+reutilizable es `references/en/catalog.md` (los **20 códigos C11–C33**), `wording.md`,
+`workflow-split.md` y `scripts/empco_scan.py` (**1.980 líneas**), todo **MIT** y todo **dentro de
+`bonnflow-53/empco-check`** (28 ficheros, **16 de ellos `.md`**). **No es librería, no tiene paquete
+ni versión semántica, no se declara como dependencia: se reutiliza COPIÁNDOLO.** ⇒ 🔴 **Por eso la
+licencia del Markdown es el hecho jurídico que decide el encargo**, y por eso el badge
+`NOASSERTION` de `green-claims-it` —que esconde **MIT en `scripts/` y CC BY 4.0 en `SKILL.md`,
+`references/` y `assets/`**— es una trampa de clase nueva, propia de la era de las *skills*.
+
+### 🔴 El enjambre de clones, en un TERCER plano de la flota
+
+`environmental claim verification` (26) contiene **cuatro `TerraTrust` byte-idénticos en
+descripción**, de **cuatro propietarios** (`srushtiik617`, `sivaranjinij12`, `manubeau7`,
+`eng25am0092-ship-it`), **todos creados el 2026-11-13**, **todos sin licencia**. `retail` lo vio con
+`apimart*` en dos planos; aquí, en otra industria. ⇒ **Deduplicar por descripción ANTES de contar.**
+⚠️ **No confundir con colisión de nombre:** `ecoverify`/`EcoVerify`/`Ecoverify` ×3 con descripciones
+y dueños distintos **no** es enjambre.
+
+### 🔎 Modo de *fork*: la identidad replica exacta, y la cuota es estrecha esta vez
+
+`greenwashing detection`: **101 bare + 11 `fork:only` = 112 `fork:true`** ✅ ·
+`greenwashing`: **679 + 51 = 730** ✅. Cuotas de *fork* **9,8%** y **7,0%** — **banda estrecha**,
+frente al 3,8%–68,3% que `retail` midió en una sola pasada. ⇒ **Sigue sin haber factor de
+corrección seguro: DECLARAR EL MODO.** Esta pasada declara **BARE** en todas las cifras.
+
+### 🔴 Recuentos de ficheros: hubo que CLONAR porque la API no deja
+
+`repos/{owner}/{repo}/git/trees` está **refusado** en este entorno (`G54-10`), así que la cláusula
+«≥ 2 ficheros» del sobre se resolvió clonando: `empcokit` **56** · `empco-check` **28** ·
+`detector-greenwashing` **27** · `attesta-scanner` **27** · `esg-greenwashing-detector` **26** ·
+`green-claims-it` **12**. **Ninguno es plantilla vacía.** ⚠️ **De 3 de los 9 finalistas permisivos
+NO afirmo recuento**: no los cloné y la API no responde. Su licencia **sí** está leída por bytes.
+**17/17 repos vivos** por `git ls-remote --exit-code`, con **2/2 controles inventados muertos**
+(instrumento validado **antes** de usarlo).
 
 ## 2026-12-12 — quincuagesimotercera pasada (plano de los derechos del pasajero ferroviario: **una clase NUEVA de defecto de licencia — la migración a REUSE deja el badge apuntando a un 404** — y una constante Apache-2.0 confirmada entre DOS ECOSISTEMAS a 1.077 bytes crudos de distancia)
 

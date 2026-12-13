@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -4715,3 +4715,77 @@ la del ENJAMBRE**, y **2 de 2 no llevan licencia**. Lo reconocí porque el esque
 **INSTRUMENTO PARA LA FLOTA: `default_branch` que empieza por `claude/`, `codex/` o `cursor/` es un
 marcador barato de código agentic abandonado. Publicarlo junto al recuento, porque entra en los
 censos y baja la tasa de concesión sin que nadie lo note.**
+
+## Plano de la ALEGACIÓN AMBIENTAL (pasada 54, 2026-12-13) — el *tier* existe, es permisivo, y sólo se encuentra por el número de la directiva
+
+**Qué es este plano.** El deber de **no decir** «vuelo neutro en carbono» ni «hotel eco»: la
+**Directiva (UE) 2024/825** (*EmpCo*), aplicable desde el **2026-09-27**, prohíbe la alegación
+ambiental genérica, la neutralidad basada en **compensación** y los sellos sin certificación de
+tercero. ⚠️ **FUENTE SECUNDARIA** (`G54-1`).
+
+🔴🔴 **EL HALLAZGO DE MÉTODO, Y HAY QUE LEERLO ANTES DE LA TABLA: EL NOMBRE DEL ASUNTO NO ENCUENTRA
+ESTE *TIER*. EL NÚMERO DE LA DIRECTIVA SÍ.** Medido en modo **bare**:
+
+| Consulta | Repos | Qué devuelve |
+|---|---|---|
+| `greenwashing hotel` | **0** | nada (verificado en 3 modos de *fork*) |
+| `greenwashing travel` | **0** | nada (3 modos) |
+| `greenwashing tourism` | **0** | nada (3 modos) |
+| `ecolabel hotel` | **0** | nada (3 modos) |
+| `carbon neutral claim` | **0** | nada (3 modos + 4 redacciones) |
+| `greenwashing detection` | **101** | **enjambre estudiantil de informes ESG corporativos**, techo 12★ |
+| `environmental claim verification` | **26** | verificadores genéricos + un **enjambre de 4 clones** |
+| **`2024/825`** | **20** | 🥇 **el *tier* real del deber: 6 repos MIT vivos, ninguno visible en las consultas de arriba** |
+
+⇒ 📌 **`retail` había publicado que «sólo la frase entre comillas o EL NÚMERO DEL ESTÁNDAR
+discriminan». Esta pasada lo refuerza y lo convierte en regla fuerte: para un deber legal con fecha,
+EL NÚMERO DEL INSTRUMENTO NO ES *UN* DISCRIMINADOR, ES EL ÚNICO QUE ENCUENTRA EL *TIER* — las ocho
+consultas por asunto, incluidas las cuatro del propio vertical, lo dejan invisible.**
+
+### Los agentes y *skills* del plano — 11 filas, todas verificadas esta pasada
+
+Licencia **decidida por los BYTES del fichero**, nunca por el badge. Vivos por
+`git ls-remote --exit-code` (instrumento validado con **2 reales vivos + 2 inventados muertos**).
+
+| Agente / skill | Licencia (por bytes) | ★ | Push | Nota |
+|---|---|---|---|---|
+| [bonnflow-53/empco-check](https://github.com/bonnflow-53/empco-check) | **MIT** (1.068 B → 1.020 B `fe2a9817987f`) | 7 | 2026-11-19 | 🥇🥇🥇 **El mejor artefacto del plano.** *Agent Skill* para EmpCo 2024/825, DE+EN, **20 códigos C11–C33**, catálogo + patrones de redacción + prefiltro de 1.980 líneas |
+| [red-room-marketing/detector-greenwashing](https://github.com/red-room-marketing/detector-greenwashing) | **MIT** (1.088 B → 1.020 B `fe2a9817987f`) | 0 | 2026-11-21 | 🥇 **El único en ESPAÑOL.** Comprobador de reclamos ambientales según la 2024/825 |
+| [manea/empcokit](https://github.com/manea/empcokit) | **MIT** (1.072 B → 1.020 B `fe2a9817987f`) | 0 | 2026-11-24 | Bilingüe **EN/AR**; añade el etiquetado de durabilidad del Reg. (UE) 2025/1960 |
+| [freddy-schuetz/empco-lupe](https://github.com/freddy-schuetz/empco-lupe) | **MIT** (1.075 B → 1.020 B `fe2a9817987f`) | 0 | 2026-05-20 | **Extensión de navegador**: EmpCo + UWG alemana. El único que corre sobre la web ajena |
+| [renatcham/empco_cz_analysis](https://github.com/renatcham/empco_cz_analysis) | **MIT** (1.089 B → 1.020 B `fe2a9817987f`) | 0 | 2026-09-23 | Checo. Publicado **5 días antes** de la fecha de aplicación |
+| [Mcurly17/greenclaim-bond](https://github.com/Mcurly17/greenclaim-bond) | **MIT** (1.092 B → 1.020 B `fe2a9817987f`) | 0 | 2026-11-12 | Promesas anti-greenwashing **con fianza**, liquidadas sobre instantáneas de Wayback |
+| [walterHwhite1/esg-greenwashing-detector](https://github.com/walterHwhite1/esg-greenwashing-detector) | **MIT** (1.070 B → 1.020 B `fe2a9817987f`) | 2 | 2026-10-23 | 🥇🥇 **EL ÚNICO DE TODO EL PLANO QUE MENCIONA AEROLÍNEAS.** Puntúa alegaciones ESG de aerolíneas contra datos reales de emisiones |
+| [Someshog/greenwashing-detection-app](https://github.com/Someshog/greenwashing-detection-app) | **MIT** (1.083 B → 1.020 B `fe2a9817987f`) | 2 | 2026-12-05 | DistilBERT (MNLI) sobre alegaciones de sostenibilidad. **El push más reciente del *tier* permisivo** |
+| [megan-maidoantothao/climate-factchecker-nlp](https://github.com/megan-maidoantothao/climate-factchecker-nlp) | **Apache-2.0** (11.357 B → 10.041 B `7fda3602fdf5`) | 1 | 2026-06-29 | Verifica alegaciones ambientales **contra fuentes autoritativas** — la única pieza de *grounding* del plano |
+| [0lucamarangon-qhse/green-claims-it](https://github.com/0lucamarangon-qhse/green-claims-it) | 🔴 **DOBLE: MIT (`scripts/`) + CC BY 4.0 (todo lo demás)** — badge `NOASSERTION` | 0 | 2026-11-27 | *Skill* italiana para la 2005/29/CE mod. 2024/825. **La licencia que importa está en el `.md`, no en el código** |
+| [khoa252000/attesta-scanner](https://github.com/khoa252000/attesta-scanner) | 🔴 **NINGUNA** (8 rutas × 2 ramas probadas) | 1 | 2026-12-09 | Escanea las páginas de una tienda buscando **redacción de alegación verde de la UE**. Vivo hace 4 días e **inutilizable** |
+
+🔴 **Ausencia, dicha con los términos a la vista.** De las **11 filas, UNA menciona aerolíneas y
+NINGUNA menciona un hotel, un vuelo concreto, un paquete turístico ni un destino.** Todo el plano
+está construido sobre **páginas de producto y memorias ESG corporativas**. ⇒ **No hay agente de
+alegación ambiental de viajes. Hay un agente de alegación ambiental de producto que habría que
+reapuntar.**
+
+### 🔴 Seis de los veinte códigos del mejor artefacto NO se aplican a un servicio
+
+Leído estáticamente del catálogo de `empco-check` (`references/en/catalog.md`), los 20 códigos van en
+tres grupos: **C1x prohibidos de plano**, **C2x engañosos según el caso**, **C3x falta información
+obligatoria**. Clasificados por si un **vuelo o una noche de hotel** puede incurrir en ellos:
+
+- 🟢 **Aplican a un servicio de viaje (14):** **C11** neutralidad por compensación — *el vuelo neutro*;
+  **C12** promesa ambiental vaga — *el «hotel eco»*; **C13** sello sin esquema de certificación —
+  *los eco-sellos autoconcedidos*; **C14** la parte vendida como el todo — *«volamos con SAF» cuando
+  el SAF es un porcentaje mínimo*; **C15** obligación legal vendida como ventaja — *cumplir el RCDE
+  presentado como acción climática*; **C21** comparación sin línea base; **C22** objetivo sin hoja de
+  ruta — *«net zero 2050»*; **C23** reciclable sólo en teoría; **C24** imaginería verde sin respaldo —
+  *el bosque en el anuncio*; **C25** beneficio irrelevante — *«tarjeta de embarque digital, salvamos
+  árboles»*; **C26** alegación concreta sin prueba archivada.
+- 🔴 **NO aplican a un servicio (6):** **C16** durabilidad, **C17** reparabilidad, **C18** restricción
+  de actualizaciones o repuestos, **C31** información de garantía, **C32** información de repuestos y
+  reparación, **C33** información de actualizaciones de software. **Son códigos de PRODUCTO FÍSICO.**
+
+⇒ 📌 **El mejor artefacto del plano tiene forma de producto. Un encargo de viajes necesita el
+subconjunto de 14 y, sobre todo, **C11 + C12 + C13 + C14**, que son los cuatro que muerden a una
+aerolínea y a un hotel. Reutilizar el catálogo entero mete seis clases de hallazgo imposible.**
+Receta 172 en `compose/patterns.md`.
