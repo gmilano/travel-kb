@@ -9196,3 +9196,94 @@ legible?** Si sólo la legible, **hay que subir un eslabón hasta el emisor**.
 con la evidencia delante: *este padrón cambió 6.288 claves en un año y reasignó 77 a aeropuertos distintos; su
 derivado más usado borra la única columna que lo delata.* Es una frase que un responsable de maestro de datos
 entiende sin diapositiva.
+
+## Patrón 78 — Auditoría de FRONTERA de clave: encontrar el `rename` que disfraza el identificador legible
+
+**Problema que resuelve.** Un agente de viaje integra un cliente de micromovilidad o de transporte, todo
+«indexa por `station_id`», y meses después los cruces con dato municipal devuelven filas que no casan. La causa
+medida en la pasada 69 (`R69-3`) es que **la clave sustituta gana el interior y pierde todas las fronteras**, y
+en el cruce con terceros **el campo legible va renombrado con el nombre de la sustituta**, así que
+**ninguna auditoría de esquema puede verlo**.
+
+**Piezas, todas verificadas vivas el 2026-12-14:**
+
+| Pieza | Repo | Licencia | Papel |
+| --- | --- | --- | --- |
+| Especificación y padrón | [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | CC-BY-3.0 (19.467 B / `e6bc9e9c4747`) | define `station_id` como `MUST be persistent` |
+| Esquemas de validación | [`MobilityData/gbfs-json-schema`](https://github.com/MobilityData/gbfs-json-schema) | insignia no leída | valida el feed por versión |
+| Caso de estudio del defecto | [`jacobsjunction/CaBi`](https://github.com/jacobsjunction/CaBi) | MIT | contiene el `rename` que disfraza |
+| Caso de estudio de la salida legada | [`cascadiacollections/citibike`](https://github.com/cascadiacollections/citibike) | MIT | prefiere el id numérico 2.x en la salida pública |
+| Orquestación | [`crewAIInc/crewAI`](https://github.com/crewAIInc/crewAI) | MIT | un rol por frontera |
+| Navegador, si no hay API | [`browser-use/browser-use`](https://github.com/browser-use/browser-use) | MIT | sólo cuando el operador no publica feed |
+
+**Receta, concreta:**
+
+1. **Clonar sin blobs** y listar el árbol — nunca ejecutar nada del consumidor:
+   `git clone --filter=blob:none --no-checkout <repo> && git ls-tree -r --name-only HEAD`
+2. **Leer por bytes** cada fichero de código con `git cat-file blob HEAD:<ruta>`.
+3. **Buscar las cuatro fronteras, en este orden** (es el orden en que el daño crece):
+   - interior: `Map<`, `dict[`, `.set(`, `merge(..., on=`, `index=`
+   - cruce con terceros: `read_csv`, `JOIN`, `merge(` **sobre un fichero que no es del emisor**
+   - salida pública: el campo `id` del esquema de respuesta
+   - presentación: `pivot(columns=`, etiquetas de eje
+4. 🔴 **La sonda que de verdad importa:** `grep -nE "rename\(.*columns"` y cualquier
+   `rename|alias|AS ` **cuyo destino sea el nombre de la clave sustituta**. En `CaBi` eso es, literal:
+   `.rename(columns={'short_name':'start_station_id'})` — **la columna se llama `start_station_id` y contiene
+   `short_name`**.
+5. **Clasificar con las ramas pre-declaradas**, sin forzar: *(a)* no guarda clave ⇒ fuera del contraste;
+   *(b)* la clave es un tercer campo (id legado) ⇒ caso aparte; *(c)* se lee del **código**, nunca del README.
+6. **Entregable al cliente:** una tabla de cuatro filas por integración —interior, cruce, salida,
+   presentación— con la clave real de cada una. **Lo que se vende no es «usa station_id»: es «en estas dos
+   fronteras no lo usa, y aquí está la línea».**
+
+⚠️ **Lo que este patrón NO hace:** no detecta re-claveo en el emisor (eso es `Patrón 77`, pasada 68), y no
+funciona sobre un consumidor que sirve el feed crudo (rama (a) — **3 de los 9 medidos**).
+
+## Patrón 79 — Compuerta de vendorización: dato fresco SIN atribución podrida
+
+**Problema que resuelve.** La pasada 69 midió (`R69-5`, `R69-6`) una tubería que mantiene el dato con **0 días**
+de desfase contenido↔commit y, a la vez, **nombra al dueño equivocado del dato**, incumpliendo la CC-BY que lo
+cubre. **Frescura y procedencia son dos propiedades independientes, y automatizar la primera CONGELA la
+segunda.**
+
+**Receta, sobre el workflow real que lo causa** (`jakehadar/gbfs-client:.github/workflows/update-systems-csv.yml`,
+`cron: '0 6 * * 1'`):
+
+| Paso | Qué añadir | Por qué |
+| --- | --- | --- |
+| 1 | **Resolver el `owner/repo` en cada corrida**, no fijarlo en la URL | el emisor cambió de `NABSA` a `MobilityData` y el redirect lo tapó |
+| 2 | `git ls-remote --symref` contra el origen **antes** de descargar | única prueba de existencia aceptable; da la rama por defecto en la misma llamada |
+| 3 | **Compuerta de cordura previa**, ya presente y digna de copiar: `if [ "$lines" -lt 100 ]` ⇒ `::error::` y no reemplazar | impide que un 404 con cuerpo HTML pise el dato bueno |
+| 4 | **Registrar el `sha256` y la LONGITUD del fichero descargado** en el commit | permite datar la copia por contenido después |
+| 5 | 🔴 **Regenerar el fichero de atribución desde el `owner` resuelto en el paso 1** | CC-BY **exige** atribución: si el owner cambió, el aviso legal debe cambiar solo |
+| 6 | Fallar la corrida si el `LICENSE` del emisor **cambió de hash** | una relicencia aguas arriba es una decisión de negocio, no un merge automático |
+
+🥇 **El paso 5 es el que nadie pone y es el único que convierte la tubería en cumplimiento.** Los pasos 1-4 dan
+dato correcto; **el 5 da dato correcto que además se puede publicar.**
+
+🔧 **Diagnóstico de 10 segundos, desde fuera, sin clonar:** mírese `.github/workflows/`. **Si hay un `cron` de
+vendorización, contenido ≈ commit y datar por contenido no devuelve nada** (`R69-5`); **si no lo hay, la copia
+puede mentir en siglos** — la pasada 68 midió **+95 d** y **+216 d** en una que no lo tenía.
+
+## Patrón 80 — Elegir el token con el que se censa un vertical
+
+**Problema que resuelve.** `gbfs python` devuelve **134** resultados y **8 de los 10 primeros no son el
+estándar**: son un videojuego (`Granblue Fantasy`), un algoritmo de búsqueda (`Greedy Best First Search`), un
+paper de selección de atributos y un tratado de biodiversidad de la ONU (`Global Biodiversity Framework`).
+`citibike api` devuelve **77** y su cabeza **sí es real**.
+
+| Tipo de token | Ejemplo | Población | Precisión medida | Veredicto |
+| --- | --- | --- | --- | --- |
+| Acrónimo del ESTÁNDAR | `gbfs python` | 134 | **2 / 10** | 🔴 inservible solo |
+| Nombre del OPERADOR | `citibike api` | 77 | **5 / 10 o mejor** | ✅ úsese éste |
+| Nombre del CAMPO | `gbfs station_information` | pequeña | alta | ✅ úsese para confirmar |
+
+**Receta:** 1) censar con el token del **operador**; 2) confirmar con el token del **campo**; 3) usar el
+acrónimo del estándar **sólo** para medir el ruido, nunca la población; 4) **verificar cada fila con
+`git ls-remote`** — `search/repositories` devolvió **HTTP 422** sobre un repositorio vivo durante esta misma
+pasada, así que **un 422 no es una defunción**; 5) **acompañar todo cero regional con un control intra-fuente**
+(obligación 9) — en esta pasada, `LATAM = 0` en los tokens de GitHub frente a **16 sistemas LATAM en los bytes
+del propio emisor**.
+
+🥇 **La regla, en una línea: el acrónimo de un estándar colisiona con todo lo que comparta sus letras; el nombre
+de un operador no colisiona con nada. Prefiérase una población pequeña y verdadera a una grande y falsa.**

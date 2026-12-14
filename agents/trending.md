@@ -14,6 +14,68 @@ updated: 2026-12-14
 
 
 
+## 2026-12-14 — pasada 69 (plano de la IDENTIDAD, nivel ESTACIÓN): el agente que resuelve una parada no elige la clave — el emisor se la quita
+
+**Lo nuevo de la semana vuelve a no ser un agente: es que la elección de clave que creíamos del consumidor
+resultó FORECLUIDA POR EL TIPO DE DATO del emisor.** La pasada 68 midió el re-claveo del padrón aeroportuario
+y nominó la ley: *cuando un emisor publica a la vez una clave sustituta estable y un identificador legible
+mutable, ¿por cuál indexan los consumidores?* Esta pasada la contesta en micromovilidad, sobre
+[`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) (**rama por defecto `master`**, licencia
+**CC-BY 3.0 Unported** leída por bytes, 19.467 B / `e6bc9e9c4747`) y **9 consumidores leídos por árbol**.
+
+**La especificación es normativa y lo dice en una sola frase** (`gbfs.md`, 130.028 B / `bf9af6a90c96`, línea
+214): un `ID` *«MUST be persistent for a given entity (station, plan, etc.). An exception is `vehicle_id`,
+which MUST NOT be persistent between rentals for privacy reasons»* **(as of v2.0)**.
+
+| Nivel de entidad del emisor | Clave que publica | ¿Hay sustituta estable? | Qué hace el consumidor |
+| --- | --- | --- | --- |
+| Feed (`gbfs.json`) | `feeds[].name` | 🔴 no, la clave **es** el nombre | indexa por nombre, obligado |
+| Sistema (`systems.csv`) | `System ID` = slug legible | 🔴 no — **7 de 1.289 filas son numéricas**, 1.088 traen minúsculas | indexa por el slug |
+| Estación (`station_information.json`) | `station_id` **MUST be persistent** + `name` | ✅ sí | **5 de 5 indexan por `station_id`** |
+| Vehículo (`vehicle_status.json`) | `vehicle_id` **MUST NOT be persistent** | ⛔ prohibida por privacidad | no puede indexar |
+
+🥇 **El hallazgo central (`R69-2`): el emisor no CONVENCIÓ a nadie documentando la clave estable — eliminó la
+alternativa.** A partir de **v3.0**, `stations[].name` dejó de ser texto y pasó a ser
+`Array<Localized String>`: **no se puede indexar por un array de objetos**. La elección que la nominación daba
+por hecha **no la toma el consumidor**: se la quitó el sistema de tipos. Por eso **ningún** consumidor del
+censo indexa estaciones por el campo legible — y por eso el contraste H1/H2/H3 **no se puede decidir** en esta
+población (rama **(e)** pre-declarada, obligación 4: *la variable no varía*).
+
+🥇🥇 **Pero sí varía — entre FRONTERAS, no entre consumidores.** El mismo repositorio usa tres claves distintas
+en tres sitios, y ésa es la respuesta útil para quien construya un agente de viaje:
+
+| Frontera dentro de UN consumidor | Clave que gana | Medido en |
+| --- | --- | --- |
+| Interior (índice en memoria, `JOIN` propio) | ✅ `station_id`, la sustituta | `cascadiacollections/citibike` `src/citibike.ts:1053,1235`; `jacobsjunction/CaBi` `analyze_hourly_station_data.py:117` |
+| Cruce con dato de TERCEROS | 🔴 `short_name`, el legible | `jacobsjunction/CaBi` `create_main_dataset_by_population.py:102-104` |
+| Salida pública a sus propios usuarios | 🔴 **id numérico LEGADO de GBFS 2.x** | `cascadiacollections/citibike` `src/citibike.ts:1247` |
+
+🔴 **Y la contaminación es INVISIBLE en el esquema de salida.** `CaBi` lee `stations_by_location.csv` por
+`short_name` y acto seguido hace `.rename(columns={'short_name':'start_station_id'})`: **la columna se llama
+`start_station_id` y contiene valores de `short_name`**. Quien audite el esquema aguas abajo lee el nombre de
+la clave sustituta y está mirando el campo legible. **Nadie puede detectar esto leyendo tablas; hay que leer
+el `rename`.**
+
+**Agentes y skills de viaje medidos este ciclo** (estrellas y licencia por `search/repositories` con el
+calificador `repo:`, existencia por `git ls-remote`):
+
+| Agente / skill | Repo | ★ | Licencia | Qué hace |
+| --- | --- | --- | --- | --- |
+| flyai skill (Fliggy / Alibaba) | [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | **1.315** | **MIT** | skill de reserva de viaje para flujos de agente |
+| JourniOne Planning Skills | [`JourniOne-ai/JourniOne-Planning-Skills`](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) | **1.213** | **MIT** | ruta día a día + diario de viaje compartible, engancha hotel y vuelo |
+| GoTry | [`Danceiny/gotry`](https://github.com/Danceiny/gotry) | **317** | **MIT** | agente de viaje «de salida a salida» (plugin dsh) |
+| Yuntu | [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | **54** | **MIT** | motor de planificación con ruta determinista y POI verificados |
+| trip-optimizer | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | **36** | 🔴 **ninguna** | optimiza planes con el patrón autoresearch — **no importable, sin licencia** |
+
+🥇 **`R69-8`, inversión regional medida y no opinada: el tier de AGENTES de viaje es de APAC; el tier de DATO
+de viaje es de EMEA.** Cuatro de los cinco agentes de arriba son de China/Alibaba (**2.899★ sumados, 4/4 MIT**),
+mientras que en el padrón del emisor **EMEA son 1.054 de 1.289 sistemas (81,8 %)**, con **FR 280 · DE 191 ·
+NO 88 · ES 63**. **Dos planos, dos regiones, y un encargo que los necesita a los dos.**
+
+⚠️ **Lo que NO se midió y se declara:** los 9 consumidores son **leídos por árbol, no un total**; de los 9
+ficheros que publica el emisor sólo se midieron `systems.csv` y `gbfs.md` por contenido; y `station_status`
+real no se descargó de ningún operador (cero código de terceros ejecutado — **29.ª pasada consecutiva**).
+
 ## 2026-12-14 — pasada 68 (plano de la IDENTIDAD): el padrón que todos los agentes usan REASIGNA sus claves, y el derivado más usado borra la columna que lo delata
 
 **Lo nuevo de la semana no es un agente: es el suelo que pisan todos.** Cualquier agente de viaje que

@@ -13,6 +13,76 @@ updated: 2026-12-14
 
 
 
+## 2026-12-14 — pasada 69: el `cron` de los lunes que mantiene el dato FRESCO y la atribución AÑOS VIEJA
+
+**Lo que se movió, medido por bytes.** El emisor de micromovilidad del vertical,
+[`MobilityData/gbfs`](https://github.com/MobilityData/gbfs), publica `systems.csv` (**187.528 B /
+`fb72de065db3`**, **1.289 filas de datos, 10 columnas, 48 países**) bajo **CC-BY 3.0 Unported** — licencia
+leída por bytes en `LICENSE`, **19.467 B / `e6bc9e9c4747`**, **no 4.0**. Su `HEAD` al medir era
+`317e57f633760a` del **2026-12-11**.
+
+**El consumidor vendorizado, datado por CONTENIDO (obligación 3) — y la obligación se REFUTA a sí misma:**
+
+| Medida | Valor |
+| --- | --- |
+| Copia vendorizada en [`jakehadar/gbfs-client`](https://github.com/jakehadar/gbfs-client) | 187.261 B / `c6c618ec884b`, 1.287 filas |
+| `git blob` de esa copia | `e84ed4c2af65b922367278d641c9c9d0339cafc6` |
+| Commit del emisor con ese blob EXACTO | `4164ad3dd448` del **2026-11-30** |
+| Commit del consumidor que la vendorizó | `0856f72a5942` del **2026-11-30** |
+| **Desfase contenido ↔ commit** | ✅ **0 días** |
+| Desfase frente al `HEAD` del emisor | **11 días**, 267 B, 2 filas |
+
+🥇 **`R69-5` — condición de frontera sobre una obligación PERMANENTE de la flota.** La obligación 3 dice *«la
+edad de una copia es por CONTENIDO, no por commit»*, y la pasada 68 la midió con **+95 d** y **+216 d** de
+divergencia. Aquí el desfase es **exactamente 0**, y la causa es estructural: la vendorización está
+**AUTOMATIZADA**. El fichero `.github/workflows/update-systems-csv.yml` corre
+`cron: '0 6 * * 1'` —**todos los lunes a las 06:00 UTC**— con una compuerta de cordura previa
+(`if [ "$lines" -lt 100 ]` ⇒ `::error::` y no reemplaza). **La obligación 3 sólo muerde cuando la
+vendorización es MANUAL; donde la hace un workflow, las dos fechas coinciden por construcción y la obligación
+no devuelve nada.** 🔧 **Y es diagnosticable DESDE FUERA sin clonar nada: la presencia de un workflow
+programado PREDICE que contenido ≈ commit.**
+
+🔴 **`R69-6` — pero el mismo `cron` congela la IDENTIDAD DEL EMISOR mientras mantiene el dato fresco.** La
+línea que descarga dice, literal:
+`curl -sSLf -o /tmp/systems.csv https://raw.githubusercontent.com/NABSA/gbfs/master/systems.csv`
+— **`NABSA`, el dueño ANTERIOR.** El repositorio es hoy de `MobilityData`; GitHub redirige, así que la tubería
+**sigue funcionando en silencio** y el commit resultante se titula *«Update bundled systems.csv from upstream
+NABSA/gbfs»*. **Dato con 11 días; atribución con años.** 🥇 **Y no es cosmético: la licencia del emisor es
+CC-BY 3.0, que EXIGE atribución. Una tubería automática que nombra al dueño equivocado es un defecto de
+cumplimiento de licencia, no un detalle de estilo.**
+
+**Repos de plataforma verificados este ciclo** (existencia por `git ls-remote --symref`, que da la rama por
+defecto en la misma llamada; estrellas y licencia por `search/repositories` con `repo:`):
+
+| Repo | ★ | Insignia | Blob leído | Rama por defecto |
+| --- | --- | --- | --- | --- |
+| [`Qloapps/QloApps`](https://github.com/qloapps/QloApps) | **14.633** | **OSL-3.0** | no leído | 🔴 `develop` |
+| [`opentripplanner/OpenTripPlanner`](https://github.com/OpenTripPlanner/OpenTripPlanner) | **2.802** | 🔴 `NOASSERTION` | ✅ **LGPL-3.0**, 2.195 B / `c06d1c949652` | 🔴 `dev-2.x` |
+| [`MobilityData/mobility-database-catalogs`](https://github.com/MobilityData/mobility-database-catalogs) | **356** | **Apache-2.0** | no leído | `main` |
+| [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | — | CC-BY-3.0 | ✅ 19.467 B / `e6bc9e9c4747` | `master` |
+| [`hove-io/navitia`](https://github.com/hove-io/navitia) | — | — | no leído | 🔴 `dev` |
+
+🥇🥇 **`R69-7` — ESTA PASADA MIDIÓ LAS DOS DIRECCIONES DE `NOASSERTION` EN EL MISMO PLANO, y tienen
+consecuencias comerciales OPUESTAS:**
+
+- ✅ [`cascadiacollections/citibike.php`](https://github.com/cascadiacollections/citibike.php) — insignia
+  `NOASSERTION`, blob = **MIT ÍNTEGRA**, 1.093 B / `7fe9bfc4de53`. La única desviación es **una línea de
+  nombre de proyecto antepuesta** antes del copyright (`Citibike-PHP Copyright (c) 2013 Kevin Coughlin`), y
+  eso basta para que el detector no case. **Falla PERMISIVAMENTE: es usable y la insignia lo oculta.**
+- 🔴 `opentripplanner/OpenTripPlanner` — insignia `NOASSERTION`, blob = **aviso de LGPL-3.0**. **Falla
+  RESTRICTIVAMENTE: quien lea «NOASSERTION, pero es un proyecto grande y serio» se mete copyleft en un
+  entregable de cliente.**
+
+🔧 **La misma insignia, 2.802★ y 2★, y la insignia no distingue cuál es cuál. Léase el blob, en las DOS
+direcciones — undécima y duodécima causa de desacuerdo que caza esta flota.**
+
+**Ramas por defecto NO estándar añadidas al censo de la flota (4 nuevas):** `OpenTripPlanner` = `dev-2.x`,
+`navitia` = `dev`, `QloApps` = `develop`, `Dolibarr/dolibarr` = `develop`. Se suman a `odoo` = `20.0`,
+`bagisto` = `2.5`, `unopim` = `3.x`. **Clonar con `-b main` falla en las siete.**
+
+⚠️ **Hueco declarado:** de los repos de plataforma de la tabla sólo se leyeron por bytes **2 de 5** licencias;
+`QloApps`, `mobility-database-catalogs` y `navitia` van con su insignia **y así se marcan**.
+
 ## 2026-12-14 — pasada 68: un emisor DIARIO, 6 consumidores, y el 98,9 % de las «bajas» que no eran bajas
 
 **Lo que se movió, medido por bytes.** El segundo emisor de referencia aeroportuaria del vertical,

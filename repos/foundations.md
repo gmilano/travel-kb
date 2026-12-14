@@ -5538,3 +5538,62 @@ Cinco son literalmente el `airports.csv` de **vega-datasets**
 uno el dataset de demoras del **US DOT** (`IATA_CODE,AIRPORT,CITY,...`), uno `Location,Code` y dos no tienen
 cabecera. **Cero de los diez traen el esquema de 19 columnas del emisor.** 🔧 **El nombre del fichero no
 identifica al emisor: la CABECERA sí. Léase la primera fila antes de contar una vendorización.**
+
+## Repos fundacionales — addendum de la pasada 69 (2026-12-14)
+
+**El plano de esta pasada: la IDENTIDAD DE CLAVE al nivel de estación de micromovilidad.** Todo repo de abajo
+está verificado vivo con `git ls-remote --symref` el 2026-12-14, con su rama por defecto en la misma llamada.
+
+### Los fundacionales del dato de movilidad compartida (5 reales)
+
+| Repo | Qué es | Licencia | Rama por defecto | Verificado |
+| --- | --- | --- | --- | --- |
+| [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | la especificación GBFS **y** el padrón `systems.csv` de 1.289 sistemas en 48 países | **CC-BY-3.0** leída por bytes (19.467 B / `e6bc9e9c4747`) | `master` | ✅ |
+| [`MobilityData/gbfs-json-schema`](https://github.com/MobilityData/gbfs-json-schema) | esquemas JSON de validación por versión de GBFS | insignia no leída | `master` | ✅ |
+| [`MobilityData/mobility-database-catalogs`](https://github.com/MobilityData/mobility-database-catalogs) | catálogo de fuentes GTFS/GBFS, **356★** | **Apache-2.0** | `main` | ✅ |
+| [`google/transit`](https://github.com/google/transit) | la especificación GTFS (estático y realtime), el otro suelo del vertical | insignia no leída | `master` | ✅ |
+| [`opentraveldata/opentraveldata`](https://github.com/opentraveldata/opentraveldata) | padrón POR de referencia aeroportuaria, **⛔ ya medido en las pasadas 67 y 68** | insignia no leída | `master` | ✅ |
+
+⛔ **La fila 5 está cerrada por las pasadas 67 y 68** (datado por contenido y reparto de
+altas/bajas ya medidos): se cita **sólo como suelo del vertical**, no se vuelve a medir.
+
+### Planificadores de ruta — y la trampa de licencia que traen
+
+| Repo | ★ | Insignia | **Blob leído por bytes** | Rama | Veredicto para Globant |
+| --- | --- | --- | --- | --- | --- |
+| [`OpenTripPlanner/OpenTripPlanner`](https://github.com/OpenTripPlanner/OpenTripPlanner) | **2.802** | 🔴 `NOASSERTION` | 🔴 **LGPL-3.0**, 2.195 B / `c06d1c949652` | `dev-2.x` | ⚠️ **copyleft débil: enlazable, NO modificable sin liberar** |
+| [`hove-io/navitia`](https://github.com/hove-io/navitia) | — | no leída | no leído | `dev` | ⚠️ histórico AGPL — **léase el blob antes de prometer nada** |
+
+🥇 **`R69-7`, la lección que vale dinero: la insignia `NOASSERTION` NO tiene una dirección fija.** En este
+mismo plano, el mismo valor de insignia tapó cosas opuestas:
+
+| Repo | Insignia | Blob real | Dirección del fallo | Consecuencia |
+| --- | --- | --- | --- | --- |
+| `cascadiacollections/citibike.php` | `NOASSERTION` | **MIT íntegra**, 1.093 B / `7fe9bfc4de53` | **permisiva** | usable, y la insignia lo esconde |
+| `opentripplanner/OpenTripPlanner` | `NOASSERTION` | **LGPL-3.0**, 2.195 B / `c06d1c949652` | **restrictiva** | copyleft en un entregable, y la insignia no avisa |
+
+**La causa en el caso permisivo es una sola línea:** el fichero empieza `The MIT License (MIT)` y luego
+`Citibike-PHP Copyright (c) 2013 Kevin Coughlin` — **el nombre del proyecto antepuesto al copyright** basta
+para que el detector no case. 🔧 **Obligación 8 confirmada por duodécima vez consecutiva, y por primera vez
+con las DOS direcciones en una sola pasada.**
+
+### Pares (longitud, hash) añadidos — INSTANCIAS, nunca constantes (obligación 15, séptima vez)
+
+| Licencia | Bytes | `sha256₁₂` | Dónde |
+| --- | --- | --- | --- |
+| MIT | **1.068** | `80355e628199` | `jakehadar/gbfs-client:LICENSE.txt` |
+| MIT | **1.093** | `7fe9bfc4de53` | `cascadiacollections/citibike.php:LICENSE` |
+| CC-BY-3.0 Unported | **19.467** | `e6bc9e9c4747` | `MobilityData/gbfs:LICENSE` |
+| LGPL-3.0 (aviso, no texto íntegro) | **2.195** | `c06d1c949652` | `opentripplanner/OpenTripPlanner:LICENSE` |
+
+🔴 **Ninguna de estas cuatro longitudes se promueve a constante.** La flota lleva **seis** promociones
+erróneas; las longitudes MIT conocidas van ya por **doce** valores distintos (1.056 · 1.061 · 1.065 · 1.067 ·
+1.068 · 1.069 · 1.071 · 1.073 · 1.074 · 1.078 · 1.093 · 1.118). 🥇 **Y la razón estructural sigue siendo la de
+la pasada 66: MIT lleva el titular y el año DENTRO del texto, así que no puede casar por hash entre dueños
+distintos — la hashabilidad es propiedad de la PLANTILLA, no de la licencia.**
+
+### Ramas por defecto no estándar (clonar con `-b main` falla)
+
+`OpenTripPlanner` = **`dev-2.x`** · `navitia` = **`dev`** · `qloapps/QloApps` = **`develop`** ·
+`Dolibarr/dolibarr` = **`develop`** · `MobilityData/gbfs` = **`master`** · `odoo/odoo` = **`20.0`**.
+**29 URLs verificadas vivas de 29; 2 controles negativos inventados, ambos MUERTOS como debían.**

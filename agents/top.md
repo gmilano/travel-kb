@@ -5415,3 +5415,58 @@ distinción que decide si un entregable de cliente se contamina, y no la dice ni
 `repo:` —🔴 **`repos/{owner}/{repo}` y `users/{login}` están BLOQUEADOS fuera del alcance de la sesión esta
 pasada (`G68-1`)**—; licencias por `cat-file`; existencia por `git ls-remote --symref`.
 **Cero código de terceros ejecutado — 29.ª pasada consecutiva, es política.**
+
+## Agentes y skills de viaje — addendum de la pasada 69 (2026-12-14)
+
+**Qué se verificó y cómo.** Existencia con `git ls-remote --symref` (única prueba aceptable, obligación 17),
+estrellas y licencia con `search/repositories` y el calificador `repo:` (obligación 19), y la clave de
+indexación **leída del código, nunca del README** (rama **(c)** pre-declarada). **29.ª pasada consecutiva sin
+ejecutar código de terceros.**
+
+### Agentes y skills específicos de viaje (5 reales, 5 filas — no hay padding)
+
+| Agente / skill | Repo | ★ | Licencia | Región de origen | Qué hace, medido |
+| --- | --- | --- | --- | --- | --- |
+| flyai skill (Fliggy / Alibaba) | [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | **1.315** | **MIT** | APAC (CN) | skill que añade reserva de viaje a flujos de agente |
+| JourniOne Planning Skills | [`JourniOne-ai/JourniOne-Planning-Skills`](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) | **1.213** | **MIT** | APAC (CN) | inspiración → ruta día a día → diario con mapa; engancha hotel y vuelo |
+| GoTry | [`Danceiny/gotry`](https://github.com/Danceiny/gotry) | **317** | **MIT** | APAC (CN) | agente de viaje «de una salida a la siguiente», plugin `dsh` |
+| Yuntu | [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | **54** | **MIT** | APAC (CN) | planificación con ruta determinista, POI verificados, respuesta anclada a hechos |
+| trip-optimizer | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | **36** | 🔴 **ninguna** | North America (US) | optimiza planes con el patrón *autoresearch*. 🔴 **SIN LICENCIA ⇒ NO IMPORTAR** |
+
+🥇 **Léase la columna de región antes que la de estrellas: 4 de 5 son de APAC y suman 2.899★, los 4 bajo MIT.**
+El único no-APAC es también el único sin licencia. **Un encargo de viaje que quiera partir de agentes abiertos
+parte de código chino bajo MIT; conviene saberlo antes de la reunión, no después.**
+
+### Andamiaje de propósito general sobre el que montarlos (verificado el mismo día)
+
+| Framework | Repo | ★ | Licencia | Por qué aquí |
+| --- | --- | --- | --- | --- |
+| browser-use | [`browser-use/browser-use`](https://github.com/browser-use/browser-use) | **123.458** | **MIT** | el motor de automatización de navegador cuando el proveedor de viaje **no tiene API** |
+| CrewAI | [`crewAIInc/crewAI`](https://github.com/crewAIInc/crewAI) | **61.872** | **MIT** | orquestación multi-rol: *buscador* + *validador de clave* + *redactor de itinerario* |
+| Agno | [`agno-agi/agno`](https://github.com/agno-agi/agno) | **43.502** | **Apache-2.0** | plataforma de agentes autogestionados; Apache-2.0 da patente expresa |
+| OpenHands | [`All-Hands-AI/OpenHands`](https://github.com/All-Hands-AI/OpenHands) | ⚠️ no medible | MIT (insignia) | agente de ingeniería. ⚠️ **`search/repositories` devolvió HTTP 422 sobre este `repo:`** aunque `ls-remote` lo da VIVO |
+| AutoGPT | [`Significant-Gravitas/AutoGPT`](https://github.com/Significant-Gravitas/AutoGPT) | no medido | MIT (insignia) | histórico; se cita por completitud, **no se recomienda como base nueva** |
+
+⚠️ **Trampa de entorno nueva y documentada (obligación 19 ampliada):** `search/repositories` con
+`repo:All-Hands-AI/OpenHands` devuelve **HTTP 422 «resources do not exist or you do not have permission»**
+mientras `git ls-remote` resuelve `refs/heads/main` sin problema. **El 422 de la API NO es prueba de muerte.**
+Las dos únicas filas sin estrellas de esta tabla son por esa causa, y se marcan en vez de rellenarse.
+
+### La clave por la que indexa cada consumidor de estación (leída del código)
+
+Esto es lo que un agente de viaje hereda sin querer cuando integra uno de estos clientes:
+
+| Consumidor | Repo | ★ | Licencia | Clave en el INTERIOR | Clave en la FRONTERA |
+| --- | --- | --- | --- | --- | --- |
+| citibike (Node/TS) | [`cascadiacollections/citibike`](https://github.com/cascadiacollections/citibike) | **41** | **MIT** | ✅ `station_id` (`Map<string,…>`) | 🔴 **id numérico LEGADO 2.x** en la salida pública |
+| CaBi | [`jacobsjunction/CaBi`](https://github.com/jacobsjunction/CaBi) | **2** | **MIT** | ✅ `station_id` (`merge on='station_id'`) | 🔴 `short_name` **renombrado a `start_station_id`** |
+| bikeAlertr | [`bikeAlertr/bikeAlertr`](https://github.com/bikeAlertr/bikeAlertr) | **4** | **MIT** | ✅ `station_id` (controladores y BD) | ✅ `station_id` |
+| bicidata | [`bicidata/bicidata`](https://github.com/bicidata/bicidata) | **3** | **MIT** | ✅ `station_id` (archivador) | ✅ `station_id` |
+| citibike (Ruby) | [`ejlangev/citibike`](https://github.com/ejlangev/citibike) | **3** | **MIT** | ✅ `station_id` | ✅ `station_id` |
+| gbfs-client | [`jakehadar/gbfs-client`](https://github.com/jakehadar/gbfs-client) | — | **MIT** (1.068 B / `80355e628199`) | ⚠️ **ninguna** — sirve el feed crudo | n/d — **rama (a), excluido del contraste** |
+| pycitibike | [`codingjester/pycitibike`](https://github.com/codingjester/pycitibike) | **4** | **MIT** | ⚠️ **ninguna** | n/d — **rama (a)** |
+| citibike.php | [`cascadiacollections/citibike.php`](https://github.com/cascadiacollections/citibike.php) | **2** | ✅ **MIT íntegra** 1.093 B / `7fe9bfc4de53` (insignia dice `NOASSERTION`) | ⚠️ **ninguna** | n/d — **rama (a)** |
+| scooters-paris ETL | [`urbanis/gbfs-paris-scooters-analysis`](https://github.com/urbanis/gbfs-paris-scooters-analysis) | **2** | 🔴 **ninguna** | vehículos, no estaciones | 🔴 **SIN LICENCIA ⇒ NO IMPORTAR** |
+
+**Dos denominadores (obligación 14): 9 consumidores leídos por árbol / 5 que realmente guardan clave de
+estación / 0 que indexan por el campo legible / 3 en la rama (a) / 1 fuera de ámbito.**

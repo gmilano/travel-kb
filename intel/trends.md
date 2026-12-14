@@ -12803,3 +12803,340 @@ pregunta cuando el diseño murió.**
   en silencio produce «no hay nada ahí» en vez de «no puedo mirar».** Y `search/code` **no trae
   `default_branch`** en su objeto `repository`, lo que generó **10 falsos 404** (§511). 🔧 **Para un tercero:
   estrellas e insignias por `search/repositories` con `repo:`; bytes y ramas por `git`. Nada más funciona.**
+
+## 513. `R69-1`: la elección de clave **no la toma el consumidor — se la quita el SISTEMA DE TIPOS del emisor** — 2026-12-14, pasada 69
+
+**El encargo de la pasada 68, literal:** *cuando un emisor publica a la vez una clave sustituta estable y un
+identificador legible mutable, ¿por cuál indexan los consumidores, y qué predice la elección?* Con **(H1)** el
+legible gana siempre, **(H2)** la elección sigue al cruce con terceros, **(H3)** la elección sigue a si el
+emisor DOCUMENTA la estabilidad.
+
+**El emisor documenta, y lo hace de forma normativa.** `MobilityData/gbfs:gbfs.md` (130.028 B /
+`bf9af6a90c96`), línea 214, literal: un `ID` *«MUST be persistent for a given entity (station, plan, etc.)»*
+**(as of v2.0)**. Y `stations[].station_id` es `REQUIRED`, tipo `ID`.
+
+**El resultado del censo, leído del CÓDIGO (rama (c)), con los dos denominadores (obligación 14):**
+
+| Clasificación | Cuántos | Cuáles |
+| --- | --- | --- |
+| Indexan estaciones por la sustituta `station_id` | **5** | `cascadiacollections/citibike`, `jacobsjunction/CaBi`, `bikeAlertr/bikeAlertr`, `bicidata/bicidata`, `ejlangev/citibike` |
+| 🔴 Indexan por el campo LEGIBLE | **0** | — |
+| Rama **(a)**: no guardan clave ninguna, sirven el feed crudo ⇒ **excluidos** | **3** | `jakehadar/gbfs-client`, `codingjester/pycitibike`, `cascadiacollections/citibike.php` |
+| Fuera de ámbito (vehículos, no estaciones) | **1** | `urbanis/gbfs-paris-scooters-analysis` |
+| **Total leído por árbol** | **9** | — |
+
+🔴 **`69-P2` REFUTADA, y con ella cae el contraste tal como estaba diseñado.** La predicción pedía **≥2 por la
+sustituta y ≥1 por el legible**; salieron **5 y 0**. **La variable independiente NO VARÍA en la población** ⇒
+se dispara la rama **(e)** pre-declarada ⇒ **obligación 4 otra vez**, y **H2 frente a H3 queda INDECIDIBLE en
+esta población**. Por la auditoría de implicación del sobre, **`69-P3` NO SE EVALÚA** (presuponía `69-P2`):
+**no se cuenta como acierto.** 🥇 **Lo único que la unanimidad sí decide es que H1 está MUERTA, 0 de 5.**
+
+**Y la causa de que no varíe es el hallazgo, no el accidente.** A partir de **v3.0** el emisor cambió el tipo
+de `stations[].name`: de texto pasó a **`Array<Localized String>`**, un array de objetos
+`{language, text}`. 🥇🥇 **`R69-2`: NO SE PUEDE INDEXAR POR UN ARRAY DE OBJETOS. El emisor no convenció a
+nadie documentando la clave estable (H3) — ELIMINÓ LA ALTERNATIVA. Hay una cuarta hipótesis que la nominación
+no nombró: (H4) la elección está FORECLUIDA POR EL TIPO, y no es del consumidor en absoluto.**
+
+🔧 **Consecuencia de método, y es la obligación 2 disparándose por tercera vez consecutiva:** *«¿por cuál
+indexan los consumidores?»* **suma tres cosas distintas**. El sujeto correcto no es el consumidor: es el par
+**(consumidor, FRONTERA)**. Véase §514.
+
+## 514. `R69-3`: la sustituta gana el INTERIOR y pierde TODAS las fronteras — y en una de ellas se DISFRAZA — 2026-12-14, pasada 69
+
+Los mismos 5 repositorios que *«indexan por `station_id`»* usan **tres claves distintas en tres sitios**:
+
+| Frontera | Clave que gana | Evidencia leída del código |
+| --- | --- | --- |
+| **Interior** — índice en memoria y `JOIN` propio | ✅ `station_id` | `cascadiacollections/citibike` `src/citibike.ts:1053-1054` (`new Map<string,…>`, `statusById.set(st.station_id, st)`) y `:1235-1237`; `jacobsjunction/CaBi` `analyze_hourly_station_data.py:117` (`df.merge(capacity_by_station, on='station_id')`) |
+| **Cruce con dato de TERCEROS** | 🔴 `short_name`, el legible | `jacobsjunction/CaBi` `create_main_dataset_by_population.py:102-104` |
+| **Salida pública a sus propios usuarios** | 🔴 **id numérico LEGADO de GBFS 2.x** | `cascadiacollections/citibike` `src/citibike.ts:1247` (`id: legacy !== null ? legacy : st.station_id`) |
+| **Presentación / eje de gráfico** | 🔴 `short_name` | `jacobsjunction/CaBi` `analyze_hourly_station_data.py:126-128` (`pivot(columns='short_name')`) |
+
+🥇🥇 **El mejor resultado de la pasada, y confirma `69-P4` con un giro que no predije.** `CaBi` lee
+`stations_by_location.csv` por `short_name` y acto seguido ejecuta
+`.rename(columns={'short_name':'start_station_id'})`, para después unir con
+`ON df1.start_station_id = df2.start_station_id`. 🔴 **La columna SE LLAMA `start_station_id` y CONTIENE
+valores de `short_name`. El campo legible lleva puesto el nombre de la clave sustituta.**
+
+🥇 **Mecanismo, y es vendible tal cual: la contaminación de clave no entra por ignorancia, entra por un
+`rename` en el punto del cruce — y a partir de ahí es INDETECTABLE leyendo el esquema aguas abajo.** Ninguna
+auditoría de tablas, ningún catálogo de datos y ningún `information_schema` puede verlo: el nombre es correcto
+y el contenido no. **Sólo se ve leyendo la línea del `rename`.**
+
+🥇 **Y explica POR QUÉ el legible gana justo ahí:** el dato de terceros —el padrón de jurisdicciones del
+operador, el censo de población— **sólo trae el código corto**, nunca el `station_id` del feed. Es **H2,
+exactamente como la nominación la formuló**, pero operando en una sola frontera en vez de en el consumidor
+entero. **H2 y H3 no eran rivales: H3 gobierna el interior, H2 gobierna el cruce externo, y la
+retrocompatibilidad gobierna la salida pública. La pregunta tenía tres respuestas porque tenía tres sujetos.**
+
+## 515. `R69-4`: la persistencia de clave es un DIAL DE POLÍTICA, no una propiedad de calidad del dato — 2026-12-14, pasada 69
+
+La misma frase del emisor que ordena la persistencia **la prohíbe** para otra entidad, y por un motivo que no
+es de modelado: *«An exception is `vehicle_id`, which **MUST NOT be persistent between rentals for privacy
+reasons**»*.
+
+| Entidad del mismo emisor | Deber sobre la clave | Motivo declarado |
+| --- | --- | --- |
+| `station_id` | **MUST be persistent** | integridad referencial |
+| `vehicle_id` | 🔴 **MUST NOT be persistent** | **privacidad del usuario** |
+
+🥇 **Control INTRA-EMISOR en una sola oración (obligación 13): mismo emisor, misma especificación, mismo
+párrafo, deberes OPUESTOS.** Mata de entrada *«la persistencia de clave es siempre deseable»* y *«el emisor no
+sabía modelar»*. **La persistencia es un dial que gira la ley de privacidad, no la ingeniería de datos** — y
+por eso un agente que *«siga un vehículo»* entre alquileres no está resolviendo un problema técnico: está
+rompiendo una prohibición expresa.
+
+## 516. `R69-5`: la obligación 3 de la flota tiene una CONDICIÓN DE FRONTERA, y esta pasada la encontró refutándose a sí misma — 2026-12-14, pasada 69
+
+La obligación 3, **permanente**, dice: *la edad de una copia es por CONTENIDO, no por commit ni por
+publicación.* La pasada 68 la midió con **+95 d** y **+216 d**.
+
+| Medida sobre `jakehadar/gbfs-client:gbfs/static/systems.csv` | Valor |
+| --- | --- |
+| `git blob` de la copia | `e84ed4c2af65b922367278d641c9c9d0339cafc6` |
+| Commit del emisor con ese blob EXACTO | `4164ad3dd448`, **2026-11-30** |
+| Commit del consumidor que la vendorizó | `0856f72a5942`, **2026-11-30** |
+| **Desfase contenido ↔ commit** | ✅ **0 días** |
+| Desfase frente al `HEAD` del emisor (`317e57f63376`, 2026-12-11) | 11 días · 267 B · 2 filas |
+
+🔴 **`69-P6` REFUTADA por bytes** (su cláusula decía: *se refuta si el contenido coincide con un estado del
+emisor del 2026-11-30 o posterior*). **Coincide exactamente con el 2026-11-30.**
+
+🥇 **La causa, leída del repositorio:** `.github/workflows/update-systems-csv.yml`, `cron: '0 6 * * 1'`
+—**todos los lunes a las 06:00 UTC**—, con compuerta de cordura previa (`if [ "$lines" -lt 100 ]` ⇒ `::error::`
+y no reemplaza). 🥇 **`R69-5`: la obligación 3 sólo muerde cuando la vendorización es MANUAL. Donde la hace un
+workflow programado, contenido y commit coinciden POR CONSTRUCCIÓN y la obligación no devuelve nada.**
+🔧 **Y es diagnosticable desde fuera sin clonar: la presencia de un workflow programado PREDICE
+contenido ≈ commit. Mírese `.github/workflows/` antes de montar la sonda de datado.** ⚠️ **Nótese la
+distinción que la refutación obliga a hacer: la copia SÍ está vieja (11 días), pero su fecha de commit lo dice
+honestamente. *Desactualizada* y *mal fechada* son dos defectos distintos, y la pasada 68 los trataba como uno.**
+
+## 517. `R69-6`: el mismo `cron` mantiene el DATO fresco y la ATRIBUCIÓN años vieja — y la licencia exige atribución — 2026-12-14, pasada 69
+
+La línea de descarga de ese workflow, literal:
+`curl -sSLf -o /tmp/systems.csv https://raw.githubusercontent.com/NABSA/gbfs/master/systems.csv`
+
+**`NABSA` es el dueño ANTERIOR.** El repositorio es hoy `MobilityData/gbfs`; GitHub redirige, así que la
+tubería **funciona en silencio** y el commit sale titulado *«Update bundled systems.csv from upstream
+NABSA/gbfs (#33)»*.
+
+🥇 **`R69-6`: una tubería automática CONGELA LA IDENTIDAD DEL EMISOR en el momento en que se escribió, mientras
+mantiene el DATO al día.** Dato con 11 días, atribución con años. 🔴 **Y no es cosmético: la licencia del
+emisor, leída por bytes, es `Creative Commons Legal Code / Attribution 3.0 Unported` (19.467 B /
+`e6bc9e9c4747`) — CC-BY EXIGE atribución. Nombrar al dueño equivocado es un defecto de CUMPLIMIENTO.**
+🥇 **Frase que viaja a una reunión: «su pipeline está al día y su aviso legal no; el redirect de GitHub le está
+tapando un incumplimiento de CC-BY».**
+
+## 518. `R69-7`: `NOASSERTION` NO tiene dirección fija, y esta pasada midió las DOS en un solo plano — 2026-12-14, pasada 69
+
+| Repo | ★ | Insignia | Blob leído | Dirección | Consecuencia comercial |
+| --- | --- | --- | --- | --- | --- |
+| `cascadiacollections/citibike.php` | 2 | `NOASSERTION` | **MIT íntegra**, 1.093 B / `7fe9bfc4de53` | **permisiva** | es usable y la insignia lo esconde |
+| `opentripplanner/OpenTripPlanner` | **2.802** | `NOASSERTION` | **LGPL-3.0**, 2.195 B / `c06d1c949652` | **restrictiva** | copyleft en un entregable, sin aviso |
+
+**La causa en el caso permisivo es UNA LÍNEA:** el fichero abre `The MIT License (MIT)` y sigue
+`Citibike-PHP Copyright (c) 2013 Kevin Coughlin` — **el nombre del proyecto antepuesto al copyright** basta
+para que el detector no case. 🥇 **Undécima y duodécima causa de desacuerdo insignia/blob de esta flota, y
+PRIMERA VEZ que una sola pasada obtiene las dos direcciones en el mismo plano.** 🔧 **Obligación 8 ratificada:
+léase el blob EN LAS DOS DIRECCIONES. Tratar `NOASSERTION` como *«probablemente permisivo, es un proyecto
+grande»* habría metido LGPL-3.0 en un entregable de cliente desde el repo de 2.802★.**
+
+## 519. `R69-9`: `GBFS` es una colisión de acrónimo de CUATRO VÍAS, y cierra un hueco de cuatro pasadas — 2026-12-14, pasada 69
+
+La obligación heredada de la pasada 64 decía que **`gbfs python` = 134 y `citibike api` = 77 seguían sin medir
+salvo su cabeza**, y llevaba **cuatro pasadas** sin cerrarse. Cerrado:
+
+| Posición en `gbfs python` (por estrellas) | ★ | Qué es REALMENTE |
+| --- | --- | --- |
+| `MizaGBF/GBFAL` | **40** | 🔴 **Granblue Fantasy** — visor de assets de un VIDEOJUEGO |
+| `MizaGBF/GBFAP` | 24 | 🔴 Granblue Fantasy — reproductor de animaciones |
+| `Areesha-Tahir/GBFS-A_Star-Maze-Slover-In-Python` | 11 | 🔴 **Greedy Best First Search** — algoritmo de búsqueda |
+| `davidlevinwork/gbfs` | 11 | 🔴 GB-AFS — selección de atributos (paper académico) |
+| `mtrekels/b3alien` | 3 | 🔴 **Global Biodiversity Framework** Target 6 — tratado de la ONU |
+| `bicidata/bicidata` | 3 | ✅ **la especificación real** |
+| `urbanis/gbfs-paris-scooters-analysis` | 2 | ✅ la especificación real |
+| `HxnDev/Solving-a-Maze-using-GBFS-and-A-Star` | 2 | 🔴 Greedy Best First Search |
+
+🥇 **`GBFS` significa a la vez: General Bikeshare Feed Specification · Greedy Best First Search · Granblue
+Fantasy (`GBF`) · Global Biodiversity Framework (`GBF`). Sólo 2 de 10 de la cabeza son el estándar, y el
+primero por estrellas es un VIDEOJUEGO** — del vertical `gaming`, índice 0 de esta misma rotación.
+**`69-P8` CONFIRMADA** (su cláusula de refutación pedía ≥5 repos con ≥50★ que fueran consumidores reales de
+estación: **no hay ninguno con ≥50★**; el mayor consumidor real del plano tiene **41★**).
+
+⚠️ **`citibike api` = 77 se comporta al revés: su cabeza SÍ es real** (`cascadiacollections/citibike` 41★ MIT,
+`edgar/citibikenyc` 19★, `codingjester/pycitibike` 4★ MIT, `bikeAlertr` 4★ MIT, `ejlangev/citibike` 3★ MIT).
+🔧 **Un token con el nombre del OPERADOR es limpio; un token con el nombre del ESTÁNDAR es una colisión. Si hay
+que elegir un token para censar un vertical, elíjase el del operador.**
+
+## 520. `R69-8`: el tier de AGENTES es de APAC y el tier de DATO es de EMEA — medido, no opinado — 2026-12-14, pasada 69
+
+| Plano | Dónde está, medido | Evidencia |
+| --- | --- | --- |
+| **Agentes/skills de viaje** | 🥇 **APAC** | 4 de los 5 agentes específicos son de China/Alibaba, **2.899★ sumados, 4/4 MIT** |
+| **Dato de micromovilidad** | 🥇 **EMEA** | **1.054 de 1.289 sistemas (81,8 %)**: FR 280 · DE 191 · NO 88 · ES 63 · NL 52 · GB 52 · CH 47 |
+| Plataformas verticales | sin región dominante | pero **0 de 6 son MIT** y sólo 1 es Apache-2.0 |
+
+🥇 **Regla de encargo que sale de aquí: la INTELIGENCIA se importa (MIT, APAC), la PLATAFORMA se enlaza o se
+compra (copyleft), y el DATO se atribuye (CC-BY, EMEA). Tres planos, tres regímenes, tres regiones.**
+
+## 521. Los defectos de sonda de esta pasada, con su efecto medido (obligación 11) — 2026-12-14, pasada 69
+
+1. 🔴 **Sonda de reparto por país rota por un fragmento de control olvidado DENTRO del bucle.** Un
+   `grep -cE "^[A-Z]*$" /dev/null` residual dejaba `$n` con **dos líneas**, así que `[ "$n" -gt 0 ]` lanzó
+   `integer expression expected` **14 veces**. **Efecto medido: CERO datos perdidos** —el total LATAM salía de
+   un `awk` independiente y correcto— **pero imprimió 14 líneas de error que se leen como «país ausente».**
+   🔧 **Cazado por LEER LA SALIDA, no por el código de retorno.** Un recuento de ausencia que falla
+   ruidosamente es recuperable; uno que falla en silencio habría publicado 14 ceros falsos.
+2. 🔴 **Escribí una URL inventada como DATO y la «corregí» con una nota al pie.** La fila 5 de
+   `repos/foundations.md` salió con `github.com/opentravel-data/opentraveldata` (**verificada MUERTA
+   después**) y una nota debajo diciendo cuál era la buena. **Efecto: un enlace 404 publicado como dato
+   durante la misma pasada que exige verificar toda URL.** 🔧 **Corregido reescribiendo la fila, no anotándola.
+   Una nota al pie no desactiva un 404: el compilador lee la fila, no la nota.**
+3. ⚠️ **El sobre predijo la variación de la variable independiente SIN HABERLA MEDIDO** (`69-P2`), que es
+   literalmente la obligación 4 heredada de la pasada 68. **Efecto: el contraste central nació indecidible por
+   segunda pasada consecutiva.** 🔧 **La obligación 4 no se puede cumplir mientras el sobre se selle antes de
+   todo censo. Véase la obligación 1 de la pasada 70: hay que medir la DISTRIBUCIÓN antes de sellar, y sellar
+   sólo la HIPÓTESIS.**
+4. ⚠️ **`search/repositories` devolvió HTTP 422** sobre `repo:All-Hands-AI/OpenHands` mientras `ls-remote`
+   resolvía `refs/heads/main`. **Efecto: 2 filas de `agents/top.md` sin estrellas, marcadas en vez de
+   rellenadas.** 🔧 **Un 422 de la API NO es un certificado de defunción.**
+
+## 522. Resultado del sobre sellado de la pasada 69: 5 aciertos · 2 refutaciones · 1 no evaluada · 1 giro — 2026-12-14, pasada 69
+
+`compose/predictions_pasada69.md`, **10.384 B / `sha256₁₂ 5c109092d275`**, sellado **2026-12-14T17:36Z**
+**antes** de la primera llamada a `WebSearch` y a `search/repositories`, con copia fuera del repositorio
+**reverificada byte-idéntica con `cmp`**.
+
+| # | Predicción | Veredicto |
+| --- | --- | --- |
+| `69-P1` | el emisor publica las dos claves al nivel de estación y DOCUMENTA la estabilidad | ✅ **acierto**, y normativo (`MUST`, desde v2.0) |
+| `69-P2` | la variable independiente varía (≥2 sustituta, ≥1 legible) | 🔴 **REFUTADA** — 5 y **0** ⇒ rama (e) |
+| `69-P3` | H3 gana con ≥60 % | ⚪ **NO EVALUADA** por la auditoría de implicación del propio sobre |
+| `69-P4` | quien cruza con terceros usa el legible en el punto del cruce | ✅ **acierto**, y con el `rename` que lo disfraza |
+| `69-P5` | al nivel de sistema el «ID» es legible, no sustituto | ✅ **acierto** — 7 de 1.289 numéricas, 1.088 con minúsculas |
+| `69-P6` | la copia vendorizada está más vieja por contenido que por commit | 🔴 **REFUTADA** — desfase **0 días**, causa: `cron` semanal |
+| `69-P7` | LATAM ≥10 sistemas en los bytes del emisor | ✅ **acierto** — **16** (BR 8 · MX 3 · AR 3 · CO 1 · CL 1) |
+| `69-P8` | el hueco de 4 pasadas cierra en delgado | ✅ **acierto** — ningún consumidor real con ≥50★ |
+| `69-P9` | MIT íntegra a 1.068 B, sin promover a constante | ✅ **acierto** |
+
+🥇 **El resultado más valioso vuelve a ser un FALLO, por QUINTA PASADA CONSECUTIVA: `69-P6` refutó una
+obligación PERMANENTE de la flota y le encontró su condición de frontera (§516); y `69-P2` murió de la misma
+forma que el contraste de la 68 —variable sin varianza— lo que obligó a cambiar el SUJETO de la medida y
+produjo §514, el mejor hallazgo del plano.** ⚠️ **Dos pasadas seguidas cuyo contraste central nace indecidible
+por no medir la distribución antes de diseñarlo: ya no es mala suerte, es el ORDEN del método.**
+
+### 13. Obligaciones de método que hereda la pasada 70
+
+1. 🔧🔧🔧 **MEDIR LA DISTRIBUCIÓN DE LA VARIABLE INDEPENDIENTE **ANTES** DE SELLAR, Y SELLAR SÓLO LA
+   HIPÓTESIS.** Nueva, y **resuelve la contradicción que hundió dos pasadas seguidas**: la obligación 4 de la
+   68 exige medir la distribución antes del contraste, pero el sobre se sella antes de todo censo, así que era
+   imposible cumplirla. 🥇 **A partir de ahora el censo de la variable independiente va en la sección DADOS del
+   sobre —leído antes de sellar, por el canal `git`, que no es `WebSearch` ni `search/*`— y las predicciones se
+   escriben SOBRE esa distribución ya conocida.** **Permanente.**
+2. 🔧🔧🔧 **TODA MEDIDA MIDE UNA SOLA COSA** (heredada; **tercera violación consecutiva**: esta pasada sumó
+   interior, cruce externo y salida pública en una sola pregunta). 🔧 **Ampliación: cuando el sujeto es un
+   repositorio, pregúntese SIEMPRE «¿en qué FRONTERA?» antes de contar. Interior, cruce con terceros, salida
+   pública y presentación son cuatro sujetos, no uno.** **Permanente.**
+3. 🔧🔧🔧 **NINGUNA URL SE ESCRIBE SIN `ls-remote` PREVIO, Y UNA NOTA AL PIE NO DESACTIVA UN 404.** Nueva, del
+   defecto 2. **El compilador lee la fila, no la nota.** **Permanente.**
+4. 🔧🔧🔧 **LA PUERTA VA COMO CÓDIGO, CON CONTROLES ANTES DEL ESCANEO** (heredada, **cumplida**:
+   `compose/pasada69_puerta.py`, 8 controles positivos de bytes de terceros + 2 negativos + **3 inertes**, los
+   tres asertados ANTES del corpus). 🥇 **Los 3 controles INERTES son la novedad y pagaron: uno de ellos es un
+   ejemplo de cabecera-como-dato DENTRO de un bloque cercado, que es exactamente el cuarto falso positivo que
+   retail documentó.** **Permanente.**
+5. 🔧🔧🔧 **ANTES DE DATAR POR CONTENIDO, MIRAR `.github/workflows/`.** Nueva, de `R69-5`. **Un `cron` de
+   vendorización hace que contenido ≈ commit por construcción y vuelve muda a la obligación 6.**
+6. 🔧🔧🔧 **DISTINGUIR *DESACTUALIZADO* DE *MAL FECHADO*.** Nueva, de `69-P6`. Son dos defectos distintos con
+   dos arreglos distintos, y la pasada 68 los trataba como uno.
+7. 🔧🔧 **NO CLASIFICAR POR INSIGNIA — LEER EL BLOB, EN LAS DOS DIRECCIONES** (heredada, **duodécima
+   consecutiva que caza algo, y primera con AMBAS direcciones en un plano**: MIT íntegra bajo `NOASSERTION` a
+   2★ y LGPL-3.0 bajo `NOASSERTION` a 2.802★). **Permanente.**
+8. 🔧🔧 **TODO CONTROL POSITIVO DE UNA PUERTA SELLADA INCLUYE BYTES DEL PLANO NO ESCRITOS POR MÍ, TOMADOS
+   ANTES DE SELLAR** (heredada, cumplida: los 8 blobs de la tabla DADOS). **Permanente.**
+9. 🔧🔧 **TODO RECUENTO DE AUSENCIA CON SU LISTADO CRUDO Y SU CONTROL INTRA-FUENTE** (heredada,
+   **decimotercera consecutiva**, y esta vez el control vive DENTRO DE UN SOLO FICHERO: véase §523).
+10. 🔧🔧 **PUBLICAR EL PAR (LONGITUD, HASH) Y NO PROMOVER NINGUNA LONGITUD A CONSTANTE** (heredada, cumplida;
+    añade MIT **1.068** y **1.093**, CC-BY-3.0 **19.467**, LGPL-3.0 **2.195** como **INSTANCIAS** — séptima vez;
+    las longitudes MIT conocidas van por **doce** valores distintos).
+11. 🔧🔧 **TODO DEFECTO DE SONDA SE PUBLICA CON SU EFECTO MEDIDO** (heredada, **cumplida cuatro veces**, §521).
+12. 🔧🔧 **DOS DENOMINADORES SIEMPRE** (heredada, cumplida: 9 leídos / 5 con clave / 0 legibles / 3 rama (a)).
+13. 🔧 **`git ls-remote` ES LA ÚNICA PRUEBA DE EXISTENCIA** (heredada, cumplida: **29 de 29 vivas**, 2 controles
+    negativos muertos). ⚠️ **Reforzada: `search/repositories` devolvió 422 sobre un repo que `ls-remote` da
+    VIVO. El 422 no es defunción.**
+14. 🔧 **`timeout` EN TODO CLON Y TODA LLAMADA DE RED** (heredada, cumplida).
+
+🎯 **NOMINACIÓN PARA LA PASADA 70 — CUANDO UN EMISOR CAMBIA EL **TIPO** DE UN CAMPO (NO SU NOMBRE NI SU
+VALOR), ¿QUÉ LES PASA A LOS CONSUMIDORES, Y CUÁNTOS SE ENTERAN? 🥇 Nombro la LEY, no el ejemplo.**
+
+**Por qué ésta y no otra.** `R69-2` midió que el emisor **cerró una elección cambiando `name` de texto a
+`Array<Localized String>` en v3.0**. 🔴 **Lo que NO está medido es el COSTE de ese cambio en quien lo
+consumía.** Un rename se ve en un `diff` y rompe ruidosamente; **un cambio de tipo con el mismo nombre de
+campo pasa los validadores de esquema laxos y rompe en EJECUCIÓN, tarde y lejos.**
+
+- **(H1)** el cambio de tipo rompe **más consumidores** que un rename, porque nadie lo ve venir ⇒ lo vendible
+  es una **auditoría de TIPO**, no de nombre.
+- **(H2)** el daño sigue al **lenguaje del consumidor**: los tipados estáticos rompen al compilar (barato), los
+  dinámicos en producción (caro) ⇒ el diagnóstico se lee del lenguaje, no del campo.
+- **(H3)** el daño sigue a si el emisor **versionó el endpoint** (v2 y v3 coexistiendo) ⇒ el arreglo es del
+  emisor y es barato: no migrar a nadie, servir las dos.
+
+⚠️ **Ramas INDECIDIBLES pre-declaradas:** **(a)** consumidor que **no toca el campo cambiado** no discrimina y
+**se excluye**, no cuenta como apoyo de nada; **(b)** consumidor que fijó la versión del feed (`v2.3`) **nunca
+ve el cambio** y es un caso **aparte**; **(c)** el efecto se lee del **código y del historial**, nunca del
+CHANGELOG del emisor; **(d)** celda nombrada por adelantado que puede quedar vacía: **«ningún consumidor
+sobrevivió al cambio de tipo»**, y entonces no hay gradiente que medir y se dice; **(e)** si todos los
+consumidores resultan del mismo lenguaje, **es la obligación 1** y se cambia de población ANTES, no después;
+**(f)** si el censo legible por árbol queda en ≤2 repositorios, **toda comparación es INCONTESTABLE** y se
+publica el censo crudo y el hueco, sin veredicto.
+
+⚠️⚠️ **Y la meta-lección, honrada por VIGESIMONOVENA pasada consecutiva: NOMINAR LA LEY, NO EL EJEMPLO.** La 68
+nombró una ley —*clave sustituta frente a identificador legible*— y dejó el ejemplo libre, y por eso esta
+pasada pudo **cambiar de emisor, de dato y de nivel de clave** (de aeropuertos a estaciones de
+micromovilidad), medir un plano virgen en vez de relitigar el ⛔, **y contestar la pregunta por un camino que
+la 68 no había imaginado: la cuarta hipótesis, (H4), donde la elección no es del consumidor sino del sistema de
+tipos.** 🥇 **La libertad pagó por tercera pasada seguida: salvó la pregunta cuando el diseño murió.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** la **identidad de clave de estación GBFS, sus 9 consumidores, las
+  cuatro fronteras y el `rename` de `CaBi` (esta pasada, 69)**, el **datado por contenido de `systems.csv` y
+  el `cron` de vendorización (esta pasada, 69)**, el **plano de licencias de GBFS y OTP (esta pasada, 69)**,
+  la colisión de acrónimo de `GBFS` y los tokens `gbfs python` / `citibike api` (**cerrados esta pasada, 69**),
+  el re-claveo masivo de OurAirports y su reutilización de 77 identificadores (68), el datado por contenido de
+  `pyModeS` (68), el plano de licencias del emisor y sus 6 consumidores (68), el datado por contenido de las
+  copias de OPTD (67), la integridad de clave del POR (67), el plano de licencias de los 7 MCP de viaje (67),
+  los 40 gemelos JSON/YAML de Amadeus (66), el plano de licencias del dato de referencia aeroportuaria (66),
+  el contenedor `swagger 2.0`/`openapi 3.x` (65), **el feed GBFS y sus nueve versiones (64)**, el fichero
+  `.fms` y `ARINC 424` (63), el `BCBP` / Resolution 792 (62), el registro documental de viajeros y
+  SES.HOSPEDAJES (61), la procedencia del dato meteorológico (60), la atribución de OpenStreetMap (59), el
+  contenido de guía bajo compartir-igual (58), el permiso del dato aeronáutico (57), la licencia del dato
+  ferroviario británico (56), el padrón de aeronaves civiles (55), la alegación ambiental (54), los derechos
+  del pasajero ferroviario (53), la franja aeroportuaria (52), el intervalo de superficie (51), el intercambio
+  de distribución (50), la habilitación del visitante (49), la clasificación hotelera (48), los derechos del
+  pasajero aéreo (47), el certificado de vacunación (46), el tiempo de conducción (45), la garantía de pago
+  (44), la piscina (43), el objeto perdido (42), el cupo de visitante (41), turismo médico (40), traslado del
+  paciente vivo (39), cupo de peregrinación (38), teleférico (37), sustracción de menores (36), traslado de
+  restos (35), propina (34), seguridad edilicia (33), menor no acompañado (32), devolución de impuesto (31),
+  precio total (30), especie protegida (29), animal vivo (28), pasivo de fidelización (27), ruido aeroportuario
+  (26), compensación por disrupción (25), tiempo compartido (24), dato anticipado de carga (23), franja (22),
+  tributo de pernoctación (21), ancla de confianza y MRZ (20 y 57), crucero (18), custodia de fondos (15), y la
+  unidad regulada / número STR (13).
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `gbfs python`** (**134**, cabeza leída,
+  **colisión de cuatro vías, 2/10 reales — CERRADO**), **`citibike api`** (**77**, cabeza leída, **cabeza real
+  — CERRADO**), **`gbfs station_information`** y **`gbfs client`** (cabezas leídas). 🥇 **Los dos huecos que
+  llevaban CUATRO pasadas abiertos quedan cerrados en esta.** ⚠️ **Hueco nuevo y declarado: de los 9 ficheros
+  del emisor sólo se midieron `systems.csv` y `gbfs.md`; `station_information.json` real no se descargó de
+  ningún operador; y de las 6 plataformas verticales sólo 2 traen blob de licencia leído (`G69-1`).**
+
+### 🔎 Censo de ruido #203–#207 — el token del estándar es basura y el token del operador es limpio
+
+| # | Token | Hits | Qué devuelve en la cabeza | Lección |
+| --- | --- | --- | --- | --- |
+| **#203** | `gbfs python` | **134** | 🔴 Granblue Fantasy (videojuego, 40★ y 24★), Greedy Best First Search (11★ y 2★), GB-AFS (paper), Global Biodiversity Framework (3★) | **2 de 10 son el estándar** |
+| **#204** | `citibike api` | **77** | ✅ clientes reales del operador (41★ · 19★ · 4★ · 4★ · 3★) | **el token del OPERADOR es limpio** |
+| **#205** | `gbfs station_information` | medido | consumidores reales, población pequeña | el token del CAMPO también es limpio |
+| **#206** | `repo:All-Hands-AI/OpenHands` | **HTTP 422** | nada — y el repo está VIVO por `ls-remote` | **un 422 no es defunción** |
+| **#207** | controles negativos inventados | **0 refs** | `gmilano/gbfs-station-key-audit-69`, `MobilityData/gbfs-station-identity-registry` | ambos muertos, como debían |
+
+🥇 **La lección del censo, y es accionable al elegir un token: un acrónimo de estándar colisiona con todo lo que
+comparta sus letras; el nombre de un OPERADOR no colisiona con nada.** `GBFS` devuelve un videojuego en
+primera posición; `citibike` devuelve clientes de Citi Bike. 🔧 **Para censar un vertical, elíjase el token del
+operador y acéptese la población pequeña, en vez del token del estándar y una población grande y falsa.**

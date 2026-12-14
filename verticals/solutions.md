@@ -3205,3 +3205,49 @@ sigue siendo la misma entidad**.
 ⚠️ **Y la salvedad honesta, que va delante del cliente y no detrás:** este plano no tiene plataforma vertical
 de viaje que traiga la compuerta hecha. Las cuatro de arriba traen el hueco donde ponerla. **La base empírica
 es de UN emisor y SEIS consumidores medidos, y se dice así.**
+
+## Plataformas verticales — addendum de la pasada 69 (2026-12-14)
+
+**Sistemas reales, personalizables, con IA encima — y su licencia leída, no supuesta.**
+
+| Plataforma | Repo | ★ | Licencia | Qué cubre en viaje | ¿Base para un encargo? |
+| --- | --- | --- | --- | --- | --- |
+| **QloApps** | [`qloapps/QloApps`](https://github.com/qloapps/QloApps) | **14.633** | **OSL-3.0** (insignia) | PMS + motor de reserva hotelera completo | ⚠️ **OSL-3.0 no es MIT/Apache**: copyleft con cláusula de red. **Léase el blob antes de prometer** |
+| **Odoo** | [`odoo/odoo`](https://github.com/odoo/odoo) | — | LGPL-3.0 (núcleo) | ERP/CRM para la agencia: reservas, pagos, proveedores | ✅ el patrón ERP del vertical; rama por defecto **`20.0`** |
+| **Dolibarr** | [`Dolibarr/dolibarr`](https://github.com/Dolibarr/dolibarr) | — | GPL-3.0 (insignia) | ERP/CRM de PyME: operadores y receptivos pequeños | ⚠️ GPL-3.0; rama **`develop`** |
+| **OpenTripPlanner** | [`OpenTripPlanner/OpenTripPlanner`](https://github.com/OpenTripPlanner/OpenTripPlanner) | **2.802** | 🔴 **LGPL-3.0 leída por bytes** (insignia: `NOASSERTION`) | planificación multimodal puerta a puerta | ⚠️ enlazable sin liberar; **modificar el motor sí obliga** |
+| **Navitia** | [`hove-io/navitia`](https://github.com/hove-io/navitia) | — | no leída | API de transporte público e itinerarios | ⚠️ **licencia sin leer, no se afirma nada** |
+| **Mobility Database** | [`MobilityData/mobility-database-catalogs`](https://github.com/MobilityData/mobility-database-catalogs) | **356** | **Apache-2.0** | catálogo de fuentes GTFS/GBFS por operador | ✅ **el más limpio del lote: Apache-2.0, patente expresa** |
+
+🔴 **El dato que cambia una recomendación: de las 6 plataformas de arriba, CERO son MIT y sólo UNA es
+Apache-2.0.** El vertical de viaje abierto es **copyleft por defecto** (OSL-3.0, LGPL-3.0, GPL-3.0, AGPL) —
+exactamente al revés que el tier de agentes, donde **4 de 5 son MIT**. 🥇 **Para un encargo esto se traduce en
+una regla simple: la INTELIGENCIA se puede importar, la PLATAFORMA hay que enlazarla o comprarla.**
+
+### `G69-1` — el hueco de licencia que esta pasada NO cerró
+
+**De las 6 filas, sólo 2 traen blob leído por bytes** (`OpenTripPlanner` 2.195 B / `c06d1c949652` y, fuera de
+esta tabla, `MobilityData/gbfs` 19.467 B / `e6bc9e9c4747`). Las otras 4 van **con su insignia y así se
+marcan**. 🔧 **Pendiente explícito para la pasada 70: leer el blob de `QloApps` (OSL-3.0 es la insignia más
+inusual del vertical y nadie de esta flota la ha verificado nunca) y el de `navitia`.**
+
+### El padrón de sistemas como producto en sí mismo
+
+`MobilityData/gbfs:systems.csv` **es** una vertical lista para usar: **1.289 operadores de micromovilidad en
+48 países**, con URL de auto-descubrimiento, versiones soportadas y tipo de autenticación por operador, bajo
+**CC-BY 3.0**. Columnas literales:
+`Country Code,Name,Location,System ID,URL,Auto-Discovery URL,Supported Versions,Authentication Info URL,Authentication Type,Authentication Parameter Name`.
+
+| Para qué sirve, concretamente | Cómo se lee |
+| --- | --- |
+| saber si una ciudad tiene micromovilidad abierta antes de prometerle un piloto | filtrar `Country Code` + `Location` |
+| saber si hace falta negociar credenciales | `Authentication Type` no vacío |
+| saber a qué versión hay que programar | `Supported Versions` (coexisten `1.1`, `2.3` y `3.0` en una misma fila) |
+| atribuir correctamente | 🔴 **CC-BY 3.0 EXIGE atribución — y nombrar a `MobilityData`, no a `NABSA`** |
+
+⚠️ **La columna `Supported Versions` trae valores múltiples en una sola celda** (`1.1 ; 2.3 ; 3.0`): quien la
+cargue como enum simple pierde datos. **Es un campo multivalor separado por `;`, no una versión.**
+
+**Cero código de terceros ejecutado al medir todo esto — 29.ª pasada consecutiva, y es POLÍTICA, no suerte:
+el único canal usado para leer bytes fue `git clone --filter=blob:none --no-checkout` + `ls-tree` +
+`cat-file`, que lee sin ejecutar nada.**

@@ -3027,6 +3027,41 @@ que **el derivado más usado es estructuralmente incapaz de detectarlo**. Se con
 sobre el par `(id, ident)` y se entrega como **recuento separado de alta, baja, re-clave y reutilización**.
 **Se vende al responsable del maestro de datos y al arquitecto de plataforma, no al equipo de producto**, y es
 la continuación natural del encargo de frescura de la pasada 67.
+#### Pasada 69 — micromovilidad abierta y el agente que reserva: dónde está la oportunidad en Norteamérica
+
+**Lo medido en los bytes del emisor, no en prensa:** de los **1.289 sistemas** de micromovilidad del padrón
+[`MobilityData/gbfs:systems.csv`](https://github.com/MobilityData/gbfs), **Norteamérica aporta 205**
+(**US 179**, más Canadá y México). Es el **segundo bloque del mundo** y el primero en consumidores de código:
+los 5 clientes de estación realmente medidos del vertical son todos de operadores norteamericanos
+(Citi Bike NYC, Capital Bikeshare DC).
+
+| Señal de adopción | Cifra | Fuente y reserva |
+| --- | --- | --- |
+| Viajeros que ya usan IA generativa para planificar | **~25 %**, triplicado 2023→2025 | Deloitte, *2026 travel outlook* — consultora, no dato primario |
+| Plataformas de IA independientes entre quienes usan IA | **64 %** de adopción | encuesta de marzo de 2026 a viajeros de EE. UU. |
+| Boomers que usan IA para viajar | **27 %**, el doble que el año previo | misma encuesta |
+| Billetes aéreos que podrían reservar agentes en 2 años | **15–50 %** | pronóstico de ponencia en Phocuswright 2026 — **es una previsión, no una medición** |
+| Reserva hotelera agéntica de Google | **pruebas en vivo en EE. UU. desde agosto de 2026** | cobertura de evento |
+
+**Jugadores nombrados en el circuito 2026:** United Airlines, Hilton, Airbnb, Priceline, Spotnana, Booking
+Holdings, Expedia, Hopper, Google. Frontier añadiendo módulos de IA.
+
+**Regulación.** El elemento federal concreto es la **recomendación legislativa de la Casa Blanca de marzo de
+2026** para un marco nacional de IA, que movería las reglas hacia **un estándar federal único** — la dirección
+del viento es **desregulatoria** respecto de EMEA. ⚠️ **No hay regla de IA específica de viaje en EE. UU.**; el
+obstáculo citado como principal no es legal sino **calidad y fragmentación del dato**.
+
+🥇 **La oportunidad, concreta y defendible:** Norteamérica tiene **el dato abierto (205 sistemas), los
+consumidores de código (5 de 5) y la presión competitiva (Google en vivo), pero el ÚNICO agente de viaje
+abierto de la región que encontramos —[`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer),
+36★— NO TIENE LICENCIA y por tanto no es importable.** 🔴 **Hay demanda, hay dato y no hay pieza abierta
+local: el hueco se llena con andamiaje MIT global (`browser-use`, `crewAI`) sobre dato GBFS, no con un agente
+regional que no existe.**
+
+⚠️ **Lo que NO se midió aquí:** ninguna de las cifras de adopción es dato primario verificable por nosotros;
+se citan con su casa y su fecha, y **las de *nomadlawyer.org* siguen excluidas** por falta de fuente primaria
+localizable, como en pasadas anteriores.
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -6027,6 +6062,47 @@ hoteleros frenados por el dato, el entregable defendible no es *«un agente»*: 
 que el inventario que el agente consulta sigue existiendo** — con los cuatro sucesos contados por separado y
 las bajas en cuarentena. **Se vende al CTO y al equipo de cumplimiento**, y encaja con la obligación de
 transparencia de julio de 2026 sin necesidad de forzarla.
+#### Pasada 69 — EMEA es, por bytes, el dueño del dato abierto de micromovilidad
+
+**El hallazgo regional más fuerte de la pasada, y sale de un solo fichero.** De los **1.289 sistemas** del
+padrón del emisor, **EMEA aporta 1.054 — el 81,8 %**:
+
+| País | Sistemas | | País | Sistemas |
+| --- | --- | --- | --- | --- |
+| 🇫🇷 Francia | **280** | | 🇳🇱 Países Bajos | 52 |
+| 🇩🇪 Alemania | **191** | | 🇬🇧 Reino Unido | 52 |
+| 🇳🇴 Noruega | **88** | | 🇨🇭 Suiza | 47 |
+| 🇪🇸 España | **63** | | resto de EMEA | ~281 |
+
+🥇 **Francia sola (280) tiene más sistemas de micromovilidad publicados que toda Norteamérica (205), y casi
+veinte veces más que toda APAC (17).** Quien quiera construir sobre dato abierto de movilidad urbana
+**construye sobre dato europeo**, le guste o no.
+
+| Señal de adopción | Cifra | Fuente y reserva |
+| --- | --- | --- |
+| Viajeros EMEA que ya usaron IA para planificar o investigar | **más de la mitad** | Marriott Bonvoy 2026, **22.000+ adultos** — encuesta de marca |
+| Abiertos a usar IA para reservar alojamiento | **50 %** | misma encuesta |
+| Viajeros que usan IA para itinerarios | **42 %** | Simon-Kucher 2026, global |
+| Inversión en *startups* de IA de viaje en Europa | **158 M USD** en los 3 primeros trimestres de 2026, **>20 %** de todo el capital riesgo europeo revelado del año | prensa sectorial |
+
+**Barreras declaradas por hoteleros:** privacidad y seguridad del dato **46 %**, coste **42 %**, integración con
+sistemas heredados **40 %**.
+
+**Regulación — y aquí sí hay norma, a diferencia de las otras tres regiones.** El **Reglamento europeo de IA**
+se acerca a su aplicación plena, y la Comisión publicó **«Guidelines on Transparency Obligations for AI
+Systems» en julio de 2026**. Es el único bloque con obligación de transparencia exigible sobre un agente que
+hable con un viajero.
+
+🥇 **La oportunidad, y es doble.** **(1)** El dato está aquí y es **CC-BY 3.0**: usable comercialmente **a
+cambio de atribución correcta** — y la pasada 69 midió que **las tuberías automáticas atribuyen al dueño
+equivocado** (`R69-6`), con lo que *«su pipeline cumple con el dato y no con la licencia»* es una conversación
+de apertura real. **(2)** Los **hoteles independientes europeos corren el riesgo de ser invisibles en las
+respuestas de IA antes siquiera de competir por una reserva**: visibilidad en respuesta agéntica es producto,
+no marketing.
+
+**Casos nombrados:** Accor con IDeaS desplegando **G3 RMS** en su cartera global; **Finnair**, primera
+aerolínea del mundo en crear un *Native Order* con **Nevio**.
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -8793,6 +8869,45 @@ cambie o se degrade sin aviso**: el inventario no se rompe, **cambia de sujeto**
 equivalencia histórica `(id, ident, fecha)` con las degradaciones marcadas, montada sobre el histórico diario
 del emisor. **Se vende al operador regional y al integrador de GDS**, y es la contraparte APAC del encargo de
 identidad de North America.
+#### Pasada 69 — la inversión: APAC casi no tiene dato abierto, y tiene CASI TODOS los agentes
+
+**Los dos números que hay que poner juntos.** En el padrón del emisor, **APAC aporta sólo 17 sistemas de
+1.289** (**NZ 11 · JP 4 · MY 1 · AU 1**) — **el 1,3 %**. Pero en el tier de agentes de viaje de código abierto,
+**4 de los 5 que existen son de China**, y suman **2.899★, los cuatro bajo MIT**:
+
+| Agente / skill | Repo | ★ | Licencia |
+| --- | --- | --- | --- |
+| flyai skill (Fliggy / Alibaba) | [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | **1.315** | MIT |
+| JourniOne Planning Skills | [`JourniOne-ai/JourniOne-Planning-Skills`](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) | **1.213** | MIT |
+| GoTry | [`Danceiny/gotry`](https://github.com/Danceiny/gotry) | **317** | MIT |
+| Yuntu | [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | **54** | MIT |
+
+🥇 **`R69-8`: APAC exporta INTELIGENCIA y no publica DATO; EMEA publica DATO y no exporta inteligencia.** No es
+una opinión sobre culturas de ingeniería: son dos recuentos sobre las mismas fuentes, en el mismo día.
+
+| Señal de adopción | Cifra | Fuente y reserva |
+| --- | --- | --- |
+| Viajeros APAC que usan IA al planificar o durante el viaje | **64 %** | Booking.com |
+| Empresas de viaje APAC que ya usan IA | **79 %**, y **97 %** piensa hacerlo | Expedia, *Future of APAC Travel 2026* |
+| Volumen de pedidos asistidos por IA en Trip.com | **~+400 % interanual** | declaración de la propia compañía |
+
+**Regulación, por país — y ninguna es específica de viaje:**
+
+| País | Régimen | Elemento concreto |
+| --- | --- | --- |
+| 🇨🇳 China | **obligatorio**, el más estricto | reglas de IA generativa con registro; etiquetado de contenido **en vigor desde septiembre de 2025**; **346 servicios registrados ante la CAC** |
+| 🇸🇬 Singapur | **voluntario** | **AI Verify** (certificación voluntaria); **NAIS actualizada en mayo de 2026** |
+| 🇯🇵 Japón | **ley marco, aplicación laxa** | *AI Promotion Act*; **segundo Plan Básico de IA aprobado el 14 de julio de 2026** |
+
+⚠️ **El único expediente sancionador relevante del año NO es de IA:** el regulador chino halló que
+**Trip.com Group infringió la ley antimonopolio**, con multa reportada de **763 M USD**. Se cita por su efecto
+en el tablero competitivo, **no como precedente de IA**.
+
+🥇 **La oportunidad:** **importar la inteligencia y aportar el dato.** Los cuatro agentes son MIT, es decir
+legalmente importables a un encargo occidental; lo que les falta es exactamente lo que EMEA tiene publicado.
+🔴 **Reserva seria: están escritos en chino —`README`, comentarios y a menudo los prompts— y su dato de POI es
+doméstico. El coste real de adopción es de LOCALIZACIÓN, no de licencia, y conviene presupuestarlo como tal.**
+
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -11796,6 +11911,57 @@ regional **con `LICENSE` y `datapackage.json` junto al dato** —el defecto que 
 la clave sustituta expuesta, no borrada** —el defecto que arrastra el derivado más usado de OurAirports
 (`R68-2`)—. **Se construye con el `Patrón 77` invertido: no se vigila a un emisor ajeno, se es el emisor que
 no obliga a nadie a vigilarlo.** Se vende al **organismo de promoción turística** y al operador regional.
+#### Pasada 69 — el cero de LATAM era del CANAL, no del mundo (control intra-fuente)
+
+🥇 **El resultado metodológico más útil para cualquier encargo regional, y cuesta una consulta.** La pasada 68
+midió **`LATAM = 0`** en cuatro tokens de búsqueda de código de GitHub y dejó el cero anotado. Esta pasada leyó
+el padrón del propio emisor y encontró **16 sistemas de micromovilidad en América Latina**:
+
+| País | Sistemas |
+| --- | --- |
+| 🇧🇷 Brasil | **8** |
+| 🇲🇽 México | **3** |
+| 🇦🇷 Argentina | **3** |
+| 🇨🇴 Colombia | **1** |
+| 🇨🇱 Chile | **1** |
+
+🔴 **Mismo mundo, mismo día, dos canales: 0 y 16.** El cero medía **el canal** —búsqueda de código en inglés
+sobre un acrónimo colisionado— **no la región**. 🔧 **Por eso la obligación 9 es permanente: todo cero regional
+se publica con un control intra-fuente al lado, o no es un hallazgo, es un silencio.** Aquí el control vive
+**dentro de un solo fichero**, que es la forma más barata y menos discutible de tenerlo.
+
+| Señal de adopción | Cifra | Fuente y reserva |
+| --- | --- | --- |
+| Mercado de IA en turismo en LATAM | **~93,7 M USD (2024) → ~372,6 M USD (2029)**, CAGR **25,9 %** | MarketsandMarkets — **un solo proveedor de estudios, direccional** |
+| Familiaridad con la IA | **89 %**, la más alta del mundo | estudio **patrocinado por Booking.com** — **patrocinado, trátese como direccional** |
+
+**Sector público, que en esta región va por delante del privado:**
+
+- 🇵🇪 **Perú**: MINCETUR y PROMPERÚ integraron un **asistente de viaje conversacional en `Peru.travel` en abril
+  de 2026**, presentado como el primero oficial de Sudamérica integrado en una plataforma nacional de turismo.
+- 🇨🇱 **Chile**: app oficial de viaje con asistente de IA y geolocalización.
+- **Privado:** **Rappi** empujando viaje desde la superapp (fidelización, personalización); **Civitatis** en
+  tours.
+
+**Regulación — ninguna ley de IA en vigor en las tres mayores economías de la región:**
+
+| País | Estado al 2026-12-14 | Detalle |
+| --- | --- | --- |
+| 🇧🇷 Brasil | **proyecto, no ley** | **PL 2338/2023** aprobado por el Senado en diciembre de 2024; en la Cámara **sin dictamen de comisión**, con **37 proyectos apensados** (incluido el **PL 6.237/2025** del Ejecutivo) |
+| 🇨🇱 Chile | **sin ley de IA** | proyecto **16821-19** pendiente; **Ley 21.719** de protección de datos **entra en vigor el 1 de diciembre de 2026** |
+| 🇲🇽 México | **sin ley de IA dedicada** | iniciativa federal publicada para discusión en abril de 2025; fuentes **en conflicto** sobre las reformas de 2026 — **no se afirma ninguna de las dos** |
+
+⚠️ **Hueco declarado, no rellenado:** **no se localizó regulación de IA específica de viaje en LATAM**, igual
+que en APAC. **No se rellena con el Reglamento europeo, que no aplica en la región.** Lo que sí es accionable
+es la **Ley 21.719 chilena del 1 de diciembre de 2026**: es de datos personales, no de IA, pero **muerde a
+cualquier agente de viaje que perfile a un viajero chileno** y tiene fecha cierta.
+
+🥇 **La oportunidad:** la región combina **la familiaridad declarada más alta del mundo**, **sector público
+comprando primero** y **un vacío normativo con fecha de caducidad**. 🔴 **Y una advertencia honesta que sale de
+nuestros propios números: con 16 sistemas de dato abierto frente a 1.054 de EMEA, un piloto LATAM de
+micromovilidad no puede apoyarse en el padrón abierto — hay que negociar el dato con el operador, y eso es
+plazo y contrato, no integración.**
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -15072,3 +15238,88 @@ empresas** que **no se puede sumar**—. Se citan con su fuente y su fecha, nunc
    rellena con el Reglamento europeo, que no aplica en esas regiones.**
 5. **Las cifras de *nomadlawyer.org* siguen excluidas** por falta de fuente primaria localizable, como en
    pasadas anteriores.
+
+## Market size — addendum de la pasada 69 (micromovilidad compartida y dato abierto de estación)
+
+**La unidad de mercado de esta pasada no es una tarifa: es un SISTEMA PUBLICADO.** El padrón
+[`MobilityData/gbfs:systems.csv`](https://github.com/MobilityData/gbfs) (**187.528 B / `fb72de065db3`**, leído
+por bytes el 2026-12-14) enumera **1.289 operadores de micromovilidad en 48 países**, cada uno con su URL de
+auto-descubrimiento, sus versiones soportadas y su tipo de autenticación.
+
+| Región (vocabulario cerrado) | Sistemas | Cuota | Lo que significa para un encargo |
+| --- | --- | --- | --- |
+| **EMEA** | **1.054** | **81,8 %** | el dato abierto vive aquí; FR 280 · DE 191 · NO 88 · ES 63 |
+| **North America** | **205** | 15,9 % | el dato y **todos** los consumidores de código medidos |
+| **APAC** | **17** | 1,3 % | casi sin dato abierto, **y casi todos los agentes** |
+| **LATAM** (sin México) | **13** | 1,0 % | BR 8 · AR 3 · CO 1 · CL 1 (**16 con México**) |
+| **Total** | **1.289** | 100 % | 48 países |
+
+⚠️ **Lo que este recuento NO es.** Es un censo de **sistemas que PUBLICAN un feed abierto**, no de sistemas que
+existen. Una ciudad con bicicleta pública y sin GBFS **no aparece**, y eso es precisamente lo que mide la
+diferencia entre EMEA y LATAM: **no hay evidencia aquí de cuánta micromovilidad hay en Brasil, sólo de cuánta
+publica.** 🔧 **Dígase así en una reunión, o el número miente en nuestra contra.**
+
+**Cifras de mercado localizadas este ciclo, cada una con su reserva:**
+
+| Mercado | Cifra | Casa y fecha | Reserva |
+| --- | --- | --- | --- |
+| IA en turismo, LATAM | **~93,7 M USD (2024) → ~372,6 M USD (2029)**, CAGR 25,9 % | MarketsandMarkets | 🔴 **un solo proveedor, direccional** |
+| Capital riesgo en *startups* de IA de viaje, Europa | **158 M USD** en 3T 2026, **>20 %** del total europeo revelado | prensa sectorial | cifra de prensa, no registro |
+| Multa antimonopolio a Trip.com Group | **763 M USD** | regulador chino, vía prensa | **no es un caso de IA** |
+
+🔴 **Ninguna de estas tres es dato primario verificable por nosotros y las tres se publican con su casa.** Las
+cifras de *nomadlawyer.org* **siguen excluidas**, como en pasadas anteriores.
+
+## Regional-insert pointer — pasada 69
+
+Los cuatro bloques regionales de esta pasada viven **dentro del único `## Opportunities by region`**, uno por
+subsección `###`, insertados **al final de cada bloque de región** y verificados **caminando HACIA ARRIBA**
+hasta su encabezado:
+
+| Región | Encabezado del bloque | Verificación |
+| --- | --- | --- |
+| North America | `#### Pasada 69 — micromovilidad abierta y el agente que reserva…` | ✅ camino-arriba = `### North America` |
+| EMEA | `#### Pasada 69 — EMEA es, por bytes, el dueño del dato abierto…` | ✅ camino-arriba = `### EMEA` |
+| APAC | `#### Pasada 69 — la inversión: APAC casi no tiene dato abierto…` | ✅ camino-arriba = `### APAC` |
+| LATAM | `#### Pasada 69 — el cero de LATAM era del CANAL, no del mundo…` | ✅ camino-arriba = `### LATAM` |
+
+**Controles ejecutados al insertar** (`compose/` no publica este script; la aserción corrió en línea):
+`^## Opportunities by region$` **exactamente 1 vez** (🔴 **el substring suelto es otra cosa: anclar siempre a
+inicio de línea**), **4 de 4** bloques dentro del ancla, **0** fuera, y ningún bloque contiene `## ` ni `### `
+que pudiera partir la sección. **Ninguna sección sólo-LATAM: las cuatro regiones llevan bloque propio.**
+
+## Citability & gaps — addendum de la pasada 69
+
+**Lo primario (bytes leídos por nosotros, citables sin intermediario):**
+
+| Afirmación | Cómo se verifica | Prueba |
+| --- | --- | --- |
+| `station_id` **MUST be persistent** desde v2.0 | `gbfs.md` línea 214 | 130.028 B / `bf9af6a90c96` |
+| `vehicle_id` **MUST NOT be persistent** por privacidad | misma frase | ídem |
+| `stations[].name` es `Array<Localized String>` desde v3.0 | `gbfs.md` línea 808 | ídem |
+| 1.289 sistemas en 48 países, reparto regional | `systems.csv` | 187.528 B / `fb72de065db3` |
+| Licencia del emisor = **CC-BY 3.0 Unported** | `LICENSE` | 19.467 B / `e6bc9e9c4747` |
+| La tubería del consumidor atribuye a **`NABSA`** | `.github/workflows/update-systems-csv.yml` | línea `curl … raw.githubusercontent.com/NABSA/gbfs/master/systems.csv` |
+| El `rename` que disfraza la clave | `CaBi:create_main_dataset_by_population.py:102-104` | leído por `cat-file` |
+
+**Lo secundario (se cita con casa y fecha, nunca como medición nuestra):** todas las cifras de adopción
+—Deloitte, Marriott Bonvoy, Booking.com, Expedia, Simon-Kucher— y todos los pronósticos de Phocuswright.
+
+### Huecos declarados de la pasada 69 (un hueco informado es información; el silencio parece cobertura)
+
+1. 🔴 **`G69-1`: de las 6 plataformas verticales sólo 2 traen blob de licencia leído.** `QloApps` (OSL-3.0, la
+   insignia más inusual del vertical y nunca verificada por esta flota), `navitia`, `Dolibarr` y
+   `mobility-database-catalogs` van **con su insignia, y así se marcan**.
+2. 🔴 **No se localizó regulación de IA específica de viaje ni en APAC ni en LATAM.** Se declara el hueco; **no
+   se rellena con el Reglamento europeo, que no aplica en esas regiones.** Lo que sí hay son regímenes
+   generales (China obligatorio, Singapur voluntario, Japón ley marco) y un vacío latinoamericano con fecha de
+   caducidad (**Ley 21.719 de Chile, 1 de diciembre de 2026**).
+3. ⚠️ **De los 9 ficheros que publica el emisor sólo se midieron `systems.csv` y `gbfs.md` por contenido.**
+4. ⚠️ **Ningún `station_information.json` real se descargó de operador alguno** — el plano se midió sobre la
+   especificación y sobre el código de los consumidores, no sobre feeds en vivo. **Cero código de terceros
+   ejecutado, 29.ª pasada consecutiva.**
+5. ⚠️ **Los 9 consumidores son leídos por árbol, no un total de la población.** `citibike api` = 77 y
+   `gbfs python` = 134 tienen cabeza leída, no censo completo.
+6. 🔴 **Dos filas de `agents/top.md` quedaron sin estrellas** porque `search/repositories` devolvió
+   **HTTP 422** sobre `repo:All-Hands-AI/OpenHands` mientras `ls-remote` lo da vivo. **Marcadas, no
+   rellenadas.**
