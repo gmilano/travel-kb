@@ -3035,3 +3035,38 @@ de X-Plane»: **ninguno de los árboles pudo verificarse contra norma, porque lo
 sector están bloqueados desde este entorno** (`G63-1`: `www.icao.int`, `www.faa.gov`, `www.eurocontrol.int`,
 `aip.dfs.de`, los cuatro **403 `connect_rejected`**). Lo que sí se puede prometer, porque está medido, es
 **conformidad estructural contra un conjunto de controles explícito, versionado y con su dialecto declarado.**
+
+---
+
+## Pasada 64 — plataformas reales de hospitalidad y movilidad compartida, con la licencia delante (2026-12-14)
+
+**Todas verificadas vivas con `git ls-remote`.** 🔴 **Y una baja que importa: `minical/minical`, que un
+resultado de búsqueda web ofrecía como PMS de código abierto, está MUERTO** (`git ls-remote` no resuelve el
+repositorio). **Un 404 no es un hallazgo**, así que no tiene fila — se nombra aquí sólo para que la pasada 65
+no lo vuelva a buscar.
+
+| Plataforma | Repo | Licencia | ★ | Qué es | Personalizable con IA encima |
+|---|---|---|---|---|---|
+| **QloApps** | [Qloapps/QloApps](https://github.com/Qloapps/QloApps) | **OSL-3.0** | 14.631 | PMS + motor de reservas + canal de distribución | ⚠️ OSL-3.0 es **copyleft con cláusula de red**: un SaaS encima activa la obligación |
+| **Kamra PMS** | [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | **Apache-2.0** | 136 | PMS sin cuota por habitación, con capa de herramientas IA | ✅ **La base más limpia de la tabla.** 🔴 Rama por defecto `develop` |
+| **open-hotel-pms** | [peeraseepat-cell/open-hotel-pms](https://github.com/peeraseepat-cell/open-hotel-pms) | **MIT** | 7 | PMS «operations-first» | ✅ MIT, pero 7★: base de prototipo, no de producción |
+| **ZaK** | [efphe/ZaK](https://github.com/efphe/ZaK) | `NOASSERTION` | 12 | PMS para hoteles | 🔴 **Léase el blob antes de tocarlo** |
+| **trip-booking-saga** | [berndruecker/trip-booking-saga-java](https://github.com/berndruecker/trip-booking-saga-java) | **Apache-2.0** | 319 | Patrón Saga sobre la reserva de viaje clásica (vuelo+hotel+coche) | ✅ **Referencia de COMPENSACIÓN: lo que un agente necesita cuando la reserva falla a medias** |
+| **MDS** | [openmobilityfoundation/mobility-data-specification](https://github.com/openmobilityfoundation/mobility-data-specification) | `NOASSERTION` (badge) | 757 | Especificación municipal de movilidad compartida | ⚠️ Es el **deber**; la oferta se construye al lado, no encima |
+| **Mobility Database** | [MobilityData/mobility-feed-api](https://github.com/MobilityData/mobility-feed-api) | Apache-2.0 | 35 | Catálogo de feeds GTFS/GBFS con API | ✅ El índice por el que se entra al plano |
+| **Transitland Atlas** | [transitland/transitland-atlas](https://github.com/transitland/transitland-atlas) | **CC BY 4.0** | 201 | Directorio abierto de operadores y feeds (DMFR) | ✅ **Dato, no código**: atribuir |
+
+🥇 **La lectura de cartera, y es incómoda: en hospitalidad el líder absoluto por estrellas (QloApps, 14.631★)
+es el que PEOR licencia tiene para un encargo de cliente, y la base limpia (Kamra, Apache-2.0) tiene 136★.**
+Es el mismo patrón que la pasada 63 encontró en el plan de vuelo —*el mejor ingeniero del plano no te deja
+usar su código*— pero por una causa distinta: **allí era propiedad declarada; aquí es copyleft de red
+elegido a propósito por un vendedor que también vende la versión alojada.** ⇒ **Para Globant la pregunta no
+es «cuál es mejor» sino «cuál puedo alojar para un tercero»**, y esa pregunta **sólo la contesta el fichero
+de licencia**, nunca la tabla de estrellas.
+
+🥇 **Y el hueco de verticalización que deja este plano, dicho como encargo:** no falta un PMS ni falta un
+feed. **Falta la pieza entre los dos.** `berndruecker/trip-booking-saga-java` (Apache-2.0) es la única cosa
+medida esta pasada que modela **qué hacer cuando media reserva ya se confirmó y la otra media falla** — y es
+exactamente el fallo que un agente autónomo produce al reservar. **Una saga de compensación delante del PMS
+es más vendible que otro planificador de itinerarios**, porque hay diez de los segundos en `agents/top.md` y
+**uno** de los primeros en todo el plano.

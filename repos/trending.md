@@ -12,6 +12,67 @@ updated: 2026-12-14
 > ciclo tienen contenido distinto.
 
 
+## 2026-12-14 — pasada 64: Apache-2.0 es HASHEABLE A MEDIAS, y el campo por proyecto explica quién NO puede casar, nunca quién casa
+
+**Lo que se movió en la infraestructura de micromovilidad.** Todas las filas **leídas por bytes**: 17 árboles
+clonados con `--filter=blob:none --no-checkout`, `timeout` en todos, **17 de 17 terminaron**, y las licencias
+leídas con `git checkout HEAD -- LICENSE` + `sha256sum`. **Ningún código de terceros ejecutado: 26ª pasada,
+es política.** `git-lfs` **sí está instalado** (3.4.1) pero **el proxy niega el lote LFS** de un repositorio
+fuera del conjunto autorizado (`G64-1`), así que los 175 ficheros LFS se midieron **por sus rutas**, que
+nombran operador y versión, y **no por su contenido** — y se dice aquí porque es la diferencia entre un dato
+y una inferencia.
+
+| Repo | Licencia (leída por bytes) | Bytes | `sha256₁₂` | ★ | Qué es |
+|---|---|---|---|---|---|
+| [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | **CC BY 3.0** | 19.467 | `e6bc9e9c4747` | 933 | La especificación en prosa. Badge: `NOASSERTION` |
+| [MobilityData/gbfs-json-schema](https://github.com/MobilityData/gbfs-json-schema) | **Apache-2.0** | 11.358 | `cfc7749b96f6` | 33 | Esquema JSON de 9 versiones + `testFixtures` |
+| [MobilityData/gbfs-validator](https://github.com/MobilityData/gbfs-validator) | Apache-2.0 | 11.357 | `c71d239df917` | 24 | **El validador canónico. CERO fixtures de feed en el árbol** |
+| [MobilityData/gbfs-validator-java](https://github.com/MobilityData/gbfs-validator-java) | Apache-2.0 (`LICENSE.txt`) | 11.323 | `283ea6cc2997` | 4 | Alternativa Java. **94 ficheros de feed en 9 versiones** |
+| [sargunv/mobility-data-kt](https://github.com/sargunv/mobility-data-kt) | **Apache-2.0** | 11.358 | `cfc7749b96f6` | 12 | Kotlin multiplataforma; **175 feeds de 18 operadores en LFS** |
+| [transitland/transitland-atlas](https://github.com/transitland/transitland-atlas) | **CC BY 4.0** (`LICENSE.txt`) | 18.657 | `9ba9550ad484` | 201 | Directorio abierto de feeds y operadores (DMFR) |
+| [openmobilityfoundation/mobility-data-specification](https://github.com/openmobilityfoundation/mobility-data-specification) | `NOASSERTION` (badge) | — | — | 757 | **MDS**: el que SÍ imponen los municipios por permiso |
+| [motis-project/motis](https://github.com/motis-project/motis) | MIT | — | — | 654 | Enrutado multimodal; consume GBFS |
+| [cascadiacollections/citibike](https://github.com/cascadiacollections/citibike) | MIT | 1.079 | `0aa8dfdd6ea0` | 41 | Cliente Node de los feeds de Citi Bike NYC |
+| [hiskoh/GBFS-NOW](https://github.com/hiskoh/GBFS-NOW) | **GPL-3.0** | 35.149 | `3972dc9744f6` | 8 | Plugin QGIS que parsea GBFS |
+| [idoco/gbfs-viewer](https://github.com/idoco/gbfs-viewer) | MPL-2.0 | 16.725 | `1f256ecad192` | 7 | Visor de micromovilidad en el navegador |
+| [andmos/BikeshareClient](https://github.com/andmos/BikeshareClient) | MIT | 1.070 | `4ce4e8e9373b` | 7 | Cliente C# de GBFS |
+| [petoc/gbfs](https://github.com/petoc/gbfs) | MIT | 1.064 | `5ff629ee5a0b` | 3 | Cliente **y servidor** GBFS en Go |
+| [bicidata/bicidata](https://github.com/bicidata/bicidata) | MIT (`LICENSE.md`) | 1.081 | `3d40c88279be` | 3 | Marco de trabajo sobre GBFS |
+| [syncromatics/gbfs.net](https://github.com/syncromatics/gbfs.net) | MIT | 1.084 | `b91328211d8a` | 2 | Biblioteca .NET |
+
+🥇🥇 **`R64-3` — APACHE-2.0 ES HASHEABLE A MEDIAS, Y ESO REFINA `R63-4` CON UN MECANISMO VERIFICADO, NO
+SUPUESTO.** Cuatro cuerpos Apache-2.0, **cuatro longitudes**: 11.323 · 11.348 · 11.357 · 11.358 B. Fui a ver
+**por qué**, en vez de declararlo: **tres dejan el apéndice SIN RELLENAR** (`Copyright [yyyy] [name of
+copyright owner]`, líneas 189/189/190) y **uno lo RELLENA** (`mtransitapps`: *«Copyright 2026 MTransit Apps
+Inc.»*, línea 189, 11.348 B). ⇒ **Dejar el campo vacío es NECESARIO pero NO SUFICIENTE: tres cuerpos con el
+campo idénticamente vacío miden tres longitudes distintas.** 🥇 **La hashabilidad tiene DOS puertas, y la
+flota sólo había nombrado la primera: (1) la PLANTILLA no debe llevar campo relleno — eso es DERECHO, y es
+lo único que explica quién queda excluido por construcción; (2) la PROCEDENCIA de la copia — de qué
+byte-copia upstream se tomó —, y eso es FONTANERÍA, y es lo único que explica quién sí casa.** Aquí casan
+exactamente **2 de 4**: `sargunv/mobility-data-kt` y `MobilityData/gbfs-json-schema` son **byte-idénticos
+(11.358 B, `cfc7749b96f6`), verificado con `cmp`, y son owners SIN RELACIÓN.**
+
+🥇 **Y la jerarquía de la flota queda completa y con causa:** **GPL-3.0** (sin campo en el cuerpo, el titular
+va en cada cabecera de fuente) ⇒ **plenamente hasheable**, `3972dc9744f6` por **SÉPTIMA** vez. **Apache-2.0**
+(campo en un APÉNDICE que la mayoría deja en blanco) ⇒ **parcialmente hasheable**. **MIT** (titular y año
+DENTRO del cuerpo) ⇒ **nunca hasheable entre owners**, y las cinco MIT desnudas de esta tabla lo confirman:
+**1.064 · 1.070 · 1.079 · 1.081 · 1.084 B, cinco longitudes y cinco hashes distintos.**
+
+🔴 **Tres ficheros SIN salto de línea final** (`gbfs-validator-java/LICENSE.txt`, `petoc/gbfs/LICENSE`,
+`syncromatics/gbfs.net/LICENSE`) y **CRLF = 0 en los 13**, lo que deja en pie a `R62-5`: la longitud de una
+licencia mide también sus finales de línea, así que **se publica el par crudo Y normalizado a LF** —aquí
+coinciden en los 13, y por eso se puede afirmar que las diferencias son de CONTENIDO y no de transporte.
+
+🥇 **El hallazgo de arquitectura que ninguna fila dice sola: EL VALIDADOR CANÓNICO NO LLEVA CORPUS DE
+PRUEBA.** `MobilityData/gbfs-validator` (el que la comunidad declara canónico) tiene **6 ficheros `.json` y
+los 6 son `package.json`/`renovate.json`**: sus vectores se traen **de feeds vivos en tiempo de ejecución**.
+La «alternativa nativa Java» lleva **94 ficheros de feed en 9 versiones**. ⇒ **Confirma `R62-2` desde el
+lado contrario: lo que viaja entre integradores es el VECTOR DE PRUEBA, y aquí la implementación canónica
+viaja SIN UNO.** Para un encargo esto es operativo: **el corpus reutilizable está en el repositorio con 4★,
+no en el que tiene 24★.** 🔴 **Y `Kamra-PMS/kamra-pms` tiene rama por defecto `develop` — CUARTO
+no-`main`/`master` de la flota tras `odoo`=`20.0`, `bagisto`=`2.5` y `unopim`=`3.x`.**
+
+
 ## 2026-12-14 — pasada 63: la hashabilidad de una licencia deja de ser una propiedad y pasa a ser una MAGNITUD (17 contra 1), y un fichero `LICENSE` que es una dirección de correo
 
 **Lo que se movió en la infraestructura del plan de vuelo.** Todas las filas **leídas por bytes** sobre

@@ -8860,3 +8860,61 @@ manifiesto** — de los cuales **dos declaran `UNLICENSED`**, es decir **una pro
 fichero de build**. 🥇 **Un manifiesto puede llevar permiso NEGATIVO, y ningún badge lo enseña: «sin
 licencia» en la interfaz de GitHub y «UNLICENSED» en `package.json` parecen lo mismo y no lo son — el
 primero es silencio y el segundo es un «no» ya contestado.**
+
+---
+
+## Patrón 73 — Detector de versión delante del lector de feed, con DOS denominadores y el negativo que no se puede clasificar
+
+**Problema que resuelve, medido esta pasada y no supuesto.** Un feed GBFS declara su versión en una clave
+`version` de nivel superior, y en el corpus medido conviven **NUEVE versiones vivas** (`1.0 · 1.1 · 2.0 ·
+2.1 · 2.2 · 2.3 · 3.0 · 3.1 · 3.2-RC`). Entre la familia 2.x y la 3.x **cambian cosas que rompen un lector
+escrito contra una sola**: `last_updated` pasa de **entero POSIX** a **cadena RFC3339**; `data` deja de
+anidarse por idioma (`data.en.feeds`) y pasa a ser **plano** (`data.feeds`); `name` deja de ser una cadena y
+pasa a ser una **lista de `{language, text}`**; y `free_bike_status.json` **se renombra** a
+`vehicle_status.json` (**12 ficheros con el nombre viejo bajo rutas v2, 0 bajo rutas v3: el renombrado fue
+limpio**).
+
+### Receta concreta, con los repos nombrados
+
+1. **Índice de entrada:** [MobilityData/mobility-feed-api](https://github.com/MobilityData/mobility-feed-api)
+   (Apache-2.0) o [transitland/transitland-atlas](https://github.com/transitland/transitland-atlas)
+   (**CC BY 4.0 ⇒ atribuir**) para descubrir qué operadores publican y dónde.
+2. **Contrato de tipos:** [MobilityData/gbfs-json-schema](https://github.com/MobilityData/gbfs-json-schema)
+   (Apache-2.0, **concesión expresa de patente**), que trae los esquemas de las 9 versiones **y los bindings
+   generados** para Go, Java, Rust y TypeScript. **No se escriben los tipos a mano.**
+3. **Corpus de prueba:** [MobilityData/gbfs-validator-java](https://github.com/MobilityData/gbfs-validator-java)
+   (Apache-2.0), **94 ficheros de feed reales repartidos en las 9 versiones**. 🔴 **No el validador canónico
+   `MobilityData/gbfs-validator`: no lleva fixtures de feed en el árbol, trae sus vectores de feeds vivos en
+   tiempo de ejecución.**
+4. **Cliente/servidor:** [petoc/gbfs](https://github.com/petoc/gbfs) (MIT, 1.064 B) si hace falta **emitir**
+   además de leer; [andmos/BikeshareClient](https://github.com/andmos/BikeshareClient) (MIT) en .NET;
+   [cascadiacollections/citibike](https://github.com/cascadiacollections/citibike) (MIT) en Node.
+5. **El detector, que es la pieza propia y son veinte líneas.** Clasificar **sólo** por la clave `version`
+   del contenedor y despachar a un lector por familia. **Jamás inferir la versión de los campos cuyo formato
+   se va a leer**: si se deduce la versión de que `last_updated` sea entero, el primer feed que se equivoque
+   en `last_updated` se clasifica como otra versión y el error se vuelve invisible.
+
+### Las dos trampas que esta pasada pagó por descubrir, y que el patrón evita
+
+🔴 **Trampa 1 — el fichero que no se puede clasificar es el que más te interesa.** El único negativo del
+corpus (`feeds/invalid/gbfs.json`, etiquetado así por el propio repositorio) **es inválido precisamente
+porque NO TIENE clave `version`**. Un detector que excluye los feeds sin marca lo tira **sin juzgarlo**, y la
+métrica sale `0 fallos` con el único fallo conocido fuera del denominador. ⇒ **El patrón publica DOS
+denominadores: `clasificados` y `no clasificables`, y el segundo nunca se omite ni se suma al primero.** Un
+feed sin `version` **no es conforme ni disconforme: es ilegible, y en producción se encola aparte.**
+
+🔴 **Trampa 2 — un fichero ilegible no es un fichero ausente.** El corpus de operadores reales más grande del
+plano (`sargunv/mobility-data-kt`, **175 feeds de 18 operadores**) está en **Git LFS**: un clon con
+`--filter=blob:none` —o cualquier clon sin LFS— devuelve **punteros de 128 B**, no feeds. Parsean como «JSON
+inválido» y se cuentan como ausencia. ⇒ **El patrón distingue `no parsea` de `no está`, y ante `no parsea`
+mira los primeros bytes antes de contar nada.** Primeros bytes de un puntero LFS:
+`version https://git-lfs.github.com/spec/v1`.
+
+### Qué NO promete este patrón
+
+⚠️ **No promete que un emisor conforme en una versión conforme en la otra, porque esa pregunta no se pudo
+medir y el motivo es estructural:** de **18 operadores** con feeds capturados, **CERO emiten v2 y v3 a la
+vez** (`R64-1`). **La versión es una posición en una escalera, no un atributo paralelo.** Para un cliente eso
+se traduce en algo accionable y distinto de lo que parece: **no se compra «soporte multiversión» para el
+mismo proveedor; se compra una VENTANA DE MIGRACIÓN**, y la compuerta que de verdad hace falta es la que
+sostiene **los dos peldaños durante el salto**, no para siempre.

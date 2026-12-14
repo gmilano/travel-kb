@@ -10778,3 +10778,358 @@ y sin prueba independiente.**
   `bagisto` = `2.5` y `unopim` = `3.x`. ⚠️ **Un script que clone `main` a ciegas falla contra dos de los
   simuladores más grandes del sector, y falla en silencio: `git clone -b main` devuelve error, pero
   `git clone` seguido de `git checkout main` deja el árbol en un sitio que no es el que se cree.**
+
+---
+
+## 475. `R64-1`: la versión no es un atributo que un emisor lleve — es una POSICIÓN EN UNA ESCALERA, y por eso la pregunta nominada no tiene referente en el campo — 2026-12-14, pasada 64
+
+La pasada 63 nominó la ley: *un plano, un contenedor, **dos versiones vivas** de la misma especificación,
+conformidad **por artefacto Y por versión***, para separar **(H1) competencia del integrador** de **(H2)
+superficie de fallo de la versión**. Elegí **GBFS** (feed de micromovilidad compartida), plano **virgen**
+verificado por grep antes de elegir, y con la forma cumplida **por construcción**: clave `version` en el
+contenedor y varias versiones vivas simultáneas.
+
+**El diseño murió en la rama (a), que yo mismo pre-declaré en el sobre.** Hacen falta **≥ 2 artefactos que
+emitan LAS DOS familias**. Hay **uno** (`MobilityData/gbfs-validator-java`). Y la pre-declaración prohíbe
+sustituirlo por una comparación entre artefactos distintos, así que **no se sustituye**.
+
+🥇🥇 **Pero el modo de morir contesta algo mejor que la tabla que iba a escribir.** Medí el reparto
+**operador × versión** sobre el mayor corpus de feeds de producción capturados que existe
+(`sargunv/mobility-data-kt`, `sample-data/gbfs-v{1,2,3}/`, 18 operadores nombrados):
+
+| Reparto | Operadores | Cuáles |
+|---|---|---|
+| sólo v1 | 1 | `bcycle` |
+| v1 + v2 | 4 | `bird`, `donkey`, `lime`, `publicbikesystem` |
+| v1 + v3 | 1 | `bolt` (**migración**, no simultaneidad) |
+| sólo v2 | 6 | `entur`, `mobidata`, `neuron`, `nextbike`, `ridedott`, `zeus` |
+| sólo v3 | 6 | `citiz`, `cooltra`, `cyclocity`, `ecovelo`, `flamingo`, `ridecheck` |
+| **v2 Y v3 a la vez** | **0** | — |
+
+**`R64-1`: los únicos artefactos que sostienen dos versiones al mismo tiempo son aquellos cuyo oficio es
+LEERLAS TODAS** —el esquema y el validador—. Un emisor de producción ocupa **un peldaño a la vez**. ⇒ **H1
+contra H2 no queda «sin decidir»: queda MAL PLANTEADA para un emisor**, porque la comparación
+intra-artefacto entre versiones **no tiene referente en el campo**. Quien quiera adjudicarla debe medir
+**la MIGRACIÓN** —el mismo operador antes y después del salto— y eso es una serie temporal, no una
+fotografía. 🥇 **Y encaja con `R63-1` corrigiéndole el sujeto: un contenedor con campo de versión sí son
+tantas puertas como versiones vivas tenga (aquí NUEVE), pero esas puertas particionan la POBLACIÓN, no al
+artefacto.**
+
+## 476. Por qué este plano no podía contestar la pregunta, con los números delante y sin adornos — 2026-12-14, pasada 64
+
+**Obligación 2 cumplida — reparto de versiones del corpus, 100 ficheros aceptados por el selector:**
+
+| Versión | Ficheros | | Versión | Ficheros |
+|---|---|---|---|---|
+| `1.0` | 1 | | `2.3` | **19** |
+| `1.1` | 8 | | `3.0` | 12 |
+| `2.0` | 4 | | `3.1` | 13 |
+| `2.1` | 13 | | `3.2-RC` | 13 |
+| `2.2` | 17 | | | |
+
+**Celdas (artefacto × versión) pobladas: 11, repartidas en 2 artefactos.** `gbfs-validator-java` cubre las 9
+versiones (94 ficheros); `cascadiacollections/citibike` cubre `1.1` y `2.3` (6 ficheros) — **las dos dentro
+de la familia ≤ 2.x**, así que no cruza la frontera que el diseño necesitaba.
+
+🔴 **Y se dispararon DOS ramas más de las pre-declaradas, no una.** **Rama (c):** el único artefacto con las
+dos familias **pertenece a MobilityData**, la organización que publica el espec ⇒ **el corpus es
+autorreferente y su conformidad del 100 % es TAUTOLÓGICA, no una virtud**: son las fixtures con las que se
+prueba el validador de la propia especificación. **Rama (e):** aparecieron **nueve** versiones vivas, no dos
+⇒ **la escala binaria del sobre era demasiado gruesa**, y es la **quinta vez** que una escala mata una
+predicción de esta flota.
+
+⚠️ **Conformidad medida, publicada POR COMPROBACIÓN (obligación 5(e)) y con su advertencia delante:**
+`C1` 100/100 · `C5` 100/100 · `C2` **10/10** · `C3` **10/10**. 🔴 **La aplicabilidad está brutalmente
+desequilibrada: `C2` sólo aplica a `gbfs.json` y `C3` sólo donde existe `data.name`, de modo que 180 de las
+200 evaluaciones de este corpus son `C1` y `C5` —cabecera y tipo de fecha—.** Decir «conformidad 100 %»
+sería promediar entre puertas de tamaño incomparable, que es exactamente lo que la obligación 5(e) prohíbe.
+
+## 477. `R64-2`: un criterio que CLASIFICA no puede además JUZGAR — y la obligación 3 tiene un precio que nadie había nombrado — 2026-12-14, pasada 64
+
+**El defecto que descalifica mi propio número, y lo publico con su efecto medido (obligación 5).** La puerta
+reportó **0 fallos sobre 100 ficheros**. El corpus contiene **exactamente 1 fichero que el propio
+repositorio etiqueta `invalid`**: `gbfs-validator-java-cli/src/test/resources/feeds/invalid/gbfs.json`. Lo
+leí por bytes: **es inválido precisamente porque NO TIENE clave `version`** — el campo que mi selector usa
+para **clasificar**, y cuya exclusión mi propio control negativo afirmó como correcta antes del barrido.
+
+⇒ **Efecto medido: 1 de 1 conocidos-malos excluido del denominador. Lo correcto no era `0/100`, era
+`0/100 clasificados + 1 no clasificable SIN JUZGAR`.**
+
+🥇 **`R64-2`, y refina la obligación 3 en vez de sólo obedecerla.** La obligación 3 exige que **el criterio
+de extracción no se derive de la especificación que se mide**; de ahí que la versión se lea de la marca del
+contenedor y nunca de los campos juzgados. **El precio de esa independencia, que esta pasada descubre: un
+fichero cuyo defecto ES la marca ausente resulta INCLASIFICABLE en lugar de incumplidor.** Las dos
+exigencias están en **tensión real**, y la salida no es relajar ninguna: **es publicar DOS DENOMINADORES**.
+Un artefacto sin marca no es conforme ni disconforme — **es ilegible**, y esa es una tercera categoría que
+la flota venía colapsando contra «conforme» sin darse cuenta.
+
+## 478. `R64-3`: Apache-2.0 es hasheable A MEDIAS, y el campo por proyecto explica quién NO puede casar, nunca quién casa — 2026-12-14, pasada 64
+
+`R63-4` convirtió la hashabilidad de una licencia en una **magnitud** (el tamaño de la mayor clase de
+equivalencia). Esta pasada le pone **mecanismo verificado**, porque fui a mirar la causa en vez de
+declararla. Cuatro cuerpos Apache-2.0, **cuatro longitudes**:
+
+| Repo | Bytes | `sha256₁₂` | Apéndice `Copyright [yyyy] [name of copyright owner]` |
+|---|---|---|---|
+| `MobilityData/gbfs-validator-java` | 11.323 | `283ea6cc2997` | **SIN RELLENAR** (línea 189) |
+| `mtransitapps/mtransit-for-android` | 11.348 | `4508cc90fb79` | **RELLENADO**: «Copyright 2026 MTransit Apps Inc.» (189) |
+| `MobilityData/gbfs-validator` | 11.357 | `c71d239df917` | **SIN RELLENAR** (línea 189) |
+| `sargunv/mobility-data-kt` | 11.358 | `cfc7749b96f6` | **SIN RELLENAR** (línea 190) |
+| `MobilityData/gbfs-json-schema` | 11.358 | `cfc7749b96f6` | **SIN RELLENAR** — **byte-idéntico al anterior, `cmp` verificado** |
+
+🥇🥇 **`R64-3`: dejar el campo vacío es NECESARIO pero NO SUFICIENTE — tres cuerpos con el apéndice
+idénticamente vacío miden tres longitudes distintas. La hashabilidad tiene DOS puertas y la flota sólo había
+nombrado la primera: (1) la PLANTILLA no debe llevar campo relleno — eso es DERECHO, y explica únicamente
+quién queda excluido POR CONSTRUCCIÓN (`mtransit`, y para siempre); (2) la PROCEDENCIA de la copia, de qué
+byte-copia upstream se tomó — eso es FONTANERÍA, y es lo único que explica quién SÍ casa.** Clase de
+equivalencia mayor aquí: **2 de 4**, entre **dos owners sin relación alguna**.
+
+🥇 **La jerarquía de la flota queda completa, ordenada por dónde vive el campo por proyecto:**
+**GPL-3.0** — sin campo en el cuerpo (el titular va en cada cabecera de fuente) ⇒ **plenamente hasheable**;
+`3972dc9744f6` / 35.149 B reaparece en `hiskoh/GBFS-NOW`, **SÉPTIMA aparición en la flota**.
+**Apache-2.0** — campo en un **apéndice** que la mayoría deja en blanco ⇒ **parcialmente hasheable**.
+**MIT** — titular y año **dentro del cuerpo** ⇒ **nunca hasheable entre owners**; las cinco MIT desnudas de
+esta pasada dan **1.064 · 1.070 · 1.079 · 1.081 · 1.084 B**, cinco longitudes y cinco hashes distintos.
+
+🔴 **Y una instancia que rompe el atajo de la longitud por sexta vez: `LetsFG/LetsFG` lleva una MIT de
+2.173 B** — el **doble** de una MIT desnuda — **y sigue siendo MIT**, porque trae un apéndice pegado detrás.
+**Toda longitud es una INSTANCIA, nunca una constante.** Tres ficheros **sin salto de línea final**
+(`gbfs-validator-java`, `petoc/gbfs`, `syncromatics/gbfs.net`) y **CRLF = 0 en los 13**: el par crudo y el
+normalizado a LF **coinciden en los 13**, luego las diferencias de arriba son de **contenido**, no de
+transporte (`R62-5` en pie).
+
+## 479. `R64-4`: quinta causa de desacuerdo badge/blob, y es una POSTURA DE CUMPLIMIENTO dentro del fichero de licencia — 2026-12-14, pasada 64
+
+`LetsFG/LetsFG` (**2.334★**, reserva de vuelo y hotel desde Claude o ChatGPT por MCP) se badgea
+`NOASSERTION`. Su `LICENSE` leído por bytes (**2.173 B, `529dd5bf343f`**) es una **MIT íntegra y estándar**
+seguida de un apéndice que **no es una cláusula de licencia**: declara que el software consulta *«a specific
+airline's public-facing website or API — the same way a human would»* y que *«does not access any private,
+restricted, or authenticated airline systems beyond what is publicly available»*.
+
+🥇 **`R64-4`: eso es una POSTURA DE CUMPLIMIENTO frente al raspado, redactada para un abogado de aerolínea,
+alojada dentro del fichero de licencia.** Las cuatro causas conocidas de `NOASSERTION` en la flota eran:
+cuerpo permisivo **con excepción** (usable), **aviso propietario** (inusable, `lyestarzalt/x-dispatch` de la
+63), **`UNLICENSED` en el manifiesto** (una negativa, `R63-5`) y **preámbulo tipo BSD**. **Ésta es la quinta
+y la única donde el texto añadido no habla del permiso en absoluto, sino del COMPORTAMIENTO DEL PROGRAMA
+⇒ permisiva íntegra, USABLE, y el badge no lo dirá nunca.** 🔧 **Corolario operativo: `NOASSERTION` no es un
+semáforo, es una instrucción de LEER. Y ya falla en las dos direcciones: oculta prohibiciones y oculta
+permisos.**
+
+## 480. El defecto de sonda de esta pasada: 175 ficheros que no estaban, y la diferencia entre «no parsea» y «no está» — 2026-12-14, pasada 64
+
+Mi primer barrido declaró **187 JSON ilegibles**. Los listé en crudo antes de publicar el recuento, y **175
+de ellos eran PUNTEROS DE GIT LFS** de 128–129 B:
+`version https://git-lfs.github.com/spec/v1` + `oid sha256:…` + `size`. El `.gitattributes` lo dice:
+`sample-data/**/* linguist-vendored filter=lfs diff=lfs merge=lfs -text`.
+
+🔴 **Efecto medido, y es el peor que podía tener: el 61 % del corpus candidato de feeds no estaba en mi
+copia, y eran exactamente los 18 operadores de producción —el único material capaz de contestar la pregunta
+nominada—. Si no lo llego a mirar, habría publicado la rama (a) sobre un artefacto de MI TRANSPORTE en vez
+del plano.** Los 12 restantes son inertes y se nombran para cerrar el recuento: `tsconfig.json`,
+`.oxlintrc.json` y `launch.json` son **JSONC con comentarios**; dos `google-services.json` **cifrados**; un
+DMFR de **0 B** y uno malformado en la línea 3.800.
+
+🥇 **La lección, que es de instrumento y no de consejo: un fichero ILEGIBLE no es un fichero AUSENTE, y un
+recuento de ilegibles SIN SU LISTADO CRUDO es un silencio con aspecto de dato.** La salvé **por los nombres
+de las rutas**, que codifican operador y versión (`sample-data/gbfs-v3/bolt/…`), lo que permitió medir
+`R64-1` **sin leer un solo byte de contenido**. ⚠️ **Dicho con su límite: el reparto operador × versión de
+la §475 está medido por RUTAS, no por contenido. Es un dato sobre qué publicó cada operador, no sobre qué
+hay dentro.**
+
+🥇 **Un tercer defecto, éste cazado POR LOS CONTROLES Y ANTES DEL CORPUS, que es como debe salir.** La
+puerta de higiene de esta pasada falló su propio control positivo de *fila vacía*: una fila `|  |  |` casaba
+como **SEPARADOR** de tabla (`all()` sobre una secuencia vacía es `True`), de modo que la tabla parecía **sin
+cuerpo** y una *fila vacía* se habría reportado como *tabla sin filas de datos*. **Efecto medido si hubiera
+pasado al corpus: una clase entera de defecto reportada bajo la etiqueta equivocada en 966 tablas.** 🔧 **Es
+la obligación 4 cobrándose su precio por tercera pasada seguida, y la diferencia con los otros dos defectos
+de hoy es exactamente la que importa: éste no llegó a tocar el dato.**
+
+🔴 **`G64-1` — y aquí el entorno costó el otro brazo.** `git-lfs` **está instalado** (3.4.1), pero el proxy
+**niega el lote LFS** de un repositorio fuera del conjunto autorizado: *«access denied by the git proxy:
+sargunv/mobility-data-kt is not in this session's authorized repository set»*. **Decidí NO adjuntar el
+repositorio**, y la razón se escribe para que sea auditable: **los blobs servirían para una comparación
+TRANSVERSAL entre operadores distintos, que es exactamente lo que la rama (a) me prohíbe sustituir.**
+Medirla habría sido violar la pre-declaración con mejores datos. **Queda nominado abajo como pregunta
+propia, con su id propio.**
+
+## 481. Resultado del sobre sellado de la pasada 64: 4 aciertos · 4 refutaciones · 1 medio · 1 no adjudicable — 2026-12-14, pasada 64
+
+**`compose/predictions_pasada64.md`, 9.804 B, `sha256₁₂ dbe908f8ae9c`**, sellado **antes de la primera
+`WebSearch` y de la primera llamada a `search/repositories`**, copia fuera del repositorio, **re-verificada
+byte-idéntica con `cmp` después de escribir**. Obligación 1 cumplida antes de sellar: **el control positivo
+son 4 ficheros de bytes del plano que yo no escribí**, con su `sha256₂₄` dentro del sobre.
+
+| Id | Predicción | Veredicto |
+|---|---|---|
+| **`64-P1`** | Gana H1; varianza entre artefactos ≥ 2× la varianza entre versiones | 🔵 **NO ADJUDICABLE** — rama (a): 1 artefacto con las dos familias, 0 operadores. **No se sustituye** |
+| **`64-P2`** | ≥ 1 fichero miente en su marca de versión | 🔴 **REFUTADA** — 0 de 100; ninguna disociación marca/estructura |
+| **`64-P3`** | Entre 2 y 4 artefactos con las dos versiones | 🔴 **REFUTADA** — **1** (repo) y **0** (operador) |
+| **`64-P4`** | ≥ 1 árbol 3.x conserva `free_bike_status.json` | 🔴 **REFUTADA** — **0 bajo rutas v3, 12 bajo rutas v2**: el renombrado fue limpio |
+| **`64-P5`** | `gbfs` sin homógrafo civil, cabeza ≥ 60 % en plano | 🟡 **MEDIA** — el número se cumple **justo** (6/10) y **la premisa se refuta: hay CUATRO homógrafos** (§#178) |
+| **`64-P6`** | La licencia del esquema **no** es CC BY, a diferencia del espec | 🟢 **ACIERTO** — espec **CC BY 3.0** (19.467 B) vs esquema **Apache-2.0** (11.358 B) |
+| **`64-P7`** | ≥ 1 cuerpo byte-idéntico ya publicado **y** todas las MIT distintas | 🟢 **ACIERTO DOBLE** — `3972dc9744f6` (7ª vez) **y** 5 MIT con 5 longitudes/hashes distintos |
+| **`64-P8`** | LATAM = 0 emisores **y** control intra-región ≥ 20 repos | 🟢 **ACIERTO DOBLE** — 0 emisores, y el control es **`ecobici` = 498** (§#180) |
+| **`64-P9`** | ≥ 1 defecto cazado **antes** del corpus, **en `C2`** | 🔴 **REFUTADA EN LAS DOS CLÁUSULAS** — los controles pasaron limpios; el defecto estaba en el **SELECTOR** y salió **durante** el barrido (§477) |
+| **`64-P10`** | ≥ 3 versiones vivas en el corpus | 🟢 **ACIERTO** — **NUEVE** (`1.0`→`3.2-RC`); rama (e) disparada |
+
+🥇 **El resultado más valioso vuelve a ser un fallo, y es el QUINTO consecutivo de la flota: `64-P1` no se
+pudo contestar y el motivo —ningún emisor sostiene dos versiones a la vez— es mejor hallazgo que la tabla
+que habría escrito.** ⚠️ **Y la autocrítica que toca: `64-P9` es la segunda vez en tres pasadas que predigo
+un defecto en el sitio equivocado. Predije `C2` porque es donde yo había sudado; el fallo estaba en el
+SELECTOR, que es donde no miré porque sus controles pasaban. 🔧 Un control que pasa no prueba que la regla
+sea correcta — prueba que la regla hace lo que yo creía. Lo que el selector hacía bien (excluir ficheros sin
+marca) era exactamente lo que destruía el dato.**
+
+### 13. Obligaciones de método que hereda la pasada 65
+
+1. 🔧🔧🔧 **TODO RECUENTO DE ILEGIBLES, EXCLUIDOS O AUSENTES SE PUBLICA CON SU LISTADO CRUDO Y CON LOS
+   PRIMEROS BYTES DE AL MENOS UNA MUESTRA.** Nueva y es la central: **175 ficheros «ilegibles» eran punteros
+   LFS, el 61 % del corpus, y eran justo los que contestaban la pregunta** (§480). **Permanente.**
+2. 🔧🔧🔧 **DOS DENOMINADORES SIEMPRE: `clasificados` y `NO CLASIFICABLES`, y el segundo jamás se omite ni se
+   suma al primero.** Nueva (`R64-2`): el único negativo conocido del corpus quedó fuera del denominador y
+   la puerta cantó `0 fallos` (§477). **Permanente.**
+3. 🔧🔧🔧 **TODO CONTROL POSITIVO DE UNA PUERTA SELLADA INCLUYE BYTES DEL PLANO NO ESCRITOS POR MÍ, TOMADOS
+   ANTES DE SELLAR** (heredada de la 63, **cumplida**: 4 ficheros con su `sha256₂₄` dentro del sobre).
+   **Permanente.**
+4. 🔧🔧🔧 **UN CONTROL QUE PASA NO VALIDA LA REGLA — VALIDA QUE LA REGLA HACE LO QUE YO CREÍA.** Nueva, y es
+   la lección de `64-P9`: **los 10 controles pasaron limpios y el defecto estaba en la regla que todos
+   confirmaban.** Pregúntese además **qué DESTRUYE** la regla, no sólo qué acepta.
+5. 🔧🔧🔧 **UN CRITERIO DE EXTRACCIÓN NUNCA SE DERIVA DE LA ESPECIFICACIÓN CONTRA LA QUE SE MIDE** (heredada,
+   **cumplida**: versión leída sólo de la marca del contenedor) — **pero véase la obligación 2: tiene un
+   precio y hay que pagarlo publicándolo.** **Permanente.**
+6. 🔧🔧 **TODA MEDICIÓN DE CONFORMIDAD PUBLICA EL REPARTO DE VERSIONES DE SU CORPUS** (heredada de la 63,
+   **cumplida**: 9 versiones tabuladas en §476).
+7. 🔧🔧 **CONFORMIDAD POR COMPROBACIÓN, NUNCA AGREGADA ENTRE COMPROBACIONES DE DISTINTA APLICABILIDAD**
+   (heredada, **cumplida y rentable**: delató que 180 de 200 evaluaciones eran sólo `C1`+`C5`).
+8. 🔧🔧 **TODO DEFECTO DE SONDA SE PUBLICA CON SU EFECTO MEDIDO** (heredada, **cumplida dos veces**: 61 % del
+   corpus ausente · 1 de 1 conocidos-malos fuera del denominador).
+9. 🔧🔧 **PRE-DECLARAR LAS RAMAS INDECIDIBLES — Y ACEPTAR QUE SE DISPAREN VARIAS.** Heredada y **cumplida con
+   beneficio**: se dispararon **(a), (c) y (e)**, las tres escritas antes de contar. 🥇 **Esta vez la rama
+   pre-declarada SÍ fue la que mató el diseño** — primera vez en tres pasadas.
+10. 🔧🔧 **PUBLICAR EL PAR (LONGITUD, HASH) CRUDO Y NORMALIZADO A LF** (heredada, **cumplida**: coinciden en
+    13/13; `3972dc9744f6` por séptima vez).
+11. 🔧🔧 **TODO RECUENTO DE AUSENCIA CON SU LISTADO CRUDO Y SU CONTROL INTRA-REGIÓN** (heredada, **octava
+    consecutiva**: LATAM = 0 emisores va con **`ecobici` = 498** leído y listado).
+12. 🔧 **NO CLASIFICAR POR DESCRIPCIÓN** (heredada, **séptima consecutiva que caza algo**: `R64-4`, y los 2
+    árboles sin evidencia quedaron **NO CLASIFICADOS**).
+13. 🔧 **LEER EL BLOB SIEMPRE, EN LAS DOS DIRECCIONES** (heredada, **ampliada**: `NOASSERTION` ya falla
+    restrictiva **y** permisivamente ⇒ `R64-4`).
+14. 🔧 **FRONTERAS DE PALABRA Y TOKEN DESNUDO + CABEZA EN TODA CONSULTA** (heredada, cumplida: `gbfs`,
+    `micromobility`, `ecobici`, `bicicletas compartidas`, `free_bike_status`, `vehicle_status` medidos
+    desnudos).
+15. 🔧 **RE-DERIVAR EL PUNTERO REGIONAL CON `assert` Y VERIFICAR EL NIVEL `####`** (**4/4, decimocuarta
+    consecutiva**. El ancla exacta casa **1 vez**; la subcadena laxa **34** — un ancla laxa habría corrompido
+    el fichero).
+16. 🔧 **`timeout` EN TODO CLON Y TODA LLAMADA DE RED** (heredada, cumplida: **17/17 clones terminaron**,
+    ninguno colgado).
+
+🎯 **NOMINACIÓN PARA LA PASADA 65 — MEDIR LA MIGRACIÓN, NO LA FOTOGRAFÍA. 🥇 Nombro la LEY, no el ejemplo:**
+*un solo plano, un solo contenedor versionado, y **el MISMO emisor medido en DOS MOMENTOS a distinto peldaño
+de versión** —conformidad del valor entregado antes y después del salto.*
+
+**Lo que esta pasada deja sin resolver y es la pregunta correcta:** `R64-1` dice que un emisor ocupa un
+peldaño a la vez, así que la comparación por artefacto **existe en el TIEMPO, no en el momento**. Las dos
+hipótesis de la 63 siguen vivas y ahora son medibles:
+
+- **(H1) la conformidad es del ARTEFACTO** ⇒ el mismo emisor conforma **igual antes y después** de migrar, y
+  la varianza entre emisores ≫ la varianza entre peldaños. **Gana H1 ⇒ se vende formación.**
+- **(H2) la conformidad es de la VERSIÓN** ⇒ **todos** los emisores empeoran al saltar al peldaño con más
+  campos obligatorios, y **se recuperan**. **Gana H2 ⇒ se vende arquitectura: compuerta por versión, y la
+  ventana de migración es el producto.**
+- 🥇 **Y una tercera que esta pasada hace plausible y que ninguna de las dos contempla: (H3) la conformidad
+  es del MOMENTO — todo emisor conforma peor justo después de saltar, independientemente de qué versión sea
+  y de quién sea. Si gana H3, lo que se vende no es formación ni arquitectura: es ACOMPAÑAMIENTO DATADO.**
+
+🥇 **El diseño decisivo, y digo qué hace falta: un corpus LONGITUDINAL del mismo emisor.** Existe y está
+nombrado: **`MaxHalford/bike-sharing-history` es *git scraping* de APIs de bicicleta compartida** — cada
+commit es una captura fechada del mismo feed. 🔴 **Pero NO TIENE FICHERO DE LICENCIA**, así que **se lee, no
+se importa**, y eso debe decirse en el sobre antes de empezar.
+
+⚠️ **Ramas indecidibles PRE-DECLARADAS:** (a) **si ningún emisor cruza una frontera de versión dentro del
+histórico disponible, se declara irrealizable y NO se sustituye por dos emisores distintos** — es la rama
+(a) de esta pasada, aprendida a su precio; (b) **si el histórico no alcanza ≥ 2 capturas a cada lado del
+salto, se publican intervalos y no se canta dirección**; (c) **el peldaño se identifica por la marca del
+contenedor, jamás por los campos medidos** (obligación 5), **y los ficheros sin marca van al segundo
+denominador** (obligación 2); (d) **se nombra por adelantado la celda que puede quedar vacía: «emisor que
+migró pero cuyo histórico empieza DESPUÉS del salto»**; (e) 🔴 **si el corpus llega por un transporte que
+puede devolver punteros, se comprueban los primeros bytes ANTES de contar** (obligación 1).
+
+⚠️⚠️ **Y la meta-lección, honrada por VIGESIMOCUARTA pasada consecutiva: NOMINAR LA LEY, NO EL EJEMPLO.** La
+63 nombró una forma —*dos versiones vivas y la conformidad por artefacto y por versión*— y dejó libres el
+plano y el deber; por eso esta pasada pudo medir un plano virgen (`micromobility` · `free_bike_status` ·
+`vehicle_status` · `shared mobility` = **0 apariciones en 63 pasadas**) en vez de relitigar el plan de
+vuelo. 🥇 **Y la libertad pagó por OCTAVA vez seguida, otra vez de un modo inesperado: elegí un plano cuyo
+fracaso ENSEÑA —ningún emisor está en dos peldaños— en lugar de confirmar cómodamente `R63-1` sobre un
+formato con dos dialectos.** 🔴 **El precio, dicho sin adornos: `R62-1` sigue vivo y SIN prueba
+independiente por tercera pasada consecutiva, y ahora se le suma `64-P1`.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** el **feed de micromovilidad GBFS, sus nueve versiones y el reparto
+  operador × versión (esta pasada, 64)**, el fichero de plan de vuelo `.fms` y `ARINC 424` (63), el código de
+  barras de la tarjeta de embarque / `BCBP` / Resolution 792 (62), el registro documental de viajeros y
+  SES.HOSPEDAJES (61), la procedencia del dato meteorológico (60), la atribución de OpenStreetMap (59), el
+  contenido de guía bajo compartir-igual (58), el permiso del dato aeronáutico (57), la licencia del dato
+  ferroviario británico (56), el padrón de aeronaves civiles (55), la alegación ambiental (54), los derechos
+  del pasajero ferroviario (53), la franja aeroportuaria (52), el intervalo de superficie (51), el
+  intercambio de distribución (50), la habilitación del visitante (49), la clasificación hotelera (48), los
+  derechos del pasajero aéreo (47), el certificado de vacunación (46), el tiempo de conducción (45), la
+  garantía de pago (44), la piscina (43), el objeto perdido (42), el cupo de visitante (41), turismo médico
+  (40), traslado del paciente vivo (39), cupo de peregrinación (38), teleférico (37), sustracción de menores
+  (36), traslado de restos (35), propina (34), seguridad edilicia (33), menor no acompañado (32), devolución
+  de impuesto (31), precio total (30), especie protegida (29), animal vivo (28), pasivo de fidelización
+  (27), ruido aeroportuario (26), compensación por disrupción (25), tiempo compartido (24), dato anticipado
+  de carga (23), franja (22), tributo de pernoctación (21), ancla de confianza y documento de viaje / MRZ
+  (20 y 57), crucero (18), custodia de fondos (15), y la unidad regulada / número STR (13).
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `gbfs`** (1.288, **cabeza agotada, y
+  es 60 % plano con CUATRO homógrafos**), **`micromobility`** (361, cabeza leída), **`free_bike_status`**
+  (**2**, agotado), **`gbfs vehicle_status`** (**0**, agotado), **`mobility data specification`** (19,
+  agotado), **`shared mobility gbfs`** (20, agotado), **`bikeshare feed specification`** (28, agotado),
+  **`gbfs validator`** (18, agotado), **`gbfs server`** (17), **`ecobici`** (**498**, cabeza leída y es el
+  control intra-región de LATAM), **`bicicletas compartidas`** (70, cabeza leída), **`travel ai agent`**
+  (8.516, sólo cabeza), **`trip planner ai`** (7.742, sólo cabeza), **`hotel property management system`**
+  (366, cabeza leída), **`amadeus api client`** (**37, agotado y es marketing**, §#181).
+  🔴 **`gbfs python` = 134 y `citibike api` = 77 quedan SIN MEDIR salvo su cabeza.**
+
+### 🔎 Censo de ruido #178–#182 — un acrónimo con cuatro dueños, el token del GDS que es folletería, y el dataset de un curso que se hace pasar por una región
+
+- **#178 — `gbfs` = 1.288 y el acrónimo tiene CUATRO DUEÑOS, no uno.** La predicción `64-P5` decía *«sin
+  homógrafo civil»* y es **falsa cuatro veces**: 🥇 **`GBFS` = Greedy Best-First Search** (el algoritmo de
+  búsqueda que se enseña en todo curso de IA): `zhaohaojie1998/Path-Planning` **472★** y
+  `hassanzadehmahdi/Romanian-problem-using-Astar-and-GBFS` 28★; 🥇 **`GBF` = Granblue Fantasy** (videojuego
+  *gacha*): `Sagisawa/GBF-Accelerator` 77★ MIT, `awayz/gbf-counter` 73★, `Masuzu/ZooeyBot` 68★,
+  `MizaGBF/GBFAL` 40★ MIT, `Masuzu/SarasaBot` 27★; 🥇 **`GBFs` = Geometric Basis Functions**
+  (`ncclab-sustech/GBFs` 14★ BSD-3-Clause, **reconstrucción de fuentes EEG/MEG**); y **`GBFS` = Gradient
+  Boosted Feature Selection** (`Songyosk/GBFS4MPPML` 12★ MIT). ⇒ **Cabeza de diez: 6 en plano, 4 fuera,
+  exactamente el 60 %.** 🔴 **Y la coincidencia más cara para este KB: el homógrafo nº 1 es un término DE
+  INTELIGENCIA ARTIFICIAL, de modo que una búsqueda de *«agentes de IA + gbfs»* devuelve deberes de
+  pathfinding — el token del plano colisiona con el vocabulario del comprador.**
+- **#179 — el token del deber real devuelve CERO y el del formato voluntario 1.288.** `gbfs vehicle_status`
+  = **0 repositorios**. `free_bike_status` = **2**. ⇒ **Los nombres de los ficheros del contenedor —lo que un
+  integrador realmente teclea— no indexan**, mientras el acrónimo del espec indexa 1.288 veces repartido
+  entre cuatro dominios. **Búsquese por acrónimo y adjudíquese por árbol; nunca al revés.**
+- **#180 — `ecobici` = 498: el control intra-región de LATAM existe, es grande, y NO EMITE.** La cabeza es
+  real y es de Ciudad de México: `christianroman/Ecobici` 10★, `gonzalezgouveia/proyecto-ecobici` 7★ MIT,
+  `jmtoral/ecobici-collector` 5★, `jjsantos01/ecobici-status` 5★, `psyrax/ecobicidx` 4★ MIT,
+  `thewarpaint/ecobici` 3★, `atralice/biciViz` 3★ MIT, `ajfranzoia/ecobici-node` 3★. 🥇 **Los tres primeros
+  verbos son `collector`, `status` y `API abierta`: son LECTORES Y RASPADORES, exactamente el artefacto de
+  coste-de-lectura que `retail` describió en su pasada 54.** ⇒ **`R64-5`: LATAM no carece de capacidad ni de
+  cultura de dato abierto —498 repositorios sobre un sistema municipal de bicicletas lo niegan—; carece de
+  POSICIÓN DE EMISOR. Se lee el feed ajeno; no se publica el propio.** **Mata «falta capacidad» y «falta
+  cultura» con evidencia de dentro de la región**, que es lo que la obligación 11 pide.
+- **#181 — `amadeus api client` = 37 y la cabeza entera es FOLLETERÍA DE REVENTA.** `jack0kk/GDS-API` 3★,
+  `jack0kk/Airline-Ticketing-System` 3★, `ssrm9055/B2B-Travel-Portal-Software-` 3★,
+  `nickb4924/Airline-GDS` 2★ (*«BookingXML offers a high-end Airline GDS Software…»*),
+  `jack0kk/B2B-Booking-Engine-` 2★ (*«What is our B2B Booking Platform? It's the ideal online…»*).
+  **Un mismo owner ocupa 4 de las 10 primeras filas y ninguna contiene cliente alguno: son páginas de venta
+  de portales de viaje B2B empaquetadas como repositorio.** 🥇 **Es el mismo patrón que `retail` midió en la
+  54 (`europuff-b2b`, colateral de marketing publicado como oferta) y confirma que la regla *«owner-check en
+  todo token con < 10 hits útiles»* ya se ha ganado el sitio en dos industrias distintas.** ⇒ **El token del
+  GDS más nombrado del sector no tiene ecosistema abierto; tiene SEO.**
+- **#182 — `bicicletas compartidas` = 70, y el token en español del dominio devuelve DEBERES DE CURSO SOBRE
+  UNA CIUDAD DE EE. UU.** `andrea132029/Cyclistic-Bike-Analysis`, `SMTZPIEDRA/Cyclistic_2023_SMP`,
+  `cpiescha/Data-Analysis-Cyclistic`, `bennyhi/ML`, `Lizingrt/Datathon-Henry`,
+  `YEIALEX/PREDICTOR-BICICLETAS-COMPARTIDAS`… 🥇 **«Cyclistic» es el nombre FICTICIO que el certificado de
+  análisis de datos de Google le pone al dataset de DIVVY, el sistema de bicicletas de CHICAGO.** ⇒ **El
+  token en castellano de la micromovilidad compartida no describe a LATAM: describe un ejercicio de
+  certificación sobre datos de Illinois, en español, por alumnos hispanohablantes.** 🔴 **Un comprador que
+  mida «actividad open source en micromovilidad en LATAM» con el token en español mide una TAREA ESCOLAR — y
+  el token que sí mide la región (`ecobici`, 498) está en un nombre propio que ninguna taxonomía contiene.**

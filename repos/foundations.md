@@ -5243,3 +5243,64 @@ a 18.092 B (×3) y una CC a 7.048 B (×2). **MIT: 60 copias, 33 longitudes cruda
 CERO clases idénticas entre dueños distintos.** ⇒ **La hashabilidad de una licencia no es binaria: es el
 TAMAÑO DE LA MAYOR CLASE DE EQUIVALENCIA, y vale 17 para GPL-3.0 y 1 para MIT, porque el texto canónico de
 MIT lleva dentro el nombre del titular y el de GPL-3.0 no.** Ver `intel/trends.md` → §471.
+
+---
+
+## Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)
+
+**Quince filas reales, todas con URL verificada viva por `git ls-remote` y licencia leída del fichero donde
+fue posible.** El plano se eligió **virgen**: antes de empezar, `micromobility`, `shared mobility`,
+`free_bike_status`, `station_information` y `vehicle_status` daban **0 apariciones en 63 pasadas**, y las 7
+de `gbfs` eran **una sola fila de licencia** del repositorio del espec.
+
+### El eje del plano: espec en prosa, esquema de máquina y validadores
+
+| Repo | Licencia (bytes) | ★ | Papel medido |
+|---|---|---|---|
+| [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | **CC BY 3.0**, 19.467 B `e6bc9e9c4747` | 933 | La especificación. **Obra creativa, no código: atribuir y derivar, SIN concesión de patente** |
+| [MobilityData/gbfs-json-schema](https://github.com/MobilityData/gbfs-json-schema) | **Apache-2.0**, 11.358 B `cfc7749b96f6` | 33 | **9 versiones de esquema** + `testFixtures` + bindings Go/Java/Rust/TS |
+| [MobilityData/gbfs-validator](https://github.com/MobilityData/gbfs-validator) | Apache-2.0, 11.357 B `c71d239df917` | 24 | El validador canónico. 🔴 **Sin corpus de prueba en el árbol** |
+| [MobilityData/gbfs-validator-java](https://github.com/MobilityData/gbfs-validator-java) | Apache-2.0, 11.323 B `283ea6cc2997` | 4 | ✅ **94 ficheros de feed en 9 versiones: el corpus reutilizable del plano** |
+| [MobilityData/mobility-feed-api](https://github.com/MobilityData/mobility-feed-api) | Apache-2.0 | 35 | Mobility Database: catálogo de feeds GTFS y GBFS |
+
+### Clientes, servidores y lectores (lo que un estudio compone encima)
+
+| Repo | Licencia (bytes) | ★ | Lenguaje / papel |
+|---|---|---|---|
+| [motis-project/motis](https://github.com/motis-project/motis) | MIT | 654 | C++. Enrutado multimodal que **consume** GBFS |
+| [cascadiacollections/citibike](https://github.com/cascadiacollections/citibike) | MIT, 1.079 B `0aa8dfdd6ea0` | 41 | Node. Citi Bike NYC; fixtures canónicas 1.1 y 2.3 |
+| [sargunv/mobility-data-kt](https://github.com/sargunv/mobility-data-kt) | Apache-2.0, 11.358 B `cfc7749b96f6` | 12 | Kotlin multiplataforma. **175 feeds de 18 operadores (en LFS)** |
+| [hiskoh/GBFS-NOW](https://github.com/hiskoh/GBFS-NOW) | **GPL-3.0**, 35.149 B `3972dc9744f6` | 8 | Plugin QGIS. 🔴 **Copyleft fuerte: herramienta, no dependencia** |
+| [idoco/gbfs-viewer](https://github.com/idoco/gbfs-viewer) | MPL-2.0, 16.725 B `1f256ecad192` | 7 | Visor web. Copyleft **por fichero**, no por obra |
+| [andmos/BikeshareClient](https://github.com/andmos/BikeshareClient) | MIT, 1.070 B `4ce4e8e9373b` | 7 | C#/.NET |
+| [petoc/gbfs](https://github.com/petoc/gbfs) | MIT, 1.064 B `5ff629ee5a0b` | 3 | Go. ✅ **Cliente Y SERVIDOR: el único que también EMITE** |
+| [bicidata/bicidata](https://github.com/bicidata/bicidata) | MIT, 1.081 B `3d40c88279be` | 3 | Python. Marco de trabajo sobre GBFS |
+| [syncromatics/gbfs.net](https://github.com/syncromatics/gbfs.net) | MIT, 1.084 B `b91328211d8a` | 2 | .NET |
+| [transitland/transitland-atlas](https://github.com/transitland/transitland-atlas) | **CC BY 4.0**, 18.657 B `9ba9550ad484` | 201 | Directorio DMFR de feeds y operadores. **Licencia de DATO, no de código** |
+
+🥇 **El reparto de licencias de este plano tiene una lógica y conviene decirla antes de que un arquitecto la
+descubra tarde: la ESPECIFICACIÓN es CC BY (obra creativa), el ESQUEMA y los VALIDADORES son Apache-2.0
+(código con concesión de patente), el DIRECTORIO es CC BY 4.0 (dato) y los CLIENTES son MIT.** Cuatro capas,
+cuatro familias, y **la única que Globant puede vendorizar sin pensar son las MIT**; la Apache-2.0 **aporta
+además concesión expresa de patente**, que es la razón por la que el esquema pesa más que una MIT y vale más
+que una MIT. 🔴 **CC BY 3.0 sobre el espec NO concede patente**, y eso importa si alguien pretende
+implementar y patentar un derivado del formato.
+
+🔴 **`ubahnverleih/WoBike` (1.022★, el repositorio MÁS ESTRELLADO del plano) NO TIENE LICENCIA** y su
+contenido es **documentación ingeniería-inversa de APIs privadas de operadores** — no es GBFS, es lo que
+existía ANTES de GBFS. **Léase como mapa histórico; no se importe, y no se construya producto sobre un
+endpoint no publicado.** Y **`MaxHalford/bike-sharing-history` (40★), que es *git scraping* de APIs de
+bicicleta compartida —el corpus longitudinal más interesante del plano—, TAMPOCO tiene licencia:** por
+segunda pasada consecutiva, **el corpus de prueba más valioso del plano no tiene fichero de licencia.**
+
+🥇 **`openmobilityfoundation/mobility-data-specification` (MDS, 757★) es la pieza que un comprador confunde
+con GBFS y NO es lo mismo, y la diferencia es el OBLIGADO.** **GBFS lo publica una ONG y lo consume
+cualquiera: es OFERTA voluntaria.** **MDS lo exige el MUNICIPIO como condición del permiso de patinete: es
+un DEBER, y el permiso se otorga contra su cumplimiento.** 🔴 **Dicho con el límite exacto de mi evidencia:
+los materiales de LADOT que lo establecen —*«providers … provide data via APIs in accordance with the
+Mobility Data Specification»* y la integración MDS **previa al otorgamiento** del permiso anual— son de
+**2019–2021 y están leídos de FRAGMENTOS DE BÚSQUEDA, no del documento.** `ladot.lacity.gov` **NO RESUELVE**
+desde este entorno (`G64-1`). **No afirmo aquí ninguna sanción concreta ni el texto vigente en 2026**, y el
+sobre de esta pasada lo pre-declaró así. Mismo sector, mismas bicicletas, misma ciudad —
+**y el único con regulador es el que casi nadie nombra en una conversación de producto.** Ver
+`intel/market.md` → `## Opportunities by region`.

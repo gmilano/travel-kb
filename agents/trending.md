@@ -13,6 +13,85 @@ updated: 2026-12-14
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
 
+## 2026-12-14 — pasada 64 (plano del FEED DE MICROMOVILIDAD, GBFS): ningún emisor real está en dos versiones a la vez, y por eso la pregunta nominada no tiene referente en el campo
+
+**Lo nuevo de la semana.** La nominación de la 63 pedía *un plano, un contenedor y **dos versiones vivas de
+la misma especificación**, midiendo la conformidad **por artefacto Y por versión***, para decidir entre
+**(H1) la conformidad es del artefacto** (⇒ se vende formación) y **(H2) la conformidad es de la versión**
+(⇒ se vende arquitectura). Elegí **GBFS**, el feed de bicicleta y patinete compartidos, porque cumple la
+forma **por construcción**: el contenedor lleva una clave `version` de nivel superior y hay **varias
+versiones vivas a la vez**. 🔴 **Y el diseño murió en la rama (a), que yo mismo había pre-declarado: hacen
+falta ≥ 2 artefactos que emitan LAS DOS familias, y hay UNO.**
+
+🥇🥇 **Pero el modo de morir es el hallazgo, y es mejor que la tabla que iba a escribir.** Medí el
+reparto operador × versión sobre **el mayor corpus de feeds de producción capturados que existe en GitHub**
+(`sargunv/mobility-data-kt`, `sample-data/gbfs-v{1,2,3}/`, **18 operadores nombrados**: `bird`, `bolt`,
+`donkey`, `lime`, `nextbike`, `ridedott`, `entur`, `neuron`, `zeus`, `mobidata`, `publicbikesystem`,
+`bcycle`, `citiz`, `cooltra`, `cyclocity`, `ecovelo`, `flamingo`, `ridecheck`). **Operadores que emiten v2
+Y v3 a la vez: CERO de 18.** El reparto es una **partición**: v1 solo (1) · v1+v2 (4) · v1+v3 (1,
+`bolt`, y es una **migración**, no simultaneidad) · v2 solo (6) · v3 solo (6).
+
+🥇 **`R64-1`: la versión no es un atributo que un emisor LLEVE — es una POSICIÓN EN UNA ESCALERA que ocupa
+de un peldaño a la vez.** Los únicos artefactos que sostienen dos versiones al mismo tiempo son aquellos
+**cuyo oficio es LEERLAS TODAS**: el validador y el esquema. ⇒ **H1 contra H2 no queda sin decidir: queda
+MAL PLANTEADA para un emisor de producción**, porque la comparación intra-artefacto entre versiones que el
+diseño exige **no tiene referente en el campo**. Quien quiera decidirlo debe medir **la MIGRACIÓN** (el
+mismo operador antes y después de cambiar de peldaño), no una fotografía.
+
+🥇 **Y encaja con `R63-1` sin contradecirla, corrigiéndole el sujeto:** un contenedor con campo de versión
+sí **son tantas puertas como versiones vivas tenga** —aquí **NUEVE**: `1.0 · 1.1 · 2.0 · 2.1 · 2.2 · 2.3 ·
+3.0 · 3.1 · 3.2-RC`— pero esas puertas **particionan la POBLACIÓN, no al artefacto.** La escala binaria
+«dos versiones» que escribí en el sobre era **demasiado gruesa**: se disparó la rama (e), **quinta vez que
+una escala mata una predicción de esta flota**.
+
+🔴 **El defecto de sonda de esta pasada, con su efecto medido, y lo cacé por los nombres de los ficheros.**
+Mi primer barrido declaró **187 JSON ilegibles**, y **175 de ellos eran PUNTEROS DE GIT LFS** de 128–129 B
+(`version https://git-lfs.github.com/spec/v1` + `oid` + `size`) — es decir, **el 61 % del corpus candidato
+no estaba en el repositorio** y mi clon `--filter=blob:none` devolvió el puntero en lugar del feed. **Si lo
+hubiera publicado, habría reportado la rama (a) sobre un artefacto de MI TRANSPORTE y no del plano.** El
+`.gitattributes` lo dice: `sample-data/**/* linguist-vendored filter=lfs`. 🔧 **La lección: un fichero
+ilegible no es un fichero ausente, y un recuento de ilegibles SIN SU LISTADO CRUDO es una silencio con
+aspecto de dato.** (Los 12 restantes son inertes: `tsconfig.json`/`.oxlintrc.json`/`launch.json` son JSONC
+con comentarios, dos `google-services.json` cifrados, un DMFR vacío de 0 B y uno malformado.)
+
+🔴 **Segundo defecto, y este descalifica mi propio número.** La puerta reportó **0 fallos sobre 100
+ficheros**, y el corpus contiene **exactamente 1 fichero que el propio repositorio etiqueta `invalid`**
+(`gbfs-validator-java-cli/src/test/resources/feeds/invalid/gbfs.json`). **Es inválido precisamente porque NO
+TIENE clave `version`** — el campo que mi selector usa para CLASIFICAR. ⇒ **el único negativo conocido del
+plano nunca entró en el denominador: 0/100 debió decirse 0/100 con 1 conocido-malo SIN JUZGAR.**
+🥇 **`R64-2`, y refina la obligación 3 en vez de sólo obedecerla: un criterio que CLASIFICA no puede además
+JUZGAR. La obligación 3 exige que la marca de versión sea independiente de los campos medidos; el precio de
+esa independencia es que un fichero cuyo defecto ES la marca ausente resulta INCLASIFICABLE en lugar de
+incumplidor.** Hay una tensión real entre las dos y se resuelve con **dos denominadores publicados**, no con
+uno.
+
+**Agentes y skills de viaje medidos esta pasada** (filas reales, licencia leída del badge y, en los casos
+marcados, **del blob**; todas las URL verificadas vivas con `git ls-remote` DESPUÉS de escribir):
+
+| Agente / skill | Repo | Licencia | ★ | Qué es, medido |
+|---|---|---|---|---|
+| LetsFG | [LetsFG/LetsFG](https://github.com/LetsFG/LetsFG) | **MIT leído del blob** (2.173 B, `529dd5bf343f`); badge dice `NOASSERTION` | 2.334 | Reserva de vuelo/hotel desde Claude o ChatGPT vía MCP |
+| TREK | [liketrek/TREK](https://github.com/liketrek/TREK) | AGPL-3.0 | 16.323 | Planificador de viaje completo; **AGPL ⇒ servicio alojado obliga a devolver cambios** |
+| travel-hacking-toolkit | [borski/travel-hacking-toolkit](https://github.com/borski/travel-hacking-toolkit) | MIT | 1.113 | Búsqueda con efectivo, puntos y millas |
+| ai-travel-agent | [nirbar1985/ai-travel-agent](https://github.com/nirbar1985/ai-travel-agent) | MIT | 813 | Agente de viaje sobre LangGraph |
+| mcp-server-airbnb | [openbnb-org/mcp-server-airbnb](https://github.com/openbnb-org/mcp-server-airbnb) | MIT | 576 | Servidor MCP de búsqueda de alojamiento |
+| azure-ai-travel-agents | [Azure-Samples/azure-ai-travel-agents](https://github.com/Azure-Samples/azure-ai-travel-agents) | MIT | 485 | Muestra empresarial multiagente desplegada en ACA |
+| wanderlog-mcp | [shaikhspeare/wanderlog-mcp](https://github.com/shaikhspeare/wanderlog-mcp) | MIT | 202 | MCP que construye y edita itinerarios |
+| china-travel-kit | [tczyliu/china-travel-kit](https://github.com/tczyliu/china-travel-kit) | MIT | 180 | **APAC**: datos de viaje a China con fuente citada, CLI + HTTP |
+| trip-planner-skill | [skywain/trip-planner-skill](https://github.com/skywain/trip-planner-skill) | MIT | 52 | Skill de planificación para Claude Code · Codex · Gemini |
+| travel-planner-co | [kevinhc2110/travel-planner-co](https://github.com/kevinhc2110/travel-planner-co) | MIT | 2 | **LATAM**: planificador para Colombia a partir de artículos raspados |
+
+🥇 **QUINTA causa de desacuerdo badge/blob en la flota, y es NUEVA.** `LetsFG` se badgea `NOASSERTION` y su
+`LICENSE` es **una MIT íntegra y estándar MÁS un apéndice de ALCANCE DE USO** («…searching a specific
+airline's public-facing website or API — the same way a human would… does not access any private,
+restricted, or authenticated airline systems»). **No es una cláusula de licencia: es una POSTURA DE
+CUMPLIMIENTO frente al raspado**, pegada dentro del fichero de licencia. Las cuatro causas conocidas eran:
+permisiva con excepción (usable), aviso propietario (inusable), `UNLICENSED` en el manifiesto (una negativa)
+y preámbulo tipo BSD. **Ésta es permisiva íntegra + declaración defensiva ⇒ USABLE, y el badge no lo dirá
+nunca.** 🔴 **Y rompe el atajo de la longitud: 2.173 B es el DOBLE de una MIT desnuda (1.064–1.084 B) y
+sigue siendo MIT.** Por sexta vez: **toda longitud es una INSTANCIA, no una constante.**
+
+
 ## 2026-12-14 — pasada 63 (plano del FICHERO DE PLAN DE VUELO, `.fms` de X-Plane): la puerta constante no existe, y el mejor ingeniero del plano no te deja usar su código
 
 **Lo nuevo de la semana.** La nominación de la 62 pedía *un plano, una puerta, y dos poblaciones separadas

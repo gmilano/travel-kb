@@ -5217,3 +5217,47 @@ fichero**) ⇒ **consúmase el paquete, no se copie el árbol.**
 te deja usar su código** y **el corpus de prueba más valioso no tiene fichero de licencia**. El componente
 que un estudio escribe aquí no es el parser: es **el detector de dialecto delante del parser**, porque
 `3 version` y `1100 Version` no comparten ni el número de campos. Ver `compose/patterns.md` → `Patrón 72`.
+
+---
+
+## Pasada 64 — agentes y skills de viaje, y el plano GBFS no tiene agente (2026-12-14)
+
+**Diez filas reales, cero filas de ejemplo.** Licencia del badge salvo donde dice «blob», en cuyo caso se leyó
+por bytes. **URL verificadas vivas con `git ls-remote --symref` DESPUÉS de escribir la tabla** (43/43 vivas en
+el primer lote, 12/13 en el segundo, **3 controles inventados muertos**). ★ al 2026-12-14.
+
+| Agente / skill | Repo | Licencia | ★ | Qué hace, medido | Para Globant |
+|---|---|---|---|---|---|
+| TREK | [liketrek/TREK](https://github.com/liketrek/TREK) | **AGPL-3.0** | 16.323 | Planificador completo con datos en tiempo real | 🔴 **Alojarlo como servicio obliga a devolver los cambios. Lectura, no base** |
+| LetsFG | [LetsFG/LetsFG](https://github.com/LetsFG/LetsFG) | **MIT (blob, 2.173 B `529dd5bf343f`)**; badge `NOASSERTION` | 2.334 | Reserva vuelo/hotel desde Claude o ChatGPT por MCP | ✅ Usable; **el badge miente por defecto y hay que leer el fichero** |
+| travel-hacking-toolkit | [borski/travel-hacking-toolkit](https://github.com/borski/travel-hacking-toolkit) | MIT | 1.113 | Búsqueda con efectivo, puntos y millas | ✅ Base de tarifa y fidelización |
+| ai-travel-agent | [nirbar1985/ai-travel-agent](https://github.com/nirbar1985/ai-travel-agent) | MIT | 813 | Agente de viaje sobre LangGraph | ✅ Esqueleto de orquestación |
+| mcp-server-airbnb | [openbnb-org/mcp-server-airbnb](https://github.com/openbnb-org/mcp-server-airbnb) | MIT | 576 | MCP de búsqueda de alojamiento, corre local | ✅ Herramienta, no producto |
+| mcp-google-map | [cablate/mcp-google-map](https://github.com/cablate/mcp-google-map) | MIT | 512 | 18 herramientas de Google Maps + 3 skills | ✅ Capa geo del itinerario |
+| azure-ai-travel-agents | [Azure-Samples/azure-ai-travel-agents](https://github.com/Azure-Samples/azure-ai-travel-agents) | MIT | 485 | Muestra multiagente empresarial sobre ACA | ✅ Referencia de arquitectura |
+| wanderlog-mcp | [shaikhspeare/wanderlog-mcp](https://github.com/shaikhspeare/wanderlog-mcp) | MIT | 202 | Construye y edita itinerarios vía MCP | ✅ Itinerario como dato |
+| china-travel-kit | [tczyliu/china-travel-kit](https://github.com/tczyliu/china-travel-kit) | MIT | 180 | **APAC**: datos de viaje a China **con fuente citada** | ✅ El único con procedencia explícita |
+| travel-planner-co | [kevinhc2110/travel-planner-co](https://github.com/kevinhc2110/travel-planner-co) | MIT | 2 | **LATAM**: planificador para Colombia desde artículos raspados | ⚠️ 2★; vale como señal regional, no como base |
+
+🥇🥇 **EL HALLAZGO QUE ORDENA ESTA TABLA Y QUE NINGUNA FILA DICE SOLA: EL PLANO MEDIDO ESTA PASADA NO TIENE
+AGENTE.** Sobre **1.288 repositorios de `gbfs`** y **361 de `micromobility`**, los artefactos son clientes,
+servidores, visores, validadores y plugins de QGIS — **cero agentes, cero skills, cero servidores MCP**. Y
+al revés: los diez agentes de arriba **no leen un solo feed de micromovilidad**; viven en vuelo, hotel y
+mapa. ⇒ **El dato abierto, en vivo, geolocalizado y versionado del transporte urbano compartido está
+exactamente donde un agente lo necesita, y no hay ninguno conectado.** Es un hueco de integración, no de
+datos, y es el más barato de esta tabla: **un servidor MCP sobre `petoc/gbfs` (MIT, cliente Y servidor) con
+el detector de versión del `Patrón 73` delante.**
+
+🔴 **Lo que NO se debe importar, y por qué, con el nombre delante.** **`liketrek/TREK` es AGPL-3.0**: 16.323★
+y el planificador más completo del plano, pero **un SaaS de cliente construido encima obliga a publicar las
+modificaciones** — se lee, no se aloja. **`anxkhn/AuraTrips` (GPL-3.0, 25★)** y **`LeeFly-cn/TripStar-Java`
+(GPL-2.0, 68★)** arrastran el mismo problema en su familia. **`Kyle-liu888/langgraph-trip-planner` (107★),
+`sunnysavita10/AI_Trip_Planner` (75★) y `ashumishra2104/AI_Travel_agent_Streamlit` (451★) NO TIENEN
+LICENCIA**: sin permiso no hay uso, por muchas estrellas que tengan — y **451★ sin licencia es la trampa más
+cara de esta tabla.**
+
+⚠️ **Y una advertencia de medición que esta tabla se debe a sí misma:** `travel ai agent` devuelve **8.516**
+repositorios y `trip planner ai` **7.742**, pero la cabeza de ambos está llena de proyectos de curso y de
+`Continuum-AI-Corp/OrcaReplay` (1.311★, Apache-2.0), que es **«time travel for AI agents»: grabación y
+reproducción de agentes, NO viajes.** El token `travel` casa con el viaje en el tiempo. **Se adjudicó fila
+por fila leyendo descripción y árbol; 0 filas adjudicadas por la cifra de estrellas.**
