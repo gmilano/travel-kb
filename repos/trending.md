@@ -11,6 +11,63 @@ updated: 2026-12-14
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-14 — pasada 58: once longitudes MIT, un Apache-2.0 byte-idéntico entre una OTA china y un PMS, y una IDENTIDAD FALSA que sólo el PAR de hashes impide publicar
+
+**Lo que se movió en infraestructura del contenido de guía bajo compartir-igual.** Todas las filas
+**leídas por bytes** con `git clone --filter=blob:none --no-checkout` + `ls-tree` + `cat-file`: **ningún
+código de terceros ejecutado, 27.ª pasada consecutiva, es política.** Se publica **el par de hashes**
+(blob íntegro / cuerpo sin salto final), obligación 5.
+
+🥇🥇🥇 **EL HALLAZGO DE LA PASADA, Y ES UNA IDENTIDAD FALSA CAZADA EN EL ACTO.**
+`kwh44/dbvoyage` trae un GPL-3.0 de **35.150 B** cuyo **cuerpo sin salto final** es
+**`3972dc9744f6`**. Ese valor es, *exactamente*, el **blob íntegro** de
+`k3b/AndroidGeo2ArticlesMap` y de `seanpm2001/AI2001_…WikiVoyage`, que miden **35.149 B**.
+⇒ **Si se hubiera comparado el cuerpo de uno contra el blob de los otros —que es justo lo que pasa cuando
+un fichero se lee por una tubería `$(...)` y el otro no— la conclusión habría sido «los tres son
+IDÉNTICOS». Miden 35.149 y 35.150 B: NO lo son.**
+🥇 **La obligación del par de hashes no detecta sólo el estado del último byte: es lo único que separa a
+esta flota de PUBLICAR UNA IDENTIDAD INVENTADA entre dos ficheros de longitudes distintas.** La 56 la
+dejó escrita, la 57 la validó sobre un fichero sin salto final, y **la 58 la ve impedir un error de
+publicación.**
+🥇 **Y de paso explica la proliferación de longitudes de GPL-3.0 de la flota: 35.149 y 35.150 son EL MISMO
+TEXTO con un salto final de diferencia.** Parte del «quinto, sexto, séptimo valor distinto» que llevamos
+cinco pasadas celebrando **es espaciado final, no texto**. 🔧 **Toda longitud sigue siendo una instancia,
+y ahora además hay que decir si el par coincide consigo mismo antes de llamar «nuevo valor» a un ±1.**
+
+### Lo demás que dieron los bytes
+
+- 🥇 **Apache-2.0 es HASHABLE, y es la cuarta plantilla que lo confirma.** `Trip-com-Group/trip-deals-plugin`
+  y `Kamra-PMS/kamra-pms` —**una OTA china y un PMS hotelero, sin relación alguna**— comparten blob
+  **`cfc7749b96f6` / 11.358 B**, y **uno lo llama `LICENSE` y el otro `license.txt`**. ⇒ **El LOCUS varía;
+  los BYTES no.** Confirma §426: la plantilla sin campo por proyecto en el cuerpo es hashable
+  (GPL-3.0, GPL-2.0, MPL-2.0, Apache-2.0); **MIT no, porque lleva titular y año dentro.**
+- 🥇 **`bcye/structured-wikivoyage-exports` y `bcye/mapvoyage`: MPL-2.0 byte-idéntico** (`3f3d9e0024b1`,
+  16.726 B), mismo propietario. Y **`rene78/Wikivoyage-Districtifier` y `rene78/Wikidata-Extractor`: MIT
+  byte-idéntico** (`9b7069872cf3`, 1.063 B) — **mismo titular Y mismo año**, que es exactamente la ley
+  corregida de la 57 (*MIT coincide cuando coinciden titular y año*), ahora con instancia nueva.
+- 🥇 **ONCE longitudes MIT distintas en una sola pasada** — 1.063 · 1.064 · 1.065 · 1.067 · 1.068 · 1.069 ·
+  1.070 · 1.074 · 1.075 · 1.140 · 2.173 B — **contra ocho de la 57 y diez de `retail` 54.** Incluye otra vez
+  el par **misma longitud / hash distinto a 1.074 B** (`0541790f3cbe` ≠ `5290511aeae1`), tercera instancia
+  de la flota, y el **MIT de Microsoft a 1.140 B**.
+- 🔴 **Y la primera vez que la LONGITUD habría dado un NOMBRE DE LICENCIA EQUIVOCADO.**
+  `baturin/wikivoyage-listings` trae **1.291 B**; la 57 registró **BSD-2 a 1.292 B**. **No es BSD-2:** es
+  un aviso **a medida** —*«***** Licenses for wikivoyage-listings *****»*— que licencia **por separado el
+  programa (GPL) y los datos (CC BY-SA)**. ⇒ **Cuarta demostración de que la longitud es una instancia, y
+  la PRIMERA en que confiar en ella no habría dado un número mal sino una LICENCIA MAL.**
+- **Resto del inventario por bytes:** GPL-3.0 **35.068 · 35.121 · 35.127 · 35.129 · 35.141 · 35.149 ·
+  35.150**; GPL-2.0 **18.025 · 18.047**; Apache-2.0 **10.142 · 10.760 · 11.357 · 11.358**; MPL-2.0
+  **16.726**; **CC0-1.0 6.555**; **CC BY-SA 4.0 20.132**; **CC BY-NC 4.0 19.345**; OSL-3.0 **10.365**.
+
+### Cimientos del plano, y el *tier* mayor que NO pertenece a este deber
+
+🥇 **`58-P8` acierta con el estatuto nombrado por adelantado.** El *tier* grande del plano es la familia
+**Kiwix** —`kiwix-desktop` **1.613★**, `kiwix-android` **1.601★**, `kiwix-tools` **1.031★**, `kiwix-apple`
+**842★**, `kiwix-js` **509★**, todos **GPL-3.0**— más `pirate/wikipedia-mirror` **557★ MIT**. **Son
+5.556★ de distribución SIN CONEXIÓN, que es OTRO deber: empaquetar y servir un ZIM, no publicar una guía
+de viaje.** 🔧 **Se nombra el estatuto de cada brazo antes de citar ningún cociente, que es la corrección
+que `retail` 54 impuso al ratio adversarial — y aquí impide vender «ecosistema de guía de viaje» lo que es
+un lector de archivos comprimidos.**
+
 ## 2026-12-14 — pasada 57: ocho longitudes MIT, un blob GPL-3.0 compartido ENTRE INDUSTRIAS, un `LICENSE` que no existe y un manifiesto que sí, y un repo con DOS licencias
 
 **Lo que se movió esta semana en infraestructura del dato aeronáutico restringido.** Todas las filas

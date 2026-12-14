@@ -2846,3 +2846,45 @@ entregable transversal de AI Studios no es otro planificador ni otro PMS: es la 
 —qué fuente respondió, bajo qué permiso, con qué caducidad y para qué territorio— y `china-travel-kit`
 es el único repositorio de todo el plano que la insinúa.** Es, además, lo que el Reglamento de IA de la
 UE obliga a poder decir cuando el cliente habla con una máquina.
+
+## Añadido 2026-12-14 (pasada 58) — plataformas verticales reales, con licencia por bytes y DOS correcciones a lo que dicen los buscadores
+
+**Plataformas que se pueden personalizar con IA encima, verificadas una por una.** La obligación 12 de la
+pasada 57 —*desconfiar del resumen de búsqueda cuando afirma una licencia o una ausencia*— **se cobró dos
+veces en esta pasada.**
+
+| Plataforma | Repo | Estrellas | Licencia **por bytes** | Qué es y qué permite |
+|---|---|---|---|---|
+| **QloApps** | `github.com/Qloapps/QloApps` | **14.629★** | **OSL-3.0** (`LICENSE.md` 10.365 B **y** `composer.json`) | PMS + motor de reservas + web de hotel. **El gigante del plano, y es COPYLEFT: no se entrega cerrado a un cliente sin análisis** |
+| **HAIP** | `github.com/TelivityAI/haip` | 66★ | **Apache-2.0** (10.760 B + manifiesto) | PMS hotelero *API-first*, pensado para que un agente opere la propiedad. **Permisiva: éste sí se empotra** |
+| **Kamra PMS** | `github.com/Kamra-PMS/kamra-pms` | 137★ | **Apache-2.0** (`license.txt` 11.358 B) | PMS de hotel y alquiler corto **con capa de herramientas MCP** para que un agente corra la operación |
+| **KEA Hotel ERP** | `github.com/MartDevelopers-Inc/KEA-Hotel-ERP` | — | **MIT** (1.075 B) | Facturación, reservas, estado de habitación. ERP pequeño y permisivo |
+| **Open Hotel PMS** | `github.com/peeraseepat-cell/open-hotel-pms` | 7★ | **MIT** (1.065 B) | PMS *operations-first* para hoteles independientes |
+| **Travely** | `github.com/titancamp/travely` | 13★ | **GPL-3.0** | Software web para **agencias de viaje** (no hotel): el único del lado agencia con licencia declarada |
+
+### 🔴 Las dos correcciones, y las dos venían de resúmenes de búsqueda
+
+1. 🥇 **`minical/minical` ESTÁ MUERTO.** El buscador lo devolvió como *«Open-source PMS»* con enlace a
+   GitHub; **`git ls-remote` da 404.** ⇒ **Un resumen de búsqueda apuntó a un repositorio inexistente**, y
+   habría entrado en la tabla como fila con URL rota. **La obligación de verificar cada URL antes de
+   escribirla no es burocracia: es lo único que separó esta tabla de un 404 publicado.**
+2. 🥇 **«HAIP, Apache 2.0» era cierto en la licencia y FALSO en el dueño.** El resumen no da propietario;
+   el candidato obvio (`tomasgonzalez/haip`) **también da 404**. El repositorio real es
+   **`TelivityAI/haip`**, y su Apache-2.0 **se confirmó por bytes y por manifiesto**. ⇒ 🔧 **Un nombre de
+   proyecto no es una dirección. Censar el nombre, no adivinar el espacio de nombres.**
+3. **Y la de la 57 se mantiene:** `QloApps` **sigue siendo OSL-3.0**, no MIT ni Apache, y es el repo con
+   **14.629★** que cualquiera elegiría por estrellas. 🥇 **Los tres locus COINCIDEN aquí** (badge, fichero
+   y `composer.json` dicen `OSL-3.0`), lo cual es la nota tranquilizadora de la pasada: **cuando el
+   proyecto es serio, los tres locus concuerdan; la discrepancia es un olor a proyecto descuidado.**
+
+### 🥇 La discrepancia de los tres locus, segunda instancia y ya es bandera
+
+`sousakak/WikivoyageConveniencer` trae **`LICENSE` = MIT por bytes (1.064 B)** y
+**`package.json` = `"license": "ISC"`**. Es **el mismo patrón exacto** que la 57 encontró en
+`amitlzkpa/eaip-parser` (MIT en fichero, ISC en manifiesto), y **ISC es el valor por defecto de
+`npm init`**. ⇒ **Dos instancias en dos pasadas y dos planos ⇒ deja de ser anécdota: todo repositorio
+Node con `LICENSE` permisiva debe comprobarse contra su manifiesto, porque el manifiesto es lo que leen
+el gestor de paquetes y el escáner de dependencias.** 🥇 **Y el control positivo existe:**
+`AWeirdDev/wikivoyage` declara `license = { file = "LICENSE" }` **más** el clasificador
+`License :: OSI Approved :: MIT` — **un manifiesto que apunta al fichero en vez de repetirlo es la forma
+correcta y no puede contradecirse.**

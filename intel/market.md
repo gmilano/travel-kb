@@ -2666,6 +2666,41 @@ revés: **demostrar que un conjunto ES redistribuible**, que es lo que un client
 el lago que EMEA no puede construir. **El cliente que opera en las dos regiones necesita el campo en
 ambos sentidos, y ningún PMS ni ningún catálogo lo trae** (medido: 0 de 23 repositorios, 0 de 6
 plataformas).
+
+#### Añadido 2026-12-14 (pasada 58) — el contenido de guía bajo compartir-igual, visto desde Norteamérica
+
+**Lo que hay medido en la región sobre ESTE plano.** De los 37 repositorios clasificados, los de
+propietario norteamericano identificable son **herramientas y lectores**, no espejos, con una excepción:
+`seanpm2001/AI2001_Category-Documents-SC-Wikis-S-WikiVoyage`, que es **un dataset catalogado** (espejo) y
+**no cita el permiso del dato en su `README`** pese a embarcar contenido ajeno. Las herramientas
+norteamericanas del plano son `wginsberg/wikivoyage-map`, `kkuchta/voyagefound` y
+`jonfortescue/WV-ArticleStatus`.
+
+🥇 **Y la fila norteamericana más instructiva de todo el censo es `wginsberg/wikivoyage-map`:** es el
+**único repositorio de los 37** que declara **los dos permisos por separado y correctamente** —
+*«text from Wikivoyage is licensed under CC BY-SA 3.0 … The code in this repository is licensed under
+CC BY-NC 4.0»*. 🔴 **Y su permiso de código es NO COMERCIAL: Globant no puede construir sobre él.**
+⇒ **El repositorio que mejor hace los deberes legales del plano es, precisamente, el que no se puede
+usar en un encargo.** Se cita como modelo de redacción, nunca como dependencia.
+
+**Mercado y regulación, de fuentes secundarias (ver huecos).** Deloitte sitúa el uso de IA generativa en
+la fase de *compra* de viaje al alza con *comercio y contenido aún desconectados*. En la conferencia
+Phocuswright de 2026 se proyectó que **los agentes podrían reservar entre el 15 % y el 50 % de los
+billetes aéreos en dos años** —rango de ponencia, no de estudio— y Google llevó la **reserva hotelera
+agéntica a prueba en vivo en EE. UU.** Del lado regulatorio, la Casa Blanca publicó en **marzo de 2026**
+recomendaciones legislativas para un **marco federal único de IA**, es decir, la dirección contraria a la
+europea: **armonizar hacia abajo en vez de endurecer.**
+
+**Oportunidad concreta para la región, y sale del censo, no de la prensa:** el operador norteamericano que
+quiera responder en un asistente necesita **texto de destino reutilizable**, y el corpus CC BY-SA es el
+único de cobertura mundial que se puede redistribuir. 🥇 **El trabajo vendible no es el modelo: es la
+CADENA DE ATRIBUCIÓN.** Compartir-igual obliga a arrastrar autoría y licencia hasta la respuesta final, y
+**ninguna de las 32 herramientas del plano la propaga** (16 % cita el permiso, y sólo en el `README`).
+**Eso es un componente, no una diapositiva.**
+
+**Huecos declarados de la región:** ninguna fuente primaria; **todas las cifras de adopción y la
+recomendación legislativa federal se leen de resúmenes de búsqueda y de prensa sectorial**, parte de ella
+patrocinada. **El rango 15–50 % es una ponencia y no debe citarse a un cliente como estimación.**
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -5272,6 +5307,47 @@ North America no necesita— más **el campo de procedencia** que convierte una 
 defendible ante la obligación de transparencia. **El hotel independiente europeo es el comprador
 natural**: el riesgo que ya le preocupa es quedar invisible en las respuestas de los agentes antes
 siquiera de competir por la reserva.
+
+#### Añadido 2026-12-14 (pasada 58) — el contenido de guía bajo compartir-igual, visto desde EMEA
+
+**EMEA es la región con más peso en este plano, y es la única donde aparecen espejos.** De los 5 espejos
+del censo, **dos son británicos** — `inferno986return/wikivoyage-esperanto-phrasebook-archive` (archivo
+HTML del libro de frases en esperanto) y `darigovresearch/Wikivoyage-Phrasebook-Flashcards` (APKG de Anki
+más 13 ficheros de idioma) — **y los dos citan `CC-BY-SA 3.0` de forma explícita, ninguno de los dos trae
+fichero de licencia de código, y ninguno de los dos tiene código que licenciar.** 🥇 **Es `R58-1` en
+estado puro: el deber viaja con el contenido, no con el repositorio.**
+
+El grueso de las herramientas también es europeo: `rene78` (Alemania), `k3b` (Alemania), `niebert`
+(Alemania), `ml31415` (Alemania), `hvdwolf` (Países Bajos), `compagnialingua` (Italia),
+`jorgemira` (España), `trolleway` y `baturin`. **Y el titular de `LetsFG/LetsFG` (2.334★) es una sociedad
+polaca**, *MENTAL BALANCE sp. z o.o.* ⇒ **el repositorio de viaje más estrellado de todo el barrido de
+agentes de esta pasada es EMEA, y es el del addendum comercial del 1 %.**
+
+**Regulación: la región tiene la única obligación dura del mundo sobre este plano.** Las reglas de
+**transparencia de IA** europeas son **exigibles desde agosto de 2026** y obligan a **decir al cliente que
+está tratando con una máquina y a etiquetar el contenido sintético**. 🥇 **Sobre un asistente que compone
+guías a partir de texto CC BY-SA, eso se suma a compartir-igual y da DOS deberes de etiquetado
+simultáneos y de naturaleza distinta: uno dice «esto lo ha escrito una máquina» y el otro dice «esto lo
+escribieron estas personas, bajo esta licencia».** Ningún repositorio del plano resuelve los dos.
+**El Reino Unido va a vía ligera** ⇒ **frontera regulatoria dentro de la misma región**, que es
+exactamente la asimetría que la pasada 56 encontró en el dato ferroviario británico.
+
+**Mercado:** el informe EMEA de Marriott Bonvoy (**más de 22.000 adultos en 11 mercados**) da **más de la
+mitad** de viajeros que ya han usado IA para planificar y **50 %** abiertos a reservar con ella, con el
+tramo **55–64 subiendo del 18 % (2024) al 29 %**; Amadeus da **cerca de dos de cada tres** dispuestos a
+usar un asistente que además reserve transporte. Las *startups* europeas de IA de viaje levantaron
+**158 M USD en los tres primeros trimestres de 2026**. **Booking Holdings supera el 70 % de cuota OTA
+europea y está designado guardián de acceso.**
+
+**Oportunidad concreta:** **alrededor de tres cuartas partes de los hoteles europeos son independientes** y
+el riesgo declarado por el sector es **quedar invisibles en las respuestas de IA**. 🥇 **Un corpus de
+destino redistribuible con atribución propagada es, para un independiente, la única vía de aparecer en una
+respuesta sin pagar a un intermediario** — y es construible sobre `niebert/wtf_parse` (MIT) +
+`baturin/wikivoyage-listings` (el único que separa permiso de datos y de código por escrito).
+
+**Huecos declarados:** ni un solo instrumento normativo leído en primario; **la fecha de agosto de 2026 y
+el contenido de las obligaciones de transparencia salen de material de evento y prensa sectorial**, y las
+cifras de Marriott y Amadeus son **investigación patrocinada por la propia empresa**.
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -7682,6 +7758,49 @@ una.** Se escribe aquí para que no se lea como cobertura.
 que el entregable que viaja es el **inverso del europeo**: no un dictamen de cumplimiento, sino
 **integración con las super-apps** —donde la reserva ya vive dentro del asistente— más la **capa de
 procedencia como preparación** para una regulación que todavía no está escrita.
+
+#### Añadido 2026-12-14 (pasada 58) — el contenido de guía bajo compartir-igual, visto desde APAC
+
+**APAC aporta el espejo más interesante del censo y el que mejor ilustra `R58-2`.**
+`sousakak/WikivoyageModules` (Japón) es **un almacén de los módulos Lua del propio Wikivoyage** —
+`rd | regionlist | transportation | vCard` — es decir, **contenido on-wiki republicado**. Su fichero
+`LICENSE` mide **20.132 B y es el texto de CC BY-SA 4.0**.
+
+🥇🥇 **`R58-2`: el HUECO de la licencia no es la licencia.** En un espejo, el fichero llamado `LICENSE`
+tiende a contener **el permiso del DATO**, no una concesión sobre código. ⇒ **Contar ficheros
+`LICENSE` sobre-cuenta las licencias de código de los espejos: 2 de 5 por fichero, 1 de 5 por bytes.**
+Es *«leer los bytes, no el badge»* de `retail` **bajado un nivel más: leer los bytes, no el NOMBRE DEL
+FICHERO.** Y es lo que convierte el resultado de `58-P2` de direccional-flojo (40 % vs 69 %) a nítido
+(**20 % vs 69 %**).
+
+El resto de APAC en el plano son herramientas: `chunvenovich/ChineseWikivoyage` (app del Wikivoyage
+chino, **sin fichero de licencia**), `sousakak/WikivoyageConveniencer` (**MIT en fichero, ISC en
+manifiesto** — la discrepancia de locus), `tthogho1/wikivoyage` (tubería con incrustado de imágenes y
+Databricks, **sin licencia**) y `AWeirdDev/wikivoyage` (Taiwán, **MIT, y el manifiesto bien hecho**).
+🔴 **Dos de los cinco repositorios APAC del plano no tienen fichero de licencia ninguno** ⇒ **no son
+importables, por buenos que sean.**
+
+**Mercado: la región lidera la adopción y las cifras NO concuerdan entre sí.** Booking.com (enero de 2026,
+**32.800 encuestados en 34 mercados**) da **64 %** de viajeros APAC usando IA para planificar; otra
+encuesta anterior de la misma casa da **67 %**; y desde Web in Travel (Singapur) se cita **60 %** para
+investigar y reservar. 🔧 **Se publica el RANGO 60–67 % y se prohíbe el punto**: son metodologías y fechas
+distintas, y elegir una sola cifra sería inventar precisión. Criteo sitúa a APAC con la **mayor adopción
+de planificación de viaje de extremo a extremo con IA**, y las OTA chinas están **exportando ese modelo
+móvil al resto de Asia**.
+
+**Regulación: hueco real y declarado.** 🔴 **La búsqueda regional no devolvió ninguna norma de IA
+específica de viaje en APAC.** Lo único regulatorio de peso es de **competencia, no de IA**: el regulador
+chino halló que **Trip.com Group infringió la ley antimonopolio**, con sanción reportada de **763 M USD**
+(julio de 2026). ⚠️ **Eso es poder de plataforma, no gobernanza algorítmica, y mezclarlos sería un error
+de categoría.** Se registra además que el sudeste asiático **expande la IA generativa sin supervisión
+uniforme**. ⇒ **Un encargo APAC se rige hoy por el contrato y por la norma del mercado de destino, no por
+una norma regional.**
+
+**Oportunidad concreta:** el corpus CC BY-SA tiene **ediciones lingüísticas propias** (el Wikivoyage chino
+tiene app propia en el censo). 🥇 **Traducción y reutilización multilingüe con atribución propagada es un
+trabajo que APAC necesita y que el plano NO resuelve**: `nicolas-raoul/transvoyage` (GPL-3.0, 35.121 B)
+traduce artículos entre idiomas y es **el único** del plano que lo intenta — **copyleft, de un solo autor,
+y sin propagación de autoría.**
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -10256,6 +10375,47 @@ Estado operando un asistente propio. El entregable diferencial es **el agente de
 ciudadano** —el patrón Peru.travel, replicable— **con la capa de procedencia incorporada desde el primer
 día**, que es más barato que añadirla después y es exactamente lo que EMEA va a exigir a cualquier
 operador que venda allí.
+
+#### Añadido 2026-12-14 (pasada 58) — el contenido de guía bajo compartir-igual, visto desde LATAM
+
+**LATAM aparece en este plano EXACTAMENTE UNA VEZ, y la fila hace los deberes.**
+`JaviRamosLab/Wikivoyage-Cuba-map` —mapa de Cuba con información de Wikivoyage— **cita el permiso del dato
+y declara licencia de código (GPL-3.0, 35.129 B)**, es decir, **es una de las 5 filas de 37 que citan el
+permiso**. 🥇 **El único repositorio latinoamericano del plano pertenece al 16 % que lo hace bien, no al
+84 % que calla.**
+
+🔧 **Y el cero regional va con su control DENTRO de la región, que es la obligación 9.** Decir *«LATAM
+tiene un repositorio»* sin control es indistinguible de *«LATAM no programa»*. El control: **la misma
+región mantiene asistentes de viaje de Estado en producción** — **MINCETUR y PROMPERÚ integraron un
+asistente de viaje con IA en el portal oficial `Peru.travel`** (abril de 2026) — y **Rappi**, super-app de
+origen colombiano, **tiene una línea de viaje con personalización e IA**. ⇒ **No falta capacidad ni
+interés: falta un artefacto de REUTILIZACIÓN DE CONTENIDO ABIERTO.** El ejemplo cubano demuestra que
+cuando se construye, se construye con el permiso bien puesto.
+
+**Mercado:** el mercado de IA en turismo de la región se estima en **~93,7 M USD (2024)** con proyección a
+**~372,6 M USD (2029)**, ~**25,9 %** anual — **estimación de proveedor, se cita como tal**. Un estudio
+patrocinado por Booking.com da **89 % de familiaridad con la IA**, de las más altas del mundo, y Skift
+describe una **fuerte dependencia del buscador** en la planificación latinoamericana, que es justamente la
+condición que acelera el salto a la búsqueda asistida. 🔴 **Y el aviso que ordena todo lo anterior:
+Phocuswright calcula que cerca de la MITAD del crecimiento récord de reservas de 2025 vino del TIPO DE
+CAMBIO, no de más viajeros.** ⇒ **El crecimiento regional es en parte contable: un caso de negocio que lo
+tome por demanda real está inflado a la mitad.**
+
+**Regulación: hueco real y declarado.** 🔴 **La búsqueda regional no devolvió ninguna norma de IA
+específica para viaje en LATAM**; la única referencia normativa que aparece es **europea**, citada como
+punto de comparación. ⇒ **Para un encargo latinoamericano, hoy el único deber duro sobre este plano es el
+del propio contenido: compartir-igual.** Y eso es una ventaja operativa, no una carencia: **es el deber más
+fácil de cumplir y el único que ningún repositorio del plano cumple hasta la respuesta final.**
+
+**Oportunidad concreta:** un portal de Estado como `Peru.travel` **no puede** servir texto CC BY-SA sin
+arrastrar autoría y licencia. 🥇 **El componente de atribución propagada —el mismo que Norteamérica
+necesita por volumen y EMEA por regulación— LATAM lo necesita por MANDATO DE SECTOR PÚBLICO**, que suele
+comprar antes y especificar mejor. **Es el mismo entregable, vendido tres veces por tres razones
+distintas.**
+
+**Huecos declarados:** ninguna fuente primaria; **las cifras de mercado son de proveedor y la de
+familiaridad es patrocinada**; la ausencia de norma regional **es ausencia en la búsqueda, no prueba de
+inexistencia**, y así se publica.
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -12692,3 +12852,104 @@ no texto; y las **URLs verificadas vivas** con sus controles muertos.
 - **`G57-6` — El confusor central, declarado y NO eliminado:** el **papel del artefacto** (espejo frente a
   herramienta) **co-varía** con la pata en mi diseño. `R57-1` nombra el mecanismo correcto pero **no lo
   aísla**; la prueba que lo aislaría es la nominación de la pasada 58.
+
+## Market size — addendum de la pasada 58 (contenido de guía bajo compartir-igual)
+
+**Qué tamaño tiene realmente este plano, medido y no estimado.** El corpus es **Wikivoyage**: permiso
+**CC BY-SA**, uniforme en toda edición lingüística y todo país. **La población de código que vive sobre
+él es de 150 repositorios en todo GitHub**, de los cuales **37** pertenecen al plano tras clasificar por
+árbol (**5 espejos, 32 herramientas**), **11** son colisiones de nombre y **2** beben de otra fuente.
+
+**La forma del mercado, en una línea:** **5.556★ sumados** en la familia que **sirve** el contenido
+(Kiwix + `wikipedia-mirror`) frente a **menos de 150★ sumados** en todo lo que **entiende** el contenido
+(analizadores, extractores, convertidores). ⇒ 🥇 **El dinero invertido en abierto está en el TRANSPORTE
+del contenido, no en su COMPRENSIÓN. Y un agente necesita exactamente lo segundo.** Ese desequilibrio
+—**dos órdenes de magnitud**— es el hueco construible de la pasada, y es de ingeniería, no de licencia.
+
+**Cifras de mercado del sector, todas secundarias y marcadas como tales:**
+
+| Región | Adopción declarada | Fuente y reserva |
+|---|---|---|
+| **North America** | Agentes podrían reservar **15–50 %** de billetes aéreos en 2 años | **Ponencia de conferencia, NO estudio.** No citar a cliente como estimación |
+| **EMEA** | **>50 %** ha usado IA para planificar; **50 %** abierto a reservar; tramo 55–64: **18 %→29 %** | Encuesta **patrocinada** (22.000 adultos, 11 mercados) |
+| **APAC** | **60–67 %** usa IA para planificar | **Rango, no punto**: tres encuestas con metodología y fecha distintas |
+| **LATAM** | **89 %** de familiaridad con IA; mercado **~93,7 M USD (2024) → ~372,6 M USD (2029)** | Estudio **patrocinado** + estimación **de proveedor** |
+
+🔴 **El aviso que ordena la tabla entera, y es de Phocuswright: cerca de la MITAD del crecimiento récord
+de reservas de 2025 en LATAM vino del TIPO DE CAMBIO, no de más viajeros.** ⇒ **Todo caso de negocio
+regional construido sobre crecimiento de reservas está, en esa proporción, contando contabilidad y no
+demanda.**
+
+**Inversión comparable:** las *startups* europeas de IA de viaje levantaron **158 M USD en los tres
+primeros trimestres de 2026**, **más del 20 % del capital riesgo europeo revelado** del año en el sector.
+
+## Regional-insert pointer — pasada 59
+
+Medido **después** de insertar, no predicho, con la convención que fijó la pasada 50.
+
+- **Cabeceras medidas DESPUÉS de esta pasada (1-indexadas):** bare `## Opportunities by region`
+  **560**, NA **562**, EMEA **2704**, APAC **5351**, LATAM **7804**,
+  `## Posicionamiento Globant` **10419**, EOF **12855** (antes de las tres secciones que esta pasada
+  añade al final).
+- **Puntos para la pasada 59** (insertar **después** de la línea N, **de abajo arriba**):
+  **LATAM 10418 · APAC 7803 · EMEA 5350 · North America 2703**. Cada punto es
+  `(cabecera siguiente) − 1`.
+- 🟢🟢 **EL PUNTERO DE LA PASADA 57 ACERTÓ 4 DE 4 Y ES LA OCTAVA PASADA CONSECUTIVA.** Dejó
+  **10258 · 7684 · 5274 · 2668** y mi derivación independiente dio **exactamente** esos cuatro —
+  **desviación 0, 0, 0, 0**, con `assert` en código antes de insertar nada. ⇒ 📌 **Ocho aciertos limpios
+  seguidos: sigue siendo el único mecanismo de esta flota con esa marca. Y aun así RE-DERIVADO**
+  (obligación 11, cumplida).
+- 🟢 **Verificado tras insertar, en código:** hay **exactamente un** `## Opportunities by region` como
+  línea completa (**y 23 veces como subcadena suelta** — un ancla por subcadena habría corrompido el
+  fichero); las **4** cabeceras canónicas siguen siendo las únicas coincidencias de
+  `^### (North America|EMEA|APAC|LATAM)\s*$`; y los cuatro bloques nuevos (**2670 · 5311 · 7762 ·
+  10379**) caen **dentro** de su región, comprobado **caminando hacia ARRIBA** hasta la primera cabecera
+  de región (censo **4/4**, **0** fuera del ancla).
+- 🔧🔧 **OBLIGACIÓN NUEVA, Y ESTA PASADA ESTUVO A PUNTO DE ROMPERLO:** escribí los cuatro bloques a
+  `### Añadido …` y **el nivel correcto es `####`**. Un `###` habría creado **una QUINTA cabecera de
+  región**, habría roto el censo `^### (North America|EMEA|APAC|LATAM)$` y habría dejado el bloque
+  **fuera** de su región para cualquier lector que camine hacia arriba. **Se detectó midiendo el nivel de
+  los bloques de las pasadas 56 y 57 ANTES de insertar.** ⇒ **Verificar el nivel de cabecera contra el
+  fichero es ahora un paso obligatorio, no una cortesía.**
+- ⚠️ **GEOMETRÍA DE `travel`, sin cambios:** **CUATRO** regiones a `###` bajo **un** `##` canónico,
+  bloques de pasada a `####`, orden **cronológico ascendente** dentro de cada región (el bloque nuevo va
+  al FINAL, justo antes de la cabecera `###` siguiente).
+
+## Citability & gaps — addendum de la pasada 58
+
+**Citable sin reserva.** El censo entero con sus totales (`wikivoyage` **150**, `wikivoyage zim` **1**,
+`travel guide offline` **122**, `kiwix` **636**, `hotel PMS open source` **25**, `travel agency booking
+open source` **7**, `travel agent AI MCP` **584**, `trip planner LLM agent` **207**) y **2/2 controles
+inventados muertos**. Las **39 lecturas de licencia por bytes** con su **par de hashes** (blob íntegro /
+cuerpo sin salto final), la tabla 2×2 completa (**5 espejos: 2 ficheros, 1 licencia de código genuina,
+3 citas; 32 herramientas: 22, 22, 5**), **las once longitudes MIT**, la **identidad falsa impedida**
+entre 35.149 y 35.150 B, el **blob Apache-2.0 `cfc7749b96f6` compartido entre `Trip-com-Group` y
+`Kamra-PMS`** con nombres de fichero distintos, los dos pares byte-idénticos de mismo propietario
+(`rene78/*` MIT `9b7069872cf3`, `bcye/*` MPL-2.0 `3f3d9e0024b1`), el **aviso a medida de 1.291 B** que no
+es BSD-2, los **dos ficheros de licencia de `OxygenPump`** (20.796 B dato / 35.068 B código), la
+discrepancia **MIT-fichero / ISC-manifiesto** de `WikivoyageConveniencer`, el **CC BY-NC 4.0 sobre el
+código** de `wginsberg/wikivoyage-map`, el **CC BY-SA 4.0 en el hueco de la licencia** de
+`WikivoyageModules`, y el **addendum comercial del 1 %** de `LetsFG/LetsFG`. **Las 60 URLs de GitHub
+re-verificadas VIVAS con `git ls-remote` DESPUÉS de escribirlas.**
+
+🔴 **NO CITABLE.**
+
+- **`G58-1` — decimonovena pasada consecutiva sin fuente primaria, y la más cara posible: el objeto de
+  estudio ES un texto de licencia.** `www.wikivoyage.org`, `en.wikivoyage.org`, `dumps.wikimedia.org` y
+  **`creativecommons.org`** devuelven **`connect_rejected`, HTTP 403 del proxy** (lista de permitidos), con
+  DNS cerrado. **No se ha leído ni el texto de CC BY-SA, ni la nota legal del editor, ni un volcado.**
+- **`G58-2` — la VERSIÓN del permiso no está establecida.** Los `README` del propio plano dicen
+  **`by-sa/3.0` 5 veces y `by-sa/4.0` 4 veces**. **3.0 y 4.0 no son intercompatibles en el sentido que
+  importa a un derivado**, y **el censo no sabe bajo cuál está el corpus.** Es el hueco que más afecta al
+  `Patrón 65`.
+- **`G58-3` — la columna de espejos son CINCO repositorios.** Dirección nítida, **tamaño no citable**:
+  una fila mueve una celda 20 puntos. **Se prohíbe el decimal y la extrapolación.**
+- **`G58-4` — clasifiqué con el badge de licencia ya a la vista.** La API lo devuelve en la **misma**
+  carga que la descripción, así que no pude cegarme a él. **La regla de clasificar antes de leer la
+  licencia se cumplió respecto de los BYTES y del `README`, no respecto del badge.** Se declara en vez de
+  presentarse como ciego.
+- **`G58-5` — toda cifra de mercado y de regulación de esta pasada es secundaria**, y buena parte
+  **patrocinada por la empresa que la publica** (Marriott, Booking.com, Amadeus) o **de proveedor**
+  (el tamaño LATAM). **El 15–50 % norteamericano es una ponencia.**
+- **`G58-6` — las ausencias regulatorias de APAC y LATAM son ausencias EN LA BÚSQUEDA, no pruebas de
+  inexistencia**, y así se publican, cada una con su control dentro de la región (obligación 8).

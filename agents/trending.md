@@ -12,6 +12,60 @@ updated: 2026-12-14
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-14 — quincuagesimoctava pasada (plano del CONTENIDO DE GUÍA BAJO COMPARTIR-IGUAL): `R57-1` queda CONFIRMADO con el permiso constante, y su eje real no es espejo-contra-herramienta
+
+**Lo nuevo de la semana, y es el aislamiento que la pasada 57 no pudo hacer.** La 57 publicó `R57-1`
+—*el permiso del dato lo cita quien lo CONCEDE, no quien lo USA; el código lo licencia quien ESCRIBE
+código*— **con su confusor al lado: el papel del artefacto co-variaba con la pata del permiso.** Esta
+pasada fija el permiso en **un solo valor** (**CC BY-SA**, el texto entero de Wikivoyage, idéntico en toda
+edición lingüística y todo país) y hace variar **sólo** el papel del artefacto. **37 repositorios
+clasificados por árbol y leídos por bytes.**
+
+| Tipo | n | Fichero de licencia | Licencia de **código** genuina (por bytes) | **Cita el permiso del dato** |
+|---|---|---|---|---|
+| **M — espejo / publicación del contenido** | **5** | 2 (40 %) | **1 (20 %)** | **3 (60 %)** |
+| **H — herramienta que lo consume** | **32** | 22 (69 %) | **22 (69 %)** | **5 (16 %)** |
+
+🥇🥇 **`R58-1`: con el permiso CONSTANTE, las dos mitades de `R57-1` sobreviven — pero las gobiernan
+mecanismos DISTINTOS, y sólo uno es jurídico.** La cita del permiso es una función **legal de la
+redistribución**: compartir-igual ata el deber a quien pone el contenido delante de un tercero. La
+licencia de código es una función de **autoría**: hay código que licenciar si y sólo si alguien escribió
+código. ⇒ **No son dos síntomas de una causa; son dos variables independientes que `R57-1` había
+empaquetado en una.**
+
+🥇🥇 **Y el eje verdadero NO es espejo-contra-herramienta.** Las **cinco** herramientas que sí citan el
+permiso —`Golps/WikiScroll`, `wginsberg/wikivoyage-map`, `baturin/wikivoyage-listings`,
+`bcye/structured-wikivoyage-exports`, `JaviRamosLab/Wikivoyage-Cuba-map`— **tienen todas la misma
+propiedad: ponen el texto de Wikivoyage delante de una persona o embarcan una copia de él.** Ninguno de
+los **27** analizadores, conversores y scripts puros lo cita. ⇒ **El eje es «¿el contenido llega a un
+tercero A TRAVÉS de este artefacto?». Una «herramienta» que MUESTRA es, a efectos de licencia, un
+espejo.** Es la ley que `R57-1` buscaba y nombró mal.
+
+🔴🔴 **Y va con su límite pegado, porque es el límite que `retail` 54 perdió por un repositorio: la
+columna M son CINCO repositorios.** `58-P10` fijó el umbral en 5 **antes de contar** y el plano devolvió
+**exactamente 5**. **Mover una sola fila cambia una celda 20 puntos.** La dirección es nítida y el tamaño
+no es citable: **se publica el cociente y se prohíbe el decimal.**
+
+### Agentes de viaje reales, con licencia leída por bytes (no por badge)
+
+| Agente | Repo | Estrellas | Licencia **por bytes** | Para qué sirve |
+|---|---|---|---|---|
+| Azure AI Travel Agents | `github.com/Azure-Samples/azure-ai-travel-agents` | 485★ | **MIT** (`LICENSE.md`, 1.140 B) | Referencia multiagente de empresa sobre Container Apps; el esqueleto más completo que hay |
+| MCP Google Map | `github.com/cablate/mcp-google-map` | 512★ | **MIT** (1.063 B) | 18 herramientas MCP de lugares, rutas y geocodificación: la capa de mapa de cualquier agente |
+| Travel Guidebook | `github.com/geekjourneyx/travel-guidebook` | 100★ | **MIT** (1.068 B) | Skill que compone guías maquetadas; el extremo de presentación |
+| Trip.com Deals Plugin | `github.com/Trip-com-Group/trip-deals-plugin` | 49★ | **Apache-2.0** (11.358 B) | Plugin oficial de una OTA para agentes: inventario real de hotel y vuelo |
+| Trip Planner Agent | `github.com/tonykipkemboi/trip_planner_agent` | 142★ | **MIT** | Itinerario con CrewAI; el patrón de tripulación más copiado del plano |
+
+🥇 **`LetsFG/LetsFG` (2.334★) merece fila aparte y NO va en la tabla de arriba: su badge dice
+`NOASSERTION` y sus bytes dicen MIT.** El fichero son **2.173 B**: MIT **literal** más un
+**«COMMERCIAL USE ADDENDUM»** que declara *«The MIT License above grants full rights for personal and
+commercial use»* y acto seguido **pide 1 % del valor de cada reserva** (mínimo 1 USD, vía Stripe Connect).
+🥇🥇 **Es una QUINTA causa de desacuerdo badge/bytes y la TERCERA dirección: no es permisiva-con-reserva
+(usable) ni aviso propietario (inusable), es PERMISIVA CON PETICIÓN COMERCIAL.** El escáner lee *«licencia
+desconocida, evitar»*; el abogado lee *«MIT, adelante»*; **y sólo quien lee los bytes ve que aguas arriba
+van a pedir dinero.** 🔧 **Respuesta nueva y distinta de las dos de `retail` 54: no se escala a legal, se
+escala a COMERCIAL.**
+
 ## 2026-12-14 — quincuagesimoséptima pasada (plano del DATO AERONÁUTICO RESTRINGIDO): `R56-2` queda REFUTADO como respuesta al permiso, y el sustituto es el PAPEL DEL ARTEFACTO
 
 **Lo nuevo de la semana, y es una refutación con mecanismo, no un dato más.** La pasada 56 midió sobre

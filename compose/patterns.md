@@ -8435,3 +8435,80 @@ la pasada 56 vio ocurrir con un espejo ferroviario.
 - 🔧 **DECLARAR INDECIDIBLE EN VEZ DE COBRAR EL ACIERTO.** `57-P9` iba en la dirección predicha y **no se
   publica como acierto**: las consultas de las dos patas no son comparables en forma, luego el
   denominador no existe.
+
+## Patrón 65 — Cadena de atribución propagada: servir texto CC BY-SA en una respuesta de agente sin incumplir compartir-igual
+
+**El entregable que los tres encargos regionales de esta pasada necesitan por tres razones distintas**
+(Norteamérica por volumen, EMEA por regulación, LATAM por mandato de sector público), y que **ninguno de
+los 37 repositorios del plano implementa**: 16 % cita el permiso **en el `README`**, y **0 % lo propaga
+hasta la salida**.
+
+**El problema, en una frase:** compartir-igual obliga a que quien pone el contenido delante de un tercero
+arrastre **autoría y licencia**. Un agente que resume tres artículos de Wikivoyage en un párrafo **ha
+puesto el contenido delante de un tercero** y ha perdido las dos cosas por el camino.
+
+### La tubería, con repos reales y licencia leída por bytes
+
+1. **Ingesta — `github.com/bcye/structured-wikivoyage-exports`** (**MPL-2.0**, 16.726 B, blob
+   `3f3d9e0024b1`). Convierte los volcados en **árboles JSON estructurados**. **Por qué éste y no un
+   analizador cualquiera: MPL es copyleft DE FICHERO** ⇒ se puede combinar con código propietario
+   manteniendo abiertos sólo los ficheros tocados. **Es la licencia más cómoda del plano para una
+   consultora.**
+2. **Análisis de wikitexto — `github.com/niebert/wtf_parse`** (**MIT**, 1.074 B). Texto MediaWiki → árbol
+   sintáctico abstracto. **Es la pieza más reutilizable del censo y la de licencia más limpia:** úsese
+   para el wikitexto que el paso 1 no cubra.
+3. **Extracción de entidades POI — `github.com/baturin/wikivoyage-listings`** (aviso **a medida** de
+   1.291 B que licencia **programa bajo GPL y datos bajo CC BY-SA, por separado y por escrito**). Saca
+   hotel, restaurante y atracción **estructurados**. 🔴 **GPL: córrase como PROCESO SEPARADO, invocado por
+   línea de órdenes, nunca enlazado** — su propio aviso es el modelo de cómo documentar la frontera.
+4. **Mapa y geocodificación — `github.com/cablate/mcp-google-map`** (**MIT**, 1.063 B). 18 herramientas
+   MCP. **Aquí entra la fuga de permiso que esta pasada midió:** la geometría **no** es CC BY-SA. ⇒
+   **Dos procedencias desde este paso en adelante, etiquetadas por separado.**
+5. **Orquestación — `github.com/Azure-Samples/azure-ai-travel-agents`** (**MIT**, `LICENSE.md` 1.140 B).
+   Esqueleto multiagente desplegable. Sustitúyanse sus conectores de ejemplo por los pasos 1–4.
+6. **Inventario comprable — `github.com/Trip-com-Group/trip-deals-plugin`** (**Apache-2.0**, 11.358 B,
+   blob `cfc7749b96f6`). Convierte una guía en algo reservable. **Apache trae concesión de patente
+   expresa, que es la razón real para preferirlo a MIT en un entregable de cliente.**
+
+### La pieza que hay que ESCRIBIR, porque no existe
+
+**Un `provenance carrier`: una estructura que viaja pegada a cada fragmento de texto desde el paso 1 hasta
+la respuesta final**, con cuatro campos — `url_del_artículo`, `lista_de_autores`, `licencia_y_versión`,
+`marca_de_tiempo_del_volcado` — y **una regla de composición**: cuando el modelo funde dos fragmentos, el
+portador resultante es la **unión** de los dos, nunca el primero.
+
+🥇 **Y ésta es la decisión de diseño que esta pasada compró con su censo: el portador NO se ata al
+artefacto, se ata al FRAGMENTO.** Porque el hallazgo de la pasada es que **la obligación sigue al
+contenido, no al repositorio** (`R58-1`): las cinco herramientas del plano que citan el permiso son
+exactamente las cinco que **enseñan el texto a una persona**, y las 27 que no lo citan son las que sólo lo
+transforman. ⇒ **Un agente cambia de categoría A MITAD DE TUBERÍA**: es transformador mientras indexa y se
+convierte en redistribuidor en el instante en que compone la respuesta. **Un portador por artefacto no
+puede expresar eso; uno por fragmento sí.**
+
+### Dos deberes de etiquetado simultáneos, y son de naturaleza distinta (sólo EMEA, hoy)
+
+Sobre el mismo párrafo de salida conviven:
+
+- **«esto lo escribieron estas personas, bajo esta licencia»** — compartir-igual, deber **civil**, debido
+  a los autores.
+- **«esto lo ha generado una máquina»** — transparencia de IA europea exigible **desde agosto de 2026**,
+  deber **regulatorio**, debido al usuario.
+
+🔧 **No se resuelven con el mismo campo ni se enseñan en el mismo sitio**, y un equipo que los trate como
+uno solo incumplirá el que no haya entendido. **Sepárense en el modelo de datos desde el primer día:** es
+barato ahora y es una migración después.
+
+### Qué NO usar, y por qué, de este mismo plano
+
+- 🔴 **`wginsberg/wikivoyage-map`** — **el mejor redactado del censo** (declara los dos permisos por
+  separado) **y su código es CC BY-NC 4.0: NO COMERCIAL.** Léase como modelo de redacción; **no se
+  importa.**
+- 🔴 **`LetsFG/LetsFG`** (2.334★) — **MIT por bytes**, pero con **petición de 1 % por reserva** escrita en
+  el propio fichero, y **raspa webs de aerolínea según declara su propio autor**. **Decisión comercial y
+  de términos de terceros, no decisión legal.**
+- 🔴 **`Qloapps/QloApps`** (14.629★) — **OSL-3.0, copyleft fuerte.** Es el que cualquiera elegiría por
+  estrellas y **es el que no se entrega cerrado.** Para PMS permisivo: **`TelivityAI/haip`** o
+  **`Kamra-PMS/kamra-pms`**, los dos **Apache-2.0 verificados por bytes y por manifiesto.**
+- 🔴 **Familia Kiwix** (5.556★ sumados) — **GPL-3.0 y, sobre todo, OTRO DEBER**: distribución sin conexión
+  de archivos ZIM, no publicación de guía. Úsese **como producto**, servido aparte; no como biblioteca
+  dentro del entregable.

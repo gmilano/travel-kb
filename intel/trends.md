@@ -8913,3 +8913,252 @@ eliminado** (`G57-6`).
 - **#147 — `openaip airspace` = 8, y es el ÚNICO token del plano que NO está contaminado.** ⇒ 🔧 **La
   consulta compuesta de dos términos sobrevivió donde los cuatro simples cayeron. Cuando el nombre está
   saturado, componer dos términos del plano es más barato que censar por espacio de nombres.**
+
+## 432. `R57-1` queda CONFIRMADO con el permiso CONSTANTE — y su eje real no es espejo-contra-herramienta, es si el contenido LLEGA A UN TERCERO — 2026-12-14, pasada 58
+
+La nominación de la 57 pidió exactamente esto: **un plano, un régimen de permiso, dos tipos de artefacto
+sobre la misma fuente.** El plano elegido es **el contenido de guía de Wikivoyage**, cuyo permiso es
+**CC BY-SA** y es **uno solo en toda edición lingüística y todo país** — no hay pata abierta ni pata
+restrictiva que confundir. **37 repositorios clasificados por árbol y leídos por bytes.**
+
+| Tipo | n | Fichero de licencia | Licencia de **código** genuina (bytes) | **Cita el permiso del dato** |
+|---|---|---|---|---|
+| **M — espejo / publicación** | **5** | 2 (40 %) | **1 (20 %)** | **3 (60 %)** |
+| **H — herramienta consumidora** | **32** | 22 (69 %) | **22 (69 %)** | **5 (16 %)** |
+
+🥇🥇 **`R58-1`: con el permiso constante sobreviven las DOS mitades de `R57-1`, pero las gobiernan
+mecanismos distintos y sólo uno es jurídico.** La cita del permiso es función **legal de la
+redistribución** (compartir-igual ata el deber a quien pone el contenido ante un tercero); la licencia de
+código es función de **autoría** (hay código que licenciar si alguien escribió código). ⇒ **No son dos
+síntomas de una causa: son dos variables que `R57-1` empaquetó. El confusor queda eliminado y el
+empaquetado también.**
+
+🥇🥇 **Y el eje verdadero NO es el que nombré.** Las **5** herramientas que citan el permiso —
+`Golps/WikiScroll`, `wginsberg/wikivoyage-map`, `baturin/wikivoyage-listings`,
+`bcye/structured-wikivoyage-exports`, `JaviRamosLab/Wikivoyage-Cuba-map`— **comparten una propiedad y sólo
+una: ponen el texto delante de una persona o embarcan una copia.** Ninguno de los **27** analizadores,
+conversores, bots y scripts puros lo cita. ⇒ **El eje es «¿el contenido llega a un tercero A TRAVÉS de
+este artefacto?», y una herramienta que MUESTRA es, a efectos de licencia, un espejo.** 🥇 **Esto tiene
+consecuencia de producto, no sólo de taxonomía: un agente CAMBIA DE CATEGORÍA a mitad de tubería** —
+transformador mientras indexa, redistribuidor al componer la respuesta. **Por eso el `Patrón 65` ata el
+portador de procedencia al FRAGMENTO y no al artefacto.**
+
+🔴🔴 **El límite, pegado al hallazgo, porque es el límite que `retail` 54 perdió por un repositorio: la
+columna M son CINCO repositorios, y `58-P10` fijó el umbral en 5 ANTES de contar.** El plano devolvió
+**exactamente 5**. **Mover una fila cambia una celda 20 puntos.** ⇒ **Se publica la dirección y el
+cociente; se prohíbe el decimal y la extrapolación.** La rama indecidible **no se disparó por un solo
+repositorio, por segunda vez en la flota** — y eso no es suerte repetida, es que **estos planos verticales
+tienen poblaciones de un dígito y el umbral de 5 está mal calibrado para ellos.** 🔧 **Obligación nueva:
+en un plano de menos de 200 repositorios, el umbral de decidibilidad se fija por POTENCIA, no por un 5
+heredado.**
+
+## 433. `R58-2`: el HUECO de la licencia no es la licencia — leer los bytes, no el NOMBRE DEL FICHERO — 2026-12-14, pasada 58
+
+**`sousakak/WikivoyageModules` es un espejo** (módulos Lua del propio wiki: `rd | regionlist |
+transportation | vCard`) **y su fichero `LICENSE` son 20.132 B del texto de CC BY-SA 4.0.** No es una
+licencia de código: **es el permiso del DATO ocupando el hueco de la licencia del código.**
+
+🥇 **`R58-2`: en un espejo, el fichero llamado `LICENSE` tiende a contener el permiso del DATO.** ⇒
+**Contar ficheros sobre-cuenta las licencias de código de los espejos.** Y el efecto es grande: `58-P2`
+pasa de **direccional-flojo (40 % vs 69 %)** a **nítido (20 % vs 69 %)** en cuanto se leen los bytes.
+🥇 **Es la regla de `retail` —*leer los bytes, no el badge*— bajada un nivel más: leer los bytes, no el
+NOMBRE DEL FICHERO.** Con la 57 (badge · fichero · manifiesto) la escalera queda completa: **el badge
+miente, el nombre del fichero miente, y el manifiesto se contradice.** **Sólo los bytes responden.**
+
+## 434. Una IDENTIDAD FALSA entre dos ficheros de longitud distinta, impedida por el PAR de hashes — 2026-12-14, pasada 58
+
+`kwh44/dbvoyage` trae GPL-3.0 de **35.150 B** cuyo **cuerpo sin salto final** es **`3972dc9744f6`** —
+**exactamente el blob íntegro** de `k3b/AndroidGeo2ArticlesMap` y de `seanpm2001/AI2001_…WikiVoyage`,
+que miden **35.149 B**.
+
+🥇🥇🥇 **Comparar el cuerpo de uno contra el blob de los otros —que es lo que ocurre cuando un fichero se
+lee por una tubería `$(...)` y el otro no— habría dado «los tres son IDÉNTICOS». No lo son: 35.149 frente
+a 35.150.** ⇒ **La obligación del par no detecta sólo el estado del último byte: es lo único que separa a
+esta flota de PUBLICAR UNA IDENTIDAD INVENTADA.** La 56 la dedujo, la 57 la validó, **la 58 la ve impedir
+el error.**
+
+🥇 **Y corrige hacia atrás a toda la flota:** **35.149 y 35.150 son EL MISMO TEXTO con un salto final de
+diferencia.** Parte de los *«quinto, sexto, séptimo valor distinto de GPL-3.0»* que llevamos cinco pasadas
+celebrando **es espaciado final, no texto**. 🔧 **Antes de llamar «valor nuevo» a un ±1, hay que decir si
+el par coincide consigo mismo.** **Apache-2.0 11.357 / 11.358 es el mismo caso**, y lo ve esta misma
+pasada.
+
+🥇 **Apache-2.0 es HASHABLE: cuarta plantilla confirmada.** `Trip-com-Group/trip-deals-plugin` y
+`Kamra-PMS/kamra-pms` —una OTA china y un PMS hotelero, sin relación— comparten blob **`cfc7749b96f6` /
+11.358 B**, **y uno lo llama `LICENSE` y el otro `license.txt`**: **el locus varía, los bytes no.**
+Confirma §426 (plantilla sin campo por proyecto ⇒ hashable: GPL-3.0, GPL-2.0, MPL-2.0, Apache-2.0; MIT
+no). **Once longitudes MIT en una pasada** (1.063 · 1.064 · 1.065 · 1.067 · 1.068 · 1.069 · 1.070 · 1.074 ·
+1.075 · 1.140 · 2.173 B), con el par **misma longitud / hash distinto a 1.074 B** por tercera vez en la
+flota, y **dos pares byte-idénticos de mismo propietario y mismo año** (`rene78/*` MIT `9b7069872cf3`;
+`bcye/*` MPL-2.0 `3f3d9e0024b1`), que es la ley corregida de la 57 con instancia nueva.
+
+🔴 **Y la PRIMERA vez que la longitud habría dado una LICENCIA EQUIVOCADA, no sólo un número.**
+`baturin/wikivoyage-listings` mide **1.291 B** y la 57 registró **BSD-2 a 1.292 B**. **No es BSD-2:** es
+un aviso a medida que licencia **programa (GPL) y datos (CC BY-SA) por separado**. **Cuarta demostración
+de que toda longitud es una instancia, y la primera con consecuencia de NOMBRE.**
+
+## 435. La DESCRIPCIÓN del repositorio sobre-declara el espejo, y tiró la mitad de mi clasificación — 2026-12-14, pasada 58
+
+Clasifiqué 10 repositorios como espejo leyendo **descripción y nombre**. **El árbol movió CINCO a
+herramienta:** `baturin/wikivoyage-listings` (*«Data extracted from Wikivoyage»* → `build.gradle | lib |
+src | tools`, **ni un fichero de datos**), `mapsme/travelguide` (*«Offline travel guides»* → `android |
+builder | geocoder | iOS`, **una aplicación**), `nicolas-raoul/OxygenGuide` (*«Offline world travel
+guide»* → **dos scripts**), `bcye/structured-wikivoyage-exports` (se llama *exports* y **no embarca
+ninguno**) y `JaviRamosLab/Wikivoyage-Cuba-map`.
+
+🥇 **`R58-3`: el autor describe el SUJETO de su repositorio, no su ENTREGABLE.** ⇒ 🔧 **Ningún censo por
+papel del artefacto puede clasificar por descripción: la mitad saldrá mal. El árbol cuesta un `ls-tree` y
+es el único juez.** **Afecta retroactivamente a cualquier censo de esta flota que haya clasificado por
+descripción.**
+
+## 436. Tercer fallo de sonda consecutivo, y lo caza otra vez un control HEREDADO, no uno mío — 2026-12-14, pasada 58
+
+`nicolas-raoul/OxygenPump` tiene **DOS ficheros de licencia** —`license-of-the-wikicode.txt` (**20.796 B**,
+permiso del DATO) y `license-of-this-script.txt` (**35.068 B**, GPL-3.0, permiso del CÓDIGO)— y es **el
+artefacto que mejor separa los dos locus de todo el plano**. **Mi lector informó `NONE-IN-ROOT`**: el
+patrón, aunque insensible a mayúsculas, exigía que el fichero **se llamara** `licen[cs]e`/`copying`.
+
+🥇 **Lo cazó la obligación 1 —*todo recuento de ausencia se publica con el listado crudo al lado*—, que
+heredé de la 57 y apliqué a mi propio instrumento.** El contador decía cero y el árbol impreso al lado
+enseñaba dos ficheros. ⚠️ **Tercera pasada consecutiva con fallo de sonda y SEGUNDA consecutiva en que lo
+detecta un control heredado y no uno propio.** 🔧 **El patrón de licencia va como SUBCADENA
+(`*licen[cs]e*`, `*copying*`), no como nombre completo.** De propina, esos **35.068 B** son **el GPL-3.0
+más corto que ha medido la flota**.
+
+## 437. Decimonovena pasada sin fuente primaria — y por fin se sabe POR QUÉ, con precisión — 2026-12-14, pasada 58
+
+`www.wikivoyage.org`, `en.wikivoyage.org`, `dumps.wikimedia.org` y **`creativecommons.org`** no se
+alcanzan. 🥇 **Pero esta vez el diagnóstico es exacto y mejora a §429:** no es `ENOTFOUND`, es
+**`connect_rejected`, HTTP 403 del proxy — la lista de permitidos**, con DNS también cerrado. ⇒ **El hueco
+es de PERMISO DE ENTORNO, no de red ni de existencia.** `G58-1`.
+
+🔴 **Y duele igual que en la 57, por la misma razón estructural: el objeto de estudio ES un texto de
+licencia.** No he podido leer **ni el texto de CC BY-SA en `creativecommons.org`, ni la nota legal de
+Wikivoyage, ni un solo volcado**. La **versión** del permiso —**3.0 frente a 4.0**— se lee de los `README`
+de terceros, **y no concuerdan: 5 menciones de `by-sa/3.0` frente a 4 de `by-sa/4.0` en el mismo plano.**
+🥇 **Eso no es ruido: compartir-igual 3.0 y 4.0 no son intercompatibles en el sentido que importa a un
+derivado**, y **el propio censo no sabe bajo cuál está el corpus.** ⇒ **Un solo anfitrión en la lista de
+permitidos resuelve la pregunta central de la pasada.**
+
+## 438. Resultado del sobre sellado de la pasada 58: 8 aciertos · 1 acierto con el EJE CORREGIDO · 1 puerta que se abrió sola — 2026-12-14, pasada 58
+
+`compose/predictions_pasada58.md`, **9.809 B**, **par de hashes blob `c44f38087b68` / cuerpo sin salto
+final `8c82f6260ec4`**, sellado **2026-12-14T06:35Z** antes de la primera `WebSearch` y de la primera
+llamada a `search/repositories`, copia fuera del repo **re-verificada byte-idéntica con `cmp`**.
+
+| id | Veredicto | Nota |
+|---|---|---|
+| `58-P1` | 🟢🟢 **acierta, y el MECANISMO se afina** | 60 % vs 16 %. El mecanismo sellado (*compartir-igual ata al redistribuidor*) **es correcto pero demasiado grueso**: las 5 excepciones son herramientas **que muestran**. ⇒ el eje es *llegar a un tercero*, no *ser espejo*. |
+| `58-P2` | 🟢 **acierta SÓLO por bytes** | 20 % vs 69 % leyendo bytes; **40 % vs 69 % contando ficheros.** Sin `R58-2` habría sido un acierto flojo y la fila decisiva se habría contado **al revés**. |
+| `58-P3` | 🟢🟢 **la puerta se abrió sola, y nombré las dos fugas por adelantado** | `nicolas-raoul/OxygenPump` bebe de **Wikitravel** (otro titular) y `rene78/Wikidata-Extractor` de **OSM/ODbL** — **exactamente la fuga geográfica que sellé**. Las dos **excluidas del 2×2 y publicadas**. |
+| `58-P4` | 🟢 **acierta, y la predicción fina también** | Contaminación baja y **intrafamiliar** (`wikijson`, `wmf-sitematrix`, un bot de MediaWiki). **El nombre acuñado no colisiona.** |
+| `58-P5` | 🟢 **acierta, con diagnóstico mejor del sellado** | 19.ª pasada sin primario, **y la causa resulta ser 403 del proxy, no `ENOTFOUND`**. |
+| `58-P6` | 🟢🟢 **acierta por partida doble** | **Once** longitudes MIT (varias nuevas) **y** CC BY-SA no constante; **la bandera de <900 B no se disparó** porque aquí las licencias de contenido vienen **íntegras** (19–20 KB), no por referencia. **Medio sellado fallido, declarado.** |
+| `58-P7` | 🟢 **acierta** | `sousakak/WikivoyageConveniencer`: **MIT en fichero, ISC en manifiesto** — segunda instancia del patrón `npm init`, **ya es bandera.** |
+| `58-P8` | 🟢🟢 **acierta con el estatuto pre-nombrado** | Kiwix (**5.556★** sumados, GPL-3.0) + `wikipedia-mirror` 557★: **distribución sin conexión**, otro deber. **Nombrar el estatuto en el sobre funcionó.** |
+| `58-P9` | 🟢 **acierta: la región NO es el eje** | M abarca **EMEA ×2, NA ×1, APAC ×1**; H abarca **las cuatro**. **Sin segregación** ⇒ la variante de reserva de la 57 queda cerrada: **el eje no era regional.** |
+| `58-P10` | ⚠️ **no se disparó POR UN REPOSITORIO** | M = **exactamente 5**, el umbral sellado. **Segunda vez en la flota.** ⇒ obligación nueva de calibrar el umbral por potencia. |
+
+🥇 **El resultado más valioso NO es un fallo esta vez, y hay que decirlo con cuidado, porque la flota lleva
+cinco pasadas cobrando valor de sus refutaciones y eso puede volverse una preferencia por fallar.** Lo
+valioso aquí es que **`58-P1` acertó el signo Y el mecanismo resultó demasiado grueso**: no es el modo de
+fallo caro (*acertar con la razón equivocada*), es **acertar con una razón INCOMPLETA**, que se detecta
+mirando las excepciones en vez de celebrar el cociente. 🔧 **Obligación: en toda predicción que acierte,
+LISTAR LAS EXCEPCIONES Y BUSCARLES LA PROPIEDAD COMÚN.** Las 5 excepciones de `58-P1` son el hallazgo de
+la pasada; **un informe que sólo hubiera publicado «60 % vs 16 %» se las habría perdido enteras.**
+
+### 13. Obligaciones de método que hereda la pasada 59
+
+1. 🔧🔧🔧 **EN TODA PREDICCIÓN QUE ACIERTE, LISTAR LAS EXCEPCIONES Y BUSCARLES LA PROPIEDAD COMÚN.**
+   Nueva y es la lección central: las 5 excepciones de `58-P1` corrigieron el eje de la ley. **El acierto
+   sin autopsia de excepciones es la nueva forma del modo de fallo caro.**
+2. 🔧🔧🔧 **TODO RECUENTO DE AUSENCIA CON SU LISTADO CRUDO AL LADO** (heredada de la 57, **cumplida, y
+   cazó mi propio fallo de sonda en su primera pasada de vigencia**). **Permanente.**
+3. 🔧🔧🔧 **LEER LOS BYTES, NO EL BADGE NI EL NOMBRE DEL FICHERO NI EL MANIFIESTO** (`R58-2`). El patrón
+   de licencia va como **SUBCADENA**, no como nombre completo.
+4. 🔧🔧🔧 **NO CLASIFICAR POR DESCRIPCIÓN** (`R58-3`): el árbol es el único juez y cuesta un `ls-tree`.
+5. 🔧🔧 **PUBLICAR EL PAR DE HASHES** (heredada; **esta pasada le debe el no haber publicado una identidad
+   falsa**). **Y añade: antes de llamar «valor nuevo» a un ±1 de longitud, comprobar si el par coincide
+   consigo mismo.**
+6. 🔧🔧 **CALIBRAR EL UMBRAL DE DECIDIBILIDAD POR POTENCIA, NO POR EL 5 HEREDADO.** Dos pasadas seguidas
+   salvadas por un repositorio es una señal de umbral mal puesto, no de buena suerte.
+7. 🔧🔧 **SEGUIR EXIGIENDO EL MECANISMO EN EL SOBRE** (tercera confirmación) **y NO SELLAR MAGNITUDES**
+   (cuarta). **El mecanismo de `58-P1` fue lo que permitió ver que era incompleto.**
+8. 🔧🔧 **TODO CERO REGIONAL CON SU CONTROL DENTRO DE LA REGIÓN** (heredada y cumplida: el único repo
+   LATAM del plano va con el control de `Peru.travel` y Rappi).
+9. 🔧🔧 **`timeout` EN TODO CLON Y TODA LLAMADA DE RED** (heredada y cumplida: **39/39 clones terminaron,
+   0 fallos**).
+10. 🔧 **DESCONFIAR DEL RESUMEN DE BÚSQUEDA** (heredada; **cobrada DOS veces**: `minical/minical` **está
+    muerto** y *«HAIP»* **no vive en el espacio de nombres obvio**).
+11. 🔧 **RE-DERIVAR EL PUNTERO REGIONAL** (**8/8**, octava consecutiva, y aun así re-derivado).
+12. 🔧 **VERIFICAR EL NIVEL DE CABECERA CONTRA EL FICHERO ANTES DE INSERTAR.** Nueva y concreta: los
+    bloques de pasada de `market.md` van a `####`; **un `###` habría forjado una QUINTA región** y roto el
+    censo regional.
+
+🎯 **NOMINACIÓN PARA LA PASADA 59 — MEDIR SI EL DEBER SE PROPAGA CUANDO EL CONTENIDO ATRAVIESA UNA
+MÁQUINA. 🥇 Nombro la LEY, no el ejemplo:** *un solo plano, un solo permiso de contenido con atribución
+obligatoria, y DOS poblaciones de artefactos que entregan ese contenido a una persona — (i) los que lo
+entregan VERBATIM y (ii) los que lo entregan TRANSFORMADO por un modelo o por un resumen automático — y
+censar, por separado, cuántos de cada población propagan autoría y licencia HASTA LA SALIDA.*
+**`R58-1` predice que la cita no cae, porque las dos poblaciones ponen el contenido ante un tercero; si
+cae en los transformadores, entonces el deber se percibe atado al FORMATO y no al hecho de redistribuir, y
+eso es una ley nueva y más fuerte.** 🔴 **Es la pregunta que decide el `Patrón 65`:** si nadie propaga tras
+transformar, el `provenance carrier` es un entregable vendible; si todos propagan, ya está resuelto y el
+patrón sobra.
+⚠️ **Ramas indecidibles PRE-DECLARADAS, por la obligación 6:** (a) el umbral de población **se fija por
+potencia sobre el tamaño real del plano, NO en 5** — y se escribe en el sobre antes de contar; (b) **hay
+que verificar que las dos poblaciones entregan al MISMO tipo de destinatario** (persona final, no otro
+programa), o el par no aísla nada; (c) **clasificar verbatim-contra-transformado ANTES de mirar la
+propagación**, con la regla escrita, **y por ÁRBOL, no por descripción** (`R58-3`).
+
+⚠️⚠️ **Y la meta-lección, honrada por DECIMOCTAVA pasada consecutiva: NOMINAR LA LEY, NO EL EJEMPLO.** La
+57 nombró una forma —*dos tipos de artefacto, permiso constante*— y dejó libres el plano y el deber, y eso
+permitió medir un plano virgen (**`wikivoyage`, `unesco`, `world heritage`, `geonames`, `wikidata`: 0
+apariciones en 57 pasadas**) en vez de relitigar uno medido. 🥇 **Y la libertad volvió a pagar exactamente
+igual que en la 57: al no estar atado a un ejemplo, pude elegir un permiso COMPARTIR-IGUAL —ni abierto ni
+restrictivo, sino PROPAGANTE— que es el único régimen capaz de distinguir «citar» de «tener que citar».**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** el **contenido de guía bajo compartir-igual y el hueco de la
+  licencia (esta pasada, 58)**, el permiso del dato aeronáutico y los tres locus (57), la licencia del
+  dato ferroviario británico (56), el padrón de aeronaves civiles (55), la alegación ambiental (54), los
+  derechos del pasajero ferroviario (53), la franja aeroportuaria (52), el intervalo de superficie (51),
+  el intercambio de distribución (50), la habilitación del visitante (49), la clasificación hotelera (48),
+  los derechos del pasajero aéreo (47), el certificado de vacunación (46), el tiempo de conducción (45),
+  la garantía de pago (44), la piscina (43), el objeto perdido (42), el cupo de visitante (41), turismo
+  médico (40), traslado del paciente vivo (39), cupo de peregrinación (38), teleférico (37), sustracción
+  de menores (36), traslado de restos (35), propina (34), seguridad edilicia (33), menor no acompañado
+  (32), devolución de impuesto (31), precio total (30), especie protegida (29), animal vivo (28), pasivo
+  de fidelización (27), ruido aeroportuario (26), compensación por disrupción (25), tiempo compartido
+  (24), dato anticipado de carga (23), franja (22), tributo de pernoctación (21), ancla de confianza (20),
+  crucero (18), custodia de fondos (15), y la unidad regulada / número STR (13).
+- **SATURADOS, no extraer más del nombre:** los heredados (`darwin`, `rail`, `train`, `gtfs`, `OGL`,
+  `AIP`, `CIF`, `TRUST`, `openaip`, `notam`, `aixm`, `aeronautical information`), **y nuevos: `travel
+  agent AI MCP` (584, encabezado por `OrcaReplay`, 1.311★, que es DEPURACIÓN DE AGENTES —*«time travel»*—
+  y no viaje) y `travel guide offline` (122, mezcla de guías reales y apps de un solo autor).**
+
+### 🔎 Censo de ruido #148–#152 — un nombre acuñado que NO colisiona, y el homónimo de «time travel»
+
+- **#148 — `wikivoyage` = 150, y la contaminación es BAJA e INTRAFAMILIAR.** 🥇 **Contrasta con todo lo
+  anterior:** el nombre es **compuesto y acuñado**, sin prefijo de proveedor (`OpenAI`+P), sin subcadena
+  del idioma (`CIF`, `OGL`) y sin formato rival (`gtfs`). Lo que ensucia es **su propia familia**:
+  `osmlab/wmf-sitematrix` (lista de wikis), `rene78/Wikidata-Extractor` (OSM/Wikidata),
+  `aishikrehman/AishikBot` (bot de MediaWiki). 🔧 **Ley de censo: la buscabilidad de un dataset es función
+  de cuán ACUÑADO sea su nombre. `openaip` fue devorado por un proveedor posterior; `wikivoyage` es
+  inmune porque nadie más lo quiso.**
+- **#149 — `travel agent AI MCP` = 584, y la posición 2 es `Continuum-AI-Corp/OrcaReplay` (1.311★,
+  Apache-2.0):** *«Time travel for AI agents. Record, replay, fork»*. 🥇 **Homónimo de dominio técnico:
+  «travel» dentro de «time travel».** **Es el segundo repo más estrellado de la consulta y no pertenece al
+  sector.**
+- **#150 — `wikivoyage zim` = 1 repositorio en TODO GitHub.** Menos de diez ⇒ **comprobación de
+  propietario en todas las filas** (obligación de `retail` 54): la única fila,
+  `compagnialingua/SimpleKiwixWikivoyage`, es legítima. **La obligación se cumplió y no halló nada, que
+  también es resultado.** 🔴 **Y el número es el hallazgo: el formato de distribución sin conexión del
+  corpus tiene UN repositorio dedicado frente a 5.556★ de lectores genéricos.**
+- **#151 — `travel agency booking open source` = 7 repositorios en total**, el mayor con **13★**. ⇒ 🥇 **El
+  lado AGENCIA del sector está esencialmente vacío en abierto, frente a 25 resultados y 14.629★ en el lado
+  HOTEL.** **No es ruido: es un mapa de dónde no hay nada que reutilizar.**
+- **#152 — `hotel PMS open source` = 25, y el primero (`QloApps`, 14.629★) es COPYLEFT (OSL-3.0).**
+  🔴 **Ordenar por estrellas en este plano lleva directamente a la licencia que no se puede entregar
+  cerrada**, y las dos alternativas permisivas (`TelivityAI/haip` 66★, `Kamra-PMS/kamra-pms` 137★) están
+  **dos órdenes de magnitud más abajo.** **El ranking por popularidad y el ranking por usabilidad están
+  invertidos.**

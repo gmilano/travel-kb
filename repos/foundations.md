@@ -4939,3 +4939,56 @@ permiso como motivo de silencio: un espejo no tiene código que licenciar y una 
 🔴 **Consecuencia para una propuesta, escrita en una línea:** sobre dato abierto se hereda **el dato** y
 se escribe poco; sobre dato restringido se hereda **el lector** y hay que negociar el dato aparte. **El
 presupuesto cambia de partida, no de tamaño.**
+
+## Añadido 2026-12-14 (pasada 58) — cimientos del contenido de guía, y la pregunta «¿espejo o lector?» resuelta por ÁRBOL
+
+**El plano de esta pasada tiene cimientos de dos clases y la clase se decide leyendo el ÁRBOL, no la
+descripción.** Las 5 filas están vivas (`git ls-remote`, verificado después de escribir) y su licencia se
+leyó por bytes.
+
+| Repo | Estrellas | Licencia (bytes) | Clase | Para qué |
+|---|---|---|---|---|
+| `github.com/kiwix/kiwix-tools` | 1.031★ | **GPL-3.0** | Lector/servidor | `kiwix-serve` y `kiwix-manage`: servir un ZIM de Wikivoyage sin conexión. **Copyleft: no empotrable en producto cerrado** |
+| `github.com/pirate/wikipedia-mirror` | 557★ | **MIT** | Espejo | La receta completa de espejo propio de un wiki de Wikimedia. **Permisiva y la única del tier grande que lo es** |
+| `github.com/baturin/wikivoyage-listings` | 53★ | **GPL + CC BY-SA**, aviso a medida 1.291 B | Extractor | Saca los *listings* (hotel, restaurante, atracción) estructurados. **El único que licencia datos y código POR SEPARADO y por escrito** |
+| `github.com/bcye/structured-wikivoyage-exports` | 2★ | **MPL-2.0**, 16.726 B | Analizador | Volcados → JSON estructurado por árbol. **MPL es copyleft DE FICHERO: se puede combinar con código cerrado** |
+| `github.com/niebert/wtf_parse` | 1★ | **MIT**, 1.074 B | Analizador | Texto MediaWiki → árbol sintáctico abstracto. **La pieza más reutilizable del plano y la de licencia más limpia** |
+
+🔴 **Cinco filas, no diez.** El plano entero son **150 repositorios** y la gran mayoría no son cimientos
+de nadie: tienen 0–4 estrellas y un solo autor. **Se prefiere decir eso a inflar la tabla.**
+
+### 🥇🥇 El hallazgo de método que cambió la mitad de la clasificación
+
+**La DESCRIPCIÓN del repositorio sobre-declara el espejo de forma sistemática.** Clasifiqué 10 repos como
+*espejo* leyendo descripción y nombre; **el árbol movió CINCO a *herramienta*:**
+
+- `baturin/wikivoyage-listings` dice *«Data extracted from Wikivoyage»* y su árbol es
+  `build.gradle | lib | src | tools` — **un programa Java, sin un solo fichero de datos.**
+- `mapsme/travelguide` dice *«Offline travel guides based on Wikivoyage articles»* y su árbol es
+  `android | builder | geocoder | iOS | storage` — **una aplicación.**
+- `nicolas-raoul/OxygenGuide` dice *«Offline world travel guide»* y su árbol entero son **dos scripts**
+  (`all.sh`, `generate_html_guide.py`).
+- `bcye/structured-wikivoyage-exports` se llama *exports* y no embarca **ningún** export.
+- `JaviRamosLab/Wikivoyage-Cuba-map` dice *«Cuban map with info from Wikivoyage»* y es una web.
+
+🥇 **`R58-3`: el autor describe el SUJETO de su repositorio, no su ENTREGABLE.** *«Datos extraídos de
+Wikivoyage»* describe de qué trata el programa, no qué hay dentro del zip. ⇒ 🔧 **Ninguna clasificación
+por papel del artefacto puede hacerse sobre descripciones, y la mitad de ellas estará mal. El árbol es
+barato —`ls-tree` de una raíz— y es el único juez.** Afecta a cualquier censo de esta flota que haya
+clasificado por descripción.
+
+### 🔴 Y un defecto MÍO que cazó la obligación 1, en su primera pasada de vigencia
+
+`nicolas-raoul/OxygenPump` **tiene DOS ficheros de licencia** —
+**`license-of-the-wikicode.txt` (20.796 B, el permiso del DATO)** y
+**`license-of-this-script.txt` (35.068 B, GPL-3.0, el permiso del CÓDIGO)** — y es **el artefacto que
+mejor separa los dos locus de todo el plano. Mi lector informó `NONE-IN-ROOT`:** su patrón, aunque
+insensible a mayúsculas, exigía que el fichero **se llamara** `licen[cs]e`/`copying`.
+
+🥇 **Lo cazó la obligación 1 de esta pasada —*todo recuento de ausencia se publica con el listado crudo al
+lado*— que yo heredé de la 57 y apliqué a mi propio instrumento.** El contador decía cero y el árbol
+impreso al lado enseñaba dos ficheros de licencia. 🔴 **Es la tercera pasada consecutiva con un fallo de
+sonda, y la segunda consecutiva en que lo detecta un control heredado y no uno mío.** 🔧 **Obligación
+nueva: el patrón de licencia tiene que ser `*licen[cs]e*` / `*copying*` como SUBCADENA, no como nombre
+completo** — y el `35.068 B` de este fichero es, de propina, **el GPL-3.0 más corto que ha medido la
+flota.**

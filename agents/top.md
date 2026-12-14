@@ -4938,3 +4938,46 @@ ejemplo: si hubiera encontrado tres, habría escrito tres.
   nueve agentes de arriba son MIT o Apache-2.0 **sobre inventarios y catálogos cuyos términos ninguno
   declara**. Un `LICENSE` MIT cubre el código del cliente, **no la tarifa, ni el anuncio, ni el espacio
   aéreo que el cliente descarga.** Es el hueco que esta pasada midió en 23 de 23.
+
+## Añadido 2026-12-14 (pasada 58) — agentes de viaje con la licencia LEÍDA POR BYTES, y una fila que el badge habría descartado
+
+**Todas las licencias de esta sección se leyeron con `git clone --filter=blob:none` + `ls-tree` +
+`cat-file`.** Ninguna sale de un badge ni de un resumen de búsqueda: la pasada 57 dejó la obligación 12
+—*desconfiar del resumen cuando afirma una licencia*— y esta pasada vuelve a cobrársela (abajo).
+**Las 5 filas tienen repo vivo verificado con `git ls-remote` DESPUÉS de escribirlas.**
+
+| Agente | Repo | Estrellas | Licencia (bytes) | Qué aporta a un encargo |
+|---|---|---|---|---|
+| Azure AI Travel Agents | `github.com/Azure-Samples/azure-ai-travel-agents` | 485★ | **MIT**, `LICENSE.md` 1.140 B | Multiagente de empresa desplegable en Container Apps: el andamiaje más completo y el único con pedigrí de proveedor |
+| MCP Google Map | `github.com/cablate/mcp-google-map` | 512★ | **MIT**, 1.063 B | 18 herramientas MCP (lugares, rutas, geocodificación) + 3 skills: la capa de mapa que ninguno de los otros trae |
+| Trip.com Deals Plugin | `github.com/Trip-com-Group/trip-deals-plugin` | 49★ | **Apache-2.0**, 11.358 B | Inventario REAL de hotel y vuelo de una OTA, publicado por la propia OTA: el único con oferta comprable detrás |
+| Trip Planner Agent | `github.com/tonykipkemboi/trip_planner_agent` | 142★ | **MIT** | Tripulación CrewAI de itinerario: el patrón más copiado del plano, útil como línea base |
+| Travel Guidebook | `github.com/geekjourneyx/travel-guidebook` | 100★ | **MIT**, 1.068 B | Skill de maquetación de guías: el extremo de presentación, que es donde casi todos los planificadores se quedan cortos |
+
+**Son cinco filas y son cinco agentes reales.** No se rellena hasta un número redondo: el mínimo del
+encargo son 5 y hay 5 que superan la verificación por bytes y por `ls-remote`.
+
+### 🔴 La fila que el badge habría tirado, y es la más cara del plano
+
+**`LetsFG/LetsFG` — 2.334★, badge `NOASSERTION`, bytes MIT.** No va arriba porque su licencia necesita un
+párrafo, no una celda. El fichero mide **2.173 B**: el cuerpo MIT **literal** (titular
+*MENTAL BALANCE sp. z o.o.*, Polonia ⇒ **EMEA**) seguido de un **`COMMERCIAL USE ADDENDUM`** que dice
+*«The MIT License above grants full rights for personal and commercial use of the Software»* y a renglón
+seguido **pide 1 % del valor de cada reserva**, mínimo 1 USD, por Stripe Connect, *«if you integrate
+LetsFG's booking functionality into a product or service offered to third parties»* — que es,
+exactamente, lo que hace una consultora.
+
+🥇🥇 **Es una QUINTA causa de desacuerdo badge/bytes, y la TERCERA dirección que encuentra la flota.**
+`retail` 54 dejó dos: cuerpo permisivo con reserva (**usable**) y aviso propietario en un fichero llamado
+`LICENSE` (**inusable**). Ésta es **permisiva con PETICIÓN COMERCIAL**: jurídicamente usable, y con una
+contraparte que ha escrito por adelantado lo que va a pedir. 🔧 **Y por eso la respuesta correcta es
+NUEVA: no se escala a legal —legal dirá «MIT, adelante»— se escala a COMERCIAL.** Un escáner de
+dependencias marcaría *«licencia desconocida»* y un abogado lo desbloquearía, y **los dos se habrían
+perdido el 1 %.**
+
+**Lo que el repositorio además declara de sí mismo, y conviene leer antes de proponerlo:** *«The
+connectors interact with airline websites through your AI agent, on your behalf … the same way a human
+would search for flights in a browser»*. **Es raspado de web de aerolínea declarado por el propio autor.**
+No se recomienda para un encargo sin revisar los términos de uso de cada aerolínea: **la licencia del
+código no concede permiso sobre el sitio del tercero**, que es el mismo error de nivel que esta KB lleva
+cuatro pasadas documentando.
