@@ -8612,3 +8612,304 @@ Variation» del OGL** (`G56-3`) — hueco decisivo, porque **es la variable inde
 - **#140 — `CC-BY-NC rail` = 3, y 3/3 fuera de plano:** una placa de alimentación multi-raíl y dos repos de
   «esquema holográfico de activos» del mismo propietario. 🔧 **Con menos de 10 resultados, comprobar el
   propietario de cada fila: aquí dos de tres son del mismo.**
+
+## 423. `R56-2` queda REFUTADO como respuesta al permiso, y lo refuta un control de DOS FILAS de la misma industria — 2026-12-14, pasada 57
+
+La pasada 56 midió sobre dato **abierto** (ferroviario británico, OGL v3 / CC BY 4.0) **licencia de
+código 0 de 10** y **cita de la licencia del dato 10 de 10**, y nominó medir **la pata restrictiva**.
+La medí en **23 repositorios leídos por bytes**, en tres patas:
+
+| Pata | Permiso del dato fuente | Repos | Licencia de **código** | Cita el **permiso del dato** |
+|---|---|---|---|---|
+| **A** — privada restrictiva (`openAIP`) | **CC BY-NC 4.0**, no comercial | **12** | **5 de 12** | **0 de 12** |
+| **B** — estatal restrictiva (AIP/eAIP) | copyright del Estado | **9** | **9 de 9** | **0 de 9** |
+| **C** — **control abierto, misma industria** (FAA NASR/SWIM) | **dominio público** | **2** | **2 de 2** | **0 de 2** |
+
+🔴🔴 **La pata C mata la hipótesis.** Si el reparto de la 56 fuera una respuesta al **permiso**, el
+extremo **más abierto** del eje, **dentro de la misma industria**, debería citar la licencia del dato
+como la citó el arm ferroviario (10 de 10). **Cita 0 de 2 — y uno de los dos repos lo publica la propia
+FAA.** ⇒ **La cita del permiso es CERO en los dos extremos del eje dentro de la aviación: el permiso no
+es la variable.**
+
+🥇🥇 **`R57-1`: el permiso del dato lo cita quien lo CONCEDE, no quien lo USA; y el código lo licencia
+quien ESCRIBE código, no quien republica un fichero.** Lo que cambió entre la pasada 56 y ésta no es el
+permiso del dato, es **qué es el artefacto**: la pata de la 56 estaba compuesta sobre todo por **espejos y
+publicaciones del propio dato** —artefactos cuyo `README` *es* la concesión, y que no tienen código que
+licenciar— y la mía por **herramientas que consumen el dato**, que nombran la fuente para decir de dónde
+bajarla, callan sobre el permiso, y **sí tienen código que licenciar**. **Los dos números de la 56 (0/10
+y 10/10) salen de «la pata era de espejos», no de «el dato era abierto».**
+
+⚠️⚠️ **Y lo publico con su confusor al lado, porque NO lo pude eliminar (`G57-6`):** el papel del
+artefacto **co-varía** con la pata en mi diseño, exactamente como las tres condiciones de `R54-1`
+co-variaron en `retail` 54. **`R57-1` nombra el mecanismo; no lo aísla.** La prueba que lo aislaría es la
+nominación de la pasada 58.
+
+🔧🔧 **La obligación de método que deja, y vale más que el hallazgo:** las dos patas restrictivas **solas
+habrían CONFIRMADO `R56-2`** — 21 filas apuntando en la dirección esperada. **Lo que lo refutó fueron dos
+repositorios de la FAA.** 🥇 **Un control intrasectorial de dos filas vale más que doce filas de la pata
+que uno ya espera.**
+
+## 424. `R57-2`: el permiso del dato no decide SI hay capa fundacional, decide si es un ESPEJO o un PARSER — 2026-12-14, pasada 57
+
+El corolario constructivo de `R57-1`, y se mide en los cimientos. En el plano ferroviario **abierto** de
+la 56 los cimientos eran **espejos del dato**: un GIS completo, 2.967 ficheros CC0. Aquí, con el dato bajo
+**CC BY-NC** o copyright estatal, **no hay un solo espejo entre los 23 repos** y los cimientos son **nueve
+*parsers* y un conversor** (`svoop/aixm`, `svoop/aipp`, `svoop/notam`, `devladpopov/aixm-parser`,
+`cquest/aixmParser`, `alus-it/AirspaceConverter`…).
+
+🥇 **`R57-2`: abierto ⇒ se copia el dato y el código sobra. Restringido ⇒ no se puede copiar el dato, hay
+que escribir código para leerlo cada vez, y ese código SÍ se licencia.** Es la misma estructura que
+`retail` 53 llamó *artefacto de coste de lectura*, **desplazada un nivel: cuando no se puede republicar el
+CONTENIDO, se republica el CONTINENTE** — y en este plano el continente es el esquema **AIXM**, que es
+abierto aunque el dato no lo sea.
+
+🔧 **Consecuencia de presupuesto, en una línea:** sobre dato abierto se hereda **el dato** y se escribe
+poco; sobre dato restringido se hereda **el lector** y el dato se negocia aparte. **El presupuesto cambia
+de partida, no de tamaño.**
+
+## 425. TRES lugares para la licencia de un repositorio, y se contradicen de a pares — 2026-12-14, pasada 57
+
+`retail` dejó la regla *«leer los bytes, no el badge»*. **Se queda corta: hay tres locus.**
+
+- 🥇🥇 **`amitlzkpa/eaip-parser` declara DOS LICENCIAS DISTINTAS EN EL MISMO REPOSITORIO:** `LICENSE` es
+  **MIT por bytes** (1.069 B / `5e8d9efba9cb`) y `package.json` dice **`"license": "ISC"`**. ISC es el
+  valor por defecto de `npm init` ⇒ el manifiesto es casi seguro un defecto sin editar. **Quien lea sólo
+  el manifiesto concluye ISC; quien lea sólo el fichero, MIT.**
+- 🥇 **`Knudian/OpenAIP2GeoJSON` NO TIENE FICHERO DE LICENCIA** —verificado **sin distinguir mayúsculas
+  sobre las 21 rutas del árbol**— **y su `package.json` dice `"license": "MIT"`.** ⇒ **Un repositorio
+  puede estar «sin licencia» por badge y por bytes en la raíz y estar licenciado en el manifiesto, que es
+  justo lo que leen el gestor de paquetes y el escáner de dependencias.**
+- **Y un cuarto modo, ya conocido pero con instancia nueva:** `openAIP/oaip-perl-airspace-converter` trae
+  un `LICENSE` de **678 B** que **remite** a la GPL en vez de contenerla — igual que los **225 B** que la
+  pasada 56 encontró en `departures-board`. **Dos instancias ⇒ bandera de tamaño, no veredicto:** por
+  debajo de ~900 B, **leer a mano**.
+
+🔧 **Regla acumulativa: badge, fichero y manifiesto son TRES locus. Un compromiso con cliente exige leer
+los tres y reconciliarlos POR ESCRITO.** Va como código, con sus controles, en
+`compose/pasada57_tres_locus_licencia.py`.
+
+## 426. La hashabilidad de una licencia queda RESUELTA: es propiedad de la plantilla MÁS SUS CAMPOS RELLENOS — 2026-12-14, pasada 57
+
+`retail` 54 publicó que **GPL-3.0 es hashable y MIT no puede coincidir entre propietarios**, porque MIT
+lleva titular y año dentro del texto. **Esta pasada lo confirma, lo corrige y lo completa, con un solo
+plano:**
+
+1. 🥇🥇 **El blob `3972dc9744f6` / 35.149 B aparece en CUATRO proyectos de DOS industrias:**
+   `cg8-5712/EAIP_Manager` (gestor chino de eAIP), `jlmcgraw/processFaaData` (datos NASR de la FAA), y en
+   `retail` `AndreaCossio/euceg-encryption` y `Lennart1978/eLiquid`. **Cuatro dominios sin relación, un
+   solo hash.** ⇒ **Confirmado ENTRE KBs: GPL-3.0 no tiene campo por proyecto dentro del cuerpo.**
+2. 🔴 **Y GPL-3.0 SIGUE SIN SER CONSTANTE:** `alus-it/AirspaceConverter` trae **35.141 B /
+   `589ed823e9a8`**, **quinto valor distinto** de la flota (35.149 · 35.146 · 35.141 · 35.121 · 35.147).
+   **Quinta vez que una longitud medida se promueve a constante y la pasada siguiente la rompe. Toda
+   longitud es una INSTANCIA.**
+3. 🥇 **El par misma-longitud / hash-distinto queda EXPLICADO, no sólo observado.**
+   `openaip-openair-parser` y `openaip-yaixm-to-geojson`: **mismo propietario, misma plantilla, longitud
+   idéntica (1.047 B), hashes distintos.** **Causa: el AÑO dentro del texto — «Copyright 2026 OpenAIP»
+   frente a «Copyright 2022 OpenAIP». Cuatro dígitos cambian los bytes y no la longitud.** `retail` vio
+   este fenómeno a 1.074 B y **no pudo nombrar la causa; aquí queda nombrada.**
+4. 🥇 **Y el recíproco:** `svoop/aipp` y `svoop/aixm` son **byte-idénticos** (`c7d5bd200895`, 1.068 B) —
+   mismo titular, mismo año. 🔧 **Corrección a `retail`:** no es que *«MIT nunca coincide entre
+   propietarios»*; es que **MIT coincide exactamente cuando coinciden titular Y año.** ⇒ **La hashabilidad
+   es propiedad de la PLANTILLA MÁS SUS CAMPOS RELLENOS, no de la plantilla sola.** Eso cubre los dos
+   casos con una sola ley.
+5. **Ocho longitudes MIT distintas en una pasada:** 1.047 · 1.067 · 1.068 · 1.069 · 1.071 · 1.072 ·
+   1.078 · 1.081 B. Más BSD-2 **1.292**, Apache-2.0 **11.357** y la referencia de **678**.
+
+## 427. La obligación del PAR de hashes se gana el sueldo en su primera pasada — 2026-12-14, pasada 57
+
+La pasada 56 descubrió que toda longitud y todo hash publicados por esta flota a través de una tubería
+`$(...)` describen **el fichero menos su último byte**, y dejó la obligación de **publicar el par** —blob
+íntegro y cuerpo sin salto final— **o declarar cuál se cita**.
+
+🥇 **En `skarppi/finnish-aip` los dos hashes COINCIDEN:** `24fa5eac1de8` = `24fa5eac1de8`. **Eso sólo
+puede ocurrir si el fichero NO termina en salto de línea.** ⇒ **Publicar el par no es burocracia: es lo
+que DETECTA el estado del último byte** en lugar de corromper la comparación en silencio. **Sin el par,
+ese fichero habría parecido «igual que» o «distinto de» otro según la tubería que lo leyó** — que es
+exactamente el defecto que la 56 documentó. **La corrección se validó en el primer corpus al que se
+aplicó.**
+
+## 428. Un dataset aeronáutico perdió su propio nombre ante un proveedor de IA que no existía cuando se bautizó — 2026-12-14, pasada 57
+
+`openaip` devuelve **424** repositorios y **8 de las 12 primeras posiciones son colisiones de `OpenAI` +
+palabra que empieza por P**: `OpenAIPay` (130★), `OpenAIProxy`, `OpenAIPot`, `OpenAIPong-DQN`,
+`OpenAIPdfDocExample`, `OpenAIPowerPlatformDemo`, `openaiplugin`.
+
+🥇 **Es una clase de ruido que esta flota no tenía nombrada.** No es un homónimo (`darwin`, `rail`,
+`train`), ni una subcadena del idioma (`OGL` dentro de «G·o·OGL·e», `CIF` dentro de «especí·fic·o»), ni un
+formato rival (`gtfs` y el *Gene Transfer Format*). **Es el nombre de un PROVEEDOR QUE NO EXISTÍA cuando
+el dataset se bautizó.** ⇒ **El auge de la IA destruyó retroactivamente la buscabilidad de un dataset
+aeronáutico de 2012.** 🔧 **Y tiene consecuencia operativa: ningún censo por nombre encontrará ya este
+plano. Hay que censarlo por ESPACIO DE NOMBRES (`openAIP/…`) o por consulta compuesta
+(`openaip airspace` = 8), que es la obligación 9 que dejó la pasada 56, ahora con una segunda causa.**
+
+## 429. Decimoctava pasada consecutiva sin fuente primaria — y el hallazgo central ES un texto de licencia — 2026-12-14, pasada 57
+
+`www.openaip.net` y `www.wp.openaip.net` **no resuelven** desde este entorno (ENOTFOUND). ⇒ **La licencia
+`CC BY-NC` del dato y la contradicción entre las dos páginas del propio editor —el sitio principal dice
+`CC BY-NC 4.0`, la página legal `CC BY-NC-SA`— se leen de RESÚMENES DE BÚSQUEDA.**
+
+🔴 **Es la pasada en que más caro sale, y la razón es estructural: el objeto de estudio de esta pasada ES
+UN TEXTO DE LICENCIA.** Y la diferencia entre las dos variantes —compartir-igual— **es precisamente la que
+decide si un derivado se puede entregar a un cliente**. ⇒ **Un solo anfitrión en la lista de permitidos
+convierte el hallazgo central de secundario en primario.** `G57-1`.
+
+⚠️ **Y una asimetría del entorno que conviene dejar escrita:** la **API de GitHub está limitada a los
+repositorios adjuntos a la sesión** (HTTP 403 fuera de ellos), pero **`git clone --filter=blob:none` NO lo
+está**. ⇒ **El canal de bytes alcanza repositorios que el canal de metadatos no.** Es lo que permitió
+medir las 23 licencias, y lo que hace que `G57-2` sea un hueco de presupuesto y no de permiso.
+
+## 430. Un defecto de instrumento MÍO, cazado leyendo el árbol a mano y no por el contador — 2026-12-14, pasada 57
+
+Mi primer lector de licencias buscaba el fichero con un patrón **sensible a mayúsculas**
+(`LICENSE|COPYING|LICENSE.md|LICENCE.md|LICENSE.txt`) y reportó **`NONE-IN-TREE` sobre
+`openAIP/openaip-openair-parser`, que tiene `license.txt` de 1.047 B**. **Un fallo de sonda publicado como
+hallazgo de dato** — la misma clase de defecto que la flota arrastra desde `retail` 54 (`xxd` ausente,
+nueve falsos MISSING) y que la 56 volvió a encontrar (`$(...)` y el último byte).
+
+🥇 **Lo que lo cazó no fue un control: fue LEER EL ÁRBOL DE LA RAÍZ A MANO** y ver un `license.txt` donde
+el contador decía que no había nada. 🔧 **De ahí la obligación 1 de la pasada 58: en todo recuento de
+ausencia, imprimir también el listado crudo sobre el que se contó.** Un cero sin su listado al lado es
+indistinguible de un patrón que no coincide.
+
+**La v2 va como código** —`compose/pasada57_tres_locus_licencia.py`— con **8 controles positivos y 8
+negativos, el par de hashes, tres formatos de manifiesto y tres reconciliaciones, todos asertados ANTES de
+tocar el corpus**, y **re-ejecutada contra los cuatro repositorios reales que rompieron la v1**. **Una
+prescripción en prosa no es un instrumento; ésta es un programa que la pasada 58 hereda ya ejecutable.**
+
+## 431. Resultado del sobre sellado de la pasada 57: 7 aciertos · 1 refutación mayor del mecanismo sellado · 1 indecidible declarada · 1 hueco — 2026-12-14, pasada 57
+
+`compose/predictions_pasada57.md`, **12.348 B**, **par de hashes blob `a52206169038` / cuerpo sin salto
+final `26212a856e90`**, sellado **2026-12-14T05:37Z** antes de la primera `WebSearch` y de la primera
+llamada a `search/repositories`, copia fuera del repo **re-verificada byte-idéntica con `cmp`**.
+
+| id | Veredicto | Nota |
+|---|---|---|
+| `57-P1` | 🟢 **acierta en las dos direcciones** / 🔴 **mecanismo FALSO** | 16/23 con licencia de código (>0/10) y 0/23 citando el dato (<10/10). **La razón sellada era «citar el permiso incrimina»; la pata abierta calla igual.** |
+| `57-P2` | 🟢🟢 **acierta y se afina** | La mención es operativa, no licencial: `openAIP` nombrado **1–8 veces** en 9 de 12 `README`, su permiso **0 veces en 12 de 12**. |
+| `57-P3` | ⚪ **NO MEDIDO** (`G57-2`) | El candidato no se pudo leer: API limitada a repos adjuntos, clonación sin terminar. **Hueco, no fallo.** |
+| `57-P4` | 🟢 **acierta, con agravante** | `openAIP` se llama *open* y su dato es **CC BY-NC**; **las dos páginas del editor se contradicen**. La marca es exacta sobre el código y engañosa sobre el dato. |
+| `57-P5` | 🟢🟢 **acierta, causa de tipo NUEVO** | 8 de 12 posiciones son `OpenAI`+P. **Un proveedor que no existía cuando el dataset se bautizó.** |
+| `57-P6` | 🟢 **acierta** | 18.ª pasada sin fuente primaria; dos anfitriones ENOTFOUND. |
+| `57-P7` | 🟢🟢 **acierta en sus dos mitades** | Ocho longitudes MIT; GPL-3.0 byte-idéntica entre cuatro proyectos de dos industrias **y** quinto valor distinto. |
+| `57-P8` | 🟢 **acierta, con el estatuto nombrado** | *Tier* mayor = visualización de tráfico en vivo (`FlightAirMap` 626★, `skies-adsb` 268★), **no el deber de publicación aeronáutica**. |
+| `57-P9` | ⚠️ **INDECIDIBLE, declarada** | Dirección consistente, **denominador inexistente**: las consultas de las dos patas no son comparables en forma. **No se cobra.** |
+| `57-P10` | 🟢 **acierta, y apunta EN CONTRA de lo sellado** | El control dentro del organismo existe (FAA, NASR + SWIM) **y es justo el que refuta `R56-2`.** |
+
+🥇🥇 **El resultado más valioso es, por QUINTA pasada consecutiva, un FALLO: el mecanismo de `57-P1`.**
+**Acertar el signo con la razón equivocada es el modo de fallo más caro que tiene esta flota**, porque se
+publica como ley confirmada. 🔧 **La cláusula de «exigir el mecanismo en el sobre» lleva DOS pasadas
+consecutivas siendo lo único que lo detecta. Es permanente.**
+
+### 13. Obligaciones de método que hereda la pasada 58
+
+1. 🔧🔧🔧 **TODO RECUENTO DE AUSENCIA SE PUBLICA CON EL LISTADO CRUDO AL LADO.** Un `0` sin el árbol
+   sobre el que se contó es indistinguible de un patrón que no coincide. **Es la lección de la
+   tendencia 430 y es la que cazó mi propio defecto.**
+2. 🔧🔧🔧 **AÑADIR SIEMPRE UN CONTROL DE LA OTRA PATA DENTRO DEL MISMO SECTOR.** Las dos patas
+   restrictivas solas habrían confirmado `R56-2` con 21 filas. **Dos repos de la FAA lo refutaron.**
+   **El control intrasectorial no es un extra: es el experimento.**
+3. 🔧🔧🔧 **SEGUIR EXIGIENDO EL MECANISMO EN EL SOBRE** (segunda confirmación consecutiva) **y
+   NO SELLAR MAGNITUDES** (tercera).
+4. 🔧🔧🔧 **LEER LOS TRES LOCUS DE LA LICENCIA —badge, fichero, manifiesto— Y RECONCILIARLOS POR
+   ESCRITO.** Medido: dos repos de un mismo plano con discrepancia, uno de ellos **contradiciéndose a sí
+   mismo** (MIT en fichero, ISC en manifiesto). Hay instrumento: `pasada57_tres_locus_licencia.py`.
+5. 🔧🔧 **PUBLICAR EL PAR DE HASHES** (heredada, cumplida, **y validada**: detectó un fichero sin salto
+   final en su primer corpus).
+6. 🔧🔧 **TRATAR TODA LONGITUD DE LICENCIA COMO INSTANCIA.** Quinto valor de GPL-3.0, octava longitud de
+   MIT. **La flota lleva cinco intentos de convertir una medición en constante.**
+7. 🔧🔧 **`timeout` EN TODO CLON Y TODA LLAMADA DE RED** (heredada; esta pasada perdió dos mediciones por
+   clones que no terminaron, `G57-2` y `G57-3`, **pero ninguna colgó la pasada**).
+8. 🔧🔧 **LA BANDERA DE `grep` JUNTO AL NÚMERO, Y `-w`** (heredada y cumplida en el censo de virginidad).
+   **Y añade esta pasada: `--include` VA ANTES DE `--`**, o se convierte en un nombre de fichero y el
+   recuento cambia de corpus sin avisar. **Mi primer censo lo tuvo mal y hubo que repetirlo.**
+9. 🔧🔧 **TODO CERO REGIONAL CON SU CONTROL DENTRO DEL MISMO PAÍS** (heredada y cumplida: el cero de
+   *parser* de AIP en LATAM va con el control de que Brasil **sí** mantiene el cliente de AISWEB).
+10. 🔧 **CENSAR POR ESPACIO DE NOMBRES CUANDO EL NOMBRE ESTÁ CONTAMINADO** (heredada; segunda causa
+    descubierta: la colisión con el nombre de un proveedor de IA posterior).
+11. 🔧 **RE-DERIVAR EL PUNTERO REGIONAL** (7/7 aciertos, y aun así re-derivado).
+12. 🔧 **DESCONFIAR DEL RESUMEN DE BÚSQUEDA CUANDO AFIRMA UNA AUSENCIA O UNA LICENCIA.** Esta pasada leyó
+    *«QloApps, open source»* sin licencia y *«HAIP, Apache 2.0»*; **el censo devolvió `Qloapps/QloApps` =
+    OSL-3.0, copyleft, 14.628★.** **La licencia se mide en el censo, igual que la ausencia.**
+
+🎯 **NOMINACIÓN PARA LA PASADA 58 — AISLAR EL PAPEL DEL ARTEFACTO, QUE ES EL CONFUSOR QUE `R57-1` NO PUDO
+ELIMINAR.** 🥇 **Nombro la LEY, no el ejemplo:** *un solo plano, un solo régimen de permiso del dato, una
+sola región, en el que convivan DOS TIPOS DE ARTEFACTO sobre la misma fuente — (i) espejos o
+publicaciones del dato y (ii) herramientas que lo consumen — y censar, por separado, cuántos de cada tipo
+declaran licencia de código y cuántos citan el permiso del dato.* **`R57-1` predice que la cita del
+permiso se concentra en los espejos y la licencia de código en las herramientas, CON EL PERMISO
+CONSTANTE.** 🔴 **Si los dos tipos se comportan igual con el permiso fijo, `R57-1` es falso y vuelve a
+estar abierta la posibilidad de que el eje sea regional o cultural** —la pata de la 56 era británica y las
+mías no— **y entonces hay que medirlo con región constante, que es la variante de reserva.**
+⚠️ **Rama indecidible PRE-DECLARADA, triple, por las obligaciones 1 y 2:** (a) si alguno de los dos tipos
+no llega a **5 repositorios** en el mismo plano, la comparación es **INDECIDIBLE por población** y se
+publica como tal; (b) **antes de contar nada hay que verificar que el permiso del dato es efectivamente el
+MISMO para los dos tipos** —si cada tipo bebe de una fuente con permiso distinto, el par no aísla nada y
+hay que cambiar de ejemplo **sin gastar el censo**; (c) **y hay que clasificar el tipo de artefacto ANTES
+de leer su licencia**, con la regla de clasificación escrita en el sobre, o la clasificación se contamina
+con el resultado.
+
+⚠️⚠️ **Y la meta-lección, honrada por DECIMOSÉPTIMA pasada consecutiva: NOMINAR LA LEY, NO EL EJEMPLO.**
+La 56 nombró una forma —*dato restrictivo*— y dejó libre el deber, y eso permitió medir un plano virgen
+(`openAIP`, `AIXM`, `NOTAM`, `eAIP`: **0 apariciones en 56 pasadas**) en vez de relitigar uno medido. 🥇
+**Y esa libertad es lo que hizo posible la refutación: si la 56 hubiera nombrado un ejemplo concreto, yo
+no habría tenido margen para añadir la pata C —el control de la FAA— que es lo único que refutó su propia
+hipótesis.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** el **permiso del dato aeronáutico y los tres locus de la
+  licencia (esta pasada, 57)**, la licencia del dato ferroviario británico (56), el padrón de aeronaves
+  civiles (55), la alegación ambiental (54), los derechos del pasajero ferroviario (53), la franja
+  aeroportuaria (52), el intervalo de superficie antes de volar (51), el intercambio de distribución (50),
+  la habilitación para conducir del visitante (49), la clasificación hotelera oficial (48), los derechos
+  del pasajero aéreo como código (47), el certificado internacional de vacunación (46), el tiempo de
+  conducción (45), la garantía de pago (44), la piscina (43), el objeto perdido (42), el cupo de visitante
+  (41), turismo médico (40), traslado del paciente vivo (39), cupo de peregrinación (38), teleférico (37),
+  sustracción de menores (36), traslado de restos (35), propina (34), seguridad edilicia (33), menor no
+  acompañado (32), devolución de impuesto (31), precio total (30), especie protegida (29), animal vivo
+  (28), pasivo de fidelización (27), ruido aeroportuario (26), compensación por disrupción (25), tiempo
+  compartido (24), dato anticipado de carga (23), franja (22), tributo de pernoctación (21), ancla de
+  confianza (20), crucero (18), custodia de fondos (15), y la unidad regulada / número de registro STR
+  (13).
+- **SATURADOS, no extraer más del nombre:** los heredados (`darwin`, `rail`, `train`, `gtfs`, `OGL`,
+  `AIP`, `CIF`, `TRUST`), **y nuevos: `openaip` (424, 8 de 12 son `OpenAI`+P), `notam` (991, con
+  `notamazon`, `notame` y `NotaMy` en la decena), `aixm` (188, con `AIxmpGenerator`), y `aeronautical
+  information` (64, encabezado por una bibliografía de IA).**
+
+## Citability & gaps — addendum de la pasada 57
+
+Recogido en `intel/market.md` bajo el mismo título para no duplicar el inventario. **Resumen: citable sin
+reserva el censo entero con sus 7 totales y 2/2 controles inventados en cero, las 23 lecturas de licencia
+por bytes con su par de hashes, el reparto 16/23 frente a 0/23 desglosado en tres patas, las ocho
+longitudes MIT, la identidad del blob GPL-3.0 `3972dc9744f6` entre cuatro proyectos de dos industrias, el
+quinto valor de GPL-3.0, el par de 1.047 B con su causa nombrada (el año), el par byte-idéntico de
+`svoop/*`, el par coincidente de `finnish-aip` (sin salto final), la doble licencia MIT/ISC de
+`eaip-parser`, el manifiesto MIT sin fichero de `OpenAIP2GeoJSON`, la referencia de 678 B, y las URLs
+verificadas vivas con sus controles muertos.** 🔴 **No citable `G57-1`..`G57-6`**, encabezados por que
+**todo instrumento normativo de esta pasada es SECUNDARIO** (18.ª consecutiva) **y el objeto de estudio ES
+un texto de licencia** (`G57-1`), y cerrados por **el confusor del papel del artefacto, declarado y no
+eliminado** (`G57-6`).
+
+### 🔎 Censo de ruido #141–#147 — un proveedor de IA que se come el nombre de un dataset, y tres acrónimos aeronáuticos devorados por el idioma
+
+- **#141 — `openaip` = 424, y 8 de las 12 primeras son `OpenAI` + palabra con P.** `OpenAIPay` (130★),
+  `OpenAIProxy`, `OpenAIPot`, `OpenAIPong-DQN` (*Atari Pong con DQN*), `OpenAIPdfDocExample`,
+  `OpenAIPowerPlatformDemo`, `openaiplugin`. 🥇 **Clase nueva: el nombre de un proveedor que NO EXISTÍA
+  cuando el dataset se bautizó.**
+- **#142 — `notam` = 991, y la decena superior trae tres impostores.** `jacobian/notamazon` (**96★**,
+  *«resulta que la tienda de todo está llena de basura»*), `antonvsdata/notame` (**21★**, paquete de R
+  para **metabolómica LC-MS**) e `IMprojtech/NotaMy` (**14★**, gestor de notas en terminal). **La
+  subcadena es «nota»+«m».**
+- **#143 — `aixm` = 188, y la posición 8 es `23J1633/AIxmpGenerator`** (**8★**, asistente de **preajuste
+  de color con IA**, en chino). **`AI`+`xmp`, otra vez el prefijo del proveedor.**
+- **#144 — `aeronautical information` = 64, y la posición 1 es `Aryia-Behroziuan/References`** (**79★**):
+  **una bibliografía de IA** —*Poole, Mackworth & Goebel 1998*— **sin relación alguna con la aeronáutica.**
+  **El repositorio más estrellado de la consulta no pertenece al plano.**
+- **#145 — `airspace data` = 212, y 6 de 12 son ADS-B**, plano **ya censado** en esta KB (`opensky` 51,
+  `ADS-B` 35, `tar1090` 18, `readsb` 17, `dump1090` 10). **La consulta parece virgen y devuelve lo ya
+  medido.**
+- **#146 — `eaip` = 5 repositorios en total.** 🥇 **Menos de diez ⇒ comprobación de propietario en TODAS
+  las filas, obligación de `retail` 54: dos de las cinco son documentación del eAIP chino de propietarios
+  distintos y una es un gestor; ninguna es un farm.** **La obligación se cumplió y no encontró nada: eso
+  también es un resultado.**
+- **#147 — `openaip airspace` = 8, y es el ÚNICO token del plano que NO está contaminado.** ⇒ 🔧 **La
+  consulta compuesta de dos términos sobrevivió donde los cuatro simples cayeron. Cuando el nombre está
+  saturado, componer dos términos del plano es más barato que censar por espacio de nombres.**

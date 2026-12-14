@@ -4901,3 +4901,40 @@ distintos.**
 🔴 **Y el aviso que importa para una propuesta: el repositorio MÁS ESTRELLADO del plano (188★) es
 `CC BY-NC-SA`, no comercial.** Tercera vez en `travel` que el artefacto más visible de un plano es
 el único que no se puede facturar (pasadas 50, 55 y ésta). **Leer los bytes antes de prometer.**
+
+## Pasada 57 (2026-12-14) — agentes de viaje sobre dato aeronáutico, y la columna que decide no es la licencia del código sino QUIÉN CONCEDE EL DATO
+
+La pasada 56 cerró avisando que *«la columna que decide no es la licencia del código»*. Esta pasada la
+nombra: **lo que decide si un agente de viaje se puede facturar es el permiso del DATO que consume, y ese
+permiso NO SE DECLARA EN NINGUNA PARTE DEL REPOSITORIO.** En **23 repositorios leídos por bytes** sobre
+información aeronáutica, **0 de 23** dicen bajo qué licencia llega el dato que procesan — ni los
+restringidos ni los abiertos, ni siquiera los que publica el propio regulador.
+
+### Agentes y *skills* de viaje medidos esta pasada (licencia por badge de la API, ★ y *push* del censo)
+
+| Agente / skill | Repo | Licencia | ★ | Push | Qué hace y por qué entra |
+|---|---|---|---|---|---|
+| **Tourmind Booking Skills** | [tourmind-com/Tourmind-Booking-Skills](https://github.com/tourmind-com/Tourmind-Booking-Skills) | **MIT** | **2.446** | 2026-12-10 | *Skills* de agente para reserva de hotel y vuelo de extremo a extremo, comparando tarifas en vivo. **La pieza MIT más estrellada del plano de reserva.** |
+| **travel-hacking-toolkit** | [borski/travel-hacking-toolkit](https://github.com/borski/travel-hacking-toolkit) | **MIT** | **1.112** | 2026-12-08 | Búsqueda con efectivo, puntos, millas y vuelos premio. *Drop-in* para agentes. **Único del plano que modela el PASIVO DE FIDELIZACIÓN** (deber medido en la pasada 27). |
+| **mcp-server-airbnb** | [openbnb-org/mcp-server-airbnb](https://github.com/openbnb-org/mcp-server-airbnb) | **MIT** | **576** | 2026-12-08 | Servidor MCP de búsqueda de anuncios de Airbnb, local. ⚠️ **Consume un inventario cuyos términos no concede el repo: el mismo patrón de permiso que esta pasada mide.** |
+| **wanderlog-mcp** | [shaikhspeare/wanderlog-mcp](https://github.com/shaikhspeare/wanderlog-mcp) | **MIT** | **202** | 2026-11-30 | MCP para construir y editar itinerarios conversando. Integra con una plataforma comercial viva. |
+| **flightclaw/agents** | [flightclaw/agents](https://github.com/flightclaw/agents) | **MIT** | **97** | 2026-11-21 | Búsqueda de vuelos, seguimiento de precio y reserva para agentes, con MCP alojado. |
+| **TRAVEL-PLANNER-MCP-Server** | [GongRzhe/TRAVEL-PLANNER-MCP-Server](https://github.com/GongRzhe/TRAVEL-PLANNER-MCP-Server) | **MIT** | **97** | 2025-03-12 | Planificador de viaje como servidor MCP. **Sin *push* en 21 meses: vivo como referencia, no como dependencia.** |
+| **ns-mcp-server** | [r-huijts/ns-mcp-server](https://github.com/r-huijts/ns-mcp-server) | **MIT** | **66** | 2025-08-26 | MCP sobre la información de viaje de **NS (ferrocarriles neerlandeses)**. 🥇 **El puente exacto con el plano de la pasada 56: mismo tipo de dato, otro país, y aquí SÍ hay licencia de código.** |
+| **trip-deals-plugin** | [Trip-com-Group/trip-deals-plugin](https://github.com/Trip-com-Group/trip-deals-plugin) | **Apache-2.0** | **46** | 2026-12-11 | *Plugin* oficial de **Trip.com** para agentes. 🥇 **Lo publica el operador, con licencia permisiva: el caso en que el proveedor de dato SÍ concede permiso sobre su cliente.** |
+| **travel-search-ru** | [MissiaL/travel-search-ru](https://github.com/MissiaL/travel-search-ru) | **MIT** | **24** | 2026-12-12 | *Skill* de vuelos, tours, hoteles y excursiones con precios. Cobertura **APAC/EMEA rusa**, poco representada en esta KB. |
+
+**9 filas reales, 9/9 con URL verificada viva después de escribirla.** Ninguna fila de cabecera, ningún
+ejemplo: si hubiera encontrado tres, habría escrito tres.
+
+### 🔴 Lo que un comprador debe leer en esta tabla y NO está en la columna de licencia
+
+- **`liketrek/TREK` (16.308★) y `LetsFG/LetsFG` (2.334★) encabezan el plano por estrellas y NO entran en
+  la tabla**: el primero es **AGPL-3.0** —copyleft de red, incompatible con la mayoría de los encargos de
+  estudio— y el segundo **`NOASSERTION`**. 🥇 **Cuarta vez en `travel` que el artefacto más visible de un
+  plano es el que no se puede facturar** (pasadas 50, 55, 56 y ésta). **Ordenar por estrellas selecciona,
+  con precisión, lo que no se puede usar.**
+- 🥇 **Y el aviso nuevo de esta pasada: la licencia del repo no dice nada del permiso del DATO.** Los
+  nueve agentes de arriba son MIT o Apache-2.0 **sobre inventarios y catálogos cuyos términos ninguno
+  declara**. Un `LICENSE` MIT cubre el código del cliente, **no la tarifa, ni el anuncio, ni el espacio
+  aéreo que el cliente descarga.** Es el hueco que esta pasada midió en 23 de 23.

@@ -11,6 +11,66 @@ updated: 2026-12-14
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-14 — pasada 57: ocho longitudes MIT, un blob GPL-3.0 compartido ENTRE INDUSTRIAS, un `LICENSE` que no existe y un manifiesto que sí, y un repo con DOS licencias
+
+**Lo que se movió esta semana en infraestructura del dato aeronáutico restringido.** Todas las filas
+**leídas por bytes** con `git clone --filter=blob:none --no-checkout` + `ls-tree` + `cat-file`: **ningún
+código de terceros ejecutado, 26.ª pasada consecutiva, es política.** Se publica **el par de hashes**
+—blob íntegro y cuerpo sin salto final— según la obligación 4 que dejó la pasada 56.
+
+| Repo | Licencia de CÓDIGO por bytes | `blob` / `cuerpo` (sha256₁₂) | ★ | Push | Cita el permiso del DATO |
+|---|---|---|---|---|---|
+| [alus-it/AirspaceConverter](https://github.com/alus-it/AirspaceConverter) | **GPL-3.0**, `LICENSE` **35.141 B** | `589ed823e9a8` / `b98fbb37db5b` | **42** | 2026-07-02 | 🔴 **0** en 15.029 B de `README`, con `openAIP` nombrado **8 veces** |
+| [openAIP/openaip-openair-parser](https://github.com/openAIP/openaip-openair-parser) | **MIT**, `license.txt` **1.047 B**, *«Copyright 2026 OpenAIP»* | `a65d4d5e72fc` / `1ca02ac4f776` | **12** | 2026-11-03 | 🔴 **0** en 19.649 B, `openAIP` **6 veces** |
+| [openAIP/openaip-yaixm-to-geojson](https://github.com/openAIP/openaip-yaixm-to-geojson) | **MIT**, `license.txt` **1.047 B**, *«Copyright 2022 OpenAIP»* | `193c8ecef1eb` / `7c3c1a5e977a` | **3** | 2026-10-20 | 🔴 **0** |
+| [twpayne/go-openaip](https://github.com/twpayne/go-openaip) | **BSD-2-Clause**, `LICENSE` **1.292 B** | `b3f3c1c39ac7` / `5908c55e789c` | **1** | 2020-07-31 | sin `README` |
+| [openAIP/oaip-perl-airspace-converter](https://github.com/openAIP/oaip-perl-airspace-converter) | 🔴 **REFERENCIA, no texto**: `LICENSE` de **678 B** que remite a la GPL | `d3ffbcda2d80` / `baf02362e57e` | **2** | 2018-04-28 | 🔴 **0** |
+| [Knudian/OpenAIP2GeoJSON](https://github.com/Knudian/OpenAIP2GeoJSON) | 🥇 **NINGUNA en el árbol** (21 rutas, sin distinguir mayúsculas) **pero `package.json` dice `"license": "MIT"`** | — | **9** | 2026-07-22 | 🔴 **0**, `openAIP` **8 veces** |
+| [amitlzkpa/eaip-parser](https://github.com/amitlzkpa/eaip-parser) | 🥇🥇 **DOS LICENCIAS**: `LICENSE` **MIT 1.069 B** y `package.json` **`"license": "ISC"`** | `5e8d9efba9cb` / `ab20b073c35b` | **3** | 2025-08-18 | 🔴 **0** |
+| [cg8-5712/EAIP_Manager](https://github.com/cg8-5712/EAIP_Manager) | **GPL-3.0**, `LICENSE` **35.149 B** | 🥇🥇 `3972dc9744f6` / `8b1ba204bb69` | **1** | 2025-10-01 | 🔴 **0** |
+| [jlmcgraw/processFaaData](https://github.com/jlmcgraw/processFaaData) | **GPL-3.0**, `LICENSE` **35.149 B** | 🥇🥇 `3972dc9744f6` / `8b1ba204bb69` | **34** | 2026-06-17 | 🔴 **0** — **y su dato es DOMINIO PÚBLICO** |
+| [faa-swim/fns-client](https://github.com/faa-swim/fns-client) | **Apache-2.0**, `LICENSE` **11.357 B** | `c71d239df917` / `43070e2d4e53` | **27** | 2024-03-28 | 🔴 **0** — **lo publica la propia FAA** |
+| [svoop/aipp](https://github.com/svoop/aipp) | **MIT**, `LICENSE.txt` **1.068 B** | 🥇 `c7d5bd200895` / `146e9fa21206` | **14** | 2026-03-02 | 🔴 **0** en 20.427 B |
+| [svoop/aixm](https://github.com/svoop/aixm) | **MIT**, `LICENSE.txt` **1.068 B** | 🥇 `c7d5bd200895` / `146e9fa21206` — **IDÉNTICO al anterior** | **6** | 2026-03-02 | 🔴 **0** |
+| [svoop/notam](https://github.com/svoop/notam) | **MIT**, `LICENSE.txt` **1.078 B** | `4f5310cc7554` / `edce1ed6f1c0` | **22** | 2026-03-02 | 🔴 **0** |
+| [skarppi/finnish-aip](https://github.com/skarppi/finnish-aip) | **MIT**, `LICENCE` **1.081 B** (grafía británica) | 🥇 `24fa5eac1de8` / `24fa5eac1de8` — **LOS DOS IGUALES** | **5** | 2017-04-04 | 🔴 **0** |
+| [carlosdmz/python-aisweb](https://github.com/carlosdmz/python-aisweb) | **MIT**, `LICENSE` **1.072 B** | `d41cab2b7286` / `e0b9346cff30` | **10** | 2026-01-07 | 🔴 **0** |
+| [nefethael/python-eaiptokml](https://github.com/nefethael/python-eaiptokml) | **MIT**, `LICENSE` **1.071 B** | `907a8cbd88a9` / `e2858cfe4e55` | **2** | 2025-11-05 | 🔴 **0** |
+| [devladpopov/aixm-parser](https://github.com/devladpopov/aixm-parser) | **MIT**, `LICENSE` **1.067 B** | `5b6dd7b835d0` / `53d9a3c864b7` | **6** | 2026-09-09 | 🔴 **0** |
+
+**17 filas reales con licencia leída por bytes.** Las 6 restantes de las 23 medidas
+(`openAIP/openaip`, `mobileaviation/AirspacesImportApp`, `gabriel-briffe/openaip_airspace`,
+`aleoviedo071298/AeroCheck`, `ybotspawn/ForeFlight-DroneLayers`, `XCSoar/xcsoar-data-content`)
+**no tienen fichero de licencia en el árbol** —verificado sin distinguir mayúsculas sobre 1, 82, 24,
+210, 9 y 312 rutas respectivamente— **y tampoco manifiesto con campo de licencia**, así que no ocupan
+fila en una tabla de licencias: se nombran aquí y no se importan.
+
+### 🥇🥇 Tres resultados de hash que la flota llevaba pasadas buscando
+
+1. **`3972dc9744f6` / 35.149 B aparece en CUATRO proyectos de DOS industrias.** Aquí en
+   `cg8-5712/EAIP_Manager` (gestor chino de eAIP) y `jlmcgraw/processFaaData` (datos NASR de la FAA);
+   en `retail`, en `AndreaCossio/euceg-encryption` y `Lennart1978/eLiquid`. **Cuatro dominios sin
+   relación, un solo blob.** ⇒ **Confirma ENTRE KBs el mecanismo de `retail`: GPL-3.0 no lleva ningún
+   campo por proyecto dentro del cuerpo, luego toda copia fiel es idéntica.**
+2. 🔴 **Y GPL-3.0 SIGUE SIN SER CONSTANTE:** `AirspaceConverter` trae **35.141 B / `589ed823e9a8`**,
+   **quinto valor distinto** de la flota (35.149 · 35.146 · 35.141 · 35.121 · 35.147). **Quinta vez que
+   una longitud medida se promovió a constante y la siguiente pasada la rompió. Toda longitud es una
+   INSTANCIA.**
+3. 🥇 **El par de longitud-igual / hash-distinto queda EXPLICADO, no sólo observado.**
+   `openaip-openair-parser` y `openaip-yaixm-to-geojson`: **mismo propietario, misma plantilla, misma
+   longitud exacta (1.047 B), hashes distintos** (`a65d4d5e72fc` vs `193c8ecef1eb`). **Causa: el AÑO
+   dentro del texto — «Copyright 2026 OpenAIP» frente a «Copyright 2022 OpenAIP». Cuatro dígitos
+   cambian los bytes y no la longitud.** `retail` observó este fenómeno a 1.074 B y **no pudo nombrar la
+   causa; aquí queda nombrada.**
+4. 🥇 **Y el recíproco:** `svoop/aipp` y `svoop/aixm` son **byte-idénticos** (`c7d5bd200895`). ⇒ 🔧
+   **Hay que corregir la formulación de `retail`:** no es que *«MIT nunca coincide entre propietarios»* —
+   es que **MIT coincide exactamente cuando coinciden titular Y año. La hashabilidad es propiedad de la
+   plantilla MÁS SUS CAMPOS RELLENOS, no de la plantilla sola.**
+5. 🥇 **La obligación 4 se gana el sueldo en su primera pasada:** en `skarppi/finnish-aip` **los dos
+   hashes COINCIDEN** (`24fa5eac1de8`), lo que sólo puede pasar si **el fichero no termina en salto de
+   línea**. **Publicar el par no es burocracia: es lo que DETECTA el estado del último byte** en lugar de
+   corromper la comparación en silencio.
+
 ## 2026-12-14 — pasada 56: tres longitudes MIT en una tabla, un `LICENSE` de 225 B que no es una licencia, y un defecto de instrumento de la propia flota confirmado en código
 
 **Lo que se movió esta semana en infraestructura del dato ferroviario británico:**

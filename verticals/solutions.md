@@ -2811,3 +2811,38 @@ heredar `transitous` no está permitido en absoluto.**
 tabla con más estrellas sin licencia (`transitous`, **783★, push de hoy**) demuestra que **actividad y
 permiso son variables independientes.** Un evaluador que ordene por estrellas y mire la fecha del
 último *commit* elegirá exactamente el artefacto que no puede usar.
+
+## Pasada 57 (2026-12-14) — plataformas reales sobre las que montar IA, y la licencia que una búsqueda web no sabe leer
+
+**Obligación 12 honrada en su primera aplicación.** La pasada 56 dejó escrito: *«la ausencia se mide en el
+censo, no se lee en un artículo»*. Esta pasada leyó en resúmenes de búsqueda que **QloApps** es *«open
+source»* sin licencia declarada, y que **HAIP** es *«Apache 2.0»*. **El censo contesta lo que el artículo
+no sabe:** `Qloapps/QloApps` es **OSL-3.0** —*copyleft*, **no permisiva**— y es con diferencia la
+plataforma hotelera más grande del plano.
+
+### Plataformas verticales reales, con su licencia del censo
+
+| Plataforma | Repo | Licencia | ★ | Push | Heredable por un estudio |
+|---|---|---|---|---|---|
+| **QloApps** | [Qloapps/QloApps](https://github.com/Qloapps/QloApps) | 🔴 **OSL-3.0** | **14.628** | 2026-12-10 | ⚠️ **NO sin análisis legal.** Reserva y gestión hotelera completa, el PMS abierto más grande que existe — **y *copyleft* con cláusula de red. Es exactamente el artefacto que un evaluador elige por estrellas y luego no puede entregar.** |
+| **open-hotel-pms** | [peeraseepat-cell/open-hotel-pms](https://github.com/peeraseepat-cell/open-hotel-pms) | **MIT** | **7** | 2026-10-09 | ✅ **Sí.** PMS *operations-first* para hoteles independientes. **Pequeño y vivo: el candidato permisivo real para personalizar con IA encima.** |
+| **SyncZen-Cloud** | [Felix-au/SyncZen-Cloud](https://github.com/Felix-au/SyncZen-Cloud) | **MIT** | **50** | 2026-07-29 | ✅ **Sí.** PMS y panel de *check-in* sobre Next.js 15. **La base moderna del lote.** |
+| **api.woopms** | [koisystems/api.woopms](https://github.com/koisystems/api.woopms) | 🔴 **AGPL-3.0** | **6** | 2023-02-01 | ⚠️ **No para SaaS.** PMS hotelero libre; *copyleft* de red y **sin *push* en 3 años**. |
+| **TREK** | [liketrek/TREK](https://github.com/liketrek/TREK) | 🔴 **AGPL-3.0** | **16.308** | 2026-12-10 | ⚠️ **No sin acuerdo.** *«El planificador de viajes abierto más completo»*: colaboración en vivo, reservas, presupuestos. **El gigante del plano, y AGPL.** |
+| **china-travel-kit** | [tczyliu/china-travel-kit](https://github.com/tczyliu/china-travel-kit) | **MIT** | **180** | 2026-08-25 | ✅ **Sí, y es el único con PROCEDENCIA.** Dato de viaje a China *source-aware*, con CLI, API HTTP y MCP. **APAC.** |
+
+**6 filas reales, licencia del censo, ninguna inventada.**
+
+### 🥇 La vertical que ESTA pasada demuestra que falta, y es la misma en las dos industrias
+
+**Ninguna de las seis plataformas trae un campo para el PERMISO DEL DATO que ingiere.** Un PMS modela
+tarifa, habitación, huésped y canal; **no modela bajo qué licencia llegó el catálogo, con qué caducidad,
+ni para qué territorio**. En los 23 repositorios aeronáuticos medidos esta pasada ese campo tampoco
+existe: **0 de 23 declaran el permiso del dato, ni siquiera los que lo publica el regulador.**
+
+🥇🥇 **Y es el MISMO hueco que `retail` 54 encontró en el catálogo de producto y que la pasada 56 encontró
+en el catálogo de transporte.** Tres industrias, tres catálogos, **un campo ausente**. ⇒ 🔧 **El
+entregable transversal de AI Studios no es otro planificador ni otro PMS: es la CAPA DE PROCEDENCIA
+—qué fuente respondió, bajo qué permiso, con qué caducidad y para qué territorio— y `china-travel-kit`
+es el único repositorio de todo el plano que la insinúa.** Es, además, lo que el Reglamento de IA de la
+UE obliga a poder decir cuando el cliente habla con una máquina.

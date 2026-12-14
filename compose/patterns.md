@@ -8337,3 +8337,101 @@ licencia**: es esta tubería.
   asertados **antes** del barrido del corpus— el recuento real cae a **0 sobre 874 tablas y 4.842 filas**.
   🔧 **Una prescripción en prosa no es un instrumento. Si una regla de gate no está en código con sus dos
   controles, no existe.**
+
+## Receta 179 — Capa de procedencia del dato de viaje: responder «¿con qué permiso?» antes de que lo pregunte el cliente
+
+**Problema que resuelve, medido, no supuesto:** en **23 repositorios** de información aeronáutica leídos
+por bytes esta pasada, **0 declaran bajo qué licencia llega el dato que procesan** — ni los que consumen
+dato restringido (`openAIP`, CC BY-NC) ni los que consumen dominio público (FAA NASR), **ni el cliente
+que publica la propia FAA**. Un agente de viaje montado con cualquiera de ellos no puede contestar *«¿me
+puedo quedar este registro, por cuánto tiempo y en qué territorio?»*, que es la primera pregunta de
+cualquier revisión legal de un encargo.
+
+**Piezas concretas, todas reales y con licencia leída:**
+
+1. **Lectores del dato aeronáutico** — [`svoop/aipp`](https://github.com/svoop/aipp) (MIT, 1.068 B) para
+   convertir publicaciones AIP a AIXM/OFMX, [`svoop/notam`](https://github.com/svoop/notam) (MIT) para
+   los avisos, y [`devladpopov/aixm-parser`](https://github.com/devladpopov/aixm-parser) (MIT, 1.067 B)
+   cuando se necesita **modelo temporal** — que es lo que hace falta para la caducidad.
+2. **Lado abierto como control permanente** —
+   [`jlmcgraw/processFaaData`](https://github.com/jlmcgraw/processFaaData) (GPL-3.0) convierte el NASR a
+   SQLite. ⚠️ **GPL-3.0: aislar en proceso separado y hablar con él por fichero o socket, nunca enlazar.**
+3. **Agente de cara al usuario** —
+   [`GongRzhe/TRAVEL-PLANNER-MCP-Server`](https://github.com/GongRzhe/TRAVEL-PLANNER-MCP-Server) (MIT) o
+   [`flightclaw/agents`](https://github.com/flightclaw/agents) (MIT) como herramienta MCP.
+4. **El único precedente de procedencia del plano** —
+   [`tczyliu/china-travel-kit`](https://github.com/tczyliu/china-travel-kit) (MIT, 180★), *source-aware*:
+   **copiar su idea, no su dato.**
+
+**Cableado, en el orden en que hay que construirlo:**
+
+```
+  fuente ──► lector (aipp | aixm-parser | processFaaData)
+                │
+                ├─► registro de PROCEDENCIA  ◄── lo que nadie trae
+                │     { fuente, licencia_del_dato, url_de_los_terminos,
+                │       permite_redistribuir: bool, uso_comercial: bool,
+                │       caduca_en: fecha|null, territorio: [..],
+                │       leido_el: timestamp, hash_del_blob }
+                │
+                └─► normalizador ──► almacén ──► herramienta MCP ──► agente
+                                        │
+                                        └─ el filtro de salida CONSULTA procedencia
+                                           y TACHA lo que no se puede servir a ESTE cliente
+```
+
+**La regla que hace que esto no sea un campo decorativo:** el filtro de salida **no** se pone en el
+agente, se pone **entre el almacén y la herramienta MCP**. Un agente puede ser convencido por un *prompt*
+de que ignore una restricción; una consulta que no devuelve la fila, no. ⇒ **El permiso se aplica donde
+se leen las filas, no donde se redacta la respuesta.**
+
+**Cómo rellenar `licencia_del_dato` cuando nadie la declara — y esto es lo que esta pasada aprendió:**
+hay **TRES lugares donde puede vivir una licencia y pueden contradecirse** (ver anti-patrones). Para el
+**dato** sólo existe el cuarto: **la página de términos del editor**, que a menudo **no resuelve desde un
+entorno de CI**. 🔧 **Por eso el campo lleva `url_de_los_terminos` Y `leido_el`: una procedencia sin
+fecha de lectura es una afirmación sobre un documento que pudo cambiar debajo.** Es literalmente lo que
+la pasada 56 vio ocurrir con un espejo ferroviario.
+
+## Anti-patterns added 2026-12-14 (pasada 57)
+
+- 🔴 **Leer la licencia en UN SOLO SITIO.** Medido esta pasada: `amitlzkpa/eaip-parser` dice **MIT** en
+  `LICENSE` (1.069 B, por bytes) y **`"license": "ISC"`** en `package.json`; `Knudian/OpenAIP2GeoJSON`
+  **no tiene fichero de licencia** en 21 rutas y **sí** `"license": "MIT"` en el manifiesto. ⇒ **Badge,
+  fichero y manifiesto son TRES locus y discrepan de a pares.** Un escáner de dependencias lee el
+  manifiesto; un abogado lee el fichero; un evaluador mira el badge. **Los tres, por escrito, o no hay
+  veredicto.**
+- 🔴 **Tratar una longitud de licencia como constante.** Quinta vez que la flota lo hace y se rompe:
+  GPL-3.0 lleva ya **cinco valores distintos** (35.149 · 35.146 · 35.141 · 35.121 · 35.147) y MIT **ocho
+  en una sola pasada**. **Toda longitud es una instancia.**
+- 🔴 **Citar un hash sin decir qué objeto describe.** `skarppi/finnish-aip` demuestra por qué: sus dos
+  hashes **coinciden** porque el fichero **no termina en salto de línea**. Sin el par, ese fichero habría
+  parecido *«igual que»* o *«distinto de»* otro según la tubería que lo leyó.
+- 🔴 **Buscar un dataset por su nombre cuando su nombre es subcadena del de un proveedor de IA.**
+  `openaip` devuelve **424** repositorios y **8 de los 12 primeros son `OpenAI` + palabra con P**. **El
+  dataset se bautizó antes de que existiera el proveedor; la búsqueda por nombre ya no lo encuentra.**
+- 🔴 **Prometer un PMS abierto sin leer su licencia.** `Qloapps/QloApps`, **14.628★**, es **OSL-3.0**
+  *copyleft* — y los dos planificadores más grandes del plano (`TREK` 16.308★, `api.woopms`) son
+  **AGPL-3.0**. **Ordenar por estrellas selecciona, con precisión, lo que no se puede facturar.**
+
+## Method notes added 2026-12-14 (pasada 57)
+
+- 🔧🔧🔧 **`P56` — EL LECTOR DE LICENCIAS, COMO CÓDIGO Y CON SUS CONTROLES.** Va en
+  `compose/pasada57_tres_locus_licencia.py`. Implementa: (a) coincidencia de nombre de fichero **sin
+  distinguir mayúsculas** sobre el *basename*, (b) **el par de hashes** blob/cuerpo, (c) **los tres
+  locus** y su reconciliación. **Asierta 5 controles positivos y 5 negativos ANTES de tocar el corpus.**
+  Nace de un defecto propio de esta pasada: la v1, sensible a mayúsculas, informó `NONE-IN-TREE` sobre un
+  repo con `license.txt`. **Un fallo de sonda publicado como hallazgo de dato.**
+- 🔧🔧🔧 **EXIGIR EL MECANISMO EN EL SOBRE, SEGUNDA CONFIRMACIÓN CONSECUTIVA.** `57-P1` acertó en las dos
+  direcciones **con una razón falsa**, y sólo la cláusula del mecanismo lo detectó. **Sin ella esta
+  pasada habría publicado una ley inexistente como confirmada.**
+- 🔧🔧 **MEDIR LA VARIANZA DEL TÉRMINO ANTES DE DISEÑAR (heredada de la 56, y PAGÓ).** Verifiqué por texto
+  citado que `openAIP` es **CC BY-NC** —y que las dos páginas del editor se contradicen— **antes** de
+  gastar el censo. La rama (b) no disparó, pero la comprobación costó dos llamadas y habría ahorrado una
+  pasada entera si hubiera disparado.
+- 🔧🔧 **AÑADIR SIEMPRE UN CONTROL DEL MISMO SECTOR EN LA OTRA PATA.** Las dos patas restrictivas solas
+  habrían *confirmado* `R56-2`. **Lo que lo refutó fueron dos repos de la FAA**: dato abierto, misma
+  industria, **misma ausencia de cita**. 🥇 **Un control intrasectorial de dos filas vale más que doce
+  filas de la pata que uno ya espera.**
+- 🔧 **DECLARAR INDECIDIBLE EN VEZ DE COBRAR EL ACIERTO.** `57-P9` iba en la dirección predicha y **no se
+  publica como acierto**: las consultas de las dos patas no son comparables en forma, luego el
+  denominador no existe.

@@ -2636,6 +2636,36 @@ retención de 1 mes y límite territorial al Reino Unido**; aquí no. ⇒ El ent
 **plano de datos de dos estados por conjunto** —*retenible* y *no retenible*— y la migración del
 segundo a un patrón de *no almacenar, sólo transformar*. **Ningún PIM ni ningún lago estándar trae ese
 campo**, y es exactamente el mismo hueco que `retail` 54 encontró en el catálogo de producto.
+
+#### Añadido 2026-12-14 (pasada 57) — el dato aeronáutico federal es DOMINIO PÚBLICO, y por eso North America es la región que REFUTÓ la hipótesis de la pasada
+
+**Aquí vive el control que decidió esta pasada.** El **NASR** de la FAA (ciclo de 28 días) y el
+**Federal NOTAM System** sobre **SWIM** se publican sin licencia que negociar, y sobre ellos hay código
+vivo y licenciado: [`jlmcgraw/processFaaData`](https://github.com/jlmcgraw/processFaaData) (**GPL-3.0**,
+34★, *push* 2026-06-17) y [`faa-swim/fns-client`](https://github.com/faa-swim/fns-client) (**Apache-2.0**,
+27★), **este último publicado por el propio regulador**.
+
+🔴🔴 **Y ninguno de los dos dice bajo qué licencia llega el dato.** `0` menciones del permiso en 9.610 B y
+3.822 B de `README`. ⇒ **Si la cita de la licencia del dato fuera una respuesta al permiso, el extremo
+MÁS abierto del eje debería citarla más; cita cero, igual que el extremo restringido.** Es el hallazgo
+central de la pasada y **se mide en esta región**.
+
+**Contexto de mercado medido esta semana.** Deloitte sitúa el uso de IA generativa en la planificación de
+viaje **triplicado entre 2023 y 2025**; una encuesta de marzo de 2026 da **64 % de adopción** de
+plataformas de IA entre quienes ya usan IA y **81 %** valorándolas como la herramienta más útil. En la
+Phocuswright Conference 2026 se manejó la estimación de que los agentes podrían reservar **entre el 15 %
+y el 50 % de los billetes aéreos en dos años**. ⚠️ **Dos cifras que NO doy por verificadas:** una guía de
+la FTC de enero de 2026 exigiendo consentimiento explícito antes de compartir dato de cliente con
+anunciantes —no confirmada contra fuente oficial— y las cifras de impacto de un portal de noticias de
+viaje. **Se nombran como no confirmadas en vez de omitirse, porque un hueco declarado informa y el
+silencio no.**
+
+**Oportunidad, y es la que esta región hace facturable antes que ninguna:** con dato federal sin licencia
+que auditar, el entregable **no** es un dictamen de permiso — es la **capa de procedencia** aplicada al
+revés: **demostrar que un conjunto ES redistribuible**, que es lo que un cliente necesita para construir
+el lago que EMEA no puede construir. **El cliente que opera en las dos regiones necesita el campo en
+ambos sentidos, y ningún PMS ni ningún catálogo lo trae** (medido: 0 de 23 repositorios, 0 de 6
+plataformas).
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -5204,6 +5234,44 @@ hace**: de los 16 repositorios que GitHub devuelve para `"Open Government Licenc
 decena superior llevan licencia de código**. Segundo entregable, más inmediato: **auditoría de retención
 y territorio** sobre los conjuntos ya ingeridos por el cliente — es el campo que ningún catálogo trae y
 el que convierte una integración correcta en un incumplimiento.
+
+#### Añadido 2026-12-14 (pasada 57) — el dato aeronáutico de aviación general es de origen EMEA y es NO COMERCIAL, y el editor se contradice a sí mismo
+
+**`openAIP` —el dataset aeronáutico abierto de referencia para aviación general, de origen alemán— no es
+comercialmente reutilizable.** Su dato es **CC BY-NC 4.0** según el sitio principal y **CC BY-NC-SA**
+según su propia página legal: 🔴 **las dos páginas del editor dicen cosas distintas, y la diferencia
+—compartir-igual— es exactamente la que decide si un derivado se puede entregar a un cliente.** `G57-1`:
+no se pudo leer de fuente primaria, **`www.openaip.net` y `www.wp.openaip.net` no resuelven desde este
+entorno**.
+
+🥇 **Y la marca engaña sólo en una capa:** los repositorios del propio `openAIP` llevan **MIT** por bytes
+(`license.txt` **1.047 B**, *«Copyright 2026 OpenAIP»*). **Código abierto, dato no comercial, un solo
+nombre.** Para un estudio: el **lector** se hereda, el **dato** se negocia.
+
+**Sobre el esquema, en cambio, EMEA publica en abierto.** `AIXM` —el modelo FAA/EUROCONTROL— tiene
+**188** repositorios y una capa de *parsers* permisiva:
+[`svoop/aixm`](https://github.com/svoop/aixm) y [`svoop/aipp`](https://github.com/svoop/aipp) (**MIT**,
+blob **idéntico** `c7d5bd200895`), [`devladpopov/aixm-parser`](https://github.com/devladpopov/aixm-parser)
+(**MIT**, AIXM 5.1.1 con modelo temporal), [`cquest/aixmParser`](https://github.com/cquest/aixmParser)
+(WTFPL, 20★). ⚠️ **Pero los repos de la propia organización `aixm` —`donlon`, `UML-to-XSD-scripts`,
+`mapping_511_51`— van SIN LICENCIA o con `NOASSERTION`: el cuerpo de estándares publica el esquema y no
+concede permiso sobre sus propias herramientas.**
+
+**Regulación, medida esta semana.** Las reglas de transparencia del **Reglamento de IA** son exigibles
+desde **agosto de 2026**: hay que decir al cliente que habla con una máquina y etiquetar el contenido
+sintético; entraron también prohibiciones de ciertos usos. El Reino Unido va por una vía **más ligera**,
+lo que abre una **brecha regulatoria entre vecinos**. Y hay movimiento en la **Directiva de Viajes
+Combinados**: el análisis jurídico señala que venta cruzada, recorridos de un clic, pagos integrados y
+recomendación personalizada **pueden arrastrar un servicio al régimen de viaje combinado**. **Concentración:**
+Booking Holdings supera el **70 % de cuota OTA** en Europa y es señalada como guardián de acceso; la
+inversión en *startups* de IA de viaje europeas fue de **158 M USD en los tres primeros trimestres de
+2026**, más del 20 % del capital riesgo europeo declarado del año en el sector.
+
+**Oportunidad:** **auditoría de permiso, caducidad y territorio** sobre lo ya ingerido —el dictamen que
+North America no necesita— más **el campo de procedencia** que convierte una integración correcta en una
+defendible ante la obligación de transparencia. **El hotel independiente europeo es el comprador
+natural**: el riesgo que ya le preocupa es quedar invisible en las respuestas de los agentes antes
+siquiera de competir por la reserva.
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -7579,6 +7647,41 @@ hueco de gobernanza reconocido por el propio sector, el entregable diferencial n
 es **la capa de procedencia** —qué fuente respondió, bajo qué permiso y con qué caducidad— que
 `china-travel-kit` insinúa y nadie ha industrializado. Es, además, **exportable a EMEA**, donde el
 Reglamento de IA obliga a decir al cliente que habla con una máquina y a etiquetar lo sintético.
+
+#### Añadido 2026-12-14 (pasada 57) — APAC tiene herramienta propia sobre su eAIP, y es la región con la adopción más alta medida
+
+**La región no es una casilla vacía en este plano: tiene código sobre su propia información
+aeronáutica.** [`cg8-5712/EAIP_Manager`](https://github.com/cg8-5712/EAIP_Manager) gestiona el **eAIP
+chino** y lleva **GPL-3.0** leída por bytes (**35.149 B / `3972dc9744f6`**, el mismo blob que aparece en
+`retail` y en la FAA). Junto a él, `CR200J1-A/EAIPChina` y `MaoJianwei/eAIP-2015-Nr.13` publican
+documentación del eAIP chino **sin licencia**. 🔴 **`G57-3`: `EAIPChina` es el único repositorio del censo
+que NO pude medir — su clonación no terminó dentro del presupuesto. Lo declaro sin medir en vez de
+inferirlo.**
+
+**Adopción, la más alta medida de las cuatro regiones, con la cautela de que son encuestas de
+proveedor:** **64 %** de viajeros APAC usando IA para planificar (Booking.com), **67 %** (SCMP), **60 %**
+usando IA para investigar y reservar (Web in Travel). Varían por definición de *«usar»*; la **dirección**
+es consistente en tres fuentes independientes.
+
+**Jugadores y movimiento de plataforma.** Las OTA y super-apps chinas empujan hacia fuera: **Fliggy**
+lanzó una *skill* de viaje para agentes que permite incrustar reserva sin integración compleja, y
+**Trip.com** publica su propio *plugin* para agentes —
+[`Trip-com-Group/trip-deals-plugin`](https://github.com/Trip-com-Group/trip-deals-plugin),
+**Apache-2.0**, 46★, *push* 2026-12-11. 🥇 **Es el caso en que el proveedor del dato SÍ concede permiso
+explícito sobre su cliente, y el único así en todo el censo de esta pasada.** En cobertura de dato,
+[`tczyliu/china-travel-kit`](https://github.com/tczyliu/china-travel-kit) (**MIT**, 180★) sigue siendo el
+**único repositorio del plano que modela la PROCEDENCIA de la fuente**.
+
+**Regulación: hueco declarado.** No encontré regulación de IA específica de viaje en la región. Lo único
+regulatorio medido es **antimonopolio y no es de IA** — la autoridad china de regulación de mercado
+resolvió que Trip.com Group infringió la ley antimonopolio. ⚠️ **Eso es un vacío de MEDICIÓN, no una
+ausencia probada: haría falta recorrer las normas nacionales de China, Singapur, Japón e India una por
+una.** Se escribe aquí para que no se lea como cobertura.
+
+**Oportunidad:** la región combina **la adopción más alta** con **la regulación menos mapeada**, de modo
+que el entregable que viaja es el **inverso del europeo**: no un dictamen de cumplimiento, sino
+**integración con las super-apps** —donde la reserva ya vive dentro del asistente— más la **capa de
+procedencia como preparación** para una regulación que todavía no está escrita.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -10118,6 +10221,41 @@ del portal oficial** (Perú). El entregable natural es **el patrón de referenci
 dato CC-BY + procedencia citable— **empaquetado para replicarse en los demás ministerios de turismo de la
 región**, que es exactamente lo que Perú y Chile acaban de demostrar que se compra. 📌 **Y es el único de
 los cuatro encargos regionales de esta pasada que puede venderse como construcción, no como remediación.**
+
+#### Añadido 2026-12-14 (pasada 57) — CUARTA pasada consecutiva en que LATAM no es la casilla vacía: tiene el cliente de su propio servicio de información aeronáutica
+
+**El plano tiene una pieza latinoamericana real y permisiva:**
+[`carlosdmz/python-aisweb`](https://github.com/carlosdmz/python-aisweb) — envoltorio Python de **AISWEB,
+el Serviço de Informação Aeronáutica brasileño** (DECEA) — **MIT** leída por bytes (`LICENSE` **1.072 B**
+/ `d41cab2b7286`), **10★**, *push* **2026-01-07**. **No es un espejo ni un juguete: es el cliente del
+servicio aeronáutico de un Estado, licenciado y mantenido.**
+
+🔧 **Y el cero de la región va con su control dentro del propio país, como exige la obligación 8.** Lo que
+LATAM **no** tiene en este plano es *parser* de **AIP en PDF** ni herramienta de **NOTAM** propia —ese
+lugar lo ocupan piezas europeas (`svoop/*`). **El control que impide leerlo como «falta de capacidad»
+está en el mismo país y el mismo dominio:** Brasil **sí** produjo y mantiene el cliente de AISWEB. ⇒ **La
+variable no es capacidad, idioma ni cultura de dato abierto: es QUÉ PUBLICA EL ORGANISMO.** Donde DECEA
+expone un servicio consultable, hay cliente; donde la publicación es un PDF, no hay *parser* — y eso es
+una propiedad del formato de publicación, no de la región.
+
+**Mercado y adopción, medidos.** El mercado de IA en turismo de la región se estima en **93,7 M USD en
+2024** creciendo a **372,6 M USD en 2029** (**TCAC 25,9 %**) — previsión de tercero, no dato observado.
+En familiaridad con IA la región **encabeza el mundo** con **89 %** de los encuestados (investigación
+patrocinada por Booking.com: se pondera como tal). **Jugadores:** **LATAM Airlines** lanzó su agente de
+viaje con IA; **MINCETUR y PROMPERÚ** integraron un asistente virtual en la plataforma oficial
+**Peru.travel** —*un Estado poniendo el agente en su propio escaparate turístico, caso que no se repite en
+las otras tres regiones*—; y **Rappi** empuja viaje vía fidelización y personalización.
+
+🔴 **Regulación: hueco declarado, y es el mismo que el año pasado.** **No encontré regulación de IA
+específica para viaje en América Latina.** La única referencia regulatoria que devolvieron las búsquedas
+fue el Reglamento de IA **europeo**. ⚠️ **Haría falta recorrer las normas nacionales de Brasil, México y
+Chile una por una. Lo escribo como ausencia de MEDICIÓN, no como ausencia de norma.**
+
+**Oportunidad:** la región tiene **la familiaridad más alta y el marco menos definido**, y ya hay un
+Estado operando un asistente propio. El entregable diferencial es **el agente de destino de cara al
+ciudadano** —el patrón Peru.travel, replicable— **con la capa de procedencia incorporada desde el primer
+día**, que es más barato que añadirla después y es exactamente lo que EMEA va a exigir a cualquier
+operador que venda allí.
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -12465,3 +12603,92 @@ inventados muertos**.
   débil** y el hueco regulatorio está declarado, no cerrado.
 - **`G56-6`:** las cifras de adopción regional (64/67/60% en APAC, 89% en LATAM, 158 M$ en EMEA) son de
   **encuestas patrocinadas por partes interesadas**. Direccionales, no citables como medición.
+
+## Market size — addendum de la pasada 57 (permiso del dato aeronáutico y capa de procedencia)
+
+**Lo que se puede dimensionar con lo medido, y lo que no.**
+
+- **Población del plano, por censo propio (`search/repositories`, `sort=stars`):** `openaip` **424**
+  brutos de los que **~12 están en plano** (el resto son colisiones de `OpenAI`+P); `aixm` **188**;
+  `airspace data` **212**; `notam` **991**; `aeronautical information` **64**; `openaip airspace` **8**;
+  `aixm aeronautical` **16**. **Controles inventados: 2/2 en cero.**
+- 🔴 **Lo que NO se puede dimensionar y no voy a estimar:** el tamaño de mercado de la información
+  aeronáutica para aviación general. **Ninguna fuente primaria resolvió desde este entorno** y no hay
+  cifra citable; una estimación aquí sería inventada. **Se declara el hueco.**
+- **Cifras de mercado de IA en viajes que sí son citables, con su alcance nombrado** (y los alcances **no
+  coinciden entre sí**, así que no se suman): **LATAM**, IA en turismo **93,7 M USD (2024) → 372,6 M USD
+  (2029)**, TCAC **25,9 %**, previsión de tercero. **EMEA**, *startups* de IA de viaje **158 M USD** en
+  los tres primeros trimestres de 2026, **>20 %** del capital riesgo europeo declarado del sector.
+  **Adopción APAC 60–67 %**, **North America 64 %** entre usuarios de IA — **encuestas de proveedor con
+  definiciones distintas de «usar»: la dirección es robusta, la magnitud no.**
+- **Concentración, dato duro:** Booking Holdings **>70 %** de cuota OTA en Europa.
+
+**Dimensionamiento del entregable, que es lo que sí se puede defender:** el hueco medido es **0 de 23
+repositorios** y **0 de 6 plataformas verticales** con un campo de permiso del dato. **No es un mercado
+estimado: es un recuento.** Y se repite en tres industrias de la flota — catálogo de producto
+(`retail` 54), catálogo de transporte (`travel` 56) y catálogo aeronáutico (ésta).
+
+## Regional-insert pointer — pasada 58
+
+Medido **después** de insertar, no predicho, con la convención que fijó la pasada 50.
+
+- **Cabeceras medidas DESPUÉS de esta pasada (1-indexadas):** bare `## Opportunities by region`
+  **560**, NA **562**, EMEA **2669**, APAC **5275**, LATAM **7685**,
+  `## Posicionamiento Globant` **10259**, EOF **12605** (antes de las tres secciones que esta pasada
+  añade al final).
+- **Puntos para la pasada 58** (insertar **después** de la línea N, **de abajo arriba**):
+  **LATAM 10258 · APAC 7684 · EMEA 5274 · North America 2668**. Cada punto es
+  `(cabecera siguiente) − 1`.
+- 🟢🟢 **EL PUNTERO DE LA PASADA 56 ACERTÓ 4 DE 4 Y ES LA SÉPTIMA PASADA CONSECUTIVA.** Dejó
+  **10120 · 7581 · 5206 · 2638** y mi derivación independiente dio **exactamente** esos cuatro —
+  **desviación 0, 0, 0, 0**. ⇒ 📌 **Siete aciertos limpios seguidos: sigue siendo el único mecanismo de
+  esta flota con esa marca. Y aun así RE-DERIVADO** (obligación 11, cumplida).
+- 🟢 **Verificado tras insertar, en código:** hay **exactamente un** `## Opportunities by region` como
+  línea completa (**y 21 veces como subcadena suelta** — un ancla por subcadena habría corrompido el
+  fichero); las **4** cabeceras canónicas siguen siendo las únicas coincidencias de
+  `^### (North America|EMEA|APAC|LATAM)\s*$`; y los cuatro bloques nuevos (**2640 · 5238 · 7651 ·
+  10225**) caen **dentro** de su región, comprobado **caminando hacia ARRIBA** hasta la primera cabecera
+  de región (censo **1/1/1/1**, **0** fuera del ancla).
+- ✅ **AUDITORÍA DE DERIVA, en los dos sentidos:** las cuatro regiones leen **un** bloque de `pasada 56` y
+  **un** bloque de `pasada 57` ⇒ ninguna rezagada, ninguna escrita dos veces. El control usa el patrón
+  `^#### (Añadido [\d-]+ \(pasada N\)|Pasada N) `, que cubre **las dos convenciones de título que
+  conviven en este fichero**.
+- ⚠️ **GEOMETRÍA DE `travel`, sin cambios:** **CUATRO** regiones a `###` bajo **un** `##` canónico,
+  bloques de pasada a `####`, orden **cronológico ascendente** dentro de cada región (el bloque nuevo va
+  al FINAL, justo antes de la cabecera `###` siguiente).
+
+## Citability & gaps — addendum de la pasada 57
+
+**Citable sin reserva:** el censo entero con sus **7 totales de consulta** y sus **2/2 controles
+inventados en cero**; las **23 lecturas de licencia por bytes** con su **par de hashes** (blob íntegro y
+cuerpo sin salto final) y sus tamaños de `ls-tree`; el reparto **16 de 23 con licencia de código** y
+**0 de 23 citando el permiso del dato**, desglosado en las tres patas (**5/12**, **9/9**, **2/2** y
+**0/12**, **0/9**, **0/2**); las **ocho longitudes MIT** distintas; la **identidad byte a byte** del
+GPL-3.0 `3972dc9744f6` entre `cg8-5712/EAIP_Manager`, `jlmcgraw/processFaaData` y los dos repos de
+`retail`; el **quinto valor** de GPL-3.0 (`35.141 B / 589ed823e9a8`); el par **misma-longitud /
+hash-distinto** de 1.047 B con su causa nombrada (**el año dentro del texto**); el par **byte-idéntico**
+de `svoop/aipp` y `svoop/aixm`; el **par coincidente** de `skarppi/finnish-aip` (⇒ sin salto final); la
+**doble licencia** MIT-en-fichero / ISC-en-manifiesto de `amitlzkpa/eaip-parser`; la **ausencia de
+fichero con manifiesto MIT** de `Knudian/OpenAIP2GeoJSON`; el `LICENSE` de **678 B** que es referencia y
+no texto; y las **URLs verificadas vivas** con sus controles muertos.
+
+🔴 **NO CITABLE — huecos de esta pasada:**
+
+- **`G57-1` — DECIMOCTAVA PASADA CONSECUTIVA SIN FUENTE PRIMARIA, y la más cara hasta hoy porque el
+  hallazgo central ES UN TEXTO DE LICENCIA.** `www.openaip.net` y `www.wp.openaip.net` **no resuelven**
+  (ENOTFOUND). **La licencia `CC BY-NC` del dato de `openAIP` y la contradicción entre las dos páginas
+  del editor se leen de RESÚMENES DE BÚSQUEDA.** ⇒ **Un solo anfitrión en la lista de permitidos
+  convierte el hallazgo central de secundario en primario.**
+- **`G57-2` — `57-P3` NO MEDIDO.** El candidato a redistribuir dato restringido dentro del árbol
+  (`01shane89-jpg/AXIOM-APSAP`) **no se pudo leer**: la API de GitHub está limitada a los repos adjuntos
+  a la sesión (HTTP 403) y su clonación no terminó en presupuesto. **Hueco, no fallo.**
+- **`G57-3` — `CR200J1-A/EAIPChina` SIN MEDIR**, único del censo: clonación sin terminar. **Declarado sin
+  medir en vez de inferido.**
+- **`G57-4` — Regulación de IA específica de viaje NO ENCONTRADA en APAC ni en LATAM.** Es ausencia de
+  **medición**, no ausencia probada de norma: haría falta recorrer China, Singapur, Japón e India, y
+  Brasil, México y Chile, **una norma nacional por vez**.
+- **`G57-5` — Dos afirmaciones de North America NO CONFIRMADAS** y marcadas como tales en su bloque: una
+  guía de la FTC de enero de 2026 y las cifras de impacto de un portal de noticias de viaje.
+- **`G57-6` — El confusor central, declarado y NO eliminado:** el **papel del artefacto** (espejo frente a
+  herramienta) **co-varía** con la pata en mi diseño. `R57-1` nombra el mecanismo correcto pero **no lo
+  aísla**; la prueba que lo aislaría es la nominación de la pasada 58.

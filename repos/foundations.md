@@ -4900,3 +4900,42 @@ verá un FALSO DESAJUSTE que no es una diferencia de licencia, es una diferencia
 🔧 **Regla nueva y obligatoria: publicar el PAR —blob íntegro y cuerpo sin salto final— o declarar
 cuál de los dos se está citando.** Afecta a `media` `P55`, a `healthcare` `R35-3` y al blob GPL-3.0
 `3972dc9744f6` de `retail`.
+
+## Pasada 57 (2026-12-14) — los cimientos del dato aeronáutico, y por qué el cimiento REAL de este plano es un ESQUEMA, no un dataset
+
+El plano de la información aeronáutica tiene una capa fundacional clara, y no es la que buscaba: **no es
+el dato, es el MODELO DE INTERCAMBIO.** Donde el dato llega con permiso restringido, lo que la comunidad
+publica en abierto es **la forma del dato** —el esquema AIXM y sus parsers—, no el dato. Es la misma
+estructura que `retail` 53 describió como *artefacto de coste de lectura*, pero desplazada: **cuando no
+se puede republicar el contenido, se republica el CONTINENTE.**
+
+### Cimientos reales, leídos por bytes
+
+| Repo | Licencia (por bytes) | ★ | Push | Qué cimenta |
+|---|---|---|---|---|
+| [svoop/aixm](https://github.com/svoop/aixm) | **MIT**, `LICENSE.txt` 1.068 B / `c7d5bd200895` | **6** | 2026-03-02 | Implementación de **AIXM** y **OFMX** en Ruby. **El cimiento del plano: convierte publicación aeronáutica en objetos.** |
+| [svoop/aipp](https://github.com/svoop/aipp) | **MIT**, `LICENSE.txt` 1.068 B / `c7d5bd200895` | **14** | 2026-03-02 | *Parser* de publicaciones AIP → AIXM/OFMX. **Es la tubería que ataca el problema real: el AIP se publica en PDF.** |
+| [svoop/notam](https://github.com/svoop/notam) | **MIT**, `LICENSE.txt` 1.078 B / `4f5310cc7554` | **22** | 2026-03-02 | *Parser* de NOTAM. **El mismo autor cubre las tres capas del plano — esquema, publicación y aviso— con licencia uniforme.** |
+| [devladpopov/aixm-parser](https://github.com/devladpopov/aixm-parser) | **MIT**, `LICENSE` 1.067 B / `5b6dd7b835d0` | **6** | 2026-09-09 | *Parser* TypeScript de **AIXM 5.1.1** con modelo temporal y geometría GML. **El más nuevo y el único con modelo temporal.** |
+| [jlmcgraw/processFaaData](https://github.com/jlmcgraw/processFaaData) | **GPL-3.0**, `LICENSE` 35.149 B / `3972dc9744f6` | **34** | 2026-06-17 | Convierte el **NASR** de la FAA (ciclo de 28 días) en SQLite. 🥇 **El cimiento del lado ABIERTO, y es el control que refuta `R56-2`.** |
+| [faa-swim/fns-client](https://github.com/faa-swim/fns-client) | **Apache-2.0**, `LICENSE` 11.357 B / `c71d239df917` | **27** | 2024-03-28 | Cliente JMS del **Federal NOTAM System** sobre SWIM. 🥇 **Lo publica el propio regulador, con licencia permisiva.** |
+| [alus-it/AirspaceConverter](https://github.com/alus-it/AirspaceConverter) | **GPL-3.0**, `LICENSE` 35.141 B / `589ed823e9a8` | **42** | 2026-07-02 | Convierte entre OpenAir, **openAIP**, KML y formatos de vuelo a vela. **El puente de facto entre el dato restringido y las herramientas de piloto.** |
+| [cquest/aixmParser](https://github.com/cquest/aixmParser) | ⚠️ **WTFPL — POR BADGE, NO POR BYTES** (única fila de la tabla no leída por `cat-file`; se declara así en vez de igualarla a las demás) | **20** | 2026-04-21 | Extrae AIXM 4.5 a JSON. ⚠️ **WTFPL: permisiva pero NO aprobada por OSI ni reconocida por muchos escáneres de cumplimiento — declararla a mano en una propuesta.** |
+
+**8 filas reales.** Las 6 sin licencia del censo quedan nombradas en `repos/trending.md` y **no se
+importan**.
+
+### 🥇 La ley de cimentación que sale de aquí, y es contraintuitiva
+
+**El permiso restringido no impide que exista una capa fundacional: desplaza DÓNDE aparece.** En el plano
+ferroviario abierto de la pasada 56 los cimientos eran **espejos del dato** (2.967 ficheros CC0, un GIS
+completo). Aquí, con el dato bajo CC BY-NC o copyright estatal, **no hay un solo espejo entre los 23
+repos** y los cimientos son **nueve parsers y un conversor**. 🥇🥇 **`R57-2`: el permiso del dato decide
+si la capa fundacional es un ESPEJO o un PARSER. Abierto ⇒ se copia el dato y el código sobra (0/10 con
+licencia en la 56). Restringido ⇒ no se puede copiar el dato, hay que escribir código para leerlo cada
+vez, y ese código SÍ se licencia (16/23 aquí).** ⇒ **Y eso explica el reparto de `R56-2` sin recurrir al
+permiso como motivo de silencio: un espejo no tiene código que licenciar y una herramienta sí.**
+
+🔴 **Consecuencia para una propuesta, escrita en una línea:** sobre dato abierto se hereda **el dato** y
+se escribe poco; sobre dato restringido se hereda **el lector** y hay que negociar el dato aparte. **El
+presupuesto cambia de partida, no de tamaño.**
