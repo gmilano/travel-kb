@@ -5546,3 +5546,50 @@ envoltorios delgados sobre una API pública; su valor es la forma del *tool call
 🔴 **Lo que NINGUNO resuelve, y es el hueco de producto de este plano: el significado. Cinco analizadores ponen
 `CAVOK` en cinco sitios distintos (`intel/trends.md` §535), así que dos agentes «equivalentes» pueden dar
 techos de nubes distintos para el mismo parte sin que ninguno falle.**
+
+## Añadido pasada 72 (2026-12-14) — la capa de agente sobre estadística oficial de turismo
+
+**Plano:** la estadística europea de turismo del **Reglamento (UE) 692/2011**. Lo que sigue NO son agentes de
+viaje al consumidor —esta KB ya tiene 71 pasadas de ésos— sino la capa que un estudio necesita cuando el
+cliente pregunta *«¿cuántas pernoctaciones hubo en esta región el trimestre pasado y de dónde sale el número?»*.
+**Toda fila trae repositorio real, licencia y `git ls-remote` VIVO ejecutado ANTES de escribir la fila.**
+
+| Agente | Repo | ★ | Licencia | Blob leído por bytes | Qué hace | Región |
+| --- | --- | --- | --- | --- | --- | --- |
+| **INE MCP** | [`es-ine/mcp`](https://github.com/es-ine/mcp) | **316** | **EUPL-1.2** | ✅ `LICENSE.md`, 14.167 B / `21c8059361fd` | 🥇 conecta un asistente al Instituto Nacional de Estadística español. **Lo firma la agencia** | EMEA |
+| **US Census Data API MCP** | [`uscensusbureau/us-census-bureau-data-api-mcp`](https://github.com/uscensusbureau/us-census-bureau-data-api-mcp) | **109** | **CC0-1.0** | ✅ `LICENSE`, 7.047 B / `6d489af62926` | 🥇 el API de datos del censo de EE. UU. para asistentes. **Lo firma la agencia**, y en dominio público | North America |
+| **StatGPT** | [`epam/statgpt`](https://github.com/epam/statgpt) | 43 | **MIT** | ✅ `LICENSE`, 1.068 B / `50a8c953c3fd` | plataforma de pregunta en lenguaje natural sobre catálogos estadísticos; backend aparte en [`epam/statgpt-backend`](https://github.com/epam/statgpt-backend) (rama `development`) | Global |
+| **ISTAT MCP** | [`ondata/istat_mcp_server`](https://github.com/ondata/istat_mcp_server) | 24 | **MIT** | ✅ `LICENSE.txt`, 1.072 B / `c13d24309b22` | consulta la estadística italiana **vía API SDMX**; compatible con cualquier cliente MCP | EMEA |
+| **IBGE BR MCP** | [`SidneyBissoli/ibge-br-mcp`](https://github.com/SidneyBissoli/ibge-br-mcp) | 16 | **MIT** | ✅ `LICENSE`, 1.087 B / `e850bd7b908d` | APIs del IBGE: geografía, demografía y estadística brasileña | LATAM |
+| **Eurostat MCP** | [`ano-kuhanathan/eurostat-mcp`](https://github.com/ano-kuhanathan/eurostat-mcp) | 11 | MIT (insignia) | ⚠️ no leído | acceso al catálogo de Eurostat, **donde vive `tour_occ_*`** | EMEA |
+| **Eurostat MCP Server** | [`cyanheads/eurostat-mcp-server`](https://github.com/cyanheads/eurostat-mcp-server) | 11 | Apache-2.0 (insignia) | ⚠️ no leído | busca y consulta el catálogo de Eurostat (economía, demografía, comercio, NACE) | EMEA |
+| **StatCan MCP** | [`Aryan-Jhaveri/mcp-statcan`](https://github.com/Aryan-Jhaveri/mcp-statcan) | 8 | MIT (insignia) | ⚠️ no leído | 7.000+ tablas de Statistics Canada | North America |
+| **OECD MCP** | [`cyanheads/oecd-mcp-server`](https://github.com/cyanheads/oecd-mcp-server) | 5 | Apache-2.0 (insignia) | ⚠️ no leído | 1.500+ conjuntos de la OCDE | Global |
+| **IMF MCP** | [`cyanheads/imf-mcp-server`](https://github.com/cyanheads/imf-mcp-server) | 5 | Apache-2.0 (insignia) | ⚠️ no leído | **SDMX 3.0** del FMI, cientos de flujos en 190 países | Global |
+| **Australian Public Data MCP** | [`J-King-Dottie/australian-public-data-mcp`](https://github.com/J-King-Dottie/australian-public-data-mcp) | 5 | 🔴 **NINGUNA** | ✅ árbol leído: **no hay `LICENSE` ni `COPYING`** | dato público australiano, pacífico y global | APAC |
+| **SDMX Data MCP** | [`markchweya/sdmx-data-mcp`](https://github.com/markchweya/sdmx-data-mcp) | 3 | `NOASSERTION` | ⚠️ no leído | descubre y recupera estadística oficial de **cualquier** servicio SDMX | Global |
+
+**12 agentes, 12 vivos, 6 con blob de licencia leído por bytes y 6 no — se dice cuál es cuál (obligación 9).**
+
+### Lo que estas doce filas dicen y las tablas de agentes de viaje no podían decir
+
+🥇🥇 **Los dos primeros puestos los firman las agencias y sacan 10× al tercero.** 316★ y 109★ contra un techo de
+32★ en todo lo demás. Cuando el organismo oficial publica el adaptador, **gana el adaptador oficial**, y no por
+calidad de código: por firma.
+
+🔴 **El agente de APAC no tiene licencia.** `J-King-Dottie/australian-public-data-mcp` es el único agente de
+dato público de la región en este censo y su árbol no contiene fichero de licencia alguno. **Para un
+compromiso de cliente eso es inimportable**, y lo es aunque el código sea bueno. Léase junto a la fila de
+`agents/top.md`: *la región con la API más normalizada del mundo (ABS sirve SÓLO formatos SDMX) tiene el agente
+menos usable.*
+
+⚠️ **Dos agentes traen `NOASSERTION` y uno de ellos es el único genérico de SDMX** (`markchweya/sdmx-data-mcp`).
+`NOASSERTION` ya tiene **tres direcciones medidas por esta flota** (pasada 70, `R70-3`) y una cuarta en
+`retail` (aviso propietario dentro de un fichero llamado `LICENSE`): **no se clasifica por la insignia, se lee
+el blob, y aquí no se ha leído.** Se registra como hueco, no como permiso.
+
+🥇 **Y el agente que un estudio de viaje querría —el que contesta sobre pernoctaciones por región— existe dos
+veces para Eurostat (`ano-kuhanathan`, `cyanheads`) y ninguna para el turismo como dominio.** Ninguno de los
+doce expone `tour_occ_*` como herramienta nombrada; todos exponen *«el catálogo»*. **La especialización
+vertical de este plano está vacante, y es barata: son 526 ficheros de código los que ya citan `tour_occ_nin` a
+mano.**

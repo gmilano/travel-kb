@@ -13,6 +13,67 @@ updated: 2026-12-14
 
 
 
+## 2026-12-14 — pasada 72: contar repositorios dijo CERO y contar código dijo 1.144 — el censo por nombre se invirtió
+
+**Lo que se movió, medido por dos censos distintos sobre el MISMO plano.** El Reglamento (UE) 692/2011 obliga a
+los institutos nacionales a transmitir la estadística de turismo a Eurostat; Eurostat la disemina por su API.
+La pregunta de la nominación era quién publica la proyección que de verdad se consume. **Antes de llegar a la
+respuesta, el instrumento falló de una manera que hay que registrar.**
+
+| Censo | Instrumento | Resultado |
+| --- | --- | --- |
+| Por **nombre de repositorio** | `search/repositories q=tour_occ` | **15 repositorios, y 15 son ruido** |
+| Por **contenido de código** | `search/code q=tour_occ` | 🥇 **1.144 ficheros** |
+| Idem, una tabla concreta | `search/code q=tour_occ_nin` (pernoctaciones) | **526 ficheros** |
+| Idem, otra tabla | `search/code q=tour_occ_arm` (establecimientos) | **81 ficheros** |
+
+🥇🥇 **El censo por nombre no se queda corto: dice lo CONTRARIO. Cero contra 1.144.** La pasada 71 midió que en
+un plano con regulador contar repositorios **SOBREESTIMA** la adopción ~3× porque el regulador publica su propio
+expediente. Esta pasada mide el error en la otra dirección y por otra causa: **cuando el artefacto del plano es
+un CÓDIGO DE CONJUNTO DE DATOS y no un formato, nadie bautiza su repositorio con él — lo escribe dentro.**
+🔧 **Obligación nueva para la pasada 73: antes de citar cualquier recuento, decídase si el artefacto del plano
+es un FORMATO (se nombra el repo) o un IDENTIFICADOR DE DATO (se escribe en el código), y cénsese por el canal
+que corresponda. Las dos direcciones del error ya están medidas; no hay excusa para elegir mal el canal.**
+
+**Quién consume de verdad el conjunto regulado, leído del código y no del README:**
+
+| Repositorio | Qué hace con el dato de turismo regulado |
+| --- | --- |
+| [`eurostat/eurostat-map`](https://github.com/eurostat/eurostat-map) | 🥇 **la librería de mapas de EUROSTAT**: `test/manual/GISCO/tourism/map.js` pide `format=JSON` contra `api/dissemination/statistics/1.0/data/` |
+| [`atanasster/electionsbg`](https://github.com/atanasster/electionsbg) | `scripts/watch/sources/eurostat_tourism.ts` — vigilante en TypeScript del dato de turismo |
+| [`KrishJaidka/tourism-analytics`](https://github.com/KrishJaidka/tourism-analytics) | cuaderno `02 Dataset Cleaning [estat_tour_occ_arm].ipynb` |
+| [`lorenzo-ruffino/data-viz`](https://github.com/lorenzo-ruffino/data-viz) | `Turismo Estate 2026/input/eurostat_tour_occ_arm.query.yaml` — la consulta versionada como dato |
+| [`vpicouet/maps`](https://github.com/vpicouet/maps) | `svgs_eurostat_maps/_info/TOUR_OCC_ARM.json` |
+| [`MalcolmJSimpson/EuroTourismOccupancy`](https://github.com/MalcolmJSimpson/EuroTourismOccupancy) | 🥇 **5 ficheros, y uno es `tour_occ_anor.tsv` COMETIDO AL REPOSITORIO** |
+| [`LorelizDev/analysis_tourist_occupancy_spain`](https://github.com/LorelizDev/analysis_tourist_occupancy_spain) | 🥇 **analiza ocupación turística española contra `ine.es`, NO contra Eurostat** |
+
+🥇🥇 **`EuroTourismOccupancy` destapa un QUINTO modo de consumo que la nominación no nombraba:** ni SDMX-ML, ni
+SDMX-CSV, ni JSON-stat, ni TSV-por-API, sino **TSV COPIADO DENTRO DE GIT**. Para el consumidor pequeño el
+contrato de facto no es un extremo: **es un fichero en un repositorio, fechado por su commit.** Es el mismo
+patrón de *datado por contenido* que esta KB midió en OPTD y OurAirports (pasadas 67 y 68), reaparecido en un
+plano sin ninguna relación.
+
+🥇 **Y `analysis_tourist_occupancy_spain` parte EMEA por dentro:** el obligado a transmitir (el INE) publica su
+propia proyección, y el ecosistema local consume ÉSA, saltándose al regulador que recibió el dato. **La escala
+de tres valores (H1/H2/H3) del sobre resultó demasiado gruesa para una sola región, y la rama (i) se
+pre-declaró justo para esto.**
+
+### Censo de ruido — series #220 a #225 (obligación: todo recuento de ausencia con su listado crudo)
+
+| # | Token | Hits | Qué hay de verdad |
+| --- | --- | --- | --- |
+| **#220** | `tour_occ` (nombre de repo) | **15** | 🥇🔴 **ruido del 100 %: 15 de 15.** `OccitanieTourGuide`, `OcculusVirtualTour`, `occation-tour`, `occusense-smart-tourniquet`, `negros-occidental-tourism`, `occ-accessibility-tour` (un tour vocal de un *college*), `32_tour_occupational_hazards`, y un volumen de *Le Tour du Monde: Indes Occidentales* de 1860 en Project Gutenberg. **El código de un conjunto de datos oficial es el PEOR token de censo que esta KB ha medido** |
+| **#221** | `sdmx` | **551** | 🥇 **limpio: 13 de los 14 primeros son estadística.** Único intruso: `jjmontesl/cubetl` (28★ MIT), un marco de ETL genérico. **Espejo de `iwxxm` en la pasada 71: el acrónimo de la norma no colisiona** |
+| **#222** | `json-stat` contra `jsonstat` | **1.981 / 80** | el guion multiplica el recuento por **24,8×** sobre el mismo estándar. **Un censo que elija una de las dos grafías se equivoca en un orden de magnitud** |
+| **#223** | `eurostat` | **1.550** | limpio en cabeza, pero **mide el EMISOR, no el plano**: mezcla turismo, asilo, NACE y demografía |
+| **#224** | `mcp ibge` · `mcp inegi` · `mcp indec argentina` | **55 · 14 · 11** | limpios, y **son el control de capacidad de LATAM**: 80 repositorios de agente sobre dato oficial, **cero de una agencia** |
+| **#225** | `mcp estadistica oficial` | **0** | 🔴 **cero en español.** El token que un comprador hispanohablante teclearía primero no devuelve NADA, mientras `mcp ibge` devuelve 55. **La población existe y el idioma del buscador la esconde** |
+
+🔧 **Regla de censo que sale de #220 contra #221, y vale para cualquier vertical: la limpieza de un token no
+depende de lo especializado que sea, sino de si es una PALABRA INVENTADA (`sdmx`, `iwxxm`: limpios) o una
+ABREVIATURA DE PALABRAS REALES (`tour_occ`: 100 % ruido). Los códigos de conjunto de datos oficiales son
+siempre lo segundo, porque se construyen truncando inglés.**
+
 ## 2026-12-14 — pasada 71: el formato que la ley exige tiene 34 repos en todo GitHub, y 9 son traductores
 
 **Lo que se movió, medido por bytes y por censo completo.** El Anexo 3 de OACI exige **IWXXM** —XML/GML con XSD

@@ -3316,3 +3316,33 @@ importa (MIT, analizadores, validadores), la PLATAFORMA hay que construirla o en
 este plano es que **el traductor del formato obligatorio es GPL-3.0**, así que la frontera de licencia y la
 frontera de arquitectura **coinciden**: el batch de conversión vive en su propio contenedor por las dos
 razones a la vez, y eso hace la decisión fácil de defender ante el cliente.
+
+## Añadido pasada 72 (2026-12-14) — las plataformas de dato oficial que se pueden personalizar con IA encima
+
+**El criterio de este fichero no cambia:** sistemas reales, desplegables, que admiten una capa de IA encima
+—como Odoo en ERP u OpenMRS en salud—. Lo que esta pasada añade es la capa de **dato estadístico oficial**, que
+es la que sostiene cualquier producto de *insight* de turismo.
+
+| Plataforma | Qué es | Licencia | Personalizable con IA encima | Región de su emisor |
+| --- | --- | --- | --- | --- |
+| [`amattioc/SDMX`](https://github.com/amattioc/SDMX) | conectores SDMX para Excel, R, SAS, Matlab y Python: la capa de integración que ya usan oficinas estadísticas | **EUPL-1.2** (blob leído, 13.826 B) | sí — es el adaptador sobre el que montar el agente | EMEA |
+| [`ondata/opensdmx`](https://github.com/ondata/opensdmx) | CLI y librería para **cualquier** API SDMX 2.1; **ya trae `skills/sdmx-explorer/SKILL.md`** | **MIT** (blob leído, 1.070 B) | 🥇 sí, y el trabajo de *skill* está empezado | EMEA |
+| [`epam/statgpt`](https://github.com/epam/statgpt) + [`epam/statgpt-backend`](https://github.com/epam/statgpt-backend) | plataforma de pregunta en lenguaje natural sobre catálogos estadísticos, con backend separado | **MIT** (blob leído, 1.068 B) | sí — es el producto, no la pieza | Global |
+| [`es-ine/mcp`](https://github.com/es-ine/mcp) | servidor MCP **oficial** del INE español | **EUPL-1.2** (blob leído, 14.167 B) | sí, y con firma de agencia detrás | EMEA |
+| [`eurostat/eurostat-map`](https://github.com/eurostat/eurostat-map) | la librería de mapas coropléticos de Eurostat, con ejemplos de turismo incluidos | **EUPL-1.2** (blob leído, 14.146 B) | sí — es la capa de presentación del dato regulado | EMEA |
+| [`unicef-drp/unicefData`](https://github.com/unicef-drp/unicefData) | plataforma de dato abierto y analítica de UNICEF | **MIT** (blob leído, 1.087 B) | sí | Global |
+
+**6 plataformas, 6 vivas, 6 con blob de licencia leído por bytes — ninguna fila de ejemplo, ninguna cabecera
+como dato.**
+
+⚠️ **Lo que NO hay, y conviene decirlo antes de que un comercial lo prometa:** no existe en este plano un
+equivalente de Odoo —un sistema vertical completo de estadística de turismo, instalable y personalizable—.
+**Lo que hay son adaptadores y visores.** El sistema que falta no es un repositorio: es el que convierte
+`tour_occ_nin` en una pregunta de negocio, y **esa pieza se construye, no se instala.**
+
+🔴 **Y una advertencia de licencia que decide arquitecturas:** **EUPL-1.2 es copyleft débil con cláusula de
+compatibilidad**, no una permisiva. Tres de las seis plataformas de esta tabla la llevan, y son justo las
+institucionales. **Se puede construir encima, pero el régimen no es el de MIT y la decisión debe tomarse a
+sabiendas, no por inercia.** Para una entrega donde el cliente exige permisiva pura, las candidatas son
+`ondata/opensdmx` (MIT), `epam/statgpt` (MIT) y `unicef-drp/unicefData` (MIT) — y ninguna de las tres la firma
+una agencia.

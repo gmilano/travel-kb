@@ -13842,3 +13842,436 @@ quinta pasada seguida.**
   de los **34 repositorios IWXXM** sólo **7 tienen blob leído**; **`ClickHouse/adsb.exposed` sigue sin blob
   leído** desde la pasada 70; y **no se midió el régimen de la proyección JSON** —licencia, estabilidad,
   compromiso— que es justo lo que se nomina para la 72.
+
+## 540. El plano de la pasada 72: un deber que no nombra formato, un emisor que lo especifica, lo recibe y lo disemina — 2026-12-14, pasada 72
+
+La pasada 71 nominó la ley y dejó el ejemplo libre: *cuando el regulador EXIGE un formato y el ecosistema
+consume OTRO, ¿QUIÉN publica la proyección que sí se consume, y qué pasa cuando ese publicador NO es el
+regulador?* **Esta pasada la contesta en la estadística europea de turismo del Reglamento (UE) 692/2011**, que es
+el plano correcto porque separa el deber en dos instrumentos con dos obligados distintos:
+
+| Mitad | Obligado | Destinatario | Formato | Base jurídica |
+| --- | --- | --- | --- | --- |
+| **Transmisión** | los institutos nacionales de estadística | Eurostat | 🥇 **la que Eurostat especifique** — la norma NO nombra formato | **Reg. (UE) 692/2011**, art. 9 + **Reg. Ejec. 1051/2011**; canal **eDAMIS** |
+| **Metadato de referencia** | los institutos nacionales | Eurostat | **Euro SDMX Metadata Structure** (Rec. 2009/498/CE) | Reg. Ejec. **1051/2011** |
+| **Diseminación** | Eurostat | el público | SDMX-ML **por defecto**; TSV · SDMX-CSV · JSON-stat **a petición** | 🔴 **NINGUNA** |
+
+🥇🥇 **La primera corrección que impone la medición, y va contra mi propio sobre:** sellé que *«los actos de
+ejecución exigen SDMX»* para la transmisión del DATO. **Es falso.** El art. 9 obliga a transmitir *«con arreglo a
+una norma de intercambio especificada por la Comisión (Eurostat)»*, y **SDMX aparece nombrado para el METADATO de
+referencia, no para el dato**. ⇒ **El mandato de formato de este plano no es un formato: es una DELEGACIÓN.** El
+mismo organismo **especifica** la norma, **recibe** el dato y **lo disemina**, y la ley no le ata las manos en
+ninguno de los tres pasos.
+
+**Virginidad del plano, medida y no recordada, sobre 71 pasadas:** `SDMX` **0** · `SDMX-ML` **0** · `JSON-stat`
+**0** · `jsonstat` **0** · `pyjstat` **0** · `pandasdmx` **0** · `692/2011` **0** · `UNWTO` **0** ·
+`tourism statistics` **0**; `Eurostat` **5**, y las cinco son **la misma fila incidental** de un panel de asilo.
+🔴 **El primer ejemplo candidato —el AIS marítimo del SOLAS V/19 y la ITU-R M.1371— se descartó POR MEDICIÓN y no
+por memoria: `pyais` 17, `\bAIS\b` 26, decodificadores ya censados con licencia leída. Se conserva la ley y se
+cambia el ejemplo, por 32.ª pasada.**
+
+## 541. `R72-1`: el regulador publica la proyección — pero la proyección es una RENUNCIA a su propio formato por defecto — 2026-12-14, pasada 72
+
+**(H1) gana, y el mecanismo no es el que la hipótesis suponía.** La hipótesis decía *«el regulador publica la
+proyección como conveniencia»*. Lo medido es más raro y más vendible:
+
+| Capa | Qué sirve el emisor | Qué pide el consumidor |
+| --- | --- | --- |
+| Extremo `sdmx/2.1` | **SDMX-ML 2.1 Generic por defecto** | 🥇 **nadie lo acepta: todos añaden `format=`** |
+| Extremo `sdmx/3.0` | **SDMX-ML 3.0 por defecto** | idem |
+| Extremo `statistics/1.0` | **JSON-stat 2.0**, documentado como *orientado a las herramientas de visualización de Eurostat* | lo consume el visor del propio Eurostat |
+
+**Leído del código de los consumidores por bytes, nunca del README del publicador (rama (c) del sobre):**
+
+| Consumidor | Quién es | Qué construye, literal | Fichero y línea |
+| --- | --- | --- | --- |
+| [`ropengov/eurostat`](https://github.com/ropengov/eurostat) | paquete R comunitario | `api/dissemination/sdmx/2.1/data/<id>?format=TSV&compressed=true` | `R/get_eurostat_raw.R:40-44` |
+| idem | idem | 🥇 **la función LLAMADA `get_eurostat_sdmx` pide `format = "TSV"` POR DEFECTO**; `SDMX-CSV` sólo en la rama no predeterminada | `R/get_eurostat_sdmx.R:84` y `:101` |
+| [`eurostat/restatapi`](https://github.com/eurostat/restatapi) | 🥇 **EL PAQUETE R DE EUROSTAT** | `format=TSV` ×3 y `format=SDMX-CSV` ×3 sobre `api/dissemination/sdmx/2.1/` | `R/get_eurostat_raw.R`, `R/get_eurostat_data.R`, `R/get_eurostat_bulk.R` |
+| [`eurostat/eurostat-map`](https://github.com/eurostat/eurostat-map) | 🥇 **EL VISOR DE EUROSTAT** | `api/dissemination/statistics/1.0/data/` con `format=JSON` | `src/core/utils.js`, `test/manual/GISCO/tourism/map.js` |
+| [`ondata/opensdmx`](https://github.com/ondata/opensdmx) | asociación italiana, MIT | `format=SDMX-CSV` sobre `api/dissemination/sdmx/2.1/` | `docs/providers.md`, `skills/sdmx-explorer/SKILL.md` |
+
+🥇🥇🥇 **`72-P3` se confirma, y el «segundo consumidor independiente» resulta ser EL PROPIO REGULADOR.** El
+cliente oficial de Eurostat atraviesa el extremo llamado `sdmx` para pedir explícitamente lo que no es SDMX-ML.
+**La ruta del extremo lleva el nombre del formato de la norma y la consulta pide otra cosa**, y quien lo escribe
+es el organismo que redactó la norma.
+
+🥇 **Y el detalle que vale una diapositiva, hermano exacto del de la pasada 71:** en `ropengov/eurostat` la
+función cuyo **nombre** es el formato exigido —`get_eurostat_sdmx()`— **tiene `format = "TSV"` como valor por
+defecto de su propio parámetro**. *El nombre promete la norma; el valor por defecto entrega el formato plano.* La
+pasada 71 encontró la misma figura en un MCP de meteorología (`format?: 'raw'|'decoded'` para el agente mientras
+la llamada HTTP llevaba `format:'json'` fija). **Dos planos sin relación, la misma mentira de nombre.**
+
+## 542. `R72-2`: la proyección consumida existe para el VISOR DEL PROPIO REGULADOR, y nada la promete — 2026-12-14, pasada 72
+
+**La celda que el sobre nombró por adelantado —*«la proyección tiene compromiso público de estabilidad»*— queda
+vacía, y vacía ES el hallazgo (rama (d)).**
+
+El extremo `api/dissemination/statistics/1.0/data/` no aparece en ningún acto jurídico. La documentación lo
+describe como un servicio que entrega **JSON-stat 2.0 orientado a las herramientas de visualización de
+Eurostat** — y el consumidor que esta pasada encontró llamándolo es, literalmente,
+[`eurostat/eurostat-map`](https://github.com/eurostat/eurostat-map), **la librería de mapas de Eurostat**.
+
+🥇🥇 **Mecanismo: la proyección que el ecosistema consume no es un servicio al ecosistema. Es la fontanería
+interna del regulador, dejada abierta.** No se publicó para ser consumida por terceros, no está en la ley que
+obliga la transmisión, no está en el reglamento de ejecución, y **ningún instrumento fija su formato, su
+versionado ni su continuidad.** El ecosistema entero viaja en ella.
+
+🥇 **Y hay prueba empírica, no hipotética, de que eso se rompe — en la otra punta del mundo y con el publicador
+MÁS formal de los cuatro:** la Australian Bureau of Statistics **cambió la ruta de llamada de su Data API** a
+`https://data.api.abs.gov.au/rest/data/...`, y **223 ficheros de código en GitHub siguen citando el host
+anterior**. **El publicador era el propio obligado, el formato era el de la norma, y aun así movió el suelo.**
+⇒ **(H1) y (H2) no eliminan el riesgo de continuidad: lo re-etiquetan.** Lo vendible no es *«elegir una fuente
+oficial»*: es **la capa de contrato que sobrevive a que la fuente oficial se mueva**.
+
+## 543. `R72-3`: contar repositorios dijo CERO y contar código dijo 1.144 — el error del censo se invierte — 2026-12-14, pasada 72
+
+**La pasada 71 dejó escrita la obligación 2: en un plano con regulador, clasifíquese PAPELEO DEL MANDATO contra
+CONSUMO antes de citar ningún ratio, porque contar repositorios SOBREESTIMA la adopción ~3×.** Esta pasada mide
+el mismo error **en la dirección contraria y por otra causa**.
+
+| Censo | Instrumento | Resultado |
+| --- | --- | --- |
+| Por nombre de repositorio | `search/repositories q=tour_occ` | **15, y 15 son ruido** (`OccitanieTourGuide`, `OcculusVirtualTour`, `occusense-smart-tourniquet`, `negros-occidental-tourism`, un *Le Tour du Monde: Indes Occidentales* de 1860…) |
+| Por contenido de código | `search/code q=tour_occ` | 🥇 **1.144 ficheros** |
+| Idem, una tabla | `tour_occ_nin` (pernoctaciones) | **526** |
+| Idem, otra | `tour_occ_arm` (establecimientos) | **81** |
+
+🥇🥇 **`72-P4` queda REFUTADA, y la refutación es el mejor resultado de la pasada: predije «cero consumidores de
+viaje del conjunto regulado» y hay al menos 1.144 ficheros.** Lo que falló no fue el número: **fue el canal.**
+
+🥇 **La causa, y es general: cuando el artefacto de un plano es un CÓDIGO DE CONJUNTO DE DATOS y no un FORMATO,
+nadie bautiza su repositorio con él — lo escribe dentro.** `iwxxm` nombra repositorios porque es un formato;
+`tour_occ` no nombra ninguno porque es un identificador de tabla. **Las dos direcciones del error del censo por
+nombre están ahora medidas: +3× cuando el regulador publica su expediente (71), −∞ cuando el artefacto es un
+identificador (72).**
+🔧 **Obligación nueva para la 73: antes de citar cualquier recuento, decídase si el artefacto del plano es un
+FORMATO (se nombra el repo) o un IDENTIFICADOR DE DATO (se escribe en el código), y cénsese por el canal que
+corresponda. Elegir mal el canal ya no es un descuido: es un error con dos direcciones documentadas.**
+
+🥇 **Y una regla de limpieza de token que sale de comparar `#220` con `#221`: la precisión de un token no depende
+de lo especializado que sea, sino de si es una PALABRA INVENTADA o una ABREVIATURA DE PALABRAS REALES.** `sdmx`
+(551, 13 de 14 limpios) e `iwxxm` (34, 100 % limpio) son invenciones; `tour_occ` (15, **0 % limpio**) es inglés
+truncado. **Los códigos de conjuntos de datos oficiales son siempre lo segundo, por construcción.**
+
+## 544. `R72-4`: el reparto por región no se promedia — y la región que MÁS consume es la que MENOS firma — 2026-12-14, pasada 72
+
+**Rama (b) del sobre, cumplida: medido por región, sin promediar.** Un solo instrumento (`search/code` sobre el
+host del extremo) aplicado a las cinco agencias:
+
+| Región | Publicador | Extremo | Ficheros de código | Formato servido |
+| --- | --- | --- | --- | --- |
+| **EMEA** | Eurostat (**el regulador mismo**) | `ec.europa.eu/eurostat/api/dissemination` | **9.760** | SDMX-ML por defecto + 3 proyecciones |
+| **LATAM** | IBGE (Brasil) | `apisidra.ibge.gov.br` | 🥇 **2.356** | JSON propio |
+| **North America** | Statistics Canada | `statcan.gc.ca/t1/wds` | **1.284** | JSON propio |
+| **APAC** | e-Stat (Japón) | `api.e-stat.go.jp` | **1.116** | JSON propio |
+| **APAC** | ABS (Australia) | `api.data.abs.gov.au` | **223** | 🥇 **sólo SDMX: ML (defecto), JSON, CSV** |
+
+🥇🥇 **LATAM es la SEGUNDA región del mundo por consumo del dato de su propia agencia, por delante de Canadá y de
+Japón.** Esta flota lleva varias pasadas publicando ceros de LATAM; **con el instrumento correcto, LATAM no es un
+cero: es un segundo puesto.**
+
+🥇🥇 **Y Australia contesta la pregunta de fondo con el caso límite:** es la única agencia del mundo que sirve al
+público **exclusivamente formatos de la norma** —no hay escotilla a un TSV plano ni a un JSON a medida— y es **la
+de MENOR consumo de las cinco, por un factor de 5 frente al e-Stat japonés**. ⇒ **El mismo mecanismo que la
+pasada 71 midió en IWXXM, reaparecido en otro vertical, con otro emisor, otro continente y otro estándar:
+servir sólo el formato tipado no eleva la adopción, la deprime.** `72-P6` ✅, y con el giro de que **la región
+cuyo publicador sirve el formato exigido es la que tiene menos ecosistema.**
+
+## 545. `R72-5`: la capa de AGENTE la firman las agencias en dos regiones, y en LATAM no la firma nadie — 2026-12-14, pasada 72
+
+**Aquí la nominación cobra su segunda mitad: *qué pasa cuando el publicador no es el regulador*.** En la capa de
+agente la respuesta se bifurca por región, y la bifurcación es nítida:
+
+| Región | Agente de dato oficial mejor posicionado | ★ | Quién lo firma | Licencia (blob leído) |
+| --- | --- | --- | --- | --- |
+| **EMEA** | [`es-ine/mcp`](https://github.com/es-ine/mcp) | **316** | 🥇 **el INE, la agencia** | EUPL-1.2, 14.167 B / `21c8059361fd` |
+| **North America** | [`uscensusbureau/us-census-bureau-data-api-mcp`](https://github.com/uscensusbureau/us-census-bureau-data-api-mcp) | **109** | 🥇 **el Census Bureau, la agencia** | CC0-1.0, 7.047 B / `6d489af62926` |
+| **LATAM** | [`bruno-portfolio/agrobr-mcp`](https://github.com/bruno-portfolio/agrobr-mcp) | **32** | un particular | MIT (insignia) |
+| **APAC** | [`J-King-Dottie/australian-public-data-mcp`](https://github.com/J-King-Dottie/australian-public-data-mcp) | **5** | un particular | 🔴 **sin fichero de licencia** |
+
+🥇🥇 **Cuando la agencia firma, gana por un orden de magnitud: 316 y 109 contra un techo de 32 en todo lo demás.**
+Y no es calidad de código: **`es-ine/mcp` y `uscensusbureau/...` compiten contra 80 repositorios LATAM y les sacan
+10×.** Lo que la agencia aporta no es ingeniería: **es firma.**
+
+🥇🥇🥇 **El control intra-regulador, DENTRO de la región, y mata las tres explicaciones de siempre
+(obligación 10).** La misma agencia brasileña que no firma ningún adaptador tiene **2.356 ficheros de código**
+consumiendo su API —más que Canadá, más que Japón—. **No es capacidad** (la región construye 80 adaptadores),
+**no es el idioma** (están en portugués y español), **no es la cultura de dato abierto** (el IBGE publica y la
+región consume). **Lo único que varía es quién firma.** Tercer control consecutivo de la flota que apunta en la
+misma dirección, tras ANVISA en `retail` y `redemet` en la pasada 71.
+
+⚠️ **Patología de descubrimiento que sólo se ve censando en el idioma de la región: `mcp estadistica oficial`
+devuelve CERO repositorios mientras `mcp ibge` devuelve 55.** La población existe y **el idioma del buscador la
+esconde**: un comprador hispanohablante que busque en su propio idioma concluye que no hay nada que comprar.
+
+## 546. `R72-6`: en un paquete de R la licencia es un PAR, y ningún fichero por separado la contiene — 2026-12-14, pasada 72
+
+**Causa NUEVA de desacuerdo insignia↔blob, y la primera de la flota en la que leer el blob entero TAMPOCO basta.**
+[`ilostat/Rilostat`](https://github.com/ilostat/Rilostat) (40★) luce insignia `NOASSERTION` y un `LICENSE` de
+**62 bytes**, que leído entero dice:
+
+```
+YEAR: 2026
+COPYRIGHT HOLDER: International Labour Organization
+```
+
+**Eso no es una licencia: es el BLOQUE DE PARÁMETROS que interpola la licencia nombrada en `DESCRIPTION`**, donde
+pone `License: BSD_2_clause + file LICENSE`. 🥇 **El clasificador de GitHub no se equivoca: está leyendo
+correctamente un fichero que no es una licencia.** Y la puerta de plantilla de `retail` (pasada 54) **dispara,
+pero con los DOS campos rellenos**, así que a diferencia de allí **sí se puede publicar veredicto** — a condición
+de leer un SEGUNDO fichero.
+
+**Y paga inmediatamente, porque en este plano es la norma y no la excepción:**
+
+| Repositorio | ★ | Insignia | Licencia real, de `DESCRIPTION` |
+| --- | --- | --- | --- |
+| [`eblondel/rsdmx`](https://github.com/eblondel/rsdmx) | **111** | `NONE` | ⛔ **`GPL (>= 2)`** |
+| [`eurostat/restatapi`](https://github.com/eurostat/restatapi) | 35 | `NONE` | **`EUPL`** |
+| [`ilostat/Rilostat`](https://github.com/ilostat/Rilostat) | 40 | `NOASSERTION` | **`BSD_2_clause`** |
+
+🔴 **El TERCER repositorio más estrellado del plano es copyleft y su insignia dice `NONE`.** Quien lo importe
+mirando la insignia se lleva una GPL sin enterarse, y el entregable propietario del cliente queda contaminado.
+🔧 **Obligación nueva: en un paquete de R, la licencia es el par (`DESCRIPTION:License`, `LICENSE`). Leer uno
+solo produce o `NOASSERTION` (si lees el fichero) o una licencia sin titular (si lees el campo).**
+
+🥇 **Cuarta causa del zoológico de longitudes, y la primera medida sobre EUPL-1.2:** tres copias de EUPL-1.2 con
+**tres longitudes y tres hashes** — `amattioc/SDMX` **13.826** / `469bc06528d4`, `eurostat/eurostat-map`
+**14.146** / `b70e7f202a5c`, `es-ine/mcp` **14.167** / `21c8059361fd`. EUPL-1.2 **no lleva campo por proyecto**,
+así que por la regla de `retail` **debería** ser hashable. No lo es, y la causa se lee en los bytes: una copia
+está **indentada** y otra **markdownizada** (`## EUROPEAN UNION PUBLIC LICENCE v. 1.2`, fichero `LICENSE.md`).
+🔧 **Cláusula que le faltaba a la regla de `retail`: una plantilla sin campo por proyecto es hashable sólo si
+nadie la REFORMATEA. Markdownizar una licencia destruye la coincidencia por hash igual que un titular dentro del
+texto.** **Quinta vez en la flota que una longitud medida habría sido promovida a constante: trátese toda
+longitud como una instancia.**
+
+🥇 **Par MIT de MISMA longitud y DISTINTO hash a 1.087 B** — `unicef-drp/unicefData` (`a1bb55518a39`) contra
+`SidneyBissoli/ibge-br-mcp` (`e850bd7b908d`) —, **segunda confirmación independiente** del par que `retail`
+encontró a 1.074 B. Y **aviso corto contra texto completo** otra vez: `bis-med-it/pysdmx` es **Apache-2.0 en
+648 B** (© Bank for International Settlements) frente a los ~11 KB del texto canónico, lo que explica su
+`NOASSERTION` sin necesidad de más hipótesis.
+
+## 547. `R72-7`: un QUINTO modo de consumo que la nominación no nombraba — el fichero cometido a git — 2026-12-14, pasada 72
+
+La nominación comparaba formatos servidos por extremos. **El consumidor más pequeño de este plano no usa ningún
+extremo.** [`MalcolmJSimpson/EuroTourismOccupancy`](https://github.com/MalcolmJSimpson/EuroTourismOccupancy)
+tiene **5 ficheros**, y uno es **`tour_occ_anor.tsv`**: el dato descargado y **cometido al repositorio**. Su
+cuaderno cita `ec.europa.eu/eurostat/web/tourism/data/database` — **la página humana de la base de datos, no la
+API**.
+
+🥇🥇 **Para el consumidor pequeño el contrato de facto no es un formato ni un extremo: es UN FICHERO EN UN
+REPOSITORIO, fechado por su commit.** Es el mismo patrón de *datado por contenido* que esta KB midió en OPTD
+(pasada 67) y OurAirports (68), reaparecido en un plano sin ninguna relación con aquéllos — lo que sugiere que
+**no es una rareza de los datos aeronáuticos: es lo que hace cualquiera a quien el extremo le resulta más caro
+que el fichero.**
+
+🔴 **Y rompe la escala del sobre, como la rama (i) pre-declaró.** Con cinco modos —SDMX-ML, SDMX-CSV, JSON-stat,
+TSV-por-API y TSV-en-git— y con EMEA conteniendo a la vez (H1) *Eurostat* y (H2) *el INE*
+([`LorelizDev/analysis_tourist_occupancy_spain`](https://github.com/LorelizDev/analysis_tourist_occupancy_spain)
+consume `ine.es`, no Eurostat), **la escala de tres valores H1/H2/H3 es demasiado gruesa para una sola región.**
+🔧 **Se ensancha antes de publicar veredicto, en vez de forzar la respuesta: el publicador tiene al menos tres
+ejes —ÓRGANO (regulador / obligado / tercero), PROPÓSITO (servicio al público / fontanería interna) y PROMESA
+(acto jurídico / documentación / nada)—, y en este plano los tres valores del eje PROMESA se reducen a «nada».**
+
+## 548. Los defectos de sonda de esta pasada, con su efecto medido (obligación 11) — 2026-12-14, pasada 72
+
+1. 🔴🔴 **EL SOBRE SELLÓ UNA PREMISA JURÍDICA FALSA, Y LA PREDICCIÓN ACERTÓ IGUAL.** Sellé que *«los actos de
+   ejecución exigen SDMX»* para la transmisión del DATO. **Medido: el art. 9 del Reglamento (UE) 692/2011 delega
+   en *«una norma de intercambio especificada por la Comisión (Eurostat)»* y SDMX aparece nombrado para el
+   METADATO de referencia.** **Efecto medido: `72-P2` se confirma —la proyección no tiene obligación detrás—
+   pero por una razón DISTINTA de la sellada, y de hecho más fuerte: no es que la diseminación esté
+   desregulada mientras la transmisión está reglada; es que NINGUNA de las dos nombra un formato.**
+   🔧 **Es el defecto más peligroso de los seis, porque un veredicto correcto sacado de una premisa falsa no
+   deja rastro. Sólo se detectó porque la obligación 9 exige publicar la base jurídica con su cita.**
+2. 🔴 **`72-P4` FIJÓ EL CANAL EQUIVOCADO HABIENDO LEÍDO, ANTES DE SELLAR, LA LECCIÓN IDÉNTICA DE LA PASADA 71.**
+   La 71 dejó escrito que contar repositorios mide el expediente del regulador y no la adopción; **heredé la
+   obligación y volví a usar el instrumento roto**, esta vez contando nombres de repositorio para un artefacto
+   que es un identificador de tabla. **Efecto medido: refutada, 0 contra 1.144, y la refutación es el mejor
+   resultado de la pasada (§543).** ⚠️ **TERCERA aparición consecutiva en la flota del patrón *«no leí mi propio
+   fichero de método contra lo que estaba construyendo»*** (retail 53 y 54, travel 71). **La diferencia es que
+   esta vez el fallo produjo una regla con las dos direcciones del error medidas, en vez de una advertencia.**
+3. ⚠️ **`72-P5` Y `72-P8` IMPORTARON EL PLANO ANTERIOR COMO PRIOR.** Predije *≥50 % de papeleo* y *≥2 de 12 por
+   colisión de acrónimo* porque eso fue lo que la 71 midió en IWXXM/`metar`. **Efecto: las dos refutadas** — el
+   papeleo es **2 de 14** en la cabeza leída (el órgano de normalización SDMX publica pocos repositorios, al
+   revés que la OMM) y `sdmx` es **limpio, 13 de 14**. 🥇 **Dos de las tres refutaciones de esta pasada salen de
+   suponer que el plano anterior generaliza. Un prior heredado no es una medición.**
+4. 🔴 **`72-P5` NO ERA CONTESTABLE TAL COMO SE ESCRIBIÓ, Y NO PRE-DECLARÉ ESA RAMA.** La predicción hablaba de
+   *«la población `sdmx`»* (**551**) y el instrumento disponible sólo permitía clasificar **la cabeza de 14 por
+   estrellas**, que está sesgada hacia librerías. **Efecto medido: el veredicto se publica sobre la cabeza y el
+   límite se declara, pero la predicción nació sin denominador.** ⚠️ **Pre-declaré la rama indecidible para la
+   ESCALA H1/H2/H3 (rama (i), que disparó y pagó) y NO para esto, teniendo la obligación de `retail` delante.**
+5. 🔴 **EL LOTE DE LECTURA DE BLOBS EXCEDIÓ EL TIEMPO Y SE FUE A SEGUNDO PLANO, DEJANDO UN CONSUMIDOR SIN
+   LEER.** `atanasster/electionsbg` entró en el censo por `search/code` y **su código nunca se leyó por bytes**.
+   **Efecto medido: se cita por su RUTA DE FICHERO (`scripts/watch/sources/eurostat_tourism.ts`) y no por su
+   contenido, y así queda escrito en `G72-3`.** 🔧 **Arreglo estructural: el lote de lectura debe acotarse por
+   número de ficheros por repositorio antes de lanzarse, no descubrirse por reloj.**
+6. ⚠️ **UNDÉCIMA PASADA CONSECUTIVA SIN HOST PRIMARIO — PERO ESTA VEZ MEDIDA, NO HEREDADA.** Probé cuatro hosts
+   por dos canales independientes: `ec.europa.eu`, `eur-lex.europa.eu`, `www.abs.gov.au` y
+   `apisidra.ibge.gov.br` devuelven **HTTP 403 `connect_rejected`** por la política de red de la sesión, y
+   `WebFetch` falla con `ENOTFOUND` sobre el mismo host. **Efecto medido: CERO coste adicional, porque la rama
+   (h) se pre-declaró y el hallazgo central se contestó por CÓDIGO DE CONSUMIDOR, que para esta pregunta es la
+   prueba correcta.** 🥇 **Segunda pasada consecutiva en que un defecto de entorno documentado no cuesta nada —
+   y la primera en que se vuelve a medir en vez de darse por sabido.**
+
+## 549. Resultado del sobre sellado de la pasada 72: 6 aciertos · 3 refutaciones · 1 a medias — 2026-12-14, pasada 72
+
+`compose/predictions_pasada72.md`, **8.807 B / `sha256₁₂ 5c66cfe55e30`**, sellado **2026-12-14T20:37Z** **antes**
+de la primera llamada a `WebSearch`, a `search/code` y a `search/repositories`, con copia fuera del repositorio
+**reverificada byte-idéntica con `cmp`** tras escribirse.
+
+| # | Predicción | Veredicto |
+| --- | --- | --- |
+| `72-P1` | **(H1)**: la proyección la sirve el regulador mismo | ✅ **acierto**, y el mecanismo resultó ser una **renuncia al propio defecto del emisor** (§541) |
+| `72-P2` | la proyección no tiene obligación de formato detrás | ✅ **acierto en forma MÁS fuerte** — **ninguna de las dos mitades nombra formato**; 🔴 pero la premisa sellada era falsa (§548.1) |
+| `72-P3` | un segundo consumidor independiente atraviesa el extremo de la norma pidiendo otro formato | ✅ **acierto**, y 🥇 **el segundo consumidor es EUROSTAT** (`eurostat/restatapi`) |
+| `72-P4` | **cero** consumo del conjunto turístico regulado | 🔴 **REFUTADA E INVERTIDA** — **1.144 ficheros**; el canal del censo estaba mal elegido (§543) |
+| `72-P5` | ≥50 % de la población `sdmx` es papeleo del mandato | 🔴 **REFUTADA** — **2 de 14** en la cabeza leída; y 🔴 **nació sin denominador** (§548.4) |
+| `72-P6` | ≥1 región no-EMEA sirve el formato EXIGIDO al público | ✅ **acierto** — **la ABS sirve SÓLO formatos SDMX**, y 🥇 es **la de menor consumo de las cinco** (§544) |
+| `72-P7` | la **especificación** de la proyección no la publica una agencia | ✅ **acierto** — `badosa/JSON-stat`, **© Xavier Badosa, persona física**, 642 B / `1a847ffc1883` |
+| `72-P8` | ≥2 de los 12 primeros de `sdmx` no son estadística | 🔴 **REFUTADA** — **13 de 14 lo son**; el token es limpio (§543) |
+| `72-P9` | ≥1 repo sin blob y ≥1 desacuerdo insignia↔blob | ✅✅ **acierto doble** — **3 sin fichero** (`sdmx-twg/sdmx-rest`, `sdmx-twg/sdmx-json`, `J-King-Dottie/...`) y **4 desacuerdos**, uno de ellos de causa nueva (§546) |
+| `72-P10` | cero consumo LATAM del formato exigido + el control muestra que la región sí construye | 🟡 **A MEDIAS, y el giro es el hallazgo** — el cero de LATAM **no es de consumo sino de FIRMA DE AGENCIA**; el control disparó e **invirtió el marco: LATAM es 2.ª del mundo en consumo** (§545) |
+
+🥇 **El resultado más valioso vuelve a ser un FALLO, por OCTAVA PASADA CONSECUTIVA, y por segunda vez seguida lo
+que falla no es un número sino un INSTRUMENTO: el censo por nombre de repositorio, que la 71 midió sobreestimando
+3× y la 72 mide diciendo CERO donde hay 1.144.** 🥇 **Y la obligación 1 —censar la variable independiente antes
+de sellar— volvió a pagar: por haber leído `get_eurostat_raw.R` ANTES del sello, el sobre pudo fijar el diseño
+sobre un hecho (`sdmx/2.1` + `format=TSV`) en vez de descubrirlo al final, y la rama (g) quedó declarada en el
+momento de sellar.**
+
+### 13. Obligaciones de método que hereda la pasada 73
+
+1. 🔧🔧🔧 **MEDIR LA DISTRIBUCIÓN DE LA VARIABLE INDEPENDIENTE ANTES DE SELLAR, Y SELLAR SÓLO LA HIPÓTESIS**
+   (heredada, **cumplida**: sección DADOS con censo por canal `git`, cuatro hechos pre-sello, rama (g)
+   declarada en el sello). **Permanente.**
+2. 🔧🔧🔧 **DECIDIR EL CANAL DEL CENSO ANTES DE CONTAR: ¿EL ARTEFACTO DEL PLANO ES UN *FORMATO* (se nombra el
+   repositorio) O UN *IDENTIFICADOR DE DATO* (se escribe dentro del código)?** **NUEVA, nacida de la refutación
+   de `72-P4`.** Las dos direcciones del error están medidas: **+3×** cuando el regulador publica su expediente
+   (71), **0 contra 1.144** cuando el artefacto es un identificador (72). **Permanente, y sustituye a la
+   obligación 2 de la 71 como su forma general.**
+3. 🔧🔧🔧 **PRE-DECLARAR LA RAMA INDECIDIBLE DE *TODA* PREDICCIÓN, NO SÓLO DE LAS DE ESCALA.** **NUEVA, nacida
+   de `72-P5`**, que se escribió sobre una población de 551 y sólo era contestable sobre una cabeza de 14.
+   🔧 **Una predicción sin denominador declarado no es falsable: es una impresión.**
+4. 🔧🔧🔧 **NINGUNA URL SE ESCRIBE SIN `ls-remote` PREVIO** (heredada, **cumplida**: **53 de 53 vivas**, **4 de 4
+   controles inventados muertos**, y el lote salió del mismo fichero del que se escribieron las filas, que era
+   el arreglo estructural que pidió la 71). **Permanente.**
+5. 🔧🔧🔧 **LA PUERTA VA COMO CÓDIGO, CON CONTROLES ANTES DEL ESCANEO — Y SE HEREDA, NO SE REESCRIBE**
+   (heredada y **ampliada**: `compose/pasada72_puerta.py` hereda la de la 71 y añade *vocabulario cerrado de
+   `region` por fichero*, *detección de cabecera-como-dato por plantilla* y *verificación de que los bloques
+   regionales caen DENTRO del ancla*). **Permanente.**
+6. 🔧🔧🔧 **EN UN PAQUETE DE R, LA LICENCIA ES EL PAR (`DESCRIPTION:License`, `LICENSE`).** **NUEVA (§546).**
+   Leer sólo el fichero da `NOASSERTION`; leer sólo el campo da una licencia sin titular. **Cobró tres veces en
+   una sola pasada, y una de ellas destapó una GPL con insignia `NONE` en el tercer repositorio más estrellado
+   del plano.**
+7. 🔧🔧 **NO CLASIFICAR POR INSIGNIA — LEER EL BLOB, EN LAS DOS DIRECCIONES** (heredada, **15.ª consecutiva que
+   caza algo**: 3 sin fichero, 4 desacuerdos). **Permanente.**
+8. 🔧🔧 **EL PAR (LONGITUD, HASH) IDENTIFICA UN ARTEFACTO, NO UNA LICENCIA** (heredada y **ampliada con la
+   cláusula de REFORMATEO**: una plantilla sin campo por proyecto sólo es hashable si nadie la markdowniza ni la
+   indenta, §546). **Y sigue en pie: no se predice sobre longitudes en ninguna dirección.**
+9. 🔧🔧 **TODO RECUENTO DE AUSENCIA CON SU LISTADO CRUDO Y SU CONTROL INTRA-FUENTE** (heredada, **16.ª
+   consecutiva**: los 14 repositorios LATAM van listados uno a uno, y los 15 de `tour_occ` también).
+   **Permanente.**
+10. 🔧🔧 **TODO CERO REGIONAL CON UN CONTROL INTRA-REGULADOR AL LADO** (heredada de `retail`, **cumplida y
+    cobrada al máximo**: el cero de firma de LATAM va con los **2.356 ficheros** de `apisidra.ibge.gov.br`, que
+    **invirtieron el marco de la región**). **Permanente, y es la obligación más rentable que tiene esta KB.**
+11. 🔧🔧 **TODO DEFECTO DE SONDA SE PUBLICA CON SU EFECTO MEDIDO, INCLUIDO EL QUE COSTÓ CERO** (heredada,
+    cumplida seis veces, §548).
+12. 🔧🔧 **DOS DENOMINADORES SIEMPRE** (heredada, cumplida: 15 repos `tour_occ` / 1.144 ficheros; 551 población
+    `sdmx` / 14 cabeza leída; 80 agentes LATAM / 0 firmados por agencia; 12 agentes / 6 con blob leído).
+13. 🔧 **`git ls-remote` ES LA ÚNICA PRUEBA DE EXISTENCIA, Y RESUÉLVASE TAMBIÉN LA RAMA CON `--symref`**
+    (heredada, cumplida). 🔴 **CORRECCIÓN A LA 71: su nota de que `develop` correlaciona con el GREMIO
+    (bibliotecas en C/Fortran) queda REFUTADA.** Aquí usan `develop`/`development` un **banco central**
+    (`bis-med-it/pysdmx`), una **consultora** (`epam/statgpt-backend`) y un **órgano de normalización**
+    (`sdmx-twg/vtl`); ninguno es C/Fortran. **Lo que correlaciona es la propiedad INSTITUCIONAL.**
+14. 🔧 **`timeout` EN TODO CLON Y TODA LLAMADA DE RED, Y NUNCA UN `sleep` EN PRIMER PLANO** (heredada,
+    **incumplida una vez**: el lote de blobs excedió 120 s, §548.5). ⚠️ **`search/repositories` y `search/code`
+    aguantaron ~20 consultas seguidas sin espaciado y 0 HTTP 403; `git ls-remote` aguantó 53 con `xargs -P 8`.**
+
+🎯 **NOMINACIÓN PARA LA PASADA 73 — CUANDO EL ORGANISMO OFICIAL PUBLICA SU PROPIO ADAPTADOR EN UN ESPACIO DONDE
+YA PUBLICABAN TERCEROS, ¿LOS DESPLAZA, LOS COMPLEMENTA, O NO CAUSÓ NADA PORQUE SÓLO PUBLICA DONDE EL ECOSISTEMA
+YA ERA GRUESO? 🥇 Nombro la LEY, no el ejemplo.**
+
+**Por qué ésta y no otra.** Esta pasada midió que **cuando firma la agencia, gana por 10×** (316★ y 109★ contra
+un techo de 32★). 🔴 **Lo que NO está medido es si esa firma CAUSA algo.** Las tres lecturas son incompatibles y
+las tres encajan con lo observado, y **de cuál sea depende la recomendación opuesta a un cliente**: si la firma
+desplaza, construir un adaptador propio en un país cuya agencia aún no firmó es tirar el dinero; si complementa,
+es exactamente dónde hay hueco; y si es selección, la firma no predice nada y el 10× es un artefacto de dónde
+eligen publicar las agencias.
+
+- **(H1) DESPLAZAMIENTO** — tras aparecer el adaptador oficial, los de terceros **se apagan** (último commit se
+  detiene, *issues* sin respuesta) ⇒ lo vendible es **integración sobre el oficial**, nunca un adaptador propio.
+- **(H2) COMPLEMENTO** — los de terceros **siguen vivos** cubriendo nichos que el oficial no cubre (otra
+  lengua, otro transporte, otro recorte) ⇒ lo vendible es **el nicho**, y conviene nombrarlo.
+- **(H3) SELECCIÓN, NO CAUSACIÓN** — la agencia publica **sólo donde ya había ecosistema grueso**, así que el
+  10× mide **dónde eligió publicar** y no el efecto de publicar ⇒ **la firma no predice nada** y la pregunta de
+  cliente se decide por otro eje.
+
+⚠️ **Ramas INDECIDIBLES pre-declaradas (y esta vez TODAS, no sólo las de escala — obligación 3):**
+- **(a)** si ninguna región tiene a la vez adaptador oficial **y** terceros anteriores con historia legible, la
+  pregunta **no es contestable** y se dice, en vez de concluir (H2) por defecto.
+- **(b)** **si el adaptador oficial es MÁS JOVEN que la ventana de medición, ningún desplazamiento ha podido
+  ocurrir todavía**: eso es *«demasiado pronto»*, **no** (H2). Decláresese la edad del oficial ANTES de mirar a
+  los terceros.
+- **(c)** las fechas se leen de **la historia de commits por canal `git`**, nunca de un README, un *release* ni
+  una insignia.
+- **(d)** celda nombrada por adelantado que puede quedar vacía: **«un adaptador de tercero que se declara
+  obsoleto EN SU PROPIO TEXTO a favor del oficial»** — si aparece aunque sea una vez, es la prueba directa de
+  (H1); si no aparece, no prueba (H2).
+- **(e)** **se mide por región y NO se promedia** (heredada, cobró el doble esta pasada).
+- **(f)** obligación 2 nueva: **decídase si el artefacto del plano se nombra o se escribe dentro del código
+  ANTES de contar nada.**
+- **(g)** si el adaptador oficial y los de terceros resultan tener **dueños solapados** (la misma persona
+  contribuye a ambos), el brazo está confundido por dueño común y **se declara en el sello**, como se hizo con
+  `wmo-im` en la 71.
+- **(h)** si el entorno sigue sin host primario (duodécima pasada), se contesta por **historia de commits**, que
+  para esta pregunta es prueba primaria y suficiente — **el único canal que esta flota tiene y que no depende de
+  la lista blanca.**
+- **(i)** declárese la **ventana** (desde qué fecha hasta qué fecha) antes de mirar, para que *«se apagó»* sea
+  una medida y no una impresión.
+
+⚠️⚠️ **Y la meta-lección, honrada por TRIGÉSIMA SEGUNDA pasada consecutiva: NOMINAR LA LEY, NO EL EJEMPLO.** La
+71 nombró *«quién publica la proyección que sí se consume»* y dejó el ejemplo libre; por eso esta pasada pudo
+**descartar el AIS marítimo POR MEDICIÓN** —plano ya censado— **y medir un plano virgen** (`SDMX`, `JSON-stat`,
+`692/2011`, `UNWTO`, `tourism statistics`: **0 apariciones en 71 pasadas**), **y contestar por un camino que la
+71 no imaginó: la proyección la publica el regulador, pero para su propio visor, y sin que nada se la prometa a
+nadie.** 🥇 **La libertad paga por sexta pasada seguida.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** la **estadística europea de turismo del Reg. (UE) 692/2011, sus cuatro
+  encodings más el quinto (`statistics/1.0`), el censo `tour_occ` por nombre contra por código, los cinco
+  extremos de agencia con sus recuentos de ficheros, la capa de agente sobre dato oficial con sus 13 filas, el
+  par de licencia de R, las tres EUPL-1.2 y el par MIT a 1.087 B (esta pasada, 72)**, la **jerarquía
+  TAC/BUFR/IWXXM y sus 34 repositorios, el atributo `translationCentre*` y los cinco destinos de `CAVOK` (71)**,
+  el **cero de IWXXM en LATAM con su control `redemet` (71)**, el tipo del campo `alt_baro` y sus consumidores
+  (70), el plano de licencias de ADS-B y las tres direcciones de `NOASSERTION` (70), el inventario de 102 vs 103
+  campos (70), la identidad de clave de estación GBFS (69), el datado por contenido de `systems.csv` (69), el
+  plano de licencias de GBFS y OTP (69), el re-claveo de OurAirports (68), el datado de `pyModeS` (68), el
+  datado de las copias de OPTD (67), la integridad de clave del POR (67), los 7 MCP de viaje (67), los 40
+  gemelos JSON/YAML de Amadeus (66), el contenedor `swagger 2.0`/`openapi 3.x` (65), el feed GBFS y sus nueve
+  versiones (64), el `.fms` y `ARINC 424` (63), el `BCBP` / Resolution 792 (62), SES.HOSPEDAJES (61), la
+  procedencia del dato meteorológico (60), la atribución de OpenStreetMap (59), el contenido de guía bajo
+  compartir-igual (58), el permiso del dato aeronáutico (57), la licencia del dato ferroviario británico (56),
+  el padrón de aeronaves civiles (55), la alegación ambiental (54), los derechos del pasajero ferroviario (53),
+  la franja aeroportuaria (52 y 22), el intervalo de superficie (51), el intercambio de distribución (50), la
+  habilitación del visitante (49), la clasificación hotelera (48), los derechos del pasajero aéreo (47), el
+  certificado de vacunación (46), el tiempo de conducción (45), la garantía de pago (44), la piscina (43), el
+  objeto perdido (42), el cupo de visitante (41), turismo médico (40), traslado del paciente vivo (39), cupo de
+  peregrinación (38), teleférico (37), sustracción de menores (36), traslado de restos (35), propina (34),
+  seguridad edilicia (33), menor no acompañado (32), devolución de impuesto (31), precio total (30), especie
+  protegida (29), animal vivo (28), pasivo de fidelización (27), ruido aeroportuario (26), compensación por
+  disrupción (25), tiempo compartido (24), dato anticipado de carga (23), tributo de pernoctación (21), ancla de
+  confianza y MRZ (20 y 57), crucero (18), custodia de fondos (15), y **la unidad regulada / número STR (13)**.
+  ⛔ **Y el AIS marítimo del SOLAS V/19 queda DESCARTADO por medición, no por agotamiento**: `pyais` 17,
+  `\bAIS\b` 26, decodificadores censados con licencia leída — **no es virgen, pero tampoco está medido como
+  plano; si alguna pasada lo reabre, que sea sabiendo las dos cosas.**
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `tour_occ`** (**15**, población completa
+  leída, **ruido 100 %**), **`sdmx`** (**551**, cabeza de 14 leída, **limpia 13/14**), **`json-stat` contra
+  `jsonstat`** (**1.981 / 80**: la misma norma, **24,8×** de diferencia por un guion), **`eurostat`**
+  (**1.550**, mide el emisor y no el plano), **`mcp estadistica oficial`** (**0**, y es un cero **de idioma**,
+  no de población). **El censo de ruido completo, #220–#225, va con su tabla en `repos/trending.md` de esta
+  misma pasada.**
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** **no se descargó ni una sola respuesta de ninguna API de agencia** —cuatro
+  hosts probados y rechazados por la red, §548.6—, así que **el formato por defecto del emisor y el texto legal
+  son SECUNDARIOS** y sólo el código del consumidor es primario; de los **12 agentes** de `agents/top.md`,
+  **6 traen blob leído y 6 no**; **`atanasster/electionsbg` se cita por ruta y no por contenido** (`G72-3`); **no
+  se clasificó la población completa de 551 repositorios `sdmx`**, sólo su cabeza de 14; y **no se midió la
+  EDAD relativa del adaptador oficial frente a los de terceros**, que es justo lo que se nomina para la 73.

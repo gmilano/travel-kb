@@ -5709,3 +5709,83 @@ pasada se declaró **incontestable por población**. Se listan porque son infrae
 🥇 **Patrón de rama por defecto, dato nuevo y accionable: `develop` aparece en 3 de 83 repositorios de esta
 pasada y los tres son bibliotecas meteorológicas en C/Fortran. Los 80 de viaje y JS/TS usan `main` o `master`.
 Un script de ingesta con `-b main` fijo falla exactamente en la capa científica.**
+
+## Añadido pasada 72 (2026-12-14) — los repositorios fundacionales del dato estadístico de turismo
+
+**Por qué están aquí.** Un encargo de *insight* de turismo no empieza en un agente: empieza en la biblioteca que
+sabe hablar con la API de la agencia. Estas son las que existen, con su licencia **leída por bytes** donde se
+pudo, y con la trampa que esta pasada descubrió señalada en cada fila.
+
+| Repositorio | ★ | Insignia GitHub | **Licencia REAL, leída** | Para qué sirve | Región |
+| --- | --- | --- | --- | --- | --- |
+| [`sdmx-twg/sdmx-rest`](https://github.com/sdmx-twg/sdmx-rest) | **143** | `NONE` | 🔴 **NO HAY FICHERO DE LICENCIA** (árbol leído) | la especificación de los servicios REST SDMX: **la norma misma** | Global |
+| [`dr-leo/pandaSDMX`](https://github.com/dr-leo/pandaSDMX) | **135** | Apache-2.0 | Apache-2.0 (insignia; 121/149 rutas `sdmx`) | interfaz Python a SDMX, el clásico | Global |
+| [`eblondel/rsdmx`](https://github.com/eblondel/rsdmx) | **111** | `NONE` | ⛔ **`GPL (>= 2)`**, leído de `DESCRIPTION` | lee dato y metadato SDMX en R | Global |
+| [`amattioc/SDMX`](https://github.com/amattioc/SDMX) | 99 | EUPL-1.2 | **EUPL-1.2** (`LICENSE`, 13.826 B / `469bc06528d4`) | conectores SDMX para Excel, R, SAS, Matlab, Python | EMEA |
+| [`ondata/opensdmx`](https://github.com/ondata/opensdmx) | 59 | MIT | **MIT** (`LICENSE`, 1.070 B / `bf55a2697938`) | 🥇 CLI y librería para **cualquier** API SDMX 2.1 (Eurostat, ISTAT, OCDE, BCE, Banco Mundial) y **trae una skill de agente** en `skills/sdmx-explorer/SKILL.md` | EMEA |
+| [`sdmx-twg/sdmx-json`](https://github.com/sdmx-twg/sdmx-json) | 56 | `NONE` | 🔴 sin fichero (mismo caso que `sdmx-rest`) | la especificación de los mensajes SDMX-JSON | Global |
+| [`ilostat/Rilostat`](https://github.com/ilostat/Rilostat) | 40 | `NOASSERTION` | 🥇 **`BSD_2_clause + file LICENSE`**, leído de `DESCRIPTION` | dato abierto de la OIT por SDMX o descarga masiva | Global |
+| [`unicef-drp/unicefData`](https://github.com/unicef-drp/unicefData) | 38 | MIT | **MIT** (`LICENSE`, 1.087 B / `a1bb55518a39`) | plataforma de dato abierto de UNICEF | Global |
+| [`eurostat/restatapi`](https://github.com/eurostat/restatapi) | 35 | `NONE` | 🥇 **`EUPL`**, leído de `DESCRIPTION` | 🥇 **el paquete R DE EUROSTAT**: el regulador publicando un cliente de sí mismo | EMEA |
+| [`bis-med-it/pysdmx`](https://github.com/bis-med-it/pysdmx) | 32 | `NOASSERTION` | **Apache-2.0**, por **aviso corto de 648 B** (`4924456fe245`), © Bank for International Settlements | librería Python de SDMX del BIS (rama `develop`) | Global |
+| [`khaeru/sdmx`](https://github.com/khaeru/sdmx) | — | — | — (130/171 rutas `sdmx`) | el sucesor mantenido de `pandaSDMX` | Global |
+| [`eurostat/eurostat-map`](https://github.com/eurostat/eurostat-map) | — | EUPL-1.2 | **EUPL-1.2** (`LICENSE`, 14.146 B / `b70e7f202a5c`) | 🥇 la librería de mapas de Eurostat; **el consumidor para el que existe la proyección JSON** | EMEA |
+| [`ropengov/eurostat`](https://github.com/ropengov/eurostat) | — | — | — (173 ficheros, 5 rutas `sdmx`, **0** `json-stat`) | el paquete R comunitario de Eurostat | EMEA |
+| [`badosa/JSON-stat`](https://github.com/badosa/JSON-stat) | — | — | **642 B / `1a847ffc1883`**, © 2016 **Xavier Badosa** (persona física) | 🥇 el *toolkit* de JSON-stat: **la especificación de la proyección, firmada por un particular** | Global |
+
+**14 repositorios, 14 vivos por `git ls-remote` antes de escribirse, 8 con blob o `DESCRIPTION` leído.**
+
+### 🥇🥇 El hallazgo de licencias de esta pasada: en R, el fichero llamado `LICENSE` NO es la licencia
+
+`ilostat/Rilostat` lleva insignia `NOASSERTION` y un fichero `LICENSE` de **62 bytes**. Leído entero:
+
+```
+YEAR: 2026
+COPYRIGHT HOLDER: International Labour Organization
+```
+
+**Eso no es un texto de licencia: es el BLOQUE DE PARÁMETROS que interpola la licencia nombrada en
+`DESCRIPTION`**, que dice `License: BSD_2_clause + file LICENSE`. 🥇 **Causa NUEVA de desacuerdo insignia↔blob,
+y es la primera de la flota en la que leer el blob entero TAMPOCO basta: la licencia es el PAR
+(`DESCRIPTION:License`, `LICENSE`), y ningún fichero por separado la contiene.** El clasificador de GitHub
+devuelve `NOASSERTION` porque está leyendo correctamente un fichero que no es una licencia.
+
+🔧 **Obligación nueva: en un paquete de R, la licencia es el par (`DESCRIPTION:License`, `LICENSE`). Leer uno
+solo de los dos produce o `NOASSERTION` (si lees el fichero) o una licencia sin titular (si lees el campo).**
+Y paga de inmediato: **tres de los cuatro repositorios más estrellados del plano esconden su licencia ahí**, y
+dos son institucionales — `eurostat/restatapi` = **EUPL**, `eblondel/rsdmx` = ⛔ **GPL (>= 2)**. 🔴 **El
+tercer repositorio más estrellado del plano es copyleft y su insignia dice `NONE`.** Quien lo importe mirando
+la insignia se lleva una GPL sin enterarse.
+
+### El zoológico de longitudes, ahora en una TERCERA familia de licencia
+
+| Licencia | Repositorio | Bytes / `sha256₁₂` |
+| --- | --- | --- |
+| EUPL-1.2 | `amattioc/SDMX` | **13.826** / `469bc06528d4` |
+| EUPL-1.2 | `eurostat/eurostat-map` | **14.146** / `b70e7f202a5c` |
+| EUPL-1.2 | `es-ine/mcp` (`LICENSE.md`) | **14.167** / `21c8059361fd` |
+| MIT | `epam/statgpt` | 1.068 / `50a8c953c3fd` |
+| MIT | `ondata/opensdmx` | 1.070 / `bf55a2697938` |
+| MIT | `ondata/istat_mcp_server` (`LICENSE.txt`) | 1.072 / `c13d24309b22` |
+| MIT | `unicef-drp/unicefData` | **1.087** / `a1bb55518a39` |
+| MIT | `SidneyBissoli/ibge-br-mcp` | **1.087** / `e850bd7b908d` |
+
+🥇 **Tres EUPL-1.2, tres longitudes, tres hashes.** `retail` (pasada 54) estableció que una licencia es
+*hashable* si su plantilla canónica no lleva campo por proyecto — y EUPL-1.2 no lo lleva, así que **debería**
+coincidir. **No coincide.** La causa se lee en los propios bytes: una copia está **indentada**, otra está
+**markdownizada** (`## EUROPEAN UNION PUBLIC LICENCE v. 1.2`, y el fichero se llama `LICENSE.md`).
+🔧 **Cláusula que le falta a la regla de `retail`: una plantilla sin campo por proyecto es hashable sólo si
+nadie la REFORMATEA. Markdownizar una licencia destruye la coincidencia por hash igual de bien que un titular
+dentro del texto.** Y **quinta vez en la flota** que una longitud medida habría sido promovida a constante si no
+se hubiera medido otra vez: **trátese toda longitud como una instancia.**
+
+🥇 **Par MIT de MISMA longitud y DISTINTO hash a 1.087 B** (`unicef-drp/unicefData` `a1bb55518a39` contra
+`SidneyBissoli/ibge-br-mcp` `e850bd7b908d`) — segunda confirmación independiente del par que `retail` encontró
+a 1.074 B. **La longitud de una MIT no identifica nada, en ninguna dirección.**
+
+⚠️ **La rama por defecto no correlaciona con el gremio, como la pasada 71 sospechaba.** Aquí usan `develop` /
+`development` [`bis-med-it/pysdmx`](https://github.com/bis-med-it/pysdmx) (un banco central),
+[`epam/statgpt-backend`](https://github.com/epam/statgpt-backend) (una consultora) y
+[`sdmx-twg/vtl`](https://github.com/sdmx-twg/vtl) (**un órgano de normalización**) — **ninguno es una
+biblioteca en C/Fortran.** La hipótesis *«`develop` es cosa del gremio meteorológico»* queda **refutada**; lo
+que correlaciona aquí es **la propiedad INSTITUCIONAL**. Resuélvase siempre con `git ls-remote --symref HEAD`.

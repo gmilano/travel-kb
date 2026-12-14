@@ -14,6 +14,52 @@ updated: 2026-12-14
 
 
 
+## 2026-12-14 — pasada 72: la agencia que publica el agente se lleva 10× las estrellas, y LATAM no tiene ninguna
+
+**Lo nuevo de la semana no es un agente de viaje: es QUIÉN firma el agente de dato oficial.** La pasada 71
+nominó la ley —*cuando el regulador exige un formato y el ecosistema consume otro, ¿quién publica la proyección
+que sí se consume?*— y esta pasada la mide en la **estadística europea de turismo del Reglamento (UE) 692/2011**,
+un plano virgen (`SDMX` **0**, `JSON-stat` **0**, `692/2011` **0**, `tourism statistics` **0** en 71 pasadas).
+
+🥇🥇 **El hallazgo que vale la diapositiva: en la capa de AGENTE sobre estadística oficial, los dos primeros
+puestos del mundo los firman las PROPIAS AGENCIAS, y les sacan un orden de magnitud a todos los terceros.**
+
+| Agente | ★ | Licencia (blob leído) | Quién lo firma | Región |
+| --- | --- | --- | --- | --- |
+| [`es-ine/mcp`](https://github.com/es-ine/mcp) | **316** | **EUPL-1.2** (`LICENSE.md`, 14.167 B / `21c8059361fd`) | 🥇 **el INE español, la agencia misma** | EMEA |
+| [`uscensusbureau/us-census-bureau-data-api-mcp`](https://github.com/uscensusbureau/us-census-bureau-data-api-mcp) | **109** | **CC0-1.0** (`LICENSE`, 7.047 B / `6d489af62926`) | 🥇 **el U.S. Census Bureau, la agencia misma** | North America |
+| [`hanlulong/openecon-data`](https://github.com/hanlulong/openecon-data) | 102 | **AGPL-3.0** (insignia) | tercero privado — ⛔ copyleft de red, no importar | Global |
+| [`bruno-portfolio/agrobr-mcp`](https://github.com/bruno-portfolio/agrobr-mcp) | 32 | MIT (insignia) | tercero privado | LATAM |
+| [`ondata/istat_mcp_server`](https://github.com/ondata/istat_mcp_server) | 24 | **MIT** (`LICENSE.txt`, 1.072 B / `c13d24309b22`) | tercero (asociación `ondata`) | EMEA |
+| [`MeluS/como-va-espana-mcp`](https://github.com/MeluS/como-va-espana-mcp) | 20 | **CC-BY-4.0** (insignia) | tercero privado | EMEA |
+| [`SidneyBissoli/ibge-br-mcp`](https://github.com/SidneyBissoli/ibge-br-mcp) | 16 | **MIT** (`LICENSE`, 1.087 B / `e850bd7b908d`) | tercero privado | LATAM |
+| [`ano-kuhanathan/eurostat-mcp`](https://github.com/ano-kuhanathan/eurostat-mcp) | 11 | MIT (insignia) | tercero privado | EMEA |
+| [`cyanheads/eurostat-mcp-server`](https://github.com/cyanheads/eurostat-mcp-server) | 11 | Apache-2.0 (insignia) | tercero privado | EMEA |
+| [`abenassi/argentina-data-mcp`](https://github.com/abenassi/argentina-data-mcp) | 9 | `NOASSERTION` (insignia) | tercero privado | LATAM |
+| [`Aryan-Jhaveri/mcp-statcan`](https://github.com/Aryan-Jhaveri/mcp-statcan) | 8 | MIT (insignia) | tercero privado | North America |
+| [`cyanheads/oecd-mcp-server`](https://github.com/cyanheads/oecd-mcp-server) | 5 | Apache-2.0 (insignia) | tercero privado | Global |
+| [`J-King-Dottie/australian-public-data-mcp`](https://github.com/J-King-Dottie/australian-public-data-mcp) | 5 | 🔴 **SIN FICHERO DE LICENCIA** (árbol leído) | tercero privado | APAC |
+
+**13 filas, 13 repositorios reales, 13 `git ls-remote` vivos antes de escribir la tabla.**
+
+🥇 **El reparto por región, que es lo que esta pasada añade y no se promedia (rama (b) del sobre):** EMEA y
+North America tienen **agente firmado por la agencia**; **APAC sólo tiene terceros, y el único que hay no trae
+licencia**; **LATAM tiene 80 repositorios de agente de dato oficial —`mcp ibge` 55, `mcp inegi` 14,
+`mcp indec argentina` 11— y CERO firmados por una agencia**, con techo de **32★** frente a los **316★** de
+EMEA.
+
+🔴 **Y el control intra-regulador, dentro de la propia región, mata la explicación fácil:** la API de la
+agencia brasileña, `apisidra.ibge.gov.br`, aparece en **2.356 ficheros de código** en GitHub — **más que
+Statistics Canada (1.284) y más que el e-Stat japonés (1.116)**. **LATAM es la SEGUNDA región del mundo por
+consumo del dato de su propia agencia y la ÚLTIMA por publicación oficial del adaptador.** No es capacidad, no
+es idioma y no es cultura de dato abierto: **es que la agencia no firma.**
+
+⚠️ **Para una propuesta de cliente eso se traduce en una frase: en EMEA y Norteamérica el adaptador de dato
+oficial tiene dueño institucional y licencia pública; en LATAM y APAC el adaptador es de un particular, y en
+APAC ni siquiera tiene licencia.** Donde no firma la agencia, la continuidad del adaptador es un riesgo del
+proyecto, no del proveedor del dato — que es exactamente la hipótesis **(H3)** que el sobre predijo como
+*«vendible: internalizar el traductor»*.
+
 ## 2026-12-14 — pasada 71: el agente de meteorología aeronáutica consume el formato que la norma NO define
 
 **Lo nuevo de la semana no es un agente: es que los agentes de este plano eligieron formato, y eligieron el

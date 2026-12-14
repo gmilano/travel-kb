@@ -9389,3 +9389,58 @@ capa agéntica pide JSON.
 | «Usamos GIFTs, que es el traductor de la agencia» | **GPL-3.0 texto completo**, y la insignia de GitHub dice `NOASSERTION` | `moryakovdv/iwxxmConverter` (Apache-2.0) dentro del producto; GIFTs sólo en batch aislado si se exige paridad |
 | «El analizador más estrellado tiene licencia desconocida, lo descartamos» | 🔴 **Error caro: `python-metar` (310★) es `NOASSERTION` por insignia y su blob es una BSD de UNA cláusula — más permisiva que BSD-2** | **Leer el blob entero en las dos direcciones.** La insignia falla tanto hacia restrictivo como hacia permisivo |
 | «Dependemos del endpoint público y ya» | El contrato de facto lo publica **una agencia nacional** que no se lo prometió a nadie; y desde este entorno **ni siquiera resuelve** | Levantar `avwx-api` propio (MIT) y tratar la fuente pública como **origen reemplazable**, no como contrato |
+
+## Patrón 83 — «Contrato de proyección»: servir dato oficial a un agente cuando el formato que exige la norma no es el que nadie consume
+
+**Cuándo se usa.** El cliente quiere que un agente contesta preguntas sobre dato oficial —pernoctaciones,
+ocupación, llegadas— citando la fuente. El dato existe, es gratis y es obligatorio por ley. **Y aun así el
+proyecto se rompe**, por la razón que esta pasada midió: el organismo exige un formato para que le transmitan,
+sirve por defecto ese mismo formato tipado, y **todo el ecosistema le pide explícitamente otra cosa**. El
+contrato real no es el de la norma, y no tiene nada que lo garantice.
+
+**Las piezas, todas verificadas vivas en la pasada 72 (2026-12-14):**
+
+| Capa | Repositorio concreto | Licencia leída | Por qué ésta |
+| --- | --- | --- | --- |
+| **Adaptador SDMX genérico** | [`ondata/opensdmx`](https://github.com/ondata/opensdmx) | **MIT**, 1.070 B | habla con cualquier API SDMX 2.1 y **ya trae una skill de agente**: no se empieza de cero |
+| **Cliente del regulador** | [`eurostat/restatapi`](https://github.com/eurostat/restatapi) | **EUPL** (vía `DESCRIPTION`) | es del propio Eurostat: si cambia el extremo, cambia aquí primero |
+| **Presentación geográfica** | [`eurostat/eurostat-map`](https://github.com/eurostat/eurostat-map) | **EUPL-1.2**, 14.146 B | 🥇 **es el consumidor para el que existe la proyección JSON**: usarlo alinea tu contrato con el del regulador |
+| **Agente de catálogo** | [`cyanheads/eurostat-mcp-server`](https://github.com/cyanheads/eurostat-mcp-server) | Apache-2.0 (insignia) | permisiva, y expone el catálogo donde vive `tour_occ_*` |
+| **Agente nacional, con firma** | [`es-ine/mcp`](https://github.com/es-ine/mcp) | **EUPL-1.2**, 14.167 B | cuando el cliente es español, el adaptador oficial existe y lo firma la agencia |
+| **Lenguaje natural sobre catálogo** | [`epam/statgpt`](https://github.com/epam/statgpt) | **MIT**, 1.068 B | la pieza de producto, si no se quiere construir el enrutado de preguntas |
+
+### Cómo se cablean, en orden
+
+1. **Fíjese el formato EN EL CÓDIGO, no por omisión.** El extremo de Eurostat responde **SDMX-ML por defecto**;
+   `?format=TSV`, `?format=SDMX-CSV` y `?format=JSON` son **renuncias explícitas** a ese defecto. Escríbase la
+   renuncia en una constante con un comentario que diga *por qué*, porque el día que alguien la borre el
+   programa empezará a recibir XML tipado y a romperse por un sitio que nadie mirará.
+2. **Pídase `SDMX-CSV`, no `TSV`, salvo que haya un motivo.** `TSV` es el formato plano heredado;
+   **`SDMX-CSV` SÍ es un formato de la norma** y conserva la identificación de dimensiones. `ondata/opensdmx`
+   pide `format=SDMX-CSV` y `eurostat/restatapi` pide las dos: la diferencia es la que luego cuesta reconstruir.
+3. **Cáchese la respuesta y FÉCHESE POR CONTENIDO**, no por la fecha de descarga. El modo de consumo más común
+   entre los consumidores pequeños de este plano es **cometer el TSV al repositorio**
+   ([`MalcolmJSimpson/EuroTourismOccupancy`](https://github.com/MalcolmJSimpson/EuroTourismOccupancy) tiene
+   `tour_occ_anor.tsv` dentro). Si se va a hacer eso —y a veces es correcto—, hágase con un hash del contenido
+   y la fecha del commit, que es la única procedencia que sobrevive.
+4. **Dos fuentes por indicador, siempre que la región lo permita.** El dato de ocupación turística española
+   está en Eurostat **y** en el INE, y
+   [`LorelizDev/analysis_tourist_occupancy_spain`](https://github.com/LorelizDev/analysis_tourist_occupancy_spain)
+   usa el INE. El supranacional llega más tarde y más armonizado; el nacional, antes y más detallado.
+   **Decídase cuál manda y escríbase en el contrato del cliente, porque no cuadran.**
+5. **Léase la licencia por el PAR en todo paquete de R.** `eblondel/rsdmx` luce insignia `NONE` y es
+   **GPL (>= 2)**. Si el entregable del cliente es propietario, esa dependencia lo contamina y la insignia no lo
+   avisa.
+6. **Nómbrese la herramienta por el DOMINIO, no por el catálogo.** Ninguno de los 12 agentes censados expone
+   `tour_occ_*` como herramienta: todos exponen *«el catálogo»*. Un agente que ofrezca
+   `pernoctaciones(region, trimestre)` y devuelva la cifra **con su código de tabla y su fecha de extracción**
+   es la diferencia entre una demo y algo que un director de turismo firma.
+
+### El riesgo que hay que escribir en la propuesta
+
+| Lo que el cliente supone | Lo que esta pasada midió |
+| --- | --- |
+| «El formato está en la ley, así que es estable» | El Reglamento (UE) 692/2011 **no nombra formato**: delega en *«una norma de intercambio especificada por la Comisión (Eurostat)»*. El que manda es el regulador, y puede cambiarla sin tocar la ley |
+| «Si lo sirve el organismo oficial, hay compromiso» | 🔴 **El organismo australiano MOVIÓ su host** de `api.data.abs.gov.au` a `data.api.abs.gov.au`. **223 ficheros de código apuntan al viejo.** Ser oficial no es ser estable |
+| «La proyección JSON es un servicio público» | Existe para **el visor del propio regulador** (`api/dissemination/statistics/1.0/`, que es lo que consume `eurostat-map`). El ecosistema viaja en la fontanería interna del regulador, **sin que nada se lo haya prometido** |
+| «En LATAM hay menos ecosistema» | 🥇 **Falso y medido al revés:** `apisidra.ibge.gov.br` aparece en **2.356 ficheros**, más que Statistics Canada (1.284) y que el e-Stat japonés (1.116). Lo que falta en LATAM **no es ecosistema: es firma de agencia** |

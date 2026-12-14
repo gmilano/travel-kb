@@ -3126,6 +3126,40 @@ cliente y tratar el endpoint federal como **origen reemplazable**. Es un encargo
 sola frase —*«hoy su producto depende de una API que nadie le prometió»*— y **es la misma venta en las cuatro
 regiones**, porque el endpoint es el mismo para todas.
 
+### Añadido pasada 72 (2026-12-14) — North America: la agencia firma su propio agente, y el dato viaja en JSON a medida
+
+**Lo medido en esta región, por los dos censos de la pasada 72.** El publicador de la proyección consumida es
+**la agencia nacional**, y en esta región la agencia ha dado un paso que ninguna otra región salvo EMEA ha dado:
+**publicar ella misma el agente.**
+
+| Qué | Medida | Instrumento |
+| --- | --- | --- |
+| Extremo de Statistics Canada (`statcan.gc.ca/t1/wds`) | **1.284 ficheros de código** | `search/code` |
+| Agente firmado por la agencia | [`uscensusbureau/us-census-bureau-data-api-mcp`](https://github.com/uscensusbureau/us-census-bureau-data-api-mcp), **109★, CC0-1.0** (blob leído, 7.047 B / `6d489af62926`) | `git cat-file` |
+| Agente de tercero para Canadá | [`Aryan-Jhaveri/mcp-statcan`](https://github.com/Aryan-Jhaveri/mcp-statcan), 8★, MIT | `search/repositories` |
+
+🥇 **El Census Bureau publica en CC0-1.0, es decir, renuncia de dominio público.** Es el único régimen de los
+cuatro de esta pasada que **no impone ninguna condición al integrador**: ni atribución, ni reciprocidad, ni
+cláusula de compatibilidad. Para un entregable propietario de cliente, **North America es la región cuyo
+adaptador oficial es más barato de absorber**, y eso es una consecuencia del derecho de obra pública
+estadounidense, no una política de producto.
+
+🔴 **Pero el formato servido NO es un estándar.** La API de Statistics Canada (WDS) devuelve **JSON propio**, no
+SDMX. A diferencia de Australia, aquí no hay un formato de norma al que agarrarse: cada agencia define su
+esquema. **El adaptador no se puede reutilizar entre agencias de la región**, y ése es el coste oculto de una
+integración multi-país en Norteamérica.
+
+**Contexto de mercado y regulación, de búsqueda (secundaria, el host primario no resuelve).** Deloitte sitúa el
+uso de IA generativa en la compra de viaje al alza, con cerca de **una cuarta parte de los viajeros** usándola ya
+para planificar; una encuesta de marzo de 2026 da **64 % de uso de plataformas de IA autónomas** entre los
+usuarios de IA, liderado por *millennials* (74 %) y Gen Z (72 %). En la Phocuswright Conference 2026 se proyectó
+que **los agentes podrían reservar entre el 15 % y el 50 % de los billetes aéreos en dos años**, y se midió que
+las empresas de viaje van **por detrás de sus propios viajeros** en preparación para IA. En regulación, el punto
+de referencia es la **recomendación legislativa de la Casa Blanca de marzo de 2026 para un marco federal de IA**,
+que empujaría hacia un estándar único en lugar del mosaico estatal. ⚠️ **Se descartó por no verificable** una
+afirmación de prensa secundaria sobre una guía de la FTC de enero y una cifra de WTTC de 43.000 M USD: **no se
+publica lo que no se pudo confirmar.**
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -6239,6 +6273,50 @@ IWXXM es un caso real y frecuente. El paquete vendible es *traductor Apache-2.0 
 Schematron en la puerta + registro de rechazos*, con el GPL-3.0 de GIFTs **fuera** y usado sólo como referencia
 de paridad. **Es el `Patrón 82` tal cual.**
 
+### Añadido pasada 72 (2026-12-14) — EMEA: el regulador publica la proyección, el cliente de la proyección y el visor — y no debe ninguna de las tres
+
+**Ésta es la región donde la pregunta de la nominación se contesta, porque es donde la ley existe.**
+
+| Mitad del deber | Quién | Formato | Base jurídica | Medida |
+| --- | --- | --- | --- | --- |
+| **Transmisión** (INE → Eurostat) | los institutos nacionales | la que **especifique Eurostat**; SDMX nombrado para el **metadato de referencia** | **Reglamento (UE) 692/2011** + Reglamento de Ejecución **1051/2011**; canal **eDAMIS** | texto leído de fuente secundaria |
+| **Diseminación** (Eurostat → público) | **Eurostat** | SDMX-ML **por defecto**; TSV · SDMX-CSV · JSON-stat **a petición** | 🔴 **ninguna** | `search/code`: **9.760 ficheros** citan `ec.europa.eu/eurostat/api/dissemination` |
+
+🥇🥇 **El reparto, medido: (H1) gana. La proyección consumida la publica el regulador mismo.** Pero el mecanismo
+no es el que la hipótesis suponía: **el extremo del regulador sirve el formato TIPADO por defecto, y todos los
+consumidores renuncian a él explícitamente.** `?format=TSV` no es lo que el emisor ofrece: es lo que el
+ecosistema pide para no recibir lo que el emisor ofrece.
+
+🥇 **Y la prueba más fuerte es que el propio regulador renuncia.** `eurostat/restatapi` —el paquete R **de
+Eurostat**— construye `api/dissemination/sdmx/2.1/...` y le pone `format=TSV` y `format=SDMX-CSV`. **El cliente
+oficial del emisor no consume el formato por defecto de su propio emisor.**
+
+🥇🥇 **Un quinto extremo que la norma no menciona:** [`eurostat/eurostat-map`](https://github.com/eurostat/eurostat-map),
+la librería de mapas de Eurostat, no llama a `/sdmx/` sino a **`api/dissemination/statistics/1.0/data/`** con
+`format=JSON`. Esa «Statistics API» está documentada como **orientada a las herramientas de visualización de
+Eurostat**. ⇒ **La proyección JSON-stat existe para el visor del propio regulador, y el ecosistema viaja en la
+fontanería interna del regulador sin que nadie se la haya prometido.** La celda que el sobre nombró por
+adelantado —*«la proyección tiene compromiso público de estabilidad»*— **queda VACÍA, y vacía es el hallazgo.**
+
+🔴 **La región se parte por dentro y no se promedia (rama (b)).**
+[`LorelizDev/analysis_tourist_occupancy_spain`](https://github.com/LorelizDev/analysis_tourist_occupancy_spain)
+analiza ocupación turística española **contra `ine.es`, no contra Eurostat**: el obligado a transmitir publica su
+propia proyección y el ecosistema local consume ÉSA, saltándose al receptor del dato. **Dentro de EMEA conviven
+(H1) —Eurostat— y (H2) —el INE—, así que la escala de tres valores del sobre es demasiado gruesa para una sola
+región.** Y el INE va más allá: **firma el agente** ([`es-ine/mcp`](https://github.com/es-ine/mcp), **316★**,
+EUPL-1.2, blob leído), que es **el repositorio más estrellado de toda la capa de agente de dato oficial del
+mundo**.
+
+**Contexto de mercado y regulación.** La **Ley de IA de la UE** entra en plena aplicación y la Comisión publicó
+**guías de transparencia para sistemas de IA en julio de 2026**; es la única región de las cuatro con una ley
+horizontal de IA en vigor. Las *startups* europeas de IA en viaje levantaron **158 M USD en los tres primeros
+trimestres de 2026**, más del 20 % de la financiación europea divulgada del año. En adopción, el estudio de
+Marriott Bonvoy sobre **más de 22.000 adultos en 11 mercados** da **más de la mitad** de los viajeros EMEA ya
+usando IA para planificar y **50 %** abiertos a reservar alojamiento con ella; entre hoteleros, las barreras son
+**privacidad y seguridad del dato (46 %)**, **coste (42 %)** e **integración con sistemas heredados (40 %)**.
+🥇 **Esa tercera barrera es literalmente este plano:** el dato oficial está publicado y gratis, y lo que falta es
+la capa que lo conecta.
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -9112,6 +9190,47 @@ saber qué Estados vecinos emiten IWXXM válido y cuáles no, y hoy esa respuest
 con 0★ y en PDF. **Un servicio que valide con Schematron lo que llega de cada Estado y publique un cuadro de
 mando de conformidad es construible con dos piezas Apache-2.0 y es exactamente lo que la documentación de la
 región pide y el software de la región no da.**
+
+### Añadido pasada 72 (2026-12-14) — APAC: la única agencia del mundo que sirve SÓLO formatos de la norma, y el agente peor licenciado
+
+**El caso que decide la rama (b) del sobre, y lo decide al revés de lo esperado.**
+
+| Qué | Medida |
+| --- | --- |
+| Formatos que sirve la **ABS Data API** australiana | 🥇 **SDMX-ML (por defecto), SDMX-JSON, SDMX-CSV — los TRES son SDMX** |
+| Cumplimiento declarado | *fully compliant with SDMX 2.1* |
+| Ficheros de código que citan `api.data.abs.gov.au` | **223** |
+| Ficheros que citan `api.e-stat.go.jp` (Japón) | **1.116** |
+| Agente de dato público de la región | [`J-King-Dottie/australian-public-data-mcp`](https://github.com/J-King-Dottie/australian-public-data-mcp), 5★, 🔴 **sin fichero de licencia** (árbol leído) |
+
+🥇🥇 **Australia es la única de las cuatro regiones cuyo organismo sirve al público EXCLUSIVAMENTE formatos de
+la norma: no hay escotilla de salida a un TSV plano ni a un JSON a medida.** Y es, de las cinco agencias medidas,
+**la de MENOR consumo: 223 ficheros, contra 9.760 de Eurostat, 2.356 del IBGE, 1.284 de StatCan y 1.116 del
+e-Stat.** 🥇 **El mismo mecanismo que la pasada 71 midió en IWXXM, reaparecido en otro vertical y con otro
+emisor: servir sólo el formato tipado no eleva la adopción, la deprime.** Quien quiera el dato australiano tiene
+que aprender SDMX; quien quiera el japonés sólo tiene que leer un JSON, y el japonés tiene **5 veces** más
+consumo.
+
+🔴 **Y el compromiso de estabilidad, que el sobre nombró como celda posiblemente vacía, se llena con un
+NEGATIVO medido:** la guía de la propia ABS indica que **la ruta de llamada cambió** a
+`https://data.api.abs.gov.au/rest/data/...`, mientras **223 ficheros de código siguen apuntando al host
+anterior**. **Ser el organismo oficial no es ser estable:** la agencia más normalizada del mundo movió su host y
+dejó atrás a su ecosistema. **Ésta es la respuesta empírica a la pregunta de la nominación sobre qué pasa cuando
+el publicador cambia — y el publicador era el propio obligado.**
+
+⚠️ **La paradoja de la región, en una línea para una propuesta: APAC tiene la API más normalizada, la guía de
+implantación más detallada y el agente MENOS usable de las cuatro regiones** —el único censado sin licencia—.
+**La normalización del dato no se ha propagado a la capa de agente.**
+
+**Contexto de mercado y regulación.** APAC lidera la adopción por el lado del viajero y por el lado de la
+empresa: **64 %** de los viajeros usan IA al planificar o durante el viaje (Booking.com), **79 % de las empresas
+de viaje de APAC ya usan IA y 97 % planean usarla** (Expedia Group, informe *Future of APAC Travel 2026*), y
+Agoda sitúa en **cerca del 63 %** los viajeros asiáticos que esperan usar IA en su próximo viaje. Los actores que
+empujan son las OTA chinas: **Fliggy** publicó una *skill* de reserva para desarrolladores y **Trip.com** reporta
+el volumen de pedidos asistidos por su TripGenie **~400 % interanual**. 🔴 **Regulación: hueco declarado.** La
+búsqueda no devolvió regulación de IA específica para viaje en la región; el único acto de aplicación relevante
+es **la multa de ~763 M USD a Trip.com Group por el regulador de mercado chino (julio de 2026)**, que es **derecho
+de competencia, no de IA**. **Se escribe el hueco en vez de dejar el silencio, que se lee igual que cobertura.**
 
 ### LATAM
 
@@ -12238,6 +12357,58 @@ propio *crawler*. **Un adaptador MIT único, con el mismo modelo de datos que `a
 agencia (REDEMET, INMET, SMN), es un entregable pequeño, reutilizable en toda la región y sin un solo
 competidor abierto hoy.** 🔴 **Lo que NO se puede prometer aquí es cumplimiento del Anexo 3: no hay oferta
 regional del formato obligatorio, así que ese trabajo se importa de EMEA o se construye.**
+
+### Añadido pasada 72 (2026-12-14) — LATAM: SEGUNDA del mundo en consumo del dato de su agencia, y CERO agentes firmados por una agencia
+
+**Éste es el resultado regional más fuerte de la pasada, y es el inverso del que esta flota suele publicar.**
+
+| Qué | Medida | Comparación |
+| --- | --- | --- |
+| Ficheros de código que citan `apisidra.ibge.gov.br` | 🥇 **2.356** | **por delante de Statistics Canada (1.284) y del e-Stat japonés (1.116)** |
+| Repositorios de agente sobre dato oficial de la región | **80** (`mcp ibge` 55 · `mcp inegi` 14 · `mcp indec argentina` 11) | contra **1** agencia firmante en EMEA y **1** en North America |
+| Agentes firmados por una **agencia** de la región | 🔴 **CERO** | EMEA: `es-ine/mcp` **316★** · NA: `uscensusbureau` **109★** |
+| Techo de estrellas de la región | **32★** ([`bruno-portfolio/agrobr-mcp`](https://github.com/bruno-portfolio/agrobr-mcp), MIT) | **10× por debajo** del techo de EMEA |
+
+**El listado crudo, porque todo recuento de ausencia va con su listado (obligación 9).** Los dueños de los
+agentes de dato oficial de LATAM son, sin excepción, **particulares y proyectos personales**:
+[`SidneyBissoli/ibge-br-mcp`](https://github.com/SidneyBissoli/ibge-br-mcp) (16★, MIT, blob leído),
+[`alanpcf/brasil-data-mcp`](https://github.com/alanpcf/brasil-data-mcp) (11★, MIT),
+[`cristianoaredes/mcp-dadosbr`](https://github.com/cristianoaredes/mcp-dadosbr) (10★, ⛔ AGPL-3.0),
+[`abenassi/argentina-data-mcp`](https://github.com/abenassi/argentina-data-mcp) (9★, `NOASSERTION`),
+[`pedroorden/censoargentino`](https://github.com/pedroorden/censoargentino) (6★, MIT),
+[`MagcDEV/indec-mcp`](https://github.com/MagcDEV/indec-mcp) (3★, `NOASSERTION`, *«MCP no oficial»* en su propia
+descripción), [`DiegoTepichin/mcp-mexico`](https://github.com/DiegoTepichin/mcp-mexico) (2★, MIT),
+[`itzamna-mx/mcp-inegi`](https://github.com/itzamna-mx/mcp-inegi) (1★, MIT),
+[`stinkyyyyy/inegi-mcp`](https://github.com/stinkyyyyy/inegi-mcp) (1★, MIT),
+[`gchavez83/inegi-mcp-server`](https://github.com/gchavez83/inegi-mcp-server) (1★, MIT),
+[`SantinoSpingola/indec-mcp`](https://github.com/SantinoSpingola/indec-mcp) (1★, MIT),
+[`LesterAJohn/ibge-sidra-mcp`](https://github.com/LesterAJohn/ibge-sidra-mcp) (0★, MIT),
+[`GZCIM/ibge-mcp-server`](https://github.com/GZCIM/ibge-mcp-server) (0★, sin licencia),
+[`cristianamad0/colombia-mcp`](https://github.com/cristianamad0/colombia-mcp) (0★, MIT).
+**14 repositorios escritos, 14 verificados vivos con `git ls-remote` antes de escribirse.**
+
+🥇🥇🥇 **El control intra-regulador, DENTRO de la región, mata las tres explicaciones de siempre.** La misma
+agencia brasileña cuyo adaptador no existe oficialmente tiene **2.356 ficheros de código** consumiendo su API.
+**No es falta de capacidad** —la región construye más adaptadores que nadie—, **no es el idioma** —son 80
+repositorios en portugués y español—, **y no es la cultura de dato abierto** —el IBGE publica y la región
+consume más que Canadá y que Japón—. **Lo único que varía es QUIÉN FIRMA.** Es el mismo tipo de control que
+`retail` usó con ANVISA y la pasada 71 con `redemet`, y es el tercero consecutivo que apunta en la misma
+dirección.
+
+⚠️ **Y una patología de descubrimiento que sólo se ve censando en español: el token `mcp estadistica oficial`
+devuelve CERO repositorios, mientras `mcp ibge` devuelve 55.** La población existe; **el idioma del buscador la
+esconde**. Un comprador hispanohablante que busque en su propio idioma concluye que no hay nada.
+
+**Contexto de mercado y regulación.** El mercado de IA en turismo de LATAM se estima en **~93,7 M USD (2024)**
+con proyección a **~372,6 M USD (2029)**, CAGR **25,9 %**; una investigación patrocinada por Booking.com sitúa a
+la región **primera del mundo en familiaridad con IA, 89 %**. Del lado público ya hay despliegues: **Perú lanzó
+un asistente de IA en su plataforma oficial de turismo el 7 de abril de 2026** (MINCETUR y PROMPERÚ) y la app
+estatal de viaje de **Chile** incorpora asistente; **Rappi** empuja una estrategia de viaje regional sobre
+fidelización y personalización. Phocuswright advierte que el récord de reservas de 2025 vino **cerca de la mitad
+por tipo de cambio y no por más viajeros**. 🔴 **Regulación: hueco declarado y repetido.** La búsqueda **no
+devolvió regulación de IA específica para viaje en LATAM**; el proyecto brasileño **PL 2338** sigue sin aprobarse
+y esta KB ya lo registra sin reabrir el plano. **Se escribe el hueco: la región adopta antes de que exista la
+regla, que es exactamente el riesgo que un cliente de la región necesita oír.**
 
 ## Posicionamiento Globant
 
@@ -15738,3 +15909,56 @@ los pares (longitud, `sha256₁₂`) de 16 licencias; el parte TAC de **63 B / `
 | **3 de 12 agentes sin blob de licencia leído** (`mangobanaani/metarmcp`, `browoz/weatherradar-mcp`, y la insignia de `mivek/MetarParser` y siguientes de la capa TAC) | la obligación 7 prohíbe clasificar por insignia, así que esas filas son huecos, no datos | un clon más por repositorio |
 | **27 de 34 repositorios IWXXM sin blob leído** | el plano donde ya se encontraron tres patologías de licencia nuevas | lote de clones sin blobs |
 | **No se midió el estado de implantación real por Estado** (qué Estado emite IWXXM válido hoy) | es la pregunta que paga el cuadro de mando de conformidad de APAC | el registro APAC está en PDF y en un repo con 0★ |
+
+## Market size — addendum de la pasada 72 (estadística oficial de turismo como insumo de producto)
+
+**La cifra que ordena el plano de la pasada 72, y la cautela que le corresponde.** Este plano no tiene un
+«mercado» propio: el dato es gratuito y obligatorio por ley. Lo que tiene es un **coste de integración evitado** y
+un **tamaño de población consumidora**, y eso sí se mide.
+
+| Magnitud | Valor | Canal | Cautela |
+| --- | --- | --- | --- |
+| Ficheros de código que citan el extremo de diseminación de Eurostat | **9.760** | `search/code` | recuento de FICHEROS, no de repositorios ni de organizaciones |
+| Ficheros que citan el conjunto regulado de turismo (`tour_occ`) | **1.144** | `search/code` | incluye cuadernos, YAML de consulta y datos cometidos |
+| Idem, pernoctaciones (`tour_occ_nin`) · establecimientos (`tour_occ_arm`) | **526** · **81** | `search/code` | dos denominadores, no uno |
+| Repositorios nombrados con el conjunto regulado | **15, de los cuales 15 son ruido** | `search/repositories` | 🔴 **el censo por nombre dice lo contrario que el de código** |
+| Mercado de IA en turismo, LATAM | ~**93,7 M USD** (2024) → ~**372,6 M USD** (2029), CAGR **25,9 %** | búsqueda | fuente de analista comercial; **no verificada contra fuente primaria** |
+| Financiación de *startups* de IA en viaje, Europa | **158 M USD** en 3T 2026 (>20 % del total europeo divulgado) | búsqueda | idem |
+
+⚠️ **Lo que NO se midió y se dice:** no se descargó **ni una sola respuesta** de ninguna API de agencia. Los
+formatos, los defectos y los parámetros se leyeron **del código de los consumidores** y de documentación
+secundaria. **Undécima pasada consecutiva sin host primario** (§G72-1).
+
+## Regional-insert pointer — pasada 72
+
+Los cuatro bloques regionales de esta pasada viven **dentro** del ancla única `## Opportunities by region`, uno
+por región, al final de cada bloque:
+
+| Región | Qué añade la pasada 72 |
+| --- | --- |
+| **North America** | la agencia firma su agente en **CC0-1.0** (el régimen más barato de absorber de los cuatro), pero el formato servido es JSON propio y el adaptador **no se reutiliza entre agencias** |
+| **EMEA** | la región donde la ley existe: (H1) gana, pero el regulador **sirve el formato tipado por defecto** y todos renuncian; **quinto extremo** (`statistics/1.0`) para el visor del propio regulador; la región **se parte por dentro** (Eurostat vs. INE) |
+| **APAC** | única agencia que sirve **sólo** formatos de la norma, y **la de menor consumo** (223 ficheros); **movió su host** dejando atrás al ecosistema; su único agente **no tiene licencia** |
+| **LATAM** | **2.ª del mundo** en consumo del dato de su agencia (2.356 ficheros) y **cero** agentes firmados por agencia; techo 32★ contra 316★ de EMEA; **el control intra-regulador mata «falta capacidad», «el idioma» y «la cultura de dato»** |
+
+## Citability & gaps — addendum de la pasada 72
+
+| Afirmación | Canal | Fuerza |
+| --- | --- | --- |
+| El extremo de Eurostat sirve **SDMX-ML por defecto** y acepta `format=TSV\|SDMX-CSV\|JSON` | documentación secundaria (búsqueda) | 🟡 **media** — el host no resuelve |
+| Los consumidores piden **TSV / SDMX-CSV / JSON**, nunca el defecto | 🥇 **código leído por bytes** (`git cat-file`) en 3 repositorios | **ALTA — primaria** |
+| El **propio Eurostat** renuncia al defecto en su paquete R | 🥇 **código leído por bytes** (`eurostat/restatapi`) | **ALTA — primaria** |
+| El Reglamento 692/2011 **no nombra formato**, delega en Eurostat; SDMX es para **metadato** | fuentes legales secundarias (EUR-Lex vía búsqueda) | 🟡 **media** — `eur-lex.europa.eu` rechazado por la red |
+| La ABS sirve **sólo** formatos SDMX y **movió su host** | documentación secundaria | 🟡 **media** |
+| Recuentos de ficheros de código por extremo y por región | `search/code` | 🟠 **aproximada** — GitHub no garantiza exactitud de `total_count` |
+| Licencias: EUPL-1.2 ×3 longitudes, MIT ×2 a 1.087 B, `LICENSE` de 62 B de Rilostat, Apache corto del BIS | 🥇 **bytes** (`git cat-file` + `sha256`) | **ALTA — primaria** |
+| 53 URL vivas / 4 controles inventados muertos | 🥇 `git ls-remote` | **ALTA — primaria** |
+
+🔴 **`G72-1`: undécima pasada consecutiva sin host primario.** Probados y **rechazados por la política de red de
+la sesión (HTTP 403 `connect_rejected`, confirmado por DNS y por `WebFetch` independientemente)**:
+`ec.europa.eu`, `eur-lex.europa.eu`, `www.abs.gov.au`, `apisidra.ibge.gov.br`. **Un solo host en la lista blanca
+convertiría en primarias las dos filas 🟡 centrales de esta tabla.**
+🔴 **`G72-2`:** de los **12 agentes** de `agents/top.md` de esta pasada, **6 traen blob de licencia leído y 6 no**.
+🔴 **`G72-3`:** `atanasster/electionsbg` entró en el censo de consumidores por `search/code` pero **su código no
+se llegó a leer por bytes** —el lote de lectura excedió el tiempo y se mandó a segundo plano—, así que **se cita
+por su ruta de fichero, no por su contenido**.
