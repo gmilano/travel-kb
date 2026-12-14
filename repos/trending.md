@@ -13,6 +13,60 @@ updated: 2026-12-14
 
 
 
+## 2026-12-14 — pasada 68: un emisor DIARIO, 6 consumidores, y el 98,9 % de las «bajas» que no eran bajas
+
+**Lo que se movió, medido por bytes.** El segundo emisor de referencia aeroportuaria del vertical,
+[`davidmegginson/ourairports-data`](https://github.com/davidmegginson/ourairports-data) (**543★, 83 forks**,
+insignia y blob coincidentes: **Unlicense**, 1.211 B), publica **volcado diario**: **1.842 commits**, de los
+que **1.819 tocan `airports.csv`** (12.781.953 B, **86.529 filas**, 19 columnas). Es el primer emisor de esta
+KB con histórico suficiente para **fechar cualquier copia por contenido** en vez de creérsela.
+
+**El reparto real del cambio, con los dos denominadores (obligación 14):**
+
+| Ventana | Altas aparentes | Bajas aparentes | **Re-clave** | **Altas reales** | **Bajas reales** | Cierres en sitio |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024-12-15 → 2025-12-15 | 9.206 | 6.360 | **6.288** | **2.870** | **69** | 710 |
+| 2026-04-09 → `HEAD` (249 d) | 1.454 | 41 | 0 | **1.454** | **41** | 521 |
+
+🔴 **El 98,9 % de las «bajas» de la primera ventana no eran bajas: eran cambios de `ident` con el `id` interno
+intacto** (`00AR` → `US-9352`, `00CO` → `US-9353`, …; **5.428 de ellas códigos locales de EE. UU. de 4
+caracteres**). **Un comparador que mida «claves que desaparecen» miente por un factor de 92 en este fichero.**
+
+🥇🥇 **Y el hallazgo que ordena el plano: la asimetría altas/bajas NO es del emisor, es del PREDICADO del
+consumidor.** La misma ventana de 249 días, leída a dos niveles:
+
+| Nivel | Altas | Bajas | Ratio |
+| --- | --- | --- | --- |
+| **FILA** (quien copia el fichero entero) | 1.454 | 41 | **35,5 : 1** |
+| **FILTRO** `large+medium` con ident ICAO (lo que ve `pyModeS`) | 17 | 10 | **1,7 : 1** |
+
+**Amplificación = 20,9×.** Y **ninguna de las 10 salidas del filtro es una fila borrada**: las 10 **siguen en
+el emisor** y salieron por cambio de `type` —4 a `closed` (Coventry `EGBE`, Stephenville `CYJT`, Gävle `ESSK`,
+Hohhot `ZBHH`), 4 a `small_airport`, 2 a `heliport`—. Simétricamente, **sólo 2 de las 17 entradas son
+aeropuertos nuevos**: 14 son ascensos y 1 es una reapertura. ⇒ **Cuando la pertenencia de una fila depende de
+un campo MUTABLE, una reclasificación ES un alta o una baja.**
+
+**El datado por contenido, que vuelve a desmentir las fechas (`R67-3` sobre otro corpus):**
+la base de [`junzis/pyModeS`](https://github.com/junzis/pyModeS) (**678★**) casa con **diferencia simétrica
+EXACTAMENTE 0** contra la revisión `e04df920f399` del **2026-04-09**. Pero el último commit **del propio
+fichero** es del **2026-07-13** (y se titula `perf(pipe): restore high-volume streaming throughput` — **un
+commit de rendimiento que no regeneró el dato**) y la publicación vigente es **`v3.7.0` del 2026-11-11**.
+🔴 **El dato lleva 249 días detrás de una etiqueta de hace 33. La edad es POR CONTENIDO, no por commit ni por
+release.**
+
+**El censo, con su suelo dicho:** `ourairports` = **38.912** y `ourairports-data airports.csv` = **3.120** en
+`search/code`, **pero son scripts, no copias** — el CSV de 12,7 MB **no se indexa** (`R67-1`). **El censo
+honesto son los 6 consumidores leídos por árbol**, y se publica como suelo.
+🔴 **Y `filename:airports.csv` (3.144) está envenenado: 10 de los 10 primeros son de OTRO emisor** —5 son el
+fichero de **vega-datasets**, uno el padrón **FAA** de `tidyverse/nycflights13`, uno el de demoras del **US
+DOT**—. **Cero de los diez traen el esquema de 19 columnas. El nombre del fichero no identifica al emisor: la
+cabecera sí.**
+
+**Cero código de terceros ejecutado: 29.ª pasada consecutiva.** Existencia y ramas por
+`git ls-remote --symref`; bytes por `clone --filter=blob:none` + `ls-tree` + `cat-file`.
+🔴 **`gh api repos/{o}/{r}`, `users/{login}` y `repos/.../contents/...` NO funcionan fuera del alcance de la
+sesión** —el tercero devuelve **cadena vacía sin error**—: estrellas e insignias sólo por
+`search/repositories` con el calificador `repo:` (`G68-1`).
 ## 2026-12-14 — pasada 67: el canal que descubre vendorizaciones SÓLO VE LAS PEQUEÑAS, y lo prueba un repo contra sí mismo
 
 **Lo que se movió, medido por bytes y no por insignia.** El emisor de referencia aeroportuaria de este

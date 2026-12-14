@@ -9108,3 +9108,91 @@ nomenclátor geográfico, un catálogo de productos regulado o una tabla de tipo
 hay que medir en cada caso nuevo es el RITMO DE CAMBIO DEL EMISOR POR FICHERO** —aquí: el POR cambia a diario
 y `optd_airlines.csv` lleva 36 días quieto— **porque ese ritmo, y no la diligencia del consumidor, es lo que
 fija cada cuánto corre la compuerta.**
+
+## Patrón 77 — Compuerta de IDENTIDAD del dato de referencia: fijar el `id` del emisor y separar cuatro sucesos que hoy llegan mezclados
+
+**Qué resuelve, en una frase.** El `Patrón 76` de la pasada 67 fecha la copia: contesta *«¿cuán vieja es?»*.
+**Este patrón contesta una pregunta distinta y peor: *«¿sigue siendo el mismo aeropuerto?»*** — y la respuesta
+medida en este vertical es **que no siempre**, sin que cambie el número de filas, sin un alta, sin una baja y
+sin que ningún `JOIN` falle.
+
+### La evidencia que lo obliga, medida esta pasada sobre un emisor con histórico diario
+
+- 🔴 **Re-clave masiva:** entre 2024-12-15 y 2025-12-15,
+  [`davidmegginson/ourairports-data`](https://github.com/davidmegginson/ourairports-data) cambió el `ident` de
+  **6.288 filas** conservando el `id` interno (`00AR` → `US-9352`, `00CO` → `US-9353`, …). Un contador ingenuo
+  de diferencias lo lee como **6.360 bajas**; las bajas reales de esa ventana son **72**, de las que 3
+  reaparecen con otro `id` y mismo (nombre, lat, lon) ⇒ **69 retiradas de verdad. El 98,9 % de las «bajas»
+  no eran bajas.**
+- 🔴 **Reutilización de clave, que es lo grave:** **77** de esos identificadores liberados fueron
+  **reasignados después a aeropuertos DISTINTOS**. `0MN8` era *Keller Airport* (`id=7337`, lat 45,1358) y hoy
+  es *Fagen Field* (`id=605994`, lat 44,7647). **0 de 77 conservan el `id`. 0 de 77 conservan el nombre.**
+- 🔴 **39 claves con FORMA ICAO** cambiaron dentro del subconjunto `large+medium` en un año, y **18 de ellas
+  fueron DEGRADADAS a identificador sustituto** (`SNRS` → `BR-2182`, `UUBD` → `RU-10059`, `WIMG` → `ID-0340`):
+  el aeropuerto **sigue abierto y desaparece del consumidor**. Entre las corregidas hay casos reales y
+  verificables: `OKBK` → `OKKK` (Kuwait Intl), `VAGO` → `VOGO` (Dabolim), `LFTO` → `LTFO` (un código con
+  prefijo de país **equivocado**, corregido).
+
+### Los CUATRO sucesos que la compuerta separa, y por qué sumarlos es el error
+
+| Suceso | Cómo se detecta | Qué le pasa al consumidor si no lo separa |
+| --- | --- | --- |
+| **ALTA** | `id` nuevo | nada: es inocuo |
+| **BAJA** | `id` desaparece | sirve una fila que el emisor retiró (clave zombi) |
+| **RE-CLAVE** | mismo `id`, `ident` distinto | **cuenta una baja y un alta que no existen**; rompe toda referencia externa al `ident` viejo |
+| **REUTILIZACIÓN** | mismo `ident`, `id` distinto | 🔴 **no cuenta NADA** — el recuento de filas no se mueve y la entidad **cambia en silencio** |
+
+🥇 **La última fila es la razón de ser del patrón. Es el único de los cuatro sucesos que NINGÚN instrumento
+propuesto antes en esta KB puede ver:** no lo ve un recuento de filas, no lo ve un diff de claves, no lo ve
+un campo *«última sincronización»* y no lo ve el `Patrón 76`. **Sólo lo ve comparar la columna `id`.**
+
+### La implementación, que son cuatro aserciones y un cuarentenario
+
+```
+1. FIJAR      por fichero, la revisión del emisor datada POR CONTENIDO (Patrón 76).
+2. INDEXAR    por `id`, nunca por `ident`. `ident` es un ATRIBUTO, no una clave.
+3. ASERTAR    en cada refresco, sobre el par (id, ident):
+                 id nuevo            -> ALTA           -> aplicar
+                 id ausente          -> BAJA           -> CUARENTENA (no borrar en silencio)
+                 id igual, ident !=  -> RE-CLAVE       -> aplicar + reescribir referencias externas
+                 ident igual, id !=  -> REUTILIZACIÓN  -> 🔴 PARAR. Intervención humana.
+4. PUBLICAR   el recuento de los cuatro por separado. Un único «número de diferencias» es el defecto.
+```
+
+⚠️ **La regla 4 no es cosmética: es la obligación 3 de esta KB (simetría) aplicada a un maestro de datos.**
+Esta pasada reprodujo el defecto en su propio instrumento —una medida que sumaba *retirada* y *cambio de
+clave*— y lo cazó **sólo porque el recuento era implausible** (128× entre dos ventanas). Un cliente no tiene
+esa suerte dos veces.
+
+### Dónde ponerla, y dónde NO
+
+**En la CARGA del maestro, antes de que la tabla se actualice.** No en el informe: cuando el informe sale, el
+`JOIN` ya resolvió contra la entidad equivocada y no hay error que mirar.
+
+🔴 **Y el aviso que decide si el patrón es siquiera posible:** la columna `id` **tiene que llegar**.
+[`datasets/airport-codes`](https://github.com/datasets/airport-codes) (**385★, 103 forks**) **elimina `id` de
+su salida por diseño declarado** —su `ATTRIBUTION.txt` lo dice literalmente: *«the columns id,
+scheduled_service, home_link, wikipedia_link and keywords are removed»*—. 🥇🥇 **La única columna que detecta
+la reutilización de clave es exactamente la columna que el derivado más forkeado del plano borra. Quien se
+alimente de ese derivado es estructuralmente incapaz de aplicar este patrón, y no lo sabe.** 🔧 **Primera
+pregunta del patrón, antes que ninguna otra: ¿mi fuente me da la clave sustituta del emisor, o sólo la
+legible?** Si sólo la legible, **hay que subir un eslabón hasta el emisor**.
+
+### Lo que este patrón NO hace
+
+- **No arregla el padrón.** El emisor reasigna identificadores y seguirá haciéndolo; el patrón lo detecta y lo
+  pone en cuarentena, no lo corrige.
+- **No sustituye al `Patrón 76`.** Son complementarios: 76 dice *cuán vieja* es la copia, 77 dice *si la
+  entidad es la misma*. Una copia fresca puede traer una reutilización de clave el mismo día.
+- **No depende de la aviación.** Pide sólo: *(a)* un emisor que publique una clave sustituta estable **y** un
+  identificador legible, *(b)* un consumidor que indexe por el segundo. Vale igual para un padrón de
+  sociedades, un catálogo de producto con SKU re-emitido o un nomenclátor administrativo. 🔧 **Lo que hay que
+  medir en cada caso nuevo es si el emisor REUTILIZA identificadores liberados** —aquí: 77 veces— **porque un
+  emisor que sólo re-clavea es molesto y uno que además reutiliza es peligroso.**
+
+### Portabilidad del argumento comercial
+
+**No se vende «un ETL».** Se vende el recuento separado de los cuatro sucesos y la parada dura en el cuarto,
+con la evidencia delante: *este padrón cambió 6.288 claves en un año y reasignó 77 a aeropuertos distintos; su
+derivado más usado borra la única columna que lo delata.* Es una frase que un responsable de maestro de datos
+entiende sin diapositiva.

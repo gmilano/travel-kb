@@ -5484,3 +5484,57 @@ equivocada. Léase `datapackage.json`, el README y cualquier manifiesto.**
 
 **Cero código de terceros ejecutado: 28.ª pasada consecutiva, es política.** Todas las URL de esta sección
 reverificadas vivas con `git ls-remote` DESPUÉS de escribirlas.
+
+## Añadido 2026-12-14 (pasada 68) — el emisor de referencia aeroportuaria que SÍ publica bien, y sus consumidores
+
+**Esta pasada midió un segundo emisor de dato de referencia aeroportuaria, distinto del OPTD de las pasadas
+66–67, y el contraste es el hallazgo.** Los siete repositorios de abajo están verificados vivos con
+`git ls-remote --symref` y con la licencia leída por bytes.
+
+### El emisor
+
+| Repo | ★ | Licencia (blob) | Qué publica | Ritmo |
+| --- | --- | --- | --- | --- |
+| [`davidmegginson/ourairports-data`](https://github.com/davidmegginson/ourairports-data) | 543 | **Unlicense**, 1.211 B | 9 ficheros: `airports.csv` (12.781.953 B, **86.529 filas**), `runways.csv`, `navaids.csv`, `regions.csv`, `countries.csv`, `airport-frequencies.csv`, `airport-comments.csv` | **Volcado DIARIO**, 1.842 commits, 1.819 tocan `airports.csv` |
+
+**Lo que lo hace la mejor base de este plano, y no es el tamaño:** el `LICENSE` está **junto al dato**, el
+`README` **documenta el modelo de corrección** (*«there are some things you cannot do, such as updating the
+internal ident …, merging duplicate airports, or deleting non-existant ones»*) y el histórico es público y
+diario, de modo que **cualquier afirmación sobre frescura se puede fechar POR CONTENIDO** en vez de creerse.
+🔴 **Y lo que un estudio tiene que saber antes de usarlo: `ident` NO ES UNA CLAVE ESTABLE.** El emisor
+re-claveó **6.288 filas** en 2025 y después **reasignó 77 de esos identificadores liberados a aeropuertos
+DISTINTOS** (`R68-2`). **La clave estable es la columna `id`.**
+
+### Los consumidores medidos, por mecanismo (que es lo que decide el riesgo)
+
+| Repo | ★ | Licencia (blob) | Mecanismo | Clave sobre la que indexa |
+| --- | --- | --- | --- | --- |
+| [`junzis/pyModeS`](https://github.com/junzis/pyModeS) | 678 | **GPL-3.0**, 35.140 B | `urllib` del CSV entero → genera `airports.py`; **filtra `large+medium` con ident de 4 letras** | 🔴 `ident` (mutable) |
+| [`datasets/airport-codes`](https://github.com/datasets/airport-codes) | 385 | 🔴 sin fichero (`ODC-PDDL-1.0` en `datapackage.json`) | Sustituye entero cada noche; **conserva el crudo en `archive/data.csv`** | 🔴 `ident` — **y BORRA la columna `id`** |
+| [`theqkash/esp32flight`](https://github.com/theqkash/esp32flight) | 235 | **MIT**, 1.081 B | `curl` entero → `airports.tsv`; **filtra por `iata_code` y `type`** | 🔴 `icao_code or ident` (mutable, con respaldo mutable) |
+| [`wiedehopf/tar1090-db`](https://github.com/wiedehopf/tar1090-db) | 82 | 🔴 sin fichero de licencia | `wget` entero → `ap.py` → `airport-coords.json` | IATA/ICAO |
+| [`yenbuilds/flightfabric-desktop`](https://github.com/yenbuilds/flightfabric-desktop) | 1 | **AGPL-3.0**, 34.523 B | Sincroniza **6** de los 9 ficheros del emisor | no medida |
+
+**Control que NO es consumidor, y se dice para no inflar el censo:**
+[`mborsetti/airportsdata`](https://github.com/mborsetti/airportsdata) (**176★**, blob **MIT** 1.191 B,
+insignia `NOASSERTION`) **no menciona a OurAirports en ningún punto de su README** y mantiene una base propia
+de **28.423 filas** con esquema distinto (`icao,iata,name,city,subd,country,elevation,lat,lon,tz,lid`).
+⚠️ **Se incluye como control, no como vendorizador. Obligación 2: *«tener dato aeroportuario»* y *«consumir a
+este emisor»* son dos cosas y no se suman.**
+
+### El censo, con su suelo declarado
+
+**3.120** resultados para `ourairports-data airports.csv` y **38.912** para el token desnudo `ourairports` en
+`search/code`. 🔴 **Ese número NO es el censo**: `R67-1` midió que la búsqueda de código **sólo indexa
+ficheros pequeños**, de modo que un CSV de 12,7 MB vendorizado **no aparece**, y lo que sale son los
+**scripts** que lo descargan. ⇒ **El censo honesto de este plano son los 6 repositorios de arriba, leídos por
+árbol con `ls-tree`, y se publica como SUELO, no como total.**
+
+🔴 **Y la patología de canal de esta pasada, porque falsea el plano entero si no se dice:** de los **10
+primeros** resultados de `filename:airports.csv` (**3.144** en total), **10 de 10 NO son de OurAirports.**
+Cinco son literalmente el `airports.csv` de **vega-datasets**
+(`iata,name,city,state,country,latitude,longitude`), uno es el padrón **FAA** de
+[`tidyverse/nycflights13`](https://github.com/tidyverse/nycflights13) (`faa,name,lat,lon,alt,tz,dst,tzone`),
+uno el dataset de demoras del **US DOT** (`IATA_CODE,AIRPORT,CITY,...`), uno `Location,Code` y dos no tienen
+cabecera. **Cero de los diez traen el esquema de 19 columnas del emisor.** 🔧 **El nombre del fichero no
+identifica al emisor: la CABECERA sí. Léase la primera fila antes de contar una vendorización.**

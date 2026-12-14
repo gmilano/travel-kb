@@ -14,6 +14,62 @@ updated: 2026-12-14
 
 
 
+## 2026-12-14 — pasada 68 (plano de la IDENTIDAD): el padrón que todos los agentes usan REASIGNA sus claves, y el derivado más usado borra la columna que lo delata
+
+**Lo nuevo de la semana no es un agente: es el suelo que pisan todos.** Cualquier agente de viaje que
+resuelva un código de aeropuerto se apoya en un padrón de referencia. Esta pasada midió el segundo emisor de
+ese padrón —[`davidmegginson/ourairports-data`](https://github.com/davidmegginson/ourairports-data),
+**543★, Unlicense leída por bytes, volcado DIARIO, 1.842 commits**— y encontró algo que ninguna insignia,
+ningún `README` y ningún campo «última sincronización» puede mostrar.
+
+| Suceso medido en el emisor (ventana de 1 año) | Cuántos | ¿Lo ve un consumidor que indexa por `ident`? |
+| --- | --- | --- |
+| Altas reales (`id` nuevo) | **2.870** | ✅ sí |
+| Bajas reales (`id` desaparecido) | **69** | ✅ sí |
+| Cierres en sitio (`type` → `closed`) | **710** | ⚠️ sólo si mira el campo |
+| 🔴 **RE-CLAVE** (mismo `id`, `ident` distinto) | **6.288** | 🔴 **lo cuenta como 6.288 bajas + 6.288 altas FALSAS** |
+| 🔴🔴 **REUTILIZACIÓN de clave** (mismo `ident`, `id` distinto) | **77** | 🔴🔴 **NO LO VE EN ABSOLUTO** |
+
+🥇🥇 **`0MN8` era *Keller Airport* en 2024 y hoy es *Fagen Field*, a 40 km. `id=7337` frente a `id=605994`.
+De los 77 casos, 0 conservan el `id` y 0 conservan el nombre.** Para un agente que cachee «aeropuerto
+`0MN8`», el `JOIN` sigue resolviendo, el recuento de filas no se mueve y **la respuesta cambia de aeropuerto
+en silencio**. **Es el único de los cinco sucesos que no detecta ni un diff de claves ni el `Patrón 76`.**
+
+🔴 **Y el cierre, que es lo que hay que decir en una conversación de cliente:**
+[`datasets/airport-codes`](https://github.com/datasets/airport-codes) (**385★, 103 forks**), el derivado más
+usado de este emisor, **elimina la columna `id` por diseño declarado**. **La única columna que detecta la
+reutilización de clave es exactamente la que borra el derivado más forkeado del plano.** Quien se alimente de
+ahí no puede detectarlo nunca — ni él, ni sus 103 forks.
+
+**El plano de consumidores, con la licencia leída del blob y el mecanismo leído del script:**
+
+| Repo | ★ | Insignia | Licencia **del blob** | Mecanismo | Apto |
+| --- | --- | --- | --- | --- | --- |
+| [`junzis/pyModeS`](https://github.com/junzis/pyModeS) | 678 | `GPL-3.0` | **GPL-3.0** (35.140 B) | regenera entero + **filtra** | ⚠️ el dato sí, **el fichero no** |
+| [`datasets/airport-codes`](https://github.com/datasets/airport-codes) | 385 | `NONE` | 🔴 **sin fichero** (`ODC-PDDL-1.0` en `datapackage.json`) | sustituye entero cada noche | ⚠️ dato sí, repo sin licencia |
+| [`theqkash/esp32flight`](https://github.com/theqkash/esp32flight) | 235 | `MIT` | **MIT** (1.081 B) | `curl` entero + **filtra** | ✅ sí |
+| [`mborsetti/airportsdata`](https://github.com/mborsetti/airportsdata) | 176 | 🔴 **`NOASSERTION`** | **MIT** (1.191 B) | **no declara al emisor** — es un CONTROL | ✅ sí |
+| [`wiedehopf/tar1090-db`](https://github.com/wiedehopf/tar1090-db) | 82 | `NONE` | 🔴 **sin fichero** | `wget` entero | 🔴 no |
+| [`yenbuilds/flightfabric-desktop`](https://github.com/yenbuilds/flightfabric-desktop) | 1 | `AGPL-3.0` | **AGPL-3.0** (34.523 B) | sincroniza 6 ficheros | ⚠️ copyleft de red |
+
+🔴 **NOVENA causa de desacuerdo insignia/blob de la flota, y TERCERA forma distinta de `NOASSERTION`:**
+`mborsetti/airportsdata` luce `NOASSERTION` y su blob es **MIT íntegra** — lo único no canónico es el título,
+*«The MIT License (MIT)»*. **Las tres causas piden respuestas distintas** (prohibición expresa en la 67, aviso
+propietario en `retail` 54, y ahora una MIT perfectamente usable). **Léase el blob, en las dos direcciones.**
+
+🥇 **La buena noticia, y es la prescripción de la pasada 67 cumplida por un desconocido:**
+`yenbuilds/flightfabric-desktop` —**1★**— shipea un `OURAIRPORTS-DATA-LICENSE.txt` propio (1.116 B) que
+**nombra el instrumento exacto, enlaza el blob del emisor y lista los seis ficheros que usa**. `R67-6` dijo
+que *«un término que vive sólo en un README no sobrevive a la vendorización»*; este emisor pone el `LICENSE`
+junto al dato y **2 de 2 consumidores que mencionan permisos nombran una dedicación al dominio público**.
+**La forma de publicar del emisor predice el cumplimiento aguas abajo.**
+
+🔧 **Lo que se lleva un estudio:** el valor no está en el agente, está en **la compuerta de identidad** bajo
+él (`Patrón 77`). Y la primera pregunta de cualquier due diligence de dato de referencia es una sola:
+**¿mi fuente me entrega la clave sustituta del emisor, o sólo la legible?**
+
+**Cero código de terceros ejecutado: 29.ª pasada consecutiva, es política.** Los 8 repositorios verificados
+vivos con `git ls-remote --symref` (obligación 17).
 ## 2026-12-14 — pasada 67 (plano de la VENDORIZACIÓN): el agente MCP de viaje más estrellado NO SE PUEDE USAR, y la insignia no lo dice
 
 **Lo nuevo de la semana, y es un veto, no un matiz.** El plano de agentes MCP de viaje se midió por bytes,

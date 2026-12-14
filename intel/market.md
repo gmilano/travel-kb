@@ -2991,6 +2991,42 @@ en un papel es que **el 57 % de la cabeza del plano MCP de viaje no es material 
 leyendo blobs con `ls-tree` + `cat-file` y se entrega como la lista de qué se puede empotrar y qué no. **Se
 vende al CTO de la OTA y a su equipo legal, no al equipo de producto**, y es la contraparte natural del
 encargo de procedencia del padrón de la pasada 66.
+
+#### Plano de la IDENTIDAD del dato de referencia — North America (2026-12-14, pasada 68)
+
+**Evidencia de adopción, con su fecha y su fuente.** Deloitte sitúa en **cerca de una cuarta parte** los
+viajeros que declaran usar IA generativa para planificar. Una encuesta de **marzo de 2026** pone las
+plataformas de IA autónomas en cabeza con **64 % de adopción entre quienes ya usan IA**, y creciendo en todos
+los tramos de edad. En **Phocuswright 2026** se proyectó que **los agentes de IA podrían reservar entre el
+15 % y el 50 % de los billetes aéreos en dos años**. **Google** llevó la reserva hotelera agéntica a **prueba
+en vivo en EE. UU. en agosto de 2026**. En regulación, la **Casa Blanca** publicó en **marzo de 2026**
+recomendaciones legislativas para un marco nacional, con lectura de sector hacia **un estándar federal único**
+frente al mosaico estatal. Actores citados: United, Hilton, Airbnb, Expedia Group, Carnival, Booking Holdings,
+Hopper, Priceline; **Finnair** como primera aerolínea con *Native Order* sobre **Nevio**; **Accor** con
+**IDeaS G3** en gestión de ingresos.
+
+**Lo que esta pasada midió en la región, y es la pieza que faltaba bajo todo lo anterior.** El emisor del
+padrón aeroportuario que cualquiera de esos agentes necesita para resolver un código
+—[`davidmegginson/ourairports-data`](https://github.com/davidmegginson/ourairports-data), **543★,
+Unlicense**— publica **volcado diario** y **reasigna identificadores**: **6.288 re-claves** en un año y **77
+identificadores liberados reasignados a aeropuertos DISTINTOS**. `0MN8` era *Keller Airport* y hoy es *Fagen
+Field*, a 40 km. 🔴 **De las 41 bajas reales de la ventana datada, sólo 2 son estadounidenses**
+(`US-12871`, `US-4918`): **la región no es donde se borra, es donde se CONSUME** — y el derivado más forkeado
+del plano, [`datasets/airport-codes`](https://github.com/datasets/airport-codes) (**385★, 103 forks**),
+**elimina la columna `id`**, que es la única que detecta la reasignación.
+
+⚠️ **Hueco de canal declarado (`G68-1`):** `users/{login}` y `repos/{owner}/{repo}` están **bloqueados** fuera
+del alcance de la sesión esta pasada, de modo que **la residencia de los dueños NO se pudo verificar**. La
+atribución regional de este párrafo se apoya en el contenido de los repositorios, no en la ficha del dueño, y
+se dice en vez de inferirse.
+
+**Oportunidad, nombrada:** **compuerta de identidad del dato de referencia en la carga del maestro**
+(`Patrón 77`). En la región donde se va a decidir si un agente reserva el 15–50 % de los billetes, el riesgo
+que nadie ha puesto en un papel es que **el padrón que resuelve los códigos reasigna claves en silencio** y
+que **el derivado más usado es estructuralmente incapaz de detectarlo**. Se construye con cuatro aserciones
+sobre el par `(id, ident)` y se entrega como **recuento separado de alta, baja, re-clave y reutilización**.
+**Se vende al responsable del maestro de datos y al arquitecto de plataforma, no al equipo de producto**, y es
+la continuación natural del encargo de frescura de la pasada 67.
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -5957,6 +5993,40 @@ CSV»* es documentación de cumplimiento. Se construye sobre `neobase` (Apache-2
 (`compose/pasada67_comparador.py`), y **se vende al integrador que vende en la UE y a hoteles independientes
 europeos**, que son quienes Skift identifica como los que *«arriesgan ser invisibles en las respuestas de IA
 antes siquiera de competir por una reserva»*.
+
+#### Plano de la IDENTIDAD del dato de referencia — EMEA (2026-12-14, pasada 68)
+
+**Evidencia de adopción, con su fecha y su fuente.** El informe **Marriott Bonvoy 2026** para EMEA
+(**más de 22.000 adultos en 11 mercados**) mide que **más de la mitad** de los viajeros de la región ya ha
+usado IA para planificar o investigar un viaje y que **el 50 % se plantea usarla para reservar alojamiento**.
+El sesgo de edad es fuerte: **más del 70 % de los de 18–24 la usan «todo el tiempo»**, y el tramo 55–64 pasó
+del **18 % en 2024 al 29 %** este año. Del lado de la oferta, los frenos declarados por hoteleros son
+**privacidad y seguridad del dato (46 %)**, **coste (42 %)** e **integración con sistemas heredados (40 %)**.
+Regulación: el **Reglamento de IA de la UE** entra en plena aplicación, y la **Comisión Europea** publicó en
+**julio de 2026** sus *«Guidelines on Transparency Obligations for AI Systems»*. Inversión: las startups
+europeas de IA de viaje levantaron **158 M USD en los tres primeros trimestres de 2026**, **más del 20 % del
+capital riesgo europeo divulgado** del año. Y un aviso de visibilidad: **los hoteles independientes europeos
+arriesgan ser invisibles en las respuestas de IA antes de competir por una reserva**.
+
+**Lo que esta pasada midió en la región, y es un dato nuevo y concreto.** Las bajas del padrón **no están
+repartidas**: de las **41 bajas reales** de la ventana datada (2026-04-09 → `HEAD`), **15 son de Kenia**
+(`KE-0008`, `KE-0011`, `KE-0012`, `KE-0031`, `KE-0039`, `KE-0181`, `KE-6024`, `KE-6045`, `KE-6046`,
+`KE-6048`, `KE-6068`, `KE-6075`, `KE-6088`, `KE-6152`, `KE-6155`). 🥇 **Es el 36,6 % de todas las bajas
+mundiales del periodo concentradas en un país de la región.** ⇒ **Una «tasa de bajas» global del 0,047 %
+esconde una limpieza nacional: para un cliente con operación en África oriental, la tasa relevante no es la
+del fichero, es la de su país.** En la región están además **2 de los consumidores medidos** y el único que
+hace la propagación de licencia **correcta**:
+[`yenbuilds/flightfabric-desktop`](https://github.com/yenbuilds/flightfabric-desktop), con un
+`OURAIRPORTS-DATA-LICENSE.txt` propio que nombra el instrumento exacto y enlaza el blob del emisor.
+⚠️ **La residencia de los dueños no se pudo verificar (`G68-1`): la adscripción regional se apoya en el
+contenido de los repositorios.**
+
+**Oportunidad, nombrada:** **auditoría de bajas POR PAÍS del dato de referencia, entregada como mapa de
+riesgo**. En la región con el régimen de transparencia más exigente del mundo y con el **46 %** de los
+hoteleros frenados por el dato, el entregable defendible no es *«un agente»*: es **la prueba, por país, de
+que el inventario que el agente consulta sigue existiendo** — con los cuatro sucesos contados por separado y
+las bajas en cuarentena. **Se vende al CTO y al equipo de cumplimiento**, y encaja con la obligación de
+transparencia de julio de 2026 sin necesidad de forzarla.
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -8692,6 +8762,37 @@ los topónimos no latinos— es la TERCERA columna con más churn del padrón (3
 vendorizada de hace dos años sirve nombres alternativos obsoletos justo en los mercados donde el nombre local
 es el que se teclea. Se construye con el `Patrón 76` clasificando churn por columna y se vende al **operador
 regional y a la superapp**, no a la OTA global.
+
+#### Plano de la IDENTIDAD del dato de referencia — APAC (2026-12-14, pasada 68)
+
+**Evidencia de adopción, con su fecha y su fuente.** **Booking.com** mide **64 % de viajeros de APAC** usando
+herramientas de IA al planificar o durante el viaje. La investigación de **Expedia** para APAC da **79 % de
+uso ya declarado y 97 % con intención de usar** —⚠️ **sobre empresas de viaje, no sobre viajeros: no son
+cifras comparables y no se suman**—. **Web in Travel** da una cifra más baja, **58 % de viajeros activos** en
+mercados clave a finales de 2025. **Trip.com** reportó que el volumen de pedidos asistidos por IA creció
+**~400 % interanual**. Las plataformas chinas están exportando su modelo móvil primero a la región;
+**Fliggy** publicó una *skill* de viaje para que terceros añadan reserva a sus agentes; **HBX Group** se
+posiciona como concentrador regional frente a los gigantes. Regulación: lo más concreto es **antimonopolio, no
+IA** — la **SAMR** china resolvió que **Trip.com Group infringió la ley antimonopolio**, con una sanción
+reportada de **763 M USD (julio de 2026)**. 🔴 **No se localizó un marco regulatorio de IA para viaje
+específico de la región: el hueco se declara en vez de rellenarse con el Reglamento europeo, que no aplica
+aquí.**
+
+**Lo que esta pasada midió en la región.** Las correcciones de clave del padrón golpean a APAC con nombre y
+apellido: entre las **39 claves con forma ICAO** que el emisor cambió en un año están **`VYEL` → `VYNT`**
+(Nay Pyi Taw International), **`WAXX` → `WASS`** (Domine Eduard Osok), **`VAGO` → `VOGO`** (Dabolim, Goa),
+**`VIBN` → `VEBN`** (Lal Bahadur Shastri, Varanasi), **`ZSLD` → `ZSLO`** (Longyan Guanzhishan) y
+**`WIMG` → `ID-0340`** (Tabing) — esta última **degradada a identificador sustituto, de modo que el
+aeropuerto sigue abierto y DESAPARECE** de cualquier consumidor que filtre por código ICAO. Y **3 de las 41
+bajas reales son filipinas** (`PH-0559`, `PH-0560`, `PH-0561`). 🥇 **Sumando Kenia y Filipinas, el 43,9 % de
+las bajas mundiales del periodo está en dos países.**
+
+**Oportunidad, nombrada:** **reconciliación de códigos de aeropuerto para operación multi-mercado**. La región
+donde un operador cruza media docena de autoridades de aviación es donde más duele que **un código ICAO
+cambie o se degrade sin aviso**: el inventario no se rompe, **cambia de sujeto**. El entregable es la tabla de
+equivalencia histórica `(id, ident, fecha)` con las degradaciones marcadas, montada sobre el histórico diario
+del emisor. **Se vende al operador regional y al integrador de GDS**, y es la contraparte APAC del encargo de
+identidad de North America.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -11659,6 +11760,42 @@ PUBLICADOR de la región. Se construye con el `Patrón 76` invertido: no se vigi
 emisor** y se publica con `LICENSE` y `datapackage.json` **junto al dato** desde el principio, que es
 precisamente el defecto que OPTD arrastra (`R67-6`). Se vende al **organismo de promoción turística** y al
 operador regional, y es el único encargo de esta pasada en el que LATAM no es un consumidor de segunda fila.
+
+#### Plano de la IDENTIDAD del dato de referencia — LATAM (2026-12-14, pasada 68)
+
+**Evidencia de adopción, con su fecha y su fuente.** Un estudio patrocinado por **Booking.com** sitúa a los
+encuestados latinoamericanos **líderes mundiales en familiaridad con la IA, con un 89 %**.
+**MarketsandMarkets** estima el mercado de IA en turismo de la región en **~93,7 M USD en 2024** con
+proyección a **~372,6 M USD en 2029** —⚠️ *una sola previsión de un solo proveedor, y se cita como tal*—.
+**Phocuswright** argumenta que la planificación en la región es **más abierta y menos dependiente de
+plataforma** que en otras, lo que favorece la adopción de descubrimiento guiado por IA. Actores con producto
+en vivo: **LATAM Airlines** con un agente de planificación de viaje; **MINCETUR y PROMPERÚ** con asistente de
+IA en el portal oficial **Peru.travel** (**abril de 2026**); la **Chile Travel App** con asistente y
+geolocalización; **Rappi** empujando fidelización y personalización. 🔴 **No se localizó regulación de IA para
+viaje específica de ningún país de la región: el hueco se declara, y no se rellena con el Reglamento europeo.**
+
+**Lo que esta pasada midió en la región, y repite el veredicto de la 67 sobre un emisor distinto.**
+**CERO vendorizadores** de este emisor en la región, medido sobre **cuatro tokens**: `ourairports brasil` =
+**0**, `ourairports latam` = **0**, `aeropuertos ourairports` = **0**, `ourairports colombia` = **0**.
+**Y el control intra-región obligatorio (obligación 13) no está vacío:** `aeroportos brasil dados` = **7** y
+`aeropuertos api mexico` = **1**, con la cabeza entera a **0★ salvo uno a 1★**
+([`ArthurPavezzi-zz/aeroportos-br`](https://github.com/ArthurPavezzi-zz/aeroportos-br), **MIT**, *«banco de
+dados em JSON de 300 aeroportos, aeroclubes e bases aéreas»*) y el resto trabajos de curso y análisis
+meteorológico (`paulamarangoni/Teste-Estagio`, `edurosekochen/voosBrasil2018`, `jcolares/flight_data_brazil`,
+`nevesmachado/vensul-robo`, `marlonmoreira1/atrasosbrasil`). 🥇 **El control hace su trabajo: la región no
+está vacía de interés por el dato aeroportuario, está vacía de INFRAESTRUCTURA PUBLICADA. La ausencia es de
+infraestructura, no de atención — y delante de un cliente es una frase distinta.** Nótese además que
+**1.295 de las 6.288 re-claves del emisor llevan prefijo `BR-`**: **la región es el segundo bloque más
+re-claveado del padrón mundial, y no tiene ni un consumidor publicado que lo vigile.**
+
+**Oportunidad, nombrada, y es la única de esta pasada en la que LATAM no es consumidora de segunda.**
+**Ser el PUBLICADOR del padrón regional con clave estable desde el día uno.** La región tiene **demanda
+medida** (89 % de familiaridad), **producto público en vivo** (Peru.travel, Chile Travel App) y **cero
+infraestructura publicada**. El entregable es un *data package* del inventario aeroportuario y turístico
+regional **con `LICENSE` y `datapackage.json` junto al dato** —el defecto que OPTD arrastra (`R67-6`)— **y con
+la clave sustituta expuesta, no borrada** —el defecto que arrastra el derivado más usado de OurAirports
+(`R68-2`)—. **Se construye con el `Patrón 77` invertido: no se vigila a un emisor ajeno, se es el emisor que
+no obliga a nadie a vigilarlo.** Se vende al **organismo de promoción turística** y al operador regional.
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -14869,3 +15006,69 @@ HBX). Varias son material promocional de congreso. **Cítese casa y fecha, nunca
    cerrado en TRES pasadas**.
 6. ⚠️ **La asimetría de propagación altas-contra-bajas NO está medida** — es exactamente la nominación que
    esta pasada deja a la 68, y se declara aquí para que no se lea como un resultado.
+
+## Market size — addendum de la pasada 68 (la identidad de la entidad en el dato de referencia)
+
+**No hay cifra de mercado para «compuerta de identidad de dato de referencia», y decirlo es parte del
+addendum.** Lo que sí hay son las cifras del plano en el que se vende, medidas esta pasada o citadas con su
+fuente:
+
+| Magnitud | Valor | Procedencia |
+| --- | --- | --- |
+| Filas del padrón aeroportuario de referencia | **86.529** (12.781.953 B) | medido por bytes, `HEAD` 2026-12-14 |
+| Ritmo de publicación del emisor | **diario**; 1.842 commits, 1.819 tocan `airports.csv` | medido |
+| Re-claves en un año | **6.288** | medido |
+| Identificadores liberados **reasignados a otra entidad** | **77** (0 conservan `id`, 0 conservan nombre) | medido |
+| Bajas reales en 249 días | **41** = 0,047 % del fichero | medido |
+| Concentración de esas bajas | **15 Kenia + 3 Filipinas = 43,9 % en dos países** | medido |
+| Antigüedad oculta del consumidor más estrellado | **249 días** tras una etiqueta de hace 33 | medido por contenido |
+| Agentes de IA y billetes aéreos | **15–50 % en dos años** | Phocuswright 2026 |
+| IA en turismo LATAM | ~93,7 M USD (2024) → ~372,6 M USD (2029) | MarketsandMarkets, **una sola previsión** |
+| Capital riesgo europeo en IA de viaje | **158 M USD** en 3T 2026, **>20 %** del divulgado europeo | prensa de sector |
+
+⚠️ **El tamaño del encargo no se estima por el tamaño del mercado de IA, sino por el del MAESTRO DE DATOS del
+cliente**, que es donde se paga. **No se publica una cifra inventada para rellenar la fila.**
+
+## Regional-insert pointer — pasada 68
+
+Las cuatro inserciones regionales de esta pasada viven **dentro del único ancla
+`## Opportunities by region`**, una por región, al final de cada bloque y en nivel `####`:
+
+| Región | Título del bloque |
+| --- | --- |
+| North America | `#### Plano de la IDENTIDAD del dato de referencia — North America (2026-12-14, pasada 68)` |
+| EMEA | `#### Plano de la IDENTIDAD del dato de referencia — EMEA (2026-12-14, pasada 68)` |
+| APAC | `#### Plano de la IDENTIDAD del dato de referencia — APAC (2026-12-14, pasada 68)` |
+| LATAM | `#### Plano de la IDENTIDAD del dato de referencia — LATAM (2026-12-14, pasada 68)` |
+
+**Verificado con `assert` (obligación 18):** el ancla exacta `^## Opportunities by region$` aparece
+**exactamente 1 vez**; las cuatro inserciones están **dentro** de ella; la región de cada bloque se comprobó
+**caminando HACIA ARRIBA** hasta su encabezado `###`; **0 bloques fuera del ancla**.
+🔴 **La subcadena laxa `Opportunities by region` casa muchas más veces: un ancla por subcadena habría
+corrompido el fichero.** Se ancla por línea completa, siempre.
+
+## Citability & gaps — addendum de la pasada 68
+
+**Lo citable sin reservas**, porque está medido por bytes y es reproducible con `git` y nada más:
+el reparto alta/baja/re-clave/reutilización del padrón; la amplificación **20,9×** del filtro; el datado por
+contenido de `pyModeS` en **2026-04-09** con diferencia simétrica **0**; las licencias de los 7 repositorios
+leídas del blob con su par (longitud, hash); la identidad **byte a byte** entre `archive/data.csv` del
+consumidor y el `airports.csv` del emisor.
+
+**Lo citable con la reserva dicha:** las cifras de adopción regional provienen de encuestas de marca y de
+prensa de sector, **con metodologías distintas y poblaciones distintas** —y en APAC una mezcla **viajeros vs
+empresas** que **no se puede sumar**—. Se citan con su fuente y su fecha, nunca agregadas.
+
+🔴 **Huecos declarados de esta pasada, sin maquillar:**
+1. **`G68-1`, de canal y es el peor:** `users/{login}` y `repos/{owner}/{repo}` están **bloqueados** fuera del
+   alcance de la sesión, y `repos/.../contents/...` devuelve **cadena vacía SIN error**. ⇒ **La residencia de
+   los dueños NO se pudo verificar**, de modo que la adscripción regional de los consumidores se apoya en el
+   contenido de los repositorios y **la cláusula regional de `68-P8` queda SIN VERIFICAR, no confirmada.**
+2. **El censo de consumidores es un SUELO**: **6 repositorios leídos por árbol**, no un total. La búsqueda de
+   código **no indexa el CSV de 12,7 MB** (`R67-1`), así que sólo encuentra los *scripts* que lo descargan.
+3. **De los 9 ficheros que publica el emisor sólo se midió `airports.csv` por contenido.** `runways.csv`,
+   `navaids.csv` y los demás **no se tocaron**.
+4. **No se localizó regulación de IA para viaje específica de APAC ni de LATAM.** Se declara el hueco; **no se
+   rellena con el Reglamento europeo, que no aplica en esas regiones.**
+5. **Las cifras de *nomadlawyer.org* siguen excluidas** por falta de fuente primaria localizable, como en
+   pasadas anteriores.

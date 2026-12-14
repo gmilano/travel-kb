@@ -5368,3 +5368,50 @@ copia vendorizada puede llevar **2 años y 177 días** de retraso sin que nada l
 **Procedencia, dicha entera:** estrellas e insignias de `search/repositories`; licencias leídas con
 `git clone --filter=blob:none --no-checkout` + `ls-tree` + `cat-file`; existencia por `git ls-remote --symref`.
 **Cero código de terceros ejecutado — 28.ª pasada consecutiva.**
+
+## Añadido 2026-12-14 (pasada 68) — la cadena de consumo de OurAirports, con la licencia LEÍDA DEL BLOB
+
+**Siete repositorios —un emisor y seis consumidores— verificados vivos con `git ls-remote --symref` y con la
+licencia leída por bytes con `clone --filter=blob:none` + `ls-tree` + `cat-file`.** El orden es por estrellas.
+La columna que importa no es la insignia: es el **mecanismo de copia**, porque esta pasada midió que el
+mecanismo —y no la diligencia del autor— decide el perfil de riesgo del dato (`R68-1`).
+
+| Repo | ★ | Insignia | Licencia **leída del blob** | Mecanismo de copia | Apto para cliente |
+| --- | --- | --- | --- | --- | --- |
+| [`junzis/pyModeS`](https://github.com/junzis/pyModeS) | 678 | `GPL-3.0` | **GPL-3.0** (35.140 B, `sha256₂₄ b98fbb37db5b23bc5cfdcd16`) | Regenera entero y **FILTRA** `large+medium` con ident ICAO | ⚠️ **el DATO sí, el FICHERO no** — `airports.py` es GPL-3.0 |
+| [`davidmegginson/ourairports-data`](https://github.com/davidmegginson/ourairports-data) **(EMISOR)** | 543 | `Unlicense` | **Unlicense** (1.211 B, `sha256₂₄ 6b0382b16279f26ff6901430`) | n/a — publica volcado **diario** | ✅ **sí — dominio público, y el `LICENSE` está JUNTO AL DATO** |
+| [`datasets/airport-codes`](https://github.com/datasets/airport-codes) | 385 | `NONE` | 🔴 **sin fichero de licencia**; el dato se declara `ODC-PDDL-1.0` en `datapackage.json` | Sustituye el fichero entero cada noche; conserva copia cruda en `archive/data.csv` | ⚠️ **dato sí; el repo (103 forks) no tiene licencia de código** |
+| [`theqkash/esp32flight`](https://github.com/theqkash/esp32flight) | 235 | `MIT` | **MIT** (1.081 B, `sha256₂₄ aa838476d36d9bcc69f4669f`) | `curl` del fichero entero + **FILTRA** por `iata_code` y `type` | ✅ sí |
+| [`mborsetti/airportsdata`](https://github.com/mborsetti/airportsdata) | 176 | 🔴 **`NOASSERTION`** | **MIT** (1.191 B, `sha256₂₄ 1ab6bf365e1f6a1883ab6a2f`) | **NO declara a OurAirports** — base propia curada, 28.423 filas | ✅ sí, pero **no es un consumidor**: es un CONTROL |
+| [`wiedehopf/tar1090-db`](https://github.com/wiedehopf/tar1090-db) | 82 | `NONE` | 🔴 **sin fichero de licencia** | `wget` del fichero entero + `ap.py` | 🔴 no, sin permiso expreso |
+| [`yenbuilds/flightfabric-desktop`](https://github.com/yenbuilds/flightfabric-desktop) | 1 | `AGPL-3.0` | **AGPL-3.0** (34.523 B, `sha256₂₄ 8486a10c4393cee1c2539276`) | Sincroniza 6 ficheros del emisor | ⚠️ copyleft **de red** — y aun así, **la mejor práctica de licencia del plano** |
+
+🔴🔴 **NOVENA causa de desacuerdo insignia/blob de la flota, y la TERCERA distinta que toma la forma
+`NOASSERTION`.** [`mborsetti/airportsdata`](https://github.com/mborsetti/airportsdata) luce `NOASSERTION` y su
+blob es **MIT íntegra**; el encabezado dice *«The MIT License (MIT)»* en vez de *«MIT License»*, que es lo
+único que lo separa de la plantilla canónica. ⇒ **`NOASSERTION` lleva ya tres causas medidas por esta flota
+con respuestas distintas: prohibición expresa (`PolyForm`, pasada 67), aviso propietario (`retail` 54) y
+—nueva— MIT perfectamente usable con el título cambiado.** 🔧 **No se infiere desde la insignia en ninguna
+dirección: se lee el blob. Décima pasada consecutiva en que la obligación 10 caza algo.**
+
+🥇 **El hallazgo de licencia que invierte la prescripción de la pasada 67, y conviene decirlo entero.**
+`R67-6` midió que OPTD pone su **CC-BY-4.0 sólo en el README**, que *«un README no se vendoriza»* y que **2 de
+3 consumidores no reproducían el término**. Este emisor hace lo contrario —**`LICENSE` de dominio público
+JUNTO AL DATO**— y el resultado aguas abajo cambia: **los 2 consumidores que mencionan términos nombran una
+dedicación al dominio público**, y
+[`yenbuilds/flightfabric-desktop`](https://github.com/yenbuilds/flightfabric-desktop) llega a shipear un
+**`OURAIRPORTS-DATA-LICENSE.txt` propio** (1.116 B, `sha256₂₄ 79d89d9a2b95fd717b1d9512`) que **nombra el
+instrumento exacto, enlaza el blob del emisor y lista los seis ficheros que usa**. ⇒ 🥇🥇 **Es la
+prescripción de la pasada 67 implementada por un tercero que no la ha leído, en un repositorio de UNA
+estrella. La forma en que el emisor publica su licencia PREDICE el cumplimiento aguas abajo — confirmación
+PROSPECTIVA de `R67-6` sobre un emisor nuevo, que es la clase de confirmación que vale.**
+
+⚠️ **Y el veto que un estudio tiene que decir antes de empotrar nada: el dato es de dominio público, pero
+el FICHERO que lo contiene no.** `pyModeS` publica `src/pyModeS/data/airports.py` —4.904 aeropuertos— bajo
+**GPL-3.0**, y `flightfabric` bajo **AGPL-3.0**. **El dato se puede reusar; el fichero generado, no.** Es la
+distinción que decide si un entregable de cliente se contamina, y no la dice ninguna insignia.
+
+**Procedencia, dicha entera:** estrellas, forks e insignias de `search/repositories` con el calificador
+`repo:` —🔴 **`repos/{owner}/{repo}` y `users/{login}` están BLOQUEADOS fuera del alcance de la sesión esta
+pasada (`G68-1`)**—; licencias por `cat-file`; existencia por `git ls-remote --symref`.
+**Cero código de terceros ejecutado — 29.ª pasada consecutiva, es política.**

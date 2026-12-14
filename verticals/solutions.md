@@ -3166,3 +3166,42 @@ compuerta del `Patrón 76` en el `build`.
 
 **Todo lo de esta sección está leído de bytes de repositorio o de fragmentos de búsqueda, y está marcado como
 tal. Cero código de terceros ejecutado — 28.ª pasada consecutiva.**
+
+## Añadido 2026-12-14 (pasada 68) — dónde se enchufa la compuerta de identidad en una plataforma real
+
+**El hallazgo de esta pasada no cambia la lista de plataformas del vertical: cambia DÓNDE se pone el
+control.** `R68-1` midió que la asimetría entre altas y bajas **no es una propiedad del emisor sino del
+PREDICADO del consumidor**, y `R68-2` que el identificador legible del padrón aeroportuario de referencia
+**se reutiliza** sobre aeropuertos distintos. Las dos cosas se pagan dentro de una plataforma, no en el script
+de ingesta.
+
+| Plataforma | Licencia | Dónde entra el dato aeroportuario | Qué rompe si la clave se reutiliza |
+| --- | --- | --- | --- |
+| [`odoo/odoo`](https://github.com/odoo/odoo) (rama por defecto **`20.0`**) | LGPL-3.0 (núcleo) | Maestro de ubicaciones / logística de viaje | Un maestro con `ident` como clave natural **enlaza pedidos históricos al aeropuerto equivocado** |
+| [`Dolibarr/dolibarr`](https://github.com/Dolibarr/dolibarr) (rama **`develop`**) | GPL-3.0 | Ficha de proveedor y de destino en agencia | Informes por destino **cambian de sujeto** sin que cambie ninguna fila |
+| [`webkul/hotelcommerce`](https://github.com/webkul/hotelcommerce) (rama **`develop`**) | OSL-3.0 | Traslados y aeropuerto de referencia del hotel | El campo *«aeropuerto más cercano»* **apunta a otro sitio** tras un refresco |
+| [`trep/opentrep`](https://github.com/trep/opentrep) | **LGPL-2.1** (`COPYING`, 26.489 B, leída por bytes esta pasada) | Resolución de topónimo a código de aeropuerto | El índice de búsqueda **devuelve el aeropuerto nuevo para la consulta vieja** |
+
+🔴 **Cuatro plataformas, cuatro ramas por defecto, y NINGUNA de las tres primeras está en `main` ni en
+`master`** (`20.0`, `develop`, `develop`). Heredado y reconfirmado: un script de ingesta que asuma `main`
+falla en la cabeza de este plano. `git ls-remote --symref` lo resuelve sin clonar.
+
+**Dónde va el control, en una frase: en la CARGA, no en el informe.** El padrón entra en una plataforma como
+tabla maestra, y toda la lógica de negocio cuelga de su clave. Si la clave es `ident`, el día que el emisor la
+reasigna **no falla nada**: el `JOIN` sigue resolviendo, el recuento de filas no se mueve y el informe sale.
+🥇 **Por eso el control tiene que estar en la carga y tiene que mirar la columna `id`, que es la única que
+delata el cambio — y que es exactamente la columna que
+[`datasets/airport-codes`](https://github.com/datasets/airport-codes) elimina de su salida por diseño
+declarado.** Quien se alimente de ese derivado **no puede detectar esto nunca**, ni él ni nadie aguas abajo.
+
+🔧 **El encargo, nombrado como se vende:** *compuerta de identidad del dato de referencia en la carga de la
+plataforma* — `Patrón 77` de `compose/patterns.md`. No es un ETL: es **una aserción sobre la identidad de la
+entidad** que se ejecuta antes de que el maestro se actualice, y que separa cuatro sucesos que hoy llegan
+mezclados: alta, baja, **re-clave** y **reutilización de clave**. Se vende al responsable del maestro de
+datos y al arquitecto de la plataforma, **no al equipo de producto**, y es la continuación natural del
+encargo de frescura de la pasada 67 (`Patrón 76`): aquél fechaba la copia, éste **verifica que la entidad
+sigue siendo la misma entidad**.
+
+⚠️ **Y la salvedad honesta, que va delante del cliente y no detrás:** este plano no tiene plataforma vertical
+de viaje que traiga la compuerta hecha. Las cuatro de arriba traen el hueco donde ponerla. **La base empírica
+es de UN emisor y SEIS consumidores medidos, y se dice así.**

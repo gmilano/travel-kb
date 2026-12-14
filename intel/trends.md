@@ -12329,3 +12329,477 @@ un hallazgo de CANAL (`R67-1`) que ninguna pasada habría buscado a propósito.*
   blob para poder imprimir su tamaño**: la llamada superó los 120 s y hubo que abortarla, dejando además
   decenas de *«Auto packing the repository in background»* en la salida. 🔧 **El tamaño se pide con
   `cat-file -s` sobre los oid concretos. Es la trampa de entorno de esta pasada y va a la obligación 19.**
+
+## 505. `R68-1`: la asimetría entre ALTAS y BAJAS **no es una propiedad del emisor, es una propiedad del PREDICADO del consumidor** — 2026-12-14, pasada 68
+
+**El encargo de la pasada 67 preguntaba si la retirada se propaga tan rápido como el alta. La respuesta
+medida es que la pregunta estaba mal planteada: *«alta»* y *«baja»* no son sucesos del emisor, son sucesos
+RELATIVOS al predicado con el que cada consumidor decide qué filas le pertenecen.**
+
+Una sola ventana, un solo emisor, dos niveles de lectura. Emisor
+[`davidmegginson/ourairports-data`](https://github.com/davidmegginson/ourairports-data), de la revisión
+`e04df920f399` (**2026-04-09**) a `085194b3e688` (**2026-12-14**), **249 días**:
+
+| Nivel de lectura | Altas | Bajas | Ratio |
+| --- | --- | --- | --- |
+| **FILA** (lo que ve quien copia el fichero entero) | **1.454** reales | **41** reales | **35,5 : 1** |
+| **FILTRO** `large+medium` con ident ICAO (lo que ve [`junzis/pyModeS`](https://github.com/junzis/pyModeS)) | **17** entradas | **10** salidas | **1,7 : 1** |
+
+🥇🥇 **AMPLIFICACIÓN DEL FILTRO = 20,9×. El mismo emisor, el mismo día, el mismo fichero: a un consumidor le
+parece *«casi sólo altas, las bajas son ruido»* y al de al lado *«entra y sale casi lo mismo»*.** Ninguna de
+las dos lecturas es falsa; son dos poblaciones distintas sobre el mismo dato.
+
+**Y la causa está en las causas, no en los números. Ni UNA de las 10 salidas es una fila borrada:**
+
+| Salida | Aeropuerto | Causa medida |
+| --- | --- | --- |
+| `EGBE` | Coventry Airport | sigue en el emisor, `type` → **`closed`** |
+| `CYJT` | Stephenville Dymond International | sigue, `type` → **`closed`** |
+| `ESSK` | Gävle Sandviken Airport | sigue, `type` → **`closed`** |
+| `ZBHH` | Hohhot Baita International Airport | sigue, `type` → **`closed`** |
+| `LTAF` | Adana Şakirpaşa Airport | sigue, `type` → `small_airport` |
+| `ZPZT` | Zhaotong Airport | sigue, `type` → `small_airport` |
+| `CYAX` | Lac du Bonnet Airport | sigue, `type` → `small_airport` |
+| `YWMC` | William Creek Aerodrome | sigue, `type` → `small_airport` |
+| `BGBW` | Narsarsuaq Airport | sigue, `type` → `heliport` |
+| `RCDI` | Longtan Air Base | sigue, `type` → `heliport` |
+
+**Y simétricamente, sólo 2 de las 17 entradas son aeropuertos nuevos:** 13 son **ascensos**
+`small_airport` → `medium_airport`, 1 es `small_airport` → `large_airport` y **1 es una REAPERTURA**
+(`closed` → `medium_airport`).
+
+🥇 **`R68-1`, dicho como ley:** *cuando la pertenencia de una fila al consumidor depende de un CAMPO MUTABLE
+del emisor, una RECLASIFICACIÓN es un alta o una baja.* El emisor casi nunca borra —**41 filas en 249 días,
+el 0,047 % del fichero**— pero **reclasifica sin parar**: **521 cierres en sitio** en la misma ventana. Para
+un copista del fichero entero esos 521 son churn de celda; **para un consumidor filtrado son 521
+candidatos a baja.** ⇒ **La variable que decide el perfil de riesgo no es el emisor, ni el retraso, ni el
+mecanismo de copia: es si el predicado de pertenencia del consumidor cuelga de un campo que el emisor revisa.**
+
+⚠️ **Esto subsume y corrige el encargo de la 67.** Sus tres hipótesis —misma velocidad / bajas más lentas /
+depende del mecanismo de copia— **presuponían todas que *alta* y *baja* estaban bien definidas con
+independencia del consumidor**. No lo están. **`H3` acierta en el espíritu (el mecanismo manda) y falla en el
+objeto: el mecanismo que manda no es CÓMO se copia, sino QUÉ se selecciona.**
+
+## 506. `R68-2`: el emisor **REUTILIZA identificadores liberados**, y es el único suceso que ningún instrumento de esta KB podía ver — 2026-12-14, pasada 68
+
+**Partiendo de un recuento implausible.** Entre 2023-12-15 y HEAD mi comparador reportó **6.298 bajas**;
+entre 2025-12-15 y HEAD, **49**. Un salto de **128×** entre dos ventanas del mismo emisor **no puede ser real**,
+y por eso se investigó en vez de publicarse.
+
+**Lo que había, medido sobre la ventana 2024-12-15 → 2025-12-15:**
+
+| Medida | Valor |
+| --- | --- |
+| «Bajas» aparentes (ident presente en A, ausente en B) | **6.360** |
+| de ellas, **el mismo `id` interno sigue en B con otro `ident`** | **6.288** (98,9 %) |
+| `id` desaparecido, pero reaparece con (nombre, lat, lon) idénticos y otro `id` | **3** |
+| 🔴 **BAJAS REALES** | **69** |
+| «Altas» aparentes | **9.206** |
+| de ellas, con `id` interno **ya presente** en A | **6.336** |
+| ✅ **ALTAS REALES** | **2.870** |
+| **Ratio real altas : bajas** | **39,9 : 1** |
+
+**El re-claveo por forma del identificador nuevo:** `US-` **3.291**, `BR-` **1.295**, sin prefijo **435**,
+`CA-` 172, `RU-` 97, `GB-` 74, `AT-` 58, `PG-` 47, `AU-` 45, `FR-` 41. **5.428 de los 6.288 identificadores
+viejos eran códigos locales estadounidenses de 4 caracteres.**
+
+🥇🥇 **Y entonces apareció lo que de verdad importa.** Busqué identificadores presentes en 2024-12, ausentes
+en 2025-12 y **presentes otra vez en HEAD**: salieron **77**, y mi primera lectura fue *«ida y vuelta: el
+emisor revirtió parte del re-claveo»*. **El control del `id` la refutó: 0 de 77 conservan el `id`. 0 de 77
+conservan el nombre.**
+
+| `ident` | 2024-12-15 | HEAD 2026-12-14 | El registro de 2024 hoy vive bajo |
+| --- | --- | --- | --- |
+| `0MN8` | `id=7337` **Keller Airport**, lat 45,135799 | `id=605994` **Fagen Field**, lat 44,764727 | `US-9484` |
+| `0TX8` | `id=7576` **Jacobia Field**, lat 33,180401 | `id=609906` **Landing Zone Mustang**, lat 31,252425 | `US-9529` |
+| `16OH` | `id=8011` **Lutheran Hospital Heliport**, lat 41,354198 | `id=610284` **Maci's Landing**, lat 39,483011 | `US-9612` |
+| `18FL` | `id=8088` **Bahia Beach Heliport**, lat 27,731072 | `id=608758` **Lake Henderson Tsala Apopka Chain of Lakes**, lat 28,839854 | `US-9626` |
+| `1AZ2` | `id=8207` **Paradise Air Park**, lat 33,411701 | `id=608619` **Kirkland Valley Airport**, lat 34,429236 | `US-9649` |
+
+🥇🥇🥇 **`R68-2`: el emisor vació 6.288 identificadores y después REASIGNÓ 77 de ellos a aeropuertos
+completamente distintos.** Para un consumidor que indexe por `ident`:
+
+- **no hay alta** — la clave ya estaba;
+- **no hay baja** — la clave sigue;
+- **el recuento de filas no se mueve**;
+- **un diff de claves no devuelve NADA**;
+- **el `JOIN` resuelve perfectamente**… contra otro aeropuerto, a 40 km del anterior.
+
+⇒ **Es un cambio semántico SILENCIOSO, y es el único de los cuatro sucesos posibles que no puede detectar ni
+un recuento de filas, ni un diff de claves, ni un campo «última sincronización», ni el `Patrón 76` de la
+pasada 67. Sólo lo delata comparar la columna `id`.** Es el `Patrón 77`.
+
+🔴 **Y el cierre del círculo, que es lo que lo hace vendible y no una curiosidad:** `datasets/airport-codes`
+(**385★, 103 forks**), el derivado más usado de este emisor, **ELIMINA la columna `id`** — su
+`ATTRIBUTION.txt` lo declara: *«the columns id, scheduled_service, home_link, wikipedia_link and keywords are
+removed»*. **La única columna que detecta la reutilización de clave es exactamente la que borra el derivado
+más forkeado del plano.** Quien beba de ahí es **estructuralmente incapaz** de detectarlo.
+
+## 507. `R68-3`: fecha de contenido ≠ fecha de commit ≠ fecha de publicación, y esta vez las tres mienten en direcciones distintas — 2026-12-14, pasada 68
+
+**Daté por contenido la base aeroportuaria de [`junzis/pyModeS`](https://github.com/junzis/pyModeS)**
+(4.904 claves) contra las revisiones del emisor, calculando la **diferencia simétrica** del conjunto de claves
+bajo el mismo predicado que usa el propio consumidor. La curva es limpia y tiene **un mínimo exacto**:
+
+| Revisión del emisor | Fecha | Claves en el filtro | Diferencia simétrica |
+| --- | --- | --- | --- |
+| `5b58659b8a0c` | 2025-01-25 | 4.778 | 246 |
+| `fd3a94e5abf0` | 2026-03-13 | 4.894 | 10 |
+| **`e04df920f399`** | **2026-04-09** | **4.904** | ✅ **0** |
+| `81ed3aef6389` | 2026-04-17 | 4.906 | 2 |
+| `085194b3e688` | 2026-12-14 (`HEAD`) | 4.911 | 27 |
+
+**Casa EXACTAMENTE, cero diferencia, en la revisión del 2026-04-09.** Y entonces las tres fechas:
+
+| Qué dice | Fecha | Error frente al contenido |
+| --- | --- | --- |
+| ✅ **El contenido** (medido) | **2026-04-09** | — |
+| 🔴 El último commit **del propio fichero** | 2026-07-13 | **+95 días** |
+| 🔴 La **publicación** más reciente (`v3.7.0`) | 2026-11-11 | **+216 días** |
+| 🔴 Antigüedad real del dato en `HEAD` del emisor | — | **249 días** |
+
+🥇 **Y el detalle que convierte esto en una ley de método y no en una anécdota: el commit del 2026-07-13 que
+tocó el fichero se titula `perf(pipe): restore high-volume streaming throughput`.** **Es un commit de
+rendimiento de streaming que NO regeneró el dato.** El fichero sólo tiene **2 commits en toda su historia**.
+⇒ 🔧 **La obligación 14 de la pasada 67 —*«la edad de una copia es por fichero, no por repositorio»*— se queda
+corta y se amplía: la edad es POR CONTENIDO, no por commit. Un commit puede tocar el fichero sin refrescar el
+dato, y entonces la fecha del commit miente en la dirección TRANQUILIZADORA.** Una etiqueta de publicación
+fresca (`v3.7.0`, hace 33 días) tapa un dato de hace 249.
+
+## 508. `R68-4`: la forma en que el emisor publica su licencia **predice** el cumplimiento aguas abajo — confirmación PROSPECTIVA de `R67-6` — 2026-12-14, pasada 68
+
+**La pasada 67 dejó un mecanismo y no un resultado:** OPTD pone su **CC-BY-4.0 sólo en el README**, *«un
+README no se vendoriza»*, y **2 de 3 consumidores no reproducían el término**. Eso era retrospectivo. Esta
+pasada lo prueba **hacia delante, sobre un emisor que hace lo contrario**.
+
+**El emisor:** `LICENSE` = **Unlicense**, 1.211 B, `sha256₂₄ 6b0382b16279f26ff6901430`, **en la raíz, junto a
+los nueve CSV**. El resultado aguas abajo:
+
+| Consumidor | ¿Declara el permiso del dato? | Instrumento que nombra | Veredicto |
+| --- | --- | --- | --- |
+| [`yenbuilds/flightfabric-desktop`](https://github.com/yenbuilds/flightfabric-desktop) | ✅ **sí, en fichero propio** `OURAIRPORTS-DATA-LICENSE.txt` (1.116 B, `sha256₂₄ 79d89d9a2b95fd717b1d9512`) | **Unlicense**, con **enlace al blob del emisor** y **lista de los 6 ficheros usados** | 🥇 **exacto** |
+| [`datasets/airport-codes`](https://github.com/datasets/airport-codes) | ✅ sí, en `datapackage.json` + `ATTRIBUTION.txt` | 🔴 **`ODC-PDDL-1.0`** — **no es el instrumento del emisor** | ⚠️ **erróneo, sin consecuencia** |
+
+🥇 **`R68-4`: con el término JUNTO AL DATO, 2 de 2 consumidores que mencionan permisos nombran una dedicación
+al dominio público. Con el término sólo en el README (OPTD, pasada 67), 2 de 3 no nombraban nada.** La
+variable que cambia no es la diligencia del consumidor: **es la forma de publicación del emisor.**
+
+⚠️ **Honestidad sobre el error que sí hubo:** `airport-codes` atribuye el dato a **ODC-PDDL-1.0** cuando el
+blob del emisor es la **Unlicense**. **Son dos instrumentos distintos y ambos son dedicaciones al dominio
+público**, de modo que **el efecto práctico es nulo**. Se publica porque *nombrar mal el instrumento* y *no
+nombrarlo* son fallos de naturaleza distinta y conviene no sumarlos: el primero no tiene víctima, el segundo
+—el de OPTD con CC-BY— sí.
+
+🔴 **Y el veto real de este plano no es de atribución, es de CONTAMINACIÓN.** El dato es de dominio público;
+**el fichero que lo transporta, no.** `pyModeS` publica su `airports.py` bajo **GPL-3.0** (35.140 B,
+`sha256₂₄ b98fbb37db5b23bc5cfdcd16`) y `flightfabric` bajo **AGPL-3.0** (34.523 B,
+`sha256₂₄ 8486a10c4393cee1c2539276`). ⇒ **Se puede reusar el DATO de esos repositorios; no se puede empotrar
+el FICHERO.** Ninguna insignia dice esto, y es la distinción que decide si un entregable se contamina.
+🔧 **Y la regla de longitudes, por sexta vez: 35.140 B de GPL-3.0 y 34.523 B de AGPL-3.0 son INSTANCIAS, no
+constantes. La flota lleva cuatro constantes falsas promovidas desde una longitud medida.**
+
+## 509. `R68-5`: el consumidor que declara su transformación **la cumple**, y se comprueba por bytes contra el sobre sellado — 2026-12-14, pasada 68
+
+**`datasets/airport-codes` publica en `ATTRIBUTION.txt` una declaración auditable**, literal: *«the airports
+file is downloaded each night; latitude_deg and longitude_deg are combined into one "coordinates" column; the
+columns id, scheduled_service, home_link, wikipedia_link and keywords are removed; **no rows are changed or
+removed**. An unchanged copy of the downloaded file is kept in archive/data.csv»*.
+
+**Se auditó entera, por bytes:**
+
+| Cláusula declarada | Comprobación | Resultado |
+| --- | --- | --- |
+| *«an unchanged copy … in archive/data.csv»* | `sha256` de `archive/data.csv` vs `airports.csv` del emisor en `HEAD` | ✅ **BYTE-IDÉNTICO**: `accb930f25d580781f53ab93…` |
+| *«no rows are changed or removed»* | recuento de filas del derivado vs el emisor | ✅ **86.530 = 86.530** |
+| *«5 columnas eliminadas, lat+lon fundidas»* | 19 − 5 − 1 = 13 columnas | ✅ **13**, cabecera leída |
+
+🥇🥇 **Y el control de procedencia más fuerte que este diseño puede producir: el `sha256₂₄
+accb930f25d580781f53ab93` fue sellado en `compose/predictions_pasada68.md` ANTES de la primera llamada a
+`WebSearch` y a `search/code` (obligación 6) — y reapareció, idéntico, dentro del árbol de un tercero que no
+sabe que existo.** No es una coincidencia afortunada: es **la prueba de que la cadena de custodia de bytes de
+esta KB funciona de punta a punta.**
+
+⚠️ **Lo que esto significa para el contraste, dicho sin adornarlo: este consumidor sustituye el fichero
+entero, luego altas y bajas son EL MISMO ACTO por construcción.** Es la **rama (a)** pre-declarada en el
+sobre. **No cuenta como apoyo de `H1`.**
+
+## 510. El resultado del contraste central: la rama (a) se disparó 4 de 4, y el diseño de la nominación resultó INDECIDIBLE en este plano — 2026-12-14, pasada 68
+
+**Mecanismo de copia de los cuatro consumidores, leído del script, no inferido:**
+
+| Consumidor | Mecanismo, leído por bytes | ¿Discrimina H1/H2/H3? |
+| --- | --- | --- |
+| [`datasets/airport-codes`](https://github.com/datasets/airport-codes) | sustitución nocturna del fichero entero (declarada y verificada) | 🔴 no — rama (a) |
+| [`junzis/pyModeS`](https://github.com/junzis/pyModeS) | `urllib.request.urlopen(SOURCE)` → regenera el fichero entero | 🔴 no — rama (a) |
+| [`wiedehopf/tar1090-db`](https://github.com/wiedehopf/tar1090-db) | `wget … airports.csv -O ourairports.csv; python3 ap.py` | 🔴 no — rama (a) |
+| [`theqkash/esp32flight`](https://github.com/theqkash/esp32flight) | `curl -sL -o "$tmp" …` → reconstruye `airports.tsv` | 🔴 no — rama (a) |
+
+🔴 **4 de 4 = 100 % sustituyen el fichero entero. NINGÚN consumidor del plano hace merge selectivo**, de modo
+que **la fracción de altas adoptadas es idéntica a la fracción de bajas adoptadas por construcción, en los
+cuatro**, y la brecha es **0 puntos porcentuales**. **`68-P5` queda REFUTADA y, con ella, el contraste tal
+como la pasada 67 lo diseñó es INDECIDIBLE sobre este plano.**
+
+🥇 **Y eso es exactamente lo que el sobre pre-declaró que lo haría falso**, en su última sección: *«si
+resultara que ningún consumidor mantiene [un mecanismo que discrimine], la pregunta no se puede contestar en
+este plano y hay que decirlo así, sin convertir la ausencia de serie en un hallazgo sobre la propagación»*.
+**Se dice así.** La respuesta a la pregunta de la 67 **no se obtuvo por el camino que la 67 trazó**: se obtuvo
+cambiando el instrumento, al medir el mismo emisor **a dos niveles de predicado** (§505).
+
+⚠️ **La lección de método, que es la más transferible de la pasada:** cuando las cuatro celdas de un diseño
+caen en la misma rama pre-declarada, **el diseño no ha fallado por mala suerte: ha fallado porque la variable
+que se quería mover no varía en la población**. 🔧 **Antes de montar un contraste, mídase primero la
+DISTRIBUCIÓN de la variable independiente. Cuatro clones no son cuatro casos.**
+
+## 511. Los defectos de sonda de esta pasada, con su efecto medido (obligación 11) — 2026-12-14, pasada 68
+
+🔴🔴 **Defecto 1 — EL DEFECTO PREDICHO, y es de CLASIFICACIÓN: mi medida sumaba *retirada* y *cambio de
+clave*.** Mi comparador contaba como «baja» todo `ident` presente en A y ausente en B. **Efecto medido:
+6.288 falsos positivos de 6.360, el 98,9 %.** 🥇 **Cazado por IMPLAUSIBILIDAD, no por inspección: 6.298 bajas
+en tres años frente a 49 en uno es un salto de 128× que no puede ser real.** ⇒ **Es la obligación 2 otra vez
+—*«toda medida mide una sola cosa»*— y es la SEGUNDA pasada consecutiva que la viola. En la 67 sumó *«tener
+una ruta con el nombre del emisor»* y *«vendorizar»*; aquí sumó *«retirar»* y *«re-clavear»*.** 🔧 **La
+pregunta de la obligación 2 hay que hacerla ANTES: *¿qué dos cosas podría estar sumando esta métrica?* En una
+tabla con clave sustituta la respuesta es siempre *«el cambio de la clave»*, y basta comparar el `id`.**
+
+🔴 **Defecto 2 — una sonda de red que devolvió 10 «404» que NO eran 404.** Pedí la rama por defecto a
+`search/code` con `--jq '.repository.default_branch'` y **ese objeto no trae el campo**: salió vacío, las 10
+URL de `raw.githubusercontent.com` quedaron malformadas y **las 10 respondieron 404**. **Efecto medido: 10
+falsos negativos de existencia.** Si los llego a publicar, habría reportado *«10 ficheros muertos»* **cuando
+los 10 están vivos**. 🥇 **Es el defecto del `xxd` de la pasada 67 con otro disfraz: un fallo de sonda
+reportado como un hallazgo de dato.** Se corrigió resolviendo la rama con `git ls-remote --symref`, **y la
+corrección reveló de paso que las ramas eran `master` (6), `main` (2) y `gh-pages` (1): suponer `main` habría
+fallado en 7 de 9.**
+
+🔴 **Defecto 3 — `gh api repos/{owner}/{repo}/contents/{path}` devolvió VACÍO, en silencio, 4 veces.** Intenté
+leer cuatro scripts de actualización por ese canal con `--jq .content | base64 -d` y **los cuatro salieron
+vacíos sin error**. **Efecto medido: 4 lecturas nulas, 0 datos falsos publicados** —se detectó porque un
+script vacío es absurdo—. Se resolvió con el canal que la pasada 67 ya había declarado fiable:
+`clone --filter=blob:none --no-checkout` + `ls-tree` + `cat-file`. 🔧 **Obligación 10 generalizada: el canal
+de bytes es el clon, no la API.**
+
+⚠️⚠️ **Defecto 4, y es el único que afecta a una conclusión publicada: estuve a punto de publicar «ida y
+vuelta» cuando lo que había era REUTILIZACIÓN DE CLAVE.** Al ver 77 identificadores que desaparecen y
+reaparecen, mi lectura inmediata fue *«el emisor revirtió parte del re-claveo»* —que es la rama (b)
+pre-declarada, *churn y no baja*—. **Lo refutó un control que costó una línea: comparar el `id`. 0 de 77.**
+🥇 **Efecto medido: la diferencia entre publicar una anécdota benigna («el emisor rectifica») y el hallazgo
+central de la pasada («el emisor reasigna claves a entidades distintas»). La rama pre-declarada CASI me hace
+clasificar mal el hallazgo: una rama indecidible nombrada de antemano es una ayuda, pero también es una
+casilla cómoda en la que caer.** 🔧 **Toda clasificación en una rama pre-declarada se verifica con un control
+independiente antes de aceptarla.**
+
+🔧 **Defecto 5 — menor, de higiene de sonda:** un bucle mío imprimió `sha256₂₄ e3b0c44298fc1c149afbf4c8` para
+cada fichero de licencia inexistente. **Es el hash de la entrada VACÍA**, no de un fichero. **Efecto medido:
+ninguno —las líneas `fatal:` de `git` lo delataban en la misma salida—**, pero se publica porque **un hash de
+cero bytes presentado junto a hashes reales es indistinguible de un dato** para quien lea sólo la tabla.
+🔧 **Toda sonda que hashea debe fallar RUIDOSAMENTE cuando la entrada no existe.**
+
+🔴🔴 **Defecto 6 — LA PUERTA DE ESTA PASADA FALLÓ DOS VECES CONTRA SÍ MISMA, Y LAS DOS SE PUBLICAN.**
+**(6a)** Su primera versión contaba los placeholders **POR CELDA**, de modo que la fila
+`| Nombre | Licencia |` daba **2** defectos en vez de 1. 🥇 **Es EXACTAMENTE el doble conteo que `retail` 54
+dejó registrado, reintroducido una pasada después de leerlo** — y lo cazó **un control positivo que abortó
+antes de tocar el corpus**, que es para lo que existen los controles. **Efecto medido: ninguno sobre el
+corpus; la puerta no llegó a escanear.** **(6b)** Corregida la unidad, la puerta marcó **37 placeholders
+«reales» que eran los 37 legítimos**: celdas que **NOMBRAN el fichero `LICENSE`** con sus bytes al lado
+(`| `LICENSE` | 1.211 | `6b0382b16279` |`), **rótulos de fila de tablas TRANSPUESTAS**
+(`| Licencia | **ninguna** | **MIT** |`), un **nombre de campo** (`| `Name` | `DISPSTATECD` |`) y un **token
+medido en un censo** (`| `license` | 95 | … |`). **Efecto medido: 37 falsos positivos, 0 publicados.**
+🥇 **La causa es conceptual y es la obligación 2 otra vez: el vocabulario mezclaba DOS clases de defecto con
+reglas opuestas.** Hay tokens que **nunca** son dato (`TBD`, `lorem`, `placeholder`) y tokens que **casi
+siempre** lo son (`licencia`, `name`, `repo`). 🔧 **La puerta quedó partida en dos reglas: *DURO* dispara con
+una sola celda; *CABECERA-COMO-DATO* sólo dispara cuando TODAS las celdas no vacías de la fila son
+vocabulario, que es la forma real de una cabecera pegada como dato. Y los dos falsos positivos reales quedan
+como CONTROLES NEGATIVOS PERMANENTES, con sus bytes, para que no vuelvan.** Resultado final: **0
+placeholders reales, 5 positivos + 5 negativos asertados ANTES del escaneo.**
+
+⚠️ **Defecto 7 — un CHOQUE entre dos obligaciones, declarado en vez de resuelto a escondidas.** En esta KB
+**24 de 26** ficheros `.md` llevan frontmatter, y los sobres sellados **sí** suelen llevarlo. El de esta
+pasada **no lo lleva**, y **no se le ha añadido**: añadirlo **invalidaría el `sha256₁₂ 2548042b952d` que es
+toda la garantía del sello**. 🥇 **Cuando la obligación de sellar y la de formatear chocan, GANA EL SELLO y
+el choque se publica** — exactamente la lección del defecto 5 de la pasada 67, que anotó una hora en
+plantilla antes que editar un fichero ya sellado. **Efecto medido: ninguno sobre ninguna medición.** El otro
+fichero sin frontmatter, `compose/predictions_pasada66.md`, es heredado. 🔧 **Para la 69: el frontmatter va
+en el sobre ANTES de sellarlo, no después.**
+
+## 512. Resultado del sobre sellado de la pasada 68: 6 aciertos · 1 refutación · 2 medios (y 1 cláusula de puerta) — 2026-12-14, pasada 68
+
+Sobre `compose/predictions_pasada68.md`, **8.946 B / `sha256₁₂ 2548042b952d`**, sellado
+**2026-12-14T16:36Z** ANTES de la primera llamada a `WebSearch` **y** antes de la primera a `search/code` y
+`search/repositories`, con copia fuera del repositorio **verificada byte-idéntica con `cmp`** y con los
+`sha256₂₄` de **seis ficheros del plano no escritos por mí** dentro del propio sobre (obligación 6).
+
+| id | Predicción | Resultado | Qué se midió |
+| --- | --- | --- | --- |
+| `68-P1` | Altas ≥ 5× bajas, y bajas ≠ 0 | ✅ **acierto** | **35,5 : 1** en la ventana datada (249 d); **39,9 : 1** en la ventana anual. Bajas reales **41** y **69**, nunca cero |
+| `68-P2` | Cierres en sitio ≥ 3× borrados de fila | ✅ **acierto** | **521 vs 41 = 12,7×** (ventana datada); **710 vs 72 = 9,9×** (anual) |
+| `68-P3` | ≥ 5 de los 10 primeros de `filename:airports.csv` no son de OurAirports | ✅ **acierto, y mucho más fuerte** | **10 de 10**, leyendo la cabecera. 5 son el fichero de **vega-datasets** |
+| `68-P4` | ≥ 60 % sustituyen el fichero entero | ✅ **acierto** (declarado de **baja información** en el sobre) | **4 de 4 = 100 %**, cada mecanismo leído del script por bytes |
+| `68-P5` | **EL TEST CENTRAL:** ≥ 1 consumidor con brecha > 10 pp entre fracción de altas y de bajas adoptadas | 🔴 **REFUTADA** | **0 consumidores.** La rama (a) se disparó **4 de 4** ⇒ brecha **0 pp por construcción** y **el diseño es indecidible en este plano** (§510) |
+| `68-P6` | ≥ 1 consumidor describe mal el permiso | 🟡 **MEDIO** | ✅ Cierto (`ODC-PDDL-1.0` donde el blob dice **Unlicense**) 🔴 **pero la intención se invierte: el efecto práctico es nulo y el otro consumidor hace la mejor propagación de licencia de la KB** (§508) |
+| `68-P7` | ≥ 1 ident desaparece y reaparece | ✅ **acierto, y mucho más grave de lo previsto** | **77** — y **0 de 77 son el mismo registro**: no es reaparición, es **REUTILIZACIÓN DE CLAVE** (§506) |
+| `68-P8` | LATAM 0 vendorizadores con control intra-región; ≥ 1 en EMEA o APAC | 🟡 **MEDIO** | ✅ **LATAM = 0** en 4 tokens, ✅ control no vacío. 🔴 **La cláusula regional NO SE PUEDE VERIFICAR: `users/{login}` está bloqueado (`G68-1`)** |
+| `68-P9` | Puerta: 0 placeholders reales, ancla 1, laxa > 36, controles antes del corpus | ✅ **acierto** | Ver el cierre de higiene de esta pasada |
+| `68-P10` | El defecto será de **CLASIFICACIÓN**, no de red ni del sobre | ✅ **acierto en lo principal, con matiz que se dice** | ✅ El defecto grave fue de clasificación (**98,9 % de falsos positivos**, §511). 🔴 **Pero hubo DOS defectos de canal además** (10 falsos 404 y 4 lecturas vacías): la cláusula *«ni de red»* **es falsa** |
+
+🥇 **El resultado más valioso vuelve a ser un fallo, SEXTA PASADA CONSECUTIVA: `68-P5` —la predicción
+central, la que contestaba el encargo heredado— está REFUTADA, y además refutada por una causa que el propio
+sobre había nombrado como falsador de la nominación entera.** Que el diseño muriera **por donde estaba escrito
+que podía morir** es la mejor noticia de método de la pasada: el sobre hizo su trabajo.
+
+⚠️ **Y la auditoría de implicación de la obligación 1 pagó por segunda vez y ANTES de sellar:** la versión
+original de `68-P5` decía *«las altas ausentes superarán a las claves zombi en ≥ 10×»*, que **se deduce de
+`68-P1` más los dados** ⇒ era aritmética, no un test. Se **retiró y se reformuló** a una medida normalizada
+por tasa, y queda escrito en el propio sobre. **La mitad «contradicción» dio 0 parejas incompatibles; la mitad
+«implicación» cazó una predicción vacía. La obligación 1 de la 67 ya está rentabilizada.**
+
+### 13. Obligaciones de método que hereda la pasada 69
+
+1. 🔧🔧🔧 **LA AUDITORÍA INTERNA DEL SOBRE COMPRUEBA CONTRADICCIÓN **E IMPLICACIÓN**** (heredada, **cumplida y
+   rentable**: 0 parejas incompatibles y **1 predicción vacía retirada antes de sellar**). **Permanente.**
+2. 🔧🔧🔧 **TODA MEDIDA MIDE UNA SOLA COSA** (heredada, **y esta pasada LA VOLVIÓ A VIOLAR**: sumó *retirada* y
+   *re-clave*, **98,9 % de falsos positivos**). **Segunda violación consecutiva.** 🔧 **Ampliación obligatoria:
+   en toda tabla con clave sustituta, la pregunta *«¿qué dos cosas sumo?»* tiene respuesta conocida —*el cambio
+   de la clave*— y el control cuesta una línea: comparar el `id`.** **Permanente.**
+3. 🔧🔧🔧 **LA EDAD DE UNA COPIA ES POR CONTENIDO, NO POR COMMIT NI POR PUBLICACIÓN.** Nueva, amplía la
+   obligación 14 de la 67. Medido: contenido 2026-04-09, commit del fichero 2026-07-13 (**+95 d**, y era un
+   commit de *streaming*), publicación `v3.7.0` 2026-11-11 (**+216 d**). **Una etiqueta fresca tapa un dato de
+   249 días.** **Permanente.**
+4. 🔧🔧🔧 **ANTES DE MONTAR UN CONTRASTE, MEDIR LA DISTRIBUCIÓN DE LA VARIABLE INDEPENDIENTE.** Nueva, de
+   `68-P5`. **Cuatro clones no son cuatro casos:** los 4 consumidores sustituían el fichero entero, así que la
+   variable que el diseño quería mover **no variaba en la población** y el contraste nació indecidible.
+   **Permanente.**
+5. 🔧🔧🔧 **TODA CLASIFICACIÓN EN UNA RAMA PRE-DECLARADA SE VERIFICA CON UN CONTROL INDEPENDIENTE.** Nueva, del
+   defecto 4. Una rama nombrada de antemano **también es una casilla cómoda**: los 77 identificadores encajaban
+   de maravilla en la rama (b) y eran el hallazgo central. **Permanente.**
+6. 🔧🔧🔧 **TODO CONTROL POSITIVO DE UNA PUERTA SELLADA INCLUYE BYTES DEL PLANO NO ESCRITOS POR MÍ, TOMADOS
+   ANTES DE SELLAR** (heredada, **cumplida y con el mejor rendimiento hasta la fecha**: 6 ficheros sellados, y
+   uno de ellos **reapareció byte-idéntico dentro del árbol de un tercero**, §509). **Permanente.**
+7. 🔧🔧🔧 **LA PRESCRIPCIÓN EN PROSA NO ES UN INSTRUMENTO: LA PUERTA VA COMO CÓDIGO** (heredada, **cumplida**:
+   `compose/pasada68_puerta.py`, controles asertados ANTES del escaneo). **Permanente.**
+8. 🔧🔧 **NO CLASIFICAR POR INSIGNIA — LEER EL BLOB, EN LAS DOS DIRECCIONES** (heredada, **undécima consecutiva
+   que caza algo**: `NOASSERTION` sobre una **MIT íntegra** en `mborsetti/airportsdata`, **novena causa de
+   desacuerdo de la flota y tercera forma distinta de `NOASSERTION`**). **Permanente.**
+9. 🔧🔧 **EL NOMBRE DEL FICHERO NO IDENTIFICA AL EMISOR; LA CABECERA SÍ.** Nueva, de `68-P3`. **10 de 10** de
+   `filename:airports.csv` traían otro esquema. **Léase la primera fila antes de contar una vendorización.**
+   **Permanente.**
+10. 🔧🔧 **TODA SONDA QUE HASHEA FALLA RUIDOSAMENTE SI LA ENTRADA NO EXISTE.** Nueva, del defecto 5.
+    `e3b0c44298fc1c149afbf4c8` es el hash del vacío y **parece un dato**.
+11. 🔧🔧 **TODO DEFECTO DE SONDA SE PUBLICA CON SU EFECTO MEDIDO** (heredada, **cumplida cinco veces**, §511).
+12. 🔧🔧 **LA RECALL DE LA BÚSQUEDA DE CÓDIGO ES FUNCIÓN DEL TAMAÑO DEL FICHERO** (heredada de la 67,
+    **reconfirmada**: 3.120 y 38.912 resultados que son **scripts**, no copias; el CSV de 12,7 MB no se indexa).
+    **El censo honesto se hace leyendo árboles.** **Permanente.**
+13. 🔧🔧 **TODO RECUENTO DE AUSENCIA CON SU LISTADO CRUDO Y SU CONTROL INTRA-REGIÓN** (heredada,
+    **duodécima consecutiva**: LATAM = 0 en 4 tokens, con `aeroportos brasil dados` = 7 y
+    `aeropuertos api mexico` = 1 listados en el censo #200).
+14. 🔧🔧 **DOS DENOMINADORES SIEMPRE** (heredada, **cumplida**: 6.360 bajas aparentes / 69 reales; 9.206 altas
+    aparentes / 2.870 reales; 4 consumidores clasificados / 0 no clasificables).
+15. 🔧🔧 **PUBLICAR EL PAR (LONGITUD, HASH) Y NO PROMOVER NINGUNA LONGITUD A CONSTANTE** (heredada, cumplida;
+    esta pasada añade **GPL-3.0 = 35.140 B** y **AGPL-3.0 = 34.523 B** como **INSTANCIAS** — sexta vez).
+16. 🔧🔧 **PRE-DECLARAR LAS RAMAS INDECIDIBLES Y ACEPTAR QUE SE DISPAREN** (heredada, **cumplida, y esta vez se
+    disparó la rama que mataba el diseño entero**: la (a), 4 de 4).
+17. 🔧 **LA ÚNICA PRUEBA DE EXISTENCIA ACEPTABLE ES `git ls-remote`** (heredada, cumplida: los 8 repositorios
+    del plano verificados con `--symref`, que da la rama en la misma llamada).
+18. 🔧 **RE-DERIVAR EL PUNTERO REGIONAL CON `assert` Y VERIFICAR EL NIVEL `####`** (cumplida).
+19. 🔧 **`timeout` EN TODO CLON Y TODA LLAMADA DE RED** (heredada, cumplida). ⚠️ **Trampa de entorno nueva:
+    `gh api repos/.../contents/...` devuelve VACÍO EN SILENCIO fuera del alcance de la sesión; `users/{login}`
+    y `repos/{owner}/{repo}` devuelven error. Las estrellas sólo se obtienen con `search/repositories` y el
+    calificador `repo:`.**
+
+🎯 **NOMINACIÓN PARA LA PASADA 69 — CUANDO UN EMISOR PUBLICA A LA VEZ UNA CLAVE SUSTITUTA ESTABLE Y UN
+IDENTIFICADOR LEGIBLE MUTABLE, ¿POR CUÁL INDEXAN LOS CONSUMIDORES, Y QUÉ PREDICE LA ELECCIÓN? 🥇 Nombro la
+LEY, no el ejemplo.**
+
+**Por qué ésta y no otra.** `R68-2` midió que la reutilización de clave **sólo es detectable por la columna
+`id`**, y `R68-3`/`§506` que **el derivado más forkeado del plano la borra**. 🔴 **Lo que NO está medido es si
+eso es una rareza de un repositorio o el comportamiento por defecto de los consumidores**, y la pregunta tiene
+consecuencia directa: si la mayoría descarta la clave estable, **ofrecer una clave estable no sirve de nada** y
+el problema hay que resolverlo en el consumidor, no en el emisor.
+
+- **(H1)** los consumidores indexan por el identificador **legible** con independencia de todo ⇒ la clave
+  sustituta es **decorativa** y el `Patrón 77` hay que venderlo **siempre**, nunca como excepción.
+- **(H2)** la elección sigue a si el consumidor **cruza con dato de terceros** —que sólo trae el identificador
+  legible— ⇒ **la contaminación viene del JOIN externo**, y se diagnostica desde fuera leyendo con qué cruza.
+- **(H3)** la elección sigue a si el emisor **DOCUMENTA** la clave sustituta como estable ⇒ **el arreglo es
+  barato y es del emisor**: una línea en el README.
+
+⚠️ **Ramas indecidibles PRE-DECLARADAS:** **(a)** consumidor que **no guarda clave ninguna** (sirve el fichero
+tal cual, sin índice) **no puede discriminar** y se excluye del contraste, no se cuenta como apoyo de nada;
+**(b)** consumidor cuya clave es un **tercer campo** (IATA, ICAO) es un caso **aparte** y se clasifica así, no
+se fuerza a una de las tres; **(c)** la elección se lee del **código o del esquema de salida**, nunca de lo que
+el README diga que hace; **(d)** celda nombrada por adelantado que puede quedar vacía: **«emisor que no publica
+clave sustituta»** — entonces no hay elección que medir, y se dice; **(e)** si TODOS los consumidores de la
+población resultan ser del mismo tipo, **es la obligación 4 otra vez** y hay que **cambiar de población antes
+de montar el contraste**, no después.
+
+⚠️⚠️ **Y la meta-lección, honrada por VIGESIMOCTAVA pasada consecutiva: NOMINAR LA LEY, NO EL EJEMPLO.** La 67
+nombró una ley —*propagación asimétrica de altas y bajas*— y dejó el ejemplo libre, y por eso esta pasada pudo
+**cambiar de emisor** cuando el suyo estaba cerrado por el ⛔, medir OurAirports en vez de OPTD, y **contestar
+la pregunta por un camino que la 67 no había imaginado** (dos niveles de predicado) después de que **el camino
+que sí había trazado resultara indecidible**. 🥇 **La libertad pagó exactamente igual que en la 67: salvó la
+pregunta cuando el diseño murió.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** el **re-claveo masivo de OurAirports, su reutilización de 77
+  identificadores y el reparto altas/bajas/cierres de las ventanas 2023→2026 (esta pasada, 68)**, el **datado
+  por contenido de `pyModeS` y la amplificación del filtro (esta pasada, 68)**, el **plano de licencias del
+  emisor y sus 6 consumidores (esta pasada, 68)**, el datado por contenido de las copias de OPTD y su reparto
+  altas/bajas/churn (67), la integridad de clave del POR y la serie `TRP`/`FRU`/`GUA` (67), el plano de
+  licencias de los 7 MCP de viaje (67), los 40 gemelos JSON/YAML de Amadeus y su co-commit (66), el plano de
+  licencias del dato de referencia aeroportuaria (66), el contenedor `swagger 2.0`/`openapi 3.x` (65), el feed
+  GBFS y sus nueve versiones (64), el fichero `.fms` y `ARINC 424` (63), el `BCBP` / Resolution 792 (62), el
+  registro documental de viajeros y SES.HOSPEDAJES (61), la procedencia del dato meteorológico (60), la
+  atribución de OpenStreetMap (59), el contenido de guía bajo compartir-igual (58), el permiso del dato
+  aeronáutico (57), la licencia del dato ferroviario británico (56), el padrón de aeronaves civiles (55), la
+  alegación ambiental (54), los derechos del pasajero ferroviario (53), la franja aeroportuaria (52), el
+  intervalo de superficie (51), el intercambio de distribución (50), la habilitación del visitante (49), la
+  clasificación hotelera (48), los derechos del pasajero aéreo (47), el certificado de vacunación (46), el
+  tiempo de conducción (45), la garantía de pago (44), la piscina (43), el objeto perdido (42), el cupo de
+  visitante (41), turismo médico (40), traslado del paciente vivo (39), cupo de peregrinación (38), teleférico
+  (37), sustracción de menores (36), traslado de restos (35), propina (34), seguridad edilicia (33), menor no
+  acompañado (32), devolución de impuesto (31), precio total (30), especie protegida (29), animal vivo (28),
+  pasivo de fidelización (27), ruido aeroportuario (26), compensación por disrupción (25), tiempo compartido
+  (24), dato anticipado de carga (23), franja (22), tributo de pernoctación (21), ancla de confianza y MRZ (20
+  y 57), crucero (18), custodia de fondos (15), y la unidad regulada / número STR (13).
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `ourairports`** (**38.912** en
+  `search/code`, token desnudo, cabeza leída, **y es un SUELO sesgado contra ficheros grandes — `R67-1`**),
+  **`ourairports-data airports.csv`** (**3.120**, cabeza leída, **todo scripts, ninguna copia**),
+  **`filename:airports.csv`** (**3.144**, **10/10 de la cabeza son de OTRO emisor**, agotado como señal),
+  **`filename:airports.csv ourairports`** (**55**, cabeza leída), **`ourairports brasil`** (**0**),
+  **`ourairports latam`** (**0**), **`aeropuertos ourairports`** (**0**), **`ourairports colombia`** (**0**),
+  **`aeroportos brasil dados`** (**7**, agotado, control intra-región LATAM),
+  **`aeropuertos api mexico`** (**1**, agotado, control intra-región LATAM).
+  🔴 **`gbfs python` = 134 y `citibike api` = 77 SIGUEN SIN MEDIR salvo su cabeza, heredado de la 64 y NO
+  cerrado en CUATRO pasadas.** ⚠️ **Hueco conocido y declarado de esta pasada: el censo de consumidores son
+  **6 repositorios leídos por árbol**, no un total; y de los 9 ficheros que publica el emisor sólo se midió
+  `airports.csv` por contenido.**
+
+### 🔎 Censo de ruido #198–#202 — la columna que salva el plano es la que borra el derivado más forkeado
+
+- **#198 — el identificador del padrón aeroportuario de referencia NO ES UNA CLAVE, y el emisor lo dice a
+  medias.** El `README` del emisor advierte que un usuario **no puede** *«update the internal ident …, merge
+  duplicate airports, or delete non-existant ones»* — **lo que no dice es que el emisor sí lo hace, 6.288 veces
+  en un año, y que reasigna 77 de los identificadores liberados a aeropuertos distintos.** 🥇 **La advertencia
+  existe, está en el sitio correcto y aun así no advierte de lo que pasa.**
+- **#199 — `mborsetti/airportsdata` mete códigos locales de la FAA en una columna llamada `icao`.** Su primera
+  fila de datos es `"00AA","","Aero B Ranch Airport",…` con `00AA` **en la columna `icao`**: `00AA` es un
+  código local estadounidense, **no un código ICAO**. **176★, MIT leída por bytes, 28.423 filas.** 🥇 **Y es el
+  mismo error de semántica de clave que `R68-2` mide en el emisor, cometido de forma independiente por otro
+  repositorio: el plano entero trata un identificador local como si fuera un código internacional.**
+  ⚠️ **No es consumidor de OurAirports** —no lo menciona— **y por eso entra como control, no en el censo.**
+- **#200 — CONTROL INTRA-REGIÓN DE LATAM (obligación 13): hay actividad, y otra vez es toda de clase.**
+  `ourairports brasil`, `ourairports latam`, `aeropuertos ourairports` y `ourairports colombia` = **0, 0, 0,
+  0**. El control: `aeroportos brasil dados` = **4+3**, con la cabeza entera a **0★ salvo uno a 1★**
+  ([`ArthurPavezzi-zz/aeroportos-br`](https://github.com/ArthurPavezzi-zz/aeroportos-br), 1★ MIT, *«banco de
+  dados em JSON de 300 aeroportos»*), y el resto trabajos de curso y análisis meteorológico
+  (`paulamarangoni/Teste-Estagio`, `edurosekochen/voosBrasil2018`, `jcolares/flight_data_brazil`,
+  `nevesmachado/vensul-robo`, `marlonmoreira1/atrasosbrasil`). `aeropuertos api mexico` = **1**. 🥇 **Mismo
+  veredicto que la 67 sobre otro emisor: la ausencia de LATAM es de INFRAESTRUCTURA, no de atención.**
+- **#201 — el emisor borra aeropuertos POR PAÍSES, no uniformemente.** De las **41 bajas reales** de la ventana
+  datada, **15 son de Kenia** (`KE-0008`, `KE-0011`, `KE-0012`, `KE-0031`, `KE-0039`, `KE-0181`, `KE-6024`,
+  `KE-6045`, `KE-6046`, `KE-6048`, `KE-6068`, `KE-6075`, `KE-6088`, `KE-6152`, `KE-6155`) y **3 de Filipinas**
+  (`PH-0559`, `PH-0560`, `PH-0561`). 🥇 **Una «tasa de bajas» global de 0,047 % esconde una limpieza
+  concentrada en un país: para un cliente con operación en Kenia la tasa relevante no es la del fichero.**
+- **#202 — patología de ENTORNO, no de token: la API de GitHub miente de tres formas distintas en la misma
+  pasada.** `repos/{owner}/{repo}` → **error de alcance**; `users/{login}` → **error de alcance**;
+  `repos/.../contents/...` → **cadena VACÍA, sin error**. 🔴 **La tercera es la peligrosa: un canal que falla
+  en silencio produce «no hay nada ahí» en vez de «no puedo mirar».** Y `search/code` **no trae
+  `default_branch`** en su objeto `repository`, lo que generó **10 falsos 404** (§511). 🔧 **Para un tercero:
+  estrellas e insignias por `search/repositories` con `repo:`; bytes y ramas por `git`. Nada más funciona.**
