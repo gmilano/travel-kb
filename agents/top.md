@@ -5326,3 +5326,45 @@ escribir**. ⚠️ **Las estrellas son del día de la medición; no se promueven
 el dato que vendoriza). ⚠️ **`aashishvanand/airport-data-js` (24★) y `soaring-symbols/soaring-symbols` (76★)
 quedan FUERA de la tabla a propósito: su insignia es `NOASSERTION`, y esta KB lleva seis causas distintas de
 desacuerdo insignia/blob — no se adjudica una licencia que no se ha leído por bytes.**
+
+## Añadido 2026-12-14 (pasada 67) — el plano MCP de viaje, con la licencia LEÍDA DEL BLOB y no de la insignia
+
+**Siete servidores MCP de viaje, los siete verificados vivos con `git ls-remote --symref` y con su licencia
+leída por bytes.** El orden es por estrellas, y la primera fila es la razón por la que el orden por estrellas
+es una trampa en este plano.
+
+| Agente | ★ | Insignia | Licencia **leída del blob** | Qué hace, en concreto | Apto para cliente |
+| --- | --- | --- | --- | --- | --- |
+| [`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl) | 102 | `NOASSERTION` | 🔴 **PolyForm Noncommercial 1.0.0** (4.623 B, `sha256₂₄ 26d46f7a8acabe04f413dae0`) | Binario Go único + CLI: vuelos, hoteles, trenes, coches, ferris, alertas de precio; 1 herramienta MCP + 66 alias | 🔴 **NO — prohibición comercial expresa** |
+| [`skarlekar/mcp_travelassistant`](https://github.com/skarlekar/mcp_travelassistant) | 63 | `MIT` | **MIT** | Suite de servidores MCP separados: itinerarios, vuelos, alojamiento, eventos locales, clima y presupuesto | ✅ **sí — punto de partida recomendado** |
+| [`prakashsanker/flights-mcp-server`](https://github.com/prakashsanker/flights-mcp-server) | 9 | `NONE` | 🔴 sin fichero de licencia | Servidor MCP de búsqueda de vuelos | 🔴 no, sin permiso expreso |
+| [`tanayshah11/travel-mcp-server`](https://github.com/tanayshah11/travel-mcp-server) | 5 | `NONE` | 🔴 sin fichero de licencia | Vuelos, hoteles y clima como herramientas MCP, con caché TTL por herramienta sobre MongoDB | 🔴 no (además raspa hoteles con Playwright) |
+| [`Spoofkapoof/travel-mcp-server`](https://github.com/Spoofkapoof/travel-mcp-server) | 4 | `MIT` | **MIT** | Agregación de viaje sobre **Amadeus** y **AviationStack**: ofertas de vuelo, fechas más baratas, estado en tiempo real | ✅ **sí — con dependencia de API de terceros** |
+| [`ppiova/TravelMCP`](https://github.com/ppiova/TravelMCP) | 3 | `NONE` | 🔴 sin fichero de licencia | Proyecto .NET de vuelos y hoteles **con datos de muestra y reserva simulada** | 🔴 no — referencia didáctica |
+| [`stevenmichiels/travel-mcp`](https://github.com/stevenmichiels/travel-mcp) | 0 | `MIT` | **MIT** | Google Flights y Google Hotels vía **SerpAPI**, más horarios de ferry de Canarias | ⚠️ sí, pero **el repo se declara «snapshot of 0.3.1, not maintained»** |
+
+**Recuento, y es el dato que se lleva un estudio: 3 usables de 7 (una de ellas abandonada por declaración
+propia), 3 sin fichero de licencia, 1 con prohibición comercial.** 🥇 **El 57 % de la cabeza de este plano no
+es material de cliente, y NINGUNA insignia lo dice.** Un listado ordenado por estrellas entrega como primera
+opción justo la única prohibida.
+
+🔴🔴 **OCTAVA causa de desacuerdo insignia/blob de la flota, SEGUNDA que falla RESTRICTIVAMENTE.** Las seis
+primeras describían insignias que **afirmaban de más**; `retail` encontró la primera restrictiva (un aviso
+propietario en un fichero llamado `LICENSE`); ésta es la segunda: **`NOASSERTION` que esconde
+`PolyForm Noncommercial`.** ⇒ **`NOASSERTION` tiene DOS causas con respuestas OPUESTAS. No se infiere desde
+la insignia EN NINGUNA DE LAS DOS DIRECCIONES: se lee el blob.**
+
+⚠️ **Ninguno de los siete RESERVA.** Todos buscan y comparan; la reserva se queda en el proveedor
+(Amadeus, SerpAPI, AviationStack) o es simulada. **Es coherente con la brecha planificar↔reservar que
+`intel/market.md` mide en las cuatro regiones, y conviene decirlo antes de que lo pregunte el cliente:
+un servidor MCP de viaje no es un motor de reserva.**
+
+🔧 **Dónde está el valor que Globant añade, y no es el servidor.** El servidor MCP es barato: siete personas
+lo han escrito y el mejor tiene 63★. **El problema caro está una capa por debajo, en el DATO DE REFERENCIA
+que cualquiera de estos agentes necesita para resolver un código IATA** — y ahí esta pasada midió que una
+copia vendorizada puede llevar **2 años y 177 días** de retraso sin que nada lo señale
+(`intel/trends.md` §498, `Patrón 76`). **Véndase la compuerta de frescura del dato, no el envoltorio MCP.**
+
+**Procedencia, dicha entera:** estrellas e insignias de `search/repositories`; licencias leídas con
+`git clone --filter=blob:none --no-checkout` + `ls-tree` + `cat-file`; existencia por `git ls-remote --symref`.
+**Cero código de terceros ejecutado — 28.ª pasada consecutiva.**

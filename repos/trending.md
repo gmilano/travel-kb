@@ -12,6 +12,65 @@ updated: 2026-12-14
 > ciclo tienen contenido distinto.
 
 
+
+## 2026-12-14 — pasada 67: el canal que descubre vendorizaciones SÓLO VE LAS PEQUEÑAS, y lo prueba un repo contra sí mismo
+
+**Lo que se movió, medido por bytes y no por insignia.** El emisor de referencia aeroportuaria de este
+vertical, [`opentraveldata/opentraveldata`](https://github.com/opentraveldata/opentraveldata) (**301★**,
+insignia `NONE`, licencia real **CC-BY-4.0 sólo en el README** — `R66-5`), **empujó `HEAD`
+`d8d1ca110acc` el 2026-12-14T13:56:43+01:00**, es decir **durante esta misma pasada**. Se mueve a diario:
+**3.332 revisiones** de `optd_por_public.csv` desde el 2014-10-28.
+
+🥇🥇 **EL HALLAZGO DE INFRAESTRUCTURA DE LA SEMANA, Y ES UN EXPERIMENTO CONTROLADO DE UNA SOLA LÍNEA.**
+[`benct/iata-utils`](https://github.com/benct/iata-utils) (**24★, MIT**) vendoriza **DOS** ficheros del mismo
+emisor, **en el mismo commit, en el mismo directorio `data/`, del mismo dueño**:
+
+| Fichero vendorizado | Bytes | ¿lo devuelve `search/code` con `filename:`? |
+| --- | --- | --- |
+| `data/optd_airline_best_known_so_far.csv` | **172.157** | ✅ **SÍ** |
+| `data/optd_por_public.csv` | **12.577.584** | 🔴 **NO** |
+
+**Un repo, un commit, un directorio, un emisor, un mismo acto de vendorización. LA ÚNICA VARIABLE ES EL
+TAMAÑO.** ⇒ **la recall del canal de descubrimiento es función del TAMAÑO DEL FICHERO, no de que la
+vendorización haya ocurrido.**
+
+🔴 **Y la confirmación llega por el otro lado, que es la parte bonita.** `filename:optd_por_public.csv`
+devuelve **4 resultados, los 4 en UN SOLO repositorio ajeno**
+([`yayayapanterrra/prioritization-tests`](https://github.com/yayayapanterrra/prioritization-tests), un corpus
+de `defects4j`). **Se leyó el blob: 132 B, 3 líneas, `version https://git-lfs.github.com/spec/v1`.
+ES UN PUNTERO DE GIT LFS, NO EL DATO.** ⇒ 🥇 **precisión 0/4 y recall que se deja fuera un positivo
+verificado por bytes. Lo único que el índice SÍ ve es un puntero de 132 B al dato — y lo ve precisamente
+PORQUE un puntero es pequeño. Mismo mecanismo, confirmado en las dos direcciones.**
+
+⚠️ **Consecuencia que invierte el riesgo:** cuanto MÁS GRANDE es el valor normativo, MÁS INVISIBLE es su
+vendorización — y un fichero grande es un pasivo mayor, no menor. **Todo censo de vendorización construido
+sobre búsqueda de código es un SUELO, y está sesgado justo contra las copias que importan.**
+
+**Los 3 vendorizadores reales del emisor, verificados fila a fila contra su histórico** (ninguno modificó
+nada; los detalles y la tabla de frescura están en `intel/trends.md` §498):
+
+| Repo | ★ | Licencia (blob) | Qué vendoriza | Revisión del emisor que casa |
+| --- | --- | --- | --- | --- |
+| [`alexprengere/neobase`](https://github.com/alexprengere/neobase) | 18 | Apache-2.0 | `src/neobase/optd_por_public.csv` | **`HEAD` de hoy, 13:56** — copiado a las 13:59 |
+| [`Travelin-ai/airline-codes`](https://github.com/Travelin-ai/airline-codes) | 0 | 🔴 **ninguna** | `optd_airlines.csv` | `acf7edd52776` (2026-11-08) = también `HEAD` |
+| [`benct/iata-utils`](https://github.com/benct/iata-utils) | 24 | MIT | `optd_por_public.csv` + `optd_airline_best_known_so_far.csv` | `14bdfa18a807` (**2024-06-20**) y `7fd732203acd` (**2024-05-30**) |
+
+🔴 **Descartados tras LEER EL ÁRBOL, y es un defecto de sonda que se publica:** mi primer clasificador casó
+RUTAS por nombre y contó 4 vendorizadores de 14 sondeados. **[`antoncuranz/kompass`](https://github.com/antoncuranz/kompass)
+sólo tiene `…/repo/opentraveldata/opentraveldata.go`, un FICHERO GO en un directorio con el nombre del
+emisor**, y [`trep/opentrep`](https://github.com/trep/opentrep) (14★, **LGPL-2.1**) sólo una herramienta
+`.py` y dos `test-optd-por-*.csv` de prueba. ⇒ **2 de 4 falsos positivos, 50 %. «Tener una ruta con el
+nombre del emisor» y «vendorizar su dato» son DOS COSAS, y mi medida las sumaba (obligación 3).**
+
+**Cimientos del plano, con licencia leída y no inferida:** `opentraveldata` **CC-BY-4.0 (en README)**,
+[`mwgg/Airports`](https://github.com/mwgg/Airports) **814★ MIT**,
+[`datasets/airport-codes`](https://github.com/datasets/airport-codes) **385★, ODC-PDDL-1.0 en
+`datapackage.json`**, [`ip2location/ip2location-iata-icao`](https://github.com/ip2location/ip2location-iata-icao)
+**275★, CC-BY-SA-4.0 en README**, [`lxndrblz/Airports`](https://github.com/lxndrblz/Airports)
+**247★ CC-BY-SA-4.0**. 🔴 **Tres de cinco son copyleft de DATO y ninguna insignia lo dice.**
+
+**Cero código de terceros ejecutado: 28.ª pasada consecutiva, es política.** Todas las URL reverificadas
+vivas con `git ls-remote` DESPUÉS de escribir.
 ## 2026-12-14 — pasada 66: AGPL-3.0 rompe la regla de hashabilidad de la flota con 6 bytes, y a LONGITUD IDÉNTICA
 
 **Lo que se movió en la infraestructura de datos de viaje.** Nueve árboles de repositorio leídos por bytes

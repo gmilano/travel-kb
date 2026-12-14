@@ -2961,6 +2961,36 @@ como hecho.**
 *«la lista de códigos de origen puede no serlo»*, con la cadena de derivación medida repositorio a
 repositorio. Se vende al **retailer de viaje** y al equipo legal, no al equipo de datos, y es la contraparte
 natural del encargo de precio de la pasada 65.
+
+#### Plano de la VENDORIZACIÓN del dato de referencia — North America (2026-12-14, pasada 67)
+
+**Evidencia de adopción, con su fecha y su fuente.** El marco federal de IA sigue **en movimiento**: la Casa
+Blanca publicó en **marzo de 2026** recomendaciones legislativas para un marco nacional, y la lectura del
+sector es que empuja hacia **un estándar federal único** en vez de un mosaico estatal. Deloitte sitúa el uso
+de IA generativa **al alza en la fase de compra de viaje**, con *«comercio y contenido todavía no
+conectados»*. En la Phocuswright 2026 se proyectó que **los agentes de IA podrían reservar entre el 15 % y el
+50 % de los billetes aéreos en dos años**. Una encuesta de **marzo de 2026** pone las plataformas de IA
+autónomas en cabeza, con **64 % de adopción entre quienes ya usan IA**. **Google** llevó la reserva hotelera
+agéntica a **prueba en vivo en EE. UU. en agosto de 2026**.
+🔴 *[sin verificar]* Una fuente atribuye a la **FTC** una guía de **enero de 2026** que exigiría
+consentimiento expreso antes de compartir datos de cliente con anunciantes terceros: **no se ha contrastado
+contra fuente primaria y no se cita como hecho.** 🔴 *[descartado]* Las cifras de *nomadlawyer.org*
+(*«40 % de los viajes de EE. UU. con asistente de IA»*, *«43.000 M USD de aporte al PIB»*) **no tienen fuente
+primaria localizable y se excluyen.**
+
+**Lo que esta pasada midió en la región, y es el hueco:** **el emisor de referencia aeroportuaria del
+vertical NO es norteamericano** —es europeo (`R67-2`)— y **ninguno de los tres vendorizadores medidos está en
+North America**. Lo que sí es norteamericano es el **consumo**: los siete servidores MCP de viaje del plano de
+agentes se apoyan en **Amadeus, AviationStack y SerpAPI**, y el más estrellado (**102★**) está bajo
+**PolyForm Noncommercial** detrás de una insignia `NOASSERTION`.
+
+**Oportunidad, nombrada:** **due diligence de licencia del plano agéntico, entregada como veto escrito**. En
+la región donde se va a decidir si un agente reserva el 15–50 % de los billetes, el riesgo que nadie ha puesto
+en un papel es que **el 57 % de la cabeza del plano MCP de viaje no es material de cliente** —3 usables de 7,
+3 sin fichero de licencia, 1 con prohibición comercial expresa— **y ninguna insignia lo dice**. Se construye
+leyendo blobs con `ls-tree` + `cat-file` y se entrega como la lista de qué se puede empotrar y qué no. **Se
+vende al CTO de la OTA y a su equipo legal, no al equipo de producto**, y es la contraparte natural del
+encargo de procedencia del padrón de la pasada 66.
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -5893,6 +5923,40 @@ las reglas y los idiomas hacen la *prueba* más difícil en Europa que en ningú
 exacto salió el cliente que respondió a este viajero, y que los dos ficheros del proveedor decían lo mismo»*
 es documentación de conformidad, no higiene de `build`. Se construye con `openapi-generator` (Apache-2.0) y
 el comparador de 160 líneas de esta KB, y se vende al **integrador** que vende en la UE.
+
+#### Plano de la VENDORIZACIÓN del dato de referencia — EMEA (2026-12-14, pasada 67)
+
+**Evidencia de adopción, con su fecha y su fuente.** El informe **EMEA Ticket to Travel 2026** de Marriott
+Bonvoy (**más de 22.000 adultos en 11 mercados**) da **más de la mitad** de los viajeros de EMEA que ya han
+usado IA para planificar, y **más del 70 % entre los de 18–24 años** usándola *«todo el tiempo»*.
+Simon-Kucher (global, 2026) da **42 % para itinerarios** y **33 % para traducción**. Del lado de la oferta,
+las barreras medidas en hotelería son **privacidad y seguridad del dato 46 %**, **coste 42 %** e
+**integración con sistemas heredados 40 %**. **Las startups europeas de IA de viaje levantaron 158 M USD en
+los tres primeros trimestres de 2026, más del 20 % del capital riesgo europeo revelado del año.** Jugadores
+nombrados: **Accor** (revenue management con IDeaS), **Finnair** (*primera aerolínea del mundo con Native
+Order sobre Nevio*), **Frontier** (módulos AVIATAR). Regulación: **el Reglamento de IA entra en aplicación
+plena** y la Comisión publicó **directrices de transparencia en julio de 2026**.
+
+🥇🥇 **Y aquí está el hallazgo regional de esta pasada: EMEA es la región del EMISOR, y los dos vendorizadores
+con identidad geográfica detectable también son de EMEA.**
+[`opentraveldata/opentraveldata`](https://github.com/opentraveldata/opentraveldata) (**301★**, origen francés
+del ecosistema OPTD/Amadeus) es **el emisor de referencia aeroportuaria del vertical**, con `HEAD` empujado
+**el 2026-12-14T13:56:43+01:00, durante esta medición**. Sus consumidores vendorizadores:
+[`alexprengere/neobase`](https://github.com/alexprengere/neobase) (**Francia**, Apache-2.0, al minuto) y
+[`benct/iata-utils`](https://github.com/benct/iata-utils) (**Noruega** — paquete Kotlin `no.tomlin`, MIT,
+**2 años 177 días de retraso**). ⇒ **2 de 3 vendorizadores en EMEA, más el emisor. `67-P8` acertada.**
+
+🔴 **Y la paradoja regulatoria, que es lo que se vende:** la región con obligación real de transparencia es la
+que publica **el valor normativo sin fichero `LICENSE`** — la CC-BY-4.0 de OPTD vive **sólo en el README**,
+y **un README no se vendoriza** (`R67-6`). **Dos de sus tres consumidores no reproducen el aviso.**
+
+**Oportunidad, nombrada:** **compuerta de frescura y atribución como entregable de CONFORMIDAD, no de
+ingeniería** (`Patrón 76`). En la única región con deber de transparencia exigible, *«puedo demostrar de qué
+revisión exacta del emisor salió cada fila que respondió a este viajero, y que el aviso CC-BY viaja junto al
+CSV»* es documentación de cumplimiento. Se construye sobre `neobase` (Apache-2.0) y el comparador de esta KB
+(`compose/pasada67_comparador.py`), y **se vende al integrador que vende en la UE y a hoteles independientes
+europeos**, que son quienes Skift identifica como los que *«arriesgan ser invisibles en las respuestas de IA
+antes siquiera de competir por una reserva»*.
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -8600,6 +8664,34 @@ parece cobertura.**
 dos agentes MIT de la región, se le enchufa el padrón `ourairports-data` (Unlicense, sin obligación de
 atribución) y lo que se vende es **la cobertura de destino que el token en inglés no ve**. Se vende al
 **operador regional**, no a la OTA global.
+
+#### Plano de la VENDORIZACIÓN del dato de referencia — APAC (2026-12-14, pasada 67)
+
+**Evidencia de adopción, con su fecha y su fuente.** Es la región con la adopción más alta medida este ciclo:
+**Booking.com da 64 % de los viajeros de APAC usando IA** al planificar o durante el viaje; **Expedia da
+79 % de las empresas de viaje de APAC usando IA hoy y 97 % con intención de usarla**; **Agoda da cerca del
+63 %** de probabilidad de uso en el próximo viaje. **Trip.com reportó un crecimiento interanual de ~400 % en
+volumen de pedidos asistidos por IA**, que es el dato de reserva agéntica más fuerte de cualquier región.
+**Fliggy lanzó una *skill* de viaje para agentes de IA.** Regulación: lo único concreto es de **competencia, no
+de IA** — la **SAMR** china resolvió en **julio de 2026** que **Trip.com Group infringió la ley antimonopolio**,
+con una sanción reportada de **763 M USD**. 🔴 **No se identificó regulación de IA específica de viaje en
+APAC: TERCERA pasada consecutiva que esta KB lo hace constar.** HBX describe el marco regional como
+**fragmentado**: diversidad regulatoria, infraestructura desigual y adopción digital rápida.
+
+**Lo que esta pasada midió en la región, y es una ausencia con control.** **Cero vendorizadores de OPTD en
+APAC**, y **cero emisores**. La región aparece en el plano **únicamente como CONSUMIDORA** —coherente con lo
+que la 66 ya había medido (*«APAC lector, no emisor»*)—. ⚠️ **Hueco honesto: de los ~30 repositorios que
+refieren a las URL `raw` del emisor, sondeé 14 por árbol. Los 16 restantes no están clasificados por región,
+de modo que «cero en APAC» es cero entre los 14 sondeados, no entre los 30.** Se dice porque la diferencia
+importa y porque el silencio se parece demasiado a la cobertura.
+
+**Oportunidad, nombrada:** **puente de frescura para catálogo multi-idioma sobre lector permisivo**. En la
+región donde el 79 % de las empresas ya usa IA y la reserva agéntica crece al 400 %, el cuello de botella no
+es el modelo: es que **`alt_name_section` —el campo de nombres alternativos, que es exactamente el que sirve
+los topónimos no latinos— es la TERCERA columna con más churn del padrón (3.099 celdas, 11,6 %)**. Una copia
+vendorizada de hace dos años sirve nombres alternativos obsoletos justo en los mercados donde el nombre local
+es el que se teclea. Se construye con el `Patrón 76` clasificando churn por columna y se vende al **operador
+regional y a la superapp**, no a la OTA global.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -11526,6 +11618,47 @@ Se vende al **organismo público**, el precedente de que la pieza existe en la r
 lección de `R66-5` incorporada desde el día uno: la licencia se declara en el `datapackage.json` Y en un
 fichero `LICENSE`, porque tres de los siete repositorios de referencia de este plano la esconden en sitios
 distintos y uno no la declara en ninguno.**
+
+#### Plano de la VENDORIZACIÓN del dato de referencia — LATAM (2026-12-14, pasada 67)
+
+**Evidencia de adopción, con su fecha y su fuente.** MarketsandMarkets proyecta el mercado de **IA en turismo
+de América Latina de ~93,7 M USD (2024) a ~372,6 M USD (2029), 25,9 % CAGR**. Un estudio patrocinado por
+Booking.com sitúa a **América Latina en cabeza mundial de FAMILIARIDAD con la IA: 89 %** dicen conocerla.
+Jugadores nombrados y fechados: **Perú** integró un asistente virtual de IA **en la propia plataforma oficial
+`Peru.travel` el 7 de abril de 2026** (ministerio de turismo + agencia de promoción) — es el ejemplo
+gubernamental más claro de la región; **Chile y Argentina** tienen funciones de IA en sus apps de turismo;
+**LATAM Airlines** lanzó un agente de planificación; **Rappi** construye oferta de viaje con IA sobre
+fidelización. Contexto que hay que citar con el matiz: Phocuswright reporta **récord de reservas brutas** en
+la región, **pero cerca de la mitad del crecimiento vino del tipo de cambio, no de viajeros**.
+🔴 **No se identificó NINGUNA regulación de IA específica de viaje en LATAM: UNDÉCIMA pasada consecutiva que
+esta KB lo hace constar.** La única referencia regulatoria que devuelven las fuentes es el Reglamento de IA
+europeo, que es de otra región.
+
+🔴🔴 **CERO vendorizadores y CERO emisores en LATAM — y va con su CONTROL INTRA-REGIÓN, crudo y listado
+(obligación 13), porque una ausencia sin control no es un hallazgo, es un silencio.** Tokens nuevos, medidos
+desnudos y con la cabeza leída:
+
+| Token | Total | Qué hay en la cabeza |
+| --- | --- | --- |
+| `aeroportos anac` | **4** | `lufrazao/safety_compliance` (0★, *Sistema de Gestão de Conformidade ANAC para Aeroportos Brasileiros*), `vivccosta/Aeroportos-em-Grafo` (0★, ejercicio de grafos), `laispool/aeroportData` (0★, análisis de datos públicos), `ThianCris/pontualidade-confins` (0★ **MIT**, análisis de 74.732 vuelos) |
+| `aeropuertos argentina` | **14** | cabeza entera a **0★ salvo dos a 1★**, y uno de esos dos **ARCHIVADO** (`aerodiduch/aeropuertos-api`, MIT); el resto son *sprints*, exámenes y trabajos prácticos |
+| `ourairports latam` | **0** | **el token entero no devuelve nada** |
+
+🥇 **El control hace exactamente el trabajo que se le pide, y corrige la lectura fácil: LATAM NO está vacía de
+interés por el dato aeroportuario —hay 18 repositorios, uno de ellos un sistema de conformidad ANAC y otro un
+análisis de 74.732 vuelos— pero no tiene NI UN vendorizador ni UN publicador. La ausencia es de
+INFRAESTRUCTURA, no de atención.** Es una frase muy distinta delante de un cliente que *«en LATAM no hay
+nada»*, y mata de paso *«falta capacidad»* y *«no hay cultura de dato abierto»*: hay ambas, lo que no hay es
+un emisor.
+
+**Oportunidad, nombrada:** **emisor regional de referencia aeroportuaria con compuerta de frescura desde el
+día uno**. La región tiene **demanda medida** (89 % de familiaridad, 25,9 % CAGR), **atención técnica
+demostrada** (18 repos) y **cero infraestructura publicada** — y el hueco es exactamente el que la pasada 66
+ya había rozado al encontrar `gtd-embratur/ckanext-embratur-theme` (AGPL-3.0), el único artefacto de
+PUBLICADOR de la región. Se construye con el `Patrón 76` invertido: no se vigila a un emisor ajeno, **se es el
+emisor** y se publica con `LICENSE` y `datapackage.json` **junto al dato** desde el principio, que es
+precisamente el defecto que OPTD arrastra (`R67-6`). Se vende al **organismo de promoción turística** y al
+operador regional, y es el único encargo de esta pasada en el que LATAM no es un consumidor de segunda fila.
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -14661,3 +14794,78 @@ permanente.**
   **siguen sin medir** salvo su cabeza, heredado de la 64 y **no cerrado esta pasada**; **(6)** el dato que
   una fuente atribuye a una guía de la **FTC** de enero de 2026 **no se ha contrastado** y no se cita como
   hecho.
+
+## Market size — addendum de la pasada 67 (la cadena de consumo del dato de referencia)
+
+**La cifra que ordena este plano no es un tamaño de mercado publicado: es un RETRASO medido, y por eso se cita
+con su método.** Esta KB no ha encontrado ninguna casa de análisis que dimensione *«mantenimiento de datos de
+referencia vendorizados en viaje»*, y **no se inventa una**. Lo que sí hay son cuatro números propios,
+reproducibles con `compose/pasada67_comparador.py`:
+
+| Cifra | Valor | Qué es exactamente |
+| --- | --- | --- |
+| **Retraso máximo medido en una copia vendorizada viva** | **2 años y 177 días** | `benct/iata-utils` (**24★, MIT**) sirve hoy el padrón del **2024-06-20** |
+| **Fracción del catálogo que cambió en ese plazo** | **58,7 %** | 12.079 de 20.585 claves en la intersección, con ≥1 celda distinta |
+| **Claves que el consumidor sirve y el emisor ya RETIRÓ** | **128** | Se pierden al refrescar; no son un alta, son una baja |
+| **Error del indicador barato** | **+1,1 % frente a 58,7 %** | Lo que ve un control por recuento de filas (`363 − 128 = +235`) frente a la verdad |
+
+🥇 **El encargo se dimensiona por el COSTE DEL ERROR, no por el tamaño del mercado:** un agente de viaje que
+resuelve un código IATA contra una copia de hace dos años y medio acierta en el 41,3 % restante **y falla en
+silencio en el resto**, porque un CSV viejo no da error: **da una respuesta.** Y en la región con mayor
+adopción agéntica medida (APAC, 79 % de empresas), la columna con más churn estructural tras `page_rank` y
+`moddate` es **`alt_name_section` (11,6 %)**, que es justo la de los topónimos no latinos.
+
+⚠️ **Contexto de mercado que sí está publicado y que hay que citar con su matiz:** LATAM va de **~93,7 M USD
+(2024) a ~372,6 M USD (2029), 25,9 % CAGR** (MarketsandMarkets); las startups europeas de IA de viaje
+levantaron **158 M USD en 3T-2026, >20 % del capital riesgo europeo revelado**; y Phocuswright advierte que el
+récord de reservas brutas de LATAM vino **cerca de la mitad del tipo de cambio, no de viajeros**. **Cítese el
+rango y la fecha, nunca un número suelto.**
+
+## Regional-insert pointer — pasada 67
+
+Los cuatro bloques regionales de esta pasada están **dentro del único ancla `^## Opportunities by region$`**,
+uno por región, **al final de su propia región**, al nivel `####` y con el título
+`#### Plano de la VENDORIZACIÓN del dato de referencia — <REGIÓN> (2026-12-14, pasada 67)`:
+
+| Región | Qué dice el bloque, en una línea |
+| --- | --- |
+| **North America** | No es emisora ni vendorizadora; es **consumidora** y es donde se decide la reserva agéntica. Encargo: **due diligence de licencia del plano MCP** (3 usables de 7) |
+| **EMEA** | **Es la región del emisor** y de 2 de los 3 vendorizadores. Encargo: **compuerta de frescura y atribución como documento de CONFORMIDAD** |
+| **APAC** | **Lectora, no emisora** (coherente con la 66). Encargo: **puente de frescura multi-idioma** sobre el churn de `alt_name_section` |
+| **LATAM** | **0 vendorizadores y 0 emisores, CON control intra-región de 18 repos.** Encargo: **ser el emisor regional**, con `LICENSE` junto al dato desde el día uno |
+
+**Verificación re-derivada con `assert` (obligación 18):** ancla exacta **1** (🔴 **la subcadena laxa casa
+37 veces, de modo que un ancla por subcadena habría corrompido el fichero**); **censo regional 4/4**, con la
+región de cada bloque comprobada **caminando HACIA ARRIBA** hasta su encabezado `###`; **0 bloques fuera del
+ancla**; nivel de encabezado **`####` en los 4**.
+
+## Citability & gaps — pasada 67
+
+**Lo que se puede citar como PRIMARIO (bytes de repositorio, reproducible):** las revisiones del emisor y sus
+`sha256`; el datado por contenido de las 4 copias; los recuentos de altas/bajas/churn y la concentración por
+columna; la serie de integridad de clave `TRP`/`FRU`/`GUA`; las licencias leídas de blob (incluida
+`PolyForm Noncommercial 1.0.0`, 4.623 B); las ramas por defecto resueltas con `git ls-remote --symref`.
+
+**Lo que es SECUNDARIO y se cita como tal:** todas las cifras de adopción y mercado de esta sección y de los
+cuatro bloques regionales vienen de **prensa sectorial, encuestas de proveedor y consultoras**
+(Marriott Bonvoy, Booking.com, Expedia, Agoda, Simon-Kucher, Deloitte, Phocuswright, Skift, MarketsandMarkets,
+HBX). Varias son material promocional de congreso. **Cítese casa y fecha, nunca el número a secas.**
+
+**Huecos declarados de esta pasada, numerados para que la 68 los pueda cerrar o heredar:**
+
+1. 🔴 **`G67-1`, DÉCIMA PASADA CONSECUTIVA SIN REGULADOR PRIMARIO.** Ninguna fuente normativa se pudo abrir
+   directamente; el Reglamento de IA, las directrices de transparencia de julio de 2026 y la resolución de la
+   SAMR contra Trip.com **se leen de fragmentos de búsqueda, no de la fuente**. **Un solo host permitido
+   convertiría toda la columna regulatoria de secundaria a primaria.**
+2. 🔴 **El censo de vendorización es 3 de los 14 repositorios SONDEADOS POR ÁRBOL, no de los ~30 que refieren
+   al emisor.** Los 16 restantes **no están clasificados**, y por tanto *«0 en APAC»* y *«0 en LATAM»* son
+   ceros **entre los 14**. Se dice porque el silencio se parece a la cobertura.
+3. 🔴 **La guía de la FTC de enero de 2026 sobre consentimiento publicitario NO se ha contrastado** contra
+   fuente primaria y no se cita como hecho; las cifras de *nomadlawyer.org* se **descartan** por falta de
+   fuente localizable.
+4. 🔴 **No hay regulación de IA específica de viaje identificada en APAC ni en LATAM** — **tercera** y
+   **undécima** pasada consecutiva, respectivamente.
+5. 🔴 **`gbfs python` (134) y `citibike api` (77) siguen SIN MEDIR** salvo su cabeza: heredado de la 64 y **no
+   cerrado en TRES pasadas**.
+6. ⚠️ **La asimetría de propagación altas-contra-bajas NO está medida** — es exactamente la nominación que
+   esta pasada deja a la 68, y se declara aquí para que no se lea como un resultado.

@@ -3124,3 +3124,45 @@ faltaría comparar no tiene a qué aplicarse más que a un emisor, y ese emisor 
 —el de esta pasada, `compose/pasada66_comparador.py`, que corre con la biblioteca estándar más PyYAML— y se
 vende al **integrador**, no al emisor. El argumento es el de `R66-1`: **el co-commit no protege**, de modo que
 «los dos ficheros se publican juntos» no es garantía de nada y hay que comprobarlo en cada `build`.
+
+## Añadido 2026-12-14 (pasada 67) — las plataformas verticales, con la rama por defecto y la licencia leídas por bytes
+
+**Tres plataformas sobre las que un estudio puede construir de verdad, verificadas esta pasada con
+`git ls-remote --symref` y `cat-file`. Las tres estaban VIVAS Y EMPUJADAS EL MISMO DÍA de la medición.**
+
+| Plataforma | Qué es | Rama por defecto **medida** | `HEAD` | Fichero de licencia | Licencia **leída** |
+| --- | --- | --- | --- | --- | --- |
+| [`webkul/hotelcommerce`](https://github.com/webkul/hotelcommerce) (QloApps) | Gestión hotelera y motor de reserva completo (PMS + OTA), sobre PrestaShop | 🔴 **`develop`** | 2026-12-14T20:11:06+05:30 | `LICENSE.md` | ⚠️ **Open Software License (OSL) 3.0 — RECÍPROCA, no permisiva** |
+| [`odoo/odoo`](https://github.com/odoo/odoo) | ERP/CRM generalista; base habitual para operaciones de agencia y turoperador | 🔴 **`20.0`** | 2026-12-14T11:54:37+00:00 | `LICENSE` | ⚠️ **PUNTERO: *«For copyright information, please see the COPYRIGHT file»*** — el fichero no contiene la licencia |
+| [`Dolibarr/dolibarr`](https://github.com/Dolibarr/dolibarr) | ERP/CRM para pyme; usado como back-office de agencia | 🔴 **`develop`** | 2026-12-14T16:48:56+01:00 | `COPYING` | **GNU General Public License** (copyleft) |
+
+🔴🔴 **NINGUNA de las tres tiene la rama por defecto en `main` ni en `master`.** `develop`, `20.0`, `develop`.
+⇒ 🔧 **Un script de ingesta que asuma `main` falla en el 100 % de la cabeza de este plano.** Esto eleva a
+**cinco** los defaults no estándar que la flota lleva medidos (`odoo`=`20.0`, `bagisto`=`2.5`,
+`unopim`=`3.x` desde `retail`, y ahora **`hotelcommerce`=`develop`** y **`dolibarr`=`develop`**).
+**`git ls-remote --symref` resuelve esto en una llamada y sin clonar: úsese siempre antes de construir una URL `raw`.**
+
+⚠️ **Y ninguna de las tres es MIT/Apache/BSD.** OSL-3.0 es **recíproca** y se dispara también al desplegar
+como servicio; GPL es copyleft; y el `LICENSE` de Odoo **no dice qué licencia es**, es un puntero a otro
+fichero — la causa de desacuerdo insignia/blob que esta flota ya tenía catalogada, confirmada aquí otra vez.
+🔧 **Para un entregable de cliente: estas plataformas se INTEGRAN y se EXTIENDEN por sus puntos de extensión
+documentados; no se empotran en un producto cerrado sin pasar por legal.**
+
+### Lo que esta pasada añade por debajo de la plataforma, y es donde está el problema real
+
+Una plataforma hotelera o un ERP de agencia **no resuelve un código IATA**: lo busca en una tabla de
+referencia. Esta pasada midió esa tabla y encontró que **una copia vendorizada puede llevar 2 años y 177 días
+de retraso sin que nada lo señale**, y que **128 puntos de referencia que una copia de 2024 todavía sirve
+YA NO EXISTEN en el emisor** (`intel/trends.md` §499). ⇒ 🥇 **La capa que falta no es la plataforma, que
+existe y está viva: es la COMPUERTA DE FRESCURA entre la plataforma y su tabla de referencia. Es barata de
+construir, es el `Patrón 76`, y ninguna de estas tres plataformas la trae.**
+
+🔧 **Receta de integración, concreta:** QloApps o Dolibarr como back-office → el dato de referencia
+aeroportuario desde [`opentraveldata/opentraveldata`](https://github.com/opentraveldata/opentraveldata)
+(**CC-BY-4.0, atribución OBLIGATORIA y que hay que reproducir, no sólo enlazar**) →
+[`alexprengere/neobase`](https://github.com/alexprengere/neobase) (**18★, Apache-2.0**) como lector, que
+además admite `OPTD_POR_FILE` y `OPTD_POR_URL` para cargar en vivo en vez de la copia empotrada → y la
+compuerta del `Patrón 76` en el `build`.
+
+**Todo lo de esta sección está leído de bytes de repositorio o de fragmentos de búsqueda, y está marcado como
+tal. Cero código de terceros ejecutado — 28.ª pasada consecutiva.**

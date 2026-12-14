@@ -5412,3 +5412,75 @@ repositorio.**
 `ip2location-iata-icao` y `lxndrblz/Airports` son **CC-BY-SA-4.0** — *compartir-igual* sobre el dato, de modo
 que un catálogo derivado puede heredar la obligación de publicarse igual; y `openflights` es **AGPL-3.0**,
 que alcanza al servicio en red. **Ninguna de las tres aparece como problema en la insignia de un listado.**
+
+## Añadido 2026-12-14 (pasada 67) — el emisor de referencia aeroportuaria y sus consumidores, leídos por bytes
+
+**El plano de esta pasada es la CADENA DE CONSUMO:** un emisor, un valor normativo, y los repositorios aguas
+abajo que guardan una copia dentro de su propio árbol. Todo lo de abajo está verificado con
+`git clone --filter=blob:none --no-checkout` + `ls-tree` + `cat-file`, y la existencia con `git ls-remote`.
+
+### El emisor
+
+| Repo | ★ | Insignia | Licencia REAL | Estado medido |
+| --- | --- | --- | --- | --- |
+| [`opentraveldata/opentraveldata`](https://github.com/opentraveldata/opentraveldata) | **301** | 🔴 `NONE` | **CC-BY-4.0, declarada SÓLO en el README** (`R66-5`) | **Vivo y diario**: `HEAD` `d8d1ca110acc` empujado el **2026-12-14T13:56:43+01:00**, durante esta pasada. **3.332 revisiones** de `optd_por_public.csv` desde 2014-10-28; **425** de `optd_airlines.csv` |
+
+**Los dos valores normativos medidos, en `HEAD`:**
+
+| Fichero | Bytes | Filas de datos | Columnas | `sha256₂₄` |
+| --- | --- | --- | --- | --- |
+| `opentraveldata/optd_por_public.csv` | 13.260.765 | 20.950 | 51 | `f84ba153d6ad3edf0d18f854` |
+| `opentraveldata/optd_airline_best_known_so_far.csv` | 201.138 | 1.336 | 18 | `3e07f4310709c22d37a59eee` |
+| `opentraveldata/optd_airlines.csv` | 281.965 | 1.736 | 20 | `2714987c6818481b0dc433cb` |
+
+### Los consumidores que VENDORIZAN de verdad (3, verificados fila a fila)
+
+| Repo | ★ | Licencia (blob) | Qué copia | Casa con revisión del emisor | Retraso medido |
+| --- | --- | --- | --- | --- | --- |
+| [`alexprengere/neobase`](https://github.com/alexprengere/neobase) | 18 | **Apache-2.0** | `src/neobase/optd_por_public.csv` | **`HEAD` `d8d1ca110acc`, byte-idéntico** | **3 minutos** |
+| [`Travelin-ai/airline-codes`](https://github.com/Travelin-ai/airline-codes) | 0 | 🔴 **ninguna** | `optd_airlines.csv` | `acf7edd52776` (2026-11-08), **= `HEAD`** | **0 — el emisor lleva 36 días quieto** |
+| [`benct/iata-utils`](https://github.com/benct/iata-utils) | 24 | **MIT** | `data/optd_por_public.csv` y `data/optd_airline_best_known_so_far.csv` | `14bdfa18a807` (**2024-06-20**) y `7fd732203acd` (**2024-05-30**) | **2 años 177 días** y **2 años 198 días** |
+
+🥇 **Las CUATRO copias casan BYTE A BYTE con una revisión real del emisor ⇒ ningún consumidor modificó el
+valor.** La hipótesis `H3` de la nominación (*«las copias fueron MODIFICADAS, hace falta reconciliación»*)
+queda **REFUTADA 4/4**. Lo que hace falta es un **vigía de frescura**, no una reconciliación — y eso es
+exactamente lo que construye el `Patrón 76`.
+
+### Consumidores que NO vendorizan, dicho porque la diferencia cuesta dinero
+
+De **14 repositorios sondeados por árbol**, **3 vendorizan dato** y **11 sólo refieren al emisor** (descargan
+en tiempo de ejecución o enlazan). 🔴 **Dos entraron como falsos positivos de mi primer clasificador y se
+publican con su efecto medido:** [`antoncuranz/kompass`](https://github.com/antoncuranz/kompass) (2★, sin
+licencia) sólo tiene `transportation-api/internal/repo/opentraveldata/opentraveldata.go` —**un fichero Go en
+un directorio con el nombre del emisor**— y [`trep/opentrep`](https://github.com/trep/opentrep) (14★,
+**LGPL-2.1**, *Open Travel Request Parser*) sólo una herramienta `.py` y dos `test-optd-por-*.csv` de prueba.
+**2 de 4 ⇒ 50 % de falsos positivos.**
+
+⚠️ **`trep/opentrep` es LGPL-2.1 y es el parser de peticiones de viaje de referencia del vertical: enlazarlo
+dinámicamente es una cosa y empotrarlo es otra. No entra en un entregable sin decidirlo a propósito.**
+
+**Los once que sólo refieren**, con su `HEAD` medido: `Travelin-ai/airport-codes` (0★), `elipeF/airport-utils`
+(0★ MIT), `bgokden/airportsearch` (1★ MIT), `tuxy/airo` (3★ **GPL-3.0**), `xavierguihot/geobase`
+(**último commit 2019-04-15**), `ebastien/ti_refdata` (**2016-05-09**), `plane-watch/aerodex` (2★, sin
+licencia), `jaluebbe/FlightRoutes` (7★ **GPL-3.0**), `gugi-dev/ourflights`, `hatstand/triptych`,
+`antoncuranz/kompass`. 🔴 **Dos están muertos por fecha (2016 y 2019) y tres son GPL/LGPL.**
+
+### Los cimientos de dato, con la licencia en su escondite real
+
+**`R66-5` estableció que en un plano de DATOS el fichero `LICENSE` no es el sitio donde mirar. Se confirma:**
+
+| Repo | ★ | Insignia | Licencia real | Dónde está |
+| --- | --- | --- | --- | --- |
+| [`mwgg/Airports`](https://github.com/mwgg/Airports) | **814** | `MIT` | **MIT** (1.072 B, `685b4a7b0fba`, titular *mwgg*, 2014) | `LICENSE` |
+| [`datasets/airport-codes`](https://github.com/datasets/airport-codes) | 385 | 🔴 `NONE` | **ODC-PDDL-1.0** | `datapackage.json`, campo `licenses` |
+| [`ip2location/ip2location-iata-icao`](https://github.com/ip2location/ip2location-iata-icao) | 275 | 🔴 `NONE` | **CC-BY-SA-4.0** (copyleft **de dato**) | README, `## License` |
+| [`lxndrblz/Airports`](https://github.com/lxndrblz/Airports) | 247 | `CC-BY-SA-4.0` | **CC-BY-SA-4.0** | insignia y repo coinciden |
+| [`opentraveldata/opentraveldata`](https://github.com/opentraveldata/opentraveldata) | 301 | 🔴 `NONE` | **CC-BY-4.0** | README, `# Licensing` |
+
+🔴🔴 **Tres de los cinco cimientos son copyleft de dato o dominio público declarado FUERA de `LICENSE`, y
+`mwgg/Airports` —el único MIT limpio y el más estrellado con diferencia— es también el único cuya insignia
+basta.** ⇒ 🔧 **Regla operativa: en este vertical, ordenar por insignia produce exactamente la lista
+equivocada. Léase `datapackage.json`, el README y cualquier manifiesto.**
+
+**Cero código de terceros ejecutado: 28.ª pasada consecutiva, es política.** Todas las URL de esta sección
+reverificadas vivas con `git ls-remote` DESPUÉS de escribirlas.

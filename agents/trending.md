@@ -13,6 +13,50 @@ updated: 2026-12-14
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
 
+
+## 2026-12-14 — pasada 67 (plano de la VENDORIZACIÓN): el agente MCP de viaje más estrellado NO SE PUEDE USAR, y la insignia no lo dice
+
+**Lo nuevo de la semana, y es un veto, no un matiz.** El plano de agentes MCP de viaje se midió por bytes,
+no por insignia (obligación 10, **décima pasada consecutiva que caza algo**). El resultado ordena la tabla:
+
+| Agente | ★ | Insignia GitHub | **Licencia LEÍDA DEL BLOB** | ¿Globant puede construir encima? |
+| --- | --- | --- | --- | --- |
+| [`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl) | **102** | `NOASSERTION` | 🔴 **PolyForm Noncommercial 1.0.0** — `LICENSE` de **4.623 B**, `sha256₂₄ 26d46f7a8acabe04f413dae0` | 🔴 **NO. Prohibición de uso comercial** |
+| [`skarlekar/mcp_travelassistant`](https://github.com/skarlekar/mcp_travelassistant) | 63 | `MIT` | MIT | ✅ sí |
+| [`prakashsanker/flights-mcp-server`](https://github.com/prakashsanker/flights-mcp-server) | 9 | `NONE` | sin fichero de licencia | 🔴 no, sin permiso expreso |
+| [`tanayshah11/travel-mcp-server`](https://github.com/tanayshah11/travel-mcp-server) | 5 | `NONE` | sin fichero de licencia | 🔴 no |
+| [`Spoofkapoof/travel-mcp-server`](https://github.com/Spoofkapoof/travel-mcp-server) | 4 | `MIT` | MIT | ✅ sí |
+| [`ppiova/TravelMCP`](https://github.com/ppiova/TravelMCP) | 3 | `NONE` | sin fichero de licencia | 🔴 no (además, datos de muestra y reserva simulada) |
+| [`stevenmichiels/travel-mcp`](https://github.com/stevenmichiels/travel-mcp) | 0 | `MIT` | MIT | ⚠️ sí, pero el propio repo se declara *«snapshot of 0.3.1, not maintained»* |
+
+🔴🔴 **`trvl` es el agente MCP de viaje MÁS ESTRELLADO que esta KB ha medido —102★, un binario Go único,
+vuelos/hoteles/trenes/coches/ferris, sin claves de API— y es NONCOMMERCIAL.** La insignia de GitHub dice
+`NOASSERTION`, que un listado automático traduce como *«licencia por determinar»*. **El blob dice
+`PolyForm Noncommercial 1.0.0`, que es una prohibición expresa.** ⇒ 🥇 **OCTAVA causa de desacuerdo
+insignia/blob de esta flota, y la SEGUNDA que falla RESTRICTIVAMENTE** (la primera fue
+`Albabit/MixMyCloud` en `retail`, un aviso propietario dentro de un fichero llamado `LICENSE`).
+**`NOASSERTION` sigue teniendo dos causas que piden respuestas OPUESTAS: cuerpo permisivo con salvedad
+(usable) o prohibición (inusable). LÉASE EL BLOB, EN LAS DOS DIRECCIONES.**
+
+⚠️ **Y el sesgo de selección que esto deja al descubierto: si un estudio ordena este plano POR ESTRELLAS y
+coge el primero, coge justo el único que no puede usar.** De las 7 filas, **3 son usables** (2 MIT vivas y
+1 MIT abandonada por declaración propia), **3 no tienen fichero de licencia** y **1 lo prohíbe**.
+**3 de 7 ⇒ el 57 % de la cabeza de este plano no es material de cliente**, y ninguna insignia lo dice.
+
+**Dependencia de terceros, que es el otro veto.** `Spoofkapoof/travel-mcp-server` corre sobre **Amadeus y
+AviationStack**; `stevenmichiels/travel-mcp` sobre **SerpAPI**; `tanayshah11/travel-mcp-server` **raspa
+hoteles con Playwright**. ⇒ **ninguno de los siete reserva de verdad**: buscan. La reserva sigue siendo del
+proveedor, y eso es coherente con lo que `intel/trends.md` mide este ciclo sobre la brecha
+*planificar ↔ reservar*.
+
+🔧 **Lo que se lleva un estudio a una conversación de cliente:** el plano MCP de viaje tiene **cabeza
+inusable y cuerpo sin licencia**, de modo que el punto de partida defendible es
+**`skarlekar/mcp_travelassistant` (63★, MIT)** o **`Spoofkapoof/travel-mcp-server` (4★, MIT)** —
+y el valor que Globant añade no es el servidor MCP, que es barato, sino **el dato de referencia por debajo**,
+que es donde esta pasada encontró el problema real (`intel/trends.md` §497–§503).
+
+**Cero código de terceros ejecutado: 28.ª pasada consecutiva, es política.** Las 7 URL de la tabla
+verificadas vivas con `git ls-remote --symref` (obligación 15, **la única prueba de existencia aceptable**).
 ## 2026-12-14 — pasada 66 (plano de las DOS SERIALIZACIONES del mismo valor): el co-commit NO protege, y los 7 desacuerdos están CONGELADOS
 
 **Lo nuevo de la semana.** La 65 nominó la ley *«un emisor, un valor, dos serializaciones paralelas que él

@@ -9019,3 +9019,92 @@ es. Se vende al **integrador** y al equipo de plataforma, y cabe en un día de t
 uno** (`flight api openapi specification` = 1 repositorio en todo GitHub, `hotel booking openapi spec` = 2,
 y cuatro repos candidatos de datos de referencia revisados por árbol sin gemelos). **El patrón es sólido; su
 base empírica en este vertical es estrecha y se dice así.**
+
+## Patrón 76 — Vigía de frescura del dato de referencia: fijar la revisión del emisor POR FICHERO y cuarentenar las BAJAS aparte de las ALTAS
+
+**Problema que resuelve, medido y no supuesto (pasada 67, `intel/trends.md` §497–§502).** Cualquier producto
+de viaje —un servidor MCP, un PMS, un back-office de agencia— resuelve códigos IATA contra una tabla de
+referencia que casi siempre está **vendorizada**: una copia del CSV del emisor dentro del propio árbol. Esta
+KB midió esa copia en tres consumidores reales y encontró que **una puede llevar 2 años y 177 días de retraso
+sin que nada lo señale**, que **el 58,7 % del catálogo cambió en ese tiempo**, y que **128 claves que la copia
+todavía sirve YA NO EXISTEN en el emisor**.
+
+🥇 **Y lo que hace falta NO es una reconciliación: es una compuerta.** Las **4 copias medidas casan BYTE A BYTE
+con una revisión real del emisor** ⇒ ningún consumidor modificó el valor (`R67-2`, `H3` refutada 4/4). **Un
+`git pull` del emisor no destruiría trabajo local en ninguno de los tres casos.** Eso abarata el patrón
+enormemente y hay que decirlo de entrada.
+
+### El cableado, concreto, con los repos nombrados
+
+1. **Emisor:** [`opentraveldata/opentraveldata`](https://github.com/opentraveldata/opentraveldata) (**301★**,
+   **CC-BY-4.0 declarada SÓLO en el README**, `HEAD` del 2026-12-14). Ficheros normativos:
+   `opentraveldata/optd_por_public.csv` (13,3 MB, 20.950 filas, 51 col.),
+   `opentraveldata/optd_airline_best_known_so_far.csv` (201 KB, 1.336 filas),
+   `opentraveldata/optd_airlines.csv` (282 KB, 1.736 filas).
+2. **Lector:** [`alexprengere/neobase`](https://github.com/alexprengere/neobase) (**18★, Apache-2.0**) —
+   permisiva, sin dependencias, y **ya trae el gancho que el patrón necesita**: `OPTD_POR_FILE` y
+   `OPTD_POR_URL` permiten cargar en vivo del emisor en lugar de la copia empotrada. **No hay que parchearlo.**
+3. **Fijación POR FICHERO, que es el requisito que casi todos se saltan.** Guárdese, **por cada fichero**, el
+   `sha256` del blob **y el oid de la revisión del emisor con la que casa**, no una fecha de sincronización:
+
+   ```
+   optd_por_public.csv      sha256=f84ba153d6ad…  rev=d8d1ca110acc  fecha_emisor=2026-12-14T13:56
+   optd_airlines.csv        sha256=2714987c6818…  rev=acf7edd52776  fecha_emisor=2026-11-08T12:05
+   ```
+
+   🔴 **Por qué por fichero y no por repo:** `benct/iata-utils` vendorizó **dos ficheros en el MISMO commit** y
+   vienen de **revisiones del emisor separadas por 21 días** (`R67-3`). **Un campo «última sincronización» a
+   nivel de repositorio da la misma fecha a los dos y es falsa para uno.** El control está hecho: el fichero de
+   aerolíneas tenía **una sola revisión** en esa ventana, así que el consumidor sí cogió lo último — **el
+   retraso era del emisor.**
+4. **Compuerta en el `build`,** que compara la copia contra el emisor **por filas emparejadas por clave**
+   (`compose/pasada67_comparador.py`, que es el instrumento real de esta medición, no pseudocódigo):
+   - clave POR = `(iata_code, location_type, geoname_id)`, clave aerolínea = `pk`, separador `^`;
+   - **tres cubos SEPARADOS, y aquí está el patrón:** `ALTAS` (sólo en el emisor), `BAJAS` (sólo en la copia) y
+     `CHURN` (clave en ambos, ≥1 celda distinta);
+   - `ALTAS` pasa sola; **`BAJAS` va a CUARENTENA y pide aprobación humana**; `CHURN` se clasifica por columna.
+
+### Las tres reglas que hacen que este patrón no se degrade
+
+- 🔧 **El recuento de filas NO es un indicador de frescura: es el peor que hay.** En el corte medido daba
+  `363 − 128 = +235` netas sobre 20.713, **un +1,1 %**, mientras la verdad eran **12.079 filas cambiadas**.
+  **El churn en sitio supera a las altas 33×.** Quien vigile por `wc -l` no verá nunca el modo dominante.
+- 🔧 **Clasifíquese el churn por COLUMNA o el vigía será ruido y se apagará.** `page_rank` (33,6 %) y
+  `moddate` (20,6 %) son **el 54,2 %** de las celdas cambiadas y **no son identidad del aeropuerto, son
+  metadatos de proceso**. Sepárese *identidad* (códigos, nombre, país, `validity_to`) de *proceso*
+  (`page_rank`, `moddate`): es la diferencia entre una alerta diaria que nadie lee y una mensual que sí.
+- 🔧 **La aserción de unicidad de clave debe conocer la trampa del `geoname_id = 0`.** El fichero **vigente**
+  del emisor trae **una colisión** (`TRP`, *Tree Point*, dos filas que sólo difieren en `date_until`), y
+  colisiona **porque `geoname_id` vale `0`**, que ahí significa *«no hay identificador»*. **Y el recuento de
+  colisiones no es monótono: 0 en 2024, 1 desde febrero de 2025, 3 en agosto de 2026, 1 hoy** (`FRU` y `GUA`
+  aparecieron y se arreglaron). ⇒ 🥇 **Un consumidor que asserte unicidad el día que copia PASA O FALLA SEGÚN
+  QUÉ DÍA COPIÓ. La compuerta tiene que tolerar la colisión conocida y alertar de las nuevas, no abortar.**
+
+### La cláusula de licencia, que no es opcional en este patrón
+
+⚠️ **El dato es CC-BY-4.0 y el término vive SÓLO en el README del emisor. Un README no se vendoriza.** De los
+tres consumidores medidos, **sólo uno reproduce el aviso** —y es el que lleva dos años y medio de retraso—;
+los otros dos **nombran la fuente pero no licencian** (`R67-6`). 🔧 **Por eso el patrón copia el aviso de
+licencia AL MISMO DIRECTORIO donde copia el CSV, junto al fichero de fijación. Es la única disposición que
+sobrevive a un `curl`.** Nombrar la fuente **no** es cumplir CC-BY.
+
+### Lo que este patrón NO hace, dicho antes de que lo pregunte un cliente
+
+- **No es una idea original y no se vende como tal.** [`Travelin-ai/airline-codes`](https://github.com/Travelin-ai/airline-codes)
+  (**0★**) ya escribe en su README que guarda el snapshot *«so upstream changes show in the diff»*. **Lo
+  vendible es lo que ese repo no tiene:** clasificación por columna, cuarentena de bajas, fijación por fichero
+  y la aserción de clave con la trampa conocida.
+- **No detecta copias que nadie puede ver.** La búsqueda de código **sólo indexa ficheros pequeños**: el CSV de
+  12,6 MB de `benct` **no aparece** y el de 172 KB del **mismo commit** sí (`R67-1`). Un inventario de
+  vendorizaciones hay que hacerlo **leyendo árboles con `ls-tree`**, no buscando.
+- **No arregla el dato del emisor.** `TRP` lleva **23 meses** duplicado. El patrón lo tolera y lo documenta; no
+  lo corrige.
+
+### Portabilidad, que es lo que lo hace vendible fuera del viaje
+
+El patrón **no depende de OPTD ni de la aviación**. Pide sólo: *(a)* un emisor con histórico público,
+*(b)* un fichero tabular con clave declarable, *(c)* un consumidor que guarde una copia. Vale igual para un
+nomenclátor geográfico, un catálogo de productos regulado o una tabla de tipos impositivos. 🔧 **Lo único que
+hay que medir en cada caso nuevo es el RITMO DE CAMBIO DEL EMISOR POR FICHERO** —aquí: el POR cambia a diario
+y `optd_airlines.csv` lleva 36 días quieto— **porque ese ritmo, y no la diligencia del consumidor, es lo que
+fija cada cuánto corre la compuerta.**
