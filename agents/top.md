@@ -5593,3 +5593,49 @@ veces para Eurostat (`ano-kuhanathan`, `cyanheads`) y ninguna para el turismo co
 doce expone `tour_occ_*` como herramienta nombrada; todos exponen *«el catálogo»*. **La especialización
 vertical de este plano está vacante, y es barata: son 526 ficheros de código los que ya citan `tour_occ_nin` a
 mano.**
+
+## Pasada 73 (2026-12-14) — la capa de agente sobre el dato de tráfico por carretera: DATEX II (EMEA) y WZDx (North America)
+
+La pasada 72 nominó la ley y dejó el ejemplo libre: *cuando el organismo oficial publica su propio adaptador en
+un espacio donde ya publicaban terceros, ¿los desplaza, los complementa, o no causó nada?* El plano elegido por
+medición es **DATEX II** —el estándar europeo de información de tráfico por carretera (CEN/TS 16157 · EN 16157),
+exigido por la **Directiva 2010/40/UE** y sus reglamentos delegados **885/2013** (estacionamiento de camiones),
+**886/2013** (información mínima universal sobre seguridad vial) y **2022/670** (información de tráfico en tiempo
+real), a través de los **Puntos de Acceso Nacionales (NAP)**— contra su análogo norteamericano **WZDx** (*Work
+Zone Data Exchange*, USDOT).
+
+**Todas las licencias de esta tabla están leídas POR BYTES** (`git cat-file`), no por insignia, y cada URL está
+verificada con `git ls-remote` **antes** de escribirse: **60 de 60 vivas**, **2 de 2 controles inventados
+muertos**. Las fechas salen del **canal `git`** (`git log --reverse`), nunca de un README ni de un *release*.
+
+| Agente / adaptador | Qué hace | Licencia leída por bytes | Vida medida (`git log`) | Región |
+| --- | --- | --- | --- | --- |
+| [`malkreide/swiss-road-mobility-mcp`](https://github.com/malkreide/swiss-road-mobility-mcp) | **servidor MCP** de movilidad vial suiza: tráfico DATEX II, recarga eléctrica, aforos y vehículos compartidos | **MIT**, 1.069 B / `ac1fc40e61a6` | 2026-03-04 → 2026-12-12, **344 commits, vivo** | EMEA |
+| [`KFergusonUK/StreetWorks-SDK`](https://github.com/KFergusonUK/StreetWorks-SDK) | SDK Python de obras en vía pública bajo un modelo común (las cuatro naciones del RU) | **MIT**, 1.071 B / `65814b6403c1` | 2026-07-02 → 2026-10-28, **248 commits** | EMEA |
+| [`Graphmasters/nap-roadworks-viewer`](https://github.com/Graphmasters/nap-roadworks-viewer) | visor en navegador de *feeds* DATEX II de obras y cortes **de los NAP**, sin servidor | **Apache-2.0**, 11.358 B / `cfc7749b96f6` | 2026-11-09 → 2026-12-10, **95 commits, vivo** | EMEA |
+| [`juherr/datex4j`](https://github.com/juherr/datex4j) | *toolkit* Java moderno para DATEX II v2/v3: análisis, serialización, validación y API de modelo | **Apache-2.0**, 11.357 B / `c71d239df917` | 2026-07-23 → 2026-07-25, 102 commits | EMEA |
+| [`harshal0001/datex2-road-weather-adapter`](https://github.com/harshal0001/datex2-road-weather-adapter) | convierte el dato meteorológico vial de Baviera (estaciones SWS, DWD, LoRaWAN) a XML validado por XSD | **MIT**, 1.072 B / `1d74f8dd485f` | 2026-06-14 → 2026-11-15, 24 commits | EMEA |
+| [`datex2-tools/datex2-xml2json`](https://github.com/datex2-tools/datex2-xml2json) | convierte DATEX II XML a JSON y **GeoParquet** | **EUPL**, 13.818 B / `15ccc20698d9` (`LICENSE.md`, remarkdownizada) | 2026-03-09 → 2026-12-14, **146 commits, vivo hoy** | EMEA |
+| [`ai4mobility/WZDx-Tools`](https://github.com/ai4mobility/WZDx-Tools) | herramientas de IA para consumir *feeds* WZDx | **MIT**, 1.082 B / `57a9b5634f13` | 2026-11-06 → 2026-11-23, nuevo | North America |
+| [`ibi-group/IBI.WZDx`](https://github.com/ibi-group/IBI.WZDx) | modelos y utilidades para **producir y consumir** WZDx (consultora) | **MIT**, 1.066 B / `302f7691c7de` | 2022-08-19 → 2025-05-27, 6 commits | North America |
+| [`vegvesen/datex-client`](https://github.com/vegvesen/datex-client) | 🥇 **el adaptador que SÍ firmó una agencia**: cliente DATEX de la **Statens vegvesen** (Administración Noruega de Carreteras) | **MIT**, 1.073 B / `423a697fe094`, titular *«Statens vegvesen»* | 2019-10-29 → **2021-08-19**, **18 commits, MUERTO** | EMEA |
+| [`ducminhquan/datex2-ts`](https://github.com/ducminhquan/datex2-ts) | tipos TypeScript de DATEX II | MIT (insignia; **sin blob leído** — se declara) | 2026-08-20, **7 commits en un día** | EMEA |
+
+### Lo que esta tabla dice y la insignia no
+
+🥇🥇 **El adaptador firmado por la agencia es el repositorio MÁS MUERTO de la tabla.** La
+`Statens vegvesen` publicó un cliente DATEX bajo MIT en 2019 —en plena era de terceros, cinco años después del
+primer tercero— y lo dejó en **18 commits** y **2★** en 2021. Mientras tanto el repositorio **más vivo de todo
+el plano** también es de una agencia: **`tmfg/digitraffic-road`** (Fintraffic, Finlandia), **5.083 commits**,
+último el **2026-12-11**. **Las dos son oficiales, de la misma región, del mismo estándar y de la misma
+década.** Lo que las separa no es la firma: es si el repositorio **es el sistema que la agencia hace funcionar**
+o una publicación lateral. Véase `R73-1` en `intel/trends.md`.
+
+⚠️ **`ducminhquan/datex2-ts` trae un commit de `noreply@anthropic.com`** entre sus 7: es un repositorio
+escrito con asistencia de IA, de un solo día, y se cita **con esa etiqueta puesta** y sin blob de licencia
+leído. No se importa sin leerlo.
+
+🔴 **No hay fila de agente firmada por agencia de APAC, LATAM ni North America sobre DATEX II**, porque DATEX II
+es una norma europea: **0 de 46** repositorios de la población `datex2` llevan dueño no europeo con firma de
+agencia. Eso **no** es un hueco de capacidad regional, y la sección de mercado lo demuestra con controles dentro
+de cada región.

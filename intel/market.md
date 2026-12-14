@@ -3160,6 +3160,38 @@ que empujaría hacia un estándar único en lugar del mosaico estatal. ⚠️ **
 afirmación de prensa secundaria sobre una guía de la FTC de enero y una cifra de WTTC de 43.000 M USD: **no se
 publica lo que no se pudo confirmar.**
 
+### Añadido pasada 73 (2026-12-14) — North America: la agencia publicó la NORMA MISMA, en dominio público y primero, y por eso aquí el adaptador de agencia sí sostiene carga
+
+**El orden de llegada está medido y es el inverso del europeo.** En el plano de obras viales, el repositorio
+fundacional es [`usdot-jpo-ode/wzdx`](https://github.com/usdot-jpo-ode/wzdx) —la especificación **WZDx** del
+USDOT— con **primer commit el 2018-12-03**, **1.605 commits**, **113★** y licencia **CC0-1.0** leída por bytes
+(7.048 B / `a2010f343487`). **No hay ningún tercero anterior a él en la población de 39 repositorios del token
+`wzdx`.** La agencia llegó primero.
+
+| Lo que vino después | Quién | Licencia (bytes) | `git log` |
+| --- | --- | --- | --- |
+| [`CDOT-CV/Work_Zone`](https://github.com/CDOT-CV/Work_Zone) | **Colorado DOT** | MIT, 1.048 B / `2f97a5ba9ad5` | 2020-12-21 → **2026-04-13**, **869 commits** |
+| [`WSDOT/wzdx.models`](https://github.com/WSDOT/wzdx.models) | **Washington State DOT** | CC0-1.0, 7.048 B / `a2010f343487` (byte-idéntica a la federal) | 2022-05-19 → **2026-10-29**, 102 commits |
+| [`ibi-group/IBI.WZDx`](https://github.com/ibi-group/IBI.WZDx) | consultora | MIT, 1.066 B / `302f7691c7de` | 2022-08-19 → 2025-05-27, 6 commits |
+| [`ai4mobility/WZDx-Tools`](https://github.com/ai4mobility/WZDx-Tools) | persona física | MIT, 1.082 B / `57a9b5634f13` | 2026-11-06 → 2026-11-23, **0★** |
+
+🥇 **La oportunidad, y es de licencia antes que de producto.** CC0-1.0 es **dominio público**: el esquema WZDx
+se puede incorporar a un producto cerrado de cliente **sin obligación de publicar nada**. Es la base más libre
+de todo este vertical, y contrasta exactamente con el modelo oficial europeo, que **no tiene fichero de
+licencia**. Para una propuesta en North America, *«construimos sobre la norma oficial»* es literalmente cierto
+y jurídicamente barato.
+
+🔴 **El hueco, medido:** la capa de **IA sobre WZDx tiene 0★ y tres semanas de vida**
+(`ai4mobility/WZDx-Tools`, 2026-11-06). Hay norma madura, hay DOT estatales produciendo *feeds* desde hace seis
+años, y **la capa agéntica encima está vacía**. Es el orden de aparición más favorable que un estudio puede
+pedir: dato estable abajo, nada arriba.
+
+**Contexto de adopción (fuente secundaria, prensa sectorial y consultoría — no verificada por bytes):** Deloitte
+sitúa el uso de IA generativa para planificar viajes en **25 % en 2026 frente a 15 % en 2025** sobre una encuesta
+de **4.003 personas**, y las plataformas de IA independientes son el canal más usado (**64 %** de quienes usan
+IA). En regulación, la Casa Blanca publicó en **marzo de 2026** recomendaciones legislativas para un marco
+federal único de IA, que apuntan a **menos fragmentación** que en EMEA.
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -6317,6 +6349,44 @@ usando IA para planificar y **50 %** abiertos a reservar alojamiento con ella; e
 🥇 **Esa tercera barrera es literalmente este plano:** el dato oficial está publicado y gratis, y lo que falta es
 la capa que lo conecta.
 
+### Añadido pasada 73 (2026-12-14) — EMEA: la región donde el organismo oficial llegó NUEVE AÑOS tarde, publicó un documento sin licencia, y el ecosistema se resembró solo
+
+**La cronología completa del plano DATEX II, fechada por `git log` y no por memoria:**
+
+| Era | Quién | Ventana medida | Estado hoy |
+| --- | --- | --- | --- |
+| **Ola 1 de terceros** (15 repos, incluido un instituto público checo) | personas, consultoras, un *open summer of code* | 2014-09-12 → 2022-12-13 | 🔴 **muerta al 100 %: 0 de 15 con algún commit posterior al 2023-06-07.** Mediana del último commit: **2018-10-25** |
+| **Adaptador de agencia** | [`vegvesen/datex-client`](https://github.com/vegvesen/datex-client), **Statens vegvesen** | 2019-10-29 → 2021-08-19 | 🔴 **muerto**, 18 commits, 2★, MIT 1.073 B / `423a697fe094` |
+| **Sistema de agencia en producción** | [`tmfg/digitraffic-road`](https://github.com/tmfg/digitraffic-road), **Fintraffic** | 2016-01-25 → **2026-12-11** | 🥇 **vivo**, **5.083 commits**, EUPL 13.827 B / `6fc9e709ccbf` |
+| **Organismo de normalización** | [`DATEX-II-EU/*`](https://github.com/DATEX-II-EU/Extensions) | 2023-06-07 → 2026-07-30 | ⚠️ vivo pero **sin fichero de licencia** en el modelo ni en las extensiones |
+| **Ola 2 de terceros** (10 repos) | gente **completamente distinta** a la ola 1 | 2025-02-19 → **2026-12-14** | ✅ **viva**, MIT y Apache-2.0 leídas por bytes |
+
+🥇🥇 **La oportunidad europea no es construir el adaptador: es ser el que lo MANTIENE.** Esta región demostró
+dos veces que el adaptador aparece y se muere —una ola entera de terceros y el cliente oficial noruego— y que
+lo único que sobrevive una década es **el repositorio que es el servicio**. Un estudio que ofrezca *«el
+adaptador»* está ofreciendo el artefacto con la mortalidad más alta del plano; el que ofrezca **operación y
+soporte del *feed* del NAP** ofrece lo único que allí ha durado.
+
+🔴 **El riesgo jurídico que hay que poner en la primera página de la propuesta:** el **modelo UML oficial de
+DATEX II y sus extensiones no tienen licencia** (`git ls-tree -r HEAD` sobre clon `--filter=blob:none`). No se
+construye sobre ellos: se consumen **los XSD que publica cada NAP** y se cita el modelo como referencia. En la
+misma región, Fintraffic publica bajo **EUPL**, que es copyleft con cláusula de compatibilidad: desplegarlo y
+extenderlo está bien, **publicar una derivada es obligatorio**, y eso se decide antes de escribir código.
+
+⚠️ **Y el aviso de identidad:** [`datex2-tools`](https://github.com/datex2-tools/datex2-xml2json) **parece una
+organización oficial y no lo es** —sus committers son `mfdz.de` y `binary-butterfly.de`, sociedad civil
+alemana— y [`napcore-tools`](https://github.com/napcore-tools/web-awesome_napcore_tools) **sí es oficial**
+(NAPCORE, titular literal de su MIT) pero **lo construye un contratista**: 358 de 372 commits salen de
+`tamtamresearch.com`. **El nombre de la organización no acredita a nadie; el correo del committer sí.**
+
+**Contexto de adopción (fuente secundaria, prensa sectorial — no verificada por bytes):** Marriott Bonvoy,
+sobre **más de 22.000 adultos en 11 mercados**, reporta que **más de la mitad** de los viajeros EMEA ya usaron
+IA para planificar; las *startups* europeas de IA de viaje levantaron **158 M USD en los tres primeros
+trimestres de 2026**; y entre hoteleros los frenos son **privacidad y seguridad del dato (46 %)**, **coste
+(42 %)** e **integración con sistemas heredados (40 %)**. En regulación, el **Reglamento de IA de la UE** entra
+en plena aplicación, lo que hace de EMEA la región con la carga de cumplimiento más alta y, por eso mismo, con
+la demanda de trazabilidad más alta.
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -9231,6 +9301,39 @@ el volumen de pedidos asistidos por su TripGenie **~400 % interanual**. 🔴 **R
 búsqueda no devolvió regulación de IA específica para viaje en la región; el único acto de aplicación relevante
 es **la multa de ~763 M USD a Trip.com Group por el regulador de mercado chino (julio de 2026)**, que es **derecho
 de competencia, no de IA**. **Se escribe el hueco en vez de dejar el silencio, que se lee igual que cobertura.**
+
+### Añadido pasada 73 (2026-12-14) — APAC: la región con las API oficiales más usadas del mundo y CERO adaptadores firmados por agencia — toda la capa la sostienen voluntarios
+
+**El token DATEX II devuelve `datex australia` = 1 y `vics japan traffic` = 0 repositorios**, porque DATEX II es
+una norma europea: su ausencia aquí es una **frontera de estándar**, no una carencia. Lo que sí hay, medido
+sobre las API oficiales de la región, es un ecosistema grande **y enteramente NO oficial**:
+
+| Repositorio | Sobre qué API oficial | Licencia (insignia) | ★ |
+| --- | --- | --- | --- |
+| [`ksharma-xyz/KRAIL`](https://github.com/ksharma-xyz/KRAIL) | **Transport for NSW** (Australia) | Apache-2.0 | **38** |
+| [`kaihendry/ltabus`](https://github.com/kaihendry/ltabus) | **LTA DataMall** (Singapur) | MIT | **34** |
+| [`Codestian/ha-lta`](https://github.com/Codestian/ha-lta) | LTA DataMall | MIT | **32** |
+| [`InfiniteUnion/lta-rs`](https://github.com/InfiniteUnion/lta-rs) | LTA DataMall | MIT | **22** |
+| [`yuhui/landtransportsg`](https://github.com/yuhui/landtransportsg) | LTA DataMall — se declara ***«Unofficial»*** en su propia descripción | GPL-3.0 | 6 |
+
+🥇🥇 **El contraste que vende: la cabeza de APAC tiene MÁS estrellas que todo el plano DATEX II europeo junto.**
+El máximo europeo de la población `datex2` (46 repositorios) es **11★**; aquí hay cuatro repositorios entre 22★
+y 38★ sobre **dos** API oficiales. **Las agencias publican el dato y no publican el adaptador; los adaptadores
+los firman personas**, y uno de ellos lleva la palabra *«unofficial»* en la descripción.
+
+🥇 **La oportunidad, y es la más limpia de las cuatro regiones:** existe dato oficial de calidad, existe demanda
+probada (hay cuatro adaptadores de voluntario con tracción real) y **no existe un adaptador con soporte
+contractual: 0 de los 5 de la cabeza leída lo firma una agencia o un proveedor**. Un adaptador mantenido, con
+SLA y trazabilidad, sobre LTA DataMall o TfNSW, no compite con nadie: **sustituye un riesgo que hoy el cliente
+asume sin saberlo**, porque su producción depende del tiempo libre de un voluntario.
+
+**Contexto de adopción (fuente secundaria, prensa sectorial y encuestas de proveedor — no verificada por
+bytes):** Booking.com sitúa en **64 %** los viajeros APAC que usan IA al planificar o durante el viaje; Expedia
+reporta **79 %** de las empresas de viaje de la región usando IA hoy y **97 %** con intención de usarla;
+Trip.com declara un crecimiento de **~400 % interanual** en volumen de pedidos asistidos por IA. En regulación
+la señal más dura no es una ley de IA sino de competencia: **multa de 763 M USD a Trip.com Group** por el
+regulador chino (julio de 2026). **Hueco declarado: la búsqueda no devolvió ninguna norma de IA específica de
+viajes para APAC** — se escribe como hueco y no como cobertura.
 
 ### LATAM
 
@@ -12409,6 +12512,41 @@ por tipo de cambio y no por más viajeros**. 🔴 **Regulación: hueco declarado
 devolvió regulación de IA específica para viaje en LATAM**; el proyecto brasileño **PL 2338** sigue sin aprobarse
 y esta KB ya lo registra sin reabrir el plano. **Se escribe el hueco: la región adopta antes de que exista la
 regla, que es exactamente el riesgo que un cliente de la región necesita oír.**
+
+### Añadido pasada 73 (2026-12-14) — LATAM: cero en el plano europeo, y el control DENTRO de la región demuestra que la causa es la frontera de la norma, no la capacidad
+
+**El cero, con su listado crudo (obligación 9) y su control intra-región al lado (obligación 10).** Sobre la
+población de **46** repositorios del token `datex2`, los firmados por dueño latinoamericano son **0**; y los
+tokens propios de la región en este plano devuelven: `datex brasil` **0**, `uoct chile` **0**.
+
+**El control, que dispara e invierte la lectura fácil:**
+
+| Token de control | Población | Qué hay de verdad |
+| --- | --- | --- |
+| `ibge dados abertos` | **56** | la región publica dato oficial a escala |
+| `transito dados abertos` | **18** | 🥇 [`codigourbano/ocorrencias-transito-pmsp`](https://github.com/codigourbano/ocorrencias-transito-pmsp), **13★**: ocurrencias de tránsito de la ciudad de São Paulo, dato abierto real |
+| `dnit rodovias` | **6** | [`pauloneves/dnit_contagem`](https://github.com/pauloneves/dnit_contagem): descarga los **aforos de vehículos de las carreteras federales** brasileñas |
+| `capufe` | **22** | 🔴 **0 de 4 en plano**: el operador federal de autopistas de México comparte token con [`vnt87/capufeed`](https://github.com/vnt87/capufeed), un diario de tomas de un bebé |
+
+🥇🥇 **Conclusión que mata el argumento perezoso: LATAM sí construye adaptadores de dato vial —São Paulo con
+13★, los aforos del DNIT— y no construye DATEX II porque DATEX II no la obliga a nada.** La ausencia es una
+**frontera jurisdiccional**, y la prueba está dentro de la propia región: la misma gente que no escribe DATEX II
+escribe el consumo del dato de tránsito de su ciudad.
+
+🥇 **La oportunidad, por tanto, se invierte respecto de EMEA:** aquí no hay norma de formato que cumplir, así
+que **el esquema se elige**. Y hay dos esquemas maduros y libres a elegir: **WZDx bajo CC0-1.0** (dominio
+público, incorporable a producto cerrado) y **DATEX II**, cuyo modelo oficial **no tiene licencia**. Para un
+cliente latinoamericano que empiece de cero, **CC0 es la respuesta por escrito**, y esa recomendación se puede
+defender con el byte del fichero (`7.048 B / a2010f343487`) y no con una opinión.
+
+**Contexto de adopción (fuente secundaria, informes de mercado y prensa — no verificada por bytes):** un
+informe de mercado proyecta la IA en turismo de la región de **93,7 M USD (2024) a 372,6 M USD (2029)**, un
+**25,9 % CAGR**; un estudio patrocinado por Booking.com sitúa a la región **primera del mundo en familiaridad
+con IA (89 %)**. Del lado oficial hay dos despliegues concretos: **MINCETUR y PROMPERÚ** integraron un
+asistente conversacional de viaje en la plataforma oficial **Peru.travel** (abril de 2026), presentado como el
+primero oficial de Sudamérica, y la **Chile Travel App** incorpora asistente con información personalizada.
+🔴 **Hueco declarado: la búsqueda no devolvió ninguna norma de IA específica de viajes para LATAM.** Es un hueco
+informado, no cobertura.
 
 ## Posicionamiento Globant
 
@@ -15962,3 +16100,67 @@ convertiría en primarias las dos filas 🟡 centrales de esta tabla.**
 🔴 **`G72-3`:** `atanasster/electionsbg` entró en el censo de consumidores por `search/code` pero **su código no
 se llegó a leer por bytes** —el lote de lectura excedió el tiempo y se mandó a segundo plano—, así que **se cita
 por su ruta de fichero, no por su contenido**.
+
+## Market size — addendum de la pasada 73 (información de tráfico por carretera: DATEX II y WZDx)
+
+**Lo que esta pasada puede dimensionar con lo que midió, y lo que no.** No se descargó ninguna respuesta de API
+de agencia (ningún host primario resuelve, `G73-1`), así que **no hay cifra de mercado primaria**. Lo que sí hay
+es el tamaño del **plano de oferta abierta**, que es lo que decide si un estudio entra a construir o a mantener:
+
+| Magnitud | Medida | Canal |
+| --- | --- | --- |
+| Repositorios del token `datex2` | **46** | `search/repositories` |
+| Ficheros que escriben el espacio de nombres DATEX II | **37.792** | `search/code` `"datex2.eu/schema"` |
+| Repositorios distintos en la cabeza de 100 de ese censo | **21** | enumerados uno a uno |
+| Repositorios del token `wzdx` (North America) | **39** | `search/repositories` |
+| Commits del repositorio más vivo del plano (Fintraffic) | **5.083** | `git rev-list --count` |
+| Commits del adaptador firmado por agencia que murió (Statens vegvesen) | **18** | `git rev-list --count` |
+| Estrellas de la especificación oficial WZDx (CC0) | **113** | `search/repositories` |
+| Estrellas máximas de toda la población `datex2` | **11** | `search/repositories`, orden por estrellas |
+
+🥇 **La ratio que ordena la propuesta: 113★ para la norma publicada en dominio público por la agencia
+norteamericana contra 11★ como techo de los 46 repositorios del plano europeo.** No mide calidad de norma: mide
+**sobre qué se puede anclar**. Y el denominador que hay que decir en voz alta es el segundo: **37.792 ficheros
+escriben DATEX II**, así que la demanda existe — lo que no existe es un punto de anclaje licenciado.
+
+## Regional-insert pointer — pasada 73
+
+Los cuatro bloques regionales de esta pasada están **dentro** del ancla `## Opportunities by region` (que
+aparece **exactamente una vez** en este fichero), al final de su región y verificados caminando hacia **arriba**
+hasta su encabezado de región:
+
+| Región | Encabezado insertado | Hallazgo de una línea |
+| --- | --- | --- |
+| **North America** | `### Añadido pasada 73 … la agencia publicó la NORMA MISMA` | la agencia llegó **primero** (2018-12-03) y en **CC0-1.0**; la capa de IA encima tiene **0★ y tres semanas** |
+| **EMEA** | `### Añadido pasada 73 … llegó NUEVE AÑOS tarde` | ola 1 muerta (**0 de 15** con commits post-2023), oficial sin licencia, ola 2 viva y de gente nueva |
+| **APAC** | `### Añadido pasada 73 … CERO adaptadores firmados por agencia` | **38★ · 34★ · 32★ · 22★** sobre API oficiales, **0 de 5** firmados por agencia |
+| **LATAM** | `### Añadido pasada 73 … el control DENTRO de la región` | `datex2` **0 de 46**, y el control dispara: São Paulo **13★**, aforos del DNIT, `ibge` **56** |
+
+## Citability & gaps — addendum de la pasada 73
+
+**Citable como primario (canal `git`, bytes leídos):** las fechas de primer y último commit de los 35
+repositorios fechados; los recuentos de commits; la presencia o ausencia de fichero de licencia
+(`git ls-tree -r HEAD`); el par (longitud, `sha256₁₂`) de las 21 licencias leídas; la existencia de las 60 URL
+publicadas (`git ls-remote`, **60 de 60 vivas**, **2 de 2 controles inventados muertos**); los dominios de
+correo de los committers que acreditan o desacreditan a un dueño.
+
+**Citable como secundario (API de GitHub):** las poblaciones de token (46 · 39 · 301 · 51) y los recuentos de
+estrellas; el censo por código (**37.792**), que cuenta **ficheros** y no repositorios y por eso se publica
+siempre con su segundo denominador.
+
+🔴 **Huecos declarados de esta pasada:**
+1. **`G73-1`, decimotercera pasada seguida sin host primario de regulador.** No se descargó ni un *feed*
+   DATEX II ni un XSD: **el texto legal (Directiva 2010/40/UE, reglamentos 885/2013, 886/2013, 2022/670) se cita
+   de memoria normativa y de resultados de búsqueda, no de EUR-Lex leído.** Un solo host en la lista blanca
+   convertiría toda la mitad jurídica de esta pasada en primaria.
+2. **`G73-2`: la población completa de 46 repositorios `datex2` no se clasificó una a una.** Se leyeron las
+   cabezas de 20 y 30 y los 25 repositorios que forman las dos olas. Las conclusiones sobre olas valen sobre
+   **25 repositorios fechados**, no sobre 46.
+3. **`G73-3`: el censo por código se midió sobre la cabeza de 100 resultados (21 repositorios distintos).** Los
+   37.792 ficheros **no** están clasificados; no se sabe cuántos son vendorizados ni cuántos son duplicados de
+   esquema.
+4. **`G73-4`: de las 10 filas de `agents/top.md`, 8 traen blob de licencia leído y 2 no**
+   (`ducminhquan/datex2-ts`, `CarregaErvilhas/nap-dashboard`): van citadas con la etiqueta *insignia, sin leer*.
+5. **`G73-5`: toda la capa de contexto de adopción y regulación de las cuatro regiones es secundaria** — prensa
+   sectorial, consultoras y encuestas de proveedor. Va etiquetada como tal en cada bloque regional y **no se
+   promueve a fila de dato medido en ningún sitio**.

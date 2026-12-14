@@ -14275,3 +14275,398 @@ nadie.** 🥇 **La libertad paga por sexta pasada seguida.**
   **6 traen blob leído y 6 no**; **`atanasster/electionsbg` se cita por ruta y no por contenido** (`G72-3`); **no
   se clasificó la población completa de 551 repositorios `sdmx`**, sólo su cabeza de 14; y **no se midió la
   EDAD relativa del adaptador oficial frente a los de terceros**, que es justo lo que se nomina para la 73.
+
+## 550. El plano de la pasada 73: una norma europea de tráfico, dos olas de terceros y un cementerio de cuatro años en medio — 2026-12-14, pasada 73
+
+La pasada 72 nominó la ley y dejó el ejemplo libre: *cuando el organismo oficial publica su propio adaptador en
+un espacio donde ya publicaban terceros, ¿los **desplaza** (H1), los **complementa** (H2), o **no causó nada**
+porque sólo publica donde el ecosistema ya era grueso (H3)?* **Esta pasada la contesta en DATEX II**, el
+estándar europeo de información de tráfico por carretera (**CEN/TS 16157 · EN 16157**), exigido por la
+**Directiva 2010/40/UE** y sus reglamentos delegados —**885/2013** (áreas de estacionamiento seguro de
+camiones), **886/2013** (información mínima universal sobre seguridad vial) y **2022/670** (información de
+tráfico en tiempo real)— a través de los **Puntos de Acceso Nacionales (NAP)**; y lo contrasta con su análogo
+norteamericano, **WZDx** (*Work Zone Data Exchange*, USDOT).
+
+**Virginidad del plano, MEDIDA sobre las 72 pasadas anteriores y no recordada:** `DATEX` **0** · `datex` **0** ·
+`TPEG` **0** · `ECCAIRS` **0** · `EETS` **0** · `ITS Directive` **0** · `2010/40` **0** · `885/2013` **0** ·
+`886/2013` **0** · `2015/962` **0** · `truck parking` **0** · `Rijkswaterstaat` **0** · `Trafikverket` **0** ·
+`ASFINAG` **0**. 🔴 **Los candidatos obvios se descartaron POR MEDICIÓN y no por memoria:** `GTFS` **150**,
+`MobilityData` **90**, `OpenTripPlanner` **43**, `NeTEx` **22**, `Entur` **20** — plano ya medido en las pasadas
+64–69. **Se conserva la ley y se cambia el ejemplo, por 33.ª pasada.**
+
+**La cronología completa, fechada por canal `git` (`git log --reverse`), nunca por README ni *release*
+(rama (c) del sobre):**
+
+| Era | Población | Ventana medida | Estado hoy |
+| --- | --- | --- | --- |
+| **Ola 1 de terceros** | **15 repos** | 2014-09-12 → 2022-12-13 | 🔴 **muerta al 100 %** |
+| **Adaptador firmado por agencia** | 1 repo (`vegvesen/datex-client`) | 2019-10-29 → 2021-08-19 | 🔴 **muerto**, 18 commits |
+| **Sistema de agencia en producción** | 1 repo (`tmfg/digitraffic-road`) | 2016-01-25 → **2026-12-11** | 🥇 **vivo**, **5.083 commits** |
+| **Organismo de normalización** | 9 repos (`DATEX-II-EU/*`) | 2023-06-07 → 2026-07-30 | ⚠️ vivo, **sin licencia** |
+| **Ola 2 de terceros** | **10 repos** | 2025-02-19 → **2026-12-14** | ✅ **viva** |
+
+## 551. `R73-1`: la firma de agencia no predice NADA — lo que predice es si el repositorio SOSTIENE CARGA para quien lo publica — 2026-12-14, pasada 73
+
+**El control que decide la pasada está DENTRO de la misma clase de publicador, la misma región, la misma norma
+y la misma década.** Dos agencias europeas de carreteras publicaron código DATEX II:
+
+| Repositorio | Agencia | Qué es | Licencia leída por bytes | `git log` | Resultado |
+| --- | --- | --- | --- | --- | --- |
+| [`vegvesen/datex-client`](https://github.com/vegvesen/datex-client) | **Statens vegvesen** (Noruega) | una **biblioteca de conveniencia**: deserializa *feeds* DATEX públicos | **MIT**, 1.073 B / `423a697fe094`, titular *«Statens vegvesen»* | 2019-10-29 → **2021-08-19**, **18 commits**, 2★ | 🔴 **muerto hace cinco años** |
+| [`tmfg/digitraffic-road`](https://github.com/tmfg/digitraffic-road) | **Fintraffic** (Finlandia) | **el servicio nacional de dato vial funcionando** | **EUPL**, 13.827 B / `6fc9e709ccbf` | 2016-01-25 → **2026-12-11**, **5.083 commits** | 🥇 **el repositorio más vivo del plano** |
+
+🥇🥇🥇 **`R73-1`: lo que mantiene vivo a un repositorio oficial no es la firma, es que el repositorio SEA EL
+SISTEMA QUE SU DUEÑO HACE FUNCIONAR.** Fintraffic no publica *sobre* su servicio: publica **su servicio**, y por
+eso cada incidencia de producción es un commit. La Statens vegvesen publicó un *envoltorio alrededor* de un
+servicio que vive en otra parte, y cuando dejó de necesitarlo internamente nada lo empujó. **282× de diferencia
+en commits entre dos agencias del mismo gremio.**
+
+🥇 **Y la misma ley explica el otro extremo del plano, en otra región y con otro signo:**
+[`usdot-jpo-ode/wzdx`](https://github.com/usdot-jpo-ode/wzdx) tiene **1.605 commits y 113★** porque el
+repositorio **ES la norma** —no un adaptador a la norma—; y
+[`DATEX-II-EU/datexiimodel`](https://github.com/DATEX-II-EU/datexiimodel) tiene **7 commits** porque es **un
+documento sobre la norma**. Tres tipos de objeto, tres destinos, y la firma es la misma en los tres casos:
+oficial.
+
+**Lo vendible, en una frase que viaja:** *«Un adaptador de agencia tiene 18 commits y murió en 2021; el servicio
+de agencia tiene 5.083 y commiteó anteayer. Si su proveedor le ofrece construir el adaptador, le está
+ofreciendo el artefacto con la mortalidad más alta de este plano.»*
+
+## 552. `R73-2`: las tres hipótesis nominadas quedan UNDEFINED, y la causa es que las tres presuponen CONTEMPORANEIDAD — 2026-12-14, pasada 73
+
+**La rama indecidible que pre-declaré disparó, y disparó por partida doble.**
+
+🔴 **Primero: `73-P1` queda REFUTADA en el número.** Predije que **≥3** repositorios de tercero tendrían algún
+commit posterior al 2023-06-07 (entrada del organismo de normalización). **Son 0 de 15.** Listado crudo
+(obligación 9), con su último commit: `Artens/datex2xml` 2017-01-19 · `cdvcz/datex2` 2015-01-27 ·
+`miles-no/datex-azure` 2015-12-23 · `SaturnEclipseUK/DATEXIIToolkitJava` 2016-03-23 ·
+`SaturnEclipseUK/DATEXIIToolkitCS` 2016-03-23 · `OpenTransport/linked-datex2` 2022-01-28 ·
+`osoc16/datex2-linker` 2016-07-21 · `osoc16/datex2-linker-api` 2018-08-02 · `osoc16/mobylink` 2022-01-20 ·
+`esri-es/datex2-geojson-converter` 2018-10-25 · `esri-es/koop-provider-dgt-datex` 2020-10-13 ·
+`MikiDi/MIV2DATEXII` 2020-01-11 · `jonas-jaderberg/jsonschema` 2021-03-23 · `bircl/datex2` 2022-12-13 ·
+`vocol/bmvi_data_run_2019` 2019-03-18. **Mediana del último commit: 2018-10-25.**
+
+🥇🥇 **Segundo, y es el hallazgo: el cohorte entero llevaba MUERTO ~4 años y 8 meses cuando el organismo
+oficial publicó su primer repositorio.** Por tanto:
+
+- **(H1) DESPLAZAMIENTO es INFALSIFICABLE en este plano.** No se puede apagar lo que ya estaba apagado.
+- **(H2) COMPLEMENTO es FALSO en su forma literal**: no hay terceros vivos a los que complementar.
+- **(H3) SELECCIÓN es FALSA también**: el organismo **no** publicó donde el ecosistema era grueso. Publicó donde
+  el ecosistema **había sido** grueso y ya no lo era. El grosor era pasado.
+
+🥇🥇🥇 **`R73-2`: la nominación ofrecía tres respuestas y la realidad tenía una cuarta que ninguna de las tres
+podía expresar — RESIEMBRA SOBRE UN CEMENTERIO.** Hay una ola 2 viva (**10 repositorios**, 2025-02-19 →
+2026-12-14) y **no comparte una sola persona con la ola 1**: ningún correo de committer de la ola 2 aparece en
+la ola 1. Lo que ocurrió no es desplazamiento, ni complemento, ni selección: **el plano se vació, el oficial
+publicó un documento, y después se volvió a sembrar con gente nueva.**
+
+🔧 **La lección de método, que es más general que el plano:** *(H1)/(H2)/(H3)* sólo se distinguen entre sí **si
+los dos brazos están vivos a la vez**. 🔧 **Antes de preguntar «¿qué le hizo A a B?», medir si B seguía vivo
+cuando llegó A.** Esta pasada lo pre-declaró como rama indecidible —por eso el resultado es información y no
+una conclusión inventada— pero la nominación de la 72 no lo contemplaba, y **ninguna de sus tres hipótesis
+era la correcta.**
+
+**La celda nombrada por adelantado, rama (d), queda VACÍA y se dice:** se buscó *«un tercero que se declare
+obsoleto EN SU PROPIO TEXTO a favor del oficial»* en los **9 README legibles** de la ola 1 (1 repositorio sin
+README, listado y no contado como ausencia: `SaturnEclipseUK/DATEXIIToolkitJava`). **Ninguno lo hace.** El
+único que se acerca es [`OpenTransport/linked-datex2`](https://github.com/OpenTransport/linked-datex2), que se
+declara literalmente *«a historical (deprecated) prototype»* — **pero no a favor de nada ni de nadie**. ⇒
+`73-P2` **acierta**, y la celda vacía **no prueba (H2)**, exactamente como se pre-declaró.
+
+## 553. `R73-3`: el censo por nombre dijo 46 y el de código 37.792 — y lo que el nombre no veía era el repositorio más vivo del plano — 2026-12-14, pasada 73
+
+**La obligación 2 de la pasada 72 —*decidir el canal del censo ANTES de contar: ¿el artefacto se NOMBRA o se
+ESCRIBE DENTRO DEL CÓDIGO?*— se cumplió y cobró en la primera hora.** DATEX II es **las dos cosas**, y se
+censaron las dos:
+
+| Canal | Consulta | Resultado | Unidad |
+| --- | --- | --- | --- |
+| por nombre | `datex2` | **46** | repositorios |
+| por nombre | `datex ii` · `datex` | 51 · 301 | repositorios |
+| **por código** | `"datex2.eu/schema"` | **37.792** | **ficheros** |
+| por código, control | `DATEX2 language:XML` | 33.568 | ficheros |
+| por código, control | `datex2 extension:xsd` | 666 | ficheros |
+| por código, cabeza | 100 resultados enumerados | **21** | repositorios distintos |
+
+🥇🥇 **`R73-3`: la diferencia entre los dos censos no es de escala, es de CONTENIDO — y el error se paga en la
+dirección exacta que predijo la 72.** De los 21 repositorios de la cabeza leída, **cuatro son invisibles al
+censo por nombre porque no llevan «datex» en el nombre**, y uno de ellos **decide toda la pasada**:
+
+| Hallado SÓLO por código | Quién | Qué cambia |
+| --- | --- | --- |
+| [`tmfg/digitraffic-road`](https://github.com/tmfg/digitraffic-road) | **Fintraffic** | 🥇 **5.083 commits, vivo.** Es `R73-1` entera. El censo por nombre lo daba por inexistente |
+| [`NDW-Realtime/ndw-ocpi-receiver`](https://github.com/NDW-Realtime/ndw-ocpi-receiver) | **NDW**, NAP neerlandés | el NAP publica, pero publica **1 commit** (2022-04-04) |
+| [`openTdataCH/ojp-nova`](https://github.com/openTdataCH/ojp-nova) | Open Transport Data CH | 164 commits, vivo hoy, **sin licencia** |
+| [`tomtom-international/openlr`](https://github.com/tomtom-international/openlr) | TomTom | Apache-2.0, 11.965 B / `1b331f36b0db` |
+
+⚠️ **Y el defecto de la propia predicción, declarado aunque acierte:** `73-P4` predijo *«≥10× el censo por
+nombre»* y midió **821×**, pero **las unidades no son conmensurables**: 46 repositorios contra 37.792
+**ficheros**. Se anota como acierto **con la discrepancia de unidad escrita**, y de ahí sale una obligación
+nueva: 🔧 **toda ratio entre dos censos declara la unidad de cada uno.**
+
+## 554. `R73-4`: el orden de llegada se invierte por región, y con él se invierte la recomendación al cliente — 2026-12-14, pasada 73
+
+**Se midió por región y NO se promedió (rama (e), heredada y cobrada por tercera pasada seguida).**
+
+| Región | Qué publicó la agencia | Cuándo, contra los terceros | Estado del ecosistema |
+| --- | --- | --- | --- |
+| **North America** | 🥇 **la especificación MISMA**, [`usdot-jpo-ode/wzdx`](https://github.com/usdot-jpo-ode/wzdx), **CC0-1.0** (7.048 B / `a2010f343487`) | **2018-12-03 — PRIMERO.** El tercero más antiguo de los 39 del token es 2020-03-14 | ✅ **vivo**: dos DOT estatales produciendo (**869** y **102** commits), consultora y voluntarios encima |
+| **EMEA** | un **modelo UML y extensiones**, **sin fichero de licencia**; y, aparte, un **servicio** (Fintraffic) y un **adaptador muerto** (Noruega) | **2023-06-07 — NUEVE AÑOS tarde** | 🔴 ola 1 **muerta (0 de 15)**, ola 2 viva y de gente nueva |
+| **APAC** | **la API, nunca el adaptador** (TfNSW, LTA DataMall) | — | ✅ vivo y **enteramente no oficial**: **38★ · 34★ · 32★ · 22★**, uno con *«Unofficial»* en su descripción |
+| **LATAM** | **nada sobre esta norma: 0 de 46** | — | la región construye **otro** dato vial: São Paulo **13★**, aforos del DNIT, `ibge` **56** |
+
+🥇🥇 **`R73-4`: lo que decide que un ecosistema pueda anclarse en lo oficial es QUÉ publica la agencia y CON QUÉ
+LICENCIA, no si publica.** La agencia norteamericana publicó **el texto normativo en dominio público** y se
+convirtió en el ancla: **113★**, más que los 46 repositorios europeos juntos, cuyo techo es **11★**. El
+organismo europeo publicó **un documento sin licencia** y no ancló nada. **La misma acción —«el organismo
+oficial publica»— produce resultados opuestos según el tipo de objeto y la licencia del objeto.**
+
+🥇 **La frase para la propuesta, con el byte detrás:** *«En North America se construye sobre la norma oficial
+misma, que es CC0 y se puede meter en un producto cerrado sin obligación alguna. En EMEA eso no se puede hacer:
+el modelo oficial no tiene fichero de licencia. No es una opinión — es `git ls-tree -r HEAD`.»*
+
+## 555. `R73-5`: CC0 y AGPL-3.0 son hashables; MIT mide el NOMBRE DEL DUEÑO — 2026-12-14, pasada 73
+
+**21 licencias leídas por bytes.** La regla de plantilla que la flota viene afinando desde `media` §P55 y
+`retail` pasada 54 se confirma en **dos familias nuevas** y recibe un mecanismo explícito:
+
+| Par byte-idéntico | Longitud / `sha256₁₂` | Dueños |
+| --- | --- | --- |
+| `usdot-jpo-ode/wzdx` ⟷ [`WSDOT/wzdx.models`](https://github.com/WSDOT/wzdx.models) | **CC0-1.0, 7.048 B / `a2010f343487`** | agencia federal ⟷ agencia estatal |
+| [`JannikHerter/openwebmap`](https://github.com/JannikHerter/openwebmap) ⟷ [`OpenConditions/openconditions`](https://github.com/OpenConditions/openconditions) | **AGPL-3.0, 34.523 B / `0d96a4ff68ad`** | persona física ⟷ organización |
+
+🥇 **Mecanismo, y ahora es predictivo y no descriptivo: una plantilla es hashable SI Y SÓLO SI su texto canónico
+no contiene ningún campo por proyecto.** CC0-1.0 y AGPL-3.0 no lo tienen (el titular, si existe, va fuera del
+fichero) ⇒ toda copia fiel es idéntica. **MIT lo tiene dentro** ⇒ no puede coincidir jamás entre dueños
+distintos. Y esta pasada lo demuestra con la variación **medida**:
+
+**Ocho longitudes MIT distintas, y la causa es legible:** 1.048 · 1.066 · 1.069 · 1.071 · 1.072 · 1.073 · 1.082
+· **1.130 B**. 🥇 **La más larga es la de NAPCORE, y lo es porque su titular es el nombre más largo del corpus:
+*«NAPCORE - National Access Point Coordination Organisation for Europe»*. La longitud de un MIT mide el nombre
+de su dueño.**
+
+🔴 **Y la cláusula de obligación 8 se mantiene en pie, reforzada: ninguna longitud es constante.** **EUPL** da
+**13.827** (`tmfg`, `LICENSE.txt`) y **13.818 B** (`datex2-tools`, `LICENSE.md` **remarkdownizada**) — 9 bytes
+de diferencia por el reformateo, exactamente la cláusula que añadió la pasada 72 §546. **Apache-2.0** da
+**11.965 · 11.357 · 11.358 B**, y el par 11.357/11.358 son **dos ficheros a un byte de distancia con hashes
+distintos** (`c71d239df917` / `cfc7749b96f6`). **No se predice sobre longitudes en ninguna dirección.**
+
+⚠️ **Una variante de plantilla nueva, que importa para cualquier lector automático:**
+[`CDOT-CV/Work_Zone`](https://github.com/CDOT-CV/Work_Zone) trae un **MIT sin su línea de título**: el fichero
+empieza en `Copyright (c) 2025 CDOT` y la cadena *«MIT License»* **no aparece**. Un clasificador que busque el
+título lo marca como desconocido; uno que busque **la concesión** (*«Permission is hereby granted, free of
+charge»*) acierta. Está implementado así en `compose/pasada73_puerta.py`.
+
+## 556. `R73-6`: el nombre de la organización no acredita a nadie — el correo del committer sí — 2026-12-14, pasada 73
+
+**Obligación heredada de `retail`: en un token de población pequeña, comprobar el dueño de TODAS las filas.** Se
+hizo, y la mitad de lo que parecía oficial no lo es, mientras que lo que no lo parecía sí:
+
+| Lo que parece | Lo que el correo del committer dice |
+| --- | --- |
+| [`datex2-tools/*`](https://github.com/datex2-tools/datex2-xml2json) — nombre de herramienta oficial, **licencia EUPL** (la licencia de las instituciones europeas) | 🔴 **sociedad civil alemana**: `hb@mfdz.de` (MFDZ) y `ernesto.ruge@binary-butterfly.de`. **No es una agencia** |
+| [`napcore-tools/*`](https://github.com/napcore-tools/web-awesome_napcore_tools) — organización oficial de coordinación de los NAP europeos | ✅ **sí es oficial** (titular literal del MIT), ⚠️ **pero lo construye un contratista: 358 de 372 commits salen de `tamtamresearch.com`** |
+| `cdvcz` — parece un tercero cualquiera de 2014 | 🥇 **es el Centrum dopravního výzkumu, v.v.i., instituto público checo de investigación del transporte.** El repositorio **más antiguo del plano** lo firmó un ente público |
+| [`DATEX-II-EU/Extensions`](https://github.com/DATEX-II-EU/Extensions) — el organismo de normalización | sus commits vienen de `jonas@jaderb.se` (**59 de 84**), `vianova.no` (consultora) y `rob.vande.werken@ndw.nu` (**NDW, el NAP neerlandés**) |
+
+🥇🥇 **`R73-6`: «oficial» no es una propiedad del repositorio sino de DOS cosas distintas que hay que medir por
+separado — quién FIRMA (la organización) y quién ESCRIBE (el correo del committer).** En este plano **las dos
+se separan en tres de cuatro casos**. Para un cliente, la pregunta *«¿esto lo mantiene la agencia?»* se contesta
+con el segundo, nunca con el primero.
+
+🔴 **Y la confusión por dueño común que declaré EN EL SELLO (rama (g)) se confirma medida:**
+`jonas-jaderberg` es a la vez dueño de un repositorio de la ola 1
+([`jonas-jaderberg/jsonschema`](https://github.com/jonas-jaderberg/jsonschema), 2021-03-23) **y el primer
+committer del repositorio oficial** `DATEX-II-EU/Extensions`. **El brazo oficial y el brazo de terceros de este
+plano comparten persona**, y por eso ninguna conclusión de esta pasada se apoya en la independencia de los dos
+brazos: se apoya en **las fechas** y en **el tipo de objeto**, que son independientes de quién los escribe.
+
+## 557. Los defectos de sonda de esta pasada, con su efecto medido (obligación 11) — 2026-12-14, pasada 73
+
+**Seis, y el primero estuvo a un paso de publicarse como dato.**
+
+1. 🔴🔴 **CLASIFICAR LA LICENCIA CON UNA ALTERNACIÓN DE `grep` ES UN INSTRUMENTO ROTO.** Mi primera lectura de
+   blobs usó `grep -m1 -oiE '(MIT License|Apache License|BSD|...|All rights reserved)'`. Para
+   [`cdvcz/datex2`](https://github.com/cdvcz/datex2) devolvió **«All rights reserved»**, y esa fila estuvo a un
+   paso de publicarse como **licencia propietaria**. **Es falso: el blob es un BSD-3-Clause legítimo de un
+   instituto público checo.** El texto canónico de BSD-3 **contiene** la frase *«All rights reserved.»* en su
+   segunda línea y **no contiene** la cadena «BSD» en ninguna parte. **Efecto medido: cero dato publicado mal,
+   porque la obligación 7 —leer el blob— obligó a abrir el fichero y la frase no sobrevivió a la lectura.** 🔧
+   **Arreglado COMO CÓDIGO, no como consejo:** `familia_licencia()` en `compose/pasada73_puerta.py` clasifica
+   por **precedencia de cláusula** (primero la concesión, después la reserva) con **7 controles asertados antes
+   de escanear el corpus**, incluido el BSD de `cdvcz` como positivo y un aviso propietario real como negativo.
+2. 🔴🔴 **LA CABEZA DE 20 NO ES UN CENSO, Y CASI CUESTA LA PASADA ENTERA.** `vegvesen/datex-client` —**el
+   repositorio que decide `R73-1`**— **no aparece en la cabeza de 20** de ningún token; apareció sólo al leer la
+   **cabeza de 30** de `datex`. **Efecto medido: de no haberlo leído, esta pasada habría publicado que ninguna
+   agencia publicó nunca un adaptador en EMEA, lo cual es FALSO.** 🔧 **Obligación nueva: cuando el veredicto
+   depende de la EXISTENCIA de una clase de objeto, se amplía la cabeza hasta que la clase aparezca o la
+   población se agote; una cabeza fija no contesta una pregunta de existencia.**
+3. 🔴 **`gh api users/{login}` NO EXISTE EN ESTE ENTORNO** (HTTP 403, *«sessions are bound to their configured
+   repositories»*). **Efecto: 13 llamadas perdidas, cero dato perdido.** ✅ **Sustitutos hallados y ahora
+   registrados: `search/users` funciona (devuelve `type=Organization|User`) y
+   `search/repositories -f q="user:<org>"` enumera los repositorios de una organización.**
+4. 🔴 **`gh api repos/{owner}/{repo}` TAMBIÉN está cerrado** salvo para los repositorios configurados. **Efecto:
+   no hay lectura de licencia ni de commits por API** ⇒ **el canal `git` es el ÚNICO canal primario de esta
+   pasada**, y por eso las 35 fechas y las 21 licencias salen de `git log` y `git cat-file`. Es una restricción
+   que **mejoró** el método: todo lo fechado está fechado por bytes.
+5. ⚠️ **`73-P4` comparó repositorios con ficheros.** Acierta (821× contra ≥10× predicho) pero **las unidades no
+   son conmensurables**. Se publica con la discrepancia escrita y genera obligación de método.
+6. 🟡 **`73-P6` se escribió a medias infalsificable.** Predije *«≥1 desacuerdo insignia↔blob»* y **el plano no
+   tiene ninguno**: lo que tomé por un desacuerdo era el defecto nº 1, **mi propio instrumento**. La otra mitad
+   —*«≥1 repositorio sin fichero de licencia»*— acertó con **3**. 🥇 **Es la mejor ilustración que ha dado esta
+   KB de que un error de instrumento se disfraza de hallazgo si no se abre el fichero.**
+
+7. ⚠️ **UNA URL SE ESCRIBIÓ ANTES DE SU `ls-remote`, Y LA CAZÓ LA RE-VERIFICACIÓN POSTERIOR.** El lote
+   pre-escritura tenía **61 entradas**; [`vnt87/capufeed`](https://github.com/vnt87/capufeed) —el control de
+   ruido del token `capufe`— se añadió al redactar la sección regional de LATAM y **no estaba en ese lote**.
+   **Efecto medido: cero. Está viva** (comprobada en la re-verificación posterior a la escritura, **40 de 40
+   URL escritas vivas**). 🔧 **Pero el orden importa más que el resultado:** la obligación 5 exige `ls-remote`
+   **previo**, y una URL nacida durante la redacción se salta el lote por construcción. **La re-verificación
+   posterior sobre las URL EXTRAÍDAS DEL PROPIO DIFF es lo que la atrapó, y por eso pasa de comprobación
+   opcional a parte obligatoria del cierre.**
+
+## 558. Resultado del sobre sellado de la pasada 73: 8 aciertos · 1 refutación · 1 a medias — 2026-12-14, pasada 73
+
+`compose/predictions_pasada73.md`, **6.966 B / `sha256₁₂ 6110a1f44407`**, sellado **2026-12-14T21:37Z**
+**antes** de la primera llamada a `WebSearch`, **antes** de la primera a `search/code` y **antes** de medir el
+brazo de terceros, con copia fuera del repositorio **reverificada byte-idéntica con `cmp`** tras escribirse.
+
+| # | Predicción | Veredicto |
+| --- | --- | --- |
+| `73-P1` | **(H2)**: ≥3 terceros con commit posterior al 2023-06-07 | 🔴 **REFUTADA** — **0 de 15**, y la rama indecidible pre-declarada **disparó** (§552) |
+| `73-P2` | cero terceros se declaran obsoletos a favor del oficial | ✅ **acierto** — 0 de 9 README legibles; el único *«deprecated»* no lo es a favor de nada |
+| `73-P3` | el brazo oficial es EMEA puro | ✅ **acierto** — **0 de 46** con firma de agencia no europea |
+| `73-P4` | censo por código ≥10× el censo por nombre | ✅ **acierto en forma más fuerte** — **821×**, ⚠️ con unidades no conmensurables (§553) |
+| `73-P5` | la mediana del último commit de los terceros cae antes de la entrada oficial | ✅✅ **acierto máximo** — **2018-10-25**, **4 años y 8 meses antes**; **(H1) queda infalsificable** |
+| `73-P6` | ≥1 desacuerdo insignia↔blob **y** ≥1 repo sin fichero de licencia | 🟡 **A MEDIAS** — **3 sin fichero**, **0 desacuerdos**; lo que parecía uno era mi instrumento (§557.1) |
+| `73-P7` | ≥1 repo del organismo de normalización sin licencia | ✅ **acierto** — **2**: `Extensions` y `datexiimodel` |
+| `73-P8` | cero LATAM + el control intra-región dispara | ✅✅ **acierto doble** — **0 de 46**, y el control invierte la lectura (`ibge` 56, São Paulo **13★**) |
+| `73-P9` | en North America el orden se invierte: oficial más antiguo | ✅ **acierto** — oficial **2018-12-03**, tercero más antiguo **2020-03-14** |
+| `73-P10` | `datex` ≥40 % ruido en su cabeza de 30 | ✅ **acierto** — **18 de 30, 60 %** |
+
+🥇 **El resultado más valioso vuelve a ser un FALLO, por NOVENA PASADA CONSECUTIVA — y esta vez lo que falla no
+es un número ni un instrumento: es LA PREGUNTA.** Las tres hipótesis de la nominación eran exhaustivas sólo si
+los dos brazos coexistían, y no coexistían. **Pre-declarar la rama indecidible convirtió eso en el hallazgo de
+la pasada en lugar de en una conclusión falsa**, que es exactamente para lo que la obligación 3 se escribió una
+pasada antes.
+
+🥇 **Y la obligación 1 —medir la variable independiente ANTES de sellar— volvió a pagar por tercera vez:** por
+haber fechado el brazo oficial antes del sello, la rama (b) *(«¿es el oficial demasiado joven?»)* quedó
+contestada **en el sello** —3,5 años, ventana suficiente— y la rama (g) *(dueño común)* quedó **declarada**
+antes de poder contaminar ninguna conclusión.
+
+### 13. Obligaciones de método que hereda la pasada 74
+
+1. 🔧🔧🔧 **MEDIR LA DISTRIBUCIÓN DE LA VARIABLE INDEPENDIENTE ANTES DE SELLAR, Y SELLAR SÓLO LA HIPÓTESIS**
+   (heredada, **cumplida**: sección DADOS con el brazo oficial entero fechado por `git`, ventana y ramas (b)
+   y (g) declaradas en el sello). **Permanente.**
+2. 🔧🔧🔧 **DECIDIR EL CANAL DEL CENSO ANTES DE CONTAR: ¿EL ARTEFACTO SE NOMBRA O SE ESCRIBE DENTRO DEL CÓDIGO?**
+   (heredada de la 72, **cumplida y cobrada al máximo**: 46 contra 37.792, y lo que el nombre no veía era el
+   repositorio de 5.083 commits que decide la pasada). **Permanente. Es, con la 10, la obligación más rentable
+   de esta KB.**
+3. 🔧🔧🔧 **ANTES DE PREGUNTAR «¿QUÉ LE HIZO A A B?», MEDIR SI B SEGUÍA VIVO CUANDO LLEGÓ A.** **NUEVA, nacida
+   de `R73-2`.** Una pregunta causal entre dos poblaciones **no tiene respuesta** si no coexistieron, y las tres
+   hipótesis que se construyan sobre ella serán las tres falsas a la vez. **Se mide la coexistencia primero y se
+   publica la ventana.**
+4. 🔧🔧🔧 **CUANDO EL VEREDICTO DEPENDE DE LA EXISTENCIA DE UNA CLASE DE OBJETO, LA CABEZA SE AMPLÍA HASTA QUE
+   LA CLASE APAREZCA O LA POBLACIÓN SE AGOTE.** **NUEVA, nacida del defecto 2**, que casi publica *«ninguna
+   agencia publicó un adaptador»* por no haber pasado de la cabeza de 20. **Una cabeza fija no contesta una
+   pregunta de existencia.**
+5. 🔧🔧🔧 **NINGUNA URL SE ESCRIBE SIN `ls-remote` PREVIO** (heredada, **cumplida**: **60 de 60 vivas**, **2 de
+   2 controles inventados muertos**, el lote salió del mismo fichero del que se escribieron las filas).
+   **Permanente.**
+6. 🔧🔧🔧 **LA PUERTA VA COMO CÓDIGO, CON CONTROLES ANTES DEL ESCANEO — Y SE HEREDA, NO SE REESCRIBE**
+   (heredada y **ampliada**: `compose/pasada73_puerta.py` es copia literal de la de la 72 más
+   `familia_licencia()` —clasificación por **precedencia de cláusula**, 7 controles— y `_chequeo_denominador()`
+   —la obligación 12 convertida en instrumento, 5 controles—). **Permanente.**
+7. 🔧🔧🔧 **NO CLASIFICAR POR INSIGNIA — LEER EL BLOB, EN LAS DOS DIRECCIONES** (heredada, **16.ª consecutiva que
+   caza algo**: 3 repositorios sin fichero de licencia, 1 MIT sin línea de título, 1 EUPL remarkdownizada, y
+   🥇 **la lectura del blob fue lo que salvó a `cdvcz/datex2` de publicarse como propietaria**). **Permanente.**
+8. 🔧🔧 **EL PAR (LONGITUD, HASH) IDENTIFICA UN ARTEFACTO, NO UNA LICENCIA** (heredada y **ampliada con el
+   mecanismo**: una plantilla es hashable **si y sólo si** no lleva campo por proyecto — confirmado en CC0-1.0 y
+   AGPL-3.0, refutado en MIT, cuya **longitud mide el nombre del titular**). **Y sigue en pie: no se predice
+   sobre longitudes en ninguna dirección.**
+9. 🔧🔧 **TODO RECUENTO DE AUSENCIA CON SU LISTADO CRUDO Y SU CONTROL INTRA-FUENTE** (heredada, **17.ª
+   consecutiva**: los 15 repositorios de la ola 1 van listados uno a uno **con su último commit**, y los 9
+   README legibles también). **Permanente.**
+10. 🔧🔧 **TODO CERO REGIONAL CON UN CONTROL INTRA-REGIÓN AL LADO** (heredada de `retail`, **cumplida y cobrada
+    en dos regiones**: el cero de LATAM va con São Paulo **13★**, los aforos del DNIT y `ibge` **56**; el cero
+    de APAC va con **38★ · 34★ · 32★ · 22★** sobre sus propias API oficiales). **Permanente.**
+11. 🔧🔧 **TODO DEFECTO DE SONDA SE PUBLICA CON SU EFECTO MEDIDO, INCLUIDO EL QUE COSTÓ CERO** (heredada,
+    cumplida **seis veces**, §557).
+12. 🔧🔧 **DOS DENOMINADORES SIEMPRE, Y AHORA CON SU UNIDAD** (heredada y **ampliada por el defecto 5**: 46
+    **repositorios** contra 37.792 **ficheros**; 15 de la ola 1 / 10 de la ola 2; 9 README legibles de 10 repos;
+    8 blobs leídos de 10 filas de agente). 🔧 **Toda ratio entre dos censos declara la unidad de cada uno.**
+13. 🔧 **`git ls-remote` ES LA ÚNICA PRUEBA DE EXISTENCIA, Y RESUÉLVASE TAMBIÉN LA RAMA CON `--symref`**
+    (heredada, cumplida). ✅ **La corrección que la 72 hizo a la 71 se CONFIRMA desde un plano independiente:
+    `develop` correlaciona con propiedad INSTITUCIONAL** — `usdot-jpo-ode/wzdx`, una agencia federal, tiene
+    `develop` por defecto, y no es C/Fortran.
+14. 🔧 **`timeout` EN TODO CLON Y TODA LLAMADA DE RED, Y NUNCA UN `sleep` EN PRIMER PLANO** (heredada,
+    **cumplida**: 35 clones con `timeout`, `git ls-remote` con `xargs -P 8` sobre 62 URL sin un solo fallo).
+    ⚠️ **`search/repositories` y `search/code` aguantaron ~25 consultas seguidas con 0 HTTP 403.**
+
+🎯 **NOMINACIÓN PARA LA PASADA 74 — ¿EXISTE UNA SEÑAL *EX ANTE*, LEGIBLE EN EL MOMENTO DE PUBLICAR Y ANTES DE
+QUE SE ACUMULE NINGUNA ACTIVIDAD, QUE DISTINGA UN REPOSITORIO QUE SU DUEÑO *HACE FUNCIONAR* DE UNO QUE SU DUEÑO
+MERAMENTE *PUBLICÓ*? 🥇 Nombro la LEY, no el ejemplo.**
+
+**Por qué ésta y no otra.** `R73-1` dice que lo que predice la supervivencia es **sostener carga**, y es el
+hallazgo más vendible que ha dado este plano. 🔴 **Pero está medido POST HOC: «sostiene carga» se infirió de
+5.083 commits contra 18, es decir, del resultado que pretende explicar.** Eso es circular, y a un cliente hay
+que contestarle **el día que elige la dependencia**, no cinco años después. **De cuál sea la respuesta depende
+una recomendación opuesta:** si hay señal *ex ante*, se puede auditar una dependencia candidata en una tarde; si
+no la hay, **la única política defendible es no depender de ningún repositorio de agencia que no sea el servicio
+mismo**, y eso hay que decirlo en la propuesta.
+
+- **(H1) APARATO OPERATIVO AL NACER** — lo que distingue es que **los primeros commits ya traen maquinaria de
+  operación** (CI, despliegue, configuración de entorno, monitorización). Quien publica su sistema arrastra su
+  aparato; quien publica una conveniencia, no ⇒ **auditable el día 1**.
+- **(H2) DEPENDENCIA ENTRANTE DEL PROPIO DUEÑO** — lo que distingue es que **otros repositorios del mismo dueño
+  lo importan**. El sistema está en la ruta crítica de su dueño; la conveniencia no ⇒ **auditable con
+  `search/code` sobre los repos del dueño**.
+- **(H3) NO HAY SEÑAL *EX ANTE*** — ambas correlacionan con la actividad porque **son la actividad**, y
+  cualquier lectura *«se veía venir»* es retrospectiva ⇒ **la pregunta de cliente se decide por otro eje** (quién
+  firma el contrato de soporte, no quién firma el repositorio).
+
+⚠️ **Ramas INDECIDIBLES pre-declaradas (TODAS, no sólo las de escala — obligación 3):**
+- **(a)** si no se encuentran **≥2 repositorios del mismo dueño, misma región y mismo deber** con destinos
+  opuestos, la pregunta **no es contestable** y se dice, en vez de concluir (H3) por defecto.
+- **(b)** **obligación 3 nueva aplicada a sí misma: mídase si los candidatos COEXISTIERON.** Comparar un
+  repositorio de 2016 con uno de 2026 no mide aparato: mide época. **Decláresese la cohorte antes de mirar.**
+- **(c)** las señales se leen de **los N primeros commits por canal `git`** (`git log --reverse`,
+  `git ls-tree` de ese árbol), **nunca** de un README, un *release* ni una insignia. **N se declara antes.**
+- **(d)** celda nombrada por adelantado que puede quedar vacía: **«un repositorio que trae despliegue y CI en su
+  primer commit y aun así muere»**. Si aparece aunque sea una vez, **(H1) queda acotada**; si no aparece, **no
+  prueba (H1)**.
+- **(e)** **se mide por región y NO se promedia** (heredada, cobró tres pasadas seguidas).
+- **(f)** **decídase el canal del censo antes de contar** (obligación 2) **y la unidad de toda ratio**
+  (obligación 12 ampliada).
+- **(g)** si los candidatos comparten committers, **el brazo está confundido por dueño común y se declara en el
+  sello**, como se hizo con `jonas-jaderberg` en la 73 y con `wmo-im` en la 71.
+- **(h)** si el entorno sigue sin host primario (decimocuarta pasada), **se contesta por historia de commits**,
+  que para esta pregunta es prueba primaria y suficiente.
+- **(i)** toda afirmación de ausencia va **con su denominador y su unidad**; la puerta lo comprueba como código.
+
+⚠️⚠️ **Y la meta-lección, honrada por TRIGÉSIMA TERCERA pasada consecutiva: NOMINAR LA LEY, NO EL EJEMPLO.** La
+72 nombró *«¿desplaza, complementa o no causó nada?»* y dejó el ejemplo libre; por eso esta pasada pudo
+**descartar GTFS/NeTEx/OTP POR MEDICIÓN** (150 · 22 · 43 apariciones en 72 pasadas) **y medir un plano virgen**
+(`DATEX`, `TPEG`, `ECCAIRS`, `EETS`, `2010/40`: **0 apariciones**), **y contestar por un camino que la 72 no
+imaginó: ninguna de sus tres hipótesis era la correcta, porque los dos brazos nunca estuvieron vivos a la vez.**
+🥇 **La libertad paga por séptima pasada seguida.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** **todos los heredados de la pasada 72 (§13), y nuevos de la 73:**
+  **DATEX II completo** —la Directiva 2010/40/UE y sus delegados 885/2013 · 886/2013 · 2022/670, las dos olas de
+  terceros con sus 25 repositorios fechados, los 9 repositorios de `DATEX-II-EU`, el adaptador de la Statens
+  vegvesen, el servicio de Fintraffic, el doble censo nombre/código (46 contra 37.792), las 21 licencias leídas
+  con sus pares (longitud, `sha256₁₂`), los dos pares byte-idénticos CC0 y AGPL-3.0, y la acreditación por
+  correo de committer de `datex2-tools`, `napcore-tools` y `cdvcz`— **y WZDx completo** —la especificación CC0
+  del USDOT, los dos DOT estatales y los 39 repositorios del token—.
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `datex2`** (**46**, cabezas de 20 y 30
+  leídas), **`datex`** (**301**, **60 % de ruido** en la cabeza de 30, con **cuatro significados distintos**:
+  formateo de fechas, un protocolo homónimo de `unyt-org`, un monitor de anestesia **Datex-Ohmeda** y un
+  empaquetador de **Fallout**), **`wzdx`** (**39**), **`capufe`** (**22**, **0 de 4** en plano),
+  **`datex brasil` · `uoct chile` · `vics japan traffic`** (**0 · 0 · 0**). **El censo de ruido completo,
+  #226–#231, va con su tabla en `repos/trending.md` de esta misma pasada.**
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** los cinco de `intel/market.md` (`G73-1` a `G73-5`). El más caro sigue
+  siendo el mismo: **`G73-1`, decimotercera pasada seguida sin host primario de regulador** — no se descargó ni
+  un *feed* DATEX II ni un XSD ni el texto de EUR-Lex, así que **toda la mitad jurídica de esta pasada es
+  secundaria y la técnica es primaria**. **Un solo host en la lista blanca cambiaría eso.**

@@ -13,6 +13,57 @@ updated: 2026-12-14
 
 
 
+## 2026-12-14 — pasada 73: dos censos del mismo plano, 46 contra 37.792 — y el oficial más vivo no aparecía en ninguno de los dos por su nombre
+
+**La obligación 2 que dejó la pasada 72 —*decidir el canal del censo ANTES de contar*— cobró inmediatamente y
+en la misma dirección.** DATEX II es a la vez un **formato que se nombra** en el nombre del repositorio y un
+**identificador que se escribe dentro del código** (el espacio de nombres `http://datex2.eu/schema/`). Los dos
+canales, medidos:
+
+| Canal del censo | Consulta | Resultado |
+| --- | --- | --- |
+| **por nombre** | `search/repositories` `datex2` | **46 repositorios** |
+| por nombre, variantes | `datex ii` · `datex` | 51 · 301 |
+| **por código** | `search/code` `"datex2.eu/schema"` | 🥇 **37.792 ficheros** |
+| por código, control | `DATEX2 language:XML` | 33.568 ficheros |
+| por código, control | `datex2 extension:xsd` | 666 ficheros |
+
+🥇🥇 **821× entre los dos denominadores, y la diferencia no es de escala: es de CONTENIDO.** En la cabeza de
+100 resultados del censo por código hay **21 repositorios distintos**, y entre ellos aparecen cosas que el
+censo por nombre **no puede ver**, porque no llevan «datex» en el nombre:
+
+| Repositorio hallado SÓLO por código | Quién es | Por qué importa |
+| --- | --- | --- |
+| [`tmfg/digitraffic-road`](https://github.com/tmfg/digitraffic-road) | 🥇 **Fintraffic** (empresa estatal finlandesa) | **5.083 commits, vivo el 2026-12-11.** Es el repositorio **más activo de todo el plano** y el censo por nombre lo daba por inexistente |
+| [`NDW-Realtime/ndw-ocpi-receiver`](https://github.com/NDW-Realtime/ndw-ocpi-receiver) | **NDW**, el NAP neerlandés | 1 commit (2022-04-04): el NAP publica, pero publica una semilla |
+| [`openTdataCH/ojp-nova`](https://github.com/openTdataCH/ojp-nova) | Open Transport Data CH (oficial) | 164 commits, vivo hoy, **sin licencia** |
+| [`tomtom-international/openlr`](https://github.com/tomtom-international/openlr) | TomTom | la referenciación de localización sin la que el incidente no se cruza con otro mapa |
+
+### Lo que se movió esta semana, por nombre
+
+| Repositorio | Licencia (bytes) | `git log` | Nota |
+| --- | --- | --- | --- |
+| [`datex2-tools/datex2-xml2json`](https://github.com/datex2-tools/datex2-xml2json) | **EUPL**, 13.818 B / `15ccc20698d9` | 2026-03-09 → **2026-12-14** | ⚠️ **parece oficial y no lo es**: sus committers son `mfdz.de` y `binary-butterfly.de`, sociedad civil alemana. El nombre de la organización y la licencia europea **no** acreditan a nadie |
+| [`JannikHerter/openwebmap`](https://github.com/JannikHerter/openwebmap) | **AGPL-3.0**, 34.523 B / `0d96a4ff68ad` | 2026-11-19 → **2026-12-14**, **1.287 commits** | alternativa web a Google Maps sobre OSM **con tráfico en vivo de fuentes públicas**; el repo más rápido del plano |
+| [`CarregaErvilhas/nap-dashboard`](https://github.com/CarregaErvilhas/nap-dashboard) | NOASSERTION (insignia; **sin leer**) | 2026-08-16 → **2026-12-14**, 290 commits | análisis de la red portuguesa: NAP **MOBI.E** (DATEX II), tarifas y registro DGEG |
+| [`OpenChargingCloud/WWCP_DatexII`](https://github.com/OpenChargingCloud/WWCP_DatexII) | AGPL-3.0 (insignia) | 2025-02-19 → **2026-12-14**, 98 commits | puente entre protocolos de recarga y DATEX II v3 |
+| [`rneubauer/apx`](https://github.com/rneubauer/apx) | NOASSERTION (insignia) | 2026-08-06 → 2026-11-17, 210 commits | norma complementaria abierta a **APDS 4.1** para API de aparcamiento |
+
+### Censo de ruido del plano, #226–#231 — el token `datex` es 60 % otra cosa
+
+| # | Token | Población | Ruido medido en la cabeza leída |
+| --- | --- | --- | --- |
+| **#226** | `datex` | **301** | 🔴 **18 de 30 no son tráfico (60 %)**: [`mumuy/datex`](https://github.com/mumuy/datex) **79★**, una biblioteca china de **formateo de fechas**, es la posición 1 del token |
+| **#227** | `datex` (familia `unyt-org`) | — | **8 de los 30** son [`unyt-org/datex-specification`](https://github.com/unyt-org/datex-specification) y hermanos: **otro protocolo llamado DATEX**, sin relación con el tráfico. *«The official DATEX Specification»* — y no es ésta |
+| **#228** | `datex` (salud) | — | 🥇 [`anaesthetic-health-chart/anaesthetic-adaptor-vscapture`](https://github.com/anaesthetic-health-chart/anaesthetic-adaptor-vscapture): **DATEX es también un monitor de anestesia** (Datex-Ohmeda). Cuarto significado distinto del mismo token |
+| **#229** | `datex` (juegos) | — | [`QuantumApprentice/DatExplorer-II`](https://github.com/QuantumApprentice/DatExplorer-II): empaquetador de ficheros `.DAT` de **Fallout 1/2** |
+| **#230** | `capufe` | **22** | 🔴 **0 de 4 en plano**: la posición 1 es [`vnt87/capufeed`](https://github.com/vnt87/capufeed), *«una app para seguir las tomas de mi bebé Capu»*. El operador federal de autopistas de México comparte token con un diario de lactancia |
+| **#231** | `datex brasil` · `uoct chile` · `vics japan traffic` | **0 · 0 · 0** | los tres devuelven **cero repositorios**: fuera de EMEA el token no nombra nada, y eso se mide, no se supone |
+
+⚠️ **Lectura para quien compre por token:** las cuatro consultas más obvias de este plano (`datex`, `capufe`,
+`datex brasil`, `uoct chile`) llevan a una biblioteca de fechas, a un diario de lactancia y a dos ceros — y
+**ninguna de ellas encuentra el repositorio de 5.083 commits que es el plano de verdad**.
+
 ## 2026-12-14 — pasada 72: contar repositorios dijo CERO y contar código dijo 1.144 — el censo por nombre se invirtió
 
 **Lo que se movió, medido por dos censos distintos sobre el MISMO plano.** El Reglamento (UE) 692/2011 obliga a

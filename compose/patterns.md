@@ -9444,3 +9444,91 @@ contrato real no es el de la norma, y no tiene nada que lo garantice.
 | «Si lo sirve el organismo oficial, hay compromiso» | 🔴 **El organismo australiano MOVIÓ su host** de `api.data.abs.gov.au` a `data.api.abs.gov.au`. **223 ficheros de código apuntan al viejo.** Ser oficial no es ser estable |
 | «La proyección JSON es un servicio público» | Existe para **el visor del propio regulador** (`api/dissemination/statistics/1.0/`, que es lo que consume `eurostat-map`). El ecosistema viaja en la fontanería interna del regulador, **sin que nada se lo haya prometido** |
 | «En LATAM hay menos ecosistema» | 🥇 **Falso y medido al revés:** `apisidra.ibge.gov.br` aparece en **2.356 ficheros**, más que Statistics Canada (1.284) y que el e-Stat japonés (1.116). Lo que falta en LATAM **no es ecosistema: es firma de agencia** |
+
+## Patrón 84 — Servicio de información vial multi-región sobre DATEX II (EMEA) y WZDx (North America), con el enrutado de licencia decidido ANTES de escribir código
+
+**Cuándo se usa.** El cliente opera carretera en las dos orillas —logística, seguros de flota, navegación,
+gestión de obras— y pide *«un servicio único de incidencias y obras»*. Las dos orillas tienen norma, y **las dos
+normas tienen licencias opuestas**: ésa es la decisión que hay que tomar primero, no al final.
+
+### El enrutado de licencia, con el byte detrás (todo leído con `git cat-file`, no por insignia)
+
+| Si el entregable del cliente es… | Se puede usar | No se puede usar sin consecuencia |
+| --- | --- | --- |
+| **producto cerrado, redistribuido** | 🥇 **WZDx, CC0-1.0** (7.048 B / `a2010f343487`) — dominio público, se copia el esquema dentro del producto sin obligación; **`juherr/datex4j`** Apache-2.0 (11.357 B / `c71d239df917`); **`tomtom-international/openlr`** Apache-2.0 (11.965 B / `1b331f36b0db`); **`ibi-group/IBI.WZDx`** MIT (1.066 B / `302f7691c7de`) | 🔴 **`tmfg/digitraffic-road`** y **`datex2-tools/datex2-xml2json`**, **EUPL**: copyleft — una derivada se publica. Se despliega y se consume, **no se funde en el producto** |
+| **servicio operado para el cliente** | todo lo anterior **más** la EUPL, si se acepta publicar las modificaciones del propio componente | 🔴 **AGPL-3.0** (`openwebmap`, `openconditions`, 34.523 B / `0d96a4ff68ad`) si el servicio es accesible por red: la AGPL alcanza al uso en red |
+| **cualquier caso** | los **XSD que publica cada NAP** | 🔴🔴 **`DATEX-II-EU/datexiimodel` y `DATEX-II-EU/Extensions`: NO TIENEN FICHERO DE LICENCIA.** No hay permiso expreso. **Se leen como referencia; no se copian ni se derivan** |
+
+### El cableado, pieza por pieza
+
+1. **Descubrimiento de fuentes** — [`napcore-tools/web-awesome_napcore_tools`](https://github.com/napcore-tools/web-awesome_napcore_tools)
+   (**MIT**, 1.130 B / `15b39ca85980`): catálogo **oficial** de NAPCORE de las herramientas y puntos de acceso
+   europeos. Es el índice por el que se empieza, y es el único artefacto oficial del plano con licencia legible.
+2. **Ingesta EMEA** — [`juherr/datex4j`](https://github.com/juherr/datex4j) (**Apache-2.0**) para analizar,
+   validar y serializar **DATEX II v2 y v3** en la JVM. Si la casa es Python, el camino es
+   [`datex2-tools/datex2-xml2json`](https://github.com/datex2-tools/datex2-xml2json) para bajar a JSON y
+   **GeoParquet** — ⚠️ **EUPL: se ejecuta como proceso separado, no se enlaza dentro del producto.**
+3. **Ingesta North America** — el esquema **WZDx** directo desde
+   [`usdot-jpo-ode/wzdx`](https://github.com/usdot-jpo-ode/wzdx) (**CC0**), y para **producir** *feeds*
+   [`WSDOT/wzdx.models`](https://github.com/WSDOT/wzdx.models) (**CC0**, byte-idéntica a la federal). Para
+   **consumir**, [`ibi-group/IBI.WZDx`](https://github.com/ibi-group/IBI.WZDx) (**MIT**).
+4. **Normalización geográfica — el paso que casi todos se saltan** —
+   [`tomtom-international/openlr`](https://github.com/tomtom-international/openlr) (**Apache-2.0**): un
+   incidente DATEX II viene referenciado sobre la red del emisor. **Sin referenciación dinámica de localización,
+   el incidente no se cruza con el mapa del cliente**, y ése —y no el análisis del XML— es el trabajo real.
+5. **Capa de agente** — [`malkreide/swiss-road-mobility-mcp`](https://github.com/malkreide/swiss-road-mobility-mcp)
+   (**MIT**, 1.069 B / `ac1fc40e61a6`, **344 commits**) como **referencia de forma**: expone tráfico DATEX II,
+   recarga y aforos como herramientas MCP. 🔧 **Nómbrense las herramientas por el DOMINIO y no por el
+   catálogo** (`obras_en_ruta(tramo, ventana)`, no `get_datex_publication`), y **devuélvase siempre el
+   identificador de publicación del NAP y la hora de extracción** junto al dato: es la diferencia entre una demo
+   y algo que un director de operaciones firma.
+6. **Verificación visual de un *feed* nuevo, en minutos** —
+   [`Graphmasters/nap-roadworks-viewer`](https://github.com/Graphmasters/nap-roadworks-viewer)
+   (**Apache-2.0**): abre *feeds* de obras y cortes de los NAP **en el navegador, sin servidor**. Es la forma
+   más barata de comprobar que un NAP nuevo entrega lo que dice antes de escribir un adaptador.
+7. **Referencia de arquitectura, para leer y no para clonar** —
+   [`tmfg/digitraffic-road`](https://github.com/tmfg/digitraffic-road): **5.083 commits** de un NAP nacional
+   real en producción. Es el mejor documento de diseño del vertical, y es EUPL.
+
+## Patrón 85 — La auditoría de una tarde: decidir si se puede depender de un repositorio de agencia
+
+**Nace de `R73-1`.** En este plano, dos agencias europeas de carreteras publicaron código DATEX II: una lleva
+**18 commits** y murió en 2021, la otra **5.083** y commiteó anteayer. **La firma no distingue entre ellas.** Lo
+que sigue sí, y se ejecuta sin ejecutar código de terceros:
+
+```bash
+# 1. ¿Existe? Única prueba de existencia, y resuelve la rama de paso.
+git ls-remote --symref https://github.com/<owner>/<repo> HEAD
+
+# 2. Clonar SIN blobs ni checkout: nada de terceros se ejecuta, sólo se leen bytes.
+git clone --filter=blob:none --no-checkout https://github.com/<owner>/<repo> r && cd r
+
+# 3. ¿Sostiene carga o es una publicación lateral?  (R73-1)
+git log --reverse --format=%ad --date=short | head -1   # nacimiento
+git log -1 --format=%ad --date=short                    # último latido
+git rev-list --count HEAD                               # volumen
+
+# 4. ¿Quién lo ESCRIBE, que no es quien lo FIRMA?  (R73-6)
+git log --format='%ae' | sort | uniq -c | sort -rn | head
+
+# 5. ¿Se puede importar?  Léase el BLOB, nunca la insignia.  (obligación 7)
+git ls-tree -r --name-only HEAD | grep -iE '^(LICEN[SC]E|COPYING)'
+git cat-file -p HEAD:LICENSE | head -5
+```
+
+**Cómo se leen las cinco salidas, con los umbrales que esta pasada midió:**
+
+| Señal | Lo que significa | Medido en la 73 |
+| --- | --- | --- |
+| **último latido > 18 meses** | el dueño ya no lo necesita internamente | `vegvesen/datex-client`: último commit 2021-08-19, **y sigue siendo el repo oficial** |
+| **commits de dos órdenes de magnitud** | 18 contra 5.083 separa *conveniencia* de *servicio* | **282×** entre dos agencias del mismo gremio |
+| **correo del committer ≠ dominio de la organización** | lo mantiene un contratista: la continuidad depende de un contrato que usted no ve | `napcore-tools`: **358 de 372** commits desde `tamtamresearch.com` |
+| **sin fichero de licencia** | ⚠️ **no hay permiso expreso**, por oficial que sea el dueño | **3 de 21**, entre ellos **el modelo UML normativo de DATEX II** |
+| **nombre institucional + licencia europea** | **no acredita nada** | `datex2-tools` es sociedad civil; `cdvcz`, que no lo parece, **es un instituto público** |
+
+🔴 **Límite honesto de este patrón, declarado:** las tres primeras señales son **retrospectivas** —se leen del
+resultado que pretenden explicar— y por eso **no sirven el día que un repositorio nace**. Qué señal *ex ante*
+existe, si es que existe alguna, es exactamente lo que se nomina para la pasada 74 en `intel/trends.md` §13.
+Mientras tanto, la política defendible ante un cliente es la conservadora: **no se depende de un repositorio de
+agencia que no sea el servicio mismo, y lo que se copia dentro del producto es sólo lo que está en dominio
+público o bajo licencia permisiva leída por bytes.**

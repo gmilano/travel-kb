@@ -14,6 +14,49 @@ updated: 2026-12-14
 
 
 
+## 2026-12-14 — pasada 73: la agencia SÍ publicó su adaptador, y es el repositorio más muerto del plano
+
+**Lo nuevo de la semana no es un agente de viaje: es la respuesta medida a la pregunta que la pasada 72 dejó
+abierta.** La 72 nominó la ley —*cuando el organismo oficial publica su propio adaptador donde ya publicaban
+terceros, ¿los desplaza (H1), los complementa (H2) o no causó nada (H3)?*— y nombró tres hipótesis. **El plano
+de DATEX II contesta que las tres están MAL PLANTEADAS**, y lo contesta con dos repositorios oficiales de la
+misma región:
+
+| Repositorio OFICIAL | Agencia | Licencia por bytes | `git log` | Estado |
+| --- | --- | --- | --- | --- |
+| [`vegvesen/datex-client`](https://github.com/vegvesen/datex-client) | **Statens vegvesen** (Noruega) | MIT, 1.073 B / `423a697fe094` | 2019-10-29 → 2021-08-19 | 🔴 **muerto**, 18 commits, 2★ |
+| [`tmfg/digitraffic-road`](https://github.com/tmfg/digitraffic-road) | **Fintraffic** (Finlandia) | EUPL, 13.827 B / `6fc9e709ccbf` | 2016-01-25 → **2026-12-11** | 🥇 **vivo**, **5.083 commits** |
+
+🥇🥇 **La firma de agencia no predice nada. Lo que predice es si el repositorio SOSTIENE CARGA para quien lo
+publica.** El de Noruega era una biblioteca de conveniencia; el de Finlandia **es el servicio nacional de dato
+vial funcionando**. Misma región, misma norma, misma década, resultado opuesto.
+
+**Los agentes nuevos de la semana, todos posteriores a la entrada oficial y todos de gente distinta a la de la
+ola anterior:**
+
+| Agente | Licencia (bytes) | Primer commit | Qué aporta |
+| --- | --- | --- | --- |
+| [`malkreide/swiss-road-mobility-mcp`](https://github.com/malkreide/swiss-road-mobility-mcp) | MIT, 1.069 B / `ac1fc40e61a6` | 2026-03-04 | **MCP** sobre tráfico DATEX II suizo, recarga y aforos — 344 commits |
+| [`Graphmasters/nap-roadworks-viewer`](https://github.com/Graphmasters/nap-roadworks-viewer) | Apache-2.0, 11.358 B / `cfc7749b96f6` | 2026-11-09 | lee *feeds* DATEX II **de los NAP** en el navegador, sin servidor |
+| [`juherr/datex4j`](https://github.com/juherr/datex4j) | Apache-2.0, 11.357 B / `c71d239df917` | 2026-07-23 | el *toolkit* Java que faltaba para v2 **y** v3 |
+| [`KFergusonUK/StreetWorks-SDK`](https://github.com/KFergusonUK/StreetWorks-SDK) | MIT, 1.071 B / `65814b6403c1` | 2026-07-02 | obras de vía pública de las cuatro naciones del RU en un modelo |
+| [`ai4mobility/WZDx-Tools`](https://github.com/ai4mobility/WZDx-Tools) | MIT, 1.082 B / `57a9b5634f13` | 2026-11-06 | el equivalente norteamericano, sobre WZDx |
+
+🥇 **El dato de tendencia que vale la diapositiva: las dos olas de terceros de este plano NO COMPARTEN UNA SOLA
+PERSONA.** La ola 1 (2014-09-12 → 2022-12-13, **15 repositorios**) está **muerta al 100 %: 0 de 15 tienen un
+solo commit posterior al 2023-06-07**, fecha en que el organismo de normalización publicó su primer
+repositorio. La ola 2 (2025-02-19 → hoy, **10 repositorios**) está **viva** y la firman dueños completamente
+distintos. **El organismo oficial no desplazó a nadie: publicó sobre un cementerio, y el ecosistema que hay hoy
+volvió a sembrarse solo, después.**
+
+🔴 **Y el aviso de compra, medido:** el **modelo UML oficial de DATEX II no tiene fichero de licencia**
+([`DATEX-II-EU/datexiimodel`](https://github.com/DATEX-II-EU/datexiimodel) y
+[`DATEX-II-EU/Extensions`](https://github.com/DATEX-II-EU/Extensions), **sin blob**, comprobado por
+`git ls-tree`). El artefacto normativo sobre el que se construiría es **el único del plano que no se puede
+importar con seguridad**. En North America pasa justo lo contrario:
+[`usdot-jpo-ode/wzdx`](https://github.com/usdot-jpo-ode/wzdx) publica la especificación **bajo CC0-1.0**
+(7.048 B / `a2010f343487`) y tiene **113★**, más que todo el plano DATEX II junto.
+
 ## 2026-12-14 — pasada 72: la agencia que publica el agente se lleva 10× las estrellas, y LATAM no tiene ninguna
 
 **Lo nuevo de la semana no es un agente de viaje: es QUIÉN firma el agente de dato oficial.** La pasada 71

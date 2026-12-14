@@ -3346,3 +3346,26 @@ institucionales. **Se puede construir encima, pero el régimen no es el de MIT y
 sabiendas, no por inercia.** Para una entrega donde el cliente exige permisiva pura, las candidatas son
 `ondata/opensdmx` (MIT), `epam/statgpt` (MIT) y `unicef-drp/unicefData` (MIT) — y ninguna de las tres la firma
 una agencia.
+
+## Pasada 73 (2026-12-14) — plataformas reales de dato vial sobre las que se puede poner IA encima
+
+El equivalente de Odoo en este plano no es un ERP: es **el servicio nacional de dato de tráfico**. Tres son
+customizables de verdad, y una no lo es aunque lo parezca.
+
+| Plataforma | Qué es, en producción | Licencia (leída por bytes) | Qué se le pone encima |
+| --- | --- | --- | --- |
+| [`tmfg/digitraffic-road`](https://github.com/tmfg/digitraffic-road) — **Digitraffic** (Fintraffic, Finlandia) | el **servicio nacional finlandés de dato vial**: incidentes, obras, meteorología de calzada, aforos, cámaras. **5.083 commits**, último el 2026-12-11 | **EUPL**, 13.827 B / `6fc9e709ccbf` | es la referencia de arquitectura de NAP completa que existe en abierto. **Aviso: EUPL es copyleft con cláusula de compatibilidad** — se despliega y se extiende, pero una derivada se publica; conviene decidirlo antes, no después |
+| [`usdot-jpo-ode/wzdx`](https://github.com/usdot-jpo-ode/wzdx) — **WZDx** (USDOT) | la **especificación** de intercambio de datos de obras, publicada como repositorio, **113★**, 1.605 commits | **CC0-1.0**, 7.048 B / `a2010f343487` | 🥇 **dominio público: se puede copiar el esquema dentro de un producto cerrado sin obligación alguna.** Es la base más libre del vertical |
+| [`tomtom-international/openlr`](https://github.com/tomtom-international/openlr) — **OpenLR** | referenciación dinámica de localización: traduce «este incidente, en este tramo» entre mapas distintos | **Apache-2.0**, 11.965 B / `1b331f36b0db` | la pieza sin la que un *feed* DATEX II no se cruza con el mapa del cliente. Se integra como biblioteca, con patente expresamente licenciada |
+| [`DATEX-II-EU/Extensions`](https://github.com/DATEX-II-EU/Extensions) + [`datexiimodel`](https://github.com/DATEX-II-EU/datexiimodel) | el **modelo UML y las extensiones oficiales** del estándar | 🔴 **SIN FICHERO DE LICENCIA** (`git ls-tree -r HEAD`) | ⚠️ **no es una plataforma: es un documento sin permiso expreso.** Se lee para entender el modelo; lo que se consume son los XSD que publica cada NAP |
+
+### El hueco de plataforma que esta pasada midió y no va a rellenar con relleno
+
+🔴 **No existe un ERP/CRM de viaje bajo MIT o Apache-2.0.** Se buscó explícitamente
+(`open source platform travel ERP CRM MIT Apache`) y lo que hay es: **Icaro** (agencias de viaje y
+turoperadores: reservas, pagos, documentación, proveedores) bajo **GPL-2.0**; **TravelCRM** (CRM en Pyramid
+para agencias) **sin licencia acreditada en la fuente**; y los generalistas **Odoo** y **Dolibarr**, que no
+traen módulo de viaje. **Fuente secundaria (búsqueda web), no verificada por bytes: se etiqueta como tal y no
+se promueve a fila de dato.** La recomendación honesta para un estudio es la de siempre en este vertical:
+**base permisiva generalista + módulo de dominio propio**, nunca un *fork* de GPL-2.0 en un producto que el
+cliente quiere cerrar.

@@ -5789,3 +5789,45 @@ a 1.074 B. **La longitud de una MIT no identifica nada, en ninguna dirección.**
 [`sdmx-twg/vtl`](https://github.com/sdmx-twg/vtl) (**un órgano de normalización**) — **ninguno es una
 biblioteca en C/Fortran.** La hipótesis *«`develop` es cosa del gremio meteorológico»* queda **refutada**; lo
 que correlaciona aquí es **la propiedad INSTITUCIONAL**. Resuélvase siempre con `git ls-remote --symref HEAD`.
+
+## Pasada 73 (2026-12-14) — los cimientos del dato de tráfico por carretera: lo que sostiene carga y lo que no
+
+El plano de esta pasada es **DATEX II** (CEN/TS 16157 · EN 16157, Directiva **2010/40/UE** y reglamentos
+delegados **885/2013**, **886/2013** y **2022/670**, servido por los **Puntos de Acceso Nacionales**) y su
+análogo norteamericano **WZDx** (USDOT). Lo que sigue está **fechado por `git log`**, con la **licencia leída
+por bytes** y la URL **verificada con `git ls-remote` antes de escribirse**.
+
+| Repositorio | Quién lo firma | Licencia (leída por bytes) | `git log` | Por qué es cimiento |
+| --- | --- | --- | --- | --- |
+| [`tmfg/digitraffic-road`](https://github.com/tmfg/digitraffic-road) | 🥇 **Fintraffic**, empresa estatal finlandesa | **EUPL**, 13.827 B / `6fc9e709ccbf` (`LICENSE.txt`) | 2016-01-25 → **2026-12-11**, **5.083 commits** | **El servicio nacional de dato vial, en producción y abierto.** Es el repositorio más vivo del plano y el único que es *el sistema* y no *una publicación sobre el sistema* |
+| [`usdot-jpo-ode/wzdx`](https://github.com/usdot-jpo-ode/wzdx) | 🥇 **USDOT / Joint Program Office** | **CC0-1.0**, 7.048 B / `a2010f343487` | 2018-12-03 → 2024-11-12, **1.605 commits**, **113★**, rama por defecto **`develop`** | **La especificación MISMA publicada como repositorio y en dominio público.** Es el ancla sobre la que creció todo el ecosistema de obras de North America |
+| [`tomtom-international/openlr`](https://github.com/tomtom-international/openlr) | TomTom (empresa) | **Apache-2.0**, 11.965 B / `1b331f36b0db` | 2019-05-17 → 2025-10-31, 229 commits | **Referenciación dinámica de localización**: el problema que hay que resolver *antes* de poder cruzar un incidente DATEX II con cualquier mapa que no sea el del emisor |
+| [`WSDOT/wzdx.models`](https://github.com/WSDOT/wzdx.models) | **Washington State DOT** (agencia estatal) | **CC0-1.0**, 7.048 B / `a2010f343487` — 🥇 **byte-idéntica a la de USDOT** | 2022-05-19 → **2026-10-29**, 102 commits | Clases y constructores para **producir** *feeds* WZDx. Una agencia estatal construyendo sobre la federal, con la misma licencia literal |
+| [`CDOT-CV/Work_Zone`](https://github.com/CDOT-CV/Work_Zone) | **Colorado DOT** | **MIT**, 1.048 B / `2f97a5ba9ad5` (`LICENSE.md`, 🔴 **sin la línea de título «MIT License»**) | 2020-12-21 → **2026-04-13**, **869 commits** | La cadena de ingesta de obras de un DOT estatal, viva seis años. Es la prueba de que en North America el adaptador de agencia **sí** sostiene carga |
+| [`napcore-tools/web-awesome_napcore_tools`](https://github.com/napcore-tools/web-awesome_napcore_tools) | **NAPCORE** — *National Access Point Coordination Organisation for Europe* | **MIT**, 1.130 B / `15b39ca85980`, titular literal *«NAPCORE …»* | 2025-10-22 → 2026-12-07, **372 commits** | El **catálogo oficial** de herramientas de dato de movilidad europeo: el índice por el que un estudio empieza a buscar, aunque no sea código de adaptador |
+| [`openTdataCH/ojp-nova`](https://github.com/openTdataCH/ojp-nova) | Open Transport Data CH (Suiza, oficial) | 🔴 **SIN BLOB DE LICENCIA** | 2023-04-14 → **2026-12-14**, 164 commits | Vivo y oficial, pero **no importable tal cual**: se cita como referencia de arquitectura, no como dependencia |
+| [`DATEX-II-EU/Extensions`](https://github.com/DATEX-II-EU/Extensions) | 🔴 **el organismo de normalización DATEX II** | 🔴 **SIN BLOB DE LICENCIA** | 2023-06-07 → 2026-07-30, 84 commits | **⚠️ NO IMPORTAR.** Es el artefacto normativo del estándar y es el único cimiento del plano que **no se puede licenciar**. Se lee, no se copia |
+| [`cdvcz/datex2`](https://github.com/cdvcz/datex2) | **Centrum dopravního výzkumu, v.v.i.** (instituto público checo de investigación del transporte) | **BSD-3-Clause**, 1.514 B / `5a0911deb394` | 2014-12-31 → **2015-01-27**, 36 commits | **⚠️ Histórico, no importar.** Es el *«DATEX II para Java»* más antiguo del plano y **lo firmó un ente público**, no un tercero: rompe la dicotomía oficial/tercero que la nominación daba por buena |
+
+### El resultado que cambia cómo se elige cimiento en este vertical
+
+🥇🥇 **De las nueve filas, las cuatro que sostienen carga real llevan licencia LEÍDA y permisiva o pública
+(EUPL · CC0 · CC0 · MIT), y las dos que son artefacto normativo NO LLEVAN NINGUNA.** El patrón no es *«lo
+oficial es mejor cimiento»*: es **«lo que su dueño hace funcionar es mejor cimiento»**. Fintraffic y los dos DOT
+estatales corren el servicio; el organismo de normalización publica un documento.
+
+🔴 **Dato duro para la propuesta: el modelo UML oficial de DATEX II (`DATEX-II-EU/datexiimodel`, 7 commits) y
+sus extensiones (84 commits) no tienen fichero de licencia.** Comprobado con `git ls-tree -r HEAD` sobre un
+clon `--filter=blob:none`, no por insignia. Un cliente que pida *«constrúyanmelo sobre el modelo oficial»* está
+pidiendo construir sobre un artefacto sin permiso expreso: se construye sobre **los XSD publicados por el NAP
+que haya que consumir**, y se cita el modelo como referencia.
+
+🥇 **Y el par de licencias byte-idéntico que confirma la regla de plantilla de la flota, en una familia nueva:**
+`usdot-jpo-ode/wzdx` y `WSDOT/wzdx.models` comparten **CC0-1.0 exacta, 7.048 B / `a2010f343487`**, con dueños
+distintos — igual que [`JannikHerter/openwebmap`](https://github.com/JannikHerter/openwebmap) y
+[`OpenConditions/openconditions`](https://github.com/OpenConditions/openconditions) comparten **AGPL-3.0,
+34.523 B / `0d96a4ff68ad`**. **CC0 y AGPL-3.0 no llevan campo por proyecto dentro del texto ⇒ son hashables.**
+MIT sí lo lleva, y por eso en esta misma pasada da **seis longitudes distintas** (1.048 · 1.066 · 1.069 · 1.071
+· 1.072 · 1.073 · 1.082 · 1.130 B): 🥇 **la de NAPCORE es la más larga del corpus porque el nombre del titular
+—*«NAPCORE - National Access Point Coordination Organisation for Europe»*— es el más largo.** La longitud de MIT
+**mide el nombre del dueño**, no la licencia.
