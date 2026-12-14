@@ -8213,3 +8213,127 @@ discriminador, es el único»*. **Esta pasada la acota: la regla depende de CÓM
   una licencia por bytes sin ejecutar nada**. `sleep` en primer plano **bloqueado** (usar
   `python3 -c 'import time;time.sleep(n)'`). **Ningún host de regulador resuelve** (`G55-1`).
   **Cero código de terceros EJECUTADO: 14.ª pasada, es POLÍTICA.**
+
+## Receta 177 — Construir sobre dato público británico sin heredar su deuda de licencia (el patrón de las DOS LICENCIAS Y LOS DOS ESTADOS)
+
+**Problema real, medido esta pasada:** el dato ferroviario británico es gratuito, masivo y abierto, y
+**0 de los 10 repositorios más visibles construidos sobre dato público británico llevan licencia de
+código** mientras **10 de 10 declaran la del dato**. Si un encargo hereda esos repos tal cual, hereda
+**software sin permiso** apoyado en **dato con permiso**, y además puede heredar un **tope de retención de
+1 mes** que hace ilegal el lago de datos que el cliente pidió.
+
+**Piezas concretas, todas verificadas vivas:**
+
+| Papel | Artefacto | Licencia (por bytes) | Por qué ésta |
+|---|---|---|---|
+| Cliente de tiempo real | [`raildatamarketplace/rdm-darwin-kafka-client`](https://github.com/raildatamarketplace/rdm-darwin-kafka-client) | **MIT** (`LICENSE.md` 1.076 B / `775a5ae11e34`) | 🥇 Lo publica **el propio operador del mercado** y es el único artefacto oficial con permiso claro |
+| Ejemplo de *feeds* crudos | [`openraildata/td-trust-example-python3`](https://github.com/openraildata/td-trust-example-python3) | **MIT-0** (`LICENCE.txt` 908 B / `105602ceb41d`) | **MIT No Attribution**: ni siquiera obliga a conservar el aviso |
+| Horario a servicio | [`peter-mount/nrod-cif`](https://github.com/peter-mount/nrod-cif) | **Apache-2.0** (11.357 B / `43070e2d4e53`) | Patente expresa; apto para producto |
+| Dato de referencia | [`realtimetrains/nr-reference-data`](https://github.com/realtimetrains/nr-reference-data) | **CC BY 4.0** (14.526 B, íntegro) | 🥇 Licencia de DATO sobre DATO: la combinación coherente del plano |
+| Padrón de paradas | [`department-for-transport-public/Open_NaPTAN`](https://github.com/department-for-transport-public/Open_NaPTAN) | **MIT** | Publicado por el **propio ministerio** |
+| ❌ **NO USAR** | [`gadec-uk/departures-board`](https://github.com/gadec-uk/departures-board) | **CC BY-NC-SA 4.0** (`LICENSE` de 225 B) | 🔴 **No comercial**: 188★ y aun así prohibido en encargo de pago |
+
+**Cableado, en seis pasos y sin ejecutar nada de terceros en la fase de evaluación:**
+
+1. **Antes de elegir, leer los bytes, no el badge.** `git clone --filter=blob:none --no-checkout` →
+   `git ls-tree -r --long HEAD | grep -iE '(LICEN[CS]E|COPYING)'` → `git cat-file -p <sha>`. **Buscar
+   `LICENCE` con grafía británica además de `LICENSE`**: en este plano 2 de los 3 primeros ficheros de
+   licencia usan la grafía con `C`.
+2. **Leer las CUATRO PRIMERAS LÍNEAS del fichero antes del texto canónico.** Ahí vive la excepción:
+   `swlines/CIFReader` pone *«All files with exception of those listed below are under GPL v3»* y excluye
+   dos CSV a **CC BY-SA 3.0**. Un normalizador que busque *«GNU GENERAL PUBLIC LICENSE»* **tira la
+   excepción en silencio**.
+3. **Clasificar cada repositorio en TRES cubos, no dos:** *sólo código* · *sólo dato* · *código + dato*.
+   El tercero es el único que necesita dos dictámenes, y es el que rompe las auditorías.
+4. **Para cada conjunto de dato, registrar DOS ESTADOS, no uno:** `retenible` y `no retenible`. El
+   Rail Data Marketplace etiqueta `NWR Schedule` y `NWR Stations Accessibility Assets` **ambos como
+   «Open (OGL3)»** y el segundo exige **borrar todo en 1 mes** y limita el uso al **Reino Unido**.
+   **Ningún catálogo de datos estándar trae este campo: hay que añadirlo.**
+5. **Arquitectura condicionada por el estado:** lo `retenible` va al lago; lo `no retenible` va a un
+   patrón **transformar-y-descartar**, con materialización sólo de agregados y TTL ≤ 1 mes verificado en
+   código, no en documentación.
+6. **Emitir el dictamen POR PRODUCTO, no por fuente.** «Viene de Network Rail» no es un dictamen;
+   «`NWR Schedule`, OGL3, retención libre, territorio sin límite» sí lo es.
+
+⚠️ **Lo que esta receta NO resuelve, declarado:** la «NRE Variation» del OGL no se pudo leer en fuente
+primaria (`G56-3`), así que el estado de los productos Darwin se apoya en *snippets* y en el `README` de
+[`fasteroute/national-rail-stations`](https://github.com/fasteroute/national-rail-stations). **Antes de
+firmar, pedir al cliente el PDF de la licencia que él sí puede descargar.**
+
+## Receta 178 — Detectar en una tubería si tu propio hash describe el fichero o el fichero menos un byte
+
+**Por qué importa:** esta pasada descubrió que **todo largo y todo hash publicado por la flota a través de
+`$(...)` describe el fichero MENOS su salto de línea final**. Mientras todas las pasadas midieron igual el
+error se canceló; **la primera que lea un blob bien verá un falso desajuste de licencia que no es
+jurídico**.
+
+**El control, en cuatro líneas y con el resultado medido de esta pasada:**
+
+```bash
+# blob real: tamaño y hash del contenido ENTERO
+git -C "$D" ls-tree -r --long HEAD | grep -i license      # -> 7048
+git -C "$D" cat-file -p "$SHA" > /tmp/lic.raw
+sha256sum /tmp/lic.raw | cut -c1-12                        # -> a2010f343487
+# la tubería defectuosa: $(...) elimina el \n final
+B=$(git -C "$D" cat-file -p "$SHA")
+printf '%s' "$B" | wc -c                                   # -> 7047
+printf '%s' "$B" | sha256sum | cut -c1-12                  # -> 6d489af62926
+tail -c1 /tmp/lic.raw | od -An -c                          # ->  \n
+```
+
+**Regla operativa:** si `ls-tree --long` y `wc -c` difieren en **exactamente 1** y el último byte es `\n`,
+estás midiendo el cuerpo, no el fichero. 🔧 **Publicar el PAR —`sha256(blob)` y `sha256(blob − \n)`— o
+decir explícitamente cuál se cita.** Un desajuste de un byte entre dos pasadas **no es una diferencia de
+licencia**: es esta tubería.
+
+📌 **Generaliza más allá de las licencias:** cualquier comparación entre industrias de esta flota que use
+`$(...)` para capturar bytes está comparando cuerpos, no ficheros. Afecta a `media` `P55`, `healthcare`
+`R35-3` y al GPL-3.0 `3972dc9744f6` de `retail`.
+
+## Anti-patterns added 2026-12-14 (pasada 56)
+
+- 🔴 **Diseñar un experimento natural sin medir antes la VARIANZA de la variable independiente.** Esta
+  pasada mantuvo seis constantes perfectas y descubrió, después de gastar el censo, que **las dos patas
+  llevan la misma licencia**. Un experimento con variable independiente constante **no es una prueba
+  débil: no es una prueba.** **Leer las dos licencias antes de contar un solo repositorio.**
+- 🔴 **Creer la ausencia que afirma un resumen de búsqueda web.** Esta pasada leyó *«no existe PMS hotelero
+  MIT o Apache»* y el censo devolvió [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms),
+  **Apache-2.0, 137★, push de hoy**. **La ausencia se mide en el censo.**
+- 🔴 **Censar un *feed* por su nombre comercial.** `darwin` = **11.644** y **0/10 en plano**. Cuando el
+  deber o el producto no tiene número, **el único token que discrimina es el espacio de nombres**
+  (`openraildata` = 16, **10/10 en plano**).
+- 🔴 **Contar en la KB sin `-w`.** `OGL` 156→1, `AIP` 108→1, `CIF` 636→**0**, `TRUST` 43→14→**0**. **Cuatro
+  tokens que informaban cobertura inexistente.**
+- 🔴 **Clonar sin `timeout`.** Un clon de `anisotropi4/nesa` colgó la tubería de esta pasada hasta agotar
+  el plazo. **`timeout` en todo clon y toda llamada de red.**
+- 🔴 **Ordenar un plano de datos por estrellas y mirar la fecha del último *commit*.** Los dos artefactos
+  más visibles de esta pasada son precisamente los inutilizables: `gadec-uk/departures-board` (**188★**,
+  **no comercial**) y [`public-transport/transitous`](https://github.com/public-transport/transitous)
+  (**783★, push de hoy, SIN LICENCIA**). **Actividad y permiso son variables independientes.**
+
+## Method notes added 2026-12-14 (pasada 56)
+
+- 🥇 **Cuando el host del regulador está bloqueado, el `README` de quien CONSUME el dato es la mejor
+  fuente secundaria disponible.** La única confirmación de que Darwin va bajo un OGL **variado** vino del
+  `README` de un tercero de 21★, no del regulador. Es **versionado, fechado y atribuible** —mejor que un
+  *snippet*— y **sigue sin ser primario**. Decirlo así.
+- 🥇 **Clasificar los repositorios por lo que REPUBLICAN, no por lo que son.** *Cliente* · *espejo de dato*
+  · *código + dato*. Es la única partición sobre la que una licencia de dato puede actuar, y es la que
+  hace falsable cualquier hipótesis sobre el término (ii).
+- 🥇 **`NOASSERTION` tiene una causa nueva: la licencia es DE DATO.** Un `LICENSE` con un CC BY 4.0
+  impecable sobre un repo de puro dato produce `NOASSERTION` **sin que nada esté mal en el repositorio**.
+  **Para un repositorio de datos el badge es estructuralmente incapaz de decir la verdad.**
+- 🔧 **Buscar `LICENCE` además de `LICENSE`.** En este plano británico **2 de los 3 primeros** ficheros de
+  licencia usan la grafía con `C` (`swlines/CIFReader`, `openraildata/td-trust-example-python3`).
+- 🔧 **Un control regional puede venir de OTRO ORGANISMO DEL MISMO PAÍS.** El Departamento de Transporte
+  publica código MIT sobre su padrón; Network Rail y NRE publican dato y **ningún** código. ⇒ **separa
+  «cultura nacional» de «cultura del organismo»**, que es una confusión que esta flota arrastraba.
+- 🔴 **Y una autocrítica medida, tercera pasada consecutiva en que el instrumento miente antes que el
+  mundo:** mi primer paso de higiene informó **1 cabecera-como-dato** y era **falso positivo**. La causa es
+  exactamente la que `retail` 53 dejó prescrita y nadie implementó: **la regla de la «ranura de cabecera»
+  estaba escrita como razonamiento y no como código.** Una fila `| Nombre | Repo | Licencia |` **seguida
+  de una fila separadora** es una cabecera legítima; sólo es un defecto **fuera** de esa ranura. Al
+  implementarla —`siguiente_fila_es_separadora` como condición, con un control positivo y uno negativo
+  asertados **antes** del barrido del corpus— el recuento real cae a **0 sobre 874 tablas y 4.842 filas**.
+  🔧 **Una prescripción en prosa no es un instrumento. Si una regla de gate no está en código con sus dos
+  controles, no existe.**

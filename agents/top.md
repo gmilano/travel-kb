@@ -4848,3 +4848,56 @@ prohíbe por escrito el uso de consultoría (la primera fue el plano 50, interca
 estrellas se acumulan sobre el artefacto que raspa una fuente DISPUTADA, y una fuente disputada
 atrae licencias defensivas a medida.** Antes de reutilizar el más estrellado de un plano de datos de
 transporte, **leer los bytes**: aquí el badge y el fichero dicen cosas opuestas.
+
+## Pasada 56 (2026-12-14) — agentes de viaje medidos, y la columna que decide no es la licencia del código
+
+**Plano de la pasada:** la **licencia del DATO** en la información ferroviaria de viajeros de Gran
+Bretaña. El censo de agentes de esta tabla se corrió aparte, con `search/repositories`
+(`sort=stars`, consultas cortas espaciadas 6,5 s), y **toda licencia marcada «por bytes» se leyó con
+`git clone --filter=blob:none --no-checkout` + `ls-tree -r --long` + `cat-file`** — el único canal
+que lee una licencia sin ejecutar nada de terceros.
+
+| Nombre | Repo | Licencia | ★ | Push | Descripción | Región |
+|---|---|---|---|---|---|---|
+| TREK | [liketrek/TREK](https://github.com/liketrek/TREK) | **AGPL-3.0** (badge) | **16.307** | 2026-12-10 | El planificador de viajes abierto más grande medido: colaboración en tiempo real, reservas, presupuestos y listas de equipaje. ⚠️ **AGPL: el SaaS derivado obliga a publicar fuente** | Global |
+| travel-hacking-toolkit | [borski/travel-hacking-toolkit](https://github.com/borski/travel-hacking-toolkit) | **MIT** (badge) | **1.112** | 2026-12-08 | Búsqueda con efectivo, puntos, millas y vuelos de premio; *skills* y servidor MCP listos para incrustar | North America |
+| ai-travel-agent | [nirbar1985/ai-travel-agent](https://github.com/nirbar1985/ai-travel-agent) | **MIT** (badge) | **813** | 2025-08-21 | Agente de viaje sobre LangGraph. ⚠️ **16 meses sin push** | Global |
+| mcp-server-airbnb | [openbnb-org/mcp-server-airbnb](https://github.com/openbnb-org/mcp-server-airbnb) | **MIT** (badge) | **576** | 2026-12-08 | Servidor MCP para buscar alojamiento en Airbnb; corre local | Global |
+| mcp-google-map | [cablate/mcp-google-map](https://github.com/cablate/mcp-google-map) | **MIT** (badge) | **512** | 2026-10-22 | 18 herramientas de Google Maps y 3 *skills* por MCP: búsqueda de lugares, rutas y planificación | APAC |
+| azure-ai-travel-agents | [Azure-Samples/azure-ai-travel-agents](https://github.com/Azure-Samples/azure-ai-travel-agents) | **MIT** (badge) | **485** | 2026-12-12 | Muestra empresarial sobre ACA: MCP + varios agentes orquestados. Útil como ESQUELETO de arquitectura | North America |
+| wanderlog-mcp | [shaikhspeare/wanderlog-mcp](https://github.com/shaikhspeare/wanderlog-mcp) | **MIT** (badge) | **202** | 2026-11-30 | Servidor MCP para construir y editar itinerarios conversando | North America |
+| china-travel-kit | [tczyliu/china-travel-kit](https://github.com/tczyliu/china-travel-kit) | **MIT** (badge) | **180** | 2026-08-25 | Datos de viaje receptivo a China con trazabilidad de fuente, CLI, API HTTP y servidor MCP | APAC |
+| flightclaw/agents | [flightclaw/agents](https://github.com/flightclaw/agents) | **MIT** (badge) | **97** | 2026-11-21 | Búsqueda de vuelo, seguimiento de precio y reserva para agentes; MCP alojado + parte abierta | Global |
+| trip-planner-skill | [skywain/trip-planner-skill](https://github.com/skywain/trip-planner-skill) | **MIT** (badge) | **52** | 2026-10-10 | *Skill* de planificación para cualquier agente que lea `SKILL.md` (Claude Code, Codex, Gemini CLI, Cursor) | Global |
+
+**Son 10 filas reales, con 10 URLs verificadas VIVAS por `git ls-remote` DESPUÉS de escribirlas.**
+Ninguna fila de ejemplo, ninguna cabecera como dato.
+
+### 🔴 El agente del PLANO de esta pasada: una granja de clientes sin licencia sobre un dato con licencia
+
+El plano ferroviario británico **sí tiene agentes**, pero su forma es *integración doméstica*, no
+*agente de viaje*, y su patología de licencia es la inversa de la habitual:
+
+| Nombre | Repo | Licencia (por bytes salvo nota) | ★ | Push | Descripción | Región |
+|---|---|---|---|---|---|---|
+| departures-board | [gadec-uk/departures-board](https://github.com/gadec-uk/departures-board) | 🔴 **CC BY-NC-SA 4.0** — `LICENSE` de **225 B**, que es **una referencia, no el texto** (badge: `NOASSERTION`) | **188** | 2026-12-05 | Panel de salidas en ESP32 con OLED. 🔴 **NO COMERCIAL: inutilizable en encargo de pago** | EMEA |
+| Huxley | [jpsingleton/Huxley](https://github.com/jpsingleton/Huxley) | **AGPL-3.0** (`LICENSE` 34.501 B / cuerpo `e7ae8b5da177`) | **131** | 2022-12-28 | *Proxy* JSON del SOAP de salidas en vivo de National Rail | EMEA |
+| homeassistant_nationalrail | [jfparis/homeassistant_nationalrail](https://github.com/jfparis/homeassistant_nationalrail) | **AGPL-3.0** (badge) | **62** | 2026-12-10 | Integración de National Rail para Home Assistant | EMEA |
+| nre-darwin-py | [robert-b-clarke/nre-darwin-py](https://github.com/robert-b-clarke/nre-darwin-py) | **BSD-3-Clause** (`LICENSE.txt` 1.484 B / `77e41eb6905b`; 1.ª línea «*Copyright (c) 2014, Robert Clarke*») | **50** | 2025-01-04 | Envoltorio Python de la API Darwin de National Rail Enquiries | EMEA |
+| national-rail-darwin | [mattsalt/national-rail-darwin](https://github.com/mattsalt/national-rail-darwin) | **MIT** (`LICENSE` **1.069 B** / `8a52253b20b2`) | **39** | 2022-12-06 | Módulo JS que abstrae el SOAP de National Rail | EMEA |
+| my-rail-commute | [adamf83/my-rail-commute](https://github.com/adamf83/my-rail-commute) | **MIT** (`LICENSE` **1.064 B** / `bbbb9a6066b6`) | **24** | 2026-12-11 | Integración Home Assistant de trayectos con datos en vivo de Darwin. ⚠️ **Trae `AGENTS.md` en la raíz** | EMEA |
+| ha_realtime_trains_api | [megakid/ha_realtime_trains_api](https://github.com/megakid/ha_realtime_trains_api) | **Apache-2.0** (badge) | **26** | 2026-01-30 | Integración Home Assistant de `rtt.io` | EMEA |
+| rdm-darwin-kafka-client | [raildatamarketplace/rdm-darwin-kafka-client](https://github.com/raildatamarketplace/rdm-darwin-kafka-client) | **MIT** (`LICENSE.md` **1.076 B** / `775a5ae11e34`) | **4** | 2024-11-18 | Cliente Kafka del producto Darwin en el Rail Data Marketplace. 🥇 **Publicado por el propio operador del mercado** | EMEA |
+| kafka-client-rdm-darwin | [openraildata/kafka-client-rdm-darwin](https://github.com/openraildata/kafka-client-rdm-darwin) | 🔴 **NINGUNA** — no hay fichero de licencia en la raíz (`.gitignore README.md consumer.py requirements.txt`) | **3** | 2026-11-21 | Cliente Python de Darwin vía Rail Data Marketplace | EMEA |
+
+🥇 **TRES LONGITUDES MIT DISTINTAS EN UNA SOLA TABLA — 1.064 · 1.069 · 1.076 B — y una cuarta
+licencia de la familia, `MIT-0` («MIT No Attribution»), a 908 B** en
+[`openraildata/td-trust-example-python3`](https://github.com/openraildata/td-trust-example-python3)
+(fichero **`LICENCE.txt`**, grafía británica). ⚠️ **Ninguna de estas longitudes es una constante: son
+instancias.** El motivo ya está establecido por la flota y se reconfirma aquí — **MIT lleva el
+titular y el año DENTRO del texto, luego no puede coincidir byte a byte entre propietarios
+distintos.**
+
+🔴 **Y el aviso que importa para una propuesta: el repositorio MÁS ESTRELLADO del plano (188★) es
+`CC BY-NC-SA`, no comercial.** Tercera vez en `travel` que el artefacto más visible de un plano es
+el único que no se puede facturar (pasadas 50, 55 y ésta). **Leer los bytes antes de prometer.**

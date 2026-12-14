@@ -2770,3 +2770,44 @@ vivas.** Ninguna fila es cabecera ni ejemplo.
 ⚠️ **Todas las filas de esta tabla provienen de FUENTE SECUNDARIA**: ningún host de regulador
 resolvió en esta sesión (ver `G55-1`). **Antes de comprometerlas en una propuesta, confirmar la
 licencia del dato en la página del propio regulador.**
+
+## Pasada 56 (2026-12-14) — una vertical hotelera Apache-2.0 que antes no existía, y la capa de tránsito que sí se puede heredar
+
+**La pasada 51 concluyó que en su plano «no hay vertical que heredar, y es una decisión de
+arquitectura, no una carencia». Esta pasada mide lo contrario en dos capas distintas y lo deja
+anotado, porque cambia la recomendación de partida.**
+
+### Capa de alojamiento — y la novedad: ya hay PMS permisivo
+
+| Plataforma | Repo | Licencia | ★ | Push | Qué es, y qué se le pone encima | Región |
+|---|---|---|---|---|---|---|
+| **Kamra PMS** | [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | 🥇 **Apache-2.0** | **137** | **2026-12-14 (hoy)** | PMS hotelero libre: recepción, motor de reserva, sin canon ni precio por habitación. 🥇 **Primer PMS hotelero PERMISIVO medido por esta KB** — Globant puede construir encima sin recíproca | Global |
+| **QloApps** | [Qloapps/QloApps](https://github.com/Qloapps/QloApps) | ⚠️ **OSL-3.0** (copyleft) | **14.628** | 2026-12-10 | PMS + motor de reserva + web, sobre PrestaShop. El más grande con diferencia, pero **OSL-3.0 obliga recíproca en el servicio en red** | Global |
+| **Rooms** | [windingtree/rooms](https://github.com/windingtree/rooms) | **MIT** | **8** | 2022-07-25 | Interfaz ligera de inventario para hoteles y alojamientos. ⚠️ **Cuatro años sin push: referencia, no cimiento** | Global |
+
+⚠️ **Lectura honesta del contraste:** la búsqueda web de esta pasada concluía que *«no existe PMS
+hotelero MIT o Apache»*. **Es falso y el censo lo refuta**: `Kamra-PMS` es Apache-2.0, con 137★ y push
+de hoy. 🔧 **Tercera vez que un resumen de búsqueda web afirma una ausencia que el buscador de
+repositorios desmiente en una consulta. La ausencia se mide en el censo, no se lee en un artículo.**
+
+### Capa de tránsito y enrutamiento — madura, y la licencia manda sobre la arquitectura
+
+| Plataforma | Repo | Licencia | ★ | Push | Qué es, y qué implica la licencia | Región |
+|---|---|---|---|---|---|---|
+| **Transitous** | [public-transport/transitous](https://github.com/public-transport/transitous) | 🔴 **NINGUNA** (badge `NONE`) | **783** | **2026-12-14 (hoy)** | Enrutamiento de transporte público libre y comunitario. 🔴 **Sin licencia = sin permiso: vivísimo y NO heredable** | EMEA |
+| **MOTIS** | [motis-project/motis](https://github.com/motis-project/motis) | **MIT** | **654** | — | Enrutamiento multimodal, geocodificación y teselas de mapa. 🥇 **El cimiento permisivo de esta capa** | EMEA |
+| **Navitia** | [hove-io/navitia](https://github.com/hove-io/navitia) | ⚠️ **AGPL-3.0** | **457** | 2026-12-11 | Plataforma de enrutamiento usada en producción en Francia. **AGPL: el SaaS derivado publica fuente** | EMEA |
+| **node-gtfs** | [BlinkTagInc/node-gtfs](https://github.com/BlinkTagInc/node-gtfs) | **MIT** | **506** | — | Importar, validar, consultar y exportar GTFS *Schedule* y *Realtime* a SQLite/PostgreSQL | North America |
+| **Transitland Atlas** | [transitland/transitland-atlas](https://github.com/transitland/transitland-atlas) | **CC-BY-4.0** | **201** | **2026-12-14 (hoy)** | 🥇 **Directorio abierto de *feeds* y operadores de movilidad.** Es **DATO** con licencia de dato, y por eso su badge es coherente | Global |
+| **awesome-transit** | [MobilityData/awesome-transit](https://github.com/MobilityData/awesome-transit) | **CC0-1.0** | **1.879** | — | Listado comunitario de APIs, apps, *datasets* e investigación de tránsito. Punto de entrada al vertical | Global |
+
+🥇 **El patrón de licencia de esta capa es nítido y es ACCIONABLE: el CÓDIGO de enrutamiento tiende a
+copyleft (AGPL-3.0, GPL-3.0) o a nada, y el DATO de referencia tiende a permisivo (CC0-1.0,
+CC-BY-4.0).** ⇒ 🔧 **Receta de partida para un encargo: heredar el DATO de esta capa y escribir el
+enrutamiento sobre `motis` (MIT) o `node-gtfs` (MIT). Heredar `navitia` obliga a abrir el servicio;
+heredar `transitous` no está permitido en absoluto.**
+
+🔴 **Y la advertencia transversal, que es la misma de `repos/foundations.md`:** el repositorio de esta
+tabla con más estrellas sin licencia (`transitous`, **783★, push de hoy**) demuestra que **actividad y
+permiso son variables independientes.** Un evaluador que ordene por estrellas y mire la fecha del
+último *commit* elegirá exactamente el artefacto que no puede usar.

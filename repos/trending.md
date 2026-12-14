@@ -11,6 +11,59 @@ updated: 2026-12-14
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-14 — pasada 56: tres longitudes MIT en una tabla, un `LICENSE` de 225 B que no es una licencia, y un defecto de instrumento de la propia flota confirmado en código
+
+**Lo que se movió esta semana en infraestructura del dato ferroviario británico:**
+
+| Repo | Licencia (por bytes) | ★ | Push | Por qué importa esta semana |
+|---|---|---|---|---|
+| [openraildata/network-rail-gis](https://github.com/openraildata/network-rail-gis) | 🔴 **NINGUNA en el código**; el DATO declara **OGL v3** citada literal en el `README` | **73** | 2024-08-15 | 🥇 **El espejo de dato más grande del plano, y su `README` cuenta cómo nació: una petición EIR en WhatDoTheyKnow.** Hoy declara estar desactualizado porque la fuente se mudó al Rail Data Marketplace |
+| [openraildata/kafka-client-rdm-darwin](https://github.com/openraildata/kafka-client-rdm-darwin) | 🔴 **NINGUNA** — raíz: `.gitignore README.md consumer.py requirements.txt` | **3** | **2026-11-21** | Cliente **vivo** del mercado de datos, **sin una sola línea de permiso** |
+| [raildatamarketplace/rdm-darwin-kafka-client](https://github.com/raildatamarketplace/rdm-darwin-kafka-client) | **MIT** (`LICENSE.md` **1.076 B** / `775a5ae11e34`) | **4** | 2024-11-18 | 🥇 **Lo publica el propio operador del mercado** — y es el único artefacto oficial del plano con licencia permisiva clara |
+| [gadec-uk/departures-board](https://github.com/gadec-uk/departures-board) | 🔴 **CC BY-NC-SA 4.0** — `LICENSE` de **225 B** que es **una referencia, no el texto** (badge `NOASSERTION`) | **188** | 2026-12-05 | 🔴 **El repo MÁS ESTRELLADO del plano y es NO COMERCIAL.** Tercera vez en `travel` que el artefacto más visible es el único no facturable |
+| [swlines/CIFReader](https://github.com/swlines/CIFReader) | 🥇 **DOBLE en un solo fichero**: `LICENCE` **32.607 B**, GPL-3.0 **excepto** `locations/allStations.csv` y `associations.csv` → **CC BY-SA 3.0** | **37** | 2012-04-05 | 🥇🥇 **El término (ii) escrito a mano por un autor: partió la licencia por TIPO DE FICHERO, código frente a dato, DENTRO del mismo `LICENCE`** |
+| [realtimetrains/nr-reference-data](https://github.com/realtimetrains/nr-reference-data) | **CC BY 4.0** — `LICENSE` **14.526 B**, texto íntegro y fiel (badge `NOASSERTION`) | **1** | 2026-11-09 | 🥇 **Causa NUEVA de `NOASSERTION`: la licencia es de DATO, no de código.** El badge no puede representarla aunque el fichero sea impecable |
+| [itsleeds/openraildata](https://github.com/itsleeds/openraildata) | **CC0-1.0** — blob **7.048 B** / `a2010f343487`; cuerpo sin salto final **7.047 B** / `6d489af62926` | **5** | 2025-12-05 | 🔴 **Mismo cuerpo que el CC0 que la 55 leyó en `vradarserver/standing-data`, y las dos pasadas publican longitudes distintas** |
+| [department-for-transport-public/Open_NaPTAN](https://github.com/department-for-transport-public/Open_NaPTAN) | **MIT** (badge) | **29** | 2023-08-11 | 🥇 **El control dentro del regulador: un ministerio británico que publica código MIT sobre su propio padrón abierto** |
+
+**8 filas reales, 8/8 verificadas VIVAS por `git ls-remote --symref` después de escribirlas.**
+
+### 🔴 El defecto de instrumento, y por qué afecta a toda la flota
+
+Las dos lecturas del **mismo blob** CC0-1.0, ejecutadas una contra otra:
+
+- `git ls-tree -r --long` → **7.048 B**; `sha256₁₂` del blob íntegro → **`a2010f343487`**
+- `$(git cat-file -p …)` → **7.047 B**; `sha256₁₂` → **`6d489af62926`**
+
+**Causa:** la sustitución de comandos `$(...)` **elimina el salto de línea final**, y el último byte de
+este blob *es* `\n` (comprobado con `od -An -c`). ⇒ 🥇🥇 **Todo largo y todo hash publicado por esta
+flota a través de una tubería `$(...)` describe el fichero MENOS su último byte.** Mientras todas las
+pasadas midieron igual el error se canceló y las comparaciones entre industrias funcionaron; **la
+primera que lea un blob correctamente verá un FALSO DESAJUSTE que no es jurídico, es instrumental.**
+🔧 **Publicar el PAR, o declarar cuál se cita.** Toca a `media` `P55`, `healthcare` `R35-3` y el GPL-3.0
+`3972dc9744f6` de `retail`.
+
+### Longitudes MIT de esta pasada — instancias, nunca constantes
+
+**1.064 B** (`bbbb9a6066b6`, [`adamf83/my-rail-commute`](https://github.com/adamf83/my-rail-commute)) ·
+**1.069 B** (`8a52253b20b2`, [`mattsalt/national-rail-darwin`](https://github.com/mattsalt/national-rail-darwin)) ·
+**1.076 B** (`775a5ae11e34`, `raildatamarketplace/rdm-darwin-kafka-client`), más **`MIT-0` a 908 B**
+(`105602ceb41d`, [`openraildata/td-trust-example-python3`](https://github.com/openraildata/td-trust-example-python3),
+en un fichero llamado **`LICENCE.txt`** con grafía británica). ⚠️ **Tres longitudes MIT distintas en un
+plano de diez repos reconfirma la ley: MIT lleva titular y año DENTRO del texto, luego no puede
+coincidir byte a byte entre propietarios distintos. Ninguna se publica como constante.**
+
+### 🥇 `NOASSERTION` en este plano tiene TRES causas y TRES respuestas opuestas
+
+1. **`swlines/CIFReader`** — GPL-3.0 **con excepción CC BY-SA para dos CSV** ⇒ usable con cuidado.
+2. **`realtimetrains/nr-reference-data`** — **CC BY 4.0 impecable sobre un repo de puro dato** ⇒ usable,
+   es dato.
+3. **`gadec-uk/departures-board`** — **CC BY-NC-SA por referencia, 225 B** ⇒ 🔴 **NO USAR en encargo de
+   pago.**
+
+⇒ 📌 **En un solo plano, el mismo badge cubre «usable con cuidado», «usable, es dato» y «prohibido».
+Leer los bytes no es una precaución: es la única lectura que distingue.**
+
 ## 2026-12-14 — pasada 55: el espejo CC0 que se actualizó AYER, y el 403 que deja al buscador como único canal
 
 **Lo que se movió esta semana en infraestructura del padrón de aeronaves:**

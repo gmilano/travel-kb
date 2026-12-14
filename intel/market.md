@@ -2602,6 +2602,40 @@ la retirada; si la FAA ya fijó la retirada por defecto; y **Canadá entero, que
 segunda pasada consecutiva con Canadá sin medir). **Toda la base normativa de arriba es FUENTE
 SECUNDARIA**: ni `www.govinfo.gov` ni ningún host de la FAA resolvió (`G55-1`). Silencio aquí
 significa **no medido**, no ausencia.
+
+#### Añadido 2026-12-14 (pasada 56) — el extremo PERMISIVO del eje de licencia del dato, y por eso el trabajo facturable aquí es el contrario
+
+**Sellé antes de medir que North America sería el extremo permisivo del eje, y lo es, por una razón
+estructural: el dato federal estadounidense nace sin licencia que leer.** Donde EMEA entrega una
+licencia por producto, aquí no hay licencia que auditar, y eso **invierte la oportunidad**: el
+entregable no es un dictamen de permiso, es el **lago de datos que EMEA no puede construir**.
+
+**Lo que mide el censo en esta región:** la capa permisiva de tránsito es norteamericana y está viva —
+[`BlinkTagInc/node-gtfs`](https://github.com/BlinkTagInc/node-gtfs) (**506★, MIT**: importar, validar,
+consultar y exportar GTFS *Schedule* y *Realtime*) y
+[`transitland/transitland-atlas`](https://github.com/transitland/transitland-atlas) (**201★,
+CC-BY-4.0**, *push de hoy*), que es **dato con licencia de dato y por eso su badge es coherente**,
+a diferencia de los seis `NOASSERTION` del plano británico. En agentes, la región aporta
+[`shaikhspeare/wanderlog-mcp`](https://github.com/shaikhspeare/wanderlog-mcp) (**202★ MIT**),
+[`borski/travel-hacking-toolkit`](https://github.com/borski/travel-hacking-toolkit) (**1.112★ MIT**) y
+[`Azure-Samples/azure-ai-travel-agents`](https://github.com/Azure-Samples/azure-ai-travel-agents)
+(**485★ MIT**).
+
+**Regulación y mercado (fuentes secundarias, ver `G56-1`):** la Casa Blanca publicó en **marzo de 2026**
+recomendaciones legislativas para un marco federal de IA, que empujarían hacia **un estándar único** en
+vez de la colcha estatal; Deloitte sitúa en su lista de vigilancia *«viaje internacional, supervisión
+tecnológica y regulación climática»*; y **Google pasó la reserva hotelera agéntica a pruebas en vivo en
+EE. UU. en agosto de 2026**. La cobertura de Phocuswright 2026 estima que **los agentes podrían reservar
+entre el 15% y el 50% de los billetes aéreos en dos años**. 🔴 **No pude confirmar en fuente primaria la
+guía de la FTC de enero sobre consentimiento explícito antes de ceder datos de cliente a anunciantes
+terceros; queda como hueco declarado, no como hecho.**
+
+**Oportunidad para Globant, placed:** 🥇 **vender aquí la ARQUITECTURA que allí es ilegal.** Un cliente
+con operación en las dos regiones no puede usar el mismo diseño: en EMEA hay productos con **tope de
+retención de 1 mes y límite territorial al Reino Unido**; aquí no. ⇒ El entregable es un
+**plano de datos de dos estados por conjunto** —*retenible* y *no retenible*— y la migración del
+segundo a un patrón de *no almacenar, sólo transformar*. **Ningún PIM ni ningún lago estándar trae ese
+campo**, y es exactamente el mismo hueco que `retail` 54 encontró en el catálogo de producto.
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -5123,6 +5157,53 @@ redistribuir** (consulta servidor-lado, nada de volcar el fichero a un repositor
 Estados miembros de la UE y de EASA, **ninguno alcanzado**; si existe algún padrón europeo con
 licencia abierta (sería el control perfecto y **es exactamente la nominación que dejo a la pasada
 56**). **Todo lo anterior es FUENTE SECUNDARIA**: `www.caa.co.uk` no se alcanzó (`G55-1`).
+
+#### Añadido 2026-12-14 (pasada 56) — el extremo RESTRICTIVO, medido producto a producto: el badge del dato miente igual que el badge del código
+
+**Esta es la región del plano de la pasada, y es donde el término (ii) de `R55-1` sí tiene contraste —
+pero DENTRO de un publicador, no entre dos.** El par que la nominación pedía (Network Rail frente a
+NRE Darwin) **resultó no variar**: Network Rail publica bajo **Open Government Licence v3** y NRE
+Darwin bajo **OGL versión 2.0 con una «NRE Variation»**. Las dos patas son OGL; la única restricción
+medida en la segunda es que **el derecho de acceso es personal y no cedible** (*«may not be assigned or
+novated»*) y que hay **cargo por uso de alto volumen**. **Ninguna de las dos prohíbe redistribuir.**
+
+🥇🥇 **Donde (ii) sí varía es en el catálogo del Rail Data Marketplace, y la variación es más grave de
+lo que la nominación imaginaba:**
+
+| Producto | Etiqueta de licencia | Lo que la etiqueta NO dice |
+|---|---|---|
+| `NWR Schedule` | **Open (OGL3)** | Permite **conservar cualquier dato recibido** |
+| `NWR Stations Accessibility Assets` | **Open (OGL3)** | 🔴 **Exige BORRAR todo el dato recibido en 1 mes** y limita el uso al **Reino Unido** |
+| `Fares – Full Refresh – Monthly` | **Open (restrictions may apply)** | Redistribuible **pero no «for commercial gain»** |
+| `CORPUS Location data` | **Open (restrictions may apply)** | Puede venderse o cederse a terceros |
+
+⇒ 🥇🥇 **Dos productos con la MISMA etiqueta tienen obligaciones de retención OPUESTAS. La etiqueta de
+licencia de un producto de dato es un BADGE, no un VEREDICTO** — la misma ley que esta flota ya probó
+para el badge de GitHub, ahora medida en la capa del DATO. **«OGL3» no te dice si puedes guardar el dato
+más de un mes, y un tope de un mes hace ILEGAL un lago de datos.**
+
+**Y explica la muerte del mayor espejo del plano.**
+[`openraildata/network-rail-gis`](https://github.com/openraildata/network-rail-gis) (**73★**) declara en
+su `README` que el dato llegó al público **por una petición de información ambiental (EIR) en
+WhatDoTheyKnow** —no por un deber de publicación— y que hoy *«is now out-of-date»* porque la fuente se
+mudó al Marketplace. 🥇 **Un espejo no muere de abandono: muere cuando le cambian la licencia debajo.**
+
+**Regulación y mercado (secundarias, `G56-1`):** las obligaciones de **transparencia del Reglamento de IA
+de la UE empezaron a aplicarse en agosto**, con multas citadas de hasta **15 M€ o el 3% de la facturación
+mundial**; las empresas de viaje son típicamente **«deployers»**, no desarrolladores, y el alcance es
+extraterritorial (una empresa británica entra al tratar con clientes o agentes de la UE), mientras **el
+Reino Unido va por la vía ligera de sus reguladores existentes**. Las *startups* europeas de IA de viaje
+levantaron **158 M$ en los tres primeros trimestres de 2026**, más del **20% del capital riesgo europeo
+revelado del año**; **Booking Holdings supera el 70% de cuota OTA** en Europa y es señalado como
+*gatekeeper*; y el riesgo señalado para el hotel independiente es ser **invisible en la respuesta de IA
+antes siquiera de competir por la reserva**.
+
+**Oportunidad para Globant, placed:** 🥇 **el dictamen de permiso por PRODUCTO, no por fuente, como
+entregable facturable.** Hace falta porque la etiqueta no basta y porque **el propio ecosistema no lo
+hace**: de los 16 repositorios que GitHub devuelve para `"Open Government Licence" data`, **0 de 10 de la
+decena superior llevan licencia de código**. Segundo entregable, más inmediato: **auditoría de retención
+y territorio** sobre los conjuntos ya ingeridos por el cliente — es el campo que ningún catálogo trae y
+el que convierte una integración correcta en un incumplimiento.
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -7463,6 +7544,41 @@ India y el sudeste asiático, que **no están**.
 **licencia del dato de CASA**, que no se pudo determinar y **hay que verificar antes de usarla**; y
 el tamaño de cada padrón. `www.casa.gov.au` no se alcanzó (`G55-1`). Silencio aquí significa **no
 medido**.
+
+#### Añadido 2026-12-14 (pasada 56) — la región con la adopción más alta y el hueco regulatorio que DECLARO en vez de callar
+
+**Adopción (secundarias, `G56-1`):** APAC lidera el uso de IA para planificar viaje — **64%** de los
+viajeros de la región según la encuesta de Booking.com de enero de 2026 (32.800 viajeros, 34 mercados),
+**67%** en otra lectura de la misma fuente, y **60%** según la cifra de Web in Travel citada por el SCMP.
+**Trip.com declara que su volumen de pedidos asistidos por IA creció ~400% interanual.** Criteo sitúa aquí
+**la mayor adopción de planificación de viaje IA de extremo a extremo** del mundo. En jugadores, las OTA
+chinas exportan su pila agéntica y **Fliggy publicó un *skill* de viaje para incrustar reserva en agentes
+de terceros**.
+
+🔴 **HUECO REGULATORIO DECLARADO, y lo escribo porque el silencio se lee igual que la cobertura:**
+**no encontré regulación de IA específica de viajes en APAC.** Lo único regulatorio medido es
+**antimonopolio y no es de IA** — el regulador de mercado chino multó a Trip.com Group por infringir la
+ley antimonopolio. La lectura sectorial disponible dice que **el uso de IA generativa se expande sin
+supervisión uniforme**, con la gobernanza y el talento por detrás. ⚠️ **Esto NO es «APAC no regula»: es
+«esta pasada no lo midió», y hace falta una consulta dirigida por país (China, Singapur, Japón,
+Australia) para cerrarlo.**
+
+**Control dentro de la región, para que el cero regulatorio no se lea como ausencia de capacidad**
+(obligación 9): APAC **sí produce código de viaje permisivo y vivo** —
+[`cablate/mcp-google-map`](https://github.com/cablate/mcp-google-map) (**512★ MIT**, 18 herramientas de
+mapas y 3 *skills* por MCP) y
+[`tczyliu/china-travel-kit`](https://github.com/tczyliu/china-travel-kit) (**180★ MIT**, *«datos de viaje
+receptivo a China con trazabilidad de fuente»*, con CLI, API HTTP y servidor MCP). 🥇 **El segundo es
+notable para el eje de esta pasada: es el único repositorio del censo de agentes cuya propuesta de valor
+declarada es la TRAZABILIDAD DE LA FUENTE del dato — justamente el problema que el plano británico tiene
+sin resolver.**
+
+**Oportunidad para Globant, placed:** 🥇 **la región donde el agente ya reserva es la región donde hay
+que resolver la IDENTIDAD y la PROCEDENCIA del dato, no la adopción.** Con 60–67% de uso declarado y un
+hueco de gobernanza reconocido por el propio sector, el entregable diferencial no es otro planificador:
+es **la capa de procedencia** —qué fuente respondió, bajo qué permiso y con qué caducidad— que
+`china-travel-kit` insinúa y nadie ha industrializado. Es, además, **exportable a EMEA**, donde el
+Reglamento de IA obliga a decir al cliente que habla con una máquina y a etiquetar lo sintético.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -9966,6 +10082,42 @@ el hueco es nítido: **no existe ni un lector con licencia del RAB**; el que hay
 así que **no afirmo que el nombre esté**—; el tamaño del padrón; y los padrones de **México,
 Argentina, Chile, Colombia y Perú**, **ninguno alcanzado**. `www.anac.gov.br` no se alcanzó
 (`G55-1`): **todo lo anterior es FUENTE SECUNDARIA.** Silencio aquí significa **no medido**.
+
+#### Añadido 2026-12-14 (pasada 56) — tercera pasada consecutiva en que LATAM NO es la casilla vacía, y el cero que sí tiene va con su control
+
+**Sellé antes de medir que LATAM no sería la casilla vacía de este eje. No lo es, y por tercera pasada
+consecutiva.**
+
+**Adopción y jugadores (secundarias, `G56-1`):** un estudio patrocinado por Booking.com sitúa a América
+Latina **primera del mundo en familiaridad con IA, con un 89%** de encuestados; el mercado regional de IA
+en turismo se proyecta de **~93,7 M$ (2024) a ~372,6 M$ (2029), 25,9% CAGR** (estimación de consultora,
+no cifra verificada); y Skift señala que **la fuerte dependencia del buscador crea las condiciones para
+una adopción rápida del descubrimiento conducido por IA**. En jugadores: **LATAM Airlines lanzó un agente
+de planificación de viaje**; **Perú movió primero a nivel de Estado** — MINCETUR y PROMPERÚ integraron un
+asistente de viaje IA **dentro de la plataforma oficial `Peru.travel`**; **Chile** lanzó app con asistente;
+y **Rappi** empuja viaje vía fidelización y personalización. ⚠️ **Contexto que modera todo lo anterior:
+Phocuswright calcula que cerca de la mitad del crecimiento récord de reservas vino del TIPO DE CAMBIO, no
+de más viajeros.**
+
+🔴 **EL CERO DE ESTA REGIÓN, dicho con precisión: no medí ningún registro de dato ferroviario de pasajeros
+en LATAM en este plano.** Cero repositorios, cero productos de catálogo, cero licencias leídas.
+
+🥇 **Y va con su control DENTRO del regulador, que es lo que convierte un silencio en un hallazgo**
+(obligación 9): **la pasada 55 midió que ANAC (Brasil) publica su padrón aeronáutico bajo CC-BY**, y que
+**LATAM resultó la publicación MÁS ANCHA de las cuatro regiones** en aquel eje. ⇒ **La región publica
+registros legibles por máquina con derecho de redistribución explícito cuando el deber existe.** Luego el
+cero de esta pasada **no es de la región: es del MODO FERROVIARIO**, cuyo deber de dato abierto de
+pasajeros no está, hasta donde esta pasada midió, constituido como el británico. 🔧 **Mata de una vez las
+tres explicaciones perezosas —«falta capacidad», «el idioma», «no hay cultura de dato abierto»— con
+evidencia de dentro de la propia región.**
+
+**Oportunidad para Globant, placed:** 🥇 **la ventaja aquí es que no hay deuda de licencia que desmontar.**
+Donde EMEA tiene que auditar topes de retención por producto y North America tiene que decidir qué hacer
+con un dato sin licencia, LATAM parte de **registros CC-BY y de un Estado que ya puso el asistente dentro
+del portal oficial** (Perú). El entregable natural es **el patrón de referencia** —asistente oficial +
+dato CC-BY + procedencia citable— **empaquetado para replicarse en los demás ministerios de turismo de la
+región**, que es exactamente lo que Perú y Chile acaban de demostrar que se compra. 📌 **Y es el único de
+los cuatro encargos regionales de esta pasada que puede venderse como construcción, no como remediación.**
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -12210,3 +12362,106 @@ limitación, y **la pasada 56 no debe re-nominarlo sin pedir permiso explícito 
 pasada— **no tienen licencia**, y `junzis/aircraft-db` (68★) tampoco. **No abrí ninguna *issue*, ni
 PR, ni contacté a nadie** en los ~30 repositorios medidos: **una acción hacia el mundo exterior
 necesita la aprobación de la persona.** **0 *issues*, 0 PR, 0 comentarios.**
+
+## Market size — addendum de la pasada 56 (licencia del dato en la información ferroviaria de viajeros)
+
+🔴 **Esta pasada NO publica una cifra de tamaño para su plano, y es una decisión, no una omisión.** El
+objeto medido —el régimen de licencia de dos *feeds* de dato público— **no tiene mercado propio que
+medir**: no se vende, no se licencia por volumen y su único precio observado es un **cargo por uso de
+alto volumen** en los servicios web de NRE, cuyo umbral no es público para esta sesión (`G56-2`). La
+pasada 51 ya publicó que **el tamaño de mercado de un plano así es inutilizable, con dispersión de más
+de veinte veces**; añadir un número aquí sería repetir ese error con peor excusa.
+
+**Lo que sí es citable y sí dimensiona la decisión del cliente, medido en el censo y no en un informe:**
+
+| Magnitud | Valor | Cómo se midió |
+|---|---|---|
+| Repos en todo GitHub para `"Open Government Licence" data` | **16** | `search/repositories`, `sort=stars` |
+| De su decena superior, con licencia de CÓDIGO | **0 de 10** | badge de la API (9 `NONE`, 1 `NOASSERTION`) |
+| De su decena superior, que declaran la licencia del DATO | **10 de 10** | descripción o `README` |
+| Repos para `"Network Rail"` (pata permisiva) | **166** | mismo canal |
+| Repos para `"National Rail"` (pata «restrictiva») | **358** | mismo canal |
+| Repos para `openraildata` (el espacio de nombres) | **16**, y **10/10 en plano** | mismo canal |
+| Repos para `darwin` (el nombre del *feed*) | **11.644**, y **0/10 en plano** | mismo canal |
+| Longitudes MIT distintas en un plano de diez repos | **3** (1.064 · 1.069 · 1.076 B) | bytes, por `ls-tree --long` + `cat-file` |
+
+🥇 **La cifra que un comercial puede usar tal cual:** *«Gran Bretaña publica su horario y su tiempo real
+ferroviario gratis y en masa, bajo licencia abierta, y aun así **cero de los diez repositorios más
+visibles construidos sobre dato público británico llevan licencia de código**. El dato se puede
+reutilizar; el software que lo lee, no. Esa asimetría es el trabajo.»*
+
+🔴 **Y el número que NO se puede usar:** la relación 358 frente a 166 **no mide adopción relativa de las
+dos patas** — `"National Rail"` es además el nombre coloquial de toda la red, y `"Network Rail"` el de
+una sola empresa. **Son poblaciones de nombres, no de *feeds*.**
+
+## Regional-insert pointer — pasada 57
+
+Medido **después** de insertar, no predicho, con la convención que fijó la pasada 50.
+
+- **Cabeceras medidas DESPUÉS de esta pasada (1-indexadas):** bare `## Opportunities by region`
+  **560**, NA **562**, EMEA **2639**, APAC **5207**, LATAM **7582**,
+  `## Posicionamiento Globant` **10121**, EOF **12365**.
+- **Puntos para la pasada 57** (insertar **después** de la línea N, **de abajo arriba**):
+  **LATAM 10120 · APAC 7581 · EMEA 5206 · North America 2638**. Cada punto es
+  `(cabecera siguiente) − 1`.
+- 🟢🟢 **EL PUNTERO DE LA PASADA 55 ACERTÓ 4 DE 4 Y ES LA SEXTA PASADA CONSECUTIVA.** Dejó
+  **9968 · 7465 · 5125 · 2604** y mi derivación independiente dio **exactamente** esos cuatro —
+  **desviación 0, 0, 0, 0**. ⇒ 📌 **Seis aciertos limpios seguidos: sigue siendo el único mecanismo de
+  esta flota con esa marca. Aun así: RE-DERÍVALOS** (obligación 12, cumplida esta pasada también).
+- 🟢 **Verificado tras insertar, en código:** hay **exactamente un** `## Opportunities by region` como
+  línea completa (**y 19 veces como subcadena suelta** — un ancla por subcadena habría corrompido el
+  fichero); las **4** cabeceras canónicas siguen siendo las únicas coincidencias de
+  `^### (North America|EMEA|APAC|LATAM)\s*$`; y los cuatro bloques nuevos (**2606 · 5161 · 7548 ·
+  10086**) caen **dentro** de su región, comprobado **caminando hacia ARRIBA** hasta la primera
+  cabecera de región (censo **1/1/1/1**, **0** fuera del ancla).
+- ✅ **AUDITORÍA DE DERIVA, en los dos sentidos:** las cuatro regiones leen **un** bloque de `pasada 55`
+  y **un** bloque de `pasada 56` ⇒ ninguna rezagada, ninguna escrita dos veces. El control usó el patrón
+  `^#### (Añadido [\d-]+ \(pasada N\)|Pasada N) `, que cubre **las dos convenciones de título que
+  conviven en este fichero** — la corrección que la pasada 55 dejó anotada, aplicada aquí sin volver a
+  caer en el falso cero.
+- ⚠️ **GEOMETRÍA DE `travel`, sin cambios:** **CUATRO** regiones a `###` bajo **un** `##` canónico,
+  bloques de pasada a `####`, orden **cronológico ascendente** dentro de cada región (el bloque nuevo va
+  al FINAL, justo antes de la cabecera `###` siguiente).
+
+## Citability & gaps — addendum de la pasada 56
+
+**Citable sin reserva, porque se midió en código o se leyó por bytes:** el censo entero del plano con sus
+totales (`"Network Rail"` 166, `"National Rail"` 358, `openraildata` 16, `OpenLDBWS` 23, `"Realtime
+Trains"` 67, `"Rail Data Marketplace"` 15, `"push port" darwin` 13, `"train describer"` 9, `NROD rail` 8,
+`darwin` 11.644, `gtfs` 7.603, `rail` 428.655, `train` 998.033, `"Open Government Licence" data` 16,
+`NaPTaN` 63, `CC-BY-NC rail` 3); el reparto **0/10 con licencia de código frente a 10/10 que declaran la
+del dato**; las **tres longitudes MIT** y el `MIT-0` de 908 B; la **doble licencia dentro de un solo
+fichero** de `swlines/CIFReader` (GPL-3.0 con excepción CC BY-SA 3.0 para dos CSV nombrados); el
+`LICENSE` de **225 B** y **no comercial** de `gadec-uk/departures-board`; el **CC BY 4.0 íntegro de
+14.526 B** de `realtimetrains/nr-reference-data`; la **identidad de cuerpo del CC0-1.0** entre
+`itsleeds/openraildata` y el `vradarserver/standing-data` de la pasada 55; **el defecto de instrumento
+`$(...)`**, reproducido y verificado con `od -An -c` sobre el mismo blob; las **frases de licencia citadas
+desde dentro de repositorios** (`«the National Rail version of the Open Government License»`,
+`«released under the Open Government Licence»`, `«MIT No Attribution (SPDX: MIT-0)»`); los **5/5 términos
+inventados en cero** con su orden de controles positivos; y **48/48 URLs vivas con 2/2 controles
+inventados muertos**.
+
+🔴 **NO citable — huecos declarados de esta pasada:**
+
+- **`G56-1`: DECIMOSÉPTIMA PASADA CONSECUTIVA SIN FUENTE PRIMARIA, y duele más que nunca porque el
+  hallazgo central ES UN TEXTO DE LICENCIA.** Siete hosts probados, **siete rechazados por la política de
+  red** (`connect_rejected`, HTTP 403): `www.networkrail.co.uk`, `opendata.nationalrail.co.uk`,
+  `raildata.org.uk`, `www.nationalrail.co.uk`, `www.orr.gov.uk`, `data.gov.uk`,
+  `www.nationalarchives.gov.uk`. **La «NRE Variation» del OGL, el tope de retención de 1 mes, el límite
+  territorial y la cláusula «not for commercial gain» se leen de SNIPPETS de búsqueda.** 🥇 **Mitigación
+  real y nueva: el texto que los hosts negaron apareció DENTRO de repositorios** — `README` de
+  `fasteroute/national-rail-stations` y de `openraildata/network-rail-gis`. **Un repositorio es una
+  fuente secundaria mejor que un *snippet*, porque es versionada y fechada, pero sigue sin ser el
+  instrumento.** **UN solo host en la lista blanca convierte el hallazgo central en primario.**
+- **`G56-2`:** no se conoce el **umbral de «High Volume Usage»** de los servicios web de NRE ni su tarifa;
+  sin él no se puede decir si el cargo es una barrera real o nominal.
+- **`G56-3`:** no se pudo confirmar **qué cambia exactamente la «NRE Variation»** respecto del OGL v2
+  estándar. Es el hueco que más importa, porque **es literalmente la variable independiente del diseño**:
+  si la variación tocara la redistribución, el par sí habría variado y el veredicto cambiaría.
+- **`G56-4`:** la guía de la **FTC de enero de 2026** sobre consentimiento explícito antes de ceder datos
+  de cliente a anunciantes terceros **no se confirmó en fuente primaria** y no se usa como hecho.
+- **`G56-5`:** **cero medición de registro ferroviario de pasajeros en LATAM y en APAC** en este plano.
+  Para LATAM va con su control dentro del regulador (ANAC/CC-BY, pasada 55); **para APAC el control es más
+  débil** y el hueco regulatorio está declarado, no cerrado.
+- **`G56-6`:** las cifras de adopción regional (64/67/60% en APAC, 89% en LATAM, 158 M$ en EMEA) son de
+  **encuestas patrocinadas por partes interesadas**. Direccionales, no citables como medición.

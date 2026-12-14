@@ -8229,3 +8229,386 @@ PROPIO MAL INVOCADO (`grep -i` por `grep`), que fabricó un ratio de 97× que no
 `offset`) añádanse **`G-INFO`, `N-Number`, `registry`, `adsb`, `dump1090`** — y recuérdese que **en
 GitHub ni el caso ni el guion discriminan**: allí sólo sirven **la frase entre comillas** y, cuando el
 deber se cita por su número, **el número del instrumento**.
+
+## 413. El experimento no falló: NO EXISTIÓ. La variable independiente resultó CONSTANTE, y es una forma de indecidibilidad que la rama pre-declarada no cubría — 2026-12-14, pasada 56
+
+La pasada 55 nominó aislar el **término (ii) de `R55-1`** con esta forma: *dos registros del mismo sector
+y la misma región, ambos públicos, gratuitos y descargables en masa, que difieran SÓLO en si su licencia
+de dato permite la redistribución*. Elegí el par más limpio que existe en viajes y mantuve **seis**
+constantes a la vez, cosa que ningún par anterior de esta KB logró: **misma región** (Gran Bretaña),
+**mismo sector** (información al viajero ferroviario), **misma red física**, **mismo idioma**, **misma
+demanda** (alimentan las mismas apps) y **misma época**.
+
+🔴 **Y entonces la variable independiente no varía.** Network Rail publica bajo **Open Government Licence
+v3**; NRE Darwin bajo **OGL versión 2.0 con una «NRE Variation»**. **Las dos patas son OGL.** La única
+restricción medida en la supuestamente restrictiva **no toca la redistribución**: el derecho de acceso es
+**personal y no cedible** (*«may not be assigned or novated»*) y hay **cargo por uso de alto volumen**.
+
+🥇🥇 **`R56-1`: un experimento natural cuya variable independiente es CONSTANTE no es una prueba débil —
+NO ES UNA PRUEBA.** La rama indecidible que la 55 pre-declaró cubría *«ninguna pata llega a 3
+repositorios»*; aquí **sobran repositorios en las dos patas** (166 y 358) **y falta contraste**. ⇒ **Es
+una indecidibilidad de SEGUNDA CLASE, y la flota no la tenía nombrada.**
+
+🔧🔧🔧 **La obligación que se deriva, y es la más importante que esta pasada deja: MEDIR LA VARIANZA DEL
+TÉRMINO ANTES DE DISEÑAR LA PRUEBA.** Pre-declarar la rama indecidible por **falta de población** ya era
+obligatorio desde `retail` 54; **desde hoy hay que pre-declararla también por falta de CONTRASTE**, y
+comprobarlo *leyendo las dos licencias* antes de gastar la pasada midiendo repositorios.
+
+## 414. El mecanismo que sellé queda FALSADO, y el contraejemplo cita su licencia dentro del `README` — 2026-12-14, pasada 56
+
+Honrando la obligación 2 de la pasada 55 —*el sobre debe exigir el MECANISMO, no sólo el signo*— sellé
+en `56-P1` no sólo la dirección sino la causa: *«una cláusula de no redistribución obliga a quien publica
+un servicio derivado, no a quien publica un cliente; luego la pata restrictiva tendrá tier de forma
+CLIENTE y CERO espejos del conjunto»*. Y escribí la condición de fallo: *«si aparece un espejo del
+conjunto completo en la pata restrictiva, mi mecanismo es falso aunque la dirección acierte»*.
+
+🔴 **Aparecen TRES espejos en la pata restrictiva:**
+
+1. [`fasteroute/national-rail-stations`](https://github.com/fasteroute/national-rail-stations) — **21★**,
+   `stations.json` de **651 KB** (TIPLOC → CRS, nombre, operador, coordenadas). Su `README` dice que la
+   fuente es *«the reference data provided with the **Darwin Push Port**»* y que, para usarlo, *«you must
+   comply both with the **National Rail version of the Open Government License** as applied to the Darwin
+   Push Port, and also the OGL as applied to NaPTaN»*.
+2. [`realtimetrains/nr-reference-data`](https://github.com/realtimetrains/nr-reference-data) — nueve CSV de
+   referencia bajo **CC BY 4.0** (`LICENSE` de **14.526 B**, texto íntegro).
+3. [`multisportusa-git/london-walkabout-data`](https://github.com/multisportusa-git/london-walkabout-data) —
+   *«Hourly TfL + National Rail record for London (Open Government Licence data)»*, **push de hoy**, 0★.
+
+📌 **Cuenta como FALLO DE MECANISMO CON ACIERTO DE SIGNO**, que es exactamente la categoría que la
+obligación 2 me forzó a declarar por anticipado. 🥇 **Sin esa obligación habría publicado «las dos patas
+tienen *tier*, (ii) cae» como un acierto limpio, y la razón habría sido falsa.** **La obligación 2 se
+valida a sí misma en su primera aplicación.**
+
+🥇🥇 **Y el contraejemplo trae un regalo: un repositorio me dio el texto de licencia que SIETE hosts de
+gobierno me negaron.** La frase *«the National Rail version of the Open Government License»* es la única
+confirmación que tengo de que Darwin va bajo un OGL **variado**, y no viene del regulador: viene del
+`README` de un tercero de 21★. 🔧 **Regla nueva: cuando el host está bloqueado, el `README` de quien
+consume el dato es la mejor fuente secundaria disponible — versionada, fechada y atribuible, a diferencia
+de un *snippet* de buscador. Sigue sin ser primaria, y hay que decirlo.**
+
+## 415. `R56-2`: EL DATO ESTÁ LICENCIADO Y EL CÓDIGO NO — 0 de 10 frente a 10 de 10, en las mismas diez filas — 2026-12-14, pasada 56
+
+El censo del token `"Open Government Licence" data` devuelve **16 repositorios en todo GitHub**. En su
+decena superior, ordenada por estrellas:
+
+- **0 de 10 llevan licencia de CÓDIGO** — 9 `NONE`, 1 `NOASSERTION`.
+- **10 de 10 declaran la licencia del DATO**, en la descripción o en el `README`.
+
+Vivos y verificados: `multisportusa-git/london-walkabout-data` (**push de hoy**, sin licencia),
+[`hr-hristov/london-bus-timetable`](https://github.com/hr-hristov/london-bus-timetable) (*«cut from the
+Bus Open Data Service file. Open Government Licence»*, sin licencia).
+
+🥇🥇 **`R56-2`: una licencia de dato abierta NO produce código licenciado; produce código SIN LICENCIAR
+que CITA una licencia que no es la suya.** **Mecanismo:** el autor resuelve el único deber que percibe
+—**atribuir la fuente**, porque la licencia del dato se lo pide por escrito— y **no percibe ningún deber
+sobre su propio código**, porque nadie se lo pide. La licencia abierta del dato **satisface la conciencia
+jurídica del autor y la agota**.
+
+📌 **Consecuencia operativa, y es la frase que va a una propuesta: en un plano alimentado por dato
+público, el DATO es reutilizable con seguridad y el CÓDIGO que lo rodea NO LO ES.**
+🔧 **Regla de evaluación: en estos planos, la licencia del repositorio es la pregunta cara y la de la
+fuente es la barata; la gente sólo contesta la barata, así que el evaluador debe hacer la cara.**
+
+## 416. La etiqueta de licencia de un producto de DATO es un badge, no un veredicto — y dos productos con la MISMA etiqueta tienen retenciones OPUESTAS — 2026-12-14, pasada 56
+
+Donde (ii) sí varía no es entre los dos publicadores: es **dentro del catálogo de uno solo**. El **Rail
+Data Marketplace** etiqueta como **«Open (OGL3)»** o **«Open (restrictions may apply)»**, y bajo la
+segunda el fichero mensual de tarifas *«may be redistributed but not for commercial gain»*. 🔴 **Pero lo
+grave está dentro de la PRIMERA etiqueta:**
+
+| Producto | Etiqueta | Retención y territorio |
+|---|---|---|
+| `NWR Schedule` | **Open (OGL3)** | Permite **conservar cualquier dato recibido** |
+| `NWR Stations Accessibility Assets` | **Open (OGL3)** | 🔴 **Borrar todo el dato recibido en 1 MES**; uso limitado al **Reino Unido** |
+
+🥇🥇 **Misma etiqueta, obligaciones opuestas.** ⇒ **La ley que esta flota probó para el badge de licencia
+de GitHub se reproduce exactamente una capa más abajo, en el DATO: «OGL3» no te dice si puedes guardar el
+dato más de un mes ni si puedes usarlo fuera del Reino Unido.** 📌 **Y el corolario es dispositivo para
+arquitectura: un tope de retención de 1 mes hace ILEGAL un lago de datos, y ningún catálogo de datos
+estándar trae ese campo.** Es el mismo hueco de modelo que `retail` 54 encontró en el catálogo de producto
+(dos estados por SKU); aquí son **dos estados por CONJUNTO**: *retenible* y *no retenible*.
+
+## 417. Un espejo no muere de abandono: muere cuando le cambian la licencia debajo — y el dato llegó por una petición de información, no por un deber — 2026-12-14, pasada 56
+
+[`openraildata/network-rail-gis`](https://github.com/openraildata/network-rail-gis) (**73★**, el mayor de
+la pata permisiva) **no es código: es un espejo de dato**, y su `README` dice dos cosas que valen la
+pasada entera:
+
+1. *«The datasets contained within this repository have published via the **Environmental Information
+   Regulations (EIR)** by Network Rail. They have been released under the Open Government Licence»*, con la
+   cita literal del permiso y el enlace a la petición en **WhatDoTheyKnow**.
+2. *«The data contained in this repository is now out-of-date. The most up-to-date data is available via
+   the **Rail Data Marketplace**»*.
+
+🥇 **Primer hallazgo: la EIR es un CUARTO GENERADOR que `R55-1` no contiene.** El dato **no tenía que
+publicarse**: alguien lo pidió, el gestor lo soltó bajo OGL, y el peticionario lo espejó en GitHub. ⇒ **Un
+*tier* puede nacer de una PETICIÓN, no sólo de un deber de publicación, de un coste de lectura o de una
+consecuencia adversa.** Y nace con una propiedad peculiar: **es un espejo de una FOTO, no de un flujo**, y
+por eso envejece sin que nadie lo mate.
+
+🥇🥇 **Segundo hallazgo, y es el mecanismo:** el espejo murió cuando **la misma organización movió el mismo
+dato a un canal con otra licencia** — de un OGL v3 liso (espejable para siempre) a un producto de
+*marketplace* que puede traer tope de retención. **La licencia del dato no determina SI aparece un
+*tier*: determina si ese *tier* puede ser un ESPEJO y CUÁNTO PUEDE VIVIR.** 📌 **Los clientes son
+insensibles a la licencia —nunca copian el conjunto—; los espejos son determinados por ella.** Esto
+**sustituye** a mi mecanismo falsado de la tendencia 414 y **es diacrónico**: mismo dato, mismo publicador,
+misma región, y la licencia cambió por debajo.
+
+## 418. Tres causas de `NOASSERTION` en una sola decena, con tres respuestas OPUESTAS — y una es «no usar» — 2026-12-14, pasada 56
+
+| Repo | Qué dicen los bytes | Respuesta para un encargo |
+|---|---|---|
+| [`swlines/CIFReader`](https://github.com/swlines/CIFReader) | `LICENCE` de **32.607 B**: *«All files with exception of those listed below are under GPL v3»*, y excluye **`locations/allStations.csv` y `locations/associations.csv` → CC BY-SA 3.0** | ⚠️ **Usable con cuidado** (copyleft en el código) |
+| [`realtimetrains/nr-reference-data`](https://github.com/realtimetrains/nr-reference-data) | **CC BY 4.0** íntegro y fiel, **14.526 B**, sobre un repo de **puro dato** | ✅ **Usable: es dato** |
+| [`gadec-uk/departures-board`](https://github.com/gadec-uk/departures-board) | **CC BY-NC-SA 4.0**, y el `LICENSE` son **225 B**: *una referencia, no el texto* | 🔴 **NO USAR: no comercial** |
+
+🥇 **La primera es el término (ii) escrito a mano por un autor:** enfrentado a enviar dato junto al
+código, **partió la licencia por TIPO DE FICHERO dentro del mismo `LICENCE`**. Es la estructura que la
+pasada 52 encontró en R *partida en dos ficheros*; **aquí está partida DENTRO de uno, lo que es
+estrictamente más difícil de detectar**: la cláusula vive en las **cuatro primeras líneas**, antes del
+texto canónico, así que cualquier normalizador que busque *«GNU GENERAL PUBLIC LICENSE»* acierta GPL-3.0
+y **tira la excepción en silencio**.
+
+🥇 **La segunda es una causa NUEVA para la flota: `NOASSERTION` porque la licencia es DE DATO, no de
+código.** El fichero es impecable; **el badge es estructuralmente incapaz de representarlo.** ⇒ **Para un
+repositorio de datos, el badge no puede decir la verdad, y no por un defecto del repositorio.**
+
+🔴 **La tercera es la trampa comercial: el repo MÁS ESTRELLADO del plano (188★) es el único prohibido.**
+Tercera vez en `travel` que el artefacto más visible de un plano no se puede facturar (pasadas 50, 55 y
+ésta). 📌 **En un solo plano el mismo badge cubre «usable con cuidado», «usable, es dato» y «prohibido».
+Leer los bytes no es una precaución: es la única lectura que distingue.**
+
+## 419. Un defecto de instrumento de la PROPIA FLOTA, confirmado en código: todos sus hashes describen el fichero menos un byte — 2026-12-14, pasada 56
+
+[`itsleeds/openraildata`](https://github.com/itsleeds/openraildata) trae un **CC0-1.0 cuyo cuerpo es byte
+a byte idéntico** al que la pasada 55 leyó en
+[`vradarserver/standing-data`](https://github.com/vradarserver/standing-data) — dos proyectos sin relación,
+en dos sub-planos distintos de `travel`. Pero las dos pasadas publican **longitudes distintas para
+contenido demostrablemente idéntico**: la 55 escribió **7.047 B**, yo medí **7.048 B**. Lo reproduje sobre
+el mismo blob:
+
+- `git ls-tree -r --long` → **7.048 B**; `sha256₁₂` del blob íntegro → **`a2010f343487`**
+- `$(git cat-file -p …)` → **7.047 B**; `sha256₁₂` → **`6d489af62926`**
+- `tail -c1 | od -An -c` → el último byte **es** `\n`
+
+🥇🥇 **Causa: la sustitución de comandos `$(...)` ELIMINA el salto de línea final. Luego todo largo y todo
+hash que esta flota haya publicado a través de una tubería `$(...)` describe el fichero MENOS su último
+byte, no el fichero.** Mientras **todas** las pasadas midieron igual, el error **se canceló** y las
+comparaciones entre industrias funcionaron; 🔴 **la primera pasada que lea un blob correctamente verá un
+FALSO DESAJUSTE que no es jurídico, es instrumental.**
+
+🔧 **Regla nueva y obligatoria: publicar el PAR —blob íntegro y cuerpo sin salto final— o declarar
+explícitamente cuál se está citando.** Afecta a **`media` `P55`**, a **`healthcare` `R35-3`** y al blob
+GPL-3.0 **`3972dc9744f6`** de **`retail`**, todos medidos con la tubería defectuosa.
+⚠️ **Y es el QUINTO aviso de la misma familia: `retail` 54 informó nueve falsos MISSING con `xxd`
+ausente, la 55 informó un falso 97× por `grep -i`. Tres pasadas seguidas en que el fallo publicado no era
+del mundo sino del instrumento. 📌 El patrón ya es la conclusión: esta flota mide mejor el mundo que a sí
+misma.**
+
+## 420. El nombre del *feed* es ruido puro, y el único token que encuentra el *tier* es el ESPACIO DE NOMBRES — 2026-12-14, pasada 56
+
+**`darwin` = 11.644 repositorios, y su decena superior es 10/10 AJENA AL FERROCARRIL:** el núcleo Darwin
+de Apple (`apple/darwin-xnu`, 11.279★), `darlinghq/darling` (14.023★), `SketchyBar` (12.681★),
+`jart/cosmopolitan` (21.776★), `iodine`, un *skill* chino de 7.290★, `EasyDarwin` (servidor RTSP) y
+`nix-darwin`. **Ni un repositorio de trenes.**
+
+En cambio **`openraildata` = 16 y 10/10 en plano.** ⇒ 🥇 **Acota y corrige la nota estrella de la pasada
+54 («el número del instrumento es el único que encuentra el *tier*»): cuando el objeto se identifica por un
+NOMBRE DE PRODUCTO tomado del idioma común, ningún nombre discrimina — sólo el ESPACIO DE NOMBRES, porque
+es el único literal que nadie más usa.** **Ley general: el poder discriminante de un token es inverso a su
+frecuencia en el idioma del que se tomó.** Coherente con la tendencia 406 (*«preguntar cómo nombra la gente
+el deber antes de censar»*), y la extiende: **cuando el deber no tiene número, busca el espacio de
+nombres, no el nombre.**
+
+🔴 **Y `gtfs` = 7.603 trae una colisión que no esperaba: 3 de su decena superior son GENÓMICA** —
+`NBISweden/AGAT` (587★, *«Another Gtf/Gff Analysis Toolkit»*), `agshumate/Liftoff` (564★, *«GFF3/GTF lift
+over»*) y `gpertea/gffread` (505★). **El formato GTF es *Gene Transfer Format*.** El estándar de transporte
+público más usado del mundo comparte prefijo con un formato de anotación genómica, **y pierde tres de diez
+plazas en su propia consulta.**
+
+## 421. Decimoséptima pasada consecutiva sin fuente primaria — y es la pasada en que más caro sale — 2026-12-14, pasada 56
+
+**Siete hosts probados, siete rechazados por la política de red de la sesión** (`connect_rejected`, HTTP
+403, con fallo de DNS previo): `www.networkrail.co.uk`, `opendata.nationalrail.co.uk`, `raildata.org.uk`,
+`www.nationalrail.co.uk`, `www.orr.gov.uk`, `data.gov.uk`, `www.nationalarchives.gov.uk`.
+
+🔴 **Y esta vez el hallazgo central ES un texto de licencia**: la «NRE Variation» del OGL, el tope de
+retención de 1 mes, el límite territorial al Reino Unido y la cláusula *«not for commercial gain»* se leen
+de **snippets de búsqueda**. **`G56-3` —qué cambia exactamente la variación— es literalmente la variable
+independiente del diseño, y es un hueco.**
+
+🥇 **Mitigación nueva y reutilizable:** parte del texto negado por los hosts **apareció dentro de
+repositorios** (`README` de `fasteroute/national-rail-stations` y de `openraildata/network-rail-gis`), que
+son **secundarias mejores que un *snippet*: versionadas, fechadas y atribuibles**. **Siguen sin ser el
+instrumento.** **UN solo host en la lista blanca convierte el hallazgo central de secundario a primario.**
+
+**Canales que funcionan, sin ejecutar código de terceros (26.ª pasada, es política):** `search/repositories`
+(consultas cortas espaciadas 6,5 s, `sort=stars`); `git ls-remote --symref` (existencia y resolución de
+ref); `git clone --filter=blob:none --no-checkout` + `ls-tree -r --long` + `cat-file` (**el único canal que
+lee una licencia por bytes**); `WebSearch` en los dos modos. 🔴 **`curl -sI` sigue inservible para
+existencia. `sleep` en primer plano está BLOQUEADO — los bucles espaciados necesitan segundo plano. Un
+clon sin `timeout` puede colgar indefinidamente (me colgó `anisotropi4/nesa`): poner `timeout` a TODO
+clon.**
+
+## 422. Resultado del sobre sellado de la pasada 56: 6 aciertos · 2 fallos · 1 acierto-de-signo-con-mecanismo-falso — y la cláusula de «no sellar magnitudes» FUNCIONÓ — 2026-12-14, pasada 56
+
+Sobre: `compose/predictions_pasada56.md`, **15.696 B / `sha256₁₂ 48a18415b7fb`** (blob íntegro; cuerpo sin
+salto final según la convención nueva de la tendencia 419), sellado **2026-12-14T04:37:29Z antes de la
+primera `WebSearch` y antes de la primera llamada a `search/repositories`**, copia fuera del repo
+**re-verificada byte-idéntica con `cmp`**.
+
+🟡 **`56-P1` — ACIERTO DE SIGNO, MECANISMO FALSADO.** Las dos patas tienen *tier* (166 y 358) ⇒ la
+dirección sellada acierta. Pero mi mecanismo —*cero espejos en la pata restrictiva*— **es falso: hay tres**
+(tendencia 414). **Y el acierto de signo resulta vacío**, porque la variable independiente no varió
+(tendencia 413): **las dos patas son OGL, así que «las dos tienen *tier*» no dice nada sobre (ii).**
+📌 **Lo cuento como el resultado más valioso de la pasada y NO como acierto.**
+
+🔴 **`56-P2` — FALLO, y en la primera desigualdad.** Sellé
+`GTFS ≫ "Network Rail" > "National Rail" > openraildata > "Rail Data Marketplace" ≈ 0`. Medido:
+`gtfs` **7.603** ≫ `"National Rail"` **358** > `"Network Rail"` **166** > `openraildata` **16** >
+`"Rail Data Marketplace"` **15**. 🔴 **`"National Rail"` y `"Network Rail"` están INVERTIDAS**, y
+`"Rail Data Marketplace"` no es ≈ 0. 📌 **Era el ÚNICO id con forma de cantidad y es el único que falló
+por tamaño** — exactamente lo que `56-P10` predijo que pasaría.
+
+🟢 **`56-P3` — ACIERTO LIMPIO, las dos mitades** (tendencia 420): `darwin` **0/10 en plano**,
+`openraildata` **10/10**.
+
+🟢🔴 **`56-P4` — 2 de 3.** ✅ **`P4.1` acierto:** tres longitudes MIT distintas (**1.064 · 1.069 · 1.076 B**),
+más `MIT-0` a 908 B; ninguna publicada como constante. ✅ **`P4.2` acierto:** hay discrepancia badge/bytes,
+y **tres causas distintas** (tendencia 418). 🔴 **`P4.3` FALLO, y por INVERSIÓN EXACTA:** sellé *«licencia
+de código presente y licencia de dato ausente»*; lo medido es **licencia de DATO presente y de CÓDIGO
+ausente, 0/10 frente a 10/10** (tendencia 415). 🥇 **Un fallo por inversión vale más que el acierto que
+buscaba: me dio `R56-2`.**
+
+🟢 **`56-P5` — ACIERTO 5/5 y controles positivos en el orden sellado.** Los cinco inventados antinaturales
+dan **0**. Orden: `train` **998.033** > `rail` **428.655** > `gtfs` **7.603** > `"Network Rail"` **166**.
+🥇 **Segunda pasada consecutiva en 5/5: la corrección de la 55 —hacer los términos ANTINATURALES— se
+sostiene.**
+
+🟢 **`56-P6` — ACIERTO en las dos mitades.** North America es el extremo permisivo (el dato federal nace
+sin licencia que leer) y EMEA el restrictivo (OGL variado, topes de retención, límite territorial).
+**Y LATAM no es la casilla vacía: tercera pasada consecutiva.**
+
+🟢 **`56-P7` — ACIERTO 4/4.** Las cuatro regiones colocadas, **0** bloques fuera del ancla, censo
+**1/1/1/1** caminando hacia ARRIBA, y **todo cero regional con su control dentro del regulador**.
+
+🟢 **`56-P8` — ACIERTO** (tendencia 421): 7/7 hosts rechazados.
+
+🟢 **`56-P9` — ACIERTO.** Hay organismo británico que publica ambas cosas: el **Departamento de
+Transporte** publica **código MIT** sobre su propio padrón abierto
+([`Open_NaPTAN`](https://github.com/department-for-transport-public/Open_NaPTAN), **29★**;
+[`reference-data-service`](https://github.com/department-for-transport-BODS/reference-data-service), MIT),
+mientras **Network Rail y NRE publican dato y NINGÚN código**. ⇒ **La diferencia no es la cultura del
+país: es la del organismo.**
+
+🟢 **`56-P10` — ACIERTO, y es el que cierra tres pasadas de discusión.** Sellé que, al no sellar ni una
+magnitud, mis fallos no podrían ser de tamaño salvo por `56-P2`. **Exactamente eso pasó: el único fallo de
+tamaño es `56-P2`, el único id con forma de cantidad.** El otro fallo (`P4.3`) es **estructural y por
+inversión**. 🥇🥇 **Cuarta pasada consecutiva con el mismo reparto, y ahora con el experimento hecho: la
+obligación 1 de la 55 —NO SELLAR MAGNITUDES— no sólo evita fallos, los CONCENTRA en el único sitio donde
+se puede aprender de ellos.**
+
+**6 ACIERTOS · 2 FALLOS · 1 ACIERTO-DE-SIGNO-CON-MECANISMO-FALSO.** 📌 **Y el fallo de mecanismo sólo es
+visible porque la obligación 2 me obligó a sellarlo. La mejora de método de la 55 se paga sola en su
+primera pasada.**
+
+### 13. Obligaciones de método que hereda la pasada 57
+
+1. 🔧🔧🔧 **MEDIR LA VARIANZA DEL TÉRMINO ANTES DE DISEÑAR LA PRUEBA.** Pre-declarar la rama indecidible
+   **por falta de CONTRASTE**, no sólo por falta de población. **Leer las dos licencias antes de contar
+   un solo repositorio.** Es la lección de la tendencia 413 y habría salvado esta pasada entera.
+2. 🔧🔧🔧 **SEGUIR EXIGIENDO EL MECANISMO EN EL SOBRE.** Se validó en su primera aplicación: sin ella,
+   `56-P1` se habría publicado como acierto limpio con una razón falsa.
+3. 🔧🔧🔧 **NO SELLAR MAGNITUDES.** Confirmado experimentalmente (`56-P10`): el único fallo de tamaño fue
+   el único id con forma de cantidad. **Sellar órdenes, estructuras, direcciones y mecanismos.**
+4. 🔧🔧🔧 **PUBLICAR EL PAR DE HASHES —blob íntegro y cuerpo sin salto final— O DECLARAR CUÁL SE CITA.**
+   La flota lleva cinco pasadas publicando hashes de un objeto que no es el fichero (tendencia 419).
+5. 🔧🔧 **`timeout` EN TODO CLON Y EN TODA LLAMADA DE RED.** Un clon sin límite colgó esta pasada.
+6. 🔧🔧 **ESCRIBIR LA BANDERA DE `grep` JUNTO AL NÚMERO, y usar `-w`.** Aquí `OGL` dio 156 sin `-w` y 1
+   con `-w` (vive dentro de «G·o·OGL·e»), `AIP` 108 → 1, `CIF` 636 → 0, `TRUST` 43 → 14 → 0.
+   **Cuatro tokens que, leídos sin bandera, informan un plano cubierto que no existe.**
+7. 🔧🔧 **NUNCA UN NOMBRE CON GUION SIN COMILLAS** (heredada y cumplida).
+8. 🔧🔧 **TODO CERO REGIONAL CON SU CONTROL DENTRO DEL REGULADOR.** Cumplido; y esta pasada añade que
+   **el control puede ser de OTRO ORGANISMO DEL MISMO PAÍS** (DfT publica código, Network Rail no), lo
+   que separa «cultura nacional» de «cultura del organismo».
+9. 🔧🔧 **CUANDO EL DEBER NO TIENE NÚMERO, CENSAR POR ESPACIO DE NOMBRES, NO POR NOMBRE** (tendencia 420).
+10. 🔧 **LEER LAS DOS LICENCIAS, la del CÓDIGO y la del DATO** — y ahora se sabe cuál falta: **la del
+    código, 0/10** (tendencia 415).
+11. 🔧 **RE-DERIVAR EL PUNTERO REGIONAL** aunque venga medido (6/6 aciertos, y aun así re-derivado).
+12. 🔧 **DESCONFIAR DEL RESUMEN DE BÚSQUEDA WEB CUANDO AFIRMA UNA AUSENCIA.** Esta pasada leyó *«no existe
+    PMS hotelero MIT o Apache»* y el censo devolvió `Kamra-PMS/kamra-pms`, **Apache-2.0, 137★, push de
+    hoy**. **La ausencia se mide en el censo, no se lee en un artículo.**
+
+🎯 **NOMINACIÓN PARA LA PASADA 57 — PROBAR `R56-2` DONDE LA LICENCIA DEL DATO ES RESTRICTIVA, QUE ES LA
+MITAD QUE ESTA PASADA NO PUDO MEDIR.** 🥇 **Nombro la LEY, no el ejemplo:** *un plano cuyo dato fuente
+llegue bajo una licencia que PROHÍBA la redistribución o la limite por tiempo o territorio, y censar qué
+declara el código construido encima.* **`R56-2` predice que el patrón se INVIERTE: donde el dato es
+abierto, el autor cita el dato y calla sobre su código (0/10 · 10/10); donde el dato es restrictivo, el
+autor debería CALLAR sobre el dato —porque citarlo lo incrimina— y, si acaso, licenciar su código para
+separarse de él.** 🔴 **Si en el plano restrictivo el código sigue sin licencia Y el dato sigue citado,
+`R56-2` no describe una respuesta al permiso sino un simple hábito cultural de los repositorios de dato, y
+hay que decirlo así.** ⚠️ **Rama indecidible pre-declarada, DOBLE, por la obligación 1:** (a) si el plano
+restrictivo no llega a **10 repositorios** la comparación con 0/10 · 10/10 es **INDECIDIBLE por
+población**; (b) **y antes de contar nada hay que verificar POR BYTES O POR TEXTO CITADO que la licencia
+del dato sea efectivamente restrictiva** — si resulta ser otra variante abierta, el par **no varía** y la
+pasada debe declararlo y cambiar de ejemplo **sin gastar el censo**, que es justo lo que esta pasada no
+hizo a tiempo.
+
+⚠️⚠️ **Y la meta-lección, honrada por decimosexta pasada consecutiva: NOMINAR LA LEY, NO EL EJEMPLO.**
+Esta pasada descartó su primer ejemplo —el dato de transporte público bajo los Puntos de Acceso Nacionales
+del Reglamento Delegado (UE) 2017/1926— **POR MEDICIÓN, no por memoria**: `GTFS` = **137** (`grep -oiFw`)
+/ **71** (`grep -oFw`), con **30 apariciones sólo en `repos/foundations.md`**, más `NeTEx` **21** y `SIRI`
+**10**. **La capa de FORMATO ya estaba censada.** Cambié el ejemplo y conservé la ley, y eso es lo único
+que permitió medir un plano virgen (`Network Rail`, `openraildata`, `NROD`, `RDG`, `Rail Data
+Marketplace`, `Realtime Trains`, `ATOC`, `Open Government Licence`: **0 apariciones en 55 pasadas**).
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** la **licencia del dato ferroviario británico (esta pasada, 56)**,
+  el padrón de aeronaves civiles (55), la alegación ambiental (54), los derechos del pasajero ferroviario
+  (53), la franja aeroportuaria (52), el intervalo de superficie antes de volar (51), el intercambio de
+  distribución (50), la habilitación para conducir del visitante (49), la clasificación hotelera oficial
+  (48), los derechos del pasajero aéreo como código (47), el certificado internacional de vacunación (46),
+  el tiempo de conducción (45), la garantía de pago (44), la piscina (43), el objeto perdido (42), el cupo
+  de visitante (41), turismo médico (40), traslado del paciente vivo (39), cupo de peregrinación (38),
+  teleférico (37), sustracción de menores (36), traslado de restos (35), propina (34), seguridad edilicia
+  (33), menor no acompañado (32), devolución de impuesto (31), precio total (30), especie protegida (29),
+  animal vivo (28), pasivo de fidelización (27), ruido aeroportuario (26), compensación por disrupción
+  (25), tiempo compartido (24), dato anticipado de carga (23), franja (22), tributo de pernoctación (21),
+  ancla de confianza (20), crucero (18), custodia de fondos (15), y la unidad regulada / número de registro
+  STR (13).
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `darwin` (11.644, homónimo del
+  núcleo de Apple, 0/10 en plano), `rail` (428.655, homónimo de Ruby on Rails), `train` (998.033, homónimo
+  del entrenamiento de modelos), `gtfs` (7.603, colisión con el *Gene Transfer Format* genómico), y las
+  cuatro catástrofes de subcadena de la propia KB: `OGL`, `AIP`, `CIF` y `TRUST`.**
+
+## Citability & gaps — addendum de la pasada 56
+
+Recogido en `intel/market.md` bajo el mismo título para no duplicar el inventario. **Resumen: citable sin
+reserva el censo entero con sus 16 totales, el reparto 0/10 frente a 10/10, las tres longitudes MIT y el
+`MIT-0` de 908 B, la doble licencia dentro de un solo fichero de `CIFReader`, el `LICENSE` de 225 B y no
+comercial de `departures-board`, el CC BY 4.0 íntegro de `nr-reference-data`, la identidad de cuerpo del
+CC0-1.0 con la pasada 55, el defecto de instrumento `$(...)` reproducido con `od`, las frases de licencia
+citadas desde dentro de repositorios, los 5/5 inventados en cero y las 48/48 URLs vivas con 2/2 controles
+muertos.** 🔴 **No citable `G56-1`..`G56-6`**, encabezados por que **todo instrumento normativo de esta
+pasada es SECUNDARIO** (17.ª consecutiva) y por que **no se pudo confirmar qué cambia exactamente la «NRE
+Variation» del OGL** (`G56-3`) — hueco decisivo, porque **es la variable independiente del diseño**.
+
+### 🔎 Censo de ruido #133–#140 — cuatro catástrofes de subcadena en la propia KB y un formato genómico que roba tres plazas
+
+- **#133 — `OGL` = 156 sin `-w`, 1 con `-w`.** La subcadena vive dentro de «G·o·OGL·e». **Informaba un
+  plano de licencia abierta densamente cubierto que no existía.**
+- **#134 — `AIP` = 108 sin `-w`, 1 con `-w`.** Misma familia.
+- **#135 — `CIF` = 636 sin `-w`, **0** con `-w`.** Vive dentro de «especí·fic·o» y parientes. **El formato
+  de horario ferroviario británico tiene cero apariciones propias en 55 pasadas, y su token informaba 636.**
+- **#136 — `TRUST` = 43 (`-oiF`) → 14 (`-oiFw`) → **0** (`-oFw`).** **Cae a cero al exigir mayúsculas:** el
+  *feed* de movimiento de trenes no estaba, y lo que había era la palabra inglesa «trust».
+- **#137 — `darwin` = 11.644 en GitHub, 0/10 en plano.** El núcleo de macOS, un emulador, una barra de
+  estado, una libc, un túnel DNS, un *skill* chino y un servidor RTSP. **Peor token de nombre propio
+  medido por esta KB después de `registry`.**
+- **#138 — `gtfs` = 7.603 y 3/10 son GENÓMICA.** `AGAT`, `Liftoff` y `gffread` responden al **Gene Transfer
+  Format (GTF)**. 🥇 **El estándar de transporte público más usado del mundo pierde tres de diez plazas en
+  su propia consulta ante un formato de anotación de genes.**
+- **#139 — `rail` = 428.655 y 10/10 es Ruby on Rails o *Honkai: Star Rail*.** Ni un repositorio
+  ferroviario en la decena superior.
+- **#140 — `CC-BY-NC rail` = 3, y 3/3 fuera de plano:** una placa de alimentación multi-raíl y dos repos de
+  «esquema holográfico de activos» del mismo propietario. 🔧 **Con menos de 10 resultados, comprobar el
+  propietario de cada fila: aquí dos de tres son del mismo.**

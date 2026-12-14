@@ -12,6 +12,77 @@ updated: 2026-12-14
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-14 — quincuagesimosexta pasada (plano de la LICENCIA DEL DATO ferroviario británico: **el término (ii) no se pudo aislar porque NO VARÍA — las dos patas convergieron en la misma licencia**; el espejo que la nominación predijo imposible **existe y cita su licencia en el `README`**; y **0 de 10** repos de dato abierto llevan licencia de código mientras **10 de 10** declaran la del dato)
+
+**Lo nuevo de la semana, y es un resultado de diseño, no de datos.** La pasada 55 nominó aislar el
+**término (ii) de `R55-1`, la licencia del DATO**, con esta forma: *dos registros del mismo sector y
+la misma región, ambos públicos, gratuitos y descargables en masa, que difieran SÓLO en si su
+licencia permite la redistribución*. Elegí el par más limpio que existe en viajes: **Gran Bretaña,
+información al viajero ferroviario, misma red física, mismo idioma, misma demanda, misma época** —
+`Network Rail` *open data* (NROD) frente a `Darwin` / National Rail Enquiries.
+
+🔴🔴 **Y el par no varía en la variable independiente.** Network Rail publica bajo **Open Government
+Licence v3**; NRE Darwin publica bajo **OGL versión 2.0 con una «NRE Variation»**. **Las dos patas son
+OGL.** La única restricción que encontré en la pata «restrictiva» no toca la redistribución: el
+derecho de acceso es **personal y no cedible** («*may not be assigned or novated*») y hay **cargo por
+uso de alto volumen**. ⇒ 🥇 **Un experimento natural cuya variable independiente es CONSTANTE no es
+una prueba débil: NO ES UNA PRUEBA.** La rama indecidible que la 55 pre-declaró cubría *«ninguna pata
+llega a 3 repos»*; **ésta es una indecidibilidad DISTINTA y nueva — sobran repos y falta contraste.**
+
+🥇🥇 **Mi mecanismo sellado queda FALSADO por el mejor contraejemplo posible.** Sellé que una cláusula
+de no redistribución *«obliga a quien publica un servicio derivado, no a quien publica un cliente»*,
+y predije **cero espejos del conjunto en la pata restrictiva**. Hay al menos **tres**:
+[`fasteroute/national-rail-stations`](https://github.com/fasteroute/national-rail-stations) (**21★**,
+`stations.json` de 651 KB) dice en su `README` que su fuente es *«the reference data provided with the
+**Darwin Push Port**»* y que para usarlo *«you must comply both with the **National Rail version of the
+Open Government License** as applied to the Darwin Push Port, and also the OGL as applied to NaPTaN»*;
+[`realtimetrains/nr-reference-data`](https://github.com/realtimetrains/nr-reference-data) publica
+nueve CSV de referencia bajo **CC BY 4.0**; y
+[`multisportusa-git/london-walkabout-data`](https://github.com/multisportusa-git/london-walkabout-data)
+—**push de HOY**— republica *«Hourly TfL + National Rail record for London»*.
+🥇 **Un repositorio me dio el texto de licencia que SIETE hosts de gobierno me negaron.**
+
+🥇🥇🥇 **El hallazgo que sí vale, y es nuevo para la flota: EL DATO ESTÁ LICENCIADO Y EL CÓDIGO NO.**
+El token `"Open Government Licence" data` devuelve **16 repositorios en todo GitHub**; en su decena
+superior **0/10 llevan licencia de código** (9 `NONE`, 1 `NOASSERTION`) y **10/10 declaran la licencia
+del DATO** en descripción o `README`. ⇒ **`R56-2`: una licencia de dato abierta no produce código
+licenciado, produce código SIN LICENCIAR que cita una licencia que no es la suya.** El autor cumple el
+deber que percibe —atribuir la fuente— y no percibe ninguno sobre su propio código.
+📌 **Para un encargo: el dato es reutilizable con seguridad y el código que lo rodea no lo es.**
+
+🥇 **Y el contraste que (ii) sí tiene está DENTRO de un solo publicador, no entre dos.** El **Rail Data
+Marketplace** etiqueta sus productos como **«Open (OGL3)»** o **«Open (restrictions may apply)»** — y
+bajo la segunda, el fichero mensual de tarifas *«may be redistributed but not for commercial gain»*.
+🔴 **Peor: dos productos con la MISMA etiqueta OGL3 tienen obligaciones de retención OPUESTAS** —
+`NWR Stations Accessibility Assets` exige **borrar todo el dato recibido en 1 mes** y limita el uso al
+**Reino Unido**; `NWR Schedule` permite **conservar cualquier dato recibido**. ⇒ 🥇🥇 **La etiqueta de
+licencia de un producto de dato es un BADGE, y no es un VEREDICTO — exactamente la ley que esta flota
+ya había probado para el badge de licencia de GitHub, ahora medida en la capa del DATO. «OGL3» no te
+dice si puedes guardar el dato más de un mes, y un tope de retención de 1 mes hace ILEGAL un lago de
+datos.**
+
+🥇 **Esto explica, además, por qué murió el espejo más grande del plano.**
+[`openraildata/network-rail-gis`](https://github.com/openraildata/network-rail-gis) (**73★**) no es
+código: es un **espejo de dato**, y su `README` cuenta las dos cosas que importan — que el dato llegó
+al público **por una petición de información ambiental (EIR) en WhatDoTheyKnow**, no por un deber de
+publicación, y que hoy *«is now out-of-date»* porque la fuente se mudó al Rail Data Marketplace.
+⇒ 🥇 **Un espejo no muere de abandono: muere cuando le cambian la licencia debajo.** Y **la EIR es un
+CUARTO generador que `R55-1` no contiene: el dato no tenía que publicarse; alguien lo pidió.**
+
+**Patologías de token, gratis y severas.** 🔴 **`darwin` = 11.644 repos y la decena superior es
+10/10 AJENA AL FERROCARRIL** — el núcleo Darwin de Apple, `darling`, `SketchyBar`, `cosmopolitan`,
+`iodine`, un *skill* chino y un servidor RTSP. **El nombre del *feed* no encuentra nada.** El único
+token que encuentra el *tier* es el **espacio de nombres** (`openraildata` = 16, y 10/10 en plano).
+🔴 **`gtfs` = 7.603 y 3 de su decena superior son GENÓMICA** (`AGAT`, `Liftoff`, `gffread`: el formato
+**GTF**, *Gene Transfer Format*). 🔴 **Y en la propia KB, leer sin `-w` informa cobertura falsa:
+`OGL` da 156 como subcadena y 1 como palabra —vive dentro de «G·o·OGL·e»—, `AIP` 108 → 1, `CIF`
+636 → 0, `TRUST` 43 → 14 → 0.**
+
+**Controles.** Los **cinco** términos inventados antinaturales dan **0/5** (segunda pasada consecutiva
+tras la corrección de la 55, que convirtió tres fallos seguidos en acierto). Orden de controles
+positivos **sellado y cumplido**: `train` 998.033 > `rail` 428.655 > `gtfs` 7.603 > `"Network Rail"`
+166. **48/48 URLs verificadas VIVAS; 2/2 controles inventados MUERTOS.**
+
 ## 2026-12-14 — quincuagesimoquinta pasada (plano del PADRÓN DE AERONAVES: **el *tier* está donde la publicación se ESTRECHÓ, no donde es más ancha**; el padrón más abierto del mundo tiene 1 repo y el que retiró datos tiene 15; y el repo de 2.556★ del plano **declara por escrito que no es código abierto**)
 
 **Lo nuevo de la semana, y refuta la hipótesis que esta pasada venía a probar.** `retail` 54 nominó

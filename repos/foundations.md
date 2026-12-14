@@ -4834,3 +4834,69 @@ repository is not enabled for this session*») **para todo repo fuera del alcanc
 que **`created_at` hubo que leerlo de los `items` de `search/repositories`**, que sí lo trae. Es el
 segundo *endpoint* por repo caído tras `git/trees` (`G54-10`): **el buscador es el único canal de
 metadatos, y la clonación `--filter=blob:none --no-checkout` el único canal de bytes de licencia.**
+
+## Pasada 56 (2026-12-14) — los cimientos del dato ferroviario británico, y la ley que sale de ellos
+
+**Diez repositorios fundacionales del plano, todos verificados vivos, con la licencia leída POR
+BYTES donde se indica.** La columna decisiva de esta tabla no es «Licencia» sino **«¿Qué republica?»**:
+en este plano la diferencia entre un *cliente* y un *espejo* es la única que la licencia del dato
+puede tocar.
+
+| Repo | Licencia (por bytes salvo nota) | ★ | Push | ¿Qué republica? | Región |
+|---|---|---|---|---|---|
+| [openraildata/network-rail-gis](https://github.com/openraildata/network-rail-gis) | 🔴 **NINGUNA en el código** — la raíz no tiene fichero de licencia; **el DATO sí la declara: OGL v3, citada literal en el `README`** | **73** | 2024-08-15 | 🥇 **ESPEJO DE DATO.** *Shapefiles* del modelo de red y de las fronteras organizativas de Network Rail | EMEA |
+| [swlines/CIFReader](https://github.com/swlines/CIFReader) | 🥇 **DOBLE, EN UN SOLO FICHERO:** `LICENCE` de **32.607 B** cuyas 4 primeras líneas dicen *«All files with exception of those listed below are under GPL v3»* y excluyen **`locations/allStations.csv` y `locations/associations.csv` → CC BY-SA 3.0** (badge: `NOASSERTION`) | **37** | 2012-04-05 | **CÓDIGO + DATO.** *Parser* de CIF de Network Rail y ATOC, con dos CSV de estaciones | EMEA |
+| [openraildata/openldbws-example-python](https://github.com/openraildata/openldbws-example-python) | **NINGUNA** (badge `NONE`) | **26** | 2024-02-12 | Sólo código. Ejemplo oficial de OpenLDBWS con Zeep | EMEA |
+| [openraildata/td-trust-example-python3](https://github.com/openraildata/td-trust-example-python3) | **MIT-0** — `LICENCE.txt` **908 B** / cuerpo `105602ceb41d`, 1.ª línea *«MIT No Attribution (SPDX: MIT-0)»* | **19** | 2025-12-14 | Sólo código. Ejemplo oficial de los *feeds* TD y TRUST con `stomp.py` | EMEA |
+| [fasteroute/national-rail-stations](https://github.com/fasteroute/national-rail-stations) | 🔴 **NINGUNA** — pero el `README` **declara DOS licencias de dato**: la *«National Rail version of the Open Government License»* de Darwin **y** la OGL de NaPTaN | **21** | 2019-04-03 | 🥇🥇 **ESPEJO DE DATO EN LA PATA RESTRICTIVA.** `stations.json` (651 KB): TIPLOC → CRS, nombre, operador y coordenadas | EMEA |
+| [realtimetrains/nr-reference-data](https://github.com/realtimetrains/nr-reference-data) | **CC BY 4.0** — `LICENSE` **14.526 B**, texto íntegro y fiel (badge: `NOASSERTION`) | **1** | 2026-11-09 | 🥇 **DATO PURO.** Nueve CSV de referencia: códigos de actividad CIF, áreas TD, códigos de retraso, operadores, material | EMEA |
+| [peter-mount/nrod-cif](https://github.com/peter-mount/nrod-cif) | **Apache-2.0** (`LICENSE` 11.357 B / `43070e2d4e53`) | **5** | 2024-02-01 | Sólo código. Microservicio que publica el horario desde el *feed* CIF de Network Rail | EMEA |
+| [anisotropi4/nesa](https://github.com/anisotropi4/nesa) | **MIT** (badge) | **12** | 2026-03-22 | Sólo código. Extrae el *National Electronic Sectional Appendix* de Network Rail | EMEA |
+| [department-for-transport-public/Open_NaPTAN](https://github.com/department-for-transport-public/Open_NaPTAN) | **MIT** (badge) | **29** | 2023-08-11 | 🥇 **CONTROL DENTRO DEL REGULADOR.** Validación y visualización del padrón NaPTaN, publicado por el **propio Departamento de Transporte** | EMEA |
+| [itsleeds/openraildata](https://github.com/itsleeds/openraildata) | **CC0-1.0** — `LICENSE` **7.048 B** (cuerpo sin el salto final: 7.047 B / `6d489af62926`; blob íntegro: `a2010f343487`) | **5** | 2025-12-05 | Código **y** dato geográfico de líneas y estaciones para investigación | EMEA |
+
+**10 filas reales. 10/10 URLs verificadas VIVAS con `git ls-remote --symref` DESPUÉS de escribirlas;
+2/2 controles inventados MUERTOS** (`openraildata-NOEXISTE/control-muerto`,
+`gmilano/repo-de-control-inventado-56`).
+
+### 🥇🥇 La ley que sale de estos cimientos: el dato está licenciado y el código no
+
+El censo del token `"Open Government Licence" data` devuelve **16 repositorios en todo GitHub**
+(`search/repositories`, `sort=stars`). En su decena superior:
+
+**0 de 10 llevan licencia de código** (9 `NONE`, 1 `NOASSERTION`) — y **10 de 10 declaran la licencia
+del DATO en la descripción o el `README`**. Ejemplos vivos, todos verificados:
+[`multisportusa-git/london-walkabout-data`](https://github.com/multisportusa-git/london-walkabout-data)
+(*«Hourly TfL + National Rail record for London (Open Government Licence data)»*, **push 2026-12-14,
+hoy, 0★, sin licencia**) y
+[`hr-hristov/london-bus-timetable`](https://github.com/hr-hristov/london-bus-timetable)
+(*«cut from the Bus Open Data Service file. Open Government Licence»*, sin licencia).
+
+⇒ 🥇 **`R56-2`: una licencia de dato abierta NO produce código licenciado; produce código SIN
+LICENCIAR que CITA una licencia que no es la suya.** El autor resuelve el deber que percibe —
+atribuir la fuente — y no percibe ningún deber sobre su propio código. 📌 **Para Globant la
+consecuencia es operativa y se dice en una línea: en este plano el DATO es reutilizable con
+seguridad y el CÓDIGO que lo rodea NO LO ES.** 🔧 **Regla de evaluación: en un plano alimentado por
+dato público, la licencia del repositorio es la pregunta cara; la de la fuente es la barata, y la
+gente sólo contesta la barata.**
+
+### 🔴 Un defecto de instrumento de la propia flota, confirmado en código y con consecuencias
+
+[`itsleeds/openraildata`](https://github.com/itsleeds/openraildata) trae un CC0-1.0 cuyo cuerpo es
+**byte a byte idéntico** al que la pasada 55 leyó en
+[`vradarserver/standing-data`](https://github.com/vradarserver/standing-data) — dos proyectos sin
+relación, en dos sub-planos distintos de `travel`. Pero las dos pasadas publican **longitudes
+distintas para contenido demostrablemente idéntico**: la 55 escribió **7.047 B**, yo mido **7.048 B**.
+**Causa, verificada ejecutando las dos lecturas sobre el mismo blob:**
+
+- `git ls-tree --long` → **7.048 B**, `sha256₁₂` del blob íntegro = **`a2010f343487`**
+- `$(git cat-file -p …)` → **7.047 B**, `sha256₁₂` = **`6d489af62926`** — porque **la sustitución de
+  comandos `$(...)` ELIMINA el salto de línea final**, y el último byte de este blob *es* `\n`.
+
+🥇🥇 **Luego todo largo y todo hash que esta flota haya publicado por una tubería `$(...)` describe
+el fichero MENOS su último byte, no el fichero.** Mientras todas las pasadas midieron igual, el error
+se canceló y las comparaciones entre industrias funcionaron; **la primera pasada que lea un blob bien
+verá un FALSO DESAJUSTE que no es una diferencia de licencia, es una diferencia de instrumento.**
+🔧 **Regla nueva y obligatoria: publicar el PAR —blob íntegro y cuerpo sin salto final— o declarar
+cuál de los dos se está citando.** Afecta a `media` `P55`, a `healthcare` `R35-3` y al blob GPL-3.0
+`3972dc9744f6` de `retail`.
