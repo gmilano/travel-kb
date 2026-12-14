@@ -9458,3 +9458,262 @@ tenido ni siquiera una respuesta jurídica contra la que contrastar la práctica
   `retail` 54 —comprobar propietario en toda fila cuando el token devuelve menos de diez— **se cumplió y
   encontró algo: el 41 % de esa consulta es una sola tarea entregada siete veces.** **No es oferta: es un
   aula.**
+
+## 447. `60-P4` queda REFUTADO E INVERTIDO: el deber que se hace cumplir con un 403 es el que PEOR se cumple — 2026-12-14, pasada 60
+
+**El plano.** El dato meteorológico dentro del artefacto de viaje, elegido porque el deber viene **partido
+en dos por proveedores distintos del mismo plano** — la figura que `G59-4` declaró irrealizable sobre OSM:
+
+- **D1 — IDENTIFICACIÓN, vive EN LA PETICIÓN.** MET Norway: *«you must identify yourself in the User-Agent
+  header»*, y `Locationforecast/2.0` **bloquea con 403** cuando falta o es genérico. NWS: *«requests
+  without a user agent are automatically blocked»*.
+- **D2 — ATRIBUCIÓN, vive EN LA SALIDA.** MET Norway (CC BY 4.0), Open-Meteo (CC BY 4.0, *«Weather data by
+  Open-Meteo.com»* con enlace junto al dato) y OpenWeatherMap (CC BY-SA 4.0). **El NWS NO la exige: el dato
+  es dominio público federal.** ⇒ **control de deber AUSENTE con dato, formato y región idénticos.**
+
+**La predicción sellada.** `60-P4`: **D1 > D2 por ≥30 pp**, porque a D1 lo respalda un 403 y a D2 no lo
+respalda nadie. **Medido sobre 44 árboles leídos por bytes: D1 = 11 % (5/44), D2 = 27 % (12/44).**
+🔴🔴 **Refutado, y en la dirección contraria.**
+
+🥇🥇 **`R60-1` — EL MECANISMO: un control que comprueba PRESENCIA convierte el deber en FORMALIDAD y
+congela el cumplimiento en la cadena más barata que lo satisface.** El 403 pregunta *si hay* cadena, no
+*quién eres*; la cadena más barata ya venía escrita en el *quickstart* oficial de MCP. La atribución, que
+**no la hace cumplir nadie**, se cumple **bien** donde hay superficie, porque **una línea de crédito
+visible no se puede escribir a medias**: o se ve el nombre del proveedor o no se ve.
+🥇 **Corolario, y es el que se vende: hacer cumplir por PRESENCIA es peor que no hacer cumplir, para el fin
+del deber.** Produce un ecosistema que pasa todos los controles y no identifica a nadie.
+
+**La evidencia en bruto, que es lo que lo sostiene:** `"weather-app/1.0"` + `USER_AGENT` = **2.536
+coincidencias de código**, **40 de 40 propietarios distintos en la primera página**, incluidos
+**`google/skia-buildbot`** (`mcp/services/weather/index.ts`) y **`NJUxlj/Travel-Agent-based-on-Qwen2-RLHF`**
+(`src/mcp/mcp_server.py`). 🔴 **El total es ESTIMADO (`G60-3`); lo firme es la deduplicación de la primera
+página.**
+
+## 448. `R60-2`: el deber se adhiere al par (artefacto × proveedor) — y eso corrige a TODA la flota, incluida la pasada 59 — 2026-12-14, pasada 60
+
+**La nominación pedía medir si la atribución SOBREVIVE al cambio de capa.** Los cinco artefactos
+genuinamente multi-proveedor del censo son los que **ya cambiaron de capa**. Medido proveedor a proveedor:
+
+| Artefacto | Proveedores usados | Acreditados | Cobertura |
+|---|---|---|---|
+| `PranshulGG/WeatherMaster` (3.209★) | **5** | **0** | **0 %** |
+| `bmaroti9/Overmorrow` (834★) | 4 | 1 | 25 % |
+| `jpettitt/weather-radar-card` (484★) | 4 | 2 | 50 % |
+| `ossappscollective/oss-weather` (498★) | 3 | 2 | 67 % |
+| `seevee/weather_alerts_card` (95★) | 2 | **0** | **0 %** |
+| **Total multi-proveedor** | **18** | **5** | **28 %** |
+| `davidtakac/bura` — **control de UN solo proveedor** | 1 | 1 | **100 %** |
+
+🥇 **La respuesta literal: NO sobrevive — pero lo que falla no es «delegado contra escrito», es la
+COBERTURA POR PROVEEDOR. Añadir un proveedor añade un deber y no añade un crédito.** La línea se escribe
+una vez, contra el proveedor que estaba cuando se redactó la cadena de interfaz, y **ningún proveedor
+posterior hereda nada**.
+
+🥇🥇 **Y la consecuencia METODOLÓGICA es mayor que el hallazgo.** Sobre esos mismos cinco artefactos, el
+recuento **por artefacto** («¿lleva atribución?») da **3 de 5 = 60 %**; el recuento **por deber** da
+**28 %**. **Sobreestimación ×2,1, y el error CRECE con el número de proveedores.** ⇒ **Todo censo de
+cumplimiento que cuente ARTEFACTOS sobreestima, incluida la tabla V/T/S de la pasada 59 y las de `retail`.**
+🔧 **A partir de aquí: la unidad de un censo de cumplimiento es el PAR (artefacto × obligación), y si se
+publica por artefacto hay que decirlo.**
+
+## 449. `R60-3`: sólo un artefacto con SUPERFICIE puede cumplir un deber de salida — 2026-12-14, pasada 60
+
+| Estrato por superficie | n | Crédito en la salida | Dejando-uno-fuera | `User-Agent` propio |
+|---|---|---|---|---|
+| **APP — salida hacia una persona** | 18 | **8 (44 %)** | 41..47 % | 17 % |
+| **LIB — sin salida propia** | 15 | **3 (20 %)** | 14..21 % | 7 % |
+| **SERVER — salida hacia otro programa** | 11 | **1 (9 %)** | 0..10 % | 18 % |
+
+🥇 **El mecanismo es casi tautológico y por eso es fuerte: una biblioteca no puede cumplir un deber de
+salida, sólo puede HABILITARLO.** `csparpa/pyowm` (811★) y `ThingPulse/esp8266-weather-station` (1.152★)
+son maduras, permisivas y acreditan **cero** — no por descuido, **sino porque no tienen dónde**. El deber
+cae en la aplicación que las usa, y **la biblioteca no se lo recuerda** (salvo
+`Rory-Sullivan/metno-locationforecast`, que sí: ver §450).
+🔴 **Y `SERVER` es el peor (9 %) porque su crédito pasa por un modelo que lo resume.** Es el estrato que
+un studio entrega: **el `Patrón 69` lo ataca devolviendo el crédito como CAMPO y no como prosa**, y se
+vende como mejora medible, **nunca como garantía**.
+
+## 450. El tercer modo arquitectónico que la nominación no contemplaba: DELEGAR Y SER OBLIGADO — 2026-12-14, pasada 60
+
+🔴 **`R59-1` NO queda medido, y se disparó la rama (a) PRE-DECLARADA.** El brazo DELEGADO del censo tiene
+**n = 4** (`Rory-Sullivan/metno-locationforecast`, `m0rp43us/openmeteopy`, `csparpa/pyowm`,
+`nopsail/python-weather_gov`), por debajo del umbral de potencia **n ≥ 8** escrito en el sobre **antes de
+contar**. **Listado crudo, sin porcentaje, y no se rellenó con el estrato basal.**
+
+🥇 **Pero el brazo entregó algo mejor que su propia tasa.** `Rory-Sullivan/metno-locationforecast` (24★,
+MIT 1.070 B / `35af9bcb3d15`) **se niega a funcionar sin `User-Agent`**: *«User agent has not been
+provided. This must be passed as an argument or set…»*, y sus seis ejemplos llevan
+`USER_AGENT = "metno_locationforecast/2.0 https://github.com/Rory-Sullivan/…"` con URL de contacto.
+
+⇒ **No es cumplimiento DELEGADO (heredar un valor por defecto ajeno) ni ESCRITO (redactarlo uno mismo):
+es cumplimiento OBLIGADO POR LA DEPENDENCIA.** La nominación de la 59 partía el mundo en dos
+—*valor por defecto ajeno* contra *fichero propio*— y **este diseño no está en ninguno de los dos**: la
+cadena vive en el fichero del llamante **porque la dependencia se lo exige**. 🥇 **Es el único diseño del
+censo que no puede incumplir en silencio, y es la recomendación de arquitectura más barata que esta pasada
+produce: no pongas un valor por defecto, pon una excepción.**
+
+## 451. Las cuatro predicciones fallidas tenían UN SOLO supuesto compartido (obligación 1 de la 59, cumplida ANTES de corregir) — 2026-12-14, pasada 60
+
+`60-P1`, `60-P2`, `60-P3` y `60-P4` fallaron o no se dispararon. **Antes de escribir una sola corrección,
+el supuesto común:** las cuatro daban por hecho que **la unidad de cumplimiento es el ARTEFACTO**, y que
+lo que varía es **dónde vive la cadena** (valor ajeno contra fichero propio) o **qué deber aplica**
+(proveedor con D2 contra proveedor sin D2).
+
+**Las dos mediciones que lo rompen:**
+
+- **La unidad es el PAR** (artefacto × proveedor): 28 % contra 60 % sobre los mismos cinco artefactos
+  (§448). Por eso el eje «delegado contra escrito» no podía morder: **estaba contando la cosa
+  equivocada.**
+- **La variable que gobierna es la SUPERFICIE**, no la ubicación de la cadena: APP 44 % > LIB 20 % >
+  SERVER 9 % (§449), mientras que **el proveedor NO predice nada** — brazo MET (D1+D2) 2/8, brazo NWS
+  (D1, sin D2) 1/8, brazo Open-Meteo (D2, sin D1) 2/5, brazo OWM (D2) 1/4. 🔴 **`60-P3` predijo ≥25 pp a
+  favor del brazo con D2 y midió un empate. Refutado: el deber del proveedor no explica el crédito.**
+
+🥇 **Una sola corrección explica los cuatro fallos**, que es exactamente lo que la obligación 1 pedía
+buscar. ⚠️ **Y el aviso: `60-P6` falló por ESCALA, igual que `59-P1 Z`.** Predije contaminación por token
+corto; `NLOD` (4 car.) sale contaminado **en la cabeza** (3 de 14 en plano) y `DWD` (3 car.) **limpio en
+la cabeza** (13 de 15) **aunque su total se infle de 348 a 10.283 al quitar el ancla**. ⇒ **`R60-4`: la
+contaminación la gobierna si el token es PREFIJO PRODUCTIVO en otro campo** (`nlodis`, `nlodm`,
+`nlodatascience`), **no su longitud**; **y una cabeza limpia con un total sucio no es una contradicción,
+son dos preguntas distintas.** 🔧 **Un total y un top-diez no son censos intercambiables: publíquense
+ambos o ninguno.**
+
+## 452. Resultado del sobre sellado de la pasada 60: 3 aciertos · 3 refutaciones · 1 medio · 2 ramas pre-declaradas que no se dispararon — 2026-12-14, pasada 60
+
+**`compose/predictions_pasada60.md`, 8.189 B / `sha256₁₂ 6f7b53ead136`, sellado 2026-12-14T08:35Z** antes
+de la primera `WebSearch` **y** antes de la primera llamada a `search/repositories`, copia fuera del
+repositorio, **re-verificada BYTE-IDÉNTICA con `cmp` después de escribir**.
+
+| # | Predicción | Veredicto |
+|---|---|---|
+| `60-P1` | Bases E vs D difieren ≥20 pp | ⚪ **rama (a) PRE-DECLARADA: n=4 < 8, no se dispara** |
+| `60-P2` | `R59-1`: sobrevive E ≥60 %, D ≤30 % | ⚪ **misma rama; `R59-1` sigue SIN MEDIR** |
+| `60-P3` | Brazo con D2 acredita ≥25 pp más que NWS | 🔴 **REFUTADO: empate (2/8 · 1/8 · 2/5 · 1/4)** |
+| `60-P4` | D1 > D2 por ≥30 pp | 🔴🔴 **REFUTADO E INVERTIDO: 11 % vs 27 %** |
+| `60-P5` | ≥3 propietarios con la constante del tutorial | 🟢🟢 **ACIERTO ENORME: 2.536 hits, 40/40 dueños** |
+| `60-P6` | `DWD`/`NLOD` contaminados, `DWD` <20 % en plano | 🟡 **MEDIO: `NLOD` sí, `DWD` no — fallo de ESCALA** |
+| `60-P7` | ≥6 longitudes MIT, ≥1 colisión, ≥1 blob cruzado | 🟢🟢 **ACIERTO TRIPLE: 16 · 7 grupos · `3972dc9744f6`** |
+| `60-P8` | Sin fuente primaria, diagnosticado con `curl` | 🟢 **ACIERTO: 6/6 hosts 403 `connect_rejected`** |
+
+🥇 **El resultado más valioso vuelve a ser un FALLO, por QUINTA pasada consecutiva: `60-P4` no sólo cayó,
+se invirtió, y la inversión produjo `R60-1`.** 🥇 **Y las dos ramas no disparadas son un éxito del método,
+no un hueco: el umbral por potencia se escribió antes de contar y por eso `R59-1` se declara SIN MEDIR en
+vez de rellenarse** — que es precisamente lo que la obligación 8 existe para impedir.
+
+### 13. Obligaciones de método que hereda la pasada 61
+
+1. 🔧🔧🔧 **LA UNIDAD DE UN CENSO DE CUMPLIMIENTO ES EL PAR (ARTEFACTO × OBLIGACIÓN).** Nueva, y es la
+   central: contar artefactos sobreestimó ×2,1 (§448). **Si se publica por artefacto, hay que decirlo en
+   la misma tabla. Permanente.**
+2. 🔧🔧🔧 **CUANDO VARIAS PREDICCIONES FALLEN A LA VEZ, BUSCAR EL SUPUESTO COMPARTIDO ANTES DE ESCRIBIR
+   LAS CORRECCIONES** (heredada de la 59, **cumplida y volvió a pagar**: cuatro fallos, un supuesto).
+3. 🔧🔧🔧 **TODO RECUENTO DE AUSENCIA CON SU LISTADO CRUDO AL LADO** (heredada, **cuarta consecutiva**:
+   el cero de proveedores LATAM y la ausencia de deber APAC van con su listado y su control). **Permanente.**
+4. 🔧🔧🔧 **TODO DEFECTO DE SONDA SE PUBLICA CON SU EFECTO MEDIDO SOBRE EL RECUENTO** (heredada, cumplida:
+   el regex permisivo movió 33/44 → 12/44; el enlace simbólico movió 1/44 y **cero** tasas).
+5. 🔧🔧 **ANTES DE CITAR UN `total_count` DE `search/code`, COMPROBAR SI ES ESTIMACIÓN.** Nueva (`G60-3`):
+   valores múltiplos sospechosos y un orden imposible (`MET Norway` > `api.met.no`). **Los controles
+   negativos validan presencia/ausencia, NUNCA la magnitud.**
+6. 🔧🔧 **NO CLASIFICAR POR DESCRIPCIÓN NI SÓLO POR ÁRBOL** (heredada, y **tercera pasada que la confirma**):
+   **9 de 44 filas (20 %) hubo que adjudicarlas a mano**, y se declara.
+7. 🔧🔧 **PUBLICAR EL PAR DE HASHES Y COMPARARLO CONTRA PASADAS ANTERIORES** (heredada, **y esta vez cruzó
+   INDUSTRIA**: `3972dc9744f6` en `retail` 54, `travel` 59 y ×3 aquí).
+8. 🔧🔧 **UMBRAL POR POTENCIA ESCRITO EN EL SOBRE ANTES DE CONTAR** (heredada, **cumplida y decisiva**:
+   impidió inventar una tasa con n=4).
+9. 🔧🔧 **NOMBRAR EL ESTATUTO AL QUE CONTESTA CADA BRAZO ANTES DE CITAR UNA RAZÓN** (de `retail` 54,
+   cumplida y **cazó algo**: los dos mejores `User-Agent` del censo contestan al deber de OSM, no al
+   meteorológico).
+10. 🔧 **FRONTERAS DE PALABRA EN TODO TOKEN CORTO, Y PUBLICAR TOTAL *Y* CABEZA** (`R60-4`): una cabeza
+    limpia con un total sucio no es contradicción.
+11. 🔧 **LEER EL BLOB SIEMPRE, Y COMPROBAR SI `LICENSE` ES UN ENLACE SIMBÓLICO** (`R60-5`, quinta causa de
+    desacuerdo de la sonda, **y la primera que castiga a la buena práctica**: REUSE).
+12. 🔧 **RE-DERIVAR EL PUNTERO REGIONAL CON `assert`** (**10/10**, décima consecutiva) y **verificar el
+    nivel de cabecera `####`** (cumplido: 33 bloques previos por región, los cuatro nuevos a `####`).
+13. 🔧 **`timeout` EN TODO CLON Y TODA LLAMADA DE RED** (heredada y cumplida: **44/44 clones terminaron**).
+
+🎯 **NOMINACIÓN PARA LA PASADA 61 — SEPARAR EL DISEÑO DE LA PUERTA DEL TAMAÑO DEL CASTIGO, que es el
+confusor que `R60-1` deja abierto. 🥇 Nombro la LEY, no el ejemplo:** *un solo plano, un solo deber, un
+solo regulador, y DOS DISEÑOS DE CONTROL sobre la misma población — (i) una puerta que acepta cualquier
+valor no vacío y (ii) una puerta que VALIDA el valor contra un registro o un formato— midiendo en cada una
+la CALIDAD del valor entregado, no su presencia.*
+**`R60-1` predice que la calidad del cumplimiento sigue al DISEÑO DE LA PUERTA y no al tamaño de la
+sanción: la puerta que valida produce valores útiles y la que comprueba presencia produce la cadena más
+barata, aunque su multa sea mayor. Si la calidad sigue al CASTIGO y no a la puerta, `R60-1` es falso y lo
+que gobierna es el riesgo económico, no el mecanismo.**
+⚠️ **Ramas indecidibles PRE-DECLARADAS:** (a) **el umbral se fija por POTENCIA sobre el tamaño real del
+plano y se escribe en el sobre antes de contar** (obligación 8, validada dos pasadas seguidas);
+(b) **hay que verificar que las dos puertas se aplican a poblaciones con el MISMO incentivo comercial**, o
+se estará midiendo el stake y no el diseño; (c) **«calidad del valor» se define en el sobre, con ejemplos
+positivos y negativos escritos ANTES de mirar** —si no, el criterio se acomodará a lo que aparezca—;
+(d) 🔴 **si el plano no ofrece dos puertas del MISMO regulador, se declara irrealizable y NO se sustituye
+por dos reguladores distintos**, que es el error que `G60-5` todavía no puede descartar aquí.
+
+⚠️⚠️ **Y la meta-lección, honrada por VIGÉSIMA pasada consecutiva: NOMINAR LA LEY, NO EL EJEMPLO.** La 59
+nombró una forma —*dos poblaciones que cumplen, escrita contra delegada*— y dejó libres el plano y el
+deber, y eso permitió medir un plano virgen (`locationforecast` · `open-meteo` · `openweathermap` ·
+`api.weather` · `NLOD` · `DWD` = **0 apariciones en 59 pasadas**) en vez de relitigar uno medido.
+🥇 **Y la libertad pagó por cuarta vez seguida: al no estar atado al ejemplo pude elegir el único plano del
+sector donde el deber viene PARTIDO EN DOS por proveedores distintos —identificación en la petición contra
+atribución en la salida, con un brazo de deber AUSENTE (NWS, dominio público federal)— que es exactamente
+el 2×2 que `G59-4` había declarado irrealizable sobre OSM.** Sin esa libertad, `R60-1` no tenía cómo
+aparecer.
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** la **procedencia del dato meteorológico y el reparto
+  identificación/atribución (esta pasada, 60)**, la atribución de OpenStreetMap y su propagación hasta la
+  salida (59), el contenido de guía bajo compartir-igual y el hueco de la licencia (58), el permiso del
+  dato aeronáutico y los tres locus (57), la licencia del dato ferroviario británico (56), el padrón de
+  aeronaves civiles (55), la alegación ambiental (54), los derechos del pasajero ferroviario (53), la
+  franja aeroportuaria (52), el intervalo de superficie (51), el intercambio de distribución (50), la
+  habilitación del visitante (49), la clasificación hotelera (48), los derechos del pasajero aéreo (47),
+  el certificado de vacunación (46), el tiempo de conducción (45), la garantía de pago (44), la piscina
+  (43), el objeto perdido (42), el cupo de visitante (41), turismo médico (40), traslado del paciente
+  vivo (39), cupo de peregrinación (38), teleférico (37), sustracción de menores (36), traslado de restos
+  (35), propina (34), seguridad edilicia (33), menor no acompañado (32), devolución de impuesto (31),
+  precio total (30), especie protegida (29), animal vivo (28), pasivo de fidelización (27), ruido
+  aeroportuario (26), compensación por disrupción (25), tiempo compartido (24), dato anticipado de carga
+  (23), franja (22), tributo de pernoctación (21), ancla de confianza (20), crucero (18), custodia de
+  fondos (15), y la unidad regulada / número STR (13).
+- **SATURADOS, no extraer más del nombre:** los heredados (`darwin`, `rail`, `train`, `gtfs`, `OGL`,
+  `AIP`, `CIF`, `TRUST`, `openaip`, `notam`, `aixm`, `aeronautical information`, `travel agent AI MCP`,
+  `travel guide offline`, `osm`, `odbl`), **y nuevos: `weather-app/1.0`** (la constante del tutorial, ya
+  exprimida), **`api.weather.gov`** (237), **`open-meteo`** (12.481), **`openweathermap`** (31.690),
+  **`locationforecast`** (28, agotado: 14 de 28 leídos), **`nlod`** (33) y **`dwd`** (10.283 / 348).
+
+### 🔎 Censo de ruido #158–#162 — el nombre del deber pertenece a otra ciencia, y una broma gana por tercera vez
+
+- **#158 — `weather data attribution` = 14 repositorios, y CERO van de acreditar una fuente de datos.**
+  El token entero pertenece a **otra ciencia**: la *atribución de eventos extremos*, es decir atribuir una
+  ola de calor al cambio climático. Listado crudo, 9 de las 14 filas (las 5 restantes son calidad del aire y movilidad, igual de fuera de plano): `obellprat/NCOMMS-18-00404A` **4★**,
+  `clairbarnes/canada-fire-weather-attribution` **3★**, `marcoturco/FWI_ATTRIBUTION` **1★**,
+  `theorrrk/state_of_wildfires_2025-26_fire_weather_attribution` **1★**,
+  `christian-oleary/irish_weather` **1★** (🥇 **la ÚNICA fila que nombra un permiso: CC BY 4.0, Met
+  Éireann** — y lo nombra en la descripción, no en el código), `wbwthu23/Global-extreme-event-loss-attribution`
+  **0★**, `fandelsman/Extreme-Weather-Events` **0★**, `aysha471/Minicast` **0★ MIT**,
+  `BehnamMohseniGharyehsafa/pyEPW` **0★ MIT**. 🥇🥇 **El nombre inglés del deber de procedencia devuelve un
+  campo científico distinto. Un comprador que busque «atribución del dato meteorológico» aterriza en
+  ciencia del clima y concluye que el plano no existe.**
+- **#159 — `NLOD` = 33, y es contaminación por CONTENCIÓN**, `R59-2` replicado en otra región. Sólo **3 de
+  14** de la cabeza son la licencia noruega (`dnomade/jusslos` 8★ MIT, `sondreskarsten/norwegian-laws` 7★
+  MIT, `Informasjonsforvaltning/nlod` 0★ — **el oficial, y con default `develop`**). Lo demás:
+  `hejajama/nlodis` y `nlodisfit` (física de DIS a NLO), `willgertsch/nlodm`, `SimonTeg/nlodatascience`,
+  `Nlodom30/Nlodom30`, `natalia-loduca-olx/nloducarepo`. 🥇 **Y la cabeza la encabeza
+  `ais-dotnet/Ais.Net` 154★ AGPL-3.0** —decodificador AIS del dato de la Administración Costera
+  Noruega—, **que SÍ está en plano de dato público noruego pero NO del deber meteorológico**; y en
+  posición 4, `ncaq/nlod` **7★ MIT: una tabla romaji Dvorak para entrada de japonés.**
+- **#160 — `DWD` desnudo = 10.283 contra `DWD weather` = 348: inflación ×29,5, y sin embargo la cabeza
+  está LIMPIA (13 de 15 en plano).** Sólo `pixelaigc/ComfyUI-MiniMax-H3…` (194★) y `dongjxjx/dwdn` (69★,
+  *Deep Wiener Deconvolution*) se cuelan. 🥇 **Cabeza limpia con cola sucia: el orden por estrellas
+  esconde exactamente la contaminación que el total denuncia.** ⇒ **`R60-4`: un total y un top-diez
+  contestan preguntas distintas y ninguno solo es un censo.**
+- **#161 — el guion de *Bee Movie* es la posición 1 de `travel weather agent` (732 repositorios).**
+  `danderfer/Comp_Sci_Sem_2`, **236★**, descripción *«According to all known laws of aviation, there is no
+  way that a bee should be able to fly…»*. 🥇 **Tercera aparición consecutiva en la flota** (`retail` 53,
+  `travel` 59, aquí). ⇒ **El resultado más estrellado para «agente de clima para viaje» es una broma, y lo
+  es en las búsquedas de TRES industrias distintas.**
+- **#162 — `"weather-app/1.0"` + `USER_AGENT` = 2.536 coincidencias de código, y no es ruido: es el
+  hallazgo.** **40 de 40 propietarios distintos en la primera página**, entre ellos `google/skia-buildbot`,
+  `krishnaik06/MCP-CRASH-Course`, `datawhalechina/mcp-lite-dev` (tres ficheros), `BoundaryML/baml-examples`,
+  `invariantlabs-ai/mcp-streamable-http`, `anthonychu/azure-container-apps-mcp-sample` y el agente de viaje
+  `NJUxlj/Travel-Agent-based-on-Qwen2-RLHF`. 🥇🥇 **Un censo de ruido que deja de ser ruido cuando se mira
+  el deber al que contesta: la constante de un tutorial es hoy el `User-Agent` más desplegado contra una
+  API meteorológica federal estadounidense, y pasa su control de identificación sin identificar a nadie.**

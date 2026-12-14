@@ -2914,3 +2914,33 @@ artefactos conformes de esta pasada lo han puesto (`geocode.ts`, `nominatim.ts`,
 éste**: *«esto lo ha generado una máquina»* es un deber **regulatorio** debido al usuario; *«estos datos
 son de OpenStreetMap bajo ODbL»* es un deber **civil** debido al titular. **Campos distintos, sitios
 distintos en la interfaz.** Un equipo que los trate como uno solo incumplirá el que no haya entendido.
+
+## Pasada 60 (2026-12-14) — dónde se enchufa la procedencia del dato meteorológico en una vertical
+
+**El dato de clima entra en el producto de viaje por tres sitios y en los tres el deber se pierde por el
+mismo motivo: nadie es dueño del crédito.**
+
+| Plataforma real | Licencia | Dónde entra el clima | Dónde DEBE ir el crédito |
+|---|---|---|---|
+| https://github.com/Qloapps/QloApps (default `develop`) | OSL-3.0 / AFL (insignia) | Módulo de ficha de destino y motor de reserva | Plantilla del *front*, no el módulo |
+| https://github.com/TelivityAI/haip | Apache-2.0 | PMS hotelero: parte diario y *housekeeping* | Pantalla del parte, con el proveedor nombrado |
+| https://github.com/open-meteo/open-meteo | AGPL-3.0 | **Autoalojado**: quita el límite no comercial | Sigue debiendo CC BY sobre el dato de origen |
+| https://github.com/earthobservations/wetterdienst | MIT 1.304 B | Capa de acceso multi-proveedor | **`provider-credit.ts` — el patrón a copiar** |
+
+🥇 **La recomendación concreta, y sale medida: el crédito NO vive en la plantilla, vive en la CAPA DE
+ACCESO AL DATO, junto al proveedor que lo devuelve.** Los cinco artefactos multi-proveedor del censo
+escriben el crédito en la interfaz y por eso acreditan **5 de 18 proveedores (28 %)**; el único que lo
+modela como campo del proveedor (`wetterdienst`) es también el único cuyo crédito **sobrevive a añadir un
+proveedor**. **Una decisión de 20 líneas al principio del proyecto, o una auditoría cara al final.**
+
+⚠️ **Y los deberes NO se funden, igual que advirtió la pasada 59 con la transparencia de IA.** Aquí hay
+**TRES** campos distintos en la misma pantalla: *«esto lo generó una máquina»* (Art. 50 del Reglamento de
+IA, **aplicable desde el 2026-08-02**, deber **regulatorio** debido al usuario), *«los datos de clima son
+de MET Norway, CC BY 4.0»* (deber **civil** debido al titular) y *«el mapa es © OpenStreetMap
+contributors»* (ODbL, el plano de la 59). **Tres sitios, tres redacciones, tres destinatarios.** Un equipo
+que los trate como uno solo incumplirá los dos que no haya entendido.
+
+🔴 **Y el deber que NADIE del censo implementa, y tiene seis semanas:** el ToS de MET Norway revisado el
+**2026-11-05** fija mínimos de caché de **30 minutos (nórdico) y 3 horas (resto del mundo)**. **Cero de 44
+árboles lo respetan explícitamente.** Es la primera cosa que rompe un agente que consulta el clima en cada
+turno de conversación.

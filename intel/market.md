@@ -2735,6 +2735,43 @@ la conciencia del problema.**
 repositorio norteamericano del plano en el estrato `S`**. El control es que **`S` no tiene evidencia
 regional en NINGUNA región** (0 de 13): no es una ausencia de Norteamérica, **es que un servidor de
 geocodificación no declara país.** **La ausencia es del INSTRUMENTO, no del mercado**, y así se publica.
+
+#### Añadido 2026-12-14 (pasada 60) — la procedencia del dato meteorológico, vista desde North America
+
+**El brazo con el deber PARTIDO, y es el que entrega el hallazgo de la pasada.** El NWS
+(`api.weather.gov`) **exige identificación en la petición** —«requests without a user agent are
+automatically blocked»— **y NO exige atribución en la salida**, porque el dato es dominio público
+federal. Es el único control de *deber ausente* con dato, formato y región idénticos que esta KB ha
+podido construir.
+
+- 🥇🥇 **El dato vendible de la región: `"weather-app/1.0"` + `USER_AGENT` = 2.536 coincidencias de
+  código en GitHub**, y las 40 de la primera página son de 40 propietarios distintos — entre ellos
+  `google/skia-buildbot` (`mcp/services/weather/index.ts`) y un agente de viaje,
+  `NJUxlj/Travel-Agent-based-on-Qwen2-RLHF`. **Es la constante del *quickstart* oficial de MCP.** ⇒ El
+  `User-Agent` más desplegado contra una API meteorológica federal estadounidense **no identifica a
+  nadie**, y pasa el control.
+- 🥇 **El 403 pregunta si HAY cadena, no QUIÉN eres.** En el censo de 44 repositorios, **11 % lleva un
+  `User-Agent` propio e identificable**; el resto no manda ninguno, copia la constante del tutorial
+  (2 de 44) o **suplanta un navegador** (`Mozilla/5.0`, 2 de 44, incluido un MCP de viaje que identifica
+  en unos endpoints y suplanta en otros: `VirajMishra1/wander-agent`).
+- **Brazo NWS del censo, 8 repositorios, crédito en la ruta de salida: 1 de 8.** Listado crudo, con
+  licencia leída por bytes: `icodealot/noaa` (MIT 1.071 B), `seferino-fernandez/noaa_weather`
+  (MIT 1.075 B), `jeremycole/weather_gov` (MIT 1.078 B), `nopsail/python-weather_gov`
+  (GPL-3.0 **35.148 B**), `netbymatt/temperature-express` (MIT 1.067 B, **el único con crédito**),
+  `robwolff3/NWS-Alert-Dashboard` (GPL-3.0 35.149 B, crédito **sólo en el README**),
+  `zealoushacker/aviation-weather-mcp` (MIT 1.066 B), `adimarov/weather-gov-wrapper` (MIT 1.065 B).
+- **Mercado (secundario, y se nombra la fuente).** Deloitte: el uso de IA generativa en la planificación
+  de viaje **se triplicó entre 2023 y 2025**, con los *millennials* al frente. Google llevó la reserva
+  hotelera agéntica a **prueba en vivo en EE. UU. en agosto de 2026** (Skift). La Casa Blanca publicó en
+  **marzo de 2026** recomendaciones legislativas para un marco federal único de IA (AltexSoft).
+  🔴 **El 15–50 % de billetes aéreos reservados por agentes en dos años es una PONENCIA de conferencia**
+  —ya marcado como no citable en la pasada 59— **y sigue sin ser una medida.**
+- **Jugadores nombrados en Phocuswright 2026:** United, Hilton, Airbnb, Priceline, Spotnana, Expedia,
+  Hopper, Booking Holdings (Lola), Google y Meta.
+- 🎯 **Posicionamiento Globant:** la región paga una **auditoría de identificación y crédito** que cabe en
+  un día: *¿su agente manda un `User-Agent` que le identifique, o el del tutorial? ¿Su respuesta de
+  herramienta lleva el crédito del proveedor, o lo pierde al pasar por el modelo?* **2.536 ficheros dicen
+  que la respuesta por defecto es la segunda.**
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -5418,6 +5455,52 @@ regula el etiquetado es la misma que mantiene el registro de quién no atribuye.
 🔧 **Oportunidad:** EMEA es **la única región donde el entregable se puede vender por obligación legal y no
 por prudencia**, y donde hacen falta **las dos etiquetas a la vez**. Un encargo europeo que separe ambos
 campos en el modelo de datos **desde el primer día** compra barato lo que después es una migración.
+
+#### Añadido 2026-12-14 (pasada 60) — la procedencia del dato meteorológico, vista desde EMEA
+
+**La única región del censo donde los DOS deberes existen sobre el mismo dato.** MET Norway
+(`api.met.no`) exige **identificación en la petición** —su ToS dice *«you must identify yourself in the
+User-Agent header»* y `Locationforecast/2.0` **bloquea con 403** en vez de estrangular cuando falta o es
+genérico— **y atribución en la salida** (CC BY 4.0, con NLOD 2.0 citado por fuentes secundarias).
+🔴 **El ToS se revisó el 2026-11-05**: mínimos de caché de **30 minutos para localizaciones nórdicas y
+3 horas para el resto del mundo**. Alemania añade el DWD, cuyo dato abierto exige crédito.
+
+- 🥇 **El hallazgo arquitectónico de la pasada sale de aquí, y REFUTA la nominación que lo pidió.**
+  `Rory-Sullivan/metno-locationforecast` (24★, **MIT 1.070 B / `35af9bcb3d15`**) es una biblioteca
+  cliente que **NO trae el cumplimiento por defecto: se NIEGA a funcionar sin él** —*«User agent has not
+  been provided. This must be passed as an argument»*— y sus seis ejemplos llevan
+  `USER_AGENT = "metno_locationforecast/2.0 https://github.com/Rory-Sullivan/…"`, con URL de contacto.
+  ⇒ **Hay un tercer modo arquitectónico que la nominación de la 59 no nombra: la delegación que OBLIGA,
+  en vez de la que rellena.** Y es el único diseño del censo que produce identificación correcta por
+  construcción.
+- **Brazo MET del censo, 8 repositorios, crédito en la ruta de salida: 2 de 8** (`lazee/meteo`,
+  `tmjo/ha-norwegianweather`). Listado crudo completo: `Rory-Sullivan/metno-locationforecast`,
+  `havardf/locationforecast-tutorial` (Apache-2.0 11.357 B), `lazee/meteo` (**sin fichero de licencia**),
+  `toringer/home-assistant-met-next-6-hours-forecast` (MIT 1.065 B), `tmjo/ha-norwegianweather`
+  (sin licencia), `BergensTidende/frost-client` (MIT 1.072 B), `juju35/ha-weather-card` (MIT 1.063 B),
+  `incognico/p5-Weather-METNO` (sin licencia). **3 de 8 sin fichero de licencia en el árbol.**
+- 🔴 **Y el `User-Agent` mejor escrito de todo el censo no contesta a este deber.** En
+  `earthobservations/wetterdienst` (458★) la cadena con contacto —`wetterdienst-app (+${PLACES_CONTACT_URL})`—
+  está en `app/server/utils/placesSearch.ts`, **es decir en la llamada al GEOCODIFICADOR (Nominatim/OSM),
+  no en la meteorológica**; lo mismo en `darkmoonight/Rain` (`AppConstants.nominatimUserAgent`).
+  **Dos deberes distintos, dos estatutos distintos, y el cuidado se gasta en el de OSM** — el plano que
+  midió la pasada 59. 🔧 Obligación de `retail` 54 cumplida: **se nombra el estatuto al que contesta cada
+  brazo.**
+- **Regulación, con fecha.** El **Art. 50 del Reglamento de IA (UE)** es aplicable desde el **2 de agosto
+  de 2026**: obliga a avisar a la persona de que trata con una máquina y a etiquetar el contenido
+  sintético; el período transitorio del marcado legible por máquina del Art. 50(2) **cerró el 2 de
+  diciembre de 2026**, es decir **ya venció**. Multas de hasta **15 M EUR o el 3 % del volumen de negocio
+  mundial**. Directrices no vinculantes de la Comisión del **20 de julio de 2026**. **Reino Unido: vía
+  más ligera** (Skift).
+- **Mercado (secundario, y patrocinado donde se dice).** Booking Holdings: **>70 % de cuota OTA** en
+  Europa, señalado como *gatekeeper*. Las *startups* europeas de IA de viaje levantaron **158 M USD en los
+  tres primeros trimestres de 2026**, >20 % de la financiación europea declarada del sector.
+  🔴 **El estudio de Marriott Bonvoy (más de la mitad de los viajeros EMEA ya usó IA para planificar;
+  >70 % de los de 18–24 la usa «todo el tiempo») es investigación patrocinada por la propia cadena** —
+  misma cautela que la pasada 59 ya fijó para Marriott y Amadeus.
+- 🎯 **Posicionamiento Globant:** EMEA es la única región donde se puede vender el **paquete completo**:
+  identificación con contacto, crédito en la salida, y **caché conforme al mínimo del 2026-11-05**. El
+  tercer punto es nuevo, tiene seis semanas y **ningún repositorio del censo lo implementa**.
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -7905,6 +7988,36 @@ antes que la norma**. El riesgo práctico no es la multa: es **la política de u
 `User-Agent` propio y prohíbe el uso masivo— y **un producto con tracción de APAC satura el servicio
 público antes que ningún otro.** La conversación de arquitectura ahí empieza por **alojar el geocodificador
 propio** (`osm-search/Nominatim`, GPL-3.0, servido aparte), no por la licencia.
+
+#### Añadido 2026-12-14 (pasada 60) — la procedencia del dato meteorológico, vista desde APAC
+
+🔴 **AUSENCIA DECLARADA, CON SU LISTADO CRUDO AL LADO (obligación 2).** Buscando el deber de procedencia
+del dato meteorológico en APAC **no encontré ningún régimen publicado comparable al ToS de MET Norway o a
+la exigencia del NWS**. Eso es **una ausencia EN MI BÚSQUEDA, no una prueba de inexistencia**, y así se
+publica: no alcancé ni una sola fuente primaria de agencia (ver `G60-1`).
+
+- **Lo que SÍ está en el código, que es la prueba de que la región participa del plano:**
+  `caiyunapp/mcp-caiyun-weather` **49★ MIT** (servidor MCP del tiempo de Caiyun/彩云, China),
+  `nqngo/weather-au-api` **3★ MIT** (cliente de `api.weather.bom.gov.au`, Australia),
+  `JackBerck/nusa-mcp` **0★ NOASSERTION** (datos públicos de Indonesia, incluido BMKG),
+  `seevee/weather_alerts_card` **95★ MIT** (avisos de **BoM** entre otros cinco servicios).
+  ⇒ **Hay proveedores APAC consumidos por código permisivo; lo que no alcancé es el DEBER publicado.**
+- 🥇 **CONTROL DENTRO DE LA REGIÓN (obligación de `retail` 54, cumplida).** La región **sí regula el
+  sector cuando quiere**: la SAMR china resolvió que **Trip.com Group infringió la ley antimonopolio, con
+  una sanción reportada de 763 M USD (julio de 2026)**. ⇒ Lo que falta no es capacidad regulatoria ni
+  voluntad: **es este deber concreto**, o mi acceso a él.
+- **Adopción (vendedor y encuesta propia, y se dice).** Booking.com: **64 % de los viajeros APAC** usa IA
+  al planificar o durante el viaje. Expedia (*Future of APAC Travel 2026*): **79 % de las empresas de
+  viaje APAC ya usa IA y el 97 % piensa usarla**, con los **sistemas heredados** nombrados como freno.
+  Trip.com: el volumen de pedidos asistidos por IA **creció ~400 % interanual**. Fliggy publicó una
+  *skill* enchufable para incrustar reserva de viaje en agentes.
+- **Jugadores:** Trip.com Group (TripGenie), Fliggy, Agoda, HBX Group, y las superapps usando la
+  frecuencia de uso como palanca de fidelización. Phocuswright espera que las plataformas chinas
+  **exporten primero a APAC** su modelo móvil.
+- 🎯 **Posicionamiento Globant:** en APAC el encargo **no** es cumplir un deber publicado —no lo encontré—
+  sino **sobrevivir a la heterogeneidad**: un artefacto que habla con Caiyun, BoM y BMKG tiene **tres
+  regímenes de procedencia distintos y ninguno común**, y el censo demuestra (ver `R60-2`) que **añadir un
+  proveedor añade un deber y no añade un crédito**. Ese es el riesgo concreto que se vende aquí.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -10556,6 +10669,38 @@ ser infraestructura de suplencia nadie les ha pedido nunca gobierno de licencias
 (`Peru.travel` es el precedente) y **un comprador público sí pregunta por la procedencia del dato**. Un
 encargo regional que entregue el inventario de licencias de la `Receta 180` **tiene comprador antes que
 norma** — al revés que Norteamérica, donde hay volumen y no hay pregunta.
+
+#### Añadido 2026-12-14 (pasada 60) — la procedencia del dato meteorológico, vista desde LATAM
+
+🔴🔴 **EL CERO MÁS LIMPIO DE LA PASADA, Y SE PUBLICA CON SU LISTADO CRUDO.** De los **44 repositorios
+clonados y leídos por bytes**, **CERO consumen un proveedor meteorológico latinoamericano** — ni INMET
+(Brasil), ni SMN (Argentina o México), ni DMC (Chile), ni IDEAM (Colombia). Los proveedores que aparecen
+son MET Norway, NWS, Open-Meteo, OpenWeatherMap, DWD, WeatherAPI, RainViewer, Caiyun, BoM, MeteoSwiss,
+Météo-France, ECCC y BMKG. **El listado crudo de proveedores es la prueba, y no contiene la región.**
+
+- ⚠️ **Y el cero es DEL INSTRUMENTO tanto como del mercado.** Mi censo se construyó con consultas en
+  inglés y noruego (`locationforecast`, `api.weather.gov`, `open-meteo`); **un censo construido con
+  `INMET`, `clima` o `pronóstico` mediría otra cosa**. Se publica como indicio y **nunca como censo de la
+  región** — misma cautela que `G59-7`.
+- 🥇 **CONTROL DENTRO DE LA REGIÓN.** La región legisla el sector cuando quiere: la **RDC 855/2024 de
+  ANVISA** (en vigor el 2026-05-02, medida por `retail` en su pasada 54) y el **PL 2338/2023** brasileño
+  de IA —aprobado por el Senado el **10 de diciembre de 2024**, y cuya comisión especial de la Cámara
+  **seguía sin dictamen ni votación a finales de 2026**, con el relator remitiendo la votación a después
+  de las elecciones de octubre de 2026—. ⇒ **Lo que falta es el DEBER, no la capacidad.** `G59-3`
+  replicado con fuente nueva.
+- **Regulación de IA de viaje: NO ENCONTRÉ ninguna norma específica latinoamericana.** Ausencia declarada.
+- **Mercado (una sola firma, y se dice).** El mercado de IA en turismo de América Latina pasaría de
+  **~93,7 M USD (2024) a ~372,6 M USD (2029)** según MarketsandMarkets — **estimación de una única
+  consultora, no un rango de consenso**. Booking.com (patrocinado): **LATAM lidera la familiaridad global
+  con IA, 89 %**.
+- **Jugadores con nombre y hecho verificable:** **LATAM Airlines** lanzó un agente de IA de planificación
+  de viaje; **Perú** integró un asistente de IA en la plataforma oficial `peru.travel`; **Rappi** empuja
+  una estrategia de viaje con fidelización y personalización.
+- 🎯 **Posicionamiento Globant, y es el argumento más fuerte de la pasada para la región:** el cero de
+  proveedores LATAM en 44 artefactos **no es una debilidad de la región, es un hueco de oferta**. Un
+  artefacto de viaje que sirva a un cliente brasileño con dato del NWS está sirviendo **pronóstico
+  estadounidense**, y eso es un defecto de producto antes que uno jurídico. **Envolver INMET, SMN o IDEAM
+  con la procedencia escrita desde el primer día es un encargo que nadie del censo ha hecho todavía.**
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -13191,3 +13336,109 @@ DESPUÉS de escribirlas.**
 - **`G59-8` — toda cifra de mercado de esta pasada es secundaria**, y buena parte **patrocinada por la
   empresa que la publica** (Booking.com, Expedia, Trip.com) **o de proveedor** (el tamaño LATAM). **El
   15–50 % norteamericano es una ponencia.**
+
+## Market size — addendum de la pasada 60 (procedencia del dato meteorológico en el artefacto de viaje)
+
+**Dimensionamiento del plano, con el alcance nombrado porque los alcances no coinciden.**
+
+| Magnitud | Valor | Fuente y cautela |
+|---|---|---|
+| Productos notificados en el censo | **44 repositorios** clonados y leídos por bytes | medida propia, `git clone --depth 1` + `rg`; **nada ejecutado** |
+| Ficheros con la constante del tutorial | **2.536** (`"weather-app/1.0"` + `USER_AGENT`) | `search/code`; 🔴 **total ESTIMADO**, ver `G60-3` |
+| IA en turismo, LATAM 2024 → 2029 | **~93,7 M USD → ~372,6 M USD** | MarketsandMarkets, **una sola consultora** |
+| Financiación europea, startups IA de viaje | **158 M USD** (3 primeros trimestres de 2026) | Skift; >20 % de la financiación europea declarada |
+| Multa máxima Art. 50 del Reglamento de IA | **15 M EUR o 3 %** del volumen mundial | comentario de despacho, **no el Diario Oficial** |
+| Sanción antimonopolio a Trip.com Group | **763 M USD** reportados (julio de 2026) | prensa sectorial, SAMR |
+| Empresas de viaje APAC que ya usan IA | **79 %** (97 % piensa usarla) | Expedia, **informe de vendedor** |
+| Viajeros APAC que usan IA | **64 %** | Booking.com, **encuesta propia del vendedor** |
+
+🔴 **Ninguna de las cifras de mercado de esta pasada es primaria, y las de proveedor se nombran como
+tales.** Lo único primario de la pasada es **el censo de 44 árboles leído por bytes**.
+
+## Regional-insert pointer — pasada 61
+
+Medido **después** de insertar, no predicho, con la convención que fijó la pasada 50.
+
+- **Cabeceras medidas DESPUÉS de esta pasada (1-indexadas):** bare `## Opportunities by region` **560**,
+  NA **562**, EMEA **2775**, APAC **5504**, LATAM **8021**, `## Posicionamiento Globant` **10704**,
+  EOF **13339** (antes de las tres secciones que esta pasada añade al final).
+- **Puntos para la pasada 61** (insertar **después** de la línea N, **de abajo arriba**):
+  **LATAM 10703 · APAC 8020 · EMEA 5503 · North America 2774**. Cada punto es `(cabecera siguiente) − 1`.
+- 🟢🟢 **EL PUNTERO DE LA PASADA 59 ACERTÓ 4 DE 4 Y ES LA DÉCIMA PASADA CONSECUTIVA.** Dejó
+  **10558 · 7907 · 5420 · 2737** y mi derivación independiente dio **exactamente** esos cuatro —
+  **desviación 0, 0, 0, 0**, con `assert` en código **antes** de insertar nada (el script aborta si un
+  punto no coincide). ⇒ 📌 **Diez aciertos limpios seguidos: sigue siendo el único mecanismo de esta
+  flota con esa marca. Y aun así RE-DERIVADO.**
+- 🟢 **Verificado tras insertar, en código:** hay **exactamente un** `## Opportunities by region` como
+  línea completa (**y 27 veces como subcadena suelta** — un ancla por subcadena habría corrompido el
+  fichero); las **4** cabeceras canónicas siguen siendo las únicas coincidencias de
+  `^### (North America|EMEA|APAC|LATAM)\s*$`; y los cuatro bloques nuevos (**2739 · 5459 · 7992 · 10673**)
+  caen **dentro** de su región, comprobado **caminando hacia ARRIBA** hasta la primera cabecera de región
+  (censo **4/4**, **0** fuera del ancla).
+- 🟢 **Nivel de cabecera verificado ANTES de insertar:** las cuatro regiones tenían **33 bloques
+  `#### Añadido`** cada una y los cuatro nuevos se escribieron a `####`. **Un `###` habría forjado una
+  QUINTA región y roto el censo.**
+- ⚠️ **GEOMETRÍA DE `travel`, sin cambios:** **CUATRO** regiones a `###` bajo **un** `##` canónico, bloques
+  de pasada a `####`, orden **cronológico ascendente** dentro de cada región (el bloque nuevo va al FINAL,
+  justo antes de la cabecera `###` siguiente).
+
+## Citability & gaps — addendum de la pasada 60
+
+**Citable sin reserva.** El censo entero con sus totales de token (`weather mcp server` **2.440**,
+`open-meteo` **12.481**, `openweathermap` **31.690**, `met.no weather` **81**, `locationforecast` **28**,
+`api.weather.gov` **237**, `travel weather agent` **732**, `trip planner weather` **820**,
+`weather data attribution` **14**, `DWD weather` **348**, `DWD` bare **10.283**, `NLOD` **33**,
+`weather agent llm` **768**). La tabla de tres estratos por SUPERFICIE con sus rangos de dejar-uno-fuera
+(**APP 18 → 8, 41..47 % · LIB 15 → 3, 14..21 % · SERVER 11 → 1, 0..10 %**). La tabla de supervivencia
+**por proveedor** (**18 usos de proveedor, 5 acreditados, 28 %**, contra **1/1** del control de un solo
+proveedor). Las **36 lecturas de licencia por bytes** con su longitud y su `sha256₁₂`, las **16 longitudes
+MIT distintas**, los **siete grupos misma-longitud/hash-distinto** incluido **el TRÍO en 1.065 B**, el
+**cuádruple Apache-2.0 byte-idéntico** (`c71d239df917` / 11.357 B) y la **tercera confirmación
+cruzada de `3972dc9744f6` / 35.149 B** (GPL-3.0; `retail` 54, `travel` 59 y ×3 aquí). **Las 44 URLs
+verificadas por clon y las 24 adicionales por `git ls-remote`; 2/2 controles inventados MUERTOS.**
+
+🔴 **NO CITABLE.**
+
+- **`G60-1` — vigesimoprimera pasada consecutiva sin fuente primaria, y el objeto de estudio ES el texto
+  de un deber.** `docs.api.met.no`, `api.met.no`, `www.weather.gov`, `api.weather.gov`, `open-meteo.com` y
+  `openweathermap.org` devuelven **`connect_rejected`, HTTP 403 del proxy** (lista de permitidos), **6 de
+  6**, diagnosticado **con `curl`** como manda la obligación 9 de la 59. **El ToS de MET Norway, su
+  revisión del 2026-11-05, la fórmula «Weather data by Open-Meteo.com» y el bloqueo del NWS se leen de
+  resúmenes de búsqueda.** **Una sola alta en la lista de permitidos convierte todo el hallazgo central de
+  secundario a primario.**
+- **`G60-2` — ENTORNO, NUEVO Y HAY QUE HEREDARLO: `gh api repos/{owner}/{repo}` está REFUSADO (HTTP 403)
+  por el alcance de repositorios de la sesión.** No hay metadato por repositorio. **Sustitutos que sí
+  funcionan: `search/repositories` con los calificadores `repo:`/`user:`, y `git ls-remote --symref` para
+  existencia y rama por defecto.** 15 de 15 llamadas a `repos/` devolvieron `null` antes de diagnosticarlo.
+- **`G60-3` — el `total_count` de `search/code` es una ESTIMACIÓN y ninguna razón construida con él es
+  citable.** Los valores son múltiplos sospechosos (**304.640 · 165.632 · 78.080 · 40.320 · 12.816 ·
+  11.040**) y «`MET Norway`» (40.320) sale **mayor** que «`api.met.no`» (11.040), que es imposible si el
+  emparejado fuera exacto. **Los controles negativos sí devuelven 0 limpio** (`"zzqqxx-nonexistent-phrase-sixty"`
+  y `"qwertyuiop-no-such-string-2026"`), así que **presencia/ausencia es sólida y la MAGNITUD no lo es**.
+  Por eso el 2.536 se publica como **estimación** y lo que se afirma con firmeza es **la deduplicación de
+  la primera página: 40 propietarios distintos de 40**.
+- **`G60-4` — `R59-1` NO QUEDA MEDIDO, y es la rama (a) que yo mismo pre-declaré.** El brazo DELEGADO del
+  censo tiene **n = 4** (`Rory-Sullivan`, `m0rp43us`, `csparpa`, `nopsail`), por debajo del umbral de
+  potencia **n ≥ 8** escrito en el sobre antes de contar. **Se publica como listado crudo y sin
+  porcentaje. No se rellenó con el estrato basal.**
+- **`G60-5` — el confusor de MADUREZ sigue vivo y la nominación de la 59 lo había nombrado.** El estrato
+  multi-proveedor es también el más estrellado (`WeatherMaster` 3.209★, `jpettitt` 484★,
+  `wetterdienst` 458★) frente a brazos de un solo proveedor con repositorios igual de maduros y **cero
+  crédito** (`csparpa/pyowm` 811★, `ThingPulse/esp8266-weather-station` 1.152★). **La dirección
+  APP > LIB > SERVER es firme; «la arquitectura causa el crédito» NO lo es.**
+- **`G60-6` — mi regex de crédito tuvo DOS versiones y la primera sobrecontaba.** La permisiva
+  (que incluía el nombre desnudo del proveedor y «`data by`») daba **ATTR_SRC = 126** en
+  `ThingPulse/esp8266-weather-station`, que **no tiene ni un crédito**: eran menciones del nombre en una
+  biblioteca. **Efecto medido sobre el recuento: de 33/44 «con atribución» a 12/44.** La cifra citable es
+  la segunda, la de forma de crédito (`powered by` / `data by` / `source:` / `©` / `credit:` a ≤40
+  caracteres del proveedor) **y verificada leyendo las líneas**, que caen donde deben: `strings.xml`,
+  `.arb`, `i18n/`, `locales/`, `provider-credit.ts`.
+- **`G60-7` — 9 de 44 filas se adjudicaron A MANO** sobre la superficie (rama (c) pre-declarada):
+  `jpettitt`, `seevee` y `juju35` son **tarjetas de Lovelace** (UI real que la regla leyó como LIB),
+  `netbymatt`, `robwolff3`, `wetterdienst` y `jrcopeti` tienen UI que el árbol no delataba, `lazee/meteo`
+  es biblioteca (su `i18n.yml` es configuración de MkDocs, **no** una cadena de usuario) y
+  `ezh0v/weather-mcp-server` **es** un servidor MCP en Go que el emparejador de manifiestos no vio.
+  **20 % de adjudicación manual: la regla por árbol NO basta, tercera pasada que lo registra.**
+- **`G60-8` — el reparto regional de este plano es del INSTRUMENTO.** El censo se construyó con consultas
+  en inglés y noruego; **el cero de proveedores LATAM y la ausencia de deber APAC son ausencias en mi
+  búsqueda**, con su control dentro de la región al lado, y nunca censos de la región. `G59-7` replicado.

@@ -5043,3 +5043,41 @@ plano**, y eso es un resultado sobre el DISEÑO, no sólo sobre el dato.
 registró `retail` 54, **replicada en `travel`**. 🥇 **Y lo instructivo es la combinación: propaga
 correctamente la atribución de OpenStreetMap en `static/js/dashboard.js` mientras prohíbe el uso de sí
 mismo.** **Cumple con el titular de aguas arriba y se cierra aguas abajo.** Léase; no se importa.
+
+## Pasada 60 (2026-12-14) — agentes y servidores del plano METEOROLÓGICO, con la procedencia leída por bytes
+
+**Todas las filas: clonadas con `git clone --depth 1`, licencia leída por CONTENIDO, `User-Agent` y
+crédito extraídos del árbol con `rg` excluyendo `node_modules/` y `vendor/`. Nada ejecutado.** Las dos
+columnas de deber son las que decide un *engagement*: **D1** = ¿manda un `User-Agent` propio que
+identifique? **D2** = ¿el crédito del proveedor llega a la SALIDA (no al `README`)?
+
+| Agente / servidor | Repo | Licencia (bytes / `sha256₁₂`) | ★ | Proveedor | D1 | D2 |
+|---|---|---|---|---|---|---|
+| `open-meteo-mcp` — servidor MCP completo de Open-Meteo | https://github.com/cmer81/open-meteo-mcp | MIT 1.051 B / `88e4f242f23d` | 76 | Open-Meteo | ✅ `Open-Meteo-MCP-Server/${version}` | ❌ |
+| `weather-mcp` — 17 herramientas, multi-proveedor | https://github.com/weather-mcp/weather-mcp | MIT 1.088 B / `9f60261cea53` | 64 | MET + NWS + Open-Meteo + otros | ❌ | ✅ |
+| `mcp_travelassistant` — suite MCP de viaje | https://github.com/skarlekar/mcp_travelassistant | MIT 1.071 B / `6cedd0a3bc9a` | 63 | NWS | ❌ | ❌ |
+| `mcp_weather_server` — Open-Meteo sin clave | https://github.com/isdaniel/mcp_weather_server | Apache-2.0 11.357 B / `c71d239df917` | 60 | Open-Meteo | ❌ | ❌ |
+| `mcp-caiyun-weather` — proveedor APAC | https://github.com/caiyunapp/mcp-caiyun-weather | MIT (no leída por bytes) | 49 | Caiyun (CN) | — | — |
+| `aviation-weather-mcp` — METAR/TAF | https://github.com/zealoushacker/aviation-weather-mcp | MIT 1.066 B / `550d912edbd8` | 7 | aviationweather.gov | ❌ | ❌ |
+| `wander-agent` — MCP de viaje, 66 herramientas | https://github.com/VirajMishra1/wander-agent | MIT 1.069 B / `111765219511` | 10 | Open-Meteo | ⚠️ identifica Y suplanta | ❌ |
+| `metno-locationforecast` — cliente MET Norway | https://github.com/Rory-Sullivan/metno-locationforecast | MIT 1.070 B / `35af9bcb3d15` | 24 | MET Norway | ✅✅ **obliga al llamante** | n/a (biblioteca) |
+
+🥇 **La fila que paga la pasada es la última, y no por sus 24 estrellas.** `metno-locationforecast` **se
+niega a funcionar sin `User-Agent`**: *«User agent has not been provided. This must be passed as an
+argument or set…»*. ⇒ **No es cumplimiento DELEGADO (heredar un valor ajeno) ni ESCRITO (redactarlo uno
+mismo): es cumplimiento OBLIGADO POR LA DEPENDENCIA.** Es el único diseño del censo que no puede fallar
+en silencio, y **la nominación de la 59 no lo contemplaba en ninguno de sus dos brazos.**
+
+🔴 **El subconjunto de VIAJE del censo es el PEOR de los tres estratos: 0 de 5 acredita en la salida.**
+`Ayaoulhint/AI-Travel-Weather-Assistant`, `dungnotnull/smart-baggage-architect-agent`,
+`VirajMishra1/wander-agent`, `jrcopeti/trip-ai` y `NJUxlj/Travel-Agent-based-on-Qwen2-RLHF` consumen dato
+con deber de atribución y **ninguno lo propaga**. **Cuatro de los cinco no llevan fichero de licencia.**
+**Es exactamente la forma del artefacto que un studio entrega al cerrar un *engagement*.**
+
+### 🔴 La fila que no se importa, y esta vez el defecto es de ORIGEN
+
+**`NJUxlj/Travel-Agent-based-on-Qwen2-RLHF` — sin fichero de licencia, y su `src/mcp/mcp_server.py` lleva
+`USER_AGENT = "weather-app/1.0"`**, la constante literal del *quickstart* oficial de MCP. 🥇 **No es
+negligencia del autor: es la plantilla.** `"weather-app/1.0"` + `USER_AGENT` da **2.536 coincidencias de
+código** y **40 propietarios distintos en la primera página**, incluido **`google/skia-buildbot`**. ⇒ **El
+defecto no se corrige repositorio a repositorio; se corrige en el tutorial.** Léase; no se importa.

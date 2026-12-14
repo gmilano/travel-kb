@@ -11,6 +11,57 @@ updated: 2026-12-14
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+
+## 2026-12-14 — pasada 60: dieciséis longitudes MIT con un TRÍO en 1.065 B, Apache-2.0 cuádruple byte-idéntico, la TERCERA confirmación cruzada de `3972dc9744f6`, y una licencia que es un ENLACE SIMBÓLICO
+
+**Lo que se movió en la infraestructura del dato meteorológico.** Todas las filas **leídas por bytes**
+sobre **44 árboles clonados con `git clone --depth 1`**: **ningún código de terceros ejecutado, 29.ª
+pasada consecutiva, es política.** **36 ficheros de licencia leídos**, clasificados **POR CONTENIDO** y no
+por nombre de fichero — y esa decisión es la que cazó el defecto de abajo.
+
+- 🥇 **Dieciséis longitudes MIT distintas** (1.051 · 1.063 · 1.065 · 1.066 · 1.067 · 1.068 · 1.069 · 1.070 ·
+  1.071 · 1.072 · 1.074 · 1.075 · 1.078 · 1.081 · 1.088 · 1.097 · 1.304 B) sobre **19 ficheros MIT**.
+  **Siete grupos misma-longitud / hash-distinto**, y entre ellos 🥇🥇 **un TRÍO en 1.065 B con tres hashes**
+  (`55e0f7772b6f` de `toringer/home-assistant-met-next-6-hours-forecast`, `19f9a7cb78d4` de
+  `adimarov/weather-gov-wrapper`, `1b48ec546f95` de `m0rp43us/openmeteopy`). **Segundo trío de la flota
+  tras el de la 59 en 1.068 B.** ⇒ **La longitud de una MIT no identifica nada, y ya van dos tríos.**
+  🔴 **`earthobservations/wetterdienst` mide 1.304 B de MIT** — 207 B por encima del siguiente.
+- 🥇🥇 **`Apache-2.0` byte-idéntico CUATRO veces, entre cuatro propietarios sin relación:**
+  `c71d239df917` / **11.357 B** en `havardf/locationforecast-tutorial`, `isdaniel/mcp_weather_server`,
+  `rany2/ha-open-meteo-solar-forecast` y `bkhezry/weather`. **Confirma Apache-2.0 como plantilla
+  hashable.** 🔴 **Pero NO como constante: la pasada 59 registró la identidad Apache-2.0
+  `cfc7749b96f6`, que es OTRA.** ⇒ **Apache-2.0 tiene al menos DOS identidades de blob, igual que
+  GPL-3.0. Quinta vez que esta flota ve una longitud promovida a constante y refutada: trátese TODA
+  longitud como instancia.**
+- 🥇🥇🥇 **TERCERA CONFIRMACIÓN CRUZADA DE INDUSTRIA Y DE PASADA: `3972dc9744f6` / 35.149 B (GPL-3.0)**
+  aparece **tres veces en este censo** (`robwolff3/NWS-Alert-Dashboard`, `PranshulGG/WeatherMaster`,
+  `davidtakac/bura`), y es **el mismo blob que `retail` registró en su pasada 54 y `travel` en su 59**.
+  ⇒ **El histórico de este KB es ya un ÍNDICE de identidades de licencia que cruza industrias.**
+  🔴 **Y GPL-3.0 sigue sin ser constante: 35.149 (×3) · 35.148 (`nopsail/python-weather_gov`,
+  `8b1ba204bb69`) · 35.128 (`bmaroti9/Overmorrow`, `3743f7a4ab51`).**
+- 🥇🥇 **QUINTA CAUSA de desacuerdo de la sonda de licencia, y la primera que castiga a la BUENA
+  PRÁCTICA: el fichero `LICENSE` puede ser un ENLACE SIMBÓLICO.** En `martykan/forecastie` (904★),
+  `LICENSE -> LICENSES/GPL-3.0-or-later.txt`, y **`stat` midió los 29 bytes de la RUTA, no la licencia**.
+  Mi sonda publicó «29 B» como si fuera un aviso propietario diminuto. **Es una disposición conforme a
+  REUSE —la mejor práctica del sector— y el instrumento la puntuó como anomalía.** 🔧 **Efecto medido
+  sobre el recuento (obligación 3): 1 fila de 44 mal leída (2,3 %), reclasificada a GPL-3.0; CERO efecto
+  sobre las tasas de cumplimiento, porque la longitud de la licencia no entra en D1 ni en D2.
+  Cosmético para el hallazgo central, ESTRUCTURAL para el instrumento.**
+- 🔴 **Nueve de 44 árboles NO llevan fichero de licencia** (`lazee/meteo`, `tmjo/ha-norwegianweather`,
+  `incognico/p5-Weather-METNO`, `ThingPulse/esp8266-weather-station`, `shreyaspathak11/weather_mcp`,
+  `NJUxlj/Travel-Agent-based-on-Qwen2-RLHF`, `Ayaoulhint/AI-Travel-Weather-Assistant`, `jrcopeti/trip-ai`,
+  más la insignia NOASSERTION de `earthobservations/wetterdienst`). **Cuatro de los nueve son agentes de
+  viaje.** Aparecen aquí **sólo en span de código y con la etiqueta de no importar**.
+- 🥇 **Dos defaults que no son `main` ni `master`, y van al registro de la flota:** **`Qloapps/QloApps` →
+  `develop`** e **`Informasjonsforvaltning/nlod` → `develop`**. Lista acumulada: `odoo`=`20.0`,
+  `bagisto`=`2.5`, `unopim`=`3.x`, y ahora dos `develop`. 🔧 **Resuelto con `git ls-remote --symref`, que
+  es además el único canal de existencia que funciona: `curl -sI` sigue inservible y
+  `gh api repos/{owner}/{repo}` está REFUSADO por el alcance de la sesión (`G60-2`).**
+- 🟢 **Verificación de URLs: 44/44 vivas por clon**, más **24/24 adicionales vivas por `git ls-remote`**,
+  y **2/2 controles inventados MUERTOS** (`gmilano/no-such-repo-control-60`,
+  `openmeteo/invented-control-sixty`). 🔴 **Y una baja real: `minical/minical`, que un resumen de búsqueda
+  daba como el repositorio de miniCal, está MUERTO — por eso miniCal NO aparece en
+  `verticals/solutions.md` con URL de GitHub. Un 404 no es un hallazgo.**
 ## 2026-12-14 — pasada 59: dieciocho longitudes MIT y un TRÍO en 1.068 B, AGPL-3.0 hashable como quinta plantilla, y DOS identidades de blob que cruzan de pasada
 
 **Lo que se movió en la infraestructura del dato de OpenStreetMap.** Todas las filas **leídas por bytes**

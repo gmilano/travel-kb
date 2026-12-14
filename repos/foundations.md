@@ -5061,3 +5061,31 @@ longitud sigue siendo una INSTANCIA.**
 `nirholas/x402-places` **y es el mismo blob** que la 58 encontró compartido entre `Trip-com-Group` y
 `Kamra-PMS`. ⇒ **El par de hashes ya no sólo detecta identidad dentro de una pasada: la detecta ENTRE
 pasadas, y eso convierte el registro histórico de este KB en un índice utilizable.**
+
+## Pasada 60 (2026-12-14) — repos fundacionales del dato meteorológico, leídos por bytes
+
+**Son los puntos de partida reales para montar la capa de clima de un producto de viaje.** Licencia leída
+por **contenido** sobre árbol clonado; existencia re-verificada con `git ls-remote --symref` **después** de
+escribir la fila.
+
+| Repo | Qué es | Licencia (bytes / `sha256₁₂`) | ★ | Por qué importa a un *engagement* |
+|---|---|---|---|---|
+| https://github.com/open-meteo/open-meteo | El servidor de la API, no sólo el cliente | AGPL-3.0 (insignia) | 6.811 | **Se puede AUTOALOJAR**: quita el límite no comercial y el deber de CC BY se mantiene sobre el dato de origen |
+| https://github.com/earthobservations/wetterdienst | Acceso unificado a DWD, NWS, MET y más | MIT **1.304 B** / `22b4db04ec6d` | 458 | **El único del censo con `provider-credit.ts`**: trata el crédito como DATO, no como cadena suelta |
+| https://github.com/jdemaeyer/brightsky | API JSON sobre el dato abierto del DWD | MIT (insignia) | 431 | Convierte el formato del DWD en algo consumible sin tocar su FTP |
+| https://github.com/csparpa/pyowm | Cliente Python de OpenWeatherMap | MIT **1.097 B** / `882d5f40e370` | 811 | La MIT más larga del censo; **biblioteca madura y CERO crédito**, porque no tiene salida que acreditar |
+| https://github.com/panodata/dwdweather2 | Cliente Python del DWD | MIT (insignia) | 77 | Histórico horario, útil para estacionalidad de destino |
+| https://github.com/Rory-Sullivan/metno-locationforecast | Cliente MET Norway | MIT **1.070 B** / `35af9bcb3d15` | 24 | **Obliga al llamante a identificarse**: el único diseño que no puede incumplir en silencio |
+| https://github.com/metno/weatherapi-docs | Documentación oficial de `api.met.no` | **CC-BY-4.0** | 11 | 🥇 **La documentación del deber lleva ella misma licencia de atribución** |
+| https://github.com/metno/weathericons | Iconos oficiales de MET Norway | MIT | 71 | Del propio organismo: iconografía sin riesgo de derechos |
+| https://github.com/sparkgeo/geo-mcp-servers | Índice curado de servidores MCP geoespaciales | MIT | 278 | Punto de entrada para no reinventar el servidor |
+
+🥇 **La fila de `wetterdienst` es la lección de arquitectura de la pasada.** Es el único artefacto de 44
+que modela la atribución como **estructura** y no como texto: `app/app/utils/provider-credit.ts`,
+`credit: { provider: 'dwd' }` en los *chips*, y `attribution ?? 'Deutscher Wetterdienst'` como respaldo en
+`WarningsBanner.vue`. ⇒ **Cuando el crédito es un campo del proveedor, añadir un proveedor arrastra su
+crédito; cuando es una cadena en la interfaz, no.** Eso es exactamente lo que falla en los cinco
+artefactos multi-proveedor del censo (`R60-2`), y aquí está la forma de no fallarlo.
+
+🔴 **Y la fila que NO está: miniCal.** Un resumen de búsqueda lo daba en `github.com/minical/minical`;
+**`git ls-remote` dice MUERTO**. No se publica fila con URL inventada. **Un 404 no es un hallazgo.**

@@ -8586,3 +8586,98 @@ dará cuenta porque no hay ninguna línea de código que revisar.**
 - 🔴 **`Aruvaro-Chulvi/OFFLINED`** — **el mejor gobierno de procedencia del plano y una EULA propietaria.**
   **Cuarta pasada consecutiva en que el mejor redactado es el que no se puede importar.**
 - 🔴 **Nominatim** (GPL-3.0) — **no se enlaza**: se despliega como servicio aparte y se consume por HTTP.
+
+## Patrón 67 — Crédito como CAMPO DEL PROVEEDOR, no como cadena de interfaz (el patrón que sale medido, no opinado)
+
+**Problema que resuelve:** en los cinco artefactos multi-proveedor del censo de la pasada 60 el crédito
+cubre **5 de 18 proveedores usados (28 %)**, mientras que contar artefactos «que llevan atribución» da
+**60 %**. **Añadir un proveedor añade un deber y no añade un crédito** (`R60-2`). El caso límite es
+`PranshulGG/WeatherMaster` (3.209★): **cinco proveedores, cero créditos.**
+
+**Receta, con los repos exactos:**
+
+1. **Capa de acceso** — partir de `earthobservations/wetterdienst`
+   (https://github.com/earthobservations/wetterdienst, MIT 1.304 B / `22b4db04ec6d`) y copiar su forma, no
+   su código: `app/app/utils/provider-credit.ts` más `credit: { provider: 'dwd' }` en cada *chip* y
+   `attribution ?? 'Deutscher Wetterdienst'` como respaldo en `WarningsBanner.vue`.
+2. **Tipo obligatorio** — que la función que devuelve el pronóstico devuelva
+   `{ data, provider, attribution, attributionUrl, userAgentRequired, minCacheSeconds }` y que
+   `attribution` **no sea opcional**. Un proveedor nuevo no compila hasta que alguien escribe su crédito.
+3. **Identificación** — envolver el cliente como hace
+   `Rory-Sullivan/metno-locationforecast` (https://github.com/Rory-Sullivan/metno-locationforecast,
+   MIT 1.070 B): **lanzar excepción si no hay `User-Agent` con contacto**, en vez de rellenar un valor por
+   defecto. El `User-Agent` del censo que mejor cumple es `wetterdienst-app (+${PLACES_CONTACT_URL})`.
+4. **Salida** — renderizar `attribution` donde se ve el dato (`strings.xml`, `.arb`, `i18n/`), como hacen
+   `davidtakac/bura` (*«Weather data by Open-Meteo»*), `bmaroti9/Overmorrow` (*«powered by open-meteo»*,
+   en nueve idiomas) y `darkmoonight/Rain` (*«Data by Open-Meteo» / «Source: Open-Meteo»*).
+5. **Caché** — fijar `minCacheSeconds` a **1.800 para localizaciones nórdicas y 10.800 para el resto** si
+   hay MET Norway en la mezcla (ToS revisado el **2026-11-05**). **Cero de 44 árboles lo hacen.**
+
+🔴 **Lo que este patrón NO promete:** no arregla el estrato `SERVER`. Un servidor MCP que devuelve el
+crédito en el texto de la herramienta **depende de que el modelo lo repita**, y eso no se puede garantizar
+desde el servidor. Ver `Patrón 69`.
+
+## Patrón 68 — No dejar que el `User-Agent` lo escriba el tutorial
+
+**Problema:** `"weather-app/1.0"` + `USER_AGENT` da **2.536 coincidencias de código** y **40 propietarios
+distintos en la primera página** —incluidos `google/skia-buildbot` y el agente de viaje
+`NJUxlj/Travel-Agent-based-on-Qwen2-RLHF`—. El NWS exige identificación y **bloquea sin `User-Agent`**,
+pero **el 403 comprueba PRESENCIA, no IDENTIDAD** (`R60-1`): la constante del *quickstart* pasa el control
+y no identifica a nadie.
+
+**Receta:**
+
+1. **Una sola constante por repositorio**, construida de `${nombre}/${version} (+${urlContacto})` y
+   **derivada del manifiesto**, no escrita a mano (así la versión no se queda atrás, como la propia
+   `wetterdienst` documenta: *«User-Agent carries the version number»*).
+2. **Prohibir en revisión tres cadenas:** `weather-app/1.0`, cualquier `Mozilla/*` y el `User-Agent` vacío.
+   ⚠️ El censo tiene un caso que las mezcla: `VirajMishra1/wander-agent` manda
+   `WanderAgent/0.1.0 (open-source travel mcp)` en `advisory.py`, `verify.py` y `http.py`, **y `Mozilla/5.0`
+   en `skiplagged.py`, `travel_news.py` y `mistake_fares.py`**. **El mismo árbol cumple en un endpoint y
+   suplanta en otro.**
+3. **Un `grep` en CI** sobre esas tres cadenas. Cuesta una línea y es el único control que ataca la causa
+   real, que es de ORIGEN y no de autor.
+4. 🔴 **Comprobar a QUÉ llamada va el `User-Agent` bueno.** En el censo, las dos cadenas con contacto
+   mejor redactadas (`wetterdienst`, `darkmoonight/Rain`) **están en la llamada al geocodificador
+   (Nominatim), no en la meteorológica**. **Nombrar el estatuto de cada llamada antes de declarar
+   cumplimiento.**
+
+## Patrón 69 — Atribución que sobrevive al modelo: devolverla como DATO estructurado, no como prosa
+
+**Problema:** el estrato `SERVER` del censo —salida hacia otro programa— acredita **1 de 11 (9 %)**, el
+peor de los tres. Un crédito metido en el texto libre de la respuesta de una herramienta **lo resume el
+modelo y desaparece**.
+
+**Receta, para un servidor MCP de clima dentro de un agente de viaje:**
+
+1. Devolver el crédito en **campo propio** del resultado estructurado
+   (`attribution`, `attribution_url`, `license`), no dentro de `text`. Modelo a mirar:
+   `cmer81/open-meteo-mcp` (https://github.com/cmer81/open-meteo-mcp, MIT 1.051 B / `88e4f242f23d`), que
+   ya manda `User-Agent: Open-Meteo-MCP-Server/${version}` **aunque Open-Meteo no se lo exija**.
+2. Declarar el campo en el **esquema de la herramienta**, para que el cliente pueda renderizarlo sin
+   depender del modelo. *(La pasada 59 ya midió esto sobre OSM: el servidor de 11★ llevaba la atribución
+   en el esquema y el de 238★ no. El ranking por popularidad y el ranking por gobierno vuelven a estar
+   invertidos.)*
+3. En el cliente, **renderizar el campo junto al dato**, no al final de la conversación.
+4. **Montaje concreto de referencia:** `skarlekar/mcp_travelassistant`
+   (https://github.com/skarlekar/mcp_travelassistant, MIT 1.071 B) como orquestador de la suite de viaje,
+   `cmer81/open-meteo-mcp` como proveedor de clima con crédito estructurado, y
+   `weather-mcp/weather-mcp` (https://github.com/weather-mcp/weather-mcp, MIT 1.088 B / `9f60261cea53`)
+   cuando hagan falta varios proveedores — **con el `Patrón 67` encima, porque `weather-mcp` acredita pero
+   no por proveedor.**
+
+🔴 **Y el aviso honesto:** esta receta hace que el crédito **esté disponible**. Que llegue al ojo depende
+del cliente. **Es una mejora medible y no una garantía**, y así hay que venderla.
+
+### 🔴 Las filas de esta pasada que NO se importan
+
+- 🔴 **`NJUxlj/Travel-Agent-based-on-Qwen2-RLHF`** — sin fichero de licencia **y** `USER_AGENT =
+  "weather-app/1.0"`. El defecto es de la plantilla, no del autor; la fila sigue sin importarse.
+- 🔴 **`Ayaoulhint/AI-Travel-Weather-Assistant`, `jrcopeti/trip-ai`** — **sin fichero de licencia**, ambos
+  consumiendo dato con deber de atribución.
+- 🔴 **`lazee/meteo`, `tmjo/ha-norwegianweather`, `incognico/p5-Weather-METNO`,
+  `ThingPulse/esp8266-weather-station`, `shreyaspathak11/weather_mcp`** — **sin fichero de licencia** (y
+  `lazee/meteo` es, además, uno de los dos únicos del brazo MET que sí acredita en la salida: **buen
+  gobierno del dato ajeno, cero gobierno del propio**).
+- 🔴 **`earthobservations/wetterdienst`** — insignia `NOASSERTION` **resuelta por bytes a MIT 1.304 B**.
+  Es el mejor patrón del censo; **la insignia no lo decía**. **Léase siempre el blob.**

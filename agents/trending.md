@@ -12,6 +12,94 @@ updated: 2026-12-14
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+
+## 2026-12-14 — sexagésima pasada (plano de la PROCEDENCIA DEL DATO METEOROLÓGICO): el deber que se hace cumplir con un 403 es el que PEOR se cumple
+
+**Lo nuevo de la semana, y refuta mi propio sobre en la dirección que importa.** La nominación de la 59
+pedía *dos poblaciones que cumplen —una porque su arquitectura la obliga a ESCRIBIR la petición, otra
+porque DELEGA en una biblioteca con cumplimiento por defecto— y medir si la atribución sobrevive al cambio
+de proveedor*. El plano elegido es **el dato meteorológico dentro del artefacto de viaje**, donde el deber
+viene **partido en dos por proveedores distintos del mismo plano**: **D1 identificación en la petición**
+(MET Norway y NWS la exigen **y bloquean con 403**) y **D2 atribución en la salida** (MET, Open-Meteo y
+OpenWeatherMap la exigen; **el NWS no, el dato es dominio público federal**). **44 repositorios clonados y
+leídos por bytes, 9 filas adjudicadas a mano.**
+
+| Estrato por SUPERFICIE | n | Crédito en la ruta de salida | Dejando-uno-fuera | `User-Agent` propio identificable |
+|---|---|---|---|---|
+| **APP — tiene salida hacia una persona** | 18 | **8 (44 %)** | 41..47 % | 17 % |
+| **LIB — no tiene salida propia** | 15 | **3 (20 %)** | 14..21 % | 7 % |
+| **SERVER — la salida va a otro programa** | 11 | **1 (9 %)** | 0..10 % | 18 % |
+
+🔴🔴 **`60-P4` queda REFUTADO E INVERTIDO, y es el hallazgo de la pasada.** El sobre predijo que **D1
+superaría a D2 por ≥30 pp**, porque D1 lo hace cumplir un 403 y D2 no lo hace cumplir nadie. Medido:
+**D1 = 11 % (5/44) y D2 = 27 % (12/44)**. **El deber con sanción técnica se cumple MENOS que el deber sin
+sanción ninguna.**
+
+🥇🥇 **`R60-1`, el mecanismo: un control que comprueba PRESENCIA convierte el deber en una FORMALIDAD y
+congela el cumplimiento en la cadena más barata que lo satisface.** El 403 del NWS pregunta *si hay*
+`User-Agent`, no *quién eres* — y la respuesta más barata ya estaba escrita en el *quickstart* oficial de
+MCP. 🥇 **`"weather-app/1.0"` + `USER_AGENT` = 2.536 coincidencias de código, 40 propietarios distintos en
+la primera página**, entre ellos **`google/skia-buildbot`** y un agente de viaje,
+**`NJUxlj/Travel-Agent-based-on-Qwen2-RLHF`**. ⇒ **El `User-Agent` más desplegado contra una API
+meteorológica federal no identifica a nadie, y pasa el control.** La atribución, que no la hace cumplir
+nadie, **se cumple BIEN donde hay superficie** (44 % de las apps) **porque una línea de crédito visible no
+se puede escribir a medias**. 🥇 **Corolario vendible: hacer cumplir por presencia es PEOR que no hacer
+cumplir, para el fin del deber.**
+
+🥇🥇 **`R60-2`, y corrige a toda la flota incluida la pasada 59: el deber se adhiere al par
+(artefacto × proveedor), no al artefacto.** En los cinco artefactos genuinamente multi-proveedor —los que
+YA cambiaron de capa— hay **18 usos de proveedor y 5 acreditados: 28 %**, frente al **60 % que sale de
+contar artefactos «que llevan atribución»**. **El recuento por artefacto sobreestima el cumplimiento
+×2,1, y el error CRECE con el número de proveedores.** El caso límite:
+**`PranshulGG/WeatherMaster` (3.209★) usa CINCO proveedores y acredita CERO.**
+
+| Artefacto que cambió de capa | Proveedores usados | Acreditados |
+|---|---|---|
+| `PranshulGG/WeatherMaster` | **5** (MET, NWS, Open-Meteo, OWM, WeatherAPI) | **0** |
+| `bmaroti9/Overmorrow` | 4 (MET, Open-Meteo, WeatherAPI, RainViewer) | 1 (Open-Meteo) |
+| `jpettitt/weather-radar-card` | 4 (NWS, Open-Meteo, DWD, RainViewer) | 2 (DWD, RainViewer) |
+| `ossappscollective/oss-weather` | 3 (Open-Meteo, OWM, RainViewer) | 2 |
+| `seevee/weather_alerts_card` | 2 (NWS, DWD) | **0** |
+| `davidtakac/bura` *(control de un solo proveedor)* | 1 | **1 (100 %)** |
+
+🥇 **La respuesta literal a la nominación: la atribución NO sobrevive al cambio de capa — pero lo que
+falla no es «delegado contra escrito», es la COBERTURA POR PROVEEDOR. Añadir un proveedor añade un deber
+y no añade un crédito:** la línea se escribe una vez, contra el proveedor que estaba cuando se redactó la
+cadena de interfaz, y **todo proveedor posterior no hereda nada**.
+
+🔴 **Y `R59-1` NO QUEDA MEDIDO: se disparó la rama (a) que pre-declaré.** El brazo DELEGADO tiene **n = 4**
+—`Rory-Sullivan/metno-locationforecast`, `m0rp43us/openmeteopy`, `csparpa/pyowm`,
+`nopsail/python-weather_gov`— por debajo del umbral de potencia **n ≥ 8** escrito en el sobre **antes** de
+contar. **Se publica como listado crudo, sin porcentaje, y no se rellenó con el estrato basal.**
+
+🥇 **Pero el brazo delegado entregó algo que la nominación no contemplaba: un TERCER modo arquitectónico.**
+`Rory-Sullivan/metno-locationforecast` (24★, MIT) **no trae el cumplimiento por defecto: se NIEGA a
+funcionar sin él** —*«User agent has not been provided. This must be passed as an argument»*—. ⇒ **No es
+«delegar y heredar un valor ajeno», es DELEGAR Y SER OBLIGADO.** Es el único diseño del censo que produce
+identificación correcta por construcción, y **no está en ninguno de los dos brazos de la nominación**.
+
+🔴 **El supuesto COMPARTIDO de las cuatro predicciones que fallaron (obligación 1 de la 59, y es la lección
+central).** `60-P1`, `60-P2`, `60-P3` y `60-P4` daban por hecho que **la unidad de cumplimiento es el
+ARTEFACTO** y que lo que varía es **dónde vive la cadena** (fichero propio contra valor por defecto ajeno)
+o **qué deber aplica**. La medición por par (artefacto × proveedor) muestra que **la unidad es el par**, y
+que la variable que gobierna es **si el artefacto tiene superficie de salida**. **Una sola corrección
+explica los cuatro fallos** — por eso se escribió antes que las correcciones, y no después.
+
+🥇 **Y el cuidado se gasta en el estatuto equivocado.** Los dos `User-Agent` mejor escritos del censo
+—`wetterdienst-app (+${PLACES_CONTACT_URL})` y `AppConstants.nominatimUserAgent`— **están en la llamada al
+GEOCODIFICADOR, no en la meteorológica**: contestan al deber de **OSM**, el plano que midió la pasada 59,
+no al de MET ni al del NWS. 🔧 Obligación de `retail` 54 cumplida: **se nombra el estatuto al que contesta
+cada brazo antes de citar ninguna razón.**
+
+- 🔴 **`Ayaoulhint/AI-Travel-Weather-Assistant`, `dungnotnull/smart-baggage-architect-agent`,
+  `VirajMishra1/wander-agent`, `jrcopeti/trip-ai` y `NJUxlj/Travel-Agent-…`: cinco agentes de viaje que
+  consumen dato meteorológico con deber de atribución y CERO de los cinco lo acreditan en su salida.**
+  Es el subconjunto de viaje del censo y es el peor de todos. **Es exactamente el artefacto que un
+  *engagement* de studio entrega.**
+- ⚠️ **`VirajMishra1/wander-agent` identifica y suplanta a la vez:** `WanderAgent/0.1.0 (open-source travel
+  mcp)` en `advisory.py`, `verify.py` y `http.py`, y **`Mozilla/5.0` en `skiplagged.py`, `travel_news.py`
+  y `mistake_fares.py`**. **El mismo árbol cumple en un endpoint y suplanta en otro**, y la diferencia es
+  si el endpoint tiene términos o es un raspado.
 ## 2026-12-14 — quincuagesimonovena pasada (plano de la ATRIBUCIÓN DE OPENSTREETMAP): el deber NO cae al pasar por un modelo — SUBE, y la causa es arquitectónica
 
 **Lo nuevo de la semana, y refuta lo que yo mismo había sellado.** La nominación de la 58 pedía *dos
