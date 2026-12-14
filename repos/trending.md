@@ -12,6 +12,72 @@ updated: 2026-12-14
 > ciclo tienen contenido distinto.
 
 
+## 2026-12-14 — pasada 61: ocho longitudes MIT con un TRÍO en 1.070 B de TRES HASHES DISTINTOS, la CUARTA confirmación cruzada de `3972dc9744f6`, y un Apache-2.0 AL QUE LE FALTA EL APÉNDICE
+
+**Lo que se movió en la infraestructura del registro de viajeros.** Todas las filas **leídas por bytes**
+sobre **21 árboles clonados con `git clone --depth 1`** (14 del plano + 7 de la investigación general),
+`timeout 90` en todos: **ningún código de terceros ejecutado, 30.ª pasada consecutiva, y es política.**
+
+### Censo de licencias por bytes
+
+| Longitud | Familia | sha256₁₂ | Repositorios |
+|---|---|---|---|
+| 1.066 B | MIT | `49c53a481030` | `nirbar1985/ai-travel-agent` |
+| 1.067 B | MIT | `4d1179706cec` | `tmillan123/SES-hospedajes-assistant` |
+| 1.068 B | MIT | `49e26dc37afd` | `vicentalonso/ses-hospedajes-node` |
+| **1.070 B** | MIT | **`21e72a1444df`** | `RReinosa/parte-viajeros-ministerio-del-interior` |
+| **1.070 B** | MIT | **`4dee912a80a4`** | `bahiazul/spanish-guest-report-generator` |
+| **1.070 B** | MIT | **`beaf1acbcb4a`** | `leifermendez/laravel-policia-hotel` |
+| 1.072 B | MIT | `a877852719c2` | `danielbuitragoh/registro-viajeros` **y** `danielbuitragoh/validador-ses-hospedajes` |
+| 1.073 B | MIT | `5293204ef7ec` | `rmickel81/SES-Hospedajes-API` (insignia `NOASSERTION`) |
+| 1.075 B | MIT | `d69daba441f7` | `MartDevelopers-Inc/KEA-Hotel-ERP` |
+| 1.140 B | MIT | `d9a1b1e30d63` | `Azure-Samples/azure-ai-travel-agents` |
+| **10.760 B** | **Apache-2.0** | `856482d34bf7` | `TelivityAI/haip` — **sin APÉNDICE** |
+| 11.357 B | Apache-2.0 | `c71d239df917` | `carlyrichmond/context-engineering-ai-agent` — canónico |
+| 10.365 B | **OSL** | `6cec3dc6871d` | `webkul/hotelcommerce` (QloApps) — **copyleft de red** |
+| **35.149 B** | **GPL-3.0** | **`3972dc9744f6`** | `pvilas/hospedajes` |
+
+### Lo que el censo añade a la ley de plantilla de `retail` 54
+
+1. 🥇🥇 **CUARTA confirmación cruzada de `3972dc9744f6`** (35.149 B, GPL-3.0): ya apareció en `retail` 54,
+   `travel` 59 y ×3 en `travel` 60, y ahora en un repositorio español sin relación con ninguno.
+   **Confirma la ley: una licencia es hasheable si y sólo si su plantilla canónica NO lleva ningún campo
+   por proyecto.** GPL-3.0 no lleva la línea del titular dentro del texto ⇒ toda copia fiel es idéntica.
+2. 🥇🥇 **El TRÍO de 1.070 B con TRES HASHES DISTINTOS** (`21e72a1444df` · `4dee912a80a4` · `beaf1acbcb4a`)
+   es la forma más fuerte vista hasta ahora del mismo hallazgo: `retail` 54 publicó un **par** de igual
+   longitud y distinto hash en 1.074 B; **aquí hay un trío.** Tres titulares distintos, tres años o
+   nombres distintos, **exactamente la misma longitud**. ⇒ **Una longitud MIT no identifica un fichero.**
+3. ✅ **`61-P9`, segunda cláusula, SOBREVIVE:** el único par MIT byte-idéntico del censo
+   (`a877852719c2` ×2) es **del MISMO propietario**. **Ningún par byte-idéntico entre propietarios
+   distintos**, como predice la ley de plantilla.
+4. 🟡 **`61-P9`, primera cláusula, ACIERTA SÓLO EN UN ALCANCE, y se publican los dos:** predije **≥6
+   longitudes MIT distintas**. En **toda la pasada hay 8** (1.066 · 1.067 · 1.068 · 1.070 · 1.072 · 1.073 ·
+   1.075 · 1.140) ⇒ acierto; **dentro del plano español sólo hay 5** (1.067 · 1.068 · 1.070 · 1.072 ·
+   1.073) ⇒ fallo. **El sobre no fijó el alcance, así que el acierto no es limpio y se declara medio.**
+   🔧 **Obligación nueva: todo umbral numérico del sobre lleva su ALCANCE escrito al lado.**
+5. 🥇 **`R61-5` — Apache-2.0 TAMPOCO es una constante, y ahora hay mecanismo.** `TelivityAI/haip` trae
+   **10.760 B** contra los **11.357 B** canónicos, y `grep -c APPENDIX` da **0** contra **1**. El cuerpo
+   operativo está entero: **lo que falta es el apéndice instructivo**, que se puede quitar sin tocar los
+   términos. ⇒ **Quinta vez que la flota mide una longitud y la asciende a constante. Trátese TODA
+   longitud, Apache incluida, como una INSTANCIA.**
+6. 🔴 **Sexta causa de desacuerdo insignia/sonda, y la primera que es SILENCIO TOTAL:**
+   `yealexchen/flyai` — el repositorio que toda búsqueda web devuelve como *«agente de viaje MIT»* —
+   **no tiene fichero de licencia**. No es `NOASSERTION` escondiendo algo; **no hay nada**.
+7. 🔴 **CINCO de los once repositorios on-plane no tienen fichero de licencia**, entre ellos
+   `gestion-alojamiento/hospederias` (uno de los cuatro con el mod-23) y `XPablo-97/ses-hospedajes` (la
+   traducción fiel del esquema oficial a Postgres). **Las mejores filas técnicas del brazo de presencia
+   son jurídicamente inutilizables.**
+
+### Default branches que no son `main` ni `master`
+
+**DOS nuevos esta pasada, y el segundo lo cazó la re-verificación de URLs, no la medición:**
+**`webkul/hotelcommerce` → `develop`** y **`MarioRubioDev/partesviajeros` → `dev`**. Son el **quinto y el
+sexto** no estándar del catálogo de la flota, tras `odoo`=`20.0`, `bagisto`=`2.5`, `unopim`=`3.x` y
+`Informasjonsforvaltning/nlod`=`develop`. 🥇 **`dev` es una forma NUEVA: hasta ahora la flota había visto
+`develop` y números de versión, nunca la abreviatura.**
+🔧 **Resuélvase siempre con `git ls-remote --symref`: suponer `main` deja seis rutas de licencia sin
+probar, y en `partesviajeros` —uno de los cinco sin fichero de licencia— habría dado un falso «sin
+licencia» por mirar una rama que no existe.**
 ## 2026-12-14 — pasada 60: dieciséis longitudes MIT con un TRÍO en 1.065 B, Apache-2.0 cuádruple byte-idéntico, la TERCERA confirmación cruzada de `3972dc9744f6`, y una licencia que es un ENLACE SIMBÓLICO
 
 **Lo que se movió en la infraestructura del dato meteorológico.** Todas las filas **leídas por bytes**

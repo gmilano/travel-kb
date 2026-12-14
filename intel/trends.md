@@ -9717,3 +9717,322 @@ aparecer.
   `NJUxlj/Travel-Agent-based-on-Qwen2-RLHF`. 🥇🥇 **Un censo de ruido que deja de ser ruido cuando se mira
   el deber al que contesta: la constante de un tutorial es hoy el `User-Agent` más desplegado contra una
   API meteorológica federal estadounidense, y pasa su control de identificación sin identificar a nadie.**
+
+## 453. `R61-1`: una puerta que valida no sube la MEDIA de la calidad — BORRA LA COLA INFERIOR — 2026-12-14, pasada 61
+
+**El plano.** El **registro documental y la comunicación de datos de viajeros en España**
+(**RD 933/2021**, aplicable desde el **2024-12-02**), ejecutado contra **SES.HOSPEDAJES** de la Secretaría
+de Estado de Seguridad. Elegido porque **fija el castigo POR CONSTRUCCIÓN**: las dos puertas que compara
+esta pasada viven en el mismo real decreto, el mismo servicio, el mismo envío y el mismo régimen
+sancionador, sobre el mismo obligado y la misma transacción. **Si la calidad difiere, no puede ser la
+sanción** — que es exactamente el confusor que la nominación de la 60 mandaba separar, y aquí no hay que
+controlarlo: está garantizado.
+
+**Lo primero que la pasada descubrió fue que mi asignación de puertas estaba INVERTIDA**, y eso mejoró el
+ensayo en vez de arruinarlo. Leído por bytes el esquema oficial v3.0.0 (`tiposGenerales.xsd`, **16.438 B**):
+
+| Campo | Tipo del regulador | Puerta real |
+|---|---|---|
+| `numeroDocumento` | `documentoIdentidadType` = `xsd:string`, **`maxLength=15`, SIN `pattern`** | **PRESENCIA** |
+| `tipoDocumento` | `string5Type` — **sin enumeración** | **PRESENCIA** |
+| `telefono` | `telefonoType` = `xsd:string`, `maxLength=20` | **PRESENCIA** |
+| `correo` | `correoType`, **`pattern="[^@]+@[^\.]+\..+"`**, `minLength=1`, `maxLength=50` | **VALIDA** |
+| `nacionalidad` / `pais` | `ISO3166_3Type`, **`pattern="[a-zA-Z]{3}"`** — forma de código **sin registro detrás**: `ZZZ` pasa | forma |
+| `codigoMunicipio` | **`pattern="[0-9]{5}"`** | forma |
+| `rol` · `tipo de comunicación` · `operación` | **enumeraciones CERRADAS** (`VI/CP/CS/TI` · `RH/AV/PV/RV` · `A/C/B`) | **VALIDA** |
+
+🥇🥇 **El regulador puso sus únicas puertas de validez en los campos que hacen el MENSAJE ENRUTABLE y dejó
+en texto libre los que identifican a la PERSONA.** El número del documento de identidad —la razón de ser de
+un registro policial— se acepta con cualquier cadena de hasta quince caracteres. **Así que el ensayo quedó
+con el diseño de puerta EN CONTRA del interés jurídico**, que es la mejor configuración posible para
+separar diseño de castigo: aquí **puerta y stake apuntan en direcciones opuestas.**
+
+**La medición, sobre los valores REALMENTE ENTREGADOS** en los once árboles on-plane (253 números de
+documento y 300 correos, extraídos de código, fixtures y semillas, con la tabla mod-23 y el `pattern` del
+propio regulador como jueces):
+
+| Campo | Puerta | Conformes | Media | Mínimo por repo | Repos < 50 % |
+|---|---|---|---|---|---|
+| `correo` | **VALIDA** | 270/300 | **90 %** | **33 %** | **1 de 11** |
+| `numeroDocumento` | **PRESENCIA** | 210/253 | **83 %** | **0 %** | **3 de 7 que entregan** |
+
+🔴 **`61-P2` predijo ≥30 pp y mide +7 pp. REFUTADO.** También por el otro instrumento: la proporción de
+repos que implementan un control de nivel 2 es **4/11 = 36 % en documento y 4/11 = 36 % en correo —
+empate exacto, 0 pp.**
+
+🥇🥇🥇 **`R61-1` — EL MECANISMO: el diseño de la puerta gobierna la VARIANZA, no el promedio.** Un formato
+**no lo puede satisfacer un valor descuidado**, así que el descuidado nunca entra; pero no dice nada del
+valor cuidado y equivocado. Una puerta de presencia **no detiene nada**, así que la calidad del registro
+**es la del integrador más descuidado que se conecte**. La media se mueve 7 pp; **el suelo se mueve de 0 %
+a 33 %**.
+
+🥇🥇 **Y esto RECONCILIA la pasada 60 en lugar de matarla.** La 60 midió PRESENCIA y halló que hacer cumplir
+por presencia congela el cumplimiento en la cadena más barata. La 61 mide CALIDAD y halla que la puerta
+fija el SUELO. **Es la misma frase: una puerta determina el suelo y nada más.** La 60 lo vio como techo
+porque allí la cadena más barata ya satisfacía la formalidad; aquí el suelo del formato está genuinamente
+por encima de cero. ⇒ **`R60-1` queda como CASO PARTICULAR de `R61-1`, no como rival.**
+
+🔴 **Lo que NO explica nada es el regulador.** Su puerta sobre `numeroDocumento` es **idéntica en los once
+repositorios** y la calidad en ese campo va de **0 % a 95 %**. **Una constante no puede explicar una
+variable.** Lo que varía es si el integrador puso un validador **que la norma no le pide**.
+
+🥇 **Y el porqué de ese validador NO es jurídico, es de ingeniería.** El mejor del censo
+(`danielbuitragoh/registro-viajeros`) es **el único que factoriza los validadores a un paquete propio**
+(`packages/documentos-es/`: `dni.ts`, `nie.ts`, `cif.ts`, `detectar.ts`, `normalizar.ts`), con un detalle
+que lo delata: acepta el NIF especial `K/L/M` **sólo por formato** y marca `aviso: 'control_no_verificado'`,
+*«su control no sigue una regla pública y estable»*. **Eso es ambición de BIBLIOTECA, no de cumplimiento.**
+⇒ **Quien construye una biblioteca valida; quien construye un transporte traslada:**
+`vicentalonso/ses-hospedajes-node` es un cliente SOAP impecable y entrega **cuatro números de documento,
+los cuatro imposibles**.
+
+🥇🥇 **Corroboración desde DENTRO de la población, y no la busqué:** `danielbuitragoh` escribió en la
+primera línea de `src/validators/contacto.ts` el comentario **`PENDIENTE-OFICIAL (P9): el documento solo da
+longitudes (teléfono 20, correo 50) y exige "formato válido" de correo.`** **Un integrador documentó la
+misma asimetría de puertas que yo medí del XSD, sin leer este KB.** Y `XPablo-97/ses-hospedajes` la
+reprodujo sin comentarla: su `schema.sql` traduce `personaHospedajeType` 1:1 con **todos los campos de
+persona como `TEXT` desnudo** y, en la misma tabla vecina, **un `CHECK (status IN ('pending','confirmed','failed'))`** —
+**vocabulario cerrado en el campo de control del mensaje, ninguno en el campo que identifica a la persona.**
+
+- 🥇🥇 **La línea que se vende sola:** *el registro de viajeros de España acepta `12345678A`, un número de
+  documento que no puede existir, porque su propio esquema sólo pide que el campo tenga como mucho quince
+  caracteres. El **17 %** de los números de documento que viajan en los clientes open source de ese
+  registro son **aritméticamente imposibles**, y el registro no tiene forma de saberlo.*
+
+## 454. `R61-2`: el nivel open source se adhiere a la INTERFAZ DE MÁQUINA, no al deber — y el control está dentro del mismo país — 2026-12-14, pasada 61
+
+| Mercado | Cómo se cumple | Token | Repos |
+|---|---|---|---|
+| **España** | **webservice SOAP + WSDL y XSD publicados** | `ses hospedajes` | **32 (11 on-plane)** |
+| **Italia** (Alloggiati Web) | portal con fichero de carga | `alloggiati` | **28** |
+| **Alemania** (Meldeschein, BMG §29-30) | webservice de proveedor | `meldeschein` | **4** |
+| **Cataluña** | **portal propio (Mossos)** | `mossos hospedatges viatgers` | **0** |
+| **País Vasco** | **portal propio (Ertzaintza)** | `ertzaintza registro viajeros` | **0** |
+| **Brazo de ALQUILER DE VEHÍCULOS, mismo RD** | mismo servicio | `alquiler de vehiculos ministerio` · `altaAlquilerVehiculo` | **0 y 0** |
+
+🥇🥇🥇 **Cataluña y País Vasco son el control perfecto: mismo deber, mismo tipo de población, mismo mercado,
+misma lengua administrativa, régimen sancionador equivalente — y CERO repositorios.** Lo único que cambia
+es que **no hay interfaz de máquina publicada**. ⇒ **11 contra 0 dentro del mismo país.**
+
+🥇 **Y corrige en parte a `retail` 54, que midió lo CONTRARIO sobre registros de LECTURA** (un `.ods` de
+82,9 KB no impone coste de lectura, así que nadie escribe un lector). **La diferencia es la DIRECCIÓN del
+deber:** leer un registro barato no necesita código; **escribir en un registro mediante un sobre SOAP no lo
+puede hacer un humano a mano y a escala**, así que el código aparece. ⇒ **El eje no es la legibilidad por
+máquina: es si un humano puede descargar el deber a mano, a escala.** Las dos pasadas dejan de ser rivales.
+
+🟢🟢 **`61-P8` ACIERTO GRANDE:** el brazo de alquiler de vehículos **del mismo real decreto, del mismo
+ministerio y del mismo servicio** rinde **0 repositorios en los dos tokens**. El único código que lo toca
+es `pvilas/hospedajes`, y **sólo porque vendorizó el paquete de esquemas entero** — `altaAlquilerVehiculo.xsd`
+está ahí **por arrastre, no porque nadie lo implementara.** ⇒ **Mismo regulador, misma norma, mismo plazo,
+misma sanción, otra población: 11 contra 0. Lo que falta no es la norma, es el mercado de integradores.**
+
+## 455. `R61-3`: la descripción dice validador y el código valida FECHAS — 2026-12-14, pasada 61
+
+`tmillan123/SES-hospedajes-assistant` (MIT, 1.067 B, `4d1179706cec`) se describe como *«a privacy-conscious
+Python tool for **validating guest registration data** and generating XML communications»*. **Leído el
+árbol:** su único mensaje de validación es `Row {n}: invalid date in '{campo}'`, y `soporteDocumento` se lee
+del Excel con `record.get(...)` y **se traslada tal cual**. **Valida fechas. No valida ningún documento de
+identidad.** ⇒ **Tercera pasada consecutiva que la obligación 6 —no clasificar por descripción— caza algo
+concreto.** 🔧 **Y el corolario operativo: en un plano de cumplimiento, «validador» en la descripción es una
+HIPÓTESIS, nunca un dato.**
+
+## 456. El defecto de sonda de esta pasada, con su efecto medido, y la causa raíz es UNA — 2026-12-14, pasada 61
+
+🔴 **Mi primer clasificador puntuó nivel 2 en documento a 9 de 14 árboles. El corregido puntúa 4 de 14.
+Cinco de nueve eran RUIDO BINARIO. Swing de 36 pp, en la dirección que habría INVERTIDO la conclusión.**
+
+| Defecto | Qué casaba | A quién falseó |
+|---|---|---|
+| **D1 — leía ficheros BINARIOS** (causa raíz) | — | todos los de abajo |
+| **D2 — `%\s*23`** | `%23`, la **codificación URL de `#`**, dentro de un `.gif`, un `.png` y un `.doc` | `bahiazul`, `leifermendez`, `tmillan123` |
+| **D3 — `@.*\\.`** | bytes crudos de `.pdf`, `.png`, `.gif`, `.xlsx` | 5 árboles en `correo` |
+| **D4 — `%\s*23` otra vez** | **un porcentaje de CSS** (`% 23` en `globals.css`) | `MarioRubioDev` |
+
+🥇 **La causa raíz es una sola —la sonda leía binarios— y por eso la corrección es una sola:** filtro de
+texto (byte nulo + decodificación UTF-8) **antes** de cualquier patrón, y **los dos patrones basura
+eliminados**, no apuntalados. El clasificador v2 lleva **9 controles afirmados ANTES de barrer el corpus**
+(4 positivos, 5 negativos), entre ellos uno que comprueba que **el XSD del regulador NO puntúe al
+integrador** y dos que reproducen D2 y D4 como controles negativos permanentes.
+
+⚠️ **Y el segundo defecto, de ALCANCE, cazado por la obligación 10:** `schedina alloggiati` devolvió **0** y
+`alloggiati` devuelve **28**. **Una frase demasiado específica borró el segundo mercado del plano** y
+estuve a punto de publicar «Italia 0». 🔧 **Publíquese siempre el token DESNUDO y la cabeza.**
+
+🥇 **Lo que esto confirma de la lección de `retail` 54, y es la razón de que el defecto se detuviera aquí:**
+**una prescripción escrita en prosa no es un instrumento.** La compuerta de esta pasada es **código con
+`assert`**, y los controles se afirman antes del corpus; por eso D1–D4 aparecieron **durante** la medición
+y no **después** de publicarla.
+
+## 457. Lo que las predicciones fallidas tenían en común (obligación 2, cumplida ANTES de corregir) — 2026-12-14, pasada 61
+
+`61-P2`, `61-P3`, `61-P4` y `61-P7` fallaron o salieron débiles. **Antes de escribir una sola corrección,
+el supuesto compartido:** las cuatro daban por hecho que **el regulador asigna sus puertas según el VALOR
+JURÍDICO del campo** — que el campo que identifica a la persona estaría más protegido que el campo de
+contacto.
+
+**La medición que lo rompe** es la tabla de §453: el regulador protege **lo que necesita para enrutar el
+mensaje** (rol, tipo de comunicación, operación, código de municipio, sintaxis de correo) y deja libre
+**lo que necesita para identificar a la persona**. 🥇 **`R61-4`: las puertas de un esquema no se reparten
+por importancia jurídica, se reparten por NECESIDAD DE PROCESAMIENTO. Un campo se valida cuando el sistema
+receptor tiene que HACER algo con él; se deja libre cuando sólo tiene que GUARDARLO.** Y eso explica las
+cuatro de golpe: predije el reparto por el eje equivocado.
+
+⚠️ **`61-P7` es un fallo de DISEÑO, no de predicción, y se declara como tal.** Predije «APAC y LATAM = 0
+para este deber» sobre un deber que es **nacional español**: era **cierto por construcción y por tanto no
+informativo**. Lo que salvó la celda fue medir **los análogos** (Form C de India = 1, `ryokan` = 1 fuera de
+plano, LATAM = 0 con el control de los 467 `hospedajes`). 🔧 **Una predicción que no puede fallar no es una
+predicción; si el sobre contiene una, dígase y mídase otra cosa.**
+
+## 458. `R61-5` y `R61-6`: dos cosas que la flota tenía por ciertas y no lo son — 2026-12-14, pasada 61
+
+- 🥇 **`R61-5` — Apache-2.0 TAMPOCO es una constante de longitud, y ahora hay mecanismo.**
+  `TelivityAI/haip` trae **10.760 B** (`856482d34bf7`) contra los **11.357 B** canónicos
+  (`c71d239df917`, `carlyrichmond/context-engineering-ai-agent`), y `grep -c APPENDIX` da **0** contra
+  **1**. El cuerpo operativo está entero: **falta el apéndice instructivo**, que se puede quitar sin tocar
+  los términos. ⇒ **Quinta vez que la flota asciende una longitud medida a constante.** **Trátese toda
+  longitud —MIT, GPL, Apache— como INSTANCIA.**
+- 🥇 **`R61-6` — un HTTP 422 NO es un certificado de defunción.** `retail` 54 publicó que sus controles
+  inventados «mueren también en la capa de API con HTTP 422, un segundo certificado independiente».
+  **Aquí 422 lo devuelve `yealexchen/flyai`, un repositorio VIVO**: `git ls-remote --symref` resuelve su
+  `HEAD` a `main` y **lo cloné**. El 422 viene del **qualificador `user:`**, no del repositorio.
+  ⇒ **Para existencia, `git ls-remote`; `search/*` contesta a otra pregunta.**
+- 🔴 **Y la trampa de licencia de la semana, que es la misma lección por sexta vía:** `yealexchen/flyai`
+  es **el primer resultado de toda búsqueda de «agente de viaje open source MIT 2026»** y la búsqueda lo
+  da como MIT. **Clonado y leído: NO TIENE FICHERO DE LICENCIA.** No es `NOASSERTION` escondiendo algo:
+  **no hay nada.**
+
+## 459. Resultado del sobre sellado de la pasada 61: 4 aciertos · 2 refutaciones · 3 medios — 2026-12-14, pasada 61
+
+**`compose/predictions_pasada61.md`, 7.552 B / `sha256₁₂ 8e3042cf2361`, sellado 2026-12-14T09:37Z** antes
+de la primera `WebSearch` **y** antes de la primera llamada a `search/repositories`, copia fuera del
+repositorio, **re-verificada BYTE-IDÉNTICA con `cmp` después de escribir**.
+
+| # | Predicción | Veredicto |
+|---|---|---|
+| `61-P1` | n ≥ 8 repositorios que construyen el envío | 🟢 **ACIERTO: n = 11 on-plane de 14 clonados** |
+| `61-P2` | Nivel 2 en la puerta que valida, **≥30 pp** por encima | 🔴 **REFUTADO: 0 pp por control, +7 pp por valor entregado** |
+| `61-P3` | La puerta de presencia alcanza nivel 2 en **≤10 %** | 🟡 **MEDIO: `telefono` 9 % ✅, `numeroDocumento` 36 % ❌** |
+| `61-P4` | **≥3** disociaciones dentro del mismo árbol | 🔴 **REFUTADO: 1, y existe la INVERSA** |
+| `61-P5` | El nombre del deber devuelve casi nada; `hospedajes` contaminado | 🟡 **MEDIO: `parte de viajeros` 11 ✅, `ses hospedajes` 32 ❌, contaminación ✅** |
+| `61-P6` | ≥1 repo con la tabla `TRWAGMYFPDXBNJZSQVHLCKE` literal | 🟢🟢 **ACIERTO GRANDE: 4** |
+| `61-P7` | APAC y LATAM = 0 para este deber | 🟡 **MEDIO y mal diseñada: cierta por construcción (ver §457)** |
+| `61-P8` | El brazo de vehículos rinde menos que el de hospedaje | 🟢🟢 **ACIERTO GRANDE: 0 contra 11** |
+| `61-P9` | ≥6 longitudes MIT; ningún par byte-idéntico entre propietarios | 🟢 **ACIERTO: 8 en la pasada (5 en el plano); el único par es del MISMO dueño** |
+
+🥇 **El resultado más valioso vuelve a ser una REFUTACIÓN, quinta pasada consecutiva:** `61-P2` cae y al
+caer entrega `R61-1`, que **reconcilia la pasada 60 en vez de contradecirla**.
+
+### 13. Obligaciones de método que hereda la pasada 62
+
+1. 🔧🔧🔧 **TODA SONDA QUE BARRE UN ÁRBOL FILTRA BINARIOS ANTES DE APLICAR UN PATRÓN.** Nueva, y es la
+   central: leer binarios falseó **5 de 9** filas y habría invertido la conclusión (§456). **Permanente.**
+2. 🔧🔧🔧 **LA UNIDAD DE UN CENSO DE CUMPLIMIENTO ES EL PAR (ARTEFACTO × OBLIGACIÓN)** (heredada de la 60,
+   **cumplida**: se publican documento y correo por separado sobre los mismos once árboles). **Permanente.**
+3. 🔧🔧🔧 **CUANDO VARIAS PREDICCIONES FALLEN A LA VEZ, BUSCAR EL SUPUESTO COMPARTIDO ANTES DE CORREGIR**
+   (heredada, **tercera consecutiva, y volvió a pagar**: cuatro fallos, un supuesto — `R61-4`).
+4. 🔧🔧🔧 **TODO RECUENTO DE AUSENCIA CON SU LISTADO CRUDO AL LADO** (heredada, **quinta consecutiva**: los
+   ceros de Cataluña, País Vasco, vehículos, North America y LATAM van con su listado y su control).
+5. 🔧🔧🔧 **TODO DEFECTO DE SONDA SE PUBLICA CON SU EFECTO MEDIDO SOBRE EL RECUENTO** (heredada, cumplida
+   dos veces: 9/14 → 4/14, y `alloggiati` 0 → 28).
+6. 🔧🔧 **TODO UMBRAL NUMÉRICO DEL SOBRE LLEVA SU ALCANCE ESCRITO AL LADO.** Nueva: `61-P9` acierta sobre la
+   pasada (8) y falla sobre el plano (5), **y el sobre no dijo cuál**.
+7. 🔧🔧 **UNA PREDICCIÓN QUE NO PUEDE FALLAR NO ES UNA PREDICCIÓN.** Nueva (`61-P7`, §457): si el sobre
+   contiene una verdad por construcción, **dígase y mídase otra cosa**.
+8. 🔧🔧 **NO CLASIFICAR POR DESCRIPCIÓN NI SÓLO POR ÁRBOL** (heredada, **cuarta consecutiva que caza algo**:
+   `R61-3`). **3 de 14 filas adjudicadas a mano, y se declara.**
+9. 🔧🔧 **PUBLICAR EL PAR (LONGITUD, HASH) Y COMPARARLO CONTRA PASADAS ANTERIORES** (heredada, **y volvió a
+   cruzar industria**: `3972dc9744f6` por **cuarta** vez, ahora también en un repo español).
+10. 🔧🔧 **UMBRAL POR POTENCIA ESCRITO EN EL SOBRE ANTES DE CONTAR** (heredada, **tercera consecutiva**:
+    n ≥ 8 escrito antes, medido 11, no se disparó la rama).
+11. 🔧🔧 **NOMBRAR EL ESTATUTO AL QUE CONTESTA CADA BRAZO ANTES DE CITAR UNA RAZÓN** (heredada, cumplida:
+    el cero de North America es de **conservación estatal**, no de transmisión, y **no es APIS/PNR**).
+12. 🔧 **FRONTERAS DE PALABRA Y TOKEN DESNUDO + CABEZA EN TODA CONSULTA** (heredada, **y cazó el fallo de
+    Italia**).
+13. 🔧 **LEER EL BLOB SIEMPRE**, comprobar enlace simbólico, **y no tomar un 422 por una defunción**
+    (`R61-6`).
+14. 🔧 **RE-DERIVAR EL PUNTERO REGIONAL CON `assert`** (**4/4, undécima consecutiva**) y **verificar el
+    nivel `####`** (4/4). **El ancla, SIEMPRE anclada: la subcadena casa 29 veces.**
+15. 🔧 **`timeout` EN TODO CLON Y TODA LLAMADA DE RED** (heredada y cumplida: **21/21 clones terminaron**).
+
+🎯 **NOMINACIÓN PARA LA PASADA 62 — SEPARAR EL SUELO DE LA PUERTA DEL TECHO DEL INTEGRADOR, que es lo que
+`R61-1` deja sin medir. 🥇 Nombro la LEY, no el ejemplo:** *un solo plano, un solo deber, y **DOS
+POBLACIONES DE INTEGRADORES sobre la MISMA puerta** — una que construye BIBLIOTECA (una dependencia
+reutilizable, publicada para que otros la usen) y otra que construye TRANSPORTE (un cliente de un solo
+uso)—, midiendo la calidad del valor entregado en cada una.*
+**`R61-1` predice que, con la puerta del regulador CONSTANTE, la calidad la pone la AMBICIÓN DEL
+ARTEFACTO: biblioteca ≫ transporte. Si las dos poblaciones entregan la misma calidad, `R61-1` es falso en
+su mitad positiva y lo que gobierna es el suelo de la puerta y nada más — es decir, no hay techo que
+vender.**
+⚠️ **Ramas indecidibles PRE-DECLARADAS:** (a) **el umbral se fija por POTENCIA sobre el tamaño real del
+plano y se escribe en el sobre antes de contar** (obligación 10, validada tres pasadas seguidas);
+(b) **«biblioteca» y «transporte» se definen por EVIDENCIA ESTRUCTURAL —¿hay un paquete publicable, un
+`package.json`/`pyproject` con nombre propio, versión y API exportada?— y NO por la descripción**
+(obligación 8); (c) **el umbral de «calidad» y sus ejemplos positivos y negativos se escriben ANTES de
+mirar** (obligación 6: **con su ALCANCE al lado**); (d) 🔴 **si las dos poblaciones no comparten la MISMA
+puerta del MISMO regulador, se declara irrealizable y NO se sustituye por dos puertas distintas** — que es
+el error simétrico al que `G60-5` señaló y esta pasada evitó por accidente.
+
+⚠️⚠️ **Y la meta-lección, honrada por VIGESIMOPRIMERA pasada consecutiva: NOMINAR LA LEY, NO EL EJEMPLO.**
+La 60 nombró una forma —*dos diseños de puerta sobre una población, midiendo calidad*— y dejó libres el
+plano y el deber, y eso permitió medir un plano virgen (`SES.HOSPEDAJES` · `933/2021` · `parte de viajeros` ·
+`alloggiati` · `meldeschein` · `TRWAGMYFPDXBNJZSQVHLCKE` = **0 apariciones en 60 pasadas**) en vez de
+relitigar uno medido. 🥇 **Y la libertad pagó por quinta vez seguida: al no estar atado al ejemplo pude
+elegir el único plano del sector donde el CASTIGO ESTÁ FIJADO POR CONSTRUCCIÓN —dos puertas en el mismo
+real decreto, el mismo servicio y el mismo régimen sancionador—, que es exactamente el control que la
+nominación pedía y que ningún par de reguladores distintos podría haber dado.** Sin esa libertad, `R61-1`
+no tenía cómo aparecer. 🥇 **Y una segunda vez: al no estar atado al ejemplo pude NO reabrir el plano del
+documento de viaje (MRZ 21, 9303 17, passport 97 apariciones), que está medido desde la pasada 20.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** el **registro documental de viajeros y el reparto de puertas del
+  esquema SES.HOSPEDAJES (esta pasada, 61)**, la procedencia del dato meteorológico y el reparto
+  identificación/atribución (60), la atribución de OpenStreetMap y su propagación (59), el contenido de
+  guía bajo compartir-igual (58), el permiso del dato aeronáutico y los tres locus (57), la licencia del
+  dato ferroviario británico (56), el padrón de aeronaves civiles (55), la alegación ambiental (54), los
+  derechos del pasajero ferroviario (53), la franja aeroportuaria (52), el intervalo de superficie (51),
+  el intercambio de distribución (50), la habilitación del visitante (49), la clasificación hotelera (48),
+  los derechos del pasajero aéreo (47), el certificado de vacunación (46), el tiempo de conducción (45),
+  la garantía de pago (44), la piscina (43), el objeto perdido (42), el cupo de visitante (41), turismo
+  médico (40), traslado del paciente vivo (39), cupo de peregrinación (38), teleférico (37), sustracción
+  de menores (36), traslado de restos (35), propina (34), seguridad edilicia (33), menor no acompañado
+  (32), devolución de impuesto (31), precio total (30), especie protegida (29), animal vivo (28), pasivo
+  de fidelización (27), ruido aeroportuario (26), compensación por disrupción (25), tiempo compartido
+  (24), dato anticipado de carga (23), franja (22), tributo de pernoctación (21), ancla de confianza y
+  documento de viaje / MRZ (20 y 57), crucero (18), custodia de fondos (15), y la unidad regulada /
+  número STR (13).
+- **SATURADOS, no extraer más del nombre:** los heredados (`darwin`, `rail`, `train`, `gtfs`, `OGL`,
+  `AIP`, `CIF`, `TRUST`, `openaip`, `notam`, `aixm`, `aeronautical information`, `travel agent AI MCP`,
+  `travel guide offline`, `osm`, `odbl`, `weather-app/1.0`, `api.weather.gov`, `open-meteo`,
+  `openweathermap`, `locationforecast`, `nlod`, `dwd`), **y nuevos: `ses hospedajes`** (32, agotado: 14 de
+  los 14 árboles relevantes leídos), **`parte de viajeros`** (11), **`hospedajes`** (467, puro sustantivo
+  común), **`hospederia`** (11), **`registro de viajeros`** (15), **`alloggiati`** (28, medido pero **NO
+  agotado**: sólo leída la cabeza), **`meldeschein`** (4).
+
+### 🔎 Censo de ruido #163–#167 — el nombre del deber es un sustantivo común, y un repositorio que es sólo un anuncio
+
+- **#163 — `hospedajes` = 467 repositorios y CERO de la cabeza contesta al deber.** El token es la palabra
+  castellana corriente para «alojamientos», así que devuelve **turismo latinoamericano y trabajos de
+  curso**. Listado crudo de los diez primeros: `pvilas/hospedajes` **6★ GPL-3.0** (el único en plano),
+  `LuisMelladoDiaz/Pawtel-…` 6★ (hoteles **para mascotas**), `SIE7ECITO/New-Dawn` 5★,
+  `Aleixs-Trejo/inventario-aprendedor` 5★, `JAFleitas/room-rental-app` 5★,
+  `derian-cordoba/travel_tours_pplam` **4★ MIT** (Nicaragua), `Proyectos-Cibertec/LPII_Proyecto-Hotel` 3★
+  (Perú, 2017), `Equipoyavoy/Yovoy2021` 2★, `jhoalex2525/PROYECTO-WEB-I` 2★,
+  `darioastete/sipan-hospedaje-astro-vue` 0★. 🥇🥇 **Un comprador que busque el deber por su nombre
+  aterriza en un aula peruana y concluye que el plano no existe — y a la vez ese mismo ruido es el CONTROL
+  que demuestra que LATAM tiene capacidad y lo que le falta es una interfaz (§bloque LATAM).**
+- **#164 — `hospedajes mir` = 2, y el acrónimo del Ministerio es un PREFIJO DE NOMBRE.** Las dos filas son
+  `melubritos2414-lab/mirna-britos-trabajo-html` (0★, *«Hospedaje las Hermanas»*) y
+  `miraitechai/mirailogistics` (0★). ⇒ **`mir` casó `mirna` y `mirai`.** Réplica exacta de `R59-2`
+  (contaminación por contención) en otra región y otro idioma.
+- **#165 — `schedina alloggiati` = 0 contra `alloggiati` = 28: el token desnudo multiplica por ∞ y el
+  específico BORRA UN MERCADO ENTERO.** Es el segundo defecto de sonda de la pasada y el más barato de
+  cometer. 🥇 **Un cero obtenido con una frase no es un cero: es una frase.**
+- **#166 — `ryokan guest register` = 1, y el único resultado contesta a otra cosa.**
+  `genkidesu7/agentic-star-hotel-ryokan-guest-complaint-classification-response-agent` (**0★ MIT**)
+  clasifica **quejas de huéspedes** llegadas de OTAs. 🥇 **El nombre japonés del registro de huéspedes
+  devuelve un clasificador de quejas: tercer plano consecutivo cuyo nombre pertenece a otra función.**
+- **#167 — un repositorio que es SÓLO UN ANUNCIO, y no es ruido: es el hallazgo de oferta.**
+  `RReinosa/parte-viajeros-ministerio-del-interior` anuncia *«script para la subida masiva de
+  comunicaciones de partes de viajeros para el ministerio del interior»* y **el repositorio entero son
+  142 B de `README.md` y 1.070 B de `LICENSE` (MIT, `21e72a1444df`). Cero líneas de código.** 🥇🥇 **Se
+  publica como oferta, se indexa como oferta, aparece en la búsqueda del deber como oferta — y no hay nada
+  dentro.** ⇒ **Compleméntese `retail` 54: además de colateral de marketing y granjas, hay una tercera
+  forma de falsa oferta —el ANUNCIO VACÍO— y la detecta un `find -type f`, no una lectura de descripción.**

@@ -5089,3 +5089,64 @@ artefactos multi-proveedor del censo (`R60-2`), y aquí está la forma de no fal
 
 🔴 **Y la fila que NO está: miniCal.** Un resumen de búsqueda lo daba en `github.com/minical/minical`;
 **`git ls-remote` dice MUERTO**. No se publica fila con URL inventada. **Un 404 no es un hallazgo.**
+
+## Cimientos del registro de viajeros y de la capa de agente de viaje — 2026-12-14, pasada 61
+
+**Todas las licencias de abajo están leídas del fichero por bytes** (`git clone --depth 1` + `stat` +
+`sha256sum`), no de la insignia de GitHub. Las estrellas vienen de `search/repositories`; donde no pude
+verificarlas esta pasada **lo digo en vez de inventarlas**.
+
+### a) El esquema oficial, que es el cimiento real del plano español
+
+🥇 **El hallazgo de infraestructura de la pasada:** el Ministerio del Interior **no resuelve DNS desde este
+entorno** (`G61-1`, décima pasada consecutiva sin regulador primario), pero
+[pvilas/hospedajes](https://github.com/pvilas/hospedajes) **vendoriza el paquete de esquemas oficial
+v3.0.0 completo** en `project/app/soporte/esquemas/3.0.0/`, y eso se lee por bytes sin ejecutar nada:
+
+| Fichero del regulador | Bytes | Qué define |
+|---|---|---|
+| `tiposGenerales.xsd` | 16.438 | **Todos los tipos y, por tanto, TODAS las puertas de validación** |
+| `comunicacion.wsdl` | 12.242 | El contrato SOAP del servicio |
+| `altaReservaHospedaje.xsd` | 1.661 | Alta de reserva de hospedaje |
+| `altaAlquilerVehiculo.xsd` | 1.279 | **El brazo de alquiler de vehículos del mismo RD** |
+| `altaParteHospedaje.xsd` | 1.252 | Alta del parte de viajeros |
+| `altaReservaVehiculo.xsd` | 1.146 | Reserva de vehículo |
+| `anularComunicacion.xsd` | 753 | Baja |
+| `consultarComunicacion.xsd` | 704 | Consulta |
+
+⇒ **Para un estudio que arranque un encargo español, este directorio es el cimiento: es la norma ejecutable.**
+Pero **`pvilas` es GPL-3.0 (35.149 B, `3972dc9744f6`)**: los esquemas son del Estado, el código que los
+rodea no. **Cópiense los XSD, no el repositorio.**
+
+### b) Los cimientos permisivos del plano, por si hay que construir encima
+
+1. [danielbuitragoh/registro-viajeros](https://github.com/danielbuitragoh/registro-viajeros) — MIT
+   (1.072 B, `a877852719c2`). **El único que separa los validadores en un paquete propio**
+   (`packages/documentos-es/`: `dni.ts`, `nie.ts`, `cif.ts`, `detectar.ts`, `normalizar.ts`). Es el
+   candidato natural a dependencia.
+2. [danielbuitragoh/validador-ses-hospedajes](https://github.com/danielbuitragoh/validador-ses-hospedajes) —
+   MIT (1.072 B, mismo hash: **mismo propietario, ver `61-P9`**). Valida el fichero de alta masiva antes de subirlo.
+3. [vicentalonso/ses-hospedajes-node](https://github.com/vicentalonso/ses-hospedajes-node) — MIT
+   (1.068 B, `49e26dc37afd`). **El transporte**: cliente del webservice SOAP. No valida nada — y por eso
+   combina bien con el 1.
+4. [rmickel81/SES-Hospedajes-API](https://github.com/rmickel81/SES-Hospedajes-API) — MIT (1.073 B,
+   `5293204ef7ec`) **leído por bytes aunque la insignia diga `NOASSERTION`**. Documentación de una API de
+   intermediación; útil como referencia de esquema, **no como dependencia**.
+5. [bahiazul/spanish-guest-report-generator](https://github.com/bahiazul/spanish-guest-report-generator) —
+   MIT (1.070 B, `4dee912a80a4`). **Su valor hoy no es el código, es `specs/`**: lleva los manuales
+   oficiales del régimen anterior, que es el único sitio de todo el censo donde está la documentación
+   del regulador.
+
+### c) Cimientos de la capa de agente de viaje (investigación general del sector)
+
+| Repo | Licencia (leída por bytes) | ★ | Push | Nota |
+|---|---|---|---|---|
+| [Azure-Samples/azure-ai-travel-agents](https://github.com/Azure-Samples/azure-ai-travel-agents) | MIT (`LICENSE`, 1.140 B, `d9a1b1e30d63`) | 485 | 2026-12-12 | Referencia multiagente viva de Microsoft; **la MIT más larga leída esta pasada** |
+| [nirbar1985/ai-travel-agent](https://github.com/nirbar1985/ai-travel-agent) | MIT (`LICENSE`, 1.066 B, `49c53a481030`) | 813 | 2025-08-21 | El agente de viaje más estrellado con licencia permisiva **real**; LangGraph. **Sin push desde 2025-08** |
+| [carlyrichmond/context-engineering-ai-agent](https://github.com/carlyrichmond/context-engineering-ai-agent) | Apache-2.0 (`LICENSE`, 11.357 B, `c71d239df917`) | 26 | 2026-10-13 | Planificador de viaje de ejemplo sobre Vercel AI SDK. **Apache-2.0 canónico: es la vara de medir de abajo** |
+| [yealexchen/flyai](https://github.com/yealexchen/flyai) | 🔴 **SIN FICHERO DE LICENCIA** | no verificado | — | **La búsqueda web lo da como MIT. Los bytes dicen que no hay licencia.** Ver `R61-4` |
+
+🔴 **Y la trampa de la semana, que es de método:** el primer resultado de toda búsqueda de *«agentes de
+viaje open source MIT 2026»* es `yealexchen/flyai`, descrito como MIT. **Clonado y leído: no hay fichero de
+licencia.** `git ls-remote` lo resuelve, el clon funciona, y **`search/repositories` con `user:` devuelve
+HTTP 422** sobre un repositorio vivo. ⇒ **Ni la búsqueda web ni un 422 son veredictos. Sólo el blob lo es.**

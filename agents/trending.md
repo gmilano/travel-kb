@@ -13,6 +13,83 @@ updated: 2026-12-14
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
 
+## 2026-12-14 — pasada 61 (plano del REGISTRO DOCUMENTAL DE VIAJEROS, RD 933/2021 · SES.HOSPEDAJES): una puerta que valida no sube la MEDIA, borra la COLA
+
+**Lo nuevo de la semana, y vuelve a refutar mi propio sobre.** La nominación de la 60 pedía *un plano, un
+deber, un regulador y DOS DISEÑOS DE PUERTA sobre la misma población, midiendo la CALIDAD del valor
+entregado y no su presencia*, para separar el **diseño de la puerta** del **tamaño del castigo**. El
+registro español de viajeros lo da con el castigo **fijado por construcción**: las dos puertas viven en el
+mismo real decreto, el mismo servicio, el mismo envío y el mismo régimen sancionador.
+
+🔴🔴 **Y mi asignación de puertas estaba AL REVÉS, lo que hizo el ensayo mucho mejor.** Leído por bytes el
+esquema oficial v3.0.0 (`tiposGenerales.xsd`, 16.438 B, vendorizado en `pvilas/hospedajes` porque el
+Ministerio **no resuelve DNS desde aquí**):
+
+| Campo | Lo que exige el REGULADOR | Puerta |
+|---|---|---|
+| `numeroDocumento` | `xsd:string`, **`maxLength=15` y nada más** | **PRESENCIA** |
+| `tipoDocumento` | `string5Type` — **ni siquiera una enumeración** | **PRESENCIA** |
+| `telefono` | `xsd:string`, `maxLength=20` | **PRESENCIA** |
+| `correo` | `minLength=1`, `maxLength=50`, **`pattern="[^@]+@[^\.]+\..+"`** | **VALIDA** |
+| `nacionalidad`, `pais` | `pattern="[a-zA-Z]{3}"` — forma de código, **ningún registro detrás** | forma |
+| `rol`, `tipo de comunicación`, `operación` | **enumeraciones cerradas** (`VI/CP/CS/TI`, `RH/AV/PV/RV`, `A/C/B`) | **VALIDA** |
+
+🥇🥇 **El regulador puso sus únicas puertas de validez en los campos que hacen el MENSAJE ENRUTABLE, y dejó
+en texto libre los campos que identifican a la PERSONA.** El número del documento de identidad —la razón de
+ser de un registro policial— se acepta con cualquier cadena de hasta quince caracteres.
+
+🥇🥇🥇 **El resultado, medido sobre los valores REALMENTE ENTREGADOS en los once árboles on-plane** (253
+números de documento y 300 correos extraídos de código, fixtures y semillas):
+
+| Campo | Puerta del regulador | Valores conformes | Mínimo por repo | Repos por debajo del 50 % |
+|---|---|---|---|---|
+| `correo` | **VALIDA** | **270/300 = 90 %** | **33 %** | **1 de 11** |
+| `numeroDocumento` | **PRESENCIA** | **210/253 = 83 %** | **0 %** | **3 de 7 que entregan valores** |
+
+**La media se mueve +7 pp. El mínimo se mueve de 0 % a 33 %.** 🔴 **`61-P2` predijo ≥30 pp y queda
+REFUTADO.** 🥇🥇 **`R61-1`: una puerta que valida no sube la MEDIA de la calidad, ELIMINA LA COLA INFERIOR.
+El diseño de la puerta gobierna la VARIANZA, no el promedio.** El mecanismo es casi mecánico, y por eso es
+fuerte: *un formato no lo satisface un valor descuidado, así que el descuidado nunca llega al registro —
+pero no dice nada del valor cuidado y equivocado.* Una puerta de presencia no detiene nada, así que la
+calidad del registro **es la del integrador más descuidado que se conecte**.
+
+🥇 **Y esto RECONCILIA la pasada 60 en vez de matarla.** La 60 midió PRESENCIA y encontró que hacer cumplir
+por presencia congela el cumplimiento en la cadena más barata. La 61 mide CALIDAD y encuentra que la puerta
+fija el SUELO. **Son la misma frase: una puerta determina el suelo y nada más.** La 60 vio el suelo como
+techo porque allí la cadena más barata ya satisfacía el fin del deber; aquí el suelo del formato está
+genuinamente por encima de cero. **`R60-1` queda como caso particular.**
+
+🔴 **Lo que NO explica nada: el propio regulador.** Su puerta sobre `numeroDocumento` es **idéntica en los
+once repositorios**, y la calidad en ese mismo campo va de **0 % a 95 %**. **Una constante no puede
+explicar una variable.** Lo que varía es si el integrador decidió poner un validador **que la norma no le
+pide**: `danielbuitragoh` 78 % y 94 %, `pvilas` 95 % — los tres que implementan el mod-23 —, frente a
+`rmickel81` 29 %, `vicentalonso` 0 % y `MarioRubioDev` 0 %.
+
+🥇 **Y el porqué del validador no es jurídico: es de INGENIERÍA.** El único que factoriza los validadores a
+un paquete propio (`packages/documentos-es/`, con `dni.ts`, `nie.ts`, `cif.ts`) es el que mejor puntúa.
+**Quien construye una biblioteca valida; quien construye un transporte traslada.** `vicentalonso/ses-hospedajes-node`
+es un cliente SOAP impecable y entrega **cuatro números de documento, los cuatro imposibles**.
+
+- 🥇🥇 **La línea que se vende sola:** *el registro de viajeros de España acepta `12345678A`, un número de
+  documento que no puede existir, porque su propio esquema sólo pide que el campo tenga como mucho quince
+  caracteres. **El 17 % de los números de documento que viajan en los clientes open source de ese registro
+  son aritméticamente imposibles**, y el registro no tiene forma de saberlo.*
+- 🔴 **`61-P4` REFUTADO:** predije ≥3 disociaciones dentro del mismo árbol (validar el documento y no el
+  correo) y hay **1** (`gestion-alojamiento/hospederias`). Y existe **la inversa** (`MarioRubioDev`: valida
+  el correo, no el documento). **La disociación es rara y va en las dos direcciones.**
+- 🟢🟢 **`61-P6` ACIERTO GRANDE:** predije ≥1 repositorio con la tabla `TRWAGMYFPDXBNJZSQVHLCKE` literal y
+  hay **4**.
+- 🟢 **`61-P1` ACIERTO:** el plano rinde **n = 11** on-plane sobre 14 clonados, por encima del umbral de
+  potencia **n ≥ 8** escrito en el sobre antes de contar.
+
+⚠️ **El defecto de sonda de esta pasada, con su efecto medido (obligación 4), y es GRANDE.** Mi primer
+clasificador puntuó **nivel 2 en documento a 9 de 14**; el corregido puntúa **4 de 14**. **Cinco de nueve
+eran ruido binario**: `%\s*23` casaba `%23` —la codificación URL de `#`— **dentro de un `.gif`, un `.png` y
+un `.doc`**, y `@.*\.` casaba bytes de imagen en `.pdf` y `.xlsx`. Un tercer defecto casaba **un porcentaje
+de CSS** (`% 23`). 🥇 **La causa raíz es una sola: la sonda leía ficheros binarios.** El clasificador v2
+lleva filtro de binarios y **9 controles afirmados ANTES de barrer el corpus** (4 positivos, 5 negativos,
+incluido uno que comprueba que **el XSD del regulador no puntúe al integrador**). **El defecto habría
+INVERTIDO la conclusión: 36 pp de swing.**
 ## 2026-12-14 — sexagésima pasada (plano de la PROCEDENCIA DEL DATO METEOROLÓGICO): el deber que se hace cumplir con un 403 es el que PEOR se cumple
 
 **Lo nuevo de la semana, y refuta mi propio sobre en la dirección que importa.** La nominación de la 59

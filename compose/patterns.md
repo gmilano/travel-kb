@@ -8681,3 +8681,67 @@ del cliente. **Es una mejora medible y no una garantía**, y así hay que vender
   gobierno del dato ajeno, cero gobierno del propio**).
 - 🔴 **`earthobservations/wetterdienst`** — insignia `NOASSERTION` **resuelta por bytes a MIT 1.304 B**.
   Es el mejor patrón del censo; **la insignia no lo decía**. **Léase siempre el blob.**
+
+## Patrón 70 — Conector de registro de viajeros con VALIDACIÓN EN ORIGEN (España, RD 933/2021)
+
+**El problema que resuelve, en una frase:** el esquema oficial de SES.HOSPEDAJES acepta como documento de
+identidad **cualquier cadena de hasta quince caracteres** (`documentoIdentidadType` = `xsd:string`,
+`maxLength=15`, **sin `pattern`**), así que **el registro no puede rechazar un documento imposible** y la
+calidad del dato la pone **el integrador o nadie** (`R61-1`). Este patrón pone el validador que la norma no
+pide, **antes** del envío, y lo pone con piezas permisivas verificadas por bytes.
+
+### Las piezas, con licencia leída del fichero
+
+| Capa | Pieza | Licencia (bytes + sha256₁₂) | Por qué ésta |
+|---|---|---|---|
+| **Validación del identificador** | [danielbuitragoh/registro-viajeros](https://github.com/danielbuitragoh/registro-viajeros) → `packages/documentos-es/` | MIT (1.072 B, `a877852719c2`) | **La única del censo factorizada como paquete**: `dni.ts`, `nie.ts`, `cif.ts`, `detectar.ts`. Implementa mod-23 **y** marca el NIF `K/L/M` como `control_no_verificado` en vez de fingir que lo valida |
+| **Validación del fichero de alta masiva** | [danielbuitragoh/validador-ses-hospedajes](https://github.com/danielbuitragoh/validador-ses-hospedajes) | MIT (1.072 B, mismo hash, mismo dueño) | Valida el fichero **antes** de subirlo: es la compuerta de lote |
+| **Transporte SOAP** | [vicentalonso/ses-hospedajes-node](https://github.com/vicentalonso/ses-hospedajes-node) | MIT (1.068 B, `49e26dc37afd`) | Cliente del webservice. **No valida nada, y está bien: su trabajo es el sobre** |
+| **El contrato** | esquemas oficiales **v3.0.0** vendorizados en [pvilas/hospedajes](https://github.com/pvilas/hospedajes) `project/app/soporte/esquemas/3.0.0/` | 🔴 el repo es **GPL-3.0** (35.149 B, `3972dc9744f6`) | **Cópiense los XSD/WSDL (son del Estado), NO el repositorio** |
+| **Origen del dato** | [TelivityAI/haip](https://github.com/TelivityAI/haip) | Apache-2.0 (**10.760 B**, `856482d34bf7`, **sin apéndice**) | PMS autoalojado: el `check-in` es donde nace el parte |
+
+### El cableado, concreto
+
+1. **`haip` emite el `check-in`.** Un evento por huésped con nombre, apellidos, documento, fecha de
+   nacimiento, dirección y contacto.
+2. **`documentos-es` valida ANTES de construir el XML.** `detectar()` decide si es DNI, NIE o NIF especial;
+   `validarDNI()` comprueba la letra contra `TRWAGMYFPDXBNJZSQVHLCKE`. **Tres estados, no dos:** `ok`,
+   `rechazado` (letra incorrecta ⇒ **el huésped lo corrige en el mostrador, que es el único momento en que
+   se puede**) y `control_no_verificado` (NIF `K/L/M` y documentos extranjeros ⇒ **pasa, pero marcado**).
+3. **El XML se construye contra los XSD copiados, no contra una suposición.** `rol` ∈ `{VI,CP,CS,TI}`,
+   `operación` ∈ `{A,C,B}`, `tipo` ∈ `{RH,AV,PV,RV}`, `nacionalidad` con `[a-zA-Z]{3}`: **son las únicas
+   enumeraciones cerradas del esquema y el receptor SÍ las rechaza.**
+4. **`ses-hospedajes-node` envía dentro del plazo de 24 h** y guarda el acuse.
+5. **El lote nocturno pasa por `validador-ses-hospedajes`** antes de cualquier alta masiva.
+
+### Las tres reglas que hacen que este patrón no se degrade
+
+- 🔴 **No validar el correo dos veces y el documento ninguna.** El `pattern` del correo **ya lo aplica el
+  regulador**; el documento **no lo aplica nadie**. El esfuerzo va donde no hay puerta — es literalmente
+  la lección de `R61-1`: **la puerta del regulador te da un suelo, nunca una media.**
+- 🔴 **Un `control_no_verificado` no se convierte en `ok` al serializar.** El estado viaja al acuse y al
+  informe. **El 17 % de los números de documento del censo son imposibles precisamente porque alguien los
+  trató como cadenas.**
+- 🔴 **Cataluña y País Vasco NO van por aquí**, y el conector debe rechazar el establecimiento por
+  comunidad autónoma antes de intentar el envío: tienen sistemas propios (Mossos y Ertzaintza) y
+  **cero código abierto** (`R61-2`), así que esa rama es **desarrollo a medida y hay que presupuestarla aparte**.
+
+### Lo que este patrón NO hace, dicho antes de que lo pregunte un cliente
+
+- **No lee el chip del pasaporte.** Para eso está el plano del documento de viaje, medido en las pasadas 20
+  y 57 (`gmrtd`, `NFCPassportReader`, `PassportEye`): **otro deber, otro estatuto, otro patrón.**
+- **No cubre el brazo de alquiler de vehículos** del mismo real decreto, aunque el XSD esté en el mismo
+  paquete (`altaAlquilerVehiculo.xsd`, 1.279 B): **cero implementaciones abiertas** (`61-P8`), así que ahí
+  **no hay nada que componer y todo que construir.**
+- **No convierte el registro en un dato fiable.** Mejora el suelo y el techo de **un** emisor. El registro
+  sigue aceptando basura de cualquier otro, y **eso es una propiedad de la norma, no del conector.**
+
+### Portabilidad, que es lo que lo hace vendible fuera de España
+
+El valor del patrón **no está en la letra del DNI**: está en **validar el identificador antes de enviarlo**
+cuando el receptor no lo valida. Cámbiese la pieza 2 por la tabla del identificador local y el patrón vale
+en **Italia** (`alloggiati`, 28 repos, cabeza `SergioArc69/invio_schedine-alloggiatiweb` 4★ GPL-3.0),
+en **Alemania** (`meldeschein`, 4 repos, `omniboost/go-avs-meldeschein` MIT) y en **India** (Form C: **un
+solo repositorio, una extensión de Chrome sin licencia**). ⚠️ **En LATAM y en North America no hay deber de
+transmisión que conectar** — el patrón se vende allí como **integridad del identificador en la reserva**,
+no como cumplimiento.

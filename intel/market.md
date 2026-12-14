@@ -2772,6 +2772,40 @@ podido construir.
   un día: *¿su agente manda un `User-Agent` que le identifique, o el del tutorial? ¿Su respuesta de
   herramienta lleva el crédito del proveedor, o lo pierde al pasar por el modelo?* **2.536 ficheros dicen
   que la respuesta por defecto es la segunda.**
+
+#### Añadido 2026-12-14 (pasada 61) — el registro documental de viajeros, visto desde North America
+
+🔴 **Cero, y la causa es de ESTRUCTURA JURÍDICA, no de capacidad.** El token
+`guest registration police api` devuelve **0 repositorios**; listado crudo: ninguno. **No existe un deber
+federal de comunicar el huésped a la policía equivalente al RD 933/2021**: las obligaciones de registro de
+viajeros son **estatales y de conservación** (el libro de registro del hostelero), **no de transmisión**, y
+por tanto **no generan una interfaz contra la que escribir un cliente.** ⇒ **El control de esta región es
+el de deber AUSENTE**, y con dato, formato y mercado por lo demás comparables a EMEA.
+
+🥇 **El contraste con el otro deber de la región, que sí existe y sí está medido en esta KB:** el dato
+anticipado del pasajero (APIS/PNR) se transmite **de la aerolínea a la frontera**, no del hotelero a la
+policía — **otro obligado, otro estatuto** (obligación 9: nómbrese el estatuto antes de citar una razón).
+**Esta pasada no lo reabre**: el plano del documento de viaje está medido en las pasadas 20 y 57.
+
+- **La región donde el agente llega antes al BOTÓN DE COMPRA.** En la Phocuswright Conference 2026 se
+  proyectó que **los agentes de IA podrían reservar entre el 15 % y el 50 % de los billetes aéreos en dos
+  años**, y **Google pasó la reserva hotelera agéntica a pruebas en vivo en EE. UU. en agosto de 2026**.
+  ⚠️ **Proyección de conferencia, no medición.**
+- **Y el freno medido:** PwC sitúa en **60 %** los consumidores que usarán IA en el trayecto de reserva,
+  pero sobre todo **para investigar** (comparar precios 41 %, recomendaciones 32 %, itinerario 22 %).
+  Expedia describe una **brecha de confianza**: cerca del **70 %** prefiere cerrar la reserva con una marca
+  de viaje conocida, y Skift Research mide en **2 %** los viajeros estadounidenses que quieren dejar toda
+  la reserva en manos de una IA.
+- **Regulación:** la Casa Blanca publicó **recomendaciones legislativas para un marco federal de IA en
+  marzo de 2026**, leídas por el sector como un empuje hacia un estándar único. 🔴 **Encontré una fuente
+  secundaria que atribuye a la FTC una guía de consentimiento explícito para compartir datos de clientes
+  de viaje con anunciantes y un impacto de 43.000 M USD en PIB turístico: NO pude verificar ninguna de las
+  dos contra fuente primaria y por eso NO se incorporan como dato de esta KB.**
+- 🎯 **Posicionamiento Globant:** en North America el encargo **no** es el conector de registro —no hay
+  deber que conectar—, es **la integridad del identificador en la reserva agéntica**. La lección de
+  `R61-1` viaja entera: **donde la plataforma sólo comprueba que el campo no esté vacío, la calidad del
+  dato es la del integrador más descuidado.** Con agentes reservando entre el 15 % y el 50 % de los
+  billetes, **el integrador más descuidado deja de ser una anécdota y pasa a ser un porcentaje.**
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -5501,6 +5535,49 @@ genérico— **y atribución en la salida** (CC BY 4.0, con NLOD 2.0 citado por 
 - 🎯 **Posicionamiento Globant:** EMEA es la única región donde se puede vender el **paquete completo**:
   identificación con contacto, crédito en la salida, y **caché conforme al mínimo del 2026-11-05**. El
   tercer punto es nuevo, tiene seis semanas y **ningún repositorio del censo lo implementa**.
+
+#### Añadido 2026-12-14 (pasada 61) — el registro documental de viajeros, visto desde EMEA
+
+**Es la región del plano, y la única con tres mercados comparables bajo el MISMO deber.** El mismo deber
+—registrar al viajero y comunicarlo a la autoridad policial— existe en España, Italia y Alemania, y el
+nivel de código abierto **no se parece**:
+
+| Mercado | Sistema | Token | Repos | Cabeza |
+|---|---|---|---|---|
+| **España** | **SES.HOSPEDAJES** (webservice SOAP + esquemas publicados) | `ses hospedajes` | **32** (**11 on-plane**) | 1★ · 1★ · 0★ ×9 |
+| **Italia** | **Alloggiati Web** | `alloggiati` | **28** | `SergioArc69/invio_schedine-alloggiatiweb` **4★ GPL-3.0** (push 2026-12-09), `HyperTesto/schedine-alloggiatiweb` 2★, `zumatt/generatore-schedine-alloggiati-web` **1★ MIT**, `lomby92/download-ricevute-portale-alloggiati` 1★ |
+| **Alemania** | **Meldeschein** (BMG §29-30) | `meldeschein` | **4** | `omniboost/go-avs-meldeschein` **0★ MIT**, cliente de webservice en Go; `Bestyan/meldeschein-autofill` 0★ MIT |
+| **Cataluña** | Sistema propio (Mossos) | `mossos hospedatges viatgers` | **0** | — |
+| **País Vasco** | Sistema propio (Ertzaintza) | `ertzaintza registro viajeros` | **0** | — |
+
+🥇🥇🥇 **`R61-2`, y el control está DENTRO DEL MISMO PAÍS: el nivel open source se adhiere a la INTERFAZ DE
+MÁQUINA PUBLICADA, no al deber.** Cataluña y País Vasco tienen **el mismo deber, el mismo tipo de
+población, el mismo mercado, la misma lengua administrativa y un régimen sancionador equivalente** — y
+**cero repositorios**, porque se cumple por portal. España publica WSDL + XSD y tiene once clientes.
+**Mismo país, mismo deber, dos interfaces, 11 contra 0.**
+
+🥇 **Y esto corrige en parte a `retail` 54, que midió lo contrario sobre registros de LECTURA** (un `.ods`
+de 82,9 KB no necesita lector, así que nadie escribe uno). **La diferencia es la DIRECCIÓN del deber:**
+leer un registro barato no necesita código; **escribir en un registro mediante un sobre SOAP no lo puede
+hacer una persona a mano**, así que el código aparece. ⇒ **El eje no es la legibilidad por máquina: es si
+un humano puede descargar el deber a mano y a escala.**
+
+- ⚠️ **Defecto de sonda, con su efecto medido (obligación 10): `schedina alloggiati` devolvió 0 y
+  `alloggiati` devuelve 28.** Una frase demasiado específica borró el **segundo mercado del plano**.
+  **Publíquese siempre el token desnudo Y la cabeza.**
+- **El marco regulatorio de la región, que es el que paga:** las **obligaciones de transparencia de IA son
+  exigibles desde agosto de 2026** (avisar de que se habla con una máquina, etiquetar contenido sintético),
+  con el Reino Unido en un enfoque más ligero al lado. **Booking Holdings, con más del 70 % de cuota OTA en
+  Europa, está señalada como guardián de acceso.** La financiación de startups de IA de viaje europeas
+  alcanzó **158 M USD en los tres primeros trimestres de 2026**, más del 20 % del capital riesgo europeo
+  revelado del año (Skift).
+- **Demanda medida:** Marriott Bonvoy (>22.000 adultos, 11 mercados EMEA) sitúa en **más de la mitad** los
+  viajeros EMEA que ya usaron IA para planificar y en **50 %** los abiertos a reservar alojamiento con ella.
+- 🎯 **Posicionamiento Globant:** EMEA es la única región donde se vende el **paquete comparado**: el mismo
+  conector de registro para **España (SOAP), Italia (portal con fichero) y Alemania (webservice)**, con
+  **validación en origen** del identificador en los tres. Y hay un argumento comercial exacto:
+  **el esquema español acepta un número de documento imposible** (`maxLength=15`, sin patrón), de modo que
+  **la calidad del registro la pone el integrador o no la pone nadie** (`R61-1`).
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -8018,6 +8095,35 @@ publica: no alcancé ni una sola fuente primaria de agencia (ver `G60-1`).
   sino **sobrevivir a la heterogeneidad**: un artefacto que habla con Caiyun, BoM y BMKG tiene **tres
   regímenes de procedencia distintos y ninguno común**, y el censo demuestra (ver `R60-2`) que **añadir un
   proveedor añade un deber y no añade un crédito**. Ese es el riesgo concreto que se vende aquí.
+
+#### Añadido 2026-12-14 (pasada 61) — el registro documental de viajeros, visto desde APAC
+
+🔴 **Casi cero, y con el listado crudo al lado.** El análogo más directo del deber en la región es el
+**Form C de la India** (obligación del hotelero de reportar al extranjero al FRRO). Token
+`form C FRRO foreigner` = **1 repositorio**: `madhusona/Auroville-Guest-House-FormC-Auto-Fill` (**0★, sin
+licencia**, extensión de Chrome para autorrellenar el formulario de las casas de huéspedes de Auroville).
+**Una extensión de navegador que rellena un formulario a mano es exactamente lo contrario de un cliente de
+webservice**, y ésa es la observación, no el número.
+
+El análogo japonés (`ryokan guest register`, registro de huéspedes de la Ley de Hoteles) = **1**, y
+**está fuera de plano**: `genkidesu7/agentic-star-hotel-ryokan-guest-complaint-classification-response-agent`
+(0★ MIT) clasifica **quejas**, no registra viajeros. ⇒ **Listado crudo completo: dos repositorios, uno
+on-plane y uno falso positivo.**
+
+- 🥇 **El contraste que importa para un encargo:** APAC es la región con **mayor adopción declarada por el
+  LADO EMPRESA** —Expedia mide **79 % de las empresas de viaje de APAC usando IA hoy y 97 % con intención**,
+  y Booking.com **64 % de viajeros** usando IA al planificar— **y la menor densidad de deber de registro
+  publicado como interfaz.** **Mucho agente, ningún esquema.**
+- **Volumen real, no encuesta:** **Trip.com** reportó **+400 % interanual** en volumen de pedidos asistidos
+  por IA (dato de compañía, marzo 2026), y **Fliggy** publicó una *skill* para empotrar reserva de viaje en
+  agentes de terceros. ⚠️ **Ambos son datos de compañía.**
+- **Regulación:** lo más concreto del trimestre **no es de IA**: el regulador chino multó a **Trip.com
+  Group con 763 M USD por abuso de posición** (julio 2026). **No encontré una norma de IA específica de
+  viaje por país en APAC**, y se declara como hueco medido, no como ausencia probada.
+- 🎯 **Posicionamiento Globant:** APAC compra **heterogeneidad resuelta**. El deber de registro existe en
+  India, Japón, Tailandia y Singapur con **formato, obligado y canal distintos en cada uno**, y
+  **ninguno publica un esquema reutilizable**. El entregable es el **adaptador por país con validación en
+  origen**: el `Patrón 70` con una tabla de identificadores por jurisdicción en vez de la letra del DNI.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -10701,6 +10807,37 @@ Météo-France, ECCC y BMKG. **El listado crudo de proveedores es la prueba, y n
   artefacto de viaje que sirva a un cliente brasileño con dato del NWS está sirviendo **pronóstico
   estadounidense**, y eso es un defecto de producto antes que uno jurídico. **Envolver INMET, SMN o IDEAM
   con la procedencia escrita desde el primer día es un encargo que nadie del censo ha hecho todavía.**
+
+#### Añadido 2026-12-14 (pasada 61) — el registro documental de viajeros, visto desde LATAM
+
+🔴 **CERO, y es un hueco INFORMADO, no un silencio.** El token natural del deber en la región,
+`registro huespedes policia hotel`, devuelve **0 repositorios**. Listado crudo: **no hay ninguno que
+listar** — ésa es la observación.
+
+🥇🥇 **Y el control DENTRO DE LA REGIÓN mata las tres excusas de siempre, igual que hizo `ANVISA` en
+`retail` 54.** El token `hospedajes` —la palabra común castellana— devuelve **467 repositorios**, y su
+cabeza es **casi toda latinoamericana**: `JAFleitas/room-rental-app` (5★), `SIE7ECITO/New-Dawn` (5★, C#),
+`Aleixs-Trejo/inventario-aprendedor` (5★, gestión hotelera), `derian-cordoba/travel_tours_pplam` (4★ MIT,
+Nicaragua), `Proyectos-Cibertec/LPII_Proyecto-Hotel` (3★, Perú), `JustinElMas/earth-bnb-team-four` (1★,
+Perú, Spring Boot), `darioastete/sipan-hospedaje-astro-vue` (0★, Chiclayo), `sdemicco/analisisAirbnb`.
+⇒ **Hay capacidad, hay idioma, hay cultura de publicar y hay dominio hotelero. CERO de esos 467 contesta a
+un deber de registro.** No falta gente: **falta una interfaz de máquina contra la que escribir.**
+**«LATAM no tiene capacidad», «es el idioma» y «no hay cultura open source» quedan descartadas con
+evidencia de dentro de la región.**
+
+- **El dato de mercado, con su cautela.** La IA en turismo en LATAM se estima en **93,7 M USD (2024) →
+  372,6 M USD (2029), 25,9 % CAGR** (MarketsandMarkets). ⚠️ **Es estimación de proveedor, no auditoría:
+  cítese como dirección, no como magnitud.** En el otro extremo, la región **lidera el mundo en
+  familiaridad con IA: 89 %** (estudio patrocinado por Booking.com) — un contraste que esta KB ya ha visto
+  varias veces: **alta familiaridad del viajero, baja densidad de deber publicado.**
+- **Quién se mueve:** **LATAM Airlines** lanzó su agente de planificación de viaje; **Perú** integró un
+  asistente conversacional en su web oficial de turismo (presentado como el primero oficial de
+  Sudamérica); **Chile** tiene app con asistente; **Rappi** construye viaje sobre fidelización y IA.
+- 🎯 **Posicionamiento Globant:** en LATAM el encargo **no** es cumplir un deber publicado —medido y no lo
+  hay— sino **llegar antes de que exista**. El `Patrón 70` es portable precisamente porque su valor no está
+  en la norma española: está en **validar el identificador antes de enviarlo**, y eso se vende igual en
+  México, Colombia o Brasil el día que publiquen un servicio. **Lo que esta pasada demuestra es que el
+  validador NUNCA lo pone el regulador** (`R61-1`): lo pone el integrador, o no lo pone nadie.
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -13442,3 +13579,58 @@ verificadas por clon y las 24 adicionales por `git ls-remote`; 2/2 controles inv
 - **`G60-8` — el reparto regional de este plano es del INSTRUMENTO.** El censo se construyó con consultas
   en inglés y noruego; **el cero de proveedores LATAM y la ausencia de deber APAC son ausencias en mi
   búsqueda**, con su control dentro de la región al lado, y nunca censos de la región. `G59-7` replicado.
+
+## Market size — addendum de la pasada 61 (registro documental de viajeros, RD 933/2021)
+
+**La forma honesta de dimensionar este plano no es el gasto en software: es el TAMAÑO DE LA POBLACIÓN
+OBLIGADA**, porque el deber recae sobre cada establecimiento, no sobre un presupuesto de IT.
+
+- **El obligado.** Todo hospedaje (hotel, apartamento turístico, camping, hostal) **y toda empresa de
+  alquiler de vehículos** con actividad en España, excepto Cataluña y País Vasco, que tienen sistema
+  propio. **El plazo es de 24 horas por comunicación** y la infracción es **grave** bajo la
+  LO 4/2015 de seguridad ciudadana.
+- 🔴 **Lo que NO puedo cifrar, y lo digo en vez de estimarlo:** el número de establecimientos obligados y
+  el de comunicaciones anuales **no está verificado contra fuente primaria** — `www.boe.es` y
+  `sede.mir.gob.es` **no resuelven DNS desde este entorno** (`G61-1`, décima pasada consecutiva).
+  **Cualquier cifra de población obligada que apareciese aquí sería inventada, así que no aparece.**
+- **Lo que sí está medido por bytes, y es lo que sostiene el encargo:** **once implementaciones open
+  source** del envío, **cinco de ellas sin licencia**, **tres de ellas entregando números de documento
+  mayoritaria o totalmente imposibles**, y **un esquema oficial que acepta cualquier cadena de hasta
+  quince caracteres como documento de identidad**.
+
+**El dimensionamiento vendible, entonces, es de RIESGO y no de gasto:** un cliente con N establecimientos
+emite N × huéspedes comunicaciones al año contra un registro policial **que no valida el campo que
+identifica a la persona**. **El coste de un dato malo no lo paga el registro: lo paga quien tiene que
+rectificarlo cuando se le pide.**
+
+## Puntero regional — pasada 61
+
+Los cuatro bloques regionales de esta pasada viven **dentro del único `## Opportunities by region`**, a
+nivel `####`, y su región se **re-derivó caminando hacia arriba** hasta su `###` con `assert`
+(**4/4, undécima pasada consecutiva**):
+
+| Región | Línea del bloque | Hallazgo en una frase |
+|---|---|---|
+| North America | 2.776 | **Deber AUSENTE**: registro estatal de conservación, no de transmisión ⇒ 0 repos |
+| EMEA | 5.539 | **España 11 on-plane · Italia 28 · Alemania 4 · Cataluña 0 · País Vasco 0** |
+| APAC | 8.099 | **1 repo** (Form C India), y es **una extensión que rellena un formulario a mano** |
+| LATAM | 10.811 | **0 para el deber, 467 para `hospedajes`** ⇒ hay capacidad, falta interfaz |
+
+⚠️ **La subcadena «Opportunities by region» aparece 29 veces en el fichero y el ancla exacta
+`^## Opportunities by region$` UNA.** Un ancla por subcadena habría corrompido el fichero; se usa anclada,
+duodécima pasada consecutiva.
+
+## Citabilidad y huecos — addendum de la pasada 61
+
+- ✅ **Citable como primario, leído por bytes:** el **esquema oficial v3.0.0** del Ministerio del Interior
+  (`tiposGenerales.xsd`, 16.438 B, y los siete XSD/WSDL que lo acompañan), recuperado **no del regulador
+  sino de `pvilas/hospedajes`, que lo vendoriza**. Las longitudes de tipo, los `pattern` y las
+  enumeraciones citadas en esta pasada **salen de ese fichero, no de un resumen**.
+- ✅ **Citable como primario:** las **21 licencias** leídas por bytes con su `sha256`, los **253 números de
+  documento** y los **300 correos** extraídos de los árboles, y los **recuentos de `search/repositories`**.
+- 🔴 **NO citable como primario:** el texto del RD 933/2021 y de la LO 4/2015, la documentación del
+  servicio, el número de establecimientos obligados, y **toda cifra de mercado y de encuesta de esta
+  pasada** (Deloitte, PwC, Expedia, Marriott, Skift, Booking.com, MarketsandMarkets, Phocuswright,
+  Trip.com): son **fuente secundaria o dato de compañía** y se citan como dirección, nunca como magnitud.
+- 🔴 **Hueco declarado y no rellenado:** no encontré norma de IA específica de viaje por país en APAC, ni
+  fuente primaria para las dos afirmaciones de `nomadlawyer.org` sobre la FTC. **Se dejan fuera.**

@@ -2944,3 +2944,34 @@ que los trate como uno solo incumplirá los dos que no haya entendido.
 **2026-11-05** fija mínimos de caché de **30 minutos (nórdico) y 3 horas (resto del mundo)**. **Cero de 44
 árboles lo respetan explícitamente.** Es la primera cosa que rompe un agente que consulta el clima en cada
 turno de conversación.
+
+## Plataformas reales sobre las que montar el deber español — 2026-12-14, pasada 61
+
+**El criterio de esta sección no cambia: sistemas reales, en producción, personalizables con IA encima.**
+Licencias **leídas del fichero por bytes**; estrellas de `search/repositories`.
+
+| Plataforma | Repo | Licencia (bytes + sha256₁₂) | ★ | Push | Qué aporta al plano del registro de viajeros |
+|---|---|---|---|---|---|
+| **HAIP** (PMS hotelero) | [TelivityAI/haip](https://github.com/TelivityAI/haip) | Apache-2.0 (`LICENSE`, **10.760 B**, `856482d34bf7`) | 66 | 2026-11-30 | PMS autoalojado con reservas, folio y *night audit*. **Es el sitio natural del `check-in`**, y por tanto el punto donde nace el parte de viajeros |
+| **KEA Hotel ERP** | [MartDevelopers-Inc/KEA-Hotel-ERP](https://github.com/MartDevelopers-Inc/KEA-Hotel-ERP) | MIT (`LICENSE`, 1.075 B, `d69daba441f7`) | 15 | **2021-02-05** | ERP hotelero MIT. ⚠️ **Sin push en casi seis años: referencia de modelo de datos, no dependencia** |
+| **QloApps** (reserva + gestión) | [webkul/hotelcommerce](https://github.com/webkul/hotelcommerce) | 🔴 **Open Software License** (`LICENSE`, 10.365 B, `6cec3dc6871d`) | no verificado esta pasada | — | Motor de reservas completo. 🔴 **OSL-3.0 NO es permisiva: es copyleft con cláusula de uso en red.** Se vende a menudo como «open source» sin más. **Para Globant: servicio aparte, nunca embebido** |
+
+🔴 **Dos avisos de licencia que esta pasada añade al catálogo, los dos por leer el blob:**
+
+- 🥇 **`TelivityAI/haip` trae Apache-2.0 de 10.760 B, no de ~11.35x — y la diferencia es que LE FALTA EL
+  APÉNDICE.** `grep -c APPENDIX` da **0** en `haip` y **1** en el Apache-2.0 canónico de
+  `carlyrichmond/context-engineering-ai-agent` (11.357 B, `c71d239df917`). El cuerpo operativo está
+  entero; lo que se ha caído es el texto *instructivo* del final. ⇒ **`R61-5`: Apache-2.0 TAMPOCO es una
+  constante de longitud.** El apéndice es prescindible sin tocar los términos, así que **cualquier
+  longitud Apache medida es una INSTANCIA**, igual que avisó `retail` 54 para MIT. Es la cuarta vez
+  que la flota confunde una longitud medida con una constante; **esta vez se corrige antes de publicarla**.
+- 🔴 **Un fichero llamado `LICENSE` puede contener una licencia que no se puede usar.** `hotelcommerce`
+  es el caso de esta pasada: licencia real, verificada, **y copyleft de red**. El patrón ya salió con
+  `Jxck-S/plane-notify` (licencia a medida) y con `google/travel-impact-model` (CC-BY sobre software).
+  **Tres mecanismos distintos, un solo remedio: leer el fichero y clasificarlo, no contarlo.**
+
+**Dónde encaja la IA encima, concretamente.** El parte de viajeros es **el único punto del PMS donde el
+dato del huésped se convierte en una obligación con plazo (24 h) y sanción**. Un agente que lea el
+`check-in` del PMS, normalice el documento y **valide la letra de control antes de enviar** convierte un
+trámite en un control de calidad — y, como demuestra `R61-1`, **ese validador no lo pide el regulador: lo
+tiene que poner el integrador.** Ver `compose/patterns.md` → `Patrón 70`.

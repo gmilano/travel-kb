@@ -5081,3 +5081,50 @@ con deber de atribución y **ninguno lo propaga**. **Cuatro de los cinco no llev
 negligencia del autor: es la plantilla.** `"weather-app/1.0"` + `USER_AGENT` da **2.536 coincidencias de
 código** y **40 propietarios distintos en la primera página**, incluido **`google/skia-buildbot`**. ⇒ **El
 defecto no se corrige repositorio a repositorio; se corrige en el tutorial.** Léase; no se importa.
+
+## El plano del REGISTRO DOCUMENTAL DE VIAJEROS en España (RD 933/2021 · SES.HOSPEDAJES) — 2026-12-14, pasada 61
+
+**Censo de virginidad hecho ANTES de buscar:** `SES.HOSPEDAJES` 0, `933/2021` 0, `parte de viajeros` 0,
+`registro documental` 0, `hospedajes` 0, `alloggiati` 0, `meldeschein` 0, `mod 23` 0, `TRWAGMYFPDXBNJZSQVHLCKE` 0,
+`dígito de control` 0, `letra de control` 0. **Y se declara lo que NO era virgen y por eso NO se reabre:**
+`MRZ` 21, `9303` 17 y `passport` 97 — el plano del documento de viaje ya está medido (pasadas 20 y 57) y
+**esta pasada no lo toca**: aquí el documento no se LEE de un chip, se TECLEA en un formulario y se
+transmite a la policía.
+
+**El deber.** El Real Decreto 933/2021, aplicable desde el **2024-12-02**, obliga a hospedajes y a empresas
+de alquiler de vehículos a registrar al viajero y comunicarlo al Ministerio del Interior en **24 horas**.
+Se cumple contra **SES.HOSPEDAJES**, que tiene **dos vías**: aplicación web (a mano) y **webservice SOAP**
+(para software de terceros). **Cataluña y País Vasco quedan fuera: tienen sistemas propios** (Mossos y
+Ertzaintza) — y ese es el control dentro del mismo país que usa `R61-2`.
+
+### Los once repositorios que construyen de verdad el envío, con licencia leída por bytes
+
+Catorce árboles clonados con `git clone --depth 1` (`timeout 90`), **cero código de terceros ejecutado —
+30.ª pasada consecutiva**. `n` on-plane = **11**; los otros tres se declaran abajo. Las estrellas salen de
+`search/repositories`, **único endpoint que responde** (ver `G61-2`).
+
+| Repo | Licencia (bytes + sha256₁₂) | Rol en el plano | Puerta `numeroDocumento` | Puerta `correo` |
+|---|---|---|---|---|
+| [danielbuitragoh/registro-viajeros](https://github.com/danielbuitragoh/registro-viajeros) | MIT (`LICENSE`, 1.072 B, `a877852719c2`) | Registro local-first para alojamientos pequeños; **factoriza los validadores en `packages/documentos-es/`** | **nivel 2** — `TRWAGMYFPDXBNJZSQVHLCKE`, NIE y NIF especial | **nivel 2** — `validarCorreo` |
+| [danielbuitragoh/validador-ses-hospedajes](https://github.com/danielbuitragoh/validador-ses-hospedajes) | MIT (`LICENSE`, 1.072 B, `a877852719c2`) | Valida ficheros de alta masiva **antes** de subirlos | **nivel 2** — `letra_dni` + tabla | **nivel 2** |
+| [pvilas/hospedajes](https://github.com/pvilas/hospedajes) | **GPL-3.0** (`LICENSE`, 35.149 B, `3972dc9744f6`) | **El único que cubre LOS DOS BRAZOS del RD** y **vendoriza los esquemas oficiales v3.0.0** | **nivel 2** — tabla + `^[0-9]{8}[A-Z]` | **nivel 2** — `EmailStr` |
+| [gestion-alojamiento/hospederias](https://github.com/gestion-alojamiento/hospederias) | **SIN FICHERO DE LICENCIA** | Gestión del registro de huéspedes de un establecimiento | **nivel 2** — tabla + `letraDNI` | nivel 1 |
+| [MarioRubioDev/partesviajeros](https://github.com/MarioRubioDev/partesviajeros) | **SIN FICHERO DE LICENCIA** | Genera partes exportables en XML; **vendoriza dos XSD propios** | nivel 1 | **nivel 2** — `z.string().email()` |
+| [XPablo-97/ses-hospedajes](https://github.com/XPablo-97/ses-hospedajes) | **SIN FICHERO DE LICENCIA** | API en Go + Postgres: **traducción 1:1 de `personaHospedajeType`** | nivel 1 | nivel 1 |
+| [rmickel81/SES-Hospedajes-API](https://github.com/rmickel81/SES-Hospedajes-API) | MIT (`LICENSE`, 1.073 B, `5293204ef7ec`) — insignia `NOASSERTION` | API REST de intermediación, **documentación pública v1.2.0** | nivel 1 | nivel 1 |
+| [tmillan123/SES-hospedajes-assistant](https://github.com/tmillan123/SES-hospedajes-assistant) | MIT (`LICENSE`, 1.067 B, `4d1179706cec`) | Lee Excel y genera el XML | nivel 1 — ⚠️ **ver `R61-3`** | nivel 1 |
+| [vicentalonso/ses-hospedajes-node](https://github.com/vicentalonso/ses-hospedajes-node) | MIT (`LICENSE`, 1.068 B, `49e26dc37afd`) | Cliente Node/TS del **webservice SOAP** | nivel 0 | nivel 0 |
+| [bahiazul/spanish-guest-report-generator](https://github.com/bahiazul/spanish-guest-report-generator) | MIT (`LICENSE`, 1.070 B, `4dee912a80a4`) | Generador del parte **del régimen ANTERIOR**, con los manuales oficiales en `specs/` | nivel 1 | nivel 1 |
+| [leifermendez/laravel-policia-hotel](https://github.com/leifermendez/laravel-policia-hotel) | MIT (`LICENSE`, 1.070 B, `beaf1acbcb4a`) | Registro contra **Webpol / E-Hotel**, el sistema previo de la Policía | nivel 0 | nivel 0 |
+
+**Los tres árboles clonados que NO entran en el plano, y por qué — adjudicados A MANO (obligación 6):**
+
+- 🔴 [RReinosa/parte-viajeros-ministerio-del-interior](https://github.com/RReinosa/parte-viajeros-ministerio-del-interior) — **el repositorio entero son 142 B de `README.md` y 1.070 B de `LICENSE` (MIT, `21e72a1444df`). CERO LÍNEAS DE CÓDIGO.** Anuncia *«script para la subida masiva de comunicaciones»* y no contiene ninguno. **Se publica como oferta y no es oferta.**
+- `andreuortincaballe/registro-de-viajeros` — **un solo `index.html`**: recoge datos del viajero pero no nombra ningún campo del envío. Sin licencia.
+- `dherreruela/registro-viajeros-manual` — formulario de reservas con integración de Google Calendar; no contesta al deber. Sin licencia.
+
+⚠️ **Cinco de los once on-plane NO TIENEN FICHERO DE LICENCIA**, y entre ellos están **dos de los tres
+árboles técnicamente más interesantes**: el único con el chequeo mod-23 fuera de los dos de
+`danielbuitragoh` (`gestion-alojamiento/hospederias`) y la traducción fiel del esquema
+(`XPablo-97/ses-hospedajes`). **Sin licencia no hay permiso de uso: para Globant son LECTURA, no base.**
+La base utilizable del plano son los **cinco MIT** y, si se acepta copyleft servido aparte, `pvilas`.
