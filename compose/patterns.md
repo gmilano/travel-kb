@@ -8959,3 +8959,63 @@ el catálogo en dos peldaños ES el estado de régimen.**
 
 **Lo que este patrón NO hace:** no promete migrar al cliente al peldaño nuevo. Medido en este emisor, migrar
 no es lo que pasa: **lo que pasa es que el catálogo crece por arriba y el peldaño viejo no se vacía nunca.**
+
+## Patrón 75 — Cuarentena de serialización en el `build`: comparar los dos gemelos ANTES de generar el cliente
+
+**Cuándo aplica.** Cualquier encargo que genere código a partir de una especificación publicada por un tercero
+**que publique esa especificación en más de un formato**. Hoy, en viaje, eso es exactamente un emisor
+(`amadeus4dev`), y está archivado — pero el patrón se aplica igual a cualquier proveedor que mande un `.json`
+y un `.yaml` «equivalentes», que es lo que hace medio sector por correo.
+
+**Por qué el patrón, y no una comprobación manual.** Porque `R66-1` dice que **el co-commit no protege**: en
+el corpus medido, **6 de los 7 pares divergentes tenían disciplina de co-commit perfecta**. «Los publicaron
+juntos» no es evidencia de que digan lo mismo. Y porque **tres de los siete desacuerdos cambian el valor
+normativo** (la versión del contrato, el estado de validación, una fecha con un dígito menos), que es
+precisamente lo que un `diff` de texto no sabe distinguir del formato.
+
+**Las piezas, nombradas:**
+
+1. **El comparador** — [`compose/pasada66_comparador.py`](./pasada66_comparador.py) de esta KB, 160 líneas,
+   biblioteca estándar + **PyYAML 6.0.1/6.0.3** (las dos versiones dieron **árboles idénticos en 40/40**, de
+   modo que el desacuerdo no es del parseador). Compara **árbol**, nunca texto, en **dos normalizaciones**:
+   laxa (clave a texto) y estricta (tipo de clave conservado).
+2. **El generador** — [`OpenAPITools/openapi-generator`](https://github.com/OpenAPITools/openapi-generator)
+   (**Apache-2.0**, con concesión de patente), que corre **después** de que la puerta pase.
+3. **El pin** — el `sha256₁₂` del árbol normalizado de cada fichero, no el del fichero: así un re-maquetado o
+   un espacio duro no rompe el `build`, pero un cambio de `info.version` sí.
+
+**Cómo se cablea, en orden:**
+
+```
+spec.json ──┐
+            ├─► comparador.py ──► ¿árbol igual?
+spec.yaml ──┘                        │
+                         NO ─────────┴──────── SÍ
+                          │                     │
+          FALLA EL BUILD y nombra el camino     └─► openapi-generator ──► cliente
+          en disputa ($.info.version, …)
+```
+
+🔧 **Las cuatro reglas que salieron de medirlo, y que no son obvias:**
+
+- **Normalizar la CLAVE, no sólo el valor.** YAML infiere `500:` como **entero** donde JSON tiene `"500"`.
+  En el corpus pasó en **1 par y 3 caminos** (`AirlineCodeLookUp_v1`, en `$.components.responses`), y basta
+  para que un `sort_keys` ingenuo **reviente** con `'<' not supported between 'int' and 'str'`. **Ese fue mi
+  propio defecto de sonda de esta pasada** (§492).
+- **El orden de las claves NO es divergencia; el orden de una LISTA SÍ.** Se normaliza lo primero y se
+  conserva lo segundo. El comparador lleva los dos controles asertados (`C6`, `C7`).
+- **Contar las DOS direcciones por separado.** `sólo_en_json` y `sólo_en_yaml` son columnas distintas: en
+  `SeatMapDisplay_v1` el subárbol que falta está **en el JSON**, al revés de lo que el tamaño del fichero
+  sugiere (659.978 B de JSON frente a 362.848 B de YAML, y aun así **al JSON le faltan 150 nodos**).
+- **Mirar los caracteres invisibles.** Un **U+00A0** (`ToursandActivities_v1`) y espacios en final de línea
+  (`SeatMapDisplay_v1`) no se ven en una revisión humana y sí rompen una comparación de cadenas aguas abajo.
+
+**Qué se le vende al cliente.** No la migración ni el generador: **la prueba de que el contrato del que
+generó su cliente es el mismo contrato en los dos formatos**, con el camino exacto en disputa cuando no lo
+es. Se vende al **integrador** y al equipo de plataforma, y cabe en un día de trabajo.
+
+⚠️ **Límite declarado, porque el patrón no se vende más caro de lo que vale:** el corpus que lo sostiene es
+**un emisor (n=1)**, y la población de emisores de gemelos en viaje medida esta pasada es **exactamente ese
+uno** (`flight api openapi specification` = 1 repositorio en todo GitHub, `hotel booking openapi spec` = 2,
+y cuatro repos candidatos de datos de referencia revisados por árbol sin gemelos). **El patrón es sólido; su
+base empírica en este vertical es estrecha y se dice así.**

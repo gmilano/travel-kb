@@ -12,6 +12,54 @@ updated: 2026-12-14
 > ciclo tienen contenido distinto.
 
 
+## 2026-12-14 — pasada 66: AGPL-3.0 rompe la regla de hashabilidad de la flota con 6 bytes, y a LONGITUD IDÉNTICA
+
+**Lo que se movió en la infraestructura de datos de viaje.** Nueve árboles de repositorio leídos por bytes
+(`--filter=blob:none --no-checkout` + `ls-tree` + `cat-file`), **cero código de terceros ejecutado — 27.ª
+pasada consecutiva, es política.** Todas las URL **reverificadas vivas con `git ls-remote` después de
+escribir**.
+
+🥇🥇 **El hallazgo de licencia de la semana corrige una regla que esta flota lleva doce pasadas dando por
+buena.** La pasada 54 de `retail` estableció: *«una licencia es hasheable si y sólo si su plantilla canónica
+NO contiene ningún campo por proyecto; GPL-3.0 no lo tiene ⇒ toda copia fiel es idéntica».* **AGPL-3.0 tampoco
+tiene campo por proyecto. Y falla igual:**
+
+| Fichero | Longitud | `sha256₁₂` (crudo = LF = sin espacios finales) |
+| --- | --- | --- |
+| [`jpatokal/openflights`](https://github.com/jpatokal/openflights) `LICENSE` | **34.523 B** | `8486a10c4393` |
+| [`RHerAle/SkiNav`](https://github.com/RHerAle/SkiNav) `LICENSE` | **34.523 B** | `0d96a4ff68ad` |
+
+🔴 **Longitud EXACTAMENTE IGUAL, hash distinto, y los dos leídos por bytes en esta misma pasada.** Difieren en
+**6 bytes**, todos en el offset 33.212–33.218, dentro del apéndice *«How to Apply These Terms»*: uno escribe
+`…as published by\n    the Free Software Foundation…` y el otro `…as published\n    by the Free Software
+Foundation…`. **La palabra `by` cruzó el salto de línea.** Mismo número de saltos (661), cero CR, cero
+espacios en final de línea en ambos.
+
+🥇 **Mecanismo, `R66-6`: la ausencia de campo por proyecto es NECESARIA pero NO SUFICIENTE para la
+hashabilidad. Una plantilla sin campo por proyecto sigue siendo inestable en bytes si contiene PROSA
+RE-AJUSTABLE — y GPL/AGPL llevan un apéndice de notificación en prosa que los aguas-arriba re-maquetan. El
+re-ajuste mueve una palabra de línea sin cambiar el recuento de bytes.** ⇒ **Y explica por qué esta flota ha
+promovido una longitud a constante CUATRO veces y se ha equivocado las cuatro: la longitud es INVARIANTE bajo
+re-maquetado y el hash no. La longitud es, en esta familia, el peor discriminador posible.**
+
+**Resto de longitudes de esta pasada, con sus tres normalizaciones (obligación 7), y NINGUNA promovida a
+constante:** `mwgg/Airports` **MIT 1.072 B / `685b4a7b0fba`** (titular *mwgg*, 2014) — 🥇 **otro par
+misma-longitud/distinto-hash: esta KB ya tenía 1.072 B con `5a68e24ea16a` en `prathammukewar/delay-pay`**,
+que es la regla de que MIT no puede casar entre dueños, confirmada una vez más; `ourairports-data`
+**Unlicense 1.211 B / `6b0382b16279`** (idéntico crudo/LF/sin-espacios); `amadeus-open-api-specification`
+**MIT 1.092 B crudo `ffbb9a8778bf` → 1.085 B `0602aecbfdb4`** al quitar los **7 espacios en final de línea**
+que la 65 identificó. 🔴 **Pero ojo al cruce de pasadas: la 65 registró otro cuerpo MIT de 1.085 B con hash
+`2a000f317ab8` (`amadeus-python`, año 2018). Mi 1.085 B normalizado da `0602aecbfdb4`. ⇒ Quitarle los
+espacios finales al cuerpo de 2017 NO reproduce el cuerpo de 2018: los 7 bytes no eran la única diferencia, y
+una longitud compartida sigue sin ser una identidad.**
+
+🔧 **Corrección de canal, y afecta a una afirmación heredada de la flota.** `retail` 54 publicó que un
+repositorio inventado *«muere también en la capa de API con HTTP 422 — un segundo certificado de defunción
+independiente»*. 🔴 **Falso: `yealexchen/flyai` responde 422 a `search/repositories` con el calificador
+`repo:` y sin embargo `git ls-remote` devuelve su `HEAD` (`214bfcc62740`). Un 422 de búsqueda NO es un
+certificado de defunción.** La única prueba de existencia que esta KB debe aceptar sigue siendo
+`git ls-remote`.
+
 ## 2026-12-14 — pasada 65: MIT se parte DENTRO de un mismo dueño por ESPACIOS EN FINAL DE LÍNEA, y `NOASSERTION` esconde LGPL dos veces
 
 **Lo que se movió en la infraestructura de especificación de viaje.** Todas las filas **leídas por bytes**

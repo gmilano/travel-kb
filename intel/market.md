@@ -2921,6 +2921,46 @@ el contenedor de especificación delante.
 `OpenAPITools/openapi-generator` (Apache-2.0) sobre el contrato vendorizado, y lo que se vende no es la
 migración: es **la prueba de qué versión del contrato respondió a qué petición**, que es exactamente el
 documento que pide un regulador de precio. Se vende al **integrador** y al **retailer de viaje**, no al GDS.
+
+#### Añadido 2026-12-14 (pasada 66) — posicionamiento en el plano de las DOS SERIALIZACIONES
+
+**Quién emite aquí.** Nadie, en este eje, y por tercera pasada consecutiva: **ningún emisor norteamericano
+publica su contrato en dos serializaciones paralelas medibles**. Se midió
+`flight api openapi specification` = **1 repositorio en todo GitHub** (y es de un proveedor de datos de
+aviación, [`iatacodes/airlabs-co-api-spec`](https://github.com/iatacodes/airlabs-co-api-spec), **sin
+licencia y sin gemelo**) y `hotel booking openapi spec` = **2** (un ejercicio de clase y un perfil de
+tercero sobre Mews). ⇒ **La región consume contratos, no los publica.**
+
+**Lo que sí es suyo, y es el dato de referencia.** El plano de datos aeroportuarios es norteamericano de
+origen: [`davidmegginson/ourairports-data`](https://github.com/davidmegginson/ourairports-data) (**Unlicense,
+543★, empuje el 2026-12-14**) es la fuente de la que derivan `datasets/airport-codes` (385★) y buena parte de
+`mwgg/Airports` (814★, **MIT**). 🥇 **Es la posición más fuerte de la región en todo este vertical: no emite
+el contrato, pero emite el PADRÓN, y lo emite en dominio público.**
+
+🔴 **Y el riesgo que viene con ello es de la región y hay que decírselo al cliente.** La propia declaración de
+`datasets/airport-codes` advierte que *«the reuse terms of OurAirports' own sources and of the IATA and ICAO
+code lists are unclear»*. **IATA e ICAO son dos organismos cuyas listas de códigos no son de dominio público
+por el hecho de que un recopilador las publique así.** Para un encargo en Estados Unidos o Canadá que
+construya catálogo sobre códigos de aeropuerto, **la diligencia no es sobre el repositorio, es sobre la lista
+de origen**.
+
+**Regulación (secundario, fragmentos de búsqueda).** La Casa Blanca publicó en **marzo de 2026**
+recomendaciones legislativas para un marco federal único de IA, lo que apunta a menos fragmentación estatal;
+Deloitte sitúa la *«supervisión tecnológica»* en su lista de vigilancia de política para 2026. En
+Phocuswright 2026 se estimó que los agentes podrían reservar **entre el 15 % y el 50 %** de los billetes
+aéreos en dos años, y se reportó que Google puso la reserva hotelera agéntica en pruebas en vivo en EE. UU.
+en **agosto de 2026**. Adopción: **64 %** de los usuarios de IA en EE. UU. usa plataformas de IA
+independientes, y **81 %** las califica como la herramienta más útil (encuesta de marzo de 2026);
+**millennials 74 %**, **Gen Z 72 %**, *baby boomers* **27 %**. ⚠️ **Cifras de encuesta y prensa sectorial, no
+auditadas.** 🔴 **Un dato que una fuente atribuye a la FTC —consentimiento explícito antes de compartir datos
+de cliente con anunciantes, enero de 2026— NO se ha podido contrastar contra fuente primaria y no se cita
+como hecho.**
+
+**Oportunidad, nombrada:** **auditoría de procedencia del padrón aeroportuario**. Se construye sobre
+`ourairports-data` (Unlicense) y se entrega como el documento que separa *«el dato es de dominio público»* de
+*«la lista de códigos de origen puede no serlo»*, con la cadena de derivación medida repositorio a
+repositorio. Se vende al **retailer de viaje** y al equipo legal, no al equipo de datos, y es la contraparte
+natural del encargo de precio de la pasada 65.
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -5817,6 +5857,42 @@ cableada con el detector de peldaño del `Patrón 74` delante: el deber alcanza 
 el entregable no es un modelo nuevo, es **un inventario de lo que ya está en el mercado, qué versión del
 contrato lo sirve y qué pieza de ese contenido es sintética**. Se vende a la OTA y a la cadena hotelera, en
 plazo ya vencido.
+
+#### Añadido 2026-12-14 (pasada 66) — posicionamiento en el plano de las DOS SERIALIZACIONES
+
+**EMEA conserva al emisor, y esta pasada lo conserva en el eje nuevo.** El **único** emisor del mundo que
+publica el mismo contrato de viaje en dos serializaciones que él mismo mantiene es europeo:
+[`amadeus4dev/amadeus-open-api-specification`](https://github.com/amadeus4dev/amadeus-open-api-specification)
+(**MIT**, 43★), **40 contratos JSON + 40 YAML**. La 65 ya había establecido que los tres emisores de contrato
+abierto del vertical son de esta región (Amadeus, Duffel, NS); esta pasada añade que **también es la única
+región que publica DOS VECES el mismo valor**.
+
+🔴 **Y aquí está el agujero que define la posición de la región: el repositorio está `archived: true` desde
+el 2024-09-30.** Los **7 desacuerdos de 40** que esta pasada midió —entre ellos `info.version` **1.1.1 vs
+1.1.2** y `x-status` **`validated` vs `pending`**— **no se van a arreglar nunca**. ⇒ **La ventaja europea en
+este plano no está creciendo: está congelada, y el integrador que la usa hereda los desacuerdos sin aviso.**
+
+**Regulación, y es la de verdad mordiente.** Las obligaciones de transparencia de IA de la UE pasan a ser
+**exigibles en agosto de 2026**: hay que revelar al cliente que está interactuando con IA y etiquetar el
+contenido sintético. La lectura sectorial es directa: *cualquier compañía que venda en Europa opera su IA
+bajo obligaciones que Estados Unidos nunca escribió, mientras el Reino Unido, al lado, apuesta por mano más
+ligera.* Booking Holdings supera el **70 % de cuota de OTA** en Europa y se le etiqueta como *gatekeeper*.
+**Financiación:** las *startups* europeas de IA de viaje levantaron **158 M USD** en los tres primeros
+trimestres de 2026, **más del 20 %** de toda la financiación europea de riesgo declarada del año.
+**Adopción:** más de la mitad de los viajeros EMEA ya ha usado IA para planificar (Marriott Bonvoy 2026) y
+**50 %** se abre a reservar alojamiento con ella; **35 %** de las organizaciones de viaje europeas se declara
+*«muy por delante»* en adopción frente al **26 %** medio (Mastercard). ⚠️ **Todas son encuestas patrocinadas o
+prensa sectorial; se citan como magnitud.**
+
+**El hueco que la región se señala a sí misma:** se advierte que los hoteles independientes europeos corren
+el riesgo de ser **invisibles en las respuestas de IA** antes siquiera de competir por una reserva, y que
+las reglas y los idiomas hacen la *prueba* más difícil en Europa que en ningún otro sitio.
+
+**Oportunidad, nombrada:** **cuarentena de serialización como entregable de cumplimiento, no de ingeniería**
+(`Patrón 75`). En la única región con obligación real de transparencia, *«puedo demostrar de qué fichero
+exacto salió el cliente que respondió a este viajero, y que los dos ficheros del proveedor decían lo mismo»*
+es documentación de conformidad, no higiene de `build`. Se construye con `openapi-generator` (Apache-2.0) y
+el comparador de 160 líneas de esta KB, y se vende al **integrador** que vende en la UE.
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -8486,6 +8562,44 @@ de decisión automatizada**, construida sobre `tczyliu/china-travel-kit` (MIT) �
 cada dato, que es exactamente el campo que esa obligación obliga a poder enseñar. La región tiene la
 adopción más alta y el marco más disperso: el producto es **el mismo agente certificable en cinco
 jurisdicciones**, no cinco agentes.
+
+#### Añadido 2026-12-14 (pasada 66) — posicionamiento en el plano de las DOS SERIALIZACIONES
+
+**Lector sí, emisor no: la posición de la 65 se sostiene en el eje nuevo.** APAC no aporta ningún emisor de
+gemelos, y tampoco aporta padrón: los repositorios de datos de referencia aeroportuaria medidos esta pasada
+son norteamericanos o europeos. Lo que la región **sí** aporta son **agentes**, y dos de ellos entran en la
+tabla de esta pasada con licencia limpia: [`Jevon-Zhong/agent-trip-planner`](https://github.com/Jevon-Zhong/agent-trip-planner)
+(**MIT**, 24★, Uniapp/Vue3 + FastAPI) y [`eason69113-source/AI_Trip_Planner`](https://github.com/eason69113-source/AI_Trip_Planner)
+(**MIT**, 24★, LangChain + MCP de Amap). 🔴 **Los dos están descritos en chino, que es exactamente el motivo
+por el que una consulta en inglés no los encuentra: no es que no existan, es que el token no los alcanza.**
+
+🔴 **Hueco heredado y NO cerrado, dicho explícitamente:** la 65 midió `japan tourism api` = **1 repositorio en
+todo GitHub** (y con la descripción en ruso). Esta pasada no lo ha mejorado y **no ha medido ningún token
+nuevo de APAC en el eje de datos de referencia**. ⇒ **El cero de APAC en emisores no está refutado ni
+confirmado por bytes en este eje; está heredado.**
+
+**Adopción (secundario, y es la más alta del mundo).** Booking.com sitúa el uso de IA para planificar viaje
+en la región en **64 %**; otras encuestas citadas dan **60 %** y **67 %**, de modo que la cifra varía por
+fuente. Un informe basado en Criteo sitúa a la región en la **adopción más alta de planificación de viaje
+de extremo a extremo con IA**. Trip.com reportó un crecimiento interanual de **~400 %** en volumen de pedidos
+asistidos por IA. La lectura de Booking.com es que el viajero **investiga** con varios asistentes a la vez
+—*«Claude un minuto, ChatGPT otro, Gemini, y rematando con Google»*— **pero la reserva no sigue
+necesariamente**. El movimiento de plataforma es de las OTA chinas, que exportan ecosistemas móviles con IA
+al resto de Asia-Pacífico; la *skill* `flyai` de Fliggy, que permite incrustar reserva de viaje en agentes,
+es el ejemplo concreto. ⚠️ **Nota de canal: `yealexchen/flyai` existe —`git ls-remote` devuelve su `HEAD`—
+pero `search/repositories` responde 422 con el calificador `repo:`; no se le adjudica licencia porque no se
+ha leído su blob.**
+
+🔴 **Regulación: hueco declarado, segunda pasada consecutiva.** No se ha identificado regulación de IA
+específica de viaje en APAC. Lo único regulatorio que devuelven las búsquedas es una sanción a Trip.com del
+regulador de mercado chino, que es **derecho antimonopolio, no de IA**, y una observación de que en ASEAN el
+uso de IA generativa se expande **sin supervisión uniforme**. **Un hueco informado es información; el silencio
+parece cobertura.**
+
+**Oportunidad, nombrada:** **puente de catálogo en dos idiomas sobre agente permisivo**. Se toma uno de los
+dos agentes MIT de la región, se le enchufa el padrón `ourairports-data` (Unlicense, sin obligación de
+atribución) y lo que se vende es **la cobertura de destino que el token en inglés no ve**. Se vende al
+**operador regional**, no a la OTA global.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -11364,6 +11478,54 @@ región no publica.** Sobre `cadastur-to-csv` (MIT) y el padrón oficial de MTur
 existe es **la especificación OpenAPI 3.x de ese padrón, firmada y versionada**. Es un entregable pequeño,
 permisivo y sin competencia — y convierte a un cliente de la región de **raspador** en **emisor**, que es la
 única asimetría que este plano no sabe cerrar sola.
+
+#### Añadido 2026-12-14 (pasada 66) — posicionamiento en el plano de las DOS SERIALIZACIONES
+
+🔴 **LATAM: cero emisores de gemelos, y esta vez con un control intra-región NUEVO, leído fila a fila**
+(obligación 13, décima pasada consecutiva). La 65 usó `despegar` (382), que queda **saturado**. Esta pasada
+midió dos tokens de **nombre propio de institución**, que es como esta KB tiene establecido que hay que medir
+LATAM:
+
+- **`embratur` = 7 repositorios en todo GitHub, los 7 con 0★.** Cabeza entera: `joycedionizio/embratur`
+  (vacío), `fohatoficial/embratur-passaporte`, `ProjetoInt2022/Ficha-embratur` (un proyecto integrador de
+  2022), `AgenciaBrava26/embraturdovascon`, y 🔴 **`alwthan123-collab/embratur`, cuya descripción está en
+  árabe y dice *«تطبيقات مهكره»* (*aplicaciones crackeadas*) — una fila de ruido puro bajo el nombre del
+  organismo de turismo de Brasil.**
+- **`sernatur turismo` = 3 repositorios, los 3 con 0★** y los 3 ejercicios de curso
+  (`iperezgamboa/Curso-Turismo-Sustentable---SERNATUR`, `Graziap/ejemplo_sernatur`, `IANewCool/newcool-turismo`).
+
+🥇 **Pero el control devuelve algo que las nueve pasadas anteriores no habían encontrado, y hay que
+decirlo: existe un artefacto de LADO EMISOR en la región.**
+[`gtd-embratur/ckanext-embratur-theme`](https://github.com/gtd-embratur/ckanext-embratur-theme) es una
+extensión de tema para **CKAN** —el portal de datos abiertos— bajo **AGPL-3.0**, publicada por la
+organización del propio organismo, junto a `gtd-embratur/marketplace-skills-embratur`. **0★, pero no es un
+raspador ni un ejercicio: es infraestructura de publicación.** ⇒ **Matiz que corrige el relato, sin inflarlo:
+LATAM no es «sólo lectores». Tiene publicador de DATO ABIERTO y sigue sin tener emisor de CONTRATO
+LEGIBLE POR MÁQUINA. Son dos capas distintas y la región ha empezado la de abajo.**
+
+**Adopción y política pública (secundario, fragmentos de búsqueda).** La región tiene el movimiento de
+**turismo público con IA** más denso de las cuatro: **Perú** integró un asistente conversacional de viaje en
+la plataforma oficial `Peru.travel` el **7 de abril de 2026** (MINCETUR + PROMPERÚ), presentado como el primero
+oficial de Sudamérica; **Argentina** anunció su plataforma de planificación con IA el **11 de mayo de 2026**;
+**Chile** anunció la *Chile Travel App* con asistencia de IA y geolocalización el **21 de septiembre de 2026**
+(Subsecretaría de Turismo); **Venezuela** (MINTUR) intensificó política de IA y datos en **septiembre de 2026**.
+Un informe de mercado proyecta la IA en turismo de la región creciendo al **25,9 % CAGR**, de **93,7 M USD en
+2024 a 372,6 M USD en 2029**, con **Brasil (120,2 M)** y **México (107,3 M)** a la cabeza. ⚠️ **Estimación de
+proveedor; se cita como magnitud, no como dato.** La región alcanzó **paridad entre reserva en línea y fuera
+de línea en 2025**, y el análisis sectorial sitúa la **capa humana** como el sitio donde la IA rinde antes.
+**Fraude de pago en línea** sigue siendo de las preocupaciones más altas del mundo.
+
+🔴 **Regulación: hueco declarado.** Ninguna de las fuentes consultadas aborda regulación de IA específica de
+viaje o turismo en LATAM. Lo que se presenta como tal es derecho general de IA o protección de datos.
+
+**Oportunidad, nombrada:** **publicar el contrato, no otro planificador.** La región tiene cuatro asistentes
+oficiales de turismo lanzados en 2026 y **cero contratos legibles por máquina** que los alimenten. El
+entregable es un *data package* del inventario turístico nacional —esquema declarado en
+`datapackage.json`, como hace `datasets/airport-codes`— publicado sobre la CKAN que **Embratur ya opera**.
+Se vende al **organismo público**, el precedente de que la pieza existe en la región es suyo, y 🔧 **con la
+lección de `R66-5` incorporada desde el día uno: la licencia se declara en el `datapackage.json` Y en un
+fichero `LICENSE`, porque tres de los siete repositorios de referencia de este plano la esconden en sitios
+distintos y uno no la declara en ninguno.**
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -14422,3 +14584,80 @@ ancla por subcadena habría corrompido el fichero. **Censo regional 4/4, cero bl
   66**; **(4)** `gbfs python` (134) y `citibike api` (77) **siguen sin medir** salvo su cabeza, heredado de
   la 64; **(5)** las fechas del Digital Omnibus **se contradicen entre fuentes** (una da acuerdo provisional
   el 6-7 de mayo de 2026, otra adopción en julio) y **ninguna se ha contrastado contra el Diario Oficial**.
+
+## Market size — addendum de la pasada 66 (dos serializaciones del mismo contrato)
+
+🔴 **No hay cifra de mercado para este plano, y es honesto decir por qué: el plano tiene UN emisor.** Medido
+esta pasada: `flight api openapi specification` = **1 repositorio en todo GitHub**;
+`hotel booking openapi spec` = **2**, y ninguno de los dos es un emisor con gemelos. Cuatro repositorios
+candidatos de datos de referencia se revisaron **por árbol** y ninguno publica dos serializaciones del mismo
+valor ([`lxndrblz/Airports`](https://github.com/lxndrblz/Airports) → `airports.csv` + `citycodes.csv`, que son
+**dos valores distintos**; [`benct/iata-utils`](https://github.com/benct/iata-utils) → tres CSV de cosas
+distintas; [`jbrooksuk/JSON-Airports`](https://github.com/jbrooksuk/JSON-Airports) → un JSON;
+[`iatacodes/airlabs-co-api-spec`](https://github.com/iatacodes/airlabs-co-api-spec) → un YAML). ⇒ **Población
+de emisores de gemelos en el vertical de viaje: UNO, y archivado.**
+
+**Lo que sí se puede dimensionar es el plano de DATOS DE REFERENCIA sobre el que se monta, por adopción
+medida en estrellas y empuje:** `jpatokal/openflights` **1.687★** (AGPL-3.0), `mwgg/Airports` **814★** (MIT),
+`davidmegginson/ourairports-data` **543★** (Unlicense, empuje **2026-12-14**), `datasets/airport-codes`
+**385★**, `opentraveldata/opentraveldata` **301★** (empuje **2026-12-14**),
+`ip2location/ip2location-iata-icao` **275★**, `lxndrblz/Airports` **247★**. **Suma de la cabeza: 4.252★ sobre
+siete repositorios, dos de ellos empujados hoy mismo.** ⚠️ **Las estrellas son adopción declarada, no
+mercado; se citan como magnitud relativa y NO se promueven a constante.**
+
+🥇 **La cifra que sí ordena este plano, y es de riesgo, no de tamaño: 3 de 7 repositorios de referencia no
+tienen fichero de licencia y aun así están licenciados, en tres sitios distintos; 1 de 7 no está licenciado
+en ninguno; y 2 de 7 son CC-BY-SA (compartir-igual sobre el dato) más 1 AGPL-3.0.** ⇒ **De los siete
+cimientos del dato más reutilizado del vertical, sólo TRES son de adopción limpia y sin fricción
+(`mwgg/Airports` MIT, `ourairports-data` Unlicense, `datasets/airport-codes` PDDL) — y el tercero advierte de
+que sus propios términos aguas arriba son inciertos.**
+
+## Regional-insert pointer — pasada 66
+
+Los cuatro bloques regionales de esta pasada están **dentro** del ancla única
+`^## Opportunities by region$`, al **final** de cada región, con nivel `####`, y se insertaron **de abajo
+arriba** para no invalidar índices:
+
+| Región | Encabezado `###` | Bloque `####` de la pasada 66 | Veredicto del eje |
+| --- | --- | --- | --- |
+| North America | `### North America` | *posicionamiento en el plano de las DOS SERIALIZACIONES* | **Emite PADRÓN, no contrato** (`ourairports-data`, Unlicense, 543★) |
+| EMEA | `### EMEA` | ídem | **Único emisor de gemelos del mundo — y ARCHIVADO** (`amadeus4dev`, 2024-09-30) |
+| APAC | `### APAC` | ídem | **Lector sí, emisor no** (heredado de la 65, no cerrado) |
+| LATAM | `### LATAM` | ídem | **Cero emisores, pero PUBLICADOR de dato abierto** (`ckanext-embratur-theme`, AGPL-3.0) |
+
+**Re-derivado con `assert` caminando HACIA ARRIBA** desde cada bloque hasta su encabezado de región:
+**4/4**, **0** bloques fuera del ancla. Ancla exacta: **1 vez**. Subcadena laxa `opportunities by region`:
+**36** (la 65 midió 35; el crecimiento es de las referencias en prosa, no de encabezados). 🔴 **Un ancla por
+subcadena habría corrompido el fichero: la diferencia entre 1 y 36 es el motivo de que esta obligación sea
+permanente.**
+
+## Citability & gaps — addendum de la pasada 66
+
+- ✅ **PRIMARIO, leído por bytes y reproducible:** los 40 pares JSON/YAML y sus árboles normalizados, los 7
+  (laxa) / 8 (estricta) desacuerdos con su camino exacto, los 3 caminos de inferencia de tipo de clave, el
+  emparejamiento 40/40 con la discrepancia de mayúscula de `HotelBooking_v2`, el histórico de co-commit
+  (161/167/154 commits), los 9 ficheros de licencia con longitud y `sha256₁₂` en **tres normalizaciones**, y
+  **los 6 bytes exactos (offset 33.212–33.218)** que separan los dos AGPL-3.0 de longitud idéntica. Canal:
+  `git clone --filter=blob:none --no-checkout` + `ls-tree` + `cat-file`. **Cero código de terceros
+  EJECUTADO.**
+- ✅ **PRIMARIO, por API de búsqueda:** tamaños de token (`airport codes` 982, `iata icao` 216, `embratur` 7,
+  `sernatur turismo` 3, `trip planner ai agent` 1.607, `flight api openapi specification` 1,
+  `hotel booking openapi spec` 2), estrellas, insignias de licencia, `archived` y ramas por defecto.
+- ✅ **PRIMARIO, por `git ls-remote`:** existencia de **24/24** URL escritas esta pasada, reverificadas
+  **DESPUÉS** de escribir.
+- ⚠️ **SECUNDARIO, fragmentos de búsqueda:** toda cifra de adopción y de mercado de las cuatro regiones, la
+  exigibilidad de la transparencia de IA de la UE en agosto de 2026, las recomendaciones legislativas de la
+  Casa Blanca de marzo de 2026, los lanzamientos de turismo público con IA de Perú, Argentina, Chile y
+  Venezuela, y los 158 M USD de financiación europea.
+- 🔴 **HUECOS DECLARADOS, porque un hueco informado es información y el silencio parece cobertura:**
+  **(1)** `G66-1`: **ningún host de emisor ni de regulador resuelve desde este entorno** —undécima pasada
+  consecutiva sin fuente primaria—, de modo que el portal de desarrollador de Amadeus **no se ha leído** y la
+  divergencia se mide sólo contra el repositorio archivado; **(2)** `G66-2`: **la API `repos/{owner}/{repo}`
+  está fuera de alcance para repositorios de terceros en esta sesión**, así que la insignia se obtuvo por
+  `search/repositories` y **la comparación insignia↔blob sólo se pudo hacer donde el blob se leyó** (7 de 9
+  filas); **(3)** `G66-3`: **n=1 emisor de gemelos** — la rama pre-declarada se disparó y el resultado **no
+  se infla**; **(4)** **no hay regulación de IA específica de viaje identificada en APAC ni en LATAM**,
+  segunda y décima pasada consecutiva respectivamente; **(5)** `gbfs python` (134) y `citibike api` (77)
+  **siguen sin medir** salvo su cabeza, heredado de la 64 y **no cerrado esta pasada**; **(6)** el dato que
+  una fuente atribuye a una guía de la **FTC** de enero de 2026 **no se ha contrastado** y no se cita como
+  hecho.

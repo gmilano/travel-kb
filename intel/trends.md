@@ -11467,3 +11467,418 @@ ejemplo nuevo no sólo contestó la pregunta de la 64 — la INVIRTIÓ** (`R65-1
   `BadHard101/sakura-link`, 0★, backend de un directorio turístico de Japón **con la descripción en ruso**.
   🔴 **La tercera economía del mundo, y el token de su API de turismo tiene UNA fila.** ⇒ **El cero de APAC en
   emisores de contrato no es un artefacto de mi consulta: es que la consulta no tiene de dónde devolver.**
+
+## 489. `R66-1`: el co-commit NO es una salvaguarda — es el VEHÍCULO de la divergencia — 2026-12-14, pasada 66
+
+**La pregunta de la 65, literal:** *un emisor, un valor normativo, dos serializaciones paralelas que él mismo
+mantiene; ¿dicen lo mismo?* **Corpus:** los 40 pares `spec/json/*.json` ↔ `spec/yaml/*.yaml` de
+[`amadeus4dev/amadeus-open-api-specification`](https://github.com/amadeus4dev/amadeus-open-api-specification),
+`HEAD` = `d64e4c75f6f1a352824cddead504b3d582bc1b53`. **Dos denominadores (obligación 3): 40 pares
+CLASIFICADOS, 0 NO CLASIFICABLES** — ni un gemelo ausente, ni un fichero que no parsea.
+
+**La rama (a) de la nominación SE DISPARÓ, y se declara:** el emisor **no** mantiene las dos serializaciones
+de forma independiente. Co-commit medido sobre el histórico completo: **161 commits tocan un `.json`, 167
+tocan un `.yaml`, 154 tocan LOS DOS** ⇒ **95,7 % (json→par) y 92,2 % (yaml→par)**, por encima del umbral de
+90 % que el sobre fijó. **Por tanto este diseño mide la HERRAMIENTA de publicación, no la diligencia del
+emisor, y así se publica.**
+
+🥇🥇 **Y es justo ahí donde el resultado se vuelve interesante, porque la hipótesis natural —*«divergen los
+pares que alguien tocó de un solo lado»*— es FALSA, y falsa EN LA DIRECCIÓN CONTRARIA.**
+
+| | commits de un solo lado > 0 | commits de un solo lado = 0 |
+| --- | --- | --- |
+| **par DIVERGENTE** (n=7) | **1** | **6** |
+| **par IDÉNTICO** (n=33) | 4 | 29 |
+
+**Media de commits de un solo lado: 0,29 en los divergentes frente a 0,55 en los idénticos.** Y el caso
+extremo lo dice solo: **`AirlineCodeLookUp_v1` tiene SIETE commits de un solo lado —el máximo del corpus, su
+YAML se tocó diez veces y su JSON tres— y su árbol es IDÉNTICO.** Mientras tanto, **seis de los siete pares
+que SÍ divergen tienen disciplina de co-commit perfecta.**
+
+🥇 **`R66-1`: cuando dos serializaciones del mismo valor divergen, la divergencia la inyectan los commits que
+escriben LOS DOS FICHEROS A LA VEZ. El co-commit no previene la divergencia: es el acto en el que se
+produce.** ⇒ **`R65-2` queda confirmada en su forma FUERTE: el defecto vive en el SERIALIZADOR / la cadena de
+publicación**, no en la versión (65), no en el artefacto (65), no en el peldaño (64) y **tampoco en la
+disciplina de mantenimiento**, que era la última explicación alternativa que quedaba en pie.
+
+🔧 **Consecuencia práctica, y es la que se vende:** *«los publicamos juntos»* es la garantía que todo
+proveedor ofrece y **no garantiza nada**. Una puerta de `build` que compare los dos árboles es la única
+comprobación que distingue los dos casos, y es el `Patrón 75`.
+
+## 490. `R66-2`: siete desacuerdos, CUATRO causas distintas, y tres cambian el VALOR NORMATIVO — 2026-12-14, pasada 66
+
+**Clasificación de divergencia, sobre ÁRBOL normalizado y nunca sobre texto (obligación 8).** Normalización
+publicada: parseo a estructura, claves ordenadas recursivamente, `sha256₁₂` de
+`json.dumps(sort_keys=True, separators=(',',':'), ensure_ascii=False)`, en **dos variantes** — **LAXA**
+(clave a texto) y **ESTRICTA** (tipo de clave conservado).
+
+- **Divergen 7/40 con normalización LAXA, 8/40 con ESTRICTA.** El par que sólo aparece en la estricta es
+  `AirlineCodeLookUp_v1`.
+- **Texto idéntico: 0/40** — trivialmente, son formatos distintos. 🔧 **La rama (e) se dispara y se dice
+  explícitamente: diferencia de FORMATO no es divergencia. Por eso la comparación es de árbol.**
+
+**Causa 1 — desacuerdo NORMATIVO (3 pares). Es el que rompe a un cliente:**
+
+| Artefacto | Camino | JSON | YAML |
+| --- | --- | --- | --- |
+| `PointsOfInterest_v1` | `$.info.version` | `1.1.1` | `1.1.2` |
+| `TripPurposePrediction_v1` | `$.info.x-status` | `validated` | `pending` |
+| `FlightAvailabilitiesSearch_v1` | `$.definitions.GetFlightAvailabilitiesQuery.example.originDestinations[0].departureDateTime.date` | `2023-11-14` | `202-11-14` |
+
+🔴 **Las dos serializaciones del mismo contrato no coinciden en la VERSIÓN DEL PROPIO CONTRATO, ni en si la
+API está validada o pendiente, y una de ellas lleva una fecha a la que le falta un dígito.**
+
+**Causa 2 — desacuerdo ESTRUCTURAL (2 pares).** `AirportCitySearch_v1`: `$.x-generatedAt` **sólo en el
+JSON** (538 nodos frente a 537). `SeatMapDisplay_v1`: **un subárbol entero de 150 nodos
+—`…parameters[1].schema.example.data[0].travelerPricings[1].fareDetailsBySegment[1]`, con `itineraries`,
+`duration`, `segments`— sólo en el YAML** (13.733 nodos frente a 13.583). 🥇 **Y la dirección es
+contraintuitiva: el JSON pesa 659.978 B y el YAML 362.848 B, y aun así es al JSON al que le faltan 150
+nodos. El tamaño del fichero no predice la completitud del valor.**
+
+**Causa 3 — CARACTERES INVISIBLES (3 pares, solapando con los anteriores).** `ToursandActivities_v1`: el JSON
+lleva un **espacio normal** donde el YAML lleva **U+00A0, espacio duro**, dentro de `$.info.description`.
+`SeatMapDisplay_v1`: dos entradas de `x-release-note` con **espacio en final de cadena** en el JSON y sin él
+en el YAML. `AirportCitySearch_v1` y `HotelNameAutocomplete_v1`: `\n ` frente a `\n` en una descripción.
+
+**Causa 4 — INFERENCIA DE TIPO DE CLAVE (1 par, 3 caminos).** `AirlineCodeLookUp_v1`: **PyYAML infiere `500`
+y `200` como ENTEROS** donde JSON los tiene como **cadenas**, en `$.components.responses`,
+`$.paths./reference-data/airlines.get.responses` y
+`$.components.responses.500.content.application/vnd.amadeus+json.examples`. **Es el único par del corpus con
+claves de tipo MIXTO (`int` + `str`) en un mismo mapa**, y por eso es el único que aparece en la
+normalización estricta y no en la laxa. **Claves no-texto que PyYAML infiere en los 40 YAML: `int` × 3, y
+nada más.**
+
+🥇 **`R66-2`: siete desacuerdos con CUATRO causas distintas ⇒ ningún fallo único de serializador los explica.
+Gana `H3 ERRÁTICA`**, que era la rama que el sobre fijó entre 1 y 19 pares sin firma común. **No hay «el bug
+del YAML»: hay una cadena de publicación que falla de cuatro maneras independientes.**
+
+## 491. `R66-3`: la población de emisores de gemelos del vertical es UNO, y está ARCHIVADA — 2026-12-14, pasada 66
+
+**La rama pre-declarada *«si no aparece un segundo par, el resultado se publica como n=1 y se dice, sin
+inflarlo»* SE DISPARÓ.** Lo medido, con la cabeza leída:
+
+- **`flight api openapi specification` = 1 repositorio EN TODO GITHUB**
+  ([`iatacodes/airlabs-co-api-spec`](https://github.com/iatacodes/airlabs-co-api-spec), **sin licencia**,
+  un único `airlabs-openapi.yaml`, **sin gemelo**).
+- **`hotel booking openapi spec` = 2**: un ejercicio de clase y un perfil de tercero sobre Mews.
+- **Cuatro candidatos de datos de referencia revisados POR ÁRBOL, ninguno con gemelos:**
+  `lxndrblz/Airports` (`airports.csv` + `citycodes.csv` = **dos valores distintos, no dos serializaciones**),
+  `benct/iata-utils` (tres CSV de cosas distintas), `jbrooksuk/JSON-Airports` (un JSON),
+  `datasets/airport-codes` (**un CSV y un `datapackage.json` de metadatos — el gemelo JSON que yo esperaba NO
+  EXISTE**, sondeado y declarado en el sobre ANTES de sellar).
+
+🔴🔴 **Y el emisor único está `archived: true` desde el 2024-09-30, con 43★.** ⇒ **Los siete desacuerdos no
+son una foto de un proceso vivo que se corregirá: son un estado FINAL.** Nadie va a arreglar
+`x-status: pending`, ni la fecha `202-11-14`, ni el `1.1.1` frente al `1.1.2`.
+
+🥇 **Lectura para el estudio, y es incómoda pero es la que hay: la práctica de publicar el mismo contrato en
+dos formatos, en el vertical de viaje, tiene una población de UNO y ese uno dejó de mantenerla. El
+`Patrón 75` es sólido como método y estrecho como mercado, y se vende diciendo exactamente eso.**
+
+## 492. El defecto de sonda de esta pasada: mi normalizador REVENTÓ, y el reventón ERA el hallazgo — 2026-12-14, pasada 66
+
+**Tres defectos, cada uno con su efecto medido (obligación 11).**
+
+🔴 **Defecto 1 — el normalizador no corría.** Primera ejecución contra el corpus:
+`TypeError: '<' not supported between instances of 'int' and 'str'`, en `json.dumps(sort_keys=True)`.
+**Efecto: 0 de 40 pares medidos.** 🥇 **Pero la causa ERA el hallazgo: `sort_keys` no puede ordenar un mapa
+cuyas claves son `int` y `str` a la vez, y ese mapa existe porque YAML infirió `500:` como entero. El
+instrumento se rompió exactamente contra el dato que había que encontrar.** Arreglo: dos normalizaciones
+declaradas (laxa y estricta) en vez de una, que es lo que convirtió un *crash* en la **causa 4** de §490.
+
+🔴 **Defecto 2 — `keytypes` medía (tipo × CONTEO), no tipo.** Comparaba `collections.Counter` de tipos de
+clave, de modo que *«este mapa tiene una clave `str` más que el otro»* se reportaba como *«discrepancia de
+tipo de clave»*. **Efecto medido: reportó 3 pares y 5 caminos; los genuinos son 1 par y 3 caminos ⇒ 2 de 3
+pares (67 %) y 2 de 5 caminos fueron FALSOS POSITIVOS.** Cazado al re-medir con **conjuntos** de tipos en vez
+de multiconjuntos, y la cifra corregida es la que se publica en §490.
+
+🔴🔴 **Defecto 3, y es el grave: MI SOBRE CONTENÍA UNA CONTRADICCIÓN INTERNA.** `66-P3` predijo *«entre 1 y 10
+de 40 pares divergen en árbol»*; `66-P5` predijo *«el texto difiere en 40/40 y el árbol NO»*. **Las dos no
+pueden ser ciertas a la vez: una estaba garantizada a fallar antes de medir nada.** ⇒ **La refutación de
+`66-P5` es BARATA y no debe apuntarse como aprendizaje; el aprendizaje es que sellé un sobre
+auto-contradictorio.**
+
+⚠️⚠️ **Y lo peor es que la obligación que lo habría cazado YA ESTABA ESCRITA EN LA FLOTA**: *«léanse el sobre
+y la entrada `P` más nueva EL UNO CONTRA EL OTRO, EN LAS DOS DIRECCIONES, ANTES DE SELLAR»*. La leí como *«el
+sobre contra el fichero de método»* y **no como *«el sobre contra SÍ MISMO»***. 🔧 **Por eso la obligación 1
+de la pasada 67 es nueva, es de consistencia INTERNA, y se implementa como una lista de pares, no como un
+consejo: toda predicción se enfrenta a TODAS las demás antes de sellar, y si dos no pueden ser ciertas a la
+vez, una se retira.** **Tercera pasada consecutiva cuyo defecto central es *«no leí mi propio método contra lo
+que estaba construyendo»* (53, 65, 66).**
+
+## 493. `R66-4`: un token que nombra un SISTEMA DE CÓDIGOS no es homógrafo — se rompe una racha de cinco — 2026-12-14, pasada 66
+
+Esta KB tenía establecido, con cinco confirmaciones, que *«el token del plano NO es el token del comprador»*:
+`amadeus` → anime, `turismo api` → simulador de coches, `openapi` → herramienta genérica, `GBFS` → *Greedy
+Best-First Search*, `vape` → desmontaje de baterías. **El sobre de esta pasada predijo lo contrario y
+acertó:**
+
+- **`airport codes` = 982.** Cabeza de diez: **ocho filas son genuinamente de viaje**
+  (`mwgg/Airports` 814★, `datasets/airport-codes` 385★, `lynnandtonic/airport-codes` 289★,
+  `jbrooksuk/JSON-Airports` 278★, `ip2location-iata-icao` 275★, `lxndrblz/Airports` 247★,
+  `epranka/runway-app` 32★, `timrogers/iata-code-decoder-api` 31★), una es un ejercicio de contratación de
+  una empresa de viaje (`TuralSuleymani/CTeleportAssignment` 90★) y **una sola es ruido**.
+- **`iata icao` = 216.** Cabeza de diez: **10 de 10 son de aviación.**
+
+🥇 **`R66-4`: un token que nombra un SISTEMA DE CÓDIGOS (IATA, ICAO) no es homógrafo, porque un sistema de
+códigos es un identificador ACUÑADO con un dueño único. Los homógrafos de esta flota han sido siempre o
+sustantivos comunes (`turismo`, `vape`, `nicotine`) o nombres propios reapropiados (`amadeus`, `GBFS`,
+`PMTA`, `MHRA`). Un acrónimo acuñado y registrado no tiene con quién colisionar.**
+
+🔧 **Regla operativa que se hereda: consúltese un plano por su SISTEMA DE CÓDIGOS, jamás por su actividad.**
+Es la primera vez en seis pasadas que una consulta de plano devuelve el plano, y la diferencia frente a
+`turismo api` (372, cabeza de videojuego) es de género gramatical, no de suerte.
+
+## 494. `R66-5`: SÉPTIMA causa de desacuerdo insignia/blob, y es la INVERSA de todas las anteriores — 2026-12-14, pasada 66
+
+Las seis causas anteriores de esta flota describían una insignia que **afirma de más** (un `NOASSERTION` que
+esconde LGPL, un `LICENSE` que contiene un aviso propietario, un puntero en vez de una plantilla…). **Esta
+falla al revés: NO HAY FICHERO DE LICENCIA, y sin embargo hay licencia real, declarada en otro sitio.**
+
+| Repo | Fichero `LICENSE` | Dónde está realmente la licencia | Qué dice |
+| --- | --- | --- | --- |
+| [`datasets/airport-codes`](https://github.com/datasets/airport-codes) | 🔴 no existe | `datapackage.json`, campo `licenses` | **ODC-PDDL-1.0** |
+| [`ip2location/ip2location-iata-icao`](https://github.com/ip2location/ip2location-iata-icao) | 🔴 no existe | README, sección `## License` | **CC-BY-SA-4.0** (compartir-igual **sobre el dato**) |
+| [`opentraveldata/opentraveldata`](https://github.com/opentraveldata/opentraveldata) | 🔴 no existe | README, sección `# Licensing`; **insignia = `NONE`** | **CC-BY-4.0** |
+| [`jbrooksuk/JSON-Airports`](https://github.com/jbrooksuk/JSON-Airports) | 🔴 no existe | **en ningún sitio** | — |
+
+🥇 **`R66-5`: en un plano de DATOS, el fichero `LICENSE` no es el sitio donde mirar, y la insignia falla en
+las DOS direcciones. Tres repositorios, tres escondites distintos, y un cuarto que de verdad no tiene nada.**
+⇒ 🔧 **La obligación *«no clasificar por insignia — leer el blob, en las dos direcciones»* se amplía: en un
+plano de datos hay que leer también `datapackage.json`, `README` y cualquier manifiesto, porque la ausencia
+de `LICENSE` NO es ausencia de licencia.**
+
+🔴🔴 **Y el hallazgo que un cliente tiene que leer antes de firmar: la declaración de `datasets/airport-codes`
+DECLARA SU PROPIA INCERTIDUMBRE**, literal: *«OurAirports releases its data to the public domain. The reuse
+terms of OurAirports' own sources and of the IATA and ICAO code lists are unclear (see the README).»*
+🥇 **Una licencia que admite que puede no tener derecho a licenciar.** Los códigos IATA e ICAO son listas de
+dos organismos cuya reutilización no pasa a dominio público porque un recopilador la publique así. **El
+riesgo no está en el repositorio: está aguas arriba, y lo dice el propio repositorio.** ⚠️ **Añádase que dos
+de los siete cimientos son CC-BY-SA (copyleft de dato) y uno es AGPL-3.0 (alcanza al servicio en red), y
+ninguno de los tres aparece como problema en un listado por insignia.**
+
+## 495. `R66-6`: AGPL-3.0 rompe la regla de hashabilidad de la flota con SEIS BYTES, a longitud IDÉNTICA — 2026-12-14, pasada 66
+
+**La regla heredada** (retail, pasada 54): *«una licencia es hasheable si y sólo si su plantilla canónica no
+contiene ningún campo por proyecto. GPL-3.0 no lo tiene ⇒ toda copia fiel es byte-idéntica. MIT lleva titular
+y año DENTRO del fichero ⇒ no puede casar nunca entre dueños.»*
+
+**AGPL-3.0 tampoco tiene campo por proyecto dentro del texto. Y falla igual. Dos ficheros leídos por bytes
+en esta misma pasada:**
+
+| Fichero | Longitud (cruda = LF = sin espacios finales) | `sha256₁₂` |
+| --- | --- | --- |
+| [`jpatokal/openflights`](https://github.com/jpatokal/openflights) `LICENSE` | **34.523 B** | `8486a10c4393` |
+| [`RHerAle/SkiNav`](https://github.com/RHerAle/SkiNav) `LICENSE` | **34.523 B** | `0d96a4ff68ad` |
+
+**Difieren en exactamente SEIS BYTES, en los offsets 33.212–33.218, dentro del apéndice *«How to Apply These
+Terms to Your New Programs»*:**
+
+```
+SkiNav:       ...as published by\n    the Free Software Foundation...
+openflights:  ...as published\n    by the Free Software Foundation...
+```
+
+**La palabra `by` cruzó el salto de línea.** Saltos de línea: **661 en ambos**. CR: **0 en ambos**. Espacios
+en final de línea: **0 en ambos**. ⇒ **No es final de línea, no es espacio en blanco al final, no es
+codificación: es RE-MAQUETADO de párrafo.**
+
+🥇🥇 **`R66-6`: la ausencia de campo por proyecto es NECESARIA pero NO SUFICIENTE para la hashabilidad. Una
+plantilla sin campo por proyecto sigue siendo inestable en bytes si contiene PROSA RE-AJUSTABLE — y la
+familia GPL/AGPL lleva un apéndice de notificación en prosa que los aguas-arriba re-maquetan. Hashabilidad =
+(sin campo por proyecto) Y (sin prosa re-maquetable).**
+
+🥇 **Y explica, por fin, por qué esta flota ha promovido una longitud a constante CUATRO veces y se ha
+equivocado las cuatro: el re-maquetado conserva el recuento de bytes y cambia el hash. En esta familia la
+longitud es el PEOR discriminador posible — es invariante justo bajo la transformación que rompe la
+identidad.** 🔧 **Obligación reforzada: la longitud no es identidad, ni siquiera cuando coincide al byte.**
+
+**Resto de longitudes de la pasada, con las tres normalizaciones y ninguna promovida a constante:**
+`mwgg/Airports` **MIT 1.072 B / `685b4a7b0fba`** (titular *mwgg*, **2014**) — 🥇 **par
+misma-longitud/distinto-hash: esta KB ya registraba 1.072 B con `5a68e24ea16a`** en
+`prathammukewar/delay-pay`, nueva confirmación de que MIT no casa entre dueños; `ourairports-data`
+**Unlicense 1.211 B / `6b0382b16279`**, idéntico en las tres normalizaciones;
+`amadeus-open-api-specification` **MIT 1.092 B crudo / `ffbb9a8778bf` → 1.085 B / `0602aecbfdb4`** al quitar
+los **7 espacios en final de línea** que identificó la 65. 🔴 **Cruce de pasadas que corrige a la 65: ésta
+registró OTRO cuerpo MIT de 1.085 B con hash `2a000f317ab8` (`amadeus-python`, año 2018). Mi 1.085 B
+normalizado da `0602aecbfdb4`. ⇒ Quitarle los espacios finales al cuerpo de 2017 NO reproduce el cuerpo de
+2018: los siete bytes no eran la única diferencia entre ellos.**
+
+## 496. Resultado del sobre sellado de la pasada 66: 8 aciertos · 1 refutación · 1 medio — 2026-12-14, pasada 66
+
+Sobre `compose/predictions_pasada66.md`, **7.784 B / `sha256₁₂ 2f58c1d2d205`**, sellado
+**2026-12-14T14:52Z** ANTES de la primera llamada a `WebSearch` **y** antes de la primera a
+`search/repositories`, con copia fuera del repositorio **verificada byte-idéntica con `cmp`** y con los
+`sha256₂₄` de **cuatro ficheros del plano no escritos por mí** dentro del propio sobre (obligación 4).
+
+| id | Predicción | Resultado | Qué se midió |
+| --- | --- | --- | --- |
+| `66-P1` | Emparejamiento 40/40 y el gemelo de `HotelBooking_v2` **existe** ⇒ la 65 queda refutada | ✅ **acierto** | **40/40 emparejados, 0 no clasificables.** Nombre exacto **39/40**: `HotelBooking_v2_Swagger_specification.json` ↔ `HotelBooking_v2_swagger_specification.yaml`. **La rama pre-declarada se disparó: el fallo es de la MAYÚSCULA, no del catálogo** |
+| `66-P2` | La rama (a) se dispara: co-commit ≥ 90 % | ✅ **acierto** | **95,7 % / 92,2 %** ⇒ mide la HERRAMIENTA, y así se publica |
+| `66-P3` | H1 falsa; **H3 errática**, 1–10 de 40 | ✅ **acierto** | **7/40 laxa, 8/40 estricta, cuatro causas distintas** |
+| `66-P4` | Ningún formato uniformemente más completo | ✅ **acierto** | `json>yaml` = **1**, `yaml>json` = **1**, iguales = **38** |
+| `66-P5` | El texto difiere en 40/40 **y el árbol no** | 🔴 **REFUTADA** | El árbol difiere en **7/40**. 🔴 **Y era una refutación GARANTIZADA: contradecía a `66-P3` dentro del mismo sobre** (§492) |
+| `66-P6` | El token del plano **no** es homógrafo, ≥ 7/10 | ✅ **acierto** | `airport codes` **8/10**, `iata icao` **10/10** |
+| `66-P7` | Dominio público > MIT en plano de datos; ninguna longitud a constante | 🟡 **MEDIO** | 🔴 **Fallo:** no domina — **2** dominio público (Unlicense, PDDL), **2** MIT, **2** CC-BY(-SA), **1** AGPL, **1** ninguna. 🔴 **Fallo:** ninguna longitud NUEVA (1.072 y 34.523 ya estaban). ✅ **Acierto:** ninguna promovida a constante, **y dos pares misma-longitud/distinto-hash** |
+| `66-P8` | EMEA con emisor; LATAM 0 con control nuevo; APAC lector no emisor | ✅ **acierto, con matiz** | EMEA **único emisor del mundo**; LATAM **0** con `embratur`=7 y `sernatur turismo`=3 listados crudos; APAC lector. **Matiz que me corrige: LATAM SÍ tiene publicador** (`ckanext-embratur-theme`, AGPL-3.0) |
+| `66-P9` | 0 placeholders reales; ancla 1; laxa > 36 | ✅ **acierto** | **0 reales** (5 controles positivos y 3 negativos asertados antes del corpus), ancla **1**, laxa **38** |
+| `66-P10` | El defecto estará en la NORMALIZACIÓN, no en la red | ✅ **acierto, dos veces** | El normalizador **reventó** (`int` vs `str`) y `keytypes` dio **67 % de falsos positivos**. **Ninguno fue de red** |
+
+🥇 **El resultado más valioso NO es la refutación esta vez, y hay que decirlo con franqueza: `66-P5` cayó
+porque yo mismo sellé un sobre que se contradecía. El resultado que vale es `R66-1`, que mató la última
+explicación alternativa que le quedaba a `R65-2` —la disciplina de mantenimiento— y la mató con la tabla 2×2
+apuntando al revés.**
+
+### 13. Obligaciones de método que hereda la pasada 67
+
+1. 🔧🔧🔧 **TODO SOBRE SE AUDITA POR CONSISTENCIA INTERNA ANTES DE SELLAR: CADA PREDICCIÓN CONTRA TODAS LAS
+   DEMÁS, POR PARES.** Nueva y es la central. Si dos predicciones no pueden ser ciertas a la vez, **una se
+   retira antes de sellar** — no se sellan las dos para «cubrirse». `66-P3` y `66-P5` eran incompatibles y
+   una estaba garantizada a fallar (§492). **Permanente.**
+2. 🔧🔧🔧 **TODO CRITERIO QUE COMPARE DOS CLASES SE AUDITA POR SIMETRÍA ANTES DE CORRERLO** (heredada de la 65,
+   **cumplida y rentable**: la tabla de 7 modos se publicó en el sobre y el comparador cuenta
+   `solo_en_json` y `solo_en_yaml` como columnas separadas, que es lo que destapó los 150 nodos de
+   `SeatMapDisplay`). **Permanente.**
+3. 🔧🔧🔧 **UNA MEDIDA DEBE MEDIR UNA SOLA COSA.** Nueva: `keytypes` medía *(tipo × conteo)* y reportó 67 % de
+   falsos positivos (§492). **Antes de usar una métrica, pregúntese qué DOS cosas podría estar sumando.**
+   **Permanente.**
+4. 🔧🔧🔧 **TODO RECUENTO DE ILEGIBLES, EXCLUIDOS O AUSENTES CON SU LISTADO CRUDO Y LOS PRIMEROS BYTES DE AL
+   MENOS UNA MUESTRA** (heredada, **cumplida**: 0 no clasificables de 40, y los 6 bytes del AGPL publicados
+   con su offset y su contexto). **Permanente.**
+5. 🔧🔧🔧 **DOS DENOMINADORES SIEMPRE: `clasificados` y `NO CLASIFICABLES`** (heredada, **cumplida**: 40 / 0).
+   **Permanente.**
+6. 🔧🔧🔧 **TODO CONTROL POSITIVO DE UNA PUERTA SELLADA INCLUYE BYTES DEL PLANO NO ESCRITOS POR MÍ, TOMADOS
+   ANTES DE SELLAR** (heredada, **cumplida**: 4 ficheros con su `sha256₂₄` dentro del sobre). **Permanente.**
+7. 🔧🔧🔧 **LA PRESCRIPCIÓN EN PROSA NO ES UN INSTRUMENTO: LA PUERTA VA COMO CÓDIGO** (heredada de la 55 vía
+   `retail`, **cumplida**: `compose/pasada66_puerta.py`, 5 controles positivos + 3 negativos asertados ANTES
+   del escaneo, bloques de código cercado excluidos del corpus). **Permanente.**
+8. 🔧🔧 **PUBLICAR EL PAR (LONGITUD, HASH) CRUDO, NORMALIZADO A LF Y NORMALIZADO SIN ESPACIOS EN FINAL DE
+   LÍNEA**, diciendo cuál hizo casar qué (heredada, **cumplida en 9/9 ficheros**). 🥇 **Ampliada por `R66-6`:
+   añádase que la longitud es INVARIANTE bajo re-maquetado de prosa, de modo que longitud igual + hash
+   distinto es un resultado ESPERABLE en la familia GPL/AGPL y no una anomalía.**
+9. 🔧🔧 **TODO HASH VA CON SU NORMALIZACIÓN** (heredada, **cumplida**: laxa y estricta declaradas en el sobre
+   antes de medir, y los árboles publicados con la suya).
+10. 🔧🔧 **NO CLASIFICAR POR INSIGNIA — LEER EL BLOB, EN LAS DOS DIRECCIONES** (heredada, **novena consecutiva
+    que caza algo**: `R66-5`, y esta vez la insignia falla por DEFECTO, no por exceso). 🥇 **Ampliada: en un
+    plano de datos hay que leer `datapackage.json` y el README, porque la ausencia de `LICENSE` no es
+    ausencia de licencia.**
+11. 🔧🔧 **TODO DEFECTO DE SONDA SE PUBLICA CON SU EFECTO MEDIDO** (heredada, **cumplida tres veces**: 0/40
+    pares medidos por el reventón, 67 % de falsos positivos en `keytypes`, y una refutación garantizada por
+    contradicción interna).
+12. 🔧🔧 **PRE-DECLARAR LAS RAMAS INDECIDIBLES Y ACEPTAR QUE SE DISPAREN** (heredada, **cumplida: se dispararon
+    TRES** — la (a) de co-commit, la (b) de parseador no estándar, la (e) de formato≠divergencia, más la de
+    `n=1` emisor).
+13. 🔧🔧 **TODO RECUENTO DE AUSENCIA CON SU LISTADO CRUDO Y SU CONTROL INTRA-REGIÓN** (heredada, **décima
+    consecutiva**: LATAM = 0 emisores va con `embratur` = 7 y `sernatur turismo` = 3, las diez filas
+    listadas). 🥇 **Y pagó: el control encontró lo que nueve pasadas no habían visto — un artefacto de
+    PUBLICADOR en la región.**
+14. 🔧🔧 **UN DESACUERDO ENTRE PARSEADORES NO ES UN DESACUERDO ENTRE FICHEROS** (nueva, de la rama (b)):
+    **se corrieron las DOS versiones de PyYAML presentes en el entorno —6.0.1 aislada y 6.0.3 de usuario— y
+    dieron árboles IDÉNTICOS en 40/40.** Sin ese control, los 7 desacuerdos no serían atribuibles al emisor.
+15. 🔧 **LA ÚNICA PRUEBA DE EXISTENCIA ACEPTABLE ES `git ls-remote`** (nueva, y **corrige a `retail` 54**):
+    un **422** de `search/repositories` con el calificador `repo:` **NO es un certificado de defunción** —
+    `yealexchen/flyai` da 422 y sin embargo `ls-remote` devuelve su `HEAD` (`214bfcc62740`).
+16. 🔧 **FRONTERAS DE PALABRA Y TOKEN DESNUDO + CABEZA EN TODA CONSULTA** (heredada, cumplida: los 7 tokens de
+    esta pasada medidos desnudos y con la cabeza leída). 🥇 **Y `R66-4`: consúltese el plano por su SISTEMA DE
+    CÓDIGOS, nunca por su actividad.**
+17. 🔧 **RE-DERIVAR EL PUNTERO REGIONAL CON `assert` Y VERIFICAR EL NIVEL `####`** (**4/4, decimosexta
+    consecutiva**: ancla exacta **1**, subcadena laxa **38**, 0 bloques fuera del ancla, cada región
+    comprobada caminando HACIA ARRIBA).
+18. 🔧 **`timeout` EN TODO CLON Y TODA LLAMADA DE RED** (heredada, cumplida: 14/14 clones terminaron).
+
+🎯 **NOMINACIÓN PARA LA PASADA 67 — MEDIR LA DIVERGENCIA ENTRE EL VALOR DEL EMISOR Y LAS COPIAS QUE SUS
+CONSUMIDORES VENDORIZAN. 🥇 Nombro la LEY, no el ejemplo:** *un solo valor normativo, un solo emisor, y
+**N repositorios AGUAS ABAJO que vendorizan una copia de ese valor dentro de su propio árbol** — ¿siguen
+diciendo lo que dice el emisor, y la divergencia crece con el tiempo transcurrido desde la copia?*
+
+**Por qué ésta y no otra.** `R66-1` localiza el defecto en la **cadena de publicación** del emisor. La
+pregunta que sigue —y que esta pasada deja abierta a propósito— es si la **cadena de CONSUMO** falla igual o
+peor. 🔴 **Y hay una razón dura para cambiar de eje: el plano de los gemelos tiene n=1 emisor y está
+archivado (`R66-3`), de modo que insistir ahí es relitigar un corpus agotado. El eje de vendorización tiene
+POBLACIÓN GRANDE**: ya vi una instancia sin buscarla —[`benct/iata-utils`](https://github.com/benct/iata-utils)
+vendoriza `optd_por_public.csv` y `optd_airline_best_known_so_far.csv` de **OpenTravelData** dentro de su
+propio `data/`— y el emisor (`opentraveldata`, **301★, empujado el 2026-12-14**) está **vivo y se mueve a
+diario**, que es justo la condición que hace que una copia envejezca.
+
+- **(H1) las copias coinciden con el valor actual del emisor** ⇒ los consumidores siguen al emisor;
+  **no hay nada que vender y se dice así.**
+- **(H2) la divergencia crece MONÓTONAMENTE con el tiempo desde la última sincronización** ⇒ es
+  envejecimiento puro, y **lo que se vende es un vigía de frescura** (un `diff` programado contra el emisor).
+- **(H3) la divergencia es ERRÁTICA e independiente de la antigüedad** ⇒ **las copias fueron MODIFICADAS, no
+  sólo quedaron viejas**, y entonces lo que se vende no es un refresco: es una **reconciliación**, porque un
+  `git pull` del emisor destruiría cambios locales deliberados.
+
+⚠️ **Ramas indecidibles PRE-DECLARADAS:** **(a)** si el consumidor **fija y documenta** una versión del
+emisor, eso **no es obsolescencia** y se declara como anclaje deliberado; **(b)** si el fichero del emisor fue
+**renombrado**, úsese `--follow` y **publíquese que se usó**; **(c)** la comparación se hace sobre **filas
+normalizadas y emparejadas por columna clave**, nunca sobre texto ni sobre orden de líneas, y se publica la
+normalización (obligación 9); **(d)** celda nombrada por adelantado que puede quedar vacía: **«consumidor sin
+identidad de origen detectable»** — un CSV con las columnas renombradas, del que no se puede probar de qué
+emisor salió; **(e)** si el consumidor vendorizó un **subconjunto deliberado** (filas filtradas), **eso no es
+divergencia**: se mide sobre la **intersección de claves** y se dice.
+
+⚠️⚠️ **Y la meta-lección, honrada por VIGESIMOSEXTA pasada consecutiva: NOMINAR LA LEY, NO EL EJEMPLO.** La 65
+nombró una ley y además señaló un corpus que su propia lista ⛔ marcaba como medido. **Resolví la tensión por
+escrito en el sobre, ANTES de medir** (la prohibición cubría *la pregunta del contenedor y el reparto
+artefacto × peldaño*, no el **contenido**, que la propia 65 declaraba como hueco abierto (3)), **honré la ley,
+y busqué además un segundo emisor en plano virgen — que resultó NO EXISTIR, y por eso el resultado se publica
+como n=1 sin inflarlo.** 🥇 **La libertad volvió a pagar: el eje de contenido contestó la pregunta de la 65 y
+además mató su última explicación alternativa.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** el **contenido de los 40 gemelos JSON/YAML de Amadeus y su
+  histórico de co-commit (esta pasada, 66)**, el **plano de licencias de los datos de referencia
+  aeroportuaria (esta pasada, 66)**, el contenedor de especificación `swagger 2.0`/`openapi 3.x` y el reparto
+  artefacto × peldaño del catálogo de Amadeus (65), el feed de micromovilidad GBFS y sus nueve versiones
+  (64), el fichero de plan de vuelo `.fms` y `ARINC 424` (63), el código de barras de la tarjeta de embarque /
+  `BCBP` / Resolution 792 (62), el registro documental de viajeros y SES.HOSPEDAJES (61), la procedencia del
+  dato meteorológico (60), la atribución de OpenStreetMap (59), el contenido de guía bajo compartir-igual
+  (58), el permiso del dato aeronáutico (57), la licencia del dato ferroviario británico (56), el padrón de
+  aeronaves civiles (55), la alegación ambiental (54), los derechos del pasajero ferroviario (53), la franja
+  aeroportuaria (52), el intervalo de superficie (51), el intercambio de distribución (50), la habilitación
+  del visitante (49), la clasificación hotelera (48), los derechos del pasajero aéreo (47), el certificado de
+  vacunación (46), el tiempo de conducción (45), la garantía de pago (44), la piscina (43), el objeto perdido
+  (42), el cupo de visitante (41), turismo médico (40), traslado del paciente vivo (39), cupo de
+  peregrinación (38), teleférico (37), sustracción de menores (36), traslado de restos (35), propina (34),
+  seguridad edilicia (33), menor no acompañado (32), devolución de impuesto (31), precio total (30), especie
+  protegida (29), animal vivo (28), pasivo de fidelización (27), ruido aeroportuario (26), compensación por
+  disrupción (25), tiempo compartido (24), dato anticipado de carga (23), franja (22), tributo de
+  pernoctación (21), ancla de confianza y documento de viaje / MRZ (20 y 57), crucero (18), custodia de
+  fondos (15), y la unidad regulada / número STR (13).
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `airport codes`** (**982**, cabeza
+  leída, **8/10 de viaje — NO homógrafo**), **`iata icao`** (**216**, cabeza leída, **10/10 de viaje**),
+  **`trip planner ai agent`** (**1.607**, cabeza leída), **`embratur`** (**7**, agotado, control intra-región
+  de LATAM), **`sernatur turismo`** (**3**, agotado),
+  **`flight api openapi specification`** (**1**, agotado — el token entero),
+  **`hotel booking openapi spec`** (**2**, agotado).
+  🔴 **`gbfs python` = 134 y `citibike api` = 77 siguen SIN MEDIR salvo su cabeza, heredado de la 64 y NO
+  cerrado en dos pasadas.**
+
+### 🔎 Censo de ruido #188–#192 — el organismo de turismo de Brasil que anuncia apps crackeadas en árabe, y un token cuya población entera es 1
+
+- **#188 — `embratur` = 7 repositorios en todo GitHub, los 7 con 0★, y uno está en ÁRABE.**
+  `alwthan123-collab/embratur` se describe como **«تطبيقات مهكره»** (*aplicaciones crackeadas*), bajo el
+  nombre del organismo de promoción turística de Brasil. Completan la lista `joycedionizio/embratur` (sin
+  descripción), `fohatoficial/embratur-passaporte`, `ProjetoInt2022/Ficha-embratur` (proyecto integrador de
+  2022), `AgenciaBrava26/embraturdovascon`, y los dos únicos reales:
+  `gtd-embratur/marketplace-skills-embratur` y `gtd-embratur/ckanext-embratur-theme` (**AGPL-3.0**).
+  🥇 **Dos de siete filas son del organismo; cinco son ruido, y una es ruido en otro alfabeto.**
+- **#189 — `airport codes` = 982, y la ÚNICA fila claramente ajena de la cabeza es GRAND THEFT AUTO.**
+  `AltronMaxX/reVC`, **44★**, *«a fully reversed GTA Vice City source code»*. 🥇 **El género homógrafo de esta
+  flota sobrevive —cuarto videojuego en tres pasadas, tras `turismo api`→Gran Turismo, `nicotine`→Soulseek y
+  `vape`→desmontaje— pero por primera vez PIERDE LA CABEZA: una fila de diez en vez de siete.** Es la
+  contrapartida empírica exacta de `R66-4`.
+- **#190 — `flight api openapi specification` = 1 repositorio. La población ENTERA del token es uno.**
+  `iatacodes/airlabs-co-api-spec`, 1★, sin licencia, un solo YAML. 🔴 **No es que la cabeza esté desalojada:
+  es que no hay cuerpo. Un comprador que mida este plano por su token más natural concluiría que el vertical
+  no publica contratos — y esta vez la conclusión sería CORRECTA.**
+- **#191 — patología de CANAL, no de token: `search/repositories` devuelve 422 sobre un repositorio VIVO.**
+  `yealexchen/flyai` responde `Validation Failed (HTTP 422)` al calificador `repo:` y sin embargo
+  `git ls-remote` devuelve su `HEAD` = `214bfcc62740`. 🔴 **Esto REFUTA una afirmación heredada de `retail`
+  54, que trató el 422 como *«un segundo certificado de defunción independiente»*.** ⇒ **Un 422 de búsqueda
+  significa «no indexado o no visible», nunca «no existe».**
+- **#192 — `sernatur turismo` = 3, y los tres son deberes de clase.**
+  `iperezgamboa/Curso-Turismo-Sustentable---SERNATUR`, `Graziap/ejemplo_sernatur` (descripción: *«Turismo»*)
+  y `IANewCool/newcool-turismo`. 🔴 **El nombre propio del servicio nacional de turismo de Chile devuelve tres
+  ejercicios de curso y cero artefactos del organismo** — exactamente el contraste que hace valioso el
+  hallazgo de `gtd-embratur`: **dentro de la misma región, un organismo publica infraestructura y el otro no
+  aparece.**

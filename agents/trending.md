@@ -13,6 +13,45 @@ updated: 2026-12-14
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
 
+## 2026-12-14 — pasada 66 (plano de las DOS SERIALIZACIONES del mismo valor): el co-commit NO protege, y los 7 desacuerdos están CONGELADOS
+
+**Lo nuevo de la semana.** La 65 nominó la ley *«un emisor, un valor, dos serializaciones paralelas que él
+mismo mantiene: ¿dicen lo mismo?»* y dejó abierto a propósito el hueco (3): había medido los 40 gemelos YAML
+de [`amadeus4dev/amadeus-open-api-specification`](https://github.com/amadeus4dev/amadeus-open-api-specification)
+**sólo en su marca de versión, nunca en su contenido**. Esta pasada los comparó **por árbol**: 40 pares,
+**0 no clasificables**.
+
+🥇 **El resultado, y es el que cambia lo que se le dice a un integrador: 7 de 40 pares DIVERGEN** (8 de 40 si
+se conserva el tipo de la clave), **y la divergencia NO la causa el descuido de mantenimiento — la causan los
+commits que escriben LOS DOS FICHEROS A LA VEZ.** De los 7 pares divergentes, **SEIS tienen co-commit
+perfecto** (cero commits de un solo lado); el par con **más** commits de un solo lado (`AirlineCodeLookUp_v1`,
+siete) es **idéntico en árbol**. La media de commits de un lado es **0,29 en los divergentes y 0,55 en los
+idénticos** — la dirección CONTRARIA a la hipótesis natural. ⇒ **`R66-1`: la disciplina de co-commit no es una
+salvaguarda; es el vehículo.**
+
+🔴 **Y lo que divergen no son comas. Tres de los siete cambian el VALOR NORMATIVO:**
+
+| Artefacto | Camino | JSON dice | YAML dice |
+| --- | --- | --- | --- |
+| `PointsOfInterest_v1` | `$.info.version` | **1.1.1** | **1.1.2** |
+| `TripPurposePrediction_v1` | `$.info.x-status` | **`validated`** | **`pending`** |
+| `FlightAvailabilitiesSearch_v1` | `…departureDateTime.date` | `2023-11-14` | 🔴 **`202-11-14`** (falta un dígito) |
+
+**Los otros cuatro:** `x-generatedAt` sólo en el JSON (`AirportCitySearch_v1`); **un subárbol de 150 nodos
+—`fareDetailsBySegment[1]` entero— sólo en el YAML** (`SeatMapDisplay_v1`); un **espacio duro U+00A0** donde
+el otro tiene un espacio normal (`ToursandActivities_v1`); y saltos de línea con sangría distinta en dos
+descripciones. **Cuatro causas distintas para siete desacuerdos ⇒ ningún fallo único de serializador los
+explica: es `H3 ERRÁTICA`, que era la rama fuerte de `R65-2`.**
+
+🔴🔴 **Y están CONGELADOS: el repositorio está `archived: true` desde el 2024-09-30.** El emisor no va a
+arreglar la fecha rota ni el `x-status` contradictorio. **Quien hoy genere un cliente desde el YAML de
+`TripPurposePrediction` creerá que la API está pendiente de validar; desde el JSON, que está validada. Las
+dos son «la especificación oficial de Amadeus».**
+
+⚠️ **Qué se le dice al cliente, en una frase que viaja:** *«vuestro proveedor publica el mismo contrato en dos
+formatos y en 7 de 40 casos no dicen lo mismo — incluida la versión del propio contrato. Elegir `.json` o
+`.yaml` no es una preferencia de estilo, es elegir qué contrato tenéis.»*
+
 ## 2026-12-14 — pasada 65 (plano del CONTENEDOR DE ESPECIFICACIÓN, `swagger 2.0` → `openapi 3.x`): un emisor ocupa DOS peldaños a la vez, y la escalera no se sube, se amplía
 
 **Lo nuevo de la semana.** La nominación de la 64 pedía *el mismo emisor en dos momentos a distinto peldaño

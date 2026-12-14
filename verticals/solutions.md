@@ -3101,3 +3101,26 @@ contra ese catálogo necesita DOS generadores de SDK en el mismo `build`, de for
 🔴 **Hueco declarado:** no se ha leído ningún portal de desarrollador de emisor (Amadeus, Sabre, Travelport,
 Expedia): **ningún host de proveedor resuelve desde este entorno** (`G65-1`). Todo lo de arriba sale de
 bytes de repositorio o de fragmentos de búsqueda, y está marcado como tal.
+
+## Pasada 66 (2026-12-14) — la plataforma que el plano de gemelos deja al descubierto: NINGUNA valida dos serializaciones
+
+**Lo que se buscó.** Una plataforma vertical de viaje —PMS, GDS, motor de reservas— que **compare dos
+serializaciones del mismo contrato** antes de publicarlas. **No existe, y se dice.** Lo que sí existe es
+tooling genérico de API que puede hacerlo si se le pide, y ahí es donde se monta el entregable.
+
+| Plataforma / pieza | Repo | Licencia | Qué aporta al plano de gemelos |
+| --- | --- | --- | --- |
+| OpenAPI Generator | [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator) | **Apache-2.0** | Genera cliente desde UNA serialización. 🔴 **No compara dos: si se le da el fichero equivocado, genera el contrato equivocado en silencio** |
+| CKAN (tema de Embratur) | [gtd-embratur/ckanext-embratur-theme](https://github.com/gtd-embratur/ckanext-embratur-theme) | **AGPL-3.0** | 🥇 **El único artefacto de PUBLICADOR de LATAM que esta pasada encontró**: el portal de datos abiertos del organismo de turismo de Brasil. 0★, pero existe y es del lado emisor |
+| AirLabs OpenAPI spec | [iatacodes/airlabs-co-api-spec](https://github.com/iatacodes/airlabs-co-api-spec) | 🔴 **ninguna** | El **único** otro contrato de vuelo publicado como especificación en todo GitHub (`flight api openapi specification` = **1**). Un solo YAML, **sin gemelo** |
+
+**Tres filas reales, y el resto es un hueco informado.** 🔴 **Se midieron `flight api openapi specification`
+(= 1 repositorio en todo GitHub) y `hotel booking openapi spec` (= 2, uno de ellos un ejercicio de clase y
+otro un perfil de tercero).** ⇒ **El vertical de viaje publica APIs y NO publica contratos: la plataforma que
+faltaría comparar no tiene a qué aplicarse más que a un emisor, y ese emisor archivó el repositorio.**
+
+**Lo que se vende, entonces, no es una plataforma: es una PUERTA en el `build`.** Se monta con
+`openapi-generator` (Apache-2.0, con concesión de patente) más un comparador de árbol de 120 líneas
+—el de esta pasada, `compose/pasada66_comparador.py`, que corre con la biblioteca estándar más PyYAML— y se
+vende al **integrador**, no al emisor. El argumento es el de `R66-1`: **el co-commit no protege**, de modo que
+«los dos ficheros se publican juntos» no es garantía de nada y hay que comprobarlo en cada `build`.

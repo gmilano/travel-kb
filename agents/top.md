@@ -5299,3 +5299,30 @@ desnudo y la cabeza leída: `openapi` (**59.203**, cero filas de viaje en la cab
 `duffel` (**271**), `travelport`, `sabre`. **Lo que hay es *tooling* genérico de API y clientes de GDS; lo
 que no hay es un agente que lea una especificación de viaje y decida algo con ella.** Quien quiera uno lo
 construye: el `Patrón 74` de `compose/patterns.md` dice con qué piezas.
+
+## Pasada 66 (2026-12-14) — agentes del plano de DATOS DE REFERENCIA AEROPORTUARIA y de planificación
+
+**Por qué estas filas y no otras.** El plano de esta pasada es *dos serializaciones del mismo valor
+normativo*, y su token resultó ser el **sistema de códigos** (`iata icao` = 216, `airport codes` = 982), no la
+actividad. Todas las filas de abajo salen de esas dos consultas y de `trip planner ai agent` (1.607), con
+**insignia de licencia leída por la API de búsqueda** y **URL verificada viva con `git ls-remote` DESPUÉS de
+escribir**. ⚠️ **Las estrellas son del día de la medición; no se promueven a constante.**
+
+| Agente / utilidad | Repo | Licencia (insignia) | ★ | Para qué sirve en un encargo |
+| --- | --- | --- | --- | --- |
+| TripPlanner Multi-AI Agents | [shaheennabi/Production-Ready-TripPlanner-Multi-AI-Agents-Project](https://github.com/shaheennabi/Production-Ready-TripPlanner-Multi-AI-Agents-Project) | **MIT** | 83 | Esqueleto multi-agente de planificación listo para producción; el más estrellado del token con licencia limpia |
+| TripStar | [LeeFly-cn/TripStar-Java](https://github.com/LeeFly-cn/TripStar-Java) | 🔴 **GPL-2.0** | 68 | Planificador multi-agente en Spring Boot + StateGraph. **Copyleft fuerte: NO importar en producto cerrado** |
+| trip-planner-skill | [skywain/trip-planner-skill](https://github.com/skywain/trip-planner-skill) | **MIT** | 52 | *Skill* de planificación portable entre Claude Code, Codex, Gemini CLI y Cursor — la fila más barata de adoptar |
+| airline-codes | [npow/airline-codes](https://github.com/npow/airline-codes) | **ISC** | 52 | Dataset npm de códigos IATA/ICAO de **aerolínea**. ISC es permisiva y poco frecuente en este plano |
+| TripMate AI | [entbappy/TripMate-AI-A-Multi-Agent-Travel-Planner-with-LangGraph](https://github.com/entbappy/TripMate-AI-A-Multi-Agent-Travel-Planner-with-LangGraph) | **MIT** | 32 | Planificador multi-agente sobre LangGraph |
+| iata-code-decoder-api | [timrogers/iata-code-decoder-api](https://github.com/timrogers/iata-code-decoder-api) | **MIT** | 31 | API Node/Express que resuelve códigos IATA — la pieza de *lookup* que todo agente de vuelo acaba escribiendo |
+| agent-trip-planner | [Jevon-Zhong/agent-trip-planner](https://github.com/Jevon-Zhong/agent-trip-planner) | **MIT** | 24 | Asistente de viaje Uniapp/Vue3 + FastAPI con WebSocket; descripción en chino |
+| iata-utils | [benct/iata-utils](https://github.com/benct/iata-utils) | **MIT** | 24 | Mapeos y utilidades IATA. ⚠️ **Vendoriza `optd_por_public.csv` de OpenTravelData, que es CC-BY-4.0: la atribución viaja con el CSV, no con el MIT** |
+| AI_Trip_Planner | [eason69113-source/AI_Trip_Planner](https://github.com/eason69113-source/AI_Trip_Planner) | **MIT** | 24 | Agente múltiple sobre LangChain 1.1 + MCP de Amap (Gaode); descripción en chino |
+| flight_finder_and_trip_planner_crewai | [sachs7/flight_finder_and_trip_planner_crewai](https://github.com/sachs7/flight_finder_and_trip_planner_crewai) | **MIT** | 19 | Agente CrewAI de búsqueda de vuelo + itinerario |
+
+**Diez filas reales, ninguna de relleno, cero cabeceras como dato.** 🔴 **Una fila se marca para NO importar**
+(`TripStar-Java`, GPL-2.0) y una lleva aviso de licencia **cruzada** (`iata-utils`: MIT en el código, CC-BY en
+el dato que vendoriza). ⚠️ **`aashishvanand/airport-data-js` (24★) y `soaring-symbols/soaring-symbols` (76★)
+quedan FUERA de la tabla a propósito: su insignia es `NOASSERTION`, y esta KB lleva seis causas distintas de
+desacuerdo insignia/blob — no se adjudica una licencia que no se ha leído por bytes.**

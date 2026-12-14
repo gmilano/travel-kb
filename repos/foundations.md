@@ -5375,3 +5375,40 @@ inocua»* se mete **LGPL-3.0** en el entregable. **Léase el blob, en las dos di
 `opentripplanner/OpenTripPlanner` = **`dev-2.x`** y `Qloapps/QloApps` = **`develop`**, que se suman a
 `odoo/odoo` = **`20.0`** (confirmada aquí otra vez), `bagisto` = `2.5` y `unopim` = `3.x` que midió `retail`.
 **Un `git clone` que asuma `main` falla en cinco repositorios centrales de este sector.**
+
+## Pasada 66 (2026-12-14) — el plano de DATOS DE REFERENCIA AEROPORTUARIA, y dónde esconde la licencia
+
+**El plano.** Si un encargo de viaje necesita *un aeropuerto*, necesita un código IATA/ICAO, un nombre y unas
+coordenadas. Ese es el dato más reutilizado del vertical y el que nadie audita. Esta pasada lo midió **por
+bytes**: 7 repositorios clonados con `--filter=blob:none --no-checkout`, árbol listado, fichero de licencia
+leído con `cat-file`. **Cero código de terceros ejecutado — 27.ª pasada consecutiva, es política.**
+
+| Repo | Licencia **leída por bytes** | ¿Dónde está declarada? | ★ | Qué contiene |
+| --- | --- | --- | --- | --- |
+| [mwgg/Airports](https://github.com/mwgg/Airports) | **MIT** — 1.072 B, `685b4a7b0fba` (titular *mwgg*, 2014) | `LICENSE` ✅ | 814 | 28k+ aeropuertos en JSON con ICAO/IATA, ciudad, país, huso |
+| [datasets/airport-codes](https://github.com/datasets/airport-codes) | **ODC-PDDL-1.0** (dedicación al dominio público) | 🔴 **NO hay `LICENSE`** — está en `datapackage.json` | 385 | Lista de códigos de aeropuerto derivada de OurAirports, en CSV |
+| [jbrooksuk/JSON-Airports](https://github.com/jbrooksuk/JSON-Airports) | 🔴 **ninguna declarada en ningún sitio** | — | 278 | Array JSON de nombre, código IATA y ubicación |
+| [ip2location/ip2location-iata-icao](https://github.com/ip2location/ip2location-iata-icao) | 🔴 **CC-BY-SA-4.0** — *compartir-igual sobre el DATO* | 🔴 **NO hay `LICENSE`** — está en el `## License` del README | 275 | IATA + ICAO + coordenadas en un único CSV |
+| [lxndrblz/Airports](https://github.com/lxndrblz/Airports) | 🔴 **CC-BY-SA-4.0** (insignia) | insignia de GitHub | 247 | IATA, ICAO, huso horario, código de ciudad; `airports.csv` + `citycodes.csv` |
+| [davidmegginson/ourairports-data](https://github.com/davidmegginson/ourairports-data) | **Unlicense** — 1.211 B, `6b0382b16279` | `LICENSE` ✅ | 543 | La fuente de casi todo lo anterior: aeropuertos, pistas, frecuencias, navaids |
+| [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) | **CC-BY-4.0** | 🔴 **NO hay `LICENSE`** — está en el `# Licensing` del README; **la insignia dice `NONE`** | 301 | OPTD: puntos de referencia, aerolíneas, husos, en CSV |
+| [amadeus4dev/amadeus-open-api-specification](https://github.com/amadeus4dev/amadeus-open-api-specification) | **MIT** — 1.092 B crudo / `ffbb9a8778bf`; **1.085 B / `0602aecbfdb4`** sin espacios en final de línea | `LICENSE` ✅ | 43 | 🔴 **ARCHIVADO el 2024-09-30.** 40 contratos JSON + 40 YAML: el **único** emisor de gemelos del vertical |
+| [jpatokal/openflights](https://github.com/jpatokal/openflights) | 🔴 **AGPL-3.0** — 34.523 B, `8486a10c4393` | `LICENSE` ✅ | 1.687 | Web y datos de vuelos. **AGPL: contamina un SaaS, no sólo un binario** |
+
+**Nueve filas reales.** 🥇 **El hallazgo estructural: de 7 repositorios cuyo blob se leyó, TRES no tienen
+fichero de licencia y aun así están licenciados — en TRES sitios distintos** (`datapackage.json`, `## License`
+del README, `# Licensing` del README). **Y uno no lo está en ninguno.** ⇒ **`R66-5`: en un plano de DATOS la
+insignia falla en las DOS direcciones, y el fichero `LICENSE` no es el sitio donde mirar.**
+
+🔴 **La fila que hay que leer antes de firmar nada.** La declaración de `datasets/airport-codes` **declara su
+propia incertidumbre**, literal: *«OurAirports releases its data to the public domain. The reuse terms of
+OurAirports' own sources and of the IATA and ICAO code lists are unclear (see the README).»* ⇒ **Una licencia
+que admite que puede no tener derecho a licenciar.** Los códigos IATA e ICAO son listas de dos organismos
+privados, y el dominio público que declara el repositorio cubre su recopilación, **no necesariamente las
+listas**. **Para un cliente: el riesgo no está en el repositorio, está AGUAS ARRIBA, y lo dice el propio
+repositorio.**
+
+⚠️ **Dos trampas de copyleft en un plano que todo el mundo trata como «datos abiertos y ya»:**
+`ip2location-iata-icao` y `lxndrblz/Airports` son **CC-BY-SA-4.0** — *compartir-igual* sobre el dato, de modo
+que un catálogo derivado puede heredar la obligación de publicarse igual; y `openflights` es **AGPL-3.0**,
+que alcanza al servicio en red. **Ninguna de las tres aparece como problema en la insignia de un listado.**
