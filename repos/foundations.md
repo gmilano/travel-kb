@@ -5150,3 +5150,55 @@ rodea no. **Cópiense los XSD, no el repositorio.**
 viaje open source MIT 2026»* es `yealexchen/flyai`, descrito como MIT. **Clonado y leído: no hay fichero de
 licencia.** `git ls-remote` lo resuelve, el clon funciona, y **`search/repositories` con `user:` devuelve
 HTTP 422** sobre un repositorio vivo. ⇒ **Ni la búsqueda web ni un 422 son veredictos. Sólo el blob lo es.**
+
+## Cimientos del códec de tarjeta de embarque y de la capa de agente de viaje — 2026-12-14, pasada 62
+
+**Todas las filas leídas por bytes sobre 28 árboles clonados; las URLs re-verificadas con `git ls-remote`
+DESPUÉS de escribir.** `curl -sI` sigue sin servir para existencia en este entorno (`G62-1`).
+
+### Cimientos del plano (`BCBP` · Resolution 792)
+
+| Repositorio | Papel estructural, medido | Manifiesto que lo prueba | Licencia por bytes |
+|---|---|---|---|
+| [georgesmith46/bcbp](https://github.com/georgesmith46/bcbp) | **Cimiento de hecho**: `mlfunston`, `cornjosh` y `adamfisher` lo citan como origen | `package.json` `name: bcbp` + `main` + `types` | MIT 1.088 B `4243904454c1` |
+| [jandauz/boarding-pass](https://github.com/jandauz/boarding-pass) | **Corpus de referencia del plano**: 82 vectores, con casos inválidos separados | `go.mod module github.com/jandauz/boarding-pass` | MIT 1.070 B `3ef9c41f017b` |
+| [ncredinburgh/iata-parser](https://github.com/ncredinburgh/iata-parser) | El cimiento JVM, el más estrellado del plano | `pom.xml`, `<packaging>jar</packaging>` | Apache-2.0 10.141 B `c8858a5a7644` |
+| [martinmroz/iata_bcbp](https://github.com/martinmroz/iata_bcbp) + [iata_bcbp_ffi](https://github.com/martinmroz/iata_bcbp_ffi) | **El único par biblioteca + enlace FFI** del plano: se puede llamar desde C, Swift o Python | dos `Cargo.toml` con nombre y versión | MIT 1.095 B `dd4f99fca394` **(par byte-idéntico, MISMO dueño)** |
+| [sfomuseum/go-bcbp](https://github.com/sfomuseum/go-bcbp) | Cimiento institucional: lo mantiene un **museo de aeropuerto**, con hermano WASM para navegador | `go.mod` + un `go-bcbp-wasm` aparte | BSD-3 con preámbulo, 1.689 B `fb6682fc96ae` |
+| [anomaddev/BoardingPassKit](https://github.com/anomaddev/BoardingPassKit) | El único **multi-lenguaje en un solo árbol** (Swift + Node + Go), y el más activo | `Package.swift` `.library` + `podspec` + `packages/*` | MIT 1.073 B `6fd2e2078786` |
+| [KDE/itinerary](https://github.com/KDE/itinerary) | **El consumidor de referencia**: aplicación de itinerario y pases de embarque, no clonada en esta pasada | — | badge `NOASSERTION`, **no leída por bytes: no se afirma nada** |
+
+### Censo de licencias por bytes de la pasada 62
+
+| Longitud | Familia | sha256₁₂ | Repositorios |
+|---|---|---|---|
+| 1.066 B | MIT | `a9259f4afc93` | `cornjosh/one-boarding` |
+| 1.066 B | MIT | `15944c6e1868` | `nielstron/BCBPParser` |
+| 1.067 B | MIT | `d9e345322874` | `shooshx/BoardingBarcode` |
+| 1.070 B | MIT | `3ef9c41f017b` | `jandauz/boarding-pass` |
+| 1.073 B | MIT | `6fd2e2078786` | `anomaddev/BoardingPassKit` |
+| 1.088 B | MIT | `4243904454c1` | `georgesmith46/bcbp` |
+| 1.095 B | MIT | `dd4f99fca394` | `martinmroz/iata_bcbp` **y** `iata_bcbp_ffi` |
+| 1.330 B | MIT | `93217d9bfa2d` | `remkostas/boarding-pass-scanner` |
+| 1.689 B | **BSD-3 con preámbulo** | `fb6682fc96ae` | `sfomuseum/go-bcbp` **y** `go-bcbp-wasm` |
+| 10.141 B | Apache-2.0 **sin apéndice** | `c8858a5a7644` | `ncredinburgh/iata-parser` |
+| 11.357 B | Apache-2.0 | `c71d239df917` | `amandeep-oss`, `asadtariq96`, `bgalek`, `cluny85` |
+| 16.725 B | **MPL-2.0** | `1f256ecad192` | `BB-Computerteknikk-AS/BCBPSharp` **y** `invliD/BoardingPassKit` |
+| 35.147 B | GPL-3.0 | `8ceb4b9ee5ad` | `wanderwildwood/satsuire` |
+| 35.149 B | GPL-3.0 | `3972dc9744f6` | `b1n23/BCBP-Tool`, `mlfunston/node-red-contrib-iata-bcbp` |
+| 35.821 B | GPL-3.0 **en CRLF** | `81cbae84a29c` | `ThatDesert/bcbp` — **normalizada a LF son 35.148 B y coincide byte a byte con la de 35.149** |
+
+🥇🥇 **SIETE longitudes MIT distintas sobre nueve ficheros MIT, con un PAR DE MISMA LONGITUD Y DISTINTO HASH a 1.066 B**
+(`a9259f4afc93` contra `15944c6e1868`, dueños distintos) y **ningún par byte-idéntico entre dueños
+distintos** — los dos pares idénticos son del mismo dueño. **MIT lleva el titular y el año dentro del
+fichero, así que no puede casar entre dueños; MPL-2.0 y GPL-3.0 no llevan ningún campo por proyecto, y por
+eso casan.** Ver `intel/trends.md` → §465 (`R62-5`, `R62-6`).
+
+🔴 **Sin fichero de licencia, y por tanto LECTURA y no base:** `abdelrhmanhesham1/gate-buddy-backend`,
+`menepet/iata-barcode-js-parser`, `johny-c/bcbp_parser`, `eng60377/OCR_barcode`,
+`satvikpadhiyar/boarding-pass-generator`, y `adamfisher/IATA.BarCodedBoardingPass` **en su forma de
+repositorio** (sí licenciado en su forma de paquete).
+
+🔴 **Y una corrección a lo que devuelven los buscadores:** `minical/minical`, que varias guías de PMS open
+source siguen listando, **está MUERTO: `git ls-remote` no lo resuelve.** `QloApps`, `Kamra-PMS/kamra-pms`
+y `MewsSystems/fiscalizations` sí resuelven. **Un listado de directorio no es un certificado de vida.**

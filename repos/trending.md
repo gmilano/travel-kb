@@ -12,6 +12,32 @@ updated: 2026-12-14
 > ciclo tienen contenido distinto.
 
 
+## 2026-12-14 — pasada 62: una MPL-2.0 byte-idéntica entre dos dueños, una GPL-3.0 que sólo cambiaba en los FINALES DE LÍNEA, y una licencia que no es un fichero
+
+**Lo que se movió en la infraestructura del códec de tarjeta de embarque.** Todas las filas **leídas por
+bytes** sobre **28 árboles clonados con `git clone --depth 1`**, `timeout 120` en todos: **ningún código de
+terceros ejecutado, 31.ª pasada consecutiva, y es política.**
+
+### Lo que la flota tenía por cierto y esta pasada corrige
+
+| # | Lo que se creía | Lo medido aquí |
+|---|---|---|
+| `R62-5` | GPL-3.0 tiene tres cuerpos distintos en este plano (35.147 · 35.149 · 35.821 B) | **35.821 B es la de 35.149 EN CRLF**: 673 líneas, las 673 con retorno de carro; normalizada a LF da 35.148 B y, con el salto final, es **byte-idéntica**. ⇒ **Una longitud mide, en parte, la configuración de `git`** |
+| `R62-6` | La hasheabilidad de una licencia estaba vista en GPL-3.0 y Apache-2.0 | **Tercera familia: MPL-2.0 = 16.725 B / `1f256ecad192` en DOS dueños sin relación** (`BB-Computerteknikk-AS`, `invliD`). La plantilla no lleva campo por proyecto ⇒ casa. **MIT lleva titular y año dentro ⇒ nunca casa** |
+| `R62-3` | La licencia de un repositorio es un fichero, o no hay licencia | **`adamfisher/IATA.BarCodedBoardingPass`: badge `none`, cero ficheros `LICENSE`, y `<PackageLicenseExpression>MIT</PackageLicenseExpression>` en el `.csproj`.** La licencia viaja en el PAQUETE, no en el REPOSITORIO — **quinta causa de desacuerdo badge↔blob** |
+| — | `NOASSERTION` esconde un recorte o algo propietario | **`sfomuseum/go-bcbp`: 1.689 B que abren con *«All rights reserved»* y son una BSD de 3 cláusulas del Ayuntamiento de San Francisco. USABLE con atribución.** ⇒ `NOASSERTION` no se interpreta en NINGUNA dirección |
+| — | Apache-2.0 truncada mide 10.760 B (`R61-5`) | **10.141 B / `c8858a5a7644` en `ncredinburgh/iata-parser`, `grep -c APPENDIX` = 0.** Ni la forma truncada es constante. **SEXTA vez** |
+
+### Repos del plano que se movieron, con su estado leído
+
+| Repositorio | Estado medido | Lectura |
+|---|---|---|
+| [anomaddev/BoardingPassKit](https://github.com/anomaddev/BoardingPassKit) | último commit **2026-11-15**, monorepo Swift + Node + Go, MIT 1.073 B | ✅ **el más activo del plano y el único multi-lenguaje en un árbol** |
+| [adamfisher/IATA.BarCodedBoardingPass](https://github.com/adamfisher/IATA.BarCodedBoardingPass) | `Version 2026.10.12`, cubre **hasta la versión 8** de la norma | ✅ el más al día en cobertura; ⚠️ **licencia sólo en el `.csproj`** |
+| [invliD/BoardingPassKit](https://github.com/invliD/BoardingPassKit) | último commit **2022-09-27**, **15/15 conformidad**, MPL-2.0 | ⚠️ **impecable y parado**: base para leer, no dependencia |
+| [sfomuseum/go-bcbp](https://github.com/sfomuseum/go-bcbp) + [go-bcbp-wasm](https://github.com/sfomuseum/go-bcbp-wasm) | par biblioteca + binario WASM, licencia municipal | ✅ vivos. **El único mantenedor institucional del plano es un museo de aeropuerto** |
+| [minical/minical](https://github.com/minical/minical) | 🔴 **`git ls-remote` NO LO RESUELVE** | 🔴 **MUERTO**, y varias guías de PMS open source lo siguen listando |
+
 ## 2026-12-14 — pasada 61: ocho longitudes MIT con un TRÍO en 1.070 B de TRES HASHES DISTINTOS, la CUARTA confirmación cruzada de `3972dc9744f6`, y un Apache-2.0 AL QUE LE FALTA EL APÉNDICE
 
 **Lo que se movió en la infraestructura del registro de viajeros.** Todas las filas **leídas por bytes**

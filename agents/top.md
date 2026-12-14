@@ -5128,3 +5128,43 @@ Catorce árboles clonados con `git clone --depth 1` (`timeout 90`), **cero códi
 `danielbuitragoh` (`gestion-alojamiento/hospederias`) y la traducción fiel del esquema
 (`XPablo-97/ses-hospedajes`). **Sin licencia no hay permiso de uso: para Globant son LECTURA, no base.**
 La base utilizable del plano son los **cinco MIT** y, si se acepta copyleft servido aparte, `pvilas`.
+
+## El plano del CÓDIGO DE BARRAS DE LA TARJETA DE EMBARQUE (`BCBP` · IATA Resolution 792) — 2026-12-14, pasada 62
+
+**Por qué está en el fichero de agentes.** Un agente de viaje que *lee* el pase del usuario, *reemite* uno
+tras un cambio de vuelo o *verifica* un embarque necesita un códec de BCBP como **herramienta**, no como
+texto. Las filas de abajo son esa capa de herramientas, **con la licencia leída POR BYTES del árbol
+clonado**, no del badge. **28 árboles clonados (`--depth 1`, `timeout 120`), ningún código de terceros
+ejecutado — 31.ª pasada consecutiva, y es política.**
+
+| Repositorio | Lenguaje | Licencia (leída por bytes) | ★ | Qué es, medido | Conformidad de los pases que entrega |
+|---|---|---|---|---|---|
+| [georgesmith46/bcbp](https://github.com/georgesmith46/bcbp) | JavaScript | **MIT**, 1.088 B `4243904454c1` | 65 | **El cubo del plano**: codifica y decodifica; `main` + `types`; al menos 3 proyectos aguas abajo lo citan | **8/10 = 80 %** |
+| [adamfisher/IATA.BarCodedBoardingPass](https://github.com/adamfisher/IATA.BarCodedBoardingPass) | C# | ⚠️ **MIT SÓLO EN EL `.csproj`** — **no hay fichero `LICENSE`** | 2 | Cubre **hasta la versión 8**, ítems condicionales y datos de seguridad; `PackageId` + `Version 2026.10.12` | **16/18 = 89 %** |
+| [jandauz/boarding-pass](https://github.com/jandauz/boarding-pass) | Go | **MIT**, 1.070 B `3ef9c41f017b` | 5 | El corpus de prueba más completo del plano: **82 vectores**, con un directorio `testdata/errors/` | **78/82 = 95 %** |
+| [martinmroz/iata_bcbp](https://github.com/martinmroz/iata_bcbp) | Rust | **MIT**, 1.095 B `dd4f99fca394` | 6 | Parser de biblioteca, `Cargo.toml` con nombre y `1.0.0`; tiene hermano FFI para enlazar desde C | **13/15 = 87 %** |
+| [invliD/BoardingPassKit](https://github.com/invliD/BoardingPassKit) | Swift | **MPL-2.0**, 16.725 B `1f256ecad192` | 15 | `Package.swift` con `.library` + `podspec`. **100 % de conformidad** y **último commit de 2022** | **15/15 = 100 %** |
+| [anomaddev/BoardingPassKit](https://github.com/anomaddev/BoardingPassKit) | Swift · Node · Go | **MIT**, 1.073 B `6fd2e2078786` | 12 | Monorepo multi-lenguaje **activo** (commit de 2026-11-15); mismo nombre que el anterior y **sin relación entre ellos** | **13/16 = 81 %** |
+| [ncredinburgh/iata-parser](https://github.com/ncredinburgh/iata-parser) | Java | **Apache-2.0**, 10.141 B `c8858a5a7644` ⚠️ **sin apéndice** | 34 | El único que **nombra la Resolution 792 en su descripción**; `pom.xml`, empaquetado `jar` | **8/12 = 67 %** |
+| [nielstron/BCBPParser](https://github.com/nielstron/BCBPParser) | Kotlin | **MIT**, 1.066 B `15944c6e1868` | 1 | `maven-publish` + `group = de.nielstron` + `version 0.2.1`; corpus de grupos de embarque | **13/17 = 76 %** |
+| [BB-Computerteknikk-AS/BCBPSharp](https://github.com/BB-Computerteknikk-AS/BCBPSharp) | C# | **MPL-2.0**, 16.725 B `1f256ecad192` | 2 | `PackOnBuild` + `PackageVersion 1.0.2`; de una empresa noruega | **6/7 = 86 %** |
+| [sfomuseum/go-bcbp](https://github.com/sfomuseum/go-bcbp) | Go | ⚠️ **BSD-3 con preámbulo propio**, 1.689 B `fb6682fc96ae` — la API la badgea `NOASSERTION` | 1 | Del **museo del aeropuerto de San Francisco**; usable con atribución a la Ciudad | **6/8 = 75 %** |
+| [cluny85/bcbp-parser](https://github.com/cluny85/bcbp-parser) | JavaScript | **Apache-2.0**, 11.357 B `c71d239df917` | 9 | `name` + `version 0.0.5` + `main`; pequeño y correcto | **4/4 = 100 %** |
+| [abdelrhmanhesham1/gate-buddy-backend](https://github.com/abdelrhmanhesham1/gate-buddy-backend) | JavaScript | 🔴 **NO HAY FICHERO DE LICENCIA** | 0 | **El único AGENTE propiamente dicho del plano**: *«AI-powered airport companion»*, 40+ endpoints REST con parseo BCBP | 🔴 **0/2 = 0 %** |
+
+🔴 **Lo que NO se debe importar, y por qué, con el nombre delante.**
+`abdelrhmanhesham1/gate-buddy-backend` **no tiene licencia**: sin permiso no hay uso, es **LECTURA**.
+`adamfisher/IATA.BarCodedBoardingPass` declara MIT **en el `.csproj` y en ningún fichero** ⇒ **consúmase el
+paquete NuGet, que lleva la licencia; NO se copie el código del repositorio, que no la lleva.**
+`invliD/BoardingPassKit` está impecable pero **lleva cuatro años sin un commit**: es base para leer, no
+dependencia para producción.
+
+🥇 **La base utilizable para Globant son los SEIS MIT** (`georgesmith46`, `jandauz`, `martinmroz`,
+`anomaddev`, `nielstron`, y `adamfisher` **vía paquete**), **los dos Apache-2.0** (`cluny85`,
+`ncredinburgh`), y **la BSD-3 de San Francisco** si se acepta la atribución a la Ciudad. Las dos MPL-2.0
+son usables como dependencia **servida aparte**, con la obligación por fichero.
+
+🥇🥇 **El dato de venta que ninguna de estas filas dice por sí sola, y que es el resultado de la pasada:**
+*el códec que se elija importa menos que DÓNDE acaban sus pases malos.* Las bibliotecas de esta tabla
+guardan sus cadenas inválidas en `testdata/errors/`; el agente de la última fila publica la suya **en su
+propia documentación de API**. Ver `intel/trends.md` → §460 (`R62-1`).

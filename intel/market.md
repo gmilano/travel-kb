@@ -2806,6 +2806,32 @@ policía — **otro obligado, otro estatuto** (obligación 9: nómbrese el estat
   `R61-1` viaja entera: **donde la plataforma sólo comprueba que el campo no esté vacío, la calidad del
   dato es la del integrador más descuidado.** Con agentes reservando entre el 15 % y el 50 % de los
   billetes, **el integrador más descuidado deja de ser una anécdota y pasa a ser un porcentaje.**
+#### Añadido 2026-12-14 (pasada 62) — el códec de la tarjeta de embarque, visto desde North America: la región donde vive la BIBLIOTECA
+
+- **El recuento, con el instrumento declarado.** De los **28 árboles** del plano `BCBP`, **10 se sitúan en
+  North America** por el desfase horario UTC del último commit, corroborado donde hay prueba adicional:
+  `adamfisher` (−0400), `amandeep-oss` (−0500, correo `amandeep.ca`), `anomaddev` (−0600), `invliD` (−0700),
+  `jandauz` (−0400), `martinmroz` ×2 (−0700 / −0400), **`sfomuseum` ×2 (−0800, y la licencia lo dice en
+  texto: *City and County of San Francisco, acting by and through its Airport Commission*)** y
+  `wanderwildwood` (−0500). ⚠️ **El desfase horario sitúa una MÁQUINA en un momento, no una nacionalidad:
+  el autor de `invliD` tiene nombre alemán y commitea en −0700. Es exactamente la unidad correcta para
+  preguntar dónde hay capacidad de integración, y se declara como tal.**
+- 🥇 **La región concentra la AMBICIÓN DE BIBLIOTECA.** **7 de los 10** son biblioteca por evidencia
+  estructural, y entre ellos están **el corpus de referencia del plano** (`jandauz`, 82 vectores con sus
+  inválidos separados en `testdata/errors/`), **el único par biblioteca + enlace FFI** (`martinmroz`) y
+  **el único mantenedor institucional, que es un museo de aeropuerto** (`sfomuseum`).
+- **Adopción, de fuente secundaria y así se cita.** Deloitte sitúa en **cerca de una cuarta parte** los
+  viajeros estadounidenses que ya usan IA generativa para planificar; una encuesta de marzo de 2026 da
+  **64 %** de uso de plataformas de IA entre quienes usan IA, con **74 %** en *millennials* y **27 %** en
+  *boomers* (duplicado desde 2024). ⚠️ **Encuestas de parte interesada, no medición.**
+- **Regulación:** sigue sin haber norma específica de IA de viaje; el movimiento es **federal y
+  horizontal** (recomendaciones legislativas de la Casa Blanca para un marco único, marzo de 2026).
+  🔴 **Y para ESTE plano no hay regulador en absoluto: la puerta la fija IATA y el castigo es comercial.**
+- 🎯 **Posicionamiento Globant:** aquí el encargo **no** es escribir un parser —hay siete en la región y
+  seis son MIT—, es **la compuerta de conformidad y la cuarentena delante del emisor**. La región ya produce
+  las bibliotecas; lo que no produce es la disciplina de que **el pase inválido vaya a `errors/` y no a la
+  documentación de API**. Ver `compose/patterns.md` → `Patrón 71`.
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -5578,6 +5604,33 @@ un humano puede descargar el deber a mano y a escala.**
   **validación en origen** del identificador en los tres. Y hay un argumento comercial exacto:
   **el esquema español acepta un número de documento imposible** (`maxLength=15`, sin patrón), de modo que
   **la calidad del registro la pone el integrador o no la pone nadie** (`R61-1`).
+#### Añadido 2026-12-14 (pasada 62) — el códec de la tarjeta de embarque, visto desde EMEA: la región más POBLADA del plano y la de mayor dispersión
+
+- **El recuento.** **12 de los 28 árboles** se sitúan en EMEA, la cifra más alta de las cuatro regiones:
+  `georgesmith46` (+0100, **el cubo del plano, con tres proyectos aguas abajo que lo citan**),
+  `ncredinburgh` (+0000, **NCR Edinburgh**, el más estrellado del plano con 34★),
+  `nielstron` (+0200, correo `inf.ethz.ch`, Suiza), `BB-Computerteknikk-AS` (+0200, el sufijo *AS* es la
+  forma societaria noruega), `bgalek` (+0200, correo `allegro.pl`, Polonia), `cluny85`, `menepet`,
+  `remkostas`, `shooshx` (+0200), `johny-c` (+0100), `ThatDesert` (+0000) y
+  `abdelrhmanhesham1` (+0300, el único **agente** del plano).
+- 🥇🥇 **Y es la región donde la dispersión de calidad es máxima, que es el dato vendible:** conviven
+  `cluny85` con **4/4 = 100 %** de conformidad y `abdelrhmanhesham1` con **0/2 = 0 %**; `georgesmith46` con
+  80 % y `menepet` —que se llama *parser*, declara `version: 1.1.0` y apunta su `main` a **`index.html`**—
+  con **33 %**. **Misma región, mismo formato, misma puerta: del 0 % al 100 %.**
+- 🥇 **El control de linaje de la pasada atraviesa esta región:** `adamfisher` (North America) **portó** su
+  biblioteca desde `menepet` (EMEA) y pasó de **33 % a 89 %**. ⇒ **El código de EMEA viajó; la ambición no.**
+- **Adopción y regulación, de fuente secundaria.** El estudio EMEA de Marriott Bonvoy (más de **22.000**
+  adultos, **11 mercados**) da **más de la mitad** de viajeros que ya usaron IA para planificar y **50 %**
+  abiertos a reservar con ella; entre hoteleros los frenos son **privacidad 46 %, coste 42 %, integración
+  con sistemas heredados 40 %**. El marco sigue siendo **el AI Act**, con las *Guidelines on Transparency
+  Obligations for AI Systems* de la Comisión (julio de 2026) citadas en la cobertura del sector. La
+  inversión en *startups* europeas de IA de viaje fue de **158 M USD** en los tres primeros trimestres de
+  2026, **más del 20 %** del capital riesgo europeo revelado del año. ⚠️ **Cifras de encuesta de marca y de
+  cobertura de evento.**
+- 🎯 **Posicionamiento Globant:** EMEA es donde **ya está el cimiento y falta el suelo**. El encargo natural
+  es **normalizar la calidad entre integradores de una misma cadena**: compuerta común, corpus de vectores
+  compartido y auditado, y la regla de cuarentena. **El hueco es de gobierno del dato, no de biblioteca.**
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -8124,6 +8177,33 @@ on-plane y uno falso positivo.**
   India, Japón, Tailandia y Singapur con **formato, obligado y canal distintos en cada uno**, y
   **ninguno publica un esquema reutilizable**. El entregable es el **adaptador por país con validación en
   origen**: el `Patrón 70` con una tabla de identificadores por jurisdicción en vez de la letra del DNI.
+#### Añadido 2026-12-14 (pasada 62) — el códec de la tarjeta de embarque, visto desde APAC: seis árboles, y ninguno es biblioteca de referencia
+
+- **El recuento.** **6 de los 28 árboles**: `satvikpadhiyar` (+0530, correo `razorpay.com`, India),
+  `asadtariq96` (+0500), `b1n23` (+0800), `cornjosh` (+0800), `mlfunston` (+0800) y
+  **`eng60377` (+0800, correo `OIS26046.rp.edu.sg` — Republic Polytechnic de Singapur, prueba primaria)**.
+- 🔴 **Y el perfil es el contrario al de North America: de los seis, CINCO son transporte** —un generador
+  web, un escáner, una herramienta en línea, una aplicación de OCR y un trabajo de curso— **y el único que
+  cuenta como biblioteca, `mlfunston/node-red-contrib-iata-bcbp`, es un ENVOLTORIO declarado del paquete de
+  `georgesmith46` (EMEA)**, lo dice su propio README en tres sitios. ⇒ **La región consume el plano; no lo
+  cimenta.** **Hueco declarado: no encontré en APAC ninguna implementación de referencia del formato.**
+- 🥇 **Dos piezas de la región que sí son el hallazgo de oferta y no ruido:**
+  `satvikpadhiyar/boarding-pass-generator` **conserva en su `package.json` el nombre del andamio del que se
+  clonó** (`site-creator-vinext-starter`, `private: true`) y entrega **0 cadenas BCBP**; `cornjosh/one-boarding`
+  (MIT, 1.066 B) **declara su dependencia de `georgesmith46/bcbp` en cuatro idiomas** y aun así entrega
+  **0 cadenas propias**. **El manifiesto delata la ambición mejor que el README.**
+- **Adopción, de fuente secundaria y de parte interesada.** Booking.com da **64 %** de viajeros APAC usando
+  IA al planificar o durante el viaje; Expedia da **79 %** de empresas de viaje de la región usando IA hoy y
+  **97 %** con intención de usarla; Trip.com reporta un crecimiento interanual del **~400 %** en volumen de
+  pedidos asistidos por IA, y Fliggy publicó una *skill* de viaje para agentes. ⚠️ **Todo de plataformas con
+  interés comercial directo.**
+- **Regulación:** 🔴 **hueco declarado y no rellenado —tercera pasada consecutiva—: no encontré marco de IA
+  específico de viaje por país en APAC.** Lo único firme es antimonopolio y no de IA (la sanción de la SAMR
+  china a Trip.com Group, julio de 2026). **Y para este plano no hay regulador en ninguna región.**
+- 🎯 **Posicionamiento Globant:** APAC es la región con **más consumo y menos cimiento**, y eso define el
+  encargo: **no escribir otro generador, sino poner la compuerta en el lado del consumo** —escáner de puerta,
+  app de aerolínea, superapp— donde un pase malformado ya llegó y hay que decidir qué se hace con él.
+
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -10838,6 +10918,39 @@ evidencia de dentro de la región.**
   en la norma española: está en **validar el identificador antes de enviarlo**, y eso se vende igual en
   México, Colombia o Brasil el día que publiquen un servicio. **Lo que esta pasada demuestra es que el
   validador NUNCA lo pone el regulador** (`R61-1`): lo pone el integrador, o no lo pone nadie.
+#### Añadido 2026-12-14 (pasada 62) — el códec de la tarjeta de embarque, visto desde LATAM: CERO árboles, y el control está dentro de la región
+
+- 🔴 **El cero, dicho sin adornos: de los 28 árboles del plano `BCBP`, NINGUNO se sitúa en LATAM.** Ni por
+  desfase horario, ni por dominio de correo, ni por espacio de nombres de manifiesto. **`62-P7` predijo
+  «LATAM ≤ 1» y mide 0.**
+- 🥇🥇 **Y el cero va con su CONTROL INTRA-REGIÓN, porque un cero sin control es un silencio, no un
+  hallazgo** (obligación 11). El token castellano **`tarjeta de embarque` devuelve 4 repositorios**, y aquí
+  está el listado crudo completo: `lfelipemarin/AirUsProf` **4★ sin licencia**,
+  `number948/Check-In_Simulator` **1★ sin licencia**, `aguilabarbi/Resumen-de-Vuelo` **0★ sin licencia** y
+  `ShaoranLi4/airline-checkin-api` **0★ sin licencia** (Java/Spring). **Los cuatro construyen simuladores de
+  check-in y de interfaz de embarque. NINGUNO toca el código de barras.**
+  ⇒ **La capacidad existe y está demostrada dentro de la región: hay gente construyendo sistemas de
+  embarque en castellano. Lo que no existe es el CÓDEC.** Es el mismo patrón exacto que la pasada 61 midió
+  con `hospedajes` = 467 repositorios y cero en plano: **no falta capacidad ni cultura de publicación —
+  falta la capa de máquina.**
+- 🔴 **El token alemán `bordkarte` devuelve 0 y el acrónimo `bcbp` devuelve 94.** ⇒ **El plano habla un solo
+  idioma y es el acrónimo**, lo que explica parte del cero regional sin excusarlo: **un equipo que busque el
+  componente por su nombre en castellano no lo encuentra.**
+- **Adopción, de fuente secundaria.** Un estudio patrocinado por Booking.com sitúa a LATAM **primera del
+  mundo en familiaridad con IA, 89 %**; MarketsandMarkets proyecta la IA en turismo de la región creciendo
+  al **25,9 % anual** (≈93,7 M USD en 2024 → ≈372,6 M USD en 2029). Actores concretos y verificables en
+  prensa sectorial: **MINCETUR y PROMPERÚ** con asistente en `Peru.travel` (abril de 2026), el asistente con
+  geolocalización de la app de viajes de **Chile**, el agente de planificación de **LATAM Airlines** y el
+  empuje de viajes de **Rappi**. ⚠️ **Proyección de consultora y cobertura sectorial, citadas como dirección
+  y no como magnitud.**
+- **Regulación:** 🔴 **hueco declarado y no rellenado: no encontré norma de IA específica de viaje por país
+  en LATAM.** No se incorpora nada que no se haya podido verificar.
+- 🎯 **Posicionamiento Globant, y es el más concreto de las cuatro regiones precisamente por el cero:** la
+  región tiene **el consumidor** (aerolíneas, superapps, turismo estatal) y **no tiene el componente**.
+  El encargo es **construir el códec y la compuerta como producto regional** —hay seis implementaciones MIT
+  para partir, ninguna propia— y **documentarlo en castellano y portugués**, que es literalmente el hueco
+  que `bordkarte` = 0 y `tarjeta de embarque` = 4 dejan medido.
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -13634,3 +13747,67 @@ duodécima pasada consecutiva.
   Trip.com): son **fuente secundaria o dato de compañía** y se citan como dirección, nunca como magnitud.
 - 🔴 **Hueco declarado y no rellenado:** no encontré norma de IA específica de viaje por país en APAC, ni
   fuente primaria para las dos afirmaciones de `nomadlawyer.org` sobre la FTC. **Se dejan fuera.**
+
+## Market size — addendum de la pasada 62 (códec de tarjeta de embarque, `BCBP` · IATA Resolution 792)
+
+🔴 **No hay cifra de mercado para este plano, y decirlo es el dato.** Un códec de BCBP no es una línea de
+gasto: es un componente de 1.000 a 16.000 bytes de licencia dentro del DCS de una aerolínea o de la puerta
+de embarque de un aeropuerto. **Las cuatro fuentes primarias que lo dimensionarían están bloqueadas desde
+este entorno** (`G62-1`), así que **no se publica ninguna magnitud propia de este plano.**
+
+**Lo que sí se puede dimensionar, y se cita como dirección y no como magnitud, es el CONTEXTO en el que el
+componente se vende:**
+
+- **El volumen de la obligación es el volumen del tráfico aéreo**, y el pase es por pasajero y por tramo:
+  es el artefacto de cumplimiento con más instancias por unidad de tiempo de todo este KB.
+- **Adopción agéntica, que es lo que pone el códec en el camino crítico.** IATA (*Global Passenger Survey*
+  2026) da **31 %** de viajeros que usarán IA para planificar y reservar en 2026; en la Phocuswright
+  Conference 2026 se proyectó que **los agentes podrían reservar entre el 15 % y el 50 % de los billetes
+  aéreos en dos años**. ⚠️ **Proyección de conferencia y encuesta sectorial, no medición.**
+- 🥇 **La consecuencia operativa, que sí está medida en esta pasada y es lo que se factura:** cuando un
+  agente, y no una persona, es quien lee y reemite el pase, **un pase malformado deja de ser un incidente de
+  mostrador y pasa a ser un porcentaje**. Y el **61 % de las cadenas que entregan los artefactos de un solo
+  uso del plano no son conformes.**
+
+## Puntero regional — pasada 62
+
+**Las cuatro inserciones regionales de esta pasada viven DENTRO del ancla `## Opportunities by region`**,
+una por región, al nivel `####` y al final de cada bloque:
+
+| Región | Árboles del plano situados ahí | Qué dice la inserción |
+|---|---|---|
+| **North America** | **10 de 28** (7 de ellos BIBLIOTECA) | La región produce las bibliotecas y el corpus de referencia; falta la disciplina de cuarentena |
+| **EMEA** | **12 de 28**, la más poblada | Está el cimiento (`georgesmith46`, `ncredinburgh`) y falta el suelo: del 0 % al 100 % de conformidad en la misma región |
+| **APAC** | **6 de 28**, cinco de ellos TRANSPORTE | Consume el plano y no lo cimenta; el único «biblioteca» es un envoltorio declarado de EMEA |
+| **LATAM** | 🔴 **0 de 28** | Cero con **control intra-región**: `tarjeta de embarque` = 4 repositorios de check-in, ninguno toca el código de barras |
+
+**Instrumento de situación, declarado:** desfase horario UTC del último commit del clon, corroborado con
+dominio de correo, sufijo societario y espacio de nombres del manifiesto, y con **prueba primaria en dos
+casos** (`sfomuseum` por el texto de su licencia, `eng60377` por el dominio `rp.edu.sg`).
+⚠️ **Sitúa una máquina en un momento, no una nacionalidad.** Se usa porque el endpoint `users/{login}` de
+la API **está bloqueado en esta sesión** (`G62-2`) y porque es la unidad correcta para preguntar dónde hay
+capacidad de integración.
+**Re-derivado con `assert` tras escribir: 4/4 bloques dentro del ancla, 4/4 al nivel `####`, 0 fuera.**
+
+## Citabilidad y huecos — addendum de la pasada 62
+
+- ✅ **Citable como PRIMARIO, porque son bytes leídos de un clon:** las 28 asignaciones de población, las
+  230 cadenas BCBP extraídas y su conformidad, las 15 longitudes y hashes de licencia, los desfases
+  horarios, y las tres declaraciones de linaje (`adamfisher` → `menepet`, `mlfunston` → `georgesmith46`,
+  `cornjosh` → `georgesmith46`), que están escritas por sus autores en sus propios README.
+- ⚠️ **Citable como SECUNDARIO y así marcado:** todas las cifras de adopción regional (Deloitte, Marriott
+  Bonvoy, Booking.com, Expedia, IATA GPS, Phocuswright, Simon-Kucher, MarketsandMarkets) y la cobertura de
+  actores por región. **Son encuestas de parte interesada o proyecciones de consultora.**
+- 🔴 **`G62-1`, DÉCIMA pasada consecutiva sin fuente primaria de normalizador o regulador, y aquí duele
+  especialmente porque el objeto medido ES un formato:** los cuatro hosts probados —`www.iata.org`,
+  `guides.iata.org`, `store.iata.org`, `www.icao.int`— devuelven los cuatro **403 `connect_rejected`** de la
+  política de red de la sesión. **El diseño de campos de la Resolution 792 usado en los cinco controles se
+  reconstruyó desde implementaciones y desde la documentación de un paquete de terceros, NO desde la norma.**
+  🥇 **Un solo host en la lista permitida convertiría los cinco controles de esta pasada de reconstruidos a
+  verificados.**
+- 🔴 **`G62-2`, nuevo:** el endpoint `users/{login}` de la API de GitHub **está bloqueado en esta sesión**
+  (*«sessions are bound to their configured repositories»*). La geografía del integrador **no se puede leer
+  del perfil** y hubo que derivarla de los clones.
+- 🔴 **Huecos declarados y NO rellenados:** no encontré marco de IA específico de viaje por país **ni en
+  APAC ni en LATAM**; no encontré **ninguna implementación de referencia del formato en APAC ni en LATAM**;
+  y no pude verificar **ninguna** de las 28 implementaciones contra el texto de la norma.

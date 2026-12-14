@@ -13,6 +13,53 @@ updated: 2026-12-14
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
 
+## 2026-12-14 — pasada 62 (plano del CÓDIGO DE BARRAS DE LA TARJETA DE EMBARQUE, `BCBP` · IATA Resolution 792): la ambición no cambia cuántas veces te equivocas, cambia DÓNDE vive el error
+
+**Lo nuevo de la semana.** La nominación de la 61 pedía *un plano, una puerta, y DOS POBLACIONES DE
+INTEGRADORES sobre la MISMA puerta —biblioteca contra transporte—, midiendo la calidad del valor
+entregado*, para separar **el suelo que pone la puerta** del **techo que pone el integrador**. El código de
+barras de la tarjeta de embarque lo da con la puerta **constante por construcción**: una especificación, un
+lector de aeropuerto, una consecuencia. 🔴 **Precio declarado antes de medir: este plano NO TIENE REGULADOR
+ESTATUTARIO. La puerta la fija IATA y el castigo es comercial, no sancionador.**
+
+**28 árboles clonados, 15 biblioteca y 13 transporte, asignados por EVIDENCIA ESTRUCTURAL escrita en el
+sobre antes de mirar** (manifiesto publicable con nombre, versión y API exportada, con el código BCBP
+dentro de la unidad empaquetada), nunca por la descripción:
+
+| Población | Cadenas BCBP entregadas | Conformes | *Pooled* | IC 95 % | Repos a 0 % |
+|---|---|---|---|---|---|
+| **BIBLIOTECA** | 212 | 183 | **86,3 %** | 81,0–90,3 | **0 de 13** |
+| **TRANSPORTE** | 18 | 7 | **38,9 %** | 20,3–61,4 | **3 de 8** |
+
+🟢🟢 **`62-P2` predijo ≥25 pp y mide +47,4 pp, con los intervalos SIN SOLAPAR.** Quitando entero el árbol
+que aporta 82 de las 212 cadenas, el brazo de biblioteca sigue en **81,4 %**.
+
+🥇🥇🥇 **Pero el hallazgo no es la brecha: es el PERFIL DE FALLO.** La biblioteca falla en `C5`, el campo
+hexadecimal que declara el tamaño del bloque condicional —**el único cálculo real que tiene el formato**—
+y **7 de sus 29 cadenas malas viven en rutas que se llaman `testdata/errors/` o `tests/invalid_input.rs`**:
+son fixtures inválidas a propósito, contadas en su contra. El transporte falla en `C3` y `C4` —**el pase no
+llega a 60 caracteres, o la fecha no es una fecha**— y sus cadenas malas viven **en una colección de
+Postman, en un `API_DOCUMENTATION.md` y en un `index.html` de demo.**
+⇒ **`R62-1`: la ambición del artefacto no cambia cuántas veces se equivoca el integrador; cambia si el
+valor equivocado queda EN CUARENTENA o se PUBLICA.**
+
+🥇🥇 **El control intra-linaje, que salió de leer los README y no de diseñarlo:**
+`adamfisher/IATA.BarCodedBoardingPass` dice que **portó** `menepet/iata-barcode-js-parser`. Mismo código de
+origen, misma puerta: **menepet 2/6 = 33 % contra adamfisher 16/18 = 89 %. +56 pp por la ambición sola.**
+Y `menepet` se llama *parser* con `version: 1.1.0`, pero su **`main` apunta a `index.html`.**
+
+🔴🔴 **El defecto de sonda de la pasada, y el tercer arreglo fue PEOR que el fallo.** Para matar un trazado
+vectorial superviviente añadí un filtro *derivado de la propia Resolution 792* («el indicador de billete
+electrónico va en el índice 22»). **Es cierto por norma — y al aplicarlo el brazo TRANSPORTE saltó de
+36,8 % a 54,5 %, porque borró exactamente los pases malformados que eran el hallazgo:** un pase
+**desalineado** falla ese filtro **precisamente porque está mal construido**. 🔧 **Ley nueva y permanente:
+un criterio de extracción jamás se deriva de la especificación contra la que se mide la conformidad.**
+
+- 🥇🥇 **La línea que se vende sola:** *el ejemplo de tarjeta de embarque que `gate-buddy` publica en su
+  propia documentación de API mide 55 caracteres y termina en puntos suspensivos; su colección de Postman
+  envía uno de 57 sin fecha de vuelo. El estándar exige 60 exactos. Quien copie el ejemplo documentado
+  emite un pase que ningún lector puede leer, y el backend lo acepta.*
+
 ## 2026-12-14 — pasada 61 (plano del REGISTRO DOCUMENTAL DE VIAJEROS, RD 933/2021 · SES.HOSPEDAJES): una puerta que valida no sube la MEDIA, borra la COLA
 
 **Lo nuevo de la semana, y vuelve a refutar mi propio sobre.** La nominación de la 60 pedía *un plano, un

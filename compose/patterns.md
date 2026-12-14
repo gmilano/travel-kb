@@ -8745,3 +8745,57 @@ en **Alemania** (`meldeschein`, 4 repos, `omniboost/go-avs-meldeschein` MIT) y e
 solo repositorio, una extensión de Chrome sin licencia**). ⚠️ **En LATAM y en North America no hay deber de
 transmisión que conectar** — el patrón se vende allí como **integridad del identificador en la reserva**,
 no como cumplimiento.
+
+## Patrón 71 — Compuerta de conformidad BCBP delante del emisor, y cuarentena para los pases inválidos
+
+**Problema que resuelve, medido en la pasada 62 y no supuesto.** En el plano del código de barras de la
+tarjeta de embarque, **el 61 % de las cadenas que entregan los artefactos de un solo uso no son conformes**
+(7 de 18), y **no fallan en lo sutil: fallan en la longitud y en la fecha**. Peor: esas cadenas viven en la
+colección de Postman, en el `API_DOCUMENTATION.md` y en el `index.html` de demo — **exactamente los sitios
+de donde copia un cliente.**
+
+**Receta concreta, con los repositorios nombrados.**
+
+1. **Códec.** Tómese **uno** según la pila, todos verificados por bytes en esta pasada:
+   - Node/TypeScript → [`georgesmith46/bcbp`](https://github.com/georgesmith46/bcbp) (MIT, 1.088 B) — es el
+     cubo del plano y el que más proyectos aguas abajo tiene.
+   - Go → [`jandauz/boarding-pass`](https://github.com/jandauz/boarding-pass) (MIT, 1.070 B) — **y tómese
+     también su `testdata/`, que es el mejor corpus del plano: 82 vectores con los inválidos separados.**
+   - JVM → [`ncredinburgh/iata-parser`](https://github.com/ncredinburgh/iata-parser) (Apache-2.0) o
+     [`nielstron/BCBPParser`](https://github.com/nielstron/BCBPParser) (MIT) en Kotlin.
+   - .NET → **el paquete NuGet** de [`adamfisher/IATA.BarCodedBoardingPass`](https://github.com/adamfisher/IATA.BarCodedBoardingPass),
+     **nunca el código del repositorio**: la licencia MIT está en el `.csproj`, no en un fichero.
+   - Swift/iOS → [`anomaddev/BoardingPassKit`](https://github.com/anomaddev/BoardingPassKit) (MIT, activo)
+     antes que `invliD/BoardingPassKit` (MPL-2.0, parado desde 2022).
+2. **Compuerta, delante del emisor y no detrás.** Cinco controles, que son los que esta pasada usó y que
+   caben en veinte líneas: `C1` código de formato `M`; `C2` número de tramos `1`–`9`; `C3` **bloque
+   obligatorio de 60 caracteres exactos** (23 únicos + 37 por tramo); `C4` **fecha juliana en `001`–`366`**;
+   `C5` **el campo hexadecimal de los índices 58–59 iguala la longitud real del bloque condicional**.
+   🥇 **`C5` es el único cálculo real del formato y es donde fallan las bibliotecas; `C3` y `C4` son el
+   suelo y es donde falla todo lo demás. Una compuerta que sólo mira `C3` y `C4` ya recoge 13 de los 18
+   fallos del brazo de transporte.**
+3. **Cuarentena, que es la parte que nadie monta.** Los pases que no pasen la compuerta **van a un
+   directorio o una tabla que se llame `errors/`**, con el control que falló, y **jamás a la documentación
+   ni a una colección de Postman.** Esto no es higiene: **es, literalmente, lo único que distingue a las
+   bibliotecas del plano de los transportes** (§460, `R62-1`).
+4. **Vectores de prueba, auditados antes que el código.** `adamfisher` declara que **portó** `menepet` y que
+   **toma sus pases de ejemplo de `georgesmith46` y `anomaddev`**. ⇒ **En un plano de conformidad lo que se
+   propaga entre equipos son los VECTORES, no el parser** (`R62-2`), así que **un conjunto de fixtures
+   heredado trae puntos ciegos heredados. Audítense los vectores del cliente antes que su código.**
+5. **Capa de agente.** Si el encargo es un asistente de viaje que lee el pase del usuario, el códec se
+   expone como **herramienta determinista** y la compuerta **dentro de la herramienta**, no en el prompt.
+   El único agente del plano, [`gate-buddy-backend`](https://github.com/abdelrhmanhesham1/gate-buddy-backend),
+   hace lo contrario y por eso entrega **0 de 2 pases conformes** — 🔴 **y además no tiene licencia: se lee,
+   no se importa.**
+
+**Lo que este patrón NO promete.** No promete cumplimiento de la Resolution 792: **el texto de la norma no
+es accesible desde este entorno y ninguna de las 28 implementaciones pudo compararse contra el original
+(`G62-1`).** Promete **conformidad estructural contra cinco controles escritos, versionados y con sus
+propios casos de prueba positivos y negativos** — que es una mejora medible, no una garantía, y así hay que
+venderla.
+
+⚠️ **Y una advertencia de sonda para quien implemente esto:** un carácter `M` seguido de un dígito es a la
+vez el código de formato de IATA y el comando `moveto` de SVG. **Si se extraen pases de un repositorio con
+una expresión regular, los logotipos vectoriales y los hashes base64 de los ficheros de bloqueo entran como
+si fueran pases** — en esta pasada falsearon **1.244 de 1.474 cadenas**. **Fíltrese por PROCEDENCIA del
+fichero, nunca por una regla sacada de la propia especificación** (§463).

@@ -2975,3 +2975,32 @@ dato del huésped se convierte en una obligación con plazo (24 h) y sanción**.
 `check-in` del PMS, normalice el documento y **valide la letra de control antes de enviar** convierte un
 trámite en un control de calidad — y, como demuestra `R61-1`, **ese validador no lo pide el regulador: lo
 tiene que poner el integrador.** Ver `compose/patterns.md` → `Patrón 70`.
+
+## Dónde se enchufa un códec de tarjeta de embarque en una vertical real — 2026-12-14, pasada 62
+
+**El punto de enchufe, medido y no opinado.** El pase de embarque no se genera en el PMS ni en el motor de
+reservas: lo emite el **DCS (Departure Control System)** y lo leen el móvil del pasajero, la puerta de
+embarque y cualquier agente que el viajero use en medio. **Ese «en medio» es el hueco facturable**, porque
+las tres plataformas verticales que un estudio hereda en un encargo —PMS hotelero, motor de reservas,
+fiscalización— **no tocan el pase**, y el códec que sí lo toca es una biblioteca de 1 KB de licencia.
+
+| Plataforma vertical | Licencia | Estado verificado | Qué se le monta encima con el plano de esta pasada |
+|---|---|---|---|
+| [Qloapps/QloApps](https://github.com/Qloapps/QloApps) | **OSL-3.0** (recíproca, **ni MIT ni Apache**) | ✅ `ls-remote` resuelve | PMS + motor de reserva hotelero. **No emite pases**: el enganche es el itinerario del huésped, no el embarque |
+| [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | **AGPL-3.0** | ✅ resuelve | PMS de hotel y alquiler corto. ⚠️ **AGPL: ofrecerlo como servicio obliga a devolver las modificaciones** |
+| [TelivityAI/haip](https://github.com/TelivityAI/haip) | **Apache-2.0**, 10.760 B — ⚠️ **sin apéndice** (`R61-5`) | ✅ resuelve | PMS autoalojado completo. El Apache de aquí **no mide 11.357 B**: otra instancia, no otra licencia |
+| [MewsSystems/fiscalizations](https://github.com/MewsSystems/fiscalizations) | **MIT** | ✅ resuelve | Facturación fiscal hotelera. **Es cumplimiento real, no plataforma** |
+| [KDE/itinerary](https://github.com/KDE/itinerary) | badge `NOASSERTION`, **no leída por bytes** | ✅ resuelve | 🥇 **El consumidor vertical del plano**: gestiona itinerario *y* pases de embarque. Es el ejemplo de referencia de qué significa «leer el pase del usuario» en producto |
+| [minical/minical](https://github.com/minical/minical) | — | 🔴 **MUERTO** | **No usar.** Lo siguen listando varias guías de PMS open source |
+
+🎯 **La recomendación operativa, y sale de la medición de esta pasada, no de la opinión.** En un encargo de
+aerolínea o de aeropuerto, el componente que se escribe **no es el parser —hay nueve y seis son MIT—** sino
+**la compuerta de conformidad delante del emisor**: 60 caracteres exactos, fecha juliana en rango y el campo
+hexadecimal de tamaño condicional cuadrado. 🥇 **Porque lo que mide esta pasada es que el fallo caro no está
+en el códec: está en los pases de ejemplo que el equipo publica en su documentación y que sus clientes
+copian.** Ver `compose/patterns.md` → `Patrón 71`.
+
+🔴 **Lo que NO conviene prometer aquí:** que un códec open source «cumple la Resolution 792». **Ninguno de
+los 28 árboles pudo verificarse contra la norma: IATA no publica el texto de forma accesible y los cuatro
+hosts primarios están bloqueados desde este entorno (`G62-1`).** Lo que sí se puede prometer, porque está
+medido, es **conformidad estructural contra un conjunto de controles explícito y versionado.**

@@ -10036,3 +10036,375 @@ documento de viaje (MRZ 21, 9303 17, passport 97 apariciones), que está medido 
   publica como oferta, se indexa como oferta, aparece en la búsqueda del deber como oferta — y no hay nada
   dentro.** ⇒ **Compleméntese `retail` 54: además de colateral de marketing y granjas, hay una tercera
   forma de falsa oferta —el ANUNCIO VACÍO— y la detecta un `find -type f`, no una lectura de descripción.**
+
+## 460. `R62-1`: la ambición del artefacto no cambia CUÁNTAS VECES se equivoca un integrador — cambia DÓNDE SE LE PERMITE VIVIR AL ERROR — 2026-12-14, pasada 62
+
+**El plano.** El **código de barras de la tarjeta de embarque**, `BCBP` / **IATA Resolution 792** (PDF417,
+Aztec, QR). Elegido porque la nominación de la 61 pedía **dos poblaciones de integradores sobre la MISMA
+puerta**, y BCBP la garantiza mejor que cualquier par de reguladores: **una sola especificación, un solo
+lector de aeropuerto, una sola consecuencia, por construcción.** Virgen por `grep` sobre las 61 pasadas
+antes de elegir: `bcbp` **0**, `boarding pass` **0**, `pdf417` **0**, `Res 792` **0**.
+
+🔴 **Desviación declarada en el sobre ANTES de medir:** BCBP **no tiene regulador estatutario**. La puerta
+la fija un **normalizador de industria** (la Passenger Services Conference de IATA) y el castigo es
+**comercial —el lector no lee el pase—, no sancionador.** En esta pasada no se escribe «regulador» ni
+«sanción» sobre este plano. La rama (d) de la nominación pedía *la misma puerta* para las dos poblaciones,
+y eso sí se cumple.
+
+**El censo.** `bcbp` = **94** repositorios; **28 árboles clonados** con `git clone --depth 1`, `timeout 120`
+en todos. Asignación de población **por evidencia estructural escrita en el sobre antes de mirar**, nunca
+por la descripción: **BIBLIOTECA** = manifiesto publicable con nombre, versión y API exportada, con el
+código BCBP dentro de la unidad empaquetada; **TRANSPORTE** = consumidor de un solo uso.
+**15 BIBLIOTECA · 13 TRANSPORTE · 0 ambiguos.**
+
+**La medición, sobre las cadenas BCBP REALMENTE ENTREGADAS** en cada árbol (sólo ficheros de texto;
+`C1` código de formato `M`, `C2` tramos `1`–`9`, `C3` bloque obligatorio de **60 caracteres exactos**,
+`C4` fecha juliana `001`–`366`, `C5` el campo hexadecimal de tamaño condicional iguala la longitud real):
+
+| Población | Árboles | Cadenas | Conformes | *Pooled* | IC 95 % | Mediana por repo | Mínimo | Repos a 0 % |
+|---|---|---|---|---|---|---|---|---|
+| **BIBLIOTECA** | 15 | 212 | 183 | **86,3 %** | **81,0–90,3** | 85,7 % | **62 %** | **0 de 13** |
+| **TRANSPORTE** | 13 | 18 | 7 | **38,9 %** | **20,3–61,4** | 41,7 % | **0 %** | **3 de 8** |
+
+🟢🟢 **`62-P2` predijo ≥30 pp y mide +47,4 pp. ACIERTO GRANDE, y los dos intervalos de confianza NO SE
+SOLAPAN** pese a que el brazo de transporte tiene sólo 18 cadenas. 🟢 **`62-P3` también acierta exacto: tres
+transportes a 0 %, ninguna biblioteca a 0 %.** Robustez: `jandauz/boarding-pass` aporta **82 de 212** cadenas
+del brazo biblioteca; **quitándolo entero, el brazo sigue en 81,4 %.**
+
+🥇🥇🥇 **`R62-1` — EL MECANISMO, y es MÁS FINO que «biblioteca ≫ transporte». Leído el PERFIL DE FALLO, que
+es cualitativamente distinto en cada población:**
+
+| Población | Fallos por control | Dónde viven las cadenas malas |
+|---|---|---|
+| **BIBLIOTECA** | `C5` **18** · `C4` 9 · `C3` 3 · `C2` 1 | **7 de 29 en rutas llamadas `testdata/errors/` o `tests/invalid_input.rs`** |
+| **TRANSPORTE** | `C4` **7** · `C3` **6** · `C5` 4 | **una colección de Postman, un `API_DOCUMENTATION.md` y un `index.html` de demo** |
+
+**La biblioteca falla en la FRONTERA de la especificación** —el campo hexadecimal que declara el tamaño del
+bloque condicional, el único cálculo real que tiene el formato— **y el transporte falla en su SUELO**: la
+cadena no llega a 60 caracteres o la fecha no es una fecha. 🥇🥇 **Y las 7 no conformes «peores» de la
+biblioteca están en un directorio que se llama `errors/`: son fixtures INTENCIONADAMENTE inválidas, es decir
+una señal de calidad contada en su contra.** Excluyéndolas, la biblioteca sube a **89,3 %** y la brecha a
+**+50,4 pp**.
+
+⇒ **La ambición del artefacto no cambia cuántas veces se equivoca un integrador: cambia si el valor
+equivocado queda EN CUARENTENA o se PUBLICA. Una biblioteca mete sus pases inválidos en un directorio
+llamado `errors/`; un transporte los mete en su documentación de API.**
+
+🥇🥇 **Y esto COMPLETA la pasada 61 en vez de repetirla.** La 61 midió que **la puerta fija el SUELO**
+(0 % → 33 % al pasar de presencia a formato). La 62 mide, con la puerta CONSTANTE, que **la ambición fija
+el TECHO y el suelo DENTRO de la población**: mínimo 62 % en biblioteca contra 0 % en transporte, sobre la
+misma especificación y el mismo lector. ⇒ `R61-1` **sobrevive su primer ensayo real en su mitad positiva**,
+que es la mitad que la 61 no pudo medir.
+
+- 🥇🥇 **La línea que se vende sola:** *el ejemplo de tarjeta de embarque que `gate-buddy` publica en su
+  propia documentación de API mide **55 caracteres y termina en puntos suspensivos**; su colección de
+  Postman envía un pase de **57 caracteres sin fecha de vuelo**. El estándar exige 60 exactos. Cualquier
+  cliente que copie el ejemplo documentado emite un pase que ningún lector puede interpretar — y el backend
+  lo acepta, porque en todo el camino no hay nada que compruebe la longitud.*
+
+## 461. `R62-2`: lo que viaja entre integradores en un plano de conformidad NO es el parser — es el VECTOR DE PRUEBA — 2026-12-14, pasada 62
+
+**La rama (d) del sobre pre-declaraba el confusor de linaje** (*si todas las bibliotecas son puertos de un
+solo proyecto aguas arriba, la comparación mide linaje y no ambición*). **No se disparó —hay ocho linajes
+independientes: Rust, Go ×2, Java, Swift ×2, Kotlin, C# ×2, JavaScript, Python— pero el linaje que SÍ existe
+es mejor que el que yo esperaba**, y lo dicen los propios repositorios:
+
+- `adamfisher/IATA.BarCodedBoardingPass` → *«Originally inspired by `georgesmith46/bcbp` and **ported from**
+  `menepet/iata-barcode-js-parser`. The tests include **sample passes from** `bcbp` and `BoardingPassKit`.»*
+- `mlfunston/node-red-contrib-iata-bcbp` → *«This is a Node-Red **wrapper** for the work by georgesmith46's
+  bcbp NPM node.»*
+- `cornjosh/one-boarding` (transporte) **depende** de `georgesmith46/bcbp`, y lo declara en cuatro idiomas.
+
+⇒ **`georgesmith46/bcbp` es el cubo del plano con al menos tres aguas abajo. Pero lo que se cita no es sólo
+el código: son los PASES DE EJEMPLO.** 🥇🥇 **`R62-2`: en un plano de conformidad la unidad que de verdad se
+propaga entre integradores es el VECTOR DE PRUEBA, no el parser.** Un conjunto de fixtures compartido
+significa **puntos ciegos compartidos**: todo el que hereda los vectores hereda los casos que el de arriba
+nunca cubrió. **Consecuencia directa para un encargo: auditar los vectores del cliente antes que su
+código — el código es suyo, los vectores casi nunca lo son.**
+
+🥇🥇🥇 **Y el linaje entregó el CONTROL INTRA-LINAJE que la nominación pedía y que yo no supe diseñar.**
+`adamfisher` dice explícitamente que **portó** `menepet`. Mismo linaje, mismo formato, misma puerta:
+
+| Árbol | Población (estructural) | Conformidad |
+|---|---|---|
+| `menepet/iata-barcode-js-parser` | **TRANSPORTE** (`main: index.html`) | **2/6 = 33 %** |
+| `adamfisher/IATA.BarCodedBoardingPass` | **BIBLIOTECA** (`PackageId` + `Version`) | **16/18 = 89 %** |
+
+⇒ **+56 pp con el código heredado del mismo sitio. Lo único que cambia es la ambición del artefacto.**
+**Es el mejor control de la pasada y no estaba en el sobre: salió de leer los README, no de diseñarlo.**
+
+## 462. `R62-3`: tres disociaciones entre lo que un repositorio DICE SER y lo que su manifiesto DICE QUE ES — 2026-12-14, pasada 62
+
+**`62-P4` predijo ≥1 disociación descripción↔código. Mide 3, y ninguna es la que predije.**
+
+- 🥇 **`menepet/iata-barcode-js-parser`** se llama *parser*, declara `name` y `version: 1.1.0` — y su
+  `main` apunta a **`index.html`**. **El punto de entrada del paquete es una página web.** Por la regla
+  estructural del sobre es TRANSPORTE; el ecosistema, en cambio, **portó una biblioteca desde él**. Las dos
+  lecturas son correctas y esa tensión es el dato.
+- 🥇🥇 **`adamfisher/IATA.BarCodedBoardingPass`: la licencia existe como PROPIEDAD DE BUILD, no como
+  fichero.** La API de GitHub dice `none`, **no hay ningún fichero `LICENSE` en el árbol**, y el `.csproj`
+  declara `<PackageLicenseExpression>MIT</PackageLicenseExpression>`. ⇒ **QUINTA causa de desacuerdo entre
+  badge y blob, y es nueva: la licencia viaja en el PAQUETE, no en el REPOSITORIO.** Para Globant la
+  consecuencia es operativa y exacta: **quien consuma el NuGet recibe la licencia; quien copie el código
+  del repositorio NO RECIBE NINGUNA.**
+- 🥇 **`ThatDesert/bcbp`** se describe *«A Python module»*, su `pyproject.toml` **no tiene tabla
+  `[project]`** (sólo `build-system`), los metadatos viven en `setup.cfg`, **lleva el `.whl` y el
+  `.tar.gz` ya compilados commiteados dentro del repositorio** — y entrega **CERO cadenas BCBP**.
+  **Una biblioteca sin un solo vector de prueba.**
+
+🔧 **Y la obligación 8 se cobra una pieza nueva: el sobre LISTÓ los manifiestos que contarían como
+publicables y la lista estaba INCOMPLETA.** `package.xml` de ROS (`johny-c/bcbp_parser`, con `<name>` y
+`<version>`) y `setup.cfg` (`ThatDesert/bcbp`) **no estaban**. Las dos filas se adjudican a mano **y se
+declara**. ⇒ **Un criterio estructural escrito antes de mirar sigue siendo una hipótesis sobre el mundo:
+enumera los manifiestos que conoces, no los que existen.**
+
+## 463. El defecto de sonda de esta pasada: CUATRO generaciones, y el tercer arreglo fue PEOR que el fallo — 2026-12-14, pasada 62
+
+🔴 **La sonda v1 extrajo 1.474 cadenas y midió 14,0 % de conformidad global. La v4 extrae 230 y mide
+82,6 %. Swing de +68,2 pp, en la dirección que habría invertido todas las conclusiones.** Causas, con su
+efecto medido, igual que manda la obligación 5:
+
+| Gen. | Defecto | Qué casaba | Efecto |
+|---|---|---|---|
+| **v1→v2** | **D1 — datos de trazado vectorial** | `M13.255,0.067C19.29,…` en `res/drawable/*.xml` y SVG | el grueso de las 1.243 falsas |
+| **v1→v2** | **D2 — hashes base64 de ficheros de bloqueo** | `sha512-M6sqYeMWE+bgJc…` en `package-lock.json` | 64 falsas sólo en `georgesmith46` |
+| **v1→v2** | **D3 — un pase REAL con relleno `&nbsp;`** | `M1MICHEL/GEORGE&nbsp;&nbsp;…` | **no es ruido: se NORMALIZA, no se descarta** |
+| **v2→v3** | 🔴🔴 **D4 — el «arreglo» que BORRÓ EL HALLAZGO** | ver abajo | **+18 pp al brazo TRANSPORTE** |
+| **v3→v4** | **E5′ — filtro de PROCEDENCIA** | un trazado superviviente en un drawable de Android | **−1 cadena, exactamente la correcta** |
+
+🥇🥇🥇 **D4 es el resultado metodológico más valioso de la pasada y vale para toda la flota.** Para matar
+el último trazado vectorial superviviente añadí un filtro *derivado de la propia especificación*: «el
+indicador de billete electrónico en el índice 22 es `E` o espacio». Es **cierto** por Resolution 792. **Y
+al aplicarlo, el brazo TRANSPORTE pasó de 7/19 = 36,8 % a 6/11 = 54,5 %: el filtro borró las cadenas
+`menepet` 6→2, `asadtariq96` 1→0 y `gate-buddy` 3→2 — es decir, BORRÓ EXACTAMENTE LOS PASES MALFORMADOS QUE
+ERAN EL HALLAZGO.** Un pase **desalineado** falla ese filtro **precisamente porque está mal construido**.
+⇒ 🔧🔧🔧 **LEY NUEVA Y PERMANENTE: UN FILTRO DE EXTRACCIÓN DERIVADO DE LA MISMA ESPECIFICACIÓN CONTRA LA QUE
+SE MIDE LA CONFORMIDAD SELECCIONA SOBRE LA VARIABLE DEPENDIENTE Y BORRA EN SILENCIO LOS CASOS NO CONFORMES.
+El criterio de extracción tiene que ser INDEPENDIENTE del criterio de conformidad.** D1/D2 lo son —la
+especificación no dice nada de minúsculas, de comas ni de ficheros de bloqueo—; el del índice 22 no lo era.
+**Se revirtió y se sustituyó por un filtro de PROCEDENCIA (de qué fichero vienen los bytes), que es
+independiente por construcción.**
+
+⚠️ **Y la honestidad obliga a decir lo que esto fue: pasé dos pasadas leyendo que «una prescripción en prosa
+no es un instrumento», escribí la compuerta como código con nueve `assert` afirmados ANTES del corpus — y
+aun así el tercer arreglo fue peor que el fallo, porque los `assert` comprobaban la CONFORMIDAD y nadie
+estaba comprobando la EXTRACCIÓN.** 🔧 **Un control positivo y uno negativo por cada regla de extracción,
+no sólo por cada regla de conformidad.**
+
+🥇 **Y la compuerta de higiene de esta pasada encontró su PROPIO cuarto falso positivo, con su efecto
+medido: marcó 3 filas como «cabecera usada como dato» y las 3 eran DATO.** Son filas de **tablas
+TRANSPUESTAS**, donde la primera celda es legítimamente el nombre del campo
+(`| Licencia | **ninguna** | **MIT** |`). La regla de `retail` 54 miraba **sólo la primera celda**; la de
+esta pasada exige que **la MAYORÍA de las celdas de la fila sean vocabulario**, con las tres filas reales
+añadidas como **controles negativos permanentes**. **3 falsos positivos → 0, y ninguna fila real perdida:
+el control positivo `| Nombre | Repo | Licencia | Descripción |` sigue cazándose.**
+
+🔴 **Límite declarado del instrumento, y es estructural, no corregible:** la extracción se ancla en el
+código de formato (`M` + dígito), así que **`C1` se cumple por construcción en toda cadena extraída y NO es
+un test.** La conformidad la deciden en realidad `C2`–`C5`. **No se puede encontrar un pase que falle el
+código de formato, porque el código de formato es la forma de encontrarlo.**
+
+## 464. `R62-4`: la ambición no sólo mejora la evidencia — la CREA — 2026-12-14, pasada 62
+
+| Población | Cadenas por árbol (mediana) | Árboles que entregan CERO cadenas |
+|---|---|---|
+| **BIBLIOTECA** | **10** | **2 de 15** |
+| **TRANSPORTE** | **1** | **5 de 13** |
+
+🥇 **El brazo de transporte tiene 18 cadenas contra 212 no porque sea más pequeño en repositorios —13
+contra 15— sino porque un transporte NO LLEVA VECTORES DE PRUEBA.** Cinco de trece no entregan ni uno.
+⇒ **`R62-4`: la asimetría de denominadores no es una debilidad del ensayo, es su segundo resultado. Lo que
+distingue a una biblioteca no es que acierte más: es que DEJA CONSTANCIA de lo que hace.**
+🔴 **Y la debilidad que sí queda, declarada: con n = 18 el brazo de transporte tiene un intervalo ancho
+(20,3–61,4 %). La conclusión aguanta porque los intervalos no se solapan, no porque el brazo sea grueso.**
+
+## 465. `R62-5` y `R62-6`: la longitud de una licencia mide los FINALES DE LÍNEA, y un tercer cuerpo HASHEABLE — 2026-12-14, pasada 62
+
+- 🥇🥇 **`R62-5` — por fin el MECANISMO de las longitudes GPL que la flota lleva seis pasadas promoviendo a
+  constante y desmintiendo.** Tres longitudes GPL-3.0 en esta pasada: **35.149 B** (`3972dc9744f6`,
+  `b1n23` y `mlfunston`), **35.147 B** (`8ceb4b9ee5ad`, `wanderwildwood`) y **35.821 B**
+  (`81cbae84a29c`, `ThatDesert`). La tercera parecía un cuerpo distinto. **No lo es: tiene 673 líneas, las
+  673 terminadas en CRLF.** Normalizada a LF mide **35.148 B** y, **añadiéndole el salto de línea final que
+  no tiene, es BYTE-IDÉNTICA a la de 35.149**, comprobado con una comparación de bytes.
+  ⇒ **Una longitud de licencia es, en parte, una medición de los finales de línea y del salto final —es
+  decir, de la configuración de `git`, no de la licencia.** 🔧 **Publíquese la longitud NORMALIZADA A LF
+  junto a la cruda, o no se compare entre repositorios.**
+- 🥇🥇 **`R62-6` — el mecanismo de hasheabilidad de `retail` 54 se confirma en una TERCERA familia, y era
+  una predicción que hacía.** `BB-Computerteknikk-AS/BCBPSharp` e `invliD/BoardingPassKit`, **dos dueños sin
+  relación**, traen una **MPL-2.0 BYTE-IDÉNTICA: 16.725 B / `1f256ecad192`.** MPL-2.0, como GPL-3.0, **no
+  lleva ningún campo por proyecto dentro del texto** (el aviso va en la cabecera de cada fuente) ⇒ toda
+  copia fiel es idéntica. **MIT lleva el titular y el año DENTRO del fichero ⇒ nunca puede casar entre
+  dueños.** La hasheabilidad es una propiedad de la PLANTILLA, y ahora está medida en GPL-3.0, Apache-2.0 y
+  MPL-2.0.
+- 🥇 **Apache-2.0 tampoco es constante, y ahora hay DOS longitudes sin apéndice distintas.**
+  **11.357 B / `c71d239df917` en CUATRO dueños** (`amandeep-oss`, `asadtariq96`, `bgalek`, `cluny85`;
+  `grep -c APPENDIX` = 1) contra **10.141 B / `c8858a5a7644`** en `ncredinburgh/iata-parser`, con
+  **`APPENDIX` = 0**. `R61-5` había medido **10.760 B** también sin apéndice. ⇒ **Ni siquiera la forma
+  truncada es una constante: 10.141 ≠ 10.760. SEXTA vez. Toda longitud es una INSTANCIA.**
+- 🥇 **Y la trampa de licencia de la semana, en la dirección PERMISIVA.** `sfomuseum/go-bcbp` y
+  `sfomuseum/go-bcbp-wasm` traen **1.689 B / `fb6682fc96ae`** que la API badgea **`NOASSERTION`** y que
+  **abre con *«All rights reserved»***. **Leído el blob entero: es una BSD de 3 cláusulas** del *City and
+  County of San Francisco, acting by and through its Airport Commission*, con preámbulo propio.
+  ⇒ **ES USABLE, con atribución a la Ciudad.** Junto al caso inverso de `retail` 54 —un aviso propietario
+  dentro de un fichero llamado `LICENSE`— queda la regla completa: **`NOASSERTION` no se interpreta en
+  NINGUNA de las dos direcciones. Se lee el blob.**
+
+## 466. Resultado del sobre sellado de la pasada 62: 7 aciertos · 1 refutación · 2 medios — 2026-12-14, pasada 62
+
+**`compose/predictions_pasada62.md`, 7.634 B / `sha256₁₂ bcbd15fcce4b`, sellado 2026-12-14T10:36:32Z**
+antes de la primera `WebSearch` **y** antes de la primera llamada a `search/repositories`, copia fuera del
+repositorio, **re-verificada BYTE-IDÉNTICA con `cmp` después de escribir**.
+
+| # | Predicción | Veredicto |
+|---|---|---|
+| `62-P1` | n ≥ 8 árboles, ≥3 por población | 🟢🟢 **ACIERTO GRANDE: 28 árboles, 15 y 13** |
+| `62-P2` | Biblioteca ≥ transporte **+25 pp** *pooled* | 🟢🟢 **ACIERTO GRANDE: +47,4 pp, IC 95 % sin solapar** |
+| `62-P3` | ≥1 transporte a 0 %; ninguna biblioteca a 0 % | 🟢 **ACIERTO EXACTO: 3 y 0** |
+| `62-P4` | ≥1 disociación descripción↔código | 🟢 **ACIERTO: 3, y ninguna de las que predije** |
+| `62-P5` | `bcbp` limpio <30 %; `boarding pass` sucio ≥50 % | 🟢 **ACIERTO: 94 hits con cabeza 10/10 en plano, contra 1.187 con ≥6/10 fuera** |
+| `62-P6` | El prefijo `M1` en ≥5 árboles del plano | 🟡 **MEDIO y mal diseñada: 21 árboles, pero es el ANCLA DE EXTRACCIÓN (§463) — cierta por construcción** |
+| `62-P7` | NA+EMEA ≥50 % y LATAM ≤1 | 🟢 **ACIERTO: 22/28 = 79 % y LATAM = 0, con control intra-región** |
+| `62-P8` | ≥6 longitudes MIT; ningún par entre dueños; ≥1 Apache ≠ 11.357 B | 🟢 **ACIERTO TRIPLE: 7 longitudes; los 2 pares son del MISMO dueño; Apache 10.141 B** |
+| `62-P9` | ≥1 ANUNCIO VACÍO en ≥15 clones | 🔴 **REFUTADO: 0 de 28. El mínimo del plano son 6 ficheros** |
+| `62-P10` | 0 de 4 hosts de fuente primaria resuelven | 🟢 **ACIERTO: 0 de 4 (`G62-1`)** |
+
+🔴 **`62-P9` refutado, y el porqué importa: el ANUNCIO VACÍO que `travel` 61 encontró en el plano del
+registro español NO aparece en este plano.** La diferencia es qué se puede fingir: **un conector de
+cumplimiento se puede anunciar sin escribirlo, porque nadie puede comprobarlo sin credenciales del
+Ministerio; un códec de BCBP no, porque se verifica con una cadena de 60 caracteres y un `assert`.**
+🥇 **La falsa oferta vive donde la verificación es cara.** ⇒ El anuncio vacío no es una forma de repositorio:
+es una función del coste de comprobación del plano.
+
+⚠️ **Y la autocrítica que toca, porque es la tercera pasada seguida con el mismo defecto de diseño:**
+`62-P6` volvió a ser **una predicción que no podía fallar** (obligación 7, escrita por la 61, honrada a
+medias). La escribí sabiendo que la extracción se anclaba en el código de formato. **Un sobre se lee contra
+el instrumento ANTES de sellarlo, en las dos direcciones — y yo leí el instrumento contra el sobre pero no
+el sobre contra el instrumento.**
+
+### 13. Obligaciones de método que hereda la pasada 63
+
+1. 🔧🔧🔧 **UN CRITERIO DE EXTRACCIÓN NUNCA SE DERIVA DE LA ESPECIFICACIÓN CONTRA LA QUE SE MIDE.** Nueva y
+   es la central: el filtro del índice 22 era cierto por norma y **borró el hallazgo entero, +18 pp**
+   (§463). Selecciona sobre la variable dependiente. **Permanente.**
+2. 🔧🔧🔧 **UN CONTROL POSITIVO Y UNO NEGATIVO POR CADA REGLA DE EXTRACCIÓN, NO SÓLO DE CONFORMIDAD.**
+   Nueva: nueve `assert` sobre la conformidad no detectaron cuatro generaciones de defecto de extracción.
+3. 🔧🔧🔧 **TODA SONDA QUE BARRE UN ÁRBOL FILTRA BINARIOS ANTES DE APLICAR UN PATRÓN** (heredada de la 61,
+   **cumplida**: el `assert` sobre un ELF está en el código). **Permanente.**
+4. 🔧🔧🔧 **TODO DEFECTO DE SONDA SE PUBLICA CON SU EFECTO MEDIDO** (heredada, **cumplida cuatro veces**:
+   v1→v2 +68,2 pp, v2→v3 +18 pp, v3→v4 −1 cadena).
+5. 🔧🔧 **LA UNIDAD DE UN CENSO ES EL PAR (ARTEFACTO × OBLIGACIÓN)** (heredada, **cumplida**: cinco controles
+   publicados por separado sobre los mismos 28 árboles).
+6. 🔧🔧 **TODO UMBRAL NUMÉRICO LLEVA SU ALCANCE ESCRITO AL LADO** (heredada de la 61, **cumplida**: *pooled*
+   y mediana por repo publicadas y etiquetadas las dos, y las dos concuerdan).
+7. 🔧🔧 **UNA PREDICCIÓN QUE NO PUEDE FALLAR NO ES UNA PREDICCIÓN** (heredada, **INCUMPLIDA: `62-P6`**).
+   🔧 **Añádase: léase el sobre CONTRA el instrumento, no sólo el instrumento contra el sobre.**
+8. 🔧🔧 **NO CLASIFICAR POR DESCRIPCIÓN** (heredada, **quinta consecutiva que caza algo**: `R62-3`, tres
+   disociaciones). **2 de 28 filas adjudicadas a mano, y se declara.**
+9. 🔧🔧 **AL ENUMERAR CRITERIOS ESTRUCTURALES, LA LISTA SERÁ INCOMPLETA.** Nueva: el sobre no incluía
+   `package.xml` de ROS ni `setup.cfg`. **Dígase «y equivalentes», y decláresela al adjudicar.**
+10. 🔧🔧 **PUBLICAR EL PAR (LONGITUD, HASH) Y COMPARARLO CONTRA PASADAS ANTERIORES** (heredada, **y volvió a
+    cruzar industria**: `3972dc9744f6` por **QUINTA** vez). 🔧 **Añádase la longitud NORMALIZADA A LF
+    (`R62-5`).**
+11. 🔧🔧 **TODO RECUENTO DE AUSENCIA CON SU LISTADO CRUDO Y SU CONTROL INTRA-REGIÓN AL LADO** (heredada,
+    **sexta consecutiva**: el cero de LATAM va con `tarjeta de embarque` = 4 listado entero).
+12. 🔧 **FRONTERAS DE PALABRA Y TOKEN DESNUDO + CABEZA EN TODA CONSULTA** (heredada, cumplida: `bcbp`,
+    `boarding pass`, `iata 792`, `bordkarte` medidos desnudos).
+13. 🔧 **LEER EL BLOB SIEMPRE, EN LAS DOS DIRECCIONES** (`R62-6`: `NOASSERTION` escondía una BSD usable;
+    en `retail` 54 escondía un aviso propietario). **Y la licencia puede no ser un fichero: mírese el
+    manifiesto de build (`R62-3`).**
+14. 🔧 **RE-DERIVAR EL PUNTERO REGIONAL CON `assert`** (**4/4, duodécima consecutiva**) y **verificar el
+    nivel `####`**. **El ancla, SIEMPRE anclada: la subcadena casa 33 veces, el ancla exacta 1.**
+15. 🔧 **`timeout` EN TODO CLON Y TODA LLAMADA DE RED** (heredada y cumplida: **28/28 clones terminaron**).
+
+🎯 **NOMINACIÓN PARA LA PASADA 63 — MEDIR SI EL EFECTO DE LA AMBICIÓN SOBREVIVE CUANDO EL ARTEFACTO NO
+TIENE DÓNDE ESCONDER EL ERROR. 🥇 Nombro la LEY, no el ejemplo:** *un solo plano, una sola puerta, y **dos
+poblaciones que se distinguen por si el valor que entregan es LEÍDO POR OTRA MÁQUINA O POR UNA PERSONA**,
+midiendo la conformidad del valor entregado en cada una.*
+**`R62-1` dice que la ambición decide si el error queda en cuarentena o se publica. Eso predice que, cuando
+NO HAY CUARENTENA POSIBLE —cuando todo lo que el artefacto produce va directo a un consumidor de
+máquina—, la brecha entre poblaciones se ESTRECHA, porque el lector castiga igual al descuidado y al
+ambicioso. Si la brecha NO se estrecha, `R62-1` es falso y lo que mide la ambición es la COMPETENCIA del
+integrador y no el destino del error — es decir, se vende formación, no arquitectura.**
+⚠️ **Ramas indecidibles PRE-DECLARADAS:** (a) **el umbral se fija por potencia sobre el tamaño real del
+plano y se escribe en el sobre antes de contar**; (b) **«leído por máquina» y «leído por persona» se
+definen por evidencia estructural —¿hay un consumidor automático en el propio árbol, un test de ida y
+vuelta, un esquema?— y NO por la descripción** (obligación 8, **con «y equivalentes»**, obligación 9);
+(c) 🔴 **todo filtro de extracción se declara y se comprueba que NO se deriva de la especificación medida**
+(obligación 1, que es la lección cara de esta pasada); (d) 🔴 **si las dos poblaciones no comparten la
+MISMA puerta, se declara irrealizable y NO se sustituye por dos puertas distintas**; (e) 🔴 **si el brazo
+pequeño queda por debajo de n = 15 cadenas, se publican los intervalos y NO se canta dirección** — esta
+pasada se salvó por un pelo con n = 18.
+
+⚠️⚠️ **Y la meta-lección, honrada por VIGESIMOSEGUNDA pasada consecutiva: NOMINAR LA LEY, NO EL EJEMPLO.**
+La 61 nombró una forma —*dos poblaciones de integradores sobre la misma puerta*— y dejó libres el plano y
+el deber, y por eso esta pasada pudo medir un plano virgen (`bcbp` · `boarding pass` · `pdf417` ·
+`Res 792` = **0 apariciones en 61 pasadas**) en vez de relitigar el registro español. 🥇 **Y la libertad
+pagó por sexta vez seguida: al no estar atado al ejemplo pude elegir el único plano del sector donde la
+PUERTA ES LA MISMA POR CONSTRUCCIÓN —una especificación, un lector, una consecuencia— que es el control
+exacto que la nominación pedía y que ningún par de reguladores podría haber dado.** 🔴 **El precio, dicho
+sin adornos: ese plano NO TIENE REGULADOR, así que la nominación se cumplió en su forma y no en su letra.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** el **código de barras de la tarjeta de embarque y el reparto
+  biblioteca/transporte sobre `BCBP` / Resolution 792 (esta pasada, 62)**, el registro documental de
+  viajeros y el reparto de puertas de SES.HOSPEDAJES (61), la procedencia del dato meteorológico (60), la
+  atribución de OpenStreetMap (59), el contenido de guía bajo compartir-igual (58), el permiso del dato
+  aeronáutico (57), la licencia del dato ferroviario británico (56), el padrón de aeronaves civiles (55),
+  la alegación ambiental (54), los derechos del pasajero ferroviario (53), la franja aeroportuaria (52), el
+  intervalo de superficie (51), el intercambio de distribución (50), la habilitación del visitante (49), la
+  clasificación hotelera (48), los derechos del pasajero aéreo (47), el certificado de vacunación (46), el
+  tiempo de conducción (45), la garantía de pago (44), la piscina (43), el objeto perdido (42), el cupo de
+  visitante (41), turismo médico (40), traslado del paciente vivo (39), cupo de peregrinación (38),
+  teleférico (37), sustracción de menores (36), traslado de restos (35), propina (34), seguridad edilicia
+  (33), menor no acompañado (32), devolución de impuesto (31), precio total (30), especie protegida (29),
+  animal vivo (28), pasivo de fidelización (27), ruido aeroportuario (26), compensación por disrupción
+  (25), tiempo compartido (24), dato anticipado de carga (23), franja (22), tributo de pernoctación (21),
+  ancla de confianza y documento de viaje / MRZ (20 y 57), crucero (18), custodia de fondos (15), y la
+  unidad regulada / número STR (13).
+- **SATURADOS, no extraer más del nombre:** los heredados (`darwin`, `rail`, `train`, `gtfs`, `OGL`, `AIP`,
+  `CIF`, `TRUST`, `openaip`, `notam`, `aixm`, `aeronautical information`, `travel agent AI MCP`,
+  `travel guide offline`, `osm`, `odbl`, `weather-app/1.0`, `api.weather.gov`, `open-meteo`,
+  `openweathermap`, `locationforecast`, `nlod`, `dwd`, `ses hospedajes`, `parte de viajeros`, `hospedajes`,
+  `hospederia`, `registro de viajeros`, `meldeschein`), **y nuevos: `bcbp`** (94, **agotado**: 28 de los 28
+  árboles relevantes clonados y leídos), **`iata 792`** (2), **`pdf417 boarding`** (5),
+  **`boarding pass barcode`** (31), **`aztec boarding pass`** (2), **`bordkarte`** (0),
+  **`tarjeta de embarque`** (4). **`boarding pass`** (1.187) queda **medido pero NO agotado**: sólo leída la
+  cabeza.
+
+### 🔎 Censo de ruido #168–#172 — el número de la norma devuelve dos repositorios, y un manifiesto que nunca se renombró
+
+- **#168 — `iata 792` = 2, y el identificador propio de la norma es el token MÁS POBRE del plano.** El
+  listado crudo es completo porque son dos: `ncredinburgh/iata-parser` **34★ Apache-2.0** y
+  `mlfunston/node-red-contrib-iata-bcbp` **7★ GPL-3.0** — y el segundo **es un envoltorio del paquete de
+  `georgesmith46`, que no aparece**. 🥇 **El nombre oficial de la especificación devuelve 2 de los 28
+  árboles que la implementan: una cobertura del 7 %.** Réplica exacta de `retail` 54 (`tobacco products
+  directive` = 0) y de la 61 (`alquiler de vehiculos ministerio` = 0) en un plano sin regulador: **el token
+  institucional NUNCA es el token de la oferta.**
+- **#169 — `bordkarte` = 0 y `tarjeta de embarque` = 4: el plano habla UN solo idioma, y es el acrónimo.**
+  El alemán devuelve **cero**. El castellano devuelve cuatro, listado crudo entero:
+  `lfelipemarin/AirUsProf` **4★ sin licencia** (HTML), `number948/Check-In_Simulator` **1★ sin licencia**,
+  `aguilabarbi/Resumen-de-Vuelo` **0★ sin licencia** y `ShaoranLi4/airline-checkin-api` **0★ sin licencia**
+  (Java/Spring). **Los cuatro son simuladores de check-in y de interfaz; NINGUNO toca el código de barras.**
+  🥇🥇 **Y es el control intra-región que la obligación 11 exige para el cero de LATAM: la población
+  hispanohablante SÍ construye sistemas de embarque —hay cuatro— y lo que no construye es el CÓDEC. No
+  falta capacidad: falta la capa de máquina.** Exactamente el mismo patrón que `hospedajes` = 467 en la 61.
+- **#170 — `boarding pass` = 1.187 y ≥6 de los 10 primeros contestan a otra pregunta.** Fuera del formato:
+  `bigtajine/no-ryanair-app` 88★ MIT (*obtener el pase sin instalar la app*), `jal-co/boarding-pass` 70★ MIT
+  (*un pase troquelado interactivo en React* — **es una pieza de interfaz**), `EnamelPotter28/…-booking-app`
+  52★, `MinotaurLinkValue/flight-ticket-booking-app` 25★, `ayessaaa/spotiflight` 22★ (*un pase a partir de
+  tu historial de Spotify*), `Chandana047/Airlines-seat-reservation…` 20★. ⇒ **El sustantivo común devuelve
+  reservas y maquetas; el acrónimo devuelve el códec. 94 contra 1.187, y el pequeño es el bueno.**
+- **#171 — un manifiesto que nunca se renombró, y no es anécdota: es la señal estructural.**
+  `satvikpadhiyar/boarding-pass-generator` se anuncia *«Free IATA BCBP and PDF417 boarding pass barcode
+  generator»* y su `package.json` sigue declarando **`name: site-creator-vinext-starter`, `private: true`**
+  — el nombre del andamio del que se clonó. **Entrega 0 cadenas BCBP y no tiene fichero de licencia.**
+  🥇 **El manifiesto delata la ambición mejor que el README: quien no renombra el paquete no pensaba
+  publicarlo.**
+- **#172 — el ruido que engañó a mi propia sonda tres veces, y es un logotipo.** El trazado vectorial
+  `M140 70A70 70 0 1 1 0 70a70 70 0 1 1 140 0Z` vive en
+  `app/src/main/res/drawable/oneworld.xml` de `amandeep-oss/BoardingPassScanner`: **es el logo de la
+  alianza oneworld**. Pasó el filtro v1 (binarios), pasó el v2 (minúsculas y puntuación, porque sus 23
+  primeros caracteres no tienen ninguna de las dos) y **sólo cayó con un filtro de procedencia**.
+  🥇 **Un carácter `M` seguido de un dígito es a la vez el código de formato de IATA y el comando
+  «moveto» de SVG. La colisión no es casual: los dos son formatos posicionales diseñados para empezar por
+  una letra de mandato.** ⇒ **En este plano, el ruido vive en los ASSETS del propio repositorio correcto,
+  no en otro repositorio.**
