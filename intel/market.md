@@ -2832,6 +2832,33 @@ policía — **otro obligado, otro estatuto** (obligación 9: nómbrese el estat
   las bibliotecas; lo que no produce es la disciplina de que **el pase inválido vaya a `errors/` y no a la
   documentación de API**. Ver `compose/patterns.md` → `Patrón 71`.
 
+#### Añadido 2026-12-14 (pasada 63) — el plan de vuelo visto desde North America: la única región donde el REGULADOR publica la base de datos, y la lee un repositorio de 12★
+
+- **El recuento, con el instrumento declarado.** De los **8 árboles** que entregan instancias `.fms`,
+  **1 se sitúa en North America** por el desfase horario UTC del último commit: `AlchemyGeek/NavLog2FMS`
+  (**−07:00**). ⚠️ **El desfase sitúa una MÁQUINA en un momento, no una nacionalidad**, y se declara así
+  porque el endpoint `users/{login}` de la API sigue bloqueado en esta sesión (`G62-2`, heredado).
+- 🥇 **El hecho regional que ordena el plano, y no estaba en ninguna pasada anterior: North America es la
+  ÚNICA región donde el regulador publica la base de datos de navegación en sí.** La FAA publica el
+  **CIFP** en formato **ARINC 424**, y el lector open source que lo consume —
+  [`robertjkeller/PyARINC424`](https://github.com/robertjkeller/PyARINC424), **MIT, 1.073 B `2d48cf1e4d13`**—
+  tiene **12 estrellas**. ⇒ **Un dato público de regulador, permisivo y legible, con un lector del tamaño de
+  un proyecto de fin de semana: el hueco no es de permiso ni de dato, es de ingeniería.**
+- **Adopción, de fuente secundaria y así se cita.** Deloitte sitúa en **cerca de una cuarta parte** los
+  viajeros estadounidenses que ya usan IA generativa para planificar. Una encuesta de **marzo de 2026** da
+  **64 %** de uso de plataformas de IA entre quienes usan IA, con **74 %** en *millennials*, **72 %** en
+  Gen Z y **27 %** en *boomers*. En la Phocuswright Conference 2026 se proyectó que **los agentes podrían
+  reservar entre el 15 % y el 50 % de los billetes aéreos en dos años**, y Google llevó la **reserva
+  hotelera agéntica a prueba en vivo en EE. UU. en agosto de 2026**. ⚠️ **Encuestas de parte interesada y
+  proyecciones de conferencia, no medición.**
+- **Regulación:** sigue sin haber norma específica de IA de viaje; el movimiento es **federal y horizontal**
+  (recomendaciones legislativas de la Casa Blanca para un marco único, **marzo de 2026**). 🔴 **Y para ESTE
+  plano no hay regulador del fichero en absoluto: la puerta la fija el cargador del FMS y el castigo es que
+  el plan no entra.**
+- 🎯 **Posicionamiento Globant:** aquí el encargo **no** es escribir el lector —el dato de la FAA es público
+  y hay cuatro lectores MIT o de dominio público—, es **la cadena que va del CIFP al plan y del plan al
+  FMS, con detector de dialecto en medio**. Ver `compose/patterns.md` → `Patrón 72`.
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -5631,6 +5658,36 @@ un humano puede descargar el deber a mano y a escala.**
   es **normalizar la calidad entre integradores de una misma cadena**: compuerta común, corpus de vectores
   compartido y auditado, y la regla de cuarentena. **El hueco es de gobierno del dato, no de biblioteca.**
 
+#### Añadido 2026-12-14 (pasada 63) — el plan de vuelo visto desde EMEA: la región más poblada del plano, y la que tiene el integrador que no se puede consultar
+
+- **El recuento, con listado crudo.** **5 de los 8 árboles** se sitúan en EMEA por desfase horario UTC del
+  último commit: `billmallard/xplane-fpl-bridge` (**+00:00**), `fboes/aerofly-missions` (**+01:00**),
+  `der-On/flight-plan-converter` (**+02:00**), `javirs200/fmsConverter` (**+02:00**) y
+  `terenty-rezman/falcon7x_fms_flight_plans` (**+03:00**, corroborado: sus cinco planes son de aeródromos
+  rusos — URSS, UUWW, ULLI, URKG, UWKD). **Es la región más poblada del plano, 62 %.**
+- 🥇 **Y concentra lo utilizable: las DOS únicas licencias permisivas en fichero del plano son de aquí** —
+  `fboes/aerofly-missions` (**MIT**, 1.090 B) y `billmallard/xplane-fpl-bridge` (**Apache-2.0**, 11.358 B)—
+  **más el único árbol que emite los dos dialectos** (`der-On`, con `ISC` sólo en el manifiesto).
+- 🔴 **El integrador regional existe y no se puede consultar.** En EMEA el plan de vuelo **sí** tiene un
+  destinatario institucional único —**el IFPS de EUROCONTROL**, que valida y distribuye los planes del
+  espacio aéreo europeo—, y **`www.eurocontrol.int` devuelve 403 `connect_rejected`** desde esta sesión
+  (`G63-1`). **Es la región donde la ausencia de fuente primaria más duele, porque es la única donde hay una
+  puerta institucional real que medir.**
+- **Adopción y regulación, de fuente secundaria y así se cita.** Las **reglas de transparencia de IA de la
+  UE son exigibles desde agosto de 2026** (declarar que se habla con una máquina, etiquetar contenido
+  sintético), con el **Reino Unido en una vía más ligera**. Booking Holdings, con **más del 70 % de cuota
+  OTA** en Europa, es señalada como *gatekeeper*. Marriott Bonvoy mide **más de la mitad** de viajeros EMEA
+  que ya usaron IA para planificar y **50 %** abiertos a reservar con ella; Amadeus da **cerca de dos de cada
+  tres** europeos dispuestos a usar un asistente que sugiera y reserve transporte. Skift cifra en
+  **158 M USD** lo levantado por *startups* europeas de IA de viaje en los tres primeros trimestres de 2026;
+  Mastercard mide **35 %** de organizaciones de viaje que se ven «muy por delante» en IA frente a un **26 %**
+  medio. ⚠️ **Encuestas sectoriales y datos de proveedor.**
+- 🎯 **Posicionamiento Globant:** EMEA es donde ya está el código y **lo que falta es la compuerta**. La
+  región produce el conversor, los fixtures y las dos licencias limpias; **lo que no produce es la
+  disciplina de declarar el dialecto antes de parsear.** Y en el único sitio del mundo donde hay un
+  validador institucional (IFPS), **la promesa vendible es «conformidad estructural antes de presentar», no
+  «cumple la norma»** — porque la norma no se puede leer desde aquí.
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -8203,6 +8260,36 @@ on-plane y uno falso positivo.**
 - 🎯 **Posicionamiento Globant:** APAC es la región con **más consumo y menos cimiento**, y eso define el
   encargo: **no escribir otro generador, sino poner la compuerta en el lado del consumo** —escáner de puerta,
   app de aerolínea, superapp— donde un pase malformado ya llegó y hay que decidir qué se hace con él.
+
+#### Añadido 2026-12-14 (pasada 63) — el plan de vuelo visto desde APAC: el mejor artefacto del plano vive aquí, y es propietario
+
+- **El recuento, con listado crudo.** **1 de los 8 árboles** se sitúa en APAC:
+  [`lyestarzalt/x-dispatch`](https://github.com/lyestarzalt/x-dispatch) (**+08:00**), **83★**.
+- 🔴 **Y es el hallazgo regional, porque invierte la lectura habitual de esta KB.** La región aporta **el
+  artefacto mejor construido de todo el plano** —`src/lib/parsers/{apt,fms,nav}` con `schemas.ts`, parseo de
+  tres formatos aeronáuticos distintos— y su `LICENSE` de **1.416 B** dice *«All rights reserved … This
+  software and its source code are proprietary. The source code is made available for reference only.»*
+  ⇒ **APAC no aparece aquí como consumidor del plano ni como región sin capacidad: aparece como la región
+  que construyó lo mejor y decidió no compartirlo.** La API de GitHub lo badgea `NOASSERTION`.
+- 🥇 **Y el segundo activo regional confirma el patrón por otra vía:**
+  [`lancard/korea-flight-database`](https://github.com/lancard/korea-flight-database) es una base de datos
+  aeronáutica de Corea cuyo fichero `LICENSE` son **111 bytes con una dirección de correo ofuscada y las
+  palabras *«contact me»***. ⇒ **Dos activos APAC de primer nivel técnico, dos permisos que obligan a
+  negociar. El obstáculo en esta región no es la capacidad: es la CESIÓN.**
+- **Adopción, de fuente secundaria y así se cita.** Booking.com mide **67 %** de viajeros de Asia-Pacífico
+  que ya usan IA para planificar partes del viaje; Criteo sitúa a APAC a la cabeza mundial en adopción de
+  planificación **de extremo a extremo**; el analista de Phocuswright lo describe como *«una progresión más
+  natural»* que en Occidente. Fliggy publicó una *skill* de viaje para incrustar reserva en agentes.
+  ⚠️ **Encuestas de parte interesada.**
+- **Regulación:** 🔴 **no encontré ninguna norma de IA específica de viaje en la región, y se dice.** Lo
+  único cercano es una sanción **antimonopolio** de la SAMR china a Trip.com Group por **763 M USD**
+  (julio de 2026), **que no está ligada a la IA**. Un análisis del Sudeste Asiático describe uso de IA
+  generativa que se expande **sin supervisión uniforme**, con gobernanza y calidad de dato por detrás de la
+  velocidad de adopción.
+- 🎯 **Posicionamiento Globant:** en APAC el encargo es **de licenciamiento antes que de código**. Hay dos
+  activos excelentes y jurídicamente cerrados; **el trabajo del estudio es o negociar el permiso o
+  reimplementar la pieza con el cimiento MIT que ya existe** (`ARINC 424`), no clonar lo que no se puede
+  usar.
 
 ### LATAM
 
@@ -10950,6 +11037,43 @@ evidencia de dentro de la región.**
   El encargo es **construir el códec y la compuerta como producto regional** —hay seis implementaciones MIT
   para partir, ninguna propia— y **documentarlo en castellano y portugués**, que es literalmente el hueco
   que `bordkarte` = 0 y `tarjeta de embarque` = 4 dejan medido.
+
+#### Añadido 2026-12-14 (pasada 63) — el plan de vuelo visto desde LATAM: un solo árbol, y es el único del plano con conformidad perfecta
+
+- **El recuento, con listado crudo y corroboración doble.** **1 de los 8 árboles** se sitúa en LATAM:
+  [`bsilva0x87/x-plane-12`](https://github.com/bsilva0x87/x-plane-12) (**−03:00**), y la geografía está
+  **corroborada por una segunda señal independiente del desfase horario**: sus planes son del aeródromo
+  **SBBI**, y el prefijo **`SB` es el indicador de lugar de Brasil**.
+- 🥇🥇 **Y es el dato regional de esta pasada, medido y no opinado: ese único árbol es el ÚNICO del brazo
+  de destino persona y entrega 5 de 5 instancias estructuralmente conformes — 100 %, la tasa más alta del
+  plano**, por delante del brazo de destino máquina (**20 de 22 = 91 %**). ⚠️ **Con n = 5 esto NO sostiene
+  una dirección** (el intervalo de Wilson al 95 % baja hasta ≈ 57 %) y así está dicho en
+  `intel/trends.md` → §468: **es una flecha sin fuerza, no un resultado.** Pero sí desmonta, dentro de la
+  región, cualquier lectura de «aquí no se produce calidad».
+- 🔴 **El freno NO es técnico y se nombra: `LICENSE.md` de 22.743 B = Creative Commons
+  BY-NC-SA.** *No comercial* ⇒ **los mejores planes del plano son inútiles para un encargo de cliente.**
+- **Control intra-región, que la obligación 11 exige para todo cero o casi-cero.** `plan de vuelo` desnudo
+  devuelve **74 repositorios** — la región **sí** construye sistemas de plan de vuelo en castellano:
+  `mapag/Plan-ner_de_vuelo` (AGPL-3.0, planificación de uso de aeronaves), `3dangs28/3kaviation` (**MIT**),
+  `hergar11/FlightPlanPY`, `manueljesus00/plan-vuelo` (gestión de planes y documentación de **UAS**) y
+  🥇 **`NotRealTechEB/PlanVuelo`, descrito como *«microservicio de planes de vuelo dgac»* — es decir, código
+  escrito contra la autoridad aeronáutica civil de la región.** ⇒ **Lo que la región construye es la GESTIÓN
+  del plan; lo que no construye es el CÓDEC del fichero.** Exactamente el mismo patrón que `tarjeta de
+  embarque` = 4 en la pasada 62 y `hospedajes` = 467 en la 61: **no falta capacidad, falta la capa de
+  máquina.**
+- **Mercado y adopción, de fuente secundaria y así se cita.** Una previsión de proveedor sitúa el mercado de
+  IA en turismo de la región creciendo al **25,9 % CAGR**, de **93,7 M USD (2024)** a **372,6 M USD (2029)**.
+  Perú incorporó un asistente de IA al portal oficial **Peru.travel**, presentado como el primer asistente
+  conversacional oficial integrado en una plataforma nacional de turismo de Sudamérica; **LATAM Airlines**
+  lanzó un agente de planificación de viaje; **Rappi** empuja viaje desde la *superapp*. Una encuesta
+  patrocinada por Booking.com da **89 %** de familiaridad con IA, la más alta del mundo.
+  ⚠️ **Previsión de consultora y encuestas de parte interesada, no medición.**
+- **Regulación:** 🔴 **no encontré marco de IA específico de viaje en ningún país de la región, y se dice en
+  vez de callarlo.**
+- 🎯 **Posicionamiento Globant:** en LATAM el encargo es **convertir gestión en formato**. Hay equipos
+  escribiendo microservicios contra la DGAC y hay quien produce los planes más limpios del plano; **lo que
+  no hay es una pieza permisiva que emita el fichero.** Es el encargo más barato de los cuatro y el único
+  donde el estudio empezaría con una ventaja medida.
 
 ## Posicionamiento Globant
 
@@ -13811,3 +13935,69 @@ capacidad de integración.
 - 🔴 **Huecos declarados y NO rellenados:** no encontré marco de IA específico de viaje por país **ni en
   APAC ni en LATAM**; no encontré **ninguna implementación de referencia del formato en APAC ni en LATAM**;
   y no pude verificar **ninguna** de las 28 implementaciones contra el texto de la norma.
+
+## Market size — addendum de la pasada 63 (fichero de plan de vuelo, `.fms` · base de navegación `ARINC 424`)
+
+🔴 **No hay cifra de mercado para este plano, y decirlo es el dato.** Un lector de plan de vuelo no es una
+línea de gasto: es un componente de 1 a 11 KB de licencia dentro de un sistema de despacho, de un simulador
+o de un EFB. **Los cuatro hosts primarios que lo dimensionarían están bloqueados desde este entorno**
+(`G63-1`), así que **no se publica ninguna magnitud propia de este plano.**
+
+**Lo que sí se puede dimensionar, y se cita como dirección y no como magnitud:**
+
+- **El cimiento tiene dueño público en una sola región.** La **FAA publica el CIFP en ARINC 424**: el dato
+  de navegación del espacio aéreo estadounidense es descargable y su lector open source más citado tiene
+  **12 estrellas**. En EMEA el destinatario institucional del plan existe —**el IFPS de EUROCONTROL**— y su
+  host **no resuelve desde aquí**. En APAC y LATAM **no encontré publicación equivalente**.
+- **Adopción agéntica, que es lo que pone al plan en el camino crítico.** En la Phocuswright Conference 2026
+  se proyectó que **los agentes podrían reservar entre el 15 % y el 50 % de los billetes aéreos en dos
+  años**; IATA (*Global Passenger Survey* 2026) da **31 %** de viajeros que usarán IA para planificar y
+  reservar. ⚠️ **Proyección de conferencia y encuesta sectorial, no medición.**
+- 🥇 **La consecuencia operativa, que sí está medida en esta pasada y es lo que se factura:** el plano no
+  tiene una puerta, **tiene dos** (`3 version` y `1100 Version`), **y la altitud cambia de campo entre
+  ellas.** Un integrador que fije posiciones **no recibe un error: recibe un número plausible.** El gasto no
+  está en el parser —hay cuatro cimientos MIT o de dominio público— sino en **el detector de dialecto y la
+  cuarentena**, y hoy no lo pone nadie: **de los 8 árboles del plano, UNO solo emite los dos dialectos.**
+
+## Puntero regional — pasada 63
+
+**Las cuatro inserciones regionales de esta pasada viven DENTRO del ancla `## Opportunities by region`**,
+una por región, al nivel `####` y al final de cada bloque:
+
+| Región | Árboles del plano situados ahí | Qué dice la inserción |
+|---|---|---|
+| **North America** | **1 de 8** | La única región donde el regulador publica la base de navegación (FAA CIFP) — y su lector MIT tiene 12★ |
+| **EMEA** | **5 de 8**, la más poblada (62 %) | Están las dos únicas licencias permisivas en fichero y el único árbol que emite los dos dialectos; y está el IFPS, que no se puede consultar |
+| **APAC** | **1 de 8** | 🔴 **El mejor artefacto del plano y es PROPIETARIO**; y una base aeronáutica coreana cuya licencia es un correo. No falta capacidad: falta cesión |
+| **LATAM** | **1 de 8** | 🥇 El único árbol del brazo de destino persona, **5/5 conformes**, y **CC BY-NC-SA** ⇒ inútil para cliente. Control intra-región: `plan de vuelo` = **74** |
+
+**Instrumento de situación, declarado:** desfase horario UTC del último commit del clon, **corroborado con
+una segunda señal independiente donde la hay** (LATAM: el prefijo `SB` de Brasil en el aeródromo SBBI;
+EMEA: los cinco aeródromos rusos de `terenty-rezman`). ⚠️ **Sitúa una máquina en un momento, no una
+nacionalidad.** Se usa porque el endpoint `users/{login}` de la API **sigue bloqueado en esta sesión**
+(`G62-2`, heredado) y porque es la unidad correcta para preguntar dónde hay capacidad de integración.
+**Re-derivado con `assert` tras escribir: 4/4 bloques dentro del ancla, 4/4 al nivel `####`, 0 fuera, y cada
+bloque verificado caminando HACIA ARRIBA hasta su `###` de región.**
+
+## Citabilidad y huecos — addendum de la pasada 63
+
+- ✅ **Citable como PRIMARIO, porque son bytes leídos de un clon:** las 8 asignaciones de población y
+  ambición, las **33 instancias `.fms`** con su dialecto y su conformidad por comprobación, los **117
+  ficheros de licencia** con longitud cruda, longitud normalizada a LF y `sha256₁₂`, las **7 clases
+  byte-idénticas entre dueños distintos**, los desfases horarios, las **10 licencias declaradas sólo en
+  manifiesto** (dos de ellas `UNLICENSED`) y los **24 de 41 `package.json` con `private: true`**.
+- ⚠️ **Citable como SECUNDARIO y así marcado:** todas las cifras de adopción y mercado por región (Deloitte,
+  Phocuswright, IATA GPS, Marriott Bonvoy, Amadeus, Booking.com, Criteo, Skift, Mastercard,
+  MarketsandMarkets) y la cobertura de actores. **Son encuestas de parte interesada o proyecciones de
+  consultora.** La sanción de la SAMR a Trip.com (763 M USD) es **antimonopolio y NO está ligada a la IA**;
+  se cita así.
+- 🔴 **`G63-1`, UNDÉCIMA pasada consecutiva sin fuente primaria de normalizador o regulador, y aquí duele
+  en el sitio exacto porque el objeto medido ES un formato:** los cuatro hosts probados —`www.icao.int`,
+  `www.faa.gov`, `www.eurocontrol.int`, `aip.dfs.de`— devuelven los cuatro **403 `connect_rejected`** de la
+  política de red de la sesión. **El diseño de campos usado en la puerta se reconstruyó desde
+  implementaciones y desde los propios ficheros del plano, NO desde norma.** 🥇 **Un solo host en la lista
+  permitida convertiría la puerta de esta pasada de reconstruida a verificada — y habría evitado el cuarto
+  defecto de sonda, que fue exactamente creer una versión del formato y encontrarse dos.**
+- 🔴 **Huecos declarados y NO rellenados:** no encontré **marco de IA específico de viaje por país ni en APAC
+  ni en LATAM**; no encontré **publicación de base de navegación por regulador fuera de North America**; y
+  **no pude verificar ninguna de las 33 instancias contra texto normativo.**

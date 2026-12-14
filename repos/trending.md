@@ -12,6 +12,67 @@ updated: 2026-12-14
 > ciclo tienen contenido distinto.
 
 
+## 2026-12-14 — pasada 63: la hashabilidad de una licencia deja de ser una propiedad y pasa a ser una MAGNITUD (17 contra 1), y un fichero `LICENSE` que es una dirección de correo
+
+**Lo que se movió en la infraestructura del plan de vuelo.** Todas las filas **leídas por bytes** sobre
+**262 árboles clonados con `git clone --depth 1`**, `timeout 120` en todos, 1 fallo: **ningún código de
+terceros ejecutado, 32.ª pasada consecutiva, y es política.** **117 ficheros de licencia leídos.**
+
+### Lo que la flota tenía por cierto y esta pasada convierte en número
+
+| Licencia | Blobs | Longitudes crudas | Normalizadas a LF | Mayor clase byte-idéntica **entre dueños distintos** |
+|---|---|---|---|---|
+| **MIT** | **60** | **33** | **32** | 🥇 **1 — ninguna** |
+| GPL-3.0 | 35 | 7 | 7 | 🔴 **17** (`3972dc9744f6`, 35.149 B) |
+| GPL previa | 5 | 3 | 3 | 3 (`8177f9751321`, 18.092 B) |
+| BSD | 4 | 4 | 4 | 1 |
+| CC | 3 | 2 | 2 | 2 (`a2010f343487`, 7.048 B) |
+| **Propietarias** | **3** | 3 | 3 | 1 |
+| Apache-2.0 | 2 | 2 | 2 | 1 |
+| Unlicense | 1 | 1 | 1 | 1 |
+
+🥇🥇 **`R63-4`: la hashabilidad no es binaria — es el TAMAÑO DE LA MAYOR CLASE DE EQUIVALENCIA
+byte-idéntica entre dueños distintos. Vale 17 para GPL-3.0 y 1 para MIT, porque el texto canónico de MIT
+lleva DENTRO el nombre del titular y el de GPL-3.0 no.** Y **GPL-3.0 tampoco es una constante: son CINCO
+ATRACTORES** (34.523 · 35.141 · 35.147 · 35.148 · 35.149), y a cuál cae un fichero dice **qué herramienta y
+qué época lo copiaron**. **Sexta aparición de `3972dc9744f6` en la flota, ya en cuatro industrias.**
+
+**Confirmación de `R62-5` por bytes:** el único par MIT byte-idéntico del corpus (`PhilipWaight` ×2,
+`5226bcae124c`) mide **1.093 B en crudo y 1.073 normalizado** (`delta = 20`, veinte CRLF), **y 1.073 es una
+longitud LF que otros tres árboles tienen con hash distinto.** ⇒ **Normalizar fusiona lo que la longitud
+cruda separaba: publíquense las dos, siempre.**
+
+### Tres ficheros llamados `LICENSE` que no son licencias
+
+- 🔴 **[`lyestarzalt/x-dispatch`](https://github.com/lyestarzalt/x-dispatch) (83★), badge `NOASSERTION`,
+  1.416 B: *«All rights reserved … proprietary … made available for reference only»*.** Segunda instancia en
+  la flota del caso `retail` 54 (`NOASSERTION` escondiendo una prohibición), y aquí recae sobre **el mejor
+  artefacto del plano**.
+- 🥇🥇 **[`lancard/korea-flight-database`](https://github.com/lancard/korea-flight-database) (8★): `LICENSE`
+  de 111 B cuyo contenido íntegro es *«contact me. email: w_o_r_s_t_r_o_c_k_e_r@gmail.com — Remove the
+  underbar before using»*.** **No concede nada: es una invitación a negociar, ofuscada contra robots.**
+- 🥇 **[`csindle/gps2fgfp`](https://github.com/csindle/gps2fgfp): `LICENSE` de SIETE BYTES —`GPL v3`— que
+  NOMBRA una licencia en vez de SER una.** Ninguna herramienta de SBOM distingue eso de un texto completo.
+
+### Y el permiso que no es un fichero, incluido el permiso NEGATIVO
+
+De los 262 árboles, **146 no tienen fichero de licencia**; **10 declaran el permiso SÓLO en un manifiesto**
+(`der-On/flight-plan-converter` → `ISC`, `kognise/flight-plan-converter` → `MIT`,
+`rgeber/tilor-xp` → `MIT` en `Cargo.toml`, varios `ISC`…), **y dos de esos diez declaran `UNLICENSED`**
+(`ciaranf3308-star/flightdeck`, `rcfullscale/X-Plane-Complete-Scanning-Solution`).
+🥇 **«Sin fichero de licencia» y «`UNLICENSED` en `package.json`» se ven igual en la interfaz y no son lo
+mismo: el primero es silencio, el segundo es una negativa ya escrita.** La obligación 13 se amplía.
+
+🔴 **Defecto de sonda publicado con su efecto medido (obligación 4): mi censo usaba una lista enumerada de
+nombres y no contenía `LICENCE.md`. Perdió 1 fichero de 117 = 0,85 %… y era el del repositorio con MÁS
+ESTRELLAS del token** (`jack-laverty/arinc424`, 105★, **MIT, 1.069 B**). 🥇 **La tasa es la métrica
+equivocada para un defecto de muestreo sobre una población sesgada por estrellas.** Arreglo: **nombre base
+sin extensión**, sin distinguir mayúsculas.
+
+⚠️ **Y una trampa de clonado que ya va por la quinta:** `flightgear/flightgear` tiene rama por defecto
+**`next`** y `openscope/openscope` **`develop`**, que se suman a `odoo` = `20.0`, `bagisto` = `2.5` y
+`unopim` = `3.x`. **Un script que asuma `main` falla contra dos de los simuladores más grandes del sector.**
+
 ## 2026-12-14 — pasada 62: una MPL-2.0 byte-idéntica entre dos dueños, una GPL-3.0 que sólo cambiaba en los FINALES DE LÍNEA, y una licencia que no es un fichero
 
 **Lo que se movió en la infraestructura del códec de tarjeta de embarque.** Todas las filas **leídas por

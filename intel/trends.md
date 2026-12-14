@@ -10408,3 +10408,373 @@ sin adornos: ese plano NO TIENE REGULADOR, así que la nominación se cumplió e
   «moveto» de SVG. La colisión no es casual: los dos son formatos posicionales diseñados para empezar por
   una letra de mandato.** ⇒ **En este plano, el ruido vive en los ASSETS del propio repositorio correcto,
   no en otro repositorio.**
+
+## 467. `R63-1`: una especificación CON CAMPO DE VERSIÓN no es una puerta — es tantas puertas como versiones vivas tenga, y la rama (d) se dispara por primera vez en la flota — 2026-12-14, pasada 63
+
+**La nominación de la 62 pedía** *un solo plano, una sola puerta, y dos poblaciones que se distinguen por si
+el valor que entregan es LEÍDO POR OTRA MÁQUINA O POR UNA PERSONA*. Elegí el **fichero de plan de vuelo
+`.fms`** por la misma razón que la 62 eligió BCBP: **una especificación, un cargador, una consecuencia, por
+construcción.** Era falso, y el corpus lo dice sin ambigüedad.
+
+**La misma extensión `.fms` contiene DOS GRAMÁTICAS INCOMPATIBLES**, y no es una errata ni una minoría:
+
+| Dialecto | Segunda línea | Cabeceras | Campos por registro | Instancias |
+|---|---|---|---|---|
+| **Heredado** | `3 version` | ninguna: ni `CYCLE`, ni `ADEP`/`ADES`, **ni `NUMENR`** | **5** (`tipo ident altitud lat lon`) | **11** |
+| **X-Plane 11/12** | `1100 Version` | `CYCLE`, `ADEP`, `DEPRWY`, `SID`, `ADES`, **`NUMENR`** | **6** (`tipo ident via altitud lat lon`) | **22** |
+
+🥇 **`R63-1`: la «puerta constante por construcción» que un formato parece regalar NO EXISTE en cuanto el
+formato lleva un campo de versión. Un contenedor con versión es una FAMILIA de puertas, y la versión no se
+reparte al azar entre poblaciones: las 11 instancias heredadas viven TODAS en el brazo de destino máquina
+—son fixtures de regresión de un conversor— y el brazo de destino persona es 100 % XP11.** La versión está
+**confundida con el destino**, que es precisamente lo que la rama (d) del sobre pre-declaró como motivo de
+irrealizabilidad.
+
+🔴 **Por tanto, y por la regla escrita ANTES de medir: EL DISEÑO SE DECLARA IRREALIZABLE SOBRE ESTE PLANO Y
+`R62-1` NO RECIBE VEREDICTO.** La rama (d) dice literalmente *«si las dos poblaciones no comparten la MISMA
+puerta, se declara irrealizable y NO se sustituye por dos puertas distintas»*. **No se sustituye.** Lo que
+sigue publicado abajo es censo y exploración etiquetada como tal, no la prueba de la nominación.
+
+🥇🥇 **Y esto corrige a la pasada 62 en su propia premisa, que la flota compró sin discutir.** La 62 escribió
+que BCBP garantiza la puerta *«mejor que cualquier par de reguladores»*. **Mejor no quiere decir bien:**
+BCBP tiene versiones (la fila de `adamfisher` cubre *«hasta la versión 8»*), de modo que la pasada 62 midió
+una población con un campo de versión **sin estratificar por él**. 🔧 **Toda medición de conformidad sobre un
+formato debe publicar el reparto de versiones de su corpus, o su tasa global es una media entre puertas
+distintas.**
+
+## 468. Por qué este plano no podía contestar la pregunta, con los números delante y sin adornos — 2026-12-14, pasada 63
+
+Aunque la rama (d) no se hubiera disparado, el plano **no tenía potencia**, y las ramas (a), (e) y la celda
+vacía lo cierran por tres caminos independientes:
+
+| Magnitud | Umbral sellado | Medido | Resultado |
+|---|---|---|---|
+| Árboles con ≥1 instancia | ≥ 8 | **8** | 🟢 al filo |
+| Instancias totales | ≥ 60 | **33** | 🔴 |
+| Brazo de destino más pequeño | ≥ 15 | **5** (persona) | 🔴 **rama (e) disparada** |
+| Celda `PERSONA × BIBLIOTECA` | — | **0** | 🔴 **interacción inidentificable** |
+| Colinealidad destino↔ambición | < 85 % | **80 %** (4 de 5 máquina son biblioteca) | 🟢 **no se disparó la rama (f)** |
+
+**El reparto, para que quede listado crudo (obligación 11):** destino **MÁQUINA** = 5 árboles / 22
+instancias; destino **PERSONA** = 1 árbol / 5 instancias; **NO CLASIFICADOS** = 2 árboles / 6 instancias.
+**0 exclusiones por binario, 0 por vacío, 0 fuera de puerta.**
+
+🥇 **La ironía medida, y es un resultado en sí: la rama (f) —la colinealidad, que yo señalé en el sobre como
+«el fallo más probable del diseño»— NO se disparó (80 % < 85 %). Lo que mató el diseño fue una celda vacía
+que no había previsto. Pre-declarar la rama correcta no protege de la rama que no se nombró.**
+
+⚠️ **Y la dirección del estimador puntual, publicada con su intervalo y SIN cantar dirección, como la rama
+(e) obliga:** destino persona **5/5 = 100 %**, destino máquina **20/22 = 91 %**, no clasificados **4/6**.
+**Con n = 5 en el brazo pequeño esto no distingue nada** —el intervalo de Wilson al 95 % para 5/5 baja hasta
+≈ 57 %— pero **apunta al revés que `63-P3`**, que predecía máquina ≥ persona + 20 pp. **Se deja escrito
+exactamente así: ni acierto ni refutación, una flecha sin fuerza.**
+
+## 469. `R63-2`: el token institucional SÍ es el token de la oferta cuando nombra al FORMATO, y muere cuando nombra al INSTRUMENTO que lo impone — 2026-12-14, pasada 63
+
+**`63-P7` queda REFUTADO, y la refutación vale más que el acierto habría valido.** Predije que los tres
+identificadores institucionales devolverían ≤15 repositorios y ≤2/10 en plano, replicando el #168 de la 62
+(`iata 792` = 2) y `retail` 54 (`tobacco products directive` = 0). Medido:
+
+| Token desnudo | Repos | Cabeza en plano | Qué nombra |
+|---|---|---|---|
+| `doc 4444` | **10** | **2/10** | **El INSTRUMENTO**: el PANS-ATM que *obliga* a presentar un plan |
+| `icao flight plan` | **15** | **≈7/10** | Mezcla: nombre común del artefacto |
+| `arinc 424` | **41** | **≈10/10** | 🥇 **EL FORMATO MISMO** |
+
+🥇🥇 **`R63-2`: un identificador normativo es token de oferta si y sólo si ES EL NOMBRE DEL FORMATO. Si
+nombra al instrumento que manda usar el formato, está muerto, porque quien implementa no nombra la norma:
+nombra lo que escribe en disco.** `ARINC 424` es a la vez la norma y el nombre del fichero, y por eso su
+token devuelve **105★ de biblioteca MIT en la primera fila**; `Doc 4444` es una norma de procedimientos
+cuyo producto se llama *flight plan*, y por eso su token devuelve **puerto 4444, volcados SQL y un payload
+de XSS** (ver censo #174).
+
+🥇 **El control está DENTRO del mismo sector, la misma sesión y el mismo idioma**, que es lo que la
+obligación 11 exige y lo que convierte esto en hallazgo y no en anécdota: **dos identificadores
+institucionales de la misma industria, medidos con el mismo instrumento, con 2/10 y 10/10 en plano.** ⇒
+**La generalización que la 62 escribió —*«el token institucional NUNCA es el token de la oferta»*— era
+demasiado ancha y queda corregida a su forma condicional.**
+
+## 470. `R63-3`: la definición estructural de «destino persona» tiene un punto ciego, y es el artefacto MÁS puro de esa clase — 2026-12-14, pasada 63
+
+La nominación definió destino por evidencia estructural: *«¿hay un consumidor automático en el propio árbol,
+un test de ida y vuelta, un esquema?»*. Dos árboles del plano devuelven **ninguna de las dos cosas**:
+
+- **`terenty-rezman/falcon7x_fms_flight_plans`** — cinco planes rusos (URSS, UUWW, ULLI, URKG, UWKD) en la
+  raíz del repositorio. **Ni una línea de código. Ni interfaz. Ni test. Ni manifiesto.**
+- **`javirs200/fmsConverter`** — un `.bat` y un `input.fms` suelto.
+
+🥇 **`R63-3`: la regla presupone que el árbol HACE algo con el valor. Una COLECCIÓN DESNUDA no hace nada
+—es el valor y nada más— y por eso la regla devuelve «no clasificado» justo sobre el artefacto más
+inequívocamente destinado a una persona que hay en el plano: cinco planes que alguien carga a mano en el FMS
+de un Falcon 7X.** La ausencia de consumidor automático se definió como *evidencia de destino persona*
+sólo **en conjunción** con evidencia de renderizado; cuando no hay ni lo uno ni lo otro, el esquema se queda
+mudo. **6 de las 33 instancias (18 %) caen en ese hueco.**
+
+🔧 **Arreglo para quien herede esto, y es la obligación 9 instanciada:** añádase un tercer valor,
+**`PAYLOAD-PURO`** = *el árbol no contiene más que instancias del formato y, a lo sumo, un script de un solo
+uso*. **No se fuerce a «persona» por intuición** —eso sería clasificar por descripción (obligación 8)— pero
+**no se cuente como ruido**: es la clase con la relación señal/código más alta de todo el plano.
+
+## 471. `R63-4`: la hashabilidad de una licencia no es binaria — es el TAMAÑO DE LA MAYOR CLASE DE EQUIVALENCIA, y vale 17 contra 1 — 2026-12-14, pasada 63
+
+**117 ficheros de licencia leídos por bytes sobre 262 árboles clonados.** Reparto: **MIT 60** · GPL-3.0 35 ·
+GPL previa 5 · BSD 4 · otras 4 · CC 3 · **propietarias 3** · Apache-2.0 2 · Unlicense 1.
+
+**Clases byte-idénticas que se repiten entre DUEÑOS DISTINTOS — siete, y las siete son copyleft o CC:**
+
+| Hash | Longitud | Árboles | Licencia |
+|---|---|---|---|
+| `3972dc9744f6` | **35.149 B** | **17** | GPL-3.0 — **SEXTA aparición en la flota, ya en cuatro industrias** |
+| `8ceb4b9ee5ad` | 35.147 B | 4 | GPL-3.0 |
+| `0ae0485a5bd3` | 35.148 B | 4 | GPL-3.0 (`albar965` ×2 y dos terceros) |
+| `8486a10c4393` | 34.523 B | 4 | GPL-3.0 |
+| `589ed823e9a8` | 35.141 B | 3 | GPL-3.0 |
+| `8177f9751321` | 18.092 B | 3 | GPL previa |
+| `a2010f343487` | 7.048 B | 2 | Creative Commons |
+
+**MIT: 60 copias, 33 longitudes crudas, 32 normalizadas a LF, y CERO clases idénticas entre dueños
+distintos.** El único par byte-idéntico MIT del corpus (`5226bcae124c`, 1.093 B) es **del mismo dueño**
+(`PhilipWaight` ×2), exactamente como en la 62.
+
+🥇🥇 **`R63-4`, que sustituye a la formulación binaria de `media` P55 y de `R62-5`: la hashabilidad es una
+MAGNITUD, no una propiedad — el tamaño de la mayor clase de equivalencia byte-idéntica entre dueños
+distintos. Vale 17 para GPL-3.0 y 1 para MIT, y la causa es que el texto canónico de MIT lleva DENTRO el
+nombre del titular y el de GPL-3.0 no.** 🥇 **Y el corolario que importa para la flota: GPL-3.0 tampoco es
+una constante, es un conjunto de ATRACTORES —35.141 / 35.147 / 35.148 / 35.149 / 34.523— y a qué atractor
+cae un fichero dice qué herramienta y qué época lo copiaron. Cinco atractores, no un número.** Quinta vez
+que la flota confirma que **toda longitud es una instancia y nunca una constante**.
+
+**Y la confirmación de `R62-5` por bytes:** el par `PhilipWaight` mide **1.093 B en crudo y 1.073
+normalizado a LF** (`delta = 20`, veinte CRLF) — **1.073 es una de las longitudes LF observadas en otros
+tres árboles con hash distinto.** ⇒ **Normalizar fusiona lo que la longitud cruda separaba: publíquense las
+dos, siempre.**
+
+## 472. `R63-5`: `NOASSERTION` vuelve a esconder una PROHIBICIÓN, y un manifiesto puede llevar permiso NEGATIVO — 2026-12-14, pasada 63
+
+🔴 **El hallazgo caro del plano.** [`lyestarzalt/x-dispatch`](https://github.com/lyestarzalt/x-dispatch) —
+**83★, el artefacto mejor construido del plano**, con `src/lib/parsers/{apt,fms,nav}` y `schemas.ts`— trae un
+`LICENSE` de **1.416 B** que dice: *«Copyright (c) 2026 Lyes Tarzalt. All rights reserved. This software and
+its source code are proprietary. The source code is made available for reference only.»* **La API lo badgea
+`NOASSERTION`, que es exactamente lo que badgea una BSD-3 con preámbulo propio** (`sfomuseum`, pasada 62).
+
+⇒ **Segunda instancia en la flota del caso `retail` 54, y ya son tres contando `iko-san/SimLog-Download`
+(537 B, EULA propietaria en fichero llamado `LICENSE`).** `NOASSERTION` sigue teniendo **dos causas que
+exigen respuestas OPUESTAS**: cuerpo permisivo con añadido (usable) o aviso propietario (inutilizable).
+**Léase el blob; nunca se infiera del badge en NINGUNA de las dos direcciones.**
+
+🥇 **Y lo nuevo de esta pasada, que ningún patrón anterior recoge: la licencia puede ser un NO.** De los 262
+árboles, **146 no tienen fichero de licencia** y **10 declaran el permiso sólo en un manifiesto** — y de esos
+diez, **dos declaran `UNLICENSED`** (`ciaranf3308-star/flightdeck`, `rcfullscale/X-Plane-Complete-Scanning-Solution`).
+**«Sin fichero de licencia» y «`UNLICENSED` en `package.json`» se ven igual en la interfaz y no son lo
+mismo: el primero es silencio y el segundo es una negativa ya escrita.** 🔧 La obligación 13 se amplía:
+*mírese el manifiesto, y acéptese que puede contener permiso negativo.*
+
+## 473. El defecto de sonda de esta pasada: CUATRO generaciones, dos fallaron CERRADO, y la causa raíz es UNA SOLA — 2026-12-14, pasada 63
+
+**Obligación 4: todo defecto se publica con su efecto medido.** Cuatro, en orden:
+
+1. 🔴 **Gate v1 — el registro de waypoint detectado POR FORMA.** `^[0-9]{1,2}\s+\S+` casaba también la línea
+   `3 version`. **Efecto medido: +1 registro fantasma en TODO fichero del dialecto heredado ⇒ habría
+   fabricado un desajuste de `NUMENR` del 100 %, que es exactamente el estadístico que `63-P5` mide.**
+   Arreglo: los registros son **POSICIONALES** (los que siguen a `NUMENR`). **Lo cazó el control POS-1 antes
+   de tocar el corpus.**
+2. 🔴 **Pureza del clasificador v1 — falso positivo sobre su propia prosa.** El `assert` que prohíbe tokens
+   de conformidad en las reglas de clasificación **leyó su propio docstring** y se negó a ejecutar.
+   **Efecto medido: 0 filas afectadas — falló CERRADO.** 🥇 **Y es la diferencia exacta con el fallo de
+   `retail` 54, cuya puerta falló ABIERTO con 20 falsos positivos: un control que se niega a correr cuesta
+   cinco minutos; uno que aprueba de más cuesta la pasada.** Arreglo: se extraen docstring y comentarios
+   con `ast` antes del barrido.
+3. 🔴 **Censo de licencias v1 — lista enumerada de nombres de fichero sin `LICENCE.md`.** **Efecto medido:
+   1 fichero de 117 = 0,85 %… y era el del repositorio con MÁS ESTRELLAS del token** (`jack-laverty/arinc424`,
+   105★, MIT). 🥇 **La tasa es la métrica equivocada para un defecto de muestreo sobre una población sesgada
+   por estrellas.** Arreglo: nombre base sin extensión, sin distinguir mayúsculas.
+4. 🔴🔴 **Y el grave, porque estaba DENTRO DEL SOBRE: la comprobación 6 sellada fijaba las posiciones
+   3/4/5 para altitud/lat/lon — las del dialecto heredado— y las aplicaba a los 22 ficheros XP11, donde la
+   altitud está en el campo 4.** **Efecto medido: conformidad 0/33 = 0 % en TODAS las celdas, con la
+   comprobación 6 fallando 27 de 33 veces. Habría publicado «este plano no conforma nunca».**
+
+🥇🥇 **La causa raíz es UNA y es nueva: MIS CINCO CONTROLES ERAN FICHEROS QUE YO MISMO ESCRIBÍ. Un control
+positivo de autoría propia valida la CONSISTENCIA INTERNA del instrumento y jamás su VALIDEZ EXTERNA,
+porque se escribe desde la misma creencia equivocada que el instrumento.** POS-1 pasó a 6/6 **porque lo
+redacté con el layout heredado, igual que la comprobación 6**. Ninguna cantidad de `assert` sobre ficheros
+propios habría encontrado el dialecto XP11: **sólo lo encontró abrir un fichero real del plano.**
+🔧 **Obligación nueva y permanente para la 64: TODO CONTROL POSITIVO DE UNA PUERTA SELLADA INCLUYE AL MENOS
+UNA MUESTRA DE BYTES TOMADA DEL PLANO, NO ESCRITA POR MÍ — y se toma ANTES de sellar.**
+
+## 474. Resultado del sobre sellado de la pasada 63: 5 aciertos · 2 refutaciones · 1 medio · 2 no adjudicables — 2026-12-14, pasada 63
+
+**`compose/predictions_pasada63.md`, 9.036 B / `sha256₁₂ 9eb07928c5f2`, sellado 2026-12-14T11:38:37Z**
+antes de la primera `WebSearch` **y** antes de la primera llamada a `search/repositories`, copia fuera del
+repositorio, **re-verificada BYTE-IDÉNTICA con `cmp` después de escribir**.
+
+| # | Predicción | Veredicto |
+|---|---|---|
+| `63-P1` | ≥8 árboles con instancia | 🟢 **ACIERTO al filo: 8 exactos** |
+| `63-P2` | ≥60 instancias y ≥15 en el brazo pequeño | 🔴 **REFUTADO por partida doble: 33 y 5** |
+| `63-P3` | Máquina ≥ persona **+20 pp** | ⬜ **NO ADJUDICABLE (rama (e)).** Estimador puntual **al revés**: 91 % contra 100 % |
+| `63-P4` | Brecha de ambición ≥10 pp menor en el brazo máquina | ⬜ **INIDENTIFICABLE: la celda `PERSONA × BIBLIOTECA` es 0.** `R62-1` **sin veredicto** |
+| `63-P5` | ≥1 desajuste de `NUMENR`; ≥60 % en destino persona | 🟡 **MEDIO: 2 de 22 existen, y el 0 % está en persona — la segunda mitad refutada** |
+| `63-P6` | `flightplan` ≥6/10 fuera de plano, cabeza = herramienta SSH | 🟢 **ACIERTO: 736 repos, cabeza `pstadler/flightplan` 1.808★ MIT, 6/10 fuera** |
+| `63-P7` | Tres tokens institucionales ≤15 repos y ≤2/10 en plano | 🔴 **REFUTADO: `arinc 424` = 41 con cabeza ≈10/10 EN plano (`R63-2`)** |
+| `63-P8` | NA+EMEA ≥60 %, LATAM ≤2 | 🟢 **ACIERTO: 6/8 = 75 % y LATAM = 1, con control intra-región** |
+| `63-P9` | ≥5 longitudes MIT; 0 pares entre dueños; ≥1 licencia de manifiesto o `NOASSERTION` permisiva | 🟢🟢 **ACIERTO TRIPLE: 33 longitudes; 0 pares entre dueños; 10 licencias sólo en manifiesto** |
+| `63-P10` | ≥1 disociación descripción↔código/manifiesto | 🟢 **ACIERTO: `KOKAProduktion` se llama `accessible` en su `package.json`; `SkyLink-API/aerodrome-charts-api` se llama `skylink-api-examples`; y 24 de 41 `package.json` declaran `private: true`** |
+
+**`G63-1` se midió y NO se apunta**, como el sobre pre-declaró: 0 de 4 hosts primarios resuelven
+(`www.icao.int`, `www.faa.gov`, `www.eurocontrol.int`, `aip.dfs.de`, los cuatro **403 `connect_rejected`**).
+🥇 **Esto es la obligación 7 honrada en la dirección difícil: degradar a control algo que llevaba veinte
+pasadas sin fallar, ANTES de sellar, en vez de cobrarlo como acierto. La 62 no lo hizo con `62-P6` y lo
+escribió ella misma en su autocrítica.**
+
+### 13. Obligaciones de método que hereda la pasada 64
+
+1. 🔧🔧🔧 **TODO CONTROL POSITIVO DE UNA PUERTA SELLADA INCLUYE UNA MUESTRA DE BYTES DEL PLANO, NO ESCRITA
+   POR MÍ, TOMADA ANTES DE SELLAR.** Nueva y es la central: **cinco controles de autoría propia dejaron
+   pasar un dialecto entero y la conformidad habría salido 0 % en todas las celdas** (§473). Un control
+   propio valida consistencia interna, nunca validez externa. **Permanente.**
+2. 🔧🔧🔧 **TODA MEDICIÓN DE CONFORMIDAD SOBRE UN FORMATO PUBLICA EL REPARTO DE VERSIONES DE SU CORPUS.**
+   Nueva: sin estratificar por versión, una tasa global es una media entre puertas distintas — y eso afecta
+   **retroactivamente a la pasada 62** (§467).
+3. 🔧🔧🔧 **UN CRITERIO DE EXTRACCIÓN NUNCA SE DERIVA DE LA ESPECIFICACIÓN CONTRA LA QUE SE MIDE** (heredada
+   de la 62, **cumplida**: extracción por extensión, pureza del selector y del clasificador afirmada en
+   código antes del barrido). **Permanente.**
+4. 🔧🔧🔧 **UN CONTROL POSITIVO Y UNO NEGATIVO POR CADA REGLA DE EXTRACCIÓN** (heredada, **cumplida y
+   rentable**: cazó dos de los cuatro defectos antes de tocar el corpus).
+5. 🔧🔧 **TODO DEFECTO DE SONDA SE PUBLICA CON SU EFECTO MEDIDO** (heredada, **cumplida cuatro veces**:
+   +1 fantasma por fichero · 0 filas · 1 de 117 · 0/33 en todas las celdas).
+6. 🔧🔧 **AL ENUMERAR CRITERIOS ESTRUCTURALES, LA LISTA SERÁ INCOMPLETA** (heredada de la 62, **y volvió a
+   dispararse dos veces**: faltaba `LICENCE.md` en el censo y faltaba la clase `PAYLOAD-PURO` en el esquema de
+   destino). **Dígase «y equivalentes» y decláresela al adjudicar.**
+7. 🔧🔧 **UNA PREDICCIÓN QUE NO PUEDE FALLAR NO ES UNA PREDICCIÓN** (heredada, **CUMPLIDA por primera vez en
+   la dirección difícil**: `G63-1` degradado a control antes de sellar).
+8. 🔧🔧 **NO CLASIFICAR POR DESCRIPCIÓN** (heredada, **sexta consecutiva que caza algo**: `R63-5` y las dos
+   disociaciones de `63-P10`). **0 filas adjudicadas a mano en el plano; los 2 árboles sin evidencia se
+   dejaron NO CLASIFICADOS en vez de forzarlos.**
+9. 🔧🔧 **PRE-DECLARAR LA RAMA INDECIDIBLE — Y ACEPTAR QUE LA RAMA QUE MATE EL DISEÑO SERÁ OTRA.** Heredada y
+   **cumplida con una lección**: pre-declaré la colinealidad como «el fallo más probable» y **no se disparó
+   (80 % < 85 %)**; lo que mató el diseño fue **una celda vacía que no nombré** (§468).
+10. 🔧🔧 **PUBLICAR EL PAR (LONGITUD, HASH) CRUDO **Y** NORMALIZADO A LF Y COMPARARLO CONTRA PASADAS
+    ANTERIORES** (heredada, **cumplida**: `3972dc9744f6` por **sexta** vez, y `R63-4` convierte la propiedad
+    en magnitud).
+11. 🔧🔧 **TODO RECUENTO DE AUSENCIA CON SU LISTADO CRUDO Y SU CONTROL INTRA-REGIÓN** (heredada, **séptima
+    consecutiva**: LATAM = 1 árbol va con `plan de vuelo` = **74** listado y leído).
+12. 🔧 **FRONTERAS DE PALABRA Y TOKEN DESNUDO + CABEZA EN TODA CONSULTA** (heredada, cumplida: `flightplan`,
+    `doc 4444`, `arinc 424`, `icao flight plan`, `plan de vuelo`, `navdata` medidos desnudos).
+13. 🔧 **LEER EL BLOB SIEMPRE, EN LAS DOS DIRECCIONES; LA LICENCIA PUEDE NO SER UN FICHERO — Y PUEDE SER UN
+    «NO».** Ampliada esta pasada (`R63-5`): el manifiesto puede declarar **`UNLICENSED`**, que no es
+    silencio sino negativa.
+14. 🔧 **RE-DERIVAR EL PUNTERO REGIONAL CON `assert`** (**4/4, decimotercera consecutiva**) y **verificar el
+    nivel `####`**. **El ancla, SIEMPRE anclada: la subcadena casa 33 veces, el ancla exacta 1.**
+15. 🔧 **`timeout` EN TODO CLON Y TODA LLAMADA DE RED** (heredada, cumplida: **262 de 263 clones terminaron**,
+    1 fallo, ninguno colgado).
+
+🎯 **NOMINACIÓN PARA LA PASADA 64 — SEPARAR LA COMPETENCIA DEL INTEGRADOR DE LA SUPERFICIE DE FALLO DE LA
+VERSIÓN. 🥇 Nombro la LEY, no el ejemplo:** *un solo plano, un solo contenedor, y **DOS VERSIONES VIVAS de
+la misma especificación**, midiendo la conformidad del valor entregado **por artefacto Y por versión**.*
+
+**Lo que esta pasada deja sin resolver y es la pregunta correcta:** descubrí que un contenedor con campo de
+versión son dos puertas, pero **no pude saber a qué se adhiere la conformidad**. Dos hipótesis rivales con
+predicciones opuestas y medibles:
+
+- **(H1) la conformidad es del ARTEFACTO** (competencia del integrador) ⇒ un mismo artefacto que emite las
+  dos versiones conforma **igual** en ambas, y la varianza entre artefactos ≫ la varianza entre versiones.
+  **Si gana H1, lo que se vende es formación.**
+- **(H2) la conformidad es de la VERSIÓN** (superficie de fallo) ⇒ la versión con más campos obligatorios
+  conforma **peor**, **de forma uniforme en todos los artefactos**, porque cada campo obligatorio nuevo es
+  una ocasión nueva de equivocarse. **Si gana H2, lo que se vende es arquitectura: compuerta por versión.**
+
+🥇 **El diseño decisivo, y digo por qué este plano no pudo darlo: hacen falta ≥ 2 artefactos que emitan LAS
+DOS versiones. Aquí había exactamente UNO (`der-On/flight-plan-converter`, 7 heredadas + 4 XP11), y con
+n = 1 artefacto el efecto del artefacto y el de la versión son el mismo número.**
+
+⚠️ **Ramas indecidibles PRE-DECLARADAS:** (a) **si hay < 2 artefactos que emitan las dos versiones, se
+declara irrealizable y NO se sustituye por una comparación entre artefactos distintos** — es la rama (d) de
+esta pasada, aprendida a su precio; (b) **el umbral se fija por potencia sobre el tamaño real del plano y se
+escribe en el sobre antes de contar**, y **se nombra explícitamente la celda que podría quedar vacía**
+(obligación 9 de arriba); (c) **las versiones se identifican por una marca del contenedor, nunca por los
+campos cuya conformidad se mide** (obligación 3); (d) 🔴 **el control positivo de la puerta incluye bytes
+tomados del plano antes de sellar** (obligación 1); (e) **si las dos versiones no tienen el mismo número de
+comprobaciones aplicables, se publica la conformidad POR COMPROBACIÓN y no una tasa agregada** — exigir
+`NUMENR` a un dialecto que no lo tiene es inventar un incumplimiento.
+
+⚠️⚠️ **Y la meta-lección, honrada por VIGESIMOTERCERA pasada consecutiva: NOMINAR LA LEY, NO EL EJEMPLO.**
+La 62 nombró una forma —*dos poblaciones separadas por quién lee el valor entregado*— y dejó libres el plano
+y el deber, y por eso esta pasada pudo medir un plano virgen (`flight plan` · `plan de vuelo` · `doc 4444` ·
+`route string` · `simbrief` · `cifp` · `navdata` · `x-plane` = **0 apariciones en 62 pasadas**) en vez de
+relitigar el código de barras. 🥇 **Y la libertad pagó por séptima vez seguida, aunque de un modo que no
+esperaba: al no estar atado al ejemplo elegí un plano cuyo fracaso ENSEÑA —la puerta constante no existe—
+en lugar de confirmar cómodamente `R62-1` sobre un formato sin versiones.** 🔴 **El precio, dicho sin
+adornos: la nominación de la 62 queda SIN CONTESTAR, y quien herede esto debe saber que `R62-1` sigue vivo
+y sin prueba independiente.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** el **fichero de plan de vuelo `.fms`, sus dos dialectos y el token
+  `ARINC 424` (esta pasada, 63)**, el código de barras de la tarjeta de embarque y el reparto
+  biblioteca/transporte sobre `BCBP` / Resolution 792 (62), el registro documental de viajeros y el reparto
+  de puertas de SES.HOSPEDAJES (61), la procedencia del dato meteorológico (60), la atribución de
+  OpenStreetMap (59), el contenido de guía bajo compartir-igual (58), el permiso del dato aeronáutico (57),
+  la licencia del dato ferroviario británico (56), el padrón de aeronaves civiles (55), la alegación
+  ambiental (54), los derechos del pasajero ferroviario (53), la franja aeroportuaria (52), el intervalo de
+  superficie (51), el intercambio de distribución (50), la habilitación del visitante (49), la clasificación
+  hotelera (48), los derechos del pasajero aéreo (47), el certificado de vacunación (46), el tiempo de
+  conducción (45), la garantía de pago (44), la piscina (43), el objeto perdido (42), el cupo de visitante
+  (41), turismo médico (40), traslado del paciente vivo (39), cupo de peregrinación (38), teleférico (37),
+  sustracción de menores (36), traslado de restos (35), propina (34), seguridad edilicia (33), menor no
+  acompañado (32), devolución de impuesto (31), precio total (30), especie protegida (29), animal vivo (28),
+  pasivo de fidelización (27), ruido aeroportuario (26), compensación por disrupción (25), tiempo compartido
+  (24), dato anticipado de carga (23), franja (22), tributo de pernoctación (21), ancla de confianza y
+  documento de viaje / MRZ (20 y 57), crucero (18), custodia de fondos (15), y la unidad regulada / número
+  STR (13).
+- **SATURADOS, no extraer más del nombre:** los heredados (`darwin`, `rail`, `train`, `gtfs`, `OGL`, `AIP`,
+  `CIF`, `TRUST`, `openaip`, `notam`, `aixm`, `aeronautical information`, `travel agent AI MCP`,
+  `travel guide offline`, `osm`, `odbl`, `weather-app/1.0`, `api.weather.gov`, `open-meteo`,
+  `openweathermap`, `locationforecast`, `nlod`, `dwd`, `ses hospedajes`, `parte de viajeros`, `hospedajes`,
+  `hospederia`, `registro de viajeros`, `meldeschein`, `bcbp`, `iata 792`, `pdf417 boarding`,
+  `boarding pass barcode`, `aztec boarding pass`, `bordkarte`, `tarjeta de embarque`), **y nuevos:
+  `flightplan`** (736, **cabeza agotada**), **`doc 4444`** (10, **agotado**: son diez),
+  **`arinc 424`** (41, cabeza leída), **`icao flight plan`** (15, **agotado**), **`fms flight plan`** (15),
+  **`flight plan converter`** (19), **`x-plane fms`** (15), **`efb flight plan`** (17),
+  **`flight plan parser`** (17), **`plan de vuelo`** (74, cabeza leída y es el control intra-región).
+  **`simbrief`** (158), **`navdata`** (175), **`navlog`** (110), **`littlenavmap`** (28) y
+  **`x-plane flight plan`** (51) quedan **medidos pero NO agotados**: sólo leída la cabeza.
+  🔴 **`flight planning` = 3.796 queda SIN MEDIR salvo su cabeza: es el token de los DRONES, no el del plan
+  de vuelo de aviación.**
+
+### 🔎 Censo de ruido #173–#177 — el número de la norma es un puerto de Metasploit, y una licencia que es una dirección de correo
+
+- **#173 — `flightplan` = 736 y la cabeza no es aviación: es DESPLIEGUE POR SSH.**
+  `pstadler/flightplan` **1.808★ MIT** — *«Run sequences of shell commands against local and remote hosts»*—
+  es la primera fila, y por delante del planificador real del sector (`albar965/littlenavmap`, 1.640★
+  GPL-3.0). Fuera de plano en los diez primeros: la herramienta SSH, **`eniac/Flightplan` 31★ Apache-2.0
+  (¡cadena de herramientas para descomponer programas P4 de red!)**, `JMG30/flight_planner` 51★ GPL-2.0
+  (fotogrametría con dron), `hotosm/drone-flightplan` 19★ AGPL-3.0, `pdfinn/flightplan2litchimission` 20★
+  MIT (dron otra vez) y 🥇 **`schlosrat/FlightPlan` 12★ — *«Plan your (space) Flight!»*, que son nodos de
+  maniobra de KERBAL SPACE PROGRAM.** ⇒ **Seis de diez contestan a otra pregunta, y las respuestas son
+  despliegue de servidores, compiladores de red, agricultura de precisión y un videojuego espacial.**
+- **#174 — `doc 4444` = 10, y el identificador del instrumento devuelve un PUERTO.** Listado crudo completo
+  porque son diez: en plano sólo `pventon/ICAO-ATS-and-OLDI-Message-Parser` **24★** y `yyqyu/FPLParser`
+  **0★**. El resto: `Don-No7/Hack-SQL` **155★** (un volcado de SQLiteStudio), `Sdudukagit/docker44444`,
+  `birinstore/docker-front-4444`, un `OnDoc444444` y 🥇 **`testnsh/lol` 7★, cuya descripción es literalmente
+  un payload de XSS (`" onmouseover=alert(9205) …`)**. **4444 es el puerto por defecto de Metasploit y de
+  medio tutorial de Docker**, así que el número de la norma de ICAO compite con el puerto de una
+  *reverse shell*. 🥇 **Y el contraste con `arinc 424` (41 repos, cabeza ≈10/10 en plano) es el control de
+  `R63-2`: mismo sector, misma sesión, un identificador nombra el formato y el otro nombra el instrumento.**
+- **#175 — una licencia que es una DIRECCIÓN DE CORREO, y 111 bytes.** `lancard/korea-flight-database` 8★
+  (badge `NOASSERTION`) trae un `LICENSE` cuyo contenido íntegro es *«contact me. email:
+  w_o_r_s_t_r_o_c_k_e_r@gmail.com — Remove the underbar before using (prevent from spam mail)»*.
+  🥇🥇 **La licencia no concede nada: es una INVITACIÓN A NEGOCIAR, ofuscada contra robots.** Y al lado, el
+  extremo opuesto: **`csindle/gps2fgfp` trae un `LICENSE` de SIETE BYTES —`GPL v3`— que NOMBRA una licencia
+  en vez de SER una.** ⇒ **Dos ficheros llamados `LICENSE` que no son licencias: uno pide un correo y el
+  otro cita un título. Ninguna herramienta de SBOM distingue eso de un texto completo.**
+- **#176 — el manifiesto que nunca se renombró, SEGUNDA pasada consecutiva y en otro plano.**
+  `KOKAProduktion/littlenavmap-openlayers` declara en su `package.json` **`name: "accessible"`, sin
+  versión** — el nombre del andamio del que se clonó. Réplica exacta de #171 de la 62
+  (`site-creator-vinext-starter`). Y una variante nueva: **`SkyLink-API/aerodrome-charts-api` se anuncia
+  como la API y su manifiesto se llama `skylink-api-examples`** — el artefacto se presenta como el servicio
+  y es, por su propio build, los ejemplos. 🥇 **Y ahora con tasa, no con anécdota: de los 41 árboles con
+  `package.json`, 24 declaran `private: true` = 59 %. La mayoría de este plano dice, en su propio fichero de
+  build, que no pensaba publicarse.**
+- **#177 — la rama por defecto vuelve a no ser `main` ni `master`, y van cinco.** `flightgear/flightgear`
+  resuelve a **`next`** y `openscope/openscope` a **`develop`**, que se suman a `odoo` = `20.0`,
+  `bagisto` = `2.5` y `unopim` = `3.x`. ⚠️ **Un script que clone `main` a ciegas falla contra dos de los
+  simuladores más grandes del sector, y falla en silencio: `git clone -b main` devuelve error, pero
+  `git clone` seguido de `git checkout main` deja el árbol en un sitio que no es el que se cree.**

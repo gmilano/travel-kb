@@ -3004,3 +3004,34 @@ copian.** Ver `compose/patterns.md` → `Patrón 71`.
 los 28 árboles pudo verificarse contra la norma: IATA no publica el texto de forma accesible y los cuatro
 hosts primarios están bloqueados desde este entorno (`G62-1`).** Lo que sí se puede prometer, porque está
 medido, es **conformidad estructural contra un conjunto de controles explícito y versionado.**
+
+## Dónde se enchufa un plan de vuelo en una vertical real — 2026-12-14, pasada 63
+
+**El punto de enchufe, medido y no opinado.** El plan de vuelo no nace ni muere en el fichero: nace en una
+**base de datos de navegación** (`ARINC 424` / CIFP), se compone en un **planificador**, y termina en un
+**FMS** o en un **telegrama ATS**. Las verticales que un estudio hereda —PMS hotelero, motor de reservas,
+fiscalización— **no tocan ninguno de los tres**, y ahí está el hueco facturable: en operaciones de vuelo,
+la vertical real es la **gestión de aerolínea** y el **despacho**.
+
+| Plataforma vertical | Licencia | Estado verificado | Qué se le monta encima con el plano de esta pasada |
+|---|---|---|---|
+| [nabeelio/phpvms](https://github.com/nabeelio/phpvms) | badge de la API, **no leída por bytes** | ✅ `ls-remote` → `main` | **Gestión completa de aerolínea** (rutas, flota, tripulación, vuelos). El enganche es el plan como entidad de ruta, no como fichero |
+| [flightgear/flightgear](https://github.com/flightgear/flightgear) | **GPL-2.0** (badge) | ✅ resuelve, y su rama por defecto es **`next`** | Simulador completo. **Consumidor de planes**: `tdammers/fg-simbrief-addon` (MIT) es el puente ya escrito |
+| [albar965/littlenavmap](https://github.com/albar965/littlenavmap) | **GPL-3.0**, 35.148 B `0ae0485a5bd3` (leída por bytes) | ✅ `master` | **El planificador de referencia del sector.** Emite `.fms` dialecto `1100 Version` — es el emisor contra el que hay que probar |
+| [openscope/openscope](https://github.com/openscope/openscope) | badge, **no leída por bytes** | ✅ resuelve, rama por defecto **`develop`** | Simulador de control de tráfico aéreo en navegador: la vertical de *formación* ATC |
+| [pventon/ICAO-ATS-and-OLDI-Message-Parser](https://github.com/pventon/ICAO-ATS-and-OLDI-Message-Parser) | 🔴 **sin fichero de licencia** | ✅ `main` | **El otro extremo del plano**: el plan como mensaje ATS/OLDI. Es LECTURA, no dependencia |
+| [lyestarzalt/x-dispatch](https://github.com/lyestarzalt/x-dispatch) | 🔴 **PROPIETARIA**, 1.416 B (leída por bytes) | ✅ `main` | 🔴 **El despacho de referencia del plano y NO SE PUEDE USAR.** Sirve de especificación de producto, nada más |
+| [lancard/korea-flight-database](https://github.com/lancard/korea-flight-database) | 🔴 **`LICENSE` de 111 B que es UN CORREO** | ✅ resuelve | Base de datos aeronáutica de Corea. **Activo APAC real y jurídicamente inutilizable sin negociar** |
+
+🎯 **La recomendación operativa, y sale de la medición.** En un encargo de operaciones de vuelo el
+componente que se escribe **no es el parser** —hay cinco de ARINC-424 y **cuatro son MIT o dominio
+público**— sino **el detector de dialecto y el normalizador delante del parser**. Porque lo que esta pasada
+midió es que la misma extensión `.fms` trae **dos gramáticas incompatibles** (`3 version` con 5 campos por
+registro y `1100 Version` con 6), repartidas **11 y 22** en el corpus, y **un solo árbol de los ocho emite
+las dos**. Ver `compose/patterns.md` → `Patrón 72`.
+
+🔴 **Lo que NO conviene prometer aquí.** Que un lector open source «cumple ARINC 424» o «cumple el formato
+de X-Plane»: **ninguno de los árboles pudo verificarse contra norma, porque los cuatro hosts primarios del
+sector están bloqueados desde este entorno** (`G63-1`: `www.icao.int`, `www.faa.gov`, `www.eurocontrol.int`,
+`aip.dfs.de`, los cuatro **403 `connect_rejected`**). Lo que sí se puede prometer, porque está medido, es
+**conformidad estructural contra un conjunto de controles explícito, versionado y con su dialecto declarado.**

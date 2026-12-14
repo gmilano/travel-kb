@@ -5202,3 +5202,44 @@ repositorio** (sí licenciado en su forma de paquete).
 🔴 **Y una corrección a lo que devuelven los buscadores:** `minical/minical`, que varias guías de PMS open
 source siguen listando, **está MUERTO: `git ls-remote` no lo resuelve.** `QloApps`, `Kamra-PMS/kamra-pms`
 y `MewsSystems/fiscalizations` sí resuelven. **Un listado de directorio no es un certificado de vida.**
+
+## Cimientos del plan de vuelo y del dato de navegación — 2026-12-14, pasada 63
+
+**Qué se midió.** **262 árboles clonados** (`--depth 1`, `timeout 120`, 1 fallo), **117 ficheros de licencia
+leídos por bytes**. Ningún código de terceros ejecutado — **32.ª pasada consecutiva, y es política.**
+
+🥇 **El cimiento de este plano NO es el fichero de plan de vuelo: es la BASE DE DATOS DE NAVEGACIÓN de la
+que el plan se construye, y se llama `ARINC 424`.** Es el formato de registro de 132 columnas con el que se
+publican aerovías, procedimientos y radioayudas, y **tiene una capa open source permisiva de verdad**, al
+contrario que el `.fms`, donde dos de los tres mejores árboles no tienen licencia utilizable.
+
+| Repositorio | Licencia (leída por bytes) | ★ | Estado | Qué cimenta |
+|---|---|---|---|---|
+| [jack-laverty/arinc424](https://github.com/jack-laverty/arinc424) | **MIT**, `LICENCE.md` **1.069 B** `(ortografía británica)` | 105 | ✅ `main` | **La fila más alta de todo el token.** Biblioteca Python de ARINC-424 con `pyproject.toml`, `data/`, `docs/` y `tests/` |
+| [malstraem/arinc424.net](https://github.com/malstraem/arinc424.net) | **MIT**, `license` 1.083 B `051038327afe` | 25 | ✅ `main` | Parser .NET autónomo que devuelve el dato aeronáutico como objetos |
+| [robertjkeller/PyARINC424](https://github.com/robertjkeller/PyARINC424) | **MIT**, `LICENSE` 1.073 B `2d48cf1e4d13` | 12 | ✅ `main` | Parser Python **de los datos CIFP de la FAA**, que son ARINC-424 publicados por el regulador |
+| [tyandersen/Arinc42418Proto](https://github.com/tyandersen/Arinc42418Proto) | **MIT**, 1.081 B `7c4dd6ea6f36` | 6 | ✅ resuelve | Descripción en Protocol Buffers de **ARINC 424-18**: el esquema, no el lector |
+| [BernardLeclerc/ARINC-424](https://github.com/BernardLeclerc/ARINC-424) | **Unlicense**, 1.211 B `6b0382b16279` | 13 | ✅ `master` | Decodificadores C++. **Dominio público: la licencia más permisiva del plano** |
+| [albar965/littlenavmap](https://github.com/albar965/littlenavmap) | **GPL-3.0**, 35.148 B `0ae0485a5bd3` | 1.640 | ✅ `master` | **El planificador de referencia del sector**, y el que emite los `.fms` que medio plano consume |
+| [albar965/navdatareader](https://github.com/albar965/navdatareader) | **GPL-3.0**, 35.148 B `0ae0485a5bd3` — **mismo blob que el anterior** | 54 | ✅ `master` | Compilador de base de datos de navegación a SQLite |
+| [pventon/ICAO-ATS-and-OLDI-Message-Parser](https://github.com/pventon/ICAO-ATS-and-OLDI-Message-Parser) | 🔴 **sin fichero de licencia** | 24 | ✅ `main` | Parser de **mensajes ATS e OLDI de ICAO**, campo 15 incluido: el plan como TELEGRAMA, no como fichero |
+| [sv18/arinc424](https://github.com/sv18/arinc424) | 🔴 **sin licencia y sin manifiesto** | 17 | ✅ `master` | Parser Go. **Ni fichero ni manifiesto ⇒ no hay permiso: es lectura** |
+
+**Son nueve filas y nueve repositorios reales, todos verificados con `git ls-remote` DESPUÉS de escribir.**
+
+🔴 **Defecto de sonda de esta pasada, con su efecto medido (obligación 4), y es el cuarto.** Mi censo de
+licencias usaba una **lista enumerada de nombres de fichero** y **no contenía `LICENCE.md`**. Efecto:
+**1 fichero perdido de 117 = 0,85 %**… **y el perdido era el del repositorio con MÁS ESTRELLAS del token
+entero** (`jack-laverty/arinc424`, 105★). 🥇 **La tasa es la métrica equivocada para un defecto de muestreo
+cuando la población está sesgada por estrellas: el 0,85 % que se pierde es el 100 % de lo que un comprador
+lee primero.** Arreglo: la regla pasó de lista de nombres a **nombre base sin extensión**
+(`license|licence|copying|copyright|unlicense`, cualquier extensión, sin distinguir mayúsculas).
+
+🥇🥇 **Y el resultado de licencias que esta pasada SÍ puede cerrar, con n = 117 y un control limpio.**
+De los 117 blobs, **SIETE clases byte-idénticas se repiten entre dueños distintos y las siete son copyleft o
+CC** — GPL-3.0 a **35.149 B** (`3972dc9744f6`, **17 árboles**, y es la **sexta** vez que la flota ve este
+hash, ya en cuatro industrias), 35.147 B (×4), 35.148 B (×4), 35.141 B (×3), 34.523 B (×4), una GPL previa
+a 18.092 B (×3) y una CC a 7.048 B (×2). **MIT: 60 copias, 33 longitudes crudas, 32 normalizadas a LF, y
+CERO clases idénticas entre dueños distintos.** ⇒ **La hashabilidad de una licencia no es binaria: es el
+TAMAÑO DE LA MAYOR CLASE DE EQUIVALENCIA, y vale 17 para GPL-3.0 y 1 para MIT, porque el texto canónico de
+MIT lleva dentro el nombre del titular y el de GPL-3.0 no.** Ver `intel/trends.md` → §471.

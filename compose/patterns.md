@@ -8799,3 +8799,64 @@ vez el código de formato de IATA y el comando `moveto` de SVG. **Si se extraen 
 una expresión regular, los logotipos vectoriales y los hashes base64 de los ficheros de bloqueo entran como
 si fueran pases** — en esta pasada falsearon **1.244 de 1.474 cadenas**. **Fíltrese por PROCEDENCIA del
 fichero, nunca por una regla sacada de la propia especificación** (§463).
+
+## Patrón 72 — Detector de dialecto delante del parser de plan de vuelo, y el permiso leído del manifiesto
+
+**Problema que resuelve, medido en la pasada 63 y no supuesto.** Un estudio que acepte *«leemos planes de
+vuelo `.fms`»* ha aceptado **dos contratos y no uno**. En el corpus de esta pasada —**8 árboles, 33
+instancias, todas leídas por bytes**— conviven:
+
+- **`3 version`** (heredado): **11 instancias**. Sin `CYCLE`, sin `ADEP`/`ADES`, **sin `NUMENR`**, y los
+  registros de waypoint traen **5 campos** (`tipo ident altitud lat lon`).
+- **`1100 Version`** (X-Plane 11/12): **22 instancias**. Con `CYCLE`, `ADEP`/`DEPRWY`/`SID`/`ADES`,
+  **`NUMENR`**, y los registros traen **6 campos** (`tipo ident via altitud lat lon`).
+
+🥇 **La altitud está en el campo 3 en un dialecto y en el 4 en el otro.** Un parser que fije posiciones lee
+una altitud donde hay la cadena `DRCT` y **no falla: devuelve basura con aspecto de dato.**
+
+**Receta concreta, con los repositorios nombrados y el permiso dicho.**
+
+1. **Detector de dialecto, 6 líneas, ANTES de cualquier parser.** Se mira **la segunda línea no vacía**:
+   `^3 *[Vv]ersion$` ⇒ heredado; `^1[0-9]{3} *[Vv]ersion$` ⇒ XP11/12; cualquier otra cosa ⇒ **rechazo
+   explícito, nunca «por defecto el moderno»**. El detector **no** mira el nombre del fichero: la extensión
+   es idéntica en los dos casos y por eso no discrimina.
+2. **Parser por dialecto, y aquí el permiso manda sobre la calidad.**
+   - Node/TypeScript → [`der-On/flight-plan-converter`](https://github.com/der-On/flight-plan-converter)
+     **vía su paquete**: declara `ISC` en `package.json` y **no tiene fichero `LICENSE`** ⇒ **consúmase el
+     paquete, NO se copie el árbol.** Es además **el único de los ocho que emite los dos dialectos**, así
+     que su `fixtures/xplane_fms/` es el corpus de regresión del patrón.
+   - TypeScript con tests propios → [`fboes/aerofly-missions`](https://github.com/fboes/aerofly-missions)
+     (**MIT**, 1.090 B `17009b929e92`), que trae `src/Tests/fixtures/` con cinco vectores XP11.
+   - Python → [`billmallard/xplane-fpl-bridge`](https://github.com/billmallard/xplane-fpl-bridge)
+     (**Apache-2.0**, 11.358 B `cfc7749b96f6`).
+   - 🔴 **NO** [`lyestarzalt/x-dispatch`](https://github.com/lyestarzalt/x-dispatch), por buenos que sean
+     sus `src/lib/parsers/{apt,fms,nav}` y sus `schemas.ts`: su `LICENSE` de 1.416 B dice **«proprietary …
+     made available for reference only»** aunque la API lo badgee `NOASSERTION`. **Léase como
+     especificación; no se enlace.**
+3. **Dato de navegación debajo, que es el cimiento real.** `ARINC 424` con
+   [`jack-laverty/arinc424`](https://github.com/jack-laverty/arinc424) (**MIT**, `LICENCE.md` 1.069 B) en
+   Python, [`malstraem/arinc424.net`](https://github.com/malstraem/arinc424.net) (**MIT**, 1.083 B) en .NET,
+   [`robertjkeller/PyARINC424`](https://github.com/robertjkeller/PyARINC424) (**MIT**, 1.073 B) si la fuente
+   es **CIFP de la FAA**, o [`BernardLeclerc/ARINC-424`](https://github.com/BernardLeclerc/ARINC-424)
+   (**Unlicense**, 1.211 B) en C++. **Cuatro de cinco son MIT o dominio público: el cimiento sí es libre.**
+4. **Compuerta de conformidad, por dialecto y con la cuenta cruzada.** Para `1100 Version`: `C1` byte de
+   plataforma `I`/`A`; `C2` línea de versión; `C3` `CYCLE`; `C4` origen **y** destino; `C5` **`NUMENR` ==
+   número de registros que le siguen**; `C6` campos 4/5/6 numéricos y `lat`/`lon` en rango. Para
+   `3 version`: sólo `C1`, `C2` y `C6` **sobre las posiciones 3/4/5**, porque **las otras tres no existen en
+   ese dialecto y exigirlas es inventar un incumplimiento.**
+   🥇 **`C5` es la única comprobación de este formato que cruza dos hechos del fichero, y es la que caza:
+   2 de las 22 instancias XP11 declaran un `NUMENR` que no cuadra con sus registros** — y **las dos están en
+   árboles con parser propio y batería de tests**, no en las colecciones hechas a mano.
+5. **Cuarentena.** La instancia que no pase su dialecto **no va a la documentación de API**: va a
+   `errors/<dialecto>/`. Es la lección del `Patrón 71` y vale igual aquí.
+
+🔴 **Lo que este patrón NO resuelve, dicho delante.** No sustituye a la norma: **ningún árbol pudo
+verificarse contra texto normativo**, porque los cuatro hosts primarios del sector están bloqueados
+(`G63-1`). La compuerta promete **conformidad estructural con su dialecto declarado**, nada más.
+
+⚠️ **Y el aviso de permiso que es específico de este plano y no estaba en ningún patrón anterior:** de los
+262 árboles clonados, **146 no tienen fichero de licencia**, y **10 declaran el permiso SÓLO en un
+manifiesto** — de los cuales **dos declaran `UNLICENSED`**, es decir **una prohibición expresa escrita en el
+fichero de build**. 🥇 **Un manifiesto puede llevar permiso NEGATIVO, y ningún badge lo enseña: «sin
+licencia» en la interfaz de GitHub y «UNLICENSED» en `package.json` parecen lo mismo y no lo son — el
+primero es silencio y el segundo es un «no» ya contestado.**

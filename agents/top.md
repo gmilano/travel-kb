@@ -5168,3 +5168,52 @@ son usables como dependencia **servida aparte**, con la obligación por fichero.
 *el códec que se elija importa menos que DÓNDE acaban sus pases malos.* Las bibliotecas de esta tabla
 guardan sus cadenas inválidas en `testdata/errors/`; el agente de la última fila publica la suya **en su
 propia documentación de API**. Ver `intel/trends.md` → §460 (`R62-1`).
+
+## El plano del FICHERO DE PLAN DE VUELO (`.fms` de X-Plane) — 2026-12-14, pasada 63
+
+**Por qué está en el fichero de agentes.** Un agente de operaciones de vuelo que *arma* un plan, lo
+*convierte* entre simulador y aviónico o lo *entrega* a un FMS necesita el fichero como **artefacto**, no
+como prosa. Las filas de abajo son esa capa, **con la licencia leída POR BYTES del árbol clonado**, nunca
+del badge. **262 árboles clonados (`--depth 1`, `timeout 120`), 1 fallo; ningún código de terceros
+ejecutado — 32.ª pasada consecutiva, y es política.**
+
+🔴 **Lo primero, porque cambia la decisión de compra: este plano NO TIENE UNA PUERTA, TIENE DOS.** La misma
+extensión `.fms` contiene **dos gramáticas incompatibles**: la heredada (`3 version`, registros de 5 campos,
+sin `CYCLE` ni `ADEP`/`ADES` ni `NUMENR`) y la de X-Plane 11/12 (`1100 Version`, registros de 6 campos con
+`via` entre identificador y altitud). **Censo: 11 instancias heredadas y 22 de XP11, 0 malformadas.**
+Un conector que presuma una sola de las dos falla en un tercio del corpus.
+
+| Repositorio | Lenguaje | Licencia (leída por bytes) | ★ | Qué es, medido | Instancias `.fms` que entrega |
+|---|---|---|---|---|---|
+| [der-On/flight-plan-converter](https://github.com/der-On/flight-plan-converter) | JavaScript | ⚠️ **`ISC` SÓLO EN `package.json`** — **no hay fichero `LICENSE`** | 5 | **El corpus de referencia del plano**: `fixtures/xplane_fms/`, y **el único árbol que emite LAS DOS gramatías** | **11** (7 heredadas + 4 XP11) |
+| [fboes/aerofly-missions](https://github.com/fboes/aerofly-missions) | TypeScript | **MIT**, 1.090 B `17009b929e92` | 5 | Convierte planes de simulador a misiones de Aerofly FS4; `src/Tests/fixtures/` con consumidor propio | **5** |
+| [lyestarzalt/x-dispatch](https://github.com/lyestarzalt/x-dispatch) | TypeScript | 🔴 **PROPIETARIA**, 1.416 B `10b2a187783b` — la API la badgea `NOASSERTION` | 83 | **El artefacto mejor construido del plano**: `src/lib/parsers/{apt,fms,nav}` + `schemas.ts` | **4** |
+| [bsilva0x87/x-plane-12](https://github.com/bsilva0x87/x-plane-12) | — (datos) | **CC BY-NC-SA**, 22.743 B `9a4f20dfb837` (no comercial) | 0 | Recursos de aeródromo brasileño **SBBI** con planes por aeronave (C172, C750, SR22, EVOT) | **5** |
+| [AlchemyGeek/NavLog2FMS](https://github.com/AlchemyGeek/NavLog2FMS) | Python | 🔴 **NO HAY FICHERO DE LICENCIA** | 0 | Convierte un *navlog* a `.fms`; trae `tests/fixtures/KAWO-KAWO.fms` | **1** |
+| [billmallard/xplane-fpl-bridge](https://github.com/billmallard/xplane-fpl-bridge) | Python | **Apache-2.0**, 11.358 B `cfc7749b96f6` | 0 | Puente de plan de vuelo hacia X-Plane; `samples/` + workflow de CI | **1** |
+| [terenty-rezman/falcon7x_fms_flight_plans](https://github.com/terenty-rezman/falcon7x_fms_flight_plans) | — (datos) | 🔴 **NO HAY FICHERO DE LICENCIA** | 0 | **Colección desnuda**: 5 planes rusos (URSS, UUWW, ULLI) para el FMS del Falcon 7X, sin una línea de código | **5** |
+| [javirs200/fmsConverter](https://github.com/javirs200/fmsConverter) | Batch | 🔴 **NO HAY FICHERO DE LICENCIA** | 0 | Script `.bat` que pasa `.fms` a GeoJSON; un único `input.fms` en la raíz | **1** |
+
+**Son OCHO árboles y se dice que son ocho: no hay diez.** De los 262 clonados, **8 entregan al menos una
+instancia** y entre los ocho suman **33**. El mínimo de cinco filas de esta KB se cumple con holgura, pero
+**la potencia estadística que el diseño de esta pasada necesitaba NO se alcanzó** y está dicho en
+`intel/trends.md` → §468.
+
+🔴 **Lo que NO se debe importar, y por qué, con el nombre delante.**
+🥇 **`lyestarzalt/x-dispatch` es el hallazgo caro de esta tabla: 83★, el parser más completo del plano,
+esquemas propios, y su fichero `LICENSE` dice *«All rights reserved. This software and its source code are
+proprietary. The source code is made available for reference only.»*** La API de GitHub lo badgea
+`NOASSERTION`, que es exactamente lo que badgea una BSD con preámbulo. **Es LECTURA, no dependencia.**
+`AlchemyGeek/NavLog2FMS`, `terenty-rezman/falcon7x_fms_flight_plans` y `javirs200/fmsConverter` **no tienen
+licencia**: sin permiso no hay uso. `bsilva0x87/x-plane-12` es **CC BY-NC-SA**: *no comercial* ⇒ **inútil
+para un encargo de cliente** por buenos que sean sus planes.
+
+🥇 **La base utilizable para Globant son DOS filas y media:** **`fboes/aerofly-missions`** (MIT, 1.090 B,
+con sus fixtures), **`billmallard/xplane-fpl-bridge`** (Apache-2.0, 11.358 B) y
+**`der-On/flight-plan-converter` sólo vía su `package.json`** (ISC declarado en el manifiesto, **no en un
+fichero**) ⇒ **consúmase el paquete, no se copie el árbol.**
+
+🥇🥇 **El dato de venta que ninguna fila dice por sí sola.** En este plano **el mejor ingeniero es el que no
+te deja usar su código** y **el corpus de prueba más valioso no tiene fichero de licencia**. El componente
+que un estudio escribe aquí no es el parser: es **el detector de dialecto delante del parser**, porque
+`3 version` y `1100 Version` no comparten ni el número de campos. Ver `compose/patterns.md` → `Patrón 72`.

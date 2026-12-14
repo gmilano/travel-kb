@@ -13,6 +13,61 @@ updated: 2026-12-14
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
 
+## 2026-12-14 — pasada 63 (plano del FICHERO DE PLAN DE VUELO, `.fms` de X-Plane): la puerta constante no existe, y el mejor ingeniero del plano no te deja usar su código
+
+**Lo nuevo de la semana.** La nominación de la 62 pedía *un plano, una puerta, y dos poblaciones separadas
+por si el valor entregado lo lee OTRA MÁQUINA O UNA PERSONA*. Elegí el fichero de plan de vuelo por la misma
+razón que la 62 eligió el código de barras: **una especificación, un cargador, una consecuencia, por
+construcción.** 🔴 **Era falso. La misma extensión `.fms` contiene DOS GRAMÁTICAS INCOMPATIBLES** —
+`3 version` (5 campos por registro, sin `NUMENR`) y `1100 Version` (6 campos, con `CYCLE`/`ADEP`/`NUMENR`)—
+repartidas **11 y 22** en el corpus, **y la altitud está en el campo 3 en una y en el 4 en la otra.**
+
+🥇 **`R63-1`: una especificación con CAMPO DE VERSIÓN no es una puerta, es tantas puertas como versiones
+vivas tenga — y la versión no se reparte al azar: las 11 instancias heredadas están TODAS en el brazo de
+destino máquina y el brazo de persona es 100 % XP11.** ⇒ **Rama (d) del sobre disparada: el diseño se
+declara IRREALIZABLE y `R62-1` NO recibe veredicto.** Se dice entero en `intel/trends.md` → §467–468.
+
+**Lo que esto significa para un encargo de aerolínea, sin rodeos.** El componente que se escribe **no es el
+parser**: es **el detector de dialecto delante del parser**. Un parser que fije posiciones no falla contra el
+otro dialecto — **lee la cadena `DRCT` donde espera una altitud y devuelve basura con aspecto de dato.**
+Ver `compose/patterns.md` → `Patrón 72`.
+
+### Los agentes y herramientas del plano, con el permiso leído por bytes
+
+**8 árboles de 262 clonados entregan al menos una instancia; entre los ocho suman 33.** Son ocho y se dice
+que son ocho.
+
+- 🔴 **El hallazgo caro: [`lyestarzalt/x-dispatch`](https://github.com/lyestarzalt/x-dispatch) (83★) es el
+  artefacto mejor construido del plano —`src/lib/parsers/{apt,fms,nav}`, `schemas.ts`— y su `LICENSE` de
+  1.416 B dice *«All rights reserved … proprietary … made available for reference only»*.** La API lo badgea
+  `NOASSERTION`, igual que badgea una BSD usable. **Es LECTURA, no dependencia.**
+- ✅ **Utilizable de verdad:** [`fboes/aerofly-missions`](https://github.com/fboes/aerofly-missions) (**MIT**,
+  1.090 B `17009b929e92`, con `src/Tests/fixtures/`) y
+  [`billmallard/xplane-fpl-bridge`](https://github.com/billmallard/xplane-fpl-bridge) (**Apache-2.0**,
+  11.358 B `cfc7749b96f6`).
+- ⚠️ **Utilizable sólo vía paquete:** [`der-On/flight-plan-converter`](https://github.com/der-On/flight-plan-converter)
+  declara `ISC` en `package.json` y **no tiene fichero `LICENSE`** — y es **el único de los ocho que emite
+  los dos dialectos**, así que su `fixtures/xplane_fms/` es el corpus de regresión del sector.
+- 🔴 **Sin permiso:** `AlchemyGeek/NavLog2FMS`, `terenty-rezman/falcon7x_fms_flight_plans` y
+  `javirs200/fmsConverter` **no tienen licencia**; `bsilva0x87/x-plane-12` es **CC BY-NC-SA** ⇒ *no
+  comercial*, inútil para un encargo de cliente.
+
+### El cimiento sí es libre, y no está donde se busca
+
+🥇 **El cimiento de este plano no es el plan de vuelo: es la base de datos de navegación, y se llama
+`ARINC 424`.** [`jack-laverty/arinc424`](https://github.com/jack-laverty/arinc424) **105★ MIT**,
+[`malstraem/arinc424.net`](https://github.com/malstraem/arinc424.net) **25★ MIT**,
+[`robertjkeller/PyARINC424`](https://github.com/robertjkeller/PyARINC424) **12★ MIT** (lee los **CIFP de la
+FAA**), [`BernardLeclerc/ARINC-424`](https://github.com/BernardLeclerc/ARINC-424) **13★ Unlicense**.
+**Cuatro de cinco son MIT o dominio público.**
+
+🥇🥇 **`R63-2`, y refuta una predicción propia en la dirección que enseña: el token institucional SÍ es el
+token de la oferta cuando nombra al FORMATO, y muere cuando nombra al INSTRUMENTO que lo impone.**
+`arinc 424` = **41 repos con cabeza ≈10/10 en plano**; `doc 4444` = **10 repos con 2/10**, porque el PANS-ATM
+es la norma que *obliga* y el producto se llama *flight plan*. **Mismo sector, misma sesión, mismo
+instrumento de medida: es el control intra-sector que la obligación 11 exige.** ⇒ **La regla de la 62 —*«el
+token institucional NUNCA es el token de la oferta»*— queda corregida a su forma condicional.**
+
 ## 2026-12-14 — pasada 62 (plano del CÓDIGO DE BARRAS DE LA TARJETA DE EMBARQUE, `BCBP` · IATA Resolution 792): la ambición no cambia cuántas veces te equivocas, cambia DÓNDE vive el error
 
 **Lo nuevo de la semana.** La nominación de la 61 pedía *un plano, una puerta, y DOS POBLACIONES DE
