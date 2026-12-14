@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -4789,3 +4789,62 @@ obligatoria**. Clasificados por si un **vuelo o una noche de hotel** puede incur
 subconjunto de 14 y, sobre todo, **C11 + C12 + C13 + C14**, que son los cuatro que muerden a una
 aerolínea y a un hotel. Reutilizar el catálogo entero mete seis clases de hallazgo imposible.**
 Receta 172 en `compose/patterns.md`.
+
+## Plano del PADRÓN DE AERONAVES CIVILES (pasada 55, 2026-12-14) — el *tier* vive donde la publicación se ESTRECHÓ, y el repo más estrellado del plano NO ES CÓDIGO ABIERTO
+
+**El deber.** Inscribir una aeronave civil en el padrón del Estado y poder decir quién es su
+propietario inscrito. Convenio de Chicago arts. 17–21; en EE. UU., 14 CFR Parte 47. El plano se
+eligió para responder la **nominación que `retail` pasada 54 dirigió explícitamente a `travel`**:
+probar `R54-1` sobre *un registro que el regulador mantiene ÍNTEGRO y publica sólo EN PARTE*.
+
+🔴 **FRONTERA, declarada antes de medir y repetida aquí porque es lo que hace falsable la pasada:**
+la capa de **ADS-B / Mode S** (`tar1090`, `readsb`, `pyModeS`, `adsb_deku`, `opensky-api`) **ya
+estaba en esta KB y NO es este plano**. Aquélla lee una **emisión radioeléctrica**; ésta lee un
+**fichero de padrón**. Censo de virginidad corrido ANTES de elegir: `aircraft registry` **0**,
+`registro de aeronaves` **0**, `Releasable` **0**, `airmen` **0**, `Part 47` **0**, `G-INFO` **0**,
+`Convenio de Chicago` **0**, `tail number` **0**, `dump1090` **0** apariciones en los 12 `.md`.
+
+### Los agentes y lectores del padrón, licencia LEÍDA POR BYTES
+
+| Agente / lector | Licencia (por bytes) | ★ | Creado | Push | Nota |
+|---|---|---|---|---|---|
+| [cyanheads/faa-aircraft-registry-mcp-server](https://github.com/cyanheads/faa-aircraft-registry-mcp-server) | **Apache-2.0** (11.317 B `7915fc5b0477`) | 5 | 2026-06-13 | **2026-12-10** | **El agente del plano.** Servidor MCP: decodifica matrícula → aeronave, motor, estado **y propietario** |
+| [stiles/hangarbay](https://github.com/stiles/hangarbay) | **MIT** (1.078 B → 1.020 B `fe2a9817987f`) | 10 | 2025-11-08 | 2026-11-16 | **El mejor cimiento permisivo.** Flujo reproducible: descarga el volcado crudo y lo normaliza |
+| [alexwoolford/faa-registry-mirror](https://github.com/alexwoolford/faa-registry-mirror) | **MIT** (1.055 B → 1.020 B) | 1 | 2026-09-08 | 2026-11-04 | **Rastrea la PROPIEDAD HISTÓRICAMENTE en SQLite** — suple el tiempo que el padrón no publica |
+| [njfdev/Aircraft-Registration-Lookup-API](https://github.com/njfdev/Aircraft-Registration-Lookup-API) | **MIT** (1.073 B → 1.020 B) | 6 | — | 2025-08-24 | API libre de consulta de matrícula |
+| [ClearAerospace/faa-aircraft-registry](https://github.com/ClearAerospace/faa-aircraft-registry) | **MIT** (1.071 B → 1.020 B) | 10 | 2020-04-15 | 2023-06-09 | ⚠️ **Parado hace 3 años.** Formatea el volcado a diccionarios Python |
+| [Collen-Roller/flydenity](https://github.com/Collen-Roller/flydenity) | **MIT** (`LICENSE.md`, 1.071 B → 1.020 B) | 11 | — | 2020-12-29 | ⚠️ Parado. Dataset de **prefijos de matrícula** por país |
+| [egite/E-s-VRS-Database-Updater](https://github.com/egite/E-s-VRS-Database-Updater) | **CC0-1.0** (7.047 B `6d489af62926`) | 7 | — | **2026-12-02** | 🥇 **El único MULTIRREGULADOR:** actualiza con FAA + CCAR + NZ CAA + **CASA** |
+| [guillaumemichel/icao-nnumber_converter](https://github.com/guillaumemichel/icao-nnumber_converter) | GPL-3.0 | 28 | — | 2021-08-25 | ⚠️ Parado. Dirección ICAO ↔ matrícula N, **sólo EE. UU.** |
+| [Jxck-S/FAA-registry-checker](https://github.com/Jxck-S/FAA-registry-checker) | 🔴 **NINGUNA** (5 ficheros, 0 rutas de licencia) | 21 | 2021-07-04 | 2026-05-29 | **Vigila el padrón A DIARIO buscando altas de propietarios configurados.** Vivo e inutilizable |
+| [Jxck-S/FAA-LADD-Archive](https://github.com/Jxck-S/FAA-LADD-Archive) | 🔴 **NINGUNA** (4 ficheros) | 1 | **2025-04-24** | **2026-12-08** | 🥇🥇 **Archiva la LISTA DE LO QUE LA FAA RETIRÓ de publicación.** El hallazgo central de la pasada |
+| [mbaisi200/nord-aviation](https://github.com/mbaisi200/nord-aviation) | 🔴 **NINGUNA** | 0 | 2026-08-19 | 2026-08-28 | **El único repo de LATAM del plano.** Consulta y registro de aeronaves del RAB/ANAC |
+
+**Once filas, once repositorios reales, verificados vivos uno por uno con `git ls-remote --exit-code`
+DESPUÉS de escribirlos** (27/27 vivos en el conjunto completo de la pasada; **2/2 controles
+inventados muertos**). Ninguna fila es cabecera ni ejemplo.
+
+### 🔴 EL REPO MÁS ESTRELLADO DEL PLANO NO ES CÓDIGO ABIERTO, Y SU PROPIA LICENCIA LO DICE
+
+[`Jxck-S/plane-notify`](https://github.com/Jxck-S/plane-notify) — **2.556★**, el mayor del plano con
+diferencia — lleva **badge `NOASSERTION`** en la API de GitHub. Los bytes del fichero `LICENSE`
+(**12.452 B / `38c8d02e1c47`**) dicen otra cosa:
+
+> `# Plane Notify Source-Available License 1.0` … *«Portions of its text are adapted from the
+> PolyForm Shield License 1.0.0 … and the Elastic License 2.0 … but it is not either of those
+> licenses … **It is not an open-source license.**»*
+
+Y va más lejos que cualquier licencia medida por esta flota: **nombra PARTES EXCLUIDAS por su razón
+social** — **ADS-B Exchange** y **JETNET L.L.C.**, «*including any successor or owner*» — a las que
+**no concede licencia de ningún tipo**. Además: **uso personal no comercial solamente**; **prohibida
+la competencia** (literalmente «*aircraft tracking, monitoring, or notification services, including
+bots*»); y **prohibido todo uso comercial** sin permiso escrito de GRNDCTRL LLC.
+
+⇒ 📌 **Para Globant esto es dispositivo, no anecdótico: el artefacto que cualquier evaluador
+comercial daría por bueno (2.556★, badge ambiguo, repo vivo) es exactamente el que NO se puede tocar
+en un encargo de pago.** Es la **segunda vez en `travel`** que el repo más activo de un plano
+prohíbe por escrito el uso de consultoría (la primera fue el plano 50, intercambio de distribución).
+🥇 **Y sugiere una regularidad propia del vertical: en herramientas de datos aeronáuticos las
+estrellas se acumulan sobre el artefacto que raspa una fuente DISPUTADA, y una fuente disputada
+atrae licencias defensivas a medida.** Antes de reutilizar el más estrellado de un plano de datos de
+transporte, **leer los bytes**: aquí el badge y el fichero dicen cosas opuestas.

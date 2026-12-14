@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -4748,3 +4748,89 @@ precio unitario y lo replicó en el de cantidad neta; aparece aquí por TERCERA 
 distinta. Un recuento que no deduplica por descripción infla sistemáticamente los planos de
 enjambre.** ⚠️ Y no confundirlo con **colisión de nombre**: `ecoverify` / `EcoVerify` / `Ecoverify`
 aparece 3 veces con **descripciones distintas** y propietarios distintos — eso **no** es un enjambre.
+
+## Plano del padrón de aeronaves (pasada 55, 2026-12-14) — el cimiento del plano es un ESPEJO CC0 de 2.967 ficheros, y no lo publica ningún regulador
+
+### Lo que de hecho hace de cimiento
+
+No hay librería canónica del padrón. Lo que cumple la función de capa fundacional es un **espejo
+comunitario de datos**, y está mejor licenciado que cualquier cosa que publique un regulador:
+
+| Repo | Licencia (por bytes) | ★ | Push | Qué aporta |
+|---|---|---|---|---|
+| [vradarserver/standing-data](https://github.com/vradarserver/standing-data) | **CC0-1.0** (`LICENSE` 7.047 B `6d489af62926`) | **91** | **2026-12-13** | 🥇 **El cimiento real.** 2.967 ficheros: `aircraft/schema-01/` fragmentado por prefijo ICAO, más `airlines`, `airports`, `routes`, `registration-prefixes`, `code-blocks`, `countries`, `model-type` |
+| [stiles/hangarbay](https://github.com/stiles/hangarbay) | **MIT** (1.078 B → 1.020 B `fe2a9817987f`) | 10 | 2026-11-16 | Flujo reproducible sobre el volcado crudo de la FAA: descarga → normaliza a tipos |
+| [egite/E-s-VRS-Database-Updater](https://github.com/egite/E-s-VRS-Database-Updater) | **CC0-1.0** (`LICENSE.txt` 7.047 B `6d489af62926`) | 7 | 2026-12-02 | **Único multirregulador:** FAA + CCAR + NZ CAA + CASA en una sola base |
+| [alexwoolford/faa-registry-mirror](https://github.com/alexwoolford/faa-registry-mirror) | **MIT** (1.055 B → 1.020 B) | 1 | 2026-11-04 | **Historia de la propiedad** en SQLite — suple lo único que el padrón no publica |
+| [junzis/aircraft-db](https://github.com/junzis/aircraft-db) | 🔴 **NINGUNA** | **68** | 2020-03-31 | El más estrellado de la capa de datos y **el más inutilizable**: parado desde 2020 y sin licencia |
+| [Collen-Roller/flydenity](https://github.com/Collen-Roller/flydenity) | **MIT** (`LICENSE.md` 1.071 B → 1.020 B) | 11 | 2020-12-29 | ⚠️ Parado. Prefijos de matrícula por país — útil como tabla, no como dependencia |
+
+**Seis filas, seis repos reales**, los seis verificados vivos con `git ls-remote --exit-code` después
+de escribirlos.
+
+### 🟢 Metrología: la regla de *hasheabilidad* de `retail` 54 se confirma sobre una familia nueva
+
+`retail` 54 estableció: **una licencia es *hasheable* entre propietarios si y sólo si su plantilla
+canónica no contiene ningún campo por proyecto** (GPL-3.0 sí, porque el titular va en las cabeceras
+de cada fuente; MIT nunca, porque el titular y el año van DENTRO del fichero). **Confirmado aquí
+sobre CC0-1.0, una familia que `retail` no probó:** `vradarserver/standing-data` y
+`egite/E-s-VRS-Database-Updater` —**dos proyectos sin relación alguna, distinto propietario, distinto
+nombre de fichero (`LICENSE` frente a `LICENSE.txt`)**— comparten un blob **BYTE-IDÉNTICO de 7.047 B
+/ `6d489af62926`**. CC0 tampoco lleva línea de titular dentro del texto.
+
+**Y en el otro sentido, MIT vuelve a no coincidir nunca:** cinco ficheros, cinco propietarios,
+**cinco longitudes crudas distintas y cinco hashes crudos distintos** —
+**1.078 · 1.074 · 1.073 · 1.071 · 1.055 B** — que convergen **5/5** bajo la receta 174 a
+**1.020 B / `fe2a9817987f`**. ⚠️ **1.078 y 1.055 son longitudes MIT NUEVAS para esta flota**, lo que
+hace la **quinta vez** que una longitud medida habría sido un error promoverla a constante:
+**la longitud identifica una INSTANCIA; sólo el hash normalizado identifica la LICENCIA.**
+
+⚠️ **Apache-2.0 sigue sin ser constante:** `cyanheads/faa-aircraft-registry-mcp-server` da
+**11.317 B / `7915fc5b0477`** y `TelivityAI/haip` da **10.759 B / `76f25e80eb6f`**, frente a los
+10.041 B y 10.221 B que esta KB ya tenía ⇒ **cuatro longitudes Apache distintas**. Confirma la
+pasada 54: *la misma regla que reproduce MIT no reproduce Apache.*
+
+### Censo de concesión de licencia del plano, con su sensibilidad declarada
+
+Sobre **los 30 resultados completos** de `faa aircraft registry` (el `total_count` es exactamente 30,
+así que esto es el **censo íntegro**, no una muestra):
+
+| Licencia | Repos |
+|---|---|
+| **NINGUNA** | **19** |
+| MIT | **9** |
+| GPL-3.0 | 1 |
+| Apache-2.0 | 1 |
+
+⇒ **11/30 = 36,7% de concesión**, y **9 de los 11 otorgamientos (82%) son MIT**. 🥇 **La predicción
+sellada decía 45–75% y FALLA — y el fallo vale más que el acierto:** la serie de la flota es ahora
+**26,7% (`travel` 53) · 30,0% (`travel` 54) · 33,0% (`retail` 37) · 36,7% (aquí)**. La pasada 54
+concluyó que ≈30% era *«una constante de enjambre ESTUDIANTIL, no una propiedad del plano»*. **Este
+plano no tiene enjambre estudiantil: tiene aficionados a la radio con una década de historia, y aun
+así cae en la banda.** ⇒ 📌 **≈30 ± 5% sobrevive a un intento deliberado de romperla cambiando el
+TIPO de población. Deja de ser una propiedad del enjambre y pasa a ser una regularidad de GitHub.**
+
+### 🔴 Dos clases de relleno que inflan este plano, y una es transversal a la flota
+
+1. **Granja de catálogo de API.** `api-evangelist` tiene **53.180 repositorios** — la mayor granja
+   medida por esta flota, con diferencia. Sus `uk-caa` y `casa-aviation` son **las ÚNICAS filas** que
+   devuelven `uk aircraft register` y `CASA aircraft register`. ⇒ **Si se borrara ese propietario,
+   EMEA y APAC leerían exactamente 0.** Las dos regiones **no tienen *tier*; tienen una granja.**
+2. **Actores de Apify.** `AbsoluteAnchor/faa-aircraft-registry-scraper` y
+   `…-crawler`: **mismo propietario, mismo día (2026-06-17), 0★ los dos**, y las descripciones son
+   plantilla literal — *«Apify actor: faa-aircraft-registry-scraper»* / *«…-crawler»*. 🥇 **`retail`
+   54 ya había encontrado un actor de Apify dentro de su *tier* de cumplimiento: SEGUNDA INDUSTRIA en
+   que trozos generados por Apify inflan el censo de un plano de registro.** 🔧 **Regla de detección
+   barata y transversal: una descripción que empieza por `Apify actor:` es un esqueleto generado, no
+   oferta. Deduplicar por descripción ANTES de contar, como ordenó la 54.**
+
+### Verificación de existencia, con control negativo
+
+**27/27 URLs de GitHub añadidas esta pasada verificadas VIVAS** con `git ls-remote --exit-code`
+**después** de escribirlas; **2/2 controles inventados MUERTOS**
+(`ferrocarril/pangolin-basaltico-inventado`, `aeronave/registro-quixote-falso`). 🔴 **Y una novedad
+de entorno que cambia el método: `repos/{owner}/{repo}` devuelve HTTP 403** («*GitHub access to this
+repository is not enabled for this session*») **para todo repo fuera del alcance de la sesión**, así
+que **`created_at` hubo que leerlo de los `items` de `search/repositories`**, que sí lo trae. Es el
+segundo *endpoint* por repo caído tras `git/trees` (`G54-10`): **el buscador es el único canal de
+metadatos, y la clonación `--filter=blob:none --no-checkout` el único canal de bytes de licencia.**

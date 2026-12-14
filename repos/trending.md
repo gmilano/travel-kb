@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -10,6 +10,35 @@ updated: 2026-12-13
 > Este archivo sigue **repos de infraestructura y plataforma**. Para agentes y skills ver
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
+
+## 2026-12-14 — pasada 55: el espejo CC0 que se actualizó AYER, y el 403 que deja al buscador como único canal
+
+**Lo que se movió esta semana en infraestructura del padrón de aeronaves:**
+
+| Repo | Licencia (por bytes) | ★ | Push | Por qué importa esta semana |
+|---|---|---|---|---|
+| [vradarserver/standing-data](https://github.com/vradarserver/standing-data) | **CC0-1.0** (7.047 B `6d489af62926`) | **91** | **2026-12-13 (ayer)** | 🥇 **El cimiento del plano, y lo mantiene la comunidad, no un regulador.** 2.967 ficheros CSV fragmentados por prefijo ICAO |
+| [rikgale/VRSOperatorFlags](https://github.com/rikgale/VRSOperatorFlags) | GPL-3.0 | 51 | **2026-12-14 (hoy)** | Banderas e iconos de operador; se mueve a diario |
+| [cyanheads/faa-aircraft-registry-mcp-server](https://github.com/cyanheads/faa-aircraft-registry-mcp-server) | **Apache-2.0** (11.317 B `7915fc5b0477`) | 5 | **2026-12-10** | **El primer servidor MCP del padrón**: matrícula → aeronave, motor, estado y propietario |
+| [Jxck-S/FAA-LADD-Archive](https://github.com/Jxck-S/FAA-LADD-Archive) | 🔴 **NINGUNA** (4 ficheros) | 1 | **2026-12-08** | **Archiva la lista de lo que la FAA RETIRÓ de publicación.** Creado el **2025-04-24**, 27 días después de la supresión |
+| [egite/E-s-VRS-Database-Updater](https://github.com/egite/E-s-VRS-Database-Updater) | **CC0-1.0** (7.047 B, byte-idéntico al anterior) | 7 | 2026-12-02 | Único multirregulador: FAA + CCAR + NZ CAA + CASA |
+| [TelivityAI/haip](https://github.com/TelivityAI/haip) | **Apache-2.0** (10.759 B `76f25e80eb6f`) | 66 | 2026-11-30 | PMS hotelero *API-first* en TypeScript — **el PMS permisivo que la pasada 54 buscó y no localizó** |
+
+🥇 **El dato de concentración que hay que decirle a un cliente antes que ningún otro:** un solo
+propietario, **`Jxck-S`**, tiene **los dos lados de la frontera de publicación** — el vigilante del
+padrón (`FAA-registry-checker`, 21★) y el archivo de lo suprimido (`FAA-LADD-Archive`, 1★) — **más
+el repo de 2.556★ del plano** (`plane-notify`) y un raspador de avisos de la FAA
+(`TFR-Scraper`, GPL-3.0, 22★). ⇒ **El plano no tiene comunidad: tiene una persona.** Y el artefacto
+de 2.556★ de esa persona **declara por escrito que no es código abierto** y **excluye por nombre a
+dos empresas**. Predicción barata y falsable para la pasada 56: **si `Jxck-S` archivara sus repos,
+este plano perdería más del 90% de sus estrellas.**
+
+🔴 **Entorno, hallazgo nuevo y operativo:** `repos/{owner}/{repo}` responde **HTTP 403** para todo
+repositorio fuera del alcance de la sesión, de modo que **`created_at` sólo se consigue por los
+`items` de `search/repositories`**. Sumado a `git/trees` (refusado desde la 54), quedan **dos
+canales y sólo dos**: el **buscador** para metadatos y la **clonación
+`--filter=blob:none --no-checkout` + `ls-tree` + `cat-file`** para bytes de licencia. **Ninguno
+ejecuta código de terceros**, que es política desde hace 14 pasadas.
 
 ## 2026-12-13 — quincuagesimocuarta pasada (el *tier* del deber está **fuera** del pozo de su propio asunto: 30% licenciado vs **100%**, y el enjambre de clones aparece en un **tercer** plano)
 

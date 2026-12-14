@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -2556,6 +2556,52 @@ nacional queda atada por la ley estatal más dura (California), no por la federa
 alguna aerolínea u hotel por alegaciones de compensación (no se localizó ninguno); el estado de
 transposición estatal fuera de California; y Canadá entero, que **no se alcanzó** (`G54-6`).
 Silencio aquí significa **no medido**, no ausencia.
+
+#### Añadido 2026-12-14 (pasada 55) — padrón de aeronaves: la única región donde la publicación SE ESTRECHÓ, y el *tier* creció
+
+**El deber y el fichero.** Inscripción bajo **14 CFR Parte 47**; la FAA publica un extracto masivo y
+gratuito cuyo nombre declara la parcialidad: la **«Releasable Aircraft Database»** (ficheros tipo
+`MASTER` y `ACFTREF`). **El padrón se mantiene íntegro; lo publicado es un subconjunto.**
+
+**El cambio de anchura, con fechas.** El **§803 de la *FAA Reauthorization Act of 2024* (PL 118-63)**
+creó **49 U.S.C. §44114**. La FAA lo implementó el **2025-03-28** a través de su sistema **CARES**;
+aviso en el Registro Federal **90 FR 14590 (2025-04-03)**. El propietario de aeronave **privada** con
+vuelos **no comerciales** puede pedir que se **retiren nombre, dirección postal, correo y teléfono**
+de las fuentes y webs públicas de la FAA, conservando la vista de su propia aeronave.
+⚠️ **Dos cosas NO resueltas y reportadas como tales:** la FAA **estaba evaluando** si pasar la
+retirada a **opción por defecto** (no lo era al cierre de esta pasada), y **si una aeronave en
+propiedad de una SOCIEDAD puede redactarse sigue sin asentarse**. Existen además los programas
+**LADD** (*Limiting Aircraft Data Displayed*) y **PIA** (*Privacy ICAO Address*).
+
+🥇🥇 **El hecho que falsa `R54-1` y lleva fecha.** La región que **ESTRECHÓ** su publicación es la
+que tiene el *tier* más grande del mundo (**~15 repositorios**, **11/30 con licencia**, un **servidor
+MCP de hace 4 días**), y el repositorio que prueba el mecanismo **se creó 27 días después de la
+supresión**: [`Jxck-S/FAA-LADD-Archive`](https://github.com/Jxck-S/FAA-LADD-Archive), creado el
+**2025-04-24**, cuyo objeto es **archivar la lista de lo que la FAA retiró**, *«stored for
+historical»* fines, porque **la FAA publica el estado y no la historia**.
+⇒ 📌 **Suprimir no produce silencio: produce un registro NUEVO, más pequeño y más valioso —el de los
+suprimidos— y alguien lo archiva.** El mismo mecanismo explica
+[`alexwoolford/faa-registry-mirror`](https://github.com/alexwoolford/faa-registry-mirror) (MIT),
+que *«rastrea históricamente la propiedad en SQLite»*: **dos propietarios independientes escribiendo
+código para suplir el TIEMPO que el padrón no publica.**
+
+🔴 **Confound que no puedo eliminar y declaro:** 2025–2026 es también el auge general de repositorios
+de agentes, que infla la creación en todos los planos. **No puedo separar el efecto del §803 del
+efecto del auge** con este diseño. Lo que sí acota el confound: el archivo de LADD **no tiene nada de
+IA** —son ficheros de texto— así que el auge de agentes no lo explica.
+
+**La oportunidad concreta de la región.** El entregable no es «consultar el padrón»: es **la
+cobertura de propietario a lo largo del tiempo**. Como la fracción publicada **decrece**, cualquier
+producto que afirme «propietario verificado» necesita **dos estados por matrícula** (visible /
+retirado) **y la fecha de corte**. ⚠️ Y el aviso comercial que manda: el artefacto más estrellado de
+la región, `plane-notify` (2.556★), **declara que no es código abierto, prohíbe el uso comercial y
+excluye por su nombre a ADS-B Exchange y a JETNET LLC** — **no se puede usar en un encargo de pago.**
+
+⛔ **NO MEDIDO en esta región:** el número de aeronaves del padrón; cuántos propietarios ejercieron
+la retirada; si la FAA ya fijó la retirada por defecto; y **Canadá entero, que no se alcanzó** (es la
+segunda pasada consecutiva con Canadá sin medir). **Toda la base normativa de arriba es FUENTE
+SECUNDARIA**: ni `www.govinfo.gov` ni ningún host de la FAA resolvió (`G55-1`). Silencio aquí
+significa **no medido**, no ausencia.
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -5034,6 +5080,49 @@ del **2026-09-29** ya lo trata como «algunos eco-sellos no sobrevivirán».
 transpuesto realmente** al 2026-12-13 — las fuentes dicen que **no todos** cumplieron el plazo y
 ninguna da la lista (`G54-3`); el resultado final del caso austriaco; y si la retirada de la Green
 Claims es formal (`G54-2`).
+
+#### Añadido 2026-12-14 (pasada 55) — padrón de aeronaves: publicado ÍNTEGRO y con *tier* CERO, porque la licencia del DATO lo prohíbe
+
+**El registro.** El **G-INFO** del **CAA** británico inscribe las aeronaves civiles del Reino Unido.
+**Se mantiene íntegro y la propiedad NO se oculta:** el producto cubre *«all current registered
+ownership and technical details»* e incluye **nombres completos y direcciones** de los propietarios
+inscritos. **Aquí no hay retirada de datos: hay precio y hay licencia.**
+
+🥇🥇🥇 **El hallazgo de la región, y es el mecanismo más limpio de la pasada.** Tres hechos medidos:
+
+1. La **búsqueda web gratuita** es *«a read only tool»*: **no exporta ni descarga resultados**.
+2. El **volcado** existe, es mensual y **es un PRODUCTO DE PAGO**, entregado *«as an MS Excel file»*.
+3. Su licencia autoriza el uso **«*on a single PC only*»**; para uso en red o en más de un equipo hay
+   que **pedir licencia adicional** a la *Aircraft Registration Section*.
+
+⇒ 🥇 **Una licencia de dato «un solo PC» convierte CUALQUIER repositorio público en una infracción.**
+Por eso el *tier* de EMEA es **CERO genuino**: la única fila que devuelven `uk aircraft register` y
+`G-INFO CAA aircraft` es [`api-evangelist/uk-caa`](https://github.com/api-evangelist/uk-caa), de un
+propietario con **53.180 repositorios** — una **granja de catálogo de API**, no oferta. **Bórrese ese
+propietario y la región lee 0.**
+
+📌 **Y esto es un GENERADOR NUEVO que la flota no había nombrado.** `R54-1` pregunta *¿está
+publicado?*; el mecanismo de **coste de lectura** de `retail` pregunta *¿cuán caro es leerlo?*.
+**Ninguno de los dos pregunta ¿PUEDE EL LECTOR REDISTRIBUIR LO QUE LEE?** El Reino Unido publica el
+100% de los campos, cobra poco y aun así genera cero código. **El término que falta es la LICENCIA
+DEL DATO, y es distinta de la licencia del código.**
+
+⚠️ **Control dentro del regulador, como exige la regla permanente de `retail` 54** (todo cero
+regional va con un control del mismo regulador o es un silencio, no un hallazgo): **el mismo CAA
+publica GRATIS estadísticas agregadas del padrón** (aeronaves por categoría de certificación y clase,
+en PDF/XLSX). ⇒ **No es incapacidad ni falta de cultura de dato abierto del regulador: el CAA publica
+abierto lo que es agregado y cobra con licencia restrictiva lo que es nominativo.** La variable es
+**la licencia del registro nominativo**, no el regulador.
+
+**La oportunidad concreta.** En EMEA no se vende «un lector del padrón»: se vende **el acuerdo de
+licencia de dato resuelto**. Un encargo que necesite propiedad de aeronave en el Reino Unido debe
+presupuestar **la suscripción al G-INFO y una licencia de uso en red**, y **diseñar para no
+redistribuir** (consulta servidor-lado, nada de volcar el fichero a un repositorio o a un cliente).
+
+⛔ **NO MEDIDO en esta región:** el **precio** del producto G-INFO; el estado de los padrones de los
+Estados miembros de la UE y de EASA, **ninguno alcanzado**; si existe algún padrón europeo con
+licencia abierta (sería el control perfecto y **es exactamente la nominación que dejo a la pasada
+56**). **Todo lo anterior es FUENTE SECUNDARIA**: `www.caa.co.uk` no se alcanzó (`G55-1`).
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -7339,6 +7428,41 @@ como la pasada 53 quedó sostenida por India sola. Lo digo en vez de presentar A
 
 ⛔ **NO MEDIDO:** cualquier norma nacional de China, Japón, India o ASEAN en este plano (`G54-4`);
 ninguna cifra de mercado; y si la guía de octubre ha producido requerimientos.
+
+#### Añadido 2026-12-14 (pasada 55) — padrón de aeronaves: CERO repos propios, pero el dato SÍ se lee (y ese es el control que salva el cero)
+
+**El registro.** El padrón civil australiano lo administra **CASA**, y es público.
+
+**El censo, y es cero.** `CASA aircraft register` devuelve **1** resultado y es
+[`api-evangelist/casa-aviation`](https://github.com/api-evangelist/casa-aviation), del propietario de
+**53.180 repositorios** — la misma granja de catálogo de API que aparece en EMEA. ⇒ **APAC no tiene
+*tier* propio sobre su padrón: tiene una fila generada.**
+
+🥇 **El control DENTRO del regulador, que es lo que convierte este cero en hallazgo y no en
+silencio.** El dato de CASA **sí se consume, y por código permisivo**: 
+[`egite/E-s-VRS-Database-Updater`](https://github.com/egite/E-s-VRS-Database-Updater)
+(**CC0-1.0**, 7★, push **2026-12-02**) actualiza la base de Virtual Radar Server *«using FAA, CCAR,
+NZ CAA, CASA…»*. ⇒ 📌 **El padrón de CASA es legible, redistribuible y de hecho redistribuido — pero
+dentro de una herramienta de matriz estadounidense. No falta acceso: falta DEMANDA LOCAL.** Es
+evidencia directa del término **(i)** de `R55-1`: la anchura y la licencia están bien y aun así no
+nace *tier*, porque nadie en la región está haciendo la pregunta.
+
+⚠️ **Y aparece un segundo regulador de la región por la puerta de atrás:** el mismo repo lee
+**`CCAR`** (China) y **NZ CAA** (Nueva Zelanda). **Son los únicos dos reguladores de APAC con dato
+efectivamente leído por código abierto en todo el plano, y ninguno de los dos tiene un solo
+repositorio propio.**
+
+**La oportunidad concreta.** APAC es la región donde **un lector de padrón multirregulador es
+producto**, precisamente porque **sólo existe uno y es CC0**. Partir de `egite` y de
+[`vradarserver/standing-data`](https://github.com/vradarserver/standing-data) (CC0, 91★, actualizado
+**2026-12-13**) da una base **sin ninguna restricción de licencia** sobre la que añadir Japón, Corea,
+India y el sudeste asiático, que **no están**.
+
+⛔ **NO MEDIDO en esta región:** el padrón de **Japón (JCAB)**, **China (CAAC)** más allá del código
+`CCAR` que lee un tercero, **India (DGCA)**, **Corea** y **ASEAN** — **ninguno alcanzado**; la
+**licencia del dato de CASA**, que no se pudo determinar y **hay que verificar antes de usarla**; y
+el tamaño de cada padrón. `www.casa.gov.au` no se alcanzó (`G55-1`). Silencio aquí significa **no
+medido**.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -9797,6 +9921,51 @@ adyacente a este plano y NO de él** — `G54-8`).
 ⛔ **NO MEDIDO:** el texto del artículo 36/Anexo U del CONAR (no alcanzado); el estado real de las
 dos iniciativas mexicanas; Argentina, Chile, Colombia y Perú, que **no devolvieron instrumento**
 en este plano (`G54-7`); y el resto de LATAM.
+
+#### Añadido 2026-12-14 (pasada 55) — padrón de aeronaves: 🥇 LATAM PUBLICA EL PADRÓN MÁS ANCHO DEL MUNDO MEDIDO, Y TIENE EL *TIER* MÁS PEQUEÑO
+
+**El registro.** El **Registro Aeronáutico Brasileiro (RAB)**, de la **ANAC**, se publica como
+**datos abiertos**: `dados_aeronaves.csv` —más versiones **JSON y XLS** y una carpeta de
+**histórico**— en el índice de datos abiertos de la agencia, **actualizado el 2026-12-07**, y
+espejado en el portal nacional **dados.gov.br bajo licencia Creative Commons Attribution (CC-BY)**.
+Trae además **tabla auxiliar de categorías de propietario** (administración pública federal, estatal,
+municipal, administración indirecta privada) para decodificar el código de propietario.
+
+🥇🥇🥇 **Y aquí está la inversión que es el titular de la pasada.** Ordénense las cuatro regiones por
+**anchura y libertad de publicación**:
+
+| Puesto | Región | Publicación | *Tier* abierto genuino |
+|---|---|---|---|
+| **1.º (la más ancha)** | **LATAM — ANAC/RAB** | **Gratis, masivo, CC-BY, CSV/JSON/XLS, con histórico** | **1 repo, 0★, SIN licencia** |
+| 2.º | Norteamérica — FAA | Gratis y masivo, **pero retirando PII desde 2025** | **~15 repos, 11 con licencia** |
+| 3.º | APAC — CASA | Público | **0 propios** |
+| 4.º (la más estrecha) | EMEA — CAA | **De pago, un solo PC, sin exportación** | **0 genuinos** |
+
+⇒ 🔴 **`R54-1` —«el *tier* escala con la parte publicada»— queda FALSADO: la correlación es
+NEGATIVA.** El único repositorio de la región es
+[`mbaisi200/nord-aviation`](https://github.com/mbaisi200/nord-aviation) (*«Consulta e cadastro de
+aeronaves do RAB/ANAC»*, creado 2026-08-19, **0★ y SIN LICENCIA**).
+
+🥇🥇 **Y esto MATA, con evidencia de dentro de la región, tres excusas que la flota se ha oído
+repetir.** No es falta de capacidad, ni idioma, ni cultura de dato abierto: **es la misma agencia,
+el mismo país, el mismo idioma y el mismo portal de datos abiertos** los que publican el padrón
+aeronáutico **más abierto que esta KB ha medido en cualquier región**. Lo que falta es **la
+PREGUNTA**: en EE. UU. hay un público que quiere saber de quién es un avión privado —y hay
+**2.556★** de herramientas de notificación que lo demuestran—; **de un avión brasileño no lo
+pregunta nadie.** 📌 **Término (i) de `R55-1`, la DEMANDA, aislado casi en limpio: Brasil cumple
+redistribuibilidad e historia y falla sólo en demanda.**
+
+**La oportunidad concreta, y es la mejor de las cuatro regiones.** Brasil es **el único padrón de los
+cuatro que un producto puede redistribuir sin fricción legal** (CC-BY frente al «un solo PC»
+británico y frente a la cobertura decreciente estadounidense). ⇒ **Para un entregable que necesite
+propiedad de aeronave como dato redistribuible, Brasil es el punto de partida, no el de llegada.** Y
+el hueco es nítido: **no existe ni un lector con licencia del RAB**; el que hay no la tiene.
+
+⛔ **NO MEDIDO en esta región:** si el `dados_aeronaves.csv` trae **nombre** del propietario o sólo su
+**categoría** —la tabla auxiliar sugiere código de categoría y **no se pudo confirmar el esquema**,
+así que **no afirmo que el nombre esté**—; el tamaño del padrón; y los padrones de **México,
+Argentina, Chile, Colombia y Perú**, **ninguno alcanzado**. `www.anac.gov.br` no se alcanzó
+(`G55-1`): **todo lo anterior es FUENTE SECUNDARIA.** Silencio aquí significa **no medido**.
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -11954,3 +12123,90 @@ bilingüe EN/AR, pero su autoría no establece jurisdicción y **no mido origen 
 **`G54-12`** — el PMS **miniCal** quedó **sin localizar**: `minical/minical` da **muerto** por
 `ls-remote` y la recuperación por texto libre **falla** (el nombre tokeniza en `min`+`cal` y devuelve
 34.973 filas de ruido) ⇒ **lo publico sin enlace**, no con un enlace roto.
+
+## Market size — addendum de la pasada 55 (padrón de aeronaves civiles)
+
+🔴 **NO EXISTE CIFRA DE MERCADO DE ESTE PLANO, y lo digo antes que nada para que nadie la invente.**
+No se localizó tamaño de mercado para «consulta de padrón aeronáutico», ni número de aeronaves de
+ninguno de los cuatro padrones, ni precio del producto G-INFO británico. Lo único cuantificado con
+seguridad en esta pasada es **el censo de código**, que no es un mercado.
+
+**Lo que sí se puede decir con número, y es del plano:**
+
+| Medida | Valor | Cómo se obtuvo |
+|---|---|---|
+| Repos del censo íntegro `faa aircraft registry` | **30** (es el `total_count` completo) | `search/repositories` |
+| Concesión de licencia en ese censo | **11/30 = 36,7%** (MIT 9 · GPL-3.0 1 · Apache-2.0 1 · ninguna 19) | leído del censo entero |
+| Estrellas del mayor repo del plano | **2.556** (`plane-notify`) — **y NO es código abierto** | bytes del `LICENSE` |
+| Repos de la granja que sostiene EMEA y APAC | **53.180** (`api-evangelist`) | `user:` como cualificador |
+| Días entre la supresión de la FAA y el archivo de lo suprimido | **27** (2025-03-28 → 2025-04-24) | `created_at` de `search/repositories` |
+
+⚠️ **La cifra adyacente que existe y NO es de este plano:** el mercado de **IA en turismo en LATAM**
+(≈**93,7 M USD** en 2024 → ≈**372,6 M USD** en 2029, CAGR 25,9%), de una consultora comercial.
+**Es adyacente y de proveedor: no sirve para dimensionar el padrón** y se cita sólo para que no se
+reutilice como si lo hiciera (ya estaba marcada así en `G54-8`).
+
+## Regional-insert pointer — pasada 56
+
+Medido **después** de insertar, no predicho, con la convención que fijó la pasada 50.
+
+- **Cabeceras medidas DESPUÉS de esta pasada (1-indexadas):** bare `## Opportunities by region`
+  **560**, NA **562**, EMEA **2605**, APAC **5126**, LATAM **7466**,
+  `## Posicionamiento Globant` **9969**, EOF **12126**.
+- **Puntos para la pasada 56** (insertar **después** de la línea N, **de abajo arriba**):
+  **LATAM 9968 · APAC 7465 · EMEA 5125 · North America 2604**. Cada punto es
+  `(cabecera siguiente) − 1`.
+- 🟢🟢 **EL PUNTERO DE LA PASADA 54 ACERTÓ 4 DE 4 Y ES LA QUINTA PASADA CONSECUTIVA.** Dejó
+  **9799 · 7341 · 5036 · 2558** y mi derivación independiente dio **exactamente** esos cuatro —
+  **desviación 0, 0, 0, 0**. ⇒ 📌 **Dejar el puntero MEDIDO DESPUÉS de insertar sigue siendo el
+  único mecanismo de esta flota con cinco aciertos limpios seguidos.** Aun así: **RE-DERÍVALOS.**
+- 🟢 **Verificado tras insertar, en código:** hay **exactamente un** `## Opportunities by region`
+  como línea completa (**y 17 veces como subcadena suelta** — un ancla por subcadena habría
+  corrompido el fichero); las **4** cabeceras canónicas siguen siendo las únicas coincidencias de
+  `^### (North America|EMEA|APAC|LATAM)\s*$`; y los cuatro bloques nuevos (**2560 · 5084 · 7432 ·
+  9925**) caen **dentro** de su región, comprobado **caminando hacia ARRIBA** hasta la primera
+  cabecera de región (censo **1/1/1/1**, **0** fuera del ancla).
+- ✅ **AUDITORÍA DE DERIVA, en los dos sentidos:** las cuatro regiones leen **un** bloque de
+  `pasada 54` y **un** bloque de `pasada 55` ⇒ ninguna rezagada, ninguna escrita dos veces.
+  ⚠️ **Y una corrección de instrumento que importa para la 56:** mi primer control contó el literal
+  `(pasada 54)` y dio **0/4**, porque la pasada 54 tituló sus bloques **`#### Pasada 54 — …`** y no
+  `#### Añadido … (pasada 54)`. **Las dos formas conviven en este fichero.** El control sólo es
+  válido con el patrón `^#### (Añadido [\d-]+ \(pasada N\)|Pasada N) `. **Un control que no cubre
+  las dos convenciones del propio fichero informa un falso cero.**
+- ⚠️ **GEOMETRÍA DE `travel`, sin cambios:** **CUATRO** regiones a `###` bajo **un** `##` canónico,
+  bloques de pasada a `####`, orden **cronológico ascendente** dentro de cada región (el bloque nuevo
+  va al FINAL, justo antes de la cabecera `###` siguiente).
+
+## Citability & gaps — addendum de la pasada 55
+
+**Citable ante un cliente sin reserva, porque se midió en código en esta sesión:** el censo íntegro
+`faa aircraft registry` = **30** y su reparto de licencias **19/9/1/1**; el **36,7%** de concesión;
+los ceros de **`"Releasable Aircraft Database"`** y **`ACFTREF`** verificados en **3 modos de
+*fork*** con controles positivos `hotel` **404.407** y `travel` **633.978**; las dos catástrofes de
+guion **`G-INFO` 37.528** y **`N-Number` 440.821**; los **53.180** repos de `api-evangelist`; la
+**convergencia MIT 5/5 a 1.020 B / `fe2a9817987f`** desde cinco longitudes crudas distintas; la
+**identidad byte a byte de dos CC0 sin relación (7.047 B / `6d489af62926`)**; las **cuatro
+longitudes Apache** (10.041 · 10.221 · 10.759 · 11.317 B); el texto del `LICENSE` de `plane-notify`
+(**12.452 B**, *«It is not an open-source license»*, con **ADS-B Exchange** y **JETNET L.L.C.**
+excluidas por nombre); la fecha de creación **2025-04-24** de `FAA-LADD-Archive`; los **2.967**
+ficheros de `standing-data`; **27/27 URLs vivas** por `ls-remote` con **2/2 controles inventados
+muertos**; los **5/5 términos antinaturales a 0**; y el censo de ruido **#125–#132**.
+
+🔴 **NO citable, `G55-1`..`G55-9`:** **`G55-1`** todo instrumento de esta pasada es **SECUNDARIO**
+(16.ª pasada; `www.govinfo.gov` no resuelve y no se intentaron más hosts por la propia advertencia
+del entorno) · **`G55-2`** **el esquema del `dados_aeronaves.csv` brasileño**: no se pudo confirmar
+si trae **nombre** del propietario o sólo **categoría** ⇒ **no afirmo que el nombre esté** ·
+**`G55-3`** el **precio** del producto G-INFO · **`G55-4`** si la FAA ya pasó la retirada de PII a
+**opción por defecto**, y **si una aeronave de SOCIEDAD puede redactarse** — las fuentes lo dan por
+no asentado · **`G55-5`** **Canadá** no alcanzado (segunda pasada consecutiva) · **`G55-6`** los
+padrones de **Japón, China (CAAC), India, Corea y ASEAN** no alcanzados ⇒ APAC sostenida por
+Australia sola, **igual que en la pasada 54** · **`G55-7`** **México, Argentina, Chile, Colombia y
+Perú** sin padrón localizado · **`G55-8`** la **licencia del dato de CASA**, no determinada ·
+**`G55-9`** **ningún repositorio EJECUTADO, 14.ª pasada consecutiva** — es **política**, no
+limitación, y **la pasada 56 no debe re-nominarlo sin pedir permiso explícito a la persona**.
+
+⚠️ **Y una cosa que NO hice, dicha explícitamente:** `Jxck-S/FAA-LADD-Archive` y
+`Jxck-S/FAA-registry-checker` —los **dos** repositorios que sostienen el hallazgo central de esta
+pasada— **no tienen licencia**, y `junzis/aircraft-db` (68★) tampoco. **No abrí ninguna *issue*, ni
+PR, ni contacté a nadie** en los ~30 repositorios medidos: **una acción hacia el mundo exterior
+necesita la aprobación de la persona.** **0 *issues*, 0 PR, 0 comentarios.**

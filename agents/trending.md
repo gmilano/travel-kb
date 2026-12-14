@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -11,6 +11,114 @@ updated: 2026-12-13
 > para registrar.
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
+
+## 2026-12-14 — quincuagesimoquinta pasada (plano del PADRÓN DE AERONAVES: **el *tier* está donde la publicación se ESTRECHÓ, no donde es más ancha**; el padrón más abierto del mundo tiene 1 repo y el que retiró datos tiene 15; y el repo de 2.556★ del plano **declara por escrito que no es código abierto**)
+
+**Lo nuevo de la semana, y refuta la hipótesis que esta pasada venía a probar.** `retail` 54 nominó
+a `travel` la forma decisiva: *un regulador, un registro mantenido ÍNTEGRO y publicado sólo EN
+PARTE*, prediciendo (`R54-1`) que **el *tier* escala con la parte PUBLICADA**. Medido sobre el padrón
+de aeronaves civiles en las cuatro regiones, **sale al revés y por un margen que no admite lectura
+amable**:
+
+| Región / regulador | Anchura y libertad de la publicación | *Tier* abierto genuino |
+|---|---|---|
+| **LATAM — ANAC (Brasil), RAB** | 🥇 **La más ancha del mundo medido:** CSV/JSON/XLS en datos abiertos **CC-BY**, `dados_aeronaves.csv` actualizado **2026-12-07** | **1 repo, 0★, SIN licencia** |
+| **Norteamérica — FAA, 14 CFR 47** | Volcado libre y masivo, **pero retira PII del propietario privado a petición desde el 2025-03-28** (§803) | 🥇 **~15 repos, 11 con licencia, MCP de hace 4 días** |
+| **APAC — CASA (Australia)** | Padrón público | **0 repos propios** (1 fila es granja) |
+| **EMEA — CAA (Reino Unido), G-INFO** | Mantenido íntegro **con nombre y dirección**; búsqueda web **no exportable**; volcado **DE PAGO y licenciado PARA UN SOLO PC** | **0 genuinos** (1 fila es granja) |
+
+🥇🥇🥇 **El padrón MÁS abierto produjo el *tier* MÁS PEQUEÑO y el que ESTRECHÓ su publicación produjo
+el MÁS GRANDE ⇒ `R54-1` queda FALSADO sobre el diseño exacto que lo pidió.** Y la refutación trae
+fecha: **`Jxck-S/FAA-LADD-Archive` se creó el 2025-04-24**, es decir **27 días después** de que la
+FAA empezara a suprimir (**2025-03-28**) y **21 días después** del aviso del Registro Federal
+(**90 FR 14590, 2025-04-03**). **La supresión no produjo silencio: produjo un repositorio cuyo objeto
+es archivar la LISTA DE LO SUPRIMIDO.**
+
+🥇🥇 **El mecanismo que sí sobrevive, `R55-1`, y tiene TRES términos y ninguno es la anchura.** Un
+registro genera *tier* abierto sólo si **(i) alguien quiere VIGILAR a esa población** (demanda),
+**(ii) lo publicado es REDISTRIBUIBLE** (la licencia del DATO permite que el repo exista) y
+**(iii) la publicación NO LLEVA HISTORIA** (así un espejo añade valor). Brasil cumple (ii) y (iii) y
+**falla (i)**: nadie pregunta de quién es un avión brasileño. El Reino Unido cumple (i) y (iii) y
+**falla (ii)**: *una licencia de dato para UN SOLO PC convierte cualquier repositorio en infracción*.
+EE. UU. cumple los tres. ⇒ 📌 **La flota llevaba varias pasadas midiendo la OFERTA de los registros;
+este plano dice que manda la DEMANDA, y añade un generador que nadie había nombrado: la LICENCIA DEL
+DATO, que no es la licencia del código.**
+
+| Agente / lector | Licencia (por bytes) | ★ | Push | Nota |
+|---|---|---|---|---|
+| [cyanheads/faa-aircraft-registry-mcp-server](https://github.com/cyanheads/faa-aircraft-registry-mcp-server) | **Apache-2.0** (11.317 B) | 5 | **2026-12-10** | **El agente del plano:** matrícula → aeronave, motor, estado y **propietario** |
+| [stiles/hangarbay](https://github.com/stiles/hangarbay) | **MIT** (1.078 → 1.020 B) | 10 | 2026-11-16 | El mejor cimiento permisivo del volcado |
+| [alexwoolford/faa-registry-mirror](https://github.com/alexwoolford/faa-registry-mirror) | **MIT** (1.055 → 1.020 B) | 1 | 2026-11-04 | Rastrea la propiedad **históricamente** en SQLite |
+| [vradarserver/standing-data](https://github.com/vradarserver/standing-data) | **CC0-1.0** (7.047 B `6d489af62926`) | 91 | **2026-12-13** | 🥇 **El espejo comunitario:** 2.967 ficheros CSV fragmentados por prefijo ICAO |
+| [egite/E-s-VRS-Database-Updater](https://github.com/egite/E-s-VRS-Database-Updater) | **CC0-1.0** (7.047 B `6d489af62926`) | 7 | 2026-12-02 | El único multirregulador: FAA + CCAR + NZ CAA + CASA |
+| [Jxck-S/FAA-LADD-Archive](https://github.com/Jxck-S/FAA-LADD-Archive) | 🔴 **NINGUNA** | 1 | **2026-12-08** | **Archiva la lista de lo que la FAA RETIRÓ.** Prueba el mecanismo y **no se puede usar** |
+| [Jxck-S/plane-notify](https://github.com/Jxck-S/plane-notify) | 🔴 **«Source-Available 1.0» — NO es código abierto** (12.452 B) | **2.556** | 2026-11-13 | **Excluye por nombre a ADS-B Exchange y JETNET LLC.** Prohíbe uso comercial y competidor |
+
+### 🥇 La constante MIT de la flota se reproduce 5/5 en un plano nuevo, y CC0 repite la regla de `retail`
+
+**5 de 5 ficheros MIT** de cinco propietarios distintos, con **cinco longitudes crudas distintas**
+(1.078 · 1.074 · 1.073 · 1.071 · 1.055 B) y **cinco hashes crudos distintos**, convergen bajo la
+receta 174 a **1.020 B / `fe2a9817987f`** — **incluido `flydenity`, cuyo fichero es `LICENSE.md` y
+empieza con el encabezado Markdown `# MIT License`**. Van **tres planos** sobre esa constante.
+🥇🥇 **Y la regla de `retail` 54 —«una licencia es *hasheable* si y sólo si su plantilla canónica no
+tiene ningún campo por proyecto»— acaba de ser CONFIRMADA sobre una familia que `retail` nunca
+probó: `vradarserver/standing-data` y `egite/E-s-VRS-Database-Updater`, dos proyectos sin relación,
+comparten un `LICENSE` CC0-1.0 BYTE-IDÉNTICO de 7.047 B / `6d489af62926`.** CC0, como GPL, **no
+lleva línea de titular dentro del texto**; MIT sí, y por eso MIT nunca coincide entre propietarios.
+**Segunda familia de plantilla confirmada, y por predicción, no por casualidad.**
+
+### 🔴 Dos catástrofes de guion en los dos nombres propios del plano, y acotan el método estrella de la 54
+
+La pasada 54 cerró con esta nota de método en mayúsculas: **«CENSAR POR EL NÚMERO DEL INSTRUMENTO,
+NO POR EL ASUNTO … el número no es *un* discriminador, es el único.»** Este plano la **acota, y con
+dureza**: el nombre propio del fichero publicado y el del servicio británico son **los dos peores
+tokens del plano**, porque **el buscador de GitHub parte por el guion**.
+
+- **`"Releasable Aircraft Database"`** (el nombre oficial del fichero publicado) = **0**, verificado
+  en **3 modos de *fork***; y **`ACFTREF`** (el nombre real del fichero dentro del ZIP) = **0**.
+- **`G-INFO`** = **37.528** (predije 0–4; fallo de **9.382×**) — se descompone en `G` + `INFO`.
+- **`N-Number`** = **440.821** — se descompone en `N` + `Number`.
+- **El *tier* entero sólo aparece con una consulta TEMÁTICA: `faa aircraft registry` = 30.**
+
+⇒ 🥇🥇 **INVERSIÓN EXACTA DE LA PASADA 54.** Allí las consultas temáticas no encontraban nada y el
+número de la directiva lo encontraba todo; **aquí el nombre del instrumento no encuentra nada y la
+consulta temática lo encuentra todo.** 📌 **La regla corregida: el número del instrumento gana
+cuando el deber se cita por su número (una directiva); el tema gana cuando el deber se cita por su
+objeto (un fichero). Antes de censar, preguntar CÓMO NOMBRA LA GENTE ESTE DEBER — y no usar jamás un
+nombre con guion sin comillas.**
+
+### 🎯 Resultado del sobre sellado — `be3af36f55bf`, 16.188 B, sellado 2026-12-14T03:38:01Z
+
+| id | Qué sellé | Resultado |
+|---|---|---|
+| `55-P1` | Orden de capas (a) ≫ (b) > (c) ≫ **(d) ≈ 0** | 🔴 **FALLO, y es el fallo más valioso.** (d) = **3 repos**, uno creado 27 días tras la supresión |
+| `55-P2` | Ocho bandas de magnitud | 🔴 **4 aciertos / 4 fallos, los CUATRO fallos ALTOS** (`dump1090` 733, `FAA registry` 57, `tail number` 249, `G-INFO` 37.528) |
+| `55-P3` | El *tier* sigue a la parte publicada | 🔴 **FALSADO.** Sigue a la demanda, no a la anchura |
+| `55-P4` | Par excluyente: `Pa` parsers EE. UU. ✅ / `Pb` raspado UK ❌ | 🟢 **ACIERTO en las dos mitades**, y el mecanismo real de `Pb` es **mejor** que el que escribí |
+| `55-P5` | Cinco términos antinaturales a 0 | 🟢 **ACIERTO 5/5** — la corrección de la 54 **funcionó a la primera** |
+| `55-P6` | `RAB` ratio ≥ 97×; `ANAC` real; `registry` > 100.000 | 🔴 **FALLO 2 de 3.** `RAB` real **10 / 2 = 5×**; `registry` **94.234** |
+| `55-P7` | Cuatro regiones, **LATAM la más ancha** | 🟢 **ACIERTO 4/4**, y la inversión de LATAM **se confirma** |
+| `55-P8` | 16.ª pasada sin fuente primaria | 🟢 **ACIERTO.** `www.govinfo.gov` no resuelve |
+| `55-P9` | Concesión de licencia **45–75%** | 🔴 **FALLO. 11/30 = 36,7%** — y el fallo **sostiene la constante ≈30% de la flota** |
+
+**4 ACIERTOS · 5 FALLOS.** 📌 **Tercera pasada seguida con el mismo reparto: los fallos son de
+TAMAÑO, los aciertos de ESTRUCTURA.** Y mi propia cláusula meta —«predigo que fallaré en ≤ 3 de las
+8 bandas»— **falló (4 de 8)**, así que **cumplo lo que el sobre me obligó a declarar: esta KB debe
+DEJAR DE SELLAR MAGNITUDES y sellar sólo ÓRDENES y ESTRUCTURAS.** Eso es una decisión, no un lamento:
+la pasada 56 no debería gastar una sola predicción en un `total_count`.
+
+🎯 **NOMINACIÓN PARA LA PASADA 56 — PROBAR `R55-1` AISLANDO EL TÉRMINO (ii), LA LICENCIA DEL DATO.**
+De los tres términos de `R55-1`, **(ii) es el único que esta pasada midió con un solo caso** (el PC
+único del CAA) y **es el más accionable para un cliente**. 🥇 **La forma pedida, y nombro la LEY, no
+el ejemplo:** *un registro público, gratuito y descargable en masa, cuya LICENCIA DE DATO prohíba la
+redistribución* — frente a otro del mismo sector y región **igual de accesible pero con licencia
+abierta**. Mantener constantes demanda e historia; variar **sólo el permiso de redistribución**.
+`R55-1` predice **cero repos en el restrictivo y *tier* en el abierto, con el mismo coste de lectura
+y la misma demanda**. 🔴 **Si aparece *tier* sobre el dato no redistribuible, (ii) cae y `R55-1`
+queda en dos términos.** ⚠️ **Y compruébese por GREP contra la KB receptora antes de ejecutarla:
+esta pasada descartó el alquiler de corta duración POR MEDICIÓN** (`2024/1028` = 19 apariciones,
+plano 13 ya tomado) **y conservó la ley cambiando el ejemplo — que es lo único que hizo posible
+medir un plano virgen.**
 
 ## 2026-12-13 — quincuagesimocuarta pasada (plano de la ALEGACIÓN AMBIENTAL: **la casilla vacía del 2×2 de la flota sale POBLADA y una FECHA mueve código SIN especificación**; el *tier* sólo se encuentra **por el número de la directiva**; y la constante MIT de la flota **se reproduce al byte** tras tres pasadas fallando)
 

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -8077,3 +8077,139 @@ def huella(raw: bytes) -> tuple[int, str]:
   **`repos/{owner}/{repo}/git/trees` está REFUSADO** (`G54-10`) ⇒ para contar ficheros, **clonar**;
   y **ejecutar código descargado de terceros fue DENEGADO** por la política de seguridad (`G54-9`),
   lo cual **no se rodea**.
+
+## Receta 175 — Resolver «¿de quién es esta aeronave?» en las cuatro regiones, con las DOS licencias resueltas
+
+**El problema real de un encargo.** Un cliente (arrendador, financiador, aseguradora, operador de
+MRO, o un medio) necesita cruzar **matrícula → propietario inscrito** en varias jurisdicciones. La
+trampa no es técnica: **es que cada regulador publica bajo una licencia de DATO distinta, y una de
+ellas convierte el producto entero en una infracción.**
+
+### Las piezas, todas verificadas esta pasada (licencia leída de los bytes, URL verificada viva)
+
+| Pieza | Licencia (por bytes) | Para qué |
+|---|---|---|
+| [`vradarserver/standing-data`](https://github.com/vradarserver/standing-data) | **CC0-1.0** (7.047 B `6d489af62926`) | **La base.** 2.967 CSV fragmentados por prefijo ICAO + aerolíneas, aeropuertos, rutas, prefijos de matrícula, países |
+| [`stiles/hangarbay`](https://github.com/stiles/hangarbay) | **MIT** (1.078 → 1.020 B) | Descargar y normalizar el volcado crudo de la FAA a tipos |
+| [`alexwoolford/faa-registry-mirror`](https://github.com/alexwoolford/faa-registry-mirror) | **MIT** (1.055 → 1.020 B) | **La capa de TIEMPO:** historia de propiedad en SQLite |
+| [`cyanheads/faa-aircraft-registry-mcp-server`](https://github.com/cyanheads/faa-aircraft-registry-mcp-server) | **Apache-2.0** (11.317 B) | Exponerlo como herramientas MCP a un agente |
+| [`egite/E-s-VRS-Database-Updater`](https://github.com/egite/E-s-VRS-Database-Updater) | **CC0-1.0** (7.047 B) | **La única pieza multirreguladora:** FAA + CCAR + NZ CAA + CASA |
+| [`Collen-Roller/flydenity`](https://github.com/Collen-Roller/flydenity) | **MIT** (`LICENSE.md` 1.071 → 1.020 B) | Resolver **país** desde el prefijo de matrícula ⚠️ parado en 2020: usar como **tabla**, no como dependencia |
+
+### El cableado, concreto
+
+1. **Capa de identidad (barata y sin riesgo legal).** Partir de `standing-data` (**CC0 = sin ninguna
+   restricción**) como almacén canónico. Fragmentar por prefijo ICAO ya viene hecho: clonar y leer
+   `aircraft/schema-01/<n>/<nn>/<nnn>.csv`. **No escribir un esquema propio.**
+2. **Capa EE. UU.** `hangarbay` para la ingesta normalizada del volcado + `faa-registry-mirror` para
+   **versionar la propiedad en el tiempo**. 🔴 **Y aquí va el campo que ningún producto comercial
+   trae:** desde el **2025-03-28** (§803 / 49 U.S.C. §44114) el propietario privado puede pedir que
+   se retire su PII, así que **cada matrícula necesita `owner_visibility ∈ {visible, retirado}` y
+   `as_of`**. Un producto que diga «propietario verificado» sin esos dos campos **miente con el paso
+   del tiempo**.
+3. **Capa multirregulador.** `egite` es el único camino medido hacia **CASA, NZ CAA y CCAR**.
+   Tomarlo como **fuente de mapeo**, no como servicio.
+4. **Capa de agente.** `cyanheads/...-mcp-server` (Apache-2.0) expone matrícula → aeronave, motor,
+   estado y propietario como herramientas MCP. **Es la pieza que convierte el padrón en algo que un
+   agente consulta**, y es la única del plano pensada para eso.
+5. 🔴 **Capa Reino Unido: NO LA CONSTRUYAS ASÍ.** No hay raspado legítimo y **no hay repositorio que
+   copiar**. El G-INFO sólo se obtiene **comprando** el producto mensual, cuya licencia autoriza el
+   uso **«*on a single PC only*»**. ⇒ **Diseñar para NO redistribuir:** consulta servidor-lado contra
+   una copia licenciada, **nunca** volcar el fichero a un repositorio, a un cliente, ni a un índice.
+   Presupuestar **la suscripción y una licencia de uso en red** como línea del proyecto.
+6. **Capa Brasil.** El RAB de ANAC en datos abiertos **CC-BY** es **el único de los cuatro que un
+   producto puede redistribuir sin fricción** (CSV/JSON/XLS, `dados_aeronaves.csv`). Es el **mejor
+   punto de partida para un entregable redistribuible**, y **no existe ni un lector con licencia**:
+   el único repo de la región no tiene ninguna. ⚠️ **`G55-2`: no está confirmado si el CSV trae
+   NOMBRE del propietario o sólo su CATEGORÍA. Verificarlo antes de prometerlo.**
+
+### Las tres trampas, en orden de peligro
+
+1. 🔴🔴 **Reutilizar el repositorio más estrellado.** `Jxck-S/plane-notify` (**2.556★**, badge
+   `NOASSERTION`) lleva una licencia **redactada a medida** que dice *«It is not an open-source
+   license»*, **prohíbe todo uso comercial y competidor** y **excluye por razón social a ADS-B
+   Exchange y a JETNET L.L.C.** ⇒ **Inutilizable en un encargo de pago. Leer los bytes del
+   `LICENSE`, no el badge.**
+2. 🔴 **Confundir la capa de SEÑAL con la capa de PADRÓN.** `adsb` (**3.378**) y `dump1090` (**733**)
+   son grandes y limpios, **y responden otra pregunta**: decodifican una emisión, no leen un
+   registro. Un censo que los cuente como oferta del padrón **infla el plano unas 100×**.
+3. 🔴 **Tomar la cobertura de propietario como constante.** Es **decreciente por diseño** en EE. UU.
+   desde 2025. Cualquier SLA sobre «cobertura de propietario» necesita **fecha de corte** y revisión.
+
+## Receta 176 — Censar un deber legal en GitHub sin que el buscador te mienta (corrige la nota estrella de la pasada 54)
+
+La pasada 54 dejó: *«censar por el NÚMERO del instrumento, no por el asunto; el número no es un
+discriminador, es el único»*. **Esta pasada la acota: la regla depende de CÓMO SE NOMBRA EL DEBER.**
+
+```
+¿Cómo cita la gente este deber?
+├── Por su NÚMERO (una directiva, un reglamento: "2024/825", "2024/1028")
+│     ⇒ censar por el NÚMERO. El tema da 0. (pasada 54: 8 consultas temáticas a 0; 2024/825 = 20)
+└── Por su OBJETO (un fichero, un padrón, un formulario)
+      ⇒ censar por el TEMA. El nombre propio da 0. (pasada 55: "Releasable Aircraft
+        Database" = 0 y ACFTREF = 0; `faa aircraft registry` = 30 trae el tier entero)
+```
+
+**Y tres reglas duras que no dependen del plano:**
+
+1. 🔴 **Ningún nombre con GUION sin comillas.** El buscador **tokeniza por el guion**: `G-INFO`
+   → `G` + `INFO` = **37.528** para un servicio con **0** repositorios; `N-Number` → **440.821**.
+2. 🔴 **El caso NO discrimina** en el buscador de GitHub (`EmpCo` = `empco` = 142, pasada 54). Es un
+   discriminador de `grep`, no del buscador.
+3. 🔴 **Verificar todo cero en los TRES modos de *fork*** (`sin`, `fork:true`, `fork:only`) **y con
+   control positivo** en la misma sesión. Un `0` parece hallazgo publicable; un error se anuncia solo.
+
+## Anti-patterns added 2026-12-14 (pasada 55)
+
+| No prometer | Por qué | Qué vender en su lugar |
+|---|---|---|
+| «Reutilizamos el repo líder del *tracking* aeronáutico» | `plane-notify` (**2.556★**) lleva licencia a medida que **dice que no es código abierto**, prohíbe uso comercial y **excluye por nombre a ADS-B Exchange y JETNET LLC** | `standing-data` (**CC0**) + `hangarbay` (**MIT**) + el **MCP Apache-2.0**: tres piezas limpias que hacen el trabajo |
+| «El dato es público, así que podemos servirlo» | El **G-INFO** británico está publicado **íntegro, con nombre y dirección**, y su licencia autoriza **«*a single PC only*»**; la búsqueda libre **no exporta** | **Resolver la licencia del DATO como línea de proyecto** y diseñar para **no redistribuir** |
+| «Brasil va por detrás en dato abierto» | 🔴 **Falso y medido:** el **RAB de ANAC** es **CC-BY, masivo, CSV/JSON/XLS, actualizado 2026-12-07** — **la publicación más ancha de las cuatro regiones** | Brasil como **punto de partida redistribuible**; el hueco es que **no hay lector con licencia** |
+| «Hay ecosistema abierto de padrón en EMEA y APAC» | Las **únicas** filas son `uk-caa` y `casa-aviation`, de un propietario con **53.180 repositorios** (granja de catálogo de API) | Decir **cero** y explicar **por qué** cada región lo es: EMEA por licencia de dato, APAC por falta de demanda local |
+| «El padrón nos da propietario verificado» | Desde el **2025-03-28** (§803) la FAA **retira PII a petición**: la cobertura **decrece** | Dos campos por matrícula —`owner_visibility` y `as_of`— y un SLA con **fecha de corte** |
+| «Lo encontramos buscando el nombre oficial del registro» | `"Releasable Aircraft Database"` = **0** (3 modos) y `ACFTREF` = **0**; `G-INFO` = **37.528** de ruido | Censar por **tema** cuando el deber se cita por su **objeto** (receta 176) |
+| «Hay 3.378 repos de este plano» | Eso es `adsb`: la capa de **SEÑAL**, ya censada, que decodifica una emisión y **no lee un registro** | El censo del padrón son **30**, y **11** tienen licencia |
+
+## Method notes added 2026-12-14 (pasada 55)
+
+- 🔧🔧🔧 **DEJAR DE SELLAR MAGNITUDES.** Tres pasadas, tres fracasos: la 53 bajó las cifras y falló,
+  la 54 falló en las dos direcciones, la 55 volvió al sesgo alto (**4 de 8 bandas, las cuatro
+  altas**). **El `total_count` de GitHub no es predecible desde dentro de esta KB.** Sellar
+  **órdenes, estructuras, direcciones y mecanismos**; si hace falta un número, un **cociente**.
+- 🔧🔧🔧 **EL SOBRE DEBE EXIGIR EL MECANISMO, NO SÓLO EL SIGNO.** `55-P4` acertó las dos mitades con
+  una razón floja («las condiciones de uso del sitio») cuando la razón real era otra y más dura (**la
+  licencia del dato, «un solo PC»**). Acertar el signo con el mecanismo equivocado **no es acertar**.
+- 🥇 **LEER EL SOBRE CONTRA LA NOTA DE MÉTODO MÁS NUEVA, EN AMBAS DIRECCIONES, ANTES DE SELLAR,
+  FUNCIONA.** Produjo tres correcciones concretas, y una de ellas —**reescribir los cinco términos
+  inventados para que fueran ANTINATURALES**— convirtió **un fallo de tres pasadas seguidas en un
+  acierto 5/5**. Es la obligación con mejor retorno medido de esta KB.
+- 🔴 **`grep -i` Y `grep` MIDEN POBLACIONES DISTINTAS.** Mi propio ratio de ruido de `RAB` (**97×
+  sellado**) venía de un `grep -ric` que contaba `rab` dentro de `t**rab**ajo`; el real es **5×**.
+  **Escribir la bandera junto al número.** Quinta vez que esta flota publica un fallo de instrumento
+  como dato, y la quinta vez que **re-medir antes de publicar** es lo único que lo caza.
+- 🔴 **UN CONTROL QUE NO CUBRE LAS DOS CONVENCIONES DEL PROPIO FICHERO INFORMA UN FALSO CERO.** Mi
+  auditoría de deriva regional buscó el literal `(pasada 54)` y dio **0/4**; la pasada 54 había
+  titulado sus bloques `#### Pasada 54 — …`. Con el patrón correcto, **4/4 limpio**.
+- 🥇 **LA REGLA DE *HASHEABILIDAD* DE `retail` 54 ES PREDICTIVA, NO DESCRIPTIVA.** Predijo bien sobre
+  una familia que `retail` no probó: **dos CC0 sin relación comparten blob byte-idéntico (7.047 B /
+  `6d489af62926`)**, porque CC0 **no lleva línea de titular dentro del texto**; y **cinco MIT de
+  cinco propietarios dan cinco longitudes y cinco hashes crudos distintos**, convergiendo 5/5 a
+  **1.020 B / `fe2a9817987f`** bajo la receta 174. ⚠️ **Y Apache sigue sin ser constante: cuatro
+  longitudes (10.041 · 10.221 · 10.759 · 11.317 B).** La longitud identifica una **instancia**; sólo
+  el **hash normalizado** identifica la **licencia**.
+- 🔧 **MARCAR LOS `Apify actor:`.** Segunda industria en que esqueletos generados por Apify inflan el
+  censo de un plano de registro (`retail` 54 fue la primera). Descripción de plantilla ⇒ no es oferta.
+- 🔧 **COMPROBAR EL PROPIETARIO DE CADA FILA** cuando el token devuelve pocos resultados: aquí
+  destapó **53.180 repos de granja** sosteniendo EMEA y APAC enteras, y **una sola persona**
+  sosteniendo Norteamérica.
+- ⚠️ **ENTORNO, novedades y confirmaciones:** 🔴 **`repos/{owner}/{repo}` devuelve HTTP 403** para
+  repos fuera del alcance de la sesión ⇒ **`created_at` sólo por los `items` de
+  `search/repositories`**; segundo *endpoint* por repo caído tras `git/trees`. **Funcionan:**
+  `search/repositories` (consultas cortas, `user:` como cualificador, `sort=stars`, ~2,4 s entre
+  llamadas sin un solo error de límite en ~45 llamadas); `git ls-remote --exit-code` como **único**
+  verificador de existencia fiable (validado con **27 reales + 2 inventados**); y
+  `git clone --filter=blob:none --no-checkout` + `ls-tree` + `cat-file` como **único canal que lee
+  una licencia por bytes sin ejecutar nada**. `sleep` en primer plano **bloqueado** (usar
+  `python3 -c 'import time;time.sleep(n)'`). **Ningún host de regulador resuelve** (`G55-1`).
+  **Cero código de terceros EJECUTADO: 14.ª pasada, es POLÍTICA.**

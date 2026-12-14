@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -7865,3 +7865,367 @@ UNA LICENCIA (#124).** ⚠️ **Armado para la pasada 55 de `travel`:** a la lis
 `NDC`, `pass`, `book`, `gate`, `air`, `ERA`, `NS`, `TAP`, `DB`, `UIC`, `train`, `rail`) añádase
 **`eco`, `SAF`, `verde`, `claim`, `offset`** — y recuérdese que **en GitHub el caso no discrimina**:
 allí sólo sirven **la frase entre comillas y el número del instrumento**.
+
+## 403. El registro más abierto del mundo tiene un repositorio y el que retiró datos tiene quince: `R54-1` falsado sobre el diseño exacto que lo pidió — 2026-12-14, pasada 55
+
+`retail` pasada 54 dejó a `travel` una nominación precisa: *un regulador, un registro mantenido
+ÍNTEGRO y publicado sólo EN PARTE*, y una hipótesis, **`R54-1`: el *tier* abierto escala con la parte
+PUBLICADA, no con la mantenida.** La probé sobre el **padrón de aeronaves civiles** y el resultado es
+una **correlación NEGATIVA**, no una ausencia de correlación:
+
+| Región | Anchura y libertad de publicación | *Tier* genuino |
+|---|---|---|
+| **LATAM (ANAC/RAB)** | **1.ª — CC-BY, CSV/JSON/XLS, masivo, con histórico** | **1 repo, 0★, sin licencia** |
+| **Norteamérica (FAA)** | 2.ª — masivo y gratis, **retirando PII desde 2025-03-28** | **~15 repos, 11 con licencia** |
+| **APAC (CASA)** | 3.ª — público | **0 propios** |
+| **EMEA (CAA/G-INFO)** | 4.ª — **de pago, un solo PC, sin exportación** | **0 genuinos** |
+
+⇒ 🔴 **`R54-1` FALSADO.** Y `R53-1` **no resucita**: la nominación decía que si el *tier* seguía al
+padrón MANTENIDO entonces el generador era la mera existencia del deber. Tampoco es eso — el padrón
+brasileño existe, se mantiene y se publica mejor que ninguno, y no genera nada.
+
+## 404. `R55-1`: un registro genera *tier* por TRES condiciones y la anchura de publicación no es ninguna de ellas — 2026-12-14, pasada 55
+
+Lo que sobrevive a la medición de las cuatro regiones:
+
+> **`R55-1`.** Un registro público genera *tier* abierto sólo si se cumplen las tres:
+> **(i) DEMANDA** — alguien quiere vigilar a esa población;
+> **(ii) REDISTRIBUIBILIDAD** — la **licencia del DATO** permite que el repositorio exista;
+> **(iii) AUSENCIA DE HISTORIA** — lo publicado es un estado, no una serie, así que un espejo añade
+> valor.
+
+**Cada región aísla un término casi en limpio:**
+
+- **Brasil** cumple (ii) y (iii), **falla (i)**: el dato es CC-BY y sin histórico consolidado, pero
+  **nadie pregunta de quién es un avión brasileño**. 1 repo, 0★, sin licencia.
+- **Reino Unido** cumple (i) y (iii), **falla (ii)**: hay aviación privada que vigilar y el volcado
+  es mensual, pero **la licencia del dato autoriza «*a single PC only*»** ⇒ cualquier repositorio
+  público es una infracción. **Cero.**
+- **Australia** cumple (ii), **falla (i)**: el dato se lee de hecho —`egite/E-s-VRS-Database-Updater`
+  (CC0) lo consume junto al de FAA, CCAR y NZ CAA— pero **desde una herramienta estadounidense**.
+  **Cero repos propios.**
+- **EE. UU.** cumple **los tres**, y encima (iii) se **reforzó**: desde el §803 lo publicado es un
+  estado **menguante** sin historia ⇒ espejos y archivos.
+
+🥇🥇 **(ii) es un GENERADOR QUE ESTA FLOTA NO HABÍA NOMBRADO.** `R54-1` pregunta *¿está publicado?*;
+el mecanismo de **coste de lectura** de `retail` 53→54 pregunta *¿cuán caro es leerlo?*. **Ninguno de
+los dos pregunta ¿puede el lector REDISTRIBUIR lo que lee?** Y la licencia del **dato** no es la
+licencia del **código**: esta KB llevaba 54 pasadas leyendo sólo la segunda.
+
+📌 **`R55-1` subsume a sus dos predecesoras:** `R54-1` captaba un proxy débil de (ii)+(iii) —publicar
+en masa suele implicar permiso y suele ser un estado— y el coste de lectura captaba un proxy de
+(iii). **Lo que ninguna captaba es (i), y en este plano (i) es el término dominante.**
+
+## 405. La supresión no produce silencio: produce un registro nuevo, y alguien lo archiva 27 días después — 2026-12-14, pasada 55
+
+El **§803 de la *FAA Reauthorization Act of 2024*** (PL 118-63 → **49 U.S.C. §44114**) se implementó
+el **2025-03-28** vía el sistema **CARES**; aviso en **90 FR 14590 (2025-04-03)**. Retira **nombre,
+dirección, correo y teléfono** del propietario de aeronave privada, **a petición**, de las webs
+públicas de la FAA.
+
+🥇🥇🥇 **[`Jxck-S/FAA-LADD-Archive`](https://github.com/Jxck-S/FAA-LADD-Archive) se creó el
+2025-04-24: 27 días después de la supresión y 21 días después del aviso del Registro Federal.** Su
+objeto declarado es **archivar los ficheros de texto de LADD** (*Limiting Aircraft Data Displayed*)
+*«for historical»* fines.
+
+⇒ 📌 **El mecanismo, y es general: para retirar datos de publicación un regulador tiene que PUBLICAR
+QUIÉN LOS RETIRÓ. La lista de suprimidos es un registro nuevo —más pequeño, más caro de obtener y
+más valioso que el original— y aparece código sobre ella casi inmediatamente.** La parcialidad no
+destruye el *tier*: **lo desplaza al complemento.**
+
+⚠️ **La taxonomía de la nominación se queda corta, y ésta es la corrección que devuelvo a `retail`.**
+`retail` enumeró tres modos de parcialidad: *un subconjunto de campos, un subconjunto de entidades, o
+un retraso*. **El modo que de hecho generó el *tier* aquí no está en la lista: la AUSENCIA DE
+HISTORIA.** Lo publicado por la FAA es el **100% de los campos** y **~100% de las entidades**, al día
+— y **0% del pasado**. Dos propietarios independientes escriben código exactamente para eso:
+`FAA-LADD-Archive` (archiva la lista de suprimidos) y
+[`alexwoolford/faa-registry-mirror`](https://github.com/alexwoolford/faa-registry-mirror) (MIT,
+*«rastrea históricamente la propiedad en SQLite»*). 🔧 **Cuarto modo de parcialidad, para la lista:
+el EJE TEMPORAL. Un registro publicado como FOTO genera ESPEJOS.**
+
+🔴 **Confound declarado y no resuelto:** 2025–2026 es el auge general de repositorios; **no puedo
+separar el efecto del §803 del efecto del auge.** Lo único que lo acota: el archivo de LADD **no
+tiene componente de IA** —son ficheros de texto— así que el auge de agentes no lo explica, aunque
+tampoco lo descarta.
+
+## 406. El nombre del instrumento es el PEOR token del plano: la nota estrella de la pasada 54 queda acotada, y por inversión exacta — 2026-12-14, pasada 55
+
+La pasada 54 cerró en mayúsculas: **«CENSAR POR EL NÚMERO DEL INSTRUMENTO, NO POR EL ASUNTO … el
+número no es *un* discriminador, es el único.»** Medido aquí, **se invierte término a término**:
+
+| Token | Qué es | GitHub | Veredicto |
+|---|---|---|---|
+| `"Releasable Aircraft Database"` | **El nombre oficial del fichero publicado** | **0** (3 modos de *fork*) | 🔴🔴 el nombre propio no encuentra nada |
+| `ACFTREF` | **El nombre real del fichero dentro del ZIP** | **0** | 🔴🔴 ídem |
+| `G-INFO` | **El nombre del servicio británico** | **37.528** | 🔴🔴 se parte en `G` + `INFO` |
+| `N-Number` | **El nombre de la matrícula estadounidense** | **440.821** | 🔴🔴 se parte en `N` + `Number` |
+| `faa aircraft registry` | **Una consulta TEMÁTICA** | **30** | 🥇 **aquí está el *tier* entero** |
+
+⇒ 🥇 **Regla corregida, y es más útil que cualquiera de las dos versiones anteriores: el NÚMERO del
+instrumento gana cuando el deber se cita por su número (una directiva, `2024/825`); el TEMA gana
+cuando el deber se cita por su objeto (un fichero, un padrón). Antes de censar, preguntar CÓMO NOMBRA
+LA GENTE ESTE DEBER.** 🔧 **Y una regla dura que no depende del plano: NUNCA consultar un nombre con
+guion sin comillas.** El buscador de GitHub **tokeniza por el guion** y convierte un servicio con
+cero repositorios en 37.528, y una matrícula en 440.821. `retail` ya había visto el guion hacer daño;
+aquí lo hace **dos veces en una pasada y sobre los dos nombres propios del plano**.
+
+## 407. Un `NOASSERTION` que esconde una licencia REDACTADA A MEDIDA, con empresas excluidas por su razón social — 2026-12-14, pasada 55
+
+[`Jxck-S/plane-notify`](https://github.com/Jxck-S/plane-notify), **2.556★**, el repositorio más
+estrellado del plano por un factor de 37, lleva badge **`NOASSERTION`**. Los bytes del `LICENSE`
+(**12.452 B / `38c8d02e1c47`**) dicen:
+
+> `# Plane Notify Source-Available License 1.0` — *«Portions of its text are adapted from the
+> PolyForm Shield License 1.0.0 … and the Elastic License 2.0 … but it is not either of those
+> licenses … **It is not an open-source license.**»*
+
+Contenido: **uso personal no comercial solamente**; **prohibición de uso competidor** (nombra
+*«aircraft tracking, monitoring, or notification services, including bots»*); **prohibición de todo
+uso comercial** sin permiso escrito de **GRNDCTRL LLC**; y 🥇🥇 **una lista de PARTES EXCLUIDAS por
+razón social — ADS-B Exchange y JETNET L.L.C., «*including any successor or owner*» — a las que no
+concede licencia de ningún tipo.**
+
+📌 **`retail` 54 estableció que `NOASSERTION` tiene dos causas con respuestas OPUESTAS: un cuerpo
+permisivo con una salvedad (usable) o un aviso propietario (inutilizable). Ésta es una TERCERA
+CLASE: una licencia *source-available* REDACTADA A MEDIDA, con nombre, número de versión y
+genealogía declarada.** No es descuido ni plantilla: **es un instrumento jurídico escrito a
+propósito**, y falla **restrictivamente**. ⇒ 🔧 **Leer los bytes, nunca el badge, en NINGUNA de las
+dos direcciones** — y, nuevo: **si el fichero se autodenomina «License 1.0» con nombre propio,
+asumir que es a medida y leerlo entero.**
+
+⚠️ **Y una regularidad del vertical que ya va por dos planos:** es la **segunda vez en `travel`** que
+el artefacto más activo de un plano **prohíbe por escrito el uso de consultoría** (la primera, el
+plano 50). 🥇 **Hipótesis barata para la 56: en datos de transporte las estrellas se acumulan sobre
+el artefacto que raspa una fuente DISPUTADA, y una fuente disputada atrae licencias defensivas a
+medida. Si es cierto, el repo más estrellado de un plano de datos de transporte es
+SISTEMÁTICAMENTE el menos usable.**
+
+## 408. El plano no tiene comunidad: tiene una persona, y una granja de 53.180 repos finge ser dos regiones — 2026-12-14, pasada 55
+
+**Concentración.** Un solo propietario, **`Jxck-S`**, tiene **los dos lados de la frontera de
+publicación** —el vigilante del padrón (`FAA-registry-checker`, 21★, **sin licencia**) y el archivo
+de lo suprimido (`FAA-LADD-Archive`, 1★, **sin licencia**)— **más** el repo de **2.556★** del plano y
+un raspador de avisos de la FAA (`TFR-Scraper`, GPL-3.0, 22★). ⇒ **Si `Jxck-S` archivara sus
+repositorios, el plano perdería más del 90% de sus estrellas.** La obligación heredada de `retail`
+—**comprobar el propietario de CADA fila en un token con pocos resultados**— pagó aquí de inmediato.
+
+**Relleno, dos clases.** 🔴 `api-evangelist` tiene **53.180 repositorios** —la mayor granja que esta
+flota ha medido— y sus `uk-caa` y `casa-aviation` son **las únicas filas** que devuelven
+`uk aircraft register` y `CASA aircraft register`. **Bórrese ese propietario y EMEA y APAC leen
+exactamente 0.** 🔴 Y `AbsoluteAnchor/faa-aircraft-registry-scraper` + `…-crawler`: **mismo
+propietario, mismo día (2026-06-17), 0★**, descripciones de plantilla literal *«Apify actor: …»*.
+🥇 **`retail` 54 también encontró un actor de Apify dentro de su *tier* de cumplimiento: SEGUNDA
+INDUSTRIA en que trozos generados por Apify inflan el censo de un plano de registro.** 🔧 **Regla
+transversal y barata: una descripción que empieza por `Apify actor:` es un esqueleto generado, no
+oferta.**
+
+## 409. La constante de concesión de licencia ≈30% sobrevive a un intento deliberado de romperla — 2026-12-14, pasada 55
+
+La pasada 54 concluyó que ≈30% era *«una constante de ENJAMBRE ESTUDIANTIL, no una propiedad del
+plano»*. **Sellé lo contrario y perdí:** predije **45–75%** sobre este plano por tratarse de
+aficionados a la radio con una década de historia, y el censo íntegro de 30 da **11/30 = 36,7%**.
+
+**La serie de la flota: 26,7% (`travel` 53) · 30,0% (`travel` 54) · 33,0% (`retail` 37) · 36,7%
+(aquí).** ⇒ 🥇 **El fallo vale más que el acierto: la banda aguanta cambiando el TIPO de población
+—de enjambre estudiantil a ecosistema de aficionados de una década—, así que ≈30 ± 5% deja de ser
+una propiedad del enjambre y pasa a ser una regularidad de GitHub.** ✅ **Y la mitad estructural sí
+acertó: 9 de los 11 otorgamientos (82%) son MIT**, muy por encima de GPL, como predije para la capa
+de lectura de padrón.
+
+## 410. Mi propio contador de ruido informó un falso 97×, y la causa fue `grep -i` — 2026-12-14, pasada 55
+
+Sellé que **`RAB` sería el peor token del plano**, con ratio subcadena/palabra **≥ 97×**, apoyándome
+en una medición propia de **489** apariciones en la KB. **Falso.** La medición de 489 se hizo con
+**`grep -ric`**, es decir **insensible a mayúsculas**, y contaba `rab` dentro de `t**rab**ajo`,
+`pala**br**a` y `a**ráb**iga`. La medición **sensible a mayúsculas**, que es la que corresponde a un
+acrónimo, da **10 subcadena / 2 palabra = 5×**. **El acrónimo está limpio en esta KB.**
+
+⇒ 🔴 **Quinta vez que esta flota publica un fallo de instrumento como si fuera un dato**, y la clase
+es exactamente la de la pasada 54 (*«la ventana localiza; la lectura decide»*): **una herramienta
+contestó una pregunta distinta de la que sellé.** 🔧 **Regla: `grep -i` y `grep` miden POBLACIONES
+DISTINTAS. Un ratio de ruido para un acrónimo debe calcularse sensible a mayúsculas, y la bandera
+usada debe escribirse junto al número.** ✅ Lo cacé **re-midiendo antes de publicar**, que es lo
+único que ha funcionado las cinco veces.
+
+## 411. Decimosexta pasada consecutiva sin fuente primaria — 2026-12-14, pasada 55
+
+`www.govinfo.gov` **no resuelve** (`ENOTFOUND`), y el propio entorno advierte de no seguir probando
+hosts tras un fallo de ese tipo, así que **no gasté más intentos**. ⇒ **Todo el aparato normativo de
+esta pasada —§803, 49 U.S.C. §44114, 90 FR 14590, 14 CFR 47, la licencia «un solo PC» del G-INFO y la
+licencia CC-BY del RAB— es FUENTE SECUNDARIA**, y así va marcado en las cuatro regiones. ⚠️ **Y esta
+vez duele más que nunca: el hallazgo central de la pasada ES UNA LICENCIA DE DATO Y UNA FECHA DE
+PUBLICACIÓN.** Un solo host permitido (`www.govinfo.gov`, `www.caa.co.uk`, `www.anac.gov.br`)
+convertiría el núcleo entero de secundario a primario.
+
+🔴 **Novedad de entorno, operativa:** `repos/{owner}/{repo}` devuelve **HTTP 403** para todo
+repositorio fuera del alcance de la sesión, así que **`created_at` sólo se obtiene de los `items` de
+`search/repositories`**. Es el **segundo** *endpoint* por repo caído tras `git/trees` (`G54-10`).
+Quedan **dos canales**: el **buscador** para metadatos y
+**`git clone --filter=blob:none --no-checkout` + `ls-tree` + `cat-file`** para bytes de licencia.
+**Ninguno ejecuta código de terceros.**
+
+## 412. Resultado del sobre sellado de la pasada 55: 4 aciertos · 5 fallos — y la KB se prohíbe a sí misma seguir sellando magnitudes — 2026-12-14, pasada 55
+
+Sobre: `compose/predictions_pasada55.md`, **16.188 B / `sha256₁₂ be3af36f55bf`**, sellado
+**2026-12-14T03:38:01Z antes de la primera `WebSearch` y antes de la primera llamada a
+`search/repositories`**, copia fuera del repo **re-verificada byte-idéntica con `cmp`**.
+
+🔴 **`55-P1` FALLO, y es el fallo más valioso de la pasada.** Sellé **(a) ≫ (b) > (c) ≫ (d) ≈ 0** y
+escribí la condición de fallo: *«falla si (d) > 0 con un repo genuino, vivo y *on-plane* — y si eso
+pasa, `R54-1` recibe su golpe más duro»*. **(d) = 3 repos** (`FAA-LADD-Archive`,
+`aircraft-privacy-simulator` GPL-3.0, `military-flight-tracker`). **Hay código sobre la parte NO
+publicada, y por eso `R54-1` cae.** El orden (a) ≫ (b) > (c) sí se sostuvo.
+
+🔴 **`55-P2` FALLO en 4 de 8 bandas, y las CUATRO fallan ALTAS.** `dump1090` **733** (banda 150–400),
+`FAA registry` **57** (10–40), `tail number` **249** (30–120), `G-INFO` **37.528** (0–4, fallo de
+**9.382×**). Aciertos: `adsb` **3.378**, `aircraft registration` **105**, `"Releasable Aircraft
+Database"` **0**, `Privacy ICAO Address` **1**. ⚠️ **Y mi cláusula meta falló también** —sellé
+«fallaré en ≤ 3 de las 8»—, **así que cumplo lo que el propio sobre me obligó a declarar:
+🔧🔧🔧 esta KB DEBE DEJAR DE SELLAR MAGNITUDES y sellar sólo ÓRDENES y ESTRUCTURAS.** La pasada 53 ya
+probó bajar las cifras y falló; la 54 falló en las dos direcciones; ésta vuelve al sesgo alto de
+cuatro pasadas. **Tres intentos, tres fracasos: el problema no es la calibración, es que el
+`total_count` de GitHub no es predecible desde dentro de esta KB.** La 56 no debería gastar ni una
+predicción en un número de resultados.
+
+🔴 **`55-P3` FALLO, y era el objeto de la nominación.** Predije que el *tier* se concentraría donde
+la publicación es más ancha. **Es al revés** (tendencia 403).
+
+🟢 **`55-P4` ACIERTO en las dos mitades, y el mecanismo real es MEJOR que el sellado.** `55-Pa`
+(parsers del volcado estadounidense) **acierta**: `hangarbay`, `ClearAerospace`, `faa-registry-mirror`,
+`faadb-sql`. `55-Pb` (raspado del formulario británico) **falla**, como sellé. ⚠️ **Pero mi razón
+—«publicar un raspador expone a su autor a las condiciones del sitio»— era floja; la razón medida es
+más dura: el volcado es DE PAGO y su licencia autoriza «*a single PC only*», y la búsqueda libre es
+explícitamente no exportable.** 📌 **Acertar la dirección con el mecanismo equivocado cuenta como
+acierto parcial de método: anoto que el sobre debería exigir también el MECANISMO, no sólo el signo.**
+
+🟢 **`55-P5` ACIERTO 5/5, y la corrección de la 54 funcionó a la primera.** Los cinco términos
+deliberadamente antinaturales (`basalt tailplate ledger`, `quixote airframe census cuantico`,
+`narwhal matricula obsidian`, `registro basaltico de pangolines`, `zebra airframe custodian levy`)
+dan **0**. 🥇 **`travel` rompía esta cláusula 3 veces seguidas porque sus términos inventados eran
+frases naturales en inglés; hacerlos antinaturales la arregló de una vez.** Controles positivos
+`hotel` **404.407** y `travel` **633.978**, ambos por encima de 300.000 como sellé.
+
+🔴 **`55-P6` FALLO 2 de 3** (tendencia 410): `RAB` real **5×**, no ≥97×; `registry` **94.234**, no
+>100.000. ✅ Acerté que **`ANAC` sí es mayoritariamente real** en esta KB (**75 subcadena / 75
+palabra = 100%**).
+
+🟢 **`55-P7` ACIERTO 4/4, con la inversión confirmada.** Las cuatro regiones colocadas y **LATAM
+resulta la publicación MÁS ANCHA de las cuatro** — segunda vez consecutiva que LATAM no es la
+ausencia en un eje, y la primera vez que **lidera**.
+
+🟢 **`55-P8` ACIERTO** (tendencia 411).
+
+🔴 **`55-P9` FALLO instructivo** (tendencia 409): **36,7%** frente a la banda 45–75%, lo que
+**sostiene** la constante ≈30% en vez de romperla. ✅ Su mitad estructural (MIT > GPL en la capa de
+padrón) **acierta, 9 contra 1**.
+
+**4 ACIERTOS · 5 FALLOS.** 📌 **Tercera pasada consecutiva con el mismo reparto: los fallos son de
+TAMAÑO y los aciertos de ESTRUCTURA.** Tres pasadas diciendo lo mismo es una conclusión, no una
+coincidencia.
+
+### 13. Obligaciones de método que hereda la pasada 56
+
+1. 🔧🔧🔧 **NO SELLAR MAGNITUDES.** Tres pasadas, tres fracasos. Sellar **órdenes, estructuras,
+   direcciones y mecanismos**. Si hay que sellar un número, que sea un **cociente** o un **orden**.
+2. 🔧🔧🔧 **EL SOBRE DEBE EXIGIR EL MECANISMO, NO SÓLO EL SIGNO.** `55-P4` acertó la dirección con
+   la razón equivocada y eso casi pasa por acierto limpio.
+3. 🔧🔧🔧 **LEER EL SOBRE Y LA NOTA DE MÉTODO MÁS NUEVA EL UNO CONTRA EL OTRO, EN AMBAS
+   DIRECCIONES, ANTES DE SELLAR.** Funcionó: produjo tres correcciones (partir orden/tamaño, añadir
+   nombres propios al censo, y reescribir los cinco términos inventados — este último **convirtió un
+   fallo de tres pasadas en un acierto 5/5**).
+4. 🔧🔧🔧 **NUNCA UN NOMBRE CON GUION SIN COMILLAS.** `G-INFO` 37.528 y `N-Number` 440.821.
+5. 🔧🔧🔧 **ESCRIBIR LA BANDERA DE `grep` JUNTO AL NÚMERO.** `-i` y sin `-i` miden poblaciones
+   distintas (tendencia 410).
+6. 🔧🔧 **PREGUNTAR CÓMO NOMBRA LA GENTE EL DEBER antes de censar:** por número (directiva) ⇒ el
+   número; por objeto (un fichero, un padrón) ⇒ el tema (tendencia 406).
+7. 🔧🔧 **LEER DOS LICENCIAS: la del CÓDIGO y la del DATO.** Es el término (ii) de `R55-1` y es lo
+   que explica el cero de EMEA.
+8. 🔧🔧 **COMPROBAR EL PROPIETARIO DE CADA FILA** en un token con pocos resultados: aquí descubrió
+   una granja de 53.180 repos sosteniendo dos regiones enteras y una persona sosteniendo la tercera.
+9. 🔧🔧 **TODO CERO REGIONAL CON SU CONTROL DENTRO DEL REGULADOR.** Cumplido 4/4: el CAA publicando
+   gratis sus agregados, CASA siendo leída por `egite`, ANAC publicando CC-BY.
+10. 🔧 **DEDUPLICAR POR DESCRIPCIÓN y marcar los `Apify actor:`** antes de contar.
+11. 🔧 **VERIFICAR TODO CERO EN TRES MODOS DE *FORK* con control positivo.** Cumplido en
+    `"Releasable Aircraft Database"`.
+12. 🔧 **RE-DERIVAR EL PUNTERO REGIONAL** aunque la pasada anterior lo deje medido (5/5 aciertos,
+    y aun así re-derivado).
+
+🎯 **NOMINACIÓN PARA LA PASADA 56 — AISLAR EL TÉRMINO (ii) DE `R55-1`, LA LICENCIA DEL DATO.**
+De los tres términos, **(ii) se midió con UN SOLO CASO** (el «un solo PC» del CAA) y es **el más
+accionable para un cliente**. 🥇 **Nombro la LEY, no el ejemplo:** *dos registros del mismo sector y
+la misma región, ambos públicos, gratuitos y descargables en masa, que difieran SÓLO en si su
+licencia de dato permite la redistribución.* Mantener constantes demanda, coste de lectura e
+historia. **`R55-1` predice cero repos sobre el no redistribuible y *tier* sobre el abierto.**
+🔴 **Si aparece *tier* sobre el dato no redistribuible, (ii) cae y `R55-1` se queda en dos
+términos.** ⚠️ **Rama indecidible pre-declarada: si ninguno de los dos registros alcanza 3
+repositorios, la comparación es INDECIDIBLE y debe publicarse como tal** — esta pasada estuvo a un
+repositorio de necesitar esa cláusula y `retail` 54 falló exactamente ahí.
+⚠️⚠️ **Y la meta-lección, honrada por decimoquinta pasada consecutiva: NOMINAR LA LEY, NO EL
+EJEMPLO.** Esta pasada descartó su primer ejemplo —el alquiler de corta duración— **POR MEDICIÓN**
+(`2024/1028` = 19 apariciones, `Airbnb` 22, **plano 13 ya tomado**) y conservó la ley cambiando de
+ejemplo. **Eso, y sólo eso, es lo que permitió medir un plano virgen** (`aircraft registry`,
+`registro de aeronaves`, `Releasable`, `airmen`, `Part 47`, `G-INFO`, `tail number`, `dump1090`:
+**0 apariciones en 54 pasadas**).
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** el **padrón de aeronaves civiles (esta pasada, 55)**, la
+  alegación ambiental (54), los derechos del pasajero ferroviario (53), la franja aeroportuaria (52),
+  el intervalo de superficie antes de volar (51), el intercambio de distribución (50), la
+  habilitación para conducir del visitante (49), la clasificación hotelera oficial (48), los derechos
+  del pasajero aéreo como código (47), el certificado internacional de vacunación (46), el tiempo de
+  conducción (45), la garantía de pago (44), la piscina (43), el objeto perdido (42), el cupo de
+  visitante (41), turismo médico (40), traslado del paciente vivo (39), cupo de peregrinación (38),
+  teleférico (37), sustracción de menores (36), traslado de restos (35), propina (34), seguridad
+  edilicia (33), menor no acompañado (32), devolución de impuesto (31), precio total (30), especie
+  protegida (29), animal vivo (28), pasivo de fidelización (27), ruido aeroportuario (26),
+  compensación por disrupción (25), tiempo compartido (24), dato anticipado de carga (23), franja
+  (22), tributo de pernoctación (21), ancla de confianza (20), crucero (18), custodia de fondos (15),
+  **y la UNIDAD REGULADA / número de registro STR (13 — reverificado POR CENSO esta pasada)**.
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `G-INFO` y `N-Number`
+  (catástrofes de guion), `registry` (94.234, homónimo puro de informática), `ACFTREF` y
+  `"Releasable Aircraft Database"` (ceros absolutos), `adsb` y `dump1090` (son la capa de SEÑAL, ya
+  censada, NO el padrón).**
+
+## Citability & gaps — addendum de la pasada 55
+
+Recogido en `intel/market.md` bajo el mismo título para no duplicar el inventario. **Resumen:
+citable sin reserva el censo entero de 30 con su reparto 19/9/1/1, los ceros verificados en tres
+modos de *fork*, las dos catástrofes de guion, los 53.180 repos de la granja, la convergencia MIT
+5/5 a `fe2a9817987f`, la identidad byte a byte de dos CC0 sin relación, el texto del `LICENSE` de
+`plane-notify` y la fecha 2025-04-24.** 🔴 **No citable `G55-1`..`G55-9`**, encabezados por que
+**todo instrumento normativo de esta pasada es SECUNDARIO** (16.ª consecutiva) y por que **no se
+pudo confirmar si el CSV brasileño trae el NOMBRE del propietario o sólo su categoría** (`G55-2`) —
+hueco que importa porque es el que sostendría el titular de LATAM en su versión fuerte.
+
+### 🔎 Censo de ruido #125–#132 — dos catástrofes de guion y un instrumento propio que mintió
+
+**La serie de ruido de `travel` es LOCAL.** `noise_series_by_industry.travel` decía **124** y el
+máximo real medido en `HEAD~1` es **exactamente 124** ⇒ **campo FIABLE para `travel`, tercera vez
+consecutiva** (`media` ✅, `retail` ✅, `travel` ✅✅✅, `healthcare` ❌, `financial` ❌). Usados
+**#125–#132**. El contador de flota `noise_series_next` **no se toca**.
+
+| # | Término | Medición | Veredicto |
+|---|---|---|---|
+| **#125** | `G-INFO` | GitHub **37.528**; el servicio tiene **0** repos | 🔴🔴 **CATÁSTROFE DE GUION.** Se parte en `G` + `INFO`. Predije 0–4: fallo de **9.382×**. **El nombre propio del registro británico es inconsultable** |
+| **#126** | `N-Number` | GitHub **440.821** | 🔴🔴 **La peor del plano.** Se parte en `N` + `Number`. **El nombre de la matrícula estadounidense devuelve casi medio millón de repos ajenos** |
+| **#127** | `registry` | GitHub **94.234** | 🔴 **Homónimo puro de informática** (registro de contenedores, registro de Windows). Sellé >100.000 y fallé |
+| **#128** | `RAB` | KB: subcadena **10** vs `\bRAB\b` **2** = **5×** | 🟡 **Sellé ≥ 97× y FALLÉ: mi propio 489 venía de `grep -ric`**, que contaba `rab` en `t**rab**ajo` y `pala**br**a`. **El acrónimo está limpio** (tendencia 410) |
+| **#129** | `ANAC` | KB: subcadena **75** vs `\bANAC\b` **75** = **1,0×** | 🟢 **Limpio al 100%** — acierto sellado. Un acrónimo de 4 letras que no es sílaba común no colisiona |
+| **#130** | `ACFTREF` | GitHub **0** | 🟢 **Limpísimo y vacío**: el nombre real del fichero del padrón **no existe en GitHub** |
+| **#131** | `"Releasable Aircraft Database"` | GitHub **0** en **3 modos de *fork*** | 🟢 **Cero verificado.** El nombre oficial del fichero publicado **no aparece en ningún repositorio de la Tierra** |
+| **#132** | `adsb` / `dump1090` | **3.378** / **733** | ⚠️ **Limpios pero FUERA DE PLANO:** son la capa de SEÑAL, ya censada en esta KB. **Un token limpio puede seguir siendo la pregunta equivocada** |
+
+**Controles inventados a 0:** en GitHub `basalt tailplate ledger`, `quixote airframe census cuantico`,
+`narwhal matricula obsidian`, `registro basaltico de pangolines`, `zebra airframe custodian levy` →
+**0/0/0/0/0**. Controles positivos `hotel` **404.407**, `travel` **633.978**.
+
+⇒ 📌 **Las clases de mina acumuladas por esta flota: un ACENTO separa 0 de 80.866 (`media`); un
+GUION hace lo mismo (`retail`); un acrónimo que es palabra española da 191 → 12 → 0 (pasada 53); un
+PREFIJO de tres letras que es sílaba común (`eco`, 268,8×) y una DESCRIPCIÓN QUE CONTIENE UNA
+LICENCIA (pasada 54). Esta pasada añade dos: (1) un NOMBRE PROPIO CON GUION, que el buscador parte y
+convierte en homónimo de masa (`G-INFO`, `N-Number`), y (2) 🥇 EL CASO MÁS INCÓMODO — UN CONTADOR
+PROPIO MAL INVOCADO (`grep -i` por `grep`), que fabricó un ratio de 97× que no existía.**
+⚠️ **Armado para la pasada 56 de `travel`:** a la lista heredada (`OTA`, `NDC`, `pass`, `book`,
+`gate`, `air`, `ERA`, `NS`, `TAP`, `DB`, `UIC`, `train`, `rail`, `eco`, `SAF`, `verde`, `claim`,
+`offset`) añádanse **`G-INFO`, `N-Number`, `registry`, `adsb`, `dump1090`** — y recuérdese que **en
+GitHub ni el caso ni el guion discriminan**: allí sólo sirven **la frase entre comillas** y, cuando el
+deber se cita por su número, **el número del instrumento**.

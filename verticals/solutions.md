@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -2736,3 +2736,37 @@ repo entre las primeras. ⇒ 📌 **LA RECUPERACIÓN POR TEXTO LIBRE SÓLO FUNCI
 TOKEN DISTINTIVO** (`OpenEPaperLink` lo era). **Para un nombre compuesto de subtokens comunes no hay
 recuperación, y entonces lo honesto es NO PUBLICAR LA FILA con enlace** — que es lo que hice:
 13 identificadores extraídos del diff, **12 vivos, 1 muerto, y el muerto va sin enlace y declarado.**
+
+## §55 — Plataformas reales del padrón y del alojamiento (pasada 55, 2026-12-14): el dato abierto no basta si su LICENCIA prohíbe redistribuirlo
+
+**La lección del plano del padrón, dicha en términos de plataforma.** Un sistema vertical se
+personaliza con IA encima **sólo si el dato que lo alimenta se puede redistribuir**. Esta pasada
+midió el caso límite: **el padrón de aeronaves del Reino Unido está publicado ÍNTEGRO —con nombre y
+dirección del propietario— y aun así no existe ni un repositorio que lo lea**, porque el volcado
+es **de pago y su licencia autoriza el uso «*on a single PC only*»**. ⇒ 📌 **Al evaluar una
+plataforma vertical hay que leer DOS licencias: la del código y la del dato. Esta KB llevaba 54
+pasadas leyendo sólo la primera.**
+
+| Plataforma | Repo | Licencia (por bytes) | ★ | Push | Qué cubre y qué NO |
+|---|---|---|---|---|---|
+| **QloApps** | [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | 🔴 **OSL-3.0** (`LICENSE.md` 10.364 B `4c8537fd5431`, leída) | **14.628** | 2026-12-10 | El PMS/reservas abierto más grande que existe. ⚠️ **OSL-3.0 NO es permisiva y trae cláusula de *External Deployment*: ofrecerlo como servicio alojado dispara la reciprocidad.** Decidir esto ANTES de proponerlo |
+| **HAIP (Hotel AI Platform)** | [`TelivityAI/haip`](https://github.com/TelivityAI/haip) | ✅ **Apache-2.0** (10.759 B `76f25e80eb6f`, leída) | 66 | 2026-11-30 | PMS hotelero *API-first* en TypeScript: reservas, folio y facturación, cierre de noche. 🥇 **Es el PMS PERMISIVO que la pasada 54 buscó y no localizó** (`miniCal` quedó como `G54-12`). **Sin CRM ni ERP** |
+| **standing-data (VRS)** | [`vradarserver/standing-data`](https://github.com/vradarserver/standing-data) | ✅ **CC0-1.0** (7.047 B `6d489af62926`) | 91 | **2026-12-13** | 🥇 **La capa de datos del padrón, sin ninguna restricción.** Aeronaves, aerolíneas, aeropuertos, rutas, prefijos de matrícula. **No es un sistema: es el padrón ya fragmentado y versionado** |
+| **Virtual Radar Server (ecosistema)** | [`egite/E-s-VRS-Database-Updater`](https://github.com/egite/E-s-VRS-Database-Updater) | ✅ **CC0-1.0** (7.047 B) | 7 | 2026-12-02 | El actualizador multirregulador (FAA + CCAR + NZ CAA + CASA). **Es el único artefacto del plano que toca APAC** |
+| **MCP del padrón** | [`cyanheads/faa-aircraft-registry-mcp-server`](https://github.com/cyanheads/faa-aircraft-registry-mcp-server) | ✅ **Apache-2.0** (11.317 B `7915fc5b0477`) | 5 | **2026-12-10** | Expone el padrón estadounidense como herramientas MCP. **La pieza que convierte el padrón en algo que un agente consulta** |
+
+**Cinco plataformas reales, cinco licencias leídas de los bytes del fichero, cinco URLs verificadas
+vivas.** Ninguna fila es cabecera ni ejemplo.
+
+### 🔴 La tabla de dos licencias, que es lo que hay que rellenar en cada encargo
+
+| Fuente del padrón | Licencia del DATO | ¿Se puede redistribuir en un producto? |
+|---|---|---|
+| **FAA (EE. UU.)** — volcado libre | Dominio público federal, **pero el propietario privado puede pedir que se retire su PII desde el 2025-03-28** | ✅ Sí — **con la advertencia de que la cobertura de propietario DECRECE con el tiempo** |
+| **ANAC (Brasil)** — RAB en datos abiertos | **CC-BY** | ✅ Sí, citando la fuente. **La más limpia de las cuatro** |
+| **CASA (Australia)** — padrón público | No determinada en esta sesión | ⚠️ **Verificar antes de usar**; sólo se alcanzó por fuente secundaria |
+| **CAA (Reino Unido)** — G-INFO | 🔴 **Producto DE PAGO, Excel mensual, «*authorised for use on a single PC only*»**; la búsqueda web es *read only* y **no exporta** | 🔴 **NO.** Un repositorio o un producto que sirva estos datos infringe la licencia del dato |
+
+⚠️ **Todas las filas de esta tabla provienen de FUENTE SECUNDARIA**: ningún host de regulador
+resolvió en esta sesión (ver `G55-1`). **Antes de comprometerlas en una propuesta, confirmar la
+licencia del dato en la página del propio regulador.**
