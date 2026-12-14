@@ -5261,3 +5261,41 @@ repositorios y `trip planner ai` **7.742**, pero la cabeza de ambos está llena 
 `Continuum-AI-Corp/OrcaReplay` (1.311★, Apache-2.0), que es **«time travel for AI agents»: grabación y
 reproducción de agentes, NO viajes.** El token `travel` casa con el viaje en el tiempo. **Se adjudicó fila
 por fila leyendo descripción y árbol; 0 filas adjudicadas por la cifra de estrellas.**
+
+## Pasada 65 — agentes de viaje medidos por bytes, y el plano de la ESPECIFICACIÓN no tiene agente (2026-12-14)
+
+**Plano de esta pasada: el CONTENEDOR DE ESPECIFICACIÓN de la API de distribución de viaje** — el fichero
+que un GDS o un agregador publica para que te integres, y cuya **marca de contenedor** (`swagger: "2.0"`
+frente a `openapi: 3.x`) dice en qué peldaño está. Virginidad comprobada con grep desnudo sobre las 64
+pasadas **antes de sellar el sobre**: `oas 3` = **0** apariciones, `feedheader` = **0**, `swagger` = **1**
+(una URL suelta), `openapi` = **13** (todas incidentales, jamás como plano medido).
+
+### Agentes y skills de viaje adoptables — licencia LEÍDA POR BYTES, no por insignia
+
+Toda fila: clon `--filter=blob:none --no-checkout` + `ls-tree` + `cat-file`, que es el único canal que lee
+una licencia por bytes sin ejecutar nada. **Cero código de terceros EJECUTADO: 26.ª pasada, es política.**
+
+| Agente / skill | Repo | Licencia leída (bytes · `sha256₁₂`) | ★ | Región | Qué hace, y el reparo |
+| --- | --- | --- | --- | --- | --- |
+| **Tourmind Booking Skills** | [`tourmind-com/Tourmind-Booking-Skills`](https://github.com/tourmind-com/Tourmind-Booking-Skills) | ✅ **MIT** · 1.065 B · `f7b70afaf3b7` | 2.447 | Global | Skills de agente para reserva de hotel y vuelo de punta a punta. **Titular 2026** — repositorio del año en curso. |
+| **TREK** | [`liketrek/TREK`](https://github.com/liketrek/TREK) | 🔴 **AGPL-3.0** · 34.523 B · `0d96a4ff68ad` | 16.324 | Global | El planificador de viaje abierto más completo del token (colaboración en tiempo real). 🔴 **AGPL: contagia por red. NO componer dentro de entregable propietario.** |
+| **travel-hacking-toolkit** | [`borski/travel-hacking-toolkit`](https://github.com/borski/travel-hacking-toolkit) | ✅ **MIT** · 1.075 B · `155914d15e16` | 1.113 | North America | Búsqueda con efectivo, puntos, millas y premios. La pieza de *loyalty* del plano. |
+| **mcp-server-airbnb** | [`openbnb-org/mcp-server-airbnb`](https://github.com/openbnb-org/mcp-server-airbnb) | ✅ **MIT** · 1.065 B · `52c0f5b1820f` | 576 | North America | Servidor MCP de búsqueda de alojamiento. Corre local. |
+| **wanderlog-mcp** | [`shaikhspeare/wanderlog-mcp`](https://github.com/shaikhspeare/wanderlog-mcp) | ✅ **MIT** · 1.069 B · `3aa8cbd5d3eb` | 202 | North America | MCP sobre Wanderlog: construye y edita itinerarios por conversación. |
+| **china-travel-kit** | [`tczyliu/china-travel-kit`](https://github.com/tczyliu/china-travel-kit) | ✅ **MIT** · 1.080 B · `804b634fba69` | 180 | APAC | Dato de viaje receptivo a China *con la fuente marcada*, CLI + API HTTP + MCP. **El único artefacto APAC de este plano con emisor identificable.** |
+| **TRAVEL-PLANNER-MCP-Server** | [`GongRzhe/TRAVEL-PLANNER-MCP-Server`](https://github.com/GongRzhe/TRAVEL-PLANNER-MCP-Server) | ✅ **MIT** · 1.065 B · `971c514b8546` | 97 | APAC | Planificador de viaje como servidor MCP. Sin descripción en el repo. |
+| **swoop** | [`saraswatayu/swoop`](https://github.com/saraswatayu/swoop) | ✅ **MIT** · 1.071 B · `92d1a293a5d7` | 101 | North America | Consulta Google Flights por programa, precios reales y resultados tipados. |
+| **ns-mcp-server** | [`r-huijts/ns-mcp-server`](https://github.com/r-huijts/ns-mcp-server) | ✅ **MIT** · 1.065 B · `ab5109aafdb8` | 66 | EMEA | MCP sobre la API de **NS** (ferrocarril neerlandés). Cubre **los Países Bajos y nada más.** |
+| **cadastur-to-csv** | [`rsornellas/cadastur-to-csv`](https://github.com/rsornellas/cadastur-to-csv) | ✅ **MIT** · 1.074 B · `da97d36b23a7` | 9 | LATAM | Go: extrae el **Cadastur** (padrón oficial de prestadores de turismo de MTur, Brasil) de su API pública, con paginación. **Es un LECTOR, no un emisor — y es el control intra-región de LATAM de esta pasada.** |
+
+**Diez filas, diez repositorios reales, diez licencias leídas por bytes. 10/10 verificadas VIVAS con
+`git ls-remote` DESPUÉS de escribirlas.** Nueve son MIT y una es AGPL-3.0, marcada como no componible.
+
+### 🔴 El plano medido NO tiene agente, y eso es un hallazgo, no un hueco de redacción
+
+**No existe ningún agente de IA sobre el contenedor de especificación de viaje.** Lo buscado, con el token
+desnudo y la cabeza leída: `openapi` (**59.203**, cero filas de viaje en la cabeza de diez), `openapi travel`
+(**88**), `travel api specification` (**15**), `swagger to openapi 3 converter`, `amadeus` (**3.623**),
+`duffel` (**271**), `travelport`, `sabre`. **Lo que hay es *tooling* genérico de API y clientes de GDS; lo
+que no hay es un agente que lea una especificación de viaje y decida algo con ella.** Quien quiera uno lo
+construye: el `Patrón 74` de `compose/patterns.md` dice con qué piezas.

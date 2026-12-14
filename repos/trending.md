@@ -12,6 +12,53 @@ updated: 2026-12-14
 > ciclo tienen contenido distinto.
 
 
+## 2026-12-14 — pasada 65: MIT se parte DENTRO de un mismo dueño por ESPACIOS EN FINAL DE LÍNEA, y `NOASSERTION` esconde LGPL dos veces
+
+**Lo que se movió en la infraestructura de especificación de viaje.** Todas las filas **leídas por bytes**
+(clon `--filter=blob:none --no-checkout` + `ls-tree` + `cat-file`): **20 árboles medidos, cero código de
+terceros ejecutado — 26.ª pasada consecutiva, es política.**
+
+🥇 **El hallazgo de licencia de la semana es el primero que esta flota mide DENTRO de un mismo dueño.**
+`amadeus4dev` publica MIT en **dos cuerpos distintos**: **1.092 B / `ffbb9a8778bf`** (titular *Amadeus IT
+Group SA*, año **2017**) en `amadeus-java` **y** en `amadeus-open-api-specification`; **1.085 B /
+`2a000f317ab8`** (año **2018**) en `amadeus-python` **y** en `amadeus-node`. 🔴 **Los 7 bytes de diferencia NO
+son el año** —«2017» y «2018» miden igual—: **son SIETE ESPACIOS EN FINAL DE LÍNEA**, verificados con `diff`
+sobre los bytes (`…sociated ` vs `…sociated`). ⇒ **Entre dueños, MIT se parte por el titular; dentro de un
+dueño, se parte por espacio en blanco invisible — y la normalización CRLF→LF que esta flota arrastra desde la
+pasada 59 no toca ese eje.** Crudo y LF coinciden **20/20**: no hay un solo CRLF en el corpus.
+
+🥇 **Cúmulo de longitud-igual/hash-distinto más grande publicado por esta KB: CINCO ficheros MIT en
+exactamente 1.065 B, cinco hashes** — `52c0f5b1820f` · `971c514b8546` · `ab5109aafdb8` · `83373688918f` ·
+`f7b70afaf3b7`. **Quinta vez que la flota se recuerda que una longitud es una INSTANCIA, no una constante.**
+
+🔴 **Y `NOASSERTION` vuelve a mentir, ahora en la dirección PERMISIVA y por una causa nueva (la sexta).**
+Las dos plataformas más grandes del plano la llevan y **las dos son LGPL-3.0 de verdad**:
+
+| Repo | Insignia | Bytes · `sha256₁₂` | Lo que dicen los bytes | Rama |
+| --- | --- | --- | --- | --- |
+| [`odoo/odoo`](https://github.com/odoo/odoo) | `NOASSERTION` | 43.529 · `abc09dad5f84` | *«published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3»* + puntero a `COPYRIGHT` | **`20.0`** |
+| [`opentripplanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) | `NOASSERTION` | 2.195 · `c06d1c949652` | el **AVISO** LGPL, no el texto canónico | **`dev-2.x`** |
+
+**Causa: un escáner casa PLANTILLAS.** Un aviso, una frase en prosa o un puntero a otro fichero son
+declaraciones perfectamente válidas y **no casan ninguna plantilla** ⇒ salen `NOASSERTION`. Quien lea eso
+como *«desconocida, probablemente inocua»* se mete copyleft en el entregable.
+
+**Repos de infraestructura que sostienen el plano, verificados vivos esta semana:**
+
+| Repo | Licencia | ★ | Rama | Papel |
+| --- | --- | --- | --- | --- |
+| [`OAI/OpenAPI-Specification`](https://github.com/OAI/OpenAPI-Specification) | Apache-2.0 | 31.358 | `main` | La norma del peldaño. |
+| [`swagger-api/swagger-ui`](https://github.com/swagger-api/swagger-ui) | Apache-2.0 | 29.115 | `main` | Render, acepta los dos peldaños. |
+| [`OpenAPITools/openapi-generator`](https://github.com/OpenAPITools/openapi-generator) | Apache-2.0 | 26.903 | `master` | **La pieza que paga el catálogo en dos peldaños.** |
+| [`Redocly/redoc`](https://github.com/Redocly/redoc) | MIT | 26.062 | `main` | Documentación de referencia. |
+| [`OAI/sig-travel`](https://github.com/OAI/sig-travel) | 🔴 **SIN LICENCIA** | 10 | `main` | El grupo de viaje de la propia OAI. Se lee, no se importa. |
+| [`traveltime-dev/traveltime-openapi-specification`](https://github.com/traveltime-dev/traveltime-openapi-specification) | 🔴 **SIN LICENCIA** | 0 | `master` | Un emisor publicando su spec **sin licencia**. |
+
+🔴 **Dato de salud del plano, y es incómodo:** `amadeus4dev/amadeus-open-api-specification` está
+**ARCHIVADO desde el 2024-09-30** con **43 estrellas**. La especificación canónica del mayor GDS del mundo
+está congelada y casi nadie la mira. **Entorno (`G65-1`): ningún host de proveedor resuelve desde aquí**
+—décima pasada consecutiva sin fuente primaria—, así que todo portal de desarrollador queda sin leer y
+marcado como hueco.
 ## 2026-12-14 — pasada 64: Apache-2.0 es HASHEABLE A MEDIAS, y el campo por proyecto explica quién NO puede casar, nunca quién casa
 
 **Lo que se movió en la infraestructura de micromovilidad.** Todas las filas **leídas por bytes**: 17 árboles

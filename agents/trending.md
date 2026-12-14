@@ -13,6 +13,47 @@ updated: 2026-12-14
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
 
+## 2026-12-14 — pasada 65 (plano del CONTENEDOR DE ESPECIFICACIÓN, `swagger 2.0` → `openapi 3.x`): un emisor ocupa DOS peldaños a la vez, y la escalera no se sube, se amplía
+
+**Lo nuevo de la semana.** La nominación de la 64 pedía *el mismo emisor en dos momentos a distinto peldaño
+de versión*, y nombraba un corpus GBFS que su propia lista marca como ya medido. **Honré la ley y cambié el
+ejemplo:** el corpus de esta pasada es el histórico `git` de
+[`amadeus4dev/amadeus-open-api-specification`](https://github.com/amadeus4dev/amadeus-open-api-specification)
+— **184 commits, 2021-05-04 → 2024-09-30, 40 especificaciones JSON + 40 YAML, un solo emisor**.
+
+🥇 **El resultado invierte la premisa de la pasada 64.** Aquella concluyó que *ningún emisor está en dos
+versiones a la vez*. Este emisor lo está, y lleva tres años y medio así: **31 artefactos en `swagger: "2.0"`
+y 9 en `openapi: 3.x`, simultáneos y estables** (8× `3.0.0`, 1× `3.0.1`, **`3.1.x` = CERO**). La causa es que
+**el peldaño lo lleva el ARTEFACTO, no el emisor**: un emisor con 40 artefactos puede ocupar hasta 40
+peldaños. ⇒ **`R65-1`: la escalera de versiones no se SUBE, se AMPLÍA.** De los 9 artefactos que hoy están en
+peldaño 3, **OCHO NACIERON ahí** y **sólo UNO migró** (`AirlineCodeLookUp_v1`, el 2024-02-16). Los 31
+restantes se siguen editando en el peldaño viejo sin intención visible de moverse.
+
+🥇 **Y el agente que esto pide no existe.** Lo que un estudio vende aquí no es un planificador de viaje más:
+es **un detector de peldaño delante del generador de SDK**, porque el catálogo de un solo proveedor obliga a
+**dos generadores permanentes en el mismo `build`**. Buscado y no encontrado con token desnudo y cabeza
+leída: `openapi` (**59.203**, cero filas de viaje en la cabeza de diez), `openapi travel` (**88**),
+`travel api specification` (**15**).
+
+**Agentes y skills que SÍ se movieron, con la licencia leída por bytes:**
+
+| Agente | Repo | Licencia (bytes · `sha256₁₂`) | ★ | Nota |
+| --- | --- | --- | --- | --- |
+| Tourmind Booking Skills | [`tourmind-com/Tourmind-Booking-Skills`](https://github.com/tourmind-com/Tourmind-Booking-Skills) | ✅ MIT · 1.065 B · `f7b70afaf3b7` | 2.447 | Reserva de hotel y vuelo de punta a punta. Titular **2026**. |
+| TREK | [`liketrek/TREK`](https://github.com/liketrek/TREK) | 🔴 AGPL-3.0 · 34.523 B · `0d96a4ff68ad` | 16.324 | El más completo del token y **el menos componible**. |
+| travel-hacking-toolkit | [`borski/travel-hacking-toolkit`](https://github.com/borski/travel-hacking-toolkit) | ✅ MIT · 1.075 B · `155914d15e16` | 1.113 | Efectivo, puntos, millas y premios. |
+| mcp-server-airbnb | [`openbnb-org/mcp-server-airbnb`](https://github.com/openbnb-org/mcp-server-airbnb) | ✅ MIT · 1.065 B · `52c0f5b1820f` | 576 | MCP de alojamiento, corre local. |
+| china-travel-kit | [`tczyliu/china-travel-kit`](https://github.com/tczyliu/china-travel-kit) | ✅ MIT · 1.080 B · `804b634fba69` | 180 | **El único emisor APAC identificable** de este plano. |
+| ns-mcp-server | [`r-huijts/ns-mcp-server`](https://github.com/r-huijts/ns-mcp-server) | ✅ MIT · 1.065 B · `ab5109aafdb8` | 66 | EMEA. Países Bajos y nada más. |
+
+🔴 **El defecto de sonda de la semana, y es el más instructivo que he publicado.** Mi primera versión del
+criterio `C6` («los `$ref` apuntan al locus del peldaño») usaba **un solo locus por peldaño**. Swagger 2.0
+tiene **tres legítimos** (`definitions` 996 refs, `responses` 129, `parameters` 41) y OpenAPI 3 **uno**
+(`components`). Efecto medido: **28 fallos falsos de 31 en el peldaño viejo y 0 de 9 en el nuevo.** 🥇 **Es
+decir: mi instrumento roto habría «demostrado» que el peldaño nuevo conforma al 100 % y el viejo al 10 %, que
+es EXACTAMENTE la hipótesis H2 que yo tenía apuntada en el sobre — y la KB habría vendido una ventana de
+migración construida sobre un artefacto de mi propia regla.** Corregido el locus, los dos peldaños conforman
+casi perfecto: **peldaño 2 → 1 fallo en 31 · peldaño 3 → 0 fallos en 9**, sobre diez comprobaciones.
 ## 2026-12-14 — pasada 64 (plano del FEED DE MICROMOVILIDAD, GBFS): ningún emisor real está en dos versiones a la vez, y por eso la pregunta nominada no tiene referente en el campo
 
 **Lo nuevo de la semana.** La nominación de la 63 pedía *un plano, un contenedor y **dos versiones vivas de

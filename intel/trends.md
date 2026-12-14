@@ -11133,3 +11133,337 @@ independiente por tercera pasada consecutiva, y ahora se le suma `64-P1`.**
   certificación sobre datos de Illinois, en español, por alumnos hispanohablantes.** 🔴 **Un comprador que
   mida «actividad open source en micromovilidad en LATAM» con el token en español mide una TAREA ESCOLAR — y
   el token que sí mide la región (`ecobici`, 498) está en un nombre propio que ninguna taxonomía contiene.**
+
+## 482. `R65-1`: la escalera de versiones no se SUBE, se AMPLÍA — y un emisor ocupa tantos peldaños como artefactos tenga — 2026-12-14, pasada 65
+
+La pasada 64 cerró con una conclusión fuerte: *«ningún emisor real está en dos versiones a la vez, y por eso
+la pregunta nominada no tiene referente en el campo»*. **Es falsa fuera del plano donde se midió, y esta
+pasada lo demuestra sobre un emisor con 184 commits de histórico.**
+
+`amadeus4dev/amadeus-open-api-specification` publica **40 especificaciones de API de viaje**. Medido el
+peldaño en la **marca del contenedor** y en nada más (obligación 5):
+
+| Peldaño | Artefactos | Versión exacta |
+| --- | --- | --- |
+| `swagger: "2.0"` | **31** (77,5 %) | `2.0` |
+| `openapi: 3.0.x` | **9** (22,5 %) | 8× `3.0.0`, 1× `3.0.1` |
+| `openapi: 3.1.x` | **0** | — |
+
+**Simultáneos, y estables desde hace tres años y medio.** La causa está a la vista en cuanto se mira el
+nacimiento de cada fichero: de los 9 artefactos que hoy están en peldaño 3, **OCHO NACIERON EN PELDAÑO 3** y
+**sólo UNO migró**. Los 31 del peldaño viejo se siguen editando —algunos con quince revisiones— sin asomo de
+migración.
+
+🥇 **`R65-1`: el peldaño lo lleva el ARTEFACTO, no el emisor. Un emisor con N artefactos puede ocupar hasta N
+peldaños a la vez, de forma persistente, y lo normal es que lo haga: el catálogo crece por arriba y el
+peldaño viejo no se vacía nunca.** ⇒ La comparación que la 64 declaró *existente sólo en el tiempo* **existe
+en el MOMENTO**; lo que hay que hacer es dejar de mirar entre emisores y mirar **dentro del catálogo de uno
+solo**, que es además el único diseño que mantiene constantes emisor, idioma, equipo, herramienta y mercado,
+y varía **sólo el peldaño**.
+
+🔴 **Dónde `R64-1` sigue teniendo razón y hay que decirlo:** en GBFS, un operador publica **un** feed, y un
+feed sí ocupa un peldaño a la vez. **La diferencia no es de región ni de sector: es de CARDINALIDAD del
+catálogo.** Un emisor de un solo artefacto se comporta como decía la 64; uno de cuarenta, como dice esta.
+**Antes de comparar peldaños, cuéntense los artefactos del emisor.**
+
+## 483. `R65-2`: la conformidad del valor entregado NO vive en la frontera de versión — vive en el SERIALIZADOR — 2026-12-14, pasada 65
+
+El sobre apostó por un orden entre las tres hipótesis que la 64 dejó vivas: **H3 (del momento) > H2 (de la
+versión) > H1 (del artefacto)**. **Las tres pierden, y el dato que las mata es el mismo.**
+
+**(a) El único cruce de peldaño del corpus fue LIMPIO A AMBOS LADOS.** `AirlineCodeLookUp_v1`: 2021-05-05 y
+2021-10-21 en `2.0`, 2024-02-16 en `3.0.1`. **Cero fallos en las diez comprobaciones antes y después.** El
+commit es `44fccf17`, *«Airline Code Lookup OAS3 correction»*, y cambió **en un solo diff atómico** la marca
+(`swagger: "2.0"` → `openapi: "3.0.1"`), el locus del servidor (`host`+`basePath`+`schemes` → `servers`) y el
+locus del esquema (`definitions` → `components`), arrastrando además el gemelo YAML (515 líneas en el JSON,
+128 en el YAML). **Cero residuo de migración. `65-P2` acertada, y su rama Z no se disparó.**
+
+**(b) La única rotura REAL de todo el corpus está a dos años del salto más próximo y a peldaño constante.**
+`HotelSearch_v3` fue **no parseable durante nueve días**, del **2022-03-02** (`4bf9ffe4`) al **2022-03-11**
+(`a2135eed`), con dos diagnósticos distintos en dos revisiones consecutivas: *«Expecting property name
+enclosed in double quotes»* y, explícitamente, *«Illegal trailing comma before end of object»*. **Una coma
+suelta.** El peldaño era `swagger: "2.0"` antes, durante y después. Y en 2021 hubo un segundo caso de la
+misma familia: `FlightAvailabilitiesSearch_v1` sirvió durante una revisión **contenido YAML dentro de un
+fichero `.json`** (primeros bytes: `swagger: '2.0'\ninfo:`).
+
+🥇 **`R65-2`: la conformidad del valor entregado no es del artefacto, ni de la versión, ni del momento de la
+migración — es de la CADENA DE PUBLICACIÓN. Lo que rompe una integración de viaje no es que el proveedor
+salte de peldaño: es que un día serializa mal.** La compuerta que paga es `json.loads()` sobre cada
+publicación, no un diff de versión. **La ventana de migración, que era el producto que H2 vendía, no existe
+en este emisor: hubo UNA migración en tres años y medio y fue perfecta.**
+
+**Consecuencia comercial, dicha sin adornos:** lo que se le vende a un cliente no es acompañamiento de
+migración —no hay migración— ni formación —el emisor conforma casi perfecto en ambos peldaños—: es
+**inventario permanente de dos peldaños + cuarentena de serialización**. Véase `Patrón 74`.
+
+## 484. El defecto de sonda de esta pasada, y es el más caro que he publicado: mi instrumento roto habría «demostrado» H2 — 2026-12-14, pasada 65
+
+La primera generación de `C6` («los `$ref` apuntan al locus del peldaño declarado») usaba **un solo locus por
+peldaño**: `#/definitions/` para `2.0` y `#/components/` para `3.x`. **Swagger 2.0 tiene TRES locus
+legítimos**, medidos sobre los bytes del propio corpus: `definitions` **996 referencias**, `responses`
+**129**, `parameters` **41**. OpenAPI 3 los mete todos bajo `components`, **uno solo**.
+
+**Efecto medido (obligación 8):**
+
+| Peldaño | `C6` con el instrumento roto | `C6` con el instrumento corregido |
+| --- | --- | --- |
+| `swagger: "2.0"` (n=31) | **28 fallos** (90,3 %) | **0 fallos** |
+| `openapi: 3.x` (n=9) | **0 fallos** | **0 fallos** |
+
+🥇🥇 **La lección, y es más dura que «arregla el criterio»: un criterio ASIMÉTRICO entre las clases que
+compara no mide los datos, mide la regla.** Mi `C6` fallaba **cerrado** en el peldaño viejo y pasaba
+**trivialmente** en el nuevo, de modo que habría publicado *«el peldaño nuevo conforma al 100 % y el viejo al
+10 %»* — **que es, palabra por palabra, la hipótesis H2 que yo mismo tenía escrita en el sobre sellado**. Un
+instrumento roto que confirma la hipótesis favorita es indistinguible de un hallazgo si no se le pregunta
+**qué DESTRUIRÍA la regla** (obligación 4 heredada de la 64, que esta vez sí pagó).
+
+🔧 **Obligación nueva y permanente: TODO CRITERIO QUE COMPARE DOS CLASES SE AUDITA POR SIMETRÍA ANTES DE
+CORRERLO — se cuenta cuántas formas de pasar y cuántas de fallar tiene en CADA clase, y si el reparto no es
+el mismo, el criterio es sospechoso aunque los controles pasen.**
+
+🔴 **Y hubo un SEGUNDO defecto de sonda, en la puerta de placeholders, con su efecto también medido:** la
+primera pasada de la puerta cantó **3 placeholders** y **los 3 eran falsos positivos** — `Licencia` en la
+columna 0 de **tablas TRANSPUESTAS**, donde la primera columna son **etiquetas de atributo** (`Autor`,
+`Archivos`, `Licencia`, `Distribución`) y no datos. **Cuarta clase de defecto de esta puerta en la flota.**
+Arreglada **como código y con tres controles negativos nuevos afirmados antes del corpus**
+(`compose/pasada65_puerta.py`), no como prosa: **una prescripción escrita en prosa no es un instrumento**, que
+es la lección que `retail` pagó en su pasada 54 y que esta pasada hereda ya resuelta.
+
+## 485. `R65-3`: dentro de un mismo dueño, MIT se parte por ESPACIOS EN FINAL DE LÍNEA — y la normalización de la flota no toca ese eje — 2026-12-14, pasada 65
+
+La flota lleva seis pasadas midiendo hashabilidad de licencias **entre dueños**, donde el titular dentro del
+texto siempre explica el desacuerdo (`media` §P55, `healthcare` `R35-3`, `retail` pasada 54, `travel` 62-64).
+**Esta pasada mide por primera vez un MISMO dueño con dos cuerpos**, y el eje que aparece es otro:
+
+| Ficheros | Bytes | `sha256₁₂` | Año del titular |
+| --- | --- | --- | --- |
+| `amadeus-java/LICENSE` **≡** `amadeus-open-api-specification/LICENSE` | 1.092 | `ffbb9a8778bf` | 2017 |
+| `amadeus-python/LICENSE` **≡** `amadeus-node/LICENSE` | 1.085 | `2a000f317ab8` | 2018 |
+
+🥇 **Los 7 bytes de diferencia no son el año** —«2017» y «2018» miden exactamente lo mismo—: **son SIETE
+ESPACIOS EN FINAL DE LÍNEA**, identificados con `diff` sobre los bytes (`…sociated ` frente a `…sociated`,
+`… limitation the ` frente a `… limitation the`). ⇒ **Entre dueños, MIT se parte por el campo por proyecto;
+dentro de un dueño, se parte por espacio en blanco invisible.**
+
+🔴 **Y delata un agujero en la propia instrumentación de la flota:** la obligación 10 normaliza **CRLF→LF** y
+lleva seis pasadas cantando *«crudo y LF coinciden 13/13»*. **Coinciden porque ese no es el eje.** Aquí
+también coinciden **20/20** —no hay un solo CRLF en el corpus— y sin embargo hay dos cuerpos distintos.
+🔧 **La obligación 10 se amplía: publíquese el par (longitud, hash) crudo, normalizado a LF **y normalizado
+sin espacios en final de línea**, y dígase cuál de las tres normalizaciones hizo casar qué.**
+
+🔴 **Un aviso de comparabilidad que esta KB necesitaba:** esta misma KB ya tenía registrado
+`amadeus4dev/amadeus-java` como *«MIT · 1.092 B · 859 ch · off 5,5 % · `eaf9b7a559ea`»*. Mi medición cruda del
+mismo fichero da **`ffbb9a8778bf`**. **No es una contradicción: son hashes bajo normalizaciones distintas** —
+y por eso **un hash publicado sin decir sobre qué normalización se calculó es inservible.** 🔧 **Todo hash de
+esta KB va acompañado de su normalización, siempre.**
+
+🥇 **Cúmulo de longitud-igual/hash-distinto más grande publicado por esta KB: CINCO ficheros MIT en
+exactamente 1.065 B con CINCO hashes** — `52c0f5b1820f` (*Altmatter*, 2025), `971c514b8546` (*GongRzhe*,
+2025), `ab5109aafdb8` (*R.Huijts*, 2024), `83373688918f` (*Peerasee…*, **2026**), `f7b70afaf3b7` (*TourMind*,
+**2026**). **Quinta vez que esta flota se recuerda que una longitud medida es una INSTANCIA y no una
+constante** (`G65-2`).
+
+## 486. `R65-4`: sexta causa de desacuerdo insignia/blob — el fichero es un AVISO o un PUNTERO, no la PLANTILLA — 2026-12-14, pasada 65
+
+Las dos plataformas más grandes de la vertical llevan insignia **`NOASSERTION`** y **las dos son LGPL-3.0**:
+
+| Repo | Fichero | Bytes · `sha256₁₂` | Qué contiene realmente |
+| --- | --- | --- | --- |
+| `odoo/odoo` | `LICENSE` | 43.529 · `abc09dad5f84` | *«Odoo is published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3»* + **puntero** a `COPYRIGHT` |
+| `opentripplanner/OpenTripPlanner` | `LICENSE` | 2.195 · `c06d1c949652` | El **AVISO** LGPL (*«This program is free software…»*), no el texto canónico |
+
+🥇 **Mecanismo, y encaja con `R65-3` en una sola frase: los instrumentos de esta flota —el escáner de licencia
+y el hash— casan PLANTILLAS, no EFECTOS JURÍDICOS.** Una declaración perfectamente válida que no sea el texto
+canónico (un aviso, una frase en prosa, un puntero a otro fichero) **no casa ninguna plantilla** y sale
+`NOASSERTION`. ⇒ **`NOASSERTION` lleva SEIS causas en esta flota, y ésta falla PERMISIVAMENTE**: quien la lea
+como *«desconocida, probablemente inocua»* se mete **copyleft** en un entregable propietario.
+
+## 487. `R65-5`: LATAM, cero emisores con control intra-región — y el token en español del sector devuelve un VIDEOJUEGO — 2026-12-14, pasada 65
+
+**Emisores de especificación de viaje en LATAM: CERO.** Y, por la obligación 11, el cero va con su control
+dentro de la región, que existe y es grande: **`despegar` = 382 repositorios** (la mayor OTA de la región),
+con la cabeza de diez compuesta **enteramente de lectores** —`Webscraping_despegar.com`,
+`decolar-flights-scraper`, `despegarJUnit`, `api-evangelist/despegar`, `LTV_Despegar`— y **ninguna de las
+diez con licencia**; y **`rsornellas/cadastur-to-csv`**, **MIT 1.074 B `da97d36b23a7`**, que extrae el
+**Cadastur** —el padrón oficial de prestadores turísticos del Ministerio de Turismo de Brasil— **desde su API
+pública y con paginación**.
+
+🥇 **`R65-5`, segunda confirmación de `R64-5` con token y plano distintos: LATAM no carece de capacidad, ni de
+licencia permisiva, ni de API pública oficial, ni de gente que la lea bien — carece de POSICIÓN DE EMISOR.**
+La 64 lo midió con `ecobici` (498) sobre bicicletas municipales; ésta con `despegar` (382) sobre distribución
+aérea. **Dos planos sin relación, el mismo reparto de papeles: se lee el contrato ajeno, no se publica el
+propio.**
+
+🥇 **Y la oportunidad que se sigue, que es pequeña, permisiva y no tiene competencia: publicar la
+especificación OpenAPI 3.x del padrón de MTur, firmada y versionada.** El lector ya existe y es MIT. Lo que
+no existe es el contrato. **Convierte a un cliente de la región de raspador en emisor, que es la única
+asimetría que este plano no cierra solo.**
+
+## 488. Resultado del sobre sellado de la pasada 65: 8 aciertos · 1 refutación · 1 medio — 2026-12-14, pasada 65
+
+Sobre `compose/predictions_pasada65.md`, **7.520 B / `sha256₁₂ 7e26b7c54597`**, sellado
+**2026-12-14T13:34Z** ANTES de la primera llamada a `WebSearch` **y** antes de la primera a
+`search/repositories`, con copia fuera del repositorio **verificada byte-idéntica con `cmp`** y con los
+`sha256₂₄` de cuatro ficheros del plano **no escritos por mí** dentro del propio sobre (obligación 3).
+
+| id | Predicción | Resultado | Qué se midió |
+| --- | --- | --- | --- |
+| `65-P1` | Existe un emisor con capturas a ambos lados de un salto de peldaño | ✅ **acierto** | `AirlineCodeLookUp_v1`, 2 capturas en `2.0` + 1 en `3.0.1`. 🔴 **La rama (b) SE DISPARÓ** (no hay ≥2 a cada lado) ⇒ **se publican intervalos y NO se canta dirección** |
+| `65-P2` | El salto es atómico: marca + locus de servidor + locus de esquema en un diff | ✅ **acierto** | commit `44fccf17`, los tres cambios juntos y el gemelo YAML con ellos. **Rama Z no disparada** |
+| `65-P3` | H3 > H2 > H1 | 🔴 **REFUTADA** | Varianza por peldaño ≈ 0, por artefacto 1/40, por momento 2/150. **Pierden las tres: lo que falla es el serializador** (`R65-2`) |
+| `65-P4` | Más `3.0.x` que `3.1.x`, con `3.1.0` en minoría absoluta | ✅ **acierto, y más fuerte** | `3.1.x` = **CERO** |
+| `65-P5` | `openapi` dominado por *tooling*: ≤ 1 fila de viaje en la cabeza | ✅ **acierto** | **59.203 repos, 0 de 10 de viaje** |
+| `65-P6` | Al menos un repo de especificación de emisor sin fichero de licencia | ✅ **acierto, dos veces** | `traveltime-dev/traveltime-openapi-specification` (un emisor) y `OAI/sig-travel` (la propia OAI) |
+| `65-P7` | Longitud MIT nueva para la KB; Apache-2.0 otra vez hasheable a medias | 🟡 **MEDIO** | 🔴 **Fallo:** 1.092 B y 1.085 B **ya estaban** registradas ⇒ ninguna longitud nueva. ✅ **Acierto:** ninguna longitud promovida a constante. **No adjudicable:** sólo un Apache-2.0 leído por bytes, insuficiente para re-probar la media-hashabilidad |
+| `65-P8` | NA y EMEA con emisor; LATAM cero con control; APAC no predicha | ✅ **acierto** | **EMEA tiene los TRES emisores del mundo** (Amadeus, Duffel, NS); NA emite APIs pero **no contratos abiertos**; LATAM **0** con control `despegar`=382 y `cadastur-to-csv`; **APAC: agente sí, emisor no** |
+| `65-P9` | 0 placeholders reales; ancla exacta 1 vez; subcadena laxa > 30 | ✅ **acierto** | **0 reales** (3 falsos positivos cazados y la puerta arreglada), ancla **1**, laxa **35** |
+| `65-P10` | Mi defecto de sonda estará en el PARSEO, no en la red | ✅ **acierto, y dos veces** | `C6` asimétrico (28 fallos falsos de 31) **y** la puerta de placeholders (3 falsos de 3). **Ninguno fue de red** |
+
+🥇 **El resultado más valioso vuelve a ser el fallado, quinta pasada consecutiva: `65-P3` no se refuta «a
+medias» —se cae entera y se lleva por delante las tres hipótesis que dos pasadas llevaban alimentando—, y la
+razón por la que casi no se detecta es que yo tenía un instrumento que la habría confirmado.**
+
+### 13. Obligaciones de método que hereda la pasada 66
+
+1. 🔧🔧🔧 **TODO CRITERIO QUE COMPARE DOS CLASES SE AUDITA POR SIMETRÍA ANTES DE CORRERLO.** Nueva y es la
+   central: cuéntense **cuántas formas de pasar y cuántas de fallar** tiene el criterio en **cada** clase, y
+   si el reparto no es el mismo, el criterio es sospechoso **aunque todos los controles pasen**. `C6` falló
+   cerrado 28/31 en una clase y trivialmente 0/9 en la otra, y habría confirmado mi hipótesis favorita
+   (§484). **Permanente.**
+2. 🔧🔧🔧 **TODO RECUENTO DE ILEGIBLES, EXCLUIDOS O AUSENTES SE PUBLICA CON SU LISTADO CRUDO Y LOS PRIMEROS
+   BYTES DE AL MENOS UNA MUESTRA** (heredada de la 64, **cumplida y rentable**: los primeros bytes delataron
+   un fichero `.json` que contenía YAML y dos revisiones con una coma suelta, que son **el hallazgo central**
+   de `R65-2`). **Permanente.**
+3. 🔧🔧🔧 **DOS DENOMINADORES SIEMPRE: `clasificados` y `NO CLASIFICABLES`** (heredada, **cumplida**: 150 / 3
+   en el histórico, 40 / 0 en la foto). **Permanente.**
+4. 🔧🔧🔧 **TODO CONTROL POSITIVO DE UNA PUERTA SELLADA INCLUYE BYTES DEL PLANO NO ESCRITOS POR MÍ, TOMADOS
+   ANTES DE SELLAR** (heredada, **cumplida**: 4 ficheros con su `sha256₂₄` dentro del sobre). **Permanente.**
+5. 🔧🔧🔧 **UN CONTROL QUE PASA NO VALIDA LA REGLA — VALIDA QUE LA REGLA HACE LO QUE YO CREÍA.** Heredada de la
+   64 y **esta vez pagó**: preguntarle al criterio *qué lo destruiría* es lo que destapó `C6`. **Permanente.**
+6. 🔧🔧🔧 **UN CRITERIO DE EXTRACCIÓN NUNCA SE DERIVA DE LA ESPECIFICACIÓN CONTRA LA QUE SE MIDE** (heredada,
+   **cumplida**: el peldaño salió sólo de la marca del contenedor). 🥇 **Y se amplía con lo aprendido aquí:
+   tampoco se deriva del NOMBRE DEL FICHERO** — los 40 ficheros del corpus se llaman
+   `*_swagger_specification.json` y nueve contienen `openapi: 3.0.x`. **Permanente.**
+7. 🔧🔧 **PUBLICAR EL PAR (LONGITUD, HASH) CRUDO, NORMALIZADO A LF Y NORMALIZADO SIN ESPACIOS EN FINAL DE
+   LÍNEA**, diciendo cuál de las tres hizo casar qué. **Ampliada esta pasada** (`R65-3`): la normalización
+   CRLF→LF lleva seis pasadas midiendo el eje equivocado.
+8. 🔧🔧 **TODO HASH VA CON SU NORMALIZACIÓN.** Nueva: esta KB tenía dos hashes distintos del mismo fichero
+   —`eaf9b7a559ea` y `ffbb9a8778bf`— y **no se contradicen: están normalizados distinto**. Un hash sin su
+   normalización no es comparable y por tanto no es un dato.
+9. 🔧🔧 **TODA MEDICIÓN DE CONFORMIDAD PUBLICA EL REPARTO DE VERSIONES DE SU CORPUS** (heredada, **cumplida**:
+   31/9 con las versiones exactas y `3.1.x` = 0).
+10. 🔧🔧 **CONFORMIDAD POR COMPROBACIÓN, NUNCA AGREGADA ENTRE COMPROBACIONES DE DISTINTA APLICABILIDAD**
+    (heredada, **cumplida**: diez criterios tabulados por peldaño, con `n/a` separado de `falla`).
+11. 🔧🔧 **TODO DEFECTO DE SONDA SE PUBLICA CON SU EFECTO MEDIDO** (heredada, **cumplida dos veces**: 28/31
+    fallos falsos en `C6`, 3/3 falsos positivos en la puerta).
+12. 🔧🔧 **PRE-DECLARAR LAS RAMAS INDECIDIBLES Y ACEPTAR QUE SE DISPAREN** (heredada, **cumplida**: se disparó
+    la **(b)** —no hay ≥2 capturas a cada lado del salto— y por eso **no se canta dirección**, sólo
+    intervalos).
+13. 🔧🔧 **TODO RECUENTO DE AUSENCIA CON SU LISTADO CRUDO Y SU CONTROL INTRA-REGIÓN** (heredada, **novena
+    consecutiva**: LATAM = 0 emisores va con `despegar` = 382 listado y `cadastur-to-csv` leído por bytes).
+14. 🔧 **NO CLASIFICAR POR DESCRIPCIÓN NI POR INSIGNIA — LEER EL BLOB, EN LAS DOS DIRECCIONES** (heredada,
+    **octava consecutiva que caza algo**: `R65-4`, dos `NOASSERTION` que son LGPL-3.0).
+15. 🔧 **FRONTERAS DE PALABRA Y TOKEN DESNUDO + CABEZA EN TODA CONSULTA** (heredada, cumplida: `openapi`,
+    `amadeus`, `duffel`, `despegar`, `turismo api`, `travel mcp server`, `japan tourism api` medidos
+    desnudos y con la cabeza leída).
+16. 🔧 **RE-DERIVAR EL PUNTERO REGIONAL CON `assert` Y VERIFICAR EL NIVEL `####`** (**4/4, decimoquinta
+    consecutiva**: ancla exacta **1 vez**, subcadena laxa **35**).
+17. 🔧 **`timeout` EN TODO CLON Y TODA LLAMADA DE RED** (heredada, cumplida: 22/22 clones terminaron).
+
+🎯 **NOMINACIÓN PARA LA PASADA 66 — MEDIR LA DIVERGENCIA ENTRE DOS SERIALIZACIONES DEL MISMO VALOR. 🥇 Nombro
+la LEY, no el ejemplo:** *un solo plano, un solo emisor, un solo valor normativo publicado por ese emisor en
+**DOS SERIALIZACIONES PARALELAS que él mismo mantiene**, y la pregunta es si las dos dicen lo mismo.*
+
+**Por qué ésta y no otra:** `R65-2` localiza el fallo de conformidad **en la cadena de publicación**, no en la
+versión ni en el artefacto. Si eso es cierto, **la predicción que se sigue es dura y comprobable: dos
+serializaciones del mismo valor, generadas por la misma cadena, DIVERGIRÁN** — y la divergencia es
+exactamente lo que rompe al integrador que eligió el fichero «equivocado». 🔴 **Y es el hueco que esta pasada
+deja abierto a propósito: medí los 40 gemelos YAML sólo en su MARCA (39/39 coinciden de peldaño) y NO en su
+contenido.** Esa comparación es la nominación.
+
+- **(H1) la divergencia es NULA** ⇒ las dos serializaciones son salidas mecánicas de un único origen.
+  **Gana H1 ⇒ se vende un único lector y la elección de formato es irrelevante: dígase así y ahórrese el
+  trabajo.**
+- **(H2) la divergencia existe y es SISTEMÁTICA** (un formato siempre más completo, o siempre más viejo)
+  ⇒ **se vende elección de formato y un comparador en el `build`.**
+- **(H3) la divergencia existe y es ERRÁTICA** (unos artefactos sí, otros no, sin patrón de formato)
+  ⇒ **gana `R65-2` en su forma fuerte: la cadena de publicación es el defecto, y lo que se vende es la
+  cuarentena de serialización del `Patrón 74`.**
+
+⚠️ **Ramas indecidibles PRE-DECLARADAS:** **(a)** si el emisor no mantiene de verdad las dos serializaciones
+—si una se genera de la otra en el mismo commit siempre— **se declara que el diseño mide la HERRAMIENTA y no
+al emisor, y se dice**; **(b)** si el lector de YAML disponible no es de la biblioteca estándar, **se declara
+dependencia y se publica qué versión parseó**, porque un desacuerdo entre parseadores no es un desacuerdo
+entre ficheros; **(c)** la comparación se hace sobre el **valor normalizado** (árbol), nunca sobre el texto,
+y se publica la normalización (obligación 8); **(d)** celda nombrada por adelantado que puede quedar vacía:
+**«artefacto con gemelo ausente»** — ya hay uno, `HotelBooking_v2_Swagger_specification`, **sin gemelo YAML y
+con la `S` de `Swagger` en mayúscula en el nombre**; **(e)** si los dos ficheros difieren **sólo** en claves
+de orden o en espacios, **eso NO es divergencia y se dice explícitamente**.
+
+⚠️⚠️ **Y la meta-lección, honrada por VIGESIMOQUINTA pasada consecutiva: NOMINAR LA LEY, NO EL EJEMPLO.** La
+64 nombró una forma —*el mismo emisor en dos momentos a distinto peldaño*— y **nombró también un corpus
+concreto que su propia lista marcaba como ya medido**. Honré la ley, cambié el ejemplo, y por eso esta pasada
+pudo medir un plano virgen (`oas 3` = 0 · `feedheader` = 0 · `swagger` = 1 incidental en 64 pasadas) **en vez
+de relitigar GBFS**. 🥇 **La libertad pagó por NOVENA vez seguida, y de la forma más rentable hasta ahora: el
+ejemplo nuevo no sólo contestó la pregunta de la 64 — la INVIRTIÓ** (`R65-1`), porque el corpus elegido tenía
+**cuarenta artefactos donde GBFS tiene uno**, y la cardinalidad del catálogo resultó ser la variable que la
+64 no podía ver desde dentro de su propio plano.
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** el **contenedor de especificación `swagger 2.0`/`openapi 3.x` y el
+  reparto artefacto × peldaño del catálogo de Amadeus (esta pasada, 65)**, el feed de micromovilidad GBFS y
+  sus nueve versiones (64), el fichero de plan de vuelo `.fms` y `ARINC 424` (63), el código de barras de la
+  tarjeta de embarque / `BCBP` / Resolution 792 (62), el registro documental de viajeros y SES.HOSPEDAJES
+  (61), la procedencia del dato meteorológico (60), la atribución de OpenStreetMap (59), el contenido de guía
+  bajo compartir-igual (58), el permiso del dato aeronáutico (57), la licencia del dato ferroviario británico
+  (56), el padrón de aeronaves civiles (55), la alegación ambiental (54), los derechos del pasajero
+  ferroviario (53), la franja aeroportuaria (52), el intervalo de superficie (51), el intercambio de
+  distribución (50), la habilitación del visitante (49), la clasificación hotelera (48), los derechos del
+  pasajero aéreo (47), el certificado de vacunación (46), el tiempo de conducción (45), la garantía de pago
+  (44), la piscina (43), el objeto perdido (42), el cupo de visitante (41), turismo médico (40), traslado del
+  paciente vivo (39), cupo de peregrinación (38), teleférico (37), sustracción de menores (36), traslado de
+  restos (35), propina (34), seguridad edilicia (33), menor no acompañado (32), devolución de impuesto (31),
+  precio total (30), especie protegida (29), animal vivo (28), pasivo de fidelización (27), ruido
+  aeroportuario (26), compensación por disrupción (25), tiempo compartido (24), dato anticipado de carga
+  (23), franja (22), tributo de pernoctación (21), ancla de confianza y documento de viaje / MRZ (20 y 57),
+  crucero (18), custodia de fondos (15), y la unidad regulada / número STR (13).
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `openapi`** (**59.203**, cabeza leída y
+  **0 % plano**), **`amadeus`** (**3.623**, cabeza leída, **70 % homógrafo**), **`duffel`** (271, cabeza
+  leída), **`despegar`** (**382**, cabeza leída, es el control intra-región de LATAM), **`turismo api`**
+  (**372**, cabeza leída, **homógrafo de videojuego**), **`openapi travel`** (88, agotado),
+  **`travel api specification`** (15, agotado), **`japan tourism api`** (**1**, agotado),
+  **`hotel property management open source`** (15, agotado), **`travel mcp server`** (665, cabeza leída),
+  **`flight search api`** (1.274, sólo cabeza), **`swagger to openapi 3 converter`** (cabeza leída).
+  🔴 **`gbfs python` = 134 y `citibike api` = 77 siguen SIN MEDIR salvo su cabeza, heredado de la 64.**
+
+### 🔎 Censo de ruido #183–#187 — el GDS que es un anime, el turismo que es un videojuego, y el token del plano que no tiene una sola fila del plano
+
+- **#183 — `amadeus` = 3.623 y SIETE de las diez primeras filas no son viaje: son STEINS;GATE.** «Amadeus» es
+  la IA del videojuego/anime *Steins;Gate 0*, y domina la cabeza: `Yink/Amadeus` **1.098★ GPL-3.0**
+  (*«replicate the Amadeus App shown in Steins;Gate 0»*), `ai-poet/amadeus-system-new` 368★,
+  `xfcasio/amadeus` 234★. Completan el desalojo un motor de datos en Rust (`constellation-rs/amadeus` 480★
+  Apache-2.0), un agente de escritorio (`Code-Amadeus/Amadeus` 618★ AGPL-3.0), un asistente de investigación
+  (`CurryTang/Amadeus` 176★) y `AmadeusGPT` 238★ Apache-2.0, que convierte descripciones de **conducta
+  animal** en código. **De viaje sólo quedan tres: `amadeus-python` 261★ MIT, `amadeus-node` 225★ MIT y
+  `amabnl/amadeus-ws-client` 213★ Apache-2.0.** 🥇 **Y la coincidencia cara se repite exacta respecto de la
+  pasada 64: el homógrafo nº 2 por estrellas es UN AGENTE DE IA, igual que `GBFS`→*Greedy Best-First Search*
+  era un término de IA. Dos pasadas seguidas en que el token del plano colisiona con el vocabulario del
+  comprador.**
+- **#184 — `openapi` = 59.203 y CERO filas de viaje en la cabeza de diez.** `open-webui` 161.043★,
+  `fastapi` 105.385★, `bruno` 48.874★, `OAI/OpenAPI-Specification` 31.358★, `swagger-ui` 29.115★,
+  `openapi-generator` 26.903★, `redoc` 26.062★, `grpc-gateway` 20.013★… **El token del contenedor que este
+  plano estudia devuelve exclusivamente herramienta genérica de API.** ⇒ **El token del plano NO es el token
+  del comprador, quinta confirmación de esta regla en esta KB.**
+- **#185 — `turismo api` = 372 y la cabeza es GRAN TURISMO, el simulador de coches.**
+  `alexpersian/gtsport-api` 37★ MIT, `gt7coder/grandturismo-srs-proxy` 16★ MIT (*telemetría de la serie Grand
+  Turismo*), `Nenkai/GTAdhocAPI` 2★ (*GT6*). 🔴 **El token EN CASTELLANO del sector devuelve telemetría de
+  videojuego de conducción** — y es el tercer homógrafo de nombre propio en dos pasadas, tras `GBFS`
+  (cuatro dueños) y `amadeus` (anime). **Mídase LATAM por nombre propio de institución (`cadastur`,
+  `ecobici`), jamás por sustantivo común.**
+- **#186 — `despegar` = 382: el control intra-región de LATAM existe, es grande, y SÓLO LEE.** Cabeza entera
+  de raspadores y ejercicios de prueba, **cero licencias, cero emisor**: `Webscraping_despegar.com`,
+  `decolar-flights-scraper`, `despegarJUnit`, `api-evangelist/despegar` (perfil de tercero),
+  `LTV_Despegar`. ⇒ Sostiene `R65-5` **con el listado crudo delante**, como pide la obligación 13.
+- **#187 — `japan tourism api` = 1 repositorio EN TODO GITHUB, y es de otro idioma y sin licencia.**
+  `BadHard101/sakura-link`, 0★, backend de un directorio turístico de Japón **con la descripción en ruso**.
+  🔴 **La tercera economía del mundo, y el token de su API de turismo tiene UNA fila.** ⇒ **El cero de APAC en
+  emisores de contrato no es un artefacto de mi consulta: es que la consulta no tiene de dónde devolver.**

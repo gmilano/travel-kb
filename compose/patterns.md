@@ -8918,3 +8918,44 @@ vez** (`R64-1`). **La versión es una posición en una escalera, no un atributo 
 se traduce en algo accionable y distinto de lo que parece: **no se compra «soporte multiversión» para el
 mismo proveedor; se compra una VENTANA DE MIGRACIÓN**, y la compuerta que de verdad hace falta es la que
 sostiene **los dos peldaños durante el salto**, no para siempre.
+
+## Patrón 74 — Detector de peldaño delante del generador de SDK, con DOS generadores permanentes y cuarentena para el serializador
+
+**Cuándo se usa.** Siempre que un cliente integre contra el catálogo de APIs de un proveedor de viaje (GDS,
+agregador, consolidador). Medido esta pasada sobre un emisor real: **31 de sus 40 APIs siguen en
+`swagger: "2.0"` y 9 están en `openapi: 3.x`, a la vez y desde hace tres años y medio**, y de las 9 nuevas
+**ocho nacieron en el peldaño nuevo y sólo una migró** (`R65-1`). **No hay ventana de migración que esperar:
+el catálogo en dos peldaños ES el estado de régimen.**
+
+**Las piezas, con nombre y licencia leída por bytes:**
+
+| Papel | Pieza | Licencia | Por qué ésta |
+| --- | --- | --- | --- |
+| Corpus / contrato | [`amadeus4dev/amadeus-open-api-specification`](https://github.com/amadeus4dev/amadeus-open-api-specification) | **MIT** 1.092 B `ffbb9a8778bf` | 40 APIs de viaje en dos serializaciones. 🔴 **Archivado 2024-09-30: vendorízalo, no lo sigas.** |
+| Norma del peldaño | [`OAI/OpenAPI-Specification`](https://github.com/OAI/OpenAPI-Specification) | **Apache-2.0** | Define qué es `2.0` y qué es `3.x`. **Jamás se usa para DERIVAR el peldaño: sólo para validar.** |
+| Generación | [`OpenAPITools/openapi-generator`](https://github.com/OpenAPITools/openapi-generator) | **Apache-2.0** | Cubre ambos peldaños con un solo binario. Es la pieza que paga el precio. |
+| Render | [`Redocly/redoc`](https://github.com/Redocly/redoc) | **MIT** | Documentación por peldaño sin bifurcar la cadena. |
+| Cliente de referencia | [`amadeus4dev/amadeus-python`](https://github.com/amadeus4dev/amadeus-python) | **MIT** 1.085 B `2a000f317ab8` | Contraste: así resuelve el propio emisor lo que el generador te daría. |
+| Medidor | `compose/pasada65_peldano_artefacto.py` | propio | El instrumento de esta pasada, con los dos denominadores y los diez criterios. |
+
+**Cómo se cablea, en orden, y por qué cada paso está donde está:**
+
+1. **Leer la MARCA, nunca los campos.** El peldaño sale de `swagger` u `openapi` en la raíz del contenedor y
+   de nada más (obligación 5). Un fichero sin marca **no se clasifica**: va al segundo denominador. 🔴 **Y no
+   se lee del NOMBRE del fichero: en este corpus los 40 ficheros se llaman `*_swagger_specification.json` y
+   nueve de ellos contienen `openapi: 3.0.x`.** El nombre miente; los bytes no.
+2. **Bifurcar el criterio de validación por peldaño, con los TRES locus de Swagger 2.0.** `#/definitions/`,
+   `#/responses/` y `#/parameters/` son legítimos en `2.0`; en `3.x` sólo `#/components/`. **Un validador con
+   un solo locus por peldaño falla cerrado en el peldaño viejo: 28 fallos falsos de 31, medido.**
+3. **Comprobar que cada `$ref` RESUELVE, que es lo mismo en los dos peldaños.** Es la comprobación que de
+   verdad rompe un generador, y es rung-neutra: 30/31 y 9/9 la pasan aquí.
+4. **Poner la cuarentena en el SERIALIZADOR, no en la frontera de versión.** Es el hallazgo caro de esta
+   pasada (`R65-2`): el único cruce de peldaño del corpus fue **limpio en las diez comprobaciones a ambos
+   lados**, y la única rotura real fueron **nueve días de 2022 con una COMA SUELTA** que dejó la
+   especificación **no parseable**, a peldaño constante y a dos años del salto más próximo. ⇒ **La compuerta
+   que paga es `json.loads()` sobre cada publicación, no un diff de versión.**
+5. **Dos generadores en el `build`, permanentes, y un informe de catálogo por peldaño** para que el cliente
+   vea cuántas de sus integraciones viven en cada uno. Se vende como **inventario**, no como migración.
+
+**Lo que este patrón NO hace:** no promete migrar al cliente al peldaño nuevo. Medido en este emisor, migrar
+no es lo que pasa: **lo que pasa es que el catálogo crece por arriba y el peldaño viejo no se vacía nunca.**

@@ -3070,3 +3070,34 @@ medida esta pasada que modela **qué hacer cuando media reserva ya se confirmó 
 exactamente el fallo que un agente autónomo produce al reservar. **Una saga de compensación delante del PMS
 es más vendible que otro planificador de itinerarios**, porque hay diez de los segundos en `agents/top.md` y
 **uno** de los primeros en todo el plano.
+
+## Pasada 65 — dónde se enchufa una especificación de viaje en una vertical real (2026-12-14)
+
+Plataformas reales, **con la licencia leída por bytes delante**, porque en esta vertical la insignia miente
+en dos de las cinco filas.
+
+| Plataforma | Repo | Licencia (bytes · `sha256₁₂`) | ★ | Rama | Qué es, y qué se puede hacer con ella |
+| --- | --- | --- | --- | --- | --- |
+| **Odoo** | [`odoo/odoo`](https://github.com/odoo/odoo) | 🔴 **LGPL-3.0** leída (insignia `NOASSERTION`) · 43.529 B · `abc09dad5f84` | 56.487 | **`20.0`** | El ERP sobre el que se monta agencia, *back-office* y facturación de viaje. **LGPL: el módulo propio puede quedar fuera del contagio si se enlaza, no si se deriva.** Decisión de arquitectura, no de redacción. |
+| **OpenTripPlanner** | [`opentripplanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) | 🔴 **LGPL-3.0** leída (insignia `NOASSERTION`) · 2.195 B · `c06d1c949652` | 2.801 | **`dev-2.x`** | El planificador multimodal de referencia. Consume GTFS y es el sitio natural para colgar un agente de itinerario. |
+| **QloApps** | [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | 🔴 **OSL-3.0** · 10.365 B · `6cec3dc6871d` | 14.632 | **`develop`** | PMS y motor de reserva hotelera. 🔴 **OSL-3.0 NO es MIT ni Apache**: es copyleft con cláusula de red. Se despliega; no se absorbe. |
+| **open-hotel-pms** | [`peeraseepat-cell/open-hotel-pms`](https://github.com/peeraseepat-cell/open-hotel-pms) | ✅ **MIT** · 1.065 B · `83373688918f` (titular **2026**) | 7 | `main` | PMS orientado a operación para hoteles independientes. **La única pieza PMS realmente permisiva del plano, y es nueva y pequeña: se adopta como semilla, no como producto.** |
+| **api.woopms** | [`koisystems/api.woopms`](https://github.com/koisystems/api.woopms) | 🔴 **AGPL-3.0** (insignia) | 6 | `master` | PMS hotelero libre. **AGPL + último empuje 2023-02-01 ⇒ ni componible ni mantenido.** Fila de *no importar*. |
+
+**Cinco filas, cinco repositorios reales, 5/5 verificadas VIVAS. Y el dato que ordena la vertical: de las
+cinco plataformas de hospitalidad y movilidad con tracción, CUATRO son copyleft y la única permisiva tiene
+7 estrellas.** ⇒ **En esta vertical, el precio de entrada no es técnico, es de licencia**: el camino
+permisivo existe pero obliga a construir, y el camino construido obliga a desplegar separado.
+
+### Dónde entra la especificación, en concreto
+
+El contenedor `openapi`/`swagger` es **la frontera entre el GDS y la vertical**. Medido en el corpus de esta
+pasada, **un mismo emisor sirve 31 de sus 40 APIs en `swagger: "2.0"` y 9 en `openapi: 3.x`, a la vez y desde
+hace tres años y medio** (`R65-1`). Consecuencia operativa, directa y vendible: **cualquier integración
+contra ese catálogo necesita DOS generadores de SDK en el mismo `build`, de forma permanente** —
+`OpenAPITools/openapi-generator` los cubre ambos, que es exactamente por qué es la pieza que paga el precio.
+**No es una ventana de migración: es el estado de régimen.**
+
+🔴 **Hueco declarado:** no se ha leído ningún portal de desarrollador de emisor (Amadeus, Sabre, Travelport,
+Expedia): **ningún host de proveedor resuelve desde este entorno** (`G65-1`). Todo lo de arriba sale de
+bytes de repositorio o de fragmentos de búsqueda, y está marcado como tal.

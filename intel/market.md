@@ -2890,6 +2890,37 @@ legislativas para un **marco federal único de IA**, lo que apunta a menos fragm
 9 versiones** de `gbfs-validator-java`. Se vende al **operador**, no a la ciudad, y el argumento es la
 renovación del permiso.
 
+
+#### Añadido 2026-12-14 (pasada 65) — posicionamiento en el plano del CONTENEDOR DE ESPECIFICACIÓN
+
+**Quién emite aquí.** Los grandes emisores de especificación de distribución con sede en la región son
+**Sabre** y **Expedia Group**, y **ninguno de los dos publica su especificación como repositorio medible**:
+lo que hay en GitHub bajo su nombre son perfiles de terceros (`api-evangelist/sabre`) y colecciones Postman.
+⇒ **North America emite APIs, pero no emite CONTRATOS LEGIBLES POR MÁQUINA en abierto.**
+
+**Lo que sí mide la región: la capa de agente.** Cuatro de las diez filas de `agents/top.md` de esta pasada
+son norteamericanas y permisivas — `borski/travel-hacking-toolkit` (MIT, 1.113★),
+`openbnb-org/mcp-server-airbnb` (MIT, 576★), `shaikhspeare/wanderlog-mcp` (MIT, 202★) y
+`saraswatayu/swoop` (MIT, 101★). **La región construye LECTORES de la oferta ajena con licencia limpia; es
+la posición contraria a la de EMEA en este mismo plano.**
+
+**Adopción (secundario, fragmentos de búsqueda).** Agencias de viaje con IA en producción: **45 % en North
+America** frente a **menos del 15 % global**. Viajeros estadounidenses que han usado IA para planificar:
+**39 %** (Phocuswright 2S25) y **54 %** (encuesta Mindtrip), con **75 %** declarando intención. Oferta
+pública: sólo el **22 %** de las organizaciones de marketing de destino ofrece un planificador con IA. Cuota
+regional del mercado de IA en turismo: **36–38,7 %**.
+
+**Regulación, y es de PRECIO, no de IA.** **Maryland** promulgó en **abril de 2026** la primera prohibición
+estatal de *surveillance pricing*, y **Connecticut** siguió en **mayo de 2026**; hubo preguntas en el
+Congreso y Delta negó usar precios individualizados a partir de datos personales. ⇒ **Para un cliente de
+viaje en esta región, la obligación mordiente no es «explica tu IA», es «demuestra cómo formaste ese
+precio»** — y eso se contesta con trazabilidad de la petición contra el contrato publicado, es decir, con
+el contenedor de especificación delante.
+
+**Oportunidad, nombrada:** **inventario de peldaño como entregable de auditoría de precio**. Se construye con
+`OpenAPITools/openapi-generator` (Apache-2.0) sobre el contrato vendorizado, y lo que se vende no es la
+migración: es **la prueba de qué versión del contrato respondió a qué petición**, que es exactamente el
+documento que pide un regulador de precio. Se vende al **integrador** y al **retailer de viaje**, no al GDS.
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -5752,6 +5783,40 @@ de competir por una reserva.
 **capa de visibilidad para hotel independiente** (dato estructurado y atribuible que un agente pueda citar).
 Base: `motis-project/motis` (MIT) para enrutado y `petoc/gbfs` (MIT, cliente **y servidor**) para republicar.
 
+
+#### Añadido 2026-12-14 (pasada 65) — posicionamiento en el plano del CONTENEDOR DE ESPECIFICACIÓN
+
+**EMEA ES el emisor de este plano, y por eso esta pasada se mide aquí.** El corpus entero —184 commits, 40
+APIs de viaje en dos serializaciones— es de **Amadeus IT Group SA, Madrid**, leído de su propio fichero de
+licencia (`Copyright (c) 2017 Amadeus IT Group SA`, MIT, 1.092 B, `ffbb9a8778bf`). El segundo emisor medible
+es **Duffel** (Reino Unido), con cliente oficial MIT y cliente Go de tercero Apache-2.0. El tercero es
+**NS**, el ferrocarril neerlandés, a través de `r-huijts/ns-mcp-server` (MIT). ⇒ **De los tres emisores de
+contrato legible por máquina que este plano tiene en todo el mundo, LOS TRES SON EMEA.**
+
+🔴 **Y el dato incómodo de la región: su artefacto canónico está ARCHIVADO desde el 2024-09-30 y tiene 43
+estrellas.** La especificación abierta del mayor GDS del planeta está congelada y casi nadie la mira,
+mientras **31 de sus 40 APIs siguen sirviéndose en `swagger: "2.0"`**.
+
+**Regulación, y aquí sí muerde, con fecha de hace doce días.** La **Ley de IA de la UE** aplica
+**transparencia por el artículo 50 desde el 2026-08-02**, y **el deber de etiquetado del artículo 50(2)
+alcanza a los sistemas YA EN EL MERCADO desde el 2026-12-02**. El **Digital Omnibus**, Reglamento **(EU)
+2026/1744**, adoptado en **julio de 2026**, aplazó los plazos de alto riesgo (**2027-12-02** para sistemas
+autónomos del anexo III y **2028-08-28** para IA embebida en productos regulados, según la fuente
+secundaria). Sanciones citadas: **hasta el 3 % del volumen de negocio global**. **La mayoría de la IA de
+viaje NO es de alto riesgo**: asistentes de reserva, chat de OTA y conserjería caen en **transparencia**, no
+en evaluación de conformidad. La Ley alcanza a plataformas de fuera de la UE que sirvan a viajeros europeos.
+**Booking Holdings respalda públicamente el marco.**
+
+**Adopción (secundario).** La **European Travel Commission** da **40 % de europeos** usando IA para
+inspiración, planificación o reserva de viajes en 2026, y **56 % entre los 18-34**. Un estudio de imágenes
+halló que **alrededor de 1 de cada 5 fotos de hotel** en siete destinos estaba generada o fuertemente editada
+con IA, **en su mayoría sin etiquetar** — que es, literalmente, el supuesto del artículo 50(2).
+
+**Oportunidad, nombrada:** **compuerta de etiquetado del artículo 50(2) sobre el catálogo existente**,
+cableada con el detector de peldaño del `Patrón 74` delante: el deber alcanza a lo ya publicado, de modo que
+el entregable no es un modelo nuevo, es **un inventario de lo que ya está en el mercado, qué versión del
+contrato lo sirve y qué pieza de ese contenido es sintética**. Se vende a la OTA y a la cadena hotelera, en
+plazo ya vencido.
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -8388,6 +8453,39 @@ de Asia-Pacífico; **Trip.com (TripGenie)** reporta un crecimiento de volumen as
 de superapp para que un operador asiático sea legible por agregadores y agentes occidentales. Es exportación
 de legibilidad, y el esquema Apache-2.0 ya da los tipos.
 
+
+#### Añadido 2026-12-14 (pasada 65) — posicionamiento en el plano del CONTENEDOR DE ESPECIFICACIÓN
+
+**APAC era la celda que el sobre PRE-DECLARÓ no predecir, y conviene decir qué salió.** Emisor de
+especificación de viaje en la región: **ninguno medible**. El token `japan tourism api` devuelve **UN (1)
+repositorio en todo GitHub**, sin licencia y sin relación con un emisor. Lo que sí existe, y es real, es
+**capa de agente con licencia limpia**: `tczyliu/china-travel-kit` (**MIT**, 1.080 B, `804b634fba69`, 180★,
+dato de viaje receptivo a China *con la fuente marcada*, CLI + API HTTP + MCP) y
+`GongRzhe/TRAVEL-PLANNER-MCP-Server` (**MIT**, 1.065 B, 97★). ⇒ **APAC construye el agente y no publica el
+contrato**, que es la misma posición que North America y la contraria a EMEA.
+
+**Adopción, y es la más alta del mundo (secundario, fragmentos).** Investigación de **Expedia** para APAC
+2026: **79 % de las empresas de viaje ya usan IA** y **97 % prevé usarla**. **Visa** 2026: **49 % de los
+viajeros de la región** usa IA para descubrir destinos. **Agoda** 2026: **33 % de los viajeros indios** ya
+usa IA para planificar. **Booking.com** señala **China e India** como los mercados más fuertes en chat de IA
+para inspiración. En viaje corporativo, el *Business Travel Show Asia Pacific* de **abril de 2026** puso la
+IA en el centro, con **FCM**, **TruTrip** y **Thrust Carbon** entre los finalistas de innovación.
+
+**Regulación: la más fragmentada de las cuatro regiones, y ninguna es de viaje.** **Corea del Sur** — *AI
+Basic Act* **en vigor desde el 2026-01-22**. **Vietnam** — Ley de IA **en vigor desde el 2026-03-01**.
+**Japón** — *AI Promotion Act* de **junio de 2025**. **Taiwán** — *AI Basic Act* aprobada en **diciembre de
+2025**. **Singapur** — voluntario, vía **AI Verify**. **Australia** — sin ley de IA autónoma, pero la
+obligación de transparencia sobre decisiones automatizadas de la *Privacy Act* **entra el 2026-12-10**, es
+decir **hace cuatro días**. **Malasia** — papel de consulta sobre un proyecto de gobernanza de IA del
+**2026-07-10**. 🔴 **HUECO DECLARADO: no se ha identificado NINGUNA regulación de IA específica de viaje en
+APAC** — lo que hay es derecho general de IA y, en China, antimonopolio sobre viaje en línea, que no es una
+regla de IA.
+
+**Oportunidad, nombrada:** **capa de procedencia de dato de viaje, vendida contra la obligación australiana
+de decisión automatizada**, construida sobre `tczyliu/china-travel-kit` (MIT) — que ya marca la fuente de
+cada dato, que es exactamente el campo que esa obligación obliga a poder enseñar. La región tiene la
+adopción más alta y el marco más disperso: el producto es **el mismo agente certificable en cinco
+jurisdicciones**, no cinco agentes.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -11220,6 +11318,52 @@ cobertura.**
 conforme**, usando `petoc/gbfs` (MIT, cliente **y servidor**) y los tipos Apache-2.0 del esquema. **El activo
 regional ya existe y es la comunidad de lectores; lo que falta es el lado que publica.**
 
+
+#### Añadido 2026-12-14 (pasada 65) — posicionamiento en el plano del CONTENEDOR DE ESPECIFICACIÓN
+
+**LATAM: CERO emisores de especificación, y el control intra-región que lo convierte en hallazgo.** La
+obligación 11 de esta KB exige que todo recuento de ausencia vaya con su control dentro de la región, porque
+un cero suelto se lee como *«falta capacidad»* y casi nunca lo es. Aquí está el control, y es contundente:
+
+- **`despegar` = 382 repositorios.** La mayor OTA de la región (Argentina) tiene token grande y **cabeza
+  enteramente de LECTORES**: `Genelopez1511/Webscraping_despegar.com`,
+  `icaroponce/decolar-flights-scraper`, `romecam16/despegarJUnit` (automatización de UI),
+  `api-evangelist/despegar` (perfil de tercero), `nvicentini/LTV_Despegar`. 🔴 **Ninguna de las diez primeras
+  filas lleva licencia. Ninguna es del emisor.**
+- **`rsornellas/cadastur-to-csv` — MIT, 1.074 B, `da97d36b23a7`, 9★.** Herramienta en Go que extrae el
+  **Cadastur**, el padrón oficial de prestadores de servicios turísticos del Ministerio de Turismo de Brasil,
+  **desde su API pública y con paginación**. ⇒ **La región tiene capacidad, tiene licencia permisiva, tiene
+  API pública oficial y tiene quien la lea bien.**
+
+🥇 **`R65-5`, segunda confirmación de `R64-5` con un token distinto: a LATAM no le falta capacidad ni cultura
+de dato abierto — le falta POSICIÓN DE EMISOR.** Se raspa el contrato ajeno; no se publica el propio. La
+pasada 64 lo midió con `ecobici` (498) y bicicletas municipales; esta lo mide con `despegar` (382) y
+distribución aérea. **Dos planos distintos, dos tokens distintos, el mismo reparto de papeles.**
+
+**Y una trampa de token propia de la región, para quien mida esto con vocabulario en castellano:**
+**`turismo api` = 372 y la cabeza es GRAN TURISMO, el videojuego de coches** (`alexpersian/gtsport-api` 37★
+MIT, `gt7coder/grandturismo-srs-proxy` 16★ MIT, `Nenkai/GTAdhocAPI`). **El token en español del sector
+devuelve telemetría de simulador de conducción.**
+
+**Regulación (secundario, fragmentos).** **Perú** tiene la primera ley de IA promulgada de la región — el
+reglamento de la **Ley N.º 31814**, publicado en **septiembre de 2025**, con enfoque por riesgo, prácticas
+prohibidas, supervisión humana obligatoria en alto riesgo y areneros regulatorios. **Brasil**: el proyecto
+integral sigue pendiente, con informe de relatoría en comisión especial de la Cámara y votación posible tras
+las elecciones de **octubre de 2026**. **México**: ley federal de IA aún en discusión en el Senado. El resto
+se apoya en **protección de datos y reguladores sectoriales**; **Argentina, Brasil, Chile, Colombia, Costa
+Rica, México y Perú** han adoptado los Principios de IA de la OCDE.
+
+**Turismo público con IA, que sí se mueve:** **Perú** integró un asistente de viaje con IA en la propia
+plataforma oficial `peru.travel` (MINCETUR / PROMPERÚ); **Chile** anunció el **21 de septiembre** la nueva
+*Chile Travel App* con asistente de IA; **Argentina** anunció un planificador *Visit Argentina* con
+itinerarios personalizados; **Brasil** formalizó en 2026 su programa de transformación digital en turismo.
+**Uruguay** encabeza la adopción empresarial de IA en LAC con **16,5 %** de empresas.
+
+**Oportunidad, nombrada, y es la que la posición de lector hace posible hoy:** **publicar el contrato que la
+región no publica.** Sobre `cadastur-to-csv` (MIT) y el padrón oficial de MTur ya existe el lector; lo que no
+existe es **la especificación OpenAPI 3.x de ese padrón, firmada y versionada**. Es un entregable pequeño,
+permisivo y sin competencia — y convierte a un cliente de la región de **raspador** en **emisor**, que es la
+única asimetría que este plano no sabe cerrar sola.
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -14212,3 +14356,69 @@ la región de cada bloque comprobada caminando HACIA ARRIBA hasta su encabezado 
   Trip.com), que no es una regla de IA; **(3)** el proxy **niega el lote Git LFS** de repositorios fuera del
   conjunto autorizado, de modo que **el contenido** de los 175 feeds de producción no se ha leído, sólo sus
   rutas; **(4)** `gbfs python` (134) y `citibike api` (77) **quedan sin medir salvo su cabeza**.
+
+## Market size — addendum de la pasada 65 (contenedor de especificación de la API de distribución)
+
+**La cifra que ordena este plano no es de dinero: es de REPARTO DE PELDAÑOS DENTRO DE UN SOLO EMISOR.**
+
+| Magnitud | Valor medido | Cómo se midió |
+| --- | --- | --- |
+| Artefactos de especificación del emisor | **40** JSON **+ 40** YAML | `git ls-tree -r HEAD` |
+| En peldaño `swagger: "2.0"` | **31** (77,5 %) | marca del contenedor, leída de los bytes |
+| En peldaño `openapi: 3.x` | **9** (22,5 %): 8× `3.0.0`, 1× `3.0.1` | ídem |
+| En peldaño `openapi: 3.1.x` | **CERO** | ídem |
+| De los 9 en peldaño 3, **nacidos ahí** | **8** | peldaño en la primera revisión de cada fichero |
+| De los 9 en peldaño 3, **migrados** | **1** (`AirlineCodeLookUp_v1`, 2024-02-16) | ídem |
+| Historia del corpus | **184 commits**, 2021-05-04 → **2024-09-30** | `git rev-list --count` |
+| Revisiones clasificadas / **no clasificables** | **150** / **3** | dos denominadores, obligación 2 |
+| Estrellas del artefacto canónico | **43**, y **ARCHIVADO** | `search/repositories` |
+| Gemelos JSON↔YAML que coinciden en peldaño | **39 de 39** (1 sin gemelo) | marca leída en ambos ficheros |
+
+**Tamaño de los tokens del plano, con la cabeza leída:** `openapi` **59.203** (🔴 **cero filas de viaje en la
+cabeza de diez**), `flight search api` **1.274**, `travel mcp server` **665** (cabeza real y permisiva),
+`despegar` **382**, `turismo api` **372** (🔴 Gran Turismo), `duffel` **271**, `openapi travel` **88**,
+`travel api specification` **15**, `hotel property management open source` **15**,
+`japan tourism api` **1**.
+
+**Mercado de IA en viaje (⚠️ SECUNDARIO y sin verificar contra fuente primaria):** **6.200 millones de USD en
+2026** con **28 % de CAGR**, cifra que una fuente atribuye a Statista y que no pude contrastar en Statista.
+**Se publica marcada como no verificada y no se usa para dimensionar ninguna oferta.**
+
+## Regional-insert pointer — pasada 65
+
+**Re-derivado con `assert` y comprobando el nivel `####`, decimoquinta pasada consecutiva.**
+
+| Región | Línea del bloque de la pasada 65 | Nivel | Región derivada caminando HACIA ARRIBA | Dentro del ancla |
+| --- | --- | --- | --- | --- |
+| North America | 2894 | `####` | `### North America` | ✅ |
+| EMEA | 5787 | `####` | `### EMEA` | ✅ |
+| APAC | 8457 | `####` | `### APAC` | ✅ |
+| LATAM | 11322 | `####` | `### LATAM` | ✅ |
+
+**`^## Opportunities by region$` casa EXACTAMENTE 1 vez (línea 560). La subcadena laxa casa 35 veces** ⇒ un
+ancla por subcadena habría corrompido el fichero. **Censo regional 4/4, cero bloques fuera del ancla.**
+
+## Citability & gaps — addendum de la pasada 65
+
+- ✅ **PRIMARIO, leído por bytes y reproducible:** todo el reparto de peldaños, el histórico completo, el
+  commit del salto (`44fccf17`, *«Airline Code Lookup OAS3 correction»*), las dos revisiones no parseables de
+  `HotelSearch_v3` (2022-03-02 y 2022-03-08), los 20 ficheros de licencia con su longitud y su `sha256₁₂`, y
+  el `diff` que identifica **siete espacios en final de línea** como causa del par 1.092/1.085 B. Canal:
+  `git clone --filter=blob:none --no-checkout` + `ls-tree` + `cat-file`. **Cero código de terceros
+  EJECUTADO.**
+- ✅ **PRIMARIO, por API de búsqueda:** los tamaños de token, las estrellas, el estado `archived` y las ramas
+  por defecto (`20.0`, `dev-2.x`, `develop`, `master`, `main`).
+- ⚠️ **SECUNDARIO, fragmentos de búsqueda:** toda cifra de adopción y de mercado de las cuatro regiones, las
+  fechas de la Ley de IA de la UE y del Digital Omnibus **(EU) 2026/1744**, las leyes de IA de Corea del Sur,
+  Vietnam, Japón, Taiwán y Perú, las prohibiciones de *surveillance pricing* de Maryland y Connecticut, y los
+  anuncios de turismo público con IA de Perú, Chile, Argentina y Brasil.
+- 🔴 **HUECOS DECLARADOS, porque un hueco informado es información y el silencio parece cobertura:**
+  **(1)** `G65-1`: **ningún host de emisor ni de regulador resuelve desde este entorno** —décima pasada
+  consecutiva sin fuente primaria—, de modo que **ningún portal de desarrollador (Amadeus, Sabre, Travelport,
+  Expedia) ha sido leído**; **(2)** **no hay regulación de IA específica de viaje identificada en APAC ni en
+  LATAM**, y lo que se presenta como tal en una de las fuentes es derecho general de IA o antimonopolio;
+  **(3)** las 40 especificaciones **YAML** sólo se han medido en su MARCA, no en su contenido — la
+  comparación de las dos serializaciones del mismo valor **queda sin hacer y es la nominación de la pasada
+  66**; **(4)** `gbfs python` (134) y `citibike api` (77) **siguen sin medir** salvo su cabeza, heredado de
+  la 64; **(5)** las fechas del Digital Omnibus **se contradicen entre fuentes** (una da acuerdo provisional
+  el 6-7 de mayo de 2026, otra adopción en julio) y **ninguna se ha contrastado contra el Diario Oficial**.

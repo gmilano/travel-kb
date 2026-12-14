@@ -5304,3 +5304,74 @@ desde este entorno (`G64-1`). **No afirmo aquí ninguna sanción concreta ni el 
 sobre de esta pasada lo pre-declaró así. Mismo sector, mismas bicicletas, misma ciudad —
 **y el único con regulador es el que casi nadie nombra en una conversación de producto.** Ver
 `intel/market.md` → `## Opportunities by region`.
+
+## Pasada 65 — los cimientos del contenedor de especificación, leídos por bytes (2026-12-14)
+
+El corpus de esta pasada es **el histórico `git` de un solo emisor**: `amadeus4dev/amadeus-open-api-specification`,
+**184 commits** del **2021-05-04** al **2024-09-30**, **40 especificaciones JSON + 40 YAML**. Es el corpus
+longitudinal que la nominación de la 64 pedía, con el ejemplo cambiado (el que nombró era GBFS, y GBFS está
+en su propia lista de *medido y no virgen*).
+
+| Repo | Licencia leída (bytes · `sha256₁₂`) | ★ | Rama por defecto | Qué aporta, y el reparo |
+| --- | --- | --- | --- | --- |
+| [`amadeus4dev/amadeus-open-api-specification`](https://github.com/amadeus4dev/amadeus-open-api-specification) | ✅ **MIT** · 1.092 B · `ffbb9a8778bf` (titular *Amadeus IT Group SA*, **2017**) | 43 | `main` | **El corpus.** 40 APIs de viaje en dos serializaciones. 🔴 **ARCHIVADO el 2024-09-30**: la especificación canónica del mayor GDS del mundo **está congelada**. Se lee e importa (MIT), pero no se espera mantenimiento. |
+| [`OAI/OpenAPI-Specification`](https://github.com/OAI/OpenAPI-Specification) | ✅ **Apache-2.0** (insignia) | 31.358 | `main` | La norma contra la que se mide el peldaño. Concesión de patente. |
+| [`swagger-api/swagger-ui`](https://github.com/swagger-api/swagger-ui) | ✅ **Apache-2.0** (insignia) | 29.115 | `main` | Render de la especificación. Acepta ambos peldaños. |
+| [`OpenAPITools/openapi-generator`](https://github.com/OpenAPITools/openapi-generator) | ✅ **Apache-2.0** (insignia) | 26.903 | `master` | Genera SDK desde el contenedor. **Es la pieza que paga el precio de un catálogo en dos peldaños.** |
+| [`Redocly/redoc`](https://github.com/Redocly/redoc) | ✅ **MIT** (insignia) | 26.062 | `main` | Documentación de referencia desde OpenAPI/Swagger. |
+| [`amadeus4dev/amadeus-python`](https://github.com/amadeus4dev/amadeus-python) | ✅ **MIT** · 1.085 B · `2a000f317ab8` (**2018**) | 261 | `master` | Cliente de las APIs *Self-Service*. **Mismo dueño que el corpus y CUERPO DE LICENCIA DISTINTO** — ver `R65-3`. |
+| [`amadeus4dev/amadeus-node`](https://github.com/amadeus4dev/amadeus-node) | ✅ **MIT** · 1.085 B · `2a000f317ab8` (**2018**) | 225 | `master` | Cliente Node. Byte-idéntico al de Python. |
+| [`amadeus4dev/amadeus-java`](https://github.com/amadeus4dev/amadeus-java) | ✅ **MIT** · 1.092 B · `ffbb9a8778bf` (**2017**) | 111 | `master` | Cliente Java. Byte-idéntico **al del corpus**, no al de Python. |
+| [`duffelhq/duffel-api-javascript`](https://github.com/duffelhq/duffel-api-javascript) | ✅ **MIT** · 1.062 B · `af09b8f51184` | 61 | `main` | Cliente oficial de Duffel (emisor EMEA, Reino Unido). |
+| [`airheartdev/duffel`](https://github.com/airheartdev/duffel) | ✅ **Apache-2.0** · 11.358 B · `cfc7749b96f6` | 15 | `main` | Cliente Go de Duffel, de **tercero**, con concesión de patente. |
+| [`OAI/sig-travel`](https://github.com/OAI/sig-travel) | 🔴 **SIN FICHERO DE LICENCIA** | 10 | `main` | El grupo de trabajo de viaje **de la propia OpenAPI Initiative**. **Se lee, NO se importa.** |
+| [`traveltime-dev/traveltime-openapi-specification`](https://github.com/traveltime-dev/traveltime-openapi-specification) | 🔴 **SIN FICHERO DE LICENCIA** | 0 | `master` | Un **emisor** publicando su propia especificación **sin licencia alguna**. Es justo el artefacto que un estudio querría vendorizar, y es el que no puede. |
+
+**Doce filas, doce repositorios reales. 12/12 verificadas VIVAS con `git ls-remote` DESPUÉS de escribirlas.**
+Dos controles negativos inventados mueren (`gmilano/este-repo-no-existe-control-negativo`,
+`anthropic-travel/control-negativo-2`), de modo que la verificación discrimina.
+
+### `R65-3` — la hashabilidad de MIT DENTRO de un mismo dueño se parte por ESPACIOS EN FINAL DE LÍNEA
+
+La flota venía midiendo hashabilidad **entre dueños**, donde el titular dentro del texto siempre domina y
+explica cualquier desacuerdo. Esta pasada mide por primera vez **un mismo dueño con dos cuerpos**:
+
+| Fichero | Bytes | `sha256₁₂` | Año del titular |
+| --- | --- | --- | --- |
+| `amadeus-java/LICENSE` **=** `amadeus-open-api-specification/LICENSE` | 1.092 | `ffbb9a8778bf` | 2017 |
+| `amadeus-python/LICENSE` **=** `amadeus-node/LICENSE` | 1.085 | `2a000f317ab8` | 2018 |
+
+🥇 **La causa, leída con `diff` sobre los bytes: los 7 bytes de diferencia NO son el año** — «2017» y «2018»
+miden lo mismo— **son SIETE ESPACIOS EN FINAL DE LÍNEA** (`…sociated ` frente a `…sociated`,
+`… limitation the ` frente a `… limitation the`). ⇒ **Dentro de un dueño, MIT no se parte por el campo por
+proyecto: se parte por espacio en blanco invisible.** 🔴 **Y la normalización que esta flota arrastra desde la
+pasada 59 —CRLF→LF, obligación 10— NO TOCA ese eje**, por lo que lleva seis pasadas cantando «coinciden
+13/13» sobre el eje equivocado. **Donde la flota mide finales de línea, debe medir además finales de LÍNEA
+CON ESPACIOS.** Aquí crudo y LF coinciden **20/20**: ningún CRLF en todo el corpus.
+
+🥇 **Y el cúmulo más grande de longitud-igual/hash-distinto que esta KB ha publicado: CINCO ficheros MIT en
+exactamente 1.065 B con CINCO hashes distintos** — `52c0f5b1820f` (*Altmatter*, 2025), `971c514b8546`
+(*GongRzhe*, 2025), `ab5109aafdb8` (*R.Huijts*, 2024), `83373688918f` (*Peerasee…*, 2026), `f7b70afaf3b7`
+(*TourMind*, 2026). La longitud coincide porque las líneas `Copyright (c) AAAA <titular>` miden igual por
+casualidad. **Quinta vez que la flota debe recordarse que una longitud medida es una INSTANCIA, nunca una
+constante** (`G65-2`).
+
+### `R65-4` — sexta causa de desacuerdo insignia/blob: el fichero es un AVISO o un PUNTERO, no la PLANTILLA
+
+Dos plataformas centrales del plano llevan insignia **`NOASSERTION`** y **ambas son copyleft de verdad**:
+
+| Repo | Insignia | Fichero leído | Bytes · `sha256₁₂` | Lo que dicen los bytes |
+| --- | --- | --- | --- | --- |
+| [`odoo/odoo`](https://github.com/odoo/odoo) | `NOASSERTION` | `LICENSE` | 43.529 · `abc09dad5f84` | *«Odoo is published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3»* + **puntero** a `COPYRIGHT` ⇒ **LGPL-3.0** |
+| [`opentripplanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) | `NOASSERTION` | `LICENSE` | 2.195 · `c06d1c949652` | El **AVISO** LGPL (*«This program is free software…»*), no el texto de la licencia ⇒ **LGPL-3.0** |
+
+🥇 **El mecanismo, y vale para toda la flota: un escáner casa PLANTILLAS. Una declaración de licencia
+jurídicamente perfecta que no sea el texto canónico —un aviso, una frase en prosa, un puntero a otro
+fichero— sale `NOASSERTION` aunque no haya la menor duda legal.** ⇒ **`NOASSERTION` lleva ya SEIS causas en
+esta flota y esta falla PERMISIVAMENTE**: quien lea la insignia como *«licencia desconocida, probablemente
+inocua»* se mete **LGPL-3.0** en el entregable. **Léase el blob, en las dos direcciones, siempre.**
+
+**Rama por defecto que no es `main` ni `master`, cuarta y quinta de la flota:**
+`opentripplanner/OpenTripPlanner` = **`dev-2.x`** y `Qloapps/QloApps` = **`develop`**, que se suman a
+`odoo/odoo` = **`20.0`** (confirmada aquí otra vez), `bagisto` = `2.5` y `unopim` = `3.x` que midió `retail`.
+**Un `git clone` que asuma `main` falla en cinco repositorios centrales de este sector.**
