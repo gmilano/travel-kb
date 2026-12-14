@@ -9162,3 +9162,299 @@ restrictivo, sino PROPAGANTE— que es el único régimen capaz de distinguir «
   cerrada**, y las dos alternativas permisivas (`TelivityAI/haip` 66★, `Kamra-PMS/kamra-pms` 137★) están
   **dos órdenes de magnitud más abajo.** **El ranking por popularidad y el ranking por usabilidad están
   invertidos.**
+
+## 439. `R58-1` queda REFUTADO en la dirección que importa: el deber NO cae al atravesar un modelo, SUBE — y la causa es arquitectónica, no jurídica — 2026-12-14, pasada 59
+
+La nominación de la 58 pidió esto: **un plano, un permiso de contenido con atribución obligatoria, y dos
+poblaciones que entregan ese contenido a una persona —(i) VERBATIM y (ii) TRANSFORMADO por un modelo—
+censando cuántas propagan autoría y licencia HASTA LA SALIDA.** Plano elegido: **el contenido de
+OpenStreetMap bajo `ODbL-1.0`**, elegido porque **es el único permiso de este sector que nombra
+explícitamente la salida transformada**: su §4.3 ata la atribución a la ***Produced Work***, o sea **a lo
+que el usuario ve, no a la base**. ⇒ **Jurídicamente las dos poblaciones DEBEN citar; la pregunta era si
+la práctica lo hace.** **50 repositorios clasificados por ÁRBOL y leídos por bytes.**
+
+| Estrato | n | Propagan **en la salida** | Dejando-uno-fuera | Sólo en fichero de DATO | Vía capa de mapa |
+|---|---|---|---|---|---|
+| **V — entrega VERBATIM** | **16** | **5 (31 %)** | **27 %..33 %** | 1 | 1 |
+| **T — entrega TRANSFORMADA por un modelo** | **21** | **11 (52 %)** | **50 %..55 %** | 0 | 1 |
+| **S — destinatario = otro programa** | **13** | **6 (46 %)** | **42 %..50 %** | 1 | 0 |
+
+**Controlado por añada** (sólo repositorios con último *push* en 2026, porque **los 7 anteriores a 2026
+propagan CERO**): **V 42 % (36..45) · T 58 % (56..61) · S 50 % (45..55)**. 🥇 **La dirección sobrevive a las
+dos pruebas que sellé: umbral por potencia (los tres estratos pasan n ≥ 8) y dejar-uno-fuera.** 🔴 **`T` y
+`S` se solapan ⇒ NO se ordenan entre sí y ese cociente no se publica.**
+
+🥇🥇 **`R59-1`: la propagación no la gobierna quién redistribuye, sino QUIÉN ESCRIBIÓ LA PETICIÓN.** Y lo
+sostienen **dos deberes independientes medidos sobre el mismo corpus**: la atribución de la `ODbL` y la
+**política de uso de Nominatim**, que exige `User-Agent` propio. **Ordenan igual: V 38 % · T 81 % ·
+S 92 %.** Un visor **delega la petición en un widget de mapa** y no discharga ninguno de los dos; un
+transformador **no puede delegarla** —un modelo no llama a una capa de Leaflet—, así que escribe el
+cliente HTTP, y **al escribirlo pone el `User-Agent` y pone la atribución**. ⇒ **La conformidad del brazo
+transformado es SUBPRODUCTO DE LA ARQUITECTURA.** **Dos deberes de naturaleza distinta —uno civil, debido
+al titular; otro contractual, debido al operador del servicio— con el MISMO predictor: no son dos
+síntomas de una norma, son dos síntomas de un FICHERO.**
+
+🔴🔴 **Y el confusor que esto NO elimina, pegado al hallazgo, porque invalida el diseño que pedí:
+16 de los 21 artefactos `T` llevan TAMBIÉN capa de mapa.** Mis dos poblaciones **no son disjuntas en el
+mecanismo de entrega**: el brazo transformado *también* entrega verbatim, por el mapa, en la misma
+pantalla. ⇒ **El 2×2 limpio que pedía la nominación NO ES REALIZABLE EN ESTE PLANO**, y es un resultado
+sobre el DISEÑO, no sobre el dato. 🥇 **Es la observación de la 58 —*un agente cambia de categoría a mitad
+de tubería*— medida en el reparto de los artefactos, no deducida: aquí no cambia a mitad de tubería,
+**es las dos cosas a la vez y en la misma vista**.
+
+## 440. La autopsia de los que SÍ propagan, que es donde estaba el hallazgo vendible — 2026-12-14, pasada 59
+
+Obligación 1 de la 58: *en toda predicción, listar las excepciones y buscarles la propiedad común.* Los
+**11 propagadores de `T`** no comparten *transformar*. Comparten **tener un SITIO CON NOMBRE donde cabe la
+procedencia**:
+
+- **Catálogo i18n** — `liketrek/TREK` (`shared/src/i18n/az|de|…`), `Calyptra` (`lib/l10n/app_de.arb`,
+  `app_en.arb`), `KhanbalaRashidov` (`mobile/lib/src/i18n/strings.dart`).
+- **Esquema de respuesta** — `fuseai-fellowship/Travya` (`backend/app/schemas/maps.py`), `TREK`
+  (`shared/src/ferratas/ferratas.schema.ts`).
+- **Módulo de créditos** — `notetuwu/trip-planner`: `web/src/settings/credits.ts` **y además**
+  `web/src/export/offline-map.ts` **y** `web/src/trip/chat-review.ts`. 🥇 **El mismo dato de procedencia en
+  los TRES caminos de salida: pantalla, exportación y repaso de la conversación. Es el `provenance
+  carrier` del `Patrón 65`, implementado, por un repositorio de UNA estrella.**
+- **Fichero de avisos** — `TREK` (`NOTICE.md`), `orofarne/scenic-routing-mcp` (`NOTICES` +
+  `internal/format/attribution.go`, un módulo entero).
+- **Definición de herramienta** — `cyanheads`: la atribución **es un campo del `*.tool.ts`**, o sea
+  **viaja al modelo dentro del contrato**.
+
+**Y los que no propagan son plugins de WordPress, apps GTK y pilas de `docker-compose`: no tienen dónde
+ponerlo.** 🥇 **`R59-1` reformulado para una revisión de arquitectura: si en el diseño no existe un módulo
+cuyo nombre contenga `credits`, `attribution` o `notices`, el deber no se está cumpliendo — se está
+delegando.** Sólo **11 de 50** repositorios tienen un fichero así.
+
+## 441. `R59-3`: el hueco de la licencia lo ocupa el permiso de LO QUE EL REPOSITORIO DISTRIBUYE — y la confirmación es la excepción — 2026-12-14, pasada 59
+
+**El texto de la `ODbL-1.0` aparece en UNO de los 50**, y el listado crudo de la ausencia va al lado del
+recuento (obligación 2): las dos únicas rutas de todo el corpus son
+`Aruvaro-Chulvi_OFFLINED: licenses/LICENSE_ODbL-1.0.STUB.txt` y
+`Aruvaro-Chulvi_OFFLINED: licenses/LICENSE_OpenStreetMap data_odbl-10.txt`.
+
+**Y ese uno es, exactamente, el único que DISTRIBUYE el contenido**: una aplicación sin conexión que
+embarca mapas, Wikipedia vía Kiwix y GeoNames. Su `licenses/` tiene **67 ficheros**, un `INVENTORY.md` y
+un `ATTRIBUTION.md` con **titulares separados** (OpenStreetMap ODbL 1.0, **OpenSeaMap** ODbL 1.0,
+Wikipedia CC BY-SA 4.0, **GeoNames CC BY 4.0**) y la instrucción operativa
+*«si distribuyes tiles derivados (ej. PMTiles) debes mantener esta atribución visible en la interfaz del
+mapa (control de atribuciones o pie de página)»*.
+
+🥇🥇 **`R59-3` REFINA `R58-2` y le quita la generalización.** La 58 midió espejos de Wikivoyage y concluyó
+*«en un espejo, el fichero LICENSE tiende a contener el permiso del DATO»*. Aquí **49 de 50 contienen sólo
+el permiso del CÓDIGO.** ⇒ **La ley no es «en un espejo»: el hueco de la licencia lo ocupa el permiso de
+aquello que el repositorio ENTREGA.** Un espejo entrega contenido; un consumidor de OSM entrega **código**
+y consulta el contenido **en vivo**, así que el permiso del contenido **no llega nunca al repositorio**.
+**El único que embarca el dato es el único que trae su licencia — y trae las siete.**
+
+🔴 **La lección comercial, incómoda y repetida:** el artefacto con mejor gobierno de procedencia del plano
+**es propietario, con EULA** (`LICENSE_Offlined_EULA.txt`). **Cuarta pasada consecutiva en que el mejor
+redactado es el que no se puede importar.** Se copia la ESTRUCTURA, no el código.
+
+## 442. CINCO fallos de sonda en una pasada, y lo que separa a los que movieron cifras de los que no — 2026-12-14, pasada 59
+
+Esta pasada encontró **cinco** defectos en su propio instrumento. Se publican todos, con su efecto medido,
+porque la diferencia entre ellos es la lección:
+
+| # | Defecto | ¿Movió el recuento? |
+|---|---|---|
+| **(a)** | **Asimetría**: la superficie se medía sólo sobre rutas del árbol mientras el modelo se medía sobre árbol **+ manifiesto** ⇒ una app de `streamlit` declarada en `requirements.txt` no tenía superficie | **Sí** |
+| **(b)** | Un `.css`/`.html` **de documentación** contaba como superficie de usuario ⇒ servidores MCP clasificados como V o T (`ni-c/osm-mcp`, `orofarne/scenic-routing-mcp`) | **Sí** |
+| **(c)** | **Ruido binario**: `odbl` insensible a mayúsculas aparece por azar dentro de un PNG comprimido (`oDbl` y ` odbL`, los dos en CAPTURAS DE PANTALLA) | No: sólo el locus |
+| **(d)** | 🥇 **Contención léxica: `odbl` es subcadena de `DynamoDBLimit`.** `AWSDynamoDBLimitKey` en un `vendor/` de OpenTelemetry | No: sólo el locus |
+| **(e)** | El informe **imprimía los 4 primeros locus por orden alfabético** ⇒ en `liketrek/TREK` salieron cuatro ficheros de prueba y **di una falsa alarma sobre el repositorio más grande del plano** | No: el dato estaba bien, **el informe no** |
+
+**(a) y (b) juntos movieron 10 de 50 filas (20 %)**; **(c), (d) y (e) movieron CERO veredictos.** 🥇 **La
+lección no es «cinco defectos»: es que los defectos de CLASIFICACIÓN mueven cifras y los defectos de
+DETECCIÓN movieron sólo precisión — porque los repositorios conformes dejan la huella en varios sitios a
+la vez, y basta con uno.** 🔧 **Obligación nueva: un defecto de sonda se publica con su EFECTO MEDIDO
+sobre el recuento, no sólo con su descripción. «Encontré un fallo» sin el delta es una confesión, no un
+dato.**
+
+⚠️ **Y el (e) merece su propio aviso, porque es el modo de fallo más barato de cometer:** di por sospechoso
+el repositorio de **16.308★** porque mi propia salida truncaba a cuatro rutas. **`TREK` propaga
+perfectamente**: `NOTICE.md`, i18n en todos los idiomas, esquema y config de teselas. 🔧 **Un informe que
+trunca tiene que DECIR que trunca.**
+
+## 443. El límite que mi propia regla sellada no puede ver: el gobierno por DOCUMENTO — 2026-12-14, pasada 59
+
+Mi sobre definió *propagar* como **«el permiso o la autoría aparecen EN LA SALIDA»** y excluyó
+explícitamente **«el README, el badge y el fichero LICENSE»**. La regla se aplicó bien. **Pero su efecto es
+que `Aruvaro-Chulvi/OFFLINED` —el artefacto con mejor gobierno de procedencia de todo el plano— puntúa
+`NO`**, porque su atribución vive en `licenses/ATTRIBUTION.md`.
+
+🥇 **No lo publico como bug sino como LÍMITE del instrumento, que es lo honesto: la regla mide quién pone
+la cadena en el CAMINO DE EJECUCIÓN, y hay una forma legítima de cumplir —el documento de atribución de un
+producto que se empaqueta aparte— que por construcción cae fuera.** ⇒ **La columna de gobierno se publica
+AL LADO, nunca sumada:** **V 3/16 · T 5/21 · S 3/13**, **11 de 50 en total**. 🔧 **Obligación: cuando una
+definición sellada excluye una categoría por diseño, la categoría excluida se cuenta aparte y se publica
+en la misma tabla. Si no, el instrumento castiga sistemáticamente a la mejor práctica y nadie lo nota.**
+
+## 444. `R59-2`: en un token corto la contaminación es por CONTENCIÓN, no por homonimia — 2026-12-14, pasada 59
+
+`59-P8` predijo que `osm` estaría contaminado **y nombró al contaminante: `Open Service Mesh` / `OSM
+MANO`**. **Acierta la contaminación y falla el contaminante.** `osm` devuelve **36.161 repositorios** y lo
+que encabeza no es ningún acrónimo rival: **`louis-e/arnis` 19.072★ Apache-2.0** (*genera cualquier lugar
+del mundo real en Minecraft*), **`j3ssie/osmedeus` 6.689★ MIT** (*motor de orquestación de SEGURIDAD*) y
+**`rchipka/node-osmosis` 4.099★** (*raspador web para NodeJS*). **Los homónimos que nombré existen —
+`openservicemesh/osm` 2.549★, `osm mano` 29 repositorios— y NO APARECEN.**
+
+🥇🥇 **`R59-2`: en un token de cuatro caracteres o menos, lo que rompe el censo no es otro acrónimo IGUAL,
+es una palabra más larga que lo CONTIENE** (`osm`⊂`osmedeus`, `osm`⊂`osmosis`). **Y la misma ley explica el
+defecto (d) de mi sonda: `odbl`⊂`DynamoDBLimit`.** ⇒ **La patología de censo y el fallo de instrumento son
+el MISMO fenómeno a dos escalas**, y eso unifica dos líneas que esta flota llevaba separadas desde `CIF`
+y `OGL`. 🔧 **Corolario operativo: en tokens cortos, fronteras de palabra SIEMPRE — en la búsqueda y en el
+grep.** El nombre largo y acuñado (`openstreetmap`, 508 con *travel*) está limpio, igual que `wikivoyage`
+en la 58.
+
+## 445. Vigésima pasada sin fuente primaria — y los dos canales DISCREPAN sobre la causa — 2026-12-14, pasada 59
+
+`osmfoundation.org`, `www.openstreetmap.org`, `wiki.openstreetmap.org`, `opendatacommons.org`,
+`overpass-api.de` y `nominatim.openstreetmap.org`: **seis anfitriones, cero alcanzables.** `G59-1`.
+
+🥇 **Y el hallazgo de entorno es nuevo y corrige a la 58 por el otro lado:** los dos canales **informan
+causas distintas del mismo bloqueo**. `WebFetch` dice **`getaddrinfo ENOTFOUND`** —que se lee como *«el
+anfitrión no existe»*—; `curl` por el proxy dice **`connect_rejected, HTTP 403 (this session's network
+settings don't allow this host)`**. ⇒ **`ENOTFOUND` nunca fue la verdad: es como `WebFetch` presenta una
+negativa de lista de permitidos.** 🔧 **Toda ausencia de fuente primaria se diagnostica con `curl`, no con
+`WebFetch`, o se publica una causa equivocada.**
+
+🔴 **Y duele como en las dos anteriores, por la misma razón estructural: el objeto de estudio ES un texto
+de licencia.** No he leído **ni el texto de la `ODbL-1.0` en `opendatacommons.org`, ni la página de
+copyright de OpenStreetMap, ni la guía de atribución de la OSMF**. El §4.3, la fórmula
+«© OpenStreetMap contributors» y las condiciones de *no exigir interacción* y *ser legible* **se leen de
+resúmenes de búsqueda**. **Un solo anfitrión en la lista de permitidos convierte el deber central de esta
+pasada de secundario a primario.**
+
+## 446. Resultado del sobre sellado de la pasada 59: 3 aciertos · 3 refutaciones · 3 medios · 1 rama que no se disparó — 2026-12-14, pasada 59
+
+`compose/predictions_pasada59.md`, **9.869 B**, **par de hashes blob `b9452a1cf21a` / cuerpo sin salto
+final `04db32b73827`**, sellado **2026-12-14T07:36Z** **antes de la primera `WebSearch` y de la primera
+llamada a `search/repositories`**, copia fuera del repo **re-verificada byte-idéntica con `cmp`**.
+
+| id | Veredicto | Nota |
+|---|---|---|
+| `59-P1` | 🔴🔴 **REFUTADO en la dirección** | Predije caída; **sube** (31 %→52 %; controlado por añada 42 %→58 %). **El mecanismo sellado —*cuando el modelo redacta, el autor deja de percibir que redistribuye*— es FALSO**, y el sustituto es arquitectónico: `R59-1` |
+| `59-P2` | 🔴 **REFUTADO** | Predije que la cita la pondría **el widget de mapa por defecto**. **10 de los 11 propagadores de `T` la escriben ELLOS** (i18n, esquema, créditos, API); sólo 1 viene de la capa de mapa. **Y 16 de 21 TENÍAN widget al que delegar y no delegaron.** ⇒ **se discharga por DECISIÓN, no por DEFECTO** |
+| `59-P3` | 🔴 **REFUTADO** | Predije `S` el más bajo; **`S` 46 % > `V` 31 %**. Y `S` es el único estrato que **no puede delegar** (0/13 con widget) **y aun así supera a `V`** ⇒ *la incapacidad de delegar no explica la propagación; si la explicara, `S` estaría al 100 %* |
+| `59-P4` | 🟢🟢 **acierta, y de propina da el segundo deber** | La política de uso aparece, **y resulta medible**: `User-Agent` propio en **V 38 % · T 81 % · S 92 %**, **el mismo orden** que la atribución. **Es la pata que sostiene `R59-1`** |
+| `59-P5` | 🟢🟢 **acierta con el MODO exacto** | 20.ª pasada sin primario **y `connect_rejected` HTTP 403, no `ENOTFOUND`**, tal como sellé contra el diagnóstico antiguo. **De propina: los dos canales discrepan** (§445) |
+| `59-P6` | 🟡 **medio: la predicción era INAPLICABLE** | Predije `ODbL` **hashable**; **no hay ni una instancia que medir** (1 de 50, sin pareja) ⇒ **no se puede testar**. Lo que sí: **`AGPL-3.0` hashable (5.ª plantilla)**, **18 longitudes MIT**, **ocho pares misma-longitud/hash-distinto y un TRÍO en 1.068 B**, y **dos blobs que cruzan de pasada** |
+| `59-P7` | 🟢 **acierta, y por encima** | Predije ≥ 25 % de discrepancia árbol-contra-descripción; **44 % (22 de 50)**. 🔴 **Con reserva declarada: mi regla por descripción es un emparejador de palabras clave y parte del 44 % es ruido MÍO** |
+| `59-P8` | 🟡 **medio: mecanismo sí, contaminante no** | Contaminación confirmada (36.161), **homónimo predicho equivocado**, y la corrección es mejor que la predicción: **`R59-2`, contaminación por CONTENCIÓN** |
+| `59-P9` | 🟡 **medio** | Sin segregación regional ✅, pero **no puedo afirmar «≥3 regiones por brazo»: sólo 8 de 50 filas llevan evidencia regional explícita y `S` no lleva NINGUNA** |
+| `59-P10` | 🟢 **la rama indecidible NO se disparó** | Los tres estratos pasan **n ≥ 8** y la dirección aguanta **dejar-uno-fuera** — también bajo el control de añada. **El umbral por POTENCIA que sustituyó al 5 heredado hizo exactamente su trabajo** |
+
+🥇 **El resultado más valioso vuelve a ser un fallo, y esta vez son TRES fallos que apuntan al mismo
+sitio.** `59-P1`, `59-P2` y `59-P3` fallaron **juntos y coherentemente**: los tres presuponían que **la
+percepción del deber** (quién se siente redistribuidor) es lo que gobierna la propagación. **No gobierna
+nada.** Lo que gobierna es **si existe un fichero donde la procedencia quepa**, y eso lo decide la
+arquitectura antes de que nadie piense en la licencia. 🔧 **Obligación: cuando tres predicciones fallan a
+la vez, buscar el SUPUESTO COMPARTIDO antes de escribir tres correcciones. Aquí el supuesto era uno solo y
+las tres caen con él.**
+
+⚠️ **Y la cautela que la 58 pidió sobre celebrar refutaciones: esta pasada NO es mejor por haber fallado.
+Es mejor porque las tres predicciones estaban escritas con su mecanismo, y por eso se pudo ver que
+compartían un supuesto. Un sobre con tres cocientes y sin mecanismos habría dado tres «fallé» y ninguna
+ley.**
+
+### 13. Obligaciones de método que hereda la pasada 60
+
+1. 🔧🔧🔧 **CUANDO VARIAS PREDICCIONES FALLEN A LA VEZ, BUSCAR EL SUPUESTO COMPARTIDO ANTES DE ESCRIBIR
+   LAS CORRECCIONES.** Nueva y es la lección central: `59-P1/P2/P3` eran **un solo error** con tres caras.
+2. 🔧🔧🔧 **TODO RECUENTO DE AUSENCIA CON SU LISTADO CRUDO AL LADO** (heredada de la 57 y de la 58;
+   **tercera pasada consecutiva en que caza un fallo propio**). **Permanente.**
+3. 🔧🔧🔧 **TODO DEFECTO DE SONDA SE PUBLICA CON SU EFECTO MEDIDO SOBRE EL RECUENTO.** Nueva: esta pasada
+   tuvo cinco y **sólo dos movieron cifras**; sin el delta no se distingue el grave del cosmético.
+4. 🔧🔧🔧 **FRONTERAS DE PALABRA EN TODO TOKEN DE ≤4 CARACTERES**, en la búsqueda y en el grep (`R59-2`),
+   **y excluir `vendor/` y `node_modules/`: no son salida de este artefacto.**
+5. 🔧🔧 **CUANDO UNA DEFINICIÓN SELLADA EXCLUYA UNA CATEGORÍA POR DISEÑO, CONTARLA APARTE Y PUBLICARLA EN
+   LA MISMA TABLA** (§443). Si no, **el instrumento castiga a la mejor práctica y nadie lo nota.**
+6. 🔧🔧 **NO CLASIFICAR POR DESCRIPCIÓN** (`R58-3`, replicado al **44 %**). **Y el árbol tampoco basta por
+   regex: 9 de 50 filas hubo que adjudicarlas leyendo el árbol entero, y se declara cuántas.**
+7. 🔧🔧 **PUBLICAR EL PAR DE HASHES** (heredada), **y ahora también COMPARARLO CONTRA PASADAS ANTERIORES**:
+   esta pasada encontró **dos blobs que cruzan de pasada** y eso convierte el histórico en índice.
+8. 🔧🔧 **UMBRAL POR POTENCIA, NO POR EL 5 HEREDADO** (heredada de la 58, **cumplida y funcionó**: n ≥ 8
+   más dejar-uno-fuera, y la rama indecidible no se disparó).
+9. 🔧🔧 **DIAGNOSTICAR LA AUSENCIA DE FUENTE PRIMARIA CON `curl`, NO CON `WebFetch`** (§445): los dos
+   canales informan causas distintas y **`ENOTFOUND` es la presentación equivocada de un 403**.
+10. 🔧 **UN INFORME QUE TRUNCA TIENE QUE DECIR QUE TRUNCA** (defecto (e): una falsa alarma sobre el
+    repositorio de 16.308★ salió de mi propio `[:4]`).
+11. 🔧 **RE-DERIVAR EL PUNTERO REGIONAL** (**9/9**, novena consecutiva, re-derivado con `assert` igualmente)
+    **y verificar el nivel de cabecera: los bloques de pasada de `market.md` van a `####`** (obligación 12
+    de la 58, cumplida).
+12. 🔧 **`timeout` EN TODO CLON Y TODA LLAMADA DE RED** (heredada y cumplida: **50/50 clones terminaron**).
+
+🎯 **NOMINACIÓN PARA LA PASADA 60 — SEPARAR LA ARQUITECTURA DE LA INTENCIÓN, QUE ES EL CONFUSOR QUE ESTA
+PASADA DEJA ABIERTO. 🥇 Nombro la LEY, no el ejemplo:** *un solo plano, un solo deber de procedencia sobre
+el contenido, y dos poblaciones de artefactos que CUMPLEN AMBAS con el deber — (i) las que lo cumplen
+porque su arquitectura les obliga a escribir la petición y (ii) las que lo cumplen DELEGANDO en una
+biblioteca de terceros que trae el cumplimiento por defecto — y medir, en cada una, QUÉ PASA CUANDO SE
+CAMBIA EL PROVEEDOR: si la atribución sobrevive al cambio de capa.*
+**`R59-1` predice que el cumplimiento delegado NO SOBREVIVE y el escrito SÍ, porque uno vive en un valor
+por defecto ajeno y el otro en un fichero propio. Si sobreviven los dos, `R59-1` es una curiosidad de
+medición y lo que de verdad gobierna es la MADUREZ del equipo, no la arquitectura.** 🔴 **Es la pregunta
+que decide si el `Patrón 66` vale para una revisión de arquitectura o es una superstición: hoy afirma que
+el que delega «cumple hoy y deja de cumplir mañana», y eso NO ESTÁ MEDIDO.**
+⚠️ **Ramas indecidibles PRE-DECLARADAS:** (a) **el umbral se fija por POTENCIA sobre el tamaño real del
+plano y se escribe en el sobre antes de contar** (obligación 8, que esta pasada validó); (b) **hay que
+verificar que las dos poblaciones cumplen al MISMO nivel de partida**, o se estará midiendo la diferencia
+de cumplimiento inicial y no la supervivencia; (c) **clasificar escrito-contra-delegado POR ÁRBOL Y POR
+MANIFIESTO antes de mirar la supervivencia**, con la regla escrita, **y declarando cuántas filas hubo que
+adjudicar a mano** (lección propia de esta pasada: la regex sobre el árbol no basta).
+
+⚠️⚠️ **Y la meta-lección, honrada por DECIMONOVENA pasada consecutiva: NOMINAR LA LEY, NO EL EJEMPLO.** La
+58 nombró una forma —*dos poblaciones, verbatim contra transformado*— y dejó libres el plano y el permiso,
+y eso permitió medir un plano virgen (`openstreetmap` 6 · `nominatim` 9 · `overpass` 2 apariciones en 58
+pasadas, **todas como licencia observada en una fila, ninguna como plano de deber**) en vez de relitigar
+uno medido. 🥇 **Y la libertad volvió a pagar, por tercera vez seguida: al no estar atado al ejemplo, pude
+elegir el ÚNICO permiso del sector que nombra explícitamente la salida transformada (`ODbL` §4.3,
+*Produced Work*) — sin esa elección, la pregunta «¿propaga el deber al atravesar una máquina?» no habría
+tenido ni siquiera una respuesta jurídica contra la que contrastar la práctica.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** la **atribución del dato de OpenStreetMap y la propagación hasta
+  la salida (esta pasada, 59)**, el contenido de guía bajo compartir-igual y el hueco de la licencia (58),
+  el permiso del dato aeronáutico y los tres locus (57), la licencia del dato ferroviario británico (56),
+  el padrón de aeronaves civiles (55), la alegación ambiental (54), los derechos del pasajero ferroviario
+  (53), la franja aeroportuaria (52), el intervalo de superficie (51), el intercambio de distribución
+  (50), la habilitación del visitante (49), la clasificación hotelera (48), los derechos del pasajero
+  aéreo (47), el certificado de vacunación (46), el tiempo de conducción (45), la garantía de pago (44),
+  la piscina (43), el objeto perdido (42), el cupo de visitante (41), turismo médico (40), traslado del
+  paciente vivo (39), cupo de peregrinación (38), teleférico (37), sustracción de menores (36), traslado
+  de restos (35), propina (34), seguridad edilicia (33), menor no acompañado (32), devolución de impuesto
+  (31), precio total (30), especie protegida (29), animal vivo (28), pasivo de fidelización (27), ruido
+  aeroportuario (26), compensación por disrupción (25), tiempo compartido (24), dato anticipado de carga
+  (23), franja (22), tributo de pernoctación (21), ancla de confianza (20), crucero (18), custodia de
+  fondos (15), y la unidad regulada / número STR (13).
+- **SATURADOS, no extraer más del nombre:** los heredados (`darwin`, `rail`, `train`, `gtfs`, `OGL`,
+  `AIP`, `CIF`, `TRUST`, `openaip`, `notam`, `aixm`, `aeronautical information`, `travel agent AI MCP`,
+  `travel guide offline`), **y nuevos: `osm` (36.161, encabezado por Minecraft, seguridad y un raspador)
+  y `odbl` (1.345, y el token es subcadena de `DynamoDBLimit`).**
+
+### 🔎 Censo de ruido #153–#157 — un observatorio de incumplimiento, y un token que te contiene
+
+- **#153 — `openstreetmap attribution` = 17 repositorios, y lo que hay NO son artefactos que cumplen:
+  son artefactos que VIGILAN A QUIEN NO CUMPLE.** `matkoniecz/illegal-use-of-OpenStreetMap` **60★**
+  (*documenta casos flagrantes de uso sin la atribución exigida*), **`openstreetmap/tile-attribution`
+  48★ — del propio proyecto**, `osm-fr/attributions` **29★** (*suivi des manques d'attributions*),
+  `grischard/osm-lacking-attribution` **13★ CC0-1.0**, `osmlab/attribution-mark` **5★**. 🥇🥇 **Es una
+  CLASE DE ARTEFACTO que esta flota no tenía nombrada: ni lector ni cumplidor, sino AUDITOR. Y su mera
+  existencia —cinco repositorios, uno de ellos oficial— es la prueba independiente de que el
+  incumplimiento es endémico, medida desde fuera de mi censo.** 🔧 **Buscar el tier AUDITOR es ahora un
+  paso barato en cualquier plano de deber: cuesta una consulta y dice si el deber se incumple de verdad.**
+- **#154 — `openstreetmap attribution missing` = 0 repositorios.** 🔴 **El cero está al lado del 17 a
+  propósito: la misma pregunta, dos redacciones, y una de ellas no encuentra el observatorio entero.**
+  **La formulación del token decide si ves cinco repositorios o ninguno.**
+- **#155 — `osm` = 36.161 y la contaminación es por CONTENCIÓN.** `arnis` **19.072★** (Minecraft),
+  `osmedeus` **6.689★** (seguridad), `node-osmosis` **4.099★** (raspador web). **Los homónimos obvios
+  —`Open Service Mesh` 2.549★, `OSM MANO` 29— NO aparecen.** Es `R59-2`.
+- **#156 — `osm mcp server` = 53 y `nominatim mcp` = 24**, con **mediana de 1★**: una población
+  **nueva, numerosa y sin consolidar**. 🔴 **El más estrellado (`jagan-shanmugam`, 238★) NO propaga la
+  atribución y el de 11★ (`cyanheads`) la lleva en el esquema de la herramienta. El ranking por
+  popularidad y el ranking por gobierno vuelven a estar invertidos**, igual que `QloApps` en la 58.
+- **#157 — `openstreetmap travel` = 508 y `trip planner openstreetmap` = 125**, frente a **`overpass api
+  agent` = 17**. 🥇 **Y en ese 17 hay un GRUPO DE TAREA ACADÉMICA: siete repositorios casi idénticos
+  (`inkle_assignment*`, `multi-agent-tourism*`, todos 0★) de propietarios distintos.** La obligación de
+  `retail` 54 —comprobar propietario en toda fila cuando el token devuelve menos de diez— **se cumplió y
+  encontró algo: el 41 % de esa consulta es una sola tarea entregada siete veces.** **No es oferta: es un
+  aula.**

@@ -11,6 +11,51 @@ updated: 2026-12-14
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+## 2026-12-14 — pasada 59: dieciocho longitudes MIT y un TRÍO en 1.068 B, AGPL-3.0 hashable como quinta plantilla, y DOS identidades de blob que cruzan de pasada
+
+**Lo que se movió en la infraestructura del dato de OpenStreetMap.** Todas las filas **leídas por bytes**
+con `git clone --depth 1 --no-checkout` + `ls-tree` + `cat-file`: **ningún código de terceros ejecutado,
+28.ª pasada consecutiva, es política.** Se publica el **par de hashes** (blob íntegro / cuerpo sin salto
+final), obligación 5. **43 licencias leídas sobre 50 repositorios clonados.**
+
+- 🥇 **Dieciocho longitudes MIT distintas en una pasada** (1.061 · 1.063 · 1.064 · 1.065 · 1.068 · 1.069 ·
+  1.070 · 1.072 · 1.074 · 1.075 · 1.076 · 1.077 · 1.078 · 1.080 · 1.081 · 1.088 · 1.090 · 1.178 B) —
+  **récord de la flota**, la 58 publicó once. **Ocho pares misma-longitud / hash-distinto**, y entre ellos
+  🥇🥇 **un TRÍO en 1.068 B con tres hashes** (`bf16d44fdc2b`, `d29fba5e2752`, `f745162f41de`). ⇒ **La
+  longitud de una MIT no identifica nada, y ya está demostrado con un trío, no con un par.**
+- 🥇 **`AGPL-3.0` es HASHABLE: quinta plantilla.** `Torgh/tripdeck` (4★) y `liketrek/TREK` (16.308★), sin
+  relación, comparten **`0d96a4ff68ad` / 34.523 B**. Lista completa de plantillas hashables: **GPL-3.0,
+  GPL-2.0, MPL-2.0, Apache-2.0, AGPL-3.0**; **MIT nunca**, porque lleva el titular DENTRO del texto.
+  🔴 **Y AGPL-3.0 tampoco es constante:** `Prot10/MyTripPlanner` mide **32.689 B**.
+- 🥇🥇 **Dos identidades que CRUZAN DE PASADA, y eso convierte el histórico de este KB en un índice.**
+  **GPL-3.0 `3972dc9744f6` / 35.149 B** en tres propietarios de esta pasada (`Calyptra-Software`,
+  `Socrapop`, `patricklmarie`) **es el mismo blob que leyó la 58**. **Apache-2.0 `cfc7749b96f6` /
+  11.358 B** en `nirholas/x402-places` **es el blob que la 58 vio compartido entre `Trip-com-Group` y
+  `Kamra-PMS`** — tres propietarios, **tres nombres de fichero**, los mismos bytes.
+- **Apache-2.0 con cuatro longitudes en una pasada** (11.317 · 11.342 · 11.357 · 11.358 B) y **un cuerpo
+  cuyo par coincide consigo mismo** (`cyanheads`: `7915fc5b0477` / `7915fc5b0477`, **sin salto final**).
+- 🔴 **`ODbL-1.0` como fichero de licencia: UNO de 50**, y es el único que **distribuye** el contenido
+  (`Aruvaro-Chulvi/OFFLINED`, con **67 ficheros** en `licenses/`). **`R59-3`: el hueco de la licencia lo
+  ocupa el permiso de LO QUE EL REPOSITORIO ENTREGA** — refina `R58-2` y le quita la generalización.
+- 🔴 **Un aviso PROPIETARIO en un fichero llamado `LICENSE`:** `meleknurb/agentic-trip-planner`, **390 B**
+  de *«All rights reserved»* con badge `NOASSERTION`. Segunda causa de desacuerdo badge/bytes de
+  `retail` 54, **replicada en `travel`**.
+- 🔴 **`wiseman/osm-mcp` (91★) no tiene fichero de licencia**: es el segundo servidor más estrellado del
+  plano y **no se importa**.
+
+### 🔎 `odbl` es subcadena de `DynamoDBLimit` — el fallo de sonda más barato de cazar y el más caro de no cazar
+
+`NERVsystems/osmmcp` trae `vendor/go.opentelemetry.io/otel/semconv/…/attribute_group.go` con
+**`AWSDynamoDBLimitKey`**. Insensible a mayúsculas, **`...moDBLimit...` contiene `oDBL`**. 🥇 **La licencia
+de una base de datos y un límite de DynamoDB comparten cuatro letras.** ⇒ 🔧 **`ODbL` va con FRONTERAS DE
+PALABRA**, y `vendor/` y `node_modules/` **no son salida de este artefacto**. Dos falsos positivos más
+venían de **ruido binario dentro de PNG** (`oDbl` en una captura de `WP-Trip-Summary`, ` odbL` en una de
+`agentic-trip-planner`). 🥇 **Y esto se une con la patología de censo de la misma pasada: `osm` (36.161
+repos) está contaminado por `osmedeus` (6.689★, seguridad) y `node-osmosis` (4.099★, raspador) — no por
+`Open Service Mesh` ni por `OSM MANO`, que existen (2.549★ y 29 repos) y NO aparecen.** ⇒ 🥇🥇 **`R59-2`:
+en un token de cuatro caracteres o menos, la contaminación es por CONTENCIÓN, no por homonimia. Lo que te
+rompe el censo no es otro acrónimo igual: es una palabra más larga que te contiene.**
+
 ## 2026-12-14 — pasada 58: once longitudes MIT, un Apache-2.0 byte-idéntico entre una OTA china y un PMS, y una IDENTIDAD FALSA que sólo el PAR de hashes impide publicar
 
 **Lo que se movió en infraestructura del contenido de guía bajo compartir-igual.** Todas las filas

@@ -8512,3 +8512,77 @@ barato ahora y es una migración después.
 - 🔴 **Familia Kiwix** (5.556★ sumados) — **GPL-3.0 y, sobre todo, OTRO DEBER**: distribución sin conexión
   de archivos ZIM, no publicación de guía. Úsese **como producto**, servido aparte; no como biblioteca
   dentro del entregable.
+
+## Receta 180 — Poner el portador de procedencia EN LA CAPA DE ACCESO AL DATO, que es el único sitio donde esta pasada lo ha visto sobrevivir
+
+**Problema que resuelve.** Un agente de viaje responde *«hay tres refugios a menos de 8 km»* usando
+OpenStreetMap. La `ODbL` §4.3 ata la atribución a la ***Produced Work*** —a lo que el usuario ve— y la
+guía de la OSMF exige que **se vea sin interactuar con el mapa** y que sea **legible**. Si la respuesta
+sale del modelo sin nada pegado, el incumplimiento está **en la salida**, no en el repositorio, y **ningún
+escáner de dependencias lo ve**: la licencia del código es MIT y está perfecta.
+
+**Por qué esta receta y no otra.** Las 50 filas de esta pasada dicen **dónde sobrevive la atribución y
+dónde no**, y el patrón es nítido: sobrevive en **la capa que hace la petición** y en **el sitio con
+nombre** que la recibe. No sobrevive en los artefactos que delegan la petición en un *widget*.
+
+**Montaje concreto, con los repos medidos esta pasada:**
+
+1. **Cliente del dato — aquí nace el portador.** Tómese
+   [`cyanheads/openstreetmap-mcp-server`](https://github.com/cyanheads/openstreetmap-mcp-server)
+   (**Apache-2.0**, 11.317 B verificados por bytes) como referencia: la atribución **es un campo de la
+   definición de la herramienta** (`src/mcp-server/tools/definitions/*.tool.ts`), así que **viaja al
+   modelo dentro del contrato**, no en un comentario. La alternativa en Go es
+   [`NERVsystems/osmmcp`](https://github.com/NERVsystems/osmmcp) (**MIT**, 1.069 B), que **concatena la
+   atribución al texto que devuelve** (`pkg/tools/map_image.go`).
+2. **`User-Agent` propio, en el mismo sitio.** La política de uso de Nominatim lo **exige**, y el
+   permiso sobre el DATO no concede capacidad de SERVIDOR. **El 92 % de los servidores del censo lo fija y
+   sólo el 38 % de los visores**: póngase junto al portador, en el mismo módulo, o se olvidará.
+3. **Módulo de créditos con nombre.** Cópiese la estructura de
+   [`notetuwu/trip-planner`](https://github.com/notetuwu/trip-planner) (**MIT**, 1.064 B):
+   `web/src/settings/credits.ts` **más** `web/src/export/offline-map.ts` **más**
+   `web/src/trip/chat-review.ts` — **el mismo dato de procedencia aparece en los tres caminos de salida**:
+   pantalla, exportación y repaso de la conversación. **Eso es un portador por FRAGMENTO, funcionando.**
+4. **Cadena traducible, no literal incrustado.** `liketrek/TREK` (**AGPL-3.0**, 34.523 B) la lleva en
+   `shared/src/i18n/{az,de,…}` y **en el esquema** (`shared/src/ferratas/ferratas.schema.ts`), más un
+   `NOTICE.md`. `Calyptra-Software/PappusTravelPlanner` la lleva en `lib/l10n/app_de.arb`. 🔧 **Una
+   atribución que no pasa por i18n se rompe en el primer idioma nuevo.**
+5. **Inventario, si se embarca el dato.** Si el entregable **distribuye** teselas, PMTiles o volcados,
+   cópiese la estructura de `licenses/` de `Aruvaro-Chulvi/OFFLINED`: **`INVENTORY.md` + un fichero por
+   titular + `ATTRIBUTION.md`**. 🔴 **Es propietario con EULA: se copia la ESTRUCTURA, nunca el código.**
+
+🥇 **Y la regla de decisión, de una línea: si en el diseño no existe un módulo cuyo nombre contenga
+`credits`, `attribution` o `notices`, el deber no se está cumpliendo — se está delegando en un widget que
+quizá mañana no esté.**
+
+## Patrón 66 — Cómo saber, antes de firmar, si un entregable de viaje va a propagar la procedencia
+
+Esta pasada midió **dos deberes independientes** (atribución `ODbL` y política de uso de Nominatim) sobre
+**los mismos 50 repositorios**, y los dos **ordenan igual**. Eso da una lista de comprobación barata —y
+**predictiva**— para una revisión de arquitectura, porque **no pregunta por intenciones, pregunta por
+ficheros**:
+
+| Señal medida en el árbol | Qué predice | Dato de esta pasada |
+|---|---|---|
+| ¿Existe una capa de acceso al dato **escrita por el equipo** (`geocode.*`, `nominatim.*`, `overpass.*`)? | **La señal más fuerte.** Sin ella no hay dónde poner ni atribución ni `User-Agent` | V (delega en widget) **31 %** vs T/S (cliente propio) **52 % / 46 %** |
+| ¿Se fija un `User-Agent` propio? | **Sustituto barato del gobierno entero**: ordena igual que la atribución | V **38 %** · T **81 %** · S **92 %** |
+| ¿Hay un fichero con nombre (`NOTICE*`, `CREDITS*`, `ATTRIBUTION*`)? | Indica un sitio donde la procedencia **cabe** | Sólo **11 de 50** lo tienen |
+| ¿La atribución pasa por i18n o por un esquema? | Indica que **se mantiene**, no que se escribió una vez | 5 de los 11 propagadores de `T` |
+| ¿El repositorio **embarca** el dato? | Si sí, hace falta **inventario de licencias**, no una línea | **1 de 50**, y es el único con el texto `ODbL` |
+
+⚠️ **Lo que este patrón NO puede decidir, y hay que decirlo en la propuesta:** un artefacto que delega en
+Leaflet o en osmdroid **puede estar cumpliendo perfectamente en ejecución**, porque esas bibliotecas traen
+control de atribución por defecto. **Leer el código fuente mide quién tuvo que ESCRIBIR la cadena, no
+quién cumple.** 🔴 **La diferencia importa en la dirección contraria a la intuición: el que delega cumple
+hoy y deja de cumplir el día que alguien cambie el proveedor de teselas o apague el control, y nadie se
+dará cuenta porque no hay ninguna línea de código que revisar.**
+
+### Qué NO usar, y por qué, de este mismo plano
+
+- 🔴 **`meleknurb/agentic-trip-planner`** — propaga la atribución de OpenStreetMap correctamente **y su
+  propio `LICENSE` son 390 B de *«All rights reserved»***. **Cumple aguas arriba y se cierra aguas abajo.**
+- 🔴 **`wiseman/osm-mcp`** (91★) — **sin fichero de licencia**. Segundo servidor más estrellado del plano.
+- 🔴 **`hyperknot/openfreemap`** (6.709★) — badge `NOASSERTION` **sin resolver por bytes en esta pasada**:
+  no se promete nada sobre él hasta leerlo.
+- 🔴 **`Aruvaro-Chulvi/OFFLINED`** — **el mejor gobierno de procedencia del plano y una EULA propietaria.**
+  **Cuarta pasada consecutiva en que el mejor redactado es el que no se puede importar.**
+- 🔴 **Nominatim** (GPL-3.0) — **no se enlaza**: se despliega como servicio aparte y se consume por HTTP.

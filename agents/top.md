@@ -4981,3 +4981,65 @@ would search for flights in a browser»*. **Es raspado de web de aerolínea decl
 No se recomienda para un encargo sin revisar los términos de uso de cada aerolínea: **la licencia del
 código no concede permiso sobre el sitio del tercero**, que es el mismo error de nivel que esta KB lleva
 cuatro pasadas documentando.
+
+## Añadido 2026-12-14 (pasada 59) — agentes de viaje sobre dato de OpenStreetMap, y la columna que decide no es la licencia ni el permiso: es SI EL EQUIPO ESCRIBIÓ LA PETICIÓN
+
+**Plano: el contenido de OpenStreetMap bajo `ODbL-1.0` y su atribución obligatoria
+«© OpenStreetMap contributors».** 50 repositorios **clasificados por ÁRBOL** y **leídos por bytes**; ningún
+código de terceros ejecutado (28.ª pasada consecutiva, es política). La pregunta de la pasada no es qué
+licencia tiene el agente, sino **si la atribución del dato llega a la salida que ve la persona.**
+
+| Agente | Repo | Licencia (bytes, par de hashes) | ★ | Estrato | ¿Propaga la atribución? |
+|---|---|---|---|---|---|
+| TREK | [liketrek/TREK](https://github.com/liketrek/TREK) | **AGPL-3.0**, 34.523 B `0d96a4ff68ad` / `4df3c306ddda` | 16.308 | T | ✅ **La mejor del plano**: `NOTICE.md` + catálogo i18n (`shared/src/i18n/az,de,…`) + esquema (`ferratas.schema.ts`) + config de teselas |
+| OSM MCP (Jagan) | [jagan-shanmugam/open-streetmap-mcp](https://github.com/jagan-shanmugam/open-streetmap-mcp) | MIT, 1.090 B `9f7282d76597` / `d48ea3a5ce33` | 238 | S | 🔴 **No** — y es el servidor más estrellado del plano |
+| osmmcp | [NERVsystems/osmmcp](https://github.com/NERVsystems/osmmcp) | MIT, 1.069 B `59406b478251` / `6ef16e3ea8a3` | 33 | S | ✅ `pkg/tools/map_image.go` **añade la atribución al texto que recibe el modelo** |
+| scenic-routing-mcp | [orofarne/scenic-routing-mcp](https://github.com/orofarne/scenic-routing-mcp) | MIT, 1.072 B `5970ed5a6c73` / `061c037a4d73` | 14 | S | ✅ `NOTICES` + `internal/format/attribution.go` — **un módulo dedicado** |
+| openstreetmap-mcp-server | [cyanheads/openstreetmap-mcp-server](https://github.com/cyanheads/openstreetmap-mcp-server) | **Apache-2.0**, 11.317 B `7915fc5b0477` / `7915fc5b0477` | 11 | S | ✅ **La atribución es un CAMPO DE LA DEFINICIÓN DE LA HERRAMIENTA** (`*.tool.ts`) |
+| TravelMore | [antocorr/TravelMore](https://github.com/antocorr/TravelMore) | MIT, 1.080 B `5c436a1572e6` / `e374a2a9b81a` | 18 | T | ✅ `server/src/services/geocode.ts` + `client/src/components/MapPanel.tiny.js` |
+| trip-planner | [notetuwu/trip-planner](https://github.com/notetuwu/trip-planner) | MIT, 1.064 B `1989433e7d2a` / `a61b51d1dc46` | 1 | T | ✅ **`web/src/settings/credits.ts` + llega a la EXPORTACIÓN y al repaso del chat** |
+| Travya | [fuseai-fellowship/Travya---Agentic-AI-Powered-Travel-Companion](https://github.com/fuseai-fellowship/Travya---Agentic-AI-Powered-Travel-Companion) | MIT, 1.178 B `750f6b00c410` / `23cc2ab7bdeb` | 4 | T | ✅ **`backend/app/schemas/maps.py` — campo de ESQUEMA de respuesta** |
+| ai-travel-platform | [KhanbalaRashidov/ai-travel-platform](https://github.com/KhanbalaRashidov/ai-travel-platform) | MIT, 1.088 B `8dc81b08e829` / `5fa5259b2357` | 4 | T | ✅ `services/connectors/poi/overpass.go` + `i18n/strings.dart` |
+| Wayfare | [iampopovich/Wayfare](https://github.com/iampopovich/Wayfare) | MIT, 1.078 B `234f2c7a268a` / `104a66f6fe20` | 3 | T | ✅ `src/frontend/views/HomeView.vue` |
+| JeenyChatbot | [anaskasasbeh/JeenyChatbot](https://github.com/anaskasasbeh/JeenyChatbot) | MIT, 1.075 B `dd2a7607ffd8` / `ba4507c65d95` | 3 | T | ✅ `jeenychatbot/geocoding.py` — árabe jordano ⇒ **EMEA** |
+| PappusTravelPlanner | [Calyptra-Software/PappusTravelPlanner](https://github.com/Calyptra-Software/PappusTravelPlanner) | **GPL-3.0**, 35.149 B `3972dc9744f6` / `8b1ba204bb69` | 16 | T | ✅ `lib/l10n/app_de.arb` + `app_en.arb` — **cadena TRADUCIBLE de interfaz** |
+| openplaces | [danielbacsur/openplaces](https://github.com/danielbacsur/openplaces) | MIT, 1.070 B `bcd4f6417fe6` / `b6a975f4f218` | 15 | T | 🔴 **No** — se presenta como alternativa a Google Places |
+| landnotes | [Zulko/landnotes](https://github.com/Zulko/landnotes) | MIT, 1.061 B `e439e23a42af` / `e439e23a42af` | 34 | T | 🔴 **No** |
+| osm-mcp (wiseman) | [wiseman/osm-mcp](https://github.com/wiseman/osm-mcp) | **sin fichero de licencia** | 91 | V/S límite | 🔴 **No** — y **sin licencia no se importa** |
+
+**15 filas reales, de un corpus de 50 clasificado entero.** No hay fila de ejemplo ni de cabecera: si
+hubiera encontrado tres habría escrito tres. Las 35 restantes están en el censo de `intel/trends.md`.
+
+### 🥇 El hallazgo: la propagación NO depende de quién redistribuye, sino de QUIÉN ESCRIBIÓ LA PETICIÓN
+
+| Estrato | n | Propagan en la salida | Dejando-uno-fuera | Fijan `User-Agent` propio |
+|---|---|---|---|---|
+| **V — entrega VERBATIM** (visor de mapa, app de escritorio, plugin) | 16 | **5 (31 %)** | 27 %..33 % | **6 (38 %)** |
+| **T — entrega TRANSFORMADA por un modelo** | 21 | **11 (52 %)** | 50 %..55 % | **17 (81 %)** |
+| **S — destinatario = otro programa** (servidor MCP) | 13 | **6 (46 %)** | 42 %..50 % | **12 (92 %)** |
+
+🔴 **Yo había sellado lo contrario.** El sobre predijo que la cita **CAERÍA** al pasar por un modelo.
+**Sube**: 31 % → 52 %, y **controlado por añada** (sólo repos con último *push* en 2026) **42 % → 58 %**,
+con los rangos de dejar-uno-fuera **sin solaparse**. **`T` y `S` sí se solapan ⇒ no se ordenan entre sí.**
+
+🥇🥇 **`R59-1`, y lo sostienen DOS deberes independientes medidos sobre el mismo corpus:** la atribución de
+la `ODbL` y la **política de uso de Nominatim** (que exige `User-Agent` propio) **ordenan igual: V < T ≤ S.**
+**La variable no es *transformar* — es tener una CAPA DE ACCESO AL DATO ESCRITA EN CÓDIGO.** Un visor
+delega la petición en un *widget* de mapa y no discharga ninguno de los dos deberes; un transformador
+**no puede delegarla** (un modelo no llama a una capa de Leaflet) y por eso escribe el cliente HTTP, y al
+escribirlo pone el `User-Agent` y pone la atribución. **La conformidad le sale de SUBPRODUCTO DE LA
+ARQUITECTURA, no de virtud.**
+
+🔴 **Y el confusor que esto NO resuelve, declarado:** **16 de los 21 artefactos `T` también llevan capa de
+mapa.** Mis dos poblaciones **no son disjuntas en el mecanismo de entrega**: el brazo transformado
+*también* entrega verbatim por el mapa. **El 2×2 limpio que pedía la nominación no es realizable en este
+plano**, y eso es un resultado sobre el DISEÑO, no sólo sobre el dato.
+
+### 🔴 La fila que no se importa, y esta vez el aviso es al revés
+
+**`meleknurb/agentic-trip-planner` — badge `NOASSERTION`, y su `LICENSE` son 390 B de
+*«Copyright © 2026 … All rights reserved … No permission is granted to copy, modify, distribute»*.**
+**Un aviso PROPIETARIO en un fichero llamado `LICENSE`** — la segunda causa de desacuerdo badge/bytes que
+registró `retail` 54, **replicada en `travel`**. 🥇 **Y lo instructivo es la combinación: propaga
+correctamente la atribución de OpenStreetMap en `static/js/dashboard.js` mientras prohíbe el uso de sí
+mismo.** **Cumple con el titular de aguas arriba y se cierra aguas abajo.** Léase; no se importa.

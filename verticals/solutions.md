@@ -2888,3 +2888,29 @@ el gestor de paquetes y el escáner de dependencias.** 🥇 **Y el control posit
 `AWeirdDev/wikivoyage` declara `license = { file = "LICENSE" }` **más** el clasificador
 `License :: OSI Approved :: MIT` — **un manifiesto que apunta al fichero en vez de repetirlo es la forma
 correcta y no puede contradecirse.**
+
+## Añadido 2026-12-14 (pasada 59) — plataformas sobre dato de OpenStreetMap: lo que se puede personalizar con IA encima
+
+| Plataforma | Licencia | Qué es, y qué se le pone encima |
+|---|---|---|
+| [osm-search/Nominatim](https://github.com/osm-search/Nominatim) | GPL-3.0 | Geocodificación autoalojada. **Se despliega como SERVICIO SEPARADO** y se consume por HTTP: así la GPL no alcanza al entregable del cliente. **Su política de uso exige `User-Agent` propio** — y esta pasada mide que **sólo el 38 % de las apps de visor lo fija** |
+| [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) | BSD-2-Clause | Ruteo. **Permisivo: sí se puede enlazar y entregar cerrado.** La elección por defecto frente a OTP (LGPL) |
+| [osmdroid/osmdroid](https://github.com/osmdroid/osmdroid) | Apache-2.0 | Capa de mapa en Android. **Trae control de atribución**, que es la vía por la que un visor cumple sin escribir una línea |
+| [hyperknot/openfreemap](https://github.com/hyperknot/openfreemap) | NOASSERTION | Alojamiento de teselas sin clave. 🔴 **Badge sin resolver** |
+| [gboeing/osmnx](https://github.com/gboeing/osmnx) | MIT | Análisis de red de calles en Python. **La pieza de análisis permisiva** |
+| [Aruvaro-Chulvi/OFFLINED](https://github.com/Aruvaro-Chulvi/OFFLINED) | EULA propietaria | Distribución sin conexión (mapas + Wikipedia + GeoNames). **No se importa: se copia su `licenses/INVENTORY.md`** |
+
+### El deber que ninguna plataforma de PIM ni de CMS tiene campo para guardar
+
+La `ODbL` §4.3 ata la atribución a la ***Produced Work*** — **a lo que el usuario ve, no a la base de
+datos**. Y la guía de la OSMF (2021) añade dos condiciones que **son de interfaz, no de licencia**: la
+atribución **no puede exigir que la persona interactúe con el mapa para verla**, y tiene que ser
+**legible y comprensible**. 🔧 **Para un encargo esto significa una cosa concreta: el campo «¿con qué
+permiso?» no vive en el PIM ni en el CMS, vive en la CAPA DE ACCESO AL DATO**, que es justo donde los
+artefactos conformes de esta pasada lo han puesto (`geocode.ts`, `nominatim.ts`, `overpass.go`,
+`internal/format/attribution.go`).
+
+⚠️ **Y el deber europeo de transparencia de IA, vigente desde agosto de 2026, se suma SIN FUNDIRSE con
+éste**: *«esto lo ha generado una máquina»* es un deber **regulatorio** debido al usuario; *«estos datos
+son de OpenStreetMap bajo ODbL»* es un deber **civil** debido al titular. **Campos distintos, sitios
+distintos en la interfaz.** Un equipo que los trate como uno solo incumplirá el que no haya entendido.

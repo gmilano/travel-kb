@@ -12,6 +12,47 @@ updated: 2026-12-14
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+## 2026-12-14 — quincuagesimonovena pasada (plano de la ATRIBUCIÓN DE OPENSTREETMAP): el deber NO cae al pasar por un modelo — SUBE, y la causa es arquitectónica
+
+**Lo nuevo de la semana, y refuta lo que yo mismo había sellado.** La nominación de la 58 pedía *dos
+poblaciones que entregan el mismo contenido a una persona —verbatim y transformado por un modelo— y
+censar cuántas propagan autoría y licencia hasta la salida*. El plano elegido es **el contenido de
+OpenStreetMap bajo `ODbL-1.0`**, cuyo permiso es **uno solo en todo el mundo** y cuyo §4.3 ata la
+atribución a la ***Produced Work***, es decir **a lo que el usuario ve**: jurídicamente las dos
+poblaciones deben citar. **50 repositorios clasificados por ÁRBOL y leídos por bytes.**
+
+| Estrato | n | Propagan en la salida | Dejando-uno-fuera | `User-Agent` propio |
+|---|---|---|---|---|
+| **V — entrega VERBATIM** | 16 | **5 (31 %)** | 27 %..33 % | 38 % |
+| **T — entrega TRANSFORMADA por un modelo** | 21 | **11 (52 %)** | 50 %..55 % | 81 % |
+| **S — destinatario = otro programa** | 13 | **6 (46 %)** | 42 %..50 % | 92 % |
+
+🔴🔴 **`59-P1` queda REFUTADO en la dirección.** El sobre predijo caída; mide **subida**, y aguanta el
+**control de añada** (sólo *push* en 2026: **42 % → 58 %**, rangos sin solaparse). **`T` contra `S` sí se
+solapan ⇒ no se ordenan entre sí, y no se publica ese cociente.**
+
+🥇🥇 **`R59-1`: la propagación no la gobierna quién redistribuye, sino quién ESCRIBIÓ LA PETICIÓN.** Dos
+deberes independientes —la atribución de la `ODbL` y la política de uso de Nominatim, que exige
+`User-Agent` propio— **ordenan igual sobre el mismo corpus: V < T ≤ S**. Un visor **delega la petición en
+un widget de mapa** y no cumple ninguno de los dos; un transformador **no puede delegarla** (un modelo no
+llama a una capa de Leaflet), escribe el cliente HTTP, y **al escribirlo pone las dos cosas**. ⇒ **La
+conformidad del brazo transformado es SUBPRODUCTO DE LA ARQUITECTURA, no virtud.**
+
+🔴 **El confusor que esto NO resuelve, pegado al hallazgo:** **16 de 21 artefactos `T` llevan TAMBIÉN capa
+de mapa.** Las dos poblaciones **no son disjuntas en el mecanismo de entrega** ⇒ **el 2×2 limpio que pedía
+la nominación no es realizable en este plano.** Es un resultado sobre el diseño del experimento, y se
+publica como tal.
+
+🥇 **Autopsia de las excepciones, que es la obligación 1 de la 58 y vuelve a pagar:** los 11 propagadores
+de `T` no comparten *transformar*, comparten **tener un SITIO CON NOMBRE donde cabe la procedencia** —
+catálogo i18n (`liketrek/TREK` en az/de/…, `Calyptra` en `app_de.arb`), **esquema de respuesta**
+(`Travya`: `backend/app/schemas/maps.py`), **módulo de créditos** (`notetuwu/trip-planner`:
+`web/src/settings/credits.ts`, y llega a la exportación y al repaso del chat), **fichero de avisos**
+(`NOTICE.md`, `NOTICES`) o **definición de herramienta** (`cyanheads`: la atribución es un campo del
+`*.tool.ts`). **Los que no propagan son plugins de WordPress, apps GTK y pilas de `docker-compose`: no
+tienen dónde ponerlo.** 🔧 **Eso es exactamente lo que el `Patrón 65` llama `provenance carrier`, y aquí
+hay cinco implementaciones reales que copiar.**
+
 ## 2026-12-14 — quincuagesimoctava pasada (plano del CONTENIDO DE GUÍA BAJO COMPARTIR-IGUAL): `R57-1` queda CONFIRMADO con el permiso constante, y su eje real no es espejo-contra-herramienta
 
 **Lo nuevo de la semana, y es el aislamiento que la pasada 57 no pudo hacer.** La 57 publicó `R57-1`

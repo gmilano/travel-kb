@@ -4992,3 +4992,72 @@ sonda, y la segunda consecutiva en que lo detecta un control heredado y no uno m
 nueva: el patrón de licencia tiene que ser `*licen[cs]e*` / `*copying*` como SUBCADENA, no como nombre
 completo** — y el `35.068 B` de este fichero es, de propina, **el GPL-3.0 más corto que ha medido la
 flota.**
+
+## Añadido 2026-12-14 (pasada 59) — la base de OpenStreetMap, y el ÚNICO repositorio del plano que trae el texto de la ODbL
+
+Todas las filas **leídas por bytes** (`git clone --depth 1 --no-checkout` + `ls-tree` + `cat-file`), con el
+**par de hashes** (blob íntegro / cuerpo sin salto final), obligación 5.
+
+| Repo | Licencia (bytes) | ★ | Papel en la pila de viaje |
+|---|---|---|---|
+| [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) | BSD-2-Clause | 8.291 | Motor de ruteo en C++. **La salida permisiva** frente a Nominatim (GPL-3.0) |
+| [gboeing/osmnx](https://github.com/gboeing/osmnx) | MIT | 5.935 | Descarga, modela y analiza redes de calles desde OSM. **Permisivo y de referencia académica** |
+| [osm-search/Nominatim](https://github.com/osm-search/Nominatim) | GPL-3.0 | 4.593 | El geocodificador canónico. **GPL ⇒ se sirve como servicio aparte, no se enlaza** |
+| [osmdroid/osmdroid](https://github.com/osmdroid/osmdroid) | Apache-2.0 | 3.081 | Herramientas OSM para Android. **La opción permisiva en móvil** |
+| [hyperknot/openfreemap](https://github.com/hyperknot/openfreemap) | NOASSERTION | 6.709 | Alojamiento de mapas libre con estilos propios. 🔴 **Badge sin resolver: léanse los bytes antes de prometer nada** |
+| [tilemill-project/tilemill](https://github.com/tilemill-project/tilemill) | BSD-3-Clause | 3.144 | Estudio de diseño cartográfico |
+| [streetcomplete/StreetComplete](https://github.com/streetcomplete/StreetComplete) | GPL-3.0 | 5.192 | Editor de OSM para Android/iOS. **Producto, no librería** |
+| [Aruvaro-Chulvi/OFFLINED](https://github.com/Aruvaro-Chulvi/OFFLINED) | **EULA propietaria** | 60 | 🥇 **El inventario de licencias mejor hecho del plano — y no se importa** |
+
+### 🥇🥇 `R59-3` — el hueco de la licencia lo ocupa el permiso de LO QUE EL REPOSITORIO DISTRIBUYE
+
+**De los 50 repositorios del censo, el texto de la `ODbL-1.0` aparece en UNO.** Listado crudo de la
+ausencia al lado del recuento (obligación 2), entero:
+
+```
+Aruvaro-Chulvi_OFFLINED: licenses/LICENSE_ODbL-1.0.STUB.txt
+Aruvaro-Chulvi_OFFLINED: licenses/LICENSE_OpenStreetMap data_odbl-10.txt
+(fin del listado)
+```
+
+**Y el que lo trae es, exactamente, el único que DISTRIBUYE el contenido** — una app sin conexión que
+embarca mapas, Wikipedia vía Kiwix y GeoNames. Su carpeta `licenses/` tiene **67 ficheros**, un
+`INVENTORY.md` y un `ATTRIBUTION.md` que dice, en castellano: *«© OpenStreetMap contributors — Datos bajo
+ODbL 1.0 … Si distribuyes tiles derivados (ej. PMTiles) debes mantener esta atribución visible en la
+interfaz del mapa»*, **más OpenSeaMap como titular SEPARADO, Wikipedia bajo CC BY-SA 4.0 y GeoNames bajo
+CC BY 4.0.**
+
+🥇 **Esto REFINA `R58-2` y le quita la generalización.** La 58 midió espejos de Wikivoyage y encontró que
+*«en un espejo, el fichero LICENSE tiende a contener el permiso del DATO»*. Aquí, **49 de 50 contienen
+sólo el permiso del CÓDIGO.** ⇒ **La ley correcta no es «en un espejo», es: el hueco de la licencia lo
+ocupa el permiso de aquello que el repositorio ENTREGA.** Un espejo entrega contenido ⇒ aparece el permiso
+del contenido. Un consumidor de OSM entrega **código** y consulta el contenido **en vivo** ⇒ el permiso
+del contenido **no llega nunca al repositorio**. **La confirmación es la excepción**: el único que embarca
+el dato es el único que trae su licencia, y trae **las siete** de todo lo que embarca.
+
+🔴 **Y la lección comercial, incómoda:** el artefacto con mejor gobierno de procedencia de todo el plano
+**es un producto propietario con EULA**. **Por cuarta pasada consecutiva, el mejor redactado es el que no
+se puede importar** (`wginsberg` en la 58, `QloApps` en la 58, `LetsFG` en la 58). **Léase como plantilla
+de redacción; cópiese la ESTRUCTURA, no el código.**
+
+### Longitudes de licencia: dieciocho valores MIT, ocho pares de misma longitud y un TRÍO
+
+**18 longitudes MIT distintas en una sola pasada** (1.061 · 1.063 · 1.064 · 1.065 · 1.068 · 1.069 · 1.070 ·
+1.072 · 1.074 · 1.075 · 1.076 · 1.077 · 1.078 · 1.080 · 1.081 · 1.088 · 1.090 · 1.178 B) — **récord de la
+flota**, la 58 publicó once. **Ocho pares misma-longitud / hash-distinto**, y entre ellos 🥇 **un TRÍO en
+1.068 B con TRES hashes distintos** (`bf16d44fdc2b`, `d29fba5e2752`, `f745162f41de`). ⇒ **La longitud de
+una MIT no identifica nada, y ahora está demostrado con un trío, no con un par.**
+
+🥇 **`AGPL-3.0` es HASHABLE: QUINTA plantilla confirmada.** `Torgh/tripdeck` y `liketrek/TREK` —sin
+relación, 4★ y 16.308★— comparten blob **`0d96a4ff68ad` / 34.523 B**. Confirma la ley de §426 (plantilla
+sin campo por proyecto ⇒ hashable) y **extiende la lista a GPL-3.0, GPL-2.0, MPL-2.0, Apache-2.0,
+AGPL-3.0**. 🔴 **Y AGPL-3.0 TAMPOCO es constante:** `Prot10/MyTripPlanner` mide **32.689 B**. **Toda
+longitud sigue siendo una INSTANCIA.**
+
+🥇🥇 **Dos identidades CRUZADAS ENTRE PASADAS, que es lo más fuerte que ha producido esta sonda:**
+**GPL-3.0 `3972dc9744f6` / 35.149 B** aparece en **TRES** propietarios de esta pasada
+(`Calyptra-Software`, `Socrapop`, `patricklmarie`) **y es el mismo blob que la pasada 58** leyó en
+`k3b/AndroidGeo2ArticlesMap` y `seanpm2001`. **Apache-2.0 `cfc7749b96f6` / 11.358 B** aparece en
+`nirholas/x402-places` **y es el mismo blob** que la 58 encontró compartido entre `Trip-com-Group` y
+`Kamra-PMS`. ⇒ **El par de hashes ya no sólo detecta identidad dentro de una pasada: la detecta ENTRE
+pasadas, y eso convierte el registro histórico de este KB en un índice utilizable.**

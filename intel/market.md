@@ -2701,6 +2701,40 @@ CADENA DE ATRIBUCIÓN.** Compartir-igual obliga a arrastrar autoría y licencia 
 **Huecos declarados de la región:** ninguna fuente primaria; **todas las cifras de adopción y la
 recomendación legislativa federal se leen de resúmenes de búsqueda y de prensa sectorial**, parte de ella
 patrocinada. **El rango 15–50 % es una ponencia y no debe citarse a un cliente como estimación.**
+
+#### Añadido 2026-12-14 (pasada 59) — la atribución del dato de OpenStreetMap, vista desde North America
+
+**Demanda.** Deloitte sitúa el uso de IA generativa para planificar viaje en **cerca de una cuarta parte**
+de los viajeros estadounidenses, con el uso en planificación **triplicado entre 2023 y 2025**. En la
+conferencia Phocuswright de 2026 se puso cifra a la siguiente fase: **los agentes podrían reservar entre
+el 15 % y el 50 % de los billetes aéreos en dos años** —🔴 **una ponencia, no un dato medido**— y **Google
+pasó la reserva hotelera agéntica a pruebas en vivo en Estados Unidos en agosto de 2026**.
+
+**Regulación.** El movimiento principal es **federal y desregulador**: la Casa Blanca publicó en **marzo de
+2026** recomendaciones legislativas para un marco nacional de IA. 🔴 **No hay en esta región ningún deber
+de etiquetado equivalente al europeo**, lo que significa que **el único deber de procedencia exigible a un
+agente de viaje norteamericano que use OpenStreetMap es CIVIL: la `ODbL` y su §4.3.** ⚠️ **Una afirmación
+de guía de la FTC sobre consentimiento para compartir datos con terceros circula en prensa de baja
+autoridad y NO la he podido confirmar contra fuente de la FTC: no se cita.**
+
+**Lo que mide esta pasada aquí.** La única fila del censo con anclaje norteamericano explícito es
+[`cockroachlabs-field/crdb-geo-tourist`](https://github.com/cockroachlabs-field/crdb-geo-tourist)
+(**Apache-2.0**, 18★): una demo GIS de un proveedor de base de datos que busca pubs y cafés con datos de
+OpenStreetMap. **Está en el estrato V y NO propaga la atribución.** 🥇 **Y es la fila más instructiva de la
+región precisamente por ser de un proveedor: una demo corporativa, con licencia permisiva y bien
+mantenida, que un cliente copiaría tal cual — y que arrastra el defecto a producción.**
+
+🔧 **Oportunidad, y es la de mayor margen de las cuatro regiones:** en Norteamérica **el deber de
+procedencia no se lo va a exigir un regulador**, así que **llega tarde y llega por la vía cara: el titular
+del dato o una auditoría de licencias antes de una operación corporativa**. Un encargo que entregue el
+`provenance carrier` de la `Receta 180` desde el primer día **vende prevención, no cumplimiento** — y con
+el ritmo de reserva agéntica que la propia región está anunciando, **el volumen expuesto crece antes que
+la conciencia del problema.**
+
+⚠️ **Cero regional con su control dentro de la región (obligación 8):** no he encontrado **ningún
+repositorio norteamericano del plano en el estrato `S`**. El control es que **`S` no tiene evidencia
+regional en NINGUNA región** (0 de 13): no es una ausencia de Norteamérica, **es que un servidor de
+geocodificación no declara país.** **La ausencia es del INSTRUMENTO, no del mercado**, y así se publica.
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -5348,6 +5382,42 @@ respuesta sin pagar a un intermediario** — y es construible sobre `niebert/wtf
 **Huecos declarados:** ni un solo instrumento normativo leído en primario; **la fecha de agosto de 2026 y
 el contenido de las obligaciones de transparencia salen de material de evento y prensa sectorial**, y las
 cifras de Marriott y Amadeus son **investigación patrocinada por la propia empresa**.
+
+#### Añadido 2026-12-14 (pasada 59) — la atribución del dato de OpenStreetMap, vista desde EMEA
+
+**Regulación, y es la región donde los DOS deberes conviven.** Las reglas de transparencia del **Reglamento
+de IA de la UE entraron en vigor en agosto de 2026**: hay que **avisar cuando el cliente habla con una
+máquina** y **etiquetar el contenido sintético**. ⇒ 🥇 **Sobre el mismo párrafo de salida de un agente de
+viaje europeo conviven dos etiquetas de naturaleza distinta: *«esto lo escribieron estas personas, bajo
+esta licencia»* (`ODbL`, deber CIVIL debido al titular) y *«esto lo ha generado una máquina»*
+(transparencia de IA, deber REGULATORIO debido al usuario). Campos distintos, sitios distintos. Un equipo
+que los funda incumplirá el que no haya entendido.** El Reino Unido mantiene un enfoque más ligero ⇒
+**divergencia regulatoria dentro de la misma región**.
+
+**Mercado.** Las *startups* europeas de IA de viaje levantaron **158 M USD en los tres primeros trimestres
+de 2026**, **más del 20 % de la financiación de riesgo europea declarada del año** en el sector. Booking
+Holdings supera el **70 % de cuota OTA** en Europa y está designada como guardián de acceso. 🔴 **Y el dato
+que importa para este plano: cerca de tres cuartas partes de los hoteles europeos son independientes**, con
+riesgo de quedar **invisibles en las respuestas generadas por IA** — lo que convierte la procedencia del
+dato de lugar en una cuestión **de distribución**, no sólo de cumplimiento.
+
+**Lo que mide esta pasada aquí.** EMEA aporta las dos filas más opuestas del censo:
+[`anaskasasbeh/JeenyChatbot`](https://github.com/anaskasasbeh/JeenyChatbot) (**MIT**, 1.075 B, árabe
+jordano e inglés) **propaga** la atribución en `jeenychatbot/geocoding.py` — **en la capa de acceso al
+dato, exactamente donde `R59-1` predice**; y
+[`Aruvaro-Chulvi/OFFLINED`](https://github.com/Aruvaro-Chulvi/OFFLINED) tiene **el mejor inventario de
+licencias de todo el plano** (67 ficheros, `ATTRIBUTION.md` en castellano con OpenStreetMap, OpenSeaMap,
+Wikipedia y GeoNames como titulares separados) **y es propietario, con EULA**. **La mejor redacción de la
+región es la que no se puede importar.** Añádase `Calyptra-Software/PappusTravelPlanner`, que lleva la
+atribución en `lib/l10n/app_de.arb` — **cadena traducible, no literal incrustado**.
+
+🥇 **Y el observatorio de incumplimiento también es europeo:** `osm-fr/attributions` (**29★**,
+*«suivi des manques d'attributions»*) y `grischard/osm-lacking-attribution` (**13★**). **La región que
+regula el etiquetado es la misma que mantiene el registro de quién no atribuye.**
+
+🔧 **Oportunidad:** EMEA es **la única región donde el entregable se puede vender por obligación legal y no
+por prudencia**, y donde hacen falta **las dos etiquetas a la vez**. Un encargo europeo que separe ambos
+campos en el modelo de datos **desde el primer día** compra barato lo que después es una migración.
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -7801,6 +7871,40 @@ tiene app propia en el censo). 🥇 **Traducción y reutilización multilingüe 
 trabajo que APAC necesita y que el plano NO resuelve**: `nicolas-raoul/transvoyage` (GPL-3.0, 35.121 B)
 traduce artículos entre idiomas y es **el único** del plano que lo intenta — **copyleft, de un solo autor,
 y sin propagación de autoría.**
+
+#### Añadido 2026-12-14 (pasada 59) — la atribución del dato de OpenStreetMap, vista desde APAC
+
+**Demanda, la más alta medida.** Booking.com sitúa en **64 %** la proporción de viajeros de APAC que usan IA
+para planificar. Del lado de la oferta, Expedia Group reporta que **el 79 % de los encuestados ya la usa y
+el 97 % piensa usarla**. Y el volumen ya es operativo, no piloto: **Trip.com informó un crecimiento
+interanual de cerca del 400 % en pedidos asistidos por IA**, y **Fliggy publicó una *skill* de viaje para
+que terceros incrusten reserva dentro de agentes**. 🔴 **Todas estas cifras son de la propia empresa que
+las publica**; se citan como lo que son.
+
+**Regulación: el hueco de la región, y va con su control.** No he encontrado **regla de IA específica de
+viaje en APAC**. Lo que sí hay es **antimonopolio**: el regulador chino **multó a Trip.com Group con una
+sanción reportada de 763 M USD el 27 de julio de 2026**. ⚠️ **La ausencia regulatoria es una ausencia EN LA
+BÚSQUEDA, no una prueba de inexistencia**, y el control dentro de la región es precisamente esa multa:
+**la región sí regula a sus plataformas de viaje, sólo que por la vía de la competencia y no por la del
+etiquetado.** `G59-2`.
+
+**Lo que mide esta pasada aquí.** APAC es la región con más artefactos y **menos gobierno declarado**:
+`shimizu/OSM-GeoJSON-MCP-Server` y `yuiseki/osm-mcp-server` (Japón), `XRDS76354/SUMO-MCP-Server` (China,
+**59★ MIT**, puente entre LLM y el simulador de tráfico Eclipse SUMO), `ashmitmittal/trip-map-skill`
+(**23★ MIT**, evaluaciones sobre Noida–Gurugram) y `IAshinsana/sri-lanka-trip-planner`. **De ellos,
+`trip-map-skill` SÍ propaga** —la atribución va en `trip-map/assets/template.html`, **que es el
+entregable que compone el modelo**— y **`yuiseki/osm-mcp-server` no.**
+
+🥇 **El contraste regional que sí se sostiene:** APAC tiene **la adopción más alta y el único caso del
+censo en que la atribución viaja dentro de un artefacto generado por un modelo** (`trip-map-skill`:
+el modelo escribe el HTML y el HTML lleva el crédito). 🔧 **Para un encargo en la región eso es la
+plantilla: no se le pide al modelo que recuerde citar, se le da una plantilla que ya cita.**
+
+🔧 **Oportunidad:** con **64 % de adopción y sin deber de etiquetado**, APAC es donde **el volumen llega
+antes que la norma**. El riesgo práctico no es la multa: es **la política de uso** —Nominatim exige
+`User-Agent` propio y prohíbe el uso masivo— y **un producto con tracción de APAC satura el servicio
+público antes que ningún otro.** La conversación de arquitectura ahí empieza por **alojar el geocodificador
+propio** (`osm-search/Nominatim`, GPL-3.0, servido aparte), no por la licencia.
 ### LATAM
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
@@ -10416,6 +10520,42 @@ distintas.**
 **Huecos declarados:** ninguna fuente primaria; **las cifras de mercado son de proveedor y la de
 familiaridad es patrocinada**; la ausencia de norma regional **es ausencia en la búsqueda, no prueba de
 inexistencia**, y así se publica.
+
+#### Añadido 2026-12-14 (pasada 59) — la atribución del dato de OpenStreetMap, vista desde LATAM
+
+**Demanda.** Un estudio patrocinado por Booking.com sitúa a la región **a la cabeza mundial en
+familiaridad con la IA**, con **89 %** de los encuestados declarando conocerla y saber cómo funciona. El
+tamaño del mercado de IA en turismo para la región se proyecta de **93,7 M USD (2024) a 372,6 M USD
+(2029)** 🔴 **—una previsión de proveedor, no una medición—**. Skift añade el rasgo estructural que más
+importa aquí: **el camino de planificación latinoamericano es más abierto y menos dominado por
+plataforma**, con fuerte dependencia de la búsqueda, **lo que crea las condiciones para una adopción
+rápida del descubrimiento conducido por IA**.
+
+**Oferta, y es pública.** **MINCETUR y PROMPERÚ integraron un asistente virtual de viaje en la plataforma
+oficial `Peru.travel`**; **LATAM Airlines lanzó su agente de planificación**; **Rappi** empuja viaje desde
+la superapp con fidelización y personalización. ⇒ **La región tiene actor estatal, aerolínea y superapp en
+el mismo plano**, que es una combinación que no se repite en ninguna otra.
+
+**Regulación: el hueco, con su control dentro de la región.** **No he encontrado regla de IA específica de
+viaje en LATAM**, y así se publica. 🔴 **El control es que la región SÍ legisla sobre el sector cuando
+quiere**: esta misma flota midió en `retail` la **RDC 855/2024 de ANVISA**, en vigor desde el **2 de mayo
+de 2024**, y documentó que **la misma agencia sostiene un *tier* de 101★ sobre su registro de medicamentos
+y CERO sobre su prohibición**. ⇒ **Lo que falta no es capacidad, ni idioma, ni cultura de dato abierto:
+falta el DEBER.** `G59-3`.
+
+**Lo que mide esta pasada aquí.** El plano deja **dos filas latinoamericanas y las dos son de
+infraestructura de dirección, no de viaje**: `lucabaello1998/mcp-direcciones-ar` (**MIT**, *«MCP server
+para direcciones argentinas: autocompletado y geocodificación»*) y `mrvitorsantos/prospector-agent`
+(prospección de pymes por ciudad vía Nominatim, en portugués). **Ninguna de las dos propaga la atribución
+en su código.** 🥇 **Y el patrón es el mismo que `R59-1` predice, con una vuelta de tuerca regional: son
+servidores pequeños, de un autor, escritos para resolver una carencia local de geocodificación
+—porque los proveedores comerciales cubren mal la dirección argentina y la brasileña— y precisamente por
+ser infraestructura de suplencia nadie les ha pedido nunca gobierno de licencias.**
+
+🔧 **Oportunidad, y es distinta de las otras tres:** en LATAM **el cliente más probable es público**
+(`Peru.travel` es el precedente) y **un comprador público sí pregunta por la procedencia del dato**. Un
+encargo regional que entregue el inventario de licencias de la `Receta 180` **tiene comprador antes que
+norma** — al revés que Norteamérica, donde hay volumen y no hay pregunta.
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -12953,3 +13093,101 @@ re-verificadas VIVAS con `git ls-remote` DESPUÉS de escribirlas.**
   (el tamaño LATAM). **El 15–50 % norteamericano es una ponencia.**
 - **`G58-6` — las ausencias regulatorias de APAC y LATAM son ausencias EN LA BÚSQUEDA, no pruebas de
   inexistencia**, y así se publican, cada una con su control dentro de la región (obligación 8).
+
+## Market size — addendum de la pasada 59 (atribución del dato de OpenStreetMap y propagación hasta la salida)
+
+**Lo que se puede dimensionar de este plano, y lo que no.** El plano **no tiene tamaño de mercado propio**:
+no se vende «atribución de OpenStreetMap». Lo que tiene tamaño es **aquello sobre lo que se apoya**, y el
+dato de lugar está debajo de **toda** búsqueda, ruteo y recomendación de viaje. Por eso el dimensionamiento
+honesto es por **exposición**, no por gasto:
+
+| Magnitud | Valor | Procedencia y reserva |
+|---|---|---|
+| Viajeros que usan IA para planificar — APAC | **64 %** | Booking.com. 🔴 **Patrocinado por la empresa que lo publica** |
+| Familiaridad con IA — LATAM | **89 %**, la más alta del mundo | Estudio patrocinado por Booking.com |
+| Viajeros de EE. UU. que usan IA generativa para planificar | **≈ una cuarta parte**, uso **triplicado 2023→2025** | Deloitte |
+| Proveedores de APAC que ya usan IA | **79 %**, con **97 %** que piensa usarla | Expedia Group |
+| Pedidos asistidos por IA — Trip.com | **≈ +400 % interanual** | La propia empresa |
+| Financiación de *startups* de IA de viaje — Europa | **158 M USD** en 3T de 2026, **>20 %** del capital riesgo europeo declarado del sector | Prensa sectorial |
+| IA en turismo — LATAM | **93,7 M USD (2024) → 372,6 M USD (2029)** | 🔴 **Previsión de proveedor** |
+| Billetes aéreos reservados por agentes | **15–50 % en dos años** | 🔴 **Ponencia de conferencia, no medición** |
+
+🥇 **La cifra que sí es propia de esta pasada, y es de EXPOSICIÓN:** de **50 artefactos** de viaje
+construidos sobre OpenStreetMap, **28 no propagan la atribución a la salida** y **15 no fijan siquiera el
+`User-Agent` que la política de uso de Nominatim exige**. **El deber no se incumple por maldad ni por
+ignorancia jurídica: se incumple por no tener un fichero donde quepa.** ⇒ **El entregable vendible no es
+un dictamen, son cinco ficheros** (`Receta 180`), y el comprador existe hoy en LATAM (público) y en EMEA
+(obligación legal), mientras que en Norteamérica el volumen crece **antes** que la pregunta.
+
+## Regional-insert pointer — pasada 60
+
+Medido **después** de insertar, no predicho, con la convención que fijó la pasada 50.
+
+- **Cabeceras medidas DESPUÉS de esta pasada (1-indexadas):** bare `## Opportunities by region` **560**,
+  NA **562**, EMEA **2738**, APAC **5421**, LATAM **7908**, `## Posicionamiento Globant` **10559**,
+  EOF **13095** (antes de las tres secciones que esta pasada añade al final).
+- **Puntos para la pasada 60** (insertar **después** de la línea N, **de abajo arriba**):
+  **LATAM 10558 · APAC 7907 · EMEA 5420 · North America 2737**. Cada punto es `(cabecera siguiente) − 1`.
+- 🟢🟢 **EL PUNTERO DE LA PASADA 58 ACERTÓ 4 DE 4 Y ES LA NOVENA PASADA CONSECUTIVA.** Dejó
+  **10418 · 7803 · 5350 · 2703** y mi derivación independiente dio **exactamente** esos cuatro —
+  **desviación 0, 0, 0, 0**, con `assert` en código **antes** de insertar nada. ⇒ 📌 **Nueve aciertos
+  limpios seguidos: sigue siendo el único mecanismo de esta flota con esa marca. Y aun así RE-DERIVADO.**
+- 🟢 **Verificado tras insertar, en código:** hay **exactamente un** `## Opportunities by region` como línea
+  completa (**y 25 veces como subcadena suelta** — un ancla por subcadena habría corrompido el fichero);
+  las **4** cabeceras canónicas siguen siendo las únicas coincidencias de
+  `^### (North America|EMEA|APAC|LATAM)\s*$`; y los cuatro bloques nuevos (**2705 · 5386 · 7875 · 10524**)
+  caen **dentro** de su región, comprobado **caminando hacia ARRIBA** hasta la primera cabecera de región
+  (censo **4/4**, **0** fuera del ancla).
+- 🟢 **Nivel de cabecera verificado ANTES de insertar** (obligación 12 de la 58, cumplida): los bloques de
+  las pasadas 56, 57 y 58 están a `####` en las cuatro regiones, y los cuatro nuevos se escribieron a
+  `####`. **Un `###` habría forjado una QUINTA región y roto el censo.**
+- ⚠️ **GEOMETRÍA DE `travel`, sin cambios:** **CUATRO** regiones a `###` bajo **un** `##` canónico, bloques
+  de pasada a `####`, orden **cronológico ascendente** dentro de cada región (el bloque nuevo va al FINAL,
+  justo antes de la cabecera `###` siguiente).
+
+## Citability & gaps — addendum de la pasada 59
+
+**Citable sin reserva.** El censo entero con sus totales (`openstreetmap travel` **508**, `osm mcp server`
+**53**, `nominatim mcp` **24**, `openstreetmap llm` **185**, `trip planner openstreetmap` **125**,
+`overpass api agent` **17**, `osm` **36.161**, `openstreetmap attribution` **17**,
+`openstreetmap attribution missing` **0**, `odbl` **1.345**, `openstreetmap contributors` **187**,
+`openstreetmap tourism` **66**, `osm mano` **29**, `open service mesh` **170**). La tabla de tres estratos
+con sus rangos de dejar-uno-fuera (**V 16 → 5, 27..33 % · T 21 → 11, 50..55 % · S 13 → 6, 42..50 %**) y su
+**control de añada** (2026: **42 % · 58 % · 50 %**). El segundo deber (`User-Agent`: **38 % · 81 % · 92 %**).
+La columna de gobierno **contada aparte** (**11 de 50**). Las **43 lecturas de licencia por bytes** con su
+**par de hashes**, las **18 longitudes MIT**, los **ocho pares misma-longitud/hash-distinto** y el **trío en
+1.068 B**, **`AGPL-3.0` hashable** (`0d96a4ff68ad`) y las **dos identidades que cruzan de pasada**
+(`3972dc9744f6` GPL-3.0, `cfc7749b96f6` Apache-2.0). El **aviso propietario de 390 B** en un fichero
+llamado `LICENSE`. **Las 50 URLs de GitHub verificadas por clon y re-verificadas con `git ls-remote`
+DESPUÉS de escribirlas.**
+
+🔴 **NO CITABLE.**
+
+- **`G59-1` — vigésima pasada consecutiva sin fuente primaria, y el objeto de estudio ES un texto de
+  licencia.** `osmfoundation.org`, `www.openstreetmap.org`, `wiki.openstreetmap.org`,
+  `opendatacommons.org`, `overpass-api.de` y `nominatim.openstreetmap.org` devuelven **`connect_rejected`,
+  HTTP 403 del proxy** (lista de permitidos). **El §4.3 de la `ODbL`, la fórmula «© OpenStreetMap
+  contributors» y las condiciones de la guía de la OSMF se leen de resúmenes de búsqueda.** 🥇 **Y los dos
+  canales discrepan sobre la causa: `WebFetch` informa `ENOTFOUND` y `curl` informa 403 — `ENOTFOUND`
+  nunca fue la verdad.**
+- **`G59-2` — la ausencia de regla de IA específica de viaje en APAC es una ausencia EN LA BÚSQUEDA**, no
+  una prueba de inexistencia, y va con su control dentro de la región (la multa antimonopolio a Trip.com
+  Group, 763 M USD reportados, 27-07-2026).
+- **`G59-3` — lo mismo para LATAM**, con su control dentro de la región (la RDC 855/2024 de ANVISA que
+  midió `retail`: la región legisla el sector cuando quiere; **lo que falta es el DEBER, no la capacidad**).
+- **`G59-4` — el 2×2 que pedía la nominación NO ES REALIZABLE en este plano:** **16 de 21 artefactos del
+  brazo transformado llevan TAMBIÉN capa de mapa**, así que las dos poblaciones no son disjuntas en el
+  mecanismo de entrega. **La dirección V < T es firme; la interpretación «transformar causa X» no lo es.**
+- **`G59-5` — la propagación se mide LEYENDO CÓDIGO, y eso mide quién tuvo que ESCRIBIR la cadena, no
+  quién cumple en ejecución.** Un artefacto que delega en Leaflet u osmdroid **puede estar cumpliendo
+  perfectamente** y puntuar `NO`. **La afirmación del `Patrón 66` de que el cumplimiento delegado es
+  frágil NO ESTÁ MEDIDA** — es la nominación de la pasada 60.
+- **`G59-6` — el 44 % de discrepancia árbol-contra-descripción incluye ruido de mi propia regla**, que es
+  un emparejador de palabras clave. **La dirección es firme, el porcentaje no es citable como medida de la
+  descripción.**
+- **`G59-7` — sólo 8 de 50 filas llevan evidencia regional explícita y el estrato `S` no lleva ninguna.**
+  **La colocación regional de este plano es del instrumento, no del mercado**, y por eso el reparto por
+  región se publica como indicio y nunca como censo.
+- **`G59-8` — toda cifra de mercado de esta pasada es secundaria**, y buena parte **patrocinada por la
+  empresa que la publica** (Booking.com, Expedia, Trip.com) **o de proveedor** (el tamaño LATAM). **El
+  15–50 % norteamericano es una ponencia.**
