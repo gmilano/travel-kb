@@ -9342,3 +9342,50 @@ falsa, y por eso la observabilidad por errores no lo encuentra nunca.**
 FlightAware emite dos tipos en el mismo campo y su propia documentación describe uno solo; el consumidor de
 2.555★ guarda el tipo y se olvida de la ausencia; y el único que lo hace bien tuvo que cambiar de formato de
 serialización para conseguirlo.*
+
+## Patrón 82 — Puerta de CONTRATO: consumir el formato barato sin heredar su silencio semántico
+
+**Cuándo.** El cliente necesita un dato que un regulador obliga a publicar en un formato tipado (IWXXM, NeTEx,
+protobuf) pero cuyo ecosistema real consume una proyección sin tipos o sin esquema (TAC, CSV, JSON). **Es el
+caso por defecto, no la excepción:** medido en la pasada 71, el Anexo 3 exige IWXXM desde 2020 y el 100 % de la
+capa agéntica pide JSON.
+
+**Qué se compone, con repos reales y licencia leída por bytes.**
+
+| Pieza | Repo | Licencia | Dónde corre |
+| --- | --- | --- | --- |
+| Analizador del formato barato | [avwx-rest/avwx-engine](https://github.com/avwx-rest/avwx-engine) | **MIT** (1.082 B / `6057eb1a6fd8`) | dentro del producto |
+| API propia sobre el analizador | [avwx-rest/avwx-api](https://github.com/avwx-rest/avwx-api) | **MIT** (1.080 B / `84b52bd590cf`) | dentro del producto |
+| Validador del formato normativo | [iblsoft/iwxxm-validator](https://github.com/iblsoft/iwxxm-validator) | **Apache-2.0** (11.358 B / `cfc7749b96f6`) | puerta de ingesta |
+| Traductor hacia el formato normativo | [moryakovdv/iwxxmConverter](https://github.com/moryakovdv/iwxxmConverter) | **Apache-2.0** (9.158 B / `7406c86c7a8e`) | dentro del producto |
+| Traductor de referencia (sólo si hace falta paridad con el oficial) | [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | 🔴 **GPL-3.0** (32.473 B / `1b3782ccad7b`) | 🔴 **batch en contenedor aparte** |
+| Corpus de equivalencias para las pruebas | [wmo-im/iwxxm-translation](https://github.com/wmo-im/iwxxm-translation) | 🔴 **sin licencia** | 🔴 **sólo como referencia de lectura, no se vendoriza** |
+
+**Cómo se cablea, en cinco pasos y en este orden.**
+
+1. **Se consume el formato barato** (JSON/TAC) **y se le pone una puerta de TIPO en la ingesta**, no más
+   adentro. Es el `Patrón 81` de esta misma KB aplicado a otro emisor: el campo que a veces trae una palabra se
+   caza donde entra, nunca donde se usa.
+2. **Se fija por escrito la semántica de los tokens que el formato no tipa, ANTES de elegir analizador.** En
+   este plano el token es `CAVOK` y los cinco analizadores lo ponen en cinco sitios distintos
+   (`intel/trends.md` §535). **El contrato lo escribe el equipo porque el formato no lo escribió nadie.** Dos
+   analizadores «equivalentes» dan techos distintos sin fallar.
+3. **Se prohíbe el centinela-en-campo-numérico en la frontera de salida.** `mivek` guarda la cadena `'>10000'`
+   en un campo `distance` en metros; `python-metar` se niega explícitamente al centinela
+   (`metar/Metar.py:668-670`). **El producto elige una de las dos conductas y la documenta; lo que no puede es
+   heredar las dos por usar dos bibliotecas.**
+4. **El traductor al formato normativo corre como job batch**, con el GPL-3.0 fuera del producto y el
+   Apache-2.0 dentro si hace falta. La frontera de licencia y la de arquitectura coinciden: una sola decisión.
+5. **La validación normativa se usa como PUERTA, no como transformación**: si el cliente recibe IWXXM de un
+   proveedor, se valida con Schematron en la ingesta y se registra el rechazo. Si el cliente EMITE IWXXM por
+   obligación, se valida lo propio antes de publicar.
+
+**Qué NO hacer, con el motivo medido al lado.**
+
+| Tentación | Por qué no | Qué hacer en su lugar |
+| --- | --- | --- |
+| «Construimos sobre el formato que exige la norma, que es el tipado» | **34 repos en todo GitHub, 5 aplicaciones, todas con 0★.** No hay ecosistema del que tirar y el cliente pagaría la infraestructura entera | Consumir la proyección barata y **emitir** la normativa sólo donde la obligación aplique |
+| «Vendorizamos los esquemas oficiales y listo» | 🔴 `wmo-im/iwxxm` y `wmo-im/iwxxm-translation` **no tienen fichero de licencia** (verificado con `git ls-tree`) | Referenciarlos por versión y **no copiarlos** dentro del repositorio del cliente; pedir términos por escrito si hay que redistribuir |
+| «Usamos GIFTs, que es el traductor de la agencia» | **GPL-3.0 texto completo**, y la insignia de GitHub dice `NOASSERTION` | `moryakovdv/iwxxmConverter` (Apache-2.0) dentro del producto; GIFTs sólo en batch aislado si se exige paridad |
+| «El analizador más estrellado tiene licencia desconocida, lo descartamos» | 🔴 **Error caro: `python-metar` (310★) es `NOASSERTION` por insignia y su blob es una BSD de UNA cláusula — más permisiva que BSD-2** | **Leer el blob entero en las dos direcciones.** La insignia falla tanto hacia restrictivo como hacia permisivo |
+| «Dependemos del endpoint público y ya» | El contrato de facto lo publica **una agencia nacional** que no se lo prometió a nadie; y desde este entorno **ni siquiera resuelve** | Levantar `avwx-api` propio (MIT) y tratar la fuente pública como **origen reemplazable**, no como contrato |

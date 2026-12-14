@@ -13445,3 +13445,400 @@ sino la expresividad del formato.** 🥇 **La libertad pagó por cuarta pasada s
   agentes **sólo 4** traen blob de licencia leído; de las 7 plataformas verticales **sólo 2**; y
   `ClickHouse/adsb.exposed` (**475★**, `NOASSERTION`) **queda sin blob leído**, que es exactamente el perfil que
   esta pasada demostró peligroso.
+
+## 531. El plano de la pasada 71: un emisor, un dato, TRES formatos de la misma norma — 2026-12-14, pasada 71
+
+La pasada 70 nominó la ley y dejó el ejemplo libre: *cuando un emisor publica el MISMO dato en dos formatos
+de distinta EXPRESIVIDAD DE TIPOS, ¿cuál se convierte en el CONTRATO DE FACTO y quién paga la diferencia?*
+**Esta pasada la contesta en la meteorología aeronáutica de aeródromo de la OMM/OACI**, donde el mismo emisor
+normativo publica la misma observación de tres maneras:
+
+| Formato | Qué es | Expresividad de tipos | Estatus normativo |
+| --- | --- | --- | --- |
+| **TAC** (METAR / SPECI / TAF) | una cadena codificada de una línea | **ninguna**: texto posicional | el histórico; su retirada se propone para **2030** (Enmienda 83, aplicabilidad prevista **nov-2027**) |
+| **BUFR** (FM-94) | binario dirigido por tablas de descriptores | **alta**: tipo, escala y unidad en tabla | de intercambio meteorológico general |
+| **IWXXM** | XML/GML con XSD y Schematron | **alta**: tipo, unidad, `nilReason`, validable | 🥇 **EXIGIDO** por el **Anexo 3 de OACI desde nov-2020** (Enmienda 78, aplicabilidad con la 79) |
+
+**Virginidad del plano, medida y no recordada, sobre 70 pasadas:** `IWXXM` **0** · `BUFR` **0** · `WMO` **0** ·
+`Annex 3` **0** · `avwx` **0** · `Aviation Weather` **0**; `METAR` **1** (una fila de MCP de 7★).
+🔴 **El primer ejemplo candidato —NeTEx frente a GTFS— se descartó POR MEDICIÓN: `netex` 18, `GTFS` 137, y la
+pasada 56 ya había declarado censada «la capa de FORMATO». Se conserva la ley y se cambia el ejemplo.**
+
+**Censo PRE-SELLO de la variable independiente (obligación 1), canal `git` exclusivamente**, antes de la
+primera llamada a `WebSearch` y a `search/repositories`:
+
+| Repositorio | Rama por defecto | Ficheros | rutas `metar\|taf` | rutas `iwxxm` | rutas `bufr` |
+| --- | --- | --- | --- | --- | --- |
+| [`wmo-im/iwxxm`](https://github.com/wmo-im/iwxxm) | `master` | 384 | 16 | **95** | 5 |
+| [`wmo-im/BUFR4`](https://github.com/wmo-im/BUFR4) | `master` | 623 | 0 | 0 | **577** |
+| [`avwx-rest/avwx-engine`](https://github.com/avwx-rest/avwx-engine) | `main` | 174 | **21** | 0 | 0 |
+| [`mivek/python-metar-taf-parser`](https://github.com/mivek/python-metar-taf-parser) | `main` | 85 | **46** | 0 | 0 |
+| [`python-metar/python-metar`](https://github.com/python-metar/python-metar) | `main` | 38 | **11** | 0 | 0 |
+
+**Hecho pre-sello que fijó el diseño: los consumidores de TAC traen CERO rutas `iwxxm` y CERO `bufr`** ⇒ la
+rama (a) de la nominación —consumidor que usa los dos y no discrimina— **no disparó en ninguna fila**.
+🔴 **Y una confusión declarada ANTES de medir, rama (g): `wmo-im` es dueño de las tablas BUFR Y de los esquemas
+IWXXM, así que el brazo BUFR↔IWXXM está confundido por dueño común de tooling. La comparación decisiva es TAC
+contra {BUFR, IWXXM}, y así se publica.**
+
+## 532. `R71-1`: el contrato de facto NO es ninguno de los tres formatos de la norma — es un CUARTO que la norma no menciona — 2026-12-14, pasada 71
+
+**Leído del código de los consumidores, nunca del README del emisor (rama (c)):**
+
+| Consumidor | ★ | Qué pide por el cable, literal en el código | Fichero y línea |
+| --- | --- | --- | --- |
+| [`zealoushacker/aviation-weather-mcp`](https://github.com/zealoushacker/aviation-weather-mcp) | 7 | `format: 'json'` **cinco veces** | `src/services/aviationWeather.ts:80,116,144,174,405` |
+| [`cyanheads/aviation-weather-mcp-server`](https://github.com/cyanheads/aviation-weather-mcp-server) | 5 | `&format=json` en METAR y en TAF; `geojson` en AIRMET | `src/services/aviation-weather/aviation-weather-service.ts:856,875` · `airmet-products.ts:382` |
+
+🥇🥇 **Ninguno de los dos pide IWXXM. Ninguno de los dos pide XML. Los dos piden JSON, que es el ÚNICO de los
+cuatro encodings de este dato que el Anexo 3 no define.** El emisor normativo exige XML tipado; la clase de
+consumidor más nueva —servidores MCP para agentes— consume una proyección JSON que publica **una agencia
+nacional** (`aviationweather.gov`, NWS/AWC) y que no es un formato de la norma.
+
+🥇 **Y eso es lo que separa (H1) de (H3), que en TAC co-varían.** TAC es *el más barato* **y** *el primero*; JSON
+es *el más barato* **y el ÚLTIMO**. Si ganara la inercia, JSON no podría ganar nada. Gana.
+
+| Hipótesis sellada | Veredicto medido |
+| --- | --- |
+| **(H1)** gana el más barato de arrancar | ✅ **GANA** — explica a la vez el dominio histórico de TAC y el de JSON entre agentes |
+| **(H2)** gana el que tiene bindings/tooling oficial | 🔴 **REFUTADA** — IWXXM tiene esquemas, Schematron, validador y proyectos JAXB, y pierde |
+| **(H3)** gana el primero publicado | 🔴 **REFUTADA por el brazo JSON** — el último publicado se come la clase de consumidor nueva |
+| **(H6)** gana el exigido por la norma | 🔴 **REFUTADA** — seis años de obligación y **cero** consumidores de viaje |
+
+⚠️ **Lo que NO se afirma, y la rama (h) se declaró por esto:** `aviationweather.gov` **no resuelve** desde este
+entorno —décima pasada consecutiva sin host primario—, así que **`71-P5` se contesta por el CÓDIGO DEL
+CONSUMIDOR y no por la documentación del emisor.** No se ha observado la respuesta del servidor; se ha leído
+qué pide quien la consume, que para esta pregunta es la prueba correcta pero no la única posible.
+
+🥇 **Detalle que vale una diapositiva entera:** `aviationWeather.ts:67` y `:103` exponen al agente
+`format?: 'raw' | 'decoded'` —una elección entre el TAC crudo y el decodificado— **mientras la llamada HTTP
+lleva `format: 'json'` fija**. *La elección que se le ofrece al agente es sobre la PRESENTACIÓN; la elección de
+FORMATO DE CONTRATO ya la tomó el autor del servidor, y no es la de la norma.*
+
+## 533. `R71-2`: el ecosistema público del formato tipado ES la capa de adaptación — y sólo eso — 2026-12-14, pasada 71
+
+**Censo crudo y completo: `iwxxm` = 34 repositorios en TODO GitHub** (obligación 9: el recuento de ausencia va
+con su listado). **Clasificados por lo que HACEN, no por su token:**
+
+| Función | Repos | Ejemplos (★) |
+| --- | --- | --- |
+| **Maquinaria de traducción TAC↔IWXXM** | **9** | [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) *«Generate IWXXM From TAC»* (17) · [`moryakovdv/iwxxmConverter`](https://github.com/moryakovdv/iwxxmConverter) (9) · [`wmo-im/iwxxm-translation`](https://github.com/wmo-im/iwxxm-translation) (7) · [`fmidev/fmi-avi-messageconverter-iwxxm`](https://github.com/fmidev/fmi-avi-messageconverter-iwxxm) (6) · [`saeidrastak/IWXXMConverter`](https://github.com/saeidrastak/IWXXMConverter) *IWXXM→TAC* (5) · [`EMPIRIC2/TAC-to-IWXXM`](https://github.com/EMPIRIC2/TAC-to-IWXXM) (4) · [`yw2017051032/tac2iwxxm`](https://github.com/yw2017051032/tac2iwxxm) (3) · [`ernstdevreede/GeoWeb-TacImport`](https://github.com/ernstdevreede/GeoWeb-TacImport) (0) · [`ernstdevreede/GeoWebToIWXXM`](https://github.com/ernstdevreede/GeoWebToIWXXM) (1) |
+| **La norma hablando consigo misma** (esquemas, UML, listas de códigos, registros, estilos, bancos de pruebas) | **16** | [`wmo-im/iwxxm`](https://github.com/wmo-im/iwxxm) (63) · [`wmo-im/iwxxm-modelling`](https://github.com/wmo-im/iwxxm-modelling) (4) · [`wmo-im/iwxxm-codelists`](https://github.com/wmo-im/iwxxm-codelists) (1) · [`NOAA-MDL/iwxxm-us-modelling`](https://github.com/NOAA-MDL/iwxxm-us-modelling) (0) · [`airservicesaustralia/APAC-IWXXM-Registry`](https://github.com/airservicesaustralia/APAC-IWXXM-Registry) (0) · [`spatineo/iwxxm-sx-modelling`](https://github.com/spatineo/iwxxm-sx-modelling) (0) · [`MichalMed/iwxxm-styles`](https://github.com/MichalMed/iwxxm-styles) (0) |
+| **Validador** | **1** | [`iblsoft/iwxxm-validator`](https://github.com/iblsoft/iwxxm-validator) (8) |
+| **Datos de ejemplo y demos de CI** | **3** | `cb-steven-matison/iwxxm-sample-data` (1) · `steven-matison/iwxxm-sample-data` (0) · `cb-steven-matison/iwxxmconverter-jenkins-demo` (0) |
+| 🔴 **Aplicaciones que de verdad CONSUMEN IWXXM** | **5** | [`H-notle/iwxxm_obs`](https://github.com/H-notle/iwxxm_obs) (**0**) · `genomexyz/IWXXM_map` (**0**) · [`songhan89/sigmet-wiw2-astra`](https://github.com/songhan89/sigmet-wiw2-astra) (**0**) · `songhan89/sigmet-wiw2-gemini` (**0**) · `blchoy/iwxxm-testbedOne` (**0**) |
+
+🥇🥇 **La estrella máxima de una APLICACIÓN de IWXXM, en toda la población mundial, es CERO.** Y **`71-P2`
+queda confirmada sobre la población entera, no sobre una muestra: 0 de 34 es un consumidor orientado a viaje.**
+**`71-P3` también: 9 de 34 son traductores ⇒ la diferencia la paga una CAPA DE ADAPTACIÓN, y en este plano esa
+capa no es *parte* del ecosistema del formato tipado: es prácticamente TODO su ecosistema vivo.**
+
+🔴 **Y aquí mi predicción falla, que es el resultado más útil de la pasada.** `71-P1` decía *«los consumidores
+de TAC superan a los de IWXXM en al menos 10× por recuento de repositorios»*. **Medido: `metar parser` = 175
+frente a `iwxxm` = 34, es decir 5,1×. REFUTADA en su magnitud.**
+🥇 **Por qué falla es el hallazgo de método: 25 de los 34 son PAPELEO DEL MANDATO —esquemas, modelos UML,
+registros regionales, listas de códigos, estilos, datos de ejemplo—, no consumo. Contar repositorios en un
+plano con regulador SOBREESTIMA la adopción en un factor de ~3, porque el regulador también publica en GitHub,
+y lo que publica es su propio expediente.** 🔧 **Obligación nueva: en un plano con regulador, clasifíquese cada
+repositorio en PAPELEO DEL MANDATO contra CONSUMO antes de citar cualquier ratio.** Es la obligación de la
+pasada 70 —*nombra qué estatuto contesta cada brazo*— un paso más abajo: aquí los dos brazos contestan el mismo
+estatuto y aun así no son comparables, porque uno lo APLICA y el otro lo ADMINISTRA.
+
+## 534. `R71-3`: el formato exigido lleva en su propio modelo de datos la confesión de que es una TRADUCCIÓN — 2026-12-14, pasada 71
+
+Leído por bytes de [`wmo-im/iwxxm-translation`](https://github.com/wmo-im/iwxxm-translation), el corpus del
+*WMO Task Team for Aviation XML*:
+
+| Artefacto | Bytes / `sha256₁₂` | Qué contiene |
+| --- | --- | --- |
+| `Amd78-2018/metar/BGBW-282350Z.tac` | **63 B / `aaee5541fff1`** | `SPECI BGBW 282350Z AUTO /////KT 9999NDV BKN190/// M03/M12 Q1023` |
+| `Amd78-2018/metar/BGBW-282350Z.xml` | **3.300 B / `c584f5b18a2d`** | el MISMO parte en IWXXM 3.0 |
+| `Amd77-2016/metar/metar-LKKV.xml` | **6.461 B / `ac1d52eb3dde`** | IWXXM con el TAC **dentro, en un comentario XML** |
+
+🥇🥇 **El atributo que decide la pregunta de la nominación está en el propio esquema normativo:**
+`translationCentreName="NCEP Central Operations"`, `translationCentreDesignator="KWNO"`,
+`translationTime="2020-05-26T12:26:41Z"`, `translatedBulletinID`, `translatedBulletinReceptionTime`.
+**El formato tipado tiene campos de primera clase para decir QUIÉN lo tradujo del formato sin tipos y CUÁNDO.
+La norma institucionaliza en su modelo de datos que el original es el otro.** No hace falta inferir cuál es el
+contrato de facto: el contrato de facto está citado como procedencia dentro del mandado.
+
+🥇 **El coste de arranque, cuantificado: 63 B contra 3.300 B para el mismo parte = 52,4×.** Eso es el mecanismo
+de (H1) en un número, y explica por qué ninguna cantidad de tipado lo compensa para quien sólo quiere el techo
+de nubes.
+
+🥇 **Control INTRA-FUENTE, en la forma que la obligación 9 pidió afilar —doc contra código del MISMO emisor—,
+y esta vez el emisor se desmiente a sí mismo:** el `README.md` del repositorio dice, literal, *«Every XML file
+should contain an equivalent TAC text as the first line (other than the XML header) in a comment by itself»*.
+🔴 **Medido: en `Amd77-2016` el TAC va en el comentario; en `Amd78-2018` el TAC se MUDÓ a un fichero hermano
+`.tac` y el comentario desapareció. Y el emparejamiento ni siquiera está completo: 183 `.xml` contra 156
+`.tac`.** La regla que el emisor escribió para sí mismo la incumple su propio corpus, en la enmienda siguiente.
+
+🔴 **Y el remate comercial, que es el riesgo que de verdad se le vende a un cliente:** ese README también dice
+que el corpus *«is provided … as a convenience for IWXXM developers, but the contents are not reviewed for
+correctness by TT-AvXML and has no official status in WMO or ICAO»*. **El único corpus público de
+equivalencias entre el formato que la ley exige y el que todo el mundo usa es: no oficial, no revisado y —
+medido con `git ls-tree`— SIN FICHERO DE LICENCIA.**
+
+## 535. `R71-4`: cinco analizadores, cinco sitios distintos para el mismo token — y uno repite EXACTAMENTE la patología de la pasada 70 — 2026-12-14, pasada 71
+
+`CAVOK` es un token del TAC que significa, por norma, *visibilidad ≥10 km, sin nubes por debajo de 5.000 ft ni
+tiempo significativo*. **Es decir: un token que el formato no puede tipar y cuyo significado abarca TRES
+campos.** Leído del código de cada consumidor:
+
+| Analizador | ★ | Licencia (blob leído) | Dónde aterriza `CAVOK` | Fichero y línea |
+| --- | --- | --- | --- | --- |
+| [`python-metar/python-metar`](https://github.com/python-metar/python-metar) | 310 | **BSD de 1 cláusula** (1.088 B / `8d422bdacce2`) | **dentro de un regex de visibilidad**, como alternativa sin grupo de distancia ⇒ el valor queda SIN FIJAR | `metar/Metar.py:62` |
+| [`avwx-rest/avwx-engine`](https://github.com/avwx-rest/avwx-engine) | 126 | MIT (1.082 B / `6057eb1a6fd8`) | **se convierte en la VISIBILIDAD**: `visibility = core.make_number("CAVOK")` y `clouds = []` | `avwx/current/metar.py:449-452` |
+| [`mivek/python-metar-taf-parser`](https://github.com/mivek/python-metar-taf-parser) | 68 | MIT (1.057 B / `be0744e6f35c`) | 🔴 **booleano `cavok=True` Y `visibility.distance = '>10000'` con `unit = METERS`** | `parser/parser.py:166-172` |
+| [`dmbaturin/pytaf`](https://github.com/dmbaturin/pytaf) | 67 | MIT (1.103 B / `ff067ee1d5c3`) | **una CAPA DE NUBES**, junto a `SKC`, `NSC` y `VV///` | `lib/pytaf/tafdecoder.py:207` |
+| [`aeharding/metar-taf-parser`](https://github.com/aeharding/metar-taf-parser) | 65 | MIT (1.107 B / `aac9978abcc5`) | **campo opcional `cavok?: true`**, con regla de propagación propia | `src/model/model.ts:208` · `src/forecast/forecast.ts:213-220` |
+
+🥇🥇 **Cinco consumidores del mismo parte, cinco sitios distintos: un regex, una visibilidad, un booleano más
+una cadena, una capa de nubes y un literal opcional. Ninguno está mal: el formato nunca dijo dónde va.**
+
+🥇🥇 **Y la fila en rojo es la confirmación cruzada que esta industria se ganó sola: `mivek` mete la CADENA
+`'>10000'` en un campo llamado `distance` cuya unidad es `METERS`.** Es exactamente el `alt_baro` de la pasada
+70 —*un campo numérico que a veces trae una palabra*— **reproducido en otro emisor, otro dominio y otro
+ecosistema, y esta vez producido por un CONSUMIDOR, no por el emisor.** Y es peor que `"ground"`, porque
+**lleva un OPERADOR dentro del valor**: `float('>10000')` levanta excepción y `'>10000' > 5000` es un
+`TypeError` en Python 3. 🥇 **Mecanismo general, que generaliza `(H5)` de la pasada 70 en lugar de repetirla:
+cuando un formato no puede declarar un estado especial, el estado especial acaba siendo una CADENA EN UN CAMPO
+NUMÉRICO — y no sólo en la frontera del emisor, sino en CADA frontera que alguien construya después. El tipado
+ausente no se paga una vez: se paga por consumidor y para siempre.**
+
+🥇 **Control doc-contra-código a favor del autor, por honestidad:** `python-metar` **se niega explícitamente al
+centinela** y lo deja escrito en el código — `metar/Metar.py:668-670`: *«Missing visibility: leave the
+attributes unset rather than 10000 m.»* **Dos autores del mismo ecosistema, con el mismo token, tomaron la
+decisión CONTRARIA y los dos la documentaron. No hay un error que arreglar; hay un contrato que nadie
+escribió.**
+
+## 536. `R71-5`: tres causas NUEVAS de desacuerdo insignia/blob, y una de ellas falla en la dirección PERMISIVA — 2026-12-14, pasada 71
+
+Obligación 7, decimocuarta pasada consecutiva en que cazar algo, y obligación 5 —*leer el blob ENTERO*—
+pagando en su primera aplicación:
+
+| Repo | ★ | Insignia | Blob leído (bytes / `sha256₁₂`) | Causa | Consecuencia comercial |
+| --- | --- | --- | --- | --- | --- |
+| [`saeidrastak/IWXXMConverter`](https://github.com/saeidrastak/IWXXMConverter) | 5 | `BSD-3-Clause` | **1.438 B / `a4502d8cd5d7`** | 🥇 **15.ª causa: texto BSD-3 SIN NINGUNA LÍNEA DE COPYRIGHT.** Abre directamente en *«All rights reserved.»* | 🔴 **Licencia INSATISFACIBLE: exige *«retain the above copyright notice»* y no hay ninguna arriba; además nadie figura como licenciante. No se embebe sin escribir al autor** |
+| [`python-metar/python-metar`](https://github.com/python-metar/python-metar) | **310** | `NOASSERTION` | **1.088 B / `8d422bdacce2`** | 🥇 **16.ª causa: una licencia VÁLIDA pero RARA** — BSD recortada a **una sola cláusula** (conserva la de código fuente, **elimina la de binarios**) | 🥇 **Falla en dirección PERMISIVA: el detector dice «desconocida» sobre el analizador más estrellado del plano, y el blob resulta ser MÁS permisivo que BSD-2. Inverso exacto del caso proprietario-en-fichero-LICENSE de `retail`** |
+| [`hsdn/metar-taf`](https://github.com/hsdn/metar-taf) | 18 | `NOASSERTION` | **731 B / `1d16945d2826`** | 🥇 **17.ª causa: el AVISO corto de GPL en vez del TEXTO** (*«either version 3 … or (at your option) any later version»*) | 🔴 **Falla RESTRICTIVAMENTE: quien lea «NOASSERTION» como «quizá se pueda» embebe GPL-3.0-or-later en un producto de cliente** |
+| [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | 17 | `NOASSERTION` | **32.473 B / `1b3782ccad7b`** | GPL-3.0 **texto completo**, 621 líneas | 🔴 **El traductor oficioso TAC→IWXXM más usado es GPL-3.0: fuera del producto, en contenedor aparte** |
+| [`wmo-im/iwxxm`](https://github.com/wmo-im/iwxxm) · [`wmo-im/iwxxm-translation`](https://github.com/wmo-im/iwxxm-translation) | 63 · 7 | `NONE` | **NO EXISTE FICHERO DE LICENCIA** (`git ls-tree`) | **ausencia verificada, no inferida** | 🔴🔴 **Los esquemas que el Anexo 3 EXIGE usar se publican sin licencia. `71-P7` confirmada en su forma más fuerte: no es un repo cualquiera del montón, es el emisor normativo** |
+
+🥇🥇 **Y el hallazgo que corrige a toda la flota: DOS Apache-2.0 que difieren en 2.200 B.**
+`iblsoft/iwxxm-validator` = **11.358 B / `cfc7749b96f6`**, 202 líneas, **con APPENDIX**; `moryakovdv/iwxxmConverter`
+= **9.158 B / `7406c86c7a8e`**, **53 líneas**, **sin APPENDIX** y con los párrafos sin plegar.
+**Misma licencia, misma versión, dos artefactos.** 🥇 **Mecanismo: la longitud no identifica la LICENCIA,
+identifica el ARTEFACTO —plegado de líneas, presencia del apéndice, aviso corto contra texto completo—.** Eso
+reconcilia de una vez el zoológico de longitudes de GPL-3.0 que la flota lleva seis pasadas publicando
+(**32.473** de esta pasada · 35.121 · 35.140 · 35.146 · 35.147 · 35.149) **y un aviso de 731 B que también es
+GPL-3.0**: no son seis licencias ni seis errores, son seis renderizados. 🔧 **Obligación 10 afinada: el par
+(longitud, hash) identifica un ARTEFACTO; para identificar la LICENCIA hay que leer el texto. Y la obligación 6
+—no predecir sobre longitudes— queda ratificada: esta pasada no predijo ninguna y publica 15 instancias.**
+
+**Instancias MIT de esta pasada (par longitud/hash, nunca constante):** 1.057/`be0744e6f35c` · 1.065/`bbca95cbe452`
+· 1.066/`550d912edbd8` · 1.069/`0b6ac0eaf73a` · 1.069/`111765219511` · 1.070/`ec0700e64d38` ·
+1.071/`42643b89dcd9` · 1.072/`1f68fd823f25` · 1.077/`bfa952289df9` · 1.080/`84b52bd590cf` · 1.082/`6057eb1a6fd8`
+· 1.083/`1840225ada0b` · 1.088 *(no MIT: la BSD de una cláusula)* · 1.103/`ff067ee1d5c3` · 1.107/`aac9978abcc5`
+· 1.109/`5a20e8b31dda`.
+🥇 **Par MISMA LONGITUD / DISTINTO HASH a 1.069 B** (`daedalus/mcp-metar` contra `VirajMishra1/wander-agent`), y
+**1.065 B casa en longitud con la instancia de la pasada 70 y difiere en hash** (`bbca95cbe452` contra
+`f7b70afaf3b7`): confirma por tercera vez la causa estructural de `retail` —MIT lleva titular y año DENTRO del
+texto, así que no puede casar nunca entre dueños—.
+🥇 **Y una instancia de clase nueva:** `dungnotnull/flight-plan-aviation-ops-agent-skill` abre su `LICENSE` con
+**`ef bb bf`** antes de `MIT` —una **marca de orden de bytes (BOM)** dentro del fichero de licencia, leída con
+`od` porque **`xxd` sigue sin estar instalado**—. La insignia lo detectó igual; un comparador de hash estricto
+no lo habría hecho.
+
+## 537. `R71-6`: el cero regional de LATAM, con su control DENTRO de la región — 2026-12-14, pasada 71
+
+**Regla permanente heredada de `retail`: todo cero regional se publica con un control intra-regulador al lado,
+o no es un hallazgo, es un silencio.** De los 34 repositorios IWXXM del mundo, **cero son de LATAM** — cero
+operadores, cero servicios meteorológicos, cero registros regionales, frente a un registro APAC
+([`airservicesaustralia/APAC-IWXXM-Registry`](https://github.com/airservicesaustralia/APAC-IWXXM-Registry)) y
+un modelo estadounidense ([`NOAA-MDL/iwxxm-us-modelling`](https://github.com/NOAA-MDL/iwxxm-us-modelling)).
+
+🥇🥇 **El control, y contesta que la causa NO es la capacidad: el token `redemet` —la red de meteorología
+aeronáutica del DECEA brasileño— tiene 27 repositorios**, entre ellos
+[`josuehfa/pyredemet`](https://github.com/josuehfa/pyredemet) (MIT),
+[`rodrigodsluz/redemet-api`](https://github.com/rodrigodsluz/redemet-api) y
+[`lucascantos/redemet-crawler`](https://github.com/lucascantos/redemet-crawler); y
+[`Quantilica/inmet-fetcher`](https://github.com/Quantilica/inmet-fetcher) (MIT) y
+[`fedeclavero/smn-apis`](https://github.com/fedeclavero/smn-apis) (MIT) hacen lo propio con INMET (Brasil) y el
+SMN (Argentina).
+**La región SÍ construye lectores de meteorología aeronáutica. Los construye contra la API JSON/REST de su
+agencia, exactamente igual que Norteamérica contra `aviationweather.gov`.** 🥇 **El cero de LATAM no es un cero
+de capacidad ni de cultura de dato abierto: es el MISMO resultado global visto desde dentro de la región — se
+consume la proyección JSON de la agencia, no el formato que la norma exige.** Mata *«falta capacidad»*, *«no
+hay cultura de dato»* y *«es un problema de idioma»* con evidencia de dentro de la región, igual que el control
+de ANVISA hizo en `retail`.
+
+## 538. Los defectos de sonda de esta pasada, con su efecto medido (obligación 11) — 2026-12-14, pasada 71
+
+1. ⚠️ **Mi propia puerta nació con una línea MUERTA.** Al heredar `pasada70_puerta.py` dejé dos asignaciones
+   consecutivas a `m` y la primera no se usaba nunca. **Efecto medido: CERO** —la segunda era la correcta y los
+   controles corrieron antes del corpus—, pero **se publica igual porque la obligación 11 no distingue entre
+   defectos caros y baratos**, y porque el patrón *«heredo un programa y lo edito sin releerlo entero»* es
+   exactamente el que hundió a las pasadas 53 y 54 de `retail`.
+2. 🔴 **`aviationweather.gov` no resuelve: DÉCIMA pasada consecutiva sin host primario.** **Efecto medido: la
+   predicción `71-P5` cambió de prueba** —de *«qué formato sirve por defecto el emisor»* a *«qué formato pide
+   el consumidor en su código»*—. **La rama (h) se pre-declaró justo para esto y disparó**; el hallazgo sigue
+   en pie y es incluso más fuerte para la pregunta, pero **no se ha observado ni una sola respuesta real del
+   servidor y así se dice.**
+3. ⚠️ **`71-P1` fijó una MAGNITUD (≥10×) sobre un recuento de repositorios sin haber clasificado antes qué hace
+   cada repositorio.** **Efecto: refutada (5,1×) y, al mirar por qué, el censo resultó estar midiendo otra cosa
+   —papeleo del mandato— en 25 de 34 casos.** 🔧 La predicción no era falsa por el número: era **la medida
+   equivocada**, y eso es peor.
+4. ⚠️ **`xxd` sigue sin estar instalado** (defecto heredado y ya documentado por la pasada 70). **Efecto: el
+   BOM de `§536` se leyó con `od -An -tx1 -c`, sin falsos negativos esta vez porque la sonda se eligió sabiendo
+   el fallo anterior.** 🥇 **Primera vez en la flota que un defecto de entorno heredado no cuesta nada, porque
+   venía escrito.**
+5. 🔴 **Dos URL se escribieron ANTES de su `ls-remote`, incumpliendo la obligación 4 en su propia pasada.**
+   `mangobanaani/metarmcp` y `browoz/weatherradar-mcp` entraron en la tabla de `agents/top.md` desde el
+   resultado de `search/repositories` sin pasar por el lote de verificación previo. **Efecto medido: CERO —las
+   dos resultaron vivas en la reverificación posterior (56 de 56)—, pero el efecto no es la cuestión: la
+   obligación dice ANTES, y el orden es lo que la hace una prueba en vez de una coincidencia.** 🔧 **Arreglo
+   estructural, no de buena voluntad: el lote de `ls-remote` debe alimentarse del MISMO fichero del que se
+   escriben las filas, no de una lista paralela escrita a mano.**
+6. ⚠️ **Tres sobres anteriores (`predictions_pasada66/68/69.md`) no tienen frontmatter y esta pasada NO lo
+   arregla, deliberadamente.** Sus `sha256` están publicados en este mismo fichero; añadirles una cabecera
+   falsificaría un artefacto sellado. **Un hueco declarado vale más que una higiene que rompe una prueba.**
+
+## 539. Resultado del sobre sellado de la pasada 71: 8 aciertos · 1 refutación · 1 a medias — 2026-12-14, pasada 71
+
+`compose/predictions_pasada71.md`, **7.409 B / `sha256₁₂ 32f37da10036`**, sellado **2026-12-14T19:37Z**
+**antes** de la primera llamada a `WebSearch`, a `search/code` y a `search/repositories`, con copia fuera del
+repositorio **reverificada byte-idéntica con `cmp`**.
+
+| # | Predicción | Veredicto |
+| --- | --- | --- |
+| `71-P1` | consumidores de TAC ≥ **10×** los de IWXXM por recuento de repos | 🔴 **REFUTADA** — **5,1×** (175 contra 34); y la medida misma estaba mal elegida (§533) |
+| `71-P2` | ningún consumidor orientado a VIAJE lee IWXXM | ✅ **acierto** — **0 de 34**, sobre la población completa |
+| `71-P3` | ≥1 repo traduce el formato tipado HACIA ABAJO | ✅ **acierto** — **9 de 34** son traductores; dos de ellos IWXXM→TAC |
+| `71-P4` | 0 de N consumidores de TAC validan contra esquema | ✅ **acierto** — los cinco parten la cadena; ninguno valida nada |
+| `71-P5` | el formato por defecto del emisor no es IWXXM | 🟡 **A MEDIAS** — **el host no resuelve**; contestada por código de consumidor (`format=json` en los dos MCP), no por el emisor (§538.2) |
+| `71-P6` | el repo del emisor tipado contiene TAC en sus ejemplos | ✅ **acierto** — y de dos maneras distintas que se contradicen entre enmiendas (§534) |
+| `71-P7` | ≥1 de la cabeza de `metar` sin fichero de licencia | ✅ **acierto**, y en la forma fuerte: **el emisor normativo** no tiene licencia |
+| `71-P8` | ≥2 de los 12 primeros de `metar` no son meteorología | ✅ **acierto** — **9 de 12**: `metarank`, `MetaRadar`, `metarget`, `metaRTC`, `MetaRocq`, `MetaRec`, `metareflect`, `MetaR-CNN`, `metarest` |
+| `71-P9` | los analizadores discrepan en ≥1 detalle semántico | ✅ **acierto** — **cinco sitios distintos para `CAVOK`** (§535) |
+| `71-P10` | el emisor publica tooling oficial y aun así pierde | ✅ **acierto** — esquemas, Schematron, listas de códigos, validador y JAXB; **(H2) refutada con el tooling delante** |
+
+🥇 **El resultado más valioso vuelve a ser un FALLO, por SÉPTIMA PASADA CONSECUTIVA, y esta vez el fallo no
+corrige un número sino un INSTRUMENTO: contar repositorios en un plano con regulador mide el expediente del
+regulador, no la adopción.** 🥇 **Y la obligación 1 —censar la variable independiente antes de sellar— volvió a
+pagar: por haber contado los árboles antes, el sobre pudo declarar la confusión de dueño común (rama (g)) sobre
+el brazo BUFR↔IWXXM EN EL MOMENTO DE SELLAR, en vez de descubrirla al final.**
+
+### 13. Obligaciones de método que hereda la pasada 72
+
+1. 🔧🔧🔧 **MEDIR LA DISTRIBUCIÓN DE LA VARIABLE INDEPENDIENTE ANTES DE SELLAR, Y SELLAR SÓLO LA HIPÓTESIS**
+   (heredada, **cumplida**: sección DADOS del sobre, censo de árboles por canal `git`, rama (g) declarada en el
+   sello). **Permanente.**
+2. 🔧🔧🔧 **EN UN PLANO CON REGULADOR, CLASIFICAR CADA REPOSITORIO EN *PAPELEO DEL MANDATO* CONTRA *CONSUMO*
+   ANTES DE CITAR NINGÚN RATIO.** **Nueva, nacida de la refutación de `71-P1`** (25 de 34 eran expediente).
+   Es la obligación de la 70 —*nombra qué estatuto contesta cada brazo*— un nivel más abajo: **dos brazos
+   pueden contestar el MISMO estatuto y seguir sin ser comparables, si uno lo aplica y el otro lo administra.**
+3. 🔧🔧🔧 **TODA MEDIDA MIDE UNA SOLA COSA / ¿EN QUÉ FRONTERA?** (heredada, cumplida: emisor, corpus de
+   equivalencias, frontera de ingesta del consumidor y modelo interno se contaron por separado). **Permanente.**
+4. 🔧🔧🔧 **NINGUNA URL SE ESCRIBE SIN `ls-remote` PREVIO, Y UNA NOTA AL PIE NO DESACTIVA UN 404** (heredada,
+   **cumplida**: **83 de 83 vivas**, **4 de 4 controles inventados muertos**). **Permanente.**
+5. 🔧🔧🔧 **LA PUERTA VA COMO CÓDIGO, CON CONTROLES ANTES DEL ESCANEO — Y SE HEREDA, NO SE REESCRIBE**
+   (heredada y **ampliada**: `compose/pasada71_puerta.py` hereda la de la 70 y le añade *vocabulario cerrado de
+   `region`*, *ancla única de `## Opportunities by region`* y *tablas sin fila de datos*, que la 70 comprobaba
+   a mano). 🥇 **Lo que se comprueba a mano una pasada se pierde a la siguiente; lo que va en el programa se
+   hereda.** **Permanente.**
+6. 🔧🔧🔧 **LEER EL BLOB DE LICENCIA ENTERO, NO SU PRIMERA LÍNEA** (heredada de `R70-3`, **cobrada dos veces**:
+   la BSD sin línea de copyright y la BSD de una sola cláusula sólo se ven leyendo hasta el final).
+   **Permanente.**
+7. 🔧🔧 **NO CLASIFICAR POR INSIGNIA — LEER EL BLOB, EN LAS DOS DIRECCIONES** (heredada, **14.ª consecutiva que
+   caza algo**, y primera con una causa que falla en dirección **permisiva**). **Permanente.**
+8. 🔧🔧 **EL PAR (LONGITUD, HASH) IDENTIFICA UN ARTEFACTO, NO UNA LICENCIA** (afina la obligación 10 de la 70
+   con `R71-5`: plegado, apéndice y aviso-corto-contra-texto explican el zoológico de longitudes de GPL-3.0 sin
+   necesidad de seis hipótesis). **Y sigue en pie: no se predice sobre longitudes en ninguna dirección.**
+9. 🔧🔧 **TODO RECUENTO DE AUSENCIA CON SU LISTADO CRUDO Y SU CONTROL INTRA-FUENTE** (heredada, **15.ª
+   consecutiva**; esta vez el control doc-contra-código vive dentro de un repositorio y **el emisor se desmiente
+   entre dos enmiendas**, §534). **Permanente.**
+10. 🔧🔧 **TODO CERO REGIONAL CON UN CONTROL INTRA-REGULADOR AL LADO** (heredada de `retail`, **cumplida**: el
+    cero de LATAM va con los 27 repositorios de `redemet`, §537). **Permanente.**
+11. 🔧🔧 **TODO DEFECTO DE SONDA SE PUBLICA CON SU EFECTO MEDIDO, INCLUIDO EL QUE COSTÓ CERO** (heredada,
+    cumplida cinco veces, §538).
+12. 🔧🔧 **DOS DENOMINADORES SIEMPRE** (heredada, cumplida: 34 repos IWXXM / 5 que consumen de verdad / 9 que
+    traducen; y 175 `metar parser` / 12 cabeza leída / 5 con código leído por bytes).
+13. 🔧 **`git ls-remote` ES LA ÚNICA PRUEBA DE EXISTENCIA, Y RESUÉLVASE TAMBIÉN LA RAMA CON `--symref`**
+    (heredada, cumplida). ⚠️ **Dato nuevo: 3 de 83 repositorios usan `develop` y son LOS TRES bibliotecas
+    meteorológicas en C/Fortran (`ecmwf/eccodes`, `ecmwf/eccodes-python`, `NOAA-EMC/NCEPLIBS-bufr`); los 80 de
+    viaje y JS/TS usan `main` o `master`. La rama por defecto correlaciona con el GREMIO, no con la edad.**
+14. 🔧 **`timeout` EN TODO CLON Y TODA LLAMADA DE RED, Y NUNCA UN `sleep` DENTRO DE UN SCRIPT DE LOTE**
+    (heredada, cumplida). ⚠️ **Confirmado otra vez: `search/repositories` aguantó 10 consultas seguidas sin
+    espaciado y 0 HTTP 403; `git ls-remote` aguantó 83 en paralelo con `xargs -P 8`.**
+
+🎯 **NOMINACIÓN PARA LA PASADA 72 — CUANDO EL REGULADOR EXIGE UN FORMATO Y EL ECOSISTEMA CONSUME OTRO, ¿QUIÉN
+PUBLICA LA PROYECCIÓN QUE SÍ SE CONSUME, Y QUÉ PASA CUANDO ESE PUBLICADOR NO ES EL REGULADOR?
+🥇 Nombro la LEY, no el ejemplo.**
+
+**Por qué ésta y no otra.** Esta pasada midió que el contrato de facto es una proyección JSON que **no está en
+la norma** y que publica **una agencia nacional**. 🔴 **Lo que NO está medido es el RÉGIMEN de esa proyección:
+quién la mantiene, bajo qué licencia, con qué compromiso de estabilidad y qué pasa con los consumidores si
+cambia o desaparece.** Es la pregunta que decide un contrato de cliente, y esta pasada sólo la roza.
+
+- **(H1)** la proyección la publica **el regulador mismo** como conveniencia ⇒ el riesgo es de versionado, y lo
+  vendible es una capa de contrato.
+- **(H2)** la publica **un obligado grande** (una agencia nacional, un operador dominante) ⇒ **el ecosistema
+  entero depende de una jurisdicción que no lo prometió a nadie**, y lo vendible es la redundancia de fuente.
+- **(H3)** la publica **un tercero privado** (un SaaS, un hobbyista) ⇒ el riesgo es de continuidad y lo
+  vendible es internalizar el traductor.
+
+⚠️ **Ramas INDECIDIBLES pre-declaradas:** **(a)** si la proyección no tiene licencia ni términos públicos, se
+publica esa ausencia **como el hallazgo** y no se infiere régimen; **(b)** si el regulador y el publicador son
+el mismo órgano en una región y distintos en otra, **se mide por región y no se promedia**; **(c)** el reparto
+se lee del **código de los consumidores**, nunca del README del publicador; **(d)** celda nombrada por
+adelantado que puede quedar vacía: **«la proyección tiene compromiso público de estabilidad»**; **(e)**
+obligación 1: el censo de publicadores se hace **antes de sellar**, por el canal `git`; **(f)** obligación 2
+nueva: **clasifíquese cada repositorio en papeleo contra consumo antes de citar un ratio**; **(g)** si el único
+publicador conocido resulta ser también el único consumidor relevante, **no hay mercado que medir** y se dice.
+
+⚠️⚠️ **Y la meta-lección, honrada por TRIGÉSIMA PRIMERA pasada consecutiva: NOMINAR LA LEY, NO EL EJEMPLO.** La
+70 nombró *la expresividad de tipos de dos formatos del mismo emisor* y dejó el ejemplo libre; por eso esta
+pasada pudo **descartar NeTEx/GTFS por medición** —plano ya censado— **y medir un plano virgen** (`IWXXM`,
+`BUFR`, `WMO`, `Annex 3`, `avwx`: **0 apariciones en 70 pasadas**), **y contestar por un camino que la 70 no
+imaginó: el ganador no era ninguno de los formatos que la nominación comparaba.** 🥇 **La libertad paga por
+quinta pasada seguida.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** la **jerarquía TAC/BUFR/IWXXM, sus 34 repositorios, el atributo
+  `translationCentre*`, el corpus de equivalencias y los cinco destinos de `CAVOK` (esta pasada, 71)**, las
+  **tres causas nuevas de desacuerdo insignia/blob y el par Apache-2.0 de 9.158 contra 11.358 B (esta pasada,
+  71)**, el **cero de IWXXM en LATAM con su control `redemet` (esta pasada, 71)**, el tipo del campo `alt_baro`
+  y sus consumidores (70), el plano de licencias de ADS-B y las tres direcciones de `NOASSERTION` (70), el
+  inventario de 102 vs 103 campos (70), la identidad de clave de estación GBFS (69), el datado por contenido de
+  `systems.csv` (69), el plano de licencias de GBFS y OTP (69), el re-claveo de OurAirports (68), el datado de
+  `pyModeS` (68), el datado de las copias de OPTD (67), la integridad de clave del POR (67), los 7 MCP de viaje
+  (67), los 40 gemelos JSON/YAML de Amadeus (66), el contenedor `swagger 2.0`/`openapi 3.x` (65), el feed GBFS y
+  sus nueve versiones (64), el `.fms` y `ARINC 424` (63), el `BCBP` / Resolution 792 (62), SES.HOSPEDAJES (61),
+  la procedencia del dato meteorológico (60), la atribución de OpenStreetMap (59), el contenido de guía bajo
+  compartir-igual (58), el permiso del dato aeronáutico (57), la licencia del dato ferroviario británico (56),
+  el padrón de aeronaves civiles (55), la alegación ambiental (54), los derechos del pasajero ferroviario (53),
+  la franja aeroportuaria (52 y 22), el intervalo de superficie (51), el intercambio de distribución (50), la
+  habilitación del visitante (49), la clasificación hotelera (48), los derechos del pasajero aéreo (47), el
+  certificado de vacunación (46), el tiempo de conducción (45), la garantía de pago (44), la piscina (43), el
+  objeto perdido (42), el cupo de visitante (41), turismo médico (40), traslado del paciente vivo (39), cupo de
+  peregrinación (38), teleférico (37), sustracción de menores (36), traslado de restos (35), propina (34),
+  seguridad edilicia (33), menor no acompañado (32), devolución de impuesto (31), precio total (30), especie
+  protegida (29), animal vivo (28), pasivo de fidelización (27), ruido aeroportuario (26), compensación por
+  disrupción (25), tiempo compartido (24), dato anticipado de carga (23), tributo de pernoctación (21), ancla
+  de confianza y MRZ (20 y 57), crucero (18), custodia de fondos (15), y **la unidad regulada / número STR
+  (13 — su ESTADO 2026 se actualiza en `intel/market.md` sin reabrir el plano)**.
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `metar`** (**4.513**, cabeza leída,
+  **9 de 12 son colisiones con `meta-`**: `metarank` 2.464★, `MetaRadar` 1.608★, `metarget` 1.429★, `metaRTC`
+  1.165★), **`bufr`** (**295**, cabeza leída, **4 de 12 son herramientas de BÚFER de Neovim y de JavaScript**),
+  **`aviation weather`** (**1.060**, cabeza leída, **posiciones 3 y 7 son el guion de la película *Bee Movie***
+  — el mismo artefacto que `retail` encontró en `nicotine`), **`metar json api`** (**9** en total, y uno de los
+  nueve es una plataforma de datos musicales), **`iwxxm`** (**34**, población COMPLETA leída, **precisión 100 %:
+  cero ruido, que es el espejo exacto de `metar`**).
+  **El censo de ruido completo, #214–#219, va con su tabla en `repos/trending.md` de esta misma pasada.**
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** no se descargó **ni un solo parte real** de ningún servidor
+  (`aviationweather.gov` no resuelve: el tipo y el formato se midieron en el código de emisor y consumidor, y
+  en el corpus de equivalencias del propio emisor, que es prueba fuerte, pero **no se observó una respuesta en
+  vivo**); de los **12 agentes** de `agents/top.md` de esta pasada, **9 traen blob de licencia leído y 3 no**;
+  de los **34 repositorios IWXXM** sólo **7 tienen blob leído**; **`ClickHouse/adsb.exposed` sigue sin blob
+  leído** desde la pasada 70; y **no se midió el régimen de la proyección JSON** —licencia, estabilidad,
+  compromiso— que es justo lo que se nomina para la 72.

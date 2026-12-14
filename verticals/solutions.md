@@ -3290,3 +3290,29 @@ Frappe/ERPNext ese punto es el *hook* de validación del DocType; en `Kamra-PMS`
 (`Kamra-PMS` y las insignias MIT se publican como insignia). **Siete de las 37 URL de esta pasada no usan
 `main` ni `master`, y cinco de esas siete están en esta tabla** — es la tabla con más riesgo de script de
 clonado roto de todo el KB.
+
+## Plataformas verticales — addendum de la pasada 71 (2026-12-14) — lo que se puede LEVANTAR en meteorología aeronáutica
+
+**Criterio de esta sección, el de siempre: una plataforma es algo que se despliega y se personaliza, no una
+biblioteca.** En este plano hay cuatro cosas desplegables y conviene saber cuál es cuál **antes** de prometer
+nada, porque dos de ellas son el traductor de un formato obligatorio y una de ellas es GPL.
+
+| Qué es | Repo | Licencia (blob leído) | Se despliega como | Veredicto para un encargo |
+| --- | --- | --- | --- | --- |
+| **API REST de meteorología aeronáutica, auto-hospedable** | [avwx-rest/avwx-api](https://github.com/avwx-rest/avwx-api) | **MIT** (1.080 B / `84b52bd590cf`) | servicio HTTP sobre `avwx-engine` | 🥇 **El punto de partida.** MIT de arriba abajo (motor + API), y el cliente se queda con su propio endpoint en vez de depender de una agencia extranjera |
+| **Validador de IWXXM** | [iblsoft/iwxxm-validator](https://github.com/iblsoft/iwxxm-validator) | **Apache-2.0** (11.358 B / `cfc7749b96f6`) | job de validación XSLT/Schematron | ✅ **Embebible.** Es lo que se pone en la puerta de ingesta si el cliente RECIBE IWXXM de un proveedor |
+| **Traductor TAC→IWXXM de referencia** | [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | 🔴 **GPL-3.0** (32.473 B / `1b3782ccad7b`) | **proceso batch en contenedor propio** | ⚠️ **Sólo fuera del producto.** Entra TAC, sale IWXXM, el producto consume el resultado — nunca enlazado dentro del servicio que se vende |
+| **Traductor TAC→IWXXM embebible** | [moryakovdv/iwxxmConverter](https://github.com/moryakovdv/iwxxmConverter) | **Apache-2.0** (9.158 B / `7406c86c7a8e`) | biblioteca Java / servicio JAXB | ✅ **La alternativa permisiva a GIFTs** cuando el cliente necesita la conversión DENTRO del producto |
+| **Tablas y esquemas normativos** | [wmo-im/iwxxm](https://github.com/wmo-im/iwxxm) · [wmo-im/BUFR4](https://github.com/wmo-im/BUFR4) | 🔴 **sin licencia** · **MIT** (1.083 B / `1840225ada0b`) | artefactos de datos que se vendorizan | ⚠️ **Asimetría a vigilar: las tablas de BUFR son MIT y los esquemas de IWXXM no tienen licencia**, siendo estos últimos los que la norma OBLIGA a usar |
+
+🔴 **EL CERO QUE HAY QUE DECIR, y es el mismo patrón que esta KB ya documentó en asistencia en viaje y en
+categorización hotelera: NO EXISTE PLATAFORMA ABIERTA DE METEOROLOGÍA AERONÁUTICA.** No hay un «Odoo del
+OPMET». Hay analizadores (bibliotecas), traductores (batch), un validador y una API de un solo autor. Las cinco
+aplicaciones que consumen IWXXM en todo GitHub **suman cero estrellas**. Quien prometa «una plataforma abierta
+que personalizamos» en este plano está prometiendo un desarrollo a medida con otro nombre.
+
+🥇 **La regla de esta KB se vuelve a cumplir, por enésima vez y conviene decirlo en la sala: la INTELIGENCIA se
+importa (MIT, analizadores, validadores), la PLATAFORMA hay que construirla o enlazarla.** Lo específico de
+este plano es que **el traductor del formato obligatorio es GPL-3.0**, así que la frontera de licencia y la
+frontera de arquitectura **coinciden**: el batch de conversión vive en su propio contenedor por las dos
+razones a la vez, y eso hace la decisión fácil de defender ante el cliente.

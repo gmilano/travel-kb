@@ -5505,3 +5505,44 @@ importa, la plataforma se enlaza y el dato se despliega aparte: tres planos, tre
 ⚠️ **Hueco declarado:** de los 14, sólo **4** traen blob de licencia leído por bytes (los que la insignia dejaba
 en duda más los dos MIT medidos). Los 10 restantes se publican con la licencia de la INSIGNIA y así se dice,
 porque la obligación 7 pide leer el blob y esta pasada gastó su presupuesto de lectura en el plano ADS-B.
+
+## Agentes y skills de viaje — addendum de la pasada 71 (2026-12-14)
+
+**La capa agéntica de meteorología aeronáutica, y qué FORMATO pide cada uno por el cable.** Todas las URL
+verificadas con `git ls-remote` **después** de escribirlas; la licencia se marca *(blob)* cuando se leyó por
+bytes con `git cat-file` y *(insignia)* cuando sólo se tiene el badge de la API — la obligación 7 de esta KB
+prohíbe clasificar por insignia, así que las tres filas *(insignia)* son **huecos declarados, no datos**.
+
+| Agente / skill | Repo | Licencia | ★ | Formato que pide en el código | Blob leído |
+| --- | --- | --- | --- | --- | --- |
+| `aviation-weather-mcp-server` — METAR/TAF/PIREP/SIGMET/CWA | [cyanheads/aviation-weather-mcp-server](https://github.com/cyanheads/aviation-weather-mcp-server) | **Apache-2.0** (11.317 B / `7915fc5b0477`) | 5 | 🔴 **`&format=json`** en METAR y TAF; `geojson` en AIRMET | ✅ (blob) |
+| `aviation-weather-mcp` — METAR/TAF | [zealoushacker/aviation-weather-mcp](https://github.com/zealoushacker/aviation-weather-mcp) | **MIT** (1.066 B / `550d912edbd8`) | 7 | 🔴 **`format: 'json'` ×5**, mientras ofrece al agente `'raw' \| 'decoded'` | ✅ (blob) |
+| `aviation-mcp` — METAR decodificado para agentes | [Perufitlife/aviation-mcp](https://github.com/Perufitlife/aviation-mcp) | **MIT** (1.070 B / `ec0700e64d38`) | 3 | no medido en código esta pasada | ✅ (blob) |
+| `metar-mcp-server` | [tfraudet/metar-mcp-server](https://github.com/tfraudet/metar-mcp-server) | **MIT** (1.072 B / `1f68fd823f25`) | 1 | no medido en código esta pasada | ✅ (blob) |
+| `mcp-metar` | [daedalus/mcp-metar](https://github.com/daedalus/mcp-metar) | **MIT** (1.069 B / `0b6ac0eaf73a`) | 0 | no medido en código esta pasada | ✅ (blob) |
+| `open-weather-stations` — SDK de estaciones de superficie y aeronáuticas | [Shadojus/open-weather-stations](https://github.com/Shadojus/open-weather-stations) | **MIT** (1.065 B / `bbca95cbe452`) | 1 | OpenAPI 3 propio | ✅ (blob) |
+| `flight-plan-aviation-ops-agent-skill` — plan de vuelo y ops | [dungnotnull/flight-plan-aviation-ops-agent-skill](https://github.com/dungnotnull/flight-plan-aviation-ops-agent-skill) | **MIT** (1.109 B / `5a20e8b31dda`, 🥇 **con BOM `ef bb bf`**) | 4 | no medido en código esta pasada | ✅ (blob) |
+| `hermes-travel-skills` — skills de viaje en tiempo real | [shlomsh/hermes-travel-skills](https://github.com/shlomsh/hermes-travel-skills) | **MIT** (1.071 B / `42643b89dcd9`) | 13 | no medido en código esta pasada | ✅ (blob) |
+| `wander-agent` — 66 herramientas, sin claves de API | [VirajMishra1/wander-agent](https://github.com/VirajMishra1/wander-agent) | **MIT** (1.069 B / `111765219511`) | 10 | no medido en código esta pasada | ✅ (blob) |
+| `aviation-weather-mcp` (briefings para Claude) | [mariow/aviation-weather-mcp](https://github.com/mariow/aviation-weather-mcp) | 🔴 **SIN FICHERO DE LICENCIA** (verificado con `git ls-tree`, no inferido) | 4 | — | ✅ (ausencia verificada) |
+| `metarmcp` — METAR desde el AWC de la NOAA | [mangobanaani/metarmcp](https://github.com/mangobanaani/metarmcp) | ⚠️ sin licencia según la API | 2 | — | ❌ (insignia) |
+| `weatherradar-mcp` — radar y METAR/TAF de Canadá | [browoz/weatherradar-mcp](https://github.com/browoz/weatherradar-mcp) | ⚠️ sin licencia según la API | 1 | — | ❌ (insignia) |
+
+🥇🥇 **El dato que ordena toda la tabla: de los 26 repositorios del token `metar mcp`, CERO consumen IWXXM — el
+formato que el Anexo 3 de OACI exige desde noviembre de 2020. Los dos cuyo código se leyó piden JSON, que no es
+un formato de la norma.** La capa agéntica de este vertical se construyó entera sobre la proyección JSON de una
+agencia nacional.
+
+🥇 **Y el detalle de diseño que hay que copiar y a la vez vigilar**, leído de
+`zealoushacker/aviation-weather-mcp:src/services/aviationWeather.ts:67,103`: la herramienta expone al agente
+`format?: 'raw' | 'decoded'` **mientras la llamada HTTP lleva `format: 'json'` fija**. *Está bien como producto
+—al agente se le ofrece presentación, no transporte— y está mal como contrato: el cliente que lo adopte hereda
+una dependencia de formato que su propio API no menciona.*
+
+⚠️ **Cómo usar esto en un encargo.** Para una herramienta de meteorología aeronáutica, **el punto de partida es
+el analizador, no el agente**: `avwx-rest/avwx-engine` (MIT, 126★) resuelve METAR y TAF, y
+`avwx-rest/avwx-api` (MIT, 80★) es ese motor ya envuelto en REST y **auto-hospedable**. Los MCP de la tabla son
+envoltorios delgados sobre una API pública; su valor es la forma del *tool call*, no el análisis.
+🔴 **Lo que NINGUNO resuelve, y es el hueco de producto de este plano: el significado. Cinco analizadores ponen
+`CAVOK` en cinco sitios distintos (`intel/trends.md` §535), así que dos agentes «equivalentes» pueden dar
+techos de nubes distintos para el mismo parte sin que ninguno falle.**

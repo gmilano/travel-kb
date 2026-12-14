@@ -13,6 +13,50 @@ updated: 2026-12-14
 
 
 
+## 2026-12-14 — pasada 71: el formato que la ley exige tiene 34 repos en todo GitHub, y 9 son traductores
+
+**Lo que se movió, medido por bytes y por censo completo.** El Anexo 3 de OACI exige **IWXXM** —XML/GML con XSD
+y Schematron— para el intercambio internacional de meteorología aeronáutica **desde noviembre de 2020**
+(Enmienda 78, aplicabilidad con la 79; la retirada del TAC se propone para **2030**, Enmienda 83 con
+aplicabilidad prevista en **nov-2027**). **El censo de su ecosistema público cabe en una pantalla.**
+
+| Token | Hits | Qué hay realmente en la cabeza |
+| --- | --- | --- |
+| `iwxxm` | **34** | 🥇 **población mundial completa y 100 % limpia: cero ruido.** 9 traductores, 16 artefactos de la propia norma, 1 validador, 3 de datos de ejemplo, **5 aplicaciones y las cinco con 0★** |
+| `metar parser` | **175** | los 12 primeros son analizadores reales de TAC, **10 de 12 MIT** |
+| `bufr` | **295** | 🔴 **4 de 12 son herramientas de BÚFER**: `bufresize.nvim` 175★, `mini.bufremove` 115★, `uber/bufrw` 32★, `super-bufrd` 29★ |
+| `metar` | **4.513** | 🔴 **9 de 12 son colisiones con `meta-`**: `metarank` 2.464★, `MetaRadar` 1.608★, `metarget` 1.429★, `metaRTC` 1.165★, `MetaRocq` 575★, `MetaRec` 308★, `metareflect` 262★, `MetaR-CNN` 202★, `metarest` 191★ |
+
+**La capa que de verdad existe, con licencia leída por bytes:**
+
+| Repo | Licencia (blob) | ★ | Último push | Qué aporta |
+| --- | --- | --- | --- | --- |
+| [wmo-im/iwxxm](https://github.com/wmo-im/iwxxm) | 🔴 **sin fichero de licencia** | 63 | 2026-10-30 | los esquemas normativos que la ley exige usar |
+| [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | 🔴 GPL-3.0 (32.473 B / `1b3782ccad7b`), insignia `NOASSERTION` | 17 | 2025-12-29 | el traductor TAC→IWXXM de referencia |
+| [moryakovdv/iwxxmConverter](https://github.com/moryakovdv/iwxxmConverter) | Apache-2.0 (9.158 B / `7406c86c7a8e`) | 9 | 2026-07-24 | JAXB embebible |
+| [fmidev/fmi-avi-messageconverter-iwxxm](https://github.com/fmidev/fmi-avi-messageconverter-iwxxm) | MIT (1.077 B / `bfa952289df9`) | 6 | **2026-12-14 (hoy)** | el módulo del servicio meteorológico finlandés |
+| [EMPIRIC2/TAC-to-IWXXM](https://github.com/EMPIRIC2/TAC-to-IWXXM) | Apache-2.0 *(insignia)* | 4 | 2026-12-11 | web + microservicios, el más nuevo del plano |
+| [0neTX/Iwxxm.Net](https://github.com/0neTX/Iwxxm.Net) | MIT *(insignia)* | 2 | 2026-12-11 | procesador .NET, activo este mes |
+
+🥇 **El hallazgo que hay que llevarse: el ecosistema del formato obligatorio ES la capa de adaptación.** Lo que
+está vivo esta semana (`fmidev` hoy, `EMPIRIC2` y `0neTX` el día 11) son **convertidores**, no aplicaciones.
+
+### Censo de ruido — series #214 a #219 (obligación: todo recuento de ausencia con su listado crudo)
+
+| # | Token | Hits | Patología medida |
+| --- | --- | --- | --- |
+| **#214** | `metar` | 4.513 | **colisión de prefijo con `meta-`**: 9 de los 12 primeros. El token del formato más consumido del plano es inservible para censar el plano |
+| **#215** | `bufr` | 295 | **colisión con «buffer»**: 4 de 12 son plugins de Neovim y utilidades de JavaScript |
+| **#216** | `aviation weather` | 1.060 | 🥇 **posiciones 3 y 7 son el guion de la película *Bee Movie*** (`danderfer/Comp_Sci_Sem_2` 234★, `MarkipTheMudkip/in-class-project-2` 99★) — **el mismo artefacto que `retail` encontró en `nicotine` y travel en la pasada 53** |
+| **#217** | `metar json api` | **9** | población entera de nueve, y **uno de los nueve es una plataforma de datos musicales** (`yashhooda1/soundpulse`) |
+| **#218** | `iwxxm` | **34** | 🥇 **ruido CERO: precisión del 100 %.** El espejo exacto de `#214` — un token tan especializado que no colisiona con nada, y por eso mismo delata que su población es pequeña, no que su búsqueda sea mala |
+| **#219** | `redemet` | **27** | limpio; **es el control intra-región de LATAM** (`intel/trends.md` §537): la región construye lectores de meteorología aeronáutica, contra la API JSON de su agencia, no contra el formato de la norma |
+
+🔧 **Regla de censo que sale de #214 contra #218, y vale para cualquier vertical: un token con MUCHOS hits y
+mucho ruido y un token con POCOS hits y ninguno pueden describir el mismo plano. El recuento no mide adopción;
+mide cuántas cosas se llaman parecido. Antes de citar un ratio entre dos tokens hay que clasificar qué HACE
+cada repositorio** — en este plano, 25 de los 34 de `iwxxm` son el expediente del propio regulador y no consumo.
+
 ## 2026-12-14 — pasada 70: el emisor que EMITE dos tipos y DOCUMENTA uno, en su propio repositorio
 
 **Lo que se movió, medido por bytes.** El emisor del fichero que todo el ecosistema ADS-B consume,

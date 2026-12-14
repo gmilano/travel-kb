@@ -3090,6 +3090,42 @@ consumidores dejaría que un asistente lo gestionara todo, y Expedia describe un
 **cerca del 70 %** que prefiere cerrar la reserva con una marca de confianza. **El agente gana la
 investigación y pierde el cierre.** Quien venda «el agente reserva solo» en esta región vende contra el dato.
 
+### Añadido pasada 71 (2026-12-14) — North America: la región PUBLICA el contrato de facto del mundo, y no se lo prometió a nadie
+
+**Adopción, lo medido por terceros.** Deloitte sitúa el uso de IA generativa para planificar viaje en **cerca de
+una cuarta parte** de los viajeros, con el uso **triplicado entre 2023 y 2025** y liderado por *millennials*. Una
+encuesta de marzo de 2026 da **64 % de adopción de plataformas de IA autónomas entre quienes ya usan IA** y el
+uso entre *baby boomers* **duplicado hasta el 27 %**. Del lado de la oferta, la cobertura de Phocuswright 2026
+proyecta que los agentes podrían reservar **entre el 15 % y el 50 %** de los billetes aéreos en dos años, y se
+reporta que Google pasó la reserva hotelera agéntica a **pruebas en vivo en EE. UU. en agosto de 2026**.
+⚠️ **Son cifras de prensa sectorial y de consultora, no auditadas, y la horquilla 15–50 % es tan ancha que sirve
+para orientar una conversación, no para dimensionar un negocio.**
+
+**Regulación.** Lo más concreto sigue siendo la **recomendación legislativa de la Casa Blanca para un marco
+federal de IA (marzo de 2026)**, orientada a acercar la regulación a un estándar único; Deloitte lista la
+*supervisión tecnológica* entre sus puntos de vigilancia de 2026. 🔴 **No hay norma de IA aplicable a viaje en
+vigor: el riesgo regulatorio de la región es la FRAGMENTACIÓN estatal, no una obligación federal.**
+
+🥇🥇 **Y la posición estructural que esta pasada descubre, que vale más que cualquiera de esas cifras: esta
+región publica el contrato de dato que consume el mundo.** El Anexo 3 de OACI exige IWXXM desde 2020, pero la
+capa agéntica entera —los 26 repositorios del token `metar mcp`— consume la **proyección JSON de
+`aviationweather.gov`**, que publica el *Aviation Weather Center* del NWS. **Y la prueba está dentro del
+artefacto normativo:** las instancias IWXXM del corpus oficial llevan
+`translationCentreName="NCEP Central Operations"` y `translationCentreDesignator="KWNO"` — **el centro de
+traducción nombrado dentro del XML es estadounidense**.
+
+| Pieza de la región | Repo | Licencia | Qué significa comercialmente |
+| --- | --- | --- | --- |
+| Traductor TAC→IWXXM de referencia (autor del NWS) | [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | 🔴 **GPL-3.0** (32.473 B / `1b3782ccad7b`) | el traductor de la agencia **no es embebible**: batch aislado |
+| Modelo lógico de la extensión estadounidense | [NOAA-MDL/iwxxm-us-modelling](https://github.com/NOAA-MDL/iwxxm-us-modelling) | `NOASSERTION`, **0★** | la extensión nacional del formato obligatorio **no tiene comunidad** |
+| Proyección JSON que el mundo consume | `aviationweather.gov/api/data` | 🔴 **sin términos públicos medidos** | 🔴 **dependencia de jurisdicción: el ecosistema global cuelga de un endpoint de una agencia federal** |
+
+🎯 **Oportunidad concreta y vendible aquí: «redundancia de fuente».** Levantar
+[avwx-rest/avwx-api](https://github.com/avwx-rest/avwx-api) (**MIT**, 1.080 B / `84b52bd590cf`) dentro del
+cliente y tratar el endpoint federal como **origen reemplazable**. Es un encargo pequeño, defendible con una
+sola frase —*«hoy su producto depende de una API que nadie le prometió»*— y **es la misma venta en las cuatro
+regiones**, porque el endpoint es el mismo para todas.
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -6164,6 +6200,45 @@ recuento. 🔴 **Reserva: es prensa sectorial y recuento propio, no registro mer
 en el **Reino Unido**, pero sí alcanza a las empresas británicas que operan en la UE. **Reino Unido y UE son
 dos ámbitos, no uno, y la región EMEA del KB los contiene a los dos.**
 
+### Añadido pasada 71 (2026-12-14) — EMEA: la única región que SÍ fabrica el formato obligatorio, y lo que fabrica son traductores
+
+**Adopción, con la muestra más grande de las cuatro regiones.** El informe *Ticket to Travel* de Marriott Bonvoy
+para EMEA (2026) encuesta a **más de 22.000 adultos en 11 mercados**: **más de la mitad** de los viajeros de la
+región ya ha usado IA para planificar o investigar un viaje; **más del 70 % de los de 18 a 24 años** la usan
+*«todo el tiempo»*; y el tramo de **55 a 64 pasa del 18 % (2024) al 29 %**. Del lado de la inversión, las
+*startups* europeas de IA aplicada a viaje levantaron **158 M USD en los tres primeros trimestres de 2026**,
+**más del 20 % de la financiación de riesgo europea divulgada del año**. ⚠️ **El contraste con la adopción
+empresarial sigue siendo el de siempre: experimentación amplia, uso generalizado declarado por una minoría
+mínima de ejecutivos.**
+
+**Regulación: sigue siendo la región con ley horizontal.** El **Reglamento de IA de la UE** avanza hacia plena
+exigibilidad y la Comisión publicó en **julio de 2026** orientaciones sobre **obligaciones de transparencia** de
+los sistemas de IA. 🥇 **Consecuencia de diseño que esta KB repite porque sigue siendo cierta: constrúyase
+cumpliendo la norma más estricta de las cuatro regiones y reléjese donde no aplique, nunca al revés.** Y el
+aviso de visibilidad de Skift —*los hoteles independientes europeos arriesgan ser invisibles en las respuestas
+de IA antes siquiera de competir por una reserva*— es un encargo de SEO agéntico, no de marketing.
+
+🥇🥇 **Lo que esta pasada añade y nadie más tiene: EMEA es la ÚNICA región con oferta real del formato que la
+norma exige — y toda su oferta son traductores y validadores, ni una sola aplicación.**
+
+| Pieza | Repo | Licencia (blob leído) | País |
+| --- | --- | --- | --- |
+| Módulo de conversión IWXXM (push **hoy**) | [fmidev/fmi-avi-messageconverter-iwxxm](https://github.com/fmidev/fmi-avi-messageconverter-iwxxm) | **MIT** (1.077 B / `bfa952289df9`) | Finlandia (servicio meteorológico) |
+| Validador Schematron de IWXXM | [iblsoft/iwxxm-validator](https://github.com/iblsoft/iwxxm-validator) | **Apache-2.0** (11.358 B / `cfc7749b96f6`) | Eslovaquia |
+| Conversor JAXB TAC→IWXXM | [moryakovdv/iwxxmConverter](https://github.com/moryakovdv/iwxxmConverter) | **Apache-2.0** (9.158 B / `7406c86c7a8e`) | EMEA |
+| Importación de TAC a IWXXM en GeoWeb | [ernstdevreede/GeoWeb-TacImport](https://github.com/ernstdevreede/GeoWeb-TacImport) | sin licencia *(insignia)* | Países Bajos |
+| Modelado IWXXM-SX | [spatineo/iwxxm-sx-modelling](https://github.com/spatineo/iwxxm-sx-modelling) | sin licencia *(insignia)* | Finlandia |
+
+**Y la región administra la obligación con documento propio:** las *Guidelines for the Implementation of OPMET
+Data Exchange using IWXXM* (**EUR Doc 033**) y el grupo de gestión de datos EUR que mantiene Austrocontrol.
+⚠️ **Dato duro, no retórico: la implantación está documentada hasta el detalle y el ecosistema de software que
+la acompaña suma 23 estrellas entre sus cinco piezas.**
+
+🎯 **Oportunidad concreta: el encargo de EMISIÓN.** Es la única región donde un cliente obligado a **producir**
+IWXXM es un caso real y frecuente. El paquete vendible es *traductor Apache-2.0 dentro del producto + validador
+Schematron en la puerta + registro de rechazos*, con el GPL-3.0 de GIFTs **fuera** y usado sólo como referencia
+de paridad. **Es el `Patrón 82` tal cual.**
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -9002,6 +9077,41 @@ reportada de 763 M USD en julio de 2026.**
 operador real — [`Trip-com-Group/trip-deals-plugin`](https://github.com/Trip-com-Group/trip-deals-plugin)
 (**Apache-2.0**, 134★) y [`tczyliu/china-travel-kit`](https://github.com/tczyliu/china-travel-kit) (**MIT**,
 180★, con la fuente del dato declarada). **Importar la integración y aportar el cumplimiento coreano encima.**
+
+### Añadido pasada 71 (2026-12-14) — APAC: más adopción que nadie, la guía de implantación más detallada del mundo, y un registro regional con 0★
+
+**Adopción: la región va primera y no por poco.** Booking.com reporta **64 % de viajeros de APAC usando IA**
+durante la planificación o el viaje; el informe *Future of APAC Travel* de Expedia sitúa la adopción
+**empresarial en torno al 79 %**, con **97 %** declarando que la usará. Trip.com reportó un crecimiento de
+**~400 % interanual** en volumen de pedidos asistidos por IA, y Fliggy publicó una *skill* de viaje para que
+terceros añadan reserva a sus agentes. **Las OTA chinas están exportando a la región su modelo móvil completo
+—contenido, pagos, alianzas y ahora reserva por IA—.**
+
+**Regulación: diversidad, no vacío.** Lo más concreto medido no es de IA sino de competencia — la sanción
+antimonopolio del regulador chino a Trip.com Group (**763 M USD**). ⚠️ **Y eso es exactamente el riesgo de la
+región para un encargo: la restricción que muerde no llega por la vía de la IA sino por la de competencia, datos
+y canal, y cambia por jurisdicción.**
+
+🥇🥇 **Lo que esta pasada añade: APAC es la región que MEJOR ha documentado la obligación de formato del mundo, y
+su registro de implantación es un repositorio de GitHub con cero estrellas.** Las *IWXXM Implementation FAQs*
+de la oficina APAC de OACI van por su **3.ª edición (marzo de 2025)** y las *Guidelines for the implementation of
+OPMET data exchange using IWXXM* son el documento más citado del plano — mientras que:
+
+| Pieza de la región | Repo | Licencia | ★ |
+| --- | --- | --- | --- |
+| **Registro APAC del estado de implantación de IWXXM** | [airservicesaustralia/APAC-IWXXM-Registry](https://github.com/airservicesaustralia/APAC-IWXXM-Registry) | 🔴 **sin licencia** | **0** |
+| Monitor de operaciones SIGMET con tubería IWXXM (2026) | [songhan89/sigmet-wiw2-astra](https://github.com/songhan89/sigmet-wiw2-astra) | sin licencia *(insignia)* | **0** |
+
+🥇 **Esas dos filas son, literalmente, dos de las cinco únicas aplicaciones de IWXXM que existen en GitHub — y
+las cinco tienen 0★.** La región con la mejor documentación normativa del mundo y la mayor adopción de IA de
+viaje del mundo **no ha producido un ecosistema de software del formato obligatorio**, y no por falta de
+capacidad: es que el ecosistema entero, aquí también, consume la proyección JSON.
+
+🎯 **Oportunidad concreta: el encargo de ESTADO DE CUMPLIMIENTO.** Un cliente aeronáutico de la región necesita
+saber qué Estados vecinos emiten IWXXM válido y cuáles no, y hoy esa respuesta vive en un registro sin licencia
+con 0★ y en PDF. **Un servicio que valide con Schematron lo que llega de cada Estado y publique un cuadro de
+mando de conformidad es construible con dos piezas Apache-2.0 y es exactamente lo que la documentación de la
+región pide y el software de la región no da.**
 
 ### LATAM
 
@@ -12088,6 +12198,46 @@ completo sin la carga de etiquetado y registro que EMEA ya exige y que Corea exi
 CADUCIDAD.** El PL 2338 está en la última cámara. **Un despliegue LATAM que no se diseñe hoy con el etiquetado
 y el registro de decisiones de EMEA tendrá que rehacerse, y lo barato es construirlo ya cumpliendo la norma más
 estricta de las cuatro regiones y relajarla donde no aplique — nunca al revés.**
+
+### Añadido pasada 71 (2026-12-14) — LATAM: cero repositorios del formato obligatorio, y el control que demuestra que NO es falta de capacidad
+
+**Adopción y mercado.** El mercado de IA aplicada a turismo en América Latina se proyecta de **93,7 M USD (2024)
+a 372,6 M USD (2029)**, un **25,9 % CAGR** ⚠️ *(estimación de una sola casa de análisis: cítese como orden de
+magnitud, nunca como dato)*. Un estudio patrocinado por Booking.com sitúa a la región **primera del mundo en
+familiaridad con la IA (89 %)**, y Skift describe un recorrido de planificación **menos dominado por
+plataformas y muy apoyado en buscador**, que es justo la condición que acelera el descubrimiento por IA.
+
+**Quién se mueve, con nombre.** El gobierno de **Perú** lanzó un asistente de viaje con IA **integrado en
+`peru.travel` en abril de 2026** (MINCETUR y PROMPERÚ); **Chile** tiene asistente de IA en su app oficial y
+**Argentina** un planificador; **Rappi** empuja viaje desde la *super app* con fidelización y personalización.
+**Regulación: no se encontró ninguna norma de IA aplicable a viaje en vigor en la región** — el PL 2338
+brasileño sigue su trámite. 🔴 **Un despliegue LATAM diseñado hoy sin el etiquetado y el registro de decisiones
+que EMEA ya exige tendrá que rehacerse; lo barato es construirlo cumpliendo la norma más estricta.**
+
+🥇🥇 **Y el hallazgo de esta pasada, que es un CERO y viene con su control dentro de la región, como manda la
+regla: de los 34 repositorios de IWXXM que existen en todo GitHub, CERO son de LATAM.** Cero servicios
+meteorológicos, cero operadores, cero registros regionales — frente al registro APAC y al modelo estadounidense.
+
+**El control intra-región, que es lo que convierte ese cero en información:**
+
+| Token / emisor de la región | Repos | Ejemplos (licencia) | Qué consumen |
+| --- | --- | --- | --- |
+| **`redemet`** — red de meteorología aeronáutica del DECEA (Brasil) | **27** | [josuehfa/pyredemet](https://github.com/josuehfa/pyredemet) (**MIT**) · [rodrigodsluz/redemet-api](https://github.com/rodrigodsluz/redemet-api) · [lucascantos/redemet-crawler](https://github.com/lucascantos/redemet-crawler) | 🥇 **la API JSON/REST de la agencia** |
+| **INMET** (Brasil) | 5 | [Quantilica/inmet-fetcher](https://github.com/Quantilica/inmet-fetcher) (**MIT**) | la API de la agencia |
+| **SMN** (Argentina) | 1 | [fedeclavero/smn-apis](https://github.com/fedeclavero/smn-apis) (**MIT**) | la API de la agencia |
+
+🥇🥇 **La región SÍ construye lectores de meteorología aeronáutica —27 sólo alrededor de REDEMET— y los
+construye contra la proyección JSON de su propia agencia, exactamente igual que Norteamérica contra
+`aviationweather.gov`. El cero de IWXXM en LATAM no es un cero de capacidad, ni de cultura de dato abierto, ni
+de idioma: es el resultado GLOBAL de esta pasada visto desde dentro de la región.** Es el mismo tipo de control
+que ANVISA aportó en `retail`, y mata las tres excusas de una vez con evidencia local.
+
+🎯 **Oportunidad concreta, y es la más barata de las cuatro regiones: el ADAPTADOR DE AGENCIA.** Existe un patrón
+repetido —27 + 5 + 1 repositorios— de clientes que leen la API JSON de su agencia nacional, cada uno con su
+propio *crawler*. **Un adaptador MIT único, con el mismo modelo de datos que `avwx-engine` y conectores por
+agencia (REDEMET, INMET, SMN), es un entregable pequeño, reutilizable en toda la región y sin un solo
+competidor abierto hoy.** 🔴 **Lo que NO se puede prometer aquí es cumplimiento del Anexo 3: no hay oferta
+regional del formato obligatorio, así que ese trabajo se importa de EMEA o se construye.**
 
 ## Posicionamiento Globant
 
@@ -15523,3 +15673,68 @@ obliga a rehacer el despliegue cuando el PL 2338 se apruebe.**
 5. ⚠️ **Licencia por blob**: sólo **4 de 14** agentes y **2 de 7** plataformas verticales se leyeron por bytes.
 6. ⚠️ **No se descargó ningún `aircraft.json` real de ningún receptor**: el tipo se midió en el CÓDIGO que lo
    emite y en la documentación, que es prueba más fuerte, pero **no se observó una instancia en producción**.
+
+## Market size — addendum de la pasada 71 (el contrato de dato que la norma no define y una agencia publica)
+
+**Lo que se puede citar con fuente y lo que no, separado a propósito.**
+
+| Magnitud | Valor | Fuente y fecha | Fiabilidad |
+| --- | --- | --- | --- |
+| Viajeros de EMEA que han usado IA para planificar | **más de la mitad**; **>70 %** en 18-24 años; **29 %** en 55-64 (desde 18 % en 2024) | Marriott Bonvoy *Ticket to Travel* EMEA 2026, **>22.000 adultos, 11 mercados** | 🥇 la muestra más grande de las cuatro regiones |
+| Viajeros de APAC usando IA | **64 %** | Booking.com, 2026 | ⚠️ encuesta de plataforma |
+| Adopción empresarial APAC | **~79 %**, con **97 %** que planea usarla | Expedia Group, *Future of APAC Travel 2026* | ⚠️ informe de proveedor |
+| Viajeros de EE. UU. con IA generativa para planificar | **~25 %**, uso **triplicado 2023→2025** | Deloitte, *Travel Industry Outlook 2026* | ✅ consultora, metodología publicada |
+| Billetes aéreos reservables por agentes en 2 años | **15 %–50 %** | cobertura de The Phocuswright Conference 2026 | 🔴 **horquilla de 35 puntos: sirve para abrir conversación, no para dimensionar** |
+| Inversión europea en IA de viaje | **158 M USD** en 3T 2026, **>20 %** del capital riesgo europeo divulgado del año | prensa sectorial, 2026 | ⚠️ «divulgado» hace el denominador blando |
+| Mercado LATAM de IA en turismo | **93,7 M USD (2024) → 372,6 M USD (2029)**, 25,9 % CAGR | MarketsandMarkets | 🔴 **una sola casa de análisis** |
+| Familiaridad con IA, LATAM | **89 %**, primera del mundo | estudio patrocinado por Booking.com | ⚠️ patrocinado |
+
+🥇🥇 **Y la magnitud que esta pasada aporta y que no está en ningún informe de mercado, porque se mide con `git`
+y no con encuestas: el tamaño del ecosistema del formato que la ley exige.**
+
+| Capa del dato meteorológico aeronáutico | Población pública | Estrellas de su mejor APLICACIÓN |
+| --- | --- | --- |
+| **TAC** (sin tipos, el histórico) | **175** repos de analizadores | 310★ |
+| **IWXXM** (XML tipado, **exigido por el Anexo 3 desde nov-2020**) | **34** repos en todo GitHub, 9 de ellos traductores | 🔴 **0★** |
+| **BUFR** (binario tipado) | 295 hits, 4 de 12 son ruido de «buffer» | contesta otro deber: intercambio meteorológico general |
+| **JSON** (🥇 **el contrato de facto, y no está en la norma**) | la capa agéntica entera: **26** repos del token `metar mcp`, **0** consumen IWXXM | lo publica **una agencia nacional** |
+
+🔧 **Cómo se usa este cuadro en una sala de cliente:** *«Hay 63 estrellas en los esquemas que la ley obliga a
+usar, cero en cualquier aplicación que los lea, y 310 en el analizador del formato que la ley quiere retirar en
+2030. Su integración no debe apostar por el formato que gana la discusión normativa, sino por el que gana la
+discusión de coste de arranque — y además hay que poder emitir el otro donde la obligación aplique.»*
+
+## Regional-insert pointer — pasada 71
+
+Los cuatro bloques regionales de esta pasada viven **dentro** del único `## Opportunities by region`, uno por
+región, cada uno al final de su sección:
+
+| Región | Qué aporta el bloque de la pasada 71 |
+| --- | --- |
+| **North America** | la región **publica** la proyección JSON que consume el mundo (`translationCentreDesignator="KWNO"` dentro del propio XML normativo); oportunidad = **redundancia de fuente** |
+| **EMEA** | **única región con oferta real del formato obligatorio**, y toda es traductores/validadores (5 piezas, ~23★ entre todas); oportunidad = **encargo de emisión** |
+| **APAC** | la mejor documentación de implantación del mundo y un **registro de conformidad con 0★ y sin licencia**; oportunidad = **cuadro de mando de conformidad** |
+| **LATAM** | **cero repos del formato obligatorio, con control intra-región**: 27 de `redemet` + 5 de INMET + 1 del SMN, todos contra API JSON; oportunidad = **adaptador de agencia MIT** |
+
+**Ninguna sección sólo-LATAM: las cuatro regiones llevan bloque propio en esta pasada, y el cero de LATAM se
+publica con su control dentro de la región, no como una ausencia suelta.**
+
+## Citability & gaps — addendum de la pasada 71
+
+**Citable con prueba de bytes** (leído con `git cat-file`, cero código de terceros ejecutado, 27.ª pasada):
+los pares (longitud, `sha256₁₂`) de 16 licencias; el parte TAC de **63 B / `aaee5541fff1`** y su IWXXM de
+**3.300 B / `c584f5b18a2d`**; los atributos `translationCentre*` del esquema normativo; las cinco ubicaciones de
+`CAVOK` con fichero y línea; el censo completo de **34** repositorios `iwxxm`; **83 de 83 URL vivas** por
+`git ls-remote` y **4 de 4 controles inventados muertos**.
+
+**Citable como prensa o informe, con su etiqueta puesta:** todas las cifras de adopción del cuadro de arriba.
+
+🔴 **Huecos declarados de la pasada 71 (un hueco informado es información; el silencio parece cobertura):**
+
+| Hueco | Por qué importa | Qué haría falta |
+| --- | --- | --- |
+| **`aviationweather.gov` no resuelve desde este entorno** — décima pasada consecutiva sin host primario | 🔴 **el hallazgo central de la pasada es un FORMATO publicado por ese host**, y no se ha observado ni una respuesta real | **un solo host permitido** convierte toda la sección de secundaria a primaria |
+| **Régimen de la proyección JSON sin medir**: licencia, estabilidad, compromiso de versionado | es la dependencia de la que cuelga la capa agéntica entera | es exactamente lo que se **nomina para la pasada 72** |
+| **3 de 12 agentes sin blob de licencia leído** (`mangobanaani/metarmcp`, `browoz/weatherradar-mcp`, y la insignia de `mivek/MetarParser` y siguientes de la capa TAC) | la obligación 7 prohíbe clasificar por insignia, así que esas filas son huecos, no datos | un clon más por repositorio |
+| **27 de 34 repositorios IWXXM sin blob leído** | el plano donde ya se encontraron tres patologías de licencia nuevas | lote de clones sin blobs |
+| **No se midió el estado de implantación real por Estado** (qué Estado emite IWXXM válido hoy) | es la pregunta que paga el cuadro de mando de conformidad de APAC | el registro APAC está en PDF y en un repo con 0★ |

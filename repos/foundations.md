@@ -5649,3 +5649,63 @@ plano se DESPLIEGA COMO SERVICIO SEPARADO y se consume por su `aircraft.json`. N
 `wiedehopf/readsb` = `dev`, `Qloapps/QloApps`, `Kamra-PMS/kamra-pms` y `BeWelcome/rox` = `develop`,
 `globcomqatar/hospitality_pms` = `version-16`). 🔧 **Un script de clonado con `-b main` fija falla en el 19 %
 de este plano. Resuélvase la rama con `git ls-remote --symref HEAD`, nunca se asuma.**
+
+## Repos fundacionales — addendum de la pasada 71 (2026-12-14) — la capa de meteorología aeronáutica, por formato
+
+**Regla de lectura de esta sección: la licencia que lleva bytes y hash se leyó con `git cat-file`; la que no,
+no se afirma.** Las 83 URL de esta pasada se verificaron con `git ls-remote` y 4 controles inventados murieron.
+
+### Capa TAC — los analizadores del formato que TODO EL MUNDO consume
+
+El formato sin tipos. Es el que gana, y gana por coste de arranque: **63 B de TAC contra 3.300 B del mismo
+parte en IWXXM (52,4×)**.
+
+| Repo | Licencia (blob) | ★ | Lenguaje | Para qué sirve en un encargo |
+| --- | --- | --- | --- | --- |
+| [python-metar/python-metar](https://github.com/python-metar/python-metar) | 🥇 **BSD de UNA cláusula** (1.088 B / `8d422bdacce2`) — insignia `NOASSERTION`, blob **más permisivo** que BSD-2 | 310 | Python | el canónico; úsese como referencia de comportamiento |
+| [avwx-rest/avwx-engine](https://github.com/avwx-rest/avwx-engine) | **MIT** (1.082 B / `6057eb1a6fd8`) | 126 | Python | **el que yo pondría en producción**: METAR + TAF, unidades, modelo limpio |
+| [mivek/python-metar-taf-parser](https://github.com/mivek/python-metar-taf-parser) | **MIT** (1.057 B / `be0744e6f35c`) | 68 | Python | i18n incluida; ⚠️ mete la cadena `'>10000'` en un campo `distance` en metros |
+| [dmbaturin/pytaf](https://github.com/dmbaturin/pytaf) | **MIT** (1.103 B / `ff067ee1d5c3`) | 67 | Python | decodificador a prosa; trata `CAVOK` como capa de nubes |
+| [aeharding/metar-taf-parser](https://github.com/aeharding/metar-taf-parser) | **MIT** (1.107 B / `aac9978abcc5`) | 65 | TypeScript | **la opción de navegador/TS**, con propagación de tendencias |
+| [mivek/MetarParser](https://github.com/mivek/MetarParser) | MIT *(insignia)* | 53 | Java | el mismo autor, para la pila JVM |
+| [skydivejkl/metar.js](https://github.com/skydivejkl/metar.js) | MIT *(insignia)* | 50 | JavaScript | ligero, sin dependencias |
+| [joeyates/metar-parser](https://github.com/joeyates/metar-parser) | MIT *(insignia)* | 40 | Ruby | para pilas Rails |
+| [nnaumenko/metaf](https://github.com/nnaumenko/metaf) | MIT *(insignia)* | 29 | C++ | embebido / WASM |
+| [RISCfuture/SwiftMETAR](https://github.com/RISCfuture/SwiftMETAR) | MIT *(insignia)* | 17 | Swift | app nativa iOS |
+| [hsdn/metar-taf](https://github.com/hsdn/metar-taf) | 🔴 **GPL-3.0-or-later** (aviso corto, **731 B / `1d16945d2826`**) — insignia `NOASSERTION` | 18 | PHP | **NO embeber**: la insignia dice «desconocida» y el blob es copyleft |
+
+### Capa IWXXM — el formato que la norma EXIGE, y cuyo ecosistema es casi todo maquinaria de traducción
+
+**Población mundial completa: 34 repositorios.** De ellos **9 son traductores**, **16 son la norma hablando
+consigo misma** y **5 son aplicaciones, todas con 0★** (censo crudo en `intel/trends.md` §533).
+
+| Repo | Licencia (blob) | ★ | Qué es |
+| --- | --- | --- | --- |
+| [wmo-im/iwxxm](https://github.com/wmo-im/iwxxm) | 🔴 **SIN FICHERO DE LICENCIA** (verificado con `git ls-tree`) | 63 | **los esquemas XSD y el Schematron normativos**. Rama por defecto `master` |
+| [wmo-im/iwxxm-translation](https://github.com/wmo-im/iwxxm-translation) | 🔴 **SIN FICHERO DE LICENCIA** | 7 | **635 ficheros de pares TAC↔IWXXM equivalentes**; su propio README dice que *no tiene estatus oficial* |
+| [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | 🔴 **GPL-3.0** texto completo (32.473 B / `1b3782ccad7b`) — insignia `NOASSERTION` | 17 | *Generate IWXXM From TAC*: **el traductor de referencia de facto**. Fuera del producto, en contenedor aparte |
+| [moryakovdv/iwxxmConverter](https://github.com/moryakovdv/iwxxmConverter) | **Apache-2.0** (9.158 B / `7406c86c7a8e`, **sin apéndice**) | 9 | JAXB: TAC→IWXXM en Java, **embebible** |
+| [iblsoft/iwxxm-validator](https://github.com/iblsoft/iwxxm-validator) | **Apache-2.0** (11.358 B / `cfc7749b96f6`, **con apéndice**) | 8 | validación por Schematron en XSLT |
+| [fmidev/fmi-avi-messageconverter-iwxxm](https://github.com/fmidev/fmi-avi-messageconverter-iwxxm) | **MIT** (1.077 B / `bfa952289df9`) | 6 | módulo de conversión del servicio meteorológico finlandés; push **hoy** |
+| [saeidrastak/IWXXMConverter](https://github.com/saeidrastak/IWXXMConverter) | 🔴 **BSD-3 SIN LÍNEA DE COPYRIGHT** (1.438 B / `a4502d8cd5d7`) — condición insatisfacible | 5 | IWXXM→TAC, el sentido contrario |
+| [0neTX/Iwxxm.Net](https://github.com/0neTX/Iwxxm.Net) | MIT *(insignia)* | 2 | procesador IWXXM para .NET |
+| [blchoy/iwxxm-java](https://github.com/blchoy/iwxxm-java) | sin licencia *(insignia)* | 2 | implementación Java del esquema |
+
+### Capa BUFR — tipada, más antigua que IWXXM, y que en este plano contesta OTRO deber
+
+⚠️ **Honestidad de denominador: estos repositorios NO son consumidores de meteorología de aeródromo.** Son
+bibliotecas de intercambio meteorológico general (GRIB/BUFR), y por eso el brazo BUFR de la comparación de esta
+pasada se declaró **incontestable por población**. Se listan porque son infraestructura real y reutilizable.
+
+| Repo | Licencia | ★ | Rama por defecto | Qué es |
+| --- | --- | --- | --- | --- |
+| [ecmwf/eccodes](https://github.com/ecmwf/eccodes) | Apache-2.0 *(insignia)* | 275 | 🔴 **`develop`** | el decodificador/codificador GRIB y BUFR del ECMWF |
+| [ecmwf/eccodes-python](https://github.com/ecmwf/eccodes-python) | Apache-2.0 *(insignia)* | 137 | 🔴 **`develop`** | enlace Python del anterior |
+| [ywangd/pybufrkit](https://github.com/ywangd/pybufrkit) | MIT *(insignia)* | 85 | `master` | **BUFR en Python puro, sin binarios**: la opción portable |
+| [NOAA-EMC/NCEPLIBS-bufr](https://github.com/NOAA-EMC/NCEPLIBS-bufr) | `NOASSERTION` *(insignia)* | 62 | 🔴 **`develop`** | la biblioteca BUFR del NCEP; **leer el blob antes de usar** |
+| [wmo-im/BUFR4](https://github.com/wmo-im/BUFR4) | **MIT** (1.083 B / `1840225ada0b`) | 40 | `master` | **las tablas normativas** de BUFR edición 4 (577 ficheros) |
+| [gbvalor/bufr2synop](https://github.com/gbvalor/bufr2synop) | GPL-2.0 *(insignia)* | 32 | `master` | BUFR → TAC: **el mismo movimiento hacia abajo, en otro formato** |
+
+🥇 **Patrón de rama por defecto, dato nuevo y accionable: `develop` aparece en 3 de 83 repositorios de esta
+pasada y los tres son bibliotecas meteorológicas en C/Fortran. Los 80 de viaje y JS/TS usan `main` o `master`.
+Un script de ingesta con `-b main` fijo falla exactamente en la capa científica.**

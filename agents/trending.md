@@ -14,6 +14,52 @@ updated: 2026-12-14
 
 
 
+## 2026-12-14 — pasada 71: el agente de meteorología aeronáutica consume el formato que la norma NO define
+
+**Lo nuevo de la semana no es un agente: es que los agentes de este plano eligieron formato, y eligieron el
+único de los cuatro que ninguna norma menciona.** La pasada 70 nominó la ley —*cuando un emisor publica el
+mismo dato en dos formatos de distinta expresividad de tipos, ¿cuál se vuelve el contrato de facto?*— y esta
+pasada la mide en la meteorología aeronáutica de la OMM/OACI, donde el **Anexo 3 exige IWXXM (XML/GML tipado)
+desde noviembre de 2020**.
+
+**Medido en el código de los servidores MCP, no en su README:**
+
+| Servidor MCP | ★ | Licencia (blob leído) | Lo que pide por el cable |
+| --- | --- | --- | --- |
+| [cyanheads/aviation-weather-mcp-server](https://github.com/cyanheads/aviation-weather-mcp-server) | 5 | Apache-2.0 (11.317 B / `7915fc5b0477`) | `&format=json` en METAR y TAF |
+| [zealoushacker/aviation-weather-mcp](https://github.com/zealoushacker/aviation-weather-mcp) | 7 | MIT (1.066 B / `550d912edbd8`) | `format: 'json'` cinco veces |
+
+🥇🥇 **De los 26 repositorios del token `metar mcp`, CERO consumen IWXXM.** Seis años de obligación normativa y
+la capa agéntica entera se construyó sobre una **proyección JSON que publica una agencia nacional** y que no
+está en la norma.
+
+🥇 **Para vender esto en una sala:** *«El regulador obligó a XML tipado en 2020. En toda GitHub hay 34
+repositorios de ese formato, 9 de ellos traductores y ninguna aplicación con una sola estrella. Los agentes de
+IA piden JSON. El contrato de facto de este dato no lo fija la norma: lo fija quien publica el endpoint más
+barato de consumir.»*
+
+⚠️ **Y el riesgo que viene con el regalo:** `zealoushacker/aviation-weather-mcp` ofrece al agente
+`format?: 'raw' | 'decoded'` mientras fija `format: 'json'` en la llamada HTTP
+(`src/services/aviationWeather.ts:67,103` contra `:80,116,144,174,405`). **Al agente se le ofrece presentación;
+el formato de contrato ya lo decidió el autor del servidor.** Para un encargo eso es una dependencia heredada
+que el API del cliente no menciona en ninguna parte.
+
+🔴 **Lo que ningún agente de este plano resuelve: el SIGNIFICADO.** Cinco analizadores de TAC ponen el token
+`CAVOK` en cinco sitios distintos —un regex, la visibilidad, un booleano, una capa de nubes y un literal
+opcional— y uno de ellos guarda **la cadena `'>10000'` en un campo `distance` cuya unidad es metros**. **Dos
+agentes «equivalentes» pueden devolver techos de nubes distintos para el mismo parte sin que ninguno falle.**
+Detalle completo en `intel/trends.md` §535.
+
+**Agentes nuevos verificados esta semana** (URL con `git ls-remote`, licencia por blob):
+[Perufitlife/aviation-mcp](https://github.com/Perufitlife/aviation-mcp) MIT 3★ ·
+[tfraudet/metar-mcp-server](https://github.com/tfraudet/metar-mcp-server) MIT 1★ ·
+[daedalus/mcp-metar](https://github.com/daedalus/mcp-metar) MIT 0★ ·
+[shlomsh/hermes-travel-skills](https://github.com/shlomsh/hermes-travel-skills) MIT 13★ ·
+[VirajMishra1/wander-agent](https://github.com/VirajMishra1/wander-agent) MIT 10★ ·
+[dungnotnull/flight-plan-aviation-ops-agent-skill](https://github.com/dungnotnull/flight-plan-aviation-ops-agent-skill)
+MIT 4★ · 🔴 [mariow/aviation-weather-mcp](https://github.com/mariow/aviation-weather-mcp) 4★ **sin fichero de
+licencia, verificado con `git ls-tree`**.
+
 ## 2026-12-14 — pasada 70: el agente no se rompe con el cambio de tipo — CONTESTA QUE NO Y SIGUE
 
 **Lo nuevo de la semana tampoco es un agente: es que medimos qué le pasa a un consumidor cuando el emisor
