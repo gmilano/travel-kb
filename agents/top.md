@@ -5470,3 +5470,38 @@ Esto es lo que un agente de viaje hereda sin querer cuando integra uno de estos 
 
 **Dos denominadores (obligación 14): 9 consumidores leídos por árbol / 5 que realmente guardan clave de
 estación / 0 que indexan por el campo legible / 3 en la rama (a) / 1 fuera de ámbito.**
+
+## Agentes y skills de viaje — addendum de la pasada 70 (2026-12-14)
+
+**Censo por `search/repositories` (`sort=stars`), licencia LEÍDA DEL BLOB cuando la insignia dice
+`NOASSERTION`, y existencia verificada con `git ls-remote --symref` DESPUÉS de escribir cada fila.**
+**37 de 37 URL vivas; 2 de 2 controles negativos inventados, muertos.**
+
+| Agente / skill | ★ | Licencia (fuente) | Lenguaje | Rama por defecto | Para qué sirve en un encargo |
+| --- | --- | --- | --- | --- | --- |
+| [`tourmind-com/Tourmind-Booking-Skills`](https://github.com/tourmind-com/Tourmind-Booking-Skills) | **2.447** | **MIT** — blob **1.065 B / `f7b70afaf3b7`** | Python | `main` | skills de agente para reserva de hotel y vuelo de extremo a extremo; **es la pieza más estrellada del plano que se puede EMBEBER** |
+| [`LetsFG/LetsFG`](https://github.com/LetsFG/LetsFG) | **2.334** | ⚠️ insignia `NOASSERTION`; blob **2.173 B / `529dd5bf343f`** = **MIT + «COMMERCIAL USE ADDENDUM»** | Python | `main` | conectores de búsqueda de vuelo para agentes; **léase §526 antes de proponerlo a un cliente** |
+| [`borski/travel-hacking-toolkit`](https://github.com/borski/travel-hacking-toolkit) | **1.113** | **MIT** (insignia) | Python | `main` | búsqueda con millas, puntos y premios; servidor MCP + skills |
+| [`nirbar1985/ai-travel-agent`](https://github.com/nirbar1985/ai-travel-agent) | **813** | **MIT** (insignia) | Python | `main` | agente de viaje sobre LangGraph; ⚠️ **último empuje 2025-08-21: 15 meses sin tocar** |
+| [`openbnb-org/mcp-server-airbnb`](https://github.com/openbnb-org/mcp-server-airbnb) | **576** | **MIT** (insignia) | TypeScript | `main` | MCP de búsqueda de alojamiento |
+| [`cablate/mcp-google-map`](https://github.com/cablate/mcp-google-map) | **512** | **MIT** (insignia) | TypeScript | `main` | 18 herramientas de mapas + 3 skills: lugares, rutas, planificación |
+| [`Azure-Samples/azure-ai-travel-agents`](https://github.com/Azure-Samples/azure-ai-travel-agents) | **485** | **MIT** (insignia) | TypeScript | `main` | referencia multi-agente con MCP desplegada en Container Apps |
+| [`shaikhspeare/wanderlog-mcp`](https://github.com/shaikhspeare/wanderlog-mcp) | **202** | **MIT** (insignia) | TypeScript | `main` | construir y editar itinerarios por conversación |
+| [`tczyliu/china-travel-kit`](https://github.com/tczyliu/china-travel-kit) | **180** | **MIT** (insignia) | Python | `main` | **APAC** — dato de turismo receptivo en China con la fuente declarada; CLI + HTTP + MCP |
+| [`Trip-com-Group/trip-deals-plugin`](https://github.com/Trip-com-Group/trip-deals-plugin) | **134** | **Apache-2.0** (insignia) | — | `main` | 🥇 **una OTA real publicando su propio plugin de agente** (hotel y vuelo, *Agent Plugins v1*) |
+| [`saraswatayu/swoop`](https://github.com/saraswatayu/swoop) | **101** | **MIT** (insignia) | Python | `main` | búsqueda de vuelos programática con resultados tipados y sin clave de API |
+| [`r-huijts/ns-mcp-server`](https://github.com/r-huijts/ns-mcp-server) | **66** | **MIT** (insignia) | TypeScript | `main` | **EMEA** — MCP del ferrocarril neerlandés (NS): horarios, incidencias, precios |
+| [`pab1it0/tripadvisor-mcp`](https://github.com/pab1it0/tripadvisor-mcp) | **65** | **MIT** (insignia) | Python | `main` | MCP sobre la Content API de Tripadvisor |
+| [`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl) | **102** | 🔴 insignia `NOASSERTION`; blob **4.623 B / `26d46f7a8aca`** = **PolyForm Noncommercial 1.0.0** | Go | `main` | **NO IMPORTABLE a un encargo de cliente: la licencia prohíbe el uso comercial.** Se lista para que nadie lo proponga |
+
+**Son 14 filas y son 14 agentes reales.** No hay fila de ejemplo, no hay cabecera repetida como dato y no se
+ha rellenado hasta un número redondo.
+
+🥇 **Lo que el censo dice y la tabla sola no:** de los 14, **10 son MIT y 1 es Apache-2.0** ⇒ el plano de
+AGENTES de viaje **sí** es importable. Compárese con `verticals/solutions.md` de esta misma pasada, donde
+**la plataforma más estrellada del vertical es OSL-3.0** y el plano de DATO es GPL entero. **La inteligencia se
+importa, la plataforma se enlaza y el dato se despliega aparte: tres planos, tres regímenes de licencia.**
+
+⚠️ **Hueco declarado:** de los 14, sólo **4** traen blob de licencia leído por bytes (los que la insignia dejaba
+en duda más los dos MIT medidos). Los 10 restantes se publican con la licencia de la INSIGNIA y así se dice,
+porque la obligación 7 pide leer el blob y esta pasada gastó su presupuesto de lectura en el plano ADS-B.

@@ -3062,6 +3062,34 @@ regional que no existe.**
 se citan con su casa y su fecha, y **las de *nomadlawyer.org* siguen excluidas** por falta de fuente primaria
 localizable, como en pasadas anteriores.
 
+### Añadido pasada 70 (2026-12-14) — North America: la regulación es una RECOMENDACIÓN y el cuello de botella es el sitio web
+
+**Adopción, con la casa y la fecha.** Deloitte (*2026 travel and hospitality outlook*) sitúa en **cerca de un
+cuarto** los viajeros que ya usan IA generativa para planificar. Una encuesta de **marzo de 2026** da **64 %**
+de uso de plataformas de IA autónomas entre los que usan IA, con millennials y Gen Z al frente y el uso *boomer*
+aproximadamente duplicado. **Phocuswright 2026** pronostica que los agentes podrían gestionar **del 15 % al
+50 % de los billetes aéreos en dos años**, y mide que **las empresas van por detrás de los viajeros** en
+preparación. **Google** pasó la reserva hotelera agéntica a **prueba en vivo en EE. UU. en agosto de 2026**.
+
+🔴 **El estado regulatorio, y es lo que distingue a esta región: NO HAY LEY HORIZONTAL DE IA.** Lo que existe
+es la **recomendación legislativa de la Casa Blanca de marzo de 2026** para un marco federal único — una
+propuesta, no una norma en vigor. **Nadie puede citar aquí una sanción por porcentaje de facturación**, que es
+justo lo que EMEA sí tiene. ⚠️ **No verificamos si esa propuesta ha avanzado a ley; se publica como propuesta
+y así debe citarse.**
+
+🥇 **La oportunidad, y es de INFRAESTRUCTURA, no de modelo.** Bain probó la reserva aérea con agentes y lo
+resumió sin rodeos: *estos sitios web se diseñaron para humanos, con medidas de ciberseguridad pensadas contra
+incursiones tradicionales, no para interacciones agénticas.* 🥇 **El encargo norteamericano no es «pongamos un
+chatbot»: es habilitar el inventario para que un agente ajeno pueda operarlo —superficie de herramientas,
+identidad verificable del agente, límites de tasa, y una ruta de reserva que no dependa de renderizar
+JavaScript.** Phocuswright lo dice en una línea que se puede usar tal cual: *IA agéntica sin identidad
+verificada es automatización con un problema de confianza*.
+
+🔴 **Reserva seria para el discurso comercial:** Oliver Wyman (abril 2026) midió que **sólo el 7 %** de los
+consumidores dejaría que un asistente lo gestionara todo, y Expedia describe una *brecha de confianza* con
+**cerca del 70 %** que prefiere cerrar la reserva con una marca de confianza. **El agente gana la
+investigación y pierde el cierre.** Quien venda «el agente reserva solo» en esta región vende contra el dato.
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -6103,6 +6131,39 @@ no marketing.
 **Casos nombrados:** Accor con IDeaS desplegando **G3 RMS** en su cartera global; **Finnair**, primera
 aerolínea del mundo en crear un *Native Order* con **Nevio**.
 
+### Añadido pasada 70 (2026-12-14) — EMEA: la única región con una ley horizontal EN VIGOR y con multa porcentual
+
+**Lo que cambió en 2026 y hay que saber antes de una propuesta.** El **Reglamento de IA de la UE** entró en
+aplicación para las obligaciones de transparencia **en agosto de 2026**: etiquetado del contenido generado por
+IA y aviso explícito de que se está hablando con un chatbot, con **multas de hasta el 3 % de la facturación
+global** según la cobertura sectorial de PhocusWire. Se reporta además la prohibición de ciertos usos, entre
+ellos **la fijación de precios discriminatoria por condición socioeconómica** — en un vertical cuyo negocio ES
+la discriminación de precios, esa frase sola justifica una revisión de modelos de *pricing*.
+
+**Y la segunda norma, la que afecta al inventario y no al modelo:** el **Reglamento (UE) 2024/1028** sobre
+recogida e intercambio de datos de alquileres de corta estancia, adoptado el **11 de abril de 2024**, con
+**fecha de aplicación 20 de mayo de 2026 — ya pasada**. Alcanza a **todas las plataformas** que intermedien
+contratos a distancia entre anfitrión y huésped **y a quien publique una unidad en ellas**. Airbnb declara estar
+lista y **se declara preocupada porque no todos los Estados miembros lo estén**. ⚠️ **La unidad regulada y el
+número de registro ya se midieron en la pasada 13 de este KB: aquí se actualiza el ESTADO, no se reabre el
+plano.**
+
+🥇 **La oportunidad, y es la de mayor margen del mapa: EMEA es la única región donde el cumplimiento es un
+ENTREGABLE FACTURABLE y no un consejo.** Etiquetado de contenido generado, registro de decisiones del agente,
+aviso de interlocutor artificial, y revisión del motor de precios contra la prohibición de discriminación
+socioeconómica. **El cliente no compra esto porque le apetezca: lo compra porque la multa es un porcentaje de su
+facturación global.** El KB tiene aquí una pieza alineada:
+[`r-huijts/ns-mcp-server`](https://github.com/r-huijts/ns-mcp-server) (**MIT**, 66★), MCP del ferrocarril
+neerlandés — **un operador público europeo expuesto a agentes con licencia permisiva**.
+
+**Y el dinero acompaña:** Skift reporta **158 M USD** levantados por *startups* europeas de IA de viaje en los
+tres primeros trimestres de 2026, **más del 20 % de toda la financiación europea revelada del año** en su
+recuento. 🔴 **Reserva: es prensa sectorial y recuento propio, no registro mercantil.**
+
+🔧 **Precisión que evita un error de alcance:** el Reglamento de IA **no se aplica directamente** al uso de IA
+en el **Reino Unido**, pero sí alcanza a las empresas británicas que operan en la UE. **Reino Unido y UE son
+dos ámbitos, no uno, y la región EMEA del KB los contiene a los dos.**
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -8907,6 +8968,40 @@ en el tablero competitivo, **no como precedente de IA**.
 legalmente importables a un encargo occidental; lo que les falta es exactamente lo que EMEA tiene publicado.
 🔴 **Reserva seria: están escritos en chino —`README`, comentarios y a menudo los prompts— y su dato de POI es
 doméstico. El coste real de adopción es de LOCALIZACIÓN, no de licencia, y conviene presupuestarlo como tal.**
+
+### Añadido pasada 70 (2026-12-14) — APAC: la región con MÁS adopción y con la ley de IA que YA está en vigor
+
+**Adopción, y es la más alta del mapa.** El *Asia Travel Pulse* de **Agoda** (3.395 encuestados, 11 mercados)
+mide **53 %** de viajeros asiáticos planificando con IA, **frente al 33 % del año anterior**. **China** e
+**India** encabezan el mundo en inspiración asistida por IA (**44 %** y **42 %**). 🔴 **Y la región NO es
+homogénea: sólo el 29 % de los viajeros japoneses declara que probablemente use IA en su próximo viaje, y un
+44 % dice que probablemente no.** Una campaña regional única fracasa aquí por diseño.
+
+**Regulación, y es la diferencia estructural con North America:**
+
+| Jurisdicción | Norma | Estado |
+| --- | --- | --- |
+| **Corea del Sur** | *AI Framework Act* (Ley Marco de IA) y su decreto | ✅ **EN VIGOR desde el 22 de enero de 2026**, con **alcance extraterritorial** sobre actos en el extranjero que afecten al mercado coreano, etiquetado obligatorio de ciertos usos de IA generativa, y **un año de gracia** en sanciones |
+| **China** | *Medidas de etiquetado de contenido generado por IA* | ✅ **EN VIGOR desde septiembre de 2025** (publicadas en marzo de 2025) |
+| **Japón** | Ley de promoción de I+D y utilización de tecnologías de IA | ✅ aprobada en **mayo de 2025**, vigente en su mayor parte desde **junio de 2025**; **ley marco promotora, no prescriptiva** |
+
+🥇 **APAC es, junto a EMEA, la otra región donde el cumplimiento se factura — y la coreana ALCANZA A UN
+PROVEEDOR EXTRANJERO.** Un encargo de Globant para un cliente occidental que atienda viajeros coreanos cae bajo
+la ley coreana por su propio alcance extraterritorial. **El año de gracia de 2026 es exactamente la ventana en
+la que se contrata la adecuación.**
+
+**Jugadores, con lo que de verdad hicieron.** **Trip.com** es el señalado como puntero en agéntico por su
+asistente **TripGenie**, y **ya probó una reserva transaccional con Mastercard con controles**, aunque sigue
+cauto en abrir su inventario a agentes ajenos. **Agoda** lleva su asistente dentro de la app con precio y
+disponibilidad en vivo. **Booking.com** declara explícitamente que acepta que el viaje empiece en un chatbot
+ajeno y quiere ser quien lo **cierre**. 🔴 **Y un riesgo regulatorio que no es de IA pero sí del cliente: la
+autoridad china de mercado (SAMR) declaró a Trip.com Group en infracción antimonopolio, con una sanción
+reportada de 763 M USD en julio de 2026.**
+
+🥇 **La oportunidad, y es importable hoy:** el plano de agentes de APAC es el único con piezas permisivas de un
+operador real — [`Trip-com-Group/trip-deals-plugin`](https://github.com/Trip-com-Group/trip-deals-plugin)
+(**Apache-2.0**, 134★) y [`tczyliu/china-travel-kit`](https://github.com/tczyliu/china-travel-kit) (**MIT**,
+180★, con la fuente del dato declarada). **Importar la integración y aportar el cumplimiento coreano encima.**
 
 ### LATAM
 
@@ -11961,6 +12056,38 @@ comprando primero** y **un vacío normativo con fecha de caducidad**. 🔴 **Y u
 nuestros propios números: con 16 sistemas de dato abierto frente a 1.054 de EMEA, un piloto LATAM de
 micromovilidad no puede apoyarse en el padrón abierto — hay que negociar el dato con el operador, y eso es
 plazo y contrato, no integración.**
+
+### Añadido pasada 70 (2026-12-14) — LATAM: la primera venta agéntica de la región ya ocurrió, y la ley de IA aún no existe
+
+**Lo que de verdad pasó en 2026, y es un hito que ninguna otra región de este mapa puede reclamar con nombre
+propio.** El CTO de **Despegar**, Pablo Abad, describe como hito del año **la primera venta 100 % agéntica de
+América Latina, realizada en Brasil**. Su asistente **SOFIA** —presentado por la compañía como el primer
+asistente de viajes con IA generativa de la región— **procesa más de 800.000 conversaciones al mes**, y la
+compañía declara que **alrededor del 45 %** de sus viajeros usa IA. El planificador está en prueba en
+**Argentina** y anunciado para **Perú** y otros mercados. **Decolar**, la marca hermana, cifra la capacidad
+comercial de su herramienta en el equivalente a **más de 400 tiendas físicas**.
+🔴 **Todas estas cifras son declaraciones de la propia empresa, en entrevistas y notas de prensa. No hay
+auditoría de terceros y así deben citarse.**
+
+**Contexto de mercado:** el **WTTC** cifra en **372.000 M USD** el movimiento del sector en América Latina en
+2025, **7,6 %** de la economía regional.
+
+🔴🔴 **EL HUECO REGULATORIO, DICHO EXPLÍCITAMENTE Y CON LO QUE SE BUSCÓ.** Se buscó regulación de IA aplicada a
+turismo en la región y **no existe norma horizontal en vigor**. Lo que hay es el **PL 2338/2023** brasileño: su
+autógrafo está fechado el **17/03/2025** —salió del Senado— y en la **Câmara dos Deputados** figura **en
+análisis**, sin constancia de sanción. Los proyectos anexados (PL 21/2020, PL 5051/2019) fueron **declarados
+prejudicados y archivados**. ⚠️ **Lo que NO se pudo establecer y se declara como hueco: el estado actual exacto
+de la tramitación en la Câmara, y si el texto menciona turismo. Las búsquedas sobre LGPD aplicada a turismo y
+sobre Cadastur no devolvieron nada utilizable. Es un hueco informado, no una cobertura.**
+
+🥇 **La oportunidad, y es la más clara de las cuatro regiones porque la asimetría está medida: LATAM es la única
+región donde ya se ejecutó una venta agéntica de punta a punta Y no hay ley horizontal que la gobierne.** Eso
+convierte a la región en el **banco de pruebas** natural del vertical: se puede desplegar un flujo agéntico
+completo sin la carga de etiquetado y registro que EMEA ya exige y que Corea exige desde enero.
+🔴 **Con la contrapartida que hay que decirle al cliente en la misma frase: ese vacío TIENE FECHA DE
+CADUCIDAD.** El PL 2338 está en la última cámara. **Un despliegue LATAM que no se diseñe hoy con el etiquetado
+y el registro de decisiones de EMEA tendrá que rehacerse, y lo barato es construirlo ya cumpliendo la norma más
+estricta de las cuatro regiones y relajarla donde no aplique — nunca al revés.**
 
 ## Posicionamiento Globant
 
@@ -15323,3 +15450,76 @@ que pudiera partir la sección. **Ninguna sección sólo-LATAM: las cuatro regio
 6. 🔴 **Dos filas de `agents/top.md` quedaron sin estrellas** porque `search/repositories` devolvió
    **HTTP 422** sobre `repo:All-Hands-AI/OpenHands` mientras `ls-remote` lo da vivo. **Marcadas, no
    rellenadas.**
+
+## Market size — addendum de la pasada 70 (el contrato de dato que ningún PIM ni ningún PMS tiene)
+
+**Cifras nuevas de esta pasada, cada una con su casa y su fecha, y ninguna sumable con otra.**
+
+| Magnitud | Valor | Fuente y fecha | Qué NO dice |
+| --- | --- | --- | --- |
+| Billetes aéreos que podrían reservar agentes en 2 años | **15 %–50 %** | Phocuswright, conferencia 2026 | es un pronóstico con un rango de 35 puntos: **no es una previsión, es una declaración de incertidumbre** |
+| Viajeros asiáticos que planifican con IA | **53 %** (desde 33 %) | Agoda, *Asia Travel Pulse*, 3.395 encuestados, 11 mercados | planificar **no** es reservar |
+| Viajeros que delegarían TODO a un asistente | **7 %** | Oliver Wyman, abril 2026 | mide intención declarada, no conducta |
+| Prefiere cerrar la reserva con una marca de confianza | **≈ 70 %** | Expedia, 2026 | es investigación de un actor interesado |
+| Conversaciones mensuales de SOFIA (Despegar) | **> 800.000** | Despegar, declaración propia | sin auditoría externa |
+| Viajeros de Despegar que usan IA | **≈ 45 %** | Despegar, declaración propia | base de cálculo no publicada |
+| Sector de viajes en América Latina, 2025 | **372.000 M USD** (**7,6 %** de la economía regional) | WTTC | es el sector entero, **no** el mercado direccionable de IA |
+| Financiación de *startups* europeas de IA de viaje, 3T 2026 | **158 M USD** (**> 20 %** de la financiación europea revelada) | Skift, recuento propio | *revelada* ≠ total |
+| Multa máxima del Reglamento de IA de la UE | **3 % de la facturación global** | cobertura sectorial de PhocusWire | es el **techo**, no una sanción impuesta en viaje |
+| Sanción antimonopolio a Trip.com Group (SAMR) | **763 M USD**, julio 2026 | prensa sectorial | **no es materia de IA**: es competencia |
+
+🔴 **Advertencia de método que esta tabla hace obligatoria: NINGUNA de estas filas se puede sumar con otra.**
+Son poblaciones distintas (consumidores, billetes, conversaciones, euros levantados, sector entero) medidas por
+casas distintas con metodologías no publicadas. **Se citan una a una, con su dueño delante.**
+
+🥇 **La cifra que sí es nuestra y sí es verificable por cualquiera, porque son bytes:** en el plano de dato
+medido esta pasada, el emisor publica **102 campos** (`wiedehopf/readsb`) frente a **103** (`flightaware/dump1090`),
+con **15 exclusivos del primero y 16 exclusivos del segundo**. 🥇 **La divergencia es BIDIRECCIONAL: el fork no
+es un superconjunto del origen.** Un cliente que escriba *«consumimos `aircraft.json`»* en un contrato **no ha
+nombrado un esquema**: ha nombrado dos esquemas que coinciden en 87 campos y difieren en 31.
+
+## Regional-insert pointer — pasada 70
+
+Las cuatro inserciones regionales de esta pasada viven **dentro** del único `## Opportunities by region`, una
+por región, colocadas al final de su bloque:
+
+| Región | Qué aporta la inserción |
+| --- | --- |
+| **North America** | no hay ley horizontal de IA, sólo la recomendación de marzo de 2026; el cuello de botella medido por Bain es **el sitio web**, no el modelo |
+| **EMEA** | única región con ley horizontal **en vigor** (agosto de 2026) y multa porcentual; más el Reglamento (UE) 2024/1028, aplicable desde el **20-05-2026** |
+| **APAC** | mayor adopción (53 %) y **ley coreana en vigor desde 22-01-2026 con alcance extraterritorial** y un año de gracia |
+| **LATAM** | **primera venta 100 % agéntica de la región, en Brasil**, y **ninguna ley horizontal en vigor**: el PL 2338/2023 sigue en la Câmara |
+
+🥇 **Lo que el mapa de esta pasada añade al KB, y es una ley, no una anécdota: cuatro regiones, CUATRO MODOS
+REGULATORIOS distintos sobre la MISMA función de negocio (reservar con un agente)** — **recomendación** (NA,
+no vinculante), **ley horizontal con multa porcentual** (EMEA), **ley sectorial en vigor con gracia y alcance
+extraterritorial** (APAC/Corea) más **etiquetado obligatorio** (China), y **proyecto de ley pendiente** (LATAM).
+🔧 **Consecuencia de arquitectura, y es la recomendación que viaja: constrúyase contra el régimen MÁS ESTRICTO
+—etiquetado, aviso de interlocutor artificial y registro de decisiones— y relájese donde no aplique. Al revés
+obliga a rehacer el despliegue cuando el PL 2338 se apruebe.**
+
+## Citability & gaps — addendum de la pasada 70
+
+**Lo citable ante un cliente, con su grado de prueba:**
+
+- 🥇 **Prueba de BYTES (la más fuerte, reproducible por cualquiera con `git`):** la contradicción
+  `README-json.md:51` ↔ `net_io.c:1769-1772` de `flightaware/dump1090`; el `int32 alt_baro` + `enum AirGround`
+  de `readsb.proto:31,43-49`; los 102 vs 103 campos; y las longitudes y hashes de licencia publicadas en
+  `repos/foundations.md`.
+- ✅ **Prueba de API (fuerte):** estrellas, licencia de insignia, rama por defecto y fecha de empuje de los 37
+  repositorios, con existencia reverificada por `git ls-remote`.
+- ⚠️ **Prueba SECUNDARIA (citar con la casa delante):** todas las cifras de adopción, financiación y mercado de
+  la tabla de arriba.
+
+**Huecos declarados de esta pasada:**
+
+1. 🔴 **`G70-1`, décima pasada consecutiva sin regulador primario.** Ninguna fuente regulatoria se leyó de su
+   fuente oficial: el Reglamento de IA, el Reglamento (UE) 2024/1028, la ley marco coreana, las medidas chinas
+   y el PL 2338/2023 **se leen de cobertura sectorial y de fichas de despacho**. ⚠️ **Es un agravante esta
+   pasada, porque el hallazgo central del KB es precisamente «léase la fuente, no el resumen».**
+2. 🔴 **Estado exacto del PL 2338/2023 en la Câmara dos Deputados**: no establecido.
+3. 🔴 **LGPD aplicada a turismo y Cadastur**: buscado, **nada utilizable**. Hueco, no cobertura.
+4. ⚠️ **Regulación de IA específica de turismo en APAC**: no existe o no se encontró; lo que hay es horizontal.
+5. ⚠️ **Licencia por blob**: sólo **4 de 14** agentes y **2 de 7** plataformas verticales se leyeron por bytes.
+6. ⚠️ **No se descargó ningún `aircraft.json` real de ningún receptor**: el tipo se midió en el CÓDIGO que lo
+   emite y en la documentación, que es prueba más fuerte, pero **no se observó una instancia en producción**.

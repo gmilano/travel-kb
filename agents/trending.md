@@ -14,6 +14,62 @@ updated: 2026-12-14
 
 
 
+## 2026-12-14 — pasada 70: el agente no se rompe con el cambio de tipo — CONTESTA QUE NO Y SIGUE
+
+**Lo nuevo de la semana tampoco es un agente: es que medimos qué le pasa a un consumidor cuando el emisor
+cambia el TIPO de un campo, y la respuesta desmonta la intuición con la que se vende la observabilidad.** La
+pasada 69 midió que un emisor de micromovilidad cerró una elección de clave **cambiando `name` de texto a
+`Array<Localized String>`**, y nominó la ley: *cuando un emisor cambia el TIPO de un campo —no su nombre ni su
+valor—, ¿qué les pasa a los consumidores y cuántos se enteran?* Esta pasada la contesta en **ADS-B**, sobre el
+campo `alt_baro` de `aircraft.json`, que es **`number` o la cadena `"ground"`**.
+
+🥇🥇 **El resultado, verificado ejecutando sólo JavaScript escrito por mí (cero código de terceros, 26.ª
+pasada):** un agente en lenguaje dinámico que compare altitudes **no lanza ninguna excepción**.
+
+| Operación sobre el valor `"ground"` | Resultado real | Lo que un equipo cree que pasa |
+| --- | --- | --- |
+| `"ground" < 8000` | **`false`** | que peta |
+| `"ground" > 8000` | **`false`** | que peta |
+| `"ground" + 200000` | **`"ground200000"`** | que suma |
+| `("ground"/500).toFixed(0)` | **`NaN`** | que peta |
+
+🔴 **Las dos primeras filas son la noticia: el MISMO valor contesta `false` a la comparación Y a su contraria.**
+Un filtro *«aviones por debajo de 8.000 pies»* y un filtro *«por encima de 8.000 pies»* **excluyen los dos al
+avión en tierra**, sin un solo registro en el log. 🥇 **Un cambio de tipo en un lenguaje dinámico no produce una
+caída: produce una RESPUESTA SILENCIOSAMENTE FALSA, y la observabilidad por errores no la ve nunca porque no
+hay error que ver.**
+
+**Qué significa para quien compone agentes de viaje.** El patrón *«el agente lee un feed del operador y razona
+sobre números»* es el patrón DOMINANTE de este vertical —horario, altitud, precio, disponibilidad, ocupación—.
+🔧 **La compuerta que hay que montar no es un validador de esquema: un `number | string` pasa cualquier
+validador laxo. Es una ASERCIÓN DE TIPO EN LA FRONTERA DE INGESTA, antes de que el valor entre al razonador.**
+Véase `compose/patterns.md`, **Patrón 81**.
+
+**Y el plano de agentes de viaje propiamente dicho, censado esta pasada por estrellas:** 14 agentes y skills
+reales, **10 MIT y 1 Apache-2.0** —el detalle con licencia, lenguaje y rama está en `agents/top.md`—. Lo que
+mueve la aguja de la semana:
+
+- 🥇 **[`Trip-com-Group/trip-deals-plugin`](https://github.com/Trip-com-Group/trip-deals-plugin)** (**134★**,
+  **Apache-2.0**, empuje **2026-12-14**): **una OTA real publicando su propio plugin de agente** para hotel y
+  vuelo, bajo *Agent Plugins v1*. **No es un demo de un particular: es inventario abriéndose a agentes de
+  terceros con licencia permisiva.** Es el movimiento estructural de la semana en APAC.
+- **[`tourmind-com/Tourmind-Booking-Skills`](https://github.com/tourmind-com/Tourmind-Booking-Skills)**
+  (**2.447★**, **MIT**, blob **1.065 B / `f7b70afaf3b7`**): skills de reserva de hotel y vuelo de extremo a
+  extremo. **La pieza más estrellada del plano que de verdad se puede embeber.**
+- ⚠️ **[`LetsFG/LetsFG`](https://github.com/LetsFG/LetsFG)** (**2.334★**): la insignia dice `NOASSERTION`; el
+  blob dice **MIT + «COMMERCIAL USE ADDENDUM» con 1 % del valor de la reserva (mínimo 1 USD) por Stripe
+  Connect**. 🥇 **Tercera dirección de `NOASSERTION` que esta flota documenta, y es nueva: ni permisiva
+  escondida ni restrictiva disfrazada, sino PERMISIVA CON UNA PETICIÓN COMERCIAL.** La concesión es MIT de
+  verdad; la petición no es una condición. **Pero un entregable que lo lleve abre una conversación de ingresos
+  que la insignia no anunciaba.** El delator es la LONGITUD: un «MIT» de **2.173 B** es MIT y algo más.
+- 🔴 **[`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl)** (**102★**, Go, insignia `NOASSERTION`):
+  el blob es **PolyForm Noncommercial 1.0.0** (**4.623 B / `26d46f7a8aca`**). **Prohíbe el uso comercial. No
+  entra en ningún encargo.** Se lista precisamente para que nadie lo proponga.
+
+🔧 **La regla de la semana, y se aplica a los cuatro de arriba: en este vertical la insignia de licencia acertó
+en 10 de 14 y falló en los 4 que más estrellas tienen de su grupo. Léase el blob de todo lo que se vaya a
+proponer a un cliente, y mírese primero la LONGITUD.**
+
 ## 2026-12-14 — pasada 69 (plano de la IDENTIDAD, nivel ESTACIÓN): el agente que resuelve una parada no elige la clave — el emisor se la quita
 
 **Lo nuevo de la semana vuelve a no ser un agente: es que la elección de clave que creíamos del consumidor

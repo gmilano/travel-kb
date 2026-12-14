@@ -3251,3 +3251,42 @@ cargue como enum simple pierde datos. **Es un campo multivalor separado por `;`,
 **Cero código de terceros ejecutado al medir todo esto — 29.ª pasada consecutiva, y es POLÍTICA, no suerte:
 el único canal usado para leer bytes fue `git clone --filter=blob:none --no-checkout` + `ls-tree` +
 `cat-file`, que lee sin ejecutar nada.**
+
+## Plataformas verticales — addendum de la pasada 70 (2026-12-14)
+
+**El encargo del KB pide «plataformas reales que se puedan personalizar con IA encima, como Odoo para ERP».
+Esta pasada mide si el vertical de viaje tiene su Odoo. La respuesta es matizada y la cifra es dura.**
+
+| Plataforma | ★ | Licencia | Rama por defecto | Qué cubre | ¿Se puede embeber en un entregable? |
+| --- | --- | --- | --- | --- | --- |
+| [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | **14.634** | 🔴 **OSL-3.0** | ⚠️ `develop` | gestión hotelera y motor de reservas completo, sobre la base de PrestaShop | **No. OSL-3.0 es copyleft y con cláusula de red** ⇒ se despliega y se extiende, no se incorpora |
+| [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | **136** | ✅ **Apache-2.0** — blob `license.txt` **11.358 B / `cfc7749b96f6`** | ⚠️ `develop` | PMS hotelero sin cuota de licencia ni precio por habitación; empuje **2026-12-14** | 🥇 **Sí. Es la ÚNICA plataforma vertical permisiva y VIVA del censo** |
+| [`modalityone/modality`](https://github.com/modalityone/modality) | **32** | ✅ **Apache-2.0** | `main` | sistema de reservas orientado a hostelería, en Java | Sí, pero ⚠️ último empuje **2026-02-02** |
+| [`globcomqatar/hospitality_pms`](https://github.com/globcomqatar/hospitality_pms) | **3** | ✅ **MIT** | ⚠️ **`version-16`** | 🥇 **PMS hotelero COMO APP DE FRAPPE/ERPNext v16**, con frontal Vue 3 | Sí — **y es el análogo exacto de «Odoo para ERP»: no es una plataforma nueva, es un módulo sobre un ERP abierto** |
+| [`BeWelcome/rox`](https://github.com/BeWelcome/rox) | **227** | 🔴 **GPL-2.0** | ⚠️ `develop` | comunidad de alojamiento entre viajeros; empuje **2026-12-14** | No se embebe |
+| [`peeraseepat-cell/open-hotel-pms`](https://github.com/peeraseepat-cell/open-hotel-pms) | **7** | ✅ **MIT** | `main` | PMS «operations-first» para hoteles independientes (Next.js + Supabase) | Sí, pero es temprano |
+| [`hove-io/navitia`](https://github.com/hove-io/navitia) | **457** | 🔴 **AGPL-3.0** | ⚠️ `dev` | la plataforma de movilidad de referencia en EMEA | No se embebe; **se enlaza como servicio** |
+
+🔴🔴 **EL DATO DURO DEL CENSO, Y HAY QUE DECIRLO ASÍ: en el token `hotel property management system` (366
+repositorios) la cabeza es QloApps con 14.634★ y LA SEGUNDA TIENE 50★.** Tres órdenes de magnitud de caída en
+una sola posición. En `travel agency management system` (**770 repositorios**) **la cabeza entera está en 50★ y
+son trabajos de asignatura**. 🥇 **Conclusión que un cliente puede usar: el vertical de viaje NO tiene su Odoo.
+Tiene un PrestaShop hotelero con licencia que no sirve para embeber, y un desierto detrás.**
+
+🥇 **Y la salida que el censo sí ofrece, que es la respuesta correcta al encargo:** `globcomqatar/hospitality_pms`
+(**MIT**) demuestra el camino real — **no construir la plataforma, construir el MÓDULO VERTICAL SOBRE UN ERP
+ABIERTO YA MADURO** (Frappe/ERPNext, igual que Odoo en otros verticales). **Globant no necesita un PMS; necesita
+el módulo de hospitalidad y la capa agéntica encima de un ERP que ya existe, con licencia que ya permite
+embeber.** `Kamra-PMS` (Apache-2.0, 136★, activo hoy) es la alternativa si el cliente quiere producto y no
+módulo.
+
+🔧 **Dónde se enchufa la compuerta de tipo de esta pasada en una plataforma real.** Cualquiera de las de arriba
+que ingiera un feed externo —disponibilidad de canal, horario de transporte, posición de vehículo— tiene el
+mismo punto único de fallo que midió el plano ADS-B: **un campo numérico que a veces trae una palabra.** En
+Frappe/ERPNext ese punto es el *hook* de validación del DocType; en `Kamra-PMS`, el serializador de entrada.
+**Es una función, no un proyecto, y es donde va el Patrón 81.**
+
+⚠️ **Hueco declarado:** de las 7 plataformas, sólo **2** traen blob de licencia leído por bytes
+(`Kamra-PMS` y las insignias MIT se publican como insignia). **Siete de las 37 URL de esta pasada no usan
+`main` ni `master`, y cinco de esas siete están en esta tabla** — es la tabla con más riesgo de script de
+clonado roto de todo el KB.

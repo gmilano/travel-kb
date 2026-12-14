@@ -9287,3 +9287,58 @@ del propio emisor**.
 
 🥇 **La regla, en una línea: el acrónimo de un estándar colisiona con todo lo que comparta sus letras; el nombre
 de un operador no colisiona con nada. Prefiérase una población pequeña y verdadera a una grande y falsa.**
+
+## Patrón 81 — Compuerta de TIPO en la frontera de ingesta: cazar el campo que a veces trae una palabra
+
+**Problema que resuelve, medido y no supuesto.** Un emisor publica un campo numérico que, en un estado
+concreto, trae una CADENA bajo el mismo nombre. `aircraft.json` de ADS-B lo hace con `alt_baro`, que es
+`number` o `"ground"` (medido esta pasada en `flightaware/dump1090:net_io.c:1769`). **Ningún validador de
+esquema laxo lo detiene y ningún lenguaje dinámico lanza una excepción.** Las comparaciones devuelven `false`,
+las divisiones `NaN` y el `+` CONCATENA. 🥇 **El síntoma no es una caída: es una respuesta silenciosamente
+falsa, y por eso la observabilidad por errores no lo encuentra nunca.**
+
+### Receta concreta, con los repos y la línea exacta
+
+1. **Localizar el punto de ingesta único.** En `wiedehopf/tar1090` es
+   `html/planeObject.js:1442` (`if (alt_baro != null) { newAlt = alt_baro; … }`): la única guarda es contra
+   `null`, **no contra el tipo**. En `Jxck-S/plane-notify` es `planeClass.py:144-149`. **Si el proyecto no
+   tiene un punto único, el primer trabajo del encargo es crearlo.**
+2. **Asertar el tipo ahí, no aguas abajo.** El consumidor que lo hace bien es
+   [`Mictronics/readsb-protobuf`](https://github.com/Mictronics/readsb-protobuf): en `readsb.proto:31,43-49`
+   declara `int32 alt_baro = 5;` **y un `enum AirGround air_ground = 15;` aparte**. 🥇 **No guarda la unión: la
+   ABOLE partiéndola en dos campos tipados.** Ésa es la forma correcta y es copiable a cualquier contrato.
+3. **Dejar el caso especial donde el compilador lo vea.** El mismo proyecto usa
+   `readsb.h:130: #define INVALID_ALTITUDE (-9999)`. 🔧 **El caso especial no desaparece, MIGRA: de cadena
+   centinela a enumerado + centinela numérico. Un sistema de tipos no elimina la excepción, la pone en un sitio
+   donde se puede buscar con `grep`.**
+4. **Normalizar a un par `(valor, estado)` y prohibir el original río abajo.** `plane-notify` lo hace en tres
+   líneas: `alt_ft = 0` + `on_ground = True`. **Ese par es la interfaz que debe ver el razonador del agente.**
+5. **Condicionar también los campos HERMANOS.** En el feed binario de `readsb`, cuando `altitude == "ground"`
+   el campo `track` **pasa a contener rumbo verdadero en vez de derrota** (`README-json.md:223`).
+   `tar1090/html/formatter.js:80-103` formatea `track` guardando sólo contra `null` ⇒ **etiqueta un rumbo como
+   derrota sin avisar.** 🔧 **Un cambio de tipo re-semantiza vecinos: audítese el REGISTRO entero, no el campo.**
+6. **Escribir el contraste en un test, no en un comentario.** Las cuatro expresiones medidas
+   (`< 8000` ⇒ `false`, `> 8000` ⇒ `false`, `+ 200000` ⇒ `"ground200000"`, `/500` ⇒ `NaN`) son el cuerpo del
+   test. **La fila que de verdad convence a un equipo es que la comparación y su CONTRARIA den las dos `false`.**
+
+### Cómo se cablea con lo que ya hay en el KB
+
+- **Ingesta:** [`BlinkTagInc/node-gtfs`](https://github.com/BlinkTagInc/node-gtfs) (**MIT**, 506★) para el
+  plano del horario y el `aircraft.json` de [`wiedehopf/readsb`](https://github.com/wiedehopf/readsb) para el de
+  la posición — **este último desplegado como SERVICIO SEPARADO, porque es GPL-3+ y no entra en un entregable.**
+- **Contrato tipado:** [`MobilityData/gtfs-realtime-bindings`](https://github.com/MobilityData/gtfs-realtime-bindings)
+  (**Apache-2.0**) como ejemplo de bindings generados de un `.proto`; el `readsb.proto` como plantilla del
+  partido `valor` + `enum`.
+- **Validación:** [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator)
+  (**Apache-2.0**, Java) para el horario. ⚠️ **No existe equivalente para `aircraft.json`: es un hueco real del
+  plano y es exactamente el trozo que un encargo puede construir.**
+- **Capa de agente:** [`tourmind-com/Tourmind-Booking-Skills`](https://github.com/tourmind-com/Tourmind-Booking-Skills)
+  (**MIT**) o [`Azure-Samples/azure-ai-travel-agents`](https://github.com/Azure-Samples/azure-ai-travel-agents)
+  (**MIT**) como armazón, con la compuerta ENTRE el feed y la herramienta del agente.
+- **Enrutamiento:** [`motis-project/motis`](https://github.com/motis-project/motis) (**MIT**, C++) si hace falta
+  multimodal embebible; `hove-io/navitia` sólo como servicio enlazado (**AGPL-3.0**).
+
+🔧 **Prueba de que el patrón hace falta, en una frase que se puede decir en una reunión:** *el emisor de
+FlightAware emite dos tipos en el mismo campo y su propia documentación describe uno solo; el consumidor de
+2.555★ guarda el tipo y se olvida de la ausencia; y el único que lo hace bien tuvo que cambiar de formato de
+serialización para conseguirlo.*

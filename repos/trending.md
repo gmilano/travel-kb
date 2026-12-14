@@ -13,6 +13,79 @@ updated: 2026-12-14
 
 
 
+## 2026-12-14 — pasada 70: el emisor que EMITE dos tipos y DOCUMENTA uno, en su propio repositorio
+
+**Lo que se movió, medido por bytes.** El emisor del fichero que todo el ecosistema ADS-B consume,
+[`flightaware/dump1090`](https://github.com/flightaware/dump1090), publica en `README-json.md` (**13.303 B /
+`257bd2cc2720`**), línea 51, literal: *«alt_baro: the aircraft barometric altitude in feet»*. **Un número.**
+Y en `net_io.c` (**103.581 B / `e8146ab62cfb`**), dos líneas que no se tocan nunca:
+
+```c
+1769:  p = safe_snprintf(p, end, ",\"alt_baro\":\"ground\"");
+1772:  p = safe_snprintf(p, end, ",\"alt_baro\":%d", a->altitude_baro);
+```
+
+🔴 **El mismo repositorio emite una CADENA y un NÚMERO en el mismo campo, y su documentación describe sólo el
+número.** El fork vivo, [`wiedehopf/readsb`](https://github.com/wiedehopf/readsb) (`README-json.md`,
+**22.058 B / `abb581d94e5c`**), línea 56, sí lo dice: *«in feet **as a number OR "ground" as a string»***.
+
+🥇🥇 **Control INTRA-EMISOR del tipo más limpio que este KB ha conseguido: no hay que comparar dos proyectos,
+dos países ni dos licencias. Es el MISMO repositorio contradiciéndose entre su `README` y su `.c`.** Mata de
+entrada *«no lo documentaron porque es un proyecto pequeño»* (es el de FlightAware) y *«el fork es menos
+riguroso»* (el fork es el que lo documenta bien).
+
+### Y el mismo emisor publica las DOS soluciones de diseño, en dos serializaciones
+
+| Serialización del mismo dato | Cómo lleva el estado de suelo | Consecuencia para el consumidor |
+| --- | --- | --- |
+| **JSON** (`aircraft.json`) | 🔴 **sobrecarga `alt_baro`** con la cadena `"ground"` | el tipo cambia bajo el mismo nombre |
+| **Binario** (`/re-api`, leído por `tar1090/html/formatter.js:541`) | ✅ **campo aparte**: `ac.airground = u8[68] & 15`, y `alt_baro` siempre numérico (`s16[10] * 25`) | imposible confundirlos |
+| **Protobuf** ([`Mictronics/readsb-protobuf`](https://github.com/Mictronics/readsb-protobuf) `readsb.proto:31,43-49`) | ✅ **`int32 alt_baro` + `enum AirGround air_ground = 15`** | **el tipo PROHÍBE la cadena** |
+
+🥇🥇 **El hallazgo que viaja a una reunión: el mismo proyecto, con el mismo dato, resolvió el problema bien dos
+veces y mal una, y la mala es la que todo el mundo consume.** La culpa no es del equipo: es que **JSON no tiene
+cómo declarar «este entero a veces es una palabra», y protobuf sí, así que en protobuf la pregunta ni se
+plantea.** 🔧 **Regla de elección de formato que sale de aquí, y es vendible: si el contrato tiene un estado
+especial, el formato que no sabe tiparlo lo acabará metiendo DENTRO de un campo de datos.**
+
+🔴 **Y la copia del contrato se llevó la mitad equivocada.** `readsb.proto:31` declara
+`int32 alt_baro = 5; // The aircraft barometric altitude in feet.` — **el comentario es la frase del
+`README` del ORIGEN, la que omite la cadena**, pegada encima de la declaración de tipo que la prohíbe.
+**Quien escribió el `.proto` copió la documentación incompleta y, por suerte, el tipo correcto.**
+
+### Movimiento del plano del horario (GTFS), que es el plano permisivo del vertical
+
+- [`MobilityData/awesome-transit`](https://github.com/MobilityData/awesome-transit) — **1.880★**, **CC0-1.0**,
+  empuje **2026-12-03**: sigue siendo el índice de entrada del vertical.
+- [`motis-project/motis`](https://github.com/motis-project/motis) — **654★**, **MIT**, C++, empuje
+  **2026-12-12**: enrutamiento multimodal + geocodificación + teselas. **La base MIT más seria del plano.**
+- [`public-transport/transitous`](https://github.com/public-transport/transitous) — **783★**, empuje
+  **2026-12-14**, 🔴 **sin licencia ninguna**. Es el repo más activo del grupo y **no es importable**.
+- [`BlinkTagInc/node-gtfs`](https://github.com/BlinkTagInc/node-gtfs) — **506★**, **MIT**, empuje
+  **2026-11-23**: GTFS Schedule y Realtime a SQLite/PostgreSQL/MySQL.
+- [`hove-io/navitia`](https://github.com/hove-io/navitia) — **457★**, 🔴 **AGPL-3.0**, rama por defecto `dev`,
+  empuje **2026-12-14**: plataforma entera; **se despliega como servicio, no se embebe**.
+
+### 🔎 Censo de ruido #208–#213 — el acrónimo del estándar vuelve a ser basura, y esta vez con genómica dentro
+
+| # | Token | Hits | Qué devuelve la cabeza | Lección |
+| --- | --- | --- | --- | --- |
+| **#208** | `adsb` | **3.383** | 🔴 **`adsbypasser` (1.798★, BSD-3)** es un **BLOQUEADOR DE ANUNCIOS** — casa por `ads`+`b`. El resto: decodificadores, receptores y alimentadores | **0 de 12 son aplicaciones de viaje** |
+| **#209** | `gtfs` | **7.607** | 🔴 **`NBISweden/AGAT` 587★, `agshumate/Liftoff` 564★ y `gpertea/gffread` 505★ son GENÓMICA** — *Gene Transfer Format* | **3 de 12 de la cabeza son biología molecular** |
+| **#210** | `travel ai agent` | **8.525** | 🔴 `Continuum-AI-Corp/OrcaReplay` **1.311★** es *«time travel for AI agents»* (depuración), `LC044/TrailSnap` **973★** es un **álbum de fotos** | *travel* casa con *viaje en el tiempo* y *fotos de viaje* |
+| **#211** | `travel agency management system` | **770** | cabeza en **50★**, y son **proyectos de asignatura**: PHP y Java de 2015-2024, **9 de 12 sin licencia** | 🥇 **el tier de ERP de agencia NO EXISTE en abierto** |
+| **#212** | `booking engine open source` | **30** | el token entero devuelve **30 repositorios** | un token casi vacío: no se puede censar un plano con él |
+| **#213** | controles negativos inventados | **0 refs** | `gmilano/altbaro-type-audit-70`, `flightaware/aircraft-json-schema-registry` | ambos muertos, como debían |
+
+🥇 **La lección confirma y AMPLÍA la de la pasada 69.** Aquélla dijo: *el acrónimo del estándar colisiona, el
+nombre del operador no*. Ésta añade el caso peor: **`gtfs` no colisiona con otro software de transporte, colisiona
+con BIOINFORMÁTICA, y los tres repositorios genómicos tienen más estrellas que el validador canónico del
+estándar** (587/564/505 frente a **436** de `MobilityData/gtfs-validator`). 🔧 **Un comprador que ordene por
+estrellas el token del estándar se lleva tres herramientas de análisis de genes antes que el validador
+oficial.** Y **#211** da el caso contrario y más caro: **un token perfectamente descriptivo, 770 repositorios, y
+ni uno sirve.** Buscar con el nombre del problema no encuentra la solución; encuentra los deberes de quien
+estudió el problema.
+
 ## 2026-12-14 — pasada 69: el `cron` de los lunes que mantiene el dato FRESCO y la atribución AÑOS VIEJA
 
 **Lo que se movió, medido por bytes.** El emisor de micromovilidad del vertical,

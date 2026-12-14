@@ -5597,3 +5597,55 @@ distintos — la hashabilidad es propiedad de la PLANTILLA, no de la licencia.**
 `OpenTripPlanner` = **`dev-2.x`** · `navitia` = **`dev`** · `qloapps/QloApps` = **`develop`** ·
 `Dolibarr/dolibarr` = **`develop`** · `MobilityData/gbfs` = **`master`** · `odoo/odoo` = **`20.0`**.
 **29 URLs verificadas vivas de 29; 2 controles negativos inventados, ambos MUERTOS como debían.**
+
+## Repos fundacionales — addendum de la pasada 70 (2026-12-14)
+
+**Dos planos distintos medidos esta pasada: el del HORARIO (GTFS, permisivo) y el de la POSICIÓN (ADS-B,
+copyleft entero).** Toda fila verificada con `git ls-remote --symref` después de escribirse.
+
+### Plano del horario y el enrutamiento — aquí SÍ hay permisivo
+
+| Repo | ★ | Licencia | Lenguaje | Rama | Qué aporta |
+| --- | --- | --- | --- | --- | --- |
+| [`MobilityData/awesome-transit`](https://github.com/MobilityData/awesome-transit) | **1.880** | **CC0-1.0** | — | `master` | el índice del vertical: APIs, datasets, software y research de transporte |
+| [`public-transport/transitous`](https://github.com/public-transport/transitous) | **783** | 🔴 **ninguna** (insignia `NONE`) | Lua | `main` | enrutamiento de transporte público libre y federado; **sin licencia no es importable** |
+| [`google/transitfeed`](https://github.com/google/transitfeed) | **684** | **Apache-2.0** | Python | `master` | lectura/validación/escritura de GTFS. ⚠️ **último empuje 2022-09-28: histórico, no base** |
+| [`motis-project/motis`](https://github.com/motis-project/motis) | **654** | **MIT** | C++ | `master` | enrutamiento multimodal + geocodificación + teselas; **la base MIT más seria del plano** |
+| [`BlinkTagInc/node-gtfs`](https://github.com/BlinkTagInc/node-gtfs) | **506** | **MIT** | TypeScript | `main` | importar, validar, consultar y exportar GTFS Schedule y Realtime a SQLite/PostgreSQL/MySQL |
+| [`MobilityData/gtfs-realtime-bindings`](https://github.com/MobilityData/gtfs-realtime-bindings) | **446** | **Apache-2.0** | JavaScript | `master` | bindings generados del `.proto` de GTFS-Realtime para varios lenguajes |
+| [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | **436** | **Apache-2.0** | Java | `master` | el validador canónico de GTFS estático |
+| [`conveyal/r5`](https://github.com/conveyal/r5) | **410** | **MIT** | Java | ⚠️ **`dev`** | motor de accesibilidad y planificación de escenarios |
+| [`hove-io/navitia`](https://github.com/hove-io/navitia) | **457** | 🔴 **AGPL-3.0** | Python | ⚠️ **`dev`** | plataforma de movilidad completa; **AGPL ⇒ se despliega como servicio, no se embebe** |
+| [`opentraveldata/opentraveldata`](https://github.com/opentraveldata/opentraveldata) | **301** | 🔴 **ninguna** (insignia `NONE`) | Awk | `master` | dato abierto de transporte y turismo (POR, aerolíneas, aeropuertos) |
+
+🔧 **Nota de la pasada 69 corregida en la fila, no en una nota al pie:** la pasada 69 publicó
+`opentravel-data/opentraveldata`, que está **MUERTO**. El dueño correcto, verificado por `ls-remote` en esta
+pasada, es **`opentraveldata/opentraveldata`** (`refs/heads/master`). **La fila se reescribe; una nota no
+desactiva un 404** (obligación 3).
+
+### Plano de la posición (ADS-B) — 🔴 NO HAY NADA PERMISIVO EN LA CABEZA
+
+| Repo | ★ | Licencia (blob leído por bytes) | Lenguaje | Rama | Papel |
+| --- | --- | --- | --- | --- | --- |
+| [`antirez/dump1090`](https://github.com/antirez/dump1090) | **2.993** | **BSD-3-Clause** (insignia) | C | `master` | el decodificador original; ⚠️ todo el ecosistema vivo son forks de otros |
+| [`flightaware/dump1090`](https://github.com/flightaware/dump1090) | — | **GPL-2.0** — `COPYING` **17.987 B / `ab15fd526bd8`** | C | `master` | 🥇 **el EMISOR de `aircraft.json` medido esta pasada** |
+| [`wiedehopf/readsb`](https://github.com/wiedehopf/readsb) | **718** | **GPL-3.0** — `COPYING` **35.149 B / `3972dc9744f6`** | C | ⚠️ **`dev`** | el fork vivo; **documenta la unión de tipo que el origen calla** |
+| [`wiedehopf/tar1090`](https://github.com/wiedehopf/tar1090) | **2.000** | ⚠️ insignia `NOASSERTION`; blob **18.339 B / `ac886256dc15`**, abre con un aviso de modificación ANTES del texto | JavaScript | `master` | el consumidor web de referencia |
+| [`Jxck-S/plane-notify`](https://github.com/Jxck-S/plane-notify) | **2.555** | 🔴 insignia `NOASSERTION`; blob **12.453 B / `db739d1897f0`** = **«Plane Notify Source-Available License 1.0»** | Python | `main` | **FUENTE DISPONIBLE, NO CÓDIGO ABIERTO. No se embebe en nada de cliente** |
+| [`Mictronics/readsb-protobuf`](https://github.com/Mictronics/readsb-protobuf) | — | **GPL-3.0** — `COPYING` **35.149 B / `3972dc9744f6`** | C + TypeScript | `master` | 🥇 **el consumidor que ABOLIÓ la unión en vez de guardarla** (§525) |
+| [`rsadsb/adsb_deku`](https://github.com/rsadsb/adsb_deku) | **734** | **MIT** (insignia) | Rust | `master` | decodificador + radar TUI; **el único MIT con tracción del plano** |
+| [`junzis/pyModeS`](https://github.com/junzis/pyModeS) | **678** | **GPL-3.0** (insignia) | Python | `main` | decodificador de Mode S / ADS-B (medido por contenido en la pasada 68) |
+| [`xoolive/traffic`](https://github.com/xoolive/traffic) | **531** | **MIT** (insignia) | Python | `master` | caja de herramientas de análisis de tráfico aéreo |
+| [`jprochazka/adsb-receiver`](https://github.com/jprochazka/adsb-receiver) | **634** | **MIT** (insignia) | PHP | `master` | montar un receptor completo |
+| [`ClickHouse/adsb.exposed`](https://github.com/ClickHouse/adsb.exposed) | **475** | insignia `NOASSERTION` (blob **no leído**, hueco declarado) | JavaScript | `main` | visualización y analítica de ADS-B sobre ClickHouse |
+
+🥇🥇 **El hallazgo de licencia que decide un encargo, y sale de los bytes, no de las insignias: en el plano de
+la posición aérea el EMISOR es GPL-2+, el fork vivo es GPL-3+, el visor web lleva un aviso de modificación que
+rompe el detector, y el consumidor de 2.555★ es FUENTE DISPONIBLE.** 🔧 **Consecuencia operativa, literal: este
+plano se DESPLIEGA COMO SERVICIO SEPARADO y se consume por su `aircraft.json`. No entra en un entregable. Lo
+único embebible con tracción es `rsadsb/adsb_deku` (MIT, Rust, 734★), y es un decodificador, no un visor.**
+
+⚠️ **Siete de 37 repositorios NO usan `main` ni `master`** (`conveyal/r5` y `hove-io/navitia` = `dev`,
+`wiedehopf/readsb` = `dev`, `Qloapps/QloApps`, `Kamra-PMS/kamra-pms` y `BeWelcome/rox` = `develop`,
+`globcomqatar/hospitality_pms` = `version-16`). 🔧 **Un script de clonado con `-b main` fija falla en el 19 %
+de este plano. Resuélvase la rama con `git ls-remote --symref HEAD`, nunca se asuma.**

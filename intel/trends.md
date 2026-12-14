@@ -13140,3 +13140,308 @@ tipos.** 🥇 **La libertad pagó por tercera pasada seguida: salvó la pregunta
 comparta sus letras; el nombre de un OPERADOR no colisiona con nada.** `GBFS` devuelve un videojuego en
 primera posición; `citibike` devuelve clientes de Citi Bike. 🔧 **Para censar un vertical, elíjase el token del
 operador y acéptese la población pequeña, en vez del token del estándar y una población grande y falsa.**
+
+## 523. El control INTRA-FUENTE que la pasada 69 prometió y no escribió — y esta pasada lo encuentra dentro de UN repositorio — 2026-12-14, pasada 70
+
+⚠️ **Primero, un defecto heredado que se corrige nombrándolo:** la obligación 9 de la pasada 69 dice
+*«véase §523»* y **§523 no existía**: la pasada 69 cerró en §522. **Una referencia cruzada rota es un defecto
+auditable y se arregla cumpliéndola, no borrándola.** Esta sección es ese §523.
+
+**El control.** El emisor del fichero que todo el ecosistema ADS-B consume se contradice **dentro del mismo
+repositorio**, y las dos mitades se leen por bytes:
+
+| Dónde | Bytes / `sha256₁₂` | Qué dice, literal |
+| --- | --- | --- |
+| `flightaware/dump1090:README-json.md`, línea 51 | **13.303 B / `257bd2cc2720`** | *«alt_baro: the aircraft barometric altitude in feet»* — **un número** |
+| `flightaware/dump1090:net_io.c`, líneas 1769 y 1772 | **103.581 B / `e8146ab62cfb`** | `,"alt_baro":"ground"` **y** `,"alt_baro":%d` — **una cadena Y un número** |
+| `wiedehopf/readsb:README-json.md`, línea 56 | **22.058 B / `abb581d94e5c`** | *«…in feet **as a number OR "ground" as a string**»* |
+
+🥇🥇 **Es el control más barato y más fuerte que este KB ha publicado: no hay que comparar dos países, dos
+licencias ni dos culturas de dato. Es un repositorio contra sí mismo.** Mata *«no lo documentaron porque es un
+proyecto pequeño»* —es el de FlightAware— y *«el fork es menos riguroso»* —el fork es el que lo documenta bien—.
+🔧 **Obligación 9 ratificada y afilada: el mejor control intra-fuente no está entre dos fuentes, está entre dos
+ARTEFACTOS de la misma fuente. Doc frente a código es el par más productivo.**
+
+## 524. `R70-1`: un cambio de tipo en lenguaje dinámico NO rompe — contesta `false` a la pregunta Y a su contraria — 2026-12-14, pasada 70
+
+**El encargo de la 69 preguntaba qué les pasa a los consumidores. La hipótesis (H2) del sobre decía: los
+tipados estáticos rompen al compilar (barato) y los dinámicos **en producción** (caro).** 🔴 **Medido, (H2) está
+mal en su DIRECCIÓN, no en su magnitud: el consumidor dinámico no rompe en producción. No rompe nunca.**
+
+Verificado ejecutando **únicamente JavaScript escrito por mí** (cero código de terceros ejecutado, 26.ª pasada):
+
+| Expresión sobre el valor `"ground"` | Resultado medido |
+| --- | --- |
+| `"ground" < 8000` | **`false`** |
+| `"ground" > 8000` | **`false`** |
+| `"ground" + 200000` | **`"ground200000"`** |
+| `("ground"/500).toFixed(0)` | **`NaN`** |
+| `Math.round("ground"/50)` | **`NaN`** |
+
+🥇🥇 **Las dos primeras filas son el hallazgo: el mismo valor contesta `false` a la comparación y a su negación.**
+Un filtro *«por debajo de 8.000 pies»* y otro *«por encima de 8.000 pies»* **excluyen los dos al avión en
+tierra**. No hay excepción, no hay log, no hay alerta. 🥇 **Mecanismo vendible en una frase: un cambio de tipo
+en un lenguaje dinámico no produce una caída, produce una RESPUESTA SILENCIOSAMENTE FALSA — y la observabilidad
+por errores es ciega a ella por construcción, porque no hay error que observar.**
+
+**Y el valor LLEGA**, no es hipotético: `wiedehopf/tar1090:html/planeObject.js:1442` guarda sólo contra `null`
+(`if (alt_baro != null) { newAlt = alt_baro; … }`), y en `:1461-1466` ese `newAlt` se asigna a `this.altitude`.
+**`70-P2` CONFIRMADA.** ⚠️ **Lo que NO se afirma, porque no se midió: que un usuario de tar1090 vea hoy un
+número mal. El fichero guarda con `=== "ground"` en 14 sitios y normaliza en algunos (`:350`
+`altitude === "ground" ? 0 : altitude`). Lo medido es que la guarda del punto de ingesta es de NULIDAD y no de
+TIPO; cuál de los 14 caminos se alcanza con el valor crudo exigiría ejecutar el proyecto, y esta pasada no
+ejecuta código ajeno.**
+
+## 525. `R70-2`: el brazo tipado no GUARDÓ la unión — la ABOLIÓ; y la protección no la da el lenguaje, la da el FORMATO — 2026-12-14, pasada 70
+
+| Consumidor | Lenguaje | Qué hace con la unión | Dónde, leído del código |
+| --- | --- | --- | --- |
+| `wiedehopf/tar1090` | JavaScript | compara contra el **literal** `"ground"` en **14 sitios** y la mete DENTRO de la aplicación | `planeObject.js:266,325,402,418,789,1305,1463` |
+| `Jxck-S/plane-notify` | Python | compara contra el literal y **normaliza en la frontera** a `(alt_ft, on_ground)` | `planeClass.py:144-149` |
+| `Mictronics/readsb-protobuf` | C + TypeScript | 🥇 **la ABOLE**: `int32 alt_baro = 5;` **más** `enum AirGround air_ground = 15;` | `readsb.proto:31,43-49` |
+
+**`70-P1` CONFIRMADA: 0 de 3 usan una prueba de tipo** (`typeof`, `isinstance`). Los tres comparan contra la
+cadena, o no necesitan comparar nada.
+**`70-P3` acierta a MEDIAS y la mitad que falla es informativa:** el brazo estático sí resuelve en la frontera,
+pero **Python TAMBIÉN normaliza en la frontera** y JavaScript no. 🔴 **Dentro del mismo régimen dinámico hay las
+dos conductas ⇒ el LENGUAJE no predice el tratamiento.**
+
+🥇🥇 **Y la causa de que el brazo «estático» esté a salvo no es su sistema de tipos: es que cambió de
+SERIALIZACIÓN.** Su `.ts` sólo comprueba `data.alt_baro !== null` (`aircraft.ts:191`) — **no comprueba el tipo
+tampoco**. Está a salvo porque el dato le llega por **protobuf**, donde `int32` **no puede transportar una
+cadena**. **`70-P7` CONFIRMADA**: su `.js` es **salida compilada** del `.ts` (`"use strict"; var READSB;` con
+`tsconfig.json` presente) ⇒ no son dos observaciones independientes ⇒ **se dispara la rama (g) pre-declarada y
+`H2` queda INDECIDIBLE entre repositorios, con n=1 en el brazo estático.**
+
+🥇 **Pero la indecidibilidad destapa una quinta hipótesis que la nominación no nombró — `(H5)`: la protección
+contra un cambio de tipo no la da el lenguaje del consumidor, la da la CAPACIDAD DEL FORMATO DE SERIALIZACIÓN
+PARA DECLARARLO.** Es el eco exacto de `(H4)` de la pasada 69 —*la elección estaba forecluida por el tipo*— un
+nivel más abajo: **allí el emisor cerró la elección del consumidor; aquí el FORMATO cierra la exposición del
+consumidor.** 🔧 **Y es accionable al elegir arquitectura: ante un contrato con estados especiales, el formato
+que no sabe tiparlos acabará metiéndolos DENTRO de un campo de datos. JSON no tiene cómo decir «este entero a
+veces es una palabra»; protobuf sí, y por eso allí la pregunta ni se plantea.**
+
+🥇 **Corolario medido: el caso especial no desaparece, MIGRA.** El mismo proyecto define
+`readsb.h:130 #define INVALID_ALTITUDE (-9999)`. **De centinela-cadena a enumerado + centinela-numérico. Un
+sistema de tipos no elimina la excepción: la traslada a un sitio donde el compilador y el `grep` la ven.**
+
+🔴 **Y la copia del contrato se llevó la mitad equivocada:** `readsb.proto:31` lleva como comentario
+*«The aircraft barometric altitude in feet.»* — **la frase del `README` del ORIGEN, la que omite la cadena** —
+pegada sobre la declaración de tipo que la prohíbe. **Se copió la documentación incompleta y, por suerte, el
+tipo correcto.**
+
+## 526. `R70-3`: `NOASSERTION` tiene una TERCERA dirección, y esta pasada la mide por primera vez en la flota — 2026-12-14, pasada 70
+
+| Repo | ★ | Insignia | Blob leído (bytes / `sha256₁₂`) | Dirección | Consecuencia comercial |
+| --- | --- | --- | --- | --- | --- |
+| `LetsFG/LetsFG` | **2.334** | `NOASSERTION` | **2.173 B / `529dd5bf343f`** — **MIT íntegra + «COMMERCIAL USE ADDENDUM»** | 🥇 **TERCERA: permisiva CON PETICIÓN COMERCIAL** | la concesión **es** MIT; el addendum **pide** 1 % del valor de la reserva (mínimo 1 USD) por Stripe Connect. **No es condición, pero abre una conversación de ingresos** |
+| `Jxck-S/plane-notify` | **2.555** | `NOASSERTION` | **12.453 B / `db739d1897f0`** — *«Plane Notify Source-Available License 1.0»* | **restrictiva** | 🔴 **fuente disponible, NO código abierto. No se embebe en nada de cliente** |
+| `MikkoParkkola/trvl` | **102** | `NOASSERTION` | **4.623 B / `26d46f7a8aca`** — **PolyForm Noncommercial 1.0.0** | **restrictiva** | 🔴 **prohíbe el uso comercial: inservible para un encargo** |
+| `wiedehopf/tar1090` | **2.000** | `NOASSERTION` | **18.339 B / `ac886256dc15`** — abre con *«Modified and developed by Matthias Wirth …»* | **detector roto** | 🥇 **14.ª causa de desacuerdo insignia/blob: un AVISO DE MODIFICACIÓN antepuesto al texto**, mismo mecanismo que el nombre de proyecto antepuesto de la pasada 69 |
+
+🥇 **El delator barato y general, y vale para cualquier vertical: la LONGITUD.** Un fichero que abre
+*«MIT License»* y mide **2.173 B** es MIT **y algo más** — la concesión ocupa los primeros ~1.065 B y el modelo
+de negocio los siguientes ~1.108. 🔧 **Obligación 7 ampliada: no basta con leer el blob en las dos direcciones;
+hay que leerlo ENTERO. Esta pasada, leer sólo la primera línea habría publicado «MIT» en una fila cuyo dueño
+pide el 1 % de cada reserva.**
+
+🥇🥇 **Y un resultado de la flota que cruza industrias:** `wiedehopf/readsb` y `Mictronics/readsb-protobuf` traen
+GPL-3.0 **byte-idéntica: 35.149 B / `3972dc9744f6`** — **el MISMO par que `retail` midió en la pasada 54** en dos
+repositorios no relacionados de otro vertical. **Cuatro repositorios, dos industrias, un solo hash.** Confirma la
+causa estructural que retail propuso: **GPL-3.0 no lleva campo por proyecto dentro del texto, así que toda copia
+fiel es idéntica; MIT lleva el titular y el año DENTRO, y por eso no puede casar nunca entre dueños.**
+🔴 **Pero eso REFUTA mi propia predicción:** `70-P8` decía *«GPL-3.0 ≠ 35.149 y ≠ 35.140»* y **medí 35.149 dos
+veces**. **Obligación 10 respetada igualmente: 35.149 es una INSTANCIA RECURRENTE, no una constante** — la misma
+flota tiene 35.140 (pasada 69), 35.146, 35.121 y 35.147. **Instancias nuevas de esta pasada: GPL-2.0 = 17.987 B /
+`ab15fd526bd8`; AGPL-3.0 = 34.523 B / `0d96a4ff68ad` (misma longitud que la instancia de la 69, hash ahora
+publicado); MIT = 1.065 B / `f7b70afaf3b7`; Apache-2.0 = 11.358 B / `cfc7749b96f6`.**
+
+## 527. `R70-4`: tres campos, tres niveles de cuidado, diez líneas — y el descuidado es justo el que cambió de tipo — 2026-12-14, pasada 70
+
+`Jxck-S/plane-notify:planeClass.py`, líneas 139-151, el mismo autor y la misma función:
+
+| Campo | Guarda que recibe | Qué pasa si falta |
+| --- | --- | --- |
+| `r` (matrícula) y `t` (tipo) | `if "r" in ac_dict:` — **guarda de PRESENCIA** | se omite, sin daño |
+| `flight` (indicativo) | `ac_dict.get('flight')` — **guarda de PRESENCIA** | `None`, sin daño |
+| 🔴 `alt_baro` | `if ac_dict['alt_baro'] != "ground":` — **guarda de TIPO, acceso DIRECTO** | 🔴 **`KeyError`** |
+
+🥇🥇 **El mejor hallazgo de conducta de la pasada, y se vende solo: el campo que recibió atención por su TIPO es
+el único que perdió la guarda de PRESENCIA, en diez líneas consecutivas del mismo autor.** Y `alt_baro` **sí
+puede faltar**: `tar1090/html/formatter.js:597` lo deja `undefined` cuando el bit de validez no está.
+🥇 **Mecanismo general: un cambio de tipo no sólo rompe lo que toca — SECUESTRA LA ATENCIÓN del revisor. El
+desarrollador ve el caso raro que le enseñaron (`"ground"`) y deja de ver el caso común (el campo no viene).**
+🔧 **Para una auditoría: en el campo con una rareza documentada, revísense los modos de fallo ABURRIDOS. Es
+donde no mira nadie precisamente porque todos miran la rareza.**
+
+## 528. `R70-5`: un cambio de tipo RE-SEMANTIZA a sus vecinos, y nadie lo trata — 2026-12-14, pasada 70
+
+`wiedehopf/readsb:README-json.md`, línea 223, literal: *«track in degrees or null, (if altitude == "ground",
+this will be true heading instead of track)»*.
+
+🥇 **El tipo de `alt_baro` no sólo describe `alt_baro`: actúa de DISCRIMINANTE que cambia el SIGNIFICADO de
+`track`.** Y los consumidores no lo tratan: `tar1090/html/formatter.js:80-103`
+(`format_track_brief`, `format_track_long`, `format_track_arrow`) guardan **sólo contra `null`** y acto seguido
+etiquetan el valor como derrota. `plane-notify:planeClass.py:164` hace `if "track" in ac_dict:` y nada más.
+**`70-P5` CONFIRMADA.** 🔧 **Consecuencia de método, y es la obligación 2 otra vez: la unidad de auditoría de un
+cambio de tipo es el REGISTRO, no el campo. Un campo cuyo tipo es un discriminante tiene un radio de daño igual
+al número de campos que gobierna, y ese radio no está en ningún esquema.**
+
+## 529. Los defectos de sonda de esta pasada, con su efecto medido (obligación 11) — 2026-12-14, pasada 70
+
+1. 🔴 **La puerta nueva nació con DOS defectos y los cazaron sus propios controles, antes del corpus.**
+   (a) `es_cabecera_conocida` comparaba sólo el PREFIJO de la fila, así que
+   `| 1 | nombre | repo | licencia |` —cabecera escondida tras una celda de numeración— **no disparaba**;
+   (b) el regex de separador casaba `|  |  |  |`, que es una **fila vacía**, y la saltaba antes de contarla.
+   **Efecto medido: CERO datos malos publicados** — los controles corrieron **antes** del escaneo y el programa
+   salió con código 2. 🥇 **Es la obligación 4 pagando en su forma más pura: la prescripción escrita como CÓDIGO
+   caza lo que la prescripción escrita en PROSA no cazó en dos pasadas de retail.** El arreglo: ventana contigua
+   en vez de prefijo, y exigir al menos un guion en el separador.
+2. 🔴 **El lote de búsquedas en segundo plano murió tras 2 de 12 consultas por un `sleep 7` dentro del script.**
+   **Efecto: 10 consultas no ejecutadas en la primera tanda; detectado al contar los ficheros de salida, no por
+   el código de retorno —que fue 0—.** 🔧 **Reparado quitando el `sleep`: `search/repositories` aguantó **14
+   consultas seguidas sin espaciado** y sin un solo HTTP 403. La nota heredada de *«espaciar 6,5 s»* es más
+   conservadora de lo necesario, y el espaciado costaba más que el límite que evitaba.** ⚠️ **Un `exit 0` con la
+   mitad del trabajo sin hacer es el peor modo de fallo de los tres que esta pasada vio.**
+3. ⚠️ **Mi predicción `70-P8` fijó una longitud de GPL-3.0 por EXCLUSIÓN** (*«≠ 35.149»*) basándome en la
+   instancia de la pasada 69. **Efecto: refutada en la primera lectura, dos veces.** 🔧 **La obligación 10 dice
+   «no promover una longitud a constante» — y **predecir que una longitud NO se repetirá es el mismo error con
+   el signo cambiado.** No se predice sobre longitudes de licencia en ninguna dirección: se publica el par.**
+
+## 530. Resultado del sobre sellado de la pasada 70: 8 aciertos · 1 refutación · 1 a medias — 2026-12-14, pasada 70
+
+`compose/predictions_pasada70.md`, **9.559 B / `sha256₁₂ 17b37c54d5c4`**, sellado **2026-12-14T18:54Z**
+**antes** de la primera llamada a `WebSearch`, a `search/code` y a `search/repositories`, con copia fuera del
+repositorio **reverificada byte-idéntica con `cmp`**.
+
+| # | Predicción | Veredicto |
+| --- | --- | --- |
+| `70-P1` | ningún consumidor usa prueba de TIPO | ✅ **acierto** — 0 de 3; los tres comparan contra el literal |
+| `70-P2` | ≥1 aplica operación numérica sin guarda de tipo | ✅ **acierto** — `planeObject.js:1442` guarda sólo `!= null` |
+| `70-P3` | el estático resuelve en frontera, los dinámicos la meten dentro | 🟡 **A MEDIAS** — Python **también** normaliza en frontera ⇒ el lenguaje no predice |
+| `70-P4` | no hay versión de ESQUEMA que gobierne el tipo | ✅ **acierto** — los dos `version` son *versión del software* y *versión ADS-B del emisor* |
+| `70-P5` | re-semantiza un campo hermano y nadie lo trata | ✅ **acierto** — `track` → rumbo verdadero (§528) |
+| `70-P6` | nadie cita changelog ni versión: el saber es literal en línea | ✅ **acierto** — los comentarios son operativos (*«filter out ground vehicles»*) |
+| `70-P7` | el `.js` es salida compilada del `.ts` ⇒ el control intra-repo vale 1 | ✅ **acierto** — rama (g) disparada, `H2` indecidible |
+| `70-P8` | GPL-3.0 ≠ 35.149 y ≠ 35.140; MIT ∉ {1.068, 1.093} | 🔴 **REFUTADA** en su cláusula GPL — **35.149 medido dos veces** (la de MIT se cumple: 1.065) |
+| `70-P9` | ≥7 de 10 de la cabeza de `adsb` son SDR/decodificador | ✅ **acierto** — **7 de 12**, y **0 aplicaciones de viaje** |
+| `70-P10` | ≥10 campos exclusivos de `readsb` frente a `dump1090` | ✅ **acierto** — **15**, y **16 en sentido contrario**: la divergencia es bidireccional |
+
+🥇 **El resultado más valioso vuelve a ser un FALLO, por SEXTA PASADA CONSECUTIVA, y esta vez el fallo CONFIRMA
+a otra industria mientras me refuta a mí:** `70-P8` cayó porque GPL-3.0 volvió a salir en **35.149 B /
+`3972dc9744f6`**, exactamente el par que `retail` publicó en su pasada 54 — **cuatro repositorios, dos
+industrias, un hash**. **Mi predicción era mala y la hipótesis estructural de retail es buena.**
+🥇 **Y la obligación 1 —medir la distribución de la variable independiente ANTES de sellar— pagó en su primera
+aplicación: por haber censado los lenguajes antes, el sobre pudo PRE-DECLARAR que `H2` era indecidible con n=1
+(rama (g)) en vez de descubrirlo al final, que es lo que hundió las pasadas 68 y 69.** ⚠️ **Nótese lo que eso no
+arregla: la rama se pre-declaró y se disparó. La obligación convierte un hundimiento en un hueco declarado;
+no hace aparecer la población que falta.**
+
+### 13. Obligaciones de método que hereda la pasada 71
+
+1. 🔧🔧🔧 **MEDIR LA DISTRIBUCIÓN DE LA VARIABLE INDEPENDIENTE ANTES DE SELLAR, Y SELLAR SÓLO LA HIPÓTESIS**
+   (heredada de la 69, **cumplida y pagada**: sección DADOS del sobre, censo por canal `git`, rama (g)
+   pre-declarada). **Permanente.**
+2. 🔧🔧🔧 **TODA MEDIDA MIDE UNA SOLA COSA / ¿EN QUÉ FRONTERA?** (heredada; esta pasada **cumplida**: interior,
+   frontera de ingesta, salida pública y campo hermano se contaron por separado). 🥇 **Ampliación nueva: la
+   unidad de auditoría de un cambio de TIPO es el REGISTRO, no el campo, porque un tipo puede ser
+   DISCRIMINANTE de sus vecinos (§528).** **Permanente.**
+3. 🔧🔧🔧 **NINGUNA URL SE ESCRIBE SIN `ls-remote` PREVIO, Y UNA NOTA AL PIE NO DESACTIVA UN 404** (heredada,
+   **cumplida**: 37 de 37 vivas, 2 de 2 controles negativos muertos; y la fila mala de la 69 —
+   `opentravel-data/opentraveldata` — **se reescribió, no se anotó**). **Permanente.**
+4. 🔧🔧🔧 **LA PUERTA VA COMO CÓDIGO, CON CONTROLES ANTES DEL ESCANEO** (heredada, **cumplida y cobrada**:
+   `compose/pasada70_puerta.py`, 5 positivos + 3 negativos + 3 inertes + 8 anclas de bytes de terceros, y
+   **cazó dos defectos de la propia puerta antes del corpus**, §529). **Permanente.**
+5. 🔧🔧🔧 **LEER EL BLOB DE LICENCIA ENTERO, NO SU PRIMERA LÍNEA, Y MIRAR LA LONGITUD.** Nueva, de `R70-3`. **Un
+   «MIT» de 2.173 B es MIT y algo más.** **Permanente.**
+6. 🔧🔧🔧 **NO PREDECIR SOBRE LONGITUDES DE LICENCIA EN NINGUNA DIRECCIÓN** (afina la obligación 10: predecir
+   que una longitud **no** se repetirá es promoverla a constante con el signo cambiado, §529.3).
+7. 🔧🔧 **NO CLASIFICAR POR INSIGNIA — LEER EL BLOB, EN LAS DOS DIRECCIONES** (heredada, **13.ª consecutiva que
+   caza algo, y primera con TRES direcciones**: permisiva-con-petición-comercial, fuente-disponible y
+   no-comercial, más un detector roto por aviso de modificación). **Permanente.**
+8. 🔧🔧 **TODO CONTROL POSITIVO DE UNA PUERTA SELLADA INCLUYE BYTES DEL PLANO NO ESCRITOS POR MÍ, TOMADOS ANTES
+   DE SELLAR** (heredada, cumplida: las 8 anclas de `POSITIVOS_BYTES`). **Permanente.**
+9. 🔧🔧 **TODO RECUENTO DE AUSENCIA CON SU LISTADO CRUDO Y SU CONTROL INTRA-FUENTE** (heredada, **14.ª
+   consecutiva**; esta vez el control vive **dentro de un solo repositorio**: doc contra código, §523).
+   🥇 **Afilada: el par más productivo es DOC contra CÓDIGO del mismo emisor.** **Permanente.**
+10. 🔧🔧 **PUBLICAR EL PAR (LONGITUD, HASH) Y NO PROMOVER NINGUNA LONGITUD A CONSTANTE** (heredada, cumplida;
+    añade GPL-2.0 **17.987**, AGPL-3.0 **34.523**, MIT **1.065**, Apache-2.0 **11.358** y la repetición de
+    GPL-3.0 **35.149** como **INSTANCIAS** — octava vez).
+11. 🔧🔧 **TODO DEFECTO DE SONDA SE PUBLICA CON SU EFECTO MEDIDO** (heredada, cumplida tres veces, §529).
+12. 🔧🔧 **DOS DENOMINADORES SIEMPRE** (heredada, cumplida: 6 repositorios clonados / 3 que tocan el campo / 3
+    excluidos por la rama (a)).
+13. 🔧 **`git ls-remote` ES LA ÚNICA PRUEBA DE EXISTENCIA** (heredada, cumplida: 37/37 vivas, 2/2 inventadas
+    muertas). ⚠️ **Añadido: resuélvase también la RAMA con `--symref`. 7 de 37 repositorios de esta pasada no
+    usan `main` ni `master` (`dev`, `develop`, `version-16`): un script con `-b main` falla en el 19 %.**
+14. 🔧 **`timeout` EN TODO CLON Y TODA LLAMADA DE RED** (heredada, cumplida). ⚠️ **Y NUNCA un `sleep` dentro de
+    un script de lote: mató 10 de 12 consultas con código de salida 0 (§529.2). `search/repositories` aguanta
+    14 consultas seguidas sin espaciado.**
+
+🎯 **NOMINACIÓN PARA LA PASADA 71 — CUANDO UN EMISOR PUBLICA EL MISMO DATO EN DOS FORMATOS DE DISTINTA
+EXPRESIVIDAD DE TIPOS, ¿CUÁL DE LOS DOS SE CONVIERTE EN EL CONTRATO DE FACTO, Y QUIÉN PAGA LA DIFERENCIA?
+🥇 Nombro la LEY, no el ejemplo.**
+
+**Por qué ésta y no otra.** `(H5)` de esta pasada (§525) dice que la protección la da el FORMATO, no el
+lenguaje. 🔴 **Lo que NO está medido es quién ACABA USANDO cada formato.** Esta pasada midió que el mismo emisor
+publica el mismo dato de tres maneras —JSON con centinela-cadena, binario con campo aparte, protobuf con
+enumerado— y que **la peligrosa es la que todo el mundo consume**, pero **no midió por qué**: si por ser la
+primera, la más fácil, la mejor documentada o la única con ejemplos.
+
+- **(H1)** gana el formato **más barato de empezar** (texto, legible, `curl` y listo) ⇒ la expresividad de tipos
+  **pierde siempre** frente al coste de arranque, y lo vendible es una capa de adaptación, no una migración.
+- **(H2)** gana el formato que tiene **generador de bindings** ⇒ el que decide es el *tooling*, no el formato, y
+  el arreglo es publicar bindings.
+- **(H3)** gana el **primero publicado** y los demás quedan de nicho ⇒ es inercia pura y no hay nada que
+  diseñar: sólo adaptar.
+
+⚠️ **Ramas INDECIDIBLES pre-declaradas:** **(a)** consumidor que usa los DOS formatos no discrimina y **se
+excluye**; **(b)** si un formato no tiene consumidores públicos, **no hay comparación** y se publica el censo
+crudo; **(c)** el reparto se lee del **código de los consumidores**, nunca del README del emisor; **(d)** celda
+nombrada por adelantado que puede quedar vacía: **«nadie usa el formato tipado»**; **(e)** **obligación 1: el
+reparto por formato se CENSA ANTES DE SELLAR, por el canal `git`, y sólo se sellan las hipótesis**; **(f)** si
+el censo por árbol queda en ≤2 consumidores por formato, **toda comparación es INCONTESTABLE** y se dice;
+**(g)** si los dos formatos resultan tener el mismo generador o el mismo dueño de tooling, **(H2) y (H3) se
+confunden** y hay que cambiar de emisor ANTES.
+
+⚠️⚠️ **Y la meta-lección, honrada por TRIGÉSIMA pasada consecutiva: NOMINAR LA LEY, NO EL EJEMPLO.** La 69
+nombró *el cambio de tipo de un campo* y dejó el ejemplo libre; por eso esta pasada pudo **cambiar de emisor, de
+dato, de formato y de dominio** —de micromovilidad a ADS-B—, medir un plano virgen en vez de relitigar el ⛔,
+**y contestar por un camino que la 69 no imaginó: `(H5)`, donde la variable no es el consumidor ni su lenguaje
+sino la expresividad del formato.** 🥇 **La libertad pagó por cuarta pasada seguida.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** el **tipo del campo `alt_baro`, sus tres consumidores, las cuatro
+  fronteras, el `KeyError` de `plane-notify` y la re-semantización de `track` (esta pasada, 70)**, el **plano de
+  licencias de ADS-B y las tres direcciones de `NOASSERTION` (esta pasada, 70)**, el **inventario de 102 vs 103
+  campos de los dos emisores (esta pasada, 70)**, la identidad de clave de estación GBFS y sus 9 consumidores
+  (69), el datado por contenido de `systems.csv` y el `cron` de vendorización (69), el plano de licencias de
+  GBFS y OTP (69), el re-claveo de OurAirports (68), el datado de `pyModeS` (68), el datado de las copias de
+  OPTD (67), la integridad de clave del POR (67), los 7 MCP de viaje (67), los 40 gemelos JSON/YAML de Amadeus
+  (66), el contenedor `swagger 2.0`/`openapi 3.x` (65), el feed GBFS y sus nueve versiones (64), el `.fms` y
+  `ARINC 424` (63), el `BCBP` / Resolution 792 (62), SES.HOSPEDAJES (61), la procedencia del dato meteorológico
+  (60), la atribución de OpenStreetMap (59), el contenido de guía bajo compartir-igual (58), el permiso del dato
+  aeronáutico (57), la licencia del dato ferroviario británico (56), el padrón de aeronaves civiles (55), la
+  alegación ambiental (54), los derechos del pasajero ferroviario (53), la franja aeroportuaria (52 y 22), el
+  intervalo de superficie (51), el intercambio de distribución (50), la habilitación del visitante (49), la
+  clasificación hotelera (48), los derechos del pasajero aéreo (47), el certificado de vacunación (46), el
+  tiempo de conducción (45), la garantía de pago (44), la piscina (43), el objeto perdido (42), el cupo de
+  visitante (41), turismo médico (40), traslado del paciente vivo (39), cupo de peregrinación (38), teleférico
+  (37), sustracción de menores (36), traslado de restos (35), propina (34), seguridad edilicia (33), menor no
+  acompañado (32), devolución de impuesto (31), precio total (30), especie protegida (29), animal vivo (28),
+  pasivo de fidelización (27), ruido aeroportuario (26), compensación por disrupción (25), tiempo compartido
+  (24), dato anticipado de carga (23), tributo de pernoctación (21), ancla de confianza y MRZ (20 y 57), crucero
+  (18), custodia de fondos (15), y **la unidad regulada / número STR (13 — su ESTADO 2026 se actualiza en
+  `intel/market.md` sin reabrir el plano)**.
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `adsb`** (**3.383**, cabeza leída,
+  **0 de 12 son aplicaciones de viaje, y `adsbypasser` 1.798★ es un bloqueador de anuncios**), **`gtfs`**
+  (**7.607**, cabeza leída, **3 de 12 son GENÓMICA** — *Gene Transfer Format*, y las tres con más estrellas que
+  el validador canónico), **`dump1090`** (**733**, cabeza leída, limpia), **`travel ai agent`** (**8.525**,
+  cabeza leída, contamina con *time travel* y álbumes de fotos), **`travel agency management system`** (**770**,
+  cabeza leída, **íntegramente trabajos de asignatura**), **`booking engine open source`** (**30** hits en
+  total), **`hotel property management system`** (**366**, **caída de 14.634★ a 50★ en una posición**).
+  **El censo de ruido completo, #208–#213, va con su tabla en `repos/trending.md` de esta misma pasada; se deja
+  aquí el puntero para no duplicar bytes.**
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** no se descargó **ningún `aircraft.json` real** de ningún receptor (el tipo
+  se midió en el código emisor, que es prueba más fuerte, pero no se observó una instancia en vivo); de los 14
+  agentes **sólo 4** traen blob de licencia leído; de las 7 plataformas verticales **sólo 2**; y
+  `ClickHouse/adsb.exposed` (**475★**, `NOASSERTION`) **queda sin blob leído**, que es exactamente el perfil que
+  esta pasada demostró peligroso.
