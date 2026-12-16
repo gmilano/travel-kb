@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -3369,3 +3369,40 @@ traen módulo de viaje. **Fuente secundaria (búsqueda web), no verificada por b
 se promueve a fila de dato.** La recomendación honesta para un estudio es la de siempre en este vertical:
 **base permisiva generalista + módulo de dominio propio**, nunca un *fork* de GPL-2.0 en un producto que el
 cliente quiere cerrar.
+
+## Añadido pasada 74 (2026-12-16) — plataformas sobre las que SÍ se puede montar una capa agéntica de viaje
+
+**Verificadas el 2026-12-16** por `repo:` y licencia **leída por bytes**.
+
+| Plataforma | Repo | Licencia (**por bytes**) | ★ | Último push | Qué es y cómo se le pone IA encima |
+| --- | --- | --- | --- | --- | --- |
+| **QloApps** | https://github.com/Qloapps/QloApps | **OSL-3.0** | 14.643 | 2026-12-15 | PMS + motor de reserva hotelera completo. Es el **«Odoo del hotel»**: el único turnkey de este dominio con masa real |
+| **OpenTripPlanner** | https://github.com/opentripplanner/OpenTripPlanner | **LGPL** ⚠️ insignia `NOASSERTION` | 2.803 | 2026-12-16 | planificador multimodal de viaje (GTFS + NeTEx) |
+| **OpenFlights** | https://github.com/jpatokal/openflights | **AGPL-3.0** | 1.687 | 2026-12-03 | base de aeropuertos/rutas + app de seguimiento de vuelos |
+| **Valhalla** | https://github.com/valhalla/valhalla | **MIT** (en `COPYING`) | 6.566 | 2026-12-14 | motor de ruta embebible — la pieza que SÍ entra en producto cerrado |
+| **OSRM** | https://github.com/Project-OSRM/osrm-backend | **BSD-2-Clause** | 8.300 | 2026-12-16 | idem, con el perfil de licencia más limpio de la lista |
+
+### 🔴 La forma de licencia de esta capa, y por qué decide la propuesta antes que la arquitectura
+
+**El turnkey es COPYLEFT y el componente es PERMISIVO. Sin excepción en esta tabla.** Las tres plataformas
+que un cliente reconocería como «el producto» —QloApps (**OSL-3.0**), OpenTripPlanner (**LGPL**), OpenFlights
+(**AGPL-3.0**)— son las tres copyleft; las dos piezas permisivas (**Valhalla**, **OSRM**) son motores que no
+son producto de nadie. **Es la misma forma que `media` midió en su capa de plataforma y la que `healthcare`
+midió en la suya: el patrón se confirma en una TERCERA industria.**
+
+📌 **Qué significa para un encargo, dicho sin rodeos:**
+- **AGPL-3.0 (OpenFlights) servido por red activa la cláusula de red**: si el producto del cliente lo expone
+  como servicio, **el código del servicio se debe ofrecer**. Para un OTA de marca blanca eso **no es
+  negociable**: o se aísla tras una frontera de proceso que no sea «obra derivada», o se sustituye el dato
+  (`opentraveldata`, CC-BY-4.0 según su README, es el reemplazo natural **y su permiso sólo vive en la prosa**).
+- **OSL-3.0 (QloApps)** es copyleft *fuerte* con cláusula de patentes y **activación por despliegue externo**
+  — se parece más a AGPL que a LGPL. **Personalizarlo para un cliente es seguro; convertirlo en producto
+  SaaS propietario no lo es.**
+- **LGPL (OpenTripPlanner)** permite **enlace dinámico** desde código cerrado: es el único copyleft de la
+  tabla con el que se puede construir un producto cerrado **si y sólo si** se respeta el enlace y se permite
+  la sustitución de la biblioteca. ⚠️ **Y la insignia de la API decía `NOASSERTION` — un equipo que confíe en
+  la insignia construiría sobre OTP creyéndolo sin licencia, que es el peor de los dos errores posibles.**
+
+⚠️ **Hueco declarado, con su denominador:** **ninguna de las 5 plataformas es de origen LATAM o APAC**
+(0 de 5, unidad = plataformas). No se afirma que no existan: se afirma que **este censo, por estos canales,
+no las encontró**, y el control intra-región que sí disparó está en `intel/market.md` de esta misma pasada.

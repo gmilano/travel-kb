@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -5639,3 +5639,49 @@ leído. No se importa sin leerlo.
 es una norma europea: **0 de 46** repositorios de la población `datex2` llevan dueño no europeo con firma de
 agencia. Eso **no** es un hueco de capacidad regional, y la sección de mercado lo demuestra con controles dentro
 de cada región.
+
+## Añadido pasada 74 (2026-12-16) — el plano FIXM: el gemelo de AIXM que NO tiene brazo oficial
+
+**El plano.** **FIXM — Flight Information Exchange Model** (ICAO Doc 9965, el modelo de datos de **FF-ICE**)
+es al **plan de vuelo** lo que AIXM es a la información aeronáutica: el mismo gremio, la misma familia de
+normas, los mismos organismos. **Censo local antes de elegir: `FIXM` 0 · `fixm` 0 · `flight information
+exchange` 0 · `FF-ICE` 0 apariciones en 73 pasadas. Plano virgen.**
+
+🥇🥇🥇 **EL HALLAZGO ES UNA AUSENCIA, Y SE PUBLICA CON SUS DOS DENOMINADORES Y SU UNIDAD.** El mismo gremio que
+mantiene **21 repositorios** de AIXM en `org:aixm` **no publica NI UNO solo de FIXM**. Los únicos tres
+repositorios FIXM del mundo visible son de **tres particulares distintos**, suman **0★ los tres**, y **los tres
+están muertos**. Canales consultados y agotados, unidad = repositorios: `repo:FIXM-Central/FIXM` **422** ·
+`repo:fixm-central/fixm` **422** · `repo:eurocontrol/fixm` **422** · `repo:aixm/fixm` **422** ·
+`fixm flight in:name,description` **3** · `org:eurocontrol` **8** (ninguno FIXM).
+
+🔴 **Y «422» NO SIGNIFICA «NO EXISTE», lo cual está PROBADO EN ESTA MISMA PASADA CON UN CONTROL POSITIVO:**
+`repo:yealexchen/flyai` devuelve **422** en `search/repositories` **y sin embargo `git ls-remote` lo
+resuelve** (repositorio VIVO). ⇒ La API de búsqueda no indexa todo lo que existe. **Por eso esta fila se
+redacta como «no observable por los canales abiertos», no como «no existe»** — la rama indecidible se
+pre-declaró en el sobre y aquí cobra con un control, no con una disculpa.
+
+| Agente / Modelo | Repo | Licencia (**leída por bytes**) | ★ | Último push | Qué hace |
+| --- | --- | --- | --- | --- | --- |
+| FIXM crate (Rust) | https://github.com/brentlemons/fixm-rs | **SIN FICHERO** (insignia NONE) | 0 | 2021-11-21 | tipos Rust del Flight Information Exchange Model |
+| FIXM → ACRIS chaincode | https://github.com/fly2plan/fixm-to-acris-flightdata-chaincode | **Apache-2.0** | 0 | 2022-03-29 | puente de datos de vuelo FIXM hacia el esquema ACRIS |
+| FIXM 4.1 (Java) | https://github.com/songhui1984/FIXM4.1 | **SIN FICHERO** (insignia NONE) | 0 | **2019-05-02** | implementación Java de FIXM 4.1 |
+| Visor de grafo AIXM | https://github.com/aixm/browser | **BSD-3-Clause** ⚠️ insignia dice `NOASSERTION` | 5 | 2026-12-13 | Angular + nginx; muestra asociaciones entre features AIXM |
+| Agente de viaje LangGraph | https://github.com/nirbar1985/ai-travel-agent | **MIT** | 813 | 2025-08-21 | agente de itinerario sobre LangGraph |
+| Capa de navegador para agentes | https://github.com/browser-use/browser-use | **MIT** | 123.644 | 2026-12-14 | ejecuta flujos web reales — la capa por la que un agente *reserva* |
+| Colección con `ai_travel_agent` | https://github.com/Shubhamsaboo/awesome-llm-apps | **Apache-2.0** | 148.226 | 2026-12-11 | incluye un agente de viaje Streamlit que emite ICS |
+
+🔴 **`songhui1984/FIXM4.1` tiene último push (2019-05-02) ANTERIOR a su fecha de creación (2020-10-10)**:
+firma inequívoca de **importación de un árbol con fechas de autor preservadas**. Se declaró en el sobre
+**antes** de medir. ⚠️ **Consecuencia operativa: fechar un repositorio por `pushed_at` de la API puede
+ordenarlo mal en el tiempo. El canal `git` es el único que ordena.**
+
+⚠️ **Lo que esta tabla NO autoriza.** Tres de las siete filas **no tienen fichero de licencia** y por tanto
+**no traen permiso expreso**: no se importan, se reimplementan. Las dos filas de 100.000★ son
+**horizontales**, no de viaje: entran porque son la capa por la que un agente ejecuta una reserva, y se
+declara que no aportan ni un gramo de conocimiento de dominio.
+
+🔴 **Hueco declarado, y es el más caro de la pasada:** **ninguna de las tres filas FIXM tiene región
+asignable.** `gh api users/{login}` sigue **DENEGADO** (*«sessions are bound to their configured
+repositories»*), **novena pasada consecutiva**, así que el perfil del dueño no es legible y **no se les
+atribuye región por el nombre**. El brazo entero del plano queda **SIN UBICAR**, y eso es el coste de la
+regla, pagado a la vista.

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -5831,3 +5831,50 @@ MIT sí lo lleva, y por eso en esta misma pasada da **seis longitudes distintas*
 · 1.072 · 1.073 · 1.082 · 1.130 B): 🥇 **la de NAPCORE es la más larga del corpus porque el nombre del titular
 —*«NAPCORE - National Access Point Coordination Organisation for Europe»*— es el más largo.** La longitud de MIT
 **mide el nombre del dueño**, no la licencia.
+
+## Añadido pasada 74 (2026-12-16) — la capa de datos de vuelo: permisiva arriba, copyleft en el medio, SIN PERMISO en el dato de referencia
+
+**Todas las filas verificadas el 2026-12-16**: existencia por `repo:` en `search/repositories` **y** por
+`git ls-remote`; licencia **leída por bytes** sobre `raw.githubusercontent.com` con su código HTTP, nunca por
+la insignia de la API.
+
+| Repo | Licencia (**por bytes**) | ★ | Último push | Qué aporta |
+| --- | --- | --- | --- | --- |
+| https://github.com/Project-OSRM/osrm-backend | **BSD-2-Clause** | 8.300 | 2026-12-16 | motor de rutas; la base permisiva del cálculo de trayecto |
+| https://github.com/valhalla/valhalla | **MIT** ⚠️ ver nota | 6.566 | 2026-12-14 | motor de rutas multimodal con matrices e isocronas |
+| https://github.com/junzis/pyModeS | **GPL-3.0** | 678 | 2026-12-07 | descodificador Mode-S / ADS-B |
+| https://github.com/xoolive/traffic | **MIT** | 532 | 2026-12-15 | trayectorias de tráfico aéreo; la pieza permisiva más viva de la capa |
+| https://github.com/openskynetwork/opensky-api | **GPL-3.0** | 476 | 2026-11-28 | cliente de la red OpenSky (estados de vuelo) |
+| https://github.com/opentraveldata/opentraveldata | **SIN FICHERO**; el README declara **CC-BY-4.0** | 303 | 2026-12-14 | dato de referencia de aeropuertos, aerolíneas y ciudades |
+| https://github.com/eurocontrol/eurocontrolpy | **MIT** | 0 | 2026-07-08 | utilidades Python de EUROCONTROL (ciclo AIRAC, descargas) |
+| https://github.com/aixm/Donlon_2025 | **BSD-2-Clause** | 3 | 2026-12-10 | conjunto AIXM 5.1 ficticio y completo — el dato de prueba del gremio |
+
+### 🥇🥇 Tres estados de licencia en una sola tabla — y uno es NUEVO para esta KB
+
+1. ⚠️ **`valhalla/valhalla`: la insignia dice `NOASSERTION`, el fichero `LICENSE.md` existe y pesa
+   **44 bytes**, y su contenido entero es `For license information see [here](COPYING)`. **Es un PUNTERO.**
+   La licencia real —**MIT**, con copyright de *Valhalla contributors* y *Mapillary AB, Mapzen*— vive en
+   `COPYING`. 📌 **CUARTO ESTADO DE LICENCIA, nuevo en esta KB y distinto de los tres de `healthcare` c44**
+   (fichero presente / fichero ausente / declarada sólo en prosa): **fichero presente que NO ES LA LICENCIA
+   SINO SU REENVÍO.** 🔴 **Y este estado rompe a MI PROPIO clasificador**: un censo por bytes que lee
+   `LICENSE.md` registra *44 B, sin concesión* ⇒ lo habría publicado como **`PROPIETARIA?`**. El sitio menos
+   auditado de esta KB vuelve a ser el MEDIDOR, no el dato.
+2. ⚠️ **`opentraveldata/opentraveldata`: sin fichero de licencia en 8 nombres × 2 ramas** (`LICENSE`,
+   `LICENSE.md`, `LICENSE.txt`, `COPYING`, `license.md`, `LICENCE`, `LICENSE-2.0.txt`, `NOTICE` — los dos
+   últimos **404** comprobados), **y el README declara `CC-BY-4.0` en prosa.** Es el **tercer estado** que
+   `healthcare` c44 descubrió, **confirmado ahora en una segunda industria**. 🥇 **Pero con el signo
+   INVERTIDO: en `healthcare` la prosa resolvió a PEOR que la insignia** (un README que decía «GNU-GPL» y
+   añadía *No Clinical Use · No Commercial Use*); **aquí resuelve a MEJOR** (de *«sin permiso»* a *«CC-BY-4.0,
+   utilizable con atribución»*). 📌 **La lección se corrige: el tercer estado no es un estado de RIESGO, es un
+   estado de INDETERMINACIÓN — hay que leer el README, y lo que se encuentra puede ir en cualquier dirección.**
+3. ⚠️ **`openscope/openscope` (849★, simulador de control aéreo): insignia `NOASSERTION`, blob = MIT**, pero
+   el fichero **abre con un *rider*** — *«All the files in this repository are licensed under the MIT License,
+   **unless specifically mentioned below**»*. **MIT con excepciones enumeradas no es MIT a secas**, y lo que
+   se importe de ahí hay que comprobarlo fichero a fichero.
+
+🔴 **La capa está PARTIDA por licencia y la partición es exactamente la que decide una arquitectura:**
+**el cálculo de ruta es permisivo** (OSRM BSD-2, Valhalla MIT ⇒ **embebible en producto propietario**),
+**la telemetría de vuelo es GPL-3.0** (pyModeS, opensky-api ⇒ **a distancia de proceso, nunca enlazada**), y
+**el dato de referencia que todo el mundo usa no trae fichero de permiso** (opentraveldata). 📌 **Para un
+encargo: la ruta se embebe, el ADS-B se aísla detrás de un servicio, y el dato de referencia se usa con la
+atribución CC-BY que sólo está en la prosa de un README — eso último hay que escribirlo en el contrato.**

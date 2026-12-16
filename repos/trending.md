@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -11,6 +11,73 @@ updated: 2026-12-14
 > `agents/trending.md`. Hasta el 2026-11-21 ambos archivos eran copias idénticas; desde este
 > ciclo tienen contenido distinto.
 
+
+
+## 2026-12-16 — pasada 74: el peor ruido de token que esta KB ha medido — **`fixm` devuelve 4.897 repositorios y su cabeza de 30 es 30/30 FUERA DE PLANO**
+
+**El censo de ruido, #632–#637, con su denominador y su unidad (repositorios):**
+
+| # | Token | Población | En plano, cabeza de 30 | Qué devuelve en realidad |
+| --- | --- | --- | --- | --- |
+| #632 | `fixm` | **4.903** | — | el token no acota nada |
+| #633 | `fixm in:name` | **4.897** | **0 / 30 = 0,0 %** | `fixmatch` (1.217★, Google Research), `fixmyjs` (962★), `fixme`, `fixmystreet` (631★, mySociety), `FixMath`, `FixMorph`, `fixminer` |
+| #634 | `fixm in:name,description` | **4.902** | — | idem |
+| #635 | `fixm flight in:name,description` | **3** | **3 / 3 = 100 %** | **los únicos tres repositorios FIXM del mundo visible** |
+| #636 | `ff-ice in:name` | **34** | **1 / 12** | flip-flops de Icestudio (`iceFF`), `ffmpeg`+Icecast, mods de Final Fantasy, un `IceWynd-FFA` |
+| #637 | `aixm in:name` | **171** | — | control positivo del gremio: el token hermano SÍ acota |
+
+🥇🥇🥇 **100 % de ruido bate el récord anterior de esta flota (`datex`, 60 %, pasada 73) y lo bate por el mismo
+mecanismo pero llevado al extremo: GitHub casa `fixm` como PREFIJO de `fixmatch`, `fixmyjs`, `fixme`,
+`fixmystreet`.** 📌 **Y confirma desde una tercera industria la `R102-2` de `media`: un recuento de token
+estima el TOKEN, nunca el PLANO.** 🔴 **Aquí el daño habría sido máximo: un censo que confiara en 4.897
+habría declarado FIXM «un plano enorme» cuando tiene TRES repositorios.** El error no es de un factor 2 ni de
+un orden de magnitud: es de **1.632×**.
+
+⚠️ **Nótese la asimetría con el token hermano:** `aixm in:name` da **171** y sí acota, porque *aixm* no es
+prefijo de ninguna palabra corriente del inglés. **La regla de `healthcare` c44 —el riesgo está en que la
+cadena sea adoptable como nombre— se amplía aquí: también lo está en que sea PREFIJO DE UN VERBO CORRIENTE.**
+*fix* lo es; *aix* no. 📌 **Antes de censar un acrónimo, compruébese si sus 3–4 primeras letras son el
+comienzo de una palabra inglesa frecuente.** Es una comprobación de un segundo que habría ahorrado la pasada.
+
+### `git ls-remote` vuelve a ser la única prueba de existencia — y esta vez CONTRA la API
+
+🥇🥇 **CONTROL POSITIVO NUEVO, y refuta una premisa cómoda:** `repo:yealexchen/flyai` devuelve **HTTP 422**
+(*«the listed users and repositories cannot be searched either because the resources do not exist or you do not
+have permission to view them»*) **y `git ls-remote https://github.com/yealexchen/flyai` lo resuelve SIN
+ERROR.** ⇒ **El repositorio EXISTE y la API de búsqueda no lo indexa.** 🔴 **Consecuencia directa sobre el
+hallazgo principal de esta pasada: el «cero repositorios oficiales de FIXM» se redacta como *no observable por
+los canales abiertos*, no como *no existe*.** La rama indecidible estaba pre-declarada en el sobre y **aquí
+tiene su control, que es lo que la separa de una excusa.**
+
+⚠️ **Y de paso cae una fila que venía de `WebSearch`:** un resultado describía `yealexchen/flyai` como
+*«fully open source under the MIT license»*. **La existencia se confirma; la licencia MIT NO se pudo
+confirmar por bytes** y por eso **el repositorio no entra en ninguna tabla de esta pasada**. 📌 **Un resultado
+de buscador no es una fila: es un candidato a verificar.**
+
+### Correcciones de metadato publicadas (el metadato NO es la licencia, 5.ª industria seguida)
+
+| Repo | Insignia de la API | **Bytes** | Dónde estaba |
+| --- | --- | --- | --- |
+| `valhalla/valhalla` (6.566★) | `NOASSERTION` | **MIT** | `COPYING` — `LICENSE.md` son **44 B** y dicen *«For license information see [here](COPYING)»* |
+| `opentripplanner/OpenTripPlanner` (2.803★) | `NOASSERTION` | **LGPL** (2.195 B) | `LICENSE` |
+| `openscope/openscope` (849★) | `NOASSERTION` | **MIT con *rider*** (1.184 B) | `LICENSE.md`, con *«unless specifically mentioned below»* |
+| `aixm/browser` (5★) | `NOASSERTION` | **BSD-3-Clause** (1.733 B, `3ae6688fb755`) | `LICENSE` |
+| `aixm/symbols` (2★) | `NOASSERTION` | **BSD-3-Clause** (1.641 B, `de5ffa40b9d6`) | `LICENSE` |
+| `opentraveldata/opentraveldata` (303★) | `NONE` | **sin fichero; CC-BY-4.0 en prosa** | README, línea 67 |
+
+🥇🥇 **EL PAR (LONGITUD, HASH) SE CONFIRMA Y SE EXPLICA POR MECANISMO.** Dentro de `org:aixm`,
+**`Business-Rules-Grammar` y `Donlon_2025` pesan los DOS exactamente 1.293 B y tienen hashes DISTINTOS**
+(`79b0a40ab192` contra `bf3831a8ee51`). El `diff` da **una sola línea**: `Copyright (c) 2023, aixm` contra
+`Copyright (c) 2025, aixm`. 📌 **La plantilla BSD-2-Clause lleva un campo por proyecto —`AÑO, TITULAR`— y
+cuando el titular es el mismo y los dos años tienen 4 dígitos, las longitudes COLISIONAN POR CONSTRUCCIÓN.**
+⇒ La obligación 8 heredada (*«la longitud no identifica una licencia»*) **se endurece: dentro de un mismo
+dueño la longitud es CONSTANTE y por tanto transporta CERO información.** Y `ADM-XSLT-Report-Templates`
+(1.293 B, `bf3831a8ee51`) es **byte-idéntico** a `Donlon_2025` porque comparte año **y** titular.
+
+**Licencia modal de la cohorte, leída por bytes (`74-P10` ACIERTA):** **BSD-2-Clause 7 de 12** ·
+sin fichero **3 de 12** · BSD-3-Clause **2 de 12**. 🔴 **Invierte la constante de `healthcare` c44**, donde el
+estado modal era la AUSENCIA (81,3 % sin fichero). 📌 **Un organismo de norma europeo licencia por defecto;
+el plano clínico no. La licencia modal es propiedad del GREMIO, no del software.**
 
 
 ## 2026-12-14 — pasada 73: dos censos del mismo plano, 46 contra 37.792 — y el oficial más vivo no aparecía en ninguno de los dos por su nombre

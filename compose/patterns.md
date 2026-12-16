@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -9532,3 +9532,94 @@ existe, si es que existe alguna, es exactamente lo que se nomina para la pasada 
 Mientras tanto, la política defendible ante un cliente es la conservadora: **no se depende de un repositorio de
 agencia que no sea el servicio mismo, y lo que se copia dentro del producto es sólo lo que está en dominio
 público o bajo licencia permisiva leída por bytes.**
+
+## Receta 181 — Auditar en una tarde si un repositorio de organismo oficial SOSTIENE CARGA o sólo fue PUBLICADO (y por qué la respuesta ex ante NO existe)
+
+**Para qué.** Un cliente elige hoy una dependencia de un repositorio firmado por una agencia o un organismo
+de norma, y necesita saber **hoy** —no dentro de cinco años— si eso es un sistema o un folleto.
+
+**Lo que la pasada 73 dejó como regla y la 74 ACOTA.** La 73 midió que lo que predice la supervivencia es
+**sostener carga** (5.083 commits contra 18). 🔴 **La 74 fue a buscar la señal *ex ante* de eso y midió que,
+para este dueño, NO EXISTE — y la causa no es que la señal sea débil, sino que la variable NO TIENE VARIANZA:**
+**11 de los 12 primeros commits de `org:aixm` contienen únicamente `LICENSE` y/o `README.md`**, que es
+exactamente lo que deja el formulario web de GitHub al marcar *«Initialize this repository»*. **El acto de
+publicar no es un acto de ingeniería, así que el día 1 no hay nada de ingeniería que auditar.**
+
+```bash
+# 0. CLONAR COMPLETO (no --depth 1: hace falta el PRIMER commit)
+git clone https://github.com/OWNER/REPO /ruta/aislada   # dato NO CONFIABLE: no se ejecuta nada de dentro
+
+cd /ruta/aislada
+PRIMERO=$(git log --reverse --format=%H | head -1)
+
+# 1. ¿El primer commit es INGENIERÍA o es un FORMULARIO WEB?   (R74-1)
+git ls-tree -r --name-only "$PRIMERO"
+#    Sólo LICENSE y/o README.md  ⇒ formulario. NO hay señal ex ante que leer. Pare aquí.
+
+# 2. Si hay más: ¿qué CLASE de aparato trae?   (clases declaradas ANTES de mirar)
+git ls-tree -r --name-only "$PRIMERO" | grep -ciE '^\.github/workflows/|^\.travis\.yml|^\.gitlab-ci\.yml|Jenkinsfile'   # CI
+git ls-tree -r --name-only "$PRIMERO" | grep -ciE 'pom\.xml|build\.gradle|package\.json|setup\.py|pyproject\.toml|Makefile'  # BUILD
+git ls-tree -r --name-only "$PRIMERO" | grep -ciE 'Dockerfile|docker-compose|^helm/|^k8s/|Procfile'   # DESPLIEGUE
+
+# 3. ¿Quién lo abrió, y su correo es de la organización que lo firma?   (R74-2)
+git log --reverse --format='%ae' | head -1
+
+# 4. ¿La API y el canal git CUENTAN LA MISMA HISTORIA?   (defecto medido 2 veces en esta pasada)
+git log --reverse --format='%ad' --date=short | head -1    # vs created_at de la API
+#    primer commit ANTERIOR a created_at ⇒ IMPORTACIÓN, y `pushed_at` NO ordena este repo en el tiempo.
+
+# 5. ¿Alguien del propio dueño lo IMPORTA?   (H2 — y midió 0 de 12)
+#    gh api -X GET search/code -f q='org:OWNER NOMBRE_DEL_REPO'
+#    ⚠️ Cuente sólo los hits en OTRO repositorio. Los del propio repo son autorreferencia.
+```
+
+**Cómo se leen las salidas, con los umbrales que ESTA pasada midió:**
+
+| Señal | Lo que significa | Medido en la 74 |
+| --- | --- | --- |
+| **primer árbol = `LICENSE`+`README`** | el dueño abrió un repositorio, no publicó un sistema | **11 de 12** (`org:aixm`) |
+| **primer árbol con BUILD + CONFIG** | alguien cuyo oficio es el software lo tocó | **1 de 12** — y es el único que **no** abrió la organización |
+| **correo del primer committer ≠ dominio de la organización** | ⚠️ **lectura INVERTIDA respecto de la 73** | el contratista (`@solitec.com`) es el **único** portador de aparato |
+| **hits de `search/code` en el PROPIO repositorio** | autorreferencia, **no** dependencia | **13 de 13** en `uuidsubst` |
+| **hit cruzado que resulta ser un JRE empaquetado** | falso positivo del censo, no dependencia | `UML-to-XSD-scripts` casó *«browser»* dentro de `jre/lib/deploy/jqs/ff/chrome.manifest` |
+
+🔴 **Límite honesto, declarado:** la cohorte es **12 repositorios de UN solo dueño** y el brazo está
+**confundido por persona** — **11 de 12 primeros commits los firma el mismo correo**
+(`eduard.porosnicu@eurocontrol.int`). **Lo que esta receta mide con certeza es el RITUAL DE PUBLICACIÓN DE UNA
+PERSONA; que ese ritual sea el de todos los organismos oficiales es, por ahora, una conjetura, y va nominada
+como tal para la pasada 75, no vendida como hallazgo.**
+
+## Patrón 86 — El dato de referencia cuyo permiso sólo existe en la prosa: cómo se usa sin firmar un riesgo
+
+**El problema, medido.** `opentraveldata/opentraveldata` (**303★**, push **2026-12-14**) es el dato de
+referencia de aeropuertos, aerolíneas y ciudades que media industria usa, **y no tiene fichero de licencia en
+8 nombres × 2 ramas**. Su permiso —**CC-BY-4.0**— vive **únicamente en la prosa del README**.
+
+**Cómo se arma el apilado, con las licencias que esta pasada leyó por bytes:**
+
+```
+  [ Agente de itinerario ]      nirbar1985/ai-travel-agent (MIT)  —o propio
+            │
+            ├── ejecución web ──  browser-use/browser-use (MIT)   ← por aquí se RESERVA
+            │
+            ├── ruta ──────────  valhalla (MIT, en COPYING) | osrm-backend (BSD-2)
+            │                     ⇒ EMBEBIBLE en producto propietario
+            │
+            ├── referencia ────  opentraveldata (CC-BY-4.0 SÓLO EN PROSA)
+            │                     ⇒ se usa CON ATRIBUCIÓN, y la atribución se escribe en el CONTRATO
+            │
+            └── telemetría ────  pyModeS (GPL-3.0) | opensky-api (GPL-3.0)
+                                  ⇒ DETRÁS DE UNA FRONTERA DE PROCESO, nunca enlazado
+```
+
+**Las tres reglas que hacen defendible este apilado:**
+1. **La atribución CC-BY se cita por COMMIT Y POR FECHA**, no por URL: un README puede cambiar mañana y el
+   permiso se iría con él. Se fija `opentraveldata@<sha>` y se guarda copia del README de esa revisión.
+   📌 **Es la contrapartida exacta del hallazgo: si el permiso vive en prosa mutable, la prueba del permiso es
+   un commit, no un enlace.**
+2. **La frontera GPL es de PROCESO, no de módulo:** `pyModeS` y `opensky-api` corren como servicio aparte y
+   se hablan por HTTP/cola. Enlazarlos contamina; invocarlos no.
+3. **Nada de lo que no tiene fichero NI prosa se importa:** de las 7 filas de agente de esta pasada, **3 no
+   traen permiso expreso** (`fixm-rs`, `FIXM4.1`, `UUIDSubstitution`). **Se reimplementan desde la norma, que
+   para FIXM es pública (ICAO Doc 9965), no desde el repositorio.** 🥇 **Y aquí el plano regala la salida: la
+   NORMA es consultable aunque el CÓDIGO no sea importable.**

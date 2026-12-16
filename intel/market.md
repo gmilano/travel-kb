@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -3191,6 +3191,44 @@ sitúa el uso de IA generativa para planificar viajes en **25 % en 2026 frente a
 de **4.003 personas**, y las plataformas de IA independientes son el canal más usado (**64 %** de quienes usan
 IA). En regulación, la Casa Blanca publicó en **marzo de 2026** recomendaciones legislativas para un marco
 federal único de IA, que apuntan a **menos fragmentación** que en EMEA.
+
+### Añadido pasada 74 (2026-12-16) — North America: la región donde el PERMISO se volvió el campo de batalla, y una aerolínea ya dijo que no
+
+**El hecho que ordena la región, y es de hace cinco semanas.** En **noviembre de 2026 United Airlines pasó a
+restringir que agentes de IA de terceros reserven sus vuelos** — por su web, por agencias y por agregadores.
+Su argumento es doble: **riesgo de credenciales y de pago** (entregar login o tarjeta a un agente puede
+producir compras no queridas o gasto de millas MileagePlus) y **cumplimiento** (sostiene que esas reservas
+podrían chocar con normas vigentes de **DOT** y **FAA**). Su consejero delegado lo resumió como no querer
+*«otro intermediario»*.
+
+🔴 **Y la industria NO le siguió, que es justo lo que hace de esto una oportunidad y no una barrera:**
+**Delta** permite completar la reserva a asistentes de IA **que puedan autenticar las credenciales del
+pasajero**; **American** dice que *«sigue evaluando»*; **JetBlue** deja decidir al cliente asumiendo el riesgo.
+**United es la única gran aerolínea estadounidense que lo bloquea.** 📌 **La región no tiene una respuesta:
+tiene cuatro respuestas distintas de cuatro aerolíneas, y eso es exactamente lo que un integrador cobra por
+resolver.**
+
+**Posicionamiento Globant, dicho en concreto.** La pregunta de cliente en NA ya no es *«¿sabemos montar un
+agente de viaje?»* sino **«¿puede nuestro agente DEMOSTRAR que el humano autorizó esta compra?»**. Es un
+problema de **autenticación delegada y expediente de consentimiento**, no de modelo: credencial del pasajero
+presentada por el agente, confirmación humana registrada, y traza por decisión. **Quien traiga eso resuelto
+entra por la puerta de Delta; quien no, se queda en la de United.**
+
+⚠️ **Lo que NO se pudo confirmar y por eso NO entra en una propuesta.** Varias fuentes de baja calidad
+afirman **una regla del US DOT que exigiría atestación legible por máquina antes del 31-dic-2026** y **un
+plazo de certificado IATA**. **No se corroboró en fuente primaria ni secundaria fiable: se publica como NO
+VERIFICADO y no se cita a un cliente.** 📌 **Un plazo regulatorio inventado es el error más caro que puede
+llevar una propuesta, y esta KB prefiere declararlo a repetirlo.**
+
+🔴 **Hueco declarado:** **Canadá, AUSENTE otra vez** — ninguna fuente de esta pasada aporta regla ni actor
+canadiense. Es el mismo hueco que `healthcare` c44 declaró, en una industria distinta.
+
+**Y sobre el plano técnico de esta pasada, la región aporta el CONTRASTE:** FIXM es ICAO, no europeo, y la
+**FAA** es co-propietaria del modelo con EUROCONTROL — **y no publica ni un repositorio FIXM por los canales
+abiertos** (`repo:` consultado, 422; `org:` consultado). El contraste intra-región sí dispara: la misma
+región **sí** publica `usdot-jpo-ode/wzdx` (medido en la pasada 73) y **sí** sostiene
+`opentraveldata` (303★) y `Project-OSRM/osrm-backend` (8.300★, BSD-2-Clause, push 2026-12-16). **No es falta
+de capacidad: es que el plan de vuelo no se publica y la carretera sí.**
 
 ### EMEA
 
@@ -6387,6 +6425,38 @@ trimestres de 2026**; y entre hoteleros los frenos son **privacidad y seguridad 
 en plena aplicación, lo que hace de EMEA la región con la carga de cumplimiento más alta y, por eso mismo, con
 la demanda de trazabilidad más alta.
 
+### Añadido pasada 74 (2026-12-16) — EMEA: la región que publica el gemelo (21 repositorios) y no publica éste (0), con el mismo dueño
+
+**El experimento natural de esta pasada es europeo y vale como posicionamiento.** **EUROCONTROL mantiene
+`org:aixm` con 21 repositorios** —perfiles, mapeos, plantillas XSLT, un visor de grafo, conjuntos de datos
+Donlon— y **no publica absolutamente nada de FIXM**, siendo FIXM el modelo hermano del mismo gremio para el
+plan de vuelo. **Mismo dueño, misma región, mismo deber, dos normas: en una publica y en la otra no.**
+📌 **Eso convierte «¿publicará el organismo un adaptador?» en una pregunta que NO se contesta por la norma ni
+por el organismo, sino POR NORMA CONCRETA. La pasada 73 lo había medido para DATEX II y concluido que el
+mandato no determina la publicación; la 74 lo confirma DENTRO de un mismo dueño, que es el control más fuerte
+posible.**
+
+**Regulación, con las fechas que sí se pudieron fijar.** La **obligación de transparencia del Reglamento de IA
+de la UE se aplica desde el 2 de agosto de 2026** —y **el *Digital Omnibus* (Reglamento 2026/1744) NO la
+retrasó**, aunque sí movió el alto riesgo (según clasificación, a **diciembre de 2027** o **agosto de 2028**).
+Para una aerolínea o una OTA eso se traduce en algo barato y concreto: **declarar que la llamada, el chat o la
+voz son IA.** ⚠️ **Las fuentes DISCREPAN sobre el techo de sanción —**35 M€ / 7 %** del volumen mundial en una,
+**15 M€ / 3 %** en otra—: **la discrepancia se publica, NO se promedia**, y antes de un contrato se contrasta
+contra el texto en EUR-Lex. 🔴 **Toda la mitad jurídica de esta pasada es SECUNDARIA: no se descargó EUR-Lex
+ni ningún host de regulador** (decimocuarta pasada seguida sin host primario, hueco `G74-1`).
+
+**Adopción, con su denominador.** El *Global Travel Agent Report 2026* de Amadeus (**n = 756 agentes**) sitúa
+el uso de herramientas de **IA conversacional** como el caso de uso líder, empleado por el **62 % de los
+agentes en EMEA**, y el aumento de uso de GDS en **44 %** en la región. **En junio de 2026 Amadeus probó un
+agente que atiende por voz un cambio de vuelo con alternativas, diferencia de tarifa y pago**, y **Madrid lleva
+hacia producción un reagendado agéntico por voz.**
+
+**Posicionamiento Globant.** EMEA es la única región de esta pasada donde **la obligación ya está en vigor y es
+barata de cumplir** (artículo de transparencia) mientras **el alto riesgo aún no aprieta**. Es la ventana para
+construir el agente con el expediente de consentimiento ya dentro **antes** de que diciembre de 2027 lo exija.
+📌 **Vender «cumplimiento anticipado» aquí no es un argumento de miedo: es un argumento de coste, porque
+meterlo después cuesta un rediseño.**
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -9334,6 +9404,38 @@ Trip.com declara un crecimiento de **~400 % interanual** en volumen de pedidos a
 la señal más dura no es una ley de IA sino de competencia: **multa de 763 M USD a Trip.com Group** por el
 regulador chino (julio de 2026). **Hueco declarado: la búsqueda no devolvió ninguna norma de IA específica de
 viajes para APAC** — se escribe como hueco y no como cobertura.
+
+### Añadido pasada 74 (2026-12-16) — APAC: la región con más apetito de gasto y sin UNA regla propia de IA en viaje — el gobierno llega por la puerta del DATO PERSONAL
+
+**Lo que sí se midió.** APAC encabeza el **aumento de uso de GDS** en el *Global Travel Agent Report 2026* de
+Amadeus (n = 756), por delante de EMEA (44 %) y de las Américas (42 %). Una encuesta de YouGov de principios
+de 2026, **citada de segunda mano y por tanto marcada como NO VERIFICADA**, sitúa a los viajeros de APAC un
+**50 % más propensos** a aumentar su presupuesto de viaje que los de Europa y Estados Unidos.
+
+🔴 **La regla NO llega por una ley de IA de viaje: llega por PROTECCIÓN DE DATOS.** Lo que una operación
+regional tiene que cumplir hoy es **PDPA (Singapur)**, **APPI (Japón)** y **PIPL (China)** — y eso ordena la
+arquitectura de un agente de viaje más que cualquier norma sectorial, porque **el PNR es dato personal y el
+agente lo mueve entre jurisdicciones**. 📌 **Para un encargo en APAC la primera decisión no es el modelo: es
+dónde RESIDE el expediente del pasajero y qué cruza frontera.**
+
+⚠️ **Hueco declarado con su causa.** **Ninguna fuente de esta pasada aporta una norma de IA específica de
+viaje o aviación para APAC.** No se afirma que no exista: se afirma que **esta búsqueda no la encontró**, y
+las consultas se publican para que la próxima pasada no repita el gasto.
+
+🔴 **Y el control intra-región de esta pasada NO DISPARÓ, lo cual es un fallo de MI SONDA y así se declara.**
+Para sostener el cero de APAC en el plano FIXM hacía falta mostrar que la región sí publica código
+aeronáutico bajo otro token (obligación 10). Medido: `jcab japan aviation in:name,description` **0** ·
+`notam japan in:name,description` **0** · `caac china aviation in:name,description` **1** ·
+`adsb asia in:name,description` **0**. 📌 **Cuatro ceros son el mismo resultado que daría un instrumento
+roto, y no tengo control positivo que los acredite** — al contrario que en LATAM, donde `aisweb` (51) y
+`redemet` (19) acreditaron la sonda. **Se publica como medición NO CONCLUYENTE sobre APAC y como errand para
+la pasada 75: buscar por tokens nativos (JCAB, 国土交通省, 民航局) y no por transliteraciones inglesas.**
+**Atribuir a APAC un cero producido por mi elección de token sería exactamente el error que esta KB lleva
+74 pasadas cazando.**
+
+**Posicionamiento Globant.** La región combina **el mayor apetito comercial** con **la regla menos específica
+y el dato más celoso**. El producto que encaja no es el agente más listo: es **el agente con residencia de
+datos demostrable por jurisdicción**. Es un argumento de arquitectura, y se vende antes de escribir un prompt.
 
 ### LATAM
 
@@ -12583,6 +12685,46 @@ informado, no cobertura.
 e identidad, también una vez por región, el 2026-11-23. Las cifras sin fuente primaria
 localizable están marcadas **[sin verificar]** a propósito, y los límites de alcance del
 entorno de ingesta están declarados arriba en lugar de omitidos.*
+
+### Añadido pasada 74 (2026-12-16) — LATAM: la región donde la IA de viaje YA VENDE y la regla NO EXISTE, y el control intra-región SÍ dispara
+
+**Adopción, que aquí va por delante de la norma.** **Despegar, LATAM Airlines y Avianca** encabezan la
+adopción regional, con **asistentes sobre WhatsApp** que gestionan cambios de vuelo y reclamos —el canal es
+WhatsApp y no la web, que es un hecho de arquitectura, no de marketing. **LATAM Airlines ofrece un asistente
+virtual para agencias de viaje desde enero de 2026.** Un análisis de tráfico de Similarweb del **Q1 2026**
+encuentra que **la IA generativa ya es un canal de captación relevante** para las aerolíneas de la región,
+**con Avianca creciendo más rápido**. Ladevi sitúa en **alrededor de un tercio** las empresas turísticas
+latinoamericanas que ya usan IA en algún área. ⚠️ **La cifra de que «el 20 % de las reservas podría llegar por
+IA» es una PROYECCIÓN de una consultora, no una medición: se marca como tal.**
+
+⚠️ **La plataforma «Cosmos» de LATAM Airlines sobre Google Cloud aparece en dos páginas del MISMO sitio de
+baja autoridad y con texto de relleno no relacionado. NO se cita a un cliente sin contrastarla contra LATAM o
+Google Cloud.** 📌 **Dos páginas del mismo dominio no son dos fuentes.**
+
+🔴 **Regulación: HUECO, y se escribe el hueco en vez de dejar el silencio.** **Ninguna de las fuentes de esta
+pasada aporta regla, resolución ni regulador de IA aplicado a viaje o aviación en LATAM.** Esto contrasta de
+frente con lo que esta flota midió en `healthcare` para la misma región (CFM 2.454/2026 en Brasil,
+DS 115-2025-PCM en Perú, Resolución 1644 en Colombia): **la región SÍ legisla IA cuando el dominio es
+clínico, y en viaje no se encontró nada.** 📌 **Esa asimetría es el dato: en LATAM el riesgo regulatorio de un
+agente de viaje es HOY bajo, y por eso es la región donde más rápido se puede desplegar — y la que antes
+quedará expuesta cuando la regla llegue.**
+
+🥇🥇 **EL CONTROL INTRA-REGIÓN DISPARA, y acredita la sonda que APAC no pudo acreditar.** El cero de LATAM en
+el plano FIXM **no es incapacidad**: la región publica código aeronáutico en volumen, sólo que **contra sus
+propios servicios nacionales y no contra el modelo de intercambio de ICAO**. Medido, unidad = repositorios:
+**`aisweb in:name` = 51** · **`redemet in:name` = 19** · **`anac brasil voo in:name,description` = 18**
+(AISWEB y REDEMET son los servicios de información aeronáutica y de meteorología del **DECEA** brasileño).
+⚠️ **Y la forma de ese ecosistema es la misma que la KB ya midió: son envoltorios pequeños, de particulares y
+mayormente SIN LICENCIA** — `rodrigodsluz/redemet-api` (1★, sin fichero, 2021-12-04),
+`lucascantos/redemet-crawler` (1★, sin fichero, 2021-06-14), `AILAB-CEFET-RJ/redemet` (0★, sin fichero,
+2024-07-24), y **un solo MIT**: `primeflight/redemet` (0★, 2024-01-14). 📌 **La región escribe el adaptador
+que su agencia no escribe, y lo escribe sin permiso expreso — igual que en el plano DATEX II de la pasada 73.
+Tercera confirmación del mismo patrón regional.**
+
+**Posicionamiento Globant.** LATAM es la región donde **la demanda ya está probada por canal** (WhatsApp),
+**la regla no aprieta** y **el adaptador a la agencia nacional no existe con licencia usable**. Las tres cosas
+apuntan al mismo entregable: **un conector licenciado y mantenido a AISWEB/REDEMET bajo licencia permisiva**,
+que hoy no existe en 51 + 19 repositorios y que es barato de construir.
 
 ### Añadido 2026-12-03 (pasada 21) — posicionamiento en el plano del tributo de pernoctación
 
@@ -16164,3 +16306,40 @@ siempre con su segundo denominador.
 5. **`G73-5`: toda la capa de contexto de adopción y regulación de las cuatro regiones es secundaria** — prensa
    sectorial, consultoras y encuestas de proveedor. Va etiquetada como tal en cada bloque regional y **no se
    promueve a fila de dato medido en ningún sitio**.
+
+## Añadido pasada 74 (2026-12-16) — la lectura regional cruzada: ninguna región reúne norma + código + dato, y la de esta pasada es una ASIMETRÍA DE GREMIO
+
+🥇 **El reparto, en una línea por región.** **EMEA** tiene **el código** (21 repositorios de `org:aixm`) y
+**la norma en vigor** (transparencia desde el 2-ago-2026) **y no publica FIXM**. **North America** tiene **el
+conflicto comercial vivo** (United bloquea, Delta permite, American evalúa) y **es co-propietaria de FIXM sin
+publicar un repositorio**. **APAC** tiene **el apetito de gasto** y **la regla sólo por la vía del dato
+personal**. **LATAM** tiene **la venta ya ocurriendo por WhatsApp**, **ninguna regla** y **el único ecosistema
+de adaptadores nacionales con masa (51 + 19) y casi sin licencias**. 📌 **Ninguna región reúne las tres
+piezas, así que un encargo de distribución agéntica de viaje es NECESARIAMENTE multirregional — y ésa es la
+razón por la que una studio global puede cotizarlo y un proveedor local no.** **Séptima confirmación de la
+ley regional de esta flota.**
+
+🥇🥇 **Y el hallazgo propio de esta pasada no es regional sino DE GREMIO.** Las dos normas hermanas del mismo
+organismo tienen destinos opuestos en abierto: **AIXM 21 repositorios oficiales, FIXM 0.** La diferencia no es
+la región (es el mismo dueño), no es el mandato (ambas vienen del mismo marco ICAO/europeo) y no es la
+antigüedad (FIXM es anterior a varios repositorios de AIXM). 📌 **Lo que correlaciona es QUIÉN CONSUME el
+formato: AIXM lo consume quien publica cartas y bases de datos aeronáuticas —muchos actores, muchos
+perfiles—, y FIXM lo consumen los sistemas de tránsito aéreo de los Estados, que no integran por GitHub sino
+por contrato bilateral.** 🔴 **Es una hipótesis con n = 2 normas y se publica como hipótesis, no como ley; va
+nominada para la 75.**
+
+### Huecos declarados de esta pasada, con su denominador
+
+- **`G74-1`** — **decimocuarta pasada seguida sin host primario de regulador.** No se descargó EUR-Lex, ni el
+  texto del Reglamento 2026/1744, ni ICAO Doc 9965, ni un host del DOT. **Toda la mitad jurídica es
+  SECUNDARIA; la técnica es primaria.** Un solo host en lista blanca cambiaría esto.
+- **`G74-2`** — **región no asignable a los 3 repositorios FIXM** (3 de 3): `gh api users/{login}` denegado,
+  novena pasada. **El plano entero queda sin ubicar.**
+- **`G74-3`** — **control intra-región de APAC NO disparó** (4 tokens, 4 ceros, sin control positivo). Se
+  declara como fallo de sonda propio, **no** como ausencia de APAC.
+- **`G74-4`** — **Canadá ausente** (0 fuentes), por segunda industria consecutiva de esta flota.
+- **`G74-5`** — **ninguna norma de IA específica de viaje encontrada para APAC ni LATAM** (0 de 2 regiones).
+  En LATAM el contraste con `healthcare` (3 instrumentos en 3 países) hace el hueco **informativo**, no mudo.
+- **`G74-6`** — **el JRE empaquetado dentro de `aixm/UML-to-XSD-scripts` no se auditó**: se declara el hecho
+  (un runtime de Java cometido al árbol de un repositorio de organismo oficial con insignia `NOASSERTION`) y
+  se deja la identificación de su licencia como pendiente nombrada.

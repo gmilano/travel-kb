@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -14670,3 +14670,261 @@ imaginó: ninguna de sus tres hipótesis era la correcta, porque los dos brazos 
   siendo el mismo: **`G73-1`, decimotercera pasada seguida sin host primario de regulador** — no se descargó ni
   un *feed* DATEX II ni un XSD ni el texto de EUR-Lex, así que **toda la mitad jurídica de esta pasada es
   secundaria y la técnica es primaria**. **Un solo host en la lista blanca cambiaría eso.**
+
+## 559. `R74-1`: la señal *ex ante* no es débil — la variable NO TIENE VARIANZA, porque publicar no es un acto de ingeniería — 2026-12-16, pasada 74
+
+La pasada 73 nominó la ley: *¿existe una señal legible el día de publicar, antes de que se acumule actividad,
+que distinga un repositorio que su dueño **hace funcionar** de uno que meramente **publicó**?* **(H1)** aparato
+al nacer · **(H2)** dependencia entrante del propio dueño · **(H3)** no hay señal.
+
+**Cohorte declarada ANTES de mirar** (y es el corazón del diseño): `org:aixm`, creados **≥ 2019-11-01**,
+**n = 12 repositorios**. El corte no es arbitrario: **GitHub Actions alcanzó disponibilidad general el
+2019-11-13**, y preguntar *«¿traía CI al nacer?»* a un repositorio de 2015 y a uno de 2025 **mide ÉPOCA, no
+aparato**. Quedan fuera por época los 9 de 2014–2019-07. **Destino definido antes de medir:** **CORTO** = vida
+(`pushed_at` − `created_at`) **< 90 días** ⇒ 3 (`TestdataGenerator` 6 d · `symbols` 0 d ·
+`NOTAM-Production-Templates` 28 d); **LARGO** = los otros 9.
+
+🥇🥇🥇 **`R74-1`: gana (H3), pero NO por la razón que (H3) daba.** (H3) decía *«ambas señales correlacionan con
+la actividad porque SON la actividad»* — una objeción de circularidad. **Lo medido es más simple y más duro:
+11 de los 12 primeros commits contienen ÚNICAMENTE `LICENSE` y/o `README.md`**, que es exactamente lo que deja
+el formulario web de GitHub al marcar *«Initialize this repository»*. **No hay varianza que leer.** La tasa de
+aparato-al-nacer es **LARGO 1/9 = 11,1 %** contra **CORTO 0/3 = 0 %**: la razón predicha (≥2×) es una
+**división por cero** y se publica **indefinida**, ni ∞ ni 2× — la rama indecidible se pre-declaró en el sobre
+para este caso exacto y **disparó**.
+
+📌 **La conclusión que un cliente compra:** *«¿puedo depender de este repositorio de agencia?»* **no tiene
+respuesta legible en el repositorio el día 1**, porque el día 1 no hay repositorio: hay un formulario enviado.
+🔴 **Luego la única política defendible es la conservadora que la 73 dejó como alternativa: no se depende de un
+repositorio de organismo que no sea el servicio mismo, y lo que se copia al producto es sólo lo que está en
+dominio público o bajo licencia permisiva LEÍDA POR BYTES.** La 73 la ofreció como una de dos ramas; **la 74
+cierra la otra.**
+
+## 560. `R74-2`: el único portador de aparato es el único que la organización NO abrió — y la señal de la 73 se lee AL REVÉS — 2026-12-16, pasada 74
+
+De los 12, **uno solo** nace con aparato real: **`aixm/UUIDSubstitution`**, cuyo primer árbol trae
+`build.gradle.kts`, el *wrapper* de Gradle completo, `settings.gradle.kts`, `gradle.properties`, `.gitignore`,
+**13 fuentes Kotlin** bajo `com/solitec/aixm/uuidsubst/` y `src/main/resources/feature.properties` — **22
+ficheros**. Y es **el único de los 12 cuyo primer commit NO firma `eduard.porosnicu@eurocontrol.int`**, sino
+**`modenstein@solitec.com`**: un **contratista**.
+
+🥇🥇 **`R74-2`: la señal heredada de la 73 se invierte.** Allí, *«correo del committer ≠ dominio de la
+organización»* era una **bandera de RIESGO** (`napcore-tools`: 358 de 372 commits de `tamtamresearch.com` ⇒ la
+continuidad depende de un contrato que usted no ve). **Aquí el correo ajeno es el ÚNICO portador de ingeniería
+en toda la cohorte.** 📌 **La misma señal, lectura opuesta, y el discriminador es si el personal propio de la
+organización ESCRIBE SOFTWARE: donde no lo escribe, el contratista no es el riesgo — es la única fuente de
+aparato.**
+
+🔴 **Y se declara el límite sin adornos: n = 1 de 12.** Una observación no es una ley, y **esto va nominado
+para la 75 como hipótesis, no publicado como hallazgo.** ⚠️ Además `UUIDSubstitution` es **importado** —su
+primer commit por canal `git` es **2021-10-15**, **anterior** al `created_at` de la API (**2021-11-08**)—, así
+que su primer árbol es *el árbol que el contratista ya tenía*, no un acto de nacimiento en GitHub. **Eso
+debilita aún más la inferencia y por eso se dice aquí y no en una nota.**
+
+## 561. `R74-3`: `org:aixm` no es un sistema con partes, es un ESTANTE — 0 de 12 dependencias internas — 2026-12-16, pasada 74
+
+**(H2) también falla**, y `search/code` **funcionó sin un solo HTTP 403**, así que el cero es una medición y no
+un fallo. `org:aixm uuidsubst` ⇒ **13 hits, los 13 dentro del propio `UUIDSubstitution`** (su ruta de paquete).
+`org:aixm UUIDSubstitution` ⇒ **2, ambos propios**. `org:aixm Donlon_2025` ⇒ **1, su propio README**.
+`org:aixm mapping_52_511` ⇒ **0**.
+
+🔴 **El único hit CRUZADO de todo el censo es un FALSO POSITIVO, y conviene saber de qué clase:**
+`aixm/UML-to-XSD-scripts` casa *«browser»* en `Application/jre/lib/deploy/jqs/ff/chrome.manifest` y
+`Application/jre/lib/meta-index` — **el manifiesto de Firefox dentro de un JRE empaquetado y cometido al
+repositorio**, no una dependencia de `aixm/browser`. 📌 **Un censo de dependencias por `search/code` sobre
+nombres comunes (`browser`, `client`, `core`) cuenta vendorizaciones como dependencias. Hay que resolver cada
+hit a su RUTA antes de contarlo**, y es la misma disciplina que la 73 aplicó a los nombres de token.
+
+🥇 **Lectura de negocio:** nada dentro de `org:aixm` importa nada de dentro. **No es una plataforma con
+módulos: es un estante de publicaciones.** Para un encargo eso significa que **no existe «adoptar el stack de
+AIXM»** — existe tomar piezas sueltas, cada una con su licencia, y pegarlas uno mismo.
+
+## 562. `R74-4`: el cuarto estado de licencia — el fichero que está pero NO ES la licencia, sino su REENVÍO — 2026-12-16, pasada 74
+
+`healthcare` c44 dejó una taxonomía de tres estados: **fichero presente** · **fichero ausente** · **declarada
+sólo en prosa**. Esta pasada encuentra el **cuarto**: **`valhalla/valhalla` (6.566★) tiene `LICENSE.md`, pesa
+44 bytes y su contenido íntegro es `For license information see [here](COPYING)`.** La licencia real —**MIT**,
+*Valhalla contributors* y *Mapillary AB, Mapzen*— está en `COPYING`.
+
+🔴 **Y el cuarto estado rompe a MI PROPIO clasificador, no al de otro.** Un censo por bytes que lea
+`LICENSE.md` registra *44 B, ninguna concesión de permiso* ⇒ lo clasifica **`PROPIETARIA?`**. **Un repositorio
+MIT de 6.566★ se habría publicado como posible propietario por culpa del medidor.** 📌 **Decimoséptima pasada
+consecutiva en que leer el blob caza algo, y la cuarta en que lo que caza es un defecto del INSTRUMENTO y no
+del dato. El sitio menos auditado de esta KB sigue siendo el MEDIDOR.** **Regla que entra en la puerta:
+si el fichero de licencia pesa < 200 B, NO se clasifica — se sigue el reenvío.**
+
+🥇 **Y el TERCER estado se confirma en una segunda industria, con el signo invertido.**
+`opentraveldata/opentraveldata` (303★, push 2026-12-14) **no tiene fichero en 8 nombres × 2 ramas** y su README
+declara **CC-BY-4.0** (línea 67). En `healthcare` la prosa resolvía a **PEOR** que la insignia
+(`cerr/CT_SwallowingAndChewing_DeepLabV3`: README decía «GNU-GPL» y añadía *No Clinical Use · No Commercial
+Use*). **Aquí resuelve a MEJOR**: de *«sin permiso expreso»* a *«utilizable con atribución»*. 📌 **La lección
+se corrige: el tercer estado no es un estado de RIESGO sino de INDETERMINACIÓN. Hay que leer el README, y lo
+que aparezca puede ir en cualquiera de las dos direcciones.**
+
+## 563. `R74-5`: 100 % de ruido — el peor token que esta flota ha medido, y el mecanismo es el PREFIJO — 2026-12-16, pasada 74
+
+`fixm in:name` devuelve **4.897 repositorios** y su **cabeza de 30 es 30/30 FUERA DE PLANO**: `fixmatch`
+(1.217★, Google Research), `fixmyjs` (962★), `fixme`, `fixmystreet` (631★, mySociety), `FixMath`, `FixMorph`,
+`fixminer`. **El plano real tiene TRES repositorios** (`fixm flight in:name,description` = 3, 3/3 en plano).
+**El error de un censo que confiara en el token es de 1.632×**, no de un factor 2 ni de un orden de magnitud.
+
+🥇🥇🥇 **Confirma desde una TERCERA industria la `R102-2` de `media` —un recuento de token estima el TOKEN y
+nunca el PLANO— y bate el récord de `datex` (60 % de ruido, pasada 73) llevándolo al 100 %.**
+📌 **Y refina la regla de `healthcare` c44.** Allí el riesgo era que la cadena fuese **adoptable como nombre de
+persona u organización** (`swallow`). **Aquí es otro mecanismo: que la cadena sea PREFIJO DE UNA PALABRA
+INGLESA FRECUENTE.** *fix* lo es; *aix* no — y por eso el token hermano **`aixm in:name` = 171 SÍ acota**.
+**Control positivo y negativo en la misma pasada, sobre el mismo gremio.** ⇒ **Comprobación de un segundo que
+entra en el método: antes de censar un acrónimo, pruébese si sus 3–4 primeras letras abren una palabra
+corriente.**
+
+## 564. `R74-6`: «422» NO significa «no existe», y ahora hay CONTROL POSITIVO — 2026-12-16, pasada 74
+
+🥇🥇 **`repo:yealexchen/flyai` devuelve HTTP 422** (*«the listed users and repositories cannot be searched
+either because the resources do not exist or you do not have permission to view them»*) **y
+`git ls-remote https://github.com/yealexchen/flyai` lo resuelve sin error.** El repositorio **existe** y la API
+de búsqueda **no lo indexa**.
+
+📌 **Efecto inmediato sobre el hallazgo principal de esta pasada:** el «cero repositorios oficiales de FIXM» se
+redacta **«no observable por los canales abiertos»**, no «no existe». La rama indecidible estaba pre-declarada
+en el sobre; **lo que la separa de una excusa es que ahora tiene un control, medido en la misma pasada.**
+🔴 **Y cae de paso una fila que venía de `WebSearch`:** una fuente describía ese repositorio como *«fully open
+source under the MIT license»*; **la existencia se confirma, la licencia MIT no se pudo confirmar por bytes**,
+y por eso **no entra en ninguna tabla.** **Un resultado de buscador es un candidato, no una fila.**
+
+## 565. `R74-7`: dentro de un mismo dueño, la LONGITUD de la licencia es constante por construcción — 2026-12-16, pasada 74
+
+`Business-Rules-Grammar` y `Donlon_2025` pesan **los dos exactamente 1.293 B** con hashes **distintos**
+(`79b0a40ab192` · `bf3831a8ee51`); el `diff` da **una línea**: `Copyright (c) 2023, aixm` contra
+`Copyright (c) 2025, aixm`. Y `ADM-XSLT-Report-Templates` (1.293 B, `bf3831a8ee51`) es **byte-idéntico** a
+`Donlon_2025`, porque comparte año **y** titular.
+
+📌 **Mecanismo, que es lo que la obligación 8 heredada pedía:** la plantilla BSD-2-Clause lleva **un** campo
+por proyecto, `AÑO, TITULAR`. Con titular fijo y años de 4 dígitos, **las longitudes colisionan por
+construcción**. ⇒ La regla heredada (*«la longitud no identifica una licencia»*) **se endurece: dentro de un
+mismo dueño la longitud es CONSTANTE y transporta CERO información; el hash es el único discriminador.**
+**Licencia modal de la cohorte, por bytes:** BSD-2-Clause **7/12** · sin fichero **3/12** · BSD-3-Clause
+**2/12** ⇒ **`74-P10` acierta** e **invierte la constante de `healthcare` c44** (81,3 % sin fichero).
+🥇 **La licencia modal es propiedad del GREMIO, no del software: un organismo de norma europeo licencia por
+defecto; el plano clínico no.**
+
+## 566. Marcador del sobre `74`, publicado entero — 6 aciertos · 3 caídas · 1 no medible — 2026-12-16, pasada 74
+
+| # | Predicción | Veredicto |
+| --- | --- | --- |
+| `74-P1` | (H1) gana con tasa ≥2× | 🔴 **REFUTADA** — 1/9 contra 0/3; **razón indefinida por división por cero**, rama pre-declarada disparada |
+| `74-P2` | la celda (d) aparece (un CORTO con aparato) | 🔴 **FALLA** — 0 de 3; **y su contraria tampoco aparece**, luego (H1) no queda acotada sino **sin poder probarse** |
+| `74-P3` | FIXM: 0 repositorios oficiales contra 21 de AIXM | ✅ **ACIERTA**, redactada como **«no observable»** por `R74-6` |
+| `74-P4` | (H2) falla: 0 de 12 importados por un hermano | ✅ **ACIERTA** — y el único hit cruzado es un JRE vendorizado |
+| `74-P5` | ≥1 desacuerdo insignia↔blob **y** ≥1 sin fichero | ✅ **ACIERTA dos veces** — `browser` y `symbols` → BSD-3-Clause; 3 de 12 sin fichero |
+| `74-P6` | el tamaño del primer árbol NO separa destinos (<3×) | ✅ **ACIERTA** — medianas **1** (LARGO) contra **2** (CORTO) = 2× |
+| `74-P7` | ≥1 LARGO nace como volcado **sin** aparato (≥20 ficheros, 0 clases) | 🔴 **REFUTADA** — el único nacimiento de ≥20 ficheros es **el más rico en aparato de los doce** |
+| `74-P8` | 0 repositorios FIXM de dueño LATAM/APAC + control intra-región | ⚠️ **NO MEDIBLE** — región no asignable (`users/{login}` denegado, 9.ª pasada) |
+| `74-P9` | CORTO y LARGO comparten ≥1 correo de committer | ✅ **ACIERTA al máximo** — **11 de 12 el mismo** |
+| `74-P10` | la licencia modal es BSD-2-Clause, no la ausencia | ✅ **ACIERTA** — 7/12 |
+
+🔴 **Las tres caídas valen más que los seis aciertos, porque las tres caen sobre la PREGUNTA y no sobre el
+dato.** `74-P1` descubre que la variable no tiene varianza; `74-P2` que **ninguno** de los dos brazos la tiene;
+y `74-P7` es la más instructiva: **predije que un árbol grande sería un vertedero, y resultó ser lo único
+parecido a un sistema en toda la cohorte.** 📌 **Predecir el SIGNO de una señal que no se ha mirado es
+exactamente donde esta KB se equivoca, pasada tras pasada; el patrón ya es estable y merece su propia
+obligación.**
+
+### 13. Obligaciones de método que hereda la pasada 75
+
+1. 🔧🔧🔧 **MEDIR LA DISTRIBUCIÓN DE LA VARIABLE INDEPENDIENTE ANTES DE SELLAR** (heredada, **cumplida**: el
+   brazo FIXM entero y los 21 de `org:aixm` fechados antes del sello). **Permanente.**
+2. 🔧🔧🔧 **DECIDIR EL CANAL DEL CENSO ANTES DE CONTAR** (heredada, **cumplida y cobrada al máximo**: 4.897
+   contra 3, error de **1.632×**). **Permanente.**
+3. 🔧🔧🔧 **MEDIR LA COEXISTENCIA ANTES DE PREGUNTAR POR CAUSA** (heredada de `R73-2`, **cumplida de otro
+   modo**: aquí la amenaza no era la coexistencia sino la **ÉPOCA**, y por eso la cohorte se cortó en la GA de
+   GitHub Actions). 🔧 **Se amplía: declárese la cohorte por la DISPONIBILIDAD DEL INSTRUMENTO que se va a
+   buscar, no sólo por las fechas de los sujetos.**
+4. 🔧🔧🔧 **LA CABEZA SE AMPLÍA HASTA QUE LA CLASE APAREZCA O LA POBLACIÓN SE AGOTE** (heredada, **cumplida**:
+   la población FIXM se agotó entera —3 de 3— en vez de leerse una cabeza fija).
+5. 🔧🔧🔧 **NINGUNA URL SE ESCRIBE SIN PRUEBA DE EXISTENCIA PREVIA** (heredada, **cumplida y AMPLIADA**: 22
+   candidatos pasados por `repo:`, **2 devolvieron 422** y uno de los dos resultó **VIVO** por `ls-remote`).
+   🔧 **Se endurece: `repo:` es una puerta BARATA pero NO CONCLUYENTE; un 422 obliga a `ls-remote` antes de
+   escribir «no existe».**
+6. 🔧🔧🔧 **LA PUERTA VA COMO CÓDIGO Y SE HEREDA, NO SE REESCRIBE** (heredada y **ampliada**:
+   `compose/pasada74_puerta.py` es copia literal de la de la 73 más `licencia_por_reenvio()`).
+7. 🔧🔧🔧 **NO CLASIFICAR POR INSIGNIA — LEER EL BLOB** (heredada, **17.ª consecutiva que caza algo**: 5
+   correcciones de metadato, y **una de ellas —`valhalla`— era un defecto de mi propio clasificador**).
+   **Permanente.**
+8. 🔧🔧 **EL PAR (LONGITUD, HASH) IDENTIFICA UN ARTEFACTO** (heredada y **cerrada con su mecanismo**, §565:
+   dentro de un dueño la longitud es **constante por construcción**).
+9. 🔧🔧 **TODO RECUENTO DE AUSENCIA CON SU LISTADO CRUDO Y SU CONTROL INTRA-FUENTE** (heredada, **18.ª
+   consecutiva**: los 12 primeros árboles van listados fichero a fichero).
+10. 🔧🔧 **TODO CERO REGIONAL CON UN CONTROL INTRA-REGIÓN AL LADO** (heredada, **cumplida en LATAM** —`aisweb`
+    51, `redemet` 19, `anac brasil voo` 18— y 🔴 **FALLADA EN APAC**, donde 4 tokens dieron 4 ceros **sin
+    control positivo**: se declaró como fallo de sonda propio, `G74-3`).
+11. 🔧🔧 **TODO DEFECTO DE SONDA SE PUBLICA CON SU EFECTO MEDIDO** (heredada, cumplida **cuatro veces**: el
+    prefijo `fixm`, el 422 de `flyai`, el falso positivo del JRE, y el reenvío de 44 B que rompió mi
+    clasificador).
+12. 🔧🔧 **DOS DENOMINADORES SIEMPRE, CON SU UNIDAD** (heredada, cumplida: 4.897 **repositorios** contra 3;
+    12 de cohorte de 21; 8 nombres × 2 ramas para la ausencia de fichero).
+13. 🔧 **`git ls-remote` ES LA ÚNICA PRUEBA DE EXISTENCIA** (heredada, **cumplida y por primera vez CONTRA la
+    API**, §564).
+14. 🔧 **`timeout` EN TODO CLON Y TODA LLAMADA DE RED** (heredada, **cumplida**: 12 clones con `timeout 240`
+    y `xargs -P 4`, sin un fallo; `search/repositories` y `search/code` aguantaron ~40 consultas con
+    **0 HTTP 403**).
+15. 🔧🔧🔧 **NUEVA, nacida de `74-P7` y del patrón acumulado: NO SE PREDICE EL SIGNO DE UNA SEÑAL QUE NO SE HA
+    MIRADO.** Predecir *que* una señal existe es falsable y útil; predecir *en qué dirección* apunta, sin
+    haberla visto nunca, ha fallado en las pasadas 73 (`73-P4`), 74 (`74-P7`) y en `financial` 40. **Séllese
+    la EXISTENCIA y la MAGNITUD; déjese el SIGNO en blanco y anótese al medirlo.**
+
+🎯 **NOMINACIÓN PARA LA PASADA 75 — ¿QUÉ DETERMINA QUE UN ORGANISMO PUBLIQUE UNA NORMA EN ABIERTO Y NO PUBLIQUE
+LA HERMANA? 🥇 Nombro la LEY, no el ejemplo.**
+
+**Por qué ésta y no otra.** `R74-1` cerró la pregunta de la 73 con un *no*, y al cerrarla **abrió una mejor**:
+el mismo dueño, el mismo deber, el mismo marco legal y **21 repositorios contra 0**. Eso no lo explica ni la
+región, ni el mandato, ni la antigüedad —los tres están controlados por construcción— así que **la causa está
+en otro eje, y de cuál sea depende si un cliente puede ESPERAR que aparezca un adaptador oficial o debe
+presupuestarlo.**
+
+- **(H1) EL CONSUMIDOR DECIDE** — se publica en abierto el formato que consumen **muchos actores heterogéneos**
+  (AIXM: cartas, bases de datos, perfiles) y no el que consumen **pocos Estados por contrato bilateral** (FIXM)
+  ⇒ auditable contando **clases de consumidor**, no actores.
+- **(H2) LA FASE DE LA NORMA DECIDE** — se publica lo **estable** y se retiene lo que aún está en revisión
+  ⇒ auditable por la fecha de la última edición de cada norma frente a la fecha del primer repositorio.
+- **(H3) EL VEHÍCULO DE OBLIGACIÓN DECIDE** — se publica lo que un reglamento obliga a **interoperar en
+  abierto**, y se retiene lo que se impone por **acuerdo entre Estados** ⇒ auditable leyendo qué instrumento
+  jurídico nombra cada formato.
+
+⚠️ **Ramas INDECIDIBLES pre-declaradas (TODAS, obligación 3):**
+- **(a)** si no se hallan **≥2 pares de normas hermanas del mismo organismo** con destinos opuestos, la
+  pregunta **no es contestable** y se dice, en vez de concluir por defecto. **n = 1 par (AIXM/FIXM) NO basta.**
+- **(b)** **obligación 3 ampliada: declárese la cohorte por la disponibilidad del INSTRUMENTO**, no sólo por
+  las fechas de los sujetos.
+- **(c)** **obligación 15 aplicada a sí misma: se sella que las tres hipótesis son DISTINGUIBLES y se sella
+  CUÁL SE MIDE PRIMERO, pero NO en qué dirección apuntará ninguna.**
+- **(d)** celda nombrada por adelantado que puede quedar vacía: **«una norma de pocos consumidores estatales
+  publicada igualmente en abierto por su organismo»**. Si aparece, **(H1) queda acotada**; si no aparece,
+  **no prueba (H1)**.
+- **(e)** **se mide por región y NO se promedia** (heredada, cobró cuatro pasadas seguidas).
+- **(f)** si el organismo publica en un host propio y no en GitHub, **eso NO es «no publicar»** y se mide como
+  canal distinto — es el error que esta pasada estuvo a un paso de cometer con FIXM.
+- **(g)** si los pares comparten *committers*, **el brazo está confundido por dueño común y se declara en el
+  sello**, como cobró entero en esta pasada (**11 de 12 el mismo correo**).
+- **(h)** si el entorno sigue sin host primario (decimoquinta pasada), **se contesta por historia de commits**,
+  que para esta pregunta es prueba primaria y suficiente.
+- **(i)** toda afirmación de ausencia va **con su denominador y su unidad**.
+
+⚠️⚠️ **Y la meta-lección, honrada por TRIGÉSIMA CUARTA pasada consecutiva: NOMINAR LA LEY, NO EL EJEMPLO.** La
+73 nombró *«¿existe señal ex ante?»* y dejó el ejemplo libre; por eso esta pasada pudo **descartar AIXM,
+OpenTravel, MRTD, Amadeus y GDS POR MEDICIÓN** (53 · 159 · 120 · 194 · 66 apariciones) **y medir un plano
+virgen** (`FIXM`, `FF-ICE`, `flight information exchange`: **0 apariciones**), **y contestar por un camino que
+la 73 no imaginó: la señal no es débil, es que el acto de publicar no deja rastro de ingeniería.**
+🥇 **La libertad paga por octava pasada seguida.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** todos los heredados de la 73 (§13), **y nuevos de la 74:**
+  **FIXM completo** —los 3 repositorios del plano con sus fechas, los 4 canales `repo:` en 422, la ausencia de
+  brazo oficial— **y `org:aixm` completo** —los 21 repositorios, la cohorte de 12 con sus primeros árboles
+  fichero a fichero, los 12 primeros committers, las 12 licencias leídas por bytes con su par
+  (longitud, `sha256₁₂`), el trío 1.293 B y el falso positivo del JRE de `UML-to-XSD-scripts`—.
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `fixm`** (**4.897**, cabeza de 30 leída,
+  **100 % ruido**, cuatro significados: `fixmatch` semi-supervisado, `fixmyjs`/`fixme` linters,
+  `fixmystreet` cívico, `FixMath` aritmética), **`ff-ice`** (**34**, ~1/12 en plano),
+  **`aixm`** (**171**, control positivo), **`jcab japan aviation` · `notam japan` · `adsb asia`**
+  (**0 · 0 · 0**, 🔴 **sin control positivo: NO son medición de APAC**).
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** los seis de `intel/market.md` (`G74-1` a `G74-6`). El más caro sigue
+  siendo **`G74-1`, decimocuarta pasada seguida sin host primario de regulador**. **`G74-3`** es el más
+  instructivo: **un cero regional que se declara NO CONCLUYENTE porque fue mi sonda la que falló.**

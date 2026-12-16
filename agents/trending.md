@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -12,6 +12,77 @@ updated: 2026-12-14
 > Este archivo sigue **agentes y skills**. Para repos de infraestructura ver `repos/trending.md`
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
+
+
+## 2026-12-16 — pasada 74: la señal *ex ante* que la 73 nominó NO EXISTE para este dueño, y la causa no es que sea débil sino que **11 de 12 primeros commits son un formulario web**
+
+**La 73 nominó la ley:** *¿existe una señal legible el día de publicar, antes de que se acumule actividad, que
+distinga un repositorio que su dueño **hace funcionar** de uno que meramente **publicó**?* Tres hipótesis:
+**(H1)** aparato operativo al nacer · **(H2)** dependencia entrante del propio dueño · **(H3)** no hay señal.
+
+**Gana (H3), y por una razón que (H3) no daba.** (H3) decía *«ambas señales correlacionan con la actividad
+porque SON la actividad»*. Lo medido es más simple y más duro: **la variable independiente no tiene varianza
+que leer.** Sobre la cohorte declarada antes de mirar —`org:aixm`, creados ≥ 2019-11-01, **n = 12**, porque
+GitHub Actions llegó a disponibilidad general el **2019-11-13** y comparar «¿traía CI?» entre 2015 y 2025
+**mide ÉPOCA y no aparato**— el primer árbol es:
+
+| Primer commit contiene | Repositorios | Destino |
+| --- | --- | --- |
+| sólo `LICENSE` | 5 | 5 LARGO |
+| `LICENSE` + `README.md` | 5 | 2 LARGO · 3 **CORTO** |
+| sólo `README.md` | 1 | 1 LARGO |
+| **aparato real** (`build.gradle.kts`, wrapper Gradle, `.gitignore`, 13 fuentes Kotlin, `feature.properties`) | **1** | 1 LARGO |
+
+🥇🥇🥇 **`74-P1` REFUTADA, y la refutación es el hallazgo.** Tasa de aparato-al-nacer: **LARGO 1/9 = 11,1 %**
+contra **CORTO 0/3 = 0 %**. La razón predicha (**≥2×**) es una **división por cero** y se publica como
+**indefinida**, ni «∞» ni «2×» — **la rama indecidible se pre-declaró en el sobre exactamente para este caso y
+disparó.** 📌 **Lo que no se puede medir con 0 en el denominador no se redondea: se declara.**
+
+🥇🥇🥇 **Y el hallazgo vendible: el primer commit de 11 de 12 repositorios es el que deja el formulario web de
+GitHub** al marcar *«Initialize this repository with a README / Choose a license»*. **Publicar, para este
+organismo, no es un acto de ingeniería sino un trámite** — por eso una auditoría *ex ante* del día 1 lee un
+formulario, no un sistema. **A un cliente que pregunta «¿puedo depender de esto?» no se le puede contestar el
+día 1 por el repositorio; hay que contestarle por el CONTRATO DE SOPORTE.** Ésa era la recomendación
+conservadora que la 73 dejó como alternativa, y **esta pasada la convierte en la única defendible.**
+
+🥇🥇 **`74-P2` FALLA y su fallo aprieta la conclusión en vez de aflojarla.** La celda (d) nombrada por
+adelantado era *«un repositorio que trae despliegue y CI al nacer y aun así muere»*. **No aparece: 0 de 3
+CORTO traen aparato.** Pero **tampoco aparece el contrario** — y sin varianza en ninguno de los dos brazos,
+**(H1) no queda acotada: queda SIN PODER SER PUESTA A PRUEBA sobre este dueño.**
+
+🥇🥇 **`74-P9` ACIERTA al máximo y es la razón por la que nada de lo anterior se generaliza:
+11 de los 12 primeros commits los firma EL MISMO CORREO** — `eduard.porosnicu@eurocontrol.int`. La rama (g)
+se declaró en el sobre («es previsible que compartan committers y entonces el aparato mide **el hábito de una
+persona**») y **cobró entera**. 🔴 **Esta pasada no midió el comportamiento de los organismos oficiales: midió
+el ritual de publicación de UNA PERSONA en UNA organización.** Se dice aquí, arriba, y no en una nota al pie.
+
+🥇🥇 **`74-P4` ACIERTA: (H2) también falla, y falla por una razón estructural que conviene nombrar.**
+**0 de 12** repositorios son importados por otro repositorio del mismo dueño. `search/code` **funcionó (0 HTTP
+403)** y devolvió: `org:aixm uuidsubst` **13 hits, los 13 dentro del propio `UUIDSubstitution`** (su propia
+ruta de paquete `com.solitec.aixm.uuidsubst`); `org:aixm Donlon_2025` **1 hit, su propio README**;
+`org:aixm mapping_52_511` **0**. 🔴 **El único hit CRUZADO es un FALSO POSITIVO del censo:**
+`aixm/UML-to-XSD-scripts` casa *«browser»* dentro de **un JRE empaquetado y cometido al repositorio**
+(`Application/jre/lib/deploy/jqs/ff/chrome.manifest`, `Application/jre/lib/meta-index`) — es el manifiesto de
+Firefox dentro de un runtime de Java, **no una dependencia de `aixm/browser`**. 📌 **`org:aixm` no es un
+sistema con partes: es un ESTANTE DE PUBLICACIÓN. Nada de dentro importa nada de dentro.**
+
+🔴 **Y un hallazgo lateral que vale una fila de riesgo: hay un runtime de Java COMETIDO dentro de un
+repositorio de EUROCONTROL** (`UML-to-XSD-scripts`, insignia `NOASSERTION`). Un cliente que clone eso se lleva
+un JRE de terceros con su propia licencia dentro del árbol. **No se auditó qué JRE es: se declara el hecho y
+se marca como pendiente.**
+
+### Marcador del sobre `74`, publicado entero
+
+**6 aciertos · 3 refutadas/falladas · 1 no medible declarada como tal.** 🔴 **Las tres que caen valen más que
+las seis que aciertan, porque las tres caen sobre la PREGUNTA, no sobre el dato:** `74-P1` (la señal no
+existe porque no hay varianza), `74-P2` (la celda (d) no aparece **y su contraria tampoco**) y `74-P7` (el
+«volcado sin aparato» que predije **no existe**: el único nacimiento de ≥20 ficheros es, al contrario, **el
+más rico en aparato de los doce**). **Predije que un árbol grande sería un vertedero y resultó ser lo único
+parecido a un sistema en toda la cohorte.**
+
+`74-P8` **NO MEDIBLE y se declara**: la región de los 3 repositorios FIXM no es asignable porque
+`gh api users/{login}` sigue denegado (**novena pasada**). **No se les atribuye región, y el brazo del plano
+queda sin ubicar.**
 
 
 ## 2026-12-14 — pasada 73: la agencia SÍ publicó su adaptador, y es el repositorio más muerto del plano
