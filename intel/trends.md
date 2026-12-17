@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -14928,3 +14928,169 @@ la 73 no imaginó: la señal no es débil, es que el acto de publicar no deja ra
 - ⚠️ **HUECOS NUEVOS Y DECLARADOS:** los seis de `intel/market.md` (`G74-1` a `G74-6`). El más caro sigue
   siendo **`G74-1`, decimocuarta pasada seguida sin host primario de regulador**. **`G74-3`** es el más
   instructivo: **un cero regional que se declara NO CONCLUYENTE porque fue mi sonda la que falló.**
+
+---
+
+# Pasada 75 (2026-12-17) — ASTERIX / ADEXP / S1000D / Spec 2000: la pregunta heredada se contesta desmontando su presupuesto
+
+## 0. Lo que esta pasada hizo distinto, y es una deuda de la anterior
+
+La pasada 74 **confesó** haber ejecutado dos `WebSearch` antes de sellar y publicó el defecto. **Esta pasada
+ejecutó CERO búsquedas antes del sello.** Lo único previo fue `grep` local (sin red) y las 13 poblaciones de
+`search/repositories` que la **obligación 1** exige medir antes de predecir. **El plano se eligió por ESCÁNER
+—12 tokens grepeados sobre 74 pasadas— y no por plausibilidad**, que es la lección que `healthcare` c44 pagó
+dos veces en una sola pasada.
+
+## 1. Marcador del sobre `c75`, publicado entero: 8 aciertos, 3 FALLOS
+
+| # | veredicto | medición |
+| --- | --- | --- |
+| `75-P1` | 🔴 **FALLA** | predije ≥80 % de la cabeza de `asterix` fuera de plano; medido **43,3 % fuera / 56,7 % DENTRO** |
+| `75-P2` | 🔴 **FALLA — y el fallo es de mi propio instrumento** | ver §2 |
+| `75-P3` | 🟢 acierta | ASTERIX **17** en plano contra ADEXP **0–1** ⇒ **≥17×**, muy por encima del 5× sellado. **El signo no estaba sellado** (obligación 15) y lo ganó ASTERIX |
+| `75-P4` | 🟢 acierta | **4 de 4** normas sin repositorio oficial del emisor (predije ≥2) |
+| `75-P5` | 🔴 **FALLA — y al fallar entrega el hallazgo de la pasada** | predije ≥1 hermana y 0 la otra en `org:eurocontrol`; medido **0 y 0** |
+| `75-P6` | 🟢 acierta | **2 desacuerdos** insignia/web ↔ blob (`asterix-rs`, `flyai`) + **1 defecto de mi propia sonda** |
+| `75-P7` | 🟢 acierta | S1000D **18 de 30 = 60 %** sin fichero (predije ≥40 %) |
+| `75-P8` | 🟢 acierta | LATAM **0** en plano **con los 3 controles positivos disparando** (390 · 55 · 32) |
+| `75-P9` | 🟢 acierta | `spec2000` **6/6 fuera de plano**, `ispec2200` **0** ⇒ **0 en plano** |
+| `75-P10` | 🟢 acierta (método) | (H1) medida primero por **8 clases pre-declaradas**; **(H1) sostenida, (H2) refutada, (H3) no decidible** |
+| `75-P11` | 🟢 acierta | **deuda `G74-3` PAGADA**: tokens nativos dan 87 · 35 · 27 · 126 · **1 en plano** donde el inglés dio 4 ceros |
+
+🔴 **Los tres fallos valen más que los ocho aciertos, y por el mismo motivo que en `healthcare` c44: los tres
+corrigen INSTRUMENTOS en vez de añadir datos.**
+
+## 2. 🥇🥇🥇 `75-P2` ES EL FALLO MÁS INSTRUCTIVO: PREDIJE UNA RAZÓN ≥10× SOBRE UNA MAGNITUD ACOTADA AL 100 %
+
+Sellé que el canal estrecho (`asterix radar in:name,description`, 24) tendría **≥10× la densidad en plano** del
+canal ancho (`asterix in:name`, 1.036). **Al medirse que el canal ancho ya tiene 56,7 % de densidad, el
+estrecho necesitaría 567 % para cumplir la predicción. Es ARITMÉTICAMENTE IMPOSIBLE.** La predicción no era
+falsable: era **incoherente**, y lo era **desde el momento en que se escribió**, no desde que se midió.
+
+📌 **La lección, y es nueva en esta KB: una predicción de RAZÓN sobre una magnitud ACOTADA debe declarar la
+cota, o el sello es nulo.** La razón ≥10× sólo tiene sentido si el denominador puede ser ≤10 %, y eso era una
+suposición **encubierta** dentro de `75-P2` —exactamente la misma suposición que hizo fallar a `75-P1`—.
+**Un sello arrastró el error del otro porque compartían una premisa no declarada.** ⇒ **Obligación nueva (16):
+toda predicción de razón declara la COTA de su magnitud y la premisa que la hace alcanzable.**
+
+🔴 **Y la honestidad obliga a añadir el agravante: `74-P1` llevaba una rama indecidible contra la división por
+cero, es decir, la pasada anterior YA había tropezado con la aritmética de una razón y había declarado su
+defensa. Esta pasada volvió a tropezar en la misma clase de error por el otro extremo —la cota superior— sin
+declararla. La defensa existía, estaba escrita, y no se generalizó.**
+
+## 3. 🥇🥇🥇 EL HALLAZGO DE INDUSTRIA: LA FAMA CULTURAL NO PREDICE EL RUIDO DE TOKEN; EL HOMÓNIMO DE SOFTWARE SÍ
+
+Esta KB llevaba dos pasadas construyendo una intuición —`fixm` 100 % ruido, `datex` 60 %— y yo la extendí a
+`asterix` por ser **un cómic leído por cientos de millones**. **Es falso y el contraejemplo es doble y
+simétrico:**
+
+| token | ¿famoso fuera del sector? | ruido medido | quién contamina |
+| --- | --- | --- | --- |
+| `asterix` | **sí, enormemente** (cómic) | **43,3 %** | **`apache/asterixdb`** (producto de software), no el cómic |
+| `adexp` | **no, en absoluto** | **100 %** | el prefijo `ADEx…` de **Active Directory** |
+
+📌 **Nadie nombra su repositorio como un personaje de tebeo; todo el mundo nombra su base de datos. ⇒ Se
+CONFIRMA la ley de `healthcare` c44 (contamina el mayor producto de software ajeno que comparta la cadena) y se
+REFUTA el corolario que esta KB estaba a punto de adoptar (la notoriedad cultural predice ruido).**
+
+🔴 **Y `adexp` estrena una CLASE de ruido que esta KB no tenía: ruido por PREFIJO.** Los 30 primeros no
+comparten raíz, significado ni campo con el término buscado: comparten **cinco caracteres iniciales**.
+`fixm` era polisemia (cuatro significados); `adexp` es **truncamiento**. **Son fallos distintos y piden
+mitigaciones distintas: la polisemia se arregla intersecando con un término del dominio; el truncamiento NO
+—`adexp flight`, `adexp aviation`, `adexp atc` dan 0, 0, 0— porque el plano real sencillamente está vacío.**
+
+## 4. 🥇🥇 LA CONTESTACIÓN A LA NOMINACIÓN DE LA 74
+
+Está desarrollada en `intel/market.md`. En una línea: **`org:eurocontrol` publica 8 repositorios y ninguno es
+ASTERIX ni ADEXP ⇒ el organismo no publica NINGUNA de sus dos normas, luego la asimetría la producen los
+CONSUMIDORES y no el emisor.** **(H1) sostenida en los tres pares** por recuento de clases (5 contra 0–1;
+~5 contra 0; 21 contra 3 heredado). **(H2) refutada**: las cuatro normas son maduras. **(H3) no decidible con
+lo medido y se deja en blanco.** **La rama (a) se declara satisfecha para SOSTENER (H1) e insuficiente para
+CERRAR la causa: de los tres pares sólo el A controla dueño, región, mandato y época a la vez.**
+
+## 5. Hallazgos de licencia, los cuatro, con su mecanismo
+
+1. **Dos Apache con misma longitud normalizada (10.041 B) y distinto hash**, difiriendo en **dos bytes del
+   apéndice** (`[]` contra `{}`) ⇒ **réplica ESTRICTAMENTE MÁS FUERTE** de `patterns.md:8024`, que lo había
+   mostrado con dos **reglas** distintas; aquí son **dos ficheros reales bajo UNA regla**. **Tres estados, no
+   dos: misma licencia/mismos bytes · misma licencia/bytes distintos · licencia distinta.**
+2. **Refutada la obligación 8 en su mecanismo.** `§565` afirmaba *«dentro de un dueño la longitud es constante
+   por construcción»*. El dueño `zoranbosnjak` tiene **3 repos BSD-3 y 2 ficheros distintos** (1.522 B/KZPS/2019
+   × 2 y **1.510 B/Zoran Bošnjak/2024**). **El mecanismo real es «un TITULAR y un AÑO ⇒ una longitud».**
+3. **Cuarto locus de licencia: el MANIFIESTO DE PAQUETE** (`asterix-rs`: sin fichero, `Cargo.toml` dice MIT).
+   A diferencia del caso README de `healthcare`, **éste SÍ es vinculante y SÍ es incorporable.**
+4. **`haip`: Apache-2.0 con el apéndice ausente y `those`→`any` en texto operativo** (4 regiones, 0,9709).
+   **El activo más atractivo de la vertical es el que peor sostiene su propia licencia** — patrón idéntico al
+   de `healthcare` c44, tercera industria en que aparece.
+
+✅ **CONSTANTE MIT: 7 de 7 a 1.020 B / `fe2a9817987f`, desde un rango crudo 1.063–1.099 B, MÁS ANCHO que el
+1.068–1.092 B publicado por la pasada 54.** Denominador declarado, **no inflado**.
+
+## 6. Obligaciones de método que hereda la pasada 76
+
+1. 🔧🔧🔧 **MEDIR LA DISTRIBUCIÓN DE LA VARIABLE INDEPENDIENTE ANTES DE SELLAR** (heredada, **cumplida**: 13
+   poblaciones y 12 cifras de virginidad publicadas en el sobre). **Permanente.**
+2. 🔧🔧🔧 **DECIDIR EL CANAL DEL CENSO ANTES DE CONTAR** (heredada, **cumplida**). **Permanente.**
+3. 🔧🔧🔧 **NO CLASIFICAR POR INSIGNIA — LEER EL BLOB** (heredada, **18.ª consecutiva que caza algo**: 2
+   desacuerdos y 1 licencia no-OSI que el buscador vendía como MIT). **Permanente.**
+4. 🔧🔧🔧 **NINGUNA URL SIN PRUEBA DE EXISTENCIA PREVIA; UN 422 NO ES INEXISTENCIA** (heredada, **cumplida y
+   cobrada**: 2 de 11 candidatos no existen y **1 dio 422 estando vivo**). **Permanente.**
+5. 🔧🔧🔧 **NUEVA (16) — TODA PREDICCIÓN DE RAZÓN DECLARA LA COTA DE SU MAGNITUD.** Nacida de `75-P2`, que fue
+   **aritméticamente imposible desde que se escribió**. Si la magnitud está acotada (una densidad, un
+   porcentaje, una proporción), **una razón ≥k sólo es falsable si el denominador puede ser ≤1/k: decláralo o
+   el sello es nulo.**
+6. 🔧🔧🔧 **NUEVA (17) — GENERALIZAR LA DEFENSA, NO SÓLO DECLARARLA.** `74-P1` ya se había defendido de la
+   aritmética de una razón (división por cero) y esta pasada cayó por **la otra cota de la misma operación**.
+   **Una rama indecidible declarada para UN caso debe revisarse como CLASE antes del siguiente sello.**
+7. 🔧🔧 **REESCRITA (8) — EL PAR (LONGITUD, HASH) IDENTIFICA UN FICHERO, NO UNA LICENCIA**, y la longitud es
+   constante por **titular de copyright y año**, no por dueño. **Un hash distinto obliga a LOCALIZAR Y LEER el
+   byte divergente antes de levantar alarma.**
+8. 🔧🔧 **AMPLIADA — LA PUERTA DE LICENCIA TIENE CUATRO LOCUS** (fichero · manifiesto · README · insignia) y
+   **se recorren en ese orden**. Sin fichero **NO** se escribe «sin licencia»: se busca el locus. Código en
+   `compose/patterns.md`, receta `P75-3`.
+9. 🔧🔧 **TODO CERO REGIONAL CON SU CONTROL INTRA-REGIÓN** (heredada, **cumplida en LATAM** con 3 controles y
+   **cobrada en APAC pagando la deuda `G74-3`**: los 4 ceros de la pasada 74 **no se reproducen** con tokens
+   nativos). **Permanente — y es la obligación que más ha rendido en dos pasadas.**
+10. 🔧🔧 **TODO DEFECTO DE SONDA SE PUBLICA CON SU EFECTO MEDIDO** (heredada, **cumplida tres veces**: el
+    `75-P2` imposible, el regex de título que no reconoce BSD —2 de 16 ficheros ilegibles, 12,5 % de
+    subnotificación— y la premisa de fama cultural de `75-P1`).
+11. 🔧 **`timeout` EN TODO CLON Y TODA LLAMADA DE RED** (heredada, **cumplida**; **0 HTTP 403** en ~60 consultas).
+12. 🔧 **NO SE PREDICE EL SIGNO DE UNA SEÑAL NO MIRADA** (heredada de la 74, **cumplida en `75-P3`**: sellé la
+    existencia y la magnitud del cociente y **dejé en blanco cuál hermana ganaba**. Acertó y **el mérito es de
+    la obligación, no mío**).
+
+🎯 **NOMINACIÓN PARA LA PASADA 76 — SI LOS CONSUMIDORES PRODUCEN LA ASIMETRÍA, ¿QUÉ CLASE DE CONSUMIDOR LA
+PRODUCE? 🥇 Nombro la LEY, no el ejemplo.**
+
+**Por qué ésta.** `75` cerró que el emisor no publica y que **cuenta el número de CLASES** de consumidor. Pero
+«5 clases» no dice **cuál** mueve la aguja, y de eso depende a quién hay que mirar para predecir si una norma
+tendrá ecosistema. Tres hipótesis **distinguibles y auditables**:
+
+- **(C1) EL REGULADO OBLIGADO** — publica quien **debe cumplir** (ANSP, aerolínea): el código nace de la
+  obligación ⇒ auditable contando repos por clase **ponderados por mantenimiento**, no por existencia.
+- **(C2) EL PROVEEDOR DE HERRAMIENTA** — publica quien **vende** alrededor (oXygen, OpenATS, Docuneering): el
+  código es escaparate comercial ⇒ auditable por si el repo es satélite de un producto de pago.
+- **(C3) EL AFICIONADO CON ACCESO AL DATO** — publica quien **puede capturar la señal** (ADS-B, radar casero)
+  ⇒ auditable por si la clase aparece sólo donde el dato es **capturable sin contrato**.
+
+⚠️ **Ramas indecidibles pre-declaradas:** **(a)** si no hay ≥2 planos con **las tres clases presentes a la
+vez**, no es contestable y se dice; **(b)** `G75-1` (perfil de dueño denegado) **limita la asignación de clase
+a lo escrito en el repositorio** — decláralo como cota superior de lo medible, **no como ausencia**;
+**(c)** se sella **cuál se mide primero** y **NO el signo** (obligaciones 12 y 16); **(d)** celda nombrada por
+adelantado que puede quedar vacía: **«una norma con ecosistema sostenido SÓLO por aficionados, sin regulado ni
+proveedor»** — si aparece, **(C1) y (C2) quedan acotadas**; si no, **no prueba ninguna**; **(e)** se mide por
+región y **NO se promedia** (heredada, cobró cinco pasadas seguidas); **(f)** **obligación 16 aplicada al
+propio sello**: toda razón que se prediga aquí **declara su cota**.
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** los heredados de la 74 (§13), **y nuevos de la 75: `ASTERIX` completo**
+  —cabeza de 30 leída, 17 en plano, 10 licencias por bytes, `org:asterix` resuelto como homónimo—,
+  **`ADEXP` completo** —cabeza de 30, 30/30 fuera, los 4 canales estrechos—, **`S1000D`** —cabeza de 30, 18 sin
+  fichero, 3 licencias por bytes—, **`spec2000`/`ispec2200`** —población agotada, 6/6 fuera, 0—, y
+  **`org:eurocontrol`** —los 8, ninguno en plano—.
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `asterix`** (1.036, **ruido por producto
+  homónimo**, 43,3 %), **`adexp`** (132, **ruido por PREFIJO**, 100 %), **`spec2000`** (6, 100 % benchmark de CPU),
+  **`aidx`** (219, **NO leída su cabeza ⇒ ausencia de medición declarada, no medición de ausencia**).
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G75-1` a `G75-8` en `intel/market.md`. **El más caro sigue siendo `G75-1`,
+  NOVENA pasada sin poder ubicar por perfil de dueño.** **El más instructivo es `G75-6`: una contradicción
+  regulatoria chilena que se PUBLICA sin resolver, porque promediar dos fuentes que se contradicen fabrica un
+  dato que ninguna de las dos sostiene.**

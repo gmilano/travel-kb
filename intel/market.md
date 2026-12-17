@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -3230,6 +3230,47 @@ región **sí** publica `usdot-jpo-ode/wzdx` (medido en la pasada 73) y **sí** 
 `opentraveldata` (303★) y `Project-OSRM/osrm-backend` (8.300★, BSD-2-Clause, push 2026-12-16). **No es falta
 de capacidad: es que el plan de vuelo no se publica y la carretera sí.**
 
+### Añadido pasada 75 (2026-12-17) — North America: la región que marca el RITMO de la demanda y no aporta UN SOLO repositorio al plano de la norma
+
+**Demanda, con su fuente y su reserva.** Deloitte (*2026 Travel Industry Outlook*) mide que el uso de IA
+generativa para planificar viaje **se triplicó entre 2023 y 2025**, con los *millennials* al frente. PwC
+(*Holiday Outlook 2026*) da **60 % de consumidores** que usarán IA en algún punto del itinerario de compra,
+mayoritariamente para **comparar precios**, no para comprar. La cobertura de **The Phocuswright Conference
+2026** recoge la proyección más agresiva del año: **los agentes podrían reservar del 15 % al 50 % de los
+billetes aéreos en dos años**. ⚠️ **Esa horquilla es de 35 puntos y procede de un panel de conferencia: se
+cita porque es accionable y se marca porque no es una medición.**
+
+**Y el contrapeso, que es lo que un cliente de NA debe oír primero:** Oliver Wyman (abril de 2026) mide que
+**sólo el 7 %** de consumidores dejaría que un asistente de IA **lo gestionara todo** y le notificara el
+resultado; Expedia describe un *«AI Trust Gap»* con **cerca del 70 %** que aún prefiere cerrar la reserva en
+una marca de confianza. 📌 **La disposición a DELEGAR LA PLANIFICACIÓN y la disposición a DELEGAR EL PAGO son
+dos variables distintas y en NA están separadas por un orden de magnitud. Un roadmap que las trate como una
+sola es el error de producto más caro de la región.**
+
+**Regla.** El movimiento federal de 2026 es de **consolidación, no de restricción**: la Casa Blanca publicó en
+**marzo de 2026** recomendaciones legislativas para un **marco federal único de IA**, que la prensa sectorial
+lee como una reducción de la fragmentación estado-a-estado. Deloitte mantiene *tech oversight* como punto de
+vigilancia. 🔴 **No se publica como cerrado: son RECOMENDACIONES, no norma en vigor, y el signo del efecto
+—menos fragmentación para el que vende en 50 estados, menos garantías para el viajero— depende del texto que
+se promulgue. Se declara que no existe todavía.** 🔴 **Una fuente secundaria atribuye a la FTC una guía de
+enero de 2026 sobre consentimiento previo a compartir datos con anunciantes: NO SE PUDO CONFIRMAR contra
+fuente primaria de la FTC y por eso NO se publica como hecho.**
+
+**Actores.** Trip.com (**TripGenie**, con **~400 % interanual** de volumen de pedido asistido por IA, cifra de
+la propia compañía), Google (reserva hotelera agéntica **en prueba en EE. UU.**), Expedia, Booking Holdings,
+Hopper, United, Hilton, Airbnb, Frontier.
+
+🔴🔴 **EL HUECO DE LA REGIÓN, Y ES EL MISMO QUE EN LAS PASADAS 71, 73 Y 74: NA NO PUBLICA LA CAPA DE NORMA.**
+En el plano medido esta pasada —**ASTERIX y S1000D**, 13 repositorios publicados— **NA no aporta ni un solo
+repositorio con afiliación documentada**. La vigilancia radar la publican un ANSP croata, una autoridad
+francesa, una empresa alemana y voluntarios eslovenos; las publicaciones técnicas, una empresa rumana y una
+belga. ⚠️ **Y la razón por la que esto se escribe como HUECO y no como ausencia: `gh api users/{login}` sigue
+DENEGADO (novena pasada), así que los dueños sin afiliación en el repositorio —entre ellos
+`wcampbell0x2a/asterix-rs` y `Docuneering`, que podrían ser norteamericanos— NO SE UBICAN. El hueco es de
+ATRIBUCIÓN, no necesariamente de producción.** 📌 **Aun así la lectura de encargo se sostiene: la FAA publica
+dato y la región publica demanda, pero el adaptador de norma aeronáutica, si el cliente de NA lo necesita, hay
+que PRESUPUESTARLO — en EMEA se hereda.**
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -6457,6 +6498,60 @@ construir el agente con el expediente de consentimiento ya dentro **antes** de q
 📌 **Vender «cumplimiento anticipado» aquí no es un argumento de miedo: es un argumento de coste, porque
 meterlo después cuesta un rediseño.**
 
+### Añadido pasada 75 (2026-12-17) — EMEA: la región GANA el plano por goleada, y lo gana con copyleft y con una autoridad estatal firmando código
+
+**Y esta vez el titular regional no es de regulación: es de CÓDIGO.** De los **13 repositorios** publicados
+este pase en `repos/foundations.md`, **EMEA aporta al menos 7 con afiliación DOCUMENTADA en el propio
+repositorio** (no inferida del idioma ni del perfil, que sigue denegado):
+
+| repo | país | clase de actor | licencia |
+| --- | --- | --- | --- |
+| `CroatiaControlLtd/asterix` | **Croacia** | **ANSP** (proveedor de navegación aérea) | GPL-2.0 |
+| `DGAC/asterix-tool` | **Francia** | 🥇 **AUTORIDAD ESTATAL DE AVIACIÓN CIVIL** | GPL-3.0 |
+| `OpenATSGmbH/jASTERIX` | **Alemania** | proveedor de software ATM | GPL-3.0 |
+| `zoranbosnjak/asterix-specs` · `-tool` · `-libs` | **Eslovenia** | comunidad / KZPS | BSD-3-Clause |
+| `oxygenxml/S1000D` | **Rumanía** | proveedor de herramientas XML | Apache-2.0 |
+
+🥇🥇🥇 **`DGAC/asterix-tool` ES EL HALLAZGO REGIONAL DE LA PASADA: una autoridad estatal de aviación civil
+publica código de la norma, bajo GPL-3.0, en GitHub.** Las pasadas 71 y 73 cerraron que *«toda la capa de
+adaptadores la sostienen voluntarios»* y que *«el organismo oficial llegó nueve años tarde»*. **Aquí no: el
+Estado está EN el repositorio, y es europeo.** ⇒ 📌 **Para un encargo EMEA, la pregunta «¿habrá adaptador
+oficial?» tiene por primera vez una respuesta empírica afirmativa — pero viene con GPL-3.0 pegada, que es
+precisamente el motivo por el que un producto propietario encima necesita separación de procesos y no
+*linking*.**
+
+**Y el reverso, que es caro: EMEA gana el plano en copyleft.** De los 10 repositorios ASTERIX leídos,
+**7 de 17 en plano (41,2 %) son GPL/LGPL**, y **los dos mejor mantenidos y mejor respaldados
+institucionalmente —el del ANSP croata y el de la autoridad francesa— son GPL-2.0 y GPL-3.0.** 📌 **La semana
+uno de un encargo de vigilancia aérea en EMEA no es de saneamiento documental (como en `healthcare`) sino de
+ARQUITECTURA: dónde cae la frontera de proceso. Es un problema de diseño, y se resuelve; pero si se descubre
+en el mes tres, se descubre reescribiendo.**
+
+**Regla, y es la única región con ley horizontal EN VIGOR aplicándose este año.** Las obligaciones de
+**transparencia del Reglamento de IA de la UE son exigibles desde agosto de 2026**: hay que **declarar que el
+interlocutor es una máquina** y **etiquetar el contenido sintético** — que en viaje toca directamente al
+chatbot de reservas y a la foto de hotel generada. **El Reino Unido apuesta por un enfoque más ligero**, de
+modo que quien vende en ambos mercados sostiene **dos regímenes**. ⚠️ **Y el aviso heredado de `healthcare`
+c44 se mantiene: el *Digital Omnibus* movió plazos de ALTO RIESGO; lo que aquí se afirma es el artículo de
+TRANSPARENCIA, que es el que aplica desde agosto de 2026. Contrástese contra el Diario Oficial antes de
+ponerlo en contrato.** Booking Holdings, con **más del 70 % de cuota OTA** en Europa, está designada
+**gatekeeper**.
+
+**Adopción y dinero.** Marriott (*EMEA Ticket to Travel 2026*, **más de 22.000 adultos en 11 mercados**):
+**más de la mitad** ha usado IA para planificar y **50 %** se abre a reservar alojamiento con ella. Amadeus:
+**cerca de dos de cada tres** viajeros europeos usarían un asistente de IA para sugerir **y reservar**
+transporte. Mastercard (decisores corporativos, campo enero–febrero de 2026): **35 %** de las organizaciones
+de viaje se declara *«bien por delante»* en adopción, contra **26 %** de media intersectorial. Despliegues
+nombrados: **Finnair** (plataforma de pedido), **Accor** (*revenue management* con IA en **5.800**
+establecimientos), **Frontier** (módulos AVIATAR). **Financiación: las startups europeas de IA en viaje
+captaron 158 M$ en los tres primeros trimestres de 2026, más del 20 % de todo el capital riesgo europeo
+revelado del año en el sector.**
+
+🔴 **Hueco declarado de la región: Skift sostiene que muchas firmas dicen desplegar IA y pocas pueden enseñar
+resultado, y que las lenguas y las reglas europeas hacen la prueba más difícil. Los hoteles independientes
+—que son la mayoría del parque europeo— corren el riesgo de volverse INVISIBLES en las respuestas de IA.
+Ése es un hueco de MEDICIÓN, no de tecnología, y es donde una studio puede vender instrumentación.**
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -9436,6 +9531,60 @@ la pasada 75: buscar por tokens nativos (JCAB, 国土交通省, 民航局) y no 
 **Posicionamiento Globant.** La región combina **el mayor apetito comercial** con **la regla menos específica
 y el dato más celoso**. El producto que encaja no es el agente más listo: es **el agente con residencia de
 datos demostrable por jurisdicción**. Es un argumento de arquitectura, y se vende antes de escribir un prompt.
+
+### Añadido pasada 75 (2026-12-17) — APAC: la DEUDA `G74-3` PAGADA — los cuatro ceros de la pasada 74 eran de la SONDA, no de la región
+
+🥇🥇🥇 **TITULAR, Y ES UNA CORRECCIÓN DE INSTRUMENTO PROPIO.** La pasada 74 publicó cuatro ceros de APAC
+(`jcab japan aviation`, `notam japan`, `adsb asia` y uno más) y los declaró **NO CONCLUYENTES** por carecer de
+control positivo, dejándolos como hueco nombrado `G74-3` con el encargo expreso de **sondar con tokens
+NATIVOS, no con transliteraciones inglesas**. **Ejecutado. Los ceros no se reproducen:**
+
+| sonda | canal | total | lectura |
+| --- | --- | --- | --- |
+| `国土交通省 in:name,description` | nativo (JP, Ministerio de Territorio e Infraestructuras) | **87** | 🟢 dispara |
+| `航空管制 in:name,description` | nativo (JP/CN, *control de tráfico aéreo*) | **35** | 🟢 dispara |
+| `民航局 in:name,description` | nativo (CN, Administración de Aviación Civil) | **27** | 🟢 dispara |
+| `항공 in:name,description` | nativo (KR, *aviación*) | **126** | 🟢 dispara |
+| `JCAB in:name,description` | transliteración | **254** | ⚠️ dispara pero por **handle**, no por materia |
+| `航空 asterix in:name,description` | nativo ∩ plano | **1** | 🟢 **un repositorio EN PLANO** |
+
+📌 **La lección es de método y se cobra entera: una región no está vacía porque la sonda esté en el idioma
+equivocado. Cuatro ceros con el mismo sesgo lingüístico no son cuatro mediciones: son UNA sonda mal
+construida, medida cuatro veces.** ⚠️ **Y el control negativo que lo mantiene honesto: `航空` a secas está
+CONTAMINADO** —su cabeza por ★ trae listas de libros, material del *Beihang* (北京航空航天大学) y repositorios
+ajenos a la materia— **así que el token nativo ancho tampoco es medición; el que sirve es el nativo
+ESPECÍFICO (`航空管制`) o el nativo intersecado con el plano.**
+
+**El activo APAC del plano, verificado por bytes:** [`mengps/AsterixParser`](https://github.com/mengps/AsterixParser)
+— **MIT** (1.063 B → 1.020 B `fe2a9817987f`), 8★, *Asterix报文解析器*. **Es el fichero MIT más CORTO de los
+siete leídos esta pasada y aun así normaliza a la constante de la flota.** Se suma
+[`shuji-bonji/s1000d-stack`](https://github.com/shuji-bonji/s1000d-stack) (push **2026-12-14**, pila MCP +
+S1000D, **sin fichero de licencia**) y [`yealexchen/flyai`](https://github.com/yealexchen/flyai), asistente
+sobre **Fliggy MCP**, también **sin fichero**.
+
+**Adopción: la región manda y lo hace con el margen más amplio del mundo.** Booking.com (vía SCMP): **67 %**
+de los viajeros de Asia-Pacífico ya usa IA para planificar partes del viaje; otra lectura del mismo operador
+da **64 %**. ⚠️ **Dos cifras del mismo actor con tres puntos de diferencia: se publican LAS DOS y no se
+promedian.** Criteo sitúa aquí la mayor adopción mundial de planificación **de extremo a extremo**.
+Phocuswright (Gary Bowerman) lo describe como *«progresión natural»* y no como salto. **Fliggy lanzó una
+*travel skill* que permite incrustar reserva en agentes de terceros sin integración compleja** — que es,
+operativamente, la pieza más importante de la región para una studio.
+
+**Regla, y por fin hay regla propia que citar.** **China** es el régimen más vinculante: **guía sobre agentes
+de IA de mayo de 2026** y **etiquetado obligatorio de contenido generado desde septiembre de 2025**; además la
+**Ley de Aviación Civil revisada entra en vigor el 1 de julio de 2026** (certificación de aeronavegabilidad y
+código único para drones). **Japón**: *AI Promotion Act* de 2025 **sin sanciones**, y **quinto Plan Básico de
+Promoción de la Nación Turística aprobado el 27 de marzo de 2026** (2026-2030, foco en visitante repetidor y
+estancia regional). **Singapur**: **sin ley de IA**, gobierna por marcos, y su junta de turismo anunció un
+**AI Playbook for Tourism** y el centro **Tcube**. **Corea del Sur** mantiene la primera ley mundial de
+producto médico digital (precedente de método, no de viaje).
+
+🔴 **Reservas que se publican con el hallazgo:** (1) **las fechas del plan básico japonés y de la guía china
+proceden de rastreadores secundarios y prensa sectorial, no de gaceta oficial** — accionables, pendientes de
+contraste; (2) **sigue sin haber una sola regla APAC específica de IA EN VIAJE**: lo que existe es IA
+horizontal (China), promoción sin sanción (Japón) y marcos voluntarios (Singapur), y el gobierno entra al
+sector **por la puerta del dato personal y de la competencia** — el regulador de mercado chino declaró a
+Trip.com Group **en infracción antimonopolio**, que es un caso de competencia, no de IA.
 
 ### LATAM
 
@@ -12649,6 +12798,56 @@ asistente conversacional de viaje en la plataforma oficial **Peru.travel** (abri
 primero oficial de Sudamérica, y la **Chile Travel App** incorpora asistente con información personalizada.
 🔴 **Hueco declarado: la búsqueda no devolvió ninguna norma de IA específica de viajes para LATAM.** Es un hueco
 informado, no cobertura.
+
+### Añadido pasada 75 (2026-12-17) — LATAM: CERO en el plano con el control positivo DISPARANDO, y la única ley de IA realmente promulgada de la región
+
+🔴 **El cero, y esta vez SÍ es una medición y no un fallo de sonda, porque lleva su control al lado
+(obligación 10).**
+
+| sonda | total | papel |
+| --- | --- | --- |
+| `asterix brasil in:name,description` | **0** | plano ∩ región |
+| `asterix decea in:name,description` | **0** | plano ∩ autoridad regional |
+| `s1000d brasil in:name,description` | **0** | plano B ∩ región |
+| `decea in:name,description` | **390** | 🟢 **CONTROL POSITIVO** |
+| `aisweb in:name,description` | **55** | 🟢 **CONTROL POSITIVO** |
+| `anac brasil in:name,description` | **32** | 🟢 **CONTROL POSITIVO** |
+
+📌 **Lectura: LATAM publica código aeronáutico —y bastante— pero NO en este plano.** Los tres controles
+disparan y reproducen el orden de magnitud que la pasada 74 midió de forma independiente (`aisweb` 51,
+`redemet` 19, `anac brasil voo` 18). ⇒ **El cero es REAL y acotado: no es que la región no programe aviación,
+es que no programa VIGILANCIA RADAR NI PUBLICACIONES TÉCNICAS DE NORMA.** `75-P8` **ACIERTA, con su control.**
+
+**Regla — y LATAM es, contra la intuición, la región con la ley de IA más AVANZADA de las cuatro en cuanto a
+promulgación efectiva.**
+
+- 🥇 **Perú es el caso cerrado: el Reglamento de la Ley 31814 fue promulgado en septiembre de 2025 y es la
+  PRIMERA ley de IA efectivamente promulgada de América Latina.** Y el Estado peruano la acompañó de producto:
+  **en abril de 2026 lanzó un asistente virtual de IA en su plataforma oficial de turismo**, descrito como el
+  primero de Sudamérica. **Chile** añadió también un asistente de IA a su aplicación de viaje.
+- ⚠️ **Brasil: el PL 2338/2023 NO es ley.** Aprobado por el **Senado el 10 de diciembre de 2024**, llegó a la
+  **Cámara de Diputados el 17 de marzo de 2025** y, según el corte más reciente (finales de octubre de 2026),
+  **sigue esperando el informe del relator en comisión especial**; una fuente da por hecho que **no hubo voto
+  en plenario antes de las elecciones del 4 de octubre de 2026** y lo desplaza a **2027**. 🔴 **Se publica como
+  PENDIENTE, no como vigente: la diferencia decide si un contrato brasileño de 2027 lleva cláusula de IA o no.**
+- 🔴 **Chile: LAS FUENTES SE CONTRADICEN Y LA CONTRADICCIÓN SE PUBLICA, NO SE PROMEDIA.** Una sostiene que el
+  **Boletín 16.821-19 está en segundo trámite constitucional en el Senado**; otra sostiene que **Chile no tiene
+  proyecto de IA dedicado** y que lo que cubre el perfilado es la **Ley 21.719 de datos, plenamente en vigor el
+  1 de diciembre de 2026** — es decir, **hace dieciséis días**. **No se reconcilian: se citan las dos y se
+  marca que hay que mirar el registro del Senado chileno antes de usar ninguna.**
+
+**Mercado y actores.** MarketsandMarkets proyecta la IA en turismo de LATAM de **93,7 M$ (2024) a 372,6 M$
+(2029), ~25,9 % anual** — ⚠️ **estimación de UN solo proveedor, sin segunda fuente: se cita con su autoría.**
+**Rappi** persigue estrategia de viaje con fidelización y personalización; **Civitatis** publica sobre escalar
+confianza en IA. Statista (estudio patrocinado por Booking.com) sitúa a LATAM **primera del mundo en
+familiaridad declarada con IA: 89 %**. 🔴 **Es familiaridad AUTODECLARADA en un estudio patrocinado por un
+actor del sector: mídase como señal de apetito, no de capacidad.**
+
+📌 **Y el dato que debe encabezar cualquier propuesta en la región, porque reencuadra todos los anteriores:
+Phocuswright calcula que cerca de la MITAD del crecimiento récord de reserva bruta de LATAM en 2025 vino de
+MOVIMIENTO CAMBIARIO y no de más viajeros.** ⇒ **El crecimiento es en parte contable. Por eso la capa donde la
+IA aporta valor temprano aquí es la HUMANA —asistencia, atención, operación de agencia— y no la de
+infraestructura de norma, que la región no publica y, a la vista de los controles, tampoco consume.**
 
 ## Posicionamiento Globant
 
@@ -16343,3 +16542,85 @@ nominada para la 75.**
 - **`G74-6`** — **el JRE empaquetado dentro de `aixm/UML-to-XSD-scripts` no se auditó**: se declara el hecho
   (un runtime de Java cometido al árbol de un repositorio de organismo oficial con insignia `NOASSERTION`) y
   se deja la identificación de su licencia como pendiente nombrada.
+
+---
+
+## Añadido pasada 75 (2026-12-17) — lectura transversal: la pregunta heredada estaba MAL PLANTEADA, y el reparto regional es el de siempre pero con un actor nuevo
+
+### 🥇🥇🥇 LA NOMINACIÓN DE LA 74 SE CONTESTA DESMONTÁNDOLA: EL ORGANISMO NO PUBLICA **NINGUNA** DE LAS DOS HERMANAS
+
+La pasada 74 nominó: *«¿qué determina que un organismo publique una norma en abierto y no publique la
+hermana?»*, con tres hipótesis —**(H1)** el consumidor decide, **(H2)** la fase de la norma decide,
+**(H3)** el vehículo de obligación decide— y con la rama **(a)** declarando que **n = 1 par (AIXM/FIXM) no
+basta**. Esta pasada aporta **dos pares nuevos** y la pregunta queda contestada, pero **no por ninguna de las
+tres hipótesis: por el rechazo de su PRESUPUESTO.**
+
+**La medición que lo decide, y estaba sellada como `75-P5`:** `org:eurocontrol` tiene **8 repositorios** y
+**NINGUNO es ASTERIX** y **NINGUNO es ADEXP**. Son paquetes R/Quarto de apoyo (`airac`, `quarto-letter`,
+`eurocontrolpy`, `adrr-download`). ⇒ **`75-P5` FALLA** —predije ≥1 de una hermana y 0 de la otra, y medí
+**0 y 0**— **y al fallar entrega el hallazgo bueno:**
+
+📌 **EUROCONTROL no publica el código de NINGUNA de sus dos normas. Los 17 repositorios ASTERIX en plano son
+TODOS de terceros: un ANSP croata, una autoridad civil francesa, una empresa alemana, voluntarios eslovenos,
+un desarrollador chino. ⇒ La asimetría entre hermanas NO la produce el emisor: la producen los CONSUMIDORES.
+La pregunta «¿qué hace que un organismo publique una y no la otra?» presupone que el organismo publica alguna,
+y en el único par donde se puede comprobar con dueño, región, mandato y época controlados por construcción,
+la respuesta es que NO PUBLICA NINGUNA.**
+
+**Y con el presupuesto corregido, el recuento de CLASES de consumidor —las 8 declaradas en el sobre antes de
+contar— sí separa los destinos, que es (H1) reformulada del lado de la demanda:**
+
+| norma | clases de consumidor que PUBLICAN código | repos en plano | destino |
+| --- | --- | --- | --- |
+| **ASTERIX** | **5** — proveedor de equipo · ANSP · **autoridad estatal** · comunidad · integrador | **17** | 🟢 publicada |
+| **ADEXP** | **0–1** — y el único candidato ni siquiera implementa la norma | **0–1** | 🔴 retenida |
+| **S1000D** | **~5** — proveedor de herramientas · integrador · OEM/mantenimiento · academia · comunidad | **~30 de 30** | 🟢 publicada |
+| **Spec 2000 / iSpec 2200** | **0** | **0** | 🔴 retenida |
+
+- **(H1) SOSTENIDA, reformulada:** la hermana publicada tiene **4–5 clases** de consumidor que escriben código;
+  la retenida tiene **0–1**. Se sostiene en **los tres pares** (con AIXM/FIXM heredado: 21 contra 3).
+- **(H2) REFUTADA sobre este plano:** ASTERIX y ADEXP son ambas normas **maduras y estables** de EUROCONTROL,
+  y S1000D y Spec 2000 llevan ambas **décadas en vigor**. **La fase no distingue nada aquí.**
+- **(H3) NO DECIDIBLE con lo medido:** habría que leer qué instrumento jurídico nombra cada formato, y
+  **eso no se hizo esta pasada**. 🔴 **Se declara pendiente y NO se insinúa dirección** (obligación 15).
+
+🔴 **Reserva honesta sobre el alcance: n = 3 pares, y de los tres sólo UNO (par A) tiene dueño, región,
+mandato y época controlados a la vez. El par B comparte gremio pero no emisor exacto (ASD/AIA/ATA frente a
+ATA/A4A). ⇒ La rama (a) se da por SATISFECHA PARA SOSTENER (H1) y por INSUFICIENTE para cerrar la pregunta
+de causa. No se cierra.**
+
+### Huecos declarados de la pasada 75
+
+- **`G75-1`** — **`gh api users/{login}` DENEGADO, NOVENA pasada consecutiva** («sessions are bound to their
+  configured repositories»). **Ningún repositorio se ubica por el perfil del dueño**, sólo por afiliación
+  escrita en el propio repositorio. **Es el hueco más caro y más persistente de esta KB.**
+- **`G75-2`** — **North America: cero repositorios del plano con afiliación documentada.** Dado `G75-1`,
+  se declara como hueco de **ATRIBUCIÓN**, no de producción: `wcampbell0x2a` y `Docuneering` podrían ser
+  norteamericanos y **no se les asigna región**.
+- **`G75-3`** — **Canadá AUSENTE otra vez** (concuerda con `healthcare` c44). Ni sonda propia esta pasada.
+- **`G75-4`** — **(H3) sin medir**: no se leyó qué instrumento jurídico nombra ASTERIX, ADEXP, S1000D ni
+  Spec 2000. **Pendiente nombrado, no insinuado.**
+- **`G75-5`** — **fuentes secundarias en APAC y LATAM**: fechas de la guía china de agentes, del plan básico
+  japonés, del Boletín chileno y del estado del PL 2338 brasileño proceden de rastreadores y prensa, **no de
+  gaceta oficial**. Accionables; pendientes de contraste.
+- **`G75-6`** — **la contradicción chilena NO se resolvió** (proyecto de IA en segundo trámite *contra*
+  inexistencia de proyecto + Ley 21.719 de datos). **Se publican las dos lecturas sin promediar.**
+- **`G75-7`** — **ningún organismo de norma del plano tiene activo abierto**: EUROCONTROL **0 de 2**,
+  ATA/A4A **0**, ASD/AIA **0**, IATA **0** (`aidx in:name` = 219, no leída su cabeza esta pasada ⇒
+  **ausencia de medición declarada, no medición de ausencia**).
+- **`G75-8`** — **`haip` no se pasó por letrado.** Se midió la desviación de su Apache (4 regiones, 0,9709) y
+  **se declara que la revisión jurídica de una página que el hallazgo pide NO se solicitó.**
+
+### 📌 SÉPTIMA confirmación de la ley regional de la flota, y el reparto es el más desigual medido hasta hoy
+
+**NA** pone la **demanda** y el **marco federal en recomendación**, y **cero código de norma**. **EMEA** pone
+el **código** (7 de 13 repositorios, con un ANSP y una autoridad estatal firmando) y la **única ley horizontal
+exigible**, y lo paga en **copyleft**. **APAC** pone la **adopción** (67 %) y la **pieza de producto**
+(*travel skill* de Fliggy), con **un** repositorio en plano y **regla propia sólo en China**. **LATAM** pone
+la **única ley de IA promulgada** (Perú) y **cero** en el plano, con sus controles disparando.
+
+⇒ 🥇 **Ninguna región reúne demanda + código + regla. Un encargo de datos aeronáuticos es NECESARIAMENTE
+multirregional: la norma se hereda de EMEA, el apetito se cobra en APAC, el presupuesto se firma en NA y el
+piloto barato se hace en LATAM. Ésa es exactamente la razón por la que una studio global puede cotizarlo y un
+proveedor local no.** 🔴 **Y el monocultivo de evidencia reaparece por CUARTA industria seguida: sólo NA y
+EMEA se apoyan en instrumentos del propio regulador; APAC y LATAM se apoyan en prensa sectorial.**

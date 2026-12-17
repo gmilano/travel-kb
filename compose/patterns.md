@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -9623,3 +9623,92 @@ referencia de aeropuertos, aerolíneas y ciudades que media industria usa, **y n
    traen permiso expreso** (`fixm-rs`, `FIXM4.1`, `UUIDSubstitution`). **Se reimplementan desde la norma, que
    para FIXM es pública (ICAO Doc 9965), no desde el repositorio.** 🥇 **Y aquí el plano regala la salida: la
    NORMA es consultable aunque el CÓDIGO no sea importable.**
+
+---
+
+## Añadido pasada 75 (2026-12-17) — recetas sobre lo medido: `P75-1` vigilancia, `P75-2` mantenimiento, `P75-3` la puerta de licencia de cuatro locus
+
+Todas las piezas citadas aquí están **verificadas por existencia** y con **licencia leída por bytes** en
+`repos/foundations.md` y `agents/top.md` de esta misma pasada. **Nada se compone con una pieza no verificada.**
+
+### `P75-1` — Receta de VIGILANCIA AÉREA: decodificar ASTERIX sin heredar la GPL en el producto
+
+**Problema de encargo:** un ANSP o un aeropuerto quiere analítica sobre su flujo radar (CAT048, CAT062) y
+quiere el producto **propietario**. El 41,2 % del plano es GPL y los dos activos mejor respaldados también.
+
+**Receta concreta, y la frontera está en el PROCESO, no en la biblioteca:**
+
+1. **Especificación como DATO, no como código:** tomar [`zoranbosnjak/asterix-specs`](https://github.com/zoranbosnjak/asterix-specs)
+   (**BSD-3-Clause**, 1.522 B, 40★). Publica las definiciones de categoría en **formato estructurado**, de
+   modo que se consumen como **datos** y la licencia permisiva permite empotrarlas sin contagio.
+2. **Decodificador permisivo en el proceso del producto:** [`filipjonckers/asterix4py`](https://github.com/filipjonckers/asterix4py)
+   (**MIT**, Python puro, sin dependencias) o [`wcampbell0x2a/asterix-rs`](https://github.com/wcampbell0x2a/asterix-rs)
+   (**MIT por `Cargo.toml`** — ver `P75-3`, es el caso que obliga a mirar el cuarto locus) si se quiere Rust.
+3. **Oráculo de verificación en proceso APARTE:** [`CroatiaControlLtd/asterix`](https://github.com/CroatiaControlLtd/asterix)
+   (**GPL-2.0**, 216★, firmado por un ANSP) ejecutado como **binario separado** tras una frontera de proceso
+   (tubería o socket), comparando su salida con la del decodificador permisivo sobre las mismas tramas.
+   📌 **Ejecutar un GPL como PROCESO SEPARADO y comparar salidas es diferencial de prueba, no obra derivada.**
+   Esto da **cobertura de categorías del ANSP sin contagiar el producto** — es el truco central de la receta.
+4. **Banco de regresión:** [`DGAC/asterix-tool`](https://github.com/DGAC/asterix-tool) (**GPL-3.0**), de la
+   autoridad civil francesa, **como tercer juez** en el mismo esquema de proceso separado. **Que el tercer
+   juez sea un Estado es lo que convierte la cobertura en argumento de propuesta.**
+
+⚠️ **Lo que esta receta NO resuelve y se dice:** si el producto necesita **cobertura de categorías que sólo
+implementa el lado GPL**, la frontera de proceso deja de bastar para la funcionalidad (no para la licencia) y
+hay que **implementar esas categorías contra la especificación BSD**. Eso es trabajo real y se presupuesta.
+
+### `P75-2` — Receta de MANTENIMIENTO/DOCUMENTACIÓN: agente sobre S1000D con el 60 % del ecosistema sin licencia
+
+**Problema de encargo:** una aerolínea u OEM quiere consulta en lenguaje natural sobre manuales S1000D.
+**El 60 % del plano no tiene fichero de licencia**, así que la receta se construye SÓLO sobre el 30 % permisivo.
+
+1. **Validación y reglas de negocio:** [`Docuneering/S1000D-BREX-to-Schematron`](https://github.com/Docuneering/S1000D-BREX-to-Schematron)
+   (**Apache-2.0 canónico, 11.350 B → 10.041 B `7fda3602fdf5`**). Convierte el **BREX** del cliente —que es
+   donde vive su dialecto de S1000D— en **Schematron** ejecutable. 📌 **Es la pieza más infravalorada del
+   plano: convierte una regla de negocio escrita en norma en una aserción comprobable por máquina.**
+2. **Superficie de agente:** [`i2oss/s1000d-mcp`](https://github.com/i2oss/s1000d-mcp) (**MIT**, 1.069 B →
+   1.020 B `fe2a9817987f`) como **servidor MCP** sobre el CSDB. Es el **único agente del censo entero que
+   habla una norma de aviación** en vez de una API de OTA.
+3. **Autoría y lenguaje controlado:** [`HendrikLuedemann/S1000D-STE100-Tool-Suite`](https://github.com/HendrikLuedemann/S1000D-STE100-Tool-Suite)
+   (**MIT**) para **STE100** (inglés técnico simplificado). **Encaja exactamente con el LLM**: STE100 es un
+   vocabulario cerrado, luego sirve de **verificador determinista de la salida generada** — el modelo redacta,
+   STE100 falla la redacción que se sale del vocabulario. **Es un *grader*, no un adorno.**
+4. **Edición asistida:** [`oxygenxml/S1000D`](https://github.com/oxygenxml/S1000D) (**Apache-2.0**, variante
+   `{}` del apéndice — misma licencia, fichero distinto; ver `repos/foundations.md` hallazgo 2).
+
+⚠️ **Vigilar, no incorporar aún:** [`shuji-bonji/s1000d-stack`](https://github.com/shuji-bonji/s1000d-stack)
+(push **2026-12-14**) une MCP y S1000D y **no tiene fichero de licencia**. Si lo añade permisivo, sustituye a
+los pasos 2 y 4 de golpe. **Hoy no se toca.**
+
+### `P75-3` — La PUERTA DE LICENCIA DE CUATRO LOCUS, como código y heredable
+
+Esta pasada encontró **cuatro sitios distintos** donde vive una declaración de licencia, **y los cuatro
+pueden discrepar**. Una puerta que mire sólo uno se equivoca de forma predecible:
+
+| locus | ejemplo medido esta pasada | qué dice | veredicto real |
+| --- | --- | --- | --- |
+| **fichero** | `Docuneering/…-BREX` | Apache-2.0, 11.350 B | ✅ correcto |
+| **insignia de API** | `wcampbell0x2a/asterix-rs` | `MIT` | ✅ correcto **por casualidad** (no hay fichero) |
+| **manifiesto de paquete** | `wcampbell0x2a/asterix-rs` → `Cargo.toml` | `license = "MIT"` | ✅ **el locus que decide** aquí |
+| **README / web** | `yealexchen/flyai` | «fully open source under the MIT license» | 🔴 **FALSO**: no hay fichero |
+
+**Procedimiento, en este orden y sin saltarse pasos:**
+
+1. **Puerta de existencia:** `gh api search/repositories -f q="repo:OWNER/NAME"`. **Un 422 NO es inexistencia**
+   — obligación 5, cobrada dos pasadas seguidas: `yealexchen/flyai` dio 422 y **está vivo**. Confirmar con
+   `git ls-remote` antes de escribir «no existe». Esta pasada: **2 de 11 candidatos NO existen** y no se escriben.
+2. **Leer el fichero por BYTES** en `raw.githubusercontent.com`, **6 nombres × 2 ramas**
+   (`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`, `LICENCE`, `license` × `main`, `master`).
+3. **Si no hay fichero, NO escribir «sin licencia»:** mirar **manifiesto** (`Cargo.toml`, `package.json`,
+   `pyproject.toml`, `pom.xml`) y luego **README** — y, si aparece en README, **leer si trae riders no-OSI**
+   (la lección de `healthcare` c44: *No Clinical Use / No Commercial Use* junto a «GNU-GPL»).
+4. **Normalizar y comparar contra el anclaje de la flota** (normalizador v20, `compose/patterns.md:7982`):
+   **MIT ⇒ 1.020 B / `fe2a9817987f`** (esta pasada: **7 de 7**, desde un rango crudo **1.063–1.099 B**, más
+   ancho que el 1.068–1.092 B de la pasada 54); **Apache-2.0 canónico ⇒ 10.041 B / `7fda3602fdf5`**.
+5. 🔴 **Si la longitud coincide y el hash NO, es FICHERO distinto, no LICENCIA distinta.** Localizar el byte y
+   **leerlo** antes de levantar alarma: esta pasada la diferencia entre `oxygenxml` y el canónico eran **dos
+   bytes del apéndice (`[]` contra `{}`) y es jurídicamente nula.**
+6. 🔴 **Si la longitud NO coincide, alinear por palabras y contar REGIONES divergentes**, no bytes.
+   `TelivityAI/haip`: **4 regiones, similitud 0,9709** ⇒ Apache-2.0 **en sustancia**, con el apéndice ausente
+   (525 B) y **una palabra alterada en texto operativo** (`those` → `any`). **Eso se escala a letrado; un
+   recuento de bytes a secas lo habría escalado a «licencia desconocida» o lo habría pasado por alto entero.**

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -5685,3 +5685,40 @@ asignable.** `gh api users/{login}` sigue **DENEGADO** (*«sessions are bound to
 repositories»*), **novena pasada consecutiva**, así que el perfil del dueño no es legible y **no se les
 atribuye región por el nombre**. El brazo entero del plano queda **SIN UBICAR**, y eso es el coste de la
 regla, pagado a la vista.
+
+---
+
+## Añadido pasada 75 (2026-12-17) — agentes de viaje verificados por BYTES, y los dos que NO se pueden usar
+
+**Canal y denominador declarados:** 11 candidatos salidos de `WebSearch`, pasados los 11 por la puerta de
+existencia (`repo:` y, ante 422, `git ls-remote`). **2 de 11 NO EXISTEN** y no se escriben: `carlyrichmond/context-engineering-travel-planner`
+y `minical/minical` (ambas puertas de acuerdo). **1 de 11 dio 422 en la API y resultó VIVO** por `ls-remote`
+(`yealexchen/flyai`) — **obligación 5 cobrada por segunda pasada seguida**. Quedan **9 filas reales**; no se rellena.
+
+| Agente | Repo | Licencia **leída por bytes** | ★ | Último push | Para qué sirve |
+| --- | --- | --- | --- | --- | --- |
+| ai-travel-agent | [nirbar1985/ai-travel-agent](https://github.com/nirbar1985/ai-travel-agent) | **MIT** (1.066 B → 1.020 B `fe2a9817987f`) | 813 | 2025-08-21 | Agente de itinerario sobre **LangGraph**; el más estrellado del plano y el más antiguo |
+| wander-agent | [virajmishra1/wander-agent](https://github.com/virajmishra1/wander-agent) | **MIT** (1.069 B → 1.020 B `fe2a9817987f`) | 10 | 2026-10-04 | **Servidor MCP** de viaje con 66 herramientas — el que mejor encaja como pieza, no como app |
+| s1000d-mcp | [i2oss/s1000d-mcp](https://github.com/i2oss/s1000d-mcp) | **MIT** (1.069 B → 1.020 B `fe2a9817987f`) | 1 | 2026-10-05 | **MCP para S1000D** — el único agente del censo que habla una NORMA de aviación, no una API de OTA |
+| awesome-llm-apps (`ai_travel_agent`) | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | **Apache-2.0** | 148.289 | 2026-12-11 | Ejemplo de agente de itinerario con salida **ICS**; sirve de plantilla, no de producto |
+| s1000d-stack | [shuji-bonji/s1000d-stack](https://github.com/shuji-bonji/s1000d-stack) | 🔴 **SIN FICHERO DE LICENCIA** (5 nombres, rama `main`) | 2 | **2026-12-14** | Pila MCP + S1000D, empujada hace **3 días**; lo más fresco del plano y legalmente inservible hoy |
+| TravelAI | [1216-dev/TravelAI](https://github.com/1216-dev/TravelAI) | 🔴 **SIN FICHERO** | 0 | 2025-12-01 | Multiagente con itinerario en PDF y exportación de calendario |
+| trip-assistant | [fab-codes/trip-assistant](https://github.com/fab-codes/trip-assistant) | 🔴 **SIN FICHERO** | 1 | 2026-02-21 | Asistente de viaje mínimo |
+| FlyAI | [yealexchen/flyai](https://github.com/yealexchen/flyai) | 🔴 **SIN FICHERO** — ⚠️ **las fuentes web lo declaran «MIT»** | — | — | Asistente personal sobre **Fliggy MCP** (APAC). **El buscador lo recomendó primero y su licencia es la peor documentada del censo** |
+| voyagio | [szilrdmate/voyagio](https://github.com/szilrdmate/voyagio) | 🔴🔴 **CC BY-NC-ND 4.0** (17.528 B, leído) | — | — | ⛔ **NO INCORPORABLE: NonCommercial *y* NoDerivatives.** Ni se puede vender ni se puede modificar |
+
+🔴 **EL HALLAZGO DE HIGIENE DE LA PASADA, Y VA CONTRA EL BUSCADOR, NO CONTRA LOS AUTORES.** De las 9 filas
+reales, **5 no tienen fichero de licencia y 1 es CC BY-NC-ND**. Es decir: **6 de 9 agentes de viaje de este
+censo NO son incorporables hoy**, y **el que las fuentes web nombraron primero y describieron como
+«fully open source under the MIT license» (`flyai`) no tiene fichero de licencia en ninguna de las dos ramas
+bajo seis nombres.** 📌 **La afirmación de licencia de un buscador, de un directorio de agentes o de un
+README NO es la licencia. Sólo los bytes lo son** — decimoctava pasada consecutiva en que esta regla caza algo.
+
+✅ **CONSTANTE MIT, SÉPTIMA INDUSTRIA Y AGUANTA — Y EL RANGO CRUDO SE ENSANCHA.** Los 7 ficheros MIT leídos
+esta pasada (4 de este fichero y 3 del plano de `repos/foundations.md`) dan **1.020 B / `fe2a9817987f` en
+7 de 7**, desde un rango crudo de **1.063–1.099 B**. 📌 **Ese rango es MÁS ANCHO por los dos extremos que el
+1.068–1.092 B que la pasada 54 publicó con 8 ficheros**: `mengps/AsterixParser` (1.063 B) baja el suelo y
+`vitorafsr/asterixed` (1.099 B, con título «The MIT License» que la cláusula 2 retira) sube el techo.
+**La constante no se debilita cuando el rango crudo se ensancha: se refuerza, porque el normalizador absorbe
+36 B más de variación que la última vez que se midió.** Denominador declarado y NO inflado: **7 ficheros, se
+puntúa 7/7, no se simula un 10.**

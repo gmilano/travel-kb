@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -13,6 +13,30 @@ updated: 2026-12-16
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
 
+
+## 2026-12-17 — pasada 75: el buscador recomendó primero el agente PEOR licenciado del censo, y «open source» era una afirmación de su README
+
+**Censo de agentes de viaje, 11 candidatos, denominador y unidad (repositorios) declarados:** 2 **no existen**
+(`carlyrichmond/context-engineering-travel-planner`, `minical/minical` — ambas puertas de acuerdo, no se
+escriben), 1 dio **422 en la API y resultó VIVO** por `ls-remote` (`yealexchen/flyai`), 9 filas reales.
+
+🥇 **EL HALLAZGO SEMANAL ES UNA DISCREPANCIA ENTRE LA WEB Y LOS BYTES.** `yealexchen/flyai` fue el **primer
+resultado** de la consulta genérica y la fuente lo describió como *«fully open source under the MIT license»*.
+**No tiene fichero de licencia bajo 6 nombres en `main` ni en `master`.** De las 9 filas reales del censo,
+**5 no tienen fichero y 1 es CC BY-NC-ND 4.0** (`szilrdmate/voyagio`, 17.528 B leídos: NonCommercial **y**
+NoDerivatives) ⇒ **6 de 9 agentes de viaje NO son incorporables hoy.**
+
+📌 **Lo nuevo no es que haya repos sin licencia —eso ya es constante de flota— sino que el CANAL DE
+DESCUBRIMIENTO está sesgado en contra del dato legal: el buscador premia el README, y el README es
+exactamente el locus que miente.** El único agente del censo que habla una **norma** en vez de una API de OTA
+(`i2oss/s1000d-mcp`, MIT por bytes) apareció **último** y con 1★.
+
+**Lo mejor incorporable de la semana, por si el encargo entra mañana:** `virajmishra1/wander-agent`
+(**MIT** 1.069 B → 1.020 B `fe2a9817987f`, 66 herramientas MCP, push 2026-10-04) como **pieza**, y
+`nirbar1985/ai-travel-agent` (**MIT**, 813★) como referencia de arquitectura LangGraph. **Lo más fresco
+—`shuji-bonji/s1000d-stack`, empujado el 2026-12-14, hace tres días— es legalmente inservible hoy** por no
+tener fichero, y es el que más conviene vigilar: si su dueño añade licencia permisiva, pasa a ser el puente
+MCP↔S1000D de referencia.
 
 ## 2026-12-16 — pasada 74: la señal *ex ante* que la 73 nominó NO EXISTE para este dueño, y la causa no es que sea débil sino que **11 de 12 primeros commits son un formulario web**
 

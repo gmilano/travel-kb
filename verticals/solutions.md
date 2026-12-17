@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -3406,3 +3406,53 @@ midió en la suya: el patrón se confirma en una TERCERA industria.**
 ⚠️ **Hueco declarado, con su denominador:** **ninguna de las 5 plataformas es de origen LATAM o APAC**
 (0 de 5, unidad = plataformas). No se afirma que no existan: se afirma que **este censo, por estos canales,
 no las encontró**, y el control intra-región que sí disparó está en `intel/market.md` de esta misma pasada.
+
+---
+
+## Añadido pasada 75 (2026-12-17) — las dos plataformas hoteleras reales, y la mejor licenciada tiene la licencia MODIFICADA
+
+**Denominador declarado:** 5 plataformas verticales candidatas salidas de `WebSearch`; **1 no existe**
+(`minical/minical`, ambas puertas de acuerdo) y no se escribe; **2 quedan verificadas por bytes** y se
+publican; 2 (`Kamra-PMS`, `jomres`) se nombran sin fila porque no se les leyó el fichero esta pasada —
+**ausencia de medición, no medición de ausencia**.
+
+| Plataforma | Repo | Licencia **leída por bytes** | ★ | Último push | Qué es y qué permite encima |
+| --- | --- | --- | --- | --- | --- |
+| **QloApps** | [Qloapps/QloApps](https://github.com/Qloapps/QloApps) | **OSL-3.0** (10.365 B `6cec3dc6871d`, leído) | **14.647** | 2026-12-15 | PMS + motor de reserva + web, sobre PrestaShop. **El Odoo de la hostelería**: vivo, enorme y con push de anteayer |
+| **HAIP** | [TelivityAI/haip](https://github.com/TelivityAI/haip) | ⚠️ **Apache-2.0 MODIFICADA** (10.760 B → 9.516 B `d6c3cc1b0692`) | 67 | 2026-11-30 | PMS autoalojado: reservas, facturación y motor directo. **El único Apache del conjunto** |
+
+### 🔴🔴 HALLAZGO — EL ACTIVO MÁS ATRACTIVO DEL CONJUNTO ES EL QUE PEOR SOSTIENE SU PROPIA LICENCIA
+
+`TelivityAI/haip` es, sobre el papel, **exactamente** lo que un encargo de hostelería quiere: PMS autoalojado,
+Apache-2.0, mantenido (push 2026-11-30). **Leído por bytes, su fichero no es Apache-2.0 canónico.**
+Normaliza a **9.516 B** contra los **10.041 B** del canónico: **525 B de menos**. Diferencia alineada palabra a
+palabra contra el canónico de `Docuneering`: **1.472 palabras contra 1.554, similitud 0,9709, y exactamente
+4 regiones divergentes**:
+
+| # | región | canónico | `haip` | lectura |
+| --- | --- | --- | --- | --- |
+| 1 | §1 Definiciones | «submitted to Licensor» | «submitted to **the** Licensor» | cosmética |
+| 2 | §1 Definiciones | (sin artículo) | «**the**» | cosmética |
+| 3 | texto operativo | «**those**» | «**any**» | ⚠️ **una palabra, en texto OPERATIVO** |
+| 4 | **APÉNDICE COMPLETO** | «APPENDIX: How to apply the Apache License…» | **AUSENTE** | **82 palabras / 525 B** |
+
+🟢 **Veredicto honesto, y es mayormente bueno:** el apéndice ausente **no altera los términos** —es la plantilla
+de «cómo aplicar esta licencia a tu obra»— y replica exactamente el patrón que `healthcare` c44 midió en
+`rayc0/iddsi-open` (**983 B de menos = apéndice ausente, términos intactos**). Con 0,9709 de similitud,
+**`haip` es Apache-2.0 en sustancia y así se debe presupuestar.**
+
+🔴 **Y la reserva, que se publica igual de fuerte:** la sustitución **`those` → `any`** no está en el apéndice
+sino en el cuerpo operativo, y en Apache-2.0 el cuantificador `those` es el que **ACOTA** la concesión de
+patentes a las reivindicaciones necesariamente infringidas. Cambiarlo por `any` **ensancha** lo concedido.
+📌 **No es un defecto para el adoptante —un grant más ancho le favorece— pero convierte el fichero en una
+licencia NO ESTÁNDAR, y eso sí importa: un adoptante corporativo no puede marcar la casilla «Apache-2.0» en su
+inventario de terceros sin que alguien lea esas cuatro regiones.** ⇒ **Recomendación concreta: usable, con
+revisión de letrado de UNA PÁGINA, no de tres meses. Se declara que NO se pidió esa revisión en esta pasada.**
+
+⚠️ **QloApps es OSL-3.0 y eso NO es permisivo.** Los 14.647★ lo hacen el activo más tentador de la vertical y
+la licencia es **recíproca**: OSL-3.0 obliga a liberar las modificaciones **y** tiene cláusula de uso en red
+(§5, *External Deployment*), que es más agresiva que la GPL clásica para un SaaS. 📌 **Para un encargo de OTA o
+cadena hotelera en SaaS, OSL-3.0 es, en la práctica, la licencia MÁS restrictiva del conjunto de esta KB —
+más que la AGPL en percepción corporativa, por ser mucho menos conocida y por tanto más difícil de aprobar en
+un comité de arquitectura.** Las fuentes web la daban por «disputada / requiere revisión»; **los bytes la
+resuelven: es OSL-3.0, sin ambigüedad.**

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -12,6 +12,46 @@ updated: 2026-12-16
 > ciclo tienen contenido distinto.
 
 
+
+## 2026-12-17 — pasada 75: `adexp` es el PRIMER token de esta KB cuya cabeza es 30/30 ruido Y cuyo plano real tiene CERO implementaciones — las dos cosas a la vez
+
+**Censo de ruido, #638–#646, con denominador y unidad (repositorios):**
+
+| consulta | total | cabeza leída | en plano | lectura |
+| --- | --- | --- | --- | --- |
+| `asterix in:name` | **1.036** | 30 | **17** | 🟢 **56,7 % EN PLANO** |
+| `asterix radar in:name,description` | **24** | — | — | canal estrecho |
+| `adexp in:name` | **132** | 30 | **0** | 🔴 **30/30 FUERA** |
+| `adexp icao in:name,description` | **1** | 1 | **0** | ni siquiera implementa ADEXP |
+| `s1000d in:name` | **100** | 30 | **~30** | 🟢 token limpio |
+| `spec2000 in:name` | **6** | 6 | **0** | 🔴 **6/6 FUERA** (SPEC CPU2000) |
+| `ispec2200 in:name` | **0** | — | — | población vacía |
+
+🥇🥇🥇 **TITULAR, Y REFUTA UNA PREMISA QUE ESTA KB LLEVA DOS PASADAS CONSTRUYENDO: `ASTERIX` ES UN CÓMIC DE
+MASAS Y AUN ASÍ SU CABEZA ES MAYORITARIAMENTE EN PLANO.** Sellé en `75-P1` que ≥80 % estaría fuera, por
+analogía con `fixm` (100 % ruido) y `datex` (60 %). **Medido: 43,3 % fuera, 56,7 % DENTRO.** `75-P1` **FALLA**.
+
+📌 **Y la causa explica por qué la analogía era mala.** El ruido de `asterix` **no lo aporta el cómic**: lo
+aportan **`apache/asterixdb` y su satélite `asterixdb-hyracks`** (2 de 13 fuera de plano), más usos sueltos
+como nombre de producto. **Nadie llama a su repositorio como un personaje de tebeo; sí llaman a su base de
+datos `AsterixDB`.** ⇒ **Se confirma la ley de `healthcare` c44 —quien contamina un canal es el mayor
+producto de software ajeno que comparta la cadena— y se REFUTA el corolario que esta KB estaba a punto de
+asumir: que la FAMA CULTURAL de una palabra predice su ruido. No lo predice. Predice el ruido la existencia de
+un PRODUCTO DE SOFTWARE homónimo.** `Asterix` es famosísimo y limpio; `adexp` no lo conoce nadie y es 100 %
+ruido, porque `ADEx…` es el prefijo de la familia **ADExplorer / ADExport / ADExpiring** de Active Directory.
+
+🔴 **`adexp` estrena una categoría: ruido por PREFIJO, no por palabra.** Los 30 primeros son herramientas de
+Active Directory y un modelo de neurona (`adexpsim`, AdEx). **Ningún significado comparte raíz con el buscado**:
+la colisión es de los 5 primeros caracteres, no del término.
+
+🔴 **Y el segundo titular es el silencio: `spec2000` devuelve 6 repositorios y los 6 son suites de benchmark de
+CPU (SPEC CPU2000). `ispec2200` devuelve 0.** ⇒ **ATA Spec 2000 / iSpec 2200 —la norma de comercio electrónico
+de aviación más antigua en vigor— tiene CERO implementaciones abiertas**, mientras su hermana del mismo gremio
+(`S1000D`) tiene ~100. `75-P9` **ACIERTA**.
+
+**`org:asterix` — sonda declarada en el sobre y resuelta: 10/10 proyectos de electrónica de aficionado**
+(RGB-MatrixDriver, 8051, STM32, PIC32, AVR). **NO es EUROCONTROL.** El canal `org:` no sirve para este plano,
+como se predijo antes de mirarlo.
 
 ## 2026-12-16 — pasada 74: el peor ruido de token que esta KB ha medido — **`fixm` devuelve 4.897 repositorios y su cabeza de 30 es 30/30 FUERA DE PLANO**
 

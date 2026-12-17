@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -5878,3 +5878,106 @@ la insignia de la API.
 **el dato de referencia que todo el mundo usa no trae fichero de permiso** (opentraveldata). 📌 **Para un
 encargo: la ruta se embebe, el ADS-B se aísla detrás de un servicio, y el dato de referencia se usa con la
 atribución CC-BY que sólo está en la prosa de un README — eso último hay que escribirlo en el contrato.**
+
+---
+
+## Añadido pasada 75 (2026-12-17) — el plano ASTERIX/S1000D: 13 repos reales, y la licencia aquí NO es la ausencia sino el COPYLEFT
+
+**Plano declarado en el sobre antes de buscar:** normas hermanas de intercambio de datos aeronáuticos de un
+mismo organismo. **Virginidad medida sobre 74 pasadas: `ASTERIX` 0, `ADEXP` 0, `S1000D` 0, `Spec 2000` 0.**
+
+**Canal del censo decidido ANTES de contar (obligación 2):** `in:name` ancho + `in:name,description` estrecho,
+cabeza de 30 por ★, licencia **leída por bytes** en los 16 casos publicables.
+
+### Par A — EUROCONTROL: `ASTERIX` (vigilancia radar)
+
+| Repo | Licencia **por bytes** | ★ | Clase de dueño | Nota |
+| --- | --- | --- | --- | --- |
+| [CroatiaControlLtd/asterix](https://github.com/CroatiaControlLtd/asterix) | **GPL-2.0** (18.047 B) | 216 | **ANSP** (Croacia) | El de referencia del plano, y lo firma un proveedor de navegación aérea |
+| [OpenATSGmbH/jASTERIX](https://github.com/OpenATSGmbH/jASTERIX) | **GPL-3.0** (35.149 B) | 55 | proveedor | ASTERIX → JSON en C++ |
+| [zoranbosnjak/asterix-specs](https://github.com/zoranbosnjak/asterix-specs) | **BSD-3-Clause** (1.522 B, *Copyright 2019 KZPS*) | 40 | comunidad | **Las especificaciones en formato estructurado — la pieza más reutilizable del plano** |
+| [vitorafsr/asterixed](https://github.com/vitorafsr/asterixed) | **MIT** (1.099 B → 1.020 B `fe2a9817987f`) | 39 | comunidad | Codificador/decodificador |
+| [filipjonckers/asterix4py](https://github.com/filipjonckers/asterix4py) | **MIT** (1.071 B → 1.020 B `fe2a9817987f`) | 27 | comunidad | Python puro, sin dependencias |
+| [wcampbell0x2a/asterix-rs](https://github.com/wcampbell0x2a/asterix-rs) | ⚠️ **MIT declarado SÓLO en `Cargo.toml`** — **sin fichero** (6 nombres × 2 ramas) | 15 | comunidad | Rust; ver el hallazgo del tercer locus más abajo |
+| [zoranbosnjak/asterix-tool](https://github.com/zoranbosnjak/asterix-tool) | **BSD-3-Clause** (1.522 B `c1b0af384d5b`, *KZPS*) | 14 | comunidad | Herramienta de proceso |
+| [zoranbosnjak/asterix-libs](https://github.com/zoranbosnjak/asterix-libs) | **BSD-3-Clause** (1.510 B `e489a9cb1fe9`, *Copyright 2024 Zoran Bošnjak*) | 8 | comunidad | Bibliotecas |
+| [mengps/AsterixParser](https://github.com/mengps/AsterixParser) | **MIT** (1.063 B → 1.020 B `fe2a9817987f`) | 8 | comunidad | **APAC** — Asterix报文解析器 |
+| [DGAC/asterix-tool](https://github.com/DGAC/asterix-tool) | **GPL-3.0** (35.147 B) | 6 | 🥇 **AUTORIDAD ESTATAL** | **La Dirección General de Aviación Civil francesa publica código ASTERIX** |
+
+### Par B — ATA/A4A + ASD/AIA: `S1000D` (publicaciones técnicas)
+
+| Repo | Licencia **por bytes** | ★ | Nota |
+| --- | --- | --- | --- |
+| [oxygenxml/S1000D](https://github.com/oxygenxml/S1000D) | **Apache-2.0** (11.325 B → 10.041 B **`d632af852fdf`**) | 15 | ⚠️ **misma longitud normalizada que el canónico y HASH DISTINTO** — ver abajo |
+| [Docuneering/S1000D-BREX-to-Schematron](https://github.com/Docuneering/S1000D-BREX-to-Schematron) | **Apache-2.0** (11.350 B → 10.041 B **`7fda3602fdf5`**) | 8 | BREX → Schematron; **reproduce el canónico de la pasada 54** |
+| [HendrikLuedemann/S1000D-STE100-Tool-Suite](https://github.com/HendrikLuedemann/S1000D-STE100-Tool-Suite) | **MIT** (1.073 B → 1.020 B `fe2a9817987f`) | 4 | Herramientas STE100 (inglés técnico simplificado) |
+
+### 🥇🥇🥇 HALLAZGO 1 — LA LICENCIA MODAL DEL PLANO NO ES LA MISMA EN LAS DOS HERMANAS, Y ESO DECIDE EL PRESUPUESTO
+
+**Denominadores separados, con su unidad (repositorios de la cabeza de 30):**
+
+| plano | permisiva (MIT/BSD/Apache) | copyleft (GPL/LGPL) | **sin fichero** | denominador |
+| --- | --- | --- | --- | --- |
+| **ASTERIX** (en plano) | **8 / 17 = 47,1 %** | **7 / 17 = 41,2 %** | 2 / 17 = 11,8 % | 17 en plano de 30 leídos |
+| **S1000D** | 9 / 30 = 30,0 % | 1 / 30 = 3,3 % | **18 / 30 = 60,0 %** | 30 leídos, ~30/30 en plano |
+
+📌 **Las dos hermanas fallan por motivos OPUESTOS y el saneamiento cuesta distinto.** En **ASTERIX** el
+problema es **jurídico-arquitectónico**: el 41 % es GPL y los dos activos mejor mantenidos —el del ANSP croata
+y el de la autoridad francesa— son **GPL-2.0 y GPL-3.0**, de modo que un producto propietario encima obliga a
+separación de procesos, no a reescritura. En **S1000D** el problema es **documental**: el 60 % no tiene
+fichero y sólo hay **un** repositorio copyleft en 30. 🔴 **La constante de `healthcare` c44 (81,3 % sin
+fichero) NO es una ley de la flota: aquí se cumple en una hermana (60 %) y se incumple en la otra (11,8 %),
+con los dos planos en la misma industria, el mismo año y el mismo gremio.** `75-P7` ACIERTA (≥40 %) y
+`75-P1` FALLA en la dirección contraria — las dos cosas se publican.
+
+### 🥇🥇🥇 HALLAZGO 2 — DOS FICHEROS APACHE CON LA MISMA LONGITUD NORMALIZADA Y DISTINTO HASH, BAJO UNA SOLA REGLA
+
+`compose/patterns.md:8024` selló que *«la longitud no confirma la implementación»* comparando **dos reglas de
+normalización distintas** (`join="\n"` contra `join=" "`: 1.020 B las dos, hash distinto). **Esta pasada lo
+replica en una forma ESTRICTAMENTE MÁS FUERTE: dos FICHEROS REALES, UNA SOLA REGLA, misma longitud, hash
+distinto.** `oxygenxml/S1000D` y `Docuneering/S1000D-BREX-to-Schematron` normalizan ambos a **10.041 B** y dan
+`d632af852fdf` contra `7fda3602fdf5`.
+
+**La diferencia, localizada al byte 9.170 de 10.041 y publicada entera:** en el apéndice *«How to apply the
+Apache License»*, el canónico escribe `enclosed by brackets "[]"` y `oxygenxml` escribe
+`enclosed by brackets "{}"`. **Dos bytes, `[]` contra `{}`, y como ambos pares miden 2 caracteres la longitud
+no se mueve.**
+
+🔴 **Y AQUÍ VA EL MATIZ QUE IMPIDE SOBRELEER EL HALLAZGO, PORQUE ES UN HALLAZGO SOBRE EL INSTRUMENTO Y NO
+SOBRE EL DERECHO: las dos son Apache-2.0 y la diferencia es COSMÉTICA.** `{}` es la grafía del borrador
+antiguo del apéndice. ⇒ 📌 **Un hash distinto prueba FICHERO DISTINTO, no LICENCIA DISTINTA. Hay tres estados,
+no dos: (1) misma licencia y mismos bytes, (2) misma licencia y bytes distintos, (3) licencia distinta.
+Confundir (2) con (3) genera alarmas falsas de cumplimiento; confundir (2) con (1) —que es lo que hace un
+censo SÓLO por longitud— borra la diferencia.** El par (longitud, hash) distingue (1) de (2); **sólo leer el
+texto distingue (2) de (3).**
+
+### 🥇🥇 HALLAZGO 3 — REFUTADA UNA OBLIGACIÓN HEREDADA: LA LONGITUD **NO** ES CONSTANTE DENTRO DE UN DUEÑO
+
+La obligación 8 venía cerrada *«con su mecanismo»* (`§565`): *«dentro de un dueño la longitud es **constante
+por construcción**»*. **Es FALSO, y el contraejemplo estaba en la cabeza de este mismo plano.** El dueño
+`zoranbosnjak` publica **tres** repositorios ASTERIX con licencia BSD-3-Clause y **dos ficheros distintos**:
+
+| repo del mismo dueño | longitud | `sha256₁₂` | titular del copyright |
+| --- | --- | --- | --- |
+| `asterix-specs` | 1.522 B | `c1b0af384d5b` | **KZPS**, 2019 |
+| `asterix-tool` | 1.522 B | `c1b0af384d5b` | **KZPS**, 2019 |
+| `asterix-libs` | **1.510 B** | **`e489a9cb1fe9`** | **Zoran Bošnjak**, 2024 |
+
+📌 **El mecanismo real no es «un dueño ⇒ una longitud», sino «un TITULAR DE COPYRIGHT y un AÑO ⇒ una
+longitud»**, y un mismo dueño puede sostener dos titulares a la vez —aquí una empresa (KZPS) y una persona—
+separados por cinco años. **La obligación 8 se reescribe en §13 y se publica el fallo: n = 3 repositorios de
+UN dueño bastan para refutarla, y estaban a la vista en la primera cabeza leída.**
+
+### 🥇🥇 HALLAZGO 4 — TERCER LOCUS DE LICENCIA, NUEVO EN ESTA INDUSTRIA: EL MANIFIESTO DEL EMPAQUETADOR
+
+`healthcare` c44 descubrió el estado *«declarada sólo en prosa (README) con riders no-OSI»*.
+**`wcampbell0x2a/asterix-rs` aporta un CUARTO: declarada sólo en el MANIFIESTO DE PAQUETE.** No tiene fichero
+de licencia bajo **6 nombres × 2 ramas** (la rama es `master`; `main` da 404), su insignia dice **MIT**, y
+`Cargo.toml` dice `license = "MIT"`.
+
+🟢 **Y a diferencia del caso de `healthcare`, éste SÍ es incorporable.** La declaración en `Cargo.toml` es la
+que crates.io publica y la que el ecosistema Rust trata como vinculante: **es una concesión real, no un
+adorno**. ⇒ 📌 **La lección NO es «sin fichero ⇒ no usable» sino «sin fichero ⇒ hay que buscar el locus».
+Cuatro loci conocidos ya: fichero · README · manifiesto de paquete · insignia de la API — y los cuatro pueden
+discrepar.** Un censo de ficheros lee `asterix-rs` como sin licencia y se equivoca; uno de insignias lo lee
+como MIT y acierta **por casualidad**, porque la insignia también acierta cuando el README miente.
