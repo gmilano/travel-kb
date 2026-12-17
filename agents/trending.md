@@ -14,6 +14,45 @@ updated: 2026-12-17
 
 
 
+## 2026-12-17 — pasada 76: el token `ais` es 29/30 ruido, y el contaminante es **el prefijo `AI` de esta propia flota**
+
+**Censo de ruido #232 — el peor contaminante estructural que esta KB ha medido, porque es ENDÓGENO.**
+`ais in:name` = **83.233 repositorios**. Leída la **cabeza de 30 por estrellas**, **29 NO son AIS marítimo**:
+son `AI` + `S`.
+
+| # | Repo | ★ | Qué es realmente |
+|---|---|---|---|
+| 1 | `Infrasys-AI/AISystem` | 18.286 | **AI** System — chips, compiladores, inferencia |
+| 2 | `andrewyng/aisuite` | 16.480 | **AI** Suite — interfaz unificada de proveedores LLM |
+| 3 | `beenuar/AiSOC` | 9.061 | **AI** SOC — centro de operaciones de seguridad |
+| 4 | `Tencent/GameAISDK` | 2.738 | **AI** SDK de videojuegos |
+| 8 | `nateherkai/AIS-OS` | 2.032 | **AI** OS — *«starter kit for Claude Code and Codex»* |
+| 10 | `NVIDIA/aistore` | 1.985 | **AI** Store — almacenamiento escalable |
+| **17** | **`jvde-github/AIS-catcher`** | **829** | 🥇 **EL ÚNICO AIS MARÍTIMO DE LOS 30** |
+
+⇒ 🥇🥇🥇 **CLASE DE MINA NUEVA PARA LA FLOTA, Y ES LA MÁS PELIGROSA QUE EXISTE AQUÍ: EL PREFIJO DEL PROPIO
+BOOM.** No es marca (`#113`), ni handle de dueño, ni palabra corriente (`#109 ERA`), ni negocio ficticio
+(`retail` 59), ni cognado jurídico, ni token de calendario. Es **`AI` seguido de cualquier letra**, y el
+contaminante es **exactamente aquello de lo que trata esta KB**. 🔴 **`AIS-OS` (2.032★) es un kit de agentes
+para Claude Code: un censo de «agentes de viaje» que no leyera sus filas lo habría compilado como agente de
+`travel`, y habría sido literalmente un agente — del tipo equivocado.**
+
+📌 **LA LEY, y es operativa para toda la flota: en una KB de IA, cualquier token de 2–4 letras que EMPIECE por
+`AI` está contaminado por construcción, y el límite de palabra NO lo arregla porque `AIS` ES una palabra
+completa en `AIS-OS`, `AIStore` y `AISystem`. Los únicos discriminadores son la CO-OCURRENCIA TEMÁTICA
+(`vessel|marine|maritime|NMEA|AIVDM`) y LEER LA CABEZA.** Tokens de riesgo inmediato para las KB hermanas:
+`AIS`, `AIM`, `AIP`, `AIR`, `AID`, `AIT`, `AIX` — **`AIP` y `AIR` son además términos aeronáuticos reales
+dentro de esta misma industria**, así que el choque es `travel` contra `travel`.
+
+**La razón, con su cota declarada (obligación 16, y la rama indecidible NO se disparó):** `ais in:name`
+**83.233** frente a la población marítima realmente medida **209** ⇒ **398×**. El denominador **no es 0**,
+luego la razón **está definida** y la rama `INDECIDIBLE` pre-declarada en el sobre **no aplica**.
+
+**Tokens LIMPIOS del mismo plano, por contraste (y es lo que salva el censo):** `aivdm` **7** (100 % en plano,
+**los 7 leídos uno a uno**), `ais-catcher` **14**, `rtl-ais` **21**, `aishub` **41**.
+🥇 **La sonda triple de `retail` #11 —etiqueta + vocabulario de práctica + acrónimo del organismo— se cobra
+aquí su caso más extremo: la ETIQUETA da 83.233 y el VOCABULARIO DE PRÁCTICA da 7. Factor 11.890×.**
+
 ## 2026-12-17 — pasada 75: el buscador recomendó primero el agente PEOR licenciado del censo, y «open source» era una afirmación de su README
 
 **Censo de agentes de viaje, 11 candidatos, denominador y unidad (repositorios) declarados:** 2 **no existen**

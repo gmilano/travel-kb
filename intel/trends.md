@@ -15094,3 +15094,182 @@ propio sello**: toda razón que se prediga aquí **declara su cota**.
   NOVENA pasada sin poder ubicar por perfil de dueño.** **El más instructivo es `G75-6`: una contradicción
   regulatoria chilena que se PUBLICA sin resolver, porque promediar dos fuentes que se contradicen fabrica un
   dato que ninguna de las dos sostiene.**
+
+## 567. 🔴 LA NUMERACIÓN GLOBAL DE ESTE FICHERO SE ROMPIÓ EN LA PASADA 75 — 2026-12-17, pasada 76
+
+**Medido, no recordado:** el máximo de `^## [0-9]+\.` en este fichero era **566** (`## 566. Marcador del sobre
+74`, línea 14809). **La pasada 75 escribió `## 0.` … `## 6.`** —**SIETE** secciones, no seis— y reinició la serie que la 53
+declaró **GLOBAL Y CONTIGUA**. ⚠️ **El `## 0.` no se vio al leer: apareció sólo al MEDIR la secuencia, y es la
+razón por la que esta pasada convierte la comprobación en código** (`compose/pasada76_puerta.py`, NUEVO 10:
+**la primera comprobación de esta KB sobre un CONTADOR y no sobre un contenido**). ⇒ **Esta pasada REANUDA en
+567** y deja constancia, porque un índice global con un tramo `0–6` incrustado es irrecuperable sin leer
+fechas. 📌 **Obligación nueva para la 77: antes de escribir la primera cabecera,
+`grep -oE '^## [0-9]+\.' intel/trends.md | grep -oE '[0-9]+' | sort -n | tail -1`. Cuesta un comando, la 75 no
+lo corrió, y ahora la puerta lo corre sola: el tramo de la 75 queda declarado como EXCEPCIÓN CONOCIDA y
+cualquier reinicio NUEVO rompe la puerta.**
+
+## 568. 🥇🥇🥇 `R76-1`: LA NOMINACIÓN DE LA 75 SE CONTESTA — GANA **(C3)**, EL AFICIONADO, Y GANA POR MASA DE ESTRELLAS — 2026-12-17, pasada 76
+
+La 75 preguntó **qué CLASE de consumidor produce el ecosistema**: **(C1)** el regulado obligado, **(C2)** el
+proveedor de herramienta, **(C3)** el aficionado con acceso al dato. Rama indecidible **(a)** —hacían falta
+**≥2 planos con las tres clases a la vez**— **NO se disparó**: AIS (nuevo) y ADS-B (ya en esta KB) las tienen.
+
+**Censo de clase sobre 209 repos del plano, asignado SÓLO por lo escrito en el repositorio (`G75-1` sigue
+vivo: `gh api users/{login}` denegado, DÉCIMA pasada):**
+
+| Clase | Repos | % | Estrellas | Concesión de licencia |
+|---|---|---|---|---|
+| **(C1)** regulado / regulador | **1** | **0,5 %** | **2** | **0/1 = 0 %** |
+| **(C2)** proveedor de herramienta | 33 | 15,8 % | 486 | 10/33 = 30 % |
+| **(C3)** aficionado con acceso al dato | **17** | 8,1 % | **1.048** | **6/17 = 35 %** |
+| sin clase asignable | 158 | 75,6 % | 592 | 44/158 = 28 % |
+
+🥇 **(C3) es el 8,1 % de los repos y el 47 % de TODA la masa de estrellas del plano, tiene la tasa de concesión
+MÁS ALTA de las tres clases, y firma la fila 1 absoluta (`AIS-catcher`, 829★).**
+
+🔴 **Y el único (C1), LEÍDO, no es un (C1).** `EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer` entró en la
+clase porque su texto nombra a Rijkswaterstaat; su README dice que **envuelve geometría oficial de RWS** y que
+**necesita un relé porque el servicio del Estado no manda CORS**. ⇒ **El (C1) real del plano es CERO, y el
+clasificador sólo lo supo porque se leyeron las filas en vez de contarlas** — por **19.ª** pasada consecutiva
+la obligación 3 caza algo.
+
+📌 **LA LEY, que es lo que se nominó (la ley, no el ejemplo): EL EMISOR DE LA NORMA NO PRODUCE ECOSISTEMA. LO
+PRODUCE QUIEN PUEDE CAPTURAR LA SEÑAL SIN CONTRATO. SOLAS V/19 obliga al buque a EMITIR, y esa obligación crea
+una señal en abierto que cualquiera con un receptor de ~20 € puede recibir — y el ecosistema nace AHÍ, no en
+el regulador ni en el obligado.** La obligación de emitir es lo que fabrica el bien común; **el regulador se
+limita a imponerla y luego no publica nada**.
+
+## 569. 🥇🥇🥇 `R76-2`: LA CELDA NOMBRADA POR ADELANTADO ESTÁ OCUPADA, Y ACOTA (C1) Y (C2) — 2026-12-17, pasada 76
+
+La nominación fijó una celda **antes de medir**: *«una norma con ecosistema sostenido SÓLO por aficionados,
+sin regulado ni proveedor»*, con su consecuencia pre-declarada —**si aparece, (C1) y (C2) quedan acotadas; si
+no, no prueba ninguna»**. **AIS la ocupa**: (C1) = 0 real, y (C2) **publica pero no concede**.
+
+🔴 **(C2) es el hallazgo incómodo y hay que decirlo entero: `aisstream.io` publica 5 repositorios con 467★
+y los CINCO sin concesión en los CUATRO locus.** El proveedor usa GitHub como **documentación y escaparate**,
+no como aportación: su `ais-message-models` (30★) publica **las definiciones OpenAPI de todos sus modelos de
+datos** — es decir, **la forma del dato sí, el derecho a usarla no**.
+⇒ 📌 **(C2) INFLA EL RECUENTO Y NO APORTA SUSTRATO. Un censo que cuente repos de proveedor como ecosistema
+mide publicidad. La prueba de (C2) no es si publica: es si CONCEDE.**
+
+## 570. 🥇🥇 `R76-3`: LA SONDA TRIPLE SE COBRA SU CASO EXTREMO — 11.890× ENTRE LA ETIQUETA Y EL OFICIO — 2026-12-17, pasada 76
+
+`ais in:name` **83.233** · `aivdm in:name` **7**. **Factor 11.890×** para **el mismo plano**. Leída la cabeza
+de 30 de la etiqueta, **29 de 30 son `AI` + `S`** y el único marítimo está en el puesto **17**.
+⇒ **La sonda triple de `retail` (#11) no es una precaución: aquí es la diferencia entre medir un plano y medir
+el boom de la IA.** Censo completo en `agents/trending.md` (#232) y `repos/trending.md` (#233–#238).
+🥇 **Y el contraste que lo cierra: los 7 de `aivdm` son 7/7 EN PLANO, leídos uno a uno. El token preciso es
+pequeño y limpio; el token famoso es enorme y basura. Tercera industria que lo confirma.**
+
+## 571. 🥇🥇 `R76-4`: DOS ANCLAS DE LICENCIA, DOS REGLAS, UNA SOLA DOCUMENTADA — 2026-12-17, pasada 76
+
+**7 de 7** ficheros MIT nuevos → **1.032 B / `7c9b48b52dec`**, sobre 5 longitudes crudas. El ancla heredada
+(**1.020 B / `fe2a9817987f`**) **no la toca ninguno**. Localizado el byte divergente (obligación 7): **12 B
+en la posición 0, la cadena `MIT License `**. El ancla de la flota es `rust-lang/rust`, **que no lleva línea
+de título**; la plantilla del propio GitHub sí. **Texto operativo idéntico byte a byte.**
+🔴 **Efecto medido y en la dirección de ACUSAR A LIMPIOS: el ancla heredada produciría 7 divergencias y 0
+coincidencias sobre siete ficheros canónicos — 100 % de falsa alarma.**
+🥇 **Y el hallazgo de método, que vale más: la regla publicada en la 53 reproduce el ancla APACHE exactamente
+y NO la MIT. Las dos anclas de esta KB se hicieron con DOS reglas distintas y la prosa documenta una.**
+Comprobación cruzada: «quitar todo el espacio» reproduce el ancla Apache de `retail` (**8.641 B /
+`ddacef491153`**) ⇒ **las reglas de `travel` y `retail` quedan ambas identificadas y son distintas, como la 53
+sospechaba.** Detalle y tablas en `repos/foundations.md`.
+
+## 572. 🔎 `R76-5`: LATAM **NO** ES CERO, Y SÓLO SE VE PLEGANDO EL ACENTO — 2026-12-17, pasada 76
+
+`76-P9` predijo **0** repos LATAM en plano. **FALSIFICADA, y en la dirección útil.** Con los controles
+nativos **ASCII-plegados** (regla `retail` #12): `praticagem in:name` **16** y `trafico maritimo in:name`
+**8** ⇒ **el cero NO era de idioma y tampoco era cero**. Artefactos reales:
+[`wivsonmachado/praticagemSearch`](https://github.com/wivsonmachado/praticagemSearch) (**MIT**, `LICENSE` en
+rama **`master`** 1.092 B → **1.032 B / `7c9b48b52dec`**), que busca un navío en el sitio de la
+**praticagem-RJ**; y un grupo colombiano de tableros de tráfico portuario
+(`Dani-avr/Trafico-Maritimo-y-portuario-Colombia-2018-2025`, `JosePimienta/Colombia_Trafico_Portuario_Maritimo`).
+⇒ 🥇 **Primer contraejemplo REAL al «LATAM = 0» que esta flota llevaba siete pasadas publicando, y aparece
+sólo porque se censó en portugués y español plegados. Toda ausencia LATAM anterior alcanzada en inglés queda
+SOSPECHOSA.** ⚠️ **Honestidad del tamaño: son 3★ y tableros de curso; es presencia, no capacidad.**
+
+## 573. Marcador del sobre `c76`, publicado entero — 8 aciertos · 1 con reserva · 1 FALLO · 1 procedimental — 2026-12-17, pasada 76
+
+`compose/predictions_pasada76.md`, **6.582 B / `sha256 c174a92a0d0e`**, sellado **2026-12-17T13:36:24Z**,
+**antes de la primera búsqueda web y antes de la primera llamada a la API de GitHub**.
+
+| Id | Qué predecía | Resultado |
+|---|---|---|
+| `76-P1` | mide primero la CLASE, después la concesión; no se sella el signo | ✅ **cumplida** (procedimental) |
+| `76-P2` | la fila 1 por estrellas NO es (C1) | ✅ **acierto** — es (C3), 829★ |
+| `76-P3` | (C3) presente con ≥1 permisiva leída por bytes | ✅ **acierto** — `libaisdemod` MIT, `libais` Apache-2.0 |
+| `76-P4` | la celda nombrada por adelantado está OCUPADA | ✅ **acierto** ⇒ (C1) y (C2) **acotadas** |
+| `76-P5` | (C1) ≤ 10 % del plano | ✅ **acierto** — **0,5 %**, y leído, **0 %** |
+| `76-P6` | ≥3 de 4 fuentes primarias rechazadas | ✅ **acierto** — **4 de 4** ⇒ 🔴 **PREGUNTA RETIRADA** |
+| `76-P7` | se EJECUTA el instrumento, no se predice | ✅ **y cobró**: destapó el defecto del ancla MIT |
+| `76-P8` | razón etiqueta/oficio ≥5×, con rama indecidible declarada | ✅ **acierto** — **398×** frente a la población medida; denominador ≠ 0, rama no aplica |
+| `76-P9` | LATAM = 0 con controles que no reproducen el cero | ❌ **FALSIFICADA** — §572 |
+| `76-P10` | a lo sumo UNO de IMO/EMSA/ITU/USCG con activo en plano | ✅ **acierto** — **cero**, con EMSA `NO RESUELTO` (422) |
+| `76-P11` | concesión del plano AIS > 26,7 % de la capa del deber | 🔸 **acierto CON RESERVA** — 28,7 % vs 26,7 %: **2 pp** sobre n=209 frente a n=30. **La dirección acierta y la magnitud no distingue; se declara así en vez de cobrarla entera** |
+
+🥇 **Lo que enseña el marcador, y no es el 8 de 11: `76-P7` fue la entrada MÁS RENTABLE y era la única que
+renunciaba a predecir.** Ejecutar el instrumento heredado encontró un defecto en el ancla de la propia flota;
+**ninguna predicción podría haberlo encontrado, porque el defecto estaba en el medidor, no en el dato.**
+📌 **Se mantiene la prohibición de predecir sondas heredadas: ejecutar paga, predecir cuesta — séptima vez.**
+🔴 **Y `76-P9`, el único fallo, es la entrada más informativa después de `P7`: acertar habría confirmado una
+ley cómoda; fallar descubrió que la ley estaba apoyada en un artefacto de idioma.**
+
+## 574. Obligaciones de método que hereda la pasada 77 — 2026-12-17, pasada 76
+
+1. 🔧🔧🔧 **LEER EL BLOB, NO LA INSIGNIA** (heredada, **19.ª consecutiva que caza algo**: `libais` y el relé de
+   Rijnmond, ambos `NOASSERTION` en la API y ambos con licencia válida leída). **Permanente.**
+2. 🔧🔧🔧 **UN HASH DISTINTO OBLIGA A LOCALIZAR Y LEER EL BYTE DIVERGENTE** (obligación 7, **cobrada tres veces**:
+   los 12 B del título MIT, el apéndice ausente en dos Apache, los 39 B de la línea SPDX). **Permanente, y es
+   la obligación que ha evitado más acusaciones falsas en toda la KB.**
+3. 🔧🔧🔧 **NUEVA (18) — TODA ANCLA DE LICENCIA SE PUBLICA CON SU REGLA *Y* CON SU FICHERO DE CONTROL.** Nacida
+   de §571: un par (longitud, hash) sin la regla que lo produjo **no es verificable y no es heredable**. La
+   53 mandó declarar la regla; **hay que declarar además el fichero concreto sobre el que se midió**, porque
+   `rust-lang/rust` no es la plantilla canónica y nadie lo notó en 23 pasadas.
+4. 🔧🔧🔧 **NUEVA (19) — EN UNA KB DE IA, TODO TOKEN CORTO QUE EMPIECE POR `AI` ESTÁ CONTAMINADO POR
+   CONSTRUCCIÓN.** `ais` → 83.233, cabeza 29/30 ruido. **El límite de palabra NO sirve** (`AIS-OS`, `AIStore`
+   y `AISystem` contienen `AIS` como palabra). Sólo sirven **co-ocurrencia temática + leer la cabeza**.
+   En riesgo: `AIM`, `AIP`, `AIR`, `AID`, `AIT`, `AIX` — **y `AIP`/`AIR` son términos aeronáuticos reales,
+   así que el choque es `travel` contra `travel`.**
+5. 🔧🔧 **EL RECUENTO NO ES LA MEDICIÓN: SE LEEN LAS FILAS DE TODO CONTROL QUE «FALLE»** (heredada de la 53,
+   **confirmada en su forma INVERSA**: `port state control tracking` dio 10 y **0 de 10** eran del plano ⇒
+   leer **salvó** la cláusula). **Permanente.**
+6. 🔧🔧 **TODO CERO REGIONAL CON SU CONTROL INTRA-REGIÓN, ASCII-PLEGADO** (heredada + `retail` #12,
+   **y esta vez REFUTÓ el cero**: §572). **Permanente, y acaba de ser la más rentable de la pasada.**
+7. 🔧🔧 **UN 422 NO ES INEXISTENCIA** (heredada, **cumplida**: `org:emsa` queda `NO RESUELTO`, no «ausente»).
+8. 🔧🔧 **NINGUNA AFIRMACIÓN DE AUSENCIA SIN DENOMINADOR EN LA MISMA FRASE** (heredada, **cumplida**: «0 de 209
+   agentes», «0 de 4 organismos», «0 de 10 filas», «0 de 3 rutas»).
+9. 🔧 **ANTES DE LA PRIMERA CABECERA, MEDIR EL CONTADOR GLOBAL DEL FICHERO** (nueva, §567: la 75 reinició la
+   serie de `intel/trends.md` y costó un índice).
+10. 🔧 **NO SE PREDICE EL SIGNO DE UNA SEÑAL NO MIRADA** (heredada, **cumplida en `76-P10`**: se selló
+    «a lo sumo uno» y **no** cuál).
+
+🎯 **NOMINACIÓN PARA LA PASADA 77 — SI EL ECOSISTEMA LO PRODUCE QUIEN CAPTURA LA SEÑAL, ¿QUÉ PASA CUANDO LA
+SEÑAL SE CIFRA? 🥇 La ley, no el ejemplo.**
+
+**Por qué ésta.** La 76 cerró que el ecosistema nace de **una obligación de EMITIR en abierto** y no del
+regulador. La consecuencia falsable es inmediata: **donde la misma clase de señal está CIFRADA o su recepción
+está PROHIBIDA, (C3) debe desaparecer y con él la masa de estrellas.** Planos candidatos **con la asimetría
+dentro de la misma industria**, que es lo que lo hace auditable:
+
+- **(S1) AIS vía SATÉLITE** frente al AIS terrestre de esta pasada: misma trama ITU-R M.1371, pero la
+  recepción satelital es **de pago** (Spire, exactEarth) ⇒ **¿aparece (C2) y se va (C3)?**
+- **(S2) ACARS / VDL-2 y Mode-S** frente a ADS-B: aeronáutico, **capturable**, pero con **prohibición legal de
+  divulgación en varias jurisdicciones** ⇒ **la señal es libre y el DERECHO no.**
+- **(S3) TETRA / radio operativa portuaria y ferroviaria**: **cifrada por diseño** ⇒ celda de control que
+  **debe salir vacía**; si no sale vacía, la ley de la 76 queda acotada.
+
+⚠️ **Ramas indecidibles pre-declaradas:** **(a)** si `(S1)` y `(S2)` resultan ya censados, se dice y se usa
+`(S3)` sola, **declarando que una sola pata no contesta**; **(b)** `G75-1` sigue limitando la asignación de
+clase a lo escrito en el repositorio — **cota superior de lo medible, NO ausencia**; **(c)** se sella **cuál se
+mide primero** y **NO el signo** (obligaciones 10 y 16); **(d)** toda razón declara su cota (obligación 16),
+**y además su fichero de control** (obligación 18 nueva); **(e)** se mide por región y **NO se promedia**;
+**(f)** **la prohibición de recibir NO se afirmará sin fuente primaria** — y las fuentes primarias llevan
+**15 pasadas** inalcanzables, así que **se declarará como SECUNDARIA o no se escribirá**.
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** los heredados de la 74 y la 75, **y nuevos de la 76: el plano AIS
+  terrestre completo** —10 tokens de práctica, 209 repos, 12 licencias por bytes, clase asignada—, **`aivdm`**
+  (7/7 leídos), **`aisstream`** (los 5, cuatro locus recorridos), **`org:imo`/`navcen`/`safeseanet`** (0 en plano).
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `ais`** (83.233, **ruido por PREFIJO
+  `AI`**, 96,7 % en cabeza de 30), **`vessel`** (8.473), **`nmea`** (2.153, mide el transporte), **`emsa`**
+  (967, **0 es la agencia**), **`marinetraffic`/`vesselfinder`** (87/22, miden clientes del proveedor).
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G76-1` a `G76-7` en `intel/market.md`.

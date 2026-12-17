@@ -5722,3 +5722,55 @@ esta pasada (4 de este fichero y 3 del plano de `repos/foundations.md`) dan **1.
 **La constante no se debilita cuando el rango crudo se ensancha: se refuerza, porque el normalizador absorbe
 36 B más de variación que la última vez que se midió.** Denominador declarado y NO inflado: **7 ficheros, se
 puntúa 7/7, no se simula un 10.**
+
+## Añadido pasada 76 (2026-12-17) — el plano AIS del SOLAS V/19: 209 repositorios, y la capa de AGENTE es CERO
+
+**El plano se reabre A SABIENDAS.** La pasada 72 lo descartó por medición (`intel/trends.md:13869`,
+`:14263`: *«no es virgen, pero tampoco está medido como plano; si alguna pasada lo reabre, que sea sabiendo
+las dos cosas»*). Se reabre porque la **nominación de la pasada 75** pide distinguir **qué CLASE de
+consumidor** produce el ecosistema, y su rama indecidible **(a)** exigía **≥2 planos con las tres clases
+presentes a la vez**: AIS es el **único** plano de `travel` donde la señal es **capturable sin contrato**
+(como ADS-B, ya medido aquí) **y** hay **obligado** (buque SOLAS) **y** **mercado de pago**
+(aisstream.io / MarineTraffic / VesselFinder). Con ADS-B ya en la KB, **(a) no se dispara**.
+
+**Denominador, declarado antes que cualquier afirmación de ausencia (obligación 8 de la puerta):**
+**10 tokens de práctica** (`aivdm`, `ais-catcher`, `rtl-ais`, `aishub`, `ais decoder`, `aisstream`, `libais`,
+`ais parser`, `aisdecoder`, `ais nmea`), **221 filas recuperadas → 211 repos distintos → 209 con señal
+marítima** en nombre o descripción. **Licencia LEÍDA POR BYTES** en los 12 casos de cabeza, con los
+**controles positivos en el mismo bucle** y **2 controles negativos inventados correctamente MUERTOS**
+(`jvde-github/NO-SUCH-REPO-CONTROL`, `aisstream/invented-control-xyz`); existencia por `git ls-remote`,
+**16/16 vivos**.
+
+### 🥇🥇🥇 LA CAPA DE AGENTE DE ESTE PLANO NO EXISTE, Y SE DICE CON SU DENOMINADOR
+
+**0 de 209** repositorios del plano son un agente: ni prompt, ni modelo, ni herramienta, ni eval. Lo que hay
+son **decodificadores de protocolo** y **receptores de radio**. ⚠️ **Por eso esta tabla NO es una tabla de
+agentes de viaje: es la tabla de los SUSTRATOS sobre los que un agente AIS tendría que montarse, y se publica
+como lo que es.** La tabla de agentes de `travel` no gana ninguna fila esta pasada, y decirlo es la medición.
+
+| Sustrato | Repo | Licencia (LEÍDA POR BYTES) | Qué es | ★ | Clase |
+|---|---|---|---|---|---|
+| AIS-catcher | [jvde-github/AIS-catcher](https://github.com/jvde-github/AIS-catcher) | **GPL-3.0** (`LICENSE` 35.149 B) | **La fila 1 del plano entero.** Receptor AIS para RTL-SDR, Airspy, HackRF, SoapySDR. Vivo (2026-12-16) | 829 | **C3** |
+| libais | [schwehr/libais](https://github.com/schwehr/libais) | **Apache-2.0** (`LICENSE` 9.732 B) ⚠️ **la API dice `NOASSERTION`** | Decodificador C++ de referencia. **El mejor licenciado del plano** | 267 | C3 |
+| aisstream | [aisstream/aisstream](https://github.com/aisstream/aisstream) | ⛔ **SIN CONCESIÓN EN LOS CUATRO LOCUS** | Cliente del websocket de aisstream.io | 238 | **C2** |
+| AIS-catcher for Android | [jvde-github/AIS-catcher-for-Android](https://github.com/jvde-github/AIS-catcher-for-Android) | **GPL-3.0** | Convierte un Android en receptor AIS | 161 | C3 |
+| aisstream/example | [aisstream/example](https://github.com/aisstream/example) | ⛔ **SIN CONCESIÓN** | Ejemplos del API en varios lenguajes | 137 | C2 |
+| pyais | [M0r13n/pyais](https://github.com/M0r13n/pyais) | **MIT** (`LICENSE` 1.063 B → **1.032 B / `7c9b48b52dec`**) | Decodifica **y codifica** AIVDM/AIVDO. Ya censado en la 72; **normalizado por primera vez aquí** | 266 | C3 |
+| AisParser | [yellowfeather/AisParser](https://github.com/yellowfeather/AisParser) | **MIT** (1.075 B → **1.032 B / `7c9b48b52dec`**) | Decodificador C# | 45 | C3 |
+| ais-decoder | [aduvenhage/ais-decoder](https://github.com/aduvenhage/ais-decoder) | **MIT** (1.071 B → **1.032 B / `7c9b48b52dec`**) | Decodificador C++ con enlaces Python | 42 | C3 |
+| NMEA2000-AIS-Gateway | [AK-Homberger/NMEA2000-AIS-Gateway](https://github.com/AK-Homberger/NMEA2000-AIS-Gateway) | **GPL-3.0** | Pasarela ESP32 de NMEA0183 AIS a NMEA2000 | 42 | C3 |
+| Rtl_Ais_Android | [ebc81/Rtl_Ais_Android](https://github.com/ebc81/Rtl_Ais_Android) | **GPL-2.0** | Receptor AIS barato sobre Android. Parado desde 2016 | 25 | C3 |
+| libaisdemod | [ibelinp/libaisdemod](https://github.com/ibelinp/libaisdemod) | **MIT** (1.072 B → **1.032 B / `7c9b48b52dec`**) | **Demodulador en C99: IQ en banda base → sentencias AIVDM.** Sin dependencias | 20 | C3 |
+| aishub-collector | [mplattu/aishub-collector](https://github.com/mplattu/aishub-collector) | **MIT** (1.068 B → **1.032 B / `7c9b48b52dec`**) | Recoge de la red AIShub a MySQL | 13 | C2/C3 |
+| ais_decoder (Dart) | [LucasMnzb/ais_decoder](https://github.com/LucasMnzb/ais_decoder) | **BSD-3-Clause** (1.523 B) | Decodificador en Dart. Vivo (2026-07-10) | 2 | C3 |
+| aivdm (Rust) | [hz2/aivdm](https://github.com/hz2/aivdm) | **MIT** (1.067 B → **1.032 B / `7c9b48b52dec`**) | `no_std`, `no_alloc`: parser **y** encoder de ITU-R M.1371 sobre NMEA 0183. Commit de 2026-12-12 | 0 | C3 |
+| VTS Rijnmond (capa) | [EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer](https://github.com/EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer) | **GPL-3.0-only** (`LICENSE` 35.188 B) ⚠️ API dice `NOASSERTION` | Sectores oficiales del VTS de Rijnmond + marea y viento de Hoek van Holland | 2 | **ver abajo** |
+| praticagemSearch | [wivsonmachado/praticagemSearch](https://github.com/wivsonmachado/praticagemSearch) | **MIT** (`LICENSE` en **`master`** 1.092 B → **1.032 B / `7c9b48b52dec`**) | Busca un navío en el sitio de la **praticagem-RJ**. **El único artefacto LATAM del plano** | 3 | C3 |
+
+### 🔴 LA FILA `VTS Rijnmond` ES LA MEDICIÓN, Y HAY QUE LEERLA, NO CONTARLA
+
+El clasificador la marcó **C1** porque su texto nombra un regulador. **Leído el README, NO es C1:** lo publica
+**EyeVisionsNL**, un particular, y lo que hace es **envolver geometría oficial de Rijkswaterstaat (RWS)** —
+polígonos de sector, canales VHF 3/10/60/61/62/63/65/66/80/81, nivel de agua y viento— con un **relé local
+porque el servicio web de RWS no manda cabeceras CORS**. ⇒ 📌 **El regulador no publica CÓDIGO: publica DATO,
+sin CORS, y un aficionado paga el coste de integración. Es el único C1 del censo y, leído, es un C3.**

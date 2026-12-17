@@ -3271,6 +3271,29 @@ ATRIBUCIÓN, no necesariamente de producción.** 📌 **Aun así la lectura de e
 dato y la región publica demanda, pero el adaptador de norma aeronáutica, si el cliente de NA lo necesita, hay
 que PRESUPUESTARLO — en EMEA se hereda.**
 
+
+#### Pasada 76 (2026-12-17) — AIS marítimo: la región que pone la demanda y **cero** código de norma
+
+**Plano AIS.** **0 de 4** repositorios de `navcen` son el **NAVCEN del USCG** (un chatbot aeronáutico, un
+`navCenter` CSS y un `Navcenter.html` de Bootstrap). **Ningún activo abierto del regulador marítimo
+estadounidense.** ⚠️ **Y por `G75-1` (perfil de dueño denegado, DÉCIMA pasada) no se atribuye región a
+`schwehr/libais` ni a `aisstream`: podrían ser norteamericanos y NO se les asigna región.** Se declara como
+hueco de **ATRIBUCIÓN**, no de producción (`G76-2`).
+
+**Capa de IA de viaje, de las búsquedas obligadas (SECUNDARIO, prensa sectorial).** Deloitte sitúa en **cerca
+de un cuarto** los viajeros que ya usan IA generativa para planificar. En **The Phocuswright Conference 2026**
+se manejó que los agentes podrían cursar **entre el 15 % y el 50 %** de los billetes aéreos en dos años —
+**una horquilla de 3,3× que es una opinión de panel, no una medición, y así se cita**. **Google** pasó la
+reserva hotelera agéntica a **pruebas en vivo en EE. UU. en agosto de 2026**. En operaciones, **Frontier
+Airlines** amplió **AVIATAR** con analítica predictiva de salud de flota.
+
+**Regulación.** El movimiento es hacia **un estándar federal único**: la Casa Blanca publicó en **marzo de
+2026** recomendaciones legislativas para un marco nacional de IA. 🔴 **Una fuente de prensa afirma que la FTC
+emitió en enero una guía que obliga a las tecnológicas de viaje a pedir consentimiento explícito antes de
+compartir datos con anunciantes; NO se pudo contrastar contra fuente primaria de la FTC y se publica como
+NO CONFIRMADA** (`G76-5`). ⚠️ **Una fuente del conjunto (`nomadlawyer.org`, «más de cuatro de cada diez
+viajes de ocio», 43.000 M USD) se descarta por no citable y NO se usa en ninguna cifra.**
+
 ### EMEA
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
@@ -6552,6 +6575,33 @@ resultado, y que las lenguas y las reglas europeas hacen la prueba más difícil
 —que son la mayoría del parque europeo— corren el riesgo de volverse INVISIBLES en las respuestas de IA.
 Ése es un hueco de MEDICIÓN, no de tecnología, y es donde una studio puede vender instrumentación.**
 
+
+#### Pasada 76 (2026-12-17) — AIS marítimo: la región que pone el código, y lo paga en copyleft
+
+**Plano AIS.** **EMEA es la única región con afiliación institucional ESCRITA en el código del plano**, y es
+indirecta: `EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer` incorpora **geometría oficial de
+Rijkswaterstaat** (sectores del VTS de Rijnmond, canales VHF 3–81, Hoek van Holland). 🔴 **Pero el Estado
+publica DATO, no código, y lo publica SIN CABECERAS CORS: el relé que lo hace usable lo escribe y mantiene un
+particular, con licencia `GPL-3.0-only`.** **`SafeSeaNet` = 0 repositorios** con su nombre; **`org:emsa` →
+HTTP 422, declarado NO RESUELTO y no «ausente»** (obligación 7).
+**Y el precio de la región:** las dos piezas de más estrellas del plano son **copyleft** (OpenCPN GPL-2.0,
+AIS-catcher GPL-3.0) y la única base permisiva con ecosistema, **Signal K (Apache-2.0)**, tiene **tres veces
+menos estrellas**. ⇒ **EMEA pone el código y cobra en obligación de apertura: octava confirmación del patrón.**
+
+**Capa de IA de viaje (SECUNDARIO).** El dato con mejor denominador de toda la pasada: el informe **EMEA 2026
+de Marriott Bonvoy**, sobre **más de 22.000 adultos en 11 mercados**, encuentra que **la mitad** de los
+viajeros de EMEA ya ha usado IA para planificar o documentar un viaje, y que la cohorte **55–64** sube al
+**29 %** desde el **18 % de 2024**. La inversión es modesta y medible: las *startups* europeas de IA de viaje
+levantaron **158 M USD en los tres primeros trimestres de 2026** (Crunchbase vía Skift). Despliegues con
+nombre: **Finnair**, primera aerolínea en crear un *Native Order* sobre **Nevio**; **Accor** desplegando
+**IDeaS G3**. Contrapeso publicado entero: **más del 61 %** de las empresas experimenta o escala IA agéntica
+pero **sólo el 2 %** de los directivos dice tenerla en uso generalizado, y los hoteleros citan como barreras
+**privacidad y seguridad del dato (46 %)**, **coste (42 %)** e **integración con sistemas heredados (40 %)**.
+
+**Regulación.** El **Reglamento de IA de la UE** es la única ley horizontal exigible del conjunto; las fuentes
+lo sitúan *«próximo a plena aplicación»* sin fecha concreta, **y así se cita**. ⚠️ **No se encontró ni una
+fuente que explique cómo se aplican sus obligaciones a una empresa de viajes en particular** (`G76-6`).
+
 ### APAC
 
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
@@ -9585,6 +9635,33 @@ contraste; (2) **sigue sin haber una sola regla APAC específica de IA EN VIAJE*
 horizontal (China), promoción sin sanción (Japón) y marcos voluntarios (Singapur), y el gobierno entra al
 sector **por la puerta del dato personal y de la competencia** — el regulador de mercado chino declaró a
 Trip.com Group **en infracción antimonopolio**, que es un caso de competencia, no de IA.
+
+
+#### Pasada 76 (2026-12-17) — AIS marítimo: la región del apetito, con **cero** repositorios en plano
+
+**Plano AIS.** 🔴 **Ni un solo repositorio del censo de 209 declara afiliación APAC.** Se declara con su
+denominador y como hueco de **medición**, no de producción: por `G75-1` la clase y la región sólo se asignan
+por lo escrito en el repositorio, y **ningún repo del plano escribe una afiliación asiática**. ⚠️ **El control
+intra-región de esta pasada se gastó en LATAM** (donde refutó el cero), **así que el cero de APAC va SIN
+control nativo propio y se declara más débil que el de la 75** (`G76-3`). El único contacto del plano con la
+región es indirecto: `jingcs/AIS-MapVis-Decoder` (3★, MIT) trae su README **en chino**
+(*«AIS报文实时解析，可视化，报文发送»*) — **placement por LENGUA DEL CÓDIGO, el único instrumento que
+`G75-1` deja disponible**, y se marca como tal, no como afiliación.
+
+**Capa de IA de viaje (SECUNDARIO) — y aquí APAC gana con diferencia.** Booking.com mide **64 %** de viajeros
+APAC usando IA al planificar o durante el viaje; **Agoda** da **cerca del 63 %** para el próximo viaje. Pero
+el dato que importa para un estudio es el del **lado de la oferta**: el informe **Future of APAC Travel** de
+Expedia encuentra que **el 79 % de las empresas de viaje de la región ya usa IA y el 97 % planea usarla** —
+🥇 **es la única región del conjunto donde la adopción EMPRESARIAL supera a la del viajero, y eso invierte el
+argumento de venta: en APAC no hay que convencer de la IA, hay que diferenciarse dentro de ella.**
+**Trip.com** declara un crecimiento del volumen de pedidos asistidos por IA de **~400 % interanual**
+(divulgación de marzo de 2026); **Fliggy** publicó una *travel skill* que permite incrustar reserva en agentes
+de terceros.
+
+**Regulación.** 🔴 **No se encontró ninguna regla de IA específica de viaje en la región.** El único
+instrumento concreto es de **competencia, no de IA**: el regulador de mercado chino sancionó a **Trip.com
+Group** por infracción antimonopolio, con una multa reportada de **763 M USD en julio de 2026** (PhocusWire,
+**SECUNDARIO**). ⇒ 📌 **En APAC el riesgo regulatorio del plano no es algorítmico: es de posición de mercado.**
 
 ### LATAM
 
@@ -12848,6 +12925,41 @@ Phocuswright calcula que cerca de la MITAD del crecimiento récord de reserva br
 MOVIMIENTO CAMBIARIO y no de más viajeros.** ⇒ **El crecimiento es en parte contable. Por eso la capa donde la
 IA aporta valor temprano aquí es la HUMANA —asistencia, atención, operación de agencia— y no la de
 infraestructura de norma, que la región no publica y, a la vista de los controles, tampoco consume.**
+
+
+#### Pasada 76 (2026-12-17) — AIS marítimo: 🥇 **el primer contraejemplo REAL al «LATAM = 0» de esta flota**
+
+**Plano AIS, y es el hallazgo regional de la pasada.** `76-P9` predijo **0 repositorios LATAM en plano**.
+**FALSIFICADA.** Con los controles nativos **ASCII-PLEGADOS** (regla `retail` #12 — GitHub no admite `ñ` ni
+acentos en nombres de repositorio): `praticagem in:name` **16**, `trafico maritimo in:name` **8**.
+
+| Artefacto | Repo | Licencia (por bytes) | Qué es | ★ |
+|---|---|---|---|---|
+| praticagemSearch | [wivsonmachado/praticagemSearch](https://github.com/wivsonmachado/praticagemSearch) | **MIT** (`LICENSE` en rama **`master`**, 1.092 B → **1.032 B / `7c9b48b52dec`**) | Busca un navío en el sitio de la **praticagem-RJ** (practicaje de Río de Janeiro) | 3 |
+| Tráfico portuario Colombia | [Dani-avr/Trafico-Maritimo-y-portuario-Colombia-2018-2025](https://github.com/Dani-avr/Trafico-Maritimo-y-portuario-Colombia-2018-2025) | ⛔ sin licencia | Tablero que consolida toneladas de tráfico portuario colombiano 2018–2025 | 0 |
+
+⇒ 🥇🥇 **Siete pasadas de esta flota publicaron «LATAM = 0» en planos alcanzados EN INGLÉS. Aquí el cero se
+rompió al primer intento en portugués plegado. TODA ausencia LATAM anterior obtenida sin control nativo queda
+SOSPECHOSA.** ⚠️ **Honestidad del tamaño, porque la tentación es vender el hallazgo: son 3★ y 0★, un buscador
+y un tablero de curso. Es PRESENCIA MEDIDA, no capacidad instalada.** Y la rama que no se pudo cerrar:
+**`capitania puertos` = 0** y **`posicionamiento buques` = 0**, de modo que **la autoridad marítima
+latinoamericana tampoco publica** (`G76-4`).
+
+**Capa de IA de viaje (SECUNDARIO).** La región lidera en **familiaridad declarada** —**89 %** dice saber cómo
+funciona la IA, el valor más alto del mundo (estudio patrocinado por Booking.com, **sesgo de patrocinio
+declarado**)— y es donde **el Estado sí publica producto**: **Perú** puso un asistente virtual de IA en la
+plataforma oficial **Peru.travel** en **abril de 2026**, descrito por el propio gobierno como el **primer
+asistente conversacional oficial de IA en una plataforma nacional de turismo de Sudamérica**; **Chile** tiene
+app oficial de viaje con asistente. **Rappi** empuja una estrategia de viaje sobre fidelización y
+personalización. 🔴 **Cifra de mercado con su procedencia pegada: ~93,7 M USD (2024) → ~372,6 M USD (2029),
+CAGR 25,9 % — es la estimación de UN SOLO proveedor (MarketsandMarkets) y no se corrobora; se cita como
+orden de magnitud y NUNCA como dato.**
+
+**Regulación.** 🔴 **Cero reglas de IA específicas de viaje en la región**, con su denominador: ninguna de las
+fuentes del conjunto nombra una. ⇒ 📌 **Se repite por octava vez el aviso que esta flota se da a sí misma: un
+encargo LATAM NO se vende como *compliance*, porque la ley no lo exige. Se vende como INSTRUMENTACIÓN — el
+Estado peruano ya publicó producto, y lo que no existe en toda la región es el dato marítimo abierto que un
+agente necesitaría.**
 
 ## Posicionamiento Globant
 
@@ -16624,3 +16736,77 @@ multirregional: la norma se hereda de EMEA, el apetito se cobra en APAC, el pres
 piloto barato se hace en LATAM. Ésa es exactamente la razón por la que una studio global puede cotizarlo y un
 proveedor local no.** 🔴 **Y el monocultivo de evidencia reaparece por CUARTA industria seguida: sólo NA y
 EMEA se apoyan en instrumentos del propio regulador; APAC y LATAM se apoyan en prensa sectorial.**
+
+## Añadido pasada 76 (2026-12-17) — lectura transversal: el ecosistema no lo hace el regulador ni el obligado, sino **la obligación de emitir en abierto**
+
+### 🥇🥇🥇 LA NOMINACIÓN DE LA 75 SE CONTESTA: GANA (C3), Y LA LEY ES MÁS GENERAL QUE LAS TRES HIPÓTESIS
+
+La 75 preguntó **qué clase de consumidor** produce la asimetría. Medido sobre **209** repositorios del plano
+AIS: **(C1) 1 repo / 0,5 % / 2★ — y leído, CERO**; **(C2) 33 / 15,8 % / 486★**, de los cuales
+**5 repos y 467★ son `aisstream.io` sin concesión en los cuatro locus**; **(C3) 17 / 8,1 % / 1.048★**, la
+**mayor masa de estrellas**, la **mayor tasa de concesión (35 %)** y la **fila 1 absoluta** del plano.
+
+📌 **Pero la respuesta útil no es «gana C3»: es POR QUÉ gana.** Ninguna de las tres hipótesis nombraba el
+mecanismo real. **SOLAS V/19 no obliga a nadie a publicar código: obliga al buque a EMITIR, en claro, en VHF.**
+Esa obligación fabrica **una señal pública que cualquiera con un receptor de ~20 € puede recibir sin contrato**,
+y el ecosistema nace de la señal, no del mandato. ⇒ 🥇 **LEY PARA LA FLOTA: el predictor de si una norma
+tendrá ecosistema abierto NO es quién está obligado, ni quién vende alrededor — es SI LA NORMA OBLIGA A EMITIR
+EN ABIERTO. Donde la obligación es de emitir, hay ecosistema; donde es de reportar al regulador, no lo hay.**
+Contraste interno que lo sostiene: `SafeSeaNet` —reporte **al regulador**— tiene **0 repositorios**; AIS
+—emisión **al aire**— tiene 209.
+
+### Huecos declarados de la pasada 76
+
+- **`G76-1`** — **`gh api users/{login}` DENEGADO, DÉCIMA pasada consecutiva.** Ningún repositorio se ubica por
+  perfil de dueño; sólo por afiliación escrita en el propio repositorio o por **lengua del código**.
+  **Sigue siendo el hueco más caro y persistente de esta KB.**
+- **`G76-2`** — **North America: hueco de ATRIBUCIÓN, no de producción.** `schwehr/libais` (267★) y
+  `aisstream` (467★) podrían ser norteamericanos y **no se les asigna región**.
+- **`G76-3`** — **APAC: cero SIN control intra-región propio.** El control nativo de esta pasada se gastó en
+  LATAM. **El cero de APAC es más débil que el de la 75 y se declara así.** Deuda nombrada para la 77.
+- **`G76-4`** — **La autoridad marítima LATAM tampoco publica**: `capitania puertos` **0**,
+  `posicionamiento buques` **0**. Medido, no cerrado: no se probaron tokens en portugués para autoridad.
+- **`G76-5`** — **La guía de la FTC de enero NO SE PUDO CONTRASTAR** contra fuente primaria. Se publica como
+  **NO CONFIRMADA** y no sostiene ninguna afirmación.
+- **`G76-6`** — **Ninguna fuente explica cómo se aplican las obligaciones del Reglamento de IA de la UE a una
+  empresa de viajes concreta.** Accionable; pendiente.
+- **`G76-7`** — **`OpenCPN` (1.535★) queda `UNRESOLVED`**: 404 en 3 rutas y **los cuatro locus NO recorridos
+  por presupuesto**. 🔴 **`UNRESOLVED`, nunca `ABSENT`.**
+- 🔴 **`G76-8`** — **NINGÚN REPOSITORIO EJECUTADO, 13.ª pasada consecutiva.** Y aquí vuelve a ser barato:
+  `hz2/aivdm` es MIT, `no_std` y trae parser **y encoder** de ITU-R M.1371 ⇒ **ejecutar su banco de pruebas
+  convertiría el paso 2 de la receta 182 de inferencia en medición. NOMINADO otra vez.**
+
+### 📌 OCTAVA confirmación de la ley regional de la flota — y por primera vez LATAM NO es cero
+
+**NA** pone la **demanda** (≈¼ de viajeros con IA generativa) y el **marco federal en recomendación**, y
+**cero código de norma**. **EMEA** pone el **código** y el **único dato oficial consumible** —y lo sirve **sin
+CORS**, de modo que el relé lo paga un particular— más la **única ley horizontal exigible**, cobrada en
+**copyleft**. **APAC** pone el **apetito**, y es la única región donde **la adopción empresarial (79 %) supera
+a la del viajero (64 %)**, con riesgo regulatorio **de competencia, no de IA** (Trip.com, 763 M USD).
+**LATAM** pone **Estado que publica producto** (Perú, abril 2026) y, 🥇 **por primera vez en ocho pasadas, NO
+pone cero en el plano**: dos artefactos reales, hallados sólo al censar en portugués y español **plegados**.
+
+⇒ 🥇 **Ninguna región reúne demanda + código + regla, de nuevo. Pero la novedad de esta pasada corrige el
+sesgo de las siete anteriores: parte de lo que esta flota publicó como «LATAM no produce» era «no sabemos
+buscar en portugués».** 🔴 **Y el monocultivo de evidencia reaparece por QUINTA industria seguida: NA y EMEA se
+apoyan en instrumentos del propio regulador; APAC y LATAM, en prensa sectorial y en un estudio patrocinado.**
+
+## Market size — addendum de la pasada 76 (AIS marítimo: no hay cifra de mercado, y se dice en vez de inventarla)
+
+🔴 **No existe cifra de mercado del plano AIS.** Lo que hay es **volumen de población**, que **no es mercado**
+y así se presenta: **209 repositorios**, **1.048★** en la clase que lo sostiene, **28,7 %** de concesión de
+licencia. El dato adyacente citable es de la capa de IA de viaje, no del AIS: LATAM **~93,7 M USD (2024) →
+~372,6 M USD (2029)**, CAGR **25,9 %**, **estimación de un solo proveedor y no corroborada**; y
+**158 M USD** levantados por *startups* europeas de IA de viaje en los tres primeros trimestres de 2026.
+⚠️ **Ninguna de las dos mide el AIS. Se publican como contexto y se etiquetan como tales.**
+
+## Regional-insert pointer — pasada 77
+
+🔴 **Las pasadas 74 y 75 NO dejaron puntero y la 76 lo restaura**, porque sin él hay que volver a medir las
+cuatro anclas a ciegas. **Estado DESPUÉS de esta pasada**, medido en código, **no estimado**:
+`## Opportunities by region` es **una sola línea completa** (línea 560 antes de esta escritura) y cuelga de
+ella **CUATRO** bloques `### <Región>` — **`travel` NO tiene bloque `Global`**.
+**Insertar de ABAJO ARRIBA (offset descendente)**: **LATAM → APAC → EMEA → North America**.
+⚠️ **SIRVE PARA SABER QUE SON CUATRO Y EN QUÉ ORDEN, NO PARA SALTARSE LA MEDICIÓN:** el puntero de la 52 iba
+desviado 34, 71, 105 y 147 líneas. **Vuelve a medir con `grep -nE '^### (North America|EMEA|APAC|LATAM)$'` y
+ASEVERA `len(hits)==1` en cada ancla antes de tocar un byte.**

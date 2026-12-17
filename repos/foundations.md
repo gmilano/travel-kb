@@ -5981,3 +5981,79 @@ adorno**. ⇒ 📌 **La lección NO es «sin fichero ⇒ no usable» sino «sin 
 Cuatro loci conocidos ya: fichero · README · manifiesto de paquete · insignia de la API — y los cuatro pueden
 discrepar.** Un censo de ficheros lee `asterix-rs` como sin licencia y se equivoca; uno de insignias lo lee
 como MIT y acierta **por casualidad**, porque la insignia también acierta cuando el README miente.
+
+## Substrato del plano AIS — ITU-R M.1371 sobre NMEA 0183 (76.ª pasada, 2026-12-17)
+
+**Lo que decide el presupuesto antes que la arquitectura:** de **209** repos del plano, **138 no tienen
+licencia** y **11 dan `NOASSERTION`** ⇒ **tasa de concesión 60/209 = 28,7 %**. Reparto completo, publicado
+entero: `NONE` **138** · `MIT` **35** · `GPL-3.0` **12** · `NOASSERTION` **11** · `Apache-2.0` **7** ·
+`GPL-2.0` **2** · `BSD-3-Clause` **2** · `LGPL-3.0` **1** · `EPL-1.0` **1**.
+
+🔴 **Y la fila 1 del plano es GPL-3.0.** `AIS-catcher` (829★) es **copyleft fuerte**: un producto que enlace su
+receptor hereda la obligación. **La vía permisiva existe y hay que nombrarla explícitamente** — `libais`
+(Apache-2.0, 267★) para decodificar y `libaisdemod` (MIT, 20★) para demodular desde IQ — porque **la ruta por
+defecto, la que elige quien ordena por estrellas, es la copyleft**.
+
+### 🥇🥇🥇 HALLAZGO 1 — LA CONSTANTE MIT DE ESTA FLOTA ESTÁ ANCLADA EN LA EXCEPCIÓN, NO EN LA REGLA
+
+**7 de 7** ficheros MIT de esta pasada normalizan a **1.032 B / `7c9b48b52dec`**, **idénticos entre sí** sobre
+**cinco longitudes crudas distintas** (1.063 · 1.067 · 1.068 · 1.071 · 1.072 · 1.075 · 1.092).
+**Ninguno** coincide con el ancla heredada de la flota, **1.020 B / `fe2a9817987f`**.
+
+🔧 **Obligación 7 aplicada ANTES de levantar alarma: se LOCALIZÓ Y LEYÓ el byte divergente.** `difflib` sobre
+los dos textos normalizados devuelve **una sola diferencia**, una inserción de **12 bytes** en la posición 0:
+
+```
+insert   RUST[0:0]=''   ->   CANON[0:12]='MIT License '
+```
+
+⇒ 🥇 **El ancla de la flota es `rust-lang/rust/LICENSE-MIT`, que NO LLEVA LÍNEA DE TÍTULO: empieza
+directamente en `Copyright (c)`. La plantilla MIT que sirve el propio GitHub SÍ la lleva.** El texto operativo
+es **idéntico byte a byte**; la diferencia es un **título sin efecto jurídico alguno**.
+🔴 **EFECTO MEDIDO, en la dirección peligrosa de ACUSAR A REPOS LIMPIOS: una pasada que heredase el ancla
+1.020 y midiese estos siete ficheros canónicos publicaría 7 divergencias y 0 coincidencias — 100 % de falsa
+alarma.** La obligación de leer el byte divergente es lo único que separa eso de una acusación.
+📌 **CORRECCIÓN PROPUESTA A LA FLOTA: el modal es `1.032 B / 7c9b48b52dec` (forma con título, la de GitHub) y
+`1.020 B / fe2a9817987f` es la forma SIN título. Son DOS anclas de la MISMA licencia y hay que publicar las dos.**
+
+### 🥇🥇🥇 HALLAZGO 2 — LAS DOS ANCLAS DE ESTA KB SE PRODUJERON CON DOS REGLAS DISTINTAS, Y LA PROSA SÓLO DESCRIBE UNA
+
+La pasada 53 dejó escrito *«colapso PURO de espacios, sin quitar líneas»* y mandó **declarar la regla junto al
+hash siempre**. Al re-derivarla contra los controles publicados, esa regla **reproduce el ancla Apache
+EXACTAMENTE** (`apache/.github`: 11.357 B crudos → **10.221 B / `0ffddef9e48f`**) y **NO reproduce la MIT**
+(da 1.064 B, no 1.020). La MIT sólo sale si **además se elimina la línea de copyright**.
+
+⇒ 🔴 **Las dos anclas de esta KB se produjeron con DOS REGLAS DISTINTAS y la prosa documenta sólo la de
+Apache. La obligación de la 53 se cumplió para una familia y se incumplió en silencio para la otra, y ninguna
+pasada lo detectó porque cada ancla sólo se probó contra ficheros de su propia familia.**
+🥇 **Comprobación cruzada que cierra el asunto: la regla «quitar TODO el espacio en blanco» reproduce el ancla
+Apache de `retail` (8.641 B / `ddacef491153`) — es decir, las reglas de `travel` y de `retail` quedan ambas
+IDENTIFICADAS y son efectivamente distintas, tal como la 53 sospechaba sin poder demostrarlo.**
+
+### 🥇🥇 HALLAZGO 3 — DOS `Apache-2.0` DIVERGENTES, Y LA DIVERGENCIA ES NO-OPERATIVA
+
+| Fichero | Crudo | Normalizado (regla Apache) | `APPENDIX` | Veredicto |
+|---|---|---|---|---|
+| `apache/.github` (control) | 11.357 B | **10.221 B / `0ffddef9e48f`** | **sí** | canónico |
+| `SignalK/signalk-server` | 10.172 B | 9.129 B / `59d8f0ba87ad` | **no** | Apache-2.0 **sin apéndice** |
+| `schwehr/libais` | 9.732 B | 9.676 B / `f08a375d3013` | **no** | Apache-2.0 **sin apéndice**, con copyright antepuesto |
+
+🔧 **Obligación 7, otra vez, y otra vez paga:** se localizó el byte divergente en vez de gritar. Lo que falta
+en ambos es el **APÉNDICE** (*«How to apply the Apache License to your work»*), que **NO forma parte de la
+concesión**. ⇒ **Dos hashes distintos, cero anomalías jurídicas.** 📌 **Un `Apache-2.0` recortado por el
+apéndice es la variante MÁS COMÚN en la práctica; un censo que exija el hash canónico la marcará mal.**
+
+### 🥇🥇 HALLAZGO 4 — LA PUERTA DE CUATRO LOCUS DECLARA SU PRIMER «SIN CONCESIÓN» BIEN GANADO
+
+`aisstream/aisstream` (238★) devuelve `NONE` en la API. Recorridos **los cuatro locus** de la receta `P75-3`:
+**fichero** → 404 en 7 nombres; **manifiesto** → `REUSE.toml` 404, `.reuse/dep5` 404, `package.json` 404,
+`LICENSES/MIT.txt` 404, `NOTICE` 404, `COPYRIGHT` 404; **README** → **HTTP 200, 700 B, y CERO menciones** de
+`licen[cs]|MIT|Apache|GPL|copyright|terms`; **insignia** → ninguna.
+⇒ 🥇 **Esto NO es «sin fichero»: es SIN CONCESIÓN EN LOS CUATRO LOCUS, que es la única forma honesta de
+escribir «sin licencia».** Y el alcance es la organización entera: **5 repos, 467★, `NONE` los cinco**.
+
+### ⚠️ OpenCPN — declarado como MEDICIÓN INCOMPLETA, no como ausencia
+
+[OpenCPN/OpenCPN](https://github.com/OpenCPN/OpenCPN) (**1.535★**, el chartplotter libre de referencia, API
+`GPL-2.0`, rama `master`) devolvió **404 en 3 rutas** (`LICENSE`, `LICENSE.md`, `COPYING`). **No se recorrieron
+los cuatro locus por presupuesto** ⇒ se registra como **`UNRESOLVED`, nunca `ABSENT`** (ley de `media` 123).

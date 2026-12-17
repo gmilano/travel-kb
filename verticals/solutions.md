@@ -3456,3 +3456,30 @@ cadena hotelera en SaaS, OSL-3.0 es, en la práctica, la licencia MÁS restricti
 más que la AGPL en percepción corporativa, por ser mucho menos conocida y por tanto más difícil de aprobar en
 un comité de arquitectura.** Las fuentes web la daban por «disputada / requiere revisión»; **los bytes la
 resuelven: es OSL-3.0, sin ambigüedad.**
+
+## Añadido pasada 76 (2026-12-17) — las plataformas marítimas reales, y la mejor licenciada es la que el regulador NO publica
+
+**Criterio de esta tabla, igual que en la 75:** plataforma **real y personalizable**, licencia **leída por
+bytes**, y **clase de publicador declarada** — porque en este plano la clase decide si se puede construir.
+
+| Plataforma | Repo | Licencia (por bytes) | ★ | Sobre qué se le pone IA encima | Clase |
+|---|---|---|---|---|---|
+| **Signal K Server** | [SignalK/signalk-server](https://github.com/SignalK/signalk-server) | **Apache-2.0** (`LICENSE` 10.172 B → 9.129 B, **sin apéndice**) | 454 | **Es** el bus de datos del buque: árbol JSON + REST + WebSocket sobre NMEA/AIS/GPS. **La mejor base permisiva del plano y la única con ecosistema de plugins** | comunidad |
+| **OpenCPN** | [OpenCPN/OpenCPN](https://github.com/OpenCPN/OpenCPN) | `GPL-2.0` (API) — ⚠️ **`UNRESOLVED`**: 404 en 3 rutas, cuatro locus no recorridos | 1.535 | Chartplotter de escritorio con plugins. **Copyleft: condiciona el producto, no sólo el módulo** | comunidad |
+| **AIS-catcher** | [jvde-github/AIS-catcher](https://github.com/jvde-github/AIS-catcher) | **GPL-3.0** (35.149 B) | 829 | La captación: SDR → AIVDM → red. **Tiene sistema de plugins propio** (`AIS-Catcher-PLUGINS`, sin licencia) | **C3** |
+| **aisstream.io** | [aisstream/aisstream](https://github.com/aisstream/aisstream) | ⛔ **SIN CONCESIÓN EN 4 LOCUS** | 238 | Feed global por websocket. ⚠️ **Integrable por API, NO reutilizable como código** | **C2** |
+| **AIShub** | [mplattu/aishub-collector](https://github.com/mplattu/aishub-collector) | **MIT** (1.068 B → **1.032 B / `7c9b48b52dec`**) | 13 | Red cooperativa de receptores: **se aporta cobertura y se recibe el agregado**. El recolector a MySQL es MIT | **C2/C3** |
+
+### 🔴 LA FORMA DE LICENCIA DE ESTA CAPA, Y POR QUÉ DECIDE LA PROPUESTA
+
+**Las dos piezas de más estrellas del plano (OpenCPN 1.535★ GPL-2.0 y AIS-catcher 829★ GPL-3.0) son
+copyleft, y la única base permisiva con ecosistema (Signal K, Apache-2.0) tiene 454★ — tres veces menos.**
+⇒ 📌 **El camino que elige un estudio que ordena por estrellas es el que le obliga a abrir su producto. La
+recomendación es EXPLÍCITA: Signal K como bus + `libais`/`libaisdemod` como decodificación, y AIS-catcher
+SÓLO como proceso separado detrás de una frontera de red, nunca enlazado.** La receta está en `P76-1`.
+
+🥇 **Y la asimetría real de esta capa: no hay ni una plataforma publicada por un regulador marítimo.** El dato
+oficial de Rijkswaterstaat existe y es consumible, pero **se sirve sin CORS**, de modo que la única forma de
+usarlo en navegador es el **relé que un particular escribió y mantiene**
+(`EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer`). **Eso es coste de integración transferido del Estado al
+aficionado, y es exactamente el hueco que un estudio puede cotizar.**

@@ -13,6 +13,43 @@ updated: 2026-12-17
 
 
 
+## 2026-12-17 — pasada 76: el emisor de la norma no publica NADA, y el ecosistema entero lo sostiene el aficionado con un receptor de 20 €
+
+**Censo de ruido #233–#238, con sus patas negativas y sus controles inventados publicados.**
+
+| # | Token | Repos | Lectura |
+|---|---|---|---|
+| **#233** | `nmea` | **2.153** | el token del **transporte** (NMEA 0183/2000), no del plano: mide la trama serie, no el AIS |
+| **#234** | `vessel` | **8.473** | 🔴 ruido por **framework de despliegue** homónimo (`vessel` CI/CD) y por **vasos sanguíneos** en imagen médica |
+| **#235** | `emsa` | **967** | 🔴 **0 de los primeros resultados es la Agencia Europea de Seguridad Marítima**; `emsa` es apellido y acrónimo genérico |
+| **#236** | `navcen` | **4** | **0 de 4** son el NAVCEN del USCG: un chatbot aeronáutico, un `navCenter` CSS chino y un `Navcenter.html` de Bootstrap |
+| **#237** | `safeseanet` | **0** | **cero limpio**: el sistema europeo de notificación marítima **no tiene ni un repositorio con su nombre** |
+| **#238** | `marinetraffic` / `vesselfinder` | **87 / 22** | el token mide **clientes no oficiales del proveedor de pago**, no el proveedor |
+
+**Controles inventados, correctamente a cero:** `buque pangolin cuantico` **0**, `ais zebra quixote` **0**.
+
+### 🥇🥇🥇 LA CLÁUSULA DE INMEDIBILIDAD SE «ROMPIÓ» Y AL LEERLA QUEDÓ CONFIRMADA — EL CASO INVERSO
+
+Compuestos inventados: `ais message decoder compliance` **0**, `vessel position obligation tracking` **0**,
+`solas carriage audit` **0**, y **`port state control tracking` = 10**. 🔴 **La pasada 53 mandó LEER las filas
+de todo término de control que «falle». Leídas las 10: CERO son marítimas.** Son
+`chrisneagu/FTC-...-Romania-2020` (SDK de robótica FTC, 330★), `subgraph/roflcoptor` (**filtro del puerto de
+control de Tor**, 27★), `ManojKumarPatnaik/Major-project-list`, `srinithi-raghunath/TrafficControlFirewall`…
+⇒ 🥇 **GitHub casó las cuatro palabras por separado. La cláusula se rompió en el RECUENTO y se CONFIRMÓ en el
+FONDO: 0 de 10 en plano.** 📌 **Y es el reverso exacto de la lección de la 53, que decía que leer las filas de
+un control que falla ENCUENTRA artefactos: aquí leerlas SALVÓ la cláusula. La regla real no es «leer porque
+encontrarás algo», es LEER PORQUE EL RECUENTO NO ES LA MEDICIÓN.**
+
+### 🔴 EL EMISOR, MEDIDO CON SU DENOMINADOR: 0 DE 4
+
+**IMO** → `org:imo` existe pero sus **3** repos son de otra «imo» (`cassandra`, `imoxml` —un fork de
+ElementTree—, `dir-watcher`): **0 en plano**. **ITU** → ningún activo del M.1371. **USCG/NAVCEN** → **0 de 4**.
+**EMSA** → `org:emsa` devuelve **HTTP 422**. ⚠️ **Y un 422 NO es inexistencia (obligación 4, que esta KB ya
+pagó en la 74): se declara como NO RESUELTO, no como ausente**; la pata independiente `safeseanet` **= 0**
+apunta en la misma dirección sin cerrarla.
+⇒ **`G75-7` se extiende a una SEXTA familia de organismos: EUROCONTROL 0/2, ATA/A4A 0, ASD/AIA 0, IATA 0, y
+ahora IMO 0/3 + ITU 0 + USCG 0/4, con EMSA NO RESUELTO.**
+
 ## 2026-12-17 — pasada 75: `adexp` es el PRIMER token de esta KB cuya cabeza es 30/30 ruido Y cuyo plano real tiene CERO implementaciones — las dos cosas a la vez
 
 **Censo de ruido, #638–#646, con denominador y unidad (repositorios):**

@@ -9712,3 +9712,50 @@ pueden discrepar**. Una puerta que mire sólo uno se equivoca de forma predecibl
    `TelivityAI/haip`: **4 regiones, similitud 0,9709** ⇒ Apache-2.0 **en sustancia**, con el apéndice ausente
    (525 B) y **una palabra alterada en texto operativo** (`those` → `any`). **Eso se escala a letrado; un
    recuento de bytes a secas lo habría escalado a «licencia desconocida» o lo habría pasado por alto entero.**
+
+## Añadido pasada 76 (2026-12-17) — `P76-1` la frontera de copyleft del AIS, y `Patrón 87` el dato del regulador que llega sin CORS
+
+## Receta 182 — Montar una capa agéntica sobre AIS marítimo SIN heredar la GPL en el producto
+
+**Hechos medidos de los que parte (ninguno inferido):** la fila 1 del plano es **GPL-3.0** (`AIS-catcher`,
+829★); la mejor decodificación permisiva es **Apache-2.0** (`schwehr/libais`, 267★, licencia leída por bytes
+pese a que la API dice `NOASSERTION`); el demodulador MIT existe (`ibelinp/libaisdemod`, 1.072 B →
+**1.032 B / `7c9b48b52dec`**); el bus permisivo es **Apache-2.0** (`SignalK/signalk-server`, 454★).
+
+1. **Captación — proceso SEPARADO, nunca enlazado.** `jvde-github/AIS-catcher` se ejecuta como **binario
+   independiente** y publica por UDP/TCP. **La GPL-3.0 alcanza al trabajo derivado por enlace, no a un proceso
+   que habla por socket.** 🔴 **Si se enlaza su código en el producto, el producto es GPL-3.0.** La alternativa
+   totalmente permisiva, si se quiere evitar el binario, es `ibelinp/libaisdemod` (**MIT**, IQ → AIVDM).
+2. **Decodificación — `schwehr/libais` (Apache-2.0).** Enlazable en producto cerrado, con atribución y
+   `NOTICE`. ⚠️ **Su `LICENSE` NO es el canónico: 9.732 B, sin APÉNDICE y con la línea de copyright
+   antepuesta.** Es Apache-2.0 válido; **el hash no coincide con el canónico y eso NO es un defecto** (ver
+   `repos/foundations.md`, hallazgo 3). Para Python, `M0r13n/pyais` (**MIT**) decodifica **y codifica**.
+3. **Bus — `SignalK/signalk-server` (Apache-2.0, sin apéndice).** Normaliza AIS/NMEA/GPS a un árbol JSON con
+   REST y WebSocket. **Es la frontera correcta para que el agente consuma estado y no tramas.**
+4. **Agente — se escribe, porque NO EXISTE.** **0 de 209** repos del plano son un agente. El sustrato está
+   completo y la capa de razonamiento está vacía: ése es el encargo, no una integración.
+5. **Puerta de licencia antes de escribir una línea:** recorrer los **cuatro locus** (fichero · manifiesto ·
+   README · insignia) con `compose/pasada76_puerta.py`, y **si el dueño es institucional y la API dice `NONE`,
+   buscar `REUSE.toml` / `LICENSES/` ANTES de escribir «sin licencia»** (ley de la 53, caso `osrd`).
+
+## Patrón 87 — El dato oficial que llega SIN CORS: cómo se integra y quién paga el relé
+
+**Caso medido:** Rijkswaterstaat publica los polígonos de sector del **VTS de Rijnmond**, el nivel de agua y
+el viento de Hoek van Holland. Son **datos oficiales y consumibles**. Pero **su servicio web no envía
+cabeceras CORS**, de modo que **ningún navegador puede leerlos directamente**.
+
+**Lo que hace el único repositorio del plano que lo resuelve** (`EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer`,
+**GPL-3.0-only**): un **relé local** restringido a los dos extremos de RWS que usa, escuchando por defecto
+**sólo en `127.0.0.1:8120`**, que **no toca cortafuegos ni router**.
+
+- 📌 **La lectura de negocio, y es el patrón: cuando un regulador publica dato sin CORS, transfiere el coste de
+  integración al consumidor. Quien lo paga hoy es un aficionado con un repo de 2★.** Un estudio que cotice
+  «datos oficiales de autoridad portuaria» debe incluir **el relé, su despliegue y su mantenimiento** como
+  partida propia: no es incidental, es la razón por la que el dato no se usa.
+- ⚠️ **La licencia del relé es `GPL-3.0-only`** — leída del blob, con `SPDX-License-Identifier` en la primera
+  línea, **39 bytes más que el GPL de AIS-catcher, y esos 39 bytes SON la línea SPDX**. **`-only` prohíbe
+  relicenciar bajo versión posterior** (segundo caso en esta KB tras `osrd`, pasada 53). **No se reutiliza su
+  código: se reimplementa el relé, que son ~50 líneas.**
+- 🔧 **Comprobación obligatoria antes de prometer el dato:** el host del regulador puede estar **bloqueado**
+  para la sesión. En esta pasada, `imo.org`, `emsa.europa.eu`, `itu.int` y `navcen.uscg.gov` devolvieron
+  **4 de 4 `connect_rejected` / HTTP 403**. **Eso es un ajuste de entorno, no una medición del regulador.**
