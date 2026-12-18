@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -560,6 +560,37 @@ que conozcan. **No es un precio de software; es la medida del dolor que el softw
 ## Opportunities by region
 
 ### North America
+
+#### Añadido pasada 77 (2026-12-18) — la ley que cierra esta señal es una ley de COMUNICACIONES, no de IA, y por eso no cierra nada
+
+**La pata norteamericana del contrafáctico es la del DERECHO, no la del cifrado.** Las fuentes localizadas
+—**todas SECUNDARIAS y así etiquetadas** (FAQ de aficionados, documentación de `acarsd`, blog de tienda SDR;
+la pregunta de la fuente primaria está **RETIRADA** desde la pasada 76 y **no se re-registra**)— coinciden en
+un punto que resulta ser el decisivo: **47 U.S.C. §605 limita DIVULGAR el contenido de ciertas comunicaciones
+de radio, no RECIBIRLAS.** La documentación de `acarsd` advierte de que *«para ciertos países es ilegal
+reenviar mensajes privados, lo que incluye el contenido de los mensajes ACARS»*.
+
+🥇 **Y ésa es exactamente la razón MEDIBLE de que el ecosistema no se resienta: la restricción recae sobre la
+SALIDA, no sobre la HERRAMIENTA.** Escribir un decodificador es lícito; publicar lo decodificado es lo
+restringido. Medido en la cabeza de 22 del token `acars`: **22 de 22 son del plano** (ruido **0 %**, el token
+más limpio que esta KB ha medido nunca) y **9 de 11 repos leídos POR BYTES conceden licencia**.
+⇒ **Una prohibición de divulgar NO PUEDE suprimir la construcción de herramientas. Sólo podría hacerlo una
+prohibición de RECIBIR.**
+
+**Lado de la demanda (prensa sectorial, no fuente primaria):** Deloitte 2026 — *cerca de un cuarto* de los
+viajeros declara haber usado IA generativa para planificar; **Trip.com**, volumen de pedidos asistidos por IA
+**+≈400 % interanual**; Phocuswright 2026 — los agentes podrían reservar **15–50 % de los billetes aéreos en
+dos años**. **Política:** la Casa Blanca publicó **recomendaciones legislativas para un marco federal de IA
+(marzo de 2026)**; ⚠️ una guía de la **FTC de enero** sobre consentimiento explícito antes de compartir datos
+de clientes con anunciantes **NO SE PUDO CONTRASTAR contra fuente de la FTC y se publica como NO CONFIRMADA**.
+**Actores:** Finnair (primer *Native Order* con Nevio), Frontier (módulos AVIATAR), Accor (*revenue
+management* con IDeaS), Google (reserva hotelera agéntica en pruebas en EE. UU.).
+
+🔴 **`G77-2` — HUECO DE ATRIBUCIÓN, NO DE PRODUCCIÓN, Y SE REPITE RESPECTO DE `G76-2`.** **NINGUNO de los 21
+repositorios del plano queda ubicado en North America.** `sdr-enthusiasts` (3 repos, 143★ sumados) y
+`airframesio` (3 repos) **podrían** ser norteamericanos y **NO se les asigna región**, porque
+`gh api users/{login}` sigue **DENEGADO** (11.ª pasada consecutiva) y ninguno declara afiliación en el
+repositorio. **Cota superior de lo medible, NO ausencia.**
 
 **Evidencia.** 52% planifica con AI, 2% reserva (Phocuswright 2026). **63% de adopción
 biométrica, la más alta del mundo**, junto con la preocupación más fuerte por seguridad de
@@ -3295,6 +3326,45 @@ NO CONFIRMADA** (`G76-5`). ⚠️ **Una fuente del conjunto (`nomadlawyer.org`, 
 viajes de ocio», 43.000 M USD) se descarta por no citable y NO se usa en ninguna cifra.**
 
 ### EMEA
+
+#### Añadido pasada 77 (2026-12-18) — la región tiene a la vez al ADVERSARIO y al ECOSISTEMA, y el emisor de la norma escondió la norma
+
+**EMEA es donde esta pasada encuentra su mecanismo.** **ETSI** —organismo que DISEÑÓ TETRA— publica
+**`org:etsi` = 1 repositorio**, y la cabeza de 5 del token `etsi` es **5 de 5 ruido** (`etsis`, un sistema de
+información estudiantil; `etsi-ai`, una organización de IA sin relación; `ETSIINF`, la escuela de informática
+de la UPM). El **único** implementador real de norma ETSI en esa cabeza es
+**`ika-rwth-aachen/etsi_its_messages`** (**MIT**, **84★**, *push* 2026-12-10) — **mensajes ETSI ITS para V2X,
+publicados por una UNIVERSIDAD, no por ETSI.**
+
+🥇 **QUINTA INDUSTRIA CONSECUTIVA en la que el organismo de normalización no publica código** (`retail` 60
+contó cuatro: MSPA; ESTA/IATSE; marino; IDDSI/ASHA/ESSD). **Y aquí la forma es más dura que en ninguna
+anterior: ETSI no se limitó a NO publicar código — mantuvo SECRETO EL ALGORITMO.** Por eso el artefacto
+central del plano se describe a sí mismo como *«Reverse engineered TETRA cryptographic primitives»*:
+**el ecosistema abierto de esta señal está CONSTITUIDO COMO UN ACTO DE INGENIERÍA INVERSA CONTRA EL EMISOR DE
+LA NORMA.**
+
+**El trabajo, con sus identificadores (prensa técnica, SECUNDARIA):** **Midnight Blue** (firma neerlandesa
+— atribución SECUNDARIA, no verificada en el repositorio) publicó **TETRA:BURST** el 24 de julio de 2023,
+cinco vulnerabilidades en autenticación y cifrado; la más grave, **CVE-2022-24402**, reduce la clave de
+**80 bits a 32** en **TEA1**. **ETSI, como diseñador, niega que sea una «puerta trasera».** El **BSI alemán**
+emitió aviso. En **Black Hat USA 2025** llegó **TETRA:2BURST**: **CVE-2025-52940** (repetición sobre voz
+cifrada extremo a extremo) y **CVE-2025-52944** (inyección de paquetes).
+⇒ 📌 **El ecosistema de un plano cifrado no es de aficionados ni de proveedores: es de INVESTIGACIÓN DE
+SEGURIDAD — y eso explica su licencia**, que es **Apache-2.0** y no la GPL de Osmocom (ver la corrección de
+`77-P4` en la lectura transversal).
+
+**Regla horizontal exigible (prensa sectorial y despachos, SECUNDARIAS):** el **Reglamento de IA de la UE**
+inició **aplicación de nuevas disposiciones en agosto de 2026**; exposición a multas de hasta el **3 % del
+volumen de negocio global**; deberes de **transparencia** sobre contenido generado por IA y *chatbots*;
+**el turismo NO está señalado como sector de alto riesgo** (ABTA), aunque recomendación personalizada y
+reconocimiento facial exigen revisión; **alcance extraterritorial** a empresas británicas que atienden a
+clientes de la UE (Fox Williams). El resumen **«AI and Tourism» de la UE (julio de 2026)** identifica la
+**brecha de competencias** como el obstáculo crítico; hay **Tourism Data Space** y **Tourbit** para pymes, y
+la **European Travel Commission** halla que las organizaciones nacionales de turismo ya usan IA sobre todo en
+marketing e investigación. **Capital y concentración (Skift):** las *startups* europeas de IA de viaje
+levantaron **158 M USD en los tres primeros trimestres de 2026**, **>20 %** del capital riesgo europeo
+revelado ese año; **~75 % de los hoteles europeos son independientes** y arriesgan ser invisibles en las
+respuestas de IA; **Booking Holdings** supera el **70 % de cuota OTA** en Europa y está designado *gatekeeper*.
 
 **Evidencia.** *[sin verificar]* 38% de adopción de AI en travel en Europa Occidental y 42% en
 Medio Oriente, con la transformación digital liderada por el Estado como motor en Medio Oriente
@@ -6604,6 +6674,45 @@ fuente que explique cómo se aplican sus obligaciones a una empresa de viajes en
 
 ### APAC
 
+#### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
+
+**`G76-3` QUEDA PAGADO Y EL CERO DE APAC QUEDA REFUTADO: APAC no es cero, es DISTINTO EN ESPECIE.** La 76
+declaró su cero de APAC *más débil* por haber gastado el control nativo en LATAM. Esta pasada corre control
+**nativo CJK** y **con el instrumento obligado** (deuda 6 de `retail` 60: **`sort=updated`, nunca la cabeza
+por estrellas**).
+
+**`航空無線`** (radio aeronáutica) = **7 repositorios**, y la cabeza leída es, íntegra:
+**`haxitas/koukuu-quiz`** — *航空無線通信士の過去問*, **exámenes pasados del título ESTATAL japonés de
+operador de radio aeronáutica**—, **`SuyamaCorporation/phonetic-alphabet-nato-icao-learn`** (juego de
+memorización del alfabeto fonético OACI), **`mitac31709/radio-drill`** (ejercicio diario NATO/morse/radio
+aeronáutica, PWA), **`Kentaro1043/koudaisai2025-grafana`** (*航空無線監視システムの設定ファイル群* —
+ficheros de configuración de un **sistema de monitorización** de radio aeronáutica para un festival
+universitario) y **`TTY6335/ats_radio_nav_aids`** (extracción de rutas ATS y radioayudas **del AIP japonés**).
+
+🥇 **LA LECTURA, Y ES REGIONAL EN SENTIDO FUERTE: en japonés el código abierto en torno a la radio
+aeronáutica es PREPARACIÓN DE EXAMEN para una CUALIFICACIÓN HABILITADA POR EL ESTADO; en inglés, la misma
+señal produce DECODIFICADORES.** No es que APAC produzca menos: produce **otra clase de artefacto**, porque
+en Japón el acceso al oficio pasa por un **título** (*航空無線通信士*) y el software se organiza alrededor
+del **título**, no alrededor del **receptor**. **Ninguna consulta en inglés devolvió ninguno de los cinco.**
+
+🔴 **Y el `sort=updated` que `retail` 60 prescribió es NECESARIO E INSUFICIENTE, medido aquí.**
+**`数字集群`** (*trunking* digital — la familia a la que pertenece el **PDT** chino, alternativa nacional a
+TETRA) = **63 repositorios**, y **la cabeza de 10 ordenada por `updated` es 10 de 10 FUERA DEL PLANO**:
+réplicas y *sharding* de MongoDB, plataformas digitales corporativas, humanidades digitales, compra
+comunitaria. **La causa NO es la captura por estrellas que `retail` 60 describió, sino la DESCOMPOSICIÓN
+MORFÉMICA del compuesto**: `数字` = «digital» y `集群` = «clúster», de modo que un término técnico de cuatro
+caracteres se evalúa como la **conjunción de dos palabras altísimamente frecuentes**. ⚠️ **Y las dos averías
+son INDEPENDIENTES y ambas están presentes: `Dujltqzv/Some-Many-Books` (27.451★), el repo que `retail` 60
+nombró como culpable de la captura por estrellas, APARECE EN UNA LISTA ORDENADA POR `updated`.**
+
+**Adopción (encuestas de proveedor, no comparables entre sí):** **67 %** de viajeros APAC usan IA para
+planificar parte del viaje (cifra asociada a Booking.com); **49 %** la usan para descubrir destinos (Visa);
+*cerca de la mitad* en **Japón y Corea del Sur** (Criteo). **Regulación:** lo único concreto localizado es
+**Singapur** — **AI Verify** y el **Model AI Governance Framework**—, **no replicados en ASEAN**.
+🔴 **NADA localizado sobre las reglas de IA de JAPÓN aplicadas al viaje: hueco declarado, no ausencia.**
+**Actores:** Booking.com APAC, **Rakuten Travel** (ecosistema de fidelización que cruza comercio, banca y
+telecomunicaciones), informe APAC de Expedia 2026, *Agoda 2026 Travel Outlook*.
+
 **Evidencia — la región con mayor adopción medida, y la más desigual regulatoriamente.**
 - **79% de las empresas de travel de APAC ya usan AI, 97% planea usarla** (investigación
   Expedia Group 2026, APAC).
@@ -9664,6 +9773,34 @@ Group** por infracción antimonopolio, con una multa reportada de **763 M USD en
 **SECUNDARIO**). ⇒ 📌 **En APAC el riesgo regulatorio del plano no es algorítmico: es de posición de mercado.**
 
 ### LATAM
+
+#### Añadido pasada 77 (2026-12-18) — el PRIMER cero de LATAM de esta KB que se publica con su control PASADO en la misma frase
+
+**El plano es cero en LATAM, y por primera vez eso es una afirmación MEDIDA y no una sospecha.**
+Sondeado el vocabulario del oficio en español y portugués: **`radio troncalizado` 0**, **`troncalizado` 0**,
+**`decodificador acars` 0**. 🥇 **Y el CONTROL INTRA-REGIÓN NO ES CERO: `radioaficionado` = 97 repositorios,
+`radioescuta` = 2.** ⇒ **El cero es del PLANO, no del VOCABULARIO ni del buscador** — que es exactamente lo
+que la obligación 6 existe para distinguir, y lo que en la 76 llegó a REFUTAR un cero.
+
+**Y la deuda 11 de `retail` 60 —TERCER fallo consecutivo allí— queda PAGADA AQUÍ: consultado POR PAÍS Y POR
+NOMBRE en español, el plano regulatorio sí devuelve instrumentos por país** (donde «LATAM» devolvía
+marketing de proveedor):
+
+| País | Instrumento localizado | Estado declarado por la fuente |
+|---|---|---|
+| **Chile** | Proyecto de ley de IA **Boletín 16821-19**; **Ley 21.719** de datos personales | Proyecto en el Senado; la 21.719 entraría en vigor el **1-dic-2026**, con propuesta de postergación a **oct-2027** |
+| **Brasil** | **PL 2338/2023** | Aprobado por el **Senado en dic-2024**, **pendiente en la Cámara de Diputados**. 🔴 **Una segunda fuente lo da por «en implementación»: CONFLICTO DECLARADO, no resuelto** |
+| **Colombia** | **CONPES 4144** (feb-2025), política nacional de IA | Vigente; enfoque **sectorial**, decretos para sector público y *sandbox* regulatorio |
+| **Argentina** | **63 iniciativas legislativas** (ene-2025 a feb-2026) | **Ninguna ley aprobada**; rige por principios éticos **sin fuerza de ley** |
+
+**Índice regional:** **ILIA 2026** sitúa a **Chile 1.º (71,4 puntos)** y **Colombia en 56,8**, con Chile,
+Brasil y Uruguay como líderes. **Volumen legislativo (CELE):** al menos **201 proyectos de ley** sobre
+tecnologías digitales en los congresos latinoamericanos entre ene-2025 y feb-2026.
+
+🔴 **HUECO: turismo específico en LATAM sigue casi vacío.** La única pieza localizada que cruza IA y turismo
+es un artículo sobre protección de turistas frente a estafas y *deepfakes*, que afirma alineación de Brasil,
+Perú, Chile y Uruguay; **es fuente de baja solidez, no se corrobora en ninguna otra y se publica como NO
+CONFIRMADA.** **Ningún ministerio de turismo ni CEPAL consultado: declarado, no cerrado.**
 
 **Evidencia — y aquí la narrativa ha ido por delante de los datos durante tres industrias
 seguidas en esta red de KBs, así que se separa lo medido de lo afirmado.**
@@ -16810,3 +16947,97 @@ ella **CUATRO** bloques `### <Región>` — **`travel` NO tiene bloque `Global`*
 ⚠️ **SIRVE PARA SABER QUE SON CUATRO Y EN QUÉ ORDEN, NO PARA SALTARSE LA MEDICIÓN:** el puntero de la 52 iba
 desviado 34, 71, 105 y 147 líneas. **Vuelve a medir con `grep -nE '^### (North America|EMEA|APAC|LATAM)$'` y
 ASEVERA `len(hits)==1` en cada ancla antes de tocar un byte.**
+
+## Añadido pasada 77 (2026-12-18) — lectura transversal: la ley de la 76 se CORRIGE, y lo que fabrica ecosistema no es la emisión sino **el acceso al RECEPTOR**
+
+### 🥇🥇🥇 EL CONTRAFÁCTICO CONTESTA, Y CONTESTA CORRIGIENDO A QUIEN LO PIDIÓ
+
+La 76 cerró: *«el predictor de si una norma tendrá ecosistema abierto es SI LA NORMA OBLIGA A EMITIR EN
+ABIERTO»*. La 77 midió las tres formas de cerrar esa misma señal **dentro de la misma industria** y la ley
+**no sobrevive intacta**: las tres clausuras tienen **efectos distintos y ordenados**, y la emisión resulta
+ser un **proxy** de la variable que de verdad manda.
+
+| Pata | Qué cierra la señal | Censo de la cabeza leída | **Capa** del código | Licencia **leída por bytes** | Efecto sobre (C3) |
+|---|---|---|---|---|---|
+| **Base (pasada 76)** ADS-B / AIS terrestre | nada: emisión obligatoria en claro | 209 repos | aplicación **y** decodificación | 28,7 % | (C3) sostiene el plano |
+| **(S2) ACARS / VDL-2** | **el DERECHO**: divulgar restringido | **22 de 22 del plano** (ruido 0 %) | decodificadores | **9 de 11** conceden | **NINGUNO** |
+| **(S3) TETRA** | **el CIFRADO** del contenido | **9 de 30 del plano** (21 ruido, 70 %) | **9 de 9 capa de SEÑAL, 0 de aplicación** | **7 de 9** conceden | **DESPLAZA** |
+| **(S1) AIS satelital** | **el RECEPTOR**: hace falta un satélite | **0 de 12 filas** son recepción satelital | — | — | **ELIMINA** la pata |
+
+🥇 **LA LEY CORREGIDA: lo que produce ecosistema abierto es que EL RECEPTOR SEA ASEQUIBLE. La obligación de
+emitir en abierto importa SÓLO PORQUE vuelve la señal recibible con una llave de 20 €.** La prueba es que las
+dos clausuras que **dejan el receptor intacto** no eliminan nada: **el derecho no mueve el código** (recae
+sobre la SALIDA, no sobre la HERRAMIENTA) y **el cifrado lo DESPLAZA** de la capa de aplicación a la capa de
+señal y criptoanálisis. **Sólo la clausura que retira el receptor retira el ecosistema.**
+
+🥇 **Y ni siquiera entonces desaparece: MIGRA AL SENSOR ABIERTO MÁS CERCANO.** Las 12 filas de `satellite ais`
+no contienen un solo receptor satelital, pero sí **detección de buques sobre imagen SAR**
+(`debasis-dotcom/Ship-Detection-from-Satellite-Images-using-YOLOV4`, `haziqlandge/satellite-oilSpill-detection`
+sobre **Sentinel-1**). ⇒ 📌 **Cerrada la radio de pago, el ecosistema se reconstituye sobre el radar abierto
+de Copernicus — y vuelve a ser EMEA quien pone el dato abierto, novena confirmación de la ley regional.**
+
+### Marcador del sobre `compose/predictions_pasada77.md` (11.292 B / `sha256₁₂ 2b7f9886269e`, sellado 04:37:55Z)
+
+- **`77-P1` CUMPLIDA (orden).** Virginidad y adyacencia medidas **antes** que clase y licencia.
+  **Rama (a) DISPARADA PARCIALMENTE y declarada:** **(S2) NO es virgen** —`szpajder/libacars` ya estaba en
+  `repos/foundations.md` (MIT, `LICENSE.md` 1.076 B)—; **(S1) y (S3) sí lo son**, y el único rastro previo de
+  `tetra` en toda la KB **es la propia línea de nominación de la 76** (`intel/trends.md:15258`).
+- **`77-P2` INFRAPOTENTE POR SU PROPIA COTA, y la dirección medida es la CONTRARIA.** Medianas: TETRA **96★**
+  (n=9), ACARS **14★** (n=22), AIS satelital **0** (n=0). El sobre exigía **n≥20 por pata**: **TETRA cierra
+  con n=9 ⇒ la pata se declara INFRAPOTENTE y NO se fuerza.** 🔴 **Se publica que la dirección observada
+  invierte lo predicho, y se publica que NO decide nada**, porque la cota se fijó antes de mirar. El
+  mecanismo probable, nombrado y no cobrado: **la atención sigue al EVENTO DE DIVULGACIÓN (un CVE en Black
+  Hat), no a la utilidad** — un decodificador no produce 220★, una vulnerabilidad sí.
+- **`77-P3` ACIERTA, Y ACIERTA EN SU FORMA SELLADA.** (C3) **no** desaparece bajo cifrado, y **las 9 de 9
+  piezas del plano TETRA son de capa de señal** —demodulación (`sdrpp-tetra-demodulator`, `SDR-Tetra-Plugin`),
+  decodificación (`TetraEar`), MAC/PHY (`osmo-tetra`), estación base (`tetra-bluestation`), repetidor DMO y
+  estación TMO (`HamTetra`), criptoanálisis (`TETRA_crypto`, `TETRA_burst`)— y **0 de 9 son de aplicación**
+  (ni flota, ni despacho, ni cuadro de mando). **Consecuencia pre-declarada aplicada: la ley de la 76 queda
+  ACOTADA, no refutada.**
+- **`77-P4` PARTIDA: ACIERTA en la tasa y FALLA en el signo del copyleft, con mecanismo.** La tasa **no es
+  menor** que el 28,7 % del AIS: **TETRA 7 de 9 (77,8 %)**, **ACARS 9 de 11 (81,8 %)**. Pero **el copyleft NO
+  domina TETRA**: 4 permisivas (3 Apache-2.0 + 1 MIT) frente a 3 copyleft (2 AGPL-3.0 + 1 GPL-3.0).
+  🥇 **La razón refina la ley de `retail` 59 en vez de romperla: la disciplina de licencia se hereda del
+  FRAMEWORK, y este plano tiene DOS SUBPOBLACIONES CON DOS DISCIPLINAS — la pila Osmocom/SDR (AGPL/GPL) y la
+  DIVULGACIÓN DE SEGURIDAD (Apache-2.0, las tres de Midnight Blue). La herencia opera por SUBPOBLACIÓN, no
+  por plano.** En ACARS, donde sólo hay una subpoblación, el copyleft sí domina: 5 frente a 4.
+- **`77-P5` FALSIFICADA, 70 % y no ≥80 %.** La cabeza de 30 de `tetra` da **21 de 30 ruido**: marca de
+  acuario, Tetra Pak, prefijo químico (`tetrahedral`, `TEtranscripts`), juegos (`TetraForce`, `tetrasm`,
+  `CursaTetra`), causalidad (`cmu-phil/tetrad`), gráficos (`tetra3d`, `tetra-nerf`), y 🔴 **dos repos de
+  `hak5` que son el WiFi Pineapple «TETRA», un homónimo de MARCA dentro del propio dominio de la radio.**
+  **Falló por defecto porque el clúster de criptoanálisis EMPUJÓ repos del plano hasta la cabeza por
+  estrellas.** El límite de palabra **no sirvió**, como el sobre predijo: `tetra` es palabra completa en los
+  dos sentidos.
+- **`77-P8` ACIERTA EXACTA.** **1 reparable + 4 exentos por sello**, ni uno más (ver §575 de `intel/trends.md`).
+- **`77-P9` ACIERTA CON SU CONTROL PASADO** y **`77-P10` ACIERTA**: exactamente **una** de las tres patas
+  devuelve artefacto nativo CJK (la aeronáutica), y el sobre no había sellado cuál.
+- **`77-P6` EJECUTADA, NO PREDICHA** — y pagó: los controles del lector de licencias **cazaron tres defectos
+  del propio lector antes de clasificar un solo dato**. **`77-P7` NO RE-REGISTRADA.**
+
+### Huecos declarados de la pasada 77
+
+- **`G77-1`** — **`gh api repos/{owner}/{repo}` y `/contents/*` DENEGADOS por ámbito (403), 11.ª consecutiva.**
+  🥇 **Pero esta pasada localiza la vía que sí existe y la deja escrita: rama por
+  `search/repositories?q=repo:o/n` → `default_branch`, bytes por `raw.githubusercontent.com` (200).**
+  **La lectura por bytes NO estaba cerrada; estaba sin instrumentar.**
+- **`G77-2`** — **North America sin un solo repositorio ubicado** (detalle en el bloque regional).
+- **`G77-3`** — **`yealexchen/flyai` y `minical/minical` devuelven HTTP 422 ⇒ `NO RESUELTO`, jamás
+  «ausente»** (obligación 7). Una fuente secundaria afirma que `flyai` es MIT; **no se publica como hallazgo.**
+- **`G77-4`** — **`rats-ry/HamTetra` y 13 repos más SIN UBICAR.** Su `README` confirma el plano (repetidor DMO
+  y estación base TMO por SDR) pero **no declara país**. 🔴 **Se nombra la tentación y se rechaza: NO se
+  infiere país del sufijo del handle.**
+- **`G77-5`** — **CERO fuentes primarias legales leídas.** `47 U.S.C. §605`, el Reglamento de IA de la UE, los
+  CVE y los boletines parlamentarios latinoamericanos se citan **TODOS COMO SECUNDARIOS**, tal como la rama
+  (f) del sobre obligaba. **La pregunta está RETIRADA y no se re-registra.**
+- **`G77-6`** — **`OpenCPN` sigue `UNRESOLVED` de la 76 y esta pasada tampoco lo recorrió.**
+- 🔴 **`G77-7`** — **NINGÚN REPOSITORIO EJECUTADO, 14.ª pasada consecutiva.** Y sigue barato: `TETRA_burst`
+  trae vectores de prueba y `libacars` trae banco de pruebas. **NOMINADO otra vez.**
+
+## Market size — addendum de la pasada 77 (no hay cifra del plano, y se dice)
+
+🔴 **No existe cifra de mercado de la monitorización de señal aeronáutica o TETRA.** Lo que hay es **volumen
+de población** y así se presenta: `acars` **378** repos, `tetra` **6.510** (de los que ~30 % del plano en
+cabeza), `vdl2` **26**, `exactearth` **2**, `gmdss` **32**. Las cifras citables son de la **capa de IA de
+viaje**, no de esta señal: **158 M USD** levantados por *startups* europeas de IA de viaje en los tres
+primeros trimestres de 2026 (**>20 %** del capital riesgo europeo revelado) y **+≈400 %** interanual de
+pedidos asistidos por IA en Trip.com. ⚠️ **Ninguna mide el plano. Contexto, y etiquetado como tal.**

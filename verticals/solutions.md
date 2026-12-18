@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -3483,3 +3483,32 @@ oficial de Rijkswaterstaat existe y es consumible, pero **se sirve sin CORS**, d
 usarlo en navegador es el **relé que un particular escribió y mantiene**
 (`EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer`). **Eso es coste de integración transferido del Estado al
 aficionado, y es exactamente el hueco que un estudio puede cotizar.**
+
+## Añadido pasada 77 (2026-12-18) — no hay Odoo de esto, y la plataforma vertical más grande del viaje **no es permisiva**
+
+### Para la monitorización de señal: TIER C VACÍO, y medido
+
+🔴 **No existe ningún «Odoo / OpenMRS / Moodle» de la monitorización de señal de transporte.** Medido: `acars`
+**378** repos con **máximo 384★**; `tetra` **6.510** con **máximo del plano 220★**; `vdl2` **26** con
+**máximo 1★**; **`org:etsi` = 1 repositorio**. **No hay plataforma, no hay cadencia de *release*, no hay
+*marketplace*.** Lo que hay son **componentes de un solo propósito** que se componen a mano — y por eso las
+recetas de `compose/patterns.md` son recetas de **integración**, no de personalización.
+
+### Para alojamiento, lo que sí existe — con la licencia LEÍDA, que cambia la conclusión
+
+| Plataforma | Licencia **leída por bytes** | ★ | Último *push* | Veredicto para un estudio |
+|---|---|---|---|---|
+| [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | 🔴 **OSL-3.0** — *«Open Software License ("OSL") v. 3.0»*, `LICENSE.md` 10.365 B / `6cec3dc6871d`, **título leído** | **14.650** | **2026-12-15** | **El PMS hotelero abierto más grande que existe, y está VIVO.** 🔴 **Pero OSL-3.0 NO es MIT/Apache/BSD: es copyleft fuerte con cláusula de uso en red. Queda FUERA del conjunto sobre el que Globant puede construir sin más.** *(Mi lector devolvió `DESCONOCIDA` en vez de adivinar: la familia OSL no está en su vocabulario de 7, y **ése es el fallo correcto**)* |
+| [`mehedijaman/hotelio`](https://github.com/mehedijaman/hotelio) | **MIT** (`LICENSE` 1.069 B / `64fbada4f35f`) | 45 | **2023-09-26** | Permisivo de verdad, **pero sin *push* desde hace más de 3 años**. Sirve de referencia de modelo de datos, no de cimiento |
+| **HAIP** *(SourceForge, Apache-2.0 según su ficha)* | ⚠️ **no leída por bytes: no está en GitHub** | — | — | **Declarado y no verificado.** Único candidato Apache localizado; **no se publica como hallazgo firme** |
+| **HotelDruid** *(SourceForge, AGPL según su ficha)* | ⚠️ **no leída por bytes** | — | — | Igual: ficha, no bytes |
+
+⚠️ **`minical/minical` devuelve HTTP 422 ⇒ `NO RESUELTO`, no «ausente»** (`G77-3`).
+🔴 **Y Odoo NO apareció en ninguna consulta de PMS hotelero: no se afirma que tenga ni que no tenga módulo
+hotelero. No medido.**
+
+🥇 **LA MORALEJA VERTICAL DE ESTA PASADA, QUE CRUZA LOS DOS PLANOS: en `travel`, cuando una plataforma abierta
+llega a ser grande, deja de ser permisiva.** `QloApps` 14.650★ **OSL-3.0**; `osmo-tetra`, la pila más
+completa del otro plano, **AGPL-3.0**. **Lo permisivo es lo pequeño (`libacars` 156★ MIT) o lo que viene de
+investigación de seguridad (`TETRA_burst` Apache-2.0). Si el criterio de un estudio es «permisivo Y grande»,
+en esta industria ese cuadrante está casi vacío, y conviene saberlo antes de prometerlo.**

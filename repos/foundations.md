@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -6057,3 +6057,26 @@ escribir «sin licencia».** Y el alcance es la organización entera: **5 repos,
 [OpenCPN/OpenCPN](https://github.com/OpenCPN/OpenCPN) (**1.535★**, el chartplotter libre de referencia, API
 `GPL-2.0`, rama `master`) devolvió **404 en 3 rutas** (`LICENSE`, `LICENSE.md`, `COPYING`). **No se recorrieron
 los cuatro locus por presupuesto** ⇒ se registra como **`UNRESOLVED`, nunca `ABSENT`** (ley de `media` 123).
+
+## Añadido pasada 77 (2026-12-18) — los cimientos de la monitorización de señal de transporte
+
+**Los 21 repositorios del plano, con licencia leída POR BYTES y existencia comprobada (21 de 21 `PRESENTE`,
+0 muertos), están tabulados en `repos/trending.md` bajo la sección de esta misma fecha.** Aquí se fija lo que
+un estudio debe saber **antes de elegir**:
+
+| Si necesitas… | Empieza por | Licencia **por bytes** | Por qué, y qué te ata |
+|---|---|---|---|
+| **Decodificar ACARS** | [`TLeconte/acarsdec`](https://github.com/TLeconte/acarsdec) | **LGPL-2.0, sólo en cabeceras de fuente** | **384★, fila 1 del plano.** 🥇 **La insignia dice «sin licencia» y es FALSO: es LGPL-2.0 y SE PUEDE ENLAZAR.** Un estudio que lea la insignia descarta el mejor punto de partida que existe |
+| …pero con fichero de licencia explícito | [`f00b4r0/acarsdec`](https://github.com/f00b4r0/acarsdec) | **GPL-2.0** (17.895 B) | *Fork* mantenido **más estricto que el original**: pasa de LGPL a GPL plana ⇒ **enlazar deja de ser libre** |
+| **Decodificar VDL Mode 2** | [`szpajder/dumpvdl2`](https://github.com/szpajder/dumpvdl2) | **GPL-3.0** (35.147 B) | 266★; el decodificador VDL-2 de referencia. El token `vdl2` (26 repos, máximo 1★) **no lo encuentra**: hay que saber el nombre |
+| **Interpretar *payloads*** | [`szpajder/libacars`](https://github.com/szpajder/libacars) | **MIT** (1.076 B) | **La única pieza PERMISIVA del núcleo ACARS.** Mismo autor que `dumpvdl2` y **licencia distinta**: el autor eligió por capa — librería permisiva, aplicación copyleft |
+| **Enrutar / agregar** | [`sdr-enthusiasts/acars_router`](https://github.com/sdr-enthusiasts/acars_router) | **MIT** (1.072 B) | Permisivo. Encaja encima de cualquier decodificador |
+| **Un cuadro de mando ya hecho** | [`sdr-enthusiasts/docker-acarshub`](https://github.com/sdr-enthusiasts/docker-acarshub) | **GPL-3.0** (35.129 B) | 122★, *docker-compose* listo. 🔴 **GPL-3.0: si lo empaquetas para un cliente, distribuyes fuente** |
+| **Demodular TETRA** | [`cropinghigh/sdrpp-tetra-demodulator`](https://github.com/cropinghigh/sdrpp-tetra-demodulator) | **GPL-3.0** (35.149 B) | 179★, *plugin* de SDR++ que alimenta `tetra-rx` de `osmo-tetra` |
+| **La pila TETRA completa** | [`osmocom/osmo-tetra`](https://github.com/osmocom/osmo-tetra) | **AGPL-3.0** (34.520 B) | 🔴 **AGPL: el copyleft alcanza al SERVICIO EN RED.** Para una oferta SaaS esto es el bloqueo, no un detalle |
+| **Entender el cifrado** | [`MidnightBlueLabs/TETRA_burst`](https://github.com/MidnightBlueLabs/TETRA_burst) · [`TETRA_crypto`](https://github.com/MidnightBlueLabs/TETRA_crypto) | **Apache-2.0** (10.174 B, **los dos el mismo hash**) | 🥇 **Las piezas MÁS PERMISIVAS del plano TETRA son las de INVESTIGACIÓN DE SEGURIDAD, no las de la pila libre.** Permisivo **y** con patente concedida: es lo que un estudio puede integrar sin pedir permiso |
+
+🥇 **LA LECTURA COMERCIAL EN UNA FRASE: en este plano la masa de estrellas y la libertad de licencia NO están
+alineadas** — el repo más estrellado (`acarsdec`, 384★) esconde su licencia en las cabeceras, la pila más
+completa (`osmo-tetra`) es **AGPL**, y lo único **Apache-2.0** salió de una firma de seguridad haciendo
+ingeniería inversa contra el organismo de normalización.

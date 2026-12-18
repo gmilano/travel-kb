@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -13,6 +13,25 @@ updated: 2026-12-17
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
 
+
+## 2026-12-18 — pasada 77: la regla más vieja de la flota («leer el blob, no la insignia») produjo **tres licencias mal leídas**, y la insignia acertó las tres
+
+**Censo de ruido #239–#240.** *(Serie LOCAL de `travel`. Cabeza medida **#238**; el máximo del fichero
+devuelve **1901**, que es un RECUENTO DE ESTRELLAS y no un id de censo — la no-monotonía que `retail` 60
+obligó a comprobar antes de incrementar. Contador global `noise_series_next: 346` **NO tocado**.)*
+
+| # | Token | Repos | Lectura |
+|---|---|---|---|
+| **#239** | `tetra` | **6.510** | **21 de 30 ruido (70 %)**: acuario, Tetra Pak, prefijo químico (`tetrahedral`, `TEtranscripts`), juegos (`TetraForce`, `tetrasm`, `CursaTetra`), causalidad (`cmu-phil/tetrad`), gráficos (`tetra3d`, `tetra-nerf`). 🔴 **Y dos de `hak5` son el WiFi Pineapple «TETRA»: homónimo de MARCA DENTRO del propio dominio de la radio.** El límite de palabra **NO sirve**: `tetra` es palabra completa en ambos sentidos |
+| **#240** | `mode-s` | **261.941** | 🔴 **EL GUION NO ES LITERAL, ES UNA CONJUNCIÓN**: `mode-s` (261.941) ≈ `mode s` (263.435), mientras `modes` da 7.800. **Y entrecomillar NO es inocuo**: `"gsm-r"` pasa de **841 a 216**, `"mode-s"` a 40.824 ⇒ **las comillas SÍ cambian el recuento**, lo que acota la ley de media 124 («no hay operador de frase»): no son ignoradas, pero tampoco dan coincidencia literal |
+
+### 🥇 El agente no existe en este plano, y se dice con denominador
+
+**0 de los 21 repositorios del plano es un agente de IA.** Ni en TETRA ni en ACARS/VDL-2 hay un solo
+artefacto agéntico: son demoduladores, decodificadores, pilas MAC/PHY, estaciones base y criptoanálisis.
+📌 **El plano es de SEÑAL; la capa de agente de esta KB vive en `agents/top.md` y es, como halló media 124,
+CIEGA AL DOMINIO.** Los dos agentes de viaje verificados por bytes esta pasada están en la tabla de
+`agents/top.md`, y **ninguno toca radio**.
 
 ## 2026-12-17 — pasada 76: el token `ais` es 29/30 ruido, y el contaminante es **el prefijo `AI` de esta propia flota**
 

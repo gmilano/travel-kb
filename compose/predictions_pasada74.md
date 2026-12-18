@@ -1,3 +1,9 @@
+---
+industry: travel
+region: Global
+updated: 2026-12-18
+---
+
 # Sobre sellado — pasada 74 (travel)
 
 **Sellado:** 2026-12-16T08:4xZ, **antes** de leer UN SOLO árbol de primer commit, **antes** de clonar

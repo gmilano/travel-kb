@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -9759,3 +9759,97 @@ cabeceras CORS**, de modo que **ningún navegador puede leerlos directamente**.
 - 🔧 **Comprobación obligatoria antes de prometer el dato:** el host del regulador puede estar **bloqueado**
   para la sesión. En esta pasada, `imo.org`, `emsa.europa.eu`, `itu.int` y `navcen.uscg.gov` devolvieron
   **4 de 4 `connect_rejected` / HTTP 403**. **Eso es un ajuste de entorno, no una medición del regulador.**
+
+## Añadido pasada 77 (2026-12-18) — `Receta 183` y `184` sobre señal de transporte, `Patrón 88` la licencia escondida en las cabeceras
+
+## Receta 183 — Capa agéntica sobre ACARS/VDL-2 **sin** heredar copyleft en el producto **y sin divulgar contenido**
+
+**Para qué sirve.** Vigilancia de operaciones de flota (retrasos, mensajes de mantenimiento, desvíos) a partir
+de la señal que la propia aeronave emite, sin depender de un proveedor de datos.
+
+**Cableado concreto, pieza por pieza, con la licencia LEÍDA POR BYTES:**
+
+1. **Captura y demodulación** — [`TLeconte/acarsdec`](https://github.com/TLeconte/acarsdec) (**LGPL-2.0**,
+   declarada **sólo en las cabeceras de fuente y el README**; la insignia de GitHub dice «sin licencia» y
+   **es falso**). Se ejecuta como **proceso aparte** y se consume su **salida JSON**. 🥇 **Al ser LGPL y no
+   GPL, además PUEDES ENLAZARLO** si algún día necesitas hacerlo, siempre que permitas el reenlazado.
+2. **Interpretación de *payload*** — [`szpajder/libacars`](https://github.com/szpajder/libacars) (**MIT**,
+   1.076 B / `68b6a54b7c64`). **La única pieza permisiva del núcleo**: es la que puede vivir **dentro** de tu
+   binario sin consecuencias.
+3. **Abanico de mensajes** — [`sdr-enthusiasts/acars_router`](https://github.com/sdr-enthusiasts/acars_router)
+   (**MIT**, 1.072 B / `54b7d742d157`). Enruta el JSON a tantos consumidores como quieras.
+4. **VDL Mode 2, si hace falta la otra banda** — [`szpajder/dumpvdl2`](https://github.com/szpajder/dumpvdl2)
+   (**GPL-3.0**, 35.147 B). **Proceso aparte, igual que el 1.**
+5. **El agente** va **ENCIMA**, sobre la cola de JSON. 📌 **Nunca dentro del decodificador**: el plano no
+   produce agentes (0 de 21 repos) y la frontera de licencia está justo ahí.
+
+🔴 **LA FRONTERA DE COPYLEFT, EXPLÍCITA:** mantén **fuera del producto** a
+[`f00b4r0/acarsdec`](https://github.com/f00b4r0/acarsdec) (**GPL-2.0 plana**, el *fork* es **más estricto que
+el original**) y a [`sdr-enthusiasts/docker-acarshub`](https://github.com/sdr-enthusiasts/docker-acarshub)
+(**GPL-3.0**): sirven como **banco de pruebas**, no como cimiento de un entregable cerrado.
+
+⚠️ **LA RESTRICCIÓN QUE DE VERDAD MANDA NO ES LA LICENCIA, ES EL DERECHO DE COMUNICACIONES** *(fuentes
+SECUNDARIAS, declaradas como tales)*: lo restringido es **DIVULGAR el contenido**, no recibirlo —
+`47 U.S.C. §605` en EE. UU.; la documentación de `acarsd` advierte de que *«para ciertos países es ilegal
+reenviar mensajes privados, lo que incluye el contenido de los mensajes ACARS»*. ⇒ 🥇 **DECISIÓN DE DISEÑO,
+NO NOTA AL PIE: el agente debe emitir MÉTRICAS DERIVADAS (retraso, tipo de evento, conteo por aeronave) y
+NUNCA republicar el texto del mensaje. Eso mantiene la herramienta lícita en el mayor número de
+jurisdicciones y es, además, lo que el cliente quiere ver.**
+
+## Receta 184 — Revisión de exposición TETRA para un cliente portuario o ferroviario
+
+**Para qué sirve.** Decirle a un operador de puerto, metro o ferrocarril **si su red TETRA usa TEA1** y qué
+CVE le aplican. **El entregable es un INFORME, y esa es la jugada de licencia.**
+
+1. **Demodular** — [`cropinghigh/sdrpp-tetra-demodulator`](https://github.com/cropinghigh/sdrpp-tetra-demodulator)
+   (**GPL-3.0**, 35.149 B) como *plugin* de SDR++; su salida alimenta `tetra-rx`.
+2. **Pila MAC/PHY** — [`osmocom/osmo-tetra`](https://github.com/osmocom/osmo-tetra) (🔴 **AGPL-3.0**,
+   34.520 B, título Affero leído) **o** su *fork* [`sq5bpf/osmo-tetra-sq5bpf`](https://github.com/sq5bpf/osmo-tetra-sq5bpf)
+   (**AGPL-3.0, COPYING byte-idéntico al padre**), que **añade decodificación de SDS**.
+3. **Evaluar el cifrado** — [`MidnightBlueLabs/TETRA_crypto`](https://github.com/MidnightBlueLabs/TETRA_crypto)
+   y [`TETRA_burst`](https://github.com/MidnightBlueLabs/TETRA_burst) (**Apache-2.0**, 10.174 B,
+   **el mismo hash en ambos**) para comprobar **TEA1** y contrastar contra **CVE-2022-24402** (clave de 80 →
+   32 bits), **CVE-2025-52940** (repetición sobre voz cifrada extremo a extremo) y **CVE-2025-52944**
+   (inyección de paquetes) *(identificadores por prensa técnica, SECUNDARIA)*.
+4. **Reproducir en laboratorio** — [`MidnightBlueLabs/tetra-bluestation`](https://github.com/MidnightBlueLabs/tetra-bluestation)
+   (**Apache-2.0**, 11.357 B) levanta funciones primitivas de estación base.
+
+🥇 **LA JUGADA DE LICENCIA, QUE ES LO QUE HACE VENDIBLE ESTA RECETA: las piezas AGPL y GPL se usan como
+HERRAMIENTA INTERNA y el entregable es un INFORME. El copyleft se propaga al SOFTWARE QUE DISTRIBUYES, no a
+un PDF.** Y si el cliente pide además una **herramienta** para repetir la medición por su cuenta, **sólo las
+piezas Apache-2.0 (los tres repos de Midnight Blue) pueden ir dentro** — lo cual es, felizmente, justo la
+parte que evalúa el cifrado.
+
+⚠️ **Requiere autorización escrita del operador de la red.** Es una revisión de seguridad sobre radio
+propiedad del cliente; sin encargo firmado no se ejecuta.
+
+## Patrón 88 — La licencia que sólo está en las cabeceras de fuente, y por qué cambia la decisión de comprar
+
+**El caso que lo obliga.** `TLeconte/acarsdec`, **384★, fila 1 de su plano**: insignia `none`, **0 ficheros de
+licencia en 12 rutas y ambas cajas**, y sin embargo **README y todas las cabeceras declaran LGPL-2.0**. Un
+estudio que filtre por insignia **descarta el mejor punto de partida del plano por un dato falso**.
+
+**Procedimiento, en orden, y es barato (4 locus):**
+
+1. **Rutas de fichero**, **ambas cajas**: `LICENSE`, `LICENSE.md/.txt`, `COPYING`, `LICENCE`, minúsculas.
+2. **El manifiesto**: `package.json`, `pyproject.toml`, `Cargo.toml`, `*.gemspec`.
+   *(Así se cazó `airframesio/acars-decoder-typescript`: **MIT sólo en `package.json`**.)*
+3. **El README**, sección de copyright.
+4. **Las cabeceras de fuente** del fichero principal.
+
+🥇 **Y LA REGLA QUE DECIDE LA FAMILIA, QUE ES LO MÁS CARO QUE APRENDIÓ ESTA PASADA: SE LEE LA LÍNEA DE TÍTULO,
+NO EL BLOB ENTERO.** La **GPL-3.0 nombra a la AGPL en su sección 13** y la **GPL-2.0 recomienda la Library
+GPL en su párrafo de cierre**, de modo que buscar `affero` o `lesser` por subcadena **marca mal licencias
+auténticas**. Costó **tres veredictos equivocados en una sola pasada** antes de verse.
+
+- **`P77-1` — `compose/pasada77_licencia_por_bytes.py`, commiteado y con sus controles.** Implementa
+  `grant_clause_gate_v1`: clasifica por **CLÁUSULA OPERATIVA DE CONCESIÓN NOMBRADA** (`Grant of Copyright
+  License` **y** `Grant of Patent License` para Apache; `Permission is hereby granted` para MIT; el cuerpo,
+  no el título, para GNU), distingue **PUNTERO** (reenvío a otro fichero), **SOLO-NOMBRE** y
+  **APÉNDICE-SIN-TÉRMINOS**, y **devuelve `DESCONOCIDA` antes que adivinar** — como hizo con la **OSL-3.0**
+  de QloApps. **13 controles (11 positivos + 2 negativos) pasan; los 3 primeros fallos los cazaron los
+  propios controles ANTES de clasificar un solo dato.**
+- **`P77-2` — la vía de lectura por bytes en esta sesión, escrita para que nadie la vuelva a buscar:**
+  `gh api repos/{o}/{r}` y `/contents/*` están **DENEGADOS (403)**, pero
+  **`search/repositories?q=repo:o/n` da `default_branch`** y **`raw.githubusercontent.com` responde 200**.
+  **Rama primero, bytes después. Siempre.**

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -12,6 +12,49 @@ updated: 2026-12-17
 > ciclo tienen contenido distinto.
 
 
+
+## 2026-12-18 — pasada 77: el organismo que diseñó la norma **escondió el algoritmo**, y por eso el ecosistema abierto de esta señal es un acto de **ingeniería inversa**
+
+**Censo de ruido #241–#245, con sus patas negativas y sus controles publicados.** *(Serie LOCAL; cabeza previa
+**#238**, esta pasada toma **#239–#245**.)*
+
+| # | Token | Repos | Lectura |
+|---|---|---|---|
+| **#241** | `vdl2` | **26** | Plano casi muerto por nombre: la cabeza por estrellas tiene **máximo 1★** y contiene `Vdl2juris` (sistema jurídico), `VDL2-Portfolio` y dos «config files for my GitHub profile». El trabajo real de VDL-2 vive en **`dumpvdl2`** (6) y dentro de los repos de `acars` |
+| **#242** | `数字集群` | **63** | 🔴 **10 de 10 FUERA DEL PLANO ordenando por `updated`**: réplicas y *sharding* de MongoDB, plataformas corporativas, humanidades digitales. **Causa: DESCOMPOSICIÓN MORFÉMICA** — `数字`=«digital» + `集群`=«clúster». **`sort=updated` NO lo arregla** (sí arregla la captura por estrellas: son averías independientes, y `Dujltqzv/Some-Many-Books` 27.451★ **aparece igualmente** en una lista por `updated`) |
+| **#243** | `spire` | **6.381** | Contaminación **DENTRO DE ESTA KB**: 9 apariciones de subcadena, **4 ancladas a palabra**, y lo que casaba era **`aspire`** (motor de tarifación de seguros) e **`inspired`**. Anclado a palabra, el operador satelital **Spire** tiene **cero** antecedentes aquí |
+| **#244** | `etsi` | **1.126** | **5 de 5 ruido en cabeza**: `etsis` (información estudiantil), `etsi-ai` (organización de IA sin relación), `Portada-UPM-ETSIINF` (escuela de informática). **`org:etsi` = 1 repositorio.** El único implementador real de norma ETSI es **`ika-rwth-aachen/etsi_its_messages`** (MIT, 84★), de una **universidad** |
+| **#245** | `satellite ais` | **14** | 🥇 **0 de 12 filas es recepción de AIS satelital.** Lo que aparece son receptores SDR genéricos y **detección de buques sobre imagen SAR** (`Ship-Detection-…-YOLOV4`, `satellite-oilSpill-detection` sobre **Sentinel-1**) ⇒ **el ecosistema no murió al cerrarse la radio de pago: MIGRÓ al sensor abierto más cercano** |
+
+### Repos del plano verificados POR BYTES esta pasada (21 de 21 existencia-comprobados, 0 muertos)
+
+| Repo | Licencia **leída por bytes** | ★ | Capa | Región |
+|---|---|---|---|---|
+| [`MidnightBlueLabs/TETRA_crypto`](https://github.com/MidnightBlueLabs/TETRA_crypto) | **Apache-2.0** (`LICENSE` 10.174 B / `0d542e0c8804`) | 220 | criptoanálisis | EMEA *(secundaria)* |
+| [`MidnightBlueLabs/TETRA_burst`](https://github.com/MidnightBlueLabs/TETRA_burst) | **Apache-2.0** (10.174 B / `0d542e0c8804` — **BYTE-IDÉNTICO** al anterior) | 76 | criptoanálisis | EMEA *(secundaria)* |
+| [`MidnightBlueLabs/tetra-bluestation`](https://github.com/MidnightBlueLabs/tetra-bluestation) | **Apache-2.0** (11.357 B / `c71d239df917`) | 92 | pila TETRA / estación base | EMEA *(secundaria)* |
+| [`osmocom/osmo-tetra`](https://github.com/osmocom/osmo-tetra) | **AGPL-3.0** (`COPYING` 34.520 B / `57c8ff33c9c0`, título Affero leído) | 84 | MAC/PHY | EMEA *(secundaria)* |
+| [`sq5bpf/osmo-tetra-sq5bpf`](https://github.com/sq5bpf/osmo-tetra-sq5bpf) | **AGPL-3.0** (34.520 B / `57c8ff33c9c0` — **BYTE-IDÉNTICO al padre**) | 65 | MAC/PHY + SDS | **sin ubicar** |
+| [`cropinghigh/sdrpp-tetra-demodulator`](https://github.com/cropinghigh/sdrpp-tetra-demodulator) | **GPL-3.0** (35.149 B / `3972dc9744f6`) 🔴 *mi lector dijo AGPL; lo corrigió el título* | 179 | demodulación | **sin ubicar** |
+| [`vgpastor/SDR-Tetra-Plugin`](https://github.com/vgpastor/SDR-Tetra-Plugin) | **MIT** (1.072 B / `8c32eb5270fb`) | 96 | demodulación (SDR#) | **sin ubicar** |
+| [`syrex1013/TetraEar`](https://github.com/syrex1013/TetraEar) | **SIN FICHERO en 12 rutas, ambas cajas** | 128 | decodificación + voz | **sin ubicar** |
+| [`rats-ry/HamTetra`](https://github.com/rats-ry/HamTetra) | **SIN FICHERO en 12 rutas** | 83 | repetidor DMO / estación TMO | **sin ubicar** (`G77-4`) |
+| [`TLeconte/acarsdec`](https://github.com/TLeconte/acarsdec) | 🥇 **LGPL-2.0 SÓLO EN CABECERAS DE FUENTE y README** (insignia `none`, 0 ficheros en 12 rutas) — **7.º estado** | 384 | decodificador ACARS | **sin ubicar** |
+| [`f00b4r0/acarsdec`](https://github.com/f00b4r0/acarsdec) | **GPL-2.0** (`LICENSE.md` 17.895 B / `aef8b4222b79`) — *fork MÁS ESTRICTO que el original* | 100 | decodificador (fork) | **sin ubicar** |
+| [`sdr-enthusiasts/docker-acarshub`](https://github.com/sdr-enthusiasts/docker-acarshub) | **GPL-3.0** (35.129 B / `605e9047a563`) | 122 | agregación / UI | **sin ubicar** (`G77-2`) |
+| [`sdr-enthusiasts/acars_router`](https://github.com/sdr-enthusiasts/acars_router) | **MIT** (1.072 B / `54b7d742d157`) — *misma longitud, otro hash* | 19 | enrutado de mensajes | **sin ubicar** |
+| [`airframesio/acarsng`](https://github.com/airframesio/acarsng) | **MIT** (1.171 B / `2ea5d1ad5512`) | 7 | cliente ACARS/VDL/HFDL | **sin ubicar** |
+| [`airframesio/acars-decoder-typescript`](https://github.com/airframesio/acars-decoder-typescript) | **MIT sólo en `package.json`** — 5.º estado de media 124, **UN NOMBRE, NO UNA CONCESIÓN** | 24 | decodificación de texto | **sin ubicar** |
+| [`szpajder/dumpvdl2`](https://github.com/szpajder/dumpvdl2) | **GPL-3.0** (35.147 B / `8ceb4b9ee5ad`) 🔴 *mi lector dijo AGPL* | 266 | VDL Mode 2 | **sin ubicar** |
+| [`szpajder/libacars`](https://github.com/szpajder/libacars) | **MIT** (`LICENSE.md` 1.076 B / `68b6a54b7c64`) | 156 | librería de *payloads* | *ya estaba en esta KB* |
+| [`TLeconte/acarsserv`](https://github.com/TLeconte/acarsserv) | **GPL-2.0** (18.092 B / `8177f9751321`) | 21 | servidor / almacenamiento | **sin ubicar** |
+| [`ika-rwth-aachen/etsi_its_messages`](https://github.com/ika-rwth-aachen/etsi_its_messages) | **MIT** (insignia; *no leída por bytes esta pasada, declarado*) | 84 | mensajes ETSI ITS (V2X) | EMEA *(universidad, declarada en el nombre)* |
+| [`Kentaro1043/koudaisai2025-grafana`](https://github.com/Kentaro1043/koudaisai2025-grafana) | **sin licencia** | 0 | monitorización de radio aeronáutica | **APAC** *(japonés, por lengua)* |
+| [`haxitas/koukuu-quiz`](https://github.com/haxitas/koukuu-quiz) | **sin licencia** | 0 | examen 航空無線通信士 | **APAC** *(japonés, por lengua)* |
+
+🔴 **Las tres filas marcadas «mi lector dijo AGPL» son el hallazgo de método de la pasada, no una errata:
+la GPL-3.0 nombra a la AGPL en su sección 13, y sólo la LÍNEA DE TÍTULO discrimina.** Detalle en
+`intel/trends.md` §575.
 
 ## 2026-12-17 — pasada 76: el emisor de la norma no publica NADA, y el ecosistema entero lo sostiene el aficionado con un receptor de 20 €
 

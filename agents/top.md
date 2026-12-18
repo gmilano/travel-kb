@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -5774,3 +5774,23 @@ El clasificador la marcó **C1** porque su texto nombra un regulador. **Leído e
 polígonos de sector, canales VHF 3/10/60/61/62/63/65/66/80/81, nivel de agua y viento— con un **relé local
 porque el servicio web de RWS no manda cabeceras CORS**. ⇒ 📌 **El regulador no publica CÓDIGO: publica DATO,
 sin CORS, y un aficionado paga el coste de integración. Es el único C1 del censo y, leído, es un C3.**
+
+## Añadido pasada 77 (2026-12-18) — el plano de señal no produce agentes, y se dice con denominador
+
+🔴 **0 de los 21 repositorios del plano censados esta pasada es un agente de IA.** Ni TETRA ni ACARS/VDL-2
+aportan un solo artefacto agéntico: son demoduladores, decodificadores, pilas MAC/PHY, estaciones base y
+criptoanálisis. **El plano es de SEÑAL.** Se registra como medición, no como decepción: confirma en una
+industria más lo que media 124 halló —**la capa de agente es CIEGA AL DOMINIO**— y explica por qué las
+recetas de esta pasada (ver `compose/patterns.md`) ponen el agente **encima** del decodificador y nunca
+dentro.
+
+### Agentes de viaje verificados POR BYTES esta pasada
+
+| Agente | Licencia **leída por bytes** | ★ | Último *push* | Lectura honesta |
+|---|---|---|---|---|
+| [`nirbar1985/ai-travel-agent`](https://github.com/nirbar1985/ai-travel-agent) | **MIT** (`LICENSE` 1.066 B / `49c53a481030`) | 813 | **2025-08-21** | El más establecido de los agentes de viaje con licencia permisiva **real y leída**. 🔴 **Pero lleva ~16 meses sin *push*: se publica con su fecha, no como «activo»** |
+| [`carlyrichmond/context-engineering-ai-agent`](https://github.com/carlyrichmond/context-engineering-ai-agent) | **Apache-2.0** (`LICENSE` 11.357 B / `c71d239df917`) | 26 | **2026-10-13** | Agente de planificación de viaje sobre Vercel AI SDK, de ejemplo y **vivo**. 🥇 **Su `LICENSE` es BYTE-IDÉNTICO al de `MidnightBlueLabs/tetra-bluestation`** — mismo hash, industrias sin relación: la prueba de que el fichero identifica **una plantilla**, no un proyecto |
+
+⚠️ **`yealexchen/flyai` NO SE PUBLICA.** Una fuente secundaria lo da como MIT; `repo:` devuelve **HTTP 422**
+⇒ **`NO RESUELTO`, jamás «ausente»** (obligación 7, hueco `G77-3`). **Lo mismo con `minical/minical`.**
+**Preferimos dos filas reales a cuatro filas con dos inventadas.**

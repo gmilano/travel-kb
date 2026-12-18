@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -15273,3 +15273,150 @@ mide primero** y **NO el signo** (obligaciones 10 y 16); **(d)** toda razón dec
   `AI`**, 96,7 % en cabeza de 30), **`vessel`** (8.473), **`nmea`** (2.153, mide el transporte), **`emsa`**
   (967, **0 es la agencia**), **`marinetraffic`/`vesselfinder`** (87/22, miden clientes del proveedor).
 - ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G76-1` a `G76-7` en `intel/market.md`.
+
+## 575. El texto de una licencia es un corpus HOSTIL para sondear licencias — 2026-12-18, pasada 77
+
+**El hallazgo de método de esta pasada no es sobre la señal: es sobre el medidor, y costó tres veredictos
+equivocados antes de verse.**
+
+### 🥇🥇🥇 LA REGLA MÁS VIEJA DE ESTA FLOTA PRODUJO TRES LICENCIAS MAL LEÍDAS EN UNA SOLA PASADA
+
+«**LEER EL BLOB, NO LA INSIGNIA**» lleva **19 pasadas cazando algo** y es la obligación 1. Esta pasada la
+cumplió al pie de la letra y **se equivocó tres veces de tres**, mientras **la insignia acertaba las tres**:
+
+| Repo | Insignia | Mi lector dijo | **Lo que dice la LÍNEA DE TÍTULO** | Bytes |
+|---|---|---|---|---|
+| `cropinghigh/sdrpp-tetra-demodulator` | GPL-3.0 | **AGPL-3.0** ❌ | `GNU GENERAL PUBLIC LICENSE Version 3` | 35.149 |
+| `sdr-enthusiasts/docker-acarshub` | GPL-3.0 | **AGPL-3.0** ❌ | `GNU GENERAL PUBLIC LICENSE Version 3` | 35.129 |
+| `szpajder/dumpvdl2` | GPL-3.0 | **AGPL-3.0** ❌ | `GNU GENERAL PUBLIC LICENSE Version 3` | 35.147 |
+
+**La causa, localizada leyendo el byte divergente (obligación 2): la GPL-3.0 NOMBRA A LA AGPL EN SU PROPIA
+SECCIÓN 13** — *«13. Use with the GNU Affero General Public License»*. Un sondeo de subcadena por
+`affero general public license` **sobre todo el blob** marca como AGPL **cualquier GPL-3.0 auténtica**.
+
+🥇 **Y NO ES UN CASO AISLADO: LA MISMA PASADA LO ENCONTRÓ EN OTRA FAMILIA.** El párrafo de cierre de la
+**GPL-2.0** recomienda la **Library GPL** (*«If your program is a subroutine library… use the GNU Library
+General Public License instead of this License»*), de modo que `f00b4r0/acarsdec` y `TLeconte/acarsserv`
+**contienen 2 y 1 menciones de «library/lesser» siendo GPL-2.0 planas**.
+
+⇒ 🥇 **LEY DE INSTRUMENTO, MEDIDA DOS VECES EN DOS FAMILIAS: EL TEXTO CANÓNICO DE UNA LICENCIA GNU NOMBRA A
+SUS LICENCIAS HERMANAS. POR CONSTRUCCIÓN, TODO SONDEO DE SUBCADENA SOBRE EL BLOB ENTERO PARA AVERIGUAR LA
+FAMILIA ESTÁ CONTAMINADO POR LA PROPIA LICENCIA. SÓLO DISCRIMINA LA LÍNEA DE TÍTULO.**
+📌 **Y esto SUBSUME el `additional terms ⊂ GPL §7` de `retail` 60: no eran tres contaminaciones sueltas, es
+UNA especie — los encabezados y referencias cruzadas del articulado colisionan con los sondeos.**
+
+🔴 **CORRECCIÓN DE ALCANCE SOBRE LA OBLIGACIÓN 1, Y NO ES UNA RETIRADA:** «leer el blob» sigue siendo
+correcto; lo que esta pasada refuta es tratarlo como **PRESUNCIÓN A FAVOR DEL BLOB**. **Un desacuerdo entre
+insignia y blob LOCALIZA EL ERROR EN UNO DE LOS DOS Y NO DICE EN CUÁL: lo decide LEER EL TÍTULO.** Sin el
+contraste con la insignia, esta pasada habría publicado tres AGPL falsas — y **AGPL frente a GPL es la
+diferencia entre poder y no poder ofrecer un servicio en red a un cliente.**
+
+### 🥇🥇 EL HASH DE UNA LICENCIA ES LA IDENTIDAD DE UN FICHERO Y NUNCA DE UNA LICENCIA — AHORA CON LA PRUEBA LIMPIA
+
+Tres GPL-3.0, **tres longitudes y tres hashes distintos**, y **las tres diferencias son SEMÁNTICAMENTE NULAS**:
+
+- `35.149` vs `35.147` = **2 bytes**: `https://` frente a `http://` en **dos** sitios (cabecera FSF y apéndice
+  `gnu.org`). **La letra `s`, dos veces.**
+- `35.149` vs `35.129` = **20 bytes**: los **20 espacios de centrado** del título.
+
+Y en MIT, **seis ficheros leídos, cinco longitudes** (1.066 / 1.069 / 1.072 / 1.072 / 1.076 / 1.171) con
+🥇 **una colisión EXACTA que vale por todo el argumento: `vgpastor/SDR-Tetra-Plugin` y
+`sdr-enthusiasts/acars_router` pesan AMBOS 1.072 B con hashes distintos, y la divergencia está en el
+carácter 31 de la línea 3 — `Copyright (c) 2021 Víctor García` frente a `Copyright (c) 2022 SDR Enthusiasts`.
+«Víctor García» son 13 CARACTERES y 15 BYTES porque la `í` acentuada pesa 2; «SDR Enthusiasts» son 15
+caracteres y 15 bytes. LA SOBRECARGA UTF-8 DEL ACENTO COMPENSA EXACTAMENTE LA DIFERENCIA DE LONGITUD.**
+⇒ **La colisión de longitud no es rara ni accidental: la fabrica la codificación.** Queda **muerta toda
+anclaje de licencia por el par (longitud, hash)** — y la constante MIT de 1.020 B / `fe2a9817987f` se vuelve
+a publicar por lo que es: **el ancla de UN FICHERO**, declarada con su regla y su fichero de control
+(obligación 18), **no una propiedad de la licencia MIT**.
+
+### 🥇 SÉPTIMO ESTADO DE LICENCIA, Y ES EL REPO Nº 1 DEL PLANO
+
+**`TLeconte/acarsdec` (384★, fila 1 del token `acars`)**: insignia **`none`**, **sin fichero en 12 rutas y en
+ambas cajas**, y **README y TODAS las cabeceras de fuente declaran `GNU Library General Public License
+version 2` (LGPL-2.0)**. **Estado 7: licencia declarada SÓLO EN CABECERAS DE FUENTE.** 🔴 **Consecuencia
+comercial directa: un estudio que lea la insignia ve «sin licencia» en el decodificador ACARS más usado del
+mundo y se da la vuelta, cuando en realidad es LGPL-2.0 y SE PUEDE ENLAZAR.** Y la divergencia sigue:
+**el fork `f00b4r0/acarsdec` añadió un fichero que es la GPL-2.0 PLANA — más estricta que el original**, y
+**el propio autor contradice su README en `acarsserv`**, que sirve GPL-2.0 plana. *(Quinto estado de media
+124 CONFIRMADO en industria distinta: `airframesio/acars-decoder-typescript` no tiene fichero en 12 rutas y
+declara `"license": "MIT"` **sólo en `package.json`** — por `grant_clause_gate_v1` eso es **UN NOMBRE, NO UNA
+CONCESIÓN**.)*
+
+### 🔴 DOS INVARIANTES DE ESTA PROPIA KB EN CONFLICTO DIRECTO, Y LA PUERTA NO MIRABA NINGUNO
+
+Medido **antes de sellar el sobre** y declarado allí como tal (`77-P8`, acertada exacta):
+
+1. La puerta **IMPRIME `SIN FRONTMATTER` y NO LO SUMA A `total_defectos`** ⇒ **salía `0` sobre un corpus que
+   viola la regla de frontmatter del propio proyecto, en 5 ficheros.** **Una condición impresa y no contada
+   es una condición no comprobada.**
+2. **4 de esos 5 llevan sello `sha256₁₂` CITADO y RECOMPUTABLE** (`66 2f58c1d2d205`, `68 2548042b952d`,
+   `69 5c109092d275`, `73 6110a1f44407`, verificados por bytes esta pasada) ⇒ **añadirles frontmatter
+   ROMPERÍA el sello publicado, que la propia puerta verifica.**
+
+🥇 **No se puede cumplir las dos reglas a la vez, y la salida correcta no es elegir: es EXIMIR EXPLÍCITAMENTE
+AL SOBRE SELLADO, CON SU RAZÓN, Y EXIGIR EL FRONTMATTER EN TODO LO DEMÁS, CONTÁNDOLO.** Así queda la puerta
+de la 77. **Reparado el único fichero reparable** (`predictions_pasada74.md`, 9.047 B, **citado en ningún
+sitio**) y **exentos los cuatro sellados**. 🔴 **Y el linaje de la puerta tenía su propio defecto:
+`pasada74_puerta.py` y `pasada75_puerta.py` son BYTE-IDÉNTICOS (`sha256 6bf8511c06ae…`) — la 75 NO añadió
+ninguna comprobación pese a que la regla de herencia exige «más UNA», y su cabecera interna sigue diciendo
+«pasada 74». SEXTA pasada consecutiva de la flota en que el defecto está en el MEDIDOR.**
+
+### Obligaciones de método que hereda la pasada 78 — 2026-12-18, pasada 77
+
+1. 🔧🔧🔧 **LA LÍNEA DE TÍTULO DECIDE LA FAMILIA DE LICENCIA; EL BLOB ENTERO NO** (nueva, 20). El articulado
+   de una licencia nombra a sus hermanas. **Permanente.**
+2. 🔧🔧🔧 **UN DESACUERDO INSIGNIA/BLOB LOCALIZA EL ERROR, NO LO ATRIBUYE** (nueva, 21, y acota la obligación 1).
+   **Nunca presumir a favor del blob: leer el título.**
+3. 🔧🔧🔧 **NINGÚN PAR (LONGITUD, HASH) IDENTIFICA UNA LICENCIA** (nueva, 22). Dos MIT de **1.072 B exactos**
+   difieren; tres GPL-3.0 difieren en **la letra `s` y 20 espacios**. Se publica el ancla **con su regla y su
+   fichero de control**, nunca como propiedad de la licencia.
+4. 🔧🔧🔧 **TODA CONDICIÓN QUE EL MEDIDOR IMPRIME DEBE CONTARSE, Y EL MEDIDOR DEBE ASEVERAR QUE LEYÓ ALGO**
+   (nueva, 23; paga la deuda 7 de `retail` 60 en el instrumento propio de `travel`).
+5. 🔧🔧 **TODO SONDEO DE SUBCADENA, ANCLADO A PALABRA** (heredada de `retail` 60, **y esta pasada añadió dos
+   casos propios**: `spire ⊂ aspire` y `spire ⊂ inspired`, **ambos dentro del corpus de esta KB**).
+6. 🔧🔧 **TODO CERO REGIONAL CON SU CONTROL INTRA-REGIÓN** (heredada, **cumplida y rentable**: `radioaficionado`
+   = 97 convierte el cero de LATAM en un cero del PLANO). **Permanente.**
+7. 🔧🔧 **EN CJK, `sort=updated` ES NECESARIO E INSUFICIENTE** (nueva, 24, corrige la deuda 6 de `retail` 60).
+   Arregla la captura por estrellas; **no arregla la DESCOMPOSICIÓN MORFÉMICA del compuesto** (`数字集群` →
+   `数字`+`集群`, 10 de 10 ruido **ordenando por `updated`**). Las dos averías son **independientes**.
+8. 🔧🔧 **UN 422 NO ES INEXISTENCIA** (heredada, **cumplida**: `flyai` y `minical` quedan `NO RESUELTO`).
+9. 🔧🔧 **NINGUNA AFIRMACIÓN DE AUSENCIA SIN DENOMINADOR EN LA MISMA FRASE** (heredada, **cumplida**: «0 de 9
+   de aplicación», «0 de 12 filas», «22 de 22», «1 de `org:etsi`», «0 de 10 en cabeza CJK»).
+10. 🔧 **EL SOBRE DE PREDICCIONES CONTAMINA EL SONDEO DE VIRGINIDAD DEL PLANO QUE NOMINA** (nueva, 25). Medido:
+    `tetra` daba 8 en la KB, **7 eran mi propio sobre**. **Excluir el sobre de la pasada en curso y DECLARARLO.**
+11. 🔧 **NO SE INFIERE PAÍS DEL HANDLE** (nueva, 26). La tentación concreta y rechazada está en `G77-4`.
+12. 🔧 **NO SE PREDICE EL SIGNO DE UNA SEÑAL NO MIRADA** (heredada, **cumplida en `77-P10`**).
+
+🎯 **NOMINACIÓN PARA LA PASADA 78 — SI MANDA EL ACCESO AL RECEPTOR, EL CASO DECISIVO ES AQUEL EN QUE EL
+RECEPTOR ES GRATIS Y EL DATO ESTÁ PROHIBIDO POR CONTRATO. 🥇 La ley, no el ejemplo.**
+
+**Por qué ésta.** La 77 ordenó tres clausuras (derecho / cifrado / receptor) y concluyó que **sólo la del
+receptor elimina**. Falta **la cuarta clausura, que es la que de verdad gobierna el negocio de `travel`: el
+CONTRATO.** Planos candidatos, con la asimetría dentro de la industria:
+
+- **(T1) GDS / NDC**: el dato de vuelo es **técnicamente trivial de recibir** (una API HTTP) y está cerrado
+  por **licencia de contenido y acuerdo de distribución**, no por física ni por criptografía.
+- **(T2) Datos de tarifa / ATPCO**: receptor gratis, **dato arrendado**.
+- **(T3) Horarios de transporte público (GTFS) frente a GTFS-RT propietario**: **la MISMA especificación**
+  publicada en abierto por unos operadores y bajo contrato por otros ⇒ **celda de control casi perfecta:
+  misma norma, mismo receptor, dos regímenes contractuales.**
+
+⚠️ **Ramas indecidibles pre-declaradas:** **(a)** `NDC` y `GTFS` **podrían estar ya censados en esta KB** —la
+pasada 50 dejó `pasada50_ndc_release_diff.py`— y **hay que medirlo ANTES, excluyendo el sobre propio**
+(obligación 25); si lo están, se usa `(T2)` y **se declara que una sola pata no contesta**; **(b)** `G77-1`
+sigue acotando la ubicación por dueño: **cota superior de lo medible, NO ausencia**; **(c)** se sella **cuál
+se mide primero y NO el signo**; **(d)** toda razón con **su cota y su fichero de control**; **(e)** por
+región y **sin promediar**; **(f)** **ninguna cláusula contractual se afirmará sin fuente primaria, y las
+primarias llevan 16 pasadas inalcanzables ⇒ se declarará SECUNDARIA o no se escribirá.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** lo heredado de la 74/75/76, **y nuevo de la 77: el plano TETRA
+  terrestre** (30 leídos en cabeza, 9 del plano, 7 licencias por bytes), **el plano ACARS/VDL-2** (22 en
+  cabeza, 11 licencias por bytes, 4 loci recorridos en `acarsdec`), **`org:etsi`** (1 repo), **`satellite ais`**
+  (12 filas, 0 de recepción).
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `tetra`** (6.510, **70 % ruido**,
+  homónimo de MARCA incluido), **`mode-s`** (261.941 — 🔴 **el guion NO es literal: `mode-s` ≈ `mode s`
+  = 263.435, es una CONJUNCIÓN; y entrecomillar NO es inocuo, `gsm-r` pasa de 841 a 216**), **`vdl2`** (26,
+  con `Vdl2juris` y carteras personales dentro), **`数字集群`** (63, **descomposición morfémica**),
+  **`spire`** (6.381, y `⊂ aspire`/`⊂ inspired` dentro de esta KB).
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G77-1` a `G77-7` en `intel/market.md`.
