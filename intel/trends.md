@@ -8127,27 +8127,27 @@ coincidencia.
 
 1. 🔧🔧🔧 **NO SELLAR MAGNITUDES.** Tres pasadas, tres fracasos. Sellar **órdenes, estructuras,
    direcciones y mecanismos**. Si hay que sellar un número, que sea un **cociente** o un **orden**.
-2. 🔧🔧🔧 **EL SOBRE DEBE EXIGIR EL MECANISMO, NO SÓLO EL SIGNO.** `55-P4` acertó la dirección con
+3. 🔧🔧🔧 **EL SOBRE DEBE EXIGIR EL MECANISMO, NO SÓLO EL SIGNO.** `55-P4` acertó la dirección con
    la razón equivocada y eso casi pasa por acierto limpio.
-3. 🔧🔧🔧 **LEER EL SOBRE Y LA NOTA DE MÉTODO MÁS NUEVA EL UNO CONTRA EL OTRO, EN AMBAS
+4. 🔧🔧🔧 **LEER EL SOBRE Y LA NOTA DE MÉTODO MÁS NUEVA EL UNO CONTRA EL OTRO, EN AMBAS
    DIRECCIONES, ANTES DE SELLAR.** Funcionó: produjo tres correcciones (partir orden/tamaño, añadir
    nombres propios al censo, y reescribir los cinco términos inventados — este último **convirtió un
    fallo de tres pasadas en un acierto 5/5**).
-4. 🔧🔧🔧 **NUNCA UN NOMBRE CON GUION SIN COMILLAS.** `G-INFO` 37.528 y `N-Number` 440.821.
-5. 🔧🔧🔧 **ESCRIBIR LA BANDERA DE `grep` JUNTO AL NÚMERO.** `-i` y sin `-i` miden poblaciones
+5. 🔧🔧🔧 **NUNCA UN NOMBRE CON GUION SIN COMILLAS.** `G-INFO` 37.528 y `N-Number` 440.821.
+6. 🔧🔧🔧 **ESCRIBIR LA BANDERA DE `grep` JUNTO AL NÚMERO.** `-i` y sin `-i` miden poblaciones
    distintas (tendencia 410).
-6. 🔧🔧 **PREGUNTAR CÓMO NOMBRA LA GENTE EL DEBER antes de censar:** por número (directiva) ⇒ el
+7. 🔧🔧 **PREGUNTAR CÓMO NOMBRA LA GENTE EL DEBER antes de censar:** por número (directiva) ⇒ el
    número; por objeto (un fichero, un padrón) ⇒ el tema (tendencia 406).
-7. 🔧🔧 **LEER DOS LICENCIAS: la del CÓDIGO y la del DATO.** Es el término (ii) de `R55-1` y es lo
+8. 🔧🔧 **LEER DOS LICENCIAS: la del CÓDIGO y la del DATO.** Es el término (ii) de `R55-1` y es lo
    que explica el cero de EMEA.
-8. 🔧🔧 **COMPROBAR EL PROPIETARIO DE CADA FILA** en un token con pocos resultados: aquí descubrió
+9. 🔧🔧 **COMPROBAR EL PROPIETARIO DE CADA FILA** en un token con pocos resultados: aquí descubrió
    una granja de 53.180 repos sosteniendo dos regiones enteras y una persona sosteniendo la tercera.
-9. 🔧🔧 **TODO CERO REGIONAL CON SU CONTROL DENTRO DEL REGULADOR.** Cumplido 4/4: el CAA publicando
+10. 🔧🔧 **TODO CERO REGIONAL CON SU CONTROL DENTRO DEL REGULADOR.** Cumplido 4/4: el CAA publicando
    gratis sus agregados, CASA siendo leída por `egite`, ANAC publicando CC-BY.
-10. 🔧 **DEDUPLICAR POR DESCRIPCIÓN y marcar los `Apify actor:`** antes de contar.
-11. 🔧 **VERIFICAR TODO CERO EN TRES MODOS DE *FORK* con control positivo.** Cumplido en
+11. 🔧 **DEDUPLICAR POR DESCRIPCIÓN y marcar los `Apify actor:`** antes de contar.
+12. 🔧 **VERIFICAR TODO CERO EN TRES MODOS DE *FORK* con control positivo.** Cumplido en
     `"Releasable Aircraft Database"`.
-12. 🔧 **RE-DERIVAR EL PUNTERO REGIONAL** aunque la pasada anterior lo deje medido (5/5 aciertos,
+13. 🔧 **RE-DERIVAR EL PUNTERO REGIONAL** aunque la pasada anterior lo deje medido (5/5 aciertos,
     y aun así re-derivado).
 
 🎯 **NOMINACIÓN PARA LA PASADA 56 — AISLAR EL TÉRMINO (ii) DE `R55-1`, LA LICENCIA DEL DATO.**
@@ -15592,3 +15592,419 @@ declara SECUNDARIA; **(e)** por región y **sin promediar**.
   —`Qloapps/QloApps` y `antonkarasbiz/qloapps-hotel-booking` tienen licencias **BYTE-IDÉNTICAS**
   (`6cec3dc6871d`, 10.365 B) **y el MISMO veredicto**— ⇒ **se RETIRA como no reproducible, según lo que la propia
   `retail` 62 ordenó si una cuarta pasada no la tomaba.**
+
+## 581. La ley ABRIÓ el contrato y los TÉRMINOS DEL REMEDIO lo volvieron a cerrar — contra exactamente la población que escribe open source — 2026-12-19, pasada 79
+
+**La nominación de la 78 preguntaba:** si el contrato es la única clausura que un regulador puede abrir sin tocar
+física ni criptografía, ¿aparece código abierto cuando la abre? **Contestada, y la respuesta no es «sí» ni «no»:
+es que el remedio trae su propia puerta.**
+
+El DMA obliga en sus **artículos 6(9)–(10)** a dar acceso a los datos **gratis, continuo y en tiempo real**, y
+**Booking.com publica un Data Portability API** para cumplirlo. El artefacto existe, está documentado en un
+portal de desarrolladores y sus *Terms of Use* van ya por la **versión 3 (4 de junio de 2026**, tras v1 en
+noviembre de 2024 y v2 en abril de 2025). **Y su página de registro dice que la API
+«is only available for registered business entities and not individual developers».**
+
+⚠️ **FUENTE SECUNDARIA, DECLARADA, Y ES LA FRASE QUE SOSTIENE TODA LA PASADA** (`G79-2`): ni
+`developers.booking.com` ni `eur-lex.europa.eu` **resuelven DNS desde este entorno** —no es un 403, es la
+política de red de la sesión—, así que la cláusula está leída de **extractos de buscador**, no del PDF. Se
+escribe con esa cota y no se presenta de otro modo.
+
+🔴🔴🔴 **EL MECANISMO, Y ES UN MECANISMO Y NO UNA CORRELACIÓN:** la obligación de portabilidad se cumple con una
+API cuyo trámite de alta **excluye a la persona física**. Y la persona física es **la clase mayoritaria del
+plano**: de los **12 repositorios que existen en todo GitHub** para `"data portability api"`, **7 son cuentas
+`User`** y 5 son `Organization` (medido por `owner.type`, no inferido del nombre).
+
+| capa | consulta | repos |
+|---|---|---:|
+| portabilidad obligada, todo el mundo | `"data portability api"` | **12** |
+| portabilidad obligada, **travel** | `booking.com data portability` | **0** |
+| | `booking data portability api` | **0** |
+| | `booking.com portability` | **0** |
+| | `"portability api" hotel` | **0** |
+| | `"portability api" travel` | **0** |
+| | `"portability api" flight` | **0** |
+| | `dma portability travel` | **0** |
+
+**Seis sondas distintas, seis ceros.** 🔑 **Y el control intra-dominio va en la MISMA frase (obligación 8): el
+cero NO es que nadie escriba clientes abiertos de APIs de viaje — `booking.com api client` devuelve 8
+repositorios, `expedia api client` 11 y `amadeus api client` 37. La API COMERCIAL de la misma empresa tiene
+clientes abiertos; la API que le IMPUSO EL REGULADOR no tiene ninguno.**
+
+🥇 **Y el reparto por guardián de acceso termina de fijarlo:** `linkedin data portability` **12**,
+`google takeout api` **44**, `amazon data portability` **12**, `apple data portability` **11**,
+`meta data portability` **10**, `tiktok data portability` **2**, **Booking 0**. **De los guardianes designados,
+el único de `travel` es el único con cero.** Los demás abren su portabilidad a desarrolladores individuales;
+éste no.
+
+📌 **`79-L1` — UN REMEDIO REGULATORIO TIENE SUS PROPIOS TÉRMINOS, Y ESOS TÉRMINOS SON LA VARIABLE QUE DECIDE SI
+NACE ECOSISTEMA ABIERTO.** No la existencia de la obligación, no su fecha de entrada en vigor, no la multa: **el
+trámite de alta.** La 78 midió que el aficionado SOBREVIVE a una clausura contractual; esta pasada mide que
+**puede ser excluido por el remedio que supuestamente la abre.**
+
+## 582. `R79-2`: la «ley del normalizador que no publica» es una ley de `travel`, NO del mundo — y eso ACOTA seis pasadas anteriores — 2026-12-19, pasada 79
+
+Esta KB lleva **seis industrias consecutivas** publicando que el organismo que define el formato no publica el
+código. `79-P5` predijo lo contrario para la celda de control, con su falsador escrito («0 repos abiertos de
+esos cuerpos»). **El falsador no se disparó ni de lejos.**
+
+| cuerpo | organización | repos | lo mejor que publica |
+|---|---|---:|---|
+| Open Banking Limited (OBIE), Reino Unido | `org:OpenBankingUK` | **16** | `read-write-api-specs` 110★, `conformance-suite` **MIT**, empuje 2026-12-16 |
+| Open Bank Project | `org:OpenBankProject` | **94** | `OBP-API` **1.746★**, AGPL-3.0, empuje 2026-12-15 |
+| adorsys (implementador de NextGenPSD2) | `org:adorsys` | **108** | `open-banking-gateway` 342★, AGPL-3.0 |
+| **IATA** | `org:iata` | **2** | **0 con fichero de licencia** (medido en la pasada 78) |
+| **ATPCO** | `org:atpco` | **no existe** | — |
+
+🔑 **El mismo mecanismo regulatorio —acceso por API obligado por ley— produjo en banca un cuerpo de estándares
+con 16 repositorios, cinco de ellos MIT y tres empujados esta misma semana, y en `travel` un organismo con dos
+repositorios y ninguna licencia.** ⇒ **La ley no era del mundo: era de `travel`.** Las seis pasadas que la
+publicaron como general quedan **ACOTADAS A SU INDUSTRIA**, no refutadas: lo que medían sigue siendo cierto
+**dentro** de `travel`.
+
+⚠️ **Cota obligatoria (rama (b) de la nominación, pre-declarada):** banca es **otra industria** y sus cifras
+**no se heredan**. Lo que viaja es el CONTRASTE, no el número. `healthcare` c47 ya dejó escrito que una regla
+contra importar CONSTANTES no protege de importar DISTRIBUCIONES; aquí no se importa ninguna de las dos.
+
+## 583. `R79-3`: el regulador que ESCRIBIÓ la obligación publica 76 repositorios y CERO sobre ella — 2026-12-19, pasada 79
+
+`79-P4` predijo **≤ 2 repos útiles** de la Comisión Europea sobre cumplimiento del DMA. **Medido: `org:ec-europa
+dma` = 0.**
+
+🥇 **Y el control no hubo que construirlo, está dentro de la misma organización:** `org:ec-europa` tiene **76
+repositorios**, encabezados por `europa-component-library` (**164★, EUPL-1.1, empujado el 2026-12-18**, o sea
+ayer). ⇒ **No es que la Comisión no publique código. Publica, publica mucho y publica ayer. No publica ESTO.**
+
+📌 **Es una versión más fuerte de la ley del normalizador, y es más difícil de explicar: cuando el que no publica
+NO publica nada, la hipótesis barata es «no es una casa de software». Cuando publica 76 repositorios y mantiene
+una biblioteca de componentes a diario, esa hipótesis muere y queda la incómoda: el artefacto de cumplimiento
+no se considera software.**
+
+## 584. `R79-4`: cuatro licencias, cuatro formas DISTINTAS de derrotar a un lector de blobs — y la INSIGNIA ganó las cuatro — 2026-12-19, pasada 79
+
+`79-P7` pedía **≥ 1** licencia cuyo blob nombrara a una hermana. **Salieron cuatro patologías y ninguna es la que
+se esperaba.** Todas leídas **por bytes** en la rama medida, con el lector
+`compose/pasada79_licencia_por_titulo.py`.
+
+| # | repo | fichero | bytes | `sha256₁₂` | POR TÍTULO | por_blob | patología |
+|---|---|---|---:|---|---|---|---|
+| 1 | [`ec-europa/europa-component-library`](https://github.com/ec-europa/europa-component-library) | `LICENSE` | 13.135 | `d1ff2b198cc0` | SIN LÍNEA DE TÍTULO | **`GPL`** | 🔴🔴 **el APÉNDICE de la EUPL es una LISTA DE OTRAS LICENCIAS**: nombra la GNU GPL (línea 292), la Open Software License (293) y la Eclipse Public License (295). Su línea 1 dice `European Union Public Licence` y la 2 dice `V. 1.1` |
+| 2 | [`not-a-bank/open-banking-tracker-data`](https://github.com/not-a-bank/open-banking-tracker-data) | `LICENSE.md` | 19.088 | `1f6aeb4a6186` | SIN LÍNEA DE TÍTULO | DESCONOCIDA | **CC BY-NC-SA 4.0**, y el EMISOR (`## creative commons`) va en una cabecera **POR ENCIMA** del nombre de la familia |
+| 3 | [`OpenBankingUK/conformance-suite`](https://github.com/OpenBankingUK/conformance-suite) | `LICENSE.md` | 1.068 | `5f3737c783e9` | SIN LÍNEA DE TÍTULO | DESCONOCIDA | **MIT SIN LÍNEA DE TÍTULO**: empieza en `Copyright 2019 Open Banking Limited` y entra directo a la concesión. 167 palabras normalizadas |
+| 4 | [`getmanfred/linkedin-api-lambda`](https://github.com/getmanfred/linkedin-api-lambda) | `LICENCE` | 20.139 | `2003829cf643` | SIN LÍNEA DE TÍTULO | **CC-BY-SA-4.0** | 🔴 **DEFECTO DE LA COMPROBACIÓN QUE AÑADÍ EN ESTA MISMA PASADA** (ver abajo) |
+
+🔴🔴 **AUTOPSIA DEL DEFECTO PROPIO, Y NO SE REPARA.** La pasada 79 añadió `CC-BY-SA-4.0` a la tabla de títulos
+precisamente por este repo, y **lo añadió mal**: el patrón exigía `Creative Commons Attribution-ShareAlike`, y
+la línea de título del fichero dice sólo **`Attribution-ShareAlike 4.0 International`**. Las palabras «Creative
+Commons» aparecen por primera vez en la **línea 5**, dentro del párrafo que advierte que Creative Commons **no
+es un despacho de abogados**. ⇒ **La obligación 27 («familia y versión viven en líneas distintas») necesita una
+tercera arista: EL EMISOR TAMPOCO VIVE EN LA LÍNEA DE LA FAMILIA.** Se registra como **defecto del
+INSTRUMENTO**, no de la licencia, y **se deja sin reparar** según «re-medir, nunca reparar»: el repo es
+CC-BY-SA-4.0 y no debe publicarse de otro modo.
+
+🔑 **CUATRO DESACUERDOS, CUATRO VECES GANÓ LA INSIGNIA DE GITHUB.** Sumados a los **3 de 3** de la pasada 78, van
+**7 de 7**. La obligación 3 («un desacuerdo insignia/blob LOCALIZA el error, no lo atribuye») **ya no es una
+precaución: es la lectura por defecto.**
+
+🔴 **Y una quinta, que es de otra especie y donde la insignia también acierta:**
+[`Nishfox/SentineL-TikTok-Manager`](https://github.com/Nishfox/SentineL-TikTok-Manager) tiene un fichero
+`LICENSE` de **1.348 B** que es una licencia **PROPIETARIA A MEDIDA**: *«SentineL TikTok Manager — Personal Use
+Only License (Single-User)»*, con `All Rights Reserved`, prohibición expresa de **uso comercial, de agencia y de
+SaaS**. **La insignia dice `NOASSERTION` y `NOASSERTION` ES CORRECTO.** 📌 Es el reverso exacto de `retail` 62
+(`opensourcepos`, MIT + cláusula añadida): allí la etiqueta prometía de más; aquí el fichero se llama `LICENSE`
+y **no concede nada**.
+
+🥇 **LA CONSTANTE MIT, TERCERA INDUSTRIA Y AHORA 7 DE 7.** Los siete ficheros MIT de esta pasada normalizan a
+**165 palabras exactas** (`Inoue-AI`, `MajesteitBart`, `bart1208`, `OpenBankingUK/directory-api-specs`,
+`bankmcp`, `open-banking-chile`, `mcp-dev-latam`) y sus **bytes crudos van de 1.065 a 1.082**. **El recuento de
+palabras viaja; el tamaño en bytes NO.** Reconfirma `media` 125 y `retail` 62 sobre un plano nuevo.
+
+## 585. `R79-5`: la escala, y el `79-P11` que esta KB nunca había visto en un plano regulado propio — 2026-12-19, pasada 79
+
+| capa | consulta | repos | máximo ★ |
+|---|---|---:|---:|
+| banca abierta (celda de control) | `open banking` | **2.790** | **1.746★** (`OpenBankProject/OBP-API`, AGPL-3.0) |
+| banca abierta, entrecomillado | `"open banking"` | **1.784** | — |
+| el marco europeo | `xs2a` | 49 | — |
+| la especificación concreta | `nextgenpsd2` | 18 | — |
+| **portabilidad obligada en `travel`** | seis sondas | **0** | **—** |
+
+**`79-P2` CONFIRMADA** (≥ dos órdenes de magnitud) y **`79-P11` CONFIRMADA** (≥ 1 repo de ≥ 1.000★: **1.746★**).
+🔑 **Ninguna pasada de `travel` había medido un repositorio de más de mil estrellas en su propio plano regulado.
+Éste no es de `travel`: es la celda de control. Y eso es precisamente el hallazgo.**
+
+⚠️ **PERO LA CIFRA DE `psd2` NO ES PUBLICABLE COMO COBERTURA, Y ÉSTA ES LA SERIE DE RUIDO DE LA PASADA** (ver
+sección 586).
+
+## 586. 🆕 Serie de ruido #20 — `psd2` es `PSD` + `2` leído como «to», y el 40 % de su cabeza es Photoshop — 2026-12-19, pasada 79
+
+`psd2` devuelve **1.475 repositorios** y la tentación es publicarlo como el tamaño de la capa de banca abierta.
+**Leída la cabeza por estrellas, 4 de los 10 primeros son herramientas de Photoshop:**
+
+| puesto | repo | ★ | qué es |
+|---:|---|---:|---|
+| 2 | `tsunehimatoi/psd2live` | 1.387★ | suite de *rigging* y animación 2D |
+| 4 | `zs9024/quick_psd2ugui` | 647★ | parsea `.psd` y genera UI de Unity |
+| 9 | `sunsvip/PSD2UGUI_X` | 270★ | **lo mismo**, optimizado |
+| 10 | `fairygui/psd2fgui` | 222★ | convierte `.psd` a paquete FairyGUI |
+
+🔑 **ESPECIE NUEVA, Y NO LA CUBRE NINGUNA OBLIGACIÓN EXISTENTE: el dígito como PREPOSICIÓN.** `psd2` no es una
+sigla que colisione con otra sigla —que es la obligación 31, el prefijo `ATP`+palabra— ni un homógrafo de la
+lengua anfitriona —que es la obligación 30, `era`—. Es **`PSD` + `2` donde el `2` significa *to***, el mismo
+juego que `pic2vec`, `html2pdf` o `doc2x`. **El anclaje a palabra lo acepta porque `psd2` es un token entero, y
+lo aceptaría igual cualquier instrumento de los que esta KB ha construido en 79 pasadas.**
+⇒ **`79-L2`: toda sigla que termine en `2` o en `4` debe sondearse con control de cabeza ANTES de publicar su
+recuento.** Control medido: `photoshop psd2` = **30**, y `psd2 banking` = **295** — ⇒ **la capa de pagos de
+`psd2` es como mucho una quinta parte del número bruto.**
+
+⚠️ **La serie de ruido de `travel` es LOCAL y lleva dos contadores distintos, lo que se dice en vez de
+esconderse:** el contador local de la serie se había quedado en **#19** (pasada 55-ish) y se retoma aquí como
+**#20**, mientras que `noise_series_by_industry.travel` del repo `globant-kb` pasa de **245 a 246**. **No son el
+mismo número y nunca lo fueron.**
+
+## 587. 🔴🔴 La comprobación que esta pasada añadió a la puerta FALLÓ TRES VECES ANTES DE PASAR, y las tres son especies distintas — 2026-12-19, pasada 79
+
+**`NUEVO 13` (`_chequeo_autosiembra()`) nació de un defecto real: la pasada 78 publicó diez cifras de virginidad
+`0/0` que su propia prosa volvió falsas en el mismo commit.** La comprobación es correcta en su intención y
+**falló tres veces seguidas en su implementación**, cada una por una razón distinta. Se publica entero porque es
+lo único que hace auditable el «0 defectos» final.
+
+| intento | falsos positivos | causa, medida | corrección |
+|---:|---:|---|---|
+| 1.º | **68** | 🔴 **`N/M` en una KB de `travel` en español ES LA NUMERACIÓN DE LOS REGLAMENTOS EUROPEOS**: `1107/2006`, `338/97`, `(UE) 2024/1028`, `2015/2302`, `576/2013`, `933/2021`. **Los 68 eran de esa forma** | exigir vocabulario de virginidad en la sección |
+| 2.º | **29** | la marca a ámbito de **SECCIÓN** seguía cazando `(CE) 1107/2006` en secciones que dicen «censado» o «cabeceras» **tres párrafos más abajo** | exigir la marca en la **MISMA LÍNEA** |
+| 3.º | **6** | 🔴 **el regex emparejaba la BACKTICK DE CIERRE de un token con la de APERTURA del siguiente**: en `` `SES.HOSPEDAJES` 0, `933/2021` 0 `` leía `` ` 0, ` `` como término y `933/2021` como la cifra | `(?!\s)` y `(?<!\s)` en los extremos del término |
+| 4.º | **0** | — | ✅ **puerta en verde** |
+
+📌 **`79-L4` — EL PRIMER DEFECTO ES DE LA MISMA FAMILIA QUE LA OBLIGACIÓN 30, PERO SOBRE NÚMEROS.** La 78
+descubrió que **el anclaje a palabra no salva de un homógrafo de la lengua anfitriona** (`era`). Esta pasada
+descubre que **un patrón numérico no salva de la NOTACIÓN DE LA MATERIA**: en una KB cuyo dominio es el derecho
+europeo del viaje, `N/M` no significa «N de M», significa **«Reglamento N del año M»**. Ningún instrumento de
+las 78 pasadas anteriores lo cubría, porque todos se diseñaron contra colisiones de PALABRAS.
+⇒ **Obligación 37: toda comprobación que lea un patrón NUMÉRICO debe llevar un control negativo con la notación
+propia del dominio antes de contar nada.**
+
+🔴 **Y el conflicto de invariantes de la pasada 78 se cobra DOS VECES MÁS, en las dos comprobaciones nuevas.**
+`NUEVO 12` marcaba la tabla de homógrafos BARRADOS del propio sobre de la 79 —porque la marca de barrado vive
+en el **párrafo** y no en la **línea**— y `NUEVO 13` marcaba su cifra `aisp 0/0` —porque el ancla
+`git show HEAD:` está en **otra sección** del mismo sobre—. **En los dos casos el sobre lleva `sha256₁₂` citado y
+recomputable, así que arreglar el texto ROMPERÍA EL SELLO.** ⇒ **Se exime explícitamente al sobre sellado, CON SU
+RAZÓN IMPRESA EN CADA CORRIDA, exactamente como la 78 resolvió el caso del frontmatter.** La puerta imprime hoy
+**cinco exenciones de `NUEVO 13`** y **una de `NUEVO 12`**, con su motivo, en vez de callarlas.
+
+**Estado final de la puerta, con sus controles asertados ANTES del escaneo:**
+`tablas=1.267 · filas_de_datos=7.123 · tablas_sin_datos=0 · sellos citados ok=20, no_recomputables=0,
+fichero_ausente=0 · NUEVO 11: 37 ficheros, 4 sin frontmatter (0 no eximidos) · NUEVO 12: 0 · NUEVO 13: 0`
+⇒ **`defectos reales en el corpus: 0`**, y **`NUEVO 13` suma 2 controles positivos y 6 negativos**, tres de ellos
+nacidos de estos tres fallos y no de un catálogo.
+
+## 588. 🥇🥇🥇 EL CONTRAFÁCTICO, Y LLEGÓ POR UNA DESVIACIÓN DE SEIS PALABRAS EN UN FICHERO DE LICENCIA — 2026-12-19, pasada 79
+
+**El hallazgo más importante de la pasada no estaba buscado, y la cadena que lleva hasta él es el método entero
+funcionando:**
+
+1. La puerta de existencia marcó `yealexchen/flyai` como **no encontrado** (HTTP **422** en `search/repositories`
+   con el calificador `repo:`), que es la deuda `G77-3` que esta KB arrastraba desde la pasada 77.
+2. **Obligación 28** («un 404 no es inexistencia», ahora extendida: **un 422 tampoco**): se sondeó
+   `raw.githubusercontent.com` ⇒ **200 en `main` y en `master`**. **El repositorio existe y es la API de búsqueda
+   la que lo rechaza.** ⇒ **`G77-3` RESUELTO, y en la dirección cautelosa: `flyai` NO tiene fichero de licencia
+   en `main` (rama VIVA, probada por `package.json`), así que la afirmación secundaria de la 77 de que era MIT
+   queda SIN RESPALDO y no se publica.**
+3. Buscando el plano por nombre apareció [`yierlingyi/astrbot_plugin_flyai`](https://github.com/yierlingyi/astrbot_plugin_flyai),
+   **MIT, 1.238 B, `sha256₁₂ 12f02a61d361`, y 171 palabras normalizadas — NO 165.**
+4. 🔑 **Y ahí entró en acción la «constante MIT» como INSTRUMENTO y no como curiosidad: una desviación de 6
+   palabras obliga a leer el fichero.** Diferenciado palabra a palabra contra una MIT de 165, las seis palabras
+   añadidas son **un aviso de procedencia en chino dentro del propio fichero de licencia**: que el proyecto llama
+   al `flyai` **oficialmente liberado por Fliggy**, que se publica bajo MIT y que **«版权归阿里巴巴飞猪所有»** —
+   *el copyright pertenece a Alibaba Fliggy*— con el enlace a `alibaba-flyai/flyai-skill`.
+5. **Verificado por bytes:** [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) —
+   **1.317★ · MIT (1.070 B, `sha256₁₂ f55627ee87d8`, 165 palabras) · rama `main` · empuje 2026-11-30 · «fly ai
+   agent skill»**, y la organización `org:alibaba-flyai` publica **8 repositorios**.
+
+### 🔴🔴🔴 Lo que esto significa, puesto al lado del hallazgo principal
+
+| mecanismo de apertura | quién abre | a quién deja entrar | ecosistema abierto MEDIDO |
+|---|---|---|---:|
+| **obligación legal** (DMA art. 6(9)–(10)) | el **regulador** | *«registered business entities and **not** individual developers»* | **0 repos**, seis sondas |
+| **apertura comercial** (Fliggy / Alibaba) | la **propia plataforma** | cualquiera | **103 repos** con `fliggy`, y **la plataforma publica el suyo: 1.317★, MIT** |
+
+🥇 **`alibaba-flyai/flyai-skill` es, con enorme diferencia, el artefacto agentic de viaje abierto más estrellado
+que esta KB ha medido en 79 pasadas. El segundo del vertical anda en decenas de estrellas.** Y **lo publica el
+proveedor**, que es exactamente la clase (C1) que esta KB llevaba seis industrias midiendo como ausente.
+
+📌 **Dos leyes de esta KB quedan ACOTADAS el mismo día y por el mismo dato:**
+- **«El organismo que define el formato no publica el código»** ⇒ cierto para IATA y ATPCO, **falso para una
+  plataforma que abre por decisión comercial.**
+- **«En travel la capa agentic no pasa de unas pocas estrellas»** ⇒ cierto donde la superficie está cerrada o
+  abierta por obligación; **falso donde la abre su dueño.**
+
+⇒ **`79-L5`: la variable no es REGULADO frente a NO REGULADO. Es QUIÉN ABRE y A QUIÉN DEJA ENTRAR. Una apertura
+voluntaria de una plataforma produjo 1.317★ de código abierto; una obligación legal europea produjo cero.**
+⚠️ **Y la cota honesta: son dos casos, no una serie. Lo que está medido es la MAGNITUD de un contraste, no una
+ley con denominador. `travel` 80 debería buscar un tercer caso antes de tratarlo como regla.**
+
+### La capa que nació de esa apertura, leída por bytes
+
+| Repo | Licencia (POR BYTES) | ★ | Creado | Qué es |
+|---|---|---:|---|---|
+| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | **MIT** (1.070 B, `f55627ee87d8`, **165 pal.**) | **1.317★** | — | 🥇 **La propia plataforma.** Empuje 2026-11-30 |
+| [`megumi-ben/marco-polo.skill`](https://github.com/megumi-ben/marco-polo.skill) | 🔴 **SIN LICENCIA** (insignia `NOASSERTION`) | **147★** | 2026-10-09 | Skill de planificación de viaje con rutas reales y listas de reserva |
+| [`luffy666code/flyai-skill`](https://github.com/luffy666code/flyai-skill) | **MIT** (1.069 B, `3e3ed7be84de`, **165 pal.**) | 0★ | 2026-09-24 | Búsqueda y reserva de vuelo y hotel sobre FlyAI |
+| [`luffy666code/meituan-travel-mcp`](https://github.com/luffy666code/meituan-travel-mcp) | **MIT** (1.069 B, `3e3ed7be84de`, **165 pal.**) | 1★ | 2026-09-24 | Servidor MCP de viaje sobre Fliggy FlyAI. **Licencia BYTE-IDÉNTICA a la anterior, mismo dueño** |
+| [`qinthqod/hotel-monitor-skill`](https://github.com/qinthqod/hotel-monitor-skill) | **MIT** (1.065 B, `b590795f3530`, **165 pal.**) | 1★ | 2026-08-16 | Vigilancia de precio hotelero doméstico en China vía la CLI de FlyAI |
+| [`yierlingyi/astrbot_plugin_flyai`](https://github.com/yierlingyi/astrbot_plugin_flyai) | ⚠️ **MIT + AVISO DE PROCEDENCIA** (1.238 B, `12f02a61d361`, **171 pal.**) | 0★ | 2026-11-18 | **La fila que destapó todo lo anterior** |
+| [`mr-cn/fliggy-mcp`](https://github.com/mr-cn/fliggy-mcp) | 🔴 **SIN FICHERO DE LICENCIA** (rama VIVA, `package.json`) | 0★ | 2026-09-12 | Pasarela para `flyai.open.fliggy.com` |
+| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | 🔴 **SIN FICHERO DE LICENCIA** (rama VIVA, `package.json`) | — | — | **`G77-3` resuelto aquí**: existe (raw 200), la API de búsqueda da **422**, y **no concede nada** |
+
+**8 filas, 8 repos reales, 8 ramas medidas. MIT 5 · sin fichero 3 · 0 divergencias título/blob.**
+🥇 **Y es la PRIMERA VEZ en esta KB que unas palabras AÑADIDAS a una MIT AYUDAN al adoptante en vez de atraparlo:**
+en `retail` 62 el añadido a `opensourcepos` **retiraba** lo que la licencia concedía; aquí **revela quién es el
+dueño del dato aguas arriba**, que es justo lo que la obligación 29 (la licencia del código no responde por el
+dato) obliga a averiguar y que ningún escáner SCA detecta.
+
+## 589. Marcador del sobre `79`, publicado entero — 9 aciertos · 1 PARCIAL con la ambigüedad declarada como MÍA · 2 procedimentales — 2026-12-19, pasada 79
+
+**Sobre `compose/predictions_pasada79.md`, 10.705 B, `sha256₁₂ 65e2d4941e2a`, sellado 2026-12-19T10:36:35Z**,
+antes de la primera búsqueda web y de la primera llamada a la API de GitHub. Copia fuera del repo guardada en el
+momento del sellado.
+
+| predicción | falsador escrito | resultado |
+|---|---|---|
+| `79-P1` orden, no signo | — | ✅ **CUMPLIDA**: se midió portabilidad → celda de control → composición por clase, en ese orden |
+| `79-P2` ≥ 2 órdenes de magnitud | `travel` dentro de uno | ✅ **CONFIRMADA**: 2.790 / 1.784 frente a **0** |
+| `79-P3` 0 clientes abiertos de una API de portabilidad | ≥ 1 repo | ⚠️ **PARCIAL — ver autopsia** |
+| `79-P4` Comisión Europea ≤ 2 repos útiles de DMA | ≥ 3 | ✅ **CONFIRMADA**: `org:ec-europa dma` = **0** |
+| `79-P5` los cuerpos de estándares de banca SÍ publican | 0 repos | ✅ **CONFIRMADA**: 16 / 94 / 108 |
+| `79-P6` autosiembra (ya medida) | — | ✅ **SOSTENIDA**: 10 de 10 en prosa, **0 de 14 en cabeceras** |
+| `79-P7` ≥ 1 licencia cuyo blob nombre a una hermana | 0 en ≥ 8 | ✅ **CONFIRMADA y superada**: la EUPL nombra **tres** |
+| `79-P8` las 4 regiones escritas, cada cero con su control | — | ✅ **CUMPLIDA** en `intel/market.md` |
+| `79-P9` fuente primaria inalcanzable | alcanzarla | ✅ **CONFIRMADA, y de forma MÁS DURA de lo predicho** |
+| `79-P10` 403 uniforme en `curl -sI github.com` | cualquier 200 o 404 | ✅ **CONFIRMADA**: **8 de 8** |
+| `79-P11` ≥ 1 repo de ≥ 1.000★ en la celda de control | máximo < 1.000★ | ✅ **CONFIRMADA**: **1.746★** |
+
+### 🔴 Autopsia de `79-P3`, y la ambigüedad es MÍA, no del mundo
+
+El sobre escribió: *«no existirá NINGÚN cliente abierto de la API de portabilidad de un guardián de acceso
+**nombrado**»*. **Leída en su literalidad, está REFUTADA: existen 12**, y son de LinkedIn, Google, TikTok,
+Amazon, Apple y Meta. **Leída en el plano que la pasada nominó —`travel`— está CONFIRMADA: seis sondas, seis
+ceros.** 📌 **La culpa es del sobre: escribí «un guardián nombrado» cuando quería decir «el guardián de este
+vertical», y la diferencia no es cosmética — es exactamente la diferencia entre el hallazgo y su contrario.**
+⇒ **`79-L3`: una predicción cuyo sujeto es «el guardián/el proveedor/el organismo» DEBE nombrar el vertical en
+la misma frase, porque el plano de una KB vertical no es el plano del mundo.** Se publica como **PARCIAL** y no
+se reclama como acierto.
+
+🥇 **Y la refutación literal vale más que el acierto: los 12 repos que SÍ existen son la prueba de que el
+mecanismo funciona cuando los términos admiten a la persona física. Sin ellos, el cero de `travel` sería
+"nadie escribe esto" en vez de "a éstos no los dejan".**
+
+### Sobre `79-P9`: se confirmó por una razón distinta de la predicha, y se dice
+
+El sobre predijo **inalcanzable** y dio por supuesto el mecanismo de `G78-1` (rechazo del proxy). **Lo medido es
+otra cosa: `eur-lex.europa.eu` y `developers.booking.com` NO RESUELVEN DNS desde este entorno** — son hosts
+fuera de los dominios permitidos de la sesión, no un 403. **El resultado coincide; la causa no.** Se registra
+así porque un acierto con la causa equivocada es medio acierto.
+
+## 590. Obligaciones de método que hereda la pasada 80 — 2026-12-19, pasada 79
+
+1. 🔧🔧🔧 **TODA COMPROBACIÓN QUE LEA UN PATRÓN NUMÉRICO LLEVA UN CONTROL NEGATIVO CON LA NOTACIÓN PROPIA DEL
+   DOMINIO** (nueva, 37; es `79-L4`, y nace de **68 + 29 + 6 falsos positivos PROPIOS en tres intentos**).
+   En una KB de derecho europeo del viaje, `N/M` es **«Reglamento N del año M»**, no «N de M». **Misma familia
+   que la obligación 30, pero sobre NÚMEROS.** **Permanente.**
+2. 🔧🔧🔧 **EL TRÁMITE DE ALTA DE UN REMEDIO ES LA VARIABLE, NO LA OBLIGACIÓN** (nueva, 32; es `79-L1`). Antes de
+   publicar que «no hay código abierto para X obligado por ley», **leer quién puede registrarse**. **Permanente.**
+3. 🔧🔧🔧 **UNA PREDICCIÓN SOBRE «EL PROVEEDOR / EL ORGANISMO / EL GUARDIÁN» DEBE NOMBRAR EL VERTICAL EN LA MISMA
+   FRASE** (nueva, 33; es `79-L3`, y nace de la ambigüedad de `79-P3`, que es MÍA). **El plano de una KB
+   vertical no es el plano del mundo.**
+4. 🔧🔧🔧 **TODA SIGLA TERMINADA EN `2` O EN `4` SE SONDEA CON CONTROL DE CABEZA ANTES DE PUBLICAR SU RECUENTO**
+   (nueva, 34; es `79-L2`). `psd2` = 1.475 y **4 de los 10 primeros por estrellas son Photoshop**: el dígito es
+   la preposición *to*. **No lo cubre ni la 30 (homógrafo) ni la 31 (prefijo de sigla).**
+5. 🔧🔧🔧 **EL EMISOR DE UNA LICENCIA NO VIVE EN LA LÍNEA DE LA FAMILIA** (nueva, 35; tercera arista de la
+   obligación 27). Medido como defecto PROPIO en `getmanfred/linkedin-api-lambda`: la línea de título dice
+   `Attribution-ShareAlike 4.0 International` y «Creative Commons» aparece en la línea 5.
+6. 🔧🔧🔧 **UN DESACUERDO INSIGNIA/BLOB LOCALIZA EL ERROR, NO LO ATRIBUYE** (heredada, 21/3, **y va 7 de 7 a favor
+   de la INSIGNIA entre las pasadas 78 y 79**). **Ya no es una precaución: es la lectura por defecto.**
+7. 🔧🔧 **EL ÍNDICE DE CABECERAS ES INMUNE A LA AUTOSIEMBRA DE LA PASADA NOMINANTE** (nueva, 36; es `79-L1` del
+   sobre). `62-L1` y `62-L3` son **complementarias**: la primera dice dónde mirar y resiste el defecto que
+   descubrió la segunda. **Medido: 10 de 10 términos sembrados en prosa, 0 de 14 en cabeceras.**
+8. 🔧🔧🔧 **LA VARIABLE NO ES REGULADO FRENTE A NO REGULADO, SINO QUIÉN ABRE Y A QUIÉN DEJA ENTRAR** (nueva, 38;
+   es `79-L5`). Una apertura comercial de plataforma produjo **1.317★** de código abierto de viaje
+   (`alibaba-flyai/flyai-skill`, MIT por bytes); una obligación legal europea produjo **0**. ⚠️ **Son DOS casos:
+   es la MAGNITUD de un contraste, NO una ley con denominador. La 80 debe buscar un tercer caso antes de
+   tratarlo como regla.**
+9. 🔧🔧 **UN 404 EN N NOMBRES DE FICHERO NO ES INEXISTENCIA — Y UN 422 DE LA API DE BÚSQUEDA TAMPOCO** (heredada,
+   28, **cumplida, instrumentada y EXTENDIDA**: el lector sondea 12 nombres y 8 artefactos de construcción y
+   distingue «sin licencia, rama VIVA» —8 casos— de «rama inalcanzable» —0 casos—; y `yealexchen/flyai`, que
+   `search/repositories` rechaza con **422**, devuelve **200** en `raw.githubusercontent.com`, lo que
+   **RESUELVE `G77-3`**: existe, y **no concede nada**).
+10. 🔧🔧 **UNA DESVIACIÓN DE LA CONSTANTE MIT NO ES RUIDO: ES LA SEÑAL DE QUE HAY QUE LEER EL FICHERO** (nueva,
+    39). **171 palabras en vez de 165** destaparon un aviso de procedencia en chino que nombraba al dueño del
+    dato aguas arriba y **llevó al hallazgo principal de la pasada**.
+11. 🔧🔧 **TODO CERO REGIONAL CON SU CONTROL INTRA-REGIÓN EN LA MISMA FRASE** (heredada, **cumplida y la más
+   rentable de la pasada**: `booking.com data portability` = 0 **frente a** `booking.com api client` = 8, de la
+   MISMA empresa). **Permanente.**
+12. 🔧🔧 **NINGUNA AFIRMACIÓN DE AUSENCIA SIN DENOMINADOR** (heredada, **cumplida**: «7 de 12», «4 de 10»,
+   «0 de 76», «6 sondas, 6 ceros», «7 de 7»).
+13. 🔧 **EL SOBRE NO PUEDE CONTAMINAR SU PROPIO SONDEO** (heredada, 25, **resuelta por construcción**:
+    `git show HEAD:`).
+14. 🔧 **CIFRAS EN CONFLICTO SE PUBLICAN LAS DOS CON SU EMISOR, NUNCA PROMEDIADAS** (heredada, **cumplida**: la
+    adopción de IA en APAC se publica como 64 % (Skift/Booking.com, abril 2026) **y** 67 % (SCMP citando a
+    Booking.com) **y** 60 %, con su emisor cada una).
+15. 🔧 **UNA CONTRADICCIÓN ENTRE FUENTES SE MARCA, NO SE RESUELVE** (heredada, **cumplida**: la fecha de envío
+    del borrador de §1033 a OIRA se publica como **4 de agosto** *y* **6 de agosto de 2026**, con sus dos
+    fuentes, sin elegir).
+
+🎯 **NOMINACIÓN PARA LA PASADA 80 — LA QUINTA CLAUSURA: EL CERTIFICADO. SI EL TRÁMITE DE ALTA ES LA VARIABLE
+(obligación 32), ¿QUÉ PASA CUANDO EL TRÁMITE ES CRIPTOGRÁFICO Y NO CONTRACTUAL?**
+
+**Por qué ésta, y nace directamente del hallazgo de esta pasada.** Las cuatro clausuras medidas son el DERECHO
+(77), el CIFRADO de la señal (77), el RECEPTOR (77) y el CONTRATO (78/79). **Falta la que la celda de control de
+esta pasada tiene y `travel` no: en banca abierta no basta con firmar unos términos — hace falta un
+CERTIFICADO eIDAS (QWAC/QSEAL) emitido por un tercero de confianza y una autorización de la autoridad nacional
+como AISP/PISP.** La pregunta falsable: **¿una puerta criptográfica produce MÁS o MENOS open source que una
+puerta contractual?** El sobre de la 79 midió que la contractual excluye a la persona física **por el
+reglamento del trámite**; la criptográfica la excluiría **por el coste del certificado**, que es un mecanismo
+distinto con un precio observable.
+
+**Virginidad medida CONTRA `git show HEAD:` ANTES de escribir nada de esta pasada** (obligación 25, `62-L3`), en
+las DOS puertas, con 10 de 10 controles (4 negativos): `qwac` **0/0**, `qseal` **0/0**, `tpp` **0/0**,
+`aisp` **0/0**, `pisp` **0/0**, `dcr` **0/0**, `dynamic client registration` **0/0**, `mutual tls` **0/0**,
+`client certificate` **0/0**, `qualified certificate` **0/0**, `certificado cualificado` **0/0**,
+`trust framework` **0/0**, `trust list` **0/0**, `arc accreditation` **0/0**, `acreditacion` (sin tilde) **0/0**.
+
+⚠️ **Contaminantes y trampas PRE-DECLARADOS, y uno es de la especie que esta misma pasada bautizó:**
+- 🔴 **`acreditación` = 55 aciertos / 0 cabeceras — vocabulario de dominio de la lengua anfitriona, BARRADO como
+  sonda de cobertura.** `accreditation` (inglés) = 3 y `iata accreditation` = 2: **la KB habla de acreditación
+  en español y no en inglés, y mezclarlos inflaría la cifra.**
+- 🔴 **LA DISTINCIÓN QUE HAY QUE ESCRIBIR ANTES DE BUSCAR: el CERTIFICADO QUE AUTORIZA AL CLIENTE no es la
+  CREDENCIAL QUE LLEVA EL VIAJERO.** `digital travel credential` = 8, `mdoc` = 17 y **`mdl` = 31 con CABECERA**
+  ⇒ **la capa de credencial del viajero YA ESTÁ CENSADA y NO SE REABRE.** Confundirlas sería repetir una pasada
+  entera creyendo que es nueva.
+- ⚠️ **`dcr` y `tpp` son siglas de TRES LETRAS** (obligación 31, prefijo de sigla): se sondean con
+  `dynamic client registration` y `third party provider` escritos enteros, nunca por la sigla desnuda.
+- ⚠️ **`mdl` colisiona además con los ficheros `.mdl` de Simulink/Modelica** — homónimo, y es otra razón para no
+  tocarlo.
+
+⚠️ **Ramas indecidibles pre-declaradas:** **(a)** el precio de un QWAC **puede no ser publicable** sin pedir
+presupuesto, y entonces el hallazgo es ese hueco, con su denominador; **(b)** banca sigue siendo **otra
+industria** y toda comparación se escribe **con su cota** (obligación heredada de la rama (b) de la 79);
+**(c)** se sella **qué se mide primero y NO el signo**; **(d)** los textos primarios (RTS de SCA, eIDAS 2)
+**podrían volver a no resolver DNS** desde este entorno, y entonces se declara SECUNDARIA; **(e)** por región y
+**sin promediar**.
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** lo heredado de la 74–78, **y nuevo de la 79: el plano de la
+  portabilidad obligada** (12 repos, 10 licencias leídas por bytes, composición por `owner.type`), **la celda de
+  control de banca abierta** (`open banking`, `psd2`, `xs2a`, `nextgenpsd2`, `org:OpenBankingUK`,
+  `org:OpenBankProject`, `org:adorsys`), **`org:ec-europa`** (76 repos, 0 de DMA), **la credencial del viajero**
+  (`mdl`, `mdoc`, `digital travel credential`).
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `psd2`** (1.475, **dígito como
+  preposición**, 40 % de la cabeza es Photoshop), **`gatekeeper`** (17, genérico de software),
+  **`interoperabilidad`** (14), **`ais`** (139/10, **homónimo INTERPASADA dentro de esta misma KB**),
+  **`acreditación`** (55, lengua anfitriona).
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G79-1` a `G79-5` en `intel/market.md`.
+- ✅ **DEUDA SALDADA: `G77-3` RESUELTO tras dos pasadas abierta.** `yealexchen/flyai` **existe** (raw **200** en
+  `main` y `master`), la API de búsqueda lo rechaza con **422**, y **no tiene fichero de licencia en 12 nombres
+  con la rama probada viva por `package.json`** ⇒ la afirmación secundaria de la 77 de que era MIT queda **SIN
+  RESPALDO y no se publica**.
+- 🔴 **DEUDA NUEVA, DECLARADA EL DÍA QUE NACE:** **ninguno de los 12 repos de portabilidad se EJECUTÓ.** Se
+  leyeron licencias, metadatos y clase de dueño; **no se comprobó que ninguno FUNCIONE contra la API real.** Si
+  la pasada 81 no la toma, se retira como no tomable desde este entorno.

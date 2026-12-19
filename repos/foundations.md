@@ -6111,3 +6111,48 @@ red**, y la alternativa permisiva (`open-hotel-pms`, 8★; `open-channel-manager
 🔑 **Ésta es la asimetría de compra más dura que ha medido esta KB: estrellas y adoptabilidad apuntan en
 sentidos opuestos, igual que en `retail` 62 con `opensourcepos`, y por una razón DISTINTA — allí era una
 cláusula añadida a una MIT, aquí es una licencia entera que nadie reconoce.**
+
+## 2026-12-19 — pasada 79: los repos fundacionales del acceso obligado, y están TODOS en la celda de control
+
+**El plano de esta pasada no tiene capa fundacional en `travel`** (ver `agents/top.md`: seis sondas, seis ceros).
+La que existe está en **banca abierta**, que es la celda de control de otra industria con ocho años de ventaja.
+⚠️ **Se publica con su cota (rama (b) de la nominación): son cifras de OTRA industria y NO se heredan. Lo que
+viaja es el CONTRASTE, no el número.**
+
+Todas las licencias **leídas por bytes** en la rama medida. **5 de 10 ramas medidas no son `main`**: `develop`
+(×3), `master` (×5), `v5-dev` (×1) — **50 %**, frente al 22,2 % de la pasada 78, el 25,0 % de `retail` 62 y el
+18,2 % de `media` 125. ⚠️ **Muestra CURADA, no aleatoria: el sesgo es que los cuerpos de estándares usan
+`develop`.**
+
+| Repo | Licencia (POR BYTES) | ★ | Rama medida | Empuje | Para qué sirve / reserva |
+|---|---|---:|---|---|---|
+| [`OpenBankProject/OBP-API`](https://github.com/OpenBankProject/OBP-API) | **AGPL-3.0** (34.520 B, `57c8ff33c9c0`, 5.523 pal.) | **1.746★** | `develop` | 2026-12-15 | Plataforma REST para bancos: cuentas, transacciones, pagos, PSD2/XS2A. 🔴 **Copyleft de red: alojarlo para el cliente obliga a liberar la fuente. El repo más grande del plano es el menos adoptable** |
+| [`adorsys/open-banking-gateway`](https://github.com/adorsys/open-banking-gateway) | **AGPL-3.0** (34.523 B, `0d96a4ff68ad`, 5.523 pal.) | 342★ | `develop` | 2026-01-09 | Pasarela y adaptadores a interfaces bancarias europeas. 🔴 Mismo problema. ⚠️ **Sin empuje desde enero de 2026** |
+| [`OpenBankingUK/read-write-api-specs`](https://github.com/OpenBankingUK/read-write-api-specs) | 🔴 **SIN FICHERO DE LICENCIA** (rama `master` VIVA, probada por `README.md`) | 110★ | `master` | 2026-10-20 | Las especificaciones oficiales Read/Write del estándar británico. 🔴 **El repo más citado del cuerpo de estándares NO CONCEDE NADA** |
+| [`not-a-bank/open-banking-tracker-data`](https://github.com/not-a-bank/open-banking-tracker-data) | 🔴🔴 **CC BY-NC-SA 4.0** (19.088 B, `1f6aeb4a6186`) | 334★ | `master` | 2026-12-11 | El directorio de APIs de banca abierta. 🔴 **NonCommercial: INUTILIZABLE en un entregable de cliente**, y es el directorio más completo que hay |
+| [`OpenBankingUK/conformance-suite`](https://github.com/OpenBankingUK/conformance-suite) | **MIT SIN LÍNEA DE TÍTULO** (1.068 B, `5f3737c783e9`, 167 pal.) | 24★ | `develop` | **2026-12-16** | 🥇 **La pieza adoptable del cuerpo de estándares: el banco de conformidad oficial, MIT, empujado esta semana.** Es el equivalente exacto de lo que `travel` NO tiene |
+| [`OpenBankingUK/directory-api-specs`](https://github.com/OpenBankingUK/directory-api-specs) | **MIT** (1.069 B, `14d1bad2fbe0`, **165 pal.**) | 24★ | `master` | 2026-10-02 | Especificaciones del directorio de participantes. Permisiva y limpia |
+| [`noskillish/bankmcp`](https://github.com/noskillish/bankmcp) | **MIT** (1.066 B, `5ce3ec5ea925`, **165 pal.**) | 350★ | `main` | 2026-12-02 | 🥇 **La capa agentic de la celda de control: servidor MCP autoalojado y de SÓLO LECTURA sobre la cuenta bancaria propia.** El patrón que `travel` tendría si su remedio admitiera personas |
+| [`kaihv/open-banking-chile`](https://github.com/kaihv/open-banking-chile) | **MIT** (1.068 B, `aca11b2b7bdb`, **165 pal.**) | 237★ | `main` | 2026-05-13 | 🥇 **LATAM, y es la fila que más enseña: son SCRAPERS de bancos chilenos, no clientes de API.** Donde el mandato no llega, la capa abierta se construye raspando |
+| [`codespar/mcp-dev-latam`](https://github.com/codespar/mcp-dev-latam) | **MIT** (1.065 B, `dc026e9fafdb`, **165 pal.**) | 280★ | `main` | 2026-11-13 | 🥇 **LATAM y agentic a la vez:** servidores MCP para comercio latinoamericano — Pix, NF-e, banca |
+| [`ec-europa/europa-component-library`](https://github.com/ec-europa/europa-component-library) | ⚠️ **EUPL-1.1** (13.135 B, `d1ff2b198cc0`, 2.134 pal.) | **164★** | `v5-dev` | **2026-12-18** | **El control intra-organización de `79-P4`:** la Comisión Europea publica y mantiene a diario… **otra cosa.** `org:ec-europa dma` = **0** |
+
+**10 filas, 10 repos reales, 10 ramas medidas.**
+
+### 🔴 Y un defecto MÍO que cazó la obligación 28, en su primera pasada de vigencia
+
+`OpenBankingUK/read-write-api-specs` **no tiene fichero de licencia en ninguno de los 12 nombres sondeados**. La
+pasada 78 habría publicado eso y punto. **La obligación 28 obliga a sondear artefactos de construcción antes de
+afirmar nada**, y el sondeo devolvió `README.md` vivo en `master` ⇒ **la rama existe y el repo está vivo: es una
+ausencia REAL de concesión, no un error de medida.** Balance de la obligación en esta pasada:
+**sin_licencia_rama_VIVA = 5 · rama_INALCANZABLE = 0**, aseverado por la propia función antes de imprimir.
+
+### 🥇🥇 La asimetría de compra de este plano, y es la inversa de la del vertical hotelero
+
+En la pasada 78 el problema era que **lo grande era copyleft y lo permisivo era minúsculo**. Aquí ocurre algo
+peor y más específico: **las tres piezas más citadas del plano son inadoptables por TRES razones distintas** —
+`OBP-API` por AGPL-3.0 (1.746★), `read-write-api-specs` por no tener licencia (110★) y
+`open-banking-tracker-data` por NonCommercial (334★)— **mientras que las cuatro piezas MIT del plano
+(`conformance-suite`, `directory-api-specs`, `bankmcp`, `open-banking-chile`) suman 635★ entre las cuatro.**
+🔑 **Regla de compra: en este plano se adopta la HERRAMIENTA DE CONFORMIDAD y el SERVIDOR MCP, nunca la
+PLATAFORMA ni el DIRECTORIO.**

@@ -3531,3 +3531,33 @@ encima.** En `travel` el vertical se parte entre el **PMS/motor de reservas** (h
 **6 filas, 6 plataformas reales.** 🔑 **La lectura de cartera: el vertical hotelero abierto tiene TAMAÑO en
 copyleft de red y PERMISIVIDAD en proyectos de 0–8 estrellas. No hay término medio, y esa ausencia es el
 hueco de mercado más concreto que esta KB ha publicado para `travel`.**
+
+## 2026-12-19 — pasada 79: las plataformas reales del acceso obligado, y la que `travel` no tiene
+
+**Plataformas que se pueden personalizar con IA encima, verificadas una por una, licencia leída por bytes en la
+rama medida.** El plano de esta pasada —acceso a datos obligado por un regulador— **no tiene plataforma vertical
+en `travel`**; la tiene en banca, y la comparación es el producto de la pasada.
+
+| Plataforma | Repo | Licencia (por bytes) | ★ | ¿Personalizable con IA encima? | Reserva operativa |
+|---|---|---|---:|---|---|
+| Open Bank Project | [`OpenBankProject/OBP-API`](https://github.com/OpenBankProject/OBP-API) | **AGPL-3.0** (34.520 B) | 1.746★ | Sí: API REST completa de cuentas, transacciones y pagos, con sandbox PSD2 | 🔴🔴 **Copyleft de RED. Alojarlo como SaaS de estudio obliga a liberar la fuente.** Mismo veredicto que QloApps en el vertical hotelero, y por la misma razón |
+| Open Banking Gateway | [`adorsys/open-banking-gateway`](https://github.com/adorsys/open-banking-gateway) | **AGPL-3.0** (34.523 B) | 342★ | Sí: adaptadores y conectores a bancos europeos | 🔴 Copyleft de red **y sin empuje desde 2026-01-09** |
+| Suite de conformidad OBIE | [`OpenBankingUK/conformance-suite`](https://github.com/OpenBankingUK/conformance-suite) | **MIT** (1.068 B, sin línea de título) | 24★ | Sí: se envuelve como servicio de auditoría continua | 🥇 **La única plataforma permisiva y oficial del plano.** Rama `develop`, empuje 2026-12-16 |
+| BankMCP | [`noskillish/bankmcp`](https://github.com/noskillish/bankmcp) | **MIT** (1.066 B) | 350★ | Sí, y **ya es agentic por diseño**: servidor MCP de sólo lectura | **Sólo lectura por diseño** — es una decisión de riesgo, no una limitación |
+| Open Banking Chile | [`kaihv/open-banking-chile`](https://github.com/kaihv/open-banking-chile) | **MIT** (1.068 B) | 237★ | Sí | ⚠️ **Son SCRAPERS, no clientes de API: dependen del HTML del banco y se rompen sin aviso.** Se adopta como semilla, nunca como producto |
+| MCP dev LATAM | [`codespar/mcp-dev-latam`](https://github.com/codespar/mcp-dev-latam) | **MIT** (1.065 B) | 280★ | Sí: Pix, NF-e y banca como servidores MCP | 🥇 La pieza LATAM mejor licenciada del plano |
+
+**6 filas, 6 plataformas reales.**
+
+### 🔑 La lectura de cartera, y es la frase que hay que llevar a una reunión
+
+**En banca abierta existe exactamente lo que `travel` no tiene: una SUITE DE CONFORMIDAD OFICIAL Y PERMISIVA
+contra la que un tercero puede probarse antes de pedir acceso.** `travel` tiene la obligación (DMA art. 6(9)–(10)),
+tiene el artefacto (el Data Portability API de Booking.com) y **no tiene ni un banco de pruebas abierto ni un
+cliente de referencia** — ni siquiera cerrado, porque los *Terms of Use* v3 impiden, según el extracto
+secundario leído, *«disclose or provide the Data Portability API to any third party other than to your
+employees»*. ⚠️ **Cláusula de fuente SECUNDARIA, cortada en el extracto; se cita con esa cota (`G79-2`).**
+
+⇒ **Hueco de producto concreto y fechable:** un **banco de conformidad abierto para la portabilidad de datos de
+viaje**, con `OpenBankingUK/conformance-suite` (MIT) como plantilla estructural. No existe en el mundo y la
+obligación lleva en vigor desde la designación de Booking Holdings como guardián de acceso.

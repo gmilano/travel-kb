@@ -14,6 +14,73 @@ updated: 2026-12-19
 
 
 
+## 2026-12-19 — pasada 79: el remedio que la ley abrió trae su propia puerta, y excluye por escrito a la clase que escribe el 58 % del plano
+
+**La pregunta de la nominación de la 78 era si aparece código abierto cuando un regulador abre una clausura
+contractual.** La respuesta medida no es «sí» ni «no»: **aparece donde el trámite de alta del remedio admite a
+la persona física, y no aparece donde la excluye.**
+
+| guardián de acceso | clientes abiertos de su API de portabilidad |
+|---|---:|
+| LinkedIn (Microsoft) | **6** de los 12 |
+| Google | **3** |
+| TikTok (ByteDance) | **2** |
+| **Booking Holdings — el único de `travel`** | **0** |
+
+**`"data portability api"` devuelve 12 repositorios en todo GitHub**, y **7 de los 12 son cuentas `User`**
+—persona física, medido por `owner.type` y no inferido del nombre—. ⚠️ **FUENTE SECUNDARIA DECLARADA
+(`G79-2`): `developers.booking.com` no resuelve DNS desde este entorno; según el extracto recogido por el
+buscador, su página de alta dice que la API «is only available for registered business entities and not
+individual developers».**
+
+🔑 **El control que cierra el argumento, y es de la misma empresa: `booking.com api client` devuelve 8
+repositorios. La API COMERCIAL de Booking.com tiene ocho clientes abiertos; la que le impuso el regulador tiene
+cero. Lo único que cambia entre las dos es el trámite de alta.**
+
+### Los agentes que sí nacieron de una obligación de acceso, en orden de adoptabilidad
+
+| Agente | Licencia (por bytes) | ★ | Qué aporta a un estudio |
+|---|---|---:|---|
+| [`WireCatLabs/linkedin-cli`](https://github.com/WireCatLabs/linkedin-cli) | **Apache-2.0** (11.397 B, `ffe6f92e03cb`) | 0★ | 🥇 **La única fila explícitamente *for AI agents* del plano.** Creada 2026-12-02, empujada **2026-12-16** |
+| [`noskillish/bankmcp`](https://github.com/noskillish/bankmcp) | **MIT** (1.066 B, **165 pal.**) | 350★ | 🥇 **El patrón de postura de riesgo:** servidor MCP **de sólo lectura**, autoalojado, sobre la cuenta propia |
+| [`codespar/mcp-dev-latam`](https://github.com/codespar/mcp-dev-latam) | **MIT** (1.065 B, **165 pal.**) | 280★ | 🥇 **LATAM y agentic:** MCP para Pix, NF-e y banca |
+| [`bart1208/linkedin-portability`](https://github.com/bart1208/linkedin-portability) | **MIT** (1.082 B, **165 pal.**) | 0★ | Cita el DMA en su propia descripción. **El cliente de referencia más barato de leer** |
+| [`locupleto/mcp-youtube-history`](https://github.com/locupleto/mcp-youtube-history) | 🔴 **SIN LICENCIA** (rama VIVA) | 1★ | Agentic y **no adoptable** |
+
+🔴 **Y la fila que hay que saber reconocer:**
+[`Nishfox/SentineL-TikTok-Manager`](https://github.com/Nishfox/SentineL-TikTok-Manager) tiene un fichero
+`LICENSE` de 1.348 B que dice *«Personal Use Only License (Single-User)»*, `All Rights Reserved`, y **prohíbe
+expresamente el uso comercial, de agencia y SaaS**. La insignia `NOASSERTION` de GitHub **acierta**.
+
+### 🥇🥇🥇 El contrafáctico, y es el agente de viaje abierto más estrellado que esta KB ha medido
+
+[`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) — **1.317★, MIT leída por bytes
+(1.070 B, `sha256₁₂ f55627ee87d8`, 165 palabras), empuje 2026-11-30** — lo publica **Fliggy (Alibaba), la propia
+plataforma**, y alrededor hay **103 repositorios** que mencionan `fliggy`, **5 de ellos MIT por bytes**.
+
+| mecanismo | a quién deja entrar | ecosistema abierto |
+|---|---|---:|
+| obligación legal (DMA 6(9)–(10)) | **sólo entidades mercantiles registradas** | **0** |
+| apertura comercial (Fliggy) | cualquiera | **103 repos; 1.317★ el de la plataforma** |
+
+🔑 **Una apertura VOLUNTARIA produjo 1.317★ de código abierto; una OBLIGACIÓN legal europea produjo cero.**
+⚠️ **Cota en la misma frase: son DOS casos, no una serie. Es la magnitud de un contraste, no una ley con
+denominador.** ⇒ **`79-L5`: la variable no es regulado frente a no regulado, sino QUIÉN ABRE y A QUIÉN DEJA
+ENTRAR.**
+
+🔴 **Y llegó por una desviación de SEIS PALABRAS:** `yierlingyi/astrbot_plugin_flyai` normaliza a **171** y no a
+165, y esas seis palabras son un **aviso de procedencia en chino dentro del fichero de licencia** que nombra al
+dueño del dato aguas arriba y enlaza el repositorio oficial. **La constante MIT funcionó como instrumento.**
+
+### Lo que cambia respecto de la pasada 78
+
+La 78 midió que **(C3), el aficionado, SOBREVIVE a una clausura contractual** y por eso acotó la ley de la 77.
+**Esta pasada mide el paso siguiente: el aficionado no sólo sobrevive, es la CLASE MAYORITARIA del plano cuando
+el regulador abre la clausura (7 de 12) — y puede ser excluido por el reglamento del remedio que supuestamente
+la abre.** ⇒ **`79-L1`: el trámite de alta de un remedio es la variable que decide si nace ecosistema, no la
+obligación, ni su fecha, ni la multa.**
+
+
 ## 2026-12-19 — pasada 78: el aficionado SOBREVIVE a la clausura contractual, y por eso la ley de la 77 queda ACOTADA
 
 **La predicción `78-P2`, sellada antes de buscar, decía que (C3) —el aficionado— saldría AUSENTE del plano

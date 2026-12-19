@@ -5852,3 +5852,117 @@ la vez, y por eso se publica con las dos.**
 (`vgi-flightview`, y es justamente la de riesgo), y **1 de 8** guarda silencio (`hotelbeds.ts`). 🔑 **El código
 se regala y el dato se arrienda. `mtnrabi/travel-agent-skills` lo lleva al extremo legible: licencia MIT de 165
 palabras y un README con tarifa mensual en dólares.**
+
+## 2026-12-19 — pasada 79: los agentes que SÍ existen sobre acceso obligado por ley, y por qué ninguno es de `travel`
+
+**Todas las filas: licencia leída POR BYTES del fichero de licencia en la rama medida**
+(`compose/pasada79_licencia_por_titulo.py`), estrellas, rama y fechas de la API de GitHub, clase de dueño de
+`owner.type`. ⚠️ **Puerta de existencia SUSTITUTA y declarada:** `curl -sI https://github.com/<slug>` devolvió
+**403 en 8 de 8** —rechazo uniforme del proxy, **no** repos muertos— así que la existencia se verificó por
+`raw.githubusercontent.com` en la rama medida y por `search/repositories` con el calificador `repo:`.
+⚠️ **`G79-3`: `gh api repos/{owner}/{repo}` está fuera del alcance de GitHub de esta sesión; todos los metadatos
+vienen de `search/repositories`.**
+
+### La tabla: los clientes abiertos de una API de portabilidad obligada por el DMA
+
+| Agente / cliente | Repo | Licencia (POR BYTES) | ★ | Clase | Guardián | Qué hace y qué le falta |
+|---|---|---|---:|---|---|---|
+| LinkedIn CLI para agentes | [`WireCatLabs/linkedin-cli`](https://github.com/WireCatLabs/linkedin-cli) | **Apache-2.0** (11.397 B, `ffe6f92e03cb`, 1.582 pal.) | 0★ | C2 org | LinkedIn | 🥇 **La única fila agentic del plano: expone mensajes, contactos y perfil propios *for AI agents*.** Creado 2026-12-02, empujado **2026-12-16**. Permisivo y adoptable |
+| Lector DMA de LinkedIn | [`bart1208/linkedin-portability`](https://github.com/bart1208/linkedin-portability) | **MIT** (1.082 B, `17261804716e`, **165 pal.**) | 0★ | C3 persona | LinkedIn | **Dice el DMA en su propia descripción**: lee tus datos desde la CLI «via the EU Digital Markets Act». La prueba más limpia de que la ley produce código |
+| Exportador de contactos | [`MajesteitBart/linkedin-connections`](https://github.com/MajesteitBart/linkedin-connections) | **MIT** (1.076 B, `5f85c4fc30e3`, **165 pal.**) | 0★ | C3 persona | LinkedIn | *Stateless, zero-storage*: no guarda nada. Creado y empujado el **2026-12-01** |
+| MCP de historial de YouTube | [`locupleto/mcp-youtube-history`](https://github.com/locupleto/mcp-youtube-history) | 🔴 **SIN FICHERO DE LICENCIA** (rama VIVA, probada por `README.md`) | 1★ | C3 persona | Google | Servidor MCP sobre la Google Data Portability API. **Agentic y NO adoptable: sin licencia no hay concesión** |
+| SDK de TikTok | [`Inoue-AI/Inoue-AI-TikTok-SDK`](https://github.com/Inoue-AI/Inoue-AI-TikTok-SDK) | **MIT** (1.065 B, `dfa62e502bfc`, **165 pal.**) | 1★ | C2 org | TikTok | SDK async de Python para Content Posting, Display **y Data Portability** |
+| Envoltorio de Google | [`riolaf05/google-data-portability-api-wrapper`](https://github.com/riolaf05/google-data-portability-api-wrapper) | 🔴 **SIN FICHERO DE LICENCIA** (rama `master` VIVA) | 0★ | C3 persona | Google | — |
+| Herramientas de LinkedIn | [`rbmr/linkedin-tools`](https://github.com/rbmr/linkedin-tools) | 🔴 **SIN FICHERO DE LICENCIA** (rama VIVA, probada por `pyproject.toml`) | 0★ | C3 persona | LinkedIn | — |
+| Gestor de TikTok | [`Nishfox/SentineL-TikTok-Manager`](https://github.com/Nishfox/SentineL-TikTok-Manager) | 🔴🔴 **PROPIETARIA A MEDIDA** (1.348 B, `29edbc9486a8`): *«Personal Use Only License (Single-User)»*, `All Rights Reserved` | 0★ | C3 persona | TikTok | 🔴 **Prohíbe expresamente uso comercial, de agencia y SaaS. El fichero se llama `LICENSE` y no concede nada** |
+| Importador de perfil | [`getmanfred/linkedin-api-lambda`](https://github.com/getmanfred/linkedin-api-lambda) | ⚠️ **CC-BY-SA-4.0** (20.139 B, `2003829cf643`), licencia de **OBRA, no de software** | **29★** | C2 org | LinkedIn | **El más estrellado del plano.** ShareAlike sobre código: **no se adopta como biblioteca sin revisión legal** |
+| macOS, portabilidad de miembro | [`buynov/member-data-portability-api-macos`](https://github.com/buynov/member-data-portability-api-macos) | 🔴 **SIN FICHERO DE LICENCIA** (rama VIVA) | 0★ | C3 persona | LinkedIn | Creado 2026-11-30, empujado 2026-12-09 |
+
+**10 filas, 10 repos reales, 10 ramas medidas, 10 licencias leídas por bytes o declaradas ausentes con su
+prueba.** **Cero filas de `travel`, y no por falta de búsqueda** (ver más abajo).
+
+### 🔴🔴🔴 La lectura de cartera, que es incómoda: sólo 4 de 10 son software permisivo
+
+**MIT 3 · Apache-2.0 1 · CC-BY-SA-4.0 1 (licencia de obra) · propietaria a medida 1 · SIN fichero 4.**
+⇒ **40 % adoptable.** 🔑 **Y la correlación es la contraria a la intuición: las dos filas mejor licenciadas
+(`WireCatLabs`, Apache-2.0; `bart1208`, MIT) tienen 0★, y la de 29★ es la que no se puede usar.**
+
+### 🥇🥇🥇 El cero de `travel`, con su denominador y con su control en la misma frase
+
+| sonda | repos |
+|---|---:|
+| `booking.com data portability` | **0** |
+| `booking data portability api` | **0** |
+| `booking.com portability` | **0** |
+| `"portability api" hotel` | **0** |
+| `"portability api" travel` | **0** |
+| `"portability api" flight` | **0** |
+| `dma portability travel` | **0** |
+| **control intra-dominio:** `booking.com api client` | **8** |
+| **control intra-dominio:** `expedia api client` | **11** |
+| **control intra-dominio:** `amadeus api client` | **37** |
+
+🔑 **No es que nadie escriba clientes abiertos de APIs de viaje: la API COMERCIAL de Booking tiene ocho, la de
+Expedia once y la de Amadeus treinta y siete. La API que le IMPUSO EL REGULADOR tiene cero.**
+
+### La razón, y es una cláusula de alta — no una hipótesis
+
+⚠️ **FUENTE SECUNDARIA DECLARADA (`G79-2`): `developers.booking.com` no resuelve DNS desde este entorno.** Según
+el extracto recogido por el buscador, la página de registro del Data Portability API dice que la API
+**«is only available for registered business entities and not individual developers»**, con formulario de alta,
+verificación de dominio y un plazo de **60 días** para completar acciones, y los *Terms of Use* van por la **v3
+(4 de junio de 2026)**.
+
+🔴 **Puesto junto a la composición medida del plano, cierra el argumento: 7 de los 12 repos del mundo que
+existen sobre portabilidad obligada son de CUENTAS PERSONALES (`owner.type = User`). El remedio de `travel`
+excluye por escrito a la clase que escribe el 58 % del plano.**
+
+### Verificar antes de usar — lo nuevo de esta pasada
+
+1. 🔴 **Un fichero llamado `LICENSE` no es una licencia abierta.** `Nishfox/SentineL-TikTok-Manager` lo demuestra
+   en 1.348 B. La insignia `NOASSERTION` de GitHub **tenía razón**.
+2. 🔴 **CC-BY-SA-4.0 sobre código no es «permisivo con atribución»:** es ShareAlike sobre una licencia pensada
+   para obras, y en el repo más estrellado del plano.
+3. 🔴 **«Sin fichero de licencia» se publica con su prueba de rama viva**, nunca como muerte del repo
+   (obligación 28): los 4 casos de esta tabla tienen rama VIVA probada por `README.md` o `pyproject.toml`, y
+   **0 ramas resultaron inalcanzables.**
+
+### 🥇🥇🥇 Y los agentes de viaje que SÍ existen, que están todos en APAC y los habilitó una apertura COMERCIAL
+
+**Ninguno de los de arriba es de `travel`. Éstos sí, y son la respuesta al «por qué no hay agentes de viaje
+abiertos»: los hay donde la plataforma abrió su superficie por decisión propia.** Todas las licencias leídas por
+bytes en la rama medida; **5 MIT · 3 sin fichero · 0 divergencias título/blob.**
+
+| Agente / skill | Repo | Licencia (POR BYTES) | ★ | Creado | Qué hace |
+|---|---|---|---:|---|---|
+| FlyAI Skill (oficial) | [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | **MIT** (1.070 B, `f55627ee87d8`, **165 pal.**) | **1.317★** | — | 🥇 **Publicado por Fliggy (Alibaba), la PROPIA PLATAFORMA.** Empuje 2026-11-30. **El agente de viaje abierto más estrellado que esta KB ha medido** |
+| Marco Polo Skill | [`megumi-ben/marco-polo.skill`](https://github.com/megumi-ben/marco-polo.skill) | 🔴 **SIN LICENCIA** (insignia `NOASSERTION`) | **147★** | 2026-10-09 | Planificación de viaje con rutas reales y listas de reserva. 🔴 **147★ y no concede nada** |
+| FlyAI Skill (comunidad) | [`luffy666code/flyai-skill`](https://github.com/luffy666code/flyai-skill) | **MIT** (1.069 B, `3e3ed7be84de`, **165 pal.**) | 0★ | 2026-09-24 | Búsqueda y reserva de vuelo y hotel sobre FlyAI |
+| MCP de viaje | [`luffy666code/meituan-travel-mcp`](https://github.com/luffy666code/meituan-travel-mcp) | **MIT** (1.069 B, `3e3ed7be84de`, **165 pal.**) | 1★ | 2026-09-24 | Servidor MCP: hoteles, vuelos, trenes. ⚠️ **Licencia BYTE-IDÉNTICA a la fila anterior — mismo dueño** |
+| Vigilancia de precio | [`qinthqod/hotel-monitor-skill`](https://github.com/qinthqod/hotel-monitor-skill) | **MIT** (1.065 B, `b590795f3530`, **165 pal.**) | 1★ | 2026-08-16 | Sigue precios de hotel doméstico en China vía la CLI de FlyAI |
+| Plugin de AstrBot | [`yierlingyi/astrbot_plugin_flyai`](https://github.com/yierlingyi/astrbot_plugin_flyai) | ⚠️ **MIT + AVISO DE PROCEDENCIA** (1.238 B, `12f02a61d361`, **171 pal.**) | 0★ | 2026-11-18 | Billetes, trenes, hoteles y lugares dentro de un chat |
+| Pasarela de Fliggy | [`mr-cn/fliggy-mcp`](https://github.com/mr-cn/fliggy-mcp) | 🔴 **SIN FICHERO DE LICENCIA** (rama VIVA, `package.json`) | 0★ | 2026-09-12 | Pasarela para `flyai.open.fliggy.com` |
+| Asistente FlyAI | [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | 🔴 **SIN FICHERO DE LICENCIA** (rama VIVA, `package.json`) | — | — | **`G77-3` RESUELTO AQUÍ** (ver abajo) |
+
+**8 filas, 8 repos reales, 8 ramas medidas.**
+
+#### 🔴 `G77-3` resuelto, y en la dirección cautelosa
+
+La pasada 77 dejó `yealexchen/flyai` como **`NO RESUELTO`** por un HTTP **422** y anotó que *«una fuente
+secundaria afirma que `flyai` es MIT; no se publica como hallazgo»*. **Esta pasada lo cierra por bytes:**
+`raw.githubusercontent.com` devuelve **200 en `main` y en `master`** —el repositorio EXISTE y es la **API de
+búsqueda** la que lo rechaza— y **no hay fichero de licencia en ninguno de los 12 nombres sondeados, con la rama
+probada viva por `package.json`**. ⇒ **La afirmación secundaria de que era MIT queda SIN RESPALDO y NO se
+publica.** 📌 **Extensión de la obligación 28: un 404 no es inexistencia, y UN 422 DE LA API DE BÚSQUEDA TAMPOCO.**
+
+#### 🥇 Y la «constante MIT» se ganó el sueldo como INSTRUMENTO, no como curiosidad
+
+`yierlingyi/astrbot_plugin_flyai` normaliza a **171 palabras y no a 165**. Esa desviación de **seis palabras**
+obligó a leer el fichero, y las seis palabras son **un aviso de procedencia EN CHINO dentro de la propia
+licencia**: el proyecto llama al `flyai` liberado oficialmente por Fliggy, bajo MIT, y **«版权归阿里巴巴飞猪所有»**
+—*el copyright pertenece a Alibaba Fliggy*— con el enlace al repositorio oficial. **Ese enlace es lo que llevó a
+`alibaba-flyai/flyai-skill` y a los 1.317★.**
+🔑 **Primera vez en esta KB que unas palabras AÑADIDAS a una MIT AYUDAN al adoptante en vez de atraparlo:** en
+`retail` 62 el añadido de `opensourcepos` **retiraba** la concesión; aquí **revela al dueño del dato aguas
+arriba**, que es exactamente lo que la obligación 29 manda averiguar y lo que ningún escáner SCA detecta.
+⇒ **Una desviación de la constante no es ruido: es la señal de que hay que leer el fichero.**

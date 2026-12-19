@@ -3355,6 +3355,52 @@ un marco federal podría empujar hacia un estándar único. ⚠️ **No consta c
 ⚠️ **Hueco `G78-2`: no se leyó NI UN texto normativo primario de esta región.** Todo lo anterior es prensa
 sectorial y cobertura de conferencia.
 
+### Añadido pasada 79 (2026-12-19) — North America: la única región donde el carril de acceso obligado está JUDICIALMENTE SUSPENDIDO, y el mercado más grande del mundo encima
+
+**En `travel` no hay obligación de portabilidad en absoluto:** Estados Unidos no tiene régimen de guardianes de
+acceso, así que el artefacto que EMEA le impuso a Booking.com aquí no existe ni como deber.
+
+**Y en la celda de control —banca— la obligación EXISTE Y ESTÁ PARADA.** La regla §1033 de la CFPB
+(*Personal Financial Data Rights*, de 2024) está **mandada no aplicar por un tribunal federal del Distrito Este
+de Kentucky, por orden del 29 de octubre de 2025**, y a **20 de noviembre de 2026 no se había propuesto ninguna
+regla revisada**. ⚠️ **CONTRADICCIÓN ENTRE FUENTES, MARCADA Y NO RESUELTA (obligación 12): una fuente fecha el
+envío del nuevo borrador a OIRA el **4 de agosto de 2026** y otra el **6 de agosto de 2026**. Se publican las
+dos.** A octubre de 2026 seguía en revisión en OIRA, y un comentario de firma legal considera **improbable que
+se finalice antes de 2027**.
+
+🔑 **El matiz que cambia el riesgo de un proyecto: la medida cautelar vincula ÚNICAMENTE a la CFPB.** La regla
+de 2024 **está suspendida, no derogada**, de modo que —según el comentario de Ballard Spahr del 26 de junio de
+2026— **fiscales generales de estados podrían intentar aplicarla ellos mismos.** ⚠️ Fuente SECUNDARIA en los
+dos casos; no se leyó ni el Registro Federal ni el expediente judicial (`G79-4`).
+
+**La capa de código de la región, con su control intra-región en la misma frase (obligación 8):**
+
+| sonda | repos |
+|---|---:|
+| `cfpb 1033` | **3** |
+| `section 1033 financial data` | **0** |
+| `fdx financial data exchange` | 6 |
+| **control intra-región:** `airbnb api` | **2.736** |
+
+🔴 **El cero NO es que en North America no se escriba código abierto de viaje: `airbnb api` devuelve 2.736
+repositorios. Es que la obligación de acceso de esta región no ha entrado en vigor, y lo que no entra en vigor
+no produce ecosistema.** ⇒ **Refuerza `79-L1` desde el otro lado: si el TRÁMITE decide, la FECHA DE VIGENCIA
+decide antes.**
+
+**Dónde sí se mueve la región, que es en producto y no en norma** (secundario, prensa sectorial):
+Phocuswright 2026 recogió la cifra de que **los agentes podrían reservar entre el 15 % y el 50 % de los billetes
+de avión en dos años**; **Google pasó la reserva hotelera agentic a pruebas en vivo en EE. UU. en agosto de
+2026**; **Trip.com reportó un crecimiento interanual de ~400 % en volumen de pedidos asistidos por IA**; y la
+Casa Blanca publicó en **marzo de 2026** recomendaciones legislativas para un marco federal de IA, que de
+cuajar **reduciría** la fragmentación estatal.
+
+#### Oportunidad para el estudio, y es de calendario
+
+**Construir la capacidad de portabilidad en EMEA, donde la obligación está en vigor, y venderla en North America
+como «lista para cuando §1033 aterrice», NUNCA como cumplimiento de hoy.** Prometer cumplimiento §1033 en 2026
+es prometer sobre una regla suspendida. 🔑 **La región aporta el mercado y la demanda de producto; la norma que
+genera el trabajo de integración está en otra región.**
+
 ### EMEA
 
 #### Añadido pasada 77 (2026-12-18) — la región tiene a la vez al ADVERSARIO y al ECOSISTEMA, y el emisor de la norma escondió la norma
@@ -6732,6 +6778,57 @@ sistemas heredados 40 %**. Skift advierte de que los hoteles independientes euro
 las respuestas de IA antes de competir por una reserva** — que es, dicho de otro modo, **la clausura contractual
 desplazándose del dato a la VISIBILIDAD**.
 
+### Añadido pasada 79 (2026-12-19) — EMEA: la única región donde la obligación está EN VIGOR en los dos planos, y la que publica 1.784 repos para uno y CERO para el otro
+
+**EMEA es la región del hallazgo de esta pasada.** El DMA obliga en sus **artículos 6(9)–(10)** a dar acceso a
+los datos **gratis, continuo y en tiempo real**; **Booking Holdings está designado guardián de acceso** y la
+Comisión lista su informe de cumplimiento con fecha **7 de marzo de 2026**. La revisión del DMA de la Comisión
+(**SWD(2026) 123 final, 28 de abril de 2026**) afirma que **«miles de usuarios finales están aprovechando las
+soluciones de portabilidad de datos» entre guardianes** y anuncia **guía futura** para aclarar las obligaciones
+de portabilidad.
+
+⚠️ **`G79-1`: el texto primario NO se leyó. `eur-lex.europa.eu` NO RESUELVE DNS desde este entorno** —no es un
+403 del proxy, es la política de red de la sesión—, de modo que los artículos 6(9)–(10) están citados por
+referencia secundaria. **Decimoctava pasada consecutiva sin cláusula primaria.**
+
+**El artefacto existe y está documentado:** el **Data Portability API de Booking.com**, con portal de
+desarrolladores, FAQs y *Terms of Use* ya en **v3 (4 de junio de 2026)**, tras v1 (noviembre de 2024) y v2
+(abril de 2025).
+
+🔴🔴🔴 **Y aquí está el número que define la región:**
+
+| capa, TODA en EMEA | sonda | repos |
+|---|---|---:|
+| acceso obligado en **banca** | `"open banking"` | **1.784** |
+| el marco europeo | `xs2a` | 49 |
+| la especificación | `nextgenpsd2` | 18 |
+| el cuerpo de estándares británico | `org:OpenBankingUK` | 16 |
+| **acceso obligado en `travel`** | seis sondas | **0** |
+
+🔑 **La MISMA región, la MISMA familia de instrumento jurídico (un acceso por API impuesto por el regulador
+europeo), y dos órdenes de magnitud de diferencia. La variable no es la región ni el derecho: es el trámite de
+alta** — «registered business entities and **not** individual developers» frente a un ecosistema bancario donde
+el tercero se acredita y publica.
+
+⚠️ **Cláusula adicional, de fuente SECUNDARIA y cortada en el extracto (`G79-2`):** los *Terms of Use* v3
+restringen *«disclose or provide the Data Portability API to any third party other than to your employees»*, y
+las v1/v2 prohíben ceder o transferir derechos a un tercero mientras Booking.com sí puede hacerlo. **Si se
+confirma contra el portal real, impide que un estudio alce el acceso a su nombre y lo entregue al cliente.**
+
+**Contexto de mercado de la región** (secundario, prensa sectorial): **Booking Holdings supera el 70 % de cuota
+OTA en Europa**; las **reglas de transparencia del Reglamento de IA son exigibles desde agosto de 2026** —decir
+al cliente que habla con una máquina y etiquetar contenido sintético—; y las *startups* europeas de IA de viaje
+levantaron **158 M USD en los tres primeros trimestres de 2026**, **más del 20 % de la financiación de riesgo
+europea revelada del año**. El Reino Unido, al lado, apuesta por una regulación más ligera.
+
+#### Oportunidad para el estudio, y es la más concreta que esta KB ha publicado para EMEA
+
+🥇 **Un BANCO DE CONFORMIDAD ABIERTO para la portabilidad de datos de viaje. No existe en el mundo.** La
+plantilla estructural ya está escrita y es permisiva:
+[`OpenBankingUK/conformance-suite`](https://github.com/OpenBankingUK/conformance-suite) (**MIT**, 1.068 B,
+`sha256₁₂ 5f3737c783e9`, rama `develop`, empuje **2026-12-16**). Se reutiliza su FORMA —perfiles de prueba,
+informes, matriz de casos—, **no su código de dominio**, que es bancario. Ver `compose/patterns.md`, Receta 187.
+
 ### APAC
 
 #### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
@@ -9858,6 +9955,68 @@ la región antes que a ninguna otra, y las *superapps* entran en viaje por frecu
 intra-región está en la misma frase: **el mismo canal SÍ devolvió una sanción antimonopolio china con fecha y
 cifra**, así que el cero es del OBJETO (normativa de IA sectorial), no del canal ni de la región. **Japón e India
 no devolvieron nada sobre el plano contractual, y eso se registra como «no encontrado», NO como «no existe».**
+
+### Añadido pasada 79 (2026-12-19) — APAC: la región donde la superficie para agentes la abrió una EMPRESA y no un regulador, y por eso aquí sí hay agente abierto de viaje
+
+**En `travel` APAC no tiene obligación de portabilidad**, y sin embargo **es la única región con un agente de
+viaje abierto construido sobre una superficie de plataforma**: [`yealexchen/flyai`](https://github.com/yealexchen/flyai)
+(**MIT**, TypeScript) está construido sobre **Fliggy MCP**, y **Fliggy (Alibaba) lanzó una *travel skill* que
+permite a desarrolladores empotrar reserva de viaje dentro de agentes de IA**.
+
+🥇🥇 **Y ése es el control natural de `79-L1`, que no hubo que construir: la apertura de Fliggy es COMERCIAL, no
+impuesta, y por eso admite desarrolladores. La de Booking.com es IMPUESTA y sólo admite entidades mercantiles
+registradas. Resultado medido: la primera tiene agente abierto, la segunda tiene cero.** 📌 **Una apertura
+voluntaria produjo más ecosistema abierto que una obligación legal — y el motivo no es la ley, es a quién deja
+entrar el formulario.**
+
+**La celda de control bancaria sí existe en la región, con dos regímenes maduros:**
+
+| sonda | repos | régimen |
+|---|---:|---|
+| `consumer data right` | **88** | Consumer Data Right (Australia) |
+| `account aggregator india` | **31** | Account Aggregator (India) |
+| `open banking australia cdr` | 8 | — |
+
+**Adopción de IA en viaje — TRES cifras en conflicto, publicadas las tres con su emisor y SIN promediar**
+(obligación 11): **64 %** de viajeros de APAC usando IA para planificar (Skift, abril de 2026, sobre datos de
+Booking.com); **67 %** (SCMP citando una encuesta de Booking.com del año anterior); **~60 %** («usan IA para
+investigar y reservar», cifra de conferencia). **Criteo sitúa a APAC como líder mundial en planificación de
+viaje de extremo a extremo con IA.** ⚠️ Las tres son de prensa sectorial o encuesta de proveedor.
+
+**Movimiento regulatorio de la región, y hay que decir qué NO es:** el regulador chino multó a **Trip.com Group
+con 763 M USD por infracciones antimonopolio** — 🔴 **esto NO es regulación de IA ni de portabilidad, y se
+escribe así para que no se cite mal.** Para IA, el sudeste asiático se describe como de expansión rápida **sin
+supervisión uniforme**.
+
+⚠️ **HUECO DECLARADO, NO RELLENADO (`G79-4`):** no se leyó **ningún texto regulatorio primario de APAC**, y las
+búsquedas en **japonés, hindi, tailandés y vietnamita siguen sin hacerse** — quinta pasada de flota con esa
+deuda. **Lo que APAC devolvió sobre normas específicas de IA en viaje fue NADA, y eso se registra como «no
+encontrado», NO como «no existe».**
+
+#### 🥇🥇🥇 Y está MEDIDO, no argumentado: la plataforma publica, y publica el mejor artefacto del vertical
+
+[`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) — **1.317★ · MIT leída por bytes
+(1.070 B, `sha256₁₂ f55627ee87d8`, 165 palabras normalizadas) · rama `main` · empuje 2026-11-30** — está
+publicado por **Fliggy (Alibaba), la propia plataforma**, y `org:alibaba-flyai` tiene **8 repositorios**.
+
+🔑 **Es, con enorme diferencia, el artefacto agentic de viaje abierto más estrellado que esta KB ha medido en 79
+pasadas: el segundo del vertical anda en decenas de estrellas.** Alrededor hay **103 repositorios** que
+mencionan `fliggy`, con **5 MIT leídas por bytes** entre los del plano.
+
+| mecanismo | quién abre | a quién deja entrar | ecosistema abierto |
+|---|---|---|---:|
+| obligación legal (DMA 6(9)–(10)), **EMEA** | el regulador | **sólo entidades mercantiles registradas** | **0** |
+| apertura comercial (Fliggy), **APAC** | la plataforma | cualquiera | **103 repos; 1.317★ el de la plataforma** |
+
+⚠️ **COTA HONESTA, EN LA MISMA FRASE: son DOS casos, no una serie. Lo medido es la MAGNITUD de un contraste, no
+una ley con denominador.** La pasada 80 debería buscar un tercer caso antes de tratarlo como regla.
+
+#### Oportunidad para el estudio
+
+**Apoyarse en la superficie COMERCIAL, no esperar a la obligada.** El patrón de `flyai` sobre Fliggy MCP es
+replicable con cualquier plataforma que publique un *skill* o un servidor MCP, y **no requiere el trámite de
+alta de 60 días de un remedio regulatorio**. 🔑 **Para un engagement en APAC, la pregunta no es «¿qué obliga el
+regulador?» sino «¿qué plataforma ya abrió su superficie y a quién deja entrar?».**
 
 ### LATAM
 
@@ -13222,6 +13381,56 @@ planificación **menos dirigido por plataforma** que en otras regiones.
 
 🔴 **La frase tentadora «LATAM es donde el dato de viaje está más abierto» es FALSA y se RECHAZA aquí: no se midió
 apertura, se midió AUSENCIA DE CÓDIGO y AUSENCIA DE NORMA. No son lo mismo.**
+
+### Añadido pasada 79 (2026-12-19) — LATAM: la región NO es cero en este plano, y sus dos artefactos son MIT — pero uno de ellos es un RASPADOR, y eso es un mecanismo distinto
+
+**Por segunda pasada consecutiva LATAM no es cero, y esta vez aporta las dos filas mejor licenciadas de toda la
+celda de control:**
+
+| Repo | Licencia (por bytes) | ★ | Qué es |
+|---|---|---:|---|
+| [`codespar/mcp-dev-latam`](https://github.com/codespar/mcp-dev-latam) | **MIT** (1.065 B, `dc026e9fafdb`, **165 pal.**) | **280★** | 🥇 Servidores MCP para comercio latinoamericano: **Pix, NF-e, banca.** Agentic y permisivo a la vez |
+| [`kaihv/open-banking-chile`](https://github.com/kaihv/open-banking-chile) | **MIT** (1.068 B, `aca11b2b7bdb`, **165 pal.**) | **237★** | ⚠️ **SCRAPERS de bancos chilenos** — «obtén tus movimientos y saldos» |
+
+**La capa por país, medida:**
+
+| sonda | repos |
+|---|---:|
+| `open finance brasil` | **83** |
+| `pix api` | **5.179** |
+| `open banking mexico` | **5** |
+| `open banking chile` | **5** |
+
+🔴🔴 **EL HALLAZGO REGIONAL, Y NO ES EL QUE FAVORECE A LA REGIÓN: `kaihv/open-banking-chile` se llama «open
+banking» y NO ES UN CLIENTE DE API — son raspadores de HTML.** Donde el mandato de acceso no llega o llega tarde,
+**la capa abierta se construye igual, pero sobre el HTML del banco**, y eso la hace **frágil por construcción**:
+se rompe cuando el banco cambia una plantilla, sin aviso y sin contrato que lo impida. 📌 **Es una TERCERA vía,
+distinta de las dos que midió el resto de la pasada: ni «el remedio admite a la persona física» (LinkedIn,
+Google) ni «el remedio la excluye» (Booking.com), sino «no hay remedio y se raspa».** ⇒ **El código abierto
+aparece igual; lo que cambia es su VIDA ÚTIL.**
+
+🥇 **Y el contraste interno de la región es nítido: Brasil, con Open Finance obligatorio, da 83 repositorios y un
+carril de pagos (`pix api`) con 5.179; Chile y México, con marcos más jóvenes, dan 5 cada uno — y es
+precisamente Chile quien publica el raspador.** **Donde hay carril, hay cliente; donde no, hay raspador.**
+
+**Contexto de `travel` en la región** (secundario): el caso público más claro es **Perú** —MINCETUR y PROMPERÚ
+integraron un asistente de viaje con IA en la propia plataforma **Peru.travel**—; **Rappi** persigue una
+estrategia de viaje apoyada en fidelidad, personalización e IA; y un estudio patrocinado por Booking.com sitúa a
+**Latinoamérica como líder mundial en familiaridad con la IA, con un 89 %**. MarketsandMarkets proyecta el
+mercado de IA en turismo de la región de **93,7 M USD (2024) a 372,6 M USD (2029)**, **25,9 % de CAGR** —
+⚠️ **estimación de investigación de proveedor, declarada como tal.**
+
+⚠️ **HUECO DECLARADO, NO RELLENADO (`G79-4`):** no se leyó **ninguna fuente primaria latinoamericana** sobre
+portabilidad de datos, y **las búsquedas no devolvieron NINGUNA regulación de IA en viaje específica de
+LATAM**. **Se registra como «no encontrado», NO como «no existe».**
+
+#### Oportunidad para el estudio
+
+**Brasil es el único país de la región donde se puede vender integración contra un carril obligatorio**
+(Open Finance, 83 repos) **y es además donde la pasada 11 de esta KB ya midió que la capa fiscal abierta es la
+más fuerte del mundo** (`wmixvideo/nfe` 770★ Apache-2.0). 🔑 **Para Chile y México la recomendación honesta es
+la contraria: no apoyar un entregable de cliente en un raspador de 237★ por muy MIT que sea — se adopta como
+semilla y se presupuesta su mantenimiento, porque su modo de falla es un cambio de plantilla del banco.**
 
 ## Posicionamiento Globant
 
@@ -17166,3 +17375,84 @@ cabeza), `vdl2` **26**, `exactearth` **2**, `gmdss` **32**. Las cifras citables 
 viaje**, no de esta señal: **158 M USD** levantados por *startups* europeas de IA de viaje en los tres
 primeros trimestres de 2026 (**>20 %** del capital riesgo europeo revelado) y **+≈400 %** interanual de
 pedidos asistidos por IA en Trip.com. ⚠️ **Ninguna mide el plano. Contexto, y etiquetado como tal.**
+
+## Regional-insert pointer — pasada 79
+
+Las cuatro regiones de esta pasada están escritas **dentro** del bloque único `## Opportunities by region`, una
+`### Añadido pasada 79` al final de cada `### <Región>`, insertadas de abajo hacia arriba:
+
+| región | línea aproximada | titular |
+|---|---:|---|
+| North America | 3358 | el carril de acceso obligado está **judicialmente suspendido** (§1033 enjoined) |
+| EMEA | 6781 | la **única** región con la obligación en vigor en los dos planos: **1.784 repos** en uno y **0** en el otro |
+| APAC | 9959 | la superficie para agentes la abrió **una empresa** (Fliggy), y por eso aquí **sí** hay agente abierto |
+| LATAM | 13367 | **no es cero**, y sus dos artefactos son MIT — pero uno es un **raspador** |
+
+**4 de 4 escritas. Ningún cero regional sin su control intra-región en la misma frase** (obligación 8):
+`cfpb 1033` 3 **frente a** `airbnb api` 2.736 (NA); `travel` 0 **frente a** `"open banking"` 1.784 (EMEA, misma
+región y misma familia de instrumento); `open banking chile` 5 **frente a** `open finance brasil` 83 (LATAM,
+contraste intrarregional).
+
+## Añadido pasada 79 (2026-12-19) — lectura transversal: la ley de la 78 se COMPLETA, y lo que decide el ecosistema no es la clausura sino **el reglamento del trámite de alta**
+
+La 77 ordenó tres clausuras de una señal (derecho / cifrado / receptor). La 78 midió la cuarta —el contrato— y
+encontró que **parte el código en dos**. **Esta pasada mide qué pasa cuando un regulador ABRE esa cuarta
+clausura, y el resultado desplaza la variable explicativa una casilla:**
+
+| clausura | ¿qué le hace al código abierto? | pasada |
+|---|---|---|
+| DERECHO | **no lo mueve** (ACARS, 22 de 22 del plano) | 77 |
+| CIFRADO de la señal | lo **desplaza** a la capa de señal (TETRA, 9 de 9) | 77 |
+| RECEPTOR | lo **elimina** (AIS satelital, 0 de 12) | 77 |
+| CONTRATO | lo **parte en dos**: sólo una mitad es concedible | 78 |
+| **CONTRATO ABIERTO POR LEY** | **depende del TRÁMITE DE ALTA del remedio, no de la ley** | **79** |
+
+🔑 **`79-L1`, y es la frase transversal de la pasada: un remedio regulatorio tiene sus propios términos, y esos
+términos son la variable.** No la existencia de la obligación, no su fecha de vigencia, no la multa: **quién
+puede rellenar el formulario.** Medido: 12 repositorios en todo GitHub sobre portabilidad obligada, **7 de 12 de
+cuentas `User`**; **0 en `travel`, seis sondas**; y **8 clientes abiertos de la API COMERCIAL de la misma
+empresa** cuya API obligada tiene cero.
+
+⇒ **Y acota hacia atrás seis pasadas de esta KB: la «ley del normalizador que no publica» era una ley de
+`travel`, no del mundo** (`org:OpenBankingUK` 16, `org:OpenBankProject` 94, `org:adorsys` 108 frente a
+`org:iata` 2 y `org:atpco` inexistente). ⚠️ **Banca es otra industria: viaja el CONTRASTE, no el número.**
+
+## Huecos declarados de la pasada 79
+
+- **`G79-1`** — 🔴 **`eur-lex.europa.eu` NO RESUELVE DNS desde este entorno.** Los artículos **6(9)–(10)** del
+  DMA están citados **SECUNDARIAMENTE**. No es un 403 del proxy: es la política de red de la sesión, y por tanto
+  **un mecanismo distinto del de `G78-1` aunque el resultado coincida.** **18.ª pasada sin cláusula primaria.**
+- **`G79-2`** — 🔴🔴 **`developers.booking.com` tampoco resuelve DNS, y ahí vive LA FRASE QUE SOSTIENE TODA LA
+  PASADA.** La cláusula *«only available for registered business entities and not individual developers»*, el
+  plazo de 60 días, la verificación de dominio y las restricciones de los *Terms of Use* v3 (4 de junio de 2026)
+  están leídos de **extractos de buscador**, no del PDF ni del portal. **Es el hueco más caro de esta pasada y
+  se declara en el mismo párrafo que el hallazgo, no en una nota al pie.**
+- **`G79-3`** — ⚠️ **`gh api repos/{owner}/{repo}` está fuera del alcance de GitHub de esta sesión** (HTTP 403
+  con mensaje de alcance). **Todos** los metadatos —rama por defecto, estrellas, fechas, `owner.type`— vienen de
+  `search/repositories` con el calificador `repo:`. **Instrumento sustituto DECLARADO, no escondido.** Y
+  `curl -sI https://github.com/<slug>` dio **403 en 8 de 8**: rechazo uniforme del proxy, **no** repos muertos.
+- **`G79-4`** — ⚠️ **CERO fuentes primarias regulatorias leídas en las cuatro regiones.** §1033 citado de
+  comentario de firma legal, no del Registro Federal ni del expediente judicial; el CDR australiano y el Account
+  Aggregator indio sin texto; **ninguna regulación de IA en viaje específica de APAC ni de LATAM apareció, y eso
+  se registra como «no encontrado», NO como «no existe»**. **Las búsquedas en japonés, hindi, tailandés y
+  vietnamita siguen sin hacerse: QUINTA pasada de flota con esa deuda.**
+- 🔴 **`G79-5`** — **NINGÚN REPOSITORIO EJECUTADO, 16.ª pasada consecutiva.** Se leyeron licencias por bytes,
+  metadatos y clase de dueño; **no se comprobó que uno solo de los 12 clientes de portabilidad FUNCIONE contra
+  la API real.** ⚠️ **Y esta vez el hueco es estructural, no de pereza: los tres guardianes con clientes abiertos
+  exigen credenciales de cuenta personal que esta sesión no tiene ni debe tener.** ⇒ **Se NOMINA para la 80 en
+  su forma barata —ejecutar los tests propios del repo, no la API— y, si la 81 tampoco la toma, se RETIRA como
+  no tomable desde este entorno.**
+
+## Market size — addendum de la pasada 79 (hay cifra, y es de la celda de control, no del plano)
+
+🔴 **No existe cifra de mercado de la portabilidad de datos obligada en viaje, porque el plano no tiene mercado:
+tiene cero proveedores.** Lo que hay es **volumen de población**, y así se presenta: `"data portability api"`
+**12** repos en todo GitHub, **0** en `travel`; `"open banking"` **1.784**, `open banking` **2.790** (celda de
+control, **otra industria**), `xs2a` **49**, `nextgenpsd2` **18**, `consumer data right` **88**,
+`open finance brasil` **83**, `account aggregator india` **31**.
+
+**Las cifras monetarias citables son de contexto y se etiquetan como tal:** **158 M USD** levantados por
+*startups* europeas de IA de viaje en los tres primeros trimestres de 2026 (**>20 %** del capital riesgo europeo
+revelado); **763 M USD** de multa antimonopolio a Trip.com Group en China (**no es regulación de IA**); y la
+proyección de **93,7 M USD (2024) → 372,6 M USD (2029)**, **25,9 % CAGR**, para IA en turismo en LATAM
+(⚠️ **investigación de proveedor**). ⚠️ **Ninguna mide este plano.**

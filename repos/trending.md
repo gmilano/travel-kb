@@ -13,6 +13,73 @@ updated: 2026-12-19
 
 
 
+## 2026-12-19 — pasada 79: la «ley del normalizador que no publica» era una ley de `travel`, y el que SÍ publica lo hace con cuatro licencias que ningún lector de blobs clasifica
+
+Esta KB lleva **seis industrias consecutivas** publicando que el organismo que define el formato no publica el
+código. **`79-P5` predijo lo contrario para la celda de control y el falsador no se disparó ni de lejos.**
+
+| cuerpo | organización | repos | lo mejor que publica |
+|---|---|---:|---|
+| Open Banking Limited (OBIE), UK | `org:OpenBankingUK` | **16** | `conformance-suite` **MIT**, empuje **2026-12-16** |
+| Open Bank Project | `org:OpenBankProject` | **94** | `OBP-API` **1.746★**, AGPL-3.0 |
+| adorsys | `org:adorsys` | **108** | `open-banking-gateway` 342★, AGPL-3.0 |
+| **IATA** | `org:iata` | **2** | **0 con fichero de licencia** (pasada 78) |
+| **ATPCO** | `org:atpco` | **no existe** | — |
+
+⇒ **Las seis pasadas que publicaron la ley como general quedan ACOTADAS A SU INDUSTRIA, no refutadas.**
+⚠️ **Cota obligatoria: banca es OTRA industria y sus cifras NO se heredan. Lo que viaja es el contraste.**
+
+### 🔴 El regulador que escribió la obligación publica 76 repositorios y CERO sobre ella
+
+`org:ec-europa dma` = **0**, sobre **76 repositorios** de la organización, encabezados por
+[`ec-europa/europa-component-library`](https://github.com/ec-europa/europa-component-library) (**164★, EUPL-1.1,
+empuje 2026-12-18**). 📌 **No es que la Comisión no publique código: publica, publica mucho y publicó ayer. No
+publica ESTO.** Es una versión más dura de la ley del normalizador, porque mata la hipótesis barata.
+
+### 🥇 Cuatro licencias, cuatro patologías distintas, y la INSIGNIA ganó las cuatro
+
+| repo | fichero | bytes | `sha256₁₂` | POR TÍTULO | por_blob | patología |
+|---|---|---:|---|---|---|---|
+| `ec-europa/europa-component-library` | `LICENSE` | 13.135 | `d1ff2b198cc0` | SIN LÍNEA DE TÍTULO | **`GPL`** | 🔴🔴 **el apéndice de la EUPL es una LISTA de otras licencias**: GNU GPL (línea 292), OSL (293), EPL (295) |
+| `not-a-bank/open-banking-tracker-data` | `LICENSE.md` | 19.088 | `1f6aeb4a6186` | SIN LÍNEA DE TÍTULO | DESCONOCIDA | **CC BY-NC-SA 4.0** con el EMISOR en una cabecera POR ENCIMA de la familia |
+| `OpenBankingUK/conformance-suite` | `LICENSE.md` | 1.068 | `5f3737c783e9` | SIN LÍNEA DE TÍTULO | DESCONOCIDA | **MIT sin línea de título**: empieza en `Copyright 2019 Open Banking Limited` |
+| `getmanfred/linkedin-api-lambda` | `LICENCE` | 20.139 | `2003829cf643` | SIN LÍNEA DE TÍTULO | **CC-BY-SA-4.0** | 🔴 **defecto de la comprobación que AÑADÍ en esta misma pasada** |
+
+🔴 **La autopsia del defecto propio, y no se repara.** Añadí `CC-BY-SA-4.0` al lector por este repo **y lo añadí
+mal**: el patrón exigía `Creative Commons Attribution-ShareAlike` y la línea de título dice sólo
+`Attribution-ShareAlike 4.0 International`; «Creative Commons» aparece por primera vez en la **línea 5**, dentro
+del párrafo que advierte que Creative Commons **no es un despacho de abogados**. ⇒ **obligación 35: el EMISOR de
+una licencia no vive en la línea de la FAMILIA.** Tercera arista de la obligación 27, y se deja **sin reparar**
+según «re-medir, nunca reparar».
+
+🔑 **Sumado a las 3 de la pasada 78: la insignia de GitHub va 7 de 7 contra el lector de bytes. La obligación 3
+deja de ser una precaución y pasa a ser la lectura por defecto.**
+
+### La constante MIT, tercera industria y ahora 7 de 7
+
+Siete ficheros MIT de esta pasada normalizan a **165 palabras exactas** y sus bytes crudos van de **1.065 a
+1.082**. **El recuento de palabras viaja; el tamaño en bytes NO.** Reconfirma `media` 125 y `retail` 62 sobre un
+plano nuevo. ⚠️ **Ningún par (longitud, hash) identifica una licencia** (obligación 22).
+
+### 🆕 Serie de ruido #20 — `psd2` es `PSD` + `2` leído como «to»
+
+`psd2` devuelve **1.475 repositorios** y **4 de los 10 primeros por estrellas son herramientas de Photoshop**:
+`psd2live` (1.387★), `quick_psd2ugui` (647★), `PSD2UGUI_X` (270★), `psd2fgui` (222★). **Especie nueva: el dígito
+como PREPOSICIÓN**, no cubierta ni por la obligación 30 (homógrafo de la lengua anfitriona) ni por la 31
+(prefijo de sigla). Controles: `photoshop psd2` = **30**, `psd2 banking` = **295**. ⇒ **la capa de pagos es como
+mucho una quinta parte del número bruto.** **`79-L2`: toda sigla terminada en `2` o en `4` se sondea con control
+de cabeza antes de publicar su recuento.**
+
+### Hygiene de la puerta de existencia
+
+⚠️ **`curl -sI https://github.com/<slug>` devolvió 403 en 8 de 8** — rechazo UNIFORME del proxy, **no** 8 repos
+muertos; reproduce `retail` 61/62 y `travel` 78. Puerta sustituta **declarada**: `raw.githubusercontent.com` en
+la rama medida más `search/repositories` con el calificador `repo:`, porque
+**`gh api repos/{owner}/{repo}` está fuera del alcance de GitHub de esta sesión** (`G79-3`).
+**5 de 10 ramas medidas no son `main`** (50 %, muestra CURADA no aleatoria), frente a 22,2 % en la pasada 78,
+25,0 % en `retail` 62 y 18,2 % en `media` 125.
+
+
 ## 2026-12-19 — pasada 78: cuatro defectos del MEDIDOR en una sola pasada, y la INSIGNIA de GitHub ganó tres veces
 
 La regla más vieja de la flota es «leer el blob, no la insignia». La 77 la corrigió por primera vez

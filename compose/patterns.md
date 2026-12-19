@@ -9942,3 +9942,103 @@ cuyo producto ES el dato, esa condición es justamente la que no se cumple.**
 🔑 **Por qué este patrón cierra la pasada 78: durante 77 pasadas esta KB resolvió la adoptabilidad leyendo bytes
 de licencia, y funcionaba porque el artefacto era UNO. En un plano contractual el artefacto son DOS, y el
 segundo no tiene fichero que leer.**
+
+## Receta 187 — Portabilidad de datos de viajero para un cliente europeo, con el trámite de alta resuelto ANTES de escribir código
+
+**Cuándo.** El cliente (OTA, hotelera, aerolínea, agencia corporativa) quiere ingerir el historial de viaje que
+un usuario tiene en una plataforma designada guardián de acceso bajo el DMA, para alimentar un concierge o un
+perfil de preferencias.
+
+**El error que esta receta existe para evitar.** Empezar por el código. **El alta es el camino crítico, no la
+integración:** según el extracto secundario de la página de registro de Booking.com (`G79-2`), la API
+*«is only available for registered business entities and not individual developers»*, el alta exige
+**verificación de dominio** y da **60 días** para completar acciones, y *«delayed or missing responses may lead
+to the application being declined»*. ⇒ **Un PoC hecho por un desarrollador individual del estudio NO PUEDE
+EXISTIR.**
+
+**Montaje, en este orden y no en otro:**
+
+1. **Semana 0 — alta a nombre del CLIENTE, no del estudio.** La entidad legal que figure en el formulario es la
+   que recibe el acceso, y los *Terms of Use* v3 (4 de junio de 2026) restringen, según el extracto leído,
+   divulgar o proporcionar la API *«to any third party other than to your employees»*. 🔴 **Si el alta la hace
+   Globant, el estudio puede quedar impedido de entregar la integración al cliente.** Se alza a nombre del
+   cliente y el estudio trabaja como proveedor bajo su cuenta.
+2. **Semana 0, en paralelo — banco de conformidad.** Clonar
+   [`OpenBankingUK/conformance-suite`](https://github.com/OpenBankingUK/conformance-suite) (**MIT**, 1.068 B,
+   `sha256₁₂ 5f3737c783e9`, rama `develop`) **como PLANTILLA ESTRUCTURAL**, no como dependencia: es un banco de
+   pruebas de un estándar bancario y no sabe nada de viaje. Lo que se reutiliza es su forma —perfiles de prueba,
+   informes de conformidad, matriz de casos—, no su código de dominio.
+3. **Semana 1 — contrato de datos.** Modelar el historial de viaje como entidades propias **antes** de ver la
+   respuesta real, para que el esquema no quede atado a la forma de un proveedor del que depende todo el valor.
+4. **Semana 2 — el cliente.** Escribirlo desde cero. **No hay ninguno abierto que copiar** (seis sondas, seis
+   ceros). Lo más cercano en forma es
+   [`bart1208/linkedin-portability`](https://github.com/bart1208/linkedin-portability) (**MIT**, 1.082 B,
+   `17261804716e`, **165 palabras normalizadas**): mismo mecanismo legal, otro guardián, y se lee en una tarde.
+5. **Semana 2 — capa agentic.** Patrón de referencia:
+   [`noskillish/bankmcp`](https://github.com/noskillish/bankmcp) (**MIT**, 350★) — **servidor MCP de SÓLO
+   LECTURA, autoalojado**. Se copia la postura de riesgo, no el código: el agente lee el historial portado y
+   **nunca escribe** hacia el guardián.
+
+**Lo que NO conviene prometer.** Un calendario que dé el alta por concedida. El trámite tiene plazo de 60 días y
+rechazo explícito por silencio, y **ninguna cláusula primaria fue legible desde este entorno** (`G79-1`,
+`G79-2`): todo lo anterior está leído de extractos de buscador y debe confirmarse con el portal real antes de
+firmar un *statement of work*.
+
+## Receta 188 — Auditoría de licencias para un entregable que mezcla portabilidad y banca abierta
+
+**Cuándo.** El estudio va a apoyarse en repos de los dos planos y necesita saber, antes del *kickoff*, qué puede
+alojar para el cliente y qué no.
+
+**Montaje.**
+
+1. **Correr el lector por bytes, no mirar la insignia… y luego mirar la insignia.**
+   `python3 -I compose/pasada79_licencia_por_titulo.py <slug>:<rama> …` imprime `(bytes, sha256₁₂,
+   palabras_normalizadas, POR TÍTULO, por_blob)` y **marca la divergencia**. 🔴 **Entre las pasadas 78 y 79 la
+   INSIGNIA de GitHub ganó 7 de 7 desacuerdos.** La divergencia **localiza** el error; no dice de quién es.
+2. **Clasificar por decisión de alojamiento, no por nombre de licencia:**
+   - 🔴 **No alojable como SaaS de estudio:** `OpenBankProject/OBP-API` y `adorsys/open-banking-gateway`
+     (**AGPL-3.0**, 34.520 y 34.523 B — **difieren en 3 bytes y son la misma licencia**).
+   - 🔴 **No usable en entregable de cliente por ser NonCommercial:**
+     `not-a-bank/open-banking-tracker-data` (**CC BY-NC-SA 4.0**, 334★). Es el mejor directorio del plano y hay
+     que reconstruirlo o licenciarlo aparte.
+   - 🔴 **No es open source pese al nombre del fichero:** `Nishfox/SentineL-TikTok-Manager` (*Personal Use Only,
+     Single-User*, `All Rights Reserved`, 1.348 B).
+   - ⚠️ **Licencia de OBRA sobre código:** `getmanfred/linkedin-api-lambda` (**CC-BY-SA-4.0**, 20.139 B, 29★).
+   - ✅ **Adoptable:** `conformance-suite`, `directory-api-specs`, `bankmcp`, `open-banking-chile`,
+     `mcp-dev-latam`, `WireCatLabs/linkedin-cli`, `bart1208/linkedin-portability`,
+     `MajesteitBart/linkedin-connections`, `Inoue-AI/Inoue-AI-TikTok-SDK`.
+3. **Para los «sin licencia», exigir la prueba de rama viva** (obligación 28) antes de escribirlo en un informe:
+   12 nombres de fichero y 8 artefactos de construcción. En esta pasada: **5 sin licencia con rama VIVA, 0 ramas
+   inalcanzables.**
+
+**El ancla que se cita y la regla que la acompaña.** Las **165 palabras normalizadas** de la MIT se repitieron en
+**7 de 7** ficheros de esta pasada, con bytes crudos de **1.065 a 1.082**. ⚠️ **Ningún par (longitud, hash)
+identifica una licencia** (obligación 22): el recuento de palabras viaja, el tamaño en bytes no, y el hash sólo
+sirve para decir «este fichero es idéntico a ese otro».
+
+## Patrón 90 — El remedio regulatorio tiene sus propios términos, y esos términos deciden si nace ecosistema
+
+**El patrón.** Cuando una KB mide «no hay código abierto para X, que la ley obliga», hay dos explicaciones
+posibles y se parecen mucho: **(i)** la obligación no interesa a nadie, o **(ii)** el remedio está abierto sobre
+el papel y cerrado en el trámite. **Distinguirlas no es interpretación: es una lectura.**
+
+**Cómo se distingue, con el caso medido en la pasada 79:**
+
+| paso | qué se lee | resultado en `travel` | resultado en los demás guardianes |
+|---|---|---|---|
+| 1 | ¿existe el artefacto? | **sí**, Data Portability API de Booking.com, documentado, *Terms of Use* en v3 | sí |
+| 2 | ¿hay clientes abiertos? | **0**, seis sondas | **12** (LinkedIn 6, Google 3, TikTok 2, otros) |
+| 3 | ¿quién escribe esos clientes? | — | **7 de 12 son cuentas `User`** (persona física), por `owner.type` |
+| 4 | **¿quién puede darse de alta?** | **«registered business entities and NOT individual developers»** | personas físicas incluidas |
+| 5 | control: ¿escribe la gente clientes de ESTA empresa? | **sí: 8 repos** para la API comercial de Booking.com | — |
+
+⇒ **Con el paso 5, la explicación (i) queda muerta: la misma empresa, el mismo público de desarrolladores, otra
+API, ocho clientes abiertos.** Lo único que cambia entre las dos APIs de Booking.com **es el trámite de alta.**
+
+**Cómo se usa en una propuesta.** Cuando un cliente pregunta «¿por qué nadie ha construido esto todavía?», esta
+tabla contesta en cinco líneas y convierte un hueco de mercado en un **requisito de proyecto**: el alta va en la
+semana 0 y a nombre del cliente (Receta 187). **Y cuando el hueco es (i) y no (ii), la respuesta honesta es que
+no hay demanda, y eso también se dice.**
+
+🔑 **La generalización que viaja a los otros once verticales: antes de publicar un cero sobre una obligación
+legal, LEER EL REGLAMENTO DEL TRÁMITE DE ALTA. Es una página web, cuesta diez minutos, y es la variable.**
