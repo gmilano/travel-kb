@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -5794,3 +5794,61 @@ dentro.
 ⚠️ **`yealexchen/flyai` NO SE PUBLICA.** Una fuente secundaria lo da como MIT; `repo:` devuelve **HTTP 422**
 ⇒ **`NO RESUELTO`, jamás «ausente»** (obligación 7, hueco `G77-3`). **Lo mismo con `minical/minical`.**
 **Preferimos dos filas reales a cuatro filas con dos inventadas.**
+
+## Añadido pasada 78 (2026-12-19) — la cuarta clausura no mueve el código: lo PARTE EN DOS, y sólo una mitad es concedible
+
+La 77 ordenó tres clausuras de una señal y midió que el **DERECHO** no mueve el código, el **CIFRADO** lo
+desplaza a la capa de señal y sólo retirar el **RECEPTOR** lo elimina. Esta pasada mide la cuarta, **el
+CONTRATO**, que es la que gobierna el negocio de `travel`: el dato se recibe con una petición HTTP y está
+cerrado por acuerdo de distribución.
+
+🥇🥇🥇 **El resultado no está en el recuento: está en que el contrato HACE ALGO QUE NINGUNA DE LAS OTRAS TRES
+HACE. Parte el artefacto en dos instrumentos con dueños distintos — la licencia del CÓDIGO y la licencia del
+DATO — y el repositorio sólo puede conceder la primera.** Un decodificador de TETRA emite bits que no son de
+nadie; un cliente de Hotelbeds emite inventario que es de Hotelbeds. **Por eso en este plano una licencia
+impecable no basta, y es la primera vez en 78 pasadas que la licencia leída por bytes NO cierra la pregunta de
+adoptabilidad.**
+
+Clases: **C1** = proveedor/emisor, **C2** = integrador, **C3** = aficionado. Licencias **leídas por BYTES sobre
+la RAMA MEDIDA** con el lector de línea de título de esta pasada (`compose/pasada78_licencia_por_titulo.py`);
+`pal` = palabras del normalizador, que es el observable que viaja (obligación 22).
+
+| Agente | Repo | Licencia (bytes / pal / sha256₁₂) | ★ | Rama | Empuje | Clase | Qué es, y qué CREDENCIAL exige |
+|---|---|---|---|---|---|---|---|
+| LangGraph travel agent | [`HarimxChoi/langgraph-travel-agent`](https://github.com/HarimxChoi/langgraph-travel-agent) | **MIT** (1.067 B / 165 / `35108e42a348`) | 22★ | `main` | 2026-10-20 | C2 | Multiagente LangGraph con orquestación asíncrona sobre Amadeus y Hotelbeds. 🔴 Exige `AMADEUS_API_KEY`, `AMADEUS_API_SECRET` y `GOOGLE_API_KEY` |
+| Travel agent skills | [`mtnrabi/travel-agent-skills`](https://github.com/mtnrabi/travel-agent-skills) | **MIT** (1.067 B / 165 / `ca6f810862bc`) | 4★ | `main` | 2026-11-25 | C2 | Skills de agente para vuelo y hotel en vivo, con **vigilancia de paridad tarifaria**. 🔴 Su README **es una lista de precios**: 10 búsquedas/día gratis, después clave propia de RapidAPI, **PRO 10 USD/mes** |
+| Trip planner multiagente | [`omkarkd/Trip-planner`](https://github.com/omkarkd/Trip-planner) | **Apache-2.0** (11.357 B / 1.581 / `c71d239df917`) | 0★ | `main` | 2026-12-16 | C2 | De petición en lenguaje llano a vuelos, hoteles e itinerario; LangGraph + Ollama |
+| Cliente Go de Hotelbeds | [`0x9ef/hotelbeds-go`](https://github.com/0x9ef/hotelbeds-go) | **MIT** (1.062 B / 165 / `941a0c128dfc`) | 2★ | `master` | 2024-03-02 | C2 | Biblioteca Go del *bedbank*. 🔴 `HOTELBEDS_API_KEY` + `HOTELBEDS_API_SECRET` |
+| Wrapper TS de Hotelbeds | [`iMrDJAi/hotelbeds.ts`](https://github.com/iMrDJAi/hotelbeds.ts) | **MIT** (1.066 B / 165 / `65c8a2a2006f`) | 4★ | `master` | 2022-09-29 | C2 | Envoltorio TypeScript de la API de Hotelbeds. README **no menciona credencial**, y eso se dice como silencio del README, no como ausencia de credencial |
+| Horarios FlightView/OAG como SQL | [`Query-farm/vgi-flightview`](https://github.com/Query-farm/vgi-flightview) | **0BSD** (667 B / 102 / `1bdeba85bdf7`) | 0★ | `main` | 2026-12-07 | C2 | Rutas y horarios de aerolínea **«from FlightView (OAG data)»** como funciones SQL. 🔴🔴 README: *«No API key is required»* — ver la advertencia de abajo |
+| Precios de Google Hotels | [`bigxiong001-pixel/google-hotels-api`](https://github.com/bigxiong001-pixel/google-hotels-api) | **MIT** (1.068 B / 165 / `991420b7e94f`) | 0★ | `main` | 2026-11-22 | C3 | Precios de hotel «sin API key», tarifa de cada canal, **paridad y *rate shopping*** |
+| Ejemplos de precios de Google Hotels | [`assa83/google-hotels-prices-api`](https://github.com/assa83/google-hotels-prices-api) | **MIT** (1.080 B / 165 / `4213a89c1244`) | 0★ | `main` | 2026-10-17 | C3 | Mismo patrón en Python, JavaScript y n8n |
+
+**8 filas, 8 repos reales, 8 licencias leídas por bytes.** 🔴 **Ninguna fila es de ejemplo y ninguna es una
+cabecera: si un día este plano diera tres agentes, habría tres filas y lo diría.**
+
+### 🔴🔴🔴 La advertencia que NINGÚN escáner de licencias puede dar, y es la razón de ser de esta pasada
+
+[`Query-farm/vgi-flightview`](https://github.com/Query-farm/vgi-flightview) lleva **0BSD**, que es la licencia
+más permisiva que existe —equivalente a dominio público, sin siquiera exigir atribución— y su fichero es
+impecable: **667 B, 102 palabras normalizadas, `sha256₁₂ 1bdeba85bdf7`, línea de título limpia**. Y su propia
+descripción dice que los datos son **«Airline routes and flight schedules from FlightView (OAG data)»**.
+
+⚠️ **Fuente SECUNDARIA, declarada como tal** (los términos primarios de OAG **no fueron alcanzables desde este
+entorno**, ver `G78-1`): los términos de desarrollador de OAG, según la cita recogida por el buscador,
+prohíben *«reselling, transferring, redistributing, lending, leasing, sublicensing or manipulating raw Data»* y
+admiten derivados sólo si el dato **«must not be the material component of the derivative product»**.
+
+🥇 **El conflicto, dicho con precisión: el repositorio concede 0BSD sobre el CÓDIGO, y el código es suyo y puede
+concederlo. Lo que un adoptante necesita saber es si quien publicó el DATO podía concederlo, y eso NO está en
+el fichero de licencia, NO está en la insignia de GitHub y NO lo detecta ningún escáner SCA.** Para un estudio
+que entrega a cliente, **ésta es la fila de mayor riesgo del plano y la de licencia más limpia. Las dos cosas a
+la vez, y por eso se publica con las dos.**
+
+### La especie «envoltorio abierto sobre dato cerrado», confirmada con denominador
+
+**3 de 8 agentes** declaran en su README una credencial de pago o de cuenta (`hotelbeds-go`,
+`langgraph-travel-agent`, `travel-agent-skills`), **1 de 8** declara explícitamente no necesitarla
+(`vgi-flightview`, y es justamente la de riesgo), y **1 de 8** guarda silencio (`hotelbeds.ts`). 🔑 **El código
+se regala y el dato se arrienda. `mtnrabi/travel-agent-skills` lo lleva al extremo legible: licencia MIT de 165
+palabras y un README con tarifa mensual en dólares.**

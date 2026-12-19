@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -6080,3 +6080,34 @@ un estudio debe saber **antes de elegir**:
 alineadas** — el repo más estrellado (`acarsdec`, 384★) esconde su licencia en las cabeceras, la pila más
 completa (`osmo-tetra`) es **AGPL**, y lo único **Apache-2.0** salió de una firma de seguridad haciendo
 ingeniería inversa contra el organismo de normalización.
+
+## Añadido pasada 78 (2026-12-19) — el sustrato del plano contractual: dos plataformas líderes y las dos son COPYLEFT DE RED
+
+Licencias **leídas por BYTES sobre la RAMA MEDIDA**, con el lector de línea de título y **línea de versión** de
+esta pasada. `pal` = palabras del normalizador.
+
+| Repo | Licencia (bytes / pal / sha256₁₂) | ★ | Rama medida | Empuje | Para qué sirve, y la reserva |
+|---|---|---|---|---|---|
+| [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | **OSL-3.0** (10.365 B / 1.457 / `6cec3dc6871d`) | **14.655★** | **`develop`** | 2026-12-15 | PMS y motor de reservas hotelero sobre PrestaShop. 🔴🔴 **Su §5 *External Deployment* convierte el despliegue en red en DISTRIBUCIÓN: un SaaS alojado para cliente obliga a liberar fuente.** No es permisiva |
+| [`digital-druid/hoteldruid`](https://github.com/digital-druid/hoteldruid) | **AGPL-3.0** (34.520 B / 5.523 / `57c8ff33c9c0`) | 20★ | `master` | 2026-12-01 | PMS hotelero veterano. Copyleft de red explícito; además, **motor de reservas y channel manager sólo en el hosting del fabricante** (secundaria) |
+| [`BlinkTagInc/node-gtfs`](https://github.com/BlinkTagInc/node-gtfs) | **MIT** (1.101 B / 167 / `1fc1f2de4f98`) | 506★ | `main` | 2026-12-19 | Importa y consulta GTFS y GTFS-RT. **Empujado el día mismo de esta pasada.** Permisiva y adoptable |
+| [`MobilityData/gtfs-realtime-bindings`](https://github.com/MobilityData/gtfs-realtime-bindings) | **Apache-2.0** (11.358 B / 1.581 / `cfc7749b96f6`) | 446★ | `master` | 2026-11-30 | *Bindings* oficiales de GTFS-RT en varios lenguajes. Permisiva y adoptable |
+| [`vmavromatis/hotel-api-sdk-python`](https://github.com/vmavromatis/hotel-api-sdk-python) | **LGPL-2.1** (26.435 B / 4.345 / `92a905998e1d`) | 4★ | `master` | 2017-12-10 | SDK Python de la API de Hotelbeds. 🔴 **El único fichero del plano con DIVERGENCIA título/blob — ver la nota de método** |
+| [`peeraseepat-cell/open-hotel-pms`](https://github.com/peeraseepat-cell/open-hotel-pms) | **MIT** (1.065 B / 165 / `83373688918f`) | 8★ | `main` | 2026-10-09 | PMS hotelero permisivo. Pequeño, pero es de los poquísimos MIT del vertical |
+| [`ToufiqQureshi/open-channel-manager`](https://github.com/ToufiqQureshi/open-channel-manager) | **MIT** (1.070 B / 165 / `9ad0bcb9d88c`) | 0★ | `main` | 2026-12-01 | 🥇 **El ÚNICO channel manager MIT que existe.** `channel manager hotel open source` devuelve **4 repositorios en toda la Tierra** |
+| [`polachok/atpco-types`](https://github.com/polachok/atpco-types) | **SIN FICHERO DE LICENCIA** en `master` | 1★ | `master` | 2018-02-26 | Tipos Rust de registros ATPCO. 🥇 **El único repo del término `atpco` que es realmente ATPCO**, y no concede nada |
+| [`iata/standards`](https://github.com/iata/standards) | **SIN FICHERO DE LICENCIA** en `main` | 3★ | `main` | — | 🔴 **El organismo publica un repositorio llamado «standards» y NO CONCEDE NADA.** Sexta industria consecutiva en que el normalizador no publica código usable |
+
+**9 filas, 9 repos reales, 9 ramas medidas.** ⚠️ **2 de 9 (22,2 %) no son `main` ni `master`** (`develop` en
+QloApps y su derivado) — `retail` 62 midió 25,0 % y `media` 125 midió 18,2 %: **tres muestras, tres industrias,
+mismo orden de magnitud.**
+
+### 🥇🥇 Lo que decide una compra en este vertical no es la etiqueta, es una cláusula
+
+La plataforma hotelera abierta más grande del mundo con enorme diferencia —**14.655★ frente a los 20★ de la
+segunda**— **no es adoptable por un estudio que aloje para el cliente sin liberar la fuente**, y la insignia
+sólo dice `OSL-3.0`, que casi nadie sabe leer. **Las dos cabezas del vertical hotelero abierto son copyleft de
+red**, y la alternativa permisiva (`open-hotel-pms`, 8★; `open-channel-manager`, 0★) existe pero es minúscula.
+🔑 **Ésta es la asimetría de compra más dura que ha medido esta KB: estrellas y adoptabilidad apuntan en
+sentidos opuestos, igual que en `retail` 62 con `opensourcepos`, y por una razón DISTINTA — allí era una
+cláusula añadida a una MIT, aquí es una licencia entera que nadie reconoce.**

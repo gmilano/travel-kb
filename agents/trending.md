@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -13,6 +13,39 @@ updated: 2026-12-18
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
 
+
+## 2026-12-19 — pasada 78: el aficionado SOBREVIVE a la clausura contractual, y por eso la ley de la 77 queda ACOTADA
+
+**La predicción `78-P2`, sellada antes de buscar, decía que (C3) —el aficionado— saldría AUSENTE del plano
+contractual.** El razonamiento era el de la 76/77: el aficionado existe donde hay algo que CAPTURAR, y en una
+clausura contractual no hay señal que capturar, sólo una credencial que no se tiene. Su falsador estaba escrito:
+**«≥ 3 repos de persona física, sin vínculo con proveedor ni integrador, sobre tarifa/horario arrendado»**.
+
+🔴🔴 **REFUTADA, y por 5 de 3.** Sobre tarifa hotelera arrendada hay, hoy y comprobados uno a uno:
+[`sparrowryan/sb-rate-parity`](https://github.com/sparrowryan/sb-rate-parity) («tracking our hotel rates versus
+OTAs»), [`Tanvesh03/hotel-price-analyzer`](https://github.com/Tanvesh03/hotel-price-analyzer) (nominalmente
+*para un resort concreto en Mandre, Goa*), [`auliaharitsuddin/rateradar`](https://github.com/auliaharitsuddin/rateradar)
+(Indonesia, metabuscador sobre Booking.com, Agoda, Traveloka y tiket.com),
+[`mohantyanubhav709-del/Hotel-Rates-matching`](https://github.com/mohantyanubhav709-del/Hotel-Rates-matching) y
+[`prajwalpoojary/price-parity`](https://github.com/prajwalpoojary/price-parity).
+
+🥇🥇 **Pero el aficionado no sobrevive IGUAL: sobrevive CAMBIANDO DE OFICIO.** Ninguno de los cinco tiene
+credencial. Ninguno decodifica nada. **Los cinco RASPAN el escaparate**, porque la clausura contractual prohíbe
+*redistribuir* el dato y al mismo tiempo **obliga a EXHIBIRLO**: un precio hay que mostrarlo para venderlo.
+🔑 **La ley de la 77 decía que sólo retirar el RECEPTOR elimina. Es cierta y es incompleta: el contrato NO
+retira el receptor, porque el receptor es un navegador. Por eso (C3) no desaparece — migra de DECODIFICADOR a
+RASPADOR.** El orden de las cuatro clausuras queda así, y las cuatro se han medido dentro de esta industria:
+
+| Clausura | Qué le hace al código | Evidencia medida | Pasada |
+|---|---|---|---|
+| **DERECHO** (divulgación prohibida) | **No lo mueve** — la restricción recae sobre la SALIDA, no sobre la herramienta | ACARS/VDL-2: **22 de 22** del plano | 77 |
+| **CIFRADO** (algoritmo cerrado) | **Lo DESPLAZA** a la capa de señal | TETRA: **9 de 9** son demodulación/criptoanálisis, **0** de aplicación | 77 |
+| **CONTRATO** (dato arrendado) | **No lo mueve: lo PARTE** en código concedible + dato no concedible, y **DESLICENCIA la capa aficionada** | **5 de 5** raspadores de paridad **SIN fichero de licencia**; 3 de 8 agentes con credencial de pago | **78** |
+| **RECEPTOR** (recepción de pago) | **Lo ELIMINA**, y aun así migra al sensor abierto más cercano | AIS satelital: **0 de 12** filas de recepción | 77 |
+
+⚠️ **Lo que esta pasada NO puede decidir:** si los cinco raspadores violan los términos de las OTA que raspan.
+**Los términos primarios no fueron alcanzables desde este entorno** (`G78-1`), así que **no se afirma ni se
+niega**, y ningún repo se califica de infractor.
 
 ## 2026-12-18 — pasada 77: la regla más vieja de la flota («leer el blob, no la insignia») produjo **tres licencias mal leídas**, y la insignia acertó las tres
 

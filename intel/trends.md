@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -15420,3 +15420,175 @@ primarias llevan 16 pasadas inalcanzables ⇒ se declarará SECUNDARIA o no se e
   con `Vdl2juris` y carteras personales dentro), **`数字集群`** (63, **descomposición morfémica**),
   **`spire`** (6.381, y `⊂ aspire`/`⊂ inspired` dentro de esta KB).
 - ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G77-1` a `G77-7` en `intel/market.md`.
+
+## 576. La cuarta clausura no mueve el código: lo PARTE EN DOS, y sólo una mitad es concedible — 2026-12-19, pasada 78
+
+La 76 cerró que el ecosistema abierto nace de **si la norma obliga a EMITIR EN ABIERTO**. La 77 corrigió: lo que
+lo fabrica es **el ACCESO AL RECEPTOR**, y ordenó tres clausuras (derecho / cifrado / receptor) midiendo que sólo
+la del receptor **elimina**. Esta pasada mide la cuarta —**el CONTRATO**— y encuentra que **no pertenece a la
+misma escala.** Las tres primeras responden *dónde aparece el código*. El contrato responde otra cosa:
+
+🥇🥇🥇 **El contrato PARTE EL ARTEFACTO en dos instrumentos con dueños distintos —la licencia del CÓDIGO y la
+licencia del DATO— y el repositorio sólo puede conceder la primera.** Un decodificador de TETRA emite bits que no
+son de nadie. Un cliente de Hotelbeds emite inventario que es de Hotelbeds. 🔑 **Por eso éste es el primer plano
+de 78 pasadas en el que una licencia leída por bytes NO CIERRA la pregunta de adoptabilidad**, que es justamente
+la pregunta que esta KB lleva 78 pasadas respondiendo con bytes.
+
+El caso que lo demuestra de un vistazo: [`Query-farm/vgi-flightview`](https://github.com/Query-farm/vgi-flightview)
+lleva **0BSD** —la licencia más permisiva que existe— en un fichero impecable de **667 B / 102 palabras /
+`sha256₁₂ 1bdeba85bdf7`**, su README dice *«No API key is required»*, y su descripción dice que el dato viene
+**«from FlightView (OAG data)»**. 🔴 **El repositorio concede legítimamente su código; lo que un adoptante
+necesita saber es si quien publicó el DATO podía concederlo, y eso no está en el fichero, ni en la insignia, ni
+al alcance de ningún escáner SCA.**
+
+## 577. `R78-1`: el aficionado SOBREVIVE a la clausura contractual — la ley de la 77 queda ACOTADA, y por donde el sobre dijo — 2026-12-19, pasada 78
+
+`78-P2` predijo, **sellada antes de buscar**, que **(C3) saldría AUSENTE**, con falsador escrito: *«≥ 3 repos de
+persona física, sin vínculo con proveedor ni integrador, sobre tarifa/horario arrendado»*. 🔴🔴 **REFUTADA 5 a 3**
+(los cinco raspadores de paridad, listados en `agents/trending.md`). El sobre nombró su propio falsador y el
+falsador disparó: **el diseño funcionó aunque la hipótesis cayera.**
+
+🥇🥇 **Y la causa es estructural, no anecdótica: el contrato prohíbe REDISTRIBUIR el dato y a la vez obliga a
+EXHIBIRLO, porque un precio hay que mostrarlo para venderlo.** El receptor no se retira: **el receptor es un
+navegador**. Por eso (C3) no desaparece — **cambia de oficio, de DECODIFICADOR a RASPADOR**.
+
+| Clausura | Qué le hace al código | Evidencia, con denominador | Pasada |
+|---|---|---|---|
+| DERECHO | **No lo mueve**: la restricción recae sobre la SALIDA | ACARS/VDL-2: **22 de 22** del plano | 77 |
+| CIFRADO | **Lo DESPLAZA** a la capa de señal | TETRA: **9 de 9** demodulación, **0** aplicación | 77 |
+| **CONTRATO** | **Lo PARTE** en código concedible + dato no concedible, y **DESLICENCIA** la capa aficionada | **5 de 5** raspadores SIN fichero de licencia; **3 de 8** agentes con credencial de pago declarada | **78** |
+| RECEPTOR | **Lo ELIMINA**, y aun así migra al sensor abierto más cercano | AIS satelital: **0 de 12** filas de recepción | 77 |
+
+## 578. `R78-2`: la insignia de GitHub le ganó al lector de bytes TRES de TRES, y un cuarto defecto habría publicado una MUERTE FALSA — 2026-12-19, pasada 78
+
+La regla más vieja de la flota es «leer el blob, no la insignia». La 77 ya la acotó. **Esta pasada la acota otra
+vez y en la dirección incómoda: el medidor falló CUATRO veces** (tabla completa en `repos/trending.md`): la línea
+de título da la **familia** y no la **versión** (`LGPL-2.1` publicado como `LGPL-3.0`); el sufijo sin normalizar
+**fabricó dos divergencias falsas propias**; la tabla **no contenía la OSL**, así que `Qloapps/QloApps` (14.655★)
+salía «sin línea de título» teniendo una limpísima; y la puerta de existencia, apoyada en README/LICENSE,
+**daba por MUERTO a [`polachok/atpco-types`](https://github.com/polachok/atpco-types), que está VIVO**
+(`Cargo.toml` y `src/lib.rs` responden 200).
+
+📌 **`78-L1` — LA FAMILIA Y LA VERSIÓN DE UNA LICENCIA VIVEN EN LÍNEAS DISTINTAS.** La obligación 1 de la 77 es
+cierta e **incompleta**. Y no es cosmético: **LGPL-2.1 y LGPL-3.0 difieren en patentes y tivoización.**
+📌 **`78-L2` — UN 404 EN N NOMBRES DE FICHERO NO ES INEXISTENCIA**, igual que un 422 no lo era (obligación 8).
+Una puerta que presupone que todo repo trae README **convierte la ausencia de una CONVENCIÓN en la ausencia de un
+REPOSITORIO**. 🔑 **De los cuatro, éste es el único que habría publicado un dato falso sobre un TERCERO.**
+🔑 **Y la lección va contra la casa: «leer el blob, no la insignia» presupone que el lector es mejor que el emisor
+de la insignia, y aquí NO LO ERA. Lo único que evitó publicar tres licencias falsas fue la obligación 2 de la 77
+—un desacuerdo LOCALIZA el error y no lo atribuye—, que queda como la obligación más rentable de la flota.**
+
+🥇 **Y la comprobación nueva de esta pasada (`NUEVO 12`) cazó a SU PROPIO AUTOR en su primera ejecución sobre el
+corpus escrito:** la declaración de que `era` es un homógrafo quedó en una línea y la cifra `332/18` en la
+siguiente, **y un chequeo por líneas lee la cifra como dato sin respaldo — que es exactamente lo que es para
+quien lee sólo esa línea.** Se corrigió el TEXTO, no el chequeo. 📌 **Una puerta que nunca ha fallado contra su
+autor no ha sido probada.**
+
+Con el instrumento ya reparado, **la divergencia título/blob real del plano es exactamente 1 de 10**:
+`vmavromatis/hotel-api-sdk-python`, cuyo cuerpo LGPL **nombra a la GPL cuatro veces**. `78-P5` **CONFIRMADA**, y
+se declara que **sólo se vio DESPUÉS de reparar el defecto 1**.
+
+## 579. Marcador del sobre `78`, publicado entero — 6 aciertos · 1 REFUTADA · 1 parcial con 422 declarado · 2 procedimentales — 2026-12-19, pasada 78
+
+**Sobre `compose/predictions_pasada78.md`, sellado a las 2026-12-19T09:37:43Z, 9.214 B, `sha256₁₂ af5154dbf33c`,
+copia fuera del repositorio, ANTES de la primera búsqueda web y de la primera llamada a la API de GitHub.**
+
+| Predicción | Veredicto | Evidencia |
+|---|---|---|
+| `78-P1` orden: virginidad ANTES que composición | **CUMPLIDA** (procedimental) | Las dos baterías corrieron contra `git show HEAD:` antes de sellar; la composición, después |
+| `78-P2` (C3) ausente del plano contractual | 🔴 **REFUTADA 5 a 3** | Cinco raspadores de paridad de persona física, sin credencial |
+| `78-P3` envoltorio abierto sobre dato cerrado | ✅ **CONFIRMADA** | **3 de 8** agentes: `hotelbeds-go`, `langgraph-travel-agent`, `travel-agent-skills` (README con tarifa en USD) |
+| `78-P4` `atpco` < 50 repos | ✅ **CONFIRMADA** | **30** repositorios, y **~1 realmente de ATPCO** |
+| `78-P5` ≥1 licencia cuyo blob nombra a una hermana | ✅ **CONFIRMADA 1 de 10** | LGPL que nombra a la GPL 4 veces; **vista sólo tras reparar el defecto propio 1** |
+| `78-P6` `era` inservible como sonda | **YA MEDIDO, no predicho** | 332 aciertos / 18 cabeceras, **todas del verbo *ser*** |
+| `78-P7` el normalizador no publica código útil | ⚠️ **CONFIRMADA EN LA PARTE RESOLUBLE** | `org:iata` = **2** repos, **ambos SIN licencia**; `org:oag-aviation` = **1**, y es un módulo Terraform de Kafka. 🔴 **`org:atpco` devolvió 422 ⇒ `NO RESUELTO`, NO «no existe» (obligación 8)** |
+| `78-P8` cuatro regiones, sin predecir signo | **CUMPLIDA** (procedimental) | Las cuatro escritas bajo el ancla única; ningún signo sellado |
+| `78-P9` ninguna cláusula primaria alcanzable | ✅ **CONFIRMADA (17.ª)**, con **CAUSA NUEVA** | Ver abajo |
+| `78-P10` `curl -sI github.com` = 403 uniforme | ✅ **CONFIRMADA 3 de 3** | Rechazo del proxy, no repos muertos; puerta sustituta declarada |
+
+🥇🥇 **`78-P9` acierta por una razón que INVIERTE las 16 anteriores, y eso vale más que el acierto.** En las
+pasadas previas la fuente primaria era inalcanzable **porque estaba cerrada** — el caso extremo fue ETSI
+manteniendo **secreto** el algoritmo TETRA. Aquí ocurre lo contrario: **los términos de OAG, de Cirium y de ATPCO
+son PÁGINAS WEB PÚBLICAS, y el buscador las leyó y las citó.** Quien no pudo leerlas fue **este entorno**:
+`developers.oag.com`, `atpco.net` y `www.cirium.com` **no resuelven DNS bajo la política de red de la sesión**.
+🔑 **Un contrato tiene que publicarse para obligar, así que la clausura contractual es la PRIMERA de las cuatro
+cuya fuente primaria es pública POR NECESIDAD. Y sigue sin alcanzarse — por una restricción MÍA, no del emisor.**
+🔴 **Por eso toda cláusula contractual de esta pasada se publica marcada como SECUNDARIA, y ninguna se cita como
+si se hubiera leído el documento.**
+
+## 580. Obligaciones de método que hereda la pasada 79 — 2026-12-19, pasada 78
+
+1. 🔧🔧🔧 **LA FAMILIA Y LA VERSIÓN DE UNA LICENCIA VIVEN EN LÍNEAS DISTINTAS** (nueva, 27; acota la obligación 1).
+   `LGPL-2.1` ≠ `LGPL-3.0` en patentes y tivoización. **Permanente.**
+2. 🔧🔧🔧 **UN 404 EN N NOMBRES DE FICHERO NO ES INEXISTENCIA** (nueva, 28; hermana de la obligación 8). La puerta
+   de existencia debe sondear **artefactos de construcción** (`Cargo.toml`, `package.json`, `go.mod`, `pom.xml`,
+   `src/`) y no sólo documentación. **Habría publicado una muerte falsa.**
+3. 🔧🔧🔧 **UN DESACUERDO INSIGNIA/BLOB LOCALIZA EL ERROR, NO LO ATRIBUYE** (heredada, 21, **y esta pasada la
+   cobra tres veces: 3 de 3 desacuerdos los ganó la INSIGNIA**). **Nunca presumir a favor del blob.**
+4. 🔧🔧🔧 **EN UN PLANO CONTRACTUAL, LA LICENCIA DEL CÓDIGO NO RESPONDE POR EL DATO** (nueva, 29). Toda fila de un
+   repo que envuelve dato arrendado se publica **con su credencial y con su reserva de procedencia**.
+5. 🔧🔧 **EL ANCLAJE A PALABRA NO SALVA DE UN HOMÓGRAFO DE LA LENGUA ANFITRIONA** (nueva, 30, y ya es
+   `NUEVO 12` de la puerta). `era` = 332/18 en una KB en español, y es **BARRADO** como sonda: es el
+   pretérito de *ser*, no una sigla. Previsibles y no previstos: `ser`, `son`, `las`, `vi`, `sea`, `fue`.
+6. 🔧🔧 **UN PREFIJO DE SIGLA CONTAMINA COMO UN HOMÓNIMO** (nueva, 31). `atpco` = 30 repos de los que **~1** es
+   ATPCO: el resto son `ATPCookie`, `ATPComicManager`, `ATPCorreos`, `ATPCookingApps`, `ATPControleDeEstoque`.
+   **`ATP` + palabra, y el anclaje a palabra lo acepta porque es UNA palabra.**
+7. 🔧🔧 **LA CONSULTA SIN COMILLAS ES UNA CONJUNCIÓN** (heredada de `retail` 62, **cumplida y cobrada**):
+   `fare filing` = 1.315 y **0 de 8 en cabeza** son del plano (`FareedKhan`, `FarEdit` de los Sims, `SmartFare`).
+8. 🔧🔧 **TODO CERO REGIONAL CON SU CONTROL INTRA-REGIÓN EN LA MISMA FRASE** (heredada, **cumplida y rentable**:
+   `paridad tarifaria hotel` = 0 **frente a** `motor de reservas hotel` = 20). **Permanente.**
+9. 🔧🔧 **NINGUNA AFIRMACIÓN DE AUSENCIA SIN DENOMINADOR** (heredada, **cumplida**: «3 de 8», «5 de 5», «1 de 10»,
+   «22 de 22», «2 de 9», «0 de 8 en cabeza»).
+10. 🔧 **EL SOBRE NO PUEDE CONTAMINAR SU PROPIO SONDEO** (heredada, 25, **resuelta POR CONSTRUCCIÓN**: la sonda
+    lee `git show HEAD:`, no el árbol de trabajo. La 77 lo declaraba; aquí es imposible).
+11. 🔧 **CIFRAS EN CONFLICTO SE PUBLICAN LAS DOS CON SU EMISOR, NUNCA PROMEDIADAS** (heredada, **cumplida**: la
+    adopción en APAC va de 39 % a 97 % y se publican las cuatro cifras con su fuente).
+12. 🔧 **UNA CONTRADICCIÓN ENTRE FUENTES SE MARCA, NO SE RESUELVE** (heredada, **cumplida**: el estado del
+    PL 2338 brasileño queda **NO CONFIRMADO** con las dos versiones escritas).
+
+🎯 **NOMINACIÓN PARA LA PASADA 79 — SI EL CONTRATO ES LA ÚNICA CLAUSURA QUE UN REGULADOR PUEDE ABRIR SIN TOCAR
+FÍSICA NI CRIPTOGRAFÍA, ¿APARECE CÓDIGO ABIERTO CUANDO LO ABRE? 🥇 Con una celda de control de OTRA industria y
+OCHO AÑOS de ventaja.**
+
+**Por qué ésta.** El hallazgo EMEA de esta pasada dejó la pregunta servida: el DMA obliga en sus **artículos
+6(9)–(10)** a dar acceso **gratis y en tiempo real**, y **Booking Holdings ya describe un Data Portability API**
+en su informe público de cumplimiento (noviembre de 2026). **Es la primera vez que esta KB ve una clausura
+contractual ABIERTA POR LEY con artefacto declarado.** La pregunta falsable es si de ahí sale ecosistema.
+
+🥇 **Y la celda de control no hay que construirla, ya existe y está en otra industria: `open banking` / `PSD2`
+hizo exactamente esto en banca hace ocho años —acceso por API obligado por el regulador— y el resultado abierto
+es conocido y medible.** ⇒ **Mismo mecanismo, dos industrias, ocho años de diferencia: se puede medir si el
+ecosistema abierto de `travel` va camino del de banca o no va a ninguna parte.**
+
+**Virginidad medida CONTRA `git show HEAD:` ANTES de escribir nada de esta pasada** (obligación 25 y `62-L3`),
+en las DOS puertas: `data portability` **0/0**, `portabilidad de datos` **0/0**, `dma` **0/0**, `data act`
+**0/0**, `article 6(9)` **0/0**, `mandated access` **0/0**, `acceso obligatorio` **0/0**, `right to port`
+**0/0**, `guardian de acceso` **0/0**, **`open banking` 0/0** y `psd2` 3/0.
+⚠️ **Contaminantes PRE-DECLARADOS:** **`gatekeeper` = 16 aciertos** (vocabulario genérico de software, **BARRADO**
+como sonda de cobertura) e **`interoperabilidad` = 13**; `api obligatoria` = 1.
+
+⚠️ **Ramas indecidibles pre-declaradas:** **(a)** el Data Portability API de Booking **puede no tener cliente
+abierto ninguno**, y entonces el hallazgo es el CERO, que debe publicarse con su denominador y no rellenarse;
+**(b)** PSD2 es **otra industria**, así que cualquier comparación se escribe **con su cota** y nunca como si
+`travel` heredara sus cifras — **`healthcare` c47 ya dejó escrito que una regla contra importar CONSTANTES no
+protege de importar DISTRIBUCIONES**; **(c)** se sella **qué se mide primero y NO el signo**; **(d)** los
+términos primarios del DMA **podrían volver a ser inalcanzables desde este entorno** (`G78-1`), y entonces se
+declara SECUNDARIA; **(e)** por región y **sin promediar**.
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** lo heredado de la 74/75/76/77, **y nuevo de la 78: el plano de paridad
+  tarifaria hotelera** (17 repos, 5 de aficionado, 8 licencias por bytes), **el plano `hotelbeds`** (106 repos,
+  4 licencias por bytes), **`atpco`** (30 repos, ~1 de plano), **`org:iata`** (2 repos, 0 con licencia),
+  **el vertical PMS/channel manager** (QloApps, HotelDruid, 4 channel managers en total).
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `era`** (332/18, **homógrafo del
+  español**), **`atpco`** (**prefijo `ATP`+palabra**), **`fare filing`** (1.315, **conjunción sin comillas**),
+  **`ssim`** (102/1, **homónimo partido**: manual de horarios de IATA *y* métrica de imagen),
+  **`innovata`** (34, 0 de plano), **`cirium`** (24, 1 de plano), **`rate parity`** (240 suelto → **17** con
+  `hotel`).
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G78-1` a `G78-4` en `intel/market.md`.
+- 🔴 **DEUDA SALDADA:** el sondeo no inglés que la flota arrastraba **cuatro pasadas** queda pagado **para este
+  plano**: español, ruso, japonés y chino sondeados, **capa de código anglófona al 100 %**.
+- 🔴 **DEUDA QUE SE RETIRA POR NO REPRODUCIBLE:** la re-atribución «ficheros byte-idénticos / veredictos
+  distintos» de `retail` 61 llevaba **tres pasadas** sin tomarse. Esta pasada midió el caso contrario y limpio
+  —`Qloapps/QloApps` y `antonkarasbiz/qloapps-hotel-booking` tienen licencias **BYTE-IDÉNTICAS**
+  (`6cec3dc6871d`, 10.365 B) **y el MISMO veredicto**— ⇒ **se RETIRA como no reproducible, según lo que la propia
+  `retail` 62 ordenó si una cuarta pasada no la tomaba.**

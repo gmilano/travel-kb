@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -3324,6 +3324,36 @@ emitió en enero una guía que obliga a las tecnológicas de viaje a pedir conse
 compartir datos con anunciantes; NO se pudo contrastar contra fuente primaria de la FTC y se publica como
 NO CONFIRMADA** (`G76-5`). ⚠️ **Una fuente del conjunto (`nomadlawyer.org`, «más de cuatro de cada diez
 viajes de ocio», 43.000 M USD) se descarta por no citable y NO se usa en ninguna cifra.**
+
+
+#### Pasada 78 (2026-12-19) — la clausura contractual aquí no la abre un regulador: la está abriendo un TRIBUNAL
+
+**Lo que mueve el plano en Norteamérica en 2026 es litigio antimonopolio sobre el dato de tarifa, no normativa de
+IA.** Varias demandas colectivas propuestas, presentadas a finales de 2026, señalan a aerolíneas y a la unidad de
+datos de ATPCO (**3Victors**) alegando que las aerolíneas usaron **datos de tarifa compartidos a través de
+ATPCO** para sostener los precios domésticos. ⚠️ **Son DEMANDAS en fase de escrito inicial, no resoluciones, y se
+escriben así.** Hay precedente estructural: el Departamento de Justicia ya demandó en su día a ATPCO y a ocho
+aerolíneas por usar el sistema de tarifas para **señalizar** subidas, y aquello terminó en *consent decrees* que
+limitaron qué información tarifaria podía circular por ATPCO (**fuente secundaria**).
+
+🔑 **Por qué importa para el plano:** es la primera vez en esta KB que el mecanismo que podría forzar la apertura
+de un dato arrendado **no es un deber de publicación sino una teoría de daño antimonopolio.** El regulador
+europeo obliga a dar acceso (ver EMEA); aquí **el pleito discute si compartirlo fue el problema.** 🔴 **Son
+vectores OPUESTOS sobre el mismo dato, y un cliente con exposición en las dos regiones recibe presiones
+contrarias.**
+
+**Adopción y actores, con su cautela:** Deloitte sitúa en torno a **una cuarta parte** los viajeros que declaran
+usar IA generativa, con el uso en planificación **aproximadamente triplicado de 2023 a 2025**. En la
+Phocuswright Conference 2026 se pronosticó que los agentes de IA podrían reservar **entre el 15 % y el 50 %** de
+los billetes aéreos en dos años (**pronóstico de conferencia, rango enorme, citado como tal**). Google pasó la
+reserva hotelera agéntica a **pruebas en vivo en EE. UU. en agosto de 2026**. Travelport se declaró en marzo de
+2026 «la capa de inteligencia tras el comercio de viajes dirigido por IA» (**autodescripción comercial**).
+
+**Normativa de IA:** una publicación de la Casa Blanca de **marzo de 2026** con recomendaciones legislativas para
+un marco federal podría empujar hacia un estándar único. ⚠️ **No consta como ley y no se escribe como tal.**
+
+⚠️ **Hueco `G78-2`: no se leyó NI UN texto normativo primario de esta región.** Todo lo anterior es prensa
+sectorial y cobertura de conferencia.
 
 ### EMEA
 
@@ -6672,6 +6702,36 @@ pero **sólo el 2 %** de los directivos dice tenerla en uso generalizado, y los 
 lo sitúan *«próximo a plena aplicación»* sin fecha concreta, **y así se cita**. ⚠️ **No se encontró ni una
 fuente que explique cómo se aplican sus obligaciones a una empresa de viajes en particular** (`G76-6`).
 
+
+#### Pasada 78 (2026-12-19) — la única región donde la clausura contractual la está abriendo la LEY, y ya hay un API que lo prueba
+
+🥇🥇 **Éste es el hallazgo regional de la pasada.** El DMA obliga en sus **artículos 6(9) y 6(10)** a que los
+*gatekeepers* permitan a usuarios finales **portar** sus datos y a usuarios empresariales **acceder** a los
+suyos, **gratis y en tiempo real**; el documento de trabajo de la Comisión que revisa el DMA
+(**SWD(2026) 123**, de 28-4-2026) describe el objetivo como romper los *walled gardens* de datos. Y el efecto es
+**comprobable en un artefacto, no sólo en un boletín**: el informe público de cumplimiento del DMA de **Booking
+Holdings** (noviembre de 2026) describe un **Data Portability API** que da acceso a terceros a datos de viajero,
+**gratuito y disponible en todo momento** (⚠️ **relato de la propia empresa, no verificación del regulador**).
+
+🔑 **La consecuencia para la ley de las cuatro clausuras: el CONTRATO es la primera clausura de esta KB que un
+REGULADOR puede abrir sin tocar ni la física ni la criptografía — basta con obligar a conceder.** No se puede
+legislar que una trama TETRA se descifre; sí se puede legislar que un dato se entregue. ⚠️ **Y la cota: nada de
+lo encontrado nombra a AEROLÍNEAS ni a GDS como *gatekeepers* o titulares de datos bajo el 6(9)–(10) ni bajo el
+Data Act. La extensión al dato de vuelo es HIPÓTESIS, no hallazgo** (`G78-3`).
+
+**Marco adyacente:** el **EU AI Act** entra en aplicación plena, y el **Data Act** (vigente desde septiembre de
+2025) da derechos de acceso y portabilidad sobre datos generados por el uso de productos y servicios conectados;
+**si los sistemas de aerolínea o GDS caen en «producto conectado» NO está resuelto en las fuentes vistas.**
+
+**Adopción y actores:** el informe EMEA 2026 de Marriott Bonvoy (**más de 22.000 adultos en 11 mercados**) sitúa
+**por encima del 50 %** los viajeros que han usado IA para planificar, con serie **26 % → 41 % → 50 %**. Las
+*startups* europeas de IA de viaje levantaron **158 M USD** en los tres primeros trimestres de 2026 (**>20 %**
+del capital riesgo europeo revelado). Finnair figura como primera aerolínea con un *Native Order* sobre Nevio;
+Accor despliega IDeaS G3. Barreras declaradas por hoteleros: **privacidad 46 %, coste 42 %, integración con
+sistemas heredados 40 %**. Skift advierte de que los hoteles independientes europeos **pueden ser invisibles en
+las respuestas de IA antes de competir por una reserva** — que es, dicho de otro modo, **la clausura contractual
+desplazándose del dato a la VISIBILIDAD**.
+
 ### APAC
 
 #### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
@@ -9771,6 +9831,33 @@ de terceros.
 instrumento concreto es de **competencia, no de IA**: el regulador de mercado chino sancionó a **Trip.com
 Group** por infracción antimonopolio, con una multa reportada de **763 M USD en julio de 2026** (PhocusWire,
 **SECUNDARIO**). ⇒ 📌 **En APAC el riesgo regulatorio del plano no es algorítmico: es de posición de mercado.**
+
+
+#### Pasada 78 (2026-12-19) — aquí la clausura la abre el PROVEEDOR por decisión comercial, y el castigo antimonopolio es el mayor del plano
+
+**APAC es la región con la adopción más alta y con el único castigo antimonopolio con cifra de esta pasada.** El
+regulador de mercado chino determinó que **Trip.com Group** infringió la ley antimonopolio, con una sanción
+reportada de **763 M USD** fechada el **27 de julio de 2026** (**fuente secundaria: PhocusWire; no se leyó la
+resolución**). 🔴 **Es la cifra regulatoria más grande que esta KB ha registrado para `travel`, y no va sobre IA:
+va sobre posición de mercado en distribución.**
+
+🥇 **Y el movimiento estructural es el contrario al europeo: aquí el titular del dato ABRE POR VOLUNTAD PROPIA.**
+**Fliggy** (Alibaba) lanzó una *skill* de agente de viaje **enchufable** que permite a desarrolladores incrustar
+reserva en agentes de IA **sin integración compleja**. 🔑 **Tres vías distintas para el mismo fin, una por región:
+EMEA lo obliga por ley, Norteamérica lo litiga, APAC lo regala como producto. La clausura contractual es la
+primera de las cuatro que admite las tres.**
+
+**Adopción, con las cifras en conflicto declaradas:** Booking.com sitúa en **64 %** los viajeros de APAC que usan
+IA al planificar o durante el viaje; el informe APAC 2026 de Expedia dice que **el 79 % de los negocios de viaje
+ya usa IA y el 97 % piensa usarla**; Web in Travel cita el **39 %** de Phocuswright (2025) y el **≈63 %** de
+Agoda. ⚠️ **Van de 39 % a 97 % porque miden cosas distintas —viajeros frente a empresas, intención frente a uso—
+y se publican las cuatro con su emisor en vez de promediarlas.** Las OTA chinas están exportando reserva por IA a
+la región antes que a ninguna otra, y las *superapps* entran en viaje por frecuencia de uso.
+
+⚠️ **Hueco `G78-4`: no se encontró NINGUNA normativa de IA específica de viajes en APAC**, y el control
+intra-región está en la misma frase: **el mismo canal SÍ devolvió una sanción antimonopolio china con fecha y
+cifra**, así que el cero es del OBJETO (normativa de IA sectorial), no del canal ni de la región. **Japón e India
+no devolvieron nada sobre el plano contractual, y eso se registra como «no encontrado», NO como «no existe».**
 
 ### LATAM
 
@@ -13097,6 +13184,44 @@ fuentes del conjunto nombra una. ⇒ 📌 **Se repite por octava vez el aviso qu
 encargo LATAM NO se vende como *compliance*, porque la ley no lo exige. Se vende como INSTRUMENTACIÓN — el
 Estado peruano ya publicó producto, y lo que no existe en toda la región es el dato marítimo abierto que un
 agente necesitaría.**
+
+
+#### Pasada 78 (2026-12-19) — el único cero regulatorio de la pasada, SONDEADO en español y con su control dentro
+
+**En LATAM el plano contractual no tiene, hoy, ni normativa sectorial ni capa de código propia, y las dos cosas
+se midieron en lugar de suponerse.**
+
+**Normativa — cero informado.** Sondeado **en español**: Brasil tramita el **PL 2338/2023**, aprobado por el
+Senado el **10 de diciembre de 2024** y **todavía en la Cámara de Diputados** (a septiembre de 2026 seguía a la
+espera del dictamen del relator en comisión especial); el marco vigente es la **LGPD**, que ya reconoce derecho
+de revisión de decisiones automatizadas. México **no tiene ley general de IA**; el Senado impulsa una y a
+mediados de 2026 seguía en discusión; rige la **LFPDPPP**. 🔴 **CONTRADICCIÓN ENTRE FUENTES, REGISTRADA Y NO
+RESUELTA: una guía secundaria (`carlos.lat`) afirma que el PL 2338 se convirtió en ley en diciembre de 2025 con
+implantación gradual en 2026, lo que CONTRADICE al resto de fuentes. No se resuelve aquí; se marca como
+NO CONFIRMADO y cualquier compromiso con cliente debe verificarlo en el sitio de la Cámara.** ⚠️ **Ninguna fuente
+trata turismo o viajes: el cero es de NORMATIVA SECTORIAL, con el control en la misma frase — el mismo canal SÍ
+devolvió el estado detallado de dos jurisdicciones, luego el canal alcanza LATAM.**
+
+**Capa de código — cero medido, con control intra-región en la misma frase.** En la API de GitHub:
+**`paridad tarifaria hotel` = 0 repositorios** y **`tarifa aerea api` = 0**, mientras que
+**`motor de reservas hotel` = 20** (cabeza: sitios web hoteleros de estudiante, fuera de plano). 🔑 **El canal en
+español FUNCIONA y devuelve 20; el plano contractual en español devuelve 0. El cero es del PLANO, no del
+idioma.** ⚠️ **Y la misma sonda en otras lenguas da el mismo cero: ruso `паритет тарифов` = 0, japonés
+`料金パリティ ホテル` = 0, chino `运价 API` = 2 (ambos SDK genéricos, fuera de plano). ⇒ La capa de código de la
+clausura contractual es ANGLÓFONA AL 100 % en las cinco lenguas sondeadas.** Paga, para este plano, la deuda de
+sondeo no inglés que la flota arrastraba.
+
+**Adopción y actores, que sí existen.** El sector público es aquí el actor más nítido: **MINCETUR y PROMPERÚ**
+integraron un asistente de viaje con IA en la plataforma oficial **Peru.travel**, y Chile opera la **Chile Travel
+App** con asistente e información geolocalizada. En privado, **Rappi** empuja viaje apoyándose en fidelización y
+personalización. Un estudio patrocinado por Booking.com sitúa a LATAM **primera del mundo en familiaridad con la
+IA (89 %)** (⚠️ **patrocinado, y familiaridad no es uso**). Una consultora proyecta el mercado de IA en turismo
+de LATAM de **93,7 M USD (2024) a 372,6 M USD (2029)**, **25,9 % CAGR** (⚠️ **previsión de proveedor**).
+Phocuswright sostiene que el valor temprano llegará por la **capa humana**, y Skift describe un viaje de
+planificación **menos dirigido por plataforma** que en otras regiones.
+
+🔴 **La frase tentadora «LATAM es donde el dato de viaje está más abierto» es FALSA y se RECHAZA aquí: no se midió
+apertura, se midió AUSENCIA DE CÓDIGO y AUSENCIA DE NORMA. No son lo mismo.**
 
 ## Posicionamiento Globant
 

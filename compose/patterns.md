@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -9853,3 +9853,92 @@ auténticas**. Costó **tres veredictos equivocados en una sola pasada** antes d
   `gh api repos/{o}/{r}` y `/contents/*` están **DENEGADOS (403)**, pero
   **`search/repositories?q=repo:o/n` da `default_branch`** y **`raw.githubusercontent.com` responde 200**.
   **Rama primero, bytes después. Siempre.**
+
+## Añadido pasada 78 (2026-12-19) — `Receta 185` y `186` sobre dato arrendado, `Patrón 89` la licencia que no responde por el dato
+
+## Receta 185 — Capa agéntica de búsqueda de vuelo y hotel **sin** heredar copyleft de red **y sin** heredar un problema de procedencia de datos
+
+**Para qué.** Un cliente quiere un asistente que busque vuelo y hotel y devuelva itinerario. Parece un problema
+de agentes; **es un problema de dos licencias que no se parecen**: la del código y la del dato.
+
+**Piezas, todas verificadas por bytes en esta pasada.**
+
+1. **Orquestación** — [`HarimxChoi/langgraph-travel-agent`](https://github.com/HarimxChoi/langgraph-travel-agent)
+   (**MIT**, 1.067 B / 165 pal / `35108e42a348`, 22★, `main`). Se toma como **patrón de referencia** de
+   orquestación asíncrona multiproveedor, no como dependencia: es pequeño y se lee entero.
+2. **Acceso a inventario hotelero** — [`0x9ef/hotelbeds-go`](https://github.com/0x9ef/hotelbeds-go) (**MIT**,
+   1.062 B / 165 pal / `941a0c128dfc`) **o**
+   [`iMrDJAi/hotelbeds.ts`](https://github.com/iMrDJAi/hotelbeds.ts) (**MIT**, 1.066 B / 165 pal).
+   🔴 **Los dos exigen contrato con el *bedbank*: `HOTELBEDS_API_KEY` + `HOTELBEDS_API_SECRET`. El wrapper es
+   gratis; el inventario no.** ⚠️ **NO usar [`vmavromatis/hotel-api-sdk-python`](https://github.com/vmavromatis/hotel-api-sdk-python)
+   en producto cerrado: es **LGPL-2.1** leída por bytes (26.435 B / `92a905998e1d`), no MIT como podría
+   suponerse por vecindad — y su versión exacta sólo se ve en la LÍNEA 2 del fichero.**
+3. **Horarios de transporte terrestre** — [`BlinkTagInc/node-gtfs`](https://github.com/BlinkTagInc/node-gtfs)
+   (**MIT**, 506★) + [`MobilityData/gtfs-realtime-bindings`](https://github.com/MobilityData/gtfs-realtime-bindings)
+   (**Apache-2.0**, 446★). **Permisivas y con dato genuinamente abierto: es la única pata de la receta sin
+   reserva de procedencia.**
+
+**Cómo se cablea.** El grafo de LangGraph mantiene **un nodo por proveedor** y **un contrato de salida
+normalizado** (`oferta{proveedor, precio, moneda, cancelable, origen_credencial}`). El campo
+`origen_credencial` **no es decorativo: es el que permite auditar después de qué contrato salió cada precio**, y
+sin él la mezcla de proveedores vuelve inauditable la entrega.
+
+🔴 **La regla dura de la receta: el código se licencia por su fichero LICENSE; el dato se licencia por el
+CONTRATO del proveedor. Los dos se registran por separado en el inventario de dependencias del proyecto, porque
+ningún SCA mira el segundo.**
+
+## Receta 186 — Vigilancia de paridad tarifaria para un hotelero, con la pregunta legal planteada ANTES de escribir código
+
+**Para qué.** Un hotel quiere saber si las OTA respetan la paridad de tarifa pactada. Es la demanda más repetida
+del plano: **5 de los 17 repositorios de `rate parity hotel` son exactamente esto, hechos por particulares.**
+
+**Punto de partida real.** [`prajwalpoojary/price-parity`](https://github.com/prajwalpoojary/price-parity)
+(comparación de tarifas y detección de desventaja en venta directa) y
+[`sparrowryan/sb-rate-parity`](https://github.com/sparrowryan/sb-rate-parity) (seguimiento de tarifas propias
+frente a OTA). ⚠️ **NINGUNO de los dos tiene fichero de licencia: se leen como referencia de diseño y NO se
+copia código.** Con licencia permisiva hay
+[`bigxiong001-pixel/google-hotels-api`](https://github.com/bigxiong001-pixel/google-hotels-api) y
+[`assa83/google-hotels-prices-api`](https://github.com/assa83/google-hotels-prices-api) (**MIT** las dos,
+1.068 B y 1.080 B), y en capa de agente
+[`mtnrabi/travel-agent-skills`](https://github.com/mtnrabi/travel-agent-skills) (**MIT**, con vigilancia de
+paridad entre sus *skills*).
+
+🔴🔴 **EL PASO 0 NO ES TÉCNICO Y NO SE PUEDE SALTAR.** Estos artefactos obtienen el precio **raspando el
+escaparate**, y el escaparate tiene términos de uso. **Esta pasada NO pudo leer los términos primarios de ninguna
+OTA** (`G78-1`: `developers.oag.com`, `atpco.net` y `www.cirium.com` no resuelven bajo la política de red de la
+sesión), así que **no se afirma ni se niega que raspar los infrinja**, y **ningún repositorio de esta KB se
+califica de infractor**. ⇒ **Para un encargo real: revisión legal de los términos de cada canal ANTES de la
+primera línea, y preferencia por el feed CONTRATADO (channel manager) sobre el raspado siempre que exista.**
+
+**Alternativa contratada, y es la honesta.** [`ToufiqQureshi/open-channel-manager`](https://github.com/ToufiqQureshi/open-channel-manager)
+(**MIT**, 1.070 B / `9ad0bcb9d88c`) es **el único channel manager MIT que existe** —`channel manager hotel open
+source` devuelve **4 repositorios en toda la Tierra**— y tiene **0★ y empuje de 2026-12-01**: 🔑 **se audita antes
+de apoyarse en él; se propone como semilla auditable, nunca como producto maduro.**
+
+## Patrón 89 — La licencia impecable que no responde por el dato, y cómo se audita
+
+**El patrón.** Un repositorio lleva una licencia permisiva **perfecta** —leída por bytes, línea de título limpia,
+hash recomputable— y **redistribuye un conjunto de datos que su publicador quizá no podía conceder.** El escáner
+de licencias da verde. El riesgo está entero fuera de su alcance.
+
+**El caso medido.** [`Query-farm/vgi-flightview`](https://github.com/Query-farm/vgi-flightview): **0BSD**, 667 B,
+102 palabras, `sha256₁₂ 1bdeba85bdf7`, README *«No API key is required»*, datos **«from FlightView (OAG data)»**.
+⚠️ **Secundaria:** los términos de desarrollador de OAG, según cita recogida por el buscador, prohíben
+*«reselling, transferring, redistributing, lending, leasing, sublicensing or manipulating raw Data»* y admiten
+derivados sólo si el dato **«must not be the material component of the derivative product»**. **En un repositorio
+cuyo producto ES el dato, esa condición es justamente la que no se cumple.**
+
+**Cómo se audita, en cuatro preguntas que caben en una revisión de dependencias:**
+
+1. **¿El repositorio contiene DATOS, o sólo código que los va a buscar?** Si contiene datos, **la licencia del
+   repo no es la única que aplica.**
+2. **¿De dónde vienen esos datos?** README, descripción, cabeceras de fichero y nombres de columna. Aquí bastó
+   la descripción: *«(OAG data)»*.
+3. **¿El publicador declara una fuente comercial y a la vez «no hace falta clave»?** 🔴 **Esa combinación es la
+   señal: alguien pagó el acceso una vez y publicó el resultado.**
+4. **¿Hay sustituto con dato de origen abierto?** Para horarios y aeropuertos lo hay —`ourairports`,
+   `openflights`, el GTFS de la Receta 185—, y **cambiar de fuente sale más barato que una revisión legal.**
+
+🔑 **Por qué este patrón cierra la pasada 78: durante 77 pasadas esta KB resolvió la adoptabilidad leyendo bytes
+de licencia, y funcionaba porque el artefacto era UNO. En un plano contractual el artefacto son DOS, y el
+segundo no tiene fichero que leer.**

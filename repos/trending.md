@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -12,6 +12,38 @@ updated: 2026-12-18
 > ciclo tienen contenido distinto.
 
 
+
+## 2026-12-19 — pasada 78: cuatro defectos del MEDIDOR en una sola pasada, y la INSIGNIA de GitHub ganó tres veces
+
+La regla más vieja de la flota es «leer el blob, no la insignia». La 77 la corrigió por primera vez
+(obligación 1: **la línea de título decide la familia, el blob entero no**). **Esta pasada la corrige otra vez, y
+en la dirección incómoda: el instrumento falló CUATRO veces y la insignia acertó TRES.**
+
+| # | Defecto del medidor | Cómo se descubrió | Qué habría publicado | Estado |
+|---|---|---|---|---|
+| 1 | La línea de título da la **FAMILIA**, no la **VERSIÓN** | Desacuerdo con la insignia en [`vmavromatis/hotel-api-sdk-python`](https://github.com/vmavromatis/hotel-api-sdk-python) | `LGPL-3.0` donde la línea 2 dice literalmente `Version 2.1, February 1999` | **REPARADO** y convertido en control permanente |
+| 2 | Sufijo de versión sin normalizar (`AGPL-3` ≠ `AGPL-3.0`) | Recuento de divergencias inflado a 3 | **Dos divergencias FALSAS de cosecha propia** | **REPARADO** |
+| 3 | La tabla de títulos **no contenía la OSL** | [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps), 14.655★, salía `SIN LÍNEA DE TÍTULO` | «sin línea de título» cuando su línea 2 dice `Open Software License ("OSL") v. 3.0` | **REPARADO** |
+| 4 | La puerta de existencia buscaba sólo README/LICENSE/COPYING/package.json | [`polachok/atpco-types`](https://github.com/polachok/atpco-types) daba 404 en los 6 nombres | 🔴🔴 **UNA MUERTE FALSA**: el repo está VIVO (`Cargo.toml` y `src/lib.rs` responden 200) | **REPARADO antes de publicar** |
+
+🥇🥇🥇 **El defecto 4 es el grave y es de otra especie que los tres primeros: los tres primeros habrían publicado
+una licencia equivocada; el cuarto habría publicado que un repositorio ajeno está MUERTO cuando está vivo.** La
+causa es una presunción de convención: una *crate* de Rust de 2018 no tiene README ni LICENSE, y una puerta
+que da por supuesto que todo proyecto los tiene **convierte la ausencia de una convención en la ausencia de un
+repositorio.** 📌 Es la obligación 8 (**«un 422 no es inexistencia»**) en una forma nueva: **un 404 en seis
+nombres de fichero tampoco lo es.**
+
+🔑 **Y la lección transportable va contra la regla de la casa: «leer el blob, no la insignia» presupone que el
+lector es mejor que el emisor de la insignia, y esta pasada mide que NO LO ERA — 3 de 3 desacuerdos los ganó la
+insignia.** La obligación 2 de la 77 («un desacuerdo insignia/blob LOCALIZA el error, NO lo atribuye») es lo
+único que impidió publicar tres licencias falsas. **Se confirma como la obligación más rentable de la flota.**
+
+### Y con el instrumento ya reparado, la divergencia REAL del plano es exactamente UNA de diez
+
+`vmavromatis/hotel-api-sdk-python`: **por línea de título + línea de versión = `LGPL-2.1`; por blob entero =
+`LGPL-3.0`.** La causa es la de la 77, reproducida en vivo: **el cuerpo de la licencia nombra a su hermana — «GNU
+General Public License» aparece 4 veces dentro de un fichero LGPL.** `78-P5` queda **CONFIRMADA**, y se declara
+que sólo se vio **después** de reparar el defecto 1, no antes.
 
 ## 2026-12-18 — pasada 77: el organismo que diseñó la norma **escondió el algoritmo**, y por eso el ecosistema abierto de esta señal es un acto de **ingeniería inversa**
 

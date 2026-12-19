@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -3512,3 +3512,22 @@ llega a ser grande, deja de ser permisiva.** `QloApps` 14.650★ **OSL-3.0**; `o
 completa del otro plano, **AGPL-3.0**. **Lo permisivo es lo pequeño (`libacars` 156★ MIT) o lo que viene de
 investigación de seguridad (`TETRA_burst` Apache-2.0). Si el criterio de un estudio es «permisivo Y grande»,
 en esta industria ese cuadrante está casi vacío, y conviene saberlo antes de prometerlo.**
+
+## Añadido pasada 78 (2026-12-19) — plataformas reales del vertical contractual, con la cláusula que decide
+
+El criterio de este fichero es el de Odoo o Moodle: **sistemas reales, desplegables, personalizables con IA
+encima.** En `travel` el vertical se parte entre el **PMS/motor de reservas** (hay plataformas grandes) y el
+**channel manager** (el componente que habla con la OTA contractualmente cerrada, y ahí no hay casi nada).
+
+| Plataforma | Repo | Licencia (por bytes) | ★ | ¿Personalizable con IA encima? | Reserva operativa |
+|---|---|---|---|---|---|
+| QloApps | [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | **OSL-3.0** | 14.655★ | Sí: PMS + motor de reservas completo, arquitectura de módulos heredada de PrestaShop | 🔴🔴 **§5 *External Deployment*: alojarlo para el cliente cuenta como distribución ⇒ obliga a liberar fuente.** Para SaaS de estudio, **descartada salvo acuerdo comercial aparte** |
+| HotelDruid | [`digital-druid/hoteldruid`](https://github.com/digital-druid/hoteldruid) | **AGPL-3.0** | 20★ | Sí, pero el núcleo es PHP veterano | 🔴 Copyleft de red. Además **el motor de reservas y el channel manager no están en el repo**: sólo en el hosting del fabricante (secundaria) |
+| Open Hotel PMS | [`peeraseepat-cell/open-hotel-pms`](https://github.com/peeraseepat-cell/open-hotel-pms) | **MIT** | 8★ | Sí, y es el único PMS permisivo de tamaño utilizable | Proyecto joven; **se adopta como semilla, no como producto** |
+| Open Channel Manager | [`ToufiqQureshi/open-channel-manager`](https://github.com/ToufiqQureshi/open-channel-manager) | **MIT** | 0★ | Sí | 🥇 **Único channel manager MIT del mundo.** 0★ y empuje 2026-12-01: **se audita antes de apoyarse en él** |
+| node-gtfs | [`BlinkTagInc/node-gtfs`](https://github.com/BlinkTagInc/node-gtfs) | **MIT** | 506★ | Sí: base de consulta de horarios de transporte | Permisiva, madura, empujada el día de esta pasada |
+| GTFS-RT bindings | [`MobilityData/gtfs-realtime-bindings`](https://github.com/MobilityData/gtfs-realtime-bindings) | **Apache-2.0** | 446★ | Sí | Permisiva. Es sustrato, no producto |
+
+**6 filas, 6 plataformas reales.** 🔑 **La lectura de cartera: el vertical hotelero abierto tiene TAMAÑO en
+copyleft de red y PERMISIVIDAD en proyectos de 0–8 estrellas. No hay término medio, y esa ausencia es el
+hueco de mercado más concreto que esta KB ha publicado para `travel`.**
