@@ -13,6 +13,70 @@ updated: 2026-12-19
 
 
 
+## 2026-12-19 — pasada 80: el peor blob de la flota para un lector de subcadenas lo publica la Unión Europea, y la insignia vuelve a ganar
+
+### 🥇🥇🥇 La EUPL-1.2 **enumera a nueve licencias hermanas dentro de su propio texto**
+
+`eu-digital-identity-wallet/eudi-app-android-wallet-ui` (**245★**, la cartera de referencia del propio EU),
+`LICENSE.txt`, **13.961 B / 2.212 palabras**. Las tres lecturas dieron **tres respuestas distintas**:
+
+| lectura | resultado | por qué |
+|---|---|---|
+| **Insignia de GitHub** | `EUPL-1.2` | ✅ **CORRECTA** |
+| **Por LÍNEA DE TÍTULO** (el lector de la 78/79) | `SIN LÍNEA DE TÍTULO` | la EUPL no estaba en la tabla de títulos |
+| **Por BLOB** (subcadena, la lectura mala) | 🔴 `AGPL-3.0` | la línea **177** dice «GNU Affero General Public License (AGPL) v. 3» |
+
+La causa está en el **Apéndice** de la propia EUPL, que lista las «Compatible Licences» del artículo 5:
+**GPL v2 y v3, AGPL v3, LGPL v2.1 y v3, EUPL v1.1 y v1.2**, entre otras. ⇒ 📌 **La obligación 1 («el articulado
+de una licencia NOMBRA a sus hermanas») llega aquí a su forma extrema: no es una mención de pasada en un §13,
+es una ENUMERACIÓN EXPLÍCITA de nueve familias.** Cualquier lector de subcadenas sobre este fichero puede
+devolver casi cualquier copyleft.
+🔑 **Y la obligación 6 se confirma por OCTAVA vez consecutiva: la insignia acertó, mis dos lecturas por bytes
+fallaron de formas distintas. El desacuerdo LOCALIZÓ el error — en MI tabla de títulos — y no lo atribuyó.**
+⚠️ **Defecto propio registrado, no disimulado:** `EUROPEAN UNION PUBLIC LICENCE` no estaba en `TITULOS`, y el
+fichero además empieza con **BOM**. Se registra como **defecto del instrumento**, no de la licencia: la cartera
+del EU es EUPL-1.2 y así debe publicarse.
+
+### 🥇🥇 `curl -sI` devuelve **200 para un repositorio que NO EXISTE**
+
+Control corrido en esta pasada: `curl -sI https://github.com/gmilano/repo-que-no-existe-80` →
+**`HTTP/1.1 200 Connection Established`**, exactamente igual que para un repo vivo. Es la respuesta del **túnel
+del proxy**, no del recurso. ⇒ **Reproduce `financial` `T256` en su forma MÁS PELIGROSA: en `retail` 62 el fallo
+fue un 403 uniforme (dirección conservadora); aquí es un 200 uniforme, que falla en dirección PERMISIVA y
+publicaría repos muertos como vivos.** 🟢 **`git ls-remote` sí discrimina: 31 de 31 slugs vivos, 2 de 2 controles
+inventados correctamente MUERTOS.**
+
+### 🥇 La desviación de la constante MIT, y esta vez la MAGNITUD es el diagnóstico
+
+Dos desviaciones sobre 13 ficheros MIT, **y las dos se leyeron** (obligación 10):
+
+- **+2 palabras** (`BlinkTagInc/node-gtfs`, **167**): la línea de título dice `The MIT License (MIT)` en vez de
+  `MIT License`. **Cosmética, jurídicamente idéntica.**
+- **+163 palabras** (`LetsFG/LetsFG`, **328**): un `COMMERCIAL USE ADDENDUM` completo con tarifa del 1 %.
+  **Sustantiva en lo comercial, NO operativa en lo jurídico.**
+
+⇒ 📌 **`80-L3`: la MAGNITUD de la desviación discrimina su especie. Una desviación de pocas palabras es una
+variante de TÍTULO; una de ciento y pico es TEXTO AÑADIDO. La obligación 10 decía «léelo»; ahora dice además
+«y el tamaño te adelanta qué vas a encontrar».**
+
+### Ruido medido — serie local de `travel` #246–#252
+
+🔴 **`travel` NO toma del contador de flota.** Leído `noise_series_by_industry.travel` = **245**, usados
+**#246–#252**, guardado **252**, y `noise_series_next` = **400 INTACTO**.
+
+| # | término | mina | proporción | discriminador que funcionó |
+|---|---|---|---|---|
+| **#246** | `qwac` | 🔴 **onomatopeya mal escrita** (`qwack`, pato) | **8 de 10 de la cabeza fuera de plano** | co-ocurrencia con `eidas\|psd2\|certificate` |
+| **#247** | `etias` | subcadena de `ETIAssignment` | 3 de 10 son una asignatura | co-ocurrencia con `schengen\|carrier` |
+| **#248** | `aisp` | hereda la mina de `ais` marítimo (`AisParser`) | — | **BARRADA como sonda de cobertura** |
+| **#249** | `eidas` | ya presente en la KB en **otro sentido** (credencial del viajero) | 6 aciertos, 2 preexistentes | lectura manual de las 6 |
+| **#250** | `qsealc` | — | **0 limpio** | — |
+| **#251** | `dcr` | sigla de 3 letras | no sondeada desnuda | se usó `dynamic client registration` (254) |
+| **#252** | `tpp` | sigla de 3 letras | no sondeada desnuda | se usó `third party provider` |
+
+Controles inventados: `qwac pangolin quantum` **0**, `icp-brasil narwhal obsidian` **0**,
+`etias quetzal obsidiana` **0**.
+
 ## 2026-12-19 — pasada 79: la «ley del normalizador que no publica» era una ley de `travel`, y el que SÍ publica lo hace con cuatro licencias que ningún lector de blobs clasifica
 
 Esta KB lleva **seis industrias consecutivas** publicando que el organismo que define el formato no publica el

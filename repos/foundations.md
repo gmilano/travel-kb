@@ -6156,3 +6156,75 @@ peor y más específico: **las tres piezas más citadas del plano son inadoptabl
 (`conformance-suite`, `directory-api-specs`, `bankmcp`, `open-banking-chile`) suman 635★ entre las cuatro.**
 🔑 **Regla de compra: en este plano se adopta la HERRAMIENTA DE CONFORMIDAD y el SERVIDOR MCP, nunca la
 PLATAFORMA ni el DIRECTORIO.**
+
+
+## 2026-12-19 — pasada 80: el sustrato de la puerta criptográfica existe, está bien licenciado y **no es de viaje**
+
+El plano del certificado tiene cimientos de verdad. El problema para un encargo de `travel` es **dónde están**:
+el sustrato maduro es **brasileño y fiscal**, y el sustrato europeo del viaje **no existe**.
+
+### Capa 1 — el certificado brasileño (ICP-Brasil): el sustrato mejor licenciado del plano
+
+| Repo | Licencia (por bytes) | ★ | Bytes / palabras | Qué resuelve |
+|---|---|---:|---|---|
+| [lsnepomuceno/laravel-a1-pdf-sign](https://github.com/lsnepomuceno/laravel-a1-pdf-sign) | **MIT** | 324 | 1.073 / **165** | Firma digital con certificado A1 en Laravel |
+| [demoiselle/signer](https://github.com/demoiselle/signer) | 🔴 **SIN FICHERO DE LICENCIA** (rama `master` VIVA, probada por `pom.xml`) | 183 | — | Componentes Java de firma ICP-Brasil |
+| [c0h1b4/autenticacao-ICP-Brasil](https://github.com/c0h1b4/autenticacao-ICP-Brasil) | **MIT** | 46 | 1.063 / **165** | Autenticar token/certificado A1/A3 |
+| [LacunaSoftware/PkiSuiteSamples](https://github.com/LacunaSoftware/PkiSuiteSamples) | 🔴 **SIN FICHERO DE LICENCIA** (rama VIVA, probada por `README.md`) | 39 | — | Ejemplos PAdES / CAdES / XAdES |
+| [eupassarin/simplesign](https://github.com/eupassarin/simplesign) | **MIT** | 22 | 1.080 / **165** | Firma empresarial en .NET |
+| [estevaocm/AssinadorPdf](https://github.com/estevaocm/AssinadorPdf) | **LGPL-3.0** | 17 | 7.652 / 1.227 | Firmador de PDF sobre Demoiselle |
+| [forg3/validador-esocial](https://github.com/forg3/validador-esocial) | **MIT** | 14 | 1.069 / **165** | Generar, validar (XSD) y firmar eSocial |
+
+⚠️ **Composición medida sobre los 100 primeros por estrellas de `icp-brasil` (de 174): `User` 85 / `Organization`
+15; 33 MIT, 40 sin licencia; permisivas 37 %.** 🔴 **Esto REFUTA la mitad de `80-P2`**, que predijo dominio de
+`Organization` en toda puerta criptográfica. **Lo predije para la puerta y se cumple sólo donde la puerta es
+INSTITUCIONAL.** Donde el certificado es de masas, lo escribe el individuo, exactamente como el plano
+contractual de la 79.
+
+### Capa 2 — el certificado europeo: institucional, permisivo y **partido en dos mitades de licencia distinta**
+
+| Repo | Licencia (por bytes) | ★ | Bytes / palabras | Lado de la puerta |
+|---|---|---:|---|---|
+| [eu-digital-identity-wallet/eudi-srv-verifier-endpoint](https://github.com/eu-digital-identity-wallet/eudi-srv-verifier-endpoint) | **Apache-2.0** | 70 | 9.425 / 1.412 | 🟢 **VERIFICADOR** (lo que corre el hotel / la aerolínea) |
+| [eu-digital-identity-wallet/eudi-lib-android-wallet-core](https://github.com/eu-digital-identity-wallet/eudi-lib-android-wallet-core) | **Apache-2.0** | 67 | 11.357 / 1.581 | 🟢 Núcleo de cartera, reutilizable |
+| [EWC-consortium/eudi-wallet-rfcs](https://github.com/EWC-consortium/eudi-wallet-rfcs) | **Apache-2.0** | 73 | 11.357 / 1.581 | 🟢 RFC del consorcio |
+| [EUDIPLO/eudiplo](https://github.com/EUDIPLO/eudiplo) | **Apache-2.0** | 66 | 11.346 / 1.579 | 🟢 Capa de integración |
+| [eu-digital-identity-wallet/eudi-app-android-wallet-ui](https://github.com/eu-digital-identity-wallet/eudi-app-android-wallet-ui) | 🔴 **EUPL-1.2** (copyleft con reciprocidad) | 245 | 13.961 / 2.212 | 🔴 **CARTERA** (lo que lleva el viajero) |
+
+🥇🥇 **LA ASIMETRÍA DE COMPRA, Y ES LA QUE DECIDE UN ENCARGO:** la **cartera** del propio EU es **EUPL-1.2**, que
+es copyleft con reciprocidad y no entra en un producto cerrado de cliente; el **verificador** —que es
+exactamente el lado que construye un hotel, una aerolínea o una agencia— es **Apache-2.0**.
+⇒ **Globant construye el lado del *relying party*, y ese lado SÍ es permisivo.** Composición de `eudi wallet`
+sobre 100 leídos de 285: **`Organization` 80 %**, **66 % permisivas**, 56 Apache-2.0 ⇒ **`80-P2` CONFIRMADA en
+esta mitad y refutada en la brasileña**, lo que la deja **PARCIAL y más informativa que si hubiera acertado**.
+
+### 🔴 Y el regulador brasileño publica la especificación del certificado SIN LICENCIA
+
+[`OpenBanking-Brasil/specs-seguranca`](https://github.com/OpenBanking-Brasil/specs-seguranca) (70★) y
+[`OpenBanking-Brasil/areadesenvolvedor`](https://github.com/OpenBanking-Brasil/areadesenvolvedor) (181★):
+**sin fichero de licencia en 12 nombres, con la rama probada VIVA por `README.md`** (obligación 28 — no se
+publica como muerte, se publica como ausencia). Los 8 primeros repos de la organización dan `NONE` por insignia.
+⇒ **La norma que OBLIGA a usar un certificado ICP-Brasil se publica sin conceder derechos sobre su propio texto.**
+Es la misma patología que la 79 midió en `org:ec-europa` (76 repos, 0 de la obligación), ahora en LATAM.
+
+### 🥇 Sustrato de transporte LATAM, y es Apache-2.0 y está vivo
+
+| Repo | Licencia (por bytes) | ★ | Qué es |
+|---|---|---:|---|
+| [simovilab/databus](https://github.com/simovilab/databus) | **Apache-2.0** (11.405 B / 1.587 pal.) | 101 | Servidor GTFS Schedule/Realtime (Costa Rica) |
+| [simovilab/infobus](https://github.com/simovilab/infobus) | **Apache-2.0** (11.357 B / 1.581 pal.) | 98 | Distribución de información a viajeros |
+| [BlinkTagInc/node-gtfs](https://github.com/BlinkTagInc/node-gtfs) | **MIT** (1.101 B / **167** pal.) | 506 | Importar, validar, consultar y exportar GTFS |
+| [MobilityData/gtfs-realtime-bindings](https://github.com/MobilityData/gtfs-realtime-bindings) | **Apache-2.0** (11.358 B / 1.581 pal.) | 446 | *Bindings* de GTFS-Realtime |
+
+#### 🔧 Un hallazgo del MEDIDOR, y corrige una creencia de esta KB: **MIT tiene constante; Apache-2.0 NO**
+
+Bajo **el mismo normalizador de palabras** (regla declarada junto al dato, obligación 22):
+
+- **MIT = 165 palabras en 11 de 13 ficheros**, sobre **once tamaños crudos distintos** (1.063 · 1.064 · 1.065 ·
+  1.068 · 1.069 · 1.073 · 1.080 · 1.083 · 1.087 · 1.090 …). **Octava confirmación consecutiva de la flota.**
+- **Apache-2.0 = 1.412 · 1.428 · 1.579 · 1.580 · 1.581 · 1.587 palabras en 7 ficheros ⇒ SEIS valores distintos.
+  NO hay constante Apache bajo esta regla.**
+
+⇒ 📌 **`80-L4`: la existencia de una constante es propiedad del PAR (licencia, normalizador), no de la licencia.
+Publicar «la constante Apache» sin decir la regla es lo que hizo irreconciliables los anclajes de `retail` y los
+de la pasada 53.**

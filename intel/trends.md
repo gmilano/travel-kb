@@ -16008,3 +16008,161 @@ industria** y toda comparación se escribe **con su cota** (obligación heredada
 - 🔴 **DEUDA NUEVA, DECLARADA EL DÍA QUE NACE:** **ninguno de los 12 repos de portabilidad se EJECUTÓ.** Se
   leyeron licencias, metadatos y clase de dueño; **no se comprobó que ninguno FUNCIONE contra la API real.** Si
   la pasada 81 no la toma, se retira como no tomable desde este entorno.
+
+
+## 591. 🥇🥇🥇 La quinta clausura respondida: no manda la criptografía de la puerta, manda **cuántos están obligados a cruzarla** — 2026-12-19, pasada 80
+
+La 79 selló una pregunta binaria: *¿la puerta criptográfica produce MÁS o MENOS open source que la contractual?*
+**Las dos respuestas posibles eran falsas, y la medición lo enseña con denominador.**
+
+| plano | sonda | repos | composición leída |
+|---|---|---:|---|
+| Fiscal brasileño | `sefaz nfe` | **196** | — |
+| Certificado brasileño | `icp-brasil` | **174** | 100 leídos: `User` **85**, 33 MIT, 37 % permisivas |
+| Certificado europeo de pago | `qwac` | **114** | 100 leídos: `User` **91**, **79 sin licencia**; ⚠️ **~80 % de la cabeza fuera de plano** |
+| Cartera europea | `eudi wallet` | **285** | 100 leídos: `Organization` **80**, **66 % permisivas**, 56 Apache-2.0 |
+| Registro dinámico de cliente | `dynamic client registration` | **254** | — |
+| Frontera Schengen | `schengen border` | **16** | control intra-región |
+| **Puerta obligatoria de `travel`** | `etias carrier interface` | **0** | obligatoria desde **2026-04-10** |
+| Control de la misma familia | `advance passenger information API carrier` | **0** | — |
+
+Celda de control, **y lleva su cota: BANCA ES OTRA INDUSTRIA** — `open banking` **2.790**, `psd2` **1.475**
+(cifra de la 79 **re-ejecutada, no predicha: reproduce exactamente**).
+
+⇒ 📌 **`80-L2`: EL RENDIMIENTO EN CÓDIGO ABIERTO DE UNA PUERTA SIGUE AL TAMAÑO DE LA POBLACIÓN OBLIGADA.** La
+obligación 38 de la 79 pedía un **tercer caso** antes de tratar su contraste como regla. Éste lo es, y además la
+corrige: no es «quién abre y a quién deja entrar» —eso es cualitativo— sino **cuántos tienen que entrar**, que
+se cuenta.
+
+## 592. 🥇🥇🥇 `NOASSERTION` no dice si la desviación es OPERATIVA — dos repos, misma señal, resultados jurídicos opuestos — 2026-12-19, pasada 80
+
+[`LetsFG/LetsFG`](https://github.com/LetsFG/LetsFG), **2.344★**, empujado el 2026-12-18. La **obligación 10** lo
+cazó: **328 palabras normalizadas frente a la constante de 165**. Leído el fichero, lleva un
+**`COMMERCIAL USE ADDENDUM`** con tarifa del **1 % del valor de la reserva (mínimo 1 USD)**.
+
+**Pero el verbo es `we ask that you contact us`.** Es una **petición comercial**, no una condición de la
+licencia: **la concesión MIT de los párrafos anteriores queda intacta**.
+
+| repo | ★ | insignia | verbo añadido | ¿recorta la concesión? |
+|---|---:|---|---|---|
+| `opensourcepos/opensourcepos` (`retail` 62) | 4.557 | NOASSERTION | «**MUST** be retained… **CANNOT** be modified» | **SÍ** |
+| `LetsFG/LetsFG` (aquí) | 2.344 | NOASSERTION | «**we ask that** you contact us» | **NO** |
+
+⇒ 📌 **`80-L1`: `NOASSERTION` SEÑALA UN FICHERO NO CANÓNICO, NO UNA CONCESIÓN RECORTADA.** Extiende el `62-L2` de
+`retail` y lo corrige en lo práctico: allí se esperaba que `NOASSERTION` fuese «correcto» arriba del rango de
+estrellas; aquí es **formalmente correcto y operativamente engañoso**, y descartar el repo por la insignia
+habría tirado el agente de reserva abierto más estrellado de esta pasada.
+⚠️ **Hallazgo de producto escondido en el fichero legal:** el mismo addendum admite que los conectores **raspan
+las webs públicas de las aerolíneas**. No afecta a la licencia; **sí** al riesgo de términos de uso del cliente.
+
+## 593. 🥇🥇 La EUPL-1.2 enumera nueve licencias hermanas dentro de su propio texto, y la insignia gana 8 de 8 — 2026-12-19, pasada 80
+
+`eudi-app-android-wallet-ui` (**245★**, la cartera de referencia del propio EU), **13.961 B / 2.212 palabras**,
+dio **tres lecturas distintas**: insignia `EUPL-1.2` ✅ · por línea de título `SIN LÍNEA DE TÍTULO` ·
+por blob 🔴 `AGPL-3.0`, porque la **línea 177** dice «GNU Affero General Public License (AGPL) v. 3» dentro del
+**Apéndice de licencias compatibles** del artículo 5 (GPL v2/v3, AGPL v3, LGPL v2.1/v3, EUPL v1.1/v1.2…).
+
+⇒ 📌 La obligación 1 («el articulado nombra a sus hermanas») alcanza su **forma extrema**: no es una mención de
+pasada en un §13, es una **enumeración explícita**. 🔑 **Obligación 6 confirmada por OCTAVA vez consecutiva: el
+desacuerdo insignia/blob LOCALIZÓ el error en MI tabla de títulos y no lo atribuyó a la licencia.**
+⚠️ **Defecto propio declarado y NO disimulado:** `EUROPEAN UNION PUBLIC LICENCE` no estaba en `TITULOS` y el
+fichero empieza con **BOM**.
+
+## 594. 🥇 MIT tiene constante y Apache-2.0 **no la tiene** — bajo el MISMO normalizador — 2026-12-19, pasada 80
+
+- **MIT: 165 palabras en 11 de 13 ficheros**, sobre once tamaños crudos distintos (1.063 · 1.064 · 1.065 ·
+  1.068 · 1.069 · 1.073 · 1.080 · 1.083 · 1.087 · 1.090 …). **Octava confirmación consecutiva. EJECUTADA, NO
+  PREDICHA** (prohibición vigente desde la 53).
+- **Apache-2.0: 1.412 · 1.428 · 1.579 · 1.580 · 1.581 · 1.587 en 7 ficheros ⇒ SEIS valores distintos.**
+
+⇒ 📌 **`80-L4`: la existencia de una constante es propiedad del PAR (licencia, normalizador), no de la licencia.**
+Es lo que hacía irreconciliables el anclaje Apache de la pasada 53 (**10.221 B / `0ffddef9e48f`**, regla de
+colapso puro de espacios) con los de `retail`. **Declara tu regla junto a tu hash, siempre.**
+
+Y las **dos desviaciones MIT se leyeron, con su diagnóstico** (`80-L3`): **+2 palabras** = variante de título
+(`The MIT License (MIT)`, `node-gtfs`, cosmética); **+163 palabras** = texto añadido (`LetsFG`, sustantivo).
+**La magnitud adelanta la especie.**
+
+## 595. 🔴 `curl -sI` devuelve **200 para un repositorio inexistente**: `T256` en su forma permisiva — 2026-12-19, pasada 80
+
+`curl -sI https://github.com/gmilano/repo-que-no-existe-80` → **`HTTP/1.1 200 Connection Established`**, idéntico
+a un repo vivo: es la respuesta del **túnel del proxy**, no del recurso. En `retail` 62 el mismo instrumento dio
+**403 uniforme** (dirección conservadora); **aquí falla en dirección PERMISIVA y publicaría repos muertos como
+vivos**. 🟢 `git ls-remote`: **31 de 31 vivos, 2 de 2 controles inventados MUERTOS**.
+
+## 596. Marcador del sobre `80` — 4 aciertos · 2 PARCIALES declarados · 1 fallo · 1 ejecutada — 2026-12-19, pasada 80
+
+Sobre `compose/predictions_pasada80.md`, **6.227 B / `sha256₁₂ b5d097a38f92`**, sellado **2026-12-19T11:35:03Z**
+antes de la primera búsqueda web y de la primera llamada a la API de GitHub; copia fuera del repo y
+**re-verificada íntegra al cerrar**.
+
+| id | predicción | resultado |
+|---|---|---|
+| `80-P1` | el mecanismo de exclusión es un **precio**, no un reglamento | 🟡 **PARCIAL**: hay precio público y disperso, **pero el QWAC más barato cuesta 156,67 € y eso NO excluye a nadie**. La barrera real es la **autorización como AISP/PISP**, que es reglamentaria. **Predije el mecanismo equivocado y lo digo.** |
+| `80-P2` | `owner.type` dominado por `Organization` | 🟡 **PARCIAL**: ✅ `eudi wallet` **80 % Organization**; 🔴 `icp-brasil` **85 % User**. **La mitad refutada es la informativa.** |
+| `80-P3` | habrá código que **consume** el certificado, no que lo **emite** | ✅ **ACIERTO**, y más nítido de lo predicho: la partición no es consumir/emitir sino **cartera (EUPL) / verificador (Apache-2.0)** |
+| `80-P4` | precio parcialmente impublicable; dispersión **> 2×** | ✅ **ACIERTO DOBLE**: precios **sí** públicos y dispersión **> 12×** sólo entre listas de fabricante |
+| `80-P5` | cuatro patas regionales, ninguna vacía, LATAM **no** despachada con «no hay deber» | ✅ **ACIERTO**, y LATAM resultó ser **la región con MÁS código de la puerta** |
+| `80-P6` | el plano `travel` del certificado ≥ **un orden de magnitud** por debajo del bancario | ✅ **ACIERTO**, y por mucho: `open banking` 2.790 **frente a** Carrier Interface **0** |
+| `80-P7` | ≥3 de 5 hosts reguladores rechazados | ⚪ **NO EJECUTADA**: por la regla de presupuesto de `media` p99 **no se sondearon a ciegas hosts ya bloqueados**. Todo instrumento va **SECUNDARIO**. **Se declara como no corrida, no como acertada.** |
+| `80-P8` | habrá una mina de sigla nueva | ✅ **ACIERTO**, y de **especie nueva**: `qwac` colisiona con una **onomatopeya mal escrita** (`qwack`) |
+
+**Restricción de ORDEN: 4 de 4 correctas.** `open banking` 2.790 > todo término del certificado ✅ ·
+`qwac`+`qsealc` 114 < `psd2` 1.475 ✅ · términos cualificados por viaje < sin cualificar ✅ · plano del
+certificado en `travel` (**0–3**) < plano de portabilidad de la 79 (**12**) ✅.
+🥇 **Quinta pasada seguida en que el ORDEN aguanta mientras las magnitudes fallan: separa «mi modelo está mal»
+de «mi aritmética está mal». MANTENER OBLIGATORIA.**
+
+## 597. Obligaciones de método que hereda la pasada 81 — 2026-12-19, pasada 80
+
+1. 🔧🔧🔧 **`NOASSERTION` SEÑALA UN FICHERO NO CANÓNICO, NO UNA CONCESIÓN RECORTADA** (nueva, 40; `80-L1`).
+   **Clasificar el VERBO de la cláusula añadida: `MUST`/`CANNOT` = operativa; `we ask`/`please` = no operativa.**
+   **Permanente.**
+2. 🔧🔧🔧 **CONTAR LOS OBLIGADOS ANTES DE PROMETER SUSTRATO** (nueva, 41; `80-L2`). El rendimiento de una puerta
+   sigue al **tamaño de la población obligada**, no a su tipo. **Cierra la obligación 38 con denominador.**
+3. 🔧🔧🔧 **LA MAGNITUD DE UNA DESVIACIÓN ADELANTA SU ESPECIE** (nueva, 42; `80-L3`). Pocas palabras = variante de
+   título; más de cien = texto añadido. **Refina la obligación 10, que sigue vigente: léelo igualmente.**
+4. 🔧🔧🔧 **UNA CONSTANTE ES PROPIEDAD DEL PAR (LICENCIA, NORMALIZADOR)** (nueva, 43; `80-L4`). **MIT la tiene
+   (165, 11 de 13); Apache-2.0 NO (6 valores en 7 ficheros).** Publica la regla junto al hash o el dato no viaja.
+5. 🔧🔧 **UN DESACUERDO INSIGNIA/BLOB LOCALIZA EL ERROR, NO LO ATRIBUYE** (heredada, 21/3, **8 de 7 → 8 de 8 a
+   favor de la insignia**). **Lectura por defecto.**
+6. 🔧🔧 **`curl -sI` NO DISCRIMINA Y PUEDE FALLAR EN DIRECCIÓN PERMISIVA** (heredada de `financial` `T256`,
+   **reforzada**: 200 para un repo inexistente). **Usa `git ls-remote`. Permanente.**
+7. 🔧🔧 **EL ÍNDICE DE CABECERAS ES INMUNE A LA AUTOSIEMBRA** (heredada, 36, **cumplida y re-medida: 0 de 20
+   cabeceras frente a aciertos en texto libre que resultaron ser el PROPIO bloque de nominación de la 79**).
+8. 🔧🔧 **TODO CERO REGIONAL CON SU CONTROL INTRA-REGIÓN EN LA MISMA FRASE** (heredada, **cumplida**:
+   `etias carrier interface` 0 **frente a** `schengen border` 16; `india e-visa api` 0 **frente a**
+   `k-eta korea` 2). **Permanente.**
+9. 🔧🔧 **CIFRAS EN CONFLICTO, LAS DOS CON SU EMISOR, NUNCA PROMEDIADAS** (heredada, **cumplida dos veces**: el
+   precio del QWAC —listas de fabricante **frente a** blogs de desarrollador— y la adopción APAC **64 % / 67 % /
+   60 %**).
+10. 🔧 **EL SOBRE NO PUEDE CONTAMINAR SU PROPIO SONDEO** (heredada, 25, **resuelta por construcción**:
+    `git show HEAD:`).
+
+🎯 **NOMINACIÓN PARA LA PASADA 81 — LA CELDA QUE FALTA: POBLACIÓN OBLIGADA **GRANDE** Y ALTA **CERRADA**.**
+
+**Por qué ésta.** El patrón 91 tiene cuatro puntos y **sólo tres de las cuatro celdas** del cuadro
+(obligados × apertura del alta). Falta exactamente la que separa las dos variables: una obligación que alcance a
+**millones** pero cuyo registro sea **cerrado**. Candidato natural: **el régimen de *relying party* de la EUDI
+Wallet, que arranca el 2026-12-24 y obliga a ACEPTAR cartera a los *relying parties* regulados el 2027-12-27**
+— millones de comercios y prestadores, con **registro nacional y certificado de acceso**. Pregunta falsable:
+**¿una población obligada grande vence a un alta cerrada, o el alta cerrada domina?**
+
+**Virginidad medida CONTRA `git show HEAD:` ANTES de escribir nada** (obligación 25, `62-L3`), cabeceras **0 de
+20** en las dos puertas. ⚠️ **Y la sonda encontró DOS aciertos que NO eran autosiembra y que la 79 no previó:**
+**`aisp` 6** (uno es `yellowfeather/AisParser`, **AIS marítimo**) y **`eidas` 6**, de los que
+**`procivis/one-core` ya estaba en `verticals/solutions.md:956` y `compose/patterns.md:2738`** ⇒ **el término
+cabecera del plano nominado YA ESTABA en la KB en el OTRO sentido, el de la credencial del viajero.**
+📌 **Lección: una nominación debe probar su término cabecera CONTRA LOS DOS SENTIDOS, no sólo contra cero.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** lo heredado de la 74–79, **y nuevo de la 80: el plano del certificado**
+  (`qwac`, `qsealc`, `icp-brasil`, `eudi wallet`, `dynamic client registration`), **la partición cartera/verificador
+  de la EUDI**, **el precio del QWAC**, **`org:OpenBanking-Brasil`**, **`sefaz nfe`**.
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `qwac`** (114, **onomatopeya `qwack`**),
+  **`etias`** (84, subcadena de `ETIAssignment`), **`aisp`** (hereda la mina de `ais`).
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G80-1` a `G80-6` en `intel/market.md`.
+- 🔴 **DEUDA HEREDADA NO SALDADA, SEGUNDA PASADA:** **ninguno de los 12 repos de portabilidad de la 79 se
+  EJECUTÓ, y esta pasada tampoco ejecutó ninguno de los suyos — decimotercera pasada consecutiva sin ejecutar
+  un repositorio.** La 79 dijo que si la 81 no la toma se retire como no tomable desde este entorno.
+  **Aquí se PRECIA la deuda en vez de arrastrarla muda: `eudi-srv-verifier-endpoint` es Apache-2.0 y trae
+  servicio HTTP; levantarlo contra el sandbox convertiría el paso 1 de la receta 189 de inferencia en medición.**

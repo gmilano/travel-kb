@@ -3561,3 +3561,38 @@ employees»*. ⚠️ **Cláusula de fuente SECUNDARIA, cortada en el extracto; s
 ⇒ **Hueco de producto concreto y fechable:** un **banco de conformidad abierto para la portabilidad de datos de
 viaje**, con `OpenBankingUK/conformance-suite` (MIT) como plantilla estructural. No existe en el mundo y la
 obligación lleva en vigor desde la designación de Booking Holdings como guardián de acceso.
+
+
+## 2026-12-19 — pasada 80: las plataformas reales de la puerta criptográfica, y por qué ninguna es de viaje
+
+**La pregunta de este fichero es siempre la misma: ¿hay un Odoo de esto?** Para la quinta clausura la respuesta
+es **sí, y está en el sitio equivocado para `travel`**.
+
+### Tier A — plataformas reales que ya operan la puerta, con la licencia LEÍDA
+
+| Plataforma | Repo | Licencia (por bytes) | ★ | Para qué sirve en un encargo |
+|---|---|---|---:|---|
+| **EUDI Verifier Endpoint** | [eu-digital-identity-wallet/eudi-srv-verifier-endpoint](https://github.com/eu-digital-identity-wallet/eudi-srv-verifier-endpoint) | **Apache-2.0** | 70 | 🟢 El servicio que un hotel o aerolínea corre para **pedir y validar** credenciales |
+| **EUDIPLO** | [EUDIPLO/eudiplo](https://github.com/EUDIPLO/eudiplo) | **Apache-2.0** | 66 | 🟢 Capa de integración para no hablar OpenID4VP a pelo |
+| **EUDI Wallet (cartera de referencia)** | [eu-digital-identity-wallet/eudi-app-android-wallet-ui](https://github.com/eu-digital-identity-wallet/eudi-app-android-wallet-ui) | 🔴 **EUPL-1.2** | 245 | ⚠️ Copyleft con reciprocidad: **no** entra en producto cerrado |
+| **Laravel A1 PDF Sign** | [lsnepomuceno/laravel-a1-pdf-sign](https://github.com/lsnepomuceno/laravel-a1-pdf-sign) | **MIT** | 324 | 🟢 Firma con certificado A1 (LATAM) |
+| **QloApps** | [Qloapps/QloApps](https://github.com/Qloapps/QloApps) | **OSL-3.0** (10.365 B / 1.457 pal.) | 14.655 | ⚠️ El PMS hotelero abierto más grande, y **no es permisivo** |
+| **open-hotel-pms** | [peeraseepat-cell/open-hotel-pms](https://github.com/peeraseepat-cell/open-hotel-pms) | **MIT** (1.065 B / 165 pal.) | 8 | 🟢 PMS pequeño pero permisivo, base de personalización |
+
+### 🔴 Tier C — VACÍO, y se dice con su denominador
+
+**No existe plataforma vertical de viaje que implemente la puerta criptográfica.** `etias carrier interface`
+= **0** · `advance passenger information API carrier` = **0** · `open banking certificate mtls client` = **0**,
+**frente a** `schengen border` = **16** y `hotel property management system open source` = **13**. El Carrier
+Interface de eu-LISA es de **uso obligatorio desde el 10 de abril de 2026** y **no tiene ni un repositorio**.
+
+### 🔑 La lectura de cartera — la frase que hay que llevar a una reunión
+
+**«El lado del viajero es copyleft; el lado del negocio es Apache-2.0.»** La cartera de referencia del EU es
+EUPL-1.2 y no se puede empaquetar en un producto cerrado; el **verificador**, que es exactamente lo que
+construye un cliente del sector —hotel, aerolínea, agencia, alquiler de coche—, es **Apache-2.0**. Un encargo
+de identidad de viajero en EMEA **no se bloquea por licencia**, siempre que se construya el lado correcto.
+
+⚠️ **Y la fecha importa: el régimen de *relying party* arranca el 24 de diciembre de 2026 —cinco días después de
+esta pasada— y los *relying parties* regulados deben ACEPTAR cartera el 24 de diciembre de 2027.** Fuente
+**SECUNDARIA** (blogs de proveedor y análisis); los textos de EUR-Lex no se leyeron en esta pasada.

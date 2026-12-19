@@ -3401,6 +3401,29 @@ como «lista para cuando §1033 aterrice», NUNCA como cumplimiento de hoy.** Pr
 es prometer sobre una regla suspendida. 🔑 **La región aporta el mercado y la demanda de producto; la norma que
 genera el trabajo de integración está en otra región.**
 
+
+#### Pasada 80 (2026-12-19) — aquí la puerta **no es criptográfica**, y por eso el encargo es otro
+
+**No hay puerta de certificado en el viaje norteamericano.** `esta usa travel authorization` = **1** ·
+`tsa precheck api` = **1**, **frente a** `schengen border` = **16** en la región que sí la tiene. La autorización
+de viaje estadounidense se cruza con **clave de API y contrato**, no con un certificado cualificado emitido por
+un tercero de confianza.
+
+🔑 **Consecuencia para el estudio, y es una ventaja comercial, no una carencia:** un encargo norteamericano de
+identidad o acceso **no arrastra el coste ni el calendario del alta criptográfica** que sí arrastra EMEA
+(registro nacional + certificado de acceso). **Lo que en EMEA es un proyecto de cumplimiento, aquí es un
+proyecto de producto.**
+
+**Dónde está la demanda, con su emisor** (todo **SECUNDARIO**, prensa sectorial y encuestas de proveedor):
+Google llevó la **reserva hotelera agentic a pruebas en vivo en EE. UU. en agosto de 2026**; en la conferencia
+Phocuswright se proyectó que los agentes podrían reservar **entre el 15 % y el 50 % de los billetes aéreos en
+dos años**; Deloitte mide que **cerca de una cuarta parte** de los viajeros usa IA generativa para planificar, y
+que su uso **se triplicó entre 2023 y 2025**. ⚠️ **Ninguna de estas cifras mide este plano**: miden adopción de
+agentes, no puerta de certificado.
+
+⚠️ **Lo heredado sigue en pie y no se re-mide aquí:** el carril de acceso obligado de la §1033 quedó
+**judicialmente suspendido** (pasada 79).
+
 ### EMEA
 
 #### Añadido pasada 77 (2026-12-18) — la región tiene a la vez al ADVERSARIO y al ECOSISTEMA, y el emisor de la norma escondió la norma
@@ -6829,6 +6852,47 @@ plantilla estructural ya está escrita y es permisiva:
 `sha256₁₂ 5f3737c783e9`, rama `develop`, empuje **2026-12-16**). Se reutiliza su FORMA —perfiles de prueba,
 informes, matriz de casos—, **no su código de dominio**, que es bancario. Ver `compose/patterns.md`, Receta 187.
 
+
+#### Pasada 80 (2026-12-19) — la única región con las DOS puertas en vigor, y la obligatoria de viaje tiene **CERO** código
+
+**Puerta 1 — frontera.** El **Carrier Interface** de eu-LISA abrió el **9 de enero de 2026** y es de **uso
+obligatorio desde el 10 de abril de 2026** para aerolíneas, navieras y autocares internacionales, con un canal
+**sistema a sistema**. 🔴 **`etias carrier interface` = 0 repositorios**, y
+`advance passenger information API carrier` = **0**, **frente a** `schengen border` = **16** (misma región,
+misma familia de instrumento, obligación 8 cumplida).
+⚠️ **Las fuentes se contradicen sobre cuándo empiezan las comprobaciones ETIAS —último trimestre de 2026, octubre
+de 2026 con periodo de gracia de 6–12 meses, y 2027— y la contradicción SE MARCA, NO SE RESUELVE** (obligación 9).
+
+**Puerta 2 — cartera.** El régimen de *relying party* de la EU Digital Identity Wallet arranca el
+**24 de diciembre de 2026** (cinco días después de esta pasada); los *relying parties* **regulados** deben
+**aceptar** cartera el **24 de diciembre de 2027**. El **certificado de acceso (WRPAC)** es obligatorio y lo
+emite una autoridad autorizada por cada Estado miembro (**Reglamento 2025/848**); el **certificado de registro**
+pasó a ser obligatorio con el **Reglamento 2026/1730** (en vigor **2026-08-11**), con la validación por la
+cartera diferida a **2028-08-11** (**Reglamento de Ejecución 2026/1731**). **Todo SECUNDARIO: EUR-Lex no se leyó
+en esta pasada.**
+
+**🥇 El precio de la puerta, publicado con su emisor y SIN PROMEDIAR** (obligación 9, y resuelve `80-P4`):
+
+| emisor | precio de lista de un QWAC PSD2 | nota |
+|---|---|---|
+| **Disig** | **156,67 €** + IVA / 365 días | lista actualizada **2026-07-14** |
+| **qwac.pt** | **350 €/año** (multidominio 500 €/año) | |
+| **Actalis** | **desde 358 €** + IVA / 1.er año | |
+| **HARICA** | **desde 400 €/año** | ⚠️ la página se marca como muy antigua |
+| **DigiCert** | **1.080 $ / 1.728 $** | sujeto a cambio |
+| **InfoCert** | **1.900 €** + IVA / 2 años | |
+| ⚠️ **blogs de desarrollador** | **2.000–6.000 €/año**, y otro **2–10 k €/año** | **NO concuerdan con ninguna lista de fabricante**; parecen precio de agregador |
+
+🔴 **Dispersión > 12× sólo entre listas de fabricante.** ⇒ **`80-P4` acertada por partida doble** (el precio **sí**
+es público y la dispersión supera con mucho el 2× sellado). 🔴 **Pero `80-P1` falla en su mitad importante y se
+dice: 156,67 € NO excluye a nadie. La barrera real no es el certificado, es la AUTORIZACIÓN como AISP/PISP ante
+la autoridad nacional** — es decir **reglamentaria**, igual que la clausura contractual de la 79, no económica.
+
+**🥇 La asimetría de licencia que decide un encargo EMEA:** la **cartera** de referencia del EU
+(`eudi-app-android-wallet-ui`, 245★) es **EUPL-1.2**, copyleft con reciprocidad; el **verificador**
+(`eudi-srv-verifier-endpoint`, 70★) es **Apache-2.0**. Composición de `eudi wallet`: **80 % `Organization`,
+66 % permisivas**. ⇒ **Construir el lado del *relying party* no se bloquea por licencia.**
+
 ### APAC
 
 #### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
@@ -10017,6 +10081,28 @@ una ley con denominador.** La pasada 80 debería buscar un tercer caso antes de 
 replicable con cualquier plataforma que publique un *skill* o un servidor MCP, y **no requiere el trámite de
 alta de 60 días de un remedio regulatorio**. 🔑 **Para un engagement en APAC, la pregunta no es «¿qué obliga el
 regulador?» sino «¿qué plataforma ya abrió su superficie y a quién deja entrar?».**
+
+
+#### Pasada 80 (2026-12-19) — ni puerta criptográfica ni código de ella; la superficie la sigue abriendo una PLATAFORMA
+
+**Los ceros, con su control intra-región** (obligación 8): `india e-visa api` = **0** **frente a**
+`k-eta korea` = **2**. 🔴 **Los dos son prácticamente cero, y eso ES el dato**: la región que más usa IA de viaje
+**no publica código de sus puertas de frontera**, ni criptográficas ni de otro tipo.
+
+**La adopción, con sus tres emisores y SIN PROMEDIAR** (obligación 9): **64 %** de viajeros APAC usan IA para
+planificar (Skift citando a Booking.com, abril de 2026) · **67 %** (SCMP citando a Booking.com) · **60 %**
+(SCMP desde Web in Travel, Singapur). **Son tres cifras de encuestas distintas y se publican las tres.**
+
+**Quién abre la superficie.** Lo hace **una empresa, no un regulador** — exactamente la ley de la obligación 38
+que esta pasada cierra con denominador. La 79 midió `alibaba-flyai/flyai-skill` (**1.317★, MIT por bytes**),
+nacido de una **apertura comercial de plataforma** (Fliggy), frente a **0** de la obligación legal europea.
+Trip.com declara que el volumen de pedidos asistidos por IA creció **~400 % interanual**.
+⚠️ **La multa antimonopolio de 763 M USD a Trip.com Group en China NO es regulación de IA** y no debe citarse
+como tal.
+
+🔴 **`G80-4`: Japón e India siguen sin alcanzarse en el plano del certificado.** La deuda de investigación de
+idiomas (`ja`/`th`/`vi`/`hi`/`tl`) sigue **abierta por quinta pasada de flota** y vuelve a tener precio: la
+puerta criptográfica de APAC **no pudo censarse en japonés ni en hindi**.
 
 ### LATAM
 
@@ -13431,6 +13517,46 @@ LATAM**. **Se registra como «no encontrado», NO como «no existe».**
 más fuerte del mundo** (`wmixvideo/nfe` 770★ Apache-2.0). 🔑 **Para Chile y México la recomendación honesta es
 la contraria: no apoyar un entregable de cliente en un raspador de 237★ por muy MIT que sea — se adopta como
 semilla y se presupuesta su mantenimiento, porque su modo de falla es un cambio de plantilla del banco.**
+
+
+#### Pasada 80 (2026-12-19) — 🥇🥇🥇 LA INVERSIÓN: la puerta criptográfica **existe en LATAM y es la que más código abierto tiene del mundo**
+
+**Durante seis pasadas la flota se cazó a sí misma a punto de vender a LATAM un cumplimiento que la ley no
+exige. Esta pasada mide lo contrario y hay que decirlo con la misma claridad.**
+
+| sonda | repos | cabeza por estrellas | licencia |
+|---|---:|---|---|
+| `sefaz nfe` | **196** | — | ecosistema fiscal maduro |
+| `icp-brasil` | **174** | `lsnepomuceno/laravel-a1-pdf-sign` **324★** | **MIT** (1.073 B / 165 pal.) |
+| `nfe certificado digital` | **9** | — | control intra-región |
+| *comparación EMEA* | `qwac` **114** | `Lanshuns/Qwacky` 225★ | ⚠️ **y es un gestor de alias de correo: un PATO** |
+
+**La puerta criptográfica brasileña tiene MÁS código abierto, MEJOR licenciado y MÁS estrellado que la
+europea.** Composición de `icp-brasil` sobre 100 leídos: **`User` 85 / `Organization` 15**, **33 MIT**,
+**37 % permisivas**. 🔴 **Esto REFUTA la mitad brasileña de `80-P2`**, que predijo dominio institucional: donde
+el certificado es **de masas**, lo escribe **el individuo**.
+
+🔑 **La cota honesta, y es la que convierte el hallazgo en algo utilizable:** **este código es FISCAL, no de
+viaje.** Firma facturas electrónicas y eSocial, no cruza fronteras. Lo que LATAM aporta a un encargo de viaje no
+es el dominio: es **la plomería criptográfica ya resuelta y permisiva** (firma A1/A3, PAdES/CAdES/XAdES, cadena
+de confianza) que en EMEA hay que comprar o construir.
+
+**Open Finance Brasil — la puerta más estricta medida en esta pasada, y publica su norma SIN LICENCIA.**
+Exige **mTLS con certificados emitidos por ICP-Brasil en producción**, cadena validada contra la jerarquía
+ICP-Brasil, y un **`software_statement` JWT firmado con PS256** por el Directorio de Participantes; el
+`organizationIdentifier` lleva el código de participante ligado al CNPJ. 🔴 **Y sus repositorios normativos
+—[`specs-seguranca`](https://github.com/OpenBanking-Brasil/specs-seguranca) (70★) y
+[`areadesenvolvedor`](https://github.com/OpenBanking-Brasil/areadesenvolvedor) (181★)— están SIN FICHERO DE
+LICENCIA, con la rama probada VIVA** (obligación 28). Misma patología que `org:ec-europa` en la 79, ahora en LATAM.
+
+**Sustrato de transporte propio, vivo y permisivo:** [`simovilab/databus`](https://github.com/simovilab/databus)
+(101★, **Apache-2.0**) y [`simovilab/infobus`](https://github.com/simovilab/infobus) (98★, **Apache-2.0**),
+de Costa Rica, servidor y distribución GTFS Schedule/Realtime.
+
+**Mercado, con su etiqueta:** IA en turismo LATAM **93,7 M USD (2024) → 372,6 M USD (2029)**, **25,9 % CAGR**
+(⚠️ **investigación de proveedor, MarketsandMarkets**); LATAM lidera la **familiaridad** con IA con **89 %**
+(⚠️ **estudio patrocinado por Booking.com**). **Ninguna de las dos mide este plano.** En el sector público,
+**MINCETUR y PROMPERÚ integraron un asistente de viaje con IA en el portal oficial `peru.travel`**.
 
 ## Posicionamiento Globant
 
@@ -17456,3 +17582,54 @@ control, **otra industria**), `xs2a` **49**, `nextgenpsd2` **18**, `consumer dat
 revelado); **763 M USD** de multa antimonopolio a Trip.com Group en China (**no es regulación de IA**); y la
 proyección de **93,7 M USD (2024) → 372,6 M USD (2029)**, **25,9 % CAGR**, para IA en turismo en LATAM
 (⚠️ **investigación de proveedor**). ⚠️ **Ninguna mide este plano.**
+
+## Regional-insert pointer — pasada 81
+
+Las cuatro regiones de esta pasada están escritas **dentro** del bloque único `## Opportunities by region`, una
+`#### Pasada 80` al final de cada `### <Región>`, insertadas **de abajo hacia arriba**:
+
+| región | titular |
+|---|---|
+| North America | **no hay puerta criptográfica**: lo que en EMEA es cumplimiento, aquí es producto |
+| EMEA | las DOS puertas en vigor y la obligatoria de viaje con **0** repositorios; precio del QWAC con **>12×** de dispersión |
+| APAC | ni puerta ni código; la superficie la abre **una plataforma**, no un regulador |
+| LATAM | 🥇 **la inversión**: `icp-brasil` **174** repos, cabeza **324★ MIT** — más y mejor que `qwac` |
+
+🔴 **MIDE, NO HEREDES.** El puntero de la 79 declaraba 3358 / 6781 / 9959 / 13367 y la medición real de esta
+pasada dio **3402 / 6830 / 10019 / 13433** — desviado entre 44 y 66 líneas en las cuatro. **Sirve para saber que
+hay CUATRO y en qué ORDEN, nunca para saltarse la medición.**
+⚠️ **`^## Opportunities by region$` aseverado como línea completa y ÚNICA (`len(hits)==1`) antes de tocar nada.**
+
+**4 de 4 escritas. Ningún cero regional sin su control intra-región en la misma frase** (obligación 8):
+`etias carrier interface` 0 **frente a** `schengen border` 16 (EMEA) · `india e-visa api` 0 **frente a**
+`k-eta korea` 2 (APAC) · `esta usa travel authorization` 1 **frente a** `tsa precheck api` 1 (NA) ·
+`nfe certificado digital` 9 **frente a** `sefaz nfe` 196 (LATAM).
+
+## Huecos declarados de la pasada 80
+
+- **`G80-1`** 🔴 **Ningún texto primario leído.** Ni EUR-Lex (Reglamentos 2025/848, 2026/1730, 2026/1731), ni
+  eu-LISA, ni los RTS de SCA. Por la regla de presupuesto de `media` p99 **no se sondearon a ciegas hosts ya
+  bloqueados** — por eso `80-P7` se declara **NO EJECUTADA** y no como acertada. **Todo instrumento regulatorio
+  de esta pasada va etiquetado SECUNDARIO.**
+- **`G80-2`** No se confirmó **qué Estados miembros tienen registrador de *relying party* en vivo**. Una fuente
+  de hace meses decía que ninguno. **Es la primera llamada de cualquier propuesta EMEA de cartera.**
+- **`G80-3`** El precio del **certificado de registro** (distinto del WRPAC) **no se encontró publicado** en
+  ningún emisor.
+- **`G80-4`** **Japón e India no alcanzados** en el plano del certificado; deuda de idiomas (`ja`/`hi`/`th`/`vi`)
+  **abierta por quinta pasada de flota**, y aquí tiene precio medible.
+- **`G80-5`** **No se midió el coste ni el plazo de la autorización AISP/PISP**, que esta pasada identifica como
+  la barrera REAL. Es lo que haría falta para cerrar `80-P1` en vez de dejarla parcial.
+- **`G80-6`** 🔴 **Ningún repositorio EJECUTADO, decimotercera pasada consecutiva.** Y aquí es barato:
+  `eudi-srv-verifier-endpoint` es Apache-2.0 y trae servicio HTTP.
+
+## Market size — addendum de la pasada 80 (no hay cifra del plano, y se dice)
+
+🔴 **No existe cifra de mercado de la puerta criptográfica aplicada al viaje.** Lo único citable es
+**el precio unitario del instrumento** —QWAC de **156,67 € a 1.900 €/2 años** según emisor, publicado arriba sin
+promediar— que es **coste de insumo, NO tamaño de mercado**, y así debe presentarse.
+
+Las cifras adyacentes citables, cada una con su emisor y su etiqueta: **158 M USD** levantados por *startups*
+europeas de IA de viaje en los tres primeros trimestres de 2026 (**>20 %** del capital riesgo europeo revelado);
+IA en turismo LATAM **93,7 M → 372,6 M USD (2024→2029)**, **25,9 % CAGR** (⚠️ **investigación de proveedor**);
+adopción APAC **64 % / 67 % / 60 %** (⚠️ **tres encuestas distintas, sin promediar**).
+⚠️ **Ninguna mide este plano.**

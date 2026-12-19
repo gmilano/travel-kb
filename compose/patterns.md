@@ -10042,3 +10042,83 @@ no hay demanda, y eso también se dice.**
 
 🔑 **La generalización que viaja a los otros once verticales: antes de publicar un cero sobre una obligación
 legal, LEER EL REGLAMENTO DEL TRÁMITE DE ALTA. Es una página web, cuesta diez minutos, y es la variable.**
+
+
+## Receta 189 — Identidad de viajero en EMEA sobre la cartera europea, construyendo **el lado que sí es permisivo**
+
+**Cuándo.** Un cliente EMEA (hotelero, aerolínea, rent-a-car, OTA) tiene que aceptar la EU Digital Identity
+Wallet. El régimen de *relying party* arranca **2026-12-24** y la aceptación obligatoria para *relying parties*
+regulados es **2027-12-24** (fuente SECUNDARIA).
+
+**El error que esta receta evita.** Partir de la **cartera** de referencia del EU, que es **EUPL-1.2**, copyleft
+con reciprocidad, y descubrir en la auditoría legal que no puede empaquetarse en el producto del cliente.
+
+**Las piezas, con su licencia leída por bytes.**
+
+| Paso | Pieza | Licencia | Por qué ésta |
+|---|---|---|---|
+| 1. Verificar credenciales | [`eudi-srv-verifier-endpoint`](https://github.com/eu-digital-identity-wallet/eudi-srv-verifier-endpoint) | **Apache-2.0** (9.425 B / 1.412 pal.) | Es el lado del negocio y es permisivo |
+| 2. No hablar OpenID4VP a pelo | [`EUDIPLO/eudiplo`](https://github.com/EUDIPLO/eudiplo) | **Apache-2.0** (11.346 B / 1.579 pal.) | Capa de integración |
+| 3. Alinear con el consorcio | [`EWC-consortium/eudi-wallet-rfcs`](https://github.com/EWC-consortium/eudi-wallet-rfcs) | **Apache-2.0** (11.357 B / 1.581 pal.) | RFC de interoperabilidad |
+| 4. ⛔ **NO** empaquetar | [`eudi-app-android-wallet-ui`](https://github.com/eu-digital-identity-wallet/eudi-app-android-wallet-ui) | 🔴 **EUPL-1.2** | Úsese como **referencia de lectura**, no como base de producto |
+
+**Paso 0, y es el que decide el proyecto (obligación 32, el trámite de alta es la variable).** Antes de escribir
+código: el *relying party* debe **registrarse en el registro nacional de su Estado miembro** y recibir un
+**certificado de acceso (WRPAC)** emitido por una autoridad de certificación autorizada por ese Estado
+(Reglamento 2025/848). El **certificado de registro** pasó a ser obligatorio con el Reglamento 2026/1730
+(en vigor **2026-08-11**), aunque la validación por parte de la cartera se difiere a **2028-08-11**
+(Reglamento de Ejecución 2026/1731). ⚠️ **Una fuente de hace unos meses afirmaba que ningún Estado miembro tenía
+portal de registro en vivo: verificar con el registrador del Estado objetivo ANTES de presupuestar.** Todo este
+párrafo es **SECUNDARIO**: EUR-Lex no se leyó.
+
+**Prueba de aceptación.** El entregable no está terminado hasta que exista **una credencial verificada de
+extremo a extremo contra un registrador real**, no contra el sandbox.
+
+---
+
+## Receta 190 — Auditoría de licencia para un entregable que incorpora un agente de reserva «MIT»
+
+**Cuándo.** Alguien propone partir de un agente de reserva estrellado y el repositorio dice MIT.
+
+**El instrumento, y es de esta pasada.** Correr
+[`compose/pasada80_licencia_por_titulo.py`](pasada80_licencia_por_titulo.py) y mirar **las palabras
+normalizadas**, no los bytes crudos ni la insignia:
+
+1. **165 palabras** (o 167 con el título `The MIT License (MIT)`) ⇒ MIT canónica. Seguir.
+2. **Cualquier otro número** ⇒ 🔴 **PARAR Y LEER EL FICHERO ENTERO** (obligación 10). La magnitud adelanta la
+   especie (`80-L3`): **pocas palabras de más = variante de título**; **más de cien = texto añadido**.
+3. Si hay texto añadido, **clasificar su VERBO**, porque ahí está la diferencia jurídica (`80-L1`):
+   - **`MUST` / `CANNOT` / `shall`** ⇒ cláusula **OPERATIVA**: la concesión está recortada.
+     *Caso medido:* `opensourcepos/opensourcepos` (4.557★, `retail` 62) **no permite marca blanca**.
+   - **`we ask that` / `we invite` / `please`** ⇒ cláusula **NO operativa**: la concesión MIT queda intacta.
+     *Caso medido:* [`LetsFG/LetsFG`](https://github.com/LetsFG/LetsFG) (2.344★) pide un **1 % del valor de la
+     reserva** y **no puede exigirlo**.
+4. ⚠️ **Leer el añadido también por lo que NO es licencia.** El de `LetsFG` declara que sus conectores **raspan
+   las webs públicas de las aerolíneas**: eso no afecta a la licencia del código y **sí** al riesgo de términos
+   de uso del cliente. **Es el hallazgo de producto, y está escondido en el fichero legal.**
+
+**Salida del paso.** Una tabla de tres columnas —*repo · palabras normalizadas · verbo de la cláusula añadida*—
+que un abogado puede leer sin abrir GitHub.
+
+---
+
+## Patrón 91 — El rendimiento en código abierto de una puerta sigue al tamaño de la población obligada
+
+**El patrón.** Ante cualquier obligación legal nueva, la pregunta rentable **no** es «¿es dura o blanda?» ni
+«¿es criptográfica o contractual?», sino **«¿cuántas entidades están obligadas a cruzar esta puerta?»**.
+
+**La evidencia, con denominador** (pasada 80, `travel`):
+
+| puerta | obligados | repos | licenciamiento |
+|---|---|---:|---|
+| Factura electrónica brasileña (`sefaz nfe`) | millones de empresas | **196** | ecosistema maduro |
+| Certificado ICP-Brasil (`icp-brasil`) | millones | **174** | 33 MIT / 100; **85 % `User`** |
+| QWAC europeo (`qwac`) | cientos de entidades de pago | **114 nominales, ~20 % en plano** | **79 % sin licencia** |
+| Carrier Interface EES/ETIAS | miles de transportistas, **registro cerrado** | **0** | — |
+
+**Cómo se usa.** Antes de prometer sustrato abierto sobre una obligación, **contar los obligados**. Si son
+pocos o el alta es cerrada, **presupuestar construcción, no composición** — y decirlo en la propuesta.
+
+**Su cota honesta.** Son cuatro puntos de dos industrias y una sola pasada. **Es una ley con denominador, no una
+ley con regresión.** La 81 debería buscar un plano donde la población obligada sea grande **y** el alta cerrada,
+que es la celda que falta para separar las dos variables.

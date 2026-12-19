@@ -14,6 +14,44 @@ updated: 2026-12-19
 
 
 
+## 2026-12-19 — pasada 80: la puerta criptográfica rinde donde hay millones de obligados, y la puerta obligatoria del viaje europeo tiene CERO repositorios
+
+**Lo nuevo de esta semana, en orden de adoptabilidad.**
+
+1. 🥇 [`LetsFG/LetsFG`](https://github.com/LetsFG/LetsFG) — **2.344★**, empujado **2026-12-18**, agente de
+   reserva de vuelo y hotel. **MIT por bytes, pero con 163 palabras añadidas** (`COMMERCIAL USE ADDENDUM`,
+   1 % del valor de la reserva). ⚠️ **La cláusula NO es operativa** («we ask that you contact us»), de modo que
+   la concesión MIT queda intacta — **pero la insignia dice `NOASSERTION` y un comprador apresurado lo
+   descartaría**. ⚠️ Su propio fichero de licencia admite que los conectores **raspan las webs de las
+   aerolíneas**: eso sí es un riesgo contractual real.
+2. [`skywain/trip-planner-skill`](https://github.com/skywain/trip-planner-skill) — **53★**, **MIT limpia**
+   (1.064 B / **165 palabras**, la constante exacta). *Skill* de planificación, la pieza más fácil de componer.
+3. [`kbhujbal/Multi-Agent-AI-Travel-Advisor`](https://github.com/kbhujbal/Multi-Agent-AI-Travel-Advisor) —
+   **61★**, **MIT limpia**, siete agentes especializados.
+4. [`zapsyq/tracord_release`](https://github.com/zapsyq/tracord_release) — **16★**, **Apache-2.0**, planificador
+   sobre **modelos locales pequeños**: el único de la lista que no asume API de terceros.
+
+### 🔴 Lo que NO apareció, con su denominador y su control intra-región
+
+**La puerta obligatoria del viaje europeo no tiene capa de agente, ni capa de cliente, ni nada.**
+`etias carrier interface` = **0** · `advance passenger information API carrier` = **0**, **frente a**
+`schengen border` = **16** en la MISMA región y la MISMA familia de instrumento. El Carrier Interface de
+eu-LISA abrió el **9 de enero de 2026** y es de **uso obligatorio desde el 10 de abril de 2026** para
+aerolíneas, navieras y autocares internacionales.
+
+⇒ 📌 **El contraste que ordena la pasada:** `sefaz nfe` **196** · `icp-brasil` **174** · `qwac` **114** (de los
+que ~20 % están en plano) · `schengen border` **16** · ETIAS genuinos **~3, todos 0–1★ y sin licencia** ·
+Carrier Interface **0**.
+
+### Lo que cambia respecto de la pasada 79
+
+La 79 dejó la obligación 38 («la variable no es regulado frente a no regulado, sino quién abre y a quién deja
+entrar») **marcada como magnitud de dos casos, no como ley**. Esta pasada aporta el **tercer caso** y permite
+cerrarla con denominador: **manda el TAMAÑO DE LA POBLACIÓN OBLIGADA.** Una apertura comercial de plataforma
+(Fliggy, 1.317★) y un certificado fiscal con millones de obligados (ICP-Brasil, 174 repos) producen código; una
+obligación europea con unos cientos de obligados (QWAC) produce poco y mal licenciado; una con registro cerrado
+(Carrier Interface) no produce nada.
+
 ## 2026-12-19 — pasada 79: el remedio que la ley abrió trae su propia puerta, y excluye por escrito a la clase que escribe el 58 % del plano
 
 **La pregunta de la nominación de la 78 era si aparece código abierto cuando un regulador abre una clausura

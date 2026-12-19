@@ -5966,3 +5966,74 @@ licencia**: el proyecto llama al `flyai` liberado oficialmente por Fliggy, bajo 
 `retail` 62 el añadido de `opensourcepos` **retiraba** la concesión; aquí **revela al dueño del dato aguas
 arriba**, que es exactamente lo que la obligación 29 manda averiguar y lo que ningún escáner SCA detecta.
 ⇒ **Una desviación de la constante no es ruido: es la señal de que hay que leer el fichero.**
+
+
+## 2026-12-19 — pasada 80: la puerta criptográfica SÍ produce código abierto, pero lo produce donde hay millones de obligados — y en `travel` no hay ninguno
+
+La pasada 79 nominó la **quinta clausura: el CERTIFICADO**, con una pregunta falsable sellada antes de la
+primera búsqueda: *¿una puerta criptográfica produce MÁS o MENOS open source que una contractual?*
+
+🥇🥇🥇 **LA RESPUESTA ES QUE LA PREGUNTA MEDÍA LA VARIABLE EQUIVOCADA, Y LA VARIABLE BUENA TIENE DENOMINADOR.**
+No decide la **criptografía** de la puerta. Decide **cuántas entidades están OBLIGADAS a tener la credencial**:
+
+| plano de la puerta | sonda | repos | cabeza por estrellas | lectura |
+|---|---|---:|---|---|
+| Fiscal brasileño | `sefaz nfe` | **196** | — | millones de obligados (toda empresa que emite factura electrónica) |
+| Certificado brasileño | `icp-brasil` | **174** | 324★ MIT | **85 % `User`**, 33 MIT en 100 leídos |
+| Certificado europeo de pago | `qwac` | **114** | 225★ *y es un pato* | ~20 % en plano; **79 % sin licencia** |
+| Frontera Schengen (adyacente) | `schengen border` | **16** | — | el plano vecino SÍ tiene código |
+| Puerta de `travel` | `etias carrier interface` | **0** | — | obligatoria desde **2026-04-10** |
+| Puerta de `travel` | `advance passenger information API carrier` | **0** | — | control de la misma familia |
+
+**La puerta más obligatoria del viaje europeo —el Carrier Interface, de uso forzoso para aerolíneas, navieras y
+autocares internacionales desde el 10 de abril de 2026— tiene CERO repositorios.** El certificado fiscal
+brasileño, que no obliga a ningún viajero, tiene 196. ⇒ 📌 **`80-L2`: EL RENDIMIENTO EN CÓDIGO ABIERTO DE UNA
+PUERTA SIGUE AL TAMAÑO DE LA POBLACIÓN OBLIGADA, NO AL TIPO DE PUERTA.** Es el **tercer caso** que la
+obligación 38 pedía antes de tratar el contraste como regla, y la convierte en una ley **con denominador**.
+
+### 🥇🥇🥇 `LetsFG/LetsFG` — 2.344★, y su «MIT» tiene 163 palabras de más que NO son operativas
+
+Lo encontró la **obligación 10** (una desviación de la constante MIT no es ruido): **328 palabras normalizadas
+frente a 165**. Leído el fichero, las palabras de más son un **`COMMERCIAL USE ADDENDUM`** que pide un
+**1 % del valor de la reserva (mínimo 1 USD)** a quien integre la funcionalidad de reserva en un producto
+para terceros.
+
+🔑 **Y AQUÍ ESTÁ LA DISTINCIÓN QUE HAY QUE PUBLICAR, PORQUE `retail` MIDIÓ EL CASO CONTRARIO EN LA MISMA FLOTA:**
+
+| repo | estrellas | insignia | palabras | verbo de la cláusula añadida | ¿operativa? |
+|---|---:|---|---:|---|---|
+| `opensourcepos/opensourcepos` (`retail` 62) | 4.557★ | NOASSERTION | — | «**MUST** be retained… **CANNOT** be modified» | **SÍ — impide marca blanca** |
+| [`LetsFG/LetsFG`](https://github.com/LetsFG/LetsFG) | 2.344★ | NOASSERTION | **328** | «**we ask that** you contact us» | **NO — la concesión MIT queda intacta** |
+
+⇒ 📌 **`80-L1`: `NOASSERTION` DICE QUE EL FICHERO NO ES CANÓNICO; NO DICE SI LA DESVIACIÓN ES OPERATIVA.** Misma
+señal, **resultados jurídicos opuestos**, y sólo una **lectura a nivel de palabra** los separa. Extiende el
+`62-L2` de `retail`, que esperaba que `NOASSERTION` fuese correcto en lo alto del rango de estrellas: aquí lo es
+en el sentido *formal* y **engañoso en el sentido práctico**.
+⚠️ **Y el mismo fichero de licencia declara el MECANISMO del producto**: los conectores «interact with airline
+websites through your AI agent», es decir **raspado del sitio público de cada aerolínea**. Es un riesgo de
+términos de uso que hay que llevar a la reunión, y está escrito en un sitio donde nadie lo busca.
+
+### Agentes y artefactos verificados en esta pasada — licencia LEÍDA POR BYTES, existencia por `git ls-remote`
+
+| Nombre | Repo | Licencia (por bytes) | ★ | Qué es |
+|---|---|---|---:|---|
+| LetsFG | [LetsFG/LetsFG](https://github.com/LetsFG/LetsFG) | **MIT + addendum NO operativo** (2.173 B / 328 pal.) | 2.344 | Agente de reserva de vuelo y hotel; ⚠️ raspa webs de aerolíneas |
+| trip-planner-skill | [skywain/trip-planner-skill](https://github.com/skywain/trip-planner-skill) | **MIT** (1.064 B / 165 pal.) | 53 | *Skill* de planificación de viaje para agentes |
+| Multi-Agent AI Travel Advisor | [kbhujbal/Multi-Agent-AI-Travel-Advisor](https://github.com/kbhujbal/Multi-Agent-AI-Travel-Advisor) | **MIT** (1.087 B / 165 pal.) | 61 | Planificador con 7 agentes especializados |
+| Production-Ready TripPlanner | [shaheennabi/Production-Ready-TripPlanner-Multi-AI-Agents-Project](https://github.com/shaheennabi/Production-Ready-TripPlanner-Multi-AI-Agents-Project) | **MIT** (1.069 B / 165 pal.) | 83 | Multi-agente de itinerario |
+| Tracord 迹录 | [zapsyq/tracord_release](https://github.com/zapsyq/tracord_release) | **Apache-2.0** (11.354 B / 1.580 pal.) | 16 | Planificador con modelos locales pequeños |
+| hotelrate-crawl | [seanbabalala/hotelrate-crawl](https://github.com/seanbabalala/hotelrate-crawl) | **MIT** (1.083 B / 165 pal.) | 14 | Comparador de precio hotelero en tiempo real |
+
+**6 filas reales, 6 licencias leídas del fichero, 6 slugs vivos.** Cero filas de ejemplo.
+
+#### 🔴 Las dos minas de esta pasada, y una es de especie nueva
+
+- **`qwac` = 114 y la cabeza es un PATO.** El primero por estrellas es `Lanshuns/Qwacky` (225★, MIT), gestor de
+  alias de correo de DuckDuckGo; le siguen `QwackAPI`, `QwackAPI-Functions`, `qwack`, `qwackling`. **Sólo 2 de
+  los 10 primeros están en plano.** ⇒ 📌 **ESPECIE NUEVA: la sigla no colisiona con otra sigla ni con una
+  palabra común, sino con una ONOMATOPEYA DELIBERADAMENTE MAL ESCRITA (`quack` → `qwack`).** El límite de
+  palabra NO la filtra (`qwac` es subcadena de `qwack`) y la sensibilidad a caso TAMPOCO (las dos van en
+  mayúscula). **El único discriminador que funcionó fue la co-ocurrencia con `eidas|psd2|certificate`.**
+- **`etias` = 84 y es subcadena de `ETIAssignment`.** Tres de los diez primeros son entregas de una asignatura
+  («ETI Assignment»), y el primero por estrellas es `ETIA-Framework` (*Emotion-Aware Textual Influence
+  Activation*). **Los ETIAS genuinos son 0–1★ y sin licencia.**
