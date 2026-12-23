@@ -16683,3 +16683,26 @@ detecte (lo detecta), y `G11b` comprueba que el sobre quedó **restaurado intact
 ✅ **`82-P8` queda SIN DISCRIMINAR y se dice:** sellé que el rojo vendría de **anclar a la subcadena
 `82`**; hubo rojos de instrumento, **pero por otro mecanismo**. La subcadena `82` aparece **128 veces**
 en `trends.md` —de ahí que `G7` ancle a `^## 61N\.`— **y aun así no fue la causa.**
+
+🔴🔴 **ADENDA HONESTA — UN DÉCIMO ROJO DE INSTRUMENTO, APARECIDO DESPUÉS DEL COMMIT, Y UN FALLO DE
+PROCESO MÍO QUE SE DECLARA.** Al re-correr la puerta tras un commit de corrección (numerar la serie de
+ruido como `#22`), dio **ROJO**. 🔑 **Mecanismo nuevo: la puerta NO ERA IDEMPOTENTE porque su punto de
+referencia era MUTABLE.** Medía contra `HEAD`; hecho el commit de ingesta, **`HEAD` pasa a ser el trabajo
+de la propia pasada**, de modo que `G8` veía **0 URLs nuevas** y lo marcaba como fallo. ⇒ **La puerta
+sólo era correcta UNA VEZ, y nada en ella lo decía.**
+
+⚠️ **Y el fallo de proceso, dicho sin adorno: ese commit se empujó con la puerta en rojo**, porque la
+cadena `audit.sh | tail -3 && git commit && git push` **encadena sobre el éxito de `tail`, no sobre el
+veredicto de la puerta**. 📌 **Es exactamente el defecto que esta misma sección documenta un párrafo más
+arriba —un gate que no puede SUSPENDER no es un gate— cometido por mí en el nivel de la CADENA en vez
+del nivel del script.**
+
+✅ **Verificado después, contra la referencia correcta (`fc22d91`, el HEAD pre-pasada): los 8 ficheros
+CRECIERON y las supresiones son CERO.** El commit de corrección cambió 1 línea por fichero (+4 B cada
+uno: la cadena ` #22`) y **no perdió un solo byte de datos**. **El rojo era del instrumento; los datos
+estaban bien, y se comprobó en vez de suponerlo.**
+
+🔧 **Corregido: la puerta ahora toma `BASE` como parámetro** (por defecto `fc22d91`, el estado
+pre-pasada) y **se puede re-correr tantas veces como haga falta** — vuelve a dar **VERDE 54 · ROJO 0**
+ya con la ingesta commiteada. 🥇 **`82-L8`: todo gate de append-only debe FIJAR su línea base; si la
+referencia es `HEAD`, el gate se invalida a sí mismo en el momento en que la pasada acierta.**
