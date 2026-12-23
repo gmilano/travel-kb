@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -13,6 +13,59 @@ updated: 2026-12-19
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
 
+
+## 2026-12-23 — pasada 81: la obligación europea arranca MAÑANA, y el código del trámite ya estaba escrito antes que el trámite
+
+**Lo nuevo de esta semana, en orden de adoptabilidad.** Todos verificados vivos por `git ls-remote`; licencias
+leídas por bytes con `compose/pasada81_invariante_licencia.py` (13 controles, 5 negativos).
+
+1. 🥇🥇 [`Azure-Samples/azure-ai-travel-agents`](https://github.com/Azure-Samples/azure-ai-travel-agents) —
+   **485★, empujado 2026-12-23 (hoy)**, **MIT verificada** (1.140 B / 168 pal. / **163 operativas**, colapsa con
+   las otras tres MIT del censo). Muestra empresarial **multi-agente sobre MCP** desplegada en Azure Container
+   Apps. ⚠️ **La concesión está en `LICENSE.md`, NO en `LICENSE`** — un sondeo de `LICENSE` a secas la declara
+   sin licencia, y es de Microsoft.
+2. 🥇 [`Trip-com-Group/trip-deals-plugin`](https://github.com/Trip-com-Group/trip-deals-plugin) — **299★,
+   empujado 2026-12-22**, **Apache-2.0 canónica** (1.414 palabras operativas, digest `c876a853e383`).
+   *Plugin* **oficial** de búsqueda de hotel y vuelo para agentes, del grupo Trip.com.
+3. 🥇 [`AmadeusITGroup/amadeus-travel-toolkit`](https://github.com/AmadeusITGroup/amadeus-travel-toolkit) —
+   **20★, 2026-12-16**, **Apache-2.0**, mercado de *plugins* del **GDS incumbente**. Su única desviación de la
+   canónica es **el hueco `[yyyy]` del apéndice relleno con «2026 Amadeus IT Group»**: una palabra, y
+   **no toca la concesión**.
+4. [`chokonaira/eudi-trust`](https://github.com/chokonaira/eudi-trust) — **7★, 2026-12-20**, **Apache-2.0
+   canónica**. Comprueba listas de confianza y cadenas de certificado del EU: la pieza que el verificador
+   necesita el día que el régimen arranque.
+5. [`eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py`](https://github.com/eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py)
+   — **5★, 2026-12-18**, **Apache-2.0 canónica**, el **servicio de registro de la propia Comisión**.
+6. [`cre8/eudi-hub-monitor`](https://github.com/cre8/eudi-hub-monitor) — **0★ pero empujado HOY**,
+   **Apache-2.0 canónica**: rastreador y estadísticas del **registro de transparencia** de partes usuarias.
+7. [`MissiaL/travel-search-ru`](https://github.com/MissiaL/travel-search-ru) — **25★, 2026-12-12**, **MIT**
+   (163 operativas). *Skill* de vuelos, tours y excursiones en vivo.
+8. [`Yuwangzhi/canada-conference-visa-skill`](https://github.com/Yuwangzhi/canada-conference-visa-skill) —
+   **36★, 2026-12-19**, **MIT** (163 operativas). El **único** artefacto travel×identidad de North America en
+   el censo, y es el trámite de un Estado para extranjeros.
+
+### ⚠️ Lo que apareció arriba y NO se puede incorporar
+
+- 🔴 [`tripledownab/tessio-verifier`](https://github.com/tripledownab/tessio-verifier) — **4★, 2026-12-22**,
+  insignia **`Apache-2.0`** y **§§6, 8 y 9 REESCRITOS**: §6 pierde «reasonable and customary use in», §8
+  **amplía** la exclusión a «or consequential» damages, §9 pasa de «Additional Liability» a **«Support»** y de
+  «may choose to offer» a **«may accept»**. **7 palabras operativas de desviación, y las tres son operativas.**
+- 🔴 [`LC044/TrailSnap`](https://github.com/LC044/TrailSnap) — **983★, empujado hoy**, **AGPL-3.0**: copyleft
+  **de red**. Servirlo como SaaS obliga a publicar la fuente de lo que lo rodea.
+- 🔴 **El padrón sin dueño legal:** [`wrpac.siros.org`](https://github.com/sirosfoundation/wrpac.siros.org),
+  [`wrpac.siros.org-state`](https://github.com/sirosfoundation/wrpac.siros.org-state) y
+  [el visor alemán](https://github.com/jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer) —
+  **sin concesión en 10 rutas probadas cada uno**, mientras el ejecutable del mismo dueño es BSD-2.
+
+### 🔴 Lo que NO apareció, con su denominador y su control intra-región
+
+**El cruce parte usuaria × viaje es CERO en las cuatro regiones, y cada cero lleva su control vivo en la misma
+frase** (obligación 8):
+**EMEA** `"relying party" travel` **0** frente a `"eudi wallet"` **203** ·
+**North America** `"real id" travel` **0** frente a `login.gov` **262** ·
+**APAC** `singpass hotel` **0** frente a `singpass` **141** ·
+**LATAM** `gov.br viagem` **0** y `icp-brasil turismo` **0** frente a `icp-brasil` **177**.
+⇒ **Cuatro regiones, cuatro ceros, cuatro controles disparando. El cero es del CRUCE, no de las regiones.**
 
 ## 2026-12-19 — pasada 80: la puerta criptográfica rinde donde hay millones de obligados, y la puerta obligatoria del viaje europeo tiene CERO repositorios
 

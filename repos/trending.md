@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -12,6 +12,102 @@ updated: 2026-12-19
 > ciclo tienen contenido distinto.
 
 
+
+## 2026-12-23 — pasada 81: el censo de GitHub **no cuenta el término que le pides**, y mi propio lector de licencias inventó un defecto en el repositorio de la Comisión Europea
+
+### 🥇🥇🥇 `search/repositories` **LEMATIZA**: `verifier` casa con `verified`, y queda probado, no inferido
+
+La predicción `81-P5` dio que `verifier` estaría diluido **más de 10×** frente a `openid4vp verifier`. Medido:
+**365.397 frente a 3 = 121.799×**, veintisiete veces el margen pedido. **Pero la predicción nombró mal la
+causa**: predije saturación por **otra disciplina** (prueba formal, zk-SNARK). La cabeza por estrellas es
+**herramienta de seguridad** —`trufflehog`, `mvt`, `Aegis`, `OWASP/mastg`— y, mirada de cerca, **la mayoría ni
+siquiera contiene la palabra `verifier`**.
+
+**Prueba controlada, no lectura de indicios:**
+
+| sonda | resultado |
+|---|---|
+| `verifier` | **365.397** |
+| `"verifier"` (entrecomillado) | **365.397** — *el entrecomillado no cambia nada en un token único* |
+| `repo:cloudflare/security-audit-skill verifier` | **1** ⇐ **casa** |
+| …y su `name` es `security-audit-skill`, su `description` dice «independently **verified**», sus `topics` están **vacíos** | **no contiene `verifier` en ningún campo buscable** |
+| `repo:cloudflare/security-audit-skill pangolinquixote` (control negativo) | **0** ⇐ el calificador `repo:` no devuelve el repo «porque sí» |
+
+⇒ 📌 **`81-L2`, y alcanza a las 81 pasadas de esta KB: la garantía de ANCLAJE A PALABRA de la obligación 5 vale
+para mi sonda local sobre el texto de la KB y NO VIAJA a la API de GitHub.** Todo recuento publicado desde
+`search/repositories` es **una cota superior sobre un LEMA**, no un recuento del término.
+🔑 **Y esto COMPLETA `63-P2` de `retail` en vez de repetirlo:** allí entrecomillar una FRASE movía el recuento
+55,8×; aquí entrecomillar un TOKEN ÚNICO **no lo mueve en absoluto** ⇒ el efecto de la comilla es de
+**composición de frase**, y la lematización es un efecto **distinto y anterior** que la comilla no toca.
+
+### 🆕 Serie de ruido #21 — `wrpac` casa con **`WrPace`**: la sigla contra la contracción camelCase de otro dominio
+
+`wrpac` devuelve **8** repositorios y **sólo 4 son del plano** — y los 4 son de **una sola organización**:
+
+| repo | ★ | qué es |
+|---|---:|---|
+| `sirosfoundation/siros-wrpac-tool` + 3 hermanos | 0–1 | ✅ **el plano**: CA de acceso, registrador, estado de la CA, *workflows* |
+| `DThaiPome/WrPace` | 0 | 🔴 **«WR pace»: seguimiento de *speedrunners* en ritmo de récord mundial** |
+| `DThaiPome/LiveSplit.WrPaceReporter` | 0 | 🔴 lo mismo, *plugin* de LiveSplit |
+| `Haple/wrpack` | 0 | 🔴 «wr map apk» |
+| `C0deWiser/wrpac` | 0 | 🔴 el token exacto, otro significado: «workflow + rpac» |
+
+🔑 **ESPECIE NUEVA: la sigla contra la CONTRACCIÓN camelCase de una frase de otro dominio.** No es un homónimo
+de una palabra (#18, `DIN`), ni un dígito leído como preposición (#20, `psd2`), ni un prefijo de sigla
+(obligación 31, `atpco`): **`WrPace` son DOS palabras —*world record* + *pace*— cosidas en camelCase, y el
+buscador las descose por un lado y las cose por el otro.** ⇒ **El 50 % de este censo es ruido, y el término
+tiene cinco letras y parece inequívoco.** Controles: `wrpack` **1**, `wrpace` **2**.
+
+### 🔴🔴🔴 Lo más caro de la pasada: **mi lector de licencias fabricó un defecto en el verificador de referencia de la Comisión Europea**
+
+La primera versión de `compose/pasada81_invariante_licencia.py` concluyó que
+`eudi-srv-verifier-endpoint` —**ya recomendado por esta KB en `repos/foundations.md:58`**— tenía **el §2
+recortado**, sin `publicly display, publicly perform` entre los derechos concedidos. **Habría sido el titular.
+Es FALSO:** los bytes crudos lo contienen, línea 57.
+
+**Cuatro defectos propios, de una sola familia, cada uno con una respuesta PLAUSIBLE y distinta:**
+
+| # | defecto | qué respondió de más | lo cazó |
+|---:|---|---|---|
+| 1 | aviso de copyright borrado **por líneas** | el digest dependía del **ajuste de línea** del fichero | releer los bytes |
+| 2 | fronteras de sección **ancladas a línea** | un fichero reflujado **perdía la frontera** y el apéndice volvía a contar | el control **C7** (añadido para el 1) |
+| 3 | `[^.]{0,80}` sobre un flujo **sin puntos** | comía **80 caracteres del articulado**, tantos como largo el nombre del titular ⇒ **153 palabras en dos ficheros y digests distintos** | el control **C10** |
+| 4 | un **«404: Not Found»** entró como licencia | dos ficheros de error presentados como **«✅ COLAPSAN»** | el control **C12** |
+
+⇒ 📌 **`81-L1`: un instrumento de digest «casi correcto» no falla en silencio — FABRICA defectos de licencia en
+proyectos reales, y los fabricó contra el repositorio más institucional de la muestra.** Los cuatro los cazaron
+**controles, no lecturas**. El instrumento cierra con **13 controles, 5 negativos**, y **cada corrección trae el
+control que la volvería a hacer fallar**.
+
+### 🥇🥇 `80-L3` REFUTADA, y la refutación está ORDENADA
+
+Ya arreglado el instrumento, **Apache-2.0 colapsa 7 de 9 a `c876a853e383` / 1.414 palabras operativas**:
+
+| fichero | desviación cruda | operativas | especie | ¿toca la concesión? |
+|---|---:|---:|---|---|
+| `amadeus-travel-toolkit` | **−1 palabra** | **1.414 ⇒ colapsa** | hueco `[yyyy]` del apéndice relleno | **NO** |
+| `tessio-verifier` | **−9 palabras** | **1.407** | **§§6, 8 y 9 reescritos** | 🔴 **SÍ** |
+| `eudi-srv-verifier-endpoint` | **−169 palabras** | **1.410** | apéndice suprimido + marcadores `(a)–(d)` | **NO** |
+
+⇒ **La desviación más pequeña y la más grande son las INOCUAS; la única que toca la concesión es la
+intermedia.** `80-L3` («pocas palabras = variante de título; más de cien = texto añadido») **no es un predictor
+débil: en esta muestra está ANTICORRELACIONADO con la gravedad.** El discriminador correcto es **DÓNDE**: del
+`APPENDIX:` abajo son instrucciones, los §§1–9 son términos.
+
+### ⚖️ La insignia gana **9 de 10** — y por primera vez en nueve pasadas **PIERDE una**
+
+La obligación 6 llevaba **8 de 8** a favor de la insignia de GitHub. Esta pasada la pone a prueba dos veces:
+
+- **`eudi-srv-verifier-endpoint`:** la insignia dice `Apache-2.0` y **acierta**; mi lectura por bytes **falló**.
+  ⇒ **noveno acierto consecutivo**, y el desacuerdo **localizó el error en MI instrumento**, exactamente como
+  la obligación predice.
+- 🔴 **`tessio-verifier`:** la insignia dice `Apache-2.0` y el fichero tiene **tres cláusulas operativas
+  alteradas**. ⇒ **PRIMERA derrota de la insignia en nueve pasadas.**
+
+🔑 **La formulación que reconcilia las dos y que debe heredarse: LA INSIGNIA IDENTIFICA LA FAMILIA Y ES CIEGA A
+LA EDICIÓN.** El clasificador casa por semejanza, así que 7 palabras cambiadas siguen leyéndose `Apache-2.0`.
+⇒ **Para «¿qué licencia es?» créele a la insignia. Para «¿qué dice esta licencia?» NO existe atajo: hay que
+leer los §§1–9.**
 
 ## 2026-12-19 — pasada 80: el peor blob de la flota para un lector de subcadenas lo publica la Unión Europea, y la insignia vuelve a ganar
 

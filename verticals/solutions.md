@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -3596,3 +3596,53 @@ de identidad de viajero en EMEA **no se bloquea por licencia**, siempre que se c
 ⚠️ **Y la fecha importa: el régimen de *relying party* arranca el 24 de diciembre de 2026 —cinco días después de
 esta pasada— y los *relying parties* regulados deben ACEPTAR cartera el 24 de diciembre de 2027.** Fuente
 **SECUNDARIA** (blogs de proveedor y análisis); los textos de EUR-Lex no se leyeron en esta pasada.
+
+## 2026-12-23 — pasada 81: no hay «Odoo» del régimen de parte usuaria, y por tercera vez consecutiva la celda C está VACÍA
+
+**Tier C de este plano —una plataforma vertical que un cliente instale y personalice, al modo de Odoo (ERP),
+OpenMRS (salud) o Moodle (educación)— está VACÍA en las cuatro regiones.** No existe plataforma que traiga el
+régimen de parte usuaria como módulo: registro, ciclo de vida del certificado de acceso, catálogo de atributos
+por finalidad y caducidades.
+
+🔴 **Y ya es un PATRÓN con tres puntos, no una observación:** `retail` midió la celda C vacía en el plano de la
+aceptación de efectivo (62) y en el de los horarios comerciales (63); `travel` la mide vacía aquí. **Tres planos
+regulatorios consecutivos de la flota, tres celdas C vacías, y en los tres el único sitio donde existe una
+tabla de reglas por jurisdicción sigue siendo el plano fiscal / de lugar de prestación (pasada 39).** ⇒ 📌 **La
+conclusión ya no es «falta una plataforma»: es que las plataformas verticales modelan el PRODUCTO y nunca la
+JURISDICCIÓN, y por eso la tabla de reglas la acaba escribiendo el integrador en cada encargo.**
+
+### Lo que SÍ es plataforma real sobre la que se puede poner IA encima, en este plano
+
+| Plataforma | Licencia (verificada) | Qué es de verdad | Cómo se le pone IA encima |
+|---|---|---|---|
+| [eudi-srv-web-relyingparty-registration-py](https://github.com/eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py) | **Apache-2.0** canónica | **Servicio de registro de la Comisión**: Flask + MySQL + EJBCA, con plantillas y API Swagger | Es el esqueleto de un portal de alta de partes usuarias **de marca blanca**: un agente puede rellenar la solicitud desde el inventario de atributos del cliente |
+| [sirosfoundation/siros-wrpac-tool](https://github.com/sirosfoundation/siros-wrpac-tool) | **BSD-2-Clause** | CA de acceso **y** registrador, operable desde GitHub Actions | Capa de agente para **vigilar caducidad y renovar** el certificado antes de que caiga |
+| [a-sit-plus/wallet-relying-party](https://github.com/a-sit-plus/wallet-relying-party) | **Apache-2.0** canónica | Parte usuaria OpenID4VP 1.0, de un instituto austríaco | El punto donde se decide **qué atributo se pide** en cada flujo: ahí va la política, y ahí va el agente |
+| [cre8/eudi-pcaf](https://github.com/cre8/eudi-pcaf) | ⚠️ **EUPL-1.2** | Catálogo de **tests de conformidad funcional** | Úsese para **validar**, no para vendorizar: el copyleft europeo viaja |
+
+### ⚠️ Lo que los listados recomiendan de este plano y NO conviene tomar
+
+- 🔴 **El padrón de `sirosfoundation` (`wrpac.siros.org`, `wrpac.siros.org-state`) y el visor alemán
+  (`jacoco-jambo/…`): SIN CONCESIÓN NINGUNA.** Son excelentes **fuentes a consultar** y **no son incorporables**.
+  Un listado que los ponga junto a la herramienta BSD-2 del mismo dueño está mezclando dos estados legales
+  distintos en una sola fila.
+- 🔴 **`tripledownab/tessio-verifier`: la insignia dice `Apache-2.0` y los §§6, 8 y 9 están reescritos**
+  —con la exclusión de responsabilidad **ampliada** a daños consecuenciales—. No es que no se pueda usar: es
+  que **no es la licencia que el comprador cree que está aceptando**, y eso se decide con el jurídico del
+  cliente, no con la insignia.
+- 🔴 **`LC044/TrailSnap` (983★): AGPL-3.0, copyleft DE RED.** Aparece en listas de «álbum de viaje con IA» sin
+  nota de licencia. **Servirlo como SaaS a un cliente obliga a publicar la fuente de lo que lo rodea.**
+
+### Plataformas de viaje con capa de agente, licencia verificada esta pasada
+
+| Plataforma | Licencia (por bytes) | Qué aporta a un encargo |
+|---|---|---|
+| [AmadeusITGroup/amadeus-travel-toolkit](https://github.com/AmadeusITGroup/amadeus-travel-toolkit) | **Apache-2.0** (desviación única: el hueco `[yyyy]` relleno — **inocua**) | El **GDS incumbente** expone su catálogo a agentes, permisivo |
+| [Trip-com-Group/trip-deals-plugin](https://github.com/Trip-com-Group/trip-deals-plugin) | **Apache-2.0** canónica | El **OTA incumbente** expone hotel y vuelo a agentes, permisivo |
+| [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | **Apache-2.0** canónica | Orquestación de agentes específica de viaje (*open core*: verificar qué queda fuera) |
+| [Azure-Samples/azure-ai-travel-agents](https://github.com/Azure-Samples/azure-ai-travel-agents) | **MIT** (en `LICENSE.md`) | Referencia multi-agente sobre MCP **desplegable**, no un ejemplo de juguete |
+
+🥇 **Lectura para la práctica: por primera vez en este KB el conector del incumbente es permisivo y reciente.**
+Amadeus y Trip.com publicaron ambos bajo **Apache-2.0 canónica verificada palabra a palabra** en diciembre de
+2026. **Eso cambia el punto de partida de un encargo de distribución: ya no hay que negociar un SDK cerrado
+para prototipar.**

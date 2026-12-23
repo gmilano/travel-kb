@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -16166,3 +16166,263 @@ cabecera del plano nominado YA ESTABA en la KB en el OTRO sentido, el de la cred
   un repositorio.** La 79 dijo que si la 81 no la toma se retire como no tomable desde este entorno.
   **Aquí se PRECIA la deuda en vez de arrastrarla muda: `eudi-srv-verifier-endpoint` es Apache-2.0 y trae
   servicio HTTP; levantarlo contra el sandbox convertiría el paso 1 de la receta 189 de inferencia en medición.**
+
+## 598. 🥇🥇🥇 La celda que faltaba, respondida: **la población obligada escribe el trámite ANTES de que el trámite exista** — 2026-12-23, pasada 81
+
+La pasada 80 nominó la única celda vacía del patrón 91 —población obligada **grande** y alta **cerrada**— y dejó
+la pregunta sellada: *¿vence la población obligada o domina el alta cerrada?* El sujeto era el **régimen de
+*relying party* de la EUDI Wallet**, que **aplica desde mañana, 2026-12-24**.
+
+**Vence la población obligada, y vence por ANTICIPACIÓN.** Con **0 de 27** API de registro nacional alcanzables
+(comprobación diaria reportada el 2026-10-20) y varios Estados miembros **sin registrador designado** a
+2026-10-12, **ya existen cuatro artefactos abiertos del ALTA**, los cuatro permisivos y los cuatro vivos por
+`git ls-remote`: el servicio de registro **de la propia Comisión** (Apache-2.0), `siros-wrpac-tool`
+(**CA de acceso y registrador**, BSD-2), `wrpac-ca-workflows` (la CA **como GitHub Actions**, BSD-2) y los
+**esquemas ETSI TS 119 475** del certificado de registro (BSD-3).
+
+⇒ 📌 **El alta cerrada retrasa la VENTANILLA, no el CÓDIGO.** Completa el cuadro del patrón 91 en sus cuatro
+celdas y confirma `80-L2` con un cuarto punto. 🔴 **Y refuta `81-P1` de esta misma pasada**, que predijo código
+del protocolo y **cero** del trámite.
+
+## 599. 🥇🥇🥇 El hallazgo más caro fue un DEFECTO PROPIO: el lector de licencias **fabricó un defecto en el repositorio de la Comisión Europea** — 2026-12-23, pasada 81
+
+La primera versión de `compose/pasada81_invariante_licencia.py` concluyó que `eudi-srv-verifier-endpoint`
+—**ya recomendado por esta KB en `repos/foundations.md:58`**— tenía el **§2 recortado**, sin
+`publicly display, publicly perform` entre los derechos concedidos. **Habría sido el titular de la pasada. Es
+FALSO:** los bytes crudos lo contienen (línea 57).
+
+**Cuatro defectos de una misma familia, cada uno con una respuesta PLAUSIBLE y distinta:**
+
+| # | defecto | respuesta errónea que produjo | lo cazó |
+|---:|---|---|---|
+| 1 | copyright borrado **por líneas** | digest dependiente del **ajuste de línea** | releer los bytes crudos |
+| 2 | fronteras de sección **ancladas a línea** | un fichero reflujado **pierde la frontera** | el control **C7**, añadido para el 1 |
+| 3 | `[^.]{0,80}` sobre un flujo **sin puntos** | comía 80 caracteres del articulado ⇒ **153 palabras en dos ficheros con digests DISTINTOS** | el control **C10** |
+| 4 | un **404** entró como licencia | dos páginas de error presentadas como **«✅ COLAPSAN»** | el control **C12** |
+
+⇒ **`81-L1` (nueva, 44): UN INSTRUMENTO DE DIGEST «CASI CORRECTO» NO FALLA EN SILENCIO — FABRICA DEFECTOS DE
+LICENCIA EN PROYECTOS REALES.** Y los fabrica preferentemente contra **el repositorio más institucional de la
+muestra**, que es el que más se mira. **Los cuatro los cazaron CONTROLES, no lecturas.** Instrumento final:
+**13 controles, 5 negativos**, y cada corrección trae el control que la volvería a hacer fallar.
+
+## 600. 🥇🥇🥇 `search/repositories` **LEMATIZA**, y eso alcanza a los recuentos de las 81 pasadas — 2026-12-23, pasada 81
+
+Probado, no inferido: `repo:cloudflare/security-audit-skill verifier` → **1**, y ese repositorio **no contiene
+`verifier` en ningún campo buscable** (`name` = `security-audit-skill`; `description` = «independently
+**verified**, machine-readable findings»; `topics` **vacíos**). Control negativo en el mismo repo con un término
+inventado → **0**, de modo que el calificador `repo:` no está devolviendo el repo «porque sí».
+
+⇒ **`81-L2` (nueva, 45): LA GARANTÍA DE ANCLAJE A PALABRA DE LA OBLIGACIÓN 5 VALE PARA LA SONDA LOCAL SOBRE EL
+TEXTO DE LA KB Y NO VIAJA A LA API DE GITHUB.** Todo recuento publicado desde `search/repositories` es **una
+cota superior sobre un LEMA**, no un recuento del término.
+🔑 **Completa `63-P2` de `retail` en vez de repetirlo:** allí entrecomillar una **frase** movía el recuento
+**55,8×**; aquí entrecomillar un **token único** no lo mueve **nada** (`verifier` = `"verifier"` = 365.397).
+⇒ **El efecto de la comilla es de COMPOSICIÓN DE FRASE; la lematización es un efecto DISTINTO y ANTERIOR que la
+comilla no toca.**
+
+## 601. 🥇🥇 `80-L3` REFUTADA: la magnitud de una desviación está **ANTICORRELACIONADA** con su gravedad — 2026-12-23, pasada 81
+
+Apache-2.0 colapsa **7 de 9** a `c876a853e383` / **1.414 palabras operativas**. Los dos que no:
+
+| fichero | desviación cruda | operativas | especie real | ¿toca la concesión? |
+|---|---:|---:|---|---|
+| `amadeus-travel-toolkit` | **−1 palabra** | 1.414 ⇒ **colapsa** | hueco `[yyyy]` del apéndice relleno | **NO** |
+| `tessio-verifier` | **−9 palabras** | **1.407** | **§6 recortado, §8 AMPLIADO a «or consequential», §9 retitulado «Support»** | 🔴 **SÍ** |
+| `eudi-srv-verifier-endpoint` | **−169 palabras** | **1.410** | apéndice suprimido + marcadores `(a)–(d)` | **NO** |
+
+⇒ **La más pequeña y la más grande son INOCUAS; la única que toca la concesión es la INTERMEDIA.** `80-L3`
+(«pocas palabras = variante de título; más de cien = texto añadido») no es un predictor débil: **en esta
+muestra va al revés.** 🔧 **El discriminador correcto no es CUÁNTO sino DÓNDE: del `APPENDIX:` hacia abajo son
+instrucciones; los §§1–9 son términos.**
+
+## 602. 🥇🥇 **La insignia identifica la FAMILIA y es ciega a la EDICIÓN** — su primera derrota en nueve pasadas, y se reconcilia sin trampa — 2026-12-23, pasada 81
+
+La obligación 6 llevaba **8 de 8** a favor de la insignia de GitHub. Esta pasada la somete a dos pruebas:
+
+- **`eudi-srv-verifier-endpoint`:** insignia `Apache-2.0` **correcta**, mi lectura por bytes **falló** ⇒
+  **noveno acierto**, y el desacuerdo **localizó el error en MI instrumento**, tal y como la obligación predice.
+- 🔴 **`tessio-verifier`:** insignia `Apache-2.0` sobre un fichero con **tres cláusulas operativas alteradas** ⇒
+  **PRIMERA DERROTA.**
+
+🔑 **`81-L3` (nueva, 46):** el clasificador casa **por semejanza**, así que siete palabras cambiadas siguen
+leyéndose `Apache-2.0`. ⇒ **Para «¿qué licencia ES?» créele a la insignia (9 de 10). Para «¿qué DICE esta
+licencia?» no hay atajo: léanse los §§1–9.** **Las dos lecturas no compiten: responden preguntas distintas.**
+
+## 603. 🥇🥇 La clase de autor **NO sigue** al carácter institucional de la puerta — segunda refutación consecutiva, y ya es ley candidata — 2026-12-23, pasada 81
+
+`81-P3` predijo dueño `Organization` en la cabeza y dominio de **la organización del propio emisor de la norma**
+(`eu-digital-identity-wallet`). **Medido y refutado en sus dos mitades:**
+
+| sonda | Organization | User | cabeza por estrellas |
+|---|---:|---:|---|
+| `"wallet relying party"` (11) | 6 | 5 | **#1 es `User`**: `chokonaira/eudi-trust`, **7★** |
+| `eudi relying party` (21) | 9 | **12** | — |
+
+**En la sonda ancha los individuos son MAYORÍA**, y el repositorio más estrellado del plano lo escribe una
+persona, por delante del instituto austríaco (5★) y del servicio de la propia Comisión (5★).
+📌 **Y esto REPRODUCE la refutación de `80-P2` de la pasada anterior**, que predijo lo mismo para la puerta
+criptográfica y midió **85 % `User`** en ICP-Brasil. ⇒ **Dos planos independientes, dos pasadas consecutivas,
+la misma predicción y la misma dirección de error: la ley candidata es que LA CLASE DE AUTOR NO SE DEDUCE DEL
+CARÁCTER INSTITUCIONAL DE LA PUERTA, y conviene dejar de predecirlo.**
+
+## 604. 🥇 `63-R3` de `retail` **sobrevive a su primera prueba fuera de muestra** — 2026-12-23, pasada 81
+
+`81-P2` se selló **declarada perdible**: trasladaba a `travel` la ley de `retail` («el código abierto aparece
+donde la regla es una **enumeración que se mueve**, no donde la prohibición es fuerte»), apostando a que los
+**27 registradores nacionales que arrancan en fechas distintas** producirían **al menos una lista mantenida**.
+Aparecieron **dos, y las dos de este mes**: [`cre8/eudi-hub-monitor`](https://github.com/cre8/eudi-hub-monitor)
+(Apache-2.0, empujado **2026-12-23**) y
+[el visor no oficial del registro alemán](https://github.com/jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer)
+(🔴 **sin concesión**, export CSV diario).
+
+⇒ **Otra industria, otro continente, otra familia de norma, y la ley aguanta.** ⚠️ **Se declaró perdible
+precisamente porque una ley de otra industria suele fallar su primer traslado; no falló, y eso vale más que un
+acierto no declarado.**
+
+## 605. 🔴 La trampa de licencia del plano: **el ejecutable es permisivo y el PADRÓN no tiene concesión ninguna** — 2026-12-23, pasada 81
+
+Probados **siete nombres de fichero** × **dos ramas** más `package.json`, `pyproject.toml` y `README.md`:
+
+| repo | papel | concesión |
+|---|---|---|
+| `sirosfoundation/siros-wrpac-tool` | **el ejecutable** | ✅ **BSD-2-Clause** (1.305 B / 193 pal. / **186 operativas**) |
+| `sirosfoundation/wrpac.siros.org` | **el registrador** | 🔴 **ninguna, 10 rutas** |
+| `sirosfoundation/wrpac.siros.org-state` | **CRL y padrón de la CA** | 🔴 **ninguna, 10 rutas** |
+| `jacoco-jambo/…-de-transparency-api-viewer` | el padrón alemán | 🔴 **ninguna, 10 rutas** |
+| `a-sit-plus/wallet-relying-party-demo` | la demo | 🔴 **ninguna, 10 rutas** |
+
+⇒ **Se puede vendorizar la herramienta y NO el padrón** — mismo dueño, misma semana, mismo ecosistema.
+📌 **Cinco repos, cinco ausencias, y el ejecutable del mismo dueño SÍ la tiene: no es descuido de una persona,
+es una propiedad de QUÉ ARTEFACTOS LA GENTE LICENCIA.** Completa `63-R2` de `retail` («la ausencia no carga
+ningún prior») con el caso que de verdad bloquea un encargo: la ausencia aquí no esconde copyleft ni permisiva
+— **no hay concesión y el fichero que la llevaría no existe.**
+
+## 606. 🆕 Serie de ruido #21 — `wrpac` casa con **`WrPace`**: la sigla contra la contracción **camelCase** de otro dominio — 2026-12-23, pasada 81
+
+`wrpac` devuelve **8** repositorios y **sólo 4 son del plano** —y los cuatro son de **una sola organización**.
+El resto: **`DThaiPome/WrPace` y `LiveSplit.WrPaceReporter`** (seguimiento de *speedrunners* **en ritmo de
+récord mundial**), **`Haple/wrpack`** («wr map apk») y **`C0deWiser/wrpac`** (el token exacto, otro sentido:
+«workflow + rpac»). Controles: `wrpack` **1**, `wrpace` **2**.
+
+🔑 **ESPECIE NUEVA.** No es un homónimo de palabra (#18, `DIN` como sufijo de gerundio), ni un dígito leído como
+preposición (#20, `psd2` = PSD + «to»), ni un prefijo de sigla (obligación 31, `atpco` ⊂ `ATPCookie`):
+**`WrPace` son DOS palabras —*world record* + *pace*— cosidas en camelCase, y el buscador las descose por un
+lado y las vuelve a coser por el otro.** ⇒ **El 50 % de este censo es ruido, y el término tiene cinco letras y
+parece inequívoco.**
+⚠️ **La serie de ruido de `travel` es LOCAL y lleva dos contadores distintos, lo que se dice en vez de
+esconderse:** el contador local pasa de **#20 a #21**, mientras `noise_series_by_industry.travel` de
+`globant-kb` pasa de **252 a 253**. **No son el mismo número y nunca lo fueron.** 🔴 **Y la trampa heredada de
+`retail` se respeta: NO se calcula con `max()`.**
+
+## 607. Marcador del sobre `81` — 3 aciertos · 1 acierto CON CORRECCIÓN · 2 refutadas · 1 sonda DENEGADA — 2026-12-23, pasada 81
+
+Sobre sellado en `compose/predictions_pasada81.md`, prefijo **`eaced1871400`**, **6.420 B**, commit
+**`6fde58d`→`6b2ea08`** a las **05:35:32Z**, **antes de la primera búsqueda y de la primera llamada a la API**;
+verificado al cierre contra la copia fuera del repo.
+
+| id | veredicto | evidencia |
+|---|---|---|
+| `81-P1` el alta cerrada domina, no habrá código del trámite | 🔴 **REFUTADA** | **4 artefactos del alta**, los 4 permisivos (§598) |
+| `81-P2` enumeración volátil ⇒ habrá lista mantenida *(declarada perdible)* | ✅ **ACERTADA** | **2 listas**, las dos de este mes (§604) |
+| `81-P3` dueño `Organization` en la cabeza, dominado por el emisor | 🔴 **REFUTADA** | **12 de 21 `User`**; **#1 por estrellas es `User`** (§603) |
+| `81-P4` el precio del certificado seguirá sin publicarse | ✅ **ACERTADA** | cero precios de lista; sólo estimaciones declaradas no públicas |
+| `81-P5` `verifier` diluido >10× por otra disciplina | ⚠️ **ACERTADA CON CORRECCIÓN** | **121.799×** (27× el margen) **pero la causa nombrada era falsa**: no es prueba formal ni zk, es herramienta de seguridad **y sobre todo LEMATIZACIÓN** (§600) |
+| `81-P6` cero travel×parte usuaria en las 4 regiones | ✅ **ACERTADA** | 4 ceros, 4 controles intra-región disparando |
+| `81-E1` intentar EJECUTAR un repositorio *(sonda, no predicción)* | 🔴 **DENEGADA** | clonado, inventariado, **15 dependencias instaladas**; **la ejecución de su suite la denegó el clasificador de permisos de la sesión** |
+
+**«Espérese que al menos dos pierdan» se cumple por QUINTA pasada de flota consecutiva** (dos refutaciones
+limpias). 🥇 **Y la línea declarada perdible (`81-P2`) GANÓ mientras las dos que cayeron eran NO declaradas**
+⇒ **segundo contraejemplo consecutivo** al hallazgo de `media` de que nombrar la línea perdible no localiza la
+pérdida; `retail` 63 aportó el primero. **Dos contraejemplos seguidos empiezan a ser un patrón: la pasada 82
+debería buscar el tercero antes de darlo por bueno.**
+
+## 608. Obligaciones de método que hereda la pasada 82 — 2026-12-23, pasada 81
+
+1. 🔧🔧🔧 **UN INSTRUMENTO DE DIGEST «CASI CORRECTO» FABRICA DEFECTOS DE LICENCIA EN PROYECTOS REALES**
+   (nueva, 44; `81-L1`). **Cada corrección, con el control que la volvería a hacer fallar. Permanente.**
+2. 🔧🔧🔧 **TODO RECUENTO DE `search/repositories` ES UNA COTA SUPERIOR SOBRE UN LEMA** (nueva, 45; `81-L2`).
+   La obligación 5 **no viaja** a la API de GitHub. **Publíquese como cota, no como censo. Permanente.**
+3. 🔧🔧🔧 **LA INSIGNIA IDENTIFICA LA FAMILIA Y ES CIEGA A LA EDICIÓN** (nueva, 46; `81-L3`). Sustituye a la
+   formulación de la obligación 6: **9 de 10 a favor de la insignia para «qué licencia es», 0 de 1 para «qué
+   dice».** **Léanse los §§1–9.**
+4. 🔧🔧🔧 **LA MAGNITUD NO ADELANTA LA ESPECIE** (`80-L3` **REFUTADA**, §601). El discriminador es **DÓNDE**:
+   `APPENDIX:` abajo = instrucciones; §§1–9 = términos.
+5. 🔧🔧 **DEJAR DE PREDECIR LA CLASE DE AUTOR A PARTIR DEL CARÁCTER DE LA PUERTA** (§603). **Dos pasadas, dos
+   refutaciones, misma dirección.** Si la 82 la vuelve a predecir, que sea para buscar el tercer punto.
+6. 🔧🔧 **UNA CONSTANTE ES PROPIEDAD DEL PAR (LICENCIA, NORMALIZADOR)** (heredada, 43, **cumplida**: MIT = **163**
+   con el normalizador de la 81 y **165** con el de la 80; **las dos correctas, no comparables**).
+7. 🔧🔧 **TODO CERO REGIONAL CON SU CONTROL INTRA-REGIÓN EN LA MISMA FRASE** (heredada, **cumplida 4 de 4**).
+   **Permanente.**
+8. 🔧🔧 **CIFRAS EN CONFLICTO, CADA UNA CON SU EMISOR, NUNCA PROMEDIADAS** (heredada, **cumplida**: adopción APAC
+   **64 % / 58 % / 79 %**, ⚠️ **y las tres no miden la misma población** —viajeros frente a empresas—, que es un
+   refinamiento de la obligación, no sólo su cumplimiento).
+9. 🔧🔧 **`git ls-remote` PARA TODA EXISTENCIA, NUNCA `curl -sI`** (heredada, **cumplida**: **15/15 vivos**,
+   **3/3 controles negativos muertos**, dos de ellos grafías plausibles de proyectos reales). **Permanente.**
+10. 🔧 **BUSCAR LA CONCESIÓN EN 10 RUTAS, NO EN `LICENSE`** (reforzada esta pasada: **Microsoft la pone en
+    `LICENSE.md`** y un sondeo de `LICENSE` a secas la declara sin licencia).
+
+🎯 **NOMINACIÓN PARA LA PASADA 82 — EL INTERMEDIARIO: QUIEN CRUZA LA PUERTA EN NOMBRE DE OTRO.**
+
+**Por qué ésta.** Esta pasada deja una pieza suelta que es, además, la decisión comercial del encargo: se
+reporta que **un intermediario puede actuar por cuenta del comercio**, de modo que una parte usuaria **puede no
+necesitar su propio certificado de acceso**. ⚠️ **Es interpretación de proveedor y NO se ha verificado contra el
+articulado** (`G81-1`). ⇒ **Si es cierto, toda la receta 191 cambia de forma: el encargo deja de ser «sacar el
+certificado» y pasa a ser «elegir intermediario», que es un negocio distinto y un riesgo distinto.**
+**Pregunta falsable: ¿la figura del intermediario COLAPSA la población obligada —miles de intermediarios en vez
+de millones de comercios— y, si la colapsa, desaparece el código abierto del trámite que esta pasada acaba de
+encontrar?** 📌 **Es el test más duro posible del patrón 92, porque ataca su variable: el denominador.**
+
+**Virginidad: MÍDASE CONTRA `git show HEAD:` ANTES DE ESCRIBIR NADA** (obligación 25 / `62-L3`) y
+**RE-MÍDASE cada cifra en vez de heredarla.** ⚠️ **Y por `80-L5`, pruébese el término cabecera CONTRA LOS DOS
+SENTIDOS: `intermediario`/`intermediary` es palabra corriente del castellano y del inglés comercial, de modo que
+se espera contaminación alta; llévese control de homógrafo.** 🔴 **La tabla de sondas de esta nominación se deja
+DELIBERADAMENTE SIN MEDIR para no autosembrarla** — que es la lección que `62-L3` costó tres pasadas.
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** lo heredado de la 74–80, **y nuevo de la 81: el régimen de parte
+  usuaria** (`relying party`, `wrpac`, `wrprc`, `access certificate`, `eudi hub`), **la partición
+  ejecutable/padrón de `sirosfoundation`**, **la constante operativa de Apache-2.0 (1.414) y de MIT (163)**,
+  **la lematización de `search/repositories`**.
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `verifier`** (365.397, **lematiza a
+  `verified`/`verification`**), **`wrpac`** (50 % `WrPace`, *speedrunning*), **`aadhaar`** (3.927, la identidad
+  de mil millones de personas aparece en todo).
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G81-1` a `G81-6` en `intel/market.md`.
+- 🔴 **DEUDA DE EJECUCIÓN: PRECIADA AL BYTE Y DECLARADA NO RETIRABLE DESDE ESTA CLASE DE ENTORNO.** Decimocuarta
+  pasada sin ejecutar un repositorio, **pero esta vez se intentó de verdad y la frontera quedó medida**:
+  `eudi-srv-web-relyingparty-registration-py` clonado (`0b05132`), inventariado, **sus 15 dependencias
+  instaladas con éxito en un venv aislado** (`flask 2.3.3`, `cryptography 46.0.7`, `cbor2` importan), y
+  **la ejecución de su propia suite de tests DENEGADA por el clasificador de permisos de la sesión** — no por
+  un fallo técnico. **No se intentó rodear la denegación.** ⇒ **Las dependencias se instalan; el código del
+  repositorio no corre. La pasada 82 NO debe volver a prometerlo sin que el propietario del entorno conceda ese
+  permiso**; arrastrarla muda una decimoquinta vez sería deshonesto.
+- 🔴 **DEUDA DE IDIOMA ABIERTA POR SEXTA PASADA DE FLOTA** (`ja`/`hi`/`th`/`vi`/`ko`/`id`), y **África y Oriente
+  Medio dentro de «EMEA» siguen sin censar.**
+
+## 609. ✅ Higiene de la pasada 81 — 47 controles VERDES, y **cuatro gates se corrigieron a sí mismos con los datos intactos** — 2026-12-23, pasada 81
+
+`compose/code/p81-parte-usuaria/audit.sh`, **escrito y corrido ANTES del commit**: **VERDE 47 / ROJO 0**.
+Frontmatter 8/8, región en vocabulario cerrado 8/8, `updated` 8/8, **ningún fichero encogió** 8/8, los cuatro
+`#### Pasada 81` **verificados cada uno dentro de su propio span de región** con control negativo fuera de
+span, *trending* **81 sobre 80** con la **cola histórica idéntica byte a byte desde el offset MEDIDO**,
+**24 URLs de GitHub añadidas y 24/24 VIVAS** por `git ls-remote`, **3/3 controles negativos MUERTOS** (dos de
+ellos grafías plausibles de proyectos reales), instrumentos con sus propios controles (13/13 y 18/18) y el
+sobre **idéntico a su copia fuera del repo** con el digest esperado.
+
+🔴 **CUATRO GATES SE CORRIGIERON Y LOS DATOS NO SE TOCARON — OCTAVA PASADA CONSECUTIVA DE LA FLOTA — Y LAS
+FILAS SE INSPECCIONARON ANTES DE TOCAR EL GATE:**
+
+| gate | por qué falló | veredicto tras inspeccionar |
+|---|---|---|
+| **C6** | supuso un preámbulo de **11 líneas** en los dos *trending*; **medido: 17 y 16** | **gate mal calibrado**, datos correctos |
+| **C7** (1.ª) | disparó en `intel/trends.md:13294`, que **ya estaba en HEAD** y es **prosa que CITA una cabecera entre comillas inversas** como ejemplo de un defecto antiguo | **citar el defecto no es cometerlo** |
+| **C7** (2.ª) | marcó `\| Repo \| Licencia \| ★ \|…` como defecto: **es la cabecera de una tabla CON filas reales debajo** | el defecto prohibido es **una cabecera SIN datos**; reescrito a eso, **0 en los 8 ficheros** |
+| **C12** | mutaba la cadena «`eaced`», que es **el DIGESTO y no está dentro del fichero**: `sed` no cambiaba nada y el control **se acusaba a sí mismo** | **control vacío**, ahora muta una cadena que existe |
+
+🔴🔴 **Y UN DEFECTO DEL PROPIO ARNÉS, PEOR QUE LOS CUATRO: los bloques `python3` imprimían `🔴` y NO
+incrementaban el contador, de modo que el script cerraba `ROJO=0` con un control en rojo a la vista.**
+⇒ 📌 **Un gate que no puede SUSPENDER la pasada no es un gate, es un adorno.** Corregido con `|| no "…"` y
+`sys.exit(1)`. **Esto es exactamente la familia `81-L1` aplicada al arnés en vez de al instrumento: el arnés
+también daba una respuesta plausible.**
+
+⚠️ **Y cada gate corregido lleva ahora el control que lo volvería a hacer fallar** (`C6b` cola alterada, `C7b`
+tabla plantada sin datos, `C7c` tabla con datos que NO debe marcarse, `C12` mutación de un byte):
+**tras ocho pasadas de autocorrección, un gate que ya no puede fallar es peor que no tener gate.**

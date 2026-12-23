@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -6228,3 +6228,65 @@ Bajo **el mismo normalizador de palabras** (regla declarada junto al dato, oblig
 ⇒ 📌 **`80-L4`: la existencia de una constante es propiedad del PAR (licencia, normalizador), no de la licencia.
 Publicar «la constante Apache» sin decir la regla es lo que hizo irreconciliables los anclajes de `retail` y los
 de la pasada 53.**
+
+## 2026-12-23 — pasada 81: los cimientos del régimen de parte usuaria **existen, son permisivos, y el padrón NO tiene dueño legal**
+
+El plano nominado tiene cimientos de verdad y por primera vez en varias pasadas **están en la región que los
+necesita**. Lo que no tiene dueño legal es el **padrón**: el registro de quién está dado de alta.
+
+### Capa 1 — el alta: código del TRÁMITE, que la predicción `81-P1` dijo que no existiría
+
+| Repo | Licencia (por bytes) | ★ | Bytes / palabras / **operativas** | Qué resuelve |
+|---|---|---:|---|---|
+| [eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py](https://github.com/eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py) | **Apache-2.0** canónica | 5 | 11.357 / 1.581 / **1.414** | **Servicio de registro de parte usuaria de la Comisión Europea** |
+| [sirosfoundation/siros-wrpac-tool](https://github.com/sirosfoundation/siros-wrpac-tool) | **BSD-2-Clause** | 1 | 1.305 / 193 / **186** | **CA de acceso y registrador** de WRPAC y WRPRC |
+| [sirosfoundation/wrpac-ca-workflows](https://github.com/sirosfoundation/wrpac-ca-workflows) | **BSD-2-Clause** | 0 | — | La CA **operada por GitHub Actions**: CA sin servidor propio |
+| [response200/etsi-ts-119-475-wrprc-schemas](https://github.com/response200/etsi-ts-119-475-wrprc-schemas) | **BSD-3-Clause** ⚠️ **declarada FUERA de `LICENSE*`** | 1 | — | Esquemas JSON del certificado de registro (**ETSI TS 119 475**) |
+| [gmb-eudi/go-eudi-rpcert](https://github.com/gmb-eudi/go-eudi-rpcert) | ⚠️ **no leída esta pasada** | — | — | Paquete Go de certificados de parte usuaria |
+
+### Capa 2 — el protocolo y la verificación: el lado que un hotel o una aerolínea opera
+
+| Repo | Licencia (por bytes) | ★ | Bytes / palabras / **operativas** | Qué resuelve |
+|---|---|---:|---|---|
+| [a-sit-plus/wallet-relying-party](https://github.com/a-sit-plus/wallet-relying-party) | **Apache-2.0** canónica (rama `master`) | 5 | 11.358 / 1.581 / **1.414** | Parte usuaria sobre **OpenID4VP 1.0** |
+| [eu-digital-identity-wallet/eudi-srv-verifier-endpoint](https://github.com/eu-digital-identity-wallet/eudi-srv-verifier-endpoint) | **Apache-2.0** ⚠️ **sin apéndice** (desviación INOCUA, verificada) | 66 | 9.425 / 1.412 / **1.410** | Verificador de referencia **de la Comisión** |
+| [chokonaira/eudi-trust](https://github.com/chokonaira/eudi-trust) | **Apache-2.0** canónica | 7 | 11.358 / 1.581 / **1.414** | **Listas de confianza** y cadenas de certificado del EU |
+| [tripledownab/tessio-verifier](https://github.com/tripledownab/tessio-verifier) | 🔴 **«Apache-2.0» con §§6, 8 y 9 ALTERADOS** | 4 | 11.283 / 1.572 / **1.407** | Verificador .NET ⚠️ **leer la licencia antes de incorporar** |
+| [cre8/eudi-pcaf](https://github.com/cre8/eudi-pcaf) | ⚠️ **EUPL-1.2** (copyleft europeo) | 1 | 13.830 / 2.234 / — | **Conformidad funcional** de partes usuarias |
+
+### Capa 3 — el padrón: la capa que `81-P2` predijo y **la que NO se puede incorporar**
+
+🥇🥇 **`81-P2` CONFIRMADA, Y ES LA PRUEBA FUERA DE MUESTRA DE UNA LEY DE OTRA INDUSTRIA.** Se predijo —y se
+declaró perdible— que, siendo el registrador **una enumeración volátil** (27 Estados miembros, registradores
+que arrancan en fechas distintas), **aparecería al menos una lista mantenida en código abierto**. Aparecieron
+**dos**, y las dos son de **este mes**:
+
+| Repo | Licencia | ★ | Empujado | Qué es |
+|---|---|---:|---|---|
+| [cre8/eudi-hub-monitor](https://github.com/cre8/eudi-hub-monitor) | **Apache-2.0** canónica | 0 | **2026-12-23** | **Rastreador, buscador y estadísticas** del registro de transparencia de partes usuarias |
+| [jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer](https://github.com/jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer) | 🔴 **SIN CONCESIÓN** | 0 | 2026-12-17 | Visor y **export CSV** del registro **alemán**, al día, **no oficial** |
+
+⇒ 📌 **`63-R3` de `retail` («el código abierto aparece donde la regla es una ENUMERACIÓN QUE SE MUEVE, no donde
+la prohibición es fuerte») SOBREVIVE A SU PRIMERA PRUEBA FUERA DE MUESTRA, y en otra industria, otro continente
+y otra familia de norma.** Se había declarado perdible precisamente porque una ley de otra industria suele
+fallar su primer traslado. **No falló.**
+
+### 🔴🔴 El defecto estructural del plano, y es de LICENCIA, no de código
+
+**La herramienta es permisiva y el padrón no tiene concesión ninguna.** Probados **siete nombres de fichero**
+(`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `LICENCE`, `LICENCE.txt`, `COPYING`, `LICENSE-APACHE`) más
+`package.json`, `pyproject.toml` y `README.md`, en las ramas `main` y `master`:
+
+| Repo | Papel en el ecosistema | Concesión hallada |
+|---|---|---|
+| `sirosfoundation/siros-wrpac-tool` | el EJECUTABLE | ✅ **BSD-2-Clause**, leída |
+| `sirosfoundation/wrpac.siros.org` | **el REGISTRADOR** | 🔴 **NINGUNA, en 10 rutas** |
+| `sirosfoundation/wrpac.siros.org-state` | **el estado de la CA: CRL y padrón** | 🔴 **NINGUNA, en 10 rutas** |
+| `jacoco-jambo/…-de-transparency-api-viewer` | el padrón alemán | 🔴 **NINGUNA, en 10 rutas** |
+| `a-sit-plus/wallet-relying-party-demo` | la demo | 🔴 **NINGUNA, en 10 rutas** |
+
+⇒ **Se puede construir sobre la herramienta y NO sobre el padrón.** 📌 **Y el mecanismo es el que `retail` 63
+dejó escrito (`63-R2`: la ausencia de fichero de licencia no carga ningún prior): aquí la ausencia no esconde
+ni copyleft ni permisiva — esconde el caso que de verdad bloquea un encargo, que es que no hay concesión
+ninguna y el fichero que la llevaría no existe.** Cinco repos, cinco ausencias, **y el ejecutable del mismo
+dueño sí la tiene** ⇒ no es descuido de una persona: es **una propiedad de qué artefactos la gente licencia**.

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -3424,6 +3424,36 @@ agentes, no puerta de certificado.
 ⚠️ **Lo heredado sigue en pie y no se re-mide aquí:** el carril de acceso obligado de la §1033 quedó
 **judicialmente suspendido** (pasada 79).
 
+
+#### Pasada 81 (2026-12-23) — aquí **no hay registro de parte usuaria**, y el cero que importa es el del VIAJE, no el de la región
+
+**El plano nominado no existe en esta región, y eso no es una laguna: es la diferencia estructural.** No hay
+registrador nacional de partes usuarias ni certificado de acceso obligatorio. Lo que hay es un **mercado de
+proveedores de verificación**, federado y contractual: `login.gov` **262** repositorios y `id.me verification`
+**17** (medidos `search/repositories`, 2026-12-23).
+
+🔴 **El cero del viaje se escribe con su control intra-región en la misma frase** (obligación 8):
+**`"real id" travel` = 0 frente a `login.gov` = 262**, misma región, misma familia de instrumento
+(identidad emitida por el Estado y exigida para volar). ⇒ **El cero es del CRUCE identidad×viaje, no de la
+capacidad de la región.**
+
+**Lo único que esta región aporta al cruce es un artefacto y apunta hacia AFUERA:**
+[`Yuwangzhi/canada-conference-visa-skill`](https://github.com/Yuwangzhi/canada-conference-visa-skill) —
+**36★, MIT, empujado 2026-12-19**, *skill* de agente de principio a fin para el visado canadiense de
+conferencia. **Es travel×identidad, es permisivo, y es el trámite de un Estado para extranjeros** — no un
+régimen de parte usuaria.
+
+**Encargo que de aquí se deriva, y es DISTINTO del europeo.** En EMEA el régimen de parte usuaria es
+cumplimiento con fecha. Aquí **la misma pieza técnica es producto**: no hay obligación que fuerce al hotel o
+a la aerolínea a aceptar una cartera, de modo que quien construya verificación la vende por conveniencia y
+conversión, no por obligación. ⚠️ **No se puede reutilizar el argumento comercial europeo en esta región: el
+comprador no tiene fecha límite.**
+
+**Política y jugadores (TODO SECUNDARIO, ningún texto primario leído — véase `G81-1`).** Se reporta una
+recomendación legislativa de la Casa Blanca de **marzo de 2026** hacia un marco federal único de IA, y una
+atención de los reguladores a la **discriminación en precio, asignación de asiento y prioridad de atención**.
+Google llevó la **reserva hotelera agéntica a pruebas en vivo en EE. UU. en agosto de 2026**. Deloitte reporta
+que el uso de IA generativa en planificación de viaje **se triplicó entre 2023 y 2025**.
 ### EMEA
 
 #### Añadido pasada 77 (2026-12-18) — la región tiene a la vez al ADVERSARIO y al ECOSISTEMA, y el emisor de la norma escondió la norma
@@ -6893,6 +6923,66 @@ la autoridad nacional** — es decir **reglamentaria**, igual que la clausura co
 (`eudi-srv-verifier-endpoint`, 70★) es **Apache-2.0**. Composición de `eudi wallet`: **80 % `Organization`,
 66 % permisivas**. ⇒ **Construir el lado del *relying party* no se bloquea por licencia.**
 
+
+#### Pasada 81 (2026-12-23) — 🥇🥇🥇 la obligación entra en vigor **MAÑANA** y los 27 registros nacionales están **CERRADOS**
+
+**Éste es el plano, y esta pasada lo coge a un día de arrancar.** El régimen de *relying party* de la EUDI
+Wallet **aplica desde el 2026-12-24**; desde esa fecha la petición de credencial debe ir **firmada con un
+certificado de acceso** emitido por una autoridad habilitada por el Estado miembro, y la **aceptación es
+obligatoria para las partes usuarias reguladas un año después**. La comprobación del *certificado de registro*
+por la propia cartera se reporta aplicable desde el **2028-08-11**. ⚠️ **TODO SECUNDARIO** (`G81-1`).
+
+🥇🥇🥇 **`G80-2` QUEDA RESPONDIDA, Y CON CIFRA: `0` de `27` API de registro nacional de partes usuarias
+alcanzables**, según una comprobación diaria publicada el **2026-10-20**; a **2026-10-12** varios Estados
+miembros **ni siquiera habían designado registrador**. El de Alemania se reporta como el
+**Bundesverwaltungsamt**. ⇒ **La obligación arranca mañana contra un registro que no está abierto.**
+⚠️ Fuente secundaria y de hace dos meses: **es la cifra que hay que RE-MEDIR antes de prometer nada a un
+cliente**, no un dato que envejezca bien.
+
+**Censo del plano (`search/repositories`, 2026-12-23):** `"eudi wallet"` **203** · `eudi relying party` **21**
+· `"wallet relying party"` **11** · `openid4vp` **164** · `wrpac` **8**, **de los cuales sólo 4 son de este
+plano y los 4 son de UNA SOLA organización** (`sirosfoundation`). Los otros 4 son ruido de sigla
+(véase la serie de ruido #21).
+
+🥇🥇 **Y LA PREDICCIÓN `81-P1` DE ESTA PASADA SE REFUTA AQUÍ: el TRÁMITE sí tiene código abierto.** Se predijo
+que habría código del protocolo y ninguno del alta. Hay **cuatro artefactos del alta**, los cuatro verificados
+vivos por `git ls-remote`:
+[`eudi-srv-web-relyingparty-registration-py`](https://github.com/eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py)
+(**5★, Apache-2.0**, el servicio de registro **de la propia Comisión**),
+[`sirosfoundation/siros-wrpac-tool`](https://github.com/sirosfoundation/siros-wrpac-tool) (**1★, BSD-2-Clause**,
+CA de acceso **y** registrador),
+[`sirosfoundation/wrpac-ca-workflows`](https://github.com/sirosfoundation/wrpac-ca-workflows) (**BSD-2-Clause**,
+la CA corriendo **como GitHub Actions**) y
+[`response200/etsi-ts-119-475-wrprc-schemas`](https://github.com/response200/etsi-ts-119-475-wrprc-schemas)
+(**BSD-3-Clause**, esquemas JSON del certificado de registro según **ETSI TS 119 475**).
+⇒ **La respuesta a la pregunta falsable de la 80 es: la población obligada grande NO queda muda ante un alta
+cerrada — produce el código del alta ANTES de que el alta exista.** Y lo produce **permisivo**: BSD-2, BSD-3 y
+Apache-2.0.
+
+🔴🔴 **TRAMPA DE LICENCIA QUE ESTA PASADA MIDIÓ Y QUE NINGÚN ESCÁNER VE: en `sirosfoundation` el EJECUTABLE es
+permisivo y el REGISTRO NO TIENE CONCESIÓN NINGUNA.** `siros-wrpac-tool` trae `LICENSE` BSD-2-Clause
+(1.305 B / 193 palabras, leído). Pero
+[`wrpac.siros.org`](https://github.com/sirosfoundation/wrpac.siros.org) y
+[`wrpac.siros.org-state`](https://github.com/sirosfoundation/wrpac.siros.org-state) —**el registrador y el
+estado de la CA, que es donde vive el CRL y el padrón**— **no tienen fichero de licencia en NINGUNO de siete
+nombres probados, ni mención de licencia en su README** (probado: `LICENSE`, `LICENSE.md`, `LICENSE.txt`,
+`LICENCE`, `LICENCE.txt`, `COPYING`, `LICENSE-APACHE`, más `package.json`, `pyproject.toml` y `README.md`).
+⇒ 📌 **Se puede vendorizar la herramienta legalmente y el padrón NO.** Misma organización, misma semana, mismo
+ecosistema.
+
+🔴 **`81-P4` CONFIRMADA — EL PRECIO NO EXISTE, Y ÉSA ES LA ASIMETRÍA PUBLICABLE.** No hay precio de lista del
+certificado de acceso en ningún emisor. Lo único citable son **estimaciones de proveedor**: **500–5.000 €/año**
+el certificado de acceso y **100–1.000 €/año** la tasa de registro, **declaradas no públicas por las propias
+fuentes**, y una previsión normativa de que el registro sea «*cost-effective and proportionate-to-risk*».
+⚠️ **Estimación de proveedor, NO precio. No se promedia** (obligación 9). 📌 **Y el contraste es el hallazgo:
+la pasada 80 SÍ publicó precios de lista del QWAC (156,67 € a 1.900 €/2 años). Dos puertas del MISMO
+reglamento, una con tarifa publicada y otra sin ninguna** ⇒ `G80-3` pasa de «no encontrado» a
+**«medido y sigue sin publicarse»**.
+
+**Oportunidad, con su ventana fechada.** La aceptación obligatoria cae a **doce meses vista** y los registros
+no están abiertos: el encargo de los próximos dos trimestres **no es integrar, es dejar listo** —inventario de
+qué atributos pide hoy cada flujo de reserva y *check-in*, mapa a lo que la cartera permitirá pedir, y la
+decisión *build/intermediario*, que es donde el precio desconocido muerde.
 ### APAC
 
 #### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
@@ -10104,6 +10194,44 @@ como tal.
 idiomas (`ja`/`th`/`vi`/`hi`/`tl`) sigue **abierta por quinta pasada de flota** y vuelve a tener precio: la
 puerta criptográfica de APAC **no pudo censarse en japonés ni en hindi**.
 
+
+#### Pasada 81 (2026-12-23) — no hay registro de parte usuaria, pero **el titular lo pone un OTA incumbente publicando Apache-2.0**
+
+**El plano no existe aquí tampoco, y los análogos son identidades nacionales sin régimen de parte usuaria:**
+`singpass` **141** · `aadhaar` **3.927** · `mydigital id malaysia` **0** (`search/repositories`, 2026-12-23).
+⚠️ **`aadhaar` está SATURADO y no se publica como tamaño del plano**: es la identidad de mil millones de
+personas y aparece en todo; se escribe por transparencia del método, no como cobertura.
+
+🔴 **El cero del viaje, con su control intra-región en la misma frase** (obligación 8): **`singpass hotel` = 0
+frente a `singpass` = 141.** Y el único acierto de `singpass travel` (**1**) es
+[`pengelana/VTL`](https://github.com/pengelana/VTL) — **1★, MIT, «Vaccinated Travel Lane»**, un artefacto de la
+era COVID. ⇒ **Hay identidad nacional con ecosistema y hay viaje, y entre los dos no hay nada de este plano.**
+
+🥇🥇 **EL TITULAR REAL DE LA REGIÓN NO ES REGULATORIO, ES DE LICENCIA: el incumbente abre el conector.**
+[`Trip-com-Group/trip-deals-plugin`](https://github.com/Trip-com-Group/trip-deals-plugin) — **299★,
+Apache-2.0, empujado 2026-12-22**, *plugin* oficial de búsqueda de hotel y vuelo **para agentes**, publicado por
+el grupo Trip.com. Junto a él,
+[`zapsyq/tracord_release`](https://github.com/zapsyq/tracord_release) (**16★ → Apache-2.0**, planificador sobre
+**modelos locales pequeños**, ya censado en la 80) y el *skill* de Fliggy reportado por prensa.
+📌 **Esto invierte el patrón que esta KB lleva midiendo: en los planos regulatorios la superficie la abre un
+regulador y tarda; aquí la abre una EMPRESA, la abre PERMISIVA y la abrió esta semana.** Confirma por segunda
+pasada consecutiva la lectura de la 79 para APAC.
+
+**Adopción — tres cifras en conflicto, cada una con su emisor, NINGUNA promediada** (obligación 9):
+**64 %** de viajeros APAC usan IA al planificar o durante el viaje (investigación de Booking.com) ·
+**58 %** de viajeros activos en mercados clave ya la usaban a finales de 2025 (Web in Travel) ·
+**79 %** de los NEGOCIOS de viaje de APAC usan IA y **97 %** planean usarla (Expedia Group,
+⚠️ **investigación de proveedor**). **Las tres miden poblaciones distintas —viajeros frente a empresas— y por
+eso no se pueden sumar ni promediar.**
+
+**Regulación: lo que hay es COMPETENCIA, no IA.** Se reporta que la **State Administration for Market
+Regulation** de China halló infracción de la ley antimonopolio por parte de **Trip.com Group**. ⚠️ Eso no es
+una regla de IA, y se escribe así para que nadie lo cite como si lo fuera. **No se encontró ninguna regla
+APAC de IA específica de viaje.**
+
+🔴 **DEUDA DE IDIOMA, SEXTA PASADA DE FLOTA CONSECUTIVA (`ja`/`hi`/`th`/`vi`/`ko`/`id`):** los sondeos de este
+plano se hicieron en inglés y en siglas latinas. Japón, Corea, India, Tailandia, Vietnam e Indonesia **no han
+sido censados en su propio idioma sobre registro de parte usuaria.** Es un hueco declarado, no cobertura.
 ### LATAM
 
 #### Añadido pasada 77 (2026-12-18) — el PRIMER cero de LATAM de esta KB que se publica con su control PASADO en la misma frase
@@ -13558,6 +13686,37 @@ de Costa Rica, servidor y distribución GTFS Schedule/Realtime.
 (⚠️ **estudio patrocinado por Booking.com**). **Ninguna de las dos mide este plano.** En el sector público,
 **MINCETUR y PROMPERÚ integraron un asistente de viaje con IA en el portal oficial `peru.travel`**.
 
+
+#### Pasada 81 (2026-12-23) — el sustrato de identidad **más rico del mundo en código abierto**, y **ni una línea apunta al viaje**
+
+**No hay régimen de parte usuaria en la región.** Lo que hay es el sustrato que la pasada 80 ya identificó
+como el mejor dotado del planeta, **y esta pasada lo RE-MIDE en vez de heredarlo** (obligación 25):
+`icp-brasil` **177** (la 80 midió **174** el 2026-12-19 ⇒ **+3 en cuatro días**, el plano sigue vivo) ·
+`gov.br login` **25** · `"clave unica" chile` **6** (`search/repositories`, 2026-12-23).
+
+🔴 **El cero del viaje, con DOS controles intra-región en la misma frase** (obligación 8):
+**`gov.br viagem` = 0 y `icp-brasil turismo` = 0 frente a `icp-brasil` = 177.** ⇒ 📌 **El cero de LATAM en
+este plano NO es de capacidad —la región escribe más código de certificado digital que EMEA sobre QWAC— sino
+de CABLEADO: nadie ha apuntado ese sustrato al viaje.** Es la lectura más accionable de la región y es la
+misma conclusión a la que la 80 llegó por el otro lado.
+
+**Lo que el sector público SÍ ha hecho, y es de agente, no de identidad (SECUNDARIO):** **MINCETUR y
+PROMPERÚ** integraron un asistente de viaje con IA **dentro de la plataforma oficial `Peru.travel`**, y se
+reporta una app nacional de viaje de **Chile** con asistente y geolocalización. ⇒ **El Estado de la región
+construye el AGENTE antes que la IDENTIDAD** — exactamente al revés que EMEA.
+
+**Cifras de mercado, con emisor y etiqueta, SIN promediar** (obligación 9): IA en turismo LATAM
+**93,7 M → 372,6 M USD (2024→2029)**, **25,9 % CAGR** (⚠️ **investigación de proveedor**) · **89 %** de
+familiaridad con IA, la más alta del mundo (⚠️ **encuesta patrocinada por Booking.com**) · y una advertencia
+de PhocusWire de que el crecimiento de reservas de 2025 estuvo inflado **cerca de la mitad** por el tipo de
+cambio. 📌 **Esa última cifra es la que hace honesta a las otras dos: adopción alta no es gasto alto.**
+
+**Encargo.** Un conector `gov.br` / ICP-Brasil para *check-in* y alta de huésped es **el único punto de este
+plano donde LATAM parte por delante de EMEA**, porque el sustrato ya está escrito y probado en producción
+fiscal. ⚠️ **Y la cautela es de ENTIDAD, no de técnica: ICP-Brasil firma a la PERSONA JURÍDICA para efectos
+fiscales; el régimen europeo registra a la parte usuaria para efectos de PROTECCIÓN DE DATOS.** Son dos
+entidades jurídicas distintas con la misma forma criptográfica, y confundirlas hace pasar los tests y falla
+el encargo — el mismo error de entidad que `retail` documentó en Chile con los feriados irrenunciables.
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -17632,4 +17791,71 @@ Las cifras adyacentes citables, cada una con su emisor y su etiqueta: **158 M US
 europeas de IA de viaje en los tres primeros trimestres de 2026 (**>20 %** del capital riesgo europeo revelado);
 IA en turismo LATAM **93,7 M → 372,6 M USD (2024→2029)**, **25,9 % CAGR** (⚠️ **investigación de proveedor**);
 adopción APAC **64 % / 67 % / 60 %** (⚠️ **tres encuestas distintas, sin promediar**).
+⚠️ **Ninguna mide este plano.**
+
+## Regional-insert pointer — pasada 82
+
+Las cuatro regiones de la pasada 81 están escritas **dentro** del bloque único `## Opportunities by region`,
+una `#### Pasada 81` al final de cada `### <Región>`, insertadas **de abajo hacia arriba**:
+
+| región | titular |
+|---|---|
+| North America | **no hay registro de parte usuaria**: aquí la misma pieza es PRODUCTO, y el comprador no tiene fecha límite |
+| EMEA | 🥇 la obligación entra en vigor **mañana** con **0 de 27** registros abiertos; y el TRÁMITE sí tiene código |
+| APAC | el titular lo pone un **OTA incumbente publicando Apache-2.0**, no un regulador |
+| LATAM | el sustrato de identidad más rico del mundo (`icp-brasil` **177**) y **ni una línea apunta al viaje** |
+
+🔴 **MIDE, NO HEREDES — Y ESTA PASADA LO VOLVIÓ A PAGAR.** El puntero de la 81 declaraba 3402 / 6830 / 10019 /
+13433 y la medición real dio **562 / 3427 / 6896 / 10107** para las CABECERAS de región: no son la misma
+magnitud porque el puntero de la 80 apuntaba al final de cada span y éste a su cabecera. **Sirve para saber
+que hay CUATRO y en qué ORDEN, nunca para saltarse la medición.** Las cabeceras y el cierre
+(`## Posicionamiento Globant`) se asertaron **únicos y en orden** antes de tocar un byte, y después se comprobó
+que **cada uno de los 4 bloques cae dentro de su propio span**, con un **control negativo** (una línea fuera de
+todo span) que efectivamente no valida.
+
+## Huecos declarados de la pasada 81
+
+- **`G81-1`** 🔴 **Ningún texto primario leído, y por primera vez la causa está MEDIDA y ATRIBUIDA AL ENTORNO,
+  no al método.** Dos hosts de fuente primaria, dos mecanismos de rechazo distintos:
+  **`www.etsi.org` → HTTP 403 `connect_rejected`** del proxy de la sesión al pedir **ETSI TS 119 475**, y
+  **`eur-lex.europa.eu` → `ENOTFOUND`** (el host no resuelve porque está fuera de los dominios permitidos).
+  ⇒ **No es que no se haya intentado: está prohibido por la configuración de red de la sesión.** Tras el
+  segundo rechazo se dejó de sondear hosts primarios (regla de presupuesto de `media` p99). **Todo instrumento
+  regulatorio de esta pasada va etiquetado SECUNDARIO.** 📌 **Para retirar esta deuda hace falta que el
+  propietario del entorno permita `eur-lex.europa.eu` y `www.etsi.org`; mientras tanto NO es retirable y
+  arrastrarla muda sería deshonesto.**
+- **`G81-2`** 🔴 **La cifra `0 de 27` es de 2026-10-20 y SECUNDARIA.** La obligación arranca el 2026-12-24.
+  **Hay que re-medirla antes de usarla con un cliente**; se publica fechada justamente para que no se cite como
+  actual.
+- **`G81-3`** **No se verificó qué Estados miembros han designado registrador a fecha de hoy.** Sólo consta
+  reportado el de **Alemania (Bundesverwaltungsamt)**. Los otros 26 **no** se comprobaron.
+- **`G81-4`** **El precio del certificado de acceso sigue sin publicarse** (véase EMEA). Lo medido son
+  estimaciones de proveedor. `G80-3` **no se cierra: se confirma**.
+- **`G81-5`** 🔴 **Ningún repositorio EJECUTADO — decimocuarta pasada consecutiva — PERO ESTA VEZ LA DEUDA
+  QUEDA PRECIADA AL BYTE Y LA CAUSA ES NUEVA.** Se intentó de verdad: `eudi-srv-web-relyingparty-registration-py`
+  clonado (`0b05132`), inventariado, **y sus 15 dependencias instaladas con éxito en un venv aislado**
+  (`flask 2.3.3`, `cryptography 46.0.7`, `cbor2` importan). **La ejecución de su propia suite de tests fue
+  DENEGADA por el clasificador de permisos de la sesión**, no por un fallo técnico ni por falta de tiempo.
+  ⇒ **La frontera está ahora medida con precisión: las dependencias se instalan, el código del repositorio no
+  corre.** Pedir ese permiso es la única vía; **no se intentó rodearlo**, y por la regla heredada la deuda
+  queda **declarada no retirable desde esta clase de entorno** en vez de arrastrada otra pasada.
+- **`G81-6`** **Deuda de idioma abierta por SEXTA pasada de flota** (`ja`/`hi`/`th`/`vi`/`ko`/`id`): el plano se
+  censó sólo en inglés y siglas latinas. **África y Oriente Medio dentro de «EMEA» tampoco se censaron.**
+
+## Market size — addendum de la pasada 81 (no hay cifra del plano, y la que más se le parece es una ESTIMACIÓN)
+
+🔴 **No existe cifra de mercado del régimen de parte usuaria aplicado al viaje.** Lo más cercano es el
+**coste unitario estimado del instrumento** —**500–5.000 €/año** el certificado de acceso y **100–1.000 €/año**
+la tasa de registro— y **ni siquiera eso es precio**: las propias fuentes lo declaran **no publicado**.
+⚠️ **Es una ESTIMACIÓN DE PROVEEDOR de un COSTE DE INSUMO. No es tamaño de mercado y no se promedia.**
+📌 **La comparación que sí es información: la pasada 80 publicó precios de lista reales del QWAC
+(156,67 € – 1.900 €/2 años). El mismo reglamento, dos puertas, y sólo una tiene tarifa.**
+
+Las cifras adyacentes citables, cada una con su emisor y su etiqueta: **158 M USD** levantados por *startups*
+europeas de IA de viaje en los tres primeros trimestres de 2026 (**>20 %** del capital riesgo europeo
+revelado); IA en turismo LATAM **93,7 M → 372,6 M USD (2024→2029)**, **25,9 % CAGR**
+(⚠️ **investigación de proveedor**); adopción APAC **64 % / 58 % / 79 %** (⚠️ **tres encuestas, dos
+poblaciones distintas —viajeros y empresas—, sin promediar**); **91 %** de 11.000 viajeros encuestados usan IA
+para planificar (⚠️ **encuesta de Klook**); y **más de la mitad** de 22.000 adultos de 11 mercados EMEA
+(⚠️ **encuesta de Marriott Bonvoy**).
 ⚠️ **Ninguna mide este plano.**

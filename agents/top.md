@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -6037,3 +6037,117 @@ términos de uso que hay que llevar a la reunión, y está escrito en un sitio d
 - **`etias` = 84 y es subcadena de `ETIAssignment`.** Tres de los diez primeros son entregas de una asignatura
   («ETI Assignment»), y el primero por estrellas es `ETIA-Framework` (*Emotion-Aware Textual Influence
   Activation*). **Los ETIAS genuinos son 0–1★ y sin licencia.**
+
+## 2026-12-23 — pasada 81: la población obligada **no espera al registro**, y lo que esta pasada rompió fue su propio instrumento de licencias
+
+La pasada 80 nominó **la celda que faltaba del patrón 91: población obligada GRANDE y alta CERRADA**, con una
+pregunta falsable sellada antes de la primera búsqueda (`compose/predictions_pasada81.md`, prefijo
+`eaced1871400`, 6.420 B, commit `6b2ea08` a las 05:35:32Z): *¿una población obligada grande vence a un alta
+cerrada, o el alta cerrada domina?*
+
+🥇🥇🥇 **LA RESPUESTA ES QUE NO DOMINA EL ALTA: LA POBLACIÓN OBLIGADA ESCRIBE EL CÓDIGO DEL TRÁMITE ANTES DE QUE
+EL TRÁMITE EXISTA.** El régimen de parte usuaria de la EUDI Wallet **aplica desde mañana, 2026-12-24**, con
+**0 de 27** registros nacionales alcanzables (comprobación diaria reportada el 2026-10-20) — y **ya hay cuatro
+artefactos abiertos del alta**, los cuatro permisivos y los cuatro vivos.
+🔴 **Esto REFUTA `81-P1`**, que predijo código del protocolo y **cero** del trámite. Se refuta con dirección y
+con nombre, no se matiza.
+
+### Agentes y herramientas verificadas del plano — 11 repos, `git ls-remote` VIVO 15/15, controles negativos 3/3 MUERTOS
+
+| Repo | Licencia (leída por bytes) | ★ | Empujado | Qué hace | ¿Sirve a `travel`? |
+|---|---|---:|---|---|---|
+| [eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py](https://github.com/eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py) | **Apache-2.0** (11.357 B / 1.581 pal. / **1.414 operativas**, canónica) | 5 | 2026-12-18 | **Servicio de registro de parte usuaria de la propia Comisión** | 🥇 Sí — es el lado del alta, y es el de referencia |
+| [sirosfoundation/siros-wrpac-tool](https://github.com/sirosfoundation/siros-wrpac-tool) | **BSD-2-Clause** (1.305 B / 193 pal. / **186 operativas**) | 1 | 2026-12-18 | **CA de acceso Y registrador** de WRPAC/WRPRC | 🥇 Sí — el ciclo de vida completo del certificado |
+| [sirosfoundation/wrpac-ca-workflows](https://github.com/sirosfoundation/wrpac-ca-workflows) | **BSD-2-Clause** | 0 | 2026-12-15 | La CA de acceso **corriendo como GitHub Actions** | Sí — patrón de operación sin infraestructura propia |
+| [a-sit-plus/wallet-relying-party](https://github.com/a-sit-plus/wallet-relying-party) | **Apache-2.0** (11.358 B / 1.581 / **1.414**, canónica, rama `master`) | 5 | 2026-12-16 | Parte usuaria implementando **OpenID4VP 1.0** | 🥇 Sí — el lado que pide la credencial |
+| [chokonaira/eudi-trust](https://github.com/chokonaira/eudi-trust) | **Apache-2.0** (11.358 B / 1.581 / **1.414**, canónica) | 7 | 2026-12-20 | Comprueba **listas de confianza** y cadenas de certificado del EU | Sí — la validación que el verificador necesita |
+| [tripledownab/tessio-verifier](https://github.com/tripledownab/tessio-verifier) | 🔴 **«Apache-2.0» CON §§6, 8 y 9 ALTERADOS** (11.283 B / 1.572 / **1.407**) | 4 | 2026-12-22 | Verificador .NET del lado parte usuaria | ⚠️ Sí técnicamente — **pero véase la advertencia de licencia** |
+| [cre8/eudi-hub-monitor](https://github.com/cre8/eudi-hub-monitor) | **Apache-2.0** (11.355 B / 1.581 / **1.414**, canónica) | 0 | **2026-12-23** | **Rastreador y estadísticas del registro de transparencia** de partes usuarias | 🥇 Sí — es el *padrón* de quién está dado de alta |
+| [cre8/eudi-pcaf](https://github.com/cre8/eudi-pcaf) | **EUPL-1.2** (13.830 B / 2.234 pal.) ⚠️ copyleft europeo | 1 | 2026-12-20 | Tests de **conformidad funcional** de partes usuarias | Sí para VALIDAR; ⚠️ no para vendorizar |
+| [response200/etsi-ts-119-475-wrprc-schemas](https://github.com/response200/etsi-ts-119-475-wrprc-schemas) | **BSD-3-Clause** (⚠️ **la concesión NO está en `LICENSE*`**; la insignia es la única fuente) | 1 | 2026-04-02 | Esquemas JSON del **certificado de registro** según ETSI TS 119 475 | Sí — el contrato de datos del alta |
+| [gmb-eudi/go-eudi-rpcert](https://github.com/gmb-eudi/go-eudi-rpcert) | (no leída esta pasada) | — | — | Paquete Go de certificados de parte usuaria | Sí — cliente en Go |
+| [jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer](https://github.com/jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer) | 🔴 **SIN CONCESIÓN** (7 nombres de fichero probados + README: nada) | 0 | 2026-12-17 | Visor y export CSV del registro **alemán**, actualizado a diario | ⚠️ Útil como FUENTE, **no incorporable** |
+
+🔴🔴 **TRAMPA DE LICENCIA, MEDIDA, QUE NINGÚN ESCÁNER DE DEPENDENCIAS VE: en `sirosfoundation` el EJECUTABLE es
+BSD-2 y el PADRÓN NO TIENE CONCESIÓN NINGUNA.** `wrpac.siros.org` y `wrpac.siros.org-state` —el registrador y
+el estado de la CA, donde viven el CRL y la lista— **no tienen licencia en ninguno de siete nombres probados ni
+mención alguna en su README.** ⇒ **La herramienta se puede vendorizar; el padrón no.** Misma organización,
+misma semana.
+
+### 🥇🥇🥇 El hallazgo más caro de esta pasada es un DEFECTO PROPIO: mi lector de licencias **inventó un defecto en el verificador de referencia de la Comisión Europea**
+
+Esto se publica entero porque es lo único que hace auditable el resto de la tabla. Construyendo
+`compose/pasada81_invariante_licencia.py` para medir la constante de Apache-2.0, la **primera** versión
+concluyó que `eudi-srv-verifier-endpoint` —el verificador de referencia de la Comisión, **ya recomendado por
+esta KB en `repos/foundations.md:58`**— tenía **el §2 recortado: le faltaban `publicly display, publicly
+perform` de los derechos concedidos.** Habría sido el titular de la pasada.
+
+**Es FALSO.** Comprobado contra los bytes crudos: el fichero **sí contiene** `publicly display, publicly perform`
+(línea 57). El «hallazgo» era un artefacto de **tres defectos de una misma familia en mi propio instrumento**,
+cada uno con una respuesta errónea distinta:
+
+| # | defecto | consecuencia medida | lo cazó |
+|---:|---|---|---|
+| 1 | quitaba el aviso de copyright **por líneas** (`^\s*copyright.*$`) | el digest dependía del **AJUSTE DE LÍNEA**: en Apache §1 la frase «copyright notice that is included…» sobrevivía o no según dónde cayera el salto | la relectura de los bytes crudos |
+| 2 | las fronteras de sección estaban **ancladas a principio de línea** | un fichero reajustado a una línea **no tenía frontera** y el apéndice volvía a contar | el **control C7**, añadido para el defecto 1 |
+| 3 | `[^.]{0,80}` tras el año — **sobre el flujo aplanado NO QUEDAN PUNTOS** | se comía **80 caracteres del articulado**, y cuántos dependía de la **longitud del nombre del titular**: `mit_ru` y `mit_map` daban **153 palabras las dos y digests DISTINTOS** | el **control C10** |
+
+⇒ 📌 **`81-L1`, y es la lección más transferible de la pasada: un instrumento de digest «casi correcto» no se
+queda callado — FABRICA defectos de licencia en proyectos reales, y los fabrica contra el repositorio más
+institucional de la muestra.** Los tres defectos los cazaron **controles, no lecturas**: por eso el
+instrumento final lleva **11 controles, 4 de ellos negativos**, y por eso cada corrección trae el control que
+la haría fallar otra vez.
+
+### Lo que el instrumento ya arreglado SÍ sostiene — y una constante nueva, publicada con su normalizador
+
+**Apache-2.0: 7 de 9 ficheros colapsan a `c876a853e383` / 1.414 palabras operativas.** Los dos que no:
+
+- **`tessio-verifier` (1.407)** — **desviación de 7 palabras operativas y es REAL**: §6 pierde «reasonable and
+  customary use in»; §8 **AMPLÍA** la exclusión a «or consequential» damages; §9 se retitula de «Additional
+  Liability» a **«Support»** y su cuerpo pasa de «may choose to offer» a **«may accept»**.
+  ⚠️ **La insignia de GitHub dice `Apache-2.0` y el fichero no lo es del todo.**
+- **`eudi-srv-verifier-endpoint` (1.410)** — **inocuo**: le falta el **apéndice entero** («How to apply…»,
+  instrucciones, no términos) y sus marcadores de lista `(a)–(d)` del §4 no están al principio de línea.
+  **No toca la concesión.** La insignia acierta.
+
+🥇🥇 **`80-L3` QUEDA REFUTADA, Y DE FORMA ORDENADA:** la desviación **más pequeña** (1 palabra, `amadeus`, el
+hueco `[yyyy]` relleno) y la **más grande** (169 palabras, `verifier-endpoint`, apéndice suprimido) son las dos
+**INOCUAS**; la única que **toca la concesión** es la **intermedia** (9 palabras, `tessio`). ⇒ **En esta muestra
+la magnitud no es un predictor débil de la especie: está ANTICORRELACIONADA con la gravedad.** El discriminador
+correcto no es *cuánto* sino **dónde**: del `APPENDIX:` hacia abajo son instrucciones; los §§1–9 son términos.
+
+🔧 **Constante MIT bajo ESTE normalizador: 163 palabras operativas, 4 de 4 colapsan a `0cf21bdfd196`**
+(`travel-search-ru`, `travel-map-video`, `canada-conference-visa-skill` y `azure-ai-travel-agents`).
+⚠️ **La pasada 80 publicó 165 con el SUYO. No es una contradicción: es exactamente `80-L4` —una constante es
+propiedad del par (licencia, normalizador)— y por eso el número va siempre con el fichero que lo produce.**
+🥇 **Y el cuarto fichero es el que vale: Microsoft escribe `Copyright (c) Microsoft Corporation.` SIN AÑO, que es
+exactamente la especie que `retail` 63 documentó con `spatie` (allí costó 43 B de desviación). Aquí NO desvía
+nada, y no por un parche: el anclaje al cuerpo (`permission is hereby granted`) descarta el encabezado entero,
+así que la especie queda neutralizada POR CONSTRUCCIÓN y no por un caso especial.**
+
+🔴 **CUARTO DEFECTO PROPIO, de la familia `T256` de `financial`, y se publica igual que los otros tres:** un
+cuerpo **«404: Not Found»** de 14 B entró en el corpus como si fuera una licencia, y el instrumento presentó
+**dos** de esos ficheros como **«✅ COLAPSAN»** — estaban de acuerdo en ser una página de error. El fichero de
+Azure parecía no tener licencia y **sí la tiene, en `LICENSE.md`**. ⇒ El instrumento lleva ahora
+`_rechaza_si_no_es_licencia()` (cuerpos de error HTTP, HTML, y un mínimo de 50 palabras) con el control **C12**
+que lo prueba y el **C13** positivo que impide que rechace una licencia real. **13 controles, 5 negativos.**
+📌 **Cuatro defectos propios en un solo instrumento, en una sola pasada, y los cuatro de la misma familia:
+el instrumento daba una respuesta PLAUSIBLE cada vez.**
+
+### Agentes de viaje verificados esta semana (fuera del plano, pero es lo que un encargo usa)
+
+| Repo | Licencia | ★ | Empujado | Qué es |
+|---|---|---:|---|---|
+| [Azure-Samples/azure-ai-travel-agents](https://github.com/Azure-Samples/azure-ai-travel-agents) | **MIT** (1.140 B / 168 pal. / **163 operativas** ⇒ **colapsa**) ⚠️ **la concesión está en `LICENSE.md`, NO en `LICENSE`** | 485 | **2026-12-23** | Muestra empresarial multi-agente sobre MCP, desplegada en ACA |
+| [Trip-com-Group/trip-deals-plugin](https://github.com/Trip-com-Group/trip-deals-plugin) | **Apache-2.0** (11.358 / 1.581 / **1.414**, canónica) | 299 | 2026-12-22 | *Plugin* **oficial** de Trip.com de hotel y vuelo para agentes |
+| [AmadeusITGroup/amadeus-travel-toolkit](https://github.com/AmadeusITGroup/amadeus-travel-toolkit) | **Apache-2.0** (11.346 / 1.580 / **1.414** ⇒ **colapsa**: la única desviación es el hueco `[yyyy]` relleno con «2026 Amadeus IT Group») | 20 | 2026-12-16 | Mercado de *plugins* que lleva Amadeus a los agentes |
+| [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | **Apache-2.0** (11.357 / 1.581 / **1.414**, canónica) | 50 | 2026-12-17 | *Open Travel AI Platform* — orquestación de agentes de viaje |
+| [MissiaL/travel-search-ru](https://github.com/MissiaL/travel-search-ru) | **MIT** (1.064 / 168 / **163**) | 25 | 2026-12-12 | *Skill* de vuelos, tours, hoteles y excursiones en vivo |
+| [Yuwangzhi/canada-conference-visa-skill](https://github.com/Yuwangzhi/canada-conference-visa-skill) | **MIT** (1.098 / 169 / **163**) | 36 | 2026-12-19 | *Skill* de principio a fin del visado canadiense de conferencia |
+| [0xMomo-NGClubs/travel-map-video](https://github.com/0xMomo-NGClubs/travel-map-video) | **MIT** (1.063 / 168 / **163**) | 21 | 2026-12-02 | *Skill* que convierte itinerarios y fotos en vídeo de mapa |
+| [LC044/TrailSnap](https://github.com/LC044/TrailSnap) | 🔴 **AGPL-3.0** — copyleft **de red** | 983 | **2026-12-23** | Álbum de fotos de viaje con IA ⚠️ **no incorporable a un SaaS de cliente** |
+
+🥇 **Lectura de incumbentes, y es nueva:** **Amadeus (GDS) y Trip.com (OTA) publican ambos su conector de
+agente bajo Apache-2.0 canónica**, verificada palabra a palabra. 📌 **Hasta esta pasada el patrón de la KB era
+que la superficie de agente la abría un regulador tarde o un voluntario sin licencia. Aquí la abre el
+incumbente, la abre permisiva y la abrió esta semana.**

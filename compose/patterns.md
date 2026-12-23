@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -10122,3 +10122,105 @@ pocos o el alta es cerrada, **presupuestar construcción, no composición** — 
 **Su cota honesta.** Son cuatro puntos de dos industrias y una sola pasada. **Es una ley con denominador, no una
 ley con regresión.** La 81 debería buscar un plano donde la población obligada sea grande **y** el alta cerrada,
 que es la celda que falta para separar las dos variables.
+
+## Receta 191 — Dejar a un hotelero o aerolínea europea **listo para aceptar cartera**, cuando el registro de su Estado todavía no abre
+
+**Encargo real y fechado.** El régimen de parte usuaria aplica desde el **2026-12-24** y la aceptación es
+obligatoria para partes usuarias reguladas **un año después**. A 2026-10-20 se reportaban **0 de 27** API de
+registro nacional alcanzables. ⇒ **No se puede integrar contra un registro que no existe. Sí se puede llegar al
+día 1 con todo lo que no depende de él**, que es la mayor parte del trabajo.
+
+**Lo que se monta, con repos verificados vivos y licencia leída por bytes:**
+
+1. **Inventario de atributos, antes de una línea de código.** Recorrer cada flujo del cliente (reserva,
+   *check-in*, alquiler de coche, acceso a *lounge*, venta de alcohol a bordo) y anotar **qué dato de identidad
+   se pide hoy y por qué finalidad**. Es el insumo exacto del **certificado de registro**, que declara *qué
+   puede pedir* la parte usuaria. Esquema contra el que validarlo:
+   [`response200/etsi-ts-119-475-wrprc-schemas`](https://github.com/response200/etsi-ts-119-475-wrprc-schemas)
+   (**BSD-3-Clause**, ETSI TS 119 475). ⚠️ **Casi siempre se descubre que se pide de más**, y pedir de más es
+   justamente lo que el certificado de registro impide.
+2. **El lado que pide la credencial**, en desarrollo desde ya:
+   [`a-sit-plus/wallet-relying-party`](https://github.com/a-sit-plus/wallet-relying-party)
+   (**Apache-2.0 canónica**, OpenID4VP 1.0, rama `master`) o el verificador de referencia de la Comisión,
+   [`eudi-srv-verifier-endpoint`](https://github.com/eu-digital-identity-wallet/eudi-srv-verifier-endpoint)
+   (**Apache-2.0 sin apéndice — desviación verificada INOCUA**).
+3. **La validación de confianza**, que el día 1 hace falta sí o sí:
+   [`chokonaira/eudi-trust`](https://github.com/chokonaira/eudi-trust) (**Apache-2.0 canónica**) para listas de
+   confianza y cadenas de certificado.
+4. **El portal de alta**, de marca blanca, sobre el esqueleto de la propia Comisión:
+   [`eudi-srv-web-relyingparty-registration-py`](https://github.com/eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py)
+   (**Apache-2.0 canónica**; Flask + MySQL + EJBCA). Sirve para **ensayar el alta** y para que el cliente vea el
+   formulario antes de que su Estado lo publique.
+5. **Vigilancia del padrón y de la caducidad**, con la pieza que apareció esta misma semana:
+   [`cre8/eudi-hub-monitor`](https://github.com/cre8/eudi-hub-monitor) (**Apache-2.0 canónica**, empujado
+   2026-12-23) y [`sirosfoundation/siros-wrpac-tool`](https://github.com/sirosfoundation/siros-wrpac-tool)
+   (**BSD-2-Clause**) para el ciclo de vida del certificado.
+6. **Conformidad, al final y sin vendorizar:**
+   [`cre8/eudi-pcaf`](https://github.com/cre8/eudi-pcaf) ⚠️ **EUPL-1.2** — **úsese como banco de pruebas
+   externo; no se incorpora al entregable.**
+
+🔴 **Las tres cosas que esta receta NO promete, dichas por delante:**
+- **No hay precio.** Las estimaciones de proveedor son **500–5.000 €/año** (certificado de acceso) y
+  **100–1.000 €/año** (registro), **y las propias fuentes las declaran no publicadas**. La decisión
+  *certificado propio frente a intermediario* **no se puede cerrar con número** todavía.
+- **No se sabe si el Estado del cliente tiene registrador.** Sólo consta reportado el de **Alemania
+  (Bundesverwaltungsamt)**. **Primera llamada de cualquier propuesta.**
+- **El padrón no es incorporable.** `wrpac.siros.org`, `wrpac.siros.org-state` y el visor alemán **no tienen
+  concesión ninguna**: se consultan, no se vendorizan.
+
+## Receta 192 — Auditar la licencia de un entregable de viaje, con el instrumento que esta pasada tuvo que arreglar cuatro veces
+
+**Para qué.** Porque esta pasada demuestra que **la insignia identifica la familia y es ciega a la edición**, y
+que **un lector de bytes mal hecho inventa defectos en proyectos reales**. Las dos cosas a la vez.
+
+```
+# 1) EXISTENCIA — nunca con curl -sI (devuelve 200 para repos inexistentes, T256)
+git ls-remote --exit-code -h https://github.com/<owner>/<repo> >/dev/null && echo VIVO
+
+# 2) LOCALIZAR LA CONCESIÓN — 7 nombres x 2 ramas, y package.json/pyproject.toml
+#    (medido: Microsoft la pone en LICENSE.md; ETSI-schemas, en ninguno)
+for br in main master; do for f in LICENSE LICENSE.md LICENSE.txt LICENCE \
+  LICENCE.txt COPYING LICENSE-APACHE package.json pyproject.toml; do
+  curl -s -o /tmp/l -w "$br/$f %{http_code}\n" \
+    https://raw.githubusercontent.com/<owner>/<repo>/$br/$f; done; done
+
+# 3) LEER LOS TERMINOS, no los bytes del fichero entero
+python3 -I compose/pasada81_invariante_licencia.py /tmp/l
+```
+
+**Cómo se lee la salida:**
+
+| salida | significado | qué hacer |
+|---|---|---|
+| **colapsa** con el grupo (`1.414` Apache / `163` MIT) | la familia es la que dice la insignia **y no hay edición** | adelante |
+| **`⚠️ SOLO`** con desviación **grande** | probablemente **apéndice** (instrucciones) | **leer §§1–9 igualmente**, suele ser inocuo |
+| **`⚠️ SOLO`** con desviación **pequeña** | 🔴 **la más peligrosa**: cabe entera en los §§ operativos | **diff contra la canónica, cláusula a cláusula** |
+| **`🔴 NO ES UNA LICENCIA`** | cuerpo de error HTTP o HTML | **volver a descargar**: el fichero probablemente existe con otro nombre |
+| **nada en 10 rutas** | 🔴 **sin concesión** | **consultable, NO incorporable** |
+
+⚠️ **Y la regla que hace honesto al instrumento: un número sin su normalizador no vale nada** (`80-L4`). MIT da
+**165** con el normalizador de la pasada 80 y **163** con el de la 81. **Las dos son correctas y no son
+comparables.**
+
+## Patrón 92 — **La población obligada escribe el trámite antes de que el trámite exista**
+
+**Enunciado.** Cuando una norma obliga a **muchísimas** entidades a cruzar una puerta administrativa, el código
+abierto del **trámite** aparece **antes** de que la administración abra la ventanilla — y aparece **permisivo**.
+El alta cerrada **retrasa la ventanilla, no el código**.
+
+**Los cuatro puntos del cuadro (obligados × apertura del alta), ya completo:**
+
+| | alta **ABIERTA** | alta **CERRADA** |
+|---|---|---|
+| **pocos obligados** | puerta contractual, pasada 79: escribe **la persona física** | puerta de `travel` (ETIAS Carrier Interface): **0 repositorios** |
+| **MUCHOS obligados** | certificado fiscal brasileño, pasada 80: **196 / 177 repos** | 🥇 **ESTA CELDA, pasada 81: 4 artefactos del alta, los 4 permisivos, con 0 de 27 ventanillas abiertas** |
+
+⇒ **La pregunta falsable de la 80 —¿vence la población obligada o domina el alta cerrada?— se responde: VENCE
+LA POBLACIÓN OBLIGADA, y vence por anticipación.** Confirma `80-L2` (el rendimiento sigue al tamaño de la
+población obligada) **y refuta `81-P1`** (que predijo código del protocolo y cero del trámite).
+
+**Consecuencia operativa, que es lo que hace útil al patrón:** ante una norma nueva con población obligada
+grande, **buscar el código del trámite ANTES de buscar el del protocolo** y **antes de que la ventanilla
+abra** — porque va a estar ahí, y porque quien lo escribió primero suele ser quien define el formato de hecho.
+⚠️ **Y mírese quién lo escribe: aquí las 4 piezas del alta son de 2 organizaciones, y la mitad del censo de la
+sigla (`wrpac`) es ruido de otro dominio.** El patrón predice **existencia**, no **masa**.
