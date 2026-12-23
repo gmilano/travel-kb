@@ -14,6 +14,30 @@ updated: 2026-12-23
 
 
 
+## 2026-12-23 — pasada 82: el agente de viaje mejor recomendado por el buscador no tiene licencia, y el incumbente que SÍ la tiene es Alibaba
+
+**Nuevo esta semana, verificado fila a fila** (existencia por `git ls-remote`, licencia leída del blob):
+
+| Agente | Licencia | ★ | push | Nota |
+|---|---|---|---|---|
+| [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | **MIT** (1.070 B) | 1.318 | 2026-11-30 | 🥇 **Tercer incumbente permisivo** del canal, tras Amadeus y Trip.com (pasada 81). Skill de Fliggy |
+| [Danceiny/gotry](https://github.com/Danceiny/gotry) | **MIT** (1.073 B) | 281 | **2026-12-23** | Push el día mismo de esta pasada |
+| [zero-to-mastery/travel-guide](https://github.com/zero-to-mastery/travel-guide) | **MIT** (1.072 B) | 120 | 2026-12-16 | Skill de planificación |
+| [Trunks820/Yuntu](https://github.com/Trunks820/Yuntu) | **MIT** (1.066 B) | 54 | 2026-11-23 | Scheduling determinista de rutas |
+| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **NOASSERTION** | 36 | 2026-04-02 | Sin concesión |
+
+🔴 **LA FILA QUE NO SE PUBLICA Y POR QUÉ.** `yealexchen/flyai` fue la recomendación **número 1** del
+buscador, presentada como «fully open source under the MIT license». Medido: **vivo por `ls-remote`**
+(HEAD `214bfcc`), **HTTP 422 en `search/repositories`**, **sin fichero de concesión en 10 rutas × 2
+ramas**, `package.json` **sin campo `license` y con `"private": true`**, y su dependencia declarada
+—`anthropics/model-context-protocol`— **MUERTA**. ⇒ **Su licencia es una frase de prosa contradicha por
+su propio metadato.** Confirma la ley de la pasada 75 y añade el agravante: **`private: true` no es
+silencio, es la señal contraria.**
+
+⚠️ **`pydevcasts/travelai`, servido por un agregador de "awesome lists", dio MUERTO por `ls-remote`.**
+**Un 404 no es un hallazgo**, y el agregador no lo sabe.
+
+
 ## 2026-12-23 — pasada 81: la obligación europea arranca MAÑANA, y el código del trámite ya estaba escrito antes que el trámite
 
 **Lo nuevo de esta semana, en orden de adoptabilidad.** Todos verificados vivos por `git ls-remote`; licencias

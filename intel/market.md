@@ -3454,6 +3454,36 @@ recomendación legislativa de la Casa Blanca de **marzo de 2026** hacia un marco
 atención de los reguladores a la **discriminación en precio, asignación de asiento y prioridad de atención**.
 Google llevó la **reserva hotelera agéntica a pruebas en vivo en EE. UU. en agosto de 2026**. Deloitte reporta
 que el uso de IA generativa en planificación de viaje **se triplicó entre 2023 y 2025**.
+#### Pasada 82 (2026-12-23) — no hay figura de intermediario porque **no hay puerta**: aquí el intermediario es un PRODUCTO que ya opera, y se llama Google
+
+**No existe en NA un régimen de parte usuaria ni, por tanto, la figura jurídica del intermediario.** Lo
+que existe es su equivalente comercial **ya en producción**: Skift reporta (⚠️ prensa sectorial,
+**SECUNDARIO**) que la reserva agentic de hoteles de Google **mantiene al hotel o a la OTA como
+*merchant of record*** y le transfiere sólo nombre, pago, ocupación y propiedad, **quedándose la
+conversación**. ⇒ **Mismo papel estructural que el intermediario EUDI —cruzar la puerta en nombre de
+otro— pero sin norma, sin certificado y sin fecha límite.**
+
+**Cero regional CON su control intra-región en la misma frase** (obligación 7): `singapore avs agent`
+**0** y `travel agent accreditation` **0** frente a **`mdl iso 18013-5` 23** y
+`mobile driving license verifier` **4** ⇒ **la región sí tiene plano de identidad verificable (el mDL),
+lo que no tiene es la figura del intermediario**; el cero es de la FIGURA, no del canal.
+
+**Sustrato regulatorio, SECUNDARIO:** se reporta que las recomendaciones legislativas de la Casa Blanca
+de marzo de 2026 empujan **un estándar federal único**, lo que aligeraría el despliegue; y que los
+reguladores de NA y Europa escrutan la **decisión algorítmica de precios**. ⚠️ **Ninguna de las dos
+regula esta figura.**
+
+**Adopción (cada cifra con su emisor, NUNCA promediadas, obligación 8):** Deloitte, **«casi un cuarto»**
+de viajeros usa gen-AI para planificar y el uso **se triplicó de 2023 a 2025**; PwC, **60 %** de
+consumidores usará IA en su recorrido de reserva navideño y **41 %** para comparar precios;
+Phocuswright, **61 %** de ejecutivos experimenta o escala IA agentic y una proyección de conferencia de
+**15–50 % de billetes aéreos reservados por agentes en dos años** (⚠️ **proyección, no medición**).
+
+**Oportunidad Globant:** el encargo aquí **no es cumplimiento, es intermediación**. Quien quiera no
+depender de Google necesita su propia capa de *merchant of record* + agente, y eso se puede construir
+hoy sobre [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) (MIT, 1.318★) y
+[`Danceiny/gotry`](https://github.com/Danceiny/gotry) (MIT, 281★) **sin negociar un solo SDK cerrado**.
+
 ### EMEA
 
 #### Añadido pasada 77 (2026-12-18) — la región tiene a la vez al ADVERSARIO y al ECOSISTEMA, y el emisor de la norma escondió la norma
@@ -6983,6 +7013,55 @@ reglamento, una con tarifa publicada y otra sin ninguna** ⇒ `G80-3` pasa de «
 no están abiertos: el encargo de los próximos dos trimestres **no es integrar, es dejar listo** —inventario de
 qué atributos pide hoy cada flujo de reserva y *check-in*, mapa a lo que la cartera permitirá pedir, y la
 decisión *build/intermediario*, que es donde el precio desconocido muerde.
+#### Pasada 82 (2026-12-23) — 🥇🥇🥇 la figura EXISTE, está en texto primario **leído por nosotros**, y **colapsa al obligado mientras multiplica el certificado por producto cartesiano**
+
+**Primera vez en nueve pasadas que esta KB lee un texto primario del plano, y la vía no fue el
+buscador.** `eur-lex.europa.eu`, `www.etsi.org`, `eudi.dev` y `eu-digital-identity-wallet.github.io`
+**no resuelven desde esta sesión**. El ARF **sí se obtuvo**, porque es markdown dentro de un
+repositorio git: `clone --filter=blob:none --no-checkout` de
+[`eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework`](https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework),
+commit **`456dbca`** de **2026-11-30**, fichero `docs/main/06-trust-model.md`, **178.584 B**.
+📌 **El canal que retira la deuda de fuente primaria era `git`, no HTTP.**
+
+**Las dos frases, verbatim, de la misma sección §6.6.5:**
+
+> «an intermediated Relying Party using the services of an intermediary **will not need an access
+> certificate**.»
+
+> «if an intermediary has 100 Relying Party Instances and 1000 customers (intermediated Relying
+> Parties), it will need to request and manage **100.000 access certificates**.»
+
+⇒ **El obligado pasa de 1 certificado a 0; el intermediario pasa de 1 a N×M.** La población obligada
+**colapsa** y la de certificados **explota**. ⚠️ **El documento escribe `100.000` a la europea dentro de
+un texto en inglés: leerlo como decimal da «cien» y yerra por 1.000×.**
+
+**Las obligaciones, también primarias** (`annex-2.02`, **395.810 B**, Topic 52 «Relying Party
+intermediaries»): **`RPI_01`** el intermediario **SHALL** registrarse como parte usuaria declarando que
+actúa como intermediario; **`RPI_03`** SHALL asegurar que cada parte intermediada esté registrada en su
+Estado miembro; **`RPI_04`** el registrador SHALL obtener **prueba legalmente válida** de la relación;
+**`RPI_05`**/**`RPI_06`** la parte intermediada indica **qué certificado de registro** debe incluirse y
+el intermediario SHALL usar **su propio certificado de acceso** con la asociación (`Reg_34a`).
+La asociación proviene de **CIR 2025/848, Anexo IV, punto 3(k)** (⚠️ **citado DENTRO del ARF**: el
+reglamento en sí **no** se leyó).
+
+**Riesgo concentrado, con la frase del propio ARF:** si la autoridad de certificados del intermediario
+**queda suspendida o cancelada**, las partes intermediadas **no pueden pedir atributos aunque su
+registro siga válido**. ⇒ **punto único de fallo contractual.**
+
+**Y el código del trámite NO desapareció con el colapso: es la semana más activa del plano.** Nueve
+repos con push en 7 días, ocho permisivos (ver `repos/trending.md` de esta pasada), encabezados por
+[`procivis/one-core`](https://github.com/procivis/one-core) (Apache-2.0, 163★), **que ya tipa el campo**.
+**Cero regional con control** (obligación 7): `eudi intermediary` **0** frente a **`eudi wallet` 288** y
+`wallet relying party` **29** ⇒ el cero es del NOMBRE del concepto, no del plano.
+
+**Marco AI Act, SECUNDARIO:** deberes de transparencia (etiquetar contenido generado, avisar de
+chatbot) **en vigor desde agosto de 2026**, multas de hasta **3 % del volumen global**, y la mayoría de
+empresas de viaje califican como **«deployers»**, no desarrolladores.
+
+**Oportunidad Globant:** el encargo deja de ser «sacar el certificado» y pasa a ser **gestión de ciclo
+de vida de 10⁵ certificados** —emisión, rotación, revocación, asociación masiva—, que es **PKI a escala,
+no ventanilla**. Es el encargo mejor pagado y peor cubierto del plano.
+
 ### APAC
 
 #### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
@@ -10232,6 +10311,40 @@ APAC de IA específica de viaje.**
 🔴 **DEUDA DE IDIOMA, SEXTA PASADA DE FLOTA CONSECUTIVA (`ja`/`hi`/`th`/`vi`/`ko`/`id`):** los sondeos de este
 plano se hicieron en inglés y en siglas latinas. Japón, Corea, India, Tailandia, Vietnam e Indonesia **no han
 sido censados en su propio idioma sobre registro de parte usuaria.** Es un hueco declarado, no cobertura.
+#### Pasada 82 (2026-12-23) — la celda **NO está vacía**: APAC es la única región con intermediario designado OBLIGATORIO ya en vigor, y el incumbente permisivo también es de aquí
+
+🔴 **CORRECCIÓN A MI PROPIA EXPECTATIVA: esta KB ya tenía el caso APAC medido y catalogado, y la
+nominación lo ignoraba.** `intel/trends.md:2826` (**Patrón 32**, `compose/patterns.md:4013`) registra
+que **Singapur exige desde el 2026-04-01 un agente reconocido por AVS** para el despacho de perros y
+gatos en la CAPQ de Changi, designado **antes** de que el animal vuele, con los dueños **legalmente
+excluidos** del Changi Airfreight Centre. ⇒ **APAC es la única región del censo donde el intermediario
+designado obligatorio YA OPERA, y lo hace sin cartera digital ni certificado: por norma sectorial.**
+
+**Cero regional CON control intra-región en la misma frase** (obligación 7): `singapore avs agent`
+**0** frente a **`aadhaar travel` 10** y `k-eta korea` **2** ⇒ **la obligación existe y el código no**:
+cero artefactos abiertos para una barrera que lleva ocho meses en vigor. 📌 **Es el contraste más
+limpio de la pasada: EMEA tiene norma futura y nueve repos; APAC tiene norma vigente y cero.**
+
+**El incumbente permisivo es de esta región.** [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill)
+(**MIT**, 1.070 B leídos, **1.318★**, push 2026-11-30) es el skill de agente de **Fliggy (Alibaba)**:
+🥇 **tercer incumbente del canal que publica permisivo**, tras Amadeus y Trip.com (pasada 81) — **y los
+tres son OTA/GDS, ninguno regulador.**
+
+**Adopción (cada cifra con su emisor, SIN promediar, obligación 8):** Booking.com 2026, **44 % China** y
+**42 % India** usan chat de IA para inspiración; Criteo (julio 2026), Japón **48 %** descubrimiento de
+destino y **45 %** planificación; Expedia Group, **79 %** de negocios de viaje APAC ya usa IA y **97 %**
+planea usarla. ⚠️ **Tres emisores, tres poblaciones distintas —viajeros de dos países y empresas—: no
+se promedian.** **Singapore Airlines** se reporta como la primera aerolínea grande con acuerdo con
+OpenAI (⚠️ SECUNDARIO).
+
+**Hueco honesto:** 🔴 **no se censó en `ja`/`hi`/`th`/`vi`/`ko`/`id`** — **séptima pasada de flota con
+esta deuda abierta**, y aquí tendría precio: la barrera vigente es de Singapur y su documentación
+operativa es local.
+
+**Oportunidad Globant:** una barrera obligatoria con cero código abierto y ocho meses de vigencia es
+**la definición de hueco adoptable**. El primer agente que automatice la designación del agente AVS
+define el formato de hecho, exactamente como el patrón 92 predice.
+
 ### LATAM
 
 #### Añadido pasada 77 (2026-12-18) — el PRIMER cero de LATAM de esta KB que se publica con su control PASADO en la misma frase
@@ -13717,6 +13830,37 @@ fiscal. ⚠️ **Y la cautela es de ENTIDAD, no de técnica: ICP-Brasil firma a 
 fiscales; el régimen europeo registra a la parte usuaria para efectos de PROTECCIÓN DE DATOS.** Son dos
 entidades jurídicas distintas con la misma forma criptográfica, y confundirlas hace pasar los tests y falla
 el encargo — el mismo error de entidad que `retail` documentó en Chile con los feriados irrenunciables.
+#### Pasada 82 (2026-12-23) — el sustrato sigue siendo el más rico del mundo, **y sigue sin apuntar al viaje**: re-medido, no heredado, y esta vez el número NO se movió
+
+**No hay régimen de parte usuaria ni figura de intermediario en la región.** El sustrato se **re-mide**
+(obligación 25, prohibido heredar): `icp-brasil` **177** · `gov.br login` **25**
+(`search/repositories`, 2026-12-23). ⚠️ **La pasada 81 midió `icp-brasil` = 177 el mismo día; cuatro
+días antes la 80 midió 174.** ⇒ **El +3 era real y el 0 de hoy también: el plano crece, pero no todos
+los días.** 📌 **Publicar «+3 en cuatro días» como tasa habría sido una extrapolación de dos puntos.**
+
+**Cero regional CON control intra-región en la misma frase** (obligación 7): `eudi intermediary` **0** y
+`travel agent accreditation` **0** frente a **`icp-brasil` 177** ⇒ **cuarta pasada consecutiva con el
+mismo veredicto, y es el más informativo de la KB: la región con más código de identidad del planeta no
+tiene UNA línea que conecte ese código con el viaje.**
+
+**Regulación, SECUNDARIO:** ningún país de la región tiene régimen de IA plenamente armonizado;
+**Perú** es el más avanzado (ley marco con reglamento de septiembre de 2025, enfoque por riesgo al
+estilo del AI Act); **Brasil** tiene estatuto **pendiente** y avanza hacia reguladores sectoriales.
+⚠️ **Ninguna regula esta figura.**
+
+**Actividad estatal de producto (SECUNDARIO, fechas reportadas):** formación en IA de **Embratur**
+(marzo 2026), asistente oficial de **Peru.Travel** (abril 2026), plataforma de planificación de
+**Argentina** (11 de mayo de 2026), app de **Chile** con IA (septiembre 2026).
+
+**Cifras de mercado:** IA en turismo LATAM **93,7 M → 372,6 M USD (2024→2029)**, **25,9 % CAGR**, con
+**Brasil ~120,2 M** y **México ~107,3 M** (⚠️ **investigación de un solo proveedor**). Phocuswright
+matiza que la capa humana es donde la IA rinde primero en la región, que **Brasil creció en casi toda
+métrica que no sea divisa** y que **México sigue siendo el mayor mercado pero su ventaja se estrecha**.
+⚠️ **Ninguna mide este plano.**
+
+**Oportunidad Globant:** el arbitraje sigue abierto y sin tomar por cuarta pasada — **177 repositorios
+de identidad y cero puentes al viaje**. El puente es un encargo pequeño con un sustrato enorme debajo.
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -17859,3 +18003,78 @@ poblaciones distintas —viajeros y empresas—, sin promediar**); **91 %** de 1
 para planificar (⚠️ **encuesta de Klook**); y **más de la mitad** de 22.000 adultos de 11 mercados EMEA
 (⚠️ **encuesta de Marriott Bonvoy**).
 ⚠️ **Ninguna mide este plano.**
+
+## Regional-insert pointer — pasada 83
+
+Las cuatro regiones de la pasada 82 están escritas **dentro** del bloque único
+`## Opportunities by region`, una `#### Pasada 82 (2026-12-23)` al final de cada `### <Región>`,
+insertadas **de abajo hacia arriba**:
+
+| región | titular |
+|---|---|
+| North America | no hay figura porque no hay puerta: **el intermediario ya es PRODUCTO y se llama Google** |
+| EMEA | 🥇 la figura existe en **texto primario leído por nosotros** y **colapsa al obligado multiplicando el certificado 100×1.000** |
+| APAC | 🥇 **la única región con intermediario obligatorio YA VIGENTE** (Singapur/AVS) **y cero código abierto** |
+| LATAM | sustrato más rico del mundo (`icp-brasil` **177**), **cuarta pasada sin una línea hacia el viaje** |
+
+🔴 **MIDE, NO HEREDES — Y SE VOLVIÓ A PAGAR.** El puntero de la 82 declaraba cabeceras en
+**562 / 3427 / 6896 / 10107**; la medición real de esta pasada dio **562 / 3457 / 6986 / 10235**
+(sólo North America coincidió). **Sirve para saber que hay CUATRO y en qué ORDEN, nunca para saltarse
+la medición.** Las cuatro cabeceras y el cierre `## Posicionamiento Globant` se asertaron **únicas**
+(`len(idx)==1`) **antes de tocar un byte**, y después se comprobó que **cada uno de los 4 bloques cae
+dentro de su propio span**, con un **control negativo** (línea fuera de todo span) que no valida.
+✅ **VERDE 4/4.** ⚠️ **No se reprodujo aquí la trampa de `healthcare` (dos `### North America`): en esta
+KB las cuatro cabeceras son únicas, y se midió en vez de suponerlo.**
+
+## Huecos declarados de la pasada 82
+
+- **`G82-1`** 🟢🔴 **LA DEUDA DE FUENTE PRIMARIA SE RETIRA A MEDIAS, Y POR UN CANAL NUEVO.** Por primera
+  vez en nueve pasadas **se leyó texto primario**: el ARF, commit **`456dbca`** (2026-11-30),
+  `docs/main/06-trust-model.md` (**178.584 B**) y `annex-2.02` (**395.810 B**), obtenidos con
+  `git clone --filter=blob:none --no-checkout` del repositorio oficial. 📌 **El canal era `git`, no
+  HTTP: el documento es markdown versionado.** 🔴 **Lo que sigue SIN leer es el articulado**:
+  `eur-lex.europa.eu`, `www.etsi.org`, `eudi.dev` y `eu-digital-identity-wallet.github.io`
+  **no resuelven desde esta sesión** (dos intentos, `ENOTFOUND`; se dejó de sondear por la regla de
+  presupuesto). **CIR 2025/848 Anexo IV 3(k) y CIR 2026/1730 van citados como SECUNDARIOS: se leyeron
+  DENTRO del ARF, no en el Diario Oficial.** **Para cerrarlo hace falta que el propietario del entorno
+  permita esos hosts.**
+- **`G82-2`** **No se verificó qué Estados miembros tienen registrador en vivo hoy.** `G81-3` **no se
+  cierra: se confirma.** La obligación arrancó el **2026-12-24** (mañana respecto de la 81, **ayer**
+  respecto de esta pasada) y **no se re-midió el `0 de 27`**, que sigue siendo dato de 2026-10-20.
+- **`G82-3`** **El precio del certificado de acceso sigue sin publicarse.** `G80-3` y `G81-4` **se
+  confirman por tercera vez.** Y ahora **importa 100.000 veces más**: sin precio unitario no se puede
+  cotizar el producto cartesiano del patrón 93.
+- **`G82-4`** 🔴 **Deuda de idioma, SÉPTIMA pasada de flota** (`ja`/`hi`/`th`/`vi`/`ko`/`id`), y aquí
+  tiene precio medible: **la única barrera de intermediario VIGENTE del censo es de Singapur**.
+  **África y Oriente Medio dentro de «EMEA» siguen sin censar.**
+- **`G82-5`** 🔴 **Ningún repositorio de terceros EJECUTADO — decimoquinta pasada.** `82-P7` se selló
+  como perdible y **no se perdió**. **No se volvió a intentar** porque `G81-5` dejó medido que el
+  clasificador de permisos deniega la ejecución; **repetirlo para volver a declararlo sería gasto.**
+  **Se leyeron bytes y árboles; leer no es ejecutar.**
+- **`G82-6`** **El `usesIntermediary` de `eudi-dev/eudi-dev` (Go) no se leyó**, sólo se localizó su
+  ruta. Se leyó el de `procivis/one-core` (Rust). **Dos implementaciones, una leída.**
+- **`G82-7`** **No se midió si QloApps (OSL-3.0) tiene excepción de licencia para módulos**, que es la
+  pregunta que decide si un encargo hotelero puede partir de ahí sin abrir su fuente.
+
+## Market size — addendum de la pasada 82 (sigue sin haber cifra del plano, y ahora se sabe POR QUÉ no la habrá)
+
+🔴 **No existe cifra de mercado del intermediario de parte usuaria.** Y esta pasada añade la razón
+estructural, que es información: **la figura es invisible por diseño normativo** —el ARF prohíbe a la
+cartera mostrar el nombre comercial del intermediario al usuario— ⇒ **no hay marca, no hay categoría de
+consumo y por tanto no hay analista midiéndola.** 📌 **Un mercado que la norma obliga a ocultar no
+produce cifra de mercado: eso no es un hueco de la sonda, es una propiedad del mercado.**
+
+Lo único cuantificado del plano es **el volumen de instrumento**, y viene del propio ARF:
+**100 × 1.000 = 100.000 certificados** por intermediario de tamaño medio. ⚠️ **Es un VOLUMEN DE
+ARTEFACTO, no un tamaño de mercado, y sin precio unitario (`G82-3`) no se convierte en dinero.**
+
+Las cifras adyacentes citables, cada una con su emisor y su etiqueta, **nunca promediadas**
+(obligación 8): **158 M USD** levantados por *startups* europeas de IA de viaje en los tres primeros
+trimestres de 2026 (**>20 %** del capital riesgo europeo revelado); IA en turismo LATAM
+**93,7 M → 372,6 M USD (2024→2029)**, **25,9 % CAGR**, Brasil **~120,2 M**, México **~107,3 M**
+(⚠️ **un solo proveedor**); adopción APAC **44 % China / 42 % India** (Booking.com), **48 % / 45 %**
+Japón (Criteo), **79 % de empresas** (Expedia Group) ⚠️ **tres emisores y dos poblaciones distintas**;
+NA **«casi un cuarto»** de viajeros (Deloitte) y **60 %** en recorrido de reserva (PwC);
+EMEA **50 %** de viajeros y **61 %+** de negocios experimentando, con **sólo 2 %** declarando uso
+extendido (ATM Yearbook 2026); barreras en hotelería **46 %** privacidad, **42 %** coste, **40 %**
+integración con sistemas heredados. ⚠️ **Ninguna mide este plano.**

@@ -3646,3 +3646,32 @@ JURISDICCIÓN, y por eso la tabla de reglas la acaba escribiendo el integrador e
 Amadeus y Trip.com publicaron ambos bajo **Apache-2.0 canónica verificada palabra a palabra** en diciembre de
 2026. **Eso cambia el punto de partida de un encargo de distribución: ya no hay que negociar un SDK cerrado
 para prototipar.**
+
+## 2026-12-23 — pasada 82: el «Odoo» del alojamiento **existe, tiene 14.690 estrellas y su licencia es la que nadie mira**
+
+🥇 **Tercera pasada consecutiva preguntando por la plataforma vertical del plano, y esta vez la celda
+NO está vacía — pero la respuesta útil es la licencia, no la existencia.**
+
+| Plataforma | Licencia (medida) | ★ | push | Lectura para un encargo |
+|---|---|---|---|---|
+| [Qloapps/QloApps](https://github.com/Qloapps/QloApps) | 🔴 **OSL-3.0** (Open Software License) | **14.690** | 2026-12-15 | PMS + motor de reservas hotelero completo. **La plataforma vertical más grande del plano con diferencia** |
+| [italia/iam-proxy-italia-wallet-instance-demo](https://github.com/italia/iam-proxy-italia-wallet-instance-demo) | **Apache-2.0** | 2 | **2026-12-23** | Cómo un Estado miembro enchufa la cartera a su IAM existente |
+| [mosip/esignet](https://github.com/mosip/esignet) | ⚠️ **MPL-2.0** | 44 | 2026-12-21 | Identidad como plataforma, desplegable; **copyleft de fichero** |
+
+🔴 **OSL-3.0 NO ES MIT NI APACHE, Y ES LA TRAMPA DE ESTA FILA.** Es una licencia **recíproca** con
+cláusula de **uso en red** (prestar el servicio cuenta como distribución) y cláusula de represalia de
+patentes. ⇒ **Un hotel que se monta sobre QloApps y le pone una capa agentic encima está, según la
+lectura corriente de OSL-3.0, obligado a ofrecer su fuente.** 📌 **Para el encargo esto no es un
+detalle: es la diferencia entre "partimos de QloApps" y "partimos de QloApps y el cliente abre su
+código". Hay que decidirlo ANTES de la demo, no después.**
+
+⚠️ **Y la ruta con la que casi todo el mundo la cita —`webkul/hotelcommerce`— es la ruta VIEJA del
+mismo repositorio transferido** (mismo HEAD `3e218eb`, medido en `repos/foundations.md` de esta pasada).
+**Citar las dos es citar una.**
+
+🔵 **Lo que se buscó y NO apareció, dicho en vez de callado:** no se encontró ningún PMS hotelero bajo
+**MIT o Apache-2.0** con tracción comparable. Los candidatos que el buscador ofreció —HAIP PMS
+(Apache-2.0 según su ficha de SourceForge), HotelDruid, e-Bridge Hotel, icaro (GPLv2)— **viven en
+SourceForge o no resolvieron por `git ls-remote` en GitHub**: `hoteldruid/hoteldruid` dio **MUERTO**.
+⇒ **El tier abierto del alojamiento no está en GitHub bajo licencia permisiva; está en SourceForge o
+bajo recíproca.** Es un hueco de la industria, no de la sonda.

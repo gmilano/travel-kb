@@ -6151,3 +6151,52 @@ el instrumento daba una respuesta PLAUSIBLE cada vez.**
 agente bajo Apache-2.0 canónica**, verificada palabra a palabra. 📌 **Hasta esta pasada el patrón de la KB era
 que la superficie de agente la abría un regulador tarde o un voluntario sin licencia. Aquí la abre el
 incumbente, la abre permisiva y la abrió esta semana.**
+
+## 2026-12-23 — pasada 82: el intermediario **colapsa al obligado y multiplica el certificado en la misma frase**, y el agente de viaje que el buscador recomienda primero tiene por única concesión una frase de su README
+
+🥇🥇🥇 **TITULAR — LA NOMINACIÓN NO ERA VIRGEN Y SE SUPO ANTES DE GASTAR UNA BÚSQUEDA.** La sonda
+`compose/pasada82_sonda_virginidad.py` (29 términos, dos idiomas, **VERDE 8 · ROJO 0**) midió
+`intermediario` = **30 en prosa y 2 EN CABECERA**: esta KB ya catalogaba la figura como
+**quinto tipo de barrera de entrada** (`intel/trends.md:2826`) y como **Patrón 32**
+(`compose/patterns.md:4013`), sobre el caso Singapur/AVS. **Lo virgen era el sentido EUDI**
+(`relying party intermediary`, `intermediary model`, `on behalf of`, `por cuenta de` = **0 los cuatro**).
+📌 **El contaminante no era el homógrafo comercial que la nominación temía: era el propio catálogo de
+esta KB.** Confirma `healthcare 3049-R1` **fuera de su industria** y lo refina: aquí el eje de sinonimia
+es **el IDIOMA y la taxonomía propia**, no el nombre clínico.
+
+### Agentes de viaje — censo verificado de esta pasada
+
+**Existencia por `git ls-remote` (obligación 9), licencia LEÍDA DEL BLOB (no de la insignia), bytes medidos.**
+
+| Agente | Licencia (bytes del blob) | ★ | push | Qué es |
+|---|---|---|---|---|
+| [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | **MIT** (1.070 B) | 1.318 | 2026-11-30 | Skill de agente de viaje de **Fliggy (Alibaba)** — 🥇 **TERCER incumbente permisivo**, tras Amadeus y Trip.com |
+| [Danceiny/gotry](https://github.com/Danceiny/gotry) | **MIT** (1.073 B) | 281 | **2026-12-23** | Agente de viaje en Go, **push el día de esta pasada** |
+| [zero-to-mastery/travel-guide](https://github.com/zero-to-mastery/travel-guide) | **MIT** (1.072 B) | 120 | 2026-12-16 | Skill de planificación de viaje |
+| [Trunks820/Yuntu](https://github.com/Trunks820/Yuntu) | **MIT** (1.066 B) | 54 | 2026-11-23 | Motor de planificación con **scheduling determinista de rutas** |
+| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **NOASSERTION** | 36 | 2026-04-02 | Optimizador de planes — **sin concesión: no incorporable** |
+| [VirajMishra1/wander-agent](https://github.com/VirajMishra1/wander-agent) | **MIT** (1.069 B) | 11 | 2026-10-04 | Servidor MCP de viaje |
+| [RajveerSingh-24/ai_travel_agent](https://github.com/RajveerSingh-24/ai_travel_agent) | **MIT** | 7 | 2026-09-01 | Agente de viaje |
+| [jongalloway/travel-booking-agents](https://github.com/jongalloway/travel-booking-agents) | **MIT** | 3 | 2025-10-22 | Referencia multi-agente de reserva (.NET) |
+
+**8 filas, 8 repos vivos, 0 filas de ejemplo.** 7 de 8 permisivos; **el único sin concesión es el único
+que no se puede usar**, y es el cuarto por estrellas.
+
+### 🔴🔴 LA FILA QUE EL BUSCADOR PUSO PRIMERA Y NO EXISTE COMO DATO
+
+`yealexchen/flyai` fue **la recomendación nº 1** del buscador («the clearest match… fully open source
+under the MIT license»). Medido:
+
+| comprobación | resultado |
+|---|---|
+| existencia (`git ls-remote`) | ✅ **VIVO**, HEAD `214bfcc` |
+| `search/repositories` | 🔴 **HTTP 422** — no está en el índice (repite el defecto de la pasada 124) |
+| fichero de concesión en **10 rutas × 2 ramas** | 🔴 **NINGUNO** |
+| `package.json` → `license` | 🔴 **ausente**; y `"private": true` |
+| README | 🟡 «fully open source under the MIT license» y un `## License` que dice `MIT` |
+| la base que su README cita, `anthropics/model-context-protocol` | 🔴 **MUERTA** por `ls-remote` |
+
+⇒ **Su única concesión es una frase de prosa, su metadato dice lo contrario (`private: true`) y su
+dependencia declarada no existe.** 📌 **Confirma la ley de la pasada 75 («"open source" era una
+afirmación de su README») y añade el agravante nuevo: `private: true` no es silencio, es la señal
+CONTRARIA, y convive con la frase MIT en el mismo repositorio.** **No se publica como fila.**

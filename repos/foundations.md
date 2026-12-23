@@ -6290,3 +6290,71 @@ dejó escrito (`63-R2`: la ausencia de fichero de licencia no carga ningún prio
 ni copyleft ni permisiva — esconde el caso que de verdad bloquea un encargo, que es que no hay concesión
 ninguna y el fichero que la llevaría no existe.** Cinco repos, cinco ausencias, **y el ejecutable del mismo
 dueño sí la tiene** ⇒ no es descuido de una persona: es **una propiedad de qué artefactos la gente licencia**.
+
+## 2026-12-23 — pasada 82: los cimientos del intermediario **existen, son permisivos y el campo está TIPADO**, pero el camino intermediado no se ejercita en ningún test
+
+🥇🥇🥇 **EL HALLAZGO ES UN TIPO DE RUST QUE DICE LO MISMO QUE UNA FRASE JURÍDICA.** El ARF (leído por
+nosotros, ver más abajo) sostiene que *«an intermediary is, **as a matter of legal fact**, a Relying
+Party»*. En [`procivis/one-core`](https://github.com/procivis/one-core) (Apache-2.0, 163★), fichero
+`lib/standardized-types/src/etsi_119_475/registry.rs` (**5.677 B, leídos**), la línea 31 es:
+
+```rust
+pub uses_intermediary: Option<Vec<WalletRelyingParty>>,
+```
+
+📌 **El tipo es RECURSIVO: el intermediario de una parte usuaria es una lista de partes usuarias.**
+La frase jurídica y el tipo son **el mismo enunciado**, y es la primera vez que esta KB puede poner
+los dos lado a lado habiendo leído los bytes de ambos.
+
+🔴 **PERO EL CAMINO INTERMEDIADO ESTÁ TIPADO Y NO EJERCITADO.** En **todo** el repositorio de 163★,
+`usesIntermediary` aparece en **un solo fichero** (`search/code` acotado por `repo:` → **1 hit**) y
+se asigna **exactamente una vez**: en la línea 148, dentro de un test, **a `null`**.
+
+```json
+"usesIntermediary": null
+```
+
+⇒ 🥇 **Peldaño nuevo de la escalera que la flota viene midiendo** (`healthcare`: PROCESO ▸ CAMPO ▸
+CASILLA ▸ PROSA-EN-FIXTURE): aquí el peldaño es **TIPADO-PERO-NULO-EN-EL-TEST**. El modelo de datos
+admite al intermediario; la suite nunca lo recorre. **Para un encargo eso es exactamente la frontera
+entre "soportado" y "probado", y hay que decirlo así en la propuesta.**
+
+### Cimientos del régimen de intermediario — censo verificado
+
+**14 de 14 vivos por `git ls-remote`; 3 de 3 controles inventados MUERTOS**
+(`gmilano/eudi-intermediary-registry`, `procivis/one-core-intermediary`,
+`eu-digital-identity-wallet/eudi-srv-intermediary-hub`).
+
+| Repo | Licencia (bytes del blob) | ★ | push | Papel en el plano |
+|---|---|---|---|---|
+| [procivis/one-core](https://github.com/procivis/one-core) | **Apache-2.0** (11.340 B) | 163 | 2026-12-04 | 🥇 **Implementa `uses_intermediary`** sobre ETSI TS 119 475 |
+| [eu-digital-identity-wallet/eudi-srv-verifier-endpoint](https://github.com/eu-digital-identity-wallet/eudi-srv-verifier-endpoint) | **Apache-2.0** | 70 | 2026-12-21 | Verificador de referencia de la Comisión |
+| [mosip/esignet](https://github.com/mosip/esignet) | ⚠️ **MPL-2.0** — copyleft **de fichero** | 44 | 2026-12-21 | OIDC/OID4VP; usable con cuidado de fichero |
+| [eudi-dev/eudi-dev](https://github.com/eudi-dev/eudi-dev) | **Apache-2.0** (10.769 B) | 42 | 2026-12-21 | **Registrar en Go** — `internal/registrar/registrar.go` |
+| [webuild-consortium/wp4-architecture](https://github.com/webuild-consortium/wp4-architecture) | **Apache-2.0** (11.357 B) | 20 | 2026-12-18 | **Escenarios de implementación RPI** (`webuild-draft-rpi-impl-scenarios.md`) |
+| [chokonaira/eudi-trust](https://github.com/chokonaira/eudi-trust) | **Apache-2.0** (11.358 B) | 7 | 2026-12-20 | Cadena de confianza de parte usuaria |
+| [google-wallet/identity-reference-implementation](https://github.com/google-wallet/identity-reference-implementation) | **Apache-2.0** | 7 | 2026-11-04 | Lado verificador de Google Wallet |
+| [a-sit-plus/wallet-relying-party](https://github.com/a-sit-plus/wallet-relying-party) | **Apache-2.0** (11.358 B) | 5 | 2026-12-16 | Parte usuaria de referencia austríaca |
+| [tripledownab/tessio-verifier](https://github.com/tripledownab/tessio-verifier) | **Apache-2.0** | 4 | 2026-12-22 | Verificador |
+| [italia/iam-proxy-italia-wallet-instance-demo](https://github.com/italia/iam-proxy-italia-wallet-instance-demo) | **Apache-2.0** (11.357 B) | 2 | **2026-12-23** | Proxy IAM italiano, **push el día de esta pasada** |
+| [sirosfoundation/siros-wrpac-tool](https://github.com/sirosfoundation/siros-wrpac-tool) | **BSD-2-Clause** (1.305 B) | 1 | 2026-12-18 | Herramienta WRPAC |
+| [response200/etsi-ts-119-475-wrprc-schemas](https://github.com/response200/etsi-ts-119-475-wrprc-schemas) | **BSD-3-Clause** | 1 | 2026-04-02 | Esquemas WRPRC de la norma |
+| [eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py](https://github.com/eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py) | Apache-2.0 | — | — | Alta de parte usuaria (heredado de la 81) |
+| [SUNET/vc](https://github.com/SUNET/vc) | — | — | — | **Análisis de huecos del ARF 3.0** (`docs/ARF_3_0_GAP_ANALYSIS.md`) |
+
+**14 filas reales, cero filas de ejemplo.** 🔑 **Nueve de las once con licencia legible son PERMISIVAS
+(Apache-2.0 / BSD) y una sola es copyleft de fichero.** El plano es **construible**.
+
+### 🔴 TRAMPA DE IDENTIDAD RE-CONFIRMADA: UNA FILA QUE SERÍAN DOS
+
+La pasada 63 dejó escrito que **`ls-remote` resuelve la ruta vieja de un repositorio transferido sin
+emitir un solo redirect**. Medido otra vez, y ahora con el HEAD en la mano:
+
+```
+webkul/hotelcommerce HEAD = 3e218eb0c71dcba34b0b9c1e3ea37b27f546ba4f
+Qloapps/QloApps      HEAD = 3e218eb0c71dcba34b0b9c1e3ea37b27f546ba4f
+```
+
+⇒ **Son el MISMO OBJETO.** Publicar las dos rutas como dos cimientos habría inflado el censo con un
+repositorio inexistente, **y las dos habrían pasado la puerta de existencia**. 📌 **La existencia no es
+la identidad: dos rutas vivas pueden ser un repositorio. El discriminante barato es COMPARAR EL HEAD.**

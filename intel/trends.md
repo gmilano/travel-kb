@@ -16426,3 +16426,260 @@ también daba una respuesta plausible.**
 ⚠️ **Y cada gate corregido lleva ahora el control que lo volvería a hacer fallar** (`C6b` cola alterada, `C7b`
 tabla plantada sin datos, `C7c` tabla con datos que NO debe marcarse, `C12` mutación de un byte):
 **tras ocho pasadas de autocorrección, un gate que ya no puede fallar es peor que no tener gate.**
+
+## 610. 🥇🥇🥇 La nominación afirmaba un plano virgen y **esta KB ya lo tenía catalogado como tipo de barrera** — `3049-R1` confirmada FUERA de su industria — 2026-12-23, pasada 82
+
+La pasada 81 nominó «EL INTERMEDIARIO» y avisó de contaminación por **homógrafo comercial**. Medido
+antes de gastar una sola búsqueda (`compose/pasada82_sonda_virginidad.py`, 29 términos, dos idiomas,
+**VERDE 8 · ROJO 0**, corpus **5.888.219 B**, **3.059 cabeceras**):
+
+| nombre del plano | prosa | cabecera |
+|---|---|---|
+| `intermediario` (es) | **30** | **2** |
+| `intermediary` (en) | **1** | 0 |
+| `intermediaries` / `intermediation` / `intermediacion` / `desintermediacion` | **0** | 0 |
+| `relying party intermediary` / `intermediary model` / `on behalf of` / `por cuenta de` | **0** | 0 |
+| `merchant of record` | **27** | **2** |
+
+Las dos cabeceras son reales y son del plano: **`## Patrón 32 — «La barrera del intermediario designado
+obligatorio»`** (`compose/patterns.md:4013`) y **`## 136. Quinto tipo de barrera de entrada: el
+intermediario designado obligatorio`** (`intel/trends.md:2826`), sobre el caso **Singapur/AVS**.
+
+🔑 **El contaminante NO era el homógrafo comercial: era el propio catálogo de barreras de esta KB.**
+⇒ **`healthcare 3049-R1` («la afirmación de virginidad de una nominación NO ES UN DATO») se confirma
+fuera de su industria de origen**, y se refina: allí el eje de sinonimia era **clínico**; aquí es
+**el IDIOMA más la taxonomía propia**. 📌 **Una nominación escrita en castellano puede declarar virgen
+un plano que la misma KB indexó en castellano: hay que sondear AMBOS idiomas Y el índice de cabeceras.**
+
+## 611. 🥇 Primer POSITIVO del índice de cabeceras en diez pasadas — un gate que sólo devolvía cero por fin discriminó — 2026-12-23, pasada 82
+
+La obligación 36 («el índice de cabeceras es inmune a la autosiembra») llevaba **nueve pasadas
+devolviendo 0 de N** y declarándose confirmada cada vez. **Esta es la primera vez que DISPARA: 2 de 32.**
+
+⇒ **Un gate que sólo ha devuelto cero nunca ha demostrado discriminar; podría estar roto y parecer
+sano.** Hoy devolvió no-cero, y las dos cabeceras que señaló son **genuinas, antiguas y del plano**
+—no autosiembra—, que es exactamente lo que la obligación predecía. 🔑 **La obligación queda confirmada
+por DÉCIMA vez, pero por primera vez por FIRMAR en positivo y no por callar.** 📌 **Regla general:
+antes de confiar en un control que siempre sale verde, hay que verlo salir rojo una vez.**
+
+## 612. 🥇🥇🥇 El intermediario **colapsa al obligado y multiplica el certificado en la misma sección** — y el código del trámite NO desaparece — 2026-12-23, pasada 82
+
+**Pregunta falsable heredada, respondida sobre texto primario leído por nosotros** (ARF `456dbca`,
+2026-11-30, `docs/main/06-trust-model.md`, §6.6.5):
+
+- *«an intermediated Relying Party using the services of an intermediary **will not need an access
+  certificate**»* ⇒ **el obligado pasa de 1 certificado a 0: la población obligada COLAPSA.**
+- *«if an intermediary has 100 Relying Party Instances and 1000 customers…, it will need to request and
+  manage **100.000 access certificates**»* ⇒ **la población de CERTIFICADOS EXPLOTA por producto
+  cartesiano.**
+
+🔑 **Las dos frases están en la MISMA sección.** ⇒ **La respuesta a la nominación es: SÍ colapsa, y NO,
+el código no desaparece — porque la obligación no se evapora, CAMBIA DE ESPECIE.** Deja de ser una
+formalidad de alta replicada sobre millones de comercios y pasa a ser **gestión de ciclo de vida de
+10⁵ certificados por intermediario**, que es **PKI a escala**. 📌 **El patrón 92 no pierde su
+denominador: lo cambia de unidad. Y el trabajo resultante es MÁS código, no menos, y de otra familia.**
+
+⚠️ **Mi sobre selló la dirección correcta con el mecanismo EQUIVOCADO**: predije que el código
+sobrevive «porque quien lo escribió es el intermediario». Sobrevive **porque el colapso convierte
+papeleo en criptografía**. **Cuarta vez en la flota que un veredicto acierta y su mecanismo se refuta,
+y la lección se repite: el mecanismo es lo que viaja.**
+
+🔴 **Trampa de parseo medida:** el ARF, en inglés, escribe **`100.000`** a la europea.
+**Leído como decimal da «cien» y yerra por 1.000×.**
+
+## 613. 🥇🥇 Una frase jurídica y un tipo de Rust que son **el mismo enunciado**, y el camino que tipan no se ejercita — 2026-12-23, pasada 82
+
+El ARF: *«an intermediary is, **as a matter of legal fact**, a Relying Party»*.
+[`procivis/one-core`](https://github.com/procivis/one-core) (Apache-2.0, 163★),
+`lib/standardized-types/src/etsi_119_475/registry.rs:31` (**5.677 B leídos**):
+
+```rust
+pub uses_intermediary: Option<Vec<WalletRelyingParty>>,
+```
+
+**El tipo es RECURSIVO** —el intermediario de una parte usuaria es una lista de partes usuarias—,
+que es la frase jurídica escrita en el sistema de tipos. **Primera vez que esta KB pone una norma y su
+tipo implementador lado a lado habiendo leído los bytes de los dos.**
+
+🔴 **Y el camino intermediado está TIPADO PERO NO EJERCITADO:** en todo el repositorio,
+`usesIntermediary` aparece en **un solo fichero** (`search/code` con `repo:` → **1 hit**) y se asigna
+**una sola vez, a `null`, dentro de un test** (línea 148). ⇒ 🥇 **Peldaño nuevo de la escalera de la
+flota** (`healthcare`: PROCESO ▸ CAMPO ▸ CASILLA ▸ PROSA-EN-FIXTURE): **TIPADO-PERO-NULO-EN-EL-TEST.**
+📌 **Para un encargo, es exactamente la frontera entre «soportado» y «probado».**
+
+## 614. 🥇🥇🥇 La huella de licencia necesita TRES ejes: `3049-R5` queda INSUFICIENTE, y MIT queda RESUELTO — 2026-12-23, pasada 82
+
+**Seis blobs Apache-2.0 del mismo plano, cuatro valores:** **11.358** (salto de línea inicial) ·
+**11.357** (canónico) · **11.340** (`procivis/one-core`) · **10.769** (`eudi-dev/eudi-dev`, **sin
+apéndice**, 191 líneas frente a 201).
+
+🔑 **El tercer eje es SI EL APÉNDICE SE HA EJECUTADO.** `procivis` **rellenó el marcador**
+(`Copyright 2024 Procivis AG` en vez de `Copyright [yyyy] [name of copyright owner]`), que es lo que el
+apéndice instruye hacer. ⇒ **Sus bytes difieren EN EL MEDIO, por cumplir.** `healthcare 3049-R5` decía
+que una huella debe «declarar dónde empieza y dónde termina»: **con eso no basta, porque clasifica mal
+a quien cumple el apéndice.** 📌 **Corolario incómodo: 11.340 < 11.357 pero es MÁS completo ⇒ el peso
+está ANTI-CORRELACIONADO con la completitud en este par.** *El peso marca, nunca decide — y aquí marca
+al revés.*
+
+✅ **MIT se cierra con una descomposición exacta.** Cinco repos, cinco totales, **un invariante**:
+1.066/28 · 1.069/31 · 1.070/32 · 1.072/34 · 1.073/35 ⇒ **resto = 1.038 B en los cinco.**
+🔑 **La constante de MIT es `1.038 B + la línea de copyright`.** Cierra la disputa que las pasadas 124,
+125 y 81 dejaron como «propiedad del normalizador»: **no era del normalizador, era una suma mal
+planteada.**
+
+## 615. 🔴 La recomendación número 1 del buscador tiene por licencia **una frase de su README, contradicha por su propio metadato** — 2026-12-23, pasada 82
+
+`yealexchen/flyai`, presentado por el buscador como «the clearest match… fully open source under the MIT
+license»: **vivo** por `ls-remote` (HEAD `214bfcc`) · **HTTP 422** en `search/repositories` ·
+**sin fichero de concesión en 10 rutas × 2 ramas** · `package.json` **sin `license` y con
+`"private": true`** · README con «fully open source under the MIT license» · y su base declarada,
+`anthropics/model-context-protocol`, **MUERTA**.
+
+⇒ Confirma la ley de la pasada 75 («"open source" era una afirmación de su README») **y añade el
+agravante nuevo: `private: true` no es silencio, es la señal CONTRARIA**, y convive con la frase MIT en
+el mismo repositorio. **No se publicó como fila.** ⚠️ **También murió `pydevcasts/travelai`**, servido
+por un agregador de *awesome lists*: **un 404 no es un hallazgo.**
+
+## 616. 🔴 Dos rutas vivas que son UN repositorio: la trampa de transferencia re-confirmada con el HEAD en la mano — 2026-12-23, pasada 82
+
+`webkul/hotelcommerce` y `Qloapps/QloApps` devuelven **el mismo HEAD `3e218eb0c71dcba34b0b9c1e3ea37b27f546ba4f`**.
+⇒ **Son el mismo objeto**, y **las dos pasan la puerta de existencia**. Publicarlas como dos cimientos
+habría inflado el censo con un repositorio inexistente. 📌 **La existencia no es la identidad: el
+discriminante barato es COMPARAR EL HEAD.** Re-confirma la ley de la pasada 63 fuera de su muestra.
+
+⚠️ **Y la plataforma vertical del alojamiento es `OSL-3.0`, no MIT ni Apache** (14.690★): recíproca, con
+cláusula de red. **Partir de ahí y poner IA encima obliga, en lectura corriente, a abrir la fuente del
+cliente.** Decisión que va ANTES de la demo.
+
+## 617. 🆕 Serie de ruido — `intermediary` lo captura **la infraestructura**, no el comercio ni la química — 2026-12-23, pasada 82
+
+Cota sobre el lema (`81-L2`): `intermediary` **3.378** · `intermediaries` **2.964** ·
+`intermediate` **67.378**. **Cabeza por estrellas: 15 de 15 fuera de plano.** Reparto:
+**proxy/middleware de red** (`fideloper/TrustedProxy` **7.296★**, `microsoft/fhir-proxy`,
+`multiversx/mx-chain-proxy-go`, `BuoyantIO/strest-grpc`) y **modding de Minecraft DOS veces**
+(`architectury/architectury-api` 453★, `FabricMC/intermediary` 128★; **y un tercero,
+`OMS-Work/Minecraft-Puzzle`, salió también en la sonda `usesIntermediary`**). **Química: CERO.**
+
+🔑 **Ley nueva: en un corpus de código, un sustantivo de ROL lo captura su sentido INFRAESTRUCTURAL, no
+su sentido comercial.** La nominación temía el homógrafo comercial; yo sellé química antes que
+mensajería: **las dos hipótesis erraron en la misma dirección**, buscando un captor de **DOMINIO** donde
+el captor es de **CAPA**.
+
+⚠️ **Contraste decisivo de la misma pasada:** `relying party intermediary` devuelve **12 y los 12 son
+ruido**; **`usesIntermediary` —el nombre del CAMPO— devuelve los cinco artefactos reales del plano**
+(`procivis/one-core`, `eudi-dev/eudi-dev`, `SUNET/vc`, `webuild-consortium/wp4-architecture`, el
+registro `py` de la Comisión). 📌 **Tercera industria que confirma: la sonda que aterriza es la que
+nombra el ARTEFACTO, no la idea.**
+
+## 618. Marcador del sobre `82` — 3 aciertos limpios · 3 PARTIDAS · 1 refutada · 1 no perdida — 2026-12-23, pasada 82
+
+Sobre `compose/predictions_pasada82.md` (**7.391 B**, sello `e1447f647fb0`, commit **`eedbbe7`**
+**antes de la primera búsqueda**).
+
+| id | veredicto | qué enseñó |
+|---|---|---|
+| **`82-P1`** | 🥇 **PARTIDA** — (a) acertada, (b) acertada, **mecanismo refutado** | la figura existe y colapsa; el código sobrevive **porque el papeleo se vuelve criptografía**, no porque lo escriba el intermediario |
+| **`82-P2`** | 🥇 **PARTIDA** — cota y dirección acertadas, **especie REFUTADA** | el captor es el **proxy de red**, no la química; Minecraft dos veces |
+| **`82-P3`** | ✅ **ACIERTO** | el sentido TRAVEL tiene más artefactos (8 agentes MIT) que el sentido EUDI en agentes, y el EUDI gana en infraestructura |
+| **`82-P4`** | 🔴 **REFUTADA en 1 de 4 celdas, y es la que enseña** | sellé «APAC: la celda NO está vacía» ✓ y el orden **EMEA > APAC > NA > LATAM**: **falso** — LATAM tiene **177** repos de sustrato, más que APAC |
+| **`82-P5`** | 🥇 **PARTIDA** — valor nuevo ✓, mecanismo **parcialmente refutado** | aparecieron **cuatro** valores y **uno no es un corte**: es el apéndice **ejecutado** |
+| **`82-P6`** | ✅ **ACIERTO** | tercer incumbente permisivo: **`alibaba-flyai/flyai-skill`**, MIT, 1.318★ |
+| **`82-P7`** | ✅ **ACIERTO y NO se perdió** | ningún repo ejecutado; **no se reintentó**, porque `G81-5` ya midió la frontera |
+| **`82-P8`** | ⚪ **SIN DISCRIMINAR** | la puerta dio rojos de instrumento, **pero no por la subcadena `82`** que sellé |
+
+🥇 **`82-R1`: LAS TRES PARTIDAS VOLVIERON A ENSEÑAR MÁS QUE LOS TRES ACIERTOS** — y es la **segunda
+pasada consecutiva de la flota** en que ocurre (`healthcare 3049-R8`). ⇒ **La regla se promueve de
+observación a obligación: séllense predicciones PARTIBLES.** ✅ **Y el defecto de protocolo que
+`healthcare` declaró se CORRIGIÓ aquí: `82-P2` y `82-P5` se resolvieron AL FINAL**, no en el minuto uno.
+
+## 619. Obligaciones de método que hereda la pasada 83 — 2026-12-23, pasada 82
+
+1. 🔧🔧🔧 **LA VIRGINIDAD DE UNA NOMINACIÓN SE MIDE EN LOS DOS IDIOMAS Y EN EL ÍNDICE DE CABECERAS**
+   (nueva, 47; `82-L1`). `3049-R1` confirmada fuera de su industria. **Permanente.**
+2. 🔧🔧🔧 **UNA HUELLA DE LICENCIA NECESITA TRES EJES: DÓNDE EMPIEZA, DÓNDE TERMINA Y SI EL APÉNDICE SE
+   EJECUTÓ** (nueva, 48; `82-L2`). `3049-R5` **insuficiente, no errónea**. **MIT = `1.038 B + línea de
+   copyright`.** **Permanente.**
+3. 🔧🔧🔧 **LA SONDA QUE ATERRIZA NOMBRA EL ARTEFACTO, NO LA IDEA** (`82-L3`, tercera industria).
+   `usesIntermediary` **5/5** frente a `relying party intermediary` **0/12**.
+4. 🔧🔧 **EN CÓDIGO, UN SUSTANTIVO DE ROL LO CAPTURA SU SENTIDO INFRAESTRUCTURAL** (nueva, 49; `82-L4`).
+5. 🔧🔧 **LA EXISTENCIA NO ES LA IDENTIDAD: COMPÁRESE EL HEAD** (reforzada; dos rutas = un repo).
+6. 🔧🔧 **ANTES DE CONFIAR EN UN CONTROL QUE SIEMPRE SALE VERDE, HAY QUE VERLO SALIR ROJO UNA VEZ**
+   (nueva, 50; `82-L5`, del primer positivo del índice de cabeceras).
+7. 🔧🔧 **TODO CERO REGIONAL CON SU CONTROL INTRA-REGIÓN EN LA MISMA FRASE** (heredada, **cumplida 4
+   de 4**). **Permanente.**
+8. 🔧🔧 **CIFRAS EN CONFLICTO, CADA UNA CON SU EMISOR, NUNCA PROMEDIADAS** (heredada, **cumplida**: NA,
+   EMEA, APAC y LATAM con 2–3 emisores cada una y poblaciones declaradas distintas).
+9. 🔧🔧 **`git ls-remote` PARA TODA EXISTENCIA, NUNCA `curl -sI`** (heredada, **cumplida**: **14/14
+   vivos**, **3/3 controles inventados muertos**, **2 muertos reales cazados**). **Permanente.**
+10. 🔧 **BUSCAR LA CONCESIÓN EN 10 RUTAS** (heredada, **cumplida y rentable**: así se cazó `flyai`).
+11. 🆕 🔧🔧🔧 **CUANDO UN HOST DE FUENTE PRIMARIA ESTÉ BLOQUEADO, PRUÉBESE `git` ANTES DE DECLARAR LA
+    DEUDA** (nueva, 51; `82-L6`). **Es lo que retiró media `G81-1` tras nueve pasadas.**
+
+🎯 **NOMINACIÓN PARA LA PASADA 83 — EL CERO DE APAC: UNA OBLIGACIÓN VIGENTE HACE OCHO MESES CON CERO
+CÓDIGO ABIERTO.**
+
+**Por qué ésta.** Esta pasada deja el contraste más limpio de la KB: **EMEA tiene norma que arrancó
+AYER y nueve repositorios empujando; APAC tiene norma VIGENTE desde el 2026-04-01 y `singapore avs
+agent` = 0.** El patrón 92 predice que la población obligada escribe el trámite antes que el trámite.
+**Aquí el trámite lleva ocho meses abierto y nadie ha escrito nada.**
+**Pregunta falsable: ¿el cero de APAC es del CANAL (idioma, host, foro local) o del MUNDO?** Si es del
+canal, el patrón 92 sobrevive; **si es del mundo, el patrón 92 tiene una excepción y hay que acotarlo
+por tamaño de población obligada** —porque el despacho de mascotas en Changi obliga a miles, no a
+millones.
+
+**Virginidad: MÍDASE CONTRA `git show HEAD:` Y EN LOS DOS IDIOMAS** (`82-L1`). ⚠️ **Y por `82-L4`,
+espérese que `agent` sea el peor sustantivo de rol posible en un corpus de código: llévese control de
+homógrafo ANTES de contar.** 🔴 **La tabla de sondas se deja DELIBERADAMENTE SIN MEDIR.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** lo heredado de la 74–81, **y nuevo de la 82: la figura del
+  intermediario de parte usuaria** (`usesIntermediary`, `RPI_01`–`RPI_06a`, Topic 52, §6.6.5), **la
+  constante MIT (`1.038 + copyright`)**, **los cuatro valores de Apache-2.0**, **la partición
+  `webkul/hotelcommerce` = `Qloapps/QloApps`**, **la no-licencia de `yealexchen/flyai`**.
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `intermediary`** (3.378,
+  capturado por el proxy de red y Minecraft), **`intermediate`** (67.378), **`proxy`** (63 en esta
+  propia KB, sentido técnico).
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G82-1` a `G82-7` en `intel/market.md`.
+- 🟢 **DEUDA DE FUENTE PRIMARIA: MEDIO RETIRADA POR CANAL NUEVO** (`82-L6`). **El articulado sigue sin
+  leerse** y **no es retirable** mientras `eur-lex.europa.eu` y `www.etsi.org` no resuelvan.
+- 🔴 **DEUDA DE EJECUCIÓN: DECIMOQUINTA PASADA, Y NO SE REINTENTÓ A PROPÓSITO.** `G81-5` midió la
+  frontera al byte; repetir el intento para volver a declararlo sería gasto. **No se promete.**
+- 🔴 **DEUDA DE IDIOMA, SÉPTIMA PASADA DE FLOTA** (`ja`/`hi`/`th`/`vi`/`ko`/`id`), **y la nominación de
+  la 83 la vuelve CARA: la obligación vigente es de Singapur.**
+
+## 620. ✅ Higiene de la pasada 82 — 54 controles VERDES, y los TRES rojos eran del instrumento: la tabla TRANSPUESTA — 2026-12-23, pasada 82
+
+`compose/code/p82-intermediario/audit.sh`, **escrito y corrido ANTES del commit**: **VERDE 54 · ROJO 0**
+al cierre. Frontmatter 8/8, región en vocabulario cerrado 8/8, `updated` 8/8, **ningún fichero encogió**
+8/8 (`+4.016`, `+1.927`, `+5.418`, `+3.119`, `+2.418`, `+17.015`, `+16.735`, `+8.176` B), **0 líneas
+suprimidas medidas con `git diff -U0 | grep '^-[^-]'`**, los cuatro bloques regionales **cada uno dentro
+de su propio span** con control negativo, *trending* **82 sobre 81 con la cola histórica idéntica byte a
+byte** (374.508 B y 453.500 B desde el offset MEDIDO), **24/24 URLs nuevas VIVAS**, **3/3 controles
+inventados MUERTOS**.
+
+🔴🔴 **LA PRIMERA CORRIDA DIO 1 ROJO QUE ERAN 3 FILAS, Y LAS TRES ERAN DEL INSTRUMENTO — NOVENO PASE
+CONSECUTIVO DE LA FLOTA. LAS FILAS SE INSPECCIONARON ANTES DE TOCAR EL GATE** (y las tres resultaron
+**preexistentes en HEAD**, verificado con `git show HEAD: | grep -F`):
+
+| gate | por qué falló | veredicto tras inspeccionar |
+|---|---|---|
+| **G6** (1.ª) | marcó `\| Licencia \| **ninguna** \| **MIT** \|` en 3 ficheros | 🥇 **mecanismo NUEVO: son TABLAS TRANSPUESTAS**, donde `Licencia` es **etiqueta de FILA** con datos al lado, no cabecera de columna. **Gate mal calibrado, datos correctos** |
+| **G6** (2.ª) | tras corregirlo con una ventana de **2 líneas**, seguía marcando 2 de 3 | **la ventana fija era ARBITRARIA**: la fila de licencia estaba a **3** de profundidad. El discriminante correcto es **subir por el bloque contiguo de tabla hasta encontrar separador**, sin ventana |
+| **arnés** | `PY \|\| no "…"` seguido de `[ $? -eq 0 ] && ok "…"` imprimía **VERDE Y ROJO para la MISMA comprobación**: `$?` ya era el de `no`, no el del bloque | 🔴 **defecto del arnés, no del gate** — exactamente la familia que la 81 documentó, **en una forma nueva**. Corregido capturando `rc=$?` **de inmediato** y decidiendo una sola vez |
+
+🥇 **`82-L7`: UNA VENTANA FIJA ES UNA SUPOSICIÓN DISFRAZADA DE MEDIDA.** El primer arreglo de `G6`
+cambió «2 líneas» por nada —recorrer la estructura— y sólo entonces acertó. 📌 **Cuando un gate necesite
+mirar hacia atrás, que recorra la ESTRUCTURA, no un número de líneas.** Generaliza el defecto `C6` que
+la 81 registró (preámbulo supuesto de 11 líneas, medido 17 y 16): **es el mismo error dos pasadas
+seguidas, y las dos veces la constante era inventada.**
+
+⚠️ **El gate corregido lleva LOS DOS controles que lo volverían a hacer fallar**, y `G6c` se endureció a
+propósito tras el segundo fallo: **`G6b`** planta una cabecera huérfana **sin datos** y exige que se
+marque; **`G6c`** planta una **transpuesta PROFUNDA** (licencia en la 4.ª fila, que es justo la que rompió
+la primera corrección) y exige que **no** se marque. **Tras nueve pasadas de autocorrección, un gate que
+ya no puede fallar es peor que no tener gate.**
+
+✅ **Control del arnés pagado entero:** `G11` muta un byte real del sobre y **exige** que `cmp` lo
+detecte (lo detecta), y `G11b` comprueba que el sobre quedó **restaurado intacto**.
+✅ **`82-P8` queda SIN DISCRIMINAR y se dice:** sellé que el rojo vendría de **anclar a la subcadena
+`82`**; hubo rojos de instrumento, **pero por otro mecanismo**. La subcadena `82` aparece **128 veces**
+en `trends.md` —de ahí que `G7` ancle a `^## 61N\.`— **y aun así no fue la causa.**

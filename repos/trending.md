@@ -13,6 +13,46 @@ updated: 2026-12-23
 
 
 
+## 2026-12-23 — pasada 82: el plano del intermediario empuja TODA la semana, y el token `intermediary` lo captura el proxy de red — no la química que predije
+
+**Repos del plano con push en los últimos 7 días**, todos verificados vivos y con licencia leída:
+
+| Repo | Licencia | ★ | push |
+|---|---|---|---|
+| [italia/iam-proxy-italia-wallet-instance-demo](https://github.com/italia/iam-proxy-italia-wallet-instance-demo) | Apache-2.0 (11.357 B) | 2 | **2026-12-23** |
+| [tripledownab/tessio-verifier](https://github.com/tripledownab/tessio-verifier) | Apache-2.0 | 4 | 2026-12-22 |
+| [eu-digital-identity-wallet/eudi-srv-verifier-endpoint](https://github.com/eu-digital-identity-wallet/eudi-srv-verifier-endpoint) | Apache-2.0 | 70 | 2026-12-21 |
+| [eudi-dev/eudi-dev](https://github.com/eudi-dev/eudi-dev) | Apache-2.0 (10.769 B) | 42 | 2026-12-21 |
+| [mosip/esignet](https://github.com/mosip/esignet) | ⚠️ MPL-2.0 | 44 | 2026-12-21 |
+| [chokonaira/eudi-trust](https://github.com/chokonaira/eudi-trust) | Apache-2.0 (11.358 B) | 7 | 2026-12-20 |
+| [sirosfoundation/siros-wrpac-tool](https://github.com/sirosfoundation/siros-wrpac-tool) | BSD-2-Clause (1.305 B) | 1 | 2026-12-18 |
+| [webuild-consortium/wp4-architecture](https://github.com/webuild-consortium/wp4-architecture) | Apache-2.0 (11.357 B) | 20 | 2026-12-18 |
+| [a-sit-plus/wallet-relying-party](https://github.com/a-sit-plus/wallet-relying-party) | Apache-2.0 (11.358 B) | 5 | 2026-12-16 |
+
+**Nueve repos, nueve empujes en una semana, ocho permisivos.** 📌 **La víspera de la obligación no está
+muerta: es la semana más activa que este plano ha tenido.**
+
+🥇 **SERIE DE RUIDO — `intermediary`: el captor es la INFRAESTRUCTURA, no el comercio ni la química.**
+Cota sobre el lema (`81-L2`): **`intermediary` = 3.378**, `intermediaries` = 2.964,
+`intermediate` = 67.378. **Cabeza por estrellas: 15 de 15 FUERA DE PLANO**, y el reparto es
+
+- **proxy / middleware de red:** `fideloper/TrustedProxy` (**7.296★**, Laravel), `microsoft/fhir-proxy`,
+  `multiversx/mx-chain-proxy-go`, `BuoyantIO/strest-grpc`, `bradrisse/kanban-mcp`;
+- **modding de Minecraft, DOS veces:** `architectury/architectury-api` (453★) y `FabricMC/intermediary`
+  (128★) — **y un tercero, `OMS-Work/Minecraft-Puzzle`, apareció también en la sonda `usesIntermediary`**;
+- **química: CERO en la cabeza.**
+
+🔑 **Ley nueva: en un corpus de código, un sustantivo de ROL lo captura su sentido INFRAESTRUCTURAL, no
+su sentido comercial.** La nominación temía el homógrafo comercial y yo sellé química antes que
+mensajería: **las dos hipótesis erraron en la misma dirección** —ambas buscaban un captor de DOMINIO
+donde el captor es de CAPA.
+
+⚠️ **Contraste que sí aterriza, en la misma pasada:** `relying party intermediary` devuelve **12 y los
+12 son ruido** (almacenamiento Storj, trade finance, escrow), mientras que **`usesIntermediary`
+—el nombre del CAMPO, no del concepto— devuelve los cinco artefactos reales del plano.**
+📌 **Confirma por tercera industria que la sonda que aterriza es la que nombra el ARTEFACTO, no la idea.**
+
+
 ## 2026-12-23 — pasada 81: el censo de GitHub **no cuenta el término que le pides**, y mi propio lector de licencias inventó un defecto en el repositorio de la Comisión Europea
 
 ### 🥇🥇🥇 `search/repositories` **LEMATIZA**: `verifier` casa con `verified`, y queda probado, no inferido

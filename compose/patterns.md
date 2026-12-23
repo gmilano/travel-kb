@@ -10224,3 +10224,123 @@ grande, **buscar el código del trámite ANTES de buscar el del protocolo** y **
 abra** — porque va a estar ahí, y porque quien lo escribió primero suele ser quien define el formato de hecho.
 ⚠️ **Y mírese quién lo escribe: aquí las 4 piezas del alta son de 2 organizaciones, y la mitad del censo de la
 sigla (`wrpac`) es ruido de otro dominio.** El patrón predice **existencia**, no **masa**.
+
+## Patrón 93 — «El intermediario colapsa al obligado y multiplica el certificado»: cómo se cotiza un alta que ya no es un alta
+
+**Forma.** Una norma crea una figura de intermediario que puede cruzar la puerta en nombre de otro.
+La intuición dice que eso REDUCE el trabajo. **Medido sobre texto primario, lo que hace es MOVERLO y
+CAMBIARLE DE ESPECIE.**
+
+**El texto, leído por nosotros** (ARF, commit `456dbca` de 2026-11-30,
+`docs/main/06-trust-model.md`, §6.6.5, **178.584 B**, obtenido por `clone --filter=blob:none` del
+repositorio oficial porque los hosts de fuente primaria están bloqueados en esta sesión):
+
+> «an intermediated Relying Party using the services of an intermediary **will not need an access
+> certificate**.»
+
+> «if an intermediary has 100 Relying Party Instances and 1000 customers (intermediated Relying
+> Parties), it will need to request and manage **100.000 access certificates**.»
+
+🥇🥇🥇 **LAS DOS FRASES ESTÁN EN LA MISMA SECCIÓN Y DICEN COSAS OPUESTAS SOBRE EL MISMO SISTEMA.**
+El obligado pasa de **1 certificado a 0**. El intermediario pasa de **1 a N×M**. ⇒ **La población
+obligada COLAPSA y la población de CERTIFICADOS EXPLOTA, por producto cartesiano.**
+
+**Receta concreta, con los repos nombrados:**
+
+1. **Modelo de datos** → [`procivis/one-core`](https://github.com/procivis/one-core) (Apache-2.0,
+   163★), `lib/standardized-types/src/etsi_119_475/registry.rs`: ya trae
+   `pub uses_intermediary: Option<Vec<WalletRelyingParty>>`. **Es el tipo que hay que poblar**, y hoy
+   el único test lo deja en `null` — ahí está el trabajo.
+2. **Alta y registrador** → [`eudi-dev/eudi-dev`](https://github.com/eudi-dev/eudi-dev) (Apache-2.0,
+   42★), `internal/registrar/registrar.go` + `docs/wallet/registrar.md`, y
+   [`eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py`](https://github.com/eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py)
+   para el formulario de alta.
+3. **Escenarios de la figura** → [`webuild-consortium/wp4-architecture`](https://github.com/webuild-consortium/wp4-architecture)
+   (Apache-2.0, 20★), `webuild-drafts/webuild-draft-rpi-impl-scenarios.md`.
+4. **Verificación en runtime** → [`eu-digital-identity-wallet/eudi-srv-verifier-endpoint`](https://github.com/eu-digital-identity-wallet/eudi-srv-verifier-endpoint)
+   (Apache-2.0, 70★).
+5. **Esquemas de la norma** → [`response200/etsi-ts-119-475-wrprc-schemas`](https://github.com/response200/etsi-ts-119-475-wrprc-schemas) (BSD-3-Clause).
+
+**Dónde se enchufa cada pieza:** el intermediario presenta **su propio certificado de acceso** (que
+lleva la asociación a la parte usuaria concreta, `Reg_34a`) **más el certificado de registro de la
+parte intermediada** (`RPI_05`/`RPI_06`). La cartera verifica el campo `usesIntermediary` del
+certificado de registro antes de aceptar. **Por eso el trabajo no desaparece: se convierte en gestión
+de ciclo de vida de 10⁵ certificados, que es un problema de PKI, no de ventanilla.**
+
+**Lo que el patrón predice y hay que cotizar:** no «sacar el certificado» (el cliente intermediado no
+lo necesita) sino **emisión, rotación, revocación y asociación masiva**. ⚠️ **Y el riesgo
+concentrado, dicho con la frase del propio ARF:** si la autoridad de certificados de acceso del
+intermediario queda suspendida o cancelada, **las partes usuarias intermediadas no pueden pedir
+atributos aunque su registro siga válido**. ⇒ **El intermediario es un punto único de fallo
+contractual: eso va en la propuesta como riesgo, no como nota al pie.**
+
+🔴 **TRAMPA DE PARSEO, MEDIDA:** el documento está en inglés y escribe **`100.000`** con punto, a la
+europea. **Un lector que interprete el punto como separador decimal lee «cien» y se equivoca por un
+factor de 1.000.** La cifra es cien mil.
+
+## Patrón 94 — «El obligado invisible»: cuando la norma esconde al intermediario del usuario a propósito
+
+**Forma.** La misma norma que convierte al intermediario en el actor técnico central **le prohíbe
+aparecer en la interfaz**.
+
+**El texto, leído por nosotros** (mismo fichero, §6.6.5):
+
+> «The Wallet Unit does not display the trade names of the intermediary and its Service to the User,
+> because the intermediary operates on behalf of the intermediated Relying Party.»
+
+Y en §6.6.3.5.3 el mismo documento obliga a informar al usuario de la identidad **de la parte usuaria**.
+⇒ **El usuario ve siempre al comercio y nunca al intermediario.** Además (§«data subject requests»):
+los intermediarios **deben borrar** los datos que obtienen, y las solicitudes de derechos
+**se dirigen siempre a la parte usuaria, no al intermediario**.
+
+**Consecuencia de producto, que es lo que hace útil al patrón:** el intermediario es
+**infraestructura deliberadamente invisible**. ⇒ **No se puede construir marca de cara al viajero
+sobre esta figura**; el negocio es B2B2C puro y el único comprador posible es el comercio.
+📌 **Para Globant: una propuesta que prometa "experiencia de marca" sobre esta capa está prometiendo
+algo que la norma prohíbe renderizar.**
+
+🔑 **Y aquí converge con el otro intermediario de la industria.** Skift reporta (⚠️ prensa sectorial,
+SECUNDARIO) que la reserva agentic de hoteles de Google **mantiene al hotel o a la OTA como *merchant
+of record*** y le pasa sólo nombre, pago, ocupación y propiedad: **la conversación que produjo la
+reserva se queda en Google.** ⇒ **El intermediario de identidad es invisible por norma y el
+intermediario de comercio es invisible por diseño, y son el MISMO PAPEL ESTRUCTURAL en las dos capas.**
+⚠️ **`merchant of record` ya medía 27 ocurrencias y 2 cabeceras en esta KB antes de esta pasada: la
+convergencia es nueva, el plano de comercio no.**
+
+## Patrón 95 — «La huella de licencia necesita TRES ejes, no dos»
+
+**Forma.** Esta KB publicaba que una huella de licencia debe **declarar dónde empieza y dónde termina**
+el corte (`healthcare 3049-R5`). **Medido aquí sobre seis blobs Apache-2.0 del mismo plano, eso es
+INSUFICIENTE.**
+
+| bytes | repo | qué lo explica |
+|---|---|---|
+| **11.358** | `a-sit-plus/wallet-relying-party`, `chokonaira/eudi-trust` | **salto de línea inicial** (eje: dónde EMPIEZA) |
+| **11.357** | `italia/iam-proxy-italia-wallet-instance-demo`, `webuild-consortium/wp4-architecture` | canónico con apéndice |
+| **11.340** | `procivis/one-core` | 🥇 **el apéndice RELLENADO**: `Copyright 2024 Procivis AG` en vez de `Copyright [yyyy] [name of copyright owner]` |
+| **10.769** | `eudi-dev/eudi-dev` | **apéndice AUSENTE** (191 líneas frente a 201; `grep APPENDIX` = 0) (eje: dónde TERMINA) |
+
+🥇🥇🥇 **EL TERCER EJE ES SI EL APÉNDICE SE HA EJECUTADO.** El apéndice de Apache-2.0 es
+**instructivo**: dice «rellene estos corchetes». `procivis` **lo rellenó**, que es exactamente lo que
+el texto pide. ⇒ **Sus bytes difieren EN EL MEDIO, por hacer lo correcto.** Una huella que sólo
+declare los dos extremos **clasifica mal a quien cumple el apéndice.**
+
+📌 **Y el corolario incómodo: 11.340 < 11.357 pero es MÁS completo** —tiene titular real de copyright
+en vez de un marcador—. **El peso está ANTI-CORRELACIONADO con la completitud en este par.** Extiende
+`healthcare`: *el peso MARCA y NUNCA DECIDE*, y aquí además **marca al revés**.
+
+✅ **MIT, en cambio, QUEDA RESUELTO Y ES UNA DESCOMPOSICIÓN EXACTA.** Cinco repos, cinco totales
+distintos, **un solo invariante**:
+
+| repo | bytes | línea de copyright | resto |
+|---|---|---|---|
+| `Trunks820/Yuntu` | 1.066 | 28 B | **1.038** |
+| `VirajMishra1/wander-agent` | 1.069 | 31 B | **1.038** |
+| `alibaba-flyai/flyai-skill` | 1.070 | 32 B | **1.038** |
+| `zero-to-mastery/travel-guide` | 1.072 | 34 B | **1.038** |
+| `Danceiny/gotry` | 1.073 | 35 B | **1.038** |
+
+🔑 **La constante de MIT no es 1.070 ni 1.071 ni 1.079: es `1.038 B + la línea de copyright`.** Cierra
+la disputa que las pasadas 124, 125 y 81 dejaron abierta como «propiedad del normalizador»:
+**no era del normalizador, era una suma mal planteada.** ⇒ **Publíquese así, y toda huella MIT futura
+se mide restando la línea de copyright.**
