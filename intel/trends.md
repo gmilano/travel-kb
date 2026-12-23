@@ -16551,7 +16551,7 @@ discriminante barato es COMPARAR EL HEAD.** Re-confirma la ley de la pasada 63 f
 cláusula de red. **Partir de ahí y poner IA encima obliga, en lectura corriente, a abrir la fuente del
 cliente.** Decisión que va ANTES de la demo.
 
-## 617. 🆕 Serie de ruido — `intermediary` lo captura **la infraestructura**, no el comercio ni la química — 2026-12-23, pasada 82
+## 617. 🆕 Serie de ruido #22 — `intermediary` lo captura **la infraestructura**, no el comercio ni la química — 2026-12-23, pasada 82
 
 Cota sobre el lema (`81-L2`): `intermediary` **3.378** · `intermediaries` **2.964** ·
 `intermediate` **67.378**. **Cabeza por estrellas: 15 de 15 fuera de plano.** Reparto:

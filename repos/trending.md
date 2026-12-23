@@ -32,7 +32,7 @@ updated: 2026-12-23
 **Nueve repos, nueve empujes en una semana, ocho permisivos.** 📌 **La víspera de la obligación no está
 muerta: es la semana más activa que este plano ha tenido.**
 
-🥇 **SERIE DE RUIDO — `intermediary`: el captor es la INFRAESTRUCTURA, no el comercio ni la química.**
+🥇 **SERIE DE RUIDO #22 — `intermediary`: el captor es la INFRAESTRUCTURA, no el comercio ni la química.**
 Cota sobre el lema (`81-L2`): **`intermediary` = 3.378**, `intermediaries` = 2.964,
 `intermediate` = 67.378. **Cabeza por estrellas: 15 de 15 FUERA DE PLANO**, y el reparto es
 
