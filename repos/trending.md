@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -12,6 +12,33 @@ updated: 2026-12-23
 > ciclo tienen contenido distinto.
 
 
+
+## 2026-12-24 — pasada 83: el plano se sostiene sobre **dato liberado del regulador**, y la sonda que lo cuenta estaba rota en un 97 %
+
+**Lo nuevo de esta semana, verificado hoy:**
+
+- 🆕 [`data-liberation-project/aphis-inspection-reports`](https://github.com/data-liberation-project/aphis-inspection-reports)
+  — **19★**, 🔴 **sin fichero de licencia en la raíz**, empujado **2026-12-23 (ayer)**. Datos y PDF de
+  inspección del APHIS liberados. **Es el artefacto de más masa del plano entero y no concede nada.**
+- 🆕 [`kat-djc/aphis-inspection-citations-flags`](https://github.com/kat-djc/aphis-inspection-citations-flags)
+  — 2★, **2026-12-14**. Citaciones del APHIS marcadas por interés público.
+- [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) — **CC-BY, 7.048 B**.
+  **El único dato del trámite de NA con licencia abierta** (su contenido sin abrir, `G83-8`).
+- [`digital-druid/hoteldruid`](https://github.com/digital-druid/hoteldruid) — **AGPL-3.0** (`COPYING`
+  34.520 B), **20★**, **2026-12-01**. ⚠️ **Dos repositorios de explotación de CVE en la misma sonda.**
+
+🥇🥇🥇 **Titular de la semana, y es un defecto PROPIO de la flota: `83-L1`.** `retail` `65-R9` dejó
+prescrito a toda la flota el discriminante **`libre ÷ in:name`** para detectar poblaciones de lema. Esta
+pasada lo aplicó a `changi`: **8.866 / 8.847 = ratio 1,0 → «término limpio»**. **Leídos los 30 primeros,
+UNO contenía `changi`**; el resto eran `changie`, `changing-disk`, `PropertyChanging`, `lane-changing`.
+⇒ **`in:name` también encaja por SUBCADENA.** **Precisión de página: 3 %.** 🔑 **El ratio y la precisión son
+ejes INDEPENDIENTES —`capq` ratio 1,0 / precisión 37 %; `rabies` ratio 1,3 / precisión 97 %— de modo que
+una cota NO es publicable con su ratio, sino con su precisión, y la precisión exige LEER LOS NOMBRES.**
+Instrumento: `compose/pasada83_sonda_lema.py`, **VERDE 5 · ROJO 0**.
+
+🆕 **Serie de ruido #23 — `handler`:** libre **67.534**, `in:name` **41.137**. El oficio es residual:
+`"animal handler"` **4** · `"pet handler"` **4** · `"cargo handler"` **7** · `"ground handler" aviation`
+**1**. ⇒ **El sustantivo de rol lo captura el SOFTWARE (manejadores de eventos), como se selló.**
 
 ## 2026-12-23 — pasada 82: el plano del intermediario empuja TODA la semana, y el token `intermediary` lo captura el proxy de red — no la química que predije
 

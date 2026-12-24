@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -13,6 +13,35 @@ updated: 2026-12-23
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
 
+
+## 2026-12-24 — pasada 83: el plano animal **tiene seis agentes MIT y ninguno toca el trámite**; la sonda coreana destapa seis repositorios más y **ni uno concede nada**
+
+**Lo nuevo de esta semana, verificado hoy** (`git ls-remote` + concesión leída por canal `git`, `83-L2`):
+
+- 🆕 [`malikjozane/petclearance-api`](https://github.com/malikjozane/petclearance-api) — **MIT** (1.094 B,
+  huella `0cf21bdfd196`), empujado **2026-12-15**. SDK/CLI sin dependencias de conformidad de viaje animal:
+  **plazos de titulación de rabia y reglas de raza por aerolínea**. 🔑 **Es la pieza de REGLA del plano y la
+  única que un encargo puede tomar hoy.**
+- 🆕 [`giopawgofr/pawgo-mcp`](https://github.com/giopawgofr/pawgo-mcp) — **MIT** (1.062 B), **2026-10-22**.
+  **Servidor MCP** de políticas de aerolínea y requisitos por país, declarado para Claude y ChatGPT.
+- 🆕 [`asharara88/vetair`](https://github.com/asharara88/vetair) — **MIT** (1.067 B), **2026-12-15**.
+- 🆕 [`dungnotnull/pet-farm-biosafety-monitor-agent-skill`](https://github.com/dungnotnull/pet-farm-biosafety-monitor-agent-skill)
+  — **MIT** (1.096 B), **5★**, **2026-07-29**. *Harness* de Claude Code para bioseguridad de criadero.
+- 🔴 [`nordeim/wellfond-bms`](https://github.com/nordeim/wellfond-bms) — **SIN LICENCIA**, 2026-05-07.
+  **La única plataforma «Singapore AVS-compliant» del mundo**, y es de **criadero**, no de despacho
+  (`83-R4`).
+- 🔴 **Sonda coreana `"반려동물" 여행` = 6** (`tailsProject/Tails` 1★, `Matama17/petpass`,
+  `dainlee09/mungyeongro`, `BackSeungBeom/PawCheck`, `13JVV/bangapkkori-overview`, `PETTY-HUB/PETTY-BACK`):
+  **los seis existen, los seis sirven al viajero y NINGUNO tiene fichero de licencia** (`83-R5`).
+
+🥇 **Titular de la semana: `83-R4`.** El trámite obligatorio desde el **2026-04-01** (agente reconocido por
+AVS en la CAPQ de Changi) sigue con **cero** implementadores, mientras **la otra** obligación de **la misma
+autoridad, el mismo país y el mismo idioma** —la licencia de criadero— **sí tiene código**. ⇒ **El cero no
+era del canal: era del tamaño de la población obligada** (decenas de empresas, `G83-2`).
+
+🔴 **Y el líder de estrellas del plano es un homógrafo, por quinta pasada consecutiva**:
+`dacnay816y62-hub/fantasy-qiqiguaiguai-skill` (**133★ MIT**) es un *skill* de posts sociales que cae en
+`"pet travel"` porque su descripción dice «pets, travel» (`83-R6`).
 
 ## 2026-12-23 — pasada 82: el agente de viaje mejor recomendado por el buscador no tiene licencia, y el incumbente que SÍ la tiene es Alibaba
 

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -10344,3 +10344,84 @@ distintos, **un solo invariante**:
 la disputa que las pasadas 124, 125 y 81 dejaron abierta como «propiedad del normalizador»:
 **no era del normalizador, era una suma mal planteada.** ⇒ **Publíquese así, y toda huella MIT futura
 se mide restando la línea de copyright.**
+
+## Receta 193 — Montar el expediente de despacho animal en frontera, con lo único que hoy concede algo
+
+**Para qué.** Un encargo de aerolínea, OTA o relocalizadora que quiera prometer «tu mascota llega» sin
+prometer un trámite que ningún software abierto presta hoy.
+
+**Piezas, con su concesión leída del fichero (no la insignia):**
+
+1. **Regla** — [`malikjozane/petclearance-api`](https://github.com/malikjozane/petclearance-api), **MIT**
+   (`LICENSE` 1.094 B, huella **`0cf21bdfd196`**), `HEAD 04a416ec81be`. Es el **único** artefacto del censo
+   que modela plazos de titulación de rabia y reglas de raza por aerolínea. **Entra como librería de
+   cálculo de fechas, no como fuente de verdad normativa.**
+2. **Superficie de agente** — [`giopawgofr/pawgo-mcp`](https://github.com/giopawgofr/pawgo-mcp), **MIT**
+   (1.062 B), `HEAD 29fb70398c4c`. **Servidor MCP**: se enchufa directamente al agente de viaje que esta KB
+   ya cataloga, y expone políticas de aerolínea y requisitos por país como herramientas.
+3. **Dato de autoridad (NA)** — [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data),
+   **CC-BY 7.048 B**. ⚠️ **CC-BY obliga a ATRIBUIR**: si el dato viaja al cliente, la atribución viaja con
+   él. **No es MIT y el normalizador lo dejó solo, que es justamente el aviso.**
+4. **Frontera UE** — [`attoilleirbag/border-kit`](https://github.com/attoilleirbag/border-kit), **MIT**
+   (1.070 B).
+
+**Dónde se enchufa cada pieza.** `petclearance-api` calcula la ventana (rabia → titulación → viaje);
+`pawgo-mcp` la publica como herramienta al agente; el dato de APHIS alimenta el lado estadounidense;
+`border-kit` el europeo.
+
+🔴 **EL HUECO QUE HAY QUE DECIRLE AL CLIENTE EN LA PRIMERA REUNIÓN, Y NO ES NEGOCIABLE.** **Ninguna de las
+cuatro piezas presenta el expediente ante la autoridad.** En Singapur eso **no se puede** desde el
+**2026-04-01** sin un **agente reconocido por AVS** (**47 empresas**, `G83-2`); en EEUU exige el
+**CDC Dog Import Form** refrendado por el USDA **antes de la salida**. ⇒ **La receta automatiza la
+PREPARACIÓN del expediente y termina en la puerta del agente humano. Prometer el despacho es prometer algo
+que hoy no existe en abierto en ninguna región del mundo.**
+
+## Patrón 96 — **«El umbral de población obligada»**: cuándo el mundo abierto escribe un trámite y cuándo no
+
+🥇🥇🥇 **ACOTA EL PATRÓN 92 EN VEZ DE REEMPLAZARLO, Y LA ACOTACIÓN ESTÁ MEDIDA CON UN CONTROL PERFECTO.**
+
+El **patrón 92** dice: *«la población obligada escribe el trámite antes de que el trámite exista»*. La
+pasada 82 lo dejó nominado para falsación porque **el trámite de Changi lleva ocho meses abierto y nadie ha
+escrito nada.** Lo medido esta pasada:
+
+| obligación | autoridad | país | idioma | población obligada | ¿hay código? |
+|---|---|---|---|---:|---|
+| Licencia de **criadero** | **AVS** | Singapur | inglés | centenares | ✅ `nordeim/wellfond-bms` |
+| **Despacho en frontera** (agente reconocido) | **AVS** | Singapur | inglés | **47 empresas** | 🔴 **NINGUNO** |
+
+🔑 **Autoridad, país, idioma y canal son IDÉNTICOS. Sólo cambia el tamaño de la población obligada. El
+código sigue al tamaño.** ⇒ **El patrón 92 necesita un umbral, y el umbral es de POBLACIÓN OBLIGADA, no de
+antigüedad de la norma ni de densidad normativa** —**EMEA tiene la norma más completa del mundo
+(Reglamento (UE) 2026/131, vigente desde el 2026-04-22) y produce UN artefacto permisivo** (`83-R3`).
+
+**Cómo se usa en un encargo.** Antes de prometer que «la comunidad ya habrá resuelto el trámite», **cuéntese
+la población obligada**:
+
+- **Clase ≥ 10⁵** (millones de comercios, de viajeros, de titulares) → **el patrón 92 aplica**: habrá
+  código abierto antes que el trámite, y conviene partir de él.
+- **Clase ≤ 10²** (decenas de licenciatarios) → **el patrón 92 NO aplica**: no habrá nada, y el presupuesto
+  tiene que contemplar **escribirlo desde cero o comprar al intermediario humano**. 📌 **Y no habrá cifra de
+  mercado tampoco, por la misma razón** (addendum de market size de esta pasada).
+- **Zona intermedia (10³–10⁴)** 🔴 **NO MEDIDA: esta pasada tiene un caso a cada lado del hueco y ninguno
+  dentro.** **Se declara desconocida en vez de interpolarse.**
+
+⚠️ **Y una corrección honesta del propio sello: `83-P3` fijó la clase de Changi en 10³ («miles»), heredando
+la frase de la nominación. Medido, es 10¹–10² (47 empresas). La CLASE sellada era una más de la cuenta; la
+dirección del efecto y el umbral se sostienen, la cifra no.**
+
+## Patrón 97 — **«El plano de liberación»**: cuando lo primero que aparece no es la solución sino el raspador
+
+**Mecanismo medido en NA** (`83-R1`): el artefacto de más masa del plano (**19★, empujado ayer**) **no presta
+el trámite: extrae del regulador lo que el regulador publica en PDF.** Debajo de él, **otros tres** hacen lo
+mismo sobre la misma agencia.
+
+**Cómo se lee en cartera.** Cuando la primera capa de un plano regulado es **dato liberado** y no producto:
+
+1. **La autoridad publica mal** — hay un trabajo de ingestión que alguien ya hizo y conviene no repetir.
+2. **La licencia es el riesgo, no el código** — **el líder de 19★ no tiene fichero de licencia en la raíz**
+   y el único con concesión clara es **CC-BY**, que **obliga a atribuir aguas abajo**.
+3. **El producto está aguas arriba del raspador, no aguas abajo** — lo que falta no es más dato, es la pieza
+   que presenta el expediente.
+
+🔑 **Es el mismo mecanismo que `retail` anotó como excepción en LATAM; aquí es la ESPECIE DOMINANTE de una
+región entera. Un raspador no es un cimiento a medias: es un plano que todavía no tiene producto.**

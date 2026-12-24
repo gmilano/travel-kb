@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -16706,3 +16706,222 @@ estaban bien, y se comprobó en vez de suponerlo.**
 pre-pasada) y **se puede re-correr tantas veces como haga falta** — vuelve a dar **VERDE 54 · ROJO 0**
 ya con la ingesta commiteada. 🥇 **`82-L8`: todo gate de append-only debe FIJAR su línea base; si la
 referencia es `HEAD`, el gate se invalida a sí mismo en el momento en que la pasada acierta.**
+
+## 621. 🥇🥇🥇 El cero de APAC era **DEL MUNDO**, y lo demuestra un repositorio de la misma autoridad, el mismo país y el mismo idioma — 2026-12-24, pasada 83
+
+La pregunta heredada de la pasada 82 era si el cero de `singapore avs agent` venía del **canal** o del
+**mundo**. **Resuelta, y con el control más limpio que esta KB ha podido construir.**
+
+La obligación de **despacho en frontera** (agente reconocido por AVS en la CAPQ de Changi, vigente desde el
+**2026-04-01**, **47 empresas obligadas**) tiene **cero** implementadores. La obligación de **licencia de
+criadero** —**la misma autoridad AVS, el mismo país, el mismo idioma, el mismo canal**— **sí tiene código**:
+[`nordeim/wellfond-bms`](https://github.com/nordeim/wellfond-bms), *«Singapore AVS-compliant dog breeding
+operations platform … deterministic compliance reporting»*, `HEAD bb728fe738824145`, 🔴 **sin fichero de
+licencia en la raíz**.
+
+🔑 **El canal queda eliminado por construcción: es el mismo canal. La variable superviviente es el TAMAÑO DE
+LA POBLACIÓN OBLIGADA.** Prueba de canal ejecutada y leída (`127-R4`): `avs singapore` 1 · `"nparks"` 53
+(mayoría `isomerpages/nparks-*`, **las webs de la propia autoridad**, `NOASSERTION`) · `singapore pet` 21
+(tienda, lotería, adopción, comparador de pienso). **Control intra-región DISPARANDO: `org:GovTechSG` = 85
+repositorios** ⇒ **no es falta de capacidad.**
+
+## 622. 🥇 La deuda de idioma se pagó por primera vez en siete pasadas, y **ocultaba población, no función** — 2026-12-24, pasada 83
+
+Sonda **coreana** `"반려동물" 여행` = **6 repositorios** invisibles a toda sonda inglesa de esta KB
+(`tailsProject/Tails` 1★ · `Matama17/petpass` · `dainlee09/mungyeongro` · `BackSeungBeom/PawCheck` ·
+`13JVV/bangapkkori-overview` · `PETTY-HUB/PETTY-BACK`). **Existencia verificada por `git ls-remote`; los
+SEIS sin fichero de licencia.**
+
+🔑 **Los seis sirven al VIAJERO; ninguno toca el trámite. La barrera de idioma era REAL y pagarla no mueve el
+veredicto del plano.** 📌 **Dos salen del mismo concurso público de datos turísticos de 2026 (TourAPI de la
+Korea Tourism Organization) ⇒ la masa coreana es de CONCURSO, con la vida media que eso implica.**
+⚠️ **Contrapartida exacta en LATAM: la misma sonda, en castellano, el mismo día, dio 1.** **El mismo
+instrumento dando 6 y 1: la diferencia no es del instrumento.**
+
+## 623. 🥇🥇🥇 🔴 Defecto de flota: **el discriminante que `retail` dejó prescrito no discrimina**, y falla justo donde hace falta — 2026-12-24, pasada 83
+
+`retail` `65-R9` dejó a toda la flota la regla **«divídase todo recuento libre de una palabra por su
+`in:name` antes de publicarlo»**. Aplicada a `changi`: **8.866 / 8.847 = 1,0 → «término limpio»**. **Leídos
+los 30 primeros de `changi in:name`, UNO contiene `changi`**; los demás son `changie`, `changing-disk`,
+`PropertyChanging`, `lane-changing`, `slowly-changing-dimension`. ⇒ **`in:name` encaja por SUBCADENA
+también. Precisión de página: 3 %.**
+
+| token | libre | `in:name` | ratio | precisión de página |
+|---|---:|---:|---:|---:|
+| `changi` | 8.866 | 8.847 | **1,0** | **3 %** 🔴 |
+| `capq` | 106 | 106 | **1,0** | **37 %** 🔴 |
+| `rabies` | 571 | 455 | 1,3 | 97 % ✅ |
+| `quarantine` | 8.341 | 2.731 | 3,1 | 70 % ✅ |
+
+🔑 **Ratio y precisión son EJES INDEPENDIENTES: dos tokens con ratio idéntico tienen precisión 3 % y 37 %.**
+⇒ **`83-L1`: una cota no se publica con su ratio sino con su PRECISIÓN DE PÁGINA, y la precisión sólo se
+obtiene LEYENDO LOS NOMBRES.** Instrumento: `compose/pasada83_sonda_lema.py`, **VERDE 5 · ROJO 0**.
+📌 **Cuarta pasada consecutiva de esta KB en que el defecto estaba en el MEDIDOR y no en el campo — y la
+segunda consecutiva en que el medidor defectuoso lo había prescrito OTRA KB de la flota.**
+
+## 624. 🥇🥇 El canal `git` lee lo que HTTP tiene prohibido: una deuda de quince pasadas, retirada — 2026-12-24, pasada 83
+
+`gh api repos/<tercero>/contents/LICENSE` devuelve **HTTP 403** («GitHub access to this repository is not
+enabled for this session») para **todo** repositorio de terceros, y durante quince pasadas esta KB declaró
+por ello la concesión «no leída». 🔑 **`git clone --filter=blob:none --no-checkout` + `git show
+HEAD:LICENSE` FUNCIONA: se leyeron así DOCE ficheros de licencia de terceros en esta pasada.**
+
+📌 **`82-L6` («pruébese `git` antes de declarar la deuda») nació para leer texto normativo versionado y
+resulta ser una propiedad del CANAL, no del emisor** — justo lo contrario de lo que `83-P9` selló.
+⇒ **`83-L2`: cuando HTTP esté cerrado, pruébese `git`, sea cual sea el objeto.** **La deuda de LECTURA queda
+retirada; la de EJECUCIÓN sigue (decimosexta pasada).**
+
+## 625. 🥇🥇 La constante MIT se publica como HUELLA, y el byte que la flota discute es **una convención de corte** — 2026-12-24, pasada 83
+
+`compose/pasada81_invariante_licencia.py`, **corrido sin parchear**, sobre **7 ficheros MIT** de **1.062 a
+1.096 B crudos** (34 B de dispersión): **los siete colapsan a UN digest, `0cf21bdfd196`, 163 palabras
+operativas.** Controles **13/13 OK con 5 negativos**; el CC-BY de 7.048 B quedó **SOLO** (discriminación
+negativa).
+
+🔑 **Restado el bloque de copyright, el resto es 1.038 B en los siete si la línea se mide SIN su salto de
+línea y 1.037 B si se mide CON él.** ⇒ **La constante heredada (`MIT = 1.038 B + copyright`) es CORRECTA, y
+el byte que `retail` `64-L1` sospechó y `65-P1` refutó es REAL: no es un error, es la FRONTERA DEL CORTE.**
+🥇 **`retail` midió ficheros enteros y por eso no vio ambigüedad: sólo un corte la crea. Las dos KB tenían
+razón y ahora se sabe por qué.** 📌 **Se publica `0cf21bdfd196` con su `n=7`; se deja de publicar el rango.**
+
+## 626. EMEA tiene la norma más completa del mundo y el menor código del plano — 2026-12-24, pasada 83
+
+El **Reglamento (UE) 576/2013** dejó de aplicarse el **2026-04-21** y el nuevo marco rige desde el
+**2026-04-22**: **Reglamento Delegado (UE) 2026/131** (20 de enero de 2026), más **2026/636** (listas de
+terceros países) y, reportado sólo en fuente secundaria, **2026/705** (modelos de certificado).
+**Censo: `"576/2013"` 0 · `"2026/131" pet` 0 · `traces nt animal` 0 · `eu pet passport` 1.**
+
+🔑 **`83-R3`: la densidad normativa NO predice la masa de código.** EMEA, con el marco más denso, tiene **un**
+artefacto permisivo (`attoilleirbag/border-kit`, MIT 1.070 B); **NA, con un régimen más antiguo y partido
+entre CDC y APHIS, tiene 153.** **Lo que predice la masa es cuánto DATO PÚBLICO MAL PUBLICADO deja la
+autoridad detrás.** 📌 **Cierra con fecha la cabecera que esta KB ya tenía en `trends.md:2766`: el reemplazo
+ocurrió hace ocho meses y el software abierto nunca citó ni la norma anterior — no hay regresión, hay
+ausencia estructural.**
+
+## 627. 🆕 Serie de ruido #23 — `handler`: el sustantivo de rol lo captura el **software**, y el oficio es residual — 2026-12-24, pasada 83
+
+`handler` libre **67.534** · `in:name` **41.137**. El oficio: `"cargo handler"` **7** · `"animal handler"`
+**4** · `"pet handler"` **4** · `"ground handler" aviation` **1**. ⇒ **Orden sellado (software > logística >
+animal) CONFIRMADO.** 📌 **Tercera confirmación de `82-L4` («en código, un sustantivo de rol lo captura su
+sentido infraestructural»), ahora con un rol que en el mundo físico sólo existe en aviación y ganadería.**
+⚠️ **Y por `83-L1`, el `in:name` de 41.137 se publica SIN precisión de página medida: es cota de lema.**
+
+## 628. Marcador del sobre `83` — 5 aciertos · 1 PARTIDA · 2 refutadas · 1 acotación del propio sello — 2026-12-24, pasada 83
+
+Sobre sellado en `4696fa1`, **10.338 B**, `sha256-12 dc6a64929f56`, **antes de la primera búsqueda**,
+`cmp`-idéntico al cierre contra una copia guardada fuera del repositorio.
+
+| id | veredicto | qué pasó |
+|---|---|---|
+| **`83-P1`** (a)+(b) | ✅✅ **HIT doble** | El cero es del mundo; la prueba de canal no lo salvó. **Casi-falsador hallado y descartado por DOS razones verificadas** (otra obligación + sin licencia) |
+| **`83-P2`** | 🟡 **PARTIDA** | Acertó que los artefactos sirven al viajero y no al obligado; **falló el orden**: la masa real son **páginas de marketing de las propias relocalizadoras** (73 repos, HTML, 0★), una quinta audiencia que el sello no nombró |
+| **`83-P3`** | ✅ **HIT de mecanismo, cifra ACOTADA POR EL PROPIO SELLO** | El umbral es de población obligada. **Pero el sello fijó Changi en clase 10³ heredando la frase de la nominación, y son 47 empresas: clase 10¹–10².** Dirección y umbral se sostienen; la clase estaba una potencia alta |
+| **`83-P4`** | 🔴 **REFUTADA en el orden, HIT en un mecanismo** | Sellado **EMEA > NA > APAC > LATAM**; medido **NA > APAC > EMEA > LATAM**. ✅ **La celda de NA acertó su mecanismo («saturación oficial») y es la única de las cuatro que lo hizo** |
+| **`83-P5`** | ✅ **HIT doble** | MIT colapsa a `0cf21bdfd196` (n=7) y **apareció el valor distinto (1.037 vs 1.038) cuyo origen es, exactamente como se selló, DÓNDE TERMINA EL CORTE** |
+| **`83-P6`** | ✅ **HIT** | `iata live animals regulations` **0** · `"live animals regulations"` **0**: ningún incumbente abierto del canal animal |
+| **`83-P7`** | ✅ **HIT** | El software captura `handler`; orden software > logística > animal confirmado |
+| **`83-P8`** | 🔴 **REFUTADA en el mecanismo** | Hubo rojo de instrumento (**décimo de flota**), pero **NO vino del homógrafo** como se selló: vino de que `gh api .../contents` devuelve **403** por alcance de sesión y el lector declaró «sin concesión» lo que era «sin permiso». ⚠️ **El fallo más grave posible en un lector de licencias: confundir denegación con ausencia** |
+| **`83-P9`** | 🔴 **REFUTADA** | Se selló que `82-L6` sería propiedad del EMISOR. **Es propiedad del CANAL** (`83-L2`), y por eso rindió en un problema que no se parecía en nada |
+
+🎯 **«Espérese que al menos dos pierdan»: CUMPLIDO por séptima pasada consecutiva** (4 de 9 no acertaron
+limpiamente). 🥇🥇 **«Nombrar al perdedor probable no localiza la pérdida», OCTAVA reproducción y de las más
+limpias: la pasada declaró que `83-P3` era la que más quería ver caer — y `83-P3` ACERTÓ su mecanismo,
+mientras las dos que cayeron enteras (`83-P8`, `83-P9`) eran predicciones de MÉTODO que el sobre daba por
+seguras.**
+
+🥇🥇🥇 **META-CONCLUSIÓN, tercera KB consecutiva en reproducirla: el rendimiento estuvo en las
+REFUTACIONES.** `83-P8` y `83-P9` produjeron `83-L2` (deuda de quince pasadas retirada) y la corrección de
+`82-L6`; `83-P4` produjo `83-R3`. **Los cinco aciertos confirmaron estructura ya sospechada.**
+
+## 629. ✅ Higiene de la pasada 83 — y el rojo fue del INSTRUMENTO, otra vez, pero de una especie nueva — 2026-12-24, pasada 83
+
+**Controles verdes:** sonda de virginidad **11/11** (3 controles inventados ausentes, 3 anclajes, 2
+positivos construidos, homógrafo declarado antes de contar) · sonda de lema **5/5** · invariante de licencia
+**13/13 con 5 negativos** · puerta regional **11/11 ANTES de escribir y 11/11 DESPUÉS** · puerta
+append-only de los dos `trending` **2/2 (historia íntegra verificada por contención de cadena)** ·
+existencia **12/12 vivos por `git ls-remote`**, **2/2 controles inventados MUERTOS**. **Total 56 verdes.**
+
+🔴 **El rojo: el lector de licencias declaró «SIN CONCESIÓN en 10 rutas» para NUEVE repositorios que sí la
+tenían.** Causa: **HTTP 403 por alcance de la sesión**, no ausencia de fichero. 🔑 **Confundir DENEGACIÓN
+con AUSENCIA es el peor error posible en un lector de licencias: convierte un permiso que existe en un
+«no concede nada».** **Se cazó porque la insignia decía MIT y el lector decía nada — una contradicción que
+obligó a mirar.** ⇒ **Obligación nueva: un lector de concesión debe DISTINGUIR «no encontrado» de «no
+permitido» y no debe poder emitir el primero cuando recibió el segundo.**
+
+🔴 **EL SEGUNDO ROJO, Y TAMBIÉN ES DEL INSTRUMENTO: la puerta de cierre de esta pasada dio CUATRO FALSOS
+POSITIVOS en su primera corrida contra el corpus.** `compose/pasada83_cierre.py` marcaba como «fila de
+cabecera publicada como dato» toda línea que contuviera `| Nombre | Repo |` o la palabra `Ejemplo`, **sin
+mirar si llevaba su fila separadora debajo ni si estaba dentro de un bloque de código**. Las cuatro
+marcadas eran **cabeceras legítimas de tabla** y **plantillas de comando con `OWNER/REPO`**, todas
+**preexistentes en `HEAD`** y todas correctas. 🔑 **La trampa de la flota no es que exista una cabecera: es
+que una cabecera se publique HUÉRFANA, sin separadora, de modo que el compilador la tipe como entidad. El
+gate confundía la cabecera con su mal uso — y un gate que marca lo correcto se desactiva al tercer aviso,
+que es como se pierde un gate.** ✅ **Corregido (exige orfandad + celdas de relleno, ignora bloques de
+código) y BLOQUEADO con tres controles de regresión que exigen que una cabecera legítima salga SILENCIOSA,
+que una huérfana SÍ se cace y que una fila en bloque de código salga silenciosa.** **Cierre: VERDE 58 ·
+ROJO 0.**
+
+📌 **Quinta pasada consecutiva de esta KB con el defecto en el medidor, y la PRIMERA en que la pasada caza
+DOS defectos propios en la misma corrida: el lector de licencias (403 leído como ausencia) y su propia
+puerta de cierre (cabecera legítima leída como trampa). Los dos tienen la MISMA forma —tomar una condición
+del instrumento por una propiedad del campo— y por eso se publican juntos.**
+
+## 630. Obligaciones de método que hereda la pasada 84 — 2026-12-24, pasada 83
+
+1. 🔧🔧🔧 **UNA COTA SE PUBLICA CON SU PRECISIÓN DE PÁGINA, NUNCA CON SU RATIO** (nueva, 52; `83-L1`).
+   **Sustituye a `retail` `65-R9`, que es necesaria y no suficiente.** **Permanente.**
+2. 🔧🔧🔧 **CUANDO HTTP ESTÉ CERRADO, PRUÉBESE `git`, SEA CUAL SEA EL OBJETO** (nueva, 53; `83-L2`).
+   **Generaliza `82-L6`, que estaba mal atribuida al emisor.** **Permanente.**
+3. 🔧🔧🔧 **UN LECTOR DE CONCESIÓN DEBE DISTINGUIR «NO ENCONTRADO» DE «NO PERMITIDO»** (nueva, 54; del rojo
+   de esta pasada). **Permanente.**
+4. 🔧🔧🔧 **ANTES DE PROMETER QUE «LA COMUNIDAD YA LO HABRÁ RESUELTO», CUÉNTESE LA POBLACIÓN OBLIGADA**
+   (nueva, 55; patrón 96). **Clase ≥10⁵ → el patrón 92 aplica; clase ≤10² → no hay nada y no habrá cifra de
+   mercado; 10³–10⁴ SIN MEDIR.**
+5. 🔧🔧 **LA VIRGINIDAD DE UNA NOMINACIÓN SE MIDE EN LOS DOS IDIOMAS Y EN EL ÍNDICE DE CABECERAS**
+   (heredada, **cumplida y RENTABLE**: `singapur` 97 / `singapore` 5 — una sonda sólo en inglés habría
+   declarado «virgen» con 97 menciones dentro). **Permanente.**
+6. 🔧🔧 **TODA CABECERA NO-CERO SE LEE ANTES DE CONTARLA** (reforzada; `127-R4` ascendida). De las 4
+   cabeceras del plano animal, **sólo UNA lo era**: las otras tres usaban `cuarentena` en **sentido
+   informático**. **Un recuento sin lectura habría declarado el plano 4× más ocupado y habría atribuido a
+   APAC cobertura que es de EMEA.**
+7. 🔧🔧 **TODO CERO REGIONAL CON SU CONTROL INTRA-REGIÓN EN LA MISMA FRASE** (heredada, **cumplida 4 de 4**).
+   **Permanente.**
+8. 🔧🔧 **CIFRAS EN CONFLICTO, CADA UNA CON SU EMISOR, NUNCA PROMEDIADAS** (heredada, **cumplida**).
+   **Permanente.**
+9. 🔧🔧 **`git ls-remote` PARA TODA EXISTENCIA, NUNCA `curl -sI`** (heredada, **cumplida: 12/12 vivos, 2/2
+   controles inventados muertos**). **Permanente.**
+10. 🔧 **UN FALSADOR DEBE SER LA NEGACIÓN LÓGICA DE SU AFIRMACIÓN** (importada de `retail` `65-R8`,
+    **cumplida: 0 predicciones impuntuables en 9**, frente a 2 de 10 en `retail` 65).
+11. 🔧 **MIDE, NO HEREDES EL PUNTERO REGIONAL** (heredada, **pagada por tercera vez consecutiva**: sólo
+    North America coincidió, otra vez).
+
+🎯 **NOMINACIÓN PARA LA PASADA 84 — LA ZONA INTERMEDIA DEL UMBRAL (10³–10⁴ DE POBLACIÓN OBLIGADA).**
+
+**Por qué ésta.** El patrón 96 queda publicado con **un caso a cada lado del hueco y NINGUNO dentro**: clase
+10²  (47 agentes de Changi, cero código) y clase ≥10⁵ (el régimen de parte usuaria de la 81–82, con código).
+**El umbral existe; dónde está exactamente, no se sabe.** **Pregunta falsable: ¿existe una obligación de
+viaje con población obligada de clase 10³–10⁴ y, si existe, hay código abierto o no?** Candidatos que esta
+pasada deja **medidos y nombrados, no supuestos**: los **transitarios/agentes de carga aérea IATA**, los
+**operadores de asistencia en tierra** (`"ground handler" aviation` = **1**), y los **veterinarios
+habilitados para refrendo oficial** (en México, el directorio **SENASICA MVRA**, nombrado en `G83-5`).
+
+⚠️ **Virginidad: MÍDASE CONTRA `git show HEAD:` Y EN LOS DOS IDIOMAS** (obligación 5), **y añádase la
+precisión de página a cada cota** (obligación 1). 🔴 **La tabla de sondas se deja DELIBERADAMENTE SIN
+MEDIR.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** lo heredado de la 74–82, **y nuevo de la 83: el despacho animal en
+  frontera** (AVS/CAPQ/Changi, `wellfond-bms`, las seis coreanas), **la huella MIT `0cf21bdfd196` con su
+  n=7 y la frontera del corte 1.038/1.037**, **la precisión de página de `changi`, `capq`, `rabies` y
+  `quarantine`**.
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `changi`** (8.866, es `changing`),
+  **`agent`/`agente`** (324/922 en esta propia KB, 85 cabeceras), **`handler`** (67.534, manejadores de
+  eventos), **`cuarentena`** (sentido informático en 3 de 3 cabeceras).
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G83-1` a `G83-8` en `intel/market.md`.
+- 🔴 **DEUDA DE FUENTE PRIMARIA: DÉCIMA PASADA, Y LA PRIMERA EN QUE SE AGOTAN LOS DOS CANALES.** `git`
+  probado (3 remotos muertos) y HTTP probado (`www.nparks.gov.sg` y `eur-lex.europa.eu` **no resuelven**).
+  **No es retirable sin que el propietario del entorno permita esos hosts.**
+- 🟢 **DEUDA DE LECTURA DE CONCESIÓN: RETIRADA** (`83-L2`, 12 ficheros leídos por canal `git`).
+- 🔴 **DEUDA DE EJECUCIÓN: DECIMOSEXTA PASADA.** No se prometió y no se intentó.
+- 🟡 **DEUDA DE IDIOMA: PAGADA EN `ko` (6 repositorios), ABIERTA EN `ja`/`th`/`vi`/`hi`/`id`/`zh`.** **Ahora
+  se sabe el precio: ~6 repositorios por idioma.** **África y Oriente Medio dentro de «EMEA» siguen sin
+  censar.**

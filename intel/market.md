@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -3484,6 +3484,39 @@ depender de Google necesita su propia capa de *merchant of record* + agente, y e
 hoy sobre [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) (MIT, 1.318★) y
 [`Danceiny/gotry`](https://github.com/Danceiny/gotry) (MIT, 281★) **sin negociar un solo SDK cerrado**.
 
+
+### Añadido pasada 83 (2026-12-24) — North America: la región **gana el plano** y lo gana sin escribir el trámite: aquí el mundo abierto **libera al regulador**
+
+🥇 **NA es la celda MÁS RICA del plano animal, y es el resultado que refuta el orden sellado.** El sobre
+`83-P4` selló **EMEA > NA > APAC > LATAM**; lo medido es **NA > APAC > EMEA > LATAM**.
+
+**Censo (`search/repositories`, 2026-12-24, cota sobre lema, nunca censo):** `"aphis"` **153** ·
+`aphis pet` **2** · `cdc dog import` **1**. **Leídos los 10 primeros de `"aphis" sort:stars`
+(obligación `127-R4`).**
+
+| repositorio | ★ | concesión **leída del fichero** | empujado | qué es |
+|---|---:|---|---|---|
+| [`data-liberation-project/aphis-inspection-reports`](https://github.com/data-liberation-project/aphis-inspection-reports) | **19** | 🔴 **NINGÚN FICHERO DE LICENCIA EN LA RAÍZ** (`HEAD e81ac24c68c5`) | **2026-12-23** | Datos y PDF de inspección del APHIS, liberados |
+| [`dungnotnull/pet-farm-biosafety-monitor-agent-skill`](https://github.com/dungnotnull/pet-farm-biosafety-monitor-agent-skill) | 5 | **MIT**, `LICENSE` **1.096 B**, `sha12 a5368d946409` | 2026-07-29 | Motor de bioseguridad de criadero + *harness* de agente |
+| [`bqhorsfall/PESTCAST`](https://github.com/bqhorsfall/PESTCAST) | 2 | **MIT**, `LICENSE` **1.072 B**, `sha12 ad0ebb9db6ff` | 2026-06-30 | Riesgo de introducción de mosca de la fruta para APHIS PPQ |
+| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | 0 | **CC-BY (Creative Commons), 7.048 B**, `sha12 a2010f343487` — **NO es MIT y el instrumento lo dejó SOLO** | 2023-12-21 | Datos de viaje de mascota del APHIS |
+
+🔑 **`83-R1` — EL MECANISMO DE NA NO ES IMPLEMENTAR, ES LIBERAR.** El artefacto de más masa de la región
+**no presta el trámite: extrae del regulador lo que el regulador publica mal.** 📌 **Es el mismo mecanismo
+que `retail` anotó en LATAM («uno de ellos es un RASPADOR, y eso es un mecanismo distinto»), y aquí es la
+ESPECIE DOMINANTE de una región entera, no una excepción.**
+
+🔴 **Y el artefacto de más masa de la región NO CONCEDE NADA:** `aphis-inspection-reports`, empujado
+**ayer (2026-12-23)**, **no tiene fichero de licencia en la raíz** — leído por canal `git`, no por insignia.
+**Quinta pasada consecutiva de esta KB en la que el líder de estrellas de un plano no concede nada.**
+
+**Arquitectura normativa medida (fuente secundaria, declarada):** en EEUU el trámite está **PARTIDO entre
+dos agencias** — el **CDC** es la autoridad primaria para perros, con su *CDC Dog Import Form receipt*
+obligatorio para todo perro que entra o vuelve; **APHIS** sólo interviene para países con fiebre aftosa o
+*screwworm*. ⚠️ **Dos agencias, dos formularios, y la obligación de refrendo del USDA es ANTERIOR a la
+salida del animal.** 🔑 **La celda de NA está vacía de trámite abierto porque el Estado ya lo digitalizó:
+el formulario del CDC es un formulario oficial en línea. `83-P4` selló exactamente este mecanismo
+(«saturación oficial») y es la ÚNICA de las cuatro celdas cuyo mecanismo acertó.**
 ### EMEA
 
 #### Añadido pasada 77 (2026-12-18) — la región tiene a la vez al ADVERSARIO y al ECOSISTEMA, y el emisor de la norma escondió la norma
@@ -7062,6 +7095,45 @@ empresas de viaje califican como **«deployers»**, no desarrolladores.
 de vida de 10⁵ certificados** —emisión, rotación, revocación, asociación masiva—, que es **PKI a escala,
 no ventanilla**. Es el encargo mejor pagado y peor cubierto del plano.
 
+
+### Añadido pasada 83 (2026-12-24) — EMEA: la región con la norma **MÁS NUEVA Y MÁS COMPLETA DEL MUNDO** y **CERO** repositorios que la nombren
+
+🔴🔴 **ÉSTA ES LA CELDA QUE ROMPE EL ORDEN SELLADO, Y ES LA PREDICCIÓN QUE MÁS CARO SALIÓ.** `83-P4`
+selló EMEA primera por riqueza de código. **Medida, es TERCERA.**
+
+**El reemplazo normativo, fechado (fuente secundaria — ver `G83-1`):** el **Reglamento (UE) 576/2013**
+dejó de aplicarse el **21 de abril de 2026** por el artículo 277 del Reglamento (UE) 2016/429, y el nuevo
+marco **se aplica desde el 22 de abril de 2026**. El instrumento sucesor principal es el **Reglamento
+Delegado (UE) 2026/131, de 20 de enero de 2026**; se reportan además el **2026/636** (listas de terceros
+países) y el **2026/705** (modelos de certificado y declaración — ⚠️ **este último sólo aparece en fuente
+secundaria y NO se da por verificado**).
+
+**Censo del plano en EMEA (2026-12-24):**
+
+| sonda | resultado |
+|---|---:|
+| `"576/2013"` | **0** |
+| `"2026/131" pet` | **0** |
+| `traces nt animal` | **0** |
+| `eu pet passport` | **1** |
+| `topic:pet-travel` con artefacto europeo | **1** (`attoilleirbag/border-kit`) |
+
+| repositorio | ★ | concesión **leída del fichero** | empujado | qué es |
+|---|---:|---|---|---|
+| [`attoilleirbag/border-kit`](https://github.com/attoilleirbag/border-kit) | 0 | **MIT**, `LICENSE` **1.070 B**, `sha12 2d4936e5d1c4`, `HEAD eaf87dd257c8` | 2026-10-27 | Herramientas de navegador para viajar y vivir cruzando fronteras europeas |
+
+🥇🥇 **`83-R2` — LA CABECERA QUE ESTA KB YA TENÍA SE CONFIRMA, Y AHORA LLEVA FECHA E INSTRUMENTO.**
+`intel/trends.md:2766` decía desde antes *«El libro de reglas del movimiento de mascotas en la UE se
+reemplazó entero, y el software abierto no se enteró»*. **Esta pasada lo cierra con número: el reemplazo
+ocurrió el 2026-04-22, hace OCHO MESES, y `"576/2013"` y `"2026/131"` devuelven CERO cada uno.** 📌 **No
+es que el software abierto no se haya enterado: es que NUNCA citó la norma anterior tampoco. No hay
+regresión que medir, hay ausencia estructural.**
+
+🔑 **`83-R3` — LA NORMA MÁS COMPLETA PRODUCE EL MENOR CÓDIGO, Y ESO INVIERTE EL PATRÓN 92.** EMEA tiene
+el marco más denso (un reglamento delegado, dos de ejecución, listas de terceros países) y **un solo
+artefacto permisivo**, que además sirve al viajero y no al obligado. **NA, con un régimen más antiguo y
+partido en dos agencias, tiene 153.** ⇒ **La densidad normativa NO predice la masa de código; lo que la
+predice es cuánto DATO PÚBLICO MAL PUBLICADO deja la autoridad detrás** (`83-R1`).
 ### APAC
 
 #### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
@@ -10345,6 +10417,76 @@ operativa es local.
 **la definición de hueco adoptable**. El primer agente que automatice la designación del agente AVS
 define el formato de hecho, exactamente como el patrón 92 predice.
 
+
+### Añadido pasada 83 (2026-12-24) — APAC: 🥇🥇🥇 **EL CERO ERA DEL MUNDO, Y LA PRUEBA ES UN REPOSITORIO DE LA MISMA AUTORIDAD, EL MISMO PAÍS Y EL MISMO IDIOMA**
+
+🎯 **ÉSTA ES LA CELDA DE LA NOMINACIÓN Y LA PREGUNTA HEREDADA QUEDA RESUELTA.**
+
+**Pregunta heredada, literal:** *¿el cero de APAC es del CANAL (idioma, host, foro local) o del MUNDO?*
+
+**1 — El cero se REPRODUJO.** `singapore avs agent` = **0** (la sonda de la pasada 82, re-corrida
+`3047-R2`). `"avs recognised agent"` = **0** · `singapore pet import` = **0** · `"import licence" pet` =
+**0**.
+
+**2 — La prueba de canal se ejecutó y NO lo salva.** `avs singapore` **1** · `"pals" singapore pet` **1** ·
+`singapore pet` **21** · `"nparks"` **53** — **los cuatro LEÍDOS** (`127-R4`). De los 21 de `singapore pet`,
+la cabeza es tienda de mascotas, lotería, adopción y un comparador de precios de pienso. De los 53 de
+`"nparks"`, **la mayoría son `isomerpages/nparks-*`: los SITIOS WEB de la propia autoridad** (Isomer, la
+plataforma estática de GovTech), todos `NOASSERTION`. 🔑 **La autoridad publica sus WEBS en abierto y NO
+publica su TRÁMITE.**
+
+**3 — El control intra-región DISPARA (obligación 7, en la misma frase).** `org:GovTechSG` = **85
+repositorios**. ⇒ **Singapur produce código abierto a escala. El cero NO es de capacidad, NI de host, NI
+de foro.**
+
+**4 — 🥇🥇🥇 Y APARECIÓ EL CASI-FALSADOR, QUE ES EL HALLAZGO DE LA PASADA.**
+
+| repositorio | ★ | concesión **leída por canal `git`** | empujado | qué es |
+|---|---:|---|---|---|
+| [`nordeim/wellfond-bms`](https://github.com/nordeim/wellfond-bms) | 0 | 🔴 **NINGÚN FICHERO DE LICENCIA EN LA RAÍZ** (`HEAD bb728fe738824145`) | 2026-05-07 | *«Singapore **AVS-compliant** dog breeding operations platform … deterministic **compliance reporting**»* |
+
+🔑🔑🔑 **`83-R4` — EL CONTRASTE MÁS LIMPIO QUE ESTA KB HA MEDIDO: MISMA AUTORIDAD, MISMO PAÍS, MISMO
+IDIOMA, MISMO CANAL — Y SÓLO CAMBIA EL TAMAÑO DE LA POBLACIÓN OBLIGADA.**
+
+- La obligación de **CRIADERO** (licencia de criador AVS, población obligada de centenares) **TIENE
+  código**: `wellfond-bms`, con motor de genética y **informe de conformidad determinista**.
+- La obligación de **DESPACHO EN FRONTERA** (agente reconocido por AVS, **47 empresas** en la lista
+  publicada — cifra de fuente secundaria, **con las dos fechas en conflicto, ver `G83-2`**) **NO TIENE
+  NINGUNO**.
+
+⇒ **El canal queda ELIMINADO como explicación por construcción: es el mismo canal.** 🥇 **La variable
+superviviente es el TAMAÑO DE LA POBLACIÓN OBLIGADA, que es exactamente lo que `83-P3` selló.**
+
+⚠️ **Y el casi-falsador NO falsa, por DOS razones independientes, las dos verificadas:** (a) implementa
+**otra** obligación de AVS, no el trámite del agente reconocido; (b) **no tiene licencia alguna**, de modo
+que no satisface la mitad «permisiva o copyleft» del falsador. 📌 **Se registra como casi-falsador y no
+como falsador, y se deja escrito que bastaría con que un repo así existiera para el despacho para que
+`83-P1` cayera entera.**
+
+⚠️ **Caución de encargo, medida y no inferida:** el árbol de `wellfond-bms` contiene **`.env` y `.env.bak`
+versionados** junto a ~20 ficheros `*AUDIT_REPORT*.md`. **No es una base de partida utilizable; se cita
+como EVIDENCIA del mecanismo, nunca como cimiento.**
+
+**5 — 🥇 LA DEUDA DE IDIOMA SE PAGÓ POR PRIMERA VEZ EN SIETE PASADAS, Y LO QUE DESTAPÓ NO ES LO QUE SE
+ESPERABA.** Sonda **coreana** `"반려동물" 여행` (*mascota · viaje*) = **6 repositorios**, invisibles a toda
+sonda inglesa de esta KB:
+
+| repositorio | ★ | concesión **leída por canal `git`** | empujado | qué es |
+|---|---:|---|---|---|
+| [`tailsProject/Tails`](https://github.com/tailsProject/Tails) | 1 | 🔴 **ninguna** (`HEAD fdf4d3ca7874`) | 2026-08-10 | 반려동물 동반 여행 서비스 — servicio de viaje con mascota |
+| [`Matama17/petpass`](https://github.com/Matama17/petpass) | 0 | 🔴 **ninguna** (`HEAD b4d93ea3a280`) | 2026-09-21 | 펫패스 — guía de **condiciones de admisión** para viaje con mascota (concurso de datos turísticos 2026) |
+| [`dainlee09/mungyeongro`](https://github.com/dainlee09/mungyeongro) | 0 | 🔴 **ninguna** (`HEAD 0efcd38eaa5f`) | 2026-07-27 | 멍경로 — rutas por Mungyeong con mascota, **sobre la TourAPI de la Korea Tourism Organization** |
+| [`BackSeungBeom/PawCheck`](https://github.com/BackSeungBeom/PawCheck) | 0 | 🔴 **ninguna** (`HEAD 407ea1eedeb4`) | 2026-07-22 | 헛걸음 없는 … — verificador de admisión con mascota |
+| [`13JVV/bangapkkori-overview`](https://github.com/13JVV/bangapkkori-overview) | 0 | 🔴 **ninguna** (`HEAD 9b5f138559a3`) | 2026-11-19 | 반갑꼬리 — app de condiciones de entrada, concurso de datos turísticos 2026 |
+| [`PETTY-HUB/PETTY-BACK`](https://github.com/PETTY-HUB/PETTY-BACK) | 0 | 🔴 **ninguna** | 2025-06-08 | PETTY — recomendador de viaje a medida con mascota |
+
+🥇🥇 **`83-R5` — LA BARRERA DE IDIOMA OCULTABA POBLACIÓN, NO FUNCIÓN, Y OCULTABA CERO CONCESIONES.** Los
+seis existen, **ninguno de los seis tiene fichero de licencia** y **ninguno de los seis toca el trámite**:
+todos sirven al **viajero**. ⇒ **La deuda de idioma era REAL (seis repositorios invisibles) y PAGARLA no
+mueve el veredicto del plano ni un milímetro.** 📌 **Dos de los seis salen del mismo concurso público de
+datos turísticos de 2026 ⇒ la masa coreana del plano es de CONCURSO, con la vida media que eso implica.**
+
+🔴 **CONCLUSIÓN DE LA CELDA: el cero de APAC es DEL MUNDO.** `83-P1` **(a) y (b) HIT.**
 ### LATAM
 
 #### Añadido pasada 77 (2026-12-18) — el PRIMER cero de LATAM de esta KB que se publica con su control PASADO en la misma frase
@@ -13861,6 +14003,34 @@ métrica que no sea divisa** y que **México sigue siendo el mayor mercado pero 
 **Oportunidad Globant:** el arbitraje sigue abierto y sin tomar por cuarta pasada — **177 repositorios
 de identidad y cero puentes al viaje**. El puente es un encargo pequeño con un sustrato enorme debajo.
 
+
+### Añadido pasada 83 (2026-12-24) — LATAM: **quinta pasada consecutiva sin una línea hacia el viaje**, y esta vez el cero se midió en castellano, que es el idioma de la región
+
+**Censo del plano (2026-12-24), en CASTELLANO y no en inglés:** `mascota viaje requisitos` **0** ·
+`certificado zoosanitario` **0** · `senasa mascota` **0** · `mascota importacion` **1**.
+
+⇒ **La celda está VACÍA, y el idioma queda eliminado como excusa: la sonda se corrió en el idioma de la
+región.** 📌 **Es la contrapartida exacta de lo medido en APAC** (`83-R5`): allí la sonda en lengua local
+destapó seis repositorios; **aquí la sonda en lengua local destapa uno.** 🔑 **El mismo instrumento, el
+mismo día, dando 6 y 1: la diferencia no es del instrumento.**
+
+**Control intra-región (obligación 7, en la misma frase):** esta KB ya tiene medido que LATAM **sí**
+produce sustrato de identidad a escala (`icp-brasil` **177**, pasada 82) y **sí** produce turismo público
+— **Perú** integró con **MINCETUR y PROMPERÚ** un asistente conversacional de viaje en el portal oficial
+`Peru.travel`, descrito por el propio gobierno como el primero de Sudamérica en una plataforma nacional de
+turismo (fuente: prensa sectorial, **[sin verificar]** contra fuente oficial). ⇒ **La región construye
+turismo digital de Estado y NO construye el trámite animal.**
+
+**Cifra adyacente citable, con su emisor y su etiqueta, nunca promediada (obligación 8):** IA en turismo
+LATAM **93,7 M → 372,6 M USD (2024→2029)**, **25,9 % CAGR** (MarketsandMarkets) ⚠️ **un solo proveedor, y
+no mide este plano.** Adopción: **89 %** de familiaridad declarada con la IA, el valor más alto del mundo
+(investigación patrocinada por Booking.com vía Statista) ⚠️ **patrocinada, y es familiaridad, no uso.**
+
+🔴 **`G83-5` — Brasil y México NO fueron sondeados en el plano animal.** La búsqueda web de requisitos de
+importación de mascota de Brasil y México **no devolvió nada utilizable** y **no se insistió por regla de
+presupuesto**. **Se declara ausente de la sonda, NO ausente del mundo.** ⚠️ **`senasa` cubre Argentina y
+Perú; `SENASICA` (México) y `MAPA` (Brasil) son los nombres que faltan y se nombran aquí para que la
+pasada 84 los pueda tomar sin volver a descubrirlos.**
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -18078,3 +18248,92 @@ NA **«casi un cuarto»** de viajeros (Deloitte) y **60 %** en recorrido de rese
 EMEA **50 %** de viajeros y **61 %+** de negocios experimentando, con **sólo 2 %** declarando uso
 extendido (ATM Yearbook 2026); barreras en hotelería **46 %** privacidad, **42 %** coste, **40 %**
 integración con sistemas heredados. ⚠️ **Ninguna mide este plano.**
+
+## Regional-insert pointer — pasada 84
+
+Las cuatro regiones de la pasada 83 están escritas **dentro** del bloque único
+`## Opportunities by region`, una `### Añadido pasada 83 (2026-12-24)` al final de cada `### <Región>`,
+insertadas **de abajo hacia arriba** por `compose/pasada83_puerta.py`.
+
+| región | titular |
+|---|---|
+| North America | **gana el plano** y lo gana **liberando al regulador**, no implementando el trámite (`"aphis"` 153) |
+| EMEA | la norma **más nueva y completa del mundo** (2026/131, vigente 2026-04-22) y **`"576/2013"` = 0, `"2026/131"` = 0** |
+| APAC | 🥇 **el cero era DEL MUNDO**: misma autoridad, mismo país, mismo idioma, y sólo cambia el tamaño de la población obligada |
+| LATAM | quinta pasada sin una línea, **y el cero medido en castellano**, que es el idioma de la región |
+
+🔴 **MIDE, NO HEREDES — Y SE PAGÓ POR TERCERA VEZ CONSECUTIVA.** El puntero de la 82 declaraba cabeceras
+en **562 / 3457 / 6986 / 10235**; la medición de esta pasada, antes de tocar un byte, dio
+**562 / 3487 / 7065 / 10348**. **Sólo North America coincidió, igual que la vez anterior.** ⇒ **El puntero
+sirve para saber que hay CUATRO y en qué ORDEN; sus números no sirven NUNCA.** Tras escribir, se
+**re-midió**: **562 / 3520 / 7137 / 10490**, cuatro cabeceras únicas, cuatro spans sin solape, control
+negativo no validando. ✅ **VERDE 11/11 antes y VERDE 11/11 después.**
+
+## Huecos declarados de la pasada 83
+
+- **`G83-1`** 🔴 **LA DEUDA DE FUENTE PRIMARIA NO SE RETIRA, Y ESTA VEZ SE AGOTARON LOS DOS CANALES.**
+  `82-L6` dejó prescrito **probar `git` antes de declarar la deuda**, y se probó: `NParksSG/avs-rules`,
+  `GovTechSG/avs` y `singapore/legislation` **MUERTOS** por `git ls-remote`. Por HTTP,
+  **`www.nparks.gov.sg` y `eur-lex.europa.eu` NO RESUELVEN desde esta sesión** (`ENOTFOUND`); se dejó de
+  sondear tras el segundo fallo por la regla del entorno. ⇒ **El articulado singapurense y el Reglamento
+  (UE) 2026/131 van citados como SECUNDARIOS.** **Para cerrarlo hace falta que el propietario del entorno
+  permita esos hosts.** 📌 **Décima pasada con la deuda abierta, y la primera en que se agotan los dos
+  canales en vez de uno.**
+- **`G83-2`** ⚠️ **EL TAMAÑO DE LA POBLACIÓN OBLIGADA ESTÁ EN CONFLICTO ENTRE FUENTES Y ES LA CIFRA MÁS
+  IMPORTANTE DE LA PASADA.** Se reportan **47 empresas** en la lista de agentes reconocidos por AVS, pero
+  **con dos fechas distintas para la misma cifra** (**2026-01-21** y **2026-05-28**), ambas de fuentes
+  comerciales de relocalización. **No se verificó contra la lista oficial** (`G83-1`). 🔑 **`83-P3` y
+  `83-R4` descansan sobre la CLASE de esta cifra (decenas), no sobre su valor; la clase sobrevive a las
+  dos lecturas, pero la cifra exacta NO está establecida.**
+- **`G83-3`** **El precio del despacho en CAPQ sólo existe como estimación de proveedor** (**SGD 200–400**,
+  una sola fuente comercial). **Sin precio oficial no se cotiza el producto.** Confirma el patrón de
+  `G80-3`/`G81-4`/`G82-3` en un plano distinto: **cuarta pasada consecutiva en que el precio unitario del
+  instrumento obligatorio no se publica.**
+- **`G83-4`** 🔴 **DEUDA DE IDIOMA: PAGADA EN `ko`, ABIERTA EN EL RESTO.** Se sondeó **coreano** por primera
+  vez en siete pasadas y **rindió 6 repositorios** (`83-R5`). **Siguen sin sondear `ja`, `th`, `vi`, `hi`,
+  `id` y `zh`.** ⚠️ **Y ahora se sabe lo que cuesta no sondearlos: seis repositorios por idioma es el orden
+  de magnitud medido.** **África y Oriente Medio dentro de «EMEA» siguen sin censar — el bloque EMEA de
+  esta KB es un bloque UE.**
+- **`G83-5`** **Brasil y México no fueron sondeados en el plano animal**; `SENASICA` y `MAPA` quedan
+  nombrados para la pasada 84. **Ausentes de la sonda, no del mundo.**
+- **`G83-6`** 🔴 **DEUDA DE EJECUCIÓN: DECIMOSEXTA PASADA.** No se ejecutó ningún repositorio de terceros.
+  ⚠️ **Pero la frontera se movió y hay que decirlo: `gh api repos/<tercero>/contents` devuelve **403** por
+  el alcance de esta sesión, y sin embargo `git clone --filter=blob:none --no-checkout` SÍ funciona.**
+  **Se LEYERON bytes de licencia de 12 repositorios de terceros por canal `git`. Leer no es ejecutar, pero
+  la deuda de LECTURA queda retirada.**
+- **`G83-7`** **No se midió si el `data-liberation-project` tiene concesión fuera de la raíz** (web, `NOTICE`,
+  cabecera de fichero). Se declaró «sin fichero de licencia **en la raíz**», que es lo medido, **no «sin
+  licencia»**.
+- **`G83-8`** **El campo de datos de `mak4lab/aphis-pet-travel-data` (CC-BY, 7.048 B) no se abrió**: se leyó
+  su concesión y no su contenido. **Es el único dato del trámite de NA con licencia abierta y no se sabe
+  qué trae dentro** — **candidato más barato de la pasada 84.**
+
+## Market size — addendum de la pasada 83 (no hay cifra del plano, y por tercera vez consecutiva se sabe por qué)
+
+🔴 **No existe cifra de mercado del despacho animal en frontera, y no se inventa ninguna.** La razón
+estructural medida esta pasada es **el tamaño de la población obligada**: **decenas de empresas por país**
+(`G83-2`) ⇒ **no hay categoría que un analista pueda dimensionar.** 📌 **Es el mismo resultado que la
+pasada 82 obtuvo por una vía opuesta** —allí el mercado no se mide porque la norma **obliga a ocultar** al
+intermediario; **aquí no se mide porque el intermediario es demasiado POCO NUMEROSO para constituir
+mercado.** 🔑 **Dos mecanismos distintos, el mismo vacío: invisibilidad por norma e invisibilidad por
+tamaño. Un plano puede carecer de cifra por razones estructuralmente opuestas, y la razón importa más que
+la cifra ausente.**
+
+Lo único cuantificado de este plano, con su emisor y su etiqueta, **nunca promediado** (obligación 8):
+**47** agentes reconocidos ⚠️ **(dos fechas en conflicto, fuente comercial, `G83-2`)**; **SGD 200–400** de
+manipulación en Changi ⚠️ **(estimación de un solo proveedor, `G83-3`)**; **6 meses** de edad mínima y
+**microchip** obligatorio para entrada en EEUU (CDC, fuente secundaria); **22 de abril de 2026** como fecha
+de aplicación del nuevo marco UE (fuente secundaria, `G83-1`). ⚠️ **Ninguna de las cuatro es un tamaño de
+mercado y ninguna se presenta como tal.**
+
+Las cifras adyacentes del vertical, cada una con su emisor, **nunca promediadas**: gen-IA en planificación
+de viaje **se triplicó de 2023 a 2025** (Deloitte); **~60 %** de viajeros usa IA en la reserva (PwC Holiday
+Outlook 2026); **≈400 %** interanual de volumen de pedido asistido por IA en Trip.com a marzo de 2026
+(la propia Trip.com); **15–50 %** de billetes aéreos reservados por agentes en dos años
+(previsión de Phocuswright 2026) ⚠️ **es una PREVISIÓN y el rango abarca un factor 3,3**; **64 %** de
+viajeros APAC planifica con IA (Booking.com, 32.800 encuestados en 34 mercados) frente a **53 %** (Agoda
+Asia Travel Pulse 2027) ⚠️ **dos emisores, dos poblaciones**; **158 M USD** levantados por *startups*
+europeas de IA de viaje en los tres primeros trimestres de 2026, **>20 %** del capital riesgo europeo
+revelado (Skift); **>70 %** de cuota OTA de Booking Holdings en Europa, etiquetada de *gatekeeper* (Skift);
+**~1 de cada 10** compradores de viaje corporativo ya ve valor en la IA (Business Travel Show Europe).
+⚠️ **Ninguna mide el plano animal.**

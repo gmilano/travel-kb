@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -3675,3 +3675,42 @@ mismo repositorio transferido** (mismo HEAD `3e218eb`, medido en `repos/foundati
 SourceForge o no resolvieron por `git ls-remote` en GitHub**: `hoteldruid/hoteldruid` dio **MUERTO**.
 ⇒ **El tier abierto del alojamiento no está en GitHub bajo licencia permisiva; está en SourceForge o
 bajo recíproca.** Es un hueco de la industria, no de la sonda.
+
+## 2026-12-24 — pasada 83: **no hay «Odoo» del despacho animal**, y la plataforma real más cercana llega con dos CVE pegados
+
+> Verificadas el **2026-12-24**: existencia por `git ls-remote`, **concesión leída del fichero por canal
+> `git`** (`83-L2`).
+
+### Lo que SÍ es plataforma real sobre la que se puede poner IA encima, en este plano
+
+| plataforma | repo | ★ | concesión **leída del fichero** | `HEAD` | empujado | para qué sirve |
+|---|---|---:|---|---|---|---|
+| **HotelDruid** | [`digital-druid/hoteldruid`](https://github.com/digital-druid/hoteldruid) | **20** | **AGPL-3.0**, `COPYING` **34.520 B**, `sha12 57c8ff33c9c0` | `4838487fc422` | 2026-12-01 | PMS hotelero real y en producción; el punto donde se añade el campo «admite mascota» y su regla |
+| **paw-print** | [`pcstoyle/paw-print`](https://github.com/pcstoyle/paw-print) | 1 | **MIT**, `LICENSE` **1.065 B**, `sha12 dd4a4fd5349f` | `19d732dc1683` | 2023-12-15 | Gestión de residencia canina orientada al empleado — lo más parecido a un «PMS de perrera» permisivo |
+
+### ⚠️ Lo que los listados recomiendan de este plano y NO conviene tomar tal cual
+
+- 🔴 **HotelDruid arrastra CVE públicos y están EN GITHUB, en la misma sonda que lo encuentra.** De los 29
+  resultados de `hoteldruid`, **dos son repositorios de explotación**: `CVE-2023-33817 — SQL Injection found
+  in HotelDruid 3.0.5` y `HotelDruid-2.2.3-SQL — disponibilidad.php`. 🔑 **La sonda que localiza la
+  plataforma localiza también sus vulnerabilidades, y un encargo que copie la fila sin leer los vecinos se
+  lleva el PMS sin enterarse del historial.** ⇒ **Tomar HotelDruid es viable; tomarlo sin auditoría de
+  inyección SQL y sin fijar versión, no.**
+- 🔴 **`nordeim/wellfond-bms` (la única plataforma AVS-compliant del mundo) tiene `.env` y `.env.bak`
+  VERSIONADOS** junto a una veintena de informes de auditoría generados. **Se cita como evidencia del
+  mecanismo (`83-R4`), jamás como base de partida.**
+- ⚠️ **`grosser/kennel` (146★) NO es software de perrera**: son monitores de Datadog como código. **Es el
+  líder de estrellas de `kennel management` y es un homógrafo** (`83-R6`).
+
+### 🔴 La celda C vuelve a estar VACÍA, y van CUATRO pasadas consecutivas
+
+**No existe plataforma vertical abierta del despacho animal en frontera.** Medido: `boarding kennel
+software` = **0**. Lo que sí existe es la capa **clínica/criadero** —`veterinary management system`
+**893**, `vetclinic` **1.301**, `kennel management` **64** (con su líder fuera de plano)— que **sirve al
+cuidado del animal y no a su cruce de frontera.**
+
+🔑 **`83-R8` — LA REGLA DE LAS SEIS CELDAS DE PRODUCTO SE SOSTIENE AQUÍ, Y CON EL MATIZ QUE `retail`
+`65-R6` LE PUSO: el mundo abierto construye el negocio de un oficio SÓLO SI EL NEGOCIO TIENE FORMA DE ERP.
+Una clínica veterinaria la tiene (agenda, ficha, cobro) y hay 893. Un agente de despacho en frontera NO la
+tiene: su negocio es presentar un expediente ante una autoridad, y de eso no hay ERP porque no hay
+mercado** (`G83-2`: decenas de empresas por país).

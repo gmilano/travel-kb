@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -6358,3 +6358,56 @@ Qloapps/QloApps      HEAD = 3e218eb0c71dcba34b0b9c1e3ea37b27f546ba4f
 ⇒ **Son el MISMO OBJETO.** Publicar las dos rutas como dos cimientos habría inflado el censo con un
 repositorio inexistente, **y las dos habrían pasado la puerta de existencia**. 📌 **La existencia no es
 la identidad: dos rutas vivas pueden ser un repositorio. El discriminante barato es COMPARAR EL HEAD.**
+
+## 2026-12-24 — pasada 83: los cimientos del plano animal **son DATOS DE UNA AUTORIDAD, y el que más masa tiene no concede nada**
+
+> **Existencia por `git ls-remote`** (obligación 9), **concesión leída del fichero por canal `git`**
+> (`83-L2`). **Cero filas de ejemplo.** Filas verificadas el **2026-12-24**.
+
+### Cimientos del plano — censo verificado
+
+| repositorio | ★ | concesión **leída del fichero** | `HEAD` | empujado | capa |
+|---|---:|---|---|---|---|
+| [`data-liberation-project/aphis-inspection-reports`](https://github.com/data-liberation-project/aphis-inspection-reports) | **19** | 🔴 **ningún fichero de licencia en la raíz** | `e81ac24c68c5` | **2026-12-23** | **dato liberado** del regulador de NA |
+| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | 0 | **CC-BY (Creative Commons)**, **7.048 B**, `sha12 a2010f343487` | `c8ca3964d34e` | 2023-12-21 | **dato de viaje animal** del APHIS |
+| [`kat-djc/aphis-inspection-citations-flags`](https://github.com/kat-djc/aphis-inspection-citations-flags) | 2 | **NONE** (insignia; no leída por canal `git`) | — | 2026-12-14 | citaciones del APHIS marcadas por interés público |
+| [`jalbertbowden/usda-aphis-data`](https://github.com/jalbertbowden/usda-aphis-data) | 3 | **CC0-1.0** (insignia) | — | 2016-01-22 | volcado histórico de datos del APHIS |
+| [`malikjozane/petclearance-api`](https://github.com/malikjozane/petclearance-api) | 0 | **MIT**, **1.094 B**, huella **`0cf21bdfd196`** | `04a416ec81be` | 2026-12-15 | **la única capa de REGLA** del censo |
+| [`giopawgofr/pawgo-mcp`](https://github.com/giopawgofr/pawgo-mcp) | 0 | **MIT**, **1.062 B**, huella **`0cf21bdfd196`** | `29fb70398c4c` | 2026-10-22 | capa **MCP** sobre políticas de aerolínea y país |
+
+**Seis filas reales.** ⚠️ **Dos de las seis llevan la licencia de la INSIGNIA y no del fichero, y se dice
+cuáles**: no se leyeron por canal `git` por presupuesto. **Las otras cuatro sí.**
+
+### 🔑 `83-R7` — LA CAPA FUNDACIONAL DE ESTE PLANO NO ES CÓDIGO: ES EL DATO QUE LA AUTORIDAD PUBLICA MAL
+
+Las cuatro filas de más masa del censo **no implementan nada**: **extraen, limpian y republican lo que una
+agencia estatal publica en PDF.** El de más estrellas (**19★**) fue empujado **ayer**. 📌 **Esto refuerza la
+estratificación que esta KB lleva midiendo desde la pasada 21 —«la capa fundacional de travel NO es AI»— y
+le añade un piso por debajo: en los planos de TRÁMITE, por debajo del routing y del dato geoespacial hay
+una capa de LIBERACIÓN DE DATO REGULATORIO, y es la que primero aparece.**
+
+### 🔴🔴 LA TRAMPA DE ESTA PASADA ES DE LA SONDA, NO DEL CAMPO, Y CASI SE PUBLICA
+
+`"changi"` devolvió **8.866** repositorios y `changi in:name` **8.847**: ratio **1,0**, que según la regla
+que `retail` `65-R9` dejó prescrita a la flota significa **«término limpio, cota utilizable»**. **Leídos los
+treinta primeros, UNO contiene `changi`.** Los demás son **`changie`, `changing-disk`, `PropertyChanging`,
+`lane-changing`, `slowly-changing-dimension`**. ⇒ **La cota real no es 8.847: la precisión de página es
+del 3 %.**
+
+🥇🥇🥇 **`83-L1` — EL DISCRIMINANTE QUE `retail` DEJÓ A LA FLOTA ES NECESARIO Y NO SUFICIENTE, Y FALLA
+JUSTO DONDE HACE FALTA.** Medido con `compose/pasada83_sonda_lema.py` (**VERDE 5 · ROJO 0**, con anclaje a
+palabra y dos controles negativos y dos positivos):
+
+| token | libre | `in:name` | ratio | **precisión de página** | veredicto |
+|---|---:|---:|---:|---:|---|
+| `changi` | 8.866 | 8.847 | **1,0** | **3 %** | 🔴 el ratio MIENTE |
+| `capq` | 106 | 106 | **1,0** | **37 %** | 🔴 el ratio MIENTE |
+| `rabies` | 571 | 455 | 1,3 | **97 %** | ✅ cota utilizable |
+| `quarantine` | 8.341 | 2.731 | 3,1 | **70 %** | ✅ cota utilizable |
+
+🔑 **Dos tokens con ratio IDÉNTICO (1,0) tienen precisión 3 % y 37 %; dos tokens con ratios DISTINTOS
+(1,3 y 3,1) tienen precisión 97 % y 70 %. El ratio no predice la precisión: son ejes independientes.**
+⇒ **REGLA PARA LA FLOTA: `in:name` de GitHub también encaja por SUBCADENA, de modo que ninguna cota es
+publicable con su ratio — se publica con su PRECISIÓN DE PÁGINA, y la precisión sólo se obtiene LEYENDO
+LOS NOMBRES.** 📌 **Es `127-R4` («leer todo no-cero») ascendida de hábito a condición de publicación, y es
+la cuarta pasada consecutiva de esta KB en que el defecto estaba en el MEDIDOR y no en el campo.**
