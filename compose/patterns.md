@@ -10956,3 +10956,82 @@ es donde no hay nada y donde está el trabajo de Globant (§ `agents/top.md`, pa
 mensajería B2B de hotel o aerolínea (reserva, disponibilidad, tarifas), **el estándar del sector es
 OpenTravel y su repositorio NO TIENE CONCESIÓN** (§685). **Ahí no hay cimiento tomable: hay que preguntarle
 a la OpenTravel Board.**
+
+## Patrón 107 — **«La concesión es el coste de entrada»**: por qué una interfaz que mira hacia afuera puede no tener ecosistema, y qué se hace entonces
+
+**De dónde sale (pasada 90).** `Patrón 105` decía que lo que fabrica ecosistema es **la interfaz publicada**;
+`Patrón 106` lo corrigió a **la dirección del beneficio**. Esta pasada midió la celda que faltaba —la
+interfaz que mira **hacia arriba Y hacia afuera** a la vez, que es el `2017/1926` con sus Puntos de Acceso
+Nacionales— y el resultado **corrige una vez más, en el mismo sitio**: la dirección correcta es **necesaria y
+no basta.**
+
+**Las tres celdas, medidas con el MISMO canal y el MISMO método** (índice de GitHub, `stars:>=10`, filas
+leídas una a una, concesión leída al cuerpo):
+
+| dirección de la interfaz | caso medido | repos ≥10★ del plano | concesiones |
+|---|---|---:|---|
+| **sólo hacia arriba** (al regulador) | `2024/1028` (pasada 88) | ≈ **0** (28 artefactos, el mayor 4★) | pegamento privado del obligado |
+| **hacia arriba y hacia afuera** | `2017/1926` / PAN (pasada 90) | **16** | **6 sin concesión (40 sondas cada uno) · 2 GPL-3.0 · 2 AGPL-3.0 · 4 EUPL-1.2 · 1 CC-BY-4.0 · 1 Apache-2.0** |
+| **sólo hacia afuera** (al público) | GTFS/GBFS (pasada 89) | ≈ **273** efectivos | **Apache-2.0, MIT, CC0-1.0, CC-BY-3.0** |
+
+🔑 **El mecanismo, y es lo que se lleva un estudio: el ecosistema aterriza sobre el esquema con MENOR COSTE
+DE ENTRADA, y el coste de entrada NO es la traducción — es LA CONCESIÓN.** Los terceros no programan contra
+NeTEx en buena medida **porque no pueden**: la norma es **GPL-3.0** y los perfiles nacionales que publican
+Francia y Países Bajos **no tienen permiso de ninguna clase**.
+
+**La pregunta de diligencia que sustituye a la de la 89.** No «¿hacia dónde apunta la interfaz?», sino:
+> **¿hacia dónde apunta la interfaz, quién se queda el valor, y PUEDE ESE ALGUIEN USARLA LEGALMENTE?**
+
+**La receta, cuando el cliente HEREDA un plano obligado y mal concedido:**
+
+```
+[PAN del Estado: NeTEx/SIRI]     GPL-3.0 o SIN CONCESIÓN  ← no se toca el código, sólo los DATOS
+          │
+          ▼  frontera de licencia: proceso SEPARADO, no librería
+  entur/netex-gtfs-converter-java    EUPL-1.2 (13.768 B, `09ac4fdb5ce9`)
+          │                          [o cefriel/convergo para el camino inverso]
+          ▼
+     GTFS / GTFS-RT                  ← el esquema permisivo, y aquí empieza el producto
+          │
+          ├── MobilityData/gtfs-validator   Apache-2.0 (11.041 B, `6fd8d5f09ee1`)   higiene
+          ├── motis-project/motis           MIT (1.032 B, `69539425723b`)           ruteo multimodal
+          └── MobilityData/gtfs-realtime-bindings  Apache-2.0                       tiempo real
+                     │
+                     ▼
+           capa agentic del cliente   ← propietaria, sin contaminación
+```
+
+⚠️ **Los dos puntos donde esta receta se rompe, dichos por adelantado:**
+1. **EUPL-1.2 es copyleft de FICHERO.** Como **herramienta externa** invocada por proceso no contamina el
+   producto; **embebida como librería**, hay que leer el **artículo 5** antes de firmar. **No se asume: se
+   lee.**
+2. **Los DATOS del PAN y el ESQUEMA del PAN son cosas distintas.** El esquema es GPL-3.0; los datos suelen
+   ir bajo licencia abierta de datos. **Lo que se reutiliza son los datos; el XSD sólo se lee.**
+
+## Patrón 108 — **«El catálogo permisivo sobre el inventario que no lo es»**: cómo se audita un plano entero antes de prometer nada
+
+**De dónde sale (pasada 90).** Los dos catálogos de este vertical son permisivos —
+`napcore-tools/web-awesome_napcore_tools` **MIT** (1.032 B, `69539425723b`) y
+`MobilityData/awesome-transit` **CC0-1.0** (6.952 B, `ddc84072e384`)— **y lo que catalogan no lo es.**
+📌 **Un catálogo abierto NO es evidencia de un inventario usable, y es el error de diligencia más barato de
+cometer: se lee la lista, se cuenta, y se promete sobre lo contado.**
+
+**El procedimiento, que esta pasada ejecutó y cualquiera puede repetir:**
+
+1. **Cuente el plano por el ÍNDICE, y no se lo crea.** `netex` da **881**; con `stars:>=10`, **34**.
+2. **LEA las filas.** De las 34, **16 son del plano**: las otras 18 son `NetExec`, un **pentest tool de
+   6.173★**. ⇒ **Precisión 47,1 %, y el resultado más grande es de otra industria.** **Filtrar por estrellas
+   no limpia un homógrafo: lo reordena.**
+3. **Mida la precisión del token por PÁGINA, no por ratio.** `napcore` **10/10**; `nap` **0/10**.
+   **La longitud del acrónimo predice su limpieza** (`siri` 0/10, `cin` 0/10, `sdep` 1/10).
+4. **Lea la concesión AL CUERPO, 20 grafías × 2 ramas.** El índice dijo `NOASSERTION` de
+   `nick-knowles/NeTEx-XML` y el cuerpo dice **GPL-3.0 de CEN**. **El campo `license` del índice es una
+   afirmación de un tercero.**
+5. **Cuente las que NO se pueden usar, y es la cifra que va en la propuesta.** **6 de 16 sin concesión
+   alguna; 0 permisivas salvo una de documentación.**
+6. **Compruebe la ACTIVIDAD, porque una concesión limpia sobre código muerto no sirve:** en este plano,
+   `oeg-upm/transmodel-ontology` lleva **5 años** sin push, `public-transport/european-transport-feeds`
+   **3 años**, `nick-knowles/NeTEx-XML` **9 años**.
+
+🔑 **La salida del procedimiento no es «hay 34 repos»: es «hay 16, de los que 6 no se pueden usar, 3 están
+muertos y 1 es permisivo».** **Esa frase se puede firmar; la primera no.**

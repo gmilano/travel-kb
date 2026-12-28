@@ -14,6 +14,45 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 90: **la dirección NO se fabrica publicando: se fabrica CONCEDIENDO** — y las consultas globales, saturadas desde la 85, devuelven tres agentes de viaje con MIT leída al cuerpo
+
+**Plano: ¿se puede FABRICAR la dirección del beneficio?** La 89 ordenó las celdas por hacia dónde apunta la
+interfaz. Esta pasada mide la celda que faltaba —**la interfaz que mira a los dos sitios a la vez**: el
+`2017/1926` obliga a transmitir al Estado y lo transmitido sale al público— y la respuesta es que **sí
+compra ecosistema, pero sólo un 6 % del que tiene el plano voluntario.**
+
+### 🔑 Lo que cambió esta semana en la capa de agentes, y no estaba previsto
+
+🥇🥇 **SE ACABA LA SATURACIÓN DE LAS CONSULTAS GLOBALES, DECLARADA POR ESTA KB DESDE LA PASADA 85.**
+`90-P10(b)` selló que devolverían **adyacencia de AI genérica y no viaje**. **Falso.** Devolvieron:
+
+| Agente | Licencia (CUERPO) | ★ | push | qué es |
+|---|---|---:|---|---|
+| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | **MIT** (1.032 B, `69539425723b`) | **1.320** | 2026-11-30 | la *skill* de viaje de **Fliggy**: reserva incrustada en un agente sin integración compleja |
+| [`Danceiny/gotry`](https://github.com/Danceiny/gotry) | **MIT** (1.032 B, `69539425723b`) | 281 | **2026-12-28** | agente de viaje, empujado **hoy mismo** |
+| [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | **MIT** (1.032 B, `69539425723b`) | 54 | 2026-11-23 | motor de planificación de viaje con IA |
+| [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **SIN CONCESIÓN** (24 sondas) | 36 | 2026-04-02 | optimizador autónomo de planes — **inservible** |
+
+📌 **Las tres MIT comparten huella de cuerpo `69539425723b`, que llega a n=29 en esta KB.** **Y las tres son
+APAC**, la región que esta KB lleva **seis pasadas** declarando sin cifra de emisor.
+
+### 🔴 Y en el plano obligado, CERO agentes — por una razón nueva
+
+El censo del plano PAN da **16 repositorios con ≥10★** y **ni un agente**. **La causa medida no es el
+tamaño: es el permiso.** Seis de esos 16 **no tienen concesión de ninguna clase** —tres los publica un
+Estado (`etalab` ×2, `BISONNL`)— y el resto es **GPL-3.0 / AGPL-3.0 / EUPL-1.2**. 🔑 **No se monta capa
+agentic sobre un sustrato copyleft o sin permiso: el plano con fuerza de ley europea detrás es el que menos
+se puede usar.**
+
+### Lo que se lleva un estudio esta semana
+
+**Entrar por GTFS y tratar NeTEx como formato de ENTRADA, nunca como base de código.**
+`motis-project/motis` **MIT** (1.032 B, `69539425723b`, 666★) para ruteo,
+`MobilityData/gtfs-validator` **Apache-2.0** (11.041 B, `6fd8d5f09ee1`) para higiene, y
+`entur/netex-gtfs-converter-java` **EUPL-1.2** (13.768 B, `09ac4fdb5ce9`) **como servicio externo** en la
+frontera. ⚠️ **EUPL-1.2 es copyleft de fichero: como herramienta externa no contamina; embebida como
+librería, hay que leer el artículo 5 antes de firmar.**
+
 ## 2026-12-28 — pasada 89: **la especificación VOLUNTARIA gana por 1.000 a 1 y aun así no trae agentes** — y el emisor del Estado SÍ publica cuando la interfaz mira hacia afuera
 
 **La pregunta heredada era si hace falta una obligación legal.** La respuesta es **que no**: el plano

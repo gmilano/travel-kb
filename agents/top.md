@@ -6610,3 +6610,45 @@ concesión leída:
 🔑 **La huella MIT `69539425723b` llega a `n=24`**: el mismo cuerpo de 1.032 B en cuatro repos nuevos de
 esta pasada más los 20 anteriores. **Quinta pasada consecutiva en que la huella de CUERPO agrupa lo que el
 nombre del fichero no agrupaba.**
+
+## La capa de agentes del plano de doble dirección: **el plano obligado no tiene agentes porque no tiene PERMISO**, y los tres que sí aparecen vienen de donde esta KB había declarado saturación (2026-12-28, pasada 90)
+
+**Plano nominado por la 89 (§689): ¿se puede FABRICAR la dirección del beneficio?** El censo de agentes del
+plano de los Puntos de Acceso Nacionales del `2017/1926` **se cierra en CERO**, y esta vez la causa no es el
+tamaño: **es la concesión.** De los 16 repositorios del plano con ≥10★, **seis no tienen concesión alguna**
+y el resto es **GPL-3.0, AGPL-3.0 o EUPL-1.2**. 🔑 **No se puede montar una capa agentic propietaria ni
+permisiva sobre un sustrato copyleft o sin permiso, y por eso el plano con obligación legal europea no tiene
+ni un agente.**
+
+🥇🥇 **Y LO QUE SÍ APARECIÓ, DONDE ESTA KB LLEVABA CINCO PASADAS DECLARANDO SATURACIÓN.** `90-P10(b)` selló
+que las cuatro consultas globales del arnés devolverían **adyacencia (AI genérica) y no viaje**. **Es falso,
+y es la primera vez en seis pasadas:** devolvieron **tres agentes de viaje reales con MIT leída al cuerpo.**
+
+| Agente | Repo | Licencia (leída al CUERPO) | ★ | Último push | Qué hace exactamente | Región |
+|---|---|---|---:|---|---|---|
+| **Fliggy travel skill** | [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | **MIT** (cuerpo 1.032 B, huella `69539425723b`) | **1.320** | 2026-11-30 | *skill* de viaje para agentes: incrusta **búsqueda y reserva** dentro de un agente sin integración compleja | APAC |
+| **gotry** | [`Danceiny/gotry`](https://github.com/Danceiny/gotry) | **MIT** (cuerpo 1.032 B, huella `69539425723b`) | 281 | 2026-12-28 | agente de viaje; **empujado el mismo día de esta pasada** | APAC |
+| **Yuntu** | [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | **MIT** (cuerpo 1.032 B, huella `69539425723b`) | 54 | 2026-11-23 | motor de **planificación de viaje** con IA | APAC |
+| **trip-optimizer** | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **SIN CONCESIÓN** (24 sondas: 12 grafías × 2 ramas, 404 en las 24) | 36 | 2026-04-02 | optimiza planes de viaje de forma autónoma — **inservible para un encargo** | — |
+
+🔑 **Las tres MIT reproducen la MISMA huella de cuerpo, `69539425723b`**, que esta KB viene publicando desde
+la pasada 84 y que con esta pasada llega a **n=29** (las tres de arriba más `napcore-tools/web-awesome_
+napcore_tools` y `motis-project/motis`). 📌 **La huella se toma del CUERPO y no del fichero** (obligación 13):
+los ficheros miden 1.066, 1.070 y 1.073 B y el **permiso es byte a byte el mismo**; lo que cambia es el
+titular.
+
+⚠️ **Y la fila que NO se escribe como las otras:** `trip-optimizer` tiene **36★ y ninguna concesión**, y el
+índice de GitHub lo declaraba `-`. **Aquí el índice acertó**, que es lo contrario de lo medido en la 89
+(dos de once filas mal, las dos en dirección permisiva). ⇒ **El índice no es fiable en ninguna de las dos
+direcciones: se lee el cuerpo, y punto.**
+
+### El contraste que vende, y es la frase corta de esta pasada
+
+**Para montar un agente sobre datos de transporte público europeos, el sustrato OBLIGATORIO por el
+`2017/1926` es inadoptable y el VOLUNTARIO es permisivo.** Si el encargo necesita capa agentic propietaria:
+**se entra por GTFS** —`motis-project/motis` MIT (1.032 B, `69539425723b`, 666★) y
+`MobilityData/gtfs-validator` Apache-2.0 (11.041 B, `6fd8d5f09ee1`)— **y se trata NeTEx como formato de
+ENTRADA del cliente, nunca como base de código.** La traducción existe y está acotada:
+`entur/netex-gtfs-converter-java` **EUPL-1.2** (13.768 B, `09ac4fdb5ce9`) — **copyleft débil de fichero, que
+se puede usar como herramienta externa sin contaminar el producto, pero no como librería embebida sin
+revisar el artículo 5.**

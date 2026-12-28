@@ -6718,3 +6718,50 @@ pasada lee **13.767 B** y huella **`09ac4fdb5ce9`** (`Spillgebees/Transmodel`): 
 huellas.** 🔴 **La causa NO se estableció**: el fichero de la 88 no está en `LICENSE` de `main` ni de
 `master`, luego el diff directo habría necesitado re-correr la grafía que usó la 88 y **no se re-corrió**.
 **Se deja como pregunta abierta, no como hallazgo** (obligación 11).
+
+## El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)
+
+**El `2017/1926` obliga a cada Estado miembro a publicar datos de viaje multimodal en un Punto de Acceso
+Nacional, y lo publicado es consumible por cualquiera.** Es la interfaz que **mira hacia arriba y hacia
+afuera a la vez**, y es el plano que la 89 dejó nominado. **Censo completo del token `netex` con ≥10★,
+leídas las 34 filas una a una** (obligación 72/84; índice de GitHub, 2026-12-28), **y la concesión leída al
+cuerpo con 20 grafías × 2 ramas** (obligación 87):
+
+| Repo | Licencia (CUERPO leído) | ★ | Último push | Qué es | ¿Base para AI? |
+|---|---|---:|---|---|---|
+| [TransmodelEcosystem/NeTEx](https://github.com/TransmodelEcosystem/NeTEx) | **GPL-3.0** (34.759 B, `53389460d754`) | 146 | 2026-12-22 | la norma CEN/TS 16614 misma: XSD del intercambio de horarios | 🔴 **no**: copyleft fuerte sobre el ESQUEMA |
+| [entur/tiamat](https://github.com/entur/tiamat) | **EUPL-1.2** (13.768 B, `09ac4fdb5ce9`) | 26 | 2026-12-28 | backend del registro nacional noruego de paradas | 🟡 copyleft débil; servicio externo, no librería |
+| [entur/netex-java-model](https://github.com/entur/netex-java-model) | **EUPL-1.2** (13.768 B, `09ac4fdb5ce9`) | 21 | 2026-12-28 | bindings JAXB del XSD de NeTEx | 🟡 **la única pieza nativa reutilizable** del plano |
+| [entur/netex-gtfs-converter-java](https://github.com/entur/netex-gtfs-converter-java) | **EUPL-1.2** (13.768 B, `09ac4fdb5ce9`) | 13 | 2026-12-28 | **convierte un dataset NeTEx en un dataset GTFS** (perfil nórdico) | 🟡 **la puerta de salida del plano obligado** |
+| [cefriel/convergo](https://github.com/cefriel/convergo) | **EUPL-1.2** (13.931 B, `09ac4fdb5ce9`) | 3 | 2025-10-23 | el camino **INVERSO**: GTFS/GTFS-RT → NeTEx/SIRI | 🟡 útil para CUMPLIR, no para construir |
+| [enroute-mobi/chouette-core](https://github.com/enroute-mobi/chouette-core) | **AGPL-3.0** (34.136 B, `3a73b0faa83f`) | 18 | 2026-12-04 | gestión de datos estáticos NeTEx/GTFS/Neptune (Rails) | 🔴 **no**: AGPL alcanza el servicio en red |
+| [hove-io/transit_model](https://github.com/hove-io/transit_model) | **AGPL-3.0** (34.138 B, `f737833d40ed`) | 74 | 2026-12-28 | modelo de datos de tránsito en Rust, multi-formato | 🔴 **no** por la misma razón |
+| [entur/profile-examples](https://github.com/entur/profile-examples) | **CC-BY-4.0** (18.440 B, `bbc1bc00da26`) | 18 | 2026-12-22 | XML de ejemplo del perfil nórdico NeTEx/SIRI | ✅ como **corpus de prueba**, no como código |
+| [etalab/transport-profil-netex-fr](https://github.com/etalab/transport-profil-netex-fr) | 🔴 **SIN CONCESIÓN** (40 sondas) | 27 | 2026-12-24 | el **perfil NeTEx francés**, publicado por el Estado | 🔴 **no se puede usar** |
+| [etalab/netex-france-formation](https://github.com/etalab/netex-france-formation) | 🔴 **SIN CONCESIÓN** (40 sondas) | 10 | 2026-05-14 | formación en NeTEx **financiada por la DGITM** | 🔴 **no se puede usar** |
+| [BISONNL/NeTEx-NL](https://github.com/BISONNL/NeTEx-NL) | 🔴 **SIN CONCESIÓN** (40 sondas) | 11 | 2026-12-01 | el **perfil neerlandés** | 🔴 **no se puede usar** |
+| [TransmodelEcosystem/NeTEx-Profile-EPIP](https://github.com/TransmodelEcosystem/NeTEx-Profile-EPIP) | 🔴 **SIN CONCESIÓN** (40 sondas) | 12 | 2026-05-03 | XSD del perfil europeo EPIP (NeTEx v1.3.1) | 🔴 **no se puede usar** |
+| [oeg-upm/transmodel-ontology](https://github.com/oeg-upm/transmodel-ontology) | 🔴 **SIN CONCESIÓN** (40 sondas) | 13 | 2021-02-17 | ontología de Transmodel | 🔴 **no**, y además **5 años sin push** |
+| [public-transport/european-transport-feeds](https://github.com/public-transport/european-transport-feeds) | 🔴 **SIN CONCESIÓN** (40 sondas) | 60 | 2023-11-09 | la web «lista de feeds europeos de transporte» | 🔴 **no**, y **3 años sin push** |
+| [nick-knowles/NeTEx-XML](https://github.com/nick-knowles/NeTEx-XML) | **GPL-3.0 de CEN** (32.557 B, `e6291d7c4a87`) | 10 | 2017-03-28 | copia del XML Schema de NeTEx | 🔴 **no**, y **9 años sin push** |
+| [dbinfrago/openstation-docs](https://github.com/dbinfrago/openstation-docs) | **Apache-2.0** (11.041 B, `6fd8d5f09ee1`) | 39 | 2026-11-30 | **documentación** del modelo NeTEx de la API OpenStation de DB InfraGO | ✅ **como especificación**: es el único permisivo del plano |
+
+**Las otras 18 de las 34 filas NO SON DEL PLANO:** `Pennyw0rth/NetExec` (**6.173★, una herramienta de
+pentesting**), `NetExec-Lab` (549★), `rodneyviana/netext` (255★, extensión de WinDbg),
+`seriotonctf/NetExec-Cheatsheet` (242★), `mpgn/NetExec-mcp` (127★), `mahrz24/netext` (80★, grafos en
+terminal), `mrdoob/netex` (61★, navegador Android), y once más del mismo cúmulo. ⇒ **Precisión de página del
+token `netex` a ≥10★: 16 de 34 (47,1 %), y el resultado MÁS GRANDE con diferencia es de seguridad
+ofensiva.** 📌 **La 89 midió `netex` 3 de 10 sobre el token sin filtrar; filtrar por estrellas no limpia el
+homógrafo, lo REORDENA.**
+
+### 🔑 El contraste de concesión, que es lo que decide si se puede construir
+
+| plano | dirección de la interfaz | concesiones medidas | ¿se puede construir encima? |
+|---|---|---|---|
+| **obligado** (`2017/1926`, PAN) | arriba **y** afuera | **6 SIN CONCESIÓN (40 sondas cada uno: 20 grafías × 2 ramas, 404 en las 40) · 2 GPL-3.0 · 2 AGPL-3.0 · 4 EUPL-1.2 · 1 CC-BY-4.0 · 1 Apache-2.0** | 🔴 **casi nunca** |
+| **voluntario** (GTFS/GBFS) | sólo afuera | **Apache-2.0** (validator, bindings, json-schema, gbfs-validator) · **MIT** (motis) · **CC-BY-3.0** (el texto de GBFS) · **CC0-1.0** (awesome-transit, 6.952 B `ddc84072e384`, 1.888★) | ✅ **sí, en todo** |
+| **ascendente** (`2024/1028`, medido por la 88) | sólo arriba | 28 artefactos diminutos, el mayor de 4★ | 🔴 **no hay nada encima de lo que construir** |
+
+🔑 **En una línea: el plano con fuerza de ley europea detrás es el que menos se puede usar.** **La obligación
+produjo PUBLICACIÓN y no produjo PERMISO**, y `Patrón 106` —publicada · recuperable · **concedida**— falla
+en su tercer predicado justo donde el deber legal es más fuerte.

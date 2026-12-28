@@ -3921,3 +3921,37 @@ publicaban la familia de licencia **sin la medida del cuerpo al lado**, entre el
 **`hove-io/navitia`**, cuya `AGPL-3.0` **se había tomado del índice de GitHub y no se había leído**. Al
 leerla resultó **correcta** —y apareció bajo la grafía **`COPYING`**, no `LICENSE`— **pero un valor
 acertado publicado sin evidencia sigue siendo un defecto: la puerta tenía razón al pararlo.**
+
+## El vertical del plano de doble dirección: **el «Odoo» de esto es un CATÁLOGO de siete herramientas, y lo mantiene el propio club de obligados** (2026-12-28, pasada 90)
+
+**Pregunta del vertical en este plano: si treinta y pico Estados están obligados a publicar datos de viaje,
+¿qué plataforma se customiza para servir a uno?** La respuesta medida es incómoda y vale decirla entera:
+**no hay plataforma vertical del plano. Hay un catálogo, y es pequeño.**
+
+| Plataforma / catálogo | Repo | Licencia (verificada al CUERPO) | ★ | Stack | Caso de uso |
+|---|---|---|---:|---|---|
+| **Awesome NAPCORE Tools** | [`napcore-tools/web-awesome_napcore_tools`](https://github.com/napcore-tools/web-awesome_napcore_tools) | **MIT** (cuerpo 1.032 B, huella `69539425723b`) | 8 | **Vue + TypeScript** (70 `.ts`, 24 `.vue`, 23 `.yml`) | catálogo público de herramientas de datos de movilidad para Europa: **7 herramientas en 11 categorías** |
+| **Chouette** | [`enroute-mobi/chouette-core`](https://github.com/enroute-mobi/chouette-core) | **AGPL-3.0** (34.136 B, `3a73b0faa83f`) | 18 | Ruby on Rails | **lo más parecido a un PMS del plano**: gestiona datos estáticos de transporte en NeTEx, GTFS y Neptune. **Financiada en su origen por el ministerio francés (MEDDTL)** |
+| **Tiamat** | [`entur/tiamat`](https://github.com/entur/tiamat) | **EUPL-1.2** (13.768 B, `09ac4fdb5ce9`) | 26 | Java / Spring | **registro nacional de paradas** en producción (Noruega): el caso de referencia de un PAN que opera |
+| **Transmodel API** | [`noi-techpark/transmodel-api`](https://github.com/noi-techpark/transmodel-api) | *(medida por la 89; no se reabre)* | — | — | envoltorio **NeTEx (perfil italiano) + SIRI-Lite** sobre el Open Data Hub: **sirve el PAN italiano** |
+
+🔴 **SIETE HERRAMIENTAS. El catálogo oficial del club de los Puntos de Acceso Nacionales —más de treinta
+PAN operativos y más de treinta plataformas de datos de movilidad, según Rijkswaterstaat— lista SIETE
+herramientas de código abierto en ONCE categorías.** 📌 **Más categorías que herramientas por cada cuatro
+categorías vacías de cada once.** ⇒ **Compárese con `MobilityData/awesome-transit` (CC0-1.0, 6.952 B
+`ddc84072e384`, **1.888★**), el catálogo equivalente del plano voluntario: 236 veces más estrellas.**
+
+🔑 **Y el dato de vertical que de verdad decide:** el catálogo del plano obligado **es MIT** y el del plano
+voluntario **es CC0-1.0** — **los dos CATÁLOGOS son permisivos, y casi nada de lo que catalogan lo es.**
+📌 **Se puede forkear la lista; no se puede forkear la mitad de la lista.**
+
+### Qué se customiza de verdad en un encargo de este plano
+
+1. **Si el cliente es un operador obligado** (publica al PAN): **`cefriel/convergo`** EUPL-1.2 (13.931 B,
+   `09ac4fdb5ce9`) hace **GTFS/GTFS-RT → NeTEx/SIRI**, que es la dirección del cumplimiento. **Se despliega
+   como servicio externo y el producto del cliente no se contamina.**
+2. **Si el cliente CONSUME** el PAN: **`entur/netex-gtfs-converter-java`** EUPL-1.2 (13.768 B,
+   `09ac4fdb5ce9`) traduce a GTFS, **y a partir de ahí todo el ecosistema permisivo está disponible.**
+3. **Si el cliente quiere operar un registro de paradas**: **`entur/tiamat`** es el único ejemplo en
+   producción con código, **y su dueño es un operador estatal, no un proveedor.** ⚠️ **Eso significa que no
+   hay proveedor del que comprar soporte: el encargo incluye mantener lo que se despliegue.**

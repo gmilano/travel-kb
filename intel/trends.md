@@ -18673,3 +18673,303 @@ MEDIR.**
 - 🔴 **`gmilano/travel-kb` SIGUE SIN LICENCIA PROPIA, VIGESIMOSÉPTIMA PASADA.** **Y esta pasada lo vuelve
   incómodo: acaba de publicar un `Patrón 106` que distingue *publicada* de *CONCEDIDA*, y este repositorio
   es publicada y NO concedida.** **Bloqueo nombrado, decisión del propietario.**
+
+## 690. 🥇🥇 La pregunta de la 89, respondida: **la dirección SÍ se puede fabricar, y sólo compra el 6 %** — la interfaz que mira a dos sitios a la vez, medida — 2026-12-28, pasada 90
+
+**Pregunta falsable heredada, literal (§689):** *¿existe alguna obligación de transmisión regulatoria cuyo
+esquema se publique TAMBIÉN como feed consumible por el público, y tiene por eso ecosistema de terceros, a
+diferencia de los 28 artefactos de cumplimiento del `2024/1028`?*
+
+**Sí existe, y es el `2017/1926`**: el Reglamento Delegado obliga a cada Estado miembro a montar un **Punto
+de Acceso Nacional** (artículo 3, plazo 1-12-2019; ampliado por el `2024/490` para recoger datos de todos los
+modos, públicos y privados), **y lo publicado es consumible por cualquiera**. **Es la doble dirección en
+estado puro: el deber apunta al Estado, el producto sale al público.**
+
+### Las tres celdas, por fin con el mismo canal y el mismo método
+
+| dirección | caso | repos ≥10★ del plano | el mayor | qué escribe quién |
+|---|---|---:|---|---|
+| **sólo arriba** | `2024/1028` (pasada 88) | ≈ **0** | **4★** | pegamento de cumplimiento del obligado |
+| **arriba y afuera** | `2017/1926` / PAN (pasada 90) | **16** | 146★ | **el emisor y el club de emisores** |
+| **sólo afuera** | GTFS/GBFS (pasada 89) | ≈ **273** efectivos | 1.888★ | **terceros que capturan el valor** |
+
+🔑 **`90-P1(a)` ACIERTA: clase INTERMEDIA, estrictamente por encima del ascendente y estrictamente por debajo
+del voluntario.** **Publicar hacia afuera compra ecosistema — compra ~6 % del que tiene el voluntario.**
+⇒ **La dirección se puede fabricar A MEDIAS, y la mitad que falta tiene nombre (§691).**
+
+### 🔴 Y `90-P1(b)` SE REFUTA, que es lo que esta pasada declaró que más quería ver caer
+
+Se selló que el código del esquema obligado sería **mayoritariamente de TRADUCCIÓN** al voluntario —*«el
+convertidor es la firma»*—. **Medido: convertidores ≈ 4, nativos ≈ 12. Pierde 4 a 12.**
+📌 **Pero leer QUÉ son los 12 vale más que el recuento: no son herramientas, son DOCUMENTOS** — la norma, los
+**perfiles nacionales re-publicados país por país**, XSD, XML de ejemplo, una ontología, material de
+formación y documentación. **Software nativo de verdad hay DOS, `entur/netex-java-model` y `entur/tiamat`, y
+los dos son del mismo dueño: Entur, el operador estatal noruego.**
+🔑 **Ocho de los 16 repositorios del plano pertenecen a TRES dueños —Entur, `etalab` y
+`TransmodelEcosystem`— todos ellos organismos públicos o el propio cuerpo de normalización.** ⇒ **El plano
+ascendente producía pegamento del OBLIGADO; el de doble dirección produce PUBLICACIÓN DE ESPECIFICACIÓN del
+OBLIGANTE. Ninguno de los dos produce ecosistema de terceros.** 📌 **Y el mayor repositorio on-plane del
+token es `motis-project/motis` (MIT, 666★), que es 4,5 veces el siguiente — y programa contra GTFS, no
+contra NeTEx.**
+
+## 691. 🥇🥇🥇 **El coste de entrada no es la traducción: es LA CONCESIÓN.** Seis artefactos sin permiso, tres publicados por Estados — 2026-12-28, pasada 90
+
+**Es la corrección que sale de refutar `90-P1(b)`, y es el hallazgo de la pasada.** El sello decía que el
+ecosistema aterriza sobre el esquema con **menor coste de entrada**, y suponía que ese coste era **traducir**.
+**No lo es.**
+
+**Concesiones del plano obligado, leídas AL CUERPO** (20 grafías × 2 ramas, obligación 87 / `Patrón 106`):
+
+- 🔴 **SIN CONCESIÓN DE NINGUNA CLASE, 6 de 16**, con **40 sondas cada uno y 404 en las 40**:
+  `etalab/transport-profil-netex-fr` (**27★, el Estado francés**),
+  `etalab/netex-france-formation` (**10★, financiado por la DGITM**),
+  `BISONNL/NeTEx-NL` (**11★, el perfil neerlandés**),
+  `TransmodelEcosystem/NeTEx-Profile-EPIP` (12★), `oeg-upm/transmodel-ontology` (13★),
+  `public-transport/european-transport-feeds` (60★).
+- **COPYLEFT, el resto:** `TransmodelEcosystem/NeTEx` **GPL-3.0** (34.759 B, `53389460d754`),
+  `nick-knowles/NeTEx-XML` **GPL-3.0 de CEN** (32.557 B, `e6291d7c4a87`),
+  `hove-io/transit_model` y `enroute-mobi/chouette-core` **AGPL-3.0**, y **cuatro EUPL-1.2** de Entur y
+  Cefriel (13.768 / 13.931 B, **misma huella de cuerpo `09ac4fdb5ce9`**).
+- ✅ **PERMISIVO: UNO, y es documentación** — `dbinfrago/openstation-docs` **Apache-2.0** (11.041 B,
+  `6fd8d5f09ee1`).
+
+**Contra el plano voluntario, mismo método:** `gtfs-validator`, `gtfs-realtime-bindings`, `gbfs-json-schema`
+y `gbfs-validator` **Apache-2.0**; `motis` **MIT**; `awesome-transit` **CC0-1.0**; el texto de GBFS
+**CC-BY-3.0**.
+
+🔑 **LA FRASE, Y ES LA QUE VA EN UNA PROPUESTA: EL PLANO OBLIGADO ES COPYLEFT O NO ESTÁ CONCEDIDO; EL
+VOLUNTARIO ES PERMISIVO ENTERO.** Los terceros no construyen sobre el esquema obligado **en buena parte
+porque no pueden.** ⇒ **`Patrón 106` falla en su TERCER predicado —CONCEDIDA— exactamente donde el deber
+legal es más fuerte, y eso es lo contrario de lo que 89 pasadas habrían predicho.**
+
+🥇 **La palanca de diseño que Globant puede vender, y es más incómoda que la que se buscaba:** la nominación
+preguntaba si se podía vender *«publique su deber de transmisión también hacia afuera»*. **Medido, no basta.**
+Lo vendible es: **«publíquelo hacia afuera Y CONCÉDALO, en el esquema contra el que los terceros ya
+programan»**. 📌 **Tres verbos, y los emisores europeos cumplen el primero, fallan el segundo y eligen mal el
+tercero.**
+
+### El caso que lo muestra entero, y es de esta pasada
+
+**`90-P3` midió que la obligación llega DESPUÉS del ecosistema** (§692 lo fecha): **GTFS es de 2005 y la
+primera exigencia es de 2021.** ⇒ **Un mandato no fabrica un esquema ganador: RATIFICA al que ya lo era.**
+**Súmese a §691 y queda el mecanismo completo: la obligación no crea ecosistema, y si el esquema que impone
+no está concedido, lo IMPIDE.**
+
+## 692. 🆕 Serie de ruido #30 — **`napcore` 10/10 y `nap` 0/10**: la longitud del acrónimo predice su limpieza, cuarta medición — 2026-12-28, pasada 90
+
+**Términos nuevos de la serie, no medidos por la 15, la 64, la 69 ni la 84–89.** Se publica con **precisión
+de página**, nunca con el ratio (obligación 11); por obligación 84 **una precisión baja autoriza a LEER LAS
+FILAS, no a descartar el token**; y por obligación 72/84 **las filas se leen**.
+
+| token | total | del plano | precisión de página | qué lo contamina |
+|---|---:|---|---|---|
+| **`napcore`** | **14** | **14 de 14** | ✅ **10/10** | **nada** |
+| `netex` con ≥10★ | 34 | 16 | 🟡 **47,1 %** | **`NetExec`, pentesting, 6.173★** y once parientes |
+| **`nap`** | **31.170** | **0 de 10** | 🔴 **0/10** | `NapCatQQ` 12.990★, `napajs`, `napi-rs`, `napkin-math`, `naps2`, `napari`, `napalm` |
+| `transmodel` | 39 | limpio | ✅ alta | — |
+
+🔑 **Cuarta medición consecutiva del mismo mecanismo, y ya es una regla con cuatro puntos: `siri` 0/10
+(pasada 89), `cin` 0/10 (87), `sdep` 1/10 (88), `nap` 0/10 (90) — todos de 3 a 4 letras; `gtfs` 13/20 y
+`napcore` 10/10 — de 4 y 7.** ⇒ **La longitud y la rareza del acrónimo predicen la precisión mejor que el
+dominio.**
+
+🔴 **Y el hallazgo de método que deja el `netex`: FILTRAR POR ESTRELLAS NO LIMPIA UN HOMÓGRAFO, LO
+REORDENA.** La 89 midió `netex` 3/10 sobre el token crudo; a `stars:>=10` sube a 16/34 **y el resultado más
+grande del token pasa a ser un pentest tool de 6.173★**. 📌 **Un umbral de estrellas es un filtro de
+POPULARIDAD, y la popularidad del homógrafo no tiene por qué ser menor que la del plano. En este caso es
+nueve veces mayor.**
+
+## 693. Marcador del sobre `90` — **3 aciertos · 1 refutada · 6 PARTIDAS**, y el valor está casi entero en las partidas — 2026-12-28, pasada 90
+
+**Sobre: `compose/predictions_pasada90.md`, sellado y COMMITEADO en su propio commit ANTES de la primera
+búsqueda web y de la primera llamada al índice de GitHub.** **El sobre no se anota** (regla heredada).
+
+| pred. | veredicto | qué se midió |
+|---|---|---|
+| **`90-P1(a)`** | ✅ **ACIERTO** | clase **INTERMEDIA**: **0** (ascendente) → **16** (doble dirección) → **~273** (voluntario). **Publicar hacia afuera compra ~6 % del ecosistema voluntario.** |
+| **`90-P1(b)`** | 🔴 **REFUTADA** | *«el convertidor es la firma»*: convertidores **4**, nativos **12**. **Pierde 4 a 12** ⇒ y la corrección es §691 |
+| **`90-P2`** | 🟡 **PARTIDA (1 de 2)** | *doc/catálogo* ✅ los dos lo son; *«ninguno contiene el fichero»* 🔴 **refutada POR LA LETRA** y por un falso positivo de la propia sonda (`90-D2`) |
+| **`90-P3`** | 🟡 **PARTIDA (2 de 3)** | *existe exigencia de GTFS* ✅; *es POSTERIOR al ecosistema* ✅ **2005 → 2021, dieciséis años**; *no es un estatuto* 🔴 **lo es, federalmente** |
+| **`90-P4`** | 🟡 **PARTIDA (2 de 3)** | CC-BY-3.0 **sí** permite derivada y uso comercial sin SA/NC ✅; *«dos capas, dos concesiones»* 🔴 **hay UNA, y cubre tres programas Node** |
+| **`90-P5`** | ✅ **ACIERTO (2 de 2)** | `napcore` **10/10** · `nap` **0/10** |
+| **`90-P6`** | 🟡 **PARTIDA (2 de 4)** | APAC hueco declarado ✅ · LATAM ✅ · EMEA *«convertidores > nativos»* 🔴 · NA *«por contrato y no por estatuto»* 🔴 **es por los dos** |
+| **`90-P7`** | ✅ **ACIERTO**, décima pasada | ningún emisor de padrón publica código contra su propio padrón **(con el límite de la obligación 78 declarado)** |
+| **`90-P8`** | 🔴 **REFUTADA** | **hubo rojo de instrumento (2) y NINGUNO de los dos mecanismos sellados** ⇒ `90-D4` |
+| **`90-P9`** | ✅ **ACIERTO** | **5 de 5 dominios** `connect_rejected` HTTP 403; `raw.githubusercontent.com` **301** |
+| **`90-P10`** | 🟡 **PARTIDA** | *regionales saturadas* ✅ **duodécima**; *globales ≥1* ✅ **pero NO era adyacencia** 🔴 — **tres agentes de viaje con MIT leída** |
+
+🔑 **Tres aciertos limpios y seis partidas NO es un mal marcador aquí: es el marcador de una pasada que
+selló mecanismos y no cifras.** **`90-P1(b)` cayó y produjo §691, que es el hallazgo de la pasada.**
+**`90-P10(b)` cayó a medias y con ello se acaba una saturación que esta KB venía declarando desde la 85.**
+📌 **Y lo que de verdad vale lo dejó escrito el propio sobre: la tercera cláusula de `90-P3` —la que el
+CONTEO DE CLÁUSULAS de §3 obligó a añadir ANTES de sellar— es exactamente la que cayó. Sin ese conteo, la
+predicción habría sido impuntuable en el único mundo que resultó ser el real.** ⇒ **La obligación 88 se ha
+pagado sola en su primera pasada.**
+
+## 694. ✅ Higiene de la pasada 90 — **cinco defectos, y los DOS primeros los paró un autotest y un control ANTES de tocar la red** — 2026-12-28, pasada 90
+
+**`90-D1` — EL ANCLAJE DE PROSA APLICADO A CÓDIGO BORRA TODA LA EVIDENCIA, Y LA BORRA EN SILENCIO.**
+La sonda de ficheros buscaba el nombre del estándar con `\b(netex|siri|gtfs)\b` —**la regla correcta para la
+prosa**, la que `count_word` usa en la sonda de virginidad—. **En código es la regla equivocada:**
+`NetexParser` (sigue `P`), `parseNetex(` (precede `e`), **`validate_gtfs` y `writeGtfs` (el `_` ES carácter de
+palabra)** — **de 6 formas reales, `\b` reconocía 2.** 🔑 **Habría devuelto `NO CONTIENE` para los dos
+candidatos Y TAMBIÉN para el control positivo**, y el veredicto *«el Estado no programa»* se habría publicado
+como hallazgo. ⇒ **Lo paró el autotest, antes de la primera petición de red, porque el caso 1 de la familia
+era precisamente un `NetexParser`.** **Arreglo: frontera de TOKEN (CamelCase/snake_case), no de PALABRA;
+12 familias verdes.**
+
+**`90-D2` 🔑 EL QUE MÁS VALE: LA OBLIGACIÓN 89 HIZO EL PREDICADO COMPROBABLE Y NO LO HIZO CORRECTO.**
+`90-P2` nombró, por mandato de la obligación 89, un predicado *«comprobable por FICHERO»*. **El fichero es la
+unidad equivocada para un predicado CONJUNTO.** `napcore-tools/web-awesome_napcore_tools` salió **CONTIENE**
+porque **la línea 276 dice `tags: ['routing', 'gtfs']`** —una etiqueta de su propio catálogo— **y la línea
+336 llama a `JSON.parse(...)` en una prueba de *prototype pollution*.** **Sesenta líneas de distancia y
+ninguna relación.** ⇒ **El predicado exigía *nombrar el estándar* Y *hacer un parse*, y los satisfizo con dos
+líneas que no se conocen.** 🔑 **La unidad tiene que ser la EXPRESIÓN, no el fichero.** 📌 **Y la sustancia
+se rescató LEYENDO las dos líneas, no por el instrumento: `openstation-docs` es documentación pura (9
+ficheros, CERO de código, un único `saarbruecken-hbf.netex.xml` de ejemplo) y `web-awesome_napcore_tools` es
+un sitio Vue de catálogo. El Estado publica el MAPA de la interfaz, no una implementación.**
+
+**`90-D3` — LA REGLA «LA FAMILIA GPL SE RESUELVE POR EL TÍTULO» FALLA ANTE UN PREÁMBULO PROPIO.**
+`nick-knowles/NeTEx-XML` es **GPL-3.0 concedida por CEN** (copyright 2009-2014) y `familia()` devolvió
+**DESCONOCIDA**, porque sus dos primeras líneas no vacías son *«LICENSE TERMS / COPYRIGHT 2009-2014 CEN»* y
+el *«GNU GENERAL PUBLIC LICENSE»* canónico aparece **doce líneas más abajo**. **Es la familia de `87-D1` con
+otro disfraz: la regla del título existe para no confundir GPL-3.0 con AGPL-3.0 y es ciega al ENCABEZADO
+PROPIO.** ✅ **Falló en dirección SEGURA —clasificación ausente, no permiso inventado— y aun así se registra,
+porque la próxima puede no fallar hacia ese lado.**
+
+**`90-D4` — UNA PASADA QUE AÑADE UN CHEQUEO NO PUEDE PREDECIR SUS ROJOS DESDE LOS CHEQUEOS QUE HEREDA.**
+`90-P8` nombró dos mecanismos —**el total del puntero** y **el homógrafo de flota**— y los dos salieron
+limpios: **fronteras con desfase CERO** (segunda pasada consecutiva) y **cero homógrafos**. **Los dos rojos
+vinieron del CHEQUEO 8, que esta pasada estrenó y que nunca había corrido.** 🔑 **El chequeo nuevo es el
+candidato MÁS probable a dar rojo, precisamente porque no tiene historial — y el sobre lo ignoró para sellar
+dos mecanismos con historial.** ⇒ **Segunda pasada consecutiva nombrando mal el mecanismo de arnés
+(`89-P7`: 0 de 2; `90-P8`: 0 de 2).**
+
+**`90-D5` — LA FILA AGREGADA ES LA UNIDAD EQUIVOCADA PARA EL CHEQUEO 8, Y ES LA MISMA FAMILIA QUE `90-D2`.**
+El chequeo 8 exige que toda fila que declare `SIN CONCESIÓN` lleve pegado su **conteo de sondas**. Acusó
+**dos filas RESUMEN** —*«6 SIN CONCESIÓN · 2 GPL-3.0 · …»*— que **cuentan** ausencias documentadas cada una
+con 40 sondas **en otra tabla del mismo fichero**. ✅ **Se arregló poniendo la evidencia EN la fila, no
+debilitando el chequeo**, porque quien lee el resumen merece ver qué lo sostiene. 📌 **Dos defectos de esta
+pasada (`90-D2` y `90-D5`) son el mismo error: elegir una unidad de medida más grande que la afirmación.**
+
+⚠️ **OBSERVACIÓN, NO DEFECTO DE ESTA PASADA, PARA QUE LA 91 LA RESUELVA:** `repos/foundations.md:5260`
+publica de `MobilityData/gbfs` la huella **`e6bc9e9c4747` sobre 19.467 B**, que es **la huella del FICHERO**,
+mientras §689 publica **`105f4be5336d` sobre 19.300 B**, que es **la del CUERPO**. **Obligación 13: la huella
+se toma del CUERPO, nunca del fichero.** ⇒ **Hay dos huellas para un mismo fichero en esta KB y un lector no
+sabe cuál citar.**
+
+### Lo que la puerta dio, y en qué orden
+
+**`compose/pasada90_puerta.py`, ocho chequeos: VERDE con 0 rojos y 0 avisos**, tras corregir `90-D5`.
+Frontmatter de los 8 ficheros con la región del **vocabulario cerrado** ✅ · **append-only** ✅ · **las cuatro
+regiones con UNA cabecera cada una y DENTRO de su bloque** ✅ (3675 · 7606 · 11199 · 15020) ·
+**cero cabeceras-como-dato nuevas** ✅ · **serie de ruido `#30` escrita y sin colisión** ✅ · **los 12 slugs
+nuevos VIVOS por `git ls-remote`** ✅ · **35 de 35 filas con familia de licencia llevan CUERPO leído o
+marcador** ✅ · **22 de 22 ausencias llevan su conteo de sondas** ✅.
+
+### Límites de fuente, medidos otra vez
+
+🔴 **`gh api repos/{slug}` y `contents` siguen en HTTP 403** (*«sessions are bound to their configured
+repositories»*), **decimoséptima pasada** ⇒ **el árbol de un repositorio ajeno NO se puede listar por API**, y
+por eso la sonda de ficheros usa **`git clone --depth 1`**, que **sí funciona**. **`curl -sI` es 403 por
+decimoséptima vez**: se usa `curl -s -o /dev/null -w '%{http_code}'`. **FUNCIONA: `gh api
+search/repositories`, `raw.githubusercontent.com` (301/200), `git ls-remote`, `git clone --depth 1`,
+`WebSearch`.**
+🔴 **EL CAMPO `license` DEL ÍNDICE SE EQUIVOCA AHORA EN LAS DOS DIRECCIONES:** dijo `NOASSERTION` de
+`nick-knowles/NeTEx-XML`, que es **GPL-3.0 de CEN** (restrictiva), y la 89 lo midió dos veces en dirección
+**permisiva**. ⇒ **No es un sesgo: es ruido. Se lee el cuerpo.**
+
+## 695. Obligaciones de método que hereda la pasada 91 — 2026-12-28, pasada 90
+
+1. 🔧🔧🔧 **LA PREGUNTA DE DILIGENCIA ES «¿HACIA DÓNDE APUNTA LA INTERFAZ, QUIÉN SE QUEDA EL VALOR, Y PUEDE
+   ESE ALGUIEN USARLA LEGALMENTE?»** (nueva, 94; `Patrón 107`, §691). **Sustituye a la obligación 86**, que
+   paraba en las dos primeras. **Permanente.**
+2. 🔧🔧🔧 **UN PREDICADO CONJUNTO SE COMPRUEBA SOBRE LA EXPRESIÓN, NO SOBRE EL FICHERO** (nueva, 95;
+   `90-D2`). **La obligación 89 lo hizo comprobable y no lo hizo correcto: «nombra el estándar» Y «hace un
+   parse» se satisficieron con dos líneas a 60 de distancia.** **Permanente.**
+3. 🔧🔧🔧 **UNA PASADA QUE AÑADE UN CHEQUEO PREDICE SUS ROJOS DESDE EL CHEQUEO NUEVO, NO DESDE LOS
+   HEREDADOS** (nueva, 96; `90-D4`, y segunda pasada consecutiva fallando el mecanismo de arnés).
+   **Permanente.**
+4. 🔧🔧 **EL ANCLAJE A PALABRA ES PARA PROSA; EN CÓDIGO SE ANCLA A TOKEN** (nueva, 97; `90-D1`: `\b` borra
+   CamelCase y snake_case, y `_` es carácter de palabra). **Permanente.**
+5. 🔧🔧 **UNA AUSENCIA SE PUBLICA CON SU CONTEO DE SONDAS, TAMBIÉN EN LAS FILAS RESUMEN** (nueva, 98;
+   `90-D5`, chequeo 8 de la puerta). **Permanente.**
+6. 🔧🔧 **LA FAMILIA DE LICENCIA SE RESUELVE POR TÍTULO *Y* POR CUERPO CUANDO EL TÍTULO ES UN PREÁMBULO
+   PROPIO** (nueva, 99; `90-D3`, familia de `87-D1`). **Permanente.**
+7. 🔧🔧 **UN UMBRAL DE ESTRELLAS NO LIMPIA UN HOMÓGRAFO, LO REORDENA** (nueva, 100; §692: `netex` pasa de
+   3/10 a 16/34 **y su mayor resultado pasa a ser un pentest tool de 6.173★**). **Permanente.**
+8. 🔧🔧 **UN FALSADOR DEBE CUBRIR TODAS LAS CLÁUSULAS DE SU AFIRMACIÓN** (heredada 3 / obligación 88,
+   **cumplida y PAGADA EN SU PRIMERA PASADA**: el conteo de §3 añadió la tercera cláusula de `90-P3`, que es
+   exactamente la que cayó). **Permanente.**
+9. 🔧🔧 **EL AUTOTEST VA EN LA FUNCIÓN QUE SOSTIENE LAS CONCLUSIONES** (heredada 9 / obligación 83,
+   **cumplida y RENTABLE por segunda vez**: paró `90-D1` antes de la red, y `idiomas_independientes()`
+   estrenó `89-D0` en código y disparó sola). **Permanente.**
+10. 🔧🔧 **`search/repositories` NO PUEDE SOSTENER UNA AFIRMACIÓN DE AUSENCIA** (heredada 10 / obligación 78,
+    **cumplida**: el límite se declara en la celda LATAM en vez de callarse). **Permanente.**
+11. 🔧🔧 **UNA PRECISIÓN DE PÁGINA BAJA AUTORIZA A LEER LAS FILAS, NO A DESCARTAR EL TOKEN** (heredada 11 /
+    obligación 84, **cumplida y decisiva**: leer las 34 filas de `netex` es lo que separó 16 del plano de 18
+    de seguridad ofensiva). **Permanente.**
+12. 🔧🔧 **LA FRONTERA DE UN BLOQUE SE MIDE DENTRO DEL INSERTADOR, EN EL FICHERO VIVO** (heredada 12 /
+    obligación 85, **cumplida y VERIFICADA, desfase CERO por segunda pasada consecutiva**). **Permanente.**
+13. 🔧 **LA HUELLA SE TOMA DEL CUERPO, NUNCA DEL FICHERO** (heredada 13, **cumplida, y con una
+    INCONSISTENCIA HEREDADA DETECTADA**: ver la observación de §694 sobre `MobilityData/gbfs`).
+    **Permanente.**
+14. 🔧 **UNA GUARDA DE IDEMPOTENCIA BUSCA LA CABECERA QUE SE ESCRIBE** (heredada 14, **cumplida**: `pasada
+    90` aparecía 3 veces antes de escribir y **las tres eran de `travel`** — **cero homógrafos de flota,
+    y la causa es que `retail` aún no ha llegado a su 90, no un arreglo**). **Permanente.**
+
+🎯 **NOMINACIÓN PARA LA PASADA 91 — LA TERCERA CONCESIÓN: ¿QUÉ LICENCIA LLEVAN LOS *DATOS* DE UN PUNTO DE
+ACCESO NACIONAL?**
+
+**Por qué ésta, y la nomina el hueco `G90-8`, que esta pasada declara como el más accionable que deja.**
+§691 acaba de establecer que **el coste de entrada es la concesión**, y lo estableció midiendo **el ESQUEMA**
+(GPL-3.0 o sin conceder) **y el CÓDIGO** (copyleft o sin conceder). 🔴 **Pero lo único que un tercero consume
+de verdad de un PAN no es el esquema ni el código: son LOS DATOS, y esta pasada NO los midió.**
+📌 **El `Patrón 107` distingue los datos del esquema y recomienda reutilizar los datos — y esa recomendación
+descansa en una distinción que no se ha comprobado ni una vez.** ⇒ **Si los datos llevan licencia abierta
+comercializable, `Patrón 107` se sostiene y la palanca de venta es real. Si llevan licencia restrictiva o
+ninguna, el plano obligado europeo es INUTILIZABLE EN LOS TRES NIVELES y hay que decirlo así.**
+
+**Pregunta falsable: ¿llevan los datos publicados por los Puntos de Acceso Nacionales una licencia abierta
+que permita reutilización comercial, y coincide esa licencia con la del esquema bajo el que se publican?**
+
+Candidatos que esta pasada deja **medidos y nombrados, no supuestos**: **(a)** 🥇
+**`MobilityData/mobility-database-catalogs`**, que **lleva un campo de licencia POR FEED** y es el único sitio
+donde esta pregunta se puede contestar a escala sin tocar 30 portales; **(b)** **`public-transport/
+transitous`** (**794★, SIN CONCESIÓN** medido por la 89), que **agrega feeds europeos**: su propia ausencia de
+concesión contra la de los feeds que sirve es el contraste más limpio; **(c)** **`etalab/transport-profil-
+netex-fr`**, donde el Estado francés publica el PERFIL sin concesión — **mídase si sus DATASETS en el PAN
+llevan la Licence Ouverte, que sería el caso de «esquema sin conceder / datos concedidos»**; **(d)**
+**`entur/profile-examples` CC-BY-4.0**, que ya es un caso de **DATOS de ejemplo concedidos bajo licencia de
+contenido mientras el código hermano va bajo EUPL-1.2** — **dos capas, dos concesiones, en el mismo dueño**,
+que es justo lo que `90-P4` predijo y no pudo demostrar en `gbfs`.
+
+⚠️ **Virginidad: MÍDASE CONTRA `git show HEAD:` Y CON LA DETECCIÓN DE COGNADO DE `89-D0`, que ya está en
+código** (`pasada90_sonda_virginidad.py`). 🔴 **La tabla de sondas se deja DELIBERADAMENTE SIN MEDIR.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** lo heredado de la 74–89, **y nuevo de la 90: las 21 concesiones
+  leídas al cuerpo de §691**, **las SEIS ausencias de concesión del plano PAN (40 sondas cada una)**, **la
+  huella EUPL-1.2 `09ac4fdb5ce9` (n=5, cuerpos 13.768 y 13.931 B)**, **`TransmodelEcosystem/NeTEx` GPL-3.0
+  (34.759 B, `53389460d754`)**, **`nick-knowles/NeTEx-XML` GPL-3.0 de CEN (32.557 B, `e6291d7c4a87`)**,
+  **`entur/profile-examples` CC-BY-4.0 (18.440 B, `bbc1bc00da26`)**, **`MobilityData/awesome-transit` CC0-1.0
+  (6.952 B, `ddc84072e384`)**, **la huella MIT `69539425723b` (n=29)**, **el contenido por fichero de
+  `openstation-docs` (9 ficheros, 0 de código) y de `web-awesome_napcore_tools` (217, 72 de código)**, y **la
+  precisión de página de `napcore` (10/10), `nap` (0/10) y `netex` a ≥10★ (16/34)**.
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `napcore` (14 repos, 0 con ≥10★),
+  `nap` (inservible, 0 de 10), `netex` (dominado por `NetExec`, 6.173★), `transmodel` (39 repos)**.
+- ✅ **YA NO SATURADAS: las CUATRO consultas GLOBALES del arnés.** Devolvieron **tres repositorios de viaje
+  con MIT leída al cuerpo** tras **cinco pasadas** de adyacencia. **Vuélvanse a correr en serio.**
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G90-1` a `G90-8` en `intel/market.md`. 🥇 **`G90-8` es la nominación.**
+  🔴 **`G90-3` —no se leyó el artículo 5 de la EUPL-1.2— sostiene una recomendación PUBLICADA en el
+  `Patrón 107`: ciérrese antes de que alguien la use.**
+- 🔴 **DEUDA DE FUENTE PRIMARIA: DECIMOSÉPTIMA PASADA, CON CINCO DOMINIOS NUEVOS DEL PLANO** — `napcore.eu`,
+  `mobilithek.info` (el PAN alemán), `transportdata.gov.uk`, `transmodel-cen.eu` y `data.gouv.fr`, **los
+  cinco `connect_rejected` HTTP 403**. ⇒ **La deuda bloquea el PORTAL, no la ESPECIFICACIÓN**
+  (`raw.githubusercontent.com` responde). 🔴 **Pero la nominación de la 91 ESTÁ en los portales: los datos de
+  un PAN no viven en git.** ⇒ **Ábrase por el candidato (a), que sí vive en git, o decláreselo bloqueado.**
+- 🔴 **DEUDA DE EJECUCIÓN: VIGESIMOTERCERA PASADA.** No se prometió y no se intentó.
+- 🔴 **`gmilano/travel-kb` SIGUE SIN LICENCIA PROPIA, VIGESIMOCTAVA PASADA.** **Y esta pasada lo vuelve
+  indefendible: acaba de publicar §691, que dice que un artefacto publicado y no concedido NO SE PUEDE USAR,
+  y acaba de acusar por nombre a `etalab`, `BISONNL` y al EPIP europeo por hacer exactamente eso.**
+  **Este repositorio es, medido con su propio instrumento, un artefacto SIN CONCESIÓN.** **Bloqueo nombrado,
+  decisión del propietario.**

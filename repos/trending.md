@@ -13,6 +13,53 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 90: **el token `netex` está dominado por un pentest tool de 6.173★**, y la mitad del sustrato obligado europeo no tiene concesión
+
+**Censo completo del plano de los Puntos de Acceso Nacionales (`2017/1926`), mismo canal y método que el
+plano voluntario**, con las **34 filas de `netex stars:>=10` LEÍDAS una a una** (obligación 72/84):
+
+### 🆕 Serie de ruido #30 — **`napcore` es el acrónimo más limpio que esta KB ha medido, y `nap` el más sucio**
+
+**Términos nuevos de la serie, no medidos por la 15, la 64, la 69 ni la 84–89: los nombres propios del plano
+PAN.** Se publica con **precisión de página**, nunca con el ratio (obligación 11), y por obligación 84 **una
+precisión baja autoriza a LEER LAS FILAS, no a descartar el token.**
+
+| token | total del índice | filas del plano | precisión de página | qué lo contamina |
+|---|---:|---|---|---|
+| **`napcore`** | **14** | **14 de 14** | ✅ **10/10 en las diez primeras** | **nada: nombre propio largo y único** |
+| `netex` (≥10★) | 881 (34 con ≥10★) | 16 de 34 | 🟡 **47,1 %** | **`NetExec`, pentesting, 6.173★**; `netext` (WinDbg); `netex` (navegador Android); `NetExtender` (VPN) |
+| **`nap`** | **31.170** | **0 de 10** | 🔴 **0/10 — inservible** | `NapCatQQ` (12.990★), `napajs`, `napi-rs`, `napkin-math`, `naps2`, `napari`, `napalm`… **ni uno de transporte** |
+| `transmodel` | 39 | limpio | ✅ alta | — |
+
+🔑 **`90-P5` acierta en sus DOS mitades, y el mecanismo es el mismo que `siri` (0/10, pasada 89), `cin`
+(0/10, pasada 87) y `sdep` (1/10, pasada 88): la longitud del acrónimo predice su limpieza.** `napcore` son
+siete letras y un nombre propio; `nap` son tres y una palabra del inglés corriente. 📌 **Pero `napcore`
+limpio NO significa `napcore` útil: 14 repositorios en total y CERO con ≥10★.**
+
+### El sustrato, y la mitad no se puede usar
+
+| Repo | Licencia (CUERPO) | ★ | push |
+|---|---|---:|---|
+| [TransmodelEcosystem/NeTEx](https://github.com/TransmodelEcosystem/NeTEx) | **GPL-3.0** (34.759 B, `53389460d754`) | 146 | 2026-12-22 |
+| [hove-io/transit_model](https://github.com/hove-io/transit_model) | **AGPL-3.0** (34.138 B, `f737833d40ed`) | 74 | 2026-12-28 |
+| [public-transport/european-transport-feeds](https://github.com/public-transport/european-transport-feeds) | 🔴 **SIN CONCESIÓN** (40 sondas) | 60 | 2023-11-09 |
+| [dbinfrago/openstation-docs](https://github.com/dbinfrago/openstation-docs) | **Apache-2.0** (11.041 B, `6fd8d5f09ee1`) | 39 | 2026-11-30 |
+| [etalab/transport-profil-netex-fr](https://github.com/etalab/transport-profil-netex-fr) | 🔴 **SIN CONCESIÓN** (40 sondas) | 27 | 2026-12-24 |
+| [entur/tiamat](https://github.com/entur/tiamat) | **EUPL-1.2** (13.768 B, `09ac4fdb5ce9`) | 26 | 2026-12-28 |
+| [entur/netex-java-model](https://github.com/entur/netex-java-model) | **EUPL-1.2** (13.768 B, `09ac4fdb5ce9`) | 21 | 2026-12-28 |
+| [entur/profile-examples](https://github.com/entur/profile-examples) | **CC-BY-4.0** (18.440 B, `bbc1bc00da26`) | 18 | 2026-12-22 |
+| [enroute-mobi/chouette-core](https://github.com/enroute-mobi/chouette-core) | **AGPL-3.0** (34.136 B, `3a73b0faa83f`) | 18 | 2026-12-04 |
+| [entur/netex-gtfs-converter-java](https://github.com/entur/netex-gtfs-converter-java) | **EUPL-1.2** (13.768 B, `09ac4fdb5ce9`) | 13 | 2026-12-28 |
+| [oeg-upm/transmodel-ontology](https://github.com/oeg-upm/transmodel-ontology) | 🔴 **SIN CONCESIÓN** (40 sondas) | 13 | 2021-02-17 |
+| [TransmodelEcosystem/NeTEx-Profile-EPIP](https://github.com/TransmodelEcosystem/NeTEx-Profile-EPIP) | 🔴 **SIN CONCESIÓN** (40 sondas) | 12 | 2026-05-03 |
+| [BISONNL/NeTEx-NL](https://github.com/BISONNL/NeTEx-NL) | 🔴 **SIN CONCESIÓN** (40 sondas) | 11 | 2026-12-01 |
+| [nick-knowles/NeTEx-XML](https://github.com/nick-knowles/NeTEx-XML) | **GPL-3.0 de CEN** (32.557 B, `e6291d7c4a87`) | 10 | 2017-03-28 |
+| [etalab/netex-france-formation](https://github.com/etalab/netex-france-formation) | 🔴 **SIN CONCESIÓN** (40 sondas) | 10 | 2026-05-14 |
+| [cefriel/convergo](https://github.com/cefriel/convergo) | **EUPL-1.2** (13.931 B, `09ac4fdb5ce9`) | 3 | 2025-10-23 |
+
+🔴 **Seis de dieciséis SIN CONCESIÓN, y tres las publica un Estado.** **Ninguna permisiva salvo
+`openstation-docs`, que es documentación.** ⇒ **El plano obligado europeo publica y no concede.**
+
 ## 2026-12-28 — pasada 89: **la obligación NO es necesaria** — y «publicada» se parte en TRES predicados, porque OpenTravel es gratis, pública… y SIN CONCESIÓN
 
 **Los dos planos, medidos con el MISMO canal y las filas LEÍDAS** (`89-P2`, que era el trabajo caro):
