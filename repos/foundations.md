@@ -6616,3 +6616,56 @@ nacional.**
 | [`virajmishra1/wander-agent`](https://github.com/virajmishra1/wander-agent) | ✅ **MIT** (ídem) | 11 | 66 herramientas MCP: vuelo, hotel, visado, puntos. |
 | [`rsornellas/cadastur-to-csv`](https://github.com/rsornellas/cadastur-to-csv) | ✅ **MIT** (ídem) | — | **Control positivo de la huella**: extractor del padrón brasileño, reproduce `69539425723b`. |
 | [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | 🔴 **SIN CONCESIÓN** (34×404, **vivo**) | 0 | Cliente tipado de la API FNRH del MinTur. **El único consumidor tipado de API oficial de padrón del censo, y sigue sin poder cederse — séptima pasada que se dice.** |
+
+## El sustrato del deber de transmisión: **por primera vez en esta KB, el emisor de la obligación PUBLICA el cimiento** — y la concesión es copyleft (2026-12-28, pasada 88)
+
+**Ocho pasadas preguntándole a esta KB si un Estado publica artefacto que implemente su propio padrón, y
+ocho veces la respuesta fue no.** La novena cambia, y cambia por una razón estructural que conviene
+nombrar: **cuando la obligación se armoniza a escala europea, la especificación deja de ser de un Estado y
+pasa a ser un BIEN COMÚN que alguien tiene que publicar.** Y lo publica la Comisión.
+
+### Repos de sustrato verificados esta pasada
+
+**Concesión leída al cuerpo** (20 grafías × 2 ramas), **existencia por `git ls-remote` con cuatro estados**,
+**estrellas y `pushed_at` por `search/repositories`**.
+
+| repo | concesión (cuerpo) | ★ | para qué sirve de base |
+|---|---|---:|---|
+| [`SEMICeu/sdep`](https://github.com/SEMICeu/sdep) | 🔶 **EUPL-1.2** (13.676 B, huella `6dbd2484fc11`) | **7** | 🥇🥇🥇 **El cimiento del plano.** Especificaciones de API del **Punto de Entrada Digital Único** (componente STR **armonizado a escala UE**; CA/AMA/STA/LSA/LMA como *guidance*) **más una implementación de referencia** desplegable. API **v1.11.0**, 13,9 MB, `pushed_at` **2026-12-17** |
+| [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | ✅ **Apache-2.0** (11.041 B, `6fd8d5f09ee1`) | **50** | Orquestación de ~75 agentes de viaje con interfaz `Agent` común. **La capa de arriba de la `Receta 197`** |
+| [`telivity-otaip/haip`](https://github.com/telivity-otaip/haip) | ✅ **Apache-2.0** (10.464 B, `62a4a01002cd`) | — | Hermano del anterior, dominio hotel |
+| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** (1.032 B, `69539425723b`) | **1.320** | Búsqueda y reserva de vuelo, hotel y atracción como *skill*. **Control positivo de la huella: reproduce `69539425723b` por n=19** |
+| [`nicolarigolli/affitti-brevi-italia`](https://github.com/nicolarigolli/affitti-brevi-italia) | ✅ **MIT** (1.032 B, `69539425723b`) | 0 | Único consumidor conocido del BDSR: **fabrica el histórico que el emisor no guarda**. Sustrato de serie temporal, no de integración |
+| [`SEMICeu/STR-AP`](https://github.com/SEMICeu/STR-AP) | 🔴 **SIN CONCESIÓN** (40×404, **vivo**) | 4 | **El modelo de datos** del alquiler de corta duración. 🔴 **El permiso del DATO y el del CÓDIGO se conceden por separado, y aquí el del dato no se concede** |
+| [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | 🔴 **SIN CONCESIÓN** (40×404, **vivo**) | 0 | Cliente tipado de la API FNRH del MinTur. **El único consumidor tipado de API oficial de padrón del censo, y sigue sin poder cederse — OCTAVA pasada que se dice** |
+| [`rsornellas/cadastur-to-csv`](https://github.com/rsornellas/cadastur-to-csv) | ✅ **MIT** (1.032 B, `69539425723b`) | — | **Control positivo de la huella**, reproducido |
+
+#### 🔶 Lo que `EUPL-1.2` cambia en una propuesta, y hay que decirlo antes de firmar
+
+**No es MIT, no es Apache-2.0 y no es «casi permisiva».** La **European Union Public Licence v1.2** es
+**copyleft** y tiene **compatibilidad declarada con AGPL-3.0/GPL**. En términos de encargo:
+- ✅ **Se puede** estudiar, desplegar, operar y adaptar la implementación de referencia, **incluso para un
+  cliente**, y es la vía rápida y legítima para un conector nacional.
+- 🔴 **No se puede** usarla de cimiento de un producto cerrado y redistribuirlo sin conceder lo derivado
+  bajo la misma licencia. **La frontera se cruza al DISTRIBUIR, no al usar.**
+- 📌 **Consecuencia práctica:** el encargo natural aquí es **integración y operación para administración
+  pública o para una plataforma obligada**, no «un producto SaaS de cumplimiento con cimiento europeo».
+  🔴 **Y el que prometa lo segundo está prometiendo una reescritura, no una integración.**
+
+#### 🔴 El repositorio VACÍO que esta KB estuvo a punto de publicar como el único artefacto del plano
+
+[`Reciproker/sdep.gov.nl`](https://github.com/Reciproker/sdep.gov.nl) —descripción literal *«Single Digital
+Entry Point for Short Term Rental»*, **que es exactamente el nombre del candidato (b) de la nominación**—
+**existe y está VACÍO**: **0 KB, 0 refs**, `created_at` = `pushed_at` = **2025-11-27**, y **lleva el nombre
+del dominio de PRODUCCIÓN neerlandés** (`sdep.gov.nl`). **Alguien reservó el nombre y no escribió una
+línea.**
+🔑 **Y aquí está el defecto de método que esta pasada compró (`88-D1`): `git ls-remote --exit-code <url>
+HEAD` devuelve 2 TANTO para un repositorio inexistente COMO para uno vacío.** La obligación 13 de esta KB
+—*«`git ls-remote` para toda existencia»*— lleva **18 pasadas cumpliéndose** y **nunca se había estrenado su
+modo de fallo**: el autotest del lector cubría las 18 familias de licencia y **dejaba `existe()` sin un solo
+caso de prueba**. ⇒ **«Nadie lo publicó» y «alguien reservó el nombre y lo dejó vacío» son hechos OPUESTOS
+en diligencia, y esta KB los habría archivado como el mismo.**
+🔴 **Y hay un tercer estado que `git ls-remote` NO PUEDE distinguir ni en principio:** un repositorio
+**inexistente** y uno **privado** devuelven ambos `rc=128` con *«could not read Username»*, **porque GitHub
+responde pidiendo credenciales para no filtrar la existencia de los privados.** ⇒ **Toda afirmación de
+«no existe» publicada por esta KB en 18 pasadas es en rigor «no existe O es privado».**

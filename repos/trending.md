@@ -13,6 +13,32 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 88: **la interfaz publicada, no la forma de la obligación** — el flujo predecía bien porque era un proxy de la interfaz
+
+**La pregunta heredada era si siete meses bastan para que un deber de FLUJO produzca código.** La respuesta
+es que **sí, y de sobra** —el `2024/1028` tiene implementación de referencia **en producción**— **pero la
+razón no es el flujo ni la edad: es que la interfaz está PUBLICADA Y ARMONIZADA.**
+
+| forma de la interfaz | quién escribe | qué sale | caso medido |
+|---|---|---|---|
+| **Armonizada supranacional** | **el emisor** | 1 artefacto grande, oficial, **copyleft** | [`SEMICeu/sdep`](https://github.com/SEMICeu/sdep) **EUPL-1.2**, 13,9 MB, API **v1.11.0**, PRD en NL |
+| **Nacional con canal publicado** | **el obligado** | muchos artefactos diminutos | `alloggiati`: **28 repos, mayor 4★**, **10 de 10 del plano** |
+| **Nacional con API + PMS** | **el integrador** | 1 cliente tipado | [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk), **SIN CONCESIÓN, 8ª pasada** |
+| **Sin interfaz** | **nadie** | cero, o un mapa | CIN/BDSR → [`nicolarigolli/affitti-brevi-italia`](https://github.com/nicolarigolli/affitti-brevi-italia) (**MIT**) |
+
+**Auditoría de totales del índice (obligación 72), que esta pasada debía hacer y que corrige a §664:**
+`alloggiati` **28 → 10 de 10 filas son del plano**, pero **el mayor tiene 4★ y seis tienen 0★**;
+`affitti brevi` **44 → 10 de 10 del sector**, todas con **0–1★**. ⇒ 🔑 **Las celdas de §664 son
+VERDADERAS DE DOMINIO y TRIVIALES DE ECOSISTEMA: contaban repositorios reales de una sola persona.**
+**El homógrafo no era el problema; la TRIVIALIDAD sí.**
+
+🔴 **Y el homógrafo, cuando apareció, no hizo ruido: hizo CAMUFLAJE.** `sdep` como término suelto da
+**371 resultados** y **9 de las 10 primeras filas por estrellas son ajenas** (cálculo estocástico `SdePy`,
+`k8sdeploy`, deconvolución espacial `SDePER`). **La décima, en el puesto 4, es `SEMICeu/sdep`: el hallazgo
+entero de la pasada, escondido detrás de librerías de ecuaciones diferenciales.** ⇒ **Corrección a la
+obligación 72: una precisión de 1 de 10 NO autoriza a descartar el token — autoriza a LEER LAS FILAS.
+`cin` (0/10) era inservible; `sdep` (1/10) traía el titular.**
+
 ## 2026-12-28 — pasada 87: **no es si el padrón tiene endpoint, es QUÉ SIRVE el endpoint** — Italia publica dato abierto de su padrón y produce cero código
 
 **El hallazgo de infraestructura de esta pasada no es un repositorio: es una distinción que ningún

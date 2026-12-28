@@ -18025,3 +18025,318 @@ se deja DELIBERADAMENTE SIN MEDIR.**
 - 🔴 **DEUDA DE EJECUCIÓN: VIGÉSIMA PASADA.** No se prometió y no se intentó.
 - 🔴 **`gmilano/travel-kb` SIGUE SIN LICENCIA PROPIA.** El repositorio publica decenas de miles de filas
   bajo ninguna concesión. **Bloqueo nombrado, decisión del propietario.**
+
+## 673. 🥇🥇🥇 **La interfaz publicada, no la forma de la obligación: el deber de transmisión de siete meses TIENE código, y lo publica la Comisión Europea** — 2026-12-28, pasada 88
+
+**La nominación de la 87 pedía poner a prueba el corolario FLUJO/STOCK contra un flujo que empezó hace
+siete meses.** La respuesta a su pregunta falsable literal —*¿ha aparecido código abierto sobre el deber de
+transmisión del Reglamento (UE) 2024/1028?*— **es SÍ, y de sobra:**
+
+[`SEMICeu/sdep`](https://github.com/SEMICeu/sdep) contiene **las especificaciones de API del Punto de
+Entrada Digital Único** *y* **una implementación de referencia** de todos sus componentes. **API v1.11.0**,
+**13,9 MB**, `pushed_at` **2026-12-17**, **concesión `EUPL-1.2` leída al cuerpo** (13.676 B, huella
+`6dbd2484fc11`). Trae pruebas **unitarias, de integración fullstack, de migración, de rendimiento y de
+seguridad**; **OAuth** con `client_secret` o `client_signed_jwt`; **ClamAV** sobre los ZIP de áreas; y una
+**política de deprecación de al menos tres meses** acordada por su **grupo de trabajo técnico el
+2026-11-24**. **Está EN PRODUCCIÓN en los Países Bajos** (`sdep.gov.nl/api/docs`) con **pre-producción para
+socios de integración** (`pre-sdep.minvro.nl/api/docs`).
+
+🔑 **Y el mecanismo que esta pasada selló resulta ser el correcto, pero su premisa empírica era falsa.** Se
+selló que *«a 7 meses esos puntos no tienen especificación pública que un tercero pueda leer, luego no hay
+contra qué programar, luego no hay código»*. **La especificación SÍ está publicada —y por eso hay código.**
+⇒ **La forma del mecanismo (`FLUJO + INTERFAZ PUBLICADA ⇒ código`) se confirma; lo que estaba mal era dar
+por hecho que la interfaz no existía.** 📌 **Es la tercera pasada seguida en que la FORMA sellada se
+sostiene y la DIRECCIÓN o la premisa se cae** (la 86 con el idioma, la 87 con el idioma otra vez, la 88 con
+la interfaz). **Ya es un patrón del método, no una casualidad: esta KB predice bien las estructuras y mal
+los hechos, y conviene sellar sólo las primeras.**
+
+## 674. 🥇🥇🥇 **La prueba que separa la EDAD de la FORMA: el flujo de siete meses tiene MÁS y MEJOR código que los flujos de años** — 2026-12-28, pasada 88
+
+**La explicación alternativa que la 87 no descartó era que el código siguiera a la ANTIGÜEDAD de la
+obligación y no a su forma.** Queda descartada, manteniendo región (EMEA) y sector (alojamiento)
+constantes:
+
+| obligación | forma | en vigor | ¿interfaz publicada? | código medido |
+|---|---|---|---|---|
+| **`2024/1028`** | FLUJO | **7 meses** | ✅ **armonizada UE, API v1.11.0** | 🥇 **implementación de referencia, EN PRODUCCIÓN** |
+| **Alloggiati** (IT) | FLUJO | años | ✅ nacional | **28 repos, el mayor 4★, seis con 0★** |
+| **FNRH** (BR) | FLUJO | 8 meses | ✅ **API v2.4 + homologación + clave PMS** | **1 cliente tipado**, sin concesión |
+| **CIN / BDSR** (IT) | STOCK | 2 años | 🔴 **no: sólo recuentos** | **un mapa de coropletas** |
+| **ATOL** (UK) | STOCK | décadas | 🔴 no | **cero** |
+
+⇒ **La edad no ordena nada: lo más nuevo es lo más desarrollado.** ⇒ **Y el `Patrón 98` («la población
+obligada grande fabrica ecosistema») cae otra vez: 694.287 obligados con recuentos dan un mapa; siete meses
+con interfaz dan una implementación en producción.** **El `Patrón 104` queda acotado por el `Patrón 105`.**
+
+## 675. 🥇🥇 **La ARMONIZACIÓN decide QUIÉN escribe el software, y por tanto qué se puede comprar** — 2026-12-28, pasada 88
+
+**Lo que de verdad ordena las celdas no es sólo que haya interfaz, sino a qué escala está armonizada:**
+
+| forma de la interfaz | quién escribe el código | qué sale | concesión observada |
+|---|---|---|---|
+| **Armonizada supranacionalmente** | **el EMISOR** | **UNO grande, oficial, en producción** | 🔶 **copyleft (`EUPL-1.2`)** |
+| **Nacional con canal publicado** | **el OBLIGADO**, uno por uno | **MUCHOS diminutos** (28, máx. 4★) | mezcla: GPL-3.0, MIT, sin concesión |
+| **Nacional con API y clave de PMS** | **el INTEGRADOR** | **UNO tipado** | 🔴 **sin concesión** |
+| **Sin interfaz** | **nadie** | cero, o un mapa de recuentos | MIT (el mapa) |
+
+🔑 **Para un encargo es directamente accionable, y es lo que esta pasada deja de más valor comercial: antes
+de cotizar «integración con el registro X», determínese de cuál de las cuatro filas es X.** **Si es de la
+primera, el cimiento ya existe y el trabajo es nacionalizar y operar. Si es de la última, lo que se vende
+es un *scraping* y conviene decirlo con ese nombre.**
+
+## 676. 🔴 **El repositorio VACÍO, y los CUATRO estados de existencia que esta KB llevaba 18 pasadas colapsando en dos** — 2026-12-28, pasada 88
+
+[`Reciproker/sdep.gov.nl`](https://github.com/Reciproker/sdep.gov.nl) —descripción literal *«Single Digital
+Entry Point for Short Term Rental»*, **el nombre exacto del candidato (b) de la nominación**— **existe y
+está VACÍO**: **0 KB, 0 refs**, `created_at` = `pushed_at` = **2025-11-27**, con **el nombre del dominio de
+producción neerlandés**.
+
+**El defecto de método que esto destapó (`88-D1`) vale más que el repositorio.** `git ls-remote --exit-code
+<url> HEAD` devuelve **2** tanto para un repositorio **inexistente** como para uno **vacío**. La obligación
+13 —*«`git ls-remote` para toda existencia, nunca `curl -sI`»*— **lleva 18 pasadas cumpliéndose y su modo de
+fallo nunca se había estrenado**, porque **el autotest del lector cubría las 18 familias de licencia y
+dejaba `existe()` sin un solo caso de prueba.** ⇒ **La obligación 70 («un instrumento sin un caso de prueba
+por familia está sin estrenar») se había aplicado al CLASIFICADOR y no a la FUNCIÓN DE EXISTENCIA, que es la
+que sostiene todas las afirmaciones de ausencia de esta KB.**
+
+🔴 **Y hay un cuarto estado que `git ls-remote` NO PUEDE distinguir ni en principio:** un repositorio
+**inexistente** y uno **privado** devuelven ambos `rc=128` con *«could not read Username for
+'https://github.com'»*, **porque GitHub responde pidiendo credenciales para no filtrar la existencia de los
+privados.** ⇒ **Toda afirmación de «no existe» publicada por esta KB es en rigor «no existe O es privado», y
+así se escribe desde ahora.** El lector de la 88 devuelve **VIVO / VACÍO / NO-EXISTE-O-PRIVADO /
+ERROR-CANAL**, con autotest propio de tres casos reales.
+
+## 677. 🔴 **El índice de GitHub no devolvió el hallazgo principal de la pasada, y ninguna consulta mandada lo habría encontrado** — 2026-12-28, pasada 88
+
+**`SEMICeu/sdep` NO fue devuelto por `search/repositories` en ninguna consulta**, incluidas **`2024/1028`**
+(6 resultados, ninguno es él) y las **cuatro regionales mandadas**. Apareció por **`WebSearch` de
+especificación técnica**. 🔑 **Un censo construido sólo sobre el índice de GitHub habría publicado «cero
+código sobre el deber de transmisión» con todos sus controles en verde, y habría sido FALSO.**
+
+**Y el índice vuelve a ser inservible en las dos direcciones, con casos nuevos** (§665 de la 87):
+`telivity-otaip/otaip` y `telivity-otaip/haip` devuelven **HTTP 422** —*«the listed users and repositories
+cannot be searched either because the resources do not exist or you do not have permission to view them»*—
+**mientras `raw.githubusercontent.com` sirve sus `LICENSE` con 200 y sus cuerpos tienen huella Apache-2.0
+legible**. 🔴 **El 422 de un repositorio vivo es BYTE A BYTE IDÉNTICO al de
+`zzz-noexiste/control-inventado-88`, que no existe.** ⇒ **Firma de RENOMBRADO de `retail` `89-P3` (`raw`
+200 + `search` 422) reproducida en `travel`.** ⚠️ **Se registra como firma, no como certeza: las estrellas
+sobreviven tanto a un renombrado como a un traslado de organización.**
+
+🔴 **Riesgo de canal declarado para las próximas pasadas: SEMIC anuncia su traslado gradual de GitHub a
+`code.europa.eu`.** ⇒ **El repositorio más importante del plano va a DESAPARECER del único índice que esta
+KB sabe consultar. Un censo que sólo mire GitHub dejará de ver el cimiento oficial del Reglamento.**
+
+## 678. 🥇 **Los totales del índice eran VERDADEROS DE DOMINIO y TRIVIALES DE ECOSISTEMA: el homógrafo no era el problema** — 2026-12-28, pasada 88
+
+**La tabla de §664 se construyó con TOTALES del índice y la obligación 72 prohíbe usar un total sin leer las
+filas. Se leyeron, y el resultado refuta lo que esta pasada selló:**
+
+| token | total | filas del plano (10 primeras por estrellas) | estrellas |
+|---|---:|---|---|
+| `affitti brevi` | 44 | **10 de 10 — todas herramienta italiana de alquiler corto** | **0–1★**, varias vacías o *landing pages* |
+| `alloggiati` | 28 | **10 de 10 — todas del portal Alloggiati** | **4, 2, 1, 1, 0, 0, 0, 0, 0, 0** |
+
+⇒ **`88-P3` queda REFUTADA: se selló ≥70 % de contaminación por homógrafo y hay 0 %.** 🔑 **Pero la celda
+sigue sin medir ecosistema, por otra razón: cuenta repositorios REALES DEL DOMINIO que son scripts de una
+sola persona.** ⇒ **Corrección al §664: sus celdas no están contaminadas, están INFLADAS por trivialidad.
+«28 repos» y «un repo de 13,9 MB en producción» no son la misma unidad y la tabla los sumaba igual.**
+
+## 679. 🔴 **El homógrafo no hizo ruido: hizo CAMUFLAJE** — serie de ruido #28 — 2026-12-28, pasada 88
+
+**Serie de ruido `#28`** (rótulo `Serie de ruido`, línea viva **#20 (p79) … #27 (p87)**, uno por pasada,
+**ocho pasadas seguidas**; resuelto con `compose/pasada84_auditoria_ruido.py` re-ejecutado contra `HEAD`,
+**sin colisión** contra la unión de 185 ids; control de falso máximo: el mayor `#N` del corpus es **#1901** y
+es un recuento de estrellas).
+
+**Término medido: `sdep`.** **371 resultados totales**, y **9 de las 10 primeras filas por estrellas son
+ajenas al turismo**: `sdepy/sdepy` (cálculo estocástico, 44★), `pyang55/k8sdeploy` (20★),
+`deepraining/sdep` (árbol de dependencias, 14★), `az7jh2/SDePER` (deconvolución espacial), `sdeploy-cli`…
+**Precisión de página: 1 de 10.** ⇒ **`88-P5(b)` ACIERTO** (se selló ≥80 % ajeno; hay 90 %).
+
+🔑 **Y aquí está la lección, que CORRIGE la obligación 72 en vez de confirmarla: esa única fila limpia, en el
+puesto 4, es `SEMICeu/sdep` — el hallazgo entero de la pasada.** **El homógrafo no añadió ruido alrededor
+del dato: lo SEPULTÓ detrás de librerías de ecuaciones diferenciales.** ⇒ **Una precisión de 1 de 10 NO
+autoriza a descartar un token; autoriza a LEER LAS FILAS. En la 87, `cin` con 0 de 10 era inservible; en la
+88, `sdep` con 1 de 10 traía el titular. La diferencia no está en el ratio, está en haber mirado.**
+
+**Y el reparto de idioma, tercera dirección distinta en tres pasadas** (§0.1 del sobre): `affitti brevi`
+**10** contra `alquiler de corta duración` **8** contra `short-term rental` **3** ⇒ **el concepto de esta
+pasada vive en ITALIANO**, el de la 87 en **inglés** (`endpoint` 230 a 3) y el de la 86 en **castellano**.
+🔴 **Y `transmisión` 38 contra `transmission` 0 es el segundo reparto más extremo del corpus, en el
+vocabulario exacto de este plano.** ⇒ **`88-P5(a)` ACIERTO, pero con un calificador casi tautológico: ver
+`88-D3`.**
+
+## 680. **Adopción por región, con el emisor pegado y sin promediar** — 2026-12-28, pasada 88
+
+| región | interfaz del plano | cifra, con su emisor |
+|---|---|---|
+| **EMEA** | ✅ **armonizada y publicada** (`SEMICeu/sdep`) | **1 de 27** Estados miembros con implementación de referencia en producción **verificable desde aquí** (`G88-2`); **158 M USD** a startups europeas de IA de viaje en 3T-2026 (**Skift**, *sin fuente primaria*); **50 %** de viajeros EMEA usó IA para planificar, desde 26 % hace dos años (**Marriott Bonvoy**, *encuesta de proveedor*, 22.000+ viajeros) |
+| **LATAM** | ✅ **nacional publicada** (FNRH v2.4) | **~20 %** de adhesión al padrón digital pese a ser obligatorio (**Serpro**) ⇒ ~4.300 de **21.541** obligados. **Primera cifra de CUMPLIMIENTO de la serie**; **89 %** de familiaridad con IA, la más alta del mundo (*estudio patrocinado por Booking.com*) |
+| **APAC** | 🔴 **sin cifra del emisor** (`G88-4`, 4ª vez) | **64 %** de viajeros usa IA (**Booking.com**); **79 %** de empresas la usa y **97 %** prevé usarla (**Expedia Group**) — **las dos de proveedor** |
+| **North America** | 🔴 **no hay emisor que pudiera publicarla** (`G88-1`, 4ª vez) | uso de IA generativa en planificación **se triplicó 2023→2025** (**Deloitte**); **15–50 %** de billetes aéreos reservados por agentes en dos años (*pronóstico*) contra **<1–2 %** de reservas referidas por IA hoy (**Skift**) |
+
+🔴 **Cuatro de cuatro regiones SIN norma sectorial de IA de viaje** (`G88-5`): se buscó en las cuatro y se
+dice en las cuatro.
+
+## 681. Marcador del sobre `88` — **8 aciertos · 3 refutadas**, y lo que más vale es una refutada y un acierto VACÍO — 2026-12-28, pasada 88
+
+| predicción | veredicto | medición |
+|---|---|---|
+| **`88-P1(a)`** el código permisivo del `2024/1028` será clase ≤10⁰–10¹ | ⚠️ **ACIERTO EN LA LETRA, VACÍO EN SUSTANCIA** | **Permisivo: 0.** Pero **código: MUCHO** — `SEMICeu/sdep`, EUPL-1.2, en producción. **La pregunta heredada se responde SÍ, en contra de lo que este sello daba a entender.** Ver `88-D3` |
+| **`88-P1(b)`** el mecanismo es la INTERFAZ PUBLICADA, no la forma ni la edad | ✅ **ACIERTO, y es lo mejor de la pasada** | Interfaz publicada ⇒ código, en **dos planos independientes** (UE y Brasil). Ninguno de los cuatro limbos del falsador se disparó |
+| **`88-P2`** la antigüedad no es la variable | ✅ **ACIERTO** | El flujo de **7 meses** tiene más y mejor código que los de años (§674) |
+| **`88-P3`** ≥70 % de `affitti brevi` será ajeno al plano | ❌ **REFUTADA** | **10 de 10 del plano, 0 % de homógrafo.** El problema era la **trivialidad**, no la contaminación (§678) |
+| **`88-P4`** regional: EMEA sin interfaz publicada ⇒ cero código | ❌ **REFUTADA en su limbo EMEA** (3 de 4 limbos en pie) | EMEA **sí** la tiene. NA, APAC y LATAM salieron como se selló |
+| **`88-P5(a)`** el italiano gana en precisión de página | ✅ acierto *(calificador casi tautológico)* | `affitti brevi` 10/10 contra `short-term rental` 0/10 del plano italiano |
+| **`88-P5(b)`** `sdep` suelto ≥80 % ajeno | ✅ **ACIERTO** | **9 de 10 ajenas (90 %)** — y la décima era el titular (§679) |
+| **`88-P6`** ningún operador de padrón publicará artefacto permisivo de su propio deber | 🔴 **REFUTADA EN SUSTANCIA** | **La Comisión Europea publicó la implementación de su propio deber de transmisión.** Se salva sólo por la palabra «permisivo» (EUPL es copyleft) — **y salvarla así es justo lo que la obligación 76 prohíbe.** Ver `88-D3` |
+| **`88-P7`** habrá un rojo de instrumento, por la guarda o por el puntero | ✅ **ACIERTO, limbo (ii)** | El puntero de la 87 falló **2 de 4** (APAC y LATAM, **+20 exactas**) |
+| **`88-P8`** los dominios del plano no serán alcanzables | ✅ **ACIERTO** | **5 de 5 en 403 `connect_rejected`**, y el proxy repite el mecanismo por escrito |
+| **`88-P9(a)`** las cuatro regionales saturan | ✅ **ACIERTO — DÉCIMA saturación** | 0 repositorios nuevos verificables de travel |
+| **`88-P9(b)`** las cuatro globales dan ≥1 nuevo, pero será adyacencia | ✅ acierto *(y la cláusula de escape se disparó)* | **`TelivityAI/otaip`, Apache-2.0, 50★, empujado hoy, y ES realmente de viaje** ⇒ **entra en `agents/top.md`. Primera vez en varias pasadas que una consulta global da una fila que merece escribirse** |
+
+🔑 **8-3 no es un buen marcador aquí, y conviene decir por qué: `88-P1(a)` y `88-P6` «acertaron» porque
+llevaban escrita la palabra «permisivo», y las dos habrían salido verdaderas tanto si la Comisión publicaba
+una implementación en producción como si no publicaba nada.** **Una predicción que no distingue esos dos
+mundos no mide nada.** **El valor de la pasada está en el mecanismo de `88-P1(b)`, en la refutación de
+`88-P3` —que corrigió una tabla heredada— y en haber mirado las filas del token que el ratio invitaba a
+tirar.**
+
+## 682. ✅ Higiene de la pasada 88 — **siete defectos, TRES de la misma familia, y el que más vale es de REDACCIÓN DE PREDICCIONES, no de código** — 2026-12-28, pasada 88
+
+- **`88-D1` 🔑 EL DE FLOTA: `git ls-remote --exit-code` COLAPSA «VACÍO» CON «INEXISTENTE», Y ADEMÁS NO PUEDE
+  DISTINGUIR «INEXISTENTE» DE «PRIVADO».** 18 pasadas cumpliendo la obligación 13 sin estrenar jamás su modo
+  de fallo, **porque el autotest cubría el clasificador de licencias y no la función de existencia** — la
+  obligación 70 aplicada a lo visible y no a lo que sostiene todas las afirmaciones de ausencia. **Medido con
+  `Reciproker/sdep.gov.nl` (0 KB, 0 refs) y con el control inventado (`rc=128`, *«could not read
+  Username»*).** Arreglado a cuatro estados **con autotest propio**.
+- **`88-D2` UN ARREGLO QUE CAMBIÓ EL VEREDICTO DE UN CONTROL ES UN DEFECTO NUEVO.** La primera versión del
+  arreglo de `88-D1` resolvía el estado por **subcadena de `stderr`** (`not found`), y el control inventado
+  —que salía `NO EXISTE` desde la 85— **pasó a salir `FALLO DE CANAL`**. **Lo imprimió el control en su
+  PRIMERA ejecución.** Corregido a resolver por **código de salida**, que es estable, y no por el texto del
+  error, que no lo es.
+- **`88-D3` 🔑🔑 EL QUE MÁS VALE: TRES PREDICCIONES SE REDACTARON CON UN CALIFICADOR MÁS ESTRECHO QUE LA
+  AFIRMACIÓN QUE EXISTÍAN PARA PROBAR.** `88-P1(a)` («código **permisivo**… clase ≤10⁰–10¹»), `88-P6`
+  («artefacto **permisivo**») y, en menor grado, `88-P5(a)` («**para el plano italiano**») **salieron
+  verdaderas mientras la sustancia iba en dirección contraria.** 🔴 **Y esto es la obligación 76 —heredada de
+  la 87 y escrita precisamente para esto— incumplida en la pasada que la heredó, con una variante que la
+  obligación no cubría: el calificador no estaba en el FALSADOR, estaba en la AFIRMACIÓN.** ⇒ **Un falsador
+  tan ancho como su afirmación no sirve de nada si la afirmación ya venía estrechada.**
+- **`88-D4` «MEDIR AL CERRAR» ES NECESARIO Y NO SUFICIENTE.** El puntero regional de la 87 declaró
+  **562 · 3622 · 7395 · 10864** y el fichero vivo dio **562 · 3622 · 7415 · 10884**: **dos de cuatro
+  desfasadas +20**, porque la 87 midió al cerrar **y después siguió escribiendo ~20 líneas dentro de EMEA**.
+  ⇒ **La frontera se mide DENTRO del insertador, en el fichero vivo, justo antes de escribir.** Implementado.
+- **`88-D5` DOS MAGNITUDES DISTINTAS CON EL MISMO NOMBRE EN LA MISMA NOMINACIÓN** *(defecto heredado,
+  cazado por la sonda antes de gastar una búsqueda)*. La 87 nominó los tokens desnudos como
+  *`affitti brevi` (44)* y *`strutture ricettive` (33)*, **que son totales del índice de GitHub**; en el
+  corpus de la KB son **10 y 13**. Y nominó `2024/1028` con **«23 menciones»** cuando a `HEAD` son **28**:
+  **las 5 que la propia 87 escribió después de medir.** ⇒ **Una cifra de virginidad caduca en cuanto la
+  pasada que la mide escribe su contenido: se vuelve a medir al abrir, nunca se hereda.**
+- **`88-D6` LA MISMA FUNCIÓN COPIADA EN DOS FICHEROS TIENE EL MISMO DEFECTO EN DOS SITIOS, Y EL SEGUNDO NO LO
+  IMPRIME NADIE.** Arreglado `existe()` en el lector de concesión, **la puerta de higiene de la 87 siguió
+  con la versión vieja y ACUSÓ A UNA FILA CORRECTA**: declaró `Reciproker/sdep.gov.nl` como *«slug publicado
+  que NO existe»*, cuando el repositorio existe y está vacío, **que es exactamente lo que esta pasada publica
+  de él**. ⇒ **Un rojo de instrumento sobre un dato bueno, que es el modo de fallo más caro de una puerta:
+  enseña a desconfiar del dato en vez del medidor.** Arreglado en `pasada88_puerta.py` a cuatro estados, **y
+  un repositorio VACÍO sólo pasa si el texto lo DECLARA vacío.**
+- **`88-D7` Y EL ARREGLO DEL ARREGLO TAMBIÉN SE QUEDÓ A MEDIAS, EN MI PROPIA PUERTA.** Al renumerar la
+  comprobación de la serie de ruido de `#27` a `#28` quedó viva una variante que la sustitución no cazó
+  —`if ids.get(27, 0) < 1:` en vez de `== 0`—, de modo que **la puerta habría dado VERDE aunque `#28` no se
+  hubiera escrito en ningún fichero: comprobaba el id de la pasada anterior.** 🔑 **Lo cazó releer el
+  fichero después de parchearlo, no ejecutarlo: la puerta pasaba igual.** ⇒ **Un parche por sustitución de
+  texto se verifica LEYENDO EL RESULTADO, porque una comprobación que mide la cosa equivocada no falla,
+  aprueba.**
+- 🔧 *Menor, sin id:* dos intentos de medir con `python3 -c` en una sola línea murieron por escapado de
+  comillas dentro de `f-string`. **Se dejó de improvisar y se escribieron instrumentos en fichero**
+  (`pasada88_lector_filas.py`, `pasada88_metadatos.py`), que además quedan para la 89.
+
+## 683. Obligaciones de método que hereda la pasada 89 — 2026-12-28, pasada 88
+
+1. 🔧🔧🔧 **LA PREGUNTA DE DILIGENCIA ES «¿HAY INTERFAZ TÉCNICA PUBLICADA, Y A QUÉ ESCALA ESTÁ ARMONIZADA?»**
+   (nueva, 80; `Patrón 105`). **Sustituye a la obligación 74, que preguntaba sólo por el grano.**
+   **Permanente.**
+2. 🔧🔧🔧 **UN CALIFICADOR EN LA AFIRMACIÓN ES TAN PELIGROSO COMO UN FALSADOR ESTRECHO** (nueva, 81;
+   `88-D3`). **Antes de sellar, pregúntese: ¿esta predicción saldría igual de verdadera en los dos mundos
+   que quiero distinguir? Si sí, no mide nada.** **Permanente.**
+3. 🔧🔧🔧 **TODA AFIRMACIÓN DE «NO EXISTE» SE ESCRIBE «NO EXISTE O ES PRIVADO»** (nueva, 82; `88-D1`), **y
+   «vacío» es un estado propio, distinto de «muerto».** **Permanente.**
+4. 🔧🔧🔧 **EL AUTOTEST VA EN LA FUNCIÓN QUE SOSTIENE LAS CONCLUSIONES, NO SÓLO EN LA MÁS VISIBLE** (nueva,
+   83; `88-D1`: 18 pasadas de autotest del clasificador con `existe()` sin estrenar). **Permanente.**
+5. 🔧🔧🔧 **`search/repositories` NO PUEDE SOSTENER UNA AFIRMACIÓN DE AUSENCIA** (heredada 5 / obligación 78,
+   **pagada de la forma más cara posible**: el hallazgo principal de la pasada no lo devolvió ninguna
+   consulta del índice). **Toda ausencia se contrasta además con `WebSearch` de la ESPECIFICACIÓN.**
+   **Permanente.**
+6. 🔧🔧 **UNA PRECISIÓN DE PÁGINA BAJA AUTORIZA A LEER LAS FILAS, NO A DESCARTAR EL TOKEN** (nueva, 84;
+   §679: `sdep` 1 de 10, y esa una era el titular). **Corrige la obligación 72.** **Permanente.**
+7. 🔧🔧 **LA FRONTERA DE UN BLOQUE SE MIDE DENTRO DEL INSERTADOR, EN EL FICHERO VIVO** (nueva, 85; `88-D4`,
+   que acota la obligación 79). **Permanente.**
+8. 🔧🔧 **NO SE DIMENSIONA LA OPORTUNIDAD POR EL NÚMERO DE OBLIGADOS, SINO POR EL NÚMERO DE INTERFACES**
+   (heredada 2 / obligación 75, **cumplida y afinada**: la serie abarca un factor 427 y da el mismo cero).
+   **Permanente.**
+9. 🔧🔧 **LA VIRGINIDAD SE MIDE EN TODOS LOS IDIOMAS DE TRABAJO** (heredada 9, **cumplida con CUATRO** y
+   rentable: el italiano volvió a ser decisivo y el concepto del plano resultó monolingüe en italiano).
+   **Permanente.**
+10. 🔧🔧 **TODA CIFRA SE PUBLICA CON EL PROGRAMA QUE LA EMITE, Y SE DISTINGUE OBLIGADOS DE REGISTROS**
+    (heredada 10, **cumplida**, y esta pasada añade un tercer eje: **CUMPLIMIENTO**, con la cifra de Serpro).
+    **Permanente.**
+11. 🔧 **LA HUELLA SE TOMA DEL CUERPO, NUNCA DEL FICHERO** (heredada 15, **cumplida y rentable por cuarta
+    vez**: `69539425723b` llega a **n=19**; **nueva familia en la KB: `EUPL-1.2`, huella `6dbd2484fc11`**).
+    **Permanente.**
+12. 🔧 **UNA GUARDA DE IDEMPOTENCIA BUSCA LA CABECERA QUE SE ESCRIBE** (heredada 14, **cumplida y MEDIDA**:
+    `pasada 88` aparecía **3 veces** antes de insertar nada — **el triple que en la 87**). **Permanente.**
+
+🎯 **NOMINACIÓN PARA LA PASADA 89 — ¿ES LA OBLIGACIÓN NECESARIA, O BASTA CON QUE LA INTERFAZ ESTÉ
+PUBLICADA? LA PREGUNTA QUE 88 PASADAS HAN DADO POR SUPUESTA.**
+
+**Por qué ésta.** El `Patrón 105` dice que lo que fabrica ecosistema es **la interfaz publicada**. **Pero
+las dos confirmaciones de esta pasada son obligaciones legales**, y por tanto el patrón sigue confundido con
+una variable que esta KB nunca ha puesto a prueba: **que haga falta una OBLIGACIÓN en absoluto.** Si una
+especificación armonizada y publicada **sin ningún deber legal detrás** produce el mismo ecosistema, entonces
+**la obligación es irrelevante y esta KB lleva 88 pasadas midiendo la variable equivocada**; si no lo
+produce, **el `Patrón 105` queda completo: interfaz publicada Y obligación, y ninguna de las dos basta
+sola.**
+
+**Pregunta falsable: ¿produce una especificación de viaje ARMONIZADA Y PUBLICADA PERO VOLUNTARIA el mismo
+tipo y volumen de código abierto que una respaldada por un deber legal de transmisión?**
+📌 **Es la comparación que mantiene constantes la ARMONIZACIÓN y la PUBLICACIÓN de la interfaz, y varía
+únicamente la OBLIGATORIEDAD** — exactamente la forma de prueba que la obligación 68 pide y que funcionó en
+la 86, la 87 y la 88.
+
+Candidatos que esta pasada deja **medidos y nombrados, no supuestos**: **(a)** **OpenTravel Alliance**, que
+según la Linux Foundation **se incorporó a la Overture Maps Foundation** —especificación de viaje
+armonizada, abierta y **sin obligación legal ninguna**: el control negativo perfecto; **(b)** **GTFS** y los
+feeds de micromovilidad, **ya censados por esta KB en las pasadas 64 y 69**, que son armonizados,
+voluntarios y de los que esta KB **tiene conteos pero nunca los comparó con un plano obligatorio**;
+**(c)** el propio **`SEMICeu`** como organización, para medir **si su resto de perfiles (DCAT-AP y
+similares) tiene ecosistema**, lo que separaría «es la UE» de «es la obligación»; **(d)** **`EUPL-1.2`** como
+familia, **nueva en esta KB**: cuánto del código público europeo de viaje es copyleft y qué excluye eso de
+un encargo.
+
+⚠️ **Virginidad: MÍDASE CONTRA `git show HEAD:` Y EN LOS CUATRO IDIOMAS DE TRABAJO** (obligación 9), **y
+huéllese el CUERPO** (obligación 11). 🔴 **La tabla de sondas se deja DELIBERADAMENTE SIN MEDIR.** 🔴 **Y
+recuérdese `88-D5`: las cifras de abajo son del corpus o del índice, y se dice cuál — no se heredan sin
+volver a medirlas.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** lo heredado de la 74–87, **y nuevo de la 88: `SEMICeu/sdep`
+  (EUPL-1.2, cuerpo 13.676 B, huella `6dbd2484fc11`, API v1.11.0, PRD en NL)**, **`SEMICeu/STR-AP` sin
+  concesión**, **`TelivityAI/otaip` y `telivity-otaip/haip` (Apache-2.0, huellas `6fd8d5f09ee1` y
+  `62a4a01002cd`)**, **`Reciproker/sdep.gov.nl` vacío**, **`glint-host-registry` sin concesión**, **la
+  precisión de página de `sdep` (1/10), `affitti brevi` (10/10) y `alloggiati` (10/10)**, **el ~20 % de
+  adhesión de Serpro** y **el 422 idéntico del índice con dos casos nuevos**.
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `2024/1028`, `single digital entry
+  point`, `sdep` (371 y 1/10 — inservible como total), `affitti brevi`, `strutture ricettive`,
+  `short-term rental registration EU` (0)**.
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G88-1` a `G88-9` en `intel/market.md`. 🔴 **El más caro es `G88-2`:
+  no hay censo público de cuántos de los 27 Estados miembros tienen su punto de entrada en producción, y de
+  eso depende el tamaño del mercado de conectores.**
+- 🔴 **DEUDA DE FUENTE PRIMARIA: DECIMOQUINTA PASADA, CON CINCO DOMINIOS** — `sdep.gov.nl`,
+  `pre-sdep.minvro.nl`, `eur-lex.europa.eu`, `semiceu.github.io`, `bdsr.ministeroturismo.gov.it`. 🔑 **Pero
+  por primera vez en catorce la deuda NO impidió medir el plano, porque el emisor publica su especificación
+  en un repositorio git y `raw.githubusercontent.com` responde 200.** ⇒ **La deuda bloquea el PORTAL, no
+  siempre la ESPECIFICACIÓN: inténtese `raw` antes de declarar el plano inaccesible.**
+- 🔴 **RIESGO DE CANAL NUEVO: SEMIC se traslada de GitHub a `code.europa.eu`.** **Compruébese si
+  `code.europa.eu` es alcanzable desde el entorno ANTES de que el repositorio desaparezca del índice.**
+- 🔴 **DEUDA DE EJECUCIÓN: VIGESIMOPRIMERA PASADA.** No se prometió y no se intentó.
+- 🔴 **`gmilano/travel-kb` SIGUE SIN LICENCIA PROPIA.** El repositorio publica decenas de miles de filas
+  bajo ninguna concesión. **Bloqueo nombrado, decisión del propietario.** 📌 **Y esta pasada lo subraya: se
+  ha pasado 88 pasadas auditando la concesión ajena fichero a fichero.**

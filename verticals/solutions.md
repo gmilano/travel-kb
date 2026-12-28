@@ -3857,3 +3857,33 @@ adyacentes que ya tienen el verbo que falta.
 
 🔴 **Y la pieza que un encargo italiano pediría primero —un cliente del BDSR— NO EXISTE en ninguna
 concesión, porque no hay nada a lo que un cliente se pueda conectar.**
+
+## El vertical del deber de transmisión: **el «Odoo» de esto EXISTE, lo publica la Comisión Europea y es copyleft** (2026-12-28, pasada 88)
+
+**Seis pasadas diciendo que no hay «Odoo» del padrón de obligados. En la séptima lo hay, y para el plano de
+FLUJO, no para el de STOCK.** La diferencia importa: **nadie ha publicado un sistema que resuelva la
+inscripción en un padrón; lo que se ha publicado es el sistema que RECIBE LA TRANSMISIÓN.**
+
+| plataforma | concesión | qué resuelve ya | lo que habría que añadir |
+|---|---|---|---|
+| [`SEMICeu/sdep`](https://github.com/SEMICeu/sdep) — **Punto de Entrada Digital Único** | 🔶 **EUPL-1.2** (cuerpo leído) | 🥇 **El trámite entero del lado del receptor**: ingesta de áreas reguladas desde la autoridad, entrega de áreas a las plataformas, ingesta de anuncios y de actividades de alquiler, reporte estadístico. Con **OAuth** (`client_secret` o `client_signed_jwt`), **ClamAV** sobre los ZIP de áreas, versionado de API y **deprecación mínima de 3 meses**. **En producción en los Países Bajos** y con **pre-producción para socios de integración** | **La nacionalización**: los componentes CA/AMA/STA/LSA/LMA son *guidance* y varían por Estado miembro. **Y el encargo es ÉSE**, no el núcleo |
+| [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) + [`telivity-otaip/haip`](https://github.com/telivity-otaip/haip) | ✅ **Apache-2.0** (cuerpo leído) | **Orquestación de ~75 agentes de viaje** con interfaz común, agentes sin estado y componibles | **Nada de cumplimiento**: no toca padrón ni transmisión. **Es la capa de ARRIBA** |
+| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** (cuerpo leído) | Búsqueda y reserva de vuelo, hotel y atracción como *skill* | La capa de cumplimiento, igual que arriba |
+| **FNRH** (MinTur de Brasil + Serpro) — **módulo de hospedaje** | *(API oficial documentada; el padrón no es un repo)* | **API v2.4 de producción** con **homologación**, TLS 1.2+, JSON UTF-8, versionado `/v2`, changelog y **clave de API para PMS** | **Un cliente cedible**: `prhost/fnrh-sdk` existe y **no tiene concesión — octava pasada** |
+| [`darkrei08/cron-alloggiati-web`](https://github.com/darkrei08/cron-alloggiati-web) *(6 repos)* | 🔴 **AGPL-3.0** *(por la API)* | Archivo y recuperación de recibos de Alloggiati: flujo completo | 🔴 **AGPL inservible como base de producto cerrado**: referencia de diseño |
+| **CIN / BDSR** (Ministero del Turismo, Italia) | *(recuentos, no padrón)* | 🔴 **Nada del trámite.** Sólo un **mapa** (`nicolarigolli/affitti-brevi-italia`, **MIT**) | **Todo**: no hay API ni lista nominativa |
+
+### 🔑 La lectura de vertical que esta pasada deja, y es nueva
+
+**La armonización de la interfaz decide QUIÉN escribe el software, y por tanto qué se puede comprar:**
+
+| forma de la interfaz | quién escribe el código | qué sale | ejemplo medido |
+|---|---|---|---|
+| **Armonizada supranacionalmente** | **el emisor** (Comisión Europea) | **UN artefacto grande, oficial, en producción, copyleft** | `SEMICeu/sdep` — 13,9 MB, v1.11.0, EUPL-1.2 |
+| **Nacional con canal publicado** | **el obligado**, uno por uno | **MUCHOS artefactos diminutos** | `alloggiati` — **28 repos, el mayor con 4★**, y 10 de 10 del plano |
+| **Nacional con API oficial y PMS** | **el integrador** | **UN cliente tipado, y sin licencia** | `prhost/fnrh-sdk` — 0★, SIN CONCESIÓN |
+| **Sin interfaz** (sólo recuentos o nada) | **nadie** | **cero, o un mapa** | CIN/BDSR, ATOL |
+
+📌 **Para un encargo esto es directamente accionable: antes de cotizar «integración con el registro X»,
+pregúntese de cuál de las cuatro filas es X.** 🔴 **Y si es de la última, lo que se está vendiendo es un
+scraping, conviene decirlo con ese nombre.**

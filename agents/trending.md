@@ -14,6 +14,32 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 88: **el plano del deber de transmisión no tiene agentes, tiene un CONTRATO** — y el agente de viaje más sustancial de la pasada aparece por una consulta global, no por el plano
+
+**Lo nuevo de la semana, verificado fila a fila** (existencia por `git ls-remote` con cuatro estados,
+concesión **leída al cuerpo** en 20 grafías × 2 ramas, estrellas y `pushed_at` por `search/repositories`):
+
+| repo | concesión (cuerpo) | ★ | push | estado |
+|---|---|---:|---|---|
+| [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | ✅ **Apache-2.0** (`6fd8d5f09ee1`) | **50** | **2026-12-28** | 🥇 **Orquestación de ~75 agentes de viaje**, interfaz `Agent` común, agentes sin estado y componibles. **Empujado HOY** |
+| [`telivity-otaip/haip`](https://github.com/telivity-otaip/haip) | ✅ **Apache-2.0** (`62a4a01002cd`) | — | — | Hermano del anterior, dominio hotel. 🔴 **El índice devuelve 422 para este slug mientras `raw` sirve su LICENSE con 200** |
+| [`SEMICeu/sdep`](https://github.com/SEMICeu/sdep) | 🔶 **EUPL-1.2** (`6dbd2484fc11`) | 7 | 2026-12-17 | 🥇🥇🥇 **No es un agente: es la especificación de API del Punto de Entrada Digital Único + implementación de referencia, de la Comisión Europea.** En producción en NL |
+| [`SEMICeu/STR-AP`](https://github.com/SEMICeu/STR-AP) | 🔴 **SIN CONCESIÓN** (40×404) | 4 | 2026-03-25 | El modelo de datos del sector, **sin permiso** |
+| [`Benjamin-de-Pourquery/glint-host-registry`](https://github.com/Benjamin-de-Pourquery/glint-host-registry) | 🔴 **SIN CONCESIÓN** (40×404) | 0 | 2026-10-29 | SaaS de cumplimiento del `2024/1028`. Next.js 16 + Prisma 7 + Stripe. **Producto, no infraestructura** |
+| [`Reciproker/sdep.gov.nl`](https://github.com/Reciproker/sdep.gov.nl) | — | 0 | 2025-11-27 | 🔴 **EXISTE Y ESTÁ VACÍO (0 KB, 0 refs).** Nombre del dominio de producción neerlandés, cero líneas |
+| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | 🔴 **SIN CONCESIÓN** (40×404) | — | — | 🔴 **Un agregador lo sirve como «fully open source under the MIT license». Su cuerpo no lo sostiene** |
+
+🔑 **La observación de tendencia, que es para lo que existe este archivo:** **el plano regulatorio más
+maduro de esta KB no produce agentes, produce CONTRATOS** — versionado de API, política de deprecación,
+OAuth, escaneo de malware. **Y los agentes de viaje que sí crecen (`otaip`, 50★ y empujado hoy) no tocan
+cumplimiento.** ⇒ **Dos poblaciones de software que no se encuentran, y la KB llevaba 88 pasadas contándolas
+en la misma tabla.**
+
+🔴 **Y la advertencia de método de la semana: el hallazgo principal de esta pasada NO LO DEVOLVIÓ NINGUNA
+CONSULTA DE `search/repositories`**, ni siquiera `2024/1028`. Apareció por `WebSearch` de especificación
+técnica. **Un censo construido sólo sobre el índice de GitHub habría publicado «cero código» y habría sido
+falso.**
+
 ## 2026-12-28 — pasada 87: **la población más grande del censo tiene cero agentes**, y el ecosistema sigue al GRANO del endpoint, no a su presencia
 
 **Esta pasada separó el endpoint de la población** (nominación de la 86) y la capa de agentes es donde se

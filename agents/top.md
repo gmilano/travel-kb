@@ -6508,3 +6508,51 @@ medidos y descartados, que es distinto de no haberlos visto.**
 (`git ls-remote` sin ref). **Segunda pasada consecutiva en que un índice de terceros sirve un repositorio
 muerto** (§656 de la 86). **Una fila de tabla construida sobre ese resultado habría sido una entidad
 fabricada en la KB.**
+
+## La capa de agentes del deber de transmisión: **no la escribe un agente, la escribe un grupo de trabajo técnico** — y los agentes nuevos de la pasada vienen, otra vez, de otro sitio (2026-12-28, pasada 88)
+
+**El plano de esta pasada es el deber de transmisión del Reglamento (UE) 2024/1028**, y la respuesta sobre
+agentes es inmediata y negativa: **no hay un solo agente AI en él.** Lo que hay es **una especificación de
+API con implementación de referencia** (`SEMICeu/sdep`, **EUPL-1.2**), con política de deprecación,
+versionado y pruebas de seguridad. 🔑 **Y eso es un hallazgo sobre la forma del trabajo, no una ausencia:
+donde la obligación es de FLUJO y la interfaz está ARMONIZADA, lo que se construye es un CONTRATO, y un
+contrato no se conversa.** ⇒ **El agente, si llega, llegará ENCIMA; el conector cumple y no puede depender
+de un modelo** (`Patrón 105`, y es la misma separación que la `Receta 195` ya pedía).
+
+### Filas verificadas esta pasada
+
+**Existencia por `git ls-remote` leyendo CUATRO estados** (vivo / vacío / no-existe-o-privado / fallo de
+canal, ver `88-D1`), **estrellas y `pushed_at` por `search/repositories`**, y **concesión LEÍDA AL CUERPO**
+en 20 grafías × 2 ramas, nunca la insignia ni el campo `license` de la API.
+
+| Agente / plataforma | Repo | Licencia (cuerpo) | ★ | Qué es, y para qué sirve de base |
+|---|---|---|---:|---|
+| **Open Travel AI Platform (OTAIP)** | [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | ✅ **Apache-2.0** (cuerpo 11.041 B, huella `6fd8d5f09ee1`) | **50** | **Orquestación de agentes específica de viaje**: ~75 agentes repartidos por las etapas del ciclo de la transacción, interfaz `Agent` común desde `@otaip/core`, agentes **sin estado, testeables y componibles**. `pushed_at` **2026-12-28** (hoy). **La pieza de composición más sustancial que entra en esta KB en varias pasadas** |
+| **HAIP (Hotel AI Platform)** | [`telivity-otaip/haip`](https://github.com/telivity-otaip/haip) | ✅ **Apache-2.0** (cuerpo 10.464 B, huella `62a4a01002cd`) | — | Proyecto hermano del anterior, centrado en hotel. **Apache-2.0 leída al cuerpo**; el índice **no sirve su ficha** (ver abajo) |
+| **Skill de vuelo/hotel/atracción** | [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** (cuerpo 1.032 B, huella `69539425723b`) | **1.320** | Búsqueda y reserva empaquetada como *skill* instalable. **Sigue siendo el artefacto de viaje más estrellado del censo.** ⚠️ `G88-6`: **no se puede afirmar que el propietario sea Alibaba** |
+
+**Tres filas reales, y se dice que son tres.** No se rellena hasta cinco: *padding con licencia verificada
+sigue siendo padding.*
+
+### Lo que NO se escribe aquí, y por qué
+
+🔴 **`yealexchen/flyai` NO TIENE CONCESIÓN, y un agregador lo sirve como «fully open source under the MIT
+license».** Leído el cuerpo: **40×404 en 20 grafías × 2 ramas.** Es **un repositorio distinto** de
+`alibaba-flyai/flyai-skill`, con el que comparte nombre de producto. ⇒ **Tercera pasada consecutiva en que
+un índice de terceros afirma de un repositorio de viaje algo que su cuerpo no sostiene** (la 86 con un
+repositorio muerto, la 87 con `pydevcasts/travelai` sin ref, la 88 con una licencia inventada). 📌 **Y las
+tres veces el error fue en dirección PERMISIVA, que es la que cuesta dinero.**
+
+🔴 **Y una fila que no se escribe porque el ÍNDICE NO LA SIRVE, aunque el repositorio esté vivo.**
+`telivity-otaip/otaip` devuelve **HTTP 422** en `search/repositories` —*«the listed users and repositories
+cannot be searched either because the resources do not exist or you do not have permission to view them»*—
+**mientras `raw.githubusercontent.com` sirve su `LICENSE` con 200**, y su cuerpo tiene **la misma huella
+`6fd8d5f09ee1`** que `TelivityAI/otaip`, que sí está indexado con 50★ y `fork=false`. ⇒ **Es la firma de
+RENOMBRADO que `retail` midió en su pasada 89 (`raw` 200 + `search` 422), ahora reproducida en `travel`.**
+⚠️ **Se registra como firma, no como certeza: las estrellas sobreviven a un renombrado y también a un
+traslado de organización, y desde aquí no se distinguen.** 🔴 **Y el 422 de este repositorio VIVO es
+BYTE A BYTE IDÉNTICO al de `zzz-noexiste/control-inventado-88`, que no existe** — §665 de la 87
+reproducido con caso nuevo.
+
+**Las cuatro consultas globales mandadas** devolvieron además `OpenHands`, `MetaGPT`, `Browser-Use` y
+`OpenClaw`. **No entran**: son adyacencia de AI genérica, no de viaje.

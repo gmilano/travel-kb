@@ -3619,6 +3619,29 @@ de los billetes aéreos en dos años: es un PRONÓSTICO de conferencia, no una m
 ⚠️ **Hueco `G87-1` (tercera pasada consecutiva): NO HAY CIFRA NACIONAL DE OBLIGADOS en North America.**
 Se declara, no se estima.
 
+### Añadido pasada 88 (2026-12-28) — North America: la región **no tiene interfaz publicada que medir**, y por CUARTA pasada no hay cifra nacional
+
+**Lo que esta pasada le preguntó, y es una pregunta nueva:** *¿existe un punto de entrada con
+especificación técnica publicada?* **Respuesta: no hay a quién preguntárselo.** La obligación sigue
+**fragmentada por provincia y estado** y **no existe emisor nacional** que pudiera publicar ni una cifra ni
+una interfaz ⇒ **`G88-1` repite `G87-1` por CUARTA pasada consecutiva: se declara, no se estima.**
+
+📌 **Y esta pasada puede decir por primera vez QUÉ SE PIERDE la región por no tener emisor único.** El
+plano medido en EMEA —una interfaz **armonizada** publicada una sola vez y reutilizada por todos los
+Estados miembros— **es exactamente lo que una obligación fragmentada no puede producir**: sin emisor
+nacional no hay componente armonizado, y sin componente armonizado cada jurisdicción paga su propio
+conector. ⇒ **Se cotiza como N conectores, y ahora se sabe cuál es el contrafáctico: UNO.**
+
+**Lo demás de la región, con el aviso de quién lo mide:** el uso de IA generativa en planificación **se
+triplicó entre 2023 y 2025** (**Deloitte**, *outlook de consultora*); se cita que los agentes podrían
+reservar **15–50 % de los billetes aéreos en dos años** (**estimaciones recogidas en la Phocuswright
+Conference 2026**, *pronóstico, no medición*); y **las reservas referidas por IA siguen por debajo del
+1–2 % del volumen en los mayores actores** (**Skift**). 🔴 **La distancia entre el 15–50 % pronosticado y
+el 1–2 % medido es el dato honesto de la región, y conviene llevarlo a cualquier propuesta.** En política,
+**recomendaciones legislativas de la Casa Blanca para un marco federal de IA** (marzo de 2026, *fuente
+única*) y **escrutinio sobre fijación algorítmica de precios**, que es donde el regulador norteamericano
+mira: **no hay norma sectorial de IA de viaje** (`G88-5`).
+
 ### EMEA
 
 #### Añadido pasada 77 (2026-12-18) — la región tiene a la vez al ADVERSARIO y al ECOSISTEMA, y el emisor de la norma escondió la norma
@@ -7412,6 +7435,58 @@ todavía no opera.**
 
 ⚠️ **Y la undécima pasada en que se declara: África y Oriente Medio, dentro de «EMEA», siguen sin censar.**
 
+### Añadido pasada 88 (2026-12-28) — EMEA: 🥇🥇🥇 **la interfaz del deber de transmisión SÍ está publicada —y es de la propia Comisión Europea, con implementación de referencia en producción**
+
+🔑 **Éste es el hallazgo de la pasada y rompe ocho pasadas de doctrina de esta KB.** La pregunta heredada
+era si en siete meses había aparecido código abierto sobre el deber de transmisión del **Reglamento (UE)
+2024/1028** (aplicable desde el **2026-05-20**, transmisión **mensual**, **trimestral** para plataformas
+pequeñas). **Lo hay, y no es marginal:**
+
+| artefacto | concesión (leída al cuerpo) | ★ | qué es |
+|---|---|---:|---|
+| [`SEMICeu/sdep`](https://github.com/SEMICeu/sdep) | 🔶 **EUPL-1.2** (cuerpo 13.676 B, huella `6dbd2484fc11`) | **7** | **Las especificaciones de API del Punto de Entrada Digital Único Y UNA IMPLEMENTACIÓN DE REFERENCIA**, de la **Comisión Europea** (SEMIC). API **v1.11.0**; 13,9 MB; `pushed_at` **2026-12-17** |
+| [`SEMICeu/STR-AP`](https://github.com/SEMICeu/STR-AP) | 🔴 **SIN CONCESIÓN** (40×404 en 20 grafías × 2 ramas) | 4 | El **Application Profile** semántico del alquiler de corta duración: el modelo de datos que todo Estado miembro y toda plataforma debe implementar |
+| [`Benjamin-de-Pourquery/glint-host-registry`](https://github.com/Benjamin-de-Pourquery/glint-host-registry) | 🔴 **SIN CONCESIÓN** (40×404) | 0 | SaaS de cumplimiento para anfitriones, *«under Regulation (EU) 2024/1028»*. Next.js 16 + Prisma 7 + Stripe. **Producto, no infraestructura** |
+| [`Reciproker/sdep.gov.nl`](https://github.com/Reciproker/sdep.gov.nl) | — | 0 | 🔴 **EXISTE Y ESTÁ VACÍO: 0 KB, 0 refs**, `created_at` = `pushed_at` = **2025-11-27**. Lleva el nombre del dominio de PRODUCCIÓN neerlandés y no tiene una sola línea |
+
+**Qué cubre la implementación de referencia, en palabras del propio repositorio:** ingesta de **áreas
+reguladas** desde las autoridades competentes, entrega de esas áreas a las plataformas, ingesta de
+**anuncios** (controles aleatorios), ingesta de **actividades de alquiler**, y **reporte estadístico** a
+las autoridades de estadística. Trae pruebas **unitarias, de integración fullstack, de migración, de
+rendimiento y de seguridad**, política de **deprecación de al menos tres meses** acordada por su grupo de
+trabajo técnico el **2026-11-24**, autenticación **OAuth con `client_secret` o `client_signed_jwt`**, y
+**ClamAV** para el escaneo de los ZIP de áreas.
+
+🥇 **Y está EN PRODUCCIÓN, en un Estado miembro:** **SDEP-NL**, con documentación de API viva en
+`sdep.gov.nl/api/docs` y un entorno de **pre-producción** para socios de integración en
+`pre-sdep.minvro.nl/api/docs` (*Ministerie van Volkshuisvesting en Ruimtelijke Ordening*). ⚠️ **Los dos
+dominios están en deuda de fuente primaria (`G88-3`): lo anterior se lee del README y del CHANGELOG del
+repositorio vía `raw.githubusercontent.com`, que SÍ responde 200.** 📌 **Es la primera vez en esta KB que
+la deuda de fuente primaria NO impide medir el plano, porque el emisor publica su especificación en un
+repositorio git y no sólo en su portal.**
+
+🔴 **PERO LA CONCESIÓN NO ES PERMISIVA Y ESO DECIDE EL ENCARGO.** `EUPL-1.2` es **copyleft** (compatible
+con AGPL/GPL): se puede estudiar, desplegar y adaptar, **y lo derivado se redistribuye bajo la misma
+licencia**. ⇒ **Sirve como base de una entrega al sector público y como blueprint; NO sirve de cimiento de
+un producto cerrado.** Y **el Application Profile —el modelo de datos— no tiene concesión alguna**, que es
+la situación que esta KB ya ha nombrado seis veces: *el permiso del DATO y el permiso del CÓDIGO se
+conceden por separado, y el del dato suele no concederse.*
+
+**España, la otra cara: la obligación existe y la interfaz se DELEGA.** El **Real Decreto 1312/2024** crea
+el **Registro Único de Arrendamientos** y la **Ventanilla Única Digital de Arrendamientos** *«como pasarela
+digital única nacional para la transmisión electrónica de datos»* (art. 2.e), con transmisión **mensual**
+(art. 6.f); efectos desde el **2025-07-01**, y la **Orden VAU/1560/2025** aprueba el modelo informativo.
+🔑 **Pero la norma remite la interoperabilidad técnica a «lo que defina y disponga la Comisión Europea»** ⇒
+**España NO publica especificación propia: la hereda.** **Y eso explica, sin necesidad de más búsquedas,
+por qué no hay código español del plano y sí lo hay europeo.** *(Un recurso de la Abogacía de la
+Generalitat Valenciana contra el Real Decreto aparece en el BOE de 2026; **estado no confirmado**.)*
+
+**Italia sigue siendo el contraste interno de la región, y ahora se entiende:** el **BDSR** publica
+**recuentos** (**694.287 estructuras**, 621.262 con CIN al 2026-01-14) y produce **un mapa**
+([`nicolarigolli/affitti-brevi-italia`](https://github.com/nicolarigolli/affitti-brevi-italia), **MIT**,
+huella `69539425723b`); **Alloggiati** publica un canal de transmisión y produce **28 repositorios**.
+⇒ **misma región, mismo sector, misma población obligada: lo que cambia es si hay interfaz y de qué tipo.**
+
 ### APAC
 
 #### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
@@ -10880,6 +10955,32 @@ su propio mercado y la cuarta los contradice.**
 infracción antimonopolio (reportado a finales de julio de 2026). 🔑 **Es el único hecho regulatorio
 verificable de la región en esta pasada, y no es de AI: es de competencia.** ⚠️ **No se halló regulación
 de AI específica de viaje en APAC; se declara el hueco.**
+
+### Añadido pasada 88 (2026-12-28) — APAC: **cifra del emisor ausente por CUARTA vez**, y la región es la que más adopta y la que menos publica
+
+**`G88-4` repite `G85-3`/`G86-3`/`G87-4`: hay presencia de obligación y NO hay número atribuible a quien
+la impone.** **La región no entra en la serie de población obligada, y se dice en vez de estimarla.**
+
+**Lo que sí trae la región es ADOPCIÓN, y es la más alta medida en las cuatro:** **64 %** de los viajeros
+usa IA al planificar o durante el viaje (**Booking.com**, *investigación de proveedor*); **79 % de las
+empresas de viaje de APAC usa IA hoy y 97 % prevé usarla** (**Expedia Group**, *informe de proveedor*);
+**~63 %** declara que probablemente la use en su próximo viaje (**Agoda**). 🔴 **Las cuatro cifras son de
+proveedor y ninguna tiene fuente primaria: se publican con el emisor pegado, no promediadas.**
+
+**Y trae código: el artefacto de viaje con más estrellas del censo sigue siendo de aquí** —
+[`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill), **MIT leído al cuerpo**,
+**1.320★**, `pushed_at` 2026-11-30 — capa de búsqueda y reserva de vuelo, hotel y atracción empaquetada
+como *skill*. ⚠️ **`G88-6`: no se puede afirmar que el propietario sea Alibaba** (`gh api users/{login}`
+da 403, heredado de `G87-6`/`G86-4`).
+
+🔴 **Y esta pasada añade un hallazgo de canal que afecta a la región:** un agregador y el propio resumen de
+búsqueda sirven **`yealexchen/flyai`** como *«fully open source under the MIT license»*. **Leído el cuerpo:
+NO TIENE CONCESIÓN** — 40×404 en 20 grafías × 2 ramas. **Es un repositorio distinto de `flyai-skill` y la
+aserción de licencia es de un tercero, no del repositorio.** ⇒ **Tercera pasada consecutiva en que un
+índice de terceros afirma de un repositorio de viaje algo que su cuerpo no sostiene.**
+
+**Regulación:** no se halló norma sectorial de IA de viaje. Lo que hay es **competencia**: la multa
+antimonopolio a **Trip.com Group** (SAMR de China) **no es de IA**. **Se declara en `G88-5`.**
 
 ### LATAM
 
@@ -14604,6 +14705,37 @@ verificable**, y **el único caso de la serie en que un Estado de la región pon
 canal**. 🔴 **El récord de reservas de 2025 fue en parte cambiario: aproximadamente la mitad vino del tipo
 de cambio, no de más viajeros** (PhocusWire). ⚠️ **No se halló regulación de AI específica de viaje en la
 región; se declara el hueco.**
+
+### Añadido pasada 88 (2026-12-28) — LATAM: **la región donde la interfaz del padrón SÍ está publicada, versionada y con entorno de homologación — y el mecanismo de esta pasada se cumple aquí también**
+
+🥇 **Brasil es la segunda confirmación del mecanismo, y es independiente de la europea.** La **FNRH**
+(*Ficha Nacional de Registro de Hóspedes*) del **Ministério do Turismo**, construida con **Serpro**, de uso
+nacional obligatorio desde el **2026-04-20**, **publica documentación de API versionada**: **v2.3**
+(2026-04-07) y **v2.4 de producción**, con **entorno de homologación**, **HTTPS TLS 1.2+**, **JSON UTF-8**,
+**versionado en la URL (`/v2`)**, **changelogs por versión** y un **manual paso a paso para generar la clave
+de API del PMS**. ⇒ **Interfaz publicada, concreta y contra la que se puede programar.**
+
+🔑 **Y hay exactamente lo que el mecanismo predice que haya: un cliente tipado.**
+[`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) **sigue siendo el único consumidor tipado de una API
+oficial de padrón de todo el censo** — y **sigue SIN CONCESIÓN** (40×404, **vivo**): **OCTAVA pasada que se
+dice.** 🔴 **La pieza existe, la interfaz existe, y lo que bloquea el encargo es un fichero de licencia que
+nadie ha escrito.**
+
+**Cifra nueva del emisor, con el programa pegado (obligación 10):** **Serpro informa que la adhesión a la
+ficha digital alcanza cerca del 20 % del sector** pese a ser obligatoria. ⇒ **Sobre los 21.541 meios de
+hospedagem obligados que la 87 midió, son del orden de 4.300 adheridos.** 📌 **Es la PRIMERA cifra de
+CUMPLIMIENTO —no de población— de toda la serie de esta KB, y abre un eje que las 87 pasadas anteriores no
+tenían: obligados, adheridos y la distancia entre ambos.** ⚠️ **Se publica como CLASE y con su emisor: ~20 %
+es un redondeo de Serpro, no una medición propia.**
+
+**El resto de la región, con el emisor pegado:** **Cadastur >200.000** inscritos (oct-2026, +7 % interanual)
+con endpoint nominativo; **Perú** puso en marcha lo que su gobierno llama el **primer asistente de viaje
+conversacional oficial de Sudamérica**, integrado en `Peru.travel` (abril de 2026, *fuente gubernamental
+secundaria*); **Chile** incorpora asistente de IA en su app nacional; **Rappi** construye oferta de viaje
+regional (**PhocusWire**, enero de 2026). **Mercado:** **93,7 M USD (2024) → 372,6 M USD (2029)**, **25,9 %
+CAGR** (**MarketsandMarkets**, *pronóstico de proveedor*) y **89 % de familiaridad con IA**, la más alta del
+mundo (**estudio patrocinado por Booking.com**, *patrocinado*). 🔴 **No se halló regulación de IA específica
+de viaje en la región (`G88-5`).**
 
 ## Posicionamiento Globant
 
@@ -19259,3 +19391,100 @@ proveedor*); **158 M USD** captados por startups europeas de AI de viaje en 3T-2
 verificar en fuente primaria*). 🔴 **No hay cifra de mercado del PLANO de esta pasada —el padrón de
 inmueble— y se dice en vez de inventarla: sexta pasada consecutiva que la celda de mercado del plano queda
 vacía.**
+
+## Regional-insert pointer — pasada 89
+
+Las cuatro regiones de la pasada 88 están escritas **dentro** del bloque único
+`## Opportunities by region`, una `### Añadido pasada 88 (2026-12-28)` al final de cada `### <Región>`,
+insertadas **de abajo hacia arriba** por `compose/pasada88_insercion_regional.py`.
+
+| región | titular |
+|---|---|
+| North America | **no hay a quién preguntarle por una interfaz**: sin emisor nacional no hay componente armonizado, y sin él cada jurisdicción paga su propio conector ⇒ **N conectores contra el contrafáctico europeo de UNO** |
+| EMEA | 🥇🥇🥇 **la interfaz del deber de transmisión SÍ está publicada y es de la Comisión Europea** — [`SEMICeu/sdep`](https://github.com/SEMICeu/sdep), **EUPL-1.2 leída al cuerpo**, API **v1.11.0**, **implementación de referencia EN PRODUCCIÓN en los Países Bajos** |
+| APAC | `G88-4` **por CUARTA vez** sin cifra del emisor; la región más adoptante y la menos publicadora; `alibaba-flyai/flyai-skill` **MIT, 1.320★** sigue siendo el artefacto más estrellado del censo |
+| LATAM | **segunda confirmación INDEPENDIENTE del mecanismo**: la FNRH publica **API v2.4 con homologación y clave de PMS**, y existe el único cliente tipado del censo (`prhost/fnrh-sdk`, **SIN CONCESIÓN, octava pasada**). **Cumplimiento ~20 %** (Serpro) |
+
+🔴 **MIDE, NO HEREDES — Y ESTA VEZ EL PUNTERO HEREDADO FALLÓ 2 DE 4, QUE ES LO QUE `88-P7(ii)` SELLÓ.**
+El puntero de la 87 declaraba las cabeceras de región en **562 · 3622 · 7395 · 10864**; la medición con
+`python` sobre el fichero vivo, **antes de tocar un byte**, dio **562 · 3622 · 7415 · 10884**: **APAC y
+LATAM desfasadas EXACTAMENTE +20**. 🔑 **Y la causa es nombrable: la 87 midió «al cerrar», pero después
+siguió escribiendo ~20 líneas dentro de EMEA.** ⇒ **El arreglo de `87-D2` («medir al cerrar») es NECESARIO
+Y NO SUFICIENTE: «al cerrar» sólo vale si no se vuelve a escribir, y nadie puede garantizar eso en una
+pasada que todavía tiene ficheros por tocar.** 📌 **Obligación nueva: la frontera se mide EN EL FICHERO
+VIVO, DENTRO del propio insertador y justo antes de escribir — no se hereda de un puntero, ni siquiera del
+que una misma escribió.**
+📌 Fronteras **tras** esta inserción, medidas por el propio insertador al terminar: regiones `###` en
+**562 (NA) · 3645 (EMEA) · 7490 (APAC) · 10985 (LATAM)**, cabeceras de la 88 en
+**3622 · 7438 · 10959 · 14709**, bloque LATAM terminando en **14739**, justo antes de
+`## Posicionamiento Globant` (**14740**). **Vuélvanse a medir de todos modos.**
+
+## Huecos declarados de la pasada 88
+
+Un hueco informado es información; el silencio parece cobertura.
+
+- **`G88-1` — NO HAY CIFRA NACIONAL DE OBLIGADOS EN NORTH AMERICA** *(CUARTA pasada consecutiva, de
+  `G87-1`)*. Obligación fragmentada por provincia y estado, sin emisor nacional. **Se declara, no se
+  estima.** **Y esta pasada añade qué cuesta el hueco:** sin emisor nacional no puede existir componente
+  armonizado, luego el contrafáctico europeo —una interfaz publicada una vez y reutilizada— **es
+  estructuralmente imposible aquí**, no sólo ausente.
+- **`G88-2` — NO HAY LISTA PÚBLICA DEL ESTADO DE IMPLANTACIÓN POR ESTADO MIEMBRO.** El Reglamento obliga a
+  cada Estado miembro a designar autoridad y montar su punto de entrada, y `SEMICeu/sdep` documenta
+  **UNO** en producción (Países Bajos) más un entorno de pre-producción. **No se halló censo oficial de
+  cuántos de los 27 están en producción al 2026-12-28.** 🔴 **Es el hueco más caro de esta pasada para una
+  propuesta comercial: define el tamaño del mercado de conectores y no se puede responder desde aquí.**
+- **`G88-3` — DEUDA DE FUENTE PRIMARIA: DECIMOQUINTA PASADA, CON CINCO DOMINIOS.** `sdep.gov.nl`,
+  `pre-sdep.minvro.nl`, `eur-lex.europa.eu`, `semiceu.github.io` y `bdsr.ministeroturismo.gov.it`
+  responden **403 `connect_rejected`**, y el proxy lo dice con estas palabras: *«this session's network
+  settings don't allow this host»*. **No es retirable sin que el propietario del entorno permita esos
+  hosts.** 🔑 **PERO ESTA PASADA ACOTA LA DEUDA POR PRIMERA VEZ EN CATORCE: `raw.githubusercontent.com`
+  responde 200, y como el emisor publica su especificación EN UN REPOSITORIO GIT, el plano se pudo medir
+  igualmente.** ⇒ **La deuda bloquea el PORTAL, no necesariamente la ESPECIFICACIÓN.**
+- **`G88-4` — APAC SIGUE SIN CIFRA DEL EMISOR** *(CUARTA pasada; `G85-3`, `G86-3`, `G87-4`)*. **La región
+  no entra en la serie de población obligada.**
+- **`G88-5` — NO SE HALLÓ REGULACIÓN DE IA ESPECÍFICA DE VIAJE EN NINGUNA DE LAS CUATRO REGIONES.** Lo que
+  hay: el **Reglamento (UE) 2024/1028** y el Reglamento de IA en EMEA (más unas **guidelines de
+  transparencia de la Comisión**, julio de 2026); **recomendaciones legislativas de la Casa Blanca** en
+  North America (marzo de 2026, *fuente única*); una **multa antimonopolio a Trip.com Group** en APAC **que
+  es de competencia, no de IA**; y **nada sectorial** en LATAM. 🔴 **Se buscó en las cuatro y se dice en
+  las cuatro: cuatro de cuatro sin norma sectorial de IA es un hallazgo, no una ausencia de búsqueda.**
+- **`G88-6` — EL TIPO DE PROPIETARIO SIGUE SIN SER LEGIBLE** *(heredado `G87-6`/`G86-4`)*. `gh api
+  users/{login}` da **403**. Afecta a `alibaba-flyai/flyai-skill` (**no se puede afirmar que el propietario
+  sea Alibaba**) y ahora también a **`SEMICeu`**: *que la organización sea de la Comisión Europea se apoya
+  en su propio portal `interoperable-europe.ec.europa.eu` leído vía buscador, no en la API de GitHub.*
+- **`G88-7` — ÁFRICA Y ORIENTE MEDIO, DENTRO DE «EMEA», SIGUEN SIN CENSAR** *(duodécima pasada)*.
+- **`G88-8` — NO SE PUDO MEDIR CUÁNTAS PLATAFORMAS TRANSMITEN YA.** El Reglamento obliga a las plataformas;
+  no hay cifra pública de cumplimiento en EMEA. **La única cifra de cumplimiento de toda esta KB es la
+  brasileña (~20 %, Serpro), y es de otro padrón y otro continente.**
+- **`G88-9` — EL CANAL DE ÍNDICE NO SIRVIÓ EL HALLAZGO PRINCIPAL.** `SEMICeu/sdep` **no fue devuelto por
+  ninguna de las consultas de `search/repositories`**, incluidas `2024/1028` y las cuatro regionales:
+  apareció por `WebSearch` de especificación técnica. **Se declara como límite del canal, no como mérito
+  del método.**
+
+## Market size — addendum de la pasada 88 (no hay cifra del PLANO, y por primera vez eso NO es lo que importa)
+
+**No hay cifra de mercado del deber de transmisión del `2024/1028`** —ni del Punto de Entrada Digital
+Único— **y se dice en vez de inventarla: séptima pasada consecutiva que la celda de mercado del plano queda
+vacía.**
+
+🔑 **Pero esta pasada puede decir por qué la celda vacía importa menos de lo que parecía, y es por la
+obligación 75 de la propia 87: NO SE DIMENSIONA LA OPORTUNIDAD DE INTEGRACIÓN POR EL NÚMERO DE OBLIGADOS.**
+La serie de población obligada de esta KB —**694.287** (BDSR/Italia), **>200.000** (Cadastur/Brasil),
+**21.541** (FNRH/Brasil), **~28.000** (RNT/SECTUR), **1.624** (ATOL/CAA)— **abarca un factor 427 y da el
+mismo cero de ecosistema en casi todas sus celdas.** ⇒ **Lo que dimensiona el encargo no es cuántos
+obligados hay, sino CUÁNTAS INTERFACES HAY QUE IMPLEMENTAR, y eso se cuenta en autoridades, no en
+obligados.**
+
+**Las dos únicas cifras del plano que esta pasada pudo pegar a un emisor, y ninguna es de mercado:**
+- **1 de 27** Estados miembros con implementación de referencia **en producción** documentada
+  (**Países Bajos**, vía `SEMICeu/sdep`) — **el denominador es la UE; el numerador es lo verificable desde
+  aquí, no necesariamente lo real (`G88-2`)**.
+- **~20 %** de adhesión al padrón digital brasileño pese a ser obligatorio (**Serpro**) ⇒ **del orden de
+  4.300 de 21.541 meios de hospedagem.** **Primera cifra de CUMPLIMIENTO de la serie.**
+
+⚠️ **Cifras de MERCADO heredadas, con el aviso de quién las publica y sin convertirlas en una sola:** IA en
+turismo LATAM **93,7 M USD (2024) → 372,6 M USD (2029)**, **25,9 % CAGR** (**MarketsandMarkets**,
+*pronóstico de proveedor*); **158 M USD** captados por startups europeas de IA de viaje en 3T-2026
+(**Skift**, *sin verificar en fuente primaria*), **más del 20 % de la financiación de riesgo europea
+revelada del año**. 🔴 **Ninguna de las dos mide el plano: miden el producto de cara al viajero, que es
+justo donde el plano NO está.**

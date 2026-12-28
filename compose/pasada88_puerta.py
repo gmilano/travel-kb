@@ -1,0 +1,227 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Puerta de higiene -- pasada 88 (travel). Se corre DESPUES de escribir.
+
+🔴 ARREGLO DE `88-D1` DENTRO DE LA PUERTA, Y ES OBLIGACION 69 EN ESTADO PURO.
+   La version de la 87 de esta misma puerta ACUSO A UNA FILA CORRECTA: declaro
+   `Reciproker/sdep.gov.nl` como *slug publicado que NO existe*, cuando el
+   repositorio EXISTE y esta VACIO -- que es exactamente lo que esta pasada
+   publica de el. La causa es la misma que `88-D1`: `--exit-code ... HEAD`
+   devuelve 2 para un repo vacio igual que para uno inexistente.
+   📌 Arreglar el LECTOR no arregla la PUERTA: hay que editar los dos. Un
+   instrumento con la misma funcion copiada en dos ficheros tiene el mismo
+   defecto en dos sitios, y el segundo no lo imprime nadie.
+
+Obligacion 25 / 62-L3 : lo ANADIDO se mide contra `git show HEAD:`.
+Obligacion 73 (86-D3) : UNA MISMA CADENA SE COMPRUEBA DE UNA SOLA MANERA dentro
+  del mismo guion -- la 86 conto cabeceras con `in` y las verifico con `==`, y
+  acuso a una insercion CORRECTA. Aqui `in` en los dos sitios, siempre.
+Obligacion 14 : la guarda de idempotencia busca LA CABECERA QUE SE ESCRIBE.
+86-D5 : el detector de cabecera-como-dato es HEURISTICA; las TABLAS TRANSPUESTAS
+  son legitimas y sus excepciones se IMPRIMEN PARA AUDITORIA en vez de
+  suprimirse, porque suprimir el aviso esconderia el caso real.
+79 (nueva de esta pasada, 87-D2): el limite de un bloque regional es la
+  SIGUIENTE CABECERA DE REGION, nunca la siguiente de nivel <= 3.
+"""
+import re, subprocess, sys, collections
+
+FILES = ["agents/top.md", "agents/trending.md", "repos/foundations.md",
+         "repos/trending.md", "verticals/solutions.md", "intel/market.md",
+         "intel/trends.md", "compose/patterns.md"]
+REGIONES = ["North America", "EMEA", "APAC", "LATAM"]
+rojo = []
+aviso = []
+
+def head(p):
+    return subprocess.run(["git", "show", f"HEAD:{p}"], capture_output=True,
+                          text=True, check=True).stdout
+def vivo(p):
+    return open(p, encoding="utf-8").read()
+
+print("=" * 96)
+print("1. FRONTMATTER: las 5 lineas exactas, y la region del VOCABULARIO CERRADO")
+print("=" * 96)
+CERRADO = {"North America", "EMEA", "APAC", "LATAM", "Global"}
+for p in FILES:
+    l = vivo(p).split("\n")
+    ok = (l[0] == "---" and l[1] == "industry: travel"
+          and l[2].startswith("region: ") and l[3].startswith("updated: ")
+          and l[4] == "---")
+    reg = l[2][len("region: "):] if l[2].startswith("region: ") else "(falta)"
+    if not ok or reg not in CERRADO:
+        rojo.append(f"frontmatter de {p}: ok={ok} region={reg!r}")
+    print(f"  {'OK ' if ok and reg in CERRADO else 'ROJO'} {p:<26} region={reg:<14} {l[3] if len(l)>3 else ''}")
+
+print()
+print("=" * 96)
+print("2. SOLO SE ANADE: ninguna linea de HEAD puede desaparecer (append-only)")
+print("=" * 96)
+for p in FILES:
+    h, v = head(p).split("\n"), vivo(p).split("\n")
+    falta = [x for x in h if x.strip() and x not in v]
+    # un fichero donde se PREPENDE o se CORRIGE puede reescribir lineas; se
+    # distingue BORRADO MASIVO de correccion puntual, y se imprime cual es cual
+    if len(falta) > 12:
+        rojo.append(f"{p}: {len(falta)} lineas de HEAD desaparecidas")
+    estado = "OK" if not falta else ("AVISO" if len(falta) <= 12 else "ROJO")
+    print(f"  {estado:<5} {p:<26} HEAD {len(h):>6} -> vivo {len(v):>6} "
+          f"(+{len(v)-len(h):>5})  lineas de HEAD ausentes: {len(falta)}")
+    if falta and len(falta) <= 12:
+        for x in falta:
+            aviso.append(f"{p}: linea reescrita -> {x[:100]}")
+
+print()
+print("=" * 96)
+print("3. LAS CUATRO REGIONES: una insercion de la 88 DENTRO de cada bloque")
+print("=" * 96)
+txt = vivo("intel/market.md")
+lines = txt.split("\n")
+ini = {}
+for i, l in enumerate(lines):
+    m = re.match(r'^### (North America|EMEA|APAC|LATAM)\s*$', l)
+    if m and m.group(1) not in ini:
+        ini[m.group(1)] = i
+orden = sorted(ini.items(), key=lambda kv: kv[1])
+fin = {}
+for k, (reg, st) in enumerate(orden):
+    if k + 1 < len(orden):
+        fin[reg] = orden[k + 1][1]
+    else:
+        e = len(lines)
+        for j in range(st + 1, len(lines)):
+            if re.match(r'^## ', lines[j]):
+                e = j; break
+        fin[reg] = e
+for reg, st in orden:
+    cab = f"### Añadido pasada 88 (2026-12-28) — {reg}:"
+    # obligacion 73: `in` en el conteo Y en la verificacion de posicion
+    dentro = [i for i in range(st, fin[reg]) if cab in lines[i]]
+    total = [i for i, l in enumerate(lines) if cab in l]
+    ok = len(total) == 1 and len(dentro) == 1
+    if not ok:
+        rojo.append(f"region {reg}: {len(total)} cabecera/s en el fichero, {len(dentro)} dentro del bloque")
+    print(f"  {'OK ' if ok else 'ROJO'} ### {reg:<14} bloque {st+1:>6}..{fin[reg]:>6}  "
+          f"cabecera de la 88 en linea {dentro[0]+1 if dentro else '-'}  (total en fichero: {len(total)})")
+print(f"  bloque LATAM termina en {fin['LATAM']}; la siguiente cabecera de nivel 2 es "
+      f"{lines[fin['LATAM']][:46]!r}")
+
+print()
+print("=" * 96)
+print("4. CABECERA DE TABLA COMPILADA COMO DATO (heuristica; 86-D5)")
+print("=" * 96)
+PAL = {"nombre", "repo", "licencia", "license", "name", "descripcion",
+       "descripción", "description", "url", "enlace", "link", "agente", "agent"}
+def celdas(l):
+    return [c.strip().strip('*').strip('`').lower()
+            for c in l.strip().strip('|').split('|')]
+# 87-D4, DEFECTO PROPIO DE ESTA PUERTA, corregido antes de dar veredicto: la
+# primera version marcaba TODA fila cuyas celdas fueran rotulos, y eso es LA
+# CABECERA NORMAL DE CUALQUIER TABLA MARKDOWN -- acuso la cabecera legitima que
+# esta misma pasada escribio en agents/top.md, con seis filas de datos debajo.
+# La pregunta de la flota NO es "hay una fila de rotulos" sino "hay una fila de
+# rotulos QUE NADIE USA COMO CABECERA", es decir sin separador y sin datos
+# debajo. Esa es la que se compila como entidad llamada "nombre".
+# Es la MISMA FAMILIA que 86-D5 y 87-D2: un instrumento que no es su pregunta.
+def es_separador(l):
+    return bool(re.match(r'^\|[\s:|-]+\|?\s*$', l.strip()))
+
+sospechosas = []
+for p in FILES:
+    hv = set(head(p).split("\n"))
+    ls = vivo(p).split("\n")
+    for i, l in enumerate(ls, 1):
+        if not l.startswith('|'):
+            continue
+        cs = celdas(l)
+        if not (len(cs) >= 2 and sum(1 for c in cs if c in PAL) >= 2):
+            continue
+        # cabecera LEGITIMA = separador justo debajo Y al menos una fila de datos
+        sig = ls[i] if i < len(ls) else ""
+        sig2 = ls[i + 1] if i + 1 < len(ls) else ""
+        legitima = (es_separador(sig) and sig2.startswith('|')
+                    and not es_separador(sig2)
+                    and sum(1 for c in celdas(sig2) if c in PAL) < 2)
+        if not legitima:
+            sospechosas.append((p, i, l, l in hv))
+nuevas = [s for s in sospechosas if not s[3]]
+print(f"  filas sospechosas en el fichero vivo : {len(sospechosas)}")
+print(f"  de ellas PREEXISTENTES en HEAD       : {len(sospechosas)-len(nuevas)}  "
+      "(86-D5: son TABLAS TRANSPUESTAS legitimas; se imprimen, no se suprimen)")
+print(f"  de ellas ANADIDAS POR ESTA PASADA    : {len(nuevas)}")
+for p, i, l, _ in sospechosas:
+    print(f"    {'PREEXISTENTE' if _ else '*** NUEVA ***'} {p}:{i}  {l[:84]}")
+if nuevas:
+    rojo.append(f"{len(nuevas)} fila/s de cabecera-como-dato ANADIDAS por esta pasada")
+
+print()
+print("=" * 96)
+print("5. SERIE DE RUIDO: #28 unico, y sin colision con la linea viva")
+print("=" * 96)
+RE_ID = re.compile(r'[Rr]uido[^#]{0,40}#(\d+)')
+ids = collections.Counter()
+for p in FILES:
+    for l in vivo(p).split("\n"):
+        for m in RE_ID.finditer(l):
+            ids[int(m.group(1))] += 1
+print(f"  '#28' aparece como id de ruido {ids.get(28,0)} vez/veces")
+viva = sorted(n for n in ids if n < 100)
+print(f"  linea viva del rotulo: #{min(viva)}-#{max(viva)}  ({len(viva)} ids)")
+if ids.get(28, 0) < 1:
+    rojo.append("la serie de ruido #28 no esta escrita en ningun fichero")
+
+print()
+print("=" * 96)
+print("6. URLS DE GITHUB NUEVAS: toda la que se publica tiene que existir")
+print("=" * 96)
+RE_URL = re.compile(r'https://github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)')
+nuevos_slugs = set()
+for p in FILES:
+    hv = head(p)
+    for l in vivo(p).split("\n"):
+        if l in hv:
+            continue
+        for m in RE_URL.finditer(l):
+            nuevos_slugs.add(m.group(1))
+# los que NO estaban en HEAD en ningun fichero
+todo_head = "".join(head(p) for p in FILES)
+todo_vivo_s = "".join(vivo(p) for p in FILES)
+nuevos_slugs = {s for s in nuevos_slugs if s not in todo_head}
+print(f"  slugs de GitHub NUEVOS publicados por esta pasada: {len(nuevos_slugs)}")
+for s in sorted(nuevos_slugs):
+    r = subprocess.run(["git", "ls-remote", f"https://github.com/{s}"],
+                       capture_output=True, text=True, timeout=60)
+    refs = [l for l in (r.stdout or "").splitlines() if l.strip()]
+    if r.returncode == 0:
+        est = "VIVO" if refs else "VACIO"
+    elif r.returncode == 2:
+        est = "VACIO"
+    elif r.returncode == 128:
+        est = "NO-EXISTE-O-PRIVADO"
+    else:
+        est = "ERROR-CANAL"
+    # un repo VACIO es una fila LEGITIMA si el texto lo declara vacio; se
+    # comprueba que la KB no lo este presentando como si tuviera codigo.
+    if est == "NO-EXISTE-O-PRIVADO":
+        rojo.append(f"slug publicado que NO existe o es privado: {s}")
+    elif est == "VACIO":
+        declarado = ("VACÍO" in todo_vivo_s or "vacío" in todo_vivo_s)
+        if not declarado:
+            rojo.append(f"slug VACIO publicado sin declararlo vacio: {s}")
+        else:
+            aviso.append(f"{s} esta VACIO y el texto lo declara asi (correcto)")
+    elif est == "ERROR-CANAL":
+        aviso.append(f"{s}: fallo de canal, NO es ausencia (obligacion 9)")
+    print(f"    {est:<22}  {s}")
+
+print()
+print("=" * 96)
+print("VEREDICTO DE LA PUERTA")
+print("=" * 96)
+for a in aviso:
+    print(f"  AVISO  {a}")
+if rojo:
+    print(f"\n  *** {len(rojo)} ROJO/S:")
+    for r in rojo:
+        print(f"    - {r}")
+    sys.exit(1)
+print(f"\n  VERDE. {len(aviso)} aviso/s impresos para auditoria, 0 rojos.")

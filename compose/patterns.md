@@ -10808,3 +10808,82 @@ obligaciones distintas y **la KB acaba de medir que el mercado de herramientas s
 API, no hay lista nominativa y los dos dominios del Ministero están fuera del alcance de este entorno
 (`G87-3`).** Cualquiera que prometa «integramos el registro nacional italiano» está prometiendo un
 *scraping* de una página de consulta, y conviene decirlo con ese nombre.
+
+## Patrón 105 — **«La interfaz publicada, no la forma de la obligación»**: por qué el flujo predecía bien y aun así no era la variable
+
+**Sustituye y acota al `Patrón 104`** (*«El grano del endpoint»*) y **a su corolario FLUJO/STOCK** (§664),
+que decía: un deber que vuelve cada día se automatiza y un trámite que se hace una vez, no. **Esta pasada lo
+estrelló contra un flujo NUEVO —siete meses— y el corolario sobrevivió por la razón equivocada.**
+
+**Qué dice.** Lo que fabrica ecosistema abierto sobre una obligación **no es que sea de FLUJO, ni que lleve
+años en vigor: es que EXISTA UNA INTERFAZ TÉCNICA PUBLICADA contra la que el obligado pueda programar.**
+El flujo predecía bien **porque un deber recurrente es aquel para el que el emisor se construye un
+receptor** — es decir, el flujo era un **proxy** de la interfaz, no la causa.
+
+**La prueba que lo separa, con región y sector constantes (EMEA, alojamiento) y la EDAD variando:**
+
+| obligación | forma | en vigor | ¿interfaz publicada? | código |
+|---|---|---|---|---|
+| **`2024/1028`** (transmisión mensual) | FLUJO | **7 meses** | ✅ **SÍ, armonizada: `SEMICeu/sdep`, API v1.11.0** | 🥇 **SÍ: implementación de referencia EN PRODUCCIÓN (NL)** |
+| **Alloggiati** (Italia) | FLUJO | años | ✅ sí, nacional | sí: **28 repos** (el mayor, **4★**) |
+| **FNRH** (Brasil) | FLUJO | 8 meses | ✅ **sí: API v2.4 + homologación + clave PMS** | sí: **1 cliente tipado** (sin concesión) |
+| **CIN / BDSR** (Italia) | STOCK | 2 años | 🔴 **no: sólo recuentos descargables** | **un mapa de coropletas** |
+| **ATOL** (Reino Unido) | STOCK | décadas | 🔴 no | **cero** |
+
+⇒ **La EDAD queda descartada como variable: el flujo de 7 meses tiene MÁS y MEJOR código que el de años.**
+⇒ **Y el `Patrón 98` («la población grande fabrica ecosistema») queda descartado otra vez: 694.287
+obligados con recuentos dan un mapa; 7 meses con interfaz dan una implementación de referencia.**
+
+**El corolario nuevo, que es lo que un encargo paga — LA ARMONIZACIÓN DECIDE EL AUTOR.**
+- **Interfaz armonizada supranacionalmente** ⇒ **la escribe el EMISOR**, una sola vez, grande, oficial y
+  **copyleft** ⇒ el encargo es **nacionalizar y operar**, no construir el núcleo.
+- **Interfaz nacional publicada** ⇒ **la escribe el OBLIGADO**, muchas veces y diminuto ⇒ el encargo es
+  **consolidar un long tail** de scripts de una persona.
+- **Sin interfaz** ⇒ **no la escribe nadie** ⇒ no hay encargo de integración, hay uno de *scraping*.
+
+**Pregunta de diligencia, en este orden y ninguno otro:**
+1. ¿Hay **interfaz técnica publicada**? *(si no: no habrá ecosistema, y lo que se venda será scraping)*
+2. ¿Está **armonizada** o es **nacional**? *(decide si el cimiento ya existe o hay que escribirlo)*
+3. ¿Qué **concesión** tiene ese cimiento? *(y aquí `EUPL-1.2` ≠ Apache-2.0: ver `Receta 197`)*
+4. ¿El **grano** es el padrón o estadística sobre el padrón? *(`Patrón 104`, que sigue vigente)*
+5. ¿Hay **cifra de cumplimiento**, no sólo de población? *(~20 % en Brasil: el hueco entre obligados y
+   adheridos es, por sí solo, un entregable)*
+
+## Receta 197 — Entregar la capa de cumplimiento del Reglamento (UE) 2024/1028, que es el primer plano de esta KB con cimiento oficial
+
+**Para quién.** Una **plataforma de alquiler de corta duración** obligada a transmitir mensualmente, o una
+**autoridad competente** de un Estado miembro que aún no tiene su punto de entrada en producción.
+
+1. **Partir del cimiento oficial, no de cero.**
+   [`SEMICeu/sdep`](https://github.com/SEMICeu/sdep) (**EUPL-1.2**, cuerpo leído, huella `6dbd2484fc11`)
+   trae **el componente STR armonizado** —común a todos los Estados miembros— **más una implementación de
+   referencia** de los componentes nacionales (CA, AMA, STA, LSA y LMA, estos dos últimos **alpha**).
+   Desplegable **fullstack en local**: Docker, `make`, `jq`/`yq`, `uv`. 🔴 **Antes de escribir una línea,
+   decidir la frontera de distribución: EUPL es copyleft.**
+2. **Probar contra el entorno de PRE antes de tocar producción.**
+   El propio repositorio publica **pre-producción en los Países Bajos** (`pre-sdep.minvro.nl/api/docs`)
+   para socios de integración, **sólo con datos anonimizados y con limpieza diaria**. ⚠️ **Ese dominio y el
+   de producción están fuera del alcance de este entorno (`G88-3`): el onboarding se pide al
+   *representante nacional SDEP*, como dice el propio README.**
+3. **Implementar lo que de verdad varía, que es lo nacional.**
+   El núcleo STR **no se toca** (es el que garantiza que la plataforma no afronte 27 requisitos técnicos
+   distintos, que es el propósito declarado del Reglamento). **Lo que se entrega es el componente de la
+   autoridad competente**, con su legislación y sus procedimientos administrativos.
+4. **Atar la autenticación y el ciclo de versiones desde el día uno.**
+   **OAuth** con `client_id` + `client_secret` **o** `client_id` + `client_signed_jwt`; **401 antes de leer
+   el cuerpo** de la petición; **deprecación anunciada con `Sunset` y al menos 3 meses** de solape entre
+   N−1, N y N+1. 📌 **Eso es un contrato de operación, no una integración de una vez: cotícese como
+   mantenimiento.**
+5. **Y para el dato, no asumir que viene con permiso.**
+   [`SEMICeu/STR-AP`](https://github.com/SEMICeu/STR-AP) —el **Application Profile**, el modelo de datos que
+   todos deben implementar— **no tiene concesión alguna** (40×404 en 20 grafías × 2 ramas). ⇒ **Se puede
+   leer y seguir; redistribuirlo o derivar de él es una pregunta abierta para legal, no para ingeniería.**
+6. **Poner el agente ENCIMA, nunca en medio.**
+   [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) (**Apache-2.0**, 50★) da orquestación de
+   agentes de viaje; **no toca cumplimiento, y es deliberado**: **el agente conversa, el conector cumple, y
+   el que cumple no puede depender de un modelo.**
+
+🔴 **Lo que esta receta NO puede dar, y hay que decirlo en la propuesta:** **cuántos de los 27 Estados
+miembros tienen su punto de entrada en producción.** Se verificó **uno** (Países Bajos) y **no existe censo
+oficial localizable** (`G88-2`). ⇒ **El tamaño del mercado de conectores nacionales es desconocido desde
+aquí, y quien lo cifre en una propuesta lo estará estimando.**
