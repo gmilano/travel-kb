@@ -14,6 +14,29 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 91: **la tercera concesión no existe como concesión** — 0 de 3.795 fichas de feed llevan SPDX, y el agente de viaje MÁS adoptado del censo PROHÍBE el uso comercial
+
+**Plano: ¿qué licencia llevan los DATOS de un Punto de Acceso Nacional?** Nominado por la 90 (§695). Las
+cuatro consultas GLOBALES del arnés —reabiertas por la 90 tras cinco pasadas de saturación— **volvieron a
+producir y por segunda pasada consecutiva**; las cuatro REGIONALES siguen a **cero repositorios**, octava
+pasada seguida.
+
+**Agentes nuevos, concesión LEÍDA AL CUERPO:**
+
+| Agente | Licencia (cuerpo) | Stars | Estado |
+|---|---|---:|---|
+| [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | **Apache-2.0** (11.357 B, `86d3f3a95c32`) | 50 | ✅ vivo, push **del día** |
+| [Trunks820/Yuntu](https://github.com/Trunks820/Yuntu) | **MIT** (1.066 B, `cca6f58b4bca`) | 54 | ✅ vivo |
+| [VirajMishra1/wander-agent](https://github.com/VirajMishra1/wander-agent) | **MIT** (1.069 B, `ea5d991e4ddb`) | 11 | ✅ vivo |
+| [RajveerSingh-24/ai_travel_agent](https://github.com/RajveerSingh-24/ai_travel_agent) | **MIT** (1.070 B, `2a8631786c06`) | 7 | ✅ vivo |
+| [mater1996/travel-planning](https://github.com/mater1996/travel-planning) | 🔴 **PolyForm Noncommercial 1.0.0** (4.626 B, `8c3ec78f6f0d`) — el índice dice `NOASSERTION` | **355** | 🔴 **vivo e INUTILIZABLE comercialmente** |
+| [yealexchen/flyai](https://github.com/yealexchen/flyai) | 🔴 **SIN CONCESIÓN o privada** (**40 sondas**) | n/d | ⚠️ **`search` 422 + `raw` 200 = firma de RENOMBRADO**, 5.ª de esta KB |
+| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **SIN CONCESIÓN o privada** (**40 sondas**) | 36 | ✅ vivo, sin permiso |
+
+🔑 **Lo que esta tanda enseña y las anteriores no podían:** de **siete** artefactos verificados, **cuatro son
+usables**, **uno prohíbe el uso comercial** y **dos no conceden nada**. 🔴 **Y el que prohíbe es el de MÁS
+estrellas, por un factor de 6.** ⇒ **Ordenar por adopción, en este vertical, ordena por riesgo legal.**
+
 ## 2026-12-28 — pasada 90: **la dirección NO se fabrica publicando: se fabrica CONCEDIENDO** — y las consultas globales, saturadas desde la 85, devuelven tres agentes de viaje con MIT leída al cuerpo
 
 **Plano: ¿se puede FABRICAR la dirección del beneficio?** La 89 ordenó las celdas por hacia dónde apunta la

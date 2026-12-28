@@ -6652,3 +6652,40 @@ ENTRADA del cliente, nunca como base de código.** La traducción existe y está
 `entur/netex-gtfs-converter-java` **EUPL-1.2** (13.768 B, `09ac4fdb5ce9`) — **copyleft débil de fichero, que
 se puede usar como herramienta externa sin contaminar el producto, pero no como librería embebida sin
 revisar el artículo 5.**
+
+## 2026-12-28 — pasada 91: **la TERCERA CONCESIÓN, y el hallazgo es que NO EXISTE COMO CONCESIÓN** — 0 de 3.795 feeds del catálogo llevan un identificador SPDX
+
+**Plano: ¿qué licencia llevan los DATOS de un Punto de Acceso Nacional?** La 90 midió el ESQUEMA y el
+CÓDIGO y cerró con *«el coste de entrada es la concesión»*. Lo que un tercero consume de verdad, sin
+embargo, **no es el esquema ni el código: son los datos**. Esta pasada los mide por primera vez.
+
+### Agentes nuevos verificados esta pasada — concesión LEÍDA EN EL CUERPO, nunca la insignia
+
+**Las CUATRO consultas globales del arnés, que la 90 declaró reabiertas tras cinco pasadas de saturación,
+volvieron a producir.** Las cuatro REGIONALES siguen dando **cero repositorios** (octava pasada).
+
+| Agente | Repo | Licencia (leída al cuerpo) | Stars | Último push | Qué hace |
+|---|---|---|---:|---|---|
+| **OTAIP** | [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | **Apache-2.0** (11.357 B, `86d3f3a95c32`; título *«Apache License»* **y** cuerpo *«Licensed under the Apache»*) | 50 | 2026-12-28 | Plataforma de agentes para operaciones de viaje: **70 agentes repartidos en 10 etapas del ciclo de la transacción**. El único hallazgo de esta pasada con licencia permisiva **y** ambición de plataforma. |
+| **Yuntu** | [Trunks820/Yuntu](https://github.com/Trunks820/Yuntu) | **MIT** (1.066 B, `cca6f58b4bca`) | 54 | 2026-11-23 | Motor de planificación de viaje en Python con **programación de ruta determinista** — la parte que un LLM hace mal y que aquí no la hace el LLM. |
+| **Wander Agent** | [VirajMishra1/wander-agent](https://github.com/VirajMishra1/wander-agent) | **MIT** (1.069 B, `ea5d991e4ddb`) | 11 | 2026-10-04 | Agente de viaje con **66 herramientas** declaradas; servidor MCP. Pocas estrellas, superficie amplia. |
+| **ai_travel_agent** | [RajveerSingh-24/ai_travel_agent](https://github.com/RajveerSingh-24/ai_travel_agent) | **MIT** (1.070 B, `2a8631786c06`) | 7 | 2026-09-01 | Agente de itinerario en Python. **7★: se registra por completitud del censo, no como recomendación.** |
+
+🔴 **Y DOS QUE NO SE PUEDEN USAR, QUE ES EL DATO QUE VA EN LA PROPUESTA:**
+
+| Repo | Lo que dice el índice | Lo que dice EL CUERPO | Stars | Veredicto |
+|---|---|---|---:|---|
+| [mater1996/travel-planning](https://github.com/mater1996/travel-planning) | `NOASSERTION` | 🔴 **`PolyForm Noncommercial License 1.0.0`** (4.626 B, `8c3ec78f6f0d`, título literal y URL a `polyformproject.org/licenses/noncommercial/1.0.0`) | **355** | 🔴 **PROHIBIDO EL USO COMERCIAL.** El repositorio de viaje MÁS ADOPTADO que devolvieron las consultas de esta pasada **es el único inutilizable por licencia.** |
+| [yealexchen/flyai](https://github.com/yealexchen/flyai) | no indexado (**`search` 422, `raw` 200**) | **SIN CONCESIÓN — o es privada** (**40 sondas: 20 grafías × 2 ramas, 404 en las 40**) | n/d | 🔴 Su README se presenta como *«open-source»* y un directorio de terceros lo publica **como MIT**. **El repositorio no concede nada.** |
+| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | `null` | **SIN CONCESIÓN — o es privada** (**40 sondas**, 404 en las 40) | 36 | 🔴 36★ y ni un byte de permiso. |
+
+### 🔑 El hallazgo de licencia de esta pasada, y es el inverso del que esta KB venía cazando
+
+Esta KB lleva **catorce pasadas** documentando que el campo `license` del índice de GitHub **se equivoca en
+dirección PERMISIVA** (declara `NOASSERTION` sobre un MIT limpio, como en `medusajs/medusa` o `valhalla`).
+🔴 **`mater1996/travel-planning` es el caso contrario y es mucho peor: `NOASSERTION` sobre una licencia que
+PROHÍBE.** **`NOASSERTION` se lee como «no se sabe»; el cuerpo dice «no se puede».** ⇒ **Para un estudio son
+RESPUESTAS OPUESTAS archivadas en el mismo cubo**, y la única defensa, otra vez, es leer el cuerpo.
+📌 **Regla operativa:** `NOASSERTION` **nunca** autoriza a seguir; obliga a abrir el fichero.
+
+**Serie de ruido: #31.**

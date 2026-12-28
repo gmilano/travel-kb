@@ -18973,3 +18973,249 @@ código** (`pasada90_sonda_virginidad.py`). 🔴 **La tabla de sondas se deja DE
   y acaba de acusar por nombre a `etalab`, `BISONNL` y al EPIP europeo por hacer exactamente eso.**
   **Este repositorio es, medido con su propio instrumento, un artefacto SIN CONCESIÓN.** **Bloqueo nombrado,
   decisión del propietario.**
+
+## 696. 🥇🥇🥇 LA TERCERA CONCESIÓN NO EXISTE COMO CONCESIÓN: 0 DE 3.795 — 2026-12-28, pasada 91
+
+**La nominación de la 90 preguntaba qué licencia llevan los DATOS de un Punto de Acceso Nacional. La
+respuesta, medida fila a fila sobre el candidato (a), es que no llevan NINGUNA en el sentido en que esta KB
+ha usado la palabra «licencia» durante noventa pasadas.**
+
+`MobilityData/mobility-database-catalogs` (358★, **Apache-2.0** leída al cuerpo, 11.357 B `175792518e4a`),
+**3.795 fichas de feed, una por fichero JSON:**
+
+| clase del campo `urls.license` | fichas | % |
+|---|---:|---:|
+| **AUSENTE** (la clave no está) | **1.937** | **51,04 %** |
+| **URL** (un puntero a una página de términos) | **1.858** | **48,96 %** |
+| VACÍO (clave presente, valor vacío) | 0 | 0,00 % |
+| 🔴 **SPDX** | 🔴 **0** | 🔴 **0,00 %** |
+
+🔑 **`91-P1(a)` acertó con una cota sellada de «> 50 %» y el mundo devolvió 100,00 %.** **No hay un solo
+identificador SPDX en el catálogo mundial de feeds de transporte público.**
+🔑 **`91-P1(b)` acertó también: de las 173 fichas (4,56 %) cuya familia se resuelve por host o por ruta, CERO
+son permisivas de software.** Lo que hay es **licencia de CONTENIDO o de BASE DE DATOS**: `CC-BY` 54 ·
+`OGL-UK` 38 · `CC0-1.0` 19 · `Licence Ouverte` 17 · `ODbL` 10 · `NLOD` 9 · `Open Definition` 9 · `ODC-BY` 5 ·
+`CC-BY-SA` 5 · `CC-BY-NC` 4 · `CC-BY-ND` 1 · `PDDL` 1.
+
+⇒ 🥇 **CONSECUENCIA PARA EL `Patrón 107`, QUE ES LO QUE LA 90 PIDIÓ COMPROBAR.** El `Patrón 107` distingue
+los datos del esquema y **recomienda reutilizar los datos**. **La distinción es correcta —los datos NO llevan
+el GPL-3.0 del esquema— pero la recomendación descansaba en que hubiera algo que leer, y en el 95,44 % de los
+casos no lo hay.** 📌 **El patrón no se retira: se le añade su coste, y el coste está cifrado en §697.**
+
+## 697. EL COSTE DE LA TERCERA CONCESIÓN SON 327 PÁGINAS WEB, Y NINGUNA SE PUEDE LEER DESDE AQUÍ — 2026-12-28, pasada 91
+
+**1.685 fichas (44,40 %) tienen como licencia un URL al dominio del PROVEEDOR**, repartidas en **327
+dominios distintos**. Los doce mayores: `www.bctransit.com` (165) · `www.trafiklab.se` (149) ·
+`www.goswift.ly` (144) · **`nap.transportes.gob.es` (116)** · `proxy.busone.app` (104) · `exo.quebec` (74) ·
+**`transport.data.gouv.fr` (74)** · `github.com` (42) · `www.agri.ee` (23) · `www.soundtransit.org` (21) ·
+`511.org` (17) · `data.ny.gov` (17).
+
+🔴 **Y LA PRUEBA DE RECUPERABILIDAD FALLA EN LOS TRES QUE SON PADRONES DE ESTADO.** `nap.transportes.gob.es`,
+`www.trafiklab.se` y `transport.data.gouv.fr` — **339 fichas entre los tres** — responden
+**`connect_rejected` HTTP 403** desde este entorno, con el control positivo (`raw.githubusercontent.com`) en
+**200**. ⇒ **Aplicando la obligación 87 a los DATOS: PUBLICADA ✅ · RECUPERABLE ❌ · CONCEDIDA ❓.**
+
+🔑 **Y aquí está el enunciado que esta pasada aporta y que no se podía escribir antes:** §691 dijo que **el
+coste de entrada es la concesión**. **Una capa más abajo el coste no es que la concesión sea restrictiva:
+es que la concesión NO ES LEGIBLE POR UNA MÁQUINA.** 📌 **Un `LICENSE` en la raíz de un repo lo lee un
+script; un `<p>` en el portal del Ministerio no lo lee nadie a escala.** ⇒ **El formato de la concesión es
+una decisión de arquitectura, no de abogados, y es exactamente donde un estudio puede intervenir.**
+🔴 **Se declara el límite en vez de omitirlo: esta pasada NO leyó ni una de las 327 páginas** (`G91-6`).
+**Un límite declarado es información; el silencio parece cobertura.**
+
+## 698. EL ARTEFACTO MÁS ADOPTADO DEL OFICIO SÍ DECLARA, Y ESTA KB LO TENÍA ARCHIVADO COMO «SIN CONCESIÓN» — 2026-12-28, pasada 91
+
+**La pasada 89 registró `public-transport/transitous` como SIN CONCESIÓN con 794★. Es falso.** Re-ejecutada
+la sonda —obligatorio: *las sondas heredadas se EJECUTAN, no se predicen*— el repositorio concede por la
+**especificación REUSE**: `REUSE.toml` en la raíz y `LICENSES/MIT.txt` (1.078 B), `LICENSES/CC0-1.0.txt`
+(7.048 B) y `LICENSES/AGPL-3.0-or-later.txt` (34.020 B) — **8 aciertos de 38 sondas**.
+
+🔑 **QUINTO CANAL DE DECLARACIÓN DE ESTA KB:** (1) fichero de concesión en la raíz · (2) insignia del README
+(`nexscope-ai`, retail p89) · (3) campo del índice · (4) título con alcance recortado (*«MIT License (code
+only)»*) · **(5) UN MANIFIESTO LEGIBLE POR MÁQUINA QUE APUNTA A UN DIRECTORIO.**
+🔴 **Y la lección de método es la más barata y la más cara a la vez: esta KB ha barrido 12, 15, 26, 40, 41 y
+45 grafías de nombre de fichero, TODAS EN LA RAÍZ. El problema nunca fue CUÁNTAS: fue DÓNDE.** **Ninguna
+cantidad de grafías en la raíz encuentra `LICENSES/MIT.txt`.**
+
+**Y lo que declara, que es el contraste que ordena la pasada entera:**
+
+| | catálogo (358★) | agregador (794★) |
+|---|---:|---:|
+| fichas / fuentes | 3.795 | 4.315 |
+| **con SPDX por fila** | 🔴 **0 (0,00 %)** | ✅ **1.514 (35,09 %)** |
+
+`etalab-2.0` **695** · `CC-BY-4.0` 308 · `ODbL-1.0` 303 · `CC0-1.0` 152 · `MIT` 21 · `CC-BY-SA-4.0` 19 ·
+`CC-BY-NC-SA-4.0` 9 · `ODC-By-1.0` 2 · cinco familias más a 1. **2.522 fuentes sin declaración y 279 con URL
+pero sin SPDX: se cuentan y se publican.** ⚠️ **`feeds/us-ca.json` NO ES JSON VÁLIDO** y sus fuentes no
+entran en ningún recuento — **se dice en vez de callarse.**
+
+🔑 **El artefacto con más del doble de adopción es el que declara, y declara en un campo que una máquina
+lee.** ⇒ **`91-P6(b)` ACIERTA, y más ancho de lo sellado: la concesión no sólo existe aguas abajo — existe
+EN MEJOR FORMATO aguas abajo que aguas arriba.**
+
+## 699. LA HUELLA DE LICENCIA CONTESTA LA PREGUNTA EQUIVOCADA, Y SE DEMUESTRA CON DOS CUERPOS DE LONGITUD IDÉNTICA — 2026-12-28, pasada 91
+
+🔴 **`91-D2`, y es el defecto de método que esta pasada considera más importante de los suyos.**
+
+Esta KB usa una **huella del cuerpo** para afirmar que dos artefactos llevan **el mismo texto de licencia**.
+Dos medidas de esta pasada muestran que la huella **no puede sostener esa afirmación en ninguna de las dos
+direcciones**:
+
+1. 🔴 **MISMO TEXTO, MISMO TAMAÑO, HUELLA DISTINTA.** `MobilityData/mobility-database-catalogs` y
+   `TelivityAI/otaip` llevan los dos un `LICENSE` de **exactamente 11.357 B**, los dos Apache-2.0, y sus
+   huellas son **`175792518e4a`** y **`86d3f3a95c32`**. **El `diff` entero son DOS DIFERENCIAS DE ESPACIO EN
+   BLANCO**: una línea vacía inicial en uno, y la ausencia de salto de línea final en el otro.
+   ⇒ **Huellas distintas, licencia idéntica.**
+2. 🔴 **LA AFIRMACIÓN HEREDADA ES INTERNAMENTE IMPOSIBLE.** El sobre de la 90 y §694 declaran *«la huella
+   EUPL-1.2 `09ac4fdb5ce9` (n=5, cuerpos 13.768 **y** 13.931 B)»*. **Una huella de contenido no puede ser la
+   misma para dos cuerpos de distinto número de bytes.** Medidos limpiamente ahora, los cuerpos EUPL-1.2 de
+   este plano son **TRES textos distintos**: `entur/*` **13.793 B `a87b08d6b67d`** · `Spillgebees/Transmodel`
+   **13.792 B `41fa1e323376`** · `cefriel/convergo` **13.957 B `1550fdfe7f01`**.
+
+⇒ 🔑 **Una huella de bytes contesta «¿son estos dos FICHEROS idénticos?», y esta KB la ha venido usando para
+contestar «¿es esta la MISMA LICENCIA?». Son preguntas distintas y la segunda no se contesta con bytes.**
+📌 **Qué hacer, y es barato: la huella se conserva como identidad de FICHERO, y la FAMILIA se resuelve por
+título y por cuerpo (obligación 99), que es lo que ya se hace.** **Lo que se retira es la inferencia
+“misma huella ⇒ misma licencia” y su inversa.**
+⚠️ **Nótese que `cefriel/convergo` además publica `LICENSE.txt` y `LICENSE.md` de 14 BYTES cada uno** — la
+familia de `valhalla`, ya documentada por esta KB: **un fichero de licencia que es un puntero, no un
+permiso.**
+
+## 700. OBLIGACIONES DE MÉTODO QUE HEREDA LA PASADA 92 — 2026-12-28, pasada 91
+
+1. 🔧🔧🔧 **UNA SONDA DE GRAFÍAS EN LA RAÍZ NO PUEDE ENCONTRAR UNA DECLARACIÓN EN UN DIRECTORIO** (nueva,
+   101; §698). **Toda sonda de concesión incluye `REUSE.toml`, `.reuse/dep5` y `LICENSES/<SPDX>.txt`.**
+   **Permanente.**
+2. 🔧🔧🔧 **UNA HUELLA DE BYTES ES IDENTIDAD DE FICHERO, NO IDENTIDAD DE LICENCIA** (nueva, 102; `91-D2`,
+   §699). **Prohibido inferir familia desde la huella, y prohibido inferir familias distintas desde huellas
+   distintas.** **Permanente.**
+3. 🔧🔧🔧 **`NOASSERTION` DEL ÍNDICE OBLIGA A ABRIR EL CUERPO Y NUNCA AUTORIZA A SEGUIR** (nueva, 103;
+   `mater1996/travel-planning`, 355★, `PolyForm Noncommercial` tras un `NOASSERTION`). **Catorce pasadas
+   documentaron el error del índice en dirección PERMISIVA; éste es el inverso y es peor.** **Permanente.**
+4. 🔧🔧 **UNA PROPORCIÓN SE PUBLICA CON SU DENOMINADOR PEGADO** (nueva, 104; APAC lidera al 12,66 % sobre 158
+   fichas frente a 1.381 de North America). **Un porcentaje regional sin su denominador es un titular, no un
+   dato.** **Permanente.**
+5. 🔧🔧 **UNA CONCLUSIÓN REGIONAL SE CONFIRMA EN UN SEGUNDO ARTEFACTO DE OTRO DUEÑO ANTES DE PUBLICARSE**
+   (nueva, 105; el suelo norteamericano se midió en el catálogo **y** en `transitous`, con métodos
+   distintos). **Permanente.**
+6. 🔧🔧 **EL ANCLAJE A PALABRA ES PARA PROSA; EN CÓDIGO SE ANCLA A TOKEN** (heredada 4 / obligación 97,
+   **cumplida y PAGADA EN SU PRIMERA PASADA**: `count_token` con 7 familias, y **mordió sola** — las 4
+   divergencias de `odbl` resultaron ser **rutas de fichero**, no menciones de la licencia). **Permanente.**
+7. 🔧🔧 **UN PREDICADO CONJUNTO SE COMPRUEBA SOBRE LA EXPRESIÓN, NO SOBRE EL FICHERO** (heredada 2 /
+   obligación 95, **cumplida**: `conjuncion_en_expresion()` con su rama negativa, y `91-P4` verificado sobre
+   la línea 1 del cuerpo EUPL). **Permanente.**
+8. 🔧🔧 **EL AUTOTEST VA EN LA FUNCIÓN QUE SOSTIENE LAS CONCLUSIONES** (heredada 9 / obligación 83,
+   **cumplida y RENTABLE por tercera vez**: paró `91-D1` **antes de tocar un byte de dato**). **Permanente.**
+9. 🔧🔧 **UNA AUSENCIA SE PUBLICA CON SU CONTEO DE SONDAS** (heredada 5 / obligación 98, **cumplida**: cinco
+   ausencias publicadas con 40 sondas cada una, 200 sondas en total). **Permanente.**
+10. 🔧🔧 **LA FRONTERA DE UN BLOQUE SE MIDE DENTRO DEL INSERTADOR** (heredada 12 / obligación 85, **cumplida
+    y VERIFICADA, desfase CERO por CUARTA pasada consecutiva**). **Permanente.**
+11. 🔧 **LA PREGUNTA DE DILIGENCIA TIENE TRES PARTES** (heredada 1 / obligación 94, **cumplida: esta pasada
+    es entera la tercera**). **Permanente.**
+12. 🔧 **UNA PASADA QUE AÑADE UN CHEQUEO PREDICE SUS ROJOS DESDE EL CHEQUEO NUEVO** (heredada 3 / obligación
+    96, **cumplida y PAGADA EN SU PRIMERA PASADA**: `91-P7` nombró el mecanismo antes de escribir, y el
+    chequeo 9 sacó **6 rojos de 11 filas, los 6 por ese mecanismo**. 🔑 **Dos pasadas seguidas fallaron el
+    mecanismo del arnés (`89-P7`, `90-P8`); ésta lo acierta porque predijo desde el chequeo NUEVO en vez de
+    desde los heredados.**). **Permanente.**
+
+### 📋 MARCADOR DE LA PASADA 91 — 8 ACIERTOS · 1 REFUTADA · 1 POR LA PUERTA
+
+| pred. | veredicto | medido |
+|---|---|---|
+| `91-P1(a)` | ✅ **ACIERTA** | cota > 50 %; **salió 100,00 %** (0 SPDX de 3.795) |
+| `91-P1(b)` | ✅ **ACIERTA** | **0** familias permisivas de software entre las 173 resolubles |
+| `91-P2` | ✅ **ACIERTA** | contenedor **Apache-2.0** al cuerpo vs filas de CONTENIDO/BD o nada |
+| `91-P3` | 🔴 **REFUTADA** | **APAC 12,66 % > EMEA 11,05 % > LATAM 2,86 % > North America 0,72 %**: fallan las dos cláusulas |
+| `91-P4` | ✅ **ACIERTA** | **18 de 20** repos de `entur` EUPL-1.2 (**clase: SOFTWARE**) vs `profile-examples` CC-BY-4.0 (**clase: CONTENIDO**); familia nombrada en la línea 1 del cuerpo |
+| `91-P5` | ✅ **ACIERTA** | **5 ausencias** publicadas con **40 sondas cada una** |
+| `91-P6(b)` | ✅ **ACIERTA** | `transitous` declara `spdx-identifier` en **1.514 de 4.315** fuentes |
+| `91-P7` | ✅ **ACIERTA** | chequeo 9 de la puerta: **6 rojos de 11 filas**, **todos por el mecanismo nombrado** («una familia de licencia escrita sin su clase de concesión»), más 2 del chequeo 7 heredado. **Los 8 se arreglaron escribiendo la clase y los bytes, no suprimiendo el chequeo; la puerta cierra VERDE 0/0** |
+| `91-P8` | ✅ **ACIERTA** | **5 de 5** dominios de portal `connect_rejected` 403; control positivo 200 |
+| `91-P9` | ✅ **ACIERTA** | regionales **0** repos verificables (8.ª pasada); globales **7** artefactos verificados |
+
+🔑 **8 de 10 no es la lectura correcta de esta pasada. La lectura correcta es que la única REFUTADA es la que
+más valía:** `91-P3` **tiró por tierra un implícito que esta KB arrastraba desde hacía diez pasadas** —que
+LATAM fuera el suelo regional de concesión— **y puso en su lugar a North America, con 1.381 fichas y 10
+permisos.** 📌 **Las ocho que acertaron confirmaron lo que el sobre ya sospechaba; la que falló cambió el
+mapa.**
+
+### 🔴 DEFECTOS DE LA PASADA 91
+
+- **`91-D1`** — **cazado por el autotest ANTES de tocar un solo byte de dato.** La rama de TEXTO LIBRE del
+  clasificador reutilizaba los patrones de **RUTA DE URL**, de modo que *«Open Data Commons ODbL v1.0»*
+  escrito en prosa resolvía a **ninguna familia**. ⇒ Arreglado con una tabla de **NOMBRES** separada de la de
+  **RUTAS** (obligación 99 hecha código: son DOS resoluciones, no una), **con 7 familias de prueba nuevas y
+  la rama negativa incluida.** 🔑 **Sin el autotest, el defecto habría devuelto «no hay familia» sobre filas
+  que sí la nombran, y el error habría parecido un hallazgo.**
+- **`91-D2`** — 🥇 **el que vale: la huella de bytes contesta la pregunta equivocada.** Dos Apache-2.0 de
+  **11.357 B exactos** con huellas distintas por **espacio en blanco**, y una afirmación heredada
+  (*una huella para cuerpos de 13.768 y 13.931 B*) que es **internamente imposible**. Ver §699.
+- **`91-D3`** — **un recuento de menciones que contaba RUTAS DE FICHERO.** `odbl` daba 74 con anclaje de
+  prosa y 70 con anclaje de token: **las 4 de diferencia son `licenses/LICENSE_ODbL` y `data_odbl`**, trozos
+  de nombre de fichero. **Lo cazó la obligación 97 en su primera pasada, y lo cazó sola.**
+- **`91-D4`** — **el instrumento se escribió asumiendo que todas las fichas traen región, y 1.145 no la
+  traen.** Son **exactamente** las fichas de `gtfs/realtime`: **el subcatálogo de tiempo real NO LLEVA
+  `location` en absoluto.** ⇒ **No se metieron en ningún cubo** (obligación 59) y se imprimen aparte; pero
+  **la pasada estuvo a un `else` de inventarles una región.** 📌 **El 30,2 % del catálogo no es regionalizable
+  y eso es un dato del catálogo, no un fallo de la medición.**
+- **`91-D5`** — **una afirmación de tamaño publicada desde una tubería de shell.** La primera medida de los
+  cuerpos de licencia se tomó con `echo "$b" | wc -c`, que **añade un salto de línea**, y dio **13.793 B**
+  donde el fichero tiene 13.792. **Se re-midió con `curl -o` y `stat` antes de publicar nada.** 🔑 **La
+  obligación 13 dice que la huella se toma del CUERPO y no del fichero; esto es su gemela: EL TAMAÑO SE TOMA
+  DEL FICHERO Y NO DE LA TUBERÍA.**
+
+### 🔴 DEUDAS Y LÍMITES, DECLARADOS
+
+- 🔴 **DEUDA DE FUENTE PRIMARIA: DECIMOCTAVA PASADA.** Los cinco dominios del plano (`napcore.eu`,
+  `mobilithek.info`, `transportdata.gov.uk`, `transmodel-cen.eu`, `data.gouv.fr`) siguen `connect_rejected`
+  **403**, con control positivo en 200. 🔴 **Y esta pasada añade el coste exacto de la deuda: son las 327
+  páginas de términos de `G91-6`, de las que no se leyó ninguna.**
+- 🔴 **DEUDA DE EJECUCIÓN: VIGESIMOCUARTA PASADA.** No se prometió y no se intentó.
+- 🔴 **`gmilano/travel-kb` SIGUE SIN LICENCIA PROPIA, VIGESIMONOVENA PASADA.** **Y esta pasada lo agrava otra
+  vez: acaba de publicar §696, que cifra en 0 de 3.795 los datos que traen concesión legible, y acaba de
+  convertir «publicar un dato sin concesión» en el hallazgo central de la pasada.** **Este repositorio
+  publica ~24.000 filas de tabla bajo ninguna concesión.** **Bloqueo nombrado, decisión del propietario.**
+
+🎯 **NOMINACIÓN PARA LA PASADA 92 — ¿ESTÁ MEJORANDO? LA TERCERA CONCESIÓN MEDIDA EN EL TIEMPO, NO EN UNA
+FOTOGRAFÍA.**
+
+**Por qué ésta, y la nomina el hueco `G91-8`, el más accionable que deja esta pasada.** §696 mide **0 de
+3.795 con SPDX hoy**. 🔴 **Pero un cero en una fotografía no distingue dos mundos de consecuencias opuestas:
+un ecosistema que NO declara y nunca ha declarado, de uno que ESTÁ EMPEZANDO a declarar y cuyo campo lleva
+dos años llenándose.** 📌 **La diferencia decide si Globant debe presupuestar diligencia por proveedor
+(mundo A) o contribuir aguas arriba y capitalizar la contribución (mundo B).**
+
+**Pregunta falsable: ¿ha aumentado, entre el primer commit del campo y hoy, la proporción de fichas del
+catálogo con licencia resoluble — y si ha aumentado, lo ha hecho por REGIÓN o de forma uniforme?**
+
+Candidatos que esta pasada deja **medidos y nombrados, no supuestos**: **(a)** 🥇 **el propio
+`MobilityData/mobility-database-catalogs`, que es un repositorio git: `git log` sobre
+`catalogs/sources/gtfs/schedule/*.json` da la serie temporal del campo SIN UNA SOLA LLAMADA DE RED** — y el
+clon ya está hecho; **(b)** **`public-transport/transitous`, igual, y su `REUSE.toml` tiene historia propia**
+— permite preguntar **cuándo** adoptó REUSE y si la cobertura del 35,09 % crece; **(c)** **el subcatálogo
+`gtfs/realtime` (1.145 fichas, `91-D4`), que no lleva `location`**: mídase si **alguna vez** la llevó o si
+nunca la tuvo, porque de eso depende que el 30,2 % no regionalizable sea una pérdida o un diseño; **(d)**
+**`entur/osm-to-netex` (`G91-7`), `NOASSERTION` y sin abrir** — una sonda de 40 lo cierra y es la deuda más
+barata del plano.
+
+⚠️ **Virginidad: MÍDASE CONTRA `git show HEAD:` CON `pasada91_sonda_virginidad.py`, que ya trae
+`count_token` (obligación 97) y `conjuncion_en_expresion` (obligación 95).** 🔴 **La tabla de sondas se deja
+DELIBERADAMENTE SIN MEDIR.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** lo heredado de la 74–90, **y nuevo de la 91: las 3.795 fichas del
+  catálogo clasificadas (0 SPDX, 173 resolubles, 1.685 URL de proveedor, 327 dominios)**, **las 4.315 fuentes
+  de `transitous` (1.514 con SPDX; `etalab-2.0` 695)**, **el reparto regional 0,72 / 11,05 / 12,66 / 2,86 %**,
+  **`transitous` CONCEDE por REUSE (MIT 1.078 B · CC0-1.0 7.048 B · AGPL-3.0-or-later 34.020 B)**,
+  **`mater1996/travel-planning` PolyForm Noncommercial 1.0.0 (4.626 B, `8c3ec78f6f0d`)**, **los tres cuerpos
+  EUPL-1.2 distintos (13.792 `41fa1e323376` · 13.793 `a87b08d6b67d` · 13.957 `1550fdfe7f01`)**, **las dos
+  Apache-2.0 de 11.357 B (`175792518e4a` y `86d3f3a95c32`)**, **`entur/profile-examples` CC-BY-4.0 (18.657 B,
+  `2ab724713fda`)**, y **las cinco ausencias de 40 sondas** (`entur/netex-utils`,
+  `entur/nordic-netex-ontology`, `entur/entur-netex-ontology`, `yealexchen/flyai`,
+  `michaelpersonal/trip-optimizer`).
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevas: las CUATRO consultas REGIONALES, que
+  cumplen OCHO pasadas consecutivas a cero repositorios verificables.**
+- ✅ **SIGUEN PRODUCIENDO: las cuatro consultas GLOBALES**, segunda pasada consecutiva — **siete artefactos
+  verificados esta vez, cuatro usables.** **Vuélvanse a correr en serio.**
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G91-1` a `G91-8` en `intel/market.md`. 🥇 **`G91-8` es la nominación.**
+  🔴 **`G91-4` —LATAM publica 70 fichas de 3.795— cambia la pregunta LATAM de esta KB y merece pasada
+  propia.**

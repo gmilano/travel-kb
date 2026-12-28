@@ -13,6 +13,31 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 91: **el catálogo de 358★ declara CERO licencias por fila y el agregador de 794★ declara 1.514** — y `transitous` llevaba dos pasadas mal archivado como «sin concesión»
+
+**Censo de la capa de DATOS del plano, leído fila a fila con `compose/pasada91_lector_concesion_datos.py`**
+(40 familias de autotest verdes en dos funciones antes de tocar un byte de dato):
+
+| | `MobilityData/mobility-database-catalogs` | `public-transport/transitous` |
+|---|---|---|
+| estrellas · concesión propia | 358 · **Apache-2.0** (11.357 B, `175792518e4a`, **clase: SOFTWARE**) | **794** · **REUSE**: `REUSE.toml` + `LICENSES/{MIT,CC0-1.0,AGPL-3.0-or-later}.txt` |
+| fichas / fuentes | **3.795** | **4.315** |
+| **con `spdx-identifier` por fila** | 🔴 **0 (0,00 %)** | ✅ **1.514 (35,09 %)** |
+| en su lugar | **1.858 URL** a términos + **1.937 sin la clave** | familias nombradas, legibles por máquina |
+| dominios a leer uno a uno | **327** | — |
+
+**Lo que declara `transitous`, por SPDX y en un campo estructurado:** `etalab-2.0` **695** · `CC-BY-4.0` 308 ·
+`ODbL-1.0` 303 · `CC0-1.0` 152 · `MIT` 21 · `CC-BY-SA-4.0` 19 · `CC-BY-NC-SA-4.0` 9 · `ODC-By-1.0` 2 ·
+`Apache-2.0`, `CC-BY-3.0`, `MIT-0`, `NLOD-2.0`, `CC-BY-1.0` 1 cada uno. **2.522 fuentes sin declaración y 279
+con URL pero sin SPDX: también se cuentan, también se publican.**
+⚠️ **Un fichero de feed del repositorio, `feeds/us-ca.json`, NO ES JSON VÁLIDO** (`Expecting ',' delimiter`,
+línea 212): sus fuentes **no entran en ningún recuento de arriba**, y se dice en vez de callarse.
+
+🔴 **LA CORRECCIÓN QUE DEJA ESTA PASADA:** la 89 archivó `transitous` como **SIN CONCESIÓN con 794★** y la 90
+lo heredó sin revisar. **Concede: MIT, CC0-1.0 y AGPL-3.0-or-later, por la especificación REUSE.** ⇒ **Quinto
+canal de declaración de esta KB: UN MANIFIESTO LEGIBLE POR MÁQUINA QUE APUNTA A UN DIRECTORIO.** **Ninguna
+sonda de grafías en la RAÍZ puede verlo, por muchas grafías que barra.**
+
 ## 2026-12-28 — pasada 90: **el token `netex` está dominado por un pentest tool de 6.173★**, y la mitad del sustrato obligado europeo no tiene concesión
 
 **Censo completo del plano de los Puntos de Acceso Nacionales (`2017/1926`), mismo canal y método que el

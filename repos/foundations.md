@@ -6765,3 +6765,55 @@ homógrafo, lo REORDENA.**
 🔑 **En una línea: el plano con fuerza de ley europea detrás es el que menos se puede usar.** **La obligación
 produjo PUBLICACIÓN y no produjo PERMISO**, y `Patrón 106` —publicada · recuperable · **concedida**— falla
 en su tercer predicado justo donde el deber legal es más fuerte.
+
+## Pasada 91 — la capa de DATOS del plano, leída fila a fila (2026-12-28)
+
+**La 90 midió el esquema y el código del plano obligado europeo. Esta pasada mide lo único que un tercero
+consume de verdad: LOS DATOS.** El candidato lo nombró la propia 90 y la razón sigue siendo buena: **es el
+único sitio donde la pregunta se contesta A ESCALA sin tocar 30 portales, y vive en git**, que es
+precisamente lo que la deuda de fuente primaria (403 en los portales) deja alcanzable.
+
+| Repo | Licencia DEL CONTENEDOR (leída al cuerpo) | Stars | Último push | Qué aporta | Clase de concesión |
+|---|---|---:|---|---|---|
+| [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs) | **Apache-2.0** (11.357 B, `175792518e4a`) | 358 | 2026-12-21 | **3.795 fichas de feed**, una por fichero JSON, con `urls.license`, `location.country_code` y `is_official`. El padrón de padrones del transporte público mundial. | **SOFTWARE** (el contenedor) |
+| [public-transport/transitous](https://github.com/public-transport/transitous) | **MIT + CC0-1.0 + AGPL-3.0-or-later vía REUSE** (cuerpos leídos: **1.078 B · 7.048 B · 34.020 B**; `REUSE.toml` + `LICENSES/`, **8 aciertos de 38 sondas**) | 794 | 2026-12 | Agregador de feeds europeos. **Declara `license.spdx-identifier` POR FUENTE en 1.514 de 4.315 fuentes.** | **SOFTWARE + DATOS, separados y declarados** |
+| [entur/netex-gtfs-converter-java](https://github.com/entur/netex-gtfs-converter-java) | **EUPL-1.2** (13.793 B, `a87b08d6b67d`) | 13 | 2026-12-28 | NeTEx → GTFS. La traducción que abre el ecosistema permisivo. | **SOFTWARE** (copyleft débil de fichero) |
+| [entur/tiamat](https://github.com/entur/tiamat) | **EUPL-1.2** (13.793 B, `a87b08d6b67d`) | 26 | 2026-12-28 | Registro de paradas en producción, de un operador estatal. | **SOFTWARE** |
+| [entur/profile-examples](https://github.com/entur/profile-examples) | **CC-BY-4.0** (18.657 B, `2ab724713fda`; título *«Attribution 4.0 International»*) | 18 | 2026-12-22 | **DATOS de ejemplo** del perfil nórdico de NeTEx. | **CONTENIDO** |
+| [Spillgebees/Transmodel](https://github.com/Spillgebees/Transmodel) | **EUPL-1.2** (13.792 B, `41fa1e323376`) | n/d | — | Modelo Transmodel tipado. | **SOFTWARE** |
+| [cefriel/convergo](https://github.com/cefriel/convergo) | **EUPL-1.2** (13.957 B, `1550fdfe7f01`) | n/d | — | GTFS/GTFS-RT → NeTEx/SIRI: la dirección del cumplimiento. | **SOFTWARE** |
+
+🔴 **TRES REPOSITORIOS DE `entur` SIN CONCESIÓN, CON SU CONTEO DE SONDAS PEGADO** (obligación 98):
+`entur/netex-utils`, `entur/nordic-netex-ontology` y `entur/entur-netex-ontology` — **40 sondas cada uno
+(20 grafías × 2 ramas), 404 en las 120**. El índice los reporta `null`, y **aquí el índice acierta**.
+📌 **Las ontologías del dueño que mejor concede del plano son justo lo que no concede.**
+
+### 🥇🥇🥇 El contraste que ordena esta pasada entera, y son DOS artefactos del MISMO oficio
+
+| | `mobility-database-catalogs` | `transitous` |
+|---|---|---|
+| estrellas | 358 | **794** |
+| concesión propia | **Apache-2.0**, un fichero en la raíz | **REUSE**: `REUSE.toml` + 3 ficheros en `LICENSES/` |
+| fichas / fuentes | **3.795** | **4.315** |
+| **con identificador SPDX por fila** | 🔴 **0 — CERO, 0,00 %** | ✅ **1.514 — 35,09 %** |
+| lo que hay en su lugar | **1.858 URL** a páginas de términos + **1.937 fichas sin la clave** — **clase: NINGUNA legible** | `etalab-2.0` 695 · `CC-BY-4.0` 308 · `ODbL-1.0` 303 · `CC0-1.0` 152 · `MIT` 21 · `CC-BY-SA-4.0` 19 · `CC-BY-NC-SA-4.0` 9 · otros 7 |
+| coste de diligencia | **327 dominios distintos que leer uno a uno** | **se lee un campo** |
+
+🔑 **El artefacto con MÁS del DOBLE de adopción es el que declara, y declara en un campo estructurado que una
+máquina puede leer.** ⇒ **La concesión por fila no es un lujo de catálogo maduro: es lo que distingue un
+catálogo USABLE de una lista de punteros.**
+
+### 🔴 `transitous` ESTABA MAL ARCHIVADO EN ESTA KB, Y LA CAUSA ES UNA CONVENCIÓN QUE NO SE SONDEABA
+
+La pasada 89 registró `public-transport/transitous` como **SIN CONCESIÓN con 794★**, y la 90 lo arrastró a su
+lista de *«medido y no virgen»*. **Re-ejecutada la sonda —que es obligatorio: las sondas heredadas se
+EJECUTAN, no se predicen— el repositorio SÍ concede**, y lo hace por la **especificación REUSE**:
+`REUSE.toml` en la raíz más un directorio `LICENSES/` con `MIT.txt` (1.078 B), `CC0-1.0.txt` (7.048 B) y
+`AGPL-3.0-or-later.txt` (34.020 B).
+⇒ 🔑 **QUINTO CANAL DE DECLARACIÓN DE ESTA KB**, tras (1) el fichero de concesión en la raíz, (2) la insignia
+del README, (3) el campo del índice y (4) el título con alcance recortado (*«MIT License (code only)»*):
+**(5) UN MANIFIESTO LEGIBLE POR MÁQUINA QUE APUNTA A UN DIRECTORIO.**
+🔴 **Una sonda de grafías en la RAÍZ no puede verlo por construcción, por muchas grafías que barra** — y esta
+KB ha barrido 12, 15, 26, 40, 41 y 45 grafías **todas en la raíz**. **No era un problema de cuántas: era de
+DÓNDE.** 📌 **Y el error cayó en la dirección más cara: archivar como «sin permiso» el artefacto del plano
+que mejor documenta los permisos ajenos.**

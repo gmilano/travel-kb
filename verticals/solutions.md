@@ -3955,3 +3955,42 @@ voluntario **es CC0-1.0** — **los dos CATÁLOGOS son permisivos, y casi nada d
 3. **Si el cliente quiere operar un registro de paradas**: **`entur/tiamat`** es el único ejemplo en
    producción con código, **y su dueño es un operador estatal, no un proveedor.** ⚠️ **Eso significa que no
    hay proveedor del que comprar soporte: el encargo incluye mantener lo que se despliegue.**
+
+## Pasada 91 — el vertical de DATOS: qué se compra, qué se forkea y qué hay que negociar (2026-12-28)
+
+**La pregunta de diligencia vigente (obligación 94, nueva de la 90) tiene TRES partes: ¿hacia dónde apunta la
+interfaz, quién se queda el valor, y PUEDE ESE ALGUIEN USARLA LEGALMENTE?** Esta pasada es entera la tercera.
+
+| Plataforma / artefacto | Repo | Licencia (verificada al cuerpo) | Stars | Qué se customiza encima |
+|---|---|---|---:|---|
+| **Catálogo mundial de feeds** | [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs) | **Apache-2.0** (11.357 B, `175792518e4a`) | 358 | **El contenedor se forkea sin fricción.** Se usa como índice de cobertura y de frescura. 🔴 **Lo que NO se puede es redistribuir en bloque los datos que indexa: 0 de 3.795 fichas traen SPDX.** |
+| **Agregador europeo** | [public-transport/transitous](https://github.com/public-transport/transitous) | **MIT + CC0-1.0 + AGPL-3.0-or-later** (REUSE; cuerpos **1.078 B · 7.048 B · 34.020 B**) — **clase: SOFTWARE el servicio, CONTENIDO las fichas** | 794 | ⚠️ **El AGPL-3.0-or-later del servicio es el eje de la decisión**: si el encargo se ofrece como SaaS al cliente, el fuente modificado se publica. **Las FICHAS de feed son CC0-1.0** (`REUSE.toml`: `path = "feeds/**.json"` → `SPDX-License-Identifier: CC0-1.0`): **la lista se puede tomar entera y sin condiciones.** |
+| **Traducción de cumplimiento** | [cefriel/convergo](https://github.com/cefriel/convergo) | **EUPL-1.2** (13.957 B, `1550fdfe7f01`) | n/d | GTFS → NeTEx/SIRI. Servicio externo; el producto del cliente no se contamina. |
+| **Traducción de consumo** | [entur/netex-gtfs-converter-java](https://github.com/entur/netex-gtfs-converter-java) | **EUPL-1.2** (13.793 B, `a87b08d6b67d`) | 13 | NeTEx → GTFS, y de ahí todo el ecosistema permisivo. |
+| **Datos de ejemplo del perfil** | [entur/profile-examples](https://github.com/entur/profile-examples) | **CC-BY-4.0** (18.657 B, `2ab724713fda`) — **clase: CONTENIDO** | 18 | Fixtures de validación. **Atribución obligatoria; derivadas y uso comercial permitidos.** |
+
+### 🔑 La partición de concesión del dueño que mejor concede, medida entera
+
+**En `entur`, 18 de los 20 repositorios del plano llevan `EUPL-1.2` y los otros dos llevan `CC-BY-4.0`** —
+`profile-examples` y `nordic-netex-documentation`. 🔑 **Dos capas, dos concesiones, el mismo dueño, y la
+frontera cae exactamente donde el artefacto deja de ser CÓDIGO y pasa a ser CONTENIDO.** 📌 **Es el modelo a
+copiar y se puede nombrar en una propuesta: el cliente que publica esquema + datos + herramienta no necesita
+una licencia, necesita TRES, y la que va en los datos no es la que va en el código.**
+🔴 **Y ni siquiera ese dueño lo cubre todo: `entur/netex-utils`, `entur/nordic-netex-ontology` y
+`entur/entur-netex-ontology` NO CONCEDEN NADA — 40 sondas cada uno, 404 en las 120.**
+
+### Qué se customiza de verdad en un encargo de este plano
+
+1. **Si el cliente CONSUME datos de un PAN a escala**: 🔴 **el primer entregable no es código, es un
+   INVENTARIO DE CONCESIONES.** Esta pasada cifra el trabajo: **1.685 feeds (44,40 %) cuyo campo de licencia
+   es un URL a términos del proveedor, repartidos en 327 DOMINIOS DISTINTOS.** **Se presupuesta como
+   diligencia legal por proveedor, no como integración.**
+2. **Si el cliente quiere la lista y no los datos**: **`transitous` sirve sus fichas bajo CC0-1.0** — tómese
+   entera, sin atribución y sin condición. **Es el camino barato y casi nadie lo sabe porque la concesión
+   está en un `REUSE.toml` y no en un `LICENSE`.**
+3. **Si el encargo es para un operador OBLIGADO a publicar**: el modelo de `entur` —EUPL-1.2 el código,
+   CC-BY-4.0 los datos— **es el único ejemplo en producción del plano con las dos capas separadas y
+   declaradas.** ⚠️ **Y sigue sin haber proveedor de soporte: el dueño es un operador estatal.**
+4. 🔴 **Si el encargo necesita capa agentic propietaria, descártese `mater1996/travel-planning` por mucho que
+   lidere en estrellas (355):** `PolyForm Noncommercial 1.0.0` **prohíbe el uso comercial**, y el índice de
+   GitHub lo presenta como `NOASSERTION`.

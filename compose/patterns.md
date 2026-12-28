@@ -11035,3 +11035,68 @@ cometer: se lee la lista, se cuenta, y se promete sobre lo contado.**
 
 🔑 **La salida del procedimiento no es «hay 34 repos»: es «hay 16, de los que 6 no se pueden usar, 3 están
 muertos y 1 es permisivo».** **Esa frase se puede firmar; la primera no.**
+
+## Patrón 109 — Inventario de concesiones antes que integración: cómo se consume un padrón de feeds sin comprar un pleito
+
+**Problema que resuelve.** El encargo dice «consumir los datos abiertos de transporte de N países». El
+equipo asume que «abierto» implica «usable». **Medido en la pasada 91: de 3.795 fichas del catálogo mundial,
+CERO traen identificador SPDX y 1.685 remiten a términos de proveedor en 327 dominios distintos.**
+
+**Receta, con los repos nombrados y el punto exacto donde enchufa cada pieza:**
+
+```
+[1] CATÁLOGO            MobilityData/mobility-database-catalogs   Apache-2.0 (11.357 B, 175792518e4a)
+        │                  git clone --depth 1 ; catalogs/sources/gtfs/{schedule,realtime}/*.json
+        ↓                  campos: urls.license · location.country_code · is_official
+[2] CLASIFICADOR        compose/pasada91_lector_concesion_datos.py   (40 familias de autotest)
+        │                  AUSENTE / VACÍO / URL / SPDX  +  familia por HOST y por NOMBRE
+        ↓
+[3] CRUCE CON EL        public-transport/transitous               feeds/**.json → CC0-1.0 (REUSE.toml)
+    AGREGADOR           │  campo `license.spdx-identifier` POR FUENTE: 1.514 de 4.315
+        ↓               └─ ⚠️ el SERVICIO es AGPL-3.0-or-later: no embeber en SaaS sin decisión
+[4] TRADUCCIÓN          entur/netex-gtfs-converter-java  EUPL-1.2 (13.793 B, a87b08d6b67d)
+        │               cefriel/convergo                 EUPL-1.2 (13.957 B, 1550fdfe7f01)
+        ↓               ambos como SERVICIO EXTERNO: el producto del cliente no se contamina
+[5] CAPA AGENTIC        TelivityAI/otaip  Apache-2.0 (11.357 B, 86d3f3a95c32)   ← permisiva
+                        Trunks820/Yuntu   MIT (1.066 B, cca6f58b4bca)           ← ruta determinista
+                        🔴 NO: mater1996/travel-planning (355★) = PolyForm Noncommercial
+```
+
+**El orden importa y es contraintuitivo: [2] va ANTES que [4].** 🔑 **El primer entregable de un encargo de
+consumo de padrones no es un conector: es una tabla de qué se puede usar.** 📌 **Y esa tabla se construye sin
+una sola llamada de red, porque los dos artefactos que la contestan viven en git — que es exactamente la
+razón por la que la 90 nombró al candidato (a).**
+
+**Atajo medido, y casi nadie lo conoce:** si el alcance europeo necesita **la LISTA** y no los datos,
+`transitous` sirve sus fichas bajo **CC0-1.0** declarado en `REUSE.toml` (`path = "feeds/**.json"`). **Se toma
+entera, sin atribución y sin condición, y el paso [2] se salta.**
+
+## Patrón 110 — La sonda de concesión completa: cinco canales, no uno
+
+**Problema que resuelve.** Una sonda de grafías en la raíz del repositorio devuelve «sin concesión» sobre
+repositorios que **sí** conceden. **La pasada 89 archivó así `public-transport/transitous` (794★), y estuvo
+dos pasadas mal archivado.**
+
+**Los cinco canales que hay que mirar, en este orden:**
+
+1. **Fichero en la raíz** — `LICENSE`, `LICENCE` (**grafía británica**, cazada en `gs1/GS1DigitalLinkToolkit.js`),
+   `COPYING` (cazada en `journeyapps/zxing-android-embedded@master`), `.md`, `.txt`, mayúsculas y minúsculas.
+2. 🔴 **MANIFIESTO LEGIBLE POR MÁQUINA** — **`REUSE.toml`, `.reuse/dep5` y `LICENSES/<SPDX>.txt`.**
+   **Ninguna cantidad de grafías en la RAÍZ encuentra esto.** *(Canal que esta KB no sondeaba hasta la 91.)*
+3. **Campo del índice de GitHub** — **es una afirmación de un tercero.** Falla en dirección permisiva
+   (`NOASSERTION` sobre MIT limpio: `medusajs/medusa`, `valhalla`) **y en dirección restrictiva**
+   (`NOASSERTION` sobre `PolyForm Noncommercial`: `mater1996/travel-planning`, 355★).
+4. **Insignia del README** — `nexscope-ai/nexscope-ecommerce-skills` no tenía fichero en 15 grafías × 2 ramas
+   y su insignia decía `License: Proprietary`.
+5. **Título con alcance recortado** — *«MIT License (code only)»*, que excluye catálogo, datos y servicio.
+
+**Y dos reglas de lectura, las dos compradas con un defecto:**
+
+- 🔴 **La familia se resuelve por TÍTULO *y* por CUERPO, con DOS tablas de patrones distintas** — una de
+  rutas de URL y otra de nombres en prosa. *(`91-D1`: «Open Data Commons ODbL v1.0» en prosa no contiene
+  `opendatacommons.org/licenses/odbl`.)*
+- 🔴 **La huella de bytes es identidad de FICHERO, no de LICENCIA** — dos Apache-2.0 de **11.357 B exactos**
+  con huellas distintas por espacio en blanco. *(`91-D2`.)* **Nunca se infiere familia desde la huella.**
+
+**Y la ausencia se publica con su conteo:** *«SIN CONCESIÓN — o es privada (40 sondas: 20 grafías × 2
+ramas, 404 en las 40)»*. **Una ausencia sin su conteo de sondas es indistinguible de un fetch fallido.**

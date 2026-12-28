@@ -3713,6 +3713,44 @@ tijera que la 89 publicó, sin cambio medible en una pasada.**
 **Regulación:** el foco declarado sigue siendo **precio algorítmico, asignación de asiento y prioridad de
 atención**; la Casa Blanca publicó **recomendaciones legislativas para un marco federal de IA en marzo de
 2026** (*fuente única, AltexSoft*). 🔴 **No hay norma de IA específica de viaje** (`G90-5`, de `G89-5`).
+
+### Añadido pasada 91 (2026-12-28) — North America: 🥇🥇🥇 **LA REGIÓN CON MENOS CONCESIÓN DE DATOS DEL MUNDO, Y ESTA KB LLEVABA DIEZ PASADAS MIRANDO A OTRO LADO** — `91-P3` cae aquí
+
+**La predicción sellada decía que LATAM sería la región con menor proporción de licencias nombradas. Es
+FALSO, y el margen no admite matiz: la región del suelo es NORTE AMÉRICA.**
+
+| región | fichas de feed | con familia nombrada | % | URL a términos del proveedor | sin la clave |
+|---|---:|---:|---:|---:|---:|
+| **North America** | **1.381** | **10** | 🔴 **0,72 %** | 282 | **1.089** |
+| EMEA | 1.041 | 115 | 11,05 % | 523 | 403 |
+| APAC | 158 | 20 | **12,66 %** | 47 | 91 |
+| LATAM | 70 | 2 | 2,86 % | 35 | 33 |
+
+🔑 **1.381 fichas de feed norteamericanas y DIEZ con licencia nombrada.** **North America tiene el 36,4 % de
+las fichas del catálogo mundial y el 5,8 % de sus concesiones legibles.** ⇒ **Es la región que más datos de
+transporte publica y la que menos permiso les pone.**
+
+**Y un segundo artefacto, de otro dueño y con otro método, lo confirma sin tocar el primero:** en
+`public-transport/transitous`, la cobertura de declaración por jurisdicción da **`ca-on` 0 de 74 · `us-pa`
+0 de 72 · `us-ny` 0 de 65 · `ca-bc` 0 de 49** — **cuatro jurisdicciones grandes a CERO ABSOLUTO** frente a
+`fr` **985 de 1.080 (91 %)**. 📌 **Dos fuentes independientes, misma dirección: no es un artefacto del
+catálogo, es la región.**
+
+**Las 10 concesiones que sí existen:** `CC-BY` (5), `ODC-BY` (2), `CC-BY-NC` (1), `Open Definition` (1),
+`CC0-1.0` (1). 🔴 **Ni una sola es permisiva de software, y una de las diez es NO COMERCIAL.**
+
+**Lo que sí hay, y es del lado del mercado, no del dato:** las reservas referidas por IA siguen **por debajo
+del 1–2 % del volumen en los mayores actores** (Skift), mientras una previsión presentada en The
+Phocuswright Conference 2026 sitúa en **15–50 % de los billetes aéreos en dos años** lo que los agentes
+podrían reservar — **previsión, no medición, y así se etiqueta**. Google puso la reserva agentic de hotel
+**en pruebas en vivo en EE. UU. en agosto de 2026**. Deloitte registra que el uso de IA generativa en la
+planificación **se triplicó entre 2023 y 2025**.
+
+🔴 **HUECO `G91-1`:** no se localizó **ninguna** norma estatal o federal estadounidense que obligue a
+licenciar datos de transporte público de forma abierta. **El `49 U.S.C. 5335(a)` que la 90 encontró obliga a
+REPORTAR al NTD, no a CONCEDER** — y esta pasada mide la consecuencia: **se publica y no se concede, 1.089
+veces sin siquiera la clave.** ⇒ **La obligación de reportar produce DATO y no produce PERMISO, que es la
+misma forma que §691 midió en el esquema europeo, una capa más abajo.**
 ### EMEA
 
 #### Añadido pasada 77 (2026-12-18) — la región tiene a la vez al ADVERSARIO y al ECOSISTEMA, y el emisor de la norma escondió la norma
@@ -7671,6 +7709,41 @@ las startups europeas de IA de viaje levantaron **158 M$ en los tres primeros tr
 preocupación concreta de los hoteles independientes es **quedar invisibles en las respuestas de IA antes
 siquiera de competir por una reserva** (*Skift*). **Barreras declaradas por hoteles: privacidad y seguridad
 46 %, coste 42 %, integración con sistemas heredados 40 %.**
+
+### Añadido pasada 91 (2026-12-28) — EMEA: **la región que SÍ concede, y el instrumento jurídico que lo hace tiene nombre: `etalab-2.0`** — pero su propio Punto de Acceso Nacional es ilegible desde aquí
+
+**EMEA es la segunda región por proporción de licencias nombradas (11,05 %, 115 de 1.041) y la PRIMERA en
+volumen absoluto de concesiones legibles: 115 de las 147 del mundo entero.** Y es la única región cuyas
+concesiones incluyen instrumentos de Estado:
+
+**Familias medidas en EMEA:** `OGL-UK` **38** · `CC-BY` 21 · `CC0-1.0` 15 · **`Licence Ouverte` 14** ·
+`ODbL` 9 · `Open Definition` 8 · `CC-BY-SA` 5 · `CC-BY-NC` 3.
+📌 **El `OGL-UK` británico y la `Licence Ouverte` francesa son, juntos, 52 de las 115: casi la mitad de la
+concesión de datos de la región la escriben DOS ESTADOS, no dos empresas.**
+
+🥇 **Y el dato que cierra el candidato (c) de la nominación:** en `transitous`, la familia más declarada del
+mundo es **`etalab-2.0` con 695 fuentes**, y **Francia declara en 985 de 1.080 (91 %)**. 🔑 **Francia publica
+su PERFIL NeTEx SIN CONCESIÓN —medido por la 90— y sus DATOS BAJO LICENCIA ABIERTA.** ⇒ **La celda
+«esquema sin conceder / datos concedidos» que la 90 nombró como hipótesis EXISTE, y Francia es el caso.**
+📌 **Para un encargo europeo esto es directamente vendible: el esquema francés no se puede reutilizar, los
+datos franceses sí, y son los datos lo que el cliente quiere.**
+
+🔴 **PERO EL ACCESO AL PERMISO ESTÁ ROTO, Y ES EL HALLAZGO INCÓMODO DE LA REGIÓN.** Los tres dominios que el
+catálogo cita como página de licencia para **339 fichas de feed europeas** responden **`connect_rejected`
+HTTP 403** desde este entorno: **`nap.transportes.gob.es/licencia-datos` (116 fichas, el PAN español)**,
+**`www.trafiklab.se` (149, Suecia)** y **`transport.data.gouv.fr` (74, el PAN francés)**.
+⇒ Aplicando la obligación 87 a los DATOS: **PUBLICADA ✅ · RECUPERABLE ❌ · CONCEDIDA ❓.**
+🔑 **El permiso de 339 feeds europeos existe en alguna página web y NO es legible por una tubería.**
+
+**Mercado, con la fuente pegada:** la encuesta de Marriott Bonvoy sobre **más de 22.000 adultos en 11
+mercados EMEA** da **más de la mitad** de viajeros que ya han usado IA para planificar y **más del 70 % en
+la franja 18–24**. Las startups europeas de IA de viaje levantaron **158 M$ en los tres primeros trimestres
+de 2026**, **más del 20 % de la financiación de riesgo europea revelada del vertical**. Las barreras del lado
+hotelero: **privacidad y seguridad 46 %, coste 42 %, integración con sistemas heredados 40 %**.
+
+🔴 **HUECO `G91-2`:** no se localizó una fuente primaria que explique **cómo se aplica el Reglamento de IA
+europeo a la reserva de viaje en concreto**. Todo lo encontrado es prensa sectorial. **Antes de comprometer
+una obligación de cumplimiento con un cliente hay que leer el texto, no la cobertura.** **[sin verificar]**
 ### APAC
 
 #### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
@@ -11229,6 +11302,37 @@ pasadas.**
 volumen de pedidos asistidos por IA** (*cifra de la propia compañía, sin auditar*). 🔴 **Regulación: delgada
 y por la vía de competencia, no de IA** — la **SAMR china** halló que **Trip.com Group infringió la ley
 antimonopolio**. **No se encontró marco de IA específico de viaje en la región** (`G90-6`).
+
+### Añadido pasada 91 (2026-12-28) — APAC: **la región con MAYOR proporción de concesión del mundo, y el titular se cae al abrir el denominador**
+
+**APAC encabeza la tabla: 12,66 % (20 de 158 fichas) con familia nombrada, por encima de EMEA (11,05 %) y
+quince veces por encima de North America (0,72 %).** 🔴 **Y es, de las cuatro, la que menos se puede firmar:
+158 fichas contra las 1.381 de North America.** 📌 **Una proporción sobre un denominador de 158 no es una
+política regional: es un puñado de emisores.**
+
+**Las 20 concesiones de APAC:** `CC-BY` **18** · `ODbL` 1 · `CC-(sin precisar)` 1. ⇒ **Una sola familia
+explica el 90 % de la concesión de la región.**
+
+🔑 **Y al cruzar con el segundo artefacto, el liderazgo se localiza en UN PAÍS:** en `transitous`,
+**`au-nsw` declara 131 de 131 — el 100 %, la única jurisdicción del mundo con cobertura total** — mientras
+**`jp` declara 3 de 670 (0,4 %)**. ⇒ **El primer puesto de APAC es AUSTRALIA, y Japón, con cuatro veces más
+fuentes que Australia, está esencialmente a cero.** **Promediar las dos produce un número que no describe a
+ninguno de los dos.**
+
+🔴 **`G90-4` CUMPLE SIETE PASADAS SIN CIFRA DEL EMISOR y se vuelve a declarar** — sigue sin localizarse un
+dato de tamaño de mercado publicado por un emisor de padrón de APAC.
+
+**Mercado, con la fuente pegada:** Booking.com sitúa en **64 %** los viajeros de APAC que usan IA al
+planificar o durante el viaje; el informe de Expedia para 2026 da **79 % de empresas de viaje que ya usan IA
+y 97 % que planean usarla**. El analista de Phocuswright describe la adopción en APAC como *«una progresión
+más natural»* que en Occidente. **Fliggy lanzó una *skill* de viaje enchufable para agentes** — el mismo
+dueño del artefacto permisivo más adoptado del censo de la 90 (`alibaba-flyai/flyai-skill`, 1.320★, MIT).
+
+**Regulación, y es lo único duro de la región:** la Administración Estatal de Regulación del Mercado de China
+sancionó a **Trip.com Group por infracción de la ley antimonopolio, con una penalización de 763 M$** — **no
+consta que la IA formara parte del caso, y así se escribe.**
+🔴 **HUECO `G91-3`:** no se localizó ninguna norma APAC específica de IA aplicada al viaje (Singapur, Japón,
+India). **Se buscó y no apareció; se escribe en vez de omitirse.**
 ### LATAM
 
 #### Añadido pasada 77 (2026-12-18) — el PRIMER cero de LATAM de esta KB que se publica con su control PASADO en la misma frase
@@ -15055,6 +15159,39 @@ correría sobre Google Cloud Vertex AI **[sin verificar: fuente única y de baja
 catálogo, API y portal— y NO CONCEDE NADA, que es exactamente el mismo defecto que EMEA acaba de exhibir con
 los perfiles nacionales de `etalab` y `BISONNL`.** ⇒ **No es un rasgo LATAM. Es un rasgo del EMISOR, medido
 ahora en dos regiones con doce artefactos y cero permisos.**
+
+### Añadido pasada 91 (2026-12-28) — LATAM: **la región sale del suelo por primera vez en diez pasadas, y NO porque haya mejorado: porque North America resultó estar más abajo**
+
+**`91-P3` predijo que LATAM sería la menor de las cuatro. Es falso: LATAM es TERCERA (2,86 %, 2 de 70
+fichas), cuatro veces por encima de North America (0,72 %).**
+
+🔑 **Esto corrige un hábito de esta KB, no un dato.** Diez pasadas consecutivas registraron *«el Estado
+publica hacia afuera y NO concede»* como el hallazgo LATAM, y la frase es verdadera. 🔴 **Lo que era falso es
+el implícito de que fuera PEOR que en el resto del mundo.** Medido en la capa de datos y con atribución
+regional de la propia fuente, **el Estado norteamericano no concede en el 99,28 % de sus 1.381 fichas, y el
+latinoamericano no concede en el 97,14 % de sus 70.** ⇒ **La diferencia entre LATAM y North America en
+concesión de datos es de 2 puntos, y a favor de LATAM.** 📌 **Lo que distingue a LATAM no es que no conceda:
+es que publica POCO — 70 fichas, el 1,8 % del catálogo mundial.**
+
+**Las 2 concesiones de LATAM:** `CC-BY` (2). **El censo entero de permiso de datos de transporte de la región
+son dos filas, y se nombran por eso.**
+
+🔴 **`G91-4` (hueco nuevo):** **el volumen, no el permiso, es el problema de LATAM en esta capa.** Con 70
+fichas para una región de ~650 M de habitantes frente a 1.381 de North America, **la pregunta accionable ya
+no es «¿concede?» sino «¿publica?»**. ⇒ **Nominable: medir la COBERTURA de los padrones LATAM, no su
+licencia.**
+
+**Mercado, con la fuente pegada y la salvedad escrita:** MarketsandMarkets dimensiona la IA en turismo de
+América Latina en **~93,7 M$ (2024) hacia ~372,6 M$ (2029)** — **previsión de un solo proveedor, [sin
+verificar]**. Un estudio **patrocinado por Booking.com** sitúa a la región **primera del mundo en
+familiaridad con la IA, 89 %** — **el patrocinio se declara porque cambia cómo se lee la cifra**.
+**Estado como actor, y es real:** **MINCETUR y PROMPERÚ integraron un asistente de viaje con IA en la
+plataforma oficial `Peru.travel`** — **el Estado peruano opera un agente de cara al público**, que es el
+mismo patrón de «el Estado publica hacia afuera» visto una capa más arriba. **Rappi** empuja viaje desde la
+superapp con fidelización y personalización (PhocusWire, enero de 2026).
+
+🔴 **HUECO `G91-5`:** **cero** normas LATAM de IA aplicadas al viaje en los resultados. **Se buscó
+explícitamente; no apareció ninguna.** **Un hueco declarado es información; el silencio parece cobertura.**
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -19962,3 +20099,82 @@ cerrar: regiones `###` en **562 (NA) · 3716 (EMEA) · 7674 (APAC) · 11232 (LAT
 **3675 · 7606 · 11199 · 15020**, `## Posicionamiento Globant` en **15058**, total **19,940** líneas.
 🔴 **Vuélvanse a medir de todos modos** — y nótese que **esta cifra de total YA incluye el addendum, los
 huecos y este propio puntero**, que es lo que la 89 no pudo decir de la suya.
+
+## Market size — addendum de la pasada 91 (**sigue sin haber cifra del plano, cuarta pasada — pero esta vez hay una MAGNITUD QUE NO ES MONETARIA Y SÍ ES ACCIONABLE**)
+
+🔴 **No se localizó cifra de mercado publicada por ningún emisor de padrón, cuarta pasada consecutiva.** Lo
+que sí deja esta pasada es **el tamaño del TRABAJO**, que es la magnitud que un estudio puede presupuestar:
+
+| magnitud | medida | fuente |
+|---|---:|---|
+| fichas de feed del catálogo mundial | **3.795** | `MobilityData/mobility-database-catalogs`, leído fila a fila |
+| con identificador SPDX | 🔴 **0 (0,00 %)** | ídem |
+| con familia resoluble por host/ruta | **173 (4,56 %)** | ídem |
+| **URL a términos del proveedor** | **1.685 (44,40 %)** | ídem |
+| **dominios distintos que habría que leer uno a uno** | 🔴 **327** | ídem |
+| fuentes del agregador europeo | **4.315** | `public-transport/transitous` |
+| de ellas con `spdx-identifier` | ✅ **1.514 (35,09 %)** | ídem |
+
+🔑 **La frase que va en la propuesta: «el inventario de concesiones de un consumo mundial de feeds son 327
+páginas web, y 1.685 de 3.795 feeds dependen de ellas».** 📌 **Eso es diligencia legal por proveedor, y se
+presupuesta aparte de la integración.** **Si el alcance es europeo y basta la LISTA, `transitous` sirve sus
+fichas bajo CC0-1.0 y el coste cae a cero.**
+
+**Cifras de mercado localizadas esta pasada, cada una con su fuente y su salvedad:** reservas referidas por
+IA **por debajo del 1–2 %** del volumen en los mayores actores (Skift); **15–50 % de billetes aéreos en dos
+años** (previsión presentada en The Phocuswright Conference 2026, **previsión, no medición**); uso de IA
+generativa en planificación **triplicado 2023→2025** (Deloitte); **más del 50 %** de viajeros EMEA ya la han
+usado, **>70 %** en 18–24 (Marriott Bonvoy, >22.000 adultos, 11 mercados); **64 %** en APAC (Booking.com);
+**79 % de empresas APAC ya usan IA, 97 % planean** (Expedia 2026); **158 M$** levantados por startups
+europeas del vertical en 9M-2026; **~93,7 M$ → ~372,6 M$ (2024→2029)** para IA en turismo LATAM
+(MarketsandMarkets, **un solo proveedor, [sin verificar]**); **89 %** de familiaridad con IA en LATAM
+(**estudio patrocinado por Booking.com, el patrocinio se declara**).
+
+## Huecos declarados de la pasada 91
+
+| id | hueco | por qué importa |
+|---|---|---|
+| **`G91-1`** | Ninguna norma EE. UU. obliga a **conceder** datos de transporte, sólo a reportarlos | explica el 0,72 % de North America **sin necesidad de suponer desidia** |
+| **`G91-2`** | No hay fuente primaria sobre **cómo aplica el Reglamento de IA europeo a la reserva de viaje** | una obligación de cumplimiento no se compromete desde prensa sectorial |
+| **`G91-3`** | Cero normas APAC de IA aplicadas al viaje | se buscó; no apareció |
+| **`G91-4`** | 🥇 **LATAM publica 70 fichas de 3.795: el problema de la región es COBERTURA, no permiso** | **cambia la pregunta LATAM de esta KB después de diez pasadas** |
+| **`G91-5`** | Cero normas LATAM de IA aplicadas al viaje | ídem |
+| **`G91-6`** | 🔴 **No se pudo leer ni una sola de las 327 páginas de términos**: los portales son 403 desde este entorno | **el permiso de 1.685 feeds queda PUBLICADO, NO RECUPERABLE y CONCEDIDO-DESCONOCIDO** |
+| **`G91-7`** | `entur/osm-to-netex` figura `NOASSERTION` y **no se abrió el cuerpo** | deuda barata: una sonda de 40 la cierra |
+| **`G91-8`** | 🥇🥇 **No se midió si el campo `urls.license` del catálogo ha ido MEJORANDO**: 0 % hoy, pero nadie sabe si era 0 % hace dos años | **es la diferencia entre «no lo hacen» y «lo están empezando a hacer», y decide si merece la pena contribuir aguas arriba** |
+
+## Pasada 91 (2026-12-28) — lectura cruzada de regiones
+
+| región | lo que deja esta pasada |
+|---|---|
+| North America | 🥇🥇🥇 **el SUELO mundial de concesión de datos: 10 de 1.381 (0,72 %)**, confirmado por un segundo artefacto (`ca-on` 0/74, `us-ny` 0/65, `us-pa` 0/72, `ca-bc` 0/49) |
+| EMEA | **la región que concede: 115 de las 147 concesiones legibles del mundo**, y **`etalab-2.0` es la familia más declarada del planeta (695 fuentes)**; Francia **91 %** — **la celda «esquema sin conceder / datos concedidos» EXISTE** |
+| APAC | **la mayor proporción (12,66 %) sobre el menor denominador (158)**; el liderazgo **es Australia (`au-nsw` 131/131 = 100 %)** y **Japón está a 3 de 670** |
+| LATAM | **sale del suelo tras diez pasadas, y no por mejorar**: 2,86 % contra 0,72 % de North America; **su problema medido es la COBERTURA (70 fichas), no el permiso** |
+
+### 🔧 Higiene de esta pasada
+
+✅ **CUARTA PASADA CONSECUTIVA CON DESFASE CERO EN LAS CUATRO FRONTERAS** (562 · 3716 · 7674 · 11232,
+medidas dentro del insertador justo antes de escribir). 🔴 **Y CUARTA EN QUE EL TOTAL NO SE HEREDA:** la 90
+declaró 19.940 y el fichero vivo tenía **19.965** (**+25**), por lo que siguió escribiendo tras insertar.
+⇒ **§694 confirmado por cuarta vez: las FRONTERAS se heredan; el TOTAL no se hereda nunca.**
+
+## Regional-insert pointer — pasada 92
+
+Las cuatro regiones de la pasada 91 están escritas **dentro** del bloque único
+`## Opportunities by region`, una `### Añadido pasada 91 (2026-12-28)` al final de cada `### <Región>`,
+insertadas **de abajo hacia arriba** por `compose/pasada91_insercion_regional.py`.
+
+| región | titular |
+|---|---|
+| North America | 🥇🥇🥇 **el suelo mundial de concesión de datos: 10 de 1.381 fichas (0,72 %)**, y `91-P3` cae aquí |
+| EMEA | **115 de las 147 concesiones legibles del mundo** (**clase: CONTENIDO y BASE DE DATOS, ninguna de SOFTWARE**); `etalab-2.0` la familia más declarada (695); **Francia 985/1080 = 91 %** |
+| APAC | **mayor proporción (12,66 %) y menor denominador (158)**; el liderazgo es **Australia 100 %**, Japón **3/670** |
+| LATAM | **tercera, no última**; el problema es **cobertura (70 fichas)**, no permiso — `G91-4` |
+
+📌 Fronteras **tras** esta inserción y **tras todas las escrituras de la pasada**, medidas de nuevo al
+cerrar: regiones `###` en **562 (NA) · 3754 (EMEA) · 7747 (APAC) · 11336 (LATAM)**, cabeceras de la 91 en
+**3717 · 7713 · 11306 · 15163**, `## Posicionamiento Globant` en **15195**.
+🔴 **El TOTAL se declara aparte y se asume que NO se heredará bien, porque lleva cuatro pasadas sin
+heredarse: al cerrar esta pasada el fichero tiene las líneas que imprime la puerta, no las que diga este
+puntero.** **Vuélvanse a medir las cinco de todos modos.**
