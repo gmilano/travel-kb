@@ -17675,3 +17675,353 @@ CUERPO** (obligación 8). 🔴 **La tabla de sondas se deja DELIBERADAMENTE SIN 
   añade que el CASTELLANO es rentable por una razón NUEVA —no por ser preciso, sino porque el término
   inglés está capturado por otro dominio de software (`Patrón 103`)— y deja constancia de que África y
   Oriente Medio dentro de «EMEA» siguen sin censar, undécima pasada.**
+
+## 662. 🥇🥇🥇 **El grano del endpoint: Italia publica dato abierto de su padrón, y por eso mismo se ve que «¿tiene datos abiertos?» es la pregunta equivocada** — 2026-12-28, pasada 87
+
+**La nominación de la 86 pedía separar el ENDPOINT de la POBLACIÓN.** Quedan separados, y el resultado no
+es el que la pregunta heredada esperaba: **no hay que elegir entre los dos, porque uno de los dos no era
+una variable.**
+
+**La cifra que lo abre, con el programa emisor pegado** (obligación 9): la **Banca Dati Strutture
+Ricettive (BDSR)** del **Ministero del Turismo** italiano registra **694.287 estructuras** y ha emitido
+**621.262 CIN**, con **11.173 posiciones en verificación administrativa**, **a 2026-01-14** (**89,48 %**).
+**Es la mayor población de obligados que esta KB ha medido en 87 pasadas** — **13,7 veces** las 50.494
+agencias de Cadastur y **427 veces** los 1.624 titulares de ATOL.
+
+**Y el BDSR SÍ publica dato abierto.** Cuatro conjuntos del Ministero, distribuciones CSV/ZIP, en el
+portal nacional y en el europeo. **Lo que publica son RECUENTOS: cuántas unidades hay por territorio y
+cuántas tienen CIN.** No una lista nominativa, no una API. ⇒ 🔑 **El `Patrón 102` de la 86 —«el endpoint,
+no el país»— no sobrevive entero. La pregunta de diligencia no es «¿este registro tiene endpoint?» sino
+«¿el endpoint sirve EL PADRÓN o ESTADÍSTICA SOBRE el padrón?»** (`Patrón 104`).
+
+**Un dataset agregado aprueba cualquier casilla de «¿tiene datos abiertos?» y no sostiene una sola
+integración.** Es el fallo de diligencia más caro de los que esta KB ha nombrado, porque **pasa el
+control**.
+
+## 663. 🥇🥇🥇 **La prueba con el país, el sector y la POBLACIÓN OBLIGADA constantes: Italia tiene dos obligaciones sobre las mismas estructuras, y todo el código está de un lado** — 2026-12-28, pasada 87
+
+**Obligación 68, literal: dos variables confundidas se separan con una comparación que mantenga una
+constante, no buscando una excepción.** Esta es la comparación, y **es más limpia que la que el sobre de
+esta pasada había sellado**:
+
+| obligación italiana | emisor | población obligada | qué sirve el canal | repos |
+|---|---|---|---|---:|
+| **Alloggiati Web** — transmitir los datos de cada huésped | Polizia di Stato | **las mismas estructuras ricettive** | **fichero descargable + envío programático**; `alloggiatiweb.poliziadistato.it` sirve los CSV de referencia | **28** |
+| **CIN / BDSR** — estar inscrito y exhibir el código | Ministero del Turismo | **las mismas estructuras ricettive** | **recuentos agregados** | **~0** |
+
+**Mismo país. Misma región. Mismo sector. LAS MISMAS EMPRESAS OBLIGADAS. Lo único que cambia es qué sirve
+el canal.** ⇒ **La población queda descartada como causa, con la constante mantenida de la forma más
+fuerte posible: no es que dos poblaciones parecidas den resultados parecidos, es que LA MISMA población da
+28 y 0 según por cuál de sus dos obligaciones se le pregunte.**
+
+🔑 ***!!! **Y lo que más dice de esta KB: los dos números llevaban pasadas aquí dentro.** `alloggiati` = 28
+está medido desde hace varias pasadas en `intel/market.md:6377` y en `intel/trends.md:9806`;
+`codice identificativo nazionale CIN affitti` = 0 está en `agents/top.md:1119`. **Estaban en ficheros
+distintos, bajo planos distintos —uno como «tributo de pernoctación / registro de viajeros», otro como
+«padrón de inmueble»— y nadie los había puesto en la misma tabla.** ⇒ **El hallazgo no necesitaba una
+búsqueda: necesitaba una JUNTURA. Vale la pena preguntarse cuántas más hay.*** !!!***
+
+## 664. 🥇🥇 **FLUJO contra STOCK: el corolario que ordena todas las celdas y que esta KB ya había escrito en prosa sin contarlo** — 2026-12-28, pasada 87
+
+**Por qué el canal legible existe donde existe.** Ordenando las obligaciones medidas por lo que piden al
+obligado, con control negativo inventado (`ses hospedajes zzyzx inexistente` = **0**):
+
+| forma de la obligación | ejemplos | repos |
+|---|---|---:|
+| **FLUJO** — transmitir, cada día o cada mes | `ses hospedajes` **33** · `alloggiati` **28** · `meldeschein` **4** · `hospedajes mir` **2** | **altos** |
+| **STOCK con canal nominativo** | `cadastur` **14** · `registro nacional de turismo` **6** | **medios** |
+| **STOCK sin canal nominativo** | `codice identificativo nazionale` **0** · `atol licence` **0** | **cero** |
+
+> **Un deber que vuelve cada día se automatiza; un trámite que se hace una vez, no.** Y el endpoint
+> legible tiende a existir donde la obligación es recurrente, **porque el emisor lo necesita para
+> RECIBIR**, no para que nadie lea.
+
+📌 **Esta KB ya tenía la conclusión escrita, para España, en `intel/market.md:4218`: *«Construir contra la
+obligación de transmisión, no contra el registro»*. Lo que no tenía era el conteo al lado.** ⇒ **Segunda
+juntura de la misma pasada: una afirmación cualitativa de hace pasadas y una medición de ahora, que nunca
+se habían mirado juntas.**
+
+## 665. 🔴 **El índice de búsqueda es inservible en LAS DOS DIRECCIONES, y ninguna de las dos se detecta desde el índice** — 2026-12-28, pasada 87
+
+La 86 midió que **el índice sirve repositorios MUERTOS con `pushed_at` creíble** (§656). Esta pasada mide
+**la dirección contraria y es peor**:
+
+- **`yealexchen/flyai` EXISTE** — `git ls-remote` devuelve `refs/heads/main` y un SHA, y
+  `raw.githubusercontent.com` da **200** en `README.md` en las dos ramas.
+- **Y `gh api search/repositories -f q="repo:yealexchen/flyai"` devuelve HTTP 422.**
+- 🔴 **El control inventado `zzz-noexiste/control-inventado-87` devuelve EL MISMO 422 CON EL MISMO
+  MENSAJE**, palabra por palabra: *«The listed users and repositories cannot be searched either because
+  the resources do not exist or you do not have permission to view them.»*
+
+🔑 ***!!! **El mensaje de error DECLARA SU PROPIA CONFUSIÓN y la flota llevaba 87 pasadas sin leerlo: «o no
+existen, o no tienes permiso». Un canal que no distingue «no existe» de «no te dejo verlo» no puede
+sostener NINGUNA afirmación de ausencia, y esta KB ha publicado ceros apoyados en él.*** !!!***
+⇒ **La obligación 11 —un lector debe distinguir NO ENCONTRADO de NO PERMITIDO y de NO EXISTE— no se puede
+cumplir con `search/repositories`. Sólo `git ls-remote` separa los tres estados.**
+⚠️ **Y la hipótesis barata queda SIN PODER PROBARSE: `fork:true` no cambia el 422, luego no se puede saber
+si `flyai` está excluido del índice por ser un fork. Se declara no comprobable por este canal, no
+resuelto.**
+
+🔴 **Consecuencia práctica, ya cobrada esta pasada:** la fuente que anunció `yealexchen/flyai` lo daba por
+**MIT**. **No lo es** — 34×404 en 17 grafías × 2 ramas. **Una aserción de tercero en dirección PERMISIVA,
+esta vez desde un artículo y no desde la API.**
+
+## 666. 🥇🥇 **«Población obligada» y «volumen de registros» son dos ejes, y esta KB los tenía pegados en uno — la nominación de la 86 traía la confusión dentro** — 2026-12-28, pasada 87
+
+La 86 nominó `prhost/fnrh-sdk` como *«un padrón de HUÉSPEDES, no de prestadores: población de clase ≥10⁶
+con endpoint»*, y lo llamó *«el candidato más barato de medir»*. **Se midió, y la frase mezcla dos
+poblaciones.**
+
+**La FNRH (*Ficha Nacional de Registro de Hóspedes*) no obliga al huésped: obliga al MEIO DE HOSPEDAGEM a
+cumplimentar la ficha.** ⇒ **La población OBLIGADA de la FNRH son los meios de hospedagem — 21.541
+inscritos en Cadastur según el Ministério do Turismo, clase 10⁴, el mismo orden que agencias (50.494) y
+guías (47.819).** La cifra ≥10⁶ que la nominación esperaba sería **el número de FICHAS**, que es **volumen
+de REGISTROS**.
+
+⇒ **La FNRH no mueve la tabla dos órdenes de magnitud: la deja donde estaba.** 🔑 **Y deja una distinción
+que hay que arrastrar a toda la serie: un padrón se dimensiona por OBLIGADOS, un sistema se dimensiona por
+REGISTROS, y confundirlos infla la oportunidad por el número de veces que cada obligado cumple.**
+⚠️ **El 21.541 es el recuento de INSCRITOS en Cadastur, luego es una COTA INFERIOR de los obligados por la
+FNRH: la obligación alcanza también al no inscrito. No se halló cifra de fichas del emisor.**
+
+## 667. **La huella monolingüe de la 86 se sostiene en la FORMA y se cae en la DIRECCIÓN: `endpoint` 173 contra `punto de acceso` 0** — 2026-12-28, pasada 87
+
+La 86 cerró (§653, obligación 14) que *«cuanto más PROPIO de esta KB es un concepto, más monolingüe es su
+huella»*, medido con `api pública` **27** contra `public api` **0** y `legible por máquina` **45** contra
+`machine readable` **0** — **los dos monolingües en CASTELLANO**. La sonda de esta pasada midió el concepto
+**más central de la KB ahora mismo**, el del `Patrón 102`:
+
+| concepto | castellano | inglés | portugués |
+|---|---:|---:|---:|
+| `punto de acceso` / **`endpoint`** / `ponto de acesso` | **0** | **173** | **0** |
+| `población obligada` / `obligated population` / `população obrigada` | **96** | 2 | **0** |
+| `padrón` / `registry` / `cadastro` | 378 | 91 | 4 |
+| `alojamiento` / `lodging` / `hospedagem` | 142 | 17 | 2 |
+| `agencia de viajes` / `travel agency` / `agentes de viagens` | 8 | 18 | **0** |
+
+⇒ **La forma se confirma, y con el reparto más extremo medido en esta KB: 173 a 0. Pero la dirección es
+falsa — `endpoint` es monolingüe en INGLÉS.** 📌 **Regla operativa: no se puede predecir EN QUÉ idioma vive
+la huella de un concepto propio, luego hay que sondar en TODOS los idiomas de trabajo siempre.**
+🔴 **Y el portugués está a 0 o 2 en seis conceptos de seis, con dos candidatos brasileños sobre la mesa:
+la sonda de la 86, que no lo llevaba, habría declarado vírgenes `hóspedes` y `cadastro` sin verlos.**
+**Esta pasada añade el ITALIANO a los idiomas rentables: `alloggiati`, `strutture ricettive` y
+`affitti brevi` fueron decisivos, y ninguno tiene equivalente útil en inglés ni en castellano.**
+
+## 668. **El homógrafo de tres letras y la ventaja de idioma INVERTIDA** — serie de ruido #27 — 2026-12-28, pasada 87
+
+**(a) Idioma, y el sello iba CONTRA la forma de la 86.** Precisión de página, nunca el ratio
+(obligación 10): `"short-term rental"` = **1.568 resultados, 20/20 de pertenencia**;
+`"alquiler de corta duración"` = **0 resultados**. **Gana el inglés, y por nocaut.** ⇒ **La ventaja del
+castellano que la 86 midió NO es del idioma: es del DOMINIO. Donde el vocabulario nace de un reglamento
+europeo, el término útil es el inglés; donde nace de un padrón latinoamericano, el castellano.**
+🔧 **Control positivo pegado, y resultó un hallazgo: `cadastur`, el nombre propio insignia de esta KB,
+tiene precisión de página 6/14 — 43 %.** **Hasta un nombre propio tiene suelo de ruido.**
+
+**(b) Obligación 72 — las 10 primeras filas por estrellas, antes del total.** `cin` **suelto devuelve
+222.697 repositorios y 0 de 10 de la cabecera son de turismo**: `cinetic` (15.018★), `cindy` (11.719★),
+`cinnamon` (5.699★), `Cinder`, `cinny`, `cinecode`, `Cinetry`, `cinematic-skill`, `cinatra`, `cinema-dna`.
+**100 % ajeno, contra el ≥80 % sellado.** En cambio `"codice identificativo nazionale"` da **0 pero
+limpio**. ⇒ 🔑 **Una sigla de tres letras no es un término de búsqueda: el índice la trata como prefijo y
+devuelve el vocabulario del cine entero.** **Es el `datatur` de la 86 otra vez, un orden de magnitud peor,
+y otra vez no hizo daño porque se le estaba mirando.**
+
+## 669. **Adopción por región, con el emisor pegado y sin promediar** — 2026-12-28, pasada 87
+
+| región | dato | emisor | aviso |
+|---|---|---|---|
+| **APAC** | **64 %** usa AI al planificar | Booking.com vía Skift (27-abr-2026) | **[proveedor]** |
+| **APAC** | **79 %** de empresas ya la usa, **97 %** planea | Expedia Group, *Future of APAC Travel 2026* | **[proveedor]** |
+| **APAC** | **≈63 %** probablemente la use en su próximo viaje | Agoda vía Web in Travel | **[proveedor]** |
+| **APAC** | **39 %** la usa para investigación | Phocuswright vía Web in Travel | 🔴 **contradice al 64 % y al 79 %** |
+| **EMEA** | **más de la mitad** ya usó AI para planificar (~22.000 adultos, 11 mercados) | Marriott Bonvoy, informe EMEA 2026 | **[proveedor]** |
+| **EMEA** | **sólo el 2 %** de directivos declara uso generalizado de AI agéntica | prensa sectorial | 🔑 **el contraste que importa** |
+| **EMEA** | frenos: privacidad **46 %**, coste **42 %**, integración con sistemas heredados **40 %** | encuesta sectorial | **[sin verificar]** |
+| **EMEA** | **158 M USD** captados por startups europeas de AI de viaje en 3T-2026 | Skift | **[sin verificar en primaria]** |
+| **North America** | uso de AI generativa en planificación **×3** entre 2023 y 2025 | Deloitte, *Travel Outlook 2026* | **[consultora]** |
+| **North America** | reservas referidas por AI **por debajo del 1–2 %** | Skift | **el dato que importa** |
+| **North America** | los agentes podrían reservar **15–50 %** de los billetes aéreos en dos años | Phocuswright 2026 | 🔴 **PRONÓSTICO de conferencia, no medición** |
+| **LATAM** | **89 %** declara familiaridad con AI, **la más alta del mundo** | estudio patrocinado por Booking.com | **[proveedor]** |
+| **LATAM** | Perú integró asistente AI en su plataforma OFICIAL | MINCETUR/PROMPERÚ (7-abr-2026) | **hecho verificable** |
+
+🔑 **La tensión que ordena todas las filas es la misma de la tendencia 1 de este fichero y esta pasada le
+pone su mejor contraste: «más de la mitad de los viajeros EMEA» contra «2 % de las empresas EMEA».**
+**La AI planifica y la empresa todavía no opera.** ⇒ **Para un encargo: el cuello no está en el modelo,
+está en la integración con el sistema heredado — que es exactamente el freno que el 40 % declara.**
+🔴 **Y por tercera región consecutiva se declara el hueco `G87-5`: no hay norma de AI específica de viaje
+en LATAM, APAC ni North America. El único hecho regulatorio duro de APAC es una multa ANTIMONOPOLIO de
+763 M USD a Trip.com Group, que no es de AI.**
+
+## 670. Marcador del sobre `87` — **11 aciertos · 3 refutadas**, y la refutada que más vale es la que convirtió un acierto de hecho en un patrón nuevo — 2026-12-28, pasada 87
+
+| predicción | veredicto | medición |
+|---|---|---|
+| **`87-P1(a)`** existe una categoría de Cadastur de clase ≤10³ | 🔴 **REFUTADA** | **El emisor no publica cifra nacional por categoría pequeña** (`G87-2`). El único desglose hallado es un boletín **ESTATAL de Goiás** (0 y 0): regional y viejo. ⚠️ **Se declara HUECO DE BÚSQUEDA, no prueba de inexistencia**, y **no se puntúa como acierto por no haber podido construir la celda.** |
+| **`87-P1(b)`** a endpoint constante NO habrá diferencial de código | ✅ **ACIERTO** | `acampamento turistico` **0** · `organizadora de eventos turismo` **0** · `parque tematico cadastro` **1** · `transportadora turistica` **1** · `casa de espetaculos` **1**, contra `cadastur` **14**. **Segunda confirmación de `86-P2`.** |
+| **`87-P2(a)`** el padrón de ≥10⁵ estará **SIN endpoint** | 🔴 **REFUTADA, y es la refutada más rentable de la pasada** | **La celda ≥10⁵ existe (694.287, BDSR) pero SÍ tiene endpoint**: cuatro datasets CSV/ZIP. **La cláusula literal cae.** 🔑 **Y de su caída sale el `Patrón 104`: lo que importa no es que haya endpoint, sino QUÉ SIRVE.** |
+| **`87-P2(b)`** el mecanismo: el obligado es un INMUEBLE, no un profesional | ✅ **ACIERTO** | **694.287 unidades de alojamiento contra 50.494 agencias (13,7×)**, y **las 87 pasadas anteriores sólo habían censado registros de PROFESIONAL** (10³–10⁴). **La serie tenía sesgo de selección, no un hueco.** |
+| **`87-P2(c)`** y seguirá sin código | ✅ **ACIERTO** | Las cuatro consultas del padrón a **0**; el único consumidor del dato **pinta un mapa de recuentos**. |
+| **`87-P3`** la población obligada de la FNRH es 10⁴–10⁵, no 10⁶ | ✅ **ACIERTO** | **21.541 meios de hospedagem** (Cadastur, Ministério do Turismo) — **clase 10⁴**. La nominación de la 86 confundía obligados con registros. |
+| **`87-P4`** presencia de endpoint por región | ✅ **ACIERTO**, *y sobrevive por cómo está redactado* | EMEA sin endpoint **nominativo**, NA sin ninguno, APAC hueco re-declarado, LATAM la única nominativa. 🔴 **Su falsador decía «una región sellada sin endpoint publica SU PADRÓN como dataset»; Italia publicó ESTADÍSTICA, no su padrón, luego el falsador no dispara.** |
+| **`87-P5(a)`** gana el inglés en precisión de página | ✅ **ACIERTO** | **20/20 contra 0 resultados.** Y **contra** la forma que la 86 había sellado. |
+| **`87-P5(b)`** `cin` suelto ≥80 % ajeno | ✅ **ACIERTO** | **222.697 resultados, 0/10 de turismo en la cabecera del ranking: 100 %.** |
+| **`87-P6`** ningún obligante publica artefacto **permisivo** de su propio padrón | ✅ **ACIERTO**, *y el casi-fallo es el hallazgo* | 🔑 **`MinisteroTurismo/OpenData` EXISTE** —*«Open Data del Ministero del Turismo»*— **y salva la predicción por las dos cláusulas a la vez: SIN FICHERO DE CONCESIÓN (4 grafías × 2 ramas) y último push 2025-01-07, hace casi dos años.** **El obligante sí publica; lo que no hace es conceder ni mantener.** |
+| **`87-P7`** rojo de instrumento por tabla transpuesta **o** puntero desfasado | 🔴 **REFUTADA** | **Hubo CUATRO rojos de instrumento (`87-D1`, `87-D2`, `87-D3`, `87-D4`) y NINGUNO de los dos mecanismos sellados.** 🔴 **Y el cuarto lo produjo la propia puerta de higiene acusando a una cabecera correcta — ni tabla transpuesta ni puntero.** **El puntero regional acertó 4 de 4.** Por la obligación 65, **acertar el hecho y fallar el mecanismo es fallar.** **Segunda pasada consecutiva que `P7` cae exactamente así.** |
+| **`87-P8`** los dominios italianos no serán alcanzables | ✅ **ACIERTO** | **403 `connect_rejected` en los dos**, más `www.dati.gov.it` y `data.europa.eu` con `ENOTFOUND`. 🔑 **Y el proxy confirma el mecanismo con sus propias palabras: *«this session's network settings don't allow this host»*.** |
+| **`87-P9(a)`** las cuatro regionales saturan | ✅ **ACIERTO** | **0 repositorios nuevos verificables de travel. NOVENA saturación regional consecutiva.** |
+| **`87-P9(b)`** las globales devuelven algo, de adyacencia | ✅ **ACIERTO**, *con su cláusula de adyacencia demasiado pesimista* | **Cuatro MIT nuevos y REALMENTE de viaje**: `alibaba-flyai/flyai-skill` (**1.320★**), `Danceiny/gotry` (281★), `zero-to-mastery/travel-guide` (120★), `virajmishra1/wander-agent` (11★). **Entraron.** OpenHands/MetaGPT/Browser-Use/OpenClaw quedaron fuera por adyacencia. |
+
+🔑 ***!!! **11 DE 14 NO ES LO QUE HAY QUE LEER.** Lo que hay que leer es esto: **`87-P2(a)` y `87-P4` se
+puntúan DISTINTO SOBRE EL MISMO HECHO MEDIDO**, porque una decía «SIN endpoint» a secas y la otra tenía el
+falsador redactado sobre «publica SU PADRÓN como dataset». **El mismo dato mata a una y deja viva a la
+otra por la redacción del falsador, no por el mundo.** ⇒ **Un falsador estrecho no protege una predicción:
+la vuelve impuntuable. Séllese el falsador tan ancho como la afirmación.*** !!!***
+
+## 671. ✅ Higiene de la pasada 87 — **cuatro defectos, TRES de la misma familia, y el instrumento nuevo cazó el primero en su PRIMERA ejecución** — 2026-12-28, pasada 87
+
+- ✅🔴 **`87-D1` — EL ARREGLO DE `86-D2` NO ERA ESTRUCTURAL, ERA UN UMBRAL SIN ESTRENAR; Y LO IMPRIMIÓ EL
+  AUTOTEST DE LA OBLIGACIÓN 70 EN SU PRIMERA EJECUCIÓN, ANTES DE TOCAR LA RED.** La 86 corrigió la
+  confusión GPL-3.0 → AGPL-3.0 *«resolviendo la familia GPL por el TÍTULO»*, y el título estaba
+  implementado como **`t[:200]`: doscientos caracteres de TEXTO CORRIDO.** Eso funciona con el cuerpo
+  **real** de GPL-3.0 —donde la cláusula 13, que cita literalmente a la AGPL, cae miles de caracteres más
+  allá— **y falla con cualquier GPL-3.0 corta, resumida o con encabezado propio.** ⇒ **Corregido a lo que
+  un título es: las dos primeras líneas no vacías.** **Autotest: 18 familias + 3 casos inversos, VERDE, y
+  el lector sale con código 1 antes de la red si una sola falla.** 🔑 ***!!! **La obligación 70 —un
+  instrumento sin un caso de prueba por familia no está verificado, está SIN ESTRENAR— se pagó en el
+  primer minuto de su primera aplicación, y lo que cazó fue el arreglo de la pasada anterior.*** !!!***
+- 🔴 **`87-D2` — «EL BLOQUE DE UNA REGIÓN ACABA EN LA SIGUIENTE CABECERA DE NIVEL ≤ 3» ES FALSO, Y LAS
+  CUATRO SECCIONES REGIONALES SE ESCRIBIERON A MITAD DE REGIÓN.** Cada bloque regional **contiene** una
+  `### Añadido pasada NN — <Región>` por pasada, **como HERMANA**. El límite medido cayó **503 líneas
+  dentro** del bloque de North America. **Revertido con `git checkout` y corregido**: el límite es **la
+  siguiente cabecera de REGIÓN**, o la siguiente de nivel 2 para LATAM. ⚠️ **No lo cazó un control: lo cazó
+  una verificación hecha DESPUÉS de escribir.** **Es la familia que esta flota arrastra —un instrumento más
+  estrecho que su pregunta devuelve un veredicto y no un error— y es su cuarta aparición seguida.**
+- 🔴 **`87-D3` — CUATRO FRASES DEMASIADO ESPECÍFICAS PRODUJERON UN «CERO REPOSITORIOS» QUE ERA FALSO, Y
+  ESTUVO ESCRITO EN TRES FICHEROS ANTES DE CORREGIRSE.** `codice identificativo nazionale`,
+  `banca dati strutture ricettive`, `bdsr ministero turismo` y `CIN affitti brevi` dan **0, 0, 0 y 1** —
+  pero el **token desnudo del sector** da **`affitti brevi` 44** y **`strutture ricettive` 33**, y ahí
+  dentro está **[`nicolarigolli/affitti-brevi-italia`](https://github.com/nicolarigolli/affitti-brevi-italia),
+  MIT leído al cuerpo, que SÍ consume los datos del BDSR.** 🔴 **Es el TERCER caso de esta KB: la 76 ya
+  midió `schedina alloggiati` 0 contra `alloggiati` 28 y escribió la lección en
+  `intel/market.md:6394`.** ⚠️ **Lo cazó la comprobación de `87-P6`, que buscaba otra cosa.**
+  **Corregido en `agents/top.md`, `repos/foundations.md`, `verticals/solutions.md`, `compose/patterns.md`
+  e `intel/market.md` antes de publicar.** 🔑 **Y la corrección MEJORA el hallazgo: el único consumidor del
+  BDSR dibuja un MAPA DE RECUENTOS, que es exactamente lo que el `Patrón 104` predice que se puede
+  construir sobre estadística. La excepción confirma la regla en vez de romperla.**
+- 🔴 **`87-D4` — LA PROPIA PUERTA DE HIGIENE ACUSÓ A LA CABECERA DE TABLA QUE ESTA MISMA PASADA ACABABA DE
+  ESCRIBIR, CON SEIS FILAS DE DATOS DEBAJO.** El detector de «cabecera compilada como dato» marcaba **toda
+  fila cuyas celdas fueran rótulos** — y eso es **la cabecera normal de cualquier tabla Markdown**: dio
+  **142 sospechosas, 141 preexistentes y 1 nueva**, y la nueva era `agents/top.md:6482`,
+  `| agente | repo | concesión (leída del cuerpo) | ★ | último push | ... |`, perfectamente formada.
+  🔑 **La pregunta de la flota no es «¿hay una fila de rótulos?» sino «¿hay una fila de rótulos QUE NADIE
+  USA COMO CABECERA?»** —sin separador y sin datos debajo—, **que es la que se compila como una entidad
+  llamada «nombre».** **Corregido exigiendo separador inmediato Y una fila de datos que no sea otra
+  cabecera: las 142 bajan a 0 y las tres tablas transpuestas de `86-D5` tampoco disparan.**
+  ⚠️ **Tercer defecto de la misma familia en esta pasada —`87-D2`, `87-D3` y éste— y la familia es la que
+  la 86 ya nombró: UN INSTRUMENTO QUE NO ES SU PREGUNTA DEVUELVE UN VEREDICTO Y NO UN ERROR.**
+  🔴 **Y el agravante: la 86 heredó este detector como heurística con tres excepciones impresas, y el fallo
+  no estaba en las excepciones sino en el criterio.**
+- ✅ **CASI-DEFECTO QUE SÍ CAZÓ UN CONTROL:** el control inventado `zzz-noexiste/control-inventado-87`
+  devolvió **el 422 idéntico** al de un repositorio vivo (§665). **Sin ese control, «el índice no lo tiene»
+  se habría escrito como «no existe».**
+- 📌 **Lo que esta pasada hizo bien y conviene repetir: el control positivo PEGADO A CADA CERO, no uno al
+  final.** Cada cero de este fichero lleva su positivo al lado y en el mismo país: `alloggiati web` **15**
+  pegado al cero del CIN, `cadastur` **14** pegado a los ceros de las categorías, `alloggiati` **28**
+  pegado a `codice identificativo nazionale` **0**. **Ninguno de esos ceros puede confundirse con un fallo
+  de lector.**
+
+## 672. Obligaciones de método que hereda la pasada 88 — 2026-12-28, pasada 87
+
+1. 🔧🔧🔧 **LA PREGUNTA DE DILIGENCIA ES «¿EL ENDPOINT SIRVE EL PADRÓN O ESTADÍSTICA SOBRE EL PADRÓN?»**
+   (nueva, 74; `Patrón 104`, de Italia 694.287 con dataset y sin ecosistema). **Sustituye a la
+   obligación 71, que se queda corta.** **Permanente.**
+2. 🔧🔧🔧 **NO SE DIMENSIONA LA OPORTUNIDAD DE INTEGRACIÓN POR EL NÚMERO DE OBLIGADOS** (nueva, 75; 694.287
+   contra 1.624 dan el mismo cero, factor 427). **Permanente.**
+3. 🔧🔧🔧 **UN FALSADOR SE REDACTA TAN ANCHO COMO SU AFIRMACIÓN** (nueva, 76; `87-P2(a)` y `87-P4` se
+   puntuaron distinto sobre el MISMO hecho por la redacción del falsador). **Permanente.**
+4. 🔧🔧🔧 **ANTES DE PUBLICAR UN CERO, MÍDASE EL TOKEN DESNUDO DEL SECTOR** (nueva, 77; `87-D3`, tercera
+   vez en esta KB — `schedina alloggiati` 0 contra `alloggiati` 28 ya lo enseñó en la 76). **Un cero de
+   frase específica NO es un cero de mercado.** **Permanente.**
+5. 🔧🔧🔧 **`search/repositories` NO PUEDE SOSTENER UNA AFIRMACIÓN DE AUSENCIA** (nueva, 78; §665: el 422 de
+   un repo vivo es idéntico al de uno inventado, y el propio mensaje declara la confusión). **Toda
+   existencia se resuelve con `git ls-remote`.** **Permanente.**
+6. 🔧🔧 **UN INSTRUMENTO SIN UN CASO DE PRUEBA POR FAMILIA NO ESTÁ VERIFICADO, ESTÁ SIN ESTRENAR**
+   (heredada 3 / obligación 70, **cumplida y RENTABLE EN SU PRIMERA EJECUCIÓN**: cazó `87-D1`, que era el
+   arreglo de la 86). **Y el autotest va DENTRO del instrumento y sale con código 1.** **Permanente.**
+7. 🔧🔧 **UNA OBLIGACIÓN ESCRITA EN PROSA NO CAMBIA UN INSTRUMENTO: HAY QUE EDITAR EL INSTRUMENTO**
+   (heredada 2 / obligación 69, **cumplida dos veces**: el autotest y el control positivo por eje).
+   **Permanente.**
+8. 🔧🔧 **EL CONTROL POSITIVO VA PEGADO A CADA CERO, NO UNA VEZ AL FINAL** (heredada 7 / obligación 63,
+   **cumplida y endurecida otra vez**: la sonda sale con código 1 **POR EJE**, no globalmente — la 86 tenía
+   los cuatro positivos en una sola bolsa). **Permanente.**
+9. 🔧🔧 **LA VIRGINIDAD SE MIDE EN TODOS LOS IDIOMAS DE TRABAJO, NO EN DOS** (heredada 14 / obligación 10,
+   **cumplida y CORREGIDA**: la forma monolingüe se confirma con 173 a 0, pero **la dirección no es
+   predecible** — `endpoint` vive en inglés. **Esta pasada añadió el portugués y descubrió que el italiano
+   era imprescindible.**) **Permanente.**
+10. 🔧🔧 **TODA CIFRA DE POBLACIÓN OBLIGADA SE PUBLICA CON EL PROGRAMA QUE LA EMITE** (heredada 9,
+    **cumplida**: «BDSR del Ministero del Turismo», «Cadastur del Ministério do Turismo», no «Italia» y
+    «Brasil»). **Y se distingue OBLIGADOS de REGISTROS** (§666, nuevo). **Permanente.**
+11. 🔧🔧 **UNA COTA SE PUBLICA CON SU PRECISIÓN DE PÁGINA, NUNCA CON SU RATIO** (heredada 10, **cumplida**:
+    `"short-term rental"` 20/20, `cin` 0/10, `cadastur` 6/14). **Permanente.**
+12. 🔧🔧 **ANTE UN TÉRMINO EN INGLÉS O UNA SIGLA, LÉANSE LAS 10 PRIMERAS FILAS POR ESTRELLAS ANTES DE USAR
+    EL TOTAL** (heredada 5 / obligación 72, **cumplida y pagada**: `cin` = 222.697 y **0/10**).
+    **Permanente.**
+13. 🔧 **`git ls-remote` PARA TODA EXISTENCIA, NUNCA `curl -sI`** (heredada 12, **cumplida 12/12 + 3
+    controles muertos**; `curl -sI` sigue dando 403, **decimoctava pasada**). **Permanente.**
+14. 🔧 **UNA GUARDA DE IDEMPOTENCIA BUSCA LA CABECERA QUE SE ESCRIBE, NUNCA EL NOMBRE DE LA PASADA**
+    (heredada 13, **cumplida y MEDIDA otra vez**: la cadena `pasada 87` aparecía **1 vez** en
+    `intel/market.md` antes de insertar nada, puesta por la 86 al nombrar a su sucesora ⇒ **habría dado
+    falso positivo de «ya insertado»**). **Permanente.**
+15. 🔧 **LA HUELLA SE TOMA DEL CUERPO, NUNCA DEL FICHERO** (heredada 8, **cumplida y RENTABLE por tercera
+    vez**: cuatro cuerpos MIT idénticos de **1.032 B** en ficheros de **1.069, 1.070, 1.072 y 1.073 B**;
+    `69539425723b` llega a **n=18**). **Permanente.**
+16. 🔧 **EL LÍMITE DE UN BLOQUE REGIONAL ES LA SIGUIENTE CABECERA DE REGIÓN, NO LA SIGUIENTE DE NIVEL ≤ 3**
+    (nueva, 79; `87-D2`). **Y las fronteras se miden AL CERRAR, después de insertar** (que es lo que hizo
+    que el puntero de la 86 acertara 4 de 4). **Permanente.**
+
+🎯 **NOMINACIÓN PARA LA PASADA 88 — PONER A PRUEBA EL COROLARIO FLUJO/STOCK CONTRA UN FLUJO QUE EMPEZÓ
+HACE SIETE MESES, EN LA REGIÓN DONDE EL STOCK DIO CERO.**
+
+**Por qué ésta.** El `Patrón 104` y su corolario (§664) son lo mejor que deja esta pasada **y están
+construidos sobre obligaciones de flujo que llevan AÑOS en vigor** (Alloggiati, SES.HOSPEDAJES). **Eso los
+hace compatibles con una explicación alternativa que esta pasada NO descartó: que el código no siga al
+flujo, sino simplemente a la ANTIGÜEDAD de la obligación.** Un flujo nuevo separa las dos.
+
+**Pregunta falsable: ¿ha aparecido código abierto sobre el deber de transmisión del Reglamento (UE)
+2024/1028 —aplicable desde el 2026-05-20, transmisión MENSUAL a la autoridad, TRIMESTRAL para plataformas
+pequeñas— en los siete meses que lleva en vigor?** 📌 **Es la comparación que mantiene la REGIÓN y el
+SECTOR constantes (EMEA, alojamiento) y varía la FORMA de la obligación (flujo contra stock) Y su
+ANTIGÜEDAD.** Si hay código, el corolario se refuerza y además se data; **si no lo hay, la variable podría
+ser la antigüedad y no la forma, y hay que decirlo.**
+
+Candidatos que esta pasada deja **medidos y nombrados, no supuestos**: **(a)** el propio `2024/1028`
+—**23 menciones en esta KB y CERO cabeceras en 87 pasadas**, el reglamento mejor citado y nunca
+titulado—; **(b)** los **puntos de entrada digital únicos** que el Reglamento obliga a crear en cada Estado
+miembro, que son **endpoints por mandato** y por tanto el primer sitio donde buscar; **(c)**
+[`nicolarigolli/affitti-brevi-italia`](https://github.com/nicolarigolli/affitti-brevi-italia) (**MIT**),
+que **ya descarga a diario el dato del Ministero y fabrica el histórico que el emisor no guarda** — el
+candidato más barato y el único consumidor conocido del BDSR; **(d)** el **token desnudo** `affitti brevi`
+(**44**) y `strutture ricettive` (**33**), **sin tocar**, donde `87-D3` demostró que vive lo que las
+frases específicas no ven.
+
+⚠️ **Virginidad: MÍDASE CONTRA `git show HEAD:` Y EN TODOS LOS IDIOMAS DE TRABAJO** (obligación 9), **que
+desde esta pasada incluyen el ITALIANO**, **y huéllese el CUERPO** (obligación 15). 🔴 **La tabla de sondas
+se deja DELIBERADAMENTE SIN MEDIR.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** lo heredado de la 74–86, **y nuevo de la 87: la cifra del BDSR
+  (694.287 / 621.262 / 11.173, con su serie de tres puntos)**, **el reparto por categoría de Cadastur
+  (50.494 · 47.819 · 23.624 · 21.541 · 16.200) y el total de >200.000**, **los 21.541 meios de hospedagem
+  como población obligada de la FNRH**, **la precisión de página de `"short-term rental"` (20/20), de
+  `cin` (0/10) y de `cadastur` (6/14)**, **el 422 idéntico del índice**, y **la huella MIT de cuerpo
+  `69539425723b` ahora con n=18**.
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `codice identificativo nazionale`,
+  `banca dati strutture ricettive`, `bdsr ministero turismo`, `cin` (222.697 y 0/10 — inservible),
+  `acampamento turistico`, `organizadora de eventos turismo`, `casa de espetaculos`**.
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G87-1` a `G87-8` en `intel/market.md`.
+- 🔴 **DEUDA DE FUENTE PRIMARIA: DECIMOCUARTA PASADA, CON CUATRO DOMINIOS NUEVOS** —
+  `bdsr.ministeroturismo.gov.it`, `www.ministeroturismo.gov.it`, `www.dati.gov.it`, `data.europa.eu`.
+  🔑 **Y esta vez el proxy nombró el mecanismo por escrito: *«this session's network settings don't allow
+  this host»*, que es la confirmación explícita de lo que `86-P8` compró al caer.**
+  **No es retirable sin que el propietario del entorno permita esos hosts.**
+- 🔴 **DEUDA DE EJECUCIÓN: VIGÉSIMA PASADA.** No se prometió y no se intentó.
+- 🔴 **`gmilano/travel-kb` SIGUE SIN LICENCIA PROPIA.** El repositorio publica decenas de miles de filas
+  bajo ninguna concesión. **Bloqueo nombrado, decisión del propietario.**

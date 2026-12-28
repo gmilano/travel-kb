@@ -14,6 +14,25 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 87: **la población más grande del censo tiene cero agentes**, y el ecosistema sigue al GRANO del endpoint, no a su presencia
+
+**Esta pasada separó el endpoint de la población** (nominación de la 86) y la capa de agentes es donde se
+ve más crudo: **694.287 estructuras obligadas en Italia —la mayor población de obligados medida en 87
+pasadas— y CERO agentes.** Contra **1.624 obligados de ATOL, también cero.** Una población **427 veces
+mayor** da **el mismo cero**. ⇒ **La población no fabrica capa de agentes.**
+
+| agente / skill | concesión (cuerpo) | ★ | estado | qué es |
+|---|---|---:|---|---|
+| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** (huella `69539425723b`) | **1.320** | ✅ vivo, push 2026-11-30 | **Skill de vuelos, hoteles, atracciones y espectáculos sobre Fliggy.** El artefacto de viaje con más estrellas de seis pasadas de consultas globales. |
+| [`Danceiny/gotry`](https://github.com/Danceiny/gotry) | ✅ **MIT** (ídem) | 281 | ✅ **push de AYER** (2026-12-27) | Agente de viaje en TypeScript, distribuido como plugin. |
+| [`zero-to-mastery/travel-guide`](https://github.com/zero-to-mastery/travel-guide) | ✅ **MIT** (ídem) | 120 | ✅ vivo, push 2026-12-24 | Actividades en destino; proyecto de comunidad educativa. |
+| [`virajmishra1/wander-agent`](https://github.com/virajmishra1/wander-agent) | ✅ **MIT** (ídem) | 11 | ✅ vivo, push 2026-10-04 | Agente MCP con **66 herramientas**: vuelos, hoteles, visados, puntos y millas. |
+| [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **SIN CONCESIÓN** (33×404) | 36 | ✅ vivo, push 2026-04-02 | Optimización de planes con patrón *autoresearch*. **No tocable.** |
+| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | 🔴 **SIN CONCESIÓN** (34×404) | *(no legible)* | ✅ **vivo**, pero **422 en el índice** | Asistente personal de viaje sobre Fliggy MCP. **Anunciado como MIT por su fuente; el cuerpo lo desmiente.** |
+
+🔴 **Y un repositorio que un agregador sirve y NO EXISTE: `pydevcasts/travelai`.** Segunda pasada seguida.
+
+
 ## 2026-12-28 — pasada 86: el padrón con API produce agentes, el padrón sin API produce **cero**, y se prueba con **tres países de UNA región**
 
 **Lo nuevo de esta semana, verificado hoy** (`git ls-remote` + concesión **leída del fichero**, 17 grafías

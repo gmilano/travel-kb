@@ -13,6 +13,41 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 87: **no es si el padrón tiene endpoint, es QUÉ SIRVE el endpoint** — Italia publica dato abierto de su padrón y produce cero código
+
+**El hallazgo de infraestructura de esta pasada no es un repositorio: es una distinción que ningún
+checklist de diligencia de esta KB tenía.** El padrón italiano de alojamiento (**BDSR**, 694.287
+estructuras) **SÍ publica dato abierto** —cuatro conjuntos del Ministero del Turismo en el portal
+nacional y en el europeo— **y tiene CERO repositorios**. Lo que publica son **recuentos agregados por
+región, provincia y área territorial**: *cuántas* estructuras hay y *cuántos* CIN se emitieron. **No
+publica el padrón: publica estadística SOBRE el padrón.** ⇒ **Un dataset agregado pasa cualquier casilla
+de «¿tiene datos abiertos?» y no sostiene una sola integración.**
+
+**La comparación que lo prueba, con el país y la población obligada CONSTANTES:**
+
+| obligación italiana | qué sirve el canal | repos |
+|---|---|---:|
+| **Alloggiati Web** (Polizia di Stato) — transmitir los datos de cada huésped | **fichero descargable + envío programático**; `alloggiatiweb.poliziadistato.it` sirve los CSV de referencia | **28** (`alloggiati`) · **15** (`alloggiati web`) |
+| **CIN / BDSR** (Ministero del Turismo) — estar inscrito y exhibir el código | **sólo recuentos agregados** por territorio | **0** |
+
+**Las MISMAS estructuras ricettive están obligadas por las dos.** Mismo país, misma región, misma
+población. **Lo único que cambia es qué sirve el canal — y el código entero está de un solo lado.**
+
+### Repos nuevos verificados (concesión leída del CUERPO, 17 grafías × 2 ramas)
+
+| repo | concesión | ★ | push | qué aporta al sustrato |
+|---|---|---:|---|---|
+| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** (cuerpo 1.032 B) | **1.320** | 2026-11-30 | Capa de búsqueda y reserva empaquetada como skill reutilizable. |
+| [`Danceiny/gotry`](https://github.com/Danceiny/gotry) | ✅ **MIT** (ídem) | 281 | **2026-12-27** | Agente de viaje en TypeScript como plugin. |
+| [`zero-to-mastery/travel-guide`](https://github.com/zero-to-mastery/travel-guide) | ✅ **MIT** (ídem) | 120 | 2026-12-24 | Sustrato de UI de destino/actividades. |
+| [`lob3l/DatiAlloggiatiWeb`](https://github.com/lob3l/DatiAlloggiatiWeb) | *(no leída esta pasada)* | 0 | — | 🔑 **Versión JSON de los datos de referencia de AlloggiatiWeb.** **Que exista prueba que el canal oficial NO los sirve en JSON** — el trabajo de un tercero es la medida de lo que falta. |
+| [`darkrei08/cron-alloggiati-web`](https://github.com/darkrei08/cron-alloggiati-web) *(+5 repos hermanos)* | 🔴 **AGPL-3.0** (por la API, no leída al cuerpo esta pasada) | 0 | — | Superproyecto de archivo de recibos de Alloggiati: backend Laravel, worker Python, CLI, GUI e infra. **Seis repositorios de UNA persona sobre una obligación de FLUJO — y ninguno sobre la de inscripción.** |
+| [`nicolarigolli/affitti-brevi-italia`](https://github.com/nicolarigolli/affitti-brevi-italia) | ✅ **MIT** (leída al cuerpo) | 0 | — | 🥇 **EL ÚNICO CONSUMIDOR CONOCIDO DEL BDSR.** *«Atlante affitti brevi»*: mapa por **comune** de las unidades registradas, con corte **con CIN / sin CIN**, cruzado con ISTAT. **GitHub Actions descarga el dato del Ministero cada día y guarda instantánea cuando cambia** ⇒ **fabrica el histórico que el emisor no guarda.** 🔴 **Y pinta recuentos: no integra, porque no hay nada con qué integrar.** |
+| [`MinisteroTurismo/OpenData`](https://github.com/MinisteroTurismo/OpenData) | 🔴 **SIN FICHERO DE CONCESIÓN** (4 grafías × 2 ramas) | 0 | 🔴 **último push 2025-01-07** | **El propio obligante tiene repositorio de open data** — y **no concede nada y lleva casi dos años parado**. 🔑 **Salva `87-P6` por sus dos cláusulas: ni permisivo ni reciente.** |
+
+🔴 **`pydevcasts/travelai`, servido por un agregador como proyecto vivo, NO EXISTE** (`git ls-remote`).
+
+
 ## 2026-12-28 — pasada 86: **el país abierto no hace legible al padrón** — Dinamarca y Países Bajos lo demuestran con su propio dato abierto al lado
 
 **La medición que rompe la lectura cómoda de la pasada 85.** La 85 cerró diciendo que lo que fabrica

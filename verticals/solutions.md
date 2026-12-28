@@ -3818,3 +3818,42 @@ porque allí no hay primer eslabón.**
   `dados.gov.br` y `www.datatur.sectur.gob.mx` **son inalcanzables desde este entorno por política de red**
   (`G86-5`), que **no es inexistencia**. **El carácter «dataset» de Colombia y «buscador» de México se
   afirma por documentación secundaria consistente, no por lectura directa del sitio.**
+
+## El vertical del padrón de inmueble: por SEXTA pasada no hay «Odoo» de esto — y esta vez se sabe que el producto existe, pero del lado del FLUJO (2026-12-28, pasada 87)
+
+**Sexta pasada consecutiva sin un producto vertical del padrón de obligados del viaje.** Pero esta pasada
+cambia el signo de ese cero: **no es que no haya producto; es que el producto está todo del lado de la
+obligación de TRANSMITIR y nada del lado de la obligación de ESTAR INSCRITO.**
+
+| obligación | qué pide al obligado | ¿hay producto abierto? |
+|---|---|---|
+| **Alloggiati Web** (Polizia di Stato, Italia) — transmisión de datos de huésped | **recurrente**: cada huésped, cada día | ✅ **Sí: 28 repositorios.** Un solo autor publica **seis** (`darkrei08/cron-alloggiati-web` + backend Laravel + worker Python + CLI + GUI Vue + infra Docker Compose), y otro publica la **versión JSON de los datos de referencia** (`lob3l/DatiAlloggiatiWeb`) |
+| **SES.HOSPEDAJES** (MIR, España) — comunicación de viajeros | **recurrente** | ✅ **Sí: 33 repositorios** (el valor más alto medido en esta familia) |
+| **Meldeschein** (Alemania) — parte de alojamiento | **recurrente** | 🟡 **4** |
+| **CIN / BDSR** (Ministero del Turismo, Italia) — inscripción y exhibición del código | **única**: una vez y ya | 🔴 **1, y no es un producto: es un MAPA** ([`nicolarigolli/affitti-brevi-italia`](https://github.com/nicolarigolli/affitti-brevi-italia), **MIT leído al cuerpo**). Las cuatro consultas del padrón dan **0**; el sector entero da **44** y ninguno toca el trámite |
+| **ATOL** (CAA, Reino Unido) — licencia de garantía | **única** (renovación anual) | 🔴 **0** |
+| **Cadastur** (Ministério do Turismo, Brasil) — inscripción | **única** (renovación) | 🟡 **14**, y son **extractores del padrón**, no gestores del trámite |
+
+🔑 **La celda de PRODUCTO no está vacía por el tamaño del mercado: está vacía donde la obligación se cumple
+UNA VEZ.** Nadie compra un producto para hacer un trámite que hará una vez; se compra para un deber que
+vuelve cada día. ⇒ **Para un encargo: el vertical se cotiza contra la obligación RECURRENTE, y la
+inscripción se trata como un dato de alta, no como un producto.** 📌 **Esta KB ya había escrito la
+conclusión en prosa para España —*«Construir contra la obligación de transmisión, no contra el
+registro»*, `intel/market.md:4218`— y nunca la había conectado con el conteo de repositorios. Ahora los
+dos lados están medidos y pegados.**
+
+### Plataformas reales sobre las que un estudio puede construir, con su concesión
+
+🔴 **Ninguna de estas es un «Odoo del padrón de viaje»: ese producto sigue sin existir.** Son sustratos
+adyacentes que ya tienen el verbo que falta.
+
+| plataforma | concesión | qué resuelve ya | lo que habría que añadir |
+|---|---|---|---|
+| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** (cuerpo leído) | Búsqueda y reserva de vuelo, hotel, atracción y espectáculo como skill instalable | La capa de cumplimiento: nada de padrón ni de transmisión |
+| [`darkrei08/cron-alloggiati-web`](https://github.com/darkrei08/cron-alloggiati-web) *(6 repos)* | 🔴 **AGPL-3.0** *(por la API; no leída al cuerpo esta pasada)* | **Archivo y recuperación autorizada de recibos de Alloggiati**: el flujo completo, con contratos, worker y CLI | 🔴 **La AGPL lo hace inservible como base de producto cerrado** — es referencia de diseño, no cimiento |
+| [`lob3l/DatiAlloggiatiWeb`](https://github.com/lob3l/DatiAlloggiatiWeb) | *(no leída)* | **Los datos de referencia de AlloggiatiWeb en JSON** | Mantenimiento: es una foto fechada, no un servicio |
+| [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | 🔴 **SIN CONCESIÓN** | Cliente tipado de la **API FNRH** del MinTur brasileño | **Todo: no se puede usar.** Séptima pasada que se dice, y sigue siendo el que más falta hace |
+| [`rsornellas/cadastur-to-csv`](https://github.com/rsornellas/cadastur-to-csv) | ✅ **MIT** | Extracción del padrón brasileño a CSV | El resto del trámite |
+
+🔴 **Y la pieza que un encargo italiano pediría primero —un cliente del BDSR— NO EXISTE en ninguna
+concesión, porque no hay nada a lo que un cliente se pueda conectar.**

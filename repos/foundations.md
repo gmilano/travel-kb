@@ -6543,3 +6543,76 @@ pasada publica el control positivo **pegado a cada cero** y no una sola vez al f
 `zzyzx inexistente qqq` = **0**. 🔴 **Y un `422` de una consulta `org:` significa «no existe O no es
 visible», luego acota y no prueba** — por eso la ausencia de `org:mincit`, `org:MinTur` y `org:sectur` se
 publica contra `user:govbr` = **17** y `org:alphagov travel` = **4**, que sí responden.
+
+## El sustrato del padrón de inmueble: **el grano del endpoint, no su existencia** — y los dos lados de una misma obligación italiana (2026-12-28, pasada 87)
+
+**La pregunta de diligencia que esta KB llevaba usando era insuficiente.** La obligación 71, heredada de la
+86, decía: *«¿este registro tiene endpoint?», nunca «¿este país publica datos abiertos?»*. Esta pasada la
+estrelló contra el padrón de alojamiento italiano y **la pregunta sigue sin bastar**, porque **el BDSR
+italiano tiene endpoint y produce cero código**. ⇒ **La pregunta correcta es: «¿el endpoint sirve EL
+PADRÓN, o ESTADÍSTICA SOBRE el padrón?»** Ver `Patrón 104`.
+
+### Lo que hay que tener para construir sobre un padrón de obligados — versión corregida
+
+| paso de diligencia | pregunta | lo que pasó en Italia |
+|---|---|---|
+| 1 | ¿Existe la obligación y es exigible? | ✅ **CIN**, art. 13-ter del **DL 145/2023**; registro abierto 2024-09-01, obligación plena 2025-01-01 |
+| 2 | ¿Cuántos obligados hay, y lo dice el emisor? | ✅ **694.287 estructuras registradas y 621.262 CIN emitidos** (Banca Dati Strutture Ricettive del **Ministero del Turismo**, actualización del **2026-01-14**; 11.173 posiciones en verificación administrativa) |
+| 3 | ¿Hay endpoint? | 🟡 **SÍ, y es el que engaña**: cuatro conjuntos del Ministero en el portal nacional y en el europeo, con distribuciones **CSV/ZIP** |
+| **4 (NUEVO)** | **¿El endpoint sirve el PADRÓN o ESTADÍSTICA SOBRE el padrón?** | 🔴 **Estadística.** Recuentos por **región, provincia y área territorial**: *cuántas* estructuras y *cuántos* CIN. **No hay lista nominativa ni API.** |
+| 5 | ¿Hay ecosistema? | 🔴 **Casi cero, y hay que decirlo con precisión.** Las frases del padrón dan **0** (`codice identificativo nazionale`, `banca dati strutture ricettive`, `bdsr ministero turismo`) y `CIN affitti brevi` **1**. 🔴 **Pero el token desnudo del SECTOR da `affitti brevi` 44 y `strutture ricettive` 33**, y ahí dentro hay **un (1) consumidor real del BDSR**: [`nicolarigolli/affitti-brevi-italia`](https://github.com/nicolarigolli/affitti-brevi-italia), **MIT leído al cuerpo** — y **es un MAPA de recuentos, no una integración** |
+| 6 | ¿Y el propio obligante publica algo? | 🟡 **Sí, y no sirve**: [`MinisteroTurismo/OpenData`](https://github.com/MinisteroTurismo/OpenData), *«Open Data del Ministero del Turismo»*, **0★**, **SIN FICHERO DE CONCESIÓN** (probado en 4 grafías × 2 ramas) y **último push 2025-01-07, hace casi dos años** |
+
+🔧 **Control positivo PEGADO a esos ceros** (obligación 7, no uno al final): **en el MISMO país y sobre las
+MISMAS estructuras obligadas**, `alloggiati web` = **15** y `alloggiati` = **28**. **Los ceros son del
+padrón, no del lector.** Control negativo inventado con la misma forma de consulta: `zzqqxy padron
+inexistente 87` = **0**.
+
+### La serie de población obligada, reordenada por lo que de verdad la ordena
+
+**Todas las cifras llevan pegado el programa que las emite** (obligación 9). **Ninguna se promedia.**
+
+| padrón (emisor) | obligados | grano del canal | repos |
+|---|---:|---|---:|
+| **BDSR / CIN** (Ministero del Turismo, Italia) | **694.287 estructuras** | 🔴 **agregado** | **0** |
+| **Cadastur** (Ministério do Turismo, Brasil) | **>200.000 registros** (oct-2026; 187,6 mil en oct-2025, **+7 %**) | ✅ **nominativo** (dados.gov.br, desde 2008) | **14** |
+| **RNT** (MinCIT/Confecámaras, Colombia) | *(medido por la 86)* | ✅ **nominativo** (Socrata) | **6** |
+| **RNT** (SECTUR, México) | **+28.000 PST** | 🔴 **sin canal legible** | **0** |
+| **ATOL** (CAA, Reino Unido) | **1.624 titulares** | 🔴 **sin canal legible** | **0** |
+
+🔑 **Léase la primera fila contra la última: 694.287 contra 1.624 es un factor de 427, y las dos dan CERO.**
+**La población no ordena nada.** Lo que ordena es la columna del medio.
+
+### Las categorías obligadas de Cadastur — el endpoint CONSTANTE y la población VARIABLE
+
+**Comparación construida según la obligación 68** (una constante mantenida, no una excepción buscada).
+**Fuente de las cifras: Ministério do Turismo vía prensa sectorial brasileña, oct-2026.**
+
+| categoría obligada de Cadastur | inscritos | repos dirigidos a la categoría |
+|---|---:|---:|
+| agencias de turismo | **50.494** | *(medido por la 85)* |
+| guías de turismo | **47.819** | **0** *(medido por la 86: `cadastur guia` 3, ninguno de la categoría)* |
+| restaurantes, cafeterías, bares y similares | **23.624** | — |
+| **meios de hospedagem** | **21.541** | — |
+| transportadoras turísticas | **16.200** | **1** |
+| parques temáticos *(obligatoria)* | *(sin cifra nacional publicada — `G87-2`)* | **1** |
+| acampamentos turísticos *(obligatoria)* | *(sin cifra nacional publicada — `G87-2`)* | **0** |
+| organizadoras de eventos *(obligatoria)* | *(sin cifra nacional publicada — `G87-2`)* | **0** |
+
+🔧 **Control positivo pegado:** el padrón ENTERO, `cadastur`, devuelve **14**. **Las categorías devuelven
+0–1 cada una.** ⇒ **Confirma `86-P2` por segunda vía: la unidad de producción de código es el PADRÓN, no
+la CATEGORÍA.** 🔴 **Y la cifra nacional por categoría pequeña NO la publica el emisor en ninguna nota
+accesible: el único desglose hallado es un boletín ESTATAL de Goiás (ene-feb 2025) con parques temáticos
+**0** y acampamento turístico **0**, que es regional y viejo. Se declara `G87-2` y NO se usa como cifra
+nacional.**
+
+### Repos de sustrato verificados esta pasada
+
+| repo | concesión (cuerpo) | ★ | para qué sirve de base |
+|---|---|---:|---|
+| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** (1.032 B, `69539425723b`) | **1.320** | Capa de búsqueda/reserva de vuelo, hotel y atracción empaquetada como skill. |
+| [`Danceiny/gotry`](https://github.com/Danceiny/gotry) | ✅ **MIT** (ídem) | 281 | Agente de viaje TypeScript como plugin; el más vivo del censo (push 2026-12-27). |
+| [`zero-to-mastery/travel-guide`](https://github.com/zero-to-mastery/travel-guide) | ✅ **MIT** (ídem) | 120 | Sustrato de destino/actividades. |
+| [`virajmishra1/wander-agent`](https://github.com/virajmishra1/wander-agent) | ✅ **MIT** (ídem) | 11 | 66 herramientas MCP: vuelo, hotel, visado, puntos. |
+| [`rsornellas/cadastur-to-csv`](https://github.com/rsornellas/cadastur-to-csv) | ✅ **MIT** (ídem) | — | **Control positivo de la huella**: extractor del padrón brasileño, reproduce `69539425723b`. |
+| [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | 🔴 **SIN CONCESIÓN** (34×404, **vivo**) | 0 | Cliente tipado de la API FNRH del MinTur. **El único consumidor tipado de API oficial de padrón del censo, y sigue sin poder cederse — séptima pasada que se dice.** |

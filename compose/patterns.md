@@ -10697,3 +10697,114 @@ de modo que un consolidador no es «un raspador» sino TRECE, cada uno con su pr
 **El aviso de licencia que esta receta lleva pegado:** **de las nueve piezas nombradas, CUATRO conceden
 (tres MIT y una GPL-3.0 copyleft) y CUATRO están SIN CONCESIÓN pese a estar VIVAS.** 🔴 **Y las dos con
 mejor forma de producto —el almacén en estrella y la conciliación— son dos de las que no conceden.**
+
+## Patrón 104 — **«El grano del endpoint»**: por qué «¿tiene datos abiertos?» es la pregunta equivocada, y cuál es la correcta
+
+**Sustituye y acota al `Patrón 102`** (*«El endpoint, no el país»*), que decía: lo que fabrica ecosistema
+sobre un padrón de obligados no es que el país publique datos abiertos, sino que **ese registro** tenga
+endpoint. **Esta pasada lo estrelló contra el padrón de alojamiento italiano y el `Patrón 102` no
+sobrevive entero:** el **BDSR** italiano **tiene endpoint** —cuatro conjuntos del Ministero del Turismo,
+CSV/ZIP, en el portal nacional y en el europeo— **y tiene CERO repositorios.**
+
+### El enunciado
+
+> **No basta con preguntar si el registro tiene endpoint. Hay que preguntar QUÉ SIRVE el endpoint.**
+> Un canal que sirve **el padrón** (lista nominativa de obligados) fabrica ecosistema.
+> Un canal que sirve **estadística SOBRE el padrón** (cuántos hay, por territorio) **no fabrica nada**, y
+> **aprueba igual cualquier casilla de diligencia que pregunte «¿hay datos abiertos?»**.
+
+### La evidencia, con una constante mantenida en cada comparación (obligación 68)
+
+**(1) País, sector y población obligada CONSTANTES; grano del canal VARIABLE.** Italia tiene **dos**
+obligaciones sobre **las mismas estructuras ricettive**:
+
+| obligación | emisor | qué sirve el canal | repos |
+|---|---|---|---:|
+| **Alloggiati Web** — transmitir los datos de cada huésped | Polizia di Stato | **fichero descargable y envío programático**; `alloggiatiweb.poliziadistato.it` sirve los CSV de referencia | **28** |
+| **CIN / BDSR** — estar inscrito y exhibir el código | Ministero del Turismo | **recuentos agregados por territorio** | **0** |
+
+**(2) Grano del canal CONSTANTE (ninguno); población VARIABLE por un factor de 427.**
+
+| padrón | obligados | repos |
+|---|---:|---:|
+| BDSR / CIN (Italia) | **694.287** | **0** |
+| ATOL (Reino Unido) | **1.624** | **0** |
+
+**(3) El endpoint CONSTANTE; la población de la celda VARIABLE.** Dentro de Cadastur, con la misma API y
+el mismo emisor: `acampamento turistico` **0** · `organizadora de eventos turismo` **0** ·
+`parque tematico cadastro` **1** · `transportadora turistica` **1** · `casa de espetaculos` **1**,
+**contra el padrón entero `cadastur` = 14.** ⇒ **la categoría no produce código; el padrón sí.**
+
+🔑 **Las tres juntas dicen lo mismo: la población no explica nada y el grano del canal lo explica todo.**
+
+### El corolario que un encargo paga: FLUJO contra STOCK
+
+**Dónde está el grano nominativo no es casual.** Ordenando las obligaciones por lo que piden al obligado:
+
+| forma de la obligación | ejemplos medidos | repos |
+|---|---|---:|
+| **FLUJO** — transmitir, cada día o cada mes | `ses hospedajes` **33** · `alloggiati` **28** · `meldeschein` **4** | **altos** |
+| **STOCK con canal nominativo** — estar inscrito, y el padrón se puede descargar | `cadastur` **14** · `registro nacional de turismo` **6** | **medios** |
+| **STOCK sin canal nominativo** — estar inscrito, y punto | `codice identificativo nazionale` **0** · `atol licence` **0** · *(el único consumidor del BDSR pinta un **mapa**)* | **cero integraciones** |
+
+> **Un deber que vuelve cada día se automatiza; un trámite que se hace una vez, no.**
+> El endpoint legible tiende a existir donde la obligación es recurrente, **porque el emisor lo necesita
+> para recibir**, no para que nadie lea.
+
+📌 **Esta KB ya había escrito la conclusión en prosa para España —*«Construir contra la obligación de
+transmisión, no contra el registro»*, `intel/market.md:4218`— y nunca la había conectado con el conteo de
+repositorios. Las dos mitades llevaban pasadas en ficheros distintos.**
+
+### Los cuatro pasos de diligencia, en orden, con el nuevo
+
+1. ¿Existe la obligación y es exigible? *(norma, fecha de entrada en vigor, sanción)*
+2. ¿Cuántos obligados hay, **y lo dice el emisor**? *(si la cifra es de un proveedor, no es la cifra)*
+3. ¿Hay endpoint? *(y si no lo hay, el `Patrón 102` ya decía que no habrá ecosistema)*
+4. 🔴 **¿El endpoint sirve el PADRÓN o ESTADÍSTICA SOBRE el padrón?** *(si es lo segundo, trátese como si
+   no hubiera endpoint — porque para construir, no lo hay)*
+5. **¿La obligación es de FLUJO o de STOCK?** *(el producto vertical sólo aparece en el flujo)*
+
+🔴 **Contraindicación, y es la que invierte una hoja de ruta: NO se dimensiona la oportunidad de
+integración por el número de obligados.** Hacerlo habría puesto a Italia —694.287— como mercado número
+uno, y al llegar no hay nada a lo que conectarse. **Se dimensiona por el paso 4.**
+
+## Receta 196 — Entregar la capa de cumplimiento de alojamiento en Italia, que es el caso donde la obligación es máxima y el sustrato es cero
+
+**Para qué.** Un encargo italiano de *property management* o de alquiler de corta duración tiene **dos**
+obligaciones distintas y **la KB acaba de medir que el mercado de herramientas sólo cubre una**.
+
+**Lo que hay y lo que no, nombrado:**
+
+| pieza | qué se usa | concesión | estado |
+|---|---|---|---|
+| Transmisión de huésped (Alloggiati Web) | [`darkrei08/cron-alloggiati-web`](https://github.com/darkrei08/cron-alloggiati-web) + backend Laravel, worker Python, CLI Typer, GUI Vue, infra Compose (**6 repos**) | 🔴 **AGPL-3.0** *(por la API; no leída al cuerpo)* | ✅ existe — **referencia de diseño, NO cimiento** |
+| Datos de referencia de Alloggiati en JSON | [`lob3l/DatiAlloggiatiWeb`](https://github.com/lob3l/DatiAlloggiatiWeb) | *(no leída)* | 🟡 **foto fechada**, no servicio |
+| Generación de *schedine* | [`zumatt/generatore-schedine-alloggiati-web`](https://github.com/zumatt/generatore-schedine-alloggiati-web) | ✅ **MIT** *(spdx; cuerpo no leído esta pasada)* | ✅ existe, 1★ |
+| **Inscripción y verificación de CIN (BDSR)** | — | — | 🔴 **NO EXISTE NINGÚN CLIENTE.** Cuatro consultas del padrón a **0**; el único consumidor del dato, `nicolarigolli/affitti-brevi-italia` (**MIT**), **pinta un mapa de recuentos y no resuelve un obligado** |
+| Capa de agente de viaje | [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT (cuerpo leído, 1.032 B)** | ✅ 1.320★ — **búsqueda y reserva, cero cumplimiento** |
+
+**Cómo se cablea, en el orden en que un estudio lo entrega:**
+
+1. **Empezar por el FLUJO, no por el registro.** Tomar `cron-alloggiati-web` **como especificación leída,
+   no como dependencia** —su AGPL contamina cualquier producto cerrado— y reimplementar el envío contra el
+   canal de la Polizia di Stato. **Los contratos y el modelo de trabajos de ese superproyecto son el
+   entregable de análisis que normalmente se cobra aparte.**
+2. **Congelar los datos de referencia desde `lob3l/DatiAlloggiatiWeb`** y, **porque es una foto fechada**,
+   poner encima un trabajo de refresco contra el CSV oficial. 🔑 **Que ese repositorio exista es la medida
+   de lo que el canal oficial no sirve: si sirviera JSON, nadie lo habría escrito.**
+3. **Tratar el CIN como un DATO DE ALTA, nunca como un producto.** Es `STOCK` sin canal nominativo: se
+   captura una vez en el onboarding, se valida por formato y se exhibe en el anuncio. **No se construye un
+   conector: no hay nada al otro lado.**
+4. **Cotizar el Reglamento (UE) 2024/1028 como el entregable DURABLE** — transmisión **mensual** a la
+   autoridad (**trimestral** para plataformas pequeñas), aplicable desde **2026-05-20**. **Por el
+   `Patrón 104` es una obligación de FLUJO**, luego es donde la herramienta tendrá demanda y donde esta KB
+   predice que aparecerá código. **La inscripción nacional es frágil —la española cayó en mayo de 2026—;
+   el deber de transmitir sobrevive.**
+5. **Poner la capa de agente ENCIMA, no en medio.** `flyai-skill` (MIT) da búsqueda y reserva; **no toca
+   cumplimiento**. La separación es deliberada: **el agente conversa, el conector cumple, y el que cumple
+   no puede depender de un modelo.**
+
+🔴 **Lo que esta receta NO puede dar, y hay que decirlo en la propuesta:** un cliente del BDSR. **No hay
+API, no hay lista nominativa y los dos dominios del Ministero están fuera del alcance de este entorno
+(`G87-3`).** Cualquiera que prometa «integramos el registro nacional italiano» está prometiendo un
+*scraping* de una página de consulta, y conviene decirlo con ese nombre.

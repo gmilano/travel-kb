@@ -6453,3 +6453,58 @@ AGPL-3.0**, **en dirección RESTRICTIVA**.
   pasada anterior publicó un veredicto AGPL por esta vía** (la 85 sólo emitió MIT y SIN CONCESIÓN), **así
   que el fallo estaba LATENTE y disparó con la primera entrada GPL-3.0 de la serie.** ⚠️ **Un instrumento
   sin un caso de prueba por familia no está verificado, está sin estrenar.**
+
+## La capa de agentes del padrón de inmueble: **la población más grande jamás medida por esta KB tiene CERO agentes**, y los agentes nuevos de la pasada vienen de otro sitio (2026-12-28, pasada 87)
+
+**Lo que esta pasada vino a separar** (nominación de la 86, §661): si lo que fabrica ecosistema es el
+**endpoint** o la **población**. La respuesta está en `intel/trends.md` §662–§664 y en el `Patrón 104`.
+Para la capa de agentes importa una sola cifra: **el padrón de obligados más grande que esta KB ha medido
+en 87 pasadas —694.287 estructuras de la Banca Dati Strutture Ricettive del Ministero del Turismo
+italiano— tiene CERO agentes.** `codice identificativo nazionale` = **0** · `banca dati strutture
+ricettive` = **0** · `bdsr ministero turismo` = **0**, **con `alloggiati web` = 15 y `alloggiati` = 28
+como control positivo pegado, en el MISMO país y sobre las MISMAS estructuras obligadas.**
+🔴 **CORRECCIÓN HECHA ANTES DE PUBLICAR, y es un defecto propio (`87-D3`): «cero repositorios» era
+FALSO.** Las cuatro consultas de arriba son **frases demasiado específicas**. El token desnudo del sector
+da **`affitti brevi` 44** y **`strutture ricettive` 33**, y entre ellos está
+[`nicolarigolli/affitti-brevi-italia`](https://github.com/nicolarigolli/affitti-brevi-italia) — **MIT
+leído al cuerpo**, que **sí consume los datos del BDSR**. ⇒ **Lo correcto es: cero AGENTES, y un solo
+consumidor, que dibuja un MAPA de recuentos.** **Es el tercer caso de esta KB en que una frase demasiado
+específica borra un mercado** (`schedina alloggiati` 0 contra `alloggiati` 28, `intel/market.md:6394`).
+
+### Agentes nuevos verificados esta pasada — concesión LEÍDA EN EL CUERPO, nunca la insignia
+
+🔧 **Todos los repos de la tabla se comprobaron con `git ls-remote` antes de leer nada** (obligación 12,
+`curl -sI` sigue dando 403, **decimoctava pasada**) **y la concesión se leyó del CUERPO del fichero en 17
+grafías × 2 ramas** (obligación 8 y `89-D9` de `retail`). **El lector pasó un AUTOTEST DE 18 FAMILIAS + 3
+casos inversos antes de tocar la red** — y ese autotest cazó un defecto heredado en su primera ejecución
+(`87-D1`, ver `intel/trends.md` §668).
+
+| agente | repo | concesión (leída del cuerpo) | ★ | último push | qué es, y qué tiene que ver con el viaje |
+|---|---|---|---:|---|---|
+| **FlyAI Skill** (Fliggy) | [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** (cuerpo 1.032 B, huella `69539425723b`) | **1.320** | 2026-11-30 | **Skill de búsqueda y reserva de vuelos, hoteles, atracciones y espectáculos** sobre la plataforma **Fliggy**, instalable en agentes compatibles. **El artefacto de viaje con más estrellas hallado por las consultas globales en seis pasadas.** 🔴 **El propietario se llama `alibaba-flyai` pero el TIPO DE PROPIETARIO NO ES LEGIBLE en este entorno** (`G86-4`: `gh api users/{login}` da 403) — **no se afirma que sea Alibaba.** |
+| **GoTry** | [`Danceiny/gotry`](https://github.com/Danceiny/gotry) | ✅ **MIT** (cuerpo 1.032 B, huella `69539425723b`) | 281 | **2026-12-27** | Agente de viaje «de una salida a la siguiente», en TypeScript, distribuido como plugin. **Push de AYER: es el artefacto de viaje más vivo del censo.** |
+| **Travel Guide** | [`zero-to-mastery/travel-guide`](https://github.com/zero-to-mastery/travel-guide) | ✅ **MIT** (cuerpo 1.032 B, huella `69539425723b`) | 120 | 2026-12-24 | Sugiere actividades en destino y permite explorar destinos. **Proyecto de comunidad educativa** — útil como sustrato de UI, no como motor. |
+| **Wander Agent** | [`virajmishra1/wander-agent`](https://github.com/virajmishra1/wander-agent) | ✅ **MIT** (cuerpo 1.032 B, huella `69539425723b`) | 11 | 2026-10-04 | **Agente MCP con 66 herramientas** — vuelos (incluidas tarifas que las aerolíneas no exponen), hoteles, visados, clima, puntos y millas. **El inventario de herramientas más amplio de la tabla, con el menor respaldo.** |
+| **Trip Optimizer** | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **SIN CONCESIÓN** (33×404 en 17 grafías × 2 ramas; **repo VIVO**) | 36 | 2026-04-02 | Optimiza planes de viaje con el patrón *autoresearch*. **No tocable pese a ser de viaje puro.** |
+| **FlyAI** (personal) | [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | 🔴 **SIN CONCESIÓN** (34×404 en 17×2; **repo VIVO por `git ls-remote` y `raw` 200**) | *(no legible)* | *(no legible)* | Asistente personal de viaje que orquesta agentes de vuelos, hoteles y atracciones. 🔴 **El índice de búsqueda le devuelve un 422 IDÉNTICO al de un repo inventado** — ver §665. **La fuente que lo anunció lo daba por MIT; el cuerpo dice que no hay concesión alguna.** |
+
+🔑 **CUATRO MIT NUEVOS Y LOS CUATRO CUERPOS SON EL MISMO**: 1.032 B exactos, huella `69539425723b`, en
+ficheros de **1.069, 1.070, 1.072 y 1.073 B**. **La obligación 8 —la huella se toma del CUERPO, nunca del
+FICHERO— vuelve a pagar por tercera pasada consecutiva: cuatro ficheros de tamaños distintos y un único
+permiso.** La constante sube a **n=18**.
+
+🔴 **Y una corrección que vale para cualquier encargo: la fuente que anunció `yealexchen/flyai` lo daba
+por MIT. No lo es: no hay fichero de concesión en 34 pruebas.** Es el mismo error que `retail` midió en la
+insignia de la API —**una aserción de tercero en dirección PERMISIVA**— pero esta vez la aserción venía de
+un artículo, no de la API. ⇒ **la concesión se lee del cuerpo, venga de donde venga la afirmación.**
+
+### Lo que NO se escribe aquí, y por qué
+
+Las **cuatro consultas globales mandadas** devolvieron además `OpenHands`, `Browser-Use`, `MetaGPT` y
+`OpenClaw`. **No entran**: son adyacencia de AI genérica, no de viaje. *Padding con licencia verificada
+sigue siendo padding* (`retail` `89-P5`, y `travel` `85-P9`, `86-P9`, `87-P9`). **Se registran aquí como
+medidos y descartados, que es distinto de no haberlos visto.**
+🔴 **Y `pydevcasts/travelai`, que un agregador sirve como proyecto vivo de travel-AI, NO EXISTE**
+(`git ls-remote` sin ref). **Segunda pasada consecutiva en que un índice de terceros sirve un repositorio
+muerto** (§656 de la 86). **Una fila de tabla construida sobre ese resultado habría sido una entidad
+fabricada en la KB.**
