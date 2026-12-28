@@ -3784,6 +3784,40 @@ IA en marzo de 2026**, que empujan hacia un estándar único. ⚠️ **No se enc
 que obligue a conceder datos de transporte — `G91-1` sigue abierto y la serie de esta pasada es su mejor
 evidencia.**
 
+
+### Añadido pasada 93 (2026-12-28) — North America:
+
+🥇🥇🥇 **EL SUELO NO LO EXPLICA EL ESQUEMA: LO EXPLICA QUE LAS LICENCIAS NO SON ABIERTAS.** La 91 midió el
+suelo (**10/1.381 = 0,72 %**), la 92 midió que es **una línea plana de cinco años** (**+0,15 pp en 58 meses**)
+y esta pasada midió **por qué**, en un **segundo artefacto de otro dueño** (obligación 105):
+
+| artefacto | fuentes norteamericanas | con identificador SPDX | con licencia PROPIETARIA nombrada |
+|---|---:|---|---|
+| `Traewelling/transitous-licenses` (CC0-1.0, **clase BASE DE DATOS**) | **78** | 🔴 **1/78 = 1,28 %** | 🔴🔴 **77/78 = 98,72 %** |
+
+🔑 **NOVENTA Y OCHO DE CADA CIEN FEEDS NORTEAMERICANOS ESTÁN BAJO UN ACUERDO DE DESARROLLADOR CON NOMBRE
+PROPIO, NO BAJO UNA LICENCIA ABIERTA.** *(«Developer licence agreement» de la CTA de Chicago, los términos de
+Southwest Ohio RTA, y 75 más, todos resueltos a mano por un tercero.)*
+📌 **⇒ CONSECUENCIA DIRECTA PARA EL PRESUPUESTO, Y CORRIGE LO QUE ESTA MISMA PASADA IBA A RECOMENDAR:** el PR
+al esquema del catálogo mundial —el entregable barato del `Patrón 112`— **apenas movería North America.**
+Aunque el campo admitiera SPDX mañana, **el 98,72 % de estas fuentes seguiría sin tener un identificador que
+escribir.** ⇒ **Aquí la diligencia es POR PROVEEDOR y es una línea FIJA del presupuesto, no un proyecto con
+final.**
+
+🔴 **Y el campo que sí existe está relleno y no sirve:** de las fichas norteamericanas con `urls.license`, el
+valor es la URL del portal del proveedor (`bctransit.com` ×165, `goswiftly.com` ×144, `soundtransit.org` ×21),
+**es decir una DIRECCIÓN donde leer los términos, no los términos**. **Las 327 páginas de `G91-6`/`G92-2`
+siguen sin leerse y ahora se sabe que es ahí donde vive el permiso de casi toda la región.**
+
+**Contexto de mercado de esta pasada, de fuente secundaria y marcado como tal:** la Casa Blanca publicó en
+**marzo de 2026** recomendaciones legislativas para un marco federal único de IA [sin verificar: prensa
+sectorial]; el foco regulatorio declarado está en **no discriminar en precio, asignación de asiento y
+prioridad de atención**, lo que obligaría a las empresas de viaje a **demostrar** que sus sistemas no
+discriminan. **Google** pasó la reserva hotelera agéntica a **pruebas en vivo en EE. UU. en agosto de 2026**.
+⚠️ **Y el dato que enfría el titular: las reservas referidas por IA siguen por debajo del 1–2 % del volumen
+en los mayores operadores** (Skift) — **la adopción es de PLANIFICACIÓN, no de COMPRA**, que es exactamente lo
+que esta KB mide desde su tendencia 1.
+
 ### EMEA
 
 #### Añadido pasada 77 (2026-12-18) — la región tiene a la vez al ADVERSARIO y al ECOSISTEMA, y el emisor de la norma escondió la norma
@@ -7814,6 +7848,43 @@ declaradas por hoteleros: **privacidad 46 %, coste 42 %, integración con sistem
 **`G91-2` SIGUE ABIERTO: no se encontró fuente primaria sobre cómo aplica ese Reglamento a la reserva de
 viaje, y una obligación de cumplimiento no se compromete desde prensa sectorial.**
 
+
+### Añadido pasada 93 (2026-12-28) — EMEA:
+
+🥇🥇 **ES LA ÚNICA REGIÓN DONDE EL PR AL ESQUEMA SE PAGA SOLO, Y AHORA HAY DOS MEDICIONES QUE LO DICEN.**
+Confirmación en un **segundo artefacto de otro dueño** (obligación 105):
+
+| artefacto | fuentes EMEA | con identificador SPDX | con licencia PROPIETARIA nombrada |
+|---|---:|---|---|
+| `Traewelling/transitous-licenses` (CC0-1.0, **clase BASE DE DATOS**) | **135** | **20/135 = 14,81 %** | **118/135 = 87,41 %** |
+| `public-transport/transitous`, Francia (medido por la 92) | 1.080 | 🥇 **985/1.080 = 91,20 %** | — |
+
+🔑 **EMEA concede once veces más que North America en el mismo artefacto y con el mismo método
+(14,81 % frente a 1,28 %), y eso ya no depende de la interpretación de nadie: son dos dueños, dos métodos y
+el mismo orden.**
+🔴 **Pero el 87,41 % propietario dice lo que la proporción esconde: también aquí la mayoría son licencias
+ADMINISTRATIVAS NACIONALES Y REGIONALES fuera de la lista SPDX** — `CRTM Madrid` (*«Powered by CRTM»*),
+*Otvorena dozvola* de `data.gov.hr`, y 116 más. ⇒ **El `Patrón 113` se escribió midiendo esto: el campo de
+escape (`custom_license`) importa más que el `enum` de SPDX, y en EMEA importa nueve de cada diez veces.**
+
+🔴 **HUECO DECLARADO DE ESTA MEDICIÓN (`G93-3`): 16 de las 232 fuentes no tienen región atribuible por el
+nombre de fichero** (`bus-dft`, `great-britain`, `northern-ireland`, `rejseplanen`, `ovapi`,
+`opentransportdataswiss25`, `Linz-AG-2025`…). **Todas parecen europeas, así que EMEA está INFRACONTADA aquí
+y su 14,81 % es un SUELO, no una medida.** **Se dice en vez de repartirlas a ojo.**
+
+**Contexto de mercado de esta pasada, con su fuente:** las startups europeas de IA de viajes levantaron
+**158 millones de dólares en los tres primeros trimestres de 2026, más del 20 % de la financiación de
+riesgo europea revelada del año** [fuente secundaria: prensa sectorial]. Marriott Bonvoy, sobre **más de
+22.000 adultos en 11 mercados**, reporta que **más de la mitad** de los viajeros EMEA ya ha usado IA para
+planificar y que el tramo de **55–64 años pasa del 18 % en 2024 al 29 % en 2026** [patrocinado por el
+anunciante: **[sin verificar]**]. Los frenos declarados por los hoteleros son **privacidad y seguridad del
+dato (46 %), coste (42 %) e integración con sistemas heredados (40 %)**.
+🔴 **El `EU AI Act` entra en aplicación plena y la pregunta que los propios ejecutivos del sector se hacen,
+citada por Skift, es *«¿cuánto cuesta cambiar si construimos sobre un proveedor de modelo no europeo y la
+regulación se endurece?»*** ⚠️ **Y la deuda de fuente primaria sigue: ninguno de los cinco dominios del
+plano responde desde este entorno (vigésima pasada). Antes de comprometer una fecha del AI Act con un
+cliente hay que confirmarla en la fuente oficial.**
+
 ### APAC
 
 #### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
@@ -11432,6 +11503,40 @@ que los desarrolladores empotren reserva en agentes: **esta pasada la encontró,
 ⚠️ **El único elemento regulatorio localizable es que el regulador chino halló a Trip.com Group en
 infracción antimonopolio. `G91-3` SIGUE ABIERTO: cero normas APAC de IA aplicadas específicamente al viaje —
 se buscó en las cuatro consultas y no apareció.**
+
+
+### Añadido pasada 93 (2026-12-28) — APAC:
+
+🔴 **LA MEDICIÓN DE ESTA PASADA EN APAC ES *INPUNTUABLE*, Y ESO ES UN RESULTADO, NO UNA OMISIÓN.**
+En `Traewelling/transitous-licenses` sólo hay **3 fuentes** de la región. Por la **obligación 106 —sellada
+en el sobre de esta pasada ANTES de ver un solo fichero, con `n_min = 100`—** el instrumento **no publica una
+proporción**: devuelve **`INPUNTUABLE (2/3: denominador < n_min=100 sellado en el sobre)`**.
+🔑 **Es exactamente la trampa que tumbó dos predicciones de la pasada 92 (`92-D3`: un primer punto de DOS
+fichas donde `1/2 = 50,00 %`), y esta vez el instrumento la caza sola.** 📌 **`2/3 = 66,67 %` habría sido el
+titular «APAC lidera el mundo en declaración de licencias», sobre TRES ficheros.**
+
+**Lo que SÍ está medido de APAC y sigue vigente** (de la 92, no se reabre): **20/158 = 12,66 %** de fichas
+resolubles en el catálogo mundial, **la única mejora real del planeta (+9,25 pp en 58 meses)** y **el menor
+denominador de las cuatro regiones**. Y dentro de ella, **Australia `au-nsw` 131/131 = 100,00 % frente a
+Japón `jp` 3/670 = 0,45 %**.
+🔑 **LO NUEVO DE ESTA PASADA SOBRE `G92-1`: la forma de esa diferencia NO es un interruptor.** `93-P4` selló
+que la cobertura por fichero sería todo-o-nada y salió **REFUTADA**: entre los 7 ficheros con ≥ 100 fuentes y
+≥ 1 declaración, **sólo 2/7 = 28,57 % superan el 80 %**, y el resto forma **un gradiente continuo**
+(Polonia 115/223 = 51,57 %, España 38/185 = 20,54 %, Italia 15/114 = 13,16 %, Hungría 18/298 = 6,04 %,
+Japón 3/670 = 0,45 %). ⇒ **Australia no es «el país que lo hizo bien» frente a un bloque que no lo hizo:
+es el extremo de una rampa.** 📌 **Y eso cambia el encargo: no hay UN proceso que copiar, hay un trabajo
+gradual de curación país por país — y por eso `G92-1` sigue ABIERTO en su causa.**
+
+**Contexto de mercado de esta pasada, con sus fuentes y sus sesgos:** Expedia Group reporta **79 % de
+empresas de viaje de APAC usando IA hoy y 97 % con intención de usarla** [patrocinado por el anunciante:
+**[sin verificar]**]; Booking.com, **64 % de viajeros** usando IA al planificar o durante el viaje
+[patrocinado: **[sin verificar]**]; Agoda, **cerca del 63 %** con intención de usarla en el próximo viaje
+[patrocinado: **[sin verificar]**]. 🔑 **Las tres cifras vienen de empresas que venden el canal que miden, y
+las tres apuntan arriba: se citan por eso, con la marca puesta.**
+🔴 **El único dato REGULATORIO duro que devolvió la consulta de la región es sancionador:** el regulador
+chino habría multado a **Trip.com Group con 763 millones de dólares por infracción de la ley antimonopolio
+(julio de 2026)** [fuente secundaria]. **Cero normas APAC que obliguen a CONCEDER datos: `G91-3` sigue
+abierto y se re-buscó esta pasada sin resultado.**
 
 ### LATAM
 
@@ -15329,6 +15434,42 @@ cita una app estatal de **Chile** con asistente (**fecha de lanzamiento inconsis
 declara**). **Rappi** empuja viaje con fidelización y personalización. ⚠️ **`G91-5` SIGUE ABIERTO: cero
 normas LATAM de IA aplicadas al viaje; la única referencia regulatoria que devuelven las consultas es el
 Reglamento europeo.**
+
+
+### Añadido pasada 93 (2026-12-28) — LATAM:
+
+🔴🔴 **LATAM ES UN *HUECO* EN EL ARTEFACTO QUE RESUELVE EL 100 % DEL MUNDO, Y EL HUECO ES LITERAL: CERO
+FUENTES.** `Traewelling/transitous-licenses` mapea **232 fuentes** a su concesión y resuelve
+**232/232 = 100,00 %**. De esas 232, las de LATAM son **0**.
+⇒ Por `proporcion()` (obligación 104, rama de denominador cero) el instrumento devuelve
+**`HUECO (0 fuentes: sin denominador no hay proporcion)`** — **y HUECO no es 0 %: es la ausencia del
+denominador.** 🔑 **La región no «declara mal»: no está en la mesa donde se declara.**
+
+📌 **Y eso CONFIRMA EN EL TIEMPO Y EN UN SEGUNDO ARTEFACTO lo que la 91 llamó `G91-4` y la 92 confirmó: el
+problema de LATAM no es el PERMISO, es la COBERTURA.** La 92 midió **2/70 = 2,86 %** de fichas resolubles —
+por encima de North America **por tener un denominador veinte veces menor, no por conceder más**. Esta pasada
+añade que **en la capa de terceros que soluciona el problema aguas abajo, LATAM no aparece en absoluto.**
+
+🥇 **LA OPORTUNIDAD, Y ES LA MÁS CONCRETA QUE ESTA KB HA PODIDO ESCRIBIR PARA LA REGIÓN EN 93 PASADAS:**
+`Traewelling/transitous-licenses` es **CC0-1.0** (7.048 B leídos al cuerpo), **acepta aportaciones por una
+plantilla de PR dedicada a licencias**, **valida en CI** y **admite licencias propietarias nombradas** —que
+es la forma en que está el 90,95 % del dato del mundo y, con casi total seguridad, el de la región.
+⇒ **Aportar las fuentes de LATAM a esa capa es un entregable de días, sin negociar con nadie, y el resultado
+queda bajo dominio público y reutilizable por cualquier cliente posterior.** 🔴 **Es, además, el único punto
+de todo el plano donde LATAM puede pasar de ausente a presente sin depender de un regulador.**
+
+**Contexto de mercado de esta pasada, con sus fuentes y sus sesgos:** un informe de mercado proyecta la IA
+en turismo de Latinoamérica de **unos 93,7 millones de dólares en 2024 a unos 372,6 millones en 2029
+(CAGR 25,9 %)** [estimación de proveedor: **[sin verificar]**]. Casos públicos reales y nombrados: **Perú**
+—MINCETUR y PROMPERÚ integraron un asistente de viaje con IA en la plataforma oficial `Peru.travel`— y
+**Chile**, con una app de viaje con asistente. **Rappi** construye oferta de viaje sobre su superapp. Un
+estudio patrocinado por Booking.com sitúa a la región **primera del mundo en familiaridad con IA (89 %)**
+[patrocinado: **[sin verificar]**]. **Phocuswright** advierte que el récord de reservas de 2025 vino
+**aproximadamente la mitad del tipo de cambio y no de más viajeros**.
+🔴 **HUECO REGULATORIO DECLARADO, NO SILENCIO (`G93-6`): la consulta regional NO devolvió NI UNA norma
+latinoamericana específica sobre IA en viajes.** La única referencia regulatoria que aparece en los
+resultados de la región es **el `EU AI Act`, que no aplica aquí**. **`G91-5` sigue abierto por quinta pasada
+y esta vez se midió y se escribió el cero, que es lo que lo distingue de no haber mirado.**
 
 ## Posicionamiento Globant
 
@@ -20393,3 +20534,77 @@ esta pasada estuvo a punto de no medirla.**
 🔴 **El TOTAL se declara aparte y NO se hereda: al cerrar esta pasada el fichero tiene las líneas que imprime
 la puerta, no las que diga este puntero.** **Vuélvanse a medir las cinco de todos modos — el aviso ha
 acertado cinco veces.**
+
+## Market size — addendum de la pasada 93 (el ESQUEMA, no la trayectoria)
+
+**Esta pasada no añade cifras de mercado nuevas al agregado: añade la RAZÓN por la que el sustrato de datos
+no va a mejorar solo, y la razón NO es la misma en las cuatro regiones.** Las cifras de adopción de la 91 y
+la derivada de la 92 siguen vigentes con sus salvedades.
+
+| región | adopción declarada (encuestas, con su sesgo) | **por qué su sustrato está como está** (medido esta pasada) |
+|---|---|---|
+| North America | gen-IA en planificación al alza según Deloitte (⚠️ **la fuente da una variación 2023–2025 sin publicar el n de ninguno de los dos extremos: por obligación 106 NO se reproduce como serie**) | 🔴🔴 **77/78 = 98,72 % de sus feeds bajo acuerdo de desarrollador PROPIETARIO NOMBRADO.** **El PR al esquema casi no la movería** |
+| EMEA | **>50 %** ya la han usado (Marriott, 22.000 adultos / 11 mercados) **[sin verificar]** | ✅ **20/135 = 14,81 % en SPDX, once veces North America** — **es la región donde el PR al esquema se paga solo** |
+| APAC | adopción declarada mayoritaria entre empresas (Expedia; ⚠️ **la fuente consultada no publica base muestral, así que la proporción NO se reproduce aquí**) **[sin verificar]** | 🔴 **INPUNTUABLE: 3 fuentes, por debajo del `n_min = 100` sellado** (obligación 106) |
+| LATAM | la mayor familiaridad declarada del mundo (Booking.com; ⚠️ **base muestral no publicada en la fuente consultada: la proporción NO se reproduce**) **[sin verificar]** | 🔴🔴 **HUECO: 0 fuentes en la capa que resuelve 232/232 = 100,00 % de las suyas** |
+
+🔑 **La tijera de esta pasada, y es distinta de la de la 92: la 92 midió que la adopción sube en las cuatro
+regiones y el permiso sólo en una. Ésta mide que el ARREGLO BARATO sólo sirve en una.** 📌 **Un entregable
+único de «arreglemos el esquema aguas arriba» se vende igual en las cuatro y funciona en una. Eso es un
+riesgo de propuesta, no un detalle técnico.**
+
+## Huecos declarados de la pasada 93
+
+| id | hueco | por qué importa |
+|---|---|---|
+| **`G93-1`** | 🥇🥇 **No se ha leído el CUERPO de los issues `#896` (cerrado 2025-04-30) y `#1758` (abierto 2026-10-19)**, las dos peticiones de identificador legible por máquina. `gh api repos/{slug}/issues/{n}` es **403** y la extracción por el canal de búsqueda fue **DENEGADA en este entorno** | **Es el hueco que BLOQUEA la recomendación.** Si `#896` se cerró por una razón de fondo, el `Patrón 113` entero necesita otra puerta de entrada. **Número, estado, fecha y título SÍ están verificados; el porqué NO** |
+| **`G93-2`** | 🔴 **`feeds/us-ca.json` sigue siendo JSON INVÁLIDO en `HEAD`** (1 de 170 ficheros), y el CI de `transitous` no lo rechaza | **La 92 midió que parsea en 33 de 35 puntos y lo descartó como causa del oscilado. Hoy NO parsea, y nadie ha explicado cómo pasa el CI** |
+| **`G93-3`** | **16 de 232 fuentes de `transitous-licenses` no tienen región atribuible por el nombre de fichero** (`bus-dft`, `great-britain`, `rejseplanen`, `ovapi`, `Linz-AG-2025`…), y todas parecen europeas | **EMEA está INFRACONTADA: su 20/135 = 14,81 % es un SUELO, no una medida.** No se reparten a ojo |
+| **`G93-4`** | 🥇 **Nadie ha explicado por qué `gtfs/realtime` rellena su campo de licencia a casi el doble de ritmo que `gtfs/schedule`** (**824/1.145 = 71,97 %** frente a **1.034/2.650 = 39,02 %**) | **Abre `G92-3` más de lo que lo cierra, y en el orden contrario al esperado: el subcatálogo que NUNCA llevó región es el que mejor declara permiso** |
+| **`G93-5`** | **Las 45 `proprietary_licenses` de `transitous-licenses` no están clasificadas por CLASE** (contenido / base de datos / software) ni por si permiten uso comercial | **Son el 211/232 = 90,95 % del permiso real medido y esta KB no sabe cuántas sirven para un producto cerrado** |
+| **`G93-6`** | 🔴 **`G91-1` a `G91-5` siguen abiertos**: cero normas de EE. UU. que obliguen a CONCEDER, cero fuentes primarias del Reglamento europeo aplicado a reserva, **cero normas APAC y cero LATAM** | **Cinco huecos regulatorios heredados y re-buscados esta pasada: LATAM devolvió literalmente cero normas propias. Se mide y se escribe el cero** |
+| **`G93-7`** | 🔴 **La tabla de familias de licencia de esta KB tiene 18 entradas y NINGUNA es 0BSD** (`93-D1`) | **Falló sobre el primer cuerpo nuevo de la pasada, y el índice de GitHub acertó donde la tabla propia falló. El arreglo es UNA LÍNEA** |
+| **`G93-8`** | 🔴 **`G92-4` sigue abierto**: dos copias de las tablas de familias (`pasada91_lector_concesion_datos.py` y `pasada92_lector.py`), y esta pasada **añadió una tercera copia** al splicear la de la 90 | **Tres copias pueden divergir en silencio, y `93-D1` es justo el tipo de fallo que una copia desactualizada produce** |
+
+## Pasada 93 (2026-12-28) — lectura cruzada de regiones
+
+| región | lo que deja esta pasada |
+|---|---|
+| North America | 🥇🥇🥇 **el suelo NO lo explica el esquema: 77 de 78 feeds están bajo acuerdo propietario nombrado (98,72 %).** ⇒ **diligencia POR PROVEEDOR, línea fija y permanente del presupuesto; el PR aguas arriba apenas la toca** |
+| EMEA | 🥇🥇 **la única región donde el arreglo barato rinde: 20/135 = 14,81 % en SPDX, once veces North America, y Francia ya en 985/1.080 = 91,20 %.** 🔴 **Y aun así, 118/135 = 87,41 % son licencias administrativas fuera de SPDX: el campo de ESCAPE importa más que el `enum`** |
+| APAC | 🔴 **INPUNTUABLE por denominador (3 fuentes < `n_min = 100`), y decirlo es el resultado.** ✅ **Y `93-P4` refutada deshace el relato binario: Australia 131/131 = 100,00 % no es «el que lo hizo bien» frente a un bloque parado, es el extremo de un GRADIENTE** (Polonia 115/223 = 51,57 %, España 38/185 = 20,54 %, Japón 3/670 = 0,45 %) |
+| LATAM | 🔴🔴 **ausente, no deficiente: 0 fuentes en la capa que resuelve 232/232 = 100,00 %.** 🥇 **Y por eso tiene el entregable más concreto de las cuatro: aportar sus fuentes a un artefacto CC0 que acepta PRs por plantilla, sin negociar con nadie y sin depender de un regulador** |
+| **transversal** | 🥇🥇 **el cero de 57 puntos no era una pregunta sin hacer: era una respuesta que el CI RECHAZA.** **Y el diseño que alcanza 232/232 = 100,00 % no es un `enum` de SPDX —que techaría en 24/232 = 10,34 %— sino DOS CAMPOS más la URL.** **El `Patrón 113` lo escribe entero** |
+
+### 🔧 Higiene de esta pasada
+
+✅ **SEXTA PASADA CONSECUTIVA CON DESFASE CERO EN LAS CUATRO FRONTERAS, Y SEGUNDA QUE ACIERTA TAMBIÉN
+`## Posicionamiento Globant`: CINCO DE CINCO por segunda vez** (562 · 3787 · 7817 · 11436 · 15333, medidas
+dentro del insertador justo antes de escribir, contra lo declarado por el puntero de la 92).
+🔑 **Y la causa del acierto es `92-D5`: la 92 MIDIÓ sus nueve cifras de salida en vez de estimarlas, después
+de que tres estuvieran mal por estimarlas.** ⇒ **§694 confirmado por sexta vez: se heredan las FRONTERAS, se
+re-mide el TOTAL.**
+📌 **El total antes de esta pasada era 20.396 líneas; el puntero de la 92 no lo declaró, y acertó al no
+hacerlo.**
+
+## Regional-insert pointer — pasada 94
+
+Las cuatro regiones de la pasada 93 están escritas **dentro** del bloque único
+`## Opportunities by region`, una `### Añadido pasada 93 (2026-12-28)` al final de cada `### <Región>`,
+insertadas **de abajo hacia arriba** por `compose/pasada93_insercion_regional.py`, que **mide las cinco
+fronteras en el fichero vivo antes de escribir y aborta si su propia cabecera ya existe**.
+
+| región | titular |
+|---|---|
+| North America | 🥇🥇🥇 **el suelo no es el esquema: 77/78 = 98,72 % bajo acuerdo PROPIETARIO nombrado**; el PR aguas arriba apenas la movería |
+| EMEA | 🥇🥇 **la única región donde el arreglo barato rinde: 20/135 = 14,81 % en SPDX**, once veces North America; **infracontada por `G93-3`** |
+| APAC | 🔴 **INPUNTUABLE: 3 fuentes < `n_min = 100`** (obligación 106 cazándolo sola); y `93-P4` refutada ⇒ **gradiente, no interruptor** |
+| LATAM | 🔴🔴 **HUECO literal: 0 fuentes**; 🥇 y el entregable más concreto de la KB para la región: aportar a un artefacto **CC0** que acepta PRs por plantilla |
+
+📌 Fronteras **tras** esta inserción, **medidas** (no estimadas — `92-D5`): regiones `###` en
+**562 (NA) · 3821 (EMEA) · 7888 (APAC) · 11541 (LATAM)**, cabeceras de la 93 en
+**3788 · 7852 · 11508 · 15439**, `## Posicionamiento Globant` en **15474**.
+🔴 **El TOTAL se declara aparte y NO se hereda: al cerrar esta pasada el fichero tiene las líneas que imprime
+la puerta, no las que diga este puntero.** **Vuélvanse a medir las cinco de todos modos — el aviso ha
+acertado seis veces y no por casualidad: lo que cambia el total son las escrituras de EOF, que no mueven
+ninguna de las cinco fronteras porque las cinco quedan por encima.**

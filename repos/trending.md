@@ -13,6 +13,105 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 93: **el esquema PROHÍBE la respuesta** — el campo de licencia del catálogo mundial exige un patrón de URL desde su primer commit de 2022, y la capa que SÍ resuelve el 100 % la mantiene un TERCERO
+
+**Censo del ESQUEMA, no del dato, reconstruido desde la historia git de los artefactos que la 92 nombró, SIN
+UNA SOLA LLAMADA DE RED tras el clon** (`compose/pasada93_lector_esquema.py`, **10 familias de autotest
+verdes en dos funciones**; `compose/pasada93_bimodalidad.py`, **11 familias**; y
+`compose/pasada93_lector_concesion.py`, **22 familias**, que hereda `GRAFIAS`, `FAMILIAS`, `titulo_de()` y
+`familia()` **spliceadas por código desde la 90, no reescritas a mano**).
+
+### 🥇🥇🥇 El hallazgo central: no es que no lo pidan, es que **NO SE PUEDE CONTESTAR**
+
+`MobilityData/mobility-database-catalogs` define `urls.license` así, **literal**, en `HEAD`:
+
+```json
+{ "type": "string",
+  "description": "The transit provider’s license information.",
+  "pattern": "^(http|https|ftp)://[a-zA-Z0-9.,~#{}():&/%='?_+/-]+$" }
+```
+
+| valor que un aportante podría querer escribir | ¿lo acepta el esquema? |
+|---|---|
+| `MIT` · `Apache-2.0` · `CC0-1.0` · `etalab-2.0` (**clases SOFTWARE las dos primeras, BASE DE DATOS las dos últimas**) | 🔴 **RECHAZADO POR EL ESQUEMA** (los cuatro) |
+| `https://spdx.org/licenses/MIT.html` | ✅ válido |
+| `https://cualquier-portal.example/terminos` | ✅ válido |
+
+🔴 **Y no es un documento inerte: `tests/test_integration.py` llama a `jsonschema.validate` sobre CADA ficha,
+y `.github/workflows/integration_tests.yml` lo dispara en `pull_request` contra `main`.** ⇒ **Un PR que
+escribiera `MIT` en ese campo FALLARÍA EL CI.** 📌 **Las 92 pasadas anteriores de esta KB midieron que el
+campo está a cero. Esta mide POR QUÉ, y la respuesta no es desidia: es validación.**
+
+### La historia del esquema: **31 puntos, cero enumeraciones SPDX, y el patrón estaba en el PRIMER commit**
+
+| fichero de esquema | commits | primero | último | clase en TODOS los puntos |
+|---|---:|---|---|---|
+| `schemas/gtfs_schedule_source_schema.json` | **17** | 2022-02-23 | 2026-08-10 | 🔴 **`PROHIBE_SPDX` en los 17** — el patrón de URL entró con el fichero |
+| `schemas/gtfs_realtime_source_schema.json` | **14** | 2022-02-22 | 2026-08-10 | **`NO_EXISTE_EL_CAMPO` en los 3 primeros**, luego **`PROHIBE_SPDX` en los 11** desde 2022-05-25 |
+
+⇒ **`93-P1(b)` ACIERTA: en ninguno de los 31 puntos hay enumeración, `const`, `oneOf` ni descripción que
+nombre SPDX.** 🔴 **Y `93-P1(a)` queda REFUTADA, por el técnico y en la dirección opuesta a la prevista:**
+el sobre afirmó *«ninguna enumeración, ningún patrón de formato y ninguna validación»* y **hay un patrón** —
+sólo que apunta **en contra**. 📌 **Un falsador redactado como «define patrón o formato» no distingue
+*restringe HACIA* de *restringe EN CONTRA*, y son mundos opuestos. Ver `93-D2`.**
+
+### Los aportantes YA están rodeando el esquema, y se puede contar
+
+De las fichas con `urls.license` relleno, **las que apuntan a un dominio que ES la licencia** (no al portal
+de un proveedor):
+
+| dominio | fichas |
+|---|---:|
+| `creativecommons.org` | 82 |
+| `opendatacommons.org` | 14 |
+| `etalab` (`transport.data.gouv.fr` y afines) | 13 |
+| `opendefinition.org` | 9 |
+| `spdx.org` | **1** |
+| **TOTAL** | **119/1.858 = 6,40 % del campo relleno** |
+
+🔑 **Ciento diecinueve aportantes quisieron declarar una LICENCIA y el esquema sólo les dejó declarar una
+DIRECCIÓN.** ⇒ **La demanda existe y está medida; lo que falta es el campo.**
+🔴 **Y la petición también existe AGUAS ARRIBA, verificada por `gh api search/issues`:** **#896
+*«[REQUEST] Include machine-readable license identifier»*, abierta el 2025-04-30 y CERRADA**, y **#1758
+*«Add SPDX license identifier field to spreadsheet»*, abierta el 2026-10-19 y SIGUE ABIERTA**.
+⚠️ **Límite declarado: `gh api repos/{slug}/issues/{n}` responde 403 y la extracción del CUERPO de los dos
+issues fue DENEGADA en este entorno. Se publican número, estado, fecha y título —que sí se obtuvieron— y NO
+se afirma nada sobre su contenido ni sobre por qué se cerró #896** (`G93-1`).
+
+### 🥇🥇 El artefacto que lo resuelve existe, está vivo, es CC0 — y lo mantiene un TERCERO
+
+| artefacto | qué es | concesión LEÍDA AL CUERPO | ★ | último push |
+|---|---|---|---:|---|
+| [Traewelling/transitous-licenses](https://github.com/Traewelling/transitous-licenses) | **capa de anulación manual del detector de licencias de Träwelling**: `licenses.json` mapea fuentes GTFS a su concesión, con validador en CI y **plantilla de PR dedicada a añadir una licencia** (`.github/PULL_REQUEST_TEMPLATE/license_template.md`) | **CC0-1.0** (`LICENSE` 7.048 B, alta 2026-02-27) — **clase BASE DE DATOS / DEDICACIÓN AL DOMINIO PÚBLICO**; el índice coincide | 5 | **2026-12-28** |
+| [Traewelling/transitous-wikidata-operator-matching](https://github.com/Traewelling/transitous-wikidata-operator-matching) | emparejamiento de operadores de transporte contra Wikidata | **CC0-1.0** (`LICENSE` 7.048 B, alta 2025-04-14) — **clase BASE DE DATOS**; el índice coincide | 4 | 2026-12-23 |
+
+**Y lo que mide su `licenses.json`, que es la cifra más importante que publica esta pasada:**
+
+| artefacto | campo | cobertura resoluble |
+|---|---|---|
+| `MobilityData/mobility-database-catalogs` | `urls.license` (**sólo URL, SPDX rechazado**) | 🔴 **0/2.650 = 0,00 % SPDX** (57 puntos mensuales, medido por la 92) |
+| `public-transport/transitous` | `license.spdx-identifier` (**validado contra la lista SPDX**) | **1.514/4.315 = 35,09 %** |
+| **`Traewelling/transitous-licenses`** | **`spdx` O `custom_license`, ambos con `url`** | 🥇 **232/232 = 100,00 % — CERO huecos** |
+
+🔑🔑 **Y el desglose explica los otros dos números de un plumazo: de esas 232 fuentes, sólo
+24/232 = 10,34 % son expresables como SPDX y 211/232 = 90,95 % son licencias PROPIETARIAS NOMBRADAS**
+(«CRTM Madrid», *Otvorena dozvola*, acuerdos de desarrollador), con **45 `proprietary_licenses` definidas**.
+📌 **⇒ El dato de transporte público NO es mayoritariamente expresable en SPDX, y un campo SOLO-SPDX habría
+capturado como mucho una décima parte de la realidad.** ⇒ **El diseño correcto no es «añadir un enum de
+SPDX»: son DOS CAMPOS —identificador SPDX *o* licencia propia nombrada— más la URL.** **Que es exactamente
+lo que Träwelling construyó y lo que la clase `License` de `transitous` ya tiene
+(`spdx_identifier`, `url`, `attribution_text`, `publisher`).**
+
+### La serie de ruido y lo que delató
+
+**Serie de ruido `#33`** (rótulo `Serie de ruido`, línea viva **#10 … #32 (p92)**, uno por pasada, emitido
+desde **max(campo 23, máximo local LEÍDO 32) + 1 = 33**): **`transitous` 10/10 en plano · `transit` 0/10**.
+**Quinta medición de la ley del acrónimo (#30): el nombre ACUÑADO es limpio, la palabra común del inglés es
+inútil** — los 10 primeros de `transit` son animación de UI, mensajería .NET y máquinas de estados.
+🔑 **Y de paso devolvió los SEIS repositorios en plano que las ocho consultas obligadas no vieron
+(`93-D4`).**
+
+
 ## 2026-12-28 — pasada 92: **la serie, no la fotografía** — el campo de licencia del catálogo mundial lleva **57 puntos mensuales a CERO SPDX**, y el 65 % de las declaraciones legibles del agregador salen de **un commit y un país**
 
 **Censo TEMPORAL de la capa de datos del plano, reconstruido desde la historia git de los dos artefactos que

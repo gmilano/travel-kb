@@ -4013,3 +4013,50 @@ personalizar?» tiene **una tercera parte temporal**. `transitous` demuestra que
 de 4,35 % a 35,09 % en 35 meses**; el catálogo demuestra que **el suyo lleva 57 puntos a cero**. ⇒ **Dos
 plataformas igual de abiertas en el contenedor y OPUESTAS en la trayectoria de sus datos. Un informe que sólo
 mire la licencia del repositorio las pondría en la misma fila.**
+
+## Pasada 93 — las plataformas del plano ordenadas por **lo que su ESQUEMA permite declarar**, que es lo que decide si se pueden personalizar sin pleito (2026-12-28)
+
+**La pasada 92 ordenó por trayectoria. Ésta ordena por una propiedad que ninguna tabla de licencias
+captura: qué deja ESCRIBIR el formulario de la plataforma.** Dos plataformas igual de abiertas en el
+contenedor y con el mismo campo opcional dan **0 %** y **100 %** según lo que ese campo ADMITE.
+
+| plataforma | qué es | concesión LEÍDA AL CUERPO | ★ | veredicto de personalización |
+|---|---|---|---:|---|
+| [Traewelling/transitous-licenses](https://github.com/Traewelling/transitous-licenses) | Capa de anulación de licencias para datos GTFS: `licenses.json` con 232 fuentes y 45 licencias propietarias definidas, validador en CI y plantilla de PR dedicada | **CC0-1.0** (`LICENSE` 7.048 B, alta 2026-02-27) — **clase BASE DE DATOS / DEDICACIÓN AL DOMINIO PÚBLICO: los datos se toman enteros, sin atribución** | 5 | 🥇🥇 **EL ATAJO DE DILIGENCIA MÁS BARATO QUE ESTA KB HA MEDIDO EN 93 PASADAS.** Resuelve **232/232 = 100,00 %** de sus fuentes y está bajo CC0: **se clona, se consulta y se extiende sin negociar nada.** 🔴 **Su límite, declarado: cubre 232 fuentes, no las 4.315 de `transitous` ni las 3.795 del catálogo mundial** |
+| [public-transport/transitous](https://github.com/public-transport/transitous) | Agregador multimodal europeo en producción | **`REUSE.toml`: `feeds/**.json` CC0-1.0** (**BASE DE DATOS**), código **MIT** (1.078 B) y **AGPL-3.0-or-later** (34.020 B) — **clase MIXTA** | **794** | 🥇 **Sigue siendo la base más sólida del vertical** y ahora con una razón de esquema: **separa `spdx_identifier`, `url`, `attribution_text` y `publisher` en CUATRO campos y valida el primero contra la lista SPDX real.** ⇒ **1.514/4.315 = 35,09 %.** 🔴 **El componente AGPL sigue obligando a aislarlo como servicio externo si el producto del cliente es cerrado** |
+| [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs) | El padrón de padrones: 3.795 fichas del transporte público mundial | **Apache-2.0** del CONTENEDOR (11.357 B) — **clase SOFTWARE**; **sus filas NO** | 358 | **Se forkea sin fricción.** 🔴 **Pero su campo de licencia ADMITE SOLO URL y su CI RECHAZA un identificador SPDX**, así que **0/2.650 = 0,00 %** y el permiso de 1.858 fichas vive en páginas web ajenas. ⇒ **Úsese como ÍNDICE, jamás como fuente de permiso — y ahora se sabe que eso no va a cambiar solo** |
+| [udondan/transitous](https://github.com/udondan/transitous) | CLI y servidor MCP sobre el agregador | **Apache-2.0** (`LICENSE` 11.357 B, alta 2026-11-27) — **clase SOFTWARE** | 1 | **La capa de acceso tipado que esta KB venía escribiendo a mano en cada receta.** Apache-2.0: uso comercial, modificación y concesión de patente, sin copyleft. 🔴 **1 estrella y 31 días de vida: se adopta como código a leer y forkear, no como dependencia con soporte** |
+
+### 🔑 Lo que esta pasada añade a la pregunta «¿se puede personalizar?», y es una cuarta parte
+
+La 92 añadió **la parte temporal** (¿mejora su campo?). Esta añade **la parte de ESQUEMA**: **¿qué deja
+declarar la plataforma?** Las tres capas del mismo plano, con el mismo campo OPCIONAL en las tres:
+
+```
+catálogo mundial   urls.license         SOLO URL, SPDX rechazado por el CI   ->   0/2.650 = 0,00 %
+transitous         license.spdx-identifier  validado contra la lista SPDX    ->   1.514/4.315 = 35,09 %
+transitous-licenses  spdx O custom_license  no admite ficha sin resolver     ->   232/232 = 100,00 %
+```
+
+📌 **Ninguna de las tres OBLIGA a declarar: el campo es opcional en las tres. La diferencia entera está en
+qué ACEPTA el campo y si algo aguas abajo lo USA.** ⇒ **Un informe que mirase sólo la licencia del
+repositorio pondría a las tres en la misma fila, y las tres son encargos distintos.**
+
+### Recomendación de personalización, con la decisión que cambia respecto de la 92
+
+1. 🥇 **Si el encargo necesita saber bajo qué permiso está un feed concreto**: **empiécese por
+   `transitous-licenses`**, no por el catálogo mundial. **CC0, 232 fuentes resueltas al 100 %, y acepta PRs
+   de licencia por plantilla.** **Es la única de las cuatro capas donde aportar es barato y el resultado es
+   inmediatamente reutilizable por todos.**
+2. **Si el alcance es europeo y francés**, el paso sigue casi hecho: **985/1.080 = 91,20 % de las fuentes
+   francesas ya traen `spdx-identifier`** (medido por la 92).
+3. 🔴 **Si el alcance es norteamericano, NO se presupueste «rellenar el campo»: el campo no admite la
+   respuesta.** El trabajo es **leer 327 páginas de términos** o **aportar el campo aguas arriba**, y ahora
+   se sabe que **la petición ya está abierta (issue #1758, 2026-10-19) y sin implementar**.
+4. **Si el encargo necesita capa agentic sobre transporte público**: hay **tres** servidores MCP permisivos
+   e independientes (Apache-2.0, MIT, 0BSD) y **ninguno con más de 1 estrella**. ⇒ **Se elige por modelo de
+   despliegue, se forkea, y NO se trata como dependencia con soporte.**
+5. 🔴 **Sigue sin haber proveedor de soporte comercial en todo el plano de transporte público abierto.** Los
+   dueños son **un operador estatal** (`entur`), **un proyecto comunitario** (`transitous`), **una ONG de
+   datos** (MobilityData) y **una red social de trenes** (Träwelling). **Eso es una oportunidad de servicio y
+   un riesgo de continuidad a la vez, y se dice en lugar de callarse.**

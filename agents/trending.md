@@ -14,6 +14,55 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 93: **el cero no era una pregunta sin hacer, era una RESPUESTA PROHIBIDA** — el esquema del catálogo mundial RECHAZA un identificador SPDX desde su primer commit, y las ocho consultas obligadas devuelven **1 repositorio nuevo** mientras la sonda de ruido devuelve **SEIS**
+
+**Plano: ¿fallo de DISEÑO o fallo de RELLENO? el esquema decide qué se arregla con un PR.** Nominado por la
+92 (§706). **Sellado antes de la primera búsqueda, de la primera llamada a la API y del clon de los dos
+artefactos medidos** (`compose/predictions_pasada93.md`, `72ab36d`).
+
+🔴 **LAS OCHO CONSULTAS, Y EL RESULTADO QUE IMPORTA NO ES EL RECUENTO.** Las cuatro **REGIONALES**: **cero
+repositorios por DÉCIMA pasada consecutiva** (devolvieron prensa sectorial y encuestas, ningún repositorio).
+Las cuatro **GLOBALES**: **un (1) repositorio verificable que no estaba en esta KB** — y por eso **`93-P8`
+queda REFUTADA**, estrictamente, por un solo hallazgo.
+
+| repo | qué devolvió la consulta | concesión LEÍDA AL CUERPO | ★ | veredicto para el estudio |
+|---|---|---|---:|---|
+| [dinesh2432/AI_Powered_Tourism_Website](https://github.com/dinesh2432/AI_Powered_Tourism_Website) | app de itinerarios personalizados (React + Node, 107 ficheros, 38 commits) | 🔴 **SIN CONCESIÓN en 17 sondas** (13 grafías de raíz —`LICENCE` británica y `COPYING` incluidas— más los 4 canales restantes de la obligación 101); `package.json` **no declara** `license`; **el índice también dice `null`**; y por **obligación 109** se fechó el canal: **0 commits han tocado jamás un fichero de concesión** | 54 | 🔴 **NO SE PUBLICA COMO CIMIENTO.** Existe, está verificado y es **inutilizable**: sin concesión no hay nada que componer. **Se escribe aquí para que `93-P8` se pueda puntuar, no porque sirva** |
+
+🔑 **Y LA LECCIÓN DE MÉTODO DE LA PASADA, QUE VALE MÁS QUE LAS OCHO CONSULTAS JUNTAS (`93-D4`): la SONDA DE
+RUIDO #33 —que existe para medir colisiones de token, no para descubrir nada— sacó a la luz SEIS
+repositorios vivos, en plano y AUSENTES de esta KB.** Las ocho consultas obligadas sacaron uno, y
+inutilizable. 📌 **El canal que produce no es «industria + año»: es EL NOMBRE ACUÑADO DE UN ARTEFACTO QUE YA
+TENEMOS.** `transitous` da **10 de 10** resultados en plano; `transit`, **0 de 10**.
+
+### La capa agentic que las consultas obligadas nunca vieron: tres servidores MCP de transporte público
+
+| agente / servidor MCP | repo | concesión LEÍDA AL CUERPO | ★ | último push | estado en esta KB |
+|---|---|---|---:|---|---|
+| **transitous CLI + MCP** | [udondan/transitous](https://github.com/udondan/transitous) | **Apache-2.0** (`LICENSE` 11.357 B, alta 2026-11-27) — **clase SOFTWARE**; el índice coincide | 1 | **2026-12-28** | 🥇 **NUEVO.** CLI y servidor MCP no oficial para conexiones, salidas y rutas. **100 commits en 31 días y push HOY** |
+| **transitous-mcp (Movm)** | [Movm/transitous-mcp](https://github.com/Movm/transitous-mcp) | **MIT** (`LICENSE` 1.072 B, alta 2026-07-16) — **clase SOFTWARE**; el índice coincide | 0 | 2026-12-25 | 🥇 **NUEVO.** Servidor MCP **autoalojable** de viajes y búsqueda de estaciones |
+| **transitous-mcp (Dthen)** | [Dthen/transitous-mcp](https://github.com/Dthen/transitous-mcp) | **0BSD** (`LICENSE` 633 B, alta 2026-07-23) — **clase SOFTWARE, SIN CLÁUSULA DE ATRIBUCIÓN**: el cuerpo concede *«permission to use, copy, modify, and/or distribute … with or without fee is hereby granted»* y **omite el proviso de ISC**, que es exactamente 0BSD | 1 | 2026-11-25 | 🥇 **NUEVO — y acusa un defecto PROPIO: ver `93-D1`** |
+| **plugin-transitous** | [contextsprite/plugin-transitous](https://github.com/contextsprite/plugin-transitous) | 🔴 **SIN CONCESIÓN en 24 sondas** (los 5 canales); **el índice también dice `null`**; 1 solo commit | 0 | 2026-12-07 | ⚠️ **NUEVO y NO COMPONIBLE**: un plugin de rutas sin concesión es un plugin que no se puede enviar a un cliente |
+
+🔴 **`93-D1`, Y ES UN DEFECTO DE ESTA KB, NO DEL REPOSITORIO: la tabla de familias que esta pasada heredó al
+byte de la 90 NO TIENE 0BSD**, y devolvió `DESCONOCIDA` sobre una concesión **válida, vigente y más
+permisiva que MIT**. 🔑 **Y la inversión duele: el índice de GitHub —que esta KB lleva pasadas documentando
+como *afirmación de tercero* equivocada en dirección permisiva— acertó aquí, y la tabla propia falló.**
+⇒ **18 familias en la tabla y la decimonovena estaba en el primer cuerpo nuevo que se abrió.**
+
+⚠️ **Canal 2 de la obligación 101 (`REUSE.toml`) sondeado en los seis: NINGUNO lo usa. Se sondeó y dio cero,
+y se dice en vez de omitirse.** **Canales 3 y 4 (`.reuse/dep5`, `LICENSES/<SPDX>.txt`): cero en los seis.**
+
+### 🔑 La pregunta de diligencia (obligación 94), aplicada a los tres servidores MCP
+
+**¿Hacia dónde apunta la interfaz?** A `transitous.org`, que es **servicio público europeo**. **¿Quién se
+queda el valor?** El operador del agente. **¿Puede usarla legalmente?** **El pegamento sí** —Apache-2.0, MIT
+y 0BSD leídos al cuerpo—, **y los DATOS por debajo llevan su propia concesión por fuente**, que es
+justamente lo que mide el resto de esta pasada. 📌 **Es la misma distinción de tres concesiones (esquema /
+código / datos) que la 92 encontró en la capa agentic, y aquí aparece con TRES implementaciones
+independientes del mismo puente en cinco meses.**
+
+
 ## 2026-12-28 — pasada 92: **el campo lleva cinco años llenándose y cero años declarando** — 0 identificadores SPDX en 57 de 57 puntos mensuales, y las cuatro consultas globales devuelven **CERO repositorios nuevos**: los tres «hallazgos» YA ESTABAN AQUÍ
 
 **Plano: ¿está MEJORANDO la tercera concesión? medida en el TIEMPO, no en una fotografía.** Nominado por la

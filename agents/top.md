@@ -6721,3 +6721,49 @@ apunta.** ⇒ **¿Hacia dónde apunta la interfaz? A Fliggy. ¿Quién se queda e
 usarla legalmente? El PEGAMENTO sí —MIT leído al cuerpo—, el CATÁLOGO no, porque es un servicio externo con
 sus propios términos.** 📌 **Es la distinción de las tres concesiones (esquema / código / datos) trasladada
 una capa arriba, a la capa agentic, y es la primera vez que esta KB la encuentra ahí.**
+
+## 2026-12-28 — pasada 93: **la capa agentic del transporte público abierto existe, es TRIPLE y nació en cinco meses** — y la encontró la sonda de ruido, no las ocho consultas
+
+**Plano: ¿fallo de DISEÑO o fallo de RELLENO?** Nominado por la 92 (§706). Lo que sigue es la capa agentic
+que el plano tenía debajo y que esta KB no había visto.
+
+🔴 **ANTES DE LLAMAR «NUEVO» A NADA se corrió el CHEQUEO 6 de la puerta, por `92-D6`** —la pasada anterior
+estuvo a punto de publicar como hallazgos tres repositorios que ya tenían ocho filas aquí—. **De los siete
+repositorios que las consultas y la sonda devolvieron, SEIS no aparecían en ningún fichero de esta KB y uno
+sí.** **Las cifras son las dos que el chequeo imprime, no la filtrada.**
+
+| agente / servidor MCP | repo | concesión LEÍDA AL CUERPO | ★ | último push | por qué importa |
+|---|---|---|---:|---|---|
+| **transitous (CLI + MCP)** | [udondan/transitous](https://github.com/udondan/transitous) | **Apache-2.0** (`LICENSE` 11.357 B, canal 1, alta **2026-11-27** por obligación 109) — **clase SOFTWARE** | 1 | **2026-12-28** | 🥇 **El puente tipado más completo del vertical de transporte público abierto**: conexiones, salidas y rutas sobre `transitous.org`. **100 commits en 31 días.** Apache-2.0 es **la concesión más cómoda del segmento**: uso comercial, modificación y patente, sin copyleft |
+| **transitous-mcp (autoalojable)** | [Movm/transitous-mcp](https://github.com/Movm/transitous-mcp) | **MIT** (`LICENSE` 1.072 B, canal 1, alta 2026-07-16) — **clase SOFTWARE** | 0 | 2026-12-25 | **Servidor MCP autoalojable** de viajes y búsqueda de estaciones. **Autoalojable importa**: el dato de ruta no sale de la infraestructura del cliente |
+| **transitous-mcp (0BSD)** | [Dthen/transitous-mcp](https://github.com/Dthen/transitous-mcp) | **0BSD** (`LICENSE` 633 B, canal 1, alta 2026-07-23) — **clase SOFTWARE, SIN CLÁUSULA DE ATRIBUCIÓN** | 1 | 2026-11-25 | **La concesión más permisiva que esta KB ha leído en 93 pasadas**: concede uso, copia, modificación y distribución *«with or without fee»* y **omite el proviso de ISC**, de modo que **ni siquiera obliga a conservar el aviso de copyright** |
+| **plugin-transitous** | [contextsprite/plugin-transitous](https://github.com/contextsprite/plugin-transitous) | 🔴 **SIN CONCESIÓN en 24 sondas** (los 5 canales de la obligación 101) — **clase NINGUNA** | 0 | 2026-12-07 | ⚠️ **No componible.** Un plugin de rutas de 1 commit sin concesión no se envía a un cliente |
+| **AI_Powered_Tourism_Website** | [dinesh2432/AI_Powered_Tourism_Website](https://github.com/dinesh2432/AI_Powered_Tourism_Website) | 🔴 **SIN CONCESIÓN en 17 sondas** (13 grafías + 4 canales) — **clase NINGUNA** | 54 | 2026-09-14 | 🔴 **El único que devolvieron las OCHO consultas obligadas, y es inutilizable.** Se publica para que `93-P8` se pueda puntuar |
+| **flyai-skill** | [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | **MIT** (leída al cuerpo por la 92, 1.070 B) — **clase SOFTWARE** | 1.320 | — | ⚠️ **YA ESTABA en esta KB.** Re-citado por la consulta de APAC, **no descubierto** |
+
+🔑 **LA LECTURA, Y ES NUEVA EN ESTE VERTICAL: TRES implementaciones independientes del MISMO puente MCP hacia
+el MISMO servicio en CINCO MESES** (julio, julio y noviembre de 2026), **por tres autores sin relación, con
+tres concesiones distintas (MIT, 0BSD, Apache-2.0) y ninguna con más de 1 estrella.**
+📌 **Eso no es un ecosistema maduro: es una necesidad evidente que varios resolvieron por separado sin
+enterarse unos de otros.** ⇒ **Para un encargo, la consecuencia práctica es que NO hay un estándar de facto
+al que sumarse y sí tres bases permisivas entre las que elegir** — y la elección es por **modelo de
+despliegue** (autoalojado: `Movm`), **completitud** (`udondan`) o **mínima fricción legal** (`Dthen`, 0BSD).
+
+### 🔴 `93-D1` — el defecto que este hallazgo acusa, y es de esta KB
+
+**La tabla de familias que esta pasada heredó AL BYTE de `compose/pasada90_lector_concesion.py` tiene 18
+familias y NINGUNA es 0BSD.** Devolvió `DESCONOCIDA` sobre `Dthen/transitous-mcp` y **sólo se resolvió
+leyendo los 633 B a mano**. 🔑 **Y la inversión es la que duele: el índice de GitHub —que esta KB lleva
+pasadas documentando como «afirmación de tercero», equivocada DOS de 11 veces en la 89 y siempre en
+dirección permisiva— dijo `0BSD` y ACERTÓ, mientras la tabla propia falló.**
+⇒ **La decimonovena familia estaba en el primer cuerpo nuevo que esta pasada abrió. Se nomina su arreglo.**
+
+### 🔑 La pregunta de diligencia entera (obligación 94), para los tres MCP
+
+**¿Hacia dónde apunta la interfaz?** A `transitous.org`, **servicio público europeo**, no a un inventario
+comercial — a diferencia de `flyai-skill`, que apunta a Fliggy. **¿Quién se queda el valor?** El operador del
+agente; el servicio no cobra ni intermedia la reserva. **¿Puede el cliente usarla legalmente?** **El pegamento
+sí** (Apache-2.0 · MIT · 0BSD, los tres leídos al cuerpo) **y los DATOS llevan su concesión POR FUENTE**, que
+es el objeto del resto de esta pasada: **1.514 de 4.315 fuentes traen `spdx-identifier` y el resto no**.
+📌 **La diferencia con el plano de Fliggy es que aquí el inventario NO es de nadie que cobre por él — pero
+sigue sin estar concedido en bloque, y eso no lo arregla la licencia del MCP.**

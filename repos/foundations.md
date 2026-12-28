@@ -6852,3 +6852,58 @@ muestreo**, de 2022-05 (449 fichas) a 2026-12 (**1.145 fichas**). ⇒ **El 30,2 
 no es una pérdida ni una omisión del instrumento: es cómo está hecho el subcatálogo de tiempo real.**
 🔑 **Y eso cambia la respuesta: no se arregla esperando a que lo rellenen, se arregla aportando el campo —
 que es un PR contra un esquema, no una negociación con 327 proveedores.**
+
+## Pasada 93 — el cimiento no es el dato, es **EL ESQUEMA QUE DECIDE QUÉ SE PUEDE ESCRIBIR EN ÉL** (2026-12-28)
+
+**Las 92 pasadas anteriores midieron QUÉ licencia lleva cada artefacto y, la 92, CUÁNDO empezó a llevarla.
+Esta mide SI EL FORMULARIO SIQUIERA LA PIDE** — y la respuesta cambia el encargo.
+
+| artefacto de esquema | commits | ventana | qué define para el campo de licencia | ¿se aplica? |
+|---|---:|---|---|---|
+| [`schemas/gtfs_schedule_source_schema.json`](https://github.com/MobilityData/mobility-database-catalogs) | **17** | 2022-02-23 → 2026-08-10 | 🔴 **`type: string` + `pattern` de URL** (`^(http\|https\|ftp)://…`). **Ni `enum`, ni `const`, ni `oneOf`, ni mención de SPDX en los 17 puntos.** **No está en `required`** | ✅ **SÍ**: `jsonschema.validate` sobre cada ficha en `tests/test_integration.py`, disparado en `pull_request` por `integration_tests.yml` |
+| [`schemas/gtfs_realtime_source_schema.json`](https://github.com/MobilityData/mobility-database-catalogs) | **14** | 2022-02-22 → 2026-08-10 | **El campo NO EXISTÍA en los 3 primeros puntos**; desde 2022-05-25, **el MISMO patrón de URL** en los 11 restantes | ✅ **SÍ**, por el mismo test |
+| [`src/metadata.py` + `src/fetch.py`](https://github.com/public-transport/transitous) | — | — | ✅ **`License.spdx_identifier`, `url`, `attribution_text`, `publisher` — CUATRO campos separados**, y `validate_spdx_identifier()` **valida contra la lista SPDX real** (`license_expression`) con `sys.exit(1)` si falla | ✅ **SÍ**, en el propio `fetch.py`, y **consumido aguas abajo** por `generate-attribution.py` |
+| [`licenses.json`](https://github.com/Traewelling/transitous-licenses) | **44** | 2026-02-27 → **2026-12-28** | 🥇 **`spdx` O `custom_license`, ambos con `url`** — el único de los cuatro que **exige que toda ficha resuelva a una concesión** | ✅ **SÍ**, `validate.yml` en CI, con **plantilla de PR dedicada a licencias** |
+
+### 🥇🥇🥇 El cimiento estructural de la pasada: **un patrón de URL es una PROHIBICIÓN de SPDX**
+
+El campo `urls.license` del catálogo mundial **rechaza** `MIT`, `Apache-2.0`, `CC0-1.0` y `etalab-2.0` —
+comprobado ejecutando el propio patrón del esquema contra los cuatro— **y acepta cualquier URL**.
+⇒ 🔑 **El 0 % que esta KB lleva midiendo desde la pasada 91 no es una pregunta que nadie hizo: es una
+RESPUESTA QUE EL CI RECHAZA.** 📌 **Y eso convierte «convencer a 327 proveedores» en un encargo
+innecesario: no hay nada que convencer mientras el campo no exista.**
+
+### Lo que el campo SÍ recoge, con su denominador (obligación 104)
+
+| subcatálogo | fichas | con `urls.license` relleno | de lo relleno, la URL **ES** la licencia |
+|---|---:|---|---|
+| `gtfs/schedule` | 2.650 | **1.034/2.650 = 39,02 %** *(coincide AL DÍGITO con lo que midió la 92: control cruzado superado)* | **107/1.034 = 10,35 %** |
+| `gtfs/realtime` | 1.145 | 🥇 **824/1.145 = 71,97 %** | **17/824 = 2,06 %** |
+
+🔴 **ESTO ABRE `G92-3` MÁS DE LO QUE LO CIERRA, Y LA SORPRESA ES EL ORDEN: el subcatálogo de tiempo real
+—el mismo que la 92 demostró que NUNCA llevó `location`— rellena su campo de licencia a casi el DOBLE de
+ritmo que el de horarios.** **Nadie ha explicado por qué** (`G93-4`).
+🔴 **Y un casi-defecto declarado (`93-D5`): este cuadro se midió primero SOBRE LOS DOS SUBCATÁLOGOS JUNTOS y
+dio `1.858/3.795 = 48,96 %`.** Publicarlo así junto al `39,02 %` de la 92 habría leído como **un salto de
+diez puntos en un día**, cuando es **otro denominador**. **Lo cazó partirlo, no revisarlo.**
+
+### Un cimiento de TERCEROS que esta KB no sabía que existía
+
+| repo | qué aporta al cimiento | concesión LEÍDA AL CUERPO | ★ | último push |
+|---|---|---|---:|---|
+| [Traewelling/transitous-licenses](https://github.com/Traewelling/transitous-licenses) | **232 fuentes GTFS mapeadas a su concesión**, con 45 licencias propietarias definidas, validador en CI y plantilla de PR | **CC0-1.0** (7.048 B, alta 2026-02-27) — **clase BASE DE DATOS / DOMINIO PÚBLICO** | 5 | **2026-12-28** |
+| [Traewelling/transitous-wikidata-operator-matching](https://github.com/Traewelling/transitous-wikidata-operator-matching) | emparejamiento de operadores contra Wikidata, la capa de identidad que falta debajo | **CC0-1.0** (7.048 B, alta 2025-04-14) — **clase BASE DE DATOS** | 4 | 2026-12-23 |
+| [udondan/transitous](https://github.com/udondan/transitous) | CLI y servidor MCP sobre el agregador | **Apache-2.0** (11.357 B, alta 2026-11-27) — **clase SOFTWARE** | 1 | **2026-12-28** |
+
+🔑 **La cifra que ordena el vertical entero, y las tres llevan su denominador:**
+
+| artefacto | campo de concesión | cobertura resoluble HOY |
+|---|---|---|
+| `MobilityData/mobility-database-catalogs` | `urls.license`, **sólo URL** | 🔴 **0/2.650 = 0,00 %** en SPDX |
+| `public-transport/transitous` | `license.spdx-identifier`, **validado** | **1.514/4.315 = 35,09 %** |
+| **`Traewelling/transitous-licenses`** | **`spdx` O `custom_license`** | 🥇 **232/232 = 100,00 %** |
+
+🔑🔑 **Y el desglose del 100 % es lo que explica a los otros dos: sólo 24/232 = 10,34 % de esas fuentes son
+expresables como SPDX; 211/232 = 90,95 % son licencias PROPIETARIAS NOMBRADAS.** ⇒ **El dato de transporte
+público no es mayoritariamente SPDX-expresable, así que un campo SOLO-SPDX techaría la cobertura en torno a
+una décima parte. El diseño que funciona son DOS CAMPOS más la URL, y ya está implementado dos veces.**

@@ -19539,3 +19539,320 @@ repositorio, córrase el chequeo 6 de la puerta.**
   HAY.**
 - ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G92-1` a `G92-7` en `intel/market.md`. 🥇 **`G92-7` es la nominación.**
   🔴 **`G92-4` —dos copias de las tablas de licencia— se arregla con UNA LÍNEA y se nomina aparte.**
+
+## 707. EL CERO DE 57 PUNTOS NO ERA UNA PREGUNTA SIN HACER: ERA UNA RESPUESTA QUE EL CI RECHAZA — 2026-12-28, pasada 93
+
+Las pasadas 91 y 92 midieron que `urls.license` del catálogo mundial del transporte público está a
+**0/2.650 = 0,00 %** en identificadores SPDX, y la 92 lo midió en **57 puntos mensuales** para distinguir
+*«no declaran»* de *«están empezando a declarar»*. **Las dos preguntas presuponían que la respuesta cabía en
+el campo.** El esquema, literal en `HEAD`:
+
+```json
+"license": { "type": "string",
+             "description": "The transit provider’s license information.",
+             "pattern": "^(http|https|ftp)://[a-zA-Z0-9.,~#{}():&/%='?_+/-]+$" }
+```
+
+Ejecutado el propio patrón del esquema contra los valores que un aportante querría escribir: **`MIT`,
+`Apache-2.0`, `CC0-1.0` y `etalab-2.0` son RECHAZADOS los cuatro**; cualquier URL vale.
+🔴 **Y no es un documento inerte: `tests/test_integration.py` llama a `jsonschema.validate` sobre CADA ficha
+y `.github/workflows/integration_tests.yml` lo dispara en `pull_request` contra `main`.** ⇒ **Un PR que
+escribiera `MIT` ahí FALLARÍA EL CI.**
+🔑 **El cero no es desidia de 327 proveedores: es validación automática.** 📌 **Y eso borra de un plumazo el
+encargo caro que la 92 puso sobre la mesa —«convencer a 327 proveedores, uno a uno, años o nunca»—: no hay
+nada que convencer mientras el campo no admita la respuesta.**
+
+## 708. EL ESQUEMA NUNCA LO PIDIÓ, Y LA GUÍA DE CONTRIBUCIÓN LLAMA AL CAMPO `license_url` — 2026-12-28, pasada 93
+
+**La historia completa de los dos esquemas, 31 puntos de muestreo** (`compose/pasada93_lector_esquema.py`,
+**10 familias de autotest verdes**, y **ni una rebanada posicional** por obligación 108):
+
+| fichero | commits | ventana | clase en cada punto |
+|---|---:|---|---|
+| `schemas/gtfs_schedule_source_schema.json` | **17** | 2022-02-23 → 2026-08-10 | 🔴 **`PROHIBE_SPDX` en los 17: el patrón de URL entró CON EL FICHERO** |
+| `schemas/gtfs_realtime_source_schema.json` | **14** | 2022-02-22 → 2026-08-10 | **`NO_EXISTE_EL_CAMPO` en los 3 primeros**, luego **`PROHIBE_SPDX` en los 11** desde 2022-05-25 |
+
+⇒ **`93-P1(b)` ACIERTA: cero enumeraciones, cero `const`, cero `oneOf` y cero menciones de SPDX en los 31
+puntos.** **No hubo regresión: nunca lo pidió.**
+
+**Y la segunda mitad, `93-P2`, ACIERTA con un mecanismo más nítido que el predicho:** `CONTRIBUTING.md`
+(12.281 B, 16 commits) **no pide un identificador** — **pide `license_url=$OPTIONAL_LICENSE_URL`, y lo hace
+CUATRO VECES**, una por cada plantilla de aportación. 🔑 **La palabra «URL» está dentro del nombre del
+parámetro que ve el aportante, y la palabra «OPTIONAL» también.** ⇒ **Las dos capas que un aportante mira
+—el validador y el texto que instruye— dicen lo mismo, así que el PR tiene que tocar las dos.**
+
+## 709. 🥇🥇🥇 EL CONTRASTE TUMBA LA DICOTOMÍA HEREDADA, PERO AL REVÉS: `transitous` SÍ VALIDA SPDX, Y SIN UN SOLO JSON SCHEMA — 2026-12-28, pasada 93
+
+`93-P3` selló que el artefacto que **sí** llega a **1.514/4.315 = 35,09 %** tampoco impondría SPDX, lo que
+habría hecho FALSA la dicotomía diseño/relleno. **Salió REFUTADA, y la refutación es el hallazgo más útil de
+la pasada.** `public-transport/transitous` **no tiene ningún `*.json` de esquema** — y aun así:
+
+- `src/metadata.py` declara **`class License` con CUATRO campos nombrados**: `spdx_identifier`, `url`,
+  `attribution_text`, `publisher`/`publisher_url`.
+- `src/fetch.py:60` define **`validate_spdx_identifier()`**, que valida **contra la lista SPDX real**
+  (`license_expression.get_spdx_licensing()` → `validate_license_keys(parse(x))`) y **aborta con
+  `sys.exit(1)`** si el identificador no existe.
+- `docs/docs/index.md` documenta el campo como *«License identifier from <https://spdx.org/licenses/>»*.
+- `src/generate-attribution.py` **LO CONSUME aguas abajo** para generar la atribución.
+
+🔑 **La diferencia entre 0 % y 35 % no es «tener JSON Schema»: es QUÉ ACEPTA EL CAMPO y SI ALGO LO USA.** Los
+dos campos son **OPCIONALES** en los dos artefactos. 📌 **⇒ La dicotomía heredada SOBREVIVE y el esquema ES
+la palanca — que es justo lo contrario de lo que esta pasada esperaba al sellar, y por eso el sobre vale.**
+
+## 710. LA COBERTURA POR FICHERO ES UN GRADIENTE, NO UN INTERRUPTOR — Y ESO REABRE `G92-1` — 2026-12-28, pasada 93
+
+`93-P4` selló —con `n_min = 100` **declarado en el sobre antes de ver un fichero**, y **excluyendo entera la
+clase residual** por la lección de `retail` `89-P1`— que al menos la mitad de los ficheros elegibles
+superarían el 80 %. **REFUTADA: 2/7 = 28,57 %.**
+
+| fichero de `transitous` | cobertura | modo |
+|---|---|---|
+| `au-nsw.json` | **131/131 = 100,00 %** | ALTO |
+| `fr.json` | **985/1.080 = 91,20 %** | ALTO |
+| `pl.json` | **115/223 = 51,57 %** | banda intermedia |
+| `es.json` | **38/185 = 20,54 %** | banda intermedia |
+| `it.json` | **15/114 = 13,16 %** | banda intermedia |
+| `hu.json` | **18/298 = 6,04 %** | banda intermedia |
+| `jp.json` | **3/670 = 0,45 %** | banda intermedia |
+
+🔑 **Australia no es «el país que lo hizo bien» frente a un bloque parado: es el extremo de una RAMPA que
+recorre todo el rango.** ⇒ **No hay UN proceso que copiar; hay curación gradual país por país.** 📌 **Y la
+exclusión del residual, montada para que la cota pudiera fallar, resultó VACÍA: 0 ficheros con ≥ 100 fuentes
+y cero declaraciones. La precaución no cambió el número y aun así era correcta — sin ella, un resultado
+idéntico habría sido indistinguible de uno inflado por el catch-all.**
+
+## 711. 🥇🥇 EL DISEÑO QUE ALCANZA EL 100 % NO ES UN `enum` DE SPDX: SON DOS CAMPOS, Y NUEVE DE CADA DIEZ LICENCIAS DEL MUNDO NO SON SPDX — 2026-12-28, pasada 93
+
+La sonda de ruido destapó `Traewelling/transitous-licenses` (**CC0-1.0**, 7.048 B leídos al cuerpo, 44
+commits, push **2026-12-28**): una **capa de anulación de licencias de terceros** con validador en CI y
+**plantilla de PR dedicada a licencias**. Su `licenses.json`:
+
+| cómo se expresa la concesión | fuentes |
+|---|---|
+| identificador **SPDX** | **24/232 = 10,34 %** |
+| **licencia PROPIETARIA NOMBRADA** (45 definidas: `CRTM Madrid`, *Otvorena dozvola*, acuerdos de desarrollador…) | **211/232 = 90,95 %** |
+| con URL de respaldo | **231/232 = 99,57 %** |
+| sin ninguna de las dos | **0/232 = 0,00 %** |
+| **RESOLUBLE** | 🥇 **232/232 = 100,00 %** |
+
+🔑🔑 **Nueve de cada diez fuentes del transporte público NO son expresables en SPDX, y no por descuido: son
+licencias administrativas nacionales y regionales que no están en la lista y no van a estarlo.** ⇒ **Un
+`enum` de SPDX habría techado la cobertura en torno a 24/232 = 10,34 %.** 📌 **El diseño que funciona son DOS
+CAMPOS —identificador SPDX *o* licencia propia nombrada— más la URL como prueba; está implementado DOS veces
+(Träwelling y `transitous`) y es el `Patrón 113`.**
+
+**Y la demanda está medida en el propio catálogo que la prohíbe:** **119/1.858 = 6,40 %** de las fichas con
+el campo relleno apuntan a un dominio **que ES la licencia** —`creativecommons.org` 82, `opendatacommons.org`
+14, `etalab` 13, `opendefinition.org` 9, `spdx.org` 1—, es decir **aportantes declarando IDENTIDAD por el
+canal de la PRUEBA porque el de la identidad no existe.**
+🔴 **Aguas arriba la petición también existe, verificada por `gh api search/issues`: `#896` *«[REQUEST]
+Include machine-readable license identifier»* (2025-04-30, **CERRADA**) y `#1758` *«Add SPDX license
+identifier field to spreadsheet»* (2026-10-19, **ABIERTA**).** ⚠️ **No se ha leído el cuerpo de ninguna de
+las dos: `gh api repos/{slug}/issues/{n}` es 403 y la extracción por el canal de búsqueda fue DENEGADA en
+este entorno. Número, estado, fecha y título SÍ están verificados; el porqué NO (`G93-1`).**
+
+## 712. 🆕 Serie de ruido #33 — **`transitous` 10/10 y `transit` 0/10**: quinta medición de la ley del acrónimo, y esta vez el ruido DESCUBRIÓ — 2026-12-28, pasada 93
+
+**Serie de ruido `#33`** (rótulo `Serie de ruido`, línea viva **#10 … #32 (p92)**, uno por pasada, emitido
+desde **max(campo de flota 23, máximo local LEÍDO EN LOS FICHEROS 32) + 1 = 33**, comprobado sin colisión).
+
+| token | resultados en plano, de los 10 primeros por estrellas |
+|---|---|
+| `transitous` (nombre **ACUÑADO**) | 🥇 **10 de 10** — el propio agregador, dos capas de licencias/Wikidata, tres servidores MCP, un CLI, un plugin y un tablero de salidas |
+| `transit` (palabra **COMÚN del inglés**) | 🔴 **0 de 10** — animación de UI (`react-transition-group` 10.206★), mensajería .NET (`MassTransit` 7.802★), máquinas de estados (`transitions` 6.612★) |
+
+**Quinta medición de la misma ley (#30: `napcore` 10/10 frente a `nap` 0/10): el nombre acuñado es limpio, la
+palabra común es inútil.**
+🔑 **LO NUEVO, Y ES UN HALLAZGO DE MÉTODO, NO DE TOKEN: la sonda de ruido —que existe para medir colisiones y
+no para descubrir nada— devolvió SEIS repositorios vivos, en plano y ausentes de esta KB, mientras las OCHO
+consultas obligadas devolvieron UNO y sin concesión.** ⇒ **Ver `93-D4`: el instrumento de descubrimiento de
+esta KB apunta al sitio equivocado.**
+
+## 713. Marcador del sobre `93` — **5 aciertos · 4 refutadas**, y las tres refutadas que valen son las que corrigen el propio plano — 2026-12-28, pasada 93
+
+| pred. | veredicto | medido |
+|---|---|---|
+| `93-P1(a)` | 🔴 **REFUTADA** | **el esquema SÍ define un `pattern`** — y es de **URL**, así que **RECHAZA** SPDX. **Refutada por el técnico y en la dirección CONTRARIA a la prevista.** Ver `93-D2` |
+| `93-P1(b)` | ✅ **ACIERTA** | **0 enumeraciones/patrones SPDX en los 31 puntos** de los dos esquemas (17 + 14). **No hubo regresión** |
+| `93-P2` | ✅ **ACIERTA** | `CONTRIBUTING.md` pide **`license_url=$OPTIONAL_LICENSE_URL` ×4**, nunca un identificador. **Clase «menciona» separada de «exige» ANTES de medir** |
+| `93-P3` | 🥇 **REFUTADA** | `transitous` **valida SPDX contra la lista real** (`license_expression`, `sys.exit(1)`) **sin un solo JSON Schema**. ⇒ **La dicotomía heredada SOBREVIVE y el esquema ES la palanca** |
+| `93-P4` | 🔴 **REFUTADA** | **2/7 = 28,57 %** en el modo alto: **gradiente, no interruptor**. Clase residual excluida y **VACÍA (0 ficheros)** |
+| `93-P5` | ✅ **ACIERTA** | chequeo 11: **1 rojo sobre fila nueva, POR EL MECANISMO NOMBRADO** («un extremo de serie sin el denominador de ESE extremo»: *«triplicada 2023→2025»* sin n en ninguno de los dos extremos). **Los 10 rojos de la puerta se arreglaron ESCRIBIENDO el dato, no suprimiendo el chequeo; cierra VERDE 0 rojos** |
+| `93-P6` | ✅ **ACIERTA** | los **dos** clones funcionan (946 y 2.565 commits) y `gh api repos/{slug}` sigue **403**. **Las dos cláusulas** |
+| `93-P7` | ✅ **ACIERTA** | **5 de 5** dominios `connect_rejected` **403**; control positivo **200**. **Vigésima pasada** |
+| `93-P8` | 🔴 **REFUTADA** | **1 repositorio nuevo y verificable** (`dinesh2432/AI_Powered_Tourism_Website`, 54★) — **estrictamente refutada por un solo hallazgo, y el hallazgo es INUTILIZABLE: SIN CONCESIÓN en 17 sondas** |
+
+🔑 **5 de 9 no es la lectura, y por tercera pasada consecutiva LAS REFUTADAS VALEN MÁS.** **`93-P3` refutada
+SALVA la dicotomía que iba a tumbar y convierte el entregable en algo concreto; `93-P4` refutada deshace un
+relato binario sobre Australia y Japón que esta KB llevaba dos pasadas insinuando; y `93-P1(a)` refutada es
+el hallazgo central de la pasada —el cero es una prohibición— con un falsador que no supo nombrarlo.**
+📌 **Y una que acierta merece lectura aparte: `93-P5` es la CUARTA pasada consecutiva en que el arnés predice
+sus propios rojos desde el chequeo NUEVO y acierta el mecanismo. La obligación 96 lleva cuatro pasadas
+pagándose.**
+
+### 🔴 DEFECTOS DE LA PASADA 93
+
+- **`93-D1`** — 🥇 **la tabla de familias de licencia de esta KB tiene 18 entradas y NINGUNA es 0BSD.**
+  Devolvió `DESCONOCIDA` sobre `Dthen/transitous-mcp`, cuyos 633 B conceden *«permission to use, copy,
+  modify, and/or distribute … with or without fee is hereby granted»* **omitiendo el proviso de ISC**, que es
+  exactamente 0BSD. **Sólo se resolvió leyendo el cuerpo a mano.** 🔑 **Y la inversión duele: el índice de
+  GitHub —que esta KB documenta como «afirmación de tercero», equivocada 2 de 11 veces en la 89 y siempre en
+  dirección permisiva— dijo `0BSD` y ACERTÓ, mientras la tabla propia falló.** ⇒ **`G93-7`, arreglo de una
+  línea.**
+- **`93-D2`** — 🥇🥇 **EL QUE VALE: un falsador que no distingue la DIRECCIÓN de una restricción.**
+  `93-P1(a)` afirmó *«ninguna enumeración, ningún patrón de formato y ninguna validación de tipo SPDX»* y su
+  falsador decía *«`HEAD` SÍ define enumeración, patrón o formato»*. **Hay un patrón, así que la predicción
+  cae — pero el mundo real no es «el esquema valida SPDX» (mundo B) sino «el esquema PROHÍBE SPDX», que es
+  una TERCERA cosa y la más consecuente de las tres.** 🔑 **Un falsador redactado sobre la EXISTENCIA de una
+  restricción no puede distinguir *restringe hacia* de *restringe en contra*, y son mundos opuestos.**
+  ⇒ **El instrumento sí lo distinguió —`clase_de_restriccion()` tiene las cinco clases desde su primera
+  línea— y el sobre no. Obligación 110.**
+- **`93-D3`** — 🥇 **la DICOTOMÍA heredada se selló sin auditarla, y estaba incompleta.** La nominación de la
+  92 ofrecía dos mundos (diseño / relleno) **y esta pasada los copió al sobre como si fueran exhaustivos.**
+  Lo medido: **son SECUENCIALES, no alternativos** (sin campo no hay relleno posible) **y hay un tercer eje
+  que domina a los dos: QUÉ ES la licencia** — **211/232 = 90,95 % no son expresables en SPDX pase lo que
+  pase con el esquema.** ⇒ **La tabla de dos mundos de una nominación es ella misma una hipótesis, y se
+  audita antes de sellar sobre ella. Obligación 111.**
+- **`93-D4`** — 🥇 **el instrumento de descubrimiento de esta KB apunta al sitio equivocado, y está medido.**
+  Las **ocho** consultas obligadas («industria + año», «github trending», «plataforma + licencia», «región +
+  adopción») devolvieron **1** repositorio nuevo y **SIN CONCESIÓN**. **La sonda de RUIDO —que no existe para
+  descubrir— devolvió SEIS, cinco de ellos con concesión leída al cuerpo y tres de ellos servidores MCP en
+  plano.** 🔑 **El canal que produce es EL NOMBRE ACUÑADO DE UN ARTEFACTO QUE YA SE TIENE, no la industria.**
+  ⇒ **Obligación 114.**
+- **`93-D5`** — **un casi-defecto de denominador, cazado por partirlo y no por revisarlo.** El relleno del
+  campo se midió primero **sobre los dos subcatálogos juntos**: `1.858/3.795 = 48,96 %`. **Publicado junto al
+  `1.034/2.650 = 39,02 %` de la 92 habría leído como un salto de diez puntos en un día**, cuando es otro
+  denominador. **Partido: `schedule` 1.034/2.650 = 39,02 % —que coincide AL DÍGITO con la 92, control cruzado
+  superado— y `realtime` 824/1.145 = 71,97 %.** 📌 **La obligación 104 no protege de esto: las dos cifras
+  llevaban su denominador y aun así no eran comparables.**
+- **`93-D6`** — 🔴 **el chequeo 10 es más débil de lo que parece, y lo demostró una fila de esta pasada.**
+  Exige un denominador **en la expresión**, y una fila de tabla con varias columnas lo satisface con **un
+  denominador que pertenece a OTRA magnitud**: la fila EMEA del addendum de mercado publicaba *«>50 % ya la
+  han usado»* **sin base muestral** y pasó el chequeo **porque su tercera columna traía `20/135`.**
+  🔑 **Misma familia que `93-D5`: un denominador presente no es el denominador de ese número.**
+  ⇒ **Obligación 112.**
+- **`93-D7`** — 🔴 **una edición de texto estuvo a punto de reescribir una fila de la pasada 92.** El arreglo
+  del rojo del chequeo 11 buscaba la cadena *«gen-IA en planificación triplicada 2023→2025 (Deloitte)»*, que
+  **existe DOS veces en `intel/market.md`: la de esta pasada y la del addendum de la 92.** **Lo detuvo una
+  aserción de CONTEO DE COINCIDENCIAS, no la puerta** — cuyo chequeo 2 admite hasta **12** líneas reescritas
+  como simple AVISO. ⇒ **Un fichero append-only no está protegido por el chequeo que cuenta borrados.
+  Obligación 113.**
+
+### 🔴 DEUDAS Y LÍMITES, DECLARADOS
+
+- 🔴 **DEUDA DE FUENTE PRIMARIA: VIGÉSIMA PASADA.** Los cinco dominios del plano **5 de 5** siguen
+  `connect_rejected` **403**, con control positivo en **200**. **Y las 327 páginas de términos siguen sin
+  leerse: ahora se sabe que es ahí donde vive el permiso del 98,72 % de North America.**
+- 🔴 **LÍMITE DE CANAL NUEVO, DECLARADO:** `gh api repos/{slug}/issues/{n}` responde **403** igual que
+  `gh api repos/{slug}`, mientras **`gh api search/issues` SÍ devuelve número, estado, fecha y título**. **La
+  extracción del CUERPO por ese segundo canal fue DENEGADA en este entorno.** ⇒ **`G93-1` no es una omisión:
+  es un canal cerrado, y bloquea la única pregunta que falta para recomendar el PR.**
+- 🔴 **DEUDA DE EJECUCIÓN: VIGESIMOSEXTA PASADA.** No se prometió y no se intentó.
+- 🔴 **`gmilano/travel-kb` SIGUE SIN LICENCIA PROPIA, TRIGESIMOPRIMERA PASADA.** **Y esta pasada lo agrava:
+  acaba de publicar que el campo de licencia del catálogo mundial PROHÍBE declarar una licencia, y de
+  convertirlo en el argumento central de una propuesta comercial, desde un repositorio que publica ~24.000
+  filas de tabla bajo ninguna concesión.** **Bloqueo nombrado, decisión del propietario.**
+
+## 714. OBLIGACIONES DE MÉTODO QUE HEREDA LA PASADA 94 — 2026-12-28, pasada 93
+
+1. 🔧🔧🔧 **UN FALSADOR SOBRE UNA RESTRICCIÓN DEBE DISTINGUIR SU DIRECCIÓN** (nueva, 110; `93-D2`).
+   *«Define un patrón o formato»* no distingue **restringe HACIA** de **restringe EN CONTRA**, y son mundos
+   opuestos con presupuestos opuestos. **Séllese la CLASE de la restricción, no su existencia.**
+   **Permanente.**
+2. 🔧🔧🔧 **UNA DICOTOMÍA HEREDADA ES UNA HIPÓTESIS Y SE AUDITA ANTES DE SELLAR SOBRE ELLA** (nueva, 111;
+   `93-D3`). La tabla de dos mundos de la 92 se copió al sobre como exhaustiva y **ni era exhaustiva ni eran
+   alternativas**. **Añádase al sobre la pregunta «¿falta un tercer mundo?» junto a la auditoría 81.**
+   **Permanente.**
+3. 🔧🔧🔧 **UNA PROPORCIÓN SE VALIDA CONTRA SU PROPIA MAGNITUD, NO CONTRA CUALQUIER DENOMINADOR DE LA FILA**
+   (nueva, 112; `93-D5` y `93-D6`). **Dos cifras con denominador pueden no ser comparables, y un denominador
+   presente puede ser el de otra cosa.** El chequeo 10 debe **emparejar cada porcentaje con SU fracción**, no
+   buscar una cualquiera en la línea. **Permanente.**
+4. 🔧🔧 **UNA EDICIÓN DE TEXTO SE ANCLA CON UN CONTEO DE COINCIDENCIAS** (nueva, 113; `93-D7`). En un fichero
+   append-only de ~20.000 líneas, una cadena «única» puede existir en la sección de otra pasada. **`assert
+   count == 1` antes de cada `replace`.** **Permanente.**
+5. 🔧🔧 **EL CANAL DE DESCUBRIMIENTO QUE PRODUCE ES EL NOMBRE ACUÑADO DE UN ARTEFACTO QUE YA SE TIENE**
+   (nueva, 114; `93-D4`). **Medido: 8 consultas obligadas → 1 repositorio sin concesión; 1 sonda de ruido →
+   6 repositorios, 5 con concesión leída.** **Córrase la sonda sobre los nombres propios del plano ANTES que
+   las ocho consultas.** **Permanente.**
+6. 🔧🔧🔧 **UN EXTREMO DE SERIE EXIGE DENOMINADOR MÍNIMO DECLARADO EN EL SOBRE** (heredada 1 / obligación 106,
+   **cumplida y PAGADA EN SU PRIMERA PASADA**: `n_min = 100` sellado antes de ver un fichero **cazó solo** el
+   `2/3 = 66,67 %` de APAC, que habría sido el titular «APAC lidera el mundo» sobre TRES ficheros.
+   Implementada como `extremo_de_serie()`, que **devuelve `INPUNTUABLE` con el umbral dentro de la cadena** y
+   mantiene `HUECO` como estado distinto). **Permanente.**
+7. 🔧🔧 **LA CONDICIÓN DE ÉXITO DEBE CORRESPONDER A LA AFIRMACIÓN, CLÁUSULA POR CLÁUSULA** (heredada 2 /
+   obligación 107, **cumplida**: las tres cláusulas de `93-P1` y las dos de `93-P3` y `93-P4` se comprobaron
+   e imprimieron por separado, y las de HUECO se declararon de antemano). **Permanente.**
+8. 🔧🔧 **UN CAMPO SE INDEXA POR NOMBRE, NUNCA POR REBANADA** (heredada 3 / obligación 108, **cumplida**:
+   `lee_licencia()` y `lee_fichero()` devuelven diccionarios nombrados y **no hay una sola rebanada
+   posicional sobre una tupla de medida en los cuatro instrumentos nuevos**). **Permanente.**
+9. 🔧🔧 **UNA SONDA DE CONCESIÓN SONDEA TAMBIÉN LA *HISTORIA* DEL CANAL** (heredada 4 / obligación 109,
+   **cumplida y RENTABLE**: fechó las seis altas de concesión y **demostró que `dinesh2432/...` nunca tuvo
+   una —0 commits tocando un fichero de concesión—, que es más fuerte que «hoy no la tiene»**).
+   **Permanente.**
+10. 🔧🔧 **CINCO CANALES, NO UNO** (heredada 8 / obligación 101, **cumplida**: 24 sondas por repositorio en
+    los seis; **ninguno usa los canales 2, 3 ni 4, y eso se dice en vez de omitirse**). **Permanente.**
+11. 🔧🔧 **EL AUTOTEST VA EN LA FUNCIÓN QUE SOSTIENE LAS CONCLUSIONES** (heredada 9 / obligación 83,
+    **cumplida y RENTABLE por quinta vez**: **96 familias verdes** en cuatro instrumentos nuevos — 53 + 10 +
+    11 + 22). **Permanente.**
+12. 🔧🔧 **LA FRONTERA DE UN BLOQUE SE MIDE DENTRO DEL INSERTADOR** (heredada 10 / obligación 85, **cumplida
+    y VERIFICADA: desfase CERO por SEXTA pasada consecutiva, y segunda vez también en `## Posicionamiento
+    Globant` — CINCO de CINCO**). **Permanente.**
+13. 🔧 **UNA PASADA QUE AÑADE UN CHEQUEO PREDICE SUS ROJOS DESDE EL CHEQUEO NUEVO** (heredada 12 /
+    obligación 96, **cumplida por cuarta vez consecutiva**). **Permanente.**
+
+🎯 **NOMINACIÓN PARA LA PASADA 94 — ¿CUÁNTAS DE LAS 211 LICENCIAS PROPIETARIAS DEL MUNDO PERMITEN UN PRODUCTO
+CERRADO? EL 90,95 % DEL PERMISO REAL ESTÁ SIN CLASIFICAR.**
+
+**Por qué ésta, y la nomina el hueco `G93-5`, que es el más accionable que deja esta pasada.** §711 mide que
+**211/232 = 90,95 %** del permiso resoluble del transporte público **no es SPDX sino licencia administrativa
+nombrada**, con **45 `proprietary_licenses` definidas**. 🔴 **Esta pasada midió CUÁNTAS son y NO QUÉ
+PERMITEN**, y de eso depende la única pregunta que un cliente hace:
+
+| | **mundo A — permisivas de hecho** | **mundo B — restrictivas de hecho** |
+|---|---|---|
+| qué pasa | exigen atribución y poco más | prohíben uso comercial, redistribución o derivados |
+| qué se hace | 🥇 **se compone y se declara: el dato entra en el producto** | **se aísla como servicio externo, o se descarta la fuente** |
+| coste | **días** | **rediseño de arquitectura por fuente** |
+
+**Pregunta falsable: de las 45 licencias propietarias definidas en `licenses.json`, ¿cuántas permiten uso
+comercial y redistribución en un producto cerrado — y es esa proporción distinta por región?**
+
+Candidatos que esta pasada deja **medidos y nombrados, no supuestos**: **(a)** 🥇 **las propias 45 entradas de
+`proprietary_licenses`, que ya están en un clon CC0 con `identifier`, `name`, `attribution_text` y `url` —
+y el README del repositorio ESCRIBE los requisitos legales que una licencia debe cumplir para ser admitida,
+así que hay un criterio declarado contra el que medir, sin una sola llamada de red**; **(b)** **las 211
+fuentes que las referencian, con su código de país en el nombre de fichero: da el corte regional por
+atribución de la fuente, no inferido (obligación 59)**; **(c)** **`G93-4`, por qué `realtime` declara
+824/1.145 = 71,97 % frente a `schedule` 1.034/2.650 = 39,02 %** — dos subcatálogos del MISMO repositorio con
+el MISMO campo y el MISMO patrón de URL, así que **la causa no puede ser el esquema y eso lo convierte en el
+experimento natural más limpio del plano**; **(d)** 🔴 **`G93-1`, que BLOQUEA la recomendación del
+`Patrón 113`: inténtese otra ruta al cuerpo de los issues `#896` y `#1758` antes de prometer el PR.**
+
+⚠️ **Virginidad: MÍDASE CONTRA `git show HEAD:` CON `pasada93_sonda_virginidad.py`, que ya trae
+`extremo_de_serie()` (obligación 106), `proporcion()` (104), `count_token` (97) y
+`conjuncion_en_expresion` (95).** 🔴 **La tabla de sondas se deja DELIBERADAMENTE SIN MEDIR.**
+🔴 **Y dos advertencias que esta pasada compró caras: (1) `92-D6` sigue vigente —LA SONDA DE VIRGINIDAD NO
+PROTEGE DE PUBLICAR UN HALLAZGO VIEJO, córrase el chequeo 6 antes de escribir «nuevo»—; y (2) `93-D7`, NUEVA:
+antes de cada `replace` sobre un fichero append-only, `assert count == 1`, porque la puerta NO protege de
+reescribir la sección de otra pasada.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** lo heredado de la 74–92, **y nuevo de la 93: el `pattern` de URL de
+  los dos esquemas y su clase `PROHIBE_SPDX` en los 31 puntos**, **`CONTRIBUTING.md` con
+  `license_url=$OPTIONAL_LICENSE_URL` ×4**, **la validación SPDX de `transitous` (`license_expression`,
+  `sys.exit(1)`, consumida por `generate-attribution.py`)**, **el gradiente de los 7 ficheros
+  (131/131 · 985/1.080 · 115/223 · 38/185 · 15/114 · 18/298 · 3/670)**, **`licenses.json`
+  (232/232 = 100,00 %, 24/232 SPDX, 211/232 propietarias, 45 definidas)**, **el reparto regional de esa capa
+  (NA 1/78 · EMEA 20/135 · APAC INPUNTUABLE a 3 · LATAM HUECO a 0)**, **119/1.858 = 6,40 % de URLs que SON la
+  licencia**, **el relleno partido (`schedule` 1.034/2.650 · `realtime` 824/1.145)**, **los seis cuerpos
+  nuevos (Apache-2.0 11.357 B · MIT 1.072 B · 0BSD 633 B · CC0-1.0 7.048 B ×2 · dos SIN CONCESIÓN)** y
+  **los issues `#896` y `#1758` en número, estado, fecha y título**.
+- **SATURADOS, no extraer más del nombre:** los heredados, **las CUATRO consultas REGIONALES (DÉCIMA pasada
+  consecutiva a cero)** y **las CUATRO GLOBALES (segunda pasada consecutiva: 1 repositorio y sin
+  concesión)**.
+- ✅ **SIGUE PRODUCIENDO, y es el canal que esta pasada estrena sin querer: LA SONDA DE RUIDO SOBRE EL NOMBRE
+  PROPIO DE UN ARTEFACTO QUE YA SE TIENE.** **Seis repositorios, cinco concesiones leídas y la capa que
+  resuelve el 100 %, todo desde un token.** 🔑 **Cuando las ocho consultas se agotan, el eje no es buscar más
+  fuerte en la industria: es TIRAR DEL NOMBRE DE LO QUE YA ESTÁ EN LA KB.**
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G93-1` a `G93-8` en `intel/market.md`. 🥇 **`G93-5` es la nominación.**
+  🔴 **`G93-7` —la tabla sin 0BSD— y `G93-8` —ahora TRES copias de la tabla de familias— se arreglan con unas
+  pocas líneas y se nominan aparte.**

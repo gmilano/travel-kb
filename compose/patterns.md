@@ -11210,3 +11210,123 @@ convierte la diligencia en una línea fija del presupuesto en lugar de un riesgo
 **Atajo nuevo y medido:** si el alcance es **europeo y francés**, el paso [2] está casi hecho: **985 de 1.080
 fuentes francesas ya traen `spdx-identifier`**, mayoritariamente `etalab-2.0`. **Y si el alcance es
 norteamericano, el paso [2] no existe: hay que escribirlo proveedor por proveedor.**
+
+## Patrón 112 — **«El campo que no admite la respuesta»**: cómo se audita un esquema antes de culpar a quien lo rellena
+
+**Cuándo se aplica.** Siempre que un informe diga *«el N % de los registros no declara X»* y de ahí se
+derive un plan para conseguir que lo declaren. **Antes de presupuestar ese plan hay que comprobar que el
+campo ADMITE la respuesta**, porque si no la admite el plan entero sobra.
+
+**Qué lo motiva, medido.** Esta KB pasó de la pasada 91 a la 92 midiendo que `urls.license` del catálogo
+mundial del transporte público está a **0/2.650 = 0,00 %** en identificadores SPDX, y la 92 lo midió en
+**57 puntos mensuales** para distinguir *«no declaran»* de *«están empezando a declarar»*. **Las dos
+preguntas eran la equivocada.** El esquema dice, literal:
+
+```json
+"license": { "type": "string",
+             "description": "The transit provider’s license information.",
+             "pattern": "^(http|https|ftp)://[a-zA-Z0-9.,~#{}():&/%='?_+/-]+$" }
+```
+
+**`MIT` no valida. `Apache-2.0` no valida. `CC0-1.0` no valida.** Y `jsonschema.validate` corre sobre cada
+ficha en `pull_request`. ⇒ **El cero no era desidia: era el CI.**
+
+### La receta, en cuatro pasos y sin una sola llamada de red tras el clon
+
+```
+[0] CLONAR EL ARTEFACTO, NO CONSULTAR SU API
+      git clone https://github.com/<dueño>/<repo>
+      ↓ `gh api repos/{slug}` da 403 en este entorno; el CLON funciona
+      ↓ y trae la HISTORIA, que es lo que contesta la segunda mitad de la pregunta
+
+[1] LOCALIZAR EL ARTEFACTO DE ESQUEMA, SIN SUPONER QUE EXISTE
+      git ls-files | grep -i schema          -> schemas/*.json      (catálogo)
+      git ls-files | grep -iE "contribut"    -> CONTRIBUTING.md
+      ↓ si no aparece, el veredicto es HUECO, NO "no valida" (obligación 59)
+      ↓ transitous NO tiene JSON Schema y aun así VALIDA: búsquese también
+        en el código (src/metadata.py, src/fetch.py), no sólo en *.json
+
+[2] CLASIFICAR LA RESTRICCIÓN EN LO QUE SIGNIFICA PARA QUIEN RELLENA
+      compose/pasada93_lector_esquema.py :: clase_de_restriccion()
+        NO_EXISTE_EL_CAMPO | LIBRE | PIDE_SPDX | PROHIBE_SPDX | OTRA_RESTRICCION
+      ↓ 🔑 LAS CINCO CLASES IMPORTAN. "libre" y "prohíbe" son mundos OPUESTOS
+        y los dos se leen como "no hay enumeración SPDX"
+
+[3] COMPROBAR QUE EL ESQUEMA SE EJECUTA (si no, es un documento)
+      git grep -n "jsonschema\|validate" -- '*.py'
+      .github/workflows/*.yml  ->  ¿dispara en pull_request?
+      ↓ un esquema sin CI es una sugerencia; con CI es una PUERTA
+
+[4] FECHAR EL CAMPO POR LA HISTORIA, NO POR EL FICHERO DE HOY  (obligación 109)
+      git log --diff-filter=A --format=%ad --date=short -- <ruta>
+      ↓ el patrón de URL entró con el PRIMER commit del esquema (2022-02-23)
+      ↓ y en realtime el campo NO EXISTÍA en los 3 primeros puntos
+```
+
+**Qué cambia en el entregable, que es el punto entero del patrón:**
+
+| si la clase es… | el encargo es… | coste |
+|---|---|---|
+| `PIDE_SPDX` y está vacío | **fallo de RELLENO**: convencer a los aportantes | años, o nunca |
+| `LIBRE` y está vacío | fallo de CULTURA: guía + ejemplos | semanas |
+| 🔴 **`PROHIBE_SPDX`** | 🥇 **fallo de DISEÑO: un PR al esquema. Nadie puede rellenarlo hasta entonces** | **días** |
+| `NO_EXISTE_EL_CAMPO` | aportar el campo | días |
+
+---
+
+## Patrón 113 — **«Dos campos y una URL»**: el diseño que SÍ alcanza el 100 %, y por qué un `enum` de SPDX no habría bastado
+
+**El error que este patrón evita es el que el propio plano de esta KB estuvo a punto de cometer:** medido el
+`PROHIBE_SPDX` del Patrón 112, la conclusión obvia es *«añádase un `enum` de SPDX al esquema»*. **Está
+medido que eso techa la cobertura en torno al 10 %.**
+
+**La medición.** `Traewelling/transitous-licenses` (CC0-1.0, 7.048 B) resuelve **232/232 = 100,00 %** de sus
+fuentes. Su desglose:
+
+| cómo se expresa la concesión | fuentes |
+|---|---|
+| identificador **SPDX** — `CC-BY-4.0` ×13, `CC-BY-SA-4.0` ×2 y `CC-BY-3.0` ×2 (**clase CONTENIDO**); `ODbL-1.0` ×2, `OGL-ROU-1.0` y `CC0-1.0` (**clase BASE DE DATOS**); `GPL-3.0-only` ×3 (**clase SOFTWARE**) | **24/232 = 10,34 %** |
+| **licencia propietaria NOMBRADA** (`CRTM Madrid`, *Otvorena dozvola*, acuerdos de desarrollador…) | **211/232 = 90,95 %** |
+| con URL de respaldo | **231/232 = 99,57 %** |
+| sin ninguna de las dos | **0/232 = 0,00 %** |
+
+🔑 **Nueve de cada diez fuentes del transporte público NO son expresables en SPDX, y no por descuido: son
+licencias administrativas nacionales y regionales que no están en la lista y no van a estarlo.**
+
+### La receta
+
+```
+[1] EL CAMPO DE IDENTIDAD        license.spdx_identifier
+      ↓ validado contra la lista SPDX REAL, no contra un enum escrito a mano:
+      ↓ python: license_expression.get_spdx_licensing()
+      ↓          licensing.validate_license_keys(licensing.parse(x))
+      ↓ asi lo hace transitous en src/fetch.py y falla con sys.exit(1)
+
+[2] EL CAMPO DE ESCAPE           license.custom_license   <- EL QUE FALTA SIEMPRE
+      ↓ identificador propio + nombre + notas, para las 9 de cada 10
+      ↓ asi lo hace Traewelling/transitous-licenses en licenses.json
+      ↓ 45 proprietary_licenses definidas, con requisitos legales ESCRITOS
+
+[3] LA URL, QUE NO SUSTITUYE A NINGUNO DE LOS DOS   license.url
+      ↓ es la PRUEBA, no la respuesta. El catálogo mundial tiene SOLO esto
+      ↓ y por eso 119 aportantes escribieron creativecommons.org (82),
+      ↓ opendatacommons.org (14), etalab (13), spdx.org (1) en el campo de URL:
+      ↓ 119/1.858 = 6,40 % intentando declarar IDENTIDAD por el canal de PRUEBA
+
+[4] ATRIBUCIÓN Y EDITOR, porque la mitad de estas licencias la exigen
+      ↓ license.attribution_text  ("Powered by CRTM")
+      ↓ license.publisher / publisher_url
+      ↓ transitous los extrae del propio GTFS si no se declaran
+
+[5] UN CONSUMIDOR AGUAS ABAJO, o el campo se pudre
+      ↓ transitous: src/generate-attribution.py LEE spdx_identifier
+      ↓ 🔑 es la diferencia entre un campo validado y un campo USADO
+```
+
+**Dónde se enchufa en un encargo.** El paso **[2]** es el entregable corto y defendible: **un PR al esquema
+del catálogo mundial que añada el campo de escape junto al de URL ya existente.** La petición **ya está
+abierta aguas arriba desde el 2026-10-19 (issue #1758) y sin implementar**, y una anterior
+(**#896, 2025-04-30**) se cerró. ⚠️ **No se ha leído el cuerpo de ninguna de las dos —el canal fue denegado
+en este entorno— así que NO se afirma por qué se cerró la primera** (`G93-1`).
+🔴 **Y el aviso que esta KB se debe a sí misma: antes de prometer el PR, léase `G93-1`. Una petición cerrada
+puede haberse cerrado por una razón que invalide la propuesta entera, y eso no está medido.**
