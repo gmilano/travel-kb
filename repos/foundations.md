@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -6411,3 +6411,63 @@ palabra y dos controles negativos y dos positivos):
 publicable con su ratio — se publica con su PRECISIÓN DE PÁGINA, y la precisión sólo se obtiene LEYENDO
 LOS NOMBRES.** 📌 **Es `127-R4` («leer todo no-cero») ascendida de hábito a condición de publicación, y es
 la cuarta pasada consecutiva de esta KB en que el defecto estaba en el MEDIDOR y no en el campo.**
+
+## Los tres oficios de la zona intermedia, censados y comparados (2026-12-28, pasada 84)
+
+**La nominación pedía un orden y lo pedía con denominador.** Los tres oficios que la pasada 83 dejó
+nombrados, medidos el mismo día con el mismo instrumento (`gh api search/repositories`), **con la
+precisión de página LEÍDA y no inferida del ratio** (obligación 1 / `83-L1`):
+
+| oficio | consulta | repos | el mayor | ¿concede? | veredicto |
+|---|---|---:|---|---|---|
+| **Carga aérea** | `one-record in:name` | **261** | **`IATA-Cargo/ONE-Record` 149★** | **MIT leída** | ✅ **plano vivo** |
+| Carga aérea (org) | `org:IATA-Cargo` | **12** | ídem | 5 de 12 con fichero | ✅ |
+| **Asistencia en tierra** | `"ground handling" aviation` | **17** | `TenaciousHare/ManualBoarding` **2★** | **0 de 10 en cabeza** | 🔴 **desierto** |
+| Asistencia en tierra | `groundhandling in:name,description` | **6** | todos **0★** | 1 de 6 (MIT, 2017) | 🔴 desierto |
+| Asistencia en tierra | `IATA AHM ground handling` | **0** | — | — | 🔴 **cero limpio** |
+| **Veterinario habilitado** | `"accredited veterinarian" in:name,description` | **0** | — | — | 🔴 **cero limpio** |
+| Veterinario habilitado | `"official veterinarian"` | **0** | — | — | 🔴 cero limpio |
+| Veterinario habilitado | `certificado zoosanitario in:name,description` | **0** | — | — | 🔴 cero limpio, **medido en castellano** |
+| Veterinario habilitado | `senasica in:name,description` | 26 | todos **0★** | 1 de 8 (GPL-2.0) | 🔴 **26 y ninguno es el oficio**: un juego, un plan de estudios, `osiap` |
+
+🥇 **EL ORDEN SELLADO SE CUMPLE Y EL MECANISMO SELLADO SE CUMPLE A MEDIAS.** Orden medido
+**carga aérea ≫ asistencia en tierra > veterinario habilitado**, exactamente el sellado en `84-P2`. Pero
+el mecanismo sellado («lo que fabrica código es el FORMATO público») **hay que acotarlo**: los tres
+oficios **tienen** documento normativo, y **dos de los tres tienen formato**. Lo que separa al ganador no
+es que el formato exista, sino **que la especificación del formato sea GRATIS** — ONE Record es MIT y
+Cargo-XML se vende. ⇒ **`84-R1`, y es la corrección que el patrón 98 incorpora.**
+
+### 🔴 `84-L3` — EL GUION VUELVE A SER UNA CONJUNCIÓN, Y ESTA VEZ INFLA 44 VECES
+
+| consulta | repos | cabeza por estrellas | precisión de página |
+|---|---:|---|---:|
+| `ground-handling in:name,description` | **753** | `danderfer/Comp_Sci_Sem_2` **242★**, `davidedc/Fizzygum` 139★, `Hazrat-Ali9/PHP-Programming` 99★, `leggedrobotics/tree_detection` 91★ | **0 de 10** |
+| **`"ground handling" aviation`** (entrecomillado) | **17** | `TenaciousHare/ManualBoarding` **2★** | alta |
+
+🔑 **753 contra 17: una inflación de 44×, y la cabeza del recuento grande no tiene UNA sola pieza de
+aviación.** Es exactamente lo que la pasada 77 midió con `mode-s` (*«EL GUION NO ES LITERAL, ES UNA
+CONJUNCIÓN»*) y vuelve a pagar aquí. ⇒ **`84-R3`: en este índice, un token con guion se publica SIEMPRE
+entrecomillado y con un segundo término de dominio al lado, o no se publica.** 📌 **Y la cota grande es
+la que un lector apurado habría publicado: 753 «repositorios de asistencia en tierra» es una frase que
+esta KB pudo haber escrito hoy.**
+
+### Lo que esto deja utilizable para un encargo de carga aérea
+
+Por si el plano se abre en cartera, las piezas fundacionales **con su concesión leída del fichero**
+(instrumento `compose/pasada84_lector_concesion.py`, 15 grafías × 2 ramas, controles inventados muertos
+en las 30 rutas):
+
+| Repo | Licencia (leída) | ★ | Último push | Papel en la pila |
+|---|---|---:|---|---|
+| [IATA-Cargo/ONE-Record](https://github.com/IATA-Cargo/ONE-Record) | **MIT** (cuerpo 1.032 B, `69539425723b`) | **149** | 2026-11-23 | **El estándar.** Modelo de datos + API. Base de todo lo demás. |
+| [riege/one-record-converter](https://github.com/riege/one-record-converter) | **UPL-1.0** (1.873 B, `5fea915dc4cf`) | 13 | **2026-12-15** | Puente al mundo viejo (Cargo-XML). **La pieza de integración.** |
+| [riege/cargoxml-jaxb](https://github.com/riege/cargoxml-jaxb) | **UPL-1.0** (`LICENSE`, **1.871 B**, misma huella `5fea915dc4cf`) | 2 | **2026-12-15** | Enlaces JAXB de Cargo-XML. Hermano del conversor. 🔑 **Misma huella normalizada que `LICENSE.md` del conversor y 2 B distintos en crudo: tercera confirmación de que la unidad publicable es la HUELLA y no el recuento de bytes.** |
+| [digital-cargo/good-practice-shipment-tracking](https://github.com/digital-cargo/good-practice-shipment-tracking) | **CC-BY-4.0** (18.655 B, `642a320dc26a`) | 12 | 2024-03-08 | **Buenas prácticas, no código.** CC-BY **obliga a atribuir aguas abajo**. |
+| [spadrona/airport_ground_handling_dataset](https://github.com/spadrona/airport_ground_handling_dataset) | **Apache-2.0** (11.357 B, `948703bcf1cb`) | 1 | 2025-03-12 | **La única pieza de datos de asistencia en tierra con concesión clara del censo entero.** |
+| [jcyn2004/airline-turnaround](https://github.com/jcyn2004/airline-turnaround) | **Apache-2.0** (10.174 B, `95cef6332b35`) | 2 | 2026-08-04 | Modelo de rotación de aeronave. Adyacente al oficio de tierra. |
+| [Aircraft-Turnaround-Operations-Manager/aircraft-turnaround-docs](https://github.com/Aircraft-Turnaround-Operations-Manager/aircraft-turnaround-docs) | **MIT** (cuerpo 1.032 B, `69539425723b`) | 1 | 2026-11-28 | Documentación de operación de rotación. **Push reciente y es docs, no código.** |
+
+**Son 7 filas reales.** ⚠️ **`org:digital-cargo` tiene 5 repositorios y los CINCO son `CC-BY-4.0`:** el
+ecosistema «oficial» de buenas prácticas **no publica código, publica documentos**, y bajo una licencia
+de **obra**, no de software. **Para un entregable eso significa atribución obligatoria, no permiso de
+derivar código.**

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -12,6 +12,49 @@ updated: 2026-12-24
 > ciclo tienen contenido distinto.
 
 
+
+## 2026-12-28 — pasada 84: el ecosistema abierto no lo fabrica la obligación ni el tamaño, lo fabrica que **la especificación sea gratis**
+
+**Lo nuevo de esta semana, verificado hoy:**
+
+- 🆕 [`riege/cargoxml-jaxb`](https://github.com/riege/cargoxml-jaxb) — **UPL-1.0** (`LICENSE`, 1.871 B,
+  huella `5fea915dc4cf`), **2026-12-15**. Enlaces JAXB de Cargo-XML, de un proveedor comercial.
+- 🆕 [`zabidok/php-onerecord-entities`](https://github.com/zabidok/php-onerecord-entities) — **MIT**,
+  **2026-12-22**, 6 días. - 🆕 [`kontratek/depos`](https://github.com/kontratek/depos) — **Apache-2.0**,
+  **2026-12-22**.
+- [`digital-cargo/good-practice-eCommerce`](https://github.com/digital-cargo/good-practice-eCommerce) —
+  **CC-BY-4.0**, **2026-12-04**. ⚠️ **`org:digital-cargo` son 5 repositorios y los CINCO son CC-BY-4.0:
+  el ecosistema «oficial» de buenas prácticas publica DOCUMENTOS, no código.**
+- [`spadrona/airport_ground_handling_dataset`](https://github.com/spadrona/airport_ground_handling_dataset)
+  — **Apache-2.0** (11.357 B, huella `948703bcf1cb`). **La única pieza de datos de asistencia en tierra
+  con concesión clara de un censo de 23 repositorios.**
+
+### 🥇🥇🥇 `84-R1` — LA ESPECIFICACIÓN DE PAGO NO FABRICA ECOSISTEMA, Y LAS DOS ESTÁN EN EL MISMO GREMIO
+
+El plano de carga aérea tiene **dos formatos de mensaje**, del **mismo emisor**, para **la misma
+población obligada**. El ecosistema abierto está **entero** sobre uno de los dos:
+
+| formato | especificación | repos con implementación abierta |
+|---|---|---:|
+| **ONE Record** | **MIT, publicada en GitHub por IATA** (`IATA-Cargo/ONE-Record`, 149★) | **261** (`one-record in:name`) |
+| **Cargo-XML** | **se vende**: *toolkit* **999–4.995 USD** ⚠️ [cifra de proveedor, `G84-3`] | **2**, y las dos del **mismo** proveedor (`riege/*`) |
+
+🔑 **Mismo gremio, misma obligación, mismo tamaño de población, y 261 contra 2.** ⇒ **Lo que fabrica
+mundo abierto no es la obligación (patrón 92) ni el tamaño de la población obligada (patrón 96): es que
+la ESPECIFICACIÓN SEA GRATIS.** 📌 **Es una corrección a dos patrones publicados por esta KB y se
+incorpora en el `Patrón 98`.** ⚠️ **Lo que el patrón 96 acertó y sigue en pie: con 47 obligados (Changi,
+clase 10¹–10²) no hay código ni con especificación gratis.** **El tamaño es NECESARIO y no suficiente;
+la especificación gratis es lo que lo vuelve suficiente.**
+
+### 🔴 `84-L3` — el guion vuelve a ser una conjunción, y esta vez infla 44 veces
+
+`ground-handling in:name,description` = **753**, cabeza encabezada por `danderfer/Comp_Sci_Sem_2`
+(**242★**), `davidedc/Fizzygum` (139★), `Hazrat-Ali9/PHP-Programming` (99★) y
+`leggedrobotics/tree_detection` (91★): **0 de 10 son aviación.** Entrecomillado,
+`"ground handling" aviation` = **17**, con la cabeza en **2★**. 🔑 **44× de inflación, y «753
+repositorios de asistencia en tierra» es una frase que esta KB pudo haber escrito hoy.** Es `mode-s` de
+la pasada 77 otra vez. ⇒ **`84-R3`: token con guion, SIEMPRE entrecomillado y con un segundo término de
+dominio al lado.**
 
 ## 2026-12-24 — pasada 83: el plano se sostiene sobre **dato liberado del regulador**, y la sonda que lo cuenta estaba rota en un 97 %
 

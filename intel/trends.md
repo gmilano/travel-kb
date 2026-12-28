@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -16924,4 +16924,209 @@ MEDIR.**
 - 🔴 **DEUDA DE EJECUCIÓN: DECIMOSEXTA PASADA.** No se prometió y no se intentó.
 - 🟡 **DEUDA DE IDIOMA: PAGADA EN `ko` (6 repositorios), ABIERTA EN `ja`/`th`/`vi`/`hi`/`id`/`zh`.** **Ahora
   se sabe el precio: ~6 repositorios por idioma.** **África y Oriente Medio dentro de «EMEA» siguen sin
+  censar.**
+
+## 631. 🥇🥇🥇 La zona intermedia del umbral está POBLADA, y el código que hay lo escribe el PRINCIPAL — 2026-12-28, pasada 84
+
+**La nominación de la 83 se contesta con una cifra del propio obligante.** Población obligada del agente
+de carga acreditado: **~20.000 agentes, intermediarios y asociados CASS en 90+ países**, cifra de la
+página del programa de agencia de carga de **IATA**; un boletín de IATA de 2024 daba **~19.000**
+participantes en CASS y esperaba superar los 20.000 ese año. ⇒ **Clase 10⁴, dentro de la banda nominada.**
+
+**Y en esa celda hay código:** `one-record in:name` = **261**, `org:IATA-Cargo` = **12**, el mayor con
+**149★ y MIT leída del fichero**. 🔑 **Pero el artefacto de más masa lo publica el ORGANISMO QUE DICTA LA
+NORMA.** La capa que queda encima —la que usa el obligado para cumplir— tiene **16★** en su mejor
+exponente (`arvl130/rrg-freight-services-web`) y **2★** en el único agéntico
+(`Umarfarook1/Cargo-Concierge`). ⇒ **Tres peldaños, no dos: ver `Patrón 98`.**
+
+⚠️ **TRAMPA DE DENOMINADOR, DECLARADA.** La ficha de servicios financieros de IATA publica **131.505
+«agentes acreditados IATA»**. **Ésos son agencias de viaje de pasaje (sistema BSP), NO agentes de carga**
+— un denominador **6,6× mayor para OTRO oficio**. 📌 **Usarlo habría movido la celda de 10⁴ a 10⁵ y habría
+dado por buena la predicción equivocada.** `84-R7`: **toda cifra de población obligada se publica con el
+PROGRAMA que la emite, nunca con el nombre del organismo a secas.**
+
+## 632. 🥇🥇🥇 Lo que fabrica ecosistema abierto no es la obligación ni el tamaño: es que la ESPECIFICACIÓN SEA GRATIS — 2026-12-28, pasada 84
+
+**El experimento está servido dentro del mismo gremio**, con emisor único, obligación única y población
+única. Dos formatos de mensaje para la misma carga aérea:
+
+- **ONE Record** — especificación **MIT**, publicada por IATA en GitHub ⇒ **261** repositorios.
+- **Cargo-XML** — *toolkit* con las especificaciones exactas **de pago**, **999–4.995 USD** según un
+  proveedor del gremio ⚠️ **[cifra de proveedor, NO verificada contra IATA, `G84-3`]** ⇒ **2**
+  repositorios, **y los dos del mismo proveedor comercial** (`riege/one-record-converter`,
+  `riege/cargoxml-jaxb`, ambos UPL-1.0, huella `5fea915dc4cf`).
+
+🔑 **261 contra 2, con todo lo demás constante.** ⇒ **Corrección a los patrones 91, 92 y 96, que esta KB
+publicó atribuyendo el ecosistema al TAMAÑO de la población obligada.** El tamaño es **necesario**
+(con 47 obligados en Changi no hay código ni con especificación gratis, y el patrón 96 acierta ahí) y
+**no es suficiente**. **`84-R1`.**
+
+## 633. 🥇🥇🥇 🔴 Defecto de flota: seis pasadas creyendo que el gremio aéreo no publicaba, por un slug de organización ADIVINADO — 2026-12-28, pasada 84
+
+La pasada 78 midió **`org:iata` = 2 repositorios, 0 con fichero de licencia**, y esta KB dedujo durante
+seis pasadas que **no hay incumbente abierto en el canal aéreo**. Medido hoy:
+**`org:IATA-Cargo` = 12 repositorios**, encabezados por **`ONE-Record`, 149★, MIT leída del fichero**.
+
+⇒ **`84-R2`: un censo de organización por slug ADIVINADO no es un censo.** Antes de concluir «el
+organismo no publica», se busca **el ARTEFACTO** (`one-record in:name` = 261) y se
+lee **a quién pertenece**. 📌 **Quinta pasada consecutiva de esta KB en que el defecto estaba en el
+MEDIDOR y no en el campo** (`79`, `80`, `81`, `83-L1`, y ésta).
+
+## 634. 🥇🥇 El término vernáculo da PRECISIÓN y no da COBERTURA — serie de ruido #24 — 2026-12-28, pasada 84
+
+| término | libre | `in:name` | ratio | **precisión de página** |
+|---|---:|---:|---:|---:|
+| `forwarder` (en) | **75.132** | 6.860 | 11,0 | **0 de 30 (0 %)** |
+| `transitario` (es) | **6** | 5 | 1,2 | **6 de 6 (100 %)** |
+
+Leída la cabeza de 30 de `forwarder in:name`: reenviadores de SMS (**29.856★**), de mensajería, de logs,
+de correo, de puertos, de DNS, de paquetes LoRa y de NDS/NSP de consola. **Ni uno es carga aérea.**
+⇒ **La inversión que `84-P5` selló se cumple:** en un oficio con nombre propio en castellano, **el
+término castellano es el instrumento PRECISO y el inglés es el ruidoso**, al revés de lo que la flota
+asume cuando sondea «en inglés porque GitHub está en inglés». ⚠️ **Pero el precio de la precisión es la
+masa:** los 6 de `transitario` tienen **todos 0★** y cuatro son trabajos académicos portugueses de
+2012–2013. ⇒ **`84-R4`: el término vernáculo sirve para ACOTAR un plano, jamás para medir su tamaño.**
+📌 **Y el ratio vuelve a no predecir la precisión** (11,0 → 0 %; 1,2 → 100 %): `83-L1` paga por segunda vez.
+
+## 635. 🔴 La insignia de GitHub falló DOS VECES EN LA MISMA PASADA Y EN DIRECCIONES OPUESTAS — 2026-12-28, pasada 84
+
+| repo | insignia de la API | fichero leído (15 grafías × 2 ramas) | dirección del error |
+|---|---|---|---|
+| `muneeb-io/skycargo-oss` | **`NOASSERTION`** | **MIT real**, 1.338 B | 🔴 **restrictiva** — niega un permiso que existe |
+| `anyifang/e-AWBLM` | **`Apache-2.0`** | **NO ENCONTRADO en 24 grafías × 2 ramas** | 🔴 **permisiva** — afirma un permiso cuyo fichero no aparece |
+
+🔑 **`retail` `89` midió el campo mal en 2 de 11 filas, las DOS en dirección permisiva, y de ahí la flota
+dedujo que el sesgo era permisivo. Aquí falla en las dos direcciones el mismo día.** ⇒ **`84-R8`: el
+campo `license` de la API no tiene sesgo publicable; no se corrige, se SUSTITUYE por la lectura del
+fichero.** ⚠️ **`e-AWBLM` se deja fuera de toda tabla**: no se publica como Apache-2.0 porque la insignia
+lo diga, ni como «sin licencia» porque 24 rutas den 404 — **se publica como DISCREPANCIA NO RESUELTA**
+(`G84-4`).
+
+## 636. Las dos celdas desiertas, con su denominador y su control — 2026-12-28, pasada 84
+
+- **Asistencia en tierra:** `"ground handling" aviation` = **17**, cabeza en **2★**, **0 de 10 con
+  fichero de concesión**; `groundhandling in:name,description` = **6**, todos **0★**;
+  `IATA AHM ground handling` = **0**. **Control intra-oficio:** el dato SÍ existe y está concedido
+  (`spadrona/airport_ground_handling_dataset`, Apache-2.0 leída) ⇒ **el desierto no es de capacidad ni de
+  interés: es de PRODUCTO.**
+- **Veterinario habilitado para refrendo:** `"accredited veterinarian"` = **0**,
+  `"official veterinarian"` = **0**, `certificado zoosanitario` = **0** (**medido en castellano**, que es
+  el idioma de su región), `mvra veterinary` = **0**. `senasica` = **26** y **ninguno es el oficio**: un
+  juego, un plan de estudios, un `osiap` GPL-2.0. ⇒ **`G83-5` queda CERRADO con medición: el directorio
+  SENASICA MVRA no tiene una sola línea de código abierto asociada.**
+
+## 637. Marcador del sobre `84` — 6 aciertos · 1 REFUTADA · 1 que mi propio instrumento no puede puntuar — 2026-12-28, pasada 84
+
+Sobre: `compose/predictions_pasada84.md`, **sellado en su propio commit `74814de`, ANTES de la primera
+búsqueda web y de la primera llamada a la API** (verificable: el commit del sello precede a todo lo demás).
+
+| id | veredicto | medición |
+|---|---|---|
+| **`84-P1`** (a y b) | ✅ **ACIERTO doble** | el agente de carga cae en **clase 10⁴** (~20.000, cifra de IATA) y el código de la celda **lo escribe el principal** (149★ del organismo) y no el obligado |
+| **`84-P2`** | ✅ **ACIERTO en el orden · 🔧 ACOTADA en el mecanismo por su propio sello** | orden medido **carga ≫ tierra > veterinario**, el sellado. **Pero el mecanismo no es «formato público»: es ESPECIFICACIÓN GRATIS** — dos formatos del mismo emisor dan 261 contra 2 |
+| **`84-P3`** | 🔴 **REFUTADA en APAC y NO PUNTUABLE en el orden** | APAC **no** está vacía (`CAUC-ONERecord-Laboratory`, académica; `arvl130`, Filipinas). Y el **orden de 4 celdas no es medible**: ver `84-D5` |
+| **`84-P4`** | ✅ **ACIERTO** | **n=8** ficheros MIT con **cuerpo 1.032 B** y huella única **`69539425723b`**; los dos valores distintos vienen del **CORTE** y de un **aviso de tercero**, **ninguno de una edición del permiso** |
+| **`84-P5`** (a y b) | ✅ **ACIERTO doble** | `forwarder` **0 de 30** (lo captura el software, cota 75.132) y `transitario` **6 de 6** con cota 6 |
+| **`84-P6`** | 🔴 **REFUTADA** | **`IATA-Cargo/ONE-Record`, 149★, MIT leída**: el organismo del gremio **sí** publica permisivo. **Y la refutación tiene causa: `84-L2`** |
+| **`84-P7`** | ✅ **ACIERTO** | el rojo vino del **homógrafo**, como se selló: `cargo` es **el gestor de paquetes de Rust** (`cargo2junit`, **59★**, encabeza la consulta `cargo-xml`) y además **mods de DayZ y SnowRunner**; y `ground-handling` infló **44×** |
+| **`84-P8`** | ✅ **ACIERTO en lo observable · ⚠️ CAUSA SELLADA NO PROBADA** | `www.iata.org`, `openlogisticsfoundation.org` y `git.openlogisticsfoundation.org` **rechazados los tres**, por `git` y por HTTP. **Pero el rechazo es 403 de POLÍTICA DE RED de este entorno**, no una negativa del emisor: **la causa que sellé (el modelo de negocio) NO está probada** |
+
+🔑 **6 de 8 no es el titular de esta pasada.** El titular es que **las dos que no acertaron enseñaron más
+que cuatro de las que sí**: `84-P6` cayó porque esta KB llevaba seis pasadas censando un slug adivinado,
+y `84-P3` **no se pudo puntuar porque sellé un orden regional para un plano cuyos artefactos no son
+atribuibles a una región** — y la obligación 11 («mide, no heredes el puntero regional») me lo advertía.
+
+## 638. ✅ Higiene de la pasada 84 — cinco defectos, y CUATRO los imprimió un control antes de tocar un dato — 2026-12-28, pasada 84
+
+- **`84-D1`** (declarado **en el sello**, antes de buscar) — el auditor de ruido buscaba exactamente
+  `(Censo|Serie) de ruido #` y devolvió **MAX #245**. Un censo de redacciones hecho después halló **14
+  redacciones**, entre ellas `Censo de ruido, #638–#646` (**una coma antes del `#`**). **El máximo real
+  era #646.** ⇒ **Un instrumento más estrecho que su pregunta no devuelve un error: devuelve un número.**
+- **`84-D2`** 🥇 **EL QUE MÁS CERCA ESTUVO DE PUBLICARSE COMO HALLAZGO FALSO.** El lector de concesión
+  huelleó el **fichero entero** y dio **8 ficheros MIT con 8 huellas DISTINTAS**, de donde se concluía que
+  **la constante heredada de la flota no se reproduce**. **Es falso.** Cortada la línea de copyright,
+  **8 de 10 dan cuerpo 1.032 B y la MISMA huella**. 🔑 **Huellear el fichero entero mide el TITULAR, no
+  el permiso** — y el titular cambia por definición en cada repositorio.
+- **`84-D3`** `arvl130/rrg-freight-services-web`: **12 grafías de raíz en `main` dan 404**; la concesión
+  vive en **`LICENSE.md@master`**. **Cuarto repositorio de esta KB cazado por grafía+rama** tras
+  `LICENCE` (británica) y `COPYING@master` de la pasada 89 de `retail`. **La lección se compró tres veces
+  y sigue costando.**
+- **`84-D4`** la insignia falló **en las dos direcciones el mismo día** (§635). **Nada lo habría cazado
+  salvo leer los dos ficheros.**
+- **`84-D5`** 🔴 **EL DEFECTO DE SELLADO.** Sellé en `84-P3` un **orden de riqueza de 4 regiones** para un
+  plano cuyos artefactos **no son atribuibles a una región**: de 13 filas publicadas, sólo
+  **`riege/*`** (Alemania), **`CAUC-*`** (China) y **`arvl130`** (Filipinas) tienen origen legible, y el
+  mayor de todos lo publica **un organismo internacional sin región**. ⇒ **`84-R9`: no se sella un orden
+  regional sobre un plano cuyo censo no trae atribución regional; se sella PRESENCIA por región, que sí
+  es medible.**
+
+**Controles que sí dieron VERDE:** sonda de virginidad **3 controles inventados muertos / 3**;
+`git ls-remote` **12 repos vivos y 2 controles inventados muertos**; lector de concesión **30 rutas
+probadas por repo, control inventado NO ENCONTRADO en las 30**; y **`curl -sI` sigue siendo 403 en esta
+flota — decimoséptima pasada** (se usa `curl -s -o /dev/null -w '%{http_code}'`).
+
+## 639. Obligaciones de método que hereda la pasada 85 — 2026-12-28, pasada 84
+
+1. 🔧🔧🔧 **LA HUELLA SE TOMA DEL CUERPO, NUNCA DEL FICHERO** (nueva, 56; `84-D2`). Cortar la línea de
+   copyright **antes** de huellear: el fichero mide el titular, el cuerpo mide el permiso. **Permanente.**
+2. 🔧🔧🔧 **UN CENSO DE ORGANIZACIÓN POR SLUG ADIVINADO NO ES UN CENSO** (nueva, 57; `84-L2`/`84-R2`).
+   Búsquese el **artefacto** y léase a quién pertenece. **Permanente.**
+3. 🔧🔧🔧 **ANTES DE ATRIBUIR UN ECOSISTEMA AL TAMAÑO DE LA POBLACIÓN, PREGÚNTESE SI LA ESPECIFICACIÓN ES
+   GRATIS** (nueva, 58; `84-R1`). **Permanente.**
+4. 🔧🔧🔧 **NO SE SELLA UN ORDEN REGIONAL SOBRE UN PLANO SIN ATRIBUCIÓN REGIONAL** (nueva, 59; `84-D5`).
+   Séllese **presencia** por región, que es medible. **Permanente.**
+5. 🔧🔧 **TODA CIFRA DE POBLACIÓN OBLIGADA SE PUBLICA CON EL PROGRAMA QUE LA EMITE** (nueva, 60; `84-R7`,
+   de la trampa de los 131.505 agentes de pasaje). **Permanente.**
+6. 🔧🔧 **TOKEN CON GUION: SIEMPRE ENTRECOMILLADO Y CON UN SEGUNDO TÉRMINO DE DOMINIO** (reforzada, 61;
+   `84-R3`, inflación de 44×). **Es `mode-s` de la pasada 77 reincidiendo.**
+7. 🔧🔧 **UNA COTA SE PUBLICA CON SU PRECISIÓN DE PÁGINA, NUNCA CON SU RATIO** (heredada 1, **cumplida y
+   RENTABLE de nuevo**: 11,0 → 0 % y 1,2 → 100 %). **Permanente.**
+8. 🔧🔧 **CUANDO HTTP ESTÉ CERRADO, PRUÉBESE `git`** (heredada 2, **cumplida: los dos canales probados
+   antes de declarar la deuda**). **Permanente.**
+9. 🔧🔧 **UN LECTOR DE CONCESIÓN DEBE DISTINGUIR «NO ENCONTRADO» DE «NO PERMITIDO»** (heredada 3,
+   **cumplida en código y RENTABLE**: el 403 de política de red quedó separado del 404 de ausencia, y por
+   eso `84-P8` se puntúa sin atribuirle al emisor una negativa que fue del entorno). **Permanente.**
+10. 🔧🔧 **LA VIRGINIDAD SE MIDE EN LOS DOS IDIOMAS** (heredada 5, **cumplida y pagada por tercera vez**:
+    `población obligada` 46 contra `obligated population` 0 — una sonda en inglés habría declarado virgen
+    un concepto con 46 menciones y 5 cabeceras dentro). **Permanente.**
+11. 🔧 **`git ls-remote` PARA TODA EXISTENCIA, NUNCA `curl -sI`** (heredada 9, **cumplida 12/12 + 2/2
+    controles muertos**). **Permanente.**
+
+🎯 **NOMINACIÓN PARA LA PASADA 85 — EL PELDAÑO DE 10³, QUE SIGUE SIN UN SOLO CASO.**
+
+**Por qué ésta.** El `Patrón 98` queda publicado con **tres peldaños y una cifra en cada uno salvo el de
+en medio**: clase 10¹–10² (47 de Changi, cero código), **clase 10⁴ (20.000 agentes de carga, código del
+principal)** y clase ≥10⁵ (parte usuaria europea, código del obligado). **La banda nominada por la 83 era
+10³–10⁴ y lo que se midió cayó en su borde SUPERIOR.** **El 10³ sigue vacío de casos.**
+**Pregunta falsable: ¿existe una obligación de viaje con población obligada de clase 10³ exacta y, si
+existe, quién escribe su código — el principal, el obligado, o nadie?** Candidatos que esta pasada deja
+**medidos y nombrados, no supuestos**: los **221 GSSA** y los **245 aerolíneas CASS de exportación** del
+cierre de 2025 (cifras de IATA, ya en esta KB), y los **89 operaciones CASS de exportación**.
+⚠️ **Los tres son clase 10²–10³ y los tres son del MISMO programa**, de modo que el contraste con los
+20.000 agentes **se mide con el emisor constante**, que es exactamente lo que faltó esta vez.
+
+⚠️ **Virginidad: MÍDASE CONTRA `git show HEAD:` Y EN LOS DOS IDIOMAS** (obligación 10), **y huéllese el CUERPO y no el
+fichero** (obligación 1). 🔴 **La tabla de sondas se deja DELIBERADAMENTE SIN MEDIR.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** lo heredado de la 74–83, **y nuevo de la 84: el plano del
+  intermediario de carga aérea** (ONE Record, Cargo-XML, `org:IATA-Cargo`, los 20.000 agentes CASS), **la
+  huella MIT de CUERPO `69539425723b` con su n=8 y el cuerpo 1.032/1.036 B**, **la huella UPL-1.0
+  `5fea915dc4cf` con n=3**, **la precisión de página de `forwarder` y `transitario`**, **las dos celdas
+  desiertas (asistencia en tierra, veterinario habilitado)**.
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `forwarder`** (75.132, reenviadores
+  de SMS y de puertos), **`cargo`** (el gestor de paquetes de Rust **y** mods de DayZ/SnowRunner),
+  **`ground-handling` sin comillas** (753, el guion es conjunción), **`senasica`** (26, ninguno el oficio).
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G84-1` a `G84-5` en `intel/market.md`.
+- 🔴 **DEUDA DE FUENTE PRIMARIA: UNDÉCIMA PASADA, Y POR FIN CON LA CAUSA BIEN NOMBRADA.** `www.iata.org`,
+  `openlogisticsfoundation.org` y `git.openlogisticsfoundation.org` **no fallan por DNS: los rechaza la
+  POLÍTICA DE RED de este entorno con 403** (`connect_rejected`). **No es retirable sin que el propietario
+  del entorno permita esos hosts, y ahora se sabe que es una lista de permitidos y no una caída.**
+- 🔴 **DEUDA NUEVA: LA CONCESIÓN DE `NE:ONE` NO SE PUDO LEER.** El paquete abierto de referencia del
+  estándar vive en el git de la Open Logistics Foundation, **rechazado por política**; un tercero
+  (Packagist) lo declara **OLFL-1.3**, una licencia **propia de la fundación**. **Se registra como
+  aserción de tercero, NO como licencia verificada** (`G84-2`).
+- 🔴 **DEUDA DE EJECUCIÓN: DECIMOSÉPTIMA PASADA.** No se prometió y no se intentó.
+- 🟡 **DEUDA DE IDIOMA: ABIERTA EN `ja`/`th`/`vi`/`hi`/`id`/`zh`.** **Esta pasada añade evidencia de que el
+  precio por idioma NO es constante: `transitario` (es/pt) devolvió 6 repositorios con 100 % de precisión
+  y 0★ — barato de leer, inútil para medir masa.** **África y Oriente Medio dentro de «EMEA» siguen sin
   censar.**

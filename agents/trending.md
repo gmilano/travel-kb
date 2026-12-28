@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -13,6 +13,57 @@ updated: 2026-12-24
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
 
+
+## 2026-12-28 — pasada 84: el gremio aéreo **sí publica permisivo**, y la pasada 78 no lo vio porque preguntó por el slug equivocado
+
+**Lo nuevo de esta semana, verificado hoy** (`git ls-remote` + concesión **leída del fichero**, 15 grafías × 2 ramas, `compose/pasada84_lector_concesion.py`):
+
+- 🆕 [`zabidok/php-onerecord-entities`](https://github.com/zabidok/php-onerecord-entities) — **MIT**
+  (cuerpo **1.032 B**, huella `69539425723b`), empujado **2026-12-22**. Entidades del modelo ONE Record
+  para PHP: **el artefacto más reciente del plano, 6 días.**
+- 🆕 [`kontratek/depos`](https://github.com/kontratek/depos) — **Apache-2.0** (11.372 B, huella
+  `94c615c9d132`), **2026-12-22**. Gestión de posiciones de despacho.
+- 🆕 [`riege/one-record-converter`](https://github.com/riege/one-record-converter) — **UPL-1.0**
+  (1.873 B, huella `5fea915dc4cf`), **2026-12-15**. 🥇 **La pieza que un encargo toma primero**: traduce
+  entre ONE Record y Cargo-XML. **La publica un proveedor COMERCIAL del gremio.**
+- 🆕 [`Umarfarook1/Cargo-Concierge`](https://github.com/Umarfarook1/Cargo-Concierge) — **MIT** (misma
+  huella), 2026-07-27. 🔑 **El único artefacto AGÉNTICO del plano y el único que sirve al OBLIGADO**:
+  de correo de cotización en texto libre a tarifas aéreas ordenadas. **2★ — prueba de concepto.**
+- [`IATA-Cargo/ONE-Record`](https://github.com/IATA-Cargo/ONE-Record) — **149★, MIT leída del fichero**,
+  2026-11-23. **El estándar mismo, publicado por el organismo que lo dicta.**
+
+### 🥇🥇🥇 `84-L2` — seis pasadas creyendo que el gremio no publicaba, por un slug adivinado
+
+`org:iata` = **2 repositorios, 0 con fichero de licencia** (pasada 78) ⇒ de ahí esta KB dedujo durante
+seis pasadas que **no hay incumbente abierto en el canal aéreo**. Medido hoy: **`org:IATA-Cargo` = 12
+repositorios**, encabezados por **149★ con MIT leída**. ⇒ **`84-R2`: un censo de organización por slug
+ADIVINADO no es un censo; se busca el ARTEFACTO y se lee a quién pertenece.** 🔴 **Y `84-P6` queda
+REFUTADA por esta misma medida — la predicción decía que ningún organismo del gremio publicaría
+artefacto permisivo.**
+
+### 🆕 Serie de ruido #24 — `forwarder` (en) **0 de 30** contra `transitario` (es) **6 de 6**
+
+*(Serie LOCAL de `travel`, línea viva. Cabeza previa **#23** (pasada 83). El máximo del corpus bajo
+cualquier rótulo es **#646**, de una **excursión** de las pasadas 74–75 que la pasada 76 ya repudió al
+reanudar en **#232 = #231+1**; medido en `compose/pasada84_auditoria_ruido.py`. **Contador global
+`noise_series_next` NO tocado.**)*
+
+| término | libre | `in:name` | `libre ÷ in:name` | **precisión de página** | veredicto |
+|---|---:|---:|---:|---:|---|
+| `forwarder` (en) | **75.132** | 6.860 | 11,0 | **0 de 30 (0 %)** | 🔴 **el oficio NO aparece** |
+| `transitario` (es) | **6** | 5 | 1,2 | **6 de 6 (100 %)** | ✅ **todos son el oficio** |
+| `"freight forwarder"` | 388 | — | — | 9 de 15 en cabeza | ✅ cota utilizable |
+
+**Leída la cabeza de 30 de `forwarder in:name`:** reenviadores de **SMS** (`pppscn/SmsForwarder`
+**29.856★**), de **mensajería** (`ehForwarderBot` 2.933★), de **logs** (`elastic/logstash-forwarder`
+1.776★), de **correo** (`aws-lambda-ses-forwarder` 1.727★), de **puertos** (`kube-forwarder` 1.125★),
+de **paquetes LoRa**, de **DNS**, y generadores de *forwarders* de **NDS/NSP de consola**.
+**Ni uno es carga.** 🔑 **La inversión sellada en `84-P5` se cumple: en un oficio con nombre propio en
+castellano, el término CASTELLANO es el instrumento preciso y el inglés es el ruidoso** — al revés de lo
+que la flota asume cuando sondea «en inglés porque GitHub está en inglés». ⚠️ **Y el precio de la
+precisión es la masa: los 6 de `transitario` tienen TODOS 0★ y cuatro son trabajos académicos
+portugueses de 2012–2013.** ⇒ **`84-R4`: el término vernáculo da precisión, no cobertura; sirve para
+ACOTAR un plano, nunca para medir su tamaño.**
 
 ## 2026-12-24 — pasada 83: el plano animal **tiene seis agentes MIT y ninguno toca el trámite**; la sonda coreana destapa seis repositorios más y **ni uno concede nada**
 

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -10425,3 +10425,72 @@ mismo sobre la misma agencia.
 
 🔑 **Es el mismo mecanismo que `retail` anotó como excepción en LATAM; aquí es la ESPECIE DOMINANTE de una
 región entera. Un raspador no es un cimiento a medias: es un plano que todavía no tiene producto.**
+
+## Patrón 98 — **«El peldaño intermedio del umbral»**: a 10⁴ obligados el código existe, pero lo escribe el principal
+
+**Qué corrige.** Los patrones **91** («el rendimiento en código abierto de una puerta sigue al tamaño de
+la población obligada»), **92** («la población obligada escribe el trámite antes de que el trámite
+exista») y **96** («el umbral de población obligada») quedaron publicados con **un caso a cada lado del
+hueco y ninguno dentro**. Esta pasada mide la zona intermedia y el umbral resulta tener **tres peldaños,
+no dos**:
+
+| población obligada | caso medido | ¿hay código? | **¿quién lo escribe?** |
+|---|---|---|---|
+| **clase 10¹–10²** | **47** agentes reconocidos por AVS en Changi (pasada 83) | **NO** | nadie |
+| **clase 10⁴** | **~20.000** agentes de carga acreditados, intermediarios y asociados CASS en 90+ países (**cifra de IATA**) | **SÍ**, 261 repos | 🔑 **EL PRINCIPAL** — el organismo que dicta la norma (149★, MIT), más una capa fina de proveedor y universidad |
+| **clase ≥10⁵** | régimen de parte usuaria europeo (pasadas 81–82) | **SÍ** | **LA PROPIA POBLACIÓN OBLIGADA** |
+
+**Cómo se lee en cartera.** Ante una obligación nueva, **cuéntese la población antes de prometer nada**
+(obligación 4 de la pasada 83) **y úsese el peldaño para predecir QUIÉN habrá escrito lo que existe**:
+
+1. **Clase ≤10²** — no hay nada y **no lo habrá**. Lo que el encargo construya será lo primero. Presupuéstese
+   como obra nueva, y **no habrá cifra de mercado** con la que justificarla.
+2. **Clase 10³–10⁴** — **habrá estándar y habrá servidor de referencia, publicados por el organismo**. Lo
+   que **no** habrá es la pieza que usa el obligado para cumplir. 🥇 **Ésta es la celda más rentable para
+   un estudio: el contrato de datos ya está escrito y gratis, y el producto del obligado está vacío.**
+3. **Clase ≥10⁵** — llegas tarde al contrato de datos y llegas tarde al producto; el valor está en
+   integrar, no en escribir.
+
+🔴 **Y la condición que el tamaño no explica.** Dentro de la MISMA celda de 10⁴, el mismo emisor publica
+**dos** formatos para la **misma** población: **ONE Record** (especificación **MIT**) tiene **261**
+implementaciones abiertas y **Cargo-XML** (*toolkit* de **999–4.995 USD** ⚠️ **[cifra de proveedor,
+`G84-3`]**) tiene **2**, ambas **del mismo proveedor comercial que ya pagó la especificación**.
+⇒ **El tamaño de la población obligada es NECESARIO y NO suficiente: lo que vuelve suficiente el tamaño
+es que la ESPECIFICACIÓN SEA GRATIS.** 📌 **Con 47 obligados no hay código ni con especificación gratis
+—el patrón 96 acierta en ese extremo—, pero con 20.000 obligados y especificación de pago tampoco lo
+hay.** **`84-R1`.**
+
+## Patrón 99 — **«La licencia que concede el código y excluye la norma»**: cómo se audita antes de firmar
+
+**Mecanismo medido** (`84-R6`). `muneeb-io/skycargo-oss` publica el texto **MIT canónico** (cuerpo
+1.286 B) y le añade **254 B**:
+
+> *«Third-party notice: IATA standards references (AWB, C-IMP, SSIM, DGR, TACT) are the property of IATA.
+> This project implements the underlying logic in good faith for interoperability and education only, and
+> is not endorsed by or affiliated with IATA.»*
+
+**Por qué no es ruido legal.** El repositorio **implementa** una norma cuya **especificación se vende**.
+El MIT concede el **código**; el aviso declara que **la norma no viene incluida**. ⇒ **Un estudio que
+tome este repositorio como base obtiene permiso sobre la implementación y NO obtiene permiso sobre el
+estándar que la implementación codifica.**
+
+**Cómo se audita, en orden, antes de comprometer una arquitectura:**
+
+1. **Léase el fichero de concesión ENTERO, no sus primeras líneas.** El texto MIT canónico termina en
+   `...DEALINGS IN THE SOFTWARE.`; **todo lo que venga después es una cláusula y hay que leerla.**
+   📌 Un lector que compare sólo el encabezado habría devuelto `MIT` limpio aquí.
+2. **Huelléese el CUERPO, no el fichero.** Cortada la línea de copyright, **8 de 10** ficheros MIT de
+   este plano dan **la misma huella `69539425723b` (cuerpo 1.032 B)**; sin cortarla dan **8 huellas
+   distintas**, porque lo que se estaría midiendo es **el titular**, no el permiso (`84-D2`).
+3. **Pregúntese si la norma implementada es gratis.** Si la especificación se vende, **el permiso sobre
+   el código no es el permiso que hace falta**, y la factura reaparece en producción.
+4. **Búsquese el puente ya pagado.** Si existe un proveedor que publicó un conversor permisivo
+   (`riege/one-record-converter`, UPL-1.0), **ése es el camino barato**: alguien ya compró la
+   especificación y liberó la traducción.
+5. **No se confíe en la insignia.** En este plano la insignia de GitHub falló **dos veces y en las dos
+   direcciones**: dijo `NOASSERTION` sobre un MIT real (`skycargo-oss`) y dijo `Apache-2.0` sobre un
+   repositorio **sin fichero de concesión en 24 grafías × 2 ramas** (`anyifang/e-AWBLM`, `84-D4`).
+
+🔑 **Es la familia del «MIT License (code only)» que `retail` `89` halló, un escalón más arriba: allí la
+licencia se acotaba por TIPO DE CONTENIDO (catálogo, datos de muestra); aquí se acota por REFERENCIA A
+NORMA, y la norma cuesta dinero.**

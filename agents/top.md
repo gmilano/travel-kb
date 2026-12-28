@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -6258,3 +6258,80 @@ que es un *skill* de **posts sociales editoriales** y cae en la sonda porque su 
 son homógrafos. Debajo de ellos el plano entero vive entre 0 y 5 estrellas.** ⇒ **`83-R6`: en un plano de
 oficio, la estrella no mide el plano; mide cuántas palabras del plano caben en la descripción de otra
 cosa.**
+
+## El plano del INTERMEDIARIO OBLIGADO DE CARGA AÉREA — la zona intermedia del umbral (2026-12-28, pasada 84)
+
+**Nominación de la pasada 83 (§630), contestada.** El patrón 96 se publicó con **un caso a cada lado del
+hueco y ninguno dentro**: clase 10¹–10² (los **47** agentes reconocidos de Changi, cero código) y clase
+≥10⁵ (la parte usuaria de la 81–82, con código escrito por ella misma). **La zona 10³–10⁴ estaba sin
+sondear.** Esta pasada la sondea con los tres oficios que la 83 dejó **nombrados**: transitario / agente
+de carga acreditado, asistencia en tierra y veterinario habilitado para refrendo.
+
+🥇🥇🥇 **LA CELDA EXISTE, ESTÁ POBLADA, Y EL CÓDIGO LO ESCRIBE EL PRINCIPAL — NO EL OBLIGADO.**
+Población obligada medida: **~20.000 agentes de carga acreditados, intermediarios y asociados CASS en
+90+ países** (cifra de **IATA**, su propia página del programa de agencia de carga) ⇒ **clase 10⁴**,
+el borde superior de la banda nominada. Y en esa celda **sí hay código abierto**: **12 repositorios en
+`org:IATA-Cargo`**, encabezados por uno de **149★ y licencia MIT leída del fichero**. 🔑 **Pero el
+artefacto de más masa lo publica el ORGANISMO QUE DICTA LA NORMA, no la población obligada que debe
+cumplirla.** ⇒ **El patrón 96 gana un PELDAÑO INTERMEDIO** (ver `Patrón 98`).
+
+> **Toda fila de abajo está verificada así:** existencia por **`git ls-remote`** (nunca `curl -sI`,
+> que es 403 en esta flota por decimoséptima pasada); estrellas y `pushed_at` por
+> **`gh api search/repositories`**; y **licencia LEYENDO EL FICHERO DE CONCESIÓN** por
+> `raw.githubusercontent.com` con **15 grafías × 2 ramas**, nunca la insignia de GitHub.
+> Instrumento: `compose/pasada84_lector_concesion.py`.
+
+### Agentes y herramientas del trámite de carga aérea
+
+| Agente / herramienta | Repo | Licencia (LEÍDA del fichero) | ★ | Último push | Qué hace y dónde encaja |
+|---|---|---|---:|---|---|
+| **ONE Record (el estándar mismo)** | [IATA-Cargo/ONE-Record](https://github.com/IATA-Cargo/ONE-Record) | **MIT** · `LICENSE@master` · cuerpo **1.032 B** · huella `69539425723b` | **149** | 2026-11-23 | Modelo de datos y especificación de API del estándar de intercambio de datos de carga aérea. **Lo publica IATA y es MIT:** el estándar se puede implementar sin pagar nada. Es la pieza sobre la que se monta todo lo demás. |
+| **Servidor de referencia ONE Record** | [IATA-Cargo/one-record-server-java](https://github.com/IATA-Cargo/one-record-server-java) | **MIT** · cuerpo 1.032 B · huella `69539425723b` | 20 | 2024-05-17 | Servidor ONE Record en Java del propio organismo. **Sin push en 31 meses**: sirve de referencia de forma, no de base de producción. |
+| **Conversor ONE Record ⇄ Cargo-XML** | [riege/one-record-converter](https://github.com/riege/one-record-converter) | **UPL-1.0** · `LICENSE.md@main` · 1.873 B · huella `5fea915dc4cf` | 13 | **2026-12-15** | 🥇 **La pieza que un encargo toma primero.** Traduce entre el estándar nuevo (ONE Record) y el viejo (Cargo-XML). **La publica Riege, un proveedor COMERCIAL del gremio**, bajo *Universal Permissive License*. **Push de hace 13 días.** |
+| **Modelo de ontología ONE Record** | [riege/one-record-ontologymodel](https://github.com/riege/one-record-ontologymodel) | **UPL-1.0** · misma huella `5fea915dc4cf` | 5 | 2026-11-25 | Las clases del modelo semántico como código. Hermano del anterior, mismo emisor, misma concesión. |
+| **Entidades ONE Record en PHP** | [zabidok/php-onerecord-entities](https://github.com/zabidok/php-onerecord-entities) | **MIT** · cuerpo 1.032 B · huella `69539425723b` | 3 | **2026-12-22** | El artefacto **más reciente del plano: 6 días**. Entidades del modelo para PHP. Pequeño, pero es la única puerta de entrada al estándar desde ese ecosistema. |
+| **Copiloto agentic del transitario** | [Umarfarook1/Cargo-Concierge](https://github.com/Umarfarook1/Cargo-Concierge) | **MIT** · cuerpo 1.032 B · huella `69539425723b` | 2 | 2026-07-27 | 🔑 **EL ÚNICO ARTEFACTO AGÉNTICO DEL PLANO, Y SÍ SIRVE AL OBLIGADO.** De correo de petición de cotización en texto libre a tarifas aéreas ordenadas. **2★: es una prueba de concepto, no un producto** — pero es la forma exacta que un encargo reproduce. |
+| **Monitorización de transitario** | [arvl130/rrg-freight-services-web](https://github.com/arvl130/rrg-freight-services-web) | **MIT** · 🔴 **`LICENSE.md@master`** · cuerpo 1.028 B · huella `63d6711a7d39` | **16** | 2026-06-26 | Sistema de seguimiento para transitarios. **El más estrellado escrito PARA el oficio** (y no por el organismo). ⚠️ **12 grafías de raíz en `main` dan 404; la concesión vive en `LICENSE.md@master`** — ver `84-D3`. |
+| **Implementación e-AWB / C-IMP** | [muneeb-io/skycargo-oss](https://github.com/muneeb-io/skycargo-oss) | 🔴 **MIT + AVISO DE TERCERO de 254 B** · 1.338 B · huella de cuerpo `82d976a4ba54` | 5 | 2026-12-10 | Lógica de carta de porte aérea, C-IMP, SSIM, DGR y TACT. **La insignia de GitHub dice `NOASSERTION` y el fichero dice MIT**, pero el MIT **trae cola**: ver la sección de licencia abajo. **Es la fila más instructiva del plano.** |
+| **Índice del estándar** | [ddoeppner/awesome-one-record](https://github.com/ddoeppner/awesome-one-record) | **CC0-1.0** · 7.048 B · huella `3de3b5118df8` | 12 | 2025-03-11 | Índice curado del ecosistema ONE Record. **CC0 = dominio público:** se puede copiar entero a un entregable sin atribuir. |
+| **Primeros pasos de servidor** | [ddoeppner/one-record-server-first-steps](https://github.com/ddoeppner/one-record-server-first-steps) | **MIT** · cuerpo 1.032 B · huella `69539425723b` | 10 | 2025-02-25 | Tutorial ejecutable para levantar un nodo. La vía más corta de cero a un servidor que habla el estándar. |
+| **Nodo ONE Record (académico, APAC)** | [CAUC-ONERecord-Laboratory/AWBPage-ONERecord](https://github.com/CAUC-ONERecord-Laboratory/AWBPage-ONERecord) | **MIT** · cuerpo 1.032 B · huella `69539425723b` | 3 | 2025-04-23 | Página de carta de porte sobre ONE Record, de un **laboratorio de la Universidad de Aviación Civil de China**. 🔑 **La única pieza del plano con origen APAC identificable, y es UNIVERSITARIA** — igual que `ika-rwth-aachen` fue el único implementador real de norma ETSI en la pasada 77. |
+| **Despacho / posiciones** | [kontratek/depos](https://github.com/kontratek/depos) | **Apache-2.0** · 11.372 B · huella `94c615c9d132` | 3 | **2026-12-22** | Gestión de posiciones de despacho. Push de hace 6 días. Apache-2.0 con texto completo leído. |
+| **Nodo de hackathon** | [lucasfernandezchamp/Luna](https://github.com/lucasfernandezchamp/Luna) | **MIT** · cuerpo 1.032 B · huella `69539425723b` | 2 | 2025-02-25 | Implementación ONE Record de hackathon. Útil como ejemplo mínimo de cliente. |
+
+**Son 13 filas reales. No hay fila de ejemplo y no hay fila de cabecera entre los datos.**
+
+### 🔴 La licencia que concede el CÓDIGO y excluye expresamente la NORMA que el código implementa
+
+`muneeb-io/skycargo-oss` trae el texto MIT **canónico** y, tras la cláusula de garantía, **254 B más**:
+
+> *«Third-party notice: IATA standards references (AWB, C-IMP, SSIM, DGR, TACT) are the property of
+> IATA. This project implements the underlying logic in good faith for interoperability and education
+> only, and is not endorsed by or affiliated with IATA.»*
+
+🔑 **Es un eje de licencia NUEVO para esta KB y es el más consecuente del plano.** `retail` `89` halló
+MIT **acotado por TIPO DE CONTENIDO** (*«MIT License (code only)»*, excluyendo catálogo y datos). Aquí el
+MIT está **acotado por REFERENCIA A NORMA**: el permiso cubre el código y **declara no cubrir el estándar
+que ese código codifica**. ⚠️ **Y no es retórica defensiva.** La especificación **Cargo-XML** se vende:
+el *toolkit* con las especificaciones exactas cuesta, según un proveedor del gremio, **entre 999 y 4.995
+USD** ⚠️ **[cifra de proveedor, no verificada contra IATA; `G84-3`]**. ⇒ **Un estudio que parta de este
+repositorio obtiene código MIT y NO obtiene derecho sobre la norma, y la norma es de pago.**
+📌 **Por eso el ecosistema abierto del plano está sobre ONE Record (especificación MIT, gratis) y no
+sobre Cargo-XML (especificación de pago): lo que fabrica mundo abierto no es la obligación ni el
+tamaño, es que la ESPECIFICACIÓN SEA GRATIS.** ⇒ **`84-R1`.**
+
+### 🥇🥇🥇 `84-L2` — DEFECTO DE FLOTA: LA PASADA 78 CENSÓ `org:iata` Y EL GREMIO PUBLICABA EN `org:IATA-Cargo`
+
+La pasada 78 midió **`org:iata` = 2 repositorios, 0 con fichero de licencia** y de ahí esta KB dedujo,
+durante seis pasadas, que **el gremio aéreo no publica nada permisivo**. Medido hoy, los dos censos:
+
+| consulta | repos | el mayor | licencia |
+|---|---:|---|---|
+| `org:iata` (lo que midió la 78) | **2** | `iata/standards`, 3★ | **sin fichero** |
+| **`org:IATA-Cargo`** (nunca probado) | **12** | **`ONE-Record`, 149★** | **MIT, leída** |
+
+🔑 **El incumbente estaba ahí todo el tiempo, bajo otro slug de organización.** ⇒ **`84-R2`: un censo de
+organización por slug ADIVINADO no es un censo. Antes de concluir «el organismo no publica», hay que
+buscar el ARTEFACTO (`one-record in:name` = 261) y leer a quién pertenece, no preguntar por el nombre
+que uno supone.** 📌 **Es la misma familia que `83-L1` («el ratio no predice la precisión»): el defecto
+estaba en el MEDIDOR y no en el campo — quinta pasada consecutiva de esta KB.**

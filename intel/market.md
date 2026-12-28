@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -3517,6 +3517,37 @@ obligatorio para todo perro que entra o vuelve; **APHIS** sólo interviene para 
 salida del animal.** 🔑 **La celda de NA está vacía de trámite abierto porque el Estado ya lo digitalizó:
 el formulario del CDC es un formulario oficial en línea. `83-P4` selló exactamente este mecanismo
 («saturación oficial») y es la ÚNICA de las cuatro celdas cuyo mecanismo acertó.**
+### Añadido pasada 84 (2026-12-28) — el plano del intermediario de carga, y **el organismo que publica el estándar es de aquí**
+
+**Presencia medida en el plano nominado** (no «riqueza»: ver `84-D5` — el orden regional no es sellable
+sobre un censo sin atribución). **IATA tiene su sede en Montreal**, y es **IATA quien publica
+`IATA-Cargo/ONE-Record` (149★, MIT leída del fichero)** y los 12 repositorios de `org:IATA-Cargo`.
+⇒ **El artefacto de más masa de todo el plano se emite desde esta región, y es CÓDIGO DEL ESTÁNDAR, no
+del trámite.**
+
+**Lo que eso significa para un encargo en NA.** El contrato de datos está **escrito, gratis y mantenido
+por el obligante** (push 2026-11-23). Lo que **no** existe es la pieza que el agente de carga usa para
+cumplir: el mejor exponente del mundo tiene **16★**. 🥇 **Es la celda de mayor retorno del plano: el
+estándar ya está pagado por el gremio y el producto del obligado está vacío.**
+
+**Adopción y regulación de la región, cada cifra con su emisor y ninguna promediada** (obligación 8):
+- **gen-IA en planificación de viaje se triplicó de 2023 a 2025**, liderada por *millennials* (Deloitte,
+  panorama 2026).
+- **15–50 % de los billetes aéreos reservados por agentes en dos años** (previsión de panelistas en la
+  Phocuswright Conference 2026) ⚠️ **es una PREVISIÓN y el rango abarca un factor 3,3**.
+- **Menos del 1–2 % del volumen** son reservas referidas por IA en los mayores actores (Skift) ⚠️
+  **contraste directo con la previsión anterior: la misma región, el mismo año, dos órdenes de magnitud.**
+- **Google** pasó la reserva hotelera *agentic* a **pruebas en vivo en EE. UU. en agosto de 2026**.
+- **Regulación:** la Casa Blanca publicó en **marzo de 2026** recomendaciones legislativas hacia un
+  **marco federal único de IA**; el foco de los reguladores norteamericanos está en la **discriminación
+  algorítmica** en precios, asignación de asiento y prioridad de atención.
+- **CASS en la región:** IATA abrió **CASS doméstico en México** y mercado de exportación en **Paraguay**
+  en 2026, con **CASS doméstico en Brasil previsto para principios de 2027** (nota de prensa de IATA,
+  junio de 2026).
+
+⚠️ **Control intra-región obligatorio (obligación 7):** la región **sí** produce código abierto del
+vertical en otras celdas —esta KB tiene docenas de filas norteamericanas en planificación, vuelo y
+pago—, de modo que **el vacío de producto del transitario no es de capacidad.**
 ### EMEA
 
 #### Añadido pasada 77 (2026-12-18) — la región tiene a la vez al ADVERSARIO y al ECOSISTEMA, y el emisor de la norma escondió la norma
@@ -7134,6 +7165,43 @@ el marco más denso (un reglamento delegado, dos de ejecución, listas de tercer
 artefacto permisivo**, que además sirve al viajero y no al obligado. **NA, con un régimen más antiguo y
 partido en dos agencias, tiene 153.** ⇒ **La densidad normativa NO predice la masa de código; lo que la
 predice es cuánto DATO PÚBLICO MAL PUBLICADO deja la autoridad detrás** (`83-R1`).
+### Añadido pasada 84 (2026-12-28) — la norma más vieja del plano y, aun así, **cero implementación abierta del trámite**
+
+**Presencia medida.** EMEA aporta **los dos únicos implementadores de Cargo-XML del censo mundial**, y
+son **el mismo proveedor comercial alemán**: [`riege/one-record-converter`](https://github.com/riege/one-record-converter)
+(UPL-1.0, 13★, push **2026-12-15**) y [`riege/cargoxml-jaxb`](https://github.com/riege/cargoxml-jaxb)
+(UPL-1.0, `LICENSE` 1.871 B, misma huella `5fea915dc4cf`). ⇒ **La región pone el PUENTE entre el estándar
+nuevo y el viejo, y lo pone una empresa que ya pagó la especificación.**
+
+🥇 **Y aquí cae media `84-P3`, por la mitad que SÍ se podía medir.** La liberalización europea de la
+**asistencia en tierra** es de los **años noventa** —la norma más antigua de todo el plano nominado— y
+`"ground handling" aviation` devuelve **17 repositorios en el mundo entero**, con la cabeza en **2★** y
+**0 de 10 con fichero de concesión**. ⇒ **Una norma vieja NO fabrica ecosistema**, lo que contradice la
+lectura ingenua del patrón 91. **Lo que fabrica ecosistema es que la especificación sea gratis**
+(`84-R1`), y la de asistencia en tierra no es una especificación de datos: es un **contrato tipo y un
+manual** (`IATA AHM ground handling` = **0** repositorios).
+
+**Adopción y regulación, cada cifra con su emisor y ninguna promediada:**
+- **La mitad de los viajeros de EMEA usa IA** para planificar o investigar, **frente al 26 % de hace dos
+  años**; en la franja **55–64** sube de **18 % (2024) a 29 %** (Marriott Bonvoy, *EMEA Ticket to Travel
+  2026*, **>22.000 adultos en 11 mercados**).
+- **42 %** de viajeros usa IA para itinerarios (Simon-Kucher, investigación global 2026) ⚠️ **otro emisor,
+  otra población: no se promedia con la anterior.**
+- **Barreras declaradas por hoteleros:** privacidad y seguridad del dato **46 %**, coste **42 %**,
+  integración con sistemas heredados **40 %**.
+- **158 M USD** levantados por *startups* europeas de IA de viaje en los tres primeros trimestres de 2026,
+  **>20 %** del capital riesgo europeo revelado (Skift).
+- **Regulación:** el **Reglamento de IA de la UE** entra en plena aplicación, con **directrices de
+  transparencia de julio de 2026**; Skift describe el mercado como de **cumplimiento más estricto,
+  fragmentado y con exigencias de soberanía del dato**.
+- **~3 de cada 4 hoteles europeos son independientes**, y el riesgo señalado en el Skift Data + AI Summit
+  Europe (Londres, 6 de octubre de 2026) es que **queden invisibles en las respuestas de IA**.
+- **Despliegues nombrados:** Accor con IDeaS en **5.800 establecimientos**, Finnair sobre Nevio, Frontier
+  con módulos AVIATAR.
+
+⚠️ **Control intra-región:** la región **publica** código del plano (los dos `riege/*`, con push de hace
+13 días), luego **el cero del trámite de habilitación no es de capacidad ni de interés: es que no hay
+especificación de datos que implementar.**
 ### APAC
 
 #### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
@@ -10487,6 +10555,38 @@ mueve el veredicto del plano ni un milímetro.** 📌 **Dos de los seis salen de
 datos turísticos de 2026 ⇒ la masa coreana del plano es de CONCURSO, con la vida media que eso implica.**
 
 🔴 **CONCLUSIÓN DE LA CELDA: el cero de APAC es DEL MUNDO.** `83-P1` **(a) y (b) HIT.**
+### Añadido pasada 84 (2026-12-28) — 🔴 **la celda NO estaba vacía, y mi propio sello decía que sí**
+
+**`84-P3` queda REFUTADA en esta región y conviene decirlo primero.** Sellé que APAC tendría «masa de
+carga real y **cero** código del trámite». **Medido: hay dos piezas con origen APAC legible.**
+
+- [`CAUC-ONERecord-Laboratory/AWBPage-ONERecord`](https://github.com/CAUC-ONERecord-Laboratory/AWBPage-ONERecord)
+  — **MIT** (cuerpo 1.032 B, huella `69539425723b`), 3★. Página de carta de porte sobre ONE Record, de un
+  **laboratorio de la Universidad de Aviación Civil de China**.
+- [`arvl130/rrg-freight-services-web`](https://github.com/arvl130/rrg-freight-services-web) — **MIT**
+  (`LICENSE.md@master`, cuerpo 1.028 B), **16★**: el sistema de seguimiento **más estrellado escrito PARA
+  el oficio** en todo el mundo, de una empresa **filipina**.
+
+🔑 **Y el patrón se repite con exactitud:** igual que en la pasada 77 el único implementador real de una
+norma ETSI era **una universidad** (`ika-rwth-aachen`), aquí la pieza del estándar es **universitaria** y
+la pieza de producto es **de una pyme del oficio**, no de un gran operador. ⇒ **Donde el incumbente no
+publica, publican la universidad y la empresa pequeña — tercera región en que esta KB lo mide.**
+
+**Adopción y regulación, cada cifra con su emisor y ninguna promediada:**
+- **64 %** de los viajeros de APAC recurre a herramientas de IA al planificar o durante el viaje
+  (Booking.com) ⚠️ **y `Agoda Asia Travel Pulse 2027` daba 53 %: dos emisores, dos poblaciones, ya
+  registrado en esta KB — no se promedian.**
+- **79 %** de las empresas de viaje de la región **ya usa** IA y **97 %** planea usarla (Expedia Group,
+  *Future of APAC Travel Report 2026*) ⚠️ **es una encuesta a empresas, no una medición de despliegue.**
+- **Regulación — el dato duro de la región es de COMPETENCIA, no de IA:** la Administración Estatal de
+  Regulación del Mercado de China halló que **Trip.com Group infringió la ley antimonopolio**, con una
+  sanción reportada de **763 M USD** ⚠️ **[cifra de prensa secundaria, `G84-5`]**.
+- **Los OTA chinos están exportando su reserva asistida por IA** hacia el resto de APAC primero
+  (Phocuswright); **Fliggy** publicó un *skill* de viaje para que terceros incrusten reserva en agentes.
+
+⚠️ **Control intra-región:** la región produce código abierto del plano **y** de otras celdas del
+vertical, de modo que **no hay déficit de capacidad que declarar aquí.** **Lo que falta en APAC es lo
+mismo que falta en todas partes: la pieza del obligado, no la del estándar.**
 ### LATAM
 
 #### Añadido pasada 77 (2026-12-18) — el PRIMER cero de LATAM de esta KB que se publica con su control PASADO en la misma frase
@@ -14031,6 +14131,52 @@ importación de mascota de Brasil y México **no devolvió nada utilizable** y *
 presupuesto**. **Se declara ausente de la sonda, NO ausente del mundo.** ⚠️ **`senasa` cubre Argentina y
 Perú; `SENASICA` (México) y `MAPA` (Brasil) son los nombres que faltan y se nombran aquí para que la
 pasada 84 los pueda tomar sin volver a descubrirlos.**
+### Añadido pasada 84 (2026-12-28) — el plano se nombra en castellano y **el oficio aparece, con 0★**
+
+**Sexta pasada consecutiva buscando una línea de LATAM hacia el plano nominado, y esta vez hay algo —
+poco, y hay que decir cuán poco.** El censo del término vernáculo (`transitario`, **6 repositorios en el
+mundo**, precisión de página **6 de 6**) devuelve **el oficio y sólo el oficio**, pero:
+
+- **Los 6 tienen 0★** y cuatro son **trabajos académicos portugueses de 2012–2013**
+  (`eduardopalmeida/TransitariosPOO`, `migpfernandes/transitariospoo`, `62Gerente/transitarios` con
+  **Unlicense**, `masukulum-svg/fmlider-transitario`).
+- El único con forma de herramienta viva es
+  [`luisdayjo24/dayjo-rfq-comparator`](https://github.com/luisdayjo24/dayjo-rfq-comparator) —
+  «comparación de cotizaciones de transitarios», **en castellano**, 🔴 **sin fichero de concesión**.
+- ⚠️ **Ninguno es atribuible a un país de la región con las herramientas de esta pasada**: el idioma es
+  evidencia de **mercado lingüístico**, no de **domicilio**. **Se registra como presencia en el idioma de
+  la región y NO como presencia de la región** (`G84-1`).
+
+🔑 **El hallazgo utilizable es el inverso del esperado:** el término castellano no sirve para medir el
+tamaño del plano en LATAM —da 6 y todos a cero— **pero es el ÚNICO instrumento con 100 % de precisión de
+página que esta pasada encontró**. ⇒ **Para ACOTAR un plano en la región, el castellano; para medir su
+masa, nunca** (`84-R4`).
+
+**Y el cero de la celda veterinaria se cierra con medición, no con silencio.** `G83-5` nombró el
+directorio **SENASICA MVRA** de México. Medido: `senasica in:name,description` = **26 repositorios y
+ninguno es el oficio** (un juego, un plan de estudios, un `osiap` GPL-2.0, todos **0★**);
+`certificado zoosanitario` = **0**, **medido en castellano**, que es el idioma de la región;
+`"accredited veterinarian"` = **0**. ⇒ **`G83-5` CERRADO: el veterinario habilitado para refrendo oficial
+no tiene una sola línea de código abierto, ni en inglés ni en castellano.**
+
+**Adopción y regulación, cada cifra con su emisor y ninguna promediada:**
+- **~93,7 M USD** el mercado latinoamericano de IA en turismo en 2024, proyectado a **~372,6 M USD en
+  2029** (CAGR **25,9 %**) ⚠️ **[estimación de un proveedor de informes, `G84-5`; no es una medición].**
+- **89 %** de los encuestados de la región dice conocer la IA y cómo funciona, **el porcentaje más alto
+  del mundo** (investigación patrocinada por Booking.com) ⚠️ **familiaridad declarada, no uso.**
+- **Movimientos de Estado, que en esta región son el actor que publica:** Perú (MINCETUR / PROMPERÚ)
+  incorporó un **asistente de IA en el sitio oficial Peru.travel en abril de 2026**, presentado por el
+  Gobierno como **el primer asistente conversacional oficial de viaje de Sudamérica**; Chile opera una
+  **app nacional de viaje con asistente de IA** y geolocalización; **Rappi** empuja una oferta de viaje
+  apoyada en fidelización y personalización.
+- 🔴 **REGULACIÓN: HUECO DECLARADO, NO SILENCIO.** **No se halló ninguna norma de IA específica de viaje
+  en Brasil, México ni Colombia** en las búsquedas de esta pasada. **La única regulación que los
+  resultados devuelven para la región es el Reglamento de IA de la UE, que no la gobierna.**
+  ⚠️ **Esto es un hueco de la búsqueda, no una prueba de que no exista** (`G84-1`).
+
+⚠️ **Control intra-región:** la región **sí** publica código y producto de viaje —esta KB tiene filas
+LATAM en precio total, contraprestación del cargo y clasificación hotelera— luego **el vacío del plano de
+carga aérea no es de capacidad.**
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -18337,3 +18483,88 @@ europeas de IA de viaje en los tres primeros trimestres de 2026, **>20 %** del c
 revelado (Skift); **>70 %** de cuota OTA de Booking Holdings en Europa, etiquetada de *gatekeeper* (Skift);
 **~1 de cada 10** compradores de viaje corporativo ya ve valor en la IA (Business Travel Show Europe).
 ⚠️ **Ninguna mide el plano animal.**
+
+## Regional-insert pointer — pasada 85
+
+Las cuatro regiones de la pasada 84 están escritas **dentro** del bloque único
+`## Opportunities by region`, una `### Añadido pasada 84 (2026-12-28)` al final de cada `### <Región>`,
+insertadas **de abajo hacia arriba** por `compose/pasada84_puerta.py`.
+
+| región | titular |
+|---|---|
+| North America | **la sede del obligante está aquí** y por eso el artefacto de más masa del plano (149★, MIT) se emite desde esta región — **código del ESTÁNDAR, no del trámite** |
+| EMEA | **la norma más vieja del plano** (liberalización de asistencia en tierra, años noventa) y `"ground handling" aviation` = **17 en el mundo**, cabeza en **2★**: norma vieja **no** fabrica ecosistema |
+| APAC | 🔴 **mi sello decía cero y hay dos**: una **universidad** china y una **pyme filipina de 16★** — refuta `84-P3` |
+| LATAM | el oficio **aparece en castellano** (`transitario`, 6 de 6 de precisión) **y los seis tienen 0★**; `G83-5` **cerrado con medición** |
+
+⚠️ **MIDE, NO HEREDES — Y ESTA VEZ EL PUNTERO ACERTÓ 4 DE 4, QUE NO ES LO MISMO QUE SER FIABLE.** El
+puntero de la 83 declaraba **562 / 3520 / 7137 / 10490** y la medición previa a tocar un byte dio
+**562 / 3520 / 7137 / 10490**: **coinciden las cuatro**, frente a **sólo North America** en las tres
+pasadas anteriores. 🔑 **La causa no es que el puntero haya mejorado: es que entre la 83 y la 84 nadie
+insertó nada por encima de LATAM.** ⇒ **El puntero sigue sirviendo para saber que hay CUATRO y en qué
+ORDEN, y sus números se siguen midiendo.** Tras escribir se **re-midió**: **562 / 3551 / 7205 / 10590**,
+cuatro regiones únicas, cuatro bloques nuevos (**3520 / 7168 / 10558 / 14134**), cada uno dentro de su
+propia región, **18.339 → 18.485 líneas (+146) y CERO borradas**. ✅ **VERDE 8/8 antes y VERDE 8/8 después.**
+
+## Huecos declarados de la pasada 84
+
+Un hueco informado es información; el silencio parece cobertura.
+
+- **`G84-1` — LA ATRIBUCIÓN REGIONAL DEL PLANO NO SE PUDO HACER.** De 13 filas publicadas, sólo **tres**
+  tienen origen legible (`riege/*` Alemania, `CAUC-*` China, `arvl130` Filipinas) y **el mayor lo publica
+  un organismo internacional sin región**. **El idioma de un repositorio es evidencia de mercado
+  lingüístico, no de domicilio.** 🔴 **Por eso `84-P3` quedó sin puntuar en su orden, y por eso la
+  obligación 59 prohíbe sellar órdenes regionales sobre censos sin atribución.** **Y en LATAM: no se halló
+  norma de IA específica de viaje en Brasil, México ni Colombia — hueco de la búsqueda, NO prueba de
+  inexistencia.**
+- **`G84-2` — LA CONCESIÓN DE `NE:ONE` NO SE PUDO LEER.** El paquete abierto de referencia del estándar
+  ONE Record, promovido por IATA y la **Open Logistics Foundation**, **no vive en GitHub** sino en el git
+  propio de la fundación, **rechazado por la política de red de este entorno (403)**. Un tercero
+  (Packagist) lo declara **OLFL-1.3**, licencia **propia de la fundación**. ⚠️ **Se registra como
+  ASERCIÓN DE TERCERO y NO como licencia verificada. No se publica en ninguna tabla.**
+- **`G84-3` — EL PRECIO DEL *TOOLKIT* DE CARGO-XML ES CIFRA DE PROVEEDOR.** **999–4.995 USD** procede del
+  blog de un proveedor del gremio, **no verificado contra IATA** (cuyo dominio está rechazado por
+  política). ⚠️ **El ARGUMENTO de `84-R1` no depende del importe exacto —depende de que la especificación
+  se venda y la otra no— pero la CIFRA no está verificada y no debe citarse a un cliente como propia.**
+- **`G84-4` — `anyifang/e-AWBLM`: DISCREPANCIA NO RESUELTA.** La API declara **Apache-2.0**; **24 grafías
+  × 2 ramas** devuelven **404**. **No se publica como Apache-2.0 ni como «sin licencia».** **Queda
+  pendiente de resolver por un canal que este entorno no tiene.**
+- **`G84-5` — TRES CIFRAS DE PRENSA O DE PROVEEDOR, MARCADAS.** La sanción de **763 M USD** a Trip.com
+  (prensa secundaria), el mercado LATAM de IA en turismo **93,7 M → 372,6 M USD** (informe de proveedor) y
+  los **~20.000 agentes acreditados** (página del propio IATA, **la más sólida de las tres, por ser del
+  emisor de la obligación**). ⚠️ **Sólo la tercera se usa para una conclusión de esta pasada.**
+
+## Market size — addendum de la pasada 84 (por primera vez en cuatro pasadas SÍ hay una cifra del plano, y es del obligante)
+
+**Las tres pasadas anteriores cerraron con «no hay cifra del plano, y se dice por qué». Ésta tiene una**,
+y conviene ser preciso sobre qué mide:
+
+**~20.000 agentes de carga acreditados, intermediarios y asociados CASS en 90+ países**, junto a **250+
+aerolíneas** — **cifra publicada por IATA en su propia página del programa de agencia de carga**. Un
+boletín de IATA de 2024 daba **~19.000** participantes en CASS y esperaba rebasar los 20.000 ese año. Al
+cierre de 2025: **89 operaciones CASS de exportación**, **9 de importación**, **1 doméstica**, sirviendo a
+**221 GSSA**, **245 aerolíneas CASS de exportación** y **107 transportistas de entrega de importación**;
+una nota de 2026 cuenta **dos** domésticas tras el lanzamiento de México. ⚠️ **Las cifras de operaciones
+difieren entre fuentes del propio emisor y no se promedian.**
+
+🔑 **ESTO ES UN TAMAÑO DE POBLACIÓN OBLIGADA, NO UN TAMAÑO DE MERCADO, y es exactamente lo que el
+`Patrón 98` necesitaba.** No dice cuánto dinero mueve el plano; dice **cuántos sujetos están obligados**,
+que es la variable del umbral. **Se publica como tal y no se disfraza de TAM.**
+
+🔴 **TRAMPA DE DENOMINADOR, DECLARADA Y EVITADA POR POCO.** La ficha de servicios financieros de IATA
+publica **131.505 «agentes acreditados IATA»**. **Son agencias de viaje de PASAJE (sistema BSP), no
+agentes de carga**: un denominador **6,6× mayor para otro oficio, del mismo emisor y con nombre casi
+idéntico.** ⇒ **Usarlo habría movido la celda de clase 10⁴ a clase 10⁵ y habría dado por buena una
+conclusión falsa sobre el umbral.** **`84-R7`: toda cifra de población obligada se publica con el
+PROGRAMA que la emite, nunca con el nombre del organismo a secas.**
+
+**Lo adyacente del vertical, cada cifra con su emisor y ninguna promediada** (ya en esta KB, repetido aquí
+sólo para que el addendum se lea solo): gen-IA en planificación **×3 de 2023 a 2025** (Deloitte); **50 %**
+de viajeros EMEA usando IA frente al **26 %** de dos años antes (Marriott Bonvoy, >22.000 adultos, 11
+mercados); **64 %** APAC (Booking.com) frente a **53 %** (Agoda) ⚠️ **dos emisores**; **79 %** de empresas
+APAC ya usando IA y **97 %** planeándolo (Expedia Group); **158 M USD** a *startups* europeas de IA de
+viaje en 3T 2026, **>20 %** del capital riesgo europeo revelado (Skift); **15–50 %** de billetes por
+agentes en dos años (previsión Phocuswright) ⚠️ **factor 3,3** contra **<1–2 %** de volumen referido por
+IA hoy en los mayores actores (Skift) ⚠️ **la misma región y el mismo año, con dos órdenes de magnitud de
+diferencia: es la tensión central del vertical y se deja escrita como tensión, no resuelta a favor de
+ninguna.**

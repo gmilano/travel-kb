@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -3714,3 +3714,46 @@ cuidado del animal y no a su cruce de frontera.**
 Una clínica veterinaria la tiene (agenda, ficha, cobro) y hay 893. Un agente de despacho en frontera NO la
 tiene: su negocio es presentar un expediente ante una autoridad, y de eso no hay ERP porque no hay
 mercado** (`G83-2`: decenas de empresas por país).
+
+## El vertical del intermediario de carga — la celda de producto, medida (2026-12-28, pasada 84)
+
+**La pregunta de cartera es la de siempre: ¿hay algo que YA OPERE a un transitario y se pueda customizar
+con una capa agentic arriba, como QloApps opera a un hotel?** Medido:
+
+| Plataforma | Repo | Licencia (LEÍDA del fichero) | ★ | Stack | Veredicto de partida |
+|---|---|---|---:|---|---|
+| **RRG Freight Services** | [arvl130/rrg-freight-services-web](https://github.com/arvl130/rrg-freight-services-web) | **MIT** · 🔴 `LICENSE.md@master` · cuerpo 1.028 B · huella `63d6711a7d39` | **16** | Next.js | **La más completa del oficio y la única con dos dígitos de estrellas.** Seguimiento de envíos, roles de operación. **Es un sistema real de una empresa real**, no un framework. ✅ **Base de piloto razonable.** |
+| **SkyCargo OSS** | [muneeb-io/skycargo-oss](https://github.com/muneeb-io/skycargo-oss) | 🔴 **MIT + aviso de tercero de 254 B** · 1.338 B · huella de cuerpo `82d976a4ba54` | 5 | — | Lógica de AWB, C-IMP, SSIM, DGR, TACT. **La pieza con más NORMA dentro de todo el plano.** ⚠️ **Su propio aviso declara que las referencias a normas IATA son propiedad de IATA y que el proyecto no está avalado.** Ver el aviso completo en `agents/top.md`. |
+| **Cargo Concierge** | [Umarfarook1/Cargo-Concierge](https://github.com/Umarfarook1/Cargo-Concierge) | **MIT** · cuerpo 1.032 B · huella `69539425723b` | 2 | Agentic | Copiloto del transitario: correo de cotización → tarifas ordenadas. **2★: referencia de forma, no base de producción.** |
+| **LogiHub AI** | [ivanzlu/logihub-ai](https://github.com/ivanzlu/logihub-ai) | 🔴 **SIN FICHERO DE CONCESIÓN** (la API tampoco declara ninguna) | 1 | — | «Hub operativo AI-native para transitarios y agentes de aduana». **Se cita como evidencia de que la idea está en el aire, JAMÁS como base de partida: sin concesión no hay permiso.** |
+| **The Container Problem** | [murilodepa/The-Container-Problem](https://github.com/murilodepa/The-Container-Problem) | **MIT** | 4 | — | Optimización de qué importar y en qué contenedor. **Push de 2020-02-28: 82 meses parado.** Referencia algorítmica, no plataforma. |
+
+**Son 5 filas reales y ninguna es un ERP.**
+
+### 🔴 La celda de PRODUCTO está vacía, y por quinta vez la regla de las seis celdas explica por qué
+
+**No existe plataforma vertical abierta del transitario comparable a QloApps o a Odoo.** Lo que hay es
+**una** aplicación de empresa (16★), **una** librería de norma (5★), **un** copiloto de concepto (2★) y
+**dos** piezas sin concesión o paradas. ⚠️ **Ninguna tiene módulos, ni comunidad, ni versionado de
+producto.**
+
+🔑 **`84-R5` — LA REGLA DE LAS SEIS CELDAS SE SOSTIENE, CON EL MATIZ DE `retail` `65-R6` («el mundo
+abierto construye el negocio de un oficio SÓLO SI EL NEGOCIO TIENE FORMA DE ERP») Y CON UNO NUEVO.** El
+transitario **sí** tiene forma de ERP —cotiza, reserva, factura, liquida en CASS— y **aun así no hay
+ERP abierto del transitario**. ⇒ **La forma de ERP es necesaria y tampoco es suficiente.** Lo que falta
+aquí **no es la forma del negocio: es que el DATO del negocio esté detrás de una especificación de
+pago.** Un ERP de hotel se escribe leyendo un hotel; un ERP de transitario **necesita hablar Cargo-XML, y
+la especificación de Cargo-XML cuesta entre 999 y 4.995 USD** ⚠️ **[cifra de proveedor, `G84-3`]**.
+📌 **Por eso los únicos dos implementadores de Cargo-XML del censo son el MISMO proveedor comercial que
+ya pagó la especificación.** **La barrera de entrada del vertical no es técnica: es una factura.**
+
+### Lo que sí se puede prometer hoy en un encargo de carga aérea
+
+**No «una plataforma», sino un nodo del estándar nuevo más un puente al viejo:**
+
+1. **`IATA-Cargo/ONE-Record`** (MIT) como modelo de datos y contrato de API — **gratis y del organismo**.
+2. **`riege/one-record-converter`** (UPL-1.0) como puente a Cargo-XML — **y es el que evita la factura**,
+   porque el proveedor ya tradujo lo que la especificación de pago define.
+3. **`ddoeppner/one-record-server-first-steps`** (MIT) para levantar el nodo en horas, no semanas.
+4. **`Umarfarook1/Cargo-Concierge`** (MIT) como forma de referencia de la capa agentic.
+5. **El PMS del plano no existe** — y eso se dice al cliente al principio, no al final.
