@@ -13,6 +13,30 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 85: lo que fabrica código abierto no es que la norma sea gratis, es que **el PADRÓN sea legible por máquina**
+
+**Las cinco celdas, medidas hoy con el MISMO índice, y el censo con control positivo al lado:**
+
+| padrón de población obligada | región | clase | repos (`search/repositories`) |
+|---|---|---:|---:|
+| **ATOL** — UK CAA, **1.624 titulares** (sept-2026, cifra del obligante) | EMEA | **10³** | **0** |
+| **TICO** — Ontario, ~**2.400** agencias y mayoristas (página propia de TICO) | North America | **10³** | **0** |
+| *Seller of travel* — California | North America | ⚠️ sin cifra | **0** |
+| **SGR reisgarantie** / **Reisegarantie** | EMEA | ⚠️ sin cifra | **0** |
+| 🥇 **Cadastur** — Brasil, **50.494 agencias activas** (y **+200.000** registros totales) | **LATAM** | **10⁴–10⁵** | **14** |
+
+✅ **Los ceros llevan su control positivo:** `cadastur` devuelve **14 del mismo índice**, de modo que el
+índice **sí sabe encontrar esta clase de artefacto cuando existe**. **Un cero sin control positivo al lado
+no es una medición** (`89-D2` de `retail`, aplicada).
+🔴 **Y llevan su límite declarado (`85-D2`):** `/search/repositories` indexa **nombre, descripción y
+topics, NO el cuerpo de los ficheros** — medido: `"permission is hereby granted"`, que está en **todos**
+los `LICENSE` MIT del mundo, devuelve **94**, contra **93.537** de `license` como palabra suelta.
+⇒ **Un cero de dos términos es ausencia de los METADATOS, no del concepto.**
+
+🔑 **Lo que distingue la única celda con código no es la región, ni el tamaño, ni que la norma sea
+gratis** —el articulado de ATOL lo publica el CAA sin cobrar— **es que el Cadastur expone una API PÚBLICA
+PAGINADA y los otros cuatro publican un reglamento o un formulario de búsqueda.** ⇒ **`Patrón 100`.**
+
 ## 2026-12-28 — pasada 84: el ecosistema abierto no lo fabrica la obligación ni el tamaño, lo fabrica que **la especificación sea gratis**
 
 **Lo nuevo de esta semana, verificado hoy:**

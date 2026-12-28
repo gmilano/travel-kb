@@ -17130,3 +17130,252 @@ fichero** (obligación 1). 🔴 **La tabla de sondas se deja DELIBERADAMENTE SIN
   precio por idioma NO es constante: `transitario` (es/pt) devolvió 6 repositorios con 100 % de precisión
   y 0★ — barato de leer, inútil para medir masa.** **África y Oriente Medio dentro de «EMEA» siguen sin
   censar.**
+
+## 640. 🥇🥇🥇 El peldaño de 10³ **existe, lo numera un regulador del Estado, y su código es CERO** — 2026-12-28, pasada 85
+
+La pasada 84 dejó el `Patrón 98` con tres peldaños y **una cifra en cada uno salvo el de en medio**. La
+pregunta heredada, literal: *¿existe una obligación de viaje con población obligada de clase 10³ exacta y,
+si existe, quién escribe su código — el principal, el obligado, o nadie?*
+
+**Existe. Son 1.624 empresas con licencia ATOL**, tras la renovación de septiembre de 2026 del esquema del
+**UK Civil Aviation Authority**, publicado el **7 de octubre de 2026**: de **1.042** licencias que vencían
+el **30 de septiembre**, **951 renovadas** y **42** en trámite o sin cumplir condiciones; en marzo de 2026
+eran **1.674**. **Clase 10³ EXACTA.**
+
+🔑 **Y la respuesta a «quién escribe el código» es NADIE.** `ATOL CAA travel` = **0**, y el cero **no es un
+hallazgo nuevo de esta pasada: la pasada 15 (2026-11-29) ya lo midió** por el nombre propio de nueve
+esquemas nacionales, con los falsos positivos **leídos uno a uno**. ⇒ **La mitad de «código» de la
+pregunta heredada ya estaba contestada en esta KB desde hace un mes y nadie lo había cruzado con el
+tamaño de la población.** **La sonda de virginidad lo encontró ANTES de sellar, y por eso esta pasada no
+gastó una sola búsqueda en reabrir esa celda.**
+
+📌 **Forma del hallazgo, que es lo que se puntúa:** el gremio privado numera por **acreditación comercial**
+(CASS: 221, 245, 89 → clase 10²); **el Estado numera por licencia obligatoria de todo el que vende**
+(ATOL: 1.624; TICO: ~2.400) → clase 10³. **El peldaño de en medio lo ocupa el REGULADOR PÚBLICO, no el
+gremio**, exactamente como selló `85-P1`.
+
+## 641. 🥇🥇🥇 Lo que fabrica ecosistema abierto **no es que la especificación sea gratis: es que el PADRÓN sea legible por máquina** — 2026-12-28, pasada 85
+
+**La obligación 58 de la pasada anterior queda DEGRADADA DE CAUSA A CONDICIÓN NECESARIA, y la degrada su
+propia prueba.** La 84 selló: *«antes de atribuir un ecosistema al tamaño de la población, pregúntese si la
+ESPECIFICACIÓN ES GRATIS»*. **En las cinco celdas medidas hoy la especificación es gratis en las cinco, y
+el código está sólo en una.**
+
+| padrón | clase | ¿articulado gratis? | ¿padrón con API? | repos |
+|---|---:|:---:|:---:|---:|
+| ATOL (UK CAA) | **10³** | SÍ | **NO** | **0** |
+| TICO (Ontario) | **10³** | SÍ | **NO** | **0** |
+| *Seller of travel* (California) | ⚠️ | SÍ | **NO** | **0** |
+| SGR / Reisegarantie | ⚠️ | SÍ | **NO** | **0** |
+| **Cadastur (Brasil)** | **10⁴–10⁵** | SÍ | **SÍ** | **14** |
+
+🔑 ***!!! **CINCO VECES GRATIS, UNA SOLA VEZ LEGIBLE, Y EL CÓDIGO ESTÁ EXACTAMENTE EN ESA UNA.** La
+variable «especificación gratis» NO separa las celdas; la variable «padrón consultable por máquina»
+SÍ.*** !!!*** ⇒ **`Patrón 100`**, y el `Patrón 98` gana el eje que no tenía.
+
+⚠️ **Lo que NO se afirma, y se deja escrito para que la próxima pasada lo ataque:** `n=5`, y **cuatro de
+las cinco celdas comparten región** (EMEA/NA), de modo que **API y región están CONFUNDIDAS en esta
+tabla**. **Falsador para la 86: un padrón de viaje con API pública y cero repositorios, o uno sin API con
+ecosistema.**
+
+## 642. 🥇🥇🥇 **LATAM rompe seis pasadas de cero y resulta ser la ÚNICA región del plano con código** — 2026-12-28, pasada 85
+
+**Seis pasadas consecutivas midieron LATAM a cero en el plano nominado. En ésta es la única región que no
+lo es, y todas las demás sí.** **Cadastur** (registro obligatorio de prestadores turísticos del Ministerio
+de Turismo de Brasil, **50.494 agencias activas**, **+200.000 registros totales** superados en octubre de
+2026) devuelve **14 repositorios**; **7 son código del padrón** y **3 traen concesión MIT leída del
+fichero**. ATOL, TICO, California, SGR y Reisegarantie: **cero cada uno**.
+
+🔑 **Y la causa es medible y no es la región:** **Cadastur es el único de los cinco padrones con API
+pública paginada.** No es inferencia: el README de `rsornellas/cadastur-to-csv` **declara** que el portal
+*«não permite exportar dados»* y que la herramienta existe para paginar la API.
+🔑 **Lo primero que el mundo abierto produjo encima NO fue la solución: fue el RASPADOR** (`Patrón 97`,
+replicado en LATAM) **y lo segundo fue un MCP de PAGO POR CONSULTA sobre un dato público.**
+
+🔴 **Pero el sello no vio el hallazgo, y se dice:** `85-P3` selló que no se hallaría *un esquema de
+INSOLVENCIA con padrón numerado y público* en Brasil, México ni Colombia. **Es cierto —Cadastur es
+habilitación, no insolvencia— de modo que la predicción SOBREVIVE POR LA LETRA mientras el hallazgo real de
+la región pasaba por al lado.** ⇒ **Lección de alcance de sello: un falsador escrito sobre UN INSTRUMENTO
+(el esquema de insolvencia) no puede detectar un hallazgo en OTRO (el registro de habilitación). Séllese el
+MECANISMO, no el instrumento.**
+
+## 643. 🥇🥇 El **cuarto canal de declaración otra vez — y esta vez CONCEDE de más**, que es la dirección peligrosa — 2026-12-28, pasada 85
+
+`yealexchen/flyai` —asistente de viaje open source sobre el MCP de Fliggy y **primer resultado de la
+consulta global mandada**— afirma en su README: ***«FlyAI is fully open source under the MIT license»***,
+con una sección `## License` cuyo cuerpo entero es la palabra `MIT`. **Fichero de concesión: 34×404 en 17
+grafías × 2 ramas.** `search/repositories` **no devuelve el repositorio**; `git ls-remote` lo da **VIVO**.
+
+🔑 ***!!! **UNA AFIRMACIÓN DE MIT EN UN README NO ES UNA CONCESIÓN DE MIT: NO HAY TITULAR, NO HAY AÑO Y NO
+ESTÁ EL TEXTO DEL PERMISO.*** !!!*** **Es el mismo cuarto canal que `retail` midió en su pasada 89 —allí una
+insignia decía `License: Proprietary`— y aquí apunta AL REVÉS: allí el canal restringía de más, aquí
+concede de más.** ⇒ **Para un estudio, el error permisivo es el caro.** **No se publicó como MIT ni como
+«sin licencia», sino como DECLARACIÓN SIN GRANT**, y el encargo que se deriva es pedir el fichero.
+
+## 644. 🥇🥇 **La inflación por guion NO es una propiedad del guion** — serie de ruido #25 — 2026-12-28, pasada 85
+
+`85-P5` predijo que `travel-agency` sin comillas inflaría **≥10×** respecto de `"travel agency"`, por la
+obligación 61 (el guion se lee como conjunción; `ground-handling` infló **44×** en la pasada 84).
+**Medido: `travel-agency` = 29.768 contra `"travel agency"` = 28.707. Inflación 1,04×. REFUTADA.**
+
+🔑 **Y la causa explica las dos mediciones a la vez: la inflación no la produce el guion, la produce que
+las dos palabras aparezcan JUNTAS POR SEPARADO en el corpus.** `ground` y `handling` son frecuentes en
+dominios sin relación (manipulación de datos, gestión de errores) → **44×**. `travel` y `agency` casi sólo
+coaparecen como la propia expresión → **1,04×**. ⇒ **La obligación 61 se ACOTA: entrecomíllese siempre,
+pero espérese inflación sólo cuando los dos términos tengan vida independiente.**
+
+**La mitad de idioma también cayó, y por una razón que no es de idioma:** `"travel agency" licence` = **0**
+y `"agencia de viajes" licencia` = **0**. **Ninguno supera al otro porque ambos son cero** — y el cero es
+del índice, no del mundo (§645). **Denominador publicado con su precisión de página** (obligación 7):
+`"travel agency"` = **28.707**, `"agencia de viajes"` = **3.445**.
+
+## 645. 🔴 **`search/repositories` NO indexa el cuerpo de los ficheros, y eso acota TODOS los ceros de esta pasada** — 2026-12-28, pasada 85
+
+Control corrido al descubrir el doble cero de §644: **`"permission is hereby granted"`** —una frase
+presente en **todos** los `LICENSE` MIT del mundo— devuelve **94 repositorios**, mientras `license` como
+palabra suelta devuelve **93.537** y `licence` (grafía británica) **16.798**.
+⇒ ***!!! **EL ÍNDICE CUBRE NOMBRE, DESCRIPCIÓN Y TOPICS, NO EL CUERPO DE LOS FICHEROS NI EL README. UN CERO
+DE DOS TÉRMINOS ES AUSENCIA DE LOS METADATOS, NO AUSENCIA DEL CONCEPTO.*** !!!***
+
+✅ **Y por eso los ceros de los cinco padrones se publican CON SU CONTROL POSITIVO AL LADO:** `cadastur`
+devuelve **14 del mismo índice**, luego el índice **sí sabe encontrar esta clase de artefacto cuando
+existe**. **Un cero sin control positivo no es una medición** (`89-D2` de `retail`, aplicada aquí por
+primera vez en `travel`).
+
+## 646. Marcador del sobre `85` — **5 aciertos · 5 refutadas**, y el valor está en las refutadas — 2026-12-28, pasada 85
+
+| predicción | veredicto | medición |
+|---|---|---|
+| **`85-P1`** población 10³ + código | ✅ **ACIERTO (las dos mitades)** | **1.624 titulares ATOL**, clase 10³ exacta, numerados por un **regulador del Estado**; código **0** |
+| **`85-P2`** especificación gratis insuficiente | 🔴 **REFUTADA EN SU MECANISMO** | La afirmación se sostiene (gratis y cero), **pero el mecanismo sellado —«por debajo de un umbral de población no hay ecosistema»— es FALSO**: la variable que separa es **el padrón legible**, no el tamaño ⇒ `Patrón 100` |
+| **`85-P3`** presencia por región | ✅ **ACIERTO 4/4 por la letra** | NA fragmentada sin cifra nacional ✔ · EMEA con cifra ✔ · APAC sin cifra del emisor ✔ · LATAM sin esquema de insolvencia numerado ✔ — 🔴 **y la letra fue demasiado estrecha para ver que LATAM es la única región CON CÓDIGO** |
+| **`85-P4`** huella de CUERPO | ✅ **ACIERTO ×3** | `69539425723b` (cuerpo **1.032 B**) se reproduce en **tres** repos nuevos; **los ficheros miden 1.074 y 1.078 B** porque el titular cambia. **n pasa de 8 a 11** |
+| **`85-P5`** ruido #25 (guion + idioma) | 🔴 **REFUTADA (las dos mitades)** | Inflación **1,04×**, no ≥10× · ambos idiomas **0**, ninguno supera al otro |
+| **`85-P6`** incumbente | ✅ **ACIERTO** | Ningún regulador del peldaño publica artefacto permisivo del trámite: **0 / 0 / 0 / 0** |
+| **`85-P7`** rojo de instrumento por homógrafo de sigla | 🔴 **REFUTADA** | **Sí hubo rojos de instrumento (`85-D1`, `85-D2`) y NINGUNO viene de un homógrafo de sigla**: vienen del ALCANCE del instrumento. **`arc` y `bsp` no llegaron a usarse** |
+| **`85-P8`** padrón público alcanzable por HTTP | 🔴 **REFUTADA** | **`www.caa.co.uk` NO resuelve: está fuera de los dominios permitidos de la sesión.** La deuda **no depende de la naturaleza del emisor** (público vs. privado) sino de la **lista de permitidos del entorno**, que es uniforme |
+| **`85-P9`** ocho consultas mandadas | ◐ **PARTIDA: (a) ACIERTO · (b) REFUTADA** | (a) las **cuatro regionales** devolvieron **0 repositorios nuevos verificables** — **octava saturación regional consecutiva** ✔ · (b) las **cuatro globales** devolvieron repos **pero NINGUNO con concesión verificable** (`flyai` sin fichero; `trip-optimizer` 36★ sin fichero) ⇒ **cero verificables, refutada** |
+
+🔑 **5-de-10 no es un mal resultado aquí: es el mejor reparto que esta KB ha tenido entre acierto y
+aprendizaje.** **`85-P2` cayó en su mecanismo y de esa caída sale el `Patrón 100`**, que es el entregable
+de la pasada; **`85-P5` cayó y explicó de paso por qué la 84 había acertado**; **`85-P8` cayó y retiró una
+causa falsa** que esta KB llevaba once pasadas atribuyendo al modelo de negocio del emisor. **`85-P3`
+acertó 4 de 4 y aun así es la predicción que peor funcionó**, porque su letra la hizo ciega al hallazgo
+mayor de la pasada.
+
+## 647. ✅ Higiene de la pasada 85 — **cuatro defectos, y los cuatro los imprimió un control antes de publicar un dato** — 2026-12-28, pasada 85
+
+- **`85-D1` — EL CONTROL MUERTO ERA INDISTINGUIBLE DE LOS DATOS.** El lector de concesión imprimió, para
+  el repositorio inventado `zzz-noexiste/control-inventado-85`, **exactamente la misma línea** que para
+  cinco repositorios reales: `SIN CONCESIÓN (34×404 en 17×2) — ausencia afirmable`. 🔑 **Un repositorio que
+  NO EXISTE y uno que existe SIN CONCEDER NADA son la misma salida**, y el instrumento no los separa.
+  Comprobado aparte: `README.md` da **404** en el inventado y **200** en `yealexchen/flyai`. ⇒ **Un control
+  negativo cuya salida coincide con la de los datos no es un control: es una fila más.** **Esta pasada se
+  salvó porque la existencia se verificó por separado con `git ls-remote` (7/7 + 2 controles muertos).**
+  **Arreglo para la 86: el lector debe probar la existencia ANTES de contar las 404.**
+- **`85-D2` — UN CERO DE DOS TÉRMINOS NO ERA UN CERO DEL MUNDO.** Ver §645. **Se descubrió porque el doble
+  cero de `85-P5` era sospechosamente limpio**, y el control (`"permission is hereby granted"` = **94**
+  contra `license` = **93.537**) lo explicó. 🔴 **Sin ese control, esta pasada habría publicado «no existe
+  un solo repositorio que relacione agencia de viajes con licencia» sobre un denominador de 28.707.**
+- **`85-D3` — UN BUCLE DE SHELL IMPRIMIÓ LA NEGACIÓN JUNTO AL HALLAZGO.** La comprobación rápida de las
+  dos concesiones restantes imprimió, para `leticiamgusmao/observa_turismo`, la línea
+  `HTTP200 ... huella 69539425723b` **y a continuación** `SIN CONCESIÓN en 5 grafías × 2 ramas`: el `echo`
+  final del bucle no estaba condicionado al `break`. **El dato bueno y su negación, consecutivos, en la
+  misma salida.** ⚠️ **Es cosmético —el instrumento en Python es correcto y es el que se publica— pero se
+  declara porque una salida contradictoria leída con prisa publica cualquiera de las dos mitades.**
+
+- **`85-D4` — LA GUARDA DE IDEMPOTENCIA SE DISPARÓ CONTRA LA CONVENCIÓN DE LA PROPIA KB.** La puerta
+  comprueba, antes de escribir, que la marca `pasada 85` **no esté ya** en los ocho ficheros. Dio **ROJO en
+  `intel/trends.md`** — y el rojo es correcto en su literal y **falso en su intención**: la cadena ya
+  estaba porque **la §639 de la pasada 84 se titula «Obligaciones de método que hereda la pasada 85»**.
+  🔑 ***!!! **EN ESTA KB CADA PASADA NOMBRA A SU SUCESORA, DE MODO QUE LA MARCA `pasada N` SIEMPRE EXISTE
+  ANTES DE QUE LA PASADA N ESCRIBA. UNA GUARDA DE IDEMPOTENCIA POR CADENA NO PUEDE FUNCIONAR AQUÍ.*** !!!***
+  ⇒ **Arreglo para la 86: la guarda debe buscar la CABECERA que la pasada escribe** (`### Añadido pasada
+  NN` / `## NNN.`), **no el nombre de la pasada.** ⚠️ **Se deja constancia de que las inserciones se
+  verificaron igualmente: viejo ⊆ nuevo en los 8 ficheros, `+674` líneas y CERO borradas.**
+
+**Instrumentos de esta pasada:** `compose/pasada85_sonda_virginidad.py` (42 términos en dos idiomas + 3
+controles inventados, **VERDE 3 · ROJO 0**), `compose/pasada85_lector_concesion.py` (17 grafías × 2 ramas,
+403/401 separado de 404, familia nombrada resuelta primero, **huella del CUERPO**),
+`compose/pasada85_puerta.py` (inserción regional de abajo hacia arriba + verificación de cero borrados).
+**`compose/pasada84_auditoria_ruido.py` se RE-EJECUTÓ sin tocarlo:** un instrumento que sirve no se
+reescribe.
+
+## 648. Obligaciones de método que hereda la pasada 86 — 2026-12-28, pasada 85
+
+1. 🔧🔧🔧 **UN CONTROL NEGATIVO CUYA SALIDA COINCIDE CON LA DE LOS DATOS NO ES UN CONTROL** (nueva, 62;
+   `85-D1`). Sepárese **«no existe»** de **«existe y no concede»** *en el propio instrumento*.
+   **Permanente.**
+2. 🔧🔧🔧 **UN CERO DE `search/repositories` ACOTA LOS METADATOS, NUNCA EL CONCEPTO** (nueva, 63; `85-D2`).
+   Publíquese **con control positivo al lado** y con el denominador. **Permanente.**
+3. 🔧🔧🔧 **ANTES DE ATRIBUIR ECOSISTEMA A LA NORMA O AL TAMAÑO, PREGÚNTESE SI EL PADRÓN DE OBLIGADOS ES
+   CONSULTABLE POR MÁQUINA** (nueva, 64; `Patrón 100`). **Degrada la obligación 58 a condición
+   necesaria.** **Permanente.**
+4. 🔧🔧🔧 **SÉLLESE EL MECANISMO, NO EL INSTRUMENTO** (nueva, 65; de `85-P3`, que acertó 4/4 y no vio el
+   hallazgo). **Permanente.**
+5. 🔧🔧 **LA HUELLA SE TOMA DEL CUERPO, NUNCA DEL FICHERO** (heredada 1, **cumplida y RENTABLE en su primera
+   aplicación**: 3 reproducciones de `69539425723b` con cuerpo 1.032 B y ficheros de 1.074 y 1.078 B).
+   **Permanente.**
+6. 🔧🔧 **TODA CIFRA DE POBLACIÓN OBLIGADA SE PUBLICA CON EL PROGRAMA QUE LA EMITE** (heredada 5,
+   **cumplida**: «esquema ATOL del CAA» y «programa CASS de IATA», no «el CAA» y «IATA»). **Permanente.**
+7. 🔧🔧 **TOKEN CON GUION ENTRECOMILLADO** (heredada 6, **ACOTADA por `85-P5`**: entrecomíllese siempre,
+   pero **la inflación sólo aparece cuando los dos términos tienen vida independiente** — 44× en
+   `ground-handling`, 1,04× en `travel-agency`). **Permanente.**
+8. 🔧🔧 **UNA COTA SE PUBLICA CON SU PRECISIÓN DE PÁGINA, NUNCA CON SU RATIO** (heredada 7, **cumplida**:
+   «7 de 14 leídos», 28.707 y 3.445 como denominadores). **Permanente.**
+9. 🔧🔧 **UN LECTOR DE CONCESIÓN DEBE DISTINGUIR «NO ENCONTRADO» DE «NO PERMITIDO»** (heredada 9,
+   **cumplida y RENTABLE**: el `ENOTFOUND` de `www.caa.co.uk` quedó clasificado como **política de red** y
+   no como inexistencia del padrón, y por eso `85-P8` se puntúa sin culpar al regulador). **Permanente.**
+10. 🔧🔧 **LA VIRGINIDAD SE MIDE EN LOS DOS IDIOMAS Y CONTRA `git show HEAD:`** (heredada 10, **cumplida y
+    pagada por CUARTA vez**: `población obligada` **64** contra `obligated population` **1**). **Y esta
+    pasada añade el caso contrario:** `viaje combinado` **5** contra `package travel` **6**, equilibrado
+    ⇒ **el sesgo no es por término, es por CONCEPTO PROPIO de esta KB.** **Permanente.**
+11. 🔧 **`git ls-remote` PARA TODA EXISTENCIA, NUNCA `curl -sI`** (heredada 11, **cumplida 8/8 + 2
+    controles muertos**; `curl -sI` sigue dando 403 en este entorno). **Permanente.**
+13. 🔧 **UNA GUARDA DE IDEMPOTENCIA BUSCA LA CABECERA QUE SE ESCRIBE, NUNCA EL NOMBRE DE LA PASADA**
+    (nueva, 67; `85-D4`, de que cada pasada nombra a su sucesora). **Permanente.**
+12. 🔧 **UN CENSO POR EL NOMBRE DE UN PADRÓN CLASIFICA CADA FILA EN CÓDIGO / PAPELEO / PÁGINA DE EMPRESA
+    ANTES DE PUBLICAR EL DENOMINADOR** (nueva, 66; `Patrón 101`, del `index.html` titulado «Comprovante de
+    Inscrição CNPJ — R & C Construtora» dentro de `cadastur-turismo`). **Permanente.**
+
+🎯 **NOMINACIÓN PARA LA PASADA 86 — ROMPER LA CONFUSIÓN ENTRE «PADRÓN CON API» Y «REGIÓN».**
+
+**Por qué ésta.** El `Patrón 100` es el entregable de esta pasada y **su tabla tiene `n=5` con cuatro
+celdas en EMEA/NA y la única celda con API en LATAM**: **API y región están confundidas y el patrón lo dice
+de sí mismo.** Mientras no se separen, «el padrón legible fabrica ecosistema» y «Brasil publica datos
+abiertos y Europa no» son **la misma frase con dos lecturas opuestas**, y sólo una es accionable para un
+encargo.
+
+**Pregunta falsable: ¿existe un padrón de población obligada del viaje CON API pública y CERO
+repositorios, o uno SIN API con ecosistema abierto?** **Basta UNO de los dos para separar las variables.**
+Candidatos que esta pasada deja **medidos y nombrados, no supuestos**: **(a)** los registros de operador
+turístico de los países nórdicos y de los Países Bajos, cuyos esquemas (`rejsegarantifonden`,
+`SGR reisgarantie`) **ya están medidos a 0 de código por la pasada 15** — falta saber **si tienen API**;
+**(b)** el **padrón de Cadastur de OTRA categoría obligada** (guías, **47.819**), que comparte API y región
+con las agencias y por tanto **mantiene constantes las dos variables confundidas mientras cambia el
+oficio**; **(c)** los registros de agencia de viaje de **México y Colombia**, que son la celda LATAM que
+`G85-1` dejó sin medir.
+
+⚠️ **Virginidad: MÍDASE CONTRA `git show HEAD:` Y EN LOS DOS IDIOMAS** (obligación 10) **y huéllese el
+CUERPO** (obligación 5). 🔴 **La tabla de sondas se deja DELIBERADAMENTE SIN MEDIR.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** lo heredado de la 74–84, **y nuevo de la 85: el peldaño de 10³**
+  (ATOL **1.624**, TICO **~2.400**), **el censo `cadastur` completo (14, de los que 7 son código)**, **la
+  huella MIT de cuerpo `69539425723b` ahora con n=11**, **la inflación por guion de `travel-agency`
+  (1,04×)** y **el límite del índice de `search/repositories`**.
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `travel agency` / `agencia de
+  viajes`** (28.707 y 3.445, y **cero** al cruzarlos con licencia **por el límite del índice, no por
+  ausencia**), **`atol`** (ya medido por la 15 con falsos positivos leídos: un trabajo práctico de 2017 y
+  un resort llamado «Atoli»), **`cadastur` sin clasificar las filas**.
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G85-1` a `G85-6` en `intel/market.md`.
+- 🔴 **DEUDA DE FUENTE PRIMARIA: DUODÉCIMA PASADA, Y CON UN DOMINIO NUEVO.** A `www.iata.org`,
+  `openlogisticsfoundation.org` y `git.openlogisticsfoundation.org` se añade **`www.caa.co.uk`**, que
+  **no resuelve por estar fuera de los dominios permitidos de la sesión** (`G85-4`). **La cifra central de
+  esta pasada se tomó de prensa sectorial que cita al emisor, no del emisor.** **No es retirable sin que el
+  propietario del entorno permita ese host.**
+- 🔴 **DEUDA NUEVA: EL PANEL OFICIAL DEL CADASTUR NO SE LEYÓ** (`G85-2`). Las cifras de **50.494** y
+  **+200.000** son de prensa y de una retrospectiva de `gov.br`. **Se usan sólo para asignar CLASE.**
+- 🔴 **DEUDA DE EJECUCIÓN: DECIMOCTAVA PASADA.** No se prometió y no se intentó.
+- 🟡 **DEUDA DE IDIOMA: ABIERTA EN `ja`/`th`/`vi`/`hi`/`id`/`zh`.** **Esta pasada añade el PORTUGUÉS como
+  idioma RENTABLE —`cadastur` es un término portugués y es el que encontró la única celda con código— y
+  deja constancia de que África y Oriente Medio dentro de «EMEA» siguen sin censar.**

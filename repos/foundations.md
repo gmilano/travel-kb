@@ -6471,3 +6471,29 @@ en las 30 rutas):
 ecosistema «oficial» de buenas prácticas **no publica código, publica documentos**, y bajo una licencia
 de **obra**, no de software. **Para un entregable eso significa atribución obligatoria, no permiso de
 derivar código.**
+
+## El sustrato del peldaño de 10³: el padrón que se puede leer por máquina y los cuatro que no (2026-12-28, pasada 85)
+
+**La capa fundacional de este plano no es un framework: es el REGISTRO.** Lo que decide si hay
+ecosistema abierto encima de una obligación de viaje **no es el articulado —que en los cinco casos es
+público y gratuito— sino si el padrón de obligados se puede CONSULTAR POR MÁQUINA.**
+
+| Cimiento | Repo / fuente | Licencia (verificada) | ★ | Último push | Por qué importa | ¿Base para AI? |
+|---|---|---|---|---|---|---|
+| **API pública del Cadastur** (padrón federal brasileño de prestadores turísticos) | fuente oficial del Ministerio de Turismo; cliente de referencia abierto: [`rsornellas/cadastur-to-csv`](https://github.com/rsornellas/cadastur-to-csv) | **MIT** (cuerpo 1.032 B, huella `69539425723b`) | 9 | 2025-11-06 | **El ÚNICO padrón de población obligada del viaje con API pública paginada medido por esta KB.** Permite responder *quién está inscrito, dónde y con qué actividad* sin raspar HTML. | **Sí** — es el dato que un agente de cumplimiento necesita consultar |
+| **Cruce padrón × registro fiscal** | [`dsantana77/Master_Cadastur-vs-CNPJ`](https://github.com/dsantana77/Master_Cadastur-vs-CNPJ) | 🔴 **SIN CONCESIÓN** (34×404 en 17×2) | 2 | 2024-02-08 | Plantea la pregunta de cumplimiento correcta: **quién opera sin inscripción**, por municipio. | **No tocable** — sin concesión |
+| **Lakehouse ANAC + Cadastur + IBGE** | [`eduardowanderleyde/turismo-brasil-lakehouse`](https://github.com/eduardowanderleyde/turismo-brasil-lakehouse) | 🔴 **SIN CONCESIÓN** (ídem) | 0 | 2026-12-11 | Une **padrón + aviación civil + estadística oficial**: el esqueleto de un almacén de datos del vertical. | **No tocable** — y es el más ambicioso del censo |
+| **Indicadores de observatorio sobre el padrón** | [`leticiamgusmao/observa_turismo`](https://github.com/leticiamgusmao/observa_turismo) | **MIT** (cuerpo 1.032 B, misma huella) | 0 | 2026-08-10 | Muestra la **capa analítica** que un padrón legible hace posible (R, indicadores de Niterói). | **Sí** |
+| **Padrón ATOL** (UK CAA, **1.624 titulares**) | publicación propia del regulador (sala de prensa del CAA) | n/a — **no es software** | — | 2026-10-07 | **La cifra de población obligada de clase 10³ de esta pasada, y la publica el obligante.** Pero el registro **no se ofrece como API**: es búsqueda web y reglamento en PDF. | **No** — y de ahí el cero de código |
+
+**Cinco cimientos, y la asimetría es el hallazgo:** **dos concesiones MIT leídas del fichero**, **dos
+ausencias afirmables** y **un registro que no es software**. 🔴 **Ninguno de los cinco es de EMEA ni de
+North America, que son las regiones con MÁS obligación y MENOS padrón legible.**
+
+### 🔴 Límite del índice, declarado antes de que alguien lo cite como cobertura (`85-D2`)
+
+Las cifras de arriba se midieron con `gh api search/repositories`, que **indexa nombre, descripción y
+topics — no el cuerpo de los ficheros**. Control: `"permission is hereby granted"` (presente en **todo**
+`LICENSE` MIT) devuelve **94**; `license` como palabra suelta, **93.537**. ⇒ **Los ceros de este plano
+acotan los METADATOS, no el concepto**, y se publican así. ✅ **Control positivo:** `cadastur` = **14** en
+el mismo índice.

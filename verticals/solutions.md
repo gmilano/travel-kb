@@ -3757,3 +3757,24 @@ ya pagó la especificación.** **La barrera de entrada del vertical no es técni
 3. **`ddoeppner/one-record-server-first-steps`** (MIT) para levantar el nodo en horas, no semanas.
 4. **`Umarfarook1/Cargo-Concierge`** (MIT) como forma de referencia de la capa agentic.
 5. **El PMS del plano no existe** — y eso se dice al cliente al principio, no al final.
+
+## El vertical del peldaño de 10³: no hay «Odoo» de esto, y por cuarta pasada consecutiva la celda de PRODUCTO está vacía (2026-12-28, pasada 85)
+
+**La pregunta del archivo es siempre la misma:** *¿existe una plataforma real, operando, que un estudio
+pueda tomar y customizar con una capa agentic encima?* **Para la licencia obligatoria de quien vende
+viaje —ATOL, TICO, *seller of travel*, Cadastur— la respuesta es NO, y esta vez se dice con el
+denominador y con el control al lado.**
+
+| Plataforma candidata | Repo | Licencia (verificada) | ★ | Stack | Veredicto para el vertical |
+|---|---|---|---|---|---|
+| **Cadastur: Prestadores (MCP)** | [`mcp-dir/cadastur_prestadores-mcp`](https://github.com/mcp-dir/cadastur_prestadores-mcp) | **MIT** (cuerpo 1.032 B) | 0 | MCP hospedado | **Lo más parecido a un producto que hay, y no es una plataforma: es UNA herramienta de consulta, sólo lectura.** ⚠️ **Código MIT, acceso de pago por consulta.** |
+| **cadastur-to-csv** | [`rsornellas/cadastur-to-csv`](https://github.com/rsornellas/cadastur-to-csv) | **MIT** (cuerpo 1.032 B) | 9 | Go, sin dependencias | **Herramienta, no plataforma.** Útil como **ingesta** del padrón en un producto propio. |
+| **turismo-brasil-lakehouse** | [`eduardowanderleyde/turismo-brasil-lakehouse`](https://github.com/eduardowanderleyde/turismo-brasil-lakehouse) | 🔴 **SIN CONCESIÓN** | 0 | Python, medallion | **Es la forma de producto más cercana del censo —y no se puede partir de ella.** |
+| *«Odoo» del trámite de licencia* | — | — | — | — | 🔴 **NO EXISTE.** `ATOL CAA travel` **0**, `TICO travel registrant` **0**, `SGR reisgarantie` **0**, `seller of travel registration california` **0**. ✅ Control positivo: `cadastur` **14** en el mismo índice. |
+
+🔑 **La lectura de producto, y es la que vende:** en este plano **el obligado no compra un sistema, compra
+un CERTIFICADO**. Mientras el regulador no exponga el padrón como dato, **lo que el mercado abierto
+produce no es una plataforma de cumplimiento sino un EXTRACTOR** —y eso es precisamente lo que se midió en
+Brasil, que es el único sitio donde el padrón se puede leer. ⇒ **Para un encargo, la capa vendible no es
+«el Odoo del ATOL»: es la INGESTA + CONCILIACIÓN del padrón contra el registro mercantil, que es lo que
+`Master_Cadastur-vs-CNPJ` ya intenta y no puede cederse por no tener concesión.**

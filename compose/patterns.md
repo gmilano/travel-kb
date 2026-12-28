@@ -10494,3 +10494,82 @@ estándar que la implementación codifica.**
 🔑 **Es la familia del «MIT License (code only)» que `retail` `89` halló, un escalón más arriba: allí la
 licencia se acotaba por TIPO DE CONTENIDO (catálogo, datos de muestra); aquí se acota por REFERENCIA A
 NORMA, y la norma cuesta dinero.**
+
+## Patrón 100 — **«El padrón legible»**: lo que fabrica ecosistema abierto no es que la norma sea gratis, es que el REGISTRO DE OBLIGADOS se pueda consultar por máquina
+
+**Qué corrige.** La pasada 84 selló como obligación permanente (58, `84-R1`): *«antes de atribuir un
+ecosistema al tamaño de la población, pregúntese si la ESPECIFICACIÓN ES GRATIS»*, tras medir que
+Cargo-XML se vende y ONE Record no. **Esta pasada la pone a prueba en una celda donde la especificación
+SÍ es gratis y encuentra que no basta.**
+
+**La medición, cinco padrones y un solo índice** (`search/repositories`, con su límite declarado en
+`85-D2` y su control positivo al lado):
+
+| padrón | clase de población | ¿articulado gratis? | ¿padrón legible por máquina? | repos |
+|---|---:|:---:|:---:|---:|
+| ATOL (UK CAA) — **1.624 titulares** | **10³** | **SÍ** | **NO** (búsqueda web + PDF) | **0** |
+| TICO (Ontario) — ~**2.400** | **10³** | **SÍ** | **NO** | **0** |
+| *Seller of travel* (California) | ⚠️ sin cifra | **SÍ** | **NO** | **0** |
+| SGR / Reisegarantie (EMEA) | ⚠️ sin cifra | **SÍ** | **NO** | **0** |
+| **Cadastur (Brasil)** — **50.494** agencias | **10⁴–10⁵** | **SÍ** | **SÍ (API pública paginada)** | **14** |
+
+🔑 ***!!! **LA ESPECIFICACIÓN GRATIS ES CONDICIÓN NECESARIA Y NO SUFICIENTE. LA VARIABLE QUE DISCRIMINA EN
+ESTA TABLA ES SI EL PADRÓN TIENE API.** Cinco veces gratis, una sola vez legible, y el código está
+exactamente en esa una.*** !!!***
+
+**Cómo se usa en un encargo.** Ante una obligación de viaje, antes de prometer ecosistema, pregúntese **en
+este orden**: (1) ¿cuántos sujetos obliga, **y con qué PROGRAMA se publica esa cifra**? (obligación 60);
+(2) ¿el articulado es gratis?; (3) 🥇 **¿el padrón de obligados es consultable por máquina?** **Si (3) es
+no, lo que se va a encontrar es cero código o un raspador, y conviene saberlo antes de la propuesta.**
+
+⚠️ **Lo que este patrón NO afirma.** No dice que la API *cause* el ecosistema: `n=5` y **cuatro de las
+cinco celdas comparten región** (EMEA/NA), de modo que **API y región están confundidas en esta tabla**.
+Lo que sí está medido es que **la variable «especificación gratis» NO separa las celdas y la variable
+«padrón legible» SÍ**. **Falsable en la próxima pasada: hállese un padrón de viaje con API pública y CERO
+repositorios, o uno sin API con ecosistema.**
+
+## Patrón 101 — **«El obligado sube su propio comprobante»**: por qué buscar el nombre de un padrón devuelve papeleo y no software
+
+**Medido.** De los **14** repositorios que devuelve `cadastur`, **7 son código del padrón** y **7 no**: y
+entre esos 7, `asasmilhas/cadastur-turismo` **se titula, en su `index.html`, «Comprovante de Inscrição CNPJ
+— R & C Construtora»** (el comprobante fiscal de una **constructora**) y `israelpoblete/Cadastur-Bernardo`
+es la web de una empresa de **transporte ejecutivo**.
+
+🔑 **El nombre de un registro de población obligada es, en GitHub, tanto el nombre del software que lo
+consulta como el nombre del TRÁMITE que cada obligado tiene que guardar.** ⇒ **En un plano de población
+obligada, el conteo por nombre del padrón sobreestima el código**, y la corrección no es un filtro de
+lenguaje: **es abrir el artefacto.** Aquí bastó leer el `<title>`.
+
+⇒ **Receta operativa:** al censar un padrón, **clasifíquese cada fila en CÓDIGO / PAPELEO / PÁGINA DE
+EMPRESA antes de publicar el denominador**, y publíquese como *«n de N leídos»* (obligación 7), nunca como
+un total.
+
+## Receta 194 — Montar la ingesta y la conciliación de un padrón de población obligada, con lo único que hoy concede algo
+
+**Para quién.** Un cliente que vende viaje en un mercado con registro obligatorio y necesita saber
+**quién de su red está inscrito, con qué actividad y desde cuándo** — y, al revés, **quién opera sin
+estarlo**.
+
+```
+[Padrón oficial]  API pública del Cadastur (Ministerio de Turismo, Brasil)
+        │          ⚠️ en ATOL / TICO / SGR este eslabón NO EXISTE: es web + PDF
+        ▼
+[Ingesta]   rsornellas/cadastur-to-csv        MIT (cuerpo 1.032 B, huella 69539425723b)
+        │   · Go puro, sin dependencias; pagina toda la API y normaliza teléfono y CEP
+        │   · se usa TAL CUAL como extractor; es la pieza cedible del montaje
+        ▼
+[Consulta agentic]  mcp-dir/cadastur_prestadores-mcp   MIT, sólo lectura, 1 herramienta
+        │   ⚠️ el CÓDIGO es MIT; el SERVICIO es de pago por consulta con crédito prepago
+        │   ⇒ para un cliente con volumen: re-implementar la herramienta sobre la ingesta propia
+        ▼
+[Conciliación]  el hueco real — Master_Cadastur-vs-CNPJ plantea el cruce padrón × registro
+        │   fiscal por municipio y 🔴 NO TIENE CONCESIÓN (34×404 en 17 grafías × 2 ramas)
+        │   ⇒ se re-escribe; no se copia
+        ▼
+[Analítica]  leticiamgusmao/observa_turismo   MIT — indicadores en R ya construidos
+                                               sobre el padrón; sirve de plantilla
+```
+
+**Lo que esta receta NO promete, dicho con su medición:** fuera de Brasil **no hay primer eslabón**. Para
+un encargo en EMEA o North America la misma arquitectura **empieza por raspar una búsqueda web**, y eso
+cambia el riesgo legal y el coste de mantenimiento del entregable. **Dígase en la propuesta.**

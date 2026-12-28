@@ -14,6 +14,30 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 85: el peldaño de 10³ existe, su capa de agentes es cero, y el único MCP de un padrón obligado del viaje está en **Brasil** porque el padrón **tiene API**
+
+**Lo nuevo de esta semana, verificado hoy** (`git ls-remote` + concesión **leída del fichero**, 17 grafías
+× 2 ramas, `compose/pasada85_lector_concesion.py`; huella del **CUERPO** y no del fichero, obligación 1):
+
+- 🥇🥇🥇 **`mcp-dir/cadastur_prestadores-mcp`** — **MIT** (cuerpo 1.032 B, huella `69539425723b`), 0★,
+  *push* 2026-08-30. **El primer y único MCP sobre un padrón de población obligada del viaje en todo el
+  censo de esta KB.** Una herramienta, **sólo lectura**, fuente oficial. ⚠️ **Código MIT y servicio de
+  PAGO por consulta: la concesión cubre el código, no el acceso.**
+- **`rsornellas/cadastur-to-csv`** — **MIT** (cuerpo 1.032 B, misma huella), 9★, *push* 2025-11-06. El
+  **raspador** del padrón, en Go, paginando la API pública. **Su README declara el motivo: el portal
+  oficial no exporta.** ⇒ `Patrón 97` replicado.
+- **`leticiamgusmao/observa_turismo`** — **MIT** (cuerpo 1.032 B, misma huella), 0★, *push* 2026-08-10.
+  Indicadores en R del observatorio de Niterói **sobre el padrón**.
+- 🔴 **`yealexchen/flyai`** — **DECLARACIÓN SIN GRANT.** README: *«fully open source under the MIT
+  license»*; **fichero de concesión: 34×404 en 17 grafías × 2 ramas**; `search/repositories` no lo
+  devuelve y `git ls-remote` lo da VIVO. **No usable como MIT.**
+- 🔴 **`michaelpersonal/trip-optimizer`** — 36★, *push* 2026-04-02, **sin concesión** (34×404).
+  El repo de más masa que devolvieron las cuatro consultas globales **y no se puede tocar**.
+
+**La cifra de la semana, y la publica el obligante:** **1.624 titulares de licencia ATOL** (UK CAA,
+renovación de septiembre de 2026, publicada el 7-oct-2026) — **clase 10³ exacta** — y **cero repositorios**
+en esa celda. **El peldaño que la pasada 84 dejó vacío queda poblado, y poblado con un CERO de código.**
+
 ## 2026-12-28 — pasada 84: el gremio aéreo **sí publica permisivo**, y la pasada 78 no lo vio porque preguntó por el slug equivocado
 
 **Lo nuevo de esta semana, verificado hoy** (`git ls-remote` + concesión **leída del fichero**, 15 grafías × 2 ramas, `compose/pasada84_lector_concesion.py`):

@@ -3548,6 +3548,32 @@ estándar ya está pagado por el gremio y el producto del obligado está vacío.
 ⚠️ **Control intra-región obligatorio (obligación 7):** la región **sí** produce código abierto del
 vertical en otras celdas —esta KB tiene docenas de filas norteamericanas en planificación, vuelo y
 pago—, de modo que **el vacío de producto del transitario no es de capacidad.**
+
+### Añadido pasada 85 (2026-12-28) — North America: la obligación existe y está **FRAGMENTADA POR PROVINCIA Y ESTADO**, y por eso la clase de población no se puede asignar a nivel nacional
+
+**Presencia del peldaño: SÍ, pero sin cifra nacional única — que es exactamente lo que el sobre selló.**
+La licencia obligatoria de quien vende viaje **no es federal**: es **TICO** en Ontario, un estatuto de
+*seller of travel* en California y en Florida, y nada equivalente en la mayoría del resto.
+- **TICO (Ontario):** la propia página de búsqueda de TICO dice **«más de 2.400 agencias de viaje y
+  mayoristas registradas»**; **una entrada del blog de TICO, sin fecha legible, dice 1.900**.
+  ⚠️ **DOS CIFRAS DEL MISMO EMISOR Y NO SE PROMEDIAN** (obligación 60: la cifra se publica con el programa
+  que la emite). **Ambas son clase 10³.**
+- **Código del trámite: `TICO travel registrant` = 0; `seller of travel registration california` = 0.**
+  ✅ Con control positivo al lado (`cadastur` = 14 en el mismo índice) y con el límite del índice
+  declarado (`85-D2`).
+- **Adopción y actores (contexto de mercado, cada cifra con su emisor):** uso de gen-IA en planificación
+  **×3 de 2023 a 2025** (Deloitte); reservas referidas por IA **<1–2 %** del volumen en los mayores
+  actores (Skift) contra una previsión de **15–50 %** de billetes por agentes en dos años (Phocuswright)
+  ⚠️ **dos órdenes de magnitud, se deja como tensión**; Google llevó la reserva hotelera agentic a
+  **pruebas en vivo en EE.UU. en agosto de 2026** (prensa sectorial).
+- **Regulación:** la Casa Blanca publicó en **marzo de 2026** recomendaciones legislativas para un marco
+  federal de IA, que acercaría el cumplimiento a **un solo estándar federal** ⚠️ **[prensa sectorial, no
+  leímos el documento]**.
+
+🔑 **La oportunidad de la región, y nace de la fragmentación:** **el entregable no es un motor de
+cumplimiento, es un CONSOLIDADOR de padrones provinciales/estatales** — porque un cliente con red en
+Ontario, California y Florida **tiene tres registros distintos, tres renovaciones y ningún dato común**, y
+**ninguno de los tres se puede consultar por máquina.**
 ### EMEA
 
 #### Añadido pasada 77 (2026-12-18) — la región tiene a la vez al ADVERSARIO y al ECOSISTEMA, y el emisor de la norma escondió la norma
@@ -7202,6 +7228,39 @@ manual** (`IATA AHM ground handling` = **0** repositorios).
 ⚠️ **Control intra-región:** la región **publica** código del plano (los dos `riege/*`, con push de hace
 13 días), luego **el cero del trámite de habilitación no es de capacidad ni de interés: es que no hay
 especificación de datos que implementar.**
+
+### Añadido pasada 85 (2026-12-28) — EMEA: **la cifra de población obligada de clase 10³ de esta pasada, publicada por el obligante** — y cero código encima
+
+**Presencia del peldaño: SÍ, y es la región con más esquemas obligatorios del mundo.** Y por primera vez
+esta KB tiene **la cifra**, del emisor de la obligación:
+
+- 🥇 **ATOL (UK Civil Aviation Authority): 1.624 empresas con licencia** tras la renovación de septiembre
+  de 2026 — **publicado por el CAA el 7 de octubre de 2026**. De las **1.042** licencias que vencían el
+  **30 de septiembre**, **951 renovadas** y **42 en trámite o sin cumplir condiciones**. En la ronda de
+  **marzo de 2026** eran **1.674**. **Clase 10³ EXACTA.** Contexto del mismo emisor: **20 millones** de
+  pasajeros con vacaciones protegidas por ATOL hasta final de agosto de 2026.
+  ⚠️ **La cifra se publica con su PROGRAMA (ATOL, esquema de licencia del CAA) y no con el nombre del
+  organismo a secas** (obligación 60, de la trampa de los 131.505 de la pasada 84).
+- **Código del trámite: `ATOL CAA travel` = 0**, y `SGR reisgarantie` = **0**, `reisegarantie register`
+  = **0**. 🔑 **Y el cero de ATOL no es nuevo: la pasada 15 (2026-11-29) ya lo midió por el nombre propio
+  de NUEVE esquemas nacionales —`reisesicherungsfonds`, `rejsegarantifonden`, `garantiefonds reizen`,
+  `travel compensation fund`, `TICO travel compensation`— con los falsos positivos LEÍDOS. Esta pasada
+  lo replica, no lo re-descubre.**
+- **El articulado SÍ es gratis** —el CAA publica reglamento y condiciones tipo sin cobrar— **y aun así el
+  código es cero.** ⇒ **Es la celda que acota la obligación 58 y funda el `Patrón 100`.**
+- **Adopción y dinero (cada cifra con su emisor, ninguna promediada):** **~50 %** de viajeros EMEA usando
+  IA para planificar, frente a **41 %** el año anterior y **26 %** dos años antes (Marriott Bonvoy,
+  >22.000 adultos, 11 mercados); **158 M USD** a *startups* europeas de IA de viaje en los tres primeros
+  trimestres de 2026, **>20 %** del capital riesgo europeo revelado (Skift); barreras en hoteleros:
+  privacidad **46 %**, coste **42 %**, integración con sistemas heredados **40 %**.
+- **Regulación:** el **Reglamento de IA de la UE** entrando en plena aplicación y **«Directrices sobre
+  obligaciones de transparencia para sistemas de IA», julio de 2026** ⚠️ **[no leímos el texto primario:
+  los dominios oficiales de la UE siguen rechazados por la política de red de este entorno]**.
+
+🔑 **La oportunidad de la región:** EMEA es donde **más protección obligatoria existe y menos dato legible
+hay**. El entregable vendible **no es el motor de cumplimiento** —el padrón no se puede consultar— sino
+**la renovación**: 1.042 licencias vencieron el mismo día y 42 llegaron tarde o incompletas. **Eso es un
+calendario con consecuencia económica y nadie lo ha instrumentado.**
 ### APAC
 
 #### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
@@ -10587,6 +10646,36 @@ publica, publican la universidad y la empresa pequeña — tercera región en qu
 ⚠️ **Control intra-región:** la región produce código abierto del plano **y** de otras celdas del
 vertical, de modo que **no hay déficit de capacidad que declarar aquí.** **Lo que falta en APAC es lo
 mismo que falta en todas partes: la pieza del obligado, no la del estándar.**
+
+### Añadido pasada 85 (2026-12-28) — APAC: **presencia del esquema SÍ, cifra del emisor NO** — y es un hueco de fuente, no una ausencia
+
+**Presencia del peldaño: SÍ** (Australia tuvo el *Travel Compensation Fund*, ya medido en **0 repos** por
+la pasada 15 con su nombre propio), **pero esta pasada NO logró una cifra de población obligada publicada
+por el emisor para ninguna jurisdicción de APAC.** ⚠️ **Se declara como `G85-3`: hueco de búsqueda y de
+acceso, NO prueba de inexistencia.** **Un hueco informado es información; el silencio parece cobertura.**
+
+- **Código del trámite en la región: no se halló ninguno**, y **el término del esquema australiano ya
+  estaba medido en 0** antes de esta pasada, de modo que **no se volvió a gastar una búsqueda en él.**
+- **Adopción, que es donde la región lidera, cada cifra con su emisor:** **64 %** de viajeros APAC usando
+  IA para planificar o durante el viaje (Booking.com) frente al **53 %** de otro emisor (Agoda)
+  ⚠️ **dos emisores, no se promedian**; **79 %** de empresas de viaje de la región ya usando IA y **97 %**
+  planeándolo (Expedia Group); los analistas describen la adopción en APAC como **«una progresión más
+  natural que en Occidente»** (Phocuswright).
+- **Actores:** las OTA chinas empujando con IA **primero en APAC y luego fuera**; **Fliggy** lanzó la
+  *skill* **`flyai`** para empotrar reserva de viaje en agentes — **y el asistente open source construido
+  encima de ese MCP es precisamente `yealexchen/flyai`, el repositorio que declara MIT en su README y NO
+  TIENE FICHERO DE CONCESIÓN** (ver `agents/top.md`). 🔑 **La única pieza de código de viaje que APAC
+  aportó a esta pasada es, literalmente, una concesión no verificable.**
+- **Sanción, de prensa secundaria:** **763 M USD** a **Trip.com Group** por el regulador de mercado chino
+  (27-jul-2026) ⚠️ **[sin verificar contra fuente primaria]**.
+- **Regulación de IA específica de viaje: no se halló** en China, Japón, Corea, Singapur, India ni
+  Australia ⚠️ **hueco declarado, no inexistencia**; lo único en el expediente es que la **diversidad
+  regulatoria de la región añade presión** (ejecutivo de HBX Group).
+
+🔑 **La oportunidad de la región:** APAC tiene **la demanda más alta y la concesión más floja**. El
+encargo que se deriva de lo medido **no es de cumplimiento sino de HIGIENE DE LICENCIA**: quien construya
+sobre el ecosistema `flyai` **necesita que el fichero de concesión exista antes de escribir una línea**, y
+eso es un entregable de dos días que desbloquea un ecosistema entero.
 ### LATAM
 
 #### Añadido pasada 77 (2026-12-18) — el PRIMER cero de LATAM de esta KB que se publica con su control PASADO en la misma frase
@@ -14177,6 +14266,47 @@ no tiene una sola línea de código abierto, ni en inglés ni en castellano.**
 ⚠️ **Control intra-región:** la región **sí** publica código y producto de viaje —esta KB tiene filas
 LATAM en precio total, contraprestación del cargo y clasificación hotelera— luego **el vacío del plano de
 carga aérea no es de capacidad.**
+
+### Añadido pasada 85 (2026-12-28) — LATAM: 🥇🥇🥇 **la racha de ceros se ROMPE, y la región resulta ser la ÚNICA del plano con código — porque es la única con el padrón legible por máquina**
+
+**Seis pasadas consecutivas midieron LATAM a cero en el plano nominado. Ésta no.** Y no es un hallazgo de
+matiz: **en el peldaño de la población obligada, LATAM es la única región del mundo donde hay código, y
+todas las demás son cero.**
+
+- 🥇 **Cadastur (Ministerio de Turismo, Brasil)** — registro **obligatorio** de prestadores de servicios
+  turísticos, **agencias de turismo incluidas**. Cifras: **50.494 agencias con registro activo** (las
+  agencias son la categoría más numerosa, por delante de los **47.819** guías) y **más de 200.000 registros
+  totales**, marca superada en **octubre de 2026**. Recorte estatal verificable: **3.972** agencias activas
+  en Paraná, **13.635** registros en total en ese estado. ⚠️ **Las cifras de 50.494 y 200.000 proceden de
+  prensa sectorial y de una retrospectiva de `gov.br`; el PANEL oficial no se leyó desde este entorno
+  (`G85-2`).** **Clase 10⁴–10⁵.**
+- 🥇🥇 **Y tiene API PÚBLICA PAGINADA** — lo cual no es una inferencia: el README de
+  [`rsornellas/cadastur-to-csv`](https://github.com/rsornellas/cadastur-to-csv) **declara que el portal
+  «não permite exportar dados», muestra sólo listas resumidas y obliga a abrir cada registro a mano**, y la
+  herramienta existe para paginar la API. **Censo: 14 repositorios, 7 de ellos código del padrón, 3 con
+  concesión MIT LEÍDA DEL FICHERO** (`cadastur-to-csv`, `cadastur_prestadores-mcp`, `observa_turismo`;
+  los tres con **cuerpo de 1.032 B y huella `69539425723b`**).
+- 🔑 **Lo primero que el mundo abierto produjo aquí NO fue la solución: fue el RASPADOR y el EXTRACTOR**
+  —`Patrón 97` replicado en LATAM— **y lo segundo fue un MCP de pago por consulta sobre un dato público.**
+- 🔴 **Pero el sello de esta pasada se midió contra lo que decía, y lo que decía era más estrecho que el
+  hallazgo:** `85-P3` selló que **no se hallaría un esquema de INSOLVENCIA con padrón numerado y público**
+  en Brasil, México ni Colombia. **Y es cierto: Cadastur NO es un esquema de insolvencia, es un registro de
+  habilitación.** ⇒ **La predicción sobrevive por la letra y no vio el hallazgo.** **Se anota como lección
+  de alcance de sello, no como acierto.**
+- ⚠️ **Lo que NO se halló, dicho explícitamente:** **norma de IA específica de viaje** en Brasil, México ni
+  Colombia — **séptima pasada consecutiva, y sigue siendo hueco de búsqueda, no prueba de inexistencia**
+  (`G85-1`). Mercado LATAM de IA en turismo **93,7 M → 372,6 M USD (2024→2029, TCAC 25,9 %)**
+  ⚠️ **[informe de proveedor, ya marcado en la pasada 84, no se re-cita como propio]**. **89 %** de
+  familiaridad con IA, la más alta del mundo ⚠️ **[estudio patrocinado por Booking.com]**.
+- **Estado como actor, que en esta región sí aparece:** **MINCETUR y PROMPERÚ** integraron un asistente
+  de IA en el portal oficial **Peru.travel** (abril de 2026); **Chile** publicó una app nacional de viaje
+  con asistente de IA ⚠️ **[fecha de septiembre de 2026 sin confirmar]**.
+
+🔑 **La oportunidad de la región, y es la mejor posición estructural que esta KB le ha medido a LATAM en
+todo el plano:** **Brasil es el único mercado del mundo donde la capa de cumplimiento del viaje se puede
+construir SOBRE UN DATO y no sobre un PDF.** El entregable inmediato es la **conciliación padrón × registro
+fiscal por municipio** —la pregunta *¿quién opera sin inscripción?*—, que ya está planteada por
+`Master_Cadastur-vs-CNPJ` **y no es cedible porque no tiene concesión: se re-escribe.**
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -18568,3 +18698,75 @@ agentes en dos años (previsión Phocuswright) ⚠️ **factor 3,3** contra **<1
 IA hoy en los mayores actores (Skift) ⚠️ **la misma región y el mismo año, con dos órdenes de magnitud de
 diferencia: es la tensión central del vertical y se deja escrita como tensión, no resuelta a favor de
 ninguna.**
+
+## Regional-insert pointer — pasada 86
+
+Las cuatro regiones de la pasada 85 están escritas **dentro** del bloque único
+`## Opportunities by region`, una `### Añadido pasada 85 (2026-12-28)` al final de cada `### <Región>`,
+insertadas **de abajo hacia arriba** por `compose/pasada85_puerta.py`.
+
+| región | titular |
+|---|---|
+| North America | la obligación **está fragmentada por provincia y estado** (TICO ~2.400 · *seller of travel*) ⇒ **no hay clase nacional**, y el entregable es un **CONSOLIDADOR de padrones** |
+| EMEA | 🥇 **la cifra del peldaño, del obligante: 1.624 titulares ATOL** (CAA, 7-oct-2026) **y CERO código encima pese a que el articulado es gratis** |
+| APAC | **presencia sí, cifra del emisor NO** (`G85-3`); la única pieza de código que la región aportó (`yealexchen/flyai`) **declara MIT en el README y no tiene fichero** |
+| LATAM | 🥇🥇🥇 **la racha de seis ceros se ROMPE y la región es la ÚNICA del plano con código** — Cadastur, **50.494 agencias**, **API pública**, 14 repos y 3 MIT leídos del fichero |
+
+⚠️ **MIDE, NO HEREDES — Y ESTA VEZ EL PUNTERO VOLVIÓ A ACERTAR 4 DE 4.** El puntero de la 84 declaraba
+**562 / 3551 / 7205 / 10590** y la medición previa a tocar un byte dio **562 / 3551 / 7205 / 10590**:
+**coinciden las cuatro, segunda pasada consecutiva.** 🔑 **Y la causa sigue sin ser que el puntero sea
+fiable: es que entre la 84 y la 85 nadie insertó nada por encima de LATAM.** ⇒ **Sus números se siguen
+midiendo.** El bloque LATAM termina en la línea **14179**, justo antes de `## Posicionamiento Globant`
+(medido con `awk`, no supuesto).
+
+## Huecos declarados de la pasada 85
+
+Un hueco informado es información; el silencio parece cobertura.
+
+- **`G85-1` — NO SE HALLÓ NORMA DE IA ESPECÍFICA DE VIAJE EN LATAM.** Brasil, México y Colombia, **séptima
+  pasada consecutiva**. ⚠️ **Hueco de búsqueda, NO prueba de inexistencia.**
+- **`G85-2` — EL PANEL OFICIAL DEL CADASTUR NO SE LEYÓ.** Las cifras de **50.494 agencias** y **+200.000
+  registros** provienen de **prensa sectorial brasileña y de una retrospectiva de `gov.br`**, no del panel
+  del Ministerio de Turismo. **La cifra se usa para asignar CLASE DE POBLACIÓN (10⁴–10⁵), que es robusta a
+  un error de miles, y NO para ninguna conclusión que dependa del dígito exacto.**
+- **`G85-3` — APAC SIN CIFRA DE POBLACIÓN OBLIGADA DEL EMISOR.** No se halló cifra publicada por el emisor
+  para ninguna jurisdicción de la región. **Presencia sí, magnitud no.**
+- **🔴 `G85-4` — `www.caa.co.uk` NO ES ALCANZABLE DESDE ESTE ENTORNO.** El dominio del regulador que emite
+  la cifra central de esta pasada **no resuelve: está fuera de los dominios permitidos de la sesión**
+  (`ENOTFOUND`, que es **política de red, no inexistencia** — obligación 9). ⇒ **Las 1.624 licencias se
+  publican como cifra del emisor leída en PRENSA SECTORIAL QUE CITA AL EMISOR, y no como lectura directa
+  de la sala de prensa del CAA.** ⚠️ **Es exactamente la deuda de fuente primaria que esta KB arrastra
+  desde la pasada 74, ahora en su DUODÉCIMA pasada y con un dominio NUEVO.**
+- **`G85-5` — LAS DOS CIFRAS DE TICO SON DEL MISMO EMISOR Y NO COINCIDEN.** **«más de 2.400»** (página de
+  búsqueda de agencias) frente a **1.900** (entrada de blog, sin fecha legible). **No se promedian; ambas
+  son clase 10³ y para la clase da igual cuál sea la buena.**
+- **`G85-6` — LÍMITE DEL ÍNDICE, QUE ACOTA TODOS LOS CEROS DE ESTA PASADA (`85-D2`).**
+  `search/repositories` indexa **nombre, descripción y topics, NO el cuerpo de los ficheros**: medido con
+  `"permission is hereby granted"` → **94**, contra `license` → **93.537**. ⇒ **Los ceros de los padrones
+  acotan los metadatos.** ✅ **Con control positivo: `cadastur` = 14 en el mismo índice.**
+
+## Market size — addendum de la pasada 85 (la segunda cifra de población obligada de la serie, y por primera vez hay DOS clases para comparar)
+
+**La pasada 84 cerró con la primera cifra de población obligada del plano (20.000 agentes de carga CASS,
+clase 10⁴). Ésta añade las dos que faltaban para que el `Patrón 98` tenga comparación:**
+
+| población obligada | programa que la emite | clase | código abierto medido |
+|---|---|---:|---:|
+| 47 agentes (Changi) | operador aeroportuario | 10¹–10² | **0** |
+| **1.624 titulares ATOL** | **esquema ATOL, UK Civil Aviation Authority** (7-oct-2026) | **10³** | **0** |
+| ~**2.400** agencias y mayoristas | **registro TICO, Ontario** | **10³** | **0** |
+| **~20.000** agentes de carga acreditados | **programa de agencia de carga / CASS, IATA** | 10⁴ | código **del principal** |
+| **50.494** agencias activas | **Cadastur, Ministerio de Turismo de Brasil** | **10⁴–10⁵** | **14 repos, 3 MIT** |
+| parte usuaria europea | norma de la UE | ≥10⁵ | código **del obligado** |
+
+🔑 **ESTO SIGUE SIENDO TAMAÑO DE POBLACIÓN OBLIGADA Y NO TAMAÑO DE MERCADO, y se publica como tal.**
+No dice cuánto dinero mueve el plano; dice **cuántos sujetos están obligados**, que es la variable del
+umbral. **Toda cifra va con el PROGRAMA que la emite** (obligación 60), nunca con el nombre del organismo
+a secas — la trampa de los 131.505 «agentes acreditados IATA» de pasaje sigue vigente y aquí se evitó
+nombrando **ATOL** y **CASS** como programas y no como «el CAA» y «IATA».
+
+🔴 **Y la tabla ya no se lee como la leía el `Patrón 98`.** Con **1.624 (10³, cero código)** al lado de
+**50.494 (10⁴–10⁵, catorce repos)**, la lectura por tamaño parece sostenerse — **pero 20.000 (10⁴) tiene
+código del PRINCIPAL y 50.494 tiene código de TERCEROS que raspan el padrón**, y **los 1.624 de ATOL
+conviven con un articulado GRATIS**. ⇒ **La variable que separa las filas no es el tamaño ni el precio de
+la especificación: es si el padrón de obligados se puede CONSULTAR POR MÁQUINA** (`Patrón 100`).

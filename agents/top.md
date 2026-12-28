@@ -6335,3 +6335,64 @@ organización por slug ADIVINADO no es un censo. Antes de concluir «el organism
 buscar el ARTEFACTO (`one-record in:name` = 261) y leer a quién pertenece, no preguntar por el nombre
 que uno supone.** 📌 **Es la misma familia que `83-L1` («el ratio no predice la precisión»): el defecto
 estaba en el MEDIDOR y no en el campo — quinta pasada consecutiva de esta KB.**
+
+## El peldaño de 10³, cerrado por el lado de la población — y la capa de agentes está donde NADIE la buscaba (2026-12-28, pasada 85)
+
+**La pregunta heredada de la pasada 84 era:** *¿existe una obligación de viaje con población obligada de
+clase 10³ exacta y, si existe, quién escribe su código?* **Existe, y la cifra la publica el obligante:**
+**1.624 empresas con licencia ATOL** tras la renovación de septiembre de 2026 (**UK Civil Aviation
+Authority**, publicado el **7 de octubre de 2026**; de **1.042** licencias que vencían el 30 de septiembre
+se renovaron **951**, con **42** aún en trámite; en la ronda de marzo de 2026 eran **1.674**).
+**Clase 10³ EXACTA, y la numera un REGULADOR DEL ESTADO, no el gremio** — exactamente la forma que el
+sobre `85-P1` selló.
+
+🔑 **Y la capa de agentes de esa celda es CERO — pero el hallazgo de esta pasada no es el cero, es DÓNDE
+SÍ HAY AGENTE.** El único padrón de población obligada del viaje con capa agentic medida en esta KB está
+en **Brasil**, y lo que lo hace existir **no es la obligación, ni el tamaño, ni que la norma sea gratis:
+es que el PADRÓN TIENE API PÚBLICA.**
+
+### La capa de agentes del padrón obligado, con concesión LEÍDA DEL FICHERO
+
+Censo completo de `cadastur` en `search/repositories`: **14 repositorios**. Leídas las 14 descripciones,
+**7 son código sobre el padrón** y **7 son páginas de empresa o papeleo** (ver el falso positivo de abajo,
+que merece leerse). De los 7 de código, **3 traen concesión en fichero y los 3 son MIT**.
+Existencia por `git ls-remote` **7/7 + 2 controles muertos**; concesión por
+`compose/pasada85_lector_concesion.py`, **17 grafías × 2 ramas**, huella del **CUERPO** y no del fichero.
+
+| Agente / herramienta | Repo | Licencia (leída del fichero) | ★ | Último push | Qué hace en el plano |
+|---|---|---|---|---|---|
+| **Cadastur: Prestadores (MCP)** | [`mcp-dir/cadastur_prestadores-mcp`](https://github.com/mcp-dir/cadastur_prestadores-mcp) | **MIT** (fichero 1.078 B · **cuerpo 1.032 B** · huella `69539425723b`) | 0 | 2026-08-30 | **El único MCP de un padrón de población obligada del viaje que esta KB ha medido.** 1 herramienta, **sólo lectura**, consulta en fuente oficial. ⚠️ **Código MIT, servicio HOSPEDADO Y DE PAGO por consulta con crédito prepago** — la concesión cubre el código, no el acceso. |
+| **cadastur-to-csv** | [`rsornellas/cadastur-to-csv`](https://github.com/rsornellas/cadastur-to-csv) | **MIT** (fichero 1.074 B · **cuerpo 1.032 B** · huella `69539425723b`) | 9 | 2025-11-06 | CLI en Go que **pagina la API pública del Cadastur** y la vuelca a CSV. Su propio README dice por qué existe: el portal **«não permite exportar dados»**, muestra sólo listas resumidas y **obliga a abrir cada registro a mano**. ⇒ **Es el RASPADOR del `Patrón 97`, replicado en LATAM.** |
+| **observa_turismo** | [`leticiamgusmao/observa_turismo`](https://github.com/leticiamgusmao/observa_turismo) | **MIT** (**cuerpo 1.032 B** · huella `69539425723b`) | 0 | 2026-08-10 | Scripts en **R** de los indicadores del Observatorio de Turismo de Niterói, construidos **sobre el padrón**. La capa de *analítica* del registro obligado, no la de trámite. |
+| **turismo-brasil-lakehouse** | [`eduardowanderleyde/turismo-brasil-lakehouse`](https://github.com/eduardowanderleyde/turismo-brasil-lakehouse) | 🔴 **SIN CONCESIÓN** (34×404 en 17 grafías × 2 ramas — **ausencia afirmable**) | 0 | 2026-12-11 | Lakehouse medallion que cruza **ANAC + Cadastur + IBGE**. **Técnicamente el más ambicioso del censo y el estudio no puede tocarlo.** |
+| **api-cadastur-ma** | [`Nicksantos698/api-cadastur-ma`](https://github.com/Nicksantos698/api-cadastur-ma) | 🔴 **SIN CONCESIÓN** (ídem) | 0 | 2026-03-19 | API en Python del padrón recortada a **Maranhão**. La capa estatal del registro federal. |
+| **Master_Cadastur-vs-CNPJ** | [`dsantana77/Master_Cadastur-vs-CNPJ`](https://github.com/dsantana77/Master_Cadastur-vs-CNPJ) | 🔴 **SIN CONCESIÓN** (ídem) | 2 | 2024-02-08 | **Cruza el padrón turístico contra el registro fiscal (CNPJ) por municipio.** Es la pregunta de cumplimiento que un estudio haría primero: *¿quién opera sin estar inscrito?* |
+
+**Seis filas, seis repos reales, seis concesiones leídas del fichero** (tres MIT, tres ausencias
+afirmables). **No se publica una séptima para llegar a un número redondo:** el otro repo de código del
+censo (`dsantana16dev/Projeto-Mestrado`) es la **presentación final** del mismo trabajo de máster que la
+fila 6, y contarlo dos veces sería inflar el censo con el mismo artefacto.
+
+### 🔴 El falso positivo que enseña qué captura el nombre de un padrón
+
+`asasmilhas/cadastur-turismo` (HTML, sin descripción, *push* del **2026-12-23**) **no es software del
+padrón: su `index.html` se titula «Comprovante de Inscrição CNPJ — R & C Construtora»** — el **comprobante
+de inscripción fiscal de una CONSTRUCTORA**. Y `israelpoblete/Cadastur-Bernardo` titula **«Transporte
+Executivo no Rio de Janeiro | Lazer e Cia»**, la web de una empresa de transporte.
+🔑 ***!!! **BUSCAR POR EL NOMBRE DE UN PADRÓN DE POBLACIÓN OBLIGADA NO DEVUELVE CÓDIGO DEL PADRÓN:
+DEVUELVE EL PAPELEO DE QUIENES ESTÁN OBLIGADOS A INSCRIBIRSE.** Un repositorio llamado como el registro y
+con un certificado fiscal dentro es, literalmente, el obligado subiendo su propio comprobante.*** !!!***
+⇒ **Por eso el censo se publica como «7 de 14 leídos» y no como un conteo.**
+
+### 🔴 Un README que concede MIT y un repositorio que no concede nada — el CUARTO CANAL, y al revés que en `retail`
+
+[`yealexchen/flyai`](https://github.com/yealexchen/flyai), asistente de viaje sobre el MCP de Fliggy, fue
+**el primer resultado de la consulta global mandada** y su README afirma, literal: ***«FlyAI is fully open
+source under the MIT license»***, con una sección `## License` cuyo cuerpo entero es la palabra `MIT`.
+**No tiene fichero de concesión: 34×404 en 17 grafías × 2 ramas**, y `search/repositories` **ni siquiera
+devuelve el repositorio** aunque `git ls-remote` lo da **VIVO**.
+⚠️ ***!!! **UNA AFIRMACIÓN DE MIT EN UN README NO ES UNA CONCESIÓN DE MIT: no hay titular, no hay año y no
+está el texto del permiso.** Es el mismo cuarto canal que `retail` midió en su pasada 89 —allí una
+insignia decía `Proprietary`— **y aquí apunta al revés: allí el canal RESTRINGÍA de más, aquí CONCEDE de
+más, que es la dirección peligrosa para un estudio.*** !!!*** ⇒ **No se publica como MIT. No se publica
+como sin licencia. Se publica como DECLARACIÓN SIN GRANT, y el encargo es pedir el fichero.**
