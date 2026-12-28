@@ -14,6 +14,35 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 94: **el nombre propio bate a la consulta de industria por SEGUNDA vez** — 11 slugs nuevos contra 0, y una de las tres filas que devolvieron las ocho consultas apunta a un repositorio MUERTO
+
+**Plano: ¿cuántas de las 211 licencias propietarias permiten un producto cerrado?** Nominado por la 93 (§714).
+**Sellado antes de la primera búsqueda, de la primera llamada a la API y del clon de los artefactos medidos**
+(`6e2cf4c`, en su propio commit). **Obligación 114 estrenada y declarada: la sonda `#34` se corrió ANTES que
+las ocho consultas, y el orden estaba sellado en el sobre.**
+
+**El contraste de canales, segunda medición consecutiva:**
+
+| canal | repositorios nuevos | con concesión LEÍDA AL CUERPO | veredicto |
+|---|---:|---:|---|
+| las **8 consultas obligadas** (4 globales + 4 regionales) | **0** | — | 🔴 **undécima pasada de saturación** |
+| la **sonda de ruido `#34`** sobre nombres propios del plano | **11** | **6** | ✅ **el canal que produce** |
+
+**Agentes y skills que devolvieron las ocho consultas, con chequeo 6 corrido antes de escribir «nuevo»:**
+
+| slug | menciones previas | existencia | veredicto |
+|---|---:|---|---|
+| `yealexchen/flyai` | **80** | ✅ VIVO | ya estaba (pasada 93) |
+| `virajmishra1/wander-agent` | **22** | — | ya estaba |
+| `pydevcasts/travelai` | **8** | 🔴 **NO EXISTE O ES PRIVADO** | **un agregador sirvió un repositorio muerto** |
+
+🔑 **Cero filas nuevas de agente, y es una medida: las tres que llegaron ya estaban y una ni existe.**
+📌 **`pydevcasts/travelai` venía de `awesome.ecosyste.ms`. Un «awesome» es un CACHÉ, no un censo.**
+🥇🥇🥇 **Y el hallazgo que reubica a los agentes de este vertical: `licenses.txt` ES PARTE DE LA
+ESPECIFICACIÓN GTFS**, con `license_spdx_id` (tipo **`SPDX ID`**, de primera clase en la norma) **XOR**
+`custom_license_url`, más `licensed_table_name` para granularidad por tabla. ⇒ **La pregunta de diligencia de
+un agente cambia de «¿qué dice el catálogo?» a «¿trae el feed su propio `licenses.txt`?».**
+
 ## 2026-12-28 — pasada 93: **el cero no era una pregunta sin hacer, era una RESPUESTA PROHIBIDA** — el esquema del catálogo mundial RECHAZA un identificador SPDX desde su primer commit, y las ocho consultas obligadas devuelven **1 repositorio nuevo** mientras la sonda de ruido devuelve **SEIS**
 
 **Plano: ¿fallo de DISEÑO o fallo de RELLENO? el esquema decide qué se arregla con un PR.** Nominado por la

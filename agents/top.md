@@ -6767,3 +6767,49 @@ sí** (Apache-2.0 · MIT · 0BSD, los tres leídos al cuerpo) **y los DATOS llev
 es el objeto del resto de esta pasada: **1.514 de 4.315 fuentes traen `spdx-identifier` y el resto no**.
 📌 **La diferencia con el plano de Fliggy es que aquí el inventario NO es de nadie que cobre por él — pero
 sigue sin estar concedido en bloque, y eso no lo arregla la licencia del MCP.**
+
+## 2026-12-28 — pasada 94: **el permiso se mudó al FEED, y por eso esta sección no crece con agentes**
+
+> **Obligación 114 aplicada y declarada: la sonda de ruido `#34` se corrió ANTES que las ocho consultas.**
+> **Resultado del contraste, medido: las OCHO consultas obligadas → 0 repositorios nuevos (undécima pasada de
+> saturación); la sonda sobre el nombre propio de un artefacto que ya se tiene → 11 slugs nuevos, 6 con
+> concesión LEÍDA AL CUERPO.** 🔑 **Segunda pasada consecutiva en que el nombre propio bate a la consulta de
+> industria, y ya no es casualidad: es el canal.**
+
+### 🔴 Lo que esta pasada NO escribe, y por qué se dice en vez de rellenar
+
+**Las ocho consultas devolvieron TRES repositorios de agente y los TRES ya estaban en esta KB** (chequeo 6
+corrido antes de escribir «nuevo», obligación `92-D6`, los dos recuentos impresos):
+
+| slug devuelto por las ocho consultas | menciones previas en la KB | existencia (`git ls-remote`) | veredicto |
+|---|---:|---|---|
+| `yealexchen/flyai` | **80** | ✅ **VIVO** | **ya estaba desde la pasada 93** |
+| `virajmishra1/wander-agent` | **22** | — | **ya estaba** |
+| `pydevcasts/travelai` | **8** | 🔴 **NO EXISTE O ES PRIVADO** | **la consulta devolvió un repositorio MUERTO** |
+
+🔑 **`pydevcasts/travelai` lo sirvió un agregador (`awesome.ecosyste.ms`) y el repositorio no resuelve por
+`git ls-remote`.** 📌 **Un agregador de «awesome» es un CACHÉ, no un censo: devuelve lo que un día existió.
+Doce pasadas de esta KB han escrito filas desde listas así.**
+⇒ **Cero filas nuevas de agente en esta pasada, y es un resultado medido, no una omisión. Rellenar con un
+agente de 0★ ajeno al plano sería padding con la licencia verificada puesta encima.**
+
+### 🥇🥇🥇 El hallazgo que cambia dónde vive un agente de viaje: `licenses.txt` es parte de GTFS
+
+**Leído en la fuente primaria** (`raw.githubusercontent.com/google/transit/master/gtfs/spec/en/reference.md`,
+**200**, 152.412 B — el único canal del plano que responde):
+
+| campo de `licenses.txt` | tipo | presencia | qué hace |
+|---|---|---|---|
+| `licensed_table_name` | Text | Optional | **la licencia aplica al feed entero o a UNA TABLA concreta** (`shapes`, `stops`…) |
+| `license_spdx_id` | **`SPDX ID`** | **Conditionally Forbidden** | **Requerido si `custom_license_url` está vacío; PROHIBIDO si no** |
+| `custom_license_url` | URL | **Conditionally Forbidden** | **Requerido si `license_spdx_id` está vacío; PROHIBIDO si no** |
+
+🔑 **`SPDX ID` es ahora un TIPO DE CAMPO de primera clase en la especificación GTFS** (línea 101 de la
+referencia), junto a `Text`, `URL` y los demás. **No es un campo de un catálogo: es un tipo de la norma.**
+🥇 **Y el diseño es EXACTAMENTE el `Patrón 113` que la pasada 93 dedujo y propuso aguas arriba: dos campos
+mutuamente excluyentes más la URL.** **La 93 recomendó un diseño que la norma ya había adoptado** — y la
+norma va **un paso más allá** con la granularidad **por tabla**, que esta KB no había concebido.
+⇒ **Para un agente esto cambia la pregunta de diligencia (obligación 94): ya no es «¿qué dice el catálogo del
+permiso?» sino «¿trae el feed su propio `licenses.txt`?».** 🔴 **Y la respuesta hoy es casi siempre que no:
+`G94-6` declara que esta pasada NO midió cuántos feeds lo publican, y `G94-5` que NINGUNA de las dos
+implementaciones del plano (`mobility-database-catalogs`, `transitous-licenses`) menciona el fichero todavía.**

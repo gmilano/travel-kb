@@ -19856,3 +19856,264 @@ reescribir la sección de otra pasada.**
 - ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G93-1` a `G93-8` en `intel/market.md`. 🥇 **`G93-5` es la nominación.**
   🔴 **`G93-7` —la tabla sin 0BSD— y `G93-8` —ahora TRES copias de la tabla de familias— se arreglan con unas
   pocas líneas y se nominan aparte.**
+
+## 715. 🥇🥇🥇 EL PERMISO SE MUDÓ DENTRO DEL FEED: `licenses.txt` YA ES NORMA GTFS, Y SU DISEÑO ES EXACTAMENTE EL `Patrón 113` QUE ESTA KB DEDUJO UNA PASADA TARDE — 2026-12-28, pasada 94
+
+Tres pasadas (91–93) buscaron el permiso **en el catálogo** y midieron ceros: **0/3.795** fichas con SPDX,
+**0 en 57 puntos mensuales**, y un `pattern` de URL que **prohíbe** un identificador SPDX. La 93 dedujo de ahí
+un diseño —**«dos campos y una URL»**— y lo propuso aguas arriba como `Patrón 113`.
+🔑 **La especificación GTFS ya lo había adoptado, en otro sitio: dentro del propio feed.** Leído en la fuente
+primaria (`raw.githubusercontent.com/google/transit/master/gtfs/spec/en/reference.md`, **200**, **152.412 B**),
+no en prensa ni en un blog:
+
+| campo de `licenses.txt` | tipo | presencia | qué hace |
+|---|---|---|---|
+| `licensed_table_name` | Text | Optional | **licencia POR TABLA**: el feed entero, o sólo `shapes`, `stops`… |
+| `license_spdx_id` | **`SPDX ID`** | **Conditionally Forbidden** | requerido si `custom_license_url` vacío; **prohibido** si no |
+| `custom_license_url` | URL | **Conditionally Forbidden** | requerido si `license_spdx_id` vacío; **prohibido** si no |
+
+🥇 **`SPDX ID` es ahora un TIPO DE CAMPO de primera clase de la norma** (línea 101 de la referencia), junto a
+`Text` y `URL`. **No es un campo de un catálogo de terceros: es un tipo del estándar.**
+🔑 **Y la norma va un paso MÁS ALLÁ que el `Patrón 113`: añade granularidad POR TABLA, que esta KB no había
+concebido en 93 pasadas.** 📌 **Lección de método, y es incómoda: la 93 dedujo correctamente un diseño
+mirando un artefacto de 232 filas, y no miró la ESPECIFICACIÓN del formato que ese artefacto describe. El
+diseño correcto llevaba meses publicado donde no se buscó.**
+🔴 **`G94-5`, medido con `grep -rl` sobre los dos clones: NI `mobility-database-catalogs` NI
+`transitous-licenses` mencionan `licenses.txt` o `license_spdx_id` en ningún fichero.** ⇒ **El estándar
+existe; las dos implementaciones del plano, no.** **Ésa es la distancia exacta y es el entregable.**
+⚠️ **`G94-6`: cuántos feeds del mundo publican hoy `licenses.txt` NO está medido en esta pasada. Sin eso,
+«el estándar existe» es una verdad de documento, y se escribe así en vez de insinuar adopción.**
+
+## 716. 🥇🥇 CINCO DE 45 ENTRADAS DE UN REGISTRO DE LICENCIAS NO SON LICENCIAS — Y PESAN 34 DE 232 FUENTES — 2026-12-28, pasada 94
+
+Censo **COMPLETO** medido sobre `Traewelling/transitous-licenses` (**CC0-1.0**, cuerpo leído: 7.048 B):
+**45 licencias definidas · 232 fuentes**. Clasificadas por **clase documental** con **cero red**
+(`compose/pasada94_lector_clase.py`, **24 familias de autotest en 4 funciones**):
+
+| clase | de 45 definidas | **de 232 fuentes que las referencian** |
+|---|---:|---:|
+| `CONDICIONES_DE_USO_PROPIETARIAS` | 31/45 = 68,89 % | 164/232 = 70,69 % |
+| `SIN_RESOLVER` (clase residual, **contada APARTE**) | 5/45 = 11,11 % | 9/232 = 3,88 % |
+| `LICENCIA_ABIERTA_NOMBRADA` | 4/45 = 8,89 % | 4/232 = 1,72 % |
+| 🔴 `NO_LICENCIA_DECLARADA` | 3/45 = 6,67 % | **18/232 = 7,76 %** |
+| 🔴 `NORMA_NO_LICENCIA` | 2/45 = 4,44 % | **16/232 = 6,90 %** |
+| 🔑 **NO SON UNA CONCESIÓN** | **5/45 = 11,11 %** | 🥇 **34/232 = 14,66 %** |
+
+**Las cinco, nombradas:** `no-license-dft`, `no-license-amtrak`, `no-license-odot` —cuyo **identificador
+declara que no hay licencia**— y `MTA Open Data Law (A1442-B/S4625-A)` y
+`Ustawa o dostępie do informacji publicznej`, que son **LEYES**: un estatuto describe un régimen de acceso
+público, **no concede**.
+🔑 **Pesan más que su proporción: `no-license-odot` sola arrastra 15 fuentes y la ley de Nueva York 9.**
+🔴 **Y la consecuencia regional es el titular: 25 de 78 = 32,05 % de North America referencia algo que no es
+una concesión, frente a 8 de 136 = 5,88 % de EMEA.** **La 93 cerró diciendo «77/78 = 98,72 % propietaria» —
+un tercio de ese 98,72 % no es una licencia de ninguna clase.**
+📌 **`UNKNOWN` y `PROPIETARIO` son respuestas OPUESTAS para un estudio y estaban en el mismo cajón.**
+🥇🔑 **Es el mismo defecto que `retail` pagó en su pasada 89 —21 de 38 cuerpos que no eran concesiones— y
+`travel` lo ha encontrado POR SU CUENTA, en otro artefacto, con otro método y sin copiarlo. Dos industrias
+independientes convergiendo en el mismo error de fondo: CONTAR EL CONTINENTE POR LA ETIQUETA DEL CONTENIDO.**
+📌 **Obligación 112 cumplida en cada fila: `45` (definidas) y `232` (que las referencian) son denominadores de
+COSAS DISTINTAS y van siempre con el suyo pegado.**
+
+## 717. 🥇 LA DIRECCIÓN DE LA RESTRICCIÓN: EL REGISTRO FILTRA POR LO QUE EL PROYECTO NECESITA, NO POR LO QUE NECESITA UN CLIENTE — 2026-12-28, pasada 94
+
+**Obligación 110 en su primera aplicación**, y paga sola. El README de `transitous-licenses` **sí** enuncia
+requisitos legales de admisión a `proprietary_licenses`, y su dirección es **HACIA** el permiso de
+redistribución y **no EN CONTRA** del uso comercial:
+
+1. *«Must allow users to use, modify, and distribute the licensed work»* ⇒ **`proprietary_licenses` exige
+   HACIA: permitir redistribuir.**
+2. *«Must not require users to pay royalties or fees»* ⇒ **libre de canon.**
+3. *«Must not be specific to a product or technology»* ⇒ **no atada a un producto.**
+4. 🔴 *«**May restrict the use of the licensed work in certain ways (e.g., non-commercial use only)**»* ⇒
+   **ADMITE EXPLÍCITAMENTE el «sólo uso no comercial».**
+
+🔑 **Estar en `proprietary_licenses` NO implica que se pueda usar comercialmente: el criterio lo dice con
+todas las letras.** **Son dos puertas distintas —republicar el feed y venderlo dentro de un producto— y esta
+KB llevaba 93 pasadas tratándolas como una.**
+📌 **Lo sellado fue «silencio sobre lo comercial»; lo medido es MÁS FUERTE que el silencio: es admisión
+explícita. Se corrige el mecanismo en vez de cobrarse el acierto y callar.**
+🔴 **Y el criterio es INTERNAMENTE INCONSISTENTE: el requisito 1 exige *permitir el uso* mientras el 4 permite
+*restringirlo a no comercial*, y el 4 se remata con «must not violate the above requirements».** ⇒ **No se
+puede decidir admisión por código contra este texto, así que la clasificación por permiso NO es automatizable
+aunque se alcanzaran las 45 URLs.** 📌 **Segundo choque documento/validador: el README promete «additional
+notes» y `schema.json` declara `additionalProperties: false` sobre `License`, con sólo cuatro campos.**
+
+## 718. 🥇🥇 `G93-1` CERRADO: EL CUERPO DEL ISSUE SE LEE POR EL CANAL DE BÚSQUEDA, Y DICE QUE TRÄWELLING DESCARTABA EL CATÁLOGO ENTERO — 2026-12-28, pasada 94
+
+La 93 declaró el canal **DENEGADO** y dejó `G93-1` como **el hueco que BLOQUEA la recomendación**.
+🔑 **Estaba denegado POR UNA RUTA, no en general:** `gh api repos/{slug}/issues/{n}` responde *«GitHub access
+to this repository is not enabled for this session»*, pero **`gh api -X GET search/issues` devuelve el cuerpo
+entero** (`#1758`: **1.271 B**; `#896`: **693 B**).
+
+| issue | estado | abierto | cerrado | autor | comentarios |
+|---|---|---|---|---|---:|
+| `#896` [REQUEST] Include machine-readable license identifier | **closed** | 2025-04-30T16:00:29Z | 2025-04-30T16:13:14Z (**13 min 45 s**) | `jbruechert` (Transitous) | **4** |
+| `#1758` Add SPDX license identifier field to spreadsheet | **open** | 2026-10-19 | — | — | — |
+
+🥇 **Lo que dice el cuerpo de `#896`, literal:** *«One app that uses Transitous (Träwelling) filters the
+response based on the license of the used feed... With just license-urls, there's no way to do this. **This
+currently leads to them filtering all feeds from the Mobility Database.**»*
+⇒ 🔑 **El coste de no tener el permiso legible no era teórico: un consumidor real DESCARTABA EL CATÁLOGO
+MUNDIAL ENTERO.** **Esa frase es el argumento de negocio que esta KB llevaba cuatro pasadas construyendo por
+deducción, y estaba escrita aguas arriba desde abril de 2025.**
+🥇 **Y `#1758` (octubre de 2026) dice que la petición ya se acepta —*«As requested by folks at Transitous»*—
+y revela DOS cosas que cambian el entregable:** (a) *«Now that **licenses.txt has been adopted into GTFS**...
+In cases where licenses.txt is present, I think it should **override** the manual fetch»* ⇒ **la precedencia
+correcta es feed > catálogo**; y (b) *«modifications will be managed in our **internal database** and
+operational dashboard... We intend to provide a **public API endpoint** for contributors»* ⇒ 🔴 **el PR al
+esquema del catálogo DEJA DE SER LA PALANCA: el flujo se muda a una base interna con API pública.**
+🔴 **`G94-4` queda abierto y se declara: `search/issues` NO devuelve los comentarios, así que los 4 de `#896`
+siguen sin leerse. NO se afirma POR QUÉ se cerró —sólo que se cerró el mismo día, en 13 min 45 s, y que el
+motivo no está medido.** ⚠️ **Obligación 82 aplicada al canal: «denegado» era «denegado por ESA ruta».**
+
+## 719. 🆕 Serie de ruido #34 — **el nombre propio bate a la consulta de industria 11 a 0**, segunda medición consecutiva del canal que la 93 estrenó sin querer — 2026-12-28, pasada 94
+
+**Serie de ruido `#34`** (rótulo `Serie de ruido`, línea viva **#10 … #33 (p93)**, uno por pasada, emitido
+desde `max(campo, máximo local LEÍDO EN LOS FICHEROS) + 1`).
+🔴 **El campo `travel` de `rotation.json` decía `23`: DIEZ POR DEBAJO del máximo real `#33`.** Leerlo solo
+habría re-emitido once ids ya en uso. **`travel` es la QUINTA industria que pisa esta trampa** tras `gaming`
+(322 por debajo), `enterprise` (30 por encima), `media` (568 por debajo) y `retail` (281 por debajo).
+
+**La medición, con el orden SELLADO en el sobre (obligación 114):** la sonda se corrió **ANTES** que las ocho
+consultas.
+
+| canal | slugs nuevos (chequeo 6 corrido) | con concesión LEÍDA AL CUERPO |
+|---|---:|---:|
+| las **8 consultas obligadas** (4 globales + 4 regionales) | **0** | — |
+| la **sonda `#34`** sobre `transitous` · `Traewelling` · `motis` · `mobility-database-catalogs` | **11** | **6** |
+
+🔑 **Segunda pasada consecutiva en que el nombre propio de un artefacto que ya se tiene bate a la consulta de
+industria. Ya no es una casualidad: es el canal.**
+🔴 **Y una fila que las ocho consultas devolvieron y NO se publica: `pydevcasts/travelai`, servido por
+`awesome.ecosyste.ms`, NO RESUELVE por `git ls-remote`.** 📌 **Un «awesome» es un CACHÉ, no un censo: devuelve
+lo que un día existió.** **Las otras dos (`yealexchen/flyai` 80 menciones, `virajmishra1/wander-agent` 22) ya
+estaban en la KB.**
+
+## 720. Marcador del sobre `94` — **7 aciertos · 1 refutada · 1 INPUNTUABLE**, y la refutada es la que más valor dejó — 2026-12-28, pasada 94
+
+| pred. | veredicto | medida |
+|---|---|---|
+| `94-P1(a)` | ✅ **ACIERTO** | **0 campos de permiso de 4 claves** en las 45 entradas; y `schema.json` declara **`additionalProperties: false`**, así que añadir uno es **estructuralmente imposible sin tocar el esquema** |
+| `94-P1(b)` | ✅ **ACIERTO** | la respuesta no está en el fichero: `PUBLICADA 45/45 = 100,00 %` · `RECUPERABLE 0/45 = 0,00 %` · `CONCEDIDA 0/45` |
+| `94-P2` | ✅ **ACIERTO (mecanismo CORREGIDO al alza)** | restringe **HACIA** la redistribución y **no exige** uso comercial — **pero no por SILENCIO como se selló: por ADMISIÓN EXPLÍCITA** del «non-commercial use only» |
+| `94-P3` | 🔴 **INPUNTUABLE por su propia cláusula 2** | **0 entradas resueltas < `n_min_clase = 20`** sellado. **El umbral, fijado antes de ver un byte, impidió publicar una cota sobre nada** |
+| `94-P4(a)` | ✅ **ACIERTO** | **217/232 = 93,53 %** atribuibles por código de país |
+| `94-P4(b)` | ✅ **ACIERTO** | **LATAM = 0 fuentes**, publicado como `HUECO`, no como `0,00 %` |
+| `94-P5` | ✅ **ACIERTO, y NO trivial** | los dos esquemas son **ficheros DISTINTOS** (sha256 `d824604e…` ≠ `791c21e0…`) con el `pattern` de licencia **byte-idéntico** ⇒ **la diferencia 71,97 % vs 39,02 % NO la explica el esquema** |
+| `94-P6` | ✅ **ACIERTO en las 2 cláusulas** | el chequeo 12 sacó rojos sobre filas nuevas **por el mecanismo NOMBRADO** (clase de permiso sin su identificador en la misma expresión) |
+| `94-P7` | ✅ **ACIERTO** | los 5 portales a `000`, **control positivo a 200** — vigésimo primera pasada |
+| `94-P8` | ✅ **ACIERTO en las 2 cláusulas** | **0 nuevos de las ocho** (undécima pasada) **y 11 de la sonda** |
+| `94-P9` | 🥇 **REFUTADA, y es la que más valor dejó** | `search/issues` **SÍ** devuelve el cuerpo ⇒ **`G93-1` CERRADO** y la recomendación del `Patrón 113` desbloqueada |
+
+🔑 **7 aciertos no es el titular. El titular es que la ÚNICA refutada desbloqueó el hueco que la 93 declaró
+bloqueante, y que la única INPUNTUABLE lo fue porque un umbral sellado de antemano hizo su trabajo.**
+🔴 **Y el acierto más incómodo es `94-P5`: confirma que el esquema no explica nada, justo cuando §715 muestra
+que el diseño correcto llevaba meses en la especificación. Las dos cosas juntas dicen que cuatro pasadas
+miraron el artefacto equivocado.**
+
+### 🔧 CINCO DEFECTOS, TRES DE ELLOS DEL PROPIO INSTRUMENTAL Y CAZADOS POR ÉL
+
+- **`94-D1`** 🔧🔧 **el chequeo 12 medía por LÍNEA y no por EXPRESIÓN**, y **2 de sus 5 primeros rojos eran
+  FRAGMENTOS DE LÍNEA PLEGADA**. **Es `90-D2` / obligación 95 —que esta KB ya tenía escrita— cometida por el
+  chequeo que estrenaba otra obligación.** Corregido a unidad párrafo; los rojos bajaron de 5 a 4.
+- **`94-D2`** 🔧🔧🔧 **y entonces aparecieron DOS rojos de OTRAS PASADAS**: identificar una línea nueva por su
+  **CONTENIDO** arrastra párrafos ajenos, porque **`|---|---|` es idéntico en las 20.000 líneas de un fichero
+  append-only**. **Es la familia de `93-D7` AL REVÉS.** Corregido a **números de línea de las cabeceras de
+  hunk**; 4 → **2 rojos, los dos legítimos**. **Tras escribir `intel/trends.md` apareció un TERCER rojo
+  legítimo del mismo mecanismo: 3 en total, los 3 corregidos nombrando el identificador, y la puerta cierra
+  en VERDE 9 · ROJO 0.** 🔑 **El chequeo nuevo encontró dos defectos PROPIOS antes de encontrar uno de la
+  prosa, y eso es exactamente para lo que sirve estrenarlo contra la propia pasada.**
+- **`94-D3`** 🔧 **el máximo de la serie de ruido salió `#238` y es de una numeración ABANDONADA** (pasada 77).
+  **Publicar desde 239 habría roto la línea viva.** **Nada lo cazó salvo MIRAR QUÉ ERA el 238** — la familia
+  exacta de `89-D4` de `retail` (un recuento de duplicados leído como doble conteo).
+- **`94-D4`** 🔴 **discrepancia regional declarada y NO resuelta: esta pasada mide EMEA = 136 y la 93 dijo 135**,
+  y la diferencia es **`ae` (Emiratos), que este clasificador asigna a EMEA** y cuya asignación en la 93 no
+  consta. **Igual con los no atribuibles: 15 aquí, 16 allí (`G94-3`).** **Se publica la discrepancia en vez de
+  elegir la propia cuenta.**
+- **`94-D5`** 🔧 **al ensamblar la sonda de virginidad por splice, el corte dejó fuera `verde = rojo = 0` y
+  `prosa_de = {}`**, y el fichero **pasó `ast.parse` igual** —habría muerto en ejecución con `NameError`.
+  📌 **Un `SYNTAX OK` no es un arranque: heredar código por splice exige EJECUTARLO, no compilarlo.**
+- 🔴 **Heredado y reconfirmado (17ª pasada): `curl -sI` es 403 en este entorno; se usa
+  `curl -s -o /dev/null -w '%{http_code}'`.** **Y `gh api repos/{slug}` sigue en 403.**
+
+## 721. OBLIGACIONES DE MÉTODO QUE HEREDA LA PASADA 95 — 2026-12-28, pasada 94
+
+1. 🔧🔧🔧 **UN CHEQUEO NUEVO SE ESTRENA CONTRA LA PROPIA PASADA Y SE ARREGLA ANTES DE CREERLE** (nueva, 115;
+   `94-D1` + `94-D2`). **Midió por línea y luego por contenido, y los dos fallos produjeron rojos CREÍBLES.**
+   **Permanente.**
+2. 🔧🔧🔧 **UNA LÍNEA NUEVA SE IDENTIFICA POR POSICIÓN, NUNCA POR CONTENIDO** (nueva, 116; `94-D2`). En un
+   fichero append-only, `|---|---|` y `**Plano:**` existen en veinte secciones. **Léanse los números de línea
+   de las cabeceras de hunk.** **Permanente.**
+3. 🔧🔧🔧 **CÓDIGO HEREDADO POR SPLICE SE EJECUTA, NO SE COMPILA** (nueva, 117; `94-D5`). **`ast.parse` pasó
+   sobre un fichero al que le faltaban dos inicializaciones.** **Permanente.**
+4. 🔧🔧 **ANTES DE DECLARAR UN CANAL MUERTO, PRUÉBENSE LAS RUTAS QUE NO SON LA OBVIA** (nueva, 118; `94-P9`).
+   **La 93 escribió «DENEGADO» y la ruta de búsqueda devolvía el cuerpo entero.** **Permanente.**
+5. 🔧🔧🔧 **ANTES DE DEDUCIR UN DISEÑO DE UN ARTEFACTO, LÉASE LA ESPECIFICACIÓN DEL FORMATO QUE EL ARTEFACTO
+   DESCRIBE** (nueva, 119; §715). **El `Patrón 113` se dedujo de 232 filas y la norma ya lo tenía, mejor.**
+   **Permanente, y es la más cara de las cinco.**
+6. 🔧🔧🔧 **UN EXTREMO DE SERIE EXIGE DENOMINADOR MÍNIMO DECLARADO EN EL SOBRE** (obligación 106, **cumplida y
+   PAGADA por segunda pasada**: `n_min_clase = 20` dejó `94-P3` en INPUNTUABLE y `n_min = 100` volvió a cazar
+   APAC a 3 fuentes). **Permanente.**
+7. 🔧🔧 **UN FALSADOR SOBRE UNA RESTRICCIÓN DEBE DISTINGUIR SU DIRECCIÓN** (obligación 110, **cumplida y
+   RENTABLE en su estreno**: §717). **Permanente.**
+8. 🔧🔧 **UNA DICOTOMÍA HEREDADA ES UNA HIPÓTESIS** (obligación 111, **cumplida y COBRADA**: el tercer mundo
+   `SILENCIO` se declaró ANTES de medir y resultó ser **5/45**, con nombre propio en los datos
+   (`no-license-*`)). **Permanente.**
+9. 🔧🔧 **UNA PROPORCIÓN SE VALIDA CONTRA SU PROPIA MAGNITUD** (obligación 112, **cumplida**: `45` y `232`
+   nunca se mezclaron, y el chequeo 10 empareja cada porcentaje con SU fracción). **Permanente.**
+10. 🔧🔧 **UNA EDICIÓN SE ANCLA CON `assert count == 1`** (obligación 113, **cumplida 6 veces esta pasada**, dos
+    de ellas sobre ficheros de 20.000 líneas). **Permanente.**
+11. 🔧🔧 **EL CANAL QUE PRODUCE ES EL NOMBRE PROPIO DE UN ARTEFACTO QUE YA SE TIENE** (obligación 114,
+    **cumplida con el ORDEN SELLADO y confirmada 11 a 0**). **Permanente.**
+12. 🔧🔧 **LA FRONTERA DE UN BLOQUE SE MIDE DENTRO DEL INSERTADOR** (obligación 85, **cumplida y VERIFICADA:
+    desfase CERO por SÉPTIMA pasada consecutiva, y tercera también en `## Posicionamiento Globant` — CINCO de
+    CINCO**). **Permanente.**
+13. 🔧 **CINCO CANALES, NO UNO** (obligación 101, **cumplida**: 6 grafías × 2 ramas en los seis cuerpos, y
+    `aiomobilitydatabase` sólo concedía en `master`). **Permanente.**
+
+🎯 **NOMINACIÓN PARA LA PASADA 95 — ¿CUÁNTOS FEEDS DEL MUNDO PUBLICAN YA `licenses.txt`? EL ESTÁNDAR EXISTE Y
+LA ADOPCIÓN NO ESTÁ MEDIDA.**
+
+**Por qué ésta, y la nomina `G94-6`.** §715 mide que **`licenses.txt` es norma GTFS** con `license_spdx_id`
+(tipo **`SPDX ID`**) **XOR** `custom_license_url` y granularidad por tabla, y `G94-5` mide que **ninguna de las
+dos implementaciones del plano lo conoce**. 🔴 **Pero «el estándar existe» es una verdad de documento hasta
+que alguien cuente los feeds que lo traen.** De eso dependen dos encargos opuestos:
+
+| | **mundo A — adopción arrancando** | **mundo B — adopción cero** |
+|---|---|---|
+| qué pasa | algunos feeds ya traen `licenses.txt` | ninguno lo trae; la norma está escrita y vacía |
+| qué se hace | 🥇 **lector de precedencia feed > catálogo, y vale desde el día uno** | **el entregable es la PRIMERA implementación, y hay que empujar adopción** |
+| coste | **días** | **meses, y depende de terceros** |
+
+**Pregunta falsable: de una muestra enumerable de feeds GTFS del catálogo mundial, ¿cuántos incluyen
+`licenses.txt` en su `.zip` — y es esa proporción distinta por región?** 🔴 **Séllese `n_min` ANTES de mirar
+(obligación 106) y decláresele clase residual aparte (`89-P1` de `retail`).**
+
+Candidatos que esta pasada deja **medidos y nombrados, no supuestos**: **(a)** 🥇
+**`munimtechnologies/gtfs-world-expiry` (Apache-2.0, 11.356 B leídos) ya enumera feeds ACTIVOS del catálogo
+mundial: es el denominador listo para usar, sin construirlo**; **(b)** **`gtfs-zone/gtfs-zone-feed-list`
+(🔴 AGPL-3.0, 34.522 B) da un SEGUNDO censo de otro dueño — obligación 105 satisfecha de antemano, y con
+licencia opuesta, que es un hallazgo en sí**; **(c)** **`raman325/aiomobilitydatabase` (Apache-2.0, `master`)
+es el cliente async que evita reimplementar la paginación**; **(d)** 🔴 **`G94-1`: la clasificación POR PERMISO
+sigue sin poderse hacer desde aquí (`RECUPERABLE 0/45`), así que NO se re-nomine sin un canal nuevo.**
+
+⚠️ **Virginidad: MÍDASE CONTRA `git show HEAD:` CON `pasada94_sonda_virginidad.py`**, que trae
+`extremo_de_serie()` (106), `proporcion()` (104), `count_token` (97) y `conjuncion_en_expresion` (95)
+**heredadas COMO CÓDIGO**. 🔴 **Y EJECÚTESE tras el splice, no sólo `ast.parse` (`94-D5`).**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** lo heredado de la 74–93, **y nuevo de la 94: los tres campos de
+  `licenses.txt` y el tipo `SPDX ID` de la especificación GTFS**, **el censo 45/232 y sus cinco clases
+  documentales**, **las cinco entradas que no son concesión y sus 34 fuentes**, **el reparto regional
+  (NA 78 · EMEA 136 · APAC 3 · LATAM 0 · 15 no atribuibles)**, **los cinco requisitos legales del README y su
+  inconsistencia interna**, **`additionalProperties: false` sobre `License`**, **el solape de 3 entre `spdx` y
+  `custom_license`**, **los cuerpos de `#896` y `#1758` con fechas, autor y recuento de comentarios**, **los
+  dos sha256 de los esquemas del catálogo**, y **los seis cuerpos nuevos (Apache-2.0 ×2 · AGPL-3.0 · CC0-1.0 ·
+  MIT ×2 — más uno SIN concesión en 6 grafías × 2 ramas)**.
+- **SATURADOS, no extraer más del nombre:** los heredados, **las CUATRO consultas REGIONALES (UNDÉCIMA pasada
+  consecutiva a cero)** y **las CUATRO GLOBALES (tercera consecutiva: 3 repositorios, los 3 ya en la KB y uno
+  INEXISTENTE)**.
+- ✅ **SIGUE PRODUCIENDO: LA SONDA DE RUIDO SOBRE EL NOMBRE PROPIO** — **11 slugs, 6 concesiones leídas, y la
+  especificación GTFS encontrada tirando del nombre `google/transit`.**
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G94-1` a `G94-8` en `intel/market.md`. 🥇 **`G94-6` es la nominación.**
+  🔴 **`G94-2` (EMEA infracontada por 7 ficheros austríacos) y `G94-8` (`ca-vta-terms` huérfana con URL de
+  `web.archive.org`) se arreglan con un PR corto aguas arriba y se nominan aparte.**

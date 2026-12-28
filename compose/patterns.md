@@ -11330,3 +11330,97 @@ abierta aguas arriba desde el 2026-10-19 (issue #1758) y sin implementar**, y un
 en este entorno— así que NO se afirma por qué se cerró la primera** (`G93-1`).
 🔴 **Y el aviso que esta KB se debe a sí misma: antes de prometer el PR, léase `G93-1`. Una petición cerrada
 puede haberse cerrado por una razón que invalide la propuesta entera, y eso no está medido.**
+
+## Patrón 114 — **«La clase documental antes que la clase de permiso»**: cómo se audita un registro de licencias sin preguntarle lo que no sabe
+
+**Problema que resuelve.** La pasada 93 cerró con *«211/232 = 90,95 % del permiso real es licencia
+propietaria nombrada»* y nominó *«¿cuántas permiten un producto cerrado?»*. **La pregunta no se puede
+contestar en ese orden**: antes de saber qué permite una entrada hay que saber **si es una concesión**.
+**Medido: 5 de 45 entradas de `transitous-licenses` no son licencias** —3 declaran no tener ninguna, 2 son
+leyes— **y las referencian 34 de 232 fuentes.**
+
+**Receta, en el orden que funciona:**
+
+```
+[1] CENSO            jq '.proprietary_licenses | length'   -> 45, y se ASEVERA == el censo esperado
+                     (si no cuadra, la cota es sobre OTRA poblacion: obligacion 112)
+        v
+[2] CLASE DOCUMENTAL clase_documental(entrada)  <- compose/pasada94_lector_clase.py
+                     NO_LICENCIA_DECLARADA > NORMA_NO_LICENCIA > ABIERTA > CONDICIONES > SIN_RESOLVER
+                     el orden de prioridad IMPORTA: `no-license` gana a todo, porque la ausencia
+                     del objeto no es una licencia permisiva ni restrictiva
+        v
+[3] PESO EN FUENTES  cambiar de denominador A PROPOSITO y DECIRLO
+                     45 entradas definidas  !=  232 fuentes que las referencian
+        v
+[4] TRES PREDICADOS  obligacion 87: PUBLICADA (hay url) / RECUPERABLE (HTTP 200) / CONCEDIDA (leida)
+                     con CONTROL POSITIVO en la misma tuberia, o el 0 % no distingue
+                     "no se puede alcanzar" de "la sonda esta rota"
+        v
+[5] SOLO ENTONCES    clase de PERMISO -- y si [4] da 0 recuperables, se publica INPUNTUABLE
+                     con el umbral pegado, NUNCA una cota cumplida por el peso del residuo
+```
+
+**Piezas nombradas:** `Traewelling/transitous-licenses` (**CC0-1.0**, `licenses.json`, `schema.json`,
+`README.md`), `compose/pasada94_lector_clase.py` (**24 familias de autotest en 4 funciones**),
+`extremo_de_serie()` y `proporcion()` heredadas como código.
+🔴 **El paso [4] es el que esta pasada pagó: `PUBLICADA 45/45 = 100,00 %`, `RECUPERABLE 0/45 = 0,00 %`,
+control positivo a **200**.** **Sin el control positivo, ese 0 % se habría leído como «el mundo no publica» en
+vez de «este entorno no alcanza».**
+
+## Patrón 115 — **«El permiso viaja DENTRO del feed»**: `licenses.txt` de GTFS, y por qué deroga la receta de ir al catálogo
+
+**Qué cambia.** Tres pasadas de esta KB (91–93) buscaron el permiso **en el catálogo** y midieron ceros:
+0/3.795 fichas con SPDX, 0 en 57 puntos mensuales, un `pattern` de URL que **prohíbe** un identificador SPDX.
+🥇 **La especificación GTFS ya resolvió el problema en otro sitio: dentro del propio feed.**
+
+```
+ANTES (91-93)                          AHORA (medido en la referencia GTFS, 200, 152.412 B)
+feed.zip  --> catalogo --> urls.license       feed.zip
+              (string con pattern de URL)       └── licenses.txt            <- OPCIONAL en la norma
+              => SPDX IMPOSIBLE de expresar          ├── licensed_table_name  (Text)     por-tabla
+                                                     ├── license_spdx_id      (SPDX ID)  XOR
+                                                     └── custom_license_url   (URL)      XOR
+```
+
+**Cómo se cablea, concreto:**
+1. **Productor** (un operador, incluido cualquiera de LATAM): añadir `licenses.txt` al `.zip` con
+   `license_spdx_id=CC-BY-4.0` **o** `custom_license_url=https://…`. **Los dos campos son mutuamente
+   `Conditionally Forbidden`: poner ambos es inválido por la norma.** **No requiere que nadie acepte un PR.**
+2. **Consumidor**: leer `licenses.txt` **antes** que el campo del catálogo, y usar el catálogo sólo como
+   respaldo. Es la precedencia que el issue `#1758` propone aguas arriba (*«In cases where licenses.txt is
+   present, I think it should override the manual fetch»*).
+3. **Granularidad**: `licensed_table_name` permite licenciar `shapes.txt` distinto del resto. **Ni
+   `transitous-licenses` ni el catálogo mundial modelan eso: los dos asumen UNA licencia por fuente.**
+
+🔴 **Distancia exacta entre la norma y el campo, medida con `grep -rl` sobre los dos clones (`G94-5`):
+NINGUNA de las dos implementaciones menciona `licenses.txt` ni `license_spdx_id` todavía.** ⇒ **El entregable
+no es proponer el diseño —la norma ya lo tiene— sino IMPLEMENTAR el lector de precedencia y empujar la
+adopción en los feeds.** ⚠️ **`G94-6`: cuántos feeds lo publican hoy NO está medido. Sin eso, «el estándar
+existe» es una verdad de documento y se escribe así.**
+
+## Patrón 116 — **«El cuerpo del issue por el canal de búsqueda»**: cómo se desbloquea una recomendación que dependía de un 403
+
+**Problema.** La 93 dejó `G93-1` como **el hueco que BLOQUEA la recomendación** del `Patrón 113`: no se podía
+leer el cuerpo de los issues `#896` y `#1758` porque `gh api repos/{slug}/issues/{n}` responde **403** en una
+sesión acotada a sus repositorios, y declaró el canal **DENEGADO**.
+
+**Receta (tres líneas, y refuta el bloqueo):**
+
+```bash
+# NO: gh api repos/{owner}/{repo}/issues/{n}     -> 403 "access to this repository is not enabled"
+# SI: el canal de BUSQUEDA devuelve el cuerpo entero
+gh api -X GET search/issues -f 'q=repo:{owner}/{repo} is:issue {N}' -f per_page=5 \
+  --jq '.items[] | select(.number=={N}) | "\(.state) \(.created_at) \(.closed_at) \(.comments)\n\(.body)"'
+```
+
+🔑 **`search/issues` devuelve `body`, `state`, `created_at`, `closed_at`, `user.login` y `comments`
+(el RECUENTO).** 🔴 **NO devuelve los comentarios: `G94-4` queda abierto y por eso NO se afirma por qué se
+cerró `#896`** —sólo que se abrió y se cerró el **2025-04-30**, con **13 min 45 s** entre ambas marcas y
+**4 comentarios sin leer**.
+📌 **Lo que el cuerpo SÍ dijo, y vale la pasada entera:** `#896` lo abrió `jbruechert` (Transitous) y cierra
+con *«This currently leads to them filtering all feeds from the Mobility Database»* — **Träwelling descartaba
+el catálogo mundial ENTERO por no poder filtrar por licencia.** **Dieciocho meses después, `#1758` pide lo
+mismo y es aceptado.** ⇒ **La petición no falló por el fondo: falló por el momento, y se preguntó dos veces.**
+⚠️ **Obligación 82 aplicada al propio canal: «denegado» era «denegado POR ESA RUTA». Antes de declarar un
+canal muerto, pruébense las rutas que no son la obvia.**

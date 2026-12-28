@@ -4060,3 +4060,53 @@ repositorio pondría a las tres en la misma fila, y las tres son encargos distin
    dueños son **un operador estatal** (`entur`), **un proyecto comunitario** (`transitous`), **una ONG de
    datos** (MobilityData) y **una red social de trenes** (Träwelling). **Eso es una oportunidad de servicio y
    un riesgo de continuidad a la vez, y se dice en lugar de callarse.**
+
+## Pasada 94 (2026-12-28) — el registro de permisos COMO vertical, y qué clase de documento lo sostiene
+
+**`Traewelling/transitous-licenses` (CC0-1.0, `LICENSE` leído al cuerpo: 7.048 B) no es una plataforma de
+operación: es un REGISTRO DE PERMISOS, y esta pasada lo trata como lo que un estudio compraría — un padrón
+que se consume, se audita y se extiende por PR.** Censo completo medido: **45 licencias definidas · 232
+fuentes**, validador propio en TypeScript, esquema JSON con `additionalProperties: false`.
+
+### Qué clase de documento sostiene el permiso (los 45, con CERO red)
+
+| clase documental | cuántas de 45 | qué es | qué hace un estudio con ella |
+|---|---:|---|---|
+| `CONDICIONES_DE_USO_PROPIETARIAS` | **31/45 = 68,89 %** | términos de uso o acuerdo de desarrollador | **se lee uno a uno; es el grueso del trabajo** |
+| `SIN_RESOLVER` | **5/45 = 11,11 %** | ni nombre ni identificador resuelven la familia | **se abre a mano; clase contada APARTE, nunca dentro de una cota** |
+| `LICENCIA_ABIERTA_NOMBRADA` | **4/45 = 8,89 %** | `Open Government Licence – Canada`, `– City of Ottawa`, `Otvorena dozvola (data.gov.hr)`, `Open Data License` | ✅ **la parte barata: familia conocida** |
+| 🔴 `NO_LICENCIA_DECLARADA` | **3/45 = 6,67 %** | `no-license-dft`, `no-license-amtrak`, `no-license-odot` | 🔴 **el identificador DICE que no hay licencia** |
+| 🔴 `NORMA_NO_LICENCIA` | **2/45 = 4,44 %** | `MTA Open Data Law (A1442-B/S4625-A)`, `Ustawa o dostępie do informacji publicznej` | 🔴 **una LEY no concede: describe un régimen de acceso** |
+
+🔑 **5 de 45 = 11,11 % de las entradas de un registro de licencias NO SON LICENCIAS.** **Y pesan más de lo que
+su proporción sugiere: las referencian 34 de 232 fuentes = 14,66 %**, porque `no-license-odot` sola arrastra
+**15 fuentes** y la ley de Nueva York **9**. 📌 **Obligación 112: 11,11 % y 14,66 % son proporciones de cosas
+DISTINTAS —entradas definidas y fuentes que las referencian— y por eso se publican con sus dos denominadores
+pegados y nunca como una sola cifra.**
+
+### 🔴 El criterio de admisión del registro: la DIRECCIÓN de la restricción (obligación 110)
+
+El README de **`Traewelling/transitous-licenses`** **sí** enuncia requisitos legales para entrar en
+**`proprietary_licenses`**, y van **HACIA** el permiso de redistribución, **no EN CONTRA** del uso comercial.
+Literal, los cinco:
+
+1. *«Must allow users to use, modify, and distribute the licensed work»* ⇒ **`proprietary_licenses` restringe
+   HACIA: exige permitir usar, modificar y distribuir.**
+2. *«Must not require users to pay royalties or fees»* ⇒ **restringe HACIA: libre de canon.**
+3. *«Must not be specific to a product or technology»* ⇒ **restringe HACIA: no atada a un producto.**
+4. 🔴 *«**May restrict the use of the licensed work in certain ways (e.g., non-commercial use only)**, but
+   these restrictions must be clearly stated»* ⇒ **ADMITE EXPLÍCITAMENTE el «sólo uso no comercial».**
+5. *«May restrict sub-licensing»* ⇒ **admite restringir la sublicencia.**
+
+🔑 **La puerta del registro filtra por lo que el PROYECTO necesita —poder republicar el feed— y NO por lo que
+un CLIENTE necesita —poder venderlo dentro de un producto—. Son dos puertas distintas y esta KB llevaba 93
+pasadas tratándolas como una.** 🥇 **Estar en `proprietary_licenses` NO implica que se pueda usar
+comercialmente: el criterio lo dice con todas las letras.**
+🔴 **Y el criterio es INTERNAMENTE INCONSISTENTE, lo que impide aplicarlo mecánicamente:** el requisito 1
+exige *permitir el uso* y el 4 permite *restringir el uso a no comercial*, mientras el 4 se remata con
+*«must not violate the above requirements»*. **Las dos cláusulas no pueden ser ambas verdaderas de una misma
+licencia no comercial.** ⇒ **No hay forma de decidir admisión por código contra este texto, y por eso la
+clasificación por permiso NO se puede automatizar aunque se alcanzaran las 45 URLs.**
+📌 **Segundo hallazgo del README, y contradice al esquema: dice que una licencia puede incluir «additional
+notes», pero `schema.json` declara `additionalProperties: false` sobre `License` y sólo admite cuatro campos.
+El documento promete una extensibilidad que el validador rechaza.**

@@ -6907,3 +6907,40 @@ diez puntos en un día**, cuando es **otro denominador**. **Lo cazó partirlo, n
 expresables como SPDX; 211/232 = 90,95 % son licencias PROPIETARIAS NOMBRADAS.** ⇒ **El dato de transporte
 público no es mayoritariamente SPDX-expresable, así que un campo SOLO-SPDX techaría la cobertura en torno a
 una décima parte. El diseño que funciona son DOS CAMPOS más la URL, y ya está implementado dos veces.**
+
+## Pasada 94 (2026-12-28) — la capa que CENSA el permiso, y la concesión leída al cuerpo
+
+> **Las seis filas de abajo salieron de la sonda de ruido `#34` sobre nombres propios del plano
+> (`transitous`, `Traewelling`, `motis`, `mobility-database-catalogs`), NO de las ocho consultas obligadas,
+> que dieron cero.** **Licencia leída al CUERPO del fichero** (`raw.githubusercontent.com`, con los bytes
+> pegados), **nunca el campo `license` de la API** —que `retail` midió mal en 2 de 11 filas, las dos en
+> dirección permisiva—. **Estrellas y `pushed_at` por `search/repositories`.** **Chequeo 6 corrido en los
+> seis: los seis a 0 menciones previas.**
+
+| Repo | Licencia (leída, bytes) | Stars | Último push | Por qué importa | ¿Base para AI? |
+|---|---|---:|---|---|---|
+| [`munimtechnologies/gtfs-world-expiry`](https://github.com/munimtechnologies/gtfs-world-expiry) | **Apache-2.0** (`LICENSE`, **11.356 B**) | 0★ | 2026-11-27 | **Censo mundial de feeds GTFS activos sobre el catálogo de Mobility Database.** Es la capa que dice **qué feeds siguen vivos**, el eje que la 93 abrió con `pushed_at` | ✅ **sí: detector de caducidad del sustrato** |
+| [`gtfs-zone/gtfs-zone-feed-list`](https://github.com/gtfs-zone/gtfs-zone-feed-list) | 🔴 **AGPL-3.0** (`LICENSE.txt`, **34.522 B**) | 1★ | 2026-12-28 | **Espejo DIARIO del catálogo de feeds de `gtfs.zone`.** Un segundo censo, de otro dueño, actualizado a diario | ⚠️ **sí pero COPYLEFT FUERTE: no entra en un producto cerrado** |
+| [`raman325/aiomobilitydatabase`](https://github.com/raman325/aiomobilitydatabase) | **Apache-2.0** (`LICENSE`@**`master`**, **11.341 B**) | 0★ | 2026-12-16 | **Cliente async de Python para la API del catálogo.** El pegamento que evita reimplementar la paginación | ✅ **sí: cliente de ingesta** |
+| [`optgeo/mmx-gtfs`](https://github.com/optgeo/mmx-gtfs) | **CC0-1.0** (`LICENSE`, **7.047 B**) | 1★ | 2024-05-02 | Exploración del catálogo como datos. **31 meses sin push: se cita como precedente, no como dependencia** | ⚠️ **referencia, no base** |
+| [`KristjanESPERANTO/MMM-PublicTransportHub`](https://github.com/KristjanESPERANTO/MMM-PublicTransportHub) | **MIT** (`LICENSE.md`, **1.075 B**) | 10★ | 2026-12-04 | Consumidor de transporte público sobre MagicMirror². **Es la punta cliente del plano: enseña qué campos pide un consumidor real** | ⚠️ **consumidor, no base** |
+| [`philbob500/transitous-cli`](https://github.com/philbob500/transitous-cli) | 🔴 **SIN CONCESIÓN** (6 grafías × 2 ramas: `LICENSE`, `LICENSE.md`, `LICENCE`, `LICENSE.txt`, `COPYING`, `LICENSE-MIT`) | 0★ | 2026-06-26 | CLI sólo-stdlib contra la API MOTIS de Transitous | 🔴 **NO USABLE: sin concesión no hay permiso, y se dice** |
+
+🔑 **Dos censos independientes del mismo sustrato** (`gtfs-world-expiry` y `gtfs-zone-feed-list`), **de dueños
+distintos y con licencias opuestas** — uno Apache-2.0 y el otro **AGPL-3.0**. 📌 **Para un estudio eso no es
+redundancia: es que el mismo hecho se puede obtener bajo dos regímenes y uno de los dos contamina un producto
+cerrado. Se elige por la licencia, no por la calidad del dato.**
+🔧 **`89-D9` de `retail` aplicada y COBRADA otra vez: `raman325/aiomobilitydatabase` resuelve su concesión en
+`master` y NO en `main`.** **Con una sola rama sondeada habría salido publicado como «sin concesión», que es
+el error que esta KB ya pagó dos veces.**
+
+### 🥇🥇🥇 La fuente primaria que SÍ responde, y lo que dice
+
+🔴 **Vigésimo primera pasada de deuda de fuente primaria: `napcore.eu`, `mobilithek.info`,
+`transportdata.gov.uk`, `transmodel-cen.eu` y `data.gouv.fr` devuelven `000`** (rechazo del proxy), **con
+control positivo a `200` en la misma tubería.** ⇒ **El cero es del CANAL, no de los portales.**
+✅ **Pero `raw.githubusercontent.com/google/transit` responde 200, y ahí vive la especificación GTFS**, donde
+esta pasada midió que **`licenses.txt` ya es un fichero OPCIONAL de la norma** con `license_spdx_id` (tipo
+**`SPDX ID`**, de primera clase) **XOR** `custom_license_url`, y **`licensed_table_name` para granularidad por
+tabla**. 🔑 **La línea 42 de este fichero lleva pasadas diciendo que la norma no pedía el permiso. Ya lo pide
+—desde la especificación, no desde el catálogo— y esta pasada lo leyó en la referencia, no en prensa.**

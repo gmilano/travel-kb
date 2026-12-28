@@ -13,6 +13,39 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 94: **el permiso se mudó DENTRO del feed** — `licenses.txt` ya es norma GTFS con el diseño exacto que la 93 propuso, y ninguna de las dos implementaciones del plano lo conoce todavía
+
+**Seis repositorios nuevos con la concesión LEÍDA AL CUERPO**, todos salidos de la sonda `#34` sobre nombres
+propios del plano, **ninguno de las ocho consultas obligadas** (que dieron cero por undécima pasada).
+**Licencia por bytes en `raw.githubusercontent.com`, nunca el campo `license` de la API.**
+
+| Repo | Licencia (bytes) | ★ | push | nota |
+|---|---|---:|---|---|
+| [`munimtechnologies/gtfs-world-expiry`](https://github.com/munimtechnologies/gtfs-world-expiry) | **Apache-2.0** (11.356 B) | 0 | 2026-11-27 | censo mundial de feeds **activos** |
+| [`gtfs-zone/gtfs-zone-feed-list`](https://github.com/gtfs-zone/gtfs-zone-feed-list) | 🔴 **AGPL-3.0** (34.522 B) | 1 | 2026-12-28 | espejo **diario**; copyleft fuerte |
+| [`raman325/aiomobilitydatabase`](https://github.com/raman325/aiomobilitydatabase) | **Apache-2.0** (11.341 B, **`master`**) | 0 | 2026-12-16 | cliente async del catálogo |
+| [`optgeo/mmx-gtfs`](https://github.com/optgeo/mmx-gtfs) | **CC0-1.0** (7.047 B) | 1 | 2024-05-02 | **31 meses sin push** |
+| [`KristjanESPERANTO/MMM-PublicTransportHub`](https://github.com/KristjanESPERANTO/MMM-PublicTransportHub) | **MIT** (1.075 B) | 10 | 2026-12-04 | punta cliente |
+| [`philbob500/transitous-cli`](https://github.com/philbob500/transitous-cli) | 🔴 **SIN CONCESIÓN** (6 grafías × 2 ramas) | 0 | 2026-06-26 | **no usable** |
+
+🔧 **`89-D9` cobrada otra vez: `aiomobilitydatabase` concede en `master` y NO en `main`.** Con una rama sola
+habría salido publicado como «sin concesión».
+🔑 **Dos censos del MISMO sustrato con licencias OPUESTAS** (Apache-2.0 y AGPL-3.0): **se elige por la
+licencia, no por la calidad del dato.**
+
+**Y el hallazgo de la pasada, leído en la referencia GTFS (`200`, 152.412 B), no en prensa:**
+
+| campo de `licenses.txt` | tipo | presencia |
+|---|---|---|
+| `licensed_table_name` | Text | Optional — **licencia POR TABLA** |
+| `license_spdx_id` | **`SPDX ID`** (tipo de primera clase en la norma) | **Conditionally Forbidden** — requerido si el otro está vacío |
+| `custom_license_url` | URL | **Conditionally Forbidden** — requerido si el otro está vacío |
+
+🥇 **Es EXACTAMENTE el `Patrón 113` que la 93 dedujo y propuso aguas arriba — «dos campos y una URL» — y la
+norma lo adoptó antes, añadiendo granularidad por tabla que esta KB no había concebido.**
+🔴 **`G94-5`: `grep -rl` sobre los dos clones da CERO menciones de `licenses.txt` en
+`mobility-database-catalogs` y en `transitous-licenses`.** **El estándar existe; las implementaciones aún no.**
+
 ## 2026-12-28 — pasada 93: **el esquema PROHÍBE la respuesta** — el campo de licencia del catálogo mundial exige un patrón de URL desde su primer commit de 2022, y la capa que SÍ resuelve el 100 % la mantiene un TERCERO
 
 **Censo del ESQUEMA, no del dato, reconstruido desde la historia git de los artefactos que la 92 nombró, SIN

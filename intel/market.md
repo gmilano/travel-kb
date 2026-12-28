@@ -3818,6 +3818,32 @@ discriminan. **Google** pasó la reserva hotelera agéntica a **pruebas en vivo 
 en los mayores operadores** (Skift) — **la adopción es de PLANIFICACIÓN, no de COMPRA**, que es exactamente lo
 que esta KB mide desde su tendencia 1.
 
+
+### Añadido pasada 94 (2026-12-28) — North America:
+
+🥇🥇🥇 **UN TERCIO DE LA REGIÓN NO TIENE LICENCIA — Y LA 93 LO CONTÓ COMO «PROPIETARIA».** La 93 cerró con el
+titular *«77/78 = 98,72 % de sus feeds bajo acuerdo de desarrollador PROPIETARIO NOMBRADO»*. Esta pasada abrió
+las entradas que esos acuerdos referencian y midió **qué son**, con **cero red**:
+
+| clase de la entrada referenciada | fuentes de North America | qué significa para un encargo |
+|---|---:|---|
+| `NO_LICENCIA_DECLARADA` (el identificador dice literalmente que no hay licencia) | **16** | 🔴 **no hay nada que leer: no es permisiva ni restrictiva, es AUSENCIA DEL OBJETO** |
+| `NORMA_NO_LICENCIA` (una LEY, no una concesión) | **9** | 🔴 **un estatuto no concede: describe un régimen de acceso público** |
+| **suma que NO es una concesión** | **25 de 78 = 32,05 %** | 🥇 **un tercio de la región** |
+
+🔑 **`no-license-odot` lo referencian 15 fuentes y `MTA Open Data Law (A1442-B/S4625-A)` otras 9.** La primera
+es una entrada de un registro de licencias cuyo identificador **declara que no hay licencia**; la segunda
+apunta a **un proyecto de ley del Senado de Nueva York** (`nysenate.gov/legislation/bills/2021/S4625`).
+🔴 **`UNKNOWN` y `PROPIETARIO` son respuestas OPUESTAS para un estudio, y la 93 las archivó en el mismo
+cajón.** 📌 **Es exactamente el hallazgo que `retail` compró caro en su pasada 89 —21 de 38 cuerpos que no
+eran concesiones— y `travel` lo acaba de encontrar POR SU CUENTA y en otro artefacto. Dos industrias
+independientes, el mismo defecto de método: contar el continente por la etiqueta del contenido.**
+📌 **Y el `no-license-amtrak` de la región apunta a un PDF de respuesta a una solicitud de información
+pública (`FOI`), alojado en `user-attachments` de GitHub. Eso no es una licencia por ningún predicado.**
+⚠️ **Lo que esto NO dice:** que el dato no se pueda usar. Dice que **el permiso no está concedido por escrito
+donde el catálogo dice que está**, y que la diligencia de la región **no es leer 77 acuerdos: es descubrir que
+25 de 78 no tienen acuerdo que leer.** **Eso ABARATA la diligencia y ENCARECE el riesgo, a la vez.**
+
 ### EMEA
 
 #### Añadido pasada 77 (2026-12-18) — la región tiene a la vez al ADVERSARIO y al ECOSISTEMA, y el emisor de la norma escondió la norma
@@ -7885,6 +7911,32 @@ regulación se endurece?»*** ⚠️ **Y la deuda de fuente primaria sigue: ning
 plano responde desde este entorno (vigésima pasada). Antes de comprometer una fecha del AI Act con un
 cliente hay que confirmarla en la fuente oficial.**
 
+
+### Añadido pasada 94 (2026-12-28) — EMEA:
+
+🥇 **LA REGIÓN SIGUE SIENDO LA DEL ARREGLO BARATO, Y AHORA SE SABE POR QUÉ: SUS ENTRADAS SÍ SON CONCESIONES.**
+Medido sobre el mismo artefacto y con el mismo predicado que North America:
+
+| medida | EMEA | North America |
+|---|---:|---:|
+| fuentes atribuidas por código de país | **136** | **78** |
+| con `custom_license` (licencia propietaria nombrada) | **119/136 = 87,50 %** | **77/78** |
+| **que NO son una concesión** (`no-license` + norma) | **8 de 136 = 5,88 %** | 🔴 **25 de 78 = 32,05 %** |
+
+🔑 **Cinco veces menos agujero que North America, medido y no supuesto.** Las dos entradas EMEA que no son
+concesión son **`Ustawa o dostępie do informacji publicznej`** (la ley polaca de acceso a la información
+pública, 7 fuentes) y **`no-license-dft`** (1 de las 2 del Reino Unido).
+🔴 **PERO `G93-3` SE CONFIRMA Y SE CORRIGE: EMEA ESTÁ INFRACONTADA Y AHORA SE SABE POR CUÁNTO.** De las **15
+fuentes sin código de país** (la 93 dijo 16: **se re-midió y son 15**), **siete son austríacas**
+(`PTA-Vorarlberg-2025`, `PTA-Tyrol-2025`, `PTA-Upper-Austria-2025`, `PTA-Carinthia-2025`, `PTA-Salzburg-2025`,
+`PTA-Styria-2025`, `PTA-Eastern-Region-2025`) y otras cinco son claramente europeas (`great-britain`,
+`northern-ireland`, `rejseplanen`, `ovapi`, `opentransportdataswiss25`, `Linz-AG-2025`).
+📌 **No se reparten a ojo (obligación 59): se declara que el 136 es un SUELO y que el techo plausible está en
+torno a 148.** **Ésa es la diferencia entre declarar un hueco y rellenarlo con una impresión.**
+🔑 **Y una duplicación que nadie había visto: `opentransportdataSwiss` y `ODPCH` son DOS entradas con LA MISMA
+URL** (`opentransportdata.swiss/de/terms-of-use/`) — **dos identificadores para una sola concesión, en la
+región que mejor declara.**
+
 ### APAC
 
 #### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
@@ -11537,6 +11589,25 @@ las tres apuntan arriba: se citan por eso, con la marca puesta.**
 chino habría multado a **Trip.com Group con 763 millones de dólares por infracción de la ley antimonopolio
 (julio de 2026)** [fuente secundaria]. **Cero normas APAC que obliguen a CONCEDER datos: `G91-3` sigue
 abierto y se re-buscó esta pasada sin resultado.**
+
+
+### Añadido pasada 94 (2026-12-28) — APAC:
+
+🔴 **INPUNTUABLE POR SEGUNDA PASADA CONSECUTIVA, Y EL UMBRAL LO CAZÓ SOLO OTRA VEZ.** La región tiene
+**3 fuentes** en esta capa (`au`, `nz`, `kr`), una sola con licencia propietaria nombrada
+(`ktdb-copyright-policy`, Corea). Con `n_min = 100` sellado en el sobre **antes** de mirar, la función
+`extremo_de_serie()` devuelve literalmente **`INPUNTUABLE (1/3: denominador < n_min=100 sellado en el
+sobre)`** y **NO** el `33,33 %` que un lector tomaría por una medida regional.
+🔑 **Ése es el valor de la obligación 106 y van dos pasadas cobrándolo: sin ella, el titular de esta sección
+sería «un tercio de APAC es propietaria» sobre TRES ficheros.**
+✅ **Lo que SÍ se puede decir de la región, con denominador propio:** **Australia 131/131 = 100,00 %** de
+declaración en el catálogo mundial (medido por la 93 y no re-abierto) convive con **3 fuentes en la capa que
+resuelve el permiso al 100 %**. ⇒ **APAC declara bien donde el catálogo se lo pide y está casi ausente donde
+el permiso se resuelve de verdad. Las dos cosas a la vez, y no se promedian.**
+⚠️ **Hueco regional declarado y re-buscado esta pasada (`G93-6`, heredado de `G91-1`…`G91-5`): las cuatro
+consultas regionales devolvieron prensa sectorial y NINGUNA norma APAC propia que obligue a conceder.**
+**Se midió, dio cero y se escribe el cero** — Booking.com declara **64 %** de viajeros APAC usando IA y
+Expedia **79 %** de empresas, **[sin verificar]** las dos por no publicar base muestral reproducible.
 
 ### LATAM
 
@@ -15470,6 +15541,31 @@ estudio patrocinado por Booking.com sitúa a la región **primera del mundo en f
 latinoamericana específica sobre IA en viajes.** La única referencia regulatoria que aparece en los
 resultados de la región es **el `EU AI Act`, que no aplica aquí**. **`G91-5` sigue abierto por quinta pasada
 y esta vez se midió y se escribió el cero, que es lo que lo distingue de no haber mirado.**
+
+
+### Añadido pasada 94 (2026-12-28) — LATAM:
+
+🔴🔴 **HUECO LITERAL CONFIRMADO POR CUARTA PASADA: CERO FUENTES, Y AHORA CON LA ATRIBUCIÓN HECHA EN CÓDIGO.**
+El clasificador regional de esta pasada **declara la clase `LATAM` explícitamente** (prefijos `br`, `ar`,
+`mx`, `cl`, `co`, `pe`, `uy`, `py`, `bo`, `ec`, `ve`, `cr`, `pa`, `gt`) **y su autotest la ejercita con un
+caso positivo inventado (`br_SP.gtfs.zip` → `LATAM`), precisamente para que el cero NO pueda confundirse con
+«el instrumento no sabe reconocer LATAM»** (`89-D2` de `retail`, importada).
+⇒ **El resultado es `HUECO (0 fichas: sin denominador no hay proporcion)`, no `0,00 %`.** **La función se
+niega a dividir por cero y a publicar un porcentaje donde no hay denominador, y eso es un estado DISTINTO.**
+
+🥇 **Y sigue siendo la región con el entregable más concreto de toda la KB, ahora con DOS puertas en vez de
+una:**
+1. **La puerta de la 93, que sigue abierta:** aportar fuentes LATAM a `Traewelling/transitous-licenses`, un
+   artefacto **CC0-1.0** (concesión leída al cuerpo, **7.048 B**) que acepta PRs por plantilla, **sin negociar
+   con ningún regulador**.
+2. 🆕 **La puerta que abre esta pasada, y es mejor: `licenses.txt` YA ES PARTE DE LA ESPECIFICACIÓN GTFS.**
+   Un operador LATAM **no necesita que nadie acepte un PR**: puede **publicar el permiso dentro de su propio
+   feed**, con `license_spdx_id` o `custom_license_url`, y queda declarado para todo el mundo a la vez.
+🔑 **Es la primera vez en cuatro pasadas que la recomendación para LATAM no depende de un tercero.**
+⚠️ **Y el hueco regulatorio sigue: las cuatro consultas regionales devolvieron CERO normas LATAM propias sobre
+IA en viajes.** Lo que hay es **adopción declarada líder del mundo (89 % de familiaridad, Booking.com,
+[sin verificar])** y **un caso público real: Perú (MINCETUR/PROMPERÚ) integró un asistente conversacional en
+`peru.travel`.** 📌 **Alta adopción, cero norma y cero dato concedido: ésa es la forma exacta del hueco.**
 
 ## Posicionamiento Globant
 
@@ -20608,3 +20704,76 @@ fronteras en el fichero vivo antes de escribir y aborta si su propia cabecera ya
 la puerta, no las que diga este puntero.** **Vuélvanse a medir las cinco de todos modos — el aviso ha
 acertado seis veces y no por casualidad: lo que cambia el total son las escrituras de EOF, que no mueven
 ninguna de las cinco fronteras porque las cinco quedan por encima.**
+
+## Market size — addendum de la pasada 94 (el permiso, no el campo)
+
+**Esta pasada no añade cifras de mercado nuevas al agregado.** Añade **qué clase de documento sostiene el
+permiso del dato** en cada región, que es la variable de la que depende el presupuesto de un encargo. Las
+cifras de adopción de la 91–93 siguen vigentes con sus salvedades.
+
+| región | fuentes (atribución por código de país) | `custom_license` | **que NO son una concesión** | lectura |
+|---|---:|---:|---:|---|
+| North America | **78** | 77 | 🔴🔴 **25 = 32,05 %** | **un tercio sin concesión que leer** |
+| EMEA | **136** (suelo; techo ~148 por `G94-2`) | 119 = 87,50 % | **8 = 5,88 %** | **cinco veces mejor que NA** |
+| APAC | **3** | 1 | 0 | 🔴 **INPUNTUABLE (`n_min = 100`)** |
+| LATAM | **0** | 0 | — | 🔴🔴 **HUECO literal, cuarta pasada** |
+| no atribuibles | **15 = 6,47 %** | — | 1 | **7 son austríacas: EMEA infracontada** |
+
+🔑 **La tijera de esta pasada: la 93 midió CUÁNTAS licencias propietarias hay (211/232 = 90,95 %). Ésta mide
+QUÉ SON, y 34/232 = 14,66 % del total no son una concesión de ninguna clase.** 📌 **Obligación 112 declarada:
+`45` son licencias DEFINIDAS y `232` fuentes que las REFERENCIAN; las dos cifras no se mezclan.**
+
+## Huecos declarados de la pasada 94
+
+| id | hueco | por qué importa |
+|---|---|---|
+| **`G94-1`** | 🥇🥇 **El permiso de las 45 licencias definidas es ILEGIBLE DESDE ESTE ENTORNO: `PUBLICADA 45/45 = 100,00 %`, `RECUPERABLE 0/45 = 0,00 %`** (44 × `000` + 1 × `403`), con **control positivo a 200** en la misma tubería | **`94-P3` quedó INPUNTUABLE por esto y no por el artefacto.** La clasificación por PERMISO —la pregunta de la nominación— **necesita un entorno con salida a los 45 dominios**, o un artefacto intermedio que ya los haya leído |
+| **`G94-2`** | 🔴 **EMEA infracontada: 15 fuentes sin código de país, 7 de ellas austríacas nombradas** (`PTA-*-2025`) | **El `136` de EMEA es un SUELO, no una medida.** No se reparten a ojo (obligación 59); el techo plausible está en torno a **148** y **la corrección es un PR de renombrado aguas arriba** |
+| **`G94-3`** | **`G93-3` decía 16 no atribuibles; esta pasada mide 15** | **Una de las dos cuentas está mal y no se sabe cuál.** Se publica la discrepancia en vez de elegir la propia |
+| **`G94-4`** | 🥇 **Los 4 COMENTARIOS del issue `#896` siguen sin leerse: `search/issues` devuelve el cuerpo pero NO los comentarios** | **El cuerpo YA SE LEYÓ (`G93-1` cerrado), pero por qué se cerró en 13 min 45 s sigue sin establecerse.** 🔴 **NO se afirma que se rechazara: se afirma que se cerró el mismo día y que el motivo no está medido** |
+| **`G94-5`** | 🔴 **Ni `mobility-database-catalogs` ni `transitous-licenses` mencionan `licenses.txt` ni `license_spdx_id` en ningún fichero** (medido con `grep -rl` sobre los dos clones) | **El estándar existe y las dos implementaciones del plano no lo conocen todavía.** **Ésa es la distancia exacta entre la norma y el campo, y es el entregable** |
+| **`G94-6`** | **No se ha medido cuántos feeds del mundo REALMENTE publican `licenses.txt`** | **Sin eso, «el estándar existe» es una verdad de documento.** Requiere abrir ficheros GTFS, que es otro canal |
+| **`G94-7`** | 🔴 **`G93-5` queda REFORMULADO, no cerrado**: la clase por PERMISO no se pudo medir, pero la clase por TIPO DOCUMENTAL sí (45/45) | **La nominación pedía «cuántas permiten un producto cerrado». La respuesta honesta es: 5 de 45 ni siquiera son licencias, y de las 40 restantes el permiso no es legible desde aquí** |
+| **`G94-8`** | **`ca-vta-terms` está DEFINIDA y no la referencia ninguna fuente**, y su URL es una instantánea de `web.archive.org` de 2019 | **Una entrada huérfana cuyo original ya no existe: el registro conserva permiso de algo que nadie usa, y nadie lo ha podado** |
+
+## Pasada 94 (2026-12-28) — lectura cruzada de regiones
+
+| región | lo que deja esta pasada |
+|---|---|
+| North America | 🥇🥇🥇 **32,05 % de la región (25 de 78) referencia algo que NO es una concesión**: 16 bajo un identificador que dice «no hay licencia» y 9 bajo una LEY. ⇒ **La diligencia de la región cambia de forma: no son 77 acuerdos que leer, son 25 que no existen** |
+| EMEA | 🥇🥇 **la región cuyas entradas SÍ son concesiones (sólo 5,88 % no lo son, cinco veces menos que NA)**, y por eso sigue siendo donde el arreglo barato rinde. 🔴 **Infracontada por `G94-2`: 136 es suelo** |
+| APAC | 🔴 **INPUNTUABLE por segunda pasada (3 fuentes < `n_min = 100`), y el umbral sellado lo cazó solo otra vez.** **Decirlo es el resultado** |
+| LATAM | 🔴🔴 **HUECO literal por cuarta pasada (0 fuentes), con la clase LATAM ejercitada en autotest para que el cero no se confunda con un clasificador ciego.** 🥇 **Y por primera vez su entregable NO depende de un tercero: `licenses.txt` en su propio feed** |
+| **transversal** | 🥇🥇🥇 **`licenses.txt` YA ES PARTE DE LA ESPECIFICACIÓN GTFS, y su diseño es EXACTAMENTE el `Patrón 113` que la 93 propuso: dos campos (`license_spdx_id` XOR `custom_license_url`) más granularidad POR TABLA.** **La 93 recomendó aguas arriba un diseño que la norma ya había adoptado** |
+
+### 🔧 Higiene de esta pasada
+
+✅ **SÉPTIMA PASADA CONSECUTIVA CON DESFASE CERO EN LAS CUATRO FRONTERAS, Y TERCERA QUE ACIERTA TAMBIÉN
+`## Posicionamiento Globant`: CINCO DE CINCO por tercera vez** (562 · 3821 · 7888 · 11541 · 15474, medidas
+dentro del insertador justo antes de escribir, contra lo declarado por el puntero de la 93).
+📌 **El total antes de esta pasada era 20.610 líneas; el puntero de la 93 no lo declaró y acertó al no
+hacerlo (§694 confirmado por séptima vez).**
+🔴 **Y un falso positivo de guarda que se declara porque habría abortado la pasada: la cadena `pasada 94` ya
+existía 3 veces antes de escribir un byte, y DOS son de OTRAS INDUSTRIAS** (`repos/trending.md:2428` y
+`compose/patterns.md:7342`, ambas citando a `media` pasada 94). **La guarda se ancla a CABECERA y al nombre
+propio de la sección, nunca a la cadena suelta.**
+
+## Regional-insert pointer — pasada 95
+
+Las cuatro regiones de la pasada 94 están escritas **dentro** del bloque único `## Opportunities by region`,
+una `### Añadido pasada 94 (2026-12-28)` al final de cada `### <Región>`, insertadas **de abajo hacia arriba**
+por `compose/pasada94_insercion_regional.py`, que **mide las cinco fronteras en el fichero vivo antes de
+escribir y aborta si su propia cabecera ya existe**.
+
+| región | titular |
+|---|---|
+| North America | 🥇🥇🥇 **32,05 % (25/78) referencia algo que no es una concesión**: 16 `no-license` + 9 una LEY |
+| EMEA | 🥇🥇 **sólo 5,88 % (8/136) no es concesión, cinco veces mejor que NA**; **suelo, no medida** (`G94-2`) |
+| APAC | 🔴 **INPUNTUABLE: 3 fuentes < `n_min = 100`**, segunda pasada consecutiva |
+| LATAM | 🔴🔴 **HUECO literal: 0 fuentes**; 🥇 pero por fin un entregable que no depende de nadie: `licenses.txt` |
+
+📌 Fronteras **tras** esta inserción: se declaran MEDIDAS al cerrar la pasada, en la sección de higiene de
+`intel/trends.md`, **no estimadas desde este puntero** (`92-D5`).
+🔴 **El TOTAL se declara aparte y NO se hereda.** **Vuélvanse a medir las cinco de todos modos — el aviso ha
+acertado siete veces: lo que cambia el total son las escrituras de EOF, que no mueven ninguna de las cinco
+fronteras porque las cinco quedan por encima.**
