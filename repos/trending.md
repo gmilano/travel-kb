@@ -13,6 +13,60 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 92: **la serie, no la fotografía** — el campo de licencia del catálogo mundial lleva **57 puntos mensuales a CERO SPDX**, y el 65 % de las declaraciones legibles del agregador salen de **un commit y un país**
+
+**Censo TEMPORAL de la capa de datos del plano, reconstruido desde la historia git de los dos artefactos que
+la 91 nombró, SIN UNA SOLA LLAMADA DE RED tras el clon** (`compose/pasada92_serie_temporal.py`, **52 familias
+de autotest verdes en seis funciones**; `compose/pasada92_serie_transitous.py`, **13 familias**).
+
+### 🆕 Serie de ruido #32 — **el campo de flota mintió por OCTAVA pasada consecutiva**
+
+`noise_series_by_industry.travel` leía **23**; el máximo local de la línea viva del rótulo, **leído en los
+ficheros**, era **#31**. **Ocho ids por debajo.** Leer el campo solo habría re-emitido `#24`…`#31`, ocho ids
+ya en uso. ⇒ **Publicado `#32` desde `max(23, 31) + 1`, sin colisión comprobada (0 apariciones).**
+📌 **Novena confirmación en la flota de la regla de la 84: primero el RÓTULO, después el máximo DENTRO de la
+línea, y nunca el campo solo.**
+
+### El movimiento que una fotografía no puede ver
+
+| artefacto | ventana medida | puntos | lo que se mueve | lo que NO se mueve |
+|---|---|---:|---|---|
+| [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs) **358★** | 2022-02 → 2026-12 (**4 a 10 m**) | **57** | el campo **con algún valor**: 22,96 % → **39,02 %** (**+16,06 pp**) | 🔴 **el identificador SPDX: 0 en los 57 puntos** |
+| [public-transport/transitous](https://github.com/public-transport/transitous) **794★** | 2024-02 → 2026-12 (**2 a 10 m**) | **35** | la cobertura `spdx-identifier`: **8/184 = 4,35 %** → **1.514/4.315 = 35,09 %** | la **forma** de crecer: **rampa, no escalón** (`92-P3` REFUTADA) |
+
+🔑 **La frase de la pasada: el ecosistema está aprendiendo a RELLENAR EL CAMPO, no a DECLARAR UNA LICENCIA.**
+El campo se llena **5,5× más rápido** (+16,06 pp) de lo que se llena con algo resoluble (+2,93 pp), **y nunca
+con un identificador**. De las 1.034 fichas con algo escrito, **887 (85,8 %) no resuelven a ninguna familia**.
+
+### 🥇 El commit que vale un país
+
+| | |
+|---|---|
+| `c490a518` · **2025-04-14** · ***«Add licenses + regenerate FR (#1064)»*** | **+591 fuentes con `spdx-identifier` en UN SOLO COMMIT** = **591/1.514 = 39,0 %** de las declaraciones de hoy |
+| `feeds/fr.json` **hoy** | **985 de 1.080 fuentes declaradas (91,2 %)** = **65,1 % de TODAS las declaraciones legibles del agregador** |
+
+⇒ **La cota de «escalón» (> 50 %) cayó, pero el MECANISMO está demostrado y fechado: una contribución del
+tamaño de un PR produjo el 39 % de la concesión legible de la mayor agregación de transporte público abierto
+de Europa.** 📌 **Eso es el precio de la palanca, medido y no estimado.**
+
+### 🔴 Dos correcciones de registro que esta pasada deja cerradas
+
+- **La adopción de REUSE de `transitous` es de 2024-02-10 (`.reuse/dep5`), NO de 2025-02-07 (`REUSE.toml`).**
+  El commit de 2025 dice *«Fix reuse compliance»*: es una **MIGRACIÓN**. **Fechar por el canal nuevo cuesta
+  un año**, y `transitous` fue conforme **seis días después de su commit inicial**.
+- **`entur/osm-to-netex` cierra `G91-7`: `NOASSERTION` en el índice y EUPL-1.2 leída al cuerpo** (`LICENSE.txt`
+  13.793 B, `cuerpo_b` 13.768 B, título *«EUROPEAN UNION PUBLIC LICENCE v. 1.2»* y *«Licensed under the
+  EUPL»* en el cuerpo) — **clase SOFTWARE**. **Decimoquinta vez que el índice miente, y van dos en dirección
+  RESTRICTIVA.**
+
+⚠️ **Y una hipótesis propia MEDIDA Y DESCARTADA, que se publica porque descartarla costó una medida
+(`92-D4`):** el denominador de `transitous` oscila (3.360 → 2.445 → 3.244 fuentes) y **se supuso que la causa
+era `feeds/us-ca.json`**, que la 91 reportó como JSON inválido. **Falso: `us-ca.json` parsea en 33 de los 35
+puntos y sólo aporta ~59 fuentes.** La causa real es **`feeds/jp.json`, que pasó de 571 fuentes a 3 en
+2025-10 y volvió a 670** (y declara **3 de 670**). 🔑 **La hipótesis era plausible, barata y equivocada; lo
+único que la distinguió fue medirla.**
+
+
 ## 2026-12-28 — pasada 91: **el catálogo de 358★ declara CERO licencias por fila y el agregador de 794★ declara 1.514** — y `transitous` llevaba dos pasadas mal archivado como «sin concesión»
 
 **Censo de la capa de DATOS del plano, leído fila a fila con `compose/pasada91_lector_concesion_datos.py`**

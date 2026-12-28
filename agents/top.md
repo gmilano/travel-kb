@@ -6689,3 +6689,35 @@ RESPUESTAS OPUESTAS archivadas en el mismo cubo**, y la única defensa, otra vez
 📌 **Regla operativa:** `NOASSERTION` **nunca** autoriza a seguir; obliga a abrir el fichero.
 
 **Serie de ruido: #31.**
+
+## 2026-12-28 — pasada 92: **las ocho consultas devuelven CERO repositorios nuevos**, y el único cuerpo que esta KB no había abierto resuelve a EUPL-1.2
+
+**Plano: ¿está mejorando la tercera concesión? medida en el TIEMPO.** Nominado por la 91 (§700).
+**REGIONALES: cero repositorios, novena pasada consecutiva.** 🔴 **GLOBALES: cero repositorios NUEVOS
+también, y es la primera vez que se dice así** — devolvieron cuatro candidatos, **tres ya estaban en esta KB
+y el cuarto NO EXISTE O ES PRIVADO**. ⇒ **La reapertura global que declaró la 90 se cierra aquí: tres pasadas
+produciendo y a la tercera lo producido ya era nuestro.**
+
+**Lo único de esta tabla que esta KB no tenía abierto es la última fila:**
+
+| agente / skill | repo | concesión LEÍDA AL CUERPO | ★ | estado en esta KB |
+|---|---|---|---:|---|
+| **osm-to-netex** | [entur/osm-to-netex](https://github.com/entur/osm-to-netex) | **EUPL-1.2** (`LICENSE.txt` 13.793 B, `cuerpo_b` 13.768 B, título *«EUROPEAN UNION PUBLIC LICENCE v. 1.2»* y *«Licensed under the EUPL»* en el cuerpo) — **clase SOFTWARE, COPYLEFT DÉBIL** | 2 | 🥇 **CUERPO NUEVO.** Figuraba `NOASSERTION` y **sin abrir** desde `G91-7`. **Conversor OSM→NeTEx del operador nacional noruego: resuelve un paso concreto del plano obligado europeo.** **Y su fichero es el que corrige §699** |
+| **flyai-skill** | [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | **MIT** (`LICENSE` 1.070 B — **coincide AL BYTE con lo que midió la 91**) — **clase SOFTWARE** | **1.320** (era 1.317) | ⚠️ **YA ESTABA: 8 filas en este mismo fichero.** Re-verificado, no descubierto |
+| **wander-agent** | [VirajMishra1/wander-agent](https://github.com/VirajMishra1/wander-agent) | **MIT** (`LICENSE` 1.069 B — **coincide al byte**) — **clase SOFTWARE** | 11 (era 10) | ⚠️ **YA ESTABA.** Re-verificado |
+| **travel-guide** | [zero-to-mastery/travel-guide](https://github.com/zero-to-mastery/travel-guide) | **MIT** (`LICENSE` 1.072 B — **coincide al byte**) — **clase SOFTWARE** | 120 | ⚠️ **YA ESTABA.** Re-verificado |
+| `pydevcasts/travelai` | — | — | — | 🔴 **NO EXISTE O ES PRIVADO**, en **DOS canales** (`search/repositories` HTTP 422 y `git clone` pidiendo credenciales). **Obligación 78: el índice solo no sostiene una ausencia** |
+
+🔑 **LOS TRES BYTES COINCIDEN Y LAS TRES HUELLAS NO.** La KB guarda `f55627ee87d8`, `eaf9b7a559ea` y
+`111765219511`; esta pasada calcula `f455e1c24f7d`, `71495ea822f5` y `d237e265f50a` **sobre ficheros del
+mismo tamaño exacto**. ⇒ **Hay más de una función de huella en circulación en esta KB y ninguna fila dice
+cuál usó.** 📌 **§705 deja de ser una anécdota sobre dos pasadas y pasa a ser un problema de sistema.**
+⚠️ **Canal 2 de la obligación 101 sondeado en los cuatro: NINGUNO lo usa. El canal se sondeó y dio cero.**
+
+### 🔑 La advertencia que acompaña al hallazgo, y es la pregunta de diligencia entera (obligación 94)
+
+`alibaba-flyai/flyai-skill` concede **SU CÓDIGO** bajo MIT. **No concede el inventario de Fliggy al que
+apunta.** ⇒ **¿Hacia dónde apunta la interfaz? A Fliggy. ¿Quién se queda el valor? Fliggy. ¿Puede el cliente
+usarla legalmente? El PEGAMENTO sí —MIT leído al cuerpo—, el CATÁLOGO no, porque es un servicio externo con
+sus propios términos.** 📌 **Es la distinción de las tres concesiones (esquema / código / datos) trasladada
+una capa arriba, a la capa agentic, y es la primera vez que esta KB la encuentra ahí.**

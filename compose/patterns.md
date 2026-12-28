@@ -11100,3 +11100,113 @@ dos pasadas mal archivado.**
 
 **Y la ausencia se publica con su conteo:** *«SIN CONCESIÓN — o es privada (40 sondas: 20 grafías × 2
 ramas, 404 en las 40)»*. **Una ausencia sin su conteo de sondas es indistinguible de un fetch fallido.**
+
+## Patrón 111 — **«La trayectoria del campo»**: por qué una licencia se audita en el TIEMPO y no en una fotografía
+
+**Problema que resuelve.** Un informe de diligencia mira el `LICENSE` de un repositorio y el campo de
+licencia de sus datos, y escribe un estado: *«0 % declarado»*. **Ese estado no distingue dos mundos con
+presupuestos opuestos**, y la diferencia decide el encargo:
+
+| | **mundo A — no declaran** | **mundo B — están empezando** |
+|---|---|---|
+| lo que ves hoy | **0/2.650 = 0 %** | **0/2.650 = 0 %** |
+| lo que hay que hacer | **presupuestar diligencia por proveedor**; no se amortiza esperando | **contribuir aguas arriba y capitalizarlo**; el coste baja solo |
+| cómo se distinguen | **sólo con la serie** | **sólo con la serie** |
+
+**Cómo se mide, y cuesta un clon y cinco minutos.** Los artefactos de datos que importan viven en git, así
+que la serie es gratis una vez clonado — **cero llamadas de red**:
+
+```bash
+# 0. CLON COMPLETO. Nunca --depth 1: hace falta el PRIMER commit del campo.
+git clone https://github.com/MobilityData/mobility-database-catalogs
+
+# 1. UN PUNTO POR MES: el ULTIMO commit de cada mes calendario que toca los datos.
+git log --reverse --format='%H %ad' --date=short -- catalogs   # y se pliega a YYYY-MM
+
+# 2. EN CADA PUNTO, TODOS los blobs en UN SOLO proceso (no un `git show` por fichero).
+git ls-tree -r --name-only <commit> | grep '\.json$'
+git cat-file --batch   <<< "<commit>:<ruta>\n..."
+```
+
+**Las cuatro trampas, las cuatro compradas con un defecto de esta KB:**
+
+1. 🔴 **EL ESQUEMA CAMBIA Y LA SERIE COMPARA COSAS DISTINTAS.** El catálogo tiene **dos eras**:
+   `catalogs/static/gtfs/*.json` con `country_code` de primer nivel, y `catalogs/sources/gtfs/{schedule,
+   realtime}/*.json` con `location.country_code`. **Un lector que sólo mire la segunda forma lee CERO
+   regiones en la primera era y lo publica como «esa región no existía».** ⇒ **Pruébense LAS DOS formas y
+   decláresela usada.** *(Y ojo: en la era A, `location` es una CADENA con el nombre de la subdivisión
+   («Maine»), **no un código de país**: un nombre de subdivisión NO se convierte en región — obligación 59.)*
+2. 🔴 **EL PRIMER PUNTO DE UNA SERIE SUELE SER UN COMMIT SEMILLA.** El del catálogo tiene **DOS fichas**, y
+   `1/2 = 50 %`. **Una comparación «primer punto contra HEAD» no está definida sobre un denominador de 2**, y
+   en esta pasada rompió DOS predicciones selladas. ⇒ **Decláresese un DENOMINADOR MÍNIMO (n ≥ 100) y
+   decláresese EN EL SOBRE, no después** *(obligación 106)*.
+3. 🔴 **«RELLENAN EL CAMPO» NO ES «DECLARAN UNA LICENCIA»: SON TRES SERIES, NO UNA.** Hay que contar por
+   separado **ALGO** (el campo trae un valor), **RESOLUBLE** (el valor resuelve a una familia) y **SPDX** (el
+   valor es un identificador). En el catálogo mundial las tres dan **+16,06 pp**, **+2,93 pp** y
+   **0,00 pp**. **Una sola de las tres cuenta una historia falsa.**
+4. 🔴 **UNA PROPORCIÓN SIN DENOMINADOR ESCONDE EL MOVIMIENTO QUE IMPORTA.** EMEA pasó de **13,92 % (70/503)**
+   a **11,05 % (115/1.041)**: **el recuento SUBE un 64 % y la proporción CAE**, porque el catálogo creció al
+   doble de velocidad. **«EMEA concede más» es verdad y oculta esto.** ⇒ **`proporcion()` devuelve CADENA con
+   el denominador dentro, no un número; y `denominador == 0` devuelve HUECO, nunca 0 %.**
+
+**Y la pregunta que el patrón contesta al final, que es de negocio y no de ingeniería:** *si la serie es
+plana, ¿cuánto cuesta moverla?* **Medido, no estimado:** en `transitous`, el commit
+***«Add licenses + regenerate FR (#1064)»*** (2025-04-14) aportó **+591 fuentes declaradas de una vez — el
+39 % de las 1.514 que existen hoy**, y hoy **un solo país es el 65,1 % del total**. ⇒ **El precio de mover la
+serie es un PR, y quien lo haga se queda la posición.**
+
+## Receta 199 — Entregar una capa de consumo de padrones de transporte sabiendo, por región, si el permiso va a llegar o no
+
+**Para quién.** Un encargo que necesita consumir feeds de transporte público a escala en una región concreta.
+**Lo que esta receta añade a la 195 y al `Patrón 109`:** aquellas inventariaban el permiso **hoy**; ésta dice
+**si va a cambiar**, y por tanto si el coste de diligencia es un gasto único o recurrente.
+
+```
+[0] DECISIÓN DE REGIÓN -- se toma ANTES de escribir código, con la tabla de trayectoria
+    ┌──────────────────┬──────────────┬──────────────┬───────────────────────────────────┐
+    │ región           │ RESOL. hoy   │ 58 meses     │ qué presupuestar                  │
+    ├──────────────────┼──────────────┼──────────────┼───────────────────────────────────┤
+    │ North America    │ 10/1.381     │ +0,15 pp     │ 🔴 DILIGENCIA POR PROVEEDOR, fija │
+    │                  │ = 0,72 %     │ LÍNEA PLANA  │ no se amortiza: 5 permisos en 5 a │
+    │ EMEA             │ 115/1.041    │ +3,14 pp     │ ⚠️ mixto: el permiso crece pero   │
+    │                  │ = 11,05 %    │ máx. 13,92 % │ el catálogo crece MÁS DEPRISA     │
+    │ APAC             │ 20/158       │ +9,25 pp     │ ✅ mejora real, SOBRE 158 FICHAS  │
+    │                  │ = 12,66 %    │ el único     │ (Australia 131/131); Japón 3/670  │
+    │ LATAM            │ 2/70         │ +2,86 pp     │ ⚠️ el problema es COBERTURA (70)  │
+    │                  │ = 2,86 %     │ de 0 a 2     │ no permiso -- `G91-4`             │
+    └──────────────────┴──────────────┴──────────────┴───────────────────────────────────┘
+
+[1] ÍNDICE          MobilityData/mobility-database-catalogs   Apache-2.0 (11.357 B)
+    (NO fuente de     ↓ se forkea; `urls.license` · `location.country_code` · `is_official`
+     permiso)         🔴 0 SPDX en 57 puntos: NO se lee de aquí quién concede
+
+[2] PERMISO         public-transport/transitous               REUSE.toml
+    (SÍ fuente)       ↓ `feeds/**.json` CC0-1.0 -> la LISTA se toma entera, sin atribución
+                      ↓ `license.spdx-identifier` por fuente: 1.514 de 4.315 (35,09 %)
+                      🔑 PARA UN ALCANCE FRANCÉS: fr.json da 985/1.080 = 91,2 % YA DECLARADO
+
+[3] CONVERSIÓN      entur/osm-to-netex                        EUPL-1.2 (13.793 B)
+                      ↓ OSM -> NeTEx; copyleft DE FICHERO, compatible con uso comercial
+                      ↓ se integra DECLARANDO, no hace falta aislarlo
+
+[4] AISLAMIENTO     el componente AGPL-3.0-or-later de transitous  (34.020 B)
+                      ↓ SERVICIO EXTERNO si el producto del cliente es cerrado
+
+[5] CAPA AGENTIC    alibaba-flyai/flyai-skill   MIT (1.070 B)                 ← 1.320★
+                      ⚠️ huella OMITIDA A PROPOSITO: esta KB tiene >1 funcion de
+                         huella en circulacion y da valores distintos para el MISMO
+                         fichero (§705). Una huella sin el NOMBRE de su funcion no
+                         es comparable, asi que aqui no se publica ninguna.
+                      ↓ MIT cubre EL PEGAMENTO; el inventario de Fliggy NO se concede
+                    VirajMishra1/wander-agent   MIT (1.069 B)  ← mapa de 66 herramientas
+                    🔴 NO: mater1996/travel-planning (355★) = PolyForm Noncommercial
+```
+
+**El orden sigue siendo contraintuitivo y ahora tiene una razón más:** **[0] va antes que [1]**. 🔑 **El
+primer entregable no es un conector ni siquiera una tabla de permisos: es la decisión de si en esa región el
+permiso va a llegar.** 📌 **En North America no va a llegar —cinco años de serie plana lo dicen— y eso
+convierte la diligencia en una línea fija del presupuesto en lugar de un riesgo que se gestiona.**
+
+**Atajo nuevo y medido:** si el alcance es **europeo y francés**, el paso [2] está casi hecho: **985 de 1.080
+fuentes francesas ya traen `spdx-identifier`**, mayoritariamente `etalab-2.0`. **Y si el alcance es
+norteamericano, el paso [2] no existe: hay que escribirlo proveedor por proveedor.**

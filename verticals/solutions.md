@@ -3994,3 +3994,22 @@ una licencia, necesita TRES, y la que va en los datos no es la que va en el cód
 4. 🔴 **Si el encargo necesita capa agentic propietaria, descártese `mater1996/travel-planning` por mucho que
    lidere en estrellas (355):** `PolyForm Noncommercial 1.0.0` **prohíbe el uso comercial**, y el índice de
    GitHub lo presenta como `NOASSERTION`.
+
+## Pasada 92 — las plataformas reales del plano, ordenadas por lo que CONCEDEN y por lo que ya han demostrado en el tiempo (2026-12-28)
+
+**La pregunta de esta pasada no era qué plataforma existe, sino cuál ha demostrado movimiento.** Lo que
+sigue está ordenado por eso y cada fila lleva su concesión leída al cuerpo y **su clase**.
+
+| plataforma | qué es | concesión LEÍDA AL CUERPO | ★ | veredicto de personalización |
+|---|---|---|---:|---|
+| [public-transport/transitous](https://github.com/public-transport/transitous) | Agregador multimodal europeo en producción (servicio público, feeds + enrutado) | **`REUSE.toml`: `feeds/**.json` CC0-1.0** (**BASE DE DATOS**), código **MIT** (1.078 B) y **AGPL-3.0-or-later** (34.020 B) — **clase MIXTA** | **794** | 🥇 **La base más sólida del vertical de transporte público.** **Atajo medido: si el alcance necesita LA LISTA y no los datos, las fichas van bajo CC0-1.0 declarado — se toman enteras, sin atribución.** 🔴 **Pero el componente AGPL obliga a aislarlo como SERVICIO EXTERNO si el producto del cliente es cerrado.** |
+| [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs) | El padrón de padrones: 3.795 fichas de feed del transporte público mundial | **Apache-2.0** del CONTENEDOR (11.357 B, `175792518e4a`) — **clase SOFTWARE**; **sus filas NO** | 358 | **Se forkea y se extiende sin fricción.** 🔴 **Lo que contiene no se redistribuye en bloque: 0 SPDX en 57 puntos mensuales y 1.685 fichas cuyo permiso vive en 327 páginas web.** ⇒ **Úsese como ÍNDICE, nunca como fuente de permiso.** |
+| [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | Skill de búsqueda y reserva (vuelos, hoteles, atracciones) sobre backend de Fliggy | **MIT** (`LICENSE` 1.070 B, huella `f455e1c24f7d`) — **clase SOFTWARE** | **1.320** | **La capa de distribución, con su límite escrito** (⚠️ **ya estaba en esta KB desde antes de esta pasada: se RE-VERIFICA al byte, no se descubre** — `92-D6`)**:** MIT cubre **el pegamento**; **el inventario de Fliggy es servicio externo con términos propios**. ⇒ **Se compone, no se absorbe.** |
+| [entur/osm-to-netex](https://github.com/entur/osm-to-netex) | Conversor OpenStreetMap → NeTEx del operador nacional noruego | **EUPL-1.2** (13.793 B, `cuerpo_b` 13.768 B) — **clase SOFTWARE, COPYLEFT DÉBIL** | 2 | **Resuelve un paso concreto del plano obligado europeo.** EUPL-1.2 es **compatible con uso comercial** y su reciprocidad es **de fichero**, no viral: **se integra, declarando.** |
+| [zero-to-mastery/travel-guide](https://github.com/zero-to-mastery/travel-guide) | Guía de actividades por destino | **MIT** (1.072 B, huella `71495ea822f5`) — **clase SOFTWARE** | 120 | **Andamio de catálogo de actividades.** No es motor ni plataforma: se canibaliza el modelo de datos y se tira el resto. |
+
+🔴 **Y lo que esta pasada añade a la lectura de plataformas, que es nuevo:** la pregunta «¿se puede
+personalizar?» tiene **una tercera parte temporal**. `transitous` demuestra que **su campo de licencia creció
+de 4,35 % a 35,09 % en 35 meses**; el catálogo demuestra que **el suyo lleva 57 puntos a cero**. ⇒ **Dos
+plataformas igual de abiertas en el contenedor y OPUESTAS en la trayectoria de sus datos. Un informe que sólo
+mire la licencia del repositorio las pondría en la misma fila.**

@@ -19219,3 +19219,323 @@ DELIBERADAMENTE SIN MEDIR.**
 - ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G91-1` a `G91-8` en `intel/market.md`. 🥇 **`G91-8` es la nominación.**
   🔴 **`G91-4` —LATAM publica 70 fichas de 3.795— cambia la pregunta LATAM de esta KB y merece pasada
   propia.**
+
+## 701. EL CAMPO LLEVA CINCO AÑOS LLENÁNDOSE Y CERO AÑOS DECLARANDO: 0 SPDX EN 57 DE 57 PUNTOS — 2026-12-28, pasada 92
+
+**Plano: ¿está mejorando? la tercera concesión medida EN EL TIEMPO.** Nominado por la 91 (§700). La 91 midió
+**una fotografía** —0 de 3.795 fichas con SPDX— y dijo con razón que un cero en una fotografía **no distingue
+«nunca han declarado» de «están empezando a declarar»**. Esta pasada reconstruye la serie entera con
+`compose/pasada92_serie_temporal.py` (**52 familias de autotest verdes en seis funciones**, 22 propias y 30
+heredadas de la librería, **antes de tocar un byte de dato**), muestreando **el último commit de cada mes
+calendario** del repositorio `MobilityData/mobility-database-catalogs`.
+
+**La respuesta es que no hay nada que distinguir, y se puede fechar:**
+
+| medida | primer punto con denominador real (2022-03) | `HEAD` (2026-12) | delta |
+|---|---|---|---|
+| fichas de `schedule` | 1.298 | **2.650** | +1.352 |
+| campo con **ALGÚN** valor | 298/1.298 = 22,96 % | **1.034/2.650 = 39,02 %** | **+16,06 pp** |
+| valor **RESOLUBLE** a familia | 34/1.298 = 2,62 % | **147/2.650 = 5,55 %** | **+2,93 pp** |
+| valor que es **IDENTIFICADOR SPDX** | 0/1.298 = 0,00 % | **0/2.650 = 0,00 %** | **0,00 pp** |
+
+🔑 **EL ENUNCIADO QUE ESTA PASADA APORTA, Y QUE UNA FOTOGRAFÍA NO PODÍA DAR: EL ECOSISTEMA ESTÁ APRENDIENDO A
+RELLENAR EL CAMPO, NO A DECLARAR UNA LICENCIA.** El campo se llena **5,5 veces más rápido** de lo que se
+llena con algo resoluble (+16,06 pp contra +2,93 pp), y **no se llena NUNCA con un identificador**: `92-P1(a)`
+se selló con una cota de «cero en TODOS los puntos» y el mundo devolvió **0 en los 57 puntos de muestreo, de
+2022-02 a 2026-12 — cuatro años y diez meses**.
+📌 **Consecuencia directa para el `Patrón 107` y para una propuesta:** el cero de §696 **deja de ser un estado
+y pasa a ser una CONSTANTE de casi cinco años**. ⇒ **No es un ecosistema que vaya a arreglarse solo mientras
+el cliente espera, y la propuesta tiene que decirlo con la serie delante.**
+
+🔴 **Y LA MEDIDA MATA UNA ESPERANZA BARATA: «ya lo rellenan» NO ES «ya se puede usar».** De las 1.034 fichas
+con algo escrito, **887 (85,8 %) no resuelven a ninguna familia** — son el URL al portal del proveedor que
+§697 ya cifró en 327 dominios ilegibles desde aquí.
+
+## 702. EL SUELO NORTEAMERICANO NO ES UNA FOTOGRAFÍA: ES UNA LÍNEA PLANA DE CINCO AÑOS — 2026-12-28, pasada 92
+
+La 91 midió el suelo mundial de concesión de datos en **North America, 10 de 1.381 (0,72 %)**, y lo llamó
+hallazgo de la pasada. **Esta pasada le pone el eje del tiempo y el hallazgo se vuelve mucho más fuerte:**
+
+| región | RESOLUBLE 2022-03 | RESOLUBLE 2026-12 | delta | lectura |
+|---|---|---|---|---|
+| North America | 5/865 = 0,58 % | **10/1.381 = 0,72 %** | **+0,15 pp** | 🔴🔴 **PLANA. 58 meses, 5 permisos nuevos** |
+| EMEA | 26/329 = 7,90 % | **115/1.041 = 11,05 %** | +3,14 pp | ⚠️ **y con un MÁXIMO en medio: ver §703** |
+| APAC | 3/88 = 3,41 % | **20/158 = 12,66 %** | **+9,25 pp** | ✅ **el único que mejora de verdad** |
+| LATAM | 0/15 = 0,00 % | **2/70 = 2,86 %** | +2,86 pp | **de CERO a DOS: el cambio es la COBERTURA** |
+
+🔑 **El suelo norteamericano ganó CINCO permisos legibles en CINCO AÑOS mientras añadía 516 fichas.** ⇒ **No
+es desidia coyuntural ni un retraso: es el estado estacionario del plano, y `G91-1` ya nombró la causa
+estructural —ninguna norma de EE. UU. obliga a CONCEDER datos de transporte, sólo a reportarlos.**
+📌 **Para un encargo norteamericano esto es presupuesto, no color: la diligencia por proveedor NO se puede
+amortizar esperando, porque cinco años de datos dicen que el campo no se va a llenar.**
+
+🥇 **Y APAC es la noticia buena, con su denominador pegado (obligación 104): 12,66 % sobre 158 fichas.** La 91
+ya localizó el motor —**Australia, `au-nsw` 131/131 = 100 %**— y la serie lo fecha: APAC pasa de **3,41 % a
+12,66 %**, el único movimiento real de las cuatro regiones. ⚠️ **Sobre el MENOR denominador de las cuatro: 158
+fichas contra 1.381 de North America. Un liderazgo sobre 158 no es un liderazgo sobre 1.381, y se dice.**
+
+## 703. EMEA ESTÁ AÑADIENDO FICHAS MÁS DEPRISA QUE PERMISOS, Y EN PROPORCIÓN VA PEOR QUE HACE DOS AÑOS — 2026-12-28, pasada 92
+
+🔴 **El hallazgo que sólo aparece con el eje del tiempo y con el denominador pegado.** EMEA es, según la 91,
+**la región que concede: 115 de las 147 concesiones legibles del mundo**. Cierto. Pero la serie enseña otra
+cosa:
+
+| punto | RESOLUBLE EMEA | absoluto | denominador |
+|---|---|---:|---:|
+| 2024-08 | **70/503 = 13,92 %** ← máximo de la serie | 70 | 503 |
+| 2026-12 | **115/1.041 = 11,05 %** | **115** | **1.041** |
+
+**En veintiocho meses EMEA añadió 45 permisos legibles (+64 %) y 538 fichas (+107 %).** ⇒ 🔑 **La región que
+más concede está ampliando el catálogo al DOBLE de velocidad a la que amplía el permiso, de modo que su
+proporción CAE mientras su recuento SUBE.** 📌 **Las dos frases son verdad y dicen cosas opuestas; la que
+importa para un contrato es la proporción, porque lo que se integra es el catálogo entero, no los permisos
+sueltos.**
+🔴 **Esto es exactamente lo que la obligación 104 existe para hacer visible, y es su primera pasada: con
+«EMEA concede más» —sin denominador— esta caída es INVISIBLE, y van dos pasadas escribiéndolo así.**
+
+## 704. UN SOLO COMMIT, UN SOLO PAÍS: EL 65 % DE LAS DECLARACIONES LEGIBLES DEL MUNDO SON FRANCESAS — 2026-12-28, pasada 92
+
+El candidato (b), `public-transport/transitous` (794★), medido con
+`compose/pasada92_serie_transitous.py` (**13 familias de autotest verdes**), **35 puntos mensuales**,
+2024-02 a 2026-12.
+
+🔴 **`92-P3` se selló como ESCALÓN (un commit > la mitad del valor de hoy) y sale REFUTADA: es una RAMPA.**
+El mayor salto mensual es **+593 sobre 1.514 = 39,2 %**, por debajo de la cota de 50 %. **Pero el control por
+COMMIT —que la predicción no exigía y se corrió igual— nombra al responsable:**
+
+| | |
+|---|---|
+| commit | `c490a518` — ***«Add licenses + regenerate FR (#1064)»*** |
+| fecha | **2025-04-14** |
+| aporte | **+591 fuentes con `spdx-identifier` en UN SOLO COMMIT** |
+| peso | **591/1.514 = 39,0 % de las declaraciones que existen hoy** |
+
+🔑 **Y el remate llega al abrir el fichero que ese commit tocó:** `feeds/fr.json` trae hoy **1.080 fuentes, de
+las cuales 985 con `spdx-identifier`** (**91,2 %**). ⇒ **985 de las 1.514 declaraciones legibles del agregador
+—el 65,1 %— son de UN SOLO PAÍS.** 📌 **Esto cierra el círculo con §696 de la 91, que midió `etalab-2.0` como
+la familia más declarada del planeta con 695 fuentes: la familia más declarada del mundo lo es porque UN
+Estado rellenó SU fichero, y se puede fechar el día.**
+⇒ 🥇 **LA LECTURA PARA GLOBANT, Y ES LA MÁS ACCIONABLE DE LA PASADA: la cota de «escalón» cayó, pero el
+MECANISMO del escalón existe y está demostrado. Una contribución del tamaño de un PR produjo el 39 % de la
+concesión legible de la mayor agregación de transporte público abierto de Europa.** **Ese es el precio de la
+palanca, medido y no estimado.**
+
+🔴 **Y una corrección de fecha que vale un año: la adopción de REUSE NO es `REUSE.toml`.** `REUSE.toml`
+aparece el **2025-02-07** con el mensaje *«Fix reuse compliance»*. El canal anterior es **`.reuse/dep5`**, que
+aparece el **2024-02-10 — SEIS DÍAS después del commit inicial del repositorio (2024-02-04)**. ⇒ **Fechar la
+adopción por `REUSE.toml` la situaría casi un año tarde. `transitous` fue conforme a REUSE desde la primera
+semana; lo de 2025 fue una MIGRACIÓN de formato.** 📌 **Obligación 101 de la 91 pedía sondar el directorio;
+esta pasada añade que también hay que sondar SU HISTORIA, porque el canal nuevo oculta al viejo.**
+
+## 705. `91-D2` TENÍA DOS PRUEBAS Y LA SEGUNDA ES FALSA: SON DOS NORMALIZACIONES, NO UNA IMPOSIBILIDAD — 2026-12-28, pasada 92
+
+🔴 **La 91 llamó a `91-D2` «el que vale» y lo sostuvo con dos pruebas. La primera es correcta y se mantiene.
+La segunda no, y se retira con código.**
+
+La 91 escribió, en §699: *«El sobre de la 90 y §694 declaran «la huella EUPL-1.2 `09ac4fdb5ce9` (n=5, cuerpos
+13.768 **y** 13.931 B)». **Una huella de contenido no puede ser la misma para dos cuerpos de distinto número
+de bytes.**»* ⇒ **Sí puede, y la razón es que esa fila imprime DOS MEDIDAS CON DOS NORMALIZACIONES
+DISTINTAS**, las dos de la propia 90:
+
+| medida | qué colapsa | ¿ve el espacio DENTRO de la línea? |
+|---|---|---|
+| `cuerpo_b` = `len(re.sub(r'\n{2,}','\n',c).strip())` | sólo las rachas de **SALTO DE LÍNEA** | ✅ **SÍ, y lo cuenta en bytes** |
+| `huella` = `sha256(" ".join(c.lower().split()))[:12]` | **TODO** el espacio en blanco | ❌ **no, lo colapsa entero** |
+
+**Demostrado en `compose/pasada92_huella_dos_normalizaciones.py` (6 familias de autotest, la rama que falló
+incluida) y CONFIRMADO SOBRE DATO REAL**, el fichero que esta pasada abrió por primera vez: el `LICENSE.txt`
+de **`entur/osm-to-netex`** mide **13.793 B de fichero**, su **`cuerpo_b` es 13.768 B** — **el primero de los
+dos valores que la 91 llamó imposibles** — y su huella, calculada **con la función de la 90**, es
+**`09ac4fdb5ce9`** — **el valor que la 91 declaró internamente contradictorio**. Sobre ese mismo fichero,
+**cuatro variantes que difieren SÓLO en espacio intra-línea dan 4 `cuerpo_b` distintos (13.768 · 13.799 ·
+13.981 · 14.359 B) y UNA SOLA huella.**
+🔑 **La 90 no se contradecía. La 91 comparó una medida con otra y leyó la diferencia como una imposibilidad.**
+📌 **Y el origen de la discrepancia de la propia 91 queda explicado también: su «re-medición limpia» de
+13.793 B es el tamaño DEL FICHERO, no el `cuerpo_b`. Tres cifras —13.768, 13.793 y 13.931— son tres medidas
+distintas del mismo objeto, no tres objetos.**
+✅ **LO QUE SOBREVIVE INTACTO, y es lo importante: la obligación 102 sigue en pie por su PRIMERA prueba.** Una
+huella de bytes es identidad de FICHERO, no de LICENCIA — **y esta pasada la vuelve a confirmar con dato
+nuevo: los tres repositorios MIT publicados hoy tienen TRES huellas distintas (`71495ea822f5`,
+`f455e1c24f7d`, `d237e265f50a`), ninguna igual a la huella MIT de esta KB (`69539425723b`, n=29), y la única
+diferencia entre los cuatro textos es LA LÍNEA DE COPYRIGHT.**
+
+## 706. OBLIGACIONES DE MÉTODO QUE HEREDA LA PASADA 93 — 2026-12-28, pasada 92
+
+1. 🔧🔧🔧 **UN EXTREMO DE SERIE EXIGE DENOMINADOR MÍNIMO DECLARADO EN EL SOBRE** (nueva, 106; `92-D3`).
+   **Dos predicciones de esta pasada se rompieron contra un primer punto de DOS fichas.** Una comparación
+   «primer punto contra `HEAD`» **no está definida** si el primer punto es un commit semilla. **Séllese el
+   umbral (n ≥ 100, o el que sea) DENTRO del sobre, nunca después.** **Permanente.**
+2. 🔧🔧🔧 **LA CONDICIÓN DE ÉXITO DE UNA COMPROBACIÓN DEBE CORRESPONDER A LA AFIRMACIÓN, CLÁUSULA POR
+   CLÁUSULA** (nueva, 107; `92-D2`). Una comprobación imprimió **VERIFICADO** mirando sólo *«la huella no
+   cambia»* cuando la afirmación necesitaba además *«los bytes sí cambian»*. **La familia de `89-D5` de
+   `retail`, y aquí casi publica una conclusión sobre el registro heredado.** **Permanente.**
+3. 🔧🔧🔧 **UN CAMPO SE INDEXA POR NOMBRE, NUNCA POR REBANADA** (nueva, 108; `92-D1`). `mide()[2:5]` seguido
+   de `[1]` leyó **la serie de URL en lugar de la de SPDX**, y el control devolvió *«ningún commit con salto
+   positivo»* — **que es indistinguible de una ausencia real**. **La familia de `89-D6` de `retail`: el fallo
+   se disfraza de hallazgo negativo.** **Permanente.**
+4. 🔧🔧🔧 **UNA SONDA DE CONCESIÓN SONDEA TAMBIÉN LA *HISTORIA* DEL CANAL** (nueva, 109; §704). `REUSE.toml`
+   es de 2025-02 y `.reuse/dep5` de 2024-02: **el canal nuevo oculta al viejo y fechar por el nuevo cuesta
+   un año**. Amplía la obligación 101. **Permanente.**
+5. 🔧🔧 **UNA PROPORCIÓN SE PUBLICA CON SU DENOMINADOR PEGADO** (heredada 4 / obligación 104, **cumplida y
+   PAGADA EN SU PRIMERA PASADA, DOS VECES**: hizo visible la caída de EMEA del 13,92 % al 11,05 % con el
+   recuento subiendo, y **delató el primer punto de n=2 que rompió dos predicciones propias**. Implementada
+   como `proporcion()`, que **devuelve cadena y no número**, con la rama DENOMINADOR CERO = **HUECO**).
+   **Permanente.**
+6. 🔧🔧 **UNA CONCLUSIÓN REGIONAL SE CONFIRMA EN UN SEGUNDO ARTEFACTO DE OTRO DUEÑO** (heredada 5 /
+   obligación 105, **cumplida**: el suelo norteamericano se midió en el catálogo **y** el liderazgo francés en
+   `transitous`, dos dueños y dos métodos). **Permanente.**
+7. 🔧🔧 **`NOASSERTION` DEL ÍNDICE OBLIGA A ABRIR EL CUERPO** (heredada 3 / obligación 103, **cumplida y
+   RENTABLE**: `entur/osm-to-netex` figuraba `NOASSERTION` y es **EUPL-1.2 leída al cuerpo**, cerrando
+   `G91-7`; y de paso dio el fichero que corrigió §699). **Permanente.**
+8. 🔧🔧 **UNA SONDA DE GRAFÍAS EN LA RAÍZ NO PUEDE ENCONTRAR UNA DECLARACIÓN EN UN DIRECTORIO** (heredada 1 /
+   obligación 101, **cumplida**: los cinco canales se sondearon en los cuatro repositorios nuevos; **ninguno
+   usó el canal 2, y eso se dice en vez de omitirse**). **Permanente.**
+9. 🔧🔧 **EL AUTOTEST VA EN LA FUNCIÓN QUE SOSTIENE LAS CONCLUSIONES** (heredada 8 / obligación 83,
+   **cumplida y RENTABLE por cuarta vez**: **71 familias verdes** en tres instrumentos nuevos). **Permanente.**
+10. 🔧🔧 **LA FRONTERA DE UN BLOQUE SE MIDE DENTRO DEL INSERTADOR** (heredada 10 / obligación 85, **cumplida y
+    VERIFICADA: desfase CERO por QUINTA pasada consecutiva, y por primera vez también en
+    `## Posicionamiento Globant` — CINCO de CINCO**). **Permanente.**
+11. 🔧🔧 **UNA HUELLA DE BYTES ES IDENTIDAD DE FICHERO, NO DE LICENCIA** (heredada 2 / obligación 102,
+    **cumplida en su primera prueba y CORREGIDA en su segunda**: ver §705. **La obligación se mantiene; lo que
+    se retira es una de las dos pruebas con que se sostuvo.**). **Permanente.**
+12. 🔧 **UNA PASADA QUE AÑADE UN CHEQUEO PREDICE SUS ROJOS DESDE EL CHEQUEO NUEVO** (heredada 12 /
+    obligación 96). **Permanente.**
+
+### 📋 MARCADOR DE LA PASADA 92 — 6 ACIERTOS · 4 REFUTADAS
+
+| pred. | veredicto | medido |
+|---|---|---|
+| `92-P1(a)` | ✅ **ACIERTA** | cota «0 en TODOS los puntos»: **0 identificadores SPDX en los 57 puntos**, 2022-02 → 2026-12 |
+| `92-P1(b)` | 🔴 **REFUTADA** | **1/2 = 50,00 % → 1.034/2.650 = 39,02 %**: NO crece estrictamente. **Mecanismo: el primer punto tiene DOS fichas** |
+| `92-P2` | 🔴 **REFUTADA** | cl.2 falla: **tres de cuatro regiones son HUECO en el primer punto**. 🔑 **Y bajo un primer punto bien especificado falla la cláusula CONTRARIA** (North America **+4,15 pp > 1 pp**) |
+| `92-P3` | 🔴 **REFUTADA** | **RAMPA**: mayor salto mensual **+593/1.514 = 39,2 %**, bajo la cota de 50 %. **Pero el mayor commit aislado aporta +591/1.514 = 39,0 %** |
+| `92-P4` | ✅ **ACIERTA** | **0 fichas de tiempo real con código de país en los 54 puntos**, de 449 a 1.145 fichas. Cierra `91-D4` |
+| `92-P5` | ✅ **ACIERTA** | `entur/osm-to-netex` = **EUPL-1.2** leída al cuerpo (13.793 B), **clase SOFTWARE**. Cierra `G91-7` |
+| `92-P6` | ✅ **ACIERTA** | chequeo 10: **11 rojos sobre filas nuevas, los 11 por el mecanismo nombrado** («un porcentaje sin su denominador en la misma expresión»), más 1 del chequeo 7 heredado. **Los 12 se arreglaron ESCRIBIENDO el denominador y los bytes, no suprimiendo el chequeo; la puerta cierra VERDE 0 rojos** |
+| `92-P7` | ✅ **ACIERTA** | los **dos** clones funcionan (946 y 2.565 commits) y `gh api repos/{slug}` sigue **403**. **Las dos cláusulas** |
+| `92-P8` | ✅ **ACIERTA** | **8 de 8** dominios `connect_rejected` **403** (los 5 del plano + los 3 padrones de `G91-6`); control positivo **200** |
+| `92-P9` | 🔴 **REFUTADA** | regionales **0** (novena pasada) ✅, pero las globales devuelven **CERO repositorios NUEVOS**: 3 ya estaban en la KB y 1 **NO EXISTE O ES PRIVADO**. **La reapertura global de la 90 se acaba aquí** |
+
+🔑 **6 de 10 no es la lectura de esta pasada, y por segunda vez consecutiva LAS REFUTADAS VALEN MÁS.** Las seis
+que aciertan confirman lo que el sobre sospechaba. **Las cuatro que fallan dicen tres cosas que nadie había
+preguntado: (1) que dos de ellas se rompieron contra un DENOMINADOR DE DOS y no contra el mundo; (2) que la
+reapertura global está agotada y esta KB llevaba dos pasadas celebrándola; y (3) que `92-P3` cayó por la cota
+y acertó por el mecanismo — el escalón existe, tiene nombre, fecha y 591 fuentes.**
+📌 **Y una que acierta merece lectura aparte: `92-P6` es la tercera pasada consecutiva en que el arnés predice
+sus propios rojos desde el chequeo NUEVO y acierta el mecanismo. La obligación 96 está pagada.**
+
+### 🔴 DEFECTOS DE LA PASADA 92
+
+- **`92-D1`** — **un campo leído por REBANADA en vez de por nombre, y el fallo se disfrazó de ausencia.**
+  El control por commit hacía `mide(h)[2:5]` y comparaba `[1]` de esa rebanada: `mide()` devuelve
+  `(n_ficheros, n_fuentes, con_spdx, url_sin_spdx, sin_licencia, rotos)`, así que **estaba diffeando la serie
+  de URL en lugar de la de SPDX** y devolvió *«ningún commit con salto positivo»* — **indistinguible de una
+  ausencia real**. ⇒ Arreglado con `I_CON_SPDX = 2` a la vista, y **el commit que la rebanada escondía es el
+  hallazgo de §704**. 🔑 **La familia de `89-D6` de `retail`: el defecto que parece un hallazgo negativo.**
+- **`92-D2`** — **una comprobación cuya condición de éxito NO correspondía a su afirmación.** El primer
+  contraejemplo de §705 añadía **líneas en blanco** e imprimía **VERIFICADO** mirando sólo
+  `len(set(huellas)) == 1`. **Pero las líneas en blanco colapsan en LAS DOS funciones**, así que `cuerpo_b`
+  tampoco cambiaba y el contraejemplo **no distinguía nada**. ⇒ Rehecho con **espacio intra-línea** y la
+  condición exige **las dos cosas**: 4 `cuerpo_b` distintos **y** 1 sola huella. **La rama que falló está en
+  el autotest** para que no vuelva en silencio.
+- **`92-D3`** — 🥇 **EL QUE VALE: dos predicciones selladas se rompieron contra un denominador de DOS.**
+  El primer punto de la serie del catálogo es el commit semilla, con **2 fichas**, y `1/2 = 50 %`.
+  `92-P1(b)` y `92-P2` comparaban *«el primer punto contra `HEAD`»* **sin declarar un denominador mínimo**,
+  y las dos cayeron por eso y no por el mundo. 🔑 **Lo que lo hizo visible fue la obligación 104 —la que esta
+  pasada estrenó—, porque el instrumento imprimió `1/2 = 50,00 %` en vez de `50 %`.** ⇒ **Obligación 106.**
+- **`92-D4`** — **una hipótesis propia, plausible y falsa, descartada por medirla.** El denominador de
+  `transitous` oscila (3.360 → 2.445 → 3.244 fuentes) y **se supuso que la causa era `feeds/us-ca.json`**, el
+  JSON inválido que reportó la 91. **Medido: `us-ca.json` parsea en 33 de los 35 puntos y aporta ~59
+  fuentes.** La causa real es **`feeds/jp.json`, de 571 fuentes a 3 en 2025-10 y de vuelta a 670**.
+  🔑 **Nada la distinguió salvo medirla, y publicarla sin medir habría sido una causa inventada que encajaba.**
+- **`92-D5`** — **el puntero regional se escribió ESTIMADO y tres de nueve cifras estaban mal** (LATAM
+  11443 → **11436**, su cabecera 11406 → **11407**, `## Posicionamiento Globant` 15371 → **15333**, 38 líneas
+  de error). **Las cinco fronteras de ENTRADA se midieron y se heredaron perfectas; las de SALIDA se
+  estimaron.** ⇒ Corregido a lo medido **y declarado en el propio puntero**.
+- **`92-D6`** — 🥇🥇 **EL MÁS GRAVE: esta pasada estuvo a punto de publicar como hallazgos TRES repositorios
+  que ya estaban en esta KB**, uno de ellos con **8 filas en `agents/top.md` y 15 en `intel/market.md`**, y
+  al que **la propia 91 ya llamaba *«el agente de viaje abierto más estrellado que esta KB ha medido»***.
+  **La sonda de virginidad no lo podía cazar: mide si el PLANO es virgen, no si un HALLAZGO es nuevo**, y los
+  nombres de los repositorios no se conocen hasta después de buscar. **Lo cazó el chequeo 6 de la puerta** —
+  🔴 **y lo comunicó como un no-evento**: imprimió *«slugs de GitHub NUEVOS publicados por esta pasada: 0»*,
+  que se lee como «nada que verificar». ⇒ **Chequeo 6 reescrito para imprimir LOS DOS recuentos y levantar un
+  aviso explícito.** 📌 **Un instrumento que acierta y lo cuenta como si no hubiera pasado nada está a medio
+  hacer, y esta pasada es la prueba.**
+- **`92-D7`** — **esta KB tiene MÁS DE UNA función de huella en circulación y ninguna fila dice cuál usó.**
+  Tres ficheros re-leídos esta pasada coinciden **al byte** con lo que midió la 91 (1.070 · 1.072 · 1.069 B) y
+  **ninguna de sus seis huellas coincide** (`f55627ee87d8`/`f455e1c24f7d`, `eaf9b7a559ea`/`71495ea822f5`,
+  `111765219511`/`d237e265f50a`). **Sumado a §705, donde la función de la 90 reproduce `09ac4fdb5ce9` sobre
+  el fichero que la 91 midió como `a87b08d6b67d`, son al menos TRES funciones distintas.** ⇒ **Una huella sin
+  el NOMBRE de su función no es comparable con ninguna otra, y esta KB lleva muchas pasadas comparándolas.**
+
+- **`92-D8`** — **el sobre declaró «45 familias verdes» de su propia sonda y son 47** (12 + 7 + 6 + 5 + 9 + 4
+  + 4). **Un recuento a mano de algo que el propio instrumento imprime.** ⇒ **El sello NO se anota** (regla
+  vigente); la corrección vive aquí. 📌 **Trivial en consecuencia y no en clase: es la misma familia que
+  `92-D5` —una cifra estimada donde había una cifra medida— y van dos en una pasada.**
+
+### 🔴 DEUDAS Y LÍMITES, DECLARADOS
+
+- 🔴 **DEUDA DE FUENTE PRIMARIA: DECIMONOVENA PASADA.** Los cinco dominios del plano más los tres padrones de
+  `G91-6` — **ocho de ocho** — siguen `connect_rejected` **403**, con control positivo en **200**.
+  **Y las 327 páginas de términos siguen sin leerse: ahora se sabe que cubren 887 de las 1.034 fichas
+  rellenas (85,8 %)**, que es peor que medirlo en fichas sueltas (`G92-2`).
+- 🔴 **DEUDA DE EJECUCIÓN: VIGESIMOQUINTA PASADA.** No se prometió y no se intentó.
+- 🔴 **LÍMITE DE MÉTODO DECLARADO: la serie cubre `schedule` y NO cubre la licencia de `gtfs/realtime` ni de
+  `gbfs`** (`G92-3`). **El 30,2 % del catálogo tiene su propio campo y esta pasada no lo midió.**
+- 🔴 **`gmilano/travel-kb` SIGUE SIN LICENCIA PROPIA, TRIGÉSIMA PASADA.** **Y esta pasada lo agrava de la
+  peor manera posible: acaba de publicar que el campo de licencia del catálogo mundial lleva 57 puntos
+  mensuales a cero y de convertir eso en el argumento central de una propuesta comercial.** **Este
+  repositorio publica ~24.000 filas de tabla bajo ninguna concesión.** **Bloqueo nombrado, decisión del
+  propietario.**
+
+🎯 **NOMINACIÓN PARA LA PASADA 93 — ¿ES UN FALLO DE DISEÑO O UN FALLO DE RELLENO? EL ESQUEMA DECIDE QUÉ SE
+PUEDE ARREGLAR CON UN PR.**
+
+**Por qué ésta, y la nomina el hueco `G92-7`, que es el más accionable que deja esta pasada.** §701 mide
+**0 identificadores SPDX en 57 puntos mensuales** y §702 mide **el suelo norteamericano plano durante cinco
+años**. 🔴 **Pero esta pasada midió EL DATO y no miró EL ESQUEMA, y de eso dependen dos encargos
+completamente distintos:**
+
+| | **mundo A — fallo de DISEÑO** | **mundo B — fallo de RELLENO** |
+|---|---|---|
+| qué pasa | el esquema **no valida ni pide** SPDX; `urls.license` es un campo de texto libre | el esquema **sí** admite/valida SPDX y nadie lo usa |
+| qué se hace | 🥇 **un PR al esquema y a la guía de contribución** | **convencer a 327 proveedores, uno a uno** |
+| coste | **días** | **años, o nunca** |
+
+**Pregunta falsable: ¿define el esquema del catálogo (`schemas/*.json`) algún formato, validación o
+enumeración para el campo de licencia — y si no lo define, lo definió ALGUNA VEZ en los 57 puntos de la
+serie?**
+
+Candidatos que esta pasada deja **medidos y nombrados, no supuestos**: **(a)** 🥇 **los propios
+`schemas/*.json` del catálogo, que ya están en el clon y tienen historia git — `git log` sobre ellos contesta
+las dos mitades de la pregunta sin una sola llamada de red**; **(b)** **`CONTRIBUTING.md` del mismo
+repositorio, también con historia**, que dice qué se le pide a quien aporta una ficha; **(c)** **el esquema de
+`transitous`, que SÍ consigue 1.514/4.315 = 35,09 % — el contraste entre dos esquemas con resultados opuestos
+es la comparación más limpia del plano**; **(d)** **`G92-1`, por qué `au-nsw` declara 131/131 y Japón 3/670**:
+si la causa fuera el esquema, Australia y Japón tendrían el mismo resultado, **así que la respuesta está en
+el proceso de aportación y no en el formato** — y eso es comprobable.
+
+⚠️ **Virginidad: MÍDASE CONTRA `git show HEAD:` CON `pasada92_sonda_virginidad.py`, que ya trae
+`proporcion()` (obligación 104), `count_token` (97) y `conjuncion_en_expresion` (95).** 🔴 **La tabla de
+sondas se deja DELIBERADAMENTE SIN MEDIR.**
+🔴 **Y una advertencia que esta pasada compró cara (`92-D6`): LA SONDA DE VIRGINIDAD NO PROTEGE DE PUBLICAR
+UN HALLAZGO VIEJO, porque mide el plano y no los nombres. Antes de escribir «nuevo» sobre cualquier
+repositorio, córrase el chequeo 6 de la puerta.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** lo heredado de la 74–91, **y nuevo de la 92: la serie entera del
+  catálogo (57 puntos, 0 SPDX, ALGO 22,96 %→39,02 %, RESOLUBLE 2,62 %→5,55 %)**, **las cuatro series
+  regionales (NA +0,15 pp · EMEA +3,14 con máximo 13,92 % en 2024-08 · APAC +9,25 · LATAM +2,86)**, **la
+  serie de `transitous` (35 puntos, 4,35 %→35,09 %)**, **el commit `c490a518` (+591/1.514 = 39,0 %)**,
+  **`feeds/fr.json` 985/1.080 = 91,2 % y 65,1 % del total**, **`feeds/jp.json` 3/670**, **la adopción de REUSE
+  el 2024-02-10 por `.reuse/dep5`**, **`entur/osm-to-netex` EUPL-1.2 (13.793 B fichero, 13.768 B `cuerpo_b`,
+  `09ac4fdb5ce9` con la función de la 90)**, **las 54 ausencias de `location` en `gtfs/realtime`**, y **los
+  tres MIT re-verificados al byte (1.070 · 1.072 · 1.069 B)**.
+- **SATURADOS, no extraer más del nombre:** los heredados, **las CUATRO consultas REGIONALES (NOVENA pasada
+  consecutiva a cero)**, y 🔴 **NUEVO Y GRAVE: las CUATRO consultas GLOBALES, que a la tercera pasada de
+  «reapertura» devuelven CERO repositorios nuevos.** **La reapertura que declaró la 90 se da por cerrada.**
+- ✅ **SIGUE PRODUCIENDO, y es el canal que esta pasada estrena: LA HISTORIA GIT DE LOS ARTEFACTOS YA
+  CONOCIDOS.** **Dos clones dieron 92 puntos de muestreo, cinco hallazgos y tres defectos.** 🔑 **Cuando las
+  ocho consultas se agotan, el eje que queda no es BUSCAR MÁS ARTEFACTOS: es MEDIR EN EL TIEMPO LOS QUE YA
+  HAY.**
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G92-1` a `G92-7` en `intel/market.md`. 🥇 **`G92-7` es la nominación.**
+  🔴 **`G92-4` —dos copias de las tablas de licencia— se arregla con UNA LÍNEA y se nomina aparte.**

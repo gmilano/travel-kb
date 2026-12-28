@@ -6817,3 +6817,38 @@ del README, (3) el campo del índice y (4) el título con alcance recortado (*«
 KB ha barrido 12, 15, 26, 40, 41 y 45 grafías **todas en la raíz**. **No era un problema de cuántas: era de
 DÓNDE.** 📌 **Y el error cayó en la dirección más cara: archivar como «sin permiso» el artefacto del plano
 que mejor documenta los permisos ajenos.**
+
+## Pasada 92 — los cimientos medidos EN EL TIEMPO: lo que la historia git dice y una fotografía no (2026-12-28)
+
+**Los dos artefactos que sostienen el plano de datos del transporte público mundial son repositorios git, y
+por tanto su historia es un cimiento tan medible como su contenido.** Esta pasada los clona y los recorre mes
+a mes. 🔑 **Es la primera vez en 92 pasadas que esta KB mide el EJE DEL TIEMPO de un cimiento: la sonda de
+virginidad encontró `historia del campo`, `evolucion temporal`, `time series` y `tendencia de concesion` a
+CERO con el control positivo `pasada` a 4.719.**
+
+| repo | concesión DEL CONTENEDOR, leída al cuerpo | ★ | fichas / fuentes hoy | lo que la SERIE añade |
+|---|---|---:|---:|---|
+| [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs) | **Apache-2.0** (11.357 B, `175792518e4a`) — **clase SOFTWARE** (el contenedor; sus filas son otra cosa) | 358 | **3.795** (2.650 `schedule` + 1.145 `realtime`) | **57 puntos mensuales, 2022-02→2026-12. CERO identificadores SPDX en los 57.** El campo con algún valor sube de **298/1.298 = 22,96 %** a **1.034/2.650 = 39,02 %**; lo RESOLUBLE sólo de **34/1.298 = 2,62 %** a **147/2.650 = 5,55 %** |
+| [public-transport/transitous](https://github.com/public-transport/transitous) | **CC0-1.0** (7.048 B) **/ MIT** (1.078 B) **/ AGPL-3.0-or-later** (34.020 B), vía **`REUSE.toml`** (canal 2, obligación 101) — **clase MIXTA: los `feeds/**.json` bajo CC0-1.0, licencia de BASE DE DATOS; el código bajo SOFTWARE** | 794 | **4.315** fuentes en **170** ficheros | **35 puntos mensuales. REUSE desde `.reuse/dep5` el 2024-02-10 — SEIS DÍAS tras el commit inicial.** Cobertura de **8/184 = 4,35 %** a **1.514/4.315 = 35,09 %** |
+| [entur/osm-to-netex](https://github.com/entur/osm-to-netex) | **EUPL-1.2** (`LICENSE.txt` 13.793 B, `cuerpo_b` **13.768 B**, huella de la 90 `09ac4fdb5ce9`) — **clase SOFTWARE** | 2 | — | 🔴 **Cierra `G91-7`, y de paso CORRIGE §699: ver §705** |
+
+### 🔴 El cimiento estructural de la pasada: **el suelo norteamericano es una línea plana, no una fotografía**
+
+| región | RESOLUBLE 2022-03 | RESOLUBLE 2026-12 | delta en 58 meses |
+|---|---|---|---|
+| **North America** | **5/865 = 0,58 %** | **10/1.381 = 0,72 %** | 🔴🔴 **+0,15 pp — CINCO permisos en CINCO AÑOS** |
+| EMEA | 26/329 = 7,90 % | 115/1.041 = 11,05 % | +3,14 pp, **con máximo intermedio de 13,92 % en 2024-08** |
+| **APAC** | 3/88 = 3,41 % | **20/158 = 12,66 %** | ✅ **+9,25 pp — el único movimiento real** |
+| LATAM | 0/15 = 0,00 % | 2/70 = 2,86 % | +2,86 pp, **de CERO a DOS** |
+
+📌 **Todas las proporciones llevan su denominador pegado por obligación 104, y es la primera pasada en que
+esa obligación es código y no intención: sin denominador, «APAC lidera» y «EMEA concede» son titulares, y la
+CAÍDA de EMEA es invisible.**
+
+### Un cimiento que NUNCA existió, y eso es un diseño (cierra `91-D4`)
+
+**El subcatálogo `catalogs/sources/gtfs/realtime/` no ha llevado `location` en NINGUNO de sus 54 puntos de
+muestreo**, de 2022-05 (449 fichas) a 2026-12 (**1.145 fichas**). ⇒ **El 30,2 % no regionalizable del catálogo
+no es una pérdida ni una omisión del instrumento: es cómo está hecho el subcatálogo de tiempo real.**
+🔑 **Y eso cambia la respuesta: no se arregla esperando a que lo rellenen, se arregla aportando el campo —
+que es un PR contra un esquema, no una negociación con 327 proveedores.**

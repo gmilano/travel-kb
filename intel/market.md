@@ -3751,6 +3751,39 @@ licenciar datos de transporte público de forma abierta. **El `49 U.S.C. 5335(a)
 REPORTAR al NTD, no a CONCEDER** — y esta pasada mide la consecuencia: **se publica y no se concede, 1.089
 veces sin siquiera la clave.** ⇒ **La obligación de reportar produce DATO y no produce PERMISO, que es la
 misma forma que §691 midió en el esquema europeo, una capa más abajo.**
+
+### Añadido pasada 92 (2026-12-28) — North America:
+
+🥇🥇🥇 **EL SUELO MUNDIAL DE CONCESIÓN DE DATOS NO ES UNA FOTOGRAFÍA: ES UNA LÍNEA PLANA DE CINCO AÑOS.**
+La pasada 91 midió **10 de 1.381 fichas (0,72 %)** y lo llamó el suelo del planeta. Esta pasada le pone el eje
+del tiempo, con **57 puntos mensuales** del repositorio git del catálogo mundial:
+
+| punto | fichas norteamericanas | con licencia RESOLUBLE | proporción |
+|---|---:|---:|---|
+| 2022-03 | 865 | 5 | **5/865 = 0,58 %** |
+| 2024-08 | 964 | 6 | 6/964 = 0,62 % |
+| 2026-12 | **1.381** | **10** | **10/1.381 = 0,72 %** |
+
+🔴 **CINCO permisos legibles nuevos en CINCO AÑOS, mientras se añadían 516 fichas.** **+0,15 puntos
+porcentuales en 58 meses.** ⇒ **No es desidia coyuntural ni un retraso que se vaya a corregir: es el estado
+estacionario del plano.** 📌 **`G91-1` ya nombró la causa estructural y la serie la confirma: ninguna norma
+de EE. UU. obliga a CONCEDER datos de transporte, sólo a reportarlos. Sin obligación de conceder, cinco años
+no mueven la aguja.**
+
+**CONSECUENCIA DIRECTA PARA UNA PROPUESTA NORTEAMERICANA, y es la más accionable de la región:** la
+diligencia de permisos **es una línea FIJA del presupuesto, no un riesgo que se gestione**. **No se amortiza
+esperando**, porque la serie dice que el campo no se va a llenar. 🔑 **Y eso, dicho con cinco años de datos
+delante, es un argumento de venta: el cliente que lo presupuesta una vez deja de pagarlo cada trimestre.**
+
+**Mercado y adopción de la región, con su salvedad:** Deloitte sitúa el uso de IA generativa en planificación
+**triplicado 2023→2025**; Skift mantiene las reservas referidas por IA **por debajo del 1–2 %** del volumen en
+los mayores actores; de The Phocuswright Conference 2026 sale la previsión de **15–50 % de billetes aéreos en
+dos años** (**previsión, no medición**), y **Google pasó la reserva agéntica de hotel a pruebas en vivo en
+EE. UU. en agosto de 2026**. **La Casa Blanca publicó recomendaciones legislativas para un marco federal de
+IA en marzo de 2026**, que empujan hacia un estándar único. ⚠️ **No se encontró ninguna norma estadounidense
+que obligue a conceder datos de transporte — `G91-1` sigue abierto y la serie de esta pasada es su mejor
+evidencia.**
+
 ### EMEA
 
 #### Añadido pasada 77 (2026-12-18) — la región tiene a la vez al ADVERSARIO y al ECOSISTEMA, y el emisor de la norma escondió la norma
@@ -7744,6 +7777,43 @@ hotelero: **privacidad y seguridad 46 %, coste 42 %, integración con sistemas h
 🔴 **HUECO `G91-2`:** no se localizó una fuente primaria que explique **cómo se aplica el Reglamento de IA
 europeo a la reserva de viaje en concreto**. Todo lo encontrado es prensa sectorial. **Antes de comprometer
 una obligación de cumplimiento con un cliente hay que leer el texto, no la cobertura.** **[sin verificar]**
+
+### Añadido pasada 92 (2026-12-28) — EMEA:
+
+🥇🥇 **LA REGIÓN QUE CONCEDE ESTÁ AÑADIENDO FICHAS MÁS DEPRISA QUE PERMISOS, Y EN PROPORCIÓN VA PEOR QUE HACE
+DOS AÑOS.** Es el hallazgo que sólo aparece con el eje del tiempo **y con el denominador pegado**:
+
+| punto | fichas EMEA | con licencia RESOLUBLE | proporción |
+|---|---:|---:|---|
+| 2022-03 | 329 | 26 | 26/329 = 7,90 % |
+| **2024-08** | 503 | 70 | **70/503 = 13,92 % ← MÁXIMO de la serie** |
+| 2026-12 | **1.041** | **115** | **115/1.041 = 11,05 %** |
+
+🔴 **En veintiocho meses: +45 permisos legibles (+64 %) y +538 fichas (+107 %).** ⇒ **El recuento SUBE y la
+proporción CAE.** 📌 **«EMEA concede más que nadie» es verdad —115 de las 147 concesiones legibles del
+mundo— y OCULTA esto. La frase que un contrato necesita es la proporción, porque lo que se integra es el
+catálogo entero, no los permisos sueltos.**
+
+🥇 **Y EL MOTOR DE LA REGIÓN TIENE NOMBRE, COMMIT Y FECHA.** En el agregador `public-transport/transitous`
+(794★, otro dueño y otro método — obligación 105), el commit ***«Add licenses + regenerate FR (#1064)»*** del
+**2025-04-14** aportó **+591 fuentes con `spdx-identifier` de una sola vez**, el **39,0 %** de las **1.514**
+que existen hoy. **Y `feeds/fr.json` trae hoy 985 de 1.080 fuentes declaradas (91,2 %)** ⇒ **985 de 1.514, el
+65,1 % de todas las declaraciones legibles del agregador, son de UN SOLO PAÍS.**
+🔑 **Esto cierra el círculo con §696: `etalab-2.0` es la familia más declarada del planeta (695 fuentes)
+porque UN Estado rellenó SU fichero, y ahora se puede fechar el día en que lo hizo.**
+
+**Corrección de registro de la región:** la adopción de REUSE del agregador es del **2024-02-10**
+(`.reuse/dep5`), **no del 2025-02-07** (`REUSE.toml`, cuyo commit dice *«Fix reuse compliance»* y es una
+MIGRACIÓN). **Fue conforme seis días después de su commit inicial.**
+
+**Mercado y regulación, con su salvedad:** Marriott Bonvoy (**>22.000 adultos, 11 mercados**) da **más del
+50 %** de viajeros EMEA que ya han usado IA para planificar y **>70 %** entre 18–24, con **29 % en 55–64
+frente al 18 % de 2024**; las startups europeas del vertical levantaron **158 M$ en 9M-2026**; barreras
+declaradas por hoteleros: **privacidad 46 %, coste 42 %, integración con sistemas heredados 40 %**. El
+**Reglamento de IA europeo** sigue siendo el marco, con la aplicación plena citada como inminente. ⚠️
+**`G91-2` SIGUE ABIERTO: no se encontró fuente primaria sobre cómo aplica ese Reglamento a la reserva de
+viaje, y una obligación de cumplimiento no se compromete desde prensa sectorial.**
+
 ### APAC
 
 #### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
@@ -11333,6 +11403,36 @@ sancionó a **Trip.com Group por infracción de la ley antimonopolio, con una pe
 consta que la IA formara parte del caso, y así se escribe.**
 🔴 **HUECO `G91-3`:** no se localizó ninguna norma APAC específica de IA aplicada al viaje (Singapur, Japón,
 India). **Se buscó y no apareció; se escribe en vez de omitirse.**
+
+### Añadido pasada 92 (2026-12-28) — APAC:
+
+✅ **LA ÚNICA REGIÓN DEL MUNDO QUE MEJORA DE VERDAD, Y SE PUEDE FECHAR — CON SU DENOMINADOR PEGADO.**
+
+| punto | fichas APAC | con licencia RESOLUBLE | proporción |
+|---|---:|---:|---|
+| 2022-03 | 88 | 3 | 3/88 = 3,41 % |
+| 2025-06 | 107 | 13 | 13/107 = 12,15 % |
+| 2026-12 | **158** | **20** | **20/158 = 12,66 %** |
+
+**+9,25 puntos porcentuales en 58 meses: el único movimiento real de las cuatro regiones**, contra +3,14 de
+EMEA, +2,86 de LATAM y **+0,15 de North America**. ⚠️ **Y sobre el MENOR denominador de las cuatro: 158
+fichas frente a 1.381 de North America. Un liderazgo sobre 158 no es un liderazgo sobre 1.381, y se dice en
+vez de titularlo** (obligación 104).
+🔑 **El motor sigue siendo el que localizó la 91 — Australia, `au-nsw` 131/131 = 100 % — y el contrapeso
+también: Japón está a 3 de 670 en el agregador**, el mayor denominador regional con la menor declaración.
+📌 **La lectura para un encargo APAC: la región no es homogénea NI DE LEJOS. Un alcance australiano hereda el
+permiso hecho; un alcance japonés lo tiene todo por escribir, sobre 670 fuentes.**
+
+**Mercado y adopción:** Booking.com sitúa en **64 %** los viajeros APAC que usan IA al planificar o durante el
+viaje; Agoda (vía Web in Travel) en **casi 63 %** los que la usarían en su próximo viaje; **Expedia: 79 % de
+empresas APAC ya la usan y 97 % planean hacerlo**. Phocuswright describe las OTA chinas exportando su modelo
+—contenido, pagos, alianzas y reserva con IA— **a APAC primero**, y **Fliggy lanzó una skill `flyai`** para
+que los desarrolladores empotren reserva en agentes: **esta pasada la encontró, la verificó MIT al cuerpo
+(1.070 B, `f455e1c24f7d`) y la publicó con 1.320★**.
+⚠️ **El único elemento regulatorio localizable es que el regulador chino halló a Trip.com Group en
+infracción antimonopolio. `G91-3` SIGUE ABIERTO: cero normas APAC de IA aplicadas específicamente al viaje —
+se buscó en las cuatro consultas y no apareció.**
+
 ### LATAM
 
 #### Añadido pasada 77 (2026-12-18) — el PRIMER cero de LATAM de esta KB que se publica con su control PASADO en la misma frase
@@ -15192,6 +15292,44 @@ superapp con fidelización y personalización (PhocusWire, enero de 2026).
 
 🔴 **HUECO `G91-5`:** **cero** normas LATAM de IA aplicadas al viaje en los resultados. **Se buscó
 explícitamente; no apareció ninguna.** **Un hueco declarado es información; el silencio parece cobertura.**
+
+### Añadido pasada 92 (2026-12-28) — LATAM:
+
+**TERCERA DE CUATRO, NO ÚLTIMA — Y LA SERIE CONFIRMA QUE EL PROBLEMA ES LA COBERTURA, NO EL PERMISO.**
+
+| punto | fichas LATAM | con licencia RESOLUBLE | proporción |
+|---|---:|---:|---|
+| 2022-03 | 15 | **0** | **0/15 = 0,00 %** |
+| 2024-11 | 36 | 1 | 1/36 = 2,78 % |
+| 2026-12 | **70** | **2** | **2/70 = 2,86 %** |
+
+🔑 **La región pasó de CERO a DOS permisos legibles en cinco años, y de 15 a 70 fichas.** ⇒ **`G91-4` queda
+confirmado en el tiempo y no sólo en la fotografía: con 70 fichas de 3.795 (1,8 % del catálogo mundial), el
+cuello de botella de LATAM es que SUS FEEDS NO ESTÁN EN EL PADRÓN, no que estén sin conceder.**
+📌 **Y por eso LATAM (2,86 %) está POR ENCIMA de North America (0,72 %): no porque conceda más, sino porque
+su denominador es veinte veces menor.** ⚠️ **Dos proporciones no se comparan sin sus denominadores, y ésta es
+la fila donde más se nota: 2 de 70 contra 10 de 1.381.**
+
+🔴 **Y una advertencia de método que esta KB se debe a sí misma desde hace diez pasadas: con denominadores de
+15, 36 y 70, NINGUNA conclusión fina sobre LATAM se sostiene.** El primer punto de la serie regional LATAM
+—como el de EMEA y el de APAC— **es un HUECO, no un cero**: el commit semilla del catálogo tiene **dos
+fichas en total**. **Esto rompió dos predicciones selladas de esta pasada y se declara aquí porque es la
+región donde más daño haría repetirlo.**
+
+**Oportunidad, y es la misma de siempre con una cifra nueva encima:** **aportar fichas al padrón es un PR, no
+una negociación.** El subcatálogo de tiempo real **no ha llevado nunca el campo `location`** (54 de 54 puntos),
+así que **tampoco hay una deuda regional que saldar ahí: hay un campo que aportar**.
+
+**Mercado, con su salvedad declarada:** **~93,7 M$ → ~372,6 M$ (2024→2029)** para IA en turismo LATAM
+(MarketsandMarkets, **un solo proveedor, [sin verificar]**); **89 % de familiaridad con IA**, la mayor del
+mundo (**estudio patrocinado por Booking.com, el patrocinio se declara**); Skift describe la fuerte
+dependencia de la búsqueda como el terreno para una adopción rápida del descubrimiento con IA. **Actores
+públicos:** el ministerio de turismo de **Perú** integró un asistente de viaje con IA en `peru.travel`, y se
+cita una app estatal de **Chile** con asistente (**fecha de lanzamiento inconsistente entre fuentes, se
+declara**). **Rappi** empuja viaje con fidelización y personalización. ⚠️ **`G91-5` SIGUE ABIERTO: cero
+normas LATAM de IA aplicadas al viaje; la única referencia regulatoria que devuelven las consultas es el
+Reglamento europeo.**
+
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -20178,3 +20316,80 @@ cerrar: regiones `###` en **562 (NA) · 3754 (EMEA) · 7747 (APAC) · 11336 (LAT
 🔴 **El TOTAL se declara aparte y se asume que NO se heredará bien, porque lleva cuatro pasadas sin
 heredarse: al cerrar esta pasada el fichero tiene las líneas que imprime la puerta, no las que diga este
 puntero.** **Vuélvanse a medir las cinco de todos modos.**
+
+## Market size — addendum de la pasada 92 (la trayectoria, no la fotografía)
+
+**Esta pasada no añade cifras de mercado nuevas: añade la DERIVADA de las que ya había.** Las cifras de
+adopción de la 91 siguen vigentes y con su salvedad. Lo que cambia es que ahora hay una serie temporal del
+SUSTRATO, y dice algo que ninguna encuesta de adopción dice: **el sustrato de datos sobre el que se
+construiría todo eso no está mejorando donde más se compra.**
+
+| | adopción declarada (encuestas) | sustrato de datos (serie git, 57 puntos) |
+|---|---|---|
+| North America | gen-IA en planificación **triplicada 2023→2025** (Deloitte) | 🔴 **+0,15 pp en 58 meses — LÍNEA PLANA** (10/1.381) |
+| EMEA | **>50 %** de viajeros ya la han usado (Marriott, sobre 22.000 adultos en 11 mercados) | ⚠️ **proporción CAYENDO desde 2024-08** (13,92 % → 11,05 %) |
+| APAC | **79 %** de empresas ya la usan, **97 %** planean (Expedia) | ✅ **+9,25 pp, el único movimiento real** (20/158) |
+| LATAM | **89 %** de familiaridad, la mayor del mundo (patrocinado por Booking.com) | **de 0 a 2 permisos; el problema es COBERTURA** (70 fichas) |
+
+🔑 **La tijera de la pasada, y es un argumento de propuesta: la adopción sube en las cuatro regiones y el
+permiso legible sólo sube en una.** 📌 **Eso no frena los proyectos —se construye igual— pero sí determina
+QUIÉN PAGA LA DILIGENCIA y si se paga una vez o cada trimestre.**
+
+## Huecos declarados de la pasada 92
+
+| id | hueco | por qué importa |
+|---|---|---|
+| **`G92-1`** | 🥇🥇 **No se sabe POR QUÉ `au-nsw` declara 131/131 y Japón 3/670**: la serie mide el qué y el cuándo, no la causa | **es la única región que mejora y no se sabe qué hacer para repetirlo** |
+| **`G92-2`** | 🥇 **Las 327 páginas de términos de `G91-6` siguen sin leerse** y ahora se sabe que cubren **887 de 1.034 fichas rellenas (85,8 %)** | **la 91 lo midió en fichas; la 92 lo mide en PROPORCIÓN DE LO RELLENO, que es peor** |
+| **`G92-3`** | **No se midió la serie de los OTROS tipos de dato** (`gbfs`, `gtfs/realtime` en cuanto a licencia) | la serie sólo cubre `schedule`; el restante **1.145/3.795 = 30,2 %** tiene su propio campo sin medir |
+| **`G92-4`** | 🔴 **Hay DOS copias de las tablas de familias de licencia** (`pasada91_lector_concesion_datos.py` y `pasada92_lector.py`) | **pueden divergir en silencio; el arreglo es UNA LÍNEA y se nomina para la 93** |
+| **`G92-5`** | **El salto de `+458` fuentes de 2025-08→09 en `transitous` no se atribuyó a un commit** | se atribuyó el mayor (`+593`); el segundo quedó sin abrir |
+| **`G92-6`** | `G91-1` a `G91-5` **siguen abiertos**: ninguna norma de EE. UU. que obligue a CONCEDER, ninguna fuente primaria del Reglamento europeo aplicado a reserva, cero normas APAC y cero LATAM | **cinco huecos regulatorios heredados y re-buscados esta pasada sin resultado: se dice, no se calla** |
+| **`G92-7`** | 🥇🥇 **No se sabe si el campo `urls.license` del catálogo tiene VALIDACIÓN en el esquema** | **si el esquema no valida SPDX, el 0 % de 57 puntos es un fallo de DISEÑO y se arregla con un PR; si sí valida, es un fallo de RELLENO y hay que convencer a 327 proveedores. Son dos encargos distintos** |
+
+## Pasada 92 (2026-12-28) — lectura cruzada de regiones
+
+| región | lo que deja esta pasada |
+|---|---|
+| North America | 🥇🥇🥇 **el suelo no es un estado, es una CONSTANTE de cinco años**: 5/865 → 10/1.381, **+0,15 pp en 58 meses**. ⇒ **diligencia como línea fija del presupuesto** |
+| EMEA | 🥇🥇 **concede más que nadie y en proporción va PEOR que en 2024-08** (13,92 % → 11,05 % con el recuento subiendo de 70 a 115): **añade catálogo al doble de velocidad que permiso** |
+| APAC | ✅ **la única mejora real (+9,25 pp) y sobre el menor denominador (158)**; **Australia 131/131 frente a Japón 3/670: la región no es homogénea** |
+| LATAM | **de 0 a 2 permisos; está por encima de North America por tener un denominador veinte veces menor, no por conceder más**. `G91-4` confirmado en el tiempo |
+| **transversal** | 🥇 **un commit (`c490a518`, 2025-04-14) y un país (Francia, 985/1.080) son el 39 % y el 65 % de la concesión legible del agregador europeo**. **El precio de mover la serie es un PR** |
+
+### 🔧 Higiene de esta pasada
+
+✅ **QUINTA PASADA CONSECUTIVA CON DESFASE CERO EN LAS CUATRO FRONTERAS, Y LA PRIMERA QUE ACIERTA TAMBIÉN
+`## Posicionamiento Globant`: CINCO DE CINCO** (562 · 3754 · 7747 · 11336 · 15195, medidas dentro del
+insertador justo antes de escribir, contra lo declarado por el puntero de la 91). 🔑 **Y la causa del acierto
+es lo que la 91 cambió: dejó de declarar el TOTAL como heredable y declaró que no lo es.** ⇒ **§694 pasa de
+observación a práctica — se heredan las FRONTERAS, se re-mide el TOTAL.**
+📌 **El total antes de esta pasada era 20.181 líneas; el puntero de la 91 no lo declaró, y acertó al no
+hacerlo.**
+
+## Regional-insert pointer — pasada 93
+
+Las cuatro regiones de la pasada 92 están escritas **dentro** del bloque único
+`## Opportunities by region`, una `### Añadido pasada 92 (2026-12-28)` al final de cada `### <Región>`,
+insertadas **de abajo hacia arriba** por `compose/pasada92_insercion_regional.py`, que **mide las cinco
+fronteras en el fichero vivo antes de escribir y aborta si su propia cabecera ya existe**.
+
+| región | titular |
+|---|---|
+| North America | 🥇🥇🥇 **el suelo es una LÍNEA PLANA de cinco años: +0,15 pp** (5/865 → 10/1.381); `92-P2` cae aquí por las dos lecturas |
+| EMEA | 🥇🥇 **la proporción CAE desde 2024-08** (**70/503 = 13,92 %** → **115/1.041 = 11,05 %**) **mientras el recuento sube** (70 → 115); **Francia es el 65,1 % de las declaraciones del agregador** |
+| APAC | ✅ **la única mejora real: +9,25 pp**, sobre el **menor denominador (158)**; **Australia 131/131 vs Japón 3/670** |
+| LATAM | **de 0 a 2 permisos**; por encima de North America **por denominador, no por mérito**; `G91-4` confirmado en el tiempo |
+
+📌 Fronteras **tras** esta inserción y **tras todas las escrituras de la pasada**, medidas de nuevo al
+cerrar: regiones `###` en **562 (NA) · 3787 (EMEA) · 7817 (APAC) · 11436 (LATAM)**, cabeceras de la 92 en
+**3755 · 7781 · 11407 · 15296**, `## Posicionamiento Globant` en **15333**.
+🔴 **Y una corrección de este mismo puntero, declarada en vez de disimulada (`92-D5`):** estas nueve cifras
+se escribieron primero **ESTIMADAS** a partir del tamaño de los bloques insertados, y al medirlas **tres
+estaban mal** (LATAM 11443 → **11436**, su cabecera 11406 → **11407**, y `## Posicionamiento Globant`
+15371 → **15333**, un error de 38 líneas). **Las cinco fronteras de ENTRADA se heredaron perfectas y las de
+SALIDA se estimaron mal: la obligación 85 dice que la frontera se MIDE, y el puntero es exactamente donde
+esta pasada estuvo a punto de no medirla.**
+🔴 **El TOTAL se declara aparte y NO se hereda: al cerrar esta pasada el fichero tiene las líneas que imprime
+la puerta, no las que diga este puntero.** **Vuélvanse a medir las cinco de todos modos — el aviso ha
+acertado cinco veces.**

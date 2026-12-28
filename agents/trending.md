@@ -14,6 +14,57 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 92: **el campo lleva cinco años llenándose y cero años declarando** — 0 identificadores SPDX en 57 de 57 puntos mensuales, y las cuatro consultas globales devuelven **CERO repositorios nuevos**: los tres «hallazgos» YA ESTABAN AQUÍ
+
+**Plano: ¿está MEJORANDO la tercera concesión? medida en el TIEMPO, no en una fotografía.** Nominado por la
+91 (§700). Las cuatro **REGIONALES**: **cero repositorios por NOVENA pasada consecutiva** (devolvieron prensa
+sectorial —Skift, Phocuswright, Deloitte, Expedia, Booking.com, Marriott—, útil para `intel/`, inútil para
+`agents/`).
+
+🔴🔴 **Y LAS CUATRO GLOBALES TAMBIÉN DAN CERO REPOSITORIOS NUEVOS, QUE ES LO CONTRARIO DE LO QUE ESTA SECCIÓN
+ESTUVO A PUNTO DE PUBLICAR (`92-D6`).** Las consultas devolvieron cuatro candidatos; **tres ya estaban en esta
+KB** —`alibaba-flyai/flyai-skill` aparece **8 veces en `agents/top.md` y 15 en `intel/market.md`**, y la 91
+ya lo llamaba *«el agente de viaje abierto más estrellado que esta KB ha medido»*— **y el cuarto NO EXISTE O
+ES PRIVADO**. ⇒ **La reapertura global que la 90 declaró se ACABA AQUÍ: tercera pasada consecutiva
+produciendo, y esta vez lo producido ya era nuestro.**
+📌 **Lo que SÍ aporta esta re-lectura se dice abajo, y no es un descubrimiento: es una CORROBORACIÓN de bytes
+y una DIVERGENCIA DE HUELLAS que vale más que el hallazgo que no hubo.**
+
+**RE-LECTURA AL CUERPO DE TRES REPOSITORIOS QUE ESTA KB YA TENÍA, con lo que esta pasada añade y lo que no:**
+
+| repo (**ya en la KB**) | bytes que midió la KB | bytes que mide esta pasada | huella de la KB | huella de esta pasada | ★ antes → ahora |
+|---|---:|---:|---|---|---|
+| [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | **MIT** 1.070 B | ✅ **MIT** 1.070 B (`cuerpo_b` 1.065 B) | `f55627ee87d8` | 🔴 `f455e1c24f7d` | 1.317★ → **1.320★** |
+| [zero-to-mastery/travel-guide](https://github.com/zero-to-mastery/travel-guide) | **MIT** 1.072 B | ✅ **MIT** 1.072 B (`cuerpo_b` 1.067 B) | `eaf9b7a559ea` | 🔴 `71495ea822f5` | 120★ → **120★** |
+| [VirajMishra1/wander-agent](https://github.com/VirajMishra1/wander-agent) | **MIT** 1.069 B | ✅ **MIT** 1.069 B (`cuerpo_b` 1.064 B) | `111765219511` | 🔴 `d237e265f50a` | 10★ → **11★** |
+| `pydevcasts/travelai` | — | — | — | — | 🔴 **NO EXISTE O ES PRIVADO**, en **DOS canales** (`search/repositories` HTTP 422 **y** `git clone` pidiendo credenciales). **Obligación 78: el índice solo no sostiene una ausencia.** |
+
+🔑 **LOS BYTES COINCIDEN EN LOS TRES, AL BYTE, Y LAS HUELLAS NO COINCIDEN EN NINGUNO.** Mismos ficheros,
+mismos tamaños, **seis huellas distintas para tres ficheros**. ⇒ **Esta KB tiene MÁS DE UNA función de huella
+en circulación y ninguna fila dice cuál usó.** 📌 **Eso convierte §705 de anécdota en sistema: allí la
+discrepancia era entre la 90 y la 91 sobre un fichero; aquí son tres ficheros y dos funciones más.**
+⇒ 🥇 **CONSECUENCIA OPERATIVA: una huella publicada sin el NOMBRE DE SU FUNCIÓN no es comparable con
+ninguna otra, y esta KB lleva muchas pasadas comparándolas.** **Nominado para la 93.**
+⚠️ **Canal 2 de la obligación 101 (`REUSE.toml` / `.reuse/dep5` / `LICENSES/`) sondeado en los tres: NINGUNO
+lo usa. El canal se sondeó y dio cero; no es una omisión.**
+
+🔴 **`92-D6`, Y ES EL DEFECTO QUE MÁS VALE DE ESTA PASADA: ESTA SECCIÓN ESTUVO ESCRITA, EN ESTE MISMO
+FICHERO, AFIRMANDO QUE `flyai-skill` «NO ESTABA EN ESTA KB».** Lo que la paró **no fue la sonda de
+virginidad** —que mide si el PLANO es virgen, no si un HALLAZGO es nuevo— **sino el chequeo 6 de la puerta**,
+que verifica que todo slug publicado exista. 🔑 **Y el chequeo lo dijo de la peor manera posible: imprimió
+*«slugs de GitHub NUEVOS publicados por esta pasada: 0»*, que se lee como «no hay nada que verificar» cuando
+significaba «publicaste seis y los seis ya estaban».** ⇒ **Se arregló el chequeo para que distinga los dos
+casos** (ver `compose/pasada92_puerta.py`, chequeo 6). 📌 **Un instrumento que acierta y lo comunica como un
+no-evento es un instrumento a medio hacer.**
+
+🔴 **Y lo que el censo de agentes NO puede decir, dicho aquí porque sigue siendo verdad:**
+`alibaba-flyai/flyai-skill` concede **su código** bajo MIT. **No concede el inventario de Fliggy al que
+apunta**, que es un servicio externo con sus propios términos. ⇒ **La distinción de las tres concesiones
+(esquema / código / datos) una capa más arriba, y la pregunta de diligencia (obligación 94) se contesta: la
+interfaz apunta a Fliggy, el valor se lo queda Fliggy, y lo que el cliente puede usar legalmente es el
+PEGAMENTO, no el catálogo.**
+
+
 ## 2026-12-28 — pasada 91: **la tercera concesión no existe como concesión** — 0 de 3.795 fichas de feed llevan SPDX, y el agente de viaje MÁS adoptado del censo PROHÍBE el uso comercial
 
 **Plano: ¿qué licencia llevan los DATOS de un Punto de Acceso Nacional?** Nominado por la 90 (§695). Las
