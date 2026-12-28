@@ -18340,3 +18340,336 @@ volver a medirlas.**
 - 🔴 **`gmilano/travel-kb` SIGUE SIN LICENCIA PROPIA.** El repositorio publica decenas de miles de filas
   bajo ninguna concesión. **Bloqueo nombrado, decisión del propietario.** 📌 **Y esta pasada lo subraya: se
   ha pasado 88 pasadas auditando la concesión ajena fichero a fichero.**
+
+## 684. 🥇🥇 La pregunta que 88 pasadas dieron por supuesta, respondida: **LA OBLIGACIÓN NO ES NECESARIA**, y lo que ordena las celdas es **HACIA DÓNDE APUNTA LA INTERFAZ** — 2026-12-28, pasada 89
+
+La 88 cerró con el `Patrón 105` —*lo que fabrica ecosistema es la interfaz publicada*— **pero sus dos
+confirmaciones eran obligaciones legales**, de modo que el patrón seguía confundido con una variable que
+esta KB **nunca había puesto a prueba: que haga falta una obligación en absoluto**. El sobre `89` separó
+las variables manteniendo constantes la **armonización** y la **publicación**.
+
+**Respuesta a la pregunta heredada literal, medida por el mismo canal y con las filas leídas:**
+
+| plano | token | bruto | ≥10★ | ≥100★ | obligación legal |
+|---|---|---:|---:|---:|---|
+| **voluntario** | `gtfs` | **7.836** | **421** | **61** | **ninguna** — *de facto*, 2005, TriMet + un buscador |
+| **voluntario** | `gbfs` | 1.318 | 37 | 4 | ninguna |
+| **obligatorio europeo** | `netex` | 881 | 34 | 7 | **sí** — Rgto. Delegado (UE) 2017/1926, vía los PAN |
+| **obligatorio europeo** | `transmodel` | 39 | 2 | **0** | sí |
+| **voluntario, control negativo** | `opentravel` | 63 | 2 | 1 | ninguna |
+| **obligatorio, plano de la 88** | `2024/1028` | **6** | **0** | **0** | **sí** — transmisión mensual |
+
+🔑 **`89-P1(a)` ACIERTA, y por un margen que no necesita interpretación: 7.836 contra 6 en bruto, y
+421 contra 0 en el escalón de ≥10 estrellas.** La especificación **voluntaria** no produce *el mismo*
+ecosistema que la obligatoria: produce **tres órdenes de magnitud más**. ⇒ **La obligación no es
+necesaria.**
+
+### El mecanismo, que es lo que vale: la DIRECCIÓN DEL BENEFICIO
+
+**`89-P1(b)` ACIERTA.** Lo que ordena todas las celdas medidas en 89 pasadas **no es la obligatoriedad ni
+la publicación: es hacia dónde apunta la interfaz y quién se queda el valor.**
+
+| dirección de la interfaz | quién se beneficia del código | qué sale | caso medido |
+|---|---|---|---|
+| **HACIA ARRIBA, al regulador** | **sólo el obligado** | **pegamento de cumplimiento**: mínimo, privado, desechable | `2024/1028`: **28 artefactos diminutos, el mayor de 4★** (p88) |
+| **HACIA AFUERA, al público** | **tantos como aplicaciones** | **ecosistema de terceros** que capturan el valor | `gtfs`: **61 repos de ≥100★**, de los que **13 de los 20 primeros son del plano** |
+| **HACIA ADENTRO, a la contraparte comercial** | **un conjunto cerrado de integradores** | **integración privada, ecosistema público nulo** | 🥇 **`opentravel`: 7★ en su propio repositorio de especificaciones** |
+
+📌 **Y explica por qué «flujo» y «obligación» funcionaban como predictores sin ser la variable:** una
+obligación de flujo garantiza que **alguien construya un receptor**, pero ese receptor **mira al revés**.
+El flujo era un proxy de la interfaz; **la interfaz publicada era, a su vez, un proxy de esto.**
+
+🔴 **La tercera fila es nueva y es la que cierra el argumento**, porque es el caso que **ni la
+obligatoriedad ni la publicación pueden explicar**: OpenTravel es voluntaria *igual que GTFS*, armonizada
+*igual que GTFS* y descargable *igual que GTFS*, **y su ecosistema es 1.000 veces menor**. Lo único que
+difiere es **a quién sirve el mensaje**: GTFS lleva horarios **al viajero**; OpenTravel lleva mensajes
+**entre aerolínea, hotel y GDS**. Véase §685.
+
+## 685. 🥇🥇 OpenTravel: publicada, gratuita, recuperable… y **SIN CONCESIÓN**. «Publicada» se parte en **TRES** predicados, no en dos — 2026-12-28, pasada 89
+
+El sobre selló (`89-P3`) que OpenTravel tendría ecosistema de clase ≤10¹ **y que el mecanismo sería que su
+especificación NO ES LIBREMENTE RECUPERABLE** —membresía, registro, paquete—, de modo que *«publicada»* se
+partiría en **publicada** y **recuperable sin fricción**.
+
+**El tamaño ACIERTA. El mecanismo está REFUTADO. Y la refutación produce un mecanismo mejor.**
+
+- ✅ **Tamaño:** `OpenTravel/opentravel-specifications` tiene **7★** y `OpenTravel/OTM-DE` **22★** (*último
+  empujón 2020-11-23*, y su propia descripción dice *«Maintenance Release ONLY»*). Clase **10¹**, confirmada.
+- ❌ **Recuperabilidad:** la organización **no cobra por la especificación**. Su FAQ dice que **no hay coste
+  por descargar o implementar la mensajería OpenTravel**, y —lo que es más dirimente— **los esquemas están
+  en un repositorio público de GitHub**, empujado hace cinco días (**2026-12-23**). **No hay fricción de
+  recuperación que explicar.**
+- 🔑 **LO QUE SÍ SE MIDIÓ, Y NO ESTABA EN EL SOBRE: NO HAY CONCESIÓN.** `OpenTravel/opentravel-specifications`
+  y `OpenTravel/OTM-DE` salen **SIN CONCESIÓN en 20 grafías × 2 ramas = 40 sondas cada uno**, ausencia
+  **afirmable** por el mismo instrumento que leyó al cuerpo las 16 concesiones de esta pasada.
+- 🔴 **Y el CUARTO CANAL DE DECLARACIÓN lo dice con todas las letras.** El `README.md` del repositorio de
+  especificaciones, leído al cuerpo: ***«Public release of the source libraries requires explicit approval
+  from the OpenTravel Board and a Board-endorsed open-source license.»*** ⇒ **el modelo autorizado está
+  explícitamente RETENIDO, y la licencia abierta que lo liberaría se describe como algo que todavía no
+  existe.**
+
+⇒ **`Patrón 106`: «PUBLICADA» NO ES UN PREDICADO, SON TRES, Y EL TERCERO ES EL QUE MUERDE.**
+
+| predicado | pregunta | GTFS | GBFS | NeTEx | **OpenTravel** |
+|---|---|---|---|---|---|
+| **publicada** | ¿existe el documento? | ✅ | ✅ | ✅ | ✅ |
+| **recuperable** | ¿se baja sin fricción? | ✅ | ✅ | ✅ | ✅ |
+| **CONCEDIDA** | **¿hay un permiso que me deje actuar sobre ella?** | ✅ **Apache-2.0** | ✅ **CC-BY-3.0** | ✅ GPL-3.0 | 🔴 **NO: 40 sondas y un README que lo niega** |
+
+📌 **Es la distinción que un encargo necesita y que el `Patrón 105` confundía**: *gratis de leer* no es
+*permitido de implementar*. 🔑 **Y por obligación 82 se escribe como lo que es: NO HAY GRANT EN EL
+REPOSITORIO; la FAQ pública AFIRMA que implementar es libre. Son dos canales que dicen cosas distintas, y
+esta KB sólo puede leer uno de los dos al cuerpo.** ⚠️ **Para una propuesta: la mensajería OTA se usa en
+toda la industria, pero el permiso no está donde un auditor lo buscaría. Se pregunta antes de firmar.**
+
+## 686. 🆕 Serie de ruido #29 — **`gtfs` es una colisión de CUATRO VÍAS y `siri` no sirve para nada**: los dos tokens de la norma abierta, medidos por filas — 2026-12-28, pasada 89
+
+**Término nuevo de la serie, no medido por la 15, la 64, la 69 ni la 84–88: el vocabulario de la norma
+voluntaria.** Se publica con **precisión de página**, nunca con el ratio (obligación 11), y por obligación
+84 **una precisión baja autoriza a LEER LAS FILAS, no a descartar el token.**
+
+| token | total del índice | filas del plano | precisión de página | qué lo contamina |
+|---|---:|---|---|---|
+| `transmodel` | 39 | **6 de 10** | 🟢 limpio | metalurgia (*«TransModel 2.0»* de fases austenita-ferrita), `TransModeler` |
+| `gbfs` | 1.318 | **6 de 10** | 🟢 aceptable | **Granblue Fantasy** + **Greedy Best-First Search** *(la colisión de 4 vías de §519)* |
+| **`gtfs`** | **7.836** | **13 de 20** | 🔴 **6,5/10** | 🆕 **GTF = *Gene Transfer Format* (genómica), *Gradient Transfer Fusion* (fusión de imagen), *Golang Template Functions*** |
+| `opentravel` | 63 | 4 de 10 | 🔴 bajo | **`OpenTravelData` (OPTD), que es OTRA cosa y tiene 303★** |
+| `netex` | 881 | **3 de 10** | 🔴🔴 **inservible** | **`Pennyw0rth/NetExec`, pentest, 6.173★ — y CINCO repos más de su familia** |
+| **`siri`** | **25.550** | **0 de 10** | 🔴🔴🔴 **0/10** | **Apple Siri y HomeKit, las diez primeras filas** |
+
+🔑 **HALLAZGO 1: `gtfs` es una colisión de CUATRO VÍAS, exactamente la misma cardinalidad que `GBFS`.** Los
+contaminantes de la cabeza son **`NBISweden/AGAT` (587★), `agshumate/Liftoff` (566★), `gpertea/gffread`
+(508★) y `daler/gffutils` (322★)** —las cuatro de **genómica**, porque **GTF es el formato de transferencia
+de genes**—, más **fusión de imagen** y **`leekchan/gtf`, funciones de plantilla de Go**. 📌 **Los DOS
+tokens centrales del plano abierto de esta KB son colisiones de cuatro vías, y ninguno de los dos estaba
+censado como tal antes de esta pasada.**
+
+🔴 **HALLAZGO 2, Y ES EL QUE CUESTA DINERO: `netex` da 3 de 10 y el token de la NORMA EUROPEA OBLIGATORIA
+está colonizado por una herramienta de seguridad informática.** De los **7 repositorios de `netex` con
+≥100★**, **CINCO son `Pennyw0rth/NetExec` y su familia** (NetExec, NetExec-Lab, NetExec-Cheatsheet,
+NetExec-mcp, NetExec-Wiki) **y uno es `rodneyviana/netext`, una extensión de WinDbg.** ⇒ **Queda UNO del
+plano: `TransmodelEcosystem/NeTEx`.** 🔑 **Cualquier medición del ecosistema europeo hecha por el total de
+`netex` está inflada ~20 veces, y esta KB estuvo a punto de publicar 881 como si fuera el tamaño del
+ecosistema de la norma.**
+
+✅ **HALLAZGO 3: `siri` es el primer token de la serie con precisión CERO.** `cin` dio 0/10 en la 87 y
+`sdep` 1/10 en la 88; **`siri` da 0 de 10 sobre un total de 25.550**, que es el total más alto y la
+precisión más baja jamás medidos juntos aquí. ⇒ **Se retira como término de búsqueda: para SIRI se usa
+`transmodel` o el nombre largo.** **Pero por obligación 84 no se descarta el CONCEPTO: SIRI aparece dentro
+de `Spillgebees/Transmodel` y de `noi-techpark/transmodel-api`, los dos hallados por OTRO token.**
+
+## 687. Marcador del sobre `89` — **6 aciertos · 2 refutadas · 2 PARTIDAS**, y lo que más vale son las dos refutadas — 2026-12-28, pasada 89
+
+| pred. | veredicto | medido |
+|---|---|---|
+| `89-P1(a)` volumen voluntario ≫ obligatorio | ✅ **ACIERTO** | 7.836 vs 6 bruto; **421 vs 0** a ≥10★ |
+| `89-P1(b)` 🥇🥇 dirección del beneficio | ✅ **ACIERTO** | tres direcciones, tres resultados; OpenTravel es el caso dirimente |
+| `89-P2` el control de comparabilidad | ✅ **ACIERTO** | la clase sobrevive al mismo canal **y** al escalón de estrellas |
+| `89-P3` OpenTravel | 🟡 **PARTIDA** | **tamaño ACIERTA (10¹)**, **mecanismo REFUTADO** → sustituido por *CONCEDIDA* |
+| `89-P4` regional | ✅ **ACIERTO** (3 de 4 medibles) | NA y EMEA aciertan; APAC hueco declarado; LATAM medido |
+| `89-P5(a)` `siri` sucio / `netex` limpio | 🟡 **PARTIDA** | **`siri` 0 de 10** ✅ · **`netex` 3 de 10 — NO limpio** ❌ |
+| `89-P5(b)` `gtfs` ≥8/10 | ❌ **REFUTADA** | **13 de 20 = 6,5/10**: colisión de **CUATRO VÍAS** |
+| `89-P6` ningún emisor publica | ❌ **REFUTADA** | **`dbinfrago/openstation-docs`, Apache-2.0, 39★** |
+| `89-P7` rojo de instrumento | 🟡 **ACIERTO DE RESULTADO, FALLO DE MECANISMO** | **hubo 3 rojos**, pero de **`89-D7`** — y los DOS mecanismos sellados por nombre **no dispararon** |
+| `89-P8` deuda de fuente primaria | ✅ **ACIERTO** | **6 de 6 dominios a 403** `connect_rejected` |
+| `89-P9(a)` saturación regional | ✅ **ACIERTO** | **undécima consecutiva**: 0 repos nuevos publicables |
+| `89-P9(b)` globales con adyacencia | ✅ **ACIERTO** | 1 repo MIT verificado, **7★ y de adyacencia** |
+
+🔑 **Y LO QUE MÁS VALE DE ESTA PASADA SON LAS DOS REFUTADAS, NO LOS SEIS ACIERTOS.**
+- **`89-P6` cae, y al caer enseña lo que el acierto habría escondido:** `dbinfrago/openstation-docs`
+  (**Apache-2.0 leída al cuerpo, 11.041 B, huella `6fd8d5f09ee1`, 39★**) **la publica DB InfraGO, el gestor
+  de infraestructura ferroviaria del Estado alemán, y documenta su PROPIA API de estaciones.** A su lado,
+  **`napcore-tools/web-awesome_napcore_tools` (MIT, 8★)**, un catálogo público de herramientas de dato de
+  movilidad europeo. ⇒ 🔑 **El emisor SÍ programa — cuando la interfaz mira hacia afuera.** **Ocho pasadas
+  preguntando «¿publica el emisor?» contra padrones que miran al regulador dieron ocho ceros; la primera
+  pregunta contra una interfaz que mira al público da artefacto permisivo del propio Estado.** 📌 **La
+  pregunta nunca fue sobre el emisor: era sobre la dirección, y `89-P1(b)` lo predijo por el otro lado.**
+- **`89-P5(b)` cae y destapa una colisión de acrónimo que esta KB no tenía censada** (§688, `89-D1`).
+
+🔴 **Nota de honestidad sobre el marcador, por `88-D3`:** **6 de 10 no es un buen resultado aquí si se
+cuenta mal.** `89-P8` y `89-P9` aciertan por **undécima y decimosexta vez**: son **inventario, no
+descubrimiento**, y esta KB debería dejar de puntuarlas como si informaran algo. **El contenido real de la
+pasada está en `89-P1(b)`, en la mitad refutada de `89-P3` y en `89-P6`.**
+
+## 688. ✅ Higiene de la pasada 89 — **ocho defectos: dos en el propio sobre, y los DOS últimos los paró la PUERTA sobre texto ya escrito** — 2026-12-28, pasada 89
+
+- **`89-D0`** *(declarado ANTES de sellar, por eso sin número de pasada)* — **la columna portuguesa de la
+  tabla de idiomas NO es evidencia independiente cuando el cognado es idéntico tras plegar tildes.**
+  `voluntaria` **19/19** y `transporte público` **18/18** son **un solo recuento impreso dos veces**. La 88
+  no lo vio porque sus cuadrillas tenían grafías distintas (`transmisión`/`transmissão`). **Regla: si dos
+  agujas coinciden tras plegar, se marcan `⚠️` y cuentan como UNA.**
+- 🔴 **`89-D1` — LA CONCESIÓN DE LA MITAD DEL PLANO VOLUNTARIO SALIÓ `DESCONOCIDA`, Y EL MOTIVO ES UN
+  MARCADOR QUE SUPONE CONTIGÜIDAD.** `MobilityData/gbfs` —**la especificación misma del feed de
+  micromovilidad, 933★**— clasificó **DESCONOCIDA** con cuerpo de **19.300 B**. Leído: es **Creative
+  Commons Attribution 3.0 Unported**. La tabla `FAMILIAS` tenía `CC-BY-4.0` con el marcador
+  `"creative commons attribution 4.0"` **y ninguna entrada para la 3.0**. 🔑 **Pero añadir
+  `"creative commons attribution 3.0"` TAMPOCO habría funcionado: el cuerpo real empieza
+  `Creative Commons Legal Code` / `Attribution 3.0 Unported` — las tres palabras NUNCA aparecen
+  contiguas.** ⇒ **Es la familia de `87-D1`: un marcador que supone una redacción contigua falla con la
+  redacción real, y falla en silencio devolviendo `DESCONOCIDA`.** **Arreglo: marcadores
+  `["creative commons legal code", "attribution 3.0 unported"]`, que no suponen contigüidad.**
+- 🔴🔴 **`89-D2` — EL DEFECTO MÁS CARO DE LA PASADA ESTÁ EN EL SOBRE, Y VIOLA LA OBLIGACIÓN 76 QUE EL
+  PROPIO SOBRE CITA EN SU CABECERA.** `89-P5(a)` **afirmó dos cosas** —*`siri` sucio* **y** *`netex` y
+  `transmodel` pocos pero LIMPIOS*— **y su falsador sólo decía:** *«`siri` suelto resulta mayoritariamente
+  de transporte»*. **Medido: `netex` da 3 de 10 filas del plano** —el token está dominado por
+  **`Pennyw0rth/NetExec`, una herramienta de pentest con 6.173★**, más cinco repos de su misma familia—
+  **luego la segunda mitad de la afirmación es FALSA y el falsador no podía dispararse.** 📌 **La
+  obligación 76 estaba escrita, citada y desobedecida en el mismo documento. Se puntúa como REFUTADA la
+  mitad `netex` pese a que el falsador literal no se cumplió, porque puntuar por el falsador estrecho es
+  exactamente lo que hundió a `88-P6`.**
+- 🔴 **`89-D3` — UN PREDICADO AMBIGUO ES UN FALSADOR QUE NO PUEDE DISPARARSE LIMPIAMENTE.** `89-P6` selló
+  que ningún emisor publicaría artefacto *«que CONSUMA O IMPLEMENTE su propio padrón»*. **DB InfraGO
+  publica la DOCUMENTACIÓN de su propia API.** ¿Eso *implementa* el padrón? **Bajo la lectura estricta,
+  no: es la interfaz, no un consumidor de ella. Bajo la lectura natural, sí.** ⇒ **Se puntúa REFUTADA —la
+  lectura que más puede enseñar— y se declara que la redacción no permitía decidirlo.** **Obligación nueva:
+  un predicado de una predicción debe nombrar el ARTEFACTO, no una relación («consume», «implementa») que
+  admita dos lecturas.**
+- **`89-D4` — UN FILTRO QUE NO CAMBIA NINGÚN NÚMERO NO ES UN CONTROL.** `89-P2` selló el descuento de
+  **forks** como riesgo principal. Medido: `fork:false` da **exactamente el mismo total en los 7 tokens**
+  (`gtfs` 7.836 → 7.836). **El índice de GitHub ya excluye los forks**, luego el control sellado **medía
+  cero** y el riesgo real era otro —la **colisión de acrónimo**— que el sobre no nombró. 📌 **Un control
+  debe comprobarse contra un caso donde SE SEPA que cambia algo.**
+- **`89-D5` — UNA AFIRMACIÓN DE LICENCIA DE UN AGREGADOR CONTRA EL CUERPO: 1 A 0 PARA EL CUERPO.** Un
+  artículo de agregador describe `yealexchen/flyai` como *«fully open source under the MIT license»*.
+  **Medido: VIVO por `git ls-remote`, y SIN CONCESIÓN en 40 sondas.** **Y reproduce la firma de la 88:
+  `raw` responde 200 mientras `search/repositories` devuelve 422 para el mismo slug** (*el 422 idéntico del
+  índice, tercer caso*). ⇒ **No entra en ninguna tabla: la única licencia que esta KB publica es la que ha
+  leído.**
+- 🔴 **`89-D7` — LA PUERTA PARÓ TRES FILAS YA ESCRITAS, Y UNA PUBLICABA UNA LICENCIA QUE NADIE HABÍA
+  LEÍDO.** El **chequeo 7**, nuevo de esta pasada y escrito para hacer código de la obligación 87, exige que
+  **toda fila con URL de GitHub y familia de licencia lleve pegada la medida del CUERPO (bytes o huella) o
+  el marcador `SIN CONCESIÓN`.** En su primera ejecución dio **3 ROJOS de 24 filas**, todos en
+  `verticals/solutions.md`. 🔑 **El que importa: `hove-io/navitia` se publicó como `AGPL-3.0` tomándolo del
+  campo `license` del índice de GitHub —una afirmación de TERCERO— y NO se había leído.** Al leerlo resultó
+  **AGPL-3.0 de verdad** (cuerpo **33.447 B**, huella `9beab70a2fed`) **y apareció bajo la grafía
+  `COPYING`, no `LICENSE`** *(la lección de `89-D9` de `retail`, reproducida)*. 📌 **Un valor ACERTADO
+  publicado SIN EVIDENCIA sigue siendo un defecto, y es el más fácil de no ver precisamente porque el
+  número final es correcto.** ⇒ **Las tres filas llevan ya su cuerpo medido y la tabla dice por qué.**
+
+- ✅ **`89-D6` — CONTROL QUE PASA, Y SE DICE IGUAL.** El endurecimiento de `es_cabecera` (de
+  `startswith("#")` a `#{1,6}` + espacio) se escribió para cazar **falsos títulos** —un `#29` de serie de
+  ruido, un shebang— y **cazó CERO: 3.291 líneas contra 3.291**. **El defecto no existía en este corpus.**
+  **Se registra como control que pasa, no como defecto cazado**, porque la alternativa es que la pasada 90
+  lea el arreglo y suponga que arregló algo. **El autotest de 9 casos sí queda: fija la semántica para
+  cuando el corpus tenga esa línea.**
+
+- 🔴🔴 **`89-D8` — UNA RENUMERACIÓN POSICIONAL PISÓ LA LISTA DE LA PASADA 88, Y ES LA ÚNICA VIOLACIÓN
+  APPEND-ONLY DE ESTA PASADA.** Al insertar dos obligaciones nuevas hubo que renumerar de 7–12 a 9–14 la
+  lista de §689. Se hizo con `str.replace(viejo, nuevo, 1)` **buscando `"11. 🔧 LA HUELLA SE TOMA DEL
+  CUERPO…"`** — **y esa cadena aparece DOS veces en el fichero: en §683, que la escribió la pasada 88, y en
+  §689, que la escribe ésta.** `replace(..., 1)` toma **la primera**, que es la de la 88. ⇒ **Se renumeró
+  la lista de OTRA PASADA y la propia quedó intacta: exactamente el daño inverso al buscado, y en un corpus
+  que no borra nada.** 🔑 **No lo vio ninguna lectura: lo imprimió el chequeo 2 de la puerta como `línea
+  reescrita`, que es el control de append-only.** 📌 **La causa es que en un corpus acumulativo el texto de
+  una pasada ANTERIOR es un homógrafo del de la actual** —la misma enfermedad que las 4 de las 7
+  apariciones de `pasada 89` que eran de `retail`— **y la cura es la misma: no se direcciona por la
+  posición ni por el prefijo, se direcciona por una cadena que incluya lo que distingue a ESTA pasada**
+  (aquí, `(heredada 11, …por quinta`). **Arreglado: la lista de la 88 restaurada a 11–12 y la de la 89
+  renumerada a 13–14; la puerta vuelve a dar 0 avisos y 0 rojos.**
+
+🔑 **LECTURA DE LA HIGIENE: DOS DE LOS OCHO DEFECTOS (`89-D2`, `89-D3`) NO ESTÁN EN NINGÚN `.py` — ESTÁN EN
+LA REDACCIÓN DE LAS PREDICCIONES**, y los dos son de la misma enfermedad que `88-D3`: **una predicción cuyo
+falsador no cubre todo lo que la predicción afirma.** 📌 **La 88 creó la obligación 81 contra esto y esta
+pasada la implementó como tabla escrita de 10 filas… que auditó si cada predicción DISTINGUE DOS MUNDOS, y
+NO si su falsador cubre TODA la afirmación. La auditoría nueva no cubría el defecto viejo.**
+
+🔴 **Y `89-P7` MERECE SU PROPIO PÁRRAFO, PORQUE «ACERTAR» AQUÍ ES ENGAÑOSO.** El sobre predijo *al menos un
+rojo de instrumento* **y nombró los dos mecanismos posibles: (i) el puntero regional desfasado o (ii) la
+guarda de idempotencia.** **Hubo tres rojos ⇒ la predicción acierta de resultado. Pero NINGUNO de los dos
+mecanismos sellados disparó:** el puntero heredado salió **exacto** (desfase total **0**, primera vez en
+tres pasadas) y la guarda **funcionó** buscando la cabecera en vez del nombre de la pasada. **El rojo vino
+de un chequeo que el sobre no mencionó porque aún no existía cuando se selló.** 📌 **Sellar «habrá un rojo»
+es casi infalsable en una pasada que estrena instrumentos; lo que tenía contenido era el NOMBRE del
+mecanismo, y ahí la predicción falló 2 de 2.**
+
+## 689. Obligaciones de método que hereda la pasada 90 — 2026-12-28, pasada 89
+
+1. 🔧🔧🔧 **LA PREGUNTA DE DILIGENCIA ES «¿HACIA DÓNDE APUNTA LA INTERFAZ Y QUIÉN SE QUEDA EL VALOR?»**
+   (nueva, 86; `Patrón 105` corregido en §684). **Sustituye a la obligación 80**, que preguntaba sólo si la
+   interfaz estaba publicada. **Permanente.**
+2. 🔧🔧🔧 **«PUBLICADA» SE COMPRUEBA EN TRES PREDICADOS: PUBLICADA, RECUPERABLE y CONCEDIDA** (nueva, 87;
+   `Patrón 106`, §685). **Gratis de leer no es permitido de implementar.** **Permanente.**
+3. 🔧🔧🔧 **UN FALSADOR DEBE CUBRIR TODAS LAS CLÁUSULAS DE SU AFIRMACIÓN, NO SÓLO LA PRIMERA** (nueva, 88;
+   `89-D2`). **La obligación 76 existía y se desobedeció en el mismo documento que la cita.** ⇒ **Antes de
+   sellar: cuéntense las cláusulas de la afirmación y las del falsador, y que el número coincida.**
+   **Permanente.**
+4. 🔧🔧🔧 **UN PREDICADO DE UNA PREDICCIÓN NOMBRA EL ARTEFACTO, NO UNA RELACIÓN AMBIGUA** (nueva, 89;
+   `89-D3`: *«consuma o implemente»* admitió dos lecturas y la predicción no se pudo puntuar limpiamente).
+   **Permanente.**
+5. 🔧🔧 **UN MARCADOR DE FAMILIA NO SUPONE CONTIGÜIDAD** (nueva, 90; `89-D1`, familia de `87-D1`). **Se
+   verifica contra el cuerpo REAL de la licencia, no contra su nombre canónico.** **Permanente.**
+6. 🔧🔧 **UNA PREDICCIÓN DE ARNÉS SE PUNTÚA POR EL MECANISMO NOMBRADO, NO POR EL RECUENTO DE ROJOS**
+   (nueva, 92; `89-P7`: tres rojos y **0 de 2** mecanismos acertados). **Permanente.**
+7. 🔧🔧 **UN VALOR ACERTADO PUBLICADO SIN EVIDENCIA SIGUE SIENDO UN DEFECTO** (nueva, 93; `89-D7`:
+   `navitia` era AGPL-3.0 de verdad **y nadie lo había leído**). **El chequeo 7 de la puerta lo hace
+   cumplir EN CÓDIGO, no en prosa.** **Permanente.**
+8. 🔧🔧 **UN FILTRO QUE NO CAMBIA NINGÚN NÚMERO NO ES UN CONTROL** (nueva, 91; `89-D4`: `fork:false` dio el
+   mismo total en 7 de 7 tokens). **Permanente.**
+9. 🔧🔧 **EL AUTOTEST VA EN LA FUNCIÓN QUE SOSTIENE LAS CONCLUSIONES** (heredada 4 / obligación 83,
+   **cumplida y RENTABLE**: `es_cabecera` y `fold` estrenadas, 23 familias en tres funciones).
+   **Permanente.**
+10. 🔧🔧 **`search/repositories` NO PUEDE SOSTENER UNA AFIRMACIÓN DE AUSENCIA** (heredada 5 / obligación 78,
+   **cumplida y pagada otra vez**: `yealexchen/flyai` da **422 en el índice y VIVO en `ls-remote`**).
+   **Permanente.**
+11. 🔧🔧 **UNA PRECISIÓN DE PÁGINA BAJA AUTORIZA A LEER LAS FILAS, NO A DESCARTAR EL TOKEN** (heredada 6 /
+   obligación 84, **cumplida y decisiva**: `netex` da 3 de 10 **y una de esas tres es el estándar mismo**).
+   **Permanente.**
+12. 🔧🔧 **LA FRONTERA DE UN BLOQUE SE MIDE DENTRO DEL INSERTADOR, EN EL FICHERO VIVO** (heredada 7 /
+    obligación 85, **cumplida y VERIFICADA**: el puntero de la 88 declaró **562 · 3645 · 7490 · 10985** y la
+    medición en vivo dio **exactamente eso**. **Primera pasada en tres sin desfase.**) **Permanente.**
+13. 🔧 **LA HUELLA SE TOMA DEL CUERPO, NUNCA DEL FICHERO** (heredada 11, **cumplida y rentable por quinta
+    vez**: `69539425723b` llega a **n=24**). **Permanente.**
+14. 🔧 **UNA GUARDA DE IDEMPOTENCIA BUSCA LA CABECERA QUE SE ESCRIBE** (heredada 12, **cumplida y con
+    agravante nuevo**: `pasada 89` aparecía **7 veces** antes de insertar nada, **y CUATRO eran de la pasada
+    89 de `retail`** — el nombre de una pasada **no es único ni dentro de la flota**). **Permanente.**
+
+🎯 **NOMINACIÓN PARA LA PASADA 90 — ¿SE PUEDE *FABRICAR* LA DIRECCIÓN? EL CASO DE LA INTERFAZ QUE MIRA A
+DOS SITIOS A LA VEZ.**
+
+**Por qué ésta.** §684 ordena las celdas por **dirección del beneficio**, con tres direcciones y tres
+resultados limpios. **Pero las tres se midieron por separado, y un encargo real no elige la dirección: la
+hereda.** La pregunta que sigue, y que esta pasada deja **nombrada y no medida**, es si una interfaz puede
+**apuntar a los dos sitios** y si eso **transfiere el ecosistema del lado público al lado regulatorio**.
+📌 **Si se puede, es una palanca de diseño que Globant puede VENDER: «publique su deber de transmisión
+también hacia afuera y el ecosistema se lo construyen terceros». Si no se puede, la dirección es una
+propiedad del dominio y no hay nada que diseñar.**
+
+**Pregunta falsable: ¿existe alguna obligación de transmisión regulatoria cuyo esquema se publique TAMBIÉN
+como feed consumible por el público, y tiene por eso ecosistema de terceros, a diferencia de los 28
+artefactos de cumplimiento del `2024/1028`?**
+
+Candidatos que esta pasada deja **medidos y nombrados, no supuestos**: **(a)** 🥇 **los Puntos de Acceso
+Nacionales europeos**, que son **exactamente eso**: el `2017/1926` **obliga** a publicar, y lo publicado es
+**consumible por cualquiera** — y aquí ya hay número, `netex` **34 repos de ≥10★**, de los que el plano son
+**pocos pero existen**; **(b)** **`dbinfrago/openstation-docs` (Apache-2.0)** y
+**`napcore-tools/web-awesome_napcore_tools` (MIT)**, los dos artefactos de Estado que refutaron `89-P6`:
+**son el caso de la doble dirección en estado puro y esta pasada no los abrió por dentro**; **(c)** **GTFS
+como obligación**: hay jurisdicciones que lo **exigen por contrato o por condición de subvención** —esta
+KB nunca lo ha comprobado— y eso daría el cuadrante *voluntario de origen, obligatorio de hecho*;
+**(d)** **`MobilityData/gbfs` como norma CC-BY-3.0**, porque §685 acaba de medir que **la concesión de una
+especificación no tiene por qué ser de software** y nadie ha mirado qué permite esa 3.0 en un encargo.
+
+⚠️ **Virginidad: MÍDASE CONTRA `git show HEAD:` Y EN LOS CUATRO IDIOMAS DE TRABAJO** (obligación 9), **con
+el aviso de `89-D0`: márquense los cognados idénticos.** 🔴 **La tabla de sondas se deja DELIBERADAMENTE SIN
+MEDIR.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** lo heredado de la 74–88, **y nuevo de la 89: las 16 concesiones
+  leídas al cuerpo de §684–685**, **`MobilityData/gbfs` = CC-BY-3.0 Unported (cuerpo 19.300 B, huella
+  `105f4be5336d`)**, **`public-transport/transitous` SIN CONCESIÓN con 794★**, **los dos repos de
+  `OpenTravel` SIN CONCESIÓN y el texto de su `README`**, **`Spillgebees/Transmodel` EUPL-1.2 (cuerpo
+  13.767 B, huella `09ac4fdb5ce9`)** y **la precisión de página de `siri` (0/10), `gtfs` (13/20),
+  `netex` (3/10) y `transmodel` (6/10)**.
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `gtfs`, `gbfs`, `siri` (inservible
+  como total: 0 de 10), `netex` (dominado por `NetExec`), `opentravel` (dominado por `OpenTravelData`, que
+  es OTRA cosa)**.
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G89-1` a `G89-7` en `intel/market.md`.
+- 🔴 **DEUDA DE FUENTE PRIMARIA: DECIMOSEXTA PASADA, CON SEIS DOMINIOS** — `gtfs.org`, `mobilitydata.org`,
+  `opentravel.org`, `transmodel-cen.eu`, `overturemaps.org` y **`code.europa.eu`**. 🔑 **La tarea heredada
+  de la 88 queda EJECUTADA y la respuesta es NO: `code.europa.eu` responde 403 `connect_rejected`, luego
+  esta KB NO PODRÁ seguir a SEMIC cuando se mude de GitHub.** ⇒ **Riesgo de canal CONFIRMADO, no mitigable
+  desde aquí.** **Pero `raw.githubusercontent.com` responde 200 y la acotación de la 88 se sostiene: la
+  deuda bloquea el PORTAL, no la ESPECIFICACIÓN.**
+- 🔴 **DEUDA DE EJECUCIÓN: VIGESIMOSEGUNDA PASADA.** No se prometió y no se intentó.
+- 🔴 **`gmilano/travel-kb` SIGUE SIN LICENCIA PROPIA, VIGESIMOSÉPTIMA PASADA.** **Y esta pasada lo vuelve
+  incómodo: acaba de publicar un `Patrón 106` que distingue *publicada* de *CONCEDIDA*, y este repositorio
+  es publicada y NO concedida.** **Bloqueo nombrado, decisión del propietario.**

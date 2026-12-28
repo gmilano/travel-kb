@@ -13,6 +13,45 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 89: **la obligación NO es necesaria** — y «publicada» se parte en TRES predicados, porque OpenTravel es gratis, pública… y SIN CONCESIÓN
+
+**Los dos planos, medidos con el MISMO canal y las filas LEÍDAS** (`89-P2`, que era el trabajo caro):
+
+| token | plano | bruto | ≥10★ | ≥100★ | filas del plano en las 10/20 primeras |
+|---|---|---:|---:|---:|---|
+| `gtfs` | voluntario | **7.836** | **421** | **61** | **13 de 20** (4 vías de colisión) |
+| `gbfs` | voluntario | 1.318 | 37 | 4 | 6 de 10 |
+| `netex` | **obligatorio** (UE 2017/1926) | 881 | 34 | 7 | 🔴 **3 de 10** — lo domina `NetExec`, un pentest de 6.173★ |
+| `transmodel` | **obligatorio** | 39 | 2 | **0** | 6 de 10 |
+| `opentravel` | voluntario B2B | 63 | 2 | 1 | 4 de 10 — lo domina `OpenTravelData`, que es OTRA cosa |
+| `2024/1028` | **obligatorio** | **6** | **0** | **0** | — |
+
+🥇🥇 **EL EXPERIMENTO NATURAL DE EMEA, QUE ES LA COMPARACIÓN MÁS LIMPIA QUE ESTA KB PUEDE HACER:** misma
+región, mismo dominio, misma década, **y sólo cambia la obligatoriedad.** El par europeo **exigido por
+norma** (`NeTEx`/`SIRI`/`Transmodel`) tiene, descontadas las filas ajenas, **UN repositorio propio de
+≥100★** — `TransmodelEcosystem/NeTEx`, **GPL-3.0**, 146★ — contra **~40 del GTFS voluntario dentro de la
+propia Europa.** ⇒ **Lo obligatorio pierde en su propio terreno.**
+
+🔑 **Y el caso dirimente no es ninguno de los dos: es OpenTravel.** Voluntaria *igual que GTFS*, armonizada
+*igual que GTFS*, **descargable sin coste** *igual que GTFS* — **y 7 estrellas**. Lo único que difiere es
+**a quién sirve el mensaje**: GTFS lleva horarios **al viajero**; OTA lleva mensajes **entre aerolínea,
+hotel y GDS**. ⇒ **`Patrón 106`: lo que ordena las celdas es la DIRECCIÓN DEL BENEFICIO.**
+
+🔴 **Hallazgo de concesión: los dos repos de `OpenTravel` salen SIN CONCESIÓN en 40 sondas**, y su propio
+`README` dice *«Public release of the source libraries requires explicit approval from the OpenTravel Board
+and a Board-endorsed open-source license.»* ⇒ **publicada ✅ · recuperable ✅ · CONCEDIDA 🔴.**
+
+🔴 **Y `public-transport/transitous`: 794★, empujado hoy, SIN CONCESIÓN en 40 sondas** — el repositorio más
+estrellado sin permiso que esta KB ha censado.
+
+### 🆕 Serie de ruido #29 — **`gtfs` colisiona a CUATRO VÍAS y `siri` da 0 de 10**
+
+`transmodel` **6/10** · `gbfs` **6/10** · **`gtfs` 13 de 20** *(GTF = Gene Transfer Format en genómica:
+`AGAT` 587★, `Liftoff` 566★, `gffread` 508★; más fusión de imagen y funciones de plantilla de Go)* ·
+`opentravel` **4/10** *(lo domina `OpenTravelData`, que es otra cosa)* · 🔴 **`netex` 3 de 10** *(cinco de
+sus siete repos de ≥100★ son `NetExec`, un pentest de 6.173★)* · 🔴🔴 **`siri` 0 de 10 sobre 25.550**
+*(Apple, las diez primeras filas)*. **Detalle y consecuencias en `intel/trends.md` §686.**
+
 ## 2026-12-28 — pasada 88: **la interfaz publicada, no la forma de la obligación** — el flujo predecía bien porque era un proxy de la interfaz
 
 **La pregunta heredada era si siete meses bastan para que un deber de FLUJO produzca código.** La respuesta

@@ -14,6 +14,30 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 89: **la especificación VOLUNTARIA gana por 1.000 a 1 y aun así no trae agentes** — y el emisor del Estado SÍ publica cuando la interfaz mira hacia afuera
+
+**La pregunta heredada era si hace falta una obligación legal.** La respuesta es **que no**: el plano
+voluntario (`gtfs`) da **7.836 repos / 421 con ≥10★ / 61 con ≥100★** contra **6 / 0 / 0** del plano
+obligatorio del `2024/1028`. 🔑 **Pero de agentes AI sigue sin haber ninguno en los 20 primeros: el
+ecosistema que fabrica una norma abierta es de HERRAMIENTAS, no de agentes** (novena pasada seguida).
+
+| repo | concesión (cuerpo) | ★ | push | estado |
+|---|---|---:|---|---|
+| [`RajveerSingh-24/ai_travel_agent`](https://github.com/RajveerSingh-24/ai_travel_agent) | **MIT** (1.032 B, `69539425723b`) | 7 | 2026-09-01 | 🟡 verificado, **adyacencia**, no recomendado |
+| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | 🔴 **SIN CONCESIÓN** (40 sondas) | — | VIVO | 🔴 **un agregador lo da por MIT; el cuerpo calla** |
+| [`napcore-tools/web-awesome_napcore_tools`](https://github.com/napcore-tools/web-awesome_napcore_tools) | **MIT** (`69539425723b`) | 8 | 2026-12-12 | ✅ catálogo de herramientas de los PAN europeos |
+| [`dbinfrago/openstation-docs`](https://github.com/dbinfrago/openstation-docs) | **Apache-2.0** (`6fd8d5f09ee1`) | 39 | 2026-11-30 | 🥇 **refuta `89-P6`: lo publica DB InfraGO, el Estado alemán** |
+
+🥇 **LO MÁS IMPORTANTE DE LA SEMANA ES UNA PREDICCIÓN CAÍDA.** Ocho pasadas preguntando *«¿publica el
+emisor del padrón artefacto propio?»* dieron **ocho ceros**. Esta pasada lo preguntó contra una interfaz que
+**mira al público** en vez de al regulador, y salieron **dos artefactos de Estado permisivos**. ⇒ **El
+emisor sí programa; lo que no programa es hacia arriba.**
+
+🔴 **Y una colisión de acrónimo nueva para esta KB: `gtfs` da 13 de 20 filas del plano**, porque **GTF es
+también *Gene Transfer Format* (genómica: `AGAT` 587★, `Liftoff` 566★, `gffread` 508★), *Gradient Transfer
+Fusion* (fusión de imagen) y *Golang Template Functions*.** **Cuatro vías, igual que `GBFS` en la 69.**
+Y **`siri` es inservible: 0 de 10 filas del plano, dominado por Apple.**
+
 ## 2026-12-28 — pasada 88: **el plano del deber de transmisión no tiene agentes, tiene un CONTRATO** — y el agente de viaje más sustancial de la pasada aparece por una consulta global, no por el plano
 
 **Lo nuevo de la semana, verificado fila a fila** (existencia por `git ls-remote` con cuatro estados,

@@ -3642,6 +3642,35 @@ el 1–2 % medido es el dato honesto de la región, y conviene llevarlo a cualqu
 única*) y **escrutinio sobre fijación algorítmica de precios**, que es donde el regulador norteamericano
 mira: **no hay norma sectorial de IA de viaje** (`G88-5`).
 
+
+### Añadido pasada 89 (2026-12-28) — North America: 🥇 **la región sin emisor nacional es la que PARIÓ la especificación de viaje más adoptada del mundo**, y no la parió un emisor
+
+**`89-P4` acierta aquí, y es el acierto más barato de comprobar de la pasada.** La región lleva **CINCO
+pasadas sin cifra nacional de obligados** (`G89-1`, de `G88-1`/`G87-1`) **porque no hay emisor nacional que
+la emita** — y resulta ser **la región donde nació GTFS**: una colaboración de **2005 entre TriMet, la
+agencia de tránsito de Portland, y un buscador**, adoptada después **porque Google ofrecía su planificador
+gratis a cualquier agencia que publicara el formato.**
+
+🔑 **La ausencia de emisor nacional no impidió la interfaz: impidió el MANDATO, y la interfaz salió
+igual.** ⇒ **El contrafáctico europeo de la 88 —una interfaz publicada una vez y reutilizada— aquí se
+consiguió SIN regulador, por la vía del incentivo.** 📌 **Es la refutación más limpia de la idea de que hace
+falta una obligación, y lleva veinte años a la vista.**
+
+**Dónde está la oportunidad, por tamaño medido:** el ecosistema `gtfs` da **421 repositorios con ≥10★ y 61
+con ≥100★**, y **cero agentes AI en los 20 primeros.** ⇒ **No se vende cimiento aquí: se vende la capa
+agentic sobre `motis` (MIT, 666★) y la integración de un ecosistema que el cliente ya tiene y no explota.**
+
+**Adopción, con el programa que emite cada cifra:** el uso de IA generativa para planificar viaje **se
+triplicó entre 2023 y 2025** (*Deloitte, Travel Outlook*); **Google pasó la reserva hotelera agentic a
+pruebas en vivo en EE. UU. en agosto de 2026**; y **las reservas referidas por IA siguen por debajo del
+1–2 % del volumen en los mayores actores** (*Skift, que además advierte de que no hay porcentaje fiable de
+industria y quien cite uno está adivinando*). ⚠️ **Esa última es la cifra que importa para una propuesta:
+la adopción del VIAJERO es alta y la CONVERSIÓN es marginal.**
+
+**Regulación:** la Casa Blanca publicó **recomendaciones legislativas para un marco federal de IA en marzo
+de 2026** (*fuente única*), que de cuajar **simplificaría el cumplimiento al unificar el estándar**; el foco
+declarado de las autoridades es **la discriminación en precio, asignación de asiento y prioridad de
+atención**. 🔴 **No hay norma de IA específica de viaje** (`G89-5`).
 ### EMEA
 
 #### Añadido pasada 77 (2026-12-18) — la región tiene a la vez al ADVERSARIO y al ECOSISTEMA, y el emisor de la norma escondió la norma
@@ -7487,6 +7516,50 @@ Generalitat Valenciana contra el Real Decreto aparece en el BOE de 2026; **estad
 huella `69539425723b`); **Alloggiati** publica un canal de transmisión y produce **28 repositorios**.
 ⇒ **misma región, mismo sector, misma población obligada: lo que cambia es si hay interfaz y de qué tipo.**
 
+
+### Añadido pasada 89 (2026-12-28) — EMEA: 🥇🥇🥇 **el experimento natural, y lo OBLIGATORIO pierde EN SU PROPIO TERRENO**
+
+**Esta región es la única donde la comparación de la pasada se puede hacer limpia**, porque tiene **las dos
+cosas en el MISMO dominio**: `NeTEx`/`SIRI`/`Transmodel`, **armonizadas Y EXIGIDAS** por el **Reglamento
+Delegado (UE) 2017/1926** a través de los **Puntos de Acceso Nacionales** —con la obligación **extendida al
+dato dinámico por su modificación de 2024**—, conviviendo con **GTFS, voluntario y americano**.
+📌 **Misma región, mismo dominio, misma década: sólo cambia la obligatoriedad.**
+
+| | norma OBLIGATORIA europea | norma VOLUNTARIA americana |
+|---|---|---|
+| tokens | `netex` · `transmodel` | `gtfs` |
+| bruto | 881 · 39 | **7.836** |
+| ≥100★ | 7 · **0** | **61** |
+| **≥100★ del plano, leídas las filas** | 🔴 **UNO** (`TransmodelEcosystem/NeTEx`, **GPL-3.0**, 146★) | **~40** |
+
+🔑 **`89-P4` acierta: el par europeo obligatorio tiene UN repositorio propio de ≥100★ frente a los ~40 del
+voluntario DENTRO DE LA PROPIA EUROPA.** Y el detalle que lo agrava: **de los 7 repos de `netex` con ≥100★,
+cinco son de `Pennyw0rth/NetExec`, una herramienta de pentest de 6.173★** — **el token de la norma europea
+está colonizado por un homógrafo de seguridad informática** (`89-D2`).
+
+🥇 **Y aquí está la refutación de `89-P6`, que es el hallazgo regional de la pasada:**
+[`dbinfrago/openstation-docs`](https://github.com/dbinfrago/openstation-docs) — **Apache-2.0 leída al
+cuerpo (11.041 B, huella `6fd8d5f09ee1`), 39★** — **la publica DB InfraGO, el gestor de infraestructura
+ferroviaria del Estado alemán, y documenta su PROPIA API de estaciones.** A su lado,
+[`napcore-tools/web-awesome_napcore_tools`](https://github.com/napcore-tools/web-awesome_napcore_tools)
+(**MIT**, 8★), catálogo de herramientas de los PAN. ⇒ 🔑 **El Estado europeo SÍ publica artefacto permisivo
+— cuando la interfaz mira hacia afuera.** **Ocho pasadas de «el emisor no publica» se acaban aquí.**
+
+⚠️ **Lo que esto cuesta en una propuesta europea:** el estándar **obligatorio** se concede en **GPL-3.0**
+(`NeTEx`) y **EUPL-1.2** (`Spillgebees/Transmodel`) — **las dos copyleft** — mientras el **voluntario** se
+concede en **Apache-2.0** y **MIT**. 🔴 **La norma que la ley obliga a implementar es la que peor se deja
+integrar en un entregable propietario.** **Se dice antes de firmar.**
+
+**Adopción, con el programa que emite cada cifra:** **más de la mitad de los viajeros de EMEA ya ha usado IA
+para planificar** y **más del 70 % de los de 18–24 la usa «todo el tiempo»** (*Marriott Bonvoy, 22.000
+adultos en 11 mercados*); las barreras que declaran los hoteleros son **privacidad y seguridad del dato
+46 %, coste 42 % e integración con sistemas heredados 40 %** (*ATM Yearbook 2026*); y **las startups
+europeas de IA de viaje levantaron 158 M USD en los tres primeros trimestres de 2026** (*Skift*).
+
+**Regulación:** el **Reglamento de IA** entra en plena aplicación, con **guidelines de transparencia de la
+Comisión de julio de 2026**, y Skift señala el riesgo estructural de que **los hoteles independientes
+europeos queden invisibles en las respuestas de IA antes de poder competir por una reserva.**
+🔴 **No hay norma de IA específica de viaje** (`G89-5`).
 ### APAC
 
 #### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
@@ -10982,6 +11055,35 @@ aserción de licencia es de un tercero, no del repositorio.** ⇒ **Tercera pasa
 **Regulación:** no se halló norma sectorial de IA de viaje. Lo que hay es **competencia**: la multa
 antimonopolio a **Trip.com Group** (SAMR de China) **no es de IA**. **Se declara en `G88-5`.**
 
+
+### Añadido pasada 89 (2026-12-28) — APAC: **la región que más adopta y menos publica, y por QUINTA pasada sin cifra del emisor**
+
+🔴 **`G89-4` — APAC SIGUE SIN CIFRA DEL EMISOR** *(quinta pasada; `G85-3`, `G86-3`, `G87-4`, `G88-4`)*. **La
+región no entra en la serie de población obligada y se declara el hueco antes que inventar la celda.**
+
+**Lo que sí se midió de este plano:** **ninguna de las consultas regionales del arnés devolvió repositorio
+nuevo verificable** (`89-P9(a)`, **undécima saturación consecutiva**), y el artefacto más estrellado del
+censo APAC sigue siendo **`alibaba-flyai/flyai-skill` (MIT, 1.320★)**. 🔴 **Y esta pasada añade un aviso
+sobre su familia:** `yealexchen/flyai` —que un agregador describe como *«fully open source under the MIT
+license»*— **sale SIN CONCESIÓN en 40 sondas** y **devuelve 422 en el índice de GitHub mientras `raw`
+responde 200**. ⇒ **En esta región, la afirmación de licencia de un tercero y el cuerpo del repositorio
+discrepan, y aquí sólo se publica lo leído.**
+
+**Adopción — la más alta del mundo, y con los programas nombrados:** **64 % de los viajeros APAC usa IA**
+para planificar o durante el viaje (*Booking.com*); **79 % de las empresas de viaje de APAC usa IA hoy y
+97 % planea usarla** (*Expedia Group, Future of APAC Travel 2026*); por país, **China 81 %, Arabia Saudí
+76 %, India 71 % y EAU 64 %** (*Simon-Kucher*); y **Trip.com declara un crecimiento interanual de ~400 % en
+volumen de pedidos asistidos por IA.** 📌 **La adopción de APAC es «progresión natural» y no salto
+(*Phocuswright*), porque la región ya era móvil-primero.**
+
+**Oportunidad, dimensionada por INTERFACES y no por obligados** (obligación 80/8): la región **adopta sin
+norma armonizada**, luego **no hay un componente único reutilizable: cada mercado paga su propio
+conector.** ⇒ **El encargo rentable aquí es el AGREGADOR, no el conector.**
+
+**Regulación:** lo único firme es **la multa antimonopolio de ~763 M USD a Trip.com Group** del regulador
+chino, **que es de competencia y NO de IA**. Un directivo de HBX señala **diversidad regulatoria,
+infraestructura desigual y adopción digital rápida** como las tres presiones. 🔴 **No se halló regulación
+de IA específica de viaje** (`G89-5`), y **se buscó**.
 ### LATAM
 
 #### Añadido pasada 77 (2026-12-18) — el PRIMER cero de LATAM de esta KB que se publica con su control PASADO en la misma frase
@@ -14737,6 +14839,38 @@ CAGR** (**MarketsandMarkets**, *pronóstico de proveedor*) y **89 % de familiari
 mundo (**estudio patrocinado por Booking.com**, *patrocinado*). 🔴 **No se halló regulación de IA específica
 de viaje en la región (`G88-5`).**
 
+
+### Añadido pasada 89 (2026-12-28) — LATAM: **adopción real de la norma voluntaria y código de TERCEROS, nunca del emisor** — y el cliente tipado del censo cumple NUEVE pasadas sin concesión
+
+**`89-P4` acierta en su mitad medible.** La región **adopta GTFS de verdad** —es el formato con que se
+publican los horarios de las grandes capitales— **y el código que lo explota es de terceros cívicos, no del
+emisor**: ninguna de las consultas regionales devolvió artefacto público de un ministerio o autoridad de
+transporte latinoamericana sobre el plano.
+
+🔴 **`G89-6` — `prhost/fnrh-sdk` CUMPLE NUEVE PASADAS SIN CONCESIÓN.** Sigue siendo **el único cliente
+tipado del censo** de esta KB y sigue **sin un permiso leíble en 40 sondas**. **Ausencia afirmable, no
+fallo de canal.** ⚠️ **No es adoptable para un encargo y lleva nueve pasadas sin serlo.**
+
+**Dónde SÍ programa el Estado en esta región, y es la excepción que confirma la dirección:** **MINCETUR y
+PROMPERÚ integraron un asistente de viaje con IA en el portal oficial `peru.travel`** y **Chile lanzó una
+app de viaje con asistencia de IA** — **pero son PRODUCTOS DE CARA AL VIAJERO, no artefactos abiertos**:
+ninguno publica repositorio. ⇒ 🔑 **La región confirma el `Patrón 106` por el lado débil: el Estado
+latinoamericano programa hacia AFUERA, igual que DB InfraGO, pero NO CONCEDE lo que programa.** 📌 **Misma
+dirección, distinta política de publicación ⇒ la dirección es necesaria y no suficiente.**
+
+**Adopción, con el programa que emite cada cifra:** **LATAM lidera el mundo en familiaridad con IA, con un
+89 % que declara conocerla y saber cómo funciona** (*estudio patrocinado por Booking.com* — **[parcialmente
+verificado]**, es material de proveedor); Skift sostiene que **la fuerte dependencia del buscador crea las
+condiciones para una adopción rápida del descubrimiento guiado por IA**; y **Rappi** empuja una vertical de
+viaje apoyada en fidelización, personalización e IA (*PhocusWire*).
+
+**Tamaño de mercado — con su fuente y su advertencia:** **93,7 M USD en 2024 → 372,6 M USD en 2029, CAGR
+25,9 %** para IA en turismo en Latinoamérica (*MarketsandMarkets*). ⚠️ **[sin verificar — fuente única y
+comercial]**: se publica como lo que es, **la única cifra regional disponible**, no como dato establecido.
+
+**Regulación:** 🔴 **no se halló ninguna norma de IA específica de viaje en la región** (`G89-5`), **y se
+buscó explícitamente.** **La ausencia se declara: un hueco informado es información, el silencio parece
+cobertura.**
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -19488,3 +19622,90 @@ turismo LATAM **93,7 M USD (2024) → 372,6 M USD (2029)**, **25,9 % CAGR** (**M
 (**Skift**, *sin verificar en fuente primaria*), **más del 20 % de la financiación de riesgo europea
 revelada del año**. 🔴 **Ninguna de las dos mide el plano: miden el producto de cara al viajero, que es
 justo donde el plano NO está.**
+
+## Market size — addendum de la pasada 89 (**no hay cifra del plano, y por segunda pasada eso NO es lo que importa**)
+
+**No existe cifra de mercado para «especificaciones abiertas de movilidad»**, y buscarla sería un error de
+categoría: **una norma voluntaria no tiene mercado, tiene ADOPCIÓN.** Lo que esta pasada sí dimensionó, con
+el mismo canal para los dos planos (`89-P2`), es **el tamaño del ECOSISTEMA**, que es lo que un encargo
+compra:
+
+| plano | bruto | ≥10★ | ≥100★ | ≥100★ **del plano**, leídas las filas |
+|---|---:|---:|---:|---|
+| **voluntario** (`gtfs`) | **7.836** | **421** | **61** | **~40** (13 de las 20 primeras) |
+| voluntario (`gbfs`) | 1.318 | 37 | 4 | 6 de 10 |
+| **obligatorio europeo** (`netex` + `transmodel`) | 920 | 36 | 7 | 🔴 **1** |
+| voluntario B2B (`opentravel`) | 63 | 2 | 1 | 4 de 10 |
+| **obligatorio** (`2024/1028`, plano de la 88) | **6** | **0** | **0** | 0 |
+
+🔑 **La única cifra que un comercial necesita de aquí: el cimiento del plano voluntario ya está escrito y es
+permisivo, y el del plano obligatorio hay que escribirlo.** ⇒ **El mismo encargo cuesta órdenes de magnitud
+distintos según hacia dónde mire la interfaz del cliente** (`Patrón 106`).
+
+⚠️ **Las cifras de adopción por región están en sus cuatro celdas de arriba, cada una con el programa que la
+emite** (obligación 10). **La única cifra de tamaño de mercado regional disponible sigue siendo la de LATAM
+(93,7 M USD → 372,6 M USD, CAGR 25,9 %, MarketsandMarkets) y sigue marcada [sin verificar].**
+
+## Huecos declarados de la pasada 89
+
+Un hueco informado es información; el silencio parece cobertura.
+
+- **`G89-1` — NO HAY CIFRA NACIONAL DE OBLIGADOS EN NORTH AMERICA** *(QUINTA pasada, de `G88-1`/`G87-1`)*.
+  **Y esta pasada añade por qué deja de importar:** la región **no necesitó emisor** para producir la
+  especificación de viaje más adoptada del mundo. **El hueco sigue abierto y ha perdido relevancia.**
+- 🔴 **`G89-2` — NO SE PUDO MEDIR CUÁNTAS JURISDICCIONES EXIGEN GTFS POR CONTRATO O POR CONDICIÓN DE
+  SUBVENCIÓN.** GTFS es *de facto* y **voluntario de origen**, pero existen indicios de que **agencias y
+  programas de financiación lo imponen en pliego**. **No se halló censo.** 🔑 **Es el hueco más caro de esta
+  pasada**, porque define el cuadrante *voluntario de origen / obligatorio de hecho* **que es exactamente el
+  que la nominación de la 90 va a medir.**
+- 🔴 **`G89-3` — DEUDA DE FUENTE PRIMARIA: DECIMOSEXTA PASADA, CON SEIS DOMINIOS.** `gtfs.org`,
+  `mobilitydata.org`, `opentravel.org`, `transmodel-cen.eu`, `overturemaps.org` y **`code.europa.eu`**
+  responden **403 `connect_rejected`**, y el proxy lo dice con estas palabras: *«this session's network
+  settings don't allow this host»*. **No es retirable sin que el propietario del entorno permita esos
+  hosts.** 🔑 **LA TAREA HEREDADA DE LA 88 QUEDA EJECUTADA Y LA RESPUESTA ES NO: `code.europa.eu` NO es
+  alcanzable, luego esta KB no podrá seguir a SEMIC cuando migre de GitHub. Riesgo de canal CONFIRMADO y no
+  mitigable desde aquí.** ✅ **Pero `raw.githubusercontent.com` responde 200 y la acotación de la 88 se
+  sostiene: la deuda bloquea el PORTAL, no la ESPECIFICACIÓN.**
+- **`G89-4` — APAC SIGUE SIN CIFRA DEL EMISOR** *(QUINTA pasada)*. **La región no entra en la serie de
+  población obligada.**
+- **`G89-5` — NO SE HALLÓ REGULACIÓN DE IA ESPECÍFICA DE VIAJE EN NINGUNA DE LAS CUATRO REGIONES**
+  *(segunda pasada consecutiva, de `G88-5`)*. Lo que hay: **Reglamento de IA + guidelines de transparencia
+  de la Comisión (julio 2026)** en EMEA; **recomendaciones legislativas de la Casa Blanca (marzo 2026,
+  fuente única)** en North America; **la multa antimonopolio a Trip.com Group, que es de competencia y no de
+  IA**, en APAC; y **nada sectorial** en LATAM. 🔴 **Cuatro de cuatro sin norma sectorial de IA, buscado en
+  las cuatro: es un hallazgo, no una ausencia de búsqueda.**
+- **`G89-6` — `prhost/fnrh-sdk` CUMPLE NUEVE PASADAS SIN CONCESIÓN LEÍBLE.** Único cliente tipado del censo,
+  **no adoptable**.
+- 🔴 **`G89-7` — NO SE PUDO ESTABLECER POR QUÉ `EUPL-1.2` TIENE DOS CUERPOS EN ESTA KB.** La 88 leyó
+  **13.676 B / huella `6dbd2484fc11`**; la 89 lee **13.767 B / huella `09ac4fdb5ce9`**. **Δ 91 B.** El
+  fichero de la 88 **no está en `LICENSE` de `main` ni de `master`**, luego el diff directo habría
+  necesitado re-correr su grafía exacta **y no se re-corrió**. **Pregunta abierta, no hallazgo.**
+- **`G89-8` — EL TIPO DE PROPIETARIO SIGUE SIN SER LEGIBLE** *(heredado `G88-6`)*. `gh api users/{login}`
+  da **403** y `gh api repos/{slug}` también. ⚠️ **Que `dbinfrago` sea DB InfraGO se apoya en la descripción
+  del propio repositorio y en el nombre de la organización, no en la API.** **Se dice, no se afirma de más.**
+- **`G89-9` — ÁFRICA Y ORIENTE MEDIO, DENTRO DE «EMEA», SIGUEN SIN CENSAR** *(decimotercera pasada)*.
+
+## Regional-insert pointer — pasada 90
+
+Las cuatro regiones de la pasada 89 están escritas **dentro** del bloque único
+`## Opportunities by region`, una `### Añadido pasada 89 (2026-12-28)` al final de cada `### <Región>`,
+insertadas **de abajo hacia arriba** por `compose/pasada89_insercion_regional.py`.
+
+| región | titular |
+|---|---|
+| North America | 🥇 **la región sin emisor nacional parió la especificación de viaje más adoptada del mundo** — GTFS, 2005, TriMet + un buscador; **el mandato faltó, la interfaz no** |
+| EMEA | 🥇🥇🥇 **el experimento natural: lo OBLIGATORIO pierde en su propio terreno** — **1** repo propio de ≥100★ (`TransmodelEcosystem/NeTEx`, GPL-3.0) contra **~40** del GTFS voluntario; y **`dbinfrago/openstation-docs` (Apache-2.0) refuta `89-P6`: el Estado alemán SÍ publica** |
+| APAC | `G89-4` **por QUINTA vez** sin cifra del emisor; la región que más adopta (**64 % viajeros, 79 % de empresas**) y menos publica; **`yealexchen/flyai` SIN CONCESIÓN pese a que un agregador lo da por MIT** |
+| LATAM | **adopción real de la norma voluntaria, código de TERCEROS**; el Estado programa hacia afuera (`peru.travel`) **pero no concede**; `prhost/fnrh-sdk` **novena pasada sin concesión** |
+
+✅ **Y ESTA VEZ EL PUNTERO HEREDADO FUE EXACTO, QUE ES LA PRIMERA VEZ EN TRES PASADAS.** La 88 declaró
+**562 · 3645 · 7490 · 10985** y la medición con `python` sobre el fichero vivo, **dentro del insertador y
+justo antes de escribir**, dio **exactamente 562 · 3645 · 7490 · 10985: desfase total CERO**.
+🔑 **La obligación 85 —medir la frontera EN EL FICHERO VIVO, DENTRO del insertador— funcionó a la primera.**
+📌 **Nótese que lo que la validó no fue que el puntero acertara, sino que el insertador lo COMPROBÓ antes de
+escribir: si hubiera fallado, se habría visto.** ⇒ **El control vale aunque el puntero esté bien.**
+📌 Fronteras **tras** esta inserción, medidas por el propio insertador al terminar: regiones `###` en
+**562 (NA) · 3674 (EMEA) · 7563 (APAC) · 11087 (LATAM)**, cabeceras de la 89 en
+**3646 · 7520 · 11059 · 14843**, `## Posicionamiento Globant` en **14874**, total **19.624** líneas.
+🔴 **Vuélvanse a medir de todos modos: esta pasada siguió escribiendo al final del fichero después de
+insertar, que es EXACTAMENTE la causa del desfase +20 de la 88.**

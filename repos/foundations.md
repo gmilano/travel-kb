@@ -6669,3 +6669,52 @@ en diligencia, y esta KB los habría archivado como el mismo.**
 **inexistente** y uno **privado** devuelven ambos `rc=128` con *«could not read Username»*, **porque GitHub
 responde pidiendo credenciales para no filtrar la existencia de los privados.** ⇒ **Toda afirmación de
 «no existe» publicada por esta KB en 18 pasadas es en rigor «no existe O es privado».**
+
+## El sustrato de la especificación voluntaria: **el cimiento más grande que esta KB ha medido, y no lo manda nadie** (2026-12-28, pasada 89)
+
+La 88 midió que el plano obligatorio del `2024/1028` tenía **un** cimiento oficial y **28 artefactos
+diminutos**. Esta pasada midió el plano **voluntario** con **el mismo canal y el mismo método** (`89-P2`) y
+el resultado no admite matiz: **`gtfs` da 7.836 repositorios en bruto, 421 con ≥10★ y 61 con ≥100★**, contra
+**6 · 0 · 0** del plano obligatorio.
+
+### Capa de especificación — las normas mismas, con la concesión LEÍDA AL CUERPO
+
+| repo | qué es | concesión (cuerpo) | ★ | push |
+|---|---|---|---:|---|
+| [`MobilityData/gtfs`](https://github.com/MobilityData/gtfs) | la especificación GTFS | **Apache-2.0** (11.041 B, `6fd8d5f09ee1`) | **1.119** | 2026-12-22 |
+| [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | la especificación GBFS | 🔑 **CC-BY-3.0 Unported** (19.300 B, `105f4be5336d`) | **933** | 2026-12-17 |
+| [`TransmodelEcosystem/NeTEx`](https://github.com/TransmodelEcosystem/NeTEx) | CEN/TS 16614, el estándar **obligatorio** europeo | **GPL-3.0** (34.759 B, `53389460d754`) | 146 | 2026-12-22 |
+| [`OpenTravel/opentravel-specifications`](https://github.com/OpenTravel/opentravel-specifications) | esquemas OTA 1.0 y 2.0 | 🔴 **SIN CONCESIÓN** (40 sondas) | 7 | 2026-12-23 |
+
+🔑 **`MobilityData/gbfs` es el hallazgo de concesión de la pasada: la norma de la mitad de micromovilidad
+del plano NO está bajo licencia de software, sino bajo CC-BY-3.0 Unported.** El clasificador la devolvió
+`DESCONOCIDA` y el motivo está en §688 (`89-D1`): el cuerpo real empieza `Creative Commons Legal Code` /
+`Attribution 3.0 Unported` y **las tres palabras del marcador canónico nunca aparecen contiguas.**
+⚠️ **Para un encargo: CC-BY-3.0 obliga a atribuir y NO tiene la cláusula de patentes de Apache-2.0. Las dos
+mitades del mismo plano (GTFS y GBFS) se conceden de forma distinta y hay que decirlo antes de firmar.**
+
+### Capa de herramienta — lo que se puede tomar y montar
+
+| repo | concesión (cuerpo) | ★ | push | nota |
+|---|---|---:|---|---|
+| [`public-transport/transitous`](https://github.com/public-transport/transitous) | 🔴 **SIN CONCESIÓN** (40 sondas) | **794** | 2026-12-28 | **ruteo libre y abierto de transporte público… sin un permiso que lo diga** |
+| [`motis-project/motis`](https://github.com/motis-project/motis) | **MIT** (1.032 B, `69539425723b`) | 666 | 2026-12-28 | 🥇 **el único ≥500★ permisivo del plano**; ruteo multimodal |
+| [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | **Apache-2.0** (`6fd8d5f09ee1`) | 439 | 2026-12-23 | el validador canónico |
+| [`transitland/transitland-atlas`](https://github.com/transitland/transitland-atlas) | **CC-BY-4.0** (18.440 B, `bbc1bc00da26`) | 204 | 2026-12-27 | directorio abierto de feeds y operadores |
+| [`hove-io/transit_model`](https://github.com/hove-io/transit_model) | **AGPL-3.0** (34.138 B, `f737833d40ed`) | 74 | 2026-12-28 | Rust; ⚠️ **AGPL: contamina un servicio en red** |
+| [`dbinfrago/openstation-docs`](https://github.com/dbinfrago/openstation-docs) | **Apache-2.0** (`6fd8d5f09ee1`) | 39 | 2026-11-30 | 🥇 **lo publica el gestor de infraestructura del Estado alemán** |
+| [`Spillgebees/Transmodel`](https://github.com/Spillgebees/Transmodel) | **EUPL-1.2** (13.767 B, `09ac4fdb5ce9`) | 3 | 2026-12-03 | bindings C# tipados de NeTEx/SIRI |
+| [`noi-techpark/transmodel-api`](https://github.com/noi-techpark/transmodel-api) | 🔴 **SIN CONCESIÓN** (40 sondas) | 2 | 2026-11-26 | envoltorio NeTEx/SIRI sobre Open Data Hub |
+
+🔴 **`public-transport/transitous`: 794 estrellas, empujado hoy, y SIN CONCESIÓN en 40 sondas.** Es el repo
+**más estrellado sin permiso** que esta KB ha censado en 89 pasadas. **Ausencia AFIRMABLE, no fallo de
+canal** — y por obligación 82 se escribe como lo que es: **no hay fichero de concesión; no se afirma que no
+exista permiso en otro canal.** ⚠️ **No es adoptable para un encargo hasta que su autoría conceda.**
+
+#### 🔶 La EUPL-1.2 tiene DOS cuerpos distintos en esta KB, y no se explica esta pasada
+
+La 88 publicó `EUPL-1.2` con cuerpo de **13.676 B** y huella **`6dbd2484fc11`** (`SEMICeu/sdep`). Esta
+pasada lee **13.767 B** y huella **`09ac4fdb5ce9`** (`Spillgebees/Transmodel`): **Δ 91 B, misma familia, dos
+huellas.** 🔴 **La causa NO se estableció**: el fichero de la 88 no está en `LICENSE` de `main` ni de
+`master`, luego el diff directo habría necesitado re-correr la grafía que usó la 88 y **no se re-corrió**.
+**Se deja como pregunta abierta, no como hallazgo** (obligación 11).

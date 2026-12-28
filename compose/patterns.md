@@ -10887,3 +10887,72 @@ obligados con recuentos dan un mapa; 7 meses con interfaz dan una implementació
 miembros tienen su punto de entrada en producción.** Se verificó **uno** (Países Bajos) y **no existe censo
 oficial localizable** (`G88-2`). ⇒ **El tamaño del mercado de conectores nacionales es desconocido desde
 aquí, y quien lo cifre en una propuesta lo estará estimando.**
+
+## Patrón 106 — **«La dirección del beneficio»**: por qué la interfaz publicada predecía bien y aun así no era la variable
+
+**Enunciado.** Lo que fabrica ecosistema abierto **no es que la obligación exista, ni que sea de flujo, ni
+siquiera que la interfaz esté publicada: es HACIA DÓNDE APUNTA LA INTERFAZ y quién se queda el valor de
+programar contra ella.**
+
+**Las tres direcciones, con el caso medido al lado** (pasada 89, §684):
+
+| dirección | beneficiario del código | qué sale | caso |
+|---|---|---|---|
+| **arriba, al regulador** | sólo el obligado | pegamento de cumplimiento | `2024/1028`: **6 repos, 0 con ≥10★** |
+| **afuera, al público** | tantos como aplicaciones | **ecosistema de terceros** | `gtfs`: **7.836 / 421 / 61** |
+| **adentro, a la contraparte** | integradores cerrados | integración privada | `opentravel`: **63 / 2 / 1**, su repo de esquemas con **7★** |
+
+**Por qué los patrones anteriores funcionaban sin ser la variable.** El `Patrón 104` (flujo) acertaba porque
+**un deber recurrente obliga al emisor a construirse un receptor**. El `Patrón 105` (interfaz publicada)
+acertaba porque **ese receptor es una interfaz**. **Pero las dos predicen igual de bien que una interfaz
+exista, y ninguna dice hacia dónde mira.** OpenTravel es el caso que las separa: **voluntaria, armonizada,
+publicada, gratuita y recuperable — y con ecosistema de 7 estrellas.**
+
+**Corolario operativo, y es lo que se vende.** Ante un plano nuevo, la diligencia ya no pregunta si hay
+norma, ni si hay padrón legible, ni si hay interfaz publicada. **Pregunta: ¿quién consume esta interfaz
+además del regulador?** Si la respuesta es «nadie», **el encargo construye desde cero y el cliente paga el
+cimiento entero**. Si hay un consumidor público, **el cimiento ya está escrito y el encargo integra.**
+
+**Y el tercer predicado, que es nuevo:** publicada ≠ recuperable ≠ **CONCEDIDA**. §685 midió los tres por
+separado y OpenTravel pasa los dos primeros y suspende el tercero.
+
+## Receta 198 — Entregar una capa de movilidad multimodal sobre norma voluntaria, que es el plano con cimiento más barato de esta KB
+
+**Cuándo.** Cliente de transporte, ciudad, DMO u operador que quiere planificación de viaje, consulta de
+horarios o integración de micromovilidad. **Es el único plano de 89 pasadas donde el cimiento ya está hecho
+y es permisivo.**
+
+**Piezas, todas con concesión LEÍDA AL CUERPO en 20 grafías × 2 ramas:**
+
+1. **Sustrato de datos** — [`MobilityData/gtfs`](https://github.com/MobilityData/gtfs) (**Apache-2.0**,
+   11.041 B) para horario y [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs)
+   (**CC-BY-3.0 Unported**, 19.300 B) para micromovilidad. ⚠️ **Dos concesiones distintas en el mismo
+   entregable: la atribución de CC-BY-3.0 se cumple en la documentación del producto, no en el código.**
+2. **Puerta de calidad** — [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator)
+   (**Apache-2.0**, 439★) **en el ingest, antes de la base de datos.** Se ejecuta como CLI o contenedor y
+   emite JSON ⇒ **se enchufa como paso de CI, no como herramienta manual.**
+3. **Motor de ruteo** — [`motis-project/motis`](https://github.com/motis-project/motis) (**MIT**, 666★).
+   🥇 **Es la pieza clave: MIT, multimodal, con geocoding y teselas incluidos, empujado hoy.** **Evítese
+   [`hove-io/navitia`](https://github.com/hove-io/navitia) (AGPL-3.0) salvo que el cliente acepte ceder la
+   fuente del servicio.**
+4. **Consulta y explotación** — [`BlinkTagInc/node-gtfs`](https://github.com/BlinkTagInc/node-gtfs)
+   (**MIT**, 507★) para cargar el feed en SQLite/Postgres y consultarlo con SQL corriente.
+5. **Censo de feeds de partida** —
+   [`transitland/transitland-atlas`](https://github.com/transitland/transitland-atlas) (**CC-BY-4.0**) para
+   **no preguntarle al cliente qué feeds existen en su territorio.**
+6. **Si el encargo es europeo y toca un Punto de Acceso Nacional** —
+   [`Spillgebees/Transmodel`](https://github.com/Spillgebees/Transmodel) (**EUPL-1.2**, bindings C# de
+   NeTEx/SIRI) y el catálogo
+   [`napcore-tools/web-awesome_napcore_tools`](https://github.com/napcore-tools/web-awesome_napcore_tools)
+   (**MIT**). ⚠️ **EUPL-1.2 se comporta como AGPL, no como LGPL** (`repos/foundations.md:359`): **se aísla
+   en un proceso aparte o se sustituye.**
+
+**Cómo se enchufan.** `transitland-atlas` dice **qué** feeds hay → `gtfs-validator` decide **si** entran →
+`node-gtfs` los **persiste** → `motis` los **rutea** → la capa agentic se monta **encima de `motis`**, que
+es donde no hay nada y donde está el trabajo de Globant (§ `agents/top.md`, pasada 89: **el plano tiene
+1.000 veces más cimiento y los mismos cero agentes**).
+
+🔴 **Lo que esta receta NO resuelve, dicho antes de que lo pregunte el cliente:** si el encargo necesita
+mensajería B2B de hotel o aerolínea (reserva, disponibilidad, tarifas), **el estándar del sector es
+OpenTravel y su repositorio NO TIENE CONCESIÓN** (§685). **Ahí no hay cimiento tomable: hay que preguntarle
+a la OpenTravel Board.**

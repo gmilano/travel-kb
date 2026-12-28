@@ -6556,3 +6556,57 @@ reproducido con caso nuevo.
 
 **Las cuatro consultas globales mandadas** devolvieron además `OpenHands`, `MetaGPT`, `Browser-Use` y
 `OpenClaw`. **No entran**: son adyacencia de AI genérica, no de viaje.
+
+## La capa de agentes de la especificación voluntaria: **el plano con 1.000 veces más código no tiene NI UN agente más**, y eso es el hallazgo (2026-12-28, pasada 89)
+
+**Plano de la pasada 89** (nominado por la 88, §683): *¿produce una especificación armonizada y publicada
+pero VOLUNTARIA el mismo ecosistema que una respaldada por un deber legal?* **Respuesta: produce tres
+órdenes de magnitud más** (§684). 🔑 **Pero el ecosistema que produce es de HERRAMIENTAS, no de AGENTES, y
+la proporción de agentes no mejora en absoluto respecto del plano obligatorio.**
+
+| plano | repos ≥100★ | **agentes AI** | qué es el ecosistema |
+|---|---:|---:|---|
+| voluntario (`gtfs`) | **61** | **0 en los 20 primeros** | validadores, ruteadores, bindings, conversores |
+| obligatorio (`2024/1028`) | **0** | 0 | pegamento de cumplimiento |
+| voluntario B2B (`opentravel`) | 1 | 0 | esquemas XML y un IDE en mantenimiento |
+
+📌 **Novena pasada consecutiva en que el plano nominado NO tiene capa agentic**, y esta vez con el
+contrafáctico pegado al lado: **aunque el sustrato sea 1.000 veces mayor, los agentes no aparecen.** ⇒ **La
+escasez de agentes de viaje NO es escasez de cimiento. Es escasez de otra cosa, y esta KB todavía no sabe
+de qué.**
+
+### Lo único con forma de agente que devolvieron las consultas, verificado fila a fila
+
+Existencia por `git ls-remote` (cuatro estados), concesión **leída al cuerpo** en **20 grafías × 2 ramas**,
+estrellas y `pushed_at` por `search/repositories`.
+
+| repo | concesión (cuerpo) | ★ | push | veredicto |
+|---|---|---:|---|---|
+| [`RajveerSingh-24/ai_travel_agent`](https://github.com/RajveerSingh-24/ai_travel_agent) | **MIT** (1.032 B, huella `69539425723b`) | 7 | 2026-09-01 | 🟡 **real y verificado, pero 7★ y de adyacencia** |
+| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | 🔴 **SIN CONCESIÓN** (40 sondas) | — | VIVO | 🔴 **un agregador lo publica como «fully open source under the MIT license»; el cuerpo no dice nada** |
+
+🔴 **`yealexchen/flyai` NO entra en ninguna tabla de esta KB**, y el motivo se deja escrito porque se
+repetirá: **la única licencia que aquí se publica es la que se ha leído al cuerpo.** Además reproduce el
+**422 idéntico del índice** —`raw` responde 200 y `search/repositories` devuelve 422 para el mismo slug—,
+tercer caso censado de esa firma.
+
+⚠️ **`RajveerSingh-24/ai_travel_agent` se verifica y se deja aquí, pero NO se recomienda para un encargo**:
+7 estrellas y último empujón de hace casi cuatro meses. **Padding con licencia verificada sigue siendo
+padding** (`85-P9` … `89-P9`). **Se publica porque es verdad, no porque sirva.**
+
+### Dónde SÍ está la capa componible de este plano, y no se llama «agente»
+
+Para un encargo de movilidad, **lo adoptable de la pasada 89 son herramientas de datos**, y todas con
+concesión leída:
+
+| repo | concesión (cuerpo) | ★ | push | para qué sirve en un encargo |
+|---|---|---:|---|---|
+| [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | **Apache-2.0** (11.041 B, `6fd8d5f09ee1`) | **439** | 2026-12-23 | validar un feed antes de ingerirlo; CLI, web, Docker |
+| [`motis-project/motis`](https://github.com/motis-project/motis) | **MIT** (1.032 B, `69539425723b`) | **666** | 2026-12-28 | ruteo multimodal + geocoding + teselas, **permisivo** |
+| [`BlinkTagInc/node-gtfs`](https://github.com/BlinkTagInc/node-gtfs) | **MIT** (1.042 B, `1673fc9bcd58`) | **507** | 2026-12-21 | importar/consultar GTFS en SQLite o Postgres |
+| [`cascadiacollections/citibike`](https://github.com/cascadiacollections/citibike) | **MIT** (1.032 B, `69539425723b`) | 41 | 2026-12-28 | cliente GBFS tipado, ejemplo mínimo de consumo |
+| [`napcore-tools/web-awesome_napcore_tools`](https://github.com/napcore-tools/web-awesome_napcore_tools) | **MIT** (1.032 B, `69539425723b`) | 8 | 2026-12-12 | catálogo de herramientas de los Puntos de Acceso Nacionales europeos |
+
+🔑 **La huella MIT `69539425723b` llega a `n=24`**: el mismo cuerpo de 1.032 B en cuatro repos nuevos de
+esta pasada más los 20 anteriores. **Quinta pasada consecutiva en que la huella de CUERPO agrupa lo que el
+nombre del fichero no agrupaba.**

@@ -3887,3 +3887,37 @@ inscripción en un padrón; lo que se ha publicado es el sistema que RECIBE LA T
 📌 **Para un encargo esto es directamente accionable: antes de cotizar «integración con el registro X»,
 pregúntese de cuál de las cuatro filas es X.** 🔴 **Y si es de la última, lo que se está vendiendo es un
 scraping, conviene decirlo con ese nombre.**
+
+## El vertical de la especificación voluntaria: **el «Odoo» de esto existe, lleva veinte años existiendo y NO lo manda nadie** (2026-12-28, pasada 89)
+
+La 88 cerró diciendo que el «Odoo» del deber de transmisión **existe y lo publica la Comisión Europea**.
+Esta pasada mide el lado **voluntario** y encuentra algo distinto: **no hay un producto, hay un
+ECOSISTEMA**, y es el más maduro que esta KB ha censado en el vertical.
+
+| producto | qué opera de verdad | concesión (cuerpo) | ★ | customizable con AI encima |
+|---|---|---|---:|---|
+| [`motis-project/motis`](https://github.com/motis-project/motis) | **motor de ruteo multimodal en producción** + geocoding + teselas | **MIT** (1.032 B) | 666 | ✅ **el mejor punto de partida permisivo del vertical** |
+| [`public-transport/transitous`](https://github.com/public-transport/transitous) | servicio de ruteo público, federado, operando | 🔴 **SIN CONCESIÓN** | 794 | ⚠️ **no adoptable hasta que concedan** |
+| [`hove-io/navitia`](https://github.com/hove-io/navitia) | plataforma de movilidad completa, usada por operadores reales | **AGPL-3.0** (33.447 B, `9beab70a2fed`) | 457 | ⚠️ **AGPL: contamina el servicio en red** |
+| [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | validación operativa de feeds (CLI, web, Docker) | **Apache-2.0** (11.041 B, `6fd8d5f09ee1`) | 439 | ✅ se enchufa en el ingest |
+| [`transitland/transitland-atlas`](https://github.com/transitland/transitland-atlas) | directorio operativo de feeds y operadores del mundo | **CC-BY-4.0** (18.440 B, `bbc1bc00da26`) | 204 | ✅ como censo de partida |
+
+🔑 **COMPARACIÓN QUE ESTE VERTICAL NECESITABA Y NO TENÍA:** el vertical del **padrón obligatorio** (pasadas
+85–88) lleva **seis pasadas** sin un solo producto operable de terceros; el vertical de la **norma
+voluntaria** tiene **cinco** en una sola pasada, dos de ellos permisivos y con más de 400 estrellas.
+⇒ **La diferencia no es la madurez del vertical: es la dirección de la interfaz** (`Patrón 106`).
+
+⚠️ **AVISO DE CONCESIÓN PARA UN ENCARGO, por orden de riesgo:**
+1. 🔴 **`transitous` (794★) no tiene permiso leíble.** El más tentador es el que no se puede usar.
+2. ⚠️ **`navitia` y `transit_model` son AGPL-3.0**: si el entregable es un servicio en red, **la obligación
+   de ceder fuente alcanza al servicio**, no sólo a la distribución.
+3. ✅ **`motis` (MIT) y `gtfs-validator` (Apache-2.0) son los dos que un encargo puede tomar sin
+   conversación jurídica.**
+4. 🔑 **La norma GBFS es CC-BY-3.0, no una licencia de software**: atribución obligatoria y **sin cláusula
+   de patentes**. **Las dos mitades del plano se conceden distinto.**
+
+🔴 **ESTA TABLA LA PARÓ LA PUERTA DE HIGIENE, Y SE DEJA DICHO** (`89-D7`, §688): tres de sus filas
+publicaban la familia de licencia **sin la medida del cuerpo al lado**, entre ellas
+**`hove-io/navitia`**, cuya `AGPL-3.0` **se había tomado del índice de GitHub y no se había leído**. Al
+leerla resultó **correcta** —y apareció bajo la grafía **`COPYING`**, no `LICENSE`— **pero un valor
+acertado publicado sin evidencia sigue siendo un defecto: la puerta tenía razón al pararlo.**
