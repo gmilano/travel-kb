@@ -3574,6 +3574,28 @@ La licencia obligatoria de quien vende viaje **no es federal**: es **TICO** en O
 cumplimiento, es un CONSOLIDADOR de padrones provinciales/estatales** — porque un cliente con red en
 Ontario, California y Florida **tiene tres registros distintos, tres renovaciones y ningún dato común**, y
 **ninguno de los tres se puede consultar por máquina.**
+
+### Añadido pasada 86 (2026-12-28) — North America: el padrón fragmentado **sigue sin dataset**, y ahora se sabe que eso NO es una peculiaridad regional
+
+**Medido hoy, con el mismo índice y el mismo control positivo que las otras tres regiones**
+(`gh api search/repositories`, que **indexa nombre, descripción y topics y NO el cuerpo de los ficheros** —
+obligación 63, el cero acota los METADATOS):
+
+| padrón | emisor | acceso por máquina | repos |
+|---|---|---:|---:|
+| **TICO** (Ontario) | Travel Industry Council of Ontario | buscador de consumidor | **0** (medido por la 85) |
+| *seller of travel* | estatutos estatales de EE.UU. | buscador por estado | **0** (medido por la 85) |
+
+🔑 **Lo que esta pasada añade no es una cifra nueva de la región: es que su cero DEJÓ DE SER ESPECIAL.**
+La pasada 85 leyó la fragmentación de North America como la causa de que no haya ni clase nacional ni
+código. **Esta pasada mide el mismo cero en Dinamarca, Países Bajos y México, que NO están fragmentados**
+⇒ **la fragmentación no es la variable.** La variable es si el padrón se publica como DATO.
+
+⚠️ **Y el entregable que la 85 propuso para la región —un CONSOLIDADOR de padrones— queda reforzado por
+una razón distinta de la que lo propuso:** no hace falta consolidar porque la obligación esté repartida,
+hace falta porque **ninguno de los padrones repartidos se puede leer por máquina**, y un consolidador que
+raspa 13 buscadores de consumidor **es 13 raspadores de mantenimiento**, no un producto. ⇒ **Dígase el
+coste de mantenimiento en la propuesta** (`Patrón 102`).
 ### EMEA
 
 #### Añadido pasada 77 (2026-12-18) — la región tiene a la vez al ADVERSARIO y al ECOSISTEMA, y el emisor de la norma escondió la norma
@@ -7261,6 +7283,36 @@ esta KB tiene **la cifra**, del emisor de la obligación:
 hay**. El entregable vendible **no es el motor de cumplimiento** —el padrón no se puede consultar— sino
 **la renovación**: 1.042 licencias vencieron el mismo día y 42 llegaron tarde o incompletas. **Eso es un
 calendario con consecuencia económica y nadie lo ha instrumentado.**
+
+### Añadido pasada 86 (2026-12-28) — EMEA: 🥇🥇 **Dinamarca y Países Bajos publican dato abierto de primer nivel y su padrón de viaje tiene CERO código — el país abierto NO hace legible al padrón**
+
+**El hallazgo de la pasada, y es un control positivo el que lo produce, no una ausencia.**
+La pasada 85 cerró con `1.624` titulares ATOL y cero código, y dejó abierta la lectura cómoda de que
+*«Brasil publica datos abiertos y Europa no»*. **Esta pasada la mata con el índice en la mano:**
+
+| padrón de garantía de viaje | país | acceso por máquina | repos del padrón | 🔎 **dato abierto del MISMO país** |
+|---|---|---|---:|---:|
+| **Rejsegarantifonden** | Dinamarca | buscador de consumidor | **0** | **`datafordeler denmark` → 6** |
+| **SGR reisgarantie** / `garantiefonds reizen` | Países Bajos | buscador de consumidor | **0** | **`pdok nederland` → 7** |
+| **ATOL** (1.624 titulares) | Reino Unido | buscador de consumidor | **0** (p85) | `org:alphagov travel` → **4, todos MIT** |
+| `resegarantilagen` / `kammarkollegiet` | Suecia | — | **0** / 1 (ajeno) | — |
+| `reisegarantifondet` / `pakkereiser` | Noruega | — | **0** | — |
+
+🔑 ***!!! **DINAMARCA Y PAÍSES BAJOS ESTÁN ENTRE LOS ESTADOS CON LA INFRAESTRUCTURA DE DATO ABIERTO MÁS
+MADURA DEL MUNDO —Datafordeler y PDOK, con 6 y 7 repositorios en ESTE MISMO ÍNDICE— Y SU PADRÓN DE
+GARANTÍA DE VIAJE TIENE CERO.*** !!!*** ⇒ **La apertura de datos del PAÍS no se propaga al PADRÓN.** La
+API tiene que estar **sobre el padrón**, no en el país. 📌 **Esto convierte el `Patrón 100` en algo
+accionable: no se pregunta «¿este país publica datos?» —se pregunta «¿ESTE registro tiene endpoint?».**
+
+✅ **Control positivo del canal, al lado del cero** (obligación 63): el Reino Unido **sí** publica código de
+viaje —`alphagov/travel-advice-publisher` (MIT, 8★), `alphagov/fco` (MIT, 4★),
+`alphagov/foreign-travel-content-checker` (MIT, 0★)— **y los tres son AVISO DE VIAJE AL CIUDADANO, ninguno
+es el padrón ATOL.** ⇒ **El Estado publica código del viaje que ACONSEJA y no del viaje que REGULA.**
+
+⚠️ **Límite declarado, y es el mismo de la 85 agravado:** `www.caa.co.uk`, `www.sgr.nl` y
+`www.rejsegarantifonden.dk` **no son alcanzables desde este entorno** (`connect_rejected`, HTTP 403 de la
+política de red — **no es inexistencia**, obligación 9). **El acceso «buscador de consumidor» de la tabla
+se afirma por fuente secundaria y por la ausencia de dataset en los índices, NO por lectura del sitio.**
 ### APAC
 
 #### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
@@ -10676,6 +10728,28 @@ acceso, NO prueba de inexistencia.** **Un hueco informado es información; el si
 encargo que se deriva de lo medido **no es de cumplimiento sino de HIGIENE DE LICENCIA**: quien construya
 sobre el ecosistema `flyai` **necesita que el fichero de concesión exista antes de escribir una línea**, y
 eso es un entregable de dos días que desbloquea un ecosistema entero.
+
+### Añadido pasada 86 (2026-12-28) — APAC: el hueco de cifra del emisor **se vuelve a declarar en lugar de rellenarse**, y la región aporta el contraejemplo de adopción
+
+**`G85-3` sigue abierto y se declara otra vez: no se halló cifra de población obligada publicada por el
+emisor para ninguna jurisdicción de la región.** ⚠️ **Hueco de búsqueda, NO prueba de inexistencia**
+(obligación de `G84-1`). **Dos pasadas consecutivas sin cerrarlo.** 🔴 **Esta pasada NO gastó presupuesto
+en reabrirlo: el plano nominado era API × región, y APAC no aportaba ninguna celda con padrón legible.**
+Se dice en lugar de omitirlo: **el silencio parece cobertura.**
+
+**Lo que la región sí aporta este ciclo, y es de ADOPCIÓN, no de padrón** (fuentes de industria,
+autodeclaradas — marcadas como tales):
+
+| dato | fuente | lectura |
+|---|---|---|
+| **64 %** de los viajeros de APAC usan AI al planificar o durante el viaje | Booking.com, vía Skift (27-abr-2026) | **[fuente de proveedor]** |
+| **79 %** de las empresas de viaje de la región ya usan AI y **97 %** planea hacerlo | informe *Future of APAC Travel 2026*, Expedia Group | **[fuente de proveedor]** |
+| **39 %** la usa para investigación y planificación | Web in Travel, vía Phocuswright | **[sin verificar]** cifra que **no cuadra** con el 64 % de arriba |
+| multa de **763 M USD** a Trip.com Group por el regulador chino (antimonopolio, jul-2026) | prensa sectorial | **el hecho regulatorio más concreto de la región** |
+
+🔴 **Las dos primeras cifras son de los dos mayores OTA del mundo midiendo su propio mercado, y la tercera
+las contradice.** Se publican con el emisor pegado y **no se promedian** (obligación 60). **Para un
+encargo: la adopción de APAC se cita como rango 39–79 % según quién mida, nunca como un número.**
 ### LATAM
 
 #### Añadido pasada 77 (2026-12-18) — el PRIMER cero de LATAM de esta KB que se publica con su control PASADO en la misma frase
@@ -14307,6 +14381,55 @@ todo el plano:** **Brasil es el único mercado del mundo donde la capa de cumpli
 construir SOBRE UN DATO y no sobre un PDF.** El entregable inmediato es la **conciliación padrón × registro
 fiscal por municipio** —la pregunta *¿quién opera sin inscripción?*—, que ya está planteada por
 `Master_Cadastur-vs-CNPJ` **y no es cedible porque no tiene concesión: se re-escribe.**
+
+### Añadido pasada 86 (2026-12-28) — LATAM: 🥇🥇🥇 **TRES países, UNA región, UN oficio — y el código sigue a la API, no al país. La confusión de la pasada 85 queda ROTA aquí**
+
+**Esto es el entregable de la pasada.** La 85 publicó el `Patrón 100` («el padrón legible fabrica
+ecosistema») con **`n=5`, cuatro celdas en EMEA/NA y la única celda con API en LATAM** — y lo dijo de sí
+misma: **API y región estaban confundidas.** Se rompen **manteniendo la región constante**:
+
+| padrón | país | emisor | acceso por máquina | repos del padrón | código real leído |
+|---|---|---|---|---:|---:|
+| **Cadastur** | Brasil | Ministério do Turismo | 🟢 **API pública** | **14** | **7 código** (p85) |
+| **RNT** | Colombia | **MinCIT**, dataset `thwd-ivmp` en `datos.gov.co` (Socrata) | 🟢 **dataset descargable** | **10** | **4 código, 1 MIT** |
+| **RNT** | México | **SECTUR** | 🔴 **buscador web, SIN dataset** | **0** | **0** |
+
+✅ **Controles positivos en el MISMO índice, pegados al cero** (obligación 63, el cero acota los
+metadatos): **`turismo mexico` → 62** y **`sectur` → 56**. ⇒ ***!!! **EL CERO DE MÉXICO NO ES UN CERO DE
+MÉXICO: el índice devuelve 62 repositorios de turismo mexicano. Es un cero DEL PADRÓN.*** !!!***
+✅ Control negativo: `zzyzx inexistente qqq` → **0**.
+
+🔑 ***!!! **MISMA REGIÓN. MISMO OFICIO (prestador de servicios turísticos). MISMO TIPO DE OBLIGACIÓN
+(inscripción obligatoria con certificado). LA API VARÍA Y EL CÓDIGO VARÍA CON ELLA.** Eso es exactamente
+la separación que `86-P1` vino a buscar, y **deja «Brasil publica datos abiertos» sin trabajo que hacer en
+la explicación**: México también es LATAM, también es grande, también obliga — **y no publica el padrón
+como dato.*** !!!***
+
+**Cifras de población obligada, cada una con el PROGRAMA que la emite** (obligación 60):
+
+| población obligada | programa que la emite | clase | código |
+|---|---|---:|---:|
+| **50.494** agencias activas | **Cadastur, Ministério do Turismo** (Brasil) | 10⁴–10⁵ | 14 repos, 3 MIT |
+| **+28.000** prestadores inscritos | **RNT, SECTUR** (México) — boletín de `gob.mx`, al **31-jul-2021** | **10⁴** | **0** |
+| **47.819** guías | **Cadastur** (Brasil), otra categoría del mismo padrón | 10⁴ | **0 dirigido a la categoría** |
+| *128.700+ establecimientos activos* | **un vendedor de scraping (Apify)**, NO el emisor | — | 🔴 **[sin verificar — no se usa]** |
+
+🔴 **La cifra de México es del EMISOR pero tiene cinco años** (boletín de SECTUR, dato al 31-jul-2021, que
+reporta un alza de más del 40 % desde los 19.900 de dic-2018). **Se usa SÓLO para asignar CLASE (10⁴), que
+es robusta a un error de miles**, y **no para ninguna conclusión que dependa del dígito** (`G86-2`).
+🔴 **Y la cifra de 128.700 de Colombia NO SE USA: la publica un actor de Apify que vende el scraping del
+RNT, es decir, un interesado en que el padrón parezca grande.** ⚠️ **El dato oficial no se pudo leer
+porque `www.datos.gov.co` no es alcanzable desde este entorno** (`G86-3`).
+
+**Dos cosas más que mide esta celda y que no son el titular:**
+
+- 🥇 **Perú puso un asistente conversacional de AI en su plataforma OFICIAL de turismo el 7-abr-2026** y lo
+  presentó como el primero de Sudamérica integrado en una plataforma nacional de turismo. Chile tiene
+  asistente AI en su app de viaje. ⇒ **El Estado de la región SÍ pone AI de cara al viajero — y sigue sin
+  poner código del padrón** (`86-P6`, ver `intel/trends.md`).
+- 🟡 **No se halló norma de IA específica de viaje en LATAM** (Brasil, México, Colombia): **OCTAVA pasada
+  consecutiva** (`G86-1`). ⚠️ **Hueco de búsqueda, no prueba de inexistencia.** **El único marco citado por
+  las fuentes de la región sigue siendo el Reglamento de IA de la UE.**
 ## Posicionamiento Globant
 
 1. **Vender la brecha planificación→compra, no "un agente que reserva".** 52/2 en EE.UU.,
@@ -18770,3 +18893,92 @@ nombrando **ATOL** y **CASS** como programas y no como «el CAA» y «IATA».
 código del PRINCIPAL y 50.494 tiene código de TERCEROS que raspan el padrón**, y **los 1.624 de ATOL
 conviven con un articulado GRATIS**. ⇒ **La variable que separa las filas no es el tamaño ni el precio de
 la especificación: es si el padrón de obligados se puede CONSULTAR POR MÁQUINA** (`Patrón 100`).
+
+## Regional-insert pointer — pasada 87
+
+Las cuatro regiones de la pasada 86 están escritas **dentro** del bloque único
+`## Opportunities by region`, una `### Añadido pasada 86 (2026-12-28)` al final de cada `### <Región>`,
+insertadas **de abajo hacia arriba** por `compose/pasada86_puerta.py`.
+
+| región | titular |
+|---|---|
+| North America | el cero de la región **dejó de ser especial**: la fragmentación NO es la variable, porque Dinamarca, Países Bajos y México miden el mismo cero sin estar fragmentados |
+| EMEA | 🥇🥇 **Dinamarca y Países Bajos publican dato abierto de primer nivel (Datafordeler 6, PDOK 7) y su padrón de viaje tiene CERO** ⇒ la apertura del PAÍS no se propaga al PADRÓN |
+| APAC | `G85-3` **se vuelve a declarar sin cerrar**; lo que la región aporta es adopción autodeclarada por los dos mayores OTA, **39–79 % según quién mida** |
+| LATAM | 🥇🥇🥇 **tres países, una región, un oficio: Cadastur 14 repos · RNT Colombia 10 · RNT México 0** — la API varía y el código varía con ella |
+
+⚠️ **MIDE, NO HEREDES — Y ESTA VEZ EL PUNTERO FALLÓ.** El puntero de la 85 declaraba que el bloque LATAM
+**terminaba en la línea 14179**; la medición con `awk` sobre el fichero vivo, **antes de tocar un byte**,
+dio **14309**: **130 líneas de desfase**, porque la propia 85 insertó después de medir y **dejó escrito su
+número de ANTES**. 🔑 **Dos pasadas acertando el puntero (84 y 85) no lo hicieron fiable: lo hicieron
+parecer fiable.** ⇒ **Las fronteras de esta pasada se midieron y las de la 87 se vuelven a medir.**
+📌 Fronteras **tras** esta inserción, medidas al cerrar: bloque único `560..14432`, cabeceras de la 86 en
+**3578 (NA) · 7287 (EMEA) · 10732 (APAC) · 14385 (LATAM)**, las cuatro **dentro** del bloque y con las
+cuatro regiones `###` intactas. **Vuélvanse a medir de todos modos.**
+
+## Huecos declarados de la pasada 86
+
+Un hueco informado es información; el silencio parece cobertura.
+
+- **`G86-1` — NO SE HALLÓ NORMA DE IA ESPECÍFICA DE VIAJE EN LATAM.** Brasil, México y Colombia, **OCTAVA
+  pasada consecutiva**. El único marco que citan las fuentes de la región es el **Reglamento de IA de la
+  UE**. ⚠️ **Hueco de búsqueda, NO prueba de inexistencia.**
+- **🔴 `G86-2` — LA CIFRA DE POBLACIÓN OBLIGADA DE MÉXICO TIENE CINCO AÑOS.** **+28.000 prestadores
+  inscritos** es del boletín de SECTUR en `gob.mx` **con dato al 31-jul-2021** (sobre 19.900 en dic-2018).
+  **Es del EMISOR, que es lo que exige la obligación 60, pero no es actual.** ⇒ **Se usa SÓLO para asignar
+  CLASE (10⁴)** y para ninguna conclusión que dependa del dígito.
+- **🔴 `G86-3` — EL DATO OFICIAL DEL RNT DE COLOMBIA NO SE LEYÓ.** El dataset existe y está identificado
+  (`thwd-ivmp`, MinCIT, en `datos.gov.co`, con campos `codigo_rnt`, `estado_rnt`, `categoria`,
+  `habitaciones`, `camas`, `num_emp1`), **pero `www.datos.gov.co` no es alcanzable desde este entorno**
+  (ver `G86-5`). **La única cifra de volumen hallada —128.700+ establecimientos activos— la publica un
+  actor de Apify que VENDE el scraping del RNT**, es decir, un interesado en que el padrón parezca grande.
+  🔴 **NO SE USA, ni siquiera para clase.** ⇒ **Colombia entra en la tabla por su ACCESO (dataset), que sí
+  está verificado documentalmente, y NO por su población.**
+- **🔴 `G86-4` — EL TIPO DE PROPIETARIO DE LAS FILAS NO SE PUDO LEER.** `gh api users/{login}` devuelve
+  **403** en este entorno (*«sessions are bound to their configured repositories»*). ⇒ **La afirmación «las
+  filas del padrón son de TERCEROS y no del obligante» se sostiene por la vía ORGANIZACIÓN** (`org:mincit`,
+  `org:MinTur`, `org:sectur` → 422, contra `user:govbr` → **17** y `org:alphagov travel` → **4**), **no por
+  el tipo de cuenta de cada propietario.** ⚠️ **Un `422` de `org:` significa «no existe O no es visible»,
+  luego acota, no prueba.**
+- **🔴 `G86-5` — CINCO DOMINIOS OFICIALES NUEVOS FUERA DE LA POLÍTICA DE RED, Y UNO DE ELLOS TUMBÓ UNA
+  PREDICCIÓN.** `www.datos.gov.co`, `www.sgr.nl`, `www.rejsegarantifonden.dk`, `dados.gov.br` y
+  `www.datatur.sectur.gob.mx` dan **`connect_rejected` / HTTP 403 de la política de red y `ENOTFOUND` por
+  el otro canal** — **política de red, NO inexistencia** (obligación 9). Se suman a `www.iata.org`,
+  `openlogisticsfoundation.org`, `git.openlogisticsfoundation.org` y `www.caa.co.uk`. **DEUDA DE FUENTE
+  PRIMARIA: DECIMOTERCERA PASADA.** **No es retirable sin que el propietario del entorno permita esos
+  hosts.**
+- **`G86-6` — LÍMITE DEL ÍNDICE, QUE ACOTA TODOS LOS CEROS DE ESTA PASADA** (heredado de `85-D2`,
+  obligación 63). `search/repositories` indexa **nombre, descripción y topics, NO el cuerpo de los
+  ficheros**. ⇒ **Los ceros de los padrones acotan los METADATOS.** ✅ **Y esta pasada lo publica con
+  control positivo PEGADO A CADA CERO, no una vez al final:** `turismo mexico` **62** y `sectur` **56**
+  junto al cero de México; `datafordeler denmark` **6** y `pdok nederland` **7** junto al cero nórdico/NL;
+  `turismo brasil` **121** y `cadastur` **14** junto a Brasil. ✅ Control negativo: `zzyzx inexistente qqq`
+  **0**.
+
+## Market size — addendum de la pasada 86 (la serie de población obligada gana su tercera región-país, y por primera vez DOS celdas del mismo oficio difieren sólo en el acceso)
+
+**La 84 abrió la serie (20.000 agentes CASS, clase 10⁴), la 85 añadió el peldaño de 10³ (ATOL 1.624, TICO
+~2.400). Ésta añade la celda que convierte la serie en una COMPARACIÓN controlada:**
+
+| población obligada | programa que la emite | clase | acceso por máquina | código abierto medido |
+|---|---|---:|---|---:|
+| 47 agentes (Changi) | operador aeroportuario | 10¹–10² | — | **0** |
+| **1.624 titulares ATOL** | esquema ATOL, **UK Civil Aviation Authority** (7-oct-2026) | **10³** | 🔴 buscador | **0** |
+| ~**2.400** agencias y mayoristas | **registro TICO, Ontario** | **10³** | 🔴 buscador | **0** |
+| ~**20.000** agentes de carga | **programa de agencia de carga / CASS, IATA** | 10⁴ | — | código **del principal** |
+| **+28.000** prestadores inscritos | **RNT, SECTUR** (México, dato al 31-jul-2021) | **10⁴** | 🔴 **buscador, sin dataset** | **0** |
+| **47.819** guías | **Cadastur** (Brasil), otra categoría del mismo padrón | 10⁴ | 🟢 API | **0 dirigido a la categoría** |
+| **50.494** agencias activas | **Cadastur, Ministério do Turismo** (Brasil) | **10⁴–10⁵** | 🟢 **API pública** | **14 repos, 3 MIT** |
+| *(RNT Colombia: población NO verificada, `G86-3`)* | **RNT, MinCIT** (Colombia) | — | 🟢 **dataset Socrata** | **10 repos, 1 MIT** |
+| parte usuaria europea | norma de la UE | ≥10⁵ | — | código **del obligado** |
+
+🔑 **ESTO SIGUE SIENDO TAMAÑO DE POBLACIÓN OBLIGADA Y NO TAMAÑO DE MERCADO, y se publica como tal.**
+No dice cuánto dinero mueve el plano; dice **cuántos sujetos están obligados**.
+
+🔴 **Y la columna nueva es la que decide.** Léase la tabla por CLASE y el `Patrón 98` se sostiene a medias:
+**+28.000 (10⁴) tiene cero y 20.000 (10⁴) tiene código del principal.** Léase por **ACCESO** y no queda
+ningún desorden: ***!!! **LAS TRES CELDAS CON 🟢 TIENEN CÓDIGO Y LAS CINCO CON 🔴 TIENEN CERO, A TRAVÉS DE
+TRES REGIONES Y DE CUATRO ÓRDENES DE MAGNITUD DE POBLACIÓN.*** !!!*** ⇒ **El acceso por máquina ordena la
+tabla mejor que el tamaño.** 📌 **Pero no la explica sola:** las 🟢 son también las de población mayor, y
+**esta pasada NO puede separar acceso de población** — sólo pudo separar acceso de REGIÓN. **Queda
+nominado, no concluido** (ver `intel/trends.md §661`).

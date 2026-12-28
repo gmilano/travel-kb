@@ -3778,3 +3778,43 @@ produce no es una plataforma de cumplimiento sino un EXTRACTOR** —y eso es pre
 Brasil, que es el único sitio donde el padrón se puede leer. ⇒ **Para un encargo, la capa vendible no es
 «el Odoo del ATOL»: es la INGESTA + CONCILIACIÓN del padrón contra el registro mercantil, que es lo que
 `Master_Cadastur-vs-CNPJ` ya intenta y no puede cederse por no tener concesión.**
+
+## El vertical del padrón con API: por quinta pasada consecutiva no hay «Odoo» de esto — pero esta vez se sabe qué producto SÍ aparece, y aparece DOS VECES (2026-12-28, pasada 86)
+
+**La celda de PRODUCTO vuelve a estar vacía y el cero ya no es la noticia.** Lo medido hoy, con denominador
+y control al lado:
+
+| Plataforma candidata | Repo | Licencia **verificada** | ★ | Stack | Veredicto para el vertical |
+|---|---|---|---:|---|---|
+| **Almacén analítico del RNT** | [`martincito306/rnt-turismo-bi`](https://github.com/martincito306/rnt-turismo-bi) | 🔴 **SIN CONCESIÓN** (34×404, repo **vivo**) | 0 | T-SQL, modelo en estrella, Power BI | **La forma de producto más cercana del padrón colombiano — y no se puede partir de ella.** |
+| **Lector del dataset RNT** | [`JEYFAR/datos-abiertos-rnt-mvc`](https://github.com/JEYFAR/datos-abiertos-rnt-mvc) | **MIT** (cuerpo 1.032 B leído) | 0 | MVC sobre `datos.gov.co` | **Herramienta, no plataforma.** Útil como **ingesta** de un producto propio. |
+| **SDK de la API FNRH** | [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | 🔴 **SIN CONCESIÓN** (ídem, **vivo**) | 0 | PHP | **Cliente tipado de una API OFICIAL de padrón** — el único del censo. **No cedible.** |
+| **Padrón de guías** (Cadastur, **47.819**) | — | — | — | — | 🔴 **NO HAY NADA DIRIGIDO A LA CATEGORÍA.** `cadastur guia` **3** y los tres son el extractor del padrón entero o plataformas de turismo litoral ajenas. |
+| *«Odoo» del trámite de inscripción* | — | — | — | — | 🔴 **NO EXISTE, quinta pasada.** `rnt sectur` **0** · `registro nacional de turismo mexico` **0** · `prestadores de servicios turisticos mexico` **0** · `rejsegarantifonden` **0** · `sgr reisgarantie` **0**. ✅ Controles positivos: `turismo mexico` **62**, `sectur` **56**, `datafordeler denmark` **6**, `pdok nederland` **7**. |
+
+🔑 ***!!! **LA LECTURA DE PRODUCTO, Y ES LA QUE VENDE: EN LOS DOS PADRONES CON ACCESO POR MÁQUINA APARECIÓ
+EL MISMO PRODUCTO, Y NO ES UNA PLATAFORMA DE CUMPLIMIENTO — ES LA CONCILIACIÓN DEL PADRÓN CONTRA EL
+REGISTRO MERCANTIL.*** !!!*** En Brasil es
+[`dsantana77/Master_Cadastur-vs-CNPJ`](https://github.com/dsantana77/Master_Cadastur-vs-CNPJ) (padrón ×
+CNPJ por municipio, medido por la 85). En Colombia es
+[`LAX0509/prospeccion-datos-abiertos`](https://github.com/LAX0509/prospeccion-datos-abiertos) (*«base de
+clientes verificada con datos abiertos de Colombia (RNT/datos.gov.co) cruzada con…»*).
+🔴 **Y LOS DOS ESTÁN SIN CONCESIÓN.** ⇒ **Dos países, dos padrones, el mismo producto emergente y la misma
+imposibilidad de partir de él. Eso no es una coincidencia: es una CELDA DE MERCADO señalada dos veces por
+el propio ecosistema.**
+
+📌 **Qué se cotiza, entonces.** No «el Odoo del RNT». **La INGESTA + CONCILIACIÓN del padrón contra el
+registro mercantil, re-escrita desde cero** —porque las dos implementaciones que existen no se pueden
+copiar— **con `JEYFAR/datos-abiertos-rnt-mvc` (MIT) y `rsornellas/cadastur-to-csv` (MIT) como las dos
+únicas piezas heredables.** ⚠️ **Y con el aviso de alcance escrito en la propuesta: esta arquitectura
+funciona en Brasil y Colombia y NO funciona en México, Dinamarca, Países Bajos, Reino Unido ni Ontario,
+porque allí no hay primer eslabón.**
+
+### ⚠️ Lo que esta sección NO afirma
+
+- **No afirma que México, Dinamarca o Países Bajos carezcan de plataforma**: afirma que **no aparece en un
+  índice que no lee el cuerpo de los ficheros** (`G86-6`). Los ceros acotan metadatos.
+- **No afirma haber leído los padrones**: `www.datos.gov.co`, `www.sgr.nl`, `www.rejsegarantifonden.dk`,
+  `dados.gov.br` y `www.datatur.sectur.gob.mx` **son inalcanzables desde este entorno por política de red**
+  (`G86-5`), que **no es inexistencia**. **El carácter «dataset» de Colombia y «buscador» de México se
+  afirma por documentación secundaria consistente, no por lectura directa del sitio.**

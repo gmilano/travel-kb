@@ -10573,3 +10573,127 @@ estarlo**.
 **Lo que esta receta NO promete, dicho con su medición:** fuera de Brasil **no hay primer eslabón**. Para
 un encargo en EMEA o North America la misma arquitectura **empieza por raspar una búsqueda web**, y eso
 cambia el riesgo legal y el coste de mantenimiento del entregable. **Dígase en la propuesta.**
+
+## Patrón 102 — **«El endpoint, no el país»**: cómo se decide en diligencia si un padrón de obligados es explotable
+
+**Qué dice.** El `Patrón 100` estableció que lo que fabrica ecosistema abierto sobre una obligación no es
+que la norma sea gratis sino que **el padrón de obligados sea legible por máquina**. Quedaba una ambigüedad
+que el propio patrón declaró: **su tabla tenía la única celda con API en LATAM**, de modo que *«el padrón
+legible fabrica ecosistema»* y *«Brasil publica datos abiertos y Europa no»* eran la misma frase.
+**Esta pasada separa las dos manteniendo la REGIÓN CONSTANTE:**
+
+| padrón | país | región | oficio | acceso por máquina | repos |
+|---|---|---|---|---|---:|
+| Cadastur | Brasil | **LATAM** | prestador turístico | 🟢 API pública | **14** |
+| RNT | Colombia | **LATAM** | prestador turístico | 🟢 dataset Socrata | **10** |
+| RNT | México | **LATAM** | prestador turístico | 🔴 buscador web | **0** |
+
+**Y en la dirección contraria, con el dato abierto del país como control:**
+
+| padrón | país | repos del padrón | dato abierto del país |
+|---|---|---:|---:|
+| Rejsegarantifonden | Dinamarca | **0** | `datafordeler denmark` **6** |
+| SGR reisgarantie | Países Bajos | **0** | `pdok nederland` **7** |
+
+🔑 ***!!! **LA APERTURA DE DATOS DEL PAÍS NO SE PROPAGA AL PADRÓN, Y LA REGIÓN NO EXPLICA NADA QUE EL
+ENDPOINT NO EXPLIQUE MEJOR.*** !!!***
+
+**Cómo se usa en diligencia, que es para lo que sirve.** Ante un encargo sobre una obligación con padrón,
+**la pregunta NO es «¿este país publica datos abiertos?» ni «¿esta región es madura?». Son estas cuatro, en
+este orden:**
+
+1. **¿El padrón tiene endpoint?** No «¿tiene web?». Endpoint: dataset descargable, API, export. **Si la
+   respuesta es un buscador de consumidor, el proyecto incluye un raspador y su mantenimiento.**
+2. **¿El endpoint es del OBLIGANTE o de un tercero?** Un actor de Apify que vende el scraping **no es un
+   endpoint**: es la prueba de que no lo hay. *(Medido: el único volumen publicado del RNT colombiano —
+   128.700+ — lo publica quien vende el raspado.)*
+3. **¿Qué concede el código que ya existe encima?** **Medido dos veces en dos países: el producto que
+   emerge sobre un padrón legible es la CONCILIACIÓN contra el registro mercantil, y las dos
+   implementaciones existentes están SIN CONCESIÓN.** ⇒ **Se re-escribe, no se copia.**
+4. **¿Publica el obligante código de SU PROPIO padrón?** **Medido: no.** Pero cuidado con la forma del
+   cero — ver abajo.
+
+**El refinamiento que esta pasada añade al `Patrón 96`/`98` y que NO estaba:** el Estado **sí** publica
+código de registros — `govbr/orgaosbr` (MIT) es un *«Javascript para exibir e Webservice para pesquisa no
+SIORG»*, o sea **un buscador de padrón publicado por el propio Estado brasileño**. Y `alphagov` publica
+cuatro repos MIT de viaje. ⇒ ***!!! **EL OBLIGANTE PUBLICA CÓDIGO DEL PADRÓN QUE **USA** PARA ADMINISTRARSE
+Y NO DEL PADRÓN QUE **IMPONE** A UN OFICIO REGULADO. Y publica código del viaje que ACONSEJA al ciudadano
+(aviso de viaje) y no del viaje que REGULA.*** !!!*** **Eso convierte `86-P6` de «el Estado no programa» en
+algo mucho más fino y mucho más útil: el Estado programa para sí mismo.**
+
+⚠️ **Lo que este patrón NO autoriza a decir.** Las tres celdas 🟢 son **también** las de mayor población
+obligada. **Esta pasada separó acceso de REGIÓN y NO pudo separar acceso de POBLACIÓN.** ⇒ **Hasta que se
+mida, «el endpoint» es la mejor variable ordenadora conocida, no una causa demostrada.**
+
+## Patrón 103 — **«El homógrafo ponderado por estrellas»**: por qué un censo en inglés puede medir otra industria entera sin que el conteo lo note
+
+**Qué dice.** Un término de oficio puede estar **capturado por un dominio de software ajeno**, y la captura
+**no se ve en el total: se ve en el ORDEN**. Medido esta pasada sobre las 20 primeras filas:
+
+| consulta | resultados | filas de turismo en las 20 primeras | las de MÁS estrellas son |
+|---|---:|---:|---|
+| `"tour guide"` | **10.644** | **8 de 20** | 🔴 **librerías de onboarding de UI**: `worker8/TourGuide` **2.601★**, `xcarpentier/rn-tourguide` **860★**, `souly1/ng-walkthrough` **230★**, `jrainlau/smartour` **156★**, `jakemmarsh/react-tour-guide` **151★** — más addons de *WoW* y *Kingdom of Loathing* |
+| `"guia de turismo"` | **113** | **20 de 20** | todas de **0★** |
+
+🔑 ***!!! **«TOUR GUIDE» EN GITHUB SIGNIFICA «RECORRIDO GUIADO DE PRODUCTO» ANTES QUE «PERSONA QUE GUÍA
+TURISTAS». ORDÉNESE POR ESTRELLAS Y LA PRECISIÓN DE VIAJE ES CERO; LAS OCHO FILAS REALES TIENEN ENTRE 10 Y
+123 ESTRELLAS.*** !!!*** ⇒ **Un censo que lea «las más populares primero» —que es lo que hace cualquiera—
+mide la industria equivocada al 100 %, y el conteo de 10.644 no avisa.**
+
+**Y el corolario que corrige una conclusión de la pasada 85.** La 85 selló que *«la ventaja del castellano
+escala con cuán PROPIO es el término»*. **`guía de turismo` es una traducción literal y alcanzó 20 de 20,
+igual que un nombre propio.** ⇒ **La variable no es cuán propio es el término castellano: es cuán
+CAPTURADO está el término INGLÉS por otro dominio de software.** El castellano gana aquí **no por ser
+preciso, sino porque nadie escribe librerías de onboarding en castellano.** 📌 **n=1 para esta reformulación
+— se publica como hipótesis con su n, no como ley.**
+
+**Contramedida operativa:** ante cualquier término de oficio en inglés, **léanse las 10 primeras filas
+ORDENADAS POR ESTRELLAS antes de usar el total para nada.** Si las de más estrellas son de otro dominio,
+**el total es de otro dominio**.
+
+## Receta 195 — Montar la ingesta y la conciliación de un padrón de obligados del viaje, con lo único que hoy concede algo
+
+**Aplica a:** Brasil (Cadastur) y Colombia (RNT). 🔴 **NO aplica a México, Dinamarca, Países Bajos, Reino
+Unido ni Ontario: allí no existe el primer eslabón y la receta empieza por un raspador.**
+
+```
+[FUENTE]  padrón del obligante con endpoint
+          Brasil   : API pública de Cadastur          (medida por la p85)
+          Colombia : dataset Socrata `thwd-ivmp` en datos.gov.co, MinCIT
+          │   campos: codigo_rnt, estado_rnt, departamento/municipio,
+          │           categoria, sub_categoria, habitaciones, camas, num_emp1, ano
+          │   ⚠️ el host NO es alcanzable desde este entorno (G86-5): confírmese
+          │      el endpoint antes de comprometer fecha con un cliente
+          ▼
+[INGESTA]  rsornellas/cadastur-to-csv        MIT (cuerpo 1.032 B, huella 69539425723b)
+           JEYFAR/datos-abiertos-rnt-mvc     MIT (cuerpo 1.032 B, misma huella)
+          │   Go sin dependencias el primero; patrón $limit/timeout/raise_for_status
+          │   el segundo. ⇒ LAS DOS ÚNICAS PIEZAS HEREDABLES DE TODA LA RECETA.
+          ▼
+[NORMALIZACIÓN]  el hueco de licencia nº1 — martincito306/rnt-turismo-bi plantea
+          │   ETL en T-SQL + modelo en estrella + Power BI y 🔴 NO CONCEDE NADA
+          │   (34×404 en 17 grafías × 2 ramas, repo VIVO)  ⇒ se re-escribe
+          ▼
+[CONCILIACIÓN]  🥇 LA CELDA DE MERCADO, señalada dos veces por el propio ecosistema
+          │   Brasil   : dsantana77/Master_Cadastur-vs-CNPJ   🔴 sin concesión
+          │   Colombia : LAX0509/prospeccion-datos-abiertos   🔴 sin concesión
+          │   ⇒ padrón × registro mercantil por municipio. SE RE-ESCRIBE, NO SE COPIA.
+          ▼
+[CONSULTA AGENTIC]  mcp-dir/cadastur_prestadores-mcp   MIT, sólo lectura, 1 herramienta
+          │   ⚠️ el CÓDIGO es MIT; el SERVICIO es de pago por consulta
+          │   ⇒ con volumen: re-implementar la herramienta sobre la ingesta propia
+          ▼
+[ANALÍTICA]  leticiamgusmao/observa_turismo   MIT — indicadores en R ya construidos
+             Guille1996/analisis-...-rnt      🔴 GPL-3.0 — copyleft, NO se incrusta
+```
+
+**Lo que esta receta NO promete, dicho con su medición:** **fuera de Brasil y Colombia no hay primer
+eslabón.** Para un encargo en EMEA o North America la misma arquitectura **empieza por raspar un buscador
+de consumidor**, y eso cambia el riesgo legal y el coste de mantenimiento del entregable.
+🔴 **Y para North America hay que decirlo con número: la obligación está repartida por estado y provincia,
+de modo que un consolidador no es «un raspador» sino TRECE, cada uno con su propio mantenimiento.**
+**Dígase en la propuesta.**
+
+**El aviso de licencia que esta receta lleva pegado:** **de las nueve piezas nombradas, CUATRO conceden
+(tres MIT y una GPL-3.0 copyleft) y CUATRO están SIN CONCESIÓN pese a estar VIVAS.** 🔴 **Y las dos con
+mejor forma de producto —el almacén en estrella y la conciliación— son dos de las que no conceden.**

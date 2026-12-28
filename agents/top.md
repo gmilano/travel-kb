@@ -6396,3 +6396,60 @@ está el texto del permiso.** Es el mismo cuarto canal que `retail` midió en su
 insignia decía `Proprietary`— **y aquí apunta al revés: allí el canal RESTRINGÍA de más, aquí CONCEDE de
 más, que es la dirección peligrosa para un estudio.*** !!!*** ⇒ **No se publica como MIT. No se publica
 como sin licencia. Se publica como DECLARACIÓN SIN GRANT, y el encargo es pedir el fichero.**
+
+## La capa de agentes del padrón con API — y el único agente nuevo publicable de la pasada NO es del padrón (2026-12-28, pasada 86)
+
+**Qué se midió y cómo:** existencia por **`git ls-remote`** (obligación 11; `curl -sI` sigue dando 403 en
+este entorno, decimoséptima pasada), estrellas y `pushed_at` por **`search/repositories`**, y **concesión
+LEÍDA DEL FICHERO** con `compose/pasada86_lector_concesion.py` — **17 grafías × 2 ramas**, y la **huella se
+toma del CUERPO y no del fichero** (obligación 1: se corta la línea de copyright antes de huellear).
+
+### La capa de agentes de los tres padrones, con concesión leída
+
+| Agente / herramienta | Repo | Concesión **leída del fichero** | ★ | Último push | Qué hace, y para qué sirve en un encargo |
+|---|---|---|---:|---|---|
+| **Lector MVC del dataset del RNT** | [`JEYFAR/datos-abiertos-rnt-mvc`](https://github.com/JEYFAR/datos-abiertos-rnt-mvc) | **MIT** (cuerpo **1.032 B**, huella `69539425723b`; fichero 1.063 B) | 0 | 2026-11-21 | **El único artefacto PERMISIVO del padrón de Colombia.** Consume `datos.gov.co` por HTTP con `$limit`/`timeout`. **Plantilla de ingesta, no producto.** |
+| **Análisis reproducible del RNT** | [`Guille1996/analisis-registro-nacional-turismo-rnt`](https://github.com/Guille1996/analisis-registro-nacional-turismo-rnt) | 🔴 **GPL-3.0** (cuerpo 34.760 B, huella `3b4c9c6cfa24`) — **la API de GitHub acierta aquí y MI PROPIO LECTOR FALLÓ, ver `86-D2`** | 0 | 2026-05-02 | Análisis en Python del padrón colombiano. **Copyleft: no se incrusta en entregable propietario.** |
+| **ETL + almacén en estrella del RNT** | [`martincito306/rnt-turismo-bi`](https://github.com/martincito306/rnt-turismo-bi) | 🔴 **SIN CONCESIÓN** (34×404 en 17 grafías × 2 ramas — **ausencia AFIRMABLE**, y el repo está **VIVO** por `ls-remote`) | 0 | 2026-10-31 | **Lo más parecido a una arquitectura de datos del padrón: T-SQL + modelo en estrella + Power BI + predictivo.** 🔴 **No tocable.** |
+| **Prospección comercial sobre el padrón** | [`LAX0509/prospeccion-datos-abiertos`](https://github.com/LAX0509/prospeccion-datos-abiertos) | 🔴 **SIN CONCESIÓN** (ídem, **vivo**) | 0 | 2026-11-19 | Cruza RNT × registro mercantil para base de clientes. **El gemelo colombiano de `Master_Cadastur-vs-CNPJ`: el MISMO producto aparece en los DOS padrones con API, y ninguno concede nada.** |
+| **SDK de una API oficial de padrón** | [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | 🔴 **SIN CONCESIÓN** (ídem, **vivo**) | 0 | 2026-02-04 | **SDK PHP de la API FNRH del Ministério do Turismo de Brasil** (Ficha Nacional de Registro de Hóspedes). **El único CONSUMIDOR TIPADO de una API oficial de padrón obligado de todo el censo.** 🔴 **Y no se puede ceder.** |
+| **Extractor del padrón brasileño** | [`rsornellas/cadastur-to-csv`](https://github.com/rsornellas/cadastur-to-csv) | **MIT** (cuerpo **1.032 B**, huella `69539425723b`; fichero 1.074 B) | 9 | — | **Re-leído esta pasada como control positivo: reproduce la huella.** Go, sin dependencias. **Extrae el padrón ENTERO vía su API pública.** |
+
+**Seis filas, y la asimetría es el hallazgo:** **dos conceden** (una MIT, una GPL-3.0 copyleft) y **cuatro
+no conceden nada pese a estar VIVAS**. 🔴 **Los dos artefactos con forma de producto —el almacén en
+estrella y el SDK de la API oficial— son precisamente los dos que no se pueden usar.**
+
+### 🥇 El agente nuevo publicable de la pasada, y no es del plano nominado
+
+| Agente | Repo | Concesión **leída del fichero** | ★ | Último push | Veredicto |
+|---|---|---|---:|---|---|
+| **Yuntu — motor de planificación de viaje** | [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | **MIT** (`LICENSE@main`, 1.065 B, cabecera `MIT License` leída) | **54** | 2026-11-23 | **Motor de planificación con RUTEO DETERMINISTA, POIs verificados y generación anclada en hechos.** ⇒ **La arquitectura que esta KB lleva recomendando desde el `Patrón base`: el LLM no inventa la ruta, la ruta la calcula un solver y el LLM la narra.** **Entra en la tabla.** |
+| Asistente de viaje genérico | [`RajveerSingh-24/ai_travel_agent`](https://github.com/RajveerSingh-24/ai_travel_agent) | **MIT** (cuerpo **1.032 B**, huella `69539425723b`; fichero 1.069 B) | **7** | 2026-09-01 | **Vivo y con concesión leída, pero 7★ y sin descripción.** ⚠️ **Se registra en `agents/trending.md` con su cifra al lado y NO se promueve a «agente principal»: padding con licencia verificada sigue siendo padding** (`retail` `89-P5`). |
+
+🔑 **La huella MIT de CUERPO `69539425723b` se reproduce TRES veces más esta pasada** —
+`JEYFAR/datos-abiertos-rnt-mvc` (fichero 1.063 B), `RajveerSingh-24/ai_travel_agent` (1.070 B) y
+`rsornellas/cadastur-to-csv` (1.074 B) — **con el CUERPO idéntico a 1.032 B en las tres y el FICHERO
+distinto en las tres.** ⇒ **n = 14 para la constante.** ***!!! **Los 31, 38 y 42 bytes de diferencia son la
+LÍNEA DE COPYRIGHT: el fichero mide el TITULAR, el cuerpo mide el PERMISO, y sólo el segundo es la
+licencia.*** !!!*** **Un comparador por tamaño de fichero habría declarado tres licencias distintas.**
+
+### 🔴 El defecto que esta pasada se encontró a sí misma: **un lector de licencias que clasificó GPL-3.0 como AGPL-3.0**
+
+`86-D2`, y es el **inverso exacto** de `89-D3` de `retail` (que llamó PROPIETARIA a la OpenLDAP Public
+License). ***!!! **EL TEXTO DE GPL-3.0 CONTIENE LITERALMENTE LA CADENA «GNU AFFERO GENERAL PUBLIC LICENSE»
+EN SU CLÁUSULA 13**, que es el permiso de enlazar con AGPL.*** !!!*** El resolutor de familia buscaba esa
+marca **en todo el cuerpo** y en orden AGPL→GPL, de modo que **todo GPL-3.0 del mundo se clasifica
+AGPL-3.0**, **en dirección RESTRICTIVA**.
+
+- **Cómo se cazó:** **no lo cazó un control** — lo cazó **desconfiar del propio lector y abrir el fichero**
+  cuando discrepó de la API de GitHub. 🔴 **Y la API tenía razón**, lo cual invierte la lección que esta
+  flota venía aplicando (`retail` 89 midió el campo `license` mal en 2 de 11 filas). ⇒ **El campo de la API
+  es una aserción de tercero Y el lector propio es un instrumento: discrepar no dice cuál de los dos falla.**
+- **La corrección, controlada en LAS DOS DIRECCIONES:** las familias GPL se resuelven por el **TÍTULO**
+  (primeros 200 caracteres) y no por el cuerpo. **`Guille1996/…`: AGPL-3.0 → GPL-3.0 ✅. Y
+  [`liketrek/TREK`](https://github.com/liketrek/TREK), que es AGPL-3.0 de verdad y ya estaba en esta KB:
+  sigue dando AGPL-3.0 ✅.** **Una corrección que sólo cambia la respuesta equivocada.**
+- 🔴 **Alcance heredado:** el mismo resolutor está en `compose/pasada85_lector_concesion.py`. **Ninguna
+  pasada anterior publicó un veredicto AGPL por esta vía** (la 85 sólo emitió MIT y SIN CONCESIÓN), **así
+  que el fallo estaba LATENTE y disparó con la primera entrada GPL-3.0 de la serie.** ⚠️ **Un instrumento
+  sin un caso de prueba por familia no está verificado, está sin estrenar.**

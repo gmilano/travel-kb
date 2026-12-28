@@ -6497,3 +6497,49 @@ topics — no el cuerpo de los ficheros**. Control: `"permission is hereby grant
 `LICENSE` MIT) devuelve **94**; `license` como palabra suelta, **93.537**. ⇒ **Los ceros de este plano
 acotan los METADATOS, no el concepto**, y se publican así. ✅ **Control positivo:** `cadastur` = **14** en
 el mismo índice.
+
+## El sustrato del padrón con API: lo que hay que tener para consumir uno, y los cinco padrones que no lo permiten (2026-12-28, pasada 86)
+
+**La capa fundacional de este plano no es AI ni es de viaje: es un CLIENTE DE DATO ABIERTO.** El padrón de
+Colombia se publica en `datos.gov.co`, que es un portal **Socrata**, y el de Brasil expone **API pública**.
+Lo que un encargo necesita bajo la capa agentic es, por tanto, lo mismo que necesitaría para cualquier
+dataset público — **y eso es una buena noticia, porque está bien licenciado**:
+
+| Cimiento | Repo | Licencia | ★ | Por qué importa aquí | ¿Base para AI? |
+|---|---|---|---:|---|---|
+| **Lector del dataset del RNT** | [`JEYFAR/datos-abiertos-rnt-mvc`](https://github.com/JEYFAR/datos-abiertos-rnt-mvc) | **MIT** (cuerpo 1.032 B, huella `69539425723b` — **leída del fichero**) | 0 | **El único cimiento PERMISIVO del padrón colombiano.** Patrón de consumo con `$limit`, `timeout` y `raise_for_status()`. | **Sí** — plantilla de ingesta |
+| **Extractor del padrón brasileño** | [`rsornellas/cadastur-to-csv`](https://github.com/rsornellas/cadastur-to-csv) | **MIT** (cuerpo 1.032 B, **misma huella**) | 9 | Go, **sin dependencias**, paginación automática sobre la **API pública** de Cadastur. **Re-leído esta pasada como control positivo.** | **Sí** |
+| **SDK de la API FNRH** (MinTur, Brasil) | [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | 🔴 **SIN CONCESIÓN** (34×404 en 17 grafías × 2 ramas; **repo VIVO**) | 0 | **El único CONSUMIDOR TIPADO de una API oficial de padrón obligado en todo el censo de esta KB** — Ficha Nacional de Registro de Hóspedes. | **No tocable** — y es el que más falta hace |
+| **Almacén analítico del padrón** | [`martincito306/rnt-turismo-bi`](https://github.com/martincito306/rnt-turismo-bi) | 🔴 **SIN CONCESIÓN** (ídem; **vivo**) | 0 | **El esqueleto de almacén que un cliente pediría:** ETL en T-SQL, modelo en estrella, Power BI y modelo predictivo. | **No tocable** — y es el más ambicioso |
+| **Dataset oficial `thwd-ivmp`** (RNT, MinCIT) | publicación del propio regulador en `datos.gov.co` | **n/a — no es software** | — | **El cimiento de verdad.** Campos `codigo_rnt`, `estado_rnt`, `departamento`/`municipio`, `categoria`, `habitaciones`, `camas`, `num_emp1`, `ano`; vistas departamentales descargables en CSV y XML. | **No** — es el dato, no el código |
+
+**Cinco cimientos, y la asimetría se repite exactamente igual que en la pasada 85:** **dos conceden MIT
+leído del fichero**, **dos son ausencias afirmables sobre repositorios VIVOS** y **uno no es software**.
+🔴 **Y por segunda pasada consecutiva, los dos artefactos con forma de producto son los dos que no se
+pueden ceder.**
+
+### 🔴 Los cinco padrones que NO tienen cimiento, con el control positivo del país al lado (`86-D?`/obligación 63)
+
+| padrón | país / región | repos | **dato abierto del mismo país** |
+|---|---|---:|---:|
+| **RNT** (SECTUR) | México · LATAM | **0** | `turismo mexico` **62** · `sectur` **56** |
+| **Rejsegarantifonden** | Dinamarca · EMEA | **0** | `datafordeler denmark` **6** |
+| **SGR reisgarantie** | Países Bajos · EMEA | **0** | `pdok nederland` **7** |
+| **ATOL** | Reino Unido · EMEA | **0** (p85) | `org:alphagov travel` **4**, todos MIT |
+| **TICO** / *seller of travel* | Canadá y EE.UU. · NA | **0** (p85) | — |
+
+🔑 **La lectura fundacional, y es la que cambia una propuesta:** ***!!! **NO FALTA LIBRERÍA. FALTA
+ENDPOINT.** Los cinco ceros de arriba no son ceros de capacidad técnica —Dinamarca y Países Bajos tienen
+infraestructura de dato abierto de primer nivel y 6 y 7 repositorios que lo prueban en este mismo
+índice— **son ceros de PUBLICACIÓN DEL PADRÓN.*** !!!*** ⇒ **Para un encargo en EMEA o North America el
+primer eslabón no existe y la arquitectura empieza por raspar un buscador de consumidor. Dígase, con su
+coste de mantenimiento** (`Patrón 102`).
+
+### 🔴 Límite del índice, declarado antes de que alguien lo cite como cobertura (`G86-6`, heredado de `85-D2`)
+
+Las cifras de arriba se midieron con `gh api search/repositories`, que **indexa nombre, descripción y
+topics — no el cuerpo de los ficheros**. ⇒ **Los ceros acotan los METADATOS, no el concepto.** ✅ Esta
+pasada publica el control positivo **pegado a cada cero** y no una sola vez al final. ✅ Control negativo:
+`zzyzx inexistente qqq` = **0**. 🔴 **Y un `422` de una consulta `org:` significa «no existe O no es
+visible», luego acota y no prueba** — por eso la ausencia de `org:mincit`, `org:MinTur` y `org:sectur` se
+publica contra `user:govbr` = **17** y `org:alphagov travel` = **4**, que sí responden.

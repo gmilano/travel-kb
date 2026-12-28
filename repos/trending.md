@@ -13,6 +13,56 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 86: **el país abierto no hace legible al padrón** — Dinamarca y Países Bajos lo demuestran con su propio dato abierto al lado
+
+**La medición que rompe la lectura cómoda de la pasada 85.** La 85 cerró diciendo que lo que fabrica
+ecosistema abierto es que el padrón sea legible por máquina, **y dejó servida la lectura de que «Brasil
+publica datos abiertos y Europa no».** Esta pasada mide el dato abierto de los países europeos **en el
+mismo índice y en la misma sesión** que el cero de sus padrones:
+
+| padrón de garantía de viaje | país | repos del padrón | 🔎 **dato abierto del MISMO país, mismo índice** |
+|---|---|---:|---:|
+| **Rejsegarantifonden** | Dinamarca | **0** | **`datafordeler denmark` → 6** |
+| **SGR reisgarantie** · `garantiefonds reizen` | Países Bajos | **0** · **0** | **`pdok nederland` → 7** |
+| `resegarantilagen` · `kammarkollegiet` | Suecia | **0** · 1 (ajeno al viaje) | — |
+| `reisegarantifondet` · `pakkereiser` | Noruega | **0** · **0** | — |
+| **ATOL** | Reino Unido | **0** (p85) | `org:alphagov travel` → **4, los cuatro MIT** |
+
+🔑 ***!!! **DOS DE LOS ESTADOS CON LA INFRAESTRUCTURA DE DATO ABIERTO MÁS MADURA DEL MUNDO TIENEN CERO
+CÓDIGO SOBRE SU PADRÓN DE VIAJE. LA APERTURA DEL PAÍS NO SE PROPAGA AL PADRÓN.*** !!!***
+⇒ **La pregunta accionable para un encargo deja de ser «¿este país publica datos abiertos?» y pasa a ser
+«¿ESTE registro tiene un endpoint?».** 📌 **Esto es lo que convierte el `Patrón 100` en una pregunta de
+diligencia y no en una observación geopolítica.**
+
+### El censo del padrón de Colombia, con las filas CLASIFICADAS antes del denominador (`Patrón 101`)
+
+**10 filas devuelve el índice. Lo que son, leídas una por una** (obligación 6):
+
+| fila | qué es realmente | concesión leída |
+|---|---|---|
+| [`JEYFAR/datos-abiertos-rnt-mvc`](https://github.com/JEYFAR/datos-abiertos-rnt-mvc) | **código del padrón** | **MIT** |
+| [`Guille1996/analisis-registro-nacional-turismo-rnt`](https://github.com/Guille1996/analisis-registro-nacional-turismo-rnt) | **código del padrón** | 🔴 **GPL-3.0** |
+| [`martincito306/rnt-turismo-bi`](https://github.com/martincito306/rnt-turismo-bi) | **código del padrón** (ETL + estrella + BI) | 🔴 SIN CONCESIÓN |
+| [`LAX0509/prospeccion-datos-abiertos`](https://github.com/LAX0509/prospeccion-datos-abiertos) | **código del padrón** (prospección comercial) | 🔴 SIN CONCESIÓN |
+| [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | 🟡 **código, pero de BRASIL** — SDK de la API FNRH del MinTur | 🔴 SIN CONCESIÓN |
+| [`sebasarcilap-svg/RNT_Trabajo_Final_Analisis_Predictivo`](https://github.com/sebasarcilap-svg/RNT_Trabajo_Final_Analisis_Predictivo) | 🟡 **trabajo de curso** | 🔴 SIN CONCESIÓN |
+| [`sebasarcilap-svg/RNT_Final_prediccion`](https://github.com/sebasarcilap-svg/RNT_Final_prediccion) | 🟡 **trabajo de curso — el MISMO, duplicado** | 🔴 SIN CONCESIÓN |
+| [`jerramirez1/proyectornt`](https://github.com/jerramirez1/proyectornt) | 🔴 **NO ES DEL PADRÓN** — recomendador turístico del Quindío | 🔴 SIN CONCESIÓN |
+| [`andreshenao14/RNT_Colombia`](https://github.com/andreshenao14/RNT_Colombia) | 🔴 **no clasificable** — sin descripción ni README legible | 🔴 SIN CONCESIÓN |
+| [`desarrollador011/RegistroNacionaldeTurismo`](https://github.com/desarrollador011/RegistroNacionaldeTurismo) | 🔴 **NO EXISTE** | — |
+
+⇒ ***!!! **«10 REPOS» SON 4 DE CÓDIGO DEL PADRÓN COLOMBIANO, 1 DE OTRO PAÍS, 2 TRABAJOS DE CURSO
+DUPLICADOS ENTRE SÍ, 1 AJENO, 1 ILEGIBLE Y 1 QUE NO EXISTE — Y SÓLO UNO CONCEDE ALGO PERMISIVO.*** !!!***
+**Se publica como «4 de 10 leídos», no como un conteo** (obligación 8).
+
+🔴 **Y el que no existe lo cazó una guarda que esta pasada añadió DENTRO del instrumento**, no un paso
+externo: `git ls-remote` antes de buscar la concesión. **Sin ella, `desarrollador011/…` se habría publicado
+como «vivo y sin concesión», que es una afirmación sobre un repositorio inexistente.** ⚠️ **El índice de
+búsqueda sirve filas muertas con `pushed_at` creíble: `2024-10-23`.**
+
+---
+*Append-only. No reescribir las secciones de arriba: agregar una nueva fechada.*
+
 ## 2026-12-28 — pasada 85: lo que fabrica código abierto no es que la norma sea gratis, es que **el PADRÓN sea legible por máquina**
 
 **Las cinco celdas, medidas hoy con el MISMO índice, y el censo con control positivo al lado:**

@@ -17379,3 +17379,299 @@ CUERPO** (obligación 5). 🔴 **La tabla de sondas se deja DELIBERADAMENTE SIN 
 - 🟡 **DEUDA DE IDIOMA: ABIERTA EN `ja`/`th`/`vi`/`hi`/`id`/`zh`.** **Esta pasada añade el PORTUGUÉS como
   idioma RENTABLE —`cadastur` es un término portugués y es el que encontró la única celda con código— y
   deja constancia de que África y Oriente Medio dentro de «EMEA» siguen sin censar.**
+
+## 649. 🥇🥇🥇 **El `Patrón 100` queda SEPARADO: tres países de UNA región, un oficio, y el código sigue al ENDPOINT** — 2026-12-28, pasada 86
+
+La pasada 85 publicó el `Patrón 100` y **declaró de sí misma que API y región estaban confundidas**: su
+tabla tenía `n=5` con cuatro celdas en EMEA/NA y la única celda con API en LATAM. Esta pasada rompe la
+confusión **sin buscar una excepción, que es lo que el sobre predijo, sino manteniendo la región
+constante**:
+
+| padrón | país | región | oficio | acceso por máquina | repos |
+|---|---|---|---|---|---:|
+| **Cadastur** | Brasil | LATAM | prestador turístico | 🟢 API pública | **14** |
+| **RNT** (`thwd-ivmp`, MinCIT) | Colombia | LATAM | prestador turístico | 🟢 dataset Socrata | **10** |
+| **RNT** (SECTUR) | México | LATAM | prestador turístico | 🔴 buscador, sin dataset | **0** |
+
+✅ **Controles positivos pegados al cero:** `turismo mexico` **62**, `sectur` **56**. ✅ Negativo:
+`zzyzx inexistente qqq` **0**. ⇒ **El cero de México es un cero DEL PADRÓN, no de México.**
+
+🔑 **Y la lección de método es mayor que el hallazgo.** El sobre buscaba *«un padrón con API y CERO
+repositorios»* — una EXCEPCIÓN que rompiera la correlación. **No apareció, y no hacía falta:** ***!!! **DOS
+VARIABLES CONFUNDIDAS NO SE SEPARAN BUSCANDO UNA EXCEPCIÓN, SE SEPARAN BUSCANDO UNA COMPARACIÓN DONDE UNA
+VARÍE Y LA OTRA NO.*** !!!*** El sobre pidió el tipo de evidencia equivocado y acertó la región.
+
+## 650. 🥇🥇🥇 **La apertura de datos del PAÍS no se propaga al PADRÓN — y lo prueban Dinamarca y Países Bajos con su propio dato abierto al lado** — 2026-12-28, pasada 86
+
+| padrón de garantía de viaje | país | repos del padrón | dato abierto del MISMO país, MISMO índice |
+|---|---|---:|---:|
+| **Rejsegarantifonden** | Dinamarca | **0** | **`datafordeler denmark` → 6** |
+| **SGR reisgarantie** · `garantiefonds reizen` | Países Bajos | **0** · **0** | **`pdok nederland` → 7** |
+| `resegarantilagen` · `kammarkollegiet` | Suecia | **0** · 1 (ajeno) | — |
+| `reisegarantifondet` · `pakkereiser` | Noruega | **0** · **0** | — |
+
+⇒ ***!!! **DOS DE LOS ESTADOS CON INFRAESTRUCTURA DE DATO ABIERTO MÁS MADURA DEL MUNDO TIENEN CERO CÓDIGO
+SOBRE SU PADRÓN DE VIAJE.*** !!!*** **Esto mata la lectura cómoda que la 85 dejó servida** («Brasil publica
+datos y Europa no») **y sustituye la pregunta de diligencia:** no «¿este país publica datos abiertos?» sino
+**«¿ESTE registro tiene endpoint?»** (`Patrón 102`).
+
+## 651. 🥇🥇 **El mismo PRODUCTO emerge en los dos padrones legibles, y los dos están sin concesión** — 2026-12-28, pasada 86
+
+Sobre Cadastur emergió [`dsantana77/Master_Cadastur-vs-CNPJ`](https://github.com/dsantana77/Master_Cadastur-vs-CNPJ)
+(padrón × CNPJ por municipio, p85). Sobre el RNT colombiano emergió
+[`LAX0509/prospeccion-datos-abiertos`](https://github.com/LAX0509/prospeccion-datos-abiertos) (*«base de
+clientes verificada con datos abiertos de Colombia (RNT/datos.gov.co) cruzada con…»*).
+**Dos países, dos padrones, el MISMO producto: la CONCILIACIÓN DEL PADRÓN CONTRA EL REGISTRO MERCANTIL.**
+🔴 **Y los dos están SIN CONCESIÓN (34×404 en 17 grafías × 2 ramas, los dos repos VIVOS).**
+⇒ **No es coincidencia: es una celda de mercado señalada dos veces por el propio ecosistema, y libre.**
+
+## 652. 🥇🥇 **El obligante SÍ publica código de padrón — del padrón que USA, no del que IMPONE** — 2026-12-28, pasada 86
+
+`86-P6` se sostiene (ningún ministerio ni regulador publica artefacto de su propio padrón de viaje) **pero
+el control positivo lo convierte en algo más fino que «el Estado no programa»**:
+
+- **`user:govbr` → 17 repositorios**, ninguno de turismo. **Pero uno es `govbr/orgaosbr` (MIT): *«Javascript
+  para exibir e Webservice para pesquisa no SIORG»*** — **un buscador de padrón publicado por el propio
+  Estado brasileño**, para el registro de **órganos de la administración**.
+- **`org:alphagov travel` → 4, los cuatro MIT** — `travel-advice-publisher` (8★), `fco` (4★),
+  `foreign-travel-content-checker` (0★). **Los cuatro son AVISO DE VIAJE AL CIUDADANO. Ninguno es ATOL.**
+
+🔑 ***!!! **EL ESTADO PROGRAMA PARA SÍ MISMO: publica código del padrón que usa para administrarse y no del
+que impone a un oficio regulado, y publica código del viaje que ACONSEJA y no del que REGULA.*** !!!***
+
+## 653. 🥇🥇 **El homógrafo ponderado por estrellas: `tour guide` no es turismo en GitHub** — serie de ruido #26 — 2026-12-28, pasada 86
+
+**Precisión de página, primeras 20 filas, nunca el ratio** (obligación 8):
+
+| consulta | resultados | turismo real en las 20 primeras | las de más estrellas |
+|---|---:|---:|---|
+| `"tour guide"` | **10.644** | **8 de 20** | 🔴 `worker8/TourGuide` **2.601★**, `xcarpentier/rn-tourguide` **860★**, `souly1/ng-walkthrough` **230★**, `jrainlau/smartour` **156★**, `jakemmarsh/react-tour-guide` **151★** — **librerías de onboarding de UI** + addons de *WoW* |
+| `"guia de turismo"` | **113** | **20 de 20** | todas **0★** |
+
+⇒ ***!!! **ORDÉNESE POR POPULARIDAD Y LA PRECISIÓN DE VIAJE ES CERO. Las ocho filas reales tienen entre 10
+y 123 estrellas, y el conteo de 10.644 no avisa de nada.*** !!!*** (`Patrón 103`.)
+
+## 654. 🔴 **La inflación por guion NO es «vida independiente de los términos» — es la RAREZA del denominador** — 2026-12-28, pasada 86
+
+La 85 acotó la obligación 61 así: *«la inflación sólo aparece cuando los dos términos tienen vida
+independiente»* (44× en `ground-handling`, 1,04× en `travel-agency`). **`tour` y `guide` tienen vida
+independiente de sobra. Medido hoy, los tres en el MISMO índice y la MISMA sesión:**
+
+| token | sin comillas | entrecomillado | inflación |
+|---|---:|---:|---:|
+| `ground-handling` | 756 | **89** | **8,5×** |
+| `tour-guide` | 14.222 | **10.644** | **1,34×** |
+| `travel-agency` | 29.769 | **28.708** | **1,04×** |
+
+🔑 **La explicación de la 85 queda FALSADA y sustituida: la inflación es función de lo RARA que sea la
+frase entrecomillada, no de la independencia de sus palabras.** Cuando el denominador es diminuto (89), la
+conjunción barre una masa ajena que lo eclipsa; cuando ya es grande (10.644, 28.708), añade poco.
+**Es un artefacto de tasa base.** 🔴 **Y además: la 85 publicó 44× para `ground-handling` donde hoy el mismo
+par da 8,5× — el POLO SE MOVIÓ 5× en once días.** ⇒ **Un ratio tomado un día se publicó como propiedad de
+un token. Por eso la obligación 8 pide precisión de página y no ratio, y aquí está su caso medido.**
+
+## 655. **La serie de población obligada ordena mejor por ACCESO que por tamaño** — 2026-12-28, pasada 86
+
+Con la celda de México añadida, **las tres filas con 🟢 tienen código y las cinco con 🔴 tienen cero, a
+través de tres regiones y cuatro órdenes de magnitud de población** (tabla completa en
+`intel/market.md`, *Market size — addendum de la pasada 86*). 🔴 **Pero las 🟢 son también las de población
+mayor: esta pasada separó acceso de REGIÓN y NO pudo separar acceso de POBLACIÓN.** ⇒ **«El endpoint» es la
+mejor variable ordenadora conocida, no una causa demostrada.** **Queda nominado, no concluido** (§661).
+
+## 656. 🔴 **El índice de búsqueda sirve repositorios MUERTOS con `pushed_at` creíble** — 2026-12-28, pasada 86
+
+`desarrollador011/RegistroNacionaldeTurismo` lo devuelve `search/repositories` con `push=2024-10-23`, y
+**`git ls-remote` dice que no existe.** **Sin la guarda que esta pasada metió DENTRO del lector, se habría
+publicado como «vivo y sin concesión» — una afirmación sobre un repositorio inexistente.**
+⇒ **Un censo por índice necesita un chequeo de existencia por un canal DISTINTO del índice.**
+
+## 657. ⚠️ **`search/repositories` NO indexa el cuerpo de los ficheros, y eso acota TODOS los ceros de esta pasada** — 2026-12-28, pasada 86
+
+Heredado de `85-D2` (obligación 63) y **cumplido de forma más estricta que la 85: el control positivo va
+pegado a CADA cero, no una vez al final.** `turismo mexico` **62** y `sectur` **56** junto al cero de
+México; `datafordeler denmark` **6** y `pdok nederland` **7** junto al cero nórdico/NL; `turismo brasil`
+**121** y `cadastur` **14** junto a Brasil. ✅ Negativo: `zzyzx inexistente qqq` **0**.
+🔴 **Y un `422` de una consulta `org:` significa «no existe O no es visible»: acota, no prueba.**
+
+## 658. **Adopción por región, con el emisor pegado y sin promediar** — 2026-12-28, pasada 86
+
+De las ocho consultas mandadas por el arnés de flota. **Todas las cifras son de industria, autodeclaradas,
+y se publican como tales** (obligación de la convención de evidencia de esta KB):
+
+| región | dato | emisor | aviso |
+|---|---|---|---|
+| **APAC** | **64 %** de viajeros usan AI al planificar | Booking.com vía Skift (27-abr-2026) | **[proveedor]** |
+| **APAC** | **79 %** de empresas ya usan AI, **97 %** planea | Expedia Group, *Future of APAC Travel 2026* | **[proveedor]** |
+| **APAC** | **39 %** la usa para investigación | Web in Travel vía Phocuswright | 🔴 **contradice al 64 %** |
+| **EMEA** | **más de la mitad** ya usó AI para planificar (≈22.000 viajeros) | Marriott Bonvoy, informe EMEA 2026 | **[proveedor]** |
+| **EMEA** | startups de AI de viaje captaron **158 M USD** en 3T de 2026 | prensa sectorial | **[sin verificar]** |
+| **North America** | el uso de AI generativa en planificación **se triplicó** 2023→2025 | Deloitte, *Travel Outlook 2026* | **[consultora]** |
+| **North America** | reservas referidas por AI **por debajo del 1–2 %** en los mayores actores | Skift | **el dato que importa** |
+| **LATAM** | **89 %** declara familiaridad con AI — **la más alta del mundo** | estudio patrocinado por Booking.com | **[proveedor]** |
+| **LATAM** | Perú integró asistente AI en su plataforma OFICIAL de turismo (7-abr-2026) | gobierno de Perú | **hecho verificable** |
+
+🔑 **La tensión que ordena todas estas filas sigue siendo la de la tendencia 1 de este fichero: la AI
+planifica y el humano todavía paga.** **91 % de familiaridad o 64 % de uso contra menos del 2 % de reservas
+referidas.** ⇒ **Para un encargo: el embudo no se rompe en el modelo, se rompe en el pago y en quién
+responde si la compra sale mal.** 🔴 **Y las dos cifras mayores de APAC las publican los dos mayores OTA del
+mundo midiendo su propio mercado, con una tercera fuente que las contradice: cítese el rango 39–79 % según
+quién mida, nunca un número.**
+
+## 659. Marcador del sobre `86` — **7 aciertos · 5 refutadas**, y las dos refutadas que más valen son las que cambian un método — 2026-12-28, pasada 86
+
+| predicción | veredicto | medición |
+|---|---|---|
+| **`86-P1(a)`** el separador será «API + cero repos» | 🔴 **REFUTADA** | **No apareció ninguno de los dos separadores sellados.** La separación vino de una tercera configuración: **región constante, API variable.** |
+| **`86-P1(b)`** estará en LATAM o EMEA | ✅ **ACIERTO** | **LATAM**, y por la vía exacta que (b) nombró: *«si México o Colombia publican padrón y no producen código»*. |
+| **`86-P2`** el código va al PADRÓN, no al OFICIO | ✅ **ACIERTO** | `cadastur guia` **3** y las tres son el extractor del padrón entero o turismo litoral ajeno; `tourist guide registry` **1** (sin concesión, sin descripción). **Ningún repo dirigido a la categoría de guías (47.819).** |
+| **`86-P3`** México o Colombia: cifra del emisor, clase ≥10⁴, código ~0 | ✅ **ACIERTO en México** | **+28.000 PST** (boletín SECTUR, `gob.mx`), clase **10⁴**, código **0**. 🔴 **Pero FALLA en Colombia (10 repos), y un listón disyuntivo sobre dos candidatos es un listón DÉBIL** — la lección de `89-P1` de `retail`. **Se puntúa acierto y se declara flojo.** |
+| **`86-P4`** presencia de API por región | ✅ **ACIERTO** | EMEA y NA sin endpoint, APAC hueco re-declarado, LATAM partido en dos. **Reforzado por los controles de Dinamarca y NL.** |
+| **`86-P5(a)`** inflación por guion ≥10× en `tour-guide` | 🔴 **REFUTADA** | **1,34×.** **Y falsa la explicación de la 85 que la motivaba** (§654). |
+| **`86-P5(b)`** el castellano gana pero MENOS que un nombre propio | 🔴 **REFUTADA por su tercera cláusula** | Gana (**20/20 contra 8/20**) **pero IGUALA a un nombre propio.** Y la causa no es el castellano: **es que el inglés está capturado** (§653). |
+| **`86-P6`** ningún obligante publica artefacto de su padrón | ✅ **ACIERTO** | Y el control positivo lo afina: **el Estado programa para sí mismo** (§652). |
+| **`86-P7`** rojo de instrumento por homógrafo de sigla **o** plegado de tilde | 🔴 **REFUTADA** | **Hubo rojo de instrumento (`86-D2`) pero NINGUNO de los dos mecanismos sellados.** Por la obligación 65 —séllese el MECANISMO— **acertar el hecho y fallar el mecanismo es fallar.** |
+| **`86-P8`** el portal de dato será alcanzable y el regulador no | 🔴 **REFUTADA** | **Los seis hosts dan 403/`ENOTFOUND` por política de red.** `www.datos.gov.co` es **tan inalcanzable** como `www.caa.co.uk`. **La naturaleza del artefacto no predice nada: la variable es la lista blanca de la sesión.** |
+| **`86-P9(a)`** las cuatro regionales saturan | ✅ **ACIERTO** | **0 repositorios nuevos verificables de travel. OCTAVA saturación regional consecutiva.** |
+| **`86-P9(b)`** las globales devuelven algo, de adyacencia | ✅ **ACIERTO** | `Trunks820/Yuntu` **MIT, 54★, travel real ⇒ entra**; `RajveerSingh-24/ai_travel_agent` MIT 7★ ⇒ **registrado, no promovido**; el resto (OpenHands, MetaGPT, Browser-Use) **adyacencia genérica**. |
+
+🔑 ***!!! **7 DE 12 NO ES LO QUE HAY QUE LEER DE ESTE MARCADOR. Lo que hay que leer es que `P1(a)`, `P5(a)`,
+`P5(b)` y `P7` cayeron Y LAS CUATRO SUSTITUYERON UN MECANISMO POR OTRO MEDIDO.** `P1(a)` enseñó cómo se
+separan dos variables confundidas; `P5(a)` falsó la acotación de la 85; `P5(b)` reubicó la ventaja de
+idioma en la captura del INGLÉS; `P7` mostró que **el mecanismo que se sella es el que se vigila y por eso
+el que no hace daño.*** !!!***
+
+## 660. ✅ Higiene de la pasada 86 — **cinco defectos, TRES de la misma familia, y sólo UNO lo imprimió un control** — 2026-12-28, pasada 86
+
+- **🔴 `86-D1` — EL CONTROL INVENTADO DABA LA MISMA SALIDA QUE UNA AUSENCIA REAL, Y ES LA OBLIGACIÓN QUE LA
+  85 ESCRIBIÓ.** El lector heredado imprimía `SIN CONCESION (34x404 en 17x2)` **tanto para
+  `zzz-noexiste/control-inventado-86` como para `martincito306/rnt-turismo-bi`**. ***!!! **La obligación 62
+  dice «sepárese en el PROPIO INSTRUMENTO» y el instrumento heredado NO lo hacía; la pasada sólo fue sólida
+  porque se corrió `git ls-remote` aparte ANTES.*** !!!*** **Arreglado metiendo `existe()` dentro del
+  lector — y pagó en su primera ejecución cazando `desarrollador011/…`, que el índice sirve y no existe**
+  (§656). 🔑 **Una obligación escrita en prosa no cambia un instrumento: hay que editar el instrumento.**
+- **🔴 `86-D2` — EL LECTOR DE LICENCIAS CLASIFICÓ **GPL-3.0 COMO AGPL-3.0**, EN DIRECCIÓN RESTRICTIVA.**
+  **El texto de GPL-3.0 contiene literalmente «GNU Affero General Public License» en su cláusula 13**, y el
+  resolutor buscaba esa marca en TODO el cuerpo, en orden AGPL→GPL ⇒ **todo GPL-3.0 del mundo salía
+  AGPL-3.0.** **Es el inverso exacto de `89-D3` de `retail`.** 🔴 **No lo cazó un control: lo cazó
+  desconfiar del propio lector al discrepar de la API de GitHub — y la API tenía razón.** ⇒ **Discrepar
+  entre una aserción de tercero y un instrumento propio NO dice cuál de los dos falla.** **Corregido
+  resolviendo la familia GPL por el TÍTULO, y controlado en las DOS direcciones:
+  `Guille1996/…` AGPL→GPL ✅ y `liketrek/TREK`, que es AGPL de verdad, sigue AGPL ✅.** ⚠️ **El fallo estaba
+  LATENTE en `pasada85_lector_concesion.py` y disparó con la primera entrada GPL-3.0 de la serie: un
+  instrumento sin un caso de prueba por familia no está verificado, está SIN ESTRENAR.**
+- **`86-D3` — LA MISMA CADENA COMPROBADA DE DOS MANERAS DENTRO DEL MISMO GUION.** La puerta **contaba** las
+  cabeceras con `in` (subcadena, dio **4**) y **verificaba** su posición con `==` (igualdad de línea, dio
+  **0 de 4**) — y las cabeceras llevan sufijo de región, luego la igualdad era siempre falsa.
+  **Imprimió un ROJO sobre una inserción CORRECTA.** ⇒ **Un verificador más estricto que su contador
+  acusa a los datos de su propio desajuste.** Corregido a `in` en los dos sitios.
+- **`86-D4` — EL PUNTERO REGIONAL HEREDADO ESTABA DESFASADO 130 LÍNEAS.** La 85 declaró que el bloque LATAM
+  terminaba en **14179**; medido con `awk` sobre el fichero vivo, **14309**. **La 85 insertó después de
+  medir y dejó escrito su número de ANTES.** 🔑 **Dos pasadas acertando el puntero (84 y 85) no lo hicieron
+  fiable: lo hicieron PARECER fiable.** ⇒ **se midió, y la 87 vuelve a medir.**
+- **`86-D5` — LA PUERTA DE HIGIENE ACUSÓ A TRES FILAS CORRECTAS PORQUE SUPUSO UNA SOLA ORIENTACIÓN DE
+  TABLA.** El detector de «fila de cabecera compilada como dato» —el defecto que esta flota arrastra por
+  varias industrias— marcó **3 ROJOS** en `agents/trending.md:2966`, `verticals/solutions.md:1806` e
+  `intel/trends.md:4250`. **Las tres son TABLAS TRANSPUESTAS**, donde la cabecera es la fila de arriba (los
+  repositorios) y la palabra `Licencia` es el **RÓTULO DE LA FILA**, no una cabecera de columna:
+  `| Licencia | **ninguna** (0 de 551…) | **MIT** |` es un DATO perfectamente formado.
+  ✅ **Comprobado contra `git show HEAD:`: las tres son PREEXISTENTES y ninguna de las 146 filas añadidas
+  por esta pasada quedó marcada.** 🔑 **Tercer defecto de la misma familia en una sola pasada —`86-D1`,
+  `86-D3` y éste— y la familia tiene nombre: UN INSTRUMENTO MÁS ESTRECHO QUE SU PREGUNTA DEVUELVE UN
+  VEREDICTO Y NO UN ERROR.** ⚠️ **Se deja el detector como HEURÍSTICA y con las tres excepciones
+  IMPRESAS PARA AUDITORÍA**, porque una tabla transpuesta es legítima y suprimir el aviso escondería el
+  caso real el día que aparezca.
+- ✅ **CASI-DEFECTO QUE SÍ CAZÓ UN CONTROL, y es el mecanismo que `86-P7` selló:** **`datatur` devuelve 57
+  repositorios y NINGUNO es el DATATUR de SECTUR** — son `DataTurks` (anotación de ML, 269★),
+  `DataTurbine` (middleware de streaming) y `DataTurbo` (pipeline de LLM). **El homógrafo de sigla apareció
+  exactamente donde el sobre lo esperaba y no hizo ningún daño, porque se le estaba mirando.**
+
+## 661. Obligaciones de método que hereda la pasada 87 — 2026-12-28, pasada 86
+
+1. 🔧🔧🔧 **DOS VARIABLES CONFUNDIDAS SE SEPARAN CON UNA COMPARACIÓN QUE MANTENGA UNA CONSTANTE, NO
+   BUSCANDO UNA EXCEPCIÓN** (nueva, 68; de `86-P1`, que pidió el tipo de evidencia equivocado y acertó la
+   región). **Permanente.**
+2. 🔧🔧🔧 **UNA OBLIGACIÓN ESCRITA EN PROSA NO CAMBIA UN INSTRUMENTO: HAY QUE EDITAR EL INSTRUMENTO**
+   (nueva, 69; `86-D1` — la 85 escribió la obligación 62 y heredó un lector que la violaba).
+   **Permanente.**
+3. 🔧🔧🔧 **UN INSTRUMENTO SIN UN CASO DE PRUEBA POR FAMILIA NO ESTÁ VERIFICADO, ESTÁ SIN ESTRENAR**
+   (nueva, 70; `86-D2`, latente desde la 85 y disparado por la primera entrada GPL-3.0). **Y toda
+   corrección de clasificador se controla en LAS DOS DIRECCIONES.** **Permanente.**
+4. 🔧🔧🔧 **LA PREGUNTA DE DILIGENCIA ES «¿ESTE REGISTRO TIENE ENDPOINT?», NUNCA «¿ESTE PAÍS PUBLICA DATOS
+   ABIERTOS?»** (nueva, 71; `Patrón 102`, de Dinamarca 0/6 y Países Bajos 0/7). **Permanente.**
+5. 🔧🔧 **ANTE UN TÉRMINO DE OFICIO EN INGLÉS, LÉANSE LAS 10 PRIMERAS FILAS ORDENADAS POR ESTRELLAS ANTES DE
+   USAR EL TOTAL** (nueva, 72; `Patrón 103`, `tour guide` = 0 % de precisión en la cabecera del ranking).
+   **Permanente.**
+6. 🔧🔧 **UNA MISMA CADENA SE COMPRUEBA DE UNA SOLA MANERA DENTRO DEL MISMO GUION** (nueva, 73; `86-D3`).
+   **Permanente.**
+7. 🔧🔧 **EL CONTROL POSITIVO VA PEGADO A CADA CERO, NO UNA VEZ AL FINAL** (heredada 2 / obligación 63,
+   **cumplida y endurecida**: tres pares de controles, uno por celda). **Permanente.**
+8. 🔧🔧 **LA HUELLA SE TOMA DEL CUERPO, NUNCA DEL FICHERO** (heredada 5, **cumplida y RENTABLE por segunda
+   vez**: tres cuerpos idénticos de 1.032 B en ficheros de 1.063, 1.070 y 1.074 B; n=14 para
+   `69539425723b`). **Permanente.**
+9. 🔧🔧 **TODA CIFRA DE POBLACIÓN OBLIGADA SE PUBLICA CON EL PROGRAMA QUE LA EMITE** (heredada 6,
+   **cumplida**: «RNT de SECTUR», «Cadastur del Ministério do Turismo», no «México» y «Brasil»).
+   **Permanente.**
+10. 🔧🔧 **UNA COTA SE PUBLICA CON SU PRECISIÓN DE PÁGINA, NUNCA CON SU RATIO** (heredada 8, **cumplida y
+    con su caso medido**: el polo `ground-handling` pasó de 44× a 8,5× en once días). **Permanente.**
+11. 🔧🔧 **UN LECTOR DEBE DISTINGUIR «NO ENCONTRADO» DE «NO PERMITIDO» — Y AHORA TAMBIÉN DE «NO EXISTE»**
+    (heredada 9, **ampliada por `86-D1`**). **Permanente.**
+12. 🔧 **`git ls-remote` PARA TODA EXISTENCIA, NUNCA `curl -sI`** (heredada 11, **cumplida 8/8 + 2 controles
+    muertos**; `curl -sI` sigue dando 403, **decimoséptima pasada**). **Permanente.**
+13. 🔧 **UNA GUARDA DE IDEMPOTENCIA BUSCA LA CABECERA QUE SE ESCRIBE, NUNCA EL NOMBRE DE LA PASADA**
+    (heredada 13, **cumplida y MEDIDA**: la cadena `pasada 86` aparecía **1 vez** en `intel/market.md`
+    antes de insertar nada, puesta por la 85 al nombrar a su sucesora ⇒ **habría dado falso positivo de «ya
+    insertado»**). **Permanente.**
+14. 🔧 **LA VIRGINIDAD SE MIDE EN LOS DOS IDIOMAS Y CONTRA `git show HEAD:`** (heredada 10, **cumplida y
+    pagada por QUINTA vez, y esta vez al extremo**: `api pública` **27** contra `public api` **0**, y
+    `legible por máquina` **45** contra `machine readable` **0**. **Una sonda en inglés habría declarado
+    vírgenes los dos conceptos con 72 menciones dentro.**) **Permanente.**
+
+🎯 **NOMINACIÓN PARA LA PASADA 87 — SEPARAR EL ENDPOINT DE LA POBLACIÓN, QUE ES LA CONFUSIÓN QUE QUEDA.**
+
+**Por qué ésta.** Esta pasada separó **acceso de REGIÓN** y lo dice de sí misma en §655: **las tres celdas
+con endpoint son TAMBIÉN las de mayor población obligada.** Mientras no se separen, *«el endpoint fabrica
+ecosistema»* y *«la población grande fabrica ecosistema»* (`Patrón 98`) **son la misma frase**, y el
+`Patrón 102` hereda exactamente el defecto que el `Patrón 100` tenía.
+
+**Pregunta falsable: ¿existe un padrón de obligados del viaje con ENDPOINT y población de clase ≤10³, o uno
+SIN endpoint y población ≥10⁵?** **Basta UNO de los dos para separar las variables.** 📌 **Y por la
+obligación 68 (nueva de esta pasada): búsquese además, y preferentemente, una COMPARACIÓN QUE MANTENGA LA
+POBLACIÓN CONSTANTE Y VARÍE EL ENDPOINT** — que es lo que funcionó aquí y lo que la búsqueda de excepciones
+no dio.
+
+Candidatos que esta pasada deja **medidos y nombrados, no supuestos**: **(a)** las **OTRAS categorías
+obligadas de Cadastur**, que comparten endpoint y país y **varían la población** (guías **47.819** contra
+agencias **50.494** — ambas 10⁴, luego hace falta una categoría pequeña del mismo padrón); **(b)** el
+**padrón de guías de turismo de un país SIN endpoint**, para cruzar con la celda (a); **(c)** los registros
+de **operador turístico de Portugal (RNAVT) y España**, no tocados por esta KB y en la región donde el
+endpoint falta; **(d)** `prhost/fnrh-sdk` apunta a la **API FNRH del MinTur brasileño** — **un padrón de
+HUÉSPEDES, no de prestadores: población de clase ≥10⁶ con endpoint**, que **si se confirma mueve la tabla
+dos órdenes de magnitud** y es el candidato más barato de medir.
+
+⚠️ **Virginidad: MÍDASE CONTRA `git show HEAD:` Y EN LOS DOS IDIOMAS** (obligación 14) **y huéllese el
+CUERPO** (obligación 8). 🔴 **La tabla de sondas se deja DELIBERADAMENTE SIN MEDIR.**
+
+- ⛔ **MEDIDO Y NO VIRGEN — NO REABRIR:** lo heredado de la 74–85, **y nuevo de la 86: el padrón de Colombia
+  completo (10 filas, 4 de código, 1 MIT)**, **el cero de México con sus controles (62 y 56)**, **el cero
+  nórdico/NL con los suyos (6 y 7)**, **la inflación por guion de `tour-guide` (1,34×)**, **la precisión de
+  página de `"tour guide"` (8/20) y de `"guia de turismo"` (20/20)**, y **la huella MIT de cuerpo
+  `69539425723b` ahora con n=14**.
+- **SATURADOS, no extraer más del nombre:** los heredados, **y nuevos: `registro nacional de turismo` /
+  `rnt` en todas sus formas**, **`tour guide` / `guia de turismo`**, **`datatur`** (57 resultados y **cero**
+  son el padrón mexicano: `DataTurks`, `DataTurbine`, `DataTurbo`), **los siete nombres propios
+  nórdicos/neerlandeses**.
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G86-1` a `G86-6` en `intel/market.md`.
+- 🔴 **DEUDA DE FUENTE PRIMARIA: DECIMOTERCERA PASADA, Y CON CINCO DOMINIOS NUEVOS.** A `www.iata.org`,
+  `openlogisticsfoundation.org`, `git.openlogisticsfoundation.org` y `www.caa.co.uk` se añaden
+  **`www.datos.gov.co`, `www.sgr.nl`, `www.rejsegarantifonden.dk`, `dados.gov.br` y
+  `www.datatur.sectur.gob.mx`** (`G86-5`). 🔑 **Y esta vez la deuda TUMBÓ UNA PREDICCIÓN (`86-P8`): la
+  naturaleza del artefacto no predice la alcanzabilidad — la predice la lista blanca de la sesión.**
+  **No es retirable sin que el propietario del entorno permita esos hosts.**
+- 🔴 **DEUDA NUEVA: EL TIPO DE PROPIETARIO NO SE PUEDE LEER** (`G86-4`). `gh api users/{login}` da **403**
+  en este entorno. **La afirmación «son terceros y no el obligante» se sostiene por la vía `org:`, que
+  acota y no prueba.**
+- 🔴 **DEUDA DE EJECUCIÓN: DECIMONOVENA PASADA.** No se prometió y no se intentó.
+- 🟡 **DEUDA DE IDIOMA: ABIERTA EN `ja`/`th`/`vi`/`hi`/`id`/`zh`.** **Esta pasada confirma el PORTUGUÉS y
+  añade que el CASTELLANO es rentable por una razón NUEVA —no por ser preciso, sino porque el término
+  inglés está capturado por otro dominio de software (`Patrón 103`)— y deja constancia de que África y
+  Oriente Medio dentro de «EMEA» siguen sin censar, undécima pasada.**

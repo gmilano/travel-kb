@@ -14,6 +14,50 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 86: el padrón con API produce agentes, el padrón sin API produce **cero**, y se prueba con **tres países de UNA región**
+
+**Lo nuevo de esta semana, verificado hoy** (`git ls-remote` + concesión **leída del fichero**, 17 grafías
+× 2 ramas, `compose/pasada86_lector_concesion.py`; huella del **CUERPO** y no del fichero, obligación 1):
+
+| Agente / herramienta | Concesión **leída** | ★ | Estado | Nota |
+|---|---|---:|---|---|
+| [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | **MIT** (1.065 B, cabecera leída) | **54** | ✅ vivo, push 2026-11-23 | 🥇 **El agente nuevo de la pasada.** Ruteo **determinista** + POIs verificados + generación anclada. **Promovido a `agents/top.md`.** |
+| [`JEYFAR/datos-abiertos-rnt-mvc`](https://github.com/JEYFAR/datos-abiertos-rnt-mvc) | **MIT** (cuerpo 1.032 B, huella `69539425723b`) | 0 | ✅ vivo, push 2026-11-21 | **El único artefacto permisivo del padrón de Colombia.** |
+| [`RajveerSingh-24/ai_travel_agent`](https://github.com/RajveerSingh-24/ai_travel_agent) | **MIT** (cuerpo 1.032 B, misma huella) | **7** | ✅ vivo, push 2026-09-01 | **Registrado con su cifra, NO promovido.** Sin descripción. |
+| [`Guille1996/analisis-registro-nacional-turismo-rnt`](https://github.com/Guille1996/analisis-registro-nacional-turismo-rnt) | 🔴 **GPL-3.0** (cuerpo 34.760 B) | 0 | ✅ vivo, push 2026-05-02 | **Mi lector dijo AGPL-3.0 y se equivocó — `86-D2`.** |
+| [`martincito306/rnt-turismo-bi`](https://github.com/martincito306/rnt-turismo-bi) | 🔴 **SIN CONCESIÓN** (34×404) | 0 | ✅ **vivo**, push 2026-10-31 | ETL T-SQL + estrella + Power BI. **Vivo y no cedible.** |
+| [`LAX0509/prospeccion-datos-abiertos`](https://github.com/LAX0509/prospeccion-datos-abiertos) | 🔴 **SIN CONCESIÓN** (34×404) | 0 | ✅ **vivo**, push 2026-11-19 | RNT × registro mercantil. **Gemelo colombiano de `Master_Cadastur-vs-CNPJ`.** |
+| [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | 🔴 **SIN CONCESIÓN** (34×404) | 0 | ✅ **vivo**, push 2026-02-04 | **SDK PHP de la API FNRH del MinTur de Brasil.** El único consumidor tipado de API oficial del censo. |
+| [`drazen-citrus/tourist-guides-registry`](https://github.com/drazen-citrus/tourist-guides-registry) | 🔴 **SIN CONCESIÓN** (34×404) | 0 | ✅ vivo, sin descripción | **El ÚNICO resultado mundial de `tourist guide registry`.** |
+| [`desarrollador011/RegistroNacionaldeTurismo`](https://github.com/desarrollador011/RegistroNacionaldeTurismo) | — | 0 | ❌ **NO EXISTE** | 🔴 **El índice lo sirve con `push=2024-10-23` y `git ls-remote` dice que no está.** |
+
+### 🥇🥇🥇 El titular: **la capa de agentes sigue al ACCESO del padrón, no a la región**
+
+| padrón | país | región | acceso por máquina | repos |
+|---|---|---|---|---:|
+| **Cadastur** | Brasil | LATAM | 🟢 API pública | **14** |
+| **RNT** | Colombia | LATAM | 🟢 dataset Socrata (`thwd-ivmp`, MinCIT) | **10** |
+| **RNT** | México | LATAM | 🔴 buscador web, sin dataset | **0** |
+
+✅ **Controles positivos PEGADOS al cero** (obligación 63): `turismo mexico` **62**, `sectur` **56**.
+⇒ ***!!! **EL CERO DE MÉXICO NO ES UN CERO DE MÉXICO. ES UN CERO DEL PADRÓN.*** !!!***
+
+### 🔴 La trampa de homógrafo que esta semana costó una predicción entera
+
+**`tour guide` en inglés NO significa «guía de turismo» en GitHub: significa «recorrido guiado de
+producto» (onboarding de interfaz).** Medido sobre las **20 primeras filas** de `"tour guide"` (10.644
+resultados): **12 de 20 son librerías de walkthrough de UI y addons de videojuego** —
+`worker8/TourGuide` **2.601★** (librería Android), `xcarpentier/rn-tourguide` **860★**,
+`souly1/ng-walkthrough` **230★**, `jrainlau/smartour` **156★**, `jakemmarsh/react-tour-guide` **151★**,
+más tres addons de *World of Warcraft* y *Kingdom of Loathing*.
+***!!! **Y EL HOMÓGRAFO ESTÁ PONDERADO POR ESTRELLAS: ordénese por popularidad y la precisión de viaje es
+CERO. Las ocho filas que SÍ son de turismo tienen entre 10 y 123 estrellas.*** !!!***
+Contra eso, **`"guia de turismo"` (113 resultados) da 20 de 20 filas de turismo real** — todas de 0★.
+⇒ **El término inglés tiene 94× más resultados y menos de la mitad de precisión de página.**
+
+---
+*Append-only. No reescribir las secciones de arriba: agregar una nueva fechada.*
+
 ## 2026-12-28 — pasada 85: el peldaño de 10³ existe, su capa de agentes es cero, y el único MCP de un padrón obligado del viaje está en **Brasil** porque el padrón **tiene API**
 
 **Lo nuevo de esta semana, verificado hoy** (`git ls-remote` + concesión **leída del fichero**, 17 grafías
