@@ -1,0 +1,82 @@
+{
+ "operador": "contar agujas con precision de dominio > 0.50 sobre 30 fichas",
+ "control_negativo": {
+  "clase": "8 agujas-PALABRA de la 112, 240 fichas ya etiquetadas",
+  "precisiones": {
+   "availability": 0.0,
+   "inventory distribution": 0.0,
+   "credential": 0.0,
+   "wallet": 0.0,
+   "ledger": 0.0,
+   "refund": 0.0,
+   "tile": 0.0,
+   "spatial": 0.0
+  },
+  "devuelve": 0,
+  "debe_devolver": 0,
+  "pasa": true
+ },
+ "control_positivo": {
+  "clase": "3 agujas-OBJETO de la 112, 90 fichas ya etiquetadas",
+  "precisiones": {
+   "bcbp": 0.7,
+   "pkpass": 0.9,
+   "emrtd": 0.8666666666666667
+  },
+  "devuelve": 3,
+  "debe_devolver": 3,
+  "pasa": true
+ },
+ "mitad_barata_112-D4": {
+  "vocabulario_post_poda": 120,
+  "contaminadas": [
+   "GBFS",
+   "NDC",
+   "NeTEx",
+   "TransXChange"
+  ],
+  "limpias": [
+   "EDIFACT",
+   "OSDM",
+   "SSIM",
+   "VDS",
+   "SSM",
+   "PADIS",
+   "OpenTravel",
+   "CIN"
+  ],
+  "denominador_de_113-P1": 8,
+  "por_clase": {
+   "FORMATO": [
+    "EDIFACT",
+    "OSDM",
+    "SSIM",
+    "VDS",
+    "SSM"
+   ],
+   "PROGRAMA": [
+    "PADIS",
+    "OpenTravel",
+    "CIN"
+   ]
+  },
+  "por_largo": {
+   "ge5": [
+    "EDIFACT",
+    "PADIS",
+    "OpenTravel"
+   ],
+   "le4": [
+    "OSDM",
+    "SSIM",
+    "VDS",
+    "SSM",
+    "CIN"
+   ]
+  }
+ },
+ "113-D1": "la primera corrida leyo un scrape recursivo de 140 cadenas en vez de los 120 sellados; dio los mismos 4 choques por casualidad y coincidir no valida el metodo",
+ "113-D2": "el sello escribio la cota de 113-P1a como recuento absoluto (>=6 de 12) junto a una regla que encoge el denominador; la obligacion 133 pedia fraccion. Convertida y declarada: 6/12=0,50 => >=4 de 8",
+ "veredicto_113-P1a": "MEDIBLE",
+ "ejecutado": "ANTES de descargar una sola ficha nueva; cero red"
+}

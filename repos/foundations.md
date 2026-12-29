@@ -8157,3 +8157,56 @@ rutas**.
 que ya existe; `.pkpass` es donde un agente **pone** algo en el bolsillo del viajero y, con
 `dotnet-passbook-validator` o `passes-android`, donde alguien **comprueba la firma** de lo que le pusieron.
 **Es la única de las tres capas en la que el estudio escribe en vez de leer.**
+
+## Normas de distribución y horario — pasada 113 (2026-12-29)
+
+> El estrato que falta bajo los agentes de itinerario: **cómo se publica un horario, una tarifa y
+> una disponibilidad**. Filas verificadas el 2026-12-29; concesión **leída del fichero** en 44
+> rutas por repositorio, estrellas y `pushed_at` de `search/repositories`.
+
+### El modelo abierto de venta y distribución ferroviaria (OSDM, UIC) — y SÍ concede
+
+| Repo | Concesión LEÍDA | Stars | Último push | Por qué importa | ¿Base para AI? |
+|---|---|---|---|---|---|
+| [UnionInternationalCheminsdeFer/OSDM](https://github.com/UnionInternationalCheminsdeFer/OSDM) | **Apache-2.0** | 96 | 2026-12-21 | API abierta de venta y distribución para transporte público, publicada por la **Unión Internacional de Ferrocarriles**. 🥇 **Primer organismo de norma del vertical que esta KB halla CONCEDIENDO**, tras cuatro pasadas de `Patrón 173`. | Sí — es el contrato tipado que un agente de reserva ferroviaria necesita |
+| [UnionInternationalCheminsdeFer/OSDM-testing](https://github.com/UnionInternationalCheminsdeFer/OSDM-testing) | **Apache-2.0** | 4 | 2026-05-19 | Escenarios de prueba del equipo OSDM. **Son los casos contra los que validar una integración.** | Sí — fixtures de aceptación |
+| [UnionInternationalCheminsdeFer/OSDM-Converter](https://github.com/UnionInternationalCheminsdeFer/OSDM-Converter) | **Apache-2.0** | 1 | 2026-12-15 | Convierte el formato tarifario antiguo al OSDM Offline. **Es el puente desde el dato heredado**, que es la barrera número uno declarada en EMEA (40 %). | Sí — migración de tarifas |
+| [MENTZSchweiz/ojp-osdm-calculator](https://github.com/MENTZSchweiz/ojp-osdm-calculator) | 🔴 **SIN CONCESIÓN** en 44 rutas | 2 | 2023-09-27 | Une **OJP** (el estándar de planificación que la pasada 110 inventarió) con **OSDM**: planificar y vender en la misma cadena. **La pieza conceptualmente más interesante del estrato y la que no se puede usar.** | No, sin concesión |
+
+### Conversión de normas nacionales de horario
+
+| Repo | Concesión LEÍDA | Stars | Último push | Por qué importa | ¿Base para AI? |
+|---|---|---|---|---|---|
+| [bustimes/bustimes.org](https://github.com/bustimes/bustimes.org) | **MPL-2.0** | 149 | 2026-12-29 | Aplicación entera —cada parada, ruta y horario del Reino Unido— sobre (Geo)Django. **Aplicación terminada y copyleft débil: MPL obliga por FICHERO, no por obra derivada.** | Como referencia y como fuente de datos; empotrar el parser, no forkear la app |
+| [bustimes/transxchange-parser](https://github.com/bustimes/transxchange-parser) | **MIT** | 5 | 2026-12-21 | El parser TransXChange extraído de la aplicación anterior. 🔑 **Misma casa, licencia MÁS permisiva en la librería que en la aplicación: la forma de este vertical, otra vez.** | Sí — es la pieza a empotrar |
+| [RhinogStudio/txc-suite](https://github.com/RhinogStudio/txc-suite) | **MIT** | 0 | 2026-12-22 | Herramientas de navegador para ver, validar y actualizar horarios TransXChange. **Validación sin servidor.** | Sí — validador de salida de un agente que escribe horarios |
+| [aclong/transx_to_linebyline](https://github.com/aclong/transx_to_linebyline) | **MIT** | 0 | 2021-04-28 | Convierte TransXChange a formato línea-por-línea para simular vehículos individuales. | Sí — generación de escenarios |
+| [aclong/download-transxchange-data](https://github.com/aclong/download-transxchange-data) | **MIT** | 0 | 2020-06-02 | Descarga desde Traveline por FTP. ⚠️ Requiere cuenta de Traveline: **la norma es abierta y el acceso no.** | Como ingesta, con la reserva anotada |
+| [smalltown2kt/dft_bods_timetablexml](https://github.com/smalltown2kt/dft_bods_timetablexml) | **BSD** (la API precisa `BSD-3-Clause`) | 0 | 2026-04-22 | Geoprocesa el TransXChange abierto del BODS del Department for Transport británico. | Sí — dato público ya georreferenciado |
+| [ciaranmccormick/transidate](https://github.com/ciaranmccormick/transidate) | 🔴 **SIN CONCESIÓN** en 44 rutas | 2 | 2023-11-29 | **El único validador que cubre TransXChange y NeTEx a la vez.** Exactamente lo que haría falta y sin concesión. | No, sin concesión |
+| [mtransitapps/mtransit-for-android](https://github.com/mtransitapps/mtransit-for-android) | **Apache-2.0** | 45 | 2026-12-29 | App multi-agencia de transporte público (GTFS + GBFS) en producción en Canadá. **Apache-2.0 en una aplicación terminada: la excepción de este estrato.** | Sí |
+
+**Son 12 filas y las 12 son repositorios reales medidos hoy.** 🔴 **Y lo que esta sonda NO trajo,
+dicho con número: de las 358 fichas, 22 de los 44 repositorios nuevos no publican concesión en 44
+rutas (2 ramas × 22 nombres).** Entre ellos el **sitio de publicación del propio OpenTravel**, el
+perfil público de su API y los ejemplos de **IATA PNRGOV**. **`Patrón 173`, quinta pasada
+consecutiva: el emisor de la norma publica el esquema y no la licencia.**
+
+### 🥇🥇🥇 Lo que esta pasada mide y vale más que las doce filas: la sonda NO ENCUENTRA lo que esta KB YA TIENE
+
+Esta KB publica **25 repositorios** cuyo nombre contiene el token de cuatro de las doce agujas. **La
+aguja desnuda devuelve 0 de los 25**, y se probaron cuatro configuraciones:
+
+| Aguja | Miembros que esta KB ya publica | `sort=stars` | `in:name` | sin `sort` (relevancia) |
+|---|---|---|---|---|
+| `NDC` | **11** (`airtechzone/ndc-xml-172`, `damadov/iata-ndc-java-api`, `chrisstina/ndc-json2xml`, `freelane/ndc-17.2`…) | 0 | 0 | **1** (`galuszkak/ndc-clearance`) |
+| `VDS` | **4** (`tsenger/vdstools`, `australian-passport-office/vds-nc-reader-library-android`, `kurzdigital/vds-jvm`, `li0ard/vds`) | 0 | 0 | 0 |
+| `SSIM` | **7** (`skhrvg/iata-ssim`, `rok/ssim`, `ezzaze/ssim-parser`, `sthonnard/ssimparser`…) | 0 | no medido | no medido |
+| `SSM` | **3** (`accessmap/accessmap` y dos más) | 0 | 0 | no medido |
+
+🔑 **`in:name` no movió el recall y apenas movió el denominador** (`NDC`: 3998 → 3878, un 3 %).
+**El mecanismo es el ORDEN POR ESTRELLAS:** los repositorios de dominio de este vertical tienen
+**0–5 estrellas** y cualquier homónimo con 20 los sepulta en una ventana de 30 fichas.
+⇒ `Patrón 185`. 📌 **Los 25 se hallaron por otra ruta —un token VECINO del mismo estrato, como
+`li0ard/vds`, que entró por `emrtd` en la 112— y la conclusión operativa es que para un token
+corto y homónimo `search/repositories` NO ES UN CANAL DE DESCUBRIMIENTO.**

@@ -4801,3 +4801,29 @@ términos-FUNCIÓN de la 112 (`availability`, `inventory distribution`, `credent
 `refund`, `tile`, `spatial`) **no trajeron ninguna en 240 fichas**: `wallet` devuelve **carteras de
 criptomoneda** y `availability` devuelve **alta disponibilidad de bases de datos**. **Las cuatro plataformas
 de esta capa se hallaron con `pkpass`, que es el NOMBRE DEL FORMATO.** ⇒ `Patrón 180`.
+
+## Verticales del plano de distribución — pasada 113 (2026-12-29)
+
+> Dos plataformas verticales nuevas y una advertencia de madurez. Concesión **leída del fichero**
+> en 44 rutas; estrellas y `pushed_at` de `search/repositories` el 2026-12-29.
+
+| Plataforma | Repo | Concesión (LEÍDA) | Stars | Stack | Caso de uso |
+|---|---|---|---|---|---|
+| **OpenTravel CRM** | [IamWarlock/opentravel-crm](https://github.com/IamWarlock/opentravel-crm) | **MIT** | 1 | web, open source | CRM y gestión de negocio para **agencias de viaje y tour operadores**. 🔑 **Es el hueco que esta KB lleva nombrando desde la pasada 1** —*«no existe un ERP/CRM de travel open source, se usa Odoo genérico más módulos»*— y aquí hay por fin uno **específico del vertical y MIT**. ⚠️ **1 estrella: es una semilla, no una plataforma probada.** Se publica con la reserva pegada, no como recomendación. |
+| **Generic OTA Hotel API Service** | [andya901/generic-ota-hotel-api-service](https://github.com/andya901/generic-ota-hotel-api-service) | 🔴 **SIN CONCESIÓN** en 44 rutas | 3 | servicio de API de hotel | Servicio de API de hotel genérico sobre las especificaciones **OpenTravel 2003B-1.0**. Es la forma canónica del contrato hotelero del vertical. **Y no concede nada.** |
+| **MonTransit** | [mtransitapps/mtransit-for-android](https://github.com/mtransitapps/mtransit-for-android) | **Apache-2.0** | 45 | Android, GTFS + GBFS | Aplicación multi-agencia de transporte público **en producción en Canadá**. **Apache-2.0 en una aplicación terminada es la excepción de este vertical**, donde las aplicaciones suelen ser copyleft. Base real para una capa agentic de movilidad urbana. |
+
+🔴 **LA ADVERTENCIA DE MADUREZ, Y ES LA MÁS IMPORTANTE DE ESTA SECCIÓN.** De las tres filas, **dos
+tienen 1 y 3 estrellas**. La pasada 112 ya dejó escrito que *«un pipeline que ordena por trending
+sin piso de estrellas ni chequeo de dominio produce ruido con forma de datos»*, y la auditoría de
+la pasada 111 halló **5 de 10 filas muertas** entre las de 0–3 estrellas. 📌 **`opentravel-crm` se
+publica porque cierra un hueco nombrado y porque su concesión está leída, NO porque sea una
+plataforma madura. En un encargo real se parte de QloApps u Odoo y se mira ésta como referencia de
+modelo de datos.**
+
+🔑 **Y la trampa de búsqueda de esta capa, por si se repite el ejercicio:** las cuatro plataformas
+de arriba salieron de **dos** de las doce agujas (`OpenTravel` y `GBFS`). Las otras diez no trajeron
+ni una plataforma: `SSIM` devuelve **métricas de calidad de imagen**, `VDS` devuelve **hosting
+VPS/VDS**, `SSM` devuelve **Spring+SpringMVC+MyBatis** y `CIN` devuelve **cine y Cinnamon**.
+⇒ `Patrón 185`, y confirma `Patrón 180` por la otra punta: **el nombre del objeto capta sólo
+cuando el objeto no comparte nombre con otra industria.**

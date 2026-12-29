@@ -13,6 +13,52 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 113: **el estrato de las NORMAS DE DISTRIBUCIÓN con nombre propio (`OSDM` de la UIC, `OpenTravel`/OTA, `TransXChange`, `EDIFACT`): 44 repositorios nuevos con la concesión leída, y 22 de ellos no conceden nada**
+
+🥇🥇 **La 112 inventarió el CONTENEDOR del documento de viaje. Esta pasada inventaría la NORMA DE
+DISTRIBUCIÓN: cómo se publica un horario, una tarifa y una disponibilidad.** Doce agujas de
+artefacto, 358 fichas, 88 positivos de dominio y **44 filas nuevas con la concesión LEÍDA DEL
+FICHERO** (44 rutas por repositorio, sin parar en el primer acierto).
+
+**La capa ferroviaria europea tiene dueño, y es permisiva:** la **UIC** publica el modelo abierto
+de venta y distribución **bajo Apache-2.0** —
+[`UnionInternationalCheminsdeFer/OSDM`](https://github.com/UnionInternationalCheminsdeFer/OSDM)
+(96★) más `OSDM-demo-app`, `OSDM-testing` y `OSDM-Converter`, **las cuatro Apache-2.0 leídas del
+fichero**— y hay implementación de tercero:
+[`mainmatter/reStations`](https://github.com/mainmatter/reStations) (Apache-2.0) sirve la API de
+Places del OSDM sobre el padrón de estaciones de Trainline EU, y
+[`MENTZSchweiz/ojp-osdm-calculator`](https://github.com/MENTZSchweiz/ojp-osdm-calculator) **une
+OSDM con el OJP que la 110 inventarió** — 🔴 **y no concede nada en 44 rutas.**
+🔑 **Es la primera vez que esta KB halla un organismo de norma del vertical que SÍ concede**, tras
+`Patrón 173` (el emisor de la norma sin concesión) y los dos repos de la OACI de la 111 y 112.
+
+**El estrato `TransXChange` es el más limpio que esta KB ha medido: 28 de 28 fichas son de
+dominio (100,0 %)** — y es también el token más largo de las doce (12 caracteres). Aporta 15 filas
+nuevas, entre ellas [`RhinogStudio/txc-suite`](https://github.com/RhinogStudio/txc-suite) (MIT),
+[`HTenkanen/transx2gtfs`](https://github.com/HTenkanen/transx2gtfs) y
+[`aclong/transx_to_linebyline`](https://github.com/aclong/transx_to_linebyline) (MIT).
+📌 **Casi todo el estrato convierte TransXChange → GTFS: la norma nacional existe y el ecosistema
+la trata como formato de entrada, no de trabajo.**
+
+🔴 **LO QUE ESTE ESTRATO NO CONCEDE: 22 de los 44 repositorios nuevos no publican concesión en 44
+rutas (2 ramas × 22 nombres).** Entre ellos **el sitio de publicación del propio OpenTravel**
+([`OpenTravel/OTA-Publication-Site`](https://github.com/OpenTravel/OTA-Publication-Site)),
+[`api-evangelist/opentravel-alliance`](https://github.com/api-evangelist/opentravel-alliance),
+[`ciaranmccormick/transidate`](https://github.com/ciaranmccormick/transidate) (el único validador
+que cubre **TransXChange y NeTEx a la vez**) y
+[`EdiFabric/edifabric-examples-edifact`](https://github.com/EdiFabric/edifabric-examples-edifact),
+que es el único sitio donde esta pasada vio **ejemplos de IATA PNRGOV**.
+📌 **`Patrón 173`, quinta pasada: el emisor de la norma publica el esquema y no la licencia.**
+
+**Y las dos aplicaciones terminadas del estrato vuelven a ser copyleft:**
+[`bustimes/bustimes.org`](https://github.com/bustimes/bustimes.org) es **MPL-2.0** (149★) y
+[`enroute-mobi/chouette-core`](https://github.com/enroute-mobi/chouette-core) es **AGPL-3.0**,
+frente a los parsers y conversores, permisivos casi sin excepción. 🔑 **Cuarta capa consecutiva con
+la misma forma** —tras los libros contables (pasada 15), los lectores de MRZ (111) y el contenedor
+del pase (112)—: **el estudio compra la LIBRERÍA y construye el PRODUCTO.**
+
+*(La serie de ruido de esta pasada es la `#53`, publicada en `agents/trending.md`.)*
+
 ## 2026-12-29 — pasada 112: **las otras tres capas del documento de viaje — el código de barras (`BCBP`), el chip (`eMRTD`) y el CONTENEDOR (`.pkpass`), que estaba entero sin ver**
 
 🥇🥇🥇 **La 111 inventarió lo IMPRESO en el documento (la banda MRZ). Esta pasada inventaría lo CODIFICADO, lo

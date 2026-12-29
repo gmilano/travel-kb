@@ -1,0 +1,91 @@
+{
+ "control_negativo_140": {
+  "fixture": [
+   [
+    "ota",
+    "AsyncElegantOTAs firmware updater for ESP32"
+   ],
+   [
+    "gds",
+    "GDSS: graph diffusion via SDEs"
+   ],
+   [
+    "tile",
+    "Pixelorama sprite tiles editor"
+   ],
+   [
+    "visa",
+    "companies sponsoring visas for engineers"
+   ]
+  ],
+  "falsos_positivos_fabricados": 3,
+  "medible": true
+ },
+ "113-P2a": {
+  "por_corpus": {
+   "420 fichas": {
+    "solo_plural_112": 13,
+    "slugs_distintos": 11,
+    "recuperadas": [
+     "Arg0s1080/mrz",
+     "AwesomeVisa/awesome-immigration",
+     "Orama-Interactive/Pixelorama",
+     "alsenet-labs/mrz-scanner",
+     "jllarraz/AndroidPassportReader",
+     "konstantint/PassportEye",
+     "life-in-the-air/MRZParser",
+     "mat2718/vision-camera-mrz-scanner",
+     "shubheksha/companies-sponsoring-visas"
+    ],
+    "n_recuperadas": 9,
+    "cota": 10,
+    "no_recuperables_por_poda": [
+     "ayushsharma82/AsyncElegantOTA",
+     "harryjo97/GDSS"
+    ],
+    "terminos": {
+     "passport": 6,
+     "visa": 5,
+     "ota": 1,
+     "gds": 1,
+     "tile": 1
+    }
+   },
+   "repos/foundations.md": {
+    "solo_plural_112": 6,
+    "slugs_distintos": 6,
+    "recuperadas": [
+     "beetlebugorg/tile57",
+     "google-agentic-commerce/AP2",
+     "headwaymaps/headway",
+     "konstantint/PassportEye",
+     "motis-project/motis",
+     "openraildata/network-rail-gis"
+    ],
+    "n_recuperadas": 6,
+    "cota": 4,
+    "no_recuperables_por_poda": [],
+    "terminos": {
+     "tile": 3,
+     "visa": 1,
+     "payment": 1,
+     "shapefile": 1
+    }
+   }
+  },
+  "veredicto": "REFUTADA"
+ },
+ "113-P2b": {
+  "clase_negativa": 270,
+  "fp_singular": 24,
+  "fp_plural": 26,
+  "subida": 2,
+  "cota": 2,
+  "veredicto": "ACIERTO",
+  "solo_plural": [
+   "fabkury/n2c",
+   "halilkirazkaya/netexec-automator-beta"
+  ]
+ },
+ "vocabulario": 120
+}

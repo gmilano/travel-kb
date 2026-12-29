@@ -1,0 +1,28 @@
+{
+ "medido_tras_append_con_marcador": [
+  562,
+  4361,
+  9077,
+  13297,
+  17959
+ ],
+ "re_medido_tras_sustituir": [
+  562,
+  4361,
+  9077,
+  13297,
+  17959
+ ],
+ "coinciden": true,
+ "lineas_antes_de_sustituir": 24615,
+ "lineas_despues": 24615,
+ "puntero_114": [
+  562,
+  4361,
+  9077,
+  13297,
+  17959
+ ],
+ "arreglo_112-M1": "marcador de una linea -> append -> medir -> sustituir con IGUAL recuento -> volver a medir; el instrumento aborta si los dos no coinciden",
+ "medido_como": "re.match sobre el fichero RELEIDO (103-D10), nunca sumando lineas"
+}

@@ -1,0 +1,43 @@
+{
+ "113-D3_lesser": {
+  "marcplouhinec/opentravelmate": [
+   {
+    "ruta": "master/COPYING.LESSER",
+    "bytes": 7651,
+    "titulo": "GNU LESSER GENERAL PUBLIC LICENSE"
+   }
+  ]
+ },
+ "113-D4_no_attribution": {
+  "Price-Win/pricewin-skills-hub": "MIT No Attribution"
+ },
+ "correcciones": [
+  {
+   "slug": "marcplouhinec/opentravelmate",
+   "antes": "GPL-3.0",
+   "despues": "LGPL-3.0",
+   "motivo": "113-D3: COPYING.LESSER presente => la concesion es LGPL, no GPL",
+   "api": "LGPL-3.0",
+   "direccion": "RESTRICTIVA (mi lector era mas severo que la verdad)"
+  },
+  {
+   "slug": "Price-Win/pricewin-skills-hub",
+   "antes": "MIT",
+   "despues": "MIT-0",
+   "motivo": "113-D4: el titulo dice `MIT No Attribution` => MIT-0, no MIT",
+   "api": "MIT-0",
+   "direccion": "RESTRICTIVA (mi lector era mas severo que la verdad)"
+  }
+ ],
+ "nombres_extra_barridos": [
+  "COPYING.LESSER",
+  "COPYING.LIB",
+  "LICENSE.LESSER",
+  "COPYING.lesser",
+  "LGPL-LICENSE",
+  "LICENSE-LGPL",
+  "COPYING-LESSER"
+ ],
+ "rutas_extra": 616,
+ "leccion": "el barrido completo es NECESARIO y NO SUFICIENTE: el limite es la lista de nombres"
+}

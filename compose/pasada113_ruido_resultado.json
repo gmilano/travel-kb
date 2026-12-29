@@ -1,0 +1,10 @@
+{
+ "serie": 53,
+ "id_publicado": 53,
+ "serie_pasada_anterior": 52,
+ "maximo_local_leido_ANTES_de_escribir": 52,
+ "campo_rotation_json": 23,
+ "ids_por_encima_del_campo": 30,
+ "regla": "obligacion 124 + 112-D6: max(52,52)+1 = 53, medido ANTES de escribir contenido",
+ "publicacion_canonica": "agents/trending.md (unica; en los demas ficheros va sin negrita, como referencia cruzada)"
+}

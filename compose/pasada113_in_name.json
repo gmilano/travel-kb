@@ -1,0 +1,907 @@
+{
+ "VDS": {
+  "total_count_in_name": 4317,
+  "total_count_desnuda": 4456,
+  "miembros_en_corpus": [
+   "australian-passport-office/vds-nc-reader-library-android",
+   "kurzdigital/vds-jvm",
+   "li0ard/vds",
+   "tsenger/vdstools"
+  ],
+  "recall_desnuda": 0,
+  "recall_in_name": 0,
+  "fichas": [
+   {
+    "slug": "scumjr/dirtycow-vdso",
+    "estrellas": 514,
+    "lic_api": "MIT",
+    "pushed_at": "2022-03-16",
+    "desc": "PoC for Dirty COW (CVE-2016-5195)"
+   },
+   {
+    "slug": "twtygqyy/pytorch-vdsr",
+    "estrellas": 455,
+    "lic_api": "MIT",
+    "pushed_at": "2021-10-30",
+    "desc": "VDSR (CVPR2016) pytorch implementation "
+   },
+   {
+    "slug": "florentbr/OWON-VDS1022",
+    "estrellas": 317,
+    "lic_api": null,
+    "pushed_at": "2026-09-08",
+    "desc": "Unofficial release for the OWON VDS1022/I Oscilloscope"
+   },
+   {
+    "slug": "huangzehao/caffe-vdsr",
+    "estrellas": 272,
+    "lic_api": "MIT",
+    "pushed_at": "2019-03-28",
+    "desc": "A Caffe-based implementation of very deep convolution network for image super-resolution"
+   },
+   {
+    "slug": "Jongchan/tensorflow-vdsr",
+    "estrellas": 250,
+    "lic_api": null,
+    "pushed_at": "2021-12-16",
+    "desc": "A tensorflow implementation of \"Accurate Image Super-Resolution Using  Very Deep Convolutional Networks\", CVPR 16'"
+   },
+   {
+    "slug": "hurryman2212/vds",
+    "estrellas": 223,
+    "lic_api": "MIT",
+    "pushed_at": "2026-07-25",
+    "desc": "Virtual USB-to-Bluetooth Bridge for DualSense and DualSense Edge Wireless Controllers"
+   },
+   {
+    "slug": "oVirt/vdsm",
+    "estrellas": 194,
+    "lic_api": "GPL-2.0",
+    "pushed_at": "2026-12-29",
+    "desc": "The Virtual Desktop Server Manager"
+   },
+   {
+    "slug": "gebl/dirtycow-docker-vdso",
+    "estrellas": 145,
+    "lic_api": null,
+    "pushed_at": "2020-06-15",
+    "desc": ""
+   },
+   {
+    "slug": "dsccommunity/HyperVDsc",
+    "estrellas": 118,
+    "lic_api": "MIT",
+    "pushed_at": "2026-08-07",
+    "desc": "This module contains DSC resources for deployment and configuration of Microsoft Hyper-V."
+   },
+   {
+    "slug": "Yu-Group/vds-book-supplementary",
+    "estrellas": 92,
+    "lic_api": null,
+    "pushed_at": "2025-07-01",
+    "desc": ""
+   },
+   {
+    "slug": "Lornatang/VDSR-PyTorch",
+    "estrellas": 79,
+    "lic_api": "Apache-2.0",
+    "pushed_at": "2026-12-16",
+    "desc": "PyTorch implements \"Accurate Image Super-Resolution Using Very Deep Convolutional Networks\""
+   },
+   {
+    "slug": "v-dimension/vds-core",
+    "estrellas": 75,
+    "lic_api": "NOASSERTION",
+    "pushed_at": "2021-08-02",
+    "desc": ""
+   },
+   {
+    "slug": "jia070310/lomenTV-VDS",
+    "estrellas": 74,
+    "lic_api": "MIT",
+    "pushed_at": "2026-07-11",
+    "desc": "播放NAS webdav网盘 影视剧集 TV播放器"
+   },
+   {
+    "slug": "saulpw/vdsql",
+    "estrellas": 69,
+    "lic_api": "Apache-2.0",
+    "pushed_at": "2023-07-08",
+    "desc": "VisiData interface for databases"
+   },
+   {
+    "slug": "kunalkandekar/vDSPxcorr",
+    "estrellas": 44,
+    "lic_api": "NOASSERTION",
+    "pushed_at": "2013-01-08",
+    "desc": "High performance FFT-based O(N.logN) cross-correlation replacement for the O(N^2) vDSP_conv method in the Accelerate framework on "
+   },
+   {
+    "slug": "jku-vds-lab/projection-space-explorer",
+    "estrellas": 44,
+    "lic_api": "BSD-3-Clause",
+    "pushed_at": "2024-08-07",
+    "desc": ""
+   },
+   {
+    "slug": "OpenDEM/VDSR4DEM",
+    "estrellas": 35,
+    "lic_api": "MIT",
+    "pushed_at": "2021-02-23",
+    "desc": "Very Deep Super Resolution (VDSR) CNN for improved resolution of Digital Elevation Models"
+   },
+   {
+    "slug": "optimatorlab/mFSTSP-VDS",
+    "estrellas": 34,
+    "lic_api": null,
+    "pushed_at": "2020-08-03",
+    "desc": "Test problems and heuristic pseudo-code for solving the Multiple Flying Sidekicks Traveling Salesman Problem with Variable Drone S"
+   },
+   {
+    "slug": "zzyunzhi/vds",
+    "estrellas": 33,
+    "lic_api": null,
+    "pushed_at": "2020-06-15",
+    "desc": "Code for Automatic Curriculum Learning through Value Disagreement"
+   },
+   {
+    "slug": "GeorgeSeif/VDSR-Keras",
+    "estrellas": 33,
+    "lic_api": null,
+    "pushed_at": "2018-10-29",
+    "desc": "Implementation of VDSR CNN for Super Resolution in Keras"
+   },
+   {
+    "slug": "jku-vds-lab/cime",
+    "estrellas": 32,
+    "lic_api": null,
+    "pushed_at": "2023-01-12",
+    "desc": "cime public repository"
+   },
+   {
+    "slug": "dotnetrdf/vds-common",
+    "estrellas": 31,
+    "lic_api": "NOASSERTION",
+    "pushed_at": "2026-06-27",
+    "desc": "VDS.Common is a lightweight, dependency-free library of useful advanced data structures such as Trees, Tries and indexing tailored"
+   },
+   {
+    "slug": "tinwhisker/Owon-VDS1022",
+    "estrellas": 31,
+    "lic_api": "MIT",
+    "pushed_at": "2018-03-28",
+    "desc": "Run the Owon VDS1022 on OS X (And Linux?)"
+   },
+   {
+    "slug": "linuxgurugamer/HullcamVDSContinued",
+    "estrellas": 30,
+    "lic_api": "GPL-3.0",
+    "pushed_at": "2026-11-15",
+    "desc": ""
+   },
+   {
+    "slug": "kweisamx/TensorFlow-VDSR",
+    "estrellas": 22,
+    "lic_api": "MIT",
+    "pushed_at": "2017-11-19",
+    "desc": "TensorFlow implementation of very deep convolution network for image super-resolution, color "
+   },
+   {
+    "slug": "2KangHo/vdsr_pytorch",
+    "estrellas": 22,
+    "lic_api": null,
+    "pushed_at": "2019-02-19",
+    "desc": "VDSR PyTorch Implementation"
+   },
+   {
+    "slug": "VimalDas/VDSTextAnimation",
+    "estrellas": 22,
+    "lic_api": null,
+    "pushed_at": "2018-10-16",
+    "desc": ""
+   },
+   {
+    "slug": "VimalDas/VDSAnimation",
+    "estrellas": 20,
+    "lic_api": "Apache-2.0",
+    "pushed_at": "2018-02-10",
+    "desc": "changing class of UIView to VDSSwipeAnimation will give the view animations like the tinder application."
+   },
+   {
+    "slug": "Benjamin-Lee/vdsearch",
+    "estrellas": 20,
+    "lic_api": null,
+    "pushed_at": "2023-11-11",
+    "desc": "Viroid-like circRNA discovery and analysis suite"
+   },
+   {
+    "slug": "selectel-vds/ansible-vscale-modules",
+    "estrellas": 20,
+    "lic_api": null,
+    "pushed_at": "2018-12-26",
+    "desc": "Ansible modules for vscale.io"
+   }
+  ]
+ },
+ "SSIM": {
+  "total_count_in_name": 1343,
+  "total_count_desnuda": 3005,
+  "miembros_en_corpus": [
+   "cran/ssimparser",
+   "ezzaze/ssim-parser",
+   "ramonvanschaik/ssim",
+   "rok/ssim",
+   "skhrvg/iata-ssim",
+   "sthonnard/ssimparser",
+   "wcagreen/rusty-ssim"
+  ],
+  "recall_desnuda": 0,
+  "recall_in_name": 0,
+  "fichas": [
+   {
+    "slug": "Po-Hsun-Su/pytorch-ssim",
+    "estrellas": 1947,
+    "lic_api": "NOASSERTION",
+    "pushed_at": "2024-02-22",
+    "desc": "pytorch structural similarity (SSIM) loss"
+   },
+   {
+    "slug": "cloudinary/ssimulacra2",
+    "estrellas": 343,
+    "lic_api": "BSD-3-Clause",
+    "pushed_at": "2025-05-05",
+    "desc": "SSIMULACRA 2. Perceptual metric."
+   },
+   {
+    "slug": "SimformSolutionsPvtLtd/SSImagePicker",
+    "estrellas": 332,
+    "lic_api": "Apache-2.0",
+    "pushed_at": "2025-06-06",
+    "desc": "Easy to use and configurable library to Pick an image from the Gallery or Capture an image using a Camera... 📸"
+   },
+   {
+    "slug": "obartra/ssim",
+    "estrellas": 318,
+    "lic_api": "MIT",
+    "pushed_at": "2026-12-22",
+    "desc": "🖼🔬 JavaScript Image Comparison"
+   },
+   {
+    "slug": "rahul-goel/fused-ssim",
+    "estrellas": 249,
+    "lic_api": "MIT",
+    "pushed_at": "2026-12-24",
+    "desc": "Lightning fast differentiable SSIM."
+   },
+   {
+    "slug": "xueleichen/PSNR-SSIM-UCIQE-UIQM-Python",
+    "estrellas": 192,
+    "lic_api": "MIT",
+    "pushed_at": "2023-03-05",
+    "desc": "Python code for several metrics: PSNR, SSIM, UCIQE and UIQM"
+   },
+   {
+    "slug": "plutoyuxie/AutoEncoder-SSIM-for-unsupervised-anomaly-detection-",
+    "estrellas": 131,
+    "lic_api": null,
+    "pushed_at": "2020-07-27",
+    "desc": " Improving Unsupervised Defect Segmentation by Applying Structural Similarity to Autoencoders"
+   },
+   {
+    "slug": "psyrocloud/MS-SSIM_L1_LOSS",
+    "estrellas": 108,
+    "lic_api": null,
+    "pushed_at": "2024-01-27",
+    "desc": "Pytorch implementation of MS-SSIM L1 Loss function"
+   },
+   {
+    "slug": "cloudinary/ssimulacra",
+    "estrellas": 103,
+    "lic_api": "Apache-2.0",
+    "pushed_at": "2025-12-08",
+    "desc": ""
+   },
+   {
+    "slug": "darosh/image-ssim-js",
+    "estrellas": 94,
+    "lic_api": "MIT",
+    "pushed_at": "2017-05-13",
+    "desc": "Image structural similarity (SSIM)"
+   },
+   {
+    "slug": "Tandon-A/CycleGAN_ssim",
+    "estrellas": 83,
+    "lic_api": "MIT",
+    "pushed_at": "2021-02-16",
+    "desc": "Comparing different similarity functions for reconstruction of image on CycleGAN. (https://tandon-a.github.io/CycleGAN_ssim/) Trai"
+   },
+   {
+    "slug": "ssimeonoff/ssimeonoff.github.io",
+    "estrellas": 82,
+    "lic_api": "BSD-3-Clause",
+    "pushed_at": "2025-11-10",
+    "desc": "A webpage about the board game \"Terraforming Mars\""
+   },
+   {
+    "slug": "MrNeRF/optimized-fused-ssim",
+    "estrellas": 79,
+    "lic_api": "MIT",
+    "pushed_at": "2025-02-26",
+    "desc": "Optmized Fused-SSIM"
+   },
+   {
+    "slug": "lizhengwei1992/MS_SSIM_pytorch",
+    "estrellas": 77,
+    "lic_api": null,
+    "pushed_at": "2018-04-13",
+    "desc": "ms_ssim loss function implemented in pytorch"
+   },
+   {
+    "slug": "One-sixth/ms_ssim_pytorch",
+    "estrellas": 56,
+    "lic_api": "MIT",
+    "pushed_at": "2021-01-13",
+    "desc": "A fast ssim & ms-ssim implement code with pytorch jit."
+   },
+   {
+    "slug": "ChsHub/SSIM-PIL",
+    "estrellas": 49,
+    "lic_api": "MIT",
+    "pushed_at": "2024-01-21",
+    "desc": "Structural similarity image comparison with compatibility to the python image library PIL."
+   },
+   {
+    "slug": "romigrou/ssim",
+    "estrellas": 48,
+    "lic_api": "Zlib",
+    "pushed_at": "2025-01-01",
+    "desc": "Fast and portable SSIM implementation"
+   },
+   {
+    "slug": "chinue/Fast-SSIM",
+    "estrellas": 48,
+    "lic_api": "MIT",
+    "pushed_at": "2022-08-22",
+    "desc": "Fast algorithm of SSIM and PSNR for Python and speed up 30x for SSIM 10x for PSNR"
+   },
+   {
+    "slug": "rust-av/ssimulacra2_bin",
+    "estrellas": 43,
+    "lic_api": "BSD-2-Clause",
+    "pushed_at": "2025-07-16",
+    "desc": "Binary interface for the ssimulacra2 Rust port"
+   },
+   {
+    "slug": "HolmesShuan/EDSR-ssim",
+    "estrellas": 40,
+    "lic_api": "BSD-2-Clause",
+    "pushed_at": "2022-09-03",
+    "desc": "Different SSIM metrics in CNN-based super resolution algorithms (e.g., EDSR CVPRW2017, RDN CVPR2018, MSRN ECCV2018)."
+   },
+   {
+    "slug": "rust-av/ssimulacra2",
+    "estrellas": 39,
+    "lic_api": "BSD-2-Clause",
+    "pushed_at": "2026-07-05",
+    "desc": "Rust implementation of the SSIMULACRA2 quality metric"
+   },
+   {
+    "slug": "RafalKucharskiPK/MaaSSim",
+    "estrellas": 39,
+    "lic_api": "MIT",
+    "pushed_at": "2023-02-27",
+    "desc": "Agent-based simulator for two sided urban mobility markets"
+   },
+   {
+    "slug": "ivivan/SSIM_Seq2Seq",
+    "estrellas": 39,
+    "lic_api": "Apache-2.0",
+    "pushed_at": "2021-08-19",
+    "desc": "SSIM - A Deep Learning Approach for Recovering Missing Time Series Sensor Data"
+   },
+   {
+    "slug": "NRauschmayr/SSIM_Loss",
+    "estrellas": 37,
+    "lic_api": null,
+    "pushed_at": "2019-02-27",
+    "desc": ""
+   },
+   {
+    "slug": "jjkislele/PSNR_SSIM_in_matlab",
+    "estrellas": 35,
+    "lic_api": "MIT",
+    "pushed_at": "2020-04-03",
+    "desc": ""
+   },
+   {
+    "slug": "IonicaBizau/img-ssim",
+    "estrellas": 34,
+    "lic_api": "MIT",
+    "pushed_at": "2026-12-04",
+    "desc": "🗻 Get the structural similarity between two images."
+   },
+   {
+    "slug": "h4nwei/MEF-SSIMd",
+    "estrellas": 33,
+    "lic_api": null,
+    "pushed_at": "2026-04-12",
+    "desc": "[TIP'20] Official Implementation of MEF-SSIMd"
+   },
+   {
+    "slug": "liujiawei2333/PSNR-SSIM-batch-image",
+    "estrellas": 33,
+    "lic_api": null,
+    "pushed_at": "2019-10-23",
+    "desc": "This is a script for batch evaluation of psnr and ssim indicators of reconstructed images. It is suitable for image compression, i"
+   },
+   {
+    "slug": "Jack-guo-xy/Python-IW-SSIM",
+    "estrellas": 29,
+    "lic_api": "NOASSERTION",
+    "pushed_at": "2020-05-10",
+    "desc": "Implement IW-SSIM using PyTorch"
+   },
+   {
+    "slug": "pranjaldatta/SSIM-PyTorch",
+    "estrellas": 28,
+    "lic_api": null,
+    "pushed_at": "2020-08-16",
+    "desc": "A PyTorch based Implementation of Structural Similarity Index. Wriiten along with a companion blog."
+   }
+  ]
+ },
+ "SSM": {
+  "total_count_in_name": 45750,
+  "total_count_desnuda": 69085,
+  "miembros_en_corpus": [
+   "accessmap/accessmap",
+   "accessmap/accessmap-webapp",
+   "taskarcenteratuw/accessmap"
+  ],
+  "recall_desnuda": 0,
+  "recall_in_name": 0,
+  "fichas": [
+   {
+    "slug": "liyifeng1994/ssm",
+    "estrellas": 5874,
+    "lic_api": "MIT",
+    "pushed_at": "2022-12-16",
+    "desc": "手把手教你整合最优雅SSM框架：SpringMVC + Spring + MyBatis"
+   },
+   {
+    "slug": "crossoverJie/SSM",
+    "estrellas": 3395,
+    "lic_api": "GPL-2.0",
+    "pushed_at": "2018-07-02",
+    "desc": ":two_hearts: build SSM from 0 👉🏽👉🏽  distributed micro service."
+   },
+   {
+    "slug": "ZHENFENG13/ssm-demo",
+    "estrellas": 1806,
+    "lic_api": "Apache-2.0",
+    "pushed_at": "2019-02-14",
+    "desc": ":banana:Spring+SpringMVC+Mybatis+easyUI实现简单的后台管理系统"
+   },
+   {
+    "slug": "wosyingjun/beauty_ssm",
+    "estrellas": 1405,
+    "lic_api": null,
+    "pushed_at": "2018-07-19",
+    "desc": "优雅的SSM（Spring+SpringMVC+Mybatis）框架"
+   },
+   {
+    "slug": "aws/amazon-ssm-agent",
+    "estrellas": 1162,
+    "lic_api": "Apache-2.0",
+    "pushed_at": "2026-12-09",
+    "desc": "An agent to enable remote management of your EC2 instances, on-premises servers, or virtual machines (VMs)."
+   },
+   {
+    "slug": "FuZhucheng/SSM",
+    "estrellas": 1157,
+    "lic_api": null,
+    "pushed_at": "2022-04-19",
+    "desc": "J2EE项目系列（四）–SSM框架构建积分系统和基本商品检索系统（Spring+SpringMVC+MyBatis+Lucene+Redis+MAVEN）"
+   },
+   {
+    "slug": "megagao/production_ssm",
+    "estrellas": 1083,
+    "lic_api": null,
+    "pushed_at": "2018-04-23",
+    "desc": "这是一个SSM（Spring+SpringMVC+Mybatis）+jQuery EasyUI开发的ERP系统。"
+   },
+   {
+    "slug": "bojiangzhou/lyyzoo-ssms",
+    "estrellas": 1080,
+    "lic_api": null,
+    "pushed_at": "2022-07-08",
+    "desc": "学生成绩管理系统/学生信息管理系统"
+   },
+   {
+    "slug": "sangshy-go/SSM_HRMS",
+    "estrellas": 969,
+    "lic_api": null,
+    "pushed_at": "2022-12-16",
+    "desc": "一个用于练手的SSM小项目，从数据库表的SQL语句，后台DAO层代码编写，前端使用Bootstrap3搭建一个简单的后台页面，数据的CRUD通过SSM框架进行完成，可以很好地用来巩固和复习应用SSM框架做项目的过程。"
+   },
+   {
+    "slug": "codingXiaxw/ssm",
+    "estrellas": 893,
+    "lic_api": null,
+    "pushed_at": "2016-11-19",
+    "desc": ":on: a simple example introducing SSM's basic development knowledge with detailed manual "
+   },
+   {
+    "slug": "wosyingjun/beauty_ssm_dubbo",
+    "estrellas": 812,
+    "lic_api": null,
+    "pushed_at": "2016-10-29",
+    "desc": "将\"优雅的SSM框架\"服务化治理（基于Dubbo+Zookeeper）"
+   },
+   {
+    "slug": "OCASM/SSMS",
+    "estrellas": 766,
+    "lic_api": null,
+    "pushed_at": "2025-07-30",
+    "desc": "Screen space multiple scattering for Unity."
+   },
+   {
+    "slug": "hello-java-maker/sihai-maven-ssm-alipay",
+    "estrellas": 751,
+    "lic_api": null,
+    "pushed_at": "2021-07-24",
+    "desc": "阿里支付宝支付和微信支付，包括：阿里沙箱环境支付宝测试demo，支付宝支付整合到spring+springmvc+mybatis环境和微信整合到如上环境，功能非常齐全，只需要修改对应的配置文件即可，帮助文档齐全！"
+   },
+   {
+    "slug": "elpy1/ssh-over-ssm",
+    "estrellas": 750,
+    "lic_api": "MIT",
+    "pushed_at": "2026-12-23",
+    "desc": "SSH over AWS SSM. No bastions or public-facing instances. SSH user management through IAM. No requirement to store SSH keys locall"
+   },
+   {
+    "slug": "lindermanlab/ssm",
+    "estrellas": 734,
+    "lic_api": "MIT",
+    "pushed_at": "2025-05-09",
+    "desc": "Bayesian learning and inference for state space models "
+   },
+   {
+    "slug": "wmyskxz/Tmall_SSM",
+    "estrellas": 681,
+    "lic_api": null,
+    "pushed_at": "2022-12-16",
+    "desc": "模仿天猫项目SSM版（前端+后台）"
+   },
+   {
+    "slug": "GoogTech/sms-ssm",
+    "estrellas": 662,
+    "lic_api": "MIT",
+    "pushed_at": "2023-05-01",
+    "desc": ":school::mortar_board: 一个基于 SSM 的简单学生管理系统，项目概述全面，代码注释详细，逻辑结构清晰，对于初学 SSM 的同学非常具有参考与学习价值哟 !"
+   },
+   {
+    "slug": "ArvinZhangX/ssm_bilibili",
+    "estrellas": 647,
+    "lic_api": null,
+    "pushed_at": "2022-12-16",
+    "desc": "ssm(spring+spring mvc+mybatis+maven)高仿bilibili视频网站项目实例"
+   },
+   {
+    "slug": "xenv/S-mall-ssm",
+    "estrellas": 640,
+    "lic_api": "GPL-3.0",
+    "pushed_at": "2022-12-16",
+    "desc": "小小商城系统，JavaWEB项目，基于SSM，仿天猫页面，功能齐全，实现了自动处理关联查询的通用Mapper、抽象 BaseService 类、注解鉴权、参数注解校验等"
+   },
+   {
+    "slug": "ZHENFENG13/perfect-ssm",
+    "estrellas": 639,
+    "lic_api": "Apache-2.0",
+    "pushed_at": "2019-02-14",
+    "desc": ":grapes:更完善的Spring+SpringMVC+Mybatis+easyUI后台管理系统(RESTful API+redis)"
+   },
+   {
+    "slug": "rawchen/blog-ssm",
+    "estrellas": 533,
+    "lic_api": null,
+    "pushed_at": "2024-01-08",
+    "desc": "一个简单漂亮的博客系统 - SSM"
+   },
+   {
+    "slug": "wistbean/manong-ssm",
+    "estrellas": 506,
+    "lic_api": null,
+    "pushed_at": "2023-10-31",
+    "desc": "基于SSM框架的Java电商项目"
+   },
+   {
+    "slug": "wosyingjun/beauty_ssm_cluster",
+    "estrellas": 488,
+    "lic_api": null,
+    "pushed_at": "2016-08-31",
+    "desc": "对”优雅的SSM框架“进行完善（页面分离+Nginx负载均衡+Tomcat集群）"
+   },
+   {
+    "slug": "codingXiaxw/ssm2",
+    "estrellas": 464,
+    "lic_api": null,
+    "pushed_at": "2019-03-27",
+    "desc": "the SSM framework's advanced development knowledge with detailed manual  :end:"
+   },
+   {
+    "slug": "secrary/SSMA",
+    "estrellas": 414,
+    "lic_api": "GPL-3.0",
+    "pushed_at": "2020-04-21",
+    "desc": "SSMA - Simple Static Malware Analyzer [This project is not maintained anymore by me] "
+   },
+   {
+    "slug": "hisenyuan/SSM_BookSystem",
+    "estrellas": 401,
+    "lic_api": null,
+    "pushed_at": "2019-04-30",
+    "desc": "ssm demo，ssm详细教程，SSM简明教程：简单的十步教你搭建人生第一个SSM框架[ SSM框架整合教程(spring+spring mvc+mybatis+redis+maven+idea+bootstrap) ]"
+   },
+   {
+    "slug": "disneystreaming/ssm-helpers",
+    "estrellas": 384,
+    "lic_api": "NOASSERTION",
+    "pushed_at": "2022-10-17",
+    "desc": "Help manage AWS systems manager with helpers"
+   },
+   {
+    "slug": "AvivBick/awesome-ssm-ml",
+    "estrellas": 373,
+    "lic_api": "MIT",
+    "pushed_at": "2026-12-29",
+    "desc": "Reading list for research topics in state-space models"
+   },
+   {
+    "slug": "tycoding/ssm",
+    "estrellas": 366,
+    "lic_api": null,
+    "pushed_at": "2022-12-16",
+    "desc": ":bowtie: Spring、SpringMVC、Mybatis introduction case"
+   },
+   {
+    "slug": "ichenkaihua/ssm-easy-template",
+    "estrellas": 355,
+    "lic_api": null,
+    "pushed_at": "2017-09-25",
+    "desc": "spring+springmvc+mybatis+shiro+gradle简单集成框架"
+   }
+  ]
+ },
+ "NDC": {
+  "total_count_in_name": 3878,
+  "total_count_desnuda": 3998,
+  "miembros_en_corpus": [
+   "airtechzone/ndc-json-172",
+   "airtechzone/ndc-xml-172",
+   "chrisstina/ndc-json2xml",
+   "damadov/iata-ndc-java-api",
+   "damadov/iata-ndc-solidity-library",
+   "freelane/ndc-17.2",
+   "galuszkak/ndc-clearance",
+   "jeevanpingali/ndc-xsd-162",
+   "jinahya/iata-ndc-bind-2133-javax",
+   "jmsanchez/ndc-xmlschemas",
+   "open-ndc/ndc-validator"
+  ],
+  "recall_desnuda": 0,
+  "recall_in_name": 0,
+  "fichas": [
+   {
+    "slug": "pmem/ndctl",
+    "estrellas": 335,
+    "lic_api": "NOASSERTION",
+    "pushed_at": "2026-12-14",
+    "desc": "A \"device memory\" enabling project encompassing tools and libraries for CXL, NVDIMMs, DAX, memory tiering and other platform memor"
+   },
+   {
+    "slug": "czq142857/NDC",
+    "estrellas": 284,
+    "lic_api": "MIT",
+    "pushed_at": "2022-08-25",
+    "desc": "PyTorch implementation of Neural Dual Contouring."
+   },
+   {
+    "slug": "loco-3d/ndcurves",
+    "estrellas": 191,
+    "lic_api": "BSD-2-Clause",
+    "pushed_at": "2026-12-05",
+    "desc": "Library for creating smooth cubic splines"
+   },
+   {
+    "slug": "SteveSandersonMS/presentation-2019-06-NDCOslo",
+    "estrellas": 158,
+    "lic_api": null,
+    "pushed_at": "2019-10-14",
+    "desc": "NDC Oslo 2019"
+   },
+   {
+    "slug": "ndc-stone/stone_engine",
+    "estrellas": 129,
+    "lic_api": "MIT",
+    "pushed_at": "2026-12-29",
+    "desc": ""
+   },
+   {
+    "slug": "ivanarh/ndcrash",
+    "estrellas": 111,
+    "lic_api": "Apache-2.0",
+    "pushed_at": "2020-01-01",
+    "desc": "A powerful crash reporting library for Android NDK. Don't forget to run git submodule update --init --recursive after checking out"
+   },
+   {
+    "slug": "fabkury/ndc_map",
+    "estrellas": 104,
+    "lic_api": null,
+    "pushed_at": "2025-11-24",
+    "desc": "Mapping U.S. FDA National Drug Codes (NDC) to Drug Classes and Codes"
+   },
+   {
+    "slug": "lqez/ndc13",
+    "estrellas": 76,
+    "lic_api": "MIT",
+    "pushed_at": "2013-04-24",
+    "desc": "A simple web service for developer conferences built on Django / Flat UI"
+   },
+   {
+    "slug": "calvin-zcx/ndcn",
+    "estrellas": 56,
+    "lic_api": null,
+    "pushed_at": "2020-09-24",
+    "desc": "Neural Dynamics on Complex Networks"
+   },
+   {
+    "slug": "DamianEdwards/NDCLondon2013",
+    "estrellas": 54,
+    "lic_api": "Apache-2.0",
+    "pushed_at": "2016-11-17",
+    "desc": "Demos from my talks at NDC London 2013"
+   },
+   {
+    "slug": "sunpy/ndcube",
+    "estrellas": 52,
+    "lic_api": "BSD-2-Clause",
+    "pushed_at": "2026-12-01",
+    "desc": "A base package for multi-dimensional contiguous and non-contiguous coordinate-aware arrays."
+   },
+   {
+    "slug": "SteveSandersonMS/presentation-2020-01-NdcBlazorComponentLibraries",
+    "estrellas": 47,
+    "lic_api": null,
+    "pushed_at": "2020-02-05",
+    "desc": ""
+   },
+   {
+    "slug": "SteveSandersonMS/presentation-2020-01-NDCLondon",
+    "estrellas": 41,
+    "lic_api": null,
+    "pushed_at": "2020-01-26",
+    "desc": ""
+   },
+   {
+    "slug": "yantisj/ndcrawl",
+    "estrellas": 40,
+    "lic_api": "MIT",
+    "pushed_at": "2017-08-04",
+    "desc": "CDP/LLDP Network Discovery Crawler via Python/Netmiko"
+   },
+   {
+    "slug": "Jiawei-Yao0812/NDCScene",
+    "estrellas": 37,
+    "lic_api": null,
+    "pushed_at": "2023-12-05",
+    "desc": "Official implementation for the ICCV 2023 paper \"NDC-Scene: Boost Monocular 3D Semantic Scene Completion in Normalized Device Coor"
+   },
+   {
+    "slug": "zodiacon/ndcoslo2019",
+    "estrellas": 32,
+    "lic_api": "MIT",
+    "pushed_at": "2020-11-26",
+    "desc": "NDC Oslo 2019 slides and demos"
+   },
+   {
+    "slug": "bradwilson/ndc2012",
+    "estrellas": 31,
+    "lic_api": null,
+    "pushed_at": "2012-06-07",
+    "desc": "Demo code for NDC Oslo 2012"
+   },
+   {
+    "slug": "IvanGCh/NDCP",
+    "estrellas": 30,
+    "lic_api": null,
+    "pushed_at": "2019-07-29",
+    "desc": "Noisy Dispersion Curve Picking"
+   },
+   {
+    "slug": "hasura/ndc-postgres",
+    "estrellas": 30,
+    "lic_api": "Apache-2.0",
+    "pushed_at": "2026-12-20",
+    "desc": "Hasura v3 Data Connector for PostgreSQL"
+   },
+   {
+    "slug": "kennethlynne/ndcvideos.com",
+    "estrellas": 30,
+    "lic_api": null,
+    "pushed_at": "2015-05-18",
+    "desc": "The official NDC conference video archive front-end "
+   },
+   {
+    "slug": "hasura/ndc-spec",
+    "estrellas": 29,
+    "lic_api": null,
+    "pushed_at": "2026-11-04",
+    "desc": "NDC Specification and Reference Implementation"
+   },
+   {
+    "slug": "hasura/ndc-hub",
+    "estrellas": 28,
+    "lic_api": null,
+    "pushed_at": "2026-12-24",
+    "desc": ""
+   },
+   {
+    "slug": "devinjeon/NDC19",
+    "estrellas": 28,
+    "lic_api": null,
+    "pushed_at": "2019-04-30",
+    "desc": "발표 자료 - [NDC19] 좋은 로그란 무엇인가? - 좋은 로그를 위해 고려해야 할 것들"
+   },
+   {
+    "slug": "sublee/ndc16-durango-server-architecture-vol2",
+    "estrellas": 27,
+    "lic_api": null,
+    "pushed_at": "2016-05-02",
+    "desc": "NDC16 <야생의 땅: 듀랑고> 서버 아키텍처 Vol. 2"
+   },
+   {
+    "slug": "jacking75/conf_ndc_2018",
+    "estrellas": 24,
+    "lic_api": null,
+    "pushed_at": "2018-04-25",
+    "desc": "NDC 2018 강연 자료"
+   },
+   {
+    "slug": "HactarCE/NDCell",
+    "estrellas": 24,
+    "lic_api": "Apache-2.0",
+    "pushed_at": "2022-01-09",
+    "desc": "A fast, flexible, and feature-rich interactive multidimensional cellular automaton simulator written in Rust"
+   },
+   {
+    "slug": "CastellanZhang/NDCG",
+    "estrellas": 23,
+    "lic_api": null,
+    "pushed_at": "2017-07-19",
+    "desc": ""
+   },
+   {
+    "slug": "davidfowl/NdcLondon2018",
+    "estrellas": 23,
+    "lic_api": null,
+    "pushed_at": "2018-01-20",
+    "desc": ""
+   },
+   {
+    "slug": "SteveSandersonMS/presentation-2021-01-NDCLondon",
+    "estrellas": 23,
+    "lic_api": null,
+    "pushed_at": "2021-01-26",
+    "desc": ""
+   },
+   {
+    "slug": "davidfowl/NdcLondon2020",
+    "estrellas": 22,
+    "lic_api": null,
+    "pushed_at": "2023-02-24",
+    "desc": "Demos for NDC London 2020"
+   }
+  ]
+ }
+}

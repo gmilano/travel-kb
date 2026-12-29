@@ -7884,3 +7884,39 @@ USO, no uno solo global.
 `LICENSE-APACHE`, las dos con HTTP 200: es **MIT *O* Apache-2.0 a elección del licenciatario**. Mi lector dijo
 `MIT` (para en el primer fichero hallado) y la API dijo `Apache-2.0`. **Los dos informaron media concesión.**
 ⇒ `Patrón 182`. **1 de 40 repositorios leídos esta pasada.**
+
+## Normas de distribución con nombre propio — pasada 113 (2026-12-29)
+
+> Estas filas salen de sondear **doce artefactos y programas con nombre propio del vertical** como
+> aguja desnuda (358 fichas, 88 positivos de dominio). **Concesión LEÍDA DEL FICHERO** en 44 rutas
+> por repositorio (2 ramas × 22 nombres), sin parar en el primer acierto. Estrellas y `pushed_at`
+> de `search/repositories`. 🔴 **Dos de estas concesiones son CORRECCIONES de mi propio lector, las
+> dos en dirección restrictiva** (ver `Patrón 186` y `Patrón 187`).
+
+### Agentes y skills del plano de distribución
+
+| Agente / skill | Repo | Concesión LEÍDA | Stars | Último push | Qué hace |
+|---|---|---|---|---|---|
+| **PriceWin Skills Hub** | [Price-Win/pricewin-skills-hub](https://github.com/Price-Win/pricewin-skills-hub) | **MIT-0** | 2 | 2026-08-09 | Agent skills para búsqueda de hotel y comparación de precio entre OTA (Agoda · Booking · Google Hotels). 🔴 **Su título dice `MIT No Attribution`: mi lector publicó `MIT` y la API acertó con `MIT-0`.** MIT-0 no exige atribución, así que es **más permisiva** que lo que yo informé. |
+| **Edison (Amadeus)** | [AmadeusITGroup/Edison](https://github.com/AmadeusITGroup/Edison) | **MIT** | 32 | 2026-12-16 | Parser UN/EDIFACT en Python con árbol sintáctico real. 🔑 **Publicado por un GDS**: es la pieza que lee el canal histórico de la distribución aérea con una concesión que el estudio puede usar. |
+| **OpenTravel XML API** | [mihira/opentravel-xml-api](https://github.com/mihira/opentravel-xml-api) | **MIT** | 5 | 2014-01-20 | Genera mensajes OpenTravel (OTA) XML desde Python. ⚠️ **Sin push desde enero de 2014**: sirve de referencia del formato, no como dependencia. |
+| **PHP-OTA** | [davispeixoto/PHP-OTA](https://github.com/davispeixoto/PHP-OTA) | **MIT** | 4 | 2015-05-22 | Implementación PHP de la especificación OTA. ⚠️ **Sin push desde 2015**, misma reserva. |
+| **OpenTravelQA** | [iZiTTMarvin/OpenTravelQA](https://github.com/iZiTTMarvin/OpenTravelQA) | 🔴 **SIN CONCESIÓN** en 44 rutas | 5 | 2025-12-01 | Sistema de preguntas y respuestas sobre puntos turísticos con tres métodos (reglas, clasificación de texto, LLM). **Interesante como diseño y NO USABLE sin concesión.** |
+
+**Son 5 filas y las 5 son repositorios reales con la concesión leída hoy.** No se rellena hasta
+cinco con lo que la sonda no trajo: de las doce agujas, **ocho no aportaron ni un agente**.
+
+### 🔴 Las dos correcciones de mi propio lector de concesiones, y van en dirección RESTRICTIVA
+
+| Repo | Mi lector publicó | La verdad, leída | El campo de la API | Dirección del error |
+|---|---|---|---|---|
+| [marcplouhinec/opentravelmate](https://github.com/marcplouhinec/opentravelmate) | `GPL-3.0` | **`LGPL-3.0`** — publica `COPYING` (texto GPL) **y `COPYING.LESSER`** (LGPL-3.0, 7651 B, HTTP 200) | `LGPL-3.0` ✅ | **RESTRICTIVA**: habría hecho rechazar una librería que SÍ se puede enlazar desde software propietario |
+| [Price-Win/pricewin-skills-hub](https://github.com/Price-Win/pricewin-skills-hub) | `MIT` | **`MIT-0`** — el título del fichero dice *MIT No Attribution* | `MIT-0` ✅ | **RESTRICTIVA**: habría impuesto una obligación de atribuir que el autor no pide |
+
+🔑 **Las dos van en la misma dirección y en las dos la API estaba MÁS CERCA que mi fichero.** La
+112 midió el error OPUESTO (`Patrón 182`: el fichero más permisivo que la API). **Con las dos
+medidas al lado, la lectura correcta de `Patrón 166` deja de ser «la API es aserción de tercero y
+el fichero es la verdad» y pasa a ser: los dos canales fallan en sitios DISTINTOS** — el lector de
+fichero falla en la **resolución de título** y en la **lista de nombres**; la API falla en los
+repositorios sin match (`NOASSERTION` sobre una concesión real: 2 casos esta pasada).
+⇒ `Patrón 186` y `Patrón 187`.

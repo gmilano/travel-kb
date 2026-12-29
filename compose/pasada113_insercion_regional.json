@@ -1,0 +1,28 @@
+{
+ "puntero_112_para_113": [
+  562,
+  4319,
+  8981,
+  13164,
+  17780
+ ],
+ "medido_antes": [
+  562,
+  4319,
+  8981,
+  13164,
+  17780
+ ],
+ "desfase": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "pasadas_consecutivas_desfase_cero": 13,
+ "nota_112-M1": "la 112 refuto su propia racha: publico 17619 como post-append y quedo en 17625, porque el parrafo que anunciaba la comprobacion se escribio DESPUES de medir. Esta pasada NO publica el puntero aqui: lo publica el insertador del EOF, que corre el ULTIMO, con marcador de una linea -> medir -> sustituir sin cambiar el recuento -> volver a medir.",
+ "cabeceras_regionales": 4,
+ "existe_Global": false,
+ "medido_como": "re.match sobre el fichero RELEIDO tras escribir (103-D10)"
+}

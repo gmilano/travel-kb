@@ -1,0 +1,2942 @@
+{
+ "control_negativo_140": {
+  "negativo": {
+   "cadena": "999999 fichas",
+   "commits": 0
+  },
+  "positivo": {
+   "cadena": "221 filas",
+   "commits": 1
+  },
+  "medible": true
+ },
+ "113-P5a": {
+  "denominador": 324,
+  "inequivocos": 251,
+  "fraccion": 0.7747,
+  "cota": 60,
+  "veredicto": "ACIERTO",
+  "cero_commits": 0,
+  "nota_cero": "CORREGIDO: 0 de 324 devuelven cero commits. Lo correcto es: el operador SI PUEDE devolver 0 (el control negativo con `999999 fichas` lo devolvio), pero NO lo devuelve sobre ninguna fila real. La unidad no elimina filas: COLAPSA su historia (112 commits -> 2).",
+  "leccion_139_vs_140": "Esta pasada tiene un caso de cada clase. `113-P5a`: margen enorme (60 contra 251) Y control negativo que FIRA => acierto legitimo. `112-P4a`: margen enorme Y operador incapaz de fallar => acierto vacio. La 139 sola no los distingue; la 140 si."
+ },
+ "umbral_inequivoco": 3,
+ "detalle": [
+  {
+   "fichero": "agents/top.md",
+   "linea": 1569,
+   "cadena": "7 filas",
+   "n_commits_desnudo": 112,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "7393fe2"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2013,
+   "cadena": "22 slugs",
+   "n_commits_desnudo": 75,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "191900e"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2261,
+   "cadena": "5 slugs",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "c226640"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3086,
+   "cadena": "16 filas",
+   "n_commits_desnudo": 80,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "1cfd9bc"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3158,
+   "cadena": "10 filas",
+   "n_commits_desnudo": 107,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "c1ad6a8"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3322,
+   "cadena": "6 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "1cfd9bc"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3342,
+   "cadena": "404 filas",
+   "n_commits_desnudo": 28,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "48d14bf"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3470,
+   "cadena": "6 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "1cfd9bc"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3545,
+   "cadena": "19 filas",
+   "n_commits_desnudo": 86,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "aa6c695"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3579,
+   "cadena": "18 filas",
+   "n_commits_desnudo": 71,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "aa6c695"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4745,
+   "cadena": "11 filas",
+   "n_commits_desnudo": 106,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "aafb587"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4764,
+   "cadena": "11 filas",
+   "n_commits_desnudo": 106,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "aafb587"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4873,
+   "cadena": "10 filas",
+   "n_commits_desnudo": 107,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "c1ad6a8"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4927,
+   "cadena": "9 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "de45184"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4947,
+   "cadena": "5 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "95d956d"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5010,
+   "cadena": "15 filas",
+   "n_commits_desnudo": 66,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "6c8b530"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5263,
+   "cadena": "0 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 7,
+   "inequivoco": false,
+   "sha": "d2cf44a"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5426,
+   "cadena": "5 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "95d956d"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5497,
+   "cadena": "14 filas",
+   "n_commits_desnudo": 86,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "d305cfe"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5696,
+   "cadena": "9 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "de45184"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5710,
+   "cadena": "9 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "de45184"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5827,
+   "cadena": "8 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 7,
+   "inequivoco": false,
+   "sha": "aa6c695"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5881,
+   "cadena": "10 filas",
+   "n_commits_desnudo": 107,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "c1ad6a8"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5947,
+   "cadena": "8 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 7,
+   "inequivoco": false,
+   "sha": "aa6c695"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6027,
+   "cadena": "6 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "1cfd9bc"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6027,
+   "cadena": "6 slugs",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "e54654e"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6182,
+   "cadena": "8 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 7,
+   "inequivoco": false,
+   "sha": "aa6c695"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6182,
+   "cadena": "0 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 7,
+   "inequivoco": false,
+   "sha": "d2cf44a"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6302,
+   "cadena": "13 filas",
+   "n_commits_desnudo": 83,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "0ea3cd8"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6446,
+   "cadena": "11 filas",
+   "n_commits_desnudo": 106,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "aafb587"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6706,
+   "cadena": "8 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 7,
+   "inequivoco": false,
+   "sha": "aa6c695"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6775,
+   "cadena": "11 slugs",
+   "n_commits_desnudo": 106,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "24e4173"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6966,
+   "cadena": "8 ficheros de contenido",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "11e9c74"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7094,
+   "cadena": "8 ficheros de contenido",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "11e9c74"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7260,
+   "cadena": "83 filas",
+   "n_commits_desnudo": 38,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "f8483f2"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7260,
+   "cadena": "10 celdas",
+   "n_commits_desnudo": 107,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "f8483f2"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7307,
+   "cadena": "95 celdas",
+   "n_commits_desnudo": 39,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "f8483f2"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7307,
+   "cadena": "95 celdas",
+   "n_commits_desnudo": 39,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "f8483f2"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7316,
+   "cadena": "10 celdas",
+   "n_commits_desnudo": 107,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "f8483f2"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7392,
+   "cadena": "44 celdas",
+   "n_commits_desnudo": 35,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "ae6f476"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7408,
+   "cadena": "10 filas",
+   "n_commits_desnudo": 107,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "c1ad6a8"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7547,
+   "cadena": "6 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "1cfd9bc"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7564,
+   "cadena": "6 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "1cfd9bc"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7672,
+   "cadena": "58 filas",
+   "n_commits_desnudo": 38,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "be71374"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7741,
+   "cadena": "58 filas",
+   "n_commits_desnudo": 38,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "be71374"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 118,
+   "cadena": "30 filas",
+   "n_commits_desnudo": 60,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "6a6b94e"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 120,
+   "cadena": "30 filas",
+   "n_commits_desnudo": 60,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "6a6b94e"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 272,
+   "cadena": "6 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 6,
+   "inequivoco": false,
+   "sha": "1cfd9bc"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 277,
+   "cadena": "17 filas",
+   "n_commits_desnudo": 67,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "90cbb2a"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 310,
+   "cadena": "6 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 6,
+   "inequivoco": false,
+   "sha": "1cfd9bc"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 370,
+   "cadena": "14 filas",
+   "n_commits_desnudo": 67,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "5e68429"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 407,
+   "cadena": "11 filas",
+   "n_commits_desnudo": 102,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "6e3f999"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 458,
+   "cadena": "10 filas",
+   "n_commits_desnudo": 95,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "9aa5b73"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 581,
+   "cadena": "95 celdas",
+   "n_commits_desnudo": 29,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "bdd5b7a"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1119,
+   "cadena": "20 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "f18f2ff"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1122,
+   "cadena": "10 filas",
+   "n_commits_desnudo": 95,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "9aa5b73"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1207,
+   "cadena": "20 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "f18f2ff"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1594,
+   "cadena": "9 filas",
+   "n_commits_desnudo": 112,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "3b31f04"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1598,
+   "cadena": "9 filas",
+   "n_commits_desnudo": 112,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "3b31f04"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1754,
+   "cadena": "13 filas",
+   "n_commits_desnudo": 69,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "fb5648e"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 2019,
+   "cadena": "7 filas",
+   "n_commits_desnudo": 113,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "84ebcd0"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 2042,
+   "cadena": "40 pares",
+   "n_commits_desnudo": 49,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "7f5e789"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 2045,
+   "cadena": "40 pares",
+   "n_commits_desnudo": 49,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "7f5e789"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 2047,
+   "cadena": "7 pares",
+   "n_commits_desnudo": 113,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "7f5e789"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 2384,
+   "cadena": "9 filas",
+   "n_commits_desnudo": 112,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "3b31f04"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 2749,
+   "cadena": "1 fila",
+   "n_commits_desnudo": 113,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "1e82544"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 2750,
+   "cadena": "1 fila",
+   "n_commits_desnudo": 113,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "1e82544"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 3650,
+   "cadena": "7 filas",
+   "n_commits_desnudo": 113,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "84ebcd0"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 3745,
+   "cadena": "6 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 6,
+   "inequivoco": false,
+   "sha": "1cfd9bc"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 3908,
+   "cadena": "6 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 6,
+   "inequivoco": false,
+   "sha": "1cfd9bc"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 3964,
+   "cadena": "6 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 6,
+   "inequivoco": false,
+   "sha": "1cfd9bc"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 4127,
+   "cadena": "10 filas",
+   "n_commits_desnudo": 95,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "9aa5b73"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 4154,
+   "cadena": "2 slugs",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "d2cf44a"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 4194,
+   "cadena": "16 filas",
+   "n_commits_desnudo": 63,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "1cfd9bc"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 4569,
+   "cadena": "2 slugs",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "d2cf44a"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 5604,
+   "cadena": "19 slugs",
+   "n_commits_desnudo": 62,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "fd21c72"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 5770,
+   "cadena": "9 slugs",
+   "n_commits_desnudo": 112,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "9563691"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 5802,
+   "cadena": "15 slugs",
+   "n_commits_desnudo": 46,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "5050dea"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 5909,
+   "cadena": "10 filas",
+   "n_commits_desnudo": 95,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "9aa5b73"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 554,
+   "cadena": "16 filas",
+   "n_commits_desnudo": 79,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "25d926d"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 1996,
+   "cadena": "14 filas",
+   "n_commits_desnudo": 88,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "17ebd4e"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2015,
+   "cadena": "14 filas",
+   "n_commits_desnudo": 88,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "17ebd4e"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2052,
+   "cadena": "8 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "7393fe2"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3430,
+   "cadena": "2 slugs",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "c1ad6a8"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3526,
+   "cadena": "3 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "48d14bf"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3528,
+   "cadena": "5 filas",
+   "n_commits_desnudo": 113,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "5050dea"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3543,
+   "cadena": "404 filas",
+   "n_commits_desnudo": 30,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "48d14bf"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3552,
+   "cadena": "3 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "48d14bf"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3606,
+   "cadena": "12 filas",
+   "n_commits_desnudo": 108,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "b5ab4a7"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3667,
+   "cadena": "13 filas",
+   "n_commits_desnudo": 77,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "a932a5e"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4513,
+   "cadena": "10 slugs",
+   "n_commits_desnudo": 107,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "ee5421b"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4858,
+   "cadena": "10 filas",
+   "n_commits_desnudo": 107,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "78d2431"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4925,
+   "cadena": "8 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "7393fe2"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4946,
+   "cadena": "5 filas",
+   "n_commits_desnudo": 113,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "5050dea"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6101,
+   "cadena": "9 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "de45184"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6140,
+   "cadena": "10 filas",
+   "n_commits_desnudo": 107,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "78d2431"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6345,
+   "cadena": "14 filas",
+   "n_commits_desnudo": 88,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "17ebd4e"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6470,
+   "cadena": "7 filas",
+   "n_commits_desnudo": 113,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "0ea3cd8"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6749,
+   "cadena": "34 filas",
+   "n_commits_desnudo": 69,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "00e8b3a"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6916,
+   "cadena": "11 filas",
+   "n_commits_desnudo": 104,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "24e4173"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6987,
+   "cadena": "117 filas",
+   "n_commits_desnudo": 6,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "e84ab55"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7325,
+   "cadena": "83 filas",
+   "n_commits_desnudo": 43,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "bdd5b7a"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7709,
+   "cadena": "77 slugs",
+   "n_commits_desnudo": 42,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "90cbb2a"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7907,
+   "cadena": "12 celdas",
+   "n_commits_desnudo": 108,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "6a6b94e"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7907,
+   "cadena": "7 pares",
+   "n_commits_desnudo": 113,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "6a6b94e"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7936,
+   "cadena": "11 filas",
+   "n_commits_desnudo": 104,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "24e4173"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 69,
+   "cadena": "11 filas",
+   "n_commits_desnudo": 99,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "017d415"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 90,
+   "cadena": "7 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "cd2df19"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 333,
+   "cadena": "65 filas",
+   "n_commits_desnudo": 45,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "3abdef8"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 379,
+   "cadena": "16 celdas",
+   "n_commits_desnudo": 63,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "6e3f999"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 383,
+   "cadena": "16 celdas",
+   "n_commits_desnudo": 63,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "6e3f999"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 460,
+   "cadena": "0 celdas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "f8483f2"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 517,
+   "cadena": "83 filas",
+   "n_commits_desnudo": 38,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "bdd5b7a"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 517,
+   "cadena": "10 celdas",
+   "n_commits_desnudo": 100,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "f8483f2"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 550,
+   "cadena": "10 celdas",
+   "n_commits_desnudo": 100,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "f8483f2"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 554,
+   "cadena": "68 celdas",
+   "n_commits_desnudo": 49,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "f8483f2"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 577,
+   "cadena": "83 filas",
+   "n_commits_desnudo": 38,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "bdd5b7a"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 671,
+   "cadena": "5 ficheros de contenido",
+   "n_commits_desnudo": 112,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "8ce834e"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 895,
+   "cadena": "25 filas",
+   "n_commits_desnudo": 81,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "eb68bba"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1228,
+   "cadena": "34 filas",
+   "n_commits_desnudo": 52,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "4e38a55"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1325,
+   "cadena": "10 filas",
+   "n_commits_desnudo": 100,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "f18f2ff"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1395,
+   "cadena": "10 filas",
+   "n_commits_desnudo": 100,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "f18f2ff"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1682,
+   "cadena": "31 slugs",
+   "n_commits_desnudo": 49,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "e54654e"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1826,
+   "cadena": "12 filas",
+   "n_commits_desnudo": 105,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "f3b072d"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 2248,
+   "cadena": "2 filas",
+   "n_commits_desnudo": 115,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "02c5237"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 2754,
+   "cadena": "1 fila",
+   "n_commits_desnudo": 113,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "3b31f04"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 2901,
+   "cadena": "17 filas",
+   "n_commits_desnudo": 86,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "cd2df19"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 2949,
+   "cadena": "8 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "78d2431"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 3238,
+   "cadena": "5 slugs",
+   "n_commits_desnudo": 112,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "ee5421b"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 3363,
+   "cadena": "8 slugs",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "e9a73ae"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 3583,
+   "cadena": "12 slugs",
+   "n_commits_desnudo": 105,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "75237bb"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 3785,
+   "cadena": "34 filas",
+   "n_commits_desnudo": 52,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "4e38a55"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 5830,
+   "cadena": "22 slugs",
+   "n_commits_desnudo": 78,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "191900e"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2834,
+   "cadena": "6 filas",
+   "n_commits_desnudo": 111,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "cd2df19"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3531,
+   "cadena": "6 filas",
+   "n_commits_desnudo": 111,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "cd2df19"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3550,
+   "cadena": "6 filas",
+   "n_commits_desnudo": 111,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "cd2df19"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3731,
+   "cadena": "5 filas",
+   "n_commits_desnudo": 99,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "0ea3cd8"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4338,
+   "cadena": "95 celdas",
+   "n_commits_desnudo": 14,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4387,
+   "cadena": "95 celdas",
+   "n_commits_desnudo": 14,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4576,
+   "cadena": "4 filas",
+   "n_commits_desnudo": 106,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "eb68bba"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 4149,
+   "cadena": "95 celdas",
+   "n_commits_desnudo": 48,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "bdd5b7a"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 4150,
+   "cadena": "87 filas",
+   "n_commits_desnudo": 42,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "bdd5b7a"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 4153,
+   "cadena": "11 filas",
+   "n_commits_desnudo": 110,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "bdd5b7a"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 4182,
+   "cadena": "78 celdas",
+   "n_commits_desnudo": 46,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "f8483f2"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 4215,
+   "cadena": "10 celdas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "f8483f2"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 4220,
+   "cadena": "10 celdas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "f8483f2"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 4224,
+   "cadena": "141 celdas",
+   "n_commits_desnudo": 11,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "ae6f476"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 8681,
+   "cadena": "95 celdas",
+   "n_commits_desnudo": 48,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "bdd5b7a"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 12940,
+   "cadena": "14 filas",
+   "n_commits_desnudo": 90,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "5e68429"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 15364,
+   "cadena": "10 filas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "75237bb"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 15693,
+   "cadena": "5 filas",
+   "n_commits_desnudo": 112,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "95d956d"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 17269,
+   "cadena": "505 celdas",
+   "n_commits_desnudo": 6,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 17280,
+   "cadena": "13 celdas",
+   "n_commits_desnudo": 87,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 17284,
+   "cadena": "4 celdas",
+   "n_commits_desnudo": 112,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 20153,
+   "cadena": "50 filas",
+   "n_commits_desnudo": 98,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "6c8b530"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 20256,
+   "cadena": "44 filas",
+   "n_commits_desnudo": 44,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "3b31f04"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 20631,
+   "cadena": "40 pares",
+   "n_commits_desnudo": 93,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "7f5e789"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 20670,
+   "cadena": "1 celda",
+   "n_commits_desnudo": 113,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "81c7043"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 21135,
+   "cadena": "10 filas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "75237bb"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 21219,
+   "cadena": "3 pares",
+   "n_commits_desnudo": 113,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "f355324"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 21348,
+   "cadena": "12 filas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "f3b072d"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 21356,
+   "cadena": "12 filas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "f3b072d"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 21817,
+   "cadena": "13 filas",
+   "n_commits_desnudo": 87,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "0ea3cd8"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 22915,
+   "cadena": "8 ficheros de contenido",
+   "n_commits_desnudo": 113,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "11e9c74"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 23001,
+   "cadena": "92 slugs",
+   "n_commits_desnudo": 44,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "8ce834e"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 23063,
+   "cadena": "505 celdas",
+   "n_commits_desnudo": 6,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 23148,
+   "cadena": "95 filas",
+   "n_commits_desnudo": 48,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "bdd5b7a"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 23286,
+   "cadena": "10 celdas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "f8483f2"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 6935,
+   "cadena": "8 slugs",
+   "n_commits_desnudo": 116,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "e9a73ae"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 7327,
+   "cadena": "30 filas",
+   "n_commits_desnudo": 93,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "28a477f"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 7609,
+   "cadena": "11 filas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "aafb587"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 7633,
+   "cadena": "16 celdas",
+   "n_commits_desnudo": 95,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "aafb587"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 7638,
+   "cadena": "8 celdas",
+   "n_commits_desnudo": 116,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "aafb587"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 8648,
+   "cadena": "21 filas",
+   "n_commits_desnudo": 96,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "cd2df19"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 8809,
+   "cadena": "21 filas",
+   "n_commits_desnudo": 96,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "cd2df19"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 9267,
+   "cadena": "50 filas",
+   "n_commits_desnudo": 83,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "6c8b530"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 9345,
+   "cadena": "50 filas",
+   "n_commits_desnudo": 83,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "6c8b530"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 9374,
+   "cadena": "50 filas",
+   "n_commits_desnudo": 83,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "6c8b530"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 9618,
+   "cadena": "44 filas",
+   "n_commits_desnudo": 71,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "3b31f04"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 9686,
+   "cadena": "14 filas",
+   "n_commits_desnudo": 95,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "3b31f04"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 9941,
+   "cadena": "14 filas",
+   "n_commits_desnudo": 95,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "3b31f04"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 10195,
+   "cadena": "3 filas",
+   "n_commits_desnudo": 115,
+   "n_commits_con_unidad": 11,
+   "inequivoco": false,
+   "sha": "aafb587"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 10267,
+   "cadena": "2 pares",
+   "n_commits_desnudo": 118,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "73a3f69"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 10302,
+   "cadena": "28 filas",
+   "n_commits_desnudo": 87,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "73a3f69"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 10583,
+   "cadena": "0 filas",
+   "n_commits_desnudo": 117,
+   "n_commits_con_unidad": 14,
+   "inequivoco": false,
+   "sha": "d2cf44a"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 10620,
+   "cadena": "0 pares",
+   "n_commits_desnudo": 117,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "b680318"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 10620,
+   "cadena": "0 pares",
+   "n_commits_desnudo": 117,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "b680318"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 10644,
+   "cadena": "0 filas",
+   "n_commits_desnudo": 117,
+   "n_commits_con_unidad": 14,
+   "inequivoco": false,
+   "sha": "d2cf44a"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 10651,
+   "cadena": "0 filas",
+   "n_commits_desnudo": 117,
+   "n_commits_con_unidad": 14,
+   "inequivoco": false,
+   "sha": "d2cf44a"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 11315,
+   "cadena": "1 fila",
+   "n_commits_desnudo": 115,
+   "n_commits_con_unidad": 8,
+   "inequivoco": false,
+   "sha": "aafb587"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 11474,
+   "cadena": "40 pares",
+   "n_commits_desnudo": 96,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "7f5e789"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 11520,
+   "cadena": "3 pares",
+   "n_commits_desnudo": 115,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "7f5e789"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 11531,
+   "cadena": "2 pares",
+   "n_commits_desnudo": 118,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "73a3f69"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 11538,
+   "cadena": "3 pares",
+   "n_commits_desnudo": 115,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "7f5e789"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 11552,
+   "cadena": "19 pares",
+   "n_commits_desnudo": 89,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "7f5e789"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 11584,
+   "cadena": "40 pares",
+   "n_commits_desnudo": 96,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "7f5e789"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 11591,
+   "cadena": "3 pares",
+   "n_commits_desnudo": 115,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "7f5e789"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 11596,
+   "cadena": "40 pares",
+   "n_commits_desnudo": 96,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "7f5e789"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 11975,
+   "cadena": "1 celda",
+   "n_commits_desnudo": 115,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "81c7043"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 11993,
+   "cadena": "363 filas",
+   "n_commits_desnudo": 5,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "81c7043"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 12037,
+   "cadena": "2 filas",
+   "n_commits_desnudo": 118,
+   "n_commits_con_unidad": 8,
+   "inequivoco": false,
+   "sha": "81c7043"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 12185,
+   "cadena": "128 filas",
+   "n_commits_desnudo": 13,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "81c7043"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 12187,
+   "cadena": "2 filas",
+   "n_commits_desnudo": 118,
+   "n_commits_con_unidad": 8,
+   "inequivoco": false,
+   "sha": "81c7043"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 12372,
+   "cadena": "41 filas",
+   "n_commits_desnudo": 68,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "b4f806f"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 13001,
+   "cadena": "2 filas",
+   "n_commits_desnudo": 118,
+   "n_commits_con_unidad": 8,
+   "inequivoco": false,
+   "sha": "81c7043"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 14241,
+   "cadena": "13 filas",
+   "n_commits_desnudo": 96,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "fb5648e"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 14599,
+   "cadena": "10 filas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "cca990e"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 14893,
+   "cadena": "2 pares",
+   "n_commits_desnudo": 118,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "73a3f69"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 15240,
+   "cadena": "10 filas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "cca990e"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 15385,
+   "cadena": "12 filas",
+   "n_commits_desnudo": 104,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "f3b072d"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 15416,
+   "cadena": "12 filas",
+   "n_commits_desnudo": 104,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "f3b072d"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 15859,
+   "cadena": "8 filas",
+   "n_commits_desnudo": 116,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "73a3f69"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 16584,
+   "cadena": "4 celdas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "d3c90aa"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 16659,
+   "cadena": "3 filas",
+   "n_commits_desnudo": 115,
+   "n_commits_con_unidad": 11,
+   "inequivoco": false,
+   "sha": "aafb587"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 16998,
+   "cadena": "11 filas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "aafb587"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 17027,
+   "cadena": "4 celdas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "d3c90aa"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 17057,
+   "cadena": "13 filas",
+   "n_commits_desnudo": 96,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "fb5648e"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 17444,
+   "cadena": "20 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "f18f2ff"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 17577,
+   "cadena": "146 filas",
+   "n_commits_desnudo": 9,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "f18f2ff"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 17655,
+   "cadena": "10 filas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "cca990e"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 18514,
+   "cadena": "10 filas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "cca990e"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 18541,
+   "cadena": "24 filas",
+   "n_commits_desnudo": 96,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "737f10a"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 18573,
+   "cadena": "10 filas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "cca990e"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 18866,
+   "cadena": "12 slugs",
+   "n_commits_desnudo": 104,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "00e8b3a"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 18867,
+   "cadena": "35 filas",
+   "n_commits_desnudo": 82,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "00e8b3a"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 18910,
+   "cadena": "34 filas",
+   "n_commits_desnudo": 77,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "00e8b3a"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 19117,
+   "cadena": "11 filas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "aafb587"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 19132,
+   "cadena": "11 filas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "aafb587"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 19456,
+   "cadena": "8 filas",
+   "n_commits_desnudo": 116,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "73a3f69"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 19879,
+   "cadena": "232 filas",
+   "n_commits_desnudo": 6,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "24e4173"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 20052,
+   "cadena": "232 filas",
+   "n_commits_desnudo": 6,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "24e4173"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 20115,
+   "cadena": "11 slugs",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "24e4173"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 20251,
+   "cadena": "3 slugs",
+   "n_commits_desnudo": 115,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "e84ab55"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 20270,
+   "cadena": "23 filas",
+   "n_commits_desnudo": 102,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "b4f806f"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 20430,
+   "cadena": "25 filas",
+   "n_commits_desnudo": 100,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "eb68bba"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 20612,
+   "cadena": "10 filas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "cca990e"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 20886,
+   "cadena": "104 slugs",
+   "n_commits_desnudo": 17,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "11e9c74"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 20966,
+   "cadena": "105 slugs",
+   "n_commits_desnudo": 23,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "8ce834e"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21154,
+   "cadena": "111 celdas",
+   "n_commits_desnudo": 17,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21158,
+   "cadena": "44 celdas",
+   "n_commits_desnudo": 71,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21164,
+   "cadena": "10 celdas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21166,
+   "cadena": "13 celdas",
+   "n_commits_desnudo": 96,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21178,
+   "cadena": "525 celdas",
+   "n_commits_desnudo": 6,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21286,
+   "cadena": "95 celdas",
+   "n_commits_desnudo": 54,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21338,
+   "cadena": "83 filas",
+   "n_commits_desnudo": 57,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "bdd5b7a"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21359,
+   "cadena": "20 filas",
+   "n_commits_desnudo": 114,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "f18f2ff"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21397,
+   "cadena": "3 celdas",
+   "n_commits_desnudo": 115,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21446,
+   "cadena": "95 celdas",
+   "n_commits_desnudo": 54,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21454,
+   "cadena": "83 filas",
+   "n_commits_desnudo": 57,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "bdd5b7a"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21454,
+   "cadena": "83 filas",
+   "n_commits_desnudo": 57,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "bdd5b7a"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21503,
+   "cadena": "83 filas",
+   "n_commits_desnudo": 57,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "bdd5b7a"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21503,
+   "cadena": "10 celdas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21528,
+   "cadena": "95 celdas",
+   "n_commits_desnudo": 54,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21528,
+   "cadena": "95 celdas",
+   "n_commits_desnudo": 54,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21532,
+   "cadena": "10 celdas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21624,
+   "cadena": "68 celdas",
+   "n_commits_desnudo": 62,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "f8483f2"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21667,
+   "cadena": "10 celdas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21669,
+   "cadena": "83 pares",
+   "n_commits_desnudo": 57,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "f8483f2"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21675,
+   "cadena": "0 celdas",
+   "n_commits_desnudo": 117,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21684,
+   "cadena": "1998 celdas",
+   "n_commits_desnudo": 4,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "f8483f2"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21702,
+   "cadena": "95 celdas",
+   "n_commits_desnudo": 54,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21743,
+   "cadena": "0 celdas",
+   "n_commits_desnudo": 117,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21761,
+   "cadena": "83 celdas",
+   "n_commits_desnudo": 57,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "ae6f476"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21850,
+   "cadena": "96 celdas",
+   "n_commits_desnudo": 56,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "ae6f476"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21867,
+   "cadena": "13 slugs",
+   "n_commits_desnudo": 96,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "ae6f476"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21884,
+   "cadena": "0 celdas",
+   "n_commits_desnudo": 117,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21916,
+   "cadena": "96 celdas",
+   "n_commits_desnudo": 56,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "ae6f476"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21917,
+   "cadena": "96 celdas",
+   "n_commits_desnudo": 56,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "ae6f476"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21935,
+   "cadena": "31 slugs",
+   "n_commits_desnudo": 77,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "6e3f999"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22023,
+   "cadena": "11 filas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "aafb587"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22024,
+   "cadena": "16 celdas",
+   "n_commits_desnudo": 95,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "aafb587"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22082,
+   "cadena": "96 celdas",
+   "n_commits_desnudo": 56,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "ae6f476"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22089,
+   "cadena": "11 filas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "aafb587"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22090,
+   "cadena": "16 celdas",
+   "n_commits_desnudo": 95,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "aafb587"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22142,
+   "cadena": "14 filas",
+   "n_commits_desnudo": 95,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "3b31f04"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22459,
+   "cadena": "65 filas",
+   "n_commits_desnudo": 57,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "3abdef8"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22468,
+   "cadena": "3 filas",
+   "n_commits_desnudo": 115,
+   "n_commits_con_unidad": 11,
+   "inequivoco": false,
+   "sha": "aafb587"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22468,
+   "cadena": "25 slugs",
+   "n_commits_desnudo": 100,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "3abdef8"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22498,
+   "cadena": "860 filas",
+   "n_commits_desnudo": 4,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "3abdef8"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22499,
+   "cadena": "869 slugs",
+   "n_commits_desnudo": 5,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "3abdef8"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22499,
+   "cadena": "824 filas",
+   "n_commits_desnudo": 7,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "3abdef8"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22540,
+   "cadena": "824 filas",
+   "n_commits_desnudo": 7,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "3abdef8"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22571,
+   "cadena": "77 slugs",
+   "n_commits_desnudo": 55,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "90cbb2a"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22581,
+   "cadena": "17 filas",
+   "n_commits_desnudo": 95,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "90cbb2a"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22583,
+   "cadena": "17 filas",
+   "n_commits_desnudo": 95,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "90cbb2a"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22600,
+   "cadena": "14 filas",
+   "n_commits_desnudo": 95,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "3b31f04"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22696,
+   "cadena": "14 filas",
+   "n_commits_desnudo": 95,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "3b31f04"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22700,
+   "cadena": "824 filas",
+   "n_commits_desnudo": 7,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "3abdef8"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22715,
+   "cadena": "17 filas",
+   "n_commits_desnudo": 95,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "90cbb2a"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22761,
+   "cadena": "11 filas",
+   "n_commits_desnudo": 109,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "aafb587"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22778,
+   "cadena": "649 celdas",
+   "n_commits_desnudo": 7,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "d085b97"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22790,
+   "cadena": "103 celdas",
+   "n_commits_desnudo": 21,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "d085b97"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22800,
+   "cadena": "21 filas",
+   "n_commits_desnudo": 96,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "cd2df19"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22820,
+   "cadena": "88 celdas",
+   "n_commits_desnudo": 44,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "d085b97"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22824,
+   "cadena": "61 celdas",
+   "n_commits_desnudo": 59,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "d085b97"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22856,
+   "cadena": "649 celdas",
+   "n_commits_desnudo": 7,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "d085b97"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22897,
+   "cadena": "103 celdas",
+   "n_commits_desnudo": 21,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "d085b97"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 23009,
+   "cadena": "3 celdas",
+   "n_commits_desnudo": 115,
+   "n_commits_con_unidad": 5,
+   "inequivoco": false,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 23041,
+   "cadena": "12 celdas",
+   "n_commits_desnudo": 104,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "be71374"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 23126,
+   "cadena": "2 celdas",
+   "n_commits_desnudo": 118,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "be71374"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 23182,
+   "cadena": "1.710 celdas",
+   "n_commits_desnudo": 4,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "6a6b94e"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 23196,
+   "cadena": "30 filas",
+   "n_commits_desnudo": 93,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "28a477f"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 6937,
+   "cadena": "8 filas",
+   "n_commits_desnudo": 110,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "4e38a55"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 7496,
+   "cadena": "31 filas",
+   "n_commits_desnudo": 41,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "e9a73ae"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 8524,
+   "cadena": "50 filas",
+   "n_commits_desnudo": 53,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "6c8b530"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 8971,
+   "cadena": "7 pares",
+   "n_commits_desnudo": 112,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "7f5e789"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 9064,
+   "cadena": "1 celda",
+   "n_commits_desnudo": 113,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "81c7043"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 9622,
+   "cadena": "7 filas",
+   "n_commits_desnudo": 112,
+   "n_commits_con_unidad": 4,
+   "inequivoco": false,
+   "sha": "d30f5a4"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 11526,
+   "cadena": "23 filas",
+   "n_commits_desnudo": 64,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "e84ab55"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 11993,
+   "cadena": "10 celdas",
+   "n_commits_desnudo": 96,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 12015,
+   "cadena": "4 celdas",
+   "n_commits_desnudo": 112,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "cbc0fbb"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 12107,
+   "cadena": "95 celdas",
+   "n_commits_desnudo": 33,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "bdd5b7a"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 12116,
+   "cadena": "29 celdas",
+   "n_commits_desnudo": 40,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "bdd5b7a"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 12128,
+   "cadena": "95 celdas",
+   "n_commits_desnudo": 33,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "bdd5b7a"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 12302,
+   "cadena": "95 celdas",
+   "n_commits_desnudo": 33,
+   "n_commits_con_unidad": 3,
+   "inequivoco": true,
+   "sha": "bdd5b7a"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 12814,
+   "cadena": "17 filas",
+   "n_commits_desnudo": 77,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "90cbb2a"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 12913,
+   "cadena": "21 filas",
+   "n_commits_desnudo": 55,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "90cbb2a"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 12984,
+   "cadena": "17 filas",
+   "n_commits_desnudo": 77,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "90cbb2a"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 12987,
+   "cadena": "61 celdas",
+   "n_commits_desnudo": 31,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "d085b97"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 12998,
+   "cadena": "21 filas",
+   "n_commits_desnudo": 55,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "90cbb2a"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 13003,
+   "cadena": "58 filas",
+   "n_commits_desnudo": 33,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "be71374"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 13079,
+   "cadena": "11 filas",
+   "n_commits_desnudo": 90,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "be71374"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 13141,
+   "cadena": "12 celdas",
+   "n_commits_desnudo": 79,
+   "n_commits_con_unidad": 1,
+   "inequivoco": true,
+   "sha": "6a6b94e"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 13142,
+   "cadena": "7 pares",
+   "n_commits_desnudo": 112,
+   "n_commits_con_unidad": 2,
+   "inequivoco": true,
+   "sha": "7f5e789"
+  }
+ ]
+}

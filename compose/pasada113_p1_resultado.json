@@ -1,0 +1,31 @@
+{
+ "113-P1a": {
+  "cota_sellada": ">= 6 de 12 (recuento absoluto)",
+  "cota_convertida": ">= 4 de 8 limpias (6/12 = 0,50)",
+  "medido_limpias": 1,
+  "medido_las_12": 2,
+  "veredicto": "REFUTADA",
+  "la_conversion_cambia_el_veredicto": false
+ },
+ "113-P1b": {
+  "FORMATO": "REFUTADA",
+  "PROGRAMA": "ACIERTO",
+  "nota": "las dos mitades caen en direcciones opuestas"
+ },
+ "113-P1c": {
+  "aciertos_FORMATO_limpias": 2,
+  "aciertos_largo_limpias": 6,
+  "veredicto": "REFUTADA",
+  "aciertos_FORMATO_12": 4,
+  "aciertos_largo_12": 9
+ },
+ "post_hoc_total_count": {
+  "criterio": "total_count <= 100",
+  "aciertos_sobre_12": 11,
+  "fallos": [
+   "OSDM"
+  ],
+  "PUNTUADO": false,
+  "motivo": "umbral elegido DESPUES de ver los datos; se nomina para la 114 con prueba fuera de muestra"
+ }
+}

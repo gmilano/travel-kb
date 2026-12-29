@@ -1,0 +1,286 @@
+{
+ "corpus_slugs": 1885,
+ "positivos_nuevos": 44,
+ "positivos_ya_en_corpus": 42,
+ "nuevos_por_aguja": {
+  "EDIFACT": [
+   "EdiFabric/edifabric-examples-edifact",
+   "AmadeusITGroup/Edison"
+  ],
+  "OSDM": [
+   "UnionInternationalCheminsdeFer/OSDM-testing",
+   "UnionInternationalCheminsdeFer/OSDM-Converter",
+   "MENTZSchweiz/ojp-osdm-calculator"
+  ],
+  "PADIS": [
+   "EdiFabric/edifabric-examples-edifact"
+  ],
+  "OpenTravel": [
+   "tansuluu/Opentravel",
+   "mihira/opentravel-xml-api",
+   "iZiTTMarvin/OpenTravelQA",
+   "davispeixoto/PHP-OTA",
+   "opentraveldata/python-opentraveldata",
+   "andya901/generic-ota-hotel-api-service",
+   "marcplouhinec/opentravelmate-extensions",
+   "tuananh/opentravel",
+   "marcplouhinec/opentravelmate",
+   "Price-Win/pricewin-skills-hub",
+   "opentravelapp-xx/opentravel",
+   "OpenTravel/OTA-Publication-Site",
+   "tuukka/opentraveltime",
+   "Opentours/opentravel-php",
+   "api-evangelist/opentravel-alliance",
+   "trep/opentraveldata-wrapper",
+   "IamWarlock/opentravel-crm",
+   "OpenTravel-Forum-2016/otaforum-tooling",
+   "hoseinipeyrov/Online-Travel-Agent",
+   "OhadNethanel/OpenTravel-AI-Application"
+  ],
+  "GBFS": [
+   "mtransitapps/mtransit-for-android",
+   "MaxHalford/bike-sharing-history",
+   "simonpcouch/gbfs",
+   "gcaguilar/bizidashboard"
+  ],
+  "TransXChange": [
+   "bustimes/transxchange-parser",
+   "ciaranmccormick/transidate",
+   "sitistas/bus_arrivals_application",
+   "Hillbert/transxchangeR",
+   "georgejkaye/transxchange",
+   "mem48/TransXchangeExamples",
+   "aclong/download-transxchange-data",
+   "pichustan3003/TransXchange-Parser",
+   "vbfg1973/TransXChange-AnimatedTimetables",
+   "JakeDickson/bodsParser",
+   "SmartCambridge/operating_profile",
+   "RhinogStudio/txc-suite",
+   "aclong/transx_to_linebyline",
+   "smalltown2kt/dft_bods_timetablexml",
+   "chilapilli/bussin"
+  ]
+ },
+ "ya_por_aguja": {
+  "OSDM": [
+   "UnionInternationalCheminsdeFer/OSDM",
+   "UnionInternationalCheminsdeFer/OSDM-demo-app",
+   "mainmatter/reStations"
+  ],
+  "PADIS": [
+   "adamf/jetway"
+  ],
+  "OpenTravel": [
+   "opentraveldata/opentraveldata",
+   "OpenTravel/OTM-DE",
+   "OpenTravel/opentravel-specifications"
+  ],
+  "GBFS": [
+   "MobilityData/gbfs",
+   "motis-project/motis",
+   "transitland/transitland-atlas",
+   "cascadiacollections/citibike",
+   "MobilityData/mobility-feed-api",
+   "MobilityData/gbfs-json-schema",
+   "MobilityData/gbfs-validator",
+   "transitland/distributed-mobility-feed-registry",
+   "sargunv/mobility-data-kt"
+  ],
+  "NDC": [
+   "TelivityAI/otaip"
+  ],
+  "NeTEx": [
+   "TransmodelEcosystem/NeTEx",
+   "motis-project/motis",
+   "hove-io/transit_model",
+   "public-transport/european-transport-feeds",
+   "dbinfrago/openstation-docs",
+   "etalab/transport-profil-netex-fr",
+   "entur/tiamat",
+   "entur/netex-java-model",
+   "entur/profile-examples",
+   "enroute-mobi/chouette-core",
+   "entur/netex-gtfs-converter-java",
+   "oeg-upm/transmodel-ontology",
+   "TransmodelEcosystem/NeTEx-Profile-EPIP"
+  ],
+  "TransXChange": [
+   "bustimes/bustimes.org",
+   "itsleeds/UK2GTFS",
+   "planarnetwork/transxchange2gtfs",
+   "danbillingsley/TransXChange2GTFS",
+   "HTenkanen/transx2gtfs",
+   "swlines/TransXChange-Reader",
+   "bristol-bus-bot/bristolbusbot",
+   "ciaranmccormick/pytxc",
+   "Transporter-Project/transxchange-to-gtfs",
+   "ruaridhw/london-tube",
+   "schurch/ferry-timetable-parser",
+   "stev-0/TransXChange2GTFS",
+   "aclong/docker_for_transx_to_gtfs_conversion"
+  ]
+ },
+ "113-M1_recall": [
+  {
+   "aguja": "SSIM",
+   "en_corpus_con_el_token": [
+    "cran/ssimparser",
+    "ezzaze/ssim-parser",
+    "ramonvanschaik/ssim",
+    "rok/ssim",
+    "skhrvg/iata-ssim",
+    "sthonnard/ssimparser",
+    "wcagreen/rusty-ssim"
+   ],
+   "no_devueltos": [
+    "cran/ssimparser",
+    "ezzaze/ssim-parser",
+    "ramonvanschaik/ssim",
+    "rok/ssim",
+    "skhrvg/iata-ssim",
+    "sthonnard/ssimparser",
+    "wcagreen/rusty-ssim"
+   ]
+  },
+  {
+   "aguja": "VDS",
+   "en_corpus_con_el_token": [
+    "australian-passport-office/vds-nc-reader-library-android",
+    "kurzdigital/vds-jvm",
+    "li0ard/vds",
+    "tsenger/vdstools"
+   ],
+   "no_devueltos": [
+    "australian-passport-office/vds-nc-reader-library-android",
+    "kurzdigital/vds-jvm",
+    "li0ard/vds",
+    "tsenger/vdstools"
+   ]
+  },
+  {
+   "aguja": "SSM",
+   "en_corpus_con_el_token": [
+    "accessmap/accessmap",
+    "accessmap/accessmap-webapp",
+    "taskarcenteratuw/accessmap"
+   ],
+   "no_devueltos": [
+    "accessmap/accessmap",
+    "accessmap/accessmap-webapp",
+    "taskarcenteratuw/accessmap"
+   ]
+  },
+  {
+   "aguja": "OpenTravel",
+   "en_corpus_con_el_token": [
+    "opentravel-data/opentraveldata",
+    "opentravel/opentravel-specifications",
+    "opentraveldata/opentraveldata"
+   ],
+   "no_devueltos": [
+    "opentravel-data/opentraveldata"
+   ]
+  },
+  {
+   "aguja": "CIN",
+   "en_corpus_con_el_token": [
+    "cmendezs/mcp-einvoicing-ae",
+    "cmendezs/mcp-einvoicing-be",
+    "cmendezs/mcp-einvoicing-core",
+    "cmendezs/mcp-einvoicing-de",
+    "cmendezs/mcp-einvoicing-in",
+    "connectingeurope/einvoicing-en16931",
+    "dallasbuyer/awesome-dynamic-pricing",
+    "tule2236/airbnb-dynamic-pricing-optimization"
+   ],
+   "no_devueltos": [
+    "cmendezs/mcp-einvoicing-ae",
+    "cmendezs/mcp-einvoicing-be",
+    "cmendezs/mcp-einvoicing-core",
+    "cmendezs/mcp-einvoicing-de",
+    "cmendezs/mcp-einvoicing-in",
+    "connectingeurope/einvoicing-en16931",
+    "dallasbuyer/awesome-dynamic-pricing",
+    "tule2236/airbnb-dynamic-pricing-optimization"
+   ]
+  },
+  {
+   "aguja": "GBFS",
+   "en_corpus_con_el_token": [
+    "hiskoh/gbfs-now",
+    "idoco/gbfs-viewer",
+    "jakehadar/gbfs-client",
+    "mobilitydata/gbfs",
+    "mobilitydata/gbfs-json-schema",
+    "mobilitydata/gbfs-validator",
+    "mobilitydata/gbfs-validator-java",
+    "petoc/gbfs",
+    "syncromatics/gbfs.net",
+    "urbanis/gbfs-paris-scooters-analysis"
+   ],
+   "no_devueltos": [
+    "hiskoh/gbfs-now",
+    "idoco/gbfs-viewer",
+    "jakehadar/gbfs-client",
+    "mobilitydata/gbfs-validator-java",
+    "petoc/gbfs",
+    "syncromatics/gbfs.net",
+    "urbanis/gbfs-paris-scooters-analysis"
+   ]
+  },
+  {
+   "aguja": "NDC",
+   "en_corpus_con_el_token": [
+    "airtechzone/ndc-json-172",
+    "airtechzone/ndc-xml-172",
+    "chrisstina/ndc-json2xml",
+    "damadov/iata-ndc-java-api",
+    "damadov/iata-ndc-solidity-library",
+    "freelane/ndc-17.2",
+    "galuszkak/ndc-clearance",
+    "jeevanpingali/ndc-xsd-162",
+    "jinahya/iata-ndc-bind-2133-javax",
+    "jmsanchez/ndc-xmlschemas",
+    "open-ndc/ndc-validator"
+   ],
+   "no_devueltos": [
+    "airtechzone/ndc-json-172",
+    "airtechzone/ndc-xml-172",
+    "chrisstina/ndc-json2xml",
+    "damadov/iata-ndc-java-api",
+    "damadov/iata-ndc-solidity-library",
+    "freelane/ndc-17.2",
+    "galuszkak/ndc-clearance",
+    "jeevanpingali/ndc-xsd-162",
+    "jinahya/iata-ndc-bind-2133-javax",
+    "jmsanchez/ndc-xmlschemas",
+    "open-ndc/ndc-validator"
+   ]
+  },
+  {
+   "aguja": "NeTEx",
+   "en_corpus_con_el_token": [
+    "bisonnl/netex-nl",
+    "bozsikarmand/budapest-transit-delays-siri-netex",
+    "entur/netex-gtfs-converter-java",
+    "entur/netex-java-model",
+    "entur/osm-to-netex",
+    "etalab/netex-france-formation",
+    "etalab/transport-profil-netex-fr",
+    "gatemezing/netex-siri2lc",
+    "nick-knowles/netex-xml",
+    "pennyw0rth/netexec",
+    "transmodelecosystem/netex",
+    "transmodelecosystem/netex-profile-epip"
+   ],
+   "no_devueltos": [
+    "bisonnl/netex-nl",
+    "bozsikarmand/budapest-transit-delays-siri-netex",
+    "entur/osm-to-netex",
+    "etalab/netex-france-formation",
+    "gatemezing/netex-siri2lc",
+    "nick-knowles/netex-xml"
+   ]
+  }
+ ]
+}

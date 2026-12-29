@@ -1,0 +1,357 @@
+{
+ "repos": [
+  {
+   "slug": "EdiFabric/edifabric-examples-edifact",
+   "aguja": "EDIFACT",
+   "estrellas": 112,
+   "pushed_at": "2026-11-17",
+   "lic_api": null,
+   "desc": "EdiFabric C# .NET Examples for EDIFACT D96A, EANCOM D03B, EDIGAS 4.0, and IATA PNRGOV"
+  },
+  {
+   "slug": "mtransitapps/mtransit-for-android",
+   "aguja": "GBFS",
+   "estrellas": 45,
+   "pushed_at": "2026-12-29",
+   "lic_api": "Apache-2.0",
+   "desc": "MonTransit for Android"
+  },
+  {
+   "slug": "MaxHalford/bike-sharing-history",
+   "aguja": "GBFS",
+   "estrellas": 41,
+   "pushed_at": "2026-12-29",
+   "lic_api": null,
+   "desc": "🚲 Git scraping for bike sharing APIs"
+  },
+  {
+   "slug": "simonpcouch/gbfs",
+   "aguja": "GBFS",
+   "estrellas": 37,
+   "pushed_at": "2025-01-13",
+   "lic_api": null,
+   "desc": "An R package to interface with bikeshare data!"
+  },
+  {
+   "slug": "AmadeusITGroup/Edison",
+   "aguja": "EDIFACT",
+   "estrellas": 32,
+   "pushed_at": "2026-12-16",
+   "lic_api": "MIT",
+   "desc": "Edison is an EDIFACT parser in Python, will real syntax trees"
+  },
+  {
+   "slug": "gcaguilar/bizidashboard",
+   "aguja": "GBFS",
+   "estrellas": 12,
+   "pushed_at": "2026-12-28",
+   "lic_api": "NOASSERTION",
+   "desc": "Monitoring and data visualization dashboard for Zaragoza's Bizi bike-share system. 🚲📊"
+  },
+  {
+   "slug": "tansuluu/Opentravel",
+   "aguja": "OpenTravel",
+   "estrellas": 7,
+   "pushed_at": "2019-04-29",
+   "lic_api": "MIT",
+   "desc": "Opentravel project for tourism in Kyrgyzstan! Where tourists and guides can get in touch!"
+  },
+  {
+   "slug": "mihira/opentravel-xml-api",
+   "aguja": "OpenTravel",
+   "estrellas": 5,
+   "pushed_at": "2014-01-20",
+   "lic_api": "MIT",
+   "desc": "Python API to easily generate Open Travel XML messages"
+  },
+  {
+   "slug": "iZiTTMarvin/OpenTravelQA",
+   "aguja": "OpenTravel",
+   "estrellas": 5,
+   "pushed_at": "2025-12-01",
+   "lic_api": null,
+   "desc": "本项目用于自然语言处理课程的大作业项目，是一个基于自然语言处理技术的旅游景点智能问答系统，实现了基于规则问答、文本分类、LLM问答的三种不同的问答方法"
+  },
+  {
+   "slug": "bustimes/transxchange-parser",
+   "aguja": "TransXChange",
+   "estrellas": 5,
+   "pushed_at": "2026-12-21",
+   "lic_api": "MIT",
+   "desc": ""
+  },
+  {
+   "slug": "UnionInternationalCheminsdeFer/OSDM-testing",
+   "aguja": "OSDM",
+   "estrellas": 4,
+   "pushed_at": "2026-05-19",
+   "lic_api": "Apache-2.0",
+   "desc": "OSDM Test Scenario Team"
+  },
+  {
+   "slug": "davispeixoto/PHP-OTA",
+   "aguja": "OpenTravel",
+   "estrellas": 4,
+   "pushed_at": "2015-05-22",
+   "lic_api": "MIT",
+   "desc": "A PHP implementation of OTA (OpenTravel Alliance) specification"
+  },
+  {
+   "slug": "opentraveldata/python-opentraveldata",
+   "aguja": "OpenTravel",
+   "estrellas": 4,
+   "pushed_at": "2024-04-04",
+   "lic_api": null,
+   "desc": "Python wrapper around OpenTravelData (OPTD)"
+  },
+  {
+   "slug": "andya901/generic-ota-hotel-api-service",
+   "aguja": "OpenTravel",
+   "estrellas": 3,
+   "pushed_at": "2019-01-16",
+   "lic_api": null,
+   "desc": "A Generic Hotel Api Service, based on the OpenTravel (2003B-1.0) specifications."
+  },
+  {
+   "slug": "MENTZSchweiz/ojp-osdm-calculator",
+   "aguja": "OSDM",
+   "estrellas": 2,
+   "pushed_at": "2023-09-27",
+   "lic_api": null,
+   "desc": ""
+  },
+  {
+   "slug": "marcplouhinec/opentravelmate-extensions",
+   "aguja": "OpenTravel",
+   "estrellas": 2,
+   "pushed_at": "2014-11-10",
+   "lic_api": null,
+   "desc": "Extensions for Open Travel Mate"
+  },
+  {
+   "slug": "tuananh/opentravel",
+   "aguja": "OpenTravel",
+   "estrellas": 2,
+   "pushed_at": "2026-12-04",
+   "lic_api": "MIT",
+   "desc": "✈ A collection of travel related data"
+  },
+  {
+   "slug": "marcplouhinec/opentravelmate",
+   "aguja": "OpenTravel",
+   "estrellas": 2,
+   "pushed_at": "2014-11-10",
+   "lic_api": "LGPL-3.0",
+   "desc": "Open transport information system"
+  },
+  {
+   "slug": "Price-Win/pricewin-skills-hub",
+   "aguja": "OpenTravel",
+   "estrellas": 2,
+   "pushed_at": "2026-08-09",
+   "lic_api": "MIT-0",
+   "desc": "Agent skills for hotel search & OTA price comparison (Agoda · Booking · Google Hotels · OpenTravel) — SKILL.md for OpenClaw, Hermes, Claude Code."
+  },
+  {
+   "slug": "ciaranmccormick/transidate",
+   "aguja": "TransXChange",
+   "estrellas": 2,
+   "pushed_at": "2023-11-29",
+   "lic_api": null,
+   "desc": "A command line tool and library for validating TransXChange and NeTEx XML and Zip files"
+  },
+  {
+   "slug": "UnionInternationalCheminsdeFer/OSDM-Converter",
+   "aguja": "OSDM",
+   "estrellas": 1,
+   "pushed_at": "2026-12-15",
+   "lic_api": "Apache-2.0",
+   "desc": "Converts old fare data format to OSDM Offline format."
+  },
+  {
+   "slug": "opentravelapp-xx/opentravel",
+   "aguja": "OpenTravel",
+   "estrellas": 1,
+   "pushed_at": "2011-02-23",
+   "lic_api": null,
+   "desc": "Opensource Travel Website"
+  },
+  {
+   "slug": "OpenTravel/OTA-Publication-Site",
+   "aguja": "OpenTravel",
+   "estrellas": 1,
+   "pushed_at": "2024-09-09",
+   "lic_api": null,
+   "desc": "OpenTravel web site application for the publication and comment submission of OTA technical specifications."
+  },
+  {
+   "slug": "tuukka/opentraveltime",
+   "aguja": "OpenTravel",
+   "estrellas": 1,
+   "pushed_at": "2012-10-28",
+   "lic_api": null,
+   "desc": "Open Source route planner client for the public APIs in Finland"
+  },
+  {
+   "slug": "Opentours/opentravel-php",
+   "aguja": "OpenTravel",
+   "estrellas": 1,
+   "pushed_at": "2020-02-13",
+   "lic_api": null,
+   "desc": "A PHP implementation of OTA (OpenTravel Alliance) specification"
+  },
+  {
+   "slug": "api-evangelist/opentravel-alliance",
+   "aguja": "OpenTravel",
+   "estrellas": 1,
+   "pushed_at": "2026-10-31",
+   "lic_api": null,
+   "desc": "OpenTravel Alliance — independent third-party profile of a public API surface, by API Evangelist. The OpenTravel Alliance is a volunteer, non-profit t"
+  },
+  {
+   "slug": "trep/opentraveldata-wrapper",
+   "aguja": "OpenTravel",
+   "estrellas": 1,
+   "pushed_at": "2019-10-03",
+   "lic_api": null,
+   "desc": "Wrapper for OpenTravelData (OPTD)"
+  },
+  {
+   "slug": "IamWarlock/opentravel-crm",
+   "aguja": "OpenTravel",
+   "estrellas": 1,
+   "pushed_at": "2026-12-08",
+   "lic_api": "MIT",
+   "desc": "An open-source CRM and business management platform for travel agencies, tour operators and destination management companies."
+  },
+  {
+   "slug": "OpenTravel-Forum-2016/otaforum-tooling",
+   "aguja": "OpenTravel",
+   "estrellas": 1,
+   "pushed_at": "2016-04-22",
+   "lic_api": "NOASSERTION",
+   "desc": "Tooling source code for the OpenTravel 2016 Forum hackathon"
+  },
+  {
+   "slug": "hoseinipeyrov/Online-Travel-Agent",
+   "aguja": "OpenTravel",
+   "estrellas": 1,
+   "pushed_at": "2018-11-17",
+   "lic_api": "LGPL-3.0",
+   "desc": ""
+  },
+  {
+   "slug": "sitistas/bus_arrivals_application",
+   "aguja": "TransXChange",
+   "estrellas": 1,
+   "pushed_at": "2023-07-05",
+   "lic_api": "MIT",
+   "desc": "Πρότζεκτ στα πλαίσια του μαθήματος \"Προηγμένες Τεχνικές Προγραμματισμού\""
+  },
+  {
+   "slug": "OhadNethanel/OpenTravel-AI-Application",
+   "aguja": "OpenTravel",
+   "estrellas": 0,
+   "pushed_at": "2023-02-21",
+   "lic_api": null,
+   "desc": "OpenTravel AI - React Native application "
+  },
+  {
+   "slug": "Hillbert/transxchangeR",
+   "aguja": "TransXChange",
+   "estrellas": 0,
+   "pushed_at": "2017-05-12",
+   "lic_api": null,
+   "desc": "Basic functionality for dealing with transxchange data in R"
+  },
+  {
+   "slug": "georgejkaye/transxchange",
+   "aguja": "TransXChange",
+   "estrellas": 0,
+   "pushed_at": "2026-02-20",
+   "lic_api": null,
+   "desc": "Library to work with TransXChange files"
+  },
+  {
+   "slug": "mem48/TransXchangeExamples",
+   "aguja": "TransXChange",
+   "estrellas": 0,
+   "pushed_at": "2020-05-08",
+   "lic_api": "GPL-3.0",
+   "desc": "Examples of intresting TransXchagne file, for testing converted"
+  },
+  {
+   "slug": "aclong/download-transxchange-data",
+   "aguja": "TransXChange",
+   "estrellas": 0,
+   "pushed_at": "2020-06-02",
+   "lic_api": "MIT",
+   "desc": "Download data from Traveline using ftp. Need to sign up for a traveline account for the username and password."
+  },
+  {
+   "slug": "pichustan3003/TransXchange-Parser",
+   "aguja": "TransXChange",
+   "estrellas": 0,
+   "pushed_at": "2026-08-17",
+   "lic_api": null,
+   "desc": "I hate the UK gov standards"
+  },
+  {
+   "slug": "vbfg1973/TransXChange-AnimatedTimetables",
+   "aguja": "TransXChange",
+   "estrellas": 0,
+   "pushed_at": "2019-11-03",
+   "lic_api": null,
+   "desc": ""
+  },
+  {
+   "slug": "JakeDickson/bodsParser",
+   "aguja": "TransXChange",
+   "estrellas": 0,
+   "pushed_at": "2022-08-21",
+   "lic_api": null,
+   "desc": "Basic XML Parser for TransXChange formats"
+  },
+  {
+   "slug": "SmartCambridge/operating_profile",
+   "aguja": "TransXChange",
+   "estrellas": 0,
+   "pushed_at": "2017-11-02",
+   "lic_api": null,
+   "desc": "Python tool for parsing and representing a TransXchange 'operating profile'"
+  },
+  {
+   "slug": "RhinogStudio/txc-suite",
+   "aguja": "TransXChange",
+   "estrellas": 0,
+   "pushed_at": "2026-12-22",
+   "lic_api": "MIT",
+   "desc": "Free browser-based tools for viewing, validating and updating TransXChange timetable files"
+  },
+  {
+   "slug": "aclong/transx_to_linebyline",
+   "aguja": "TransXChange",
+   "estrellas": 0,
+   "pushed_at": "2021-04-28",
+   "lic_api": "MIT",
+   "desc": "convert transxchange timetable data to line by line format for simulating individual service locations"
+  },
+  {
+   "slug": "smalltown2kt/dft_bods_timetablexml",
+   "aguja": "TransXChange",
+   "estrellas": 0,
+   "pushed_at": "2026-04-22",
+   "lic_api": "BSD-3-Clause",
+   "desc": "Python tool for geoprocessing DfT TransXChange BODS open data at https://data.bus-data.dft.gov.uk/"
+  },
+  {
+   "slug": "chilapilli/bussin",
+   "aguja": "TransXChange",
+   "estrellas": 0,
+   "pushed_at": "2026-11-30",
+   "lic_api": "MIT",
+   "desc": "iOS app for live UK bus tracking and timetables. SwiftUI frontend, Flask + MySQL backend, built on national open transport data. A-Level Computer Scie"
+  }
+ ],
+ "n": 44
+}

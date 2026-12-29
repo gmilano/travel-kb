@@ -1,0 +1,2598 @@
+{
+ "limpias": [
+  "EDIFACT",
+  "OSDM",
+  "SSIM",
+  "VDS",
+  "SSM",
+  "PADIS",
+  "OpenTravel",
+  "CIN"
+ ],
+ "contaminadas_fuera_del_denominador": [
+  "GBFS",
+  "NDC",
+  "NeTEx",
+  "TransXChange"
+ ],
+ "por_termino": {
+  "EDIFACT": {
+   "error": null,
+   "total_count": 534,
+   "fichas": [
+    {
+     "slug": "jf-tech/omniparser",
+     "estrellas": 1087,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-27",
+     "desc": "omniparser: a native Golang ETL streaming parser and transform library for CSV, JSON, XML, EDI, text, etc."
+    },
+    {
+     "slug": "indice-co/EDI.Net",
+     "estrellas": 492,
+     "lic_api": "MIT",
+     "pushed_at": "2025-12-01",
+     "desc": "EDI Serializer/Deserializer. Supports EDIFact, X12 and TRADACOMS formats"
+    },
+    {
+     "slug": "michaelachrisco/Electronic-Interchange-Github-Resources",
+     "estrellas": 354,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-17",
+     "desc": "List of EDI (Mostly) Github Resources"
+    },
+    {
+     "slug": "php-edifact/edifact",
+     "estrellas": 289,
+     "lic_api": "LGPL-3.0",
+     "pushed_at": "2025-10-30",
+     "desc": "Tools to process EDI messages in UN/EDIFACT format"
+    },
+    {
+     "slug": "ConnectingEurope/eInvoicing-EN16931",
+     "estrellas": 273,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-28",
+     "desc": "Validation artefacts for the European eInvoicing standard EN 16931"
+    },
+    {
+     "slug": "nerdocs/pydifact",
+     "estrellas": 192,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-21",
+     "desc": "A python EDIFACT library."
+    },
+    {
+     "slug": "xlate/staedi",
+     "estrellas": 157,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "StAEDI - Streaming API for EDI: Java library featuring a reader/parser, writer/generator, and validation"
+    },
+    {
+     "slug": "BerryWorksSoftware/edireader",
+     "estrellas": 142,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-10-14",
+     "desc": "EDIReader is a flexible and lightweight EDI parser, written in pure Java with many integration options. It has handled millions of transactions in a w"
+    },
+    {
+     "slug": "EdiFabric/edifabric-examples-edifact",
+     "estrellas": 112,
+     "lic_api": null,
+     "pushed_at": "2026-11-17",
+     "desc": "EdiFabric C# .NET Examples for EDIFACT D96A, EANCOM D03B, EDIGAS 4.0, and IATA PNRGOV"
+    },
+    {
+     "slug": "BerryWorksSoftware/edi-json",
+     "estrellas": 110,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-09-16",
+     "desc": "EDI to JSON for Java using the EDIReader Framework Community Edition. Convert X12, EDIFACT, and HL7 to structured JSON with a simple Java API or comma"
+    },
+    {
+     "slug": "kdar/health",
+     "estrellas": 68,
+     "lic_api": "MIT",
+     "pushed_at": "2019-01-17",
+     "desc": "A library for marshaling and unmarshaling various EDI formats (NCPDP, EDIFACT, ...) and CCDs in Go."
+    },
+    {
+     "slug": "mttk-as2/MTTK_AS2",
+     "estrellas": 62,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2021-02-18",
+     "desc": "A Java software that implements EDIINT AS2 protocol to send and receive messages, and supports arbitrary data format conversion"
+    },
+    {
+     "slug": "EdiNation/OpenEDI-Specification",
+     "estrellas": 55,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-10",
+     "desc": "The OpenEDI Specification defines a standard, language-agnostic, and format-agnostic interface to all EDI and HL7 messaging standards, allowing them t"
+    },
+    {
+     "slug": "tdecaluwe/node-edifact",
+     "estrellas": 53,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2021-01-19",
+     "desc": "Javascript stream parser for UN/EDIFACT documents."
+    },
+    {
+     "slug": "tiamo/phpas2",
+     "estrellas": 46,
+     "lic_api": null,
+     "pushed_at": "2023-09-09",
+     "desc": "PHPAS2 is a php-based implementation of the EDIINT AS2 standard."
+    },
+    {
+     "slug": "metormote/edifact-xml",
+     "estrellas": 42,
+     "lic_api": null,
+     "pushed_at": "2020-01-27",
+     "desc": "A complete java parser library for converting UN Edifact messages to XML"
+    },
+    {
+     "slug": "mescedia/mescedia-core",
+     "estrellas": 39,
+     "lic_api": null,
+     "pushed_at": "2026-02-02",
+     "desc": "A Java-based Open Source EDI integration application for processing most common edi message formats such as UN/EDIFACT, CSV, XML, FIXED-LENGTH,  ... u"
+    },
+    {
+     "slug": "php-edifact/edifact-generator",
+     "estrellas": 38,
+     "lic_api": "LGPL-3.0",
+     "pushed_at": "2026-09-26",
+     "desc": "Formatter for EDI messages"
+    },
+    {
+     "slug": "smooks/unedifact",
+     "estrellas": 37,
+     "lic_api": null,
+     "pushed_at": "2020-02-10",
+     "desc": "Smooks UN/EDIFACT Artifact Generation Sources"
+    },
+    {
+     "slug": "mrcsparker/nifi-edireader-bundle",
+     "estrellas": 37,
+     "lic_api": null,
+     "pushed_at": "2024-05-27",
+     "desc": "Apache NIFI processor that converts EDI ASC X12 and EDIFACT documents into XML"
+    },
+    {
+     "slug": "estratocloud/edifact",
+     "estrellas": 36,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-10-15",
+     "desc": "Parser and Serializer for UN/EDIFACT messages in PHP"
+    },
+    {
+     "slug": "vertelab/odoo-edi",
+     "estrellas": 34,
+     "lic_api": null,
+     "pushed_at": "2026-12-27",
+     "desc": "EDI GS1, Peppol and EDIFACT implementation for Odoo "
+    },
+    {
+     "slug": "hellooops/vscode-edi-support",
+     "estrellas": 32,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-11",
+     "desc": "Format, highlighting, hover supports for X12 and EDIFACT in vscode."
+    },
+    {
+     "slug": "AmadeusITGroup/Edison",
+     "estrellas": 32,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-16",
+     "desc": "Edison is an EDIFACT parser in Python, will real syntax trees"
+    },
+    {
+     "slug": "smooks/smooks-edi-cartridge",
+     "estrellas": 31,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2025-11-24",
+     "desc": "Smooks EDI & EDIFACT cartridges for reading as well as writing EDI"
+    },
+    {
+     "slug": "DFDLSchemas/EDIFACT",
+     "estrellas": 28,
+     "lic_api": null,
+     "pushed_at": "2026-02-20",
+     "desc": "DFDL Schemas for UN/EDIFACT"
+    },
+    {
+     "slug": "innox80/NppEdiAnalyzer",
+     "estrellas": 27,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2022-11-11",
+     "desc": "Notepad++ plugin to analyze EDI standard formats (Edifact/X12)"
+    },
+    {
+     "slug": "akretion/roulier",
+     "estrellas": 26,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-11",
+     "desc": "API for package delivery"
+    },
+    {
+     "slug": "php-edifact/edifact-mapping",
+     "estrellas": 24,
+     "lic_api": "LGPL-3.0",
+     "pushed_at": "2026-02-18",
+     "desc": "Provides xml descriptions of EDIFACT Messages"
+    },
+    {
+     "slug": "bbiskup/edify",
+     "estrellas": 23,
+     "lic_api": null,
+     "pushed_at": "2019-08-22",
+     "desc": "Parser/Validator for EDIFACT, written in Go (golang)"
+    }
+   ]
+  },
+  "OSDM": {
+   "error": null,
+   "total_count": 99,
+   "fichas": [
+    {
+     "slug": "pcm720/OSDMenu",
+     "estrellas": 111,
+     "lic_api": null,
+     "pushed_at": "2026-12-28",
+     "desc": "Patches for OSDSYS and HDD OSD (Browser 2.0) based on Free McBoot 1.8."
+    },
+    {
+     "slug": "UnionInternationalCheminsdeFer/OSDM",
+     "estrellas": 96,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-21",
+     "desc": "Projects related to an open sales & distribution API for public transportation."
+    },
+    {
+     "slug": "JayKumarr/OSDM",
+     "estrellas": 18,
+     "lic_api": null,
+     "pushed_at": "2021-04-22",
+     "desc": "This code belongs to ACL conference paper entitled as \"An Online Semantic-enhanced Dirichlet Model for Short Text Stream Clustering\" "
+    },
+    {
+     "slug": "verrochi92/OSDMeasure",
+     "estrellas": 8,
+     "lic_api": "MIT",
+     "pushed_at": "2024-12-06",
+     "desc": "Measure and annotate with OpenSeadragon!"
+    },
+    {
+     "slug": "yqx7150/OSDM",
+     "estrellas": 8,
+     "lic_api": null,
+     "pushed_at": "2025-12-25",
+     "desc": "One Sample Diffusion Model in Projection Domain for Low-Dose CT Imaging"
+    },
+    {
+     "slug": "mainmatter/reStations",
+     "estrellas": 8,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2025-04-02",
+     "desc": "Implementation of the OSDM API spec's Places API, backed by Trainline EU's stations dataset"
+    },
+    {
+     "slug": "UnionInternationalCheminsdeFer/OSDM-demo-app",
+     "estrellas": 5,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-22",
+     "desc": ""
+    },
+    {
+     "slug": "pcm720/OSDMenu-Configurator",
+     "estrellas": 4,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-06-23",
+     "desc": "OSDMenu Configurator based on DanielSant0s' Enceladus Lua environment"
+    },
+    {
+     "slug": "UnionInternationalCheminsdeFer/OSDM-testing",
+     "estrellas": 4,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-05-19",
+     "desc": "OSDM Test Scenario Team"
+    },
+    {
+     "slug": "dkman123/osdmodule",
+     "estrellas": 4,
+     "lic_api": "CC0-1.0",
+     "pushed_at": "2022-08-29",
+     "desc": "TeamSpeak 3 (TS3) OSD Module for Linux"
+    },
+    {
+     "slug": "cofl/Cofl.OSDManagement",
+     "estrellas": 4,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2020-10-01",
+     "desc": "Powershell MDT/WDS utility"
+    },
+    {
+     "slug": "NickolajA/OSDMonitor",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2018-12-08",
+     "desc": ""
+    },
+    {
+     "slug": "MirageOSD-ArchGNU/MirageOSDMOVEDTODARNUXKERNEL",
+     "estrellas": 3,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-04",
+     "desc": "a new kernel from scratch, made it so most os devs dont need to use the linux kernel. "
+    },
+    {
+     "slug": "macOSdmgdaemons/macOSdmgdaemons",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2024-09-04",
+     "desc": "Config.///smb"
+    },
+    {
+     "slug": "MENTZSchweiz/ojp-osdm-calculator",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2023-09-27",
+     "desc": ""
+    },
+    {
+     "slug": "cepdnaclk/e19-co226-Online-Shopping-System",
+     "estrellas": 2,
+     "lic_api": "MIT",
+     "pushed_at": "2024-06-25",
+     "desc": "The Online Shopping Database Management System (OSDMS) streamlines e-commerce operations with real-time product updates, automated inventory tracking,"
+    },
+    {
+     "slug": "fireragnarous/OSDM",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2021-05-28",
+     "desc": ""
+    },
+    {
+     "slug": "nahom-d54/osdm",
+     "estrellas": 1,
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-01",
+     "desc": "Opensource download manager :)"
+    },
+    {
+     "slug": "Osdmaverick/Osdmaverick",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2025-05-13",
+     "desc": "Config files for my GitHub profile."
+    },
+    {
+     "slug": "Multimodal-Intelligence-Lab-MIL/OSDMamba",
+     "estrellas": 1,
+     "lic_api": "MIT",
+     "pushed_at": "2026-02-06",
+     "desc": "The official implementation of the paper “OSDMamba: Enhancing Oil Spill Detection from Remote Sensing Images Using Selective State Space Model”."
+    },
+    {
+     "slug": "kakkun61/osdmanual",
+     "estrellas": 1,
+     "lic_api": "MIT",
+     "pushed_at": "2020-10-17",
+     "desc": "オープンサウンドデータのマニュアルをみんなで作成するプロジェクトです。"
+    },
+    {
+     "slug": "UnionInternationalCheminsdeFer/OSDM-Converter",
+     "estrellas": 1,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-15",
+     "desc": "Converts old fare data format to OSDM Offline format."
+    },
+    {
+     "slug": "Kelleesh24/OSDM-CustomMedia",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-12-07",
+     "desc": "aka: OSDM:CM is a project that searches to bring extra resources to users of OSDM."
+    },
+    {
+     "slug": "cadm-inc/osdm-extensions",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2024-03-03",
+     "desc": "Documentation for extensions to the Creo Elements Direct product line"
+    },
+    {
+     "slug": "sirtysar28/dashboard-osdmrb",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-12-15",
+     "desc": "Aplikasi **Sistem Informasi Manajemen Kepegawaian, Persuratan & Kearsipan** — Dashboard Biro Organisasi, Sumber Daya Manusia dan Reformasi Birokrasi ("
+    },
+    {
+     "slug": "xatellite/3LH-OSDM",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2024-10-02",
+     "desc": ""
+    },
+    {
+     "slug": "Osdmaverick/osdmaverick-virtual-science-lab",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-12-14",
+     "desc": "Interactive virtual science laboratory for multiple grade levels and curricula."
+    },
+    {
+     "slug": "unuy-mu/usb-osdm",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-09-16",
+     "desc": "usb-osdm"
+    },
+    {
+     "slug": "flytiti/osdm",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2025-09-01",
+     "desc": "My osdm repository"
+    },
+    {
+     "slug": "mmastria/OSDMenuOne",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2015-04-19",
+     "desc": "OSD Menu Control System for CCTV cameras used on Meteor Capture Stations - One Camera Only"
+    }
+   ]
+  },
+  "SSIM": {
+   "error": null,
+   "total_count": 3005,
+   "fichas": [
+    {
+     "slug": "chaofengc/IQA-PyTorch",
+     "estrellas": 3470,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-29",
+     "desc": "🔎 🖼️ 🔥PyTorch Toolbox for Image Quality Assessment, including PSNR, SSIM, LPIPS, FID, NIQE, NRQM(Ma), MUSIQ, TOPIQ, NIMA, DBCNN, BRISQUE, PI and more."
+    },
+    {
+     "slug": "Po-Hsun-Su/pytorch-ssim",
+     "estrellas": 1947,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2024-02-22",
+     "desc": "pytorch structural similarity (SSIM) loss"
+    },
+    {
+     "slug": "photosynthesis-team/piq",
+     "estrellas": 1577,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2024-05-12",
+     "desc": "Measures and metrics for image2image tasks. PyTorch."
+    },
+    {
+     "slug": "maobao-ai/banana3-25d-parallax",
+     "estrellas": 1438,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-15",
+     "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess "
+    },
+    {
+     "slug": "VainF/pytorch-msssim",
+     "estrellas": 1255,
+     "lic_api": "MIT",
+     "pushed_at": "2024-03-12",
+     "desc": "Fast and differentiable MS-SSIM and SSIM for pytorch."
+    },
+    {
+     "slug": "kornelski/dssim",
+     "estrellas": 1214,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-10-01",
+     "desc": "Image similarity comparison simulating human perception (multiscale SSIM in Rust)"
+    },
+    {
+     "slug": "fifonik/FFMetrics",
+     "estrellas": 1059,
+     "lic_api": null,
+     "pushed_at": "2026-12-29",
+     "desc": "Visualizes Video Quality Metrics (PSNR, SSIM, XPSNR & VMAF) calculated by ffmpeg.exe"
+    },
+    {
+     "slug": "aizvorski/video-quality",
+     "estrellas": 733,
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2023-11-05",
+     "desc": "Video quality metrics, reference implementation in python: VIF, SSIM, PSNR, ..."
+    },
+    {
+     "slug": "xahidbuffon/FUnIE-GAN",
+     "estrellas": 656,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2024-04-08",
+     "desc": "Fast underwater image enhancement for Improved Visual Perception. #TensorFlow #PyTorch #RAL2020"
+    },
+    {
+     "slug": "nekhtiari/image-similarity-measures",
+     "estrellas": 648,
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-05",
+     "desc": ":chart_with_upwards_trend: Implementation of eight evaluation metrics to access the similarity between two images. The eight metrics are as follows: R"
+    },
+    {
+     "slug": "JunyaoHu/common_metrics_on_video_quality",
+     "estrellas": 586,
+     "lic_api": null,
+     "pushed_at": "2026-01-17",
+     "desc": "You can easily calculate FVD, PSNR, SSIM, LPIPS for evaluating the quality of generated or predicted videos."
+    },
+    {
+     "slug": "slhck/ffmpeg-quality-metrics",
+     "estrellas": 572,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-28",
+     "desc": "Calculate quality metrics with FFmpeg (SSIM, PSNR, VMAF, VIF)"
+    },
+    {
+     "slug": "williamfzc/stagesepx",
+     "estrellas": 439,
+     "lic_api": "MIT",
+     "pushed_at": "2025-03-01",
+     "desc": "detect stages in video automatically"
+    },
+    {
+     "slug": "francois-rozet/piqa",
+     "estrellas": 438,
+     "lic_api": "MIT",
+     "pushed_at": "2023-10-30",
+     "desc": "PyTorch Image Quality Assessement package"
+    },
+    {
+     "slug": "kopaka1822/ImageViewer",
+     "estrellas": 418,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-01",
+     "desc": "HDR, PFM, DDS, KTX, EXR, PNG, JPG, BMP image viewer and manipulator"
+    },
+    {
+     "slug": "rolinh/VQMT",
+     "estrellas": 389,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2020-03-09",
+     "desc": "VQMT: Video Quality Measurement Tool. Fast implementations of the following objective image quality metrics: PSNR, SSIM,  MS-SSIM, VIFp, PSNR-HVS and "
+    },
+    {
+     "slug": "amanchadha/iSeeBetter",
+     "estrellas": 385,
+     "lic_api": "MIT",
+     "pushed_at": "2026-07-17",
+     "desc": "iSeeBetter: Spatio-Temporal Video Super Resolution using Recurrent-Generative Back-Projection Networks | Python3 | PyTorch | GANs | CNNs | ResNets | R"
+    },
+    {
+     "slug": "jterrace/pyssim",
+     "estrellas": 347,
+     "lic_api": "MIT",
+     "pushed_at": "2025-04-12",
+     "desc": "A Python module for computing the Structural Similarity Image Metric (SSIM)"
+    },
+    {
+     "slug": "cloudinary/ssimulacra2",
+     "estrellas": 343,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2025-05-05",
+     "desc": "SSIMULACRA 2. Perceptual metric."
+    },
+    {
+     "slug": "SimformSolutionsPvtLtd/SSImagePicker",
+     "estrellas": 332,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2025-06-06",
+     "desc": "Easy to use and configurable library to Pick an image from the Gallery or Capture an image using a Camera... 📸"
+    },
+    {
+     "slug": "dingkeyan93/IQA-optimization",
+     "estrellas": 324,
+     "lic_api": "MIT",
+     "pushed_at": "2023-08-18",
+     "desc": "Comparison of IQA models in Perceptual Optimization"
+    },
+    {
+     "slug": "obartra/ssim",
+     "estrellas": 318,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-22",
+     "desc": "🖼🔬 JavaScript Image Comparison"
+    },
+    {
+     "slug": "raadon96/MVTec-Anomaly-Detection",
+     "estrellas": 299,
+     "lic_api": null,
+     "pushed_at": "2022-12-08",
+     "desc": "This project proposes an end-to-end framework for semi-supervised Anomaly Detection and Segmentation in images based on Deep Learning."
+    },
+    {
+     "slug": "cnr-isti-vclab/piccante",
+     "estrellas": 257,
+     "lic_api": "MPL-2.0",
+     "pushed_at": "2026-12-17",
+     "desc": "The hottest High Dynamic Range (HDR) Library"
+    },
+    {
+     "slug": "rahul-goel/fused-ssim",
+     "estrellas": 249,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-24",
+     "desc": "Lightning fast differentiable SSIM."
+    },
+    {
+     "slug": "xueleichen/PSNR-SSIM-UCIQE-UIQM-Python",
+     "estrellas": 192,
+     "lic_api": "MIT",
+     "pushed_at": "2023-03-05",
+     "desc": "Python code for several metrics: PSNR, SSIM, UCIQE and UIQM"
+    },
+    {
+     "slug": "YKLovePython/halfsize",
+     "estrellas": 170,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-18",
+     "desc": "Compress a video to an exact size (Discord 20 MB, WhatsApp 16 MB, WeChat 20 MB, email 18 MB) locally on Windows, macOS or Linux. Free open-source CLI "
+    },
+    {
+     "slug": "ilyasakin/bloodpdf",
+     "estrellas": 163,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "Pure-Blood (caps: [], 0 unsafe, 0 Wasm host imports) HTML5+CSS3 to PDF 1.7 engine — 0.9989 SSIM Chrome 159 1:1 parity, 100x faster, SSRF-impossible"
+    },
+    {
+     "slug": "weichaoIO/OpenCV_image_comparator",
+     "estrellas": 151,
+     "lic_api": null,
+     "pushed_at": "2018-04-11",
+     "desc": "图片相似度计算（直方图、峰值信噪比、结构相似性、感知哈希算法）、轮廓检测、直线检测、圆检测、角点检测、直线交点计算、旋转角度矫正、图像匹配的对应相似处连线、灰度、二值化、直方图均衡化。"
+    },
+    {
+     "slug": "CrypticSignal/video-quality-metrics",
+     "estrellas": 143,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "Uses FFmpeg to benchmark video encoders by comparing VMAF (and optionally PSNR and SSIM) across different encoder settings."
+    }
+   ]
+  },
+  "VDS": {
+   "error": null,
+   "total_count": 4456,
+   "fichas": [
+    {
+     "slug": "scumjr/dirtycow-vdso",
+     "estrellas": 514,
+     "lic_api": "MIT",
+     "pushed_at": "2022-03-16",
+     "desc": "PoC for Dirty COW (CVE-2016-5195)"
+    },
+    {
+     "slug": "twtygqyy/pytorch-vdsr",
+     "estrellas": 455,
+     "lic_api": "MIT",
+     "pushed_at": "2021-10-30",
+     "desc": "VDSR (CVPR2016) pytorch implementation "
+    },
+    {
+     "slug": "florentbr/OWON-VDS1022",
+     "estrellas": 317,
+     "lic_api": null,
+     "pushed_at": "2026-09-08",
+     "desc": "Unofficial release for the OWON VDS1022/I Oscilloscope"
+    },
+    {
+     "slug": "n0body-sh/manual_vpn_rf",
+     "estrellas": 275,
+     "lic_api": null,
+     "pushed_at": "2026-07-06",
+     "desc": "Пошаговая инструкция по развёртыванию личного VPN-сервера на базе 3X-UI (VLESS Reality) + Cloudflare WARP. Обход блокировок и детекта VPN с нуля — от "
+    },
+    {
+     "slug": "huangzehao/caffe-vdsr",
+     "estrellas": 272,
+     "lic_api": "MIT",
+     "pushed_at": "2019-03-28",
+     "desc": "A Caffe-based implementation of very deep convolution network for image super-resolution"
+    },
+    {
+     "slug": "Jongchan/tensorflow-vdsr",
+     "estrellas": 250,
+     "lic_api": null,
+     "pushed_at": "2021-12-16",
+     "desc": "A tensorflow implementation of \"Accurate Image Super-Resolution Using  Very Deep Convolutional Networks\", CVPR 16'"
+    },
+    {
+     "slug": "evi1argument/bedolaga-vps-rating",
+     "estrellas": 237,
+     "lic_api": null,
+     "pushed_at": "2026-12-15",
+     "desc": "Бедолага — рейтинг VPS/VDS-хостингов по обзорам из Telegram. Какой VPS взять под ноду, мост или бота."
+    },
+    {
+     "slug": "hurryman2212/vds",
+     "estrellas": 223,
+     "lic_api": "MIT",
+     "pushed_at": "2026-07-25",
+     "desc": "Virtual USB-to-Bluetooth Bridge for DualSense and DualSense Edge Wireless Controllers"
+    },
+    {
+     "slug": "Internet-Helper/GeoHideDNS",
+     "estrellas": 199,
+     "lic_api": null,
+     "pushed_at": "2026-10-20",
+     "desc": "Удобная панель для своего Smart DNS на VPS или VDS. Работает аналогично DNS серверам от Comss или ControlD."
+    },
+    {
+     "slug": "oVirt/vdsm",
+     "estrellas": 194,
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "The Virtual Desktop Server Manager"
+    },
+    {
+     "slug": "gebl/dirtycow-docker-vdso",
+     "estrellas": 145,
+     "lic_api": null,
+     "pushed_at": "2020-06-15",
+     "desc": ""
+    },
+    {
+     "slug": "lib4u/vnm",
+     "estrellas": 131,
+     "lic_api": null,
+     "pushed_at": "2026-12-24",
+     "desc": "Node Manager for VPN VDS"
+    },
+    {
+     "slug": "dsccommunity/HyperVDsc",
+     "estrellas": 118,
+     "lic_api": "MIT",
+     "pushed_at": "2026-08-07",
+     "desc": "This module contains DSC resources for deployment and configuration of Microsoft Hyper-V."
+    },
+    {
+     "slug": "Yu-Group/vds-book-supplementary",
+     "estrellas": 92,
+     "lic_api": null,
+     "pushed_at": "2025-07-01",
+     "desc": ""
+    },
+    {
+     "slug": "koddr/useful-playbooks",
+     "estrellas": 82,
+     "lic_api": "MIT",
+     "pushed_at": "2020-07-28",
+     "desc": "🚚 Useful Ansible playbooks for easily deploy your website or webapp to absolutely fresh remote virtual server and automation many processes. Only 3 mi"
+    },
+    {
+     "slug": "Lornatang/VDSR-PyTorch",
+     "estrellas": 79,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-16",
+     "desc": "PyTorch implements \"Accurate Image Super-Resolution Using Very Deep Convolutional Networks\""
+    },
+    {
+     "slug": "skurudo/mikrotik-chr-installer",
+     "estrellas": 77,
+     "lic_api": "MIT",
+     "pushed_at": "2026-03-10",
+     "desc": "Automated MikroTik Cloud Hosted Router (CHR) installation script for Linux VPS/VDS servers"
+    },
+    {
+     "slug": "v-dimension/vds-core",
+     "estrellas": 75,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2021-08-02",
+     "desc": ""
+    },
+    {
+     "slug": "jia070310/lomenTV-VDS",
+     "estrellas": 74,
+     "lic_api": "MIT",
+     "pushed_at": "2026-07-11",
+     "desc": "播放NAS webdav网盘 影视剧集 TV播放器"
+    },
+    {
+     "slug": "saulpw/vdsql",
+     "estrellas": 69,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2023-07-08",
+     "desc": "VisiData interface for databases"
+    },
+    {
+     "slug": "ssharkexe/telegram-nginx-docker-webhook",
+     "estrellas": 60,
+     "lic_api": null,
+     "pushed_at": "2023-07-09",
+     "desc": "Python Telegram бот на webhook в docker на любом VPS/VDS за 3 минуты (Nginx, SSL & Let's Encrypt, docker-compose)"
+    },
+    {
+     "slug": "kunalkandekar/vDSPxcorr",
+     "estrellas": 44,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2013-01-08",
+     "desc": "High performance FFT-based O(N.logN) cross-correlation replacement for the O(N^2) vDSP_conv method in the Accelerate framework on iOS and OSX."
+    },
+    {
+     "slug": "OpenDEM/VDSR4DEM",
+     "estrellas": 35,
+     "lic_api": "MIT",
+     "pushed_at": "2021-02-23",
+     "desc": "Very Deep Super Resolution (VDSR) CNN for improved resolution of Digital Elevation Models"
+    },
+    {
+     "slug": "optimatorlab/mFSTSP-VDS",
+     "estrellas": 34,
+     "lic_api": null,
+     "pushed_at": "2020-08-03",
+     "desc": "Test problems and heuristic pseudo-code for solving the Multiple Flying Sidekicks Traveling Salesman Problem with Variable Drone Speeds (mFSTSP-VDS)"
+    },
+    {
+     "slug": "zzyunzhi/vds",
+     "estrellas": 33,
+     "lic_api": null,
+     "pushed_at": "2020-06-15",
+     "desc": "Code for Automatic Curriculum Learning through Value Disagreement"
+    },
+    {
+     "slug": "GeorgeSeif/VDSR-Keras",
+     "estrellas": 33,
+     "lic_api": null,
+     "pushed_at": "2018-10-29",
+     "desc": "Implementation of VDSR CNN for Super Resolution in Keras"
+    },
+    {
+     "slug": "dotnetrdf/vds-common",
+     "estrellas": 31,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-06-27",
+     "desc": "VDS.Common is a lightweight, dependency-free library of useful advanced data structures such as Trees, Tries and indexing tailored dictionaries."
+    },
+    {
+     "slug": "tinwhisker/Owon-VDS1022",
+     "estrellas": 31,
+     "lic_api": "MIT",
+     "pushed_at": "2018-03-28",
+     "desc": "Run the Owon VDS1022 on OS X (And Linux?)"
+    },
+    {
+     "slug": "YuriyCherniy/how-to-dockerize-django-app",
+     "estrellas": 31,
+     "lic_api": "MIT",
+     "pushed_at": "2023-02-12",
+     "desc": "Руководство с базовой информацией по деплою Django приложения в Docker контейнере."
+    },
+    {
+     "slug": "linuxgurugamer/HullcamVDSContinued",
+     "estrellas": 30,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-11-15",
+     "desc": ""
+    }
+   ]
+  },
+  "SSM": {
+   "error": null,
+   "total_count": 69085,
+   "fichas": [
+    {
+     "slug": "state-spaces/mamba",
+     "estrellas": 19074,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-11-08",
+     "desc": "Mamba SSM architecture"
+    },
+    {
+     "slug": "Exrick/xmall",
+     "estrellas": 7209,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2022-12-16",
+     "desc": "基于SOA架构的分布式电商购物商城 前后端分离 前台商城:Vue全家桶 后台管理系统:Dubbo/SSM/Elasticsearch/Redis/MySQL/ActiveMQ/Shiro/Zookeeper等"
+    },
+    {
+     "slug": "liyifeng1994/ssm",
+     "estrellas": 5874,
+     "lic_api": "MIT",
+     "pushed_at": "2022-12-16",
+     "desc": "手把手教你整合最优雅SSM框架：SpringMVC + Spring + MyBatis"
+    },
+    {
+     "slug": "saysky/ForestBlog",
+     "estrellas": 4702,
+     "lic_api": null,
+     "pushed_at": "2026-09-17",
+     "desc": "一个简单漂亮的SSM(Spring+SpringMVC+Mybatis)博客系统"
+    },
+    {
+     "slug": "cirosantilli/china-dictatorship",
+     "estrellas": 3433,
+     "lic_api": "CC-BY-SA-4.0",
+     "pushed_at": "2026-02-05",
+     "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家贵低端人口西藏骚乱。"
+    },
+    {
+     "slug": "crossoverJie/SSM",
+     "estrellas": 3395,
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2018-07-02",
+     "desc": ":two_hearts: build SSM from 0 👉🏽👉🏽  distributed micro service."
+    },
+    {
+     "slug": "johnma2006/mamba-minimal",
+     "estrellas": 2971,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2024-03-08",
+     "desc": "Simple, minimal implementation of the Mamba SSM in one file of PyTorch."
+    },
+    {
+     "slug": "Xnhyacinth/Awesome-LLM-Long-Context-Modeling",
+     "estrellas": 2200,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-24",
+     "desc": "📰 Must-read papers and blogs on LLM based Long Context Modeling 🔥"
+    },
+    {
+     "slug": "gege-circle/.github",
+     "estrellas": 2184,
+     "lic_api": null,
+     "pushed_at": "2025-10-04",
+     "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, mainly disc"
+    },
+    {
+     "slug": "ZHENFENG13/ssm-demo",
+     "estrellas": 1806,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2019-02-14",
+     "desc": ":banana:Spring+SpringMVC+Mybatis+easyUI实现简单的后台管理系统"
+    },
+    {
+     "slug": "wsk1103/Used-Trading-Platform",
+     "estrellas": 1782,
+     "lic_api": "MIT",
+     "pushed_at": "2023-04-18",
+     "desc": "basice of SSM，基于Java的校园二手交易平台"
+    },
+    {
+     "slug": "shuhongfan/sky-take-out",
+     "estrellas": 1588,
+     "lic_api": null,
+     "pushed_at": "2023-07-13",
+     "desc": "黑马程序员最新Java项目实战《苍穹外卖》，最适合新手的SpringBoot+SSM企业级项目实战  相比于瑞吉外卖苍穹外卖的业务更加真实完整，用户端改为微信小程序，登录改为了微信登录，加入了统计报表，来单提醒，客户催单，订单管理等功能，业务实现了闭环。技术选型更加丰富和实用。可以认为是增强版瑞吉外"
+    },
+    {
+     "slug": "Joyrocky/DormitoryManager",
+     "estrellas": 1460,
+     "lic_api": null,
+     "pushed_at": "2022-01-13",
+     "desc": "学生宿舍管理系统（SSM/Layui框架；毕业设计）"
+    },
+    {
+     "slug": "JaceyRx/Examination_System",
+     "estrellas": 1447,
+     "lic_api": null,
+     "pushed_at": "2023-11-08",
+     "desc": "一个简单的教务查询系统（主要技术SpringMVC + Spring + Mybatis + Shiro + Bootstrap）"
+    },
+    {
+     "slug": "coderzcr/JavaWeb-Project-Source-Share",
+     "estrellas": 1418,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2025-10-13",
+     "desc": "🌱🚀分享基于Servlet、SSH、SSM、SpringBoot、SpringCloud等流行技术实现的JavaWeb项目，难度分为5个等级，帮助小白入门JavaWeb开发，协助JavaWeb开发者熟悉最新技术"
+    },
+    {
+     "slug": "RudeCrab/rude-java",
+     "estrellas": 1411,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2022-01-22",
+     "desc": "Java Practice Projects(SSM、Spring Boot、Spring Security、MinIO、Vue).   以Java语言为主的各种项目实践，涵盖各个业务、各个功能，并附上高质量文章讲解，其中一些甚至可以单开一个仓库。让你再也不用寻找各种框架demo、项目脚手架。"
+    },
+    {
+     "slug": "wosyingjun/beauty_ssm",
+     "estrellas": 1405,
+     "lic_api": null,
+     "pushed_at": "2018-07-19",
+     "desc": "优雅的SSM（Spring+SpringMVC+Mybatis）框架"
+    },
+    {
+     "slug": "MicrosoftDocs/sql-docs",
+     "estrellas": 1333,
+     "lic_api": "CC-BY-4.0",
+     "pushed_at": "2026-12-28",
+     "desc": "Technical documentation for Microsoft SQL Server, tools such as SQL Server Management Studio (SSMS) ,  SQL Server Data Tools (SSDT) etc. SQL related c"
+    },
+    {
+     "slug": "shuleisanshi/myblog",
+     "estrellas": 1262,
+     "lic_api": null,
+     "pushed_at": "2022-12-16",
+     "desc": "I think myblog is a very good project, which is divided into front-end module and back-end module. I have used the most popular SSM architecture to de"
+    },
+    {
+     "slug": "zhanghuanhao/LibrarySystem",
+     "estrellas": 1253,
+     "lic_api": null,
+     "pushed_at": "2020-07-09",
+     "desc": "基于SSM的图书馆管理系统。主要功能包括：图书查询、图书管理、图书编辑、读者管理、图书的借阅与归还以及借还日志记录等。"
+    },
+    {
+     "slug": "aws/amazon-ssm-agent",
+     "estrellas": 1162,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-09",
+     "desc": "An agent to enable remote management of your EC2 instances, on-premises servers, or virtual machines (VMs)."
+    },
+    {
+     "slug": "FuZhucheng/SSM",
+     "estrellas": 1157,
+     "lic_api": null,
+     "pushed_at": "2022-04-19",
+     "desc": "J2EE项目系列（四）–SSM框架构建积分系统和基本商品检索系统（Spring+SpringMVC+MyBatis+Lucene+Redis+MAVEN）"
+    },
+    {
+     "slug": "megagao/production_ssm",
+     "estrellas": 1083,
+     "lic_api": null,
+     "pushed_at": "2018-04-23",
+     "desc": "这是一个SSM（Spring+SpringMVC+Mybatis）+jQuery EasyUI开发的ERP系统。"
+    },
+    {
+     "slug": "bojiangzhou/lyyzoo-ssms",
+     "estrellas": 1080,
+     "lic_api": null,
+     "pushed_at": "2022-07-08",
+     "desc": "学生成绩管理系统/学生信息管理系统"
+    },
+    {
+     "slug": "TaoK/PoorMansTSqlFormatter",
+     "estrellas": 1021,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2023-07-14",
+     "desc": "A small free .Net and JS library (with demo UI, command-line bulk formatter, SSMS/VS add-in, notepad++ plugin, winmerge plugin, and demo webpage) for "
+    },
+    {
+     "slug": "sangshy-go/SSM_HRMS",
+     "estrellas": 969,
+     "lic_api": null,
+     "pushed_at": "2022-12-16",
+     "desc": "一个用于练手的SSM小项目，从数据库表的SQL语句，后台DAO层代码编写，前端使用Bootstrap3搭建一个简单的后台页面，数据的CRUD通过SSM框架进行完成，可以很好地用来巩固和复习应用SSM框架做项目的过程。"
+    },
+    {
+     "slug": "ruanwenjun/JAVAWeb-Project",
+     "estrellas": 933,
+     "lic_api": null,
+     "pushed_at": "2020-06-23",
+     "desc": "初学JAVA-WEB开发的小项目:sparkling_heart:"
+    },
+    {
+     "slug": "ErikEJ/SqlCeToolbox",
+     "estrellas": 907,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-11-20",
+     "desc": "SQLite & SQL Server Compact Toolbox extension for Visual Studio, SSMS (and stand alone)"
+    },
+    {
+     "slug": "codingXiaxw/ssm",
+     "estrellas": 893,
+     "lic_api": null,
+     "pushed_at": "2016-11-19",
+     "desc": ":on: a simple example introducing SSM's basic development knowledge with detailed manual "
+    },
+    {
+     "slug": "ynwynw/allProject",
+     "estrellas": 864,
+     "lic_api": null,
+     "pushed_at": "2026-12-25",
+     "desc": "springboot 电商书城  springboot酒店预订管理管理  springboot超市管理系统  springboot  + vue 超市管理系统  springboot 人事oa管理系统  springboot 房屋租赁系统  springboot 个人博客系统  springboot"
+    }
+   ]
+  },
+  "PADIS": {
+   "error": null,
+   "total_count": 886,
+   "fichas": [
+    {
+     "slug": "EdiFabric/edifabric-examples-edifact",
+     "estrellas": 112,
+     "lic_api": null,
+     "pushed_at": "2026-11-17",
+     "desc": "EdiFabric C# .NET Examples for EDIFACT D96A, EANCOM D03B, EDIGAS 4.0, and IATA PNRGOV"
+    },
+    {
+     "slug": "gustiawanadi/Aplikasi-Kecerdasan-Buatan",
+     "estrellas": 22,
+     "lic_api": null,
+     "pushed_at": "2021-02-06",
+     "desc": "Sistem Pakar Diagnosa Penyakit Tanaman Padi Berbasis WEB Dengan Forward dan Backward Chaining"
+    },
+    {
+     "slug": "adamf/jetway",
+     "estrellas": 21,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-27",
+     "desc": "Open-source airline and GDS reservation messaging gateway: Type B/AIRIMP, UN/EDIFACT PADIS, and a PNR store."
+    },
+    {
+     "slug": "gtalusan/PADIIoTStamp",
+     "estrellas": 18,
+     "lic_api": null,
+     "pushed_at": "2019-01-30",
+     "desc": "Arduino board package for PADI IoT Stamp from PINE64"
+    },
+    {
+     "slug": "jasonhu4/PaDIS",
+     "estrellas": 15,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-03-11",
+     "desc": ""
+    },
+    {
+     "slug": "vk2seb/padi-midi-cv",
+     "estrellas": 11,
+     "lic_api": null,
+     "pushed_at": "2017-08-14",
+     "desc": "Glue code that runs on a Padi IoT stamp, interprets midi messages, spits them out to a screen and converts them to a CV signal for modular synth modul"
+    },
+    {
+     "slug": "voilalab/PaDIS-MRI",
+     "estrellas": 10,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-01-15",
+     "desc": ""
+    },
+    {
+     "slug": "thenithinbalaji/PadiDa-Extension",
+     "estrellas": 10,
+     "lic_api": null,
+     "pushed_at": "2023-02-05",
+     "desc": "A chrome extension to help you focus on your studies by saying \"Dei Parama, Padi Da\", a famous Tamil Meme, when you visit distracting sites."
+    },
+    {
+     "slug": "caesarali/sistem-pakar-penyakit-padi",
+     "estrellas": 9,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2019-11-07",
+     "desc": "Sistem pakar sederhana untuk mengetahui penyakit pada padi, berdasarkan gejala-gejala yang timbul."
+    },
+    {
+     "slug": "jinfei21/padis",
+     "estrellas": 8,
+     "lic_api": null,
+     "pushed_at": "2021-01-12",
+     "desc": ""
+    },
+    {
+     "slug": "vimal-isi-edu/PADISI_USC_Dataset",
+     "estrellas": 8,
+     "lic_api": null,
+     "pushed_at": "2024-07-20",
+     "desc": "Home for the the PADISI USC Biometrics Datasets"
+    },
+    {
+     "slug": "AzzikraPraqastaKusuma123/Deteksi-Otomatis-Penyakit-Daun-Padi",
+     "estrellas": 7,
+     "lic_api": null,
+     "pushed_at": "2026-01-07",
+     "desc": "Proyek ini adalah aplikasi web full-stack yang dirancang untuk deteksi otomatis penyakit pada daun padi. Pengguna dapat mengunggah gambar daun padi, d"
+    },
+    {
+     "slug": "AzzikraPraqastaKusuma123/NASNetMobile-Project",
+     "estrellas": 7,
+     "lic_api": null,
+     "pushed_at": "2025-11-14",
+     "desc": "Proyek ini adalah sebuah implementasi deep learning untuk mengklasifikasikan berbagai jenis penyakit pada daun padi secara otomatis."
+    },
+    {
+     "slug": "ISICV/PADISI_USC_Dataset",
+     "estrellas": 6,
+     "lic_api": null,
+     "pushed_at": "2022-02-06",
+     "desc": ""
+    },
+    {
+     "slug": "UNGALILORUVEN/SRM_CRACKED_CODES-C--PROGRAMMING-",
+     "estrellas": 6,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2021-01-27",
+     "desc": "welcome to E-LAB SONTHANAIGAL  ----------------------UNGALIL ORUVEN  hi friends late arambichalum latest ah than arambichiruken unga ella support nala"
+    },
+    {
+     "slug": "karnovnik/PADI-Logbook-exporter",
+     "estrellas": 5,
+     "lic_api": "MIT",
+     "pushed_at": "2026-03-26",
+     "desc": "Chrome extension is supposed to export dive logs from PADI"
+    },
+    {
+     "slug": "InternPulse/pos-padi-django-backend",
+     "estrellas": 5,
+     "lic_api": null,
+     "pushed_at": "2025-07-08",
+     "desc": "Django REST Backend API for POS Padi, POS-Padi is a robust API to help POS agents and business owners efficiently manage their operations. The platfor"
+    },
+    {
+     "slug": "Batushn/padisah-fx",
+     "estrellas": 4,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-25",
+     "desc": "Open-source CLAP/VST3 mixing & effect plugins with poster UIs and mascots (beta): Saturator, Reverb, more coming"
+    },
+    {
+     "slug": "InternPulse/pos-padi-frontend",
+     "estrellas": 4,
+     "lic_api": null,
+     "pushed_at": "2025-05-13",
+     "desc": "Frontend for POS Padi, POS-Padi is a robust API to help POS agents and business owners efficiently manage their operations. The platform addresses iss"
+    },
+    {
+     "slug": "dungnotnull/Scuba-Diving-Technique-Safety-Advisor-agent-skill",
+     "estrellas": 4,
+     "lic_api": null,
+     "pushed_at": "2026-08-13",
+     "desc": "🥽 Evidence-based AI skill for scuba diving techniques & dive safety. Operationalizes Haldanian & Bühlmann ZHL-16 decompression algorithms, horizontal "
+    },
+    {
+     "slug": "eplnh/padishea",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2018-05-29",
+     "desc": ""
+    },
+    {
+     "slug": "SWittouck/PADIS",
+     "estrellas": 3,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-03-31",
+     "desc": "Pangenome-based discovery of insertion sequences"
+    },
+    {
+     "slug": "nonybrighto/health-padi-api",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2020-09-15",
+     "desc": "Node.js/Express API for Health Padi"
+    },
+    {
+     "slug": "samuelpanuturi/multiple-regression-linear",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2022-08-29",
+     "desc": "Website prediksi hasil panen padi dengan regresi linear berganda"
+    },
+    {
+     "slug": "syaikhul-anam/Klasifikasi-Jenis-Penyakit-DaunPadi",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2021-08-21",
+     "desc": "Klasifikasi Jenis Penyakit Daun Tanaman Padi (blast, brownspot, hispa)"
+    },
+    {
+     "slug": "TriaSuci054/Kecerdasan-Buatan",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2021-12-13",
+     "desc": "Websiet System Pakar Diagnose Tanaman Padi Menggunakan Metode Forward dan Backward Chaining"
+    },
+    {
+     "slug": "aldebarankwsuperrr/SI-Padi",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2023-12-09",
+     "desc": "SI-Padi merupakan suatu aplikasi yang dibuat untuk memudahkan pemindaian terhadap tanaman padi yang terjangkit penyakit. Jenis penyakit-penyakit terse"
+    },
+    {
+     "slug": "clickdimension/scubacalc",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2018-03-04",
+     "desc": "Calculate in the web browser your scuba diving plan according to the PADI recreational dive planner (rdp)"
+    },
+    {
+     "slug": "henryjuho/hjDivePlan",
+     "estrellas": 3,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2017-06-11",
+     "desc": "A simple dive planner based on PADI dive tables, in development, not to be used to actually plan dives!"
+    },
+    {
+     "slug": "MTaufikIqball00/Harvest_Drone",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2026-12-19",
+     "desc": "Platform monorepo drone otonom untuk monitoring pertanian & klasifikasi kesiapan panen padi berbasis ROS 2 Jazzy, PX4/ArduPilot/DJI, Gazebo Harmonic, "
+    }
+   ]
+  },
+  "OpenTravel": {
+   "error": null,
+   "total_count": 63,
+   "fichas": [
+    {
+     "slug": "opentraveldata/opentraveldata",
+     "estrellas": 303,
+     "lic_api": null,
+     "pushed_at": "2026-12-19",
+     "desc": "Collection of open data related to (at least) travel, transport, tourism"
+    },
+    {
+     "slug": "OpenTravel/OTM-DE",
+     "estrellas": 22,
+     "lic_api": null,
+     "pushed_at": "2020-11-23",
+     "desc": "Maintenance Release ONLY, please use DEX from utilities. OpenTravel Development Environment - Model Designer. Design information models in a standalon"
+    },
+    {
+     "slug": "tansuluu/Opentravel",
+     "estrellas": 7,
+     "lic_api": "MIT",
+     "pushed_at": "2019-04-29",
+     "desc": "Opentravel project for tourism in Kyrgyzstan! Where tourists and guides can get in touch!"
+    },
+    {
+     "slug": "OpenTravel/opentravel-specifications",
+     "estrellas": 7,
+     "lic_api": null,
+     "pushed_at": "2026-12-23",
+     "desc": ""
+    },
+    {
+     "slug": "mihira/opentravel-xml-api",
+     "estrellas": 5,
+     "lic_api": "MIT",
+     "pushed_at": "2014-01-20",
+     "desc": "Python API to easily generate Open Travel XML messages"
+    },
+    {
+     "slug": "iZiTTMarvin/OpenTravelQA",
+     "estrellas": 5,
+     "lic_api": null,
+     "pushed_at": "2025-12-01",
+     "desc": "本项目用于自然语言处理课程的大作业项目，是一个基于自然语言处理技术的旅游景点智能问答系统，实现了基于规则问答、文本分类、LLM问答的三种不同的问答方法"
+    },
+    {
+     "slug": "davispeixoto/PHP-OTA",
+     "estrellas": 4,
+     "lic_api": "MIT",
+     "pushed_at": "2015-05-22",
+     "desc": "A PHP implementation of OTA (OpenTravel Alliance) specification"
+    },
+    {
+     "slug": "opentraveldata/python-opentraveldata",
+     "estrellas": 4,
+     "lic_api": null,
+     "pushed_at": "2024-04-04",
+     "desc": "Python wrapper around OpenTravelData (OPTD)"
+    },
+    {
+     "slug": "andya901/generic-ota-hotel-api-service",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2019-01-16",
+     "desc": "A Generic Hotel Api Service, based on the OpenTravel (2003B-1.0) specifications."
+    },
+    {
+     "slug": "marcplouhinec/opentravelmate-extensions",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2014-11-10",
+     "desc": "Extensions for Open Travel Mate"
+    },
+    {
+     "slug": "tuananh/opentravel",
+     "estrellas": 2,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-04",
+     "desc": "✈ A collection of travel related data"
+    },
+    {
+     "slug": "marcplouhinec/opentravelmate",
+     "estrellas": 2,
+     "lic_api": "LGPL-3.0",
+     "pushed_at": "2014-11-10",
+     "desc": "Open transport information system"
+    },
+    {
+     "slug": "Price-Win/pricewin-skills-hub",
+     "estrellas": 2,
+     "lic_api": "MIT-0",
+     "pushed_at": "2026-08-09",
+     "desc": "Agent skills for hotel search & OTA price comparison (Agoda · Booking · Google Hotels · OpenTravel) — SKILL.md for OpenClaw, Hermes, Claude Code."
+    },
+    {
+     "slug": "opentravelapp-xx/opentravel",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2011-02-23",
+     "desc": "Opensource Travel Website"
+    },
+    {
+     "slug": "OpenTravel/OTA-Publication-Site",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2024-09-09",
+     "desc": "OpenTravel web site application for the publication and comment submission of OTA technical specifications."
+    },
+    {
+     "slug": "tuukka/opentraveltime",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2012-10-28",
+     "desc": "Open Source route planner client for the public APIs in Finland"
+    },
+    {
+     "slug": "Traveller31/opentraveller-carto",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2022-08-24",
+     "desc": "opentraveller-carto is a global map style dedicated to outdoor activities based on osm data."
+    },
+    {
+     "slug": "Opentours/opentravel-php",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2020-02-13",
+     "desc": "A PHP implementation of OTA (OpenTravel Alliance) specification"
+    },
+    {
+     "slug": "CkScarpo/desafio-opentravel",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2021-01-13",
+     "desc": ""
+    },
+    {
+     "slug": "api-evangelist/opentravel-alliance",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-10-31",
+     "desc": "OpenTravel Alliance — independent third-party profile of a public API surface, by API Evangelist. The OpenTravel Alliance is a volunteer, non-profit t"
+    },
+    {
+     "slug": "trep/opentraveldata-wrapper",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2019-10-03",
+     "desc": "Wrapper for OpenTravelData (OPTD)"
+    },
+    {
+     "slug": "IamWarlock/opentravel-crm",
+     "estrellas": 1,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-08",
+     "desc": "An open-source CRM and business management platform for travel agencies, tour operators and destination management companies."
+    },
+    {
+     "slug": "OpenTravel-Forum-2016/otaforum-tooling",
+     "estrellas": 1,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2016-04-22",
+     "desc": "Tooling source code for the OpenTravel 2016 Forum hackathon"
+    },
+    {
+     "slug": "hoseinipeyrov/Online-Travel-Agent",
+     "estrellas": 1,
+     "lic_api": "LGPL-3.0",
+     "pushed_at": "2018-11-17",
+     "desc": ""
+    },
+    {
+     "slug": "thornveil-ai/opentraveler",
+     "estrellas": 0,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-23",
+     "desc": "STEP-to-ERP manufacturing routing, ballooned 2D drawings, and inspection release gates with SHA-256 engineer sign-off."
+    },
+    {
+     "slug": "ngan2906hp/Opentravel",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2025-07-14",
+     "desc": ""
+    },
+    {
+     "slug": "t3rrey/opentravel",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-08-25",
+     "desc": ""
+    },
+    {
+     "slug": "mfariasduoc/opentravel",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-11-23",
+     "desc": ""
+    },
+    {
+     "slug": "OhadNethanel/OpenTravel-AI-Application",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2023-02-21",
+     "desc": "OpenTravel AI - React Native application "
+    },
+    {
+     "slug": "notsolanze/OpenTravel",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2025-03-30",
+     "desc": ""
+    }
+   ]
+  },
+  "CIN": {
+   "error": null,
+   "total_count": 223169,
+   "fichas": [
+    {
+     "slug": "Leonxlnx/cinetic",
+     "estrellas": 15670,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-26",
+     "desc": "Cinematic launch films and motion design from code, directed by your coding agent."
+    },
+    {
+     "slug": "makecindy/cindy",
+     "estrellas": 11775,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。"
+    },
+    {
+     "slug": "linuxmint/cinnamon",
+     "estrellas": 5699,
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2026-12-28",
+     "desc": "A Linux desktop featuring a traditional layout, built from modern technology and introducing brand new innovative features. "
+    },
+    {
+     "slug": "cinder/Cinder",
+     "estrellas": 5550,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-28",
+     "desc": "Cinder is a community-developed, free and open source library for professional-quality creative coding in C++."
+    },
+    {
+     "slug": "cinnyapp/cinny",
+     "estrellas": 4040,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Yet another matrix client"
+    },
+    {
+     "slug": "sarpstar/cinecode",
+     "estrellas": 3684,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-08",
+     "desc": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in "
+    },
+    {
+     "slug": "gstory0404/Cinetry",
+     "estrellas": 3158,
+     "lic_api": null,
+     "pushed_at": "2026-12-28",
+     "desc": "Cinetry多媒体播放器，Jellyfin、Emby、CMS、IPTV、Webdav、Alist、Openlist、Subsonic、Navidrom、GD音乐台、audiobookshelf、道理鱼、飞牛影视数据导入，服务器一键切换，多服务器数据聚合搜索，支持Andorid、iOS、Window"
+    },
+    {
+     "slug": "Moh4696/cinematic-skill",
+     "estrellas": 2418,
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-09",
+     "desc": "Agent skill for narrated cinematic films built entirely from code."
+    },
+    {
+     "slug": "qicosmos/cinatra",
+     "estrellas": 2209,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-27",
+     "desc": "C++20 实现的跨平台、header only，易用的高性能http库; modern c++(c++20), cross-platform, header-only, easy to use http framework"
+    },
+    {
+     "slug": "dacnay816y62-hub/cinema-dna-21x9x3",
+     "estrellas": 1846,
+     "lic_api": null,
+     "pushed_at": "2026-12-02",
+     "desc": "梵想美学 CINEMA DNA｜电影感图像生成、分镜与视频生成前期 Skill：AI 导演、影视摄影、胶片滤镜质感与色彩设计。Cinematic image generation, video-generation planning, storyboards, AI director & film "
+    },
+    {
+     "slug": "crizstian/cinema-microservice",
+     "estrellas": 1772,
+     "lic_api": null,
+     "pushed_at": "2022-05-13",
+     "desc": "Example of a cinema microservice"
+    },
+    {
+     "slug": "schoolpost/CinePI",
+     "estrellas": 1422,
+     "lic_api": "CC-BY-SA-4.0",
+     "pushed_at": "2023-10-14",
+     "desc": "OpenSource Cinema Camera using Raspberry Pi"
+    },
+    {
+     "slug": "nCine/nCine",
+     "estrellas": 1361,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-12",
+     "desc": "A cross-platform 2D game engine"
+    },
+    {
+     "slug": "cinemagoer/cinemagoer",
+     "estrellas": 1325,
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2026-11-29",
+     "desc": "Cinemagoer is a Python package useful to retrieve and manage the data of the IMDb (to which we are not affiliated in any way) movie database about mov"
+    },
+    {
+     "slug": "mlivesu/cinolib",
+     "estrellas": 1122,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-19",
+     "desc": "A generic programming header only C++ library for processing polygonal and polyhedral meshes"
+    },
+    {
+     "slug": "cinchrb/cinch",
+     "estrellas": 998,
+     "lic_api": "MIT",
+     "pushed_at": "2019-04-13",
+     "desc": "The IRC Bot Building Framework"
+    },
+    {
+     "slug": "Cinephage/Cinephage",
+     "estrellas": 994,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": "The AIO solution to your self hosted media gathering needs"
+    },
+    {
+     "slug": "liu-qingyuan/together-cinema",
+     "estrellas": 958,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-18",
+     "desc": "Together Cinema · 自托管的同步放映室，支持共享片库、弹幕和语音。"
+    },
+    {
+     "slug": "cinnyapp/cinny-desktop",
+     "estrellas": 905,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-28",
+     "desc": "Yet another matrix client for desktop"
+    },
+    {
+     "slug": "aaronoe/FlutterCinematic",
+     "estrellas": 897,
+     "lic_api": "MIT",
+     "pushed_at": "2020-10-01",
+     "desc": "Flutter clone of my \"Cinematic\" App"
+    },
+    {
+     "slug": "cinnabar-mc/cinnabar",
+     "estrellas": 838,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-29",
+     "desc": "Minecraft: Bedrock Edition, rebuilt from scratch in Rust. A fast, vanilla-accurate desktop client."
+    },
+    {
+     "slug": "eyeblech/cinecli",
+     "estrellas": 785,
+     "lic_api": "MIT",
+     "pushed_at": "2026-08-30",
+     "desc": "CineCLI is a cross-platform command-line movie browser built with Python."
+    },
+    {
+     "slug": "linuxmint/cinnamon-spices-applets",
+     "estrellas": 780,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Applets for the Cinnamon desktop"
+    },
+    {
+     "slug": "popopo-99/zy-cinematic-realism",
+     "estrellas": 759,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-22",
+     "desc": "Turn simple scene ideas into restrained, physically believable cinematic AIGC prompts."
+    },
+    {
+     "slug": "Unity-Technologies/com.unity.cinemachine",
+     "estrellas": 729,
+     "lic_api": null,
+     "pushed_at": "2026-12-17",
+     "desc": "Smart camera tools for passionate creators"
+    },
+    {
+     "slug": "CindyJS/CindyJS",
+     "estrellas": 727,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-10-14",
+     "desc": "A JavaScript framework for interactive (mathematical) content."
+    },
+    {
+     "slug": "yihao-meng/HoloCine",
+     "estrellas": 709,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2025-11-26",
+     "desc": "[CVPR 2026 Highlight] Official Implementations for Paper - HoloCine: Holistic Generation of Cinematic Multi-Shot Long Video Narratives"
+    },
+    {
+     "slug": "mehmetbarbosa/cinesamples-hollywoodwinds",
+     "estrellas": 700,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-29",
+     "desc": "Cinesamples Hollywoodwinds is an orchestral woodwind sample library that layers ensemble runs and sustains into film score arrangements on Windows."
+    },
+    {
+     "slug": "Sophiadong1993/cinesamples-cinestrings",
+     "estrellas": 698,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-29",
+     "desc": "Cinesamples Cinestrings is a sampled string orchestra library for film scoring that runs in Native Instruments Kontakt on Windows and macOS."
+    },
+    {
+     "slug": "Thompsonjessica1995/cinesamples-cinewinds",
+     "estrellas": 694,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-29",
+     "desc": "For film and game composers, Cinesamples Cinewinds is the sampled woodwind library that plays articulations through Native Instruments Kontakt on Wind"
+    }
+   ]
+  },
+  "GBFS": {
+   "error": null,
+   "total_count": 1321,
+   "fichas": [
+    {
+     "slug": "MobilityData/gbfs",
+     "estrellas": 934,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-17",
+     "desc": "Documentation for the General Bikeshare Feed Specification, a standardized data feed for shared mobility system availability.     Maintained by Mobili"
+    },
+    {
+     "slug": "motis-project/motis",
+     "estrellas": 666,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "multimodal routing, geocoding, and map tiles"
+    },
+    {
+     "slug": "zhaohaojie1998/Path-Planning",
+     "estrellas": 472,
+     "lic_api": null,
+     "pushed_at": "2023-08-02",
+     "desc": "路径规划算法，A*，A-star启发搜索，Hybrid-A*，混合A*算法，Dijkstra迪杰斯特拉算法，GBFS贪婪最佳优先搜索算法，DFS深度优先搜索，BFS广度优先搜索算法等，车辆路径规划算法，小黑子路径规划"
+    },
+    {
+     "slug": "transitland/transitland-atlas",
+     "estrellas": 204,
+     "lic_api": "CC-BY-4.0",
+     "pushed_at": "2026-12-29",
+     "desc": "an open directory of mobility feeds and operators — powers both Transitland v1 and v2"
+    },
+    {
+     "slug": "Sagisawa/GBF-Accelerator",
+     "estrellas": 82,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": "碧蓝幻想（GBF）本地静态资源缓存与代理转发工具"
+    },
+    {
+     "slug": "awayz/gbf-counter",
+     "estrellas": 73,
+     "lic_api": null,
+     "pushed_at": "2022-07-17",
+     "desc": "GBF 大巴、阿卡夏计数器"
+    },
+    {
+     "slug": "Masuzu/ZooeyBot",
+     "estrellas": 68,
+     "lic_api": null,
+     "pushed_at": "2020-05-25",
+     "desc": "Fully automated slime blasting, event and quest farming bot for GBF"
+    },
+    {
+     "slug": "mtransitapps/mtransit-for-android",
+     "estrellas": 45,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "MonTransit for Android"
+    },
+    {
+     "slug": "cascadiacollections/citibike",
+     "estrellas": 41,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "Node.js client for Citi Bike NYC's public GBFS feeds (station information and live availability)"
+    },
+    {
+     "slug": "MaxHalford/bike-sharing-history",
+     "estrellas": 41,
+     "lic_api": null,
+     "pushed_at": "2026-12-29",
+     "desc": "🚲 Git scraping for bike sharing APIs"
+    },
+    {
+     "slug": "MizaGBF/GBFAL",
+     "estrellas": 41,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "GBF Asset Lookup, an image viewer for Granblue Fantasy"
+    },
+    {
+     "slug": "simonpcouch/gbfs",
+     "estrellas": 37,
+     "lic_api": null,
+     "pushed_at": "2025-01-13",
+     "desc": "An R package to interface with bikeshare data!"
+    },
+    {
+     "slug": "MobilityData/mobility-feed-api",
+     "estrellas": 35,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-28",
+     "desc": "This repository contains the source code for the Mobility Database website and API. It powers the public platform where you can explore, share, and ac"
+    },
+    {
+     "slug": "MobilityData/gbfs-json-schema",
+     "estrellas": 33,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-17",
+     "desc": "JSON Schema for GBFS feeds, managed by MobilityData. The versions are organized by folders. CC BY 4.0 "
+    },
+    {
+     "slug": "Sagisawa/GBF-Accelerator-Browser",
+     "estrellas": 29,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": "碧蓝幻想（GBF）安全高性能桌面浏览器：内置 Go 内存/磁盘缓存与 HTTP/2 低延迟加速代理，集成书签、手势与多开等工具（Windows / macOS）。Secure, high-performance Granblue Fantasy browser with Go RAM/disk ca"
+    },
+    {
+     "slug": "hassanzadehmahdi/Romanian-problem-using-Astar-and-GBFS",
+     "estrellas": 28,
+     "lic_api": "MIT",
+     "pushed_at": "2023-01-09",
+     "desc": "Using A * search algorithm and GBFS search algorithm to solve the Romanian problem"
+    },
+    {
+     "slug": "Masuzu/SarasaBot",
+     "estrellas": 27,
+     "lic_api": null,
+     "pushed_at": "2020-04-17",
+     "desc": "A GBF bot for automated raid farming with scriptable behaviour"
+    },
+    {
+     "slug": "ckx000/GBF",
+     "estrellas": 25,
+     "lic_api": null,
+     "pushed_at": "2019-05-27",
+     "desc": "GBF脚本(战斗显血,一键复制房间id),本页面为线上主体,使用启动器来选择加载,f12代码方式并不是正确使用方法,启动器chrome扩展已编译打包,自行下载"
+    },
+    {
+     "slug": "MizaGBF/GBFAP",
+     "estrellas": 24,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "GBF Animation Player, an animation viewer for Granblue Fantasy characters"
+    },
+    {
+     "slug": "MobilityData/gbfs-validator",
+     "estrellas": 23,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-17",
+     "desc": "The canonical GBFS validator. Maintained by the GBFS community, facilitated by MobilityData."
+    },
+    {
+     "slug": "transitland/distributed-mobility-feed-registry",
+     "estrellas": 21,
+     "lic_api": null,
+     "pushed_at": "2026-12-17",
+     "desc": "a JSON-based data schema to catalog mobility/transit/transportation data feeds"
+    },
+    {
+     "slug": "rawlkian/grancypher-release",
+     "estrellas": 20,
+     "lic_api": null,
+     "pushed_at": "2026-12-29",
+     "desc": "GBF 独立游戏浏览器 - Grancypher 的发布仓库"
+    },
+    {
+     "slug": "ncclab-sustech/GBFs",
+     "estrellas": 14,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-04-10",
+     "desc": "Geometric Basis Functions (GBFs) - constrained EEG/MEG Source Imaging"
+    },
+    {
+     "slug": "Songyosk/GBFS4MPPML",
+     "estrellas": 13,
+     "lic_api": "MIT",
+     "pushed_at": "2024-02-29",
+     "desc": "Official implementation of \"Gradient Boosted and Statistical Feature Selection Pipeline for Materials Property Predictions\""
+    },
+    {
+     "slug": "vela-tools/cassiopeia",
+     "estrellas": 13,
+     "lic_api": "EUPL-1.2",
+     "pushed_at": "2026-12-28",
+     "desc": "Adaptive pipeline that maps any source to validated and standards-compliant NGSI-LD entities."
+    },
+    {
+     "slug": "mmaluy1993/-gfgb",
+     "estrellas": 12,
+     "lic_api": null,
+     "pushed_at": "2025-03-03",
+     "desc": "gbf"
+    },
+    {
+     "slug": "mmaluy1993/gfbgfb",
+     "estrellas": 12,
+     "lic_api": null,
+     "pushed_at": "2025-03-03",
+     "desc": "gbf"
+    },
+    {
+     "slug": "osvamsi/TurtleBot_PathPlanning",
+     "estrellas": 12,
+     "lic_api": null,
+     "pushed_at": "2019-02-20",
+     "desc": "Implementing  BFS, UCS, GBFS, and A* using  ROS/Gazebo platform and Evaluating the performance of these algorithms for the robot navigation problem wh"
+    },
+    {
+     "slug": "sargunv/mobility-data-kt",
+     "estrellas": 12,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-27",
+     "desc": "Kotlin Multiplatform utilities for working with open transportation data."
+    },
+    {
+     "slug": "gcaguilar/bizidashboard",
+     "estrellas": 12,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-28",
+     "desc": "Monitoring and data visualization dashboard for Zaragoza's Bizi bike-share system. 🚲📊"
+    }
+   ]
+  },
+  "NDC": {
+   "error": null,
+   "total_count": 3998,
+   "fichas": [
+    {
+     "slug": "pmem/ndctl",
+     "estrellas": 335,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-14",
+     "desc": "A \"device memory\" enabling project encompassing tools and libraries for CXL, NVDIMMs, DAX, memory tiering and other platform memory device topics."
+    },
+    {
+     "slug": "czq142857/NDC",
+     "estrellas": 284,
+     "lic_api": "MIT",
+     "pushed_at": "2022-08-25",
+     "desc": "PyTorch implementation of Neural Dual Contouring."
+    },
+    {
+     "slug": "loco-3d/ndcurves",
+     "estrellas": 191,
+     "lic_api": "BSD-2-Clause",
+     "pushed_at": "2026-12-05",
+     "desc": "Library for creating smooth cubic splines"
+    },
+    {
+     "slug": "SteveSandersonMS/presentation-2019-06-NDCOslo",
+     "estrellas": 158,
+     "lic_api": null,
+     "pushed_at": "2019-10-14",
+     "desc": "NDC Oslo 2019"
+    },
+    {
+     "slug": "DaoCloud/daochain",
+     "estrellas": 124,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2022-02-12",
+     "desc": "Docker image verification system based on Ethereum"
+    },
+    {
+     "slug": "timgabets/electron-atm",
+     "estrellas": 121,
+     "lic_api": "LGPL-2.1",
+     "pushed_at": "2020-10-06",
+     "desc": "A simple free open-source NDC ATM emulator, written on JavaScript, jQuery and Electron framework."
+    },
+    {
+     "slug": "ivanarh/ndcrash",
+     "estrellas": 111,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2020-01-01",
+     "desc": "A powerful crash reporting library for Android NDK. Don't forget to run git submodule update --init --recursive after checking out."
+    },
+    {
+     "slug": "fabkury/ndc_map",
+     "estrellas": 104,
+     "lic_api": null,
+     "pushed_at": "2025-11-24",
+     "desc": "Mapping U.S. FDA National Drug Codes (NDC) to Drug Classes and Codes"
+    },
+    {
+     "slug": "lqez/ndc13",
+     "estrellas": 76,
+     "lic_api": "MIT",
+     "pushed_at": "2013-04-24",
+     "desc": "A simple web service for developer conferences built on Django / Flat UI"
+    },
+    {
+     "slug": "calvin-zcx/ndcn",
+     "estrellas": 56,
+     "lic_api": null,
+     "pushed_at": "2020-09-24",
+     "desc": "Neural Dynamics on Complex Networks"
+    },
+    {
+     "slug": "lehoff/acquirex",
+     "estrellas": 55,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2015-06-19",
+     "desc": "Elixir implementation of the logic for the board game Acquire. Presented at NDC Oslo 2015 - see video:"
+    },
+    {
+     "slug": "DamianEdwards/NDCLondon2013",
+     "estrellas": 54,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2016-11-17",
+     "desc": "Demos from my talks at NDC London 2013"
+    },
+    {
+     "slug": "sunpy/ndcube",
+     "estrellas": 52,
+     "lic_api": "BSD-2-Clause",
+     "pushed_at": "2026-12-01",
+     "desc": "A base package for multi-dimensional contiguous and non-contiguous coordinate-aware arrays."
+    },
+    {
+     "slug": "TelivityAI/otaip",
+     "estrellas": 50,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Open Travel AI Platform — domain-specific AI agent orchestration for the travel industry"
+    },
+    {
+     "slug": "SteveSandersonMS/presentation-2020-01-NdcBlazorComponentLibraries",
+     "estrellas": 47,
+     "lic_api": null,
+     "pushed_at": "2020-02-05",
+     "desc": ""
+    },
+    {
+     "slug": "SteveSandersonMS/presentation-2020-01-NDCLondon",
+     "estrellas": 41,
+     "lic_api": null,
+     "pushed_at": "2020-01-26",
+     "desc": ""
+    },
+    {
+     "slug": "yantisj/ndcrawl",
+     "estrellas": 40,
+     "lic_api": "MIT",
+     "pushed_at": "2017-08-04",
+     "desc": "CDP/LLDP Network Discovery Crawler via Python/Netmiko"
+    },
+    {
+     "slug": "Jiawei-Yao0812/NDCScene",
+     "estrellas": 37,
+     "lic_api": null,
+     "pushed_at": "2023-12-05",
+     "desc": "Official implementation for the ICCV 2023 paper \"NDC-Scene: Boost Monocular 3D Semantic Scene Completion in Normalized Device Coordinates Space\""
+    },
+    {
+     "slug": "t-redactyl/can-you-trust-your-model",
+     "estrellas": 35,
+     "lic_api": null,
+     "pushed_at": "2025-11-11",
+     "desc": "Resources for my talk, \"Can you trust your (large language) model\", given as a keynote at NDC Porto 2024."
+    },
+    {
+     "slug": "zodiacon/ndcoslo2019",
+     "estrellas": 32,
+     "lic_api": "MIT",
+     "pushed_at": "2020-11-26",
+     "desc": "NDC Oslo 2019 slides and demos"
+    },
+    {
+     "slug": "bradwilson/ndc2012",
+     "estrellas": 31,
+     "lic_api": null,
+     "pushed_at": "2012-06-07",
+     "desc": "Demo code for NDC Oslo 2012"
+    },
+    {
+     "slug": "davidfowl/Core3HiddenGems",
+     "estrellas": 31,
+     "lic_api": null,
+     "pushed_at": "2019-06-20",
+     "desc": "Demos for the NDC Oslo 2019 Talk "
+    },
+    {
+     "slug": "IvanGCh/NDCP",
+     "estrellas": 30,
+     "lic_api": null,
+     "pushed_at": "2019-07-29",
+     "desc": "Noisy Dispersion Curve Picking"
+    },
+    {
+     "slug": "hasura/ndc-postgres",
+     "estrellas": 30,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-20",
+     "desc": "Hasura v3 Data Connector for PostgreSQL"
+    },
+    {
+     "slug": "kennethlynne/ndcvideos.com",
+     "estrellas": 30,
+     "lic_api": null,
+     "pushed_at": "2015-05-18",
+     "desc": "The official NDC conference video archive front-end "
+    },
+    {
+     "slug": "hasura/ndc-spec",
+     "estrellas": 29,
+     "lic_api": null,
+     "pushed_at": "2026-11-04",
+     "desc": "NDC Specification and Reference Implementation"
+    },
+    {
+     "slug": "hasura/ndc-hub",
+     "estrellas": 28,
+     "lic_api": null,
+     "pushed_at": "2026-12-24",
+     "desc": ""
+    },
+    {
+     "slug": "devinjeon/NDC19",
+     "estrellas": 28,
+     "lic_api": null,
+     "pushed_at": "2019-04-30",
+     "desc": "발표 자료 - [NDC19] 좋은 로그란 무엇인가? - 좋은 로그를 위해 고려해야 할 것들"
+    },
+    {
+     "slug": "sublee/ndc16-durango-server-architecture-vol2",
+     "estrellas": 27,
+     "lic_api": null,
+     "pushed_at": "2016-05-02",
+     "desc": "NDC16 <야생의 땅: 듀랑고> 서버 아키텍처 Vol. 2"
+    },
+    {
+     "slug": "fabkury/n2c",
+     "estrellas": 27,
+     "lic_api": "MIT",
+     "pushed_at": "2026-02-04",
+     "desc": "Maps NDCs to drug classes"
+    }
+   ]
+  },
+  "NeTEx": {
+   "error": null,
+   "total_count": 883,
+   "fichas": [
+    {
+     "slug": "Pennyw0rth/NetExec",
+     "estrellas": 6177,
+     "lic_api": "BSD-2-Clause",
+     "pushed_at": "2026-12-28",
+     "desc": "The Network Execution Tool"
+    },
+    {
+     "slug": "motis-project/motis",
+     "estrellas": 666,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "multimodal routing, geocoding, and map tiles"
+    },
+    {
+     "slug": "Pennyw0rth/NetExec-Lab",
+     "estrellas": 549,
+     "lic_api": null,
+     "pushed_at": "2026-10-28",
+     "desc": "Lab used for workshop and CTF"
+    },
+    {
+     "slug": "rodneyviana/netext",
+     "estrellas": 256,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-16",
+     "desc": "WinDbg extension for data mining managed heap. It also includes commands to list http request, wcf services, WIF tokens among others"
+    },
+    {
+     "slug": "seriotonctf/NetExec-Cheatsheet",
+     "estrellas": 242,
+     "lic_api": null,
+     "pushed_at": "2026-11-25",
+     "desc": "A cheatsheet for NetExec"
+    },
+    {
+     "slug": "TransmodelEcosystem/NeTEx",
+     "estrellas": 146,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": "NeTEx (Network Timetable Exchange) - CEN/TS 16614 series dedicated to the exchange of Public transport static data"
+    },
+    {
+     "slug": "mpgn/NetExec-mcp",
+     "estrellas": 127,
+     "lic_api": "BSD-2-Clause",
+     "pushed_at": "2026-12-20",
+     "desc": "NetExec MCP"
+    },
+    {
+     "slug": "Pennyw0rth/NetExec-Wiki",
+     "estrellas": 81,
+     "lic_api": null,
+     "pushed_at": "2026-12-25",
+     "desc": "This is the repository which is synced to the gitbook wiki at https://www.netexec.wiki/"
+    },
+    {
+     "slug": "mahrz24/netext",
+     "estrellas": 80,
+     "lic_api": "MIT",
+     "pushed_at": "2026-06-12",
+     "desc": "Netext is a graph (network) rendering library for the terminal."
+    },
+    {
+     "slug": "hove-io/transit_model",
+     "estrellas": 74,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-28",
+     "desc": "Managing transit data with Rust"
+    },
+    {
+     "slug": "keonhacaiinfo/SonicWall-NetExtender-Setup-Guide",
+     "estrellas": 70,
+     "lic_api": null,
+     "pushed_at": "2026-12-29",
+     "desc": "SonicWall NetExtender VPN Client 2026 Setup Guide for Windows 11 and 10"
+    },
+    {
+     "slug": "mrdoob/netex",
+     "estrellas": 61,
+     "lic_api": "MIT",
+     "pushed_at": "2026-07-06",
+     "desc": "A minimal Android browser with a built-in devtools panel."
+    },
+    {
+     "slug": "public-transport/european-transport-feeds",
+     "estrellas": 60,
+     "lic_api": null,
+     "pushed_at": "2023-11-09",
+     "desc": "Source code of the \"list of european transport feeds\" website."
+    },
+    {
+     "slug": "dbinfrago/openstation-docs",
+     "estrellas": 40,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-11-30",
+     "desc": "Documentation for DB InfraGO's OpenStation API."
+    },
+    {
+     "slug": "BlWasp/NetExec-Cheatsheet",
+     "estrellas": 36,
+     "lic_api": "MIT",
+     "pushed_at": "2024-05-02",
+     "desc": "A little cheatsheet for NetExec"
+    },
+    {
+     "slug": "firebug/netexport",
+     "estrellas": 34,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2015-09-03",
+     "desc": "Firebug extension - export data from the Net panel"
+    },
+    {
+     "slug": "sabber-slt/NetExtract",
+     "estrellas": 31,
+     "lic_api": "MIT",
+     "pushed_at": "2024-08-18",
+     "desc": "NetExtract: Efficiently extract core content from any webpage and convert it to clean, LLM-optimized Markdown with a simple API."
+    },
+    {
+     "slug": "etalab/transport-profil-netex-fr",
+     "estrellas": 27,
+     "lic_api": null,
+     "pushed_at": "2026-12-24",
+     "desc": "Le contenu des normes des données de transport présentes sur le site https://normes.transport.data.gouv.fr."
+    },
+    {
+     "slug": "entur/tiamat",
+     "estrellas": 26,
+     "lic_api": "EUPL-1.2",
+     "pushed_at": "2026-12-28",
+     "desc": "Module also known as the backend for Stop Place Register (\"nasjonalt stoppestedregister - nsr\")"
+    },
+    {
+     "slug": "entur/netex-java-model",
+     "estrellas": 21,
+     "lic_api": "EUPL-1.2",
+     "pushed_at": "2026-12-28",
+     "desc": "Java JAXB binding classes for NeTEx xsd schema"
+    },
+    {
+     "slug": "TechnoFlux/auto-ad-recon-netexec",
+     "estrellas": 20,
+     "lic_api": null,
+     "pushed_at": "2026-08-08",
+     "desc": "Comprehensive Active Directory Enumeration tool using Netexec"
+    },
+    {
+     "slug": "entur/profile-examples",
+     "estrellas": 18,
+     "lic_api": "CC-BY-4.0",
+     "pushed_at": "2026-12-22",
+     "desc": "XML files exemplifying the Nordic NeTEx and SIRI profile"
+    },
+    {
+     "slug": "enroute-mobi/chouette-core",
+     "estrellas": 18,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-04",
+     "desc": "Chouette manage transport static data"
+    },
+    {
+     "slug": "halilkirazkaya/netexec-automator-beta",
+     "estrellas": 17,
+     "lic_api": "MIT",
+     "pushed_at": "2026-03-10",
+     "desc": "Blast credentials across all 10 NetExec protocols in parallel — live hits, auto-skip timeouts, clean summaries. Built for fast iterative pentesting."
+    },
+    {
+     "slug": "Get-ADPen/NetExec",
+     "estrellas": 17,
+     "lic_api": "BSD-2-Clause",
+     "pushed_at": "2024-09-23",
+     "desc": "Network Execution Tool"
+    },
+    {
+     "slug": "zingerw1/netexecsprayer",
+     "estrellas": 17,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-14",
+     "desc": "A multi-protocol password sprayer"
+    },
+    {
+     "slug": "entur/netex-gtfs-converter-java",
+     "estrellas": 13,
+     "lic_api": "EUPL-1.2",
+     "pushed_at": "2026-12-28",
+     "desc": "Convert a NeTEx dataset into a GTFS dataset"
+    },
+    {
+     "slug": "oeg-upm/transmodel-ontology",
+     "estrellas": 13,
+     "lic_api": null,
+     "pushed_at": "2021-02-17",
+     "desc": "A repository to work on the transmodel ontology that provides support to the NeTEx model"
+    },
+    {
+     "slug": "TransmodelEcosystem/NeTEx-Profile-EPIP",
+     "estrellas": 12,
+     "lic_api": null,
+     "pushed_at": "2026-05-03",
+     "desc": "XSD to valide EPIP file based on NeTEx v1.3.1"
+    },
+    {
+     "slug": "moerketh/sliver-netexec-module",
+     "estrellas": 12,
+     "lic_api": null,
+     "pushed_at": "2026-11-03",
+     "desc": "A Sliver C2 module for NetExec"
+    }
+   ]
+  },
+  "TransXChange": {
+   "error": null,
+   "total_count": 28,
+   "fichas": [
+    {
+     "slug": "bustimes/bustimes.org",
+     "estrellas": 149,
+     "lic_api": "MPL-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Every bus stop, route and timetable, using (Geo)Django and things"
+    },
+    {
+     "slug": "itsleeds/UK2GTFS",
+     "estrellas": 61,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Convert UK transport data (TransXchange / ATOC CIF) to GTFS format in R"
+    },
+    {
+     "slug": "planarnetwork/transxchange2gtfs",
+     "estrellas": 30,
+     "lic_api": null,
+     "pushed_at": "2026-10-01",
+     "desc": "tool to convert transxchange data into a GTFS feed"
+    },
+    {
+     "slug": "danbillingsley/TransXChange2GTFS",
+     "estrellas": 21,
+     "lic_api": null,
+     "pushed_at": "2022-02-17",
+     "desc": "TransXChange to GTFS translator"
+    },
+    {
+     "slug": "HTenkanen/transx2gtfs",
+     "estrellas": 13,
+     "lic_api": "MIT",
+     "pushed_at": "2026-08-27",
+     "desc": "A Python library to convert transit data from TransXchange into GTFS -format."
+    },
+    {
+     "slug": "swlines/TransXChange-Reader",
+     "estrellas": 5,
+     "lic_api": null,
+     "pushed_at": "2012-05-01",
+     "desc": "Parses TNDS files into a database format similar to CIFReader"
+    },
+    {
+     "slug": "bustimes/transxchange-parser",
+     "estrellas": 5,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-21",
+     "desc": ""
+    },
+    {
+     "slug": "bristol-bus-bot/bristolbusbot",
+     "estrellas": 5,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-28",
+     "desc": "Open-source Bristol bus tracking, punctuality auditing and Bluesky commentary, powered by UK government transport data and self-hosted on a Raspberry "
+    },
+    {
+     "slug": "ciaranmccormick/pytxc",
+     "estrellas": 4,
+     "lic_api": null,
+     "pushed_at": "2023-08-02",
+     "desc": "Python classes for TransXChange"
+    },
+    {
+     "slug": "Transporter-Project/transxchange-to-gtfs",
+     "estrellas": 3,
+     "lic_api": "MIT",
+     "pushed_at": "2015-02-15",
+     "desc": "Converts TransXChange XML files to GTFS CSV files."
+    },
+    {
+     "slug": "ruaridhw/london-tube",
+     "estrellas": 2,
+     "lic_api": "MIT",
+     "pushed_at": "2018-01-16",
+     "desc": "Visualising Transport for London timetables 🚌 🚇"
+    },
+    {
+     "slug": "ciaranmccormick/transidate",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2023-11-29",
+     "desc": "A command line tool and library for validating TransXChange and NeTEx XML and Zip files"
+    },
+    {
+     "slug": "schurch/ferry-timetable-parser",
+     "estrellas": 1,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2020-04-09",
+     "desc": "UK TransXChange parser for ferry app to extract timetable information."
+    },
+    {
+     "slug": "sitistas/bus_arrivals_application",
+     "estrellas": 1,
+     "lic_api": "MIT",
+     "pushed_at": "2023-07-05",
+     "desc": "Πρότζεκτ στα πλαίσια του μαθήματος \"Προηγμένες Τεχνικές Προγραμματισμού\""
+    },
+    {
+     "slug": "stev-0/TransXChange2GTFS",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2016-07-05",
+     "desc": "TransXChange to GTFS converter"
+    },
+    {
+     "slug": "Hillbert/transxchangeR",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2017-05-12",
+     "desc": "Basic functionality for dealing with transxchange data in R"
+    },
+    {
+     "slug": "georgejkaye/transxchange",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-02-20",
+     "desc": "Library to work with TransXChange files"
+    },
+    {
+     "slug": "mem48/TransXchangeExamples",
+     "estrellas": 0,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2020-05-08",
+     "desc": "Examples of intresting TransXchagne file, for testing converted"
+    },
+    {
+     "slug": "aclong/download-transxchange-data",
+     "estrellas": 0,
+     "lic_api": "MIT",
+     "pushed_at": "2020-06-02",
+     "desc": "Download data from Traveline using ftp. Need to sign up for a traveline account for the username and password."
+    },
+    {
+     "slug": "pichustan3003/TransXchange-Parser",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-08-17",
+     "desc": "I hate the UK gov standards"
+    },
+    {
+     "slug": "vbfg1973/TransXChange-AnimatedTimetables",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2019-11-03",
+     "desc": ""
+    },
+    {
+     "slug": "JakeDickson/bodsParser",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2022-08-21",
+     "desc": "Basic XML Parser for TransXChange formats"
+    },
+    {
+     "slug": "SmartCambridge/operating_profile",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2017-11-02",
+     "desc": "Python tool for parsing and representing a TransXchange 'operating profile'"
+    },
+    {
+     "slug": "aclong/docker_for_transx_to_gtfs_conversion",
+     "estrellas": 0,
+     "lic_api": "MIT",
+     "pushed_at": "2023-02-07",
+     "desc": "Minimum necessary docker for converting transxchange data to GTFS format"
+    },
+    {
+     "slug": "RhinogStudio/txc-suite",
+     "estrellas": 0,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-22",
+     "desc": "Free browser-based tools for viewing, validating and updating TransXChange timetable files"
+    },
+    {
+     "slug": "aclong/transx_to_linebyline",
+     "estrellas": 0,
+     "lic_api": "MIT",
+     "pushed_at": "2021-04-28",
+     "desc": "convert transxchange timetable data to line by line format for simulating individual service locations"
+    },
+    {
+     "slug": "smalltown2kt/dft_bods_timetablexml",
+     "estrellas": 0,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-04-22",
+     "desc": "Python tool for geoprocessing DfT TransXChange BODS open data at https://data.bus-data.dft.gov.uk/"
+    },
+    {
+     "slug": "chilapilli/bussin",
+     "estrellas": 0,
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-30",
+     "desc": "iOS app for live UK bus tracking and timetables. SwiftUI frontend, Flask + MySQL backend, built on national open transport data. A-Level Computer Scie"
+    }
+   ]
+  }
+ }
+}

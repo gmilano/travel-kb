@@ -1,0 +1,30 @@
+{
+ "fallos": [],
+ "avisos": [],
+ "lineas_mas": 864,
+ "lineas_menos": 0,
+ "urls_nuevas": [
+  "aclong/download-transxchange-data",
+  "aclong/transx_to_linebyline",
+  "amadeusitgroup/edison",
+  "andya901/generic-ota-hotel-api-service",
+  "api-evangelist/opentravel-alliance",
+  "bustimes/transxchange-parser",
+  "ciaranmccormick/transidate",
+  "davispeixoto/php-ota",
+  "edifabric/edifabric-examples-edifact",
+  "iamwarlock/opentravel-crm",
+  "izittmarvin/opentravelqa",
+  "marcplouhinec/opentravelmate",
+  "mentzschweiz/ojp-osdm-calculator",
+  "mihira/opentravel-xml-api",
+  "mtransitapps/mtransit-for-android",
+  "opentravel/ota-publication-site",
+  "price-win/pricewin-skills-hub",
+  "rhinogstudio/txc-suite",
+  "smalltown2kt/dft_bods_timetablexml",
+  "unioninternationalcheminsdefer/osdm-converter",
+  "unioninternationalcheminsdefer/osdm-testing"
+ ],
+ "ruido": 53
+}
