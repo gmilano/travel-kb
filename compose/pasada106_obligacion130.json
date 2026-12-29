@@ -1,0 +1,139 @@
+{
+ "A_etiqueta_CC": {
+  "lineas": 800,
+  "slugs_distintos": 77,
+  "por_fichero": {
+   "agents/top.md": {
+    "lineas_CC": 55,
+    "slugs_en_esas_lineas": 28
+   },
+   "agents/trending.md": {
+    "lineas_CC": 36,
+    "slugs_en_esas_lineas": 11
+   },
+   "repos/foundations.md": {
+    "lineas_CC": 164,
+    "slugs_en_esas_lineas": 54
+   },
+   "repos/trending.md": {
+    "lineas_CC": 111,
+    "slugs_en_esas_lineas": 24
+   },
+   "verticals/solutions.md": {
+    "lineas_CC": 48,
+    "slugs_en_esas_lineas": 13
+   },
+   "intel/market.md": {
+    "lineas_CC": 92,
+    "slugs_en_esas_lineas": 8
+   },
+   "intel/trends.md": {
+    "lineas_CC": 174,
+    "slugs_en_esas_lineas": 13
+   },
+   "compose/patterns.md": {
+    "lineas_CC": 120,
+    "slugs_en_esas_lineas": 19
+   }
+  },
+  "cota_publicada_105-D4": ">= 25 slugs en lineas con etiqueta CC"
+ },
+ "B_denominador_824": {
+  "ocurrencias": 1063,
+  "distintos": 869,
+  "lineas_pipe": 2098,
+  "filas_tabla": 824,
+  "cifra_heredada_1012": "NO COINCIDE CON NINGUNA",
+  "🔴 el artefacto NO guarda items": "guarda cifras; |B| leido de el = 0. B se re-deriva del fichero vivo.",
+  "|B| leido del artefacto": 0,
+  "|B| RE-DERIVADO del fichero vivo": 824
+ },
+ "C_eje_artefacto": {
+  "105-P4a": {
+   "bar": "0",
+   "medido": 0,
+   "estado": "ACIERTO",
+   "nota": "las 4 consultas REGIONALES no devolvieron NI UN repositorio: solo prensa sectorial. Cero por CONSTRUCCION del canal, declarado."
+  },
+  "105-P4b": {
+   "bar": "0",
+   "medido": 0,
+   "nuevos": 0,
+   "estado": "ACIERTO",
+   "candidatos_evaluados": 12
+  },
+  "105-P4c": {
+   "bar": ">= 11",
+   "medido": 86,
+   "estado": "ACIERTO",
+   "por_aguja": 4,
+   "detalle": 86,
+   "agujas": 4
+  }
+ },
+ "controles": {
+  "positivo": {
+   "pareja": "CTRL+ A ∩ CTRL+ A∪{x}",
+   "|A|": 77,
+   "|B|": 78,
+   "interseccion": 77,
+   "jaccard": 0.9872,
+   "DISJUNTOS": false,
+   "ejemplos": [
+    "0lucamarangon-qhse/green-claims-it",
+    "ApertureLabsLtd/RFIDler",
+    "CMSgov/hospital-price-transparency",
+    "CMSgov/hpt-validator",
+    "CMSgov/hpt-validator-cli"
+   ]
+  },
+  "negativo": {
+   "pareja": "CTRL- {a/b} ∩ CTRL- {c/d}",
+   "|A|": 1,
+   "|B|": 1,
+   "interseccion": 0,
+   "jaccard": 0.0,
+   "DISJUNTOS": true,
+   "ejemplos": []
+  }
+ },
+ "solapamiento": [
+  {
+   "pareja": "A_CC ∩ B_824",
+   "|A|": 77,
+   "|B|": 824,
+   "interseccion": 57,
+   "jaccard": 0.0675,
+   "DISJUNTOS": false,
+   "ejemplos": [
+    "ApertureLabsLtd/RFIDler",
+    "CMSgov/hospital-price-transparency",
+    "CMSgov/hpt-validator",
+    "CMSgov/hpt-validator-cli",
+    "HL7/davinci-pas"
+   ],
+   "VEREDICTO_LEGIBLE": true
+  },
+  {
+   "pareja": "A_CC ∩ C_86",
+   "|A|": 77,
+   "|B|": 86,
+   "interseccion": 0,
+   "jaccard": 0.0,
+   "DISJUNTOS": true,
+   "ejemplos": [],
+   "VEREDICTO_LEGIBLE": true
+  },
+  {
+   "pareja": "B_824 ∩ C_86",
+   "|A|": 824,
+   "|B|": 86,
+   "interseccion": 0,
+   "jaccard": 0.0,
+   "DISJUNTOS": true,
+   "ejemplos": [],
+   "VEREDICTO_LEGIBLE": true
+  }
+ ],
+ "LIMITE": "Se leyeron TAMANYOS y SOLAPES. Ninguna etiqueta por item, ninguna familia de licencia y ningun veredicto de dominio se leyo antes del sello."
+}
