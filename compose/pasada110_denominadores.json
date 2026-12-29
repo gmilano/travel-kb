@@ -1,0 +1,213 @@
+{
+ "110-P4a": {
+  "artefacto": [
+   {
+    "nombre": "cotas de FILA de las 104-108",
+    "sellado": 18,
+    "rederivado": 18,
+    "filtro": "es_fila AND es_tasa (🔴 `110-D1`: NO `es_fila` solo, que da 78)",
+    "cuadra": true
+   },
+   {
+    "nombre": "ids sellados en las 100-108",
+    "sellado": 131,
+    "rederivado": 131,
+    "filtro": "todo id censado",
+    "cuadra": true
+   },
+   {
+    "nombre": "negativos de `SIRI-29`",
+    "sellado": 29,
+    "rederivado": 29,
+    "filtro": "oro == False",
+    "cuadra": true
+   },
+   {
+    "nombre": "estrato DIFICIL de `SIRI-29`",
+    "sellado": 11,
+    "rederivado": 11,
+    "filtro": "comparte >= 1 token con VOCAB_PLANO",
+    "cuadra": true
+   },
+   {
+    "nombre": "positivos del oro ciego",
+    "sellado": 55,
+    "rederivado": 55,
+    "filtro": "slug sin `api-evangelist/`",
+    "cuadra": true
+   }
+  ],
+  "difieren": [],
+  "bar": 0,
+  "veredicto": "ACIERTO"
+ },
+ "control_filtro_corpus": {
+  "traza_dos_puntos": {
+   "108_sello": 1710,
+   "108_contenido": 1712
+  },
+  "esperado": [
+   1710,
+   1712
+  ],
+  "reproduce": true,
+  "procedencia_filtro": "ast de compose/pasada108_locus7.py: 7/44 nodos"
+ },
+ "traza_corpus": [
+  {
+   "hito": "sello de la 108",
+   "sha": "e1a28bd",
+   "celdas": 1710
+  },
+  {
+   "hito": "contenido de la 108",
+   "sha": "be71374",
+   "celdas": 1712
+  },
+  {
+   "hito": "sello de la 109",
+   "sha": "dd73ef6",
+   "celdas": 1712
+  },
+  {
+   "hito": "contenido de la 109",
+   "sha": "6a6b94e",
+   "celdas": 1727
+  },
+  {
+   "hito": "marcador de la 109",
+   "sha": "6e89e13",
+   "celdas": 1727
+  },
+  {
+   "hito": "HEAD (sello de la 110)",
+   "sha": "HEAD",
+   "celdas": 1727
+  }
+ ],
+ "110-D5b_la_109_publico_el_valor_de_su_sello": {
+  "sello_109": 1712,
+  "contenido_109": 1727,
+  "etiqueta_publicada": "HEAD",
+  "real_en_HEAD": 1727
+ },
+ "110-P4b": {
+  "sellado": 1712,
+  "rederivado_HEAD": 1727,
+  "veredicto": "ACIERTO"
+ },
+ "110-P4c": {
+  "cambios": 6,
+  "medibles": 7,
+  "de": 9,
+  "bar": 3,
+  "veredicto": "ACIERTO",
+  "lista": [
+   {
+    "pasada": 100,
+    "cambio": 1
+   },
+   {
+    "pasada": 101,
+    "cambio": 8
+   },
+   {
+    "pasada": 104,
+    "cambio": 23
+   },
+   {
+    "pasada": 105,
+    "cambio": 12
+   },
+   {
+    "pasada": 107,
+    "cambio": 7
+   },
+   {
+    "pasada": 108,
+    "cambio": 2
+   }
+  ]
+ },
+ "110-P4d": {
+  "todos_aumento": true,
+  "veredicto": "ACIERTO"
+ },
+ "filas": [
+  {
+   "pasada": 100,
+   "sello": "c393d21b8a2c04014d3b57b860420a6d55a45e22",
+   "contenido": "bdd5b7ae9eaa076533d4dd87d5aabe130d1d22ff",
+   "medible": true,
+   "celdas_sello": 1629,
+   "celdas_contenido": 1630,
+   "cambio": 1
+  },
+  {
+   "pasada": 101,
+   "sello": "7979f10b04da49e15b5b34b70631dd256b401af3",
+   "contenido": "f8483f2d9765a1700e71f75c652568f378d7bcaa",
+   "medible": true,
+   "celdas_sello": 1630,
+   "celdas_contenido": 1638,
+   "cambio": 8
+  },
+  {
+   "pasada": 102,
+   "sello": "edee562d74d0022b3a3d664b465e723dce1fe61b",
+   "contenido": "ae6f476e092d4087883dc7267e5d86662ce05df4",
+   "medible": true,
+   "celdas_sello": 1638,
+   "celdas_contenido": 1638,
+   "cambio": 0
+  },
+  {
+   "pasada": 103,
+   "sello": null,
+   "contenido": "6e3f99939499f228f9e53ff5ce632efc6c0d928c",
+   "medible": false
+  },
+  {
+   "pasada": 104,
+   "sello": "1c91dc059276e7747cd4f8d618436c3a2e26b9ff",
+   "contenido": "5e684294b7aaee507caaa533b512fb8eae5cbf14",
+   "medible": true,
+   "celdas_sello": 1653,
+   "celdas_contenido": 1676,
+   "cambio": 23
+  },
+  {
+   "pasada": 105,
+   "sello": "cf5dbd0d14797ebc334f81a105dc46fd0736b4bc",
+   "contenido": "cbb3be9537de16aac06e9e3c721bf326bd89adf5",
+   "medible": true,
+   "celdas_sello": 1676,
+   "celdas_contenido": 1688,
+   "cambio": 12
+  },
+  {
+   "pasada": 106,
+   "sello": null,
+   "contenido": "ed24fc0c20cbaa784d5f5a2d325825a701c01089",
+   "medible": false
+  },
+  {
+   "pasada": 107,
+   "sello": "0b01557b6ddb409010006d1bba8254478e84f129",
+   "contenido": "d085b9732f012bfae09082ab0338301ddfaae8a5",
+   "medible": true,
+   "celdas_sello": 1703,
+   "celdas_contenido": 1710,
+   "cambio": 7
+  },
+  {
+   "pasada": 108,
+   "sello": "e1a28bdd9c91a3dd642b75d74c16e4c47d236dfd",
+   "contenido": "be7137432b9fa8a582551434e41ad49714227d84",
+   "medible": true,
+   "celdas_sello": 1710,
+   "celdas_contenido": 1712,
+   "cambio": 2
+  }
+ ]
+}

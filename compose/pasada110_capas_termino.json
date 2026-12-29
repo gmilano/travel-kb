@@ -1,0 +1,1004 @@
+{
+ "procedencia": "extraido por `ast` de pasada106_capas.py: 4 nodos de 75 de nivel superior; 6 capas, 128 terminos",
+ "denominadores_rederivados": {
+  "negativos": 29,
+  "positivos_siri": 1,
+  "terminos_CAPAS": 128,
+  "terminos_distintos": 128,
+  "estrato_dificil": 11,
+  "oro_ciego": 58,
+  "positivos_oro": 55
+ },
+ "110-P3a": {
+  "cortos": 39,
+  "denominador": 128,
+  "fraccion": 0.3046875,
+  "bar": 0.15,
+  "veredicto": "ACIERTO",
+  "lista": [
+   "3ds",
+   "adyen",
+   "aztec",
+   "bcbp",
+   "bsp",
+   "crs",
+   "datex",
+   "dtc",
+   "emrtd",
+   "evisa",
+   "gbfs",
+   "gdal",
+   "gds",
+   "gis",
+   "gtfs",
+   "h3",
+   "iata",
+   "mews",
+   "motis",
+   "mrz",
+   "ndc",
+   "netex",
+   "osm",
+   "osrm",
+   "ota",
+   "otp",
+   "pci",
+   "pix",
+   "pms",
+   "proj4",
+   "psp",
+   "rms",
+   "sabre",
+   "sca",
+   "siri",
+   "tile",
+   "tiles",
+   "trias",
+   "visa"
+  ]
+ },
+ "110-P3b": {
+  "fp_base": 11,
+  "mejor_termino": "siri",
+  "fp_tras_quitar": 0,
+  "denominador": 11,
+  "bar": 2,
+  "veredicto": "ACIERTO"
+ },
+ "110-P3c": {
+  "fn_base": 9,
+  "fn_tras_quitar": 9,
+  "denominador": 55,
+  "veredicto": "ACIERTO"
+ },
+ "110-P3d": {
+  "presentes": [
+   "siri",
+   "otp",
+   "h3",
+   "trias",
+   "crs",
+   "rms",
+   "ota",
+   "pms",
+   "gds",
+   "visa"
+  ],
+  "ausentes": [],
+  "bar": 7,
+  "veredicto": "REFUTADA"
+ },
+ "disparo_por_termino": {
+  "siri": [
+   "Yue-Yang/ChatGPT-Siri",
+   "SirilLM/siri-llm",
+   "plamoni/SiriProxy",
+   "yushu-ing/MacOverseas",
+   "kopiro/siriwave",
+   "Daiyimo/Access-chatGPT-in-Siri",
+   "sdkcarlos/artyom.js",
+   "stefanceriu/SCSiriWaveformView",
+   "kevinzhow/Waver",
+   "alexander-akhmetov/python-shortcuts",
+   "applidium/Cracking-Siri"
+  ]
+ },
+ "tabla_dos_direcciones": [
+  {
+   "termino": "siri",
+   "fp_dificil": 0,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": true,
+   "sube_fn": false
+  },
+  {
+   "termino": "3-d secure",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "3ds",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "acquirer",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "adyen",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "amadeus",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "apaleo",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "arc settlement",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "availability",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "aztec",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "barcode",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "basemap",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "bcbp",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "boarding pass",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "booking engine",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "bsp",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "central reservation",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "channel manager",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "chargeback",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "cloudbeds",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "contraction hierarch",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "credential",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "crs",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "datex",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "digital travel credential",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "dijkstra",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "doc 9303",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "double-entry",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "dtc",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "e-visa",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "emrtd",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "evisa",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "feed validator",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "galileo",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "gbfs",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "gdal",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "gds",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "geocod",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "geocoder",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "geohash",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "geojson",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "gis",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "graphhopper",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "gtfs",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "gtfs-rt",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "h3",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "hotelier",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "hotelkey",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "iata",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "icao 9303",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "inventory distribution",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "iso 20022",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "iso20022",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "isochrone",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "journey planner",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "ledger",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "matrix api",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "mbtiles",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "merchant of record",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "mews",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "mobilitydata",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "motis",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "mrz",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "multimodal",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "navigation",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "ndc",
+   "fp_dificil": 11,
+   "fn_55": 10,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": true
+  },
+  {
+   "termino": "netex",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "nfc passport",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "nominatim",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "open banking",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "openstreetmap",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "opentripplanner",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "opera pms",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "osm",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "osrm",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "ota",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "otp",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "otp graph",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "overpass",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "passport",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "payment",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "pci",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "pci-dss",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "pdf417",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "pelias",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "pgrouting",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "photon",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "pix",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "pkpass",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "pms",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "pmtiles",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "postgis",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "proj4",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "property management system",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "psp",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "qr code",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "raptor",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "rate plan",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "realtime feed",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "refund",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "revenue management",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "reverse geocoding",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "rms",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "route planner",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "router",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "routing",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "sabre",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "sca",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "shapefile",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "spatial",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "stripe",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "tile",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "tiles",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "tileserver",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "tokenization",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "transitland",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "transmodel",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "transxchange",
+   "fp_dificil": 11,
+   "fn_55": 23,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": true
+  },
+  {
+   "termino": "travelport",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "trias",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "trip update",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "turn-by-turn",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "valhalla",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "vehicle position",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "verifiable credential",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "visa",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "wallet",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  },
+  {
+   "termino": "wayfinding",
+   "fp_dificil": 11,
+   "fn_55": 9,
+   "baja_fp_a_2_o_menos": false,
+   "sube_fn": false
+  }
+ ]
+}

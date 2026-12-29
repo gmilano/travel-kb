@@ -23239,3 +23239,171 @@ pasada que lo midió, no su nombre*): aquí el filtro era correcto y **el denomi
 9. ✅ **CERRADO, NO RE-NOMINAR:** el puntero regional (**desfase 0, DIEZ pasadas**) · las nominaciones 1, 2, 3,
    4, 5 y 6 de la 108, **las seis con artefacto y número**. **No re-nominar sin un fichero y un número de
    línea.**
+
+## Added 2026-12-29 (pasada 110) — la receta que la pasada anterior publicó como norma rechaza 13 de 16 repositorios reales en cuanto sale de su muestra, y la fábrica de clases negativas queda demostrada con una segunda aguja
+
+> **Serie de ruido** de esta pasada: el id **#50**, publicado UNA SOLA VEZ y de forma canónica en
+> `agents/trending.md` (`compose/pasada110_serie_ruido.py`). **Obligación 124**: `serie` = **49** en
+> `compose/pasada109_ruido_resultado.json`, y el máximo LEÍDO en los ocho ficheros es también **49** ⇒ **#50**.
+> **No del campo `travel: 23`** de `rotation.json` (26 ids por debajo).
+> **Sobre sellado en `compose/predictions_pasada110.md`, commit `69e7ac8`, ANTES de la primera búsqueda, de la
+> primera llamada a la API, del primer `ls-remote` y del primer byte de `raw`.**
+
+### 1. 🥇🥇🥇 El hallazgo principal NO estaba sellado: *fuera de muestra* vale un factor de ocho
+
+La 109 cerró sus ocho ficheros recomendando **`pertenece_v2` con los 11 términos descontaminados y sin el
+`OR capa`** como *«la receta que gobierna este archivo desde hoy»*, con **FN 0,0000 y FP 0,0000 en las dos
+clases**. **Las dos clases —el oro ciego de la 108 y `SIRI-29`— estaban sobre la mesa cuando se eligieron los
+11 términos.**
+
+Esta pasada le dio **16 positivos que no había visto nunca** (los artefactos reales de las agujas `TRIAS` y
+`OJP`, etiquetados a mano) y **rechazó 13**:
+
+| Clase | ¿en muestra? | FN de `pertenece_v2(11)` |
+|---|---|---|
+| Oro ciego de la 108 (55 positivos) | **sí** | **0,0000** |
+| `SIRI-29` (29 negativos) | **sí** | FP **0,0000** |
+| **`TRIAS` + `OJP` (16 positivos)** | 🥇 **NO — sondeada hoy** | 🔴 **0,8125 (13 de 16)** |
+
+🔑 **Y la causa se puede nombrar, que es lo que la hace arreglable:** los 11 términos cubren **vehículo y
+horario** (`bus`, `coach`, `metro`, `tube`, `timetable`, `stop`, `route`, `departure`, `arrival`) y **no
+cubren la capa de NORMA DE PLANIFICACIÓN**. Los 16 positivos se describen como *«Open Journey Planner»*, y
+**`journey` no está en el vocabulario.** De los 16, pasan 3, **los tres por la palabra `transport`**.
+
+⇒ **OBLIGACIÓN 138, propuesta: ninguna receta se publica como norma de admisión sin una clase FUERA DE
+MUESTRA, obtenida DESPUÉS de congelar el vocabulario.** ⇒ `Patrón 171`.
+📌 **Relación con `109-P1a`:** aquel acierto ya se publicó como HUECO porque el oro ciego no veía el
+desplazamiento de error. **Ahora se sabe que tampoco veía el falso negativo, y que el 0,0000 era una propiedad
+de la muestra.** 🔑 **Quinta pasada consecutiva con un bar que no podía fallar — pero por primera vez la
+causa no es el bar ni la tasa base: es DE DÓNDE SALIÓ LA CLASE.**
+
+### 2. 🥇🥇 La fábrica de negativos existe, y la aguja que la surte yerra en las DOS direcciones
+
+| Aguja | `total_count` | devueltos | positivos **a mano** | negativos | **DIFÍCILES** | nuevos de dominio | firma `Patrón 164` |
+|---|---|---|---|---|---|---|---|
+| **`TRIAS`** | 899 | 30 | 4 | 26 | 🥇 **11** | **4** | 🔴 no |
+| **`OJP`** | 635 | 30 | **12** | 18 | 0 | 🥇 **10** | 🔴 no |
+| **`CIF`** | **40.729** | 30 | **0** | **30** | 0 | 0 | ✅ sí |
+
+- ✅ **`110-P2b` ACIERTO:** `TRIAS` fabrica **11 negativos difíciles**, los mismos 11 que fabricó `SIRI`.
+  **Segunda aguja homónima que surte una clase de prueba ⇒ la fábrica queda demostrada y es reproducible.**
+- 🔴 **`110-P2a` REFUTADA (1 de 3), y la refutación enseña más que el acierto:** `TRIAS` y `OJP` son
+  **homónimas Y PRODUCTIVAS a la vez**. **`Patrón 164` sólo reconoce a las homónimas MASIVAS**, y tirar una
+  aguja por su `total_count` tira las dos cosechas. ⇒ `Patrón 172`.
+- ✅ **`110-P2d` ACIERTO — la cláusula de la obligación 137: 14 repositorios de dominio NUEVOS**, el mismo día
+  en que las ocho consultas obligadas dan **0** por undécima vez.
+
+**Y la medida que la 137 obliga a poner al lado — `capa_de()` yerra en los dos sentidos en la MISMA sonda:**
+
+| Aguja | `capa_de` dice | a mano son | error |
+|---|---|---|---|
+| `TRIAS` | 15 | **4** | 🔴 **+11 falsos POSITIVOS** (todos por el token `trias`) |
+| `OJP` | 5 | **12** | 🔴 **−7 falsos NEGATIVOS** |
+
+🔑 **Trece pasadas discutieron `capa_de` midiendo una dirección cada vez. En 60 fichas yerra en las dos.**
+
+### 3. ✅ El arreglo que SÍ se midió en las dos direcciones antes de publicarse
+
+| Término quitado | FP estrato DIFÍCIL (11) | FN de 55 | veredicto |
+|---|---|---|---|
+| — (base) | **11/11 = 1,0000** | 9/55 | — |
+| 🥇 **`siri`** | ✅ **0/11** | ✅ **9/55, sin cambio** | ✅ **gratis** |
+| `ndc` | 11/11 | 🔴 10/55 | empeora las dos |
+| `transxchange` | 11/11 | 🔴 **23/55** | empeora mucho |
+
+✅ **`110-P3b` y `110-P3c` ACIERTO.** 🔴 **Y el límite del barrido, dicho: de los 128 términos sólo 3 cambian
+algo al quitarse. Los otros 125 no están limpios, están SIN EXAMINAR.** **`110-P3d` REFUTADA: las 10 de 10
+siglas señaladas a ojo por la nominación 3 sí están en el vocabulario** (yo predije ≤ 7), y el vocabulario
+tiene **39 términos de ≤ 5 caracteres (0,3047)**, no los ~20 que supuse.
+
+### 4. 🥇🥇 `110-P4` — El denominador caduca, y la 109 lo demostró cometiéndolo en el párrafo donde lo diagnosticaba
+
+| Hito | commit | celdas con bytes Y familia |
+|---|---|---|
+| sello de la 108 | `e1a28bd` | 1.710 |
+| contenido de la 108 | `be71374` | **1.712** |
+| sello de la 109 | `dd73ef6` | 1.712 |
+| **contenido de la 109** | `6a6b94e` | 🔴 **1.727** |
+| `HEAD` al sellar la 110 | `69e7ac8` | **1.727** |
+
+🔑 **La 109 escribió «`HEAD` → 1.712» y 1.712 es el valor en el commit de su SELLO.** Su propio contenido ya
+había movido el corpus a 1.727. **Cometió exactamente el error que estaba diagnosticando.**
+✅ **`110-P4a` ACIERTO: los 5 denominadores con respaldo de ARTEFACTO cuadraron los cinco.**
+✅ **`110-P4b` ACIERTO: el de CORPUS difiere (+15).**
+✅ **`110-P4c`/`110-P4d` ACIERTO: 6 de 7 pasadas medibles movieron su propio denominador entre sello y
+contenido, SIEMPRE al alza** (+1, +8, +23, +12, +7, +2). 🔴 **De las 9, dos (103 y 106) no tienen commit de
+sello localizable: no medibles, declarado.** ⇒ `Patrón 174` y la propuesta de publicar todo denominador de
+corpus **con el SHA en que se midió**, nunca con la etiqueta `HEAD`.
+
+### 5. 🔴 `110-M1` — Un contrafactual que REFUTÓ MI PROPIA NARRATIVA, y se publica la medida y no la frase
+
+Escribí, antes de medir, que `Patrón 163` había estado a punto de abrir *«una puerta de 40.729 resultados»* al
+proponer `cif` entre sus 17 términos. **Medido: de las 30 fichas de la aguja `CIF`, el vocabulario de 17
+términos admite 2, no 30.** 🔑 **La frontera de palabra ya protegía: `cifar10` y `cifs` son UN SOLO TOKEN y no
+contienen `cif` como palabra.** Los 2 falsos positivos reales son `LenkaV/CIF` (indicadores compuestos de ciclo
+económico) y `adobe/aem-cif-guides-venia` (Adobe Commerce Integration Framework).
+📌 **Mi frase estaba sobredimensionada 15×, era creíble y casi se publica. Es la familia de `89-D4` de
+`retail`** (*un recuento de contenido duplicado leído como doble recuento, sobredimensionado 17×*).
+**Lo único que lo detuvo fue medir el contrafactual en vez de narrarlo.**
+🔑 **Y el saldo honesto: la 109 quitó `cif` por CONTAMINACIÓN DEL LOTE, no por homonimia. Acertó, y por un
+motivo distinto del que escribió.**
+
+### 6. ✅ Lo que esta pasada CERRÓ
+
+- ✅ **Nominación 1 (estrenar la obligación 137 y aplicarla hacia atrás): CERRADA, PARTIDA.** `110-P1a`
+  **REFUTADA** (10 de 18 = 0,5556 acotan una sola dirección, predije ≥ 0,60) · `110-P1b` **ACIERTO y es el
+  dato**: **0 de 10** de esas cotas tenía una clase contraria con denominador ≥ 10 — **ninguna de mis cotas de
+  una sola dirección era cobrable honestamente** · `110-P1c` **ACIERTO**: 8 de 18 acotan las dos.
+  🔴 **Y la honestidad que el acierto necesita: de esas 8, sólo UNA (`105-P1a`) menciona FN y FP de verdad;
+  las otras 7 son intervalos de RECUENTO, y acotar las dos colas de un recuento NO ES acotar las dos
+  direcciones del error.** **`110-P1c` es por tanto un acierto FLOJO y se declara así en vez de cobrarse
+  entero.**
+- ✅ **Nominación 2 (fábrica de negativos): CERRADA con número** — 2.ª aguja, 11 difíciles ⇒ `Patrón 172`.
+- ✅ **Nominación 3 (`capa_de` término a término): CERRADA** — un término explica el 100 % del FP del estrato
+  difícil y quitarlo cuesta 0 recuperación.
+- ✅ **Nominación 4 (el denominador caduca): CERRADA con traza de `git`** ⇒ `Patrón 174`.
+- ✅ **El puntero regional: desfase 0 en las cinco fronteras, UNDÉCIMA pasada consecutiva.** No se re-nomina.
+- ✅ **`110-P5a`/`110-P5b` ACIERTO** (0 y 0, 11.ª y 4.ª consecutivas) · ✅ **`110-P5c` ACIERTO**: las ocho
+  consultas dieron **0 repositorios y SÍ dieron hechos de mercado publicables en las cuatro regiones**.
+  🔑 **Es la primera vez que esta KB acota lo que el canal saturado SÍ rinde, en vez de sólo lo que no.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 111
+
+1. 🥇🥇🥇 **ESTRENAR LA OBLIGACIÓN 138 ARREGLANDO LA RECETA DE ADMISIÓN, QUE HOY ESTÁ ROTA Y PUBLICADA.**
+   `pertenece_v2(11)` gobierna la admisión de ocho ficheros con **FN 0,8125 fuera de muestra**. *Pregunta
+   falsable: añadiendo a `DOMINIO` los términos de la capa de PLANIFICACIÓN (`journey`, `planner`, `itinerary`,
+   `ojp`, `trias`, `multimodal`), ¿baja el FN sobre los 16 positivos de `TRIAS`+`OJP` por debajo de 0,20 **sin
+   subir el FP sobre `SIRI-29` ni sobre los 26 negativos de `TRIAS`**?* 🔴 **Las dos direcciones o nada
+   (obligación 137), y la clase de validación debe ser una aguja TERCERA, no éstas** — si se afina contra
+   `TRIAS`+`OJP`, dejan de ser fuera de muestra. **Cero red para medir; una aguja nueva para validar.**
+2. 🥇🥇🥇 **LOS 125 TÉRMINOS SIN EXAMINAR, QUE AHORA SE SABE CÓMO EXAMINAR.** El barrido de la 110 movió 3 de
+   128 porque sólo hay dos clases negativas. **`Patrón 172` dice cómo fabricar más.** *Pregunta: sondeando las
+   siglas de ≤ 5 caracteres que quedan señaladas y sin medir (`otp`, `h3`, `crs`, `rms`, `ota`, `pms`, `gds`,
+   `visa`, `bsp`, `dtc`, `mrz`, `sca`, `pci`, `pix`), ¿cuántas producen ≥ 10 negativos difíciles?*
+   🔴 **`visa` es el caso grave y lleva dos pasadas nombrado sin medir: es documento de viaje Y la red de
+   pago.** 📌 **Catorce agujas a una petición cada una: es la nominación más barata de la lista.**
+3. 🥇🥇 **DAR DE ALTA LA CAPA `normas_planificacion` EN `CAPAS`, QUE ES EL HUECO ESTRUCTURAL.** `capa_de`
+   tiene 6 capas y **ninguna cubre la planificación de viaje**, que es de donde salieron los 11 repositorios
+   de esta pasada. *Pregunta: con la capa nueva, ¿sube `DOMINIO_sí` sobre los 16 positivos **sin** tocar los
+   11 falsos positivos de `trias`?* 🔴 **`trias` debe salir del vocabulario en la misma pasada** (medido:
+   `110-P3b`, FP 11→0 a coste cero), **o la capa nueva hereda su error.**
+4. 🥇 **PUBLICAR TODO DENOMINADOR DE CORPUS CON SU SHA, Y EMPEZAR POR LOS QUE YA ESTÁN PUBLICADOS.**
+   `Patrón 174`. *Pregunta: ¿cuántos de los denominadores de corpus vivos en los ocho ficheros llevan hoy
+   etiqueta `HEAD` o ninguna?* **Cero red.** 📌 **Y el caso propio: el puntero regional de la 111 ya lleva su
+   advertencia de caducidad escrita en `intel/market.md`.**
+5. 🔴 **LAS DOS PASADAS SIN COMMIT DE SELLO LOCALIZABLE (103 y 106).** `110-P4c` midió 7 de 9. *Pregunta: ¿se
+   selló la 103 y la 106 con otro mensaje, o NO SE SELLÓ?* **Si no se sellaron, hay dos pasadas de esta KB
+   cuyas predicciones no son auditables y conviene que conste.** **Cero red, `git log`.**
+6. 🔴 **CINCO REPOS DE NORMA SIN CONCESIÓN, Y DOS SON DEL ORGANISMO EMISOR.** `VDVde/OJP`, `VDVde/TRIAS`,
+   `openmove/ojp-middleware`, y los dos de la 109. **Declarado, no prometido: lo que falta es que el emisor
+   conceda.** ⇒ `Patrón 173`.
+7. ⬜ **LA NOMINACIÓN 5 DE LA 101** (ceguera de la API sobre los 236 de `99-M3`): **decimotercera pasada sin
+   medir.** Declarado, no prometido.
+8. 🔴 **`camara.leg.br`, `senado.leg.br` y `*.europa.eu`: bloqueo de ENTORNO, no de código** (`europa.eu`,
+   **octava pasada**). **Decisión del dueño.**
+9. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — TRIGÉSIMA OCTAVA pasada.** Decenas de miles de filas bajo
+   **ninguna concesión**. **Bloqueo nombrado, decisión del dueño.**
+10. ✅ **CERRADO, NO RE-NOMINAR:** el puntero regional (**desfase 0, ONCE pasadas**) · las nominaciones 1, 2, 3
+    y 4 de la 109, **las cuatro con artefacto y número** · el canal de los ROUNDUPS de agentes
+    (**9 candidatos → 2 fantasmas, 7 duplicados, 0 nuevos**, medido en `110-M3`). **No re-nominar sin un
+    fichero y un número de línea.**

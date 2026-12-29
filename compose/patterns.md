@@ -13177,3 +13177,105 @@ un n-grama**, nunca por subcadena (`102-D1` sigue intacto).
 arreglo existía para encontrar. `Patrón 163` punto 3 no arreglaba `108-D1`: lo CAMBIABA DE LADO**, y los dos
 lados devolvían `False`. **Tercera forma de la frontera de palabra en esta KB, tras `102-D1` y `89-D6` de
 `retail`, y la primera en que el arreglo era el defecto.**
+
+## Patrón 171 — Una receta medida SÓLO EN MUESTRA es una propiedad de la muestra, no del filtro
+
+**Síntoma:** un filtro se publica como norma de admisión con **FN 0,0000 y FP 0,0000**, y en cuanto se le dan
+artefactos que no estaban sobre la mesa cuando se eligió su vocabulario, **falla en 13 de 16**.
+
+**Caso medido (`110-M2`):** la 109 eligió los 11 términos de `pertenece_v2` **con el oro ciego de la 108 y
+`SIRI-29` delante**, midió 0,0000 en las dos y lo publicó en los ocho ficheros como *«la receta que gobierna
+este archivo desde hoy»*. Las agujas `TRIAS` y `OJP` de la 110 dieron **16 positivos nuevos** y el filtro
+rechazó **13** ⇒ **FN 0,8125, un factor de ocho sobre el bar que la 109 batió.**
+
+**Causa nombrable, que es lo que lo hace arreglable:** los 11 términos cubren **vehículo y horario** y no la
+capa de **norma de planificación**. Los 16 positivos se describen como *«Open Journey Planner»*, y `journey`
+**no está en el vocabulario**. Sólo 3 de 16 pasan, los tres por la palabra `transport`.
+
+**Receta:**
+1. **Congélese el vocabulario y ESCRÍBASE el commit.** Después, no antes, consíganse los positivos de prueba.
+2. La clase fuera de muestra **se obtiene de un canal que no se consultó al elegir los términos** — una aguja
+   nueva sirve, una re-lectura del mismo lote no.
+3. Publíquense **las dos cifras juntas**: `FN en muestra` y `FN fuera de muestra`. **Si sólo hay una, dígase
+   cuál es.**
+4. ⇒ **OBLIGACIÓN 138:** ninguna receta se publica como norma de admisión sin su clase fuera de muestra.
+
+🔑 **Distinción con `Patrón 167` (clase bimodal promediada):** allí la clase existía y el gate la resumía mal;
+**aquí la clase no existía, y el 0,0000 era correcto sobre todo lo que se le había enseñado.**
+
+## Patrón 172 — La homonimia NO implica `total_count` alto: existe la homónima PRODUCTIVA, y `Patrón 164` no la ve
+
+**`Patrón 164`** fijó la firma de una aguja homónima: **`total_count` alto con `DOMINIO_sí` = 0** en la
+primera página. **Esa firma reconoce sólo a las homónimas MASIVAS.**
+
+**Medido en la 110 sobre tres agujas:**
+
+| Aguja | `total_count` | positivos a mano | negativos | ¿firma `164`? | qué es en realidad |
+|---|---|---|---|---|---|
+| `CIF` | **40.729** | **0** | 30 | ✅ sí | homónima masiva: CIFAR-10/100, CIFS/SMB, neuroimagen |
+| `TRIAS` | 899 | 4 | 26 | 🔴 **no** | **homónima Y productiva**: norma VDV + blockchain + mRNA + proxy SSH |
+| `OJP` | 635 | **12** | 18 | 🔴 **no** | **homónima Y productiva**: CEN/TS 17118 + Open J Proxy + jueces online + OpenJPH |
+
+**Receta:** no se clasifique una aguja por `total_count`. **Dos preguntas, en este orden:**
+1. **¿Cuántos positivos de dominio hay en la primera página, etiquetados A MANO?** Si ≥ 1, **la aguja es
+   PRODUCTIVA aunque sea homónima: no se tira, se cosecha y además se guarda su basura como clase negativa.**
+2. **¿Cuántos negativos comparten token con el vocabulario?** Si ≥ 10, **es además una FÁBRICA DE NEGATIVOS.**
+
+🔑 **`TRIAS` es las dos cosas a la vez: aportó 4 repositorios publicables Y 11 negativos difíciles.** **Tirar
+una aguja por su `total_count` tira las dos cosechas.**
+
+## Patrón 173 — El organismo de NORMA publica y NO concede; lo redistribuible es el SDK de tercero
+
+**Cinco casos medidos en dos pasadas**, siempre con el mismo reparto:
+
+| Emisor | Repo | Concesión |
+|---|---|---|
+| **VDV** (organismo de norma) | `VDVde/OJP` (CEN/TS 17118) | 🔴 ninguna en 44 rutas |
+| **VDV** | `VDVde/TRIAS` (VDV 431-2) | 🔴 ninguna en 44 rutas |
+| openTdataCH (operador de datos) | `openTdataCH/siri-sx` | 🔴 ninguna (pasada 109) |
+| Perfil nórdico | `hfjelstad/Profile_Documentation_SIRI` | 🔴 ninguna (pasada 109) |
+| **Terceros** | `openTdataCH/ojp-js`, `ojp-ios`, `ojp-android`, `ojp-adapter`, `schlpbch/ojp-rest-api`, `andaryjo/trias-client`, `kiliankoe/Trias` | ✅ **MIT / ISC / Apache-2.0** |
+
+**Lectura:** el organismo publica el **esquema normativo** para que se implemente, no para que se
+redistribuya, y **no adjunta concesión porque la norma vive bajo su propio régimen de derechos**, no bajo una
+licencia de software.
+
+**Receta para un encargo:**
+1. **El XSD/esquema normativo se LEE del repo del organismo y NO se copia al repositorio del cliente.**
+2. **Se depende del SDK de tercero**, que sí concede: `openTdataCH/ojp-js` (MIT) para cliente,
+   `schlpbch/ojp-rest-api` (Apache-2.0) para exponerlo como REST.
+3. **Si hace falta generar clases desde el XSD**, `bliksemlabs/ojp-java-model` lo hace — pero es **EUPL-1.2**,
+   copyleft: **genérese con él fuera del árbol del cliente, o impleméntese el generador.**
+4. 🔴 **No se asuma que «norma abierta» significa «código redistribuible». Son dos planos distintos y en esta
+   industria están separados en los cinco casos medidos.**
+
+## Patrón 174 — Un denominador de corpus caduca en el commit de CONTENIDO de su propia pasada
+
+**La 109 lo diagnosticó y lo volvió a cometer en el mismo párrafo.** Escribió *«`HEAD` → 1.712»* y **1.712 es
+el valor en el commit de su SELLO** (`dd73ef6`); su propio contenido (`6a6b94e`) ya había movido el corpus a
+**1.727**.
+
+**Traza completa, re-derivada con el filtro EXTRAÍDO POR `ast` del instrumento de la 108:**
+
+| Hito | commit | celdas con bytes Y familia |
+|---|---|---|
+| sello de la 108 | `e1a28bd` | 1.710 |
+| contenido de la 108 | `be71374` | **1.712** |
+| sello de la 109 | `dd73ef6` | 1.712 |
+| **contenido de la 109** | `6a6b94e` | 🔴 **1.727** |
+| `HEAD` al sellar la 110 | `69e7ac8` | **1.727** |
+
+**Y no es un accidente de una pasada: 6 de las 7 pasadas medibles entre la 100 y la 108 movieron su propio
+denominador entre su sello y su contenido, SIEMPRE al alza** (+1, +8, +23, +12, +7, +2).
+
+**Receta:**
+1. **Todo denominador de corpus se publica con el SHA del commit en que se midió**, no con la etiqueta `HEAD`.
+   **`HEAD` es ambiguo dentro de una misma pasada** y nombra tres árboles distintos (sello, contenido, marcador).
+2. **Sepárese el respaldo:** los denominadores de **ARTEFACTO** (ficheros JSON congelados) **no caducan** —
+   los 5 de esta pasada cuadraron a la primera. Los de **CORPUS** caducan en una pasada.
+3. **Valídese el filtro contra una TRAZA DE DOS PUNTOS, nunca contra una cifra.** Un control de un punto no
+   distingue *«mi filtro está mal»* de *«la etiqueta de la cifra está mal»* — **y esta pasada se equivocó
+   primero en ese orden** (`110-D5`).
+4. ✅ **Extráigase el filtro por `ast` del instrumento que lo definió**, como hace
+   `pasada109_capas_lib.py`. **Re-escribirlo de memoria a partir de su NOMBRE dio 1.462 contra 1.712**, y la
+   diferencia se habría publicado como *«el corpus se movió»*.

@@ -1,0 +1,287 @@
+[
+ {
+  "slug": "VDVde/TRIAS",
+  "hallados": [],
+  "familias": [],
+  "familia_LEIDA": null,
+  "REPARTO_DOBLE": false
+ },
+ {
+  "slug": "andaryjo/trias-client",
+  "hallados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE.md",
+    "bytes": 720,
+    "familia": "ISC",
+    "como": "cuerpo ISC"
+   },
+   {
+    "rama": "master",
+    "fichero": "LICENSE.md",
+    "bytes": 720,
+    "familia": "ISC",
+    "como": "cuerpo ISC"
+   }
+  ],
+  "familias": [
+   "ISC"
+  ],
+  "familia_LEIDA": "ISC",
+  "REPARTO_DOBLE": false
+ },
+ {
+  "slug": "JonasJoKuJonas/homeassistant-trias",
+  "hallados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1062,
+    "familia": "MIT",
+    "como": "cuerpo MIT"
+   },
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "bytes": 1062,
+    "familia": "MIT",
+    "como": "cuerpo MIT"
+   }
+  ],
+  "familias": [
+   "MIT"
+  ],
+  "familia_LEIDA": "MIT",
+  "REPARTO_DOBLE": false
+ },
+ {
+  "slug": "kiliankoe/Trias",
+  "hallados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "bytes": 1073,
+    "familia": "MIT",
+    "como": "cuerpo MIT"
+   }
+  ],
+  "familias": [
+   "MIT"
+  ],
+  "familia_LEIDA": "MIT",
+  "REPARTO_DOBLE": false
+ },
+ {
+  "slug": "VDVde/OJP",
+  "hallados": [],
+  "familias": [],
+  "familia_LEIDA": null,
+  "REPARTO_DOBLE": false
+ },
+ {
+  "slug": "openTdataCH/ojp-js",
+  "hallados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1068,
+    "familia": "MIT",
+    "como": "cuerpo MIT"
+   },
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "bytes": 1068,
+    "familia": "MIT",
+    "como": "cuerpo MIT"
+   }
+  ],
+  "familias": [
+   "MIT"
+  ],
+  "familia_LEIDA": "MIT",
+  "REPARTO_DOBLE": false
+ },
+ {
+  "slug": "openTdataCH/ojp-demo-app-src",
+  "hallados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE.txt",
+    "bytes": 1121,
+    "familia": "MIT",
+    "como": "cuerpo MIT"
+   },
+   {
+    "rama": "master",
+    "fichero": "LICENSE.txt",
+    "bytes": 1121,
+    "familia": "MIT",
+    "como": "cuerpo MIT"
+   }
+  ],
+  "familias": [
+   "MIT"
+  ],
+  "familia_LEIDA": "MIT",
+  "REPARTO_DOBLE": false
+ },
+ {
+  "slug": "bliksemlabs/ojp-java-model",
+  "hallados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE.txt",
+    "bytes": 13793,
+    "familia": "EUPL",
+    "como": "cuerpo/titulo EUPL"
+   }
+  ],
+  "familias": [
+   "EUPL"
+  ],
+  "familia_LEIDA": "EUPL",
+  "REPARTO_DOBLE": false
+ },
+ {
+  "slug": "openmove/ojp-middleware",
+  "hallados": [],
+  "familias": [],
+  "familia_LEIDA": null,
+  "REPARTO_DOBLE": false
+ },
+ {
+  "slug": "openTdataCH/ojp-ios",
+  "hallados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1122,
+    "familia": "MIT",
+    "como": "cuerpo MIT"
+   },
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "bytes": 1122,
+    "familia": "MIT",
+    "como": "cuerpo MIT"
+   }
+  ],
+  "familias": [
+   "MIT"
+  ],
+  "familia_LEIDA": "MIT",
+  "REPARTO_DOBLE": false
+ },
+ {
+  "slug": "openTdataCH/ojp-sdk",
+  "hallados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1068,
+    "familia": "MIT",
+    "como": "cuerpo MIT"
+   },
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "bytes": 1068,
+    "familia": "MIT",
+    "como": "cuerpo MIT"
+   }
+  ],
+  "familias": [
+   "MIT"
+  ],
+  "familia_LEIDA": "MIT",
+  "REPARTO_DOBLE": false
+ },
+ {
+  "slug": "openTdataCH/ojp-adapter",
+  "hallados": [
+   {
+    "rama": "main",
+    "fichero": "LICENCE",
+    "bytes": 11357,
+    "familia": "Apache-2.0",
+    "como": "titulo"
+   },
+   {
+    "rama": "main",
+    "fichero": "NOTICE",
+    "bytes": 408,
+    "familia": null,
+    "como": "sin familia reconocida"
+   },
+   {
+    "rama": "master",
+    "fichero": "LICENCE",
+    "bytes": 11357,
+    "familia": "Apache-2.0",
+    "como": "titulo"
+   },
+   {
+    "rama": "master",
+    "fichero": "NOTICE",
+    "bytes": 408,
+    "familia": null,
+    "como": "sin familia reconocida"
+   }
+  ],
+  "familias": [
+   "Apache-2.0"
+  ],
+  "familia_LEIDA": "Apache-2.0",
+  "REPARTO_DOBLE": false
+ },
+ {
+  "slug": "schlpbch/ojp-rest-api",
+  "hallados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 11367,
+    "familia": "Apache-2.0",
+    "como": "titulo"
+   },
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "bytes": 11367,
+    "familia": "Apache-2.0",
+    "como": "titulo"
+   }
+  ],
+  "familias": [
+   "Apache-2.0"
+  ],
+  "familia_LEIDA": "Apache-2.0",
+  "REPARTO_DOBLE": false
+ },
+ {
+  "slug": "openTdataCH/ojp-android",
+  "hallados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1068,
+    "familia": "MIT",
+    "como": "cuerpo MIT"
+   },
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "bytes": 1068,
+    "familia": "MIT",
+    "como": "cuerpo MIT"
+   }
+  ],
+  "familias": [
+   "MIT"
+  ],
+  "familia_LEIDA": "MIT",
+  "REPARTO_DOBLE": false
+ }
+]

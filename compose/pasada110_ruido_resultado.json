@@ -1,0 +1,14 @@
+{
+ "serie": 50,
+ "id_publicado": 50,
+ "serie_pasada_anterior": 49,
+ "maximo_local_leido": 49,
+ "campo_rotation_json": 23,
+ "ids_por_debajo_del_campo": 26,
+ "regla": "obligacion 124: max(serie del ARTEFACTO anterior, maximo LOCAL leido) + 1, nunca el campo de rotation.json",
+ "agujas": [
+  "TRIAS",
+  "OJP",
+  "CIF"
+ ]
+}

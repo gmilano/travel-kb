@@ -7744,3 +7744,48 @@ una clase negativa de verdad, mete 11 falsos positivos de 11** (`109-M1`, `agent
 **`pertenece_v2` con los 11 términos DESCONTAMINADOS** — `bus`, `coach`, `timetable`, `transport`, `tube`,
 `metro`, `stop`, `route`, `departure`, `arrival`, `tnds` — **sin el `OR capa`**, porque la capa aporta
 1 recuperación y 11 falsos positivos. **`pertenece_v2(11)` tiene FN 0,0000 y FP 0,0000 en las dos clases.**
+
+## Pasada 110 (2026-12-29) — 🔴 CERO filas de agente nuevas por segunda pasada, y esta vez el canal de los ROUNDUPS queda MEDIDO en vez de declarado
+
+La 109 cerró este archivo diciendo que la receta de admisión desde hoy era **`pertenece_v2` con los 11
+términos descontaminados y sin el `OR capa`**. 🔴 **Esa recomendación se CORRIGE aquí, y el motivo está
+medido: fuera de muestra esa receta rechaza 13 de 16 repositorios de dominio reales** (`110-M2`, detalle en
+`agents/trending.md`). **No se borra la fila de la 109: se anota al lado, que es como esta KB registra una
+corrección.**
+
+### 🥇 `110-M3` — Los nueve agentes que los roundups de 2026 nombraron, verificados uno a uno
+
+La 109 pagó la lección de `yealexchen/flyai` (*un roundup lo daba como MIT; `search/repositories` lo da
+ausente*). Esta pasada la aplica **a los nueve candidatos** que las cuatro consultas globales devolvieron:
+
+| Candidato nombrado por el roundup | ¿existe? | ★ | Licencia **leída** | ¿API de acuerdo? | ¿ya en la KB? |
+|---|---|---|---|---|---|
+| [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | ✅ | **1.322** | **MIT** | ✅ | ✅ **sí** |
+| [unseen1980/awesome-travel](https://github.com/unseen1980/awesome-travel) | ✅ | 423 | **MIT** | ✅ | ✅ sí |
+| [mater1996/travel-planning](https://github.com/mater1996/travel-planning) | ✅ | 354 | 🔴 **NINGUNA en 44 rutas** | 🔴 API dice `NOASSERTION` | ✅ sí |
+| [Trunks820/Yuntu](https://github.com/Trunks820/Yuntu) | ✅ | 54 | **MIT** | ✅ | ✅ sí |
+| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | ✅ | 36 | 🔴 **NINGUNA en 44 rutas** | ✅ (API también `None`) | ✅ sí |
+| [VirajMishra1/wander-agent](https://github.com/VirajMishra1/wander-agent) | ✅ | 11 | **MIT** | ✅ | ✅ sí |
+| [RajveerSingh-24/ai_travel_agent](https://github.com/RajveerSingh-24/ai_travel_agent) | ✅ | 7 | **MIT** | ✅ | ✅ sí |
+| `pydevcasts/TravelAI` | 🔴 **no** | — | — | — | — |
+| `yealexchen/flyai` | 🔴 **no** (confirmado, 2.ª pasada) | — | — | — | — |
+
+🔑 **Siete existen y LOS SIETE ya estaban inventariados. Dos no existen.** **Cero filas nuevas, y por primera
+vez el cero viene con su denominador: 9 candidatos, 2 fantasmas, 7 duplicados.** 📌 **El canal de los
+roundups está SATURADO para esta KB, y eso es distinto de que esté vacío: devuelve cosas reales, pero las que
+ya tenemos.**
+
+### 📌 Y la resolución del fantasma que la 109 dejó abierto
+
+La 109 no publicó `yealexchen/flyai` porque `raw` no hallaba concesión en 20 nombres × 2 ramas y la API lo
+daba ausente. **Esta pasada confirma la ausencia y además encuentra el repositorio que el roundup estaba
+describiendo mal: es [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill)** — **MIT
+leída del fichero, 1.322★, push 2026-11-30**, la *skill* de Fliggy que esta KB ya tenía inventariada.
+🔑 **El roundup no inventó el proyecto: le puso el dueño equivocado.** ⇒ **un `404` de `raw` sobre un slug de
+roundup no prueba que el proyecto no exista; prueba que ESE slug no existe.**
+
+### 🔴 Dos filas útiles que siguen sin poder usarse
+
+`mater1996/travel-planning` (**354★**) y `michaelpersonal/trip-optimizer` (**36★**) **no tienen concesión en
+22 nombres × 2 ramas = 44 rutas**, y la API lo confirma en el primero con `NOASSERTION`. **Se dejan
+inventariados y marcados NO USABLES en encargo**, como el resto de la familia.

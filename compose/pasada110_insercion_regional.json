@@ -1,0 +1,32 @@
+{
+ "puntero_109": [
+  562,
+  4228,
+  8789,
+  12874,
+  17379
+ ],
+ "medido_antes": [
+  562,
+  4228,
+  8789,
+  12874,
+  17379
+ ],
+ "desfase": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "puntero_111": [
+  562,
+  4251,
+  8837,
+  12950,
+  17484
+ ],
+ "cabeceras_regionales": 4,
+ "pasadas_consecutivas_desfase_cero": 11
+}

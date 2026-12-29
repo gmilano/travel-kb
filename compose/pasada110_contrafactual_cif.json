@@ -1,0 +1,94 @@
+{
+ "tabla": [
+  {
+   "aguja": "TRIAS",
+   "vocabulario": "v2(11) publicada por la 109",
+   "admitidos": 2,
+   "FP": 0,
+   "FN": 2,
+   "positivos": 4,
+   "fp_slugs": []
+  },
+  {
+   "aguja": "TRIAS",
+   "vocabulario": "los 17 de `Patron 163`",
+   "admitidos": 2,
+   "FP": 0,
+   "FN": 2,
+   "positivos": 4,
+   "fp_slugs": []
+  },
+  {
+   "aguja": "OJP",
+   "vocabulario": "v2(11) publicada por la 109",
+   "admitidos": 1,
+   "FP": 0,
+   "FN": 11,
+   "positivos": 12,
+   "fp_slugs": []
+  },
+  {
+   "aguja": "OJP",
+   "vocabulario": "los 17 de `Patron 163`",
+   "admitidos": 1,
+   "FP": 0,
+   "FN": 11,
+   "positivos": 12,
+   "fp_slugs": []
+  },
+  {
+   "aguja": "CIF",
+   "vocabulario": "v2(11) publicada por la 109",
+   "admitidos": 0,
+   "FP": 0,
+   "FN": 0,
+   "positivos": 0,
+   "fp_slugs": []
+  },
+  {
+   "aguja": "CIF",
+   "vocabulario": "los 17 de `Patron 163`",
+   "admitidos": 2,
+   "FP": 2,
+   "FN": 0,
+   "positivos": 0,
+   "fp_slugs": [
+    "LenkaV/CIF",
+    "adobe/aem-cif-guides-venia"
+   ]
+  }
+ ],
+ "total_count_CIF": 40729,
+ "V2_11": [
+  "bus",
+  "coach",
+  "timetable",
+  "transport",
+  "tube",
+  "metro",
+  "stop",
+  "route",
+  "departure",
+  "arrival",
+  "tnds"
+ ],
+ "V2_17": [
+  "bus",
+  "coach",
+  "timetable",
+  "transport",
+  "tube",
+  "metro",
+  "stop",
+  "route",
+  "departure",
+  "arrival",
+  "tnds",
+  "transxchange",
+  "netex",
+  "siri",
+  "datex",
+  "atoc",
+  "cif"
+ ]
+}

@@ -14,6 +14,97 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 110: 🥇🥇🥇 **la receta que la 109 publicó como norma de admisión rechaza 13 de 16 repositorios reales en cuanto se la saca de su muestra, y la 109 la publicó con «FN 0,0000»**
+
+> **Serie de ruido #50** (`compose/pasada110_serie_ruido.py`), **obligación 124**:
+> `compose/pasada109_ruido_resultado.json` campo `serie` = **49**, y el máximo LEÍDO en los ocho
+> ficheros es también **49** ⇒ **#50**. **No del campo `travel: 23`** (26 ids por debajo).
+> Agujas de esta pasada: **`TRIAS`**, **`OJP`** y **`CIF`**, las tres de la nominación 2.
+
+### 🥇🥇🥇 `110-M2` — El hallazgo de la pasada, y NO estaba sellado: *fuera de muestra* no es un matiz, es un factor de ocho
+
+La 109 cerró recomendando, con negrita y como **«la receta que gobierna este archivo desde hoy»**,
+`pertenece_v2` con los 11 términos descontaminados y sin el `OR capa` — **«FN 0,0000 y FP 0,0000 en las dos
+clases»**. Las dos clases eran el **oro ciego de la 108** y **`SIRI-29`**, y las dos estaban ya sobre la mesa
+cuando se eligieron los 11 términos.
+
+🔑 **Esta pasada le dio a esa receta 16 repositorios de dominio que no había visto nunca** —los positivos
+etiquetados a mano de las agujas `TRIAS` y `OJP`— **y rechazó 13.**
+
+| Clase | Procedencia | FN de `pertenece_v2(11)` |
+|---|---|---|
+| Oro ciego de la 108 (55 positivos) | **en muestra**: los 11 términos se eligieron con ella delante | **0,0000** |
+| `SIRI-29` (29 negativos) | **en muestra** | FP **0,0000** |
+| **`TRIAS` + `OJP` (16 positivos a mano)** | 🥇 **FUERA DE MUESTRA, sondeada hoy** | 🔴 **0,8125 — 13 de 16** |
+
+**Y la causa se puede nombrar, que es lo que la convierte en arreglable:** los 11 términos cubren el
+**vehículo y el horario** (`bus`, `coach`, `metro`, `tube`, `timetable`, `stop`, `route`, `departure`,
+`arrival`) pero **no cubren la capa de NORMA DE PLANIFICACIÓN DE VIAJE**. Cada repositorio de `OJP` se
+describe como *«Open Journey Planner»*, y **`journey` no está en el vocabulario**. De los 16, los únicos 3
+que pasan lo hacen por la palabra `transport`, y ninguno por las otras diez.
+
+🔴 **Lo que esto le hace a `109-P1a`:** aquel acierto ya se publicó como HUECO porque el oro ciego no podía
+ver el desplazamiento de error. **Ahora se sabe que tampoco podía ver el falso negativo**, y que el 0,0000
+que lo coronó era una propiedad **de la muestra**, no del filtro. ⇒ **OBLIGACIÓN 138, propuesta: ninguna
+receta se publica como norma de admisión sin una clase FUERA DE MUESTRA, y la clase fuera de muestra se
+obtiene DESPUÉS de congelar el vocabulario.**
+
+### 🥇🥇 `110-P2` — La fábrica de negativos existe, y la aguja que la surte yerra en LAS DOS DIRECCIONES a la vez
+
+La nominación 2 pidió sondear tres siglas homónimas y preguntar cuántas fabrican ≥ 10 negativos difíciles.
+
+| Aguja | `total_count` | devueltos | positivos **a mano** | negativos | **DIFÍCILES** | nuevos de dominio | firma `Patrón 164` |
+|---|---|---|---|---|---|---|---|
+| **`TRIAS`** | 899 | 30 | 4 | 26 | 🥇 **11** | **4** | 🔴 no |
+| **`OJP`** | 635 | 30 | **12** | 18 | 0 | 🥇 **10** | 🔴 no |
+| **`CIF`** | **40.729** | 30 | **0** | **30** | 0 | 0 | ✅ **sí** |
+
+- ✅ **`110-P2b` ACIERTO:** `TRIAS` fabrica **11 negativos difíciles**, exactamente como `SIRI` fabricó 11.
+  **Es la segunda aguja homónima que surte una clase de prueba, y la fábrica queda demostrada.**
+- 🔴 **`110-P2a` REFUTADA, 1 de 3:** sólo `CIF` presenta la firma de `Patrón 164`. 🔑 **Y la refutación
+  enseña algo: `TRIAS` y `OJP` son homónimas Y PRODUCTIVAS A LA VEZ** — 899 y 635 resultados, con 4 y 12
+  artefactos reales dentro. **La homonimia no implica `total_count` alto, y `Patrón 164` sólo reconoce a las
+  homónimas MASIVAS.** ⇒ `Patrón 172`.
+- ✅ **`110-P2d` ACIERTO (y es la cláusula de la obligación 137): 14 repositorios de dominio nuevos**, el
+  mismo día en que las ocho consultas obligadas dan **0** por **undécima** vez.
+
+### 🔴 Y la medida que la obligación 137 obliga a poner al lado: `capa_de()` yerra en las DOS direcciones, en la MISMA sonda
+
+| Aguja | `capa_de` dice dominio | a mano son | error |
+|---|---|---|---|
+| `TRIAS` | 15 | **4** | 🔴 **+11 FALSOS POSITIVOS** (todos por el token `trias`) |
+| `OJP` | 5 | **12** | 🔴 **−7 FALSOS NEGATIVOS** |
+| `CIF` | 0 | 0 | ✅ coinciden |
+
+🔑 **Trece pasadas de esta KB han discutido `capa_de` midiendo UNA dirección cada vez. En una sola sonda de
+60 fichas yerra en las dos, y en sentidos opuestos según la aguja.** 📌 **Los 11 falsos positivos de `TRIAS`
+son el caso `siri` otra vez, con otra sigla: `trias-lab`, `triasteam` (blockchain), `lareaulab/Trias` (mRNA),
+`trias-project/trias` (especies invasoras), `rjoberon/trias-algorithm` (conceptos triádicos) y
+`dwb/trias` (**un proxy HTTP sobre SSH**).**
+
+### ✅ `110-P3` — Y el arreglo, que esta vez SÍ se midió en las dos direcciones antes de publicarse
+
+Barrido término a término de los **128** de `CAPAS` contra `SIRI-29`, con el FN sobre los 55 positivos del
+oro ciego **en la columna de al lado** (obligación 137, estrenada en esta pasada):
+
+| Término quitado | FP estrato DIFÍCIL (11) | FN de 55 | veredicto |
+|---|---|---|---|
+| — (base) | **11/11 = 1,0000** | 9/55 | — |
+| 🥇 **`siri`** | ✅ **0/11 = 0,0000** | ✅ **9/55, SIN CAMBIO** | ✅ **gratis** |
+| `ndc` | 11/11 | 🔴 10/55 | empeora las dos |
+| `transxchange` | 11/11 | 🔴 **23/55** | empeora mucho |
+
+✅ **`110-P3b` y `110-P3c` ACIERTO: un solo término explica el 100 % del falso positivo del estrato difícil, y
+quitarlo no cuesta ni una recuperación.** 🔑 **Esta vez el par se selló junto, y por eso se puede publicar la
+receta sabiendo que no es un desplazamiento de error** — que es literalmente para lo que nació la 137.
+
+🔴 **Pero el barrido trae su propio límite, y se dice:** de los **128** términos, **sólo 3** cambian algo al
+quitarse. **Los otros 125 no están limpios: están SIN EXAMINAR**, porque no hay clase negativa que los
+ejercite. **`110-P3d` REFUTADA**: las **10 de 10** siglas que la nominación 3 señaló a ojo (`siri`, `otp`,
+`h3`, `trias`, `crs`, `rms`, `ota`, `pms`, `gds`, `visa`) **sí están** en el vocabulario — yo predije ≤ 7.
+📌 **Y `trias` acaba de pasar de «sospechosa a ojo» a «11 falsos positivos medidos»: la lista a ojo iba bien
+encaminada y el vocabulario tiene 39 términos de ≤ 5 caracteres (0,3047), no los 20 que yo supuse.**
+
 ## 2026-12-29 — pasada 109: 🥇🥇🥇 **la aguja que la 108 tiró por «mal formada» era la MEJOR CLASE NEGATIVA que esta KB ha tenido, y con ella el filtro recomendado falla en 11 de 11**
 
 > **Serie de ruido #49** (`compose/pasada109_serie_ruido.py`), **obligación 124**:

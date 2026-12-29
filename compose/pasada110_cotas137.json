@@ -1,0 +1,200 @@
+{
+ "denominador_heredado": 18,
+ "denominador_rederivado": 18,
+ "110-D1_filtro_solo_es_fila": 78,
+ "cuadra": true,
+ "110-P1a": {
+  "una_direccion": 10,
+  "denominador": 18,
+  "fraccion": 0.5555555555555556,
+  "bar": 0.6,
+  "veredicto": "REFUTADA"
+ },
+ "110-P1b": {
+  "con_contraria_puntuable": 0,
+  "denominador": 10,
+  "fraccion": 0.0,
+  "bar": 0.25,
+  "veredicto": "ACIERTO",
+  "lista": []
+ },
+ "110-P1c": {
+  "dos_direcciones": 8,
+  "bar": 1,
+  "veredicto": "ACIERTO",
+  "lista": [
+   "105-P1a",
+   "105-P3b",
+   "105-P4c",
+   "107-P1a",
+   "107-P3a",
+   "108-P1a",
+   "108-P3a",
+   "108-P4a"
+  ]
+ },
+ "filas": [
+  {
+   "id": "104-P1c",
+   "direcciones": 1,
+   "motivo": "una sola cola de un recuento",
+   "lado": "recuento",
+   "contraria_puntuable": false,
+   "por": "cota de RECUENTO: la direccion contraria no esta definida en el sobre",
+   "texto": "- **`104-P1c`** · unidad **proporción de items** · Re-corrido el barrido es/pt **guardando los slugs**, de los descartes por **colisión de dominio**, la lista **ANTI** caza **≥ 0,60**. **Bar: 0,60 — l"
+  },
+  {
+   "id": "104-P5b",
+   "direcciones": 1,
+   "motivo": "una sola cola de un recuento",
+   "lado": "recuento",
+   "contraria_puntuable": false,
+   "por": "cota de RECUENTO: la direccion contraria no esta definida en el sobre",
+   "texto": "- **`104-P5b`** · unidad **repositorios** · Las **4 consultas obligadas GLOBALES** devuelven **0** nuevos. **Bar: 0.** 🔴 **Esto INVIERTE la dirección que la 103 selló tres veces** (`103-P3b`: «≥ 1», R"
+  },
+  {
+   "id": "105-P1a",
+   "direcciones": 2,
+   "motivo": "menciona FN y FP",
+   "lado": "FN",
+   "contraria_puntuable": null,
+   "por": "acota las DOS: la 137 no aplica",
+   "texto": "- **`105-P1a`** · unidad **proporción de slugs distintos** · Con el canal **`slug + celda de descripción`** —que es lo que esta KB publica y el análogo más cercano al `desc` que la API entrega—, la pr"
+  },
+  {
+   "id": "105-P1b",
+   "direcciones": 1,
+   "motivo": "solo FN / recuperacion",
+   "lado": "FN",
+   "contraria_puntuable": false,
+   "por": "ninguna hermana acota la direccion opuesta con denominador >= 10",
+   "texto": "- **`105-P1b`** · unidad **diferencia de proporciones** · Con el canal **`slug` SOLO**, la proporción rechazada es **mayor** que con `slug + descripción`, y la diferencia absoluta es **≥ 0,20**. **Fal"
+  },
+  {
+   "id": "105-P2a",
+   "direcciones": 1,
+   "motivo": "una sola cola de un recuento",
+   "lado": "recuento",
+   "contraria_puntuable": false,
+   "por": "cota de RECUENTO: la direccion contraria no esta definida en el sobre",
+   "texto": "- **`105-P2a`** · unidad **proporción de concesiones con huella publicada** · De las concesiones de familia **permisiva** que esta KB publica **con bytes y huella**, la proporción por debajo de la gua"
+  },
+  {
+   "id": "105-P2b",
+   "direcciones": 1,
+   "motivo": "solo FP / precision",
+   "lado": "FP",
+   "contraria_puntuable": false,
+   "por": "ninguna hermana acota la direccion opuesta con denominador >= 10",
+   "texto": "- **`105-P2b`** · unidad **proporción de los marcados** · De las filas que la guardia marque, la proporción que resulta ser una **concesión realmente ausente** es **< 1,00**: **al menos una es un PUNT"
+  },
+  {
+   "id": "105-P3b",
+   "direcciones": 2,
+   "motivo": "cota de INTERVALO / clase de dos lados (acota las dos colas)",
+   "lado": "recuento",
+   "contraria_puntuable": null,
+   "por": "acota las DOS: la 137 no aplica",
+   "texto": "- **`105-P3b`** · unidad **filas** · Re-leídas con el lector **extendido** las concesiones que esta KB publica hoy con familia **CC** (medido en `105-M7`: **1 `CC-BY` + 1 `CC-BY-4.0` + 1 `CC0`** entre"
+  },
+  {
+   "id": "105-P4a",
+   "direcciones": 1,
+   "motivo": "una sola cola de un recuento",
+   "lado": "recuento",
+   "contraria_puntuable": false,
+   "por": "cota de RECUENTO: la direccion contraria no esta definida en el sobre",
+   "texto": "- **`105-P4a`** · unidad **repositorios** · Las **4 consultas obligadas REGIONALES** devuelven **0** repositorios nuevos de la industria. **Bar: 0. (22.ª medición consecutiva.)** **Falsador: ≥ 1 ⇒ REF"
+  },
+  {
+   "id": "105-P4c",
+   "direcciones": 2,
+   "motivo": "dos operadores: acota las dos colas",
+   "lado": "recuento",
+   "contraria_puntuable": null,
+   "por": "acota las DOS: la 137 no aplica",
+   "texto": "- **`105-P4c`** · unidad **repositorios** · Las consultas con **eje de ARTEFACTO**, **rotadas respecto de las de la 104** (la nominación 5 de la 101 pedía rotarlas), devuelven **≥ 11** repositorios nu"
+  },
+  {
+   "id": "107-P1a",
+   "direcciones": 2,
+   "motivo": "dos operadores: acota las dos colas",
+   "lado": "recuento",
+   "contraria_puntuable": null,
+   "por": "acota las DOS: la 137 no aplica",
+   "texto": "- **`107-P1a`** — el compuesto recupera **≥ 0,30 de las 670** (**≥ 201 filas**). **Falsador: < 0,30 (≤ 200).** No es regalado: la capa sola da 0,1582, así que el bar exige que la sección **casi dupliq"
+  },
+  {
+   "id": "107-P3a",
+   "direcciones": 2,
+   "motivo": "dos operadores: acota las dos colas",
+   "lado": "recuento",
+   "contraria_puntuable": null,
+   "por": "acota las DOS: la 137 no aplica",
+   "texto": "- **`107-P3a`** — **≥ 0,50 de las 14** (**≥ 7**) tienen **AMBOS** ficheros de concesión alcanzables por `raw`. **Falsador: ≤ 6.**"
+  },
+  {
+   "id": "107-P3b",
+   "direcciones": 1,
+   "motivo": "una sola cola de un recuento",
+   "lado": "recuento",
+   "contraria_puntuable": false,
+   "por": "cota de RECUENTO: la direccion contraria no esta definida en el sobre",
+   "texto": "- **`107-P3b`** — la fracción que declara la segunda concesión **SÓLO EN PROSA** (sin segundo fichero alcanzable) cae en **[0,07 , 0,50]** (**1 a 7 de 14**). **Falsador de DOS LADOS: 0 o ≥ 8.**"
+  },
+  {
+   "id": "107-P4a",
+   "direcciones": 1,
+   "motivo": "una sola cola de un recuento",
+   "lado": "recuento",
+   "contraria_puntuable": false,
+   "por": "cota de RECUENTO: la direccion contraria no esta definida en el sobre",
+   "texto": "- **`107-P4a`** — las filas del **plano clínico** (no de viaje) son una fracción de 824 en **[0,006 , 0,05]** (**5 a 41 filas**). **Falsador de DOS LADOS: ≤ 4 o > 41.**"
+  },
+  {
+   "id": "108-P1a",
+   "direcciones": 2,
+   "motivo": "dos operadores: acota las dos colas",
+   "lado": "recuento",
+   "contraria_puntuable": null,
+   "por": "acota las DOS: la 137 no aplica",
+   "texto": "- **`108-P1a`** — los positivos de oro entre las 58 caen en **[0,30 , 0,80]** de 58 (**18 a 46 filas**). **Falsador: < 0,30 (≤ 17) o > 0,80 (≥ 47).** Clase de DOS LADOS porque el denominador de positi"
+  },
+  {
+   "id": "108-P3a",
+   "direcciones": 2,
+   "motivo": "dos operadores: acota las dos colas",
+   "lado": "recuento",
+   "contraria_puntuable": null,
+   "por": "acota las DOS: la 137 no aplica",
+   "texto": "- **`108-P3a`** — celdas que registran **< 500 B**: fracción de 649 en **[0,01 , 0,15]** (**7 a 97**). **Falsador: < 0,01 (≤ 6) o > 0,15 (≥ 98).**"
+  },
+  {
+   "id": "108-P3b",
+   "direcciones": 1,
+   "motivo": "una sola cola de un recuento",
+   "lado": "recuento",
+   "contraria_puntuable": false,
+   "por": "cota de RECUENTO: la direccion contraria no esta definida en el sobre",
+   "texto": "- **`108-P3b`** — de esas celdas pequeñas, las que su propio texto de fila acompaña de una **URL**: **≥ 0,20**. **Falsador: < 0,20.** 🔑 **Si se cumple, el locus 7 deja de ser una anécdota de dos filas"
+  },
+  {
+   "id": "108-P4a",
+   "direcciones": 2,
+   "motivo": "cota de INTERVALO / clase de dos lados (acota las dos colas)",
+   "lado": "recuento",
+   "contraria_puntuable": null,
+   "por": "acota las DOS: la 137 no aplica",
+   "texto": "- **`108-P4a`** — celdas que citan **32.607 B**: fracción de las **103** que citan 35.149 B, en **[0,02 , 0,60]** (**2 a 62**). **Falsador: fuera del intervalo.**"
+  },
+  {
+   "id": "108-P4b",
+   "direcciones": 1,
+   "motivo": "una sola cola de un recuento",
+   "lado": "recuento",
+   "contraria_puntuable": false,
+   "por": "cota de RECUENTO: la direccion contraria no esta definida en el sobre",
+   "texto": "- **`108-P4b`** — de las celdas que citan 32.607 B, **≥ 0,50 NO son `GPL-3.0`** sino otra familia. **Falsador: < 0,50.** 📌 **La 107 dejó escrito que `swlines/CIFReader` publica un `LICENCE` de 32.607 "
+  }
+ ]
+}

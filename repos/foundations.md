@@ -7922,3 +7922,50 @@ marcado como *«NO USAR en encargo de pago»* desde la pasada 56. ⇒ `Patrón 1
 📌 **La tasa base que hacía ilegible esta medida, dicha:** «URL en la FILA» da 0,8704 **por construcción**
 (casi toda fila lleva el hipervínculo al repo) y «URL en la CELDA» da 0 de 12. **El canal que sí distingue es
 ABRIR EL FICHERO**, y cuesta 7 peticiones.
+
+## Pasada 110 (2026-12-29) — El estrato de la NORMA DE PLANIFICACIÓN DE VIAJE: `OJP` (CEN/TS 17118) y `TRIAS` (VDV 431-2)
+
+La 107 abrió `TransXChange` e `IATA NDC`; la 108, la norma de carretera y la ferroviaria británica; la 109, el
+estrato `SIRI`. **Esta pasada abre el que faltaba del plano europeo: la PLANIFICACIÓN DE VIAJE DISTRIBUIDA.**
+
+**`OJP`** es **CEN/TS 17118:2017**, *Open Journey Planning* — el protocolo con el que un planificador de viaje
+consulta a otro a través de fronteras de operador y de país. **`TRIAS`** es **VDV 431-2**, su perfil alemán.
+🔑 **Es la capa de la que depende cualquier itinerario multimodal que cruce dos autoridades de transporte**, y
+esta KB tenía **2 de los 16 artefactos reales** que las dos agujas devuelven.
+
+### Las 11 filas nuevas, con la licencia LEÍDA DEL FICHERO (22 nombres × 2 ramas por repo)
+
+| Repo | Licencia (verificada) | Stars | Último push | Por qué importa | ¿Base para AI? |
+|------|----------------------|-------|-------------|-----------------|----------------|
+| [openTdataCH/ojp-demo-app-src](https://github.com/openTdataCH/ojp-demo-app-src) | **MIT** (`LICENSE.txt`@main, 1.121 B) | 20 | 2026-12-11 | GUI de referencia de OJP: el ejemplo ejecutable de cómo se arma una petición | ✅ el mejor punto de entrada al protocolo |
+| [andaryjo/trias-client](https://github.com/andaryjo/trias-client) | **ISC** (`LICENSE.md`@main, 720 B) | 21 | 2023-10-10 | Cliente Node.js ligero de APIs TRIAS | ✅ envoltorio directo para una herramienta de agente |
+| [openTdataCH/ojp-ios](https://github.com/openTdataCH/ojp-ios) | **MIT** (`LICENSE`@main, 1.122 B) | 10 | 2026-11-03 | SDK de OJP para iOS/Apple | ⚠️ cliente nativo, no servidor |
+| [openTdataCH/ojp-js](https://github.com/openTdataCH/ojp-js) | **MIT** (`LICENSE`@main, 1.068 B) | 7 | 2026-12-04 | SDK JavaScript de OJP | ✅ el que se enchufa a una capa MCP |
+| [JonasJoKuJonas/homeassistant-trias](https://github.com/JonasJoKuJonas/homeassistant-trias) | **MIT** (`LICENSE`@main, 1.062 B) | 7 | **2026-12-18** | Salidas en tiempo real vía TRIAS, integrado en Home Assistant | ✅ ejemplo vivo de TRIAS → herramienta |
+| [openTdataCH/ojp-sdk](https://github.com/openTdataCH/ojp-sdk) | **MIT** (`LICENSE`@main, 1.068 B) | 6 | 2025-06-06 | Meta-repo del SDK | ⚠️ índice, no implementación |
+| [openTdataCH/ojp-adapter](https://github.com/openTdataCH/ojp-adapter) | **Apache-2.0** (**`LICENCE`**@main, 11.357 B + `NOTICE`) | 6 | 2025-03-20 | Simplifica petición/respuesta de OJP | ✅ y con patente concedida por Apache-2.0 |
+| [kiliankoe/Trias](https://github.com/kiliankoe/Trias) | **MIT** (`LICENSE`@master, 1.073 B) | 4 | 2020-12-20 | Librería cliente de TRIAS (Swift) | ⚠️ **sin push desde 2020: 72 meses** |
+| [bliksemlabs/ojp-java-model](https://github.com/bliksemlabs/ojp-java-model) | **EUPL-1.2** (`LICENSE.txt`@master, 13.793 B) | 3 | 2024-04-19 | Genera las clases Java desde los XSD de OJP | 🔴 **EUPL: copyleft. NO en encargo propietario** |
+| [openTdataCH/ojp-android](https://github.com/openTdataCH/ojp-android) | **MIT** (`LICENSE`@main, 1.068 B) | 2 | 2026-11-10 | SDK Android de OJP | ⚠️ cliente nativo |
+| [schlpbch/ojp-rest-api](https://github.com/schlpbch/ojp-rest-api) | **Apache-2.0** (`LICENSE`@main, 11.367 B) | 1 | 2021-07-02 | Expone OJP como REST | ✅ **el patrón exacto para poner un agente delante de OJP** |
+
+### 🔴 Los tres que NO se pueden usar, y los dos peores son los del propio organismo de norma
+
+| Repo | Qué es | Concesión en 22 × 2 = 44 rutas |
+|---|---|---|
+| [VDVde/OJP](https://github.com/VDVde/OJP) | **CEN/TS 17118:2017**, la norma | 🔴 **NINGUNA** |
+| [VDVde/TRIAS](https://github.com/VDVde/TRIAS) | **VDV 431-2**, la norma | 🔴 **NINGUNA** |
+| [openmove/ojp-middleware](https://github.com/openmove/ojp-middleware) | OJP → OpenTripPlanner | 🔴 **NINGUNA** |
+
+🔑 **Quinto caso del mismo patrón en dos pasadas** (con `openTdataCH/siri-sx` y
+`hfjelstad/Profile_Documentation_SIRI` de la 109): **el emisor de la norma publica en abierto y NO concede;
+la implementación de tercero sí lleva MIT.** ⇒ `Patrón 173`.
+📌 **Consecuencia práctica para un encargo: el XSD normativo se LEE del repo del organismo y no se
+redistribuye. Lo redistribuible es `openTdataCH/ojp-js` o `schlpbch/ojp-rest-api`.**
+
+### 📌 El deletreo que casi cuesta una fila, y la lección venía comprada de otra KB
+
+`openTdataCH/ojp-adapter` envía su Apache-2.0 en **`LICENCE`**, con C. Un barrido de cuatro nombres —que es
+lo rápido— lo habría publicado como **sin concesión**. **Es el `89-D9` de `retail` literal.** ✅ Esta pasada
+barrió **22 nombres × 2 ramas desde el primer repo** y lo cazó. 🔑 **La disciplina cara se aplicó antes de
+volver a pagarla, y es la primera vez que esta KB puede decir eso de una lección heredada de otra industria.**

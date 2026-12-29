@@ -1,0 +1,642 @@
+{
+ "resumen": {
+  "TRIAS": {
+   "total_count": 899,
+   "devueltos": 30,
+   "positivos_a_mano": 4,
+   "negativos_a_mano": 26,
+   "negativos_DIFICILES": 11,
+   "DOMINIO_si_de_capa_de": 15,
+   "nuevos_de_dominio": 4,
+   "firma_patron_164": false,
+   "positivos": [
+    "VDVde/TRIAS",
+    "andaryjo/trias-client",
+    "JonasJoKuJonas/homeassistant-trias",
+    "kiliankoe/Trias"
+   ],
+   "nuevos": [
+    "VDVde/TRIAS",
+    "andaryjo/trias-client",
+    "JonasJoKuJonas/homeassistant-trias",
+    "kiliankoe/Trias"
+   ],
+   "dificiles": [
+    {
+     "slug": "trias-lab/Documentation",
+     "tokens": [
+      "trias"
+     ],
+     "motivo": "Trias Documents"
+    },
+    {
+     "slug": "hkaiser/TRiAS",
+     "tokens": [
+      "spatial",
+      "trias"
+     ],
+     "motivo": "empresa de GIS alemana difunta"
+    },
+    {
+     "slug": "lareaulab/Trias",
+     "tokens": [
+      "trias"
+     ],
+     "motivo": "modelo encoder-decoder de mRNA eucariota"
+    },
+    {
+     "slug": "triasteam/Trias-PKU",
+     "tokens": [
+      "trias"
+     ],
+     "motivo": "Trias-PKU"
+    },
+    {
+     "slug": "rjoberon/trias-algorithm",
+     "tokens": [
+      "trias"
+     ],
+     "motivo": "conceptos triadicos (analisis formal de conceptos)"
+    },
+    {
+     "slug": "trias-lab/trias-explorer",
+     "tokens": [
+      "trias"
+     ],
+     "motivo": "The lightweight trias block explorer"
+    },
+    {
+     "slug": "trias-lab/Guide",
+     "tokens": [
+      "trias"
+     ],
+     "motivo": "Trias Guide"
+    },
+    {
+     "slug": "trias-project/trias",
+     "tokens": [
+      "trias"
+     ],
+     "motivo": "paquete R de especies exoticas invasoras"
+    },
+    {
+     "slug": "trias-lab/upgrader",
+     "tokens": [
+      "trias"
+     ],
+     "motivo": "trias upgrader tools."
+    },
+    {
+     "slug": "YevheniiSer/trias-team-project",
+     "tokens": [
+      "trias"
+     ],
+     "motivo": ""
+    },
+    {
+     "slug": "dwb/trias",
+     "tokens": [
+      "trias"
+     ],
+     "motivo": "proxy HTTP sobre SSH"
+    }
+   ]
+  },
+  "OJP": {
+   "total_count": 635,
+   "devueltos": 30,
+   "positivos_a_mano": 12,
+   "negativos_a_mano": 18,
+   "negativos_DIFICILES": 0,
+   "DOMINIO_si_de_capa_de": 5,
+   "nuevos_de_dominio": 10,
+   "firma_patron_164": false,
+   "positivos": [
+    "VDVde/OJP",
+    "openTdataCH/ojp-js",
+    "openTdataCH/ojp-demo-app-src",
+    "bliksemlabs/ojp-java-model",
+    "openmove/ojp-middleware",
+    "openTdataCH/ojp-ios",
+    "openTdataCH/ojp-sdk",
+    "malkreide/swiss-transport-mcp",
+    "openTdataCH/ojp-adapter",
+    "openTdataCH/ojp-nova",
+    "schlpbch/ojp-rest-api",
+    "openTdataCH/ojp-android"
+   ],
+   "nuevos": [
+    "VDVde/OJP",
+    "openTdataCH/ojp-js",
+    "openTdataCH/ojp-demo-app-src",
+    "bliksemlabs/ojp-java-model",
+    "openmove/ojp-middleware",
+    "openTdataCH/ojp-ios",
+    "openTdataCH/ojp-sdk",
+    "openTdataCH/ojp-adapter",
+    "schlpbch/ojp-rest-api",
+    "openTdataCH/ojp-android"
+   ],
+   "dificiles": []
+  },
+  "CIF": {
+   "total_count": 40729,
+   "devueltos": 30,
+   "positivos_a_mano": 0,
+   "negativos_a_mano": 30,
+   "negativos_DIFICILES": 0,
+   "DOMINIO_si_de_capa_de": 0,
+   "nuevos_de_dominio": 0,
+   "firma_patron_164": true,
+   "positivos": [],
+   "nuevos": [],
+   "dificiles": []
+  }
+ },
+ "110-P2a": {
+  "con_firma": 1,
+  "de": 3,
+  "bar": 2,
+  "veredicto": "REFUTADA"
+ },
+ "110-P2b": {
+  "agujas_con_10_dificiles": [
+   "TRIAS"
+  ],
+  "maximo": 11,
+  "bar": 1,
+  "veredicto": "ACIERTO"
+ },
+ "110-P2c": {
+  "negativos": 74,
+  "bar": 30,
+  "veredicto": "ACIERTO"
+ },
+ "110-P2d": {
+  "nuevos_de_dominio": 14,
+  "bar": 1,
+  "veredicto": "ACIERTO",
+  "lista": [
+   "VDVde/TRIAS",
+   "andaryjo/trias-client",
+   "JonasJoKuJonas/homeassistant-trias",
+   "kiliankoe/Trias",
+   "VDVde/OJP",
+   "openTdataCH/ojp-js",
+   "openTdataCH/ojp-demo-app-src",
+   "bliksemlabs/ojp-java-model",
+   "openmove/ojp-middleware",
+   "openTdataCH/ojp-ios",
+   "openTdataCH/ojp-sdk",
+   "openTdataCH/ojp-adapter",
+   "schlpbch/ojp-rest-api",
+   "openTdataCH/ojp-android"
+  ]
+ },
+ "negativos": [
+  {
+   "slug": "trias-lab/Documentation",
+   "aguja": "TRIAS",
+   "dificil": true,
+   "desc": "Trias Documents"
+  },
+  {
+   "slug": "hkaiser/TRiAS",
+   "aguja": "TRIAS",
+   "dificil": true,
+   "desc": "10 years after the downfall of the TRiAS GmbH in Germany it's definitely time to release the sources of the TRiAS Spatia"
+  },
+  {
+   "slug": "Tria-Studio/Tria-OS-Docs",
+   "aguja": "TRIAS",
+   "dificil": false,
+   "desc": "Documentation for tria.OS"
+  },
+  {
+   "slug": "lareaulab/Trias",
+   "aguja": "TRIAS",
+   "dificil": true,
+   "desc": "Trias: an encoder-decoder model for generating synthetic eukaryotic mRNA sequences"
+  },
+  {
+   "slug": "abbreviatedman/triassic-park",
+   "aguja": "TRIAS",
+   "dificil": false,
+   "desc": ""
+  },
+  {
+   "slug": "abbreviatedman/triassic-park-codealong",
+   "aguja": "TRIAS",
+   "dificil": false,
+   "desc": ""
+  },
+  {
+   "slug": "triasteam/Trias-PKU",
+   "aguja": "TRIAS",
+   "dificil": true,
+   "desc": "Trias-PKU"
+  },
+  {
+   "slug": "rjoberon/trias-algorithm",
+   "aguja": "TRIAS",
+   "dificil": true,
+   "desc": "An algorithm for computing triadic conepts which fulfill minimal support constraints."
+  },
+  {
+   "slug": "trias-lab/trias-explorer",
+   "aguja": "TRIAS",
+   "dificil": true,
+   "desc": "The lightweight trias block explorer"
+  },
+  {
+   "slug": "triasteam/triasBeta",
+   "aguja": "TRIAS",
+   "dificil": false,
+   "desc": ""
+  },
+  {
+   "slug": "trias-lab/Guide",
+   "aguja": "TRIAS",
+   "dificil": true,
+   "desc": "Trias Guide"
+  },
+  {
+   "slug": "trias-project/trias",
+   "aguja": "TRIAS",
+   "dificil": true,
+   "desc": "R package with functionality for TrIAS and LIFE RIPARIAS"
+  },
+  {
+   "slug": "georgehal/tria",
+   "aguja": "TRIAS",
+   "dificil": false,
+   "desc": "tria"
+  },
+  {
+   "slug": "abbreviatedman/triassic-park-stopping-point-4",
+   "aguja": "TRIAS",
+   "dificil": false,
+   "desc": ""
+  },
+  {
+   "slug": "mukul975/Malware-Sandbox-mcp",
+   "aguja": "TRIAS",
+   "dificil": false,
+   "desc": "Detonate files & URLs in cloud malware sandboxes (Hybrid Analysis, tria.ge, ANY.RUN) and enrich IOCs across MalwareBazaa"
+  },
+  {
+   "slug": "trias-lab/upgrader",
+   "aguja": "TRIAS",
+   "dificil": true,
+   "desc": "trias upgrader tools."
+  },
+  {
+   "slug": "zgimbutas/triasymq",
+   "aguja": "TRIAS",
+   "dificil": false,
+   "desc": "High order quadratures for triangles, squares, cubes, and tetrahedra"
+  },
+  {
+   "slug": "CaptainLexington/triassic",
+   "aguja": "TRIAS",
+   "dificil": false,
+   "desc": "triassic (3sc for short)  is a high-level WebGL rendering engine for ClojureScript"
+  },
+  {
+   "slug": "YevheniiSer/trias-team-project",
+   "aguja": "TRIAS",
+   "dificil": true,
+   "desc": ""
+  },
+  {
+   "slug": "cIosetoyou/triaseIGD",
+   "aguja": "TRIAS",
+   "dificil": false,
+   "desc": ""
+  },
+  {
+   "slug": "mick96/QS-WIFI-D02-TRIAC-2C",
+   "aguja": "TRIAS",
+   "dificil": false,
+   "desc": "Conversion of QS-WIFI-D02-TRIA-2C Tuya based dimmer to Tasmota fw"
+  },
+  {
+   "slug": "lessi2306/TriaZeit",
+   "aguja": "TRIAS",
+   "dificil": false,
+   "desc": "Zeitnahmeprogramm für Tria"
+  },
+  {
+   "slug": "dwb/trias",
+   "aguja": "TRIAS",
+   "dificil": true,
+   "desc": "A nice way to HTTP proxy over SSH in your shell."
+  },
+  {
+   "slug": "winchxyz/tria-prima",
+   "aguja": "TRIAS",
+   "dificil": false,
+   "desc": "Tria Prima: a dark-fantasy alchemy adventure in first person. WebGL 2, fully procedural, plays in the browser."
+  },
+  {
+   "slug": "lessi2306/Tria",
+   "aguja": "TRIAS",
+   "dificil": false,
+   "desc": "Tria-Wettkampfsoftware - Auswertung und Zeiterfassung"
+  },
+  {
+   "slug": "i-do-dev/triasoft-site",
+   "aguja": "TRIAS",
+   "dificil": false,
+   "desc": ""
+  },
+  {
+   "slug": "Open-J-Proxy/ojp",
+   "aguja": "OJP",
+   "dificil": false,
+   "desc": ""
+  },
+  {
+   "slug": "rrobetti/ojp",
+   "aguja": "OJP",
+   "dificil": false,
+   "desc": "Open JDBC Proxy"
+  },
+  {
+   "slug": "OpenJediProject/OJP",
+   "aguja": "OJP",
+   "dificil": false,
+   "desc": "Open Jedi Project Source Code"
+  },
+  {
+   "slug": "RathnavelSubramaniam/i-it-a-and-i-it-b-2024-batch-p2-constructors-using-this-keyword-OJP-Practical2",
+   "aguja": "OJP",
+   "dificil": false,
+   "desc": "i-it-a-and-i-it-b-2024-batch-p2-constructors-using-this-keyword-OJP-Practical2 created by GitHub Classroom"
+  },
+  {
+   "slug": "RathnavelSubramaniam/i-it-a-and-i-it-b-2024-batch-p3-creating-the-stack-class-OJP-Practical3",
+   "aguja": "OJP",
+   "dificil": false,
+   "desc": "i-it-a-and-i-it-b-2024-batch-p3-creating-the-stack-class-OJP-Practical3 created by GitHub Classroom"
+  },
+  {
+   "slug": "RathnavelSubramaniam/i-it-a-and-i-it-b-2024-batch-p1-creating-and-using-a-simple-class-OJP-Practical1",
+   "aguja": "OJP",
+   "dificil": false,
+   "desc": "i-it-a-and-i-it-b-2024-batch-p1-creating-and-using-a-simple-class-OJP-Practical1 created by GitHub Classroom"
+  },
+  {
+   "slug": "hasancse91/LightOJProblems",
+   "aguja": "OJP",
+   "dificil": false,
+   "desc": ""
+  },
+  {
+   "slug": "talas/OpenJK-OJP",
+   "aguja": "OJP",
+   "dificil": false,
+   "desc": "OJP ported to OpenJK"
+  },
+  {
+   "slug": "ramonaoptics/ojph",
+   "aguja": "OJP",
+   "dificil": false,
+   "desc": "OpenJPH Wrappers"
+  },
+  {
+   "slug": "conda-forge/ojph-feedstock",
+   "aguja": "OJP",
+   "dificil": false,
+   "desc": "A conda-smithy repository for ojph."
+  },
+  {
+   "slug": "Open-J-Proxy/ojp-website",
+   "aguja": "OJP",
+   "dificil": false,
+   "desc": "Open J Proxy Website Repository"
+  },
+  {
+   "slug": "Open-J-Proxy/ojp-framework-integration",
+   "aguja": "OJP",
+   "dificil": false,
+   "desc": "Contains integration tests of OJP with the main Java frameworks"
+  },
+  {
+   "slug": "Dastanoyx/ojp-spring-boot-zero-to-hero",
+   "aguja": "OJP",
+   "dificil": false,
+   "desc": "Zero-to-hero guide for Open J Proxy (OJP) with Spring Boot"
+  },
+  {
+   "slug": "ABO7GAG/OJPKG",
+   "aguja": "OJP",
+   "dificil": false,
+   "desc": ""
+  },
+  {
+   "slug": "dimavelko/repo-a0ojpzxn",
+   "aguja": "OJP",
+   "dificil": false,
+   "desc": "Randomly generated repo repo-a0ojpzxn"
+  },
+  {
+   "slug": "OpenJPOG/org.equinoxscripts.ojpog.repacker",
+   "aguja": "OJP",
+   "dificil": false,
+   "desc": "A tool for Jurassic Park: Operation Genesis to repack the model files into the LibGDX .g3dj format."
+  },
+  {
+   "slug": "patrykjasik/OJP-GitHub-VS2013",
+   "aguja": "OJP",
+   "dificil": false,
+   "desc": "Projekt testowy - Obiektowe Języki Programowania"
+  },
+  {
+   "slug": "lxhcaicai/OJProblemStudy",
+   "aguja": "OJP",
+   "dificil": false,
+   "desc": ""
+  },
+  {
+   "slug": "weiaicunzai/pytorch-cifar100",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "Practice on cifar100(ResNet, DenseNet, VGG, GoogleNet, InceptionV3, InceptionV4, Inception-ResNetv2, Xception, Resnet In"
+  },
+  {
+   "slug": "kuangliu/pytorch-cifar",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "95.47% on CIFAR10 with PyTorch"
+  },
+  {
+   "slug": "akamaster/pytorch_resnet_cifar10",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "Proper implementation of ResNet-s for CIFAR10/100 in pytorch that matches description of the original paper."
+  },
+  {
+   "slug": "facebookresearch/mixup-cifar10",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "mixup: Beyond Empirical Risk Minimization"
+  },
+  {
+   "slug": "persistforever/cifar10-tensorflow",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "cifar10数据集上进行图片分类，基于tensorflow框架，旨在探究不同的改进策略对分类准确率的影响，如何一步步得提高准确率"
+  },
+  {
+   "slug": "huyvnphan/PyTorch_CIFAR10",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "Pretrained TorchVision models on CIFAR10 dataset (with weights)"
+  },
+  {
+   "slug": "wa2c/cifs-documents-provider",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "CIFS Documents Provider"
+  },
+  {
+   "slug": "kentaroy47/vision-transformers-cifar10",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "Let's train vision transformers (ViT) for cifar10/cifar100/Imagenet "
+  },
+  {
+   "slug": "tysam-code/hlb-CIFAR10",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "Train to 94% on CIFAR-10 in <6.3 seconds on a single A100. Or ~95.79% in ~110 seconds (or less!)"
+  },
+  {
+   "slug": "MadryLab/cifar10_challenge",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": " A challenge to explore adversarial robustness of neural networks on CIFAR10."
+  },
+  {
+   "slug": "davidcpage/cifar10-fast",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": ""
+  },
+  {
+   "slug": "LenkaV/CIF",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "Composite Indicators Framework for Business Cycle Analysis"
+  },
+  {
+   "slug": "chengyangfu/pytorch-vgg-cifar10",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "This is the PyTorch implementation of VGG network trained on CIFAR10 dataset "
+  },
+  {
+   "slug": "namjaejeon/ksmbd",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "ksmbd kernel server(SMB/CIFS server)"
+  },
+  {
+   "slug": "ContainX/docker-volume-netshare",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "Docker NFS, AWS EFS, Ceph & Samba/CIFS Volume Plugin"
+  },
+  {
+   "slug": "BIGBALLON/cifar-10-cnn",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "Play deep learning with CIFAR datasets "
+  },
+  {
+   "slug": "yhlleo/tensorflow.cifar10",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "The examples of image recognition with the dataset CIFAR10 via tensorflow."
+  },
+  {
+   "slug": "ethanhe42/resnet-cifar10-caffe",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "ResNet-20/32/44/56/110 on CIFAR-10 with Caffe"
+  },
+  {
+   "slug": "BIGBALLON/CIFAR-ZOO",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "PyTorch implementation of CNNs for CIFAR benchmark"
+  },
+  {
+   "slug": "soapisnotfat/pytorch-cifar10",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "pytorch and cifar10"
+  },
+  {
+   "slug": "wolfib/image-classification-CIFAR10-tf",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "Simple Image Classification Models for the CIFAR-10 dataset using TensorFlow"
+  },
+  {
+   "slug": "fstab/cifs",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "CIFS Flexvolume Plugin for Kubernetes"
+  },
+  {
+   "slug": "deep-diver/CIFAR10-img-classification-tensorflow",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "image classification with CIFAR10 dataset w/ Tensorflow"
+  },
+  {
+   "slug": "KellerJordan/cifar10-airbench",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "CIFAR-10 speedruns: 94% in 2.6 seconds and 96% in 27 seconds"
+  },
+  {
+   "slug": "edickie/ciftify",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "The tools of the Human Connectome Project (HCP) adapted for working with non-HCP datasets"
+  },
+  {
+   "slug": "nagadomi/kaggle-cifar10-torch7",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "Code for Kaggle-CIFAR10 competition. 5th place."
+  },
+  {
+   "slug": "junyuseu/ResNet-on-Cifar10",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "Reimplementation ResNet on cifar10 with caffe"
+  },
+  {
+   "slug": "geifmany/cifar-vgg",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "VGG16 models for CIFAR-10 and CIFAR-100 using Keras"
+  },
+  {
+   "slug": "alexisbcook/keras_transfer_cifar10",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "Object classification with CIFAR-10 using transfer learning"
+  },
+  {
+   "slug": "adobe/aem-cif-guides-venia",
+   "aguja": "CIF",
+   "dificil": false,
+   "desc": "AEM CIF Venia Project"
+  }
+ ]
+}

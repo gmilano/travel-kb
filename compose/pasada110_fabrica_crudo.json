@@ -1,0 +1,1074 @@
+{
+ "agujas": {
+  "TRIAS": {
+   "total_count": 899,
+   "devueltos": 30,
+   "DOMINIO_si_por_capa": 15,
+   "fichas": [
+    {
+     "slug": "trias-lab/Documentation",
+     "estrellas": 30,
+     "desc": "Trias Documents",
+     "lic_api": null,
+     "pushed_at": "2019-02-15T07:32:08Z",
+     "capa": "normas_transporte",
+     "terminos_capa": [
+      "trias"
+     ],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "VDVde/TRIAS",
+     "estrellas": 29,
+     "desc": "VDV 431-2 TRIAS",
+     "lic_api": null,
+     "pushed_at": "2022-12-15T13:23:47Z",
+     "capa": "normas_transporte",
+     "terminos_capa": [
+      "trias"
+     ],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "hkaiser/TRiAS",
+     "estrellas": 11,
+     "desc": "10 years after the downfall of the TRiAS GmbH in Germany it's definitely time to release the sources of the TRiAS Spatial Information System for the Windows platform to t",
+     "lic_api": null,
+     "pushed_at": "2012-11-11T02:49:32Z",
+     "capa": "geo",
+     "terminos_capa": [
+      "spatial",
+      "trias"
+     ],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "andaryjo/trias-client",
+     "estrellas": 21,
+     "desc": "Lean Node.js client for public transport TRIAS APIs",
+     "lic_api": "ISC",
+     "pushed_at": "2023-10-10T10:35:12Z",
+     "capa": "normas_transporte",
+     "terminos_capa": [
+      "trias"
+     ],
+     "admite_v2": true,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Tria-Studio/Tria-OS-Docs",
+     "estrellas": 4,
+     "desc": "Documentation for tria.OS",
+     "lic_api": null,
+     "pushed_at": "2022-05-18T19:04:23Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "lareaulab/Trias",
+     "estrellas": 14,
+     "desc": "Trias: an encoder-decoder model for generating synthetic eukaryotic mRNA sequences",
+     "lic_api": "MIT",
+     "pushed_at": "2026-04-28T22:02:06Z",
+     "capa": "normas_transporte",
+     "terminos_capa": [
+      "trias"
+     ],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "abbreviatedman/triassic-park",
+     "estrellas": 0,
+     "desc": "",
+     "lic_api": null,
+     "pushed_at": "2021-11-18T15:05:44Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "abbreviatedman/triassic-park-codealong",
+     "estrellas": 0,
+     "desc": "",
+     "lic_api": null,
+     "pushed_at": "2021-11-18T15:21:35Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "triasteam/Trias-PKU",
+     "estrellas": 2,
+     "desc": "Trias-PKU",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2019-09-07T04:43:15Z",
+     "capa": "normas_transporte",
+     "terminos_capa": [
+      "trias"
+     ],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "JonasJoKuJonas/homeassistant-trias",
+     "estrellas": 7,
+     "desc": "Public Transport (ÖPNV) real-time departures and journey planning via TRIAS API for Home Assistant.",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-18T11:13:19Z",
+     "capa": "normas_transporte",
+     "terminos_capa": [
+      "trias"
+     ],
+     "admite_v2": true,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "rjoberon/trias-algorithm",
+     "estrellas": 5,
+     "desc": "An algorithm for computing triadic conepts which fulfill minimal support constraints.",
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2013-04-05T07:03:56Z",
+     "capa": "normas_transporte",
+     "terminos_capa": [
+      "trias"
+     ],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "trias-lab/trias-explorer",
+     "estrellas": 9,
+     "desc": "The lightweight trias block explorer",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2022-01-26T06:10:07Z",
+     "capa": "normas_transporte",
+     "terminos_capa": [
+      "trias"
+     ],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "triasteam/triasBeta",
+     "estrellas": 4,
+     "desc": "",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2023-03-01T02:38:00Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "trias-lab/Guide",
+     "estrellas": 3,
+     "desc": "Trias Guide",
+     "lic_api": null,
+     "pushed_at": "2020-07-09T02:57:37Z",
+     "capa": "normas_transporte",
+     "terminos_capa": [
+      "trias"
+     ],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "trias-project/trias",
+     "estrellas": 5,
+     "desc": "R package with functionality for TrIAS and LIFE RIPARIAS",
+     "lic_api": "MIT",
+     "pushed_at": "2026-07-01T09:37:00Z",
+     "capa": "normas_transporte",
+     "terminos_capa": [
+      "trias"
+     ],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "georgehal/tria",
+     "estrellas": 16,
+     "desc": "tria",
+     "lic_api": null,
+     "pushed_at": "2024-05-20T10:28:10Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "abbreviatedman/triassic-park-stopping-point-4",
+     "estrellas": 0,
+     "desc": "",
+     "lic_api": null,
+     "pushed_at": "2021-11-18T23:10:32Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "mukul975/Malware-Sandbox-mcp",
+     "estrellas": 43,
+     "desc": "Detonate files & URLs in cloud malware sandboxes (Hybrid Analysis, tria.ge, ANY.RUN) and enrich IOCs across MalwareBazaar, ThreatFox, URLhaus, Feodo, URLScan & VirusTotal",
+     "lic_api": "MIT",
+     "pushed_at": "2026-08-05T03:54:31Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "trias-lab/upgrader",
+     "estrellas": 1,
+     "desc": "trias upgrader tools.",
+     "lic_api": null,
+     "pushed_at": "2022-12-08T02:35:04Z",
+     "capa": "normas_transporte",
+     "terminos_capa": [
+      "trias"
+     ],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "zgimbutas/triasymq",
+     "estrellas": 13,
+     "desc": "High order quadratures for triangles, squares, cubes, and tetrahedra",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-09-19T23:11:31Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "CaptainLexington/triassic",
+     "estrellas": 2,
+     "desc": "triassic (3sc for short)  is a high-level WebGL rendering engine for ClojureScript",
+     "lic_api": null,
+     "pushed_at": "2016-02-22T20:35:23Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "kiliankoe/Trias",
+     "estrellas": 4,
+     "desc": "🚏 TRIAS client library",
+     "lic_api": "MIT",
+     "pushed_at": "2020-12-20T12:09:29Z",
+     "capa": "normas_transporte",
+     "terminos_capa": [
+      "trias"
+     ],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "YevheniiSer/trias-team-project",
+     "estrellas": 0,
+     "desc": "",
+     "lic_api": null,
+     "pushed_at": "2023-10-05T13:26:57Z",
+     "capa": "normas_transporte",
+     "terminos_capa": [
+      "trias"
+     ],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "cIosetoyou/triaseIGD",
+     "estrellas": 0,
+     "desc": "",
+     "lic_api": null,
+     "pushed_at": "2026-04-22T08:04:34Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "mick96/QS-WIFI-D02-TRIAC-2C",
+     "estrellas": 3,
+     "desc": "Conversion of QS-WIFI-D02-TRIA-2C Tuya based dimmer to Tasmota fw",
+     "lic_api": null,
+     "pushed_at": "2020-05-16T18:34:13Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "lessi2306/TriaZeit",
+     "estrellas": 5,
+     "desc": "Zeitnahmeprogramm für Tria",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2018-10-17T09:32:14Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "dwb/trias",
+     "estrellas": 4,
+     "desc": "A nice way to HTTP proxy over SSH in your shell.",
+     "lic_api": null,
+     "pushed_at": "2016-11-04T12:23:55Z",
+     "capa": "normas_transporte",
+     "terminos_capa": [
+      "trias"
+     ],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "winchxyz/tria-prima",
+     "estrellas": 6,
+     "desc": "Tria Prima: a dark-fantasy alchemy adventure in first person. WebGL 2, fully procedural, plays in the browser.",
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-10T08:50:09Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "lessi2306/Tria",
+     "estrellas": 6,
+     "desc": "Tria-Wettkampfsoftware - Auswertung und Zeiterfassung",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2018-10-17T09:33:28Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "i-do-dev/triasoft-site",
+     "estrellas": 0,
+     "desc": "",
+     "lic_api": null,
+     "pushed_at": "2025-12-15T11:18:06Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    }
+   ],
+   "firma_patron_164": false
+  },
+  "OJP": {
+   "total_count": 635,
+   "devueltos": 30,
+   "DOMINIO_si_por_capa": 5,
+   "fichas": [
+    {
+     "slug": "Open-J-Proxy/ojp",
+     "estrellas": 245,
+     "desc": "",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29T14:31:00Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "VDVde/OJP",
+     "estrellas": 42,
+     "desc": "Open API for distributed journey planning. CEN/TS 17118:2017.",
+     "lic_api": null,
+     "pushed_at": "2026-11-09T11:05:25Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "rrobetti/ojp",
+     "estrellas": 13,
+     "desc": "Open JDBC Proxy",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2025-09-11T06:31:23Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "openTdataCH/ojp-js",
+     "estrellas": 7,
+     "desc": "OJP Javascript SDK",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-04T18:34:34Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "OpenJediProject/OJP",
+     "estrellas": 13,
+     "desc": "Open Jedi Project Source Code",
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2018-10-21T21:09:22Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "RathnavelSubramaniam/i-it-a-and-i-it-b-2024-batch-p2-constructors-using-this-keyword-OJP-Practical2",
+     "estrellas": 0,
+     "desc": "i-it-a-and-i-it-b-2024-batch-p2-constructors-using-this-keyword-OJP-Practical2 created by GitHub Classroom",
+     "lic_api": null,
+     "pushed_at": "2024-12-09T10:21:33Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "openTdataCH/ojp-demo-app-src",
+     "estrellas": 20,
+     "desc": "OJP Demo GUI",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-11T19:18:42Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "RathnavelSubramaniam/i-it-a-and-i-it-b-2024-batch-p3-creating-the-stack-class-OJP-Practical3",
+     "estrellas": 0,
+     "desc": "i-it-a-and-i-it-b-2024-batch-p3-creating-the-stack-class-OJP-Practical3 created by GitHub Classroom",
+     "lic_api": null,
+     "pushed_at": "2024-12-17T04:01:34Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "RathnavelSubramaniam/i-it-a-and-i-it-b-2024-batch-p1-creating-and-using-a-simple-class-OJP-Practical1",
+     "estrellas": 0,
+     "desc": "i-it-a-and-i-it-b-2024-batch-p1-creating-and-using-a-simple-class-OJP-Practical1 created by GitHub Classroom",
+     "lic_api": null,
+     "pushed_at": "2024-12-04T09:08:29Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "bliksemlabs/ojp-java-model",
+     "estrellas": 3,
+     "desc": "Generate the classe for OJP XSD's",
+     "lic_api": "EUPL-1.2",
+     "pushed_at": "2024-04-19T06:37:17Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "hasancse91/LightOJProblems",
+     "estrellas": 5,
+     "desc": "",
+     "lic_api": null,
+     "pushed_at": "2016-12-13T14:26:12Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "talas/OpenJK-OJP",
+     "estrellas": 3,
+     "desc": "OJP ported to OpenJK",
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2023-05-27T10:35:35Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "openmove/ojp-middleware",
+     "estrellas": 4,
+     "desc": "Open API for distributed Journey Planning to OpenTripPlanner Middleware as a OJP Passive System.",
+     "lic_api": null,
+     "pushed_at": "2026-02-26T14:51:01Z",
+     "capa": "ruteo",
+     "terminos_capa": [
+      "opentripplanner"
+     ],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ramonaoptics/ojph",
+     "estrellas": 0,
+     "desc": "OpenJPH Wrappers",
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-12-28T02:27:57Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "conda-forge/ojph-feedstock",
+     "estrellas": 0,
+     "desc": "A conda-smithy repository for ojph.",
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-12-28T08:59:15Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "openTdataCH/ojp-ios",
+     "estrellas": 10,
+     "desc": "Open Journey Planner SDK for iOS and other Apple platforms ",
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-03T07:54:26Z",
+     "capa": "ruteo",
+     "terminos_capa": [
+      "journey planner"
+     ],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "openTdataCH/ojp-sdk",
+     "estrellas": 6,
+     "desc": "Meta OJP SDK repo",
+     "lic_api": "MIT",
+     "pushed_at": "2025-06-06T14:09:20Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "malkreide/swiss-transport-mcp",
+     "estrellas": 8,
+     "desc": "MCP Server for Swiss public transport – OJP journey planner, real-time departures, disruptions, occupancy, ticket prices, train formations and open data from opentranspor",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-11T18:27:00Z",
+     "capa": "ruteo",
+     "terminos_capa": [
+      "journey planner"
+     ],
+     "admite_v2": true,
+     "ya_en_la_kb": true
+    },
+    {
+     "slug": "openTdataCH/ojp-adapter",
+     "estrellas": 6,
+     "desc": "Open Journey Planner library to simplify request/response handling",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2025-03-20T07:38:18Z",
+     "capa": "ruteo",
+     "terminos_capa": [
+      "journey planner"
+     ],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Open-J-Proxy/ojp-website",
+     "estrellas": 1,
+     "desc": "Open J Proxy Website Repository",
+     "lic_api": null,
+     "pushed_at": "2026-11-17T08:01:52Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "openTdataCH/ojp-nova",
+     "estrellas": 5,
+     "desc": "Interface between OJP and NOVA to return an OJPFareDelivery",
+     "lic_api": null,
+     "pushed_at": "2026-12-22T12:30:58Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": true
+    },
+    {
+     "slug": "Open-J-Proxy/ojp-framework-integration",
+     "estrellas": 0,
+     "desc": "Contains integration tests of OJP with the main Java frameworks",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-11-24T12:10:14Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "schlpbch/ojp-rest-api",
+     "estrellas": 1,
+     "desc": "Exposes part of the Open Journey Planner (OJP) API as a REST service.",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2021-07-02T06:37:49Z",
+     "capa": "ruteo",
+     "terminos_capa": [
+      "journey planner"
+     ],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Dastanoyx/ojp-spring-boot-zero-to-hero",
+     "estrellas": 7,
+     "desc": "Zero-to-hero guide for Open J Proxy (OJP) with Spring Boot",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-06-28T17:08:11Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ABO7GAG/OJPKG",
+     "estrellas": 3,
+     "desc": "",
+     "lic_api": null,
+     "pushed_at": "2026-10-10T20:40:51Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "openTdataCH/ojp-android",
+     "estrellas": 2,
+     "desc": "OJP Android SDK",
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-10T13:38:48Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "dimavelko/repo-a0ojpzxn",
+     "estrellas": 4,
+     "desc": "Randomly generated repo repo-a0ojpzxn",
+     "lic_api": null,
+     "pushed_at": "2024-12-19T09:08:14Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "OpenJPOG/org.equinoxscripts.ojpog.repacker",
+     "estrellas": 4,
+     "desc": "A tool for Jurassic Park: Operation Genesis to repack the model files into the LibGDX .g3dj format.",
+     "lic_api": null,
+     "pushed_at": "2017-04-24T03:12:46Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "patrykjasik/OJP-GitHub-VS2013",
+     "estrellas": 0,
+     "desc": "Projekt testowy - Obiektowe Języki Programowania",
+     "lic_api": null,
+     "pushed_at": "2015-04-15T14:32:29Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "lxhcaicai/OJProblemStudy",
+     "estrellas": 2,
+     "desc": "",
+     "lic_api": null,
+     "pushed_at": "2024-06-02T09:12:36Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    }
+   ],
+   "firma_patron_164": false
+  },
+  "CIF": {
+   "total_count": 40729,
+   "devueltos": 30,
+   "DOMINIO_si_por_capa": 0,
+   "fichas": [
+    {
+     "slug": "weiaicunzai/pytorch-cifar100",
+     "estrellas": 4777,
+     "desc": "Practice on cifar100(ResNet, DenseNet, VGG, GoogleNet, InceptionV3, InceptionV4, Inception-ResNetv2, Xception, Resnet In Resnet, ResNext,ShuffleNet, ShuffleNetv2, MobileN",
+     "lic_api": null,
+     "pushed_at": "2024-07-15T16:58:28Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "kuangliu/pytorch-cifar",
+     "estrellas": 6448,
+     "desc": "95.47% on CIFAR10 with PyTorch",
+     "lic_api": "MIT",
+     "pushed_at": "2023-02-24T10:06:53Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "akamaster/pytorch_resnet_cifar10",
+     "estrellas": 1374,
+     "desc": "Proper implementation of ResNet-s for CIFAR10/100 in pytorch that matches description of the original paper.",
+     "lic_api": "BSD-2-Clause",
+     "pushed_at": "2024-06-18T20:29:09Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "facebookresearch/mixup-cifar10",
+     "estrellas": 1192,
+     "desc": "mixup: Beyond Empirical Risk Minimization",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2021-10-12T21:33:03Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "persistforever/cifar10-tensorflow",
+     "estrellas": 576,
+     "desc": "cifar10数据集上进行图片分类，基于tensorflow框架，旨在探究不同的改进策略对分类准确率的影响，如何一步步得提高准确率",
+     "lic_api": null,
+     "pushed_at": "2018-09-11T13:48:58Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "huyvnphan/PyTorch_CIFAR10",
+     "estrellas": 698,
+     "desc": "Pretrained TorchVision models on CIFAR10 dataset (with weights)",
+     "lic_api": "MIT",
+     "pushed_at": "2023-06-24T17:11:21Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "wa2c/cifs-documents-provider",
+     "estrellas": 534,
+     "desc": "CIFS Documents Provider",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-27T11:26:41Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "kentaroy47/vision-transformers-cifar10",
+     "estrellas": 727,
+     "desc": "Let's train vision transformers (ViT) for cifar10/cifar100/Imagenet ",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-21T03:47:23Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "tysam-code/hlb-CIFAR10",
+     "estrellas": 1316,
+     "desc": "Train to 94% on CIFAR-10 in <6.3 seconds on a single A100. Or ~95.79% in ~110 seconds (or less!)",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2024-12-18T03:12:35Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "MadryLab/cifar10_challenge",
+     "estrellas": 508,
+     "desc": " A challenge to explore adversarial robustness of neural networks on CIFAR10.",
+     "lic_api": "MIT",
+     "pushed_at": "2021-08-30T18:03:57Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "davidcpage/cifar10-fast",
+     "estrellas": 536,
+     "desc": "",
+     "lic_api": "MIT",
+     "pushed_at": "2021-12-30T07:27:37Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "LenkaV/CIF",
+     "estrellas": 66,
+     "desc": "Composite Indicators Framework for Business Cycle Analysis",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2022-06-18T15:43:01Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "chengyangfu/pytorch-vgg-cifar10",
+     "estrellas": 358,
+     "desc": "This is the PyTorch implementation of VGG network trained on CIFAR10 dataset ",
+     "lic_api": "MIT",
+     "pushed_at": "2019-04-30T16:51:20Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "namjaejeon/ksmbd",
+     "estrellas": 380,
+     "desc": "ksmbd kernel server(SMB/CIFS server)",
+     "lic_api": null,
+     "pushed_at": "2026-06-18T14:20:47Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ContainX/docker-volume-netshare",
+     "estrellas": 1140,
+     "desc": "Docker NFS, AWS EFS, Ceph & Samba/CIFS Volume Plugin",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2021-04-12T10:34:49Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "BIGBALLON/cifar-10-cnn",
+     "estrellas": 841,
+     "desc": "Play deep learning with CIFAR datasets ",
+     "lic_api": "MIT",
+     "pushed_at": "2020-08-27T16:05:17Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "yhlleo/tensorflow.cifar10",
+     "estrellas": 129,
+     "desc": "The examples of image recognition with the dataset CIFAR10 via tensorflow.",
+     "lic_api": null,
+     "pushed_at": "2019-01-16T15:02:50Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ethanhe42/resnet-cifar10-caffe",
+     "estrellas": 191,
+     "desc": "ResNet-20/32/44/56/110 on CIFAR-10 with Caffe",
+     "lic_api": "MIT",
+     "pushed_at": "2024-05-02T06:48:14Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "BIGBALLON/CIFAR-ZOO",
+     "estrellas": 706,
+     "desc": "PyTorch implementation of CNNs for CIFAR benchmark",
+     "lic_api": "MIT",
+     "pushed_at": "2021-02-20T05:14:24Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "soapisnotfat/pytorch-cifar10",
+     "estrellas": 217,
+     "desc": "pytorch and cifar10",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2021-04-07T16:23:15Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "wolfib/image-classification-CIFAR10-tf",
+     "estrellas": 156,
+     "desc": "Simple Image Classification Models for the CIFAR-10 dataset using TensorFlow",
+     "lic_api": "MIT",
+     "pushed_at": "2017-03-23T12:44:22Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "fstab/cifs",
+     "estrellas": 215,
+     "desc": "CIFS Flexvolume Plugin for Kubernetes",
+     "lic_api": "MIT",
+     "pushed_at": "2022-08-04T10:15:05Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "deep-diver/CIFAR10-img-classification-tensorflow",
+     "estrellas": 142,
+     "desc": "image classification with CIFAR10 dataset w/ Tensorflow",
+     "lic_api": null,
+     "pushed_at": "2022-11-19T13:16:55Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "KellerJordan/cifar10-airbench",
+     "estrellas": 401,
+     "desc": "CIFAR-10 speedruns: 94% in 2.6 seconds and 96% in 27 seconds",
+     "lic_api": "MIT",
+     "pushed_at": "2025-11-15T22:31:56Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "edickie/ciftify",
+     "estrellas": 136,
+     "desc": "The tools of the Human Connectome Project (HCP) adapted for working with non-HCP datasets",
+     "lic_api": "MIT",
+     "pushed_at": "2022-11-08T23:17:50Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "nagadomi/kaggle-cifar10-torch7",
+     "estrellas": 245,
+     "desc": "Code for Kaggle-CIFAR10 competition. 5th place.",
+     "lic_api": "MIT",
+     "pushed_at": "2016-03-01T04:09:19Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "junyuseu/ResNet-on-Cifar10",
+     "estrellas": 127,
+     "desc": "Reimplementation ResNet on cifar10 with caffe",
+     "lic_api": null,
+     "pushed_at": "2017-03-29T04:51:43Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "geifmany/cifar-vgg",
+     "estrellas": 225,
+     "desc": "VGG16 models for CIFAR-10 and CIFAR-100 using Keras",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2021-10-14T06:10:01Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "alexisbcook/keras_transfer_cifar10",
+     "estrellas": 132,
+     "desc": "Object classification with CIFAR-10 using transfer learning",
+     "lic_api": null,
+     "pushed_at": "2021-06-27T13:55:59Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "adobe/aem-cif-guides-venia",
+     "estrellas": 43,
+     "desc": "AEM CIF Venia Project",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-18T11:49:20Z",
+     "capa": null,
+     "terminos_capa": [],
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    }
+   ],
+   "firma_patron_164": true
+  }
+ },
+ "slugs_ya_en_la_kb": 1817,
+ "V2": [
+  "bus",
+  "coach",
+  "timetable",
+  "transport",
+  "tube",
+  "metro",
+  "stop",
+  "route",
+  "departure",
+  "arrival",
+  "tnds"
+ ],
+ "procedencia_capas": "extraido por `ast` de pasada106_capas.py: 4 nodos de 75 de nivel superior; 6 capas, 128 terminos"
+}

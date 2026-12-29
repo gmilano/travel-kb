@@ -1,0 +1,68 @@
+[
+ {
+  "slug": "michaelpersonal/trip-optimizer",
+  "existe": true,
+  "estrellas": 36,
+  "pushed_at": "2026-04-02",
+  "lic_api": null,
+  "desc": "Autonomously optimize travel plans using the autoresearch pattern"
+ },
+ {
+  "slug": "mater1996/travel-planning",
+  "existe": true,
+  "estrellas": 354,
+  "pushed_at": "2026-10-08",
+  "lic_api": "NOASSERTION",
+  "desc": "travel planning"
+ },
+ {
+  "slug": "alibaba-flyai/flyai-skill",
+  "existe": true,
+  "estrellas": 1322,
+  "pushed_at": "2026-11-30",
+  "lic_api": "MIT",
+  "desc": "fly ai agent skill"
+ },
+ {
+  "slug": "Trunks820/Yuntu",
+  "existe": true,
+  "estrellas": 54,
+  "pushed_at": "2026-11-23",
+  "lic_api": "MIT",
+  "desc": "AI travel planning engine with deterministic route scheduling, verified POIs, and fact-grounded LLM generation."
+ },
+ {
+  "slug": "RajveerSingh-24/ai_travel_agent",
+  "existe": true,
+  "estrellas": 7,
+  "pushed_at": "2026-09-01",
+  "lic_api": "MIT",
+  "desc": ""
+ },
+ {
+  "slug": "pydevcasts/TravelAI",
+  "existe": false,
+  "nota": "422/err: gh: Validation Failed (HTTP 422)"
+ },
+ {
+  "slug": "unseen1980/awesome-travel",
+  "existe": true,
+  "estrellas": 423,
+  "pushed_at": "2026-12-03",
+  "lic_api": "MIT",
+  "desc": "Do you want to build a travel app?"
+ },
+ {
+  "slug": "VirajMishra1/wander-agent",
+  "existe": true,
+  "estrellas": 11,
+  "pushed_at": "2026-10-04",
+  "lic_api": "MIT",
+  "desc": "Your AI's personal travel agent — 66 tools, zero API keys. Flights (incl. fares airlines hide), hotels, visas, weather, points & miles, via MCP."
+ },
+ {
+  "slug": "yealexchen/flyai",
+  "existe": false,
+  "nota": "422/err: gh: Validation Failed (HTTP 422)"
+ }
+]

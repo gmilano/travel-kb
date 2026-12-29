@@ -4716,3 +4716,36 @@ customizable como open source — **y por eso ninguna entra en la tabla de plata
 (Apache OFBiz, Apache-2.0; ERPNext, GPL-3.0; Odoo) y **travel-específico bajo GPL o sin licencia declarada**
 (iCaro GPLv2, `travelcrm` sin licencia, Travilo sin licencia). **Es el mismo resultado que las pasadas
 anteriores y se dice en vez de rellenarse: no hay ERP/CRM de viaje permisivo que recomendar.**
+
+## Pasada 110 (2026-12-29) — La consulta de verticales devuelve el MISMO inventario por OCTAVA vez, y esta vez se nombra la trampa de licencia que trae dentro
+
+La consulta obligada `open source platform travel ERP CRM MIT Apache` devolvió, por **octava pasada
+consecutiva**, el mismo conjunto: **ERP genérico permisivo** y **travel-específico bajo copyleft o sin
+licencia declarada**. **Cero plataformas verticales de viaje nuevas bajo MIT o Apache-2.0.**
+
+| Lo que devolvió | Licencia según la fuente | Lectura de esta KB |
+|---|---|---|
+| **Apache OFBiz** | **Apache-2.0** | ✅ permisivo, pero **ERP genérico**: el modelo de viaje hay que construirlo entero |
+| **ERPNext** | **GPL-3.0** | 🔴 copyleft; ya marcado así desde la pasada 56 |
+| **Odoo** (community) | LGPL-3.0 | ⚠️ sigue siendo la base vertical más viable, con su copyleft dicho |
+| `phptravels` *(open source edition)* | «MIT, GPL **y** Apache-2.0» a la vez | 🔴 **tres licencias incompatibles anunciadas para el mismo producto, y una edición «Pro» comercial al lado: es MARKETING DE VENDEDOR, no una concesión.** No se inventaría |
+| `travelcrm` (PyPI, Pyramid) | **no declarada** | 🔴 sin concesión localizable |
+| `icaro` (SourceForge) | **GPLv2** | 🔴 copyleft |
+| `Travilo` (SourceForge) | no declarada | 🔴 sin concesión |
+
+### 🥇 La trampa nueva de esta pasada, y es de las que pasan por permisivas
+
+🔴 **`Twenty` (CRM) aparece en los rankings de «ERP/CRM open source más estrellados» bajo
+`Business Source License 1.1`.** **BSL 1.1 NO es open source**: es *source-available* con cláusula de uso
+restringido y conversión diferida. 🔑 **En una tabla ordenada por estrellas, BSL se lee exactamente igual que
+MIT, y un encargo que la copie hereda una restricción de uso.** 📌 **Esta KB ya tenía `Twenty` inventariado
+desde el estrato de `retail`; lo que se añade hoy es la ETIQUETA DE RIESGO, no la fila.**
+
+### 📌 Lo que SÍ se mueve en este archivo: la capa de NORMA bajo el planificador
+
+La 109 añadió la capa de norma bajo el PMS. **Esta pasada añade la capa de norma bajo el PLANIFICADOR
+MULTIMODAL:** una vertical de movilidad que tenga que cruzar dos autoridades de transporte ya no empieza en un
+framework vacío, **empieza en `openTdataCH/ojp-js` (MIT) o `schlpbch/ojp-rest-api` (Apache-2.0)** y expone
+OJP como REST. **Ver `repos/foundations.md`, pasada 110.**
+🔑 **Es la respuesta honesta a ocho pasadas de «no hay ERP de viaje permisivo»: no lo hay, pero el hueco real
+nunca fue el ERP — era el PROTOCOLO, y ése sí tiene inventario permisivo desde hoy.**
