@@ -1,0 +1,338 @@
+{
+ "denominador": 14,
+ "slugs": [
+  "0lucamarangon-qhse/green-claims-it",
+  "ApertureLabsLtd/RFIDler",
+  "HL7/davinci-pas",
+  "HL7/fhir-ips",
+  "Mrwwwwwwww/PetWaymark",
+  "RHerAle/SkiNav",
+  "YONHKAN11/child-abduction-family-law-research",
+  "baturin/wikivoyage-listings",
+  "benct/iata-utils",
+  "eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework",
+  "legalize-dev/legalize-eu",
+  "not-a-bank/open-banking-tracker-data",
+  "open-meteo/open-meteo",
+  "swlines/CIFReader"
+ ],
+ "107-P3a": {
+  "bar": ">= 0,50 (>=7)",
+  "medido": 3,
+  "tasa": 0.2143,
+  "estado": "REFUTADA",
+  "ambos": [
+   "Mrwwwwwwww/PetWaymark",
+   "RHerAle/SkiNav",
+   "not-a-bank/open-banking-tracker-data"
+  ]
+ },
+ "107-P3b": {
+  "bar": "[0,07 , 0,50] = 1 a 7",
+  "medido": 11,
+  "tasa": 0.7857,
+  "estado": "REFUTADA",
+  "un_fichero": [
+   "0lucamarangon-qhse/green-claims-it",
+   "ApertureLabsLtd/RFIDler",
+   "HL7/davinci-pas",
+   "HL7/fhir-ips",
+   "YONHKAN11/child-abduction-family-law-research",
+   "baturin/wikivoyage-listings",
+   "benct/iata-utils",
+   "eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework",
+   "legalize-dev/legalize-eu",
+   "open-meteo/open-meteo",
+   "swlines/CIFReader"
+  ],
+  "ningun_fichero": []
+ },
+ "grafias": [
+  "LICENSE",
+  "LICENSE.txt",
+  "LICENSE.md",
+  "LICENCE",
+  "LICENCE.txt",
+  "LICENCE.md",
+  "COPYING",
+  "COPYING.txt",
+  "COPYRIGHT",
+  "NOTICE",
+  "LICENSE-MIT",
+  "LICENSE-APACHE",
+  "LICENSES/CC-BY-4.0.txt",
+  "LICENSES/CC0-1.0.txt",
+  "LICENSES/MIT.txt",
+  "LICENSE.CC-BY-4.0",
+  "DATA_LICENSE",
+  "data/LICENSE",
+  "LICENSE-DATA",
+  "LICENSE.data"
+ ],
+ "ramas": [
+  "main",
+  "master"
+ ],
+ "por_repo": {
+  "0lucamarangon-qhse/green-claims-it": {
+   "rutas_200": [
+    "main/LICENSE",
+    "master/LICENSE"
+   ],
+   "contenidos_distintos": 1,
+   "por_sha": {
+    "baaa13347947": {
+     "rutas": [
+      "main/LICENSE",
+      "master/LICENSE"
+     ],
+     "bytes": 2082,
+     "primeras": "Questo repository usa due licenze. 1. Script (cartella green-claims-it/scripts/): licenza MIT, testo qui sotto"
+    }
+   }
+  },
+  "ApertureLabsLtd/RFIDler": {
+   "rutas_200": [
+    "master/COPYING"
+   ],
+   "contenidos_distintos": 1,
+   "por_sha": {
+    "bc0eeaa9b602": {
+     "rutas": [
+      "master/COPYING"
+     ],
+     "bytes": 776,
+     "primeras": "RFIDler is (C) 2013-2014 Aperture Labs Ltd. The different contributions to RFIDler are collected here but lice"
+    }
+   }
+  },
+  "HL7/davinci-pas": {
+   "rutas_200": [
+    "master/LICENSE"
+   ],
+   "contenidos_distintos": 1,
+   "por_sha": {
+    "4bbeba0e466d": {
+     "rutas": [
+      "master/LICENSE"
+     ],
+     "bytes": 167,
+     "primeras": "Copyright (c) 2017, HL7 This document is licensed under the terms of HL7's FHIR license. http://hl7.org/fhir/l"
+    }
+   }
+  },
+  "HL7/fhir-ips": {
+   "rutas_200": [
+    "master/LICENSE"
+   ],
+   "contenidos_distintos": 1,
+   "por_sha": {
+    "4bbeba0e466d": {
+     "rutas": [
+      "master/LICENSE"
+     ],
+     "bytes": 167,
+     "primeras": "Copyright (c) 2017, HL7 This document is licensed under the terms of HL7's FHIR license. http://hl7.org/fhir/l"
+    }
+   }
+  },
+  "Mrwwwwwwww/PetWaymark": {
+   "rutas_200": [
+    "main/LICENSE",
+    "main/LICENSE-DATA",
+    "main/NOTICE",
+    "master/LICENSE",
+    "master/LICENSE-DATA",
+    "master/NOTICE"
+   ],
+   "contenidos_distintos": 3,
+   "por_sha": {
+    "cfc7749b96f6": {
+     "rutas": [
+      "main/LICENSE",
+      "master/LICENSE"
+     ],
+     "bytes": 11358,
+     "primeras": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR USE, REPRODU"
+    },
+    "f6f93dbd8bc9": {
+     "rutas": [
+      "main/NOTICE",
+      "master/NOTICE"
+     ],
+     "bytes": 356,
+     "primeras": "PetWaymark / 宠途路标 Copyright 2026 PetWaymark contributors Original code and documentation are licensed under Ap"
+    },
+    "f56cc4c667fe": {
+     "rutas": [
+      "main/LICENSE-DATA",
+      "master/LICENSE-DATA"
+     ],
+     "bytes": 989,
+     "primeras": "SPDX-License-Identifier: CC-BY-4.0 Copyright 2026 PetWaymark contributors Original curated data contributed to"
+    }
+   }
+  },
+  "RHerAle/SkiNav": {
+   "rutas_200": [
+    "main/LICENSE",
+    "main/LICENSE-DATA",
+    "master/LICENSE",
+    "master/LICENSE-DATA"
+   ],
+   "contenidos_distintos": 2,
+   "por_sha": {
+    "0d96a4ff68ad": {
+     "rutas": [
+      "main/LICENSE",
+      "master/LICENSE"
+     ],
+     "bytes": 34523,
+     "primeras": "GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007 Copyright (C) 2007 Free Software Foundation, Inc"
+    },
+    "607680718977": {
+     "rutas": [
+      "main/LICENSE-DATA",
+      "master/LICENSE-DATA"
+     ],
+     "bytes": 25278,
+     "primeras": "## ODC Open Database License (ODbL) ### Preamble The Open Database License (ODbL) is a license agreement inten"
+    }
+   }
+  },
+  "YONHKAN11/child-abduction-family-law-research": {
+   "rutas_200": [
+    "master/LICENSE"
+   ],
+   "contenidos_distintos": 1,
+   "por_sha": {
+    "5ff11ab00565": {
+     "rutas": [
+      "master/LICENSE"
+     ],
+     "bytes": 7,
+     "primeras": "CC0 1.0"
+    }
+   }
+  },
+  "baturin/wikivoyage-listings": {
+   "rutas_200": [
+    "master/LICENSE"
+   ],
+   "contenidos_distintos": 1,
+   "por_sha": {
+    "6f71cd9dfd28": {
+     "rutas": [
+      "master/LICENSE"
+     ],
+     "bytes": 1291,
+     "primeras": "***** Licenses for wikivoyage-listings ***** This program is free software: you can redistribute it and/or mod"
+    }
+   }
+  },
+  "benct/iata-utils": {
+   "rutas_200": [
+    "master/LICENSE"
+   ],
+   "contenidos_distintos": 1,
+   "por_sha": {
+    "c91abc6e85d6": {
+     "rutas": [
+      "master/LICENSE"
+     ],
+     "bytes": 1067,
+     "primeras": "MIT License Copyright (c) 2018 Ben Tomlin Permission is hereby granted, free of charge, to any person obtainin"
+    }
+   }
+  },
+  "eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework": {
+   "rutas_200": [
+    "main/LICENCE",
+    "master/LICENCE"
+   ],
+   "contenidos_distintos": 1,
+   "por_sha": {
+    "642eba3b157b": {
+     "rutas": [
+      "main/LICENCE",
+      "master/LICENCE"
+     ],
+     "bytes": 249,
+     "primeras": "# Licence The European Digital Identity Wallet Architecture and Reference Framework © 2026 by European Commiss"
+    }
+   }
+  },
+  "legalize-dev/legalize-eu": {
+   "rutas_200": [
+    "main/LICENSE",
+    "master/LICENSE"
+   ],
+   "contenidos_distintos": 1,
+   "por_sha": {
+    "125d70705ce8": {
+     "rutas": [
+      "main/LICENSE",
+      "master/LICENSE"
+     ],
+     "bytes": 768,
+     "primeras": "LEGALIZE — European Union: legislation as open data SOFTWARE / PIPELINE The software that generates and mainta"
+    }
+   }
+  },
+  "not-a-bank/open-banking-tracker-data": {
+   "rutas_200": [
+    "master/LICENSE.md",
+    "master/NOTICE"
+   ],
+   "contenidos_distintos": 2,
+   "por_sha": {
+    "1f6aeb4a6186": {
+     "rutas": [
+      "master/LICENSE.md"
+     ],
+     "bytes": 19088,
+     "primeras": "## creative commons # Attribution-NonCommercial-ShareAlike 4.0 International Creative Commons Corporation (“Cr"
+    },
+    "8c6d121b5712": {
+     "rutas": [
+      "master/NOTICE"
+     ],
+     "bytes": 737,
+     "primeras": "Open Banking Tracker data Copyright 2019-2026 Apideck BV Apideck BV is the licensor of this repository under t"
+    }
+   }
+  },
+  "open-meteo/open-meteo": {
+   "rutas_200": [
+    "main/LICENSE",
+    "master/LICENSE"
+   ],
+   "contenidos_distintos": 1,
+   "por_sha": {
+    "20b067f86de3": {
+     "rutas": [
+      "main/LICENSE",
+      "master/LICENSE"
+     ],
+     "bytes": 34522,
+     "primeras": "GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007 Copyright (C) 2007 Free Software Foundation, Inc"
+    }
+   }
+  },
+  "swlines/CIFReader": {
+   "rutas_200": [
+    "master/LICENCE"
+   ],
+   "contenidos_distintos": 1,
+   "por_sha": {
+    "6503cdb2f7db": {
+     "rutas": [
+      "master/LICENCE"
+     ],
+     "bytes": 32607,
+     "primeras": "All files with exception of those listed below are under GPL v3. Files not under GPL v3: * locations/allStatio"
+    }
+   }
+  }
+ }
+}

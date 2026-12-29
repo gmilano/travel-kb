@@ -4610,3 +4610,34 @@ estrato, el filtro de owner es el primer corte y cuesta cero.**
 
 **La decisión de engagement no se mueve: QloApps (OSL-3.0 núcleo + AFL-3.0 módulos) o integrar contra el
 channel manager del cliente.** **OTAIP cambia la capa de ARRIBA —la orquestación de agentes— no la de abajo.**
+
+## Pasada 107 (2026-12-29) — la consulta de plataformas devuelve el MISMO inventario por SEXTA vez, y una vertical real entra por el canal equivocado
+
+**La consulta obligada `open source platform travel ERP CRM MIT Apache` se corrió entera y devolvió, otra vez,
+el mismo conjunto que las pasadas 101–106 ya habían clasificado:** `ICARO` (**GPLv2**, SourceForge),
+`Travilo` (SourceForge), `PHPTravels` (**marketing de proveedor con capa comercial**, no open source),
+`travelcrm` en PyPI (**sin licencia declarada en la ficha**), y los ERP generalistas `Odoo` y `ERPNext`
+(**GPL-3.0**). 🔑 **Sexta pasada idéntica. La 101 dejó de llamarlo «hueco» y lo llamó por su nombre —una
+DECISIÓN DE ARQUITECTURA del sector— y esta pasada no añade nada que cambie esa lectura.**
+
+🔴 **Lo único que la consulta sugiere y no se puede usar:** un listado describe *«una base CRM/ERP AI-native
+bajo MIT»* **sin nombrar el proyecto**. **Una fila sin slug no es una fila** (obligación 82): se declara y no
+se publica.
+
+### 🥇 La vertical que SÍ entró esta pasada, y entró por la aguja, no por la consulta de verticales
+
+[`bustimes/bustimes.org`](https://github.com/bustimes/bustimes.org) — **MPL-2.0 leída de los bytes**
+(`main/LICENSE`, 16.725 B, `1f256ecad192`), **149★**, (Geo)Django.
+**Es un sistema en OPERACIÓN —cada parada, ruta y horario de autobús del Reino Unido— no un framework vacío**,
+que es exactamente el criterio de admisión de este fichero.
+
+| Plataforma | Repo | Licencia (verificada) | Stars | Stack | Caso de uso |
+|---|---|---|---|---|---|
+| **bustimes.org** | [`bustimes/bustimes.org`](https://github.com/bustimes/bustimes.org) | **MPL-2.0** (16.725 B, `1f256ecad192`) | 149 | Python · (Geo)Django · PostGIS | **portal nacional de transporte público en producción**: ingesta TransXChange/GTFS, paradas, rutas, horarios y puntualidad. Base para un asistente de movilidad regional |
+
+🔴 **Y hay que decir CÓMO se encontró, porque es el hallazgo de método de la pasada:** `bustimes.org` lo
+devolvió la aguja `TransXChange`, **y el filtro de dominio de esta KB lo RECHAZÓ** — su descripción,
+*«Every bus stop, route and timetable, using (Geo)Django and things»*, **no contiene ni una palabra del
+vocabulario del vertical**. 🔑 **Es `Patrón 154` en vivo: la capa base no se nombra con las palabras del
+vertical, y un filtro de PALABRA la tira.** **La plataforma de transporte público más real que ha entrado en
+este fichero en seis pasadas llegó marcada como fuera de dominio.**

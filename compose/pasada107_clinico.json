@@ -1,0 +1,209 @@
+{
+ "denominador": 824,
+ "propuestos": 21,
+ "frontera": {
+  "eu-digital-green-certificates/dgc-gateway": {
+   "clinico": [],
+   "frontera": [
+    "dgc"
+   ],
+   "seccion": "Substrato del plano del certificado internacional de vacunación (46.ª pasada, 2026-12-08)",
+   "desc": "  Apache-2.0   (11.357 B →   10.056 B norm  , md5  b529026153b1 ) 53★ 3   2026-11-02   🥇   EL ÚNICO VIVO DE LOS 38 DEL ESTATE DE LA UE.   El antepasado directo del TNG"
+  },
+  "eu-digital-green-certificates/dgc-testdata": {
+   "clinico": [],
+   "frontera": [
+    "icvp",
+    "dgc"
+   ],
+   "seccion": "Substrato del plano del certificado internacional de vacunación (46.ª pasada, 2026-12-08)",
+   "desc": "  Apache-2.0   (11.357 B →   10.056 B norm  , md5  b529026153b1 )   154★   1 2022-04-13 🥇   Banco de datos de QR generados para pruebas.   Es el ANTEPASADO del banco ICVP"
+  },
+  "eu-digital-green-certificates/dgca-issuance-web": {
+   "clinico": [],
+   "frontera": [
+    "icvp"
+   ],
+   "seccion": "Substrato del plano del certificado internacional de vacunación (46.ª pasada, 2026-12-08)",
+   "desc": "  Apache-2.0   (declarado por la API;   NO leí su fichero  ) 107★ no medido 2022-04-07   La capa (2) «generación del certificado» que el plano ICVP NO tiene.   Existe, do"
+  },
+  "OpenTestBed/itb-plugin-hcert-decoder": {
+   "clinico": [],
+   "frontera": [
+    "dgc",
+    "eu dcc"
+   ],
+   "seccion": "Substrato del plano del certificado internacional de vacunación (46.ª pasada, 2026-12-08)",
+   "desc": "3 🔴 ninguno  null  🥇   Decodifica HCERT — el contenedor del EU DCC. Es la pieza que hace reutilizable un fixture de  dgc-testdata   "
+  }
+ },
+ "clinico_puro_propuesto": {
+  "weiran-aitech/shift_schedule": {
+   "clinico": [
+    "nurse"
+   ],
+   "frontera": [],
+   "seccion": "Plano de la tripulación — el gradiente regulatorio inverso, medido capa por capa",
+   "desc": "  NINGUNA   (9 nombres × 2 ramas + clon) 48★ / 4f 2026-05-11 Modela turnos   y nurse rostering  ; vivo, bien valorado y   sin licencia  : no se puede usar"
+  },
+  "HL7/vrdr": {
+   "clinico": [
+    "hl7"
+   ],
+   "frontera": [],
+   "seccion": "Substrato del plano del viajero fallecido (35.ª pasada, 2026-12-03)",
+   "desc": "  CC0-1.0   ( sushi-config.yaml ) 7★ el modelo de datos; incluye  SD_FuneralHome ,  SD_Mortician ,  SD_DispositionLocation "
+  },
+  "nightingaleproject/vrdr-dotnet": {
+   "clinico": [
+    "fhir"
+   ],
+   "frontera": [],
+   "seccion": "Substrato del plano del viajero fallecido (35.ª pasada, 2026-12-03)",
+   "desc": "  Apache-2.0   11 351 B 13★ ida y vuelta FHIR↔IJE en .NET"
+  },
+  "HL7/fhir-bfdr": {
+   "clinico": [
+    "fhir",
+    "hl7"
+   ],
+   "frontera": [],
+   "seccion": "Substrato del plano del viajero fallecido (35.ª pasada, 2026-12-03)",
+   "desc": "  CC0-1.0   ( sushi-config.yaml ) 4★ nacimiento/muerte fetal; comparte el mapeo"
+  },
+  "cityssm/sunrise-cms": {
+   "clinico": [
+    "cms"
+   ],
+   "frontera": [],
+   "seccion": "Substrato del plano del viajero fallecido (35.ª pasada, 2026-12-03)",
+   "desc": "  MIT   1 106 B 21★ el extremo físico: parcela, inhumación, registro de cementerio"
+  },
+  "dr-aw-med/aeromedical-fhir-site": {
+   "clinico": [
+    "fhir"
+   ],
+   "frontera": [],
+   "seccion": "Substrato del plano del traslado del paciente vivo (39.ª pasada, 2026-12-04)",
+   "desc": "  CC0-1.0   — declarada en el campo  license  del recurso  ImplementationGuide  (4 copias coincidentes).   NO HAY NINGÚN FICHERO DE LICENCIA EN EL ÁRBOL   y la API dice  "
+  },
+  "HL7/fhir-ips": {
+   "clinico": [
+    "fhir",
+    "hl7",
+    "patient"
+   ],
+   "frontera": [],
+   "seccion": "Substrato del plano del traslado del paciente vivo (39.ª pasada, 2026-12-04)",
+   "desc": "  CC0   — fichero de   167 B  , sha  4bbeba0e466d , que NOMBRA la licencia en prosa y remite a  hl7.org/fhir/license.html ; sin token SPDX y sin texto. La API dice  NOASS"
+  },
+  "hapifhir/hapi-fhir": {
+   "clinico": [
+    "fhir",
+    "hapi"
+   ],
+   "frontera": [],
+   "seccion": "Substrato del plano de la garantía de pago (44.ª pasada, 2026-12-06)",
+   "desc": "  Apache-2.0   (11.357 B,  c71d239df917 ) — 2026-12 La implementación FHIR de referencia en Java. El servidor sobre el que se levanta cualquier endpoint PAS propio. Sí — "
+  },
+  "medplum/medplum": {
+   "clinico": [
+    "fhir",
+    "hapi"
+   ],
+   "frontera": [],
+   "seccion": "Substrato del plano del turismo médico electivo (40.ª pasada, 2026-12-05)",
+   "desc": "  Apache-2.0   — 9.765 B, sha  0477dcb7f150  (  sin apéndice  , verbo de concesión intacto) 2.841 2026-12-05 Backend sanitario completo con FHIR nativo, auth y suscripcio"
+  },
+  "HL7/fhir-ig-publisher": {
+   "clinico": [
+    "fhir",
+    "hl7"
+   ],
+   "frontera": [],
+   "seccion": "Substrato del plano del traslado del paciente vivo (39.ª pasada, 2026-12-04)",
+   "desc": "Apache-2.0 (fichero 11.356 B, sha  43070e2d4e53 ) 109   2026-12-04 (hoy)   La herramienta que   construye   un IG. Relevante porque el IG de EASA publica el build y   no "
+  },
+  "openmrs/openmrs-core": {
+   "clinico": [
+    "openmrs"
+   ],
+   "frontera": [],
+   "seccion": "Substrato del plano del traslado del paciente vivo (39.ª pasada, 2026-12-04)",
+   "desc": "  MPL-2.0   (fichero 18.198 B, sha  ccebd603da87 ) — la API dice  NOASSERTION .   Modo 45.º   2.010   2026-12-04 (hoy)   HCE de referencia del sur global.   Copyleft débi"
+  },
+  "LinuxForHealth/FHIR": {
+   "clinico": [
+    "fhir"
+   ],
+   "frontera": [],
+   "seccion": "Substrato del plano del traslado del paciente vivo (39.ª pasada, 2026-12-04)",
+   "desc": "Apache-2.0 378 2024-04-18 Servidor FHIR alternativo en Java.   Dormido ~20 meses: referencia, no base.  "
+  },
+  "gematik/NCPeH-Simulation-API": {
+   "clinico": [
+    "fhir",
+    "hapi"
+   ],
+   "frontera": [],
+   "seccion": "Substrato del plano del turismo médico electivo (40.ª pasada, 2026-12-05)",
+   "desc": "  Apache-2.0   — 11.357 B, sha  c71d239df917  (huella canónica, idéntica a  hapi-fhir  y a  moov-io/metro2  de retail-26) 2 / 1 1.190 KB · 2026-11-25 Simulador del NCPeH "
+  },
+  "CMSgov/hospital-price-transparency": {
+   "clinico": [
+    "hospital"
+   ],
+   "frontera": [],
+   "seccion": "Substrato del plano del turismo médico electivo (40.ª pasada, 2026-12-05)",
+   "desc": "🔴   SIN FICHERO DE LICENCIA en 11 nombres sondeados, y su README de 7.501 B no dice  licen / public domain / CC0 / copyright  NI UNA VEZ   ( grep -i , no inspección visua"
+  },
+  "synthetichealth/synthea": {
+   "clinico": [
+    "fhir",
+    "hapi"
+   ],
+   "frontera": [],
+   "seccion": "Substrato del plano del turismo médico electivo (40.ª pasada, 2026-12-05)",
+   "desc": "  Apache-2.0   — 11.357 B, sha    b40930bbcf80    ⚠️   mismo tamaño que  hapi-fhir  y sha DISTINTO: ver modo 49.º   3.504 2026-11-25 Generador de pacientes sintéticos. ★ "
+  },
+  "HL7/davinci-pas": {
+   "clinico": [
+    "fhir",
+    "hl7"
+   ],
+   "frontera": [],
+   "seccion": "Substrato del plano de la garantía de pago (44.ª pasada, 2026-12-06)",
+   "desc": "  CC0   — «Creative Commons  No Rights Reserved » (  167 B  ,  4bbeba0e466d ).   GitHub informa  NOASSERTION  y SE EQUIVOCA.   11★ / 13f 2026-10-29   Es el IG normativo d"
+  },
+  "OpenTestBed/itb-plugin-fhir-validator": {
+   "clinico": [
+    "fhir"
+   ],
+   "frontera": [],
+   "seccion": "Substrato del plano del certificado internacional de vacunación (46.ª pasada, 2026-12-08)",
+   "desc": "3 🔴 ninguno  null  Validación FHIR"
+  }
+ },
+ "107-M3_la_seccion_si_distingue": {
+  "propuestos": 21,
+  "marcados_por_su_seccion": 21,
+  "sin_marcar": 0,
+  "detalle_sin_marcar": {},
+  "secciones_justificantes": {
+   "Plano de la tripulación — el gradiente regulatorio inverso, me": 1,
+   "Substrato del plano del viajero fallecido (35.ª pasada, 2026-1": 4,
+   "Substrato del plano del traslado del paciente vivo (39.ª pasad": 5,
+   "Substrato del plano de la garantía de pago (44.ª pasada, 2026-": 2,
+   "Substrato del plano del turismo médico electivo (40.ª pasada, ": 4,
+   "Substrato del plano del certificado internacional de vacunació": 5
+  },
+  "leccion": "la nominacion 4 afirmaba «el fichero no distingue»; distingue POR SECCION y la 106 leyo las filas sin leer lo que las contiene. 106-D6 un nivel mas arriba."
+ },
+ "107-P4a": {
+  "bar": "[0,006 , 0,05] de 824 = 5 a 41",
+  "denominador": 824,
+  "medido": 0,
+  "tasa": 0.0,
+  "estado": "REFUTADA"
+ }
+}

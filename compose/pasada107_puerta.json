@@ -1,0 +1,31 @@
+{
+ "fallos": [],
+ "avisos": [
+  "agents/top.md:7348 cabecera huerfana: | repo | [`sepehr071/snapptrip-mcp`](https://github.com/sepehr071/snap",
+  "agents/trending.md:3933 cabecera huerfana: | Licencia | **ninguna** (0 de 551, matriz de 16 nombres) | **MIT** |",
+  "verticals/solutions.md:1806 cabecera huerfana: | Licencia | **EUPL** (iSupport y su capa e-CODEX) | Copyleft europeo;",
+  "verticals/solutions.md:4177 cabecera huerfana: | repo | [Qloapps/QloApps](https://github.com/Qloapps/QloApps) |",
+  "intel/trends.md:4250 cabecera huerfana: | Licencia | **ninguna** | **MIT** |"
+ ],
+ "slugs_nuevos": [
+  "HTenkanen/transx2gtfs",
+  "RHerAle/SkiNav",
+  "Transporter-Project/transxchange-to-gtfs",
+  "aclong/docker_for_transx_to_gtfs_conversion",
+  "airtechzone/ndc-json-172",
+  "airtechzone/ndc-xml-172",
+  "bustimes/bustimes.org",
+  "chrisstina/ndc-json2xml",
+  "ciaranmccormick/pytxc",
+  "damadov/iata-ndc-java-api",
+  "danbillingsley/TransXChange2GTFS",
+  "fiu-airlab/Next-Generation-Airline-Data-Exchange-Simulator",
+  "itsleeds/UK2GTFS",
+  "jinahya/iata-ndc-bind-2133-javax",
+  "mbarrera00/RosettaAir",
+  "open-ndc/ndc-validator",
+  "planarnetwork/transxchange2gtfs",
+  "schurch/ferry-timetable-parser",
+  "stev-0/TransXChange2GTFS"
+ ]
+}

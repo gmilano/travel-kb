@@ -14,6 +14,46 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 107: 🥇🥇🥇 **las OCHO consultas obligadas devolvieron CERO repositorios nuevos, y UNA aguja rotada devolvió OCHO que esta KB no había visto**
+
+> **Serie de ruido #47** (`compose/pasada107_serie_ruido.py`), **obligación 124**:
+> `compose/pasada106_ruido_resultado.json` campo `serie` = **46** ⇒ **#47**. **No del campo `travel: 23`**
+> (**24 ids por debajo**; séptima pasada consecutiva en que la regla de flota leída literal daría mal aquí).
+> **Aciertos crudos de colisión: 0.** ⚠️ **Y eso no lo valida: `#47` ES prefijo de `#470`–`#479`, así que un
+> positivo crudo habría sido esperable y probablemente falso.** Slugs ya en la KB: **1.788**.
+
+### 🔴 El cero de los agentes, dicho con los cinco nombres para que sea auditable
+
+`107-P5b` subió el bar de la 105 y la 106 —de `≥ 1` a **`≥ 2` repositorios nuevos, de dominio, con la licencia
+leída del FICHERO**— precisamente porque `≥ 1` ya se había cumplido dos pasadas seguidas. **Midió 0.**
+**Los cinco candidatos que la prensa global devolvió (`flyai-skill` 1.322★, `Yuntu` 54★, `trip-optimizer` 36★,
+`ai_travel_agent` 7★, y `pydevcasts/travelai` que da HTTP 422) estaban YA PUBLICADOS aquí, los cuatro vivos.**
+
+🔑 **La saturación regional lleva ocho pasadas. Ésta es la primera en que el canal GLOBAL también da cero.
+Las ocho consultas obligadas, juntas, han dejado de producir inventario a esta formulación.**
+🔴 **Y la prueba de que eso NO es agotamiento del dominio está en la misma ejecución, a minutos de distancia:**
+
+| Canal | Repos de dominio devueltos | **Nuevos para la KB** |
+|---|---|---|
+| **Las 8 consultas obligadas** (4 globales + 4 regionales) | 4 | **0** |
+| **Las agujas de la serie de ruido** (`TransXChange`, `IATA NDC`) | 36 | **34** |
+
+**`TransXChange`: 28 resultados, 8 de dominio, CERO en la KB.** Esta KB agotó `GTFS`, `NeTEx` y `GBFS` en
+pasadas anteriores y **nunca preguntó por la norma británica**. **`IATA NDC`: 32 resultados, 28 de dominio,
+sólo 2 en la KB** — y esta KB **documenta el plano NDC desde la pasada 50 sin haber barrido nunca su
+inventario**. 📌 **Un plano documentado no es un plano inventariado, y 24 pasadas no notaron la diferencia.**
+
+### 🔴 Y tres defectos míos de lectura de licencias, los tres en la misma dirección
+
+`107-D5`: mi lector resolvía la familia **por nombre sin atar la versión**, y **un texto que NOMBRA a otra
+familia lo derrota**: la MPL-2.0 (que cita la GNU GPL) salió `GPL-3.0`; una GPL-2.0 salió `GPL-3.0`; y una
+**GPL-3.0 salió `AGPL-3.0` porque el §13 de la GPL-3.0 se titula «Use with the GNU Affero General Public
+License»**. 🔑 **Las tres veces el campo `license` de la API —que esta KB trata como aserción de tercero—
+ACERTÓ, y el instrumento propio falló.**
+`107-D6`: y el **arreglo fue peor que lo arreglado en un modo nuevo** — el re-lector quitó la comprobación de
+`%{http_code}` y **leyó «404: Not Found», 14 bytes, como si fuera un fichero de concesión**. Familia de
+`106-D1` y de `89-D8` de `retail`. ⇒ lector v3 con versión atada, `http_code` obligatorio y contraste de huella.
+
 ## 2026-12-29 — pasada 106: 🥇🥇🥇 **la nominación de tres pasadas midió 2 de 67, y 14 de las 17 filas que acusé ya estaban bien**
 
 > **Serie de ruido #46** (`compose/pasada106_serie_ruido.py`), **obligación 124**:

@@ -1,0 +1,26 @@
+{
+ "puntero_106": [
+  562,
+  4164,
+  8649,
+  12660,
+  17084
+ ],
+ "desfase_medido_antes_de_insertar": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "nota": "el desfase se midio 0 en las cinco fronteras ANTES de insertar (8.a pasada consecutiva); impreso por el instrumento",
+ "puntero_para_108": [
+  562,
+  4180,
+  8686,
+  12715,
+  17160
+ ],
+ "regla": "re.match sobre el fichero releido tras escribir, nunca sumando lineas (103-D10)",
+ "bloques_insertados": 4
+}

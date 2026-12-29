@@ -1,0 +1,145 @@
+{
+ "lector_v2_FAM": [
+  [
+   "MPL-2.0",
+   "Mozilla Public License\\s*,?\\s*Version 2\\.0"
+  ],
+  [
+   "EPL-2.0",
+   "Eclipse Public License\\s*-?\\s*v?\\s*2\\.0"
+  ],
+  [
+   "EUPL-1.2",
+   "European Union Public Licence\\s*v?\\s*1\\.2"
+  ],
+  [
+   "Apache-2.0",
+   "Apache License\\s*,?\\s*Version 2\\.0"
+  ],
+  [
+   "AGPL-3.0",
+   "GNU AFFERO GENERAL PUBLIC LICENSE\\s*,?\\s*Version 3"
+  ],
+  [
+   "LGPL-3.0",
+   "GNU LESSER GENERAL PUBLIC LICENSE\\s*,?\\s*Version 3"
+  ],
+  [
+   "LGPL-2.1",
+   "GNU LESSER GENERAL PUBLIC LICENSE\\s*,?\\s*Version 2\\.1"
+  ],
+  [
+   "GPL-3.0",
+   "GNU GENERAL PUBLIC LICENSE\\s*,?\\s*Version 3"
+  ],
+  [
+   "GPL-2.0",
+   "GNU GENERAL PUBLIC LICENSE\\s*,?\\s*Version 2"
+  ],
+  [
+   "CC0-1.0",
+   "CC0 1\\.0|Creative Commons Zero|No Rights Reserved"
+  ],
+  [
+   "CC-BY-SA-4.0",
+   "Attribution[- ]ShareAlike 4\\.0 International"
+  ],
+  [
+   "CC-BY-NC-SA-4.0",
+   "Attribution[- ]NonCommercial[- ]ShareAlike 4\\.0"
+  ],
+  [
+   "CC-BY-4.0",
+   "Attribution 4\\.0 International"
+  ],
+  [
+   "ODbL",
+   "Open Database License|ODbL"
+  ],
+  [
+   "MIT",
+   "\\bMIT License\\b|Permission is hereby granted, free of charge"
+  ],
+  [
+   "BSD-3-Clause",
+   "Redistribution and use in source and binary forms"
+  ],
+  [
+   "Unlicense",
+   "This is free and unencumbered"
+  ]
+ ],
+ "controles": [
+  [
+   "Mozilla Public License Version 2.0 ... GNU General Public License, version 2.0",
+   "MPL-2.0"
+  ],
+  [
+   "GNU GENERAL PUBLIC LICENSE Version 2, June 1991",
+   "GPL-2.0"
+  ],
+  [
+   "GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007",
+   "GPL-3.0"
+  ],
+  [
+   "GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007",
+   "AGPL-3.0"
+  ],
+  [
+   "Apache License Version 2.0, January 2004",
+   "Apache-2.0"
+  ],
+  [
+   "## ODC Open Database License (ODbL) ### Preamble",
+   "ODbL"
+  ],
+  [
+   "MIT License Copyright (c) 2026",
+   "MIT"
+  ]
+ ],
+ "relectura": {
+  "bustimes/bustimes.org": {
+   "main/LICENSE": {
+    "bytes": 16725,
+    "sha12": "1f256ecad192",
+    "familia_LEIDA_v2": "MPL-2.0",
+    "primeras": "Mozilla Public License Version 2.0 ================================== 1. Definitions -------------- "
+   }
+  },
+  "open-ndc/ndc-validator": {
+   "master/LICENSE": {
+    "bytes": 18047,
+    "sha12": "c03cea027b4b",
+    "familia_LEIDA_v2": "GPL-2.0",
+    "primeras": "GNU GENERAL PUBLIC LICENSE Version 2, June 1991 Copyright (C) 1989, 1991 Free Software Foundation, I"
+   }
+  },
+  "danbillingsley/TransXChange2GTFS": {
+   "main/LICENSE": {
+    "bytes": 14,
+    "sha12": "d5558cd419c8",
+    "familia_LEIDA_v2": "SIN_FAMILIA_RECONOCIDA",
+    "primeras": "404: Not Found"
+   }
+  },
+  "itsleeds/UK2GTFS": {
+   "main/LICENSE": {
+    "bytes": 14,
+    "sha12": "d5558cd419c8",
+    "familia_LEIDA_v2": "SIN_FAMILIA_RECONOCIDA",
+    "primeras": "404: Not Found"
+   }
+  },
+  "RHerAle/SkiNav": {
+   "main/LICENSE-DATA": {
+    "bytes": 25278,
+    "sha12": "607680718977",
+    "familia_LEIDA_v2": "ODbL",
+    "primeras": "## ODC Open Database License (ODbL) ### Preamble The Open Database License (ODbL) is a license agree"
+   }
+  }
+ },
+ "107-D5": "el lector v1 resolvia la familia por ORDEN sin atar la VERSION: llamo GPL-3.0 a una MPL-2.0 (cuyo texto nombra la GNU GPL) y a una GPL-2.0. Las dos veces el campo `license` de la API acerto y el instrumento propio fallo. Patron 153 de esta misma KB ya lo decia."
+}

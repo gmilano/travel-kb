@@ -7758,3 +7758,63 @@ otro: **[motis-project/motis](https://github.com/motis-project/motis) (666★) s
 📌 **Colisión de acrónimo nueva, para la colección que esta KB ya tiene con `GBFS`/`GBF`:
 `NeTEx` ≠ [`Pennyw0rth/NetExec`](https://github.com/Pennyw0rth/NetExec) (**6.174★**, *The Network Execution
 Tool*, pentesting), que domina el ranking de la aguja por estrellas.**
+
+## Pasada 107 (2026-12-29) — 🥇🥇🥇 **dos estratos que veintitantas pasadas no vieron: `TransXChange` (8 repos, CERO en la KB) e `IATA NDC` (28 de dominio, 2 en la KB)**
+
+**Las ocho consultas obligadas devolvieron CERO repositorios nuevos esta pasada.** **Las agujas de la serie de
+ruido —el canal propio de esta KB, que no es una consulta de prensa sino el nombre acuñado de un artefacto—
+devolvieron 36 repositorios de dominio, de los cuales 34 no estaban aquí.** 🔑 **Ocho frente a cero el mismo
+día, y por eso el canal de agujas deja de ser un control de higiene y pasa a ser el canal de inventario.**
+
+| Aguja (rotada esta pasada) | `total_count` | de dominio | **ya en la KB** | Qué es |
+|---|---|---|---|---|
+| **`TransXChange`** | 28 | **8** | **0** | norma británica de datos de transporte. **Nunca sondeada**: la KB agotó `GTFS`, `NeTEx` y `GBFS` y nunca preguntó por ésta |
+| **`IATA NDC`** | 32 | **28** | **2** | el plano de distribución aérea que esta KB documenta desde la pasada 50 **sin haber barrido nunca su inventario** |
+| `Business Source License` | 138 | **0** | 1 | rota desde `Elastic License 2.0`: **el estrato *source-available* sigue sin un solo miembro de viaje** (0 de 30, igual que la 106) |
+
+### Repos NUEVOS, con la concesión LEÍDA DEL FICHERO (lector v3: versión atada + `http_code` 200 + contraste de huella)
+
+| Repo | Licencia **leída de los bytes** | Bytes · sha | ★ | Por qué importa | ¿Base para AI? |
+|---|---|---|---|---|---|
+| [`itsleeds/UK2GTFS`](https://github.com/itsleeds/UK2GTFS) | **GPL-3.0** `master/LICENSE` | 35.147 B · `8ceb4b9ee5ad` ✅huella | 61 | convierte **TransXChange y ATOC CIF** a GTFS en R. El puente más completo del estrato británico | ⚠️ copyleft fuerte: herramienta de pipeline, no librería embebible |
+| [`HTenkanen/transx2gtfs`](https://github.com/HTenkanen/transx2gtfs) | **MIT** `master/LICENSE` | 1.074 B · `29293eef6f7b` | 13 | librería Python TransXChange → GTFS | ✅ **MIT y Python: la pieza embebible del estrato** |
+| [`Transporter-Project/transxchange-to-gtfs`](https://github.com/Transporter-Project/transxchange-to-gtfs) | **MIT** `master/LICENSE.md` | 1.104 B · `ac19b70870ad` | 3 | convertidor XML → CSV GTFS | ✅ MIT |
+| [`aclong/docker_for_transx_to_gtfs_conversion`](https://github.com/aclong/docker_for_transx_to_gtfs_conversion) | **MIT** `main/LICENSE.md` | 1.067 B · `5fe02029671d` | 0 | el mínimo Docker para la conversión | ✅ MIT; valor operativo, no de código |
+| [`schurch/ferry-timetable-parser`](https://github.com/schurch/ferry-timetable-parser) | **BSD-3-Clause** `master/LICENSE` | 1.528 B · `b316b52e2f6b` | 1 | TransXChange de **ferry** (el modo que el estrato suele dejar fuera) | ✅ BSD-3 ⚠️ pero ver la nota de plantilla abajo |
+| [`bustimes/bustimes.org`](https://github.com/bustimes/bustimes.org) | **MPL-2.0** `main/LICENSE` | 16.725 B · `1f256ecad192` | 149 | **«every bus stop, route and timetable»**: plataforma nacional en operación, (Geo)Django | ✅ MPL-2.0 es copyleft **por fichero**: se puede construir encima |
+| [`airtechzone/ndc-xml-172`](https://github.com/airtechzone/ndc-xml-172) | **MIT** `master/LICENSE` | 1.109 B · `9233b48ab55f` | 13 | **mensajes XML de muestra de IATA NDC v17.2** (colección Postman) | ✅ **MIT: el *fixture* que hace testeable un integrador NDC** |
+| [`airtechzone/ndc-json-172`](https://github.com/airtechzone/ndc-json-172) | **MIT** `master/LICENSE` | 1.109 B · `9233b48ab55f` | 6 | los mismos mensajes en JSON. **sha idéntico al anterior**: misma concesión, dos repos | ✅ MIT |
+| [`chrisstina/ndc-json2xml`](https://github.com/chrisstina/ndc-json2xml) | **MIT** `master/LICENSE` | 1.062 B · `6e2e6b7375fb` | 4 | conversor JSON↔XML conforme a NDC | ✅ MIT |
+| [`jinahya/iata-ndc-bind-2133-javax`](https://github.com/jinahya/iata-ndc-bind-2133-javax) | **Apache-2.0** `main/LICENSE` | 11.357 B · `c71d239df917` ✅huella | 4 | clases Java de binding de IATA NDC | ✅ Apache-2.0 **y huella canónica exacta** |
+| [`open-ndc/ndc-validator`](https://github.com/open-ndc/ndc-validator) | **GPL-2.0** `master/LICENSE` | 18.047 B · `c03cea027b4b` | 7 | validador de sintaxis sobre los esquemas oficiales de IATA | ⚠️ GPL-2.0: herramienta de CI, no librería de producto |
+
+### 🔴 Seis repositorios de dominio SIN NINGUNA concesión legible, barridos a 13 grafías × 2 ramas
+
+**No es que no se haya mirado: son 26 sondas por repositorio y el `%{http_code}` manda** (`107-D6`).
+
+| Repo | ★ | `license` de la API | Lo que hay realmente |
+|---|---|---|---|
+| [`planarnetwork/transxchange2gtfs`](https://github.com/planarnetwork/transxchange2gtfs) | 30 | `null` | **ningún fichero** |
+| [`danbillingsley/TransXChange2GTFS`](https://github.com/danbillingsley/TransXChange2GTFS) | 21 | `null` | **ningún fichero** |
+| [`ciaranmccormick/pytxc`](https://github.com/ciaranmccormick/pytxc) | 4 | `null` | **ningún fichero** |
+| [`damadov/iata-ndc-java-api`](https://github.com/damadov/iata-ndc-java-api) | 5 | 🔴 **`GPL-3.0`** | **ningún fichero**. 🔑 **El caso INVERSO de `107-D5`: aquí la API AFIRMA una familia que ningún fichero sostiene** |
+| [`fiu-airlab/Next-Generation-Airline-Data-Exchange-Simulator`](https://github.com/fiu-airlab/Next-Generation-Airline-Data-Exchange-Simulator) | 7 | `null` | **ningún fichero** |
+| [`mbarrera00/RosettaAir`](https://github.com/mbarrera00/RosettaAir) | 3 | `null` | **ningún fichero** |
+| [`stev-0/TransXChange2GTFS`](https://github.com/stev-0/TransXChange2GTFS) | 0 | `null` | sólo un **`NOTICE` de 117 B** de GoogleTransitDataFeed — **un aviso de copyright no es una concesión** |
+
+⚠️ **Y una plantilla sin rellenar, que es el modo que `retail` documentó y aquí aparece con nombre:**
+`schurch/ferry-timetable-parser` publica un BSD-3-Clause de 1.528 B que **abre literalmente con
+«Copyright Author name here (c) 2017 All rights reserved»**. **El texto de la concesión es válido; el titular
+es un marcador de posición que nadie rellenó.** Se publica como BSD-3-Clause **con esta nota pegada**.
+
+### 🔴 UNA CORRECCIÓN REAL en una fila ya publicada, y la encontró el lector de DOS FICHEROS
+
+`agents/top.md:3260` publica de [`RHerAle/SkiNav`](https://github.com/RHerAle/SkiNav):
+**«AGPL-3.0 (34.523 B, `0d96a4ff68ad`) + datos CC-BY-SA-4.0 ⚠️»**.
+**El fichero `main/LICENSE-DATA` existe, son 25.278 B, `607680718977`, y es la
+[ODC Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/).**
+**Menciones de «Creative Commons», «CC BY» o «ShareAlike» en ese fichero: CERO. Menciones de ODbL: 8.**
+🔑 **La KB tenía el dato de que los datos vienen de OpenStreetMap (`repos/trending.md:4741` cita la línea 136
+del README) y escribió la licencia que SUELE acompañar a ese origen en vez de la que el repositorio declara.
+ODbL y CC-BY-SA no son intercambiables: la ODbL impone *share-alike* sobre la BASE DE DATOS derivada.**
+⇒ corregido en su fila, tachado y no borrado. ⇒ `Patrón 159`.

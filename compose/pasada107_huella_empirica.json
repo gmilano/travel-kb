@@ -1,0 +1,250 @@
+{
+ "107-M2_huella_empirica": {
+  "CC0-1.0": {
+   "celdas": 47,
+   "tamanyos_distintos": 8,
+   "moda": 7048,
+   "n_moda": 19,
+   "cluster_mas_menos_3": 35,
+   "huella_sellada": 7048,
+   "coincide_con_la_sellada": true,
+   "top": [
+    [
+     7048,
+     19
+    ],
+    [
+     7047,
+     16
+    ],
+    [
+     1369,
+     4
+    ],
+    [
+     167,
+     3
+    ],
+    [
+     6974,
+     2
+    ],
+    [
+     7501,
+     1
+    ],
+    [
+     13135,
+     1
+    ],
+    [
+     6556,
+     1
+    ]
+   ]
+  },
+  "CC-BY-4.0": {
+   "celdas": 33,
+   "tamanyos_distintos": 8,
+   "moda": 18657,
+   "n_moda": 13,
+   "cluster_mas_menos_3": 18,
+   "huella_sellada": 18657,
+   "coincide_con_la_sellada": true,
+   "top": [
+    [
+     18657,
+     13
+    ],
+    [
+     18650,
+     4
+    ],
+    [
+     14526,
+     4
+    ],
+    [
+     18440,
+     4
+    ],
+    [
+     18658,
+     3
+    ],
+    [
+     18655,
+     2
+    ],
+    [
+     249,
+     2
+    ],
+    [
+     19050,
+     1
+    ]
+   ]
+  },
+  "Apache-2.0": {
+   "celdas": 351,
+   "tamanyos_distintos": 65,
+   "moda": 11357,
+   "n_moda": 125,
+   "cluster_mas_menos_3": 195,
+   "huella_sellada": 11357,
+   "coincide_con_la_sellada": true,
+   "top": [
+    [
+     11357,
+     125
+    ],
+    [
+     11358,
+     50
+    ],
+    [
+     11356,
+     12
+    ],
+    [
+     11351,
+     8
+    ],
+    [
+     11317,
+     8
+    ],
+    [
+     10760,
+     8
+    ],
+    [
+     11340,
+     7
+    ],
+    [
+     11041,
+     7
+    ],
+    [
+     10748,
+     6
+    ],
+    [
+     10786,
+     5
+    ]
+   ]
+  },
+  "AGPL-3.0": {
+   "celdas": 66,
+   "tamanyos_distintos": 13,
+   "moda": 34523,
+   "n_moda": 30,
+   "cluster_mas_menos_3": 51,
+   "huella_sellada": 34523,
+   "coincide_con_la_sellada": true,
+   "top": [
+    [
+     34523,
+     30
+    ],
+    [
+     34520,
+     13
+    ],
+    [
+     34522,
+     6
+    ],
+    [
+     34136,
+     4
+    ],
+    [
+     34138,
+     3
+    ],
+    [
+     32387,
+     2
+    ],
+    [
+     34524,
+     2
+    ],
+    [
+     34501,
+     1
+    ],
+    [
+     35147,
+     1
+    ],
+    [
+     34497,
+     1
+    ]
+   ]
+  },
+  "GPL-3.0": {
+   "celdas": 103,
+   "tamanyos_distintos": 20,
+   "moda": 35149,
+   "n_moda": 38,
+   "cluster_mas_menos_3": 60,
+   "huella_sellada": 32607,
+   "coincide_con_la_sellada": false,
+   "top": [
+    [
+     35149,
+     38
+    ],
+    [
+     35148,
+     14
+    ],
+    [
+     35147,
+     8
+    ],
+    [
+     32473,
+     7
+    ],
+    [
+     35134,
+     5
+    ],
+    [
+     35140,
+     5
+    ],
+    [
+     34759,
+     4
+    ],
+    [
+     35129,
+     3
+    ],
+    [
+     35141,
+     3
+    ],
+    [
+     32557,
+     3
+    ]
+   ]
+  }
+ },
+ "leccion": "el falsador DURO de 107-P2b (igualdad exacta con la huella de otra familia) no podia disparar: las familias distan kilobytes y dentro de una familia el tamanyo varia +-2 B por el salto de linea final. Familia de 89-P1 de retail.",
+ "gpl_discrepancia": {
+  "sellada": 32607,
+  "moda_del_corpus": 35149,
+  "celdas": 103,
+  "nota": "la huella sellada sale de UN fichero citado por la 106; el corpus la contradice"
+ }
+}

@@ -3257,7 +3257,7 @@ Ningún repositorio de esta tabla sirve al operador obligado. Todos sirven al es
 | https://github.com/pirxpilot/liftie | 105★ / 54f | BSD-3-Clause (`License.md` 1.484 B, `291e5d0e3b82`) | **el único con adopción real del plano**: estado de remontes por estación |
 | https://github.com/russellporter/openskimap.org | 117★ / 15f | Apache-2.0 **canónica** (11.357 B, `c71d239df917`) | front-end y pipeline OSM→MVT/GeoJSON por pista y remonte |
 | https://github.com/Chaim-Gluck/SkiWays | 0★ | MIT (1.068 B, `16983b9d5c9b`) | ruteo A→B combinando pistas y remontes, filtrado por nivel |
-| https://github.com/RHerAle/SkiNav | 0★ | AGPL-3.0 (34.523 B, `0d96a4ff68ad`) + datos CC-BY-SA-4.0 ⚠️ | motor de ruteo, Dijkstra multicriterio, 82 estaciones |
+| https://github.com/RHerAle/SkiNav | 0★ | AGPL-3.0 (34.523 B, `0d96a4ff68ad`) + datos ~~CC-BY-SA-4.0~~ → **ODbL** (`main/LICENSE-DATA`, 25.278 B, `607680718977`, **leída esta pasada**) ⚠️ | motor de ruteo, Dijkstra multicriterio, 82 estaciones · 🔴 **corregido pasada 107**: el fichero de datos es la ODC Open Database License (0 menciones de Creative Commons, 8 de ODbL). **La ODbL impone *share-alike* sobre la BASE DE DATOS derivada; CC-BY-SA no es equivalente.** |
 | https://github.com/eamag/openski | 0★ | AGPL-3.0 | mapa de esquí mejorable vía OSM |
 | https://github.com/OpenSnowMap-org/mapnik-opensnowmap.org | 10★ / 4f | **sin fichero de licencia** (`spdx = null`) | estilo Mapnik y scripts de opensnowmap.org |
 | https://github.com/Maar10Herr/japan-rail-water-atlas | 0★ | GPL-3.0 (35.149 B) + `NOTICE.md` | **la única capa de teleférico de APAC**: atlas de Japón con capa *ropeway* |
@@ -7607,3 +7607,44 @@ repositorio más estrellado que el barrido devolvió.** La causa es la misma que
 `documento` es la **MAYOR de las seis** que `106-P3a` midió en este corpus (**29 de 106**), y una aguja directa
 sobre el estándar DTC devuelve **un solo repositorio, de 0★ y sin licencia**. **El inventario de esta KB en esa
 capa es de normas y de clientes de normas, no de implementaciones de DTC: no hay nada que forkear ahí todavía.**
+
+## Pasada 107 (2026-12-29) — **el canal de AGENTES devolvió CERO nuevos, y es la primera vez que las consultas globales también se agotan**
+
+**Las cuatro consultas globales obligadas se corrieron enteras.** Devolvieron candidatos; **ninguno es nuevo.**
+`107-P5b` selló *«≥ 2 repositorios nuevos que (i) pasen el filtro de dominio y (ii) tengan su licencia leída del
+FICHERO»* y **midió 0**. 🔑 **No porque no hubiera repos, sino porque los cinco candidatos que la prensa sacó
+ya estaban publicados en esta KB.** Se nombran, con su verificación de esta pasada, para que el cero sea
+auditable y no una ausencia de trabajo:
+
+| Candidato (de la prensa global) | ★ | `license` de la API | Concesión **LEÍDA DE LOS BYTES** | ¿Nuevo? |
+|---|---|---|---|---|
+| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | 1.322 | `MIT` | **MIT**, `main/LICENSE` 1.070 B, `f55627ee87d8` | ❌ ya en la KB (106) |
+| [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | 54 | `MIT` | **MIT**, `main/LICENSE` 1.066 B, `5b169cf1d9d6` | ❌ ya en la KB |
+| [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | 36 | `null` | 🔴 **NINGUNA** — 14 grafías × 2 ramas | ❌ ya en la KB |
+| [`RajveerSingh-24/ai_travel_agent`](https://github.com/RajveerSingh-24/ai_travel_agent) | 7 | `MIT` | **MIT**, `main/LICENSE` 1.070 B, `8542aca13d03` | ❌ ya en la KB |
+| `pydevcasts/travelai` | — | — | — | 🔴 **HTTP 422 en `search/repositories`**: no indexado o inexistente (obligación 82) |
+
+🔑 **Lo que esto mide, y es la tendencia que importa:** la saturación regional lleva **ocho pasadas**; esta es la
+**primera en que el canal GLOBAL también devuelve cero nuevos**. **Las ocho consultas obligadas, juntas, han
+dejado de producir inventario a esta formulación.** 🔴 **Y no es que no quede inventario: ver `repos/trending.md`
+y `repos/foundations.md` de esta misma pasada, donde UNA aguja rotada devolvió 8 repositorios de viaje que esta
+KB no había visto nunca. El canal está agotado; el dominio no.**
+
+### 🔴 Tres defectos de MI lector de licencias, y las tres veces la API tenía razón
+
+Esta KB trata el campo `license` de la API como **aserción de tercero** —y en principio tiene razón: `retail`
+midió que se equivoca en dirección permisiva. **Esta pasada mide lo contrario y hay que decirlo:** en los tres
+casos en que mi lector y la API discreparon, **el equivocado fui yo** (`107-D5`). El patrón es uno solo:
+
+> **Un texto de licencia que NOMBRA a otra familia derrota a un lector que resuelve por NOMBRE sin atar la
+> VERSIÓN.**
+
+| Repo | Mi lector v1 dijo | La verdad, leída con versión atada | Por qué falló |
+|---|---|---|---|
+| [`bustimes/bustimes.org`](https://github.com/bustimes/bustimes.org) | `GPL-3.0` | **MPL-2.0** (16.725 B, `1f256ecad192`) | la MPL-2.0 nombra la GNU GPL en su cláusula de licencias secundarias |
+| [`open-ndc/ndc-validator`](https://github.com/open-ndc/ndc-validator) | `GPL-3.0` | **GPL-2.0** (18.047 B, `c03cea027b4b`) | el patrón no comprobaba la versión |
+| [`itsleeds/UK2GTFS`](https://github.com/itsleeds/UK2GTFS) | `AGPL-3.0` | **GPL-3.0** (35.147 B, `8ceb4b9ee5ad`) | **el §13 de la GPL-3.0 se titula «Use with the GNU Affero General Public License»** |
+
+🔑 **`Patrón 153` de esta misma KB ya decía «resolver la familia por ORDEN, y comprobarla por TAMAÑO». Estaba
+escrito, lo leí, y construí el lector sin aplicarlo.** El **tamaño** habría cazado las tres: 35.147 B cae en el
+cúmulo GPL-3.0 del propio corpus (`107-M2`) y no en el de AGPL-3.0 (34.523 B). ⇒ `Patrón 160`.

@@ -1,0 +1,542 @@
+{
+ "candidatos": [
+  "itsleeds/UK2GTFS",
+  "planarnetwork/transxchange2gtfs",
+  "danbillingsley/TransXChange2GTFS",
+  "HTenkanen/transx2gtfs",
+  "Transporter-Project/transxchange-to-gtfs",
+  "schurch/ferry-timetable-parser",
+  "stev-0/TransXChange2GTFS",
+  "aclong/docker_for_transx_to_gtfs_conversion",
+  "bustimes/bustimes.org",
+  "ciaranmccormick/pytxc",
+  "airtechzone/ndc-xml-172",
+  "open-ndc/ndc-validator",
+  "airtechzone/ndc-json-172",
+  "jinahya/iata-ndc-bind-2133-javax",
+  "chrisstina/ndc-json2xml",
+  "damadov/iata-ndc-java-api",
+  "fiu-airlab/Next-Generation-Airline-Data-Exchange-Simulator",
+  "mbarrera00/RosettaAir"
+ ],
+ "detalle": {
+  "itsleeds/UK2GTFS": {
+   "existe": true,
+   "estrellas": 61,
+   "pushed_at": "2026-12-29T08:00:57Z",
+   "desc": "Convert UK transport data (TransXchange / ATOC CIF) to GTFS format in R",
+   "lic_api": "GPL-3.0",
+   "dominio": true,
+   "motivo": {
+    "dominio": [
+     "gtfs"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "gtfs"
+    ],
+    "clase_anti": []
+   },
+   "ya_en_la_kb": false,
+   "ficheros": {
+    "master/LICENSE": {
+     "bytes": 35147,
+     "sha12": "8ceb4b9ee5ad",
+     "familia_LEIDA": "AGPL-3.0",
+     "primeras": "GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/> E"
+    }
+   },
+   "familias_leidas": [
+    "AGPL-3.0"
+   ]
+  },
+  "planarnetwork/transxchange2gtfs": {
+   "existe": true,
+   "estrellas": 30,
+   "pushed_at": "2026-10-01T08:00:48Z",
+   "desc": "tool to convert transxchange data into a GTFS feed",
+   "lic_api": null,
+   "dominio": true,
+   "motivo": {
+    "dominio": [
+     "gtfs"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "gtfs"
+    ],
+    "clase_anti": []
+   },
+   "ya_en_la_kb": false,
+   "familias_leidas": []
+  },
+  "danbillingsley/TransXChange2GTFS": {
+   "existe": true,
+   "estrellas": 21,
+   "pushed_at": "2022-02-17T12:46:28Z",
+   "desc": "TransXChange to GTFS translator",
+   "lic_api": null,
+   "dominio": true,
+   "motivo": {
+    "dominio": [
+     "gtfs"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "gtfs"
+    ],
+    "clase_anti": []
+   },
+   "ya_en_la_kb": false,
+   "familias_leidas": []
+  },
+  "HTenkanen/transx2gtfs": {
+   "existe": true,
+   "estrellas": 13,
+   "pushed_at": "2026-08-27T11:12:27Z",
+   "desc": "A Python library to convert transit data from TransXchange into GTFS -format.",
+   "lic_api": "MIT",
+   "dominio": true,
+   "motivo": {
+    "dominio": [
+     "gtfs",
+     "transit"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "gtfs",
+     "transit"
+    ],
+    "clase_anti": []
+   },
+   "ya_en_la_kb": false,
+   "ficheros": {
+    "master/LICENSE": {
+     "bytes": 1074,
+     "sha12": "29293eef6f7b",
+     "familia_LEIDA": "MIT",
+     "primeras": "MIT License Copyright (c) 2019 Henrikki Tenkanen Permission is hereby granted, free of charge, to any person obtaining a"
+    }
+   },
+   "familias_leidas": [
+    "MIT"
+   ]
+  },
+  "Transporter-Project/transxchange-to-gtfs": {
+   "existe": true,
+   "estrellas": 3,
+   "pushed_at": "2015-02-15T23:27:04Z",
+   "desc": "Converts TransXChange XML files to GTFS CSV files.",
+   "lic_api": "MIT",
+   "dominio": true,
+   "motivo": {
+    "dominio": [
+     "gtfs"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "gtfs"
+    ],
+    "clase_anti": []
+   },
+   "ya_en_la_kb": false,
+   "ficheros": {
+    "master/LICENSE.md": {
+     "bytes": 1104,
+     "sha12": "ac19b70870ad",
+     "familia_LEIDA": "MIT",
+     "primeras": "The MIT License (MIT) Copyright (c) 2015 Phillip Caudell and Electric Kangaroo. Permission is hereby granted, free of ch"
+    }
+   },
+   "familias_leidas": [
+    "MIT"
+   ]
+  },
+  "schurch/ferry-timetable-parser": {
+   "existe": true,
+   "estrellas": 1,
+   "pushed_at": "2020-04-09T10:10:29Z",
+   "desc": "UK TransXChange parser for ferry app to extract timetable information.",
+   "lic_api": "BSD-3-Clause",
+   "dominio": true,
+   "motivo": {
+    "dominio": [
+     "ferry"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "ferry"
+    ],
+    "clase_anti": []
+   },
+   "ya_en_la_kb": false,
+   "ficheros": {
+    "master/LICENSE": {
+     "bytes": 1528,
+     "sha12": "b316b52e2f6b",
+     "familia_LEIDA": "BSD-3-Clause",
+     "primeras": "Copyright Author name here (c) 2017 All rights reserved. Redistribution and use in source and binary forms, with or with"
+    }
+   },
+   "familias_leidas": [
+    "BSD-3-Clause"
+   ]
+  },
+  "stev-0/TransXChange2GTFS": {
+   "existe": true,
+   "estrellas": 0,
+   "pushed_at": "2016-07-05T15:08:08Z",
+   "desc": "TransXChange to GTFS converter",
+   "lic_api": null,
+   "dominio": true,
+   "motivo": {
+    "dominio": [
+     "gtfs"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "gtfs"
+    ],
+    "clase_anti": []
+   },
+   "ya_en_la_kb": false,
+   "ficheros": {
+    "master/NOTICE": {
+     "bytes": 117,
+     "sha12": "429a500f9a87",
+     "familia_LEIDA": "SIN_FAMILIA_RECONOCIDA",
+     "primeras": "GoogleTransitDataFeed transxchange2GoogleTransit Copyright 2007, 2008, 2009, 2010, 2011, 2012 GoogleTransitDataFeed"
+    }
+   },
+   "familias_leidas": [
+    "SIN_FAMILIA_RECONOCIDA"
+   ]
+  },
+  "aclong/docker_for_transx_to_gtfs_conversion": {
+   "existe": true,
+   "estrellas": 0,
+   "pushed_at": "2023-02-07T15:37:27Z",
+   "desc": "Minimum necessary docker for converting transxchange data to GTFS format",
+   "lic_api": "MIT",
+   "dominio": true,
+   "motivo": {
+    "dominio": [
+     "gtfs"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "gtfs"
+    ],
+    "clase_anti": []
+   },
+   "ya_en_la_kb": false,
+   "ficheros": {
+    "main/LICENSE.md": {
+     "bytes": 1067,
+     "sha12": "5fe02029671d",
+     "familia_LEIDA": "MIT",
+     "primeras": "MIT License Copyright (c) 2023 Alfie Long Permission is hereby granted, free of charge, to any person obtaining a copy o"
+    },
+    "master/LICENSE.md": {
+     "bytes": 1067,
+     "sha12": "5fe02029671d",
+     "familia_LEIDA": "MIT",
+     "primeras": "MIT License Copyright (c) 2023 Alfie Long Permission is hereby granted, free of charge, to any person obtaining a copy o"
+    }
+   },
+   "familias_leidas": [
+    "MIT"
+   ]
+  },
+  "bustimes/bustimes.org": {
+   "existe": true,
+   "estrellas": 149,
+   "pushed_at": "2026-12-28T00:07:46Z",
+   "desc": "Every bus stop, route and timetable, using (Geo)Django and things",
+   "lic_api": "MPL-2.0",
+   "dominio": false,
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "ya_en_la_kb": false,
+   "ficheros": {
+    "main/LICENSE": {
+     "bytes": 16725,
+     "sha12": "1f256ecad192",
+     "familia_LEIDA": "GPL-3.0",
+     "primeras": "Mozilla Public License Version 2.0 ================================== 1. Definitions -------------- 1.1. \"Contributor\" m"
+    },
+    "master/LICENSE": {
+     "bytes": 16725,
+     "sha12": "1f256ecad192",
+     "familia_LEIDA": "GPL-3.0",
+     "primeras": "Mozilla Public License Version 2.0 ================================== 1. Definitions -------------- 1.1. \"Contributor\" m"
+    }
+   },
+   "familias_leidas": [
+    "GPL-3.0"
+   ]
+  },
+  "ciaranmccormick/pytxc": {
+   "existe": true,
+   "estrellas": 4,
+   "pushed_at": "2023-08-02T10:11:52Z",
+   "desc": "Python classes for TransXChange",
+   "lic_api": null,
+   "dominio": false,
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "ya_en_la_kb": false,
+   "familias_leidas": []
+  },
+  "airtechzone/ndc-xml-172": {
+   "existe": true,
+   "estrellas": 13,
+   "pushed_at": "2018-05-24T15:44:12Z",
+   "desc": "IATA NDC v17.2 Sample XML Messages (Postman collection)",
+   "lic_api": "MIT",
+   "dominio": true,
+   "motivo": {
+    "dominio": [
+     "ndc"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "ndc"
+    ],
+    "clase_anti": []
+   },
+   "ya_en_la_kb": false,
+   "ficheros": {
+    "master/LICENSE": {
+     "bytes": 1109,
+     "sha12": "9233b48ab55f",
+     "familia_LEIDA": "MIT",
+     "primeras": "MIT License Copyright (c) 2017 IATA NDC Developer Portal - Source Code Repositories Permission is hereby granted, free o"
+    }
+   },
+   "familias_leidas": [
+    "MIT"
+   ]
+  },
+  "open-ndc/ndc-validator": {
+   "existe": true,
+   "estrellas": 7,
+   "pushed_at": "2018-11-13T13:57:03Z",
+   "desc": "NDC Syntax validator based on the official IATA's Schemas",
+   "lic_api": "GPL-2.0",
+   "dominio": true,
+   "motivo": {
+    "dominio": [
+     "ndc"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "ndc"
+    ],
+    "clase_anti": []
+   },
+   "ya_en_la_kb": false,
+   "ficheros": {
+    "master/LICENSE": {
+     "bytes": 18047,
+     "sha12": "c03cea027b4b",
+     "familia_LEIDA": "GPL-3.0",
+     "primeras": "GNU GENERAL PUBLIC LICENSE Version 2, June 1991 Copyright (C) 1989, 1991 Free Software Foundation, Inc., <http://fsf.org"
+    }
+   },
+   "familias_leidas": [
+    "GPL-3.0"
+   ]
+  },
+  "airtechzone/ndc-json-172": {
+   "existe": true,
+   "estrellas": 6,
+   "pushed_at": "2018-05-28T14:53:27Z",
+   "desc": "IATA NDC v17.2 Sample JSON Messages",
+   "lic_api": "MIT",
+   "dominio": true,
+   "motivo": {
+    "dominio": [
+     "ndc"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "ndc"
+    ],
+    "clase_anti": []
+   },
+   "ya_en_la_kb": false,
+   "ficheros": {
+    "master/LICENSE": {
+     "bytes": 1109,
+     "sha12": "9233b48ab55f",
+     "familia_LEIDA": "MIT",
+     "primeras": "MIT License Copyright (c) 2017 IATA NDC Developer Portal - Source Code Repositories Permission is hereby granted, free o"
+    }
+   },
+   "familias_leidas": [
+    "MIT"
+   ]
+  },
+  "jinahya/iata-ndc-bind-2133-javax": {
+   "existe": true,
+   "estrellas": 4,
+   "pushed_at": "2022-11-21T02:29:14Z",
+   "desc": "Java classes for binding IATA NDC",
+   "lic_api": "Apache-2.0",
+   "dominio": true,
+   "motivo": {
+    "dominio": [
+     "ndc"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "ndc"
+    ],
+    "clase_anti": []
+   },
+   "ya_en_la_kb": false,
+   "ficheros": {
+    "main/LICENSE": {
+     "bytes": 11357,
+     "sha12": "c71d239df917",
+     "familia_LEIDA": "Apache-2.0",
+     "primeras": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND"
+    },
+    "master/LICENSE": {
+     "bytes": 11357,
+     "sha12": "c71d239df917",
+     "familia_LEIDA": "Apache-2.0",
+     "primeras": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND"
+    }
+   },
+   "familias_leidas": [
+    "Apache-2.0"
+   ]
+  },
+  "chrisstina/ndc-json2xml": {
+   "existe": true,
+   "estrellas": 4,
+   "pushed_at": "2024-05-13T10:11:53Z",
+   "desc": "NDC-compliant json2xml converter. Originally coded by @airtechzone",
+   "lic_api": "MIT",
+   "dominio": true,
+   "motivo": {
+    "dominio": [
+     "ndc"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "ndc"
+    ],
+    "clase_anti": []
+   },
+   "ya_en_la_kb": false,
+   "ficheros": {
+    "master/LICENSE": {
+     "bytes": 1062,
+     "sha12": "6e2e6b7375fb",
+     "familia_LEIDA": "MIT",
+     "primeras": "MIT License Copyright (c) 2021 chriss Permission is hereby granted, free of charge, to any person obtaining a copy of th"
+    }
+   },
+   "familias_leidas": [
+    "MIT"
+   ]
+  },
+  "damadov/iata-ndc-java-api": {
+   "existe": true,
+   "estrellas": 5,
+   "pushed_at": "2022-07-27T11:40:22Z",
+   "desc": null,
+   "lic_api": "GPL-3.0",
+   "dominio": true,
+   "motivo": {
+    "dominio": [
+     "ndc"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "ndc"
+    ],
+    "clase_anti": []
+   },
+   "ya_en_la_kb": false,
+   "familias_leidas": []
+  },
+  "fiu-airlab/Next-Generation-Airline-Data-Exchange-Simulator": {
+   "existe": true,
+   "estrellas": 7,
+   "pushed_at": "2019-04-27T22:38:22Z",
+   "desc": "The goal of this project is to develop an open source web-based live simulator that will serve as a testing environment to experiment and validate on IATA’s NDC standard. This project is composed of two main goals, (1) build a primitive OTA and set up an NDC connection between a simulated travel agent and an airline and (2) generate the synthetic data necessary to display in the primitive OTA. Our vision is for the NGADS platform to eventually become an essential training tool for airlines to explore the capabilities provided by NDC.",
+   "lic_api": null,
+   "dominio": true,
+   "motivo": {
+    "dominio": [
+     "travel",
+     "airline",
+     "ota",
+     "ndc"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "travel",
+     "airline",
+     "ndc"
+    ],
+    "clase_anti": []
+   },
+   "ya_en_la_kb": false,
+   "familias_leidas": []
+  },
+  "mbarrera00/RosettaAir": {
+   "existe": true,
+   "estrellas": 3,
+   "pushed_at": "2026-05-26T13:26:24Z",
+   "desc": "A small React and Vite single page web application that demonstrates translating a legacy airline EDIFACT shopping request into a modern IATA NDC 21.3 request, simulating the airline response, and translating it back to EDIFACT. The whole round trip runs in the browser. There is no backend, no API call, no database, and no credentials.",
+   "lic_api": null,
+   "dominio": true,
+   "motivo": {
+    "dominio": [
+     "airline",
+     "trip",
+     "ndc"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "airline",
+     "ndc",
+     "trip"
+    ],
+    "clase_anti": []
+   },
+   "ya_en_la_kb": false,
+   "familias_leidas": []
+  }
+ },
+ "cumplen_P5b": [
+  "itsleeds/UK2GTFS",
+  "HTenkanen/transx2gtfs",
+  "Transporter-Project/transxchange-to-gtfs",
+  "schurch/ferry-timetable-parser",
+  "aclong/docker_for_transx_to_gtfs_conversion",
+  "airtechzone/ndc-xml-172",
+  "open-ndc/ndc-validator",
+  "airtechzone/ndc-json-172",
+  "jinahya/iata-ndc-bind-2133-javax",
+  "chrisstina/ndc-json2xml"
+ ],
+ "107-M4": {
+  "bar": ">= 2 nuevos, de dominio, licencia leida del fichero",
+  "medido": 10,
+  "estado": "ACIERTO"
+ }
+}

@@ -1,0 +1,1966 @@
+{
+ "107-P1a": {
+  "bar": ">= 0,30 de las rechazadas",
+  "denominador": 670,
+  "recuperadas": 325,
+  "tasa": 0.4851,
+  "solo_capa": 106,
+  "por_canal": {
+   "capa+seccion": 65,
+   "capa": 41,
+   "seccion": 219
+  },
+  "secciones_que_retienen": 54,
+  "secciones_totales": 100,
+  "estado": "ACIERTO"
+ },
+ "107-P1b": {
+  "bar": "<= 0,1875",
+  "denominador": 60,
+  "fp": 0,
+  "tasa": 0.0,
+  "detalle": {},
+  "estado": "ACIERTO",
+  "🔴 LIMITE": "sobre N_107 solo es aplicable el canal CAPA: la SECCION es una propiedad del CORPUS y un candidato externo no la tiene. El compuesto es filtro de RETENCION, no de ADMISION. Ver 107-D1."
+ },
+ "gate_132": {
+  "ok": true,
+  "agujas": [
+   "Business Source License",
+   "Elastic License 2.0"
+  ]
+ },
+ "denominador_filas": 824,
+ "acepta": 154,
+ "rechaza": 670,
+ "control_positivo_reproduce_106": true,
+ "recuperadas_compuesto": {
+  "graphhopper/graphhopper": {
+   "capa": "ruteo",
+   "seccion": "Ruteo y planificación multimodal",
+   "canal": "capa+seccion"
+  },
+  "motis-project/motis": {
+   "capa": "ruteo",
+   "seccion": "Ruteo y planificación multimodal",
+   "canal": "capa+seccion"
+  },
+  "opentripplanner/otp-react-redux": {
+   "capa": "ruteo",
+   "seccion": "Ruteo y planificación multimodal",
+   "canal": "capa+seccion"
+  },
+  "osm-search/Nominatim": {
+   "capa": "geo",
+   "seccion": "Geocoding y mapas self-hosted",
+   "canal": "capa"
+  },
+  "komoot/photon": {
+   "capa": "geo",
+   "seccion": "Geocoding y mapas self-hosted",
+   "canal": "capa"
+  },
+  "headwaymaps/headway": {
+   "capa": "geo",
+   "seccion": "Geocoding y mapas self-hosted",
+   "canal": "capa"
+  },
+  "AndyQ/NFCPassportReader": {
+   "capa": "documento",
+   "seccion": "Identidad del viajero y cruce de frontera",
+   "canal": "capa+seccion"
+  },
+  "konstantint/PassportEye": {
+   "capa": "documento",
+   "seccion": "Identidad del viajero y cruce de frontera",
+   "canal": "capa+seccion"
+  },
+  "sivakumar-mahalingam/fastmrz": {
+   "capa": null,
+   "seccion": "Identidad del viajero y cruce de frontera",
+   "canal": "seccion"
+  },
+  "eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt": {
+   "capa": "pago",
+   "seccion": "Identidad del viajero y cruce de frontera",
+   "canal": "capa+seccion"
+  },
+  "zkpassport/circuits": {
+   "capa": null,
+   "seccion": "Identidad del viajero y cruce de frontera",
+   "canal": "seccion"
+  },
+  "rarimo/passport-zk-circuits": {
+   "capa": "documento",
+   "seccion": "Identidad del viajero y cruce de frontera",
+   "canal": "capa+seccion"
+  },
+  "imorte/passport-index-data": {
+   "capa": "documento",
+   "seccion": "Identidad del viajero y cruce de frontera",
+   "canal": "capa+seccion"
+  },
+  "rsadsb/adsb_deku": {
+   "capa": null,
+   "seccion": "Datos operativos de vuelo, aeronave y aeropuerto",
+   "canal": "seccion"
+  },
+  "JeanExtreme002/FlightRadarAPI": {
+   "capa": null,
+   "seccion": "Datos operativos de vuelo, aeronave y aeropuerto",
+   "canal": "seccion"
+  },
+  "wiedehopf/tar1090": {
+   "capa": null,
+   "seccion": "Repos fundacionales — addendum de la pasada 70 (2026-12-14)",
+   "canal": "seccion"
+  },
+  "wiedehopf/readsb": {
+   "capa": null,
+   "seccion": "Datos operativos de vuelo, aeronave y aeropuerto",
+   "canal": "seccion"
+  },
+  "junzis/pyModeS": {
+   "capa": null,
+   "seccion": "Añadido 2026-12-14 (pasada 68) — el emisor de referencia aeroportuaria que SÍ publica bien, y sus consumidores",
+   "canal": "seccion"
+  },
+  "sdr-enthusiasts/docker-adsb-ultrafeeder": {
+   "capa": null,
+   "seccion": "Datos operativos de vuelo, aeronave y aeropuerto",
+   "canal": "seccion"
+  },
+  "openskynetwork/opensky-api": {
+   "capa": null,
+   "seccion": "Datos operativos de vuelo, aeronave y aeropuerto",
+   "canal": "seccion"
+  },
+  "dirkhh/adsb-feeder-image": {
+   "capa": null,
+   "seccion": "Datos operativos de vuelo, aeronave y aeropuerto",
+   "canal": "seccion"
+  },
+  "x402-foundation/x402": {
+   "capa": "pago",
+   "seccion": "Plano de pago agentic",
+   "canal": "capa+seccion"
+  },
+  "google-agentic-commerce/AP2": {
+   "capa": null,
+   "seccion": "Plano de pago agentic",
+   "canal": "seccion"
+  },
+  "agentic-commerce-protocol/agentic-commerce-protocol": {
+   "capa": "pago",
+   "seccion": "Plano de pago agentic",
+   "canal": "capa+seccion"
+  },
+  "google/schema-dts": {
+   "capa": null,
+   "seccion": "Plano de visibilidad agentic — el vocabulario que el agente lee",
+   "canal": "seccion"
+  },
+  "scrapinghub/extruct": {
+   "capa": null,
+   "seccion": "Plano de visibilidad agentic — el vocabulario que el agente lee",
+   "canal": "seccion"
+  },
+  "digitalbazaar/jsonld.js": {
+   "capa": null,
+   "seccion": "Plano de visibilidad agentic — el vocabulario que el agente lee",
+   "canal": "seccion"
+  },
+  "AnswerDotAI/llms-txt": {
+   "capa": null,
+   "seccion": "Plano de visibilidad agentic — el vocabulario que el agente lee",
+   "canal": "seccion"
+  },
+  "webmachinelearning/webmcp": {
+   "capa": null,
+   "seccion": "Plano de visibilidad agentic — el vocabulario que el agente lee",
+   "canal": "seccion"
+  },
+  "UnionInternationalCheminsdeFer/OSDM": {
+   "capa": "ruteo",
+   "seccion": "Plano terrestre — vender el tramo que no es el vuelo",
+   "canal": "capa+seccion"
+  },
+  "UnionInternationalCheminsdeFer/OSDM-demo-app": {
+   "capa": null,
+   "seccion": "Plano terrestre — vender el tramo que no es el vuelo",
+   "canal": "seccion"
+  },
+  "MobilityData/gbfs": {
+   "capa": "normas_transporte",
+   "seccion": "Plano terrestre — vender el tramo que no es el vuelo",
+   "canal": "capa+seccion"
+  },
+  "transitland/transitland-atlas": {
+   "capa": "normas_transporte",
+   "seccion": "2026-12-28 — pasada 95: **la capa de censos del transporte público, con su concesión leída** — y el repo que la 94 llamó «denominador listo para usar» NO trae una sola URL descargable",
+   "canal": "capa+seccion"
+  },
+  "Spillgebees/Transmodel": {
+   "capa": "normas_transporte",
+   "seccion": "Plano terrestre — vender el tramo que no es el vuelo",
+   "canal": "capa+seccion"
+  },
+  "dbinfrago/openstation-docs": {
+   "capa": "normas_transporte",
+   "seccion": "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)",
+   "canal": "capa+seccion"
+  },
+  "enroute-mobi/ara": {
+   "capa": "normas_transporte",
+   "seccion": "Plano terrestre — vender el tramo que no es el vuelo",
+   "canal": "capa+seccion"
+  },
+  "public-transport/hafas-client": {
+   "capa": null,
+   "seccion": "Plano terrestre — vender el tramo que no es el vuelo",
+   "canal": "seccion"
+  },
+  "OpendataCH/Transport": {
+   "capa": null,
+   "seccion": "Plano terrestre — vender el tramo que no es el vuelo",
+   "canal": "seccion"
+  },
+  "public-transport/db-vendo-client": {
+   "capa": null,
+   "seccion": "Plano terrestre — vender el tramo que no es el vuelo",
+   "canal": "seccion"
+  },
+  "public-transport/db-hafas": {
+   "capa": null,
+   "seccion": "Plano terrestre — vender el tramo que no es el vuelo",
+   "canal": "seccion"
+  },
+  "schildbach/public-transport-enabler": {
+   "capa": null,
+   "seccion": "Plano terrestre — vender el tramo que no es el vuelo",
+   "canal": "seccion"
+  },
+  "hove-io/navitia": {
+   "capa": "ruteo",
+   "seccion": "Plano terrestre — vender el tramo que no es el vuelo",
+   "canal": "capa+seccion"
+  },
+  "juliuste/interrail": {
+   "capa": null,
+   "seccion": "Plano terrestre — vender el tramo que no es el vuelo",
+   "canal": "seccion"
+  },
+  "MobilityData/mobility-database-catalogs": {
+   "capa": "normas_transporte",
+   "seccion": "Pasada 92 — los cimientos medidos EN EL TIEMPO: lo que la historia git dice y una fotografía no (2026-12-28)",
+   "canal": "capa"
+  },
+  "OneBusAway/onebusaway-application-modules": {
+   "capa": null,
+   "seccion": "Plano terrestre — vender el tramo que no es el vuelo",
+   "canal": "seccion"
+  },
+  "dupontcyborg/flightyco2": {
+   "capa": null,
+   "seccion": "Plano de emisiones y reporte — el tramo que la regulación vuelve obligatorio",
+   "canal": "seccion"
+  },
+  "andreacappelletti97/google-flights-mcp": {
+   "capa": null,
+   "seccion": "Plano de emisiones y reporte — el tramo que la regulación vuelve obligatorio",
+   "canal": "seccion"
+  },
+  "majidkabir/Sootcase": {
+   "capa": null,
+   "seccion": "Plano de emisiones y reporte — el tramo que la regulación vuelve obligatorio",
+   "canal": "seccion"
+  },
+  "majidkabir/Carbonara": {
+   "capa": null,
+   "seccion": "Plano de emisiones y reporte — el tramo que la regulación vuelve obligatorio",
+   "canal": "seccion"
+  },
+  "hdykiel/emissions": {
+   "capa": null,
+   "seccion": "Plano de emisiones y reporte — el tramo que la regulación vuelve obligatorio",
+   "canal": "seccion"
+  },
+  "jagan-shanmugam/climatiq-mcp-server": {
+   "capa": null,
+   "seccion": "Plano de emisiones y reporte — el tramo que la regulación vuelve obligatorio",
+   "canal": "seccion"
+  },
+  "VIMS-Coder/Sootcase": {
+   "capa": null,
+   "seccion": "Plano de emisiones y reporte — el tramo que la regulación vuelve obligatorio",
+   "canal": "seccion"
+  },
+  "sozialhelden/wheelmap-frontend": {
+   "capa": "geo",
+   "seccion": "Plano de accesibilidad — digital resuelto, físico huérfano",
+   "canal": "capa"
+  },
+  "OpenTravel/OpenTravel-Specifications": {
+   "capa": null,
+   "seccion": "Substrato del plano del intercambio de distribución (50.ª pasada, 2026-12-10)",
+   "canal": "seccion"
+  },
+  "AccessMap/accessmap": {
+   "capa": "ruteo",
+   "seccion": "Plano de accesibilidad — digital resuelto, físico huérfano",
+   "canal": "capa"
+  },
+  "odileeds/OTP4GB": {
+   "capa": "ruteo",
+   "seccion": "Plano de accesibilidad — digital resuelto, físico huérfano",
+   "canal": "capa"
+  },
+  "contentauth/c2pa-rs": {
+   "capa": null,
+   "seccion": "Plano de la reseña y la confianza — detección vacía, lectura congelada, procedencia viva",
+   "canal": "seccion"
+  },
+  "c2pa-org/specifications": {
+   "capa": null,
+   "seccion": "Plano de la reseña y la confianza — detección vacía, lectura congelada, procedencia viva",
+   "canal": "seccion"
+  },
+  "contentauth/c2patool": {
+   "capa": null,
+   "seccion": "Plano de la reseña y la confianza — detección vacía, lectura congelada, procedencia viva",
+   "canal": "seccion"
+  },
+  "contentauth/c2pa-python": {
+   "capa": null,
+   "seccion": "Plano de la reseña y la confianza — detección vacía, lectura congelada, procedencia viva",
+   "canal": "seccion"
+  },
+  "c2pa-org/conformance-public": {
+   "capa": null,
+   "seccion": "Plano de la reseña y la confianza — detección vacía, lectura congelada, procedencia viva",
+   "canal": "seccion"
+  },
+  "contentauth/c2pa-js": {
+   "capa": null,
+   "seccion": "Plano de la reseña y la confianza — detección vacía, lectura congelada, procedencia viva",
+   "canal": "seccion"
+  },
+  "contentauth/c2pa-swift": {
+   "capa": null,
+   "seccion": "Plano de la reseña y la confianza — detección vacía, lectura congelada, procedencia viva",
+   "canal": "seccion"
+  },
+  "contentauth/c2pa-cpp": {
+   "capa": null,
+   "seccion": "Plano de la reseña y la confianza — detección vacía, lectura congelada, procedencia viva",
+   "canal": "seccion"
+  },
+  "ScalaConsultants/Aspect-Based-Sentiment-Analysis": {
+   "capa": null,
+   "seccion": "Plano de la reseña y la confianza — detección vacía, lectura congelada, procedencia viva",
+   "canal": "seccion"
+  },
+  "songyouwei/ABSA-PyTorch": {
+   "capa": null,
+   "seccion": "Plano de la reseña y la confianza — detección vacía, lectura congelada, procedencia viva",
+   "canal": "seccion"
+  },
+  "HSLCY/ABSA-BERT-pair": {
+   "capa": null,
+   "seccion": "Plano de la reseña y la confianza — detección vacía, lectura congelada, procedencia viva",
+   "canal": "seccion"
+  },
+  "howardhsu/BERT-for-RRC-ABSA": {
+   "capa": null,
+   "seccion": "Plano de la reseña y la confianza — detección vacía, lectura congelada, procedencia viva",
+   "canal": "seccion"
+  },
+  "jiangqn/Aspect-Based-Sentiment-Analysis": {
+   "capa": null,
+   "seccion": "Plano de la reseña y la confianza — detección vacía, lectura congelada, procedencia viva",
+   "canal": "seccion"
+  },
+  "lixin4ever/BERT-E2E-ABSA": {
+   "capa": null,
+   "seccion": "Plano de la reseña y la confianza — detección vacía, lectura congelada, procedencia viva",
+   "canal": "seccion"
+  },
+  "SayamAlt/Fake-Reviews-Detection": {
+   "capa": null,
+   "seccion": "Plano de la reseña y la confianza — detección vacía, lectura congelada, procedencia viva",
+   "canal": "seccion"
+  },
+  "TrueStarHQ/browser-extension": {
+   "capa": null,
+   "seccion": "Plano de la reseña y la confianza — detección vacía, lectura congelada, procedencia viva",
+   "canal": "seccion"
+  },
+  "bretthollenbeck/fake-reviews-data": {
+   "capa": null,
+   "seccion": "Plano de la reseña y la confianza — detección vacía, lectura congelada, procedencia viva",
+   "canal": "seccion"
+  },
+  "adamf/wholesky": {
+   "capa": null,
+   "seccion": "Plano del equipaje — el hallazgo está dentro de un repo que no dice \"equipaje\"",
+   "canal": "seccion"
+  },
+  "jf-tech/omniparser": {
+   "capa": null,
+   "seccion": "Plano del equipaje — el hallazgo está dentro de un repo que no dice \"equipaje\"",
+   "canal": "seccion"
+  },
+  "indice-co/EDI.Net": {
+   "capa": null,
+   "seccion": "Plano del equipaje — el hallazgo está dentro de un repo que no dice \"equipaje\"",
+   "canal": "seccion"
+  },
+  "michaelachrisco/Electronic-Interchange-Github-Resources": {
+   "capa": null,
+   "seccion": "Plano del equipaje — el hallazgo está dentro de un repo que no dice \"equipaje\"",
+   "canal": "seccion"
+  },
+  "nerdocs/pydifact": {
+   "capa": null,
+   "seccion": "Plano del equipaje — el hallazgo está dentro de un repo que no dice \"equipaje\"",
+   "canal": "seccion"
+  },
+  "php-edifact/edifact": {
+   "capa": null,
+   "seccion": "Plano del equipaje — el hallazgo está dentro de un repo que no dice \"equipaje\"",
+   "canal": "seccion"
+  },
+  "Lex-van-Os/Beltline": {
+   "capa": "documento",
+   "seccion": "Plano del equipaje — el hallazgo está dentro de un repo que no dice \"equipaje\"",
+   "canal": "capa+seccion"
+  },
+  "OpenTravel/OTM-DE": {
+   "capa": null,
+   "seccion": "Plano del equipaje — el hallazgo está dentro de un repo que no dice \"equipaje\"",
+   "canal": "seccion"
+  },
+  "seemoo-lab/openhaystack": {
+   "capa": null,
+   "seccion": "Plano del equipaje — el hallazgo está dentro de un repo que no dice \"equipaje\"",
+   "canal": "seccion"
+  },
+  "hybridgroup/go-haystack": {
+   "capa": null,
+   "seccion": "Plano del equipaje — el hallazgo está dentro de un repo que no dice \"equipaje\"",
+   "canal": "seccion"
+  },
+  "bchhaglani/Baggage-tracking": {
+   "capa": null,
+   "seccion": "Plano del equipaje — el hallazgo está dentro de un repo que no dice \"equipaje\"",
+   "canal": "seccion"
+  },
+  "ParameswarKanuparthi/Baggage-Tracking-using-IoT": {
+   "capa": null,
+   "seccion": "Plano del equipaje — el hallazgo está dentro de un repo que no dice \"equipaje\"",
+   "canal": "seccion"
+  },
+  "Nixtla/statsforecast": {
+   "capa": null,
+   "seccion": "Plano del precio — la ley estructural de este KB, en su forma más extrema",
+   "canal": "seccion"
+  },
+  "pymc-labs/pymc-marketing": {
+   "capa": null,
+   "seccion": "Plano del precio — la ley estructural de este KB, en su forma más extrema",
+   "canal": "seccion"
+  },
+  "arikanatakan/revmng": {
+   "capa": null,
+   "seccion": "Plano del precio — la ley estructural de este KB, en su forma más extrema",
+   "canal": "seccion"
+  },
+  "seanbabalala/hotelrate-crawl": {
+   "capa": null,
+   "seccion": "Plano del precio — la ley estructural de este KB, en su forma más extrema",
+   "canal": "seccion"
+  },
+  "hpi-epic/pricewars": {
+   "capa": null,
+   "seccion": "Plano del precio — la ley estructural de este KB, en su forma más extrema",
+   "canal": "seccion"
+  },
+  "ashenclock/airline-revenue-management-lab": {
+   "capa": "pms_ota_gds",
+   "seccion": "Plano del precio — la ley estructural de este KB, en su forma más extrema",
+   "canal": "capa+seccion"
+  },
+  "DallasBuyer/awesome-dynamic-pricing": {
+   "capa": null,
+   "seccion": "Plano del precio — la ley estructural de este KB, en su forma más extrema",
+   "canal": "seccion"
+  },
+  "vacationrentalprotocol/vrp-spec": {
+   "capa": null,
+   "seccion": "2026-11-28 — decimotercera pasada · Fundacionales del plano de la unidad regulada",
+   "canal": "seccion"
+  },
+  "HemmaBo-se/hemmabo-mcp-server": {
+   "capa": null,
+   "seccion": "2026-11-28 — decimotercera pasada · Fundacionales del plano de la unidad regulada",
+   "canal": "seccion"
+  },
+  "Swarnabha753/vrp-independent-verifier": {
+   "capa": null,
+   "seccion": "2026-11-28 — decimotercera pasada · Fundacionales del plano de la unidad regulada",
+   "canal": "seccion"
+  },
+  "openstr-protocol/protocol": {
+   "capa": null,
+   "seccion": "2026-11-28 — decimotercera pasada · Fundacionales del plano de la unidad regulada",
+   "canal": "seccion"
+  },
+  "tyclipso/dac7_reporter": {
+   "capa": null,
+   "seccion": "2026-11-28 — decimotercera pasada · Fundacionales del plano de la unidad regulada",
+   "canal": "seccion"
+  },
+  "open-condo-software/condo": {
+   "capa": null,
+   "seccion": "2026-11-28 — decimotercera pasada · Fundacionales del plano de la unidad regulada",
+   "canal": "seccion"
+  },
+  "apache/incubator-kie-optaplanner": {
+   "capa": null,
+   "seccion": "Plano de la tripulación — el gradiente regulatorio inverso, medido capa por capa",
+   "canal": "seccion"
+  },
+  "TimefoldAI/timefold-solver": {
+   "capa": null,
+   "seccion": "Substrato del plano del tiempo de conducción en transporte discrecional (45.ª pasada, 2026-12-08)",
+   "canal": "seccion"
+  },
+  "optapy/optapy": {
+   "capa": null,
+   "seccion": "Plano de la tripulación — el gradiente regulatorio inverso, medido capa por capa",
+   "canal": "seccion"
+  },
+  "PyJobShop/PyJobShop": {
+   "capa": null,
+   "seccion": "Plano de la tripulación — el gradiente regulatorio inverso, medido capa por capa",
+   "canal": "seccion"
+  },
+  "dwave-examples/employee-scheduling": {
+   "capa": null,
+   "seccion": "Plano de la tripulación — el gradiente regulatorio inverso, medido capa por capa",
+   "canal": "seccion"
+  },
+  "galojix/roster-wizard": {
+   "capa": null,
+   "seccion": "Plano de la tripulación — el gradiente regulatorio inverso, medido capa por capa",
+   "canal": "seccion"
+  },
+  "lbiedma/shift-scheduling": {
+   "capa": null,
+   "seccion": "Plano de la tripulación — el gradiente regulatorio inverso, medido capa por capa",
+   "canal": "seccion"
+  },
+  "betaiotazeta/AutoShiftPlanner": {
+   "capa": null,
+   "seccion": "Plano de la tripulación — el gradiente regulatorio inverso, medido capa por capa",
+   "canal": "seccion"
+  },
+  "dvorka/shifts-solver": {
+   "capa": null,
+   "seccion": "Plano de la tripulación — el gradiente regulatorio inverso, medido capa por capa",
+   "canal": "seccion"
+  },
+  "weiran-aitech/shift_schedule": {
+   "capa": null,
+   "seccion": "Plano de la tripulación — el gradiente regulatorio inverso, medido capa por capa",
+   "canal": "seccion"
+  },
+  "mani-mal/crewml": {
+   "capa": null,
+   "seccion": "Plano de la tripulación — el gradiente regulatorio inverso, medido capa por capa",
+   "canal": "seccion"
+  },
+  "formancehq/ledger": {
+   "capa": "pago",
+   "seccion": "Fundacionales del plano de la custodia — los motores son permisivos, las aplicaciones son copyleft (2026-11-29, decimoquinta pasada)",
+   "canal": "capa"
+  },
+  "arrobalytics/django-ledger": {
+   "capa": "pago",
+   "seccion": "Fundacionales del plano de la custodia — los motores son permisivos, las aplicaciones son copyleft (2026-11-29, decimoquinta pasada)",
+   "canal": "capa"
+  },
+  "ledger/ledger": {
+   "capa": "pago",
+   "seccion": "Fundacionales del plano de la custodia — los motores son permisivos, las aplicaciones son copyleft (2026-11-29, decimoquinta pasada)",
+   "canal": "capa"
+  },
+  "howeyc/ledger": {
+   "capa": "pago",
+   "seccion": "Fundacionales del plano de la custodia — los motores son permisivos, las aplicaciones son copyleft (2026-11-29, decimoquinta pasada)",
+   "canal": "capa"
+  },
+  "exxamalte/python-aio-geojson-client": {
+   "capa": "geo",
+   "seccion": "Deber de cuidado — la familia de clientes de feeds oficiales de peligro (2026-11-30)",
+   "canal": "capa"
+  },
+  "exxamalte/python-aio-geojson-generic-client": {
+   "capa": "geo",
+   "seccion": "Deber de cuidado — la familia de clientes de feeds oficiales de peligro (2026-11-30)",
+   "canal": "capa"
+  },
+  "exxamalte/python-geojson-client": {
+   "capa": "geo",
+   "seccion": "Deber de cuidado — la familia de clientes de feeds oficiales de peligro (2026-11-30)",
+   "canal": "capa"
+  },
+  "SetOff-Org/setoff-engine": {
+   "capa": null,
+   "seccion": "Liquidación interlineal — la capa fundacional, y por qué está vacía del lado vertical (2026-11-30)",
+   "canal": "seccion"
+  },
+  "kilimanelson/smart-clearing-settlement-engine": {
+   "capa": null,
+   "seccion": "Liquidación interlineal — la capa fundacional, y por qué está vacía del lado vertical (2026-11-30)",
+   "canal": "seccion"
+  },
+  "raldisk/iso20022-settlement-engine": {
+   "capa": "pago",
+   "seccion": "Liquidación interlineal — la capa fundacional, y por qué está vacía del lado vertical (2026-11-30)",
+   "canal": "capa+seccion"
+  },
+  "yashish/NetSettlr": {
+   "capa": null,
+   "seccion": "Liquidación interlineal — la capa fundacional, y por qué está vacía del lado vertical (2026-11-30)",
+   "canal": "seccion"
+  },
+  "antoniokuo/fx-multilateral-netting-engine": {
+   "capa": null,
+   "seccion": "Liquidación interlineal — la capa fundacional, y por qué está vacía del lado vertical (2026-11-30)",
+   "canal": "seccion"
+  },
+  "sebastienrousseau/camt053": {
+   "capa": null,
+   "seccion": "Liquidación interlineal — la capa fundacional, y por qué está vacía del lado vertical (2026-11-30)",
+   "canal": "seccion"
+  },
+  "Mbanq/iso20022": {
+   "capa": "pago",
+   "seccion": "Liquidación interlineal — la capa fundacional, y por qué está vacía del lado vertical (2026-11-30)",
+   "canal": "capa+seccion"
+  },
+  "mrestivill/pain008-wasm": {
+   "capa": null,
+   "seccion": "Liquidación interlineal — la capa fundacional, y por qué está vacía del lado vertical (2026-11-30)",
+   "canal": "seccion"
+  },
+  "beetlebugorg/tile57": {
+   "capa": "geo",
+   "seccion": "Crucero y pasajero marítimo — el substrato está vivo y permisivo, y no sirve a ninguna obligación legal (2026-12-01, decimoctava pasada)",
+   "canal": "capa"
+  },
+  "kish210/airload": {
+   "capa": "documento",
+   "seccion": "Mercancía peligrosa en cabina — el plano partido en dos mitades, y la mitad con formato publicado es la única con ecosistema (2026-12-01, decimonovena pasada)",
+   "canal": "capa"
+  },
+  "ciarancarolan/eMRTD-PKD": {
+   "capa": "documento",
+   "seccion": "El ancla de confianza — la capa fundacional está publicada, es gratuita, y nadie la mantiene (2026-12-02, vigésima pasada)",
+   "canal": "capa"
+  },
+  "ramonvanschaik/ssim": {
+   "capa": null,
+   "seccion": "Substrato del plano de la franja horaria aeroportuaria (52.ª pasada, 2026-12-11)",
+   "canal": "seccion"
+  },
+  "skhrvg/iata-ssim": {
+   "capa": "documento",
+   "seccion": "Substrato del plano de la franja horaria aeroportuaria (52.ª pasada, 2026-12-11)",
+   "canal": "capa+seccion"
+  },
+  "ezzaze/ssim-parser": {
+   "capa": null,
+   "seccion": "Substrato del plano de la franja horaria aeroportuaria (52.ª pasada, 2026-12-11)",
+   "canal": "seccion"
+  },
+  "IATA-Cargo/ONE-Record": {
+   "capa": "documento",
+   "seccion": "Capa fundacional del plano del dato anticipado de carga (2026-12-03, pasada 23)",
+   "canal": "capa"
+  },
+  "riege/one-record-converter": {
+   "capa": null,
+   "seccion": "Los tres oficios de la zona intermedia, censados y comparados (2026-12-28, pasada 84)",
+   "canal": "seccion"
+  },
+  "riege/cargoxml-jaxb": {
+   "capa": null,
+   "seccion": "Los tres oficios de la zona intermedia, censados y comparados (2026-12-28, pasada 84)",
+   "canal": "seccion"
+  },
+  "IATA-Cargo/one-record-server-java": {
+   "capa": "documento",
+   "seccion": "Capa fundacional del plano del dato anticipado de carga (2026-12-03, pasada 23)",
+   "canal": "capa"
+  },
+  "IATA-Cargo/one-record-ontologies-widoco": {
+   "capa": "documento",
+   "seccion": "Capa fundacional del plano del dato anticipado de carga (2026-12-03, pasada 23)",
+   "canal": "capa"
+  },
+  "IATA-Cargo/one-record-security-net": {
+   "capa": "documento",
+   "seccion": "Capa fundacional del plano del dato anticipado de carga (2026-12-03, pasada 23)",
+   "canal": "capa"
+  },
+  "IATA-Cargo/one-record-security-java": {
+   "capa": "documento",
+   "seccion": "Capa fundacional del plano del dato anticipado de carga (2026-12-03, pasada 23)",
+   "canal": "capa"
+  },
+  "digital-cargo/good-practice-shipment-tracking": {
+   "capa": null,
+   "seccion": "Los tres oficios de la zona intermedia, censados y comparados (2026-12-28, pasada 84)",
+   "canal": "seccion"
+  },
+  "IATA-Cargo/one-record-first-steps": {
+   "capa": "documento",
+   "seccion": "Capa fundacional del plano del dato anticipado de carga (2026-12-03, pasada 23)",
+   "canal": "capa"
+  },
+  "IATA-Cargo/ONE-Record-Adoption": {
+   "capa": "documento",
+   "seccion": "Capa fundacional del plano del dato anticipado de carga (2026-12-03, pasada 23)",
+   "canal": "capa"
+  },
+  "IATA-Cargo/one-record-demonstrator": {
+   "capa": "documento",
+   "seccion": "Capa fundacional del plano del dato anticipado de carga (2026-12-03, pasada 23)",
+   "canal": "capa"
+  },
+  "IATA-Cargo/one-record-two-nodes": {
+   "capa": "documento",
+   "seccion": "Capa fundacional del plano del dato anticipado de carga (2026-12-03, pasada 23)",
+   "canal": "capa"
+  },
+  "codegoalie/dvc-points-parser": {
+   "capa": null,
+   "seccion": "Capa fundacional del plano del tiempo compartido — no hay substrato, hay un documento y una compuerta (2026-12-03, pasada 24)",
+   "canal": "seccion"
+  },
+  "borisBoris17/dvc-calc-api": {
+   "capa": null,
+   "seccion": "Capa fundacional del plano del tiempo compartido — no hay substrato, hay un documento y una compuerta (2026-12-03, pasada 24)",
+   "canal": "seccion"
+  },
+  "irish91001/dvc-point-call": {
+   "capa": null,
+   "seccion": "Capa fundacional del plano del tiempo compartido — no hay substrato, hay un documento y una compuerta (2026-12-03, pasada 24)",
+   "canal": "seccion"
+  },
+  "digital-druid/hoteldruid": {
+   "capa": "pms_ota_gds",
+   "seccion": "Añadido pasada 78 (2026-12-19) — el sustrato del plano contractual: dos plataformas líderes y las dos son COPYLEFT DE RED",
+   "canal": "capa+seccion"
+  },
+  "mwgg/Airports": {
+   "capa": "documento",
+   "seccion": "Pasada 66 (2026-12-14) — el plano de DATOS DE REFERENCIA AEROPORTUARIA, y dónde esconde la licencia",
+   "canal": "capa"
+  },
+  "jvillatox/loyaltyos": {
+   "capa": null,
+   "seccion": "Fundacionales del plano del pasivo de fidelización (vigesimoséptima pasada, 2026-12-03)",
+   "canal": "seccion"
+  },
+  "craveup-oss/opensource-loyalty": {
+   "capa": null,
+   "seccion": "Fundacionales del plano del pasivo de fidelización (vigesimoséptima pasada, 2026-12-03)",
+   "canal": "seccion"
+  },
+  "intUnderflow/rewardflights": {
+   "capa": null,
+   "seccion": "Fundacionales del plano del pasivo de fidelización (vigesimoséptima pasada, 2026-12-03)",
+   "canal": "seccion"
+  },
+  "whoisnjoguu/loyalty-program-api": {
+   "capa": null,
+   "seccion": "Fundacionales del plano del pasivo de fidelización (vigesimoséptima pasada, 2026-12-03)",
+   "canal": "seccion"
+  },
+  "shoon94parkk-del/mileway-award-monitor": {
+   "capa": null,
+   "seccion": "Fundacionales del plano del pasivo de fidelización (vigesimoséptima pasada, 2026-12-03)",
+   "canal": "seccion"
+  },
+  "eduard0vieira/award-tool": {
+   "capa": null,
+   "seccion": "Fundacionales del plano del pasivo de fidelización (vigesimoséptima pasada, 2026-12-03)",
+   "canal": "seccion"
+  },
+  "akiba-labs/japan-tax-free-refund": {
+   "capa": "pago",
+   "seccion": "Fundacionales del plano de la devolución de impuesto al viajero — hay una capa de cálculo utilizable y **cero** capa de validación (2026-12-03, pasada 31)",
+   "canal": "capa+seccion"
+  },
+  "Wyulng/shelfcheck": {
+   "capa": null,
+   "seccion": "Fundacionales del plano de la devolución de impuesto al viajero — hay una capa de cálculo utilizable y **cero** capa de validación (2026-12-03, pasada 31)",
+   "canal": "seccion"
+  },
+  "Priyaa286/Zen": {
+   "capa": null,
+   "seccion": "Fundacionales del plano de la devolución de impuesto al viajero — hay una capa de cálculo utilizable y **cero** capa de validación (2026-12-03, pasada 31)",
+   "canal": "seccion"
+  },
+  "Cyb3rlinx/reclaim": {
+   "capa": null,
+   "seccion": "Fundacionales del plano de la devolución de impuesto al viajero — hay una capa de cálculo utilizable y **cero** capa de validación (2026-12-03, pasada 31)",
+   "canal": "seccion"
+  },
+  "williamjiangsa/trs": {
+   "capa": null,
+   "seccion": "Fundacionales del plano de la devolución de impuesto al viajero — hay una capa de cálculo utilizable y **cero** capa de validación (2026-12-03, pasada 31)",
+   "canal": "seccion"
+  },
+  "AlanMFortunaR/PNRGOVParser": {
+   "capa": null,
+   "seccion": "Pasada 32 — capa fundacional del menor que cruza la frontera: hay documento, hay tarifa y no hay base",
+   "canal": "seccion"
+  },
+  "apostille-me/apme-api": {
+   "capa": null,
+   "seccion": "Pasada 32 — capa fundacional del menor que cruza la frontera: hay documento, hay tarifa y no hay base",
+   "canal": "seccion"
+  },
+  "massimosbarbaro/unaccompanied-minors-monitoring-db": {
+   "capa": null,
+   "seccion": "Pasada 32 — capa fundacional del menor que cruza la frontera: hay documento, hay tarifa y no hay base",
+   "canal": "seccion"
+  },
+  "QF-CRS/catenary-lab": {
+   "capa": "pms_ota_gds",
+   "seccion": "Substrato del plano del teleférico (37.ª pasada, 2026-12-03)",
+   "canal": "capa+seccion"
+  },
+  "Nargog/catenary": {
+   "capa": null,
+   "seccion": "Substrato del plano del teleférico (37.ª pasada, 2026-12-03)",
+   "canal": "seccion"
+  },
+  "jiayunwork-dotcom/catenary-sag": {
+   "capa": null,
+   "seccion": "Substrato del plano del teleférico (37.ª pasada, 2026-12-03)",
+   "canal": "seccion"
+  },
+  "ddjokic/pyCatenary-NoElast": {
+   "capa": null,
+   "seccion": "Substrato del plano del teleférico (37.ª pasada, 2026-12-03)",
+   "canal": "seccion"
+  },
+  "AbdulrahmanAlkhathlan/Manasik": {
+   "capa": null,
+   "seccion": "Añadido 2026-12-04 (pasada 38) — base del plano del cupo de peregrinación",
+   "canal": "seccion"
+  },
+  "shabnam-tech/crowd-management": {
+   "capa": null,
+   "seccion": "Añadido 2026-12-04 (pasada 38) — base del plano del cupo de peregrinación",
+   "canal": "seccion"
+  },
+  "KOSASIH/Hajj-Umrah-Zone": {
+   "capa": null,
+   "seccion": "Añadido 2026-12-04 (pasada 38) — base del plano del cupo de peregrinación",
+   "canal": "seccion"
+  },
+  "bgyuds72/haji-umroh": {
+   "capa": null,
+   "seccion": "Añadido 2026-12-04 (pasada 38) — base del plano del cupo de peregrinación",
+   "canal": "seccion"
+  },
+  "AbdullahAflahaAslam/SISHU": {
+   "capa": null,
+   "seccion": "Añadido 2026-12-04 (pasada 38) — base del plano del cupo de peregrinación",
+   "canal": "seccion"
+  },
+  "ridhoafnidev/Haji-dan-Umrah": {
+   "capa": null,
+   "seccion": "Añadido 2026-12-04 (pasada 38) — base del plano del cupo de peregrinación",
+   "canal": "seccion"
+  },
+  "adhanchan/simuh": {
+   "capa": null,
+   "seccion": "Añadido 2026-12-04 (pasada 38) — base del plano del cupo de peregrinación",
+   "canal": "seccion"
+  },
+  "Why4real/Hajj-Guide": {
+   "capa": null,
+   "seccion": "Añadido 2026-12-04 (pasada 38) — base del plano del cupo de peregrinación",
+   "canal": "seccion"
+  },
+  "medplum/medplum": {
+   "capa": null,
+   "seccion": "Substrato del plano del turismo médico electivo (40.ª pasada, 2026-12-05)",
+   "canal": "seccion"
+  },
+  "Sundhedsdatastyrelsen/ehdsi": {
+   "capa": null,
+   "seccion": "Substrato del plano del turismo médico electivo (40.ª pasada, 2026-12-05)",
+   "canal": "seccion"
+  },
+  "gematik/NCPeH-Simulation-API": {
+   "capa": null,
+   "seccion": "Substrato del plano del turismo médico electivo (40.ª pasada, 2026-12-05)",
+   "canal": "seccion"
+  },
+  "gematik/api-ncpeh": {
+   "capa": null,
+   "seccion": "Substrato del plano del turismo médico electivo (40.ª pasada, 2026-12-05)",
+   "canal": "seccion"
+  },
+  "CMSgov/hospital-price-transparency": {
+   "capa": null,
+   "seccion": "Substrato del plano del turismo médico electivo (40.ª pasada, 2026-12-05)",
+   "canal": "seccion"
+  },
+  "CMSgov/hpt-validator": {
+   "capa": null,
+   "seccion": "Substrato del plano del turismo médico electivo (40.ª pasada, 2026-12-05)",
+   "canal": "seccion"
+  },
+  "CMSgov/hpt-tool": {
+   "capa": null,
+   "seccion": "Substrato del plano del turismo médico electivo (40.ª pasada, 2026-12-05)",
+   "canal": "seccion"
+  },
+  "CMSgov/hpt-validator-cli": {
+   "capa": null,
+   "seccion": "Substrato del plano del turismo médico electivo (40.ª pasada, 2026-12-05)",
+   "canal": "seccion"
+  },
+  "oijauregui/ehdsimaging-r4": {
+   "capa": null,
+   "seccion": "Substrato del plano del turismo médico electivo (40.ª pasada, 2026-12-05)",
+   "canal": "seccion"
+  },
+  "assettrackhq/dddparser": {
+   "capa": null,
+   "seccion": "Substrato del plano del tiempo de conducción en transporte discrecional (45.ª pasada, 2026-12-08)",
+   "canal": "seccion"
+  },
+  "Syax89/DDDTachograph_Reader": {
+   "capa": null,
+   "seccion": "Substrato del plano del tiempo de conducción en transporte discrecional (45.ª pasada, 2026-12-08)",
+   "canal": "seccion"
+  },
+  "flespi-software/TachoBox": {
+   "capa": null,
+   "seccion": "Substrato del plano del tiempo de conducción en transporte discrecional (45.ª pasada, 2026-12-08)",
+   "canal": "seccion"
+  },
+  "rucinpk/driver-hours": {
+   "capa": null,
+   "seccion": "Substrato del plano del tiempo de conducción en transporte discrecional (45.ª pasada, 2026-12-08)",
+   "canal": "seccion"
+  },
+  "traccar/traccar": {
+   "capa": null,
+   "seccion": "Substrato del plano del tiempo de conducción en transporte discrecional (45.ª pasada, 2026-12-08)",
+   "canal": "seccion"
+  },
+  "jugglingcats/tachograph-reader": {
+   "capa": null,
+   "seccion": "Substrato del plano del tiempo de conducción en transporte discrecional (45.ª pasada, 2026-12-08)",
+   "canal": "seccion"
+  },
+  "mbolaric/esm-parser": {
+   "capa": null,
+   "seccion": "Substrato del plano del tiempo de conducción en transporte discrecional (45.ª pasada, 2026-12-08)",
+   "canal": "seccion"
+  },
+  "lexifina/european-union-law": {
+   "capa": null,
+   "seccion": "Substrato del plano de los derechos del pasajero aéreo (47.ª pasada, 2026-12-09)",
+   "canal": "seccion"
+  },
+  "legalize-dev/legalize-eu": {
+   "capa": null,
+   "seccion": "Substrato del plano de los derechos del pasajero aéreo (47.ª pasada, 2026-12-09)",
+   "canal": "seccion"
+  },
+  "zayneio/open-flights": {
+   "capa": null,
+   "seccion": "Substrato del plano de los derechos del pasajero aéreo (47.ª pasada, 2026-12-09)",
+   "canal": "seccion"
+  },
+  "prathammukewar/delay-pay": {
+   "capa": null,
+   "seccion": "Substrato del plano de los derechos del pasajero aéreo (47.ª pasada, 2026-12-09)",
+   "canal": "seccion"
+  },
+  "davidupdesign/eu261-delay-checker": {
+   "capa": null,
+   "seccion": "Substrato del plano de los derechos del pasajero aéreo (47.ª pasada, 2026-12-09)",
+   "canal": "seccion"
+  },
+  "MRJonam91/eu261-claim": {
+   "capa": null,
+   "seccion": "Substrato del plano de los derechos del pasajero aéreo (47.ª pasada, 2026-12-09)",
+   "canal": "seccion"
+  },
+  "hans-chr-f/Transportklagenmenda": {
+   "capa": null,
+   "seccion": "Substrato del plano de los derechos del pasajero aéreo (47.ª pasada, 2026-12-09)",
+   "canal": "seccion"
+  },
+  "i2y/rulec": {
+   "capa": null,
+   "seccion": "Substrato del plano de los derechos del pasajero aéreo (47.ª pasada, 2026-12-09)",
+   "canal": "seccion"
+  },
+  "MRJonam91/OpenBureaucracy": {
+   "capa": null,
+   "seccion": "Clasificación hotelera — el sustrato que sí existe, y el catálogo que nadie cargó (2026-12-10, pasada 48)",
+   "canal": "seccion"
+  },
+  "shokki-technologies/protobuf-ota": {
+   "capa": "pms_ota_gds",
+   "seccion": "Substrato del plano del intercambio de distribución (50.ª pasada, 2026-12-10)",
+   "canal": "capa+seccion"
+  },
+  "duffelhq/duffel-api-python": {
+   "capa": null,
+   "seccion": "Substrato del plano del intercambio de distribución (50.ª pasada, 2026-12-10)",
+   "canal": "seccion"
+  },
+  "duffelhq/duffel-api-ruby": {
+   "capa": null,
+   "seccion": "Substrato del plano del intercambio de distribución (50.ª pasada, 2026-12-10)",
+   "canal": "seccion"
+  },
+  "duffelhq/duffel-api-javascript": {
+   "capa": null,
+   "seccion": "Substrato del plano del intercambio de distribución (50.ª pasada, 2026-12-10)",
+   "canal": "seccion"
+  },
+  "Avionworx/Gna.Iata": {
+   "capa": "documento",
+   "seccion": "Substrato del plano de la franja horaria aeroportuaria (52.ª pasada, 2026-12-11)",
+   "canal": "capa+seccion"
+  },
+  "sthonnard/ssimparser": {
+   "capa": null,
+   "seccion": "Substrato del plano de la franja horaria aeroportuaria (52.ª pasada, 2026-12-11)",
+   "canal": "seccion"
+  },
+  "wcagreen/rusty-ssim": {
+   "capa": null,
+   "seccion": "Substrato del plano de la franja horaria aeroportuaria (52.ª pasada, 2026-12-11)",
+   "canal": "seccion"
+  },
+  "cran/ssimparser": {
+   "capa": null,
+   "seccion": "Substrato del plano de la franja horaria aeroportuaria (52.ª pasada, 2026-12-11)",
+   "canal": "seccion"
+  },
+  "interline-io/transitland-lib": {
+   "capa": "normas_transporte",
+   "seccion": "Substrato del plano de los derechos del pasajero ferroviario (53.ª pasada, 2026-12-12)",
+   "canal": "capa"
+  },
+  "openraildata/openldbws-example-python": {
+   "capa": null,
+   "seccion": "Pasada 56 (2026-12-14) — los cimientos del dato ferroviario británico, y la ley que sale de ellos",
+   "canal": "seccion"
+  },
+  "openraildata/td-trust-example-python3": {
+   "capa": null,
+   "seccion": "Pasada 56 (2026-12-14) — los cimientos del dato ferroviario británico, y la ley que sale de ellos",
+   "canal": "seccion"
+  },
+  "realtimetrains/nr-reference-data": {
+   "capa": null,
+   "seccion": "Pasada 56 (2026-12-14) — los cimientos del dato ferroviario británico, y la ley que sale de ellos",
+   "canal": "seccion"
+  },
+  "department-for-transport-public/Open_NaPTAN": {
+   "capa": null,
+   "seccion": "Pasada 56 (2026-12-14) — los cimientos del dato ferroviario británico, y la ley que sale de ellos",
+   "canal": "seccion"
+  },
+  "itsleeds/openraildata": {
+   "capa": null,
+   "seccion": "Pasada 56 (2026-12-14) — los cimientos del dato ferroviario británico, y la ley que sale de ellos",
+   "canal": "seccion"
+  },
+  "svoop/aixm": {
+   "capa": null,
+   "seccion": "Pasada 57 (2026-12-14) — los cimientos del dato aeronáutico, y por qué el cimiento REAL de este plano es un ESQUEMA, no un dataset",
+   "canal": "seccion"
+  },
+  "svoop/aipp": {
+   "capa": null,
+   "seccion": "Pasada 57 (2026-12-14) — los cimientos del dato aeronáutico, y por qué el cimiento REAL de este plano es un ESQUEMA, no un dataset",
+   "canal": "seccion"
+  },
+  "svoop/notam": {
+   "capa": null,
+   "seccion": "Pasada 57 (2026-12-14) — los cimientos del dato aeronáutico, y por qué el cimiento REAL de este plano es un ESQUEMA, no un dataset",
+   "canal": "seccion"
+  },
+  "devladpopov/aixm-parser": {
+   "capa": null,
+   "seccion": "Pasada 57 (2026-12-14) — los cimientos del dato aeronáutico, y por qué el cimiento REAL de este plano es un ESQUEMA, no un dataset",
+   "canal": "seccion"
+  },
+  "jlmcgraw/processFaaData": {
+   "capa": null,
+   "seccion": "Pasada 57 (2026-12-14) — los cimientos del dato aeronáutico, y por qué el cimiento REAL de este plano es un ESQUEMA, no un dataset",
+   "canal": "seccion"
+  },
+  "faa-swim/fns-client": {
+   "capa": null,
+   "seccion": "Pasada 57 (2026-12-14) — los cimientos del dato aeronáutico, y por qué el cimiento REAL de este plano es un ESQUEMA, no un dataset",
+   "canal": "seccion"
+  },
+  "cquest/aixmParser": {
+   "capa": null,
+   "seccion": "Pasada 57 (2026-12-14) — los cimientos del dato aeronáutico, y por qué el cimiento REAL de este plano es un ESQUEMA, no un dataset",
+   "canal": "seccion"
+  },
+  "Project-OSRM/osrm-backend": {
+   "capa": "ruteo",
+   "seccion": "Añadido 2026-12-14 (pasada 59) — la base de OpenStreetMap, y el ÚNICO repositorio del plano que trae el texto de la ODbL",
+   "canal": "capa+seccion"
+  },
+  "gboeing/osmnx": {
+   "capa": "geo",
+   "seccion": "Añadido 2026-12-14 (pasada 59) — la base de OpenStreetMap, y el ÚNICO repositorio del plano que trae el texto de la ODbL",
+   "canal": "capa+seccion"
+  },
+  "osmdroid/osmdroid": {
+   "capa": "geo",
+   "seccion": "Añadido 2026-12-14 (pasada 59) — la base de OpenStreetMap, y el ÚNICO repositorio del plano que trae el texto de la ODbL",
+   "canal": "capa+seccion"
+  },
+  "tilemill-project/tilemill": {
+   "capa": null,
+   "seccion": "Añadido 2026-12-14 (pasada 59) — la base de OpenStreetMap, y el ÚNICO repositorio del plano que trae el texto de la ODbL",
+   "canal": "seccion"
+  },
+  "streetcomplete/StreetComplete": {
+   "capa": "geo",
+   "seccion": "Añadido 2026-12-14 (pasada 59) — la base de OpenStreetMap, y el ÚNICO repositorio del plano que trae el texto de la ODbL",
+   "canal": "capa+seccion"
+  },
+  "Aruvaro-Chulvi/OFFLINED": {
+   "capa": null,
+   "seccion": "Añadido 2026-12-14 (pasada 59) — la base de OpenStreetMap, y el ÚNICO repositorio del plano que trae el texto de la ODbL",
+   "canal": "seccion"
+  },
+  "yealexchen/flyai": {
+   "capa": null,
+   "seccion": "Cimientos del registro de viajeros y de la capa de agente de viaje — 2026-12-14, pasada 61",
+   "canal": "seccion"
+  },
+  "georgesmith46/bcbp": {
+   "capa": "documento",
+   "seccion": "Cimientos del códec de tarjeta de embarque y de la capa de agente de viaje — 2026-12-14, pasada 62",
+   "canal": "capa+seccion"
+  },
+  "jandauz/boarding-pass": {
+   "capa": "documento",
+   "seccion": "Cimientos del códec de tarjeta de embarque y de la capa de agente de viaje — 2026-12-14, pasada 62",
+   "canal": "capa+seccion"
+  },
+  "ncredinburgh/iata-parser": {
+   "capa": "documento",
+   "seccion": "Cimientos del códec de tarjeta de embarque y de la capa de agente de viaje — 2026-12-14, pasada 62",
+   "canal": "capa+seccion"
+  },
+  "martinmroz/iata_bcbp": {
+   "capa": "documento",
+   "seccion": "Cimientos del códec de tarjeta de embarque y de la capa de agente de viaje — 2026-12-14, pasada 62",
+   "canal": "capa+seccion"
+  },
+  "anomaddev/BoardingPassKit": {
+   "capa": null,
+   "seccion": "Cimientos del códec de tarjeta de embarque y de la capa de agente de viaje — 2026-12-14, pasada 62",
+   "canal": "seccion"
+  },
+  "MobilityData/gbfs-json-schema": {
+   "capa": "normas_transporte",
+   "seccion": "Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)",
+   "canal": "capa+seccion"
+  },
+  "MobilityData/gbfs-validator": {
+   "capa": "normas_transporte",
+   "seccion": "Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)",
+   "canal": "capa+seccion"
+  },
+  "MobilityData/gbfs-validator-java": {
+   "capa": "normas_transporte",
+   "seccion": "Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)",
+   "canal": "capa+seccion"
+  },
+  "cascadiacollections/citibike": {
+   "capa": null,
+   "seccion": "Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)",
+   "canal": "seccion"
+  },
+  "sargunv/mobility-data-kt": {
+   "capa": null,
+   "seccion": "Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)",
+   "canal": "seccion"
+  },
+  "hiskoh/GBFS-NOW": {
+   "capa": "normas_transporte",
+   "seccion": "Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)",
+   "canal": "capa+seccion"
+  },
+  "idoco/gbfs-viewer": {
+   "capa": "normas_transporte",
+   "seccion": "Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)",
+   "canal": "capa+seccion"
+  },
+  "andmos/BikeshareClient": {
+   "capa": null,
+   "seccion": "Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)",
+   "canal": "seccion"
+  },
+  "petoc/gbfs": {
+   "capa": "normas_transporte",
+   "seccion": "Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)",
+   "canal": "capa+seccion"
+  },
+  "bicidata/bicidata": {
+   "capa": "normas_transporte",
+   "seccion": "Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)",
+   "canal": "capa+seccion"
+  },
+  "syncromatics/gbfs.net": {
+   "capa": "normas_transporte",
+   "seccion": "Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)",
+   "canal": "capa+seccion"
+  },
+  "OAI/OpenAPI-Specification": {
+   "capa": null,
+   "seccion": "Pasada 65 — los cimientos del contenedor de especificación, leídos por bytes (2026-12-14)",
+   "canal": "seccion"
+  },
+  "swagger-api/swagger-ui": {
+   "capa": null,
+   "seccion": "Pasada 65 — los cimientos del contenedor de especificación, leídos por bytes (2026-12-14)",
+   "canal": "seccion"
+  },
+  "OpenAPITools/openapi-generator": {
+   "capa": null,
+   "seccion": "Pasada 65 — los cimientos del contenedor de especificación, leídos por bytes (2026-12-14)",
+   "canal": "seccion"
+  },
+  "Redocly/redoc": {
+   "capa": null,
+   "seccion": "Pasada 65 — los cimientos del contenedor de especificación, leídos por bytes (2026-12-14)",
+   "canal": "seccion"
+  },
+  "airheartdev/duffel": {
+   "capa": null,
+   "seccion": "Pasada 65 — los cimientos del contenedor de especificación, leídos por bytes (2026-12-14)",
+   "canal": "seccion"
+  },
+  "traveltime-dev/traveltime-openapi-specification": {
+   "capa": null,
+   "seccion": "Pasada 65 — los cimientos del contenedor de especificación, leídos por bytes (2026-12-14)",
+   "canal": "seccion"
+  },
+  "jbrooksuk/JSON-Airports": {
+   "capa": "documento",
+   "seccion": "Pasada 66 (2026-12-14) — el plano de DATOS DE REFERENCIA AEROPORTUARIA, y dónde esconde la licencia",
+   "canal": "capa"
+  },
+  "ip2location/ip2location-iata-icao": {
+   "capa": "documento",
+   "seccion": "Pasada 66 (2026-12-14) — el plano de DATOS DE REFERENCIA AEROPORTUARIA, y dónde esconde la licencia",
+   "canal": "capa"
+  },
+  "lxndrblz/Airports": {
+   "capa": "documento",
+   "seccion": "Pasada 66 (2026-12-14) — el plano de DATOS DE REFERENCIA AEROPORTUARIA, y dónde esconde la licencia",
+   "canal": "capa"
+  },
+  "opentraveldata/opentraveldata": {
+   "capa": null,
+   "seccion": "Añadido 2026-12-14 (pasada 67) — el emisor de referencia aeroportuaria y sus consumidores, leídos por bytes",
+   "canal": "seccion"
+  },
+  "alexprengere/neobase": {
+   "capa": null,
+   "seccion": "Añadido 2026-12-14 (pasada 67) — el emisor de referencia aeroportuaria y sus consumidores, leídos por bytes",
+   "canal": "seccion"
+  },
+  "theqkash/esp32flight": {
+   "capa": "documento",
+   "seccion": "Añadido 2026-12-14 (pasada 68) — el emisor de referencia aeroportuaria que SÍ publica bien, y sus consumidores",
+   "canal": "capa+seccion"
+  },
+  "yenbuilds/flightfabric-desktop": {
+   "capa": null,
+   "seccion": "Añadido 2026-12-14 (pasada 68) — el emisor de referencia aeroportuaria que SÍ publica bien, y sus consumidores",
+   "canal": "seccion"
+  },
+  "OpenTripPlanner/OpenTripPlanner": {
+   "capa": "ruteo",
+   "seccion": "Repos fundacionales — addendum de la pasada 69 (2026-12-14)",
+   "canal": "capa+seccion"
+  },
+  "conveyal/r5": {
+   "capa": null,
+   "seccion": "Repos fundacionales — addendum de la pasada 70 (2026-12-14)",
+   "canal": "seccion"
+  },
+  "antirez/dump1090": {
+   "capa": null,
+   "seccion": "Repos fundacionales — addendum de la pasada 70 (2026-12-14)",
+   "canal": "seccion"
+  },
+  "flightaware/dump1090": {
+   "capa": null,
+   "seccion": "Repos fundacionales — addendum de la pasada 70 (2026-12-14)",
+   "canal": "seccion"
+  },
+  "Jxck-S/plane-notify": {
+   "capa": null,
+   "seccion": "Repos fundacionales — addendum de la pasada 70 (2026-12-14)",
+   "canal": "seccion"
+  },
+  "Mictronics/readsb-protobuf": {
+   "capa": null,
+   "seccion": "Repos fundacionales — addendum de la pasada 70 (2026-12-14)",
+   "canal": "seccion"
+  },
+  "jprochazka/adsb-receiver": {
+   "capa": null,
+   "seccion": "Repos fundacionales — addendum de la pasada 70 (2026-12-14)",
+   "canal": "seccion"
+  },
+  "ClickHouse/adsb.exposed": {
+   "capa": null,
+   "seccion": "Repos fundacionales — addendum de la pasada 70 (2026-12-14)",
+   "canal": "seccion"
+  },
+  "tomtom-international/openlr": {
+   "capa": "normas_transporte",
+   "seccion": "Pasada 73 (2026-12-14) — los cimientos del dato de tráfico por carretera: lo que sostiene carga y lo que no",
+   "canal": "capa"
+  },
+  "DATEX-II-EU/Extensions": {
+   "capa": "normas_transporte",
+   "seccion": "Pasada 73 (2026-12-14) — los cimientos del dato de tráfico por carretera: lo que sostiene carga y lo que no",
+   "canal": "capa"
+  },
+  "cdvcz/datex2": {
+   "capa": "normas_transporte",
+   "seccion": "Pasada 73 (2026-12-14) — los cimientos del dato de tráfico por carretera: lo que sostiene carga y lo que no",
+   "canal": "capa"
+  },
+  "sdr-enthusiasts/acars_router": {
+   "capa": "ruteo",
+   "seccion": "Añadido pasada 77 (2026-12-18) — los cimientos de la monitorización de señal de transporte",
+   "canal": "capa"
+  },
+  "polachok/atpco-types": {
+   "capa": null,
+   "seccion": "Añadido pasada 78 (2026-12-19) — el sustrato del plano contractual: dos plataformas líderes y las dos son COPYLEFT DE RED",
+   "canal": "seccion"
+  },
+  "iata/standards": {
+   "capa": "documento",
+   "seccion": "Añadido pasada 78 (2026-12-19) — el sustrato del plano contractual: dos plataformas líderes y las dos son COPYLEFT DE RED",
+   "canal": "capa+seccion"
+  },
+  "OpenBankProject/OBP-API": {
+   "capa": null,
+   "seccion": "2026-12-19 — pasada 79: los repos fundacionales del acceso obligado, y están TODOS en la celda de control",
+   "canal": "seccion"
+  },
+  "adorsys/open-banking-gateway": {
+   "capa": "pago",
+   "seccion": "2026-12-19 — pasada 79: los repos fundacionales del acceso obligado, y están TODOS en la celda de control",
+   "canal": "capa+seccion"
+  },
+  "OpenBankingUK/read-write-api-specs": {
+   "capa": null,
+   "seccion": "2026-12-19 — pasada 79: los repos fundacionales del acceso obligado, y están TODOS en la celda de control",
+   "canal": "seccion"
+  },
+  "not-a-bank/open-banking-tracker-data": {
+   "capa": "pago",
+   "seccion": "2026-12-19 — pasada 79: los repos fundacionales del acceso obligado, y están TODOS en la celda de control",
+   "canal": "capa+seccion"
+  },
+  "OpenBankingUK/directory-api-specs": {
+   "capa": null,
+   "seccion": "2026-12-19 — pasada 79: los repos fundacionales del acceso obligado, y están TODOS en la celda de control",
+   "canal": "seccion"
+  },
+  "kaihv/open-banking-chile": {
+   "capa": "pago",
+   "seccion": "2026-12-19 — pasada 79: los repos fundacionales del acceso obligado, y están TODOS en la celda de control",
+   "canal": "capa+seccion"
+  },
+  "codespar/mcp-dev-latam": {
+   "capa": "pago",
+   "seccion": "2026-12-19 — pasada 79: los repos fundacionales del acceso obligado, y están TODOS en la celda de control",
+   "canal": "capa+seccion"
+  },
+  "ec-europa/europa-component-library": {
+   "capa": null,
+   "seccion": "2026-12-19 — pasada 79: los repos fundacionales del acceso obligado, y están TODOS en la celda de control",
+   "canal": "seccion"
+  },
+  "lsnepomuceno/laravel-a1-pdf-sign": {
+   "capa": null,
+   "seccion": "2026-12-19 — pasada 80: el sustrato de la puerta criptográfica existe, está bien licenciado y **no es de viaje**",
+   "canal": "seccion"
+  },
+  "demoiselle/signer": {
+   "capa": null,
+   "seccion": "2026-12-19 — pasada 80: el sustrato de la puerta criptográfica existe, está bien licenciado y **no es de viaje**",
+   "canal": "seccion"
+  },
+  "c0h1b4/autenticacao-ICP-Brasil": {
+   "capa": null,
+   "seccion": "2026-12-19 — pasada 80: el sustrato de la puerta criptográfica existe, está bien licenciado y **no es de viaje**",
+   "canal": "seccion"
+  },
+  "LacunaSoftware/PkiSuiteSamples": {
+   "capa": null,
+   "seccion": "2026-12-19 — pasada 80: el sustrato de la puerta criptográfica existe, está bien licenciado y **no es de viaje**",
+   "canal": "seccion"
+  },
+  "eupassarin/simplesign": {
+   "capa": null,
+   "seccion": "2026-12-19 — pasada 80: el sustrato de la puerta criptográfica existe, está bien licenciado y **no es de viaje**",
+   "canal": "seccion"
+  },
+  "estevaocm/AssinadorPdf": {
+   "capa": null,
+   "seccion": "2026-12-19 — pasada 80: el sustrato de la puerta criptográfica existe, está bien licenciado y **no es de viaje**",
+   "canal": "seccion"
+  },
+  "forg3/validador-esocial": {
+   "capa": null,
+   "seccion": "2026-12-19 — pasada 80: el sustrato de la puerta criptográfica existe, está bien licenciado y **no es de viaje**",
+   "canal": "seccion"
+  },
+  "eu-digital-identity-wallet/eudi-lib-android-wallet-core": {
+   "capa": "pago",
+   "seccion": "2026-12-19 — pasada 80: el sustrato de la puerta criptográfica existe, está bien licenciado y **no es de viaje**",
+   "canal": "capa+seccion"
+  },
+  "EWC-consortium/eudi-wallet-rfcs": {
+   "capa": "pago",
+   "seccion": "2026-12-19 — pasada 80: el sustrato de la puerta criptográfica existe, está bien licenciado y **no es de viaje**",
+   "canal": "capa+seccion"
+  },
+  "EUDIPLO/eudiplo": {
+   "capa": null,
+   "seccion": "2026-12-19 — pasada 80: el sustrato de la puerta criptográfica existe, está bien licenciado y **no es de viaje**",
+   "canal": "seccion"
+  },
+  "eu-digital-identity-wallet/eudi-app-android-wallet-ui": {
+   "capa": "pago",
+   "seccion": "2026-12-19 — pasada 80: el sustrato de la puerta criptográfica existe, está bien licenciado y **no es de viaje**",
+   "canal": "capa+seccion"
+  },
+  "simovilab/infobus": {
+   "capa": null,
+   "seccion": "2026-12-19 — pasada 80: el sustrato de la puerta criptográfica existe, está bien licenciado y **no es de viaje**",
+   "canal": "seccion"
+  },
+  "eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py": {
+   "capa": "pago",
+   "seccion": "2026-12-23 — pasada 81: los cimientos del régimen de parte usuaria **existen, son permisivos, y el padrón NO tiene dueño legal**",
+   "canal": "capa"
+  },
+  "a-sit-plus/wallet-relying-party": {
+   "capa": "pago",
+   "seccion": "2026-12-23 — pasada 81: los cimientos del régimen de parte usuaria **existen, son permisivos, y el padrón NO tiene dueño legal**",
+   "canal": "capa"
+  },
+  "google-wallet/identity-reference-implementation": {
+   "capa": "pago",
+   "seccion": "2026-12-23 — pasada 82: los cimientos del intermediario **existen, son permisivos y el campo está TIPADO**, pero el camino intermediado no se ejercita en ningún test",
+   "canal": "capa"
+  },
+  "italia/iam-proxy-italia-wallet-instance-demo": {
+   "capa": "pago",
+   "seccion": "2026-12-23 — pasada 82: los cimientos del intermediario **existen, son permisivos y el campo está TIPADO**, pero el camino intermediado no se ejercita en ningún test",
+   "canal": "capa"
+  },
+  "data-liberation-project/aphis-inspection-reports": {
+   "capa": null,
+   "seccion": "2026-12-24 — pasada 83: los cimientos del plano animal **son DATOS DE UNA AUTORIDAD, y el que más masa tiene no concede nada**",
+   "canal": "seccion"
+  },
+  "kat-djc/aphis-inspection-citations-flags": {
+   "capa": null,
+   "seccion": "2026-12-24 — pasada 83: los cimientos del plano animal **son DATOS DE UNA AUTORIDAD, y el que más masa tiene no concede nada**",
+   "canal": "seccion"
+  },
+  "jalbertbowden/usda-aphis-data": {
+   "capa": null,
+   "seccion": "2026-12-24 — pasada 83: los cimientos del plano animal **son DATOS DE UNA AUTORIDAD, y el que más masa tiene no concede nada**",
+   "canal": "seccion"
+  },
+  "malikjozane/petclearance-api": {
+   "capa": null,
+   "seccion": "2026-12-24 — pasada 83: los cimientos del plano animal **son DATOS DE UNA AUTORIDAD, y el que más masa tiene no concede nada**",
+   "canal": "seccion"
+  },
+  "Aircraft-Turnaround-Operations-Manager/aircraft-turnaround-docs": {
+   "capa": null,
+   "seccion": "Los tres oficios de la zona intermedia, censados y comparados (2026-12-28, pasada 84)",
+   "canal": "seccion"
+  },
+  "dsantana77/Master_Cadastur-vs-CNPJ": {
+   "capa": null,
+   "seccion": "El sustrato del peldaño de 10³: el padrón que se puede leer por máquina y los cuatro que no (2026-12-28, pasada 85)",
+   "canal": "seccion"
+  },
+  "JEYFAR/datos-abiertos-rnt-mvc": {
+   "capa": null,
+   "seccion": "El sustrato del padrón con API: lo que hay que tener para consumir uno, y los cinco padrones que no lo permiten (2026-12-28, pasada 86)",
+   "canal": "seccion"
+  },
+  "prhost/fnrh-sdk": {
+   "capa": null,
+   "seccion": "El sustrato del padrón con API: lo que hay que tener para consumir uno, y los cinco padrones que no lo permiten (2026-12-28, pasada 86)",
+   "canal": "seccion"
+  },
+  "SEMICeu/sdep": {
+   "capa": null,
+   "seccion": "El sustrato del deber de transmisión: **por primera vez en esta KB, el emisor de la obligación PUBLICA el cimiento** — y la concesión es copyleft (2026-12-28, pasada 88)",
+   "canal": "seccion"
+  },
+  "SEMICeu/STR-AP": {
+   "capa": null,
+   "seccion": "El sustrato del deber de transmisión: **por primera vez en esta KB, el emisor de la obligación PUBLICA el cimiento** — y la concesión es copyleft (2026-12-28, pasada 88)",
+   "canal": "seccion"
+  },
+  "TransmodelEcosystem/NeTEx": {
+   "capa": "normas_transporte",
+   "seccion": "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)",
+   "canal": "capa+seccion"
+  },
+  "OpenTravel/opentravel-specifications": {
+   "capa": "pms_ota_gds",
+   "seccion": "El sustrato de la especificación voluntaria: **el cimiento más grande que esta KB ha medido, y no lo manda nadie** (2026-12-28, pasada 89)",
+   "canal": "capa+seccion"
+  },
+  "noi-techpark/transmodel-api": {
+   "capa": "normas_transporte",
+   "seccion": "El sustrato de la especificación voluntaria: **el cimiento más grande que esta KB ha medido, y no lo manda nadie** (2026-12-28, pasada 89)",
+   "canal": "capa+seccion"
+  },
+  "entur/tiamat": {
+   "capa": null,
+   "seccion": "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)",
+   "canal": "seccion"
+  },
+  "entur/netex-java-model": {
+   "capa": "normas_transporte",
+   "seccion": "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)",
+   "canal": "capa+seccion"
+  },
+  "entur/profile-examples": {
+   "capa": "normas_transporte",
+   "seccion": "Pasada 91 — la capa de DATOS del plano, leída fila a fila (2026-12-28)",
+   "canal": "capa"
+  },
+  "etalab/transport-profil-netex-fr": {
+   "capa": "normas_transporte",
+   "seccion": "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)",
+   "canal": "capa+seccion"
+  },
+  "etalab/netex-france-formation": {
+   "capa": "normas_transporte",
+   "seccion": "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)",
+   "canal": "capa+seccion"
+  },
+  "BISONNL/NeTEx-NL": {
+   "capa": "normas_transporte",
+   "seccion": "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)",
+   "canal": "capa+seccion"
+  },
+  "TransmodelEcosystem/NeTEx-Profile-EPIP": {
+   "capa": "normas_transporte",
+   "seccion": "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)",
+   "canal": "capa+seccion"
+  },
+  "oeg-upm/transmodel-ontology": {
+   "capa": "normas_transporte",
+   "seccion": "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)",
+   "canal": "capa+seccion"
+  },
+  "public-transport/european-transport-feeds": {
+   "capa": null,
+   "seccion": "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)",
+   "canal": "seccion"
+  },
+  "nick-knowles/NeTEx-XML": {
+   "capa": "normas_transporte",
+   "seccion": "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)",
+   "canal": "capa+seccion"
+  },
+  "entur/osm-to-netex": {
+   "capa": "geo",
+   "seccion": "Pasada 92 — los cimientos medidos EN EL TIEMPO: lo que la historia git dice y una fotografía no (2026-12-28)",
+   "canal": "capa"
+  },
+  "raman325/aiomobilitydatabase": {
+   "capa": null,
+   "seccion": "Pasada 94 (2026-12-28) — la capa que CENSA el permiso, y la concesión leída al cuerpo",
+   "canal": "seccion"
+  },
+  "KristjanESPERANTO/MMM-PublicTransportHub": {
+   "capa": null,
+   "seccion": "Pasada 94 (2026-12-28) — la capa que CENSA el permiso, y la concesión leída al cuerpo",
+   "canal": "seccion"
+  },
+  "philbob500/transitous-cli": {
+   "capa": "ruteo",
+   "seccion": "Pasada 94 (2026-12-28) — la capa que CENSA el permiso, y la concesión leída al cuerpo",
+   "canal": "capa+seccion"
+  },
+  "UrbanAnalyst/gtfsrouter": {
+   "capa": null,
+   "seccion": "2026-12-28 — pasada 95: **la capa de censos del transporte público, con su concesión leída** — y el repo que la 94 llamó «denominador listo para usar» NO trae una sola URL descargable",
+   "canal": "seccion"
+  },
+  "Ashwinikumar1/NavigoAI_Voice_Agent_ADk": {
+   "capa": null,
+   "seccion": "🔍 Pasada 101 (2026-12-29) — **la «saturación regional» de 18 pasadas era del CANAL DE BÚSQUEDA, no del inventario: un filtro `pushed:>` devuelve 7 repos de travel que 18 pasadas no vieron**",
+   "canal": "seccion"
+  },
+  "robotumbel/IndoHotelABSA": {
+   "capa": null,
+   "seccion": "🔍 Pasada 104 (2026-12-29) — 🥇🥇🥇 **el PRIMER estrato de DATOS ETIQUETADOS de esta KB: 103 corpus nuevos, y 74 de ellos no conceden nada**",
+   "canal": "seccion"
+  },
+  "qandos-git/AFRD-arabic-fake-reviews-dataset": {
+   "capa": null,
+   "seccion": "🔍 Pasada 104 (2026-12-29) — 🥇🥇🥇 **el PRIMER estrato de DATOS ETIQUETADOS de esta KB: 103 corpus nuevos, y 74 de ellos no conceden nada**",
+   "canal": "seccion"
+  },
+  "DoubangoTelecom/tesseractMRZ": {
+   "capa": "documento",
+   "seccion": "🔍 Pasada 104 (2026-12-29) — 🥇🥇🥇 **el PRIMER estrato de DATOS ETIQUETADOS de esta KB: 103 corpus nuevos, y 74 de ellos no conceden nada**",
+   "canal": "capa+seccion"
+  }
+ },
+ "N_107": {
+  "opentofu/manifesto": {
+   "desc": "The OpenTF Manifesto expresses concern over HashiCorp's switch of the Terraform license from open-source ",
+   "estrellas": 35504,
+   "aguja": "Business Source License"
+  },
+  "Activiti/Activiti": {
+   "desc": "Activiti is a light-weight workflow and Business Process Management (BPM) Platform targeted at business p",
+   "estrellas": 10561,
+   "aguja": "Business Source License"
+  },
+  "jogetworkflow/jw-community": {
+   "desc": "Joget is an open source no-code/low-code application platform that combines the best of rapid application",
+   "estrellas": 619,
+   "aguja": "Business Source License"
+  },
+  "danderfer/Comp_Sci_Sem_2": {
+   "desc": "According to all known laws of aviation, there is no way that a bee should be able to fly. Its wings are ",
+   "estrellas": 242,
+   "aguja": "Business Source License"
+  },
+  "DevlessTeam/DV-PHP-CORE": {
+   "desc": "Devless is a ready-made back-end for development of web or mobile applications. It is fully open source u",
+   "estrellas": 169,
+   "aguja": "Business Source License"
+  },
+  "Rastaman4e/-1": {
+   "desc": "NICEHASH PLATFORM TERMS OF USE AND NICEHASH MINING TERMS OF SERVICE   PLEASE READ THESE NICEHASH PLATFORM",
+   "estrellas": 87,
+   "aguja": "Business Source License"
+  },
+  "eternita/workflow": {
+   "desc": "Neuro4j Workflow is a light-weight workflow engine for Java with Eclipse-based development environment. W",
+   "estrellas": 63,
+   "aguja": "Business Source License"
+  },
+  "Nate0634034090/bug-free-memory": {
+   "desc": "   ​![​logo​](https://github.com/curated-intel/Ukraine-Cyber-Operations/blob/main/ci-logo.png)      ​#​ ​",
+   "estrellas": 38,
+   "aguja": "Business Source License"
+  },
+  "caifl/bpmtk": {
+   "desc": "BPMTK is a workflow and Business Process Management (BPM) Platform targeted at business people, developer",
+   "estrellas": 34,
+   "aguja": "Business Source License"
+  },
+  "yqmark/agreement": {
+   "desc": "Privacy Policy introduction We understand the importance of personal information to you and will do our u",
+   "estrellas": 31,
+   "aguja": "Business Source License"
+  },
+  "truinorva/triz-skills": {
+   "desc": "A growing curated library of systematic innovation with TRIZ methodology Skills for Anthropic's Claude en",
+   "estrellas": 28,
+   "aguja": "Business Source License"
+  },
+  "NestieGuilas/Marketing-Platform-": {
+   "desc": "Marketing Platform Google Analytics Terms of Service These Google Analytics Terms of Service (this \"Agree",
+   "estrellas": 27,
+   "aguja": "Business Source License"
+  },
+  "ShopeX/ECShopX-Java": {
+   "desc": "ECShopX Java Edition is an enterprise-grade open-source commerce platform built on Java technology. It su",
+   "estrellas": 20,
+   "aguja": "Business Source License"
+  },
+  "Shakurova/Twilio-OpenAI-WhatsApp-Bot": {
+   "desc": "This repo contains code to build a chatbot in Python that runs in WhatsApp and answers user messages usin",
+   "estrellas": 13,
+   "aguja": "Business Source License"
+  },
+  "frankmalcolmkembery/GNU-GENERAL-PUBLIC-LICENSE-Version-3-29-June-2007-Copy": {
+   "desc": "                    GNU GENERAL PUBLIC LICENSE                        Version 3, 29 June 2007   Copyright",
+   "estrellas": 9,
+   "aguja": "Business Source License"
+  },
+  "AutonomoAI/SmallBusinessLicense": {
+   "desc": "A source-available license restricted to individuals, non-profits, and small businesses.",
+   "estrellas": 8,
+   "aguja": "Business Source License"
+  },
+  "Noykarde/NoykardeRepository": {
+   "desc": "                    GNU GENERAL PUBLIC LICENSE                        Version 3, 29 June 2007   Copyright",
+   "estrellas": 8,
+   "aguja": "Business Source License"
+  },
+  "Cashcoin123/Cashcoin123": {
+   "desc": "# Application card: GitHub Copilot Chat  Learn how to use GitHub Copilot Chat responsibly by understandin",
+   "estrellas": 8,
+   "aguja": "Business Source License"
+  },
+  "BoysGmNg/EksvancRawGithubLicense": {
+   "desc": "                    GNU GENERAL PUBLIC LICENSE                        Version 3, 29 June 2007   Copyright",
+   "estrellas": 7,
+   "aguja": "Business Source License"
+  },
+  "minecraft77/blk-stealthspider": {
+   "desc": "                    GNU AFFERO GENERAL PUBLIC LICENSE                        Version 3, 19 November 2007 ",
+   "estrellas": 6,
+   "aguja": "Business Source License"
+  },
+  "vulcoo/gunbot1": {
+   "desc": "                     GNU AFFERO GENERAL PUBLIC LICENSE                        Version 3, 19 November 2007",
+   "estrellas": 6,
+   "aguja": "Business Source License"
+  },
+  "Mr033/-1123": {
+   "desc": "                    GNU GENERAL PUBLIC LICENSE                        Version 3, 29 June 2007   Copyright",
+   "estrellas": 5,
+   "aguja": "Business Source License"
+  },
+  "dulanaDias/login-screen": {
+   "desc": "                    GNU GENERAL PUBLIC LICENSE                        Version 3, 29 June 2007   Copyright",
+   "estrellas": 5,
+   "aguja": "Business Source License"
+  },
+  "Kancllo/License": {
+   "desc": "             GNU AFFERO GENERAL PUBLIC LICENSE                        Version 3, 19 November 2007   Copyr",
+   "estrellas": 4,
+   "aguja": "Business Source License"
+  },
+  "Onibex/agentic-semantic-knowledge-ask": {
+   "desc": "Ask your enterprise data a question in plain language and get governed, deterministic SQL back, compiled ",
+   "estrellas": 4,
+   "aguja": "Business Source License"
+  },
+  "djsoftware1/runai": {
+   "desc": "AI terminal integration. Multi-purpose, cross-platform task automation & execution tool, supporting AutoG",
+   "estrellas": 3,
+   "aguja": "Business Source License"
+  },
+  "Saturnre/scaling-succotash": {
+   "desc": "Creative Commons Corporation (“Creative Commons”) is not a law firm and does not provide legal services o",
+   "estrellas": 3,
+   "aguja": "Business Source License"
+  },
+  "druggles/MartinosMNE": {
+   "desc": "\n\nhttp://martinos.org/mne/\n\n    4,861 commits\n    15 branches\n    16 releases\n    33 contributors\n\n    Py",
+   "estrellas": 3,
+   "aguja": "Business Source License"
+  },
+  "BeyondCombustion/Businesses": {
+   "desc": "Open source list of businesses of interest to the dry herb community released under the MIT license",
+   "estrellas": 2,
+   "aguja": "Business Source License"
+  },
+  "Alisa007/business-obligations": {
+   "desc": "Open-source TypeScript rules engine: describe a US business, get the licenses, permits, filings and deadl",
+   "estrellas": 2,
+   "aguja": "Business Source License"
+  },
+  "spcaeo/markstage": {
+   "desc": "Edit your Markdown on the real stage. A visual editor for Astro Markdown and JSON sites: writers edit on ",
+   "estrellas": 16,
+   "aguja": "Elastic License 2.0"
+  },
+  "AperionAI/shield": {
+   "desc": "Local guardrails for AI coding agents. Checks each tool call from Claude Code, Cursor, Codex and MCP serv",
+   "estrellas": 13,
+   "aguja": "Elastic License 2.0"
+  },
+  "paziresh24/Griffin": {
+   "desc": "Griffin: source-available, self-hosted platform for your own team of AI agents. Free to self-host (Elasti",
+   "estrellas": 12,
+   "aguja": "Elastic License 2.0"
+  },
+  "CMolG/officium": {
+   "desc": "A backlog you and your AI agents work on together. Officium Local: free, self-hosted, MCP for agents. Ela",
+   "estrellas": 11,
+   "aguja": "Elastic License 2.0"
+  },
+  "the7thfreedom/superwin": {
+   "desc": "An unofficial Windows port of superset-sh/superset. Source-available under Elastic License 2.0.",
+   "estrellas": 7,
+   "aguja": "Elastic License 2.0"
+  },
+  "scott987-cmd/feishu-doc-ai-assistant": {
+   "desc": "飞书文档/多维表格/电子表格 AI 助手（Chrome 扩展，源代码可见 · Elastic License 2.0）",
+   "estrellas": 7,
+   "aguja": "Elastic License 2.0"
+  },
+  "SEGARK-oficial/segark-edr": {
+   "desc": "SEGARK EDR: self-hosted endpoint detection and response platform (console, API, agent gateway, data lake)",
+   "estrellas": 6,
+   "aguja": "Elastic License 2.0"
+  },
+  "Splitwave-technologies/splitwave": {
+   "desc": "Self-hosted deployment platform with built-in security. Push to deploy, one-click rollback, tamper-eviden",
+   "estrellas": 5,
+   "aguja": "Elastic License 2.0"
+  },
+  "aidotmarket/vectoraiz": {
+   "desc": "Private local search for folders on your Mac (Apple Silicon). Free beta from ai.market. Source-available ",
+   "estrellas": 5,
+   "aguja": "Elastic License 2.0"
+  },
+  "en-dash-consulting/graview": {
+   "desc": "A framework where a typed graph is the interface: declare your kinds once, and get the pages, the scene, ",
+   "estrellas": 5,
+   "aguja": "Elastic License 2.0"
+  },
+  "Famick-com/FamickHomeManagement": {
+   "desc": "Household management application built with .NET 10, Blazor, and PostgreSQL. Self-hosted or cloud deploym",
+   "estrellas": 4,
+   "aguja": "Elastic License 2.0"
+  },
+  "open-ksef/open-ksef": {
+   "desc": "Invoices from KSeF on your own server: API, sync worker, web portal. Elastic License 2.0.",
+   "estrellas": 4,
+   "aguja": "Elastic License 2.0"
+  },
+  "pamu512/tarka": {
+   "desc": "Local-first fraud OS: JSON evaluate packs, graph hops, receipts, and an analyst desk on Compose. Source-a",
+   "estrellas": 4,
+   "aguja": "Elastic License 2.0"
+  },
+  "licensedetector/cli": {
+   "desc": "The License Detector engine & CLI (Elastic License 2.0) — resolve lockfiles across 20+ ecosystems and rec",
+   "estrellas": 2,
+   "aguja": "Elastic License 2.0"
+  },
+  "divmora/code-review-console": {
+   "desc": "Self-hosted control plane for code-review-bot: GitHub, GitLab and Bitbucket webhooks, review queue, local",
+   "estrellas": 2,
+   "aguja": "Elastic License 2.0"
+  },
+  "dashideyizhizuo-hash/bridge-core": {
+   "desc": "Source-available Bridge core: self-hosted MCP service and local Host, under Elastic License 2.0",
+   "estrellas": 1,
+   "aguja": "Elastic License 2.0"
+  },
+  "NiceTryBot/nicetrybot": {
+   "desc": "NiceTryBot: a self-hosted bot-fighting edge and control panel. Source-available under the Elastic License",
+   "estrellas": 1,
+   "aguja": "Elastic License 2.0"
+  },
+  "runos-official/cli": {
+   "desc": "RunOS command-line interface: manage clusters, deploy apps, and run services on your RunOS platform. Sour",
+   "estrellas": 1,
+   "aguja": "Elastic License 2.0"
+  },
+  "TsaiFisher/gemba-mes": {
+   "desc": "中小型製造業的製造執行系統（MES）。ASP.NET Core 10 + PostgreSQL。Elastic License 2.0。",
+   "estrellas": 1,
+   "aguja": "Elastic License 2.0"
+  },
+  "AICommander-dev/aicommander-agent": {
+   "desc": "Public source mirror of @aicommander/agent — the on-machine remote-administration agent for AI Commander.",
+   "estrellas": 1,
+   "aguja": "Elastic License 2.0"
+  },
+  "selectred/aurora-community": {
+   "desc": "AI-assisted Playwright tests for web apps and APIs, organised by feature and initiative. Make a passing t",
+   "estrellas": 1,
+   "aguja": "Elastic License 2.0"
+  },
+  "selectred/continuum-community": {
+   "desc": "Synthetic monitoring and test results on your own infrastructure. Run Playwright tests as monitors agains",
+   "estrellas": 1,
+   "aguja": "Elastic License 2.0"
+  },
+  "LaghariLabs/adversaria": {
+   "desc": "A meeting notetaker that runs entirely on your own machine. No bot joins the call, nothing is uploaded, a",
+   "estrellas": 1,
+   "aguja": "Elastic License 2.0"
+  },
+  "flanj-io/collector": {
+   "desc": "The self-hosted side of Flanj: an OpenTelemetry Collector distribution that redacts, detects drift agains",
+   "estrellas": 1,
+   "aguja": "Elastic License 2.0"
+  },
+  "Crestway-AI-LLC/flint-cache": {
+   "desc": "A persistent, multi-threaded, multi-tenant cache that speaks Redis and never evicts. NVMe economics inste",
+   "estrellas": 1,
+   "aguja": "Elastic License 2.0"
+  },
+  "open-ksef/open-ksef-mobile": {
+   "desc": "Android app for OpenKSeF. Elastic License 2.0.",
+   "estrellas": 0,
+   "aguja": "Elastic License 2.0"
+  },
+  "jbrake1/dwalliance-selfhost": {
+   "desc": "DW Alliance self-host (source-available, Elastic License 2.0)",
+   "estrellas": 0,
+   "aguja": "Elastic License 2.0"
+  },
+  "slxt47/disslxt-server": {
+   "desc": "disslxt selbst hosten: signierter Ein-Zeilen-Installer und Verwaltungsbefehl (Elastic License 2.0)",
+   "estrellas": 0,
+   "aguja": "Elastic License 2.0"
+  },
+  "mbrian23/seniorify-dev-plugins": {
+   "desc": "Seniorify plugins — source-available under Elastic License 2.0. Free to install and use.",
+   "estrellas": 0,
+   "aguja": "Elastic License 2.0"
+  },
+  "Papercusp/papercusp-app": {
+   "desc": "Papercusp — desktop app for coordinating AI agent pots (source-available, Elastic License 2.0)",
+   "estrellas": 0,
+   "aguja": "Elastic License 2.0"
+  }
+ }
+}

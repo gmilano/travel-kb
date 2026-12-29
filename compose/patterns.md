@@ -12917,3 +12917,83 @@ formal cubría una lectura que no cubre.** **La comprobación cuesta cuatro lín
 **Límite declarado de la receta:** `wander-agent` (11★), `Yuntu` (54★) y `otaip` (50★) son **proyectos jóvenes
 y pequeños**. Esto es un **punto de partida auditado**, no una pila de producción: lo que está verificado es la
 **licencia y la existencia**, no la madurez.
+
+## Patrón 159 — La licencia de los DATOS no se infiere del ORIGEN de los datos
+
+**Caso medido (pasada 107):** `RHerAle/SkiNav` se publicaba aquí como *«AGPL-3.0 + datos CC-BY-SA-4.0»*. El
+repositorio **tiene** un `main/LICENSE-DATA` de **25.278 B**, sha `607680718977`, y es la **ODC Open Database
+License (ODbL)**: **0 menciones de Creative Commons, 8 de ODbL**. La KB sabía —lo cita en
+`repos/trending.md:4741`— que los datos topológicos derivan de OpenStreetMap, y **escribió la licencia que
+suele acompañar a ese origen en lugar de abrir el fichero que el repositorio publica**.
+
+🔴 **Por qué importa y no es un detalle de etiqueta:** la **ODbL impone *share-alike* sobre la BASE DE DATOS
+derivada**; **CC-BY-SA no es equivalente** y un entregable que mezcle ese dato con el del cliente hereda
+obligaciones distintas según cuál de las dos sea.
+
+**Receta:**
+1. Si una fila declara **dos** licencias (código y datos), **cada una necesita su propio fichero y su propio
+   sha**. Una de las dos sin fichero es una **inferencia**, no un dato.
+2. Barrer **`LICENSE-DATA`, `DATA_LICENSE`, `data/LICENSE`, `LICENSES/*`** además de las grafías de código.
+3. **El origen del dato (OSM, GTFS público, portal oficial) sugiere la licencia; no la acredita.**
+4. Si no hay segundo fichero, publicar *«segunda concesión declarada SÓLO EN PROSA»* — que es lo que ocurre en
+   **11 de 14** filas de este corpus (`107-P3b`).
+
+## Patrón 160 — Resolver la familia de licencia por NOMBRE sin atar la VERSIÓN falla contra los textos que citan a otras familias
+
+**Tres casos medidos en una sola pasada (107), todos en la misma dirección, y las tres veces el campo
+`license` de la API acertó donde falló el lector propio:**
+
+| Texto real | Lector por nombre dice | Por qué |
+|---|---|---|
+| **MPL-2.0** | `GPL-3.0` | la MPL-2.0 nombra la GNU GPL en su cláusula de **licencias secundarias** |
+| **GPL-2.0** | `GPL-3.0` | el patrón no exigía `Version 2` |
+| **GPL-3.0** | `AGPL-3.0` | **el §13 de la GPL-3.0 se titula «Use with the GNU Affero General Public License»** |
+
+**Receta (lector v3, el que pasa sus controles):**
+1. **Resolver primero las familias con NOMBRE PROPIO** (MPL, EPL, EUPL, Apache) y sólo después las GNU.
+2. **Atar la VERSIÓN en el patrón**: `GNU GENERAL PUBLIC LICENSE\s*,?\s*Version 3`, nunca el nombre suelto.
+3. **Contrastar por TAMAÑO** contra la huella empírica del corpus (`Patrón 153`, y `107-M2` da la tabla):
+   35.147 B cae en el cúmulo GPL-3.0 y **no** en el de AGPL-3.0 (34.523 B). **El tamaño habría cazado las tres.**
+4. **Un control por familia, incluido el cuerpo de un `404`**, leído **antes** de cualquier veredicto.
+
+## Patrón 161 — Una cota de igualdad EXACTA entre clases muy separadas no es un falsador: es un cero garantizado
+
+**Caso medido (pasada 107):** `107-P2b` selló *«la tasa de celdas cuyo recuento de bytes coincide EXACTAMENTE
+con la huella de OTRA familia cae en `[0,01 , 0,20]`»* y midió **0 de 649**.
+
+**La prueba no podía disparar, y se sabe mirando la propia distribución (`107-M2`):**
+- **entre familias la distancia es de KILOBYTES** — Apache-2.0 11.357 · CC-BY-4.0 18.657 · AGPL-3.0 34.523 ·
+  GPL-3.0 35.149 — así que una colisión exacta es casi imposible;
+- **dentro de una familia el tamaño varía ±2 B** por el salto de línea final (CC0 7.048 ×19 y 7.047 ×16;
+  GPL-3.0 35.149 ×38, 35.148 ×14, 35.147 ×8), **así que la igualdad exacta ni siquiera identifica a la propia
+  familia**.
+
+**Receta:**
+1. **Antes de sellar una cota, imprimir la DISTRIBUCIÓN del estadístico sobre el corpus.** Si las clases distan
+   órdenes de magnitud, **la igualdad exacta es la prueba equivocada**; úsese **pertenencia a un cúmulo ±ε**.
+2. **Una huella canónica se deriva de la MODA de muchas mediciones, no de una.** La huella `GPL-3.0 = 32.607 B`
+   que esta KB arrastraba salía de **un solo fichero** y su propio corpus la contradice por **2.542 B**.
+3. **Un falsador que no puede dispararse es `89-P1` de `retail` con otro disfraz: la cota se cumple o se refuta
+   sin medir nada.**
+
+## Patrón 162 — Ni la línea ni la CELDA ligan un valor a una entidad: la unidad que liga es el FICHERO
+
+**La escalera completa, medida en tres pasadas de esta KB:**
+- `Patrón 155` (pasada 105): **una fila de prosa no es un registro** — no ligar bytes y huella por posición.
+- `106-D6` (pasada 106): **una etiqueta de licencia en la misma LÍNEA que un slug no está ligada a ese slug** —
+  14 de 17 filas acusadas ya eran correctas.
+- **`107-D3` (esta pasada): la CELDA tampoco liga.** El sobre de la 107 ordenó *«sólo la CELDA, nunca la
+  línea»* como corrección de `106-D6`, **y la celda arrastra el mismo defecto**: una sola celda nombra
+  `LICENSE-MIT 1.061 B` **y** `LICENSE-APACHE 11.334 B`. De las 61 celdas marcadas, **9 son multi-fichero** y
+  **21 declaran la anomalía en su propio texto**.
+
+🔑 **La regla general, y es la tercera vez que esta KB la aprende un nivel más abajo: el contenedor tipográfico
+—fichero `.md`, línea, celda— NO es la unidad semántica. La unidad que liga un recuento de bytes, un sha y una
+familia es EL FICHERO DE CONCESIÓN, identificado por su ruta.**
+
+**Receta:**
+1. Ligar siempre **(ruta de fichero) → (bytes, sha, familia)**, nunca **(celda) → (familia)**.
+2. **Antes de acusar, contar cuántos ficheros nombra el contenedor.** Si nombra más de uno, **no hay acusación
+   posible sin abrir los ficheros**.
+3. **Y leer lo que CONTIENE a la fila:** `107-M3` midió que las 21 filas «clínicas» de `repos/foundations.md`
+   están las 21 justificadas por el título de su sección. **Una fila sin su sección tampoco es un registro.**

@@ -1,0 +1,1386 @@
+{
+ "serie": 47,
+ "id_publicado": 47,
+ "serie_pasada_anterior": 46,
+ "campo_rotation_json": 23,
+ "ids_por_debajo_del_campo": 24,
+ "regla": "obligacion 124: serie(N-1) del ARTEFACTO + 1, nunca la forma tipografica ni el campo",
+ "colision_cruda": [],
+ "colision_real": [],
+ "slugs_ya_en_la_kb": 1788,
+ "sondas": [
+  {
+   "aguja": "Business Source License",
+   "total_count": 138,
+   "devueltos": 30,
+   "DOMINIO_si": 0,
+   "DOMINIO_no": 30,
+   "ya_en_la_kb": 1,
+   "mediana_estrellas": 8.5,
+   "si": [],
+   "no": [
+    {
+     "slug": "opentofu/manifesto",
+     "estrellas": 35504,
+     "desc": "The OpenTF Manifesto expresses concern over HashiCorp's switch of the Terraform license from open-source ",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Activiti/Activiti",
+     "estrellas": 10561,
+     "desc": "Activiti is a light-weight workflow and Business Process Management (BPM) Platform targeted at business p",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "jogetworkflow/jw-community",
+     "estrellas": 619,
+     "desc": "Joget is an open source no-code/low-code application platform that combines the best of rapid application",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "danderfer/Comp_Sci_Sem_2",
+     "estrellas": 242,
+     "desc": "According to all known laws of aviation, there is no way that a bee should be able to fly. Its wings are ",
+     "lic_api": null,
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [
+       "travel",
+       "flight",
+       "airport"
+      ],
+      "anti": [
+       "parking"
+      ],
+      "viaje_propio": [
+       "travel",
+       "flight",
+       "airport"
+      ],
+      "clase_anti": [
+       "reserva_de_otro_recurso"
+      ]
+     }
+    },
+    {
+     "slug": "DevlessTeam/DV-PHP-CORE",
+     "estrellas": 169,
+     "desc": "Devless is a ready-made back-end for development of web or mobile applications. It is fully open source u",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Rastaman4e/-1",
+     "estrellas": 87,
+     "desc": "NICEHASH PLATFORM TERMS OF USE AND NICEHASH MINING TERMS OF SERVICE   PLEASE READ THESE NICEHASH PLATFORM",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "eternita/workflow",
+     "estrellas": 63,
+     "desc": "Neuro4j Workflow is a light-weight workflow engine for Java with Eclipse-based development environment. W",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Nate0634034090/bug-free-memory",
+     "estrellas": 38,
+     "desc": "   ​![​logo​](https://github.com/curated-intel/Ukraine-Cyber-Operations/blob/main/ci-logo.png)      ​#​ ​",
+     "lic_api": "BSL-1.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [
+       "hosting"
+      ],
+      "viaje_propio": [],
+      "clase_anti": [
+       "hosting_web"
+      ]
+     }
+    },
+    {
+     "slug": "caifl/bpmtk",
+     "estrellas": 34,
+     "desc": "BPMTK is a workflow and Business Process Management (BPM) Platform targeted at business people, developer",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "yqmark/agreement",
+     "estrellas": 31,
+     "desc": "Privacy Policy introduction We understand the importance of personal information to you and will do our u",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "truinorva/triz-skills",
+     "estrellas": 28,
+     "desc": "A growing curated library of systematic innovation with TRIZ methodology Skills for Anthropic's Claude en",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "NestieGuilas/Marketing-Platform-",
+     "estrellas": 27,
+     "desc": "Marketing Platform Google Analytics Terms of Service These Google Analytics Terms of Service (this \"Agree",
+     "lic_api": "BSL-1.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "ShopeX/ECShopX-Java",
+     "estrellas": 20,
+     "desc": "ECShopX Java Edition is an enterprise-grade open-source commerce platform built on Java technology. It su",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Shakurova/Twilio-OpenAI-WhatsApp-Bot",
+     "estrellas": 13,
+     "desc": "This repo contains code to build a chatbot in Python that runs in WhatsApp and answers user messages usin",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "frankmalcolmkembery/GNU-GENERAL-PUBLIC-LICENSE-Version-3-29-June-2007-Copy",
+     "estrellas": 9,
+     "desc": "                    GNU GENERAL PUBLIC LICENSE                        Version 3, 29 June 2007   Copyright",
+     "lic_api": "GPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "AutonomoAI/SmallBusinessLicense",
+     "estrellas": 8,
+     "desc": "A source-available license restricted to individuals, non-profits, and small businesses.",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Noykarde/NoykardeRepository",
+     "estrellas": 8,
+     "desc": "                    GNU GENERAL PUBLIC LICENSE                        Version 3, 29 June 2007   Copyright",
+     "lic_api": "GPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Cashcoin123/Cashcoin123",
+     "estrellas": 8,
+     "desc": "# Application card: GitHub Copilot Chat  Learn how to use GitHub Copilot Chat responsibly by understandin",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [
+       "hosting"
+      ],
+      "viaje_propio": [],
+      "clase_anti": [
+       "hosting_web"
+      ]
+     }
+    },
+    {
+     "slug": "BoysGmNg/EksvancRawGithubLicense",
+     "estrellas": 7,
+     "desc": "                    GNU GENERAL PUBLIC LICENSE                        Version 3, 29 June 2007   Copyright",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "minecraft77/blk-stealthspider",
+     "estrellas": 6,
+     "desc": "                    GNU AFFERO GENERAL PUBLIC LICENSE                        Version 3, 19 November 2007 ",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "vulcoo/gunbot1",
+     "estrellas": 6,
+     "desc": "                     GNU AFFERO GENERAL PUBLIC LICENSE                        Version 3, 19 November 2007",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Mr033/-1123",
+     "estrellas": 5,
+     "desc": "                    GNU GENERAL PUBLIC LICENSE                        Version 3, 29 June 2007   Copyright",
+     "lic_api": "GPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "dulanaDias/login-screen",
+     "estrellas": 5,
+     "desc": "                    GNU GENERAL PUBLIC LICENSE                        Version 3, 29 June 2007   Copyright",
+     "lic_api": "LGPL-2.1",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Kancllo/License",
+     "estrellas": 4,
+     "desc": "             GNU AFFERO GENERAL PUBLIC LICENSE                        Version 3, 19 November 2007   Copyr",
+     "lic_api": "GPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Onibex/agentic-semantic-knowledge-ask",
+     "estrellas": 4,
+     "desc": "Ask your enterprise data a question in plain language and get governed, deterministic SQL back, compiled ",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "djsoftware1/runai",
+     "estrellas": 3,
+     "desc": "AI terminal integration. Multi-purpose, cross-platform task automation & execution tool, supporting AutoG",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Saturnre/scaling-succotash",
+     "estrellas": 3,
+     "desc": "Creative Commons Corporation (“Creative Commons”) is not a law firm and does not provide legal services o",
+     "lic_api": "LGPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "druggles/MartinosMNE",
+     "estrellas": 3,
+     "desc": "\n\nhttp://martinos.org/mne/\n\n    4,861 commits\n    15 branches\n    16 releases\n    33 contributors\n\n    Py",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "BeyondCombustion/Businesses",
+     "estrellas": 2,
+     "desc": "Open source list of businesses of interest to the dry herb community released under the MIT license",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Alisa007/business-obligations",
+     "estrellas": 2,
+     "desc": "Open-source TypeScript rules engine: describe a US business, get the licenses, permits, filings and deadl",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    }
+   ]
+  },
+  {
+   "aguja": "TransXChange",
+   "total_count": 28,
+   "devueltos": 28,
+   "DOMINIO_si": 8,
+   "DOMINIO_no": 20,
+   "ya_en_la_kb": 0,
+   "mediana_estrellas": 0.5,
+   "si": [
+    {
+     "slug": "itsleeds/UK2GTFS",
+     "estrellas": 61,
+     "desc": "Convert UK transport data (TransXchange / ATOC CIF) to GTFS format in R",
+     "lic_api": "GPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "gtfs"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "gtfs"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "planarnetwork/transxchange2gtfs",
+     "estrellas": 30,
+     "desc": "tool to convert transxchange data into a GTFS feed",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "gtfs"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "gtfs"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "danbillingsley/TransXChange2GTFS",
+     "estrellas": 21,
+     "desc": "TransXChange to GTFS translator",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "gtfs"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "gtfs"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "HTenkanen/transx2gtfs",
+     "estrellas": 13,
+     "desc": "A Python library to convert transit data from TransXchange into GTFS -format.",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "gtfs",
+       "transit"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "gtfs",
+       "transit"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Transporter-Project/transxchange-to-gtfs",
+     "estrellas": 3,
+     "desc": "Converts TransXChange XML files to GTFS CSV files.",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "gtfs"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "gtfs"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "schurch/ferry-timetable-parser",
+     "estrellas": 1,
+     "desc": "UK TransXChange parser for ferry app to extract timetable information.",
+     "lic_api": "BSD-3-Clause",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "ferry"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ferry"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "stev-0/TransXChange2GTFS",
+     "estrellas": 0,
+     "desc": "TransXChange to GTFS converter",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "gtfs"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "gtfs"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "aclong/docker_for_transx_to_gtfs_conversion",
+     "estrellas": 0,
+     "desc": "Minimum necessary docker for converting transxchange data to GTFS format",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "gtfs"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "gtfs"
+      ],
+      "clase_anti": []
+     }
+    }
+   ],
+   "no": [
+    {
+     "slug": "bustimes/bustimes.org",
+     "estrellas": 149,
+     "desc": "Every bus stop, route and timetable, using (Geo)Django and things",
+     "lic_api": "MPL-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "swlines/TransXChange-Reader",
+     "estrellas": 5,
+     "desc": "Parses TNDS files into a database format similar to CIFReader",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "bustimes/transxchange-parser",
+     "estrellas": 5,
+     "desc": "",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "bristol-bus-bot/bristolbusbot",
+     "estrellas": 5,
+     "desc": "Open-source Bristol bus tracking, punctuality auditing and Bluesky commentary, powered by UK government t",
+     "lic_api": "AGPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "ciaranmccormick/pytxc",
+     "estrellas": 4,
+     "desc": "Python classes for TransXChange",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "ruaridhw/london-tube",
+     "estrellas": 2,
+     "desc": "Visualising Transport for London timetables 🚌 🚇",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "ciaranmccormick/transidate",
+     "estrellas": 2,
+     "desc": "A command line tool and library for validating TransXChange and NeTEx XML and Zip files",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "sitistas/bus_arrivals_application",
+     "estrellas": 1,
+     "desc": "Πρότζεκτ στα πλαίσια του μαθήματος \"Προηγμένες Τεχνικές Προγραμματισμού\"",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Hillbert/transxchangeR",
+     "estrellas": 0,
+     "desc": "Basic functionality for dealing with transxchange data in R",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "georgejkaye/transxchange",
+     "estrellas": 0,
+     "desc": "Library to work with TransXChange files",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "mem48/TransXchangeExamples",
+     "estrellas": 0,
+     "desc": "Examples of intresting TransXchagne file, for testing converted",
+     "lic_api": "GPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "aclong/download-transxchange-data",
+     "estrellas": 0,
+     "desc": "Download data from Traveline using ftp. Need to sign up for a traveline account for the username and pass",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "pichustan3003/TransXchange-Parser",
+     "estrellas": 0,
+     "desc": "I hate the UK gov standards",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "vbfg1973/TransXChange-AnimatedTimetables",
+     "estrellas": 0,
+     "desc": "",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "JakeDickson/bodsParser",
+     "estrellas": 0,
+     "desc": "Basic XML Parser for TransXChange formats",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "SmartCambridge/operating_profile",
+     "estrellas": 0,
+     "desc": "Python tool for parsing and representing a TransXchange 'operating profile'",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "RhinogStudio/txc-suite",
+     "estrellas": 0,
+     "desc": "Free browser-based tools for viewing, validating and updating TransXChange timetable files",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "aclong/transx_to_linebyline",
+     "estrellas": 0,
+     "desc": "convert transxchange timetable data to line by line format for simulating individual service locations",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "smalltown2kt/dft_bods_timetablexml",
+     "estrellas": 0,
+     "desc": "Python tool for geoprocessing DfT TransXChange BODS open data at https://data.bus-data.dft.gov.uk/",
+     "lic_api": "BSD-3-Clause",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "chilapilli/bussin",
+     "estrellas": 0,
+     "desc": "iOS app for live UK bus tracking and timetables. SwiftUI frontend, Flask + MySQL backend, built on nation",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    }
+   ]
+  },
+  {
+   "aguja": "IATA NDC",
+   "total_count": 32,
+   "devueltos": 30,
+   "DOMINIO_si": 28,
+   "DOMINIO_no": 2,
+   "ya_en_la_kb": 2,
+   "mediana_estrellas": 1.0,
+   "si": [
+    {
+     "slug": "airtechzone/ndc-xml-172",
+     "estrellas": 13,
+     "desc": "IATA NDC v17.2 Sample XML Messages (Postman collection)",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "open-ndc/ndc-validator",
+     "estrellas": 7,
+     "desc": "NDC Syntax validator based on the official IATA's Schemas",
+     "lic_api": "GPL-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "fiu-airlab/Next-Generation-Airline-Data-Exchange-Simulator",
+     "estrellas": 7,
+     "desc": "The goal of this project is to develop an open source web-based live simulator that will serve as a testi",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "travel",
+       "airline",
+       "ota",
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "travel",
+       "airline",
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "airtechzone/ndc-json-172",
+     "estrellas": 6,
+     "desc": "IATA NDC v17.2 Sample JSON Messages",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "damadov/iata-ndc-java-api",
+     "estrellas": 5,
+     "desc": "",
+     "lic_api": "GPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "jinahya/iata-ndc-bind-2133-javax",
+     "estrellas": 4,
+     "desc": "Java classes for binding IATA NDC",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "chrisstina/ndc-json2xml",
+     "estrellas": 4,
+     "desc": "NDC-compliant json2xml converter. Originally coded by @airtechzone",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "mbarrera00/RosettaAir",
+     "estrellas": 3,
+     "desc": "A small React and Vite single page web application that demonstrates translating a legacy airline EDIFACT",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "airline",
+       "trip",
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "airline",
+       "ndc",
+       "trip"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "marchon/iata-ndc",
+     "estrellas": 2,
+     "desc": "Repo for Datalex IATA NDC work.",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "jinahya/iata-ndc-bind-2133-jakarta",
+     "estrellas": 2,
+     "desc": "Java classes for binding IATA NDC",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "damadov/iata-ndc-solidity-library",
+     "estrellas": 2,
+     "desc": "Open source project to convert IATA NDC schemes to blockchain solidity contracts",
+     "lic_api": "MIT",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Axxoul/ndc-java",
+     "estrellas": 1,
+     "desc": "JAVA JAXB content classes from IATA NDC Schema version 17.2",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Freelane/ndc-17.2",
+     "estrellas": 1,
+     "desc": "IATA PADIS NDC 17.2 standard",
+     "lic_api": null,
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "ArunYokesh1/ndc-coreapi",
+     "estrellas": 1,
+     "desc": "Project for iata ndc hackathon",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "gdylmy/IATA-NDC",
+     "estrellas": 1,
+     "desc": "",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "szucsviktor/ndc-mcp-server",
+     "estrellas": 1,
+     "desc": "A Node.js-based [Model Context Protocol (MCP)] server that provides standardized access to **IATA NDC (Ne",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "aerotoysio/aerodesk",
+     "estrellas": 1,
+     "desc": "AeroDesk — airline call-centre agent desktop for IATA Offers & Orders (NDC), backed by DocumentForge",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "airline",
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "airline",
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "krshankar14/ndc-vs-gds-cost-analyzer-public",
+     "estrellas": 1,
+     "desc": "Interactive airline distribution economics simulator comparing legacy GDS and IATA NDC channels across TC",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "airline",
+       "gds",
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "airline",
+       "gds",
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "api-evangelist/breeze-airways",
+     "estrellas": 1,
+     "desc": "Breeze Airways — independent third-party profile of a public API surface, by API Evangelist. Breeze Airwa",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "airline"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "airline"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "mntsd/cscd-iata-ndc",
+     "estrellas": 0,
+     "desc": "",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "dodyg/bohemia",
+     "estrellas": 0,
+     "desc": "An implementation of IATA NDC aggregation network",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Falilou/Hackathon-NDC",
+     "estrellas": 0,
+     "desc": "A test repository for IATA NDC Hackathon",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "audi2654/aditya-ndc",
+     "estrellas": 0,
+     "desc": "Learning project to create IATA NDC Flow of Shopping to Booking",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "booking",
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc",
+       "booking"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "jwcastillo/ndc-mock",
+     "estrellas": 0,
+     "desc": "Synthetic IATA NDC mock for load testing, with CLI and MCP server",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "murtekbey/ndc-flow-viewer",
+     "estrellas": 0,
+     "desc": "Offline, single-file viewer for IATA NDC 19.2 message flows (AirShopping → OrderCreate)",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "osmanasaf/json-eyes",
+     "estrellas": 0,
+     "desc": "JSON EYES - IATA NDC JSON viewer (grid, dizi tablolari, salt okunur paylasim, IATA 24.4 XSD aciklamalari)",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "ndc"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "pixel9dev/PixelAir",
+     "estrellas": 0,
+     "desc": "KMP & Jetpack Compose airline booking platform with Ktor BFF middleware for SabreSonic PSS and Accelya FL",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "airline",
+       "booking",
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "airline",
+       "ndc",
+       "booking"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Pratikghegade773/Airline-Booking-Api",
+     "estrellas": 0,
+     "desc": "A Spring Boot-based airline gateway API implementing IATA NDC integration to transform airline shopping, ",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "airline",
+       "booking",
+       "ndc"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "airline",
+       "ndc",
+       "booking"
+      ],
+      "clase_anti": []
+     }
+    }
+   ],
+   "no": [
+    {
+     "slug": "api-evangelist/jetblue",
+     "estrellas": 0,
+     "desc": "JetBlue — independent third-party profile of a public API surface, by API Evangelist. JetBlue Airways (IA",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "api-evangelist/virgin-atlantic",
+     "estrellas": 0,
+     "desc": "Virgin Atlantic — independent third-party profile of a public API surface, by API Evangelist. Virgin Atla",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    }
+   ]
+  }
+ ]
+}

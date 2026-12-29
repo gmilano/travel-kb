@@ -1,0 +1,184 @@
+{
+ "107-M5_tabla_publicable": {
+  "itsleeds/UK2GTFS": {
+   "familia": "GPL-3.0",
+   "bytes": 35147,
+   "sha12": "8ceb4b9ee5ad",
+   "ruta": "master/LICENSE",
+   "huella_coincide": true,
+   "rutas_todas": [
+    "master/DESCRIPTION",
+    "master/LICENSE"
+   ],
+   "primeras": "GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation, Inc. <http://f"
+  },
+  "planarnetwork/transxchange2gtfs": {
+   "familia": "NINGUNA",
+   "nota": "sin fichero de concesion en 13 grafias x 2 ramas"
+  },
+  "danbillingsley/TransXChange2GTFS": {
+   "familia": "NINGUNA",
+   "nota": "sin fichero de concesion en 13 grafias x 2 ramas"
+  },
+  "HTenkanen/transx2gtfs": {
+   "familia": "MIT",
+   "bytes": 1074,
+   "sha12": "29293eef6f7b",
+   "ruta": "master/LICENSE",
+   "huella_coincide": false,
+   "rutas_todas": [
+    "master/LICENSE"
+   ],
+   "primeras": "MIT License Copyright (c) 2019 Henrikki Tenkanen Permission is hereby granted, free of charge, to any person o"
+  },
+  "Transporter-Project/transxchange-to-gtfs": {
+   "familia": "MIT",
+   "bytes": 1104,
+   "sha12": "ac19b70870ad",
+   "ruta": "master/LICENSE.md",
+   "huella_coincide": false,
+   "rutas_todas": [
+    "master/LICENSE.md"
+   ],
+   "primeras": "The MIT License (MIT) Copyright (c) 2015 Phillip Caudell and Electric Kangaroo. Permission is hereby granted, "
+  },
+  "schurch/ferry-timetable-parser": {
+   "familia": "BSD-3-Clause",
+   "bytes": 1528,
+   "sha12": "b316b52e2f6b",
+   "ruta": "master/LICENSE",
+   "huella_coincide": false,
+   "rutas_todas": [
+    "master/LICENSE"
+   ],
+   "primeras": "Copyright Author name here (c) 2017 All rights reserved. Redistribution and use in source and binary forms, wi"
+  },
+  "stev-0/TransXChange2GTFS": {
+   "familia": "SIN_FAMILIA_RECONOCIDA",
+   "bytes": 117,
+   "sha12": "429a500f9a87",
+   "ruta": "master/NOTICE",
+   "huella_coincide": false,
+   "rutas_todas": [
+    "master/NOTICE"
+   ],
+   "primeras": "GoogleTransitDataFeed transxchange2GoogleTransit Copyright 2007, 2008, 2009, 2010, 2011, 2012 GoogleTransitDat"
+  },
+  "aclong/docker_for_transx_to_gtfs_conversion": {
+   "familia": "MIT",
+   "bytes": 1067,
+   "sha12": "5fe02029671d",
+   "ruta": "main/LICENSE.md",
+   "huella_coincide": false,
+   "rutas_todas": [
+    "main/LICENSE.md",
+    "master/LICENSE.md"
+   ],
+   "primeras": "MIT License Copyright (c) 2023 Alfie Long Permission is hereby granted, free of charge, to any person obtainin"
+  },
+  "bustimes/bustimes.org": {
+   "familia": "MPL-2.0",
+   "bytes": 16725,
+   "sha12": "1f256ecad192",
+   "ruta": "main/LICENSE",
+   "huella_coincide": false,
+   "rutas_todas": [
+    "main/LICENSE",
+    "master/LICENSE"
+   ],
+   "primeras": "Mozilla Public License Version 2.0 ================================== 1. Definitions -------------- 1.1. \"Cont"
+  },
+  "ciaranmccormick/pytxc": {
+   "familia": "NINGUNA",
+   "nota": "sin fichero de concesion en 13 grafias x 2 ramas"
+  },
+  "airtechzone/ndc-xml-172": {
+   "familia": "MIT",
+   "bytes": 1109,
+   "sha12": "9233b48ab55f",
+   "ruta": "master/LICENSE",
+   "huella_coincide": false,
+   "rutas_todas": [
+    "master/LICENSE"
+   ],
+   "primeras": "MIT License Copyright (c) 2017 IATA NDC Developer Portal - Source Code Repositories Permission is hereby grant"
+  },
+  "open-ndc/ndc-validator": {
+   "familia": "GPL-2.0",
+   "bytes": 18047,
+   "sha12": "c03cea027b4b",
+   "ruta": "master/LICENSE",
+   "huella_coincide": false,
+   "rutas_todas": [
+    "master/LICENSE"
+   ],
+   "primeras": "GNU GENERAL PUBLIC LICENSE Version 2, June 1991 Copyright (C) 1989, 1991 Free Software Foundation, Inc., <http"
+  },
+  "airtechzone/ndc-json-172": {
+   "familia": "MIT",
+   "bytes": 1109,
+   "sha12": "9233b48ab55f",
+   "ruta": "master/LICENSE",
+   "huella_coincide": false,
+   "rutas_todas": [
+    "master/LICENSE"
+   ],
+   "primeras": "MIT License Copyright (c) 2017 IATA NDC Developer Portal - Source Code Repositories Permission is hereby grant"
+  },
+  "jinahya/iata-ndc-bind-2133-javax": {
+   "familia": "Apache-2.0",
+   "bytes": 11357,
+   "sha12": "c71d239df917",
+   "ruta": "main/LICENSE",
+   "huella_coincide": true,
+   "rutas_todas": [
+    "main/LICENSE",
+    "master/LICENSE"
+   ],
+   "primeras": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR USE, REPRODU"
+  },
+  "chrisstina/ndc-json2xml": {
+   "familia": "MIT",
+   "bytes": 1062,
+   "sha12": "6e2e6b7375fb",
+   "ruta": "master/LICENSE",
+   "huella_coincide": false,
+   "rutas_todas": [
+    "master/LICENSE"
+   ],
+   "primeras": "MIT License Copyright (c) 2021 chriss Permission is hereby granted, free of charge, to any person obtaining a "
+  },
+  "damadov/iata-ndc-java-api": {
+   "familia": "NINGUNA",
+   "nota": "sin fichero de concesion en 13 grafias x 2 ramas"
+  },
+  "fiu-airlab/Next-Generation-Airline-Data-Exchange-Simulator": {
+   "familia": "NINGUNA",
+   "nota": "sin fichero de concesion en 13 grafias x 2 ramas"
+  },
+  "mbarrera00/RosettaAir": {
+   "familia": "NINGUNA",
+   "nota": "sin fichero de concesion en 13 grafias x 2 ramas"
+  }
+ },
+ "grafias": [
+  "LICENSE",
+  "LICENSE.txt",
+  "LICENSE.md",
+  "LICENCE",
+  "LICENCE.txt",
+  "COPYING",
+  "COPYING.txt",
+  "LICENSE-MIT",
+  "LICENSE-APACHE",
+  "NOTICE",
+  "LICENSE.rst",
+  "COPYRIGHT",
+  "DESCRIPTION"
+ ],
+ "ramas": [
+  "main",
+  "master"
+ ],
+ "lector": "v3: version atada + nombre propio primero + http_code 200 + contraste de huella"
+}

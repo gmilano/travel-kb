@@ -1,0 +1,886 @@
+{
+ "107-P2a": {
+  "denominador_celdas": 649,
+  "no_juzgables": 0
+ },
+ "107-P2b": {
+  "bar": "[0,01 , 0,20] de dos lados",
+  "dura": 0,
+  "implausible": 61,
+  "tasa_dura": 0.0,
+  "tasa_dura_mas_implausible": 0.094,
+  "estado": "REFUTADA",
+  "nota": "solo la CELDA (106-D6); (B) se cuenta aparte por ser mas debil"
+ },
+ "duras": [],
+ "implausibles": [
+  {
+   "fichero": "agents/top.md",
+   "linea": 515,
+   "bytes": 1083,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**MIT *o* Apache-2.0** (`LICENSE-MIT` 1083B + `LICENSE-APACHE`) — GitHub dice `NOASSERTION`"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1030,
+   "bytes": 9761,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "⚠️ **Apache-2.0 MODIFICADO** (`LICENSE`, 9.761 B) — ver la trampa abajo"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1097,
+   "bytes": 9761,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "Badge «License Apache 2.0» en el README y un `LICENSE` de 9.761 B que abre con «Apache License, Version 2.0»"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1653,
+   "bytes": 1061,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**MIT *O* Apache-2.0** (`LICENSE-MIT` 1.061 B `85bf80c40c00`; `LICENSE-APACHE` 11.334 B `0da952158533`)"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3481,
+   "bytes": 1369,
+   "familias_en_celda": [
+    "CC0-1.0"
+   ],
+   "celda": "**Dominio público EE.UU. + renuncia CC0 1.0** — `LICENSE.md` 1.369 B, sha `1dc3471d9b8b`. **La API dice `NOASSERTION`: es un FALSO NEGATIVO del badge*"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5754,
+   "bytes": 9732,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**Apache-2.0** (`LICENSE` 9.732 B) ⚠️ **la API dice `NOASSERTION`**"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6884,
+   "bytes": 620,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "🔧 **Apache-2.0** — `master:LICENSE`, **620 B** (cabecera corta)"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7063,
+   "bytes": 711,
+   "familias_en_celda": [
+    "GPL-3.0"
+   ],
+   "celda": "`LICENSE.md` (711 B) es el **AVISO** GPL, que **no lleva título** con `Version N` pegado; y el lector **paraba en la primera grafía que respondía**, s"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 3663,
+   "bytes": 1369,
+   "familias_en_celda": [
+    "CC0-1.0"
+   ],
+   "celda": "**dominio público EE.UU. + renuncia CC0**, 1.369 B, sha `1dc3471d9b8b`, **idéntico en los tres**"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 4694,
+   "bytes": 1061,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**MIT *O* Apache-2.0** (`LICENSE-MIT` 1.061 B `85bf80c40c00` + `LICENSE-APACHE` 11.334 B `0da952158533`)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 58,
+   "bytes": 9425,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "Apache-2.0 (9425B+)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 111,
+   "bytes": 2155,
+   "familias_en_celda": [
+    "GPL-3.0"
+   ],
+   "celda": "**GPL-3.0-or-later** (2155B, remite a `COPYING`)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 426,
+   "bytes": 547,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "Apache-2.0 **por referencia** (`LICENSE.txt`, 547B)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 427,
+   "bytes": 547,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "Apache-2.0 por referencia (`LICENSE.txt`, 547B)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 840,
+   "bytes": 1083,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**MIT *o* Apache-2.0** (`LICENSE-MIT` 1083B + `LICENSE-APACHE`)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 1078,
+   "bytes": 32387,
+   "familias_en_celda": [
+    "AGPL-3.0"
+   ],
+   "celda": "**AGPL-3.0** (32387B)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 1493,
+   "bytes": 9761,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "⚠️ **Apache-2.0 modificado** (9.761 B, 12 bloques difieren, sin APPENDIX, `\"Contribution\"` roto)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 1549,
+   "bytes": 16989,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**Apache-2.0** (16.989 B)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 1912,
+   "bytes": 199,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**Apache-2.0 OR MIT** (dual; `LICENSE` de 199 B apunta a `LICENSE-APACHE` 10.287 B y `LICENSE-MIT` 1.075 B)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2944,
+   "bytes": 94216,
+   "familias_en_celda": [
+    "GPL-3.0"
+   ],
+   "celda": "**GPL-3.0**, 94.216 B, sha `cb8f1fd6fb65`"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3594,
+   "bytes": 167,
+   "familias_en_celda": [
+    "CC0-1.0"
+   ],
+   "celda": "**CC0** — fichero de **167 B**, sha `4bbeba0e466d`, que NOMBRA la licencia en prosa y remite a `hl7.org/fhir/license.html`; sin token SPDX y sin texto"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3646,
+   "bytes": 1369,
+   "familias_en_celda": [
+    "CC0-1.0"
+   ],
+   "celda": "**Dominio público EE.UU. + renuncia CC0 1.0** — `LICENSE.md` 1.369 B, sha `1dc3471d9b8b`. API: `NOASSERTION` (**falso negativo**)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3661,
+   "bytes": 167,
+   "familias_en_celda": [
+    "CC0-1.0"
+   ],
+   "celda": "**CC0** nombrado EN PROSA — 167 B, sha `4bbeba0e466d`. **Re-medido a ciegas esta pasada: coincide EXACTAMENTE con lo que registró la pasada 39. La 39 "
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3663,
+   "bytes": 9765,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**Apache-2.0** — 9.765 B, sha `0477dcb7f150` (**sin apéndice**, verbo de concesión intacto)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3877,
+   "bytes": 167,
+   "familias_en_celda": [
+    "CC0-1.0"
+   ],
+   "celda": "**CC0** — «Creative Commons *No Rights Reserved*» (**167 B**, `4bbeba0e466d`). **GitHub informa `NOASSERTION` y SE EQUIVOCA.**"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3879,
+   "bytes": 9765,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**Apache-2.0** (**9.765 B**, `0477dcb7f150`)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4852,
+   "bytes": 14526,
+   "familias_en_celda": [
+    "CC-BY-4.0"
+   ],
+   "celda": "**CC BY 4.0** — `LICENSE` **14.526 B**, texto íntegro y fiel (badge: `NOASSERTION`)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5675,
+   "bytes": 731,
+   "familias_en_celda": [
+    "GPL-3.0"
+   ],
+   "celda": "🔴 **GPL-3.0-or-later** (aviso corto, **731 B / `1d16945d2826`**) — insignia `NOASSERTION`"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5687,
+   "bytes": 9158,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**Apache-2.0** (9.158 B / `7406c86c7a8e`, **sin apéndice**)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5730,
+   "bytes": 648,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**Apache-2.0**, por **aviso corto de 648 B** (`4924456fe245`), © Bank for International Settlements"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6138,
+   "bytes": 13135,
+   "familias_en_celda": [
+    "CC0-1.0"
+   ],
+   "celda": "⚠️ **EUPL-1.1** (13.135 B, `d1ff2b198cc0`, 2.134 pal.)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6779,
+   "bytes": 1078,
+   "familias_en_celda": [
+    "CC0-1.0",
+    "AGPL-3.0"
+   ],
+   "celda": "**MIT + CC0-1.0 + AGPL-3.0-or-later vía REUSE** (cuerpos leídos: **1.078 B · 7.048 B · 34.020 B**; `REUSE.toml` + `LICENSES/`, **8 aciertos de 38 sond"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1907,
+   "bytes": 9158,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "Apache-2.0 (9.158 B / `7406c86c7a8e`)"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 2413,
+   "bytes": 35821,
+   "familias_en_celda": [
+    "GPL-3.0"
+   ],
+   "celda": "GPL-3.0 tiene tres cuerpos distintos en este plano (35.147 · 35.149 · 35.821 B)"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 2718,
+   "bytes": 14526,
+   "familias_en_celda": [
+    "CC-BY-4.0"
+   ],
+   "celda": "**CC BY 4.0** — `LICENSE` **14.526 B**, texto íntegro y fiel (badge `NOASSERTION`)"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 2880,
+   "bytes": 2195,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**LGPL-3.0-or-later** + atribución **Apache-2.0 heredada** (2.195 B, badge `NOASSERTION`)"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 6012,
+   "bytes": 36092,
+   "familias_en_celda": [
+    "GPL-3.0"
+   ],
+   "celda": "GPL-3.0 (`COPYING`, **36.092 B**, `0a4eb9f09317`)"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 6599,
+   "bytes": 32387,
+   "familias_en_celda": [
+    "AGPL-3.0"
+   ],
+   "celda": "**AGPL-3.0** (32387B)"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 6622,
+   "bytes": 1083,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**MIT *o* Apache-2.0** (`LICENSE-MIT` 1083B + `LICENSE-APACHE`)"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 6833,
+   "bytes": 2155,
+   "familias_en_celda": [
+    "GPL-3.0"
+   ],
+   "celda": "**GPL-3.0-or-later** (2155B → `COPYING`) — GitHub dice `NOASSERTION`"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 6889,
+   "bytes": 249,
+   "familias_en_celda": [
+    "CC-BY-4.0"
+   ],
+   "celda": "**CC BY 4.0** (`LICENCE`, 249B)"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 172,
+   "bytes": 547,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**Apache-2.0 por referencia** (`LICENSE.txt`, 547B)"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 979,
+   "bytes": 36092,
+   "familias_en_celda": [
+    "GPL-3.0"
+   ],
+   "celda": "**GPL-3.0** (`COPYING`, 36.092 B `0a4eb9f09317`)"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2219,
+   "bytes": 1852,
+   "familias_en_celda": [
+    "AGPL-3.0"
+   ],
+   "celda": "⚠️ **AGPL-3.0 + CLÁUSULA DE LEY Y FORO AÑADIDA** — `LICENSE.md`, **1.852 B**, `aaff36f690e0`, **idéntico en los tres repos**. GitHub informa `NOASSERT"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2239,
+   "bytes": 9765,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**Apache-2.0** (9.765 B, `0477dcb7f150`)"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2667,
+   "bytes": 2195,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**LGPL-3.0-or-later** + atribución Apache-2.0 heredada (2.195 B, badge `NOASSERTION`)"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3305,
+   "bytes": 9158,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**Apache-2.0** (9.158 B / `7406c86c7a8e`)"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3967,
+   "bytes": 1078,
+   "familias_en_celda": [
+    "CC0-1.0",
+    "AGPL-3.0"
+   ],
+   "celda": "**MIT + CC0-1.0 + AGPL-3.0-or-later** (REUSE; cuerpos **1.078 B · 7.048 B · 34.020 B**) — **clase: SOFTWARE el servicio, CONTENIDO las fichas**"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4005,
+   "bytes": 1078,
+   "familias_en_celda": [
+    "CC0-1.0",
+    "AGPL-3.0"
+   ],
+   "celda": "**`REUSE.toml`: `feeds/**.json` CC0-1.0** (**BASE DE DATOS**), código **MIT** (1.078 B) y **AGPL-3.0-or-later** (34.020 B) — **clase MIXTA**"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4026,
+   "bytes": 1078,
+   "familias_en_celda": [
+    "CC0-1.0",
+    "AGPL-3.0"
+   ],
+   "celda": "**`REUSE.toml`: `feeds/**.json` CC0-1.0** (**BASE DE DATOS**), código **MIT** (1.078 B) y **AGPL-3.0-or-later** (34.020 B) — **clase MIXTA**"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4227,
+   "bytes": 13759,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**Apache-2.0** — `trunk:LICENSE`, 13.759 B"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 2086,
+   "bytes": 1369,
+   "familias_en_celda": [
+    "CC0-1.0"
+   ],
+   "celda": "**CLONADO: 127 ficheros**, TypeScript v2.6.1, **4 esquemas JSON** (v2.0.0, v2.1.0, v2.2.0, v3.0.0), esquemas de alerta, validadores CSV+JSON, `test/fi"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 7375,
+   "bytes": 9158,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**Apache-2.0** (9.158 B / `7406c86c7a8e`)"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 8362,
+   "bytes": 14526,
+   "familias_en_celda": [
+    "CC-BY-4.0"
+   ],
+   "celda": "**CC BY 4.0** íntegro y fiel, **14.526 B**, sobre un repo de **puro dato**"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 9342,
+   "bytes": 1068,
+   "familias_en_celda": [
+    "AGPL-3.0"
+   ],
+   "celda": "Predije `ODbL` **hashable**; **no hay ni una instancia que medir** (1 de 50, sin pareja) ⇒ **no se puede testar**. Lo que sí: **`AGPL-3.0` hashable (5"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 10969,
+   "bytes": 19467,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "🟢 **ACIERTO** — espec **CC BY 3.0** (19.467 B) vs esquema **Apache-2.0** (11.358 B)"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 11317,
+   "bytes": 1092,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "🔴 **Fallo:** 1.092 B y 1.085 B **ya estaban** registradas ⇒ ninguna longitud nueva. ✅ **Acierto:** ninguna longitud promovida a constante. **No adjudi"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 264,
+   "bytes": 249,
+   "familias_en_celda": [
+    "CC-BY-4.0"
+   ],
+   "celda": "**CC BY 4.0** (`LICENCE`, 249B)"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 8232,
+   "bytes": 14526,
+   "familias_en_celda": [
+    "CC-BY-4.0"
+   ],
+   "celda": "**CC BY 4.0** (14.526 B, íntegro)"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 9360,
+   "bytes": 9158,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**Apache-2.0** (9.158 B / `7406c86c7a8e`)"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 10060,
+   "bytes": 9425,
+   "familias_en_celda": [
+    "Apache-2.0"
+   ],
+   "celda": "**Apache-2.0** (9.425 B / 1.412 pal.)"
+  }
+ ],
+ "canon": {
+  "7048": "CC0-1.0",
+  "18657": "CC-BY-4.0",
+  "11357": "Apache-2.0",
+  "34523": "AGPL-3.0",
+  "32607": "GPL-3.0"
+ },
+ "107-M1_la_celda_tampoco_es_un_registro": {
+  "implausibles": 61,
+  "multi_familia": 4,
+  "multi_bytes": 9,
+  "multi_fichero_cualquiera": 9,
+  "declaradas_en_la_celda": 21,
+  "resto_sin_explicar": 33,
+  "leccion": "el sobre ordeno SOLO LA CELDA por 106-D6, y la CELDA arrastra el mismo defecto: nombra dos ficheros y dos familias. Ligar bytes a familia por co-ocurrencia EN LA CELDA es 106-D6 un nivel mas abajo. La unidad que liga es el FICHERO, no la celda.",
+  "resto": [
+   {
+    "fichero": "agents/top.md",
+    "linea": 1097,
+    "bytes": 9761,
+    "familias_en_celda": [
+     "Apache-2.0"
+    ],
+    "celda": "Badge «License Apache 2.0» en el README y un `LICENSE` de 9.761 B que abre con «Apache License, Version 2.0»"
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 58,
+    "bytes": 9425,
+    "familias_en_celda": [
+     "Apache-2.0"
+    ],
+    "celda": "Apache-2.0 (9425B+)"
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 111,
+    "bytes": 2155,
+    "familias_en_celda": [
+     "GPL-3.0"
+    ],
+    "celda": "**GPL-3.0-or-later** (2155B, remite a `COPYING`)"
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 426,
+    "bytes": 547,
+    "familias_en_celda": [
+     "Apache-2.0"
+    ],
+    "celda": "Apache-2.0 **por referencia** (`LICENSE.txt`, 547B)"
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 427,
+    "bytes": 547,
+    "familias_en_celda": [
+     "Apache-2.0"
+    ],
+    "celda": "Apache-2.0 por referencia (`LICENSE.txt`, 547B)"
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 1078,
+    "bytes": 32387,
+    "familias_en_celda": [
+     "AGPL-3.0"
+    ],
+    "celda": "**AGPL-3.0** (32387B)"
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 1549,
+    "bytes": 16989,
+    "familias_en_celda": [
+     "Apache-2.0"
+    ],
+    "celda": "**Apache-2.0** (16.989 B)"
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 2944,
+    "bytes": 94216,
+    "familias_en_celda": [
+     "GPL-3.0"
+    ],
+    "celda": "**GPL-3.0**, 94.216 B, sha `cb8f1fd6fb65`"
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 3594,
+    "bytes": 167,
+    "familias_en_celda": [
+     "CC0-1.0"
+    ],
+    "celda": "**CC0** — fichero de **167 B**, sha `4bbeba0e466d`, que NOMBRA la licencia en prosa y remite a `hl7.org/fhir/license.html`; sin token SPDX y sin texto"
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 3661,
+    "bytes": 167,
+    "familias_en_celda": [
+     "CC0-1.0"
+    ],
+    "celda": "**CC0** nombrado EN PROSA — 167 B, sha `4bbeba0e466d`. **Re-medido a ciegas esta pasada: coincide EXACTAMENTE con lo que registró la pasada 39. La 39 "
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 3663,
+    "bytes": 9765,
+    "familias_en_celda": [
+     "Apache-2.0"
+    ],
+    "celda": "**Apache-2.0** — 9.765 B, sha `0477dcb7f150` (**sin apéndice**, verbo de concesión intacto)"
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 3879,
+    "bytes": 9765,
+    "familias_en_celda": [
+     "Apache-2.0"
+    ],
+    "celda": "**Apache-2.0** (**9.765 B**, `0477dcb7f150`)"
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 5687,
+    "bytes": 9158,
+    "familias_en_celda": [
+     "Apache-2.0"
+    ],
+    "celda": "**Apache-2.0** (9.158 B / `7406c86c7a8e`, **sin apéndice**)"
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 6138,
+    "bytes": 13135,
+    "familias_en_celda": [
+     "CC0-1.0"
+    ],
+    "celda": "⚠️ **EUPL-1.1** (13.135 B, `d1ff2b198cc0`, 2.134 pal.)"
+   },
+   {
+    "fichero": "repos/trending.md",
+    "linea": 1907,
+    "bytes": 9158,
+    "familias_en_celda": [
+     "Apache-2.0"
+    ],
+    "celda": "Apache-2.0 (9.158 B / `7406c86c7a8e`)"
+   },
+   {
+    "fichero": "repos/trending.md",
+    "linea": 2413,
+    "bytes": 35821,
+    "familias_en_celda": [
+     "GPL-3.0"
+    ],
+    "celda": "GPL-3.0 tiene tres cuerpos distintos en este plano (35.147 · 35.149 · 35.821 B)"
+   },
+   {
+    "fichero": "repos/trending.md",
+    "linea": 6012,
+    "bytes": 36092,
+    "familias_en_celda": [
+     "GPL-3.0"
+    ],
+    "celda": "GPL-3.0 (`COPYING`, **36.092 B**, `0a4eb9f09317`)"
+   },
+   {
+    "fichero": "repos/trending.md",
+    "linea": 6599,
+    "bytes": 32387,
+    "familias_en_celda": [
+     "AGPL-3.0"
+    ],
+    "celda": "**AGPL-3.0** (32387B)"
+   },
+   {
+    "fichero": "repos/trending.md",
+    "linea": 6889,
+    "bytes": 249,
+    "familias_en_celda": [
+     "CC-BY-4.0"
+    ],
+    "celda": "**CC BY 4.0** (`LICENCE`, 249B)"
+   },
+   {
+    "fichero": "verticals/solutions.md",
+    "linea": 172,
+    "bytes": 547,
+    "familias_en_celda": [
+     "Apache-2.0"
+    ],
+    "celda": "**Apache-2.0 por referencia** (`LICENSE.txt`, 547B)"
+   },
+   {
+    "fichero": "verticals/solutions.md",
+    "linea": 979,
+    "bytes": 36092,
+    "familias_en_celda": [
+     "GPL-3.0"
+    ],
+    "celda": "**GPL-3.0** (`COPYING`, 36.092 B `0a4eb9f09317`)"
+   },
+   {
+    "fichero": "verticals/solutions.md",
+    "linea": 2219,
+    "bytes": 1852,
+    "familias_en_celda": [
+     "AGPL-3.0"
+    ],
+    "celda": "⚠️ **AGPL-3.0 + CLÁUSULA DE LEY Y FORO AÑADIDA** — `LICENSE.md`, **1.852 B**, `aaff36f690e0`, **idéntico en los tres repos**. GitHub informa `NOASSERT"
+   },
+   {
+    "fichero": "verticals/solutions.md",
+    "linea": 2239,
+    "bytes": 9765,
+    "familias_en_celda": [
+     "Apache-2.0"
+    ],
+    "celda": "**Apache-2.0** (9.765 B, `0477dcb7f150`)"
+   },
+   {
+    "fichero": "verticals/solutions.md",
+    "linea": 3305,
+    "bytes": 9158,
+    "familias_en_celda": [
+     "Apache-2.0"
+    ],
+    "celda": "**Apache-2.0** (9.158 B / `7406c86c7a8e`)"
+   },
+   {
+    "fichero": "verticals/solutions.md",
+    "linea": 4227,
+    "bytes": 13759,
+    "familias_en_celda": [
+     "Apache-2.0"
+    ],
+    "celda": "**Apache-2.0** — `trunk:LICENSE`, 13.759 B"
+   },
+   {
+    "fichero": "intel/market.md",
+    "linea": 2086,
+    "bytes": 1369,
+    "familias_en_celda": [
+     "CC0-1.0"
+    ],
+    "celda": "**CLONADO: 127 ficheros**, TypeScript v2.6.1, **4 esquemas JSON** (v2.0.0, v2.1.0, v2.2.0, v3.0.0), esquemas de alerta, validadores CSV+JSON, `test/fi"
+   },
+   {
+    "fichero": "intel/market.md",
+    "linea": 7375,
+    "bytes": 9158,
+    "familias_en_celda": [
+     "Apache-2.0"
+    ],
+    "celda": "**Apache-2.0** (9.158 B / `7406c86c7a8e`)"
+   },
+   {
+    "fichero": "intel/trends.md",
+    "linea": 8362,
+    "bytes": 14526,
+    "familias_en_celda": [
+     "CC-BY-4.0"
+    ],
+    "celda": "**CC BY 4.0** íntegro y fiel, **14.526 B**, sobre un repo de **puro dato**"
+   },
+   {
+    "fichero": "intel/trends.md",
+    "linea": 9342,
+    "bytes": 1068,
+    "familias_en_celda": [
+     "AGPL-3.0"
+    ],
+    "celda": "Predije `ODbL` **hashable**; **no hay ni una instancia que medir** (1 de 50, sin pareja) ⇒ **no se puede testar**. Lo que sí: **`AGPL-3.0` hashable (5"
+   },
+   {
+    "fichero": "compose/patterns.md",
+    "linea": 264,
+    "bytes": 249,
+    "familias_en_celda": [
+     "CC-BY-4.0"
+    ],
+    "celda": "**CC BY 4.0** (`LICENCE`, 249B)"
+   },
+   {
+    "fichero": "compose/patterns.md",
+    "linea": 8232,
+    "bytes": 14526,
+    "familias_en_celda": [
+     "CC-BY-4.0"
+    ],
+    "celda": "**CC BY 4.0** (14.526 B, íntegro)"
+   },
+   {
+    "fichero": "compose/patterns.md",
+    "linea": 9360,
+    "bytes": 9158,
+    "familias_en_celda": [
+     "Apache-2.0"
+    ],
+    "celda": "**Apache-2.0** (9.158 B / `7406c86c7a8e`)"
+   },
+   {
+    "fichero": "compose/patterns.md",
+    "linea": 10060,
+    "bytes": 9425,
+    "familias_en_celda": [
+     "Apache-2.0"
+    ],
+    "celda": "**Apache-2.0** (9.425 B / 1.412 pal.)"
+   }
+  ]
+ }
+}
