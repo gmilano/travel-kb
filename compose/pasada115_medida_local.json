@@ -1,0 +1,95 @@
+{
+ "slugs_distintos_8_ficheros": 1942,
+ "slugs_distintos_minusculas": 1937,
+ "slugs_que_difieren_solo_en_caja": 5,
+ "filas_tabla_que_citan_slug": 4082,
+ "por_fichero": {
+  "agents/top.md": {
+   "slugs_distintos": 953,
+   "filas_tabla_con_slug": 1121,
+   "lineas": 7986
+  },
+  "agents/trending.md": {
+   "slugs_distintos": 451,
+   "filas_tabla_con_slug": 428,
+   "lineas": 6183
+  },
+  "repos/foundations.md": {
+   "slugs_distintos": 1006,
+   "filas_tabla_con_slug": 1129,
+   "lineas": 8271
+  },
+  "repos/trending.md": {
+   "slugs_distintos": 628,
+   "filas_tabla_con_slug": 567,
+   "lineas": 7387
+  },
+  "verticals/solutions.md": {
+   "slugs_distintos": 317,
+   "filas_tabla_con_slug": 416,
+   "lineas": 4861
+  },
+  "intel/market.md": {
+   "slugs_distintos": 280,
+   "filas_tabla_con_slug": 106,
+   "lineas": 24845
+  },
+  "intel/trends.md": {
+   "slugs_distintos": 171,
+   "filas_tabla_con_slug": 79,
+   "lineas": 24169
+  },
+  "compose/patterns.md": {
+   "slugs_distintos": 457,
+   "filas_tabla_con_slug": 236,
+   "lineas": 13872
+  }
+ },
+ "patron_max_publicado": 196,
+ "patrones_numerados": 181,
+ "patron_que_abre_la_115": 197,
+ "serie_ruido_artefacto_114": 54,
+ "serie_ruido_max_local_ANTES_de_escribir": 54,
+ "serie_ruido_que_publica_la_115": 55,
+ "campo_rotation_json": 23,
+ "ids_por_encima_del_campo": 31,
+ "tasa_base_aguja_capta": {
+  "por_pasada": {
+   "112": [
+    3,
+    11
+   ],
+   "113": [
+    2,
+    12
+   ],
+   "114": [
+    2,
+    10
+   ]
+  },
+  "numerador": 7,
+  "denominador": 33,
+  "tasa": 0.2121,
+  "la_114_sello": "5 de 23 = 0,217",
+  "RE_DERIVADA_115": "7 de 33 = 0.212",
+  "clase_mayoritaria": "NO capta",
+  "esperado_mayoritaria_sobre_10": 7.88
+ },
+ "obligacion_141_dos_operadores_de_ruido": {
+  "lecturas_ESTRICTAS": 91,
+  "maximo_ESTRICTO": 54,
+  "lecturas_LAXAS": 109,
+  "maximo_LAXO": 238,
+  "desacuerdo_de_cardinal": 18,
+  "coinciden_en_el_maximo": false,
+  "sobre_que_coinciden": "NO coinciden: el laxo sigue leyendo la frase de 94-D3 que declara muerta la numeracion 238"
+ },
+ "aserciones_141": {
+  "ficheros": 8,
+  "artefacto_114": 54,
+  "serie": 55,
+  "tasa_base_re_derivada": "7/33",
+  "estado": "TODAS PASAN"
+ }
+}
