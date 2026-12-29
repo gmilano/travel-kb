@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -7128,3 +7128,73 @@ rehace** —se declara como deuda, no como hecho— pero deja medido que hace fa
   proyecto vivo de la ASF: **se publica como lo que es, una lectura del índice, y no como la
   actividad real del proyecto.**
 
+
+## Pasada 97 (2026-12-29) — el barrido de siete locus sobre el sustrato, y los SEIS locus que de verdad hay
+
+> `compose/pasada97_lector_mapa.py`, **104 repositorios · 1.596 sondas de red · 34 rutas por repositorio**.
+> Denominadores sellados antes de medir: `97-M1` **1.699** enumerados · `97-M2` **60** sorteados · `97-M3`
+> **60** existen · `97-M4` **50** resolvieron · `97-M5` **2** con más de una licencia.
+
+### 🔴 La tabla de locus de esta KB, CORREGIDA — ya no son seis, y el sexto no era el último
+
+La pasada 96 cerró la lista en **seis locus** y declaró el sexto (`REUSE.toml` + `LICENSES/` + cabecera SPDX)
+como *«de otra NATURALEZA que los cinco anteriores: los cinco contestan dónde está escrita la licencia del
+repo; éste contesta que el repo NO TIENE UNA licencia»*. **Esta pasada lo implementa y la lista cambia así:**
+
+| # | locus | resolvió sobre 60 | estado tras esta pasada |
+|---|---|---|---|
+| 1 | fichero de concesión en la raíz | **50** | ✅ sigue siendo el que decide |
+| 2 | manifiesto del ecosistema | **22** | ✅ confirmado (`96-D4`) |
+| 3 | README / web | — | 🔴 **no vinculante, decimoctava medición** (`yealexchen/flyai`) |
+| 4 | módulo / subpaquete | **0 de 60** | ⚠️ **real pero no en este sustrato** (`open-mercato`, de `retail`) |
+| 5 | `REUSE.toml` + `LICENSES/` + SPDX por fichero | **0 de 60 · 2 de 104** | ⚠️ **real y RARO** |
+| 6 | 🆕 **directorio de DATOS con su propio fichero** | **0 de 60 · 1 de 104** | 🥇 **NUEVO y es el que contesta la pregunta cara** |
+| 7 | 🆕 **el mapa que apunta FUERA del repositorio** | 1 de 104 | 🥇 **NUEVO: `gtfs-zone` dice que `data/` «keeps each source catalog's license»** |
+
+🔑 **El locus 7 es el que ninguna pasada había nombrado y es el más honesto de todos: un repositorio puede
+declarar, correctamente, que NO PUEDE licenciar sus datos porque son de otro.** Para un espejo o un agregador
+—y este vertical está hecho de espejos y agregadores— **ésa es la respuesta verdadera, y ningún lector
+automático puede resolverla: te manda al contrato de la fuente.**
+
+### 🥇 Fundacionales nuevos y corregidos esta pasada
+
+| Repo | Licencia (leída, POR RUTA) | Stars | Último push | Por qué importa | ¿Base para AI? |
+|------|---------------------------|-------|-------------|-----------------|----------------|
+| [jpatokal/openflights](https://github.com/jpatokal/openflights) | **código `AGPL-3.0`** (`LICENSE`, título leído) · 🥇 **datos `ODbL-1.0`** (`data/LICENSE`, `ODC Open Database License (ODbL)` leído) | **1.693** | 2026-12-03 | Aeropuertos, aerolíneas y rutas del mundo. **El dato y el código llevan licencias distintas y el dato es el más permisivo** | **Sí, PERO sólo los datos.** La AGPL del código dispara divulgación por uso en red; la ODbL de la base obliga share-alike **sobre la base derivada**, no sobre la aplicación |
+| [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | 🥇 **`CC-BY-3.0`** — *corregido desde «fichero sin concesión legible»* | **933** | 2026-12-17 | **La especificación GBFS**, base del plano de micromovilidad | **Sí** — incorporable con atribución. 🔴 La API dice `NOASSERTION` |
+| [public-transport/transitous](https://github.com/public-transport/transitous) | **7 licencias en 12 rutas** vía `REUSE.toml`+`LICENSES/`: datos `CC0-1.0`, código `AGPL-3.0-or-later` | 794 | 2026-12-29 | Agregador europeo de feeds. **El ejemplar canónico de licencia por ruta del vertical** | **Los datos sí, sin condiciones (CC0). El código no, para producto cerrado** |
+| [gtfs-zone/gtfs-zone-feed-list](https://github.com/gtfs-zone/gtfs-zone-feed-list) | código **`AGPL-3.0-or-later`** (`REUSE.toml`) · `LICENSES/CC-BY-4.0.txt` **declarada y SIN RUTA** | 1 | 2026-12-28 | Lista de feeds GTFS con REUSE. **1★: no es una base, es un EJEMPLAR de método** | ⚠️ Como referencia de cómo escribir el `REUSE.toml`, no como dependencia |
+| [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | 🥇 **`GPL-3.0-or-later`** (`LICENSE.md`, **AVISO**) + `GPL-3.0` (`COPYING`) — *corregido desde «ilegible»* | 17 | 2025-12-29 | IWXXM desde TAC: el puente entre el METAR/TAF de toda la vida y el XML que la OACI exige | ⚠️ **Copyleft fuerte.** Útil como herramienta externa, no como librería embebida |
+| [jmrplens/phonometry](https://github.com/jmrplens/phonometry) | **`MIT AND LicenseRef-EASA-ANP`** (`pyproject.toml`) + `MIT` (`LICENSE`) | 148 | 2026-12-29 | Ruido aeroportuario con el modelo ANP de EASA | 🔴 **La conjunción manda: el `LicenseRef-` no es SPDX registrado y hay que leerlo antes de incorporar** |
+
+### 🔴 Ocho repositorios del sustrato sin concesión en 34 rutas — y dos son infraestructura de datos citada
+
+[datasets/airport-codes](https://github.com/datasets/airport-codes) · 🔴
+[opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) ·
+[DATEX-II-EU/Extensions](https://github.com/DATEX-II-EU/Extensions) ·
+[WorldHealthOrganization/WHO-ITB](https://github.com/WorldHealthOrganization/WHO-ITB) ·
+[Jxck-S/FAA-LADD-Archive](https://github.com/Jxck-S/FAA-LADD-Archive) ·
+[shoon94parkk-del/mileway-award-monitor](https://github.com/shoon94parkk-del/mileway-award-monitor) ·
+[yealexchen/flyai](https://github.com/yealexchen/flyai) ·
+[LAX0509/prospeccion-datos-abiertos](https://github.com/LAX0509/prospeccion-datos-abiertos)
+
+🔴 **Obligación 82, literal: no se encontró fichero de concesión en 8 grafías × la rama por defecto resuelta
+por `--symref`, ni licencia en 7 manifiestos, ni `REUSE.toml`, ni `.reuse/dep5`, ni 12 ficheros de `LICENSES/`,
+ni 8 rutas de subpaquete, ni 9 de directorio de datos.** Eso es un **SUELO de 34 sondas**, no una afirmación de
+ausencia. 📌 **Las dos fuentes de datos de aeropuertos más citadas del vertical están aquí.**
+
+### 🔴 Límites de canal de esta pasada, medidos
+
+✅ **FUNCIONA:** `raw.githubusercontent.com` (200) · `git ls-remote --symref` —**que resolvió `master` en
+`opentraveldata`, `mgoberfield/GIFTs` y `MobilityData/gbfs`, y `main` en el resto: suponerlo habría devuelto
+«no existe o es privado» en tres de 104**— · `gh api search/repositories`.
+🔴 **NO FUNCIONA:** `curl -sI` (**403, decimonovena pasada**) · `gh api repos/{slug}` y
+`gh api repos/{slug}/contents/...` (**403** para repositorios ajenos a la sesión ⇒ **`LICENSES/` NO SE PUEDE
+LISTAR**; se sondearon **12 nombres SPDX uno a uno y lo obtenido es un SUELO, no un inventario**) ·
+`gh api -X GET search/repositories -f q=repo:pydevcasts/travelai` devuelve **HTTP 422** con
+*«the resources do not exist or you do not have permission to view them»* ⇒ se escribe **«NO EXISTE O ES
+PRIVADO»**, nunca «no existe».
+🔴 **El campo `license` de la API, sobre la clase con mapa real: 1 de 5 CIEGO (`null` en `transitous`) y 4 de 5
+INCOMPLETO**, y las cuatro incompletitudes **esconden una segunda licencia**. **No es ruido: el campo se
+alimenta del fichero de la RAÍZ, así que donde la concesión vive en otra ruta está ciego por construcción.**
+📌 **`gmilano/travel-kb` hubo que adjuntarlo con `add_repo(access:push)`: presupuéstese, segunda pasada.**

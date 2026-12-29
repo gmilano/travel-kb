@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -4251,3 +4251,30 @@ ERP CRM MIT Apache»*, sobre todo páginas de vendedor y directorios. De lo cita
 permiso.** La plataforma con 14.725★ es la más restrictiva de las cinco, y la que un estudio
 puede cerrar —OFBiz, Apache-2.0— tiene 805★ y ni siquiera es de viaje.
 
+
+## Pasada 97 (2026-12-29) — la consulta de plataformas devolvió el mismo inventario de la 96, y eso ya es un dato
+
+La consulta obligada `open source platform travel ERP CRM MIT Apache` devolvió **exactamente los mismos cuatro
+artefactos que esta KB ya tenía medidos**, más uno nuevo que tampoco está en GitHub:
+
+| artefacto | lo que la fuente dice hoy | lo que esta KB midió |
+|---|---|---|
+| **PHPTRAVELS** | *«a travel CRM… MIT, GPL, Apache-2.0 and similar»* | 🔴 **producto comercial con acceso al código.** Enumera licencias **sin decir cuál aplica a qué** — la forma exacta de una afirmación no verificable |
+| **ICARO** (SourceForge) | *«GNU General Public License version 2.0 (GPLv2)»* | ✅ coincide con lo publicado aquí |
+| **TravelCRM** (PyPI, Pyramid) | *«the listing didn't state its license»* | ✅ coincide: **no se encontró**, que no es «no tiene» (obligación 82) |
+| 🆕 **Travilo** (SourceForge) | booking, ticketing, finanzas, gestión B2B de agentes y CRM | ⚠️ **la ficha no declara licencia y no hay repositorio de GitHub**: no se publica fila hasta leer una concesión |
+| **Odoo / ERPNext** | *«Odoo's license wasn't confirmed in these results»*; ERPNext **GPL v3** | 📌 la propia fuente **declara que no confirmó** la de Odoo. Se registra la abstención, no se rellena |
+
+📌 **Regla del vertical, confirmada por sexta vez y ahora con un mecanismo: en esta categoría la fuente
+secundaria no mejora.** Tres pasadas seguidas preguntando lo mismo devuelven el mismo cuadro, y **el valor ya
+no está en volver a preguntar, sino en que esta KB puede CONTRASTAR la respuesta contra bytes leídos.** La
+plataforma de 14.725★ (QloApps) sigue siendo la más restrictiva de las cinco (**OSL-3.0**, con la cláusula de
+despliegue externo de su §5), y la que un estudio puede cerrar —**OFBiz, Apache-2.0**— sigue teniendo 805★ y
+sin ser de viaje.
+
+🔴 **Y una consecuencia nueva del plano de esta pasada, directamente aplicable a la elección de plataforma:**
+cuando una plataforma vertical trae **datos de ejemplo, catálogos o padrones** en el mismo árbol que el código,
+**hay que mirar si tienen fichero propio antes de suponer que heredan la licencia del repositorio.** Medido:
+de 104 repositorios del sustrato, **uno** (`jpatokal/openflights`) separa datos y código por fichero, y lo hace
+en la dirección que **amplía** lo utilizable —datos `ODbL-1.0` bajo código `AGPL-3.0`—. **Suponer herencia le
+habría costado a un engagement un dataset de 1.693★ que sí puede usar.**

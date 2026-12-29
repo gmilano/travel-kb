@@ -1,0 +1,139 @@
+[
+ {
+  "slug": "mgoberfield/GIFTs",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<raiz>/LICENSE.md": "GPL-3.0-or-later",
+   "<raiz>/COPYING": "GPL-3.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "conflictos": [
+   "COPYING: PROPIETARIA tambien pega (proprietary, noncommercial) pero NO gana a una familia nombrada"
+  ],
+  "n_licencias_distintas": 2,
+  "licencias": [
+   "GPL-3.0",
+   "GPL-3.0-or-later"
+  ],
+  "mapa_multiple": true,
+  "dictamen": "2 licencia(s) en 2 ruta(s) via locus 1-FICHERO"
+ },
+ {
+  "slug": "MobilityData/gbfs",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<raiz>/LICENSE": "CC-BY-3.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "CC-BY-3.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO"
+ },
+ {
+  "slug": "datasets/airport-codes",
+  "existe": true,
+  "rama": "main",
+  "mapa": {},
+  "sondas": 34,
+  "locus": [],
+  "n_licencias_distintas": 0,
+  "licencias": [],
+  "mapa_multiple": false,
+  "dictamen": "no se encontro concesion en 34 rutas (rama main) — NO se afirma «sin licencia» (ob. 82)"
+ },
+ {
+  "slug": "opentraveldata/opentraveldata",
+  "existe": true,
+  "rama": "master",
+  "mapa": {},
+  "sondas": 34,
+  "locus": [],
+  "n_licencias_distintas": 0,
+  "licencias": [],
+  "mapa_multiple": false,
+  "dictamen": "no se encontro concesion en 34 rutas (rama master) — NO se afirma «sin licencia» (ob. 82)"
+ },
+ {
+  "slug": "shoon94parkk-del/mileway-award-monitor",
+  "existe": true,
+  "rama": "main",
+  "mapa": {},
+  "sondas": 34,
+  "locus": [],
+  "n_licencias_distintas": 0,
+  "licencias": [],
+  "mapa_multiple": false,
+  "dictamen": "no se encontro concesion en 34 rutas (rama main) — NO se afirma «sin licencia» (ob. 82)"
+ },
+ {
+  "slug": "yealexchen/flyai",
+  "existe": true,
+  "rama": "main",
+  "mapa": {},
+  "sondas": 34,
+  "locus": [],
+  "n_licencias_distintas": 0,
+  "licencias": [],
+  "mapa_multiple": false,
+  "dictamen": "no se encontro concesion en 34 rutas (rama main) — NO se afirma «sin licencia» (ob. 82)"
+ },
+ {
+  "slug": "DATEX-II-EU/Extensions",
+  "existe": true,
+  "rama": "main",
+  "mapa": {},
+  "sondas": 34,
+  "locus": [],
+  "n_licencias_distintas": 0,
+  "licencias": [],
+  "mapa_multiple": false,
+  "dictamen": "no se encontro concesion en 34 rutas (rama main) — NO se afirma «sin licencia» (ob. 82)"
+ },
+ {
+  "slug": "Jxck-S/FAA-LADD-Archive",
+  "existe": true,
+  "rama": "main",
+  "mapa": {},
+  "sondas": 34,
+  "locus": [],
+  "n_licencias_distintas": 0,
+  "licencias": [],
+  "mapa_multiple": false,
+  "dictamen": "no se encontro concesion en 34 rutas (rama main) — NO se afirma «sin licencia» (ob. 82)"
+ },
+ {
+  "slug": "LAX0509/prospeccion-datos-abiertos",
+  "existe": true,
+  "rama": "main",
+  "mapa": {},
+  "sondas": 34,
+  "locus": [],
+  "n_licencias_distintas": 0,
+  "licencias": [],
+  "mapa_multiple": false,
+  "dictamen": "no se encontro concesion en 34 rutas (rama main) — NO se afirma «sin licencia» (ob. 82)"
+ },
+ {
+  "slug": "WorldHealthOrganization/WHO-ITB",
+  "existe": true,
+  "rama": "main",
+  "mapa": {},
+  "sondas": 34,
+  "locus": [],
+  "n_licencias_distintas": 0,
+  "licencias": [],
+  "mapa_multiple": false,
+  "dictamen": "no se encontro concesion en 34 rutas (rama main) — NO se afirma «sin licencia» (ob. 82)"
+ }
+]

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -11722,3 +11722,144 @@ contiene `MIT` dentro de `li**MIT**ation` (×5), `per**MIT**s` y `per**MIT**`. U
 red**. **En la sonda de ruido una subcadena cuesta ruido; en el lector de licencias cuesta
 recomendar incorporar en producto cerrado algo que obliga a liberar el SaaS entero.**
 
+
+## Patrón 125 — **«`ruta → EXPRESIÓN`, no `ruta → licencia`»**: cómo se tipa un lector de concesión que no genere el ruido que vino a quitar
+
+**Problema.** La pasada 96 diagnosticó que un lector escalar está mal tipado y pidió un mapa `ruta → licencia`.
+Implementado y medido sobre 104 repositorios: **de las 12 entradas que el mapa marcó como «más de una
+licencia», 7 eran UNA licencia escrita dos veces.**
+
+**Lo que una cadena no distingue, medido en el sustrato de esta KB:**
+
+| lo que el mapa devolvió | lo que es | repo donde se midió |
+|---|---|---|
+| `Apache v2.0` ≠ `Apache-2.0` | **la misma** | `tomtom-international/openlr` |
+| `Apache License, Version 2.0` ≠ `Apache-2.0` | **la misma** | `wmixvideo/nfe` |
+| `GNU GPL v3` ≠ `GPL-3.0` | **la misma** | `junzis/pyModeS` |
+| `AGPL-3.0-only` ≠ `AGPL-3.0` | **la misma familia, distinto alcance** | `yenbuilds/flightfabric-desktop` |
+| `AGPL-3.0` ≠ `AGPL-3.0-or-later` | **distinto alcance de verdad** | `gtfs-zone/gtfs-zone-feed-list` |
+| `Apache-2.0 OR MIT` | **una EXPRESIÓN**: el licenciatario elige | `sebastienrousseau/camt053` |
+| `MIT AND LicenseRef-EASA-ANP` | **una CONJUNCIÓN**: aplican las dos | `jmrplens/phonometry` |
+| `UNLICENSED` | **NO es una licencia**: marcador de npm para ausencia de concesión | `lyestarzalt/x-dispatch` |
+
+**Receta.**
+
+```
+1. NORMALIZAR antes de comparar. Resolver cada valor a un identificador SPDX
+   canónico. `Apache v2.0`, `Apache License, Version 2.0` y `Apache-2.0` son
+   UNA entrada, no tres.
+2. PARSEAR la expresión, no guardarla como texto.
+     `A OR B`  -> disyunción: el licenciatario ELIGE. Para un estudio esto
+                  AMPLÍA lo utilizable: quédese con la más permisiva.
+     `A AND B` -> conjunción: aplican LAS DOS. REDUCE lo utilizable: rige la
+                  más restrictiva.
+     `A WITH e` -> excepción. `LicenseRef-x` -> NO es SPDX: hay que LEERLO.
+3. DISTINGUIR «ausencia declarada» de «licencia». `UNLICENSED`, `NONE`,
+   `SEE LICENSE IN <fichero>` y `Proprietary` NO son valores del mismo tipo
+   que `MIT`. Clase aparte, y `SEE LICENSE IN` es un PUNTERO: hay que seguirlo.
+4. COMPARAR SÓLO DESPUÉS. `len(set(valores)) > 1` sobre cadenas sin normalizar
+   produce un falso positivo por cada grafía, y en este sustrato produjo 7 de 12.
+5. Y conservar las rutas AUNQUE coincidan: que dos rutas digan lo mismo es
+   información (redundancia sana); que digan cosas distintas puede ser un mapa
+   (bueno) o una CONTRADICCIÓN (un defecto del repositorio: ver `Patrón 127`).
+```
+
+🔑 **El corolario de tipo:** un mapa cuyo valor no tiene **relación de igualdad** no es un mapa, es una lista de
+coincidencias. **La nominación pidió el contenedor correcto y el problema estaba en el elemento.**
+
+## Patrón 126 — **«Un handle de GitHub es prosa»**: por qué la regla slug=subcadena de la 96 necesita una excepción
+
+**Problema.** La 96 cerró la regla **«SLUG por SUBCADENA · DESCRIPCIÓN por PALABRA»** porque la frontera de
+palabra perdía `tilltnet/mobilityfeed`, el único repo bueno de aquella pasada. **Medido esta pasada: la
+subcadena sobre el slug admitió [transitive-bullshit/create-react-library](https://github.com/transitive-bullshit/create-react-library)
+(4.742★) porque `transit` está dentro de `transitive`.**
+
+**Causa.** Un slug tiene **dos mitades de naturaleza distinta**: `owner/repo`. El **repo** suele ser un
+identificador compuesto (`mobilityfeed`, `gtfs-validator`) y ahí la subcadena es correcta. El **owner** es un
+handle elegido por una persona y **es prosa tanto como una descripción** (`transitive-bullshit`,
+`public-transport`, `datasets`).
+
+**Receta.**
+
+```
+aguja EN la mitad `repo`   -> SUBCADENA  (identificador compuesto)
+aguja EN la mitad `owner`  -> PALABRA    (prosa: es un handle, lo escribió alguien)
+aguja EN la descripción    -> PALABRA    (prosa, regla de la 96 sin cambios)
+y todo lo que entre sólo por `owner` o por descripción se marca DÉBIL
+y SE IMPRIME PARA AUDITORÍA, nunca se niega (`Patrón 124`).
+```
+
+🔑 **La regla de la 96 no estaba mal: estaba comprada de UN caso.** `mobilityfeed` vive en la mitad `repo`, así
+que la evidencia que la justificó nunca tocó la mitad `owner`. **Una regla medida sobre un solo ejemplar cubre
+exactamente ese ejemplar**, y van dos pasadas seguidas encontrando el mismo modo de fallo (`96-D5` → `97-D2`).
+
+## Patrón 127 — **«Dos rutas que se contradicen no son un mapa»**: cómo se separa licencia-por-ruta de defecto-del-repositorio
+
+**Problema.** [datex2-tools/datex2-xml2json](https://github.com/datex2-tools/datex2-xml2json) declara **OSL-2.1**
+en `LICENSE.md` y **EUPL-1.2** en `pyproject.toml`. Un lector de mapa lo publica como «dos licencias por ruta»
+y un estudio lo lee como una ventaja. **No lo es: es un repositorio que se contradice**, y las dos son copyleft
+de familias distintas, así que no hay elección segura.
+
+**Receta: el test que separa las tres cosas.**
+
+```
+PREGUNTA 1 — ¿Las dos rutas están en PLANOS DISJUNTOS del árbol?
+   `data/**` vs `src/**`        -> SÍ  => MAPA REAL. Cada plano, su permiso.
+   `LICENSE` vs `pyproject.toml`-> NO  => las dos describen EL MISMO artefacto.
+PREGUNTA 2 — si describen el mismo artefacto, ¿son la MISMA licencia normalizada?
+   sí  => redundancia sana (`Patrón 125`, paso 1).
+   no  => 🔴 CONTRADICCIÓN. No incorporar sin preguntar al autor cuál rige.
+PREGUNTA 3 — ¿Alguna ruta declara una licencia que NINGUNA anotación usa?
+   `LICENSES/CC-BY-4.0.txt` sin anotación que lo cite (`gtfs-zone`)
+   => DECLARADA Y SIN RUTA. No concede nada: es un fichero huérfano.
+PREGUNTA 4 — ¿El mapa apunta FUERA del repositorio?
+   «data/ keeps each source catalog's license» (`gtfs-zone`, literal)
+   => 🥇 LA RESPUESTA HONESTA, y ningún lector la resuelve: va al contrato
+      de cada fuente. Para un espejo o un agregador, ES la respuesta correcta.
+```
+
+**Ejemplares medidos esta pasada:** mapa real → `jpatokal/openflights`, `public-transport/transitous`.
+Contradicción → `datex2-tools/datex2-xml2json`. Declarada y sin ruta → `gtfs-zone/gtfs-zone-feed-list`.
+Apunta fuera → `gtfs-zone/gtfs-zone-feed-list`.
+
+## Patrón 128 — **«El `-or-later` sólo vive en el aviso»**: cómo se lee una concesión GNU sin perder su alcance
+
+**Problema.** El arreglo de `96-D7` —resolver la familia GNU **por TÍTULO**, con `Version N` pegado al nombre—
+curó un falso AGPL y **creó el punto ciego simétrico**: `mgoberfield/GIFTs` devolvió «fichero sin concesión
+legible» teniendo una concesión GPL perfectamente escrita, porque `LICENSE.md` es el **AVISO** y **un aviso no
+tiene título.**
+
+**Y lo que se pierde no es sólo el reconocimiento: es el ALCANCE.**
+
+```
+TÍTULO   "GNU GENERAL PUBLIC LICENSE / Version 3, 29 June 2007"
+         -> dice la versión. NO dice si vale una posterior. NUNCA lo dice.
+
+AVISO    "...under the terms of the GNU General Public License as published
+          by the Free Software Foundation, either version 3 of the License,
+          or (at your option) any later version."
+         -> dice la versión Y el alcance. `-or-later` SÓLO está aquí.
+```
+
+**Receta.**
+
+```
+1. Resolver la familia GNU por TÍTULO (arreglo de `96-D7`, se conserva):
+   nombre pegado a `GENERAL PUBLIC LICENSE` + `Version N` a <=40 caracteres.
+   Esto evita que la §13 de toda GPL-3.0 —titulada «Use with the GNU Affero
+   General Public License»— clasifique el 100 % de las GPL-3.0 como AGPL.
+2. Si el título no resuelve, probar la forma AVISO:
+   `under the terms of the GNU [Affero|Lesser] General Public License`
+   ... `version N of the License` [`, or (at your option) any later version`]
+   y DECLARAR `-or-later` u `-only` según el texto, no por defecto.
+3. 🔴 RECORRER TODAS LAS GRAFÍAS, no parar en la primera que RESPONDE.
+   `GIFTs` trae el AVISO en `LICENSE.md` y la GPL-3.0 ÍNTEGRA en `COPYING`,
+   dos posiciones más abajo de la misma lista. Un `break` garantiza no llegar.
+4. Y quedarse con la que RESUELVE, no con la que responde primero.
+```
+
+🔑 **El patrón general, y van tres pasadas seguidas con esta forma (`95-D1` → `96-D7` → `97-D6`): arreglar un
+falso positivo ESTRECHANDO un reconocedor crea su falso negativo simétrico, y el falso negativo es más barato
+de publicar y más caro de detectar, porque «no se encontró» no se parece a un error.** La contramedida no es
+ajustar el patrón: es **conservar una fixtura de regresión por cada dirección** y **no permitir que un
+reconocedor estrechado sea el único camino a una familia.**

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -12,6 +12,51 @@ updated: 2026-12-28
 > ciclo tienen contenido distinto.
 
 
+
+## 2026-12-29 — pasada 97: **los cinco locus nuevos resolvieron 0 de 60 y los dos heredados 50 de 50** — el «séptimo paso» que la 96 nominó añade cero cobertura sobre el sustrato que esta KB más cita
+
+> Barrido de **siete locus** sobre **104 repositorios** con **1.596 sondas de red**
+> (`compose/pasada97_lector_mapa.py`). Denominadores sellados antes de medir: `97-M1` 1.699 enumerados ·
+> `97-M2` 60 sorteados · `97-M3` 60 existen · `97-M4` **50 resolvieron** · `97-M5` 2 con más de una licencia.
+
+| locus | resolvió sobre `97-M3` = 60 | |
+|---|---|---|
+| 1 — fichero de concesión en la raíz | **50** | heredado |
+| 2 — manifiesto del ecosistema | **22** | heredado (`96-D4`) |
+| 3 — `REUSE.toml` | **0** | **nuevo** |
+| 4 — `.reuse/dep5` | **0** | **nuevo** |
+| 5 — `LICENSES/<SPDX>.txt` | **0** | **nuevo** |
+| 6 — subpaquete con fichero propio | **0** | **nuevo** |
+| 7 — directorio de datos con fichero propio | **0** | **nuevo** |
+
+⇒ **`97-P2` REFUTADA.** 🔴 **Y el sello ya había medido el mecanismo antes de empezar:** en los 6.966.380 B del
+corpus, **fuera** de la ventana de procedencia de la 96, `REUSE.toml` pega **39** veces, `LICENSES/` **36** y
+`.reuse/dep5` **13**. **El canal estaba nombrado, tabulado y medido desde la 96; lo que no estaba era en el
+instrumento.** Es `96-D4` por segunda vez, y la lección es la misma: **con 7 MB y veintiún pasadas de
+vocabulario propio, «añádase el canal X» casi siempre quiere decir «impleméntese la receta X que ya está
+escrita».**
+
+### 🥇 El control positivo, y por qué el 0 de 60 es una medida y no un instrumento roto
+
+[public-transport/transitous](https://github.com/public-transport/transitous) (**794★**, push de hoy) devuelve
+**7 licencias en 12 rutas** vía `REUSE.toml` + `LICENSES/`: `feeds/**.json` y `website/data/*.json` en
+**CC0-1.0**, y siete ficheros en `LICENSES/`. ✅ **El parser lee REUSE.** 🔴 **REUSE es REAL y es RARO: 2 de 104
+repositorios del sustrato lo usan.**
+
+### 🥇 Repos nuevos publicados esta pasada — los que el mapa resolvió y el escalar no habría visto
+
+| Repo | Licencia (leída, por ruta) | ★ | Último push | Por qué importa |
+|------|---------------------------|---|-------------|-----------------|
+| [jpatokal/openflights](https://github.com/jpatokal/openflights) | **código AGPL-3.0** (`LICENSE`) · 🥇 **datos ODbL-1.0** (`data/LICENSE`) | **1.693** | 2026-12-03 | Aeropuertos, aerolíneas y rutas. **El único caso del sustrato donde el dato es más permisivo que el código** — y la API publica `AGPL-3.0` a secas, escondiendo la mitad usable |
+| [gtfs-zone/gtfs-zone-feed-list](https://github.com/gtfs-zone/gtfs-zone-feed-list) | **AGPL-3.0-or-later** el código vía `REUSE.toml`; **CC-BY-4.0 declarada en `LICENSES/` y SIN RUTA** | 1 | 2026-12-28 | Segundo usuario de REUSE del sustrato. Su `REUSE.toml` dice literal que `data/` *«keeps each source catalog's license»* ⇒ **el mapa apunta FUERA del repositorio** |
+| [jmrplens/phonometry](https://github.com/jmrplens/phonometry) | **`MIT AND LicenseRef-EASA-ANP`** (`pyproject.toml`) + **MIT** (`LICENSE`) | 148 | 2026-12-29 | Ruido aeroportuario con el modelo ANP de EASA. **Conjunción, no disyunción: las dos aplican**, y `LicenseRef-` no es un identificador SPDX registrado |
+| 🔴 [datex2-tools/datex2-xml2json](https://github.com/datex2-tools/datex2-xml2json) | 🔴 **CONTRADICCIÓN: `LICENSE.md` = OSL-2.1 · `pyproject.toml` = EUPL-1.2** | 3 | 2026-12-19 | DATEX II a JSON. **No es un mapa de rutas: es un defecto del repositorio**, y las dos son copyleft de familias distintas. **No incorporar sin preguntar al autor cuál rige** |
+| [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | 🥇 **CC-BY-3.0** (corregido: estaba como «ilegible») | **933** | 2026-12-17 | **La especificación GBFS.** La API dice `NOASSERTION`; el fichero dice `Creative Commons Legal Code / Attribution 3.0 Unported` en dos líneas |
+| [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | 🥇 **GPL-3.0-or-later** (corregido: estaba como «ilegible») | 17 | 2025-12-29 | IWXXM desde TAC meteorológico. **El `-or-later` sólo vive en el AVISO; el título de una GPL nunca lo dice** |
+
+🔴 **`gbfs` llevaba publicada como «fichero sin concesión legible» siendo CC-BY-3.0, que es incorporable con
+atribución.** Es una especificación de 933★ de la que cuelga medio plano de movilidad de esta KB, y **la
+clasificación errónea iba en la dirección que hace descartar algo usable.**
 
 ## 2026-12-29 — pasada 96: **el espejo del censo mundial no es un canal con una tasa: es una FUNCIÓN ESCALÓN en el id del feed** — 0 % de fallo por debajo de `mdb_source_id 2600`, **97,9 % a partir de 3200**
 

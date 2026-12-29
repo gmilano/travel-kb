@@ -1,0 +1,509 @@
+{
+ "reuse-tool": {
+  "total_count": 5357,
+  "pagina": 30,
+  "fuerte": [],
+  "debil": [],
+  "detalle": {
+   "FUERTE": [],
+   "DEBIL": [],
+   "NO": [
+    [
+     "roboflow/supervision",
+     52350,
+     "MIT",
+     "2026-12-29",
+     "",
+     "We write your reusable computer vision tools. 💜"
+    ],
+    [
+     "FireRedTeam/FireRed-OpenStoryline",
+     3868,
+     "Apache-2.0",
+     "2026-07-31",
+     "",
+     "FireRed-OpenStoryline is an AI video editing agent that transforms manual editing into int"
+    ],
+    [
+     "aolofsson/awesome-opensource-hardware",
+     2480,
+     "MIT",
+     "2026-03-02",
+     "",
+     "List of awesome open source hardware tools, generators, and reusable designs"
+    ],
+    [
+     "BetaStreetOmnis/xhs_ai_publisher",
+     2107,
+     "Apache-2.0",
+     "2026-12-28",
+     "",
+     "AI-powered Xiaohongshu/Rednote content creation and publishing tool with PyQt desktop UI, "
+    ],
+    [
+     "reacher-z/Awesome-CUA",
+     1676,
+     "NOASSERTION",
+     "2026-12-26",
+     "",
+     "Open, source-backed catalog of computer-use agents: reviewed papers, GUI models, datasets,"
+    ],
+    [
+     "Unity-Technologies/skills",
+     1446,
+     "NOASSERTION",
+     "2026-12-19",
+     "",
+     "A collection of reusable skills for AI coding agents — prompts, slash commands, and tools "
+    ],
+    [
+     "0xranx/OpenContext",
+     1312,
+     "MIT",
+     "2026-06-16",
+     "",
+     "A personal context store for AI agents and assistants—reuse your existing coding agent CLI"
+    ],
+    [
+     "felangel/mason",
+     1139,
+     null,
+     "2026-12-14",
+     "",
+     "Tools which allow developers to create and consume reusable templates called bricks."
+    ],
+    [
+     "pdepend/pdepend",
+     965,
+     "BSD-3-Clause",
+     "2026-12-14",
+     "",
+     "PHP_Depend is an adaptation of the established Java development tool JDepend. This tool sh"
+    ],
+    [
+     "djangopackages/djangopackages",
+     959,
+     "NOASSERTION",
+     "2026-12-26",
+     "",
+     "Django Packages is a directory of reusable apps, sites, tools, and more for your Django pr"
+    ],
+    [
+     "barthr/redo",
+     882,
+     "MIT",
+     "2023-04-12",
+     "",
+     "Redo is the ultimate tool to create reusable functions from your history in an interactive"
+    ],
+    [
+     "rajucs/shiporix-ai-engineering-toolkit",
+     759,
+     "MIT",
+     "2026-12-26",
+     "",
+     "Shiporix: an open-source AI engineering toolkit with verified AI coding tool data, reusabl"
+    ],
+    [
+     "fsfe/reuse-tool",
+     603,
+     null,
+     "2026-11-28",
+     "",
+     "This is a mirror of https://codeberg.org/fsfe/reuse-tool"
+    ],
+    [
+     "StefanSchippers/xschem",
+     533,
+     "NOASSERTION",
+     "2026-12-28",
+     "",
+     "A schematic editor for VLSI/Asic/Analog custom designs, netlist backends for VHDL, Spice a"
+    ],
+    [
+     "RazorGenerator/RazorGenerator",
+     527,
+     "Apache-2.0",
+     "2024-10-17",
+     "",
+     "A Custom Tool for Visual Studio that allows processing Razor files at design time instead "
+    ],
+    [
+     "jfahrenkrug/StoryboardLint",
+     498,
+     "MIT",
+     "2015-01-20",
+     "",
+     "A lint tool for UIStoryboard to find wrong classes and wrong storyboard/segue/reuse identi"
+    ],
+    [
+     "L3iborisov07/goose-ai",
+     468,
+     "NOASSERTION",
+     "2026-12-28",
+     "",
+     "Goose AI provides a local agent for Windows developers, pairing extensible MCP tooling wit"
+    ],
+    [
+     "microsoft/vscode-markdown-languageservice",
+     440,
+     "MIT",
+     "2026-12-28",
+     "",
+     "The language service that powers VS Code's Markdown support, extracted so that it can be r"
+    ],
+    [
+     "swmitra/html-designer",
+     440,
+     "NOASSERTION",
+     "2017-02-16",
+     "",
+     "*NOW WITH RESPONSIVE DESIGN TOOLS AND FLUID GRID* An extension for popular opensource edit"
+    ],
+    [
+     "voxmedia/autotune",
+     409,
+     "BSD-3-Clause",
+     "2024-04-22",
+     "",
+     "Platform for reusable news tools"
+    ],
+    [
+     "tnt-wolve/ch3r0",
+     341,
+     "MIT",
+     "2020-07-25",
+     "",
+     "Hackingtool Menu 🧰 AnonSurf Information Gathering Password Attack Wireless Attack SQL Inje"
+    ],
+    [
+     "googlecreativelab/agent-skills",
+     335,
+     "Apache-2.0",
+     "2026-12-14",
+     "",
+     "A collection of reusable AI agent skills, workflows, and creative tooling developed by Goo"
+    ],
+    [
+     "Narwhal-Lab/MagicSkills",
+     328,
+     "MIT",
+     "2026-04-08",
+     "",
+     "MagicSkills：Stop copying skills between agents. MagicSkills turns scattered SKILL.md folde"
+    ],
+    [
+     "JasperSui/fastapi-injectable",
+     298,
+     "MIT",
+     "2026-12-01",
+     "",
+     "A seamless solution for using FastAPI's dependency injection system outside of route handl"
+    ],
+    [
+     "Sfedfcv/redesigned-pancake",
+     291,
+     null,
+     "2021-05-16",
+     "",
+     "Skip to content github / docs Code Issues 80 Pull requests 35 Discussions Actions Projects"
+    ],
+    [
+     "aws-samples/sample-well-architected-skills-and-steering",
+     287,
+     "MIT-0",
+     "2026-10-26",
+     "",
+     "Reusable skills and steering that teach AI coding agents how to apply the AWS Well-Archite"
+    ],
+    [
+     "logannye/rosalind",
+     282,
+     "Apache-2.0",
+     "2026-12-13",
+     "",
+     "Reusable genomic evidence for research and analysis tools: exact read evidence, portable d"
+    ],
+    [
+     "thucydides-webtests/thucydides",
+     258,
+     "NOASSERTION",
+     "2022-12-16",
+     "",
+     "Thucydides is a tool that lets you use WebDriver-based unit or BDD tests to write more fle"
+    ],
+    [
+     "1105216375-alt/resimind",
+     256,
+     "MIT",
+     "2026-10-15",
+     "",
+     "Neuro-symbolic agents with verified memory. MCP math tools, an algebra repair Skill, and a"
+    ],
+    [
+     "jmagly/aiwg",
+     240,
+     "MIT",
+     "2026-12-26",
+     "",
+     "Reusable project context and specialist workflows for the AI tools you already use. Agents"
+    ]
+   ]
+  }
+ },
+ "reuse": {
+  "total_count": 135688,
+  "pagina": 30,
+  "fuerte": [
+   "transitive-bullshit/create-react-library"
+  ],
+  "debil": [],
+  "detalle": {
+   "FUERTE": [
+    [
+     "transitive-bullshit/create-react-library",
+     4742,
+     null,
+     "2023-04-04",
+     "slug contiene `transit` (subcadena)",
+     "CLI for creating reusable react libraries."
+    ]
+   ],
+   "DEBIL": [],
+   "NO": [
+    [
+     "sickn33/agentic-awesome-skills",
+     55754,
+     "MIT",
+     "2026-12-29",
+     "",
+     "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core ad"
+    ],
+    [
+     "roboflow/supervision",
+     52350,
+     "MIT",
+     "2026-12-29",
+     "",
+     "We write your reusable computer vision tools. 💜"
+    ],
+    [
+     "llvm/llvm-project",
+     42023,
+     "NOASSERTION",
+     "2026-12-29",
+     "",
+     "The LLVM Project is a collection of modular and reusable compiler and toolchain technologi"
+    ],
+    [
+     "TencentCloud/TencentDB-Agent-Memory",
+     31728,
+     "NOASSERTION",
+     "2026-12-28",
+     "",
+     "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, d"
+    ],
+    [
+     "titanwings/distilly",
+     27514,
+     "MIT",
+     "2026-10-13",
+     "",
+     "Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Coll"
+    ],
+    [
+     "slopus/happy",
+     25225,
+     "MIT",
+     "2026-12-29",
+     "",
+     "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions"
+    ],
+    [
+     "microsoft/SkillOpt",
+     20378,
+     "MIT",
+     "2026-12-28",
+     "",
+     "SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen"
+    ],
+    [
+     "teambit/bit",
+     18504,
+     "NOASSERTION",
+     "2026-12-28",
+     "",
+     "AI-powered development workspaces with reusable components, architectural clarity and zero"
+    ],
+    [
+     "dair-ai/ml-visuals",
+     17474,
+     "MIT",
+     "2023-02-13",
+     "",
+     "🎨 ML Visuals contains figures and templates which you can reuse and customize to improve y"
+    ],
+    [
+     "MemTensor/MemOS",
+     12721,
+     "Apache-2.0",
+     "2026-12-28",
+     "",
+     "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, an"
+    ],
+    [
+     "facebookresearch/pytorch3d",
+     10028,
+     "NOASSERTION",
+     "2026-12-23",
+     "",
+     "PyTorch3D is FAIR's library of reusable components for deep learning with 3D data"
+    ],
+    [
+     "c3js/c3",
+     9350,
+     "MIT",
+     "2026-12-21",
+     "",
+     ":bar_chart: A D3-based reusable chart library"
+    ],
+    [
+     "rockbenben/ChatGPT-Shortcut",
+     9084,
+     "MIT",
+     "2026-12-28",
+     "",
+     "Stop writing prompts from scratch — find, customize and reuse prompts for ChatGPT, Claude,"
+    ],
+    [
+     "meta/buck",
+     8529,
+     "Apache-2.0",
+     "2023-10-25",
+     "",
+     "A fast build system that encourages the creation of small, reusable modules over a variety"
+    ],
+    [
+     "Hacker0x01/react-datepicker",
+     8386,
+     "MIT",
+     "2026-04-02",
+     "",
+     "A simple and reusable datepicker component for React"
+    ],
+    [
+     "ChristianLempa/boilerplates",
+     8031,
+     "MIT",
+     "2026-08-31",
+     "",
+     "Create reusable templates and turn them into configurable workloads for homelabs and self-"
+    ],
+    [
+     "bvaughn/react-error-boundary",
+     7999,
+     "MIT",
+     "2026-12-27",
+     "",
+     "Simple reusable React error boundary component"
+    ],
+    [
+     "novus/nvd3",
+     7223,
+     "NOASSERTION",
+     "2023-09-15",
+     "",
+     "A reusable charting library written in d3.js"
+    ],
+    [
+     "jwilber/roughViz",
+     7180,
+     "MIT",
+     "2024-04-26",
+     "",
+     "Reusable JavaScript library for creating sketchy/hand-drawn styled charts in the browser."
+    ],
+    [
+     "microsoft/skill-recorder",
+     6060,
+     "MIT",
+     "2026-11-25",
+     "",
+     "Desktop app that records your on-screen work session and uses the GitHub Copilot SDK to re"
+    ],
+    [
+     "duke-git/lancet",
+     5305,
+     "MIT",
+     "2026-12-28",
+     "",
+     "A comprehensive, efficient, and reusable util function library of Go."
+    ],
+    [
+     "NVIDIA/SkillEvaluator",
+     5192,
+     "Apache-2.0",
+     "2026-12-28",
+     "",
+     "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, securi"
+    ],
+    [
+     "atopile/atopile",
+     4313,
+     "MIT",
+     "2026-10-14",
+     "",
+     "Design circuit boards with code! ✨ Get software-like design reuse 🚀, validation, version c"
+    ],
+    [
+     "aimod-cc/Agent2API",
+     4209,
+     "AGPL-3.0",
+     "2026-12-27",
+     "",
+     "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 5"
+    ],
+    [
+     "dromara/liteflow",
+     3932,
+     "Apache-2.0",
+     "2026-11-07",
+     "",
+     "Lightweight, fast, stable, programmable component-based rule engine — where AI Agents orch"
+    ],
+    [
+     "FireRedTeam/FireRed-OpenStoryline",
+     3868,
+     "Apache-2.0",
+     "2026-07-31",
+     "",
+     "FireRed-OpenStoryline is an AI video editing agent that transforms manual editing into int"
+    ],
+    [
+     "ViewComponent/view_component",
+     3567,
+     "MIT",
+     "2026-12-26",
+     "",
+     "A framework for building reusable, testable & encapsulated view components in Ruby on Rail"
+    ],
+    [
+     "tensorflow/hub",
+     3528,
+     "Apache-2.0",
+     "2025-01-17",
+     "",
+     "A library for transfer learning by reusing parts of TensorFlow models."
+    ],
+    [
+     "chanakaudaya/solution-architecture-patterns",
+     3486,
+     "CC-BY-4.0",
+     "2023-04-17",
+     "",
+     "Reusable, vendor-neutral, industry-specific, vendor-specific solution architecture pattern"
+    ]
+   ]
+  }
+ }
+}

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -3890,6 +3890,34 @@ del mundo» es la plantilla CSV de una empresa, en blanco.**
   NO está en el feed**: está en el contrato con la consultora. **Esa es la pregunta que hay que
   hacer en la primera reunión**, y esta pasada la convierte en una pregunta con respuesta
   medida en vez de una sospecha.
+
+### Añadido pasada 97 (2026-12-29) — **la región donde el agente ya reserva y la cuota sigue por debajo del 2 %**
+
+**Lo medido por las fuentes de esta pasada** (consulta regional obligada; **prensa, cero repositorios**):
+
+| qué | cifra | fuente |
+|---|---|---|
+| reservas referidas por AI sobre el volumen de los mayores actores | **< 1–2 %** | Skift |
+| uso de AI generativa en planificación, 2023 → 2025 | **se triplicó**, liderado por millennials | Deloitte, *Travel outlook 2026* |
+| reserva hotelera **agentic** de Google | **en pruebas en vivo en EE. UU. desde agosto de 2026** | Skift |
+| previsión de billetes aéreos reservados por agentes a dos años | **15–50 %** | The Phocuswright Conference 2026 |
+| marco federal de AI | **recomendaciones legislativas de la Casa Blanca, marzo de 2026** — empuja hacia **un estándar federal único** | — |
+
+🔑 **La tenaza que define la región: la capacidad agentic ya está desplegada (Google reservando en vivo) y la
+conversión sigue por debajo del 2 %.** Es la misma forma que esta KB lleva registrando desde la primera pasada
+—*el viajero planifica con AI y no compra con AI*— **pero ahora el límite ya no es la capacidad.**
+
+📌 **Lo accionable para un engagement en esta región:**
+- 🔴 **El estándar federal único es una oportunidad de arquitectura y un riesgo de cronograma.** Un diseño
+  multi-jurisdicción construido para la UE **no se amortiza aquí**; uno construido sólo para EE. UU. **no viaja**.
+- **Es la región con el comprador más maduro para el tramo que esta KB tiene mejor medido**: datos de
+  aeropuertos y rutas. 🥇 **Y esta pasada le quita un bloqueo:**
+  [jpatokal/openflights](https://github.com/jpatokal/openflights) (1.693★) **tiene los DATOS en ODbL-1.0 aunque
+  su código sea AGPL-3.0**, y la API de GitHub publica sólo `AGPL-3.0`. **Un equipo que filtró por la API lo
+  descartó sin motivo.**
+- 🔴 **Hueco declarado:** la consulta regional **no devolvió ni un repositorio**, decimocuarta pasada
+  consecutiva. **Lo que hay aquí es prensa de conferencia.** El sustrato de código de esta región ya está en
+  `repos/foundations.md` y **no se renueva por esta vía.**
 
 ### EMEA
 
@@ -8030,6 +8058,38 @@ la norma GTFS pensó para la atribución **se usa una vez en ciento nueve**.
 - 🔴 **La fragmentación de 54 países es la razón por la que la diligencia por fuente es cara
   aquí**, y ninguno de los dos mecanismos normativos la abarata todavía.
 
+### Añadido pasada 97 (2026-12-29) — **más de la mitad de los viajeros ya usa AI, y el AI Act entra en aplicación plena mientras el permiso de los datos sigue sin leerse**
+
+**Lo medido por las fuentes de esta pasada** (consulta regional obligada; **prensa, cero repositorios**):
+
+| qué | cifra | fuente |
+|---|---|---|
+| viajeros EMEA que ya usaron AI para planificar o investigar | **> 50 %** (11 mercados, **22.000+** adultos) | Marriott Bonvoy, *Ticket to Travel 2026* |
+| de 18–24 años que la usan «todo el tiempo» | **> 70 %** | ídem |
+| de 55–64 años | **29 %**, desde **18 %** en 2024 | ídem |
+| barreras citadas por hoteleros | privacidad/seguridad **46 %** · coste **42 %** · integración con sistemas heredados **40 %** | ídem |
+| financiación de startups de AI de viaje en Europa, 9M 2026 | **158 M USD** — **> 20 %** del capital riesgo europeo revelado del año | Skift (Crunchbase/HumanX) |
+| regulación | **EU AI Act camino de aplicación plena** | — |
+
+🔑 **La barrera número 3 que declaran los hoteleros —integración con sistemas heredados, 40 %— es exactamente
+donde vive el trabajo de un estudio**, y es la única de las tres que no se resuelve con política de empresa.
+
+📌 **Lo accionable:**
+- 🥇 **La región sigue siendo donde el PR corto rinde más, y esta pasada cambia cuál es.** Ya no es «adóptese
+  `licenses.txt`» (medido a 0) ni «léase `feed_license`» (medido vacío): es **«escríbase un `REUSE.toml` que
+  anote `data/`»**. Medido: **de 104 repositorios del sustrato, 2 usan REUSE**, y el mejor ejemplar es europeo
+  —[public-transport/transitous](https://github.com/public-transport/transitous), 794★, datos **CC0-1.0** y
+  código **AGPL-3.0-or-later**—. **Es un fichero de 321 B y resuelve la pregunta que el AI Act y la diligencia
+  de datos van a hacer igualmente.**
+- 🔴 **Y el contraejemplo también es europeo:**
+  [datex2-tools/datex2-xml2json](https://github.com/datex2-tools/datex2-xml2json) declara **OSL-2.1** en
+  `LICENSE.md` y **EUPL-1.2** en `pyproject.toml`. **Dos copyleft de familias distintas sobre el mismo
+  artefacto: no hay elección segura y no se incorpora sin preguntar al autor.**
+  [DATEX-II-EU/Extensions](https://github.com/DATEX-II-EU/Extensions) —el estándar vial europeo— **no concede
+  nada en 34 rutas.**
+- 🔴 **Hueco declarado:** la fragmentación de 54 países sigue haciendo cara la diligencia por fuente, y
+  **ninguno de los dos mecanismos normativos la abarata todavía.**
+
 ### APAC
 
 #### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
@@ -11748,6 +11808,36 @@ mecanismo refutado**.
 este censo.** Con `E1 = 93` y `E5 = 21`, cualquier tasa regional que se publique aquí está por
 debajo del umbral que esta KB lleva cuatro pasadas respetando. **Lo que sí se sostiene es el
 sustrato: 93 feeds con su geografía y su canal medidos.**
+
+### Añadido pasada 97 (2026-12-29) — **la región con la adopción empresarial más alta del mundo, y el único acto regulatorio DURO del año**
+
+**Lo medido por las fuentes de esta pasada** (consulta regional obligada; **prensa, cero repositorios**):
+
+| qué | cifra | fuente |
+|---|---|---|
+| empresas de viaje APAC que **ya** usan AI | **79 %** · **97 %** planea usarla | Expedia, *Future of APAC Travel 2026* |
+| viajeros APAC que usan AI al planificar o en viaje | **64 %** | Booking.com |
+| ídem, otras lecturas | **39 %** (Phocuswright) · **~63 %** «probable en el próximo viaje» (Agoda 2026) | Web in Travel |
+| adopción por país | **China 81 % · Arabia Saudí 76 % · India 71 % · EAU 64 %** | Simon-Kucher |
+| 🔴 **regulación — el único acto DURO de 2026** | **multa de 763 M USD a Trip.com Group** por infracciones antimonopolio del regulador chino | PhocusWire, 2026-07-27 |
+| volumen de pedidos asistidos por AI de TripGenie | **+~400 % interanual** | Trip.com, marzo de 2026 |
+
+🔑 **Y la inversión que importa para un estudio: APAC es la única región donde la brecha entre adopción
+EMPRESARIAL (79 %) y adopción del VIAJERO (64 %) va en este sentido.** En todas las demás el viajero va por
+delante de la empresa. **Aquí el comprador ya compró.**
+
+🔴 **El acto regulatorio del año en todo el vertical mundial no es una ley de AI: es una multa de competencia.**
+763 M USD a la mayor OTA de la región. **Para un engagement eso cambia la pregunta de la primera reunión:**
+no «¿cumple el modelo?» sino **«¿el agente favorece inventario propio, y se puede demostrar que no?»**.
+
+📌 **Lo accionable:**
+- **El canal agentic de la región tiene puerta de entrada declarada:** Fliggy publicó su skill `flyai` para que
+  un desarrollador añada reserva a un agente. 🔴 **Y la pieza open source asociada sigue sin conceder nada:**
+  [yealexchen/flyai](https://github.com/yealexchen/flyai), **medido hoy, decimoctava vez: no se encontró
+  concesión en 34 rutas**, mientras los agregadores siguen publicándolo como MIT. **No se importa.**
+- 🔴 **Hueco declarado, y es el mismo de cuatro pasadas:** no hay reglas de AI **específicas de APAC** en las
+  fuentes alcanzables desde este entorno, sólo casos de aplicación. **Se declara el hueco; no se rellena con la
+  extrapolación del AI Act, que es de otra jurisdicción.**
 
 ### LATAM
 
@@ -15767,6 +15857,45 @@ arregla: **este censo no contiene suficiente LATAM para sostener ninguna tasa.**
   que no reconozca `PROPIETARIO` ni `TODOS LOS DERECHOS RESERVADOS` **sesga LATAM hacia
   «desconocido», y ese sesgo PARECE un fallo de descarga.** Esta pasada lo añadió **a su propio
   lector** (`GPL-es/pt`, `PROPIETARIO`, `Todos os direitos reservados`) — **sólo al de `travel`.**
+
+### Añadido pasada 97 (2026-12-29) — **la región que lidera el mundo en FAMILIARIDAD con la AI y no aparece en el plano de licencias de esta pasada**
+
+**Lo medido por las fuentes de esta pasada** (consulta regional obligada; **prensa, cero repositorios**):
+
+| qué | cifra | fuente |
+|---|---|---|
+| 🥇 **familiaridad con la AI: LATAM lidera el mundo** | **89 %** dice saber cómo funciona | Booking.com (patrocinado), vía Statista |
+| mercado de AI en turismo de LATAM | **93,7 M USD (2024) → 372,6 M USD (2029)**, CAGR **25,9 %** | MarketsandMarkets — ⚠️ **[sin verificar]**, previsión de proveedor |
+| 🥇 **primer asistente conversacional oficial de un Estado sudamericano** | **Peru.travel**, abril de 2026, MINCETUR + PROMPERÚ | — |
+| Chile | app de viaje con asistente AI y geolocalización, septiembre de 2026 | ⚠️ **[sin verificar]**: una sola fuente, no confirmada |
+| contexto | **~la mitad** del récord de reservas brutas de 2025 vino del **tipo de cambio**, no de más viajeros | Phocuswright |
+| fricción | LATAM entre las regiones con **mayor preocupación por fraude en pagos** | — |
+
+🔑 **La inversión que esta pasada añade a la lectura de la región: LATAM lidera en FAMILIARIDAD declarada (89 %)
+y su mercado medido es de 93,7 M USD.** Saber cómo funciona una tecnología **no es comprarla**, y la distancia
+entre las dos cifras es el tamaño real de la oportunidad **y del riesgo de sobreprometer**.
+
+🔴 **HUECO DECLARADO, Y ES EL PRINCIPAL DE ESTA PASADA PARA LA REGIÓN:** el plano del mapa de licencias **NO
+TIENE ATRIBUCIÓN REGIONAL** —un `REUSE.toml` no trae código de país— **y el sobre lo selló así ANTES de medir**
+(obligación 59: no se sella un orden regional sobre un plano sin atribución regional). **Por eso esta pasada no
+puede decir nada sobre cómo licencia LATAM, y no lo dice.** 🔴 **Es la primera pasada desde la 86 que se cierra
+sin corte regional del plano principal, y se declara en vez de repartirse a ojo.**
+
+📌 **Lo accionable, heredado y todavía abierto:**
+- 🔴 **La nominación 7 de la pasada 96 —buscar OTRO artefacto para LATAM, un censo regional o un agregador
+  nacional brasileño o mexicano— NO se tocó esta pasada.** El censo mundial de movilidad tiene **31 feeds LATAM
+  en todo el mundo** contra 968 de North America: **no es un hueco de medición, es un hueco de población**, y
+  sigue siéndolo. **Se declara sin excusa nueva.**
+- 🥇 **Lo único del sustrato de esta pasada con raíz LATAM sigue siendo el plano fiscal**
+  ([wmixvideo/nfe](https://github.com/wmixvideo/nfe), **Apache-2.0**, push reciente), y esta pasada lo
+  reconfirma: su `pom.xml` dice `Apache License, Version 2.0` y su `LICENSE` dice `Apache-2.0` — **la misma
+  licencia escrita dos veces, no dos licencias** (`97-D4`). **Permisivo y usable, sin letra pequeña.**
+- 🔴 [LAX0509/prospeccion-datos-abiertos](https://github.com/LAX0509/prospeccion-datos-abiertos) y
+  [JEYFAR/datos-abiertos-rnt-mvc](https://github.com/JEYFAR/datos-abiertos-rnt-mvc) siguen en el sustrato; el
+  primero **no concede nada en 34 rutas**. ⚠️ **Y la deuda de `retail` muerde justo aquí, décima pasada de
+  flota: un lector que no reconozca `PROPIETARIO` ni `TODOS LOS DERECHOS RESERVADOS` sesga LATAM hacia
+  «desconocido», y ese sesgo PARECE un fallo de descarga.** `travel` lo tiene arreglado en su propio lector; la
+  flota no.
 
 ## Posicionamiento Globant
 
@@ -21191,3 +21320,92 @@ el aviso ha acertado NUEVE veces, y esta pasada además midió el PATRÓN del de
 inserción regional de la pasada anterior, no las escrituras de EOF, que quedan por debajo de
 las cinco.**
 
+
+## Market size — addendum de la pasada 97 (el PERMISO, no la demanda)
+
+🔴 **Este addendum NO trae una cifra de mercado nueva.** Lo que mide es el **sustrato de permiso** sobre el que
+un estudio construye, y se publica con sus denominadores pegados porque la obligación 112 lo exige:
+
+| id | denominador | cifra |
+|---|---|---|
+| `97-M1` | slugs de GitHub **enumerados** en los 8 ficheros de contenido | **1.699** |
+| `97-M2` | slugs **sorteados** (regla sellada: ≥4 citas, tope 60) | **60** |
+| `97-M3` | slugs que **existen** (`git ls-remote --symref` resuelve) | **60 — 100,0 %** |
+| `97-M4` | slugs donde **al menos un locus resolvió** una licencia | **50 — 83,3 % de `97-M3`** |
+| `97-M5` | slugs con **más de una licencia distinta** | **2 — 4,00 % de `97-M4`**, y **0 tras corregir los errores de tipo** |
+
+**Familias leídas en el estrato** (sobre `97-M4` = 50): **MIT 21 · Apache-2.0 15 · EUPL-1.2 4 · CC0-1.0 3 ·
+Unlicense 1 · BSD-2 1 · OSL-3.0 1 · AGPL-3.0 1 · Elastic-2.0 1 · PROPIETARIA 1**.
+🔑 **Lectura para una reunión de cliente: 36 de `97-M4` = 50, el 72 %, de lo que esta KB más cita es MIT
+o Apache-2.0** (MIT 21 + Apache-2.0 15). El sustrato
+que un estudio puede cerrar en producto es la mayoría — **pero `97-M4`/`97-M3` = 83,3 % significa que 1 de cada
+6 repositorios citados no concede nada por escrito en 34 rutas**, y ése es el número que hay que llevar a la
+conversación de diligencia.
+
+## Huecos declarados de la pasada 97
+
+🔴 **(1) EL PLANO PRINCIPAL NO TIENE ATRIBUCIÓN REGIONAL, Y SE SELLÓ ASÍ ANTES DE MEDIR.** Un `REUSE.toml` no
+trae código de país. Por obligación 59 —*no se sella un orden regional sobre un plano sin atribución
+regional*— **esta pasada no publica ningún corte regional del mapa de licencias.** Es **la primera pasada desde
+la 86** que se cierra sin corte regional del plano principal. **Se declara en vez de repartirse a ojo.**
+🔴 **(2) `LICENSES/` NO SE PUEDE LISTAR** (`gh api .../contents/` es 403 para repositorios ajenos a la sesión):
+se sondearon **12 nombres SPDX uno a uno** y lo obtenido es un **SUELO, no un inventario**.
+🔴 **(3) LAS OCHO CONSULTAS DEVOLVIERON CERO REPOSITORIOS NUEVOS**, las cuatro regionales por decimocuarta vez y
+las cuatro globales **por primera vez**.
+🔴 **(4) LA NOMINACIÓN 7 DE LA 96 —OTRO ARTEFACTO PARA LATAM— NO SE TOCÓ.** Sigue abierta, sin excusa nueva.
+⚠️ **(5) Cifras marcadas [sin verificar] y no promovidas a dato:** el mercado LATAM de AI en turismo
+(MarketsandMarkets) y la app chilena con asistente AI (fuente única).
+
+## Pasada 97 (2026-12-29) — lectura cruzada de regiones
+
+| región | titular de esta pasada |
+|---|---|
+| North America | 🥇 **el agente YA reserva (Google en vivo desde agosto de 2026, Skift) y la conversión sigue < 2 %** (Skift); el límite dejó de ser la capacidad. Estándar federal único en camino |
+| EMEA | 🥇 **> 50 % de viajeros ya usan AI** (Marriott Bonvoy) **y 158 M USD de capital en 9 meses** (Skift); 🔴 la barrera que declaran los hoteleros es **integración con sistemas heredados (40 %, Marriott Bonvoy)**, que es trabajo de estudio |
+| APAC | 🥇🥇 **la única región donde la empresa (79 %, Expedia) va por DELANTE del viajero (64 %, Booking.com)**: el comprador ya compró. 🔴 **Y el único acto regulatorio duro del año mundial es una multa de competencia de 763 M USD (PhocusWire), no una ley de AI** |
+| LATAM | 🥇 **lidera el mundo en familiaridad declarada (89 %, Booking.com vía Statista)** con un mercado de **93,7 M USD** (MarketsandMarkets, **[sin verificar]**); 🔴 **el plano de licencias de esta pasada NO la puede medir y se declara** |
+
+🔑 **La lectura cruzada, y es nueva: las cuatro regiones divergen en QUÉ las frena, y ninguna se frena ya por
+capacidad del modelo.** North America se frena en **confianza de conversión**, EMEA en **integración heredada**,
+APAC en **conducta competitiva del agente** y LATAM en **capacidad de compra**. **Un discurso único de estudio
+no sirve para las cuatro, y el eje que las separa no es la madurez: es la naturaleza del bloqueo.**
+
+🔴 **Y el aviso que esta KB lleva nueve pasadas dando se cumplió al revés, lo que CONFIRMA su mecanismo:** las
+cinco fronteras vivas coincidieron **exactamente** con lo que la 96 declaró (**562 · 3894 · 8033 · 11752 ·
+15771**, desfase **+0 · +0 · +0 · +0 · +0**). 🔑 **Primera vez en nueve pasadas.** La causa está medida: **la 96
+declaró sus fronteras MEDIDAS AL CERRAR, después de insertar, mientras la 95 las declaró medidas ANTES de
+escribir.** ⇒ **El desfase nunca fue una propiedad del fichero: era la diferencia entre medir antes o después
+de la propia inserción.** **Quien cierre la 98 debe declararlas DESPUÉS de insertar, como la 96, y entonces el
+desfase volverá a ser 0.**
+
+### 🔧 Higiene de esta pasada
+
+- **Fronteras MEDIDAS TRAS esta inserción** (obligación 85, leídas en el fichero vivo después de escribir, no
+  estimadas): **North America 562 · EMEA 3922 · APAC 8093 · LATAM 11842 · `## Posicionamiento Globant` 15900.**
+  🔴 **El TOTAL se declara aparte y NO se hereda: 21.323 líneas.**
+- **Guarda de idempotencia**: anclada a `### Añadido pasada 97 (2026-12-29) — `, **4 cabeceras propias tras
+  escribir**, y se declaró que la cadena suelta `pasada 97` aparecía **2 veces** antes de tocar un byte — **la
+  guarda NO se ancla a ella** (`93-D7`).
+- **Inserción de abajo hacia arriba**: 39 líneas en LATAM, 30 en APAC, 32 en EMEA, 28 en North America, para que
+  los índices de las de arriba no se muevan.
+
+## Regional-insert pointer — pasada 98
+
+Las cuatro regiones de la pasada 97 están escritas **dentro** del bloque único `## Opportunities by region`,
+una `### Añadido pasada 97 (2026-12-29)` al final de cada `### <Región>`, insertadas **de abajo hacia arriba**
+por `compose/pasada97_insercion_regional.py`, que **mide las cinco fronteras en el fichero vivo antes de
+escribir y aborta si su propia CABECERA ya existe**.
+
+| región | titular |
+|---|---|
+| North America | 🥇 **el agente ya reserva y la conversión sigue < 2 %** (Skift) — el límite dejó de ser la capacidad |
+| EMEA | 🥇 **> 50 % de viajeros · 158 M USD en 9M** (Marriott Bonvoy · Skift); 🔴 la barrera real es integración con sistemas heredados (40 %, ídem) |
+| APAC | 🥇🥇 **la empresa (79 %, Expedia) por delante del viajero (64 %, Booking.com)**; 🔴 multa antimonopolio de **763 M USD** (PhocusWire) |
+| LATAM | 🥇 **89 % de familiaridad** (Booking.com vía Statista), **93,7 M USD de mercado** (MarketsandMarkets); 🔴 **plano principal SIN atribución regional: declarado, no repartido** |
+
+📌 Fronteras **tras** esta inserción: **declaradas MEDIDAS** en la sección de higiene de arriba
+(**562 · 3922 · 8093 · 11842 · 15900**), **no estimadas desde este puntero** (`92-D5`).
+🔴 **El TOTAL se declara aparte y NO se hereda.** **Vuélvanse a medir las cinco de todos modos** — pero esta
+pasada midió **por qué** el aviso acertaba: el desfase era la diferencia entre declarar las fronteras **antes**
+de la propia inserción (la 95) o **después** (la 96). **Declaradas después, el desfase es 0, y así están
+declaradas aquí.**

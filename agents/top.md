@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -6951,3 +6951,140 @@ mismos cuerpos:
 hacia *«AGPL»* (asusta y descarta algo usable **de otra manera**). **El sesgo de un lector de
 licencias casi nunca es simétrico, y conviene saber hacia dónde apunta el propio.**
 
+
+## Pasada 97 (2026-12-29) — 🥇🥇🥇 **la concesión no es un mapa `ruta → licencia`: es un mapa `ruta → EXPRESIÓN`, y sin relación de igualdad siete de cada doce «mapas» son UNA licencia escrita dos veces**
+
+> La pasada 96 nominó, literal: *«el lector de concesión debe devolver un MAPA `ruta → licencia`, NO UN
+> ESCALAR»*. Esta pasada lo implementó (`compose/pasada97_lector_mapa.py`, **siete locus**), lo corrió sobre
+> **104 repositorios** del sustrato con **1.596 sondas de red**, y encontró que **el tipo que la nominación
+> pedía TAMPOCO alcanza**.
+
+### El resultado, con los cinco denominadores pegados
+
+| id | qué cuenta | cifra |
+|---|---|---|
+| `97-M1` | slugs de GitHub **enumerados** en los 8 ficheros de contenido | **1.699** |
+| `97-M2` | slugs **sorteados** por la regla sellada (≥4 citas, tope 60) | **60** |
+| `97-M3` | slugs que **existen** (`git ls-remote --symref` resuelve) | **60 — el 100 %** |
+| `97-M4` | slugs donde **al menos un locus resolvió** una licencia | **50** |
+| `97-M5` | slugs con **más de una licencia distinta** | **2 — el 4,00 % de `97-M4`** |
+
+🔴 **Y NINGUNO DE LOS DOS ES UN MAPA DE RUTAS.** Leídos:
+
+| slug | ruta | valor leído | qué es de verdad |
+|---|---|---|---|
+| [lyestarzalt/x-dispatch](https://github.com/lyestarzalt/x-dispatch) | `<raiz>/LICENSE` | `PROPIETARIA` | la **misma** declaración… |
+| | `<manifiesto>/package.json` | `UNLICENSED` | …**dos veces**: `UNLICENSED` es el marcador de npm para **ausencia de concesión**, no una licencia |
+| [sebastienrousseau/camt053](https://github.com/sebastienrousseau/camt053) | `<raiz>/LICENSE` | `Apache-2.0` | **una** oferta dual… |
+| | `<manifiesto>/pyproject.toml` | `Apache-2.0 OR MIT` | …**no dos rutas**: `OR` es una **EXPRESIÓN SPDX** (el licenciatario elige), no una segunda licencia |
+
+🔑 **⇒ Corregidos los dos errores de tipo, `97-M5` = 0 de 50 en el estrato sellado: NINGÚN repositorio de los
+60 que esta KB más cita licencia por ruta.** La clase salió no vacía **sólo por defectos de mi propio
+instrumento**, y por eso `97-P1(a)` se puntúa **ACIERTO VACUO** y no acierto: es `retail` `89-P1` otra vez
+—una cota que se cumple sin explicar nada— y se escribe así para que nadie la lea como un hallazgo.
+
+### 🔴 Los cinco locus nuevos resolvieron CERO. Los dos heredados resolvieron 50 de 50.
+
+| locus | resolvió sobre `97-M3` = 60 |
+|---|---|
+| 1 — fichero de concesión en la raíz | **50** |
+| 2 — manifiesto del ecosistema | **22** |
+| 3 — `REUSE.toml` | **0** |
+| 4 — `.reuse/dep5` | **0** |
+| 5 — `LICENSES/<SPDX>.txt` | **0** |
+| 6 — subpaquete con fichero propio | **0** |
+| 7 — directorio de datos con fichero propio | **0** |
+
+⇒ **`97-P2` REFUTADA en el estrato sellado.** La nominación mandaba *«añádase REUSE al barrido como SÉPTIMO
+paso, no como nota»*; sobre los 60 repositorios que esta KB más cita, **el séptimo paso añade cero cobertura**.
+🔴 **Y el sello ya había medido por qué podía pasar:** `REUSE.toml` pega **39** veces, `LICENSES/` **36** y
+`.reuse/dep5` **13** en el corpus **fuera** de la ventana de procedencia de la 96 ⇒ **el canal estaba nombrado,
+tabulado y hasta medido; lo que no estaba era en el instrumento.** Es `96-D4` por segunda vez.
+
+### 🥇 CONTROL POSITIVO — y el instrumento NO está roto
+
+Un `0 de 60` sólo significa «REUSE es raro» si el lector sabe leer REUSE. Corrido sobre el candidato que la
+propia nominación nombró:
+
+| slug | ★ | locus | mapa |
+|---|---|---|---|
+| [public-transport/transitous](https://github.com/public-transport/transitous) | 794 | `3-REUSE.toml` + `5-LICENSES/` | **7 licencias en 12 rutas**: `feeds/**.json` y `website/data/*.json` → **CC0-1.0**; `LICENSES/` → MIT · Apache-2.0 · CC0-1.0 · CC-BY-SA-4.0 · GPL-2.0-or-later · GPL-3.0-or-later · AGPL-3.0-or-later |
+
+✅ **El parser funciona.** 🔴 **Y el control destapó `97-D3`, que invalida parcialmente mi propio muestreo:
+`transitous` tiene 5 citas y DEBERÍA haber estado en `97-M2`.** No estuvo porque el tope de 60 cayó **dentro**
+del escalón de 5 citas (64 miembros) y el desempate `sort -k2,2` **no es alfabético: es orden de BYTES,
+sensible a mayúsculas**. Los **44 excluidos son TODOS de inicial minúscula** — una propiedad de cómo el dueño
+tecleó su handle, que no correlaciona con nada sobre licencias y correlaciona con todo sobre ordenación.
+
+### 🥇🥇🥇 La extensión NO SELLADA sobre esos 44 excluidos — donde sí estaba todo
+
+**No puntúa `97-P1`** (el sello dice que el estrato no se cambia tras ver el dato) y **se publica como lo que
+es: exploración fuera del sobre.** De 44: **39 resolvieron · 10 con más de una licencia** (contra 2 de 50
+dentro). Y leídas una a una, **las diez se reparten en SEIS clases que un mapa `ruta → cadena` NO distingue**:
+
+| clase | slugs | por qué importa |
+|---|---|---|
+| 🥇 **(1) mapa de rutas REAL — dato y código separados** | [jpatokal/openflights](https://github.com/jpatokal/openflights) · [public-transport/transitous](https://github.com/public-transport/transitous) | la respuesta a la pregunta del sobre |
+| **(2) licencia declarada y SIN RUTA** | [gtfs-zone/gtfs-zone-feed-list](https://github.com/gtfs-zone/gtfs-zone-feed-list) | `LICENSES/CC-BY-4.0.txt` existe y **ninguna anotación apunta a él** |
+| **(3) CONJUNCIÓN (`AND`) con referencia propia** | [jmrplens/phonometry](https://github.com/jmrplens/phonometry) | `MIT AND LicenseRef-EASA-ANP`: **las dos aplican**, y la segunda no es SPDX |
+| 🔴 **(4) CONTRADICCIÓN entre dos rutas** | [datex2-tools/datex2-xml2json](https://github.com/datex2-tools/datex2-xml2json) | `LICENSE.md` dice **OSL-2.1** y `pyproject.toml` dice **EUPL-1.2**. **No es un mapa: es un defecto del repositorio** |
+| **(5) MISMA licencia, otra GRAFÍA** | [tomtom-international/openlr](https://github.com/tomtom-international/openlr) · [wmixvideo/nfe](https://github.com/wmixvideo/nfe) · [junzis/pyModeS](https://github.com/junzis/pyModeS) · [yenbuilds/flightfabric-desktop](https://github.com/yenbuilds/flightfabric-desktop) | `Apache v2.0` / `Apache License, Version 2.0` / `GNU GPL v3` / `AGPL-3.0-only` — **ruido de cadena, no segunda licencia** |
+| **(6) misma familia, otro IDENTIFICADOR SPDX** | [gtfs-zone/gtfs-zone-feed-list](https://github.com/gtfs-zone/gtfs-zone-feed-list) · [entur/netex-gtfs-converter-java](https://github.com/entur/netex-gtfs-converter-java) | `AGPL-3.0` vs `AGPL-3.0-or-later`; `EUPL-1.2` vs `EUPL-1.2 with modifications` |
+
+🔑 **SIETE de las DOCE «múltiples» de toda la pasada (clases 5 y 6) son una licencia escrita dos veces.**
+⇒ **El tipo correcto no es `ruta → licencia`: es `ruta → EXPRESIÓN SPDX NORMALIZADA`, y el valor necesita una
+RELACIÓN DE IGUALDAD.** Sin ella, cada diferencia de grafía se publica como una segunda licencia y el mapa
+genera exactamente el ruido que vino a eliminar. **La nominación de la 96 diagnosticó un nivel menos de lo que
+hacía falta, y eso sólo se ve implementándola.**
+
+### 🥇🥇🥇 La fila que contesta la pregunta del sobre — y que la API esconde
+
+| Repo | ★ | ruta | licencia leída | `license` de la API |
+|------|---|------|----------------|---------------------|
+| [jpatokal/openflights](https://github.com/jpatokal/openflights) | **1.693** | `<raiz>/LICENSE` (código) | **AGPL-3.0** (`GNU AFFERO GENERAL PUBLIC LICENSE / Version 3, 19 November 2007`, leído) | `AGPL-3.0` |
+| | | **`data/LICENSE`** (datos) | 🥇 **ODbL-1.0** (`ODC Open Database License (ODbL)`, leído) | — **no aparece** |
+
+🔑 **El DATO es más permisivo que el CÓDIGO, y es el eje que el sello midió VIRGEN** (0 menciones fuera de la
+ventana de la 96 en los 6.966.380 B del corpus). **Para un estudio la diferencia es el producto entero:** la
+AGPL-3.0 sobre el código obliga a liberar el SaaS completo; la ODbL-1.0 sobre la base de datos obliga a
+compartir **la base derivada**, no la aplicación. **Un equipo que lea `AGPL-3.0` en la API descarta un dataset
+de 1.693★ de aeropuertos y rutas que sí puede usar en producto cerrado, con atribución y share-alike sobre los
+datos.** 🔴 **La API no miente: está INCOMPLETA, y la incompletitud va en la dirección cara.**
+
+🔴 **`97-P1(b)` se puntúa REFUTADA de todos modos**, porque el sello exigía el caso **dentro** de `97-M5` del
+estrato sellado y allí los dos miembros devolvieron `SIN-RUTA-DE-DATOS` — el caso (iii) que el propio sobre
+anticipó y declaró refutatorio. **Encontrar la respuesta fuera del sobre no la mete dentro.**
+
+### 🔴 Dos correcciones de licencia sobre repositorios YA PUBLICADOS en esta KB
+
+| Repo | ★ | decía | **dice** | causa, leída en los bytes |
+|---|---|---|---|---|
+| [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | **933** | `FICHERO SIN CONCESIÓN LEGIBLE` | 🥇 **CC-BY-3.0** | **el legalcode de Creative Commons NO contiene la cadena contigua `Creative Commons Attribution 3.0`**: su título son DOS líneas (`Creative Commons Legal Code` + `Attribution 3.0 Unported`). La API dice `NOASSERTION` sobre el mismo fichero ⇒ **los dos canales ciegos a la vez** (`97-D5`) |
+| [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | 17 | `FICHERO SIN CONCESIÓN LEGIBLE` | 🥇 **GPL-3.0-or-later** | `LICENSE.md` (711 B) es el **AVISO** GPL, que **no lleva título** con `Version N` pegado; y el lector **paraba en la primera grafía que respondía**, sin llegar a `COPYING` —**dos posiciones más abajo en la misma lista**— que trae la GPL-3.0 íntegra (`97-D6`) |
+
+🔑 **`GIFTs` es el defecto más caro y más irónico de la pasada: el instrumento escrito para demostrar «no pares
+en la primera ruta» tenía un `break` y paraba en la primera ruta.** Y hay un corolario que vale para toda la
+flota: **el `-or-later` SÓLO vive en el AVISO.** El título de una GPL nunca lo dice. Un lector que resuelva la
+familia GNU **sólo por título** —que es el arreglo que la 96 introdujo para curar `96-D7`— **pierde la
+diferencia entre «GPL-3.0 y nada más» y «GPL-3.0 o cualquier versión posterior»**, que es una diferencia de
+permiso real. **Arreglar un defecto estrechando un reconocedor crea el punto ciego simétrico, y van tres
+pasadas seguidas con esa forma** (`95-D1` → `96-D7` → `97-D6`).
+
+### Ocho repositorios SIN concesión en 34 rutas — y dos de ellos son infraestructura citada
+
+🔴 **Obligación 82: esto NO se escribe «no tienen licencia».** Se escribe: *no se encontró fichero de concesión
+en 8 grafías × rama por defecto, ni licencia en 7 manifiestos, ni `REUSE.toml`, ni `.reuse/dep5`, ni
+`LICENSES/`, ni subpaquete, ni directorio de datos — 34 rutas por repositorio.*
+
+[datasets/airport-codes](https://github.com/datasets/airport-codes) · 🔴 [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) · [DATEX-II-EU/Extensions](https://github.com/DATEX-II-EU/Extensions) · [WorldHealthOrganization/WHO-ITB](https://github.com/WorldHealthOrganization/WHO-ITB) · [Jxck-S/FAA-LADD-Archive](https://github.com/Jxck-S/FAA-LADD-Archive) · [shoon94parkk-del/mileway-award-monitor](https://github.com/shoon94parkk-del/mileway-award-monitor) · [yealexchen/flyai](https://github.com/yealexchen/flyai) · [LAX0509/prospeccion-datos-abiertos](https://github.com/LAX0509/prospeccion-datos-abiertos)
+
+📌 **`opentraveldata/opentraveldata` y `datasets/airport-codes` son dos de las fuentes de datos de aeropuertos
+más citadas del vertical y ninguna de las dos concede nada por escrito.** Es la misma forma que esta KB lleva
+registrando desde la pasada 7 sobre OpenTravel: **el vocabulario de la industria existe y no tiene licencia.**
+
+### ⚠️ `yealexchen/flyai`, decimoctava medición: la web vuelve a decir MIT y el repositorio sigue sin conceder
+
+La consulta global `top open source AI agents travel 2026 github MIT` devolvió hoy, otra vez, que `flyai` *«is
+an open-source, AI-powered personal travel assistant… and its repo lists the license as MIT»*. **Medido hoy:
+no se encontró concesión en 34 rutas.** 🔴 **Cuarto locus, cuarta pasada, misma respuesta.** El README no es
+vinculante y el agregador no lo comprueba.

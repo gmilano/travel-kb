@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -13,6 +13,59 @@ updated: 2026-12-28
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
 
+
+## 2026-12-29 — pasada 97: **el `break` del lector de mapas** — el instrumento escrito para demostrar «no pares en la primera ruta» paraba en la primera ruta, y por eso una especificación de 933★ llevaba publicada como «ilegible»
+
+> **Serie de ruido #37** (`compose/pasada97_serie_ruido.py`). 🔴 **El id se DERIVA en código, no se lee del
+> campo de flota:** `rotation.json` decía `travel: 23` y el máximo local LEÍDO EN LOS FICHEROS era **#36**
+> (`agents/trending.md:77`). Se publica desde `max(23, 36) + 1`. **Décima pasada consecutiva de flota en que el
+> campo miente** (gaming 322 abajo · enterprise 30 arriba · media 568 abajo · retail 281 abajo · travel 13
+> abajo).
+
+### 🆕 Serie de ruido #37 — **la ley del acrónimo se INVIRTIÓ por primera vez en seis mediciones, y el único «acierto» es un falso positivo DENTRO DEL SLUG**
+
+Agujas selladas: `reuse-tool` (nombre propio largo) contra `reuse` (palabra común corta), elegidas sobre el
+plano de esta pasada. La ley que esta KB lleva cinco mediciones sosteniendo —*cuanto más largo el acrónimo,
+más limpio el canal*— predice que la primera gane.
+
+| aguja | `total_count` | página | FUERTE | precisión de página |
+|---|---|---|---|---|
+| `reuse-tool` (largo) | 5.357 | 30 | **0** | **0,0 %** |
+| `reuse` (corto) | 135.688 | 30 | 1 | 3,3 % |
+
+🔴 **La aguja larga quedó POR DEBAJO de la corta: primera inversión de la ley en seis mediciones.**
+🥇 **Y el único FUERTE de las dos páginas es un falso positivo:**
+[transitive-bullshit/create-react-library](https://github.com/transitive-bullshit/create-react-library)
+(4.742★), que entró porque **`transit` está dentro de `transitive`**.
+
+🔑 **Esto es `96-D5` reproducido EN EL CANAL QUE LA 96 DECLARÓ SEGURO.** La regla que la 96 cerró es **«SLUG
+por SUBCADENA · DESCRIPCIÓN por PALABRA»**, y la compró de un solo caso (`tilltnet/mobilityfeed`, que sólo la
+subcadena recupera). **Un slug de GitHub lleva el handle del dueño, y un handle es prosa igual que una
+descripción.** `transitive-bullshit` es una palabra inglesa. ⇒ `Patrón 126`.
+⇒ **`97-P6` REFUTADA: 0 repositorios nuevos.** Se publica el cero, no se maquilla.
+
+### 🔴 Y las ocho consultas obligadas: CERO repositorios nuevos, por primera vez en las DOS mitades
+
+| canal | veredicto | detalle |
+|---|---|---|
+| **4 consultas REGIONALES** | 🔴 **SATURADAS, decimocuarta pasada consecutiva** | Skift, Phocuswire, Deloitte, Expedia, Marriott Bonvoy, MarketsandMarkets. **Prensa, no código.** ⇒ `97-P4` **ACIERTO** |
+| **4 consultas GLOBALES** | 🔴 **CERO, y es la PRIMERA VEZ** | ⇒ `97-P5` **REFUTADA** |
+
+Los cinco candidatos que las consultas globales devolvieron **ya estaban todos en el corpus, con el cuerpo de
+su licencia leído en pasadas anteriores**:
+
+| candidato devuelto hoy | estado en esta KB |
+|---|---|
+| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | 36★, ya publicado en **7 ficheros**: *«sin licencia ⇒ NO IMPORTAR»* |
+| [virajmishra1/wander-agent](https://github.com/virajmishra1/wander-agent) | 11★, ya publicado: **MIT**, cuerpo 1.032 B, huella `69539425723b` |
+| [RajveerSingh-24/ai_travel_agent](https://github.com/RajveerSingh-24/ai_travel_agent) | 7★, ya publicado: **MIT** |
+| [mater1996/travel-planning](https://github.com/mater1996/travel-planning) | ya publicado: **PolyForm-Noncommercial-1.0.0** (reclasificado en la 96) |
+| `pydevcasts/travelai` | 🔴 **NO EXISTE O ES PRIVADO** — y esta KB ya lo midió así **en la pasada 87**. El agregador lo sigue sirviendo como proyecto vivo **diez pasadas después** |
+
+🔑 **El hallazgo no es que las consultas fallaran: es que devolvieron EXACTAMENTE el inventario que esta KB ya
+tenía medido mejor que la fuente.** Un canal saturado no deja de responder — **empieza a devolverte tu propio
+trabajo**, y sin un corpus contra el que contrastar se publicaría como novedad. **El cero se mide desde el
+corpus, y por eso se puede afirmar.**
 
 ## 2026-12-29 — pasada 96: **el campo que la 95 dio por «el permiso dentro del feed» es LA PLANTILLA CSV DE UN SOLO PROVEEDOR, y está VACÍA** — 17 de 17 publicados por `Trillium Solutions`, 16 de 17 sin valor
 

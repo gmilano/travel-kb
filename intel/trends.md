@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -20677,3 +20677,240 @@ repositorios · **los dos defectos de calidad del censo (`'US '`, `'unknown'`)**
 8. ⚠️ **DEUDA DE IDIOMA, NOVENA PASADA DE FLOTA** (`ja`/`hi`/`th`/`vi`/`ko`/`id`): el censo
    tiene **1.539 feeds japoneses** y esta KB no ha medido una sola vez en japonés.
 
+
+## 731. 🥇🥇🥇 **El tipo que la 96 pidió tampoco alcanza: la concesión es un mapa `ruta → EXPRESIÓN`, y sin relación de igualdad 7 de cada 12 «mapas» son una licencia escrita dos veces** — 2026-12-29, pasada 97
+
+La nominación 1 de la 96 pedía, literal, *«un MAPA `ruta → licencia`, NO UN ESCALAR»*. Implementado
+(`compose/pasada97_lector_mapa.py`, siete locus) y corrido sobre **104 repositorios con 1.596 sondas de red**.
+
+**Denominadores sellados antes de medir:** `97-M1` **1.699** enumerados · `97-M2` **60** sorteados · `97-M3`
+**60** existen · `97-M4` **50** resolvieron · `97-M5` **2**, el **4,00 % de `97-M4`**.
+
+🔴 **Y ninguno de los dos miembros de `97-M5` es un mapa de rutas.** `lyestarzalt/x-dispatch` trae
+`PROPIETARIA` en `LICENSE` y **`UNLICENSED`** en `package.json` — **la misma declaración dos veces**, porque
+`UNLICENSED` es el marcador de npm para *ausencia* de concesión y no una licencia. `sebastienrousseau/camt053`
+trae `Apache-2.0` en `LICENSE` y **`Apache-2.0 OR MIT`** en `pyproject.toml` — **una oferta dual, no dos
+rutas**: `OR` es una **expresión SPDX** donde el licenciatario elige.
+
+🔑 **⇒ Corregidos los dos errores de tipo, `97-M5` = 0 de 50.** De los 60 repositorios que esta KB más cita,
+**ninguno licencia por ruta.** La clase salió no vacía **sólo por defectos de mi propio instrumento**, y por eso
+`97-P1(a)` se puntúa **ACIERTO VACUO**: es `retail` `89-P1` otra vez.
+
+🔑 **El hallazgo de método, que vale para los doce verticales de la flota: un mapa cuyo valor no tiene RELACIÓN
+DE IGUALDAD no es un mapa, es una lista de coincidencias.** Medido sobre las 12 entradas múltiples de toda la
+pasada: `Apache v2.0` ≠ `Apache-2.0` (la misma), `Apache License, Version 2.0` ≠ `Apache-2.0` (la misma),
+`GNU GPL v3` ≠ `GPL-3.0` (la misma), `AGPL-3.0-only` ≠ `AGPL-3.0` (la misma familia),
+`EUPL-1.2 with modifications` ≠ `EUPL-1.2`. **Siete de doce son ruido de cadena.** ⇒ `Patrón 125`.
+**La nominación pidió el contenedor correcto y el problema estaba en el elemento — y eso sólo se ve
+implementándola.**
+
+## 732. 🥇🥇 **Los cinco locus nuevos resolvieron 0 de 60; los dos heredados, 50 de 50 — y el sello había medido por qué antes de empezar** — 2026-12-29, pasada 97
+
+| locus | resolvió sobre `97-M3` = 60 |
+|---|---|
+| 1 — fichero de concesión en la raíz | **50** |
+| 2 — manifiesto del ecosistema | **22** |
+| 3 — `REUSE.toml` · 4 — `.reuse/dep5` · 5 — `LICENSES/` · 6 — subpaquete · 7 — datos | **0 · 0 · 0 · 0 · 0** |
+
+⇒ **`97-P2` REFUTADA.** 🔴 **Y el mecanismo estaba medido en el sobre, antes del primer byte de red:** en los
+6.966.380 B del corpus, **fuera** de la ventana de procedencia de la 96, `REUSE.toml` pega **39** veces,
+`LICENSES/` **36** y `.reuse/dep5` **13**. **El canal estaba nombrado, tabulado y hasta medido en `transitous`;
+lo que no estaba era en el instrumento.** Es **`96-D4` por segunda vez**.
+
+🔑 **La regla, y ya van dos: con 7 MB y veintiún pasadas de vocabulario propio, «añádase el canal X» casi
+siempre quiere decir «impleméntese la receta X, que lleva N pasadas escrita».** Una sonda de virginidad que
+cuente MENCIONES no lo ve, porque la nominación misma es una mención; **lo que lo ve es contar las menciones
+FUERA de la ventana de procedencia de quien nominó** (`96-D3` hecho código).
+
+✅ **Y el 0 de 60 es una medida, no un instrumento roto: el control positivo pasó.**
+[public-transport/transitous](https://github.com/public-transport/transitous) (794★) devuelve **7 licencias en
+12 rutas** vía `REUSE.toml` + `LICENSES/`. 🔴 **REUSE es REAL y es RARO: 2 de 104.**
+
+## 733. 🥇🥇🥇 **El dato más permisivo que el código existe, es el eje que el sello midió VIRGEN, y la API lo esconde en la dirección cara** — 2026-12-29, pasada 97
+
+De los seis ejes de la nominación, la sonda de procedencia midió **cinco como arte previo y uno VIRGEN**: *«los
+datos bajo licencia más permisiva que el código»*, **0 menciones fuera de la ventana de la 96 en 6.966.380 B**.
+Y es el que produjo:
+
+[jpatokal/openflights](https://github.com/jpatokal/openflights) — **1.693★**, push 2026-12-03:
+
+| ruta | licencia LEÍDA en los bytes | `license` de la API |
+|---|---|---|
+| `LICENSE` (código) | **AGPL-3.0** (`GNU AFFERO GENERAL PUBLIC LICENSE / Version 3, 19 November 2007`) | `AGPL-3.0` |
+| **`data/LICENSE`** (datos) | 🥇 **ODbL-1.0** (`ODC Open Database License (ODbL)`) | — **no aparece** |
+
+🔑 **Para un estudio la diferencia es el producto entero.** La AGPL-3.0 sobre el código obliga a liberar el SaaS
+completo; la ODbL-1.0 sobre la base obliga share-alike **sobre la base derivada**, no sobre la aplicación.
+🔴 **Un equipo que lea `AGPL-3.0` en la API descarta un dataset de aeropuertos y rutas de 1.693★ que SÍ puede
+usar en producto cerrado.** **La API no miente: está incompleta, y la incompletitud va en la dirección que hace
+tirar algo usable.** Medido sobre la clase con mapa real: **1 de 5 CIEGO** (`null` en `transitous`) y **4 de 5
+INCOMPLETO**, y **las cuatro incompletitudes esconden una segunda licencia**. **No es ruido: el campo se
+alimenta del fichero de la RAÍZ, así que donde la concesión vive en otra ruta está ciego por construcción.**
+
+🔴 **`97-P1(b)` se puntúa REFUTADA igual**, porque el sobre exigía el caso **dentro** de `97-M5` del estrato
+sellado, y allí los dos miembros devolvieron `SIN-RUTA-DE-DATOS` — el caso (iii) que el propio sobre anticipó y
+declaró refutatorio. **Encontrar la respuesta fuera del sobre no la mete dentro, y escribirlo al revés sería
+mover la portería después del tiro.**
+
+## 734. Marcador del sobre `compose/predictions_pasada97.md` — **2 ACIERTOS (uno VACUO) · 5 REFUTADAS · 1 INPUNTUABLE** — 2026-12-29, pasada 97
+
+| id | afirmación sellada | veredicto | medida |
+|---|---|---|---|
+| `97-P1(a)` | sobre `97-M4 ≥ 30`, la clase `97-M5` es NO VACÍA | ⚠️ **ACIERTO VACUO** | `97-M4` = 50 ✓ · `97-M5` = 2 ✓ — **pero los dos son errores de tipo MÍOS: 0 reales** |
+| `97-P1(b)` | en ≥1 miembro de `97-M5`, el dato es más permisivo que el código | 🔴 **REFUTADA** | los dos miembros: `SIN-RUTA-DE-DATOS` (caso iii del sobre) |
+| `97-P2` | el séptimo paso resuelve algo que los locus 1 y 2 no | 🔴 **REFUTADA** | locus 3–7 = **0 de 60** |
+| `97-P3` | escalar y mapa discrepan, y en dirección **PERMISIVA** | 🔴 **REFUTADA** | discrepan en **2 de 20** con ambos locus, y **ninguna** es permisiva: las dos son grafía/expresión |
+| `97-P4` | las 4 consultas REGIONALES saturan | ✅ **ACIERTO** | **decimocuarta pasada consecutiva.** Prensa, 0 repositorios |
+| `97-P5` | las 4 consultas GLOBALES producen ≥1 repositorio nuevo | 🔴 **REFUTADA** | **0 — primera vez en esta KB** |
+| `97-P6` | la sonda de ruido `#37` produce ≥1 | 🔴 **REFUTADA** | **0** |
+| `97-P7` | el campo `license` de la API falla hacia «desconocido» en >½ de `97-M5` | ⬜ **INPUNTUABLE** | `97-M5` = 2 **< 4**, el umbral sellado. **Medido fuera del sobre: 5 de 5 mal reportados** |
+
+🔑 **Cinco refutaciones de ocho, y es la mejor pasada de método en varias.** `97-P1(a)` es el único acierto que
+no explica nada —cumplió su cota por un defecto propio— y las refutaciones de `97-P2`, `97-P3` y `97-P5` son
+las que traen información: **el séptimo paso no añade nada, el sesgo del escalar en este sustrato NO es
+permisivo sino ORTOGRÁFICO, y el canal global se agotó.** 🔴 **Un 2-de-8 con contenido vale más que un 7-de-9
+vacío, y conviene dejarlo escrito para la pasada que venga con la tentación de sellar cotas cómodas.**
+
+## 735. 🔧 **Ocho defectos, SIETE de mis propios instrumentos y cuatro cazados por fixtura, control o puerta antes de publicar** — y las nominaciones para la pasada 98 — 2026-12-29, pasada 97
+
+- **`97-D1`** El autoconteo de la sonda de virginidad exigía **≥ 6 `assert`** y el fichero traía **5**. **Se
+  arregló AÑADIENDO CONTROLES REALES, no bajando la cota**, que es la tentación que `96-D9` describe. Cazado
+  **antes del sello**, por el instrumento sobre sí mismo.
+- **`97-D2`** 🔴 **`96-D5` REPRODUCIDO EN EL CANAL QUE LA 96 DECLARÓ SEGURO.** La regla cerrada por la 96 es
+  «SLUG por SUBCADENA · DESCRIPCIÓN por PALABRA», y la subcadena admitió
+  `transitive-bullshit/create-react-library` (4.742★) porque **`transit` está dentro de `transitive`**. 🔑
+  **Causa: un slug tiene dos mitades de naturaleza distinta.** `repo` es un identificador compuesto; `owner` es
+  un handle que escribió una persona y **es prosa igual que una descripción**. **La regla de la 96 no estaba
+  mal: estaba comprada de UN caso (`mobilityfeed`), que vive en la mitad `repo` y nunca tocó la mitad `owner`.**
+  ⇒ `Patrón 126`.
+- **`97-D3`** 🔴🔴 **UN DESEMPATE DETERMINISTA NO ES UN DESEMPATE NEUTRAL.** El estrato sellado era «≥4 citas,
+  tope 60, desempate alfabético». **El tope cayó DENTRO del escalón de 5 citas (64 miembros), y `sort -k2,2` no
+  es alfabético: es orden de BYTES, sensible a mayúsculas.** Los **44 excluidos son TODOS de inicial
+  minúscula** — una propiedad de cómo el dueño tecleó su handle, que no correlaciona con nada sobre licencias.
+  🔑 **Y entre los 44 estaba `public-transport/transitous`, el ÚNICO repositorio del sustrato que esta KB sabía
+  que tiene mapa de rutas.** El sobre salvó la puntuación —dice «no se cambiará el estrato después de ver el
+  dato» y así se hizo—, **pero el muestreo quedó sesgado por una convención tipográfica y hay que decirlo.**
+  📌 **La extensión NO SELLADA sobre esos 44 dio 10 múltiples de 39, contra 2 de 50 dentro.**
+- **`97-D4`** **`n_licencias_distintas` contaba CADENAS.** Siete de las doce «múltiples» de la pasada son una
+  licencia escrita dos veces; dos más son **expresiones** (`OR`, `AND`) y una es un **no-valor** (`UNLICENSED`).
+  ⇒ §731 y `Patrón 125`.
+- **`97-D5`** 🔴 **EL LEGALCODE DE CREATIVE COMMONS NO SE NOMBRA COMO EL LECTOR ESPERABA.** No contiene la
+  cadena contigua `Creative Commons Attribution 3.0`: su título son **dos líneas** (`Creative Commons Legal
+  Code` + `Attribution 3.0 Unported`). ⇒ **`MobilityData/gbfs` (933★, LA ESPECIFICACIÓN GBFS) llevaba publicada
+  como «fichero sin concesión legible» siendo CC-BY-3.0**, y la API dice `NOASSERTION` sobre el mismo fichero:
+  **los dos canales ciegos a la vez.** 🔑 **Es `96-D7` con el signo cambiado: allí el texto de la GPL-3.0
+  NOMBRABA a la AGPL y el lector creía de más; aquí el texto no se nombra como se esperaba y el lector cree de
+  menos. Las dos veces el error fue SUPONER cómo se titula una licencia en vez de leerlo.**
+- **`97-D6`** 🥇🔴 **EL DEFECTO MÁS CARO Y MÁS IRÓNICO DE LA PASADA: el lector de MAPA tenía un `break`.**
+  Paraba en la primera grafía que **RESPONDE**, no en la que **RESUELVE**. ⇒ `mgoberfield/GIFTs` devolvía
+  `ILEGIBLE(711 B)` porque `LICENSE.md` es el **AVISO** GPL —sin título— mientras **`COPYING`, DOS POSICIONES
+  MÁS ABAJO DE LA MISMA LISTA, trae la GPL-3.0 íntegra**. 🔑 **El instrumento escrito para demostrar «no pares
+  en la primera ruta» paraba en la primera ruta.** Es GPL-3.0-or-later.
+- **`97-D7`** 🔴 **ARREGLAR UN FALSO POSITIVO ESTRECHANDO UN RECONOCEDOR CREA SU FALSO NEGATIVO SIMÉTRICO —
+  TERCERA PASADA CONSECUTIVA CON ESTA FORMA** (`95-D1` → `96-D7` → `97-D6`). El arreglo de `96-D7` resolvió la
+  familia GNU **por TÍTULO**; un **AVISO** no tiene título. 🔑 **Y lo que se pierde no es sólo el
+  reconocimiento, es el ALCANCE: `-or-later` SÓLO vive en el aviso. El título de una GPL nunca lo dice.** Un
+  lector por-título-únicamente borra la diferencia entre «GPL-3.0 y nada más» y «GPL-3.0 o cualquier posterior»,
+  que es una diferencia de permiso real. ⇒ `Patrón 128`. **El falso negativo es más barato de publicar y más
+  caro de detectar, porque «no se encontró» no se parece a un error.**
+
+- **`97-D8`** 🔴 **`96-D9` CHEQUEO 13 REPRODUCIDO POR MÍ, UNA PASADA DESPUÉS DE LEERLO — y la puerta lo cazó
+  antes de publicar.** Mi chequeo 7 exigía que cada `%` llevase **en la misma línea** una cadena de una lista
+  clavada a los denominadores de esta pasada. **27 rojos, y los 27 falsos positivos**, en dos clases que el
+  chequeo confundía: **(a)** filas de tabla cuyo denominador está **en la celda de al lado**
+  (`| reuse-tool | 5.357 | 30 | 0 | 0,0 % |`), y **(b)** cifras citadas de terceros, que en esta KB **no se
+  rigen por la obligación 112 sino por la convención de evidencia de `intel/market.md`: «cada cifra lleva su
+  fuente»**. 🔑 **Exigirle un denominador propio a una encuesta de Marriott es pedirle que sea una medida mía:
+  un chequeo de proporciones tiene que saber DE QUIÉN ES la proporción.** Partido en las dos obligaciones que
+  siempre fueron: 27 → 13. 🔑 **Y el segundo arreglo es el que importa: EL ALCANCE DE LA TRAZABILIDAD ES LA
+  SECCIÓN, NO LA LÍNEA.** Los 13 restantes eran prosa repitiendo una cifra cuya fuente estaba en la tabla de
+  arriba; exigir la cita en cada frase convierte el texto en ruido. Con alcance de sección: 13 → 1.
+  🥇 **Y ese 1 era un defecto REAL mío:** *«el 72 % de lo que esta KB más cita es MIT o Apache-2.0»* es **mi
+  propia proporción y la escribí sin su denominador** — es exactamente la obligación 112 y la incumplí en la
+  frase más citable de la sección de mercado. **Reescrita como «36 de `97-M4` = 50, el 72 %».** 🔑 **Un chequeo
+  con tres cuartas partes de falsos positivos seguía teniendo razón en el caso que importaba, y la tentación de
+  apagarlo tras los primeros 27 rojos era fuerte.**
+  🔴 **Y hubo una TERCERA corrección, que es `96-D10` resuelto EN EL CÓDIGO:** al escribir esta misma viñeta, el
+  chequeo 7 **disparó sobre el párrafo que DENUNCIA el defecto del chequeo 7**, porque cita la fila
+  `| reuse-tool | … | 0,0 % |` como ejemplo. **Es el modo de fallo que la 96 nombró y dejó escrito sólo en el
+  mensaje de ayuda, sin implementar.** Aquí está implementado y **acotado para que no sea una puerta trasera**:
+  una línea queda exenta **sólo dentro de una viñeta de defecto `- **\`97-Dn\`**`**, que es un bloque con
+  principio y fin reconocibles — **no basta con mencionar un id en cualquier sitio**, que sería el agujero que
+  `93-D7` describe. 📌 **Esto NO cierra el chequeo 14 de la 96, que es otro chequeo y sigue sin tocar: cierra la
+  FORMA en el chequeo propio.**
+
+### LÍMITES DE FUENTE MEDIDOS EN ESTA PASADA
+
+✅ **FUNCIONA:** `raw.githubusercontent.com` (200) · `git ls-remote --symref` —resolvió **`master`** en
+`opentraveldata`, `mgoberfield/GIFTs` y `MobilityData/gbfs`, y `main` en el resto— · `gh api
+search/repositories` · `WebSearch` (las 8 consultas obligadas).
+🔴 **NO FUNCIONA:** `curl -sI` (**403, decimonovena pasada**) · `gh api repos/{slug}` y
+`.../contents/...` (**403** para repositorios ajenos ⇒ **`LICENSES/` NO SE PUEDE LISTAR**; 12 nombres SPDX uno a
+uno y lo obtenido es un **SUELO**) · `gh api ... q=repo:pydevcasts/travelai` devuelve **HTTP 422** ⇒ se escribe
+**«NO EXISTE O ES PRIVADO»**.
+🔴 **El campo `license` de la API, sobre la clase con mapa real: 1 de 5 CIEGO y 4 de 5 INCOMPLETO, y las cuatro
+incompletitudes esconden una segunda licencia.**
+📌 **`gmilano/travel-kb` hubo que adjuntarlo con `add_repo(access:push)`: presupuéstese, segunda pasada.**
+
+### ⛔ MEDIDO Y NO VIRGEN — NO REABRIR
+
+Lo heredado de la 74–96, **y nuevo de la 97:** los cinco denominadores `97-M1`–`97-M5` y sus cifras · **el
+reparto de locus 50/22/0/0/0/0/0 sobre 60** · **las seis clases de «mapa múltiple»** · **`openflights` con
+datos ODbL-1.0 bajo código AGPL-3.0** · **`gbfs` = CC-BY-3.0** · **`GIFTs` = GPL-3.0-or-later** · **la
+contradicción OSL-2.1/EUPL-1.2 de `datex2-xml2json`** · **la `CC-BY-4.0` declarada y sin ruta de `gtfs-zone`** ·
+**el sesgo de inicial minúscula del desempate (`97-D3`)**.
+
+### SATURADO / PRODUCE
+
+- 🔴 **SATURADAS, Y POR PRIMERA VEZ LAS OCHO:** las **cuatro REGIONALES** (decimocuarta pasada consecutiva) **y
+  las cuatro GLOBALES** (primera vez). Los cinco candidatos que las globales devolvieron **ya estaban todos en
+  el corpus con el cuerpo de su licencia leído**, y uno (`pydevcasts/travelai`) **esta KB ya lo midió como
+  inexistente en la pasada 87** y el agregador lo sigue sirviendo. 🔑 **Un canal saturado no deja de responder:
+  empieza a devolverte tu propio trabajo. Sin un corpus contra el que contrastar, eso se publica como novedad.**
+- 🔴 **LA SONDA DE RUIDO TAMBIÉN: 0.** Y **la ley del acrónimo se invirtió por primera vez en seis
+  mediciones** (`reuse-tool` 0/30 contra `reuse` 1/30, y ese 1 es `97-D2`).
+- 🥇 **PRODUCE MÁS QUE NINGUNA, TERCERA PASADA SEGUIDA: LEER EL ARTEFACTO QUE YA SE TIENE.** Las tres cosas que
+  esta pasada publica —el reparto de locus, las dos correcciones de licencia y `openflights`— **salieron de
+  `raw.githubusercontent.com` sobre repositorios que ya estaban en las tablas**. **Cero descubrimiento, todo
+  relectura.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 98
+
+1. 🥇🥇🥇 **NORMALIZAR ANTES DE COMPARAR, Y VOLVER A CONTAR `97-M5`** (`97-D4`/§731). Implementar el paso 1 de
+   `Patrón 125`: resolver cada valor a un SPDX canónico y **parsear la expresión** (`OR` → el licenciatario
+   elige ⇒ quédese la más permisiva; `AND` → rige la más restrictiva; `LicenseRef-` → hay que leerlo).
+   *Pregunta falsable: sobre los mismos 104 repositorios, ¿cuántos quedan en `97-M5` tras normalizar?*
+   **Declárese `n_min` antes de ver el dato.** 🔴 **Predicción prohibida sobre las 12 entradas ya leídas: están
+   en §731 y en `agents/top.md`. Lo falsable es el recuento tras normalizar, no su contenido.** **Cero red.**
+2. 🥇🥇 **REHACER EL ESTRATO SIN EL SESGO DE `97-D3`.** El tope de 60 cayó dentro del escalón de 5 citas y
+   excluyó 44, todos de inicial minúscula. *Pregunta: con el escalón COMPLETO (104 slugs de ≥5 citas), ¿cuánto
+   vale la tasa de `97-M5` y cuánto se movió respecto del 2/50 sesgado?* **Y séllese el desempate como
+   `sort -f` o por hash del slug, declarándolo**, porque «alfabético» no es una especificación. **Coste: ya
+   están medidos los 104; es aritmética.**
+3. 🔴 **BARRER REUSE SOBRE EL SUSTRATO ENTERO, NO SOBRE UNA MUESTRA.** `REUSE.toml` resolvió **2 de 104** y las
+   dos veces trajo el mapa más rico de la pasada. *Pregunta: sobre los 1.699 slugs de `97-M1`, ¿cuántos tienen
+   `REUSE.toml`?* **Es UNA sonda por repositorio (1.699 peticiones), no 34.** 🔴 **Y declárese el coste antes:
+   si no cabe, muéstrese estratificado y dígase qué parte no se miró.**
+4. 🔴 **EL LOCUS 7 —EL MAPA QUE APUNTA FUERA DEL REPOSITORIO— NO TIENE INSTRUMENTO.** `gtfs-zone` declara que
+   `data/` *«keeps each source catalog's license»*. **Ningún lector automático lo resuelve: va al contrato de
+   cada fuente.** *Pregunta: ¿cuántos de los agregadores y espejos del sustrato declaran lo mismo, y cuántos
+   simplemente callan?* 🔑 **Para un vertical hecho de espejos, ésta es la pregunta de licencia que más
+   engagements va a tocar, y esta pasada sólo la nombró.**
+5. ⬜ **`97-P7` SIGUE SIN DENOMINADOR.** Medido fuera del sobre: **5 de 5 mal reportados por la API** (1 ciego,
+   4 incompletos). *Pregunta: sobre ≥ 10 repositorios con mapa real, ¿cuántos reporta la API completos?*
+   **Depende de la nominación 3: primero hay que encontrar diez.**
+6. ✅ **CERRADO Y NO RE-NOMINAR:** la nominación 1 de la 96 (**implementada y refinada**, §731) · la 2 (REUSE
+   como séptimo paso: **implementada y medida a 0 de 60**, §732) · `96-D8` · `96-D3` (**hecho código en la sonda
+   de procedencia**). 🔴 **`96-D10` (el chequeo 14) NO se usó esta pasada y sigue abierto: no se cerró, se
+   evitó.**
+6-bis. ✅ **LA EXCEPCIÓN «COMETER vs DENUNCIAR» YA ESTÁ EN CÓDIGO** (`97-D8`, tercera corrección), acotada a
+   la viñeta de defecto. 🔴 **Pero el chequeo 14 de la 96 sigue sin tocar y no se corrió: se EVITÓ.** La
+   nominación 3 de la 96 **sigue abierta**; lo que esta pasada aporta es **la implementación de referencia**,
+   en `compose/pasada97_puerta.py`, para que la 98 la copie en vez de volver a escribirla en un comentario.
+7. 🔴 **LA DEUDA DE `retail` SIGUE ABIERTA, DÉCIMA PASADA DE FLOTA:** `families_in()` no lee `PROPIETARIO` ni
+   `TODOS LOS DERECHOS RESERVADOS`. **`travel` ya las tiene en su propio lector desde la 96 y las volvió a
+   heredar esta pasada — sigue siendo SÓLO el de `travel`.** 🔴 **Y la nominación 7 de la 96 (otro artefacto
+   para LATAM) no se tocó esta pasada: el plano del mapa de licencias NO TIENE ATRIBUCIÓN REGIONAL y el sobre
+   lo declaró antes de medir, así que LATAM no se podía contestar desde aquí. Sigue abierta, sin excusa nueva.**
+8. ⚠️ **DEUDA DE IDIOMA, DÉCIMA PASADA DE FLOTA** (`ja`/`hi`/`th`/`vi`/`ko`/`id`): el censo tiene **1.539 feeds
+   japoneses** y esta KB no ha medido una sola vez en japonés.
