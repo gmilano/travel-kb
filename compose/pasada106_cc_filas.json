@@ -1,0 +1,93 @@
+{
+ "veredicto_por_fila": {
+  "0lucamarangon-qhse/green-claims-it": {
+   "clase": "KB_CORRECTA",
+   "motivo": "la fila ya publica «DOBLE: MIT (scripts/) + CC BY 4.0 (todo lo demas)»; mi lector solo abrio main/LICENSE"
+  },
+  "MobilityData/mobility-database-catalogs": {
+   "clase": "ERROR_REAL",
+   "motivo": "la fila afirma CC0-1.0 y los bytes de main/LICENSE son Apache-2.0, 11.357 B, 58d1e17ffe51"
+  },
+  "Mrwwwwwwww/PetWaymark": {
+   "clase": "KB_CORRECTA",
+   "motivo": "la fila ya publica «Apache-2.0 codigo + CC-BY-4.0 datos» con LAS DOS huellas"
+  },
+  "RHerAle/SkiNav": {
+   "clase": "KB_CORRECTA",
+   "motivo": "la fila ya publica «AGPL-3.0 + datos CC-BY-SA-4.0»"
+  },
+  "benct/iata-utils": {
+   "clase": "KB_CORRECTA",
+   "motivo": "la fila publica MIT; el CC-BY-4.0 de la linea es del CSV VENDORIZADO, y lo dice"
+  },
+  "gtfs-zone/gtfs-zone-feed-list": {
+   "clase": "APORTE",
+   "motivo": "la fila describe un LICENSES/CC-BY-4.0.txt sin ruta; los bytes anyaden que main/LICENSE.txt es AGPL-3.0, 34.523 B, 0d96a4ff68ad"
+  },
+  "legalize-dev/legalize-eu": {
+   "clase": "KB_CORRECTA",
+   "motivo": "la fila ya reparte en tres: pipeline MIT, editorial CC BY 4.0, metadatos CC0 1.0"
+  },
+  "open-meteo/open-meteo": {
+   "clase": "KB_CORRECTA",
+   "motivo": "la fila publica AGPL-3.0; el CC BY de la linea es del DATO DE ORIGEN, y lo dice"
+  },
+  "swlines/CIFReader": {
+   "clase": "KB_CORRECTA",
+   "motivo": "la fila ya publica el doble reparto DENTRO de un solo fichero LICENCE de 32.607 B"
+  },
+  "ApertureLabsLtd/RFIDler": {
+   "clase": "KB_CORRECTA",
+   "motivo": "la fila ya publica «COPYING 776 B = tabla de ruteo a 3 licencias»; es el modo 18.o, ya documentado, no un hallazgo nuevo"
+  },
+  "HL7/davinci-pas": {
+   "clase": "KB_CORRECTA",
+   "motivo": "la fila ya publica CC0 en 167 B y que GitHub dice NOASSERTION y se equivoca"
+  },
+  "HL7/fhir-ips": {
+   "clase": "KB_CORRECTA",
+   "motivo": "la fila ya publica CC0 en 167 B «que NOMBRA la licencia en prosa», modo 43.o"
+  },
+  "YONHKAN11/child-abduction-family-law-research": {
+   "clase": "KB_CORRECTA",
+   "motivo": "la fila ya publica «CC0 1.0 en 7 bytes (sin texto de cesion)»"
+  },
+  "baturin/wikivoyage-listings": {
+   "clase": "KB_CORRECTA",
+   "motivo": "la fila ya publica «GPL + CC BY-SA, aviso a medida 1.291 B»"
+  },
+  "eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework": {
+   "clase": "KB_CORRECTA",
+   "motivo": "la fila ya publica «CC BY 4.0 (LICENCE, 249B)», grafia britanica incluida"
+  },
+  "mak4lab/aphis-pet-travel-data": {
+   "clase": "ERROR_REAL",
+   "motivo": "la fila afirma «CC-BY (Creative Commons), 7.048 B, a2010f343487» y los bytes son CC0. 🔑 7.048 B es el TAMANYO CANONICO de CC0, medido otras CUATRO veces en este mismo barrido (uscensusbureau, usdot-jpo-ode/wzdx, vacationrentalprotocol, vradarserver): la propia guardia de tamanyo de esta KB lo habria cazado"
+  },
+  "not-a-bank/open-banking-tracker-data": {
+   "clase": "KB_CORRECTA",
+   "motivo": "la fila ya publica «CC BY-NC-SA 4.0» y lo marca INUTILIZABLE en entregable de cliente"
+  }
+ },
+ "recuento": {
+  "KB_CORRECTA": 14,
+  "ERROR_REAL": 2,
+  "APORTE": 1
+ },
+ "106-P1b_FINAL": {
+  "bar": ">= 0,33",
+  "errores_reales": 2,
+  "legibles": 67,
+  "tasa": 0.0299,
+  "estado": "REFUTADA",
+  "errores": [
+   "MobilityData/mobility-database-catalogs",
+   "mak4lab/aphis-pet-travel-data"
+  ],
+  "cadena_de_correcciones": [
+   "0,3433 instrumento roto",
+   "0,1343 tras 106-D5",
+   "0.0299 tras 106-D6"
+  ]
+ }
+}
