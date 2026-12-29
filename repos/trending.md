@@ -13,6 +13,116 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 98: **8 de 13 «licencias múltiples» eran UNA licencia escrita dos veces** — el recuento cae de 13 a 5 al normalizar, y la API de GitHub falla en 5 de 5 sobre los que quedan
+
+> Barrido del estrato **COMPLETO** `98-M2` = **105 repositorios** (≥5 ficheros de contenido lo citan, **sin
+> tope**, desempate `s.lower()` == `sort -f`) con **3.594 sondas de red**
+> (`compose/pasada98_lector_mapa.py` + `compose/pasada98_normalizador.py`).
+> Denominadores sellados antes de medir: `98-M1` **1.710** enumerados · `98-M2` **105** · `98-M3` **105**
+> existen · `98-M4` **92** resolvieron · `98-M5` **13** múltiples en CRUDO · `98-M6` **5** tras NORMALIZAR.
+
+### 🥇 El recuento que la nominación 1 pedía
+
+| | antes de normalizar | después |
+|---|---|---|
+| slugs con más de un valor de licencia | **`98-M5` = 13** | **`98-M6` = 5** |
+| **disueltos** | — | **8 de 13 = 61,5 %** |
+
+⇒ **`98-P1(a)` ACIERTO** (el sello exigía reducción estricta sobre `98-M4` ≥ 60; salió **92**).
+🔑 **La 97 escribió la receta (`Patrón 125`) y midió «7 de 12»; implementarla sobre el estrato completo da
+8 de 13 por CUATRO mecanismos distintos**, y la distinción importa porque sólo dos son ruido tipográfico:
+
+| mecanismo | n | ejemplo medido |
+|---|---|---|
+| **misma licencia, otra GRAFÍA** | 3 | `Apache v2.0` ≡ `Apache-2.0` (`openlr`) · `Apache License, Version 2.0` ≡ `Apache-2.0` (`nfe`) · `GNU GPL v3` ≡ `GPL-3.0` (`pyModeS`) |
+| **misma familia, sufijo de ALCANCE redundante** | 2 | `AGPL-3.0` + `AGPL-3.0-only` (`flightfabric-desktop`) · `EUPL-1.2` + `EUPL-1.2 with modifications` (`netex-gtfs-converter-java`) |
+| 🥇 **EXPRESIÓN, no dos licencias** | 2 | `Apache-2.0 OR MIT` (`camt053`) → el licenciatario **elige** · `MIT AND LicenseRef-EASA-ANP` (`phonometry`) → la referencia **no es SPDX y hay que leerla** |
+| 🔴 **DOS DECLARACIONES DE AUSENCIA leídas como dos licencias** | 1 | `lyestarzalt/x-dispatch`: `LICENSE` dice **PROPIETARIA** y `package.json` dice **UNLICENSED** ⇒ **CERO licencias, no dos** |
+
+🔑 **El cuarto mecanismo es el caro y es el que el paso 3 de `Patrón 125` existe para atrapar:** `UNLICENSED`
+es el marcador de npm para **ausencia de concesión**, no una licencia, y un `len(set(...))` lo cuenta como «una
+más». **Para un estudio, `PROPIETARIA` y `UNLICENSED` no son dos permisos: son dos maneras de decir que no hay
+permiso**, y archivarlas juntas con `MIT` es un error de tipo, no de conteo.
+
+### 🥇🥇 Los 5 que SOBREVIVEN — y por qué ninguno de los tres «nuevos» contesta la pregunta del sobre
+
+| Repo | mapa normalizado | ★ | dirección DATO vs CÓDIGO |
+|------|------------------|---|--------------------------|
+| [jpatokal/openflights](https://github.com/jpatokal/openflights) | `AGPL-3.0-only` (código) · **`ODbL-1.0`** (`data/LICENSE`) | **1.693** | 🥇 **DATO MÁS PERMISIVO** |
+| [public-transport/transitous](https://github.com/public-transport/transitous) | 7 licencias en 12 rutas vía `REUSE.toml` + `LICENSES/` | **794** | **IGUAL** (ambos en clase 0) |
+| [gtfs-zone/gtfs-zone-feed-list](https://github.com/gtfs-zone/gtfs-zone-feed-list) | `AGPL-3.0-only` + `AGPL-3.0-or-later` + **`CC-BY-4.0` sin ruta** | 1 | **SIN RUTA DE DATOS** |
+| 🔴 [datex2-tools/datex2-xml2json](https://github.com/datex2-tools/datex2-xml2json) | **CONTRADICCIÓN: `OSL-2.1` vs `EUPL-1.2`** | 3 | **SIN RUTA DE DATOS** |
+| [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | `GPL-3.0-only` (`COPYING`) + **`GPL-3.0-or-later`** (el AVISO en `LICENSE.md`) | 17 | **SIN RUTA DE DATOS** |
+
+🔴 **`98-P1(c)` REFUTADA, y el sello cerró esa puerta por adelantado.** Exigía una dirección distinta de `IGUAL`
+y de `SIN-RUTA-DE-DATOS` **sin poder usar `openflights` ni `transitous`** (ya leídos y publicados por la 97), y
+**los otros tres son los tres `SIN-RUTA-DE-DATOS`.** La respuesta volvió a estar donde ya estaba.
+
+🔴 **`98-P1(b)` REFUTADA, y la refutación mide la COTA, no el mundo.** Sólo **1** de los 13 estaba fuera de las
+12 entradas que la 97 ya había leído —**`mgoberfield/GIFTs`**— y **sobrevive** (su `-or-later` es alcance real,
+no grafía): **0 de 1 disueltos, contra el ≥ 1/3 sellado.** 🔑 **Una cota cuyo denominador lo decide la lista de
+publicaciones de la pasada anterior no es una cota.** Es `89-P1` de `retail` con el signo cambiado: allí la cota
+se cumplió al doble y no midió nada; aquí se refuta sobre **n = 1** y tampoco mide nada. **Se puntúa REFUTADA
+porque el falsador disparó, y se declara que el denominador es 1.**
+
+### 🥇🥇🥇 `98-D5` — **EL INSTRUMENTO NO SABÍA LO QUE SUS PROPIAS TABLAS SABEN**
+
+Los **dos únicos** cuerpos del estrato que el lector devolvió como `ILEGIBLE` son
+[riege/cargoxml-jaxb](https://github.com/riege/cargoxml-jaxb) (2★) y
+[riege/one-record-converter](https://github.com/riege/one-record-converter) (13★), los dos del plano de **carga
+aérea** (Cargo-XML / IATA ONE Record). Leídos a mano: **los dos son `UPL-1.0`, la Universal Permissive License —
+de las más permisivas que existen, más que MIT en materia de patentes.**
+
+🔴 **Y no es una familia nueva: `agents/top.md` y `repos/foundations.md` las publican COMO `UPL-1.0` desde
+pasadas anteriores, con tamaño y huella.** El lector de mapa de la 97 y el de esta pasada devolvían `ILEGIBLE`
+**sobre los mismos ficheros que las tablas ya tenían resueltos.**
+
+Medida sistemática de la brecha, con el **normalizador** como juez:
+
+| | n | ejemplos |
+|---|---|---|
+| familias que el lector **reconoce** | **33** | — |
+| 🔴 **familias que estas tablas PUBLICAN y el lector NO resolvía** | **6** | **`UPL-1.0` · `MIT-0` · `Etalab-2.0` · `CC-BY-3.0-IGO` · `EUPL-1.1` · `OLFL-1.3`** (+ `BSL-1.1`, grafía de Business Source) |
+
+**Las seis están ahora en `FAMILIAS_DE_TABLA`, con una fixtura por familia y colocadas LAS ÚLTIMAS en la cadena
+de resolución, para no cambiar ni un veredicto heredado.** Re-barridos los 15 no-resolutores: **2 resuelven**,
+y `98-M4` sube de **90 a 92 de 105 (87,6 %)**.
+
+🔑 **Es `96-D4` por tercera vez consecutiva y en su forma más pura.** La 96 lo dijo así: *«"añádase el canal X"
+casi siempre quiere decir "impleméntese la receta X que ya está escrita"»*. **Aquí no era una receta escrita:
+era un DATO ya publicado, con huella sha256, que el instrumento no consultaba.**
+📌 **La contramedida es barata y queda nominada: sembrar la tabla de familias DESDE lo que las tablas publican,
+y que la puerta lo compruebe.** ⇒ `Patrón 130`.
+
+### 🔴 `98-D7` — **UNA HUELLA PUBLICADA QUE NO REPRODUCE, Y ES LA PRIMERA VEZ QUE SE RE-COMPRUEBA UNA**
+
+`agents/top.md:1944-1945` publica los dos ficheros de `riege` como **1.873 B, sha256 `a217930c3503`**, y dice
+expresamente *«los mismos bytes»*. **Medido hoy: 1.871 B, sha256 `d4a5559ce0ab`** — los dos ficheros siguen
+siendo idénticos **entre sí**, pero **no a lo publicado**.
+
+🔑 **Dos bytes y una huella distinta. No se puede decidir desde aquí si el fichero cambió o si la medida
+anterior estaba mal, y se declara así.** 🔴 **Lo que sí se puede decir es que ésta es la PRIMERA vez en esta KB
+que una huella publicada se vuelve a comprobar: una huella sirve exactamente para esto y llevaba pasadas sin
+usarse.** ⇒ Nominado: re-comprobar las huellas publicadas, que es **cero descubrimiento y todo verificación**.
+
+### 🔴 El campo `license` de la API sobre los 5 de `98-M6`: **5 de 5 mal, y 2 de ellos CIEGOS**
+
+| Repo | mapa leído | API dice | veredicto |
+|---|---|---|---|
+| [jpatokal/openflights](https://github.com/jpatokal/openflights) | AGPL-3.0-only **+ ODbL-1.0** | `AGPL-3.0` | **INCOMPLETO** — esconde el dato usable |
+| [gtfs-zone/gtfs-zone-feed-list](https://github.com/gtfs-zone/gtfs-zone-feed-list) | AGPL-3.0-or-later **+ CC-BY-4.0** | `AGPL-3.0` | **INCOMPLETO** — y pierde el `-or-later` |
+| [datex2-tools/datex2-xml2json](https://github.com/datex2-tools/datex2-xml2json) | **OSL-2.1 vs EUPL-1.2** | `EUPL-1.2` | **INCOMPLETO** — elige una de una contradicción y no dice que eligió |
+| [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | GPL-3.0-or-later | `NOASSERTION` | 🔴 **CIEGO** |
+| [public-transport/transitous](https://github.com/public-transport/transitous) | 7 licencias en 12 rutas | `null` | 🔴 **CIEGO** |
+
+⇒ **`98-P6` ACIERTO** (el sello pedía > 50 % mal reportados sobre un `98-M6` ≥ 4; salió **5 de 5 = 100 %**).
+🔴 **Las tres incompletitudes van TODAS en la dirección cara: ocultan la licencia MÁS PERMISIVA del repositorio.**
+
+🥇 **Y la inversión que esta pasada tiene que declarar contra sí misma: sobre los dos `riege`, la API acertó
+(`UPL-1.0` en los dos) y el lector de esta KB estuvo CIEGO.** Veintidós pasadas midiendo que el campo de la API
+es un aserto de tercero incompleto, y **el primer caso en que uno de los dos canales es claramente mejor que el
+otro, el mejor es la API.** **Se publica porque es verdad, no porque convenga.**
+
 ## 2026-12-29 — pasada 97: **los cinco locus nuevos resolvieron 0 de 60 y los dos heredados 50 de 50** — el «séptimo paso» que la 96 nominó añade cero cobertura sobre el sustrato que esta KB más cita
 
 > Barrido de **siete locus** sobre **104 repositorios** con **1.596 sondas de red**

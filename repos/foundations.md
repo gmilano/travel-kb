@@ -7198,3 +7198,59 @@ PRIVADO»**, nunca «no existe».
 INCOMPLETO**, y las cuatro incompletitudes **esconden una segunda licencia**. **No es ruido: el campo se
 alimenta del fichero de la RAÍZ, así que donde la concesión vive en otra ruta está ciego por construcción.**
 📌 **`gmilano/travel-kb` hubo que adjuntarlo con `add_repo(access:push)`: presupuéstese, segunda pasada.**
+
+## Pasada 98 (2026-12-29) — el sustrato que esta KB más cita, barrido ENTERO por primera vez: 105 de 105 existen y 92 conceden
+
+> Nominación 2 de la 97, honrada: **el escalón se barre COMPLETO, sin el tope de 60 que causó `97-D3`.** El
+> sesgo no se corrigió eligiendo mejor el desempate sino **quitando el corte que lo hacía morder**: un
+> desempate sólo sesga si hay una frontera que cae dentro de un escalón.
+
+| denominador | valor | qué cuenta |
+|---|---|---|
+| **`98-M1`** | **1.710** | slugs `github.com/owner/repo` distintos en los 8 ficheros |
+| **`98-M2`** | **105** | el estrato: citados por **≥5 de los 8 ficheros**, sin tope |
+| **`98-M3`** | **105** | 🥇 **existen: 105 de 105 = 100,00 %** (`git ls-remote --symref` resuelve) |
+| **`98-M4`** | **92** | resolvieron ≥1 licencia: **92 de `98-M3` = 105, el 87,6 %** |
+| **`98-M5`** | **13** | más de un valor de licencia **en crudo** |
+| **`98-M6`** | **5** | más de una licencia **tras normalizar**: **5 de `98-M4` = 92, el 5,4 %** |
+
+🥇 **`98-M3` = 105 de 105 es el resultado más limpio del barrido y conviene decir por qué importa: el sustrato
+que esta KB más cita NO tiene repositorios muertos.** Las quince pasadas de auditoría de enlaces rindieron: en
+el escalón de ≥5 ficheros no queda un solo 404. **Lo que falla no es la existencia, es la CONCESIÓN.**
+
+### 🔴 Los 13 de `98-M2` que existen y no conceden — y la única clase que se pudo explicar
+
+De los **13** que están en `98-M3` y no en `98-M4` (**13 de 105**):
+
+| clase | n | slugs |
+|---|---|---|
+| **no respondió ningún fichero en 34 rutas** | 11 | `datasets/airport-codes` · `DATEX-II-EU/Extensions` · `Jxck-S/FAA-LADD-Archive` · `LAX0509/prospeccion-datos-abiertos` · `martincito306/rnt-turismo-bi` · `ministryofjustice/Tipstaff` · `openraildata/network-rail-gis` · `opentraveldata/opentraveldata` · `shoon94parkk-del/mileway-award-monitor` · `WorldHealthOrganization/WHO-ITB` · `yealexchen/flyai` |
+| 🔴 **declara AUSENCIA explícitamente** | 2 | `lyestarzalt/x-dispatch` (PROPIETARIA + UNLICENSED) · [prhost/fnrh-sdk](https://github.com/prhost/fnrh-sdk) (`proprietary` en `composer.json`) |
+
+📌 **`opentraveldata/opentraveldata` y `datasets/airport-codes` siguen sin conceder nada**, y son dos de las
+fuentes de datos de aeropuertos más citadas del vertical. **Es la misma forma que esta KB registra desde la
+pasada 7 sobre OpenTravel: el vocabulario de la industria existe y no tiene licencia.**
+🔴 **Y los dos de la segunda fila importan más de lo que su número sugiere: `UNKNOWN` y `PROPIETARIA` son
+respuestas OPUESTAS para un estudio y hasta esta pasada caían en el mismo cajón.**
+
+### 🥇 La corrección que un engagement puede usar hoy
+
+**El plano de CARGA AÉREA de esta KB está bajo `UPL-1.0`** —[riege/one-record-converter](https://github.com/riege/one-record-converter)
+(13★), [riege/cargoxml-jaxb](https://github.com/riege/cargoxml-jaxb) (2★) y los demás de la familia—, y hasta
+esta pasada el lector de mapa los devolvía como `ILEGIBLE`. **`UPL-1.0` es de las licencias más permisivas que
+existen: más que MIT en materia de patentes.** 🔴 **Un equipo que hubiera filtrado por la salida del lector
+habría descartado la implementación de referencia de IATA ONE Record por "sin licencia legible".**
+
+### LÍMITES DE FUENTE MEDIDOS EN ESTA PASADA
+
+✅ **FUNCIONA:** `raw.githubusercontent.com` (200, **3.594 sondas**) · `git ls-remote --symref` —**resolvió la
+rama en 105 de 105**— · `gh api search/repositories` (devuelve `pushed_at`, `stargazers_count`,
+`license.spdx_id`) · `WebSearch` (las 8 consultas obligadas).
+🔴 **NO FUNCIONA:** `curl -sI` (**403, vigésima pasada**) · `gh api repos/{slug}` y `.../contents/...` (**403**
+para repositorios ajenos ⇒ **`LICENSES/` NO SE PUEDE LISTAR**; lo obtenido del locus 5 es un **SUELO**, jamás un
+inventario).
+🔴 **El campo `license` de la API sobre `98-M6`: 5 de 5 MAL — 2 CIEGOS y 3 INCOMPLETOS**, y **las tres
+incompletitudes esconden la licencia MÁS PERMISIVA del repositorio**.
+🥇 **Y la inversión que hay que declarar: sobre los dos `riege`, la API acertó (`UPL-1.0`) y el lector de esta
+KB estuvo CIEGO.** Primer caso en 22 pasadas en que, de los dos canales, el mejor es la API.
+📌 **`gmilano/travel-kb` hubo que adjuntarlo con `add_repo(access:push)`: presupuéstese, tercera pasada.**

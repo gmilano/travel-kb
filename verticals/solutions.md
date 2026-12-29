@@ -4278,3 +4278,40 @@ cuando una plataforma vertical trae **datos de ejemplo, catálogos o padrones** 
 de 104 repositorios del sustrato, **uno** (`jpatokal/openflights`) separa datos y código por fichero, y lo hace
 en la dirección que **amplía** lo utilizable —datos `ODbL-1.0` bajo código `AGPL-3.0`—. **Suponer herencia le
 habría costado a un engagement un dataset de 1.693★ que sí puede usar.**
+
+## Pasada 98 (2026-12-29) — la consulta de plataformas devuelve el mismo inventario por TERCERA vez, y esta pasada puede decir qué licencia tiene cada pieza sin volver a preguntar
+
+La consulta obligada `open source platform travel ERP CRM MIT Apache` devolvió, un ciclo más, **cero plataformas
+nuevas de GitHub**. Lo que trajo:
+
+| lo devuelto | dónde vive | licencia | ¿utilizable por un estudio? |
+|---|---|---|---|
+| **ICARO** — gestión para agencias y turoperadores | SourceForge, **no GitHub** | **GPLv2** | copyleft fuerte; no entra en el criterio MIT/Apache/BSD |
+| **travelcrm** — CRM Pyramid para empresas de viaje | PyPI | **no declarada en la fuente** | ⚠️ **no se afirma nada sin leer el cuerpo** |
+| **Travilo** — reservas, ticketing, finanzas, B2B, visados | SourceForge | **no declarada en la fuente** | ⚠️ ídem |
+| **PHPTravels** «open source» | web de proveedor | *«MIT, GPL, Apache-2.0 y similares»* | 🔴 **página de marketing con edición Pro de pago: la licencia depende de la EDICIÓN, y la fuente no la distingue** |
+| **ERPNext** | GitHub | **GPL-3.0** | copyleft; el ERP genérico, no de viaje |
+
+🔑 **Tres pasadas preguntando lo mismo devuelven el mismo cuadro, y el valor ya no está en volver a preguntar.**
+La plataforma más estrellada del vertical sigue siendo **QloApps (14.725★, OSL-3.0** con su cláusula de
+despliegue externo**)**, y la que un estudio puede cerrar sigue siendo **Apache OFBiz (Apache-2.0, 805★)**, que
+no es de viaje. **Nada de eso se ha movido.**
+
+### 🔴 Lo que esta pasada SÍ añade a la elección de plataforma, y es nuevo
+
+**Antes de descartar una plataforma por su licencia, compruébese que el lector sabe leerla.** Medido esta
+pasada: **6 familias que las tablas de esta KB publican —`UPL-1.0`, `MIT-0`, `Etalab-2.0`, `CC-BY-3.0-IGO`,
+`EUPL-1.1` y `OLFL-1.3`— no las resolvía su propio lector** (`98-D5`), y **dos repositorios del plano de carga
+aérea estaban publicados como «ilegible» siendo `UPL-1.0`**, que es **más permisiva que MIT**.
+
+🔑 **La consecuencia para una elección de plataforma es directa y va en la dirección cara:** un filtro
+automático que descarte lo que su lector no resuelve **descarta lo permisivo junto con lo desconocido**, y
+«no se encontró» no se parece a un error. 🔴 **Regla operativa: `ILEGIBLE` y `SIN CONCESIÓN` son estados
+distintos y el segundo nunca se deriva del primero.**
+
+📌 **Y la regla de la 97 sigue vigente y esta pasada la confirma sobre más repositorios:** cuando una plataforma
+trae **datos, catálogos o padrones** en el mismo árbol que el código, **hay que mirar si tienen fichero propio
+antes de suponer que heredan la licencia del repositorio.** Medido sobre `98-M2` = 105: **sólo
+[jpatokal/openflights](https://github.com/jpatokal/openflights) separa datos y código por fichero en la
+dirección que AMPLÍA lo utilizable** (datos `ODbL-1.0` bajo código `AGPL-3.0-only`). **Suponer herencia cuesta
+un dataset de 1.693★ que sí se puede usar.**

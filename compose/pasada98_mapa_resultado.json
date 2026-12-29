@@ -1,0 +1,4576 @@
+[
+ {
+  "slug": "a-sit-plus/wallet-relying-party",
+  "existe": true,
+  "rama": "develop",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "adamf/jetway",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "akiba-labs/japan-tax-free-refund",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT",
+   "<manifiesto>/package.json": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    },
+    "<manifiesto>/package.json": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "alexprengere/neobase",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "alexwoolford/faa-registry-mirror",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT",
+   "<manifiesto>/Cargo.toml": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    },
+    "<manifiesto>/Cargo.toml": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "alibaba-flyai/flyai-skill",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "amadeus4dev/amadeus-open-api-specification",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "AndyQ/NFCPassportReader",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "Azure-Samples/azure-ai-travel-agents",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE.md": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE.md": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "benct/iata-utils",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "benstaydev/japan-stay-tax",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT",
+   "<manifiesto>/package.json": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    },
+    "<manifiesto>/package.json": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "BlinkTagInc/node-gtfs",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE.md": "MIT",
+   "<manifiesto>/package.json": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE.md": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    },
+    "<manifiesto>/package.json": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "borski/travel-hacking-toolkit",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "chokonaira/eudi-trust",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0",
+   "<manifiesto>/package.json": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    },
+    "<manifiesto>/package.json": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "craveup-oss/opensource-loyalty",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0",
+   "packages/cli/LICENSE": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "6-SUBPAQUETE"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,6-SUBPAQUETE",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    },
+    "packages/cli/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "cre8/eudi-hub-monitor",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "crewlm/crew-rules",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "cyanheads/faa-aircraft-registry-mcp-server",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0",
+   "<manifiesto>/package.json": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    },
+    "<manifiesto>/package.json": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "Danceiny/gotry",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT",
+   "<manifiesto>/package.json": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    },
+    "<manifiesto>/package.json": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "datasets/airport-codes",
+  "existe": true,
+  "rama": "main",
+  "mapa": {},
+  "sondas": 34,
+  "locus": [],
+  "n_licencias_distintas": 0,
+  "licencias": [],
+  "mapa_multiple": false,
+  "dictamen": "no se encontro concesion en 34 rutas (rama main) — NO se afirma «sin licencia» (ob. 82)",
+  "norm": {
+   "crudas": [],
+   "canonicas": [],
+   "no_licencia": {},
+   "detalle": {},
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "DATEX-II-EU/Extensions",
+  "existe": true,
+  "rama": "main",
+  "mapa": {},
+  "sondas": 34,
+  "locus": [],
+  "n_licencias_distintas": 0,
+  "licencias": [],
+  "mapa_multiple": false,
+  "dictamen": "no se encontro concesion en 34 rutas (rama main) — NO se afirma «sin licencia» (ob. 82)",
+  "norm": {
+   "crudas": [],
+   "canonicas": [],
+   "no_licencia": {},
+   "detalle": {},
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "datex2-tools/datex2-xml2json",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE.md": "OSL-2.1",
+   "<manifiesto>/pyproject.toml": "EUPL-1.2"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 2,
+  "licencias": [
+   "EUPL-1.2",
+   "OSL-2.1"
+  ],
+  "mapa_multiple": true,
+  "dictamen": "2 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "EUPL-1.2",
+    "OSL-2.1"
+   ],
+   "canonicas": [
+    "EUPL-1.2",
+    "OSL-2.1"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE.md": {
+     "crudo": "OSL-2.1",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "OSL-2.1"
+     ],
+     "efectiva": "OSL-2.1"
+    },
+    "<manifiesto>/pyproject.toml": {
+     "crudo": "EUPL-1.2",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "EUPL-1.2"
+     ],
+     "efectiva": "EUPL-1.2"
+    }
+   },
+   "multiple_crudo": true,
+   "multiple_normalizado": true
+  }
+ },
+ {
+  "slug": "davidmegginson/ourairports-data",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Unlicense"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "conflictos": [
+   "LICENSE: PROPIETARIA tambien pega (non-commercial) pero NO gana a una familia nombrada"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Unlicense"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "Unlicense"
+   ],
+   "canonicas": [
+    "Unlicense"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Unlicense",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Unlicense"
+     ],
+     "efectiva": "Unlicense"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "dbwls99706/deadends.dev",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT",
+   "<manifiesto>/pyproject.toml": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    },
+    "<manifiesto>/pyproject.toml": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "Eginn-33/csca-masterlist-tools",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "egite/E-s-VRS-Database-Updater",
+  "existe": true,
+  "rama": "python-port",
+  "mapa": {
+   "<raiz>/LICENSE.txt": "CC0-1.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "CC0-1.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "CC0-1.0"
+   ],
+   "canonicas": [
+    "CC0-1.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE.txt": {
+     "crudo": "CC0-1.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "CC0-1.0"
+     ],
+     "efectiva": "CC0-1.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "entur/netex-gtfs-converter-java",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE.txt": "EUPL-1.2",
+   "<manifiesto>/pom.xml": "EUPL-1.2 with modifications"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 2,
+  "licencias": [
+   "EUPL-1.2",
+   "EUPL-1.2 with modifications"
+  ],
+  "mapa_multiple": true,
+  "dictamen": "2 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "EUPL-1.2",
+    "EUPL-1.2 with modifications"
+   ],
+   "canonicas": [
+    "EUPL-1.2"
+   ],
+   "no_licencia": {
+    "<manifiesto>/pom.xml": "DESCONOCIDO:modifications"
+   },
+   "detalle": {
+    "<raiz>/LICENSE.txt": {
+     "crudo": "EUPL-1.2",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "EUPL-1.2"
+     ],
+     "efectiva": "EUPL-1.2"
+    },
+    "<manifiesto>/pom.xml": {
+     "crudo": "EUPL-1.2 with modifications",
+     "tipo": "EXCEPCION",
+     "operandos": [
+      "EUPL-1.2",
+      "DESCONOCIDO:modifications"
+     ],
+     "efectiva": "EUPL-1.2"
+    }
+   },
+   "multiple_crudo": true,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "es-ine/mcp",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE.md": "EUPL-1.2",
+   "<manifiesto>/pyproject.toml": "EUPL-1.2"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "EUPL-1.2"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "EUPL-1.2"
+   ],
+   "canonicas": [
+    "EUPL-1.2"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE.md": {
+     "crudo": "EUPL-1.2",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "EUPL-1.2"
+     ],
+     "efectiva": "EUPL-1.2"
+    },
+    "<manifiesto>/pyproject.toml": {
+     "crudo": "EUPL-1.2",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "EUPL-1.2"
+     ],
+     "efectiva": "EUPL-1.2"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "eu-digital-identity-wallet/eudi-srv-verifier-endpoint",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "eurostat/eurostat-map",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<raiz>/LICENSE": "EUPL-1.2",
+   "<manifiesto>/package.json": "EUPL-1.2"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "EUPL-1.2"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "EUPL-1.2"
+   ],
+   "canonicas": [
+    "EUPL-1.2"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "EUPL-1.2",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "EUPL-1.2"
+     ],
+     "efectiva": "EUPL-1.2"
+    },
+    "<manifiesto>/package.json": {
+     "crudo": "EUPL-1.2",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "EUPL-1.2"
+     ],
+     "efectiva": "EUPL-1.2"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "exxamalte/python-georss-ingv-centro-nazionale-terremoti-client",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0",
+   "<manifiesto>/pyproject.toml": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    },
+    "<manifiesto>/pyproject.toml": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "exxamalte/python-georss-nrcan-earthquakes-client",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0",
+   "<manifiesto>/pyproject.toml": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    },
+    "<manifiesto>/pyproject.toml": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "exxamalte/python-georss-qld-bushfire-alert-client",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0",
+   "<manifiesto>/pyproject.toml": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    },
+    "<manifiesto>/pyproject.toml": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "gmrtd/gmrtd",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "google-agentic-commerce/AP2",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0",
+   "<manifiesto>/pyproject.toml": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    },
+    "<manifiesto>/pyproject.toml": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "google/travel-impact-model",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "CC-BY-4.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "CC-BY-4.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "CC-BY-4.0"
+   ],
+   "canonicas": [
+    "CC-BY-4.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "CC-BY-4.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "CC-BY-4.0"
+     ],
+     "efectiva": "CC-BY-4.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "gtfs-zone/gtfs-zone-feed-list",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE.txt": "AGPL-3.0",
+   ".gitignore": "AGPL-3.0-or-later",
+   "scripts/**": "AGPL-3.0-or-later",
+   ".github/**": "AGPL-3.0-or-later",
+   "*.md": "AGPL-3.0-or-later",
+   "*.json": "AGPL-3.0-or-later",
+   "*.toml": "AGPL-3.0-or-later",
+   "*.yml": "AGPL-3.0-or-later",
+   "LICENSES/CC-BY-4.0.txt": "CC-BY-4.0",
+   "LICENSES/AGPL-3.0-or-later.txt": "AGPL-3.0-or-later"
+  },
+  "sondas": 46,
+  "locus": [
+   "1-FICHERO",
+   "3-REUSE.toml",
+   "5-LICENSES/(SUELO)"
+  ],
+  "conflictos": [
+   "LICENSE.txt: PROPIETARIA tambien pega (noncommercial) pero NO gana a una familia nombrada"
+  ],
+  "n_licencias_distintas": 3,
+  "licencias": [
+   "AGPL-3.0",
+   "AGPL-3.0-or-later",
+   "CC-BY-4.0"
+  ],
+  "mapa_multiple": true,
+  "dictamen": "3 licencia(s) en 10 ruta(s) via locus 1-FICHERO,3-REUSE.toml,5-LICENSES/(SUELO)",
+  "norm": {
+   "crudas": [
+    "AGPL-3.0",
+    "AGPL-3.0-or-later",
+    "CC-BY-4.0"
+   ],
+   "canonicas": [
+    "AGPL-3.0-only",
+    "AGPL-3.0-or-later",
+    "CC-BY-4.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE.txt": {
+     "crudo": "AGPL-3.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "AGPL-3.0-only"
+     ],
+     "efectiva": "AGPL-3.0-only"
+    },
+    ".gitignore": {
+     "crudo": "AGPL-3.0-or-later",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "AGPL-3.0-or-later"
+     ],
+     "efectiva": "AGPL-3.0-or-later"
+    },
+    "scripts/**": {
+     "crudo": "AGPL-3.0-or-later",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "AGPL-3.0-or-later"
+     ],
+     "efectiva": "AGPL-3.0-or-later"
+    },
+    ".github/**": {
+     "crudo": "AGPL-3.0-or-later",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "AGPL-3.0-or-later"
+     ],
+     "efectiva": "AGPL-3.0-or-later"
+    },
+    "*.md": {
+     "crudo": "AGPL-3.0-or-later",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "AGPL-3.0-or-later"
+     ],
+     "efectiva": "AGPL-3.0-or-later"
+    },
+    "*.json": {
+     "crudo": "AGPL-3.0-or-later",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "AGPL-3.0-or-later"
+     ],
+     "efectiva": "AGPL-3.0-or-later"
+    },
+    "*.toml": {
+     "crudo": "AGPL-3.0-or-later",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "AGPL-3.0-or-later"
+     ],
+     "efectiva": "AGPL-3.0-or-later"
+    },
+    "*.yml": {
+     "crudo": "AGPL-3.0-or-later",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "AGPL-3.0-or-later"
+     ],
+     "efectiva": "AGPL-3.0-or-later"
+    },
+    "LICENSES/CC-BY-4.0.txt": {
+     "crudo": "CC-BY-4.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "CC-BY-4.0"
+     ],
+     "efectiva": "CC-BY-4.0"
+    },
+    "LICENSES/AGPL-3.0-or-later.txt": {
+     "crudo": "AGPL-3.0-or-later",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "AGPL-3.0-or-later"
+     ],
+     "efectiva": "AGPL-3.0-or-later"
+    }
+   },
+   "multiple_crudo": true,
+   "multiple_normalizado": true
+  }
+ },
+ {
+  "slug": "iblsoft/iwxxm-validator",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "imorte/passport-index-data",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "infoBMKG/data-cap",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "invopop/gobl",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "JEYFAR/datos-abiertos-rnt-mvc",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "jmrplens/phonometry",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT",
+   "<manifiesto>/pyproject.toml": "MIT AND LicenseRef-EASA-ANP"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 2,
+  "licencias": [
+   "MIT",
+   "MIT AND LicenseRef-EASA-ANP"
+  ],
+  "mapa_multiple": true,
+  "dictamen": "2 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "MIT",
+    "MIT AND LicenseRef-EASA-ANP"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {
+    "<manifiesto>/pyproject.toml": "LicenseRef:EASA-ANP"
+   },
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    },
+    "<manifiesto>/pyproject.toml": {
+     "crudo": "MIT AND LicenseRef-EASA-ANP",
+     "tipo": "CONJUNCION",
+     "operandos": [
+      "MIT",
+      "LicenseRef:EASA-ANP"
+     ],
+     "efectiva": null
+    }
+   },
+   "multiple_crudo": true,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "jpatokal/openflights",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<raiz>/LICENSE": "AGPL-3.0",
+   "<manifiesto>/composer.json": "AGPL-3.0-only",
+   "data/LICENSE": "ODbL-1.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO",
+   "7-DATOS"
+  ],
+  "conflictos": [
+   "LICENSE: PROPIETARIA tambien pega (noncommercial) pero NO gana a una familia nombrada"
+  ],
+  "n_licencias_distintas": 3,
+  "licencias": [
+   "AGPL-3.0",
+   "AGPL-3.0-only",
+   "ODbL-1.0"
+  ],
+  "mapa_multiple": true,
+  "dictamen": "3 licencia(s) en 3 ruta(s) via locus 1-FICHERO,2-MANIFIESTO,7-DATOS",
+  "norm": {
+   "crudas": [
+    "AGPL-3.0",
+    "AGPL-3.0-only",
+    "ODbL-1.0"
+   ],
+   "canonicas": [
+    "AGPL-3.0-only",
+    "ODbL-1.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "AGPL-3.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "AGPL-3.0-only"
+     ],
+     "efectiva": "AGPL-3.0-only"
+    },
+    "<manifiesto>/composer.json": {
+     "crudo": "AGPL-3.0-only",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "AGPL-3.0-only"
+     ],
+     "efectiva": "AGPL-3.0-only"
+    },
+    "data/LICENSE": {
+     "crudo": "ODbL-1.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "ODbL-1.0"
+     ],
+     "efectiva": "ODbL-1.0"
+    }
+   },
+   "multiple_crudo": true,
+   "multiple_normalizado": true
+  }
+ },
+ {
+  "slug": "junzis/pyModeS",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "GPL-3.0",
+   "<manifiesto>/pyproject.toml": "GNU GPL v3"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "conflictos": [
+   "LICENSE: PROPIETARIA tambien pega (proprietary, noncommercial) pero NO gana a una familia nombrada"
+  ],
+  "n_licencias_distintas": 2,
+  "licencias": [
+   "GNU GPL v3",
+   "GPL-3.0"
+  ],
+  "mapa_multiple": true,
+  "dictamen": "2 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "GNU GPL v3",
+    "GPL-3.0"
+   ],
+   "canonicas": [
+    "GPL-3.0-only"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "GPL-3.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "GPL-3.0-only"
+     ],
+     "efectiva": "GPL-3.0-only"
+    },
+    "<manifiesto>/pyproject.toml": {
+     "crudo": "GNU GPL v3",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "GPL-3.0-only"
+     ],
+     "efectiva": "GPL-3.0-only"
+    }
+   },
+   "multiple_crudo": true,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "jvillatox/loyaltyos",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "Jxck-S/FAA-LADD-Archive",
+  "existe": true,
+  "rama": "main",
+  "mapa": {},
+  "sondas": 34,
+  "locus": [],
+  "n_licencias_distintas": 0,
+  "licencias": [],
+  "mapa_multiple": false,
+  "dictamen": "no se encontro concesion en 34 rutas (rama main) — NO se afirma «sin licencia» (ob. 82)",
+  "norm": {
+   "crudas": [],
+   "canonicas": [],
+   "no_licencia": {},
+   "detalle": {},
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "Jxck-S/plane-notify",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Elastic-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "conflictos": [
+   "LICENSE: PROPIETARIA tambien pega (All rights reserved, No Commercial Use, non-commercial) pero NO gana a una familia nombrada"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Elastic-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "Elastic-2.0"
+   ],
+   "canonicas": [
+    "Elastic-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Elastic-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Elastic-2.0"
+     ],
+     "efectiva": "Elastic-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "Kamra-PMS/kamra-pms",
+  "existe": true,
+  "rama": "develop",
+  "mapa": {
+   "<raiz>/license.txt": "Apache-2.0",
+   "<manifiesto>/pyproject.toml": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/license.txt": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    },
+    "<manifiesto>/pyproject.toml": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "keysethq/kurtaxe-daten",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "CC-BY-4.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "CC-BY-4.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "CC-BY-4.0"
+   ],
+   "canonicas": [
+    "CC-BY-4.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "CC-BY-4.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "CC-BY-4.0"
+     ],
+     "efectiva": "CC-BY-4.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "konstantint/PassportEye",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "LAX0509/prospeccion-datos-abiertos",
+  "existe": true,
+  "rama": "main",
+  "mapa": {},
+  "sondas": 34,
+  "locus": [],
+  "n_licencias_distintas": 0,
+  "licencias": [],
+  "mapa_multiple": false,
+  "dictamen": "no se encontro concesion en 34 rutas (rama main) — NO se afirma «sin licencia» (ob. 82)",
+  "norm": {
+   "crudas": [],
+   "canonicas": [],
+   "no_licencia": {},
+   "detalle": {},
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "li0ard/icaopkd",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT",
+   "<manifiesto>/package.json": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    },
+    "<manifiesto>/package.json": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "liketrek/TREK",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "AGPL-3.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "conflictos": [
+   "LICENSE: PROPIETARIA tambien pega (noncommercial) pero NO gana a una familia nombrada"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "AGPL-3.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "AGPL-3.0"
+   ],
+   "canonicas": [
+    "AGPL-3.0-only"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "AGPL-3.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "AGPL-3.0-only"
+     ],
+     "efectiva": "AGPL-3.0-only"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "lyestarzalt/x-dispatch",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "PROPIETARIA",
+   "<manifiesto>/package.json": "UNLICENSED"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 2,
+  "licencias": [
+   "PROPIETARIA",
+   "UNLICENSED"
+  ],
+  "mapa_multiple": true,
+  "dictamen": "2 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "PROPIETARIA",
+    "UNLICENSED"
+   ],
+   "canonicas": [],
+   "no_licencia": {
+    "<raiz>/LICENSE": "AUSENCIA:PROPIETARIA",
+    "<manifiesto>/package.json": "AUSENCIA:UNLICENSED"
+   },
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "PROPIETARIA",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "AUSENCIA:PROPIETARIA"
+     ],
+     "efectiva": "AUSENCIA:PROPIETARIA"
+    },
+    "<manifiesto>/package.json": {
+     "crudo": "UNLICENSED",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "AUSENCIA:UNLICENSED"
+     ],
+     "efectiva": "AUSENCIA:UNLICENSED"
+    }
+   },
+   "multiple_crudo": true,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "martincito306/rnt-turismo-bi",
+  "existe": true,
+  "rama": "main",
+  "mapa": {},
+  "sondas": 34,
+  "locus": [],
+  "n_licencias_distintas": 0,
+  "licencias": [],
+  "mapa_multiple": false,
+  "dictamen": "no se encontro concesion en 34 rutas (rama main) — NO se afirma «sin licencia» (ob. 82)",
+  "norm": {
+   "crudas": [],
+   "canonicas": [],
+   "no_licencia": {},
+   "detalle": {},
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "mborsetti/airportsdata",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT",
+   "<manifiesto>/pyproject.toml": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    },
+    "<manifiesto>/pyproject.toml": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "mgoberfield/GIFTs",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<raiz>/LICENSE.md": "GPL-3.0-or-later",
+   "<raiz>/COPYING": "GPL-3.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "conflictos": [
+   "COPYING: PROPIETARIA tambien pega (proprietary, noncommercial) pero NO gana a una familia nombrada"
+  ],
+  "n_licencias_distintas": 2,
+  "licencias": [
+   "GPL-3.0",
+   "GPL-3.0-or-later"
+  ],
+  "mapa_multiple": true,
+  "dictamen": "2 licencia(s) en 2 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "GPL-3.0",
+    "GPL-3.0-or-later"
+   ],
+   "canonicas": [
+    "GPL-3.0-only",
+    "GPL-3.0-or-later"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE.md": {
+     "crudo": "GPL-3.0-or-later",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "GPL-3.0-or-later"
+     ],
+     "efectiva": "GPL-3.0-or-later"
+    },
+    "<raiz>/COPYING": {
+     "crudo": "GPL-3.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "GPL-3.0-only"
+     ],
+     "efectiva": "GPL-3.0-only"
+    }
+   },
+   "multiple_crudo": true,
+   "multiple_normalizado": true
+  }
+ },
+ {
+  "slug": "michaelpersonal/trip-optimizer",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<manifiesto>/package.json": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<manifiesto>/package.json": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "Mik2503/hospitality-mcp",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT",
+   "<manifiesto>/package.json": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    },
+    "<manifiesto>/package.json": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "ministryofjustice/Tipstaff",
+  "existe": true,
+  "rama": "master",
+  "mapa": {},
+  "sondas": 34,
+  "locus": [],
+  "n_licencias_distintas": 0,
+  "licencias": [],
+  "mapa_multiple": false,
+  "dictamen": "no se encontro concesion en 34 rutas (rama master) — NO se afirma «sin licencia» (ob. 82)",
+  "norm": {
+   "crudas": [],
+   "canonicas": [],
+   "no_licencia": {},
+   "detalle": {},
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "MobilityData/gbfs",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<raiz>/LICENSE": "CC-BY-3.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "CC-BY-3.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "CC-BY-3.0"
+   ],
+   "canonicas": [
+    "CC-BY-3.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "CC-BY-3.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "CC-BY-3.0"
+     ],
+     "efectiva": "CC-BY-3.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "MobilityData/gtfs-validator",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "MobilityData/mobility-database-catalogs",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "moryakovdv/iwxxmConverter",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "motis-project/motis",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "napcore-tools/web-awesome_napcore_tools",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT",
+   "<manifiesto>/package.json": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    },
+    "<manifiesto>/package.json": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "nicolarigolli/affitti-brevi-italia",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "noskillish/bankmcp",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT",
+   "<manifiesto>/package.json": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    },
+    "<manifiesto>/package.json": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "OpenBankingUK/conformance-suite",
+  "existe": true,
+  "rama": "develop",
+  "mapa": {
+   "<raiz>/LICENSE.md": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE.md": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "openraildata/network-rail-gis",
+  "existe": true,
+  "rama": "main",
+  "mapa": {},
+  "sondas": 34,
+  "locus": [],
+  "n_licencias_distintas": 0,
+  "licencias": [],
+  "mapa_multiple": false,
+  "dictamen": "no se encontro concesion en 34 rutas (rama main) — NO se afirma «sin licencia» (ob. 82)",
+  "norm": {
+   "crudas": [],
+   "canonicas": [],
+   "no_licencia": {},
+   "detalle": {},
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "opentraveldata/opentraveldata",
+  "existe": true,
+  "rama": "master",
+  "mapa": {},
+  "sondas": 34,
+  "locus": [],
+  "n_licencias_distintas": 0,
+  "licencias": [],
+  "mapa_multiple": false,
+  "dictamen": "no se encontro concesion en 34 rutas (rama master) — NO se afirma «sin licencia» (ob. 82)",
+  "norm": {
+   "crudas": [],
+   "canonicas": [],
+   "no_licencia": {},
+   "detalle": {},
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "prhost/fnrh-sdk",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<manifiesto>/composer.json": "proprietary"
+  },
+  "sondas": 34,
+  "locus": [
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "proprietary"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "proprietary"
+   ],
+   "canonicas": [],
+   "no_licencia": {
+    "<manifiesto>/composer.json": "AUSENCIA:PROPIETARIA"
+   },
+   "detalle": {
+    "<manifiesto>/composer.json": {
+     "crudo": "proprietary",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "AUSENCIA:PROPIETARIA"
+     ],
+     "efectiva": "AUSENCIA:PROPIETARIA"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "procivis/one-core",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0",
+   "<manifiesto>/Cargo.toml": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    },
+    "<manifiesto>/Cargo.toml": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "public-transport/transitous",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "feeds/**.json": "CC0-1.0",
+   "website/data/*.json": "CC0-1.0",
+   "ansible/roles/nginx/files/robots.txt": "CC0-1.0",
+   "ansible/roles/feed-proxy/files/robots.txt": "CC0-1.0",
+   "ansible/roles/feed-proxy/templates/feed-proxy.key": "CC0-1.0",
+   "LICENSES/MIT.txt": "MIT",
+   "LICENSES/Apache-2.0.txt": "Apache-2.0",
+   "LICENSES/CC0-1.0.txt": "CC0-1.0",
+   "LICENSES/AGPL-3.0-or-later.txt": "AGPL-3.0-or-later",
+   "LICENSES/GPL-3.0-or-later.txt": "GPL-3.0-or-later",
+   "LICENSES/CC-BY-SA-4.0.txt": "CC-BY-SA-4.0",
+   "LICENSES/GPL-2.0-or-later.txt": "GPL-2.0-or-later"
+  },
+  "sondas": 46,
+  "locus": [
+   "3-REUSE.toml",
+   "5-LICENSES/(SUELO)"
+  ],
+  "n_licencias_distintas": 7,
+  "licencias": [
+   "AGPL-3.0-or-later",
+   "Apache-2.0",
+   "CC-BY-SA-4.0",
+   "CC0-1.0",
+   "GPL-2.0-or-later",
+   "GPL-3.0-or-later",
+   "MIT"
+  ],
+  "mapa_multiple": true,
+  "dictamen": "7 licencia(s) en 12 ruta(s) via locus 3-REUSE.toml,5-LICENSES/(SUELO)",
+  "norm": {
+   "crudas": [
+    "AGPL-3.0-or-later",
+    "Apache-2.0",
+    "CC-BY-SA-4.0",
+    "CC0-1.0",
+    "GPL-2.0-or-later",
+    "GPL-3.0-or-later",
+    "MIT"
+   ],
+   "canonicas": [
+    "AGPL-3.0-or-later",
+    "Apache-2.0",
+    "CC-BY-SA-4.0",
+    "CC0-1.0",
+    "GPL-2.0-or-later",
+    "GPL-3.0-or-later",
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "feeds/**.json": {
+     "crudo": "CC0-1.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "CC0-1.0"
+     ],
+     "efectiva": "CC0-1.0"
+    },
+    "website/data/*.json": {
+     "crudo": "CC0-1.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "CC0-1.0"
+     ],
+     "efectiva": "CC0-1.0"
+    },
+    "ansible/roles/nginx/files/robots.txt": {
+     "crudo": "CC0-1.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "CC0-1.0"
+     ],
+     "efectiva": "CC0-1.0"
+    },
+    "ansible/roles/feed-proxy/files/robots.txt": {
+     "crudo": "CC0-1.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "CC0-1.0"
+     ],
+     "efectiva": "CC0-1.0"
+    },
+    "ansible/roles/feed-proxy/templates/feed-proxy.key": {
+     "crudo": "CC0-1.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "CC0-1.0"
+     ],
+     "efectiva": "CC0-1.0"
+    },
+    "LICENSES/MIT.txt": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    },
+    "LICENSES/Apache-2.0.txt": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    },
+    "LICENSES/CC0-1.0.txt": {
+     "crudo": "CC0-1.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "CC0-1.0"
+     ],
+     "efectiva": "CC0-1.0"
+    },
+    "LICENSES/AGPL-3.0-or-later.txt": {
+     "crudo": "AGPL-3.0-or-later",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "AGPL-3.0-or-later"
+     ],
+     "efectiva": "AGPL-3.0-or-later"
+    },
+    "LICENSES/GPL-3.0-or-later.txt": {
+     "crudo": "GPL-3.0-or-later",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "GPL-3.0-or-later"
+     ],
+     "efectiva": "GPL-3.0-or-later"
+    },
+    "LICENSES/CC-BY-SA-4.0.txt": {
+     "crudo": "CC-BY-SA-4.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "CC-BY-SA-4.0"
+     ],
+     "efectiva": "CC-BY-SA-4.0"
+    },
+    "LICENSES/GPL-2.0-or-later.txt": {
+     "crudo": "GPL-2.0-or-later",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "GPL-2.0-or-later"
+     ],
+     "efectiva": "GPL-2.0-or-later"
+    }
+   },
+   "multiple_crudo": true,
+   "multiple_normalizado": true
+  }
+ },
+ {
+  "slug": "pvilas/hospedajes",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "GPL-3.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "conflictos": [
+   "LICENSE: PROPIETARIA tambien pega (proprietary, noncommercial) pero NO gana a una familia nombrada"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "GPL-3.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "GPL-3.0"
+   ],
+   "canonicas": [
+    "GPL-3.0-only"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "GPL-3.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "GPL-3.0-only"
+     ],
+     "efectiva": "GPL-3.0-only"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "Qloapps/QloApps",
+  "existe": true,
+  "rama": "develop",
+  "mapa": {
+   "<raiz>/LICENSE.md": "OSL-3.0",
+   "<manifiesto>/composer.json": "OSL-3.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "OSL-3.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "OSL-3.0"
+   ],
+   "canonicas": [
+    "OSL-3.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE.md": {
+     "crudo": "OSL-3.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "OSL-3.0"
+     ],
+     "efectiva": "OSL-3.0"
+    },
+    "<manifiesto>/composer.json": {
+     "crudo": "OSL-3.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "OSL-3.0"
+     ],
+     "efectiva": "OSL-3.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "rarimo/passport-zk-circuits",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT",
+   "<manifiesto>/package.json": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    },
+    "<manifiesto>/package.json": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "realtimetrains/nr-reference-data",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "CC-BY-4.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "CC-BY-4.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "CC-BY-4.0"
+   ],
+   "canonicas": [
+    "CC-BY-4.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "CC-BY-4.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "CC-BY-4.0"
+     ],
+     "efectiva": "CC-BY-4.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "riege/cargoxml-jaxb",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "UPL-1.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "UPL-1.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "UPL-1.0"
+   ],
+   "canonicas": [
+    "UPL-1.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "UPL-1.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "UPL-1.0"
+     ],
+     "efectiva": "UPL-1.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "riege/one-record-converter",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE.md": "UPL-1.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "UPL-1.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "UPL-1.0"
+   ],
+   "canonicas": [
+    "UPL-1.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE.md": {
+     "crudo": "UPL-1.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "UPL-1.0"
+     ],
+     "efectiva": "UPL-1.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "sebastienrousseau/camt053",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0",
+   "<manifiesto>/pyproject.toml": "Apache-2.0 OR MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 2,
+  "licencias": [
+   "Apache-2.0",
+   "Apache-2.0 OR MIT"
+  ],
+  "mapa_multiple": true,
+  "dictamen": "2 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0",
+    "Apache-2.0 OR MIT"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    },
+    "<manifiesto>/pyproject.toml": {
+     "crudo": "Apache-2.0 OR MIT",
+     "tipo": "DISYUNCION",
+     "operandos": [
+      "Apache-2.0",
+      "MIT"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": true,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "SEMICeu/sdep",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE.md": "EUPL-1.2"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "EUPL-1.2"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "EUPL-1.2"
+   ],
+   "canonicas": [
+    "EUPL-1.2"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE.md": {
+     "crudo": "EUPL-1.2",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "EUPL-1.2"
+     ],
+     "efectiva": "EUPL-1.2"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "SetOff-Org/setoff-engine",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0",
+   "<manifiesto>/Cargo.toml": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    },
+    "<manifiesto>/Cargo.toml": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "shoon94parkk-del/mileway-award-monitor",
+  "existe": true,
+  "rama": "main",
+  "mapa": {},
+  "sondas": 34,
+  "locus": [],
+  "n_licencias_distintas": 0,
+  "licencias": [],
+  "mapa_multiple": false,
+  "dictamen": "no se encontro concesion en 34 rutas (rama main) — NO se afirma «sin licencia» (ob. 82)",
+  "norm": {
+   "crudas": [],
+   "canonicas": [],
+   "no_licencia": {},
+   "detalle": {},
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "sirosfoundation/siros-wrpac-tool",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "BSD-2"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "BSD-2"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "BSD-2"
+   ],
+   "canonicas": [
+    "BSD-2-Clause"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "BSD-2",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "BSD-2-Clause"
+     ],
+     "efectiva": "BSD-2-Clause"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "sivakumar-mahalingam/fastmrz",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0",
+   "<manifiesto>/pyproject.toml": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    },
+    "<manifiesto>/pyproject.toml": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "tczyliu/china-travel-kit",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT",
+   "<manifiesto>/pyproject.toml": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    },
+    "<manifiesto>/pyproject.toml": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "TelivityAI/haip",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0",
+   "<manifiesto>/package.json": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    },
+    "<manifiesto>/package.json": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "TelivityAI/otaip",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0",
+   "<manifiesto>/package.json": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    },
+    "<manifiesto>/package.json": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "tmfg/digitraffic-road",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<raiz>/LICENSE.txt": "EUPL-1.2"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "EUPL-1.2"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "EUPL-1.2"
+   ],
+   "canonicas": [
+    "EUPL-1.2"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE.txt": {
+     "crudo": "EUPL-1.2",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "EUPL-1.2"
+     ],
+     "efectiva": "EUPL-1.2"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "tomtom-international/openlr",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0",
+   "<manifiesto>/pom.xml": "Apache v2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 2,
+  "licencias": [
+   "Apache v2.0",
+   "Apache-2.0"
+  ],
+  "mapa_multiple": true,
+  "dictamen": "2 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "Apache v2.0",
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    },
+    "<manifiesto>/pom.xml": {
+     "crudo": "Apache v2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": true,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "transitland/transitland-atlas",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE.txt": "CC-BY-4.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "CC-BY-4.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "CC-BY-4.0"
+   ],
+   "canonicas": [
+    "CC-BY-4.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE.txt": {
+     "crudo": "CC-BY-4.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "CC-BY-4.0"
+     ],
+     "efectiva": "CC-BY-4.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "Trip-com-Group/trip-deals-plugin",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "tsenger/vdstools",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "usdot-jpo-ode/wzdx",
+  "existe": true,
+  "rama": "develop",
+  "mapa": {
+   "<raiz>/LICENSE": "CC0-1.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "CC0-1.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "CC0-1.0"
+   ],
+   "canonicas": [
+    "CC0-1.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "CC0-1.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "CC0-1.0"
+     ],
+     "efectiva": "CC0-1.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "vradarserver/standing-data",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "CC0-1.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "CC0-1.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "CC0-1.0"
+   ],
+   "canonicas": [
+    "CC0-1.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "CC0-1.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "CC0-1.0"
+     ],
+     "efectiva": "CC0-1.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "wmixvideo/nfe",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0",
+   "<manifiesto>/pom.xml": "Apache License, Version 2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 2,
+  "licencias": [
+   "Apache License, Version 2.0",
+   "Apache-2.0"
+  ],
+  "mapa_multiple": true,
+  "dictamen": "2 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "Apache License, Version 2.0",
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    },
+    "<manifiesto>/pom.xml": {
+     "crudo": "Apache License, Version 2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": true,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "WorldHealthOrganization/WHO-ITB",
+  "existe": true,
+  "rama": "main",
+  "mapa": {},
+  "sondas": 34,
+  "locus": [],
+  "n_licencias_distintas": 0,
+  "licencias": [],
+  "mapa_multiple": false,
+  "dictamen": "no se encontro concesion en 34 rutas (rama main) — NO se afirma «sin licencia» (ob. 82)",
+  "norm": {
+   "crudas": [],
+   "canonicas": [],
+   "no_licencia": {},
+   "detalle": {},
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "xoolive/traffic",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<manifiesto>/pyproject.toml": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<manifiesto>/pyproject.toml": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "yealexchen/flyai",
+  "existe": true,
+  "rama": "main",
+  "mapa": {},
+  "sondas": 34,
+  "locus": [],
+  "n_licencias_distintas": 0,
+  "licencias": [],
+  "mapa_multiple": false,
+  "dictamen": "no se encontro concesion en 34 rutas (rama main) — NO se afirma «sin licencia» (ob. 82)",
+  "norm": {
+   "crudas": [],
+   "canonicas": [],
+   "no_licencia": {},
+   "detalle": {},
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "yenbuilds/flightfabric-desktop",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE.md": "AGPL-3.0",
+   "<manifiesto>/package.json": "AGPL-3.0-only"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "conflictos": [
+   "LICENSE.md: PROPIETARIA tambien pega (noncommercial) pero NO gana a una familia nombrada"
+  ],
+  "n_licencias_distintas": 2,
+  "licencias": [
+   "AGPL-3.0",
+   "AGPL-3.0-only"
+  ],
+  "mapa_multiple": true,
+  "dictamen": "2 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "AGPL-3.0",
+    "AGPL-3.0-only"
+   ],
+   "canonicas": [
+    "AGPL-3.0-only"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE.md": {
+     "crudo": "AGPL-3.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "AGPL-3.0-only"
+     ],
+     "efectiva": "AGPL-3.0-only"
+    },
+    "<manifiesto>/package.json": {
+     "crudo": "AGPL-3.0-only",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "AGPL-3.0-only"
+     ],
+     "efectiva": "AGPL-3.0-only"
+    }
+   },
+   "multiple_crudo": true,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "zero-to-mastery/travel-guide",
+  "existe": true,
+  "rama": "master",
+  "mapa": {
+   "<raiz>/LICENSE": "MIT",
+   "<manifiesto>/package.json": "MIT"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO",
+   "2-MANIFIESTO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "MIT"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 2 ruta(s) via locus 1-FICHERO,2-MANIFIESTO",
+  "norm": {
+   "crudas": [
+    "MIT"
+   ],
+   "canonicas": [
+    "MIT"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    },
+    "<manifiesto>/package.json": {
+     "crudo": "MIT",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "MIT"
+     ],
+     "efectiva": "MIT"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ },
+ {
+  "slug": "zkpassport/circuits",
+  "existe": true,
+  "rama": "main",
+  "mapa": {
+   "<raiz>/LICENSE": "Apache-2.0"
+  },
+  "sondas": 34,
+  "locus": [
+   "1-FICHERO"
+  ],
+  "n_licencias_distintas": 1,
+  "licencias": [
+   "Apache-2.0"
+  ],
+  "mapa_multiple": false,
+  "dictamen": "1 licencia(s) en 1 ruta(s) via locus 1-FICHERO",
+  "norm": {
+   "crudas": [
+    "Apache-2.0"
+   ],
+   "canonicas": [
+    "Apache-2.0"
+   ],
+   "no_licencia": {},
+   "detalle": {
+    "<raiz>/LICENSE": {
+     "crudo": "Apache-2.0",
+     "tipo": "SIMPLE",
+     "operandos": [
+      "Apache-2.0"
+     ],
+     "efectiva": "Apache-2.0"
+    }
+   },
+   "multiple_crudo": false,
+   "multiple_normalizado": false
+  }
+ }
+]

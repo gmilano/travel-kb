@@ -20914,3 +20914,187 @@ contradicción OSL-2.1/EUPL-1.2 de `datex2-xml2json`** · **la `CC-BY-4.0` decla
    lo declaró antes de medir, así que LATAM no se podía contestar desde aquí. Sigue abierta, sin excusa nueva.**
 8. ⚠️ **DEUDA DE IDIOMA, DÉCIMA PASADA DE FLOTA** (`ja`/`hi`/`th`/`vi`/`ko`/`id`): el censo tiene **1.539 feeds
    japoneses** y esta KB no ha medido una sola vez en japonés.
+
+## 736. 🥇🥇🥇 **Ocho de cada trece «licencias múltiples» eran UNA licencia escrita dos veces, y el instrumento que lo midió no sabía leer seis familias que estas tablas publican** — 2026-12-29, pasada 98
+
+La nominación 1 de la 97 pedía **normalizar antes de comparar y volver a contar**. Implementada sobre el estrato
+**COMPLETO** (`98-M2` = 105 repositorios, **3.594 sondas**):
+
+| | valor |
+|---|---|
+| `98-M5` — más de un valor de licencia **en crudo** | **13** |
+| `98-M6` — más de una licencia **tras normalizar** | **5** |
+| **disueltos** | **8 de `98-M5` = 13, el 61,5 %** |
+
+⇒ **`98-P1(a)` ACIERTO.** Y los 8 se disuelven por **cuatro mecanismos distintos**, de los que **sólo dos son
+ruido tipográfico**: 3 por grafía, 2 por sufijo de alcance redundante, **2 porque eran una EXPRESIÓN** (`A OR B`
+es una elección del licenciatario, `A AND B` son dos obligaciones) y **1 porque eran DOS DECLARACIONES DE
+AUSENCIA** (`PROPIETARIA` + `UNLICENSED`) que un `len(set(...))` cuenta como dos licencias.
+
+🔑 **El hallazgo de tipo, y es el que vale: `UNLICENSED` no es `Unlicense`.** Uno es el marcador de npm para
+**ausencia de concesión** y el otro es una **dedicación al dominio público**. Difieren en una letra y son
+**opuestos**. **Para un estudio, "propietaria" y "sin licencia" tampoco son dos permisos: son dos maneras de
+decir que no hay permiso, y una tiene a quién pedírselo.**
+
+## 737. Marcador del sobre `compose/predictions_pasada98.md` — **3 ACIERTOS · 6 REFUTADAS**, y las refutaciones enseñan más que los aciertos — 2026-12-29, pasada 98
+
+| id | afirmación sellada | veredicto | medido |
+|---|---|---|---|
+| **`98-P1(a)`** | normalizar REDUCE estrictamente el recuento, sobre `98-M4` ≥ 60 | ✅ **ACIERTO** | `98-M4` = 92; **13 → 5** |
+| **`98-P1(b)`** | ≥ 1/3 de los miembros NUEVOS de `98-M5` se disuelven | 🔴 **REFUTADA** | **0 de 1** |
+| **`98-P1(c)`** | ≥1 superviviente con dirección distinta de `IGUAL`/`SIN-RUTA`, sin usar `openflights` ni `transitous` | 🔴 **REFUTADA** | los otros 3 son **los tres `SIN-RUTA-DE-DATOS`** |
+| **`98-P2`** | la pertenencia del estrato NO es estable: diferencia simétrica ≥ 10 | 🔴 **REFUTADA** | **0** |
+| **`98-P3(a)`** | las 4 consultas regionales devuelven 0 repositorios | ✅ **ACIERTO** | 0, **decimoquinta pasada** |
+| **`98-P3(b)`** | las 4 globales devuelven ≥1 repositorio NUEVO | 🔴 **REFUTADA** | **0, segunda vez consecutiva** |
+| **`98-P4`** | la sonda de ruido `#38` devuelve ≥1 FUERTE no-falso | 🔴 **REFUTADA** | **0 FUERTE en las dos agujas** |
+| **`98-P5(a)`** | el chequeo 14 de la 96 **SE CORRE** (obligación, no predicción) | ✅ **CUMPLIDO** | corrido; **primera vez en tres pasadas** |
+| **`98-P5(b)`** | al correrlo, ≥1 de sus rojos es un FALSO POSITIVO | 🔴 **REFUTADA** | **0 rojos** |
+| **`98-P6`** | la API reporta mal > 50 % de `98-M6` (si `98-M6` ≥ 4) | ✅ **ACIERTO** | **5 de `98-M6` = 5, el 100 %**: 2 ciegos, 3 incompletos |
+
+🔑 **3 de 9 no es un buen marcador y las dos refutaciones que importan son sobre MIS PROPIAS COTAS, no sobre el
+mundo:**
+
+1. 🥇 **`98-P1(b)` SE REFUTA SOBRE UN DENOMINADOR DE UNO.** De los 13 de `98-M5`, **12 eran exactamente las 12
+   entradas que la 97 ya había leído y publicado**, y el sello me prohibía (con razón) predecir sobre ellas. El
+   único miembro nuevo era **`mgoberfield/GIFTs`**, que **sobrevive**. 🔴 **Una cota cuyo denominador lo decide
+   la lista de publicaciones de la pasada anterior no es una cota.** Es **`89-P1` de `retail` con el signo
+   cambiado**: allí la cota se cumplió al doble y no explicó nada; aquí se refuta sobre `n = 1` y tampoco
+   explica nada. **Se puntúa REFUTADA porque el falsador disparó; lo que no se hace es presentar el 0 de 1 como
+   un resultado sobre las licencias.**
+2. 🥇 **`98-P2` SE REFUTA A CERO Y LA REFUTACIÓN ES LA BUENA NOTICIA.** Predije que el estrato no sería estable
+   porque *la KB se cita a sí misma*. **Diferencia simétrica entre el estrato de antes de la 97 y el de hoy:
+   0 — los mismos 105 slugs, sin una entrada ni una salida.** Y la causa es la definición: **contar FICHEROS
+   DISTINTOS (tope 8) en vez de OCURRENCIAS hace la métrica insensible a que una pasada repita un slug.**
+   🔴 **Comprobado contra la otra definición: por ocurrencias el estrato sí se movió (178 → 179).** ⇒ **La
+   definición que reproduce la cifra heredada es ADEMÁS la estable, y eso no se sabía al sellar.**
+3. ⬜ **`98-P5(b)` SE REFUTA Y LA REFUTACIÓN ES BUENA NOTICIA SOBRE EL CHEQUEO AJENO.** Predije que el chequeo
+   14 de la 96 —corrido por fin, tras dos pasadas evitándolo— reproduciría la forma `96-D10` (*un chequeo de
+   vocabulario no distingue COMETER un error de DENUNCIARLO*) y daría al menos un falso positivo. **Dio 0
+   rojos.** 🔑 **El chequeo 14 estaba bien y lo que faltaba era correrlo**; lo que la 97 describió como
+   sospechoso era su propio chequeo 13, no éste. 🔴 **Y la ironía que hay que registrar: los falsos positivos
+   los dio MI chequeo 7, por `96-D9` — ver `98-D9`.**
+
+## 738. 🔧 **Nueve defectos, los NUEVE de mis propios instrumentos y SEIS cazados por fixtura, auditoría o la puerta antes de publicar** — y las nominaciones para la pasada 99 — 2026-12-29, pasada 98
+
+- **`98-D1`** ⬜ **UNA FIXTURA MÍA ESTABA MAL Y EL CÓDIGO TENÍA RAZÓN.** Escribí
+  `pertenece("public-transport/transitous") == "DEBIL"` esperando que `transit` entrase por la mitad `owner`;
+  devolvió **`FUERTE`**, porque **`transitous` contiene `transit` en la mitad `repo`**, que es justo donde
+  `Patrón 126` manda usar subcadena. 🔑 **Se conservó como caso de PRECEDENCIA entre las dos mitades.** Y una
+  segunda fixtura mía también fallaba por la razón equivocada: usé `bus` dentro de `githubusercontent`, que es
+  el ejemplo famoso de `96-D5`, **sin notar que `bus` nunca estuvo en la lista de agujas de dominio**. **Habría
+  sido un VERDE QUE NO MIDE NADA: pasa por una razón que no es la suya.**
+- **`98-D2`** 🔴 **EL NORMALIZADOR COMETIÓ EL ERROR QUE EXISTE PARA ARREGLAR.** Mi primera `_forma()` colapsaba
+  los separadores a un espacio, así que `Apache v2.0` daba `apache v2 0` mientras la tabla decía `apache v20`:
+  **dos "formas normales" que no coincidían.** 🔑 **Una forma normal sólo sirve si la MISMA función normaliza
+  LAS DOS PARTES de la comparación** — por eso la tabla de sinónimos pasa ahora sus propias claves por `_forma`
+  en vez de escribirlas normalizadas a mano, **y una colisión entre dos canónicos distintos ABORTA la carga.**
+- **`98-D3`** 🔴 **EL `break` QUE LA 97 QUITÓ DEL LOCUS 1 SEGUÍA EN EL LOCUS 2, EN SU PROPIO FICHERO.** `97-D6`
+  es literalmente *«el instrumento escrito para demostrar 'no pares en la primera ruta' paraba en la primera
+  ruta»*, y el arreglo tocó el locus 1 **dejando el `break` idéntico un locus más abajo** (manifiestos). Un
+  repositorio con `package.json` **y** `pyproject.toml` que declarasen cosas distintas devolvía **sólo el
+  primero de la lista**. 🔑 **Arreglar un defecto en la instancia donde se encontró no lo arregla en la clase, y
+  la clase estaba en el mismo fichero, 40 líneas más abajo.**
+- **`98-D4`** ⬜ **UN `with` EN PROSA NO ES EL OPERADOR `WITH` DE SPDX.** `entur/netex-gtfs-converter-java`
+  declara `EUPL-1.2 with modifications` en su `pom.xml`; mi parser lo trató como una **excepción SPDX** y
+  devolvió `EUPL-1.2` + `DESCONOCIDO:modifications`. **El valor efectivo acertó y el motivo era falso.** 🔑 Se
+  deja declarado y NO se arregla estrechando el reconocedor: `95-D1` → `96-D7` → `97-D6` → **cuatro pasadas
+  seguidas** mostrando que estrechar crea el falso negativo simétrico. **El `DESCONOCIDO:` ya lo imprime, que es
+  la conducta correcta.**
+- **`98-D5`** 🥇🔴 **EL DEFECTO MÁS CARO: EL INSTRUMENTO NO SABÍA LO QUE SUS PROPIAS TABLAS SABEN.** Los dos
+  únicos cuerpos `ILEGIBLE` del estrato (`riege/cargoxml-jaxb`, `riege/one-record-converter`) son **`UPL-1.0`**,
+  y **`agents/top.md` los publica así desde pasadas anteriores, con bytes y huella**. Barrida la brecha con el
+  normalizador como juez: **6 familias publicadas que el lector no resolvía** contra 33 que sí. 🔑 **Es `96-D4`
+  por TERCERA pasada consecutiva y en su forma más pura: no era una receta escrita sin implementar, era un DATO
+  YA PUBLICADO que el instrumento no consultaba.** ⇒ `Patrón 130`. Arreglado: `98-M4` **90 → 92**.
+- **`98-D6`** 🔴 **Y LA CONTRAMEDIDA DE `98-D5` TRAJO SU PROPIO FALSO POSITIVO, CAZADO ANTES DE PUBLICAR.**
+  Detecté los identificadores de licencia de las tablas **por su FORMA** (`XXX-N.N`) y la sonda devolvió **24
+  candidatos, de los que 18 NO eran licencias**: `NOM-012-TUR-2016` (norma turística mexicana del DOF),
+  `NR-28` (norma laboral brasileña), `CVE-2025-52940` (una vulnerabilidad de TETRA), `DS-3053`, `W-2`.
+  🔑 **`89-D7` de `retail` y `97-D2` otra vez: detectar algo por su FORMA admite todo lo que tiene esa forma**, y
+  esta KB habla de normas y de CVEs en los mismos ficheros en que habla de licencias. **El número publicado (6)
+  es el que sobrevivió a una auditoría manual, no el que devolvió la sonda**, y los cinco falsos están ahora
+  como fixtura NEGATIVA en el normalizador.
+- **`98-D7`** 🔴 **UNA HUELLA PUBLICADA QUE NO REPRODUCE — Y ES LA PRIMERA VEZ QUE SE RE-COMPRUEBA UNA.**
+  `agents/top.md:1944-1945` publica los dos ficheros de `riege` como **1.873 B / sha256 `a217930c3503`**,
+  diciendo expresamente *«los mismos bytes»*. **Medido hoy: 1.871 B / `d4a5559ce0ab`.** Siguen siendo idénticos
+  **entre sí** y **no a lo publicado**. 🔑 **No se puede decidir desde aquí si el fichero cambió o si la medida
+  anterior estaba mal, y se declara así en vez de elegir la explicación cómoda.** 🔴 **Lo accionable es otro: una
+  huella existe para volver a comprobarse y ésta es la primera vez que esta KB lo hace.**
+- **`98-D8`** ⬜ **MI PROPIO CHEQUEO 11 LEYÓ `rc=1` CON LOS TRES AUTOTESTS EN VERDE.** Al reescribir el
+  `__main__` del lector perdí la rama «sin argumentos» que la 97 sí tenía, así que ejecutarlo sin lista de
+  slugs lanzaba `IndexError`. **La puerta corría los autotests, los veía pasar, y suspendía por el código de
+  retorno.** 🔑 **Un chequeo que ejecuta un instrumento mide DOS cosas —que los autotests pasan y que el
+  programa sabe salir— y las confunde en un solo número.** Arreglado imprimiendo el uso y saliendo con 0.
+- **`98-D9`** 🔴 **`96-D9` POR TERCERA VEZ, Y ESTA VEZ ME MORDIÓ A MÍ.** Heredé el chequeo 7 con la lista de
+  denominadores de la 97 y **esta pasada selló SEIS**. El chequeo acusó a la línea que cita mi propia
+  predicción **`98-P6`, que SÍ nombra su denominador**. 🔑 **Un chequeo de higiene heredado verbatim codifica
+  el vocabulario de la pasada ANTERIOR y acusa a la actual de un defecto que no tiene** — lo que la 96 midió
+  con `E1`..`E5` y la 97 con los suyos: **tres pasadas, tres industrias, la misma forma.** Y el chequeo 13
+  trajo la variante simétrica: exigía la secuencia GLOBAL entera sin saltos y disparó sobre **dos saltos
+  PREEXISTENTES** de `intel/trends.md` —`(566 → 0)` y `(6 → 567)`, de una lista citada hace cientos de
+  secciones—, **acusando a esta pasada de un defecto ajeno**. Acotado a **lo añadido**, igual que el chequeo 2,
+  y **declarado en vez de ensanchado en silencio**. 🥇 **De los 4 rojos que dio la puerta, 3 eran suyos y 1
+  mío** (una proporción con el denominador escrito en palabras, *«100 % sobre cinco»*, reescrita como
+  **«5 de `98-M6` = 5»**). **La puerta se gana el sitio: el rojo que importaba estaba entre los falsos.**
+
+### LÍMITES DE FUENTE MEDIDOS EN ESTA PASADA
+
+✅ **FUNCIONA:** `raw.githubusercontent.com` · `git ls-remote --symref` (**105 de 105**) ·
+`gh api search/repositories` · `WebSearch` (las 8 consultas).
+🔴 **NO FUNCIONA:** `curl -sI` (**403, vigésima pasada**) · `gh api repos/{slug}` y `.../contents/` (**403**
+para repos ajenos ⇒ `LICENSES/` **no se puede listar**; el locus 5 da un **SUELO**).
+🥇 **Y la inversión a declarar: sobre los dos `riege` la API acertó y el lector propio estuvo CIEGO.**
+
+### ⛔ MEDIDO Y NO VIRGEN — NO REABRIR
+
+Lo heredado de la 74–97, **y nuevo de la 98:** los seis denominadores `98-M1`–`98-M6` y sus cifras · **el
+reparto 13 → 5 y sus cuatro mecanismos** · **`98-M3` = 105 de 105** · **las 6 familias de `98-D5`** · **`UPL-1.0`
+en los dos `riege`** · **la huella `d4a5559ce0ab` de 1.871 B** · **los 18 falsos positivos de forma de `98-D6`** ·
+**la diferencia simétrica 0 del estrato**.
+
+### SATURADO / PRODUCE
+
+- 🔴 **SATURADAS LAS OCHO, SEGUNDA PASADA CONSECUTIVA.** Las 4 regionales (decimoquinta) y las 4 globales
+  (segunda). Los dos candidatos que parecían nuevos —`TelivityAI/otaip` y `Trunks820/Yuntu`— **ya estaban
+  publicados aquí (39 y 32 coincidencias)**, comprobado con `grep` **antes** de escribir una fila.
+- 🔴 **LA SONDA DE RUIDO TAMBIÉN: 0 en las dos agujas** — y el cero mide el FILTRO, no el canal, porque el plano
+  de esta pasada es transversal (⇒ `Patrón 129`).
+- 🥇 **PRODUCE MÁS QUE NINGUNA, CUARTA PASADA SEGUIDA: LEER EL ARTEFACTO QUE YA SE TIENE.** Las tres cosas que
+  esta pasada publica —el recuento 13→5, las 6 familias de `98-D5` y la huella de `98-D7`— **salieron de
+  repositorios que YA estaban en estas tablas**. **Cero descubrimiento, todo relectura.** 🔑 **Y esta vez el
+  artefacto releído no fue un repositorio ajeno: fue ESTA KB.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 99
+
+1. 🥇🥇🥇 **QUE LA PUERTA COMPRUEBE `Patrón 130` EN CADA PASADA.** La brecha de `98-D5` **se reabre sola** cada
+   vez que una pasada publica una familia nueva sin enseñársela al lector. *Pregunta falsable: tras sembrar las
+   6, ¿cuántas familias publicadas quedan sin resolver, y aparece alguna nueva en lo que publique la 99?*
+   **Bar: 0.** 🔴 **Y hágase con un extractor que NO detecte por forma** (`98-D6`): la lista de candidatos se
+   audita o no se publica. **Cero red.**
+2. 🥇🥇 **RE-COMPROBAR LAS HUELLAS PUBLICADAS.** `98-D7` es la primera re-comprobación de una huella en esta KB
+   y **falló**. *Pregunta: de las huellas sha256 publicadas en `agents/top.md` y `repos/foundations.md`,
+   ¿cuántas reproducen hoy?* **Declárese `n_min` antes.** 🔑 **Es cero descubrimiento y toda verificación, que es
+   el canal que esta KB lleva cuatro pasadas midiendo como el más productivo.**
+3. 🔴 **QUITAR EL `break` DEL LOCUS 2 FUE UN ARREGLO; FALTA LA MEDIDA.** `98-D3` se corrigió pero
+   **ningún repositorio del estrato resultó tener dos manifiestos en conflicto**, así que el arreglo está **sin
+   un solo caso que lo ejercite**. *Pregunta: sobre `98-M1` = 1.710, ¿cuántos repos tienen ≥2 manifiestos, y en
+   cuántos discrepan?* 🔴 **Un arreglo sin caso que lo pruebe es una hipótesis.**
+4. 🔴 **EL LOCUS 7 —EL MAPA QUE APUNTA FUERA DEL REPOSITORIO— SIGUE SIN INSTRUMENTO, SEGUNDA PASADA.**
+   `gtfs-zone` declara que `data/` *«keeps each source catalog's license»* y esta pasada lo volvió a clasificar
+   como `SIN-RUTA-DE-DATOS`, que **no es lo mismo que "no hay mapa"**. 🔑 **Para un vertical hecho de espejos,
+   ésta es la pregunta de licencia que más engagements va a tocar, y van dos pasadas nombrándola.**
+5. ⬜ **`98-P6` CON DENOMINADOR MAYOR.** **5 de `98-M6` = 5** es el 100 %, y cinco no es una mayoría medible. *Pregunta: sobre ≥ 10 repositorios con
+   mapa real tras normalizar, ¿cuántos reporta la API completos?* **Depende de ensanchar el estrato por debajo
+   de ≥5 ficheros, que ya es aritmética: el escalón de 4 ficheros añade 131.**
+6. ✅ **CERRADO Y NO RE-NOMINAR:** la nominación 1 de la 97 (**normalizar y recontar: implementada y medida,
+   §736**) · la 2 (**estrato completo sin tope: barrido entero, `98-M2` = 105**) · **la 6-bis** (el chequeo 14
+   de la 96 **SE CORRIÓ** esta pasada y dio **0 rojos**: estaba bien y lo que faltaba era correrlo). 🔴 **`97-D4` queda cerrado; `97-D3` queda cerrado quitando el
+   tope, no eligiendo desempate.**
+7. 🔴 **LA DEUDA DE `retail`, UNDÉCIMA PASADA DE FLOTA:** `families_in()` no lee `PROPIETARIO` ni `TODOS LOS
+   DERECHOS RESERVADOS`. **`travel` las tiene en su lector y esta pasada las verifica POR FIXTURA** — y pagó:
+   `prhost/fnrh-sdk` y `lyestarzalt/x-dispatch` habrían caído en «desconocido». **Sigue siendo SÓLO el de
+   `travel`.**
+8. ⚠️ **DEUDA DE IDIOMA, UNDÉCIMA PASADA DE FLOTA** (`ja`/`hi`/`th`/`vi`/`ko`/`id`): el censo tiene **1.539
+   feeds japoneses** y esta KB no ha medido una sola vez en japonés. 🔴 **Y la nominación 7 de la 96 (un
+   artefacto CON atribución regional para LATAM) sigue abierta, TERCERA pasada: las licencias no tienen país y
+   el sobre lo declaró antes de medir.**

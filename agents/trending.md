@@ -14,6 +14,65 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 98: **el normalizador que arregla el recuento ajeno no sabía leer SEIS familias que estas mismas tablas publican** — 13 «múltiples» caen a 5, y 8 de las 13 eran una licencia escrita dos veces
+
+> **Serie de ruido #38** (`compose/pasada98_serie_ruido.py`). 🔴 **El id se DERIVA en código, no se lee del
+> campo de flota:** `rotation.json` decía `travel: 23` y el máximo local LEÍDO EN LOS FICHEROS era **#37**. Se
+> publica desde `max(23, 37) + 1`. **Undécima pasada consecutiva de flota en que el campo miente** (gaming 322
+> abajo · enterprise 30 arriba · media 568 abajo · retail 281 abajo · travel 14 abajo).
+
+### 🆕 Serie de ruido #38 — **0 FUERTE en las dos agujas, y el cero DICE algo sobre la obligación 114, no sobre el canal**
+
+Agujas selladas sobre el plano de esta pasada: `spdx-tools` (nombre propio largo) contra `spdx` (acrónimo
+corto), continuando la **ley del acrónimo** que la 97 vio invertirse por primera vez en seis mediciones.
+
+| aguja | `total_count` | página | FUERTE | DÉBIL |
+|---|---|---|---|---|
+| `spdx-tools` (largo) | 129 | 30 | **0** | **0** |
+| `spdx` (corto) | 1.817 | 30 | **0** | **0** |
+
+🔴 **Cero en las dos, así que la ley del acrónimo NO ES MEDIBLE esta pasada: no hay nada que ordenar.**
+⇒ **`98-P4` REFUTADA** (el falsador era «0 fuertes»). Se publica el cero.
+
+🔑 **Y el cero tiene una causa estructural que vale más que el resultado: la obligación 114 manda sacar la aguja
+del plano de la pasada, y el plano de ESTA pasada no es de viaje — es de LICENCIAS.** Un filtro de dominio
+travel sobre consultas SPDX devuelve cero **por construcción**, y habría devuelto cero con cualquier aguja.
+⇒ **La obligación 114 asume tácitamente que el plano de la pasada es un plano de INDUSTRIA.** Cuando el plano es
+transversal (licencias, tipos, instrumentos), la sonda de ruido mide el filtro, no el canal. **Se declara como
+límite de la obligación, no como fallo de la sonda.** ⇒ `Patrón 129`.
+
+### ✅ `Patrón 126` en código, y la fixtura que lo prueba
+
+El autotest incluye el caso que refutó a la 96: `pertenece("transitive-bullshit/create-react-library")` devuelve
+**`NO`**, porque `transit` cae en la mitad **`owner`**, que se evalúa **por palabra**. 🥇 **Y la fixtura que más
+enseñó fue la que escribí mal:** puse `public-transport/transitous` esperando `DÉBIL` y el código devolvió
+`FUERTE` **con razón** — `transitous` contiene `transit` en la mitad **`repo`**, que es justo donde la subcadena
+es correcta. **La fixtura estaba mal, no el código** (`98-D1`). Se conservó como caso de PRECEDENCIA.
+
+### 🔴 Y las ocho consultas obligadas: CERO repositorios nuevos, **por segunda vez consecutiva en las dos mitades**
+
+| canal | veredicto | detalle |
+|---|---|---|
+| **4 consultas REGIONALES** | 🔴 **SATURADAS, decimoquinta pasada consecutiva** | Skift · Phocuswright · Deloitte · Expedia · Marriott Bonvoy · MarketsandMarkets · PhocusWire. **Prensa, no código.** ⇒ `98-P3(a)` **ACIERTO** |
+| **4 consultas GLOBALES** | 🔴 **CERO, segunda vez** | ⇒ `98-P3(b)` **REFUTADA** |
+
+Los dos candidatos que parecían nuevos **ya estaban publicados en esta KB**, y se comprobó con `grep` sobre los
+8 ficheros **antes** de escribir una fila:
+
+| candidato devuelto hoy | API | estado real en esta KB |
+|---|---|---|
+| [TelivityAI/otaip](https://github.com/TelivityAI/otaip) — *«Open Travel AI Platform»* | 50★, Apache-2.0 | 🔴 **39 coincidencias en el corpus**: ya publicado |
+| [Trunks820/Yuntu](https://github.com/Trunks820/Yuntu) — *«AI travel planning engine»* | 54★, MIT | 🔴 **32 coincidencias en el corpus**: ya publicado |
+
+Y el resto de lo devuelto fue **framework general, no viaje** (OpenHands, Browser-Use, MetaGPT, AutoGPT), **o
+estaba fuera de GitHub** (ICARO en SourceForge bajo GPLv2, `travelcrm` en PyPI, Travilo en SourceForge), **o ya
+medido como inexistente** (`pydevcasts/travelai`, que esta KB midió así en la pasada 87 y el agregador sigue
+sirviendo, **once pasadas después**).
+
+🔑 **La lección de la 97 se confirma en vez de refinarse: un canal saturado no deja de responder, empieza a
+devolverte tu propio trabajo.** Esta pasada añade el método que lo hace barato: **`grep` del slug sobre los 8
+ficheros ANTES de escribir la fila.** Sin ese paso, `otaip` y `Yuntu` se publican hoy como hallazgos.
+
 ## 2026-12-29 — pasada 97: **el `break` del lector de mapas** — el instrumento escrito para demostrar «no pares en la primera ruta» paraba en la primera ruta, y por eso una especificación de 933★ llevaba publicada como «ilegible»
 
 > **Serie de ruido #37** (`compose/pasada97_serie_ruido.py`). 🔴 **El id se DERIVA en código, no se lee del

@@ -7088,3 +7088,51 @@ La consulta global `top open source AI agents travel 2026 github MIT` devolvió 
 an open-source, AI-powered personal travel assistant… and its repo lists the license as MIT»*. **Medido hoy:
 no se encontró concesión en 34 rutas.** 🔴 **Cuarto locus, cuarta pasada, misma respuesta.** El README no es
 vinculante y el agregador no lo comprueba.
+
+## Pasada 98 (2026-12-29) — 🥇🥇🥇 **ocho de cada trece «licencias múltiples» eran UNA licencia escrita dos veces, y seis familias que esta misma tabla publica no las sabía leer su propio lector**
+
+> **Estrato COMPLETO `98-M2` = 105 repositorios** (los citados por ≥5 de los 8 ficheros de contenido, **sin
+> tope**, desempate sellado `s.lower()` == `sort -f`). **3.594 sondas.** Denominadores sellados antes de medir:
+> `98-M1` 1.710 · `98-M2` 105 · `98-M3` 105 existen · `98-M4` **92** resolvieron · `98-M5` 13 · `98-M6` **5**.
+
+### 🥇 Las filas que esta pasada CORRIGE en esta misma tabla
+
+| Repo | ★ | decía | **dice** | causa, leída en los bytes |
+|------|---|-------|----------|---------------------------|
+| [riege/cargoxml-jaxb](https://github.com/riege/cargoxml-jaxb) | 2 | el lector de mapa devolvía `ILEGIBLE` | 🥇 **`UPL-1.0`** | **la familia `UPL-1.0` no estaba en el lector** — y esta tabla ya la publicaba (`98-D5`) |
+| [riege/one-record-converter](https://github.com/riege/one-record-converter) | 13 | ídem | 🥇 **`UPL-1.0`** | ídem. **Mismos bytes que el anterior** (1.871 B, `d4a5559ce0ab`) |
+| [tomtom-international/openlr](https://github.com/tomtom-international/openlr) | — | «dos licencias» | **UNA: `Apache-2.0`** | `Apache v2.0` ≡ `Apache-2.0` tras normalizar |
+| [wmixvideo/nfe](https://github.com/wmixvideo/nfe) | — | «dos licencias» | **UNA: `Apache-2.0`** | `Apache License, Version 2.0` ≡ `Apache-2.0` |
+| [junzis/pyModeS](https://github.com/junzis/pyModeS) | — | «dos licencias» | **UNA: `GPL-3.0-only`** | `GNU GPL v3` ≡ `GPL-3.0` |
+| [yenbuilds/flightfabric-desktop](https://github.com/yenbuilds/flightfabric-desktop) | — | «dos licencias» | **UNA: `AGPL-3.0-only`** | `AGPL-3.0` + `AGPL-3.0-only` es el MISMO alcance escrito dos veces |
+| [sebastienrousseau/camt053](https://github.com/sebastienrousseau/camt053) | — | «dos licencias» | **UNA EXPRESIÓN: `Apache-2.0 OR MIT`** ⇒ efectiva **`MIT`** | disyunción: **el licenciatario elige**, así que AMPLÍA |
+| [jmrplens/phonometry](https://github.com/jmrplens/phonometry) | 148 | «dos licencias» | **`MIT` + una referencia que hay que LEER** | `MIT AND LicenseRef-EASA-ANP`: conjunción, y `LicenseRef-` **no es un identificador SPDX** |
+| 🔴 [lyestarzalt/x-dispatch](https://github.com/lyestarzalt/x-dispatch) | — | «dos licencias» | 🔴 **CERO licencias** | `LICENSE` = **PROPIETARIA** y `package.json` = **UNLICENSED**: **dos declaraciones de AUSENCIA**, no dos permisos |
+
+🔑 **La fila que más enseña es la última.** `UNLICENSED` es el marcador de **npm para ausencia de concesión** y
+`len(set(...))` lo cuenta como «una licencia más». **Para un estudio, «propietaria» y «sin licencia» no son dos
+permisos: son dos maneras de decir que no hay permiso**, y una es «pide autorización» mientras la otra es «no
+hay a quién pedírsela». 🔴 **Archivarlas junto a `MIT` es un error de TIPO, y ningún recuento lo arregla.**
+
+### 🔴 `98-D5` — las seis familias que esta tabla publica y su propio lector no resolvía
+
+| familia | dónde la publica esta KB | ¿la leía el lector? |
+|---|---|---|
+| **`UPL-1.0`** | `agents/top.md` y `repos/foundations.md`, **con tamaño y huella**, en 6 repos de `riege` | 🔴 **NO** |
+| **`MIT-0`** (*MIT No Attribution*) | `tsegers/opendeco`, 939 B, huella `744958847158` | 🔴 **NO** |
+| **`Etalab-2.0`** | `backmarket-oss/dac7` (esquemas y ejemplos) | 🔴 **NO** |
+| **`CC-BY-3.0-IGO`** | `WorldHealthOrganization/smart-ips-pilgrimage` | 🔴 **NO** |
+| **`EUPL-1.1`** | `thomsonreuters/eessi-as4.net`, 13.386 B, huella `70b1a5257aad` | 🔴 **NO** |
+| **`OLFL-1.3`** | declarada en Packagist, *licencia propia de la fundación* | 🔴 **NO** |
+
+**Las seis están ahora en `FAMILIAS_DE_TABLA`, con fixtura propia y colocadas LAS ÚLTIMAS de la cadena, para no
+cambiar ni un veredicto heredado.** Tras el arreglo, `98-M4` sube de **90 a 92 de `98-M2` = 105 (87,6 %)**.
+
+🔑 **Es `96-D4` por tercera pasada consecutiva, y en su forma más pura: no era una receta escrita sin
+implementar — era un DATO YA PUBLICADO, con huella sha256, que el instrumento no consultaba.**
+
+### ⚠️ `yealexchen/flyai`, decimonovena medición — y ahora con los dos estados a la vez
+
+La consulta global devolvió otra vez que `flyai` *«lists the license as MIT»*. **Medido hoy: está en `98-M3`
+(existe, `ls-remote` resuelve) y FUERA de `98-M4` (no resolvió concesión en 34 rutas).** 🔴 **Quinto locus,
+quinta pasada, misma respuesta.** El README no es vinculante y el agregador no lo comprueba.

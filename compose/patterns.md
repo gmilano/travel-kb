@@ -11863,3 +11863,67 @@ falso positivo ESTRECHANDO un reconocedor crea su falso negativo simétrico, y e
 de publicar y más caro de detectar, porque «no se encontró» no se parece a un error.** La contramedida no es
 ajustar el patrón: es **conservar una fixtura de regresión por cada dirección** y **no permitir que un
 reconocedor estrechado sea el único camino a una familia.**
+
+## Patrón 129 — **«La sonda de ruido mide el filtro cuando el plano es transversal»**: el límite tácito de la obligación 114
+
+**Problema.** La obligación 114 manda que la aguja de la sonda de ruido salga **del plano de la pasada**. La
+pasada 98 obedeció —agujas `spdx-tools` y `spdx`, que es su plano— y midió **0 FUERTE y 0 DÉBIL en las dos**,
+sobre `total_count` 129 y 1.817. **El cero no dice nada del canal de búsqueda.**
+
+**Causa.** El clasificador de pertenencia filtra por **dominio de industria** (`gtfs`, `hotel`, `flight`,
+`airline`…). Cuando el plano de la pasada es **transversal** —licencias, tipos, instrumentos, procedencia— las
+consultas no devuelven repositorios de la industria **por construcción**, y la sonda acaba midiendo su propio
+filtro. **Cualquier aguja habría dado cero.**
+
+**Receta.**
+
+```
+Antes de sellar la aguja, clasifíquese el PLANO de la pasada:
+  plano de INDUSTRIA  (agentes de viaje, feeds, PMS, GDS...)
+      -> la obligacion 114 aplica tal cual: la aguja sale del plano
+         y el cero, si sale, ES un dato sobre el canal.
+  plano TRANSVERSAL   (licencias, tipos, instrumentos, procedencia)
+      -> la aguja NO puede salir del plano: mediria el filtro.
+         Sáquese del plano de INDUSTRIA mas reciente y DECLARESE
+         que la aguja no es la del plano, con su motivo.
+Y en los dos casos: dígase cuál de las dos ramas se tomó ANTES de ver
+el resultado, porque despues es indistinguible de una excusa.
+```
+
+🔑 **La obligación 114 asume tácitamente que toda pasada tiene plano de industria, y eso dejó de ser cierto en
+cuanto esta KB empezó a trabajar sobre sus propios instrumentos.** La pasada 98 cumplió la letra y perdió la
+medida: **una obligación que se puede cumplir produciendo un cero vacío necesita su rama declarada, no su
+derogación.**
+
+## Patrón 130 — **«Siémbrese el lector desde las tablas»**: cómo se impide que un instrumento sepa menos que el corpus que lee
+
+**Problema.** El lector de concesión de las pasadas 96–98 devolvía `ILEGIBLE` sobre
+`riege/cargoxml-jaxb` y `riege/one-record-converter`. **`agents/top.md` publica los dos como `UPL-1.0` desde
+pasadas anteriores, con tamaño en bytes y huella sha256.** Medida sistemática: **6 familias publicadas en las
+tablas que el lector no resolvía** (`UPL-1.0`, `MIT-0`, `Etalab-2.0`, `CC-BY-3.0-IGO`, `EUPL-1.1`, `OLFL-1.3`),
+contra **33 que sí**.
+
+**Causa.** La tabla de familias del lector se construyó **desde lo que cada pasada iba encontrando en los
+cuerpos**, nunca **desde lo que la KB ya tenía escrito**. Son dos fuentes distintas y nadie las cruzó. 🔴 **El
+resultado es un instrumento que sabe MENOS que el documento que produce.**
+
+**Receta.**
+
+```
+1. EXTRAIGASE de los ficheros de contenido el conjunto de identificadores
+   de licencia que las tablas PUBLICAN.
+2. PASESE cada uno por el normalizador.
+3. Lo que el normalizador NO resuelva es la BRECHA, y es un defecto del
+   instrumento, no del corpus.
+4. SIEMBRESE la tabla de familias con esa brecha, LA ULTIMA en la cadena
+   de resolucion, para no cambiar ningun veredicto heredado.
+5. Y que la PUERTA lo compruebe en cada pasada, porque la brecha se
+   reabre sola cada vez que se publica una familia nueva.
+```
+
+🔴 **Y la contramedida trae su propio riesgo, medido en esta misma pasada (`98-D6`):** el paso 1 se implementó
+detectando identificadores **por su FORMA** (`XXX-N.N`) y devolvió **24 candidatos, de los que 18 no eran
+licencias**: `NOM-012-TUR-2016` (norma turística mexicana), `NR-28` (norma laboral brasileña),
+`CVE-2025-52940` (una vulnerabilidad), `DS-3053` y `W-2` (formularios). 🔑 **Es `89-D7` de `retail` y `97-D2`
+otra vez: detectar algo por su forma admite todo lo que tiene esa forma.** **La lista se auditó a mano antes de
+publicarse y el número que vale —6— es el que sobrevivió a la auditoría, no el que devolvió la sonda.**

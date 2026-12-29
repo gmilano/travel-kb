@@ -1,0 +1,17 @@
+{
+ "serie": 38,
+ "agujas": {
+  "spdx-tools": {
+   "total_count": 129,
+   "pagina": 30,
+   "fuertes": [],
+   "debiles": []
+  },
+  "spdx": {
+   "total_count": 1817,
+   "pagina": 30,
+   "fuertes": [],
+   "debiles": []
+  }
+ }
+}
