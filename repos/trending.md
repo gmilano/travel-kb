@@ -13,6 +13,61 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 106: **la clase negativa estaba construida con el vocabulario del instrumento, y la obligación que debía verlo no puede**
+
+### 🔴 `106-D3` / obligación 132 — tres de las cuatro agujas eran vocabulario de la capa que se probaba
+
+`106-P3b` selló *«falsos positivos del clasificador por capa sobre `C_86` ≤ 16»* y midió **39 de 86**:
+
+| Aguja que construyó `C_86` | Comparte con la capa `pms_ota_gds` | FP que aporta |
+|---|---|---|
+| `hotel channel manager` | 🔴 `channel manager` | 21 |
+| `tour operator booking engine` | 🔴 `booking engine` | 12 |
+| `revenue management hotel airline` | 🔴 `revenue management` | 5 |
+| `flight search agent MCP` | ✅ **nada** | **1** |
+
+**Sobre la única aguja limpia: 1 de 22 = 0,0455, y 0 de 22 quitando los dos artefactos reales — POR DEBAJO del
+bar sellado.** 🔑 **Lo refutado fue el CANAL, no el instrumento.**
+🔴 **El sello eligió `C_86` porque la obligación 130 la midió DISJUNTA del oro, y la obligación 130 es
+estructuralmente incapaz de ver la diferencia: mide intersección de SLUGS, y esto es dependencia de
+VOCABULARIO.** ⇒ **Obligación 132: disjunto del oro ≠ independiente del instrumento.** ⇒ `Patrón 157`.
+
+### 🥇 El corte por OWNER caza el 94,1 % del filler; `pertenece()` caza 0 de 32
+
+| Filtro | Descarta | «Real» tirado según `pertenece()` | Ruido cazado según `pertenece()` |
+|---|---|---|---|
+| **owner ≥ 2 repos** | **34 de 86** | 34 | **0** |
+| estrellas < 1 | 41 | 41 | 0 |
+| estrellas < 2 | 63 | 62 | 1 |
+| estrellas < 5 | 82 | 80 | 2 |
+
+**Al LEER los 34 descartes: 32 son fichas de marketing** (*BookingXML*, *Travelopro*, *FlightsLogic*, *Groupy*)
+**y 2 son artefactos reales** ([alivnavc/Gen-AI-Travel-Agent](https://github.com/alivnavc/Gen-AI-Travel-Agent),
+[alivnavc/Fligh-Search-MCP-Server](https://github.com/alivnavc/Fligh-Search-MCP-Server)).
+**Precisión contra el filler: 32/34 = 0,9412.**
+🔴 **`pertenece()` da por buenas las 34 de 34: detección 0 de 32 sobre la clase de ruido DOMINANTE.**
+🔑 **No es imprecisión, es ceguera estructural: la copia de marketing SOBRE software de viaje es el vocabulario
+de viaje más denso que existe, así que un filtro léxico puntúa el filler POR ENCIMA de la capa base.**
+
+### El reparto por capa de las 670 rechazadas, que es lo utilizable de `106-P3a`
+
+**106 recuperadas de 670 (0,1582):** `documento` **29** · `normas_transporte` **28** · `pago` **21** ·
+`geo` **12** · `ruteo` **11** · `pms_ota_gds` **5**.
+🔴 **`106-P3a` se REFUTÓ por el lado alto (bar: clase DECENAS, 10–99) y la refutación es de FRONTERA, no de
+fenómeno: 7 unidades sobre un borde de 99 con denominador 670. La interpretación que até al lado alto —«recuperar
+cientos es un pase libre»— era falsa y se retira; el veredicto se respeta tal como se selló.**
+
+### `MobilityData/gbfs` re-confirmada, y una colisión de acrónimo nueva
+
+**`CC-BY (3.0)` · 19.467 B · `e6bc9e9c4747` · `master/LICENSE` · 19 sondas** — el arreglo de `105-D8` aguanta.
+📌 **Para la colección de colisiones de esta KB (`GBFS`/`GBF`/*Greedy Best-First Search*): `NeTEx` ≠
+[`Pennyw0rth/NetExec`](https://github.com/Pennyw0rth/NetExec) (**6.174★**, *The Network Execution Tool*), que
+domina el ranking de la aguja por estrellas.**
+🔴 **Y el repositorio insignia: [motis-project/motis](https://github.com/motis-project/motis) (666★) sale
+RECHAZADO por `pertenece()` — y es a la vez el control POSITIVO de la puerta de esta KB.**
+
+---
+
 ## 2026-12-29 — pasada 105: 🥇🥇🥇 **el filtro de dominio de esta KB rechaza el 81 % de `repos/foundations.md`**
 
 > **Serie de ruido #45.** Ver `agents/trending.md` de esta misma fecha para las agujas y para la corrección de

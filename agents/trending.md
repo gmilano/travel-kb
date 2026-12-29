@@ -14,6 +14,50 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 106: 🥇🥇🥇 **la nominación de tres pasadas midió 2 de 67, y 14 de las 17 filas que acusé ya estaban bien**
+
+> **Serie de ruido #46** (`compose/pasada106_serie_ruido.py`), **obligación 124**:
+> `compose/pasada105_ruido_resultado.json` campo `serie` = **45** ⇒ **#46**. **No del campo `travel: 23`**
+> (**23 ids por debajo**; sexta pasada consecutiva en que la regla de flota leída literal daría mal aquí).
+> **Aciertos crudos de colisión: 0.** 🔑 **Y eso no valida el chequeo: `#46` ES prefijo de `#460`–`#469`.**
+> **Agujas rotadas:** `Elastic License 2.0` (**70**, dominio **0/30**) · `NeTEx` (**883**, **13 de 30 ya en la
+> KB**, mediana **35★**) · `Digital Travel Credential` (**total_count = 1**).
+
+### Seis agentes verificados, y el más estrellado lo rechaza el filtro de ADMISIÓN
+
+| Agente | Licencia leída de los bytes | ★ | push |
+|---|---|---|---|
+| [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | ✅ **Apache-2.0** · 11.357 B · `c71d239df917` | 50 | 2026‑12 |
+| [zero-to-mastery/travel-guide](https://github.com/zero-to-mastery/travel-guide) | ✅ **MIT** · 1.072 B · `master/LICENSE`, **19 sondas** | 120 | **2026‑12‑24** |
+| [Trunks820/Yuntu](https://github.com/Trunks820/Yuntu) | ✅ **MIT** · 1.066 B | 54 | 2026‑11‑23 |
+| [VirajMishra1/wander-agent](https://github.com/VirajMishra1/wander-agent) | ✅ **MIT** · 1.069 B | 11 | 2026‑10‑04 |
+| [RajveerSingh-24/ai_travel_agent](https://github.com/RajveerSingh-24/ai_travel_agent) | ✅ **MIT** · 1.070 B | 7 | 2026‑09‑01 |
+| [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** · 1.070 B — 🔴 **`pertenece()` LO RECHAZA** | **1.322** | 2026‑11‑30 |
+
+🔑 **La *skill* de viaje de Fliggy/Alibaba, el repositorio más estrellado del barrido, cae por tener como
+descripción entera `fly ai agent skill` — ni una palabra del vertical.** `Patrón 154` concedía que `pertenece()`
+sirve al menos como filtro de **ADMISIÓN**; **aquí falla en la admisión.** ⇒ `Patrón 156`.
+
+### 🔴 El bar se cumplió por un defecto MÍO, y tardó dos auditorías en caer
+
+`106-P1b` se selló en **≥ 0,33** (= 1 de 3, la única tasa que la 105 midió) y el instrumento imprimió
+**23/67 = 0,3433 → ACIERTO**. **Era falso dos veces:**
+
+- **`106-D5`** — `norm_fam` aplicaba `.replace("CC-BY-","CC-BY")` **antes** de `.replace("CCBY","CC-BY")`: el
+  lado ya guionado perdía el guion (`CC-BY-NC` → `CC-BYNC`) y el otro no ⇒ **6 filas donde publicado y leído son
+  LA MISMA FAMILIA salieron marcadas «cambia»**. 🔑 **El ORDEN de los reemplazos: `105-P3a` (prefijo) y
+  `105-D8` (palabras separadas) son este mismo animal, y la 105 los cerró LOS DOS. Lo volví a cometer una
+  pasada después.** ⇒ **0,1343, REFUTADA.**
+- **`106-D6`** 🥇🥇 — **ligué la etiqueta CC al slug por CO-OCURRENCIA EN LA LÍNEA, y eso no es una ligadura.**
+  **14 de las 17 filas acusadas ya eran correctas y más precisas que mi lector**, porque publican **dos
+  licencias en una línea — código Y datos**. ⇒ **0,0299, REFUTADA POR UN ORDEN DE MAGNITUD.**
+
+**Los 2 errores reales:** `MobilityData/mobility-database-catalogs` (`CC0-1.0` publicado → **Apache-2.0** en
+bytes) y `mak4lab/aphis-pet-travel-data` (`CC-BY` publicado → **CC0**). **Ambos corregidos en su propia fila,
+tachados y no borrados.**
+
+---
+
 ## 2026-12-29 — pasada 105: 🥇🥇🥇 **una licencia NO COMERCIAL llevaba publicada como `CC-BY` — con huella, con bytes y con un párrafo de análisis encima**
 
 > **Serie de ruido #45** (`compose/pasada105_serie_ruido.py`), derivada por **obligación 124**:

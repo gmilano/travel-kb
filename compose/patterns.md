@@ -12806,3 +12806,114 @@ Y **ligar por adyacencia (≤ 40 caracteres) perdió el único verdadero positiv
 iteración, el problema no es la heurística — es que el corpus no guarda esa relación.** Esta KB ya lo había
 medido en `104-D9` (tres iteraciones de una puerta cazando sólo sus propios falsos positivos) y en `101-D`
 (cinco intentos). **El arreglo no es la cuarta iteración: es ir a los bytes.**
+
+## Patrón 156 — Una etiqueta de licencia en la misma línea que un slug NO está ligada a ese slug
+
+**Plano:** `106-D6`, `106-P1b`. **Cero red.**
+
+**La medición que lo funda:** el re-barrido CC marcó **17 filas** como «cambia de familia». Al **abrir cada
+línea**, **14 ya eran CORRECTAS y más precisas que el lector**, porque publican **DOS licencias en una línea —
+código Y datos**:
+
+```
+benct/iata-utils       | **MIT** | ... vendoriza optd_por_public.csv, que es CC-BY-4.0
+RHerAle/SkiNav         | AGPL-3.0 (34.523 B, 0d96a4ff68ad) + datos CC-BY-SA-4.0
+open-meteo/open-meteo  | AGPL-3.0 (insignia) | ... el deber de CC BY se mantiene sobre el dato de origen
+swlines/CIFReader      | DOBLE, EN UN SOLO FICHERO: GPL v3 salvo dos CSV -> CC BY-SA
+Mrwwwwwwww/PetWaymark  | Apache-2.0 codigo 11.358 B + CC-BY-4.0 datos 989 B + NOTICE 356 B
+```
+
+🔑 **La sentencia ya estaba escrita, en mayúsculas, por la pasada ANTERIOR, en este mismo fichero
+(`Patrón 155`): «UNA FILA DE ESTA KB NO ES UN REGISTRO».** Se leyó antes de construir el instrumento y el
+instrumento se construyó suponiendo **una licencia por línea**. Familia exacta de `105-D3` (ligar por
+POSICIÓN), `104-D2` y `89-D7` de `retail`.
+
+**La receta — tres preguntas, en este orden, antes de acusar a una fila:**
+
+```
+[1] ¿la etiqueta esta en la CELDA de licencia, o en la de PROSA?     -> celda, no linea
+[2] si esta en prosa: ¿de que SUJETO habla?                          -> «datos», «vendoriza»,
+                                                                        «dato de origen», «salvo»
+[3] ¿la fila publica DOS huellas o DOS recuentos de bytes?           -> entonces hay DOS
+                                                                        concesiones y ninguna
+                                                                        es «la» licencia
+```
+
+🔴 **Y el corolario caro: un lector que abre `main/LICENSE` y para NO PUEDE auditar este corpus**, porque la
+licencia que decide para un entregable suele ser la del **dato**, que vive en otro fichero o en la prosa.
+**El lector extendido es correcto y aun así insuficiente: lee UN fichero por repositorio.**
+
+**Dónde aplica ya:** `106-P1b` cayó de **0,3433 → 0,1343 → 0,0299** por aplicar esto. **Las dos filas que
+sobreviven como error real son las únicas dos donde la etiqueta estaba en la CELDA de licencia.**
+
+---
+
+## Patrón 157 — Una clase negativa debe ser independiente del INSTRUMENTO, no sólo disjunta del ORO
+
+**Plano:** `106-P3b`, `106-M3`, `106-D3`. **Obligación 132. Cero red.**
+
+**La medición que lo funda:** `106-P3b` selló *«falsos positivos del clasificador por capa sobre `C_86` ≤ 16»*
+y midió **39 de 86**. El sello eligió `C_86` porque la **obligación 130 la midió DISJUNTA del oro, con veredicto
+legible**. Pero `C_86` se construyó con **cuatro agujas**, y **tres de ellas son entradas LITERALES del
+vocabulario de la capa `pms_ota_gds` del propio clasificador**:
+
+| Aguja que construyó `C_86` | Comparte con la capa | Falsos positivos que aporta |
+|---|---|---|
+| `hotel channel manager` | 🔴 `channel manager` | 21 |
+| `tour operator booking engine` | 🔴 `booking engine` | 12 |
+| `revenue management hotel airline` | 🔴 `revenue management` | 5 |
+| `flight search agent MCP` | ✅ nada | 1 |
+
+**Sobre la única aguja limpia: 1 de 22 = 0,0455, y 0 de 22 tras quitar los dos artefactos reales — POR DEBAJO
+del bar sellado.** 🔑 **Lo refutado fue el CANAL, no el instrumento.**
+
+🔴 **Y lo que esto le hace a la obligación 130: es estructuralmente incapaz de ver la diferencia.** Mide
+intersección de conjuntos; **la dependencia entre un conjunto y el VOCABULARIO de un instrumento no es una
+intersección de slugs.** ⇒ **Obligación 132: un conjunto es clase NEGATIVA sólo si no fue construido con el
+vocabulario del instrumento bajo prueba. Disjunto del oro ≠ independiente del instrumento.**
+
+📌 **`Patrón 154` ya decía la mitad —«un filtro sólo se puede evaluar contra un conjunto que no se construyó con
+él»— y lo escribió la pasada 105. Esta pasada lo incumplió una pasada después, por confiar en que una obligación
+formal cubría una lectura que no cubre.** **La comprobación cuesta cuatro líneas y está en
+`compose/pasada106_capas.py`.**
+
+---
+
+## Patrón 158 — Receta: el stack agentic de travel que esta pasada deja verificado, pieza por pieza
+
+**Plano:** las ocho consultas de la pasada 106. **Todas las licencias leídas de los bytes.**
+
+```
+[ORQUESTACION]   TelivityAI/otaip            Apache-2.0  11.357 B  c71d239df917   50*
+                   70 agentes / 10 etapas. Se forkea y se sustituyen agentes.
+                        |
+        +---------------+-----------------+------------------+
+        |                                 |                  |
+[HERRAMIENTAS]                      [PLANIFICACION]     [CAPA BASE — NO ES AI]
+ VirajMishra1/wander-agent            Trunks820/Yuntu    motis-project/motis   Apache-2.0
+   MIT 1.069 B  ·  66 tools, MCP        MIT 1.066 B        komoot/photon        Apache-2.0
+   vuelos + visados + clima             scheduling          valhalla/valhalla    MIT
+        |                               DETERMINISTA        MobilityData/gbfs    CC-BY 3.0
+ alibaba-flyai/flyai-skill              + POIs verif.         (CONTENIDO: se cita,
+   MIT 1.070 B  ·  1.322*                                      no se forkea)
+```
+
+**Cómo se enchufa, y dónde está el corte real:**
+
+1. **`otaip` es el único que trae la forma del dominio** (etapas de la transacción). Entra como esqueleto; sus
+   agentes se sustituyen por los de abajo. **Apache-2.0 ⇒ NOTICE obligatorio en el entregable.**
+2. **`wander-agent` entra como servidor MCP, no como librería** — 66 herramientas y **cero claves de API** es
+   exactamente lo que un piloto necesita para no bloquearse en contratos con el GDS.
+3. **`Yuntu` resuelve el fallo que esta KB lleva midiendo desde el plano de ruteo: el LLM no debe decidir la
+   ruta.** Su *scheduling determinista* + POIs verificados es el patrón **«el modelo redacta, el solver
+   decide»**. **Se enchufa ENTRE la orquestación y la capa base.**
+4. **La capa base no se toca y no es AI** (`Patrón 154`): `motis` / `photon` / `valhalla` para ruteo y geo.
+   🔴 **`MobilityData/gbfs` es CC-BY 3.0: es una NORMA, se implementa y se cita — no se forkea como código.**
+5. 🔴 **Lo que NO está en el diagrama, y es el corte de verdad: el pago.** `106-P3a` midió la capa `pago` con
+   **21 filas de 106** en el corpus, y **ninguna de las cinco piezas nuevas de esta pasada toca el pago**. El
+   *merchant of record* sigue siendo la frontera que esta KB nombra en cada receta y no puede cerrar con
+   código abierto.
+
+**Límite declarado de la receta:** `wander-agent` (11★), `Yuntu` (54★) y `otaip` (50★) son **proyectos jóvenes
+y pequeños**. Esto es un **punto de partida auditado**, no una pila de producción: lo que está verificado es la
+**licencia y la existencia**, no la madurez.

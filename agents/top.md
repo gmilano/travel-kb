@@ -7562,3 +7562,48 @@ repositorios nuevos que `pertenece()` aceptó, y **la mayoría no es inventario*
 🔑 **La lección, y es la del sobre: `105-P4c` selló ≥ 11 y midió 86 — un bar cumplido 7,8 veces que no midió
 nada.** Es `104-D5` por tercera pasada seguida. **Lo que sí mide es la COMPOSICIÓN de esos 86, y la composición
 dice que el eje de artefacto encuentra volumen, no inventario: 6 filas publicables de 86 candidatos = 0,070.**
+
+## Pasada 106 (2026-12-29) — agentes nuevos verificados, y la aguja que el filtro de ADMISIÓN rechazó
+
+> **Serie de ruido #46** (`compose/pasada106_serie_ruido.py`), derivada por **obligación 124**:
+> `compose/pasada105_ruido_resultado.json` campo `serie` = **45** ⇒ **#46**. **No del campo `travel: 23`**
+> (**23 ids por debajo**; sexta pasada consecutiva en que la regla de flota leída literal daría mal aquí).
+> **Aciertos crudos de colisión: 0.** 🔑 **Y eso no valida el chequeo: `#46` ES prefijo de `#460`–`#469`.**
+> **Agujas rotadas:** `Elastic License 2.0` (**70**, dominio **0/30**) · `NeTEx` (**883**, **13 de 30 ya en la
+> KB**, mediana **35★**) · `Digital Travel Credential` (**total_count = 1**).
+
+**Las ocho consultas obligadas corrieron. Cinco filas publicables, cada una con la licencia LEÍDA DE LOS BYTES**
+(`pasada105_lector_extendido`), nunca del campo `license` de la API:
+
+| Agente | Repo | Licencia (leída del fichero) | ★ | Último push | Qué es |
+|---|---|---|---|---|---|
+| **OTAIP** | [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | ✅ **Apache-2.0** · 11.357 B · `c71d239df917` · `main/LICENSE` · 1 sonda | 50 | 2026‑12 | *Open Travel AI Platform*: orquestación de agentes de dominio, **70 agentes en 10 etapas del ciclo de la transacción**. **La pieza más forkeable del barrido** |
+| **travel-guide** | [zero-to-mastery/travel-guide](https://github.com/zero-to-mastery/travel-guide) | ✅ **MIT** · 1.072 B · `master/LICENSE` · **19 sondas** | 120 | **2026‑12‑24** | *Skill* de planificación: rutas reales y checklists de reserva. 📌 **Vive en `master`, no en `main`: 19 sondas para encontrarlo** |
+| **Yuntu** | [Trunks820/Yuntu](https://github.com/Trunks820/Yuntu) | ✅ **MIT** · 1.066 B · `main/LICENSE` · 1 sonda | 54 | 2026‑11‑23 | Motor de planificación con **scheduling determinista de ruta, POIs verificados y generación anclada a hechos**. El patrón que esta KB viene pidiendo: **el LLM redacta, el solver decide** |
+| **wander-agent** | [VirajMishra1/wander-agent](https://github.com/VirajMishra1/wander-agent) | ✅ **MIT** · 1.069 B · `main/LICENSE` · 1 sonda | 11 | 2026‑10‑04 | Servidor **MCP** con **66 herramientas y cero claves de API**: vuelos (incl. tarifas que las aerolíneas ocultan), visados, clima |
+| **ai_travel_agent** | [RajveerSingh-24/ai_travel_agent](https://github.com/RajveerSingh-24/ai_travel_agent) | ✅ **MIT** · 1.070 B · `main/LICENSE` · 1 sonda | 7 | 2026‑09‑01 | Agente de viaje en Python. **Fila delgada y se dice: descripción VACÍA en la API** |
+
+### 🥇 `alibaba-flyai/flyai-skill` — 1.322★, MIT verificado, y `pertenece()` LO RECHAZA
+
+La *skill* de agente de viaje de **Fliggy/Alibaba**: **1.322★**, push **2026‑11‑30**, **MIT leída de los bytes**
+(1.070 B, `main/LICENSE`, 1 sonda). **El filtro de dominio la tira**, porque su descripción entera es
+`fly ai agent skill` — **ni una palabra del vocabulario del vertical**.
+
+🔑 **Y esto importa más que la fila: `Patrón 154` concedía que `pertenece()` sirve como filtro de ADMISIÓN
+—«descartar homónimos de una consulta que YA acotó el dominio»— y aquí falla EN LA ADMISIÓN, sobre el
+repositorio más estrellado que el barrido devolvió.** La causa es la misma que la 105 midió para la capa base:
+**el nombre no lleva la palabra**. ⇒ `Patrón 156`.
+
+### ⬜ Lo que NO se publica, y por qué (obligación 82: no existe **o es privado**)
+
+| Candidato | Origen | Veredicto |
+|---|---|---|
+| `yealexchen/flyai` | la consulta global lo daba como *«the clearest match»*, MIT | 🔴 **`search/repositories` sin items.** **Un 404 no es un hallazgo** |
+| `pydevcasts/travelai` | listado por un agregador de *awesome lists* | 🔴 **sin items** |
+| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | trending, **36★**, push 2026‑04‑02 | ⬜ **SIN CONCESIÓN LEGIBLE en 36 sondas** (18 grafías × 2 ramas). Existe y es de dominio; **sin permiso no se embarca** |
+| [aatudoz/Digital-Travel-Credential-PKI-Simulation](https://github.com/aatudoz/Digital-Travel-Credential-PKI-Simulation) | aguja de ruido `Digital Travel Credential` | ⬜ 0★, **sin concesión en 36 sondas**, README en finés |
+
+🔴 **El hueco informado que deja la aguja `Digital Travel Credential`: `total_count = 1`.** La capa
+`documento` es la **MAYOR de las seis** que `106-P3a` midió en este corpus (**29 de 106**), y una aguja directa
+sobre el estándar DTC devuelve **un solo repositorio, de 0★ y sin licencia**. **El inventario de esta KB en esa
+capa es de normas y de clientes de normas, no de implementaciones de DTC: no hay nada que forkear ahí todavía.**

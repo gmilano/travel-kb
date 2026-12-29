@@ -6369,7 +6369,7 @@ la identidad: dos rutas vivas pueden ser un repositorio. El discriminante barato
 | repositorio | ★ | concesión **leída del fichero** | `HEAD` | empujado | capa |
 |---|---:|---|---|---|---|
 | [`data-liberation-project/aphis-inspection-reports`](https://github.com/data-liberation-project/aphis-inspection-reports) | **19** | 🔴 **ningún fichero de licencia en la raíz** | `e81ac24c68c5` | **2026-12-23** | **dato liberado** del regulador de NA |
-| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | 0 | **CC-BY (Creative Commons)**, **7.048 B**, `sha12 a2010f343487` | `c8ca3964d34e` | 2023-12-21 | **dato de viaje animal** del APHIS |
+| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | 0 | ⛔ ~~**CC-BY (Creative Commons)**~~ → **CC0**, **7.048 B**, `sha12 a2010f343487`, **leída de los bytes en la pasada 106**. 🔑 **7.048 B es el tamaño CANÓNICO de CC0**, medido otras **cuatro** veces en el mismo barrido (`uscensusbureau/us-census-bureau-data-api-mcp`, `usdot-jpo-ode/wzdx`, `vacationrentalprotocol/vrp-spec`, `vradarserver/standing-data`): **la guardia de tamaño de esta KB lo habría cazado sin red** | `c8ca3964d34e` | 2023-12-21 | **dato de viaje animal** del APHIS |
 | [`kat-djc/aphis-inspection-citations-flags`](https://github.com/kat-djc/aphis-inspection-citations-flags) | 2 | **NONE** (insignia; no leída por canal `git`) | — | 2026-12-14 | citaciones del APHIS marcadas por interés público |
 | [`jalbertbowden/usda-aphis-data`](https://github.com/jalbertbowden/usda-aphis-data) | 3 | **CC0-1.0** (insignia) | — | 2016-01-22 | volcado histórico de datos del APHIS |
 | [`malikjozane/petclearance-api`](https://github.com/malikjozane/petclearance-api) | 0 | **MIT**, **1.094 B**, huella **`0cf21bdfd196`** | `04a416ec81be` | 2026-12-15 | **la única capa de REGLA** del censo |
@@ -7700,3 +7700,61 @@ de ruta en chino). 🔑 **Aquí el filtro ACERTÓ, y por el mecanismo correcto: 
 que `ANTI` tuviera que intervenir.** **Dos acrónimos distintos, uno de videojuego y otro de pathfinding, y el
 segundo es especialmente traicionero porque *es* vocabulario de ruteo — el vecindario semántico de este
 vertical.**
+
+## Pasada 106 (2026-12-29) — el re-barrido CC: 2 errores reales en 67 filas, y 14 filas que ya estaban bien
+
+**Nominación 1 de la 105, rankeada 🥇🥇🥇 por tres pasadas: *«re-barrer las familias no comerciales sobre todo
+el corpus, empezando por las etiquetadas `CC-BY`»*. Corrida entera, sobre los ocho ficheros de contenido.**
+
+**Denominador: 77 slugs distintos** en líneas con etiqueta CC (la cota publicada en `105-D4` era *«≥ 25»*:
+**3,1× por debajo** — por eso `106-P1a` se declaró **VACÍA en el sobre, antes de medir**, en vez de cobrarse
+como acierto). **67 de los 77 tienen concesión legible por bytes; 10 no, tras 36 sondas cada uno.**
+
+### 🔴 Los DOS errores reales, corregidos en su propia fila (obligación 126, tachado y no borrado)
+
+| Fila | Publicaba | Los bytes dicen | Dónde |
+|---|---|---|---|
+| [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs) | `CC0-1.0` | **Apache-2.0** · 11.357 B · `58d1e17ffe51` · `main/LICENSE` | `verticals/solutions.md` |
+| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | `CC-BY (Creative Commons)` | **CC0** · 7.048 B · `a2010f343487` · `main/LICENSE` | `repos/foundations.md` |
+
+🔑 **El segundo lo habría cazado la propia guardia de tamaño de esta KB, sin una sola llamada de red: 7.048 B es
+el tamaño CANÓNICO de `CC0`,** medido otras **cuatro** veces en este mismo barrido
+([uscensusbureau/us-census-bureau-data-api-mcp](https://github.com/uscensusbureau/us-census-bureau-data-api-mcp),
+[usdot-jpo-ode/wzdx](https://github.com/usdot-jpo-ode/wzdx),
+[vacationrentalprotocol/vrp-spec](https://github.com/vacationrentalprotocol/vrp-spec),
+[vradarserver/standing-data](https://github.com/vradarserver/standing-data)), **las cuatro coincidiendo**.
+**La guardia existía desde el `Patrón 148` y nadie la apuntó a esta columna.**
+
+### 🥇 Y el aporte que no es un error: una segunda concesión que la fila no tenía
+
+[gtfs-zone/gtfs-zone-feed-list](https://github.com/gtfs-zone/gtfs-zone-feed-list) constaba como *«`LICENSES/CC-BY-4.0.txt` existe y **ninguna anotación apunta a él**»*. Los bytes añaden que **`main/LICENSE.txt` es
+`AGPL-3.0`** (34.523 B, `0d96a4ff68ad`). **La fila no se equivocaba; le faltaba la mitad que decide**: un
+catálogo de *feeds* bajo **copyleft fuerte de red** no es lo mismo que uno bajo atribución.
+
+### ⬜ Las 10 sin concesión legible tras 36 sondas, y lo que ya se sabía de ellas
+
+`CMSgov/hospital-price-transparency` · `HL7/fhir-bfdr` · `HL7/fhir-mdi-ig` · `HL7/vrdr` ·
+`OpenSnowMap-org/mapnik-opensnowmap.org` · `batterypass/BatteryPassDataModel` · `dr-aw-med/aeromedical-fhir-site` ·
+`ip2location/ip2location-iata-icao` · `opentraveldata/opentraveldata` · `public-transport/transitous`
+
+🔴 **Dato de higiene que sale de mirar esa lista: cuatro de las diez son `HL7/*` y `CMSgov/*`, es decir
+SANIDAD, publicadas en el fichero fundacional de *travel*.** No es un error de licencia —entraron por el plano
+del certificado de vacunación y del dato clínico del viajero, que esta KB documenta— pero **`repos/foundations.md`
+mezcla dos verticales sin marcarlo, y el solape `A_CC ∩ B_824 = 57` de `106-M1` lo hizo visible por accidente.**
+Queda escrito como cuestión abierta, no como hallazgo cerrado.
+
+### `MobilityData/gbfs`, re-confirmada: el arreglo de `105-D8` aguanta
+
+**`CC-BY (3.0)` · 19.467 B · `e6bc9e9c4747` · `master/LICENSE` · 19 sondas.** El lector extendido vuelve a
+resolverla, con la variante no comercial por delante. **Licencia de CONTENIDO: citable e implementable con
+atribución, no base de código a forkear.**
+
+### 🔴 La aguja `NeTEx` y el repositorio insignia de esta KB
+
+`NeTEx` devuelve **883** y **13 de 30 ya están en la KB** (mediana **35★**). Pero el resultado que importa es
+otro: **[motis-project/motis](https://github.com/motis-project/motis) (666★) sale RECHAZADO por `pertenece()`**
+—descripción `multimodal routing, geocoding, and map tiles`, **ni una palabra del vertical**—, y es a la vez
+**el control POSITIVO de la puerta de esta KB y una de sus piezas fundacionales desde hace pasadas.**
+📌 **Colisión de acrónimo nueva, para la colección que esta KB ya tiene con `GBFS`/`GBF`:
+`NeTEx` ≠ [`Pennyw0rth/NetExec`](https://github.com/Pennyw0rth/NetExec) (**6.174★**, *The Network Execution
+Tool*, pentesting), que domina el ranking de la aguja por estrellas.**

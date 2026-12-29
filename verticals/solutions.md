@@ -4143,7 +4143,7 @@ agente de movilidad o una diligencia de fuentes.** Todas las concesiones leídas
 | Pieza | Repo | Licencia (LEÍDA) | Papel en el stack |
 |---|---|---|---|
 | **Censo de feeds** | [gtfs-zone/gtfs-zone-feed-list](https://github.com/gtfs-zone/gtfs-zone-feed-list) | 🔴 **AGPL-3.0** (código) · datos con atribución por catálogo | **6.958 feeds con URL + `country_code` + `state`.** El denominador del mundo |
-| **Catálogo + espejo** | [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs) | CC0-1.0 | **2.650 fuentes `schedule` con `urls.latest`: el único canal de descarga que funciona desde un entorno restringido** |
+| **Catálogo + espejo** | [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs) | ⛔ ~~CC0-1.0~~ → **Apache-2.0** (11.357 B, `58d1e17ffe51`, `main/LICENSE`), **leída de los bytes en la pasada 106**. Corrección de `106-P1b`: uno de los **2 errores reales en 67 filas CC**. La obligación sigue siendo atribución+NOTICE, no cesión al dominio público | **2.650 fuentes `schedule` con `urls.latest`: el único canal de descarga que funciona desde un entorno restringido** |
 | **Validación** | [MobilityData/gtfs-validator](https://github.com/MobilityData/gtfs-validator) | **Apache-2.0** | Puerta de calidad de la ingesta |
 | **Cliente tipado** | [raman325/aiomobilitydatabase](https://github.com/raman325/aiomobilitydatabase) | **Apache-2.0** | Paginación resuelta |
 | **Caducidad** | [munimtechnologies/gtfs-world-expiry](https://github.com/munimtechnologies/gtfs-world-expiry) | **Apache-2.0** | `days_left` y `feed_end_date` sobre 3.615 feeds |
@@ -4585,3 +4585,28 @@ publica filas cuya concesión se citó con **recuentos de bytes que no son de la
 cuerpo o el `README` de la misma fila). No es un error de licencia —las familias leídas son correctas— pero
 **una cifra de bytes junto a una huella parece una ligadura y no lo es.** Medido en `105-D3`; la guardia de
 tamaño **no debe aplicarse sobre esas cifras sin releer el fichero.**
+
+## Pasada 106 (2026-12-29) — OTAIP entra en el estrato vertical; HAIP se busca y no aparece
+
+| Plataforma | Repo | Licencia (leída del fichero) | ★ | Stack | Caso de uso |
+|---|---|---|---|---|---|
+| **OTAIP** (*Open Travel AI Platform*) | [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | ✅ **Apache-2.0** · 11.357 B · `c71d239df917` | 50 | Orquestación de agentes | **70 agentes sobre 10 etapas del ciclo de la transacción de viaje.** La única pieza del barrido que es *plataforma* y no *demo*: se forkea y se le cambian los agentes, no se reescribe |
+
+🔴 **Y el hueco informado, que es la mitad del valor de este estrato: `HAIP` (*Hotel AI Platform*) no se
+encuentra.** La prensa del sector la describe como **PMS hotelero completo, autoalojable, Apache 2.0**, con
+reservas, *folio* y facturación y **auditoría de noche**. **Cuatro consultas distintas a
+`search/repositories`** (`HAIP hotel ai platform property management`, `hotel ai platform apache pms`,
+`hotel property management system apache night audit folio`, y la genérica de plataforma) **no devuelven
+ningún repositorio con ese nombre.** ⇒ **Se anota como NO LOCALIZABLE por los canales de esta sesión, no como
+inexistente** (obligación 82). **El directorio que la lista es SourceForge, no GitHub, y este entorno no lo
+alcanza: eso es un límite de canal y se declara.**
+
+📌 **Lo que el barrido sí confirma sobre el estrato, y es una repetición medida:** las consultas de plataforma
+vertical devuelven otra vez **fichas de agencia de desarrollo** —`Genxesolutions/travel-technology`,
+`tarunsingh0290/Travel-Platform`, `AdvayV/AI-Travel-Intelligence-Platform`, todas **0★ y sin licencia**—.
+🔑 **`106-P2` midió exactamente esta clase y le puso número: un corte por «≥ 2 repos del mismo owner en el
+barrido» caza el **94,1 %** de ella (32 de 34), y `pertenece()` **no caza ninguna (0 de 32)**. Para este
+estrato, el filtro de owner es el primer corte y cuesta cero.**
+
+**La decisión de engagement no se mueve: QloApps (OSL-3.0 núcleo + AFL-3.0 módulos) o integrar contra el
+channel manager del cliente.** **OTAIP cambia la capa de ARRIBA —la orquestación de agentes— no la de abajo.**

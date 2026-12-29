@@ -22562,3 +22562,156 @@ vocabulario de ruteo: el vecindario semántico exacto de este vertical.**
    (**falso negativo 0,8131, con artefacto**) · la 2 (**0,0048 sobre 414**) · la 4 (**lector extendido, 7 de 7,
    controles intactos**) · la 5 (**generalización cero, 0 de 45**). **No re-nominar sin un fichero y un número
    de línea.**
+
+## Añadido 2026-12-29 (pasada 106) — la nominación 🥇🥇🥇 midió 2 de 67, y las 14 filas acusadas ya estaban bien
+
+### 1. El titular, y es sobre el instrumento, no sobre el corpus
+
+**La nominación 1 de la 105 —rankeada 🥇🥇🥇, arrastrada por tres pasadas— decía: re-barrer las familias CC
+porque debía haber más filas mal etiquetadas.** Se corrió entera: **77 slugs, 67 con concesión legible por
+bytes, 36 sondas por slug.** **Resultado: 2 errores reales en 67 = 0,0299, contra un bar sellado de ≥ 0,33.
+REFUTADA por un orden de magnitud.**
+
+🔑 **Y la cadena de correcciones es la lección, porque el ACIERTO lo fabriqué yo y tardó dos auditorías en caer:**
+
+| Lectura | Tasa | Veredicto | Qué la corrigió |
+|---|---|---|---|
+| lo que imprimió el instrumento | **23/67 = 0,3433** | decía **ACIERTO** | — |
+| tras `106-D5` | **9/67 = 0,1343** | **REFUTADA** | el **orden de los replaces** en mi normalizador |
+| tras `106-D6` | **2/67 = 0,0299** | **REFUTADA** | **abrir las 17 filas acusadas y leerlas** |
+
+**De las 17 filas que mi instrumento acusó, 14 YA ERAN CORRECTAS y más precisas que mi lector.**
+🔴 **El corpus estaba MEJOR de lo que la nominación suponía y el instrumento PEOR de lo que yo supuse** — y
+ninguna de las dos cosas se habría sabido sin abrir las filas una a una.
+
+### 2. Los dos errores reales, que son el entregable
+
+- [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs):
+  publicaba **`CC0-1.0`**, los bytes dicen **`Apache-2.0`** (11.357 B, `58d1e17ffe51`). **Atribución y NOTICE
+  obligatorios donde la KB decía dominio público.** Corregido en `verticals/solutions.md`.
+- [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data): publicaba **`CC-BY`**,
+  los bytes dicen **`CC0`** (7.048 B, `a2010f343487`). Corregido en `repos/foundations.md`.
+  🥇 **Y este la propia KB lo tenía al alcance sin red: 7.048 B es el tamaño CANÓNICO de `CC0`, medido otras
+  CUATRO veces en el mismo barrido, las cuatro coincidiendo.** **La guardia de tamaño del `Patrón 148` existía
+  y nadie la apuntó a esta columna.**
+
+### 3. `106-D6` 🥇🥇 — ligar una etiqueta a un slug por CO-OCURRENCIA EN LA LÍNEA no es ligar
+
+Las 14 filas correctas lo son porque publican **DOS licencias en una línea — código Y datos**:
+`benct/iata-utils` es **MIT** y el `CC-BY-4.0` de su línea es del **CSV vendorizado**; `open-meteo/open-meteo` es
+**AGPL-3.0** y el `CC BY` es del **dato de origen**; `swlines/CIFReader` reparte **dentro de un solo fichero**.
+
+🔑 **La sentencia estaba escrita, EN MAYÚSCULAS, por la pasada anterior, en `compose/patterns.md`
+(`Patrón 155`): «UNA FILA DE ESTA KB NO ES UN REGISTRO».** La leí antes de construir el instrumento y lo
+construí suponiendo una licencia por línea. **Familia exacta de `105-D3`, `104-D2` y `89-D7` de `retail`.**
+⇒ `Patrón 156`, con las tres preguntas que hay que hacerle a una fila antes de acusarla.
+
+### 4. `106-D3` / obligación 132 — la clase negativa estaba construida con el vocabulario del instrumento
+
+`106-P3b` selló *«falsos positivos del clasificador por capa sobre `C_86` ≤ 16»* y midió **39 de 86**. Tres de
+las **cuatro agujas** que construyeron `C_86` son entradas **literales** del vocabulario de la capa
+`pms_ota_gds` del propio clasificador: **`hotel channel manager`** (21 FP), **`tour operator booking engine`**
+(12), **`revenue management hotel airline`** (5). **Sobre la única aguja limpia —`flight search agent MCP`— los
+falsos positivos son 1 de 22, y 0 de 22 quitando los dos artefactos reales: POR DEBAJO del bar.**
+
+🔴 **El sello eligió `C_86` porque la obligación 130 la midió DISJUNTA del oro — y la obligación 130 es
+estructuralmente incapaz de ver la diferencia**, porque mide intersección de slugs y esto es dependencia de
+VOCABULARIO. ⇒ **Obligación 132: disjunto del oro ≠ independiente del instrumento.** ⇒ `Patrón 157`.
+📌 **`Patrón 154` ya decía la mitad, y lo escribió la pasada 105: «un filtro sólo se puede evaluar contra un
+conjunto que no se construyó con él». Se incumplió UNA pasada después.**
+
+### 5. `106-P2` — el único resultado de esta pasada que es directamente utilizable
+
+**Un corte por «≥ 2 repos del mismo owner en el mismo barrido» descarta 34 de 86 (bar sellado ≥ 34: ACIERTO
+exacto, no regalado).** Y al **leer** los 34: **32 son fichas de marketing** de agencias de desarrollo
+(*BookingXML*, *Travelopro*, *FlightsLogic*, *Groupy*) y **2 son artefactos reales**
+([alivnavc/Gen-AI-Travel-Agent](https://github.com/alivnavc/Gen-AI-Travel-Agent) y
+[alivnavc/Fligh-Search-MCP-Server](https://github.com/alivnavc/Fligh-Search-MCP-Server)).
+**Precisión del corte contra el filler: 32/34 = 0,9412.**
+
+🔴 **Y la cifra que redefine el problema: `pertenece()` da por BUENAS las 34 de 34. Detección 0 de 32 sobre la
+clase de ruido DOMINANTE de este corpus.** 🔑 **No es imprecisión: es ceguera estructural, porque la copia de
+marketing SOBRE software de viaje es el vocabulario de viaje más denso que existe.** Un filtro léxico de dominio
+**puntúa el filler por encima de la capa base**, que no lleva la palabra (`Patrón 154`).
+⚠️ **Por eso `106-P2b` salió ACIERTO y su ACIERTO no vale: su juez de «inventario real» es `pertenece()`, el
+mismo filtro que la nominación 2 existe para reemplazar.** Se dice en vez de cobrarlo.
+
+### 6. `106-P3a` — refutada por el LADO ALTO, y el falsador estaba mal calibrado
+
+El clasificador por capa recupera **106 de las 670** que `pertenece()` rechaza (**0,1582**), repartidas
+**documento 29 · normas_transporte 28 · pago 21 · geo 12 · ruteo 11 · pms_ota_gds 5**. El sello pedía clase
+**DECENAS (10–99)** y refutaba con **0 o ≥ 100**. **Midió 106 ⇒ REFUTADA.**
+
+🔴 **Pero la refutación es de FRONTERA, no de fenómeno, y la interpretación que le até al lado alto era falsa:**
+escribí que *«un filtro que recupera cientos no es un filtro, es un pase libre»*, y **106 sobre 670 es el
+15,8 %, que no se parece a un pase libre.** **Sellar una CLASE cuyo borde superior es 99 contra un denominador
+de 670 fue un error de calibración mío, y el veredicto se respeta tal como se selló — pero la lectura que lo
+acompañaba se retira.** 🔑 **Lo utilizable es el reparto por capa, no el veredicto.**
+
+### 7. Lo publicado, y los huecos informados
+
+**Cinco filas nuevas con licencia leída de los bytes:** [TelivityAI/otaip](https://github.com/TelivityAI/otaip)
+(**Apache-2.0**, 50★, *Open Travel AI Platform*, 70 agentes/10 etapas) ·
+[zero-to-mastery/travel-guide](https://github.com/zero-to-mastery/travel-guide) (**MIT**, 120★, en `master`) ·
+[Trunks820/Yuntu](https://github.com/Trunks820/Yuntu) (**MIT**, 54★, *scheduling determinista*) ·
+[VirajMishra1/wander-agent](https://github.com/VirajMishra1/wander-agent) (**MIT**, 11★, 66 herramientas MCP) ·
+[RajveerSingh-24/ai_travel_agent](https://github.com/RajveerSingh-24/ai_travel_agent) (**MIT**, 7★).
+**Y una sexta que el filtro de ADMISIÓN rechaza:** [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill),
+**1.322★, MIT verificada** — descripción `fly ai agent skill`, **sin una palabra del vertical.**
+
+**Huecos, escritos como huecos:** `yealexchen/flyai` y `pydevcasts/travelai` **no devuelven items** (una
+consulta global la daba como *«the clearest match»*: **un 404 no es un hallazgo**) ·
+[michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) (36★) **sin concesión en 36
+sondas** · **`HAIP` no se localiza en GitHub en cuatro consultas** (el directorio que la lista es SourceForge y
+este entorno no lo alcanza) · la aguja **`Digital Travel Credential` devuelve `total_count = 1`**, de 0★ y sin
+licencia, **sobre la capa que `106-P3a` midió como la MAYOR de las seis.**
+
+**Serie de ruido #46** (obligación 124: `serie(105)` = **45** ⇒ **46**; el campo `travel` de `rotation.json`
+marca **23**, **23 ids por debajo**). Agujas: `Elastic License 2.0` (**70**, dominio **0/30** ⇒ el estrato
+sigue con **un solo miembro** en este corpus) · `NeTEx` (**883**, 13 de 30 ya en la KB) ·
+`Digital Travel Credential` (**1**).
+
+### 8. 🔴 Un defecto mío de documentación, dicho en vez de corregido en silencio
+
+**`106-D4`:** la *docstring* de `compose/pasada106_serie_ruido.py` decía *«campo `serie` = 44 ⇒ ID = 45»*
+mientras el código derivaba **46** del artefacto correcto, y el `print` final nombraba el fichero de la 105
+mientras `json.dump` escribía el de la 106. **Ninguna cifra publicada salió mal**, pero **un auditor que leyera
+la docstring o la salida en vez del código habría leído una derivación que no ocurrió.** Familia de `89-D8`.
+
+### 🥇 NOMINACIONES PARA LA PASADA 107
+
+1. 🥇🥇🥇 **CERRAR LA NOMINACIÓN 2 DE VERDAD: `pertenece()` ES CIEGO AL RUIDO DOMINANTE Y YA HAY SUSTITUTO
+   MEDIDO.** Esta pasada midió **0 de 32** de detección sobre el filler y **0,9412** de precisión para el corte
+   por owner. *Pregunta falsable: un filtro de RETENCIÓN compuesto —capa (`106-P3a`) **∨** sección del fichero—
+   ¿recupera las 106 y cuántas más, con cuántos falsos positivos sobre una clase negativa que cumpla la
+   **obligación 132**?* 🔴 **La clase negativa hay que CONSTRUIRLA, no elegirla: `C_86` no sirve y esta pasada
+   demostró por qué.** **Cero red.**
+2. 🥇🥇 **AUDITAR LAS OTRAS COLUMNAS DE LICENCIA CON LA GUARDIA DE TAMAÑO, QUE CUESTA CERO Y YA CAZÓ UNA.**
+   `7.048 B = CC0`, `18.657 B = CC-BY-4.0`, `11.357 B = Apache-2.0`, `34.523 B = AGPL-3.0`, `32.607 B = GPL-3.0`
+   están **todos medidos en esta pasada, varias veces cada uno**. *Pregunta: ¿cuántas filas del corpus publican
+   un recuento de bytes que CONTRADICE la familia que declaran en la misma celda?* 🔴 **Sólo la CELDA de
+   licencia, nunca la línea (`106-D6`).** **Cero red.**
+3. 🥇🥇 **UN LECTOR QUE LEA MÁS DE UN FICHERO POR REPOSITORIO.** `Patrón 156` deja el corolario caro: el lector
+   extendido es correcto y **aun así insuficiente**, porque la licencia que decide para un entregable suele ser
+   la del **dato**, y vive en otro fichero. *Pregunta: de las 14 filas con doble concesión, ¿cuántas tienen
+   AMBOS ficheros alcanzables por `raw`, y cuántas sólo declaran la segunda en prosa?*
+4. 🥇 **`repos/foundations.md` MEZCLA DOS VERTICALES Y NO LO MARCA.** Cuatro de las diez filas sin concesión
+   legible son `HL7/*` y `CMSgov/*`, es decir **sanidad**. Entraron por el plano del certificado de vacunación,
+   que esta KB documenta, **pero el fichero no distingue**. *Pregunta: ¿cuántas de las 824 filas pertenecen al
+   plano clínico y no al de viaje?* **Cero red.**
+5. 🔴 **RE-CALIBRAR CÓMO SE SELLAN LAS CLASES.** `106-P3a` se refutó por **7 unidades sobre un borde de 99**
+   con denominador **670**, y la interpretación atada al lado alto era falsa. *Regla candidata: una cota de
+   clase se expresa como FRACCIÓN del denominador, no como magnitud absoluta, cuando el denominador se conoce
+   al sellar.* **Declarado como regla a probar, no como hallazgo.**
+6. 🔴 **EL LOCUS 7 — EL MAPA QUE APUNTA FUERA DEL REPOSITORIO — SIGUE SIN INSTRUMENTO, DÉCIMA pasada.**
+   **Undécima vez que se nombra.** Declarado, no prometido.
+7. ⬜ **LA NOMINACIÓN 5 DE LA 101 (ceguera de la API sobre los 236 de `99-M3`) SIGUE SIN MEDIR, OCTAVA pasada.**
+   Declarado, no prometido.
+8. 🔴 **`camara.leg.br` Y `senado.leg.br`: bloqueo de entorno, no de código.** **Decisión del dueño; no se
+   vuelve a gastar esfuerzo en ella hasta que se permita el canal.**
+9. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — TRIGÉSIMA CUARTA pasada.** Decenas de miles de filas bajo
+   **ninguna concesión**. **Bloqueo nombrado, decisión del dueño.**
+10. ✅ **CERRADO, NO RE-NOMINAR:** el puntero regional (**desfase 0, SIETE pasadas**) · la nominación 1 de la
+    105 (**re-barrido CC: 2 de 67, con artefacto y con las 17 filas auditadas una a una**) · la nominación 5 de
+    la 105 (**concentración de owner: 34 de 86, precisión 0,9412 contra el filler**).
+    **No re-nominar sin un fichero y un número de línea.**
