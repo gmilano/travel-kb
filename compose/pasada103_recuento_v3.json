@@ -1,0 +1,58 @@
+{
+ "VARIANTE_3_tablas_recuento": 3,
+ "VARIANTE_3_celdas_recuento": 16,
+ "VARIANTE_3_celdas_declaracion": 3621,
+ "VARIANTE_3_suma": 3637,
+ "detalle": [
+  {
+   "fichero": "repos/foundations.md",
+   "cabeceras": [
+    "Licencia",
+    "Repos"
+   ],
+   "n_filas": 4,
+   "claves": [
+    "NINGUNA",
+    "MIT",
+    "GPL-3.0",
+    "Apache-2.0"
+   ]
+  },
+  {
+   "fichero": "repos/trending.md",
+   "cabeceras": [
+    "Licencia",
+    "Blobs",
+    "Longitudes crudas",
+    "Normalizadas a LF",
+    "Mayor clase byte-idéntica **entre dueños distintos**"
+   ],
+   "n_filas": 8,
+   "claves": [
+    "MIT",
+    "GPL-3.0",
+    "GPL previa",
+    "BSD",
+    "CC",
+    "Propietarias",
+    "Apache-2.0",
+    "Unlicense"
+   ]
+  },
+  {
+   "fichero": "intel/trends.md",
+   "cabeceras": [
+    "clase del campo `urls.license`",
+    "fichas",
+    "%"
+   ],
+   "n_filas": 4,
+   "claves": [
+    "AUSENTE (la clave no está)",
+    "URL (un puntero a una página de términos)",
+    "VACÍO (clave presente, valor vacío)",
+    "🔴 SPDX"
+   ]
+  }
+ ]
+}

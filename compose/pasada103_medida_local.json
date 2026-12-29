@@ -1,0 +1,69 @@
+{
+ "103-M0_bytes_8_ficheros": 7364133,
+ "103-M0_bytes_repo_sin_git": 10625163,
+ "103-M0_slugs_sin_plegar_caja": 1731,
+ "103-M0p_slugs_plegando_minusculas": 1726,
+ "103-M1_celdas_heredadas_re_derivadas": 3637,
+ "103-M1_tablas_heredadas_re_derivadas": 625,
+ "103-M2_tablas_total_con_col_licencia": 625,
+ "103-M2_tablas_RECUENTO": 1,
+ "103-M2_tablas_DECLARACION": 624,
+ "103-M2_celdas_en_tablas_RECUENTO": 4,
+ "103-M2_celdas_en_tablas_DECLARACION": 3633,
+ "103-M2_suma_comprobada": 3637,
+ "103-M2_tablas_RECUENTO_detalle": [
+  {
+   "fichero": "repos/foundations.md",
+   "cabeceras": [
+    "Licencia",
+    "Repos"
+   ],
+   "cabeceras_de_recuento": 1,
+   "fraccion_celdas_solo_cifra": 1.0,
+   "n_filas": 4,
+   "primera_fila": [
+    "**NINGUNA**",
+    "**19**"
+   ]
+  }
+ ],
+ "103_ruido_maximo_leido_en_ficheros": 238,
+ "103_ruido_campo_rotation_json": 23,
+ "103_ruido_id_a_publicar": 239,
+ "103_ruido_ids_vistos": [
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  238
+ ]
+}

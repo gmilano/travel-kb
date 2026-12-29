@@ -1,0 +1,121 @@
+{
+ "denominador_heredado_celdas": 3637,
+ "tablas_con_columna_licencia": 625,
+ "VARIANTE_1_vocabulario": {
+  "tablas_recuento": 1,
+  "celdas_recuento": 4,
+  "caza_la_tabla_de_102D7": false
+ },
+ "VARIANTE_2_estructura": {
+  "tablas_recuento": 2,
+  "celdas_recuento": 12,
+  "celdas_declaracion": 3625,
+  "suma": 3637,
+  "caza_la_tabla_de_102D7": true
+ },
+ "VARIANTE_2_detalle": [
+  {
+   "fichero": "repos/trending.md",
+   "cabeceras": [
+    "Licencia",
+    "Blobs",
+    "Longitudes crudas",
+    "Normalizadas a LF",
+    "Mayor clase byte-idéntica **entre dueños distintos**"
+   ],
+   "n_filas": 8,
+   "frac_numerica": 0.969,
+   "clave_licencia": [
+    "MIT",
+    "GPL-3.0",
+    "GPL previa",
+    "BSD",
+    "CC",
+    "Propietarias",
+    "Apache-2.0",
+    "Unlicense"
+   ]
+  },
+  {
+   "fichero": "intel/trends.md",
+   "cabeceras": [
+    "clase del campo `urls.license`",
+    "fichas",
+    "%"
+   ],
+   "n_filas": 4,
+   "frac_numerica": 1.0,
+   "clave_licencia": [
+    "AUSENTE (la clave no está)",
+    "URL (un puntero a una página de términos)",
+    "VACÍO (clave presente, valor vacío)",
+    "🔴 SPDX"
+   ]
+  }
+ ],
+ "VARIANTE_2_celdas_recuento_por_fichero": {
+  "repos/trending.md": 8,
+  "intel/trends.md": 4
+ },
+ "VARIANTE_2_celdas_recuento_suma": 12,
+ "VARIANTE_3_estructura_mas_celdas": {
+  "tablas_recuento": 3,
+  "celdas_recuento": 16,
+  "celdas_declaracion": 3621,
+  "suma": 3637,
+  "caza_la_tabla_de_102D7": true,
+  "caza_tambien_la_que_V2_pierde": true
+ },
+ "VARIANTE_3_detalle": [
+  {
+   "fichero": "repos/foundations.md",
+   "cabeceras": [
+    "Licencia",
+    "Repos"
+   ],
+   "n_filas": 4,
+   "claves_de_la_columna_licencia": [
+    "NINGUNA",
+    "MIT",
+    "GPL-3.0",
+    "Apache-2.0"
+   ]
+  },
+  {
+   "fichero": "repos/trending.md",
+   "cabeceras": [
+    "Licencia",
+    "Blobs",
+    "Longitudes crudas",
+    "Normalizadas a LF",
+    "Mayor clase byte-idéntica **entre dueños distintos**"
+   ],
+   "n_filas": 8,
+   "claves_de_la_columna_licencia": [
+    "MIT",
+    "GPL-3.0",
+    "GPL previa",
+    "BSD",
+    "CC",
+    "Propietarias",
+    "Apache-2.0",
+    "Unlicense"
+   ]
+  },
+  {
+   "fichero": "intel/trends.md",
+   "cabeceras": [
+    "clase del campo `urls.license`",
+    "fichas",
+    "%"
+   ],
+   "n_filas": 4,
+   "claves_de_la_columna_licencia": [
+    "AUSENTE (la clave no está)",
+    "URL (un puntero a una página de términos)",
+    "VACÍO (clave presente, valor vacío)",
+    "🔴 SPDX"
+   ]
+  }
+ ]
+}
