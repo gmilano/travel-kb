@@ -1,0 +1,58 @@
+{
+ "hallazgos_de_fichero_TOTALES_por_ruta": 14,
+ "nombres_hallados_bajo_LAS_DOS_RAMAS_con_bytes_identicos": 4,
+ "hallazgos_unicos_por_NOMBRE": 10,
+ "inflacion_del_barrido_de_2_ramas": "28.6 % de los hallazgos son el MISMO fichero contado dos veces",
+ "slugs_afectados": 4,
+ "detalle": [
+  {
+   "slug": "amith-vp/indian-railway-mcp",
+   "ficheros_hallados_DOS_VECES": [
+    [
+     "package.json",
+     {
+      "main": 888,
+      "master": 888
+     }
+    ]
+   ]
+  },
+  {
+   "slug": "bgyuds72/haji-umroh",
+   "ficheros_hallados_DOS_VECES": [
+    [
+     "license.txt",
+     {
+      "main": 1114,
+      "master": 1114
+     }
+    ]
+   ]
+  },
+  {
+   "slug": "contextsprite/plugin-transitous",
+   "ficheros_hallados_DOS_VECES": [
+    [
+     "Cargo.toml",
+     {
+      "main": 668,
+      "master": 668
+     }
+    ]
+   ]
+  },
+  {
+   "slug": "iUltimateLP/ArduinoIBIS",
+   "ficheros_hallados_DOS_VECES": [
+    [
+     "LICENSE",
+     {
+      "main": 1073,
+      "master": 1073
+     }
+    ]
+   ]
+  }
+ ],
+ "control": "rama inexistente => HTTP 404 (probado con rama-que-no-existe-117 y zzz) => raw NO resuelve a la rama por defecto; las dos ramas EXISTEN y apuntan al mismo commit"
+}

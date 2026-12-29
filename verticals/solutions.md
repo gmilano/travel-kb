@@ -4950,3 +4950,28 @@ su conversor EDIFACT↔GTFS. ⇒ `Patrón 205`.
 - 🔴 **`*.europa.eu` (DECIMOTERCERA pasada), `camara.leg.br`, `senado.leg.br` y
   `www.phocuswright.com` siguen inalcanzables desde este entorno de ingesta.** Declarado, no omitido.
 - 🔴 **La licencia propia de `gmilano/travel-kb`: CUADRAGÉSIMA CUARTA pasada sin concesión.**
+
+
+## Plataformas verticales — pasada 117 (2026-12-29): el hueco del BACK-OFFICE deja de ser un hueco
+
+> **Las cuatro consultas REGIONALES volvieron a devolver 0 repositorios nuevos verificados:
+> DECIMOSÉPTIMA pasada consecutiva** (`117-P3`, declarada NO PUNTUABLE en el sello por margen cero
+> sobre una tasa base de 16 de 16). **Se midió igual, porque un hueco declarado es información y el
+> silencio se parece demasiado a la cobertura.** Lo que sigue viene de la mitad **GLOBAL** del canal,
+> que por segunda pasada consecutiva **no** está agotada.
+
+| Plataforma | Repo | Licencia (**verificada en fichero**) | ★ | Stack | Caso de uso |
+|---|---|---|---|---|---|
+| 🥇🥇🥇 **OTAIP** | [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | ✅ **Apache-2.0** · `main/LICENSE` · 11 357 B | **50** | TypeScript estricto, monorepo de paquetes (`@otaip/core`, `@otaip/agents-booking`, `@otaip/connect`) | **Construir una OTA, un back-office de TMC o un mid-office**: búsqueda y reserva multi-proveedor con *fallback* de canal, cumplimiento de política corporativa, *duty of care*, y **liquidación BSP/ARC**. 🔑 **Es a la distribución de viaje lo que Odoo es al ERP: el sistema que ya modela el proceso, listo para ponerle una capa agentic encima.** 🔴 **Pero con NUEVE MESES de vida y alcance autodeclarado — se evalúa, no se adopta a ciegas** |
+
+🔴 **Lo que esta pasada NO encontró, y se declara para que no parezca cobertura:** la consulta
+`open source platform travel ERP CRM MIT Apache` devolvió sobre todo **producto comercial que se
+describe a sí mismo como open source** (PHPTRAVELS), **directorios sin licencia publicada** (Travilo,
+Rezgo) y **GPL-2.0** (Icaro, CRM/contabilidad en PHP). 📌 **El patrón se repite por quinta pasada: en
+el vertical de viaje, «open source» en la portada de un proveedor significa con frecuencia «código
+visible», no «concesión».** **Verificar siempre el fichero antes de la portada.**
+
+🔴 **Y una candidata que no se puede recomendar:**
+[`danatoku/travelcrm-suite`](https://github.com/danatoku/travelcrm-suite) —CRM de viaje, **VIVO** por
+`ls-remote` y `raw` pese al **HTTP 422** de `search/repositories`— **no concede nada en 52 rutas.**
+**Se publica la fila con su ausencia al lado para que nadie la vuelva a buscar.**

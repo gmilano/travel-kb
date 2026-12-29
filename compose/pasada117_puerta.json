@@ -1,0 +1,38 @@
+{
+ "publicables": [
+  "MobilityData/gbfs",
+  "TelivityAI/otaip",
+  "VirajMishra1/wander-agent",
+  "Y-66/Traveler",
+  "amith-vp/indian-railway-mcp",
+  "bgyuds72/haji-umroh",
+  "carlyrichmond/context-engineering-ai-agent",
+  "danatoku/travelcrm-suite",
+  "felixsastre/typeb-reader",
+  "felixsastre/typeb-reader-ex",
+  "iUltimateLP/ArduinoIBIS",
+  "llathrop/Dive_Service_Management",
+  "mgoberfield/GIFTs",
+  "michaelpersonal/trip-optimizer",
+  "yealexchen/flyai"
+ ],
+ "vivos": 15,
+ "muertos": [],
+ "control_puerta": {
+  "fabricado": false,
+  "conocido": true,
+  "estado": "PASA"
+ },
+ "numstat": [
+  "68\t0\tagents/top.md",
+  "146\t0\tagents/trending.md",
+  "148\t0\tcompose/patterns.md",
+  "204\t0\tintel/market.md",
+  "177\t0\tintel/trends.md",
+  "37\t0\trepos/foundations.md",
+  "52\t0\trepos/trending.md",
+  "25\t0\tverticals/solutions.md"
+ ],
+ "lineas_borradas": 0,
+ "sello_sin_anotar": true
+}

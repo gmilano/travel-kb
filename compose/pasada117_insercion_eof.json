@@ -1,0 +1,23 @@
+{
+ "agents/top.md": {
+  "lineas_antes": 8073,
+  "lineas_despues": 8141,
+  "append_puro_el_contenido_previo_es_PREFIJO": true,
+  "bytes_antes": 794494,
+  "bytes_despues": 802092
+ },
+ "repos/foundations.md": {
+  "lineas_antes": 8381,
+  "lineas_despues": 8418,
+  "append_puro_el_contenido_previo_es_PREFIJO": true,
+  "bytes_antes": 768410,
+  "bytes_despues": 771858
+ },
+ "verticals/solutions.md": {
+  "lineas_antes": 4952,
+  "lineas_despues": 4977,
+  "append_puro_el_contenido_previo_es_PREFIJO": true,
+  "bytes_antes": 447013,
+  "bytes_despues": 449324
+ }
+}

@@ -1,0 +1,373 @@
+{
+ "cota_sellada_117_P2": "las 116 menciones de PolyForm resuelven a <= 3 slugs distintos",
+ "menciones_PolyForm": 116,
+ "slugs_distintos_PolyForm": 10,
+ "VEREDICTO_117_P2": "REFUTADA",
+ "razon_del_cociente": "116 menciones / 10 slugs = 11.6 menciones por slug",
+ "por_termino": {
+  "PolyForm": {
+   "menciones": 116,
+   "filas_de_tabla_con_slug": 23,
+   "slugs_distintos": 10,
+   "slugs": {
+    "MikkoParkkola/trvl": [
+     "agents/top.md:315",
+     "agents/top.md:4479",
+     "agents/top.md:5338",
+     "agents/top.md:5495",
+     "agents/trending.md:2501"
+    ],
+    "Jxck-S/plane-notify": [
+     "agents/top.md:326",
+     "agents/trending.md:6310",
+     "compose/patterns.md:688"
+    ],
+    "ctoldigital/axuse": [
+     "agents/top.md:438",
+     "agents/trending.md:6150"
+    ],
+    "mater1996/travel-planning": [
+     "agents/top.md:6678",
+     "agents/top.md:6890",
+     "agents/trending.md:1256",
+     "agents/trending.md:1314",
+     "agents/trending.md:1553"
+    ],
+    "jeangnc/us-visa-bot": [
+     "agents/top.md:7826",
+     "repos/foundations.md:8034"
+    ],
+    "sepehr071/snapptrip-mcp": [
+     "agents/trending.md:1019",
+     "intel/market.md:9180"
+    ],
+    "majidkabir/Sootcase": [
+     "repos/foundations.md:653"
+    ],
+    "majidkabir/Carbonara": [
+     "repos/foundations.md:654"
+    ],
+    "cgarza880615/erp-agencia-viajes": [
+     "verticals/solutions.md:4539"
+    ],
+    "sepehr071/iran-insurance-mcp": [
+     "intel/market.md:9181"
+    ]
+   },
+   "menciones_que_NO_son_fila_de_datos": 90,
+   "muestra_de_prosa": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 2997,
+     "tipo": "tabla_sin_slug",
+     "extracto": "| **ELv2 detrás de una línea de copyright** (27.º modo de fallo de licencia de esta KB) | `SauloCruz/TipPool`:"
+    },
+    {
+     "fichero": "agents/top.md",
+     "linea": 4458,
+     "tipo": "prosa",
+     "extracto": "que prueba el instrumento. Es la **PolyForm Noncommercial License 1.0.0**. Y su `COMMERCIAL.md`"
+    },
+    {
+     "fichero": "agents/top.md",
+     "linea": 4639,
+     "tipo": "prosa",
+     "extracto": "activo del censo y la pasada 51 ya midió que es PolyForm Noncommercial — PROHÍBE el uso en"
+    },
+    {
+     "fichero": "agents/top.md",
+     "linea": 4834,
+     "tipo": "prosa",
+     "extracto": "> PolyForm Shield License 1.0.0 … and the Elastic License 2.0 … but it is not either of those"
+    },
+    {
+     "fichero": "agents/top.md",
+     "linea": 5354,
+     "tipo": "prosa",
+     "extracto": "`PolyForm Noncommercial`.** ⇒ **`NOASSERTION` tiene DOS causas con respuestas OPUESTAS. No se infiere desde"
+    },
+    {
+     "fichero": "agents/top.md",
+     "linea": 5393,
+     "tipo": "prosa",
+     "extracto": "con respuestas distintas: prohibición expresa (`PolyForm`, pasada 67), aviso propietario (`retail` 54) y"
+    }
+   ]
+  },
+  "Prosperity": {
+   "menciones": 9,
+   "filas_de_tabla_con_slug": 0,
+   "slugs_distintos": 0,
+   "slugs": {},
+   "menciones_que_NO_son_fila_de_datos": 9,
+   "muestra_de_prosa": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 7966,
+     "tipo": "prosa",
+     "extracto": "`License Zero Prosperity 3.0.0`: uso NO COMERCIAL gratis y prueba comercial de treinta días.** El"
+    },
+    {
+     "fichero": "agents/trending.md",
+     "linea": 121,
+     "tipo": "prosa",
+     "extracto": "`114` (`hafas-gtfs-rt-feed`, núcleo Prosperity 3.0.0) **con una familia no comercial DISTINTA**, y"
+    },
+    {
+     "fichero": "agents/trending.md",
+     "linea": 310,
+     "tipo": "prosa",
+     "extracto": "software is licensed under **License Zero Prosperity 3.0.0** and contributions are licensed under"
+    },
+    {
+     "fichero": "intel/trends.md",
+     "linea": 24064,
+     "tipo": "prosa",
+     "extracto": "declara que el software está bajo **License Zero Prosperity 3.0.0** — *«noncommercial purposes for"
+    },
+    {
+     "fichero": "intel/trends.md",
+     "linea": 24468,
+     "tipo": "prosa",
+     "extracto": "respuesta OPUESTA a permisiva y caía en el mismo cubo** (familia de la 114 con Prosperity, y de"
+    },
+    {
+     "fichero": "intel/trends.md",
+     "linea": 24496,
+     "tipo": "prosa",
+     "extracto": "6. 🔴 **LA FAMILIA NO COMERCIAL, ENUMERADA.** `116-D6` halló PolyForm donde la 114 halló Prosperity."
+    }
+   ]
+  },
+  "BUSL": {
+   "menciones": 5,
+   "filas_de_tabla_con_slug": 0,
+   "slugs_distintos": 0,
+   "slugs": {},
+   "menciones_que_NO_son_fila_de_datos": 5,
+   "muestra_de_prosa": [
+    {
+     "fichero": "intel/trends.md",
+     "linea": 22344,
+     "tipo": "prosa",
+     "extracto": "(PolyForm ×2, CC-BY-NC, BUSL, Elastic, SSPL, Commons Clause). **`erp-agencia-viajes` salió"
+    },
+    {
+     "fichero": "intel/trends.md",
+     "linea": 22442,
+     "tipo": "prosa",
+     "extracto": "×2, CC-BY-NC, CC-BY-ND, BUSL-1.1, Elastic-2.0, SSPL-1.0, Commons Clause y **PROPIETARIA en castellano y"
+    },
+    {
+     "fichero": "intel/trends.md",
+     "linea": 24498,
+     "tipo": "prosa",
+     "extracto": "(PolyForm, Prosperity, BUSL, Elastic, SSPL), y cuántos están hoy escritos como permisivos o como"
+    },
+    {
+     "fichero": "compose/patterns.md",
+     "linea": 12597,
+     "tipo": "prosa",
+     "extracto": "(\"BUSL-1.1\",   r'Business Source License'),"
+    },
+    {
+     "fichero": "compose/patterns.md",
+     "linea": 12721,
+     "tipo": "prosa",
+     "extracto": "`PolyForm Noncommercial` · `PolyForm Strict` · `CC-BY-NC` · `CC-BY-ND` · `BUSL-1.1` · `Elastic-2.0` ·"
+    }
+   ]
+  },
+  "Business Source": {
+   "menciones": 4,
+   "filas_de_tabla_con_slug": 0,
+   "slugs_distintos": 0,
+   "slugs": {},
+   "menciones_que_NO_son_fila_de_datos": 4,
+   "muestra_de_prosa": [
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 7773,
+     "tipo": "tabla_sin_slug",
+     "extracto": "| `Business Source License` | 138 | **0** | 1 | rota desde `Elastic License 2.0`: **el estrato *source-availab"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 1059,
+     "tipo": "tabla_sin_slug",
+     "extracto": "| 🔴 **familias que estas tablas PUBLICAN y el lector NO resolvía** | **6** | **`UPL-1.0` · `MIT-0` · `Etalab-2"
+    },
+    {
+     "fichero": "verticals/solutions.md",
+     "linea": 4739,
+     "tipo": "prosa",
+     "extracto": "`Business Source License 1.1`.** **BSL 1.1 NO es open source**: es *source-available* con cláusula de uso"
+    },
+    {
+     "fichero": "compose/patterns.md",
+     "linea": 12597,
+     "tipo": "prosa",
+     "extracto": "(\"BUSL-1.1\",   r'Business Source License'),"
+    }
+   ]
+  },
+  "Elastic License": {
+   "menciones": 20,
+   "filas_de_tabla_con_slug": 7,
+   "slugs_distintos": 3,
+   "slugs": {
+    "Jxck-S/plane-notify": [
+     "agents/top.md:326",
+     "agents/trending.md:6310"
+    ],
+    "SauloCruz/TipPool": [
+     "agents/top.md:2955",
+     "agents/trending.md:4746",
+     "repos/trending.md:5553"
+    ],
+    "cotletdev/omio-api-mcp-server": [
+     "agents/top.md:7540",
+     "agents/trending.md:814"
+    ]
+   },
+   "menciones_que_NO_son_fila_de_datos": 13,
+   "muestra_de_prosa": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 2997,
+     "tipo": "tabla_sin_slug",
+     "extracto": "| **ELv2 detrás de una línea de copyright** (27.º modo de fallo de licencia de esta KB) | `SauloCruz/TipPool`:"
+    },
+    {
+     "fichero": "agents/top.md",
+     "linea": 4834,
+     "tipo": "prosa",
+     "extracto": "> PolyForm Shield License 1.0.0 … and the Elastic License 2.0 … but it is not either of those"
+    },
+    {
+     "fichero": "agents/top.md",
+     "linea": 7572,
+     "tipo": "prosa",
+     "extracto": "> **Agujas rotadas:** `Elastic License 2.0` (**70**, dominio **0/30**) · `NeTEx` (**883**, **13 de 30 ya en la"
+    },
+    {
+     "fichero": "agents/trending.md",
+     "linea": 748,
+     "tipo": "prosa",
+     "extracto": "> **Agujas rotadas:** `Elastic License 2.0` (**70**, dominio **0/30**) · `NeTEx` (**883**, **13 de 30 ya en la"
+    },
+    {
+     "fichero": "agents/trending.md",
+     "linea": 821,
+     "tipo": "prosa",
+     "extracto": "🥇 **`Elastic License 2.0` es la PRIMERA de su familia en este corpus**, y la encontró el lector extendido que"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 7773,
+     "tipo": "tabla_sin_slug",
+     "extracto": "| `Business Source License` | 138 | **0** | 1 | rota desde `Elastic License 2.0`: **el estrato *source-availab"
+    }
+   ]
+  },
+  "SSPL": {
+   "menciones": 5,
+   "filas_de_tabla_con_slug": 0,
+   "slugs_distintos": 0,
+   "slugs": {},
+   "menciones_que_NO_son_fila_de_datos": 5,
+   "muestra_de_prosa": [
+    {
+     "fichero": "intel/trends.md",
+     "linea": 22344,
+     "tipo": "prosa",
+     "extracto": "(PolyForm ×2, CC-BY-NC, BUSL, Elastic, SSPL, Commons Clause). **`erp-agencia-viajes` salió"
+    },
+    {
+     "fichero": "intel/trends.md",
+     "linea": 22442,
+     "tipo": "prosa",
+     "extracto": "×2, CC-BY-NC, CC-BY-ND, BUSL-1.1, Elastic-2.0, SSPL-1.0, Commons Clause y **PROPIETARIA en castellano y"
+    },
+    {
+     "fichero": "intel/trends.md",
+     "linea": 24498,
+     "tipo": "prosa",
+     "extracto": "(PolyForm, Prosperity, BUSL, Elastic, SSPL), y cuántos están hoy escritos como permisivos o como"
+    },
+    {
+     "fichero": "compose/patterns.md",
+     "linea": 12599,
+     "tipo": "prosa",
+     "extracto": "(\"SSPL\",       r'Server Side Public License'),"
+    },
+    {
+     "fichero": "compose/patterns.md",
+     "linea": 12722,
+     "tipo": "prosa",
+     "extracto": "`SSPL-1.0` · `Commons Clause` · `PROPIETARIA (es)` · `PROPIETARIA (pt)`."
+    }
+   ]
+  },
+  "Commons Clause": {
+   "menciones": 8,
+   "filas_de_tabla_con_slug": 0,
+   "slugs_distintos": 0,
+   "slugs": {},
+   "menciones_que_NO_son_fila_de_datos": 8,
+   "muestra_de_prosa": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 7511,
+     "tipo": "prosa",
+     "extracto": "> esta KB**, mediana **28★**) · `Commons Clause` (**62**, dominio **0 de 30**)."
+    },
+    {
+     "fichero": "agents/trending.md",
+     "linea": 795,
+     "tipo": "prosa",
+     "extracto": "> KB**, mediana 28★) · `Commons Clause` (**62**, dominio 0/30)."
+    },
+    {
+     "fichero": "intel/trends.md",
+     "linea": 22344,
+     "tipo": "prosa",
+     "extracto": "(PolyForm ×2, CC-BY-NC, BUSL, Elastic, SSPL, Commons Clause). **`erp-agencia-viajes` salió"
+    },
+    {
+     "fichero": "intel/trends.md",
+     "linea": 22381,
+     "tipo": "tabla_sin_slug",
+     "extracto": "| `Commons Clause` | **62** | 0 / 30 | 0 | 2,5 |"
+    },
+    {
+     "fichero": "intel/trends.md",
+     "linea": 22442,
+     "tipo": "prosa",
+     "extracto": "×2, CC-BY-NC, CC-BY-ND, BUSL-1.1, Elastic-2.0, SSPL-1.0, Commons Clause y **PROPIETARIA en castellano y"
+    },
+    {
+     "fichero": "intel/trends.md",
+     "linea": 22509,
+     "tipo": "prosa",
+     "extracto": "`Commons Clause` **62** · el puntero medido **562 · 4145 · 8608 · 12597 · 16995**."
+    }
+   ]
+  }
+ },
+ "UNION_de_slugs_no_comerciales_del_corpus": [
+  "Jxck-S/plane-notify",
+  "MikkoParkkola/trvl",
+  "SauloCruz/TipPool",
+  "cgarza880615/erp-agencia-viajes",
+  "cotletdev/omio-api-mcp-server",
+  "ctoldigital/axuse",
+  "jeangnc/us-visa-bot",
+  "majidkabir/Carbonara",
+  "majidkabir/Sootcase",
+  "mater1996/travel-planning",
+  "sepehr071/iran-insurance-mcp",
+  "sepehr071/snapptrip-mcp"
+ ],
+ "cardinal_de_la_union": 12
+}

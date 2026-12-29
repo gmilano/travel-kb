@@ -1,0 +1,1101 @@
+{
+ "cota_sellada_117_P1": ">= 20 % de los slugs sondeados recupera una concesión declarada",
+ "CONTROL_117_P1a": {
+  "pos_manifiesto": {
+   "slug": "ipea/gtfs2gps",
+   "familias": [
+    "MIT"
+   ],
+   "por_manifiesto": [
+    "MIT"
+   ]
+  },
+  "pos_fichero": {
+   "slug": "public-transport/hafas-client",
+   "familias": [
+    "ISC"
+   ]
+  },
+  "negativo": {
+   "slug": "gmilano/no-such-repo-117-xxtex",
+   "recupera": false
+  },
+  "estado": "PASA en los dos sentidos"
+ },
+ "denominador": 65,
+ "rutas_por_slug": 62,
+ "rutas_totales": 4030,
+ "RECUPERAN": 9,
+ "fraccion_recuperada": 13.8,
+ "VEREDICTO_117_P1": "REFUTADA",
+ "de_los_recuperados_PERMISIVOS": 7,
+ "recuperados_SOLO_por_canal_de_manifiesto": 5,
+ "canales_de_manifiesto_que_produjeron_familia": {
+  "pyproject.toml": 2,
+  "package.json": 3,
+  "Cargo.toml": 2
+ },
+ "117_P1b_concentracion_por_dueno": {
+  "MobilityData": 1,
+  "Y-66": 1,
+  "amith-vp": 1,
+  "bgyuds72": 1,
+  "contextsprite": 1,
+  "iUltimateLP": 1,
+  "llathrop": 1,
+  "mgoberfield": 1,
+  "michaelpersonal": 1
+ },
+ "117_P1c_PLANTILLA_sin_concesion_y_sin_recuperar": 0,
+ "117_P1c_sin_NINGUN_fichero_en_62_rutas": 56,
+ "ficheros_presentes_pero_sin_familia": 0,
+ "errores_de_transporte_TOTAL_declarados_aparte": 0,
+ "filas": [
+  {
+   "slug": "0chu0/Triply-travel-planner",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "1012ayush/hospitality-cms",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "Ashwinikumar1/NavigoAI_Voice_Agent_ADk",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "BISONNL/NeTEx-NL",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "Benjamin-de-Pourquery/glint-host-registry",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "CatoLynx/pyIBISv2",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "Jens-Horstmann/Buhlmann-ZHL-16",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "Kinglong84/TachoVision-Pro",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "KoDesigns/open-apis",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "LAX0509/prospeccion-datos-abiertos",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "MENTZSchweiz/ojp-osdm-calculator",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "MobilityData/gbfs",
+   "rutas_sondeadas": 62,
+   "ficheros": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 19467,
+     "familia": "CC-BY-3.0",
+     "primera_linea": "Creative Commons Legal Code"
+    }
+   ],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [
+    "CC-BY-3.0"
+   ],
+   "familias_por_MANIFIESTO": [],
+   "familias": [
+    "CC-BY-3.0"
+   ],
+   "RECUPERA": true,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "Nicksantos698/api-cadastur-ma",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "ODATANO/NIGHTPASS",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "OpenTravel/opentravel-specifications",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "SEMICeu/STR-AP",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "SGO-88/DG-AI-Checker",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "Sagitaurus3/JOYWASI-PER-TRAVEL",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "TransmodelEcosystem/NeTEx-Profile-EPIP",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "UICrail/EDIFACT_to_GTFS_with_attributes",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "Y-66/Traveler",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [
+    {
+     "canal": "pyproject.toml",
+     "ruta": "master/pyproject.toml",
+     "bytes": 1505,
+     "declara": "{ text = \"MIT\" }",
+     "familia": "MIT"
+    }
+   ],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [
+    "MIT"
+   ],
+   "familias": [
+    "MIT"
+   ],
+   "RECUPERA": true,
+   "recuperado_SOLO_por_manifiesto": true,
+   "PERMISIVA": true,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "aatudoz/Digital-Travel-Credential-PKI-Simulation",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "aisstream/aisstream",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "aisstream/example",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "amith-vp/indian-railway-mcp",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [
+    {
+     "canal": "package.json",
+     "ruta": "main/package.json",
+     "bytes": 888,
+     "declara": "MIT",
+     "familia": "MIT"
+    },
+    {
+     "canal": "package.json",
+     "ruta": "master/package.json",
+     "bytes": 888,
+     "declara": "MIT",
+     "familia": "MIT"
+    }
+   ],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [
+    "MIT"
+   ],
+   "familias": [
+    "MIT"
+   ],
+   "RECUPERA": true,
+   "recuperado_SOLO_por_manifiesto": true,
+   "PERMISIVA": true,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "andreshenao14/RNT_Colombia",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "andya901/generic-ota-hotel-api-service",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "arjunprabhulal/adk-python-mcp-client",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "bgyuds72/haji-umroh",
+   "rutas_sondeadas": 62,
+   "ficheros": [
+    {
+     "ruta": "main/license.txt",
+     "bytes": 1114,
+     "familia": "MIT",
+     "primera_linea": "The MIT License (MIT)"
+    },
+    {
+     "ruta": "master/license.txt",
+     "bytes": 1114,
+     "familia": "MIT",
+     "primera_linea": "The MIT License (MIT)"
+    }
+   ],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [
+    "MIT"
+   ],
+   "familias_por_MANIFIESTO": [],
+   "familias": [
+    "MIT"
+   ],
+   "RECUPERA": true,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": true,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "ciaranmccormick/transidate",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "contextsprite/plugin-transitous",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [
+    {
+     "canal": "Cargo.toml",
+     "ruta": "main/Cargo.toml",
+     "bytes": 668,
+     "declara": "UNLICENSED",
+     "familia": "Unlicense"
+    },
+    {
+     "canal": "Cargo.toml",
+     "ruta": "master/Cargo.toml",
+     "bytes": 668,
+     "declara": "UNLICENSED",
+     "familia": "Unlicense"
+    }
+   ],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [
+    "Unlicense"
+   ],
+   "familias": [
+    "Unlicense"
+   ],
+   "RECUPERA": true,
+   "recuperado_SOLO_por_manifiesto": true,
+   "PERMISIVA": true,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "danpiz/MilhasAlerta",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "dinesh2432/AI_Powered_Tourism_Website",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "drazen-citrus/tourist-guides-registry",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "dsantana77/Master_Cadastur-vs-CNPJ",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "eduardowanderleyde/turismo-brasil-lakehouse",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "esakrissa/hotels_mcp_server",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "etalab/netex-france-formation",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "etalab/transport-profil-netex-fr",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "howl-anderson/ATIS_dataset",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "iUltimateLP/ArduinoIBIS",
+   "rutas_sondeadas": 62,
+   "ficheros": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 1073,
+     "familia": "MIT",
+     "primera_linea": "MIT License"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1073,
+     "familia": "MIT",
+     "primera_linea": "MIT License"
+    }
+   ],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [
+    "MIT"
+   ],
+   "familias_por_MANIFIESTO": [],
+   "familias": [
+    "MIT"
+   ],
+   "RECUPERA": true,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": true,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "iZiTTMarvin/OpenTravelQA",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "ivanzlu/logihub-ai",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "jerramirez1/proyectornt",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "llathrop/Dive_Service_Management",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [
+    {
+     "canal": "pyproject.toml",
+     "ruta": "master/pyproject.toml",
+     "bytes": 1343,
+     "declara": "{text = \"MIT\"}",
+     "familia": "MIT"
+    }
+   ],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [
+    "MIT"
+   ],
+   "familias": [
+    "MIT"
+   ],
+   "RECUPERA": true,
+   "recuperado_SOLO_por_manifiesto": true,
+   "PERMISIVA": true,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "martincito306/rnt-turismo-bi",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "mgoberfield/GIFTs",
+   "rutas_sondeadas": 62,
+   "ficheros": [
+    {
+     "ruta": "master/LICENSE.md",
+     "bytes": 711,
+     "familia": "GPL-3.0",
+     "primera_linea": "﻿Name: GIFTs - Generate IWXXM From TAC software"
+    },
+    {
+     "ruta": "master/COPYING",
+     "bytes": 32473,
+     "familia": "GPL-3.0",
+     "primera_linea": "GNU GENERAL PUBLIC LICENSE"
+    }
+   ],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [
+    "GPL-3.0"
+   ],
+   "familias_por_MANIFIESTO": [],
+   "familias": [
+    "GPL-3.0"
+   ],
+   "RECUPERA": true,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "michaelpersonal/trip-optimizer",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [
+    {
+     "canal": "package.json",
+     "ruta": "master/package.json",
+     "bytes": 1116,
+     "declara": "MIT",
+     "familia": "MIT"
+    }
+   ],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [
+    "MIT"
+   ],
+   "familias": [
+    "MIT"
+   ],
+   "RECUPERA": true,
+   "recuperado_SOLO_por_manifiesto": true,
+   "PERMISIVA": true,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "mikey92/gate-check",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "noi-techpark/transmodel-api",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "oeg-upm/transmodel-ontology",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "philbob500/transitous-cli",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "prhost/fnrh-sdk",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "public-transport/european-transport-feeds",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "public-transport/transitous",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "qandos-git/AFRD-arabic-fake-reviews-dataset",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "sebasarcilap-svg/RNT_Final_prediccion",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "sebasarcilap-svg/RNT_Trabajo_Final_Analisis_Predictivo",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "tchophel/fds",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "tg12/phantomtide",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "traines-source/db-hafas-gtfs-stops-mapping",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "vladvuc/sds-extract",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "yealexchen/flyai",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  },
+  {
+   "slug": "yichunfu5-prog/travel-agent",
+   "rutas_sondeadas": 62,
+   "ficheros": [],
+   "manifiestos": [],
+   "PLANTILLA_sin_concesion": [],
+   "familias_por_FICHERO": [],
+   "familias_por_MANIFIESTO": [],
+   "familias": [],
+   "RECUPERA": false,
+   "recuperado_SOLO_por_manifiesto": false,
+   "PERMISIVA": false,
+   "errores_de_transporte": 0
+  }
+ ]
+}

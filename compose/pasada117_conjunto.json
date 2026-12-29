@@ -1,0 +1,734 @@
+{
+ "regla_de_seleccion": "fila de tabla que cita slug Y declara ausencia de concesion -- SELLADA en predictions_pasada117.md",
+ "filas": 132,
+ "slugs": [
+  "0chu0/Triply-travel-planner",
+  "1012ayush/hospitality-cms",
+  "Ashwinikumar1/NavigoAI_Voice_Agent_ADk",
+  "BISONNL/NeTEx-NL",
+  "Benjamin-de-Pourquery/glint-host-registry",
+  "CatoLynx/pyIBISv2",
+  "Jens-Horstmann/Buhlmann-ZHL-16",
+  "Kinglong84/TachoVision-Pro",
+  "KoDesigns/open-apis",
+  "LAX0509/prospeccion-datos-abiertos",
+  "MENTZSchweiz/ojp-osdm-calculator",
+  "MobilityData/gbfs",
+  "Nicksantos698/api-cadastur-ma",
+  "ODATANO/NIGHTPASS",
+  "OpenTravel/opentravel-specifications",
+  "SEMICeu/STR-AP",
+  "SGO-88/DG-AI-Checker",
+  "Sagitaurus3/JOYWASI-PER-TRAVEL",
+  "TransmodelEcosystem/NeTEx-Profile-EPIP",
+  "UICrail/EDIFACT_to_GTFS_with_attributes",
+  "Y-66/Traveler",
+  "aatudoz/Digital-Travel-Credential-PKI-Simulation",
+  "aisstream/aisstream",
+  "aisstream/example",
+  "amith-vp/indian-railway-mcp",
+  "andreshenao14/RNT_Colombia",
+  "andya901/generic-ota-hotel-api-service",
+  "arjunprabhulal/adk-python-mcp-client",
+  "bgyuds72/haji-umroh",
+  "ciaranmccormick/transidate",
+  "contextsprite/plugin-transitous",
+  "danpiz/MilhasAlerta",
+  "dinesh2432/AI_Powered_Tourism_Website",
+  "drazen-citrus/tourist-guides-registry",
+  "dsantana77/Master_Cadastur-vs-CNPJ",
+  "eduardowanderleyde/turismo-brasil-lakehouse",
+  "esakrissa/hotels_mcp_server",
+  "etalab/netex-france-formation",
+  "etalab/transport-profil-netex-fr",
+  "howl-anderson/ATIS_dataset",
+  "iUltimateLP/ArduinoIBIS",
+  "iZiTTMarvin/OpenTravelQA",
+  "ivanzlu/logihub-ai",
+  "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer",
+  "jerramirez1/proyectornt",
+  "llathrop/Dive_Service_Management",
+  "martincito306/rnt-turismo-bi",
+  "mgoberfield/GIFTs",
+  "michaelpersonal/trip-optimizer",
+  "mikey92/gate-check",
+  "noi-techpark/transmodel-api",
+  "oeg-upm/transmodel-ontology",
+  "philbob500/transitous-cli",
+  "prhost/fnrh-sdk",
+  "public-transport/european-transport-feeds",
+  "public-transport/transitous",
+  "qandos-git/AFRD-arabic-fake-reviews-dataset",
+  "sebasarcilap-svg/RNT_Final_prediccion",
+  "sebasarcilap-svg/RNT_Trabajo_Final_Analisis_Predictivo",
+  "tchophel/fds",
+  "tg12/phantomtide",
+  "traines-source/db-hafas-gtfs-stops-mapping",
+  "vladvuc/sds-extract",
+  "yealexchen/flyai",
+  "yichunfu5-prog/travel-agent"
+ ],
+ "n_slugs": 65,
+ "ubicaciones": [
+  {
+   "fichero": "agents/top.md",
+   "linea": 1529,
+   "slug": "tg12/phantomtide"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1561,
+   "slug": "mikey92/gate-check"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1566,
+   "slug": "SGO-88/DG-AI-Checker"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3922,
+   "slug": "Kinglong84/TachoVision-Pro"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4586,
+   "slug": "Jens-Horstmann/Buhlmann-ZHL-16"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5755,
+   "slug": "aisstream/aisstream"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5757,
+   "slug": "aisstream/example"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6069,
+   "slug": "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6177,
+   "slug": "michaelpersonal/trip-optimizer"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6367,
+   "slug": "eduardowanderleyde/turismo-brasil-lakehouse"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6368,
+   "slug": "Nicksantos698/api-cadastur-ma"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6369,
+   "slug": "dsantana77/Master_Cadastur-vs-CNPJ"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6413,
+   "slug": "martincito306/rnt-turismo-bi"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6414,
+   "slug": "LAX0509/prospeccion-datos-abiertos"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6415,
+   "slug": "prhost/fnrh-sdk"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6488,
+   "slug": "michaelpersonal/trip-optimizer"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6489,
+   "slug": "yealexchen/flyai"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6586,
+   "slug": "yealexchen/flyai"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6632,
+   "slug": "michaelpersonal/trip-optimizer"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6679,
+   "slug": "yealexchen/flyai"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6680,
+   "slug": "michaelpersonal/trip-optimizer"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6740,
+   "slug": "contextsprite/plugin-transitous"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6741,
+   "slug": "dinesh2432/AI_Powered_Tourism_Website"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7062,
+   "slug": "MobilityData/gbfs"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7063,
+   "slug": "mgoberfield/GIFTs"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7336,
+   "slug": "yichunfu5-prog/travel-agent"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7337,
+   "slug": "0chu0/Triply-travel-planner"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7338,
+   "slug": "Ashwinikumar1/NavigoAI_Voice_Agent_ADk"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7439,
+   "slug": "amith-vp/indian-railway-mcp"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7475,
+   "slug": "esakrissa/hotels_mcp_server"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7477,
+   "slug": "Y-66/Traveler"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7545,
+   "slug": "arjunprabhulal/adk-python-mcp-client"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7603,
+   "slug": "michaelpersonal/trip-optimizer"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7604,
+   "slug": "aatudoz/Digital-Travel-Credential-PKI-Simulation"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7726,
+   "slug": "michaelpersonal/trip-optimizer"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7904,
+   "slug": "iZiTTMarvin/OpenTravelQA"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 8052,
+   "slug": "michaelpersonal/trip-optimizer"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 819,
+   "slug": "arjunprabhulal/adk-python-mcp-client"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 954,
+   "slug": "Sagitaurus3/JOYWASI-PER-TRAVEL"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 955,
+   "slug": "danpiz/MilhasAlerta"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1016,
+   "slug": "yichunfu5-prog/travel-agent"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1017,
+   "slug": "0chu0/Triply-travel-planner"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1018,
+   "slug": "Ashwinikumar1/NavigoAI_Voice_Agent_ADk"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1451,
+   "slug": "dinesh2432/AI_Powered_Tourism_Website"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1466,
+   "slug": "contextsprite/plugin-transitous"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1554,
+   "slug": "yealexchen/flyai"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1555,
+   "slug": "michaelpersonal/trip-optimizer"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1578,
+   "slug": "michaelpersonal/trip-optimizer"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1610,
+   "slug": "yealexchen/flyai"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1634,
+   "slug": "SEMICeu/STR-AP"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1635,
+   "slug": "Benjamin-de-Pourquery/glint-host-registry"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1637,
+   "slug": "yealexchen/flyai"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1663,
+   "slug": "michaelpersonal/trip-optimizer"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1664,
+   "slug": "yealexchen/flyai"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1680,
+   "slug": "martincito306/rnt-turismo-bi"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1681,
+   "slug": "LAX0509/prospeccion-datos-abiertos"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1682,
+   "slug": "prhost/fnrh-sdk"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1683,
+   "slug": "drazen-citrus/tourist-guides-registry"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1827,
+   "slug": "michaelpersonal/trip-optimizer"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 5557,
+   "slug": "mikey92/gate-check"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2046,
+   "slug": "ODATANO/NIGHTPASS"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2049,
+   "slug": "vladvuc/sds-extract"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3557,
+   "slug": "bgyuds72/haji-umroh"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5260,
+   "slug": "MobilityData/gbfs"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6267,
+   "slug": "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6484,
+   "slug": "dsantana77/Master_Cadastur-vs-CNPJ"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6485,
+   "slug": "eduardowanderleyde/turismo-brasil-lakehouse"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6512,
+   "slug": "prhost/fnrh-sdk"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6513,
+   "slug": "martincito306/rnt-turismo-bi"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6618,
+   "slug": "prhost/fnrh-sdk"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6639,
+   "slug": "SEMICeu/STR-AP"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6640,
+   "slug": "prhost/fnrh-sdk"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6687,
+   "slug": "OpenTravel/opentravel-specifications"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6700,
+   "slug": "public-transport/transitous"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6707,
+   "slug": "noi-techpark/transmodel-api"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6740,
+   "slug": "etalab/transport-profil-netex-fr"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6741,
+   "slug": "etalab/netex-france-formation"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6742,
+   "slug": "BISONNL/NeTEx-NL"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6743,
+   "slug": "TransmodelEcosystem/NeTEx-Profile-EPIP"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6744,
+   "slug": "oeg-upm/transmodel-ontology"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6745,
+   "slug": "public-transport/european-transport-feeds"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6927,
+   "slug": "philbob500/transitous-cli"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7164,
+   "slug": "MobilityData/gbfs"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7546,
+   "slug": "howl-anderson/ATIS_dataset"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7550,
+   "slug": "qandos-git/AFRD-arabic-fake-reviews-dataset"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7834,
+   "slug": "KoDesigns/open-apis"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7851,
+   "slug": "oeg-upm/transmodel-ontology"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 8174,
+   "slug": "MENTZSchweiz/ojp-osdm-calculator"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 8186,
+   "slug": "ciaranmccormick/transidate"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 8230,
+   "slug": "traines-source/db-hafas-gtfs-stops-mapping"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 8244,
+   "slug": "CatoLynx/pyIBISv2"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 8364,
+   "slug": "UICrail/EDIFACT_to_GTFS_with_attributes"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 24,
+   "slug": "UICrail/EDIFACT_to_GTFS_with_attributes"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 175,
+   "slug": "iUltimateLP/ArduinoIBIS"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1348,
+   "slug": "philbob500/transitous-cli"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1575,
+   "slug": "public-transport/european-transport-feeds"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1577,
+   "slug": "etalab/transport-profil-netex-fr"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1583,
+   "slug": "oeg-upm/transmodel-ontology"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1584,
+   "slug": "TransmodelEcosystem/NeTEx-Profile-EPIP"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1585,
+   "slug": "BISONNL/NeTEx-NL"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1587,
+   "slug": "etalab/netex-france-formation"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1642,
+   "slug": "prhost/fnrh-sdk"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1722,
+   "slug": "martincito306/rnt-turismo-bi"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1723,
+   "slug": "LAX0509/prospeccion-datos-abiertos"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1724,
+   "slug": "prhost/fnrh-sdk"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1725,
+   "slug": "sebasarcilap-svg/RNT_Trabajo_Final_Analisis_Predictivo"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1726,
+   "slug": "sebasarcilap-svg/RNT_Final_prediccion"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1727,
+   "slug": "jerramirez1/proyectornt"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1728,
+   "slug": "andreshenao14/RNT_Colombia"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2267,
+   "slug": "tchophel/fds"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2609,
+   "slug": "llathrop/Dive_Service_Management"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3470,
+   "slug": "aisstream/aisstream"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3728,
+   "slug": "ivanzlu/logihub-ai"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3772,
+   "slug": "eduardowanderleyde/turismo-brasil-lakehouse"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3789,
+   "slug": "martincito306/rnt-turismo-bi"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3791,
+   "slug": "prhost/fnrh-sdk"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3855,
+   "slug": "prhost/fnrh-sdk"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3900,
+   "slug": "public-transport/transitous"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4574,
+   "slug": "1012ayush/hospitality-cms"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4813,
+   "slug": "andya901/generic-ota-hotel-api-service"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 8625,
+   "slug": "SEMICeu/STR-AP"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 8626,
+   "slug": "Benjamin-de-Pourquery/glint-host-registry"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 8749,
+   "slug": "etalab/transport-profil-netex-fr"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 8750,
+   "slug": "etalab/netex-france-formation"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 8751,
+   "slug": "BISONNL/NeTEx-NL"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 8752,
+   "slug": "TransmodelEcosystem/NeTEx-Profile-EPIP"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 8753,
+   "slug": "oeg-upm/transmodel-ontology"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 8754,
+   "slug": "public-transport/european-transport-feeds"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 13475,
+   "slug": "yichunfu5-prog/travel-agent"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 13476,
+   "slug": "0chu0/Triply-travel-planner"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 18266,
+   "slug": "Sagitaurus3/JOYWASI-PER-TRAVEL"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 18267,
+   "slug": "danpiz/MilhasAlerta"
+  }
+ ]
+}

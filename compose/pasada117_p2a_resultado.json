@@ -1,0 +1,366 @@
+{
+ "resumen": {
+  "CORRECTO_no_comercial": 12,
+  "ESCRITO_COMO_PERMISIVO": 0,
+  "ESCRITO_COMO_AUSENCIA_O_DESCONOCIDO": 0,
+  "SIN_CLASIFICAR_EN_LA_FILA": 0
+ },
+ "por_slug": {
+  "Jxck-S/plane-notify": {
+   "clase": "CORRECTO_no_comercial",
+   "n_filas": 5,
+   "filas": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 326,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| [Jxck-S/plane-notify](https://github.com/Jxck-S/plane-notify) | **2554★**, el segundo repo más estrellado del tema `adsb`; aparece en toda búsqueda "
+    },
+    {
+     "fichero": "agents/trending.md",
+     "linea": 3277,
+     "cita_permisiva": [],
+     "cita_no_comercial": false,
+     "cita_ausencia": false,
+     "extracto": "| [Jxck-S/plane-notify](https://github.com/Jxck-S/plane-notify) | 🔴 **«Source-Available 1.0» — NO es código abierto** (12.452 B) | **2.556** | 2026-11"
+    },
+    {
+     "fichero": "agents/trending.md",
+     "linea": 6310,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| plane-notify | [Jxck-S/plane-notify](https://github.com/Jxck-S/plane-notify) | **Source-Available 1.0 — NO open source** (12453B) | 2554 | 2026-11-1"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 5634,
+     "cita_permisiva": [],
+     "cita_no_comercial": false,
+     "cita_ausencia": false,
+     "extracto": "| [`Jxck-S/plane-notify`](https://github.com/Jxck-S/plane-notify) | **2.555** | 🔴 insignia `NOASSERTION`; blob **12.453 B / `db739d1897f0`** = **«Plan"
+    },
+    {
+     "fichero": "compose/patterns.md",
+     "linea": 688,
+     "cita_permisiva": [
+      "MIT"
+     ],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| \"Usamos el proyecto de seguimiento de aeronaves más popular\" | [`Jxck-S/plane-notify`](https://github.com/Jxck-S/plane-notify) tiene 2554★ y una **l"
+    }
+   ]
+  },
+  "MikkoParkkola/trvl": {
+   "clase": "CORRECTO_no_comercial",
+   "n_filas": 5,
+   "filas": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 315,
+     "cita_permisiva": [
+      "MIT"
+     ],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| [MikkoParkkola/trvl](https://github.com/MikkoParkkola/trvl) | \"Travel MCP server + CLI\" con 95★, aparece junto a los MIT en toda búsqueda | **PolyFo"
+    },
+    {
+     "fichero": "agents/top.md",
+     "linea": 4479,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| [`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl) | ⛔ **PolyForm Noncommercial 1.0.0** · 4.623 B · **sin ancla OSI** · + `COMMERCIAL.md`"
+    },
+    {
+     "fichero": "agents/top.md",
+     "linea": 5338,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| [`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl) | 102 | `NOASSERTION` | 🔴 **PolyForm Noncommercial 1.0.0** (4.623 B, `sha256₂₄ 26d46f7"
+    },
+    {
+     "fichero": "agents/top.md",
+     "linea": 5495,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| [`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl) | **102** | 🔴 insignia `NOASSERTION`; blob **4.623 B / `26d46f7a8aca`** = **PolyForm N"
+    },
+    {
+     "fichero": "agents/trending.md",
+     "linea": 2501,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| [`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl) | **102** | `NOASSERTION` | 🔴 **PolyForm Noncommercial 1.0.0** — `LICENSE` de **4.623 "
+    }
+   ]
+  },
+  "SauloCruz/TipPool": {
+   "clase": "CORRECTO_no_comercial",
+   "n_filas": 3,
+   "filas": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 2955,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| [SauloCruz/TipPool](https://github.com/SauloCruz/TipPool) | 0 / 0 | **Elastic License 2.0 textual**, 3889 B, `d639a8283391` — **NO es open source** "
+    },
+    {
+     "fichero": "agents/trending.md",
+     "linea": 4746,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| TipPool (Saulo Cruz) | [SauloCruz/TipPool](https://github.com/SauloCruz/TipPool) | **Elastic License 2.0 textual** 3889 B `d639a8283391` | 0 | 2026-"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 5553,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| [SauloCruz/TipPool](https://github.com/SauloCruz/TipPool) | GitHub lo marca `NOASSERTION`; un resumen de búsqueda lo describió como «permite usar, c"
+    }
+   ]
+  },
+  "cgarza880615/erp-agencia-viajes": {
+   "clase": "CORRECTO_no_comercial",
+   "n_filas": 1,
+   "filas": [
+    {
+     "fichero": "verticals/solutions.md",
+     "linea": 4539,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| **erp-agencia-viajes** | `github.com/cgarza880615/erp-agencia-viajes` | 🔴 **PolyForm Noncommercial 1.0.0** · 5.419 B · `2092c40f44a5` · `main/LICENS"
+    }
+   ]
+  },
+  "cotletdev/omio-api-mcp-server": {
+   "clase": "CORRECTO_no_comercial",
+   "n_filas": 2,
+   "filas": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 7540,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| **Omio MCP server** | [cotletdev/omio-api-mcp-server](https://github.com/cotletdev/omio-api-mcp-server) | ⛔ **Elastic License 2.0** · 3.860 B · `482"
+    },
+    {
+     "fichero": "agents/trending.md",
+     "linea": 814,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| [cotletdev/omio-api-mcp-server](https://github.com/cotletdev/omio-api-mcp-server) | ⛔ **Elastic License 2.0** · 3.860 B · `48255018b41f` | 5 | 2026-"
+    }
+   ]
+  },
+  "ctoldigital/axuse": {
+   "clase": "CORRECTO_no_comercial",
+   "n_filas": 2,
+   "filas": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 438,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| [ctoldigital/axuse](https://github.com/ctoldigital/axuse) | El más estrellado del plano (805★, push 2026-11-03), \"accessibility-first browser & comp"
+    },
+    {
+     "fichero": "agents/trending.md",
+     "linea": 6150,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| ⚠️ El más estrellado no se puede usar | [ctoldigital/axuse](https://github.com/ctoldigital/axuse) | **PolyForm Noncommercial 1.0.0** | 805 | 2026-11"
+    }
+   ]
+  },
+  "jeangnc/us-visa-bot": {
+   "clase": "CORRECTO_no_comercial",
+   "n_filas": 2,
+   "filas": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 7826,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| us-visa-bot | [`jeangnc/us-visa-bot`](https://github.com/jeangnc/us-visa-bot) | 🔴 **PolyForm Noncommercial** | 295 | *poll → reserva*, **y NO se pue"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 8034,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| [`jeangnc/us-visa-bot`](https://github.com/jeangnc/us-visa-bot) | 🔴 **PolyForm Noncommercial 1.0.0** | 295 | 2026-12-29 | **NO COMERCIAL**: inservib"
+    }
+   ]
+  },
+  "majidkabir/Carbonara": {
+   "clase": "CORRECTO_no_comercial",
+   "n_filas": 1,
+   "filas": [
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 654,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| https://github.com/majidkabir/Carbonara | **PolyForm Noncommercial 1.0.0** | 2026-11-23 | Mismo autor, misma licencia, mismo veredicto. Su propio RE"
+    }
+   ]
+  },
+  "majidkabir/Sootcase": {
+   "clase": "CORRECTO_no_comercial",
+   "n_filas": 1,
+   "filas": [
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 653,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| https://github.com/majidkabir/Sootcase | **PolyForm Noncommercial 1.0.0** | 2026-11-23 | Se describe como \"open freight CO₂e calculator\" y sigue GLE"
+    }
+   ]
+  },
+  "mater1996/travel-planning": {
+   "clase": "CORRECTO_no_comercial",
+   "n_filas": 6,
+   "filas": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 6678,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| [mater1996/travel-planning](https://github.com/mater1996/travel-planning) | `NOASSERTION` | 🔴 **`PolyForm Noncommercial License 1.0.0`** (4.626 B, `"
+    },
+    {
+     "fichero": "agents/top.md",
+     "linea": 6890,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| 🔴 `travel-planning` | [mater1996/travel-planning](https://github.com/mater1996/travel-planning) | 🔴 **PolyForm Noncommercial 1.0.0** — `main:LICENSE"
+    },
+    {
+     "fichero": "agents/top.md",
+     "linea": 7765,
+     "cita_permisiva": [],
+     "cita_no_comercial": false,
+     "cita_ausencia": false,
+     "extracto": "| [mater1996/travel-planning](https://github.com/mater1996/travel-planning) | ✅ | 354 | 🔴 **NINGUNA en 44 rutas** | 🔴 API dice `NOASSERTION` | ✅ sí |"
+    },
+    {
+     "fichero": "agents/trending.md",
+     "linea": 1256,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| [mater1996/travel-planning](https://github.com/mater1996/travel-planning) | ya publicado: **PolyForm-Noncommercial-1.0.0** (reclasificado en la 96) "
+    },
+    {
+     "fichero": "agents/trending.md",
+     "linea": 1314,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| travel-planning | [mater1996/travel-planning](https://github.com/mater1996/travel-planning) | 🔴 **PolyForm Noncommercial 1.0.0**, fichero `main:LICE"
+    },
+    {
+     "fichero": "agents/trending.md",
+     "linea": 1553,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| [mater1996/travel-planning](https://github.com/mater1996/travel-planning) | 🔴 **PolyForm Noncommercial 1.0.0** (4.626 B, `8c3ec78f6f0d`) — el índice"
+    }
+   ]
+  },
+  "sepehr071/iran-insurance-mcp": {
+   "clase": "CORRECTO_no_comercial",
+   "n_filas": 2,
+   "filas": [
+    {
+     "fichero": "repos/trending.md",
+     "linea": 808,
+     "cita_permisiva": [],
+     "cita_no_comercial": false,
+     "cita_ausencia": false,
+     "extracto": "| [`sepehr071/iran-insurance-mcp`](https://github.com/sepehr071/iran-insurance-mcp) | 6 | **`v0.2.0`** | **`v0.2.1`** |"
+    },
+    {
+     "fichero": "intel/market.md",
+     "linea": 9181,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| [`sepehr071/iran-insurance-mcp`](https://github.com/sepehr071/iran-insurance-mcp) | 6 | **`v0.2.0`** | **`v0.2.1`** | PolyForm-NC |"
+    }
+   ]
+  },
+  "sepehr071/snapptrip-mcp": {
+   "clase": "CORRECTO_no_comercial",
+   "n_filas": 5,
+   "filas": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 7348,
+     "cita_permisiva": [],
+     "cita_no_comercial": false,
+     "cita_ausencia": false,
+     "extracto": "| repo | [`sepehr071/snapptrip-mcp`](https://github.com/sepehr071/snapptrip-mcp) · 9★ · push 2026-12-14 |"
+    },
+    {
+     "fichero": "agents/trending.md",
+     "linea": 1019,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| SnappTrip MCP | [`sepehr071/snapptrip-mcp`](https://github.com/sepehr071/snapptrip-mcp) | ⛔ **PolyForm Noncommercial 1.0.0** `97432b428378` | 9★ | 2"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 7438,
+     "cita_permisiva": [],
+     "cita_no_comercial": false,
+     "cita_ausencia": false,
+     "extracto": "| [`sepehr071/snapptrip-mcp`](https://github.com/sepehr071/snapptrip-mcp) | su propia descripción dice *«SnappTrip (snapptrip.com): **Iranian** hotel "
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 807,
+     "cita_permisiva": [],
+     "cita_no_comercial": false,
+     "cita_ausencia": false,
+     "extracto": "| [`sepehr071/snapptrip-mcp`](https://github.com/sepehr071/snapptrip-mcp) | 4 | **`v0.1.0`** | **`v0.1.1`** |"
+    },
+    {
+     "fichero": "intel/market.md",
+     "linea": 9180,
+     "cita_permisiva": [],
+     "cita_no_comercial": true,
+     "cita_ausencia": false,
+     "extracto": "| [`sepehr071/snapptrip-mcp`](https://github.com/sepehr071/snapptrip-mcp) | 4 | **`v0.1.0`** | **`v0.1.1`** | PolyForm-NC |"
+    }
+   ]
+  }
+ }
+}

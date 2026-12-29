@@ -1,0 +1,201 @@
+{
+ "cota_sellada": ">= 20 %",
+ "fraccion_ANTES_del_arreglo": 13.8,
+ "RECUPERAN_ANTES": 9,
+ "fraccion_CORREGIDA": 12.3,
+ "RECUPERAN_CORREGIDO": 8,
+ "denominador": 65,
+ "VEREDICTO_117_P1": "REFUTADA",
+ "VEREDICTO_IGUAL_ANTES_Y_DESPUES": true,
+ "117_D1_cambios_del_arreglo": [
+  {
+   "slug": "contextsprite/plugin-transitous",
+   "canal": "Cargo.toml",
+   "ruta": "main/Cargo.toml",
+   "declara": "UNLICENSED",
+   "antes": "Unlicense",
+   "despues": "SIN CONCESION (UNLICENSED)"
+  },
+  {
+   "slug": "contextsprite/plugin-transitous",
+   "canal": "Cargo.toml",
+   "ruta": "master/Cargo.toml",
+   "declara": "UNLICENSED",
+   "antes": "Unlicense",
+   "despues": "SIN CONCESION (UNLICENSED)"
+  }
+ ],
+ "direccion_del_error": "PERMISIVA -- `UNLICENSED` (ninguna concesión) se leía como `Unlicense` (dominio público)",
+ "recuperados_SOLO_por_manifiesto": 4,
+ "slugs_recuperados_solo_por_manifiesto": [
+  "Y-66/Traveler",
+  "amith-vp/indian-railway-mcp",
+  "llathrop/Dive_Service_Management",
+  "michaelpersonal/trip-optimizer"
+ ],
+ "canales_que_produjeron_familia": {
+  "pyproject.toml": 2,
+  "package.json": 3
+ },
+ "canales_SIN_ninguna_familia": [
+  "DESCRIPTION",
+  "pom.xml"
+ ],
+ "slugs_que_DECLARAN_no_conceder_en_manifiesto": [
+  {
+   "slug": "contextsprite/plugin-transitous",
+   "rutas": [
+    "main/Cargo.toml",
+    "master/Cargo.toml"
+   ]
+  }
+ ],
+ "permisivos_de_los_recuperados": 6,
+ "sin_NINGUN_fichero_en_62_rutas": 56,
+ "PLANTILLA_sin_concesion": 0,
+ "errores_de_transporte": 0,
+ "recuperados": [
+  {
+   "slug": "MobilityData/gbfs",
+   "familias": [
+    "CC-BY-3.0"
+   ],
+   "solo_manifiesto": false,
+   "evidencia": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 19467,
+     "familia": "CC-BY-3.0"
+    }
+   ]
+  },
+  {
+   "slug": "Y-66/Traveler",
+   "familias": [
+    "MIT"
+   ],
+   "solo_manifiesto": true,
+   "evidencia": [
+    {
+     "canal": "pyproject.toml",
+     "ruta": "master/pyproject.toml",
+     "bytes": 1505,
+     "declara": "{ text = \"MIT\" }",
+     "familia": "MIT"
+    }
+   ]
+  },
+  {
+   "slug": "amith-vp/indian-railway-mcp",
+   "familias": [
+    "MIT"
+   ],
+   "solo_manifiesto": true,
+   "evidencia": [
+    {
+     "canal": "package.json",
+     "ruta": "main/package.json",
+     "bytes": 888,
+     "declara": "MIT",
+     "familia": "MIT"
+    },
+    {
+     "canal": "package.json",
+     "ruta": "master/package.json",
+     "bytes": 888,
+     "declara": "MIT",
+     "familia": "MIT"
+    }
+   ]
+  },
+  {
+   "slug": "bgyuds72/haji-umroh",
+   "familias": [
+    "MIT"
+   ],
+   "solo_manifiesto": false,
+   "evidencia": [
+    {
+     "ruta": "main/license.txt",
+     "bytes": 1114,
+     "familia": "MIT"
+    },
+    {
+     "ruta": "master/license.txt",
+     "bytes": 1114,
+     "familia": "MIT"
+    }
+   ]
+  },
+  {
+   "slug": "iUltimateLP/ArduinoIBIS",
+   "familias": [
+    "MIT"
+   ],
+   "solo_manifiesto": false,
+   "evidencia": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 1073,
+     "familia": "MIT"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1073,
+     "familia": "MIT"
+    }
+   ]
+  },
+  {
+   "slug": "llathrop/Dive_Service_Management",
+   "familias": [
+    "MIT"
+   ],
+   "solo_manifiesto": true,
+   "evidencia": [
+    {
+     "canal": "pyproject.toml",
+     "ruta": "master/pyproject.toml",
+     "bytes": 1343,
+     "declara": "{text = \"MIT\"}",
+     "familia": "MIT"
+    }
+   ]
+  },
+  {
+   "slug": "mgoberfield/GIFTs",
+   "familias": [
+    "GPL-3.0"
+   ],
+   "solo_manifiesto": false,
+   "evidencia": [
+    {
+     "ruta": "master/LICENSE.md",
+     "bytes": 711,
+     "familia": "GPL-3.0"
+    },
+    {
+     "ruta": "master/COPYING",
+     "bytes": 32473,
+     "familia": "GPL-3.0"
+    }
+   ]
+  },
+  {
+   "slug": "michaelpersonal/trip-optimizer",
+   "familias": [
+    "MIT"
+   ],
+   "solo_manifiesto": true,
+   "evidencia": [
+    {
+     "canal": "package.json",
+     "ruta": "master/package.json",
+     "bytes": 1116,
+     "declara": "MIT",
+     "familia": "MIT"
+    }
+   ]
+  }
+ ]
+}

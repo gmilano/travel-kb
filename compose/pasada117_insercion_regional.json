@@ -1,0 +1,35 @@
+{
+ "fronteras_antes": {
+  "North America": 562,
+  "EMEA": 4447,
+  "APAC": 9268,
+  "LATAM": 13590,
+  "Posicionamiento Globant": 18368
+ },
+ "fronteras_despues": {
+  "North America": 562,
+  "EMEA": 4482,
+  "APAC": 9336,
+  "LATAM": 13692,
+  "Posicionamiento Globant": 18517
+ },
+ "lineas_antes": 25284,
+ "lineas_despues": 25433,
+ "borradas": 0,
+ "regiones": [
+  "North America",
+  "EMEA",
+  "APAC",
+  "LATAM"
+ ],
+ "cabeceras_opportunities_by_region": 1,
+ "secciones_Global": 0,
+ "bloques_117": 4,
+ "control_116_D9": {
+  "menciones_de_'### EMEA'_como_SUBCADENA": 17,
+  "cabeceras_reales_ANCLADAS_A_LINEA": 1,
+  "la_subcadena_habria_contado": 17,
+  "por_eso_se_ancla_a_linea": true
+ },
+ "medido_como": "re.match/re.findall anclado a línea sobre el fichero RELEÍDO (103-D10, 116-D9)"
+}

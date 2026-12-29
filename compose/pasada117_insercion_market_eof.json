@@ -1,0 +1,51 @@
+{
+ "puntero_116_publicado": [
+  562,
+  4447,
+  9268,
+  13590,
+  18368
+ ],
+ "puntero_medido_en_HEAD": [
+  562,
+  4447,
+  9268,
+  13590,
+  18368
+ ],
+ "desfase_117_P5": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "desfase_es_cero": true,
+ "VEREDICTO_117_P5": "ACIERTO",
+ "racha_honesta_de_desfase_cero": 17,
+ "medido_tras_append_con_marcador": [
+  562,
+  4482,
+  9336,
+  13692,
+  18517
+ ],
+ "re_medido_tras_sustituir": [
+  562,
+  4482,
+  9336,
+  13692,
+  18517
+ ],
+ "coinciden": true,
+ "lineas_antes": 25433,
+ "lineas_despues": 25488,
+ "lineas_tras_sustituir_iguales": true,
+ "puntero_118": [
+  562,
+  4482,
+  9336,
+  13692,
+  18517
+ ]
+}

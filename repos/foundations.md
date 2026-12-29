@@ -8379,3 +8379,40 @@ y los tres medidos:**
 📌 **Para una propuesta eso se dice así y no de otra manera: «el conversor existe, lo publica el
 propio organismo, y no se puede usar» — que es MÁS fuerte que «no existe», porque nombra al dueño de
 la decisión.** ⇒ `Patrón 203`.
+
+
+## Camino del dinero y mensajería de cambio — pasada 117 (2026-12-29)
+
+> Dos estratos que esta KB tenía declarados como huecos estructurales y que esta pasada cierra **con
+> la concesión leída del fichero**, uno con reserva de madurez y el otro con reserva del propio autor.
+
+| Repo | Licencia (**LEÍDA**) | Ruta · bytes | ★ | Push | Qué hace | ¿Base para AI? |
+|---|---|---|---|---|---|---|
+| [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | ✅ **Apache-2.0** | `main/LICENSE` · 11 357 B | 50 | 2026-12-29 | **Orquestación de agentes de dominio para el ciclo completo de reserva**: búsqueda → tarificación → reserva → emisión → cambio/reembolso → **liquidación BSP/ARC**. 27 adaptadores de distribución | **Sí, y es la base que faltaba** — con patente. 🔴 **Alcance AUTODECLARADO; 9 meses de vida** |
+| [felixsastre/typeb-reader](https://github.com/felixsastre/typeb-reader) | ✅ **MIT** | `main/LICENSE` · 1069 B | 0 | 2026-11-11 | Lector Go de **mensajes Type B de IATA**: envelope, **`SSM` (cap. 4 de SSIM)**, `MVT`. Gramáticas en ficheros HCL ⇒ añadir un tipo de mensaje es añadir un fichero | **Sí para la gramática**; 🔴 **prueba de concepto declarada, datos sintéticos, NO para producción** |
+| [felixsastre/typeb-reader-ex](https://github.com/felixsastre/typeb-reader-ex) | ✅ **MIT** | `main/LICENSE` · 1069 B | 0 | 2026-12-13 | El mismo alcance en Elixir | ídem |
+| [VirajMishra1/wander-agent](https://github.com/VirajMishra1/wander-agent) | ✅ **MIT** | `main/LICENSE` · 1069 B | 11 | 2026-10-04 | Servidor MCP con herramientas de vuelo, hotel, visado, meteorología y puntos, **sin claves de API** | Sí — capa de herramientas lista para enchufar a cualquier agente |
+
+### 🔧 Higiene del barrido de concesiones, medida esta pasada (`117-D2`)
+
+**El barrido de 52 rutas (26 nombres × 2 ramas) DUPLICA el 28,6 % de sus hallazgos de fichero.** En
+4 de los 8 slugs recuperados por `117-P1`, el mismo nombre resuelve bajo `main` **y** bajo `master`
+con **bytes idénticos**. **Control corrido: una rama inexistente devuelve `404`** (`rama-que-no-existe-117`,
+`zzz`), luego `raw` **no** resuelve a la rama por defecto — **las dos ramas existen y apuntan al mismo
+commit**.
+🔑 **No afecta al recuento de SLUGS, que se deduplica por nombre (`115-D3`), pero sí a todo recuento
+de FICHEROS HALLADOS, y esta KB publica recuentos de ficheros hallados** (p. ej. *«33×404 en 17
+grafías × 2 ramas»*). 📌 **La corrección es barata: deduplicar por NOMBRE DE FICHERO + bytes antes de
+contar, no por ruta.**
+
+### 🔴 `search/repositories` dice «no existe» de repositorios que existen (`117-D5`, `Patrón 211`)
+
+| Slug | `search/repositories` | `ls-remote` | `raw` | Concesión en 52 rutas |
+|---|---|---|---|---|
+| [yealexchen/flyai](https://github.com/yealexchen/flyai) | 🔴 **422** *«do not exist»* | ✅ vivo | ✅ 200 | 🔴 **ninguna ⇒ no incorporable** |
+| [danatoku/travelcrm-suite](https://github.com/danatoku/travelcrm-suite) | 🔴 **422** *«do not exist»* | ✅ vivo | ✅ 200 | 🔴 **ninguna ⇒ no incorporable** |
+| `pydevcasts/travelai` | 🔴 **422** | 🔴 **falla** | — | **no existe** |
+
+**Control del operador, corrido ANTES del juicio:** slug fabricado ⇒ `ls-remote` falla; slug conocido
+⇒ pasa. 🔑 **El mismo código 422 cubre «existe pero no está indexado» y «no existe»; `ls-remote` los
+separa y `search/repositories` no.**

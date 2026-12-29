@@ -1,0 +1,22 @@
+{
+ "agents/trending.md": {
+  "linea_de_insercion_MEDIDA": 17,
+  "cabecera_previa_conservada": "## 2026-12-29 — pasada 116: 🥇🥇🥇 **la cota sellada cambió de ",
+  "cabeceras_fechadas_antes": 118,
+  "cabeceras_fechadas_despues": 119,
+  "primera_cabecera_ahora": "## 2026-12-29 — pasada 117: 🥇🥇🥇 **existe una plataforma Apache-2.0 que",
+  "segunda_cabecera_ahora": "## 2026-12-29 — pasada 116: 🥇🥇🥇 **la cota sellada cambió de veredicto ",
+  "lineas_antes": 6414,
+  "lineas_despues": 6560
+ },
+ "repos/trending.md": {
+  "linea_de_insercion_MEDIDA": 16,
+  "cabecera_previa_conservada": "## 2026-12-29 — pasada 116: 🥇🥇 **el puente `EDIFACT → norma ",
+  "cabeceras_fechadas_antes": 118,
+  "cabeceras_fechadas_despues": 119,
+  "primera_cabecera_ahora": "## 2026-12-29 — pasada 117: 🥇🥇🥇 **el camino del dinero completo (reser",
+  "segunda_cabecera_ahora": "## 2026-12-29 — pasada 116: 🥇🥇 **el puente `EDIFACT → norma global` qu",
+  "lineas_antes": 7514,
+  "lineas_despues": 7566
+ }
+}

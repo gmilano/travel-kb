@@ -8071,3 +8071,71 @@ siendo padding.
 🔑 **Las dos discrepancias van en direcciones OPUESTAS y por eso ninguna regla de «fíate de la API»
 sirve:** una haría descartar software usable, la otra haría **embarcar GPL-3.0 en un entregable
 creyéndolo sin licencia.** ⇒ `Patrón 204`.
+
+
+## Agentes nuevos — pasada 117 (2026-12-29): la plataforma del CAMINO DEL DINERO, y el lector del mensaje de CAMBIO
+
+> **Toda fila de abajo:** existencia por `git ls-remote` (**nunca** por `https://github.com/<slug>`,
+> que da 403 uniforme en este entorno — `114-D5`), estrellas y `pushed_at` por
+> `search/repositories`, **y licencia LEÍDA DEL FICHERO en 52 rutas** (26 nombres × 2 ramas), nunca
+> del badge ni del campo `license` de la API (`Patrón 173`, `Patrón 204`). **Cero filas de ejemplo.**
+> 🔴 **Y lo autodeclarado se marca como autodeclarado:** esta pasada verificó concesión y existencia,
+> **no auditó el alcance funcional de ningún repositorio.**
+
+| Agente / plataforma | Repo | Licencia (**LEÍDA**) | Ruta · bytes | ★ | Push | Qué es, y qué NO se verificó |
+|---|---|---|---|---|---|---|
+| 🥇🥇🥇 **OTAIP — Open Travel AI Platform** | [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | ✅ **Apache-2.0** (con concesión de patente) | `main/LICENSE` · **11 357 B** | **50** | **2026-12-29** | **El ciclo completo de reserva aérea y hotelera modelado como agentes tipados: búsqueda, tarificación, reserva, emisión, cambio, reembolso y liquidación BSP/ARC.** 🔑 **Es la capa que esta KB daba por inexistente en abierto en 116 pasadas.** 🔴 **«77 agentes · 27 adaptadores · 3643 tests» son AUTODECLARADOS en su README; esta pasada NO los auditó.** Creado 2026-03-30: **nueve meses de vida en un camino de dinero** |
+| **Wander Agent** | [VirajMishra1/wander-agent](https://github.com/VirajMishra1/wander-agent) | ✅ **MIT** | `main/LICENSE` · 1069 B | 11 | 2026-10-04 | Servidor **MCP** de viaje en Python, `pip install wander-agent`: vuelos (incl. *hidden-city* y *split-ticket*), hoteles, visados, meteorología, puntos y millas, **sin claves de API**. 🔴 **`117-D6`: declara «66 herramientas» en GitHub y «75» en su README — el repositorio se contradice y los dos números son suyos** |
+| Travel Planner de ejemplo (Context Engineering) | [carlyrichmond/context-engineering-ai-agent](https://github.com/carlyrichmond/context-engineering-ai-agent) | ✅ **Apache-2.0** | `main/LICENSE` · 11 357 B | 26 | 2026-10-13 | Planificador de viaje de **ejemplo** sobre el AI SDK de Vercel, enseñando *context engineering*. ⚠️ **Proyecto DEMOSTRATIVO, no de producto** — como `zero-to-mastery/travel-guide` en la 116: sirve de UI y de patrón de contexto, **no de motor** |
+| 🔴 `flyai` (otro, no el de Fliggy) | [yealexchen/flyai](https://github.com/yealexchen/flyai) | 🔴 **SIN concesión en 52 rutas** | — | — | — | Asistente de viaje sobre Fliggy MCP. 🔴 **NO USABLE.** Y además: **`search/repositories` devuelve HTTP 422 «do not exist» mientras `ls-remote` y `raw` lo dan por VIVO** (`117-D5`). **No confundir con [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) (MIT, 1322 ★), que publicó la 116** |
+
+📌 **Y la lección de `retail` 89 aplicada otra vez en vez de citada:** las consultas globales también
+devolvieron agentes de propósito general con licencia verificada (OpenHands, Browser-Use, MetaGPT).
+**No son de viaje y NO se escriben en esta tabla.** Padding con concesión verificada sigue siendo padding.
+
+### 🔴 Corrección de filas YA PUBLICADAS por esta KB — `117-P1`, y una la publicó la pasada 116
+
+**El conjunto CERRADO de los 65 slugs que los ocho ficheros declaran sin concesión, re-sondeado en 62
+rutas cada uno (4030 rutas, 0 errores de transporte), con el lector corregido de la 116 más los cinco
+canales de empaquetado.** **Recuperan 8 ⇒ 12,3 % ⇒ `117-P1` REFUTADA contra su cota `≥ 20 %`.**
+
+| Repo | Esta KB lo tenía escrito como | Concesión REAL, y dónde estaba | Dirección del error |
+|---|---|---|---|
+| 🥇 [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | *«SIN LICENCIA ⇒ NO IMPORTAR»*, en **4 filas**, una de ellas **de la pasada 116** | ✅ **MIT** en `master/package.json` · 1116 B | **restrictiva: se descartó software usable** |
+| [Y-66/Traveler](https://github.com/Y-66/Traveler) | sin concesión | ✅ **MIT** en `master/pyproject.toml` · 1505 B (`{ text = "MIT" }`) | restrictiva |
+| [amith-vp/indian-railway-mcp](https://github.com/amith-vp/indian-railway-mcp) | sin concesión | ✅ **MIT** en `main/package.json` · 888 B | restrictiva |
+| [llathrop/Dive_Service_Management](https://github.com/llathrop/Dive_Service_Management) | sin concesión | ✅ **MIT** en `master/pyproject.toml` · 1343 B | restrictiva |
+| [bgyuds72/haji-umroh](https://github.com/bgyuds72/haji-umroh) | sin concesión | ✅ **MIT** en `main/license.txt` · 1114 B (**grafía en minúscula**) | restrictiva |
+| [iUltimateLP/ArduinoIBIS](https://github.com/iUltimateLP/ArduinoIBIS) | sin concesión | ✅ **MIT** en `main/LICENSE` · 1073 B | restrictiva |
+| 🔴 [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | sin concesión | 🔴 **GPL-3.0** en `master/LICENSE.md` · 711 B **y** `master/COPYING` · 32 473 B | 🔴 **PERMISIVA: se habría embarcado GPL-3.0 creyéndolo sin licencia** |
+| 🔴 [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | sin concesión | 🔴 **CC-BY-3.0** en `master/LICENSE` · 19 467 B | **licencia de CONTENIDO sobre una ESPECIFICACIÓN: no es software permisivo** |
+
+🔑 **Siete de los ocho errores van en dirección RESTRICTIVA y dos (`GIFTs`, `gbfs`) en la contraria:
+ninguna regla de «fíate de lo escrito» sirve, igual que ninguna de «fíate de la API» (`Patrón 204`).**
+📌 **Y `117-P1b` sale en contra de la historia que la 116 contó: los 8 recuperados son de 8 DUEÑOS
+DISTINTOS. No es la convención de empaquetado de un dueño — es dispersa, y por eso es cara de cazar.**
+
+🔴 **Lo que NO recuperó, con su cardinal, porque un hueco declarado es información:** **56 de los 65
+no tienen NINGÚN fichero en 62 rutas**, y **CERO** traen fichero de parámetros de plantilla — la
+clase que la 116 hizo titular **no aparece ni una vez aquí**. **`DESCRIPTION` recuperó 0 y `pom.xml`
+recuperó 0**; los únicos canales que produjeron familia son **`package.json` (3)** y
+**`pyproject.toml` (2)**. ⇒ `Patrón 210`.
+
+### 🔴 El estrato NO COMERCIAL, enumerado por primera vez — `117-P2`, CERO RED
+
+**Cota sellada `≤ 3` slugs distintos ⇒ medido 10 ⇒ REFUTADA.** Las **116 menciones** de `PolyForm`
+en los ocho ficheros son **11,6 menciones por repositorio**, y la unión con `Elastic License` da
+**12 slugs**: `Jxck-S/plane-notify`, `MikkoParkkola/trvl`, `SauloCruz/TipPool`,
+`cgarza880615/erp-agencia-viajes`, `cotletdev/omio-api-mcp-server`, `ctoldigital/axuse`,
+`jeangnc/us-visa-bot`, `majidkabir/Carbonara`, `majidkabir/Sootcase`, `mater1996/travel-planning`,
+`sepehr071/iran-insurance-mcp`, `sepehr071/snapptrip-mcp`.
+
+✅ **`117-P2a`, y es la mitad que importa: los 12 están escritos CORRECTAMENTE como no comerciales.
+CERO escritos como permisivos. CERO como ausencia.** 🔑 **La nominación 6 de la 116 preguntaba
+cuántos estaban mal archivados y la respuesta medida es NINGUNO: el riesgo de `116-D6` era un defecto
+de MI LECTOR, no una deuda del corpus. CERRADA.**
+🔴 **`117-D4`, mío:** `Jxck-S/plane-notify` (2554 ★, el segundo más estrellado del tema `adsb`) no
+lleva una familia conocida sino una **licencia A MEDIDA** — *«Plane Notify Source-Available License
+1.0»*, 12 453 B, **adaptada de PolyForm Shield 1.0.0 y Elastic License 2.0**.
+**Ninguna lista cerrada de familias puede nombrar una licencia que su autor escribió**, y mi lista no
+conocía siquiera el término `Source-Available`.

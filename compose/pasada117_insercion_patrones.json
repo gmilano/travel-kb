@@ -1,0 +1,13 @@
+{
+ "maximo_antes": 208,
+ "patrones_nuevos": [
+  209,
+  210,
+  211,
+  212
+ ],
+ "maximo_despues": 212,
+ "lineas_antes": 14237,
+ "lineas_despues": 14385,
+ "append_puro": true
+}

@@ -1,0 +1,133 @@
+{
+ "felixsastre/typeb-reader": {
+  "nota": "117-P4a -- lector Go de mensajes Type B de IATA (envelope, SSM, MVT)",
+  "vivo_ls_remote": true,
+  "n_ficheros": 2,
+  "familias": [
+   "MIT"
+  ],
+  "ficheros": [
+   {
+    "ruta": "main/LICENSE",
+    "bytes": 1069,
+    "familia": "MIT",
+    "primera_linea": "MIT License"
+   },
+   {
+    "ruta": "master/LICENSE",
+    "bytes": 1069,
+    "familia": "MIT",
+    "primera_linea": "MIT License"
+   }
+  ],
+  "sin_concesion_en_52_rutas": false
+ },
+ "felixsastre/typeb-reader-ex": {
+  "nota": "117-P4a -- lector Elixir de mensajes Type B de IATA (envelope, SSM, MVT)",
+  "vivo_ls_remote": true,
+  "n_ficheros": 2,
+  "familias": [
+   "MIT"
+  ],
+  "ficheros": [
+   {
+    "ruta": "main/LICENSE",
+    "bytes": 1069,
+    "familia": "MIT",
+    "primera_linea": "MIT License"
+   },
+   {
+    "ruta": "master/LICENSE",
+    "bytes": 1069,
+    "familia": "MIT",
+    "primera_linea": "MIT License"
+   }
+  ],
+  "sin_concesion_en_52_rutas": false
+ },
+ "VirajMishra1/wander-agent": {
+  "nota": "117-P3a -- agente de viaje (consulta global)",
+  "vivo_ls_remote": true,
+  "n_ficheros": 2,
+  "familias": [
+   "MIT"
+  ],
+  "ficheros": [
+   {
+    "ruta": "main/LICENSE",
+    "bytes": 1069,
+    "familia": "MIT",
+    "primera_linea": "MIT License"
+   },
+   {
+    "ruta": "master/LICENSE",
+    "bytes": 1069,
+    "familia": "MIT",
+    "primera_linea": "MIT License"
+   }
+  ],
+  "sin_concesion_en_52_rutas": false
+ },
+ "TelivityAI/otaip": {
+  "nota": "117-P3a -- plataforma de agentes de operacion OTA",
+  "vivo_ls_remote": true,
+  "n_ficheros": 2,
+  "familias": [
+   "Apache-2.0"
+  ],
+  "ficheros": [
+   {
+    "ruta": "main/LICENSE",
+    "bytes": 11357,
+    "familia": "Apache-2.0",
+    "primera_linea": "Apache License"
+   },
+   {
+    "ruta": "master/LICENSE",
+    "bytes": 11357,
+    "familia": "Apache-2.0",
+    "primera_linea": "Apache License"
+   }
+  ],
+  "sin_concesion_en_52_rutas": false
+ },
+ "carlyrichmond/context-engineering-ai-agent": {
+  "nota": "117-P3a -- travel planner de ejemplo (Vercel AI SDK)",
+  "vivo_ls_remote": true,
+  "n_ficheros": 2,
+  "familias": [
+   "Apache-2.0"
+  ],
+  "ficheros": [
+   {
+    "ruta": "main/LICENSE",
+    "bytes": 11357,
+    "familia": "Apache-2.0",
+    "primera_linea": "Apache License"
+   },
+   {
+    "ruta": "master/LICENSE",
+    "bytes": 11357,
+    "familia": "Apache-2.0",
+    "primera_linea": "Apache License"
+   }
+  ],
+  "sin_concesion_en_52_rutas": false
+ },
+ "yealexchen/flyai": {
+  "nota": "117-P3a -- VIVO en ls-remote pero 422 en search/repositories",
+  "vivo_ls_remote": true,
+  "n_ficheros": 0,
+  "familias": [],
+  "ficheros": [],
+  "sin_concesion_en_52_rutas": true
+ },
+ "danatoku/travelcrm-suite": {
+  "nota": "117-P3a -- VIVO en ls-remote pero 422 en search/repositories",
+  "vivo_ls_remote": true,
+  "n_ficheros": 0,
+  "familias": [],
+  "ficheros": [],
+  "sin_concesion_en_52_rutas": true
+ }
+}

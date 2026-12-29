@@ -13,6 +13,58 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 117: 🥇🥇🥇 **el camino del dinero completo (reserva → emisión → liquidación BSP/ARC) tiene por primera vez un sustrato Apache-2.0, y el `SSM` que la 116 declaró no implementado está implementado en MIT — en otra clase de artefacto**
+
+**Serie de ruido #57** (ver `agents/trending.md` para su derivación y el excedente declarado).
+
+### 1. 🥇🥇🥇 `TelivityAI/otaip` — la capa de infraestructura que esta KB daba por inexistente
+
+| Repo | Licencia (**LEÍDA del fichero**) | Ruta · bytes | ★ | Creado | Push | Lenguaje | Alcance AUTODECLARADO |
+|---|---|---|---|---|---|---|---|
+| [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | ✅ **Apache-2.0** *(con concesión de patente)* | `main/LICENSE` · **11 357 B** | **50** | 2026-03-30 | **2026-12-29** | TypeScript | *«búsqueda, tarificación, reserva, emisión, cambio, reembolso y liquidación BSP/ARC»*, **77 agentes con contrato de pipeline, 27 adaptadores de distribución** |
+
+🔴 **Lo verificado y lo NO verificado, separado:** verificado **existencia** (`ls-remote`),
+**estrellas/push/lenguaje** (`search/repositories`) y **concesión leyendo `main/LICENSE`**;
+**NO verificado** ninguno de los 77 agentes, ninguno de los 27 adaptadores y ninguno de los «3643
+tests passing» — **son autodeclaración del README y se publican como tal**.
+📌 **Para un encargo: el `pnpm add @otaip/core @otaip/agents-booking @otaip/connect` existe. Lo que
+no existe es la certificación BSP/ARC, y ésa no la entrega un repositorio.**
+
+### 2. 🥇🥇 El capítulo 4/5 de SSIM, cubierto por un lector de **Type B** y no por un parser de SSIM
+
+| Repo | Licencia (**LEÍDA**) | Ruta · bytes | ★ | Push | Qué cubre | 🔴 Reserva del propio autor |
+|---|---|---|---|---|---|---|
+| [felixsastre/typeb-reader](https://github.com/felixsastre/typeb-reader) | ✅ **MIT** | `main/LICENSE` · 1069 B | 0 | 2026-11-11 | Go. Envelope + **`SSM`** + `MVT`, gramáticas en ficheros HCL | *«prueba de concepto… no preparada para producción… no usar con reservas, tarifas o tráfico reales»*; **sólo datos sintéticos** |
+| [felixsastre/typeb-reader-ex](https://github.com/felixsastre/typeb-reader-ex) | ✅ **MIT** | `main/LICENSE` · 1069 B | 0 | 2026-12-13 | Elixir. Mismo alcance | ídem |
+
+🔑 **`Patrón 208` (la 116) decía «ningún parser de SSIM implementa el capítulo 4/5». Sigue siendo
+cierto y es irrelevante: `SSM` se implementa en un LECTOR DE TELETIPO, que es otra clase de
+artefacto.** ⇒ `Patrón 212`. 📌 **La gramática del mensaje de cambio ya está escrita y es MIT:
+el entregable deja de ser «implementar SSM» y pasa a ser «endurecer y certificar una gramática que
+ya existe».**
+
+### 3. 🔴 Dos repositorios **VIVOS** que `search/repositories` declara inexistentes
+
+[`yealexchen/flyai`](https://github.com/yealexchen/flyai) y
+[`danatoku/travelcrm-suite`](https://github.com/danatoku/travelcrm-suite): **HTTP 422 «the resources
+do not exist»** en el índice de búsqueda, **`git ls-remote` OK** y **`raw` 200 en las dos ramas**.
+🔴 **Los dos SIN concesión en 52 rutas ⇒ no incorporables.** Se publican para que nadie los vuelva a
+buscar, con el motivo al lado. ⇒ `Patrón 211`.
+📌 **Y el contraste que lo convierte en regla:** `pydevcasts/travelai`, devuelto como enlace por una
+búsqueda web, **falla también en `ls-remote`: ése sí no existe.** **El 422 no distingue los dos
+casos; `ls-remote` sí.**
+
+### 4. 🔧 El barrido de dos ramas duplica el 28,6 % de sus propios hallazgos (`117-D2`)
+
+En **4 de los 8** slugs recuperados, el MISMO fichero aparece bajo `main` **y** bajo `master` con
+**bytes idénticos**: `amith-vp/indian-railway-mcp` (`package.json`, 888 B),
+`bgyuds72/haji-umroh` (`license.txt`, 1114 B), `contextsprite/plugin-transitous` (`Cargo.toml`,
+668 B) e `iUltimateLP/ArduinoIBIS` (`LICENSE`, 1073 B).
+**Control: una rama inexistente (`rama-que-no-existe-117`, `zzz`) devuelve `404`**, así que **`raw`
+NO resuelve a la rama por defecto y las dos ramas existen de verdad.**
+🔑 **No infla el recuento de SLUGS —que se deduplica por nombre (`115-D3`)— pero infla cualquier
+recuento de FICHEROS HALLADOS, y esta KB publica recuentos de ficheros hallados.**
+
 ## 2026-12-29 — pasada 116: 🥇🥇 **el puente `EDIFACT → norma global` que la 115 declaró INEXISTENTE existe, lo publica la propia UIC, y no se puede usar por tres bloqueos independientes — el hueco era de NOMBRE**
 
 La 115 cerró su censo de puentes con *«**EDIFACT/PADIS** → NDC: **1** candidato, consulta de cierre
