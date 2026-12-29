@@ -1,0 +1,83 @@
+{
+ "puntero_111_para_112": [
+  562,
+  4282,
+  8903,
+  13048,
+  17619
+ ],
+ "medido_antes": [
+  562,
+  4282,
+  8903,
+  13048,
+  17625
+ ],
+ "desfase": [
+  0,
+  0,
+  0,
+  0,
+  6
+ ],
+ "112-P4b": {
+  "resultado": "DESFASE",
+  "puntuable": false,
+  "motivo": "obligacion 139: margen 0 -- la tasa base (doce pasadas con desfase 0) ya satisface la cota; se cobra como COMPROBACION, no como acierto"
+ },
+ "pasadas_consecutivas_desfase_cero": 0,
+ "puntero_113": [
+  562,
+  4319,
+  8981,
+  13164,
+  17780
+ ],
+ "cabeceras_regionales": 4,
+ "medido_como": "re.match sobre el fichero RELEIDO tras escribir (103-D10)",
+ "aviso_caducidad": "Patron 174: la 112 appendea al EOF a continuacion; se COMPRUEBA abajo que un append terminal no mueve las cinco fronteras",
+ "112-M1": {
+  "puntero_publicado_por_la_111": [
+   562,
+   4282,
+   8903,
+   13048,
+   17619
+  ],
+  "medido_en_el_fichero_commiteado_bcfe15f": [
+   562,
+   4282,
+   8903,
+   13048,
+   17625
+  ],
+  "desfase": [
+   0,
+   0,
+   0,
+   0,
+   6
+  ],
+  "causa": "la 111 midio, despues appendeo el parrafo que anuncia la comprobacion (6 lineas) y no volvio a medir; el texto que afirma que el numero es post-append es lo que lo volvio pre-append",
+  "racha_honesta_de_desfase_cero": 12,
+  "cazado_por": "112-P4b, sellada NO PUNTUABLE por la obligacion 139",
+  "arreglo": "marcador de una linea -> medir -> sustituir sin cambiar el recuento -> volver a medir"
+ },
+ "comprobacion_post_sustitucion": {
+  "tras_append": [
+   562,
+   4319,
+   8981,
+   13164,
+   17780
+  ],
+  "tras_sustituir": [
+   562,
+   4319,
+   8981,
+   13164,
+   17780
+  ],
+  "estable": true
+ }
+}

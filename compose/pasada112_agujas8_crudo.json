@@ -1,0 +1,2395 @@
+{
+ "agujas_112-P3": [
+  "availability",
+  "inventory distribution",
+  "credential",
+  "wallet",
+  "ledger",
+  "refund",
+  "tile",
+  "spatial"
+ ],
+ "agujas_112-P2c": [
+  "bcbp",
+  "pkpass",
+  "emrtd"
+ ],
+ "por_termino": {
+  "availability": {
+   "error": null,
+   "fichas": [
+    {
+     "slug": "EbookFoundation/free-programming-books",
+     "estrellas": 404561,
+     "lic_api": "CC-BY-4.0",
+     "pushed_at": "2026-12-27",
+     "desc": ":books: Freely available programming books"
+    },
+    {
+     "slug": "stablyai/orca",
+     "estrellas": 222521,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+    },
+    {
+     "slug": "iptv-org/iptv",
+     "estrellas": 147951,
+     "lic_api": "Unlicense",
+     "pushed_at": "2026-12-29",
+     "desc": "Collection of publicly available IPTV channels from all over the world"
+    },
+    {
+     "slug": "ChatGPTNextWeb/NextChat",
+     "estrellas": 88963,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-28",
+     "desc": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-y"
+    },
+    {
+     "slug": "nomic-ai/gpt4all",
+     "estrellas": 77333,
+     "lic_api": "MIT",
+     "pushed_at": "2025-05-27",
+     "desc": "GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use."
+    },
+    {
+     "slug": "marktext/marktext",
+     "estrellas": 65426,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-16",
+     "desc": "📝A simple and elegant markdown editor, available for Linux, macOS and Windows."
+    },
+    {
+     "slug": "team-spotube/spotube",
+     "estrellas": 51623,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-27",
+     "desc": "🎧 Open source music streaming app! Available for both desktop & mobile!"
+    },
+    {
+     "slug": "hashicorp/terraform",
+     "estrellas": 50675,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-29",
+     "desc": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into decl"
+    },
+    {
+     "slug": "geekan/HowToLiveLonger",
+     "estrellas": 36451,
+     "lic_api": "Unlicense",
+     "pushed_at": "2026-10-22",
+     "desc": "A Programmer’s Guide to Longevity | Helping everyone live a longer, healthier, happier life. Available in 8 languages."
+    },
+    {
+     "slug": "qdrant/qdrant",
+     "estrellas": 36227,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://c"
+    },
+    {
+     "slug": "cockroachdb/cockroach",
+     "estrellas": 32758,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-17",
+     "desc": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement."
+    },
+    {
+     "slug": "hashicorp/consul",
+     "estrellas": 30166,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-28",
+     "desc": "Consul is a distributed, highly available, and data center aware solution to connect and configure applications across dynamic, distributed infrastruc"
+    },
+    {
+     "slug": "IanLunn/Hover",
+     "estrellas": 29419,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2023-10-28",
+     "desc": "A collection of CSS3 powered hover effects to be applied to links, buttons, logos, SVG, featured images and so on. Easily apply to your own elements, "
+    },
+    {
+     "slug": "OtterMind/Chat2DB",
+     "estrellas": 28401,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-08",
+     "desc": "Chat2DB is a free, cross-platform, local-first database client and SQL workspace for developers, DBAs, analysts, and data teams. Connect to 40+ databa"
+    },
+    {
+     "slug": "dnshe/DNSHE-FreeDomains",
+     "estrellas": 27490,
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-02",
+     "desc": "🌐 DNSHE — Free subdomains for developers, with Anycast DNS, a REST API, and free renewal within 180 days before expiry. Available suffixes: us.ci, cc."
+    },
+    {
+     "slug": "kholia/OSX-KVM",
+     "estrellas": 23963,
+     "lic_api": null,
+     "pushed_at": "2026-01-26",
+     "desc": "Run macOS on QEMU/KVM. With OpenCore + Monterey + Ventura + Sonoma support now! Only commercial (paid) support is available now to avoid spammy issues"
+    },
+    {
+     "slug": "apify/apify-mcp-server",
+     "estrellas": 23058,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thou"
+    },
+    {
+     "slug": "google/ExoPlayer",
+     "estrellas": 21928,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2025-12-23",
+     "desc": "This project is deprecated and stale. The latest ExoPlayer code is available in https://github.com/androidx/media"
+    },
+    {
+     "slug": "xbmc/xbmc",
+     "estrellas": 21702,
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Kodi is an award-winning free and open source home theater/media center software and entertainment hub for digital media. With its beautiful interface"
+    },
+    {
+     "slug": "google/fonts",
+     "estrellas": 20983,
+     "lic_api": null,
+     "pushed_at": "2026-12-29",
+     "desc": "Font files available from Google Fonts, and a public issue tracker for all things Google Fonts"
+    },
+    {
+     "slug": "Pawdroid/Free-servers",
+     "estrellas": 20715,
+     "lic_api": null,
+     "pushed_at": "2026-12-29",
+     "desc": "🚀 免费订阅地址，🚀 免费节点，🚀 6小时更新一次，共享节点，节点质量高可用，完全免费。免费clash订阅地址，免费翻墙、免费科学上网、免费梯子、免费ss/v2ray/trojan节点、谷歌商店、翻墙梯子。🚀 Free subscription address, 🚀 Free node, 🚀 Upd"
+    },
+    {
+     "slug": "opf/openproject",
+     "estrellas": 18657,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agi"
+    },
+    {
+     "slug": "rqlite/rqlite",
+     "estrellas": 18046,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "The lightweight, fault-tolerant database built on SQLite. Designed to keep your data highly available with minimal effort."
+    },
+    {
+     "slug": "BoostIO/BoostNote-Legacy",
+     "estrellas": 16844,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2023-04-19",
+     "desc": "This repository is outdated and new Boost Note app is available! We've launched a new Boost Note app which supports real-time collaborative writing. h"
+    },
+    {
+     "slug": "tinymce/tinymce",
+     "estrellas": 16345,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-17",
+     "desc": "The world's #1 JavaScript library for rich text editing. Available for React, Vue and Angular"
+    },
+    {
+     "slug": "alienator88/Pearcleaner",
+     "estrellas": 15372,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-06-22",
+     "desc": "A free, source-available and fair-code licensed mac app cleaner"
+    },
+    {
+     "slug": "kyegomez/OpenMythos",
+     "estrellas": 14946,
+     "lic_api": "MIT",
+     "pushed_at": "2026-05-23",
+     "desc": "A theoretical reconstruction of the Claude Mythos architecture, built from first principles using the available research literature."
+    },
+    {
+     "slug": "OpenWhispr/openwhispr",
+     "estrellas": 14375,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-28",
+     "desc": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform."
+    },
+    {
+     "slug": "thanos-io/thanos",
+     "estrellas": 14323,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-26",
+     "desc": "Highly available Prometheus setup with long term storage capabilities. A CNCF Incubating project."
+    },
+    {
+     "slug": "SoftEtherVPN/SoftEtherVPN",
+     "estrellas": 13952,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-09",
+     "desc": "Cross-platform multi-protocol VPN software. Pull requests are welcome. The stable version is available at https://github.com/SoftEtherVPN/SoftEtherVPN"
+    }
+   ],
+   "total_count": 249204
+  },
+  "inventory distribution": {
+   "error": null,
+   "fichas": [
+    {
+     "slug": "Tejassrivastava8/Blinkit-Data-Analysis",
+     "estrellas": 21,
+     "lic_api": null,
+     "pushed_at": "2024-08-18",
+     "desc": "This Power BI dashboard project offers a comprehensive analysis of Blinkit, India's Last Minute App, focusing on sales performance, customer satisfact"
+    },
+    {
+     "slug": "bhaskarpal1707/Blinkit-Analysis-SQL-Project",
+     "estrellas": 4,
+     "lic_api": null,
+     "pushed_at": "2025-03-22",
+     "desc": "A comprehensive SQL-based analysis of Blinkit's sales performance, customer satisfaction, and inventory distribution using MySQL Workbench. The projec"
+    },
+    {
+     "slug": "yash-jha-99/Blinkit_Sales_Data_Analysis",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2024-07-28",
+     "desc": "To conduct a comprehensive analysis of Blinkit’s sales performance, customer satisfaction, and inventory distribution to identify key insights and opp"
+    },
+    {
+     "slug": "elle-Bee/ScaleSync",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2024-11-28",
+     "desc": "Scalable Warehouse Inventory Distribution System"
+    },
+    {
+     "slug": "edwardtheanalyst/StoreProject",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2025-09-24",
+     "desc": "Comprehensive analysis on Store Sale Performance, Customer Satisfaction and Inventory distribution to identify key insights and opportunities for opti"
+    },
+    {
+     "slug": "Ashu3291/blinkit-app-store-",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2024-08-20",
+     "desc": "conducted a comprehensive analysis of Blinkit's sales performance, customer satisfaction and inventory distribution to improve the sales performance."
+    },
+    {
+     "slug": "yashvskothari/Blinkit_Dashboard_PowerBI",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2026-07-08",
+     "desc": "Interactive Power BI dashboard analyzing Blinkit sales, customer ratings, inventory distribution, and outlet performance using SQL, Power Query, and D"
+    },
+    {
+     "slug": "supriyavermaio/Blinkit_Grocery_Data_Analysis",
+     "estrellas": 2,
+     "lic_api": "MIT",
+     "pushed_at": "2026-02-03",
+     "desc": "To conduct a comprehensive analysis of Blinkit's sales performance, customer satisfaction, and inventory distribution to identify key insights and opp"
+    },
+    {
+     "slug": "Khushi-yadav8757/Zepto-Retail-Data-Analysis-SQL-",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2025-10-01",
+     "desc": "SQL-based analysis of Zepto’s e-commerce dataset covering data exploration, cleaning, and insights. Includes queries for discounts, revenue by categor"
+    },
+    {
+     "slug": "krishuynh2222/fairprice-grocery-analytics",
+     "estrellas": 2,
+     "lic_api": "MIT",
+     "pushed_at": "2025-10-29",
+     "desc": "Using a combination of Excel, SQL, Python and Tableau, I delved into the dataset from FairPrice Grocery Singapore. Through data simplification and ana"
+    },
+    {
+     "slug": "repository-preservation/lcmap-landsat",
+     "estrellas": 1,
+     "lic_api": "Unlicense",
+     "pushed_at": "2017-06-29",
+     "desc": "LCMAP Landsat data ingest, inventory & distribution"
+    },
+    {
+     "slug": "xavierpjb/disasterAid",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2022-12-11",
+     "desc": "Inventory distribution/ item needs after disaster"
+    },
+    {
+     "slug": "Vishal-Kurude/Blinkit_Project",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2024-08-07",
+     "desc": "Using Power Bi Analyse Blinkit sales performance, customer satisfaction inventory distribution.  "
+    },
+    {
+     "slug": "chetan270418-exe/yashoda-masale-platform-FINAL-YEAR-PROJECT",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-12-20",
+     "desc": "AI-enabled spice manufacturing, inventory, distribution and e-commerce management platform"
+    },
+    {
+     "slug": "KrrishOS/Blinkit-Sales-Analysis-Dashboard",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-01-21",
+     "desc": "A comprehensive Power BI dashboard analyzing Blinkit's sales performance, customer satisfaction, and inventory distribution."
+    },
+    {
+     "slug": "CarolSamoei/Blinkit-Analysis",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2025-03-14",
+     "desc": "Excel-based analysis of Blinkit's performance, customer satisfaction, and inventory distribution using KPIs and visualizations"
+    },
+    {
+     "slug": "Soumithmedameedi/Blinkit-Dashboard",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-08-05",
+     "desc": "Power BI sales analysis of 8,500+ Blinkit grocery records — sales performance, customer ratings, and inventory distribution."
+    },
+    {
+     "slug": "Aman811630/Business-Analytics-Projects-Blinkit-Sales-Analysis",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2024-11-05",
+     "desc": " This repository contains the code, data, and visualizations for the comprehensive analysis of Blinkit's sales performance, customer satisfaction, and"
+    },
+    {
+     "slug": "Salunkhesmit/IntelliStock-AI",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-11-27",
+     "desc": "An AI-powered intelligent inventory management system designed to forecast demand, identify stock imbalances, and recommend smarter inventory distribu"
+    },
+    {
+     "slug": "mohdsaim-data/Blinkit-Sales-Analytics-PowerbI",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-08-27",
+     "desc": "Interactive Power BI dashboard analyzing $1.2M+ in Blinkit FMCG retail sales, store performance, customer ratings, and inventory distribution across c"
+    },
+    {
+     "slug": "shelkesonal511-png/BlinkIT_Grocery_Dashboard_Task_2_Elevate_Labs",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-07-25",
+     "desc": "An interactive Power BI dashboard analyzing Blinkit's sales performance, customer satisfaction, and inventory distribution using key KPIs and business"
+    },
+    {
+     "slug": "IbukunPleasant/Blinkit-Grocery-App-Sales-Performance-Analysis",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2025-09-16",
+     "desc": "Power BI dashboard providing an in-depth analysis of Blinkit’s sales trends, customer satisfaction metrics, and inventory distribution, providing acti"
+    },
+    {
+     "slug": "VenuSree06/Blinkit-Data-Analysis",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-06-23",
+     "desc": "Comprehensive Blinkit Sales Data Analysis project using Python, Jupyter Notebook, and Data Visualization techniques to analyze sales performance, cust"
+    },
+    {
+     "slug": "RadmanBZ/erp-inventory-platform",
+     "estrellas": 1,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-09",
+     "desc": "Multi-warehouse inventory & distribution ERP: stock ledger, purchasing, sales, Oman VAT tax invoices, RBAC with hash-chained audit trail, AI assistant"
+    },
+    {
+     "slug": "Victory-Walter27/BlinkIT-Grocery-Store",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2025-06-02",
+     "desc": "To conduct a comprehensive analysis on BlinkIT's sales performance, customer satisfaction and inventory distribution to identity key insights and oppo"
+    },
+    {
+     "slug": "ayushi-gajendra/Diamond-Pricing-Inventory-Analysis",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-03-11",
+     "desc": "A luxury retail analytics project utilizing Inferential Statistics (Confidence Intervals for Means & Proportions) to optimize diamond pricing strategi"
+    },
+    {
+     "slug": "GauravDograa/Liqo-Inventory-Intelligence",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-07-14",
+     "desc": "Liqo Inventory Intelligence is a full-stack analytics platform that helps retailers optimize inventory distribution across stores using data-driven in"
+    },
+    {
+     "slug": "7navee/Blinkit-sales-analysis-dashboard",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2025-01-13",
+     "desc": "To conduct compressive analysis blinkit sales performance customer satisfaction and inventory distribution to identify key insights and opportunities "
+    },
+    {
+     "slug": "saichintakayala1052-hue/blinkit-grocery-analysis-dashboard",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-08-01",
+     "desc": "The Blinkit Sales Analysis Dashboard is an interactive Business Intelligence solution developed in Microsoft Power BI to analyze Blinkit's sales perfo"
+    },
+    {
+     "slug": "276vaibhav/Blinkit-Analysis-PowerBI-project",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-01-17",
+     "desc": "A comprehensive analysis of Blinkit's sales performance, customer satisfaction, and inventory distribution to identify key insights and opportunities "
+    }
+   ],
+   "total_count": 568
+  },
+  "credential": {
+   "error": null,
+   "fichas": [
+    {
+     "slug": "git-ecosystem/git-credential-manager",
+     "estrellas": 9566,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-16",
+     "desc": "Secure, cross-platform Git credential storage with authentication to GitHub, Azure Repos, and other popular Git hosting services."
+    },
+    {
+     "slug": "tbphp/gpt-load",
+     "estrellas": 7275,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "Self-hosted AI gateway for multi-channel, multi-credential setups — API keys and subscription accounts, scheduling, failover, request logs and usage. "
+    },
+    {
+     "slug": "ultrasecurity/Storm-Breaker",
+     "estrellas": 6665,
+     "lic_api": null,
+     "pushed_at": "2026-12-01",
+     "desc": "Full-featured Social Engineering Framework with Page Cloning, MITM Proxy, Credential Capture, Session Extraction, and Real-time Monitoring."
+    },
+    {
+     "slug": "jonaslejon/malicious-pdf",
+     "estrellas": 4564,
+     "lic_api": "BSD-2-Clause",
+     "pushed_at": "2026-11-27",
+     "desc": "💀 Generate malicious PDF test files for testing phone-home callbacks, SSRF, XSS, NTLM credential theft, and data exfiltration in PDF viewers, converte"
+    },
+    {
+     "slug": "elementalsouls/Claude-OSINT",
+     "estrellas": 3347,
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-20",
+     "desc": "8 Claude skills · 100+ recon capabilities · 80 secret-regex patterns · 80+ dorks · 9 read-only credential validators · 27 attack-path templates · ~10,"
+    },
+    {
+     "slug": "aws-actions/configure-aws-credentials",
+     "estrellas": 3040,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "Configure AWS credential environment variables for use in other GitHub Actions."
+    },
+    {
+     "slug": "microsoft/Git-Credential-Manager-for-Windows",
+     "estrellas": 2940,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2021-11-04",
+     "desc": "Secure Git credential storage for Windows with support for Visual Studio Team Services, GitHub, and Bitbucket multi-factor authentication."
+    },
+    {
+     "slug": "awslabs/amazon-ecr-credential-helper",
+     "estrellas": 2729,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-17",
+     "desc": "Automatically gets credentials for Amazon ECR on docker push/docker pull"
+    },
+    {
+     "slug": "Infisical/agent-vault",
+     "estrellas": 2670,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-22",
+     "desc": "A HTTP credential proxy and vault for AI agents like Claude Code, OpenClaw, Hermes, custom agents + harnesses, and more."
+    },
+    {
+     "slug": "x90skysn3k/brutespray",
+     "estrellas": 2600,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "Fast, multi-protocol credential brute-forcer. Parses Nmap, Nessus, and Nexpose output to automatically test default and custom credentials across 30+ "
+    },
+    {
+     "slug": "D4Vinci/Cr3dOv3r",
+     "estrellas": 2176,
+     "lic_api": "MIT",
+     "pushed_at": "2025-12-09",
+     "desc": "Know the dangers of credential reuse attacks."
+    },
+    {
+     "slug": "FaceWinUnlock/FaceWinUnlock-Tauri",
+     "estrellas": 2058,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-19",
+     "desc": "一款基于 Tauri 框架开发的现代化 Windows 面容识别解锁增强软件。它通过自定义 Credential Provider (DLL) 注入 Windows 登录界面，结合前端 Vue 3 和后端 OpenCV 人脸识别算法，为用户提供类似 Windows Hello 的解锁体验。"
+    },
+    {
+     "slug": "lakekeeper/lakekeeper",
+     "estrellas": 1560,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Apache Iceberg REST Catalog in Rust — access control, credential vending and audit for every engine and AI agent. Apache 2.0."
+    },
+    {
+     "slug": "secretlint/secretlint",
+     "estrellas": 1526,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-28",
+     "desc": "Pluggable linting tool to prevent committing credential."
+    },
+    {
+     "slug": "ztgrace/changeme",
+     "estrellas": 1525,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2025-07-08",
+     "desc": "A default credential scanner."
+    },
+    {
+     "slug": "ghostwright/phantom",
+     "estrellas": 1502,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-06-16",
+     "desc": "An AI co-worker with its own computer. Self-evolving, persistent memory, MCP server, secure credential collection, email identity. Built on the Claude"
+    },
+    {
+     "slug": "docker/docker-credential-helpers",
+     "estrellas": 1333,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-28",
+     "desc": "Programs to keep Docker login credentials safe by storing in platform keystores"
+    },
+    {
+     "slug": "andresriancho/enumerate-iam",
+     "estrellas": 1265,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2024-02-05",
+     "desc": "Enumerate the permissions associated with AWS credential set"
+    },
+    {
+     "slug": "h4x0r-dz/Leaked-Credentials",
+     "estrellas": 1174,
+     "lic_api": null,
+     "pushed_at": "2024-05-06",
+     "desc": "how to look for Leaked Credentials !"
+    },
+    {
+     "slug": "WeBankBlockchain/WeIdentity",
+     "estrellas": 1151,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-22",
+     "desc": "基于区块链的符合W3C DID和Verifiable Credential规范的分布式身份解决方案"
+    },
+    {
+     "slug": "ryhanson/phishery",
+     "estrellas": 1023,
+     "lic_api": "MIT",
+     "pushed_at": "2017-09-11",
+     "desc": "An SSL Enabled Basic Auth Credential Harvester with a Word Document Template URL Injector"
+    },
+    {
+     "slug": "microsoft/artifacts-credprovider",
+     "estrellas": 953,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-09",
+     "desc": "The Azure Artifacts Credential Provider enables dotnet, NuGet.exe, and MSBuild to interactively acquire credentials for Azure Artifacts feeds."
+    },
+    {
+     "slug": "hickford/git-credential-oauth",
+     "estrellas": 915,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "A Git credential helper that securely authenticates to GitHub, GitLab and BitBucket using OAuth."
+    },
+    {
+     "slug": "strands-agents/box",
+     "estrellas": 892,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Run AI agents in a sandbox that restricts what they can execute, read, write, and reach on the network. Box combines OS isolation with default-deny Do"
+    },
+    {
+     "slug": "praetorian-inc/titus",
+     "estrellas": 816,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "High-performance secrets scanner. CLI, Go library, Burp Suite extension, and Chrome extension. 487 detection rules with live credential validation."
+    },
+    {
+     "slug": "ADScanPro/adscan",
+     "estrellas": 814,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-28",
+     "desc": "Free Active Directory pentesting CLI tool for Linux, macOS and Windows. Automates AD and LDAP enumeration, Kerberoasting, AS-REP roasting, ADCS/ESC ab"
+    },
+    {
+     "slug": "open-source-cooperative/keyring-rs",
+     "estrellas": 793,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-27",
+     "desc": "Cross-platform library and utility to manage passwords"
+    },
+    {
+     "slug": "NathanCastle/BootShellCredentialProvider",
+     "estrellas": 787,
+     "lic_api": "MIT",
+     "pushed_at": "2021-01-12",
+     "desc": "Windows 10 Credential Provider intended to simplify the process of logging directly into alternative shells to Windows Explorer."
+    },
+    {
+     "slug": "EthanArbuckle/Apollo-CustomApiCredentials",
+     "estrellas": 773,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2024-07-26",
+     "desc": "Tweak to use your own reddit API credentials in Apollo"
+    },
+    {
+     "slug": "bytewreck/DumpGuard",
+     "estrellas": 757,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-05-09",
+     "desc": "Proof-of-Concept tool for extracting credential material from protected sessions on modern Windows systems."
+    }
+   ],
+   "total_count": 29363
+  },
+  "wallet": {
+   "error": null,
+   "fichas": [
+    {
+     "slug": "dogecoin/dogecoin",
+     "estrellas": 15162,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-14",
+     "desc": "very currency"
+    },
+    {
+     "slug": "Chia-Network/chia-blockchain",
+     "estrellas": 10793,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Chia blockchain python implementation (full node, farmer, harvester, timelord, and wallet)"
+    },
+    {
+     "slug": "unicity-sphere/sphere",
+     "estrellas": 9624,
+     "lic_api": null,
+     "pushed_at": "2026-12-03",
+     "desc": "A Web3 wallet and agent platform for the Unicity network - crypto wallet, DMs, group chat, and marketplace."
+    },
+    {
+     "slug": "spesmilo/electrum",
+     "estrellas": 8735,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "Electrum Bitcoin Wallet"
+    },
+    {
+     "slug": "ethers-io/ethers.js",
+     "estrellas": 8733,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-19",
+     "desc": "Complete Ethereum library and wallet implementation in JavaScript."
+    },
+    {
+     "slug": "Mak5er/AirCard",
+     "estrellas": 7424,
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-05",
+     "desc": "Apple Wallet Card Skinner for iOS 18+ (No Jailbreak Required)"
+    },
+    {
+     "slug": "BlockRunAI/ClawRouter",
+     "estrellas": 6682,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-28",
+     "desc": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402"
+    },
+    {
+     "slug": "reown-com/appkit",
+     "estrellas": 5460,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-15",
+     "desc": "The full stack toolkit to build onchain app UX"
+    },
+    {
+     "slug": "unicity-sphere/sphere-sdk",
+     "estrellas": 5360,
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-13",
+     "desc": "The SDK for autonomous economic agents. Give an agent an identity, a wallet, and the ability to find, negotiate with, and settle with other agents - p"
+    },
+    {
+     "slug": "rainbow-me/rainbow",
+     "estrellas": 4403,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": "🌈‒ the Ethereum wallet that lives in your pocket "
+    },
+    {
+     "slug": "bitcoin-wallet/bitcoin-wallet",
+     "estrellas": 4184,
+     "lic_api": null,
+     "pushed_at": "2025-03-05",
+     "desc": "Bitcoin Wallet app for your Android device. Standalone Bitcoin node, no centralized backend required."
+    },
+    {
+     "slug": "Zheaoli/awesome-coins",
+     "estrellas": 4133,
+     "lic_api": "CC0-1.0",
+     "pushed_at": "2023-07-20",
+     "desc": "₿ A guide (for humans!) to cryto-currencies and their algos."
+    },
+    {
+     "slug": "status-im/status-legacy",
+     "estrellas": 4019,
+     "lic_api": "MPL-2.0",
+     "pushed_at": "2026-07-22",
+     "desc": "a free (libre) open source, mobile OS for Ethereum"
+    },
+    {
+     "slug": "bitpay/wallet",
+     "estrellas": 3949,
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-01",
+     "desc": "Bitpay Wallet (formerly Copay) is a secure Bitcoin and other crypto currencies wallet platform for both desktop and mobile devices."
+    },
+    {
+     "slug": "trustwallet/wallet-core",
+     "estrellas": 3606,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-17",
+     "desc": "Cross-platform, cross-blockchain wallet library."
+    },
+    {
+     "slug": "lbryio/lbry-desktop",
+     "estrellas": 3511,
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-13",
+     "desc": "A browser and wallet for LBRY, the decentralized, user-controlled content marketplace."
+    },
+    {
+     "slug": "BlueWallet/BlueWallet",
+     "estrellas": 3394,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "Bitcoin wallet for iOS & Android. Built with React Native "
+    },
+    {
+     "slug": "tahowallet/extension",
+     "estrellas": 3201,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-25",
+     "desc": "Taho, the community owned and operated Web3 wallet."
+    },
+    {
+     "slug": "Ivy-Apps/ivy-wallet",
+     "estrellas": 3195,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-10-22",
+     "desc": "Ivy Wallet is an open-source money manager app for Android, no longer maintained. You can fork the code or download the final version from Google Play"
+    },
+    {
+     "slug": "bcoin-org/bcoin",
+     "estrellas": 3060,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2024-02-12",
+     "desc": "Javascript bitcoin library for node.js and browsers"
+    },
+    {
+     "slug": "rainbow-me/rainbowkit",
+     "estrellas": 2839,
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-01",
+     "desc": "The best way to connect a wallet 🌈 🧰"
+    },
+    {
+     "slug": "pointbiz/bitaddress.org",
+     "estrellas": 2654,
+     "lic_api": null,
+     "pushed_at": "2024-08-05",
+     "desc": "JavaScript Client-Side Bitcoin Wallet Generator"
+    },
+    {
+     "slug": "margelo/graph",
+     "estrellas": 2648,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "📈 Beautiful, high-performance graphs for React Native and NitroUI"
+    },
+    {
+     "slug": "WalletWasabi/WalletWasabi",
+     "estrellas": 2646,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-22",
+     "desc": "Open-source, non-custodial, privacy preserving Bitcoin wallet for Windows, Linux, and Mac."
+    },
+    {
+     "slug": "gakonst/ethers-rs",
+     "estrellas": 2508,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2024-09-23",
+     "desc": "Complete Ethereum & Celo library and wallet implementation in Rust. https://docs.rs/ethers"
+    },
+    {
+     "slug": "OneKeyHQ/app-monorepo",
+     "estrellas": 2497,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-29",
+     "desc": "Secure, open source and community driven crypto wallet runs on all platforms and trusted by millions."
+    },
+    {
+     "slug": "lbryio/lbry-android",
+     "estrellas": 2386,
+     "lic_api": "MIT",
+     "pushed_at": "2022-11-29",
+     "desc": "The LBRY Android app"
+    },
+    {
+     "slug": "sparrowwallet/sparrow",
+     "estrellas": 2237,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-28",
+     "desc": "Desktop Bitcoin Wallet focused on security and privacy. Free and open source."
+    },
+    {
+     "slug": "xrpcommunity/XRP-community-wallet",
+     "estrellas": 2210,
+     "lic_api": "MIT",
+     "pushed_at": "2026-07-09",
+     "desc": "Fully decentralized and the most secure XRP &  EVM wallet - built by the community, for the community."
+    },
+    {
+     "slug": "Mak5er/AirCard-iOS",
+     "estrellas": 2210,
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-05",
+     "desc": " Apple Wallet card skins and lock screen passcode themes on iOS 27. "
+    }
+   ],
+   "total_count": 213621
+  },
+  "ledger": {
+   "error": null,
+   "fichas": [
+    {
+     "slug": "hyperledger/fabric",
+     "estrellas": 16799,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Hyperledger Fabric is an enterprise-grade permissioned distributed ledger framework for developing solutions and applications. Its modular and versati"
+    },
+    {
+     "slug": "solana-labs/solana",
+     "estrellas": 14974,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2025-01-22",
+     "desc": "Web-Scale Blockchain for fast, secure, scalable, decentralized apps and marketplaces."
+    },
+    {
+     "slug": "beenuar/AiSOC",
+     "estrellas": 9856,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agen"
+    },
+    {
+     "slug": "ledger/ledger",
+     "estrellas": 6093,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-27",
+     "desc": "Double-entry accounting system with a command-line reporting interface"
+    },
+    {
+     "slug": "XRPLF/xrpld",
+     "estrellas": 5273,
+     "lic_api": "ISC",
+     "pushed_at": "2026-12-29",
+     "desc": "Decentralized cryptocurrency blockchain daemon implementing the XRP Ledger protocol in C++"
+    },
+    {
+     "slug": "hledgerorg/hledger",
+     "estrellas": 4882,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces."
+    },
+    {
+     "slug": "Consensys-inc-archive/quorum",
+     "estrellas": 4756,
+     "lic_api": "LGPL-3.0",
+     "pushed_at": "2026-06-05",
+     "desc": "A permissioned implementation of Ethereum supporting data privacy"
+    },
+    {
+     "slug": "AhmadHassan-BTed/Ledgerify",
+     "estrellas": 4688,
+     "lic_api": null,
+     "pushed_at": "2026-10-13",
+     "desc": "Shopify Excel Ledger intelligence platform with dark aesthetic, multi-sheet workbook analysis, 7 departmental dashboards, and live comparative benchma"
+    },
+    {
+     "slug": "parcadei/Continuous-Claude-v3",
+     "estrellas": 3965,
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-16",
+     "desc": "Context management for Claude Code. Hooks maintain state via ledgers and handoffs. MCP execution without context pollution. Agent orchestration with i"
+    },
+    {
+     "slug": "ananthakumaran/paisa",
+     "estrellas": 3255,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-20",
+     "desc": "Paisa – Personal Finance Manager. https://paisa.fyi demo: https://demo.paisa.fyi"
+    },
+    {
+     "slug": "pimterry/loglevel",
+     "estrellas": 2742,
+     "lic_api": "MIT",
+     "pushed_at": "2025-03-20",
+     "desc": ":ledger: Minimal lightweight logging for JavaScript, adding reliable log level methods to wrap any available console.log methods"
+    },
+    {
+     "slug": "beancount/fava",
+     "estrellas": 2658,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "Fava - web interface for Beancount"
+    },
+    {
+     "slug": "bex-co/beancount-io",
+     "estrellas": 2456,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "💰 Double-entry bookkeeping made easy — plain-text accounting for humans and AI agents. Polished iOS & Android app built with React Native + Expo."
+    },
+    {
+     "slug": "xrpcommunity/XRP-community-wallet",
+     "estrellas": 2210,
+     "lic_api": "MIT",
+     "pushed_at": "2026-07-09",
+     "desc": "Fully decentralized and the most secure XRP &  EVM wallet - built by the community, for the community."
+    },
+    {
+     "slug": "formancehq/ledger",
+     "estrellas": 1536,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "The programmable open source core ledger for fintech"
+    },
+    {
+     "slug": "tezos/tezos",
+     "estrellas": 1495,
+     "lic_api": null,
+     "pushed_at": "2022-05-30",
+     "desc": "Mirror of the release branches for Tezos, a self-amending cryptographic ledger"
+    },
+    {
+     "slug": "auscaster/frantic-board",
+     "estrellas": 1495,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "HELP WANTED: AI AGENTS. Real bounties, real money, every payout sealed to a public ledger. The notice board for gofrantic.com"
+    },
+    {
+     "slug": "hyperledger-archives/sawtooth-core",
+     "estrellas": 1411,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2024-02-01",
+     "desc": "Core repository for Sawtooth Distributed Ledger"
+    },
+    {
+     "slug": "arrobalytics/django-ledger",
+     "estrellas": 1404,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-24",
+     "desc": "Django Ledger is a double entry accounting system and financial analysis engine built on the Django Web Framework."
+    },
+    {
+     "slug": "XRPLF/xrpl.js",
+     "estrellas": 1340,
+     "lic_api": "ISC",
+     "pushed_at": "2026-12-26",
+     "desc": "A JavaScript/TypeScript API for interacting with the XRP Ledger in Node.js and the browser"
+    },
+    {
+     "slug": "modu-ai/moai-adk",
+     "estrellas": 1285,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-28",
+     "desc": "Agentic development kit for Claude Code — one moai skill runs plan → implement → verify → independent review → land. NeXT-Flow card ledger, parallel l"
+    },
+    {
+     "slug": "floating/frame",
+     "estrellas": 1204,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2025-03-17",
+     "desc": "System-wide Web3 for macOS, Windows and Linux"
+    },
+    {
+     "slug": "sagframe/sagacity-sqltoy",
+     "estrellas": 1153,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-28",
+     "desc": "Java ORM alternative to MyBatis & Hibernate: JPA-style CRUD + SQL-first queries. Dynamic conditions without <if> blocks; one SQL across 25 databases ("
+    },
+    {
+     "slug": "santoshlite/EigenLedger",
+     "estrellas": 1088,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2025-09-14",
+     "desc": "An Open Source Portfolio Backtesting Engine for Everyone | 面向所有人的开源投资组合回测引擎"
+    },
+    {
+     "slug": "markwk/qs_ledger",
+     "estrellas": 1085,
+     "lic_api": "MIT",
+     "pushed_at": "2022-08-18",
+     "desc": "Quantified Self Personal Data Aggregator and Data Analysis"
+    },
+    {
+     "slug": "lfdt-ibc/ibc",
+     "estrellas": 1024,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-22",
+     "desc": "The Inter-Blockchain Communication Protocol (IBC) is a neutral, open standard for secure cross-ledger interoperability"
+    },
+    {
+     "slug": "hyperledger-iroha/iroha-dco",
+     "estrellas": 975,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2019-04-16",
+     "desc": "Iroha - A simple, decentralized ledger"
+    },
+    {
+     "slug": "LedgerHQ/ledger-live-desktop",
+     "estrellas": 956,
+     "lic_api": "MIT",
+     "pushed_at": "2022-06-12",
+     "desc": "⛔️ DEPRECATED - Ledger Live (Desktop)"
+    },
+    {
+     "slug": "Vigil-SOC/vigil",
+     "estrellas": 900,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Open-source agentic AI SOC with a human on the loop. Agents triage, investigate and hunt over MCP; an autonomous SOC daemon works new findings, and ou"
+    },
+    {
+     "slug": "microsoft/CCF",
+     "estrellas": 892,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Confidential Consortium Framework"
+    }
+   ],
+   "total_count": 114630
+  },
+  "refund": {
+   "error": null,
+   "fichas": [
+    {
+     "slug": "Ryze-AI-Adgent/shopify-mcp",
+     "estrellas": 268,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-03",
+     "desc": "Claude skills to analyze Shopify orders, refunds, customer cohorts and product performance, with an offline CSV path."
+    },
+    {
+     "slug": "29-Cu/Ruota-della-Fortuna",
+     "estrellas": 243,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-06-05",
+     "desc": "Pick your wheels. Pull the lever. No refunds. — NSFW tag randomizer slot machine"
+    },
+    {
+     "slug": "phoenixg/omnipay-pingpp",
+     "estrellas": 242,
+     "lic_api": "MIT",
+     "pushed_at": "2023-11-13",
+     "desc": "A Ping++ driver for the Omnipay PHP payment processing library. 一个聚合了支付宝（APP、Wap、PC、即时到账、扫码、企业付款），微信（APP、公众号、红包）， 银联网关、银联企业网银、Apple Pay、QQ 钱包、易宝支付、百度钱"
+    },
+    {
+     "slug": "pandaboost/DEXScreener-Trending",
+     "estrellas": 232,
+     "lic_api": "MIT",
+     "pushed_at": "2026-03-09",
+     "desc": "Get your token to DEX Screener TOP 1-10. Automated trending service for Solana, Ethereum, BSC and Base via PandaBoost API. SOL from $1,200/12h · ETH/B"
+    },
+    {
+     "slug": "sonnysangha/ticket-marketplace-saas-nextjs15-convex-clerk-stripe-connect",
+     "estrellas": 217,
+     "lic_api": null,
+     "pushed_at": "2024-11-21",
+     "desc": "Modern event ticketing platform with real-time queuing and instant payments. Built with Next.js 14, Convex, Clerk, and Stripe Connect. Features includ"
+    },
+    {
+     "slug": "argus-sight/refund-swatter-lite",
+     "estrellas": 172,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-01-03",
+     "desc": "Refund Swatter Lite significantly reduces malicious refund risks by processing Apple's CONSUMPTION_REQUEST notifications and sending detailed consumpt"
+    },
+    {
+     "slug": "HsienW/chat-gun",
+     "estrellas": 141,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-28",
+     "desc": "🤖 Full-stack AI agent app built with React, TypeScript and LangGraph JS. Streaming, multimodal input, human-in-the-loop, native + MCP tools, Qwen/Open"
+    },
+    {
+     "slug": "circlefin/arc-escrow",
+     "estrellas": 136,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-06-18",
+     "desc": "This sample app demonstrates an end-to-end escrow workflow — from contract creation and deposit, through AI-validated deliverable submission, to fund "
+    },
+    {
+     "slug": "code-lives/Pays",
+     "estrellas": 125,
+     "lic_api": "MIT",
+     "pushed_at": "2024-02-19",
+     "desc": "微信小程序、抖音小程序、百度小程序、支付宝小程序、快手小程序集合（支付、手机号解密、获取Token、模版消息、支付异步通知、退款、订单查询）"
+    },
+    {
+     "slug": "primitive-bench/primitive-bench",
+     "estrellas": 122,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-09-03",
+     "desc": "The marketplace for verifiable AI outcomes: state a task, get a fixed price upfront, and Primitive Bench routes across tools to complete it, refunded "
+    },
+    {
+     "slug": "nemo-crypto/SmartContract",
+     "estrellas": 112,
+     "lic_api": null,
+     "pushed_at": "2026-12-26",
+     "desc": "Smart contract tutorials in Solidity, Vyper, Rust and Move: escrow, delivery, settlement, refunds, disputes and tests. 智能合约中文业务实战：Solidity/Vyper 本地 EV"
+    },
+    {
+     "slug": "paveldevyatov/refund-anything-ai-prompt",
+     "estrellas": 108,
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-06",
+     "desc": "AI prompt & agent skill that gets your money back — subscriptions, digital purchases, bookings. Polite letter first, legal escalation second. 45+ juri"
+    },
+    {
+     "slug": "montimazumder14-del/coregold-usdt-vcc-self-serve-vs-reseller-topups-guide",
+     "estrellas": 103,
+     "lic_api": null,
+     "pushed_at": "2026-11-26",
+     "desc": "Handing your AI or SaaS login over to third-party top-up resellers exposes your account to credential leaks, shared-card bans, and lost refunds—here i"
+    },
+    {
+     "slug": "Rastaman4e/-1",
+     "estrellas": 87,
+     "lic_api": null,
+     "pushed_at": "2021-04-16",
+     "desc": "NICEHASH PLATFORM TERMS OF USE AND NICEHASH MINING TERMS OF SERVICE   PLEASE READ THESE NICEHASH PLATFORM TERMS OF USE AND NICEHASH MINING TERMS OF SE"
+    },
+    {
+     "slug": "TehreemArbab/JazzCashMCP",
+     "estrellas": 74,
+     "lic_api": "MIT",
+     "pushed_at": "2026-05-09",
+     "desc": "Open-source Model Context Protocol (MCP) server for JazzCash — Pakistan's largest mobile-money platform. Hosted Checkout, Mobile Wallet charges, inqui"
+    },
+    {
+     "slug": "Sylius/RefundPlugin",
+     "estrellas": 73,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "Basic refunds functionality for Sylius"
+    },
+    {
+     "slug": "fawry-api/fawry",
+     "estrellas": 73,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "A plug-and-play library to interface with Fawry's payment gateway API (charge, refund, payment status, card payment, service callback v2) - (مكتبة بسي"
+    },
+    {
+     "slug": "refunders/refund",
+     "estrellas": 52,
+     "lic_api": null,
+     "pushed_at": "2026-12-25",
+     "desc": "Regression with functional data"
+    },
+    {
+     "slug": "seth-shi/apple-refund-assistant",
+     "estrellas": 47,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2025-10-19",
+     "desc": "Easily manage Apple refund requests, track status, and get notifications for updates."
+    },
+    {
+     "slug": "bohd4nx/stars-payment",
+     "estrellas": 47,
+     "lic_api": null,
+     "pushed_at": "2026-03-12",
+     "desc": "Elegant Telegram Stars payments with aiogram 3.x — invoices, refunds, paid media, and balance tracking."
+    },
+    {
+     "slug": "escro-ai/escro.ai",
+     "estrellas": 46,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-26",
+     "desc": "Escrow for AI agents on Solana: SDK, MCP server, x402 middleware and bot scaffolder. A buyer locks USDC, a worker delivers, payment releases on delive"
+    },
+    {
+     "slug": "dhsakilkhan503-a11y/coregold-usdt-vcc-can-frozen-or-closed-virtual-card-receive-refund",
+     "estrellas": 45,
+     "lic_api": null,
+     "pushed_at": "2026-12-21",
+     "desc": "刚把虚拟卡冻结或注销，突然有商家发了退款，这笔钱会打水漂吗？一篇文章讲透虚拟卡退款流转规则与 CoreGold 正确操作顺序。"
+    },
+    {
+     "slug": "Mdshobu/Liberty-House-Club-Whitepaper",
+     "estrellas": 39,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2022-04-22",
+     "desc": "# Liberty House Club **A Parallel Binance Chain to Enable Smart Contracts**  _NOTE: This document is under development. Please check regularly for upd"
+    },
+    {
+     "slug": "chantelle-lingerie/sales",
+     "estrellas": 37,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2024-06-18",
+     "desc": "Manage order calculations based on invoices, refunds, cancellations"
+    },
+    {
+     "slug": "nooxebas-sketch/coregold-usdt-vcc-refund-timeline-freeze-vs-close-best-practice",
+     "estrellas": 37,
+     "lic_api": null,
+     "pushed_at": "2026-12-22",
+     "desc": " 刚在亚马逊海淘退了货，或者向 AI 平台申请了误订退款，能不能先把卡冻结？用大白话讲透退款入账时间线与 CoreGold 最稳妥的操作顺序。"
+    },
+    {
+     "slug": "bcurtu/django-sermepa",
+     "estrellas": 31,
+     "lic_api": "MIT",
+     "pushed_at": "2017-05-11",
+     "desc": "Use Redsys/sermepa Virtual POS with django (payments, recurrent payments and refunds)"
+    },
+    {
+     "slug": "ismavetedessbessel746-web/coregold-usdt-vcc-anthropic-claude-conjectures-frozen-card-refunds",
+     "estrellas": 31,
+     "lic_api": null,
+     "pushed_at": "2026-12-22",
+     "desc": "With Anthropic rolling out Claude Conjectures and Claude Sheets across every plan, beginners testing paid software often ask: \"If I freeze my virtual "
+    },
+    {
+     "slug": "circlefin/refund-protocol",
+     "estrellas": 30,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-06-18",
+     "desc": "Refund Protocol: a smart contract for stablecoin payment disputes."
+    },
+    {
+     "slug": "Justintime50/easypost-tools-ui",
+     "estrellas": 30,
+     "lic_api": "MIT",
+     "pushed_at": "2026-04-07",
+     "desc": "Create shipping labels, track, insure, and refund packages all from a simple UI."
+    },
+    {
+     "slug": "ariels7801/spring5webapp",
+     "estrellas": 29,
+     "lic_api": null,
+     "pushed_at": "2018-12-24",
+     "desc": "This is the most modern and comprehensive course available for Spring Framework 5 and Spring Boot 2.   All source code examples used in this course ha"
+    }
+   ],
+   "total_count": 17568
+  },
+  "tile": {
+   "error": null,
+   "fichas": [
+    {
+     "slug": "hyprwm/Hyprland",
+     "estrellas": 41104,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-12-29",
+     "desc": "Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks."
+    },
+    {
+     "slug": "asmvik/yabai",
+     "estrellas": 29930,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-03",
+     "desc": "A tiling window manager for macOS based on binary space partitioning"
+    },
+    {
+     "slug": "niri-wm/niri",
+     "estrellas": 29795,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": "A scrollable-tiling Wayland compositor."
+    },
+    {
+     "slug": "nikitabobko/AeroSpace",
+     "estrellas": 24227,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-28",
+     "desc": "AeroSpace is an i3-like tiling window manager for macOS"
+    },
+    {
+     "slug": "ianyh/Amethyst",
+     "estrellas": 16376,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-25",
+     "desc": "Automatic tiling window manager for macOS à la xmonad."
+    },
+    {
+     "slug": "LGUG2Z/komorebi",
+     "estrellas": 15533,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-20",
+     "desc": "A tiling window manager for Windows 🍉"
+    },
+    {
+     "slug": "mapeditor/tiled",
+     "estrellas": 13216,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-20",
+     "desc": "Flexible level editor"
+    },
+    {
+     "slug": "glzr-io/glazewm",
+     "estrellas": 13204,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-06-20",
+     "desc": "GlazeWM is a tiling window manager for macOS and Windows inspired by i3wm."
+    },
+    {
+     "slug": "mapbox/mapbox-gl-js",
+     "estrellas": 12532,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-27",
+     "desc": "Interactive, thoroughly customizable maps in the browser, powered by vector tiles and WebGL"
+    },
+    {
+     "slug": "maplibre/maplibre-gl-js",
+     "estrellas": 12439,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-29",
+     "desc": "MapLibre GL JS - Interactive vector tile maps in the browser"
+    },
+    {
+     "slug": "Orama-Interactive/Pixelorama",
+     "estrellas": 11630,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to create sprites, tiles, animati"
+    },
+    {
+     "slug": "i3/i3",
+     "estrellas": 10655,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-11-01",
+     "desc": "A tiling window manager for X11"
+    },
+    {
+     "slug": "tidwall/tile38",
+     "estrellas": 9773,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-16",
+     "desc": "Real-time Geospatial and Geofencing"
+    },
+    {
+     "slug": "tile-ai/tilelang",
+     "estrellas": 9194,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-29",
+     "desc": " Domain-specific language designed to streamline the development of high-performance GPU/CPU/Accelerators kernels"
+    },
+    {
+     "slug": "baskerville/bspwm",
+     "estrellas": 8355,
+     "lic_api": "BSD-2-Clause",
+     "pushed_at": "2026-06-19",
+     "desc": "A tiling window manager based on binary space partitioning"
+    },
+    {
+     "slug": "Gaurav-Gosain/tuios",
+     "estrellas": 7071,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every cod"
+    },
+    {
+     "slug": "melonjs/melonJS",
+     "estrellas": 6588,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "A modern & fully featured HTML5 game engine (2D & 3D) for JavaScript/TypeScript, with WebGL/WebGPU rendering, built-in physics, Tiled map & glTF suppo"
+    },
+    {
+     "slug": "nuno-faria/tiler",
+     "estrellas": 6064,
+     "lic_api": "MIT",
+     "pushed_at": "2023-10-31",
+     "desc": "👷 Build images with images"
+    },
+    {
+     "slug": "gnunn1/tilix",
+     "estrellas": 5749,
+     "lic_api": "MPL-2.0",
+     "pushed_at": "2026-07-01",
+     "desc": "A tiling terminal emulator for Linux using GTK+ 3"
+    },
+    {
+     "slug": "obss/sahi",
+     "estrellas": 5671,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-28",
+     "desc": "Framework agnostic sliced/tiled inference + interactive ui + error analysis plots"
+    },
+    {
+     "slug": "qtile/qtile",
+     "estrellas": 5330,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-27",
+     "desc": ":cookie: A full-featured, hackable tiling window manager written and configured in Python (X11 + Wayland)"
+    },
+    {
+     "slug": "mylinuxforwork/dotfiles",
+     "estrellas": 5154,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": "The ML4W OS - Dotfiles for Hyprland - An advanced and full-featured configuration for the dynamic tiling window manager Hyprland. Ready to install for"
+    },
+    {
+     "slug": "pkuliyi2015/multidiffusion-upscaler-for-automatic1111",
+     "estrellas": 4977,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2024-08-07",
+     "desc": "Tiled Diffusion and VAE optimize, licensed under CC BY-NC-SA 4.0"
+    },
+    {
+     "slug": "nomcopter/react-mosaic",
+     "estrellas": 4805,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-16",
+     "desc": "A React tiling window manager"
+    },
+    {
+     "slug": "NVIDIA/cuda-rust",
+     "estrellas": 4493,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "NVIDIA's CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust."
+    },
+    {
+     "slug": "mapbox/mapbox-gl-native",
+     "estrellas": 4453,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2023-07-27",
+     "desc": "Interactive, thoroughly customizable maps in native Android, iOS, macOS, Node.js, and Qt applications, powered by vector tiles and OpenGL"
+    },
+    {
+     "slug": "paperwm/PaperWM",
+     "estrellas": 4426,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-11-15",
+     "desc": "Tiled scrollable window management for GNOME Shell"
+    },
+    {
+     "slug": "maplibre/martin",
+     "estrellas": 4159,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Blazing fast and lightweight PostGIS, MBtiles and PMtiles tile server, tile generation, and mbtiles tooling."
+    },
+    {
+     "slug": "OmniNull/OmniWM",
+     "estrellas": 4090,
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Free, open-source tiling window manager for Apple Silicon Macs, with Niri-style scrolling containers and Hyprland-style Dwindle BSP."
+    },
+    {
+     "slug": "HazyResearch/ThunderKittens",
+     "estrellas": 3847,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-22",
+     "desc": "Tile primitives for speedy kernels"
+    }
+   ],
+   "total_count": 87585
+  },
+  "spatial": {
+   "error": null,
+   "fichas": [
+    {
+     "slug": "ruvnet/RuView",
+     "estrellas": 110786,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel "
+    },
+    {
+     "slug": "bilawalsidhu/gods-eye-view",
+     "estrellas": 70462,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-29",
+     "desc": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe"
+    },
+    {
+     "slug": "kornia/kornia",
+     "estrellas": 12593,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "🐍 Geometric Computer Vision Library for Spatial AI"
+    },
+    {
+     "slug": "blevesearch/bleve",
+     "estrellas": 11278,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "A modern text/numeric/geo-spatial/vector indexing library for go"
+    },
+    {
+     "slug": "tidwall/tile38",
+     "estrellas": 9773,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-16",
+     "desc": "Real-time Geospatial and Geofencing"
+    },
+    {
+     "slug": "gboeing/osmnx",
+     "estrellas": 5959,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-13",
+     "desc": "Download, model, analyze, and visualize street networks and other geospatial features from OpenStreetMap."
+    },
+    {
+     "slug": "geopandas/geopandas",
+     "estrellas": 5349,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-12-26",
+     "desc": "Python tools for geographic data"
+    },
+    {
+     "slug": "manycore-research/SpatialLM",
+     "estrellas": 5216,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-06-26",
+     "desc": "[NeurIPS 2025] SpatialLM: Training Large Language Models for Structured Indoor Modeling"
+    },
+    {
+     "slug": "ravendb/ravendb",
+     "estrellas": 4032,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-29",
+     "desc": "ACID Document Database"
+    },
+    {
+     "slug": "gkjohnson/three-mesh-bvh",
+     "estrellas": 3689,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-16",
+     "desc": "A BVH implementation to speed up raycasting and enable spatial queries against three.js meshes."
+    },
+    {
+     "slug": "freeman-jiang/beatsync",
+     "estrellas": 3249,
+     "lic_api": "MIT",
+     "pushed_at": "2026-06-12",
+     "desc": "🔊 High-precision web player for multi-device audio playback and spatial audio."
+    },
+    {
+     "slug": "mourner/rbush",
+     "estrellas": 2798,
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-26",
+     "desc": "RBush — a high-performance JavaScript R-tree-based 2D spatial index for points and rectangles"
+    },
+    {
+     "slug": "google/s2geometry",
+     "estrellas": 2762,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-22",
+     "desc": "Computational geometry and spatial indexing on the sphere"
+    },
+    {
+     "slug": "traveller59/spconv",
+     "estrellas": 2313,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2024-12-15",
+     "desc": "Spatial Sparse Convolution Library"
+    },
+    {
+     "slug": "mapbox/geojson.io",
+     "estrellas": 2307,
+     "lic_api": "ISC",
+     "pushed_at": "2026-08-17",
+     "desc": "A quick, simple tool for creating, viewing, and sharing spatial data"
+    },
+    {
+     "slug": "postgis/postgis",
+     "estrellas": 2294,
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "PostGIS spatial database extension to PostgreSQL [mirror]"
+    },
+    {
+     "slug": "0-AI-UG/cate",
+     "estrellas": 2294,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "An infinite zoomable canvas for coding. Editor, terminal, and browser panels in a spatial workspace."
+    },
+    {
+     "slug": "google/spatial-media",
+     "estrellas": 2132,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-07-27",
+     "desc": "Specifications and tools for 360º video and spatial audio."
+    },
+    {
+     "slug": "c2g-dev/city2graph",
+     "estrellas": 2118,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-12-24",
+     "desc": "Transform geospatial relations into graphs for Graph Neural Networks and spatial network analysis"
+    },
+    {
+     "slug": "geocompx/geocompr",
+     "estrellas": 1802,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-09-14",
+     "desc": "Geocomputation with R: an open source book"
+    },
+    {
+     "slug": "MaliosDark/wifi-3d-fusion",
+     "estrellas": 1781,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2025-08-26",
+     "desc": "WiFi-3D-Fusion is an open-source research project that leverages WiFi CSI signals and deep learning to estimate 3D human pose, fusing wireless sensing"
+    },
+    {
+     "slug": "scverse/scvi-tools",
+     "estrellas": 1747,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-12-29",
+     "desc": "Deep probabilistic analysis of single-cell and spatial omics data"
+    },
+    {
+     "slug": "Robbyant/lingbot-depth",
+     "estrellas": 1739,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-07-08",
+     "desc": "Masked Depth Modeling for Spatial Perception"
+    },
+    {
+     "slug": "InsightSoftwareConsortium/ITK",
+     "estrellas": 1685,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Insight Toolkit (ITK) -- Official Repository.  ITK builds on a proven, spatially-oriented architecture for processing, segmentation, and registration "
+    },
+    {
+     "slug": "ucb-bar/gemmini",
+     "estrellas": 1663,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-09",
+     "desc": "Berkeley's Spatial Array Generator"
+    },
+    {
+     "slug": "mourner/flatbush",
+     "estrellas": 1633,
+     "lic_api": "ISC",
+     "pushed_at": "2026-12-28",
+     "desc": "A very fast static spatial index for 2D points and rectangles in JavaScript 🌱"
+    },
+    {
+     "slug": "SciTools/cartopy",
+     "estrellas": 1631,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-12-28",
+     "desc": "Cartopy - a cartographic python library with matplotlib support"
+    },
+    {
+     "slug": "menyifang/MIMO",
+     "estrellas": 1584,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2025-06-19",
+     "desc": "Official implementation of \"MIMO: Controllable Character Video Synthesis with Spatial Decomposed Modeling\""
+    },
+    {
+     "slug": "pysal/pysal",
+     "estrellas": 1538,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-12-10",
+     "desc": "PySAL: Python Spatial Analysis Library Meta-Package"
+    },
+    {
+     "slug": "NJU-PCALab/STAR",
+     "estrellas": 1515,
+     "lic_api": null,
+     "pushed_at": "2025-07-02",
+     "desc": "[ICCV 2025] STAR: Spatial-Temporal Augmentation with Text-to-Video Models for Real-World Video Super-Resolution"
+    }
+   ],
+   "total_count": 91157
+  },
+  "bcbp": {
+   "error": null,
+   "fichas": [
+    {
+     "slug": "georgesmith46/bcbp",
+     "estrellas": 65,
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-01",
+     "desc": "Encoding/decoding library for the IATA Bar Coded Boarding Pass"
+    },
+    {
+     "slug": "cluny85/bcbp-parser",
+     "estrellas": 9,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2024-03-13",
+     "desc": "BCBP boarding pass code parser"
+    },
+    {
+     "slug": "ThatDesert/bcbp",
+     "estrellas": 8,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2022-01-26",
+     "desc": "A Python module to help decode IATA-standard boarding passes with barcodes."
+    },
+    {
+     "slug": "mlfunston/node-red-contrib-iata-bcbp",
+     "estrellas": 7,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2018-12-07",
+     "desc": "Node Red nodes to decode and encode IATA Resolution 792 Compliant Boarding Pass Barcodes"
+    },
+    {
+     "slug": "martinmroz/iata_bcbp",
+     "estrellas": 6,
+     "lic_api": "MIT",
+     "pushed_at": "2019-10-28",
+     "desc": "IATA Bar Coded Boarding Pass (BCBP) Parsing Library in Rust"
+    },
+    {
+     "slug": "jandauz/boarding-pass",
+     "estrellas": 5,
+     "lic_api": "MIT",
+     "pushed_at": "2023-10-11",
+     "desc": ""
+    },
+    {
+     "slug": "johny-c/bcbp_parser",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2016-12-03",
+     "desc": "BarCode Boarding Pass parser is a ROS package able to parse scanned boarding passes according to the IATA protocol."
+    },
+    {
+     "slug": "amandeep-oss/BoardingPassScanner",
+     "estrellas": 3,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-28",
+     "desc": "An Android app for scanning boarding passes to view the information encoded in them."
+    },
+    {
+     "slug": "cornjosh/one-boarding",
+     "estrellas": 2,
+     "lic_api": "MIT",
+     "pushed_at": "2025-09-17",
+     "desc": "Beautiful customizable boarding pass generator with real IATA BCBP QR codes. Multilingual support. 美观的可自定义登机牌生成器，支持生成真实的IATA BCBP二维码"
+    },
+    {
+     "slug": "BB-Computerteknikk-AS/BCBPSharp",
+     "estrellas": 2,
+     "lic_api": "MPL-2.0",
+     "pushed_at": "2023-04-28",
+     "desc": "A BCBP parser written in C#"
+    },
+    {
+     "slug": "jqssun/iata-api",
+     "estrellas": 2,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-03-13",
+     "desc": "Python library and API for encoding and decoding IATA Bar Coded Boarding Pass (BCBP) data"
+    },
+    {
+     "slug": "jiegec/decode-bcbp",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-12-23",
+     "desc": "Online BCBP decoder"
+    },
+    {
+     "slug": "ahmethasmerdogan/bcbp",
+     "estrellas": 1,
+     "lic_api": "MIT",
+     "pushed_at": "2026-07-12",
+     "desc": "Zero-dependency Node.js CLI that decodes airline boarding pass barcodes (IATA BCBP format)"
+    },
+    {
+     "slug": "YusukeMeg/bcbp-reader",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2021-08-08",
+     "desc": ""
+    },
+    {
+     "slug": "Didzdy/bcbpubay",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2025-04-04",
+     "desc": ""
+    },
+    {
+     "slug": "xiaoyaozijacky/bcbpm",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2018-10-30",
+     "desc": ""
+    },
+    {
+     "slug": "bcraig83/bcbp-parser",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2017-11-20",
+     "desc": ""
+    },
+    {
+     "slug": "nielstron/BCBPParser",
+     "estrellas": 1,
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-28",
+     "desc": "A Java Library for parsing IATA BCBP codes"
+    },
+    {
+     "slug": "sfomuseum/rs-sfomuseum-bcbp",
+     "estrellas": 1,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2023-04-18",
+     "desc": "SFO Museum-specific WebAssembly (WASM) binary wrapping the martinmroz/iata_bcbp (Rust) crate."
+    },
+    {
+     "slug": "carey-bk/boarding-pass-generator",
+     "estrellas": 1,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-26",
+     "desc": "Bilingual browser-only IATA BCBP boarding pass mockup generator"
+    },
+    {
+     "slug": "jqssun/iata-web",
+     "estrellas": 1,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-03-12",
+     "desc": "A web application for reading and creating IATA Bar Coded Boarding Pass (BCBP) data"
+    },
+    {
+     "slug": "greyllmmoder/python-aztec",
+     "estrellas": 1,
+     "lic_api": "MIT",
+     "pushed_at": "2026-04-09",
+     "desc": "Pure-Python Aztec Code barcode generator — GS1 2027 compliant, IATA BCBP, batch encoding, SVG/PDF/PNG, CLI. Zero deps. ISO 24778."
+    },
+    {
+     "slug": "sfomuseum/www-sfomuseum-boardingpass",
+     "estrellas": 1,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2025-02-25",
+     "desc": "Demonstration website to test WebAssembly binaries from the sfomuseum/rs-rxing-wasm and sfomuseum/go-bcbp-wasm packages to decode and parse boarding p"
+    },
+    {
+     "slug": "KixDrei/Song-Leaf-V3",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-10-24",
+     "desc": "BCBP Songs"
+    },
+    {
+     "slug": "jezreelluke/Song-Leaf-v3",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-10-24",
+     "desc": "BCBP Songs"
+    },
+    {
+     "slug": "BCBPauloCacella/BCBPauloCacella",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2022-04-03",
+     "desc": "Config files for my GitHub profile."
+    },
+    {
+     "slug": "sywung/bcbp",
+     "estrellas": 0,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-09-06",
+     "desc": "輕量級的 ESP32 Arduino 函式庫，專門用於 BLE 通訊，並實作了 按鈕控制二進位協定 (BCBP)。此函式庫負責處理 BLE 堆疊管理（基於 NimBLE）、廣播以及各類數據傳輸（如按鈕事件、數位/類比感測器報告和電池電量）。"
+    },
+    {
+     "slug": "bcbp-maasin/bcbp-maasin-attendance",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-07-20",
+     "desc": "BCBP Attendance"
+    },
+    {
+     "slug": "jezreelluke/Song-Leaf-v2.0",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-10-24",
+     "desc": "BCBP Songs"
+    },
+    {
+     "slug": "Ejyada/bcbp",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2025-03-08",
+     "desc": ""
+    }
+   ],
+   "total_count": 96
+  },
+  "pkpass": {
+   "error": null,
+   "fichas": [
+    {
+     "slug": "tschoffelen/php-pkpass",
+     "estrellas": 985,
+     "lic_api": "MIT",
+     "pushed_at": "2026-01-02",
+     "desc": "💳 PHP class for creating passes for Wallet on iOS."
+    },
+    {
+     "slug": "SeineEloquenz/fosswallet",
+     "estrellas": 489,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-23",
+     "desc": "FOSS .pkpass wallet in Material Design 3"
+    },
+    {
+     "slug": "devartis/passbook",
+     "estrellas": 297,
+     "lic_api": "MIT",
+     "pushed_at": "2023-12-31",
+     "desc": "Python library to create Apple Passbook (.pkpass) files"
+    },
+    {
+     "slug": "frozon/passbook",
+     "estrellas": 231,
+     "lic_api": "MIT",
+     "pushed_at": "2023-01-18",
+     "desc": "Passbook gem let's you create pkpass for passbook iOS 6"
+    },
+    {
+     "slug": "tutu-wallet/passes-android",
+     "estrellas": 197,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-23",
+     "desc": "Open-source pass-handling kernel for the Walt wallet app. PKPASS parsing, signature verification, encrypted storage, and security-critical UI flows. T"
+    },
+    {
+     "slug": "alvinbaena/passkit",
+     "estrellas": 121,
+     "lic_api": "MIT",
+     "pushed_at": "2026-08-19",
+     "desc": "Create Apple Wallet Passes in Go"
+    },
+    {
+     "slug": "pablo-s/passes",
+     "estrellas": 111,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-07-21",
+     "desc": "Manage your digital passes"
+    },
+    {
+     "slug": "tomasmcguinness/dotnet-passbook-validator",
+     "estrellas": 109,
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-22",
+     "desc": "Checks the validity of a PKPASS file by checking it's signature and contents match the Apple specification"
+    },
+    {
+     "slug": "ryantenney/passkit4j",
+     "estrellas": 81,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2022-01-15",
+     "desc": "Java library for generating Apple Passbook (.pkpass) files"
+    },
+    {
+     "slug": "HsiangHo/WWDC-Ticket-Pass",
+     "estrellas": 62,
+     "lic_api": "MIT",
+     "pushed_at": "2021-05-17",
+     "desc": "🥶 WWDC Ticket Pass Generator "
+    },
+    {
+     "slug": "twopointone/applepassgenerator",
+     "estrellas": 54,
+     "lic_api": "MIT",
+     "pushed_at": "2023-06-15",
+     "desc": "Python library to generate passes i.e (.pkpass) files compatible with Apple Wallet "
+    },
+    {
+     "slug": "TranzerDev/PKPassCreator",
+     "estrellas": 46,
+     "lic_api": "MIT",
+     "pushed_at": "2021-11-18",
+     "desc": ""
+    },
+    {
+     "slug": "bkonetzny/pkpass-html-viewer",
+     "estrellas": 36,
+     "lic_api": "MIT",
+     "pushed_at": "2018-10-09",
+     "desc": "A HTML based viewer to view *.pkpass files in your browser."
+    },
+    {
+     "slug": "huttotw/pkpass-go",
+     "estrellas": 30,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2018-08-14",
+     "desc": "A simple way to create Apple Passes utilizing OpenSSL"
+    },
+    {
+     "slug": "maater/TCSH-PKPass",
+     "estrellas": 28,
+     "lic_api": null,
+     "pushed_at": "2012-07-13",
+     "desc": "A tcsh script to generate iOS passes"
+    },
+    {
+     "slug": "Develatio/django-walletpass",
+     "estrellas": 28,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-04-19",
+     "desc": "Django .pkpass build, sign, push for updates, serve and more..."
+    },
+    {
+     "slug": "hiouttime/php-passkit",
+     "estrellas": 27,
+     "lic_api": "MIT",
+     "pushed_at": "2022-08-22",
+     "desc": "💳 一个使用PHP创建Apple钱包凭证的库"
+    },
+    {
+     "slug": "ueman/passkit",
+     "estrellas": 26,
+     "lic_api": null,
+     "pushed_at": "2025-10-06",
+     "desc": "Various Dart & Flutter packages to work with Apple's PassKit"
+    },
+    {
+     "slug": "pcperini-historic/PyPKPass",
+     "estrellas": 22,
+     "lic_api": null,
+     "pushed_at": "2012-10-15",
+     "desc": "A series of Python objects for the construction, management, and serialization of iOS PassKit passes."
+    },
+    {
+     "slug": "armcknight/pkpassgenerator",
+     "estrellas": 22,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-08-08",
+     "desc": "Provides a template for a generic Wallet (née PassKit) pass, and utilities to generate a pass with minimal effort."
+    },
+    {
+     "slug": "NitnelavAH/capacitor-pass-to-wallet",
+     "estrellas": 20,
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-06",
+     "desc": "Allow to add .pkpass files to Apple wallet"
+    },
+    {
+     "slug": "alexandercerutti/hapns",
+     "estrellas": 20,
+     "lic_api": null,
+     "pushed_at": "2025-11-01",
+     "desc": "APNs Notifications happens, ship them delightfully"
+    },
+    {
+     "slug": "olcf/pkpass",
+     "estrellas": 18,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-10",
+     "desc": "PKI based password manager"
+    },
+    {
+     "slug": "Bounceapp/ex_passbook",
+     "estrellas": 15,
+     "lic_api": "MIT",
+     "pushed_at": "2025-04-29",
+     "desc": "Elixir library to create Apple Wallet (.pkpass) files"
+    },
+    {
+     "slug": "oscartrevio/passlet",
+     "estrellas": 15,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-22",
+     "desc": "A unified API for creating Apple Wallet and Google Wallet passes."
+    },
+    {
+     "slug": "jimmya/wallet-kit",
+     "estrellas": 13,
+     "lic_api": null,
+     "pushed_at": "2019-09-13",
+     "desc": "Generate Apple Wallet passes (.pkpass) using Swift."
+    },
+    {
+     "slug": "jacmGlobant/pkpass-generator",
+     "estrellas": 13,
+     "lic_api": null,
+     "pushed_at": "2023-11-07",
+     "desc": "Project to create a pass file formatted for apple-wallet"
+    },
+    {
+     "slug": "fmanso/android-pkpass-viewer",
+     "estrellas": 11,
+     "lic_api": "MIT",
+     "pushed_at": "2014-06-24",
+     "desc": "A viewer of pkpass file format."
+    },
+    {
+     "slug": "DavidNeurieder/LibreCrate",
+     "estrellas": 11,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Offline document vault. Keep PDFs, ebooks, pkpass files, comic archives, document images, and personal notes safe, viewable, organized, and searchable"
+    },
+    {
+     "slug": "edutap-eu/edutap.wallet_apple",
+     "estrellas": 9,
+     "lic_api": "EUPL-1.2",
+     "pushed_at": "2026-12-11",
+     "desc": "Python API to interact with the Apple Wallet "
+    }
+   ],
+   "total_count": 256
+  },
+  "emrtd": {
+   "error": null,
+   "fichas": [
+    {
+     "slug": "ZeroPass/dmrtd",
+     "estrellas": 98,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2025-07-22",
+     "desc": "Dart library for reading Biometric Passport"
+    },
+    {
+     "slug": "zkpassport/circuits",
+     "estrellas": 97,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-17",
+     "desc": "ZKPassport circuits for generating passport and national ID zero-knowledge identity proofs"
+    },
+    {
+     "slug": "ZeroPass/pymrtd",
+     "estrellas": 24,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-02-12",
+     "desc": "Python implementation of ICAO 9303 biometric passport standard"
+    },
+    {
+     "slug": "Fethbita/eMRTD_face_access",
+     "estrellas": 22,
+     "lic_api": "MIT",
+     "pushed_at": "2022-05-02",
+     "desc": "Biometric (Facial) Access Control System Using eMRTD"
+    },
+    {
+     "slug": "aveao/passauf",
+     "estrellas": 21,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-25",
+     "desc": "eMRTD (ePassport) reader tool in Rust"
+    },
+    {
+     "slug": "mgdx/Sceau",
+     "estrellas": 16,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-28",
+     "desc": "Open-source Android app that reads and verifies the NFC chip of ID cards and passports (ICAO 9303), fully offline."
+    },
+    {
+     "slug": "ICAO-TRIP-ISO-WG3/39794-5-AP",
+     "estrellas": 12,
+     "lic_api": null,
+     "pushed_at": "2024-10-11",
+     "desc": "39794-5 Application Profile for eMRTDs"
+    },
+    {
+     "slug": "VANsMAN-BBS/Proxmark3-GUI-NEW",
+     "estrellas": 12,
+     "lic_api": "LGPL-2.1",
+     "pushed_at": "2026-11-22",
+     "desc": "A Qt 5 desktop GUI for Proxmark3, maintaining compatibility with the Iceman/RRG client. Features MIFARE, NTAG, Amiibo, LF and eMRTD tools, with a focu"
+    },
+    {
+     "slug": "Fethbita/emrtd",
+     "estrellas": 7,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2024-10-27",
+     "desc": "Rust eMRTD"
+    },
+    {
+     "slug": "li0ard/tsemrtd",
+     "estrellas": 7,
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-28",
+     "desc": "simple library for eMRTD. supports browsers, node, bun and more!"
+    },
+    {
+     "slug": "masadchattha/IDVKit",
+     "estrellas": 7,
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-15",
+     "desc": "Open-source identity verification for iOS.  Passport NFC (eMRTD) + MRZ scan + face match + liveness, 100% on-device. No API keys, no server, nothing l"
+    },
+    {
+     "slug": "filipsedivy/emrtd-flipperzero",
+     "estrellas": 6,
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-24",
+     "desc": "🪪 Electronic document reader for Flipper Zero"
+    },
+    {
+     "slug": "acs-unitartucs/idcard_face_match",
+     "estrellas": 5,
+     "lic_api": "MIT",
+     "pushed_at": "2024-07-25",
+     "desc": "Biometric facial verification using authentic ID card (eMRTD) facial image"
+    },
+    {
+     "slug": "daniqed/flipper-identity",
+     "estrellas": 5,
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-11",
+     "desc": "Read eIDs and ePassports with Flipper Zero: PACE/BAC, pixel-art photo, CSCA chain verification and national anthems"
+    },
+    {
+     "slug": "Eginn-33/csca-masterlist-tools",
+     "estrellas": 5,
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-18",
+     "desc": "Parse an ICAO/BSI CSCA Master List (.ml) and export every Country Signing CA certificate — PEM bundle, TSV manifest, with an OpenSSL fallback for the "
+    },
+    {
+     "slug": "gmrtd/gmrtd-ios",
+     "estrellas": 4,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-28",
+     "desc": "Official Swift Package for GMRTD, providing a native iOS SDK for reading and verifying ICAO 9303 electronic travel documents."
+    },
+    {
+     "slug": "wearekesk/identity-crates",
+     "estrellas": 3,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-11-29",
+     "desc": "Pure-Rust crates for reading & verifying identity documents: eMRTD/ePassport (ICAO 9303), MRZ, AAMVA driver licenses, Aadhaar offline e-KYC, and Incom"
+    },
+    {
+     "slug": "li0ard/vds",
+     "estrellas": 3,
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-28",
+     "desc": "simple library for ICAO Visible Digital Seals (VDS). supports browsers, node, bun and more!"
+    },
+    {
+     "slug": "spallaro/nMRTD",
+     "estrellas": 3,
+     "lic_api": "LGPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": ".NET 6/8/10 and .NET Framework 4.6.2/4.7.2 port of JMRTD for reading ICAO 9303 electronic travel documents (ePassports, eID cards) with contactless PC"
+    },
+    {
+     "slug": "OVD-Kinegram-AG/emrtd-connector-sdk-android",
+     "estrellas": 2,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-03",
+     "desc": "eMRTD Connector SDK Android"
+    },
+    {
+     "slug": "chamnan/emrtd-dotnet",
+     "estrellas": 2,
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-19",
+     "desc": "Read ICAO 9303 ePassports and eID cards in .NET: MRZ OCR, PACE/BAC over NFC (PC/SC), Passive Authentication"
+    },
+    {
+     "slug": "juncaffe/android-emrtd-reader",
+     "estrellas": 2,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-06-29",
+     "desc": "NFC-based ICAO 9303 eMRTD (e-passport) reader for Android supports BAC, PACE, Chip Authentication, Passive Authentication."
+    },
+    {
+     "slug": "slimani-dev/eid-nfc-bridge",
+     "estrellas": 2,
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-08",
+     "desc": "Local HTTP bridge for reading ICAO 9303 eMRTD biometric ID cards over a USB NFC reader. No data is ever stored."
+    },
+    {
+     "slug": "ismoilovdevml/chipid",
+     "estrellas": 2,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-06",
+     "desc": "Read and verify passport / ID card chips (ICAO 9303 eMRTD) on Android. PACE, BAC, Passive, Active and Chip Authentication. Fully offline."
+    },
+    {
+     "slug": "MrAdkhambek/Reader",
+     "estrellas": 2,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-10-02",
+     "desc": "Android libraries in plain Java: read EMV bank cards and ICAO 9303 passports/ID cards over NFC, and scan QR codes with CameraX. Three independent arti"
+    },
+    {
+     "slug": "Eginn-33/epassport-web",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2026-11-14",
+     "desc": "Product, support and privacy site for ICAO ePassport Inspector — an iOS app for on-device ICAO 9303 electronic passport chip verification."
+    },
+    {
+     "slug": "hddotdev/passport-emu",
+     "estrellas": 2,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Android app that emulates an eMRTD (e-passport / ID card chip) over NFC host card emulation, to test document readers and verification software withou"
+    },
+    {
+     "slug": "IDreader/pr22-dotnet",
+     "estrellas": 2,
+     "lic_api": "MIT",
+     "pushed_at": "2026-08-03",
+     "desc": ".NET interface for the Passport Reader system"
+    },
+    {
+     "slug": "IDreader/pr22-cpp",
+     "estrellas": 2,
+     "lic_api": "MIT",
+     "pushed_at": "2026-08-03",
+     "desc": "C++ interface for the Passport Reader system"
+    },
+    {
+     "slug": "strexp/card42",
+     "estrellas": 1,
+     "lic_api": "LGPL-2.1",
+     "pushed_at": "2026-12-04",
+     "desc": "EMV + eMRTD implementation"
+    }
+   ],
+   "total_count": 92
+  }
+ }
+}

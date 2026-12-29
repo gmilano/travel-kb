@@ -1,0 +1,352 @@
+{
+ "regla_de_etiquetado": "ver docstring; la frontera de `pkpass` se declara ANTES de aplicarla",
+ "ya_en_la_kb": 1863,
+ "por_aguja": {
+  "availability": {
+   "devueltos": 30,
+   "total_count": 249204,
+   "positivos": [],
+   "n_positivos": 0,
+   "adyacentes": [],
+   "dificiles": [
+    "hashicorp/consul",
+    "cockroachdb/cockroach",
+    "thanos-io/thanos"
+   ],
+   "n_dificiles": 3,
+   "nuevos_para_la_kb": [],
+   "n_nuevos": 0,
+   "precision": 0.0
+  },
+  "inventory distribution": {
+   "devueltos": 30,
+   "total_count": 568,
+   "positivos": [],
+   "n_positivos": 0,
+   "adyacentes": [],
+   "dificiles": [
+    "elle-Bee/ScaleSync",
+    "RadmanBZ/erp-inventory-platform",
+    "repository-preservation/lcmap-landsat",
+    "xavierpjb/disasterAid"
+   ],
+   "n_dificiles": 4,
+   "nuevos_para_la_kb": [],
+   "n_nuevos": 0,
+   "precision": 0.0
+  },
+  "credential": {
+   "devueltos": 30,
+   "total_count": 29363,
+   "positivos": [],
+   "n_positivos": 0,
+   "adyacentes": [
+    "WeBankBlockchain/WeIdentity"
+   ],
+   "dificiles": [
+    "git-ecosystem/git-credential-manager",
+    "WeBankBlockchain/WeIdentity",
+    "docker/docker-credential-helpers"
+   ],
+   "n_dificiles": 3,
+   "nuevos_para_la_kb": [],
+   "n_nuevos": 0,
+   "precision": 0.0
+  },
+  "wallet": {
+   "devueltos": 30,
+   "total_count": 213621,
+   "positivos": [],
+   "n_positivos": 0,
+   "adyacentes": [
+    "Mak5er/AirCard",
+    "Mak5er/AirCard-iOS"
+   ],
+   "dificiles": [
+    "Mak5er/AirCard",
+    "Mak5er/AirCard-iOS",
+    "trustwallet/wallet-core"
+   ],
+   "n_dificiles": 3,
+   "nuevos_para_la_kb": [],
+   "n_nuevos": 0,
+   "precision": 0.0
+  },
+  "ledger": {
+   "devueltos": 30,
+   "total_count": 114630,
+   "positivos": [],
+   "n_positivos": 0,
+   "adyacentes": [
+    "formancehq/ledger",
+    "ledger/ledger"
+   ],
+   "dificiles": [
+    "ledger/ledger",
+    "formancehq/ledger",
+    "hledgerorg/hledger",
+    "beancount/fava"
+   ],
+   "n_dificiles": 4,
+   "nuevos_para_la_kb": [],
+   "n_nuevos": 0,
+   "precision": 0.0
+  },
+  "refund": {
+   "devueltos": 30,
+   "total_count": 17568,
+   "positivos": [],
+   "n_positivos": 0,
+   "adyacentes": [
+    "circlefin/refund-protocol",
+    "Sylius/RefundPlugin"
+   ],
+   "dificiles": [
+    "circlefin/refund-protocol",
+    "Sylius/RefundPlugin",
+    "chantelle-lingerie/sales",
+    "argus-sight/refund-swatter-lite"
+   ],
+   "n_dificiles": 4,
+   "nuevos_para_la_kb": [],
+   "n_nuevos": 0,
+   "precision": 0.0
+  },
+  "tile": {
+   "devueltos": 30,
+   "total_count": 87585,
+   "positivos": [],
+   "n_positivos": 0,
+   "adyacentes": [
+    "maplibre/maplibre-gl-js",
+    "mapbox/mapbox-gl-js",
+    "maplibre/martin",
+    "tidwall/tile38"
+   ],
+   "dificiles": [
+    "maplibre/maplibre-gl-js",
+    "mapbox/mapbox-gl-js",
+    "maplibre/martin",
+    "tidwall/tile38",
+    "mapeditor/tiled"
+   ],
+   "n_dificiles": 5,
+   "nuevos_para_la_kb": [],
+   "n_nuevos": 0,
+   "precision": 0.0
+  },
+  "spatial": {
+   "devueltos": 30,
+   "total_count": 91157,
+   "positivos": [],
+   "n_positivos": 0,
+   "adyacentes": [
+    "gboeing/osmnx",
+    "geopandas/geopandas",
+    "postgis/postgis",
+    "google/s2geometry",
+    "mapbox/geojson.io"
+   ],
+   "dificiles": [
+    "gboeing/osmnx",
+    "geopandas/geopandas",
+    "postgis/postgis",
+    "google/s2geometry",
+    "mapbox/geojson.io",
+    "SciTools/cartopy",
+    "pysal/pysal"
+   ],
+   "n_dificiles": 7,
+   "nuevos_para_la_kb": [],
+   "n_nuevos": 0,
+   "precision": 0.0
+  },
+  "bcbp": {
+   "devueltos": 30,
+   "total_count": 96,
+   "positivos": [
+    "georgesmith46/bcbp",
+    "cluny85/bcbp-parser",
+    "ThatDesert/bcbp",
+    "mlfunston/node-red-contrib-iata-bcbp",
+    "martinmroz/iata_bcbp",
+    "jandauz/boarding-pass",
+    "johny-c/bcbp_parser",
+    "amandeep-oss/BoardingPassScanner",
+    "cornjosh/one-boarding",
+    "BB-Computerteknikk-AS/BCBPSharp",
+    "jqssun/iata-api",
+    "jiegec/decode-bcbp",
+    "ahmethasmerdogan/bcbp",
+    "YusukeMeg/bcbp-reader",
+    "bcraig83/bcbp-parser",
+    "nielstron/BCBPParser",
+    "sfomuseum/rs-sfomuseum-bcbp",
+    "carey-bk/boarding-pass-generator",
+    "jqssun/iata-web",
+    "greyllmmoder/python-aztec",
+    "sfomuseum/www-sfomuseum-boardingpass"
+   ],
+   "n_positivos": 21,
+   "adyacentes": [],
+   "dificiles": [
+    "KixDrei/Song-Leaf-V3",
+    "jezreelluke/Song-Leaf-v3",
+    "jezreelluke/Song-Leaf-v2.0",
+    "sywung/bcbp",
+    "bcbp-maasin/bcbp-maasin-attendance",
+    "BCBPauloCacella/BCBPauloCacella"
+   ],
+   "n_dificiles": 6,
+   "nuevos_para_la_kb": [
+    "ThatDesert/bcbp",
+    "mlfunston/node-red-contrib-iata-bcbp",
+    "johny-c/bcbp_parser",
+    "amandeep-oss/BoardingPassScanner",
+    "cornjosh/one-boarding",
+    "jqssun/iata-api",
+    "jiegec/decode-bcbp",
+    "ahmethasmerdogan/bcbp",
+    "YusukeMeg/bcbp-reader",
+    "bcraig83/bcbp-parser",
+    "sfomuseum/rs-sfomuseum-bcbp",
+    "carey-bk/boarding-pass-generator",
+    "jqssun/iata-web",
+    "greyllmmoder/python-aztec",
+    "sfomuseum/www-sfomuseum-boardingpass"
+   ],
+   "n_nuevos": 15,
+   "precision": 0.7
+  },
+  "pkpass": {
+   "devueltos": 30,
+   "total_count": 256,
+   "positivos": [
+    "tschoffelen/php-pkpass",
+    "SeineEloquenz/fosswallet",
+    "devartis/passbook",
+    "frozon/passbook",
+    "tutu-wallet/passes-android",
+    "alvinbaena/passkit",
+    "pablo-s/passes",
+    "tomasmcguinness/dotnet-passbook-validator",
+    "ryantenney/passkit4j",
+    "HsiangHo/WWDC-Ticket-Pass",
+    "twopointone/applepassgenerator",
+    "TranzerDev/PKPassCreator",
+    "bkonetzny/pkpass-html-viewer",
+    "huttotw/pkpass-go",
+    "maater/TCSH-PKPass",
+    "Develatio/django-walletpass",
+    "hiouttime/php-passkit",
+    "ueman/passkit",
+    "pcperini-historic/PyPKPass",
+    "armcknight/pkpassgenerator",
+    "NitnelavAH/capacitor-pass-to-wallet",
+    "Bounceapp/ex_passbook",
+    "oscartrevio/passlet",
+    "jimmya/wallet-kit",
+    "jacmGlobant/pkpass-generator",
+    "fmanso/android-pkpass-viewer",
+    "edutap-eu/edutap.wallet_apple"
+   ],
+   "n_positivos": 27,
+   "adyacentes": [],
+   "dificiles": [
+    "olcf/pkpass",
+    "alexandercerutti/hapns",
+    "DavidNeurieder/LibreCrate"
+   ],
+   "n_dificiles": 3,
+   "nuevos_para_la_kb": [
+    "tschoffelen/php-pkpass",
+    "SeineEloquenz/fosswallet",
+    "devartis/passbook",
+    "frozon/passbook",
+    "tutu-wallet/passes-android",
+    "alvinbaena/passkit",
+    "pablo-s/passes",
+    "tomasmcguinness/dotnet-passbook-validator",
+    "ryantenney/passkit4j",
+    "HsiangHo/WWDC-Ticket-Pass",
+    "twopointone/applepassgenerator",
+    "TranzerDev/PKPassCreator",
+    "bkonetzny/pkpass-html-viewer",
+    "huttotw/pkpass-go",
+    "maater/TCSH-PKPass",
+    "Develatio/django-walletpass",
+    "hiouttime/php-passkit",
+    "ueman/passkit",
+    "pcperini-historic/PyPKPass",
+    "armcknight/pkpassgenerator",
+    "NitnelavAH/capacitor-pass-to-wallet",
+    "Bounceapp/ex_passbook",
+    "oscartrevio/passlet",
+    "jimmya/wallet-kit",
+    "jacmGlobant/pkpass-generator",
+    "fmanso/android-pkpass-viewer",
+    "edutap-eu/edutap.wallet_apple"
+   ],
+   "n_nuevos": 27,
+   "precision": 0.9
+  },
+  "emrtd": {
+   "devueltos": 30,
+   "total_count": 92,
+   "positivos": [
+    "ZeroPass/dmrtd",
+    "zkpassport/circuits",
+    "ZeroPass/pymrtd",
+    "Fethbita/eMRTD_face_access",
+    "aveao/passauf",
+    "mgdx/Sceau",
+    "ICAO-TRIP-ISO-WG3/39794-5-AP",
+    "Fethbita/emrtd",
+    "li0ard/tsemrtd",
+    "masadchattha/IDVKit",
+    "filipsedivy/emrtd-flipperzero",
+    "acs-unitartucs/idcard_face_match",
+    "daniqed/flipper-identity",
+    "Eginn-33/csca-masterlist-tools",
+    "gmrtd/gmrtd-ios",
+    "wearekesk/identity-crates",
+    "li0ard/vds",
+    "spallaro/nMRTD",
+    "OVD-Kinegram-AG/emrtd-connector-sdk-android",
+    "chamnan/emrtd-dotnet",
+    "juncaffe/android-emrtd-reader",
+    "slimani-dev/eid-nfc-bridge",
+    "ismoilovdevml/chipid",
+    "MrAdkhambek/Reader",
+    "Eginn-33/epassport-web",
+    "hddotdev/passport-emu"
+   ],
+   "n_positivos": 26,
+   "adyacentes": [],
+   "dificiles": [
+    "VANsMAN-BBS/Proxmark3-GUI-NEW",
+    "strexp/card42"
+   ],
+   "n_dificiles": 2,
+   "nuevos_para_la_kb": [
+    "Fethbita/eMRTD_face_access",
+    "ICAO-TRIP-ISO-WG3/39794-5-AP",
+    "Fethbita/emrtd",
+    "li0ard/tsemrtd",
+    "filipsedivy/emrtd-flipperzero",
+    "acs-unitartucs/idcard_face_match",
+    "daniqed/flipper-identity",
+    "spallaro/nMRTD",
+    "OVD-Kinegram-AG/emrtd-connector-sdk-android",
+    "chamnan/emrtd-dotnet",
+    "juncaffe/android-emrtd-reader",
+    "slimani-dev/eid-nfc-bridge",
+    "MrAdkhambek/Reader",
+    "Eginn-33/epassport-web"
+   ],
+   "n_nuevos": 14,
+   "precision": 0.8667
+  }
+ },
+ "positivos_declarados_total": 74
+}

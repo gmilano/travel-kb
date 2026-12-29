@@ -14,6 +14,77 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 112: 🥇🥇🥇 **el vocabulario de admisión no trae nada: un término FILTRA y sólo una aguja TRAE, y el estrato que llevaba seis pasadas dentro del filtro estaba entero sin ver**
+
+**Serie de ruido #52**. Agujas-palabra: `availability` `inventory distribution` `credential` `wallet` `ledger`
+`refund` `tile` `spatial` (**8**, desnudas, 30 fichas cada una = **240 fichas etiquetadas a mano**). Agujas de
+documento: `bcbp` `pkpass` `emrtd` (**3**, 90 fichas más).
+
+🥇🥇🥇 **EL HALLAZGO, Y ESTABA A LA VISTA DESDE LA PASADA 106.** El término `pkpass` lleva **seis pasadas**
+dentro del vocabulario de `capa_de()` (capa `documento`) y había producido **cero** filas. Sondeado como
+aguja devuelve **27 positivos de dominio de 30 fichas (90,0 %) y LOS 27 SON NUEVOS**: el contenedor
+`.pkpass` —donde el viajero lleva encima la tarjeta de embarque— **nunca se había mirado**. 🔑 **Un término
+del vocabulario FILTRA lo que ya se trajo; no TRAE nada. Sólo una aguja trae.** ⇒ `Patrón 180`.
+
+🥇🥇🥇 **LA HIPÓTESIS DE LA LONGITUD, REFUTADA EN LA DIRECCIÓN CONTRARIA.** La nominación 3 escribió antes de
+sondear que *«la precisión correlaciona con la LONGITUD del término, no con la capa»*. Medido: **8 de 8
+términos-palabra tienen precisión 0,0 % — 240 fichas, CERO de viaje** (`112-P3a` **REFUTADA**, la cota era
+≤ 2 de 8; la tasa base de las siglas era 8 de 14). `wallet` devuelve carteras de criptomoneda, `availability`
+alta disponibilidad de bases de datos, `credential` gestores de contraseñas, `tile` **gestores de ventanas en
+mosaico**. 🔑 **No es la longitud: es que `mrz`, `visa`, `bcbp`, `pkpass` y `emrtd` NOMBRAN EL OBJETO y
+`availability`, `refund` o `ledger` nombran una FUNCIÓN — y la función la posee el software general.**
+
+🥇🥇 **LA PODA EJECUTADA, Y EL 3 % QUE NO ES UN 3 %.** `Patrón 177` se ejecuta: **242 → 114** admisiones sobre
+las 420 con **coste 0** en recuperación (`112-P1a` **ACIERTO**) y pérdida de **3,18 %** en
+`repos/foundations.md` (`112-P1c` **ACIERTO**). 🔴 **Pero 6 de las 7 filas perdidas llevan la sigla en su
+acepción del VERTICAL:** `ota` es **OpenTravel Alliance** (dos filas), `otp` es **OpenTripPlanner**, `gds` es
+**Global Distribution System** (dos filas, una de 3.510★) y `crs` es el **código de estación de National
+Rail**. ⇒ `Patrón 181`: **la precisión es propiedad del término Y DEL CORPUS**, así que la poda vale para
+ADMITIR y no para RETENER.
+
+🥇 **MI PROPIA HIPÓTESIS, MUERTA, Y DOS DE TRES VALIDACIONES CONTAMINADAS POR MI PROPIO SOBRE.** `112-P2c`
+proponía partir `Patrón 171`: que una receta sí generaliza *dentro* de su estrato. Medido sobre la **única**
+aguja tercera limpia (`pkpass`): **FN 1,0000 — no recupera ni uno de los 27**. `bcbp` (0,0952) y `emrtd`
+(0,1538) **parecían confirmarla y están contaminadas**: sellé sus nombres DENTRO de los 6 términos de la
+receta y además las nombré como agujas terceras candidatas. **Lo imprimió una comprobación escrita en
+código, no una relectura.** ⇒ `Patrón 171` queda **reforzado**.
+
+**26 FILAS NUEVAS, TODAS CON LA CONCESIÓN LEÍDA DEL FICHERO** (22 nombres × 2 ramas = 44 rutas por repo),
+en `repos/foundations.md` y `verticals/solutions.md`: **17 MIT · 5 Apache-2.0 · 4 GPL-3.0 · 1 AGPL-3.0 ·
+1 MPL-2.0 · 1 EUPL-1.2 · 2 sin concesión en 44 rutas.** Lo más usable: `tschoffelen/php-pkpass` (MIT, 985★),
+`tutu-wallet/passes-android` (Apache-2.0, 197★, **verifica la firma del pase**),
+`tomasmcguinness/dotnet-passbook-validator` (MIT, 109★) y `georgesmith46/bcbp` (MIT, 65★).
+
+🔴 **DOS TRAMPAS DE NOMBRE DE FICHERO COBRADAS OTRA VEZ** (`111-D9`): `ThatDesert/bcbp` ships **`LICENCE`**
+(británica) y `pablo-s/passes` ships **`COPYING`**. Un barrido de cuatro nombres habría publicado las dos como
+*sin concesión*. **Y una concesión DOBLE que ningún canal ve entera:** `wearekesk/identity-crates` publica
+`LICENSE-MIT` **y** `LICENSE-APACHE` con 200 las dos — mi lector dijo MIT, la API dijo Apache-2.0, **los dos
+informaron media concesión y la verdad es más permisiva que ambas**. ⇒ `Patrón 182`.
+
+**SIETE DEFECTOS, LOS SIETE MÍOS, Y LOS DOS ÚLTIMOS LOS CERRÓ LA PUERTA:** `112-D1` **la 111 publicó el mismo denominador dos veces desde dos
+caminos de código** (243 contra 242) y re-derivado son **242 filas / 241 slugs distintos / 1 slug duplicado**,
+con `trilomix/GDS3D` admitido por el camino flojo y rechazado por `capa_de()` · `112-D2` 🥇 **la frontera de
+palabra que `102-D1` introdujo para matar la subcadena también mata el PLURAL**: `passport` no casa
+`passports`, y por eso `konstantint/PassportEye` es el único falso negativo de vocabulario de los 38 —
+**13 de 420 y 6 de 897 filas sólo casan en plural, y todos los controles son en singular** · `112-D3` el
+lector de concesiones **para en el primer fichero** y publica media disyunción · `112-D4` **mi sobre contaminó
+2 de 3 agujas terceras** · `112-D5` 🥇 **`112-P4a` acertó con un criterio que casi no podía fallar**: `git
+log -S` sobre un numeral desnudo da **373 de 373 (100 %)**, pero **sólo 49 (13,1 %) tienen un origen
+inequívoco**. 🔑 **La obligación 139 que esta pasada estrena NO basta: un margen puede ser enorme y el
+OPERADOR seguir siendo incapaz de devolver el valor que falsa.**
+
+🔴 **Y LOS DOS QUE CERRÓ LA PUERTA:** `112-D6` **el instrumento de la serie de ruido, corrido DESPUÉS del
+contenido, leyó su propia publicación** y propuso un id de más —el correcto es **#52** = max(51, 51) + 1, y
+el 51 sólo existe ANTES de escribir—; `112-D7` escribí la referencia cruzada del id **en negrita**, que es la
+forma reservada a la publicación, **en el mismo párrafo que declaraba que no lo era**. 🔑 **Y al redactar ese
+defecto, citar la forma prohibida la reprodujo y volvió a cerrar el commit: una puerta que valida por `grep`
+no distingue una mención de un uso.**
+
+**CANAL OBLIGADO, Y LA PRIMERA VEZ QUE ESTA KB NO SE LO COBRA:** las 4 regionales **0 repositorios (13.ª
+consecutiva)**, las 4 globales **0 NUEVOS (6.ª consecutiva)** — **6 candidatos vivos, los 6 ya en la KB, 0
+fantasmas**. 🔴 **Las dos predicciones se sellaron NO PUNTUABLES por la obligación 139 (margen 0): doce y
+cinco pasadas cobrándose un acierto cuya cota era exactamente su tasa base.**
+
 ## 2026-12-29 — pasada 111: 🥇🥇🥇 **el filtro que gobierna la admisión de esta KB dice que sí al 57,9 % de un corpus que no es de viaje, y la rama que once pasadas afinaron admite 1 ficha de 420**
 
 **Serie de ruido #51** (publicación canónica). Agujas: `otp` `h3` `crs` `rms` `ota` `pms` `gds` `visa` `bsp` `dtc` `mrz` `sca` `pci`

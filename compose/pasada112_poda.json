@@ -1,0 +1,87 @@
+{
+ "poda": [
+  "bsp",
+  "crs",
+  "dtc",
+  "gds",
+  "ota",
+  "otp",
+  "rms",
+  "sca"
+ ],
+ "terminos": {
+  "antes": 128,
+  "despues": 120
+ },
+ "quitados_por_capa": {
+  "ruteo": [
+   "otp"
+  ],
+  "documento": [
+   "dtc"
+  ],
+  "pago": [
+   "sca",
+   "bsp"
+  ],
+  "pms_ota_gds": [
+   "ota",
+   "gds",
+   "crs",
+   "rms"
+  ]
+ },
+ "controles": {
+  "CONTROL_POS_antes": 5,
+  "CONTROL_POS_despues": 5,
+  "negativos_antes": 3,
+  "fixture_poda": {
+   "ficha": "acme/ota-firmware-updater",
+   "capa_antes": "pms_ota_gds",
+   "capa_despues": null
+  }
+ },
+ "denominadores_rederivados": {
+  "fichas": 420,
+  "positivos_420": 40,
+  "POS16": 16,
+  "foundations_filas": 897
+ },
+ "conflicto_242_243": {
+  "artefacto_etiquetas_capa_admite": 243,
+  "artefacto_capa_termino_admite_antes": 242,
+  "re_derivado_aqui": 242,
+  "filas_con_campo_capa_escrito_por_la_111": 243
+ },
+ "112-P1a": {
+  "admite_antes": 242,
+  "admite_despues": 114,
+  "cota": 120,
+  "tp_antes": 38,
+  "tp_despues": 38,
+  "veredicto": "ACIERTO"
+ },
+ "112-P1b": {
+  "controles": "5/5",
+  "dominio16_antes": 9,
+  "dominio16_despues": 9,
+  "puntuable": false,
+  "motivo": "obligacion 139: margen 0, es REPLICACION del contrafactual de la 111"
+ },
+ "112-P1c": {
+  "foundations_admite_antes": 220,
+  "foundations_admite_despues": 213,
+  "perdidas": [
+   "OpenTravel/opentravel-specifications",
+   "QF-CRS/catenary-lab",
+   "adamf/jetway",
+   "fasteroute/national-rail-stations",
+   "odileeds/OTP4GB",
+   "punitarani/fli",
+   "shokki-technologies/protobuf-ota"
+  ],
+  "fraccion_perdida": 0.031818181818181815,
+  "cota": 0.1,
+  "veredicto": "ACIERTO"
+ }
+}

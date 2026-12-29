@@ -1,0 +1,365 @@
+{
+ "repos": [
+  {
+   "slug": "georgesmith46/bcbp",
+   "aguja": "bcbp",
+   "estrellas": 65,
+   "lic_api": "MIT",
+   "pushed_at": "2026-09-01",
+   "desc": "Encoding/decoding library for the IATA Bar Coded Boarding Pass",
+   "nuevo": false
+  },
+  {
+   "slug": "cluny85/bcbp-parser",
+   "aguja": "bcbp",
+   "estrellas": 9,
+   "lic_api": "Apache-2.0",
+   "pushed_at": "2024-03-13",
+   "desc": "BCBP boarding pass code parser",
+   "nuevo": false
+  },
+  {
+   "slug": "martinmroz/iata_bcbp",
+   "aguja": "bcbp",
+   "estrellas": 6,
+   "lic_api": "MIT",
+   "pushed_at": "2019-10-28",
+   "desc": "IATA Bar Coded Boarding Pass (BCBP) Parsing Library in Rust",
+   "nuevo": false
+  },
+  {
+   "slug": "nielstron/BCBPParser",
+   "aguja": "bcbp",
+   "estrellas": 1,
+   "lic_api": "MIT",
+   "pushed_at": "2026-09-28",
+   "desc": "A Java Library for parsing IATA BCBP codes",
+   "nuevo": false
+  },
+  {
+   "slug": "amandeep-oss/BoardingPassScanner",
+   "aguja": "bcbp",
+   "estrellas": 3,
+   "lic_api": "Apache-2.0",
+   "pushed_at": "2026-12-28",
+   "desc": "An Android app for scanning boarding passes to view the information encoded in them.",
+   "nuevo": true
+  },
+  {
+   "slug": "ahmethasmerdogan/bcbp",
+   "aguja": "bcbp",
+   "estrellas": 1,
+   "lic_api": "MIT",
+   "pushed_at": "2026-07-12",
+   "desc": "Zero-dependency Node.js CLI that decodes airline boarding pass barcodes (IATA BCBP format)",
+   "nuevo": true
+  },
+  {
+   "slug": "BB-Computerteknikk-AS/BCBPSharp",
+   "aguja": "bcbp",
+   "estrellas": 2,
+   "lic_api": "MPL-2.0",
+   "pushed_at": "2023-04-28",
+   "desc": "A BCBP parser written in C#",
+   "nuevo": false
+  },
+  {
+   "slug": "jqssun/iata-api",
+   "aguja": "bcbp",
+   "estrellas": 2,
+   "lic_api": "AGPL-3.0",
+   "pushed_at": "2026-03-13",
+   "desc": "Python library and API for encoding and decoding IATA Bar Coded Boarding Pass (BCBP) data",
+   "nuevo": true
+  },
+  {
+   "slug": "ThatDesert/bcbp",
+   "aguja": "bcbp",
+   "estrellas": 8,
+   "lic_api": "GPL-3.0",
+   "pushed_at": "2022-01-26",
+   "desc": "A Python module to help decode IATA-standard boarding passes with barcodes.",
+   "nuevo": true
+  },
+  {
+   "slug": "mlfunston/node-red-contrib-iata-bcbp",
+   "aguja": "bcbp",
+   "estrellas": 7,
+   "lic_api": "GPL-3.0",
+   "pushed_at": "2018-12-07",
+   "desc": "Node Red nodes to decode and encode IATA Resolution 792 Compliant Boarding Pass Barcodes",
+   "nuevo": true
+  },
+  {
+   "slug": "cornjosh/one-boarding",
+   "aguja": "bcbp",
+   "estrellas": 2,
+   "lic_api": "MIT",
+   "pushed_at": "2025-09-17",
+   "desc": "Beautiful customizable boarding pass generator with real IATA BCBP QR codes. Multilingual support. 美观的可自定义登机牌生成器，支持生成真实的IATA BCBP二维码",
+   "nuevo": true
+  },
+  {
+   "slug": "greyllmmoder/python-aztec",
+   "aguja": "bcbp",
+   "estrellas": 1,
+   "lic_api": "MIT",
+   "pushed_at": "2026-04-09",
+   "desc": "Pure-Python Aztec Code barcode generator — GS1 2027 compliant, IATA BCBP, batch encoding, SVG/PDF/PNG, CLI. Zero deps. ISO 24778.",
+   "nuevo": true
+  },
+  {
+   "slug": "zkpassport/circuits",
+   "aguja": "emrtd",
+   "estrellas": 97,
+   "lic_api": "Apache-2.0",
+   "pushed_at": "2026-12-17",
+   "desc": "ZKPassport circuits for generating passport and national ID zero-knowledge identity proofs",
+   "nuevo": false
+  },
+  {
+   "slug": "aveao/passauf",
+   "aguja": "emrtd",
+   "estrellas": 21,
+   "lic_api": "MIT",
+   "pushed_at": "2026-12-25",
+   "desc": "eMRTD (ePassport) reader tool in Rust",
+   "nuevo": false
+  },
+  {
+   "slug": "li0ard/tsemrtd",
+   "aguja": "emrtd",
+   "estrellas": 7,
+   "lic_api": "MIT",
+   "pushed_at": "2026-09-28",
+   "desc": "simple library for eMRTD. supports browsers, node, bun and more!",
+   "nuevo": true
+  },
+  {
+   "slug": "masadchattha/IDVKit",
+   "aguja": "emrtd",
+   "estrellas": 7,
+   "lic_api": "MIT",
+   "pushed_at": "2026-10-15",
+   "desc": "Open-source identity verification for iOS.  Passport NFC (eMRTD) + MRZ scan + face match + liveness, 100% on-device. No API keys, no server, nothing l",
+   "nuevo": false
+  },
+  {
+   "slug": "gmrtd/gmrtd-ios",
+   "aguja": "emrtd",
+   "estrellas": 4,
+   "lic_api": "MIT",
+   "pushed_at": "2026-12-28",
+   "desc": "Official Swift Package for GMRTD, providing a native iOS SDK for reading and verifying ICAO 9303 electronic travel documents.",
+   "nuevo": false
+  },
+  {
+   "slug": "wearekesk/identity-crates",
+   "aguja": "emrtd",
+   "estrellas": 3,
+   "lic_api": "Apache-2.0",
+   "pushed_at": "2026-11-29",
+   "desc": "Pure-Rust crates for reading & verifying identity documents: eMRTD/ePassport (ICAO 9303), MRZ, AAMVA driver licenses, Aadhaar offline e-KYC, and Incom",
+   "nuevo": false
+  },
+  {
+   "slug": "li0ard/vds",
+   "aguja": "emrtd",
+   "estrellas": 3,
+   "lic_api": "MIT",
+   "pushed_at": "2026-09-28",
+   "desc": "simple library for ICAO Visible Digital Seals (VDS). supports browsers, node, bun and more!",
+   "nuevo": false
+  },
+  {
+   "slug": "Eginn-33/csca-masterlist-tools",
+   "aguja": "emrtd",
+   "estrellas": 5,
+   "lic_api": "MIT",
+   "pushed_at": "2026-09-18",
+   "desc": "Parse an ICAO/BSI CSCA Master List (.ml) and export every Country Signing CA certificate — PEM bundle, TSV manifest, with an OpenSSL fallback for the ",
+   "nuevo": false
+  },
+  {
+   "slug": "chamnan/emrtd-dotnet",
+   "aguja": "emrtd",
+   "estrellas": 2,
+   "lic_api": "MIT",
+   "pushed_at": "2026-10-19",
+   "desc": "Read ICAO 9303 ePassports and eID cards in .NET: MRZ OCR, PACE/BAC over NFC (PC/SC), Passive Authentication",
+   "nuevo": true
+  },
+  {
+   "slug": "juncaffe/android-emrtd-reader",
+   "aguja": "emrtd",
+   "estrellas": 2,
+   "lic_api": "Apache-2.0",
+   "pushed_at": "2026-06-29",
+   "desc": "NFC-based ICAO 9303 eMRTD (e-passport) reader for Android supports BAC, PACE, Chip Authentication, Passive Authentication.",
+   "nuevo": true
+  },
+  {
+   "slug": "ismoilovdevml/chipid",
+   "aguja": "emrtd",
+   "estrellas": 2,
+   "lic_api": "MIT",
+   "pushed_at": "2026-12-06",
+   "desc": "Read and verify passport / ID card chips (ICAO 9303 eMRTD) on Android. PACE, BAC, Passive, Active and Chip Authentication. Fully offline.",
+   "nuevo": false
+  },
+  {
+   "slug": "slimani-dev/eid-nfc-bridge",
+   "aguja": "emrtd",
+   "estrellas": 2,
+   "lic_api": "MIT",
+   "pushed_at": "2026-09-08",
+   "desc": "Local HTTP bridge for reading ICAO 9303 eMRTD biometric ID cards over a USB NFC reader. No data is ever stored.",
+   "nuevo": true
+  },
+  {
+   "slug": "OVD-Kinegram-AG/emrtd-connector-sdk-android",
+   "aguja": "emrtd",
+   "estrellas": 2,
+   "lic_api": "MIT",
+   "pushed_at": "2026-12-03",
+   "desc": "eMRTD Connector SDK Android",
+   "nuevo": true
+  },
+  {
+   "slug": "filipsedivy/emrtd-flipperzero",
+   "aguja": "emrtd",
+   "estrellas": 6,
+   "lic_api": "MIT",
+   "pushed_at": "2026-09-24",
+   "desc": "🪪 Electronic document reader for Flipper Zero",
+   "nuevo": true
+  },
+  {
+   "slug": "mgdx/Sceau",
+   "aguja": "emrtd",
+   "estrellas": 16,
+   "lic_api": "GPL-3.0",
+   "pushed_at": "2026-12-28",
+   "desc": "Open-source Android app that reads and verifies the NFC chip of ID cards and passports (ICAO 9303), fully offline.",
+   "nuevo": false
+  },
+  {
+   "slug": "ICAO-TRIP-ISO-WG3/39794-5-AP",
+   "aguja": "emrtd",
+   "estrellas": 12,
+   "lic_api": null,
+   "pushed_at": "2024-10-11",
+   "desc": "39794-5 Application Profile for eMRTDs",
+   "nuevo": true
+  },
+  {
+   "slug": "tschoffelen/php-pkpass",
+   "aguja": "pkpass",
+   "estrellas": 985,
+   "lic_api": "MIT",
+   "pushed_at": "2026-01-02",
+   "desc": "💳 PHP class for creating passes for Wallet on iOS.",
+   "nuevo": true
+  },
+  {
+   "slug": "SeineEloquenz/fosswallet",
+   "aguja": "pkpass",
+   "estrellas": 489,
+   "lic_api": "GPL-3.0",
+   "pushed_at": "2026-12-23",
+   "desc": "FOSS .pkpass wallet in Material Design 3",
+   "nuevo": true
+  },
+  {
+   "slug": "devartis/passbook",
+   "aguja": "pkpass",
+   "estrellas": 297,
+   "lic_api": "MIT",
+   "pushed_at": "2023-12-31",
+   "desc": "Python library to create Apple Passbook (.pkpass) files",
+   "nuevo": true
+  },
+  {
+   "slug": "frozon/passbook",
+   "aguja": "pkpass",
+   "estrellas": 231,
+   "lic_api": "MIT",
+   "pushed_at": "2023-01-18",
+   "desc": "Passbook gem let's you create pkpass for passbook iOS 6",
+   "nuevo": true
+  },
+  {
+   "slug": "tutu-wallet/passes-android",
+   "aguja": "pkpass",
+   "estrellas": 197,
+   "lic_api": "Apache-2.0",
+   "pushed_at": "2026-12-23",
+   "desc": "Open-source pass-handling kernel for the Walt wallet app. PKPASS parsing, signature verification, encrypted storage, and security-critical UI flows. T",
+   "nuevo": true
+  },
+  {
+   "slug": "alvinbaena/passkit",
+   "aguja": "pkpass",
+   "estrellas": 121,
+   "lic_api": "MIT",
+   "pushed_at": "2026-08-19",
+   "desc": "Create Apple Wallet Passes in Go",
+   "nuevo": true
+  },
+  {
+   "slug": "tomasmcguinness/dotnet-passbook-validator",
+   "aguja": "pkpass",
+   "estrellas": 109,
+   "lic_api": "MIT",
+   "pushed_at": "2026-10-22",
+   "desc": "Checks the validity of a PKPASS file by checking it's signature and contents match the Apple specification",
+   "nuevo": true
+  },
+  {
+   "slug": "ryantenney/passkit4j",
+   "aguja": "pkpass",
+   "estrellas": 81,
+   "lic_api": "Apache-2.0",
+   "pushed_at": "2022-01-15",
+   "desc": "Java library for generating Apple Passbook (.pkpass) files",
+   "nuevo": true
+  },
+  {
+   "slug": "pablo-s/passes",
+   "aguja": "pkpass",
+   "estrellas": 111,
+   "lic_api": "GPL-3.0",
+   "pushed_at": "2026-07-21",
+   "desc": "Manage your digital passes",
+   "nuevo": true
+  },
+  {
+   "slug": "oscartrevio/passlet",
+   "aguja": "pkpass",
+   "estrellas": 15,
+   "lic_api": "MIT",
+   "pushed_at": "2026-12-22",
+   "desc": "A unified API for creating Apple Wallet and Google Wallet passes.",
+   "nuevo": true
+  },
+  {
+   "slug": "edutap-eu/edutap.wallet_apple",
+   "aguja": "pkpass",
+   "estrellas": 9,
+   "lic_api": "EUPL-1.2",
+   "pushed_at": "2026-12-11",
+   "desc": "Python API to interact with the Apple Wallet ",
+   "nuevo": true
+  },
+  {
+   "slug": "ueman/passkit",
+   "aguja": "pkpass",
+   "estrellas": 26,
+   "lic_api": null,
+   "pushed_at": "2025-10-06",
+   "desc": "Various Dart & Flutter packages to work with Apple's PassKit",
+   "nuevo": true
+  }
+ ],
+ "n": 40
+}

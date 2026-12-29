@@ -1,0 +1,60 @@
+{
+ "vocabulario": 128,
+ "corpus": {
+  "420 fichas": {
+   "denominador_filas": 420,
+   "terminos_afectados": 5,
+   "filas_que_solo_casan_en_plural": 13,
+   "fraccion": 0.031,
+   "detalle": {
+    "passport": [
+     "Arg0s1080/mrz",
+     "jllarraz/AndroidPassportReader",
+     "alsenet-labs/mrz-scanner",
+     "life-in-the-air/MRZParser",
+     "mat2718/vision-camera-mrz-scanner",
+     "konstantint/PassportEye"
+    ],
+    "visa": [
+     "shubheksha/companies-sponsoring-visas",
+     "AwesomeVisa/awesome-immigration",
+     "Arg0s1080/mrz",
+     "life-in-the-air/MRZParser",
+     "konstantint/PassportEye"
+    ],
+    "ota": [
+     "ayushsharma82/AsyncElegantOTA"
+    ],
+    "gds": [
+     "harryjo97/GDSS"
+    ],
+    "tile": [
+     "Orama-Interactive/Pixelorama"
+    ]
+   }
+  },
+  "repos/foundations.md": {
+   "denominador_filas": 897,
+   "terminos_afectados": 4,
+   "filas_que_solo_casan_en_plural": 6,
+   "fraccion": 0.0067,
+   "detalle": {
+    "tile": [
+     "motis-project/motis",
+     "headwaymaps/headway",
+     "beetlebugorg/tile57"
+    ],
+    "visa": [
+     "konstantint/PassportEye"
+    ],
+    "payment": [
+     "google-agentic-commerce/AP2"
+    ],
+    "shapefile": [
+     "openraildata/network-rail-gis"
+    ]
+   }
+  }
+ },
+ "defecto": "la frontera de palabra de `102-D1` descarta el plural; los controles del clasificador son todos en SINGULAR, asi que el agujero es invisible"
+}

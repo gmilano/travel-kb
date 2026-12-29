@@ -4774,3 +4774,30 @@ por sigla**, y eso es una instrucción de búsqueda, no una anécdota.
 🔴 **Y la consecuencia sobre el filtro de esta KB, medida:** las cinco siglas **son términos del vocabulario
 de `capa_de()`** (capa `pms_ota_gds`). Entre las cinco admiten **78 fichas de las 150 y sólo 2 son de viaje**
 — **precisión conjunta 2,6 %**. ⇒ se proponen para poda en `compose/patterns.md` (`Patrón 177`).
+
+## La capa de PASE como vertical customizable — pasada 112 (2026-12-29)
+
+> Esta KB mide «vertical de partida» como *algo que ya opera y se le monta AI encima*. El estrato `.pkpass`
+> de la pasada 112 aporta **dos aplicaciones terminadas** y **un núcleo empotrable**, con una forma de
+> licencia que repite exactamente la del plano del dinero anticipado (pasada 15).
+
+| Plataforma | Repo | Licencia (verificada, leída del fichero) | Stars | Stack | Caso de uso |
+|------------|------|------------------------------------------|-------|-------|-------------|
+| **FOSS Wallet** | [`SeineEloquenz/fosswallet`](https://github.com/SeineEloquenz/fosswallet) | **GPL-3.0** (`main/LICENSE`) | 489 | Kotlin / Android, Material Design 3 | Cartera `.pkpass` libre para Android. **Es la app del viajero**: si el encargo es «que el pasajero lleve el pase sin Google/Apple Wallet», esto ya funciona. 🔴 **GPL-3.0: se distribuye, no se cierra.** |
+| **Passes** | [`pablo-s/passes`](https://github.com/pablo-s/passes) | **GPL-3.0** (`main/COPYING`) | 111 | GTK / Linux de escritorio | Gestor de pases digitales de escritorio. Nicho, pero es el único con interfaz de escritorio. |
+| **Walt / passes-android (núcleo)** | [`tutu-wallet/passes-android`](https://github.com/tutu-wallet/passes-android) | **Apache-2.0** (`main/LICENSE`) | 197 | Kotlin, librería | 🥇 **El núcleo EMPOTRABLE y permisivo**: parsea PKPASS y **verifica la firma**. Es lo que se mete dentro de una app de marca blanca sin heredar copyleft. |
+| **edutap wallet_apple** | [`edutap-eu/edutap.wallet_apple`](https://github.com/edutap-eu/edutap.wallet_apple) | **EUPL-1.2** (`main/LICENSE`) | 9 | Python | API de servidor para emitir pases de Apple. **Única EUPL-1.2 del inventario**: copyleft europea, compatible por cláusula con GPL/AGPL/MPL. Relevante si el cliente es administración pública de la UE, que es donde la EUPL se exige. |
+
+🔑 **La regla de la capa, medida y no supuesta:** de los **12** repositorios `.pkpass` cuya concesión se leyó,
+**las dos aplicaciones terminadas son copyleft (2/2)** y **los motores y librerías son permisivos (9 de 10,
+la décima sin concesión)**. 📌 **Es la tercera capa del vertical en la que sale la misma forma** —motores
+permisivos, aplicaciones copyleft— tras los libros contables (pasada 15) y los lectores de MRZ (pasada 111).
+⇒ se propone como regla de arquitectura, no como anécdota: **el producto terminado de open source en este
+vertical casi siempre es copyleft, así que el estudio compra la LIBRERÍA y construye el PRODUCTO.**
+
+🔴 **Y la trampa de búsqueda de esta capa, por si se repite el ejercicio:** las cinco siglas del vertical
+(`pms`, `ota`, `gds`, `crs`, `rms`) no trajeron una sola plataforma en la pasada 111, y los ocho
+términos-FUNCIÓN de la 112 (`availability`, `inventory distribution`, `credential`, `wallet`, `ledger`,
+`refund`, `tile`, `spatial`) **no trajeron ninguna en 240 fichas**: `wallet` devuelve **carteras de
+criptomoneda** y `availability` devuelve **alta disponibilidad de bases de datos**. **Las cuatro plataformas
+de esta capa se hallaron con `pkpass`, que es el NOMBRE DEL FORMATO.** ⇒ `Patrón 180`.

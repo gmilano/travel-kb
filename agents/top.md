@@ -7834,3 +7834,53 @@ De las **420 fichas** de las 14 agujas de esta pasada, **40 son dominio de viaje
 **380 no entran en ninguna tabla**, aunque `capa_de()` admitiera 243 de ellas. **Rellenar `agents/top.md` con
 `erlang/otp`, `uber/h3` o `MiniMax-AI/MiniMax-H3` porque el filtro de esta KB los admite sería padding con un
 filtro roto por aval.** ⇒ `Patrón 176`.
+
+## Pasada 112 (2026-12-29) — el filtro de admisión de este fichero, podado y medido en los dos corpus
+
+> **Este fichero NO gana filas de agente en esta pasada, y conviene decir por qué antes que rellenarlo.**
+> Las **ocho consultas obligadas** devolvieron **6 candidatos vivos y los 6 ya estaban aquí** (13.ª pasada
+> consecutiva de las regionales en cero, 6.ª de las globales). Las **8 agujas-palabra** de la nominación 3
+> devolvieron **240 fichas y CERO de dominio de viaje**. Lo que esta pasada sí trae es documento, y va en
+> `repos/foundations.md`. ⇒ `Patrón 176` sigue vigente: *rellenar con lo que el filtro admite es rellenar con
+> un filtro roto por aval.*
+
+### La poda de `Patrón 177`, ejecutada
+
+`Patrón 177` (pasada 111) dejó el número hecho en un contrafactual: quitar los **8 términos con precisión
+< 10 %** (`bsp` `crs` `dtc` `gds` `ota` `otp` `rms` `sca`) bajaba las admisiones de **242 → 114**. Esta pasada
+**la ejecuta** sobre el diccionario `CAPAS` —mutando el MISMO objeto que ve `capa_de()`, de modo que la
+función medida antes y después es literalmente la misma— y **la mide en los dos corpus**
+(`pasada112_poda.json`):
+
+| Corpus | Admite antes | Admite después | Recuperación de positivos | Veredicto |
+|---|---|---|---|---|
+| Las **420 fichas** de las 14 agujas (basura mayoritaria) | **242** (57,6 %) | **114** (27,1 %) | **38 → 38**, coste 0 | ✅ `112-P1a` **ACIERTO** (cota ≤ 120) |
+| **`repos/foundations.md`** (897 filas, corpus curado) | **220** | **213** | — | ✅ `112-P1c` **ACIERTO** (pierde 3,18 %, cota < 10 %) |
+| Controles positivos del clasificador | 5/5 | **5/5** | `DOMINIO_sí` sobre los 16: **9 → 9** | ⬜ `112-P1b` **NO PUNTUABLE** (ob. 139) |
+
+🔴 **PERO LA CIFRA DEL 3,18 % ES LA QUE MENOS IMPORTA, Y ESTO ES EL HALLAZGO:** de las **7 filas** que la
+poda pierde en `foundations.md`, **6 llevan la sigla en su ACEPCIÓN DEL VERTICAL**, no en la homónima:
+
+| Fila perdida | Término que la sostenía | Lo que la sigla significa AHÍ |
+|---|---|---|
+| [`OpenTravel/opentravel-specifications`](https://github.com/OpenTravel/opentravel-specifications) | `ota` (desc) | 🥇 **OpenTravel Alliance** — el organismo de esquemas del propio vertical |
+| [`shokki-technologies/protobuf-ota`](https://github.com/shokki-technologies/protobuf-ota) | `ota` (slug) | **OTA 2017B** remodelado a protobuf — el mismo esquema |
+| [`odileeds/OTP4GB`](https://github.com/odileeds/OTP4GB) | `otp` (desc) | **OpenTripPlanner** — el motor de ruteo multimodal |
+| [`punitarani/fli`](https://github.com/punitarani/fli) (**3.510★, MIT**) | `gds` (desc) | **Global Distribution System** — «sin contrato de GDS» |
+| [`adamf/jetway`](https://github.com/adamf/jetway) | `gds` (desc) | GDS otra vez: pasarela de mensajería de reservas |
+| [`fasteroute/national-rail-stations`](https://github.com/fasteroute/national-rail-stations) | `crs` (desc) | **CRS**, el código de estación de National Rail (`TIPLOC → CRS`) |
+| [`QF-CRS/catenary-lab`](https://github.com/QF-CRS/catenary-lab) | `crs` (slug) | único homónimo real: `CRS` en el nombre de una organización de catenaria |
+
+🔑 **La precisión de un término NO es propiedad del término: es propiedad del término Y DEL CORPUS donde se
+mide.** Los 8 términos tienen precisión < 10 % sobre un corpus obtenido **buscándolos en GitHub** —donde gana
+el homónimo de electrónica y de informática— y acepción correcta sobre un corpus de **filas ya curadas de
+viaje**. ⇒ `Patrón 181`, y la consecuencia operativa es que **la poda vale para ADMITIR (ingesta desde
+búsqueda) y NO para RETENER (clasificar lo que ya está en la KB)**: el vocabulario tiene que tener alcance por
+USO, no uno solo global.
+
+### Una concesión corregida, y es más permisiva de lo que cualquiera de los dos canales dijo
+
+[`wearekesk/identity-crates`](https://github.com/wearekesk/identity-crates) publica `LICENSE-MIT` **y**
+`LICENSE-APACHE`, las dos con HTTP 200: es **MIT *O* Apache-2.0 a elección del licenciatario**. Mi lector dijo
+`MIT` (para en el primer fichero hallado) y la API dijo `Apache-2.0`. **Los dos informaron media concesión.**
+⇒ `Patrón 182`. **1 de 40 repositorios leídos esta pasada.**

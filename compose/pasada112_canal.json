@@ -1,0 +1,114 @@
+{
+ "candidatos": {
+  "yealexchen/flyai": {
+   "estado": "ERROR_API_422",
+   "detalle": "gh: Validation Failed (HTTP 422)\n",
+   "consulta": "global 1: top open source AI agents travel 2026 github MIT",
+   "la_fuente_dice": "asistente de viaje MIT sobre MCP de Fliggy",
+   "ya_en_la_kb": true
+  },
+  "Trunks820/Yuntu": {
+   "estado": "VIVE",
+   "slug_real": "Trunks820/Yuntu",
+   "estrellas": 54,
+   "lic_api": "MIT",
+   "pushed_at": "2026-11-23",
+   "desc": "AI travel planning engine with deterministic route scheduling, verified POIs, and fact-grounded LLM generation.",
+   "consulta": "global 2: github trending travel AI 2026",
+   "la_fuente_dice": "motor de planificacion de viaje con POIs verificados",
+   "ya_en_la_kb": true
+  },
+  "RajveerSingh-24/ai_travel_agent": {
+   "estado": "VIVE",
+   "slug_real": "RajveerSingh-24/ai_travel_agent",
+   "estrellas": 7,
+   "lic_api": "MIT",
+   "pushed_at": "2026-09-01",
+   "desc": "",
+   "consulta": "global 2",
+   "la_fuente_dice": "agente de viaje en Python, MIT",
+   "ya_en_la_kb": true
+  },
+  "michaelpersonal/trip-optimizer": {
+   "estado": "VIVE",
+   "slug_real": "michaelpersonal/trip-optimizer",
+   "estrellas": 36,
+   "lic_api": null,
+   "pushed_at": "2026-04-02",
+   "desc": "Autonomously optimize travel plans using the autoresearch pattern",
+   "consulta": "global 2",
+   "la_fuente_dice": "optimizador autonomo de planes de viaje",
+   "ya_en_la_kb": true
+  },
+  "alibaba-flyai/flyai-skill": {
+   "estado": "VIVE",
+   "slug_real": "alibaba-flyai/flyai-skill",
+   "estrellas": 1322,
+   "lic_api": "MIT",
+   "pushed_at": "2026-11-30",
+   "desc": "fly ai agent skill",
+   "consulta": "global 2 / APAC",
+   "la_fuente_dice": "skill de viaje de Fliggy",
+   "ya_en_la_kb": true
+  },
+  "pydevcasts/travelai": {
+   "estado": "ERROR_API_422",
+   "detalle": "gh: Validation Failed (HTTP 422)\n",
+   "consulta": "global 2",
+   "la_fuente_dice": "422 en la pasada 111: se re-sondea",
+   "ya_en_la_kb": false
+  },
+  "Shubhamsaboo/awesome-llm-apps": {
+   "estado": "VIVE",
+   "slug_real": "Shubhamsaboo/awesome-llm-apps",
+   "estrellas": 149896,
+   "lic_api": "Apache-2.0",
+   "pushed_at": "2026-12-28",
+   "desc": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+   "consulta": "global 1",
+   "la_fuente_dice": "coleccion con un ejemplo ai-travel-agent",
+   "ya_en_la_kb": true
+  },
+  "virajmishra1/wander-agent": {
+   "estado": "VIVE",
+   "slug_real": "VirajMishra1/wander-agent",
+   "estrellas": 11,
+   "lic_api": "MIT",
+   "pushed_at": "2026-10-04",
+   "desc": "Your AI's personal travel agent — 66 tools, zero API keys. Flights (incl. fares airlines hide), hotels, visas, weather, ",
+   "consulta": "global 1",
+   "la_fuente_dice": "MCP con tarifas de vuelo, visado y clima",
+   "ya_en_la_kb": true
+  },
+  "OpenTravelAI/OTAIP": {
+   "estado": "ERROR_API_422",
+   "detalle": "gh: Validation Failed (HTTP 422)\n",
+   "consulta": "global 1 (dev.to)",
+   "la_fuente_dice": "'Open Travel AI Platform', 70 agentes, Apache-2.0 segun el articulo",
+   "ya_en_la_kb": false
+  },
+  "otaip/otaip": {
+   "estado": "ERROR_API_422",
+   "detalle": "gh: Validation Failed (HTTP 422)\n",
+   "consulta": "global 1 (dev.to)",
+   "la_fuente_dice": "idem, segunda grafia probada",
+   "ya_en_la_kb": false
+  }
+ },
+ "nuevos": [],
+ "fantasmas": [],
+ "112-P5a": {
+  "consultas_regionales": 4,
+  "repos_nuevos": 0,
+  "nota": "las 4 regionales no devolvieron NINGUN repositorio, solo prensa sectorial",
+  "puntuable": false,
+  "motivo": "obligacion 139: margen 0 (12 pasadas en cero)"
+ },
+ "112-P5b": {
+  "consultas_globales": 4,
+  "candidatos": 10,
+  "nuevos": 0,
+  "puntuable": false,
+  "motivo": "obligacion 139: margen 0 (5 pasadas en cero)"
+ }
+}

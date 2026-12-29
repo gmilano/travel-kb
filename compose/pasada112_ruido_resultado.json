@@ -1,0 +1,25 @@
+{
+ "serie": 52,
+ "id_publicado": 52,
+ "serie_pasada_anterior": 51,
+ "maximo_local_leido_ANTES_de_escribir": 51,
+ "maximo_local_leido_DESPUES_de_escribir": 52,
+ "campo_rotation_json": 23,
+ "ids_por_debajo_del_campo": 29,
+ "regla": "obligacion 124: max(serie del ARTEFACTO anterior, maximo LOCAL leido ANTES de escribir) + 1 = max(51,51)+1 = 52, nunca el campo de rotation.json",
+ "112-D6": "el instrumento corrido DESPUES del contenido LEE SU PROPIA PUBLICACION y propone 53. La puerta lo cerro. La serie de ruido se mide ANTES de escribir, o no se mide: familia de `111-D1` (un instrumento que mide su propia salida).",
+ "agujas": [
+  "availability",
+  "inventory distribution",
+  "credential",
+  "wallet",
+  "ledger",
+  "refund",
+  "tile",
+  "spatial",
+  "bcbp",
+  "pkpass",
+  "emrtd"
+ ],
+ "publicacion_canonica": "agents/trending.md (unica; en intel/trends.md va como referencia cruzada)"
+}

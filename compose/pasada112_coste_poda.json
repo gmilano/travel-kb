@@ -1,0 +1,94 @@
+{
+ "coste_por_fila": {
+  "OpenTravel/opentravel-specifications": {
+   "terminos_que_la_sostenian": [
+    "ota"
+   ],
+   "podados": [
+    "ota"
+   ],
+   "donde": [
+    "ota(desc)"
+   ]
+  },
+  "QF-CRS/catenary-lab": {
+   "terminos_que_la_sostenian": [
+    "crs"
+   ],
+   "podados": [
+    "crs"
+   ],
+   "donde": [
+    "crs(slug)"
+   ]
+  },
+  "adamf/jetway": {
+   "terminos_que_la_sostenian": [
+    "gds"
+   ],
+   "podados": [
+    "gds"
+   ],
+   "donde": [
+    "gds(desc)"
+   ]
+  },
+  "fasteroute/national-rail-stations": {
+   "terminos_que_la_sostenian": [
+    "crs"
+   ],
+   "podados": [
+    "crs"
+   ],
+   "donde": [
+    "crs(desc)"
+   ]
+  },
+  "odileeds/OTP4GB": {
+   "terminos_que_la_sostenian": [
+    "otp"
+   ],
+   "podados": [
+    "otp"
+   ],
+   "donde": [
+    "otp(desc)"
+   ]
+  },
+  "punitarani/fli": {
+   "terminos_que_la_sostenian": [
+    "gds"
+   ],
+   "podados": [
+    "gds"
+   ],
+   "donde": [
+    "gds(desc)"
+   ]
+  },
+  "shokki-technologies/protobuf-ota": {
+   "terminos_que_la_sostenian": [
+    "ota"
+   ],
+   "podados": [
+    "ota"
+   ],
+   "donde": [
+    "ota(slug)"
+   ]
+  }
+ },
+ "conflicto_242_243": {
+  "filas": 420,
+  "slugs_distintos": 419,
+  "duplicados": [
+   "friendlyarm/h3_lichee"
+  ],
+  "con_campo_capa": 243,
+  "admite_al_rederivar": 242,
+  "con_campo_pero_no_admitida": [
+   "trilomix/GDS3D"
+  ],
+  "admitida_pero_sin_campo": []
+ }
+}

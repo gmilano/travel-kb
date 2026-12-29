@@ -1,0 +1,16 @@
+{
+ "dobles": [
+  {
+   "slug": "wearekesk/identity-crates",
+   "rama": "main",
+   "ficheros": [
+    "LICENSE-MIT",
+    "LICENSE-APACHE"
+   ],
+   "publicado_por_el_lector": "MIT",
+   "api": "Apache-2.0"
+  }
+ ],
+ "denominador": 40,
+ "defecto": "el lector para en el primer nombre que da 200; con LICENSE-MIT antes que LICENSE-APACHE en la lista, un repo doble sale MIT y la API dice Apache-2.0: ninguno de los dos canales ve la DISYUNCION"
+}

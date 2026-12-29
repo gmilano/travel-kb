@@ -13,6 +13,57 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 112: **las otras tres capas del documento de viaje — el código de barras (`BCBP`), el chip (`eMRTD`) y el CONTENEDOR (`.pkpass`), que estaba entero sin ver**
+
+🥇🥇🥇 **La 111 inventarió lo IMPRESO en el documento (la banda MRZ). Esta pasada inventaría lo CODIFICADO, lo
+que está EN EL CHIP y la caja en que el viajero lo lleva.** Tres agujas, 90 fichas, **74 positivos de dominio
+y 26 filas nuevas publicadas con la concesión LEÍDA DEL FICHERO** (44 rutas por repo).
+
+| Aguja | `total_count` en GitHub | Positivos de 30 | Precisión | Nuevos para la KB |
+|---|---|---|---|---|
+| `pkpass` | 256 | **27** | **90,0 %** | 🥇 **27 — el estrato ENTERO era nuevo** |
+| `emrtd` | 92 | **26** | 86,7 % | 14 |
+| `bcbp` | **96** (el estrato más pequeño medido en este vertical) | 21 | 70,0 % | 15 |
+
+🥇🥇🥇 **EL CONTENEDOR ERA EL HUECO, Y EL TÉRMINO LLEVABA SEIS PASADAS EN EL FILTRO.** `pkpass` está en el
+vocabulario de `capa_de()` desde la pasada 106 y nunca produjo una fila. **Un término filtra; no trae.**
+Lo más usable, todo permisivo: [`tschoffelen/php-pkpass`](https://github.com/tschoffelen/php-pkpass) (MIT,
+**985★**) · [`tutu-wallet/passes-android`](https://github.com/tutu-wallet/passes-android) (**Apache-2.0**,
+197★, push de la semana pasada: parsea el pase **y verifica su firma**) ·
+[`tomasmcguinness/dotnet-passbook-validator`](https://github.com/tomasmcguinness/dotnet-passbook-validator)
+(MIT, 109★) · [`alvinbaena/passkit`](https://github.com/alvinbaena/passkit) (MIT, 121★, Go) ·
+[`oscartrevio/passlet`](https://github.com/oscartrevio/passlet) (MIT, **el único que cubre Apple Wallet Y
+Google Wallet**).
+🔴 **Las dos APLICACIONES terminadas son copyleft** (`fosswallet` GPL-3.0 489★, `passes` GPL-3.0 111★) y **los
+motores son permisivos**: tercera capa del vertical con esa misma forma. *Empotrá el motor, no forkees la
+aplicación.*
+
+**`BCBP` — 96 repositorios en todo GitHub.** [`georgesmith46/bcbp`](https://github.com/georgesmith46/bcbp)
+(MIT, 65★) es el único que **codifica y decodifica**; hay parser en Rust, Java, C#, Node y Python, y
+[`amandeep-oss/BoardingPassScanner`](https://github.com/amandeep-oss/BoardingPassScanner) (Apache-2.0) pone el
+extremo de captura en Android con push de ayer. 📌 **El permisivo y el copyleft hacen lo MISMO en este
+estrato —parsear 60 caracteres—, así que la licencia no cuesta capacidad.**
+
+**`eMRTD` — el chip, un escalón por encima del MRZ** (el MRZ es la llave: de él se deriva la clave BAC/PACE).
+Nuevos y permisivos: [`li0ard/tsemrtd`](https://github.com/li0ard/tsemrtd) (MIT) ·
+[`chamnan/emrtd-dotnet`](https://github.com/chamnan/emrtd-dotnet) (MIT, pila completa en .NET) ·
+[`juncaffe/android-emrtd-reader`](https://github.com/juncaffe/android-emrtd-reader) (Apache-2.0) ·
+[`OVD-Kinegram-AG/emrtd-connector-sdk-android`](https://github.com/OVD-Kinegram-AG/emrtd-connector-sdk-android)
+(MIT, **y es un fabricante de documentos de seguridad publicando su SDK**) ·
+[`slimani-dev/eid-nfc-bridge`](https://github.com/slimani-dev/eid-nfc-bridge) (MIT).
+🔴 **Y el emisor de la norma, otra vez sin conceder:**
+[`ICAO-TRIP-ISO-WG3/39794-5-AP`](https://github.com/ICAO-TRIP-ISO-WG3/39794-5-AP) (12★), el perfil de
+aplicación de la ISO/IEC 39794-5 publicado por el grupo de trabajo de la **propia OACI**, **no tiene concesión
+en 44 rutas** ⇒ `Patrón 173`.
+
+🔴 **LAS 8 AGUJAS-PALABRA: 240 FICHAS, CERO REPOSITORIO DE VIAJE.** `availability`, `inventory distribution`,
+`credential`, `wallet`, `ledger`, `refund`, `tile` y `spatial` tienen **precisión 0,0 % las ocho**.
+`inventory distribution` devuelve **28 cuadros de mando de Blinkit** (comercio rápido indio) y `tile` devuelve
+**gestores de ventanas en mosaico**. **Ninguna plataforma, ningún agente, ninguna fila.** ⇒ `Patrón 180`.
+
+**El canal obligado, 13.ª y 6.ª pasada:** 4 regionales → **0 repositorios**; 4 globales → **0 NUEVOS** (6
+candidatos vivos, los 6 ya en la KB). **Las 26 filas de esta pasada salieron de tres agujas de formato.**
+
 ## 2026-12-29 — pasada 111: **el estrato de DOCUMENTO DE VIAJE (`MRZ` / ICAO 9303): 27 repositorios de dominio en una sola aguja, 22 nuevos tras 110 pasadas, y los ocho que no conceden nada**
 
 🥇🥇 **El estrato más denso que esta KB ha hallado en una aguja.** `MRZ` (*Machine Readable Zone*, la zona de

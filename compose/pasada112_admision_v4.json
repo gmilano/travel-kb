@@ -1,0 +1,90 @@
+{
+ "V2": [
+  "bus",
+  "coach",
+  "timetable",
+  "transport",
+  "tube",
+  "metro",
+  "stop",
+  "route",
+  "departure",
+  "arrival",
+  "tnds"
+ ],
+ "DOC6": [
+  "mrz",
+  "passport",
+  "emrtd",
+  "icao 9303",
+  "doc 9303",
+  "bcbp"
+ ],
+ "112-P2a": {
+  "positivos": 38,
+  "FN": 0.2894736842105263,
+  "FN_n": 11,
+  "cota": 0.2,
+  "base": 1.0,
+  "fallos": [
+   "uxDaniel/visa_rescheduler",
+   "jeangnc/us-visa-bot",
+   "Trinkle23897/tuixue.online-visa",
+   "AwesomeVisa/awesome-immigration",
+   "byigitt/visa-checker",
+   "vxwong/spain-visa-monitor",
+   "theoomoregbee/US-visa-appointment-notifier",
+   "fxlrnrpt/uk-global-talent-visa-guide",
+   "bilaltosungit/schengen-visa-appointment-bot",
+   "daydos/us-visa-appointment",
+   "konstantint/PassportEye"
+  ],
+  "veredicto": "REFUTADA"
+ },
+ "112-P2b": {
+  "negativos": 22,
+  "FP": 1,
+  "cota": 4,
+  "base_capa_de": 11,
+  "falsos": [
+   "cheminfo/mrz"
+  ],
+  "veredicto": "ACIERTO"
+ },
+ "112-P2c": {
+  "por_aguja": {
+   "bcbp": {
+    "contaminada": true,
+    "positivos": 21,
+    "FN": 0.09523809523809523,
+    "FN_n": 2,
+    "negativos_dificiles": 6,
+    "FP": 5,
+    "cobrable": true
+   },
+   "pkpass": {
+    "contaminada": false,
+    "positivos": 27,
+    "FN": 1.0,
+    "FN_n": 27,
+    "negativos_dificiles": 3,
+    "FP": 0,
+    "cobrable": true
+   },
+   "emrtd": {
+    "contaminada": true,
+    "positivos": 26,
+    "FN": 0.15384615384615385,
+    "FN_n": 4,
+    "negativos_dificiles": 2,
+    "FP": 2,
+    "cobrable": true
+   }
+  },
+  "agujas_limpias": [
+   "pkpass"
+  ],
+  "veredicto_sobre_la_limpia": "REFUTADA",
+  "defecto": "el sobre sello `bcbp` y `emrtd` DENTRO de los 6 terminos y ademas los nombro como agujas terceras candidatas: 2 de 3 quedan contaminadas por construccion y solo `pkpass` valida limpio"
+ }
+}
