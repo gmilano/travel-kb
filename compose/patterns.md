@@ -11424,3 +11424,137 @@ el catálogo mundial ENTERO por no poder filtrar por licencia.** **Dieciocho mes
 mismo y es aceptado.** ⇒ **La petición no falló por el fondo: falló por el momento, y se preguntó dos veces.**
 ⚠️ **Obligación 82 aplicada al propio canal: «denegado» era «denegado POR ESA RUTA». Antes de declarar un
 canal muerto, pruébense las rutas que no son la obvia.**
+
+---
+
+## Patrón 117 — **«El permiso en tres sitios, en este orden»**: cómo se automatiza la diligencia de un feed GTFS en 2026
+
+**Problema que resuelve.** La 94 encontró que `licenses.txt` es norma GTFS y dejó la receta *«pregúntese al
+feed por su propio permiso»*. **La 95 midió esa receta: 0 de 80 feeds abiertos lo publican.** Un agente que
+siga la norma al pie de la letra encuentra cero y concluye —erróneamente— que ningún feed declara permiso.
+
+**La receta, con las presencias medidas pegadas:**
+
+```
+                 ┌──────────────────────────────────────────────────────────┐
+  feed .zip ───► │ 1. feed_info.txt  ->  columna `feed_license`             │  6/17 D3'' 🔴 NO es norma
+                 │    (leer el CSV; la columna puede no estar)              │
+                 └──────────────────────────────────────────────────────────┘
+                                  │ si no está
+                                  ▼
+                 ┌──────────────────────────────────────────────────────────┐
+  catálogo ────► │ 2. mobility-database-catalogs -> urls.license            │ 12/28 D3'' afirmación de TERCERO
+                 │    (CC0-1.0, clonable, sin red por fuente)               │
+                 └──────────────────────────────────────────────────────────┘
+                                  │ si no está
+                                  ▼
+                 ┌──────────────────────────────────────────────────────────┐
+  feed .zip ───► │ 3. licenses.txt -> license_spdx_id XOR custom_license_url│  0/80 D3'  ✅ ES norma
+                 │    (lo que la norma pide; hoy no lo trae nadie)          │
+                 └──────────────────────────────────────────────────────────┘
+                                  │ si no está en ninguno
+                                  ▼
+                       NO DECLARADO  (≠ «sin licencia», obligación 82)
+```
+
+**Piezas concretas, con licencia leída por bytes:**
+
+| Pieza | Repo | Licencia | Dónde se enchufa |
+|---|---|---|---|
+| Censo de feeds (URLs + `country_code`) | [gtfs-zone/gtfs-zone-feed-list](https://github.com/gtfs-zone/gtfs-zone-feed-list) | 🔴 **AGPL-3.0** | Fuera del binario entregado |
+| Catálogo + **espejo descargable** | [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs) | **CC0-1.0** | `urls.latest` + `urls.license` |
+| Validación de la ingesta | [MobilityData/gtfs-validator](https://github.com/MobilityData/gtfs-validator) | **Apache-2.0** | Puerta de calidad |
+| Cliente async | [raman325/aiomobilitydatabase](https://github.com/raman325/aiomobilitydatabase) | **Apache-2.0** | Paginación |
+| Detector de caducidad | [munimtechnologies/gtfs-world-expiry](https://github.com/munimtechnologies/gtfs-world-expiry) | **Apache-2.0** | `days_left`, no como censo (`95-P3`) |
+
+🔴 **La dirección se nombra (obligación 110):** `feed_license` declara **ORIGEN y términos de publicación**; **no
+autoriza por sí solo un producto cerrado.** El paso 1 **reduce** el trabajo de legales, **no lo elimina**.
+📌 **Coste real de implementar los tres pasos: un lector de CSV y un clon CC0.** **Coste de no implementarlos:
+el acuerdo por fuente que `G94-1` dejaba como única salida.**
+
+## Patrón 118 — **«La ruta no obvia está dentro del artefacto»**: cómo se rescata una medición que el canal bloqueó
+
+**Problema que resuelve.** Una medición depende de descargar N recursos de N dominios distintos, y el entorno
+rechaza casi todos. La tentación es declarar el canal muerto y la pregunta inmedible — que es lo que `G94-1`
+hizo con 44 × `000` sobre dominios de licencia.
+
+**La medida que justifica el patrón, en esta misma pasada:**
+
+| ruta | qué se pide | éxito |
+|---|---|---|
+| **la obvia**: URL del productor, N dominios de agencia | `urls.scheduled` del censo | 🔴 **11 de 225 = 4,89 %** |
+| **la no obvia**: espejo del catálogo, **1 solo dominio** | `urls.latest` del catálogo | ✅ **86 de 88 = 97,73 %** |
+
+**La receta:**
+
+1. **Antes de declarar un canal muerto, enumérense las rutas que NO son la obvia.** Casi siempre hay un
+   **espejo, una caché, un *export*, un `raw.`, un bucket o un *snapshot*** — y suele estar **nombrado dentro del
+   mismo artefacto** que ya se tiene clonado. Aquí: `urls.latest` convivía con `urls.direct_download` en el
+   mismo JSON.
+2. **Un canal que concentra N dominios en 1 no sólo es más permeable: es más barato de auditar.** Un `403` de
+   un host se diagnostica; 225 ceros de 225 hosts no.
+3. 🔴 **El espejo NO es el original, y se dice.** Lo que se afirma es lo que publica **el espejo**. Un espejo
+   puede ir atrasado o normalizado.
+4. 🔴 **Compruébese qué cabeceras reenvía el proxy antes de diseñar sobre ellas.** Aquí `Range` **no se
+   reenvía** (`95-D3`): las dos formas del endpoint devuelven `200` con el cuerpo entero ante `-r -262144`.
+   **Coste del descubrimiento tardío: 722 MB bajados donde bastaban ~5 MB de índices.**
+5. **Dos controles pegados, siempre**: uno positivo que DEBE pasar y uno negativo que DEBE fallar. 🔴 **Y en
+   este entorno, `000` NO distingue «no existe» de «rechazado»** (`95-D4`): sólo la traza `[agent-proxy]`
+   desambigua. **Un control negativo que devuelve lo mismo que un fallo real no es un control.**
+
+## Patrón 119 — **«El quinto canal: el manifiesto del ecosistema»**: dónde mirar cuando no hay fichero de licencia
+
+**Problema que resuelve.** Una sonda de concesión barre grafías de fichero (`LICENSE`, `LICENCE`, `COPYING`…)
+y devuelve nada. **La conclusión «sin licencia» es la más cara que se puede sacar en un engagement**, y en dos
+de los repositorios de esta pasada era falsa.
+
+| Repo | 18 grafías × 2 ramas | campo `license` de la API | dónde estaba |
+|---|---|---|---|
+| `UrbanAnalyst/gtfsrouter` (107★) | 🔴 nada | 🔴 `None` | ✅ **`License: GPL-3` en `DESCRIPTION`** (R) |
+| `michaelpersonal/trip-optimizer` (36★) | 🔴 nada | 🔴 `None` | ✅ **`"license": "MIT"` en `package.json`** (Node) |
+
+**La receta, por orden de coste creciente — los cinco canales conocidos de esta flota:**
+
+1. **Fichero de concesión**, barrido ancho de grafías. *(`89-D9` de `retail`: 4 grafías casi publican dos
+   Apache-2.0 como sin licencia. Aquí 18 × 2 ramas, y `google/transitfeed` sólo apareció por `COPYING`.)*
+2. 🆕 **MANIFIESTO DEL ECOSISTEMA** — **el canal nuevo de esta pasada.** `DESCRIPTION` (R) · `package.json`
+   (Node) · `pyproject.toml` / `setup.py` (Python) · `Cargo.toml` (Rust) · `pom.xml` (Maven) · `*.gemspec` (Ruby).
+   **Mírese el LENGUAJE del repositorio y léase su manifiesto.**
+3. **Badge del README** *(el cuarto canal, de `retail`: `License: Proprietary` sin fichero alguno)*.
+4. **Cabecera de fichero fuente** — la cabecera corta de Apache-2.0 vive ahí tanto como en `LICENSE`.
+5. **Campo `license` de la API** — 🔴 **sólo para CONTRASTAR, jamás para publicar.** En esta pasada falló en
+   2 de 23 filas y en `retail` en 2 de 11, **siempre hacia el lado equivocado**.
+
+🔑 **La regla que los une: la ausencia en un canal es ausencia EN ESE CANAL.** La conclusión publicable es
+**«no declara concesión en los N canales barridos, nombrados uno a uno»** — nunca «no tiene licencia».
+
+## Patrón 120 — **«Dos dueños no son dos fuentes»**: cómo se comprueba que un segundo censo es de verdad un segundo censo
+
+**Problema que resuelve.** La obligación 105 pide **dos censos de dueños distintos** para no depender de un
+único artefacto. **Esta pasada la dio por satisfecha mirando los propietarios de los repositorios — y era una
+sola fuente re-publicada.** (Las licencias en juego: **Apache-2.0** en (a) y **AGPL-3.0** en (b), que restringe
+la DISTRIBUCIÓN y la oferta como servicio del derivado, no su uso interno.)
+
+**La medida:**
+
+| | |
+|---|---|
+| censo (a) `gtfs-world-expiry`, Apache-2.0, dueño `munimtechnologies` | **3.615** ids |
+| censo (b) `gtfs-zone-feed-list`, **AGPL-3.0**, dueño `gtfs-zone` | **8.420** feeds / **17.079** registros |
+| **intersección sobre el espacio `md:`** | 🔴 **3.614 de 3.615 = 99,97 %** |
+| intersección con `tl:`, `ntd:`, `transitous:` | **0, 0, 0** |
+
+🔑 **(a) no es un segundo censo: es una re-medición de UN espacio de nombres de (b).** (b) es la **unión de
+cuatro catálogos**; (a) cubre el `md:` y nada más.
+
+**La receta — tres predicados, y el tercero es el que importa:**
+
+1. **¿Dueños distintos?** Necesario y **barato de comprobar**. *(Aquí: sí.)*
+2. **¿Licencias distintas?** Indicio de gobernanza independiente. *(Aquí: sí — Apache-2.0 frente a AGPL-3.0, y
+   la 94 lo anotó como «un hallazgo en sí». **No bastaba.**)*
+3. 🔑 **¿*UPSTREAM* DISTINTO?** **Cuéntese la intersección de identificadores y búsquese el espacio de nombres
+   que la explica.** Un solape **> 95 % concentrado en un solo espacio de nombres** es la firma de una
+   re-publicación, no de una medida independiente. *(Aquí: 99,97 % sobre `md:`.)*
+4. **Si el solape es alto: no se promedien los dos ni se presenten como corroboración.** **Decláraese cuál es
+   el original y úsese el otro para lo que SÍ aporta** — (a) aporta `days_left` y `feed_end_date`, que (b) no
+   tiene. **Un artefacto mal etiquetado sigue siendo útil para su verdadero propósito.**

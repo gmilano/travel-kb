@@ -20117,3 +20117,204 @@ sigue sin poderse hacer desde aquí (`RECUPERABLE 0/45`), así que NO se re-nomi
 - ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G94-1` a `G94-8` en `intel/market.md`. 🥇 **`G94-6` es la nominación.**
   🔴 **`G94-2` (EMEA infracontada por 7 ficheros austríacos) y `G94-8` (`ca-vta-terms` huérfana con URL de
   `web.archive.org`) se arreglan con un PR corto aguas arriba y se nominan aparte.**
+
+---
+
+## 722. 🥇🥇🥇 **El permiso SÍ viaja dentro del feed — por un campo que la norma NO define.** `licenses.txt` 0 de 80, `feed_license` 6 de 17 — 2026-12-28, pasada 95
+
+**La nominación de la 94 (`G94-6`) preguntaba cuántos feeds del mundo publican REALMENTE `licenses.txt`.**
+**Respuesta, con el denominador por encima del umbral sellado: CERO de 80 feeds ABIERTOS (`D3'`).**
+
+Pero una respuesta negativa no es un entregable, así que la pasada siguió preguntando: **si el permiso no está
+donde la norma lo puso, ¿está en algún sitio?** Y sí está:
+
+| declaración | dónde vive | presencia (denominador pegado) | ¿la define la referencia GTFS? |
+|---|---|---:|---|
+| **`feed_license`** | columna de `feed_info.txt` | **6 de 17** feeds de `D3''` que traen `feed_info.txt` | 🔴 **NO — `0` menciones en 152.127 B** |
+| `urls.license` | campo del **CATÁLOGO**, no del feed | **12 de 28** (`D3''`) | n/a — no es GTFS |
+| **`licenses.txt`** | fichero propio del zip | 🔴 **0 de 80** (`D3'`) | ✅ **SÍ — 3 menciones, opcional** |
+| `attributions.txt` | fichero propio del zip | 🔴 **0 de 28** (`D3''`) | ✅ **SÍ — 5 menciones** |
+
+🔑 **DOS mecanismos oficiales a cero y uno extraoficial en uso.** **La industria resolvió el problema antes que
+el comité y por otra vía; el comité especificó una vía distinta y todavía no la usa nadie.** Verificado contra
+la referencia normativa leída de `google/transit` (`raw.githubusercontent.com`, 200): los nueve campos que la
+norma define para `feed_info.txt` son `feed_publisher_name`, `feed_publisher_url`, `feed_lang`, `default_lang`,
+`feed_start_date`, `feed_end_date`, `feed_version`, `feed_contact_email` y `feed_contact_url`. **`feed_license`
+no está entre ellos y aparece 0 veces en todo el documento.**
+🔴 **`G94-5` se extiende a un TERCER artefacto:** `raman325/aiomobilitydatabase` tampoco menciona `licenses.txt`,
+`license_spdx_id` ni `licensed_table_name` en ningún fichero (medido con `grep -rl` sobre el clon). **Tres de
+tres implementaciones del plano desconocen el estándar.**
+
+### 🔑 Obligación 82 pagando la pasada entera, por segunda vez consecutiva
+
+Con el canal DIRECTO —la URL que publica cada agencia— la medición era **imposible**: `D2 = 11 de 225 = 4,89 %`
+y `D3 = 5`, por debajo del `n_min_adopcion = 30` sellado. **La nominación se habría quedado INPUNTUABLE.**
+
+| canal | dominios | `D2` descargados | `D3` abiertos |
+|---|---|---:|---:|
+| DIRECTO (`urls.scheduled` del censo) | **225 distintos** | 🔴 **11 — 4,89 %** | **5** |
+| **ESPEJO** (`urls.latest` del catálogo) | **1 solo** | ✅ **86 — 97,73 %** | **80** |
+
+🥇 **«Denegado» era «denegado POR ESA RUTA», y la ruta no obvia estaba DENTRO del artefacto que ya se tenía
+clonado**: `urls.latest` convive con `urls.direct_download` en el mismo JSON de cada fuente. **Rendimiento del
+canal ×20.** ⇒ **`Patrón 118`.**
+
+## 723. Marcador del sobre `compose/predictions_pasada95.md` — **8 ACIERTOS · 1 REFUTADA · 1 INPUNTUABLE** — 2026-12-28, pasada 95
+
+**Sello en commit propio `01f0896`, ANTES de la primera búsqueda, de la primera llamada a la API y del primer
+clon de artefacto medido. NO se ha anotado** (chequeo 8 de la puerta: `git diff` vacío).
+
+| predicción | veredicto | medida |
+|---|---|---|
+| **`95-P1`** el canal directo cae en clase BAJA (`D2/D1 < 50 %`) | ✅ **ACIERTO** | **`11/225 = 4,89 %`**, control positivo a `200`, control negativo a `000`. **Mecanismo nombrado y confirmado: dominios de operador, la misma clase que los 44 × `000` de `G94-1`** |
+| **`95-P2(a)`** adopción de `licenses.txt` en clase 0–1 %, probablemente exactamente 0 | ✅ **ACIERTO** | **`0 de 80` = 0,00 %**, sobre `D3' = 80 ≥ n_min_adopcion = 30` **sellado antes de conocerlo** |
+| **`95-P2(b)`** ningún feed con `license_spdx_id` relleno | ⚠️ **ACIERTO VACUO** | **0 feeds publican el fichero, así que el campo que vive DENTRO de él no puede estar relleno.** 🔴 **La predicción no podía fallar: es el `89-P1` de `retail` cometido contra mi propio sello.** Se puntúa y se descuenta |
+| **`95-P3(a)`** el «denominador listo» de la 94 **no** trae ≥ 100 URLs descargables | ✅ **ACIERTO** | **`0` URLs de feed descargables** en `gtfs-world-expiry`; 21 columnas y **ninguna de URL** |
+| **`95-P3(b)`** el segundo censo **sí** enumera ≥ 100 | ✅ **ACIERTO** | **`6.958`** con `urls.scheduled`. **Las dos mitades se sellaron en direcciones OPUESTAS y las dos aciertan** |
+| **`95-P4`** solape entre los dos censos **< 90 %** del menor | 🔴 **REFUTADA** | **`3.614/3.615 = 99,97 %`.** 🥇 **Y el motivo vale más que la predicción: ver §724** |
+| **`95-P5(a)`** `feed` solo ≤ 2 de 10 pertenecientes | ✅ **ACIERTO** | **`0 de 10`** |
+| **`95-P5(b)`** `gtfs feed` ≥ 7 de 10 | ✅ **ACIERTO** | **`10 de 10`.** Las dos mitades por separado, tras el `85-P5` |
+| **`95-P6`** el chequeo 13 NUEVO da ≥ 1 rojo por el mecanismo nombrado | ✅ **ACIERTO** | **9 rojos, de los cuales 6 por el mecanismo EXACTO predicho** (una cifra de feeds sin su denominador en la misma expresión) **y 3 por otro** (ver `95-D8`). **Obligación 92 aplicada: los 3 ajenos NO se apuntan** |
+| **`95-P7(a)`** ningún censo trae campo de REGIÓN propio | ✅ **ACIERTO** | **0 de 2.** Los dos traen `country` / `country_code`; **ninguno trae región** |
+| **`95-P7(b)`** LATAM vuelve a ser HUECO o INPUNTUABLE | ⚠️ **ACIERTO POR LA LETRA, FALSADOR DEMASIADO BASTO** | **LATAM = `20 < 30` ⇒ INPUNTUABLE, sí.** 🔴 **Pero pasó de `0 fuentes` (HUECO literal, cuatro pasadas) a `20 feeds abiertos y medidos`, y el falsador sellado no distingue esas dos cosas.** Ver `95-D9` |
+
+🔑 **8 de 10 no es tan buen resultado como parece, y se dice: `95-P2(b)` fue VACUA y `95-P7(b)` acertó con un
+falsador incapaz de registrar el cambio real.** **El valor de la pasada no está en los aciertos: está en la
+REFUTADA (`95-P4`) y en los dos defectos que esos dos aciertos blandos destaparon.**
+
+## 724. 🥇🥇🥇 **Dos dueños no son dos fuentes: la obligación 105 se satisfizo mirando el propietario equivocado** — 2026-12-28, pasada 95
+
+**`95-P4` se selló sobre tres premisas heredadas, las tres ciertas, y la conclusión era falsa:** dueños
+distintos (✅ `munimtechnologies` frente a `gtfs-zone`), licencias **opuestas** (✅ Apache-2.0 frente a
+AGPL-3.0 — **la 94 lo anotó como *«un hallazgo en sí»***) y criterios de inclusión presuntamente distintos.
+
+| | |
+|---|---|
+| ids de (a) `gtfs-world-expiry` | **3.615** |
+| ids de (b) `gtfs-zone-feed-list` en el espacio `md:` | **6.869** |
+| **intersección** | 🔴 **3.614 — el 99,97 % del censo menor** |
+| intersección con `tl:` · `ntd:` · `transitous:` | **0 · 0 · 0** |
+
+🔑 **(a) no es un segundo censo del mundo: es una RE-MEDICIÓN de UN SOLO espacio de nombres de (b).** (b) es la
+**unión de cuatro catálogos** (`md` 6.869 · `tl` 5.013 · `transitous` 3.944 · `ntd` 1.253); (a) cubre el `md:` y
+**nada más**.
+⇒ **La propiedad que hacía falta comprobar no era la del REPOSITORIO sino la del *UPSTREAM*, y se comprueba con
+una intersección de identificadores, que cuesta diez líneas.** ⇒ **`Patrón 120`.** Queda como **`G95-3`**.
+📌 **Y (a) no se descarta: se re-etiqueta.** Es un medidor de caducidad de alta calidad (`days_left`,
+`feed_end_date`, `class`) que (b) no tiene. **El defecto nunca fue del artefacto: fue de la etiqueta que la 94
+le puso leyendo su descripción en vez de sus datos** (`95-P3`).
+
+## 725. 🔧 **Nueve defectos, cinco impresos por los controles antes de tocar un dato** — y las nominaciones para la pasada 96 — 2026-12-28, pasada 95
+
+- **`95-D1`** 🔴🔴 **`89-D3` DE `retail` RENACIDO, Y EN LA DIRECCIÓN CARA.** `CUTR-at-USF/gtfs-realtime-validator`
+  (99★) salió **`PROPIETARIA`** y **es Apache-2.0**. Su `LICENSE` de 620 B dice *«All rights reserved.»* en la
+  línea 2 y *«Licensed under the Apache License, Version 2.0»* en la 4. **El detector exigía el marcador del
+  TEXTO COMPLETO (`Version 2.0, January 2004`) y esto es la CABECERA CORTA, que no lo lleva**; al no casar cayó
+  en la clase residual y `All rights reserved` disparó `PROPIETARIA`. 🔑 **Apache-2.0 tiene al menos TRES formas
+  de declaración —texto completo, cabecera corta y `NOTICE`— y un detector de texto completo ve una.**
+  **La API decía `NOASSERTION`: los dos canales fallaron a la vez. Sólo leer los 620 bytes lo resolvió.**
+- **`95-D2`** 🥇 **UN QUINTO CANAL DE DECLARACIÓN: EL MANIFIESTO DEL ECOSISTEMA.** `UrbanAnalyst/gtfsrouter`
+  (107★) es **`GPL-3` en `DESCRIPTION`** (R) y `michaelpersonal/trip-optimizer` (36★) es **`MIT` en
+  `package.json`** (Node). **Las 18 grafías × 2 ramas devolvieron NADA en los dos, y el campo de la API también
+  `None`.** ⇒ **R → `DESCRIPTION` · Node → `package.json` · Python → `pyproject.toml` · Rust → `Cargo.toml` ·
+  Maven → `pom.xml`.** 🔴 **La ceguera apunta hacia «sin licencia», que es la lectura más cara.** ⇒ `Patrón 119`.
+- **`95-D3`** 🔴 **EL PROXY DE ESTE ENTORNO NO REENVÍA `Range`.** Las **dos** formas del endpoint de GCS
+  (`/storage/v1/b/…/o/…?alt=media` y `/mdb-latest/…`) devuelven **`200` con el cuerpo ENTERO** ante
+  `-r -262144`. **Coste del descubrimiento tardío: 722.197.632 B bajados donde bastaban ~5 MB de índices.**
+  **Todo plan de lectura por rangos en este entorno queda anulado: compruébese la cabecera ANTES de diseñar.**
+- **`95-D4`** 🔴 **`000` NO DISTINGUE «NO EXISTE» DE «RECHAZADO».** El control negativo inventado
+  (`qqzzyx-no-existe-pasada95.example`) y un dominio REAL bloqueado devuelven **el mismo código**; sólo la traza
+  `[agent-proxy]` desambigua. 🔑 **Un control negativo que devuelve lo mismo que un fallo real no es un
+  control.** ⇒ **Los 44 × `000` de `G94-1` NO pueden leerse como «los dominios están caídos».**
+- **`95-D5`** **La obligación 11 mordió mi propia cadena de comandos.** `grep -c` imprimió `0` **y salió 1**,
+  abortando un `&&` a mitad de una verificación. **La lección está escrita en esta KB desde el `89-D1` de
+  `retail` y la encadené igual.**
+- **`95-D6`** **`pertenece()` tiene FALSOS NEGATIVOS**: `motis-project/motis` y `hove-io/navitia` son transporte
+  y salieron ❌ porque su descripción no lleva ninguna de las 38 agujas. ⇒ **El `5 de 10` de `gtfs` es un SUELO,
+  no una medida.** **No altera ninguna de las dos mitades selladas de `95-P5`** (`0 de 10` y `10 de 10` no
+  dependen de esas filas).
+- **`95-D7`** 🔴🔴 **`94-D3` RENACIDO EN MI PROPIA PUERTA, Y LA 94 YA LO HABÍA DEJADO ESCRITO.** El chequeo 9
+  ancló a `[Rr]uido[^#]{0,40}#` y devolvió **MAX `#638`** — la numeración **ABANDONADA** (`Censo de ruido, #638`,
+  pasada 77) que `94-D3` identificó explícitamente. **Arreglado anclando al rótulo VIVO `Serie de ruido #NN`
+  (máximo real `#34`).** **Segunda cara del mismo defecto:** el chequeo 11 marcó las secciones `1..6` de
+  `trends.md` como duplicadas y son **PREEXISTENTES** (12 ya en el sello). ⇒ **Un chequeo de higiene de UNA
+  pasada compara contra LA BASE, nunca contra el absoluto.**
+- **`95-D8`** **El chequeo 13 NUEVO sobre-dispara con el token `feed`.** De sus 9 rojos, **6 eran el mecanismo
+  predicho** (una cifra de feeds sin denominador en la misma expresión, **corregidos los 6**) y **3 son del
+  instrumento**: la tabla de la sonda de ruido, donde `feed` es el **TÉRMINO DE BÚSQUEDA MEDIDO** y no una
+  población de feeds. **Y el chequeo 12, heredado de la 94, dispara sobre cualquier párrafo que MENCIONE una
+  clase de permiso, incluido uno que denuncia una MALA clasificación** (`95-D1`). **Obligación 92 aplicada con
+  disciplina: los rojos ajenos al mecanismo nombrado NO se apuntan como acierto de `95-P6`.**
+  🔑 **Y el chequeo 7 cierra la terna con `89-D7` de `retail` en su TERCERA forma.** *«Un valor con FORMA de slug
+  no es un slug»*: `retail` lo encontró como **ruta de fichero** (`dir/file.tsv`); esta pasada lo encuentra además
+  como **ruta de host** (`storage.googleapis.com/mdb-latest`) y —la que no estaba prevista— como **FRACCIÓN**
+  (`D2/D1`, `3.614/3.615`). **Sus 5 rojos finales son los 5 falsos positivos; los 3 slugs REALES sin enlazar que
+  encontró se corrigieron.** ⇒ **Detectar un slug por su forma es indecidible contra texto que contiene
+  matemáticas: la guarda se queda como HEURÍSTICA y sus supervivientes SE IMPRIMEN PARA AUDITORÍA**, exactamente
+  como `retail` la dejó.
+- **`95-D9`** ⚠️ **UN FALSADOR DEMASIADO BASTO PARA EL CAMBIO QUE MEDÍA.** `95-P7(b)` selló *«LATAM vuelve a ser
+  HUECO o INPUNTUABLE»* y acertó — pero LATAM pasó de **`0` fuentes** a **`20` feeds abiertos y medidos**, y el
+  falsador **no distingue esas dos cosas**. 🔑 **Un umbral (`n_min`) es la herramienta correcta para no publicar
+  una tasa floja, y la herramienta EQUIVOCADA para detectar que la cobertura ha cambiado de naturaleza.**
+  **Hacen falta los dos, y el sello sólo llevaba uno.**
+
+### LÍMITES DE FUENTE MEDIDOS EN ESTA PASADA
+
+✅ **FUNCIONA:** `raw.githubusercontent.com` (200) · `gh api search/repositories` (estrellas, `pushed_at`,
+`license.spdx_id`) · `git ls-remote` **y `git ls-remote --symref`**, que confirma la rama por defecto en vez de
+suponerla · **`storage.googleapis.com/mdb-latest` (200, `application/zip`) — EL CANAL NUEVO DE ESTA PASADA** ·
+`WebSearch` (las 8 consultas obligadas).
+🔴 **NO FUNCIONA:** **los dominios de operador de transporte, 214 de 225** · `curl -sI` (**403, 17ª pasada** —
+úsese `curl -s -o /dev/null -w '%{http_code}'` o `-o -`) · la cabecera **`Range`** (`95-D3`) · `gh api
+repos/{slug}` (403, *«sessions are bound to their configured repositories»*).
+🔴 **El campo `license` de la API volvió a fallar: 2 de 23 filas** (`NOASSERTION` sobre un Apache-2.0 real, y
+`None` sobre un `GPL-3` declarado en `DESCRIPTION`). **Sigue siendo una afirmación de tercero.**
+📌 **`gmilano/travel-kb` hubo que adjuntarlo con `add_repo(access:push)` antes de poder empujar: presupuéstese
+ese paso.**
+
+### ⛔ MEDIDO Y NO VIRGEN — NO REABRIR
+
+Lo heredado de la 74–94, **y nuevo de la 95: los tres denominadores anidados y sus cifras** (`D1` 6.958 / 2.650,
+`D2` 11 y 86, `D3` 5 y 80) · **la adopción CERO de `licenses.txt` sobre `D3' = 80`** · **la existencia y la
+no-normatividad de `feed_license`** (0 menciones en 152.127 B) · **los nueve campos normativos de
+`feed_info.txt`** · **el censo de 48 ficheros sobre `D3'`** · **el solape 3.614/3.615 y los cuatro espacios de
+nombres de (b)** · **las 21 columnas de (a) sin columna de URL** · **las concesiones leídas de 23 repositorios**.
+
+### SATURADO / PRODUCE
+
+- **SATURADAS:** las **CUATRO consultas REGIONALES** (duodécima pasada consecutiva sin repositorio nuevo:
+  devuelven prensa de industria, no código).
+- ✅ **PRODUCE, Y ROMPE LA RACHA:** **las CUATRO consultas GLOBALES dieron CINCO agentes reales con concesión
+  leída** (`alibaba-flyai/flyai-skill` 1.320★ · `TelivityAI/otaip` · `zero-to-mastery/travel-guide` ·
+  `Trunks820/Yuntu` · `michaelpersonal/trip-optimizer`). **Primera pasada en once con saldo global positivo.**
+  🔴 **Con un matiz: el slug que daba la búsqueda para OTAIP (`OpenTravelAI/otaip`) NO EXISTE; el real salió de
+  `search/repositories`.**
+- ✅ **SIGUE PRODUCIENDO: LA SONDA DE RUIDO SOBRE EL NOMBRE PROPIO** — `urls.latest` salió de leer el catálogo
+  que ya se tenía.
+- ⚠️ **HUECOS NUEVOS Y DECLARADOS:** `G95-1` a `G95-8` en `intel/market.md`. 🥇 **`G95-1` es la nominación.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 96
+
+1. 🥇🥇 **`G95-1` — REHACER LA TASA DE `feed_license` SOBRE `D3' = 80`, NO SOBRE 17.** *El mejor hallazgo de
+   esta pasada tiene el denominador más pequeño.* **Pregunta falsable: de los feeds abiertos que traen
+   `feed_info.txt`, ¿qué proporción publica `feed_license`, y es distinta por región?** **Candidatos ya medidos
+   y nombrados:** el canal espejo (`urls.latest`, 97,73 % de éxito), `mobility-database-catalogs` ya clonado,
+   y el lector de zip de `pasada95_censo_adopcion.py`, **que ya trae autotest de 12 familias**. 🔴 **Estratifíquese
+   por región desde el principio (`G95-4`/`G95-6`) y declárese `n_min_adopcion` ANTES de ver el dato.**
+2. 🥇 **`G95-5` — LEER LO QUE CONTIENE UN `feed_license`.** Se detectó la COLUMNA; **nadie ha leído los
+   VALORES**. De si son URLs, SPDX o prosa libre depende si la receta del `Patrón 117` se puede automatizar o
+   sólo semiautomatizar. **Zero red adicional: los mismos 80 zips.**
+3. 🔴 **ARREGLAR `95-D1` EN EL LECTOR ANTES DE USARLO**: resuélvase la familia NOMBRADA primero y añádanse las
+   **tres formas de Apache-2.0** (texto completo, cabecera corta, `NOTICE`). **Hasta que eso esté, toda fila
+   `PROPIETARIA` de esta KB es sospechosa en la dirección cara.**
+4. 🔴 **AÑADIR EL MANIFIESTO DEL ECOSISTEMA AL BARRIDO** (`95-D2`): `DESCRIPTION`, `package.json`,
+   `pyproject.toml`, `Cargo.toml`, `pom.xml`. **Cinco ficheros más por repositorio, y cierra una clase entera de
+   falsos «sin licencia».**
+5. **`G95-7` — ¿POR QUÉ `attributions.txt` TAMBIÉN ESTÁ A CERO?** Dos mecanismos oficiales sin uso y uno
+   extraoficial en uso es un patrón; con `n = 28` es un indicio. **Mídase sobre 80.**
+6. ✅ **CERRADO Y NO RE-NOMINAR: `G94-6`.** Contestado con `0 de 80` por encima del `n_min` sellado.
+   🔴 **Y `G94-1` sigue cerrado por canal: NO se re-nomine la clasificación POR PERMISO sin un canal nuevo.**
+7. ⚠️ **DEUDA DE IDIOMA, OCTAVA PASADA DE FLOTA** (`ja`/`hi`/`th`/`vi`/`ko`/`id`): **el censo tiene 1.539 feeds
+   japoneses** y esta KB no ha medido una sola vez en japonés. 🔴 **Y la deuda de `retail` sigue abierta y ahora
+   es más urgente: `families_in()` no lee `PROPIETARIO` ni `TODOS LOS DERECHOS RESERVADOS`, y LATAM acaba de
+   entrar en este plano con 20 feeds.**

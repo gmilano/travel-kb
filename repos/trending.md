@@ -13,6 +13,76 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 95: **`licenses.txt` existe en la norma y en 0 de los 80 feeds ABIERTOS (`D3'`)**, mientras un campo que la norma NO define viaja en 6 de los 17 (`D3''`) que traen `feed_info.txt` — y el canal del operador está 20 veces más cerrado que el del espejo
+
+**Nueve repositorios con la concesión LEÍDA AL CUERPO** (18 grafías × 2 ramas por `raw.githubusercontent.com`),
+y **dos** cuya concesión **no estaba en ningún fichero de concesión sino en el manifiesto del ecosistema**
+(`95-D2`). **Nunca el campo `license` de la API**, que esta pasada vuelve a pillar fallando.
+
+### La respuesta a `G94-6`, con los tres denominadores declarados ANTES de medir
+
+| | `D1` enumerados | `D2` descargados | `D3` abiertos | con `licenses.txt` |
+|---|---:|---:|---:|---:|
+| **canal DIRECTO** (dominio del operador) | 225 muestreados de **6.958** | 🔴 **11 — 4,89 %** | **5** | **0** |
+| **canal ESPEJO** (`storage.googleapis.com/mdb-latest`) | 88 muestreados de **2.650** | ✅ **86 — 97,73 %** | **80** | 🔴 **0 — 0,00 %** |
+
+🥇 **`D3' = 80` supera el `n_min_adopcion = 30` SELLADO EN EL SOBRE, así que la cifra es PUBLICABLE: la adopción
+de `licenses.txt` en el mundo medible es CERO.**
+🔑 **Y la obligación 82 vuelve a pagar la pasada entera: «denegado» era «denegado POR ESA RUTA».** Con el canal
+directo, `D3 = 5` y la nominación se quedaba INPUNTUABLE. **La ruta no obvia estaba dentro del propio
+artefacto** — `urls.latest`, el espejo que aloja MobilityData — **y multiplica el rendimiento del canal por 20.**
+
+### 🥇🥇🥇 Dónde vive el permiso HOY: un campo que la norma no define
+
+| declaración | presencia (con su denominador PEGADO) | ¿la define la referencia GTFS? |
+|---|---:|---|
+| **`feed_license`** (columna de `feed_info.txt`) | **6 de 17** feeds con `feed_info.txt` | 🔴 **NO — `0` menciones en 152.127 B** |
+| `urls.license` (campo del CATÁLOGO) | **12 de 28** | n/a — no es GTFS |
+| **`licenses.txt`** (fichero de la norma) | 🔴 **0 de 80** | ✅ **SÍ — 3 menciones** |
+| `attributions.txt` (fichero de la norma) | 🔴 **0 de 28** | ✅ **SÍ — 5 menciones** |
+
+🔑 **DOS mecanismos oficiales a cero y uno extraoficial en uso.** **La industria resolvió el problema antes que
+el comité y por otra vía; el comité especificó una vía distinta y todavía no la usa nadie.**
+🔴 **`G94-5` se extiende a un TERCER artefacto:** `aiomobilitydatabase` tampoco menciona `licenses.txt`,
+`license_spdx_id` ni `licensed_table_name` en ningún fichero. **Tres de tres implementaciones del plano
+desconocen el estándar.**
+
+### El censo de ficheros de un feed real, sobre `D3' = 80`
+
+Todas las cifras de este párrafo van sobre el MISMO denominador, **`D3' = 80` feeds ABIERTOS**:
+`agency.txt` · `routes.txt` · `stop_times.txt` · `stops.txt` · `trips.txt` **79 de 80 (98,75 %)** · `calendar.txt`
+**77** · `calendar_dates.txt` **70** · `shapes.txt` **69** · `feed_info.txt` **58 (72,50 %)** ·
+`fare_attributes.txt` **24** · `transfers.txt` **23** · `fare_rules.txt` **21** · `frequencies.txt` **17** ·
+`areas.txt` · `booking_rules.txt` · `linked_datasets.txt` **7** · `translations.txt` **4** · `pathways.txt` **3** ·
+`levels.txt` · `attributions.txt` · `rider_categories.txt` **2** · **`licenses.txt` 0** · **`timeframes.txt` 0**.
+**48 ficheros distintos.**
+📌 **`licenses.txt` queda por debajo del opcional más raro que SÍ se usa.** No es «poco adoptado»: **es cero,
+en un corpus donde hasta `rider_categories.txt` aparece dos veces.**
+
+### 🔴 `95-D1` — `89-D3` DE `retail`, RENACIDO, Y EN LA DIRECCIÓN CARA
+
+[CUTR-at-USF/gtfs-realtime-validator](https://github.com/CUTR-at-USF/gtfs-realtime-validator) (99★) salió
+clasificado **`PROPIETARIA`**. **Es Apache-2.0.** Su `LICENSE` de 620 B dice, en este orden:
+
+```
+Copyright (C) 2015-2019 Nipuna Gunathilake, University of South Florida
+All rights reserved.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+```
+
+🔑 **El clasificador exigía el marcador del TEXTO COMPLETO (`Version 2.0, January 2004`) y esto es la CABECERA
+CORTA de Apache-2.0, que no lo lleva.** Al no casar, cayó en la familia residual y **`All rights reserved`
+disparó `PROPIETARIA`**. ⇒ **Exactamente el defecto que `retail` compró en su `89-D3` con la OpenLDAP Public
+License, y en la misma dirección: una concesión PERMISIVA archivada como PROHIBITIVA.**
+🔴 **La lección estaba escrita en la flota y se volvió a pagar.** **Arreglo: resuélvase la familia NOMBRADA
+primero, y recuérdese que Apache-2.0 tiene al menos TRES formas de declaración —texto completo, cabecera corta,
+y `NOTICE`— y un detector de texto completo sólo ve una.**
+📌 **La API decía `NOASSERTION` para esta fila, así que los dos canales fallaron a la vez y en direcciones
+distintas.** **Sólo leer los 620 bytes lo resolvió.**
+
+---
+
 ## 2026-12-28 — pasada 94: **el permiso se mudó DENTRO del feed** — `licenses.txt` ya es norma GTFS con el diseño exacto que la 93 propuso, y ninguna de las dos implementaciones del plano lo conoce todavía
 
 **Seis repositorios nuevos con la concesión LEÍDA AL CUERPO**, todos salidos de la sonda `#34` sobre nombres

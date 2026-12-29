@@ -4110,3 +4110,56 @@ clasificación por permiso NO se puede automatizar aunque se alcanzaran las 45 U
 📌 **Segundo hallazgo del README, y contradice al esquema: dice que una licencia puede incluir «additional
 notes», pero `schema.json` declara `additionalProperties: false` sobre `License` y sólo admite cuatro campos.
 El documento promete una extensibilidad que el validador rechaza.**
+
+---
+
+## 2026-12-28 — pasada 95: **el vertical de datos de transporte, y el ERP que no existe**
+
+### El vertical que las ocho consultas vuelven a confirmar que NO EXISTE
+
+Undécima pasada preguntando por un **ERP/CRM de travel open source bajo licencia permisiva tipo MIT o
+Apache-2.0 —es decir, que NO restrinja la distribución de un módulo propietario encima—**, y la respuesta no
+cambia.
+Lo que devuelve la consulta `open source platform travel ERP CRM MIT Apache`, leído y clasificado:
+
+| Candidato | Licencia | Veredicto para un engagement |
+|---|---|---|
+| [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) | **Apache-2.0** (11.906 B leídos, 1.192★, push 2026-12-26) | ✅ **La única base permisiva real. NO es de travel: es un ERP genérico de la ASF.** Los flujos de travel se construyen encima |
+| **ERPNext** | GPL-3.0 (según su propia documentación) | 🔴 Copyleft fuerte: módulo propietario NO |
+| **Icaro** (SourceForge) | GPL-2.0 | 🔴 Copyleft, y **no está en GitHub**: no se pudo leer la concesión por el canal de esta KB |
+| **TravelCRM** (PyPI) | 🔴 **sin licencia declarada en el listado** | 🔴 No se publica como opción: **afirmación de tercero sin fichero** |
+| **Travilo**, **PHPTravels** | 🔴 material de proveedor, sin concesión verificable | 🔴 Fuera |
+
+🔑 **El hueco es estructural y ya es una conclusión, no una ausencia de búsqueda:** *no hay ERP de travel open
+source permisivo, y el camino sigue siendo **Odoo (LGPL-3.0, módulos propietarios SÍ permitidos)** o **OFBiz
+(Apache-2.0)** más módulos de dominio.* **Que la respuesta se repita once veces es información; dejar de
+preguntar la convertiría en silencio.**
+
+### 🥇🥇 El vertical que SÍ existe y esta pasada deja listo: la capa de datos de transporte
+
+**No es una plataforma de hotel: es la infraestructura de datos sobre la que se monta un planificador, un
+agente de movilidad o una diligencia de fuentes.** Todas las concesiones leídas por bytes:
+
+| Pieza | Repo | Licencia (LEÍDA) | Papel en el stack |
+|---|---|---|---|
+| **Censo de feeds** | [gtfs-zone/gtfs-zone-feed-list](https://github.com/gtfs-zone/gtfs-zone-feed-list) | 🔴 **AGPL-3.0** (código) · datos con atribución por catálogo | **6.958 feeds con URL + `country_code` + `state`.** El denominador del mundo |
+| **Catálogo + espejo** | [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs) | CC0-1.0 | **2.650 fuentes `schedule` con `urls.latest`: el único canal de descarga que funciona desde un entorno restringido** |
+| **Validación** | [MobilityData/gtfs-validator](https://github.com/MobilityData/gtfs-validator) | **Apache-2.0** | Puerta de calidad de la ingesta |
+| **Cliente tipado** | [raman325/aiomobilitydatabase](https://github.com/raman325/aiomobilitydatabase) | **Apache-2.0** | Paginación resuelta |
+| **Caducidad** | [munimtechnologies/gtfs-world-expiry](https://github.com/munimtechnologies/gtfs-world-expiry) | **Apache-2.0** | `days_left` y `feed_end_date` sobre 3.615 feeds |
+| **Ruteo encima** | [valhalla/valhalla](https://github.com/valhalla/valhalla) · [graphhopper/graphhopper](https://github.com/graphhopper/graphhopper) | **MIT** · **Apache-2.0** | Ya en esta KB desde la 1ª pasada |
+
+🔴 **La asimetría de licencia que decide el diseño:** el **censo** es AGPL-3.0 y el **catálogo** es CC0-1.0.
+⇒ **Úsese el catálogo como dependencia del producto y el censo como herramienta de análisis fuera del binario
+entregado**, o resuélvase con legales. **La dirección de la restricción se nombra (obligación 110): AGPL-3.0
+restringe la DISTRIBUCIÓN y la oferta como servicio del código derivado; no restringe el uso de los datos, que
+van bajo su propia atribución.**
+
+### 🔑 Lo que esta pasada cambia en la receta de diligencia de un vertical de datos
+
+La 94 dejó escrito: *«¿trae el feed su propio `licenses.txt`?»*. **Medido: 0 de los 80 feeds ABIERTOS (`D3'`, por encima del `n_min_adopcion = 30` sellado).** La pregunta correcta,
+ahora con bytes detrás, es **triple y en este orden**: **(1) `feed_license` en `feed_info.txt`** — fuera de la
+norma pero **en uso en 6 de 17** —, **(2) `urls.license` del catálogo** — **12 de 28**, afirmación de un
+tercero —, **(3) `licenses.txt`** — **0 de 80**, lo que la norma pide.
+📌 **Un vertical de datos de transporte se audita con un lector de CSV, no con un abogado por fuente — pero
+sólo si el lector mira los tres sitios.**

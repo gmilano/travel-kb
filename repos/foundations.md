@@ -6944,3 +6944,85 @@ esta pasada midió que **`licenses.txt` ya es un fichero OPCIONAL de la norma** 
 **`SPDX ID`**, de primera clase) **XOR** `custom_license_url`, y **`licensed_table_name` para granularidad por
 tabla**. 🔑 **La línea 42 de este fichero lleva pasadas diciendo que la norma no pedía el permiso. Ya lo pide
 —desde la especificación, no desde el catálogo— y esta pasada lo leyó en la referencia, no en prensa.**
+
+---
+
+## 2026-12-28 — pasada 95: **la capa de censos del transporte público, con su concesión leída** — y el repo que la 94 llamó «denominador listo para usar» NO trae una sola URL descargable
+
+### Repos fundacionales nuevos, concesión LEÍDA AL CUERPO (18 grafías × 2 ramas)
+
+| Repo | Licencia (LEÍDA) | Stars | Último push | Por qué importa | ¿Base para AI? |
+|---|---|---:|---|---|---|
+| [MobilityData/gtfs-validator](https://github.com/MobilityData/gtfs-validator) | **Apache-2.0** (11.327 B vía `master:LICENSE`) | 439 | 2026-12-23 | El validador canónico de GTFS, del mismo cuerpo que mantiene el catálogo mundial. **Si un pipeline ingiere feeds, esto es la puerta de calidad, y es permisivo** | Sí — tool de validación para un agente de ingesta |
+| [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) | **Apache-2.0** (11.906 B vía `master:LICENSE`) | 1.192 | 2026-12-26 | ERP/CRM de la ASF. **No es travel, y por eso entra:** las ocho consultas confirman por enésima vez que **no existe un ERP de travel open source permisivo**, y OFBiz es la base genérica sobre la que construirlo sin copyleft | Sí — back-office de agencia/tour operador bajo licencia que admite módulos cerrados |
+| [transitland/transitland-atlas](https://github.com/transitland/transitland-atlas) | **CC-BY-4.0** (18.657 B vía `main:LICENSE.txt`) | 204 | 2026-12-28 | Directorio abierto de feeds y operadores. **Uno de los CUATRO catálogos de los que se compone el censo de 17.079 registros** | Como DATOS, no como código — CC-BY obliga atribución |
+| [munimtechnologies/gtfs-world-expiry](https://github.com/munimtechnologies/gtfs-world-expiry) | **Apache-2.0** (11.357 B vía `main:LICENSE`) | 0 | 2026-11-27 | Mide la CADUCIDAD de los feeds del mundo: `feed_end_date`, `days_left`, clase de expiración, sobre 3.615 feeds | 🔴 **Como detector de obsolescencia, SÍ. Como censo de feeds, NO — ver abajo** |
+| [gtfs-zone/gtfs-zone-feed-list](https://github.com/gtfs-zone/gtfs-zone-feed-list) | 🔴 **AGPL-3.0** (34.523 B vía `main:LICENSE.txt`) | 1 | 2026-12-28 | **El censo de verdad: 17.079 registros, 8.420 feeds, 6.958 con URL descargable, con `country_code`, `bbox`, `state` y contenido verificado.** Unión de 4 catálogos (`md` 6.869 · `tl` 5.013 · `transitous` 3.944 · `ntd` 1.253) | 🔴 **Como DATOS sí; el CÓDIGO es AGPL-3.0 — copyleft de red.** Los datos llevan su propia atribución por catálogo (CC-BY-4.0 · CC0-1.0 · dominio público EE. UU.) |
+| [raman325/aiomobilitydatabase](https://github.com/raman325/aiomobilitydatabase) | **Apache-2.0** (11.342 B vía `main:LICENSE`) | 0 | 2026-12-16 | Cliente async del Mobility Database: evita reimplementar la paginación | Sí — capa de acceso tipado |
+| [public-transport/gtfs-rt-inspector](https://github.com/public-transport/gtfs-rt-inspector) | **ISC** (727 B vía `main:license.md`) | 60 | 2026-02-26 | Inspección y análisis de cualquier feed GTFS-Realtime desde el navegador | Sí — ISC es permisiva; útil como referencia de parsing RT |
+| [conveyal/gtfs-lib](https://github.com/conveyal/gtfs-lib) | **BSD-2** (1.292 B vía `master:LICENSE`) | 82 | 2024-05-16 | Carga y guarda feeds GTFS de tamaño arbitrario con persistencia | Sí, con cautela — **28 meses sin push** |
+| [itinero/GTFS](https://github.com/itinero/GTFS) | **MIT** (1.075 B vía `master:LICENSE`) | 72 | 2022-04-25 | Implementación .NET de GTFS | 🔴 **56 meses sin push: cítese como referencia, no como dependencia** |
+
+**Nueve filas reales, todas con la concesión leída por bytes.** 🔴 **Y tres que se midieron y NO entran como
+fundacionales permisivos porque son copyleft —GPL-3.0 y GPL-2.0 restringen la DISTRIBUCIÓN de un derivado
+cerrado, no el uso interno—:** [ad-freiburg/pfaedle](https://github.com/ad-freiburg/pfaedle)
+(**GPL-3.0**, 35.147 B leídos, 307★ — map-matching excelente, copyleft fuerte),
+[patrickbr/gtfstidy](https://github.com/patrickbr/gtfstidy) (**GPL-2.0**, 15.220 B, 151★) y
+[simovilab/databus-admin](https://github.com/simovilab/databus-admin) (**Apache-2.0**, 11.405 B, 84★, pero
+**16 meses sin push**).
+
+### 🥇🥇🥇 `95-P3`: la frase que la 94 me entregó era FALSA en su parte operativa, y se selló apostando a eso
+
+La 94 escribió, literal: *«`gtfs-world-expiry` ya enumera feeds ACTIVOS del catálogo mundial: **es el
+denominador listo para usar, sin construirlo**»*. **Esta pasada lo auditó antes de usarlo (obligación 111) y
+el resultado es el contrario:**
+
+| censo | filas | columnas | URLs de feed **descargables** en el repo |
+|---|---:|---:|---:|
+| **(a)** `gtfs-world-expiry` · `world/2026-10-29/feeds.csv` | 3.615 | 21 | 🔴 **0** |
+| **(b)** `gtfs-zone-feed-list` · `data/feeds.json` | 8.420 | 32 claves | ✅ **6.958** |
+
+🔑 **Las 21 columnas de (a) son `id, country, subdivision, provider, name, source, status, result, error,
+zip_bytes, ranged, requests, bytes_read, services, first_date, last_date, feed_end_date, days_left, class,
+end_md, tail_cut`. NO HAY COLUMNA DE URL.** Las 117 filas que contienen `http` lo llevan **dentro de `name`**,
+como prosa: *«Raw data from the Spanish National Access Point, powered by MIMTRANS (https://…)»*. **Ninguna
+termina en `.zip`.** Y `sources.csv` trae `producer_host` —`api.gtfs-data.jp`— **que es un HOST, no una URL.**
+📌 **Lo que la 94 leyó de ese repositorio fueron 11.356 B de fichero de licencia. Nadie abrió un fichero de
+datos.** 🔑 **«Ya enumera feeds activos» era una lectura de la DESCRIPCIÓN del repositorio — una promesa del
+autor — tomada por un censo.** **Es la misma clase de error que el campo `license` de la API: un metadato de
+tercero leído como si fuera el dato.**
+⚠️ **Y (a) SÍ sirve, para otra cosa:** es un medidor de caducidad de alta calidad (`days_left`,
+`feed_end_date`, `class`). **El defecto no es el artefacto: es la etiqueta que se le puso.**
+
+### 🔴 `95-P4` REFUTADA, y el motivo vale más que la predicción: DOS DUEÑOS NO SON DOS FUENTES
+
+Se selló que el solape entre los dos censos sería **< 90 % del censo menor** (dueños distintos, criterios
+distintos, licencias opuestas Apache-2.0 frente a AGPL-3.0). **Medido: `3.614 / 3.615 = 99,97 %`.**
+
+| | |
+|---|---|
+| ids de (a) | **3.615** |
+| ids de (b) en el espacio de nombres `md:` | **6.869** |
+| intersección | **3.614** — y **0** con `tl:`, `ntd:` y `transitous:` |
+
+🔑 **(a) no es un segundo censo del mundo: es una RE-MEDICIÓN de UN SOLO espacio de nombres de (b).** (b) es la
+**unión de cuatro catálogos**; (a) cubre exactamente el `md:` y nada más. ⇒ **La obligación 105 («dos censos de
+dueños distintos») se dio por satisfecha mirando los propietarios de los repositorios, y la propiedad que hacía
+falta era la del *upstream*.** 🥇 **DIVERSIDAD DE DUEÑO NO ES DIVERSIDAD DE FUENTE, y esta KB acaba de pagar la
+diferencia.** Queda como `G95-3`.
+
+### 🔴 `95-D2`: UN QUINTO CANAL DE DECLARACIÓN — EL MANIFIESTO DEL ECOSISTEMA
+
+`retail` encontró el cuarto (un **badge de README**). **Travel añade el quinto, y es sistemático, no anecdótico:**
+
+| Repo | 18 grafías × 2 ramas | Campo `license` de la API | Dónde ESTABA de verdad |
+|---|---|---|---|
+| [UrbanAnalyst/gtfsrouter](https://github.com/UrbanAnalyst/gtfsrouter) (107★) | 🔴 **nada en 36 intentos** | 🔴 **`None`** | ✅ **`GPL-3` en `DESCRIPTION`** — el manifiesto de un paquete **R** |
+| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) (36★) | 🔴 **nada en 36 intentos** | 🔴 **`None`** | ✅ **`MIT` en `package.json`** — el manifiesto de un paquete **Node** |
+
+🔑 **LOS DOS CANALES QUE ESTA KB USA FALLARON A LA VEZ, y el dato estaba en un tercer sitio obvio en cuanto se
+mira el lenguaje del repositorio.** Generaliza sin esfuerzo: **R → `DESCRIPTION` · Node → `package.json` ·
+Python → `pyproject.toml` / `setup.py` · Rust → `Cargo.toml` · Java/Maven → `pom.xml`.**
+⇒ **Una sonda de concesión que barre 18 grafías de fichero de licencia y no mira el manifiesto está ciega a una
+clase entera de repositorios, y la ceguera APUNTA EN LA DIRECCIÓN DE «SIN LICENCIA»**, que es la lectura que más
+caro sale en un engagement.

@@ -1,0 +1,4260 @@
+[
+ {
+  "feedId": "f-0002343524",
+  "url": "https://www.kmetro.com/sites/default/files/public/gtfs.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Kalamazoo Metro Transit",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-000b83081f",
+  "url": "https://data.trilliumtransit.com/gtfs/coloradoshuttle-co-us/coloradoshuttle-co-us.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Groome Transportation - Colorado Springs Shuttle",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0061f3582b",
+  "url": "https://passio3.com/harrisonburg/passioTransit/gtfs/google_transit.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "HDPT",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-00910adcee",
+  "url": "https://data.trilliumtransit.com/gtfs/gardenofthegods-co-us/gardenofthegods-co-us.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Garden of the Gods",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-009c081c7d",
+  "url": "https://bctransit.com/servlet/bctransit/data/GTFS%20-%20Prince%20George",
+  "cc": "CA",
+  "pais": "Canada",
+  "name": "Prince George GTFS",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-009e75209e",
+  "url": "https://ridekc.org/static-gtfs",
+  "cc": "US",
+  "pais": "United States",
+  "name": "KCATA",
+  "state": "up",
+  "licenses_censo": [
+   "https://www.goswift.ly/api-license"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-00b3c45baa",
+  "url": "https://data.trilliumtransit.com/gtfs/islandtransit-wa-us/islandtransit-wa-us.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Island Transit",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-00b972de35",
+  "url": "http://britebus.org/gtfs/brite.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Brite",
+  "state": "down",
+  "licenses_censo": [
+   "https://drpt.virginia.gov/data/gtfs-feed-clearinghouse/"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-00c044d2af",
+  "url": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/7851/2337GTFS41199.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "ART",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-010bde1f7b",
+  "url": "https://gtfs.remix.com/lrgvdc___valley_metro_weslaco_tx_us.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Lower Rio Grande Valley Development Council Valley Metro",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0112689fa1",
+  "url": "https://www.gocarta.org/wp-content/uploads/2024/01/GTFS.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Chattanooga Area Regional Transportation Authority (CARTA)",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0116b1b6b4",
+  "url": "https://mystop.lextran.com/InfoPoint/gtfs-zip.ashx",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Lextran",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0123c6da7a",
+  "url": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11565/GTFS-CedarRapidsTransit(12-22-2025).zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Cedar Rapids Transit",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0142543f67",
+  "url": "https://omniride.com/omniride/assets/File/google_transit.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "OmniRide",
+  "state": "up",
+  "licenses_censo": [
+   "https://omniride.com/about/tools/",
+   "https://www.omniride.com/contact/developer-tools/"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-01481361d5",
+  "url": "https://data.trilliumtransit.com/gtfs/greeleyevans-co-us/greeleyevans-co-us.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "GET",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0149875bc4",
+  "url": "https://data.trilliumtransit.com/gtfs/modesto-ca-us/modesto-ca-us.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "MAX GTFS",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-016a1be94c",
+  "url": "https://data.trilliumtransit.com/gtfs/rivervalley-ct-us/rivervalley-ct-us.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "River Valley Transit (RVT)",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": {
+   "createDerivedProduct": "yes",
+   "useWithoutAttribution": "yes"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-016ed34b79",
+  "url": "https://ftis.org/FTDE/4R02-41153-BigBendTransit/google_transit.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Big Bend Transit",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-018767318d",
+  "url": "https://data.trilliumtransit.com/gtfs/anaheim-ca-us/anaheim-ca-us.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "ART GTFS",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-01a7c4b0ce",
+  "url": "https://oregon-gtfs.com/gtfs_data/klamathshuttle-or-us/klamathshuttle-or-us.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Klamath Shuttle",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-01ac488552",
+  "url": "https://mystop.norwalktransit.com/InfoPoint/gtfs-zip.ashx",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Norwalk Transit District",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-01b37f9d52",
+  "url": "https://data.trilliumtransit.com/gtfs/gulfcoastcenter-tx-us/gulfcoastcenter-tx-us.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Connect Transit",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-01dbf8da22",
+  "url": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/7604/frankfort_ky_gtfs(1).zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "City of Frankfort",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-01de0bd223",
+  "url": "https://www.nps.gov/external-resources/gtfs/guis/guis-ferry-service-fl.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Gulf Islands National Seashore",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-01f61b8be0",
+  "url": "https://data.trilliumtransit.com/gtfs/roamtransit-banff-ab-ca/roamtransit-banff-ab-ca.zip",
+  "cc": "CA",
+  "pais": "Canada",
+  "name": "Roam Transit",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0209ac17b3",
+  "url": "https://data.trilliumtransit.com/gtfs/trivalleytransit-vt-us/trivalleytransit-vt-us.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Tri-Valley Transit",
+  "state": "up",
+  "licenses_censo": [
+   "https://vermont-gtfs.org/",
+   "https://www.goswift.ly/api-license"
+  ],
+  "license_censo": {
+   "createDerivedProduct": "yes",
+   "useWithoutAttribution": "yes"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-023fa6d78e",
+  "url": "https://glendaleca.gov/Home/ShowDocument?id=29549",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Glendale Beeline GTFS",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-02531c1f56",
+  "url": "https://feeds.soundtransit.org/schedule.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Sound Transit",
+  "state": "up",
+  "licenses_censo": [
+   "https://www.soundtransit.org/help-contacts/business-information/open-transit-data-otd/transit-data-terms-use"
+  ],
+  "license_censo": {
+   "createDerivedProduct": "yes",
+   "useWithoutAttribution": "yes"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0262eaf311",
+  "url": "https://data.trilliumtransit.com/gtfs/startransit-va-us/startransit-va-us--flex-v2.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "STAR Transit",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-026e35a71b",
+  "url": "https://data.trilliumtransit.com/gtfs/bsoob-me-us/bsoob-me-us.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Biddeford Saco Old Orchard Beach Transit",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0287296c50",
+  "url": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/12048/MDoT.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Maui Bus",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-028c3f1222",
+  "url": "https://data.trilliumtransit.com/gtfs/discovergoodwill-co-us/discovergoodwill-co-us--flex-v2.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Discover Goodwill",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-02cd872090",
+  "url": "https://data.trilliumtransit.com/gtfs/adamscounty-co-us/adamscounty-co-us--flex-v2.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Adams County",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-02d8843969",
+  "url": "https://hta.optibus.co/public_api/v1/feeds/gtfs",
+  "cc": "US",
+  "pais": "United States",
+  "name": "RTS",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": {
+   "createDerivedProduct": "yes",
+   "useWithoutAttribution": "yes"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-02da1823e4",
+  "url": "https://acrta.com/wp-content/uploads/2025/09/acrta_gtfs.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Allen County RTA",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-02e0f83493",
+  "url": "https://data.trilliumtransit.com/gtfs/ruralcommunity-vt-us/ruralcommunity-vt-us--flex-v2.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Rural Community Transportation (RCT)",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-02f45621db",
+  "url": "https://uva.transloc.com/Secure/Admin/Reports/GTFSDownload.aspx",
+  "cc": "US",
+  "pais": "United States",
+  "name": "University of Virginia",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0309d41954",
+  "url": "https://s3.amazonaws.com/datatools-511ny/public/Schuyler_County_Public_Transit.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Schuyler County Transit",
+  "state": "up",
+  "licenses_censo": [
+   "https://data.ny.gov/download/77gx-ii52/application/pdf"
+  ],
+  "license_censo": null,
+  "code": 206,
+  "bytes": 154513,
+  "d2": true,
+  "nota": "8 entradas (8 declaradas en el EOCD)",
+  "d3": true,
+  "tiene": false,
+  "grafia": null
+ },
+ {
+  "feedId": "f-032984122f",
+  "url": "https://gtfs.rpt.cadavl.com/RPT/GTFS/GTFS_RPT.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "RPT",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0348dd7318",
+  "url": "https://www.donneesquebec.ca/recherche/dataset/a2d3c9de-4045-41e3-b2ea-5bb64bd8c50f/resource/71d94f75-5a36-4789-b581-a21d49dcd5f5/download/gtfs-sttr-hiv24.zip",
+  "cc": "CA",
+  "pais": "Canada",
+  "name": "STTR",
+  "state": "up",
+  "licenses_censo": [
+   "https://www.donneesquebec.ca/recherche/dataset/transport-sts/resource/b7f43b2a-2557-4e3b-ba12-5a5c6d4de5b1"
+  ],
+  "license_censo": {
+   "createDerivedProduct": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0350b81526",
+  "url": "https://vmgoapp.com/gtfs",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Valley Metro Roanoke",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-037b5b55e5",
+  "url": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11554/rvt_gtfs.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "City of Richmond",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-037e86a7b3",
+  "url": "http://www.marintransit.org/data/google_transit.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Marin Transit",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-038a052918",
+  "url": "https://www.nps.gov/external-resources/gtfs/boha/boston-harbor-islands-ferry.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Boston Harbor Islands National and State Park",
+  "state": "up",
+  "licenses_censo": [
+   "https://www.nps.gov/subjects/developer/gtfs.htm"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-03a10744ac",
+  "url": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13135/MAYAGUEZ.zip",
+  "cc": "US",
+  "pais": "United States",
+  "name": "Municipality of Mayagüez",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-002162622b",
+  "url": "https://georailway.com/gtfs/georgian-railway.zip",
+  "cc": "GE",
+  "pais": "Georgia",
+  "name": "Georgian Railway Map",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-002677b96c",
+  "url": "https://www.data.gouv.fr/api/1/datasets/r/a92df49e-1865-4c50-b05c-de4229c02b00",
+  "cc": "FR",
+  "pais": "France",
+  "name": "Communauté d'Agglomération du Grand Cahors",
+  "state": "up",
+  "licenses_censo": [
+   "https://opendatacommons.org/licenses/odbl/1.0/",
+   "https://transport.data.gouv.fr/datasets/donnees-gtfs-du-reseau-de-transports-public-du-grand-cahors"
+  ],
+  "license_censo": {
+   "shareAlikeOptional": "no",
+   "spdxIds": [
+    "ODbL-1.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-00390d916c",
+  "url": "https://openmobilitydata-data.s3.us-west-1.amazonaws.com/public/feeds/artxanda-funicular/657/20230201/gtfs.zip",
+  "cc": "ES",
+  "pais": "Spain",
+  "name": "Funicular de Artxanda",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 206,
+  "bytes": 71831,
+  "d2": true,
+  "nota": "13 entradas (13 declaradas en el EOCD)",
+  "d3": true,
+  "tiene": false,
+  "grafia": null
+ },
+ {
+  "feedId": "f-004c5b50f0",
+  "url": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/73/2026/file",
+  "cc": "AT",
+  "pais": "Austria",
+  "name": "PTA Salzburg Flex 2026",
+  "state": "down",
+  "licenses_censo": [
+   "https://mobilitaetsverbuende.atlassian.net/wiki/spaces/DBP/pages/185237505/Terms+of+Use"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-005563256d",
+  "url": "https://nap.transportes.gob.es/api/Fichero/download/2072",
+  "cc": "ES",
+  "pais": "Spain",
+  "name": "Lázara Coaches",
+  "state": "unknown",
+  "licenses_censo": [
+   "https://nap.transportes.gob.es/licencia-datos"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-005f8613ac",
+  "url": "https://www.transportforireland.ie/transitData/google_transit_mgray.zip",
+  "cc": "IE",
+  "pais": "Ireland",
+  "name": "Michael Gray Coach Hire",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0087fe7a52",
+  "url": "https://sipbg.gov.bg/bgnap/portal/api/catalog/files/21fa52d7-7813-490d-9069-cf719de0534f/download",
+  "cc": "BG",
+  "pais": "Bulgaria",
+  "name": "Trolleybus and Bus Transport Stara Zagora",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-00a791d646",
+  "url": "https://nap.transportes.gob.es/api/Fichero/download/1710",
+  "cc": "ES",
+  "pais": "Spain",
+  "name": "Fuengirola city bus",
+  "state": "unknown",
+  "licenses_censo": [
+   "https://nap.transportes.gob.es/licencia-datos"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-00d3e73074",
+  "url": "https://app.mecatran.com/utw/ws/gtfsfeed/static/lilapresquile?apiKey=3b5f1b483e47272d497403293c565f2c6a440b5c",
+  "cc": "FR",
+  "pais": "France",
+  "name": "LILA",
+  "state": "down",
+  "licenses_censo": [
+   "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-00d421be79",
+  "url": "https://transport.data.gouv.fr/resources/84245/download?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U",
+  "cc": "FR",
+  "pais": "France",
+  "name": "Le Grand Charolais",
+  "state": "up",
+  "licenses_censo": [
+   "https://transport.data.gouv.fr/datasets/bus-plm",
+   "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "etalab-2.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-00d615eab8",
+  "url": "https://data.discoverpassenger.com/operator/metrobus/dataset/current/download/gtfs",
+  "cc": "GB",
+  "pais": "United Kingdom",
+  "name": "Metrobus",
+  "state": "up",
+  "licenses_censo": [
+   "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "OGL-UK-3.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-00d710d7ab",
+  "url": "https://files.girlc.at/gtfs/bielsko_biala.zip",
+  "cc": "PL",
+  "pais": "Poland",
+  "name": "MZK Bielsko-Biała",
+  "state": "up",
+  "licenses_censo": [
+   "https://spdx.org/licenses/CC0-1.0.html"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC0-1.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-00decfbec4",
+  "url": "https://helyi.morikozlekedes.hu/letoltes/gtfs.zip",
+  "cc": "HU",
+  "pais": "Hungary",
+  "name": "Mór helyi járat – M-BUSSAL Kft.",
+  "state": "up",
+  "licenses_censo": [
+   "https://helyi.morikozlekedes.hu/fejlesztoknek.html"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-00e55e3e35",
+  "url": "https://bdx.mecatran.com/utw/ws/gtfsfeed/static/bordeaux?apiKey=opendata-bordeaux-metropole-flux-gtfs-rt",
+  "cc": "FR",
+  "pais": "France",
+  "name": "TBM",
+  "state": "up",
+  "licenses_censo": [
+   "https://transport.data.gouv.fr/datasets/offres-de-services-bus-tram-et-scolaire-au-format-gtfs-gtfs-rt-siri-lite-1",
+   "https://transport.data.gouv.fr/datasets/offres-de-services-bus-tram-et-scolaire-au-format-gtfs-netex-gtfs-rt-siri-lite",
+   "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
+   "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "etalab-2.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-00f7d95e68",
+  "url": "https://jbb.ghsq.de/gtfs/hu-m%C3%A1v_szem%C3%A9lysz%C3%A1ll%C3%ADt%C3%A1si_zrt._-_ajka.gtfs.zip",
+  "cc": "HU",
+  "pais": "Hungary",
+  "name": "MÁV Személyszállítási Zrt. - Ajka",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-010b93c10f",
+  "url": "https://api.zbiorkom.live/api6-open/warsaw/gtfs/PRUSZKOW",
+  "cc": "PL",
+  "pais": "Poland",
+  "name": "Miasto Pruszków",
+  "state": "unknown",
+  "licenses_censo": [
+   "https://api.zbiorkom.live/api6-open/license"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-010bedb5c7",
+  "url": "https://data.discoverpassenger.com/operator/brightonhove/dataset/current/download/gtfs",
+  "cc": "GB",
+  "pais": "United Kingdom",
+  "name": "Brighton & Hove Bus",
+  "state": "up",
+  "licenses_censo": [
+   "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "OGL-UK-3.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0110cfdc41",
+  "url": "https://mkuran.pl/gtfs/torun.zip",
+  "cc": "PL",
+  "pais": "Poland",
+  "name": "UM Toruń",
+  "state": "up",
+  "licenses_censo": [
+   "http://creativecommons.org/publicdomain/zero/1.0/",
+   "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "spdxIds": [
+    "CC0-1.0"
+   ],
+   "useWithoutAttribution": "yes"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-01365abe00",
+  "url": "https://transport.data.gouv.fr/resources/80477/download?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U",
+  "cc": "FR",
+  "pais": "France",
+  "name": "Fluo Grand Est",
+  "state": "up",
+  "licenses_censo": [
+   "https://transport.data.gouv.fr/datasets/fr-200052264-t0010-0000-1",
+   "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "etalab-2.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-014a677bf1",
+  "url": "https://www.metrodoporto.pt/metrodoporto/uploads/document/file/693/google_transit_v2.zip",
+  "cc": "PT",
+  "pais": "Portugal",
+  "name": "Metro do Porto",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-017b89864e",
+  "url": "https://www.data.gouv.fr/api/1/datasets/r/ff0dffab-3cf5-4c6b-b576-05bd462a1e33",
+  "cc": "FR",
+  "pais": "France",
+  "name": "Oùra",
+  "state": "up",
+  "licenses_censo": [
+   "https://opendatacommons.org/licenses/odbl/1.0/",
+   "https://transport.data.gouv.fr/datasets/star-horaires-theoriques-et-temps-reel-du-reseau-de-transport-urbain-de-roannais-agglomeration"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "ODbL-1.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-018b851fd4",
+  "url": "https://www.data.gouv.fr/api/1/datasets/r/39bc7064-a387-4eef-9fb3-05fe3c00782b",
+  "cc": "FR",
+  "pais": "France",
+  "name": "VILLEO-RETZEO",
+  "state": "up",
+  "licenses_censo": [
+   "https://transport.data.gouv.fr/datasets/donnees-de-mobilite",
+   "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "etalab-2.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-018e881003",
+  "url": "https://www.data.gouv.fr/api/1/datasets/r/deb2e6c8-fc48-4a11-b7d0-180f961fd4dc",
+  "cc": "FR",
+  "pais": "France",
+  "name": "Région Hauts-de-France",
+  "state": "up",
+  "licenses_censo": [
+   "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-gtfs-du-reseau-routier-regional-de-transport-scolaire-62-pas-de-calais"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-01bcaa492b",
+  "url": "https://data.discoverpassenger.com/operator/greenline/dataset/current/download/gtfs",
+  "cc": "GB",
+  "pais": "United Kingdom",
+  "name": "Green Line 702",
+  "state": "up",
+  "licenses_censo": [
+   "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "OGL-UK-3.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-021af5985e",
+  "url": "https://hoermalmeister.github.io/gtfs-rehost/opatija/opatija.zip",
+  "cc": "HR",
+  "pais": "Croatia",
+  "name": "Citybus Opatija Arriva",
+  "state": "up",
+  "licenses_censo": [
+   "https://hoermalmeister.github.io/gtfs-rehost/opatija/LICENSE.txt"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-NC-SA-4.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-02473018ba",
+  "url": "http://gtfs.derp.si/ptuj_gtfs.zip",
+  "cc": "SI",
+  "pais": "Slovenia",
+  "name": "Mestni potniški promet Ptuj",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-025b2eeca2",
+  "url": "https://www.data.gouv.fr/api/1/datasets/r/7a182d63-ebe2-4490-8bc8-188ae7312c23",
+  "cc": "FR",
+  "pais": "France",
+  "name": "SNT SUMA",
+  "state": "up",
+  "licenses_censo": [
+   "https://transport.data.gouv.fr/datasets/golfe-de-saint-tropez-donnees-mobilite-tc-navette-estivale-grimaud",
+   "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "etalab-2.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0279b66a02",
+  "url": "https://dati.toscana.it/dataset/8bb8f8fe-fe7d-41d0-90dc-49f2456180d1/resource/f5833664-34a7-4bd6-93a8-95a4dfa96791/download/72-urbanochiancianoterme.gtfs",
+  "cc": "IT",
+  "pais": "Italy",
+  "name": "Autolinee Toscane - Urbano Chianciano Terme",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0288c86a91",
+  "url": "https://raw.githubusercontent.com/rapsoj/mapping-african-transit/main/Madaraka_Express_GTFS.zip",
+  "cc": "KE",
+  "pais": "Kenya",
+  "name": "Kenya Railways",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 429,
+  "bytes": 199,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 429"
+ },
+ {
+  "feedId": "f-02971fbb11",
+  "url": "https://www.data.gouv.fr/api/1/datasets/r/4c73f3c1-7f5a-4e38-b97d-75471bd47048",
+  "cc": "FR",
+  "pais": "France",
+  "name": "Région des Pays de la Loire",
+  "state": "up",
+  "licenses_censo": [
+   "https://opendatacommons.org/licenses/odbl/1.0/",
+   "https://transport.data.gouv.fr/datasets/lignes-arrets-et-horaires-theorique-du-reseau-de-transport-gtfs-netex-saumur-val-de-loire-agglomeration"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "ODbL-1.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-02c3f119df",
+  "url": "https://data.discoverpassenger.com/operator/konectbus/dataset/current/download/gtfs",
+  "cc": "GB",
+  "pais": "United Kingdom",
+  "name": "konectbus",
+  "state": "up",
+  "licenses_censo": [
+   "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "OGL-UK-3.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-02d1551e3c",
+  "url": "https://openmobilitydata-data.s3.us-west-1.amazonaws.com/public/feeds/komia-liikenne/1225/20231206/gtfs.zip",
+  "cc": "FI",
+  "pais": "Finland",
+  "name": "Komia Liikenne",
+  "state": "up",
+  "licenses_censo": [
+   "https://www.komialiikenne.fi"
+  ],
+  "license_censo": null,
+  "code": 206,
+  "bytes": 228761,
+  "d2": true,
+  "nota": "10 entradas (10 declaradas en el EOCD)",
+  "d3": true,
+  "tiene": false,
+  "grafia": null
+ },
+ {
+  "feedId": "f-02d596440e",
+  "url": "https://github.com/Egezenn/kk-gtfs/raw/main/data/adana.zip",
+  "cc": "TR",
+  "pais": "Türkiye",
+  "name": "KentKart Adana - Third party generated from KentKart",
+  "state": "up",
+  "licenses_censo": [
+   "https://github.com/Egezenn/kk-gtfs/blob/main/DATA_LICENSE",
+   "https://spdx.org/licenses/CC0-1.0.html"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC0-1.0"
+   ]
+  },
+  "code": 403,
+  "bytes": 843,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 403"
+ },
+ {
+  "feedId": "f-02eebe781a",
+  "url": "https://github.com/orhazal/oncf-gtfs-unofficial/raw/refs/heads/master/oncf-gtfs.zip",
+  "cc": "MA",
+  "pais": "Morocco",
+  "name": "ONCF (Office National des Chemins de Fer)",
+  "state": "up",
+  "licenses_censo": [
+   "https://spdx.org/licenses/ODbL-1.0.html"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "ODbL-1.0"
+   ]
+  },
+  "code": 403,
+  "bytes": 843,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 403"
+ },
+ {
+  "feedId": "f-03142b093d",
+  "url": "https://github.com/juanmacuevas/ferrynorte-gtfs/releases/download/los-reginas/los-reginas_gtfs.zip",
+  "cc": "ES",
+  "pais": "Spain",
+  "name": "Los Reginas",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/",
+   "https://github.com/juanmacuevas/ferrynorte-gtfs/blob/main/LICENSE.md"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ]
+  },
+  "code": 501,
+  "bytes": 470,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 501"
+ },
+ {
+  "feedId": "f-0315f00931",
+  "url": "https://transiq.xhyrom.dev/gtfs/sk/sad-zvolen-as.zip",
+  "cc": "SK",
+  "pais": "Slovakia",
+  "name": "S.A.D. Zvolen a.s.",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-033e14e6cb",
+  "url": "https://nap.transportes.gob.es/api/Fichero/download/2069",
+  "cc": "ES",
+  "pais": "Spain",
+  "name": "Costa Coaches",
+  "state": "unknown",
+  "licenses_censo": [
+   "https://nap.transportes.gob.es/licencia-datos"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0357b06f75",
+  "url": "https://nap.transportes.gob.es/api/Fichero/download/1098",
+  "cc": "ES",
+  "pais": "Spain",
+  "name": "RENFE Larga Distancia y AVE",
+  "state": "down",
+  "licenses_censo": [
+   "https://data.renfe.com/dataset/horarios-de-alta-velocidad-larga-distancia-y-media-distancia",
+   "https://data.renfe.com/dataset/horarios-viaje-alta-velocidad-larga-media-distancia"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0375b98432",
+  "url": "https://www.data.gouv.fr/api/1/datasets/r/7b2f319f-a028-4db7-826f-1bd71d636a01",
+  "cc": "FR",
+  "pais": "France",
+  "name": "SUMA Transport",
+  "state": "up",
+  "licenses_censo": [
+   "https://transport.data.gouv.fr/datasets/golfe-de-saint-tropez-donnees-mobilite-tc-cavalaire-ete",
+   "https://transport.data.gouv.fr/datasets/golfe-de-saint-tropez-donnees-mobilite-tc-cavalaire-sur-mer-hiver",
+   "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "etalab-2.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0393ff7b47",
+  "url": "https://www.data.gouv.fr/api/1/datasets/r/257e5818-a7cc-49a4-8ad1-3e84827e6458",
+  "cc": "FR",
+  "pais": "France",
+  "name": "Communauté d'Agglomération Gaillac Graulhet",
+  "state": "up",
+  "licenses_censo": [
+   "https://transport.data.gouv.fr/datasets/reseau-urbain-la-navette-commune-de-graulhet",
+   "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "etalab-2.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-03959c3558",
+  "url": "https://www.data.gouv.fr/api/1/datasets/r/8c7b32d0-6481-4bb8-b903-c50a04c72fec",
+  "cc": "FR",
+  "pais": "France",
+  "name": "GLAZGO",
+  "state": "up",
+  "licenses_censo": [
+   "https://opendatacommons.org/licenses/odbl/1.0/",
+   "https://transport.data.gouv.fr/datasets/base-de-donnees-multimodale-transports-publics-en-bretagne-korrigo-gtfs"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "ODbL-1.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-03b9c207e1",
+  "url": "https://mkuran.pl/gtfs/pkpic.zip",
+  "cc": "PL",
+  "pais": "Poland",
+  "name": "Polskie Koleje Państwowe Intercity (PKP Intercity)",
+  "state": "down",
+  "licenses_censo": [
+   "http://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC0-1.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-03ec00f780",
+  "url": "https://data.odt.org.pl/gtfs/olkusz-gtfs.zip",
+  "cc": "PL",
+  "pais": "Poland",
+  "name": "ZKGKM w Olkuszu",
+  "state": "up",
+  "licenses_censo": [
+   "https://spdx.org/licenses/MIT.html"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "MIT"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-041937cad4",
+  "url": "http://tsvc2.pilote3.cityway.fr/api/Export/v1/GetExportedDataFile?ExportFormat=Gtfs&OperatorCode=RTM",
+  "cc": "FR",
+  "pais": "France",
+  "name": "Régie des Transports Métropolitains (RTM)",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0484ddda9f",
+  "url": "https://transport.data.gouv.fr/resources/80467/download?token=xdgqKBTAzhw4DSPz6zeGc4c5eW0LhwztcGv4-vpzP4U",
+  "cc": "FR",
+  "pais": "France",
+  "name": "Forbus",
+  "state": "up",
+  "licenses_censo": [
+   "https://transport.data.gouv.fr/datasets/fr-200052264-t0007-0000-1",
+   "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "etalab-2.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-000af5e680",
+  "url": "https://api-public.odpt.org/api/v4/files/odpt/InagiCity/ibas_A_course.zip?date=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "稲城市",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0072a9af87",
+  "url": "https://api.transport.nsw.gov.au/v1/gtfs/schedule/buses/OSMBSC012",
+  "cc": "AU",
+  "pais": "Australia",
+  "name": "Transport for New South Wales OSMBSC012",
+  "state": "down",
+  "licenses_censo": [
+   "https://spdx.org/licenses/CC-BY-4.0.html"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0091f077e8",
+  "url": "https://api.gtfs-data.jp/v2/organizations/inagawatown/feeds/fureaibus/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "猪名川町",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/2.1/jp/"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-2.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-009bf002e0",
+  "url": "https://addtransit.com/gtfsfile/54743/ByronEasybus.zip",
+  "cc": "AU",
+  "pais": "Australia",
+  "name": "Byron Easybus",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-00e02ce82f",
+  "url": "https://api.gtfs-data.jp/v2/organizations/tosaden-kotsu/feeds/GTFS-Tosadentraffic_Regularbus/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "とさでん交通株式会社",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/",
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-00e623b99d",
+  "url": "https://api.gtfs-data.jp/v2/organizations/yamatokoriyamacity/feeds/kingyobus/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "大和郡山市",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0118646375",
+  "url": "https://github.com/croyla/mumbai-gtfs/raw/refs/heads/main/gtfs_compat.zip",
+  "cc": "IN",
+  "pais": "India",
+  "name": "Mumbai Bus (BEST, KDMT)",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 403,
+  "bytes": 843,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 403"
+ },
+ {
+  "feedId": "f-016773b1cc",
+  "url": "https://api.gtfs-data.jp/v2/organizations/mie-kotsu/feeds/sancoinanki/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "三重交通",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0178c51327",
+  "url": "https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/oma-dobaru/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "北九州市",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-01b0a2d6d1",
+  "url": "https://api.transport.nsw.gov.au/v1/gtfs/schedule/buses/GSBC004",
+  "cc": "AU",
+  "pais": "Australia",
+  "name": "Transport for New South Wales GSBC004",
+  "state": "down",
+  "licenses_censo": [
+   "https://spdx.org/licenses/CC-BY-4.0.html"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-01e3dfa2f9",
+  "url": "https://data.bodik.jp/dataset/e3f3ad12-171c-442b-95b5-896f4b50e5a7/resource/36f2f369-a1e9-4e90-a22e-ee75caec11e2/download",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "高島市",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-02091ef3ca",
+  "url": "https://github.com/ShubhamMane45/solapur_smt_gtfs/raw/refs/heads/main/solapur_smt_gtfs.zip",
+  "cc": "IN",
+  "pais": "India",
+  "name": "Solapur Municipal Transport",
+  "state": "up",
+  "licenses_censo": [
+   "https://github.com/ShubhamMane45/solapur_smt_gtfs/blob/refs/heads/main/LICENSE"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ]
+  },
+  "code": 403,
+  "bytes": 843,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 403"
+ },
+ {
+  "feedId": "f-02a1c5207f",
+  "url": "https://github.com/PPF-GTFS/GTFS/raw/main/GTFS.zip",
+  "cc": "AU",
+  "pais": "Australia",
+  "name": "Port Phillip Ferries",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 403,
+  "bytes": 843,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 403"
+ },
+ {
+  "feedId": "f-02f05442e0",
+  "url": "https://api.gtfs-data.jp/v2/organizations/hokushin-bus/feeds/ibaraaiaibus/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "北振バス株式会社",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/publicdomain/zero/1.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC0-1.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-03730ba110",
+  "url": "http://gtfs.taichung.gov.tw/bnb/api/gtfs/nt/latest",
+  "cc": "TW",
+  "pais": "Taiwan, Province of China",
+  "name": "Total passenger (common total), NT_南投客運(公總) (Nantou Passenger Transport (Public Service)), NT_全航客運(公總) (All-air passenger (common total))",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-03e873ea31",
+  "url": "https://api.transport.nsw.gov.au/v1/gtfs/schedule/regionbuses/newenglandnorthwest",
+  "cc": "AU",
+  "pais": "Australia",
+  "name": "Transport for New South Wales newenglandnorthwest",
+  "state": "down",
+  "licenses_censo": [
+   "https://spdx.org/licenses/CC-BY-4.0.html"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0429626cfc",
+  "url": "https://api.gtfs-data.jp/v2/organizations/tsuruokacity/feeds/TsuruokaCity/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "鶴岡市",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-043e761a4f",
+  "url": "https://dts-backend.transportstack.in/api/dataset/otd/download-file?agency=dmrc&category=accessibility&filename=pathways.zip",
+  "cc": "IN",
+  "pais": "India",
+  "name": "Delhi Accessibility",
+  "state": "up",
+  "licenses_censo": [
+   "https://dts-backend.transportstack.in/api/document/download/5/02fde801-a396-4463-a7ba-3dab62638f68"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0473e4dc51",
+  "url": "https://api.gtfs-data.jp/v2/organizations/kurobecity/feeds/shinkansenikuji-ishida-aimoto-minibus/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "黒部市",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/publicdomain/zero/1.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC0-1.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0537b822d1",
+  "url": "https://api.gtfs-data.jp/v2/organizations/nagisotown/feeds/communitybus/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "南木曽町",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-05394d4ee1",
+  "url": "https://api.gtfs-data.jp/v2/organizations/toyamacity/feeds/jojocommunitybus/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "富山市",
+  "state": "down",
+  "licenses_censo": [
+   "https://creativecommons.org/publicdomain/zero/1.0/deed.ja"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC0-1.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-05aaa0ea72",
+  "url": "https://api.gtfs-data.jp/v2/organizations/mizuhotown/feeds/DemandResponsiveTransport/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "瑞穂町",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-05ff7ff2f9",
+  "url": "https://citybus.kroma.asia/uploads/gtfs/ppcitybus.zip",
+  "cc": "KH",
+  "pais": "Cambodia",
+  "name": "CityBus",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-061c68931b",
+  "url": "https://api.gtfs-data.jp/v2/organizations/kochi-suzakicity/feeds/GTFS-Susakicity_Ferry/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "Planning　and",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/",
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-063a9fd6d0",
+  "url": "https://api.gtfs-data.jp/v2/organizations/otsukitown/feeds/GTFS-Otsukitown_Bus/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "大月町",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-065a51ef3e",
+  "url": "https://api.gtfs-data.jp/v2/organizations/narutocity/feeds/narutocitychiikibus/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "鳴門市",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-067873c730",
+  "url": "http://gtfs.taichung.gov.tw/bnb/api/gtfs/yl/latest",
+  "cc": "TW",
+  "pais": "Taiwan, Province of China",
+  "name": "YL_員林客運(公總) (YL-Bus)",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0787e3966a",
+  "url": "https://api.gtfs-data.jp/v2/organizations/hokushin-bus/feeds/hokushinbus/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "北振バス株式会社",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/publicdomain/zero/1.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC0-1.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0789e74978",
+  "url": "https://api.gtfs-data.jp/v2/organizations/wakocity/feeds/Wako-City-junkanbus/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "和光市",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-07a95878fb",
+  "url": "https://api.gtfs-data.jp/v2/organizations/kochi-ekimae-kanko/feeds/GTFS-Ekimae_Airportbus/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "株式会社高知駅前観光",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-07e30f6b5b",
+  "url": "https://api.gtfs-data.jp/v2/organizations/samukawatown/feeds/mokusei-go_kuramiomuraroute/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "寒川町",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0800cc89a8",
+  "url": "https://api-public.odpt.org/api/v4/files/odpt/AkaiwaCity/AllLines.zip?date=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "Akaiwa City",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC0-1.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0866c6d862",
+  "url": "https://api.gtfs-data.jp/v2/organizations/omachicity/feeds/omachisiminbus/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "大町市",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-08be008de0",
+  "url": "https://github.com/croyla/rrl-gtfs/raw/refs/heads/main/gtfs_compat.zip",
+  "cc": "IN",
+  "pais": "India",
+  "name": "Rajkot Rampath Limited",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 403,
+  "bytes": 843,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 403"
+ },
+ {
+  "feedId": "f-08c9cbda57",
+  "url": "https://api.gtfs-data.jp/v2/organizations/owanitown/feeds/owanitown-sunekarabus/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "大鰐町",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-08d57e6ee9",
+  "url": "https://api.gtfs-data.jp/v2/organizations/nakatsucity/feeds/Miho/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "中津市",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0914699766",
+  "url": "https://api.gtfs-data.jp/v2/organizations/shisocity/feeds/shitanbus-wingshinki/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "宍粟市",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/2.1/jp/"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-2.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-09641c8170",
+  "url": "https://api.gtfs-data.jp/v2/organizations/minokamocity/feeds/communitybus/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "美濃加茂市",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-096c268fe5",
+  "url": "https://api.gtfs-data.jp/v2/organizations/minamishinshu/feeds/Minamishinshu-toyooka-1/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "南信州地域交通問題協議会（南信州広域連合）",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0987bf3c51",
+  "url": "https://api.transit.seyone.dev/api/v1/gtfs/download?agency=LMT",
+  "cc": "LK",
+  "pais": "Sri Lanka",
+  "name": "LMT",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-09a2113644",
+  "url": "https://api.gtfs-data.jp/v2/organizations/motosucity/feeds/shieibus/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "本巣市",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-09b7c06ceb",
+  "url": "https://api.gtfs-data.jp/v2/organizations/kusakarukotsu/feeds/kusakarubus/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "草軽交通株式会社",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-09f36349c1",
+  "url": "https://github.com/jcanizalez/tdx-gtfs-mirror/releases/download/latest/tw-gtfs.zip",
+  "cc": "TW",
+  "pais": "Taiwan",
+  "name": "taiwan tdx",
+  "state": "up",
+  "licenses_censo": [
+   "https://tdx.transportdata.tw/term"
+  ],
+  "license_censo": {
+   "attributionTexts": [
+    "Ministry of Transportation and Communications Transportation Data Circulation Service Platform"
+   ]
+  },
+  "code": 501,
+  "bytes": 469,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 501"
+ },
+ {
+  "feedId": "f-0a6b80f7aa",
+  "url": "https://api.gtfs-data.jp/v2/organizations/keisei-transitbus/feeds/keiseitransitbus/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "京成バス千葉ウエスト株式会社",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/",
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0abdb5070a",
+  "url": "https://api.gtfs-data.jp/v2/organizations/nangokucity/feeds/GTFS-Nankokucity_Bus/files/feed.zip?rid=current",
+  "cc": "JP",
+  "pais": "Japan",
+  "name": "南国市",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed.ja"
+  ],
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-01da6bb731",
+  "url": "https://www.sptrans.com.br/umbraco/Surface/PerfilDesenvolvedor/BaixarGTFS?memberName=sptrans",
+  "cc": "BR",
+  "pais": "Brazil",
+  "name": "SPTRANS",
+  "state": "up",
+  "licenses_censo": [
+   "https://spdx.org/licenses/CC-BY-4.0.html"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-07c3055fea",
+  "url": "https://www.dtpm.cl/descargas/gtfs/GTFS_20260425_final.zip",
+  "cc": "CL",
+  "pais": "Chile",
+  "name": "Red Metropolitana de Movilida, EFE Trenes de Chile, Bus de Acercamiento Aeropuerto, Metro de Santiago",
+  "state": "up",
+  "licenses_censo": [
+   "https://www.dtpm.cl/index.php/gtfs-vigente"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0af6d9be61",
+  "url": "https://aeroexpreso.com.pe/gtfs",
+  "cc": "PE",
+  "pais": "Peru",
+  "name": "Aeroexpreso",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-121eaac7e0",
+  "url": "https://feeds.simovi.org/incofer/schedule/gtfs.zip",
+  "cc": "CR",
+  "pais": "Costa Rica",
+  "name": "INCOFER",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-1410586178",
+  "url": "https://storage.googleapis.com/gtfs-estaticos/GTFS-2024-02-21.zip",
+  "cc": "CO",
+  "pais": "Colombia",
+  "name": "SIMUR Bogota",
+  "state": "up",
+  "licenses_censo": [
+   "http://www.simur.gov.co/gtfs"
+  ],
+  "license_censo": null,
+  "code": 206,
+  "bytes": 262144,
+  "d2": true,
+  "nota": "el Central Directory (646 B en offset 91284828) NO cae dentro de la cola de 262144 B",
+  "d3": false
+ },
+ {
+  "feedId": "f-183a6a865c",
+  "url": "https://raw.githubusercontent.com/trufi-association/trufi-gtfs-builder/refs/heads/main/examples/Bolivia-Cochabamba/out/cochabamba.gtfs.zip",
+  "cc": "BO",
+  "pais": "Bolivia, Plurinational State of",
+  "name": "Asociación de autotransporte Uspa Uspa",
+  "state": "up",
+  "licenses_censo": [
+   "https://www.openstreetmap.org/copyright"
+  ],
+  "license_censo": {
+   "attributionTexts": [
+    "Data from OpenStreetMap"
+   ],
+   "createDerivedProduct": "yes",
+   "spdxIds": [
+    "ODbL-1.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 206,
+  "bytes": 262144,
+  "d2": true,
+  "nota": "el Central Directory (641 B en offset 4739726) NO cae dentro de la cola de 262144 B",
+  "d3": false
+ },
+ {
+  "feedId": "f-1a297583f4",
+  "url": "https://www.aguascalientes.gob.mx/portalgea/file/otros/gdeda-aguascalientes-mx.zip",
+  "cc": "MX",
+  "pais": "Mexico",
+  "name": "Gobierno del Estado de Aguascalientes",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-1d2021cb26",
+  "url": "https://datos.gob.cl/dataset/cef4c471-2837-412b-a78e-1d4c6a261bf9/resource/7887a7e7-9af6-4fc8-b19f-8ff4ea474d1c/download/temuco24nov16.zip",
+  "cc": "CL",
+  "pais": "Chile",
+  "name": "Sociedad de Transportes Linea N°5 S.A., Sociedad de Transporte A. Alemania - P. Nuevo S.A - Línea Nº1, Transportes Línea Número Dos Limitada, Transp. P.De Valdivia-P.Las Casas Ltda. Nº3, Transportes Sta. Rosa Limitada., Taxibuses Numero Seis S.A., Empresa Tobalaba, Mall, Cajón S. A. Línea Nº7, Empresa de Transportes Línea Nº 8 P.L. Casas S.A., E. de Transportes de Pasajeros Línea Nueve S.A, Empresa de Transportes Altamira S.A, Fesub",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-25758248b7",
+  "url": "https://datos.jalisco.gob.mx/sites/default/files/gtfs_amg_20240312.zip",
+  "cc": "MX",
+  "pais": "Mexico",
+  "name": "Mi Transporte, Mi Transporte Eléctrico, Mi Macro, Mi Tren, SiTren",
+  "state": "down",
+  "licenses_censo": [
+   "https://datos.jalisco.gob.mx/dataset/actualizacion-de-rutas-de-transporte-publico-colectivo-y-masivo-en-la-zona-metropolitana-de"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-29dfb93fe2",
+  "url": "https://github.com/Heysoybruno09/honduras-transit-gtfs/archive/refs/heads/main.zip",
+  "cc": "HN",
+  "pais": "Honduras",
+  "name": "GTFS Honduras Open (National Transit Feed)",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 200,
+  "bytes": 7761,
+  "d2": true,
+  "nota": "13 entradas (13 declaradas en el EOCD)",
+  "d3": true,
+  "tiene": false,
+  "grafia": null
+ },
+ {
+  "feedId": "f-2a64c69a34",
+  "url": "https://feeds.simovi.org/incofer/schedule/feed.zip",
+  "cc": "CR",
+  "pais": "Costa Rica",
+  "name": "INCOFER",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-2ca3b39f55",
+  "url": "https://dados.mobilidade.rio/gtfs/schedule",
+  "cc": "BR",
+  "pais": "Brazil",
+  "name": "Internorte",
+  "state": "up",
+  "licenses_censo": [
+   "https://www.data.rio/documents/PCRJ::gtfs-do-rio-de-janeiro-1"
+  ],
+  "license_censo": {
+   "createDerivedProduct": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-364004a953",
+  "url": "https://transporte.cromstudio.com.ve/data/horarios.zip",
+  "cc": "VE",
+  "pais": "Venezuela",
+  "name": "Crom Studio",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-3f8f6afd99",
+  "url": "https://github.com/benaytms/urbs-gtfs/releases/download/latest/gtfs_curitiba.zip",
+  "cc": "BR",
+  "pais": "Brazil",
+  "name": "URBS",
+  "state": "up",
+  "licenses_censo": [
+   "https://github.com/benaytms/urbs-gtfs"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "Apache-2.0"
+   ]
+  },
+  "code": 501,
+  "bytes": 469,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 501"
+ },
+ {
+  "feedId": "f-40b5b6cb14",
+  "url": "https://www.dtpm.cl/descargas/gtfs/03%20GTFS_Final_03marzo.zip",
+  "cc": "CL",
+  "pais": "Chile",
+  "name": "Red Metropolitana de Movilida, EFE Trenes de Chile, Bus de Acercamiento Aeropuerto, Metro de Santiago",
+  "state": "up",
+  "licenses_censo": [
+   "https://www.dtpm.cl/index.php/gtfs-vigente"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-4303562bc8",
+  "url": "https://gtfs.daytrip.com/gtfs_cr.zip",
+  "cc": "CR",
+  "pais": "Costa Rica",
+  "name": "Daytrip Shuttle",
+  "state": "up",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-4403ab345a",
+  "url": "https://dados.fortaleza.ce.gov.br/dataset/51afc610-d48b-4fa8-8dea-9c65747148c7/resource/51e3d494-3b41-4328-a971-964e2cdd8a22/download/gtff-202311.zip",
+  "cc": "BR",
+  "pais": "Brazil",
+  "name": "Etufor",
+  "state": "down",
+  "licenses_censo": [
+   "https://dados.fortaleza.ce.gov.br/dataset/51afc610-d48b-4fa8-8dea-9c65747148c7/resource/51e3d494-3b41-4328-a971-964e2cdd8a22"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-46d6ddbe62",
+  "url": "https://ckan.pbh.gov.br/dataset/77764a7e-63fc-4111-ace3-fb7d3037953a/resource/f0fa78dc-74c3-49fa-8971-c310a76a07fa/download/gtfsfiles.zip",
+  "cc": "BR",
+  "pais": "Brazil",
+  "name": "Empresa de Transportes e Transito de Belo Horizonte (BHTRANS)",
+  "state": "up",
+  "licenses_censo": [
+   "https://dados.pbh.gov.br/dataset/gtfs-estatico-do-sistema-convencional"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-46e18d5449",
+  "url": "https://www.dtpm.cl/descargas/gtfs/GTFS_20260704.zip",
+  "cc": "CL",
+  "pais": "Chile",
+  "name": "Red Metropolitana de Movilida, EFE Trenes de Chile, Bus de Acercamiento Aeropuerto, Metro de Santiago",
+  "state": "up",
+  "licenses_censo": [
+   "https://www.dtpm.cl/index.php/gtfs-vigente"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-46fe027f61",
+  "url": "https://datos.mapanica.net/ni-gtfs.zip",
+  "cc": "NI",
+  "pais": "Nicaragua",
+  "name": "Nicaragua",
+  "state": "down",
+  "licenses_censo": [
+   "http://opendatacommons.org/licenses/odbl/"
+  ],
+  "license_censo": {
+   "attributionTexts": [
+    "This data is made available under the Open Database License: http://opendatacommons.org/licenses/odbl/1.0/."
+   ],
+   "createDerivedProduct": "yes",
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-496404b5f9",
+  "url": "https://rutas.semovioaxaca.gob.mx/assets/dataset/semovi-oaxaca.zip",
+  "cc": "MX",
+  "pais": "Mexico",
+  "name": "Secretaría de Movilidad Oaxaca",
+  "state": "up",
+  "licenses_censo": [
+   "https://www.oaxaca.gob.mx/semovi/informacion/?id=18"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-49b4f60919",
+  "url": "https://raw.githubusercontent.com/ColombiaInfo/ColombiaGTFS/master/Transportes%20Luz/TransportesLuz.zip",
+  "cc": "CO",
+  "pais": "Colombia",
+  "name": "Transportes luz S.A.S",
+  "state": "up",
+  "licenses_censo": [
+   "https://spdx.org/licenses/CC-BY-SA-4.0.html"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-SA-4.0"
+   ]
+  },
+  "code": 416,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 416"
+ },
+ {
+  "feedId": "f-4a091dc16e",
+  "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/colectivos-gtfs/colectivos-gtfs.zip",
+  "cc": "AR",
+  "pais": "Argentina",
+  "name": "Colectivos Buenos Aires",
+  "state": "up",
+  "licenses_censo": [
+   "https://data.buenosaires.gob.ar/dataset/colectivos-gtfs"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-4bbe454a65",
+  "url": "https://datos.cdmx.gob.mx/dataset/75538d96-3ade-4bc5-ae7d-d85595e4522d/resource/32ed1b6b-41cd-49b3-b7f0-b57acb0eb819/download/gtfs-2.zip",
+  "cc": "MX",
+  "pais": "Mexico",
+  "name": "Pumabús, Corredores Concesionados, Sistema de Transporte Colectivo Metro, Metrobús, Servicio de Tren Ligero, Ferrocarriles Suburbanos, Trolebús, Red de Transporte de Pasajeros, Cablebus",
+  "state": "down",
+  "licenses_censo": [
+   "https://datos.cdmx.gob.mx/dataset/gtfs"
+  ],
+  "license_censo": {
+   "createDerivedProduct": "yes",
+   "spdxIds": [
+    "CC-BY-1.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-4d282836a2",
+  "url": "https://dadosabertos.poa.br/dataset/1fe9c2c1-9fbe-48ea-841b-61e30597ecd6/resource/b3bce61f-78ee-49eb-be57-6236d82bd5e0/download/outputfiles.zip",
+  "cc": "BR",
+  "pais": "Brazil",
+  "name": "EPTC",
+  "state": "up",
+  "licenses_censo": [
+   "https://dadosabertos.poa.br/dataset/gtfs",
+   "https://spdx.org/licenses/CC-BY-4.0.html"
+  ],
+  "license_censo": {
+   "createDerivedProduct": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-4eeaadc9c0",
+  "url": "https://gitlab.com/digitaltransport/data/latin-america/santiago-de-los-caballeros/-/raw/master/RD_Santiago_GTFS.zip?inline=false",
+  "cc": "DO",
+  "pais": "Dominican Republic",
+  "name": "Ayuntamiento del Municipio de Santiago, Oficina Metropolitana de Servicios de Autobuses, Instituto Nacional de Tránsito y Transporte Terrestre",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 206,
+  "bytes": 262144,
+  "d2": true,
+  "nota": "el Central Directory (705 B en offset 463585) NO cae dentro de la cola de 262144 B",
+  "d3": false
+ },
+ {
+  "feedId": "f-58059a5a4a",
+  "url": "https://datosbolivia.github.io/gtfs/mi-teleferico.zip",
+  "cc": "BO",
+  "pais": "Bolivia, Plurinational State of",
+  "name": "Mi Teleférico",
+  "state": "up",
+  "licenses_censo": [
+   "https://spdx.org/licenses/CC-BY-4.0.html"
+  ],
+  "license_censo": {
+   "createDerivedProduct": "yes",
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-5818b9d874",
+  "url": "https://dtpm.cl/descargas/gtfs/GTFS.zip",
+  "cc": "CL",
+  "pais": "Chile",
+  "name": "Santiago DPTM GTFS",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-58c91146fb",
+  "url": "https://raw.githubusercontent.com/omtu-unibague/gtfs-ibague/main/gtfs_ibague.zip",
+  "cc": "CO",
+  "pais": "Colombia",
+  "name": "Transporte Público Urbano de Ibagué",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 206,
+  "bytes": 262144,
+  "d2": true,
+  "nota": "el Central Directory (516 B en offset 353860) NO cae dentro de la cola de 262144 B",
+  "d3": false
+ },
+ {
+  "feedId": "f-59b30fa21c",
+  "url": "https://raw.githubusercontent.com/ColombiaInfo/ColombiaGTFS/master/Coointur/Coointur.zip",
+  "cc": "CO",
+  "pais": "Colombia",
+  "name": "CooIntur",
+  "state": "up",
+  "licenses_censo": [
+   "https://spdx.org/licenses/CC-BY-SA-4.0.html"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-SA-4.0"
+   ]
+  },
+  "code": 416,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 416"
+ },
+ {
+  "feedId": "f-5bc4f05e2b",
+  "url": "https://www.metrofor.ce.gov.br/wp-content/uploads/sites/32/2023/12/gtfs_metrofor.zip",
+  "cc": "BR",
+  "pais": "Brazil",
+  "name": "METROFOR",
+  "state": "down",
+  "licenses_censo": [
+   "https://www.metrofor.ce.gov.br/gtfs/"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-64fc07ae63",
+  "url": "https://www.dtpm.cl/index.php/noticias/gtfs-vigente",
+  "cc": "CL",
+  "pais": "Chile",
+  "name": "ChileDTP",
+  "state": "up",
+  "licenses_censo": [
+   "https://www.dtpm.cl/index.php/homepage/sistema-de-transportes/datos-y-servicios"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-656959e7d6",
+  "url": "https://openmobilitydata-data.s3.us-west-1.amazonaws.com/public/feeds/mar-chiquita-srl/805/20170309/gtfs.zip",
+  "cc": "AR",
+  "pais": "Argentina",
+  "name": "Mar Chiquita SRL",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 206,
+  "bytes": 20670,
+  "d2": true,
+  "nota": "11 entradas (11 declaradas en el EOCD)",
+  "d3": true,
+  "tiene": false,
+  "grafia": null
+ },
+ {
+  "feedId": "f-6708e6ad15",
+  "url": "https://www.dtpm.cl/descargas/gtfs/GTFS-V70-PO20220228.zip",
+  "cc": "CL",
+  "pais": "Chile",
+  "name": "Dirección de Transporte Metropolitano (DTPM)",
+  "state": "up",
+  "licenses_censo": [
+   "https://www.dtpm.cl/index.php/gtfs-vigente"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-6af8bd6d15",
+  "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/trenes-gtfs/trenes-gtfs.zip",
+  "cc": "AR",
+  "pais": "Argentina",
+  "name": "Trenes Argentinos",
+  "state": "up",
+  "licenses_censo": [
+   "https://data.buenosaires.gob.ar/dataset/trenes-gtfs"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-2.5"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-752063e328",
+  "url": "https://drive.usercontent.google.com/uc?id=1Zld_syGjp3y6dnY0d9Ly-2btT22x-rbY&export=download",
+  "cc": "CO",
+  "pais": "Colombia",
+  "name": "Metro Sabanas",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-75d29c0009",
+  "url": "https://hdtp.codeandomexico.org/gtfs/mex-oax-salinacruz.zip",
+  "cc": "MX",
+  "pais": "Mexico",
+  "name": "Secretaría de Movilidad Oaxaca",
+  "state": "up",
+  "licenses_censo": [
+   "https://opendatacommons.org/licenses/by/1-0/"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "ODC-By-1.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-78a5bbe1dc",
+  "url": "https://dados.fortaleza.ce.gov.br/dataset/d6f1e64c-aca3-4867-8f39-53b7c9c2d211/resource/7058bfbe-5ba2-45f4-9a91-af1508a7c05b/download/arquivo_gtfs_03.10.2025.zip",
+  "cc": "BR",
+  "pais": "Brazil",
+  "name": "ETUFOR",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-79853f2289",
+  "url": "https://dados.fortaleza.ce.gov.br/dataset/51afc610-d48b-4fa8-8dea-9c65747148c7/resource/fc9109ec-48a9-4af3-a7c8-4909cc1e4ac0/download/exportacao.zip",
+  "cc": "BR",
+  "pais": "Brazil",
+  "name": "Etufor",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-805a879cb3",
+  "url": "https://datos.jalisco.gob.mx/sites/default/files/rutas-transporte-gdl-mimacro-mitren-sitren_0.zip",
+  "cc": "MX",
+  "pais": "Mexico",
+  "name": "Secretaría de Movilidad del Estado de Jalisco",
+  "state": "down",
+  "licenses_censo": [
+   "https://datos.jalisco.gob.mx/dataset/actualizacion-de-las-rutas-de-transporte-publico-en-el-area-metropolitana-de-guadalajara"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-8d14806d1d",
+  "url": "https://www.arce.ce.gov.br/wp-content/uploads/sites/53/2018/11/GTFS_Arce_01082025.zip",
+  "cc": "BR",
+  "pais": "Brazil",
+  "name": "ARCE - Agência Reguladora do Estado do Ceará",
+  "state": "up",
+  "licenses_censo": [
+   "https://www.arce.ce.gov.br/download/transportes/"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-925fffb92c",
+  "url": "https://openmobilitydata-data.s3.us-west-1.amazonaws.com/public/feeds/simur-bogota/973/20190225/gtfs.zip",
+  "cc": "CO",
+  "pais": "Colombia",
+  "name": "SIMUR Bogota",
+  "state": "up",
+  "licenses_censo": [
+   "http://www.simur.gov.co/gtfs"
+  ],
+  "license_censo": null,
+  "code": 206,
+  "bytes": 262144,
+  "d2": true,
+  "nota": "el Central Directory (519 B en offset 38271716) NO cae dentro de la cola de 262144 B",
+  "d3": false
+ },
+ {
+  "feedId": "f-9491ceb511",
+  "url": "https://www.arcgis.com/sharing/rest/content/items/8ffe62ad3b2f42e49814bf941654ea6c/data",
+  "cc": "BR",
+  "pais": "Brazil",
+  "name": "City Transport Secretary of Rio de Janeiro",
+  "state": "down",
+  "licenses_censo": [
+   "https://spdx.org/licenses/CC-BY-4.0.html",
+   "https://www.data.rio/datasets/gtfs-do-rio-de-janeiro/about"
+  ],
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-94b6e0e2be",
+  "url": "https://www.dtpm.cl/descargas/gtfs/GTFS-V126-PO20241019.zip",
+  "cc": "CL",
+  "pais": "Chile",
+  "name": "Dirección de Transporte Metropolitano (DTPM)",
+  "state": "up",
+  "licenses_censo": [
+   "https://www.dtpm.cl/index.php/gtfs-vigente"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-95c475e83a",
+  "url": "https://storage.googleapis.com/gtfs-estaticos/GTFS_20260929.zip",
+  "cc": "CO",
+  "pais": "Colombia",
+  "name": "SITP",
+  "state": "up",
+  "licenses_censo": [
+   "https://www.arcgis.com/home/item.html?id=23ca762178a94b23a5e227ce60e2b08e"
+  ],
+  "license_censo": null,
+  "code": 206,
+  "bytes": 262144,
+  "d2": true,
+  "nota": "el Central Directory (645 B en offset 120071144) NO cae dentro de la cola de 262144 B",
+  "d3": false
+ },
+ {
+  "feedId": "f-0172549b89",
+  "url": "https://www.city.aomori.aomori.jp/toshi-seisaku/opendata/documents/siminbus20190401.zip",
+  "cc": null,
+  "pais": null,
+  "name": "市民バス",
+  "state": "down",
+  "licenses_censo": [
+   "https://creativecommons.org/licenses/by/4.0/deed"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-01c3a12e98",
+  "url": "https://toyama-pref.box.com/shared/static/jpxqjqmxqrbu47o2f45i84f3m43qkxzi.zip",
+  "cc": null,
+  "pais": null,
+  "name": "滑川市 のる my car",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-01ca29ef03",
+  "url": "https://gtfs-source-feeds.transit.land/badger-bus-wi-us.zip",
+  "cc": null,
+  "pais": null,
+  "name": "Badger Bus",
+  "state": "unknown",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-02176164d4",
+  "url": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/fc98f52c-5dd9-4c55-b089-288eeba92044/download/shimokawacho_com.zip",
+  "cc": null,
+  "pais": null,
+  "name": "下川町コミュニティ",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0226a7e12a",
+  "url": "https://www.pref.yamagata.jp/documents/20978/ohkura_gtfs.zip",
+  "cc": null,
+  "pais": null,
+  "name": "ohkura gtfs jp",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0231acd1be",
+  "url": "https://zenbus.net/gtfs/static/download.zip?dataset=limocar",
+  "cc": null,
+  "pais": null,
+  "name": "Limocar",
+  "state": "up",
+  "licenses_censo": [
+   "http://opendatacommons.org/licenses/odbl/summary/"
+  ],
+  "license_censo": {
+   "shareAlikeOptional": "no",
+   "spdxIds": [
+    "ODbL-1.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-02367e4a21",
+  "url": "https://api3.ottop.org/download/gtfs/ooXuXei4op7y/9360001013238",
+  "cc": null,
+  "pais": null,
+  "name": "由布島",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-024bcf5447",
+  "url": "https://gtfs-source-feeds.transit.land/northfield-lines-mn-us.zip",
+  "cc": null,
+  "pais": null,
+  "name": "Northfield Lines",
+  "state": "unknown",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0256a7b7aa",
+  "url": "https://lsu.transloc.com/Secure/Admin/Reports/GTFSDownload.aspx",
+  "cc": null,
+  "pais": null,
+  "name": "Louisiana State University",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-027e82b293",
+  "url": "https://shuttleict.ridesystems.net/Secure/Admin/Reports/GTFSDownload.aspx",
+  "cc": null,
+  "pais": null,
+  "name": "Shuttle ICT",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-029bcb0887",
+  "url": "https://lbnl.tripshot.com/v1/gtfs.zip",
+  "cc": null,
+  "pais": null,
+  "name": "Berkeley Lab",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-02a3245297",
+  "url": "https://mayo.transloc.com/Secure/Admin/Reports/GTFSDownload.aspx",
+  "cc": null,
+  "pais": null,
+  "name": "Mayo Clinic - Rochester",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-02a588efea",
+  "url": "https://gtfs-source-feeds.transit.land/es-nap-1200.zip",
+  "cc": null,
+  "pais": null,
+  "name": "Udalbus Eibar",
+  "state": "unknown",
+  "licenses_censo": [
+   "https://nap.transportes.gob.es/licencia-datos"
+  ],
+  "license_censo": {
+   "attributionInstructions": [
+    "Must include attribution text and a link to https://www.transportes.gob.es/"
+   ],
+   "attributionTexts": [
+    "Powered by MITRAMS"
+   ],
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "shareAlikeOptional": "yes",
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-02e980b61d",
+  "url": "https://gtfs.remix.com/lake_transit_authority_ca.zip",
+  "cc": null,
+  "pais": null,
+  "name": "Lake Transit",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-02f0edecb5",
+  "url": "https://gtfs.buskita.com/gtfs/fmo/gtfs.zip",
+  "cc": null,
+  "pais": null,
+  "name": "富士急バスコンシェルジュ（御殿場・小山地区）",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0301a6aeae",
+  "url": "https://drive.google.com/uc?export=view&id=13MQ00Oq6pJgHpB2jz5nG1iay0fEyXpAj",
+  "cc": null,
+  "pais": null,
+  "name": "北海道北見バス株式会社",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0304ff963d",
+  "url": "https://api.odpt.org/api/v4/files/odpt/HigashiyamatoCity/AllLines_ODPT.zip?date=current",
+  "cc": null,
+  "pais": null,
+  "name": "Higashiyamato City Hall",
+  "state": "unknown",
+  "licenses_censo": [
+   "https://developer.odpt.org/terms/data_basic_license.html"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-03111af659",
+  "url": "https://www.pref.yamagata.jp/documents/20978/shinjo_gtfs.zip",
+  "cc": null,
+  "pais": null,
+  "name": "shinjo gtfs jp",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-03fe368992",
+  "url": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/c46f9cd8-4c92-42eb-89a5-26e3fabb1dce/download/niseko_bus.zip",
+  "cc": null,
+  "pais": null,
+  "name": "ニセコバス",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0433fc51ba",
+  "url": "https://api.odpt.org/api/v4/files/odpt/SentetsuBus/AllLines.zip?date=current",
+  "cc": null,
+  "pais": null,
+  "name": "Funaki Tetsudou Corporation",
+  "state": "unknown",
+  "licenses_censo": null,
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-04895d6cc7",
+  "url": "https://api.odpt.org/api/v4/files/odpt/IyotetsuBus/AllLines.zip?date=current",
+  "cc": null,
+  "pais": null,
+  "name": "Iyotetsu Bus Co.,Ltd.",
+  "state": "unknown",
+  "licenses_censo": [
+   "https://developer.odpt.org/terms/data_basic_license.html"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-04af9e27ae",
+  "url": "https://gtfs-source-feeds.transit.land/orlando-airport-people-mover.zip",
+  "cc": null,
+  "pais": null,
+  "name": "orlando airport people mover",
+  "state": "unknown",
+  "licenses_censo": null,
+  "license_censo": {
+   "attributionTexts": [
+    "Transitland feed © Interline Technologies LLC includes OpenStreetMap data © OpenStreetMap contributors and is available under the Open Database License (ODbL)"
+   ],
+   "shareAlikeOptional": "no",
+   "spdxIds": [
+    "ODbL-1.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-04d44aa816",
+  "url": "https://www.city-nakatsu.jp/doc/2019072300060/file_contents/YK03_Ichibira_Okudani.zip",
+  "cc": null,
+  "pais": null,
+  "name": "yk03 ichibira okudani jp",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-04d7fe172f",
+  "url": "https://www.akita-bus.or.jp/~akita-gtfs/ugo-bus-jp.zip",
+  "cc": null,
+  "pais": null,
+  "name": "羽後交通",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-04f588c69f",
+  "url": "https://files.girlc.at/gtfs/zyrardow.zip",
+  "cc": null,
+  "pais": null,
+  "name": "MZK Żyrardów",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": {
+   "spdxIds": [
+    "CC0-1.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0513a3e076",
+  "url": "https://www.nagai-unyu.net/rosen/GTFS/aux/latest/GTFS-JP_nbaux-gunma-jp_gyomu.zip",
+  "cc": null,
+  "pais": null,
+  "name": "永井運輸株式会社",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-058e3f049e",
+  "url": "https://data.gov.gr/dataset/42c9a7da-c86c-48b1-914c-f340e8bef00d/resource/8edcc617-7d0e-4832-9804-96c9811fabfd/download/20260717_gtfs.zip",
+  "cc": null,
+  "pais": null,
+  "name": "ΟΣΕΘ",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-05a73cbb99",
+  "url": "https://gtfs.transitportal.org/CurrentGTFS/Western%20Piedmont%20Regional%20Transportation%20Association_3/WPRTA.zip",
+  "cc": null,
+  "pais": null,
+  "name": "Greenway Public Transportation",
+  "state": "up",
+  "licenses_censo": [
+   "https://github.com/transitland/gtfs-archives-not-hosted-elsewhere/blob/master/western-piedmont-regional-transit-authority-license.pdf"
+  ],
+  "license_censo": {
+   "createDerivedProduct": "yes",
+   "useWithoutAttribution": "yes"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-05ae397d8f",
+  "url": "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/gtfs_jp_d/fil/noriaitaxi.zip",
+  "cc": null,
+  "pais": null,
+  "name": "乗合タクシー　高屋・本郷ルート",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-SA-2.1-JP"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-05cb7c2c4a",
+  "url": "http://cms2nd.nec.asp.lgwan.jp/material/local/1177/files/group/5/112453_basujoho.zip",
+  "cc": null,
+  "pais": null,
+  "name": "ふじみ野市内循環バスふじみん号",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-05d2b15f08",
+  "url": "https://api.gtfs-data.jp/v2/organizations/minobutown/feeds/iitomimotosukosen/files/feed.zip",
+  "cc": null,
+  "pais": null,
+  "name": "身延町",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": {
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "redistributionAllowed": "yes",
+   "spdxIds": [
+    "CC0-1.0"
+   ]
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-05e5de58d0",
+  "url": "https://fmcta.com/gtfs/google_transit.zip",
+  "cc": null,
+  "pais": null,
+  "name": "FMCTA",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-05f5719bf9",
+  "url": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/59c9f350-2419-46ce-9bab-4e86e21f396b/download/hokkaido_kamikawacho_com.zip",
+  "cc": null,
+  "pais": null,
+  "name": "上川町コミュニティ",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-062a30f691",
+  "url": "https://UOfHDowntownShuttle.ridesystems.net/Secure/Admin/Reports/GTFSDownload.aspx",
+  "cc": null,
+  "pais": null,
+  "name": "University of Houston Downtown",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0650ea7be4",
+  "url": "https://ckan.hoda.jp/dataset/24d1dd70-5395-4d6b-b41f-0d83e8eabdb9/resource/a89a7707-f346-45e7-8f98-0da0f3332531/download/dohoku_bus.zip",
+  "cc": null,
+  "pais": null,
+  "name": "道北バス株式会社",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0675979607",
+  "url": "https://www.datagrandest.fr/metadata/fluo-grand-est/FR-200052264-T0055-0000/fluo-grand-est-fluo52-gtfs.zip",
+  "cc": null,
+  "pais": null,
+  "name": "Fluo Grand Est",
+  "state": "up",
+  "licenses_censo": [
+   "https://transport.data.gouv.fr/datasets/offre-de-transport-du-reseau-fluo-grand-est-52-region-grand-est-dga-mobilites"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-06a51496e0",
+  "url": "https://gtfs-source-feeds.transit.land/es-nap-1130.zip",
+  "cc": null,
+  "pais": null,
+  "name": "Renfe Cercanias",
+  "state": "unknown",
+  "licenses_censo": [
+   "https://nap.transportes.gob.es/licencia-datos"
+  ],
+  "license_censo": {
+   "attributionInstructions": [
+    "Must include attribution text and a link to https://www.transportes.gob.es/"
+   ],
+   "attributionTexts": [
+    "Powered by MITRAMS"
+   ],
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "shareAlikeOptional": "yes",
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-06d01fb715",
+  "url": "https://cattracks.ridesystems.net/Secure/Admin/Reports/GTFSDownload.aspx",
+  "cc": null,
+  "pais": null,
+  "name": "CatTracks",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-06d0a381e7",
+  "url": "https://toyama-pref.box.com/shared/static/hc26ot69inx8rzcfukozh69tklqodlnt.zip",
+  "cc": null,
+  "pais": null,
+  "name": "万葉線株式会社",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": {
+   "spdxIds": [
+    "CC0-1.0"
+   ],
+   "useWithoutAttribution": "yes"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0704ae7cf0",
+  "url": "https://api3.ottop.org/download/gtfs/ooXuXei4op7y/5000020473286",
+  "cc": null,
+  "pais": null,
+  "name": "中城村",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-07572bcbfb",
+  "url": "https://gtfs-source-feeds.transit.land/es-nap-1580.zip",
+  "cc": null,
+  "pais": null,
+  "name": "TCC",
+  "state": "unknown",
+  "licenses_censo": [
+   "https://nap.transportes.gob.es/licencia-datos"
+  ],
+  "license_censo": {
+   "attributionInstructions": [
+    "Must include attribution text and a link to https://www.transportes.gob.es/"
+   ],
+   "attributionTexts": [
+    "Powered by MITRAMS"
+   ],
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "shareAlikeOptional": "yes",
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-075c53ffd5",
+  "url": "https://www.city-nakatsu.jp/doc/2019072300060/file_contents/SNN01_Nishimagusakouminkan.zip",
+  "cc": null,
+  "pais": null,
+  "name": "snn01 nishimagusakouminkan jp",
+  "state": "down",
+  "licenses_censo": null,
+  "license_censo": {
+   "spdxIds": [
+    "CC-BY-4.0"
+   ],
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-0761f0e8ef",
+  "url": "https://uiowaniteride.com/gtfs",
+  "cc": null,
+  "pais": null,
+  "name": "University of Iowa Nite Ride",
+  "state": "up",
+  "licenses_censo": null,
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-07fd1cf743",
+  "url": "https://www.datagrandest.fr/metadata/fluo-grand-est/FR-200052264-T0049-0000/fluo-grand-est-fluo67-gtfs.zip",
+  "cc": null,
+  "pais": null,
+  "name": "Fluo Grand Est",
+  "state": "up",
+  "licenses_censo": [
+   "https://transport.data.gouv.fr/datasets/fr-200052264-t0049-0000-1"
+  ],
+  "license_censo": null,
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ },
+ {
+  "feedId": "f-088b327822",
+  "url": "https://gtfs-source-feeds.transit.land/es-nap-2064.zip",
+  "cc": null,
+  "pais": null,
+  "name": "Sopelbus",
+  "state": "unknown",
+  "licenses_censo": [
+   "https://nap.transportes.gob.es/licencia-datos"
+  ],
+  "license_censo": {
+   "attributionInstructions": [
+    "Must include attribution text and a link to https://www.transportes.gob.es/"
+   ],
+   "attributionTexts": [
+    "Powered by MITRAMS"
+   ],
+   "commercialUseAllowed": "yes",
+   "createDerivedProduct": "yes",
+   "shareAlikeOptional": "yes",
+   "useWithoutAttribution": "no"
+  },
+  "code": 0,
+  "bytes": 0,
+  "d2": false,
+  "d3": false,
+  "nota": "HTTP 0"
+ }
+]

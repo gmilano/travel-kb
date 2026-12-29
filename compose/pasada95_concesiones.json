@@ -1,0 +1,68 @@
+[
+ {
+  "slug": "TelivityAI/otaip",
+  "existe": true,
+  "stars": 50,
+  "pushed": "2026-12-28",
+  "licencia_leida": "Apache-2.0",
+  "ruta": "main:LICENSE",
+  "bytes": 11357,
+  "api_license": "Apache-2.0",
+  "desc": "Open Travel AI Platform — domain-specific AI agent orchestration for the travel industry"
+ },
+ {
+  "slug": "itinero/GTFS",
+  "existe": true,
+  "stars": 72,
+  "pushed": "2022-04-25",
+  "licencia_leida": "MIT",
+  "ruta": "master:LICENSE",
+  "bytes": 1075,
+  "api_license": "MIT",
+  "desc": ".NET implementation of a General Transit Feed Specification (GTFS) feed parser."
+ },
+ {
+  "slug": "toddwschneider/nyc-subway-data",
+  "existe": true,
+  "stars": 97,
+  "pushed": "2024-09-23",
+  "licencia_leida": "MIT",
+  "ruta": "master:LICENSE",
+  "bytes": 1071,
+  "api_license": "MIT",
+  "desc": "Collect and analyze NYC subway data from GTFS real-time feeds"
+ },
+ {
+  "slug": "yealexchen/flyai",
+  "existe": true,
+  "stars": null,
+  "pushed": null,
+  "licencia_leida": null,
+  "ruta": null,
+  "bytes": 0,
+  "api_license": null,
+  "desc": null
+ },
+ {
+  "slug": "MobilityData/gtfs-validator",
+  "existe": true,
+  "stars": 439,
+  "pushed": "2026-12-23",
+  "licencia_leida": "Apache-2.0",
+  "ruta": "master:LICENSE",
+  "bytes": 11327,
+  "api_license": "Apache-2.0",
+  "desc": "Canonical GTFS Validator project for schedule (static) files."
+ },
+ {
+  "slug": "google/transitfeed",
+  "existe": true,
+  "stars": 684,
+  "pushed": "2022-09-28",
+  "licencia_leida": "Apache-2.0",
+  "ruta": "master:COPYING",
+  "bytes": 11358,
+  "api_license": "Apache-2.0",
+  "desc": "A Python library for reading, validating, and writing transit schedule information in the GTFS format."
+ }
+]

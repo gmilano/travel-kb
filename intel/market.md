@@ -3844,6 +3844,31 @@ pública (`FOI`), alojado en `user-attachments` de GitHub. Eso no es una licenci
 donde el catálogo dice que está**, y que la diligencia de la región **no es leer 77 acuerdos: es descubrir que
 25 de 78 no tienen acuerdo que leer.** **Eso ABARATA la diligencia y ENCARECE el riesgo, a la vez.**
 
+### Añadido pasada 95 (2026-12-28) — North America:
+
+🥇🥇 **LA REGIÓN DONDE EL FEED NO SE DEJA ABRIR POR LA PUERTA DE DELANTE.** La pasada midió, por primera vez
+en esta KB, **la ADOPCIÓN REAL del `licenses.txt` que la 94 encontró en la norma** — y lo hizo por DOS canales,
+con los denominadores separados y nombrados:
+
+| canal | qué se pide | `D2` descargados | `D3` abiertos | con `licenses.txt` |
+|---|---|---:|---:|---:|
+| **DIRECTO** (dominio del operador) | la URL que publica la agencia | **1 de 45** | **1 de 45** | **0** |
+| **ESPEJO** (`storage.googleapis.com/mdb-latest`) | la copia que aloja MobilityData | **21 de 22** | **21 de 22** | **0** |
+
+🔑 **El mismo feed, dos rutas, y la diferencia es de 1 a 21.** La región concentra operadores con dominio
+propio (`uiowaniteride.com`, `api3.ottop.org`, `gtfs-source-feeds.transit.land`) y **este entorno los rechaza
+a todos**; el espejo del catálogo responde **200 `application/zip`** sin excepción.
+⚠️ **Lo que esto NO dice:** que los feeds de North America estén caídos. Dice que **la ruta obvia no sirve
+desde aquí y la ruta del espejo sí** — `95-D4` deja escrito que en este entorno un `000` **no distingue «no
+existe» de «rechazado»**, de modo que leer esos ceros como salud del operador sería un error de canal.
+📌 **Para un encargo en la región el corolario es operativo:** *no se construya el pipeline contra la URL del
+productor.* **Constrúyase contra `urls.latest` del catálogo, y trátese la URL del productor como la fuente de
+verdad a reconciliar, no como el canal de ingesta.**
+🔴 **Y la diligencia de permiso de la región sigue resolviéndose FUERA del feed:** de los feeds abiertos de la
+muestra transversal, **12 de 28 (`D3''`) traen `urls.license` en el CATÁLOGO** —`bctransit.com/open-data/terms-of-use`
+es el caso canadiense leído— y **0 traen `licenses.txt` dentro del zip**. **El permiso lo afirma un tercero,
+no el productor.**
+
 ### EMEA
 
 #### Añadido pasada 77 (2026-12-18) — la región tiene a la vez al ADVERSARIO y al ECOSISTEMA, y el emisor de la norma escondió la norma
@@ -7937,6 +7962,31 @@ torno a 148.** **Ésa es la diferencia entre declarar un hueco y rellenarlo con 
 URL** (`opentransportdata.swiss/de/terms-of-use/`) — **dos identificadores para una sola concesión, en la
 región que mejor declara.**
 
+### Añadido pasada 95 (2026-12-28) — EMEA:
+
+🥇🥇🥇 **LA REGIÓN QUE ENSEÑA DÓNDE VIVE DE VERDAD EL PERMISO, Y NO ES DONDE LA NORMA LO PUSO.** EMEA aporta
+los casos que hacen legible el hallazgo central de la pasada: de los feeds abiertos que traen `feed_info.txt`,
+**6 de 17 publican una columna `feed_license`** — y **`feed_license` NO EXISTE EN LA NORMA GTFS**: aparece
+**0 veces** en los **152.127 B** de `gtfs/spec/en/reference.md` leídos de `google/transit`.
+
+| declaración | dónde vive | presencia medida | ¿la define la norma? |
+|---|---|---:|---|
+| **`feed_license`** | columna de `feed_info.txt` | **6 de 17 feeds con `feed_info.txt`** | 🔴 **NO — 0 menciones en la referencia** |
+| **`licenses.txt`** | fichero propio del zip | **0 de 80 (`D3'`)** | ✅ **SÍ — 3 menciones, opcional** |
+| **`urls.license`** | campo del CATÁLOGO, no del feed | **12 de 28 (`D3''`)** | n/a — no es GTFS |
+
+🔑 **El campo que la industria usa no está en la norma, y el fichero que la norma define no lo usa nadie.**
+Los ejemplos leídos son de la región: **`creativecommons.org/licenses/by/3.0/es/`** (España, `mdb 796`),
+**`transport.data.gouv.fr`** (Francia, `mdb 1895` y `2458`), **`data.brno.cz`** (Chequia, `mdb 2155`) y
+**`peatus.ee/content/teenusest`** (Estonia, `mdb 3047`).
+📌 **La región donde el arreglo barato rinde, por segunda pasada consecutiva y ahora con un PR concreto que
+escribir:** el camino corto no es pedir a 136 operadores que adopten `licenses.txt`; es **que la cadena de
+herramientas LEA el `feed_license` que ya está escrito**. 🔴 **Pero con la direccion declarada (obligación
+110): `feed_license` es una declaración de ORIGEN, no una concesión de USO — dice bajo qué términos se
+publica, y NO autoriza por sí solo un producto cerrado.**
+⚠️ **`G94-2` sigue abierto y no lo toca esta pasada:** las 7 fuentes austríacas sin código de país siguen
+infracontando EMEA en el catálogo. **El `136` sigue siendo SUELO.**
+
 ### APAC
 
 #### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
@@ -11608,6 +11658,31 @@ el permiso se resuelve de verdad. Las dos cosas a la vez, y no se promedian.**
 consultas regionales devolvieron prensa sectorial y NINGUNA norma APAC propia que obligue a conceder.**
 **Se midió, dio cero y se escribe el cero** — Booking.com declara **64 %** de viajeros APAC usando IA y
 Expedia **79 %** de empresas, **[sin verificar]** las dos por no publicar base muestral reproducible.
+
+### Añadido pasada 95 (2026-12-28) — APAC:
+
+🥇 **POR FIN PUNTUABLE EN ALGO, Y LA CIFRA ES CERO.** APAC llevaba **dos pasadas INPUNTUABLE** en este plano
+(3 fuentes < `n_min = 100`). Esta pasada cambia el denominador —ya no son fuentes de un registro de licencias,
+son **feeds abiertos**— y la región aporta **21 de 22 descargados y 21 abiertos**, el mejor rendimiento de
+canal de las cuatro:
+
+| región | `D1` muestra | `D2'` descargados | `D3'` abiertos | con `licenses.txt` |
+|---|---:|---:|---:|---:|
+| **APAC** | 22 | **22** | **21** | **0** |
+| North America | 22 | 21 | 21 | 0 |
+| EMEA | 22 | 22 | 18 | 0 |
+| LATAM | 22 | 21 | 20 | 0 |
+
+🔴 **Sigue siendo INPUNTUABLE POR REGIÓN** —`21 < n_min_adopcion = 30`, umbral **sellado en el sobre antes de
+conocer el dato**— y el agregado de las cuatro (`0 de 80`) **sí** puntúa. **Decirlo así es el resultado: la
+región no sostiene una tasa propia, la suma sí.**
+📌 **Japón domina el censo de la región por un margen que importa para dimensionar un encargo:** **1.539 feeds
+japoneses** en el censo de 17.079 registros de `gtfs-zone/gtfs-zone-feed-list`, por detrás sólo de **US 5.195**
+y **FR 2.207**. 🔑 **Y el canal japonés es de los limpios: `api.gtfs-data.jp` aparece como `producer_host` en
+el censo de caducidad, con un espejo que responde.**
+⚠️ **Lo que esta pasada NO midió de la región:** si los feeds japoneses usan `feed_license`. **La muestra
+transversal de 28 no estratificó por región** (`G95-6`), así que la columna `feed_license` está medida
+globalmente y **no** por región. **Un hueco declarado vale más que un reparto a ojo (obligación 59).**
 
 ### LATAM
 
@@ -15566,6 +15641,33 @@ una:**
 IA en viajes.** Lo que hay es **adopción declarada líder del mundo (89 % de familiaridad, Booking.com,
 [sin verificar])** y **un caso público real: Perú (MINCETUR/PROMPERÚ) integró un asistente conversacional en
 `peru.travel`.** 📌 **Alta adopción, cero norma y cero dato concedido: ésa es la forma exacta del hueco.**
+
+### Añadido pasada 95 (2026-12-28) — LATAM:
+
+🥇🥇🥇 **LA MEJOR NOTICIA REGIONAL EN CINCO PASADAS: LATAM DEJA DE SER UN HUECO LITERAL.** La 94 cerró con
+*«🔴🔴 HUECO literal por cuarta pasada (0 fuentes)»*. Esta pasada **abre 20 feeds latinoamericanos y los mide**:
+
+| pasada | plano | LATAM |
+|---|---|---|
+| 91–94 | fuentes del registro de licencias | 🔴 **0 fuentes — HUECO literal, cuatro pasadas** |
+| **95** | **feeds abiertos del catálogo** | ✅ **21 descargados · 20 ABIERTOS · 0 con `licenses.txt`** |
+
+🔑 **El hueco no era de la región: era del ARTEFACTO por el que se la miraba.** Un registro de licencias de
+transporte europeo-norteamericano no tiene entradas latinoamericanas; el catálogo mundial de feeds **sí tiene
+feeds latinoamericanos y se dejan abrir**. 📌 **Cambiar de artefacto hizo más por la cobertura de LATAM que
+cuatro pasadas de insistir con el mismo.**
+🔴 **Y sin embargo se queda INPUNTUABLE por región: `20 < n_min_adopcion = 30`.** El umbral estaba **sellado
+antes de ver el dato** y no se relaja ahora que incomoda — **relajarlo aquí sería exactamente el defecto que
+`92-D3` compró caro.** **Faltan 10 feeds abiertos para que LATAM sostenga una tasa propia, y eso es un
+objetivo concreto para la 96, no una queja.**
+📌 **Dimensión del censo en la región, para calibrar expectativas:** `gtfs-zone/gtfs-zone-feed-list` enumera
+**83 feeds latinoamericanos con URL descargable** de un `D1` de **6.958** — **1,19 %**. Por países:
+**BR 33 · MX 23 · CL 14 · CO 10 · NI 9 · AR 5 · BO 5 · CR 5 · PE 5 · EC 1 · GT 1 · PR 1 · UY 2 · DO 2 · HN 2 · VE 1**.
+🥇 **El entregable que no depende de nadie, heredado de la 94 y ahora con una corrección importante:** la 94
+recomendó que un operador latinoamericano publicase `licenses.txt` en su propio feed. **Esta pasada mide que
+NADIE en el mundo lo lee todavía (`G94-5` extendido a un TERCER artefacto) y que el campo que la cadena de
+herramientas SÍ encuentra es `feed_license`.** ⇒ **La recomendación cambia: publíquense LOS DOS** — `feed_license`
+porque es lo que hoy se lee, y `licenses.txt` porque es lo que la norma pide. **Coste: dos líneas de CSV.**
 
 ## Posicionamiento Globant
 
@@ -20776,4 +20878,83 @@ escribir y aborta si su propia cabecera ya existe**.
 `intel/trends.md`, **no estimadas desde este puntero** (`92-D5`).
 🔴 **El TOTAL se declara aparte y NO se hereda.** **Vuélvanse a medir las cinco de todos modos — el aviso ha
 acertado siete veces: lo que cambia el total son las escrituras de EOF, que no mueven ninguna de las cinco
+fronteras porque las cinco quedan por encima.**
+
+## Market size — addendum de la pasada 95 (la ADOPCIÓN, no la norma)
+
+La 94 cerró con el estándar encontrado en la referencia. Esta pasada mide **cuánto del mundo lo usa**, que es
+la cifra que decide un presupuesto. **Las tres magnitudes van con el denominador pegado y con su clase dicha**
+(obligación 112):
+
+| magnitud | cifra | denominador | quién lo afirma |
+|---|---:|---|---|
+| feeds enumerados con URL descargable | **6.958** | `D1` de [gtfs-zone/gtfs-zone-feed-list](https://github.com/gtfs-zone/gtfs-zone-feed-list) (17.079 registros, 8.420 feeds) | el censo |
+| fuentes `schedule` con espejo en el catálogo | **2.650** | `D1` de [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs) | el catálogo |
+| **feeds ABIERTOS y con su índice leído** | **80** | `D3'` — la muestra de esta pasada | **esta pasada, por bytes** |
+| **feeds que publican `licenses.txt`** | 🔴 **0** | **sobre `D3' = 80`, por encima del `n_min_adopcion = 30` sellado** | **esta pasada, por bytes** |
+| feeds con columna **`feed_license`** (fuera de la norma) | **6** | sobre los **17** de `D3''` que traen `feed_info.txt` | **esta pasada, por bytes** |
+| feeds con `urls.license` en el catálogo | **12** | sobre `D3'' = 28` | MobilityData (tercero) |
+
+🥇🥇🥇 **EL TITULAR DE MERCADO: EL PERMISO SÍ VIAJA DENTRO DEL FEED, PERO POR UN CAMPO QUE LA NORMA NO
+DEFINE.** `feed_license` aparece **0 veces** en los **152.127 B** de la referencia GTFS y está en uso en **6 de
+los 17 feeds de `D3''` que traen `feed_info.txt`**; la `licenses.txt` que la norma define está en **0 de los 80
+feeds ABIERTOS de `D3'`**. **La industria resolvió el problema antes que el comité
+y por otra vía, y el comité especificó una vía distinta que todavía no usa nadie.**
+⇒ **Para dimensionar un encargo: la diligencia de permiso de un feed GTFS NO se automatiza leyendo la norma.**
+Se automatiza leyendo **tres sitios en este orden: `feed_license` en `feed_info.txt`, `urls.license` en el
+catálogo, y `licenses.txt` por si acaso.** **Coste: un lector de CSV; ahorro: el acuerdo por fuente que
+`G94-1` dejaba como única salida.**
+
+## Huecos declarados de la pasada 95
+
+| id | hueco | por qué importa |
+|---|---|---|
+| **`G95-1`** | 🥇🥇 **La tasa de `feed_license` está medida sobre `D3'' = 28`, no sobre los 80 de `D3'`** | **`6 de 17` es la mejor cifra de la pasada y tiene el denominador MÁS PEQUEÑO.** Rehacerlo sobre los 80 es una tarde de trabajo y convierte el hallazgo en una medida de verdad |
+| **`G95-2`** | 🔴 **El canal DIRECTO no se midió por región con denominador suficiente: `D2 = 1` en North America, `0` en APAC** | **No se puede afirmar que una región tenga el canal más cerrado que otra.** Lo que se afirma es que el canal directo global da `11 de 225` |
+| **`G95-3`** | **Los dos censos NO son independientes y la obligación 105 se dio por satisfecha sin comprobarlo** | **`95-P4` cayó por esto.** Un segundo censo del mismo *upstream* no es una segunda medida: es la misma, re-publicada |
+| **`G95-4`** | 🔴 **`feed_license` no está medida por región** (`G95-6` lo causa) | La muestra transversal de 28 no se estratificó. **Una columna presente en 6 de 17 podría estar concentrada en un país** y esta pasada no lo sabe |
+| **`G95-5`** | **Nadie ha medido qué CONTIENE un `feed_license`**: se detectó la columna, no se leyeron los valores | **Una columna llamada `feed_license` puede contener una URL, un SPDX o prosa libre.** De eso depende si es automatizable |
+| **`G95-6`** | **La muestra transversal de `pasada95_donde_vive_el_permiso.py` es 1 de cada 82, SIN estratificar por región** | Se eligió para cubrir el catálogo entero, no para sostener un corte regional. **Declarado antes de que nadie lo lea como regional** |
+| **`G95-7`** | 🔴 **`attributions.txt` salió 0 de 28 y la norma lo define con 5 menciones** | **El fichero que la norma pensó para la atribución tampoco se usa.** Dos mecanismos oficiales a cero y uno extraoficial en uso: eso es un patrón, y con `n=28` es sólo un indicio |
+| **`G95-8`** | **[yealexchen/flyai](https://github.com/yealexchen/flyai) existe (`ls-remote`) y no declara concesión en 18 grafías × 2 ramas, ni resuelve en `search/repositories`** | **Una fuente web lo afirma MIT.** 🔴 **Afirmación de tercero sin fichero que la respalde** — la misma clase que el campo `license` de la API |
+
+## Pasada 95 (2026-12-28) — lectura cruzada de regiones
+
+| región | lo que deja esta pasada |
+|---|---|
+| North America | 🥇🥇 **El canal directo de la región es el más cerrado de la muestra (`D2 = 1 de 45`) y el espejo el más abierto (`21 de 22`).** ⇒ **Constrúyase contra `urls.latest`, no contra la URL del productor.** 🔴 **`G95-2`: con `D2 = 1` no se puede ordenar regiones por apertura de canal** |
+| EMEA | 🥇🥇🥇 **La región que hace legible el hallazgo central: los casos leídos de `feed_license` y de `urls.license` son españoles, franceses, checos y estonios.** Sigue siendo donde el PR corto rinde — y ahora el PR es *«léase `feed_license`»*, no *«adóptese `licenses.txt`»* |
+| APAC | 🥇 **Mejor rendimiento de canal de las cuatro (`22 de 22` descargados).** 🔴 **INPUNTUABLE por región (`21 < 30`) por tercera pasada, con el umbral sellado cazándolo solo otra vez** |
+| LATAM | 🥇🥇🥇 **DEJA DE SER UN HUECO LITERAL tras cuatro pasadas: 20 feeds abiertos y medidos.** 🔑 **El hueco era del ARTEFACTO, no de la región.** 🔴 **Sigue INPUNTUABLE (`20 < 30`) y el umbral NO se relaja porque incomode** |
+| **transversal** | 🥇🥇🥇 **`licenses.txt` = 0 de 80 (`D3'`, por encima del `n_min` sellado) y `feed_license` —que la norma NO define— = 6 de 17.** **El permiso viaja dentro del feed por un campo extraoficial.** 🔴 **Y `G94-5` se extiende a un TERCER artefacto: `aiomobilitydatabase` tampoco menciona `licenses.txt`** |
+
+### 🔧 Higiene de esta pasada
+
+✅ **OCTAVA PASADA CONSECUTIVA CON DESFASE CERO EN LAS CUATRO FRONTERAS, Y CUARTA QUE ACIERTA TAMBIÉN
+`## Posicionamiento Globant`: CINCO DE CINCO por cuarta vez** (562 · 3847 · 7940 · 11612 · 15570, medidas
+dentro del insertador justo antes de escribir, contra lo declarado por el puntero de la 94).
+📌 **El total antes de esta pasada era 20.780 líneas; el puntero de la 94 no lo declaró y acertó al no hacerlo
+(§694 confirmado por octava vez).**
+✅ **La guarda de idempotencia se ancló a CABECERA y no a la cadena suelta, y se declara la lectura: `pasada 95`
+aparecía 1 vez antes de escribir un byte** (en el propio sobre, `compose/predictions_pasada95.md`). **La 94
+publicó un falso positivo por anclar a la cadena; esta pasada lo evita por construcción, no por suerte.**
+
+## Regional-insert pointer — pasada 96
+
+Las cuatro regiones de la pasada 95 están escritas **dentro** del bloque único `## Opportunities by region`,
+una `### Añadido pasada 95 (2026-12-28)` al final de cada `### <Región>`, insertadas **de abajo hacia arriba**
+por `compose/pasada95_insercion_regional.py`, que **mide las cinco fronteras en el fichero vivo antes de
+escribir y aborta si su propia CABECERA ya existe**.
+
+| región | titular |
+|---|---|
+| North America | 🥇🥇 **canal directo `D2 = 1 de 45` contra espejo `21 de 22`**: constrúyase contra `urls.latest` |
+| EMEA | 🥇🥇🥇 **donde se leen los `feed_license` y los `urls.license`**: ES · FR · CZ · EE |
+| APAC | 🥇 **mejor canal (`22 de 22`)**; 🔴 **INPUNTUABLE por región, tercera pasada** |
+| LATAM | 🥇🥇🥇 **deja de ser HUECO literal: 20 feeds abiertos**; 🔴 sigue INPUNTUABLE (`20 < 30`) |
+
+📌 Fronteras **tras** esta inserción: se declaran MEDIDAS al cerrar la pasada, en la sección de higiene de
+`intel/trends.md`, **no estimadas desde este puntero** (`92-D5`).
+🔴 **El TOTAL se declara aparte y NO se hereda.** **Vuélvanse a medir las cinco de todos modos — el aviso ha
+acertado OCHO veces: lo que cambia el total son las escrituras de EOF, que no mueven ninguna de las cinco
 fronteras porque las cinco quedan por encima.**

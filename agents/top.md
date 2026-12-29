@@ -6813,3 +6813,55 @@ norma va **un paso más allá** con la granularidad **por tabla**, que esta KB n
 permiso?» sino «¿trae el feed su propio `licenses.txt`?».** 🔴 **Y la respuesta hoy es casi siempre que no:
 `G94-6` declara que esta pasada NO midió cuántos feeds lo publican, y `G94-5` que NINGUNA de las dos
 implementaciones del plano (`mobility-database-catalogs`, `transitous-licenses`) menciona el fichero todavía.**
+
+---
+
+## 2026-12-28 — pasada 95: **el permiso viaja dentro del feed por un campo que la norma NO define** — `licenses.txt` 0 de 80 feeds ABIERTOS (`D3'`), `feed_license` 6 de los 17 (`D3''`) que traen `feed_info.txt`, y el canal del operador cerrado 20 veces más que el del espejo
+
+**Plano nominado por la 94 (`G94-6`):** *¿cuántos feeds del mundo publican REALMENTE `licenses.txt`?*
+**Sellado antes de la primera búsqueda, de la primera llamada a la API y del clon de los artefactos medidos**
+(`compose/predictions_pasada95.md`, commit propio `01f0896`).
+
+### Agentes y herramientas nuevos, con la concesión LEÍDA AL CUERPO
+
+**18 grafías × 2 ramas por `raw.githubusercontent.com`, nunca el campo `license` de la API.** Existencia por
+`git ls-remote`; estrellas y `pushed_at` por `search/repositories`.
+
+| Agente / herramienta | Repo | Licencia (LEÍDA) | Stars | Último push | Qué hace y por qué entra |
+|---|---|---|---|---:|---|
+| **OTAIP — Open Travel AI Platform** | [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | **Apache-2.0** (11.357 B vía `main:LICENSE`) | 50 | 2026-12-28 | Orquestación de agentes específica de travel: agentes organizados por etapas del ciclo de la transacción. **La única plataforma agentic de travel con licencia permisiva verificada que esta KB ha encontrado por las ocho consultas.** 🔴 Es de la misma empresa que el artículo que la promociona: **léase como producto de proveedor, no como consenso de comunidad** |
+| **flyai-skill (Fliggy / Alibaba)** | [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | **MIT** (1.070 B vía `main:LICENSE`) | 1.320 | 2026-11-30 | Skill que empotra reserva de viaje en un agente. **1.320★ y de un OTA real de APAC: es el repo con más tracción del plano agentic de travel en esta pasada** |
+| **travel-guide** | [zero-to-mastery/travel-guide](https://github.com/zero-to-mastery/travel-guide) | **MIT** (1.072 B vía `master:LICENSE`) | 120 | 2026-12-24 | Skill de planificación con rutas reales y checklists de reserva. Activo esta semana |
+| **Yuntu** | [Trunks820/Yuntu](https://github.com/Trunks820/Yuntu) | **MIT** (1.066 B vía `main:LICENSE`) | 54 | 2026-11-23 | Motor de planificación con **scheduling determinista de rutas y POIs verificados** sobre generación LLM anclada a hechos. **El patrón que esta KB viene recomendando (determinismo abajo, LLM arriba) implementado por un tercero** |
+| **trip-optimizer** | [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | **MIT** — 🔴 **NO en un fichero de concesión: en el campo `license` de `package.json`** | 36 | 2026-04-02 | Optimiza planes de viaje con patrón *autoresearch*. **Entra por la fila, pero sobre todo entra por el DEFECTO que destapó: ver `95-D2`** |
+
+**Cinco filas reales. No hay una sexta y se dice en vez de rellenar.** `OpenTravelAI/otaip` —el slug que sugería
+la búsqueda— **NO EXISTE O ES PRIVADO**; el repositorio real está en otro propietario y se encontró por
+`search/repositories`, no por la consulta.
+
+### 🔴 La fila que NO se publica como MIT, y por qué importa
+
+| Repo | Lo que afirma la web | Lo que se midió |
+|---|---|---|
+| [yealexchen/flyai](https://github.com/yealexchen/flyai) | *«fully open source under the MIT license»* | ✅ **existe** (`ls-remote`, rama real `main` confirmada por `--symref`, no supuesta) · 🔴 **SIN fichero de concesión en 18 grafías × 2 ramas** · 🔴 **no resuelve en `search/repositories`** |
+
+🔑 **Es la misma clase de error que el campo `license` de la API: una afirmación de tercero sin el byte que la
+respalde.** **Se registra como `G95-8` y se escribe «no declara concesión», nunca «no tiene licencia»**
+(obligación 82).
+
+### 🥇🥇🥇 El hallazgo central del plano agentic: dónde debe mirar un agente el permiso de un feed
+
+La 94 dejó la obligación 94 en estos términos: *«¿hacia dónde apunta la interfaz, quién se queda el valor, y
+puede ese alguien usarla legalmente?»*. Esta pasada contesta la tercera parte **con bytes** y el orden de
+consulta cambia:
+
+| orden | dónde mira el agente | presencia medida | lo define la norma |
+|---:|---|---:|---|
+| **1º** | **`feed_license`**, columna de `feed_info.txt` | **6 de 17** feeds con `feed_info.txt` | 🔴 **NO — 0 menciones en 152.127 B de la referencia** |
+| **2º** | **`urls.license`** del catálogo (afirmación de MobilityData) | **12 de 28** (`D3''`) | n/a |
+| **3º** | **`licenses.txt`**, el fichero de la norma | 🔴 **0 de 80** (`D3'`) | ✅ **SÍ — opcional desde la 94** |
+
+⇒ **Un agente de diligencia de datos de transporte que consulte sólo la norma encuentra CERO. El que consulte
+los tres encuentra permiso en una mayoría de los feeds que lo declaran de algún modo.** 🔑 **Y la dirección se
+declara (obligación 110): `feed_license` declara ORIGEN y términos de publicación; NO es por sí solo una
+autorización de uso comercial en producto cerrado.**

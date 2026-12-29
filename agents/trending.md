@@ -14,6 +14,61 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 95: **la sonda del nombre propio produce por TERCERA vez consecutiva**, y la consulta de industria devuelve 5 agentes reales — el mejor saldo de las ocho consultas en once pasadas
+
+**Plano: ¿cuántos feeds del mundo publican REALMENTE `licenses.txt`?** Nominado por la 94 (`G94-6`).
+**Sellado antes de la primera búsqueda, de la primera llamada a la API y del clon de los artefactos medidos**
+(`compose/predictions_pasada95.md`, commit propio `01f0896`).
+
+### 🥇 Lo que SÍ devolvieron las ocho consultas obligadas, por primera vez en once pasadas
+
+**Las cuatro consultas REGIONALES siguen a cero por DUODÉCIMA pasada consecutiva** en cuanto a repositorios
+nuevos — devuelven prensa de industria, no código. **Pero las GLOBALES rompen la racha:** cinco agentes reales,
+con la concesión **leída al cuerpo** en 18 grafías × 2 ramas.
+
+| Agente | Licencia (LEÍDA) | Stars | Último push | Canal que lo encontró |
+|---|---|---:|---|---|
+| [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | **MIT** (1.070 B) | **1.320** | 2026-11-30 | `github trending travel AI 2026` |
+| [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | **Apache-2.0** (11.357 B) | 50 | **2026-12-28** | `top open source AI agents travel 2026 github MIT` → 🔴 **el slug que daba la búsqueda NO EXISTE; el real salió de `search/repositories`** |
+| [zero-to-mastery/travel-guide](https://github.com/zero-to-mastery/travel-guide) | **MIT** (1.072 B) | 120 | 2026-12-24 | `github trending travel AI 2026` |
+| [Trunks820/Yuntu](https://github.com/Trunks820/Yuntu) | **MIT** (1.066 B) | 54 | 2026-11-23 | `github trending travel AI 2026` |
+| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | **MIT** — 🔴 **en `package.json`, no en fichero de concesión** | 36 | 2026-04-02 | `github trending travel AI 2026` |
+
+🔴 **Y una fila que la búsqueda afirma y el repositorio no respalda:** [yealexchen/flyai](https://github.com/yealexchen/flyai)
+—*«fully open source under the MIT license»* según la web— **existe** pero **no declara concesión en 18 grafías
+× 2 ramas** (rama real `main` **confirmada con `ls-remote --symref`**, no supuesta) y **no resuelve en
+`search/repositories`**. **Se registra como `G95-8` y no se publica como MIT.**
+📌 **`pydevcasts/travelai`, que la 94 ya marcó como no resoluble, sigue sin resolver.** **Un «awesome» es un
+CACHÉ, no un censo: devuelve lo que un día existió.**
+
+### Serie de ruido #35 — **la COMPOSICIÓN bate a la longitud del acrónimo, y bate en las DOS direcciones**
+
+**Id emitido `#35`**, desde **`max(campo rotation.json = 23, máximo local LEÍDO EN LOS FICHEROS = 34) + 1`**.
+🔴 **El campo seguía diciendo `23`: ONCE por debajo del máximo real.** **`travel` pisó esta trampa en la 94, la
+declaró, y el campo NO se corrigió** — se corrige al cerrar esta pasada. **Sexta industria-pasada que lo mide.**
+
+| consulta | `total_count` (contexto) | **precisión de página** (10 primeras por estrellas) |
+|---|---:|---:|
+| `feed` (palabra inglesa común) | 402.765 | 🔴 **0 de 10** |
+| **`gtfs feed`** (compuesto) | 992 | ✅ **10 de 10** |
+| `gtfs` (acrónimo solo, medido en `#29`) | 7.843 | **5 de 10** *(suelo, ver `95-D6`)* |
+
+🔑 **`feed` solo no devuelve UN SOLO repositorio de transporte en su cabeza por estrellas:** Huginn (50.939★),
+Glance (38.832★), el algoritmo del *For You* de X (35.019★), Repomix, daily.dev, FreshRSS, Nuitka, Miniflux,
+RSS-Bridge, Winds. **Lectores de RSS y *timelines* sociales, ni uno de transporte.**
+🥇 **La ley de esta KB («la longitud del acrónimo predice su limpieza», medida cinco veces) NO explica este
+caso: `gtfs` tiene 4 letras igual que `feed` y da 5 de 10, mientras `gtfs feed` da 10 de 10.** ⇒ **Lo que
+limpia una consulta no es la longitud del token: es la COMPOSICIÓN — y compone mejor que el acrónimo solo.**
+**Las dos mitades selladas aciertan por separado** (`≤ 2 de 10` y `≥ 7 de 10`), que es como se sellaron tras el
+`85-P5`.
+🔴 **`95-D6`, declarado: `pertenece()` tiene FALSOS NEGATIVOS.** `motis-project/motis` (*«multimodal routing,
+geocoding, and map tiles»*) y `hove-io/navitia` (*«build cool stuff with locomotion»*) **son transporte y
+salieron ❌** porque su descripción no lleva ninguna de las 38 agujas. ⇒ **El `5 de 10` de `gtfs` es un SUELO,
+no una medida.** **No altera ninguna de las dos mitades selladas** (0 de 10 y 10 de 10 no dependen de esas
+dos filas), **y se dice en vez de dejar la cifra limpia.**
+
+---
+
 ## 2026-12-28 — pasada 94: **el nombre propio bate a la consulta de industria por SEGUNDA vez** — 11 slugs nuevos contra 0, y una de las tres filas que devolvieron las ocho consultas apunta a un repositorio MUERTO
 
 **Plano: ¿cuántas de las 211 licencias propietarias permiten un producto cerrado?** Nominado por la 93 (§714).
