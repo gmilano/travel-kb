@@ -7473,10 +7473,11 @@ lleva texto añadido sobre el cuerpo MIT. **Se publica el tamaño y la huella pa
 | **harperreed/travel-agent** | `github.com/harperreed/travel-agent` | ✅ **MIT** · 1.068 B · `dd6e5b75158a` · `main/LICENSE` | 8 | 2026-09 | Skill de agente de viaje **basado en gusto** (*taste based*). Pieza de personalización, no de reserva |
 | **WinWin MCP Server** | `github.com/WinWin-travel/MCP-server` | ✅ **MIT** · 1.070 B · `677cb01cdf41` · `main/LICENSE` | 14 | 2026-08 | **Servidor MCP alojado y gratuito** que conecta un agente a inventario de **3 M+ de hoteles**. 🔑 **Es el eslabón de INVENTARIO que las recetas de esta KB venían nombrando sin fila** |
 | **hotels_mcp_server** | `github.com/esakrissa/hotels_mcp_server` | 🔴 **SIN CONCESIÓN LEGIBLE** en 18 grafías × 2 ramas (`api=None`) | 32 | 2025-03 | Servidor MCP de búsqueda hotelera sobre la **API de Booking.com**. **El repo con más estrellas de los dos servidores MCP y el que NO se puede usar**: sin concesión no hay permiso, y además es el **push más antiguo** de la tabla (2025-03) |
-| **apljacob/travel-agent** | `github.com/apljacob/travel-agent` | 🔴 **CC-BY** · 1.607 B · `e21da67392f1` · `main/LICENSE` | 18 | 2026-05 | Planificador de viaje de 7 fases para Claude Code. 🔴 **La API dice `NOASSERTION` y el fichero dice CC-BY** — ver nota de abajo |
+| **apljacob/travel-agent** | `github.com/apljacob/travel-agent` | ⛔ **CC-BY-NC-4.0 — NO COMERCIAL** · 1.607 B · `e21da67392f1` · `main/LICENSE` | 18 | 2026-05 | Planificador de viaje de 7 fases para Claude Code. 🔴 **CORREGIDO EN LA PASADA 105 (`105-P3b`): esta fila decía `CC-BY` y los bytes dicen `Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)`.** **NO se puede embarcar en un entregable comercial.** La API decía `NOASSERTION`; el lector de la 103 decía `CC-BY` porque su regex casa `Creative Commons Attribution`, que es PREFIJO del título real. **Firma de tamaño, disponible desde siempre en esta misma tabla: un CC-BY-4.0 de verdad mide 18.657 B (`9ba9550ad484`, medido dos veces esta pasada); éste mide 1.607 B.** Ver `Patrón 153` |
 | **Y-66/Traveler** | `github.com/Y-66/Traveler` | 🔴 **SIN CONCESIÓN LEGIBLE** en 18 grafías × 2 ramas (`api=None`) | 20 | 2026-03 | Sistema de agente de viaje «de grado empresarial» sobre el framework **Agno**. **Se publica por su arquitectura, NO como base a forkear** |
 
-🔴 **LA FILA QUE CAMBIA UNA CLASE ENTERA: `apljacob/travel-agent` CONCEDE **CC-BY** SOBRE CÓDIGO DE AGENTE.**
+🔴 ~~**LA FILA QUE CAMBIA UNA CLASE ENTERA: `apljacob/travel-agent` CONCEDE **CC-BY** SOBRE CÓDIGO DE AGENTE.**~~
+⛔ **TACHADO POR LA PASADA 105. NO ES `CC-BY`: ES `CC-BY-NC-4.0`, NO COMERCIAL** (`105-P3b`, REFUTADA). El párrafo que sigue describe correctamente el MECANISMO (la API calla, el fichero habla) y se conserva por eso, pero **su conclusión de licencia es falsa y la dirección del error es la cara: un NO COMERCIAL leído como atribución es algo que un estudio EMBARCA.**
 El campo `license` de la API devuelve `NOASSERTION`; el fichero de **1.607 B** leído del repositorio es
 **Creative Commons Attribution**. 🔑 **CC-BY no es una licencia de software**: Creative Commons lo dice
 explícitamente de su propia familia, que está pensada para obra creativa y **no regula patentes, ni entrega de
@@ -7494,3 +7495,70 @@ nada **no es inventario ausente, es una aguja mal formada**, y se declara como t
 `thirdwatch-dev/scraping-skills`, scraping genérico; `siliconhiker/vlog-autocut`, montaje de vídeo) **y por eso
 no están en esta tabla.** El filtro `pertenece()` los dejó pasar: **tasa de falso positivo de dominio medida en
 esta aguja, 3 de 20 = 0,15**, declarada aquí y no escondida.
+
+---
+
+## 2026-12-29 — pasada 105: **el eje de ARTEFACTO rinde 86, y la primera licencia que leí era NO COMERCIAL con etiqueta de permisiva**
+
+> **Serie de ruido #45** (`compose/pasada105_serie_ruido.py`), derivada por **obligación 124**:
+> `compose/pasada104_ruido_resultado.json` campo `serie` = **44** ⇒ **#45**. **No del campo `travel: 23` de
+> `rotation.json`** (22 ids por debajo) **ni del máximo tipográfico.** 📌 **El chequeo de colisión dio
+> `0` aciertos crudos** —contra los **2 falsos positivos por prefijo** que sufrió la 104 (`104-D4`)—, y se
+> conserva la impresión del contexto porque `#45` **es** prefijo de `#450`–`#459`: el acierto no apareció, pero
+> el mecanismo sigue vivo.
+> **Agujas rotadas** (obligación 114, el nombre acuñado de un artefacto que ya se tiene):
+> `PolyForm Noncommercial` (`total_count` **848**, dominio **0 de 30**) · `GBFS` (**1.318**, **8 de 30 ya en
+> esta KB**, mediana **28★**) · `Commons Clause` (**62**, dominio **0 de 30**).
+> 🔑 **Las dos agujas de familia NO COMERCIAL devuelven 848 y 62 repositorios y NINGUNO es de viaje. El estrato
+> no comercial existe a escala y no toca este vertical — salvo en la fila que esta pasada tuvo que corregir.**
+
+### ⛔ Lo primero, porque cambia una fila ya publicada: `apljacob/travel-agent` NO es `CC-BY`
+
+`105-P3b` selló que **0** filas publicadas cambiarían a una familia no comercial al re-leerlas. **Midió 1, y es
+la peor posible**: `agents/top.md:7476` publicaba `apljacob/travel-agent` (18★) como **`CC-BY`**, con huella
+`e21da67392f1` y **1.607 B**. Los bytes dicen, literalmente:
+
+```
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+```
+
+🔴 **La fila se había leído, se le había tomado huella y se le había escrito un párrafo entero de análisis.**
+El error no estuvo en no mirar: estuvo en **el orden del lector**. `FAMILIAS` prueba `CC-BY` →
+`Creative Commons Attribution` **antes** que cualquier entrada no comercial, y esa cadena es **PREFIJO** del
+título real. **Tercera familia de defecto por prefijo en esta KB**, tras el título como concesión (`89-D*` de
+retail) y el id numérico (`104-D4`).
+🔑 **Y la guardia que lo habría cazado estaba en la misma tabla:** un `CC-BY-4.0` de verdad mide **18.657 B**
+(huella `9ba9550ad484`, **re-medida dos veces esta pasada** en `Small-Voyage/turkey-travel-places` y
+`MeluS/como-va-espana-mcp`). **Éste mide 1.607 B. Nadie comparó 1.607 con 18.657.**
+⛔ **Consecuencia para un estudio: NO se puede embarcar en un entregable comercial.** La fila queda corregida
+**dentro del artefacto** (obligación 126), con el párrafo antiguo **tachado y no borrado**. ⇒ **`Patrón 153`.**
+
+### Filas nuevas — eje de ARTEFACTO, licencia LEÍDA DEL FICHERO con el lector extendido
+
+| Agente / servidor | Repo | Licencia (leída, lector extendido) | ★ | Último push | Por qué entra |
+|---|---|---|---|---|---|
+| **Omio MCP server** | [cotletdev/omio-api-mcp-server](https://github.com/cotletdev/omio-api-mcp-server) | ⛔ **Elastic License 2.0** · 3.860 B · `48255018b41f` · `main/LICENSE` | 5 | 2026-11-23 | 🥇🥇 Conecta un agente al inventario de **Omio** (tren, bus y vuelo) con reserva y viajeros. **Es el eslabón de inventario MULTIMODAL europeo que esta KB no tenía.** 🔴 **Pero Elastic-2.0 prohíbe ofrecerlo como servicio alojado o gestionado: sirve para PoC e interno, NO para un SaaS a cliente.** **PRIMERA Elastic-2.0 del corpus**; la API decía `NOASSERTION` y el lector de la 103 habría dicho `SIN FAMILIA RECONOCIDA` |
+| **Flight Scout MCP** | [EBOLABOY/flight-scout-mcp](https://github.com/EBOLABOY/flight-scout-mcp) | ✅ **MIT** · 1.069 B · `9147bff1f046` · `main/LICENSE` | 3 | **2026-12-25** | Config de servidor MCP + *agent skill* de CLI + ejemplos de API para vuelo en tiempo real, incluida tarifa **hidden-city**. **El push más reciente de todo lo medido esta pasada: cuatro días.** |
+| **travel-search-ru MCP** | [MissiaL/travel-search-ru-mcp](https://github.com/MissiaL/travel-search-ru-mcp) | ✅ **MIT** · 1.064 B · `66e175874a69` · `main/LICENSE` | 2 | 2026-11-29 | MCP **remoto** de búsqueda de viaje (vuelos y paquetes) para Claude, Codex y OpenClaw. 📌 **Inventario ruso: el primer repo de esta KB cuyo mercado objetivo es RU**, un hueco que ninguna consulta regional había tocado |
+| **Gen-AI Travel Agent** | [alivnavc/Gen-AI-Travel-Agent](https://github.com/alivnavc/Gen-AI-Travel-Agent) | ✅ **MIT** · 1.072 B · `f4e9c3f25bf9` · `master/LICENSE` | 4 | 2025-09-01 | Agente **multi-MCP**: vuelo en tiempo real + reserva Airbnb + navegación Google Maps en un solo grafo. **Referencia de cómo se componen VARIOS MCP bajo un agente**, que es exactamente el patrón base de este vertical |
+| **GENAI travel agent (Gradio)** | [Lahdhirim/GENAI-travel-agent-gradio](https://github.com/Lahdhirim/GENAI-travel-agent-gradio) | ✅ **MIT** · 1.072 B · `05925a746d2f` · `main/LICENSE` | 2 | 2026-03-10 | Asistente modular con *tool-calling* sobre herramientas internas **y** externas, con UI Gradio. Útil como **esqueleto de demo de engagement** |
+| **adk-python-mcp-client** | [arjunprabhulal/adk-python-mcp-client](https://github.com/arjunprabhulal/adk-python-mcp-client) | 🔴 **SIN CONCESIÓN LEGIBLE** en **36 sondas** (18 grafías × 2 ramas); `api=None` | **36** | 2025-06-01 | El más estrellado del barrido de artefacto que **sí** es de viaje: ADK de Google como **cliente** MCP para búsqueda de vuelo. **Sin permiso no se embarca** — se publica como referencia de arquitectura (obligación 82: no existe **o es privado**) |
+
+**Suma de la tabla: 6 filas · 4 MIT · 1 Elastic-2.0 · 1 sin concesión legible** (obligación 118).
+
+🔴 **Y lo que NO entra en la tabla, declarado en vez de escondido.** Las agujas de artefacto devolvieron **86**
+repositorios nuevos que `pertenece()` aceptó, y **la mayoría no es inventario**:
+
+- **Un grupo de SEO con forma de repositorio.** Tres *owners* —`jack0kk` (13), `ssrm9055` (9), `nickb4924` (7)—
+  aportan **29 de los 86**, y los cinco mayores **34 de 86 = 0,395**. Son fichas de marketing de agencias de
+  desarrollo (*BookingXML*, *Travelopro*, *TripFro*) con README y poco más. **`total_count` los cuenta igual.**
+- **Mediana de estrellas 1,0 · 63 de 86 con 0–1 estrella · sólo 3 con ≥ 10 · 28 de 86 con último push en 2022.**
+- 🔴 **Tres falsos positivos de dominio entre los 16 más estrellados, y los nombro:**
+  `ManojKumarPatnaik/Major-project-list` (**272★**, lista genérica de proyectos de programación),
+  `SwedbankAB/Swedbank` (20★, prestaciones de empleados de un banco) y `mhnramesh/mhngroups` (3★, constructora).
+  **Tasa medida en este barrido: 3 de 16 = 0,1875**, comparable al **3 de 20 = 0,15** que la 104 midió.
+  **Ninguno está en la tabla.**
+
+🔑 **La lección, y es la del sobre: `105-P4c` selló ≥ 11 y midió 86 — un bar cumplido 7,8 veces que no midió
+nada.** Es `104-D5` por tercera pasada seguida. **Lo que sí mide es la COMPOSICIÓN de esos 86, y la composición
+dice que el eje de artefacto encuentra volumen, no inventario: 6 filas publicables de 86 candidatos = 0,070.**

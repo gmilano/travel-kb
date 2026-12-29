@@ -1,0 +1,5753 @@
+{
+ "denominador": {
+  "ocurrencias": 1063,
+  "distintos": 869,
+  "lineas_pipe": 2098,
+  "filas_tabla": 824,
+  "cifra_heredada_1012": "NO COINCIDE CON NINGUNA"
+ },
+ "canales": {
+  "slug+desc": {
+   "n": 824,
+   "rechazados": 670,
+   "proporcion": 0.8131,
+   "reparto": {
+    "sin_DOMINIO": 653,
+    "ACEPTADO": 154,
+    "sin_VIAJE_PROPIO": 8,
+    "ANTI": 9
+   },
+   "suma_reparto": 824,
+   "detalle": {
+    "graphhopper/graphhopper": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "motis-project/motis": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "opentripplanner/otp-react-redux": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "osm-search/Nominatim": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "komoot/photon": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "headwaymaps/headway": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "AndyQ/NFCPassportReader": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "konstantint/PassportEye": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sivakumar-mahalingam/fastmrz": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "zkpassport/circuits": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "rarimo/passport-zk-circuits": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "imorte/passport-index-data": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "rsadsb/adsb_deku": {
+     "motivo": "sin_VIAJE_PROPIO",
+     "evidencia": [
+      "reserva"
+     ]
+    },
+    "JeanExtreme002/FlightRadarAPI": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "wiedehopf/tar1090": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jpatokal/openflights": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "wiedehopf/readsb": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "junzis/pyModeS": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sdr-enthusiasts/docker-adsb-ultrafeeder": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "openskynetwork/opensky-api": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dirkhh/adsb-feeder-image": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "x402-foundation/x402": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "google-agentic-commerce/AP2": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "agentic-commerce-protocol/agentic-commerce-protocol": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "schemaorg/schemaorg": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "google/schema-dts": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "scrapinghub/extruct": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "digitalbazaar/jsonld.js": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "AnswerDotAI/llms-txt": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "webmachinelearning/webmcp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "UnionInternationalCheminsdeFer/OSDM": {
+     "motivo": "sin_VIAJE_PROPIO",
+     "evidencia": [
+      "reserva"
+     ]
+    },
+    "UnionInternationalCheminsdeFer/OSDM-demo-app": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "MobilityData/gbfs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "transitland/transitland-atlas": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Spillgebees/Transmodel": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dbinfrago/openstation-docs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "napcore-tools/web-awesome_napcore_tools": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "enroute-mobi/ara": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "public-transport/hafas-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpendataCH/Transport": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "public-transport/db-vendo-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "public-transport/db-hafas": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "schildbach/public-transport-enabler": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hove-io/navitia": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "juliuste/interrail": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "MobilityData/mobility-database-catalogs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OneBusAway/onebusaway-application-modules": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dupontcyborg/flightyco2": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "andreacappelletti97/google-flights-mcp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "majidkabir/Sootcase": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "majidkabir/Carbonara": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hdykiel/emissions": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jagan-shanmugam/climatiq-mcp-server": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "VIMS-Coder/Sootcase": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "GoogleChrome/lighthouse": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dequelabs/axe-core": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IBMa/equal-access": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "pa11y/pa11y": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "pa11y/pa11y-ci": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ryersondmp/sa11y": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nvaccess/nvda": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "GIScience/openrouteservice": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "TaskarCenterAtUW/AccessMap": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sozialhelden/a11yjson": {
+     "motivo": "ANTI",
+     "evidencia": [
+      "parking"
+     ]
+    },
+    "sozialhelden/wheelmap-frontend": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenTravel/OpenTravel-Specifications": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "AccessMap/accessmap": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenSidewalks/OpenSidewalks-Schema": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sozialhelden/accessibility-cloud": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "odileeds/OTP4GB": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "contentauth/c2pa-rs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "c2pa-org/specifications": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "contentauth/c2patool": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "contentauth/c2pa-python": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "c2pa-org/conformance-public": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "contentauth/c2pa-js": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "contentauth/c2pa-swift": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "contentauth/c2pa-cpp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ScalaConsultants/Aspect-Based-Sentiment-Analysis": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "songyouwei/ABSA-PyTorch": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "HSLCY/ABSA-BERT-pair": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "howardhsu/BERT-for-RRC-ABSA": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jiangqn/Aspect-Based-Sentiment-Analysis": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "lixin4ever/BERT-E2E-ABSA": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "SayamAlt/Fake-Reviews-Detection": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "TrueStarHQ/browser-extension": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "bretthollenbeck/fake-reviews-data": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "adamf/wholesky": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jf-tech/omniparser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "indice-co/EDI.Net": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "michaelachrisco/Electronic-Interchange-Github-Resources": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nerdocs/pydifact": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "php-edifact/edifact": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "szpajder/libacars": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "szpajder/dumpvdl2": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Lex-van-Os/Beltline": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenTravel/OTM-DE": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "seemoo-lab/openhaystack": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hybridgroup/go-haystack": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "bchhaglani/Baggage-tracking": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ParameswarKanuparthi/Baggage-Tracking-using-IoT": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Nixtla/statsforecast": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "pymc-labs/pymc-marketing": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "arikanatakan/revmng": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "seanbabalala/hotelrate-crawl": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hpi-epic/pricewars": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ashenclock/airline-revenue-management-lab": {
+     "motivo": "ANTI",
+     "evidencia": [
+      "laboratorio",
+      "laboratório"
+     ]
+    },
+    "DallasBuyer/awesome-dynamic-pricing": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ZUGFeRD/mustangproject": {
+     "motivo": "ANTI",
+     "evidencia": [
+      "biblioteca"
+     ]
+    },
+    "wmixvideo/nfe": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ConnectingEurope/eInvoicing-EN16931": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "phax/phive-rules": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "atgp/factur-x": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "TadaSoftware/PyNFe": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "bsnsoft/esj": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "backoffice-plus/e-invoice-validator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Quittio/quittio": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "NemonInvocash/verifactu-php": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nfewizard-org/nfewizard-io": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "gflohr/e-invoice-eu": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "vacationrentalprotocol/vrp-spec": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "HemmaBo-se/hemmabo-mcp-server": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Swarnabha753/vrp-independent-verifier": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "openstr-protocol/protocol": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "tyclipso/dac7_reporter": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "open-condo-software/condo": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "apache/incubator-kie-optaplanner": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "TimefoldAI/timefold-solver": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "optapy/optapy": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "PyJobShop/PyJobShop": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dwave-examples/employee-scheduling": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "galojix/roster-wizard": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "lbiedma/shift-scheduling": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "betaiotazeta/AutoShiftPlanner": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dvorka/shifts-solver": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "weiran-aitech/shift_schedule": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "mani-mal/crewml": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "tigerbeetle/tigerbeetle": {
+     "motivo": "sin_VIAJE_PROPIO",
+     "evidencia": [
+      "reserva"
+     ]
+    },
+    "formancehq/ledger": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "blnkfinance/blnk": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "pgr0ss/pgledger": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "flash-oss/medici": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "devaccuracy/ledgerforge": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "firefly-iii/firefly-iii": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "arrobalytics/django-ledger": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ledgersmb/LedgerSMB": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ledger/ledger": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "beancount/beancount": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hledgerorg/hledger": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "rustledger/rustledger": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "howeyc/ledger": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "bex-co/beancount-io": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "deb-sig/double-entry-generator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-aio-georss-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-georss-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-georss-generic-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-aio-geojson-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-aio-geojson-generic-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-geojson-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-aio-georss-gdacs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-georss-ingv-centro-nazionale-terremoti-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-georss-ign-sismologia-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-georss-nrcan-earthquakes-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-georss-qld-bushfire-alert-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-georss-wa-dfes-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-georss-tfs-incidents-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "fabianodin23-lab/senapred-monitor": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "google/cap-library": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "morrissimo/NWS-CAP-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "kelvinn/capparselib": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "farrel/RCAP": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "AT-backbone/Cap-PHP-library": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IBM/cap": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "infoBMKG/data-cap": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "binwiederhier/ntfy": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "caronc/apprise": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "novuhq/novu": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "gotify/server": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dodopayments/chimely": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Alevsk/respondent-community": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "RiccardoDominici/IsItSafeToTravel": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "chris-dworschak/acled.api": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "SetOff-Org/setoff-engine": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "kilimanelson/smart-clearing-settlement-engine": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "raldisk/iso20022-settlement-engine": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "yashish/NetSettlr": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "antoniokuo/fx-multilateral-netting-engine": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sebastienrousseau/camt053": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Mbanq/iso20022": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "mrestivill/pain008-wasm": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "SignalK/signalk-server": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "SignalK/SensESP": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "SignalK/freeboard-sk": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "SignalK/specification": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "M0r13n/pyais": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenCPN/OpenCPN": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "devladpopov/s57-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "beetlebugorg/tile57": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "beetlebugorg/chartplotter": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hoffmang9/enc-sync": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Esri/nautical-chart-symbols": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "pirpyn/pyAISm": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "FATHOM5CORP/ais": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sansastra/Anomaly-Detection": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "batterypass/BatteryPassDataModel": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eclipse-tractusx/digital-product-pass": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "aarushkx/batris-project": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ODATANO/NIGHTPASS": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "astepe/sds_parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "satiesh-sheriff/sds-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "vladvuc/sds-extract": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "kish210/airload": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Eginn-33/csca-masterlist-tools": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nicocha/CSCA-masterlist": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "li0ard/icaopkd": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ciarancarolan/eMRTD-PKD": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "theinfinityway/csca": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "procivis/one-core": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "auth0-lab/mdl": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "a-sit-plus/vck": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IdentityPython/pyMDOC-CBOR": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "spruceid/isomdl": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "stelauconseil/mdoc-web-verifier": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "keysethq/kurtaxe-daten": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "connectis/ricestat": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "invopop/gobl": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "pvilas/hospedajes": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "rok/ssim": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ramonvanschaik/ssim": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "skhrvg/iata-ssim": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ezzaze/ssim-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "TelivityAI/haip": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IATA-Cargo/ONE-Record": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "riege/one-record-converter": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "riege/one-record-ontologymodel": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "riege/one-record-ontologydatamodel": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "riege/cargoxml-jaxb": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "riege/one-record-jsonutils": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "lambda-twelve/one-record": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IATA-Cargo/one-record-server-java": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ddoeppner/one-record-server-first-steps": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ddoeppner/awesome-one-record": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ddoeppner/one-record-python": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IATA-Cargo/one-record-ontologies-widoco": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IATA-Cargo/one-record-security-net": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IATA-Cargo/one-record-security-java": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "digital-cargo/good-practice-shipment-tracking": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "digital-cargo/good-practice-eCommerce": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "digital-cargo/good-practice-truck-preadvice": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "digital-cargo/good-practice-shipment-record": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "digital-cargo/glossary": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "fabio-rovai/cargo-semantics": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "DrPhilippBillion/Checks-in-ONE-Record": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IATA-Cargo/one-record-first-steps": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IATA-Cargo/ONE-Record-Adoption": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IATA-Cargo/one-record-demonstrator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IATA-Cargo/one-record-two-nodes": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "codegoalie/dvc-points-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "borisBoris17/dvc-calc-api": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "irish91001/dvc-point-call": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "digital-druid/hoteldruid": {
+     "motivo": "ANTI",
+     "evidencia": [
+      "hosting"
+     ]
+    },
+    "mwgg/Airports": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "docusealco/docuseal": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "documenso/documenso": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "espocrm/espocrm": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "n8n-io/n8n": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "camunda/camunda": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jvillatox/loyaltyos": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "craveup-oss/opensource-loyalty": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "intUnderflow/rewardflights": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "whoisnjoguu/loyalty-program-api": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "shoon94parkk-del/mileway-award-monitor": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eduard0vieira/award-tool": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "AdamLaurie/RFIDIOt": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "decrazyo/fdxb": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "s60sc/ESP32_RFID_Reader": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Minorplanets76/Open-Tag-Reader": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "reibuehl/AnimalRFIDTagReader": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ApertureLabsLtd/RFIDler": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "aruneshmathur/dark-patterns": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "yamanalab/ec-darkpattern": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "microsoft/playwright": {
+     "motivo": "sin_VIAJE_PROPIO",
+     "evidencia": [
+      "reserva"
+     ]
+    },
+    "slasert/DarkPatternGuard": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "stefan-mcf/shopify-revenue-leak-auditor": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "akiba-labs/japan-tax-free-refund": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Wyulng/shelfcheck": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Priyaa286/Zen": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Cyb3rlinx/reclaim": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "williamjiangsa/trs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "AlanMFortunaR/PNRGOVParser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "apostille-me/apme-api": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "massimosbarbaro/unaccompanied-minors-monitoring-db": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IfcOpenShell/IfcOpenShell": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IfcOpenShell/voxelization_toolkit": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "opensourceBIM/BIMserver": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "MariaLysiukq/ifc_checker": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "iaac-maai/structure_compliance_check": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "osama-ata/Awesome-AECO": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "frappe/erpnext": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "frappe/hrms": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Dolibarr/dolibarr": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "kimai/kimai": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "odoo/odoo": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jekkos/opensourcepos": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "medusajs/medusa": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "HL7/vrdr": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nightingaleproject/ruby-ije": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nightingaleproject/vrdr-dotnet": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nightingaleproject/Reference-NCHS-API": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "HL7/fhir-bfdr": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "cityssm/sunrise-cms": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "QF-CRS/catenary-lab": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Nargog/catenary": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jiayunwork-dotcom/catenary-sag": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ddjokic/pyCatenary-NoElast": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "AbdulrahmanAlkhathlan/Manasik": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "shabnam-tech/crowd-management": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "KOSASIH/Hajj-Umrah-Zone": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "bgyuds72/haji-umroh": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "AbdullahAflahaAslam/SISHU": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ridhoafnidev/Haji-dan-Umrah": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "adhanchan/simuh": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Why4real/Hajj-Guide": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dr-aw-med/aeromedical-fhir-site": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "HL7/fhir-ips": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hapifhir/hapi-fhir": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "medplum/medplum": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "HL7/fhir-ig-publisher": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Resgrid/Core": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IHE/ITI.PDQm": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "openmrs/openmrs-core": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "LinuxForHealth/FHIR": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "openmymed/open-fleetr": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "EMSTrack/EMS-Simulator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "openemr/openemr": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Sundhedsdatastyrelsen/ehdsi": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "gematik/NCPeH-Simulation-API": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "gematik/api-ncpeh": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "CMSgov/hospital-price-transparency": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "CMSgov/hpt-validator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "CMSgov/hpt-tool": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "CMSgov/hpt-validator-cli": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "oijauregui/ehdsimaging-r4": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "USDA/RIDB": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "mheadd/node-ridb": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "juftin/recdotgov-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ships/ridb": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "gpgoodman/ridb-normalizer": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "juftin/camply": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "banool/recreation-gov-campsite-checker": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "opencamp-hq/cli": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "rmjacobson/recgov_daemon": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ShaunAnthonyHathaway/Campertron": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "pipeworx-io/mcp-recreation-gov": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nirholas/x402-campsites": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nanbouking/WeTravel": {
+     "motivo": "sin_VIAJE_PROPIO",
+     "evidencia": [
+      "reserva"
+     ]
+    },
+    "nanbouking/WeLibAppt": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "kannkyo/e-gov-law-mcp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "shuji-bonji/houki-egov-mcp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "groundcobra009/hourei-mcp-server": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "kissge/elaws-history": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "lwhb/lawhub": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hordruma/elaws_scraper": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "rom1504/clip-retrieval": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OFA-Sys/Chinese-CLIP": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "wilsto/pool-monitor-card": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "joyfulhouse/ha-poolchem": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "laboratoryyingong/splashme-home-assistant": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "svangsgaard/ha-poolcopilot": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "igorek24/waterguru-home-assistant": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "alecc08/homepool": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "HL7/davinci-pas": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "thomsonreuters/eessi-as4.net": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "duuba/xades": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dudanogueira/tiss": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "abinoam/tiss_validator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dalencar/ans-tiss": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "arielff3/br-health-kit": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Ohnitiel/Validador-TISS": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Kartik-Hirijaganer/X12-Parser-Encoder": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "iamjohnyogesh-bit/codifyre-ai-eligibility-270-271": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "armaangulati1/eligibility-service": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "arcward/edx12": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "assettrackhq/dddparser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Syax89/DDDTachograph_Reader": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "flespi-software/TachoBox": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "rucinpk/driver-hours": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "traccar/traccar": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jugglingcats/tachograph-reader": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "mbolaric/esm-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "WorldHealthOrganization/tng-cdn": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "WorldHealthOrganization/tng-key-distribution": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eu-digital-green-certificates/dgc-gateway": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "WorldHealthOrganization/gdhcn-validator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eu-digital-green-certificates/dgc-testdata": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eu-digital-green-certificates/dcc-quality-assurance": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eu-digital-green-certificates/dgca-verifier-app-android": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eu-digital-green-certificates/dgca-issuance-web": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "WorldHealthOrganization/WHO-ITB": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "WorldHealthOrganization/smart-itb-plugin-authoring": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenTestBed/itb-cli": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenTestBed/itb-plugin-hcert-decoder": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenTestBed/itb-plugin-fhir-validator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "WorldHealthOrganization/WHO-ITB-Trusted-Tests-Tools": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "minsa-crc/cr-gdhcn": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ministeriodesaludpublicard/gdhcn-DOM-dev": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "szabadkaiadam/GDHCN_Hungary": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "lexifina/european-union-law": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "legalize-dev/legalize-eu": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "zayneio/open-flights": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "prathammukewar/delay-pay": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "davidupdesign/eu261-delay-checker": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "MRJonam91/eu261-claim": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hans-chr-f/Transportklagenmenda": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "i2y/rulec": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "MRJonam91/OpenBureaucracy": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "shokki-technologies/protobuf-ota": {
+     "motivo": "sin_VIAJE_PROPIO",
+     "evidencia": [
+      "ota"
+     ]
+    },
+    "duffelhq/duffel-api-python": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "duffelhq/duffel-api-ruby": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "duffelhq/duffel-api-javascript": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "subsurface/subsurface": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "libdivecomputer/libdivecomputer": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "KG32/dive-deco": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jirkapok/GasPlanner": {
+     "motivo": "sin_VIAJE_PROPIO",
+     "evidencia": [
+      "reservas"
+     ]
+    },
+    "tsegers/opendeco": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "opendiving/opendiving-api": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "opendiving/opendiving-ios": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eianlei/pydplan": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Avionworx/Gna.Iata": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sthonnard/ssimparser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "wcagreen/rusty-ssim": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "cran/ssimparser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenRailAssociation/osrd": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "interline-io/transitland-lib": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "bonnflow-53/empco-check": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "vradarserver/standing-data": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "stiles/hangarbay": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "egite/E-s-VRS-Database-Updater": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "alexwoolford/faa-registry-mirror": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "junzis/aircraft-db": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Collen-Roller/flydenity": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "openraildata/openldbws-example-python": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "openraildata/td-trust-example-python3": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "realtimetrains/nr-reference-data": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "department-for-transport-public/Open_NaPTAN": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "itsleeds/openraildata": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "svoop/aixm": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "svoop/aipp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "svoop/notam": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "devladpopov/aixm-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jlmcgraw/processFaaData": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "faa-swim/fns-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "cquest/aixmParser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "kiwix/kiwix-tools": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "pirate/wikipedia-mirror": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "baturin/wikivoyage-listings": {
+     "motivo": "ANTI",
+     "evidencia": [
+      "restaurante"
+     ]
+    },
+    "bcye/structured-wikivoyage-exports": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "niebert/wtf_parse": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Project-OSRM/osrm-backend": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "gboeing/osmnx": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "osmdroid/osmdroid": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "tilemill-project/tilemill": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "streetcomplete/StreetComplete": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Aruvaro-Chulvi/OFFLINED": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "open-meteo/open-meteo": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "earthobservations/wetterdienst": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jdemaeyer/brightsky": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "csparpa/pyowm": {
+     "motivo": "ANTI",
+     "evidencia": [
+      "biblioteca"
+     ]
+    },
+    "panodata/dwdweather2": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Rory-Sullivan/metno-locationforecast": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "metno/weatherapi-docs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "metno/weathericons": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sparkgeo/geo-mcp-servers": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "yealexchen/flyai": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "georgesmith46/bcbp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jandauz/boarding-pass": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ncredinburgh/iata-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "martinmroz/iata_bcbp": {
+     "motivo": "ANTI",
+     "evidencia": [
+      "biblioteca"
+     ]
+    },
+    "anomaddev/BoardingPassKit": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jack-laverty/arinc424": {
+     "motivo": "ANTI",
+     "evidencia": [
+      "biblioteca"
+     ]
+    },
+    "malstraem/arinc424.net": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "robertjkeller/PyARINC424": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "tyandersen/Arinc42418Proto": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "BernardLeclerc/ARINC-424": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "albar965/littlenavmap": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "albar965/navdatareader": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "pventon/ICAO-ATS-and-OLDI-Message-Parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sv18/arinc424": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "MobilityData/gbfs-json-schema": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "MobilityData/gbfs-validator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "MobilityData/gbfs-validator-java": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "cascadiacollections/citibike": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sargunv/mobility-data-kt": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hiskoh/GBFS-NOW": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "idoco/gbfs-viewer": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "andmos/BikeshareClient": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "petoc/gbfs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "bicidata/bicidata": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "syncromatics/gbfs.net": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OAI/OpenAPI-Specification": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "swagger-api/swagger-ui": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenAPITools/openapi-generator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Redocly/redoc": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "airheartdev/duffel": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "traveltime-dev/traveltime-openapi-specification": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jbrooksuk/JSON-Airports": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ip2location/ip2location-iata-icao": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "lxndrblz/Airports": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "opentraveldata/opentraveldata": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "alexprengere/neobase": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "theqkash/esp32flight": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "yenbuilds/flightfabric-desktop": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenTripPlanner/OpenTripPlanner": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "public-transport/transitous": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "conveyal/r5": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "antirez/dump1090": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "flightaware/dump1090": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Jxck-S/plane-notify": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Mictronics/readsb-protobuf": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jprochazka/adsb-receiver": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ClickHouse/adsb.exposed": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "python-metar/python-metar": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "avwx-rest/avwx-engine": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "mivek/python-metar-taf-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dmbaturin/pytaf": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "aeharding/metar-taf-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "mivek/MetarParser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "skydivejkl/metar.js": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "joeyates/metar-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nnaumenko/metaf": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "RISCfuture/SwiftMETAR": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hsdn/metar-taf": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "wmo-im/iwxxm": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "wmo-im/iwxxm-translation": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "mgoberfield/GIFTs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "moryakovdv/iwxxmConverter": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "iblsoft/iwxxm-validator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "fmidev/fmi-avi-messageconverter-iwxxm": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "saeidrastak/IWXXMConverter": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "0neTX/Iwxxm.Net": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "blchoy/iwxxm-java": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ecmwf/eccodes": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ecmwf/eccodes-python": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ywangd/pybufrkit": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "NOAA-EMC/NCEPLIBS-bufr": {
+     "motivo": "ANTI",
+     "evidencia": [
+      "biblioteca"
+     ]
+    },
+    "wmo-im/BUFR4": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "gbvalor/bufr2synop": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sdmx-twg/sdmx-rest": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dr-leo/pandaSDMX": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eblondel/rsdmx": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "amattioc/SDMX": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ondata/opensdmx": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sdmx-twg/sdmx-json": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ilostat/Rilostat": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "unicef-drp/unicefData": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eurostat/restatapi": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "bis-med-it/pysdmx": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "khaeru/sdmx": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eurostat/eurostat-map": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ropengov/eurostat": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "badosa/JSON-stat": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "tmfg/digitraffic-road": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "usdot-jpo-ode/wzdx": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "tomtom-international/openlr": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "WSDOT/wzdx.models": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "CDOT-CV/Work_Zone": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "openTdataCH/ojp-nova": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "DATEX-II-EU/Extensions": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "cdvcz/datex2": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eurocontrol/eurocontrolpy": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "aixm/Donlon_2025": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "CroatiaControlLtd/asterix": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenATSGmbH/jASTERIX": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "zoranbosnjak/asterix-specs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "vitorafsr/asterixed": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "filipjonckers/asterix4py": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "wcampbell0x2a/asterix-rs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "zoranbosnjak/asterix-tool": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "zoranbosnjak/asterix-libs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "mengps/AsterixParser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "DGAC/asterix-tool": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "oxygenxml/S1000D": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Docuneering/S1000D-BREX-to-Schematron": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "HendrikLuedemann/S1000D-STE100-Tool-Suite": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "TLeconte/acarsdec": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "f00b4r0/acarsdec": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sdr-enthusiasts/acars_router": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sdr-enthusiasts/docker-acarshub": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "cropinghigh/sdrpp-tetra-demodulator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "osmocom/osmo-tetra": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "MidnightBlueLabs/TETRA_burst": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "polachok/atpco-types": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "iata/standards": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenBankProject/OBP-API": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "adorsys/open-banking-gateway": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenBankingUK/read-write-api-specs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "not-a-bank/open-banking-tracker-data": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenBankingUK/directory-api-specs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "kaihv/open-banking-chile": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "codespar/mcp-dev-latam": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ec-europa/europa-component-library": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "lsnepomuceno/laravel-a1-pdf-sign": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "demoiselle/signer": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "c0h1b4/autenticacao-ICP-Brasil": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "LacunaSoftware/PkiSuiteSamples": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eupassarin/simplesign": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "estevaocm/AssinadorPdf": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "forg3/validador-esocial": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eu-digital-identity-wallet/eudi-lib-android-wallet-core": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "EWC-consortium/eudi-wallet-rfcs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "EUDIPLO/eudiplo": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eu-digital-identity-wallet/eudi-app-android-wallet-ui": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "simovilab/infobus": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sirosfoundation/siros-wrpac-tool": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sirosfoundation/wrpac-ca-workflows": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "response200/etsi-ts-119-475-wrprc-schemas": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "gmb-eudi/go-eudi-rpcert": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "a-sit-plus/wallet-relying-party": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "chokonaira/eudi-trust": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "tripledownab/tessio-verifier": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "cre8/eudi-pcaf": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "cre8/eudi-hub-monitor": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "mosip/esignet": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eudi-dev/eudi-dev": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "webuild-consortium/wp4-architecture": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "google-wallet/identity-reference-implementation": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "italia/iam-proxy-italia-wallet-instance-demo": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "SUNET/vc": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "data-liberation-project/aphis-inspection-reports": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "kat-djc/aphis-inspection-citations-flags": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jalbertbowden/usda-aphis-data": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "malikjozane/petclearance-api": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Aircraft-Turnaround-Operations-Manager/aircraft-turnaround-docs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dsantana77/Master_Cadastur-vs-CNPJ": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "JEYFAR/datos-abiertos-rnt-mvc": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "prhost/fnrh-sdk": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "SEMICeu/sdep": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "SEMICeu/STR-AP": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "TransmodelEcosystem/NeTEx": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenTravel/opentravel-specifications": {
+     "motivo": "sin_VIAJE_PROPIO",
+     "evidencia": [
+      "ota"
+     ]
+    },
+    "noi-techpark/transmodel-api": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "entur/tiamat": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "entur/netex-java-model": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "entur/profile-examples": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "etalab/transport-profil-netex-fr": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "etalab/netex-france-formation": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "BISONNL/NeTEx-NL": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "TransmodelEcosystem/NeTEx-Profile-EPIP": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "oeg-upm/transmodel-ontology": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "public-transport/european-transport-feeds": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nick-knowles/NeTEx-XML": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "entur/osm-to-netex": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Traewelling/transitous-licenses": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Traewelling/transitous-wikidata-operator-matching": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "udondan/transitous": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "raman325/aiomobilitydatabase": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "KristjanESPERANTO/MMM-PublicTransportHub": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "philbob500/transitous-cli": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "UrbanAnalyst/gtfsrouter": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "tilltnet/mobilityfeed": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jvde-github/AIS-catcher": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jmrplens/phonometry": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "owner/repo": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Ashwinikumar1/NavigoAI_Voice_Agent_ADk": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "robotumbel/IndoHotelABSA": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "qandos-git/AFRD-arabic-fake-reviews-dataset": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "DoubangoTelecom/tesseractMRZ": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    }
+   }
+  },
+  "slug_solo": {
+   "n": 824,
+   "rechazados": 745,
+   "proporcion": 0.9041,
+   "reparto": {
+    "sin_DOMINIO": 743,
+    "ACEPTADO": 79,
+    "sin_VIAJE_PROPIO": 2
+   },
+   "suma_reparto": 824,
+   "detalle": {
+    "graphhopper/graphhopper": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "valhalla/valhalla": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "opentripplanner/OpenTripPlanner": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "motis-project/motis": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "opentripplanner/otp-react-redux": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "osm-search/Nominatim": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "komoot/photon": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "headwaymaps/headway": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ibi-group/datatools-ui": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "punitarani/fli": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "AndyQ/NFCPassportReader": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "konstantint/PassportEye": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sivakumar-mahalingam/fastmrz": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eu-digital-identity-wallet/eudi-srv-verifier-endpoint": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "zkpassport/circuits": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "rarimo/passport-zk-circuits": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "imorte/passport-index-data": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "xoolive/traffic": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "davidmegginson/ourairports-data": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "mborsetti/airportsdata": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "rsadsb/adsb_deku": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "JeanExtreme002/FlightRadarAPI": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "CPLX/flighty-mcp-server": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "wiedehopf/tar1090": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jpatokal/openflights": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "wiedehopf/readsb": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "junzis/pyModeS": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sdr-enthusiasts/docker-adsb-ultrafeeder": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "openskynetwork/opensky-api": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dirkhh/adsb-feeder-image": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "x402-foundation/x402": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Universal-Commerce-Protocol/ucp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "google-agentic-commerce/AP2": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "agentic-commerce-protocol/agentic-commerce-protocol": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "forter/trusted-agentic-commerce-protocol": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "schemaorg/schemaorg": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "google/schema-dts": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "scrapinghub/extruct": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "digitalbazaar/jsonld.js": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "api-platform/schema-generator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "AnswerDotAI/llms-txt": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OvertureMaps/schema": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "webmachinelearning/webmcp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "UnionInternationalCheminsdeFer/OSDM": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "UnionInternationalCheminsdeFer/OSDM-demo-app": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "MobilityData/gbfs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "transitland/transitland-atlas": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "entur/kishar": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Spillgebees/Transmodel": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dbinfrago/openstation-docs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "napcore-tools/web-awesome_napcore_tools": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "enroute-mobi/ara": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "public-transport/hafas-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpendataCH/Transport": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "public-transport/db-vendo-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "public-transport/db-hafas": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "schildbach/public-transport-enabler": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hove-io/navitia": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "juliuste/interrail": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "MobilityData/mobility-database-catalogs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OneBusAway/onebusaway-application-modules": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dupontcyborg/flightyco2": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "abahgat/timcp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "andreacappelletti97/google-flights-mcp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "majidkabir/Sootcase": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "majidkabir/Carbonara": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hdykiel/emissions": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "J0ANMM/carbon-calculator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jagan-shanmugam/climatiq-mcp-server": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "VIMS-Coder/Sootcase": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "GoogleChrome/lighthouse": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dequelabs/axe-core": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IBMa/equal-access": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "pa11y/pa11y": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "pa11y/pa11y-ci": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ryersondmp/sa11y": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nvaccess/nvda": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "GIScience/openrouteservice": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "TaskarCenterAtUW/AccessMap": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sozialhelden/a11yjson": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sozialhelden/wheelmap-frontend": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenTravel/OpenTravel-Specifications": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "AccessMap/accessmap": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenSidewalks/OpenSidewalks-Schema": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sozialhelden/accessibility-cloud": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "odileeds/OTP4GB": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "contentauth/c2pa-rs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "c2pa-org/specifications": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "contentauth/c2patool": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "contentauth/c2pa-python": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "c2pa-org/conformance-public": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "contentauth/c2pa-js": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "contentauth/c2pa-swift": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "contentauth/c2pa-cpp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ScalaConsultants/Aspect-Based-Sentiment-Analysis": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "songyouwei/ABSA-PyTorch": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "HSLCY/ABSA-BERT-pair": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "howardhsu/BERT-for-RRC-ABSA": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jiangqn/Aspect-Based-Sentiment-Analysis": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "lixin4ever/BERT-E2E-ABSA": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "SayamAlt/Fake-Reviews-Detection": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "kavgan/OpinRank": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "TrueStarHQ/browser-extension": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "bretthollenbeck/fake-reviews-data": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "adamf/jetway": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "adamf/wholesky": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jf-tech/omniparser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "indice-co/EDI.Net": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "michaelachrisco/Electronic-Interchange-Github-Resources": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nerdocs/pydifact": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "php-edifact/edifact": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "szpajder/libacars": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "szpajder/dumpvdl2": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Lex-van-Os/Beltline": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "samdengler/verified-air": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenTravel/OTM-DE": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "seemoo-lab/openhaystack": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hybridgroup/go-haystack": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "AxelUser/carry-fit": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "w3c/baggage": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "bchhaglani/Baggage-tracking": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ParameswarKanuparthi/Baggage-Tracking-using-IoT": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "google/or-tools": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Nixtla/statsforecast": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "pymc-labs/pymc-marketing": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "facebook/prophet": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "arikanatakan/revmng": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "seanbabalala/hotelrate-crawl": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hpi-epic/pricewars": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "tule2236/Airbnb-Dynamic-Pricing-Optimization": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "DallasBuyer/awesome-dynamic-pricing": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ZUGFeRD/mustangproject": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "wmixvideo/nfe": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ConnectingEurope/eInvoicing-EN16931": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "phax/phive-rules": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "atgp/factur-x": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "TadaSoftware/PyNFe": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "bsnsoft/esj": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "backoffice-plus/e-invoice-validator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Quittio/quittio": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "NemonInvocash/verifactu-php": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nfewizard-org/nfewizard-io": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "gflohr/e-invoice-eu": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "vacationrentalprotocol/vrp-spec": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "HemmaBo-se/hemmabo-mcp-server": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Swarnabha753/vrp-independent-verifier": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "openstr-protocol/protocol": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "backmarket-oss/dac7": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "tyclipso/dac7_reporter": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "benstaydev/japan-stay-tax": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Gribadan/RentTools.io": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "open-condo-software/condo": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "apache/incubator-kie-optaplanner": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "TimefoldAI/timefold-solver": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "optapy/optapy": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "PyJobShop/PyJobShop": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dwave-examples/employee-scheduling": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "galojix/roster-wizard": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "lbiedma/shift-scheduling": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "betaiotazeta/AutoShiftPlanner": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dvorka/shifts-solver": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "weiran-aitech/shift_schedule": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "mani-mal/crewml": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "tigerbeetle/tigerbeetle": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "formancehq/ledger": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "blnkfinance/blnk": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "pgr0ss/pgledger": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "flash-oss/medici": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "devaccuracy/ledgerforge": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "firefly-iii/firefly-iii": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "arrobalytics/django-ledger": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ledgersmb/LedgerSMB": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ledger/ledger": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "beancount/beancount": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hledgerorg/hledger": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "rustledger/rustledger": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "howeyc/ledger": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "bex-co/beancount-io": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "deb-sig/double-entry-generator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-aio-georss-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-georss-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-georss-generic-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-aio-geojson-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-aio-geojson-generic-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-geojson-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-aio-georss-gdacs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-georss-ingv-centro-nazionale-terremoti-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-georss-ign-sismologia-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-georss-nrcan-earthquakes-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-georss-qld-bushfire-alert-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-georss-wa-dfes-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "exxamalte/python-georss-tfs-incidents-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "fabianodin23-lab/senapred-monitor": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "google/cap-library": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "morrissimo/NWS-CAP-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "kelvinn/capparselib": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "farrel/RCAP": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "AT-backbone/Cap-PHP-library": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IBM/cap": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "infoBMKG/data-cap": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "binwiederhier/ntfy": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "caronc/apprise": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "novuhq/novu": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "gotify/server": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dodopayments/chimely": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Alevsk/respondent-community": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "RiccardoDominici/IsItSafeToTravel": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "chris-dworschak/acled.api": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "airsim/airrac": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "SetOff-Org/setoff-engine": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "kilimanelson/smart-clearing-settlement-engine": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "raldisk/iso20022-settlement-engine": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "yashish/NetSettlr": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "antoniokuo/fx-multilateral-netting-engine": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sebastienrousseau/camt053": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Mbanq/iso20022": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "mrestivill/pain008-wasm": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "SignalK/signalk-server": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "SignalK/SensESP": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "SignalK/freeboard-sk": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "SignalK/specification": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "M0r13n/pyais": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenCPN/OpenCPN": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "devladpopov/s57-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "beetlebugorg/tile57": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "beetlebugorg/chartplotter": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hoffmang9/enc-sync": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Esri/nautical-chart-symbols": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "pirpyn/pyAISm": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "FATHOM5CORP/ais": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sansastra/Anomaly-Detection": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "batterypass/BatteryPassDataModel": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eclipse-tractusx/digital-product-pass": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "aarushkx/batris-project": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ODATANO/NIGHTPASS": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "astepe/sds_parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "satiesh-sheriff/sds-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "vladvuc/sds-extract": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "kish210/airload": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Eginn-33/csca-masterlist-tools": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nicocha/CSCA-masterlist": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "li0ard/icaopkd": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ciarancarolan/eMRTD-PKD": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "theinfinityway/csca": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "procivis/one-core": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "auth0-lab/mdl": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "a-sit-plus/vck": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IdentityPython/pyMDOC-CBOR": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "spruceid/isomdl": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "stelauconseil/mdoc-web-verifier": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "keysethq/kurtaxe-daten": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "connectis/ricestat": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "invopop/gobl": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "pvilas/hospedajes": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "rok/ssim": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ramonvanschaik/ssim": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "skhrvg/iata-ssim": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ezzaze/ssim-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "TelivityAI/haip": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IATA-Cargo/ONE-Record": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "riege/one-record-converter": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "riege/one-record-ontologymodel": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "riege/one-record-ontologydatamodel": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "riege/cargoxml-jaxb": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "riege/one-record-jsonutils": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "lambda-twelve/one-record": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IATA-Cargo/one-record-server-java": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ddoeppner/one-record-server-first-steps": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ddoeppner/awesome-one-record": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ddoeppner/one-record-python": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IATA-Cargo/one-record-ontologies-widoco": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IATA-Cargo/one-record-security-net": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IATA-Cargo/one-record-security-java": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "digital-cargo/good-practice-shipment-tracking": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "digital-cargo/good-practice-eCommerce": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "digital-cargo/good-practice-truck-preadvice": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "digital-cargo/good-practice-shipment-record": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "digital-cargo/glossary": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "fabio-rovai/cargo-semantics": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "DrPhilippBillion/Checks-in-ONE-Record": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IATA-Cargo/one-record-first-steps": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IATA-Cargo/ONE-Record-Adoption": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IATA-Cargo/one-record-demonstrator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IATA-Cargo/one-record-two-nodes": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "danapsimer/dvc-points-calculator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "codegoalie/dvc-points-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "borisBoris17/dvc-calc-api": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "irish91001/dvc-point-call": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "anw5101/DVC_Point_Tracker": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Qloapps/QloApps": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "digital-druid/hoteldruid": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "mwgg/Airports": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "docusealco/docuseal": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "documenso/documenso": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "espocrm/espocrm": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "n8n-io/n8n": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "camunda/camunda": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jvillatox/loyaltyos": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "craveup-oss/opensource-loyalty": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "AwardTravelFinder/mcp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "intUnderflow/rewardflights": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "whoisnjoguu/loyalty-program-api": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "shoon94parkk-del/mileway-award-monitor": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eduard0vieira/award-tool": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "MadeByMars/alaska-awards": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "AdamLaurie/RFIDIOt": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "decrazyo/fdxb": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "s60sc/ESP32_RFID_Reader": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Minorplanets76/Open-Tag-Reader": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "reibuehl/AnimalRFIDTagReader": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ApertureLabsLtd/RFIDler": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "aruneshmathur/dark-patterns": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "yamanalab/ec-darkpattern": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "microsoft/playwright": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "slasert/DarkPatternGuard": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "stefan-mcf/shopify-revenue-leak-auditor": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "akiba-labs/japan-tax-free-refund": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Wyulng/shelfcheck": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Priyaa286/Zen": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Cyb3rlinx/reclaim": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "williamjiangsa/trs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "AlanMFortunaR/PNRGOVParser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "apostille-me/apme-api": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "massimosbarbaro/unaccompanied-minors-monitoring-db": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IfcOpenShell/IfcOpenShell": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IfcOpenShell/voxelization_toolkit": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "opensourceBIM/BIMserver": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "MariaLysiukq/ifc_checker": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "iaac-maai/structure_compliance_check": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "osama-ata/Awesome-AECO": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "frappe/erpnext": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "frappe/hrms": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Dolibarr/dolibarr": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "kimai/kimai": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "odoo/odoo": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jekkos/opensourcepos": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "medusajs/medusa": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "HL7/vrdr": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nightingaleproject/ruby-ije": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nightingaleproject/vrdr-dotnet": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nightingaleproject/Reference-NCHS-API": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "HL7/fhir-bfdr": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "cityssm/sunrise-cms": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ad-freiburg/pfaedle": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "grote/osm2gtfs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hiposfer/o2g": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "QF-CRS/catenary-lab": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Nargog/catenary": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jiayunwork-dotcom/catenary-sag": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ddjokic/pyCatenary-NoElast": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "imrdwi/smart-hajj": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "AbdulrahmanAlkhathlan/Manasik": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "shabnam-tech/crowd-management": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "KOSASIH/Hajj-Umrah-Zone": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "bgyuds72/haji-umroh": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "AbdullahAflahaAslam/SISHU": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ridhoafnidev/Haji-dan-Umrah": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "adhanchan/simuh": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "wayzid/nusuk-business-os": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Why4real/Hajj-Guide": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dr-aw-med/aeromedical-fhir-site": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "HL7/fhir-ips": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hapifhir/hapi-fhir": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "medplum/medplum": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "HL7/fhir-ig-publisher": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Resgrid/Core": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "IHE/ITI.PDQm": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "openmrs/openmrs-core": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "LinuxForHealth/FHIR": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "openmymed/open-fleetr": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "EMSTrack/EMS-Simulator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "openemr/openemr": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Sundhedsdatastyrelsen/ehdsi": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "gematik/NCPeH-Simulation-API": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "gematik/api-ncpeh": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "CMSgov/hospital-price-transparency": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "CMSgov/hpt-validator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "CMSgov/hpt-tool": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "CMSgov/hpt-validator-cli": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "synthetichealth/synthea": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "oijauregui/ehdsimaging-r4": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "USDA/RIDB": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "mheadd/node-ridb": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "juftin/recdotgov-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ships/ridb": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "gpgoodman/ridb-normalizer": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "juftin/camply": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "banool/recreation-gov-campsite-checker": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "opencamp-hq/cli": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "rmjacobson/recgov_daemon": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ShaunAnthonyHathaway/Campertron": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "pipeworx-io/mcp-recreation-gov": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nirholas/x402-campsites": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nanbouking/WeTravel": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nanbouking/WeLibAppt": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "kannkyo/e-gov-law-mcp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "shuji-bonji/houki-egov-mcp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "groundcobra009/hourei-mcp-server": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "kissge/elaws-history": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "lwhb/lawhub": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hordruma/elaws_scraper": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "rom1504/clip-retrieval": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OFA-Sys/Chinese-CLIP": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "wilsto/pool-monitor-card": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "joyfulhouse/ha-poolchem": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "laboratoryyingong/splashme-home-assistant": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "svangsgaard/ha-poolcopilot": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "igorek24/waterguru-home-assistant": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "alecc08/homepool": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "HL7/davinci-pas": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "thomsonreuters/eessi-as4.net": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "duuba/xades": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dudanogueira/tiss": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "abinoam/tiss_validator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dalencar/ans-tiss": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "arielff3/br-health-kit": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Ohnitiel/Validador-TISS": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Kartik-Hirijaganer/X12-Parser-Encoder": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "iamjohnyogesh-bit/codifyre-ai-eligibility-270-271": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "armaangulati1/eligibility-service": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "arcward/edx12": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "assettrackhq/dddparser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "way-platform/tachograph-go": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Syax89/DDDTachograph_Reader": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "flespi-software/TachoBox": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "rucinpk/driver-hours": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "traccar/traccar": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jugglingcats/tachograph-reader": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "mbolaric/esm-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "WorldHealthOrganization/tng-cdn": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "WorldHealthOrganization/tng-key-distribution": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eu-digital-green-certificates/dgc-gateway": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "WorldHealthOrganization/gdhcn-validator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eu-digital-green-certificates/dgc-testdata": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eu-digital-green-certificates/dcc-quality-assurance": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eu-digital-green-certificates/dgca-verifier-app-android": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eu-digital-green-certificates/dgca-issuance-web": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "WorldHealthOrganization/WHO-ITB": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "WorldHealthOrganization/smart-itb-plugin-authoring": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenTestBed/itb-cli": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenTestBed/itb-plugin-hcert-decoder": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenTestBed/itb-plugin-fhir-validator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "WorldHealthOrganization/WHO-ITB-Trusted-Tests-Tools": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "minsa-crc/cr-gdhcn": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ministeriodesaludpublicard/gdhcn-DOM-dev": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "szabadkaiadam/GDHCN_Hungary": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "lexifina/european-union-law": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "legalize-dev/legalize-eu": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "zayneio/open-flights": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "prathammukewar/delay-pay": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "davidupdesign/eu261-delay-checker": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "MRJonam91/eu261-claim": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hans-chr-f/Transportklagenmenda": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "i2y/rulec": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Mik2503/hospitality-mcp": {
+     "motivo": "sin_VIAJE_PROPIO",
+     "evidencia": [
+      "hospitality"
+     ]
+    },
+    "MRJonam91/OpenBureaucracy": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "shokki-technologies/protobuf-ota": {
+     "motivo": "sin_VIAJE_PROPIO",
+     "evidencia": [
+      "ota"
+     ]
+    },
+    "duffelhq/duffel-api-python": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "duffelhq/duffel-api-ruby": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "duffelhq/duffel-api-javascript": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "travelswitch/farelens": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "subsurface/subsurface": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "libdivecomputer/libdivecomputer": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "KG32/dive-deco": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jirkapok/GasPlanner": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "tsegers/opendeco": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "opendiving/opendiving-api": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "opendiving/opendiving-ios": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eianlei/pydplan": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Avionworx/Gna.Iata": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sthonnard/ssimparser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "wcagreen/rusty-ssim": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "cran/ssimparser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenRailAssociation/osrd": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "interline-io/transitland-lib": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "bonnflow-53/empco-check": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "vradarserver/standing-data": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "stiles/hangarbay": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "egite/E-s-VRS-Database-Updater": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "alexwoolford/faa-registry-mirror": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "junzis/aircraft-db": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Collen-Roller/flydenity": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "swlines/CIFReader": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "openraildata/openldbws-example-python": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "openraildata/td-trust-example-python3": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "realtimetrains/nr-reference-data": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "peter-mount/nrod-cif": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "anisotropi4/nesa": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "department-for-transport-public/Open_NaPTAN": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "itsleeds/openraildata": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "svoop/aixm": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "svoop/aipp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "svoop/notam": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "devladpopov/aixm-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jlmcgraw/processFaaData": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "faa-swim/fns-client": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "alus-it/AirspaceConverter": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "cquest/aixmParser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "kiwix/kiwix-tools": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "pirate/wikipedia-mirror": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "baturin/wikivoyage-listings": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "bcye/structured-wikivoyage-exports": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "niebert/wtf_parse": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Project-OSRM/osrm-backend": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "gboeing/osmnx": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "osmdroid/osmdroid": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hyperknot/openfreemap": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "tilemill-project/tilemill": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "streetcomplete/StreetComplete": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Aruvaro-Chulvi/OFFLINED": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "open-meteo/open-meteo": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "earthobservations/wetterdienst": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jdemaeyer/brightsky": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "csparpa/pyowm": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "panodata/dwdweather2": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Rory-Sullivan/metno-locationforecast": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "metno/weatherapi-docs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "metno/weathericons": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sparkgeo/geo-mcp-servers": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "carlyrichmond/context-engineering-ai-agent": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "yealexchen/flyai": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "georgesmith46/bcbp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jandauz/boarding-pass": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ncredinburgh/iata-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "martinmroz/iata_bcbp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sfomuseum/go-bcbp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "anomaddev/BoardingPassKit": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jack-laverty/arinc424": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "malstraem/arinc424.net": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "robertjkeller/PyARINC424": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "tyandersen/Arinc42418Proto": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "BernardLeclerc/ARINC-424": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "albar965/littlenavmap": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "albar965/navdatareader": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "pventon/ICAO-ATS-and-OLDI-Message-Parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sv18/arinc424": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "MobilityData/gbfs-json-schema": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "MobilityData/gbfs-validator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "MobilityData/gbfs-validator-java": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "MobilityData/mobility-feed-api": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "cascadiacollections/citibike": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sargunv/mobility-data-kt": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hiskoh/GBFS-NOW": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "idoco/gbfs-viewer": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "andmos/BikeshareClient": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "petoc/gbfs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "bicidata/bicidata": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "syncromatics/gbfs.net": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OAI/OpenAPI-Specification": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "swagger-api/swagger-ui": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenAPITools/openapi-generator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Redocly/redoc": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "airheartdev/duffel": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "traveltime-dev/traveltime-openapi-specification": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jbrooksuk/JSON-Airports": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ip2location/ip2location-iata-icao": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "lxndrblz/Airports": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "opentraveldata/opentraveldata": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "alexprengere/neobase": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "benct/iata-utils": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "theqkash/esp32flight": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "wiedehopf/tar1090-db": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "yenbuilds/flightfabric-desktop": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenTripPlanner/OpenTripPlanner": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "public-transport/transitous": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "google/transitfeed": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "conveyal/r5": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "antirez/dump1090": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "flightaware/dump1090": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Jxck-S/plane-notify": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Mictronics/readsb-protobuf": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jprochazka/adsb-receiver": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ClickHouse/adsb.exposed": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "python-metar/python-metar": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "avwx-rest/avwx-engine": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "mivek/python-metar-taf-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dmbaturin/pytaf": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "aeharding/metar-taf-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "mivek/MetarParser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "skydivejkl/metar.js": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "joeyates/metar-parser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nnaumenko/metaf": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "RISCfuture/SwiftMETAR": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "hsdn/metar-taf": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "wmo-im/iwxxm": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "wmo-im/iwxxm-translation": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "mgoberfield/GIFTs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "moryakovdv/iwxxmConverter": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "iblsoft/iwxxm-validator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "fmidev/fmi-avi-messageconverter-iwxxm": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "saeidrastak/IWXXMConverter": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "0neTX/Iwxxm.Net": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "blchoy/iwxxm-java": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ecmwf/eccodes": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ecmwf/eccodes-python": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ywangd/pybufrkit": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "NOAA-EMC/NCEPLIBS-bufr": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "wmo-im/BUFR4": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "gbvalor/bufr2synop": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sdmx-twg/sdmx-rest": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dr-leo/pandaSDMX": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eblondel/rsdmx": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "amattioc/SDMX": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ondata/opensdmx": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sdmx-twg/sdmx-json": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ilostat/Rilostat": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "unicef-drp/unicefData": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eurostat/restatapi": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "bis-med-it/pysdmx": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "khaeru/sdmx": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eurostat/eurostat-map": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ropengov/eurostat": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "badosa/JSON-stat": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "tmfg/digitraffic-road": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "usdot-jpo-ode/wzdx": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "tomtom-international/openlr": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "WSDOT/wzdx.models": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "CDOT-CV/Work_Zone": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "openTdataCH/ojp-nova": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "DATEX-II-EU/Extensions": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "cdvcz/datex2": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eurocontrol/eurocontrolpy": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "aixm/Donlon_2025": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "CroatiaControlLtd/asterix": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenATSGmbH/jASTERIX": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "zoranbosnjak/asterix-specs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "vitorafsr/asterixed": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "filipjonckers/asterix4py": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "wcampbell0x2a/asterix-rs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "zoranbosnjak/asterix-tool": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "zoranbosnjak/asterix-libs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "mengps/AsterixParser": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "DGAC/asterix-tool": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "oxygenxml/S1000D": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Docuneering/S1000D-BREX-to-Schematron": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "HendrikLuedemann/S1000D-STE100-Tool-Suite": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "TLeconte/acarsdec": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "f00b4r0/acarsdec": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sdr-enthusiasts/acars_router": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sdr-enthusiasts/docker-acarshub": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "cropinghigh/sdrpp-tetra-demodulator": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "osmocom/osmo-tetra": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "MidnightBlueLabs/TETRA_burst": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ToufiqQureshi/open-channel-manager": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "polachok/atpco-types": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "iata/standards": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenBankProject/OBP-API": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "adorsys/open-banking-gateway": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenBankingUK/read-write-api-specs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "not-a-bank/open-banking-tracker-data": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenBankingUK/conformance-suite": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenBankingUK/directory-api-specs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "noskillish/bankmcp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "kaihv/open-banking-chile": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "codespar/mcp-dev-latam": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ec-europa/europa-component-library": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "lsnepomuceno/laravel-a1-pdf-sign": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "demoiselle/signer": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "c0h1b4/autenticacao-ICP-Brasil": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "LacunaSoftware/PkiSuiteSamples": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eupassarin/simplesign": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "estevaocm/AssinadorPdf": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "forg3/validador-esocial": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eu-digital-identity-wallet/eudi-lib-android-wallet-core": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "EWC-consortium/eudi-wallet-rfcs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "EUDIPLO/eudiplo": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eu-digital-identity-wallet/eudi-app-android-wallet-ui": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "simovilab/databus": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "simovilab/infobus": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sirosfoundation/siros-wrpac-tool": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sirosfoundation/wrpac-ca-workflows": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "response200/etsi-ts-119-475-wrprc-schemas": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "gmb-eudi/go-eudi-rpcert": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "a-sit-plus/wallet-relying-party": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "chokonaira/eudi-trust": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "tripledownab/tessio-verifier": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "cre8/eudi-pcaf": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "cre8/eudi-hub-monitor": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "mosip/esignet": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "eudi-dev/eudi-dev": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "webuild-consortium/wp4-architecture": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "google-wallet/identity-reference-implementation": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "italia/iam-proxy-italia-wallet-instance-demo": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "SUNET/vc": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "data-liberation-project/aphis-inspection-reports": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "kat-djc/aphis-inspection-citations-flags": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jalbertbowden/usda-aphis-data": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "malikjozane/petclearance-api": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "giopawgofr/pawgo-mcp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Aircraft-Turnaround-Operations-Manager/aircraft-turnaround-docs": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "rsornellas/cadastur-to-csv": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "dsantana77/Master_Cadastur-vs-CNPJ": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "JEYFAR/datos-abiertos-rnt-mvc": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "prhost/fnrh-sdk": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nicolarigolli/affitti-brevi-italia": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "MinisteroTurismo/OpenData": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "alibaba-flyai/flyai-skill": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Danceiny/gotry": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "virajmishra1/wander-agent": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "SEMICeu/sdep": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "TelivityAI/otaip": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "telivity-otaip/haip": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "SEMICeu/STR-AP": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "TransmodelEcosystem/NeTEx": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "OpenTravel/opentravel-specifications": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "noi-techpark/transmodel-api": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "entur/tiamat": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "entur/netex-java-model": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "cefriel/convergo": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "enroute-mobi/chouette-core": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "entur/profile-examples": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "etalab/transport-profil-netex-fr": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "etalab/netex-france-formation": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "BISONNL/NeTEx-NL": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "TransmodelEcosystem/NeTEx-Profile-EPIP": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "oeg-upm/transmodel-ontology": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "public-transport/european-transport-feeds": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "nick-knowles/NeTEx-XML": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "entur/osm-to-netex": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Traewelling/transitous-licenses": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Traewelling/transitous-wikidata-operator-matching": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "udondan/transitous": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "raman325/aiomobilitydatabase": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "KristjanESPERANTO/MMM-PublicTransportHub": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "philbob500/transitous-cli": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "apache/ofbiz-framework": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "UrbanAnalyst/gtfsrouter": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "tilltnet/mobilityfeed": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jvde-github/AIS-catcher": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "jmrplens/phonometry": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "owner/repo": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "sepehr071/snapptrip-mcp": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Ashwinikumar1/NavigoAI_Voice_Agent_ADk": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Fankekeke/EVA-2": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "lunarwhite/tan-division": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "howl-anderson/ATIS_dataset": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "Maluuba/frames": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "quankiquanki/skytrax-reviews-dataset": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "robotumbel/IndoHotelABSA": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "qandos-git/AFRD-arabic-fake-reviews-dataset": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "DoubangoTelecom/tesseractMRZ": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    },
+    "ellisp/Tcomp-r-package": {
+     "motivo": "sin_DOMINIO",
+     "evidencia": []
+    }
+   }
+  }
+ },
+ "diferencia": 0.091,
+ "105-P1a": {
+  "bar": ">= 0.30",
+  "medido": 0.8131,
+  "estado": "ACIERTO"
+ },
+ "105-P1b": {
+  "bar": "diferencia >= 0.20",
+  "medido": 0.091,
+  "estado": "REFUTADA"
+ },
+ "105-P1c": {
+  "bar": "ANTI <= 0.10 de los rechazos",
+  "medido": 0.0134,
+  "estado": "ACIERTO"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "denominador_estricto": 37,
+ "denominador_ancho": 1373,
+ "reparto_estricto": {
+  "MIT": 28,
+  "Apache-2.0": 2,
+  "GPL-2.0": 1,
+  "CC-BY": 1,
+  "CC0": 1,
+  "BSD-3-Clause": 1,
+  "GPL-3.0": 1,
+  "CC-BY-4.0": 1,
+  "PolyForm Noncommercial 1.0.0": 1
+ },
+ "reparto_ancho": {
+  "MIT": 743,
+  "Apache-2.0": 271,
+  "GPL-3.0": 100,
+  "AGPL-3.0": 52,
+  "CC0": 46,
+  "EUPL-1.2": 46,
+  "CC-BY-4.0": 17,
+  "BSD-3-Clause": 15,
+  "MPL-2.0": 13,
+  "CC-BY": 10,
+  "LGPL-3.0": 9,
+  "GPL-2.0": 9,
+  "Unlicense": 8,
+  "OSL-3.0": 8,
+  "EUPL": 7,
+  "PolyForm Noncommercial 1": 6,
+  "PolyForm Noncommercial License 1": 3,
+  "LGPL-2.1": 3,
+  "CC-BY-SA": 2,
+  "BSD-2-Clause": 2,
+  "LGPL": 1,
+  "PolyForm Shield": 1,
+  "PolyForm": 1
+ },
+ "105-P2a": {
+  "bar": "<= 0.043",
+  "medido_ancho": 0.0067,
+  "permisivas_ancho": 1039,
+  "bajo_guardia": 7,
+  "estado": "ACIERTO",
+  "detalle": [
+   {
+    "f": "agents/top.md",
+    "linea": 5122,
+    "familia": "MIT",
+    "bytes": 142,
+    "huella": "21e72a1444df",
+    "slug": "RReinosa/parte-viajeros-ministerio-del-interior",
+    "texto": "- 🔴 [RReinosa/parte-viajeros-ministerio-del-interior](https://github.com/RReinosa/parte-viajeros-ministerio-del-interior) — **el repositorio entero so"
+   },
+   {
+    "f": "agents/top.md",
+    "linea": 6295,
+    "familia": "MIT",
+    "bytes": 254,
+    "huella": "82d976a4ba54",
+    "slug": "muneeb-io/skycargo-oss",
+    "texto": "| **Implementación e-AWB / C-IMP** | [muneeb-io/skycargo-oss](https://github.com/muneeb-io/skycargo-oss) | 🔴 **MIT + AVISO DE TERCERO de 254 B** · 1.3"
+   },
+   {
+    "f": "repos/foundations.md",
+    "linea": 5730,
+    "familia": "Apache-2.0",
+    "bytes": 648,
+    "huella": "4924456fe245",
+    "slug": "bis-med-it/pysdmx",
+    "texto": "| [`bis-med-it/pysdmx`](https://github.com/bis-med-it/pysdmx) | 32 | `NOASSERTION` | **Apache-2.0**, por **aviso corto de 648 B** (`4924456fe245`), © "
+   },
+   {
+    "f": "repos/foundations.md",
+    "linea": 7551,
+    "familia": "MIT",
+    "bytes": 45,
+    "huella": "3c55a9a28a9f",
+    "slug": "salaamalykum/Chinese-Muslim-Travel",
+    "texto": "| **Chinese-Muslim-Travel** | `github.com/salaamalykum/Chinese-Muslim-Travel` | 🔴 **«MIT» de 45 B SIN PÁRRAFO OPERATIVO — NO CONCEDE NADA** · `3c55a9a"
+   },
+   {
+    "f": "verticals/solutions.md",
+    "linea": 3726,
+    "familia": "MIT",
+    "bytes": 254,
+    "huella": "82d976a4ba54",
+    "slug": "muneeb-io/skycargo-oss",
+    "texto": "| **SkyCargo OSS** | [muneeb-io/skycargo-oss](https://github.com/muneeb-io/skycargo-oss) | 🔴 **MIT + aviso de tercero de 254 B** · 1.338 B · huella de"
+   },
+   {
+    "f": "intel/market.md",
+    "linea": 16851,
+    "familia": "Apache-2.0",
+    "bytes": 588,
+    "huella": "d62d89bd518a",
+    "slug": "ghosthack/turismo",
+    "texto": "[`ghosthack/turismo`](https://github.com/ghosthack/turismo) — **36★, Apache-2.0 leída (588 B, `d62d89bd518a`,"
+   },
+   {
+    "f": "intel/trends.md",
+    "linea": 10035,
+    "familia": "MIT",
+    "bytes": 142,
+    "huella": "21e72a1444df",
+    "slug": null,
+    "texto": "142 B de `README.md` y 1.070 B de `LICENSE` (MIT, `21e72a1444df`). Cero líneas de código.** 🥇🥇 **Se"
+   }
+  ]
+ },
+ "firma_tamanyo": {
+  "min": 45,
+  "max": 43529,
+  "mediana": 1076
+ }
+}

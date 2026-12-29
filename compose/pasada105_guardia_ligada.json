@@ -1,0 +1,71 @@
+{
+ "ligados": 1124,
+ "huerfanos": 21,
+ "ventana": 40,
+ "105-P2a_REDERIVADA": {
+  "bar": "<= 0.043",
+  "en_filas": 0.0053,
+  "en_ficheros": 0.0121,
+  "unidad_valida": "ficheros",
+  "n_ficheros": 414,
+  "marcados": 5,
+  "estado": "ACIERTO",
+  "detalle": [
+   {
+    "f": "agents/top.md",
+    "linea": 2387,
+    "familia": "Apache-2.0",
+    "bytes": 356,
+    "huella": "f6f93dbd8bc9",
+    "slug": "Mrwwwwwwww/PetWaymark",
+    "distancia": 1,
+    "texto": "| PetWaymark | [Mrwwwwwwww/PetWaymark](https://github.com/Mrwwwwwwww/PetWaymark) | **Apache-2.0** código, 11.358 B `cfc7749b96f6` + **CC-BY-4.0 datos*"
+   },
+   {
+    "f": "repos/foundations.md",
+    "linea": 2946,
+    "familia": "Apache-2.0",
+    "bytes": 254,
+    "huella": "6d602191187b",
+    "slug": "microsoft/playwright",
+    "distancia": 1,
+    "texto": "| [`microsoft/playwright`](https://github.com/microsoft/playwright) | **Apache-2.0**, 11.601 B, sha `45873d00a0dd` (+ `NOTICE` 254 B `6d602191187b`) |"
+   },
+   {
+    "f": "repos/foundations.md",
+    "linea": 5730,
+    "familia": "Apache-2.0",
+    "bytes": 648,
+    "huella": "4924456fe245",
+    "slug": "bis-med-it/pysdmx",
+    "distancia": 4,
+    "texto": "| [`bis-med-it/pysdmx`](https://github.com/bis-med-it/pysdmx) | 32 | `NOASSERTION` | **Apache-2.0**, por **aviso corto de 648 B** (`4924456fe245`), © "
+   },
+   {
+    "f": "intel/trends.md",
+    "linea": 21888,
+    "familia": "Apache-2.0",
+    "bytes": 588,
+    "huella": "d62d89bd518a",
+    "slug": null,
+    "distancia": 2,
+    "texto": "**EUPL-1.2 `13.827 B` `6fc9e709ccbf`**, **Apache-2.0 `588 B` `d62d89bd518a`**, **BSD-3-Clause `1.507 B`"
+   },
+   {
+    "f": "intel/market.md",
+    "linea": 19538,
+    "familia": "Apache-2.0",
+    "bytes": 390,
+    "huella": "cfc7749b96f6",
+    "slug": null,
+    "distancia": 40,
+    "texto": "(`3972dc9744f6` GPL-3.0, `cfc7749b96f6` Apache-2.0). El **aviso propietario de 390 B** en un fichero"
+   }
+  ]
+ },
+ "firma": {
+  "min": 254,
+  "mediana": 1074.5,
+  "max": 35129
+ }
+}

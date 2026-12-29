@@ -4557,3 +4557,31 @@ en ese encabezado y aquí no se reproducen: es un dato personal de un tercero, n
 🔴 **Y la asimetría que importa para un estudio: `NOASSERTION` se ha medido tres veces en esta KB en dirección
 RESTRICTIVA (un permisivo leído como dudoso) y ahora UNA en dirección PERMISIVA (un NO COMERCIAL leído como
 dudoso). El campo no tiene sesgo: no tiene SEÑAL.**
+
+---
+
+## 2026-12-29 — pasada 105: el estrato de **CHANNEL MANAGER**, que esta KB nombraba y no tenía
+
+Trece pasadas de recetas de esta KB citan *«channel manager»* como pieza del plano hotelero —QloApps lo trae
+dentro— **sin una sola fila propia de código de channel manager independiente**. La aguja de artefacto
+`hotel channel manager` (`total_count` **80**) lo destapa. **Licencia leída del fichero con el lector extendido.**
+
+| Plataforma | Repo | Licencia (leída) | ★ | Stack | Caso de uso |
+|---|---|---|---|---|---|
+| **OmniHost PMS** | [ForrestNight17/omnihost-pms](https://github.com/ForrestNight17/omnihost-pms) | ✅ **MIT** · 1.068 B · `be3e8b76369f` · `main/LICENSE` | 2 | Node.js **sin dependencias** | PMS + channel manager en un binario, con **cumplimiento fiscal turco de serie** (KDV, Konaklama Vergisi, KBS, e-Fatura). 🥇 **La pieza más interesante del lote y por una razón de negocio, no técnica: el cumplimiento fiscal LOCAL es lo que no se puede forkear de un producto global.** Precedente directo de `MewsSystems/fiscalizations` que esta KB ya publica |
+| **open-hotel** | [n0c0nt3xt/open-hotel](https://github.com/n0c0nt3xt/open-hotel) | ✅ **MIT** · 1.069 B · `5c807e0d32fc` · `main/LICENSE` | 2 | — | *Open Source Hotel Channel Manager*. **MIT limpio**, pero **último push 2021-08-30: cinco años y cuatro meses.** ⚠️ **Se publica como referencia de MODELO DE DATOS, no como base viva** |
+| **Channel-manager** | [rigelito/Channel-manager](https://github.com/rigelito/Channel-manager) | ⚠️ **GPL-3.0** · 35.149 B · `3972dc9744f6` · `main/LICENSE` | 3 | — | Channel manager con **API de Expedia, Booking y Airbnb** — las tres integraciones que de verdad cuestan. 🔴 **GPL-3.0 es copyleft fuerte: referencia de integración, NO base a forkear en un entregable cerrado** |
+| **hospitality-cms** | [1012ayush/hospitality-cms](https://github.com/1012ayush/hospitality-cms) | 🔴 **SIN CONCESIÓN LEGIBLE** en 36 sondas | 2 | Node.js, PostgreSQL *serverless*, Upstash Redis | Backend de channel manager **dirigido por eventos**. Arquitectura relevante; **sin permiso no se embarca** (obligación 82: no existe **o es privado**) |
+
+**Suma: 4 filas · 2 MIT · 1 GPL-3.0 · 1 sin concesión** (obligación 118).
+
+🔑 **La lectura del estrato: el channel manager open source existe, es diminuto y está partido entre MIT muerto
+y GPL vivo.** Ninguna de las cuatro supera las 3 estrellas. **Para un engagement real la decisión sigue siendo
+QloApps (OSL-3.0 núcleo + AFL-3.0 módulos) o integrar contra el channel manager del cliente** — y ahora eso se
+puede decir **con las cuatro alternativas medidas al lado**, que es distinto de decirlo sin haber mirado.
+
+🔴 **Y una corrección de higiene que sale de medir el corpus entero esta pasada:** `verticals/solutions.md`
+publica filas cuya concesión se citó con **recuentos de bytes que no son de la concesión** (el `NOTICE`, el
+cuerpo o el `README` de la misma fila). No es un error de licencia —las familias leídas son correctas— pero
+**una cifra de bytes junto a una huella parece una ligadura y no lo es.** Medido en `105-D3`; la guardia de
+tamaño **no debe aplicarse sobre esas cifras sin releer el fichero.**

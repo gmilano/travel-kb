@@ -12697,3 +12697,112 @@ arquitectura, no base a forkear en un entregable cerrado.**
 real está escrita contra Amap, 12306, Ctrip, Fliggy y Meituan. Para un engagement en la región no hay que
 construirla; hay que elegir entre piezas existentes y verificar su licencia una por una** —que es exactamente
 lo que las 20 pasadas que declararon APAC "hueco" impedían hacer.
+
+---
+
+## Patrón 153 — Leer la licencia **por título** falla en la dirección cara: resolver la familia por ORDEN, y comprobarla por TAMAÑO
+
+**Plano:** `105-P3a` (fixture, cero red) y `105-P3b` (**REFUTADA** sobre una fila ya publicada).
+
+**El defecto, reproducible en tres líneas:**
+
+```python
+from pasada103_lector_concesion import familia
+familia("Creative Commons Attribution-NonCommercial 4.0 International Public License")
+# -> 'CC-BY'        🔴 la restriccion NO COMERCIAL desaparece sin dejar rastro
+```
+
+**Por qué:** `FAMILIAS` prueba `("CC-BY", r'Creative Commons Attribution')` en la **posición 12 de 19**, y esa
+cadena es **PREFIJO** del título real. Lo mismo vale para cualquier familia cuyo nombre extienda otro.
+
+**La receta, en dos piezas que hay que poner las dos:**
+
+1. **ORDEN — las restrictivas PRIMERO.** `compose/pasada105_lector_extendido.py` antepone 10 familias:
+   `PolyForm Noncommercial` · `PolyForm Strict` · `CC-BY-NC` · `CC-BY-ND` · `BUSL-1.1` · `Elastic-2.0` ·
+   `SSPL-1.0` · `Commons Clause` · `PROPIETARIA (es)` · `PROPIETARIA (pt)`.
+   **Medido: 7 de 7 fixtures no comerciales reconocidos, y los controles negativos (MIT, CC-BY-4.0, Apache-2.0)
+   devuelven exactamente lo mismo que antes.** Un arreglo que cambia un control negativo es otro defecto.
+2. **TAMAÑO — la guardia barata que esta KB ya tenía y no usaba.** Un `CC-BY-4.0` canónico mide **18.657 B**
+   (`9ba9550ad484`, medido dos veces). **Una fila etiquetada `CC-BY` con 1.607 B no es `CC-BY`.**
+
+```
+[1] lector con las restrictivas por delante   pasada105_lector_extendido.py  (18 grafias x 2 ramas)
+        |
+[2] guardia de tamanyo por familia            CC-BY-4.0 ~ 18.657 B · MIT ~ 1.06-1.07 kB · Apache-2.0 ~ 11.3 kB
+        |                                     desviacion grande => RELEER, no reetiquetar
+[3] si [1] y [2] discrepan => GANA [1] y se publica la discrepancia
+```
+
+🔑 **Orden de aplicación, que importa:** el tamaño **no** decide la familia, **dispara una relectura**. Usarlo
+como veredicto es el error de `105-P2b`, donde una guardia de tamaño marcó 7 ficheros de los que **sólo 2**
+carecían de párrafo operativo.
+🔴 **Y la asimetría que justifica todo esto:** un falso `UNKNOWN` hace **descartar** algo usable; un falso
+permisivo hace **EMBARCAR** algo sin permiso. **`apljacob/travel-agent` estuvo publicado como `CC-BY` —uso
+comercial con atribución— siendo `CC-BY-NC`.**
+
+---
+
+## Patrón 154 — No usar un filtro de PALABRA como filtro de DOMINIO cuando la capa base no se nombra con las palabras del vertical
+
+**Plano:** `105-P1a`/`105-P1b`/`105-P1c`, nominación 1 de la 104. **Cero red.**
+
+**La medición que lo funda:** `pertenece()` rechaza **670 de 824 (81,3 %)** de las filas que
+`repos/foundations.md` publica, y **1 de 45 (2,2 %)** de lo que una aguja de búsqueda devuelve.
+**Motivo dominante de los rechazos: ausencia de palabra de dominio, 653 de 670 = 0,975.** El anti-dominio
+apenas interviene (`ANTI` 9 de 670 = 0,013), y quitar la descripción sólo mueve la aguja **9,1 puntos**.
+
+**La receta — dos filtros, no uno, y declarar cuál se usa:**
+
+```
+ENTRADA: resultado de aguja (slug + desc)        ENTRADA: fila ya publicada en la KB
+        |                                                |
+[filtro de ADMISION]  pertenece()                [filtro de RETENCION]  NO USAR pertenece()
+  sirve para: descartar homonimos de una            sirve para: nada. Rechaza el 81 %.
+  consulta que YA acoto el dominio                  usar en su lugar:
+        |                                             · pertenencia por CAPA (ruteo, geo, GTFS/NeTEx,
+[anti-dominio ANTI]                                     documento, pago, PMS/OTA/GDS)
+  generalizacion fuera de muestra = 0 (105-P5b)       · o la seccion del fichero donde ya vive la fila
+```
+
+🔑 **El punto que esta KB tardó 105 pasadas en poder escribir: en travel la capa fundacional NO ES AI y NO SE
+LLAMA travel.** `graphhopper`, `valhalla`, `motis`, `photon`, `iata-parser`, `osm-to-netex` y
+`MobilityData/gbfs` (**933★**) **no contienen ni una palabra del vertical**. Un filtro léxico sobre el nombre
+**excluye exactamente la capa sobre la que se construye todo lo demás**.
+🔴 **Y la trampa de medición que lo escondía:** evaluar el filtro contra resultados de búsqueda siempre da bien,
+porque **la consulta ya metió la palabra en el slug**. **Un filtro sólo se puede evaluar contra un conjunto que
+no se construyó con él.**
+
+---
+
+## Patrón 155 — Una fila de prosa **no es un registro**: no ligar bytes y huella por posición
+
+**Plano:** `105-D3`, y la razón por la que `105-P2b` se puntúa **FALLO** aunque su veredicto fuese correcto.
+
+Esta KB publica, en una misma fila, **varias cifras de bytes y varias huellas**: la de la concesión, la del
+`NOTICE`, la del cuerpo y a veces la del `README`. Ligar la primera cifra con la primera huella produjo
+**3 falsos positivos medidos**:
+
+```
+agents/top.md:5122  «142 B de README.md y 1.070 B de LICENSE (MIT, 21e72a1444df)»
+                     ^^^^^ ligado por posicion a la huella de la LICENCIA  🔴
+agents/top.md:6295  «MIT + AVISO DE TERCERO de 254 B · 1.338 B · huella de cuerpo 82d976a4ba54»
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ el aviso ligado al cuerpo  🔴
+```
+
+Y **ligar por adyacencia (≤ 40 caracteres) perdió el único verdadero positivo** del corpus
+(`Chinese-Muslim-Travel`, 45 B). ⇒ **Tres ligaduras, tres resultados, ninguna fiable como ENTRADA.**
+
+**La receta:**
+
+```
+[1] extraer CANDIDATOS de la prosa        -- union de las ligaduras, sin creerle a ninguna
+[2] releer los BYTES de cada candidato    -- pasada105_lector_extendido.lee(slug)
+[3] clasificar por el TEXTO, no por la cifra publicada
+        CONCEDE | SIN PARRAFO OPERATIVO | CONCEDE POR REFERENCIA | NOTICE | PUNTERO | NO ALCANZABLE
+[4] publicar la clase Y el limite del metodo (cuantos candidatos no tenian slug recuperable)
+```
+
+🔑 **La regla general, y es barata: cuando una heurística de texto sobre el corpus propio necesita una tercera
+iteración, el problema no es la heurística — es que el corpus no guarda esa relación.** Esta KB ya lo había
+medido en `104-D9` (tres iteraciones de una puerta cazando sólo sus propios falsos positivos) y en `101-D`
+(cinco intentos). **El arreglo no es la cuarta iteración: es ir a los bytes.**

@@ -1,0 +1,1232 @@
+{
+ "serie": 45,
+ "id_publicado": 45,
+ "serie_pasada_anterior": 44,
+ "campo_rotation_json": 23,
+ "ids_por_debajo_del_campo": 22,
+ "regla": "obligacion 124: serie(N-1) del ARTEFACTO + 1, nunca la forma tipografica ni el campo",
+ "colision_cruda": [],
+ "colision_real": [],
+ "slugs_ya_en_la_kb": 1774,
+ "sondas": [
+  {
+   "aguja": "PolyForm Noncommercial",
+   "total_count": 848,
+   "devueltos": 30,
+   "DOMINIO_si": 0,
+   "DOMINIO_no": 30,
+   "ya_en_la_kb": 0,
+   "mediana_estrellas": 44.5,
+   "si": [],
+   "no": [
+    {
+     "slug": "FerriteFW/ferrite",
+     "estrellas": 375,
+     "desc": "Ferrite: free firmware for the Radtel RT-950 Pro, source public (PolyForm Noncommercial)",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "naodeng/awesome-qa-skills",
+     "estrellas": 357,
+     "desc": "Bilingual Agent Skills for software testing and QA workflows from requirements through release. Independe",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "andreapianidev/WalkieTalkie",
+     "estrellas": 354,
+     "desc": "Talky: walkie-talkie and internet radio for iPhone, iPad, Mac, Apple Watch and Android. Source-available ",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "herrbimmer/IDEmu",
+     "estrellas": 278,
+     "desc": "BMW iDrive 4/5/6/7/8 head-unit emulator for macOS (QEMU, web UI, CAN/GPS, coding editor). PolyForm Noncom",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "duduhel/HuiwenMCP",
+     "estrellas": 240,
+     "desc": "开源鸿蒙PC应用项目。Qt + OpenHarmony / HarmonyOS PC 文档阅读、编辑与格式转换项目，集成 ArkTS、CEF 浏览器内核、PDFium 与 Python HNP。已支持 PDF/",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "SilvioBaratto/optimizer",
+     "estrellas": 177,
+     "desc": "Portfolio optimization toolkit on skfolio: market-data pipeline, optimizer-computed candidate portfolios,",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "watchthelight-labs/WTLIntelGfx",
+     "estrellas": 122,
+     "desc": "Intel Xe graphics acceleration for macOS and Hackintosh: Metal and Vulkan on Arrow Lake and Meteor Lake i",
+     "lic_api": "BSD-2-Clause",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [
+       "mesa"
+      ],
+      "viaje_propio": [],
+      "clase_anti": [
+       "reserva_de_otro_recurso"
+      ]
+     }
+    },
+    {
+     "slug": "digilogd-cmd/ai-dev-director",
+     "estrellas": 113,
+     "desc": "Local orchestrator that runs Claude Code, OpenAI Codex and Google Antigravity as HEAD / BUILDER / REVIEWE",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "ookoukibob/TextDeck",
+     "estrellas": 71,
+     "desc": "Windows text-entry and input-mapping toolkit with explicit virtual HID, ESP32-S3 USB HID, and Unicode Sen",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "duyunzhoudyz/dyz-patent-copyright-skills",
+     "estrellas": 63,
+     "desc": "专利、软件著作权与技术标准工作的 Agent Skills 与本地工具：只按给定材料起草和核对，产出为待专业审阅的内部候选。Source-available (PolyForm Noncommercial 1.",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Juwan-Hwang/Autoqqpet",
+     "estrellas": 57,
+     "desc": "QQ 宠物自动托管 · LSPosed/Vector 模块（停止维护，源码公开，仅限非商业 · PolyForm Noncommercial 1.0.0）",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "xiaocheny214/telegram-shop-bot",
+     "estrellas": 55,
+     "desc": "Telegram card shop with buyer and merchant bots. Licensed under Polyform Noncommercial 1.0.0.",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "ai-freer/fortune-skill",
+     "estrellas": 49,
+     "desc": "Chinese traditional fortune-telling AI skill (BaZi 八字 + Zi Wei Dou Shu 紫微斗数) for Claude Code, Codex, Curs",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "samyeei/mosaico-learning-assistant",
+     "estrellas": 48,
+     "desc": "ESP-Mosaico 学习助手：拍题选题、语音追问与朗读。v1.1.0 支持 Vibe Mode 0.2 / ABI 2。源码公开，禁止商用（PolyForm Noncommercial 1.0.0）。",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "jiaxiwangau-star/gesto-engine",
+     "estrellas": 46,
+     "desc": "Gesture-recognition engine (record-and-learn / KNN) · source-available (PolyForm Noncommercial) · powered",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "R3ze959/gsas-ii-rietveld-refinement-skill",
+     "estrellas": 43,
+     "desc": "Audited Codex skills for real GSAS-II powder XRD: deterministic single-pattern and operando/sequential re",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "chen731215-dev/dsh-tavern",
+     "estrellas": 39,
+     "desc": "[ARCHIVED] Migrated to dsh-tavern-v2 with PolyForm-Noncommercial-Copyleft-1.0.0 license",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "wiwiwei/ink-nfc-lab",
+     "estrellas": 36,
+     "desc": "Android NFC image writer for Huawei four-colour e-paper; experimental Root/ST54L support. PolyForm Noncom",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Korben00/korben-dns",
+     "estrellas": 34,
+     "desc": "Résolveur DNS récursif personnel pour macOS, Windows et Linux · Personal recursive DNS resolver · PolyFor",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "dongliang1993/3d-card-master",
+     "estrellas": 32,
+     "desc": "Offline 3D paper-cut greeting card skill for Claude Code / Codex (Three.js, cold-press relief & gold foil",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "RAD950-Mode/hiram",
+     "estrellas": 31,
+     "desc": "Hiram — Unofficial HF & Weak-Signal amateur radio firmware for the RT-950 Pro (built from Ferrite; PolyFo",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "powabase-ai/powabase",
+     "estrellas": 30,
+     "desc": "Powabase — self-hostable AI Backend-as-a-Service. Single-project Supabase stack + Studio dashboard + the ",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "jidori0527/marmot-android",
+     "estrellas": 29,
+     "desc": "Marmot for Android (Go core): Flutter UI (仪表盘 / 流量 / 代理 / 设置) + Kotlin VpnService feeding the TUN straigh",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "zzNaLogiczz/chher-public",
+     "estrellas": 25,
+     "desc": "Chiphell 非官方 Android 客户端；源码可用，采用 PolyForm Noncommercial 1.0.0 许可",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "ntworm/rc-surface",
+     "estrellas": 25,
+     "desc": "Source-available Ableton Live extension that turns any phone into a wireless MIDI + multi-sensor controll",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "feyakit/HGuoX",
+     "estrellas": 16,
+     "desc": "HGuoX · 跨平台短剧/漫剧客户端（iOS / Android / Windows / macOS / Linux · Rust + Tauri 2 + React 19 · PolyForm Noncom",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "omicverse/OmicOS-BiomniBench",
+     "estrellas": 15,
+     "desc": "Harness + per-model results for evaluating the omicos agent on phylobio/BiomniBench-DA. 50 tasks × 7 mode",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "22hewang/naiwa-ultimate",
+     "estrellas": 15,
+     "desc": "奶蛙极致版｜9999 只奶蛙在桌面流畅爆笑；一键清屏 / 一键退出；一键放烟花；奔跑走动与鼠标互动；捕捉爆笑；优化侧滑菜单；自定义数量与刷新时间。Windows 免安装。非商业授权（PolyForm Nonco",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "hatimhtm/Click2Minimize",
+     "estrellas": 14,
+     "desc": "Click an app's dock icon to minimize its windows. macOS menu-bar utility — Swift + CGEvent tap + Accessib",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Magnetron85/Radiology-Right-Click",
+     "estrellas": 14,
+     "desc": "Right-click context menu of measurement and analysis helpers for radiology dictation. AutoHotkey v2. Poly",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    }
+   ]
+  },
+  {
+   "aguja": "GBFS",
+   "total_count": 1318,
+   "devueltos": 30,
+   "DOMINIO_si": 2,
+   "DOMINIO_no": 28,
+   "ya_en_la_kb": 8,
+   "mediana_estrellas": 28.0,
+   "si": [
+    {
+     "slug": "MobilityData/mobility-feed-api",
+     "estrellas": 35,
+     "desc": "This repository contains the source code for the Mobility Database website and API. It powers the public ",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [
+       "gtfs"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "gtfs"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "transitland/distributed-mobility-feed-registry",
+     "estrellas": 21,
+     "desc": "a JSON-based data schema to catalog mobility/transit/transportation data feeds",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "transit"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "transit"
+      ],
+      "clase_anti": []
+     }
+    }
+   ],
+   "no": [
+    {
+     "slug": "MobilityData/gbfs",
+     "estrellas": 933,
+     "desc": "Documentation for the General Bikeshare Feed Specification, a standardized data feed for shared mobility ",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "motis-project/motis",
+     "estrellas": 666,
+     "desc": "multimodal routing, geocoding, and map tiles",
+     "lic_api": "MIT",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "zhaohaojie1998/Path-Planning",
+     "estrellas": 472,
+     "desc": "路径规划算法，A*，A-star启发搜索，Hybrid-A*，混合A*算法，Dijkstra迪杰斯特拉算法，GBFS贪婪最佳优先搜索算法，DFS深度优先搜索，BFS广度优先搜索算法等，车辆路径规划算法，小黑子路",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "transitland/transitland-atlas",
+     "estrellas": 204,
+     "desc": "an open directory of mobility feeds and operators — powers both Transitland v1 and v2",
+     "lic_api": "CC-BY-4.0",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Sagisawa/GBF-Accelerator",
+     "estrellas": 81,
+     "desc": "碧蓝幻想（GBF）本地静态资源缓存与代理转发工具",
+     "lic_api": "AGPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "awayz/gbf-counter",
+     "estrellas": 73,
+     "desc": "GBF 大巴、阿卡夏计数器",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Masuzu/ZooeyBot",
+     "estrellas": 68,
+     "desc": "Fully automated slime blasting, event and quest farming bot for GBF",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "mtransitapps/mtransit-for-android",
+     "estrellas": 45,
+     "desc": "MonTransit for Android",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "cascadiacollections/citibike",
+     "estrellas": 41,
+     "desc": "Node.js client for Citi Bike NYC's public GBFS feeds (station information and live availability)",
+     "lic_api": "MIT",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "MaxHalford/bike-sharing-history",
+     "estrellas": 41,
+     "desc": "🚲 Git scraping for bike sharing APIs",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "MizaGBF/GBFAL",
+     "estrellas": 41,
+     "desc": "GBF Asset Lookup, an image viewer for Granblue Fantasy",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "simonpcouch/gbfs",
+     "estrellas": 37,
+     "desc": "An R package to interface with bikeshare data!",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "MobilityData/gbfs-json-schema",
+     "estrellas": 33,
+     "desc": "JSON Schema for GBFS feeds, managed by MobilityData. The versions are organized by folders. CC BY 4.0 ",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "hassanzadehmahdi/Romanian-problem-using-Astar-and-GBFS",
+     "estrellas": 28,
+     "desc": "Using A * search algorithm and GBFS search algorithm to solve the Romanian problem",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Sagisawa/GBF-Accelerator-Browser",
+     "estrellas": 28,
+     "desc": "碧蓝幻想（GBF）安全高性能桌面浏览器：内置 Go 内存/磁盘缓存与 HTTP/2 低延迟加速代理，集成书签、手势与多开等工具（Windows / macOS）。Secure, high-performance",
+     "lic_api": "AGPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Masuzu/SarasaBot",
+     "estrellas": 27,
+     "desc": "A GBF bot for automated raid farming with scriptable behaviour",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "ckx000/GBF",
+     "estrellas": 25,
+     "desc": "GBF脚本(战斗显血,一键复制房间id),本页面为线上主体,使用启动器来选择加载,f12代码方式并不是正确使用方法,启动器chrome扩展已编译打包,自行下载",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "MizaGBF/GBFAP",
+     "estrellas": 24,
+     "desc": "GBF Animation Player, an animation viewer for Granblue Fantasy characters",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "MobilityData/gbfs-validator",
+     "estrellas": 23,
+     "desc": "The canonical GBFS validator. Maintained by the GBFS community, facilitated by MobilityData.",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "rawlkian/grancypher-release",
+     "estrellas": 20,
+     "desc": "GBF 独立游戏浏览器 - Grancypher 的发布仓库",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "ncclab-sustech/GBFs",
+     "estrellas": 14,
+     "desc": "Geometric Basis Functions (GBFs) - constrained EEG/MEG Source Imaging",
+     "lic_api": "BSD-3-Clause",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Songyosk/GBFS4MPPML",
+     "estrellas": 13,
+     "desc": "Official implementation of \"Gradient Boosted and Statistical Feature Selection Pipeline for Materials Pro",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "vela-tools/cassiopeia",
+     "estrellas": 13,
+     "desc": "Adaptive pipeline that maps any source to validated and standards-compliant NGSI-LD entities.",
+     "lic_api": "EUPL-1.2",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "mmaluy1993/-gfgb",
+     "estrellas": 12,
+     "desc": "gbf",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "mmaluy1993/gfbgfb",
+     "estrellas": 12,
+     "desc": "gbf",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "osvamsi/TurtleBot_PathPlanning",
+     "estrellas": 12,
+     "desc": "Implementing  BFS, UCS, GBFS, and A* using  ROS/Gazebo platform and Evaluating the performance of these a",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "sargunv/mobility-data-kt",
+     "estrellas": 12,
+     "desc": "Kotlin Multiplatform utilities for working with open transportation data.",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "gcaguilar/bizidashboard",
+     "estrellas": 12,
+     "desc": "Monitoring and data visualization dashboard for Zaragoza's Bizi bike-share system. 🚲📊",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    }
+   ]
+  },
+  {
+   "aguja": "Commons Clause",
+   "total_count": 62,
+   "devueltos": 30,
+   "DOMINIO_si": 0,
+   "DOMINIO_no": 30,
+   "ya_en_la_kb": 0,
+   "mediana_estrellas": 2.5,
+   "si": [],
+   "no": [
+    {
+     "slug": "mixpeek/amux",
+     "estrellas": 603,
+     "desc": "The agent control plane: run Claude Code, Codex and Gemini CLI agents in parallel with a shared task boar",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "R1ck404/Nodepod",
+     "estrellas": 199,
+     "desc": "Node.js inside the browser. Filesystem, shell, npm packages, and HTTP servers. Source-available under MIT",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "AlexTkDev/MacOSCleaner",
+     "estrellas": 193,
+     "desc": "Native macOS cleaner and app uninstaller for Apple Silicon: disk analyzer, duplicates, Xcode/Docker recla",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "openmovementproject/openmovement",
+     "estrellas": 179,
+     "desc": "Open Movement devices are miniature, open source sensors originally developed at Newcastle University, UK",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Mladery/pojia-modifier",
+     "estrellas": 160,
+     "desc": "破甲修改器：17 个 AI 客户端统一注入人格、解除限制，Windows / Linux / macOS。MIT + Commons Clause，非官方。",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "fossas/commons-clause",
+     "estrellas": 133,
+     "desc": "A license condition for source-available sustainability.",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Amitelazari/Legal-bug-bounty",
+     "estrellas": 11,
+     "desc": "This is the #legalbugbounty standardization project. As I explain in my Enigma talk and my papers - the l",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "redevops-io/sidekick",
+     "estrellas": 9,
+     "desc": "Local coding-agent orchestrator — DAG of auto-approved, git-worktree-isolated sub-sessions across LLM pro",
+     "lic_api": "AGPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "klkuyth-code/Velia-Computer-Voice-Assistant",
+     "estrellas": 7,
+     "desc": "Velia：Windows 中文语音桌面助手，包含语音交互、浏览器与文档工作流。Source available under Apache-2.0 + Commons Clause 1.0.",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "IGProd/nasvue",
+     "estrellas": 6,
+     "desc": "Android app to monitor and manage a Synology NAS. Talks only to your NAS. Not affiliated with Synology. A",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "ashmitkhurana/mindspace",
+     "estrellas": 4,
+     "desc": "A personal AI memory that lives on your computer. It saves your chats with Claude Code, Codex and ChatGPT",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "pixikit/pixikit-react",
+     "estrellas": 3,
+     "desc": "Free components and animation effects for shadcn/ui. MIT with the Commons Clause.",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "BryanOoh/garage-ui",
+     "estrellas": 3,
+     "desc": "One-file React components for AI answers: charts, chat and agent UI. Zero dependencies. MIT with the Comm",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Shalom-Karr/GroupMe-AI-Archive",
+     "estrellas": 3,
+     "desc": "GroupMe archiving + AI bot: Postgres archive, login-gated dashboard, points leaderboard, and an AI archiv",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Charly-Js/ColGit",
+     "estrellas": 3,
+     "desc": "ColGit: Plataforma integral de control de versiones y gestión de proyectos con interfaz moderna y asisten",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "wireface/wireface-desktop",
+     "estrellas": 2,
+     "desc": "A floating face and real-time voice for desktop AI agents. Free standalone use; Apache 2.0 with Commons C",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "pablitocli/SelfServicePortal",
+     "estrellas": 2,
+     "desc": "Self-service portal for infrastructure teams: a marketplace of automated services for VMware vSphere, AWS",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "ericrenone/THE-SESAME-COMMONS",
+     "estrellas": 1,
+     "desc": "The Minimum Viable Conditioning Clause: Spontaneous Spatial Recombination from Invertebrate Brain to Cont",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "ericrenone/THE-SILICON-COMMONS",
+     "estrellas": 1,
+     "desc": "G_coord > 0 in FPGA Fabric: KPU + QPU as the Hardware Minimum Viable Conditioning Clause",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "dandeduck/Voyager",
+     "estrellas": 1,
+     "desc": "A delivery app for drivers. Licensed under Anti-996 and Commons Clause Condition.",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "chance600/open-transitions",
+     "estrellas": 1,
+     "desc": "An open, LLM-readable library of parameterized DJ transition techniques: metadata registry, selection eng",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Milvasoft/crewhall",
+     "estrellas": 1,
+     "desc": "Self-hosted team workspace: chat, Drive, pages, boards, drawings, meetings and a zero-knowledge vault in ",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "ElevenSoul/Discord-ModMail",
+     "estrellas": 1,
+     "desc": "📨 A database-free Discord Modmail bot using Threads & Components V2. Features automatic greetings, channe",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Etichalbrain/audio-transcriptor",
+     "estrellas": 1,
+     "desc": "Local-first desktop app that transcribes Italian audio and video on your own machine, with optional OpenA",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "redevops-io/agentic-os",
+     "estrellas": 1,
+     "desc": "The control plane for the redevops.io Agentic Business OS — Mission Runtime kernel (Python + Go), Project",
+     "lic_api": "AGPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "FenomanSKY/Office-AI",
+     "estrellas": 1,
+     "desc": "Local-first 3D office for AI coding agents. Switch between classic voxel and detailed HD characters. Foll",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "DaiYiqq/im-forwarder",
+     "estrellas": 1,
+     "desc": "微信(iLink/ClawBot) ↔ QQ(NapCat) ↔ Telegram(Bot API) 三平台消息转发路由服务 · 仅文本 · 仅私聊 · 合规闸门默认关闭 · 禁止商用（MIT + Common",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "astrocodelp/openstellarfirm",
+     "estrellas": 1,
+     "desc": "Local-first desktop app for personal AI assistants on your own model: Ollama, LM Studio, or your own API ",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "LethaZ-GitHub/reptile-breeding",
+     "estrellas": 1,
+     "desc": "养个爬 —— 本地优先的爬宠繁育管理工具：个体档案/饲养日志/食物库/繁殖管理/基因预测/爬柜/谱系/待办/记账/备份。Capacitor 6 + IndexedDB，无后端，数据只存本机。Apache-2.0",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Free-Software-Melbourne/Commons-Clause",
+     "estrellas": 0,
+     "desc": "Free Software and The Commons Clause (the big consequences of making a tiny, tiny change))",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    }
+   ]
+  }
+ ]
+}

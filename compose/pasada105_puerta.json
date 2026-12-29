@@ -1,0 +1,25 @@
+{
+ "fallos": [],
+ "avisos": [
+  "agents/top.md:7348 cabecera huerfana: | repo | [`sepehr071/snapptrip-mcp`](https://github.com/sepehr071/snap",
+  "agents/trending.md:3849 cabecera huerfana: | Licencia | **ninguna** (0 de 551, matriz de 16 nombres) | **MIT** |",
+  "verticals/solutions.md:1806 cabecera huerfana: | Licencia | **EUPL** (iSupport y su capa e-CODEX) | Copyleft europeo;",
+  "verticals/solutions.md:4177 cabecera huerfana: | repo | [Qloapps/QloApps](https://github.com/Qloapps/QloApps) |",
+  "intel/trends.md:4250 cabecera huerfana: | Licencia | **ninguna** | **MIT** |"
+ ],
+ "slugs_nuevos": [
+  "1012ayush/hospitality-cms",
+  "EBOLABOY/flight-scout-mcp",
+  "ForrestNight17/omnihost-pms",
+  "Lahdhirim/GENAI-travel-agent-gradio",
+  "MissiaL/travel-search-ru-mcp",
+  "alivnavc/Gen-AI-Travel-Agent",
+  "apljacob/travel-agent",
+  "arjunprabhulal/adk-python-mcp-client",
+  "bis-med-it/pysdmx",
+  "cotletdev/omio-api-mcp-server",
+  "n0c0nt3xt/open-hotel",
+  "rigelito/Channel-manager",
+  "salaamalykum/Chinese-Muslim-Travel"
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "union_auditada": [
+  {
+   "slug": "Mrwwwwwwww/PetWaymark",
+   "bytes_hoy": 11358,
+   "huella_hoy": "cfc7749b96f6",
+   "ruta": "main/LICENSE",
+   "familia": "Apache-2.0",
+   "clase": "CONCEDE",
+   "bytes_publicados_en_la_fila": 356,
+   "primeras": "Apache License                            Version 2.0, January 2004                       "
+  },
+  {
+   "slug": "RReinosa/parte-viajeros-ministerio-del-interior",
+   "bytes_hoy": 1070,
+   "huella_hoy": "21e72a1444df",
+   "ruta": "main/LICENSE",
+   "familia": "MIT",
+   "clase": "CONCEDE",
+   "bytes_publicados_en_la_fila": 142,
+   "primeras": "MIT License  Copyright (c) 2025 Raúl Reinosa  Permission is hereby granted, free of charge"
+  },
+  {
+   "slug": "bis-med-it/pysdmx",
+   "bytes_hoy": 649,
+   "huella_hoy": "dd74cd0cfb6f",
+   "ruta": "main/LICENSE",
+   "familia": "Apache-2.0",
+   "clase": "🔴 SIN PARRAFO QUE CONCEDA",
+   "bytes_publicados_en_la_fila": 648,
+   "primeras": "Copyright (c) 2023, Bank for International Settlements     The `pysdmx` python library is "
+  },
+  {
+   "slug": "ghosthack/turismo",
+   "bytes_hoy": 588,
+   "huella_hoy": "d62d89bd518a",
+   "ruta": "master/LICENSE.txt",
+   "familia": "Apache-2.0",
+   "clase": "CONCEDE",
+   "bytes_publicados_en_la_fila": 588,
+   "primeras": "Copyright 2010 Adrian Fernandez     Licensed under the Apache License, Version 2.0 (the \"L"
+  },
+  {
+   "slug": "microsoft/playwright",
+   "bytes_hoy": 11399,
+   "huella_hoy": "7fab1461b419",
+   "ruta": "main/LICENSE",
+   "familia": "Apache-2.0",
+   "clase": "CONCEDE",
+   "bytes_publicados_en_la_fila": 254,
+   "primeras": "Apache License                            Version 2.0, January 2004                       "
+  },
+  {
+   "slug": "muneeb-io/skycargo-oss",
+   "bytes_hoy": 1338,
+   "huella_hoy": "6412bc24728d",
+   "ruta": "main/LICENSE",
+   "familia": "MIT",
+   "clase": "CONCEDE",
+   "bytes_publicados_en_la_fila": 254,
+   "primeras": "MIT License  Copyright (c) 2026 SkyCargo OSS contributors  Permission is hereby granted, f"
+  },
+  {
+   "slug": "salaamalykum/Chinese-Muslim-Travel",
+   "bytes_hoy": 45,
+   "huella_hoy": "3c55a9a28a9f",
+   "ruta": "main/LICENSE",
+   "familia": "MIT",
+   "clase": "🔴 SIN PARRAFO QUE CONCEDA",
+   "bytes_publicados_en_la_fila": 45,
+   "primeras": "MIT License  Copyright (c) 2026 Salaamalykum"
+  }
+ ],
+ "clases": {
+  "CONCEDE": 5,
+  "🔴 SIN PARRAFO QUE CONCEDA": 2
+ },
+ "vacias": [
+  {
+   "slug": "bis-med-it/pysdmx",
+   "bytes_hoy": 649,
+   "huella_hoy": "dd74cd0cfb6f",
+   "ruta": "main/LICENSE",
+   "familia": "Apache-2.0",
+   "clase": "🔴 SIN PARRAFO QUE CONCEDA",
+   "bytes_publicados_en_la_fila": 648,
+   "primeras": "Copyright (c) 2023, Bank for International Settlements     The `pysdmx` python library is "
+  },
+  {
+   "slug": "salaamalykum/Chinese-Muslim-Travel",
+   "bytes_hoy": 45,
+   "huella_hoy": "3c55a9a28a9f",
+   "ruta": "main/LICENSE",
+   "familia": "MIT",
+   "clase": "🔴 SIN PARRAFO QUE CONCEDA",
+   "bytes_publicados_en_la_fila": 45,
+   "primeras": "MIT License  Copyright (c) 2026 Salaamalykum"
+  }
+ ],
+ "n_ficheros_ligados": 414,
+ "105-P2a_CIERRE": {
+  "bar": "<= 0.043",
+  "medido": 0.0048,
+  "estado": "ACIERTO"
+ },
+ "105-P2b_CIERRE": {
+  "bar": "< 1.00",
+  "precision": 0.2857,
+  "estado": "FALLO (obligacion 92: mecanismo distinto del nombrado)",
+  "punteros": 0
+ }
+}

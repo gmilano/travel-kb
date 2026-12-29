@@ -1,0 +1,93 @@
+{
+ "unidad": {
+  "filas_permisivas": 1039,
+  "ficheros_distintos": 375,
+  "filas_marcadas": 7,
+  "ficheros_marcados": 5,
+  "proporcion_filas": 0.0067,
+  "proporcion_ficheros": 0.0133
+ },
+ "105-P2b": {
+  "bar": "< 1.00",
+  "medido": 0.4,
+  "estado": "ACIERTO",
+  "clases": {
+   "SIN_PARRAFO_OPERATIVO": 2,
+   "CONCEDE": 3
+  },
+  "auditados": 5,
+  "sin_slug": 0
+ },
+ "detalle": [
+  {
+   "huella_publicada": "3c55a9a28a9f",
+   "bytes_publicados": 45,
+   "slug": "salaamalykum/Chinese-Muslim-Travel",
+   "filas": 1,
+   "familia_publicada": "MIT",
+   "huella_hoy": "3c55a9a28a9f",
+   "bytes_hoy": 45,
+   "ruta_hoy": "main/LICENSE",
+   "concesion_hoy": "MIT",
+   "REPRODUCE": true,
+   "clase": "SIN_PARRAFO_OPERATIVO",
+   "primeras": "MIT License  Copyright (c) 2026 Salaamalykum"
+  },
+  {
+   "huella_publicada": "21e72a1444df",
+   "bytes_publicados": 142,
+   "slug": "RReinosa/parte-viajeros-ministerio-del-interior",
+   "filas": 2,
+   "familia_publicada": "MIT",
+   "huella_hoy": "21e72a1444df",
+   "bytes_hoy": 1070,
+   "ruta_hoy": "main/LICENSE",
+   "concesion_hoy": "MIT",
+   "REPRODUCE": true,
+   "clase": "CONCEDE",
+   "primeras": "MIT License  Copyright (c) 2025 Raúl Reinosa  Permission is hereby granted, free of charge, to "
+  },
+  {
+   "huella_publicada": "82d976a4ba54",
+   "bytes_publicados": 254,
+   "slug": "muneeb-io/skycargo-oss",
+   "filas": 2,
+   "familia_publicada": "MIT",
+   "huella_hoy": "6412bc24728d",
+   "bytes_hoy": 1338,
+   "ruta_hoy": "main/LICENSE",
+   "concesion_hoy": "MIT",
+   "REPRODUCE": false,
+   "clase": "CONCEDE",
+   "primeras": "MIT License  Copyright (c) 2026 SkyCargo OSS contributors  Permission is hereby granted, free o"
+  },
+  {
+   "huella_publicada": "d62d89bd518a",
+   "bytes_publicados": 588,
+   "slug": "ghosthack/turismo",
+   "filas": 1,
+   "familia_publicada": "Apache-2.0",
+   "huella_hoy": "d62d89bd518a",
+   "bytes_hoy": 588,
+   "ruta_hoy": "master/LICENSE.txt",
+   "concesion_hoy": "Apache-2.0",
+   "REPRODUCE": true,
+   "clase": "CONCEDE",
+   "primeras": "Copyright 2010 Adrian Fernandez     Licensed under the Apache License, Version 2.0 (the \"Licens"
+  },
+  {
+   "huella_publicada": "4924456fe245",
+   "bytes_publicados": 648,
+   "slug": "bis-med-it/pysdmx",
+   "filas": 1,
+   "familia_publicada": "Apache-2.0",
+   "huella_hoy": "dd74cd0cfb6f",
+   "bytes_hoy": 649,
+   "ruta_hoy": "main/LICENSE",
+   "concesion_hoy": "Apache-2.0",
+   "REPRODUCE": false,
+   "clase": "SIN_PARRAFO_OPERATIVO",
+   "primeras": "Copyright (c) 2023, Bank for International Settlements     The `pysdmx` python library is licen"
+  }
+ ]
+}

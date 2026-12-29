@@ -1,0 +1,911 @@
+{
+ "105-P4a": {
+  "bar": "0",
+  "medido": 0,
+  "estado": "ACIERTO",
+  "nota": "las 4 consultas REGIONALES no devolvieron NI UN repositorio: solo prensa sectorial. Cero por CONSTRUCCION del canal, declarado."
+ },
+ "105-P4b": {
+  "bar": "0",
+  "medido": 0,
+  "nuevos": [],
+  "estado": "ACIERTO",
+  "candidatos_evaluados": 12
+ },
+ "105-P4c": {
+  "bar": ">= 11",
+  "medido": 86,
+  "estado": "ACIERTO",
+  "por_aguja": {
+   "hotel channel manager": {
+    "total_count": 80,
+    "devueltos": 30,
+    "nuevos": 26
+   },
+   "revenue management hotel airline": {
+    "total_count": 14,
+    "devueltos": 14,
+    "nuevos": 12
+   },
+   "tour operator booking engine": {
+    "total_count": 56,
+    "devueltos": 30,
+    "nuevos": 26
+   },
+   "flight search agent MCP": {
+    "total_count": 72,
+    "devueltos": 30,
+    "nuevos": 22
+   }
+  },
+  "detalle": {
+   "ManojKumarPatnaik/Major-project-list": {
+    "slug": "ManojKumarPatnaik/Major-project-list",
+    "stars": 272,
+    "pushed": "2025-07-29",
+    "desc": "A list of practical projects that anyone can solve in any programming language (See solutions). These projects are divided into multiple cat",
+    "lic_api": "MIT",
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "SwedbankAB/Swedbank": {
+    "slug": "SwedbankAB/Swedbank",
+    "stars": 20,
+    "pushed": "2022-07-09",
+    "desc": "employee benefits swedbank The bank does not apply a variable remuneration system with discretionary pension benefits. Bank officials can bo",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "rigelito/Channel-manager": {
+    "slug": "rigelito/Channel-manager",
+    "stars": 3,
+    "pushed": "2024-12-01",
+    "desc": "Simple hotel channel manager with expedia,booking, airbnb API",
+    "lic_api": "GPL-3.0",
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "v-vigraman/hotel_channel_manager": {
+    "slug": "v-vigraman/hotel_channel_manager",
+    "stars": 3,
+    "pushed": "2019-05-18",
+    "desc": "",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "ssrm9055/B2B-Travel-Portal-Software-": {
+    "slug": "ssrm9055/B2B-Travel-Portal-Software-",
+    "stars": 3,
+    "pushed": "2022-02-28",
+    "desc": "B2B Travel Portal Software - Start Your Profitable Business Today With Travelopro B2B Travel Portal Our comprehensive B2B Travel Portal Soft",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "mhnramesh/mhngroups": {
+    "slug": "mhnramesh/mhngroups",
+    "stars": 3,
+    "pushed": "2016-01-23",
+    "desc": "HN GROUPS are basically from Bangalore and operating all the construction related project works all over in India on turnkey basis since 199",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "n0c0nt3xt/open-hotel": {
+    "slug": "n0c0nt3xt/open-hotel",
+    "stars": 2,
+    "pushed": "2021-08-30",
+    "desc": "Open Source Hotel Channel Manager.",
+    "lic_api": "MIT",
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "ForrestNight17/omnihost-pms": {
+    "slug": "ForrestNight17/omnihost-pms",
+    "stars": 2,
+    "pushed": "2026-11-19",
+    "desc": "Zero-dependency Node.js Hotel PMS + Channel Manager. Turkish market compliant (KDV, Konaklama Vergisi, KBS, e-Fatura, TCMB).",
+    "lic_api": "MIT",
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "1012ayush/hospitality-cms": {
+    "slug": "1012ayush/hospitality-cms",
+    "stars": 2,
+    "pushed": "2026-10-11",
+    "desc": "A scalable, event-driven Hotel Channel Manager backend built with Node.js, serverless PostgreSQL, Upstash Redis, and Apache Kafka.",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "Rashinu/hotel_channel_manager": {
+    "slug": "Rashinu/hotel_channel_manager",
+    "stars": 1,
+    "pushed": "2026-07-07",
+    "desc": "Automates hotel reservation intake by parsing booking emails and PDF vouchers into a unified .NET pipeline",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "ODcoder23/hotel-pms-channel-manager": {
+    "slug": "ODcoder23/hotel-pms-channel-manager",
+    "stars": 1,
+    "pushed": "2026-09-03",
+    "desc": "Mehmonxona PMS + Channel Manager: Node/Express, TypeScript, Prisma, PostgreSQL, React. Bron, to'lov, audit va 6 ta OTA konnektori (mock)",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": [
+     "channel-manager",
+     "express",
+     "hotel-management",
+     "nodejs",
+     "pms",
+     "postgresql"
+    ]
+   },
+   "api-evangelist/ezee": {
+    "slug": "api-evangelist/ezee",
+    "stars": 1,
+    "pushed": "2026-10-30",
+    "desc": "eZee Technosys — independent third-party profile of a public API surface, by API Evangelist. eZee Technosys is a hospitality technology comp",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": [
+     "apis-json",
+     "channel-manager",
+     "hospitality",
+     "hotel",
+     "pms",
+     "reservations"
+    ]
+   },
+   "jack0kk/Hotel-Rservation-System-": {
+    "slug": "jack0kk/Hotel-Rservation-System-",
+    "stars": 1,
+    "pushed": "2022-06-06",
+    "desc": "Hotel Reservation System Hotel Reservation System is an online booking engine that allows guests to make secure online reservations through ",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "ishandutta2007/Awesome-Hotel-Channel-Manager": {
+    "slug": "ishandutta2007/Awesome-Hotel-Channel-Manager",
+    "stars": 0,
+    "pushed": "2026-08-03",
+    "desc": "Top Hotel Channel Manager",
+    "lic_api": "MIT",
+    "aguja": "hotel channel manager",
+    "topics": [
+     "applied-ai",
+     "awesome-list",
+     "curated-list"
+    ]
+   },
+   "renusri-work/hotel-cm": {
+    "slug": "renusri-work/hotel-cm",
+    "stars": 0,
+    "pushed": "2026-10-28",
+    "desc": "channel manager",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "arabiabeds/channel-manager": {
+    "slug": "arabiabeds/channel-manager",
+    "stars": 0,
+    "pushed": "2026-12-17",
+    "desc": "abeds channel manager: connects hotel PMS systems to our sales channels (rates, availability, reservations). The foundation of our own hotel",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "rklogical/woodsvilla-channel-manager": {
+    "slug": "rklogical/woodsvilla-channel-manager",
+    "stars": 0,
+    "pushed": "2026-06-26",
+    "desc": "Hotel Channel Manager for Woodsvilla Residency Ranikhet",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "Alibawla8396/Hotel-channel-manager": {
+    "slug": "Alibawla8396/Hotel-channel-manager",
+    "stars": 0,
+    "pushed": "2026-08-19",
+    "desc": "",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "Shubhamdataman/Channel-Manager": {
+    "slug": "Shubhamdataman/Channel-Manager",
+    "stars": 0,
+    "pushed": "2026-05-16",
+    "desc": "Hotel Booking Management Application created using react and springBoot",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "vedantgupta12/Hotel-Channel-Manager": {
+    "slug": "vedantgupta12/Hotel-Channel-Manager",
+    "stars": 0,
+    "pushed": "2025-06-27",
+    "desc": "",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "almaeegahin-crypto/hotel-channel-manager": {
+    "slug": "almaeegahin-crypto/hotel-channel-manager",
+    "stars": 0,
+    "pushed": "2026-03-10",
+    "desc": "",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "Ritikagouda/hotel-channel-manager": {
+    "slug": "Ritikagouda/hotel-channel-manager",
+    "stars": 0,
+    "pushed": "2025-03-19",
+    "desc": "",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "kvk17112005/hotel-channel-manager-": {
+    "slug": "kvk17112005/hotel-channel-manager-",
+    "stars": 0,
+    "pushed": "2026-11-14",
+    "desc": "",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "anirudhatalmale6-alt/meridian-channel-manager-demo": {
+    "slug": "anirudhatalmale6-alt/meridian-channel-manager-demo",
+    "stars": 0,
+    "pushed": "2026-09-25",
+    "desc": "Hotel channel manager + PMS UI demo",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "TravishJones/Hotel-Channel-Manager-Software": {
+    "slug": "TravishJones/Hotel-Channel-Manager-Software",
+    "stars": 0,
+    "pushed": "2022-05-27",
+    "desc": "",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "shristisingh1212/hotel-management-channel-manager": {
+    "slug": "shristisingh1212/hotel-management-channel-manager",
+    "stars": 0,
+    "pushed": "2026-07-03",
+    "desc": "",
+    "lic_api": null,
+    "aguja": "hotel channel manager",
+    "topics": []
+   },
+   "nickb4924/Galileo-Flight-Reservation-System": {
+    "slug": "nickb4924/Galileo-Flight-Reservation-System",
+    "stars": 2,
+    "pushed": "2021-12-03",
+    "desc": "BookingXML is a leading web development company offering the Global Distribution Systems (GDS) and the Integrate Galileo GDS API to a flight",
+    "lic_api": null,
+    "aguja": "revenue management hotel airline",
+    "topics": []
+   },
+   "nickb4924/Flight-Ticketing-System": {
+    "slug": "nickb4924/Flight-Ticketing-System",
+    "stars": 1,
+    "pushed": "2021-11-29",
+    "desc": "BookingXML provides the Flight Ticketing System used for airline merchandising, bookings, and distribution. Our Flight Ticketing System is a",
+    "lic_api": null,
+    "aguja": "revenue management hotel airline",
+    "topics": []
+   },
+   "jack0kk/Travel-GDS": {
+    "slug": "jack0kk/Travel-GDS",
+    "stars": 1,
+    "pushed": "2022-08-10",
+    "desc": "What is a Global Distribution System? GDS stands for the Global Distribution System. It is a huge computer network that passes inventory and",
+    "lic_api": null,
+    "aguja": "revenue management hotel airline",
+    "topics": []
+   },
+   "kcharles0126/-Universal-API": {
+    "slug": "kcharles0126/-Universal-API",
+    "stars": 1,
+    "pushed": "2021-04-19",
+    "desc": "TripFro is one of the best travel API providers, ensuring that you have the best airline, hotel, bus, or car hire deals from anywhere in the",
+    "lic_api": null,
+    "aguja": "revenue management hotel airline",
+    "topics": []
+   },
+   "jack0kk/Online-Ticket-Reservation-System-": {
+    "slug": "jack0kk/Online-Ticket-Reservation-System-",
+    "stars": 1,
+    "pushed": "2022-06-08",
+    "desc": "What is the Online Ticket Reservation System? Online Ticket Reservation System is the ticket booking system that has all types of ticket boo",
+    "lic_api": null,
+    "aguja": "revenue management hotel airline",
+    "topics": []
+   },
+   "shreenidhi-dharwad12/monetize360-dynamic-pricing-engine": {
+    "slug": "shreenidhi-dharwad12/monetize360-dynamic-pricing-engine",
+    "stars": 0,
+    "pushed": "2026-10-11",
+    "desc": "Monetize360 is a full-stack dynamic pricing platform for hotels, car rentals, airlines, and travel services, enabling intelligent price opti",
+    "lic_api": null,
+    "aguja": "revenue management hotel airline",
+    "topics": []
+   },
+   "nickb4924/Airline-API": {
+    "slug": "nickb4924/Airline-API",
+    "stars": 0,
+    "pushed": "2021-11-23",
+    "desc": "BookingXML is a leading Airline API provider that offers the best Airline API Integration Solution for Travel Agents, and Travel Companies a",
+    "lic_api": null,
+    "aguja": "revenue management hotel airline",
+    "topics": []
+   },
+   "jack0kk/GDS-Flight-Booking-System": {
+    "slug": "jack0kk/GDS-Flight-Booking-System",
+    "stars": 0,
+    "pushed": "2022-08-05",
+    "desc": "GDS Flight Booking System A Global Distribution System is a worldwide reservation system that acts as a race between travel bookers and supp",
+    "lic_api": null,
+    "aguja": "revenue management hotel airline",
+    "topics": []
+   },
+   "ssrm9055/Booking-Engine-For-Travel-Agency-": {
+    "slug": "ssrm9055/Booking-Engine-For-Travel-Agency-",
+    "stars": 0,
+    "pushed": "2022-02-26",
+    "desc": "Booking Engine for Travel Agencies - End To End Solution for All Your Travel Needs Convert your website traffic into confirmed, commission-f",
+    "lic_api": null,
+    "aguja": "revenue management hotel airline",
+    "topics": []
+   },
+   "nickb4924/Amadeus-API-Integration": {
+    "slug": "nickb4924/Amadeus-API-Integration",
+    "stars": 0,
+    "pushed": "2021-11-11",
+    "desc": "BookingXML is a leading travel technology company that specializes in Amadeus consulting, development, and integration for B2B and B2C trave",
+    "lic_api": null,
+    "aguja": "revenue management hotel airline",
+    "topics": []
+   },
+   "vietrantour/AboutUs": {
+    "slug": "vietrantour/AboutUs",
+    "stars": 0,
+    "pushed": "2013-04-20",
+    "desc": "Company information:   Vietran tour is a registered Vietnamese company affiliated to the Vietnam Tourism Association (VITA). We are a privat",
+    "lic_api": null,
+    "aguja": "revenue management hotel airline",
+    "topics": []
+   },
+   "jack0kk/Travel-Booking-And-Reservation-System": {
+    "slug": "jack0kk/Travel-Booking-And-Reservation-System",
+    "stars": 0,
+    "pushed": "2022-08-23",
+    "desc": "Travel Booking and Reservation System An online booking and reservation system, is basically a type of program that allows you to manage imp",
+    "lic_api": null,
+    "aguja": "revenue management hotel airline",
+    "topics": []
+   },
+   "nickb4924/White-Label-Solutions": {
+    "slug": "nickb4924/White-Label-Solutions",
+    "stars": 4,
+    "pushed": "2021-11-08",
+    "desc": "BookingXML offers the best white label hotel booking platform, white label flight search engine, and white label hotel, B2C White Label Trav",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "ssrm9055/Online-Reservation-System-": {
+    "slug": "ssrm9055/Online-Reservation-System-",
+    "stars": 3,
+    "pushed": "2022-01-21",
+    "desc": "Online Reservation System - Manage All Your Reservations in One Place  With greater ease and access, online booking engines will help the tr",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "jack0kk/Airline-Ticketing-System": {
+    "slug": "jack0kk/Airline-Ticketing-System",
+    "stars": 3,
+    "pushed": "2022-06-04",
+    "desc": "Airline Ticketing System - One Stop Solution For Travel Needs Being a prominent airline reservation software development company, we are wor",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "jack0kk/B2B-Booking-Engine-": {
+    "slug": "jack0kk/B2B-Booking-Engine-",
+    "stars": 2,
+    "pushed": "2022-07-20",
+    "desc": "What is our B2B Booking Platform? It’s the ideal online booking platform for all modern travel companies, flexible and modular management so",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "jack0kk/Online-Flight-Reservation-System": {
+    "slug": "jack0kk/Online-Flight-Reservation-System",
+    "stars": 2,
+    "pushed": "2022-06-09",
+    "desc": "Online Flight Reservation System - Airline reservation system that supports GDS based, web, and agent sales. BookingXML is an online flight ",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "ssrm9055/White-Label-API-Integration-Company-Custom-API-Integration-": {
+    "slug": "ssrm9055/White-Label-API-Integration-Company-Custom-API-Integration-",
+    "stars": 2,
+    "pushed": "2022-03-30",
+    "desc": "Why is it important for travel startup companies to have White Label API Integration? White Label is essential for travel companies that req",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "ssrm9055/Tour-Booking-Software-": {
+    "slug": "ssrm9055/Tour-Booking-Software-",
+    "stars": 1,
+    "pushed": "2022-03-04",
+    "desc": "Tour Booking Software - Give Your Tour & Activity Business The Best Online Booking Software Travelopro Tour Booking Software System enables ",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "Trawextek/Online-Reservation-Software": {
+    "slug": "Trawextek/Online-Reservation-Software",
+    "stars": 1,
+    "pushed": "2015-04-27",
+    "desc": "Online Reservation Software for is our latest project which is a complete travel booking package inclusive of all booking engines, payment g",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "nickb4924/Web-Booking-System": {
+    "slug": "nickb4924/Web-Booking-System",
+    "stars": 1,
+    "pushed": "2022-01-13",
+    "desc": "BookingXML provides an easy-to-use booking system designed to move guests effortlessly through the booking process. An easy-to-use web-based",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "ssrm9055/Travel-Booking-Website-": {
+    "slug": "ssrm9055/Travel-Booking-Website-",
+    "stars": 1,
+    "pushed": "2022-03-01",
+    "desc": "Travel Booking Website - Get Ready To Empower Your Travel Booking Website Travelopro is a web-based Travel Booking Software that helps trave",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "nickb4924/Amadeus-API": {
+    "slug": "nickb4924/Amadeus-API",
+    "stars": 1,
+    "pushed": "2021-12-29",
+    "desc": "BookingXML is a leading travel portal development company providing Amadeus Software, Amadeus GDS integration services in the b2b travel por",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "Joeyraj7/B2B-Booking-Engine": {
+    "slug": "Joeyraj7/B2B-Booking-Engine",
+    "stars": 0,
+    "pushed": "2022-10-03",
+    "desc": "Groupy provides B2B Booking Engine, B2B Travel Portal, and B2B Travel Technology to travel agents, tour operators, and travel companies worl",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "Joeyraj7/B2B-Booking-Engine-": {
+    "slug": "Joeyraj7/B2B-Booking-Engine-",
+    "stars": 0,
+    "pushed": "2022-10-15",
+    "desc": "Groupy provides B2B Booking Engine, B2B Travel Portal, and B2B Travel Technology to travel agents, tour operators, and travel companies worl",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "travelcarmatech/Travel-Technology-Company": {
+    "slug": "travelcarmatech/Travel-Technology-Company",
+    "stars": 0,
+    "pushed": "2016-07-29",
+    "desc": "Complete Online Travel Booking Solutions for Travel Agencies, Tour Operators, Wholesalers, Bus and Rental Car Operators. Includes B2C/B2B Bo",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "Genxesolutions/travel-technology": {
+    "slug": "Genxesolutions/travel-technology",
+    "stars": 0,
+    "pushed": "2019-07-24",
+    "desc": "Travel Technology Company for OTA's, Travel Agencies, Tour Operators and Travel Agents. Offers Services hotel booking engine, flight booking",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "jack0kk/Airline-Internet-Booking-Engine-": {
+    "slug": "jack0kk/Airline-Internet-Booking-Engine-",
+    "stars": 0,
+    "pushed": "2022-08-25",
+    "desc": "Why does your travel business require Airline Internet Booking Engine? The airline reservation system is a web-based flight booking engine u",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "Joeyraj7/Flight-API-Solution": {
+    "slug": "Joeyraj7/Flight-API-Solution",
+    "stars": 0,
+    "pushed": "2022-09-13",
+    "desc": "FlightsLogic provides Flight API Solution, Online Booking Engine for Flights, Airline Booking Engine Software to travel agencies and tour op",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "CRMTravel821/B2B-Travel-Software": {
+    "slug": "CRMTravel821/B2B-Travel-Software",
+    "stars": 0,
+    "pushed": "2024-08-16",
+    "desc": "B2B Travel Software is a tool that helps travel agencies and tour operators manage bookings, reservations, payments, and relationships with ",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "jack0kk/Airline-Internet-Booking-Engine": {
+    "slug": "jack0kk/Airline-Internet-Booking-Engine",
+    "stars": 0,
+    "pushed": "2022-06-28",
+    "desc": "What is Airline Internet Booking Engine? The Airline Internet Booking Engine is a web-based flight booking engine used to make flight reserv",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "jack0kk/Travel-Agency-Booking-Software-": {
+    "slug": "jack0kk/Travel-Agency-Booking-Software-",
+    "stars": 0,
+    "pushed": "2022-07-26",
+    "desc": "What is Travel Agency Software? Travel agencies use travel agency applications to guide their services. These solutions secure front office ",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "jack0kk/Online-Booking-Tools-": {
+    "slug": "jack0kk/Online-Booking-Tools-",
+    "stars": 0,
+    "pushed": "2022-06-17",
+    "desc": "Why do you need Online Booking Tools for your Business? An Online Booking Tools is a vital tool for travel agents and companies. From bookin",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "KendrickAudace/ikana": {
+    "slug": "KendrickAudace/ikana",
+    "stars": 0,
+    "pushed": "2026-04-06",
+    "desc": "Booking Core is a Booking System based on Laravel, designed for a travel website, Marketplace, Travel Agency, Tour Operator, Room Bnb, Villa",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "ssrm9055/Flight-Booking-API-Cost-Flight-Booking-API-Provider": {
+    "slug": "ssrm9055/Flight-Booking-API-Cost-Flight-Booking-API-Provider",
+    "stars": 0,
+    "pushed": "2022-03-23",
+    "desc": "What is Flight Booking API? Flight Booking APIs are a collection of web services that allow you to access flight deals from various flight s",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "jack0kk/GDS-Flight-Booking-Sytsem-": {
+    "slug": "jack0kk/GDS-Flight-Booking-Sytsem-",
+    "stars": 0,
+    "pushed": "2022-06-16",
+    "desc": "What is GDS Flight Booking System? A GDS flight booking system is a computer reservation system that acts as a single interface for viewing ",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "ssrm9055/Cruise-Booking-System-": {
+    "slug": "ssrm9055/Cruise-Booking-System-",
+    "stars": 0,
+    "pushed": "2022-03-03",
+    "desc": "Cruise Booking Engine - One Stop Solution for Travel Needs The complete suite of Cruise Booking Engine by Travelorpo is designed to increase",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "ssrm9055/Flight-Booking-API-Cost-": {
+    "slug": "ssrm9055/Flight-Booking-API-Cost-",
+    "stars": 0,
+    "pushed": "2022-04-01",
+    "desc": "What is Flight Booking API? Flight Booking APIs are a collection of web services that allow you to access flight deals from various flight s",
+    "lic_api": null,
+    "aguja": "tour operator booking engine",
+    "topics": []
+   },
+   "arjunprabhulal/adk-python-mcp-client": {
+    "slug": "arjunprabhulal/adk-python-mcp-client",
+    "stars": 36,
+    "pushed": "2025-06-01",
+    "desc": "Demo of ADK (Agent Development Kit) as an MCP (Model Context Protocol) client for flight search capabilities.",
+    "lic_api": null,
+    "aguja": "flight search agent MCP",
+    "topics": [
+     "adk",
+     "adk-python",
+     "gemini2",
+     "genai",
+     "google-cloud",
+     "mcp-client"
+    ]
+   },
+   "cotletdev/omio-api-mcp-server": {
+    "slug": "cotletdev/omio-api-mcp-server",
+    "stars": 5,
+    "pushed": "2026-11-23",
+    "desc": "Connect Omio to ChatGPT, Claude, Cursor, Codex or any AI agent: train, bus and flight search, bookings, travellers. Omio API and MCP server,",
+    "lic_api": "NOASSERTION",
+    "aguja": "flight search agent MCP",
+    "topics": [
+     "ai-agent",
+     "api",
+     "bus-tickets",
+     "chatgpt",
+     "claude",
+     "claude-ai"
+    ]
+   },
+   "alivnavc/Gen-AI-Travel-Agent": {
+    "slug": "alivnavc/Gen-AI-Travel-Agent",
+    "stars": 4,
+    "pushed": "2025-09-01",
+    "desc": "Gen AI Travel Agent with Multi-MCP Integration: Real-time flight search, Airbnb booking, Google Maps navigation, and comprehensive travel pl",
+    "lic_api": "MIT",
+    "aguja": "flight search agent MCP",
+    "topics": []
+   },
+   "EBOLABOY/flight-scout-mcp": {
+    "slug": "EBOLABOY/flight-scout-mcp",
+    "stars": 3,
+    "pushed": "2026-12-25",
+    "desc": "Official MCP server config, CLI Agent Skill, and API examples for Flight Scout — real-time flight & hidden-city (skiplagging) search across ",
+    "lic_api": "MIT",
+    "aguja": "flight search agent MCP",
+    "topics": [
+     "ai-agents",
+     "claude",
+     "cursor",
+     "flights",
+     "hidden-city",
+     "mcp"
+    ]
+   },
+   "MissiaL/travel-search-ru-mcp": {
+    "slug": "MissiaL/travel-search-ru-mcp",
+    "stars": 2,
+    "pushed": "2026-11-29",
+    "desc": "Remote MCP for travel search in Claude, Codex, OpenClaw, Hermes, and other AI agents. Flights, package tours, hotels, and activities with cu",
+    "lic_api": "MIT",
+    "aguja": "flight search agent MCP",
+    "topics": [
+     "activities",
+     "ai-agents",
+     "aviasales",
+     "claude",
+     "codex",
+     "flights"
+    ]
+   },
+   "jkitchin/fairchem-mcp": {
+    "slug": "jkitchin/fairchem-mcp",
+    "stars": 2,
+    "pushed": "2026-10-27",
+    "desc": "Agent-steerable MCP server for FAIRChem/ASE: resident models, mid-flight steering, jedi code-awareness, NEB/phonons/minima-search",
+    "lic_api": null,
+    "aguja": "flight search agent MCP",
+    "topics": [
+     "agent-skills"
+    ]
+   },
+   "Lahdhirim/GENAI-travel-agent-gradio": {
+    "slug": "Lahdhirim/GENAI-travel-agent-gradio",
+    "stars": 2,
+    "pushed": "2026-03-10",
+    "desc": "A modular AI travel assistant powered by LLM tool-calling that can interact with both internal and external data sources. The project integr",
+    "lic_api": "MIT",
+    "aguja": "flight search agent MCP",
+    "topics": [
+     "agentic-ai",
+     "agents",
+     "aviation-data",
+     "chatbot",
+     "gpt-4",
+     "gradio"
+    ]
+   },
+   "sagar-kc7/Flight-Search-Agent": {
+    "slug": "sagar-kc7/Flight-Search-Agent",
+    "stars": 1,
+    "pushed": "2026-08-21",
+    "desc": "Agentic AI flight-deal finder built with LangGraph, searches real flight prices across two sources (SerpApi/Google Flights + FlightAPI.io) i",
+    "lic_api": null,
+    "aguja": "flight search agent MCP",
+    "topics": [
+     "ai-agent",
+     "groq",
+     "langgraph"
+    ]
+   },
+   "alivnavc/Fligh-Search-MCP-Server": {
+    "slug": "alivnavc/Fligh-Search-MCP-Server",
+    "stars": 1,
+    "pushed": "2025-09-01",
+    "desc": "Flight Search MCP Server - Real-time flight data via Model Context Protocol. Search flights, airports, and price trends using SerpAPI. Perfe",
+    "lic_api": "NOASSERTION",
+    "aguja": "flight search agent MCP",
+    "topics": []
+   },
+   "priyanshuchawda/flight-booking-ai-agent": {
+    "slug": "priyanshuchawda/flight-booking-ai-agent",
+    "stars": 1,
+    "pushed": "2025-12-14",
+    "desc": "AI-powered flight booking agent using Gemini, Playwright, and MCP for automated travel search and booking",
+    "lic_api": null,
+    "aguja": "flight search agent MCP",
+    "topics": []
+   },
+   "Shreya9996/AI-Travel-Planning-Multi-Agent-Using-Langgraph-MCP-Server": {
+    "slug": "Shreya9996/AI-Travel-Planning-Multi-Agent-Using-Langgraph-MCP-Server",
+    "stars": 1,
+    "pushed": "2026-12-24",
+    "desc": "AI-powered multi-agent trave planning system using LangGraph, MCP servers, Groq LLM, weather APIs, flight information and Tavily search.",
+    "lic_api": null,
+    "aguja": "flight search agent MCP",
+    "topics": []
+   },
+   "spartan-AS/TravelPilot-MCP-MCP-Powered-Multi-Agent-Travel-Planner": {
+    "slug": "spartan-AS/TravelPilot-MCP-MCP-Powered-Multi-Agent-Travel-Planner",
+    "stars": 1,
+    "pushed": "2026-09-11",
+    "desc": "MCP-powered multi-agent AI travel planner built with LangGraph and Groq Llama, integrating flights, hotels, weather, web search, itinerary p",
+    "lic_api": null,
+    "aguja": "flight search agent MCP",
+    "topics": []
+   },
+   "kishormaity/Travel_Agent": {
+    "slug": "kishormaity/Travel_Agent",
+    "stars": 1,
+    "pushed": "2026-12-23",
+    "desc": "AI-powered multi-agent travel planning system using LangGraph, MCP, Groq, FastAPI and Next.js for personalized itineraries, flight searches,",
+    "lic_api": null,
+    "aguja": "flight search agent MCP",
+    "topics": [
+     "agentic-ai",
+     "ai-agents",
+     "fastapi",
+     "generative-ai",
+     "groq",
+     "langchain"
+    ]
+   },
+   "parin0127-png/tripzy": {
+    "slug": "parin0127-png/tripzy",
+    "stars": 1,
+    "pushed": "2026-06-28",
+    "desc": "✈️ AI-powered travel agent that searches real flights, hotels & weather - built with FastAPI, Groq, Mistral, RAG & MCP",
+    "lic_api": "MIT",
+    "aguja": "flight search agent MCP",
+    "topics": []
+   },
+   "Voyagier-Travel/voyagier-cli": {
+    "slug": "Voyagier-Travel/voyagier-cli",
+    "stars": 1,
+    "pushed": "2026-12-23",
+    "desc": "Search, plan, and book real travel from the command line or any AI agent. Flights, hotels, activities — price-gated booking, quotes, MCP ser",
+    "lic_api": "Apache-2.0",
+    "aguja": "flight search agent MCP",
+    "topics": [
+     "agent-tools",
+     "ai-agents",
+     "booking",
+     "cli",
+     "flights",
+     "hotels"
+    ]
+   },
+   "teatimedev/splitfare": {
+    "slug": "teatimedev/splitfare",
+    "stars": 1,
+    "pushed": "2026-07-31",
+    "desc": "Flight-hacker's scanner for short trips: split tickets, trip-shape search across a month, and it knows what's on when you land. CLI + phone ",
+    "lic_api": "MIT",
+    "aguja": "flight search agent MCP",
+    "topics": [
+     "cli",
+     "flight-search",
+     "flights",
+     "mcp",
+     "mcp-server",
+     "python"
+    ]
+   },
+   "uppifyagency/AgentVoli": {
+    "slug": "uppifyagency/AgentVoli",
+    "stars": 0,
+    "pushed": "2026-06-02",
+    "desc": "Google Flights API for Python + AI Travel Planner Toolkit. Real-time flight search via MCP server for Claude Code. Ricerca voli Google in te",
+    "lic_api": "MIT",
+    "aguja": "flight search agent MCP",
+    "topics": [
+     "ai-travel-planner",
+     "claude-code",
+     "flight-search",
+     "google-flights",
+     "google-flights-api",
+     "mcp"
+    ]
+   },
+   "JiviteshG/flight-scan-mcp-agent": {
+    "slug": "JiviteshG/flight-scan-mcp-agent",
+    "stars": 0,
+    "pushed": "2026-05-04",
+    "desc": "A Flight Scan MCP Agent focused on flight search.",
+    "lic_api": null,
+    "aguja": "flight search agent MCP",
+    "topics": []
+   },
+   "SaadBenth7o/MCP_FLIGHT-SEARCH-AGENT": {
+    "slug": "SaadBenth7o/MCP_FLIGHT-SEARCH-AGENT",
+    "stars": 0,
+    "pushed": "2025-12-17",
+    "desc": "",
+    "lic_api": null,
+    "aguja": "flight search agent MCP",
+    "topics": []
+   },
+   "bhanuprakashd/Flight_Agent": {
+    "slug": "bhanuprakashd/Flight_Agent",
+    "stars": 0,
+    "pushed": "2025-10-29",
+    "desc": "Flight Agent for Flight search using ADK and MCP",
+    "lic_api": null,
+    "aguja": "flight search agent MCP",
+    "topics": []
+   },
+   "prashantkumar-tech/flight-search-agent": {
+    "slug": "prashantkumar-tech/flight-search-agent",
+    "stars": 0,
+    "pushed": "2026-05-11",
+    "desc": "Chat-driven flight search agent: OpenAI tool use, Duffel API, split tickets, MCP server, eval harness, semantic memory",
+    "lic_api": null,
+    "aguja": "flight search agent MCP",
+    "topics": []
+   },
+   "fw2274/flight_agent": {
+    "slug": "fw2274/flight_agent",
+    "stars": 0,
+    "pushed": "2025-12-05",
+    "desc": "AI Flight Search Agent using Google ADK and MCP server",
+    "lic_api": "MIT",
+    "aguja": "flight search agent MCP",
+    "topics": []
+   }
+  },
+  "agujas": [
+   "hotel channel manager",
+   "revenue management hotel airline",
+   "tour operator booking engine",
+   "flight search agent MCP"
+  ]
+ }
+}

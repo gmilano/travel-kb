@@ -1,0 +1,17 @@
+{
+ "denominador": 45,
+ "cazados_por_ANTI": {},
+ "reparto": {},
+ "105-P5a": {
+  "bar": "0 de 3",
+  "medido": 0,
+  "estado": "ACIERTO",
+  "marca": "VACIO incondicional"
+ },
+ "105-P5b": {
+  "bar": "<= 2",
+  "medido": 0,
+  "estado": "ACIERTO"
+ },
+ "rechazados_por_pertenece": 1
+}

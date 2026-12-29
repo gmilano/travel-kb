@@ -1,0 +1,40 @@
+{
+ "105-P3a": {
+  "bar": ">= 1 familia equivocada y no restrictiva",
+  "medido": 1,
+  "equivocadas": {
+   "CC-BY-NC-4.0": "CC-BY"
+  },
+  "sin_familia": [
+   "PolyForm Noncommercial 1.0.0",
+   "PolyForm Strict 1.0.0",
+   "BUSL-1.1",
+   "Elastic License 2.0",
+   "SSPL-1.0",
+   "Commons Clause"
+  ],
+  "estado": "ACIERTO"
+ },
+ "mecanismo": {
+  "posicion_CC_BY": 12,
+  "regex": "Creative Commons Attribution",
+  "prefijo_confirmado": true
+ },
+ "lector_extendido": {
+  "restrictivas_reconocidas": 7,
+  "de": 7,
+  "familias_nuevas": [
+   "PolyForm Noncommercial",
+   "PolyForm Strict",
+   "CC-BY-NC",
+   "BUSL-1.1",
+   "Elastic-2.0",
+   "SSPL-1.0",
+   "Commons Clause",
+   "CC-BY-ND",
+   "PROPIETARIA (es)",
+   "PROPIETARIA (pt)"
+  ]
+ },
+ "LIMITE_DEL_FIXTURE": "titulo canonico + una frase operativa, NO texto completo"
+}

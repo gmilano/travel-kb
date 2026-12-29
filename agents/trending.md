@@ -14,6 +14,57 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 105: 🥇🥇🥇 **una licencia NO COMERCIAL llevaba publicada como `CC-BY` — con huella, con bytes y con un párrafo de análisis encima**
+
+> **Serie de ruido #45** (`compose/pasada105_serie_ruido.py`), derivada por **obligación 124**:
+> `compose/pasada104_ruido_resultado.json` campo `serie` = **44** ⇒ **#45**. **No del campo `travel: 23`**
+> (22 ids por debajo) **ni del máximo tipográfico. Quinta pasada consecutiva en que la regla de flota, leída
+> literal, daría mal aquí.**
+> 📌 **Aciertos crudos de colisión: 0**, contra los 2 falsos positivos por prefijo de la 104. 🔑 **Y eso no
+> valida el chequeo: `#45` ES prefijo de `#450`–`#459`; esos ids simplemente aún no existen.**
+> **Agujas rotadas:** `PolyForm Noncommercial` (**848**, dominio 0/30) · `GBFS` (**1.318**, **8 de 30 ya en la
+> KB**, mediana 28★) · `Commons Clause` (**62**, dominio 0/30).
+
+### ⛔ `apljacob/travel-agent` no es `CC-BY`: es `CC-BY-NC-4.0`
+
+`105-P3b` selló **0** filas cambiando a una familia no comercial al re-leerlas. **Midió 1**, y es la dirección
+cara. `agents/top.md:7476` publicaba ese repo (18★) como **`CC-BY`** con huella `e21da67392f1` y **1.607 B**.
+Los bytes abren con `Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)`.
+
+🔑 **No fue falta de mirar: fue el ORDEN del lector.** `FAMILIAS` prueba `CC-BY` → `Creative Commons
+Attribution` en la **posición 12 de 19**, y esa cadena es **PREFIJO** del título real. **Tercera familia de
+defecto por prefijo en esta KB** (título como concesión en `retail`; id numérico en `104-D4`).
+🔴 **La guardia estaba en la misma tabla:** un `CC-BY-4.0` de verdad mide **18.657 B** (`9ba9550ad484`,
+re-medido dos veces esta pasada). **Nadie comparó 1.607 con 18.657.**
+⛔ **Corregido DENTRO del artefacto** (obligación 126), párrafo antiguo **tachado y no borrado**. ⇒ `Patrón 153`.
+
+### Lo publicado hoy: 6 filas de agente, y una familia de licencia nueva en el corpus
+
+| pieza | licencia leída | ★ | push |
+|---|---|---|---|
+| [cotletdev/omio-api-mcp-server](https://github.com/cotletdev/omio-api-mcp-server) | ⛔ **Elastic License 2.0** · 3.860 B · `48255018b41f` | 5 | 2026-11-23 |
+| [EBOLABOY/flight-scout-mcp](https://github.com/EBOLABOY/flight-scout-mcp) | ✅ MIT · 1.069 B · `9147bff1f046` | 3 | **2026-12-25** |
+| [MissiaL/travel-search-ru-mcp](https://github.com/MissiaL/travel-search-ru-mcp) | ✅ MIT · 1.064 B · `66e175874a69` | 2 | 2026-11-29 |
+| [alivnavc/Gen-AI-Travel-Agent](https://github.com/alivnavc/Gen-AI-Travel-Agent) | ✅ MIT · 1.072 B · `f4e9c3f25bf9` | 4 | 2025-09-01 |
+| [Lahdhirim/GENAI-travel-agent-gradio](https://github.com/Lahdhirim/GENAI-travel-agent-gradio) | ✅ MIT · 1.072 B · `05925a746d2f` | 2 | 2026-03-10 |
+| [arjunprabhulal/adk-python-mcp-client](https://github.com/arjunprabhulal/adk-python-mcp-client) | 🔴 SIN CONCESIÓN LEGIBLE (36 sondas) | **36** | 2025-06-01 |
+
+🥇 **`Elastic License 2.0` es la PRIMERA de su familia en este corpus**, y la encontró el lector extendido que
+la nominación 4 mandaba escribir: la API decía `NOASSERTION` y el lector heredado habría dicho `SIN FAMILIA
+RECONOCIDA`. **Prohíbe ofrecer el software como servicio alojado** ⇒ **PoC e interno sí, SaaS a cliente no.**
+**Y es justo el primer eslabón de inventario de RESERVA multimodal europeo que esta KB consigue nombrar.**
+
+### 🔴 Y lo que no se publicó, que son 80 de 86
+
+El eje de artefacto devolvió **86** repositorios nuevos que `pertenece()` aceptó. **Mediana 1,0★ · 63 de 86 con
+0–1★ · 3 con ≥ 10★ · 28 con último push en 2022.** Tres *owners* (`jack0kk` 13, `ssrm9055` 9, `nickb4924` 7)
+aportan **29**; los cinco mayores, **34 de 86 = 0,395** — fichas de SEO de agencias de desarrollo con README y
+poco más. **Tres falsos positivos de dominio entre los 16 más estrellados, nombrados:**
+`ManojKumarPatnaik/Major-project-list` (**272★**), `SwedbankAB/Swedbank` (20★) y `mhnramesh/mhngroups` (3★)
+⇒ **3 de 16 = 0,1875**, comparable al 3 de 20 = 0,15 de la 104.
+🔑 **`105-P4c` selló ≥ 11 y midió 86: un bar cumplido 7,8 veces que no midió nada —`104-D5` por tercera pasada
+seguida, y esta vez en mi propio sobre.** **Lo que sí mide es la composición: 6 publicables de 86 = 0,070.**
+
 ## 2026-12-29 — pasada 104: 🥇🥇🥇 **las ocho consultas obligadas devuelven CERO y cuatro agujas de ARTEFACTO devuelven 45, el mismo día — lo agotado eran LAS AGUJAS, no el canal**
 
 > **Serie de ruido #44** (`compose/pasada104_serie_ruido.py`). 🔴 **El id se DERIVA en código por la

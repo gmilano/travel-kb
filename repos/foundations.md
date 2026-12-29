@@ -7580,3 +7580,74 @@ párrafo operativo se conoce, **22 lo tienen y 1 no** (**4,3 %**, suma comprobad
 🔴 **Es la firma que `retail` midió en su pasada 89** (ficheros de PARÁMETROS de plantilla de GitHub, 43–64 B),
 **pero con la consecuencia invertida: allí caían en el residuo `UNKNOWN`; aquí cae en PERMISIVA VERIFICADA.**
 **Un falso `UNKNOWN` hace descartar algo usable; un falso `MIT` hace EMBARCAR algo sin permiso.**
+
+---
+
+## 2026-12-29 — pasada 105: 🥇🥇🥇 **el filtro de dominio de esta KB rechaza el 81 % de ESTE fichero**
+
+> **Nominación 1 de la 104, cerrada con artefacto** (`compose/pasada105_falso_negativo.json`). **Cero red.**
+
+La sonda de ruido de la 104 cazó `pertenece()` **rechazando `motis-project/motis` (666★), que este fichero
+publica como repo fundacional desde hace pasadas**. La nominación pedía lo obvio y nunca hecho: **correr el
+filtro contra las filas propias**. Se corrió.
+
+| canal de entrada | n | rechazados | proporción |
+|---|---|---|---|
+| **`slug` + celda de descripción** (lo que esta KB publica) | 824 | **670** | **0,8131** |
+| **`slug` solo** | 824 | **745** | **0,9041** |
+
+**Reparto del canal publicado** (obligación 118): `sin_DOMINIO` **653** · `ANTI` **9** · `sin_VIAJE_PROPIO`
+**8** · aceptados **154** — **suma 824**.
+
+- ✅ **`105-P1a`** selló **≥ 0,30** (= 2 × la tasa de falso POSITIVO de dominio que la 104 midió, 3 de 20 = 0,15)
+  y midió **0,8131**. **ACIERTO**, ⚠️ **y lo digo: el bar se cumplió 2,7 veces, así que acertar no fue mérito.**
+- 🔴 **`105-P1b` REFUTADA, y es el hallazgo.** Selló que quitar la descripción subiría el rechazo **≥ 0,20**;
+  lo sube **0,0910**. ⇒ **La descripción casi no aporta: `pertenece()` está dominado por el SLUG.**
+- ✅ **`105-P1c`** selló `ANTI` **≤ 0,10** de los rechazos y midió **0,0134** (9 de 670). **El diccionario de
+  anti-dominio no es el problema**; el motivo dominante es **ausencia de palabra de dominio, 653 de 670 =
+  0,975**.
+
+### 🔑 El contraste que lo explica, medido el mismo día con el mismo filtro
+
+| conjunto | n | rechazados por `pertenece()` | proporción |
+|---|---|---|---|
+| **lo que esta KB PUBLICA como fundacional** | 824 | **670** | **0,8131** |
+| **lo que una aguja de búsqueda DEVUELVE** (los 45 de artefacto de la 104) | 45 | **1** | **0,0222** |
+
+🥇🥇🥇 **El filtro rechaza 81 % de lo propio y 2 % de lo ajeno. No está midiendo pertenencia al vertical: está
+midiendo SI LA PALABRA DE LA CONSULTA SOBREVIVIÓ AL NOMBRE DEL REPOSITORIO.** Un repositorio devuelto por
+`travel agent skill` lleva «travel» en el slug **por construcción**; `graphhopper`, `valhalla`, `motis`,
+`photon` y `iata-parser` **no llevan ninguna palabra de viaje en el nombre porque son infraestructura**, que es
+exactamente lo que la cabecera de este fichero lleva declarado desde el principio: *«la capa fundacional de
+travel no es AI — es routing, datos geoespaciales y documento»*.
+🔴 **Consecuencia operativa: todo barrido de esta KB que haya usado `pertenece()` para decidir qué publicar
+estaba sesgado a excluir precisamente la capa fundacional.** Nombres propios de rechazos, con su motivo:
+
+| repo fundacional publicado | motivo del rechazo |
+|---|---|
+| [`motis-project/motis`](https://github.com/motis-project/motis) | `sin_DOMINIO` — *«multimodal routing, geocoding, and map tiles»*, ni una palabra de viaje |
+| [`graphhopper/graphhopper`](https://github.com/graphhopper/graphhopper) | `sin_DOMINIO` — motor de ruteo OSM |
+| [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) (**933★**, cazado por la sonda #45) | `sin_DOMINIO` — *«General Bikeshare Feed Specification»* |
+| [`ncredinburgh/iata-parser`](https://github.com/ncredinburgh/iata-parser) | `sin_DOMINIO` — el parser de tarjeta de embarque IATA |
+| [`entur/osm-to-netex`](https://github.com/entur/osm-to-netex) | `sin_DOMINIO` — EUPL-1.2, la cadena NeTEx de EMEA |
+| [`juftin/camply`](https://github.com/juftin/camply) | `sin_DOMINIO` — la base de facto de *campsite* |
+
+⇒ **`Patrón 154`.** **El arreglo no es ampliar el diccionario: es dejar de usar un filtro de PALABRA como filtro
+de DOMINIO en un vertical cuya capa base no se nombra con las palabras del vertical.**
+
+### 🔧 Y la concesión vacía, ahora sobre el corpus entero (nominación 2, cerrada)
+
+`Patrón 148` quedó medido sobre **23** ficheros del estrato de datos (**1 vacío, 4,3 %**). Aplicado a **todas**
+las concesiones permisivas que esta KB publica con bytes y huella: **2 de 414 ficheros distintos = 0,0048**.
+✅ **`105-P2a` ACIERTO** contra el bar **0,043**. 🔑 **El 4,3 % era propiedad del ESTRATO DE DATOS de la 104, no
+del corpus, y la diferencia va en dirección SEGURA.** Las dos, nombradas:
+
+| concesión | bytes | huella | qué le falta |
+|---|---|---|---|
+| [`salaamalykum/Chinese-Muslim-Travel`](https://github.com/salaamalykum/Chinese-Muslim-Travel) | **45 B** | `3c55a9a28a9f` | **título `MIT License` + copyright y nada más.** La misma que la 104 ya nombró; ahora consta que es **la única de su clase en todo el corpus** |
+| [`bis-med-it/pysdmx`](https://github.com/bis-med-it/pysdmx) | **649 B** (publicado 648) | `dd74cd0cfb6f` (publicado `4924456fe245`) | **declara** *«licensed under Apache-2.0»* **sin el párrafo operativo**: concede **por referencia**, no por texto. **Clase distinta de la anterior y hay que separarlas** |
+
+🔴 **Dos defectos míos hubo que arreglar para poder medir esto, y los dos invalidaron un veredicto antes de
+arreglarse** — ver `intel/trends.md` de esta fecha, `105-D2` (el **espacio** como separador de millares, que
+el corpus usa **120 veces** junto al punto **2.915**) y `105-D3` (ligar bytes y huella **por posición**, que no
+es una ligadura). **La primera medición decía `REFUTADA 0,0626` y era mía, no de la KB.**

@@ -13,6 +13,46 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 105: 🥇🥇🥇 **el filtro de dominio de esta KB rechaza el 81 % de `repos/foundations.md`**
+
+> **Serie de ruido #45.** Ver `agents/trending.md` de esta misma fecha para las agujas y para la corrección de
+> licencia que abre la pasada.
+
+Nominación 1 de la 104, **cerrada, cero red** (`compose/pasada105_falso_negativo.json`).
+
+| conjunto | n | rechazados por `pertenece()` | proporción |
+|---|---|---|---|
+| **lo que esta KB PUBLICA como fundacional** | 824 | **670** | **0,8131** |
+| lo mismo, canal `slug` solo | 824 | 745 | 0,9041 |
+| **lo que una AGUJA devuelve** (los 45 de artefacto) | 45 | **1** | **0,0222** |
+
+Reparto: `sin_DOMINIO` **653** · `ANTI` **9** · `sin_VIAJE_PROPIO` **8** · aceptados **154** — **suma 824**.
+
+🥇🥇🥇 **81 % de lo propio contra 2 % de lo ajeno. El filtro no mide pertenencia al vertical: mide si la palabra
+de la consulta sobrevivió al nombre del repositorio.** Lo devuelto por `travel agent skill` lleva «travel» en el
+slug **por construcción**; `graphhopper`, `valhalla`, `motis`, `photon`, `iata-parser`, `osm-to-netex` y
+**`MobilityData/gbfs` (933★)** no llevan ninguna palabra del vertical **porque son infraestructura**.
+🔴 **`105-P1b` REFUTADA:** quitar la descripción sólo sube el rechazo **9,1 puntos**, no los 20 sellados ⇒ **lo
+decide el SLUG**. ⇒ **`Patrón 154`: no usar un filtro de PALABRA como filtro de DOMINIO cuando la capa base no
+se nombra con las palabras del vertical.**
+
+### 🔧 La guardia de concesión vacía, al corpus entero — y dos defectos míos que hubo que arreglar antes
+
+**`105-P2a`: 2 de 414 ficheros distintos = 0,0048** contra el bar **0,043**. ✅ **ACIERTO.** 🔑 **El 4,3 % de la
+104 era propiedad de SU estrato, no del corpus, y la diferencia va en dirección SEGURA.**
+
+| concesión vacía | bytes | huella | qué le falta |
+|---|---|---|---|
+| [salaamalykum/Chinese-Muslim-Travel](https://github.com/salaamalykum/Chinese-Muslim-Travel) | **45 B** | `3c55a9a28a9f` | título + copyright, **sin párrafo que conceda**. Consta ya como **la única de su clase en todo el corpus** |
+| [bis-med-it/pysdmx](https://github.com/bis-med-it/pysdmx) | **649 B** | `dd74cd0cfb6f` | **concede POR REFERENCIA** (*«licensed under Apache-2.0»*) sin el texto. **Clase distinta: hay que separarlas** |
+
+🔴 **La primera medición dijo `REFUTADA 0,0626` y era MÍA.** `105-D2`: mi extractor de bytes **no admitía el
+ESPACIO como separador de millares** y el corpus usa **dos** (`.` **2.915** veces, ` ` **120**) ⇒ `11 351 B`
+casaba como `351`, **65 filas inventadas**. `105-D3`: ligué bytes y huella **por posición en la línea**, lo que
+no es una ligadura ⇒ **3 falsos positivos**; y el arreglo por adyacencia **perdió el único verdadero positivo**.
+⇒ **Tres ligaduras, tres resultados, ninguna fiable; se fue a los bytes.** ⇒ **`Patrón 155`: una fila de esta KB
+NO es un registro** —publica varias cifras de bytes y varias huellas por fila—.
+
 ## 2026-12-29 — pasada 104: **el estrato de DATOS existe, son 103 corpus, y 74 de ellos no conceden nada**
 
 > **Serie de ruido #44.** Ver `agents/trending.md` de esta misma fecha para las agujas, para la

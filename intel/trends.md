@@ -22358,3 +22358,188 @@ mediana 4.084,5** y `NeTEx` **883 / 19-de-30-ya-en-la-KB / mediana 35** · el pu
    (**anti-dominio CJK integrado: 20 de 20, generalización cero**) · la nominación 3 (**EMEA: hipótesis
    refutada, mecanismo confirmado**) · la nominación 4 (**dataset: 103 corpus**). **No re-nominar sin un fichero
    y un número de línea.**
+
+---
+
+## 758. 🆕 Serie de ruido #45 — **el chequeo de colisión no disparó, y el mecanismo que lo hizo disparar en la 104 sigue intacto** — 2026-12-29, pasada 105
+
+Id derivado por **obligación 124**: `compose/pasada104_ruido_resultado.json` campo `serie` = **44** ⇒ **#45**.
+**No del campo `travel: 23` de `rotation.json`** (**22 ids por debajo**) **ni del máximo tipográfico.**
+**Quinta pasada consecutiva en que la regla de flota, leída literal, daría mal aquí.**
+
+📌 **Aciertos crudos por subcadena `#45`: 0** — contra los **2 falsos positivos** de la 104 (`#443`, `#440`).
+🔑 **Y eso NO valida el chequeo: `#45` ES prefijo de `#450`–`#459`, así que el mecanismo de `104-D4` sigue vivo
+y lo único que pasó es que esos ids aún no existen.** La impresión del contexto se conserva por eso. **Un
+chequeo que no dispara no es un chequeo que funcione.**
+
+**Agujas rotadas** (obligación 114; las de la 104 fueron `anti_cjk`, `语料`, `NeTEx`):
+
+| aguja | `total_count` | dominio sí / no | ya en la KB | mediana ★ |
+|---|---|---|---|---|
+| `PolyForm Noncommercial` | **848** | 0 / 30 | 0 | 44,5 |
+| `GBFS` | **1.318** | 2 / 28 | **8 de 30** | 28,0 |
+| `Commons Clause` | **62** | 0 / 30 | 0 | 2,5 |
+
+🔑 **Dos lecturas, las dos nuevas.** (1) **El estrato NO COMERCIAL existe a escala —848 + 62 repositorios— y
+ninguno es de viaje**, lo cual encuadra el hallazgo de `105-P3b`: la familia no comercial no llegó a este
+vertical por volumen, **llegó por una fila mal etiquetada**. (2) 🔴 **`GBFS` cazó a `MobilityData/gbfs`
+(933★) siendo RECHAZADO por `pertenece()`** —la norma de micromovilidad que esta KB publica— **y con eso la
+sonda de ruido ha cazado el mismo defecto que la nominación 1 venía a medir, por segunda pasada seguida y por
+un canal distinto.** La primera fue `motis-project/motis`.
+
+## 759. 🥇🥇🥇 **El filtro de dominio de esta KB rechaza el 81 % de lo propio y el 2 % de lo ajeno: no mide pertenencia, mide si la palabra de la consulta sobrevivió al nombre** — 2026-12-29, pasada 105
+
+Nominación 1 de la 104, **cerrada con artefacto y cero red** (`compose/pasada105_falso_negativo.json`).
+
+| canal | n | rechazados | proporción |
+|---|---|---|---|
+| `slug` + celda de descripción | 824 | **670** | **0,8131** |
+| `slug` solo | 824 | **745** | **0,9041** |
+| **los 45 de artefacto de la 104** (lo que una aguja devuelve) | 45 | **1** | **0,0222** |
+
+Reparto del canal publicado: `sin_DOMINIO` **653** · `ANTI` **9** · `sin_VIAJE_PROPIO` **8** · aceptados **154**
+— **suma 824** (obligación 118).
+
+- ✅ **`105-P1a`** (bar ≥ 0,30 = 2 × 0,15): **0,8131**. ⚠️ **Cumplido 2,7×: no es mérito.**
+- 🔴 **`105-P1b` REFUTADA** (bar: diferencia ≥ 0,20): **0,0910**. ⇒ **la descripción casi no aporta; el filtro
+  lo decide el SLUG.**
+- ✅ **`105-P1c`** (bar: `ANTI` ≤ 0,10 de los rechazos): **0,0134**. **El anti-dominio no es el problema.**
+
+🥇 **El mecanismo, que es lo que vale:** un repositorio devuelto por `travel agent skill` lleva «travel» en el
+slug **por construcción**. `graphhopper`, `valhalla`, `motis`, `photon`, `iata-parser`, `osm-to-netex` y
+`MobilityData/gbfs` **no llevan ninguna palabra del vertical porque son infraestructura** — que es lo que la
+cabecera de `repos/foundations.md` declara desde su primera línea. ⇒ **`Patrón 154`.**
+🔴 **Y la trampa de medición que lo tapaba durante 104 pasadas: evaluar el filtro contra resultados de búsqueda
+siempre da bien. Un filtro sólo se puede evaluar contra un conjunto que no se construyó con él.**
+✅ **`105-P5a`/`105-P5b`, el otro lado de la misma moneda:** el diccionario `ANTI` corrido sobre los **45** de
+artefacto —**comprobadamente disjuntos del oro** (`105-M6`, obligación 130)— caza **0**. **Generalización fuera
+de muestra exactamente cero**, confirmando `104-P2a`. ⚠️ **Las dos mitades iban declaradas baratas en el sello.**
+
+## 760. 🥇🥇🥇 **Esta KB publicaba una licencia NO COMERCIAL como `CC-BY`, con huella, bytes y un párrafo de análisis encima** — 2026-12-29, pasada 105
+
+`105-P3b` selló **0** filas cambiando a familia no comercial al re-leerlas. **Midió 1.**
+
+`agents/top.md:7476` publicaba [`apljacob/travel-agent`](https://github.com/apljacob/travel-agent) (18★) como
+**`CC-BY`**, huella `e21da67392f1`, **1.607 B**. Los bytes abren con
+`Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)`.
+
+🔑 **El error no fue no mirar: fue el ORDEN DEL LECTOR.** `FAMILIAS` prueba `CC-BY` →
+`Creative Commons Attribution` en la **posición 12 de 19**, y esa cadena es **PREFIJO** del título real.
+**TERCERA familia de defecto por prefijo en esta KB**: el título como concesión (`89-D*`, retail), el id
+numérico (`104-D4`) y ahora el nombre de familia.
+🔴 **Y la guardia estaba en la misma tabla desde antes:** un `CC-BY-4.0` canónico mide **18.657 B**
+(`9ba9550ad484`, **re-medido dos veces esta pasada**). **1.607 ≠ 18.657, y nadie los comparó.**
+⛔ **Dirección del error: EMBARCAR.** Un falso `UNKNOWN` hace descartar algo usable; un falso permisivo hace
+embarcar algo **sin permiso**. **Corregido dentro del artefacto** (obligación 126), con el párrafo antiguo
+**tachado, no borrado**. ⇒ **`Patrón 153`.**
+
+✅ **Nominación 4, cerrada — pero REDIRIGIDA antes de medirla, y eso también cuenta** (`105-M5`). La pregunta
+literal era *«¿cuántas filas publicadas como `SIN FAMILIA RECONOCIDA` son no comerciales?»*; medido con `grep`
+antes de sellar: **5 ocurrencias, 3 de ellas prosa sobre defectos y sólo 2 etiqueta de fila, las dos del MISMO
+repositorio ya resuelto** ⇒ **singletón, impuntuable por denominador.** Se redirigió a la familia que el lector
+reconoce **MAL** en vez de la que no reconoce, **y la redirección es lo que encontró la fila.**
+✅ **Lector extendido** (`compose/pasada105_lector_extendido.py`): **10 familias nuevas por delante** —PolyForm
+×2, CC-BY-NC, CC-BY-ND, BUSL-1.1, Elastic-2.0, SSPL-1.0, Commons Clause y **PROPIETARIA en castellano y
+portugués**, deuda de `retail` desde su pasada 90—. **7 de 7 fixtures restrictivos reconocidos; los tres
+controles negativos (MIT, CC-BY-4.0, Apache-2.0) devuelven lo mismo que antes.**
+🥇 **Y rindió el mismo día:** [`cotletdev/omio-api-mcp-server`](https://github.com/cotletdev/omio-api-mcp-server)
+resultó **`Elastic License 2.0`** (3.860 B, `48255018b41f`) — **la primera de esa familia en el corpus**, con la
+API diciendo `NOASSERTION` y el lector heredado diciendo `SIN FAMILIA RECONOCIDA`. **Prohíbe el servicio
+alojado: el dato que decide si se puede vender, no sólo si se puede usar.**
+
+## 761. 🔧 **Seis defectos, los seis míos, y dos invalidaron un veredicto antes de arreglarse** — y las nominaciones para la pasada 106 — 2026-12-29, pasada 105
+
+### Los seis defectos
+
+- **`105-D1`** — Mi ordenador por estrellas leía **cualquier número de 3–6 cifras de la fila**, recuentos de
+  bytes incluidos: imprimió `anomaddev/BoardingPassKit [78786★]`. **Afectó al ORDEN de un listado, a ningún
+  veredicto.** Se dice igual.
+- **`105-D2`** 🥇🔴 — **Mi extractor de bytes no admitía el ESPACIO como separador de millares.** El corpus usa
+  **dos**: `.` **2.915** veces y ` ` **120** veces (censadas **después** del fallo y **antes** del arreglo).
+  `11 351 B` casaba como `351` ⇒ **65 filas inventadas bajo la guardia y `105-P2a` publicada como REFUTADA
+  0,0626 cuando es ACIERTO 0,0048.** 🔑 **Un corpus escrito a mano durante 105 pasadas tiene más de una
+  convención tipográfica; asumir una sola es una suposición, no una lectura.**
+- **`105-D3`** 🥇🔴 — **Ligué `bs[0]` con `hs[0]`: eso es ligar POR POSICIÓN y no es una ligadura.** Tres falsos
+  positivos, los tres míos (`agents/top.md:5122` dice *«142 B de `README.md` y 1.070 B de `LICENSE`»*; `:6295`
+  separa el aviso de tercero del cuerpo). **Y el arreglo por adyacencia perdió el único verdadero positivo.**
+  ⇒ **Tres ligaduras, tres resultados, ninguna fiable como entrada. No iteré una cuarta vez: fui a los bytes.**
+  **Causa estructural: UNA FILA DE ESTA KB NO ES UN REGISTRO.** ⇒ **`Patrón 155`.** Familia de `89-D7` (retail),
+  `104-D2`, `104-D9` y `101-D`.
+- **`105-D4`** — **`105-M7` fijó el denominador CC en 3 filas** y en el fichero vivo son **≥ 25 slugs**: conté
+  con el extractor **ESTRICTO** una magnitud que vive en el **ANCHO**. 🔴 **De haberlo mantenido habría marcado
+  `105-P3b` ⚠️ VACÍO y no habría buscado la fila que la refutó.** **El defecto más barato de cometer y el más
+  caro de las consecuencias: por poco apaga el mejor hallazgo de la pasada.**
+- **`105-D5`** — **`105-M2` afirmó que la guardia marcaría a `valhalla` y es FALSO:** la guardia **no puede
+  verlo**, porque sólo mira familias **permisivas** y **un puntero no tiene familia** (hoy devuelve
+  `SIN FAMILIA RECONOCIDA`). **Declaré un conocimiento previo sin comprobar que el instrumento pudiera usarlo.**
+  Familia de `104-D6`. **Es la razón por la que `105-P2b` se puntúa FALLO** (obligación 92): veredicto correcto,
+  mecanismo equivocado — **0 punteros medidos**, y lo que ensucia la guardia son **cifras de bytes ajenas a la
+  concesión**.
+- **`105-D6`** — La KB publica el `LICENSE.md` de `valhalla` como **45 B**; hoy mide **44 B**. Sin consecuencia
+  de licencia (sigue siendo puntero a `COPYING`, y `COPYING` es MIT literal), **pero es una cifra publicada que
+  los bytes no confirman.** 📌 **Y un apunte que sí importa: el lector heredado, corrido HOY sobre `valhalla`,
+  devuelve `SIN FAMILIA RECONOCIDA` — es decir, NO REPRODUCE el `MIT` que esta KB publica de él.** La fila es
+  correcta y el instrumento publicado no la alcanza.
+
+### ✅ Lo que esta pasada CERRÓ y verificó de la anterior
+
+🥇 **El puntero regional de la 104 dio desfase `0 · 0 · 0 · 0 · 0`** (562 · 4125 · 8562 · 12529 · 16897),
+**SEXTA pasada independiente consecutiva.** **El de la 106 va MEDIDO en el fichero releído: 562 · 4145 · 8608 ·
+12597 · 16995.**
+✅ **Nominación 1 (falso negativo de `pertenece()`): CERRADA.** 670 de 824 = **0,8131**, con reparto y suma.
+✅ **Nominación 2 (guardia de concesión vacía al corpus): CERRADA.** **2 de 414 = 0,0048.** El 4,3 % era del
+estrato de datos, no del corpus, **y la diferencia va en dirección segura.**
+✅ **Nominación 4 (familias no comerciales): CERRADA, redirigida y con DOS consecuencias vivas.**
+✅ **Nominación 5 (anti-dominio fuera de muestra): CERRADA.** **0 de 45. Generalización cero.**
+⬜ **Nominación 3 (ficha parlamentaria primaria): NO CERRADA, y por BLOQUEO DE RED declarado en dos canales.**
+
+### ⛔ MEDIDO Y NO VIRGEN — NO REABRIR
+
+Lo heredado de la 74–104, **y nuevo de la 105:** el denominador de `repos/foundations.md` —**860 filas `| [`,
+869 slugs distintos, 1.063 ocurrencias, 824 filas de tabla con slug**, y **la cifra publicada «1.012» no coincide
+con ninguna de las cuatro**— · el falso negativo **670 de 824 = 0,8131** con reparto **653 + 9 + 8 + 154 = 824**
+· el canal `slug` solo **745 de 824 = 0,9041**, diferencia **0,0910** · `ANTI` sobre los 45 de artefacto
+**0**, y `pertenece()` sobre los mismos **1 de 45** · la guardia de concesión vacía **2 de 414 = 0,0048** con
+las dos nombradas (`Chinese-Muslim-Travel` 45 B `3c55a9a28a9f`, **sin párrafo**; `pysdmx` 649 B `dd74cd0cfb6f`,
+**concede POR REFERENCIA**) · los separadores de millares del corpus **`.` 2.915 / ` ` 120** · el `CC-BY-4.0`
+canónico **18.657 B `9ba9550ad484`** frente al **CC-BY-NC de 1.607 B `e21da67392f1`** · el eje de artefacto
+**86 nuevos** con `total_count` **80 · 14 · 56 · 72**, **mediana 1,0★**, **63 de 86 con 0–1★**, **3 de 86 con
+≥ 10★**, **concentración de los 5 mayores *owners* 34 de 86 = 0,395** y **falsos positivos de dominio 3 de 16 =
+0,1875** · serie de ruido **#45** con `PolyForm Noncommercial` **848**, `GBFS` **1.318 / 8-de-30-ya-en-la-KB** y
+`Commons Clause` **62** · el puntero medido **562 · 4145 · 8608 · 12597 · 16995**.
+
+### 🥇 NOMINACIONES PARA LA PASADA 106
+
+1. 🥇🥇🥇 **RE-BARRER LAS FAMILIAS NO COMERCIALES SOBRE TODO EL CORPUS CON EL LECTOR EXTENDIDO, EMPEZANDO POR
+   LAS ETIQUETADAS `CC-BY`.** `105-P3b` encontró **1** mirando **una** fila sospechosa por tamaño. **Hay ≥ 25
+   slugs en líneas con etiqueta CC y ninguno más se ha re-leído.** *Pregunta falsable: de las filas publicadas
+   con familia CC, ¿cuántas cambian de familia al re-leerlas con el lector extendido?* 🔴 **Séllese contra
+   1 de 3 = 0,33, que es lo ÚNICO medido esta pasada**, no contra una cota cómoda. **La guardia de tamaño
+   (`CC-BY-4.0` = 18.657 B) es el primer corte y cuesta cero.**
+2. 🥇🥇 **DEJAR DE USAR `pertenece()` COMO FILTRO DE RETENCIÓN Y MEDIR EL SUSTITUTO.** `Patrón 154` propone
+   pertenencia **por CAPA** (ruteo · geo · GTFS/NeTEx/GBFS · documento · pago · PMS/OTA/GDS). *Pregunta: un
+   clasificador por capa, corrido sobre las 824 filas, ¿cuántas de las 670 rechazadas recupera, y con cuántos
+   falsos positivos sobre los 45 de artefacto?* 🔴 **Exige las DOS direcciones** (obligación 110) **y el
+   conjunto de artefacto como clase negativa, que está comprobadamente disjunto.** **Cero red.**
+3. 🥇🥇 🔴 **PEDIR QUE SE PERMITAN `camara.leg.br` Y `senado.leg.br`, Y VOLVER A INTENTARLO.** `105-P6a` midió
+   un **bloqueo de configuración de sesión en dos canales**, no una ausencia. **Es la única nominación de esta
+   KB cuya resolución NO depende de escribir mejor código, sino de un ajuste del entorno.** **Decisión del
+   dueño; hasta entonces ninguna pasada puede cerrarla y conviene no volver a gastarla.**
+4. 🥇 **SEPARAR «SIN PÁRRAFO OPERATIVO» DE «CONCEDE POR REFERENCIA».** Esta pasada metió `Chinese-Muslim-Travel`
+   (título y nada) y `pysdmx` (*«licensed under Apache-2.0»*, sin el texto) **en la misma clase, y son cosas
+   jurídicamente distintas.** *Pregunta: de las 414 concesiones con huella, ¿cuántas conceden por REFERENCIA?*
+   📌 **La guardia de tamaño no las distingue: las dos son pequeñas.**
+5. 🥇 **MEDIR LA CONCENTRACIÓN DE *OWNER* COMO FILTRO DE RUIDO.** Los 5 mayores *owners* aportaron
+   **34 de 86 = 0,395** del eje de artefacto, y son fichas de SEO. *Pregunta: ¿qué recupera un corte por
+   «≥ 2 repos del mismo owner en el mismo barrido» frente a un piso de estrellas, y cuál de los dos tira menos
+   inventario real?* **Cero red: los 86 están en `pasada105_canal_resultado.json`.**
+6. 🔴 **EL LOCUS 7 — EL MAPA QUE APUNTA FUERA DEL REPOSITORIO — SIGUE SIN INSTRUMENTO, NOVENA pasada.**
+   **Décima vez que se nombra.** Declarado, no prometido.
+7. ⬜ **LA NOMINACIÓN 5 DE LA 101 (ceguera de la API sobre los 236 de `99-M3`) SIGUE SIN MEDIR, SÉPTIMA pasada.**
+   Declarado, no prometido.
+8. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — TRIGÉSIMA TERCERA pasada.** Decenas de miles de filas bajo
+   **ninguna concesión**. **Bloqueo nombrado, decisión del dueño.**
+9. ✅ **CERRADO, NO RE-NOMINAR:** el puntero regional (**desfase 0, SEIS pasadas**) · la nominación 1 de la 104
+   (**falso negativo 0,8131, con artefacto**) · la 2 (**0,0048 sobre 414**) · la 4 (**lector extendido, 7 de 7,
+   controles intactos**) · la 5 (**generalización cero, 0 de 45**). **No re-nominar sin un fichero y un número
+   de línea.**
