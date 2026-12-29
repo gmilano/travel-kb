@@ -1,0 +1,163 @@
+{
+ "1_sello_NO_anotado": {
+  "diff_vs_arbol_vacio": true,
+  "commit_del_sello": "0233fdb"
+ },
+ "2_borrados": {
+  "por_fichero": {
+   "agents/top.md": {
+    "+": 89,
+    "-": 5
+   },
+   "agents/trending.md": {
+    "+": 108,
+    "-": 3
+   },
+   "compose/patterns.md": {
+    "+": 154,
+    "-": 0
+   },
+   "intel/market.md": {
+    "+": 212,
+    "-": 0
+   },
+   "intel/trends.md": {
+    "+": 208,
+    "-": 0
+   },
+   "repos/foundations.md": {
+    "+": 73,
+    "-": 1
+   },
+   "repos/trending.md": {
+    "+": 70,
+    "-": 0
+   },
+   "verticals/solutions.md": {
+    "+": 37,
+    "-": 1
+   }
+  },
+  "borrados_esperados_por_la_reescritura_118_P2a": {
+   "agents/top.md": 5,
+   "agents/trending.md": 3,
+   "verticals/solutions.md": 1,
+   "repos/foundations.md": 1
+  },
+  "coinciden_uno_a_uno": true,
+  "borrados_en_ficheros_que_la_reescritura_NO_toco": {},
+  "lineas_anadidas": 951,
+  "lineas_borradas": 10
+ },
+ "3_frontmatter": {
+  "por_fichero": {
+   "agents/top.md": {
+    "delimitado": true,
+    "industry": "travel",
+    "region": "Global",
+    "updated": "2026-12-29",
+    "region_en_vocabulario_cerrado": true
+   },
+   "agents/trending.md": {
+    "delimitado": true,
+    "industry": "travel",
+    "region": "Global",
+    "updated": "2026-12-29",
+    "region_en_vocabulario_cerrado": true
+   },
+   "repos/foundations.md": {
+    "delimitado": true,
+    "industry": "travel",
+    "region": "Global",
+    "updated": "2026-12-29",
+    "region_en_vocabulario_cerrado": true
+   },
+   "repos/trending.md": {
+    "delimitado": true,
+    "industry": "travel",
+    "region": "Global",
+    "updated": "2026-12-29",
+    "region_en_vocabulario_cerrado": true
+   },
+   "verticals/solutions.md": {
+    "delimitado": true,
+    "industry": "travel",
+    "region": "Global",
+    "updated": "2026-12-29",
+    "region_en_vocabulario_cerrado": true
+   },
+   "intel/market.md": {
+    "delimitado": true,
+    "industry": "travel",
+    "region": "Global",
+    "updated": "2026-12-29",
+    "region_en_vocabulario_cerrado": true
+   },
+   "intel/trends.md": {
+    "delimitado": true,
+    "industry": "travel",
+    "region": "Global",
+    "updated": "2026-12-29",
+    "region_en_vocabulario_cerrado": true
+   },
+   "compose/patterns.md": {
+    "delimitado": true,
+    "industry": "travel",
+    "region": "Global",
+    "updated": "2026-12-29",
+    "region_en_vocabulario_cerrado": true
+   }
+  },
+  "TODOS_OK": true
+ },
+ "4_filas_de_plantilla_o_ejemplo": {
+  "cabeceras_de_tabla_LEGITIMAS_con_su_separadora": 132,
+  "placeholders_en_PROSA_o_BLOQUE_DE_CODIGO_no_son_dato": 14,
+  "cardinal_de_MALAS": 0,
+  "detalle": [],
+  "control_del_operador": {
+   "positivo_cabecera_sin_separadora_debe_ser_mala": true,
+   "negativo_separadora_real_debe_reconocerse": true,
+   "118_D6_positivo_placeholder_real_debe_casar": true,
+   "118_D6_negativo_un_dueño_real_que_empieza_por_your_NO_debe_casar": true
+  },
+  "LIMPIO": true,
+  "118_M2_contaminacion_real_del_denominador": {
+   "slugs_distintos": 1979,
+   "placeholders_que_SI_entran_en_el_recuento": 2,
+   "cuales": [
+    "owner/repo",
+    "OWNER/REPO"
+   ],
+   "pct": 0.1,
+   "lectura": "el denominador de esta KB SI esta contaminado, y la contaminacion es de 2 ids sobre 1979: nota a pie, no titular. Se publica el numero para que nadie lo convierta en un hallazgo ni lo deje sin medir."
+  }
+ },
+ "5_slugs_escritos_esta_pasada": {
+  "cardinal": 17,
+  "verificados_por_un_instrumento_de_esta_pasada": 14,
+  "NO_verificados_por_un_instrumento_de_ESTA_pasada": [
+   "OWNER/REPO",
+   "danatoku/travelcrm-suite",
+   "owner/repo"
+  ],
+  "nota": "un slug ya publicado por una pasada anterior y solo RE-CITADO aqui no necesita re-verificacion; se listan para que la revision sea a ojo y no de palabra"
+ },
+ "6_market": {
+  "opportunities_anclado": 1,
+  "regiones_ancladas": {
+   "North America": 1,
+   "EMEA": 1,
+   "APAC": 1,
+   "LATAM": 1,
+   "Global": 0
+  },
+  "bloques_pasada_118": 4,
+  "tres_lecturas_de_### EMEA": {
+   "ocurrencias": 21,
+   "lineas": 20,
+   "cabecera_anclada": 1
+  }
+ },
+ "PUERTA_PASA": true
+}

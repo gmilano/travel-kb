@@ -24684,3 +24684,211 @@ ese mismo patrón — y si la respuesta tiene significado OPUESTO, el operador e
     entregable: **hallado, MIT, y el error era de CLASE de artefacto**) · la 4 (los cuatro canales de
     empaquetado: **medidos, y sólo dos de cinco rinden**) · la 6 (familia no comercial: **enumerada,
     10 repos, y los 12 bien archivados**). **No re-nominar sin un fichero y un número de línea.**
+
+## Added 2026-12-29 (pasada 118) — la primera autodeclaración que esta KB audita entera SE SOSTIENE y la contradicción vivía entre el README y el scorecard del propio repositorio, el hueco de `ASM` resulta ser de ACCESO A LA NORMA y no de código, y dieciocho pasadas leyeron el cero regional como una propiedad de las regiones
+
+### 1. 🥇🥇🥇 **Auditado el repositorio más consecuente de esta KB: 27 de 27 adaptadores y 77 de 77 agentes existen donde su manifiesto dice** — 2026-12-29, pasada 118
+
+`118-P1` selló *«de los 27 adaptadores declarados, ≥ 20 existen en el árbol como directorio o fichero
+fuente con código»* **en contra de la mayoritaria conocida** (`117-D6`: *«el repositorio se
+contradice»*). ⇒ ✅ **ACIERTO, 27 de 27**, sobre un clon `--depth 1` de **1294 ficheros**, HEAD
+`1be0d6f` del **2026-12-28**.
+
+- **77 de 77 agentes existen** en la ruta que el propio `agents.manifest.json` declara en
+  `source_path`; **64 de 77 (83,1 %) tienen un fichero de test que los nombra** ⇒ `118-P1a` **ACIERTO**
+  (cota `≥ 50 %`); **13 no lo tienen**, y son material de propuesta.
+- **Los 27 adaptadores viven en DOS locus**: 15 en `packages/adapters/` (PMS y canal de alojamiento:
+  `mews`, `apaleo`, `cloudbeds`, `opera-cloud`, `siteminder`, `hotelbeds`, `expedia-rapid`,
+  `priceline`, `ratehawk`, `channex`, `beds24`, `hostaway`, `nuitee-liteapi`, `booking-demand`,
+  `duffel`) y 12 en `packages/connect/src/suppliers/` (aéreo y GDS: `amadeus`, `sabre`,
+  `travelport`, `navitaire`, `verteil`, `accelya`, `airgateway`, `kyte`, `mystifly`, `pkfare`,
+  `trippro`, `haip`). 🔴 **Un recuento sobre un solo directorio habría publicado «15 de 27» como si
+  fuera el árbol entero.**
+- **Concesión releída:** `LICENSE`, **11 357 B**, `sha256:c71d239df917`, **Apache-2.0 con concesión de
+  patente**.
+- 🔴 **No se ejecutó un solo test suyo y no se ejecutará: es código descargado. «3643 passing» está
+  CONTADO (3722 llamadas `it`/`test` en 269 ficheros), no REPRODUCIDO.**
+
+### 2. 🥇🥇 **La contradicción existe y no está donde la cota la buscaba: README 27, scorecard de ingeniería 10, y las dos son ciertas** — 2026-12-29, pasada 118
+
+`docs/engineering/PRODUCTION_DOD_SCORECARD.md`, del mismo repositorio, dice **«10 distribution
+adapters (8 Connect + 2 standalone)»**. **El README cuenta DIRECTORIOS QUE EXISTEN; el scorecard cuenta
+ADAPTADORES CUBIERTOS POR LOS ENSAYOS DEL CAMINO DEL DINERO.**
+🔑 **La cifra que un estudio debe citar no es ninguna de las dos, es la DIFERENCIA: 17 adaptadores que
+existen y no están probados contra fallo inyectado.** ⇒ `Receta P118-2`.
+
+🔴 **Y una corrección a la prosa de la 117, hecha leyendo el fichero que la 117 citó sin abrir:** la 117
+escribió que el repositorio *«admite no estar apto publicando criterios de aptitud en vez de declararse
+apto»*. **Es falso:** el scorecard dice literalmente **`Score: 8 / 8 PASS`** y **«Platform ready for
+builders»**, con cero criterios FAIL o PARTIAL. **Lo que reserva es otra cosa y es más útil:** *«app de
+producto, credenciales vivas de proveedor/PSP e infraestructura Postgres/Redis viva **remain
+deployer-owned***». 📌 **No dice «no estoy listo»: dice «lo que falta es tuyo». Eso es un alcance de
+encargo, no una reserva.**
+
+### 3. 🥇🥇 **El hueco de `ASM` no es de código: es de ACCESO A LA ESPECIFICACIÓN, y seis pasadas lo buscaron donde no estaba** — 2026-12-29, pasada 118
+
+`118-P6` selló *«no hay gramática de `ASM` en el árbol de `felixsastre/typeb-reader`»* ⇒ ✅ **ACIERTO**:
+`grammars/` contiene **exactamente `ssm.hcl` (36 líneas) y `mvt.hcl` (60 líneas)**. **`118-P6a`
+cumplido, y por el propio autor**, que enumera el hueco con nombre: *«It does not read the other
+schedule actions (EQT, CON, ADM, FLT, REV, SKD), the ad hoc schedule message (ASM) or the availability
+message (AVS)»*.
+
+🔑 **El hallazgo que no estaba en la cota:** la gramática es **declarativa en HCL**, así que añadir
+`ASM` es escribir **un fichero de ~40 líneas**. **El código nunca fue el bloqueo.** El bloqueo lo dice
+el autor: *«los mensajes están INVENTADOS… no se han contrastado con los manuales de IATA, que son DE
+PAGO, así que esto no es una implementación compatible y no debe usarse con tráfico real»*.
+⇒ **`Patrón 213`: cuando un hueco sobrevive a cinco pasadas, pregúntate si el bloqueo es de código o de
+acceso a la norma.** 📌 **La frontera del vertical queda trazada: SSIM, SSM/ASM, AIDX y ATPCO son de
+pago; GTFS, GBFS, NeTEx, TOMP y `schema.org` son públicos. Los huecos del primer grupo son partidas de
+compra y certificación; los del segundo se cierran programando.**
+
+### 4. 🥇🥇 **La descubribilidad deja de ser prensa: 44 hoteles italianos, media 43/100, y un validador MIT que lo reproduce — con 0 ★** — 2026-12-29, pasada 118
+
+`118-P4` ⇒ ✅ **ACIERTO, 3 repositorios del vertical** (cota `≥ 1`, con los genéricos excluidos **antes**
+de buscar). El sustrato existe: **[`AdamBenDev/hospitality-geo-standard`](https://github.com/AdamBenDev/hospitality-geo-standard)**
+(MIT, 1090 B, *«2026 Ospivia»*), **[`ckd6020-eng/directhost-finder`](https://github.com/ckd6020-eng/directhost-finder)**
+(MIT, 1076 B) y **[`evelan-de/sanity-plugin-schema-markup`](https://github.com/evelan-de/sanity-plugin-schema-markup)**
+(MIT, 1077 B, con `LodgingBusiness`), más la plantilla **CC0** de
+[`y8y-hq/llms-txt-for-hotels`](https://github.com/y8y-hq/llms-txt-for-hotels).
+
+**El censo que trae el primero:** 44 webs de 4★ y 5★ en 8 destinos italianos — **100 %** sin
+`Offer`/`ReserveAction` cableado a reserva directa, **82 %** sin `/llms.txt` de hotel, **77 %** sin
+entidad `Hotel`/`LodgingBusiness`, **27 %** denegando alguna sonda de rastreador.
+🔴 **Lo tomó un PROVEEDOR del ramo y mide adherencia a su propia lista, no respuestas ni reservas: lo
+declara él mismo y hay que citarlo igual.**
+🔴 **Y la cifra que decide una inversión: los cuatro repositorios suman 0 ★.** 🔑 **La capa que la
+prensa de 2026 llama decisiva tiene hoy sustrato abierto real y ninguna adopción medible. Para un
+estudio eso es un hueco temprano, no una comunidad.** ⇒ `Receta P118-1`.
+
+### 5. 🥇 **`118-P2`: de las ocho concesiones que la 117 «recuperó», NINGUNA tiene un aviso que nombre a su dueño** — 2026-12-29, pasada 118
+
+**Cota sellada: la línea de copyright de `bgyuds72/haji-umroh` no nombra a su dueño** ⇒ ✅ **ACIERTO**:
+dice *«Copyright (c) **2014 - 2017, British Columbia Institute of Technology**»* — **la licencia de
+CodeIgniter, con fechas siete años anteriores al repositorio.**
+
+- **Cinco de los ocho no tienen aviso alguno** (cuatro porque se recuperaron de un **manifiesto**, que
+  declara familia y **nunca** titular), **uno lo tiene de otra organización**, **dos llevan un nombre de
+  persona que este canal no puede ligar al identificador de GitHub.** ⇒ `Patrón 215`.
+- 🔴 **Consecuencia directa, y es una corrección, no un matiz: la fila que esta KB escribió en la
+  pasada 39 —*«Badge MIT falso: la licencia es la de CodeIgniter/BCIT»*— TENÍA RAZÓN, y la
+  «corrección» de la 117 era el error.** La fila se **anotó**, no se reescribió.
+- 🔑 **La regla práctica: `"license": "MIT"` en un `package.json` se archiva como `FAMILIA DECLARADA ·
+  TITULAR DESCONOCIDO`, que no es «permisiva» ni «sin concesión», y para un entregable se resuelve con
+  un correo al autor, no descartando el repositorio.**
+
+### 6. 🔴 **Dieciocho pasadas leyeron mal su propio cero: la consulta regional mide COBERTURA DE PRENSA, no producción de software** — 2026-12-29, pasada 118
+
+`118-P3` ⇒ **las 4 consultas regionales devuelven 0 repositorios nuevos verificados, decimoctava
+consecutiva** (**no puntuable y así se selló**, tasa base 17 de 17). `118-P3a` ⇒ ✅ **ACIERTO: las
+GLOBALES devuelven 4 del vertical**, con la concesión leída del fichero.
+
+🥇 **La lectura nueva: los dos repositorios de ORIGEN APAC más consecuentes de la pasada
+—`alibaba-flyai/flyai-skill` (MIT, 1322 ★) y `Trunks820/Yuntu` (MIT, 54 ★)— llegaron por las consultas
+GLOBALES.** 🔑 **«La consulta regional no devuelve repositorios» no es «la región no publica
+repositorios»: la consulta pregunta por `adoption regulation players` y devuelve exactamente eso —
+prensa y consultoría.** ⇒ **`Patrón 214`.** 📌 **Los repositorios regionales de esta KB llegaron
+siempre por el nombre del PROVEEDOR, de la NORMA o del ORGANISMO, nunca por el de la región.**
+
+### 7. 🥇 **Un gran OTA de APAC publicó su capa de distribución del lado del agente, en MIT** — 2026-12-29, pasada 118
+
+[`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) — **MIT, `main/LICENSE`
+1070 B, 1322 ★, push 2026-11-30** — hace búsqueda y reserva de vuelo, hotel, atracciones y conciertos
+**sobre Fliggy** para Claude Code, OpenClaw y cualquier agente compatible con *skills*. Es la
+materialización abierta del lanzamiento que PhocusWire reportó en marzo de 2026.
+🔑 **Mientras el debate occidental es si el agente podrá reservar, un OTA de APAC ya publicó el
+enchufe.** 📌 **Y una continuación: la 117 archivó `yealexchen/flyai` como vivo y SIN concesión en 52
+rutas; el README de `flyai-skill` enlaza su ficha de ClawHub bajo ese mismo identificador. La relación
+es ese enlace, no una afirmación de esta KB — pero una ausencia de concesión es un ESTADO, no una
+propiedad: conviene re-sondear los «sin licencia» consecuentes antes de darlos por perdidos.**
+
+### 8. 🔧 **Siete defectos, los siete míos, SEIS de ellos impresos por un control antes de que se publicara un solo número, y CINCO son la misma familia: UNA CADENA QUE PARECE OTRA** — 2026-12-29, pasada 118
+
+**`118-D1`** — mi primer auditor de `otaip` buscaba el id del agente **dentro del nombre del fichero** y
+devolvió **«0 de 77 existen»**. **El control positivo salió `False` y el número no se publicó.** Los ids
+son `0.1`, `0.2`… y **cada entrada del manifiesto trae su propio `source_path`**. 🔑 **Cuando el
+artefacto DECLARA dónde vive, se lee ese campo: adivinar la ruta por el nombre es inventarse un canal
+al lado del que te están dando.** 🔴 **Y el daño evitado era máximo: «0 de 77» habría sido la acusación
+más fuerte de esta KB contra un repositorio, y era mía.** ·
+**`118-D2`** — mi extractor de titular casaba la palabra *copyright* **dentro de la prosa legal**: en
+`MobilityData/gbfs` (19 467 B de código legal CC) devolvió *«AND/OR OTHER APPLICABLE LAW…»* como si
+fuera un aviso. **Un aviso lleva AÑO y está ARRIBA; la prosa legal no.** Arreglado exigiendo las dos
+cosas. ·
+**`118-D3`** — 🔴 **`MIT` es subcadena de `transmit`, `limited` y `permitted`**, y mi detector de
+familia por subcadena archivó **CC-BY-3.0 como MIT**. **El error va en dirección PERMISIVA.** Familia
+exacta de `117-D1` (`UNLICENSED`/`Unlicense`). Arreglado con frontera de palabra. **Y el mismo defecto
+tenía un hermano en el resumen: «el titular no nombra al dueño» NO es «el titular es un tercero» —un
+identificador de GitHub no es un nombre legal—, así que se publican TRES clases y no un binario.** ·
+**`118-D4`** — mi lista de 16 familias **no conocía `CC0`** y devolvió `None` sobre 181 bytes que dicen
+*«y8y has waived all copyright»*. 🔴 **Y `gh api search/repositories` archiva esa renuncia de dominio
+público como `NOASSERTION`: es la PRIMERA falla documentada del campo `license` en dirección
+RESTRICTIVA en esta KB**, y descartar material usable también cuesta. ⇒ `Patrón 204` ampliado.
+
+**Y tres más, los tres de MI PROPIA PUERTA, que suspendió contenido CORRECTO antes de dejar commitear:**
+**`118-D5`** — los criterios de la puerta codificaban el flujo de la pasada ANTERIOR y suspendieron el
+entregable principal de ésta: **(a)** *«cero borrados»* es una regla de fichero APPEND-ONLY y esta
+pasada **reescribe 9 filas a propósito** —`git` cuenta cada línea modificada como `-1/+1`—; **(b)** el
+delimitador de cierre del frontmatter está en la **línea 5**, no en la 4; **(c)** **una cabecera de
+tabla markdown legítima casa el patrón de «fila de plantilla»**: lo que la convierte en dato es la
+**ausencia de la fila separadora**, no su texto — **132 cabeceras legítimas se declararon defecto.**
+🔑 **Una puerta cuyos criterios codifican el flujo de la pasada anterior suspende a la siguiente por
+hacer un trabajo distinto. Se arreglan los criterios, no el contenido.** ·
+**`118-D6`** — 🔴 **el cuarto de la misma familia en una sola pasada:** mi detector de *slug de
+ejemplo* usaba `your-?\w*` y marcó **`yourlabpt/pwa_gorjetas`**, el identificador **real** del autor de
+un repositorio que esta KB publica con su MIT de 1078 B y su hash. **El segmento de dueño se ancla
+entero.** ·
+**`118-D7`** — y el séptimo invierte el error: el mismo detector marcaba
+`git clone https://github.com/OWNER/REPO` **dentro de un bloque de código** y la frase *«slugs
+`github.com/owner/repo` distintos»* **en prosa**. 🔑 **El compilador lee FILAS DE TABLA: un comando de
+ejemplo y la descripción de un FORMATO no son datos.** **12 coincidencias de esa clase, cero defectos
+reales.**
+
+📌 **`118-M2`, medido a raíz de `118-D7` y publicado con su tamaño para que nadie lo infle: el
+denominador de esta KB SÍ está contaminado por placeholders —`owner/repo` y `OWNER/REPO` entran en el
+recuento de slugs— y la contaminación es de **2 ids sobre 1979 (0,10 %)**. **Nota a pie, no titular.
+Un número medido y pequeño sigue siendo mejor que uno sin medir.**
+
+📌 **Nota de higiene sobre el censo:** `118-M1` midió al sellar que el operador de ausencia de la 117
+contaba **una sola grafía** y que la deuda de `trip-optimizer` eran **8 filas, no 4**. Ampliado a siete
+grafías salieron **24 coincidencias**, de las que **sólo 9 eran obsoletas: precisión 37,5 %**.
+🔑 **El operador que DESCUBRE una deuda y el operador que la MIDE tienen que ser el mismo, y un `sed`
+sobre las 24 habría estropeado la tabla de correcciones de la 117.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 119
+
+1. 🥇🥇🥇 **LOS 17 ADAPTADORES DE `otaip` QUE EXISTEN Y NO ESTÁN PROBADOS, UNO A UNO.** Es la cifra que
+   `Receta P118-2` manda citar y esta pasada sólo sabe su cardinal. *Pregunta falsable, sin red más allá
+   de un clon: de los 27, ¿cuáles aparecen nombrados en los ensayos del camino del dinero que el
+   scorecard enumera, y cuáles no tienen ni un test propio?* 🔴 **Séllese la lista de los 10 cubiertos
+   ANTES de abrir los tests, tomándola del scorecard, y compárese.** 📌 **Termina en una tabla de
+   adaptador × cobertura, que es lo que una propuesta pone en un anexo.**
+2. 🥇🥇🥇 **`ASM` COMO ENTREGABLE, AHORA QUE SE SABE QUE EL BLOQUEO ES LA NORMA.** `Patrón 213` convierte
+   el hueco en una pregunta de compra. *Pregunta: ¿cuánto cuesta el manual de SSIM de IATA y existe
+   alguna publicación abierta del subconjunto `ASM` (IATA, un Estado, una aerolínea) que permita
+   escribir `asm.hcl` sin comprarlo?* **Acotado: es una pregunta de FUENTES, no de código.**
+3. 🥇🥇 **RE-SONDEAR LOS «SIN CONCESIÓN» MÁS CONSECUENTES.** `yealexchen/flyai` pasó de *sin concesión en
+   52 rutas* (117) a tener un hermano MIT con 1322 ★ (118). *Pregunta: de los 65 slugs del censo de
+   ausencias de la 117, ¿cuántos tienen hoy concesión, y cuántos tienen un repositorio HERMANO bajo otra
+   organización que sí concede?* 🔴 **La segunda mitad es la nueva: un slug no es un producto.**
+4. 🥇 **LA LISTA DE FAMILIAS, ABIERTA POR DISEÑO.** `117-D4` (licencia a medida), `118-D4` (`CC0`): **dos
+   pasadas seguidas en que una lista cerrada no supo nombrar una concesión real.** *Propuesta: que el
+   lector devuelva `FAMILIA DESCONOCIDA + las primeras 200 B del fichero`, nunca `None`, de modo que
+   «no resuelve» deje de parecerse a «no concede».*
+5. 🔴 **LA DESCUBRIBILIDAD, SEGUNDA MITAD: ¿miden algo esos 0 ★?** El censo de Ospivia mide adherencia a
+   una lista, y lo declara. *Pregunta falsable y barata: ¿existe algún repositorio abierto que mida
+   RESPUESTAS DE ASISTENTE o REFERRALS, y no adherencia a una lista?* **Si no existe, el hueco es el
+   ENTREGABLE y hay que decirlo así.**
+6. 🔴 **EL ESTRATO `wallet` (0 de 17) — OCTAVA pasada sin medir.** Sigue siendo la mejor nominación sin
+   tocar. **Declarada, no prometida.**
+7. ⬜ **LA NOMINACIÓN 5 DE LA 101** (ceguera de la API sobre los 236 de `99-M3`): **vigesimotercera
+   pasada sin medir.** Declarado, no prometido.
+8. 🔴 **BLOQUEO DE ENTORNO, NO DE CÓDIGO:** `*.europa.eu` (**decimoquinta pasada**), `camara.leg.br`,
+   `senado.leg.br` y `www.phocuswright.com`. **Mientras sigan, «no hay regulación hallada» en EMEA y
+   LATAM significa «no la he podido leer». Decisión del dueño.**
+9. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — CUADRAGÉSIMA SEXTA pasada.** Decenas de miles de
+   filas bajo **ninguna concesión**. **Bloqueo nombrado, decisión del dueño.**
+10. ✅ **CERRADO, NO RE-NOMINAR:** la nominación 1 de la 117 (auditar `otaip`: **hecho, 27 de 27 y
+    77 de 77, y la contradicción estaba entre su README y su scorecard**) · la 3 (re-escribir las filas
+    obsoletas: **hecho, 9 de 24 reescritas, clasificadas las 24**) · la 4 (descubribilidad como medida:
+    **hecha, con censo y validador MIT**) · la 6 (`ASM` por separado: **medido, no está, y el bloqueo es
+    la norma de pago**). **La nominación 2 de la 117 (canal `package.json` sobre los 1977 slugs) NO se
+    intentó y se declaró en el sello: sigue viva.** **No re-nominar sin un fichero y un número de línea.**

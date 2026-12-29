@@ -560,6 +560,39 @@ que conozcan. **No es un precio de software; es la medida del dolor que el softw
 ## Opportunities by region
 
 ### North America
+#### Añadido pasada 118 (2026-12-29) — el suelo del cierre llega a su DÉCIMA pasada sin moverse, y la horquilla que se publica encima de él tiene 35 puntos de ancho
+
+**Lo que esta pasada confirma y no mueve:** el cierre agentic sigue **por debajo del 1–2 % del
+volumen** en los mayores actores (Skift, balance de 2026) — **DÉCIMA pasada consecutiva**.
+📌 **Diez medidas planas: «es pronto» dejó de ser una lectura disponible hace tres pasadas.**
+
+🔴 **Y el dato nuevo es una advertencia sobre cómo se cita la región:** la cobertura de la conferencia
+de Phocuswright 2026 recoge estimaciones de que **los agentes de IA podrían reservar entre el 15 % y
+el 50 % de los billetes aéreos en dos años**. 🔑 **Una horquilla de 35 puntos de ancho no es un
+pronóstico: es la declaración de que nadie lo sabe.** **Esta KB la publica para que no se vuelva a
+encontrar sin su anchura al lado, y la pone junto al < 1–2 % medido, que es la única cifra con
+denominador.**
+
+**Adopción, con su fuente:** Deloitte (*2026 travel industry outlook*) mantiene que el uso de IA
+generativa en la planificación **se triplicó entre 2023 y 2025**, con los millennials a la cabeza
+— **crecimiento del INTERÉS, no del cierre**, y las dos cifras conviven sin contradecirse.
+
+**Regulación:** la Casa Blanca publicó en **marzo de 2026** recomendaciones legislativas para un
+**marco federal de IA**, que la prensa sectorial lee como simplificación del cumplimiento para las
+empresas de viaje; **la disputa viva no es la IA sino el PRECIO** (altexsoft). Los reguladores
+norteamericanos apuntan a **discriminación en precios, asignación de asiento y prioridad de atención**.
+**Deloitte sitúa la supervisión tecnológica y la regulación climática en su lista de vigilancia de
+2026.** 🔴 **Todo lo anterior es prensa sectorial y recapitulación de eventos, no texto regulatorio
+primario: marcado como tal.**
+
+**Actores nombrados en la propia cobertura:** United, Hilton, Airbnb, Booking Holdings, Expedia,
+Google y Meta en Phocuswright; **Google movió la reserva hotelera agentic a prueba en vivo en EE. UU.
+en agosto de 2026**; Frontier incorporó los módulos de mantenimiento con IA de AVIATAR (dic. 2025).
+
+🔴 **Cero repositorios nuevos verificados de la consulta regional de North America, DECIMOCTAVA pasada
+consecutiva del canal.** **Y por `Patrón 214`, esta pasada deja de leer ese cero como una propiedad de
+la región: es una propiedad de la consulta.**
+
 #### Añadido pasada 117 (2026-12-29) — el suelo del cierre llega a su NOVENA pasada sin moverse, y el crecimiento de 2026 resultó ser de PRECIO, no de viajeros
 
 **Lo que esta pasada confirma y no mueve:** el cierre agentic sigue en **< 1–2 % del volumen** en los
@@ -4480,6 +4513,49 @@ pasada halló **un solo puente norteamericano** (`OneBusAway/onebusaway-gtfs-rea
 Apache-2.0, **56 meses sin push**) frente a **siete europeos**.
 
 ### EMEA
+#### Añadido pasada 118 (2026-12-29) — por primera vez la amenaza de EMEA tiene una MEDICIÓN con muestra y método, y es italiana: 44 hoteles, media 43/100, 77 % sin entidad `Hotel`
+
+🥇🥇 **El cambio de esta pasada en EMEA no es una cifra de mercado: es que la amenaza que la 117
+nombró —la VISIBILIDAD— deja de ser prensa.** El censo técnico de noviembre de 2026 publicado
+**dentro de un repositorio MIT** ([`AdamBenDev/hospitality-geo-standard`](https://github.com/AdamBenDev/hospitality-geo-standard),
+`main/LICENSE` 1090 B, *«2026 Ospivia»*) midió **44 webs de hotel italianas de 4★ y 5★ en 8 destinos**:
+
+| Medida | Resultado |
+|---|---|
+| Puntuación técnica media | **43 / 100**; **0 %** por encima de 70 |
+| Sin ≥ 4 de 8 hechos prácticos en portada (aparcamiento, ZTL, carga eléctrica, ascensor, horarios) | **100 %** |
+| Sin `Schema.org Offer`/`ReserveAction` cableado a la reserva directa | **100 %** |
+| Sin entidad `Schema.org Hotel`/`LodgingBusiness` en portada | **77 %** |
+| Sin `/llms.txt` específico de hotel | **82 %** (73 % ausente, 9 % plantilla genérica de plugin) |
+| Denegó al menos una sonda de rastreador de IA | **27 %** *(por confirmar en logs, lo dice la fuente)* |
+
+🔴 **Quién la tomó, dicho antes que la cifra: Ospivia es PROVEEDOR del ramo y el censo mide el problema
+que su producto resuelve. El propio repositorio declara que el índice mide adherencia a su lista
+técnica, NO las respuestas de los asistentes ni las reservas.** 🔑 **Aun así es la mejor evidencia de
+descubribilidad que esta KB tiene, porque es la única con muestra, destino, método y un validador
+abierto que la reproduce.**
+
+**Adopción del lado del viajero:** Marriott Bonvoy encuestó a **más de 22 000 adultos en 11 mercados**
+de EMEA: **más de la mitad** ya ha usado IA para planificar o investigar un viaje, **50 %** está
+abierto a usarla para reservar alojamiento, y **más del 70 % de los de 18–24 años** la usa *«todo el
+tiempo»* para planificar.
+**Del lado del operador, el freno está nombrado y cuantificado:** privacidad y seguridad del dato
+**46 %**, coste **42 %**, **dificultad de integrar con sistemas heredados 40 %**.
+📌 **Esos tres frenos son, literalmente, la descripción de un encargo de integración.**
+
+**Inversión:** las startups europeas de IA en viaje levantaron **158 M$ en los tres primeros
+trimestres de 2026**, **más del 20 % de la financiación de riesgo europea divulgada del vertical**
+(Skift). **Accor** desplegó gestión de ingresos con IA con **IDeaS**; **Finnair**, un sistema de
+pedidos con IA; **Trip.com** declaró **~+400 % interanual** en volumen de pedidos asistidos por IA.
+
+**Regulación:** la **Ley de IA de la UE** entra en plena aplicación, en un mercado **fragmentado** —el
+encuadre de Skift para su cumbre europea es que la IA en viaje *«tiene que demostrar que funciona a
+través de fronteras»*. 🔴 **`*.europa.eu` sigue sin ser alcanzable desde este entorno: DECIMOQUINTA
+pasada. Bloqueo de ENTORNO, no de código; decisión del dueño.**
+
+🔴 **Cero repositorios nuevos verificados de la consulta regional de EMEA.** **El sustrato EMEA de esta
+pasada (el validador italiano) llegó por una consulta GLOBAL de descubribilidad** ⇒ `Patrón 214`.
+
 #### Añadido pasada 117 (2026-12-29) — la amenaza de EMEA deja de ser la licencia y pasa a ser la VISIBILIDAD, y por primera vez la inversión trae su porcentaje además de su cifra
 
 🥇🥇 **El dato nuevo y estructural para la región: el riesgo del hotelero independiente europeo ya no
@@ -9334,6 +9410,44 @@ construir producto propietario sobre la capa de transporte — EXCEPTO en NeTEx,
 copyleft.** ⇒ `Patrón 202`.
 
 ### APAC
+#### Añadido pasada 118 (2026-12-29) — es la única región de esta pasada cuya afirmación de prensa tiene un ARTEFACTO ABIERTO detrás, y lo publica el propio OTA: MIT y 1322 ★
+
+🥇🥇 **El hallazgo regional de la pasada.** PhocusWire publicó en marzo de 2026 que **Fliggy lanzó una
+*skill* de viaje para agentes de IA**, de modo que un desarrollador pueda añadir reserva *«sin
+integración compleja»*. **Esta pasada encontró esa capa publicada en abierto:**
+[`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) — **MIT leída de
+`main/LICENSE`, 1070 B, *«Copyright (c) 2026 alibaba-flyai»*, 1322 ★, push del 2026-11-30** — búsqueda
+y reserva de vuelo, hotel, atracciones y conciertos **sobre Fliggy**, para Claude Code, OpenClaw y
+cualquier agente compatible con *skills*.
+
+🔑 **Es la primera vez en 118 pasadas que un gran OTA publica su capa de distribución del lado del
+agente bajo licencia permisiva, y que esta KB puede nombrarla con fichero, bytes y titular.**
+📌 **Y recoloca la tesis central: donde Occidente discute si el agente podrá reservar, un OTA de APAC
+ya publicó el enchufe para que reserve.** **Segundo repositorio del vertical, también APAC:**
+[`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) (MIT, 1066 B, 54 ★, Python/FastAPI/React),
+con **POI verificados y generación de road-book con hechos controlados** — la arquitectura exacta que
+esta KB recomienda contra la alucinación.
+
+**Adopción, con sus fuentes y sus metodologías distintas, declaradas:** **64 % de los viajeros de APAC**
+usa herramientas de IA al planificar o durante el viaje (Skift/Booking.com, abril 2026); **79 % de las
+empresas de viaje de APAC** usa IA hoy y **97 %** prevé usarla (Expedia Group, *Future of APAC Travel
+2026*). 🔴 **Son encuestas distintas con metodologías distintas: no se suman ni se promedian.**
+El analista de Phocuswright describe el salto como *«una progresión natural»*, más que una ruptura.
+
+**Regulación, y es la pieza más concreta de cualquier región esta pasada:** el regulador de mercado
+chino **multó a Trip.com Group con 763 M$ por infracciones antimonopolio** (PhocusWire, julio 2026).
+🔴 **De reglas específicas de IA en viaje para APAC, las consultas no devolvieron nada: hueco
+declarado, no cobertura.**
+
+**Actores:** los OTA chinos **exportando primero a APAC** y luego de forma selectiva fuera
+(Phocuswright); **superapps** capitalizando la frecuencia de uso; **HBX Group** posicionándose como
+plataforma de equilibrio competitivo regional.
+
+🔴 **Cero repositorios nuevos verificados de la consulta regional de APAC** — **y los dos repositorios
+APAC de esta pasada llegaron por consultas GLOBALES.** ⇒ **`Patrón 214`, y éste es su caso
+demostrativo: diecisiete pasadas leyeron el cero regional como silencio de la región, y la región
+estaba publicando a 1322 ★.**
+
 #### Añadido pasada 117 (2026-12-29) — la región sigue arriba en las dos mitades, y el hueco regulatorio se estrecha a una lista de países con nombre
 
 **Adopción, y sigue siendo la más alta de las cuatro regiones por los dos lados** (sin cifra nueva
@@ -13690,6 +13804,41 @@ plano aéreo —donde APAC pesa más— es precisamente el que **no tiene ni un 
 (`ssim ndc` y `padis ndc converter` ⇒ `total_count` **0** los dos).
 
 ### LATAM
+#### Añadido pasada 118 (2026-12-29) — tercera pasada consecutiva sin hallar regulación de IA propia de la región, y esta vez se dice por qué: dos de las tres fuentes primarias están bloqueadas por el ENTORNO
+
+**Adopción:** la investigación patrocinada por Booking.com sitúa a **América Latina a la cabeza mundial
+en FAMILIARIDAD con la IA: 89 %** de los encuestados declara conocerla y entender cómo funciona.
+🔑 **Familiaridad no es uso y uso no es reserva** — y el suelo de cierre de Skift (**< 1–2 % del
+volumen en los mayores actores**) es global y aplica también aquí. 📌 **Las tres cifras deben citarse
+juntas o ninguna significa nada: 89 % conoce, una minoría usa, casi nadie reserva.**
+
+**Tamaño:** el mercado de IA en turismo de la región se estima en **~93,7 M$ (2024)** con proyección a
+**~372,6 M$ (2029)** — **[sin verificar]**: es una estimación de casa de análisis de pago, sin
+metodología publicada accesible. 🔴 **Se publica con la marca puesta, no como dato establecido.**
+
+**Casos de Estado, y van tres pasadas seguidas encontrando uno nuevo:** **Perú integró un asistente
+virtual de viaje con IA en la propia plataforma oficial `Peru.travel`**, y la app de viaje de **Chile**
+incorpora asistencia con IA. 📌 **El patrón regional de LATAM que esta KB lleva midiendo desde la 114
+se confirma otra vez: el primer integrador serio de IA en viaje en la región es con frecuencia el
+ESTADO, no el OTA.**
+
+**Actores privados:** **Rappi** empujando personalización y fidelidad con IA en viaje (PhocusWire,
+enero 2026); **Civitatis**; y el encuadre de Skift para la región — *«crecimiento, pero no a cualquier
+precio»*. **Expansión (MX) publica el otro lado:** *«la IA cambia los viajes pero las empresas
+arrastran sistemas rezagados»* — **el mismo freno de integración que EMEA cuantificó en 40 %.**
+
+🔴🔴 **REGULACIÓN: NADA, Y SE EXPLICA POR QUÉ, que es distinto de no encontrarla.** La consulta regional
+no devolvió una sola norma de IA aplicable al viaje en la región. **Y las dos fuentes primarias que lo
+resolverían —`camara.leg.br` y `senado.leg.br`, donde vive el PL 2338— NO SON ALCANZABLES DESDE ESTE
+ENTORNO.** 🔑 **Esto no es un hueco de la región: es un hueco de MI ACCESO, y confundirlos sería
+exactamente el error que `Patrón 214` acaba de nombrar para los repositorios.** **Tercera pasada
+consecutiva. Bloqueo nombrado; decisión del dueño.**
+
+🔴 **Cero repositorios nuevos verificados de la consulta regional de LATAM, decimoctava pasada.** **Y
+una comprobación que esta pasada sí puede ofrecer: de los 1977 slugs de esta KB, los hallazgos
+LATAM de las últimas pasadas (`ipea/gtfs2gps`, herramientas de movilidad brasileñas) llegaron todos
+por el NOMBRE DE LA NORMA o del ORGANISMO, nunca por el de la región.** ⇒ `Patrón 214`.
+
 #### Añadido pasada 117 (2026-12-29) — un TERCER caso de Estado, y la herramienta MIT de movilidad que esta KB tenía escrita como «sin licencia» era brasileña otra vez
 
 🥇🥇 **El patrón regional que esta KB lleva tres pasadas nombrando suma su tercer caso: en LATAM
@@ -25486,3 +25635,66 @@ ahora un planificador argentino ⚠️ sin ficha oficial alcanzable).
 **Puntero regional para la pasada 118** (líneas de `### North America`, `### EMEA`, `### APAC`,
 `### LATAM` y `## Posicionamiento Globant` en este fichero, medidas tras el append):
 **562** · **4482** · **9336** · **13692** · **18517**
+
+---
+
+## Tamaño del mercado — addendum de la pasada 118 (2026-12-29): la horquilla más ancha del año, publicada con su anchura
+
+| Cifra | Valor | Fuente | Qué denominador tiene |
+|---|---|---|---|
+| Cierre agentic en los mayores actores | **< 1–2 % del volumen** | Skift, balance 2026 | ✅ **volumen de reservas** — la única con denominador, **décima pasada plana** |
+| Billetes aéreos que reservarían agentes en 2 años | 🔴 **15 % – 50 %** | estimaciones recogidas en Phocuswright 2026 | 🔴 **ninguno: 35 puntos de ancho** |
+| Negocios de viaje que usan IA generativa | **83 %**, con **88 %** declarando impacto positivo | Phocuswright 2026 | autodeclaración de empresa |
+| Ejecutivos que experimentan o escalan IA agentic | **61 %** | Phocuswright 2026 | autodeclaración |
+| Empresas de viaje de APAC que usan IA | **79 %** hoy, **97 %** previsto | Expedia Group APAC 2026 | autodeclaración, muestra regional |
+| Viajeros de APAC que usan IA al planificar | **64 %** | Skift / Booking.com, abr. 2026 | encuesta de consumidor |
+| Viajeros EMEA que han usado IA para planificar | **> 50 %**, 22 000+ adultos, 11 mercados | Marriott Bonvoy 2026 | encuesta de consumidor |
+| Familiaridad con IA en LATAM | **89 %** | patrocinado por Booking.com | encuesta, **patrocinada** |
+| IA en turismo LATAM | 93,7 M$ (2024) → 372,6 M$ (2029) | casa de análisis de pago | 🔴 **[sin verificar]** |
+
+🔑 **La lectura de esta tabla, y es la misma desde la pasada 110: hay nueve cifras de INTENCIÓN y una
+de CIERRE, y la de cierre lleva diez pasadas sin moverse.** 🔴 **La novedad de la 118 es peor que una
+cifra plana: la estimación más citada del año (15–50 %) tiene una anchura que la hace inservible, y
+aun así se repite sin ella.**
+
+---
+
+## Pasada 118 (2026-12-29) — lectura cruzada de las cuatro regiones
+
+1. 🥇 **Sólo una región de las cuatro tiene, esta pasada, un ARTEFACTO ABIERTO detrás de su titular de
+   prensa: APAC.** `alibaba-flyai/flyai-skill`, MIT, 1322 ★, publicado por el propio OTA.
+   **North America tiene horquillas, EMEA tiene encuestas y un censo de proveedor, LATAM tiene casos
+   de Estado y una fuente bloqueada.**
+2. 🥇 **La descubribilidad pasó de tendencia a medida, y la medida es EMEA:** 44 hoteles italianos,
+   media 43/100, 77 % sin entidad `Hotel`. **Con validador MIT que la reproduce y 0 ★ de adopción.**
+3. 🔴 **El freno es el mismo en las cuatro y está cuantificado sólo en una:** integración con sistemas
+   heredados, **40 %** de los hoteleros de EMEA (y la prensa mexicana lo describe con otras palabras
+   para LATAM). **Es la partida de trabajo más grande del vertical y no la dice ningún titular.**
+4. 🔴 **Dieciocho pasadas de consulta regional sin un solo repositorio, y esta pasada deja de
+   atribuirlo a las regiones** (`Patrón 214`): la consulta pregunta por *«adoption regulation
+   players»* y devuelve exactamente eso. **Los repositorios regionales llegan por el nombre del
+   proveedor, de la norma o del organismo.**
+5. 🔴 **Dos bloqueos de entorno siguen vivos y deciden qué puede saber esta KB:** `*.europa.eu`
+   (decimoquinta pasada) y `camara.leg.br` / `senado.leg.br` (tercera). **Mientras sigan, «no hay
+   regulación hallada» en EMEA y LATAM significa «no la he podido leer».**
+
+### 🔧 Higiene de esta pasada
+
+- ✅ **`118-P5` ACIERTO: desfase `[0,0,0,0,0]`** contra **`git show HEAD:intel/market.md`** —el fichero
+  ANTES de tocarlo (`115-D7`)—. **562 · 4482 · 9336 · 13692 · 18517**, exactamente lo que la 117
+  publicó. ⇒ **la racha honesta de desfase cero llega a 18.** **Medido dos veces: al sellar y en el
+  instrumento.**
+- ✅ **`118-P5a` ACIERTO, contado con regex anclada a línea sobre el fichero releído** (`115-D8`,
+  `116-D9`): **una** `## Opportunities by region`, **cuatro** `###`, **cero** `### Global`, **cuatro**
+  bloques `#### Añadido pasada 118`, cada uno bajo su región.
+- 🔴 **Control de `116-D9` reproducido, y la predicción de la 117 se cumple con número: la subcadena
+  `### EMEA` contaba `19` al sellar y cuenta `21` tras el append de esta pasada** (la 117 midió 17; la
+  116, 13) **y la cabecera real anclada a línea sigue siendo UNA.** 🔑 **El falso positivo crece dos
+  por pasada que escribe prosa: es medible, es monótono, y se publican las DOS lecturas —antes y
+  después del append— porque publicar sólo una deja sin ver de dónde viene el crecimiento.**
+- 🔧 **`118-P2a`: dos filas de este fichero (`13712`, `13713`) NO se tocaron** — pertenecen a la tabla
+  de correcciones de la 117 y decir «sin concesión» en su columna *antes* es su función.
+
+**Puntero regional para la pasada 119** (líneas de `### North America`, `### EMEA`, `### APAC`,
+`### LATAM` y `## Posicionamiento Globant` en este fichero, medidas tras el append):
+**562** · **4515** · **9412** · **13806** · **18666**

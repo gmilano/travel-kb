@@ -1,0 +1,82 @@
+{
+ "CERO_RED": true,
+ "prepend": {
+  "agents/trending.md": {
+   "insertado_en_la_linea": 17,
+   "lineas_insertadas": 105
+  },
+  "repos/trending.md": {
+   "insertado_en_la_linea": 16,
+   "lineas_insertadas": 70
+  }
+ },
+ "append_lineas": {
+  "agents/top.md": 84,
+  "repos/foundations.md": 72,
+  "verticals/solutions.md": 36,
+  "compose/patterns.md": 154,
+  "intel/trends.md": 184
+ },
+ "market": {
+  "## Opportunities by region (anclado)": 1,
+  "### North America": 1,
+  "### EMEA": 1,
+  "### APAC": 1,
+  "### LATAM": 1,
+  "### Global (debe ser 0)": 0,
+  "#### Añadido pasada 118 (debe ser 4)": 4,
+  "116_D9_la_SUBCADENA_### EMEA_cuenta": 21,
+  "PUNTERO_PARA_LA_119": {
+   "North America": 562,
+   "EMEA": 4515,
+   "APAC": 9412,
+   "LATAM": 13806,
+   "Posicionamiento Globant": 18666
+  },
+  "bloques_118_por_region": {
+   "North America": 1,
+   "EMEA": 1,
+   "APAC": 1,
+   "LATAM": 1
+  }
+ },
+ "lineas": {
+  "antes": {
+   "agents/top.md": 8142,
+   "agents/trending.md": 6561,
+   "repos/foundations.md": 8419,
+   "repos/trending.md": 7567,
+   "verticals/solutions.md": 4978,
+   "intel/market.md": 25489,
+   "intel/trends.md": 24687,
+   "compose/patterns.md": 14386
+  },
+  "despues": {
+   "agents/top.md": 8226,
+   "agents/trending.md": 6666,
+   "repos/foundations.md": 8491,
+   "repos/trending.md": 7637,
+   "verticals/solutions.md": 5014,
+   "intel/market.md": 25700,
+   "intel/trends.md": 24871,
+   "compose/patterns.md": 14540
+  },
+  "delta": {
+   "agents/top.md": 84,
+   "agents/trending.md": 105,
+   "repos/foundations.md": 72,
+   "repos/trending.md": 70,
+   "verticals/solutions.md": 36,
+   "intel/market.md": 211,
+   "intel/trends.md": 184,
+   "compose/patterns.md": 154
+  }
+ },
+ "serie_de_ruido": {
+  "id_publicado": 58,
+  "apariciones_de_la_etiqueta_en_agents_trending": 1,
+  "apariciones_en_los_otros_siete": 0,
+  "declarado": "desde la pasada 115 la serie es un IDENTIFICADOR SIN MEDICION: no se corrio aguja alguna"
+ },
+ "CERO_BORRADOS": true
+}

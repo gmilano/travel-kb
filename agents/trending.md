@@ -14,6 +14,111 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 118: 🥇🥇🥇 **la primera autodeclaración que esta KB audita entera SE SOSTIENE —27 de 27 adaptadores y 77 de 77 agentes existen donde su manifiesto dice— y la contradicción no estaba entre el repositorio y el árbol, sino entre el README y el SCORECARD DE INGENIERÍA DEL PROPIO REPOSITORIO: 27 frente a 10, y las dos cifras son ciertas porque miden cosas distintas**
+
+> **Serie de ruido #58** (`compose/pasada118_medida_local.py`). 🔴 **El id NO se lee del campo de
+> flota: `rotation.json` dice `travel: 23` y el máximo ETIQUETADO en los ficheros es `#57` ⇒ se
+> publica desde `max(23, 57) + 1`. TRIGÉSIMA pasada en que el campo miente, siempre por debajo (34
+> ids).** Operador anclado en la **ETIQUETA semántica** `Serie de ruido #(\d+)` (obligación 143), con
+> los dos controles corridos antes de usar el valor; **el operador de MARCA admite 195 lecturas de más
+> y llega a `#1902`**.
+> 🔴 **Y se declara lo que el id NO es: desde la pasada 115 la serie de ruido es un IDENTIFICADOR SIN
+> MEDICIÓN — no se corrió ninguna aguja de ruido en esta pasada ni en las tres anteriores.** Un
+> número que se publica por continuidad no debe parecer un experimento.
+
+### 🥇 `118-P1` — auditoría de `TelivityAI/otaip` contra su propia autodeclaración: **ACIERTO, 27 de 27** (cota `≥ 20 de 27`)
+
+La 117 halló el repositorio más consecuente de esta KB y **sólo verificó su licencia**. Esta pasada lo
+clonó (`git clone --depth 1`, **1294 ficheros**, HEAD `1be0d6f` del **2026-12-28**) y contó.
+
+| Declarado | Dónde lo declara | Medido en el árbol | Veredicto |
+|---|---|---|---|
+| **77 agentes** | README (×5) y `agents.manifest.json` (`total`, `with_contract`, 77 entradas) | **77 de 77 existen** en la ruta que el propio manifiesto da en `source_path` | ✅ **exacto** |
+| **27 adaptadores de distribución** | README | **27 directorios con TypeScript de fuente**, en **DOS locus**: 15 en `packages/adapters/` + 12 proveedores en `packages/connect/src/suppliers/` (+ `_template`, excluido por ser andamio) | ✅ **exacto** |
+| **3643 tests** (+19 skipped) | `docs/engineering/PRODUCTION_DOD_SCORECARD.md` | **3722 llamadas `it`/`test` en 269 ficheros**, 1000 `describe` | ✅ **compatible** (+1,6 % sobre 3662; `it.each` cuenta una vez por sitio) |
+| **77/77 con contrato de pipeline** | manifiesto, verificado en CI por `pnpm gen:manifest --check` | 77 entradas con `has_contract: true` | ✅ |
+
+- **`118-P1a`: ACIERTO, 83,1 %** (cota `≥ 50 %`). **64 de los 77 agentes tienen un fichero de test que
+  los nombra**; **13 no** (`1.5`, `1.6`, `1.9`, `2.5`, `2.6`, `2.7`, `5.4`, `7.3`, `7.4`, `7.5`,
+  `7.6`, `20.8` y uno más). 📌 **Los 13 sin test son material de propuesta: son exactamente los
+  agentes que un estudio tendría que cubrir antes de ponerlos en un camino de dinero.**
+- 🥇🥇 **LA CONTRADICCIÓN REAL, Y NO ES LA QUE LA COTA BUSCABA:** el README dice **27 adaptadores** y
+  el **scorecard de ingeniería del mismo repositorio** dice **«10 distribution adapters (8 Connect +
+  2 standalone)»**. **Ninguna de las dos miente: el README cuenta DIRECTORIOS QUE EXISTEN y el
+  scorecard cuenta ADAPTADORES CUBIERTOS POR LOS ENSAYOS DEL CAMINO DEL DINERO.**
+  🔑 **Y ésa es justo la cifra que un estudio necesita: 27 existen, 10 están probados contra fallo
+  inyectado. La diferencia —17 adaptadores— es la partida de trabajo.**
+- 🔴 **CORRECCIÓN A LA PROSA DE LA 117, leyendo el fichero que la 117 citó sin abrir:** la 117 escribió
+  que *«el propio repositorio admite no estar apto publicando criterios de aptitud en vez de
+  declararse apto»*. **Es falso.** `PRODUCTION_DOD_SCORECARD.md` dice literalmente
+  **`**Score: 8 / 8 PASS**`** y **«Platform ready for builders»**, con **0 criterios FAIL o PARTIAL**.
+  **Lo que sí reserva es otra cosa, y es más útil:** *«Product app (OTA/TMC/airline UX), live supplier/
+  PSP credentials, and live Postgres/Redis infrastructure remain **deployer-owned** on top of OTAIP»*.
+  📌 **No dice «no estoy listo»: dice «lo que falta es tuyo». Eso no es una reserva, es un alcance de
+  encargo.**
+- **Concesión releída del fichero esta pasada:** `LICENSE`, **11 357 B**, `sha256:c71d239df917`,
+  **Apache-2.0 con concesión de patente** (`patent` presente en el cuerpo).
+- 📌 **Otros números suyos, medidos de paso:** **21 paquetes `@otaip/*` publicables**, **12 etapas
+  operativas**, **65 marcadores `TODO: DOMAIN_QUESTION`** indexados, **13 specs YAML** en
+  `agents/specs/` (de 77 agentes ⇒ **la mayoría son code-backed, no spec-backed**), y un TCK de
+  conformidad de adaptadores (`runAdapterTck`).
+- 🔴 **Lo que sigue SIN verificar, declarado:** no se ejecutó un solo test suyo —**ni se ejecutará: es
+  código descargado**— así que *«3643 passing»* está **contado estáticamente, no reproducido**; y la
+  tercera cifra del autor vive **fuera** del repositorio: su propio artículo en `dev.to` se titula
+  **«70 ai agents…»**. 🔑 **Dentro del artefacto las cifras concuerdan; la que discrepa está en el
+  marketing. Es la inversión exacta de `117-D6`.**
+
+### `118-P6` — `ASM`, acotado a un repositorio y un directorio: **ACIERTO, no está** (cota: no está)
+
+`felixsastre/typeb-reader` clonado (**24 ficheros**). `grammars/` contiene **exactamente dos**
+ficheros: **`ssm.hcl` (36 líneas)** y **`mvt.hcl` (60 líneas)**. **No hay `asm.hcl` ni analizador de
+`ASM` en ninguna parte del árbol.**
+
+- ✅ **`118-P6a` cumplido, y lo cumple el propio autor mejor que yo:** su README enumera el hueco
+  **con nombre y letra** — *«It does not read the other schedule actions (**EQT, CON, ADM, FLT, REV,
+  SKD**), the ad hoc schedule message (**ASM**) or the availability message (**AVS**)»*.
+  **Soporta hoy: `SSM` con `NEW`, `CNL`, `RPL`, `TIM`; `MVT` con `AD`, `AA`, `ED`, `NI`.**
+- 🥇 **El tamaño del hueco, medido en vez de adjetivado:** la gramática es **declarativa en HCL**
+  (`message "SSM" { line "action" { pattern = "^(?P<action>NEW|CNL|RPL|TIM)$" } … }`), con `kinds`,
+  `when` y `not_before`. ⇒ **añadir `ASM` es escribir un fichero de ~40 líneas y un `.feature`**, no
+  un analizador.
+- 🔴🔴 **Y el bloqueo real NO es de código, y esta KB lleva seis pasadas buscándolo donde no está.**
+  Literal del autor: *«Every message in this project is **invented**… They have not been checked
+  against the **IATA manuals, which are paid**, so this is not a compatible implementation and should
+  not be used with real traffic»*. 🔑 **El hueco de `ASM` no es un hueco de implementación: es un
+  hueco de ACCESO A LA ESPECIFICACIÓN. La gramática se escribe en una tarde; el manual cuesta dinero
+  y sin él nada de lo escrito es conforme.** ⇒ `Patrón 213`.
+  📌 **Licencia releída: `main/LICENSE`, 1069 B, MIT, *«Copyright (c) 2026 Felix Sastre»*.**
+
+### 🆕 Agentes nuevos verificados por las consultas GLOBALES (`118-P3a`: **ACIERTO, 4 del vertical**)
+
+**Tres canales por fila: `git ls-remote` (existe), `search/repositories` (metadatos) y
+`raw.githubusercontent.com` (la concesión, LEÍDA del fichero, con ruta y bytes).** **16 grafías × 2
+ramas**, la británica `LICENCE` y `COPYING` incluidas (`retail` 89-D9 costó dos Apache-2.0 por sondear
+cuatro).
+
+| Agente / skill | Repo | Concesión (ruta · bytes · titular) | ★ | Push | Región | Qué es |
+|---|---|---|---|---|---|---|
+| 🥇 **FlyAI Skill** | [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | **MIT** · `main/LICENSE` · 1070 B · *«2026 alibaba-flyai»* | **1322** | 2026-11-30 | **APAC** | **Skill de búsqueda y reserva de vuelo, hotel, atracciones y conciertos sobre Fliggy, para Claude Code / OpenClaw y cualquier agente compatible con skills.** Es la capa de DISTRIBUCIÓN del lado del agente, publicada por el propio OTA |
+| **Yuntu (云图旅行)** | [Trunks820/Yuntu](https://github.com/Trunks820/Yuntu) | **MIT** · `main/LICENSE` · 1066 B · *«2026 Trunks820»* | 54 | 2026-11-23 | **APAC** | Motor de planificación con **selección de POI reales, horario en ruta y generación de road-book con hechos controlados**; Python + FastAPI + React + PostgreSQL |
+| **Hospitality GEO validator** | [AdamBenDev/hospitality-geo-standard](https://github.com/AdamBenDev/hospitality-geo-standard) | **MIT** · `main/LICENSE` · 1090 B · *«2026 Ospivia»* | 0 | 2026-11-21 | **EMEA (IT)** | Especificación + **validador CLI sin dependencias** de `/llms.txt`, `/llms-full.txt` y `Schema.org Hotel @graph` para motores de respuesta — **el sustrato de `118-P4`** |
+| **DirectHost Finder** | [ckd6020-eng/directhost-finder](https://github.com/ckd6020-eng/directhost-finder) | **MIT** · `main/LICENSE` · 1076 B · *«2026 boodle (DirectHost)»* | 0 | 2026-12-11 | Global | Localiza al **operador detrás de un anuncio de OTA** y sus canales directos; trae `SKILL.md` de agente y `llms.txt` para 10 plataformas |
+
+🔴 **Y los que NO se escriben como agentes del vertical, declarados para que nadie los vuelva a
+buscar** (`retail` 89-P5, tercera pasada aplicándolo): **`zero-to-mastery/travel-guide`** (MIT, 120 ★,
+`master/LICENSE` 1072 B, *«Copyright (c) 2019 Zero To Mastery»*) es un **proyecto de bootcamp de 2019
+con `push` reciente**: 120 ★ no lo hacen una base. **`Ktemiaa/ktemia-docs`** (MIT, 2 ★) es
+**documentación de API**, no código. **`evelan-de/sanity-plugin-schema-markup`** (MIT, 1077 B,
+*«2023 Operation Nation LLC»*) es un plugin de CMS con soporte `LodgingBusiness`: **pertinente para
+`118-P4`, no un agente.**
+
+🔴 **`pydevcasts/travelai`, SEGUNDA CONFIRMACIÓN de `Patrón 211`:** `ls-remote` **falla** y
+`search/repositories` devuelve **422 «the resources do not exist»** — **el mismo 422 que la 117 midió
+sobre dos repositorios VIVOS.** 📌 **Dos pasadas seguidas: el 422 no distingue «no existe» de «existe
+y no está indexado», y `ls-remote` sí. El canal sigue siendo obligatorio.**
+
+---
+
 ## 2026-12-29 — pasada 117: 🥇🥇🥇 **existe una plataforma Apache-2.0 que modela el CAMINO DEL DINERO entero —búsqueda, tarificación, reserva, emisión, cambio, reembolso y liquidación BSP/ARC— y esta KB lleva 117 pasadas diciendo que esa capa no existía en abierto**
 
 **Serie de ruido #57**. 🔴 **El id NO se lee del campo de flota: `rotation.json` dice `travel: 23` y
@@ -1396,7 +1501,7 @@ su licencia leído en pasadas anteriores**:
 
 | candidato devuelto hoy | estado en esta KB |
 |---|---|
-| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | 36★, ya publicado en **7 ficheros**: *«sin licencia ⇒ NO IMPORTAR»* |
+| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | 36★, ya publicado en **7 ficheros**: *«sin licencia ⇒ NO IMPORTAR»* ⇒ 🔧 **FALSO: MIT en `master/package.json` 1116 B** (🔧 corregido pasada 118) |
 | [virajmishra1/wander-agent](https://github.com/virajmishra1/wander-agent) | 11★, ya publicado: **MIT**, cuerpo 1.032 B, huella `69539425723b` |
 | [RajveerSingh-24/ai_travel_agent](https://github.com/RajveerSingh-24/ai_travel_agent) | 7★, ya publicado: **MIT** |
 | [mater1996/travel-planning](https://github.com/mater1996/travel-planning) | ya publicado: **PolyForm-Noncommercial-1.0.0** (reclasificado en la 96) |
@@ -1970,7 +2075,7 @@ era del canal: era del tamaño de la población obligada** (decenas de empresas,
 | [Danceiny/gotry](https://github.com/Danceiny/gotry) | **MIT** (1.073 B) | 281 | **2026-12-23** | Push el día mismo de esta pasada |
 | [zero-to-mastery/travel-guide](https://github.com/zero-to-mastery/travel-guide) | **MIT** (1.072 B) | 120 | 2026-12-16 | Skill de planificación |
 | [Trunks820/Yuntu](https://github.com/Trunks820/Yuntu) | **MIT** (1.066 B) | 54 | 2026-11-23 | Scheduling determinista de rutas |
-| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **NOASSERTION** | 36 | 2026-04-02 | Sin concesión |
+| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **NOASSERTION** (API) · ✅ **MIT** (fichero) | 36 | 2026-04-02 | **MIT en `master/package.json`, titular desconocido** (🔧 corregido pasada 118) |
 
 🔴 **LA FILA QUE NO SE PUBLICA Y POR QUÉ.** `yealexchen/flyai` fue la recomendación **número 1** del
 buscador, presentada como «fully open source under the MIT license». Medido: **vivo por `ls-remote`**
@@ -2570,7 +2675,7 @@ calificador `repo:`, existencia por `git ls-remote`):
 | JourniOne Planning Skills | [`JourniOne-ai/JourniOne-Planning-Skills`](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) | **1.213** | **MIT** | ruta día a día + diario de viaje compartible, engancha hotel y vuelo |
 | GoTry | [`Danceiny/gotry`](https://github.com/Danceiny/gotry) | **317** | **MIT** | agente de viaje «de salida a salida» (plugin dsh) |
 | Yuntu | [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | **54** | **MIT** | motor de planificación con ruta determinista y POI verificados |
-| trip-optimizer | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | **36** | 🔴 **ninguna** | optimiza planes con el patrón autoresearch — **no importable, sin licencia** |
+| trip-optimizer | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | **36** | ✅ **MIT** (`master/package.json`) | optimiza planes con el patrón autoresearch — **MIT por manifiesto, sin aviso de copyright** (🔧 corregido pasada 118) |
 
 🥇 **`R69-8`, inversión regional medida y no opinada: el tier de AGENTES de viaje es de APAC; el tier de DATO
 de viaje es de EMEA.** Cuatro de los cinco agentes de arriba son de China/Alibaba (**2.899★ sumados, 4/4 MIT**),

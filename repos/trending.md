@@ -13,6 +13,76 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 118: 🥇🥇🥇 **el sustrato de la DESCUBRIBILIDAD existe, es MIT, y trae la primera medición reproducible que esta KB tiene de esa tendencia —44 hoteles italianos auditados, 77 % sin entidad `Hotel`/`LodgingBusiness`— pero el repositorio entero tiene 0 ★: la capa que la prensa llama decisiva no tiene todavía adopción de ninguna clase**
+
+### 🥇 `118-P4` — la descubribilidad, convertida en medida: **ACIERTO, 3 repositorios del vertical** (cota `≥ 1`)
+
+La 117 dejó la descubribilidad como tendencia **sólo de prensa** y nominó convertirla en medida. El
+sello de esta pasada declaró **antes de buscar** que un generador *genérico* de `llms.txt` **no
+cuenta**. Lo que cuenta, y existe:
+
+| Repo | Concesión (ruta · bytes · titular) | ★ | Push | Qué hace exactamente |
+|---|---|---|---|---|
+| 🥇 [AdamBenDev/hospitality-geo-standard](https://github.com/AdamBenDev/hospitality-geo-standard) | **MIT** · `main/LICENSE` · 1090 B · *«2026 Ospivia (ospivia.it)»* | **0** | 2026-11-21 | **Especificación abierta v1.0 + validador CLI en Node sin dependencias** de `/llms.txt`, `/llms-full.txt` y `Schema.org @graph` anidado (`Hotel`, `Suite`, `Offer`, `ReserveAction`, `Restaurant`, `FAQPage`) para motores de respuesta |
+| [ckd6020-eng/directhost-finder](https://github.com/ckd6020-eng/directhost-finder) | **MIT** · `main/LICENSE` · 1076 B · *«2026 boodle (DirectHost)»* | 0 | 2026-12-11 | Resuelve **anuncio de OTA → operador y sus canales directos**; publica `SKILL.md` y `llms.txt` para 10 plataformas |
+| [evelan-de/sanity-plugin-schema-markup](https://github.com/evelan-de/sanity-plugin-schema-markup) | **MIT** · `main/LICENSE` · 1077 B · *«2023 Operation Nation LLC»* | 0 | 2026-04-02 | Plugin de Sanity Studio para JSON-LD de `Schema.org`, **fork con soporte `LodgingBusiness`** |
+
+🥇🥇 **Y el hallazgo que no estaba en la cota: la tendencia llega con una MEDICIÓN, y con su método
+publicado.** El README de `hospitality-geo-standard` trae el censo técnico de noviembre de 2026 de
+**44 webs de hotel italianas de 4★ y 5★ en 8 destinos** (puntuación técnica media **43/100**, **0 %
+por encima de 70/100**):
+
+- **100 %** sin al menos 4 de 8 hechos prácticos en la portada (aparcamiento, acceso a ZTL, carga
+  eléctrica, ascensor, horarios)
+- **100 %** sin `Schema.org Offer`/`ReserveAction` cableado a la reserva directa
+- **77 %** sin entidad `Schema.org Hotel`/`LodgingBusiness` en la portada
+- **82 %** sin manifiesto `/llms.txt` específico de hotel (**73 % ausente, 9 % plantilla genérica de
+  plugin de CMS**)
+- **27 %** denegó al menos una sonda de rastreador de IA (`robots.txt` o cortafuegos)
+
+🔑 **Es la PRIMERA cifra de descubribilidad de esta KB que no es de prensa: tiene muestra, destino,
+método y un artefacto MIT que la reproduce.** 🔴 **Y la honestidad de la fuente también se mide: el
+propio repositorio declara que el índice mide *«adherencia a la lista técnica de Ospivia, no las
+respuestas de los asistentes ni las reservas»* y que el 27 % *«está por confirmar en los logs del
+servidor»*. Eso es una reserva que esta KB no tuvo que añadirle.**
+🔴 **Lo que sí hay que añadirle:** **Ospivia es proveedor** y el censo mide el problema que su
+producto resuelve. **No invalida la cifra; obliga a citar quién la tomó.**
+
+### 🔴 La otra mitad de `118-P4`, y es la que debería decidir una inversión: **0 ★**
+
+**Los tres repositorios suman CERO estrellas.** El de la especificación tiene **0 ★ con 5 semanas de
+vida**; el plugin de `LodgingBusiness`, **0 ★ con ocho meses**.
+🔑 **La capa que la prensa de 2026 llama decisiva —Skift: «el primer año en que el descubrimiento por
+LLM muerde el tráfico orgánico»— tiene hoy un sustrato abierto real y NINGUNA adopción medible.**
+📌 **Para un estudio eso no es una señal de evitar: es la definición de un hueco temprano. Pero el
+argumento de venta no puede ser «la comunidad ya está ahí», porque no está.**
+
+### 🔴 `118-P3` — el canal obligado, DECIMOCTAVA pasada: las cuatro consultas regionales devuelven **0 repositorios nuevos verificados**
+
+**No puntuable como acierto y así se selló** (tasa base 17 de 17, margen cero, obligación 139/142).
+**Se mide y se escribe igual: un hueco declarado es información, y el silencio se parece demasiado a
+la cobertura.** Las cuatro consultas
+(`AI travel {North America|EMEA|APAC|LATAM} 2026 adoption regulation players`) devolvieron
+**prensa sectorial y informes de consultora, cero repositorios**: Deloitte, Skift, PhocusWire,
+Phocuswright, Expedia Group, Marriott Bonvoy, Mastercard, `transition-pathways.europa.eu`.
+
+🥇 **Y la lectura NUEVA de la decimoctava, que corrige cómo esta KB venía contando:** los dos
+repositorios **de origen APAC** más consecuentes de la pasada (`alibaba-flyai/flyai-skill`, 1322 ★, y
+`Trunks820/Yuntu`) **llegaron por las consultas GLOBALES, no por la de APAC.** 🔑 **«La consulta
+regional no devuelve repositorios» NO significa «la región no publica repositorios»: significa que la
+consulta regional está mal nombrada para encontrarlos. Dieciocho pasadas midiendo la consulta y
+ninguna midiendo esa distinción.** ⇒ `Patrón 214`.
+
+### 🔴 El vertical de plataforma, SEXTA pasada con el mismo resultado
+
+`open source platform travel ERP CRM MIT Apache` volvió a devolver **producto comercial que se
+describe como open source** (PHPTravels), **directorios sin concesión publicada** (Travilo) y
+**GPL-2.0** (ICARO, CRM/contabilidad para agencias). **Ningún ERP/CRM de viaje nuevo bajo MIT o
+Apache.** 📌 **Sexta pasada idéntica: en este vertical «open source» en la portada de un proveedor
+significa con frecuencia «código visible», no «concesión». Verificar el fichero antes que la portada.**
+
+---
+
 ## 2026-12-29 — pasada 117: 🥇🥇🥇 **el camino del dinero completo (reserva → emisión → liquidación BSP/ARC) tiene por primera vez un sustrato Apache-2.0, y el `SSM` que la 116 declaró no implementado está implementado en MIT — en otra clase de artefacto**
 
 **Serie de ruido #57** (ver `agents/trending.md` para su derivación y el excedente declarado).

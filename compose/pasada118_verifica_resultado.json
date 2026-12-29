@@ -1,0 +1,265 @@
+{
+ "CONTROL_DEL_OPERADOR": {
+  "ls_remote_positivo_felixsastre": true,
+  "ls_remote_negativo_inventado": false,
+  "familia_positiva_MIT": "MIT",
+  "familia_negativa_transmit": null,
+  "raw_negativo_404": "404"
+ },
+ "CANDIDATOS": {
+  "AdamBenDev/hospitality-geo-standard": {
+   "existe_por_ls_remote": true,
+   "metadatos_API": {
+    "desc": "Open MIT specification & zero-dependency validator CLI for Hospitality Generative Engine Optimization (GEO): /llms.txt and Schema.org Hotel @graph JSON-LD by Ospivia",
+    "lang": "JavaScript",
+    "pushed": "2026-11-21T10:14:25Z",
+    "spdx": "MIT",
+    "stars": 0
+   },
+   "concesiones": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 1090,
+     "familia": "MIT",
+     "titular": "2026 Ospivia (https://www.ospivia.it/)"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1090,
+     "familia": "MIT",
+     "titular": "2026 Ospivia (https://www.ospivia.it/)"
+    }
+   ],
+   "404s": 30,
+   "rutas_sondeadas": 32,
+   "ficheros_distintos_por_bytes": 1,
+   "CONCESION": "MIT"
+  },
+  "y8y-hq/llms-txt-for-hotels": {
+   "existe_por_ls_remote": true,
+   "metadatos_API": {
+    "desc": "llms.txt template for hotels and short-stay properties, with schema.org Hotel and VacationRental JSON-LD examples",
+    "lang": null,
+    "pushed": "2026-09-13T12:06:47Z",
+    "spdx": "NOASSERTION",
+    "stars": 0
+   },
+   "concesiones": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 181,
+     "familia": null,
+     "titular": null
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 181,
+     "familia": null,
+     "titular": null
+    }
+   ],
+   "404s": 30,
+   "rutas_sondeadas": 32,
+   "ficheros_distintos_por_bytes": 1,
+   "CONCESION": null
+  },
+  "y8y-hq/y8y-hq.github.io": {
+   "existe_por_ls_remote": true,
+   "metadatos_API": {
+    "desc": "llms.txt for hotels: a template and a checklist",
+    "lang": "HTML",
+    "pushed": "2026-09-14T19:59:55Z",
+    "spdx": "NULL",
+    "stars": 0
+   },
+   "concesiones": [],
+   "404s": 32,
+   "rutas_sondeadas": 32,
+   "ficheros_distintos_por_bytes": 0,
+   "CONCESION": "NINGUNA EN 32 RUTAS"
+  },
+  "evelan-de/sanity-plugin-schema-markup": {
+   "existe_por_ls_remote": true,
+   "metadatos_API": {
+    "desc": "Sanity Studio plugin for Schema.org structured data (JSON-LD). Fork with LodgingBusiness support and Sanity 5 compatibility.",
+    "lang": "TypeScript",
+    "pushed": "2026-04-02T22:56:20Z",
+    "spdx": "MIT",
+    "stars": 0
+   },
+   "concesiones": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 1077,
+     "familia": "MIT",
+     "titular": "2023 Operation Nation LLC"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1077,
+     "familia": "MIT",
+     "titular": "2023 Operation Nation LLC"
+    }
+   ],
+   "404s": 30,
+   "rutas_sondeadas": 32,
+   "ficheros_distintos_por_bytes": 1,
+   "CONCESION": "MIT"
+  },
+  "ckd6020-eng/directhost-finder": {
+   "existe_por_ls_remote": true,
+   "metadatos_API": {
+    "desc": "Find the operator behind a travel listing and their publicly listed business channels — free docs, agent SKILL.md and llms.txt for 10 OTA platforms.",
+    "lang": null,
+    "pushed": "2026-12-11T05:50:25Z",
+    "spdx": "MIT",
+    "stars": 0
+   },
+   "concesiones": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 1076,
+     "familia": "MIT",
+     "titular": "2026 boodle (DirectHost)"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1076,
+     "familia": "MIT",
+     "titular": "2026 boodle (DirectHost)"
+    }
+   ],
+   "404s": 30,
+   "rutas_sondeadas": 32,
+   "ficheros_distintos_por_bytes": 1,
+   "CONCESION": "MIT"
+  },
+  "Ktemiaa/ktemia-docs": {
+   "existe_por_ls_remote": true,
+   "metadatos_API": {
+    "desc": "Ktemia travel API docs: flight search, hotel search and car rental API reference, with examples in 7 languages and llms.txt.",
+    "lang": null,
+    "pushed": "2026-12-23T20:44:04Z",
+    "spdx": "MIT",
+    "stars": 2
+   },
+   "concesiones": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 1063,
+     "familia": "MIT",
+     "titular": "2026 Ktemia"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1063,
+     "familia": "MIT",
+     "titular": "2026 Ktemia"
+    }
+   ],
+   "404s": 30,
+   "rutas_sondeadas": 32,
+   "ficheros_distintos_por_bytes": 1,
+   "CONCESION": "MIT"
+  },
+  "zero-to-mastery/travel-guide": {
+   "existe_por_ls_remote": true,
+   "metadatos_API": {
+    "desc": "\"A travel guide to suggest activities  you can do once you arrive to a  certain destination. Or you can just  browse destinations and check  out the different available activities.\"",
+    "lang": "TypeScript",
+    "pushed": "2026-12-24T08:24:42Z",
+    "spdx": "MIT",
+    "stars": 120
+   },
+   "concesiones": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1072,
+     "familia": "MIT",
+     "titular": "2019 Zero To Mastery"
+    }
+   ],
+   "404s": 31,
+   "rutas_sondeadas": 32,
+   "ficheros_distintos_por_bytes": 1,
+   "CONCESION": "MIT"
+  },
+  "Trunks820/Yuntu": {
+   "existe_por_ls_remote": true,
+   "metadatos_API": {
+    "desc": "AI travel planning engine with deterministic route scheduling, verified POIs, and fact-grounded LLM generation.",
+    "lang": "Python",
+    "pushed": "2026-11-23T09:53:52Z",
+    "spdx": "MIT",
+    "stars": 54
+   },
+   "concesiones": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 1066,
+     "familia": "MIT",
+     "titular": "2026 Trunks820"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1066,
+     "familia": "MIT",
+     "titular": "2026 Trunks820"
+    }
+   ],
+   "404s": 30,
+   "rutas_sondeadas": 32,
+   "ficheros_distintos_por_bytes": 1,
+   "CONCESION": "MIT"
+  },
+  "alibaba-flyai/flyai-skill": {
+   "existe_por_ls_remote": true,
+   "metadatos_API": {
+    "desc": "fly ai agent skill",
+    "lang": null,
+    "pushed": "2026-11-30T02:23:27Z",
+    "spdx": "MIT",
+    "stars": 1322
+   },
+   "concesiones": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 1070,
+     "familia": "MIT",
+     "titular": "2026 alibaba-flyai"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1070,
+     "familia": "MIT",
+     "titular": "2026 alibaba-flyai"
+    }
+   ],
+   "404s": 30,
+   "rutas_sondeadas": 32,
+   "ficheros_distintos_por_bytes": 1,
+   "CONCESION": "MIT"
+  },
+  "pydevcasts/travelai": {
+   "existe_por_ls_remote": false,
+   "metadatos_API": {
+    "message": "Validation Failed",
+    "errors": [
+     {
+      "message": "The listed users and repositories cannot be searched either because the resources do not exist or you do not have permission to view them.",
+      "resource": "Search",
+      "field": "q",
+      "code": "invalid"
+     }
+    ],
+    "documentation_url": "https://docs.github.com/v3/search/",
+    "status": "422"
+   },
+   "concesiones": [],
+   "404s": 0,
+   "rutas_sondeadas": 32,
+   "ficheros_distintos_por_bytes": 0,
+   "CONCESION": "NINGUNA EN 32 RUTAS"
+  }
+ }
+}

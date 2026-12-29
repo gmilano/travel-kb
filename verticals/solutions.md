@@ -2606,7 +2606,7 @@ porque un hueco medido vale más que una integración inventada.
 
 | Plataforma candidata | Licencia **medida** | ★ | Último push | Veredicto |
 | --- | --- | --- | --- | --- |
-| [`llathrop/Dive_Service_Management`](https://github.com/llathrop/Dive_Service_Management) | 🔴 **SIN LICENCIA** (4 ramas × 13 nombres) | 1 | 2026-05-30 | Clientes, órdenes de servicio e inventario para centros de buceo. **Vivo, pertinente y sin concesión de uso.** |
+| [`llathrop/Dive_Service_Management`](https://github.com/llathrop/Dive_Service_Management) | ✅ **MIT en `master/pyproject.toml` · 1343 B** · 🔴 sin fichero de concesión en 4 ramas × 13 nombres y **sin aviso de copyright** (🔧 corregido pasada 118) | 1 | 2026-05-30 | Clientes, órdenes de servicio e inventario para centros de buceo. **Vivo, pertinente, y con la familia declarada en el manifiesto: el titular es lo que falta.** |
 | [`Badfishdivers/dchq-core`](https://github.com/Badfishdivers/dchq-core) | 🔴 **SIN LICENCIA** · la API lo etiqueta `MIT` pero **no hay fichero** | 0 | 2016-10-27 | TPV, eventos y servicio técnico para tiendas de buceo. **Abandonado hace 9 años.** |
 | [`ErikRFerreira/dive-shop-management`](https://github.com/ErikRFerreira/dive-shop-management) | 🔴 **SIN LICENCIA** (4 × 13) | 0 | **2026-12-11** | Reservas y gestión en TypeScript. **Empujado el mismo día de esta pasada**; es un proyecto naciente, no una plataforma. |
 | [`subsurface/subsurface`](https://github.com/subsurface/subsurface) | 🟠 **GPL-2.0** | 3.242 | 2026-12-09 | **El único artefacto maduro**, pero es un **cuaderno de buceo de escritorio**, no un sistema de negocio. No tiene reservas ni clientes. |
@@ -4975,3 +4975,39 @@ visible», no «concesión».** **Verificar siempre el fichero antes de la porta
 [`danatoku/travelcrm-suite`](https://github.com/danatoku/travelcrm-suite) —CRM de viaje, **VIVO** por
 `ls-remote` y `raw` pese al **HTTP 422** de `search/repositories`— **no concede nada en 52 rutas.**
 **Se publica la fila con su ausencia al lado para que nadie la vuelva a buscar.**
+
+---
+
+## Pasada 118 (2026-12-29) — la plataforma, sexta pasada con el mismo resultado, y una capa nueva que sí se puede customizar
+
+🔴 **`open source platform travel ERP CRM MIT Apache`, SEXTA pasada idéntica.** Devolvió otra vez
+**producto comercial que se describe como open source** (PHPTravels y sus páginas
+*«travel CRM open source»*), **directorios sin concesión publicada** (Travilo, en SourceForge) y
+**GPL-2.0** (ICARO, CRM y contabilidad para agencias y turoperadores). **Cero ERP/CRM de viaje nuevo
+bajo MIT o Apache.** 📌 **El patrón ya no es una observación, es una regla del vertical: «open source»
+en la portada de un proveedor de viaje significa con frecuencia «código visible», no «concesión».
+Verificar el fichero antes que la portada.**
+
+### 🥇 Lo que sí entra como vertical customizable: la capa de DESCUBRIBILIDAD de un alojamiento
+
+| Plataforma / pieza | Repo | Licencia (verificada · titular) | ★ | Stack | Caso de uso |
+|---|---|---|---|---|---|
+| **Hospitality GEO Standard v1.0** | [AdamBenDev/hospitality-geo-standard](https://github.com/AdamBenDev/hospitality-geo-standard) | **MIT** · `main/LICENSE` 1090 B · *«2026 Ospivia»* | 0 | Node, **sin dependencias** | Auditar y certificar la **ficha legible por máquina** de un hotel independiente: `/llms.txt`, `/llms-full.txt` y `Schema.org @graph` con `Offer`/`ReserveAction` cableados a la reserva DIRECTA |
+| **Schema markup para Sanity** | [evelan-de/sanity-plugin-schema-markup](https://github.com/evelan-de/sanity-plugin-schema-markup) | **MIT** · `main/LICENSE` 1077 B · *«2023 Operation Nation LLC»* | 0 | TypeScript / Sanity 5 | Inyectar ese JSON-LD **desde el CMS que el hotel ya usa**, con `LodgingBusiness` soportado |
+| **Plantilla `llms.txt` de hotel** | [y8y-hq/llms-txt-for-hotels](https://github.com/y8y-hq/llms-txt-for-hotels) | 🥇 **CC0-1.0** · `main/LICENSE` **181 B** | 0 | Markdown | Punto de partida **de dominio público** para el manifiesto, con ejemplos de `Hotel` y `VacationRental` |
+| **Localizador de operador directo** | [ckd6020-eng/directhost-finder](https://github.com/ckd6020-eng/directhost-finder) | **MIT** · `main/LICENSE` 1076 B | 0 | — | Del anuncio de OTA al **canal directo del operador**; `SKILL.md` y `llms.txt` para 10 plataformas |
+
+🔴 **La reserva, y es grande: los cuatro suman 0 ★.** **La customización es barata (son especificación
+y un CLI sin dependencias) y la comunidad no existe.** 📌 **Como vertical de partida esto no es un
+Odoo: es un estándar temprano con validador. Se recomienda como ALCANCE DE AUDITORÍA, no como
+plataforma sobre la que montar un producto.**
+
+### 🔧 Dos filas de esta KB corregidas en su sitio (`118-P2a`)
+
+- [`llathrop/Dive_Service_Management`](https://github.com/llathrop/Dive_Service_Management) **ya no
+  dice «SIN LICENCIA»**: declara **MIT en `master/pyproject.toml` · 1343 B**, y lo que de verdad le
+  falta —y ahora la fila lo dice— es **el aviso de copyright**: no hay fichero de concesión en 4 ramas
+  × 13 nombres y **ningún titular en ninguna parte**.
+- 🔴 [`danatoku/travelcrm-suite`](https://github.com/danatoku/travelcrm-suite), publicada por la 117
+  con su ausencia al lado, **sigue sin concesión** y sigue siendo **no recomendable**. **No se
+  re-sondeó esta pasada: declarado, no medido.**

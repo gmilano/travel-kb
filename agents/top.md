@@ -1852,7 +1852,7 @@ son las que existen, con licencia y actividad medidas, y son el material con el 
 |---|---|---|---|---|---|
 | azure-ai-travel-agents | [`Azure-Samples/azure-ai-travel-agents`](https://github.com/Azure-Samples/azure-ai-travel-agents) | **MIT** | 485★ / 185f | 2026-12-02 | Multiagente de referencia sobre MCP; **53 issues abiertos** |
 | ai-travel-agent | [`nirbar1985/ai-travel-agent`](https://github.com/nirbar1985/ai-travel-agent) | **MIT** | 813★ / 165f | 2025-08-21 | Agente de viaje sobre LangGraph; **el más estrellado y ~15 meses quieto** |
-| trip-optimizer | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | **sin licencia** | 36★ / 2f | 2026-04-02 | Optimiza planes con patrón *autoresearch*; **no tomable** |
+| trip-optimizer | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | **MIT declarado SOLO en `master/package.json` · 1116 B** · 🔴 **sin fichero de concesión y SIN AVISO DE COPYRIGHT en ninguna ruta ⇒ familia declarada, TITULAR DESCONOCIDO** (`118-P2`) | 36★ / 2f | 2026-04-02 | Optimiza planes con patrón *autoresearch*; **no tomable** |
 | ai_travel_agent | [`RajveerSingh-24/ai_travel_agent`](https://github.com/RajveerSingh-24/ai_travel_agent) | **MIT** | 7★ / 0f | 2026-09-01 | Planificador mínimo en Python; útil como esqueleto |
 | travel-booking-agents | [`jongalloway/travel-booking-agents`](https://github.com/jongalloway/travel-booking-agents) | **MIT** | 3★ / 0f | 2025-10-22 | Reserva multiagente en .NET; referencia de orquestación |
 | flyai | [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | **declarada MIT, NO verificada por mí** | no obtenible (422) | n/d | Asistente sobre backend MCP de Fliggy; **vive** (`ls-remote`), metadatos no |
@@ -5431,7 +5431,7 @@ ejecutar código de terceros.**
 | JourniOne Planning Skills | [`JourniOne-ai/JourniOne-Planning-Skills`](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) | **1.213** | **MIT** | APAC (CN) | inspiración → ruta día a día → diario con mapa; engancha hotel y vuelo |
 | GoTry | [`Danceiny/gotry`](https://github.com/Danceiny/gotry) | **317** | **MIT** | APAC (CN) | agente de viaje «de una salida a la siguiente», plugin `dsh` |
 | Yuntu | [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | **54** | **MIT** | APAC (CN) | planificación con ruta determinista, POI verificados, respuesta anclada a hechos |
-| trip-optimizer | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | **36** | 🔴 **ninguna** | North America (US) | optimiza planes con el patrón *autoresearch*. 🔴 **SIN LICENCIA ⇒ NO IMPORTAR** |
+| trip-optimizer | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | **36** | **MIT declarado SOLO en `master/package.json` · 1116 B** · 🔴 **sin fichero de concesión y SIN AVISO DE COPYRIGHT en ninguna ruta ⇒ familia declarada, TITULAR DESCONOCIDO** (`118-P2`) | North America (US) | optimiza planes con el patrón *autoresearch*. ⚠️ **IMPORTABLE CON RESERVA: MIT en `master/package.json`, titular desconocido** (🔧 corregido pasada 118) |
 
 🥇 **Léase la columna de región antes que la de estrellas: 4 de 5 son de APAC y suman 2.899★, los 4 bajo MIT.**
 El único no-APAC es también el único sin licencia. **Un encargo de viaje que quiera partir de agentes abiertos
@@ -6174,7 +6174,7 @@ es **el IDIOMA y la taxonomía propia**, no el nombre clínico.
 | [Danceiny/gotry](https://github.com/Danceiny/gotry) | **MIT** (1.073 B) | 281 | **2026-12-23** | Agente de viaje en Go, **push el día de esta pasada** |
 | [zero-to-mastery/travel-guide](https://github.com/zero-to-mastery/travel-guide) | **MIT** (1.072 B) | 120 | 2026-12-16 | Skill de planificación de viaje |
 | [Trunks820/Yuntu](https://github.com/Trunks820/Yuntu) | **MIT** (1.066 B) | 54 | 2026-11-23 | Motor de planificación con **scheduling determinista de rutas** |
-| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **NOASSERTION** | 36 | 2026-04-02 | Optimizador de planes — **sin concesión: no incorporable** |
+| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **NOASSERTION** (API) · ✅ **MIT** (fichero) | 36 | 2026-04-02 | Optimizador de planes — **MIT en `master/package.json` 1116 B, sin aviso de copyright: incorporable con reserva** (🔧 corregido pasada 118) |
 | [VirajMishra1/wander-agent](https://github.com/VirajMishra1/wander-agent) | **MIT** (1.069 B) | 11 | 2026-10-04 | Servidor MCP de viaje |
 | [RajveerSingh-24/ai_travel_agent](https://github.com/RajveerSingh-24/ai_travel_agent) | **MIT** | 7 | 2026-09-01 | Agente de viaje |
 | [jongalloway/travel-booking-agents](https://github.com/jongalloway/travel-booking-agents) | **MIT** | 3 | 2025-10-22 | Referencia multi-agente de reserva (.NET) |
@@ -7723,7 +7723,7 @@ lado de que falte donde hace falta.**
 | `yealexchen/flyai` | *«MIT-licensed travel assistant»* | **AUSENTE en `search/repositories`**; `raw` no halla concesión en **20 nombres × 2 ramas** | 🔴 **no se publica: ni existe ni concede** |
 | [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | *«travel agent skill»*, 1.322★ | **MIT leída** (`LICENSE`@main, 1.070 B) · **ya está en los 8 ficheros de esta KB** | ⬜ ya inventariado |
 | [Trunks820/Yuntu](https://github.com/Trunks820/Yuntu) | *«AI travel planning engine»*, 54★ | **MIT leída** (1.066 B) · **ya está en 4 ficheros** | ⬜ ya inventariado |
-| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | *«autoresearch itinerary optimizer»*, 36★ | **SIN concesión** en 20 × 2 · **ya está en 6 ficheros** | ⬜ ya inventariado, sin licencia |
+| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | *«autoresearch itinerary optimizer»*, 36★ | ✅ **MIT en `master/package.json` 1116 B** · sin fichero de concesión en 52+2 rutas · **ya está en 6 ficheros** (🔧 corregido pasada 118) | ⬜ ya inventariado, **MIT por manifiesto** |
 | `pydevcasts/travelai` | listado por un agregador | **AUSENTE en `search/repositories`** | 🔴 no existe en el índice |
 
 🔑 **Es la DÉCIMA pasada consecutiva en que el canal regional da cero y la TERCERA en que el global da cero
@@ -8049,7 +8049,7 @@ contra cuatro que no (HTNG, VDV, ACI, ITxPT).**
 | **`flyai` de Fliggy** | [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** | `main/LICENSE` · 1070 B | **1322** | 2026-11-30 | **La skill de reserva de viaje de Fliggy (grupo Alibaba) publicada como producto para terceros.** 🔑 **El actor regional no publica un canal: publica la CAPA DE AGENTE para que otro la monte** |
 | **Yuntu** | [Trunks820/Yuntu](https://github.com/Trunks820/Yuntu) | ✅ **MIT** | `main/LICENSE` · 1066 B | 54 | 2026-11-23 | Motor de planificación con **ruteo determinista, POIs verificados y generación anclada en hechos** (Python). 📌 **Es la arquitectura que esta KB lleva recomendando: el LLM redacta, el solver decide** |
 | Travel Guide (ZTM) | [zero-to-mastery/travel-guide](https://github.com/zero-to-mastery/travel-guide) | ✅ **MIT** | `main/LICENSE` · 1072 B | 120 | 2026-12-24 | Guía de actividades por destino (TypeScript). ⚠️ **Proyecto de COMUNIDAD DE APRENDIZAJE, no de producto: útil como UI de partida, no como motor** |
-| Trip Optimizer | [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **SIN concesión en 52 rutas** (la API también dice `null`) | — | 36 | 2026-04-02 | Optimiza planes con patrón *autoresearch*. 🔴 **NO USABLE en un entregable: se publica la fila para que nadie la vuelva a buscar, con el motivo al lado** |
+| Trip Optimizer | [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | ✅ **MIT en `master/package.json` · 1116 B**; 🔴 sin fichero de concesión en 52 rutas y **sin aviso de copyright** (la API dice `null`) (🔧 corregido pasada 118) | — | 36 | 2026-04-02 | Optimiza planes con patrón *autoresearch*. ⚠️ **USABLE CON RESERVA:** la familia está declarada en el manifiesto y el **titular no lo está**; para un entregable eso se resuelve pidiendo al autor un `LICENSE` con su aviso, no descartando el repositorio |
 
 🔑 **Los tres primeros son los únicos repositorios de AGENTE genuinamente nuevos que las ocho
 consultas obligadas produjeron esta pasada, y los tres vienen de la mitad GLOBAL del canal.** Las
@@ -8139,3 +8139,87 @@ lleva una familia conocida sino una **licencia A MEDIDA** — *«Plane Notify So
 1.0»*, 12 453 B, **adaptada de PolyForm Shield 1.0.0 y Elastic License 2.0**.
 **Ninguna lista cerrada de familias puede nombrar una licencia que su autor escribió**, y mi lista no
 conocía siquiera el término `Source-Available`.
+
+---
+
+## Pasada 118 (2026-12-29) — agentes y skills nuevos, con los tres canales verificados
+
+> **Tres canales por fila, y se nombran:** existencia por `git ls-remote`; estrellas, `pushed_at` y
+> lenguaje por `gh api search/repositories`; **concesión LEÍDA DEL FICHERO con ruta, bytes y TITULAR**
+> (`Patrón 173` + `Patrón 215`). **16 grafías × 2 ramas**, `LICENCE` británica y `COPYING` incluidas.
+> 🔴 **El campo `license` de la API no se cree** (`Patrón 204`): esta pasada volvió a fallar, y esta
+> vez en dirección **restrictiva** (ver la fila `CC0` más abajo).
+
+| Agente / skill | Repo | Licencia (verificada, con titular) | ★ | Push | Lenguaje | Región | Qué resuelve |
+|---|---|---|---|---|---|---|---|
+| 🥇 **FlyAI Skill** | [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | **MIT** · `main/LICENSE` · 1070 B · *«2026 alibaba-flyai»* | **1322** | 2026-11-30 | — | **APAC** | Búsqueda y reserva de vuelo, hotel, atracciones y conciertos sobre **Fliggy**, como *skill* para Claude Code / OpenClaw. **La capa de distribución del lado del agente, publicada por el propio OTA** |
+| **Yuntu (云图旅行)** | [Trunks820/Yuntu](https://github.com/Trunks820/Yuntu) | **MIT** · `main/LICENSE` · 1066 B · *«2026 Trunks820»* | 54 | 2026-11-23 | Python | **APAC** | Planificación con **POI verificados, horario en ruta y generación de road-book con hechos controlados** (FastAPI + React + PostgreSQL) |
+| **Hospitality GEO validator** | [AdamBenDev/hospitality-geo-standard](https://github.com/AdamBenDev/hospitality-geo-standard) | **MIT** · `main/LICENSE` · 1090 B · *«2026 Ospivia»* | 0 | 2026-11-21 | JavaScript | **EMEA (IT)** | Valida `/llms.txt` y `Schema.org Hotel @graph` de un alojamiento para motores de respuesta. **Sin dependencias** |
+| **DirectHost Finder** | [ckd6020-eng/directhost-finder](https://github.com/ckd6020-eng/directhost-finder) | **MIT** · `main/LICENSE` · 1076 B · *«2026 boodle (DirectHost)»* | 0 | 2026-12-11 | — | Global | Anuncio de OTA → **operador y canal directo**; trae `SKILL.md` y `llms.txt` para 10 plataformas |
+
+**Cuatro filas, cuatro repositorios reales, cuatro concesiones leídas del fichero. No hay una quinta
+porque no la hubo.**
+
+### 🥇 `TelivityAI/otaip` — la fila que la 117 abrió y esta pasada AUDITA
+
+| Lo que declara | Dónde | Lo que esta pasada midió en el árbol |
+|---|---|---|
+| **77 agentes** | README y `agents.manifest.json` | ✅ **77 de 77 existen** en la ruta que da `source_path` |
+| **27 adaptadores** | README | ✅ **27 con TypeScript de fuente**, en DOS locus (15 `packages/adapters/` + 12 `packages/connect/src/suppliers/`) |
+| **10 adaptadores** | 🔴 **su propio `PRODUCTION_DOD_SCORECARD.md`** | ✅ cierto también: son los **cubiertos por los ensayos del camino del dinero** |
+| **3643 tests (+19 skipped)** | scorecard | ✅ compatible: **3722 llamadas `it`/`test`** en 269 ficheros |
+| **64 de 77 agentes con test que los nombra** | — (medido aquí) | ⚠️ **83,1 %**; **13 agentes sin test** |
+
+🔑 **27 existen, 10 están probados: la diferencia de 17 es la partida de trabajo, y es la cifra que
+una propuesta debe citar.** 🔴 **Nada de esto se ejecutó: es código descargado y se leyó, no se corrió.**
+
+### 🔴 Lo que esta pasada NO escribió como agente, y por qué
+
+**Padding con concesión verificada sigue siendo padding** (`retail` 89-P5, tercera aplicación):
+**`zero-to-mastery/travel-guide`** (MIT, 120 ★, *«2019 Zero To Mastery»*) es un proyecto de bootcamp;
+**`Ktemiaa/ktemia-docs`** (MIT, 2 ★) es documentación de API; **`y8y-hq/y8y-hq.github.io`** (0 ★) **no
+concede nada en 32 rutas**. Se publican aquí **con su motivo** para que no vuelvan a buscarse.
+
+### 🔴 `118-P2` — QUIÉN CONCEDE, no qué familia: los OCHO que la 117 «recuperó», releídos
+
+**Cota sellada: la línea de copyright de `bgyuds72/haji-umroh` `main/license.txt` NO nombra a su
+dueño.** ⇒ ✅ **ACIERTO**, y con la cadena delante: *«Copyright (c) **2014 - 2017, British Columbia
+Institute of Technology**»* — **es la licencia de CodeIgniter, y las fechas son siete años anteriores
+al repositorio.**
+
+| Slug | Familia (117) | **Aviso de copyright (118)** | Clase |
+|---|---|---|---|
+| [bgyuds72/haji-umroh](https://github.com/bgyuds72/haji-umroh) | MIT · `main/license.txt` 1114 B | 🔴 **«2014-2017, British Columbia Institute of Technology»** | **otra organización** |
+| [iUltimateLP/ArduinoIBIS](https://github.com/iUltimateLP/ArduinoIBIS) | MIT · `main/LICENSE` 1073 B | «2025 Jonathan Verbeek» | nombre de persona — **indecidible desde el fichero** |
+| [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | GPL-3.0 · `master/LICENSE.md` 711 B | «2025 Mark Oberfield» | nombre de persona — **indecidible desde el fichero** |
+| [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | CC-BY-3.0 · `master/LICENSE` 19 467 B | **ninguno en 1200 B** (es código legal, no aviso) | sin aviso |
+| [Y-66/Traveler](https://github.com/Y-66/Traveler) | MIT · `master/pyproject.toml` | **ninguno — canal de MANIFIESTO** | sin aviso |
+| [amith-vp/indian-railway-mcp](https://github.com/amith-vp/indian-railway-mcp) | MIT · `main/package.json` | **ninguno — canal de MANIFIESTO** | sin aviso |
+| [llathrop/Dive_Service_Management](https://github.com/llathrop/Dive_Service_Management) | MIT · `master/pyproject.toml` | **ninguno — canal de MANIFIESTO** | sin aviso |
+| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | MIT · `master/package.json` | **ninguno — canal de MANIFIESTO** | sin aviso |
+
+🥇🥇 **De los OCHO que la 117 publicó como recuperados, NINGUNO tiene un aviso de copyright que nombre
+a su dueño.** **Cinco no tienen aviso alguno** —cuatro porque se recuperaron de un **manifiesto**, que
+declara familia y **nunca** titular—, **uno lo tiene de otra organización** y **dos llevan un nombre de
+persona que este canal no puede ligar al identificador de GitHub.**
+🔑 **`Patrón 215`: un fichero de licencia responde QUÉ FAMILIA; sólo un AVISO responde QUIÉN CONCEDE, y
+un campo de manifiesto no puede responderlo nunca. La 117 puntuó ocho recuperaciones por familia y
+ninguna por titular.**
+🔴 **Y la consecuencia para la KB es una corrección, no un matiz: la fila vieja de `haji-umroh`
+—*«Badge MIT falso: la licencia es la de CodeIgniter/BCIT»*, escrita en la pasada 39— TENÍA RAZÓN, y
+la «corrección» de la 117 era el error.** La fila se ha ANOTADO, no reescrita.
+
+### `118-P2a` — las 24 coincidencias, clasificadas, y sólo 9 reescritas
+
+| Clase | Filas | Qué se hizo |
+|---|---|---|
+| **(a) obsoleta** | **9** | ✅ reescritas, con la concesión y la ausencia de titular al lado |
+| **(b) correcta** | 4 | anotadas (incluida la de `haji-umroh`, que resultó tener razón) |
+| **(c) la ausencia es de OTRA celda u OTRO repositorio** | 1 | **intacta** — `repos/trending.md:227` dice *«sin concesión»* de **`CatoLynx/pyIBISv2`**, no de `ArduinoIBIS` |
+| **(d) es la TABLA DE CORRECCIONES de la 117** | 10 | **intacta**: decir «sin concesión» en su columna *antes* es su función |
+
+🔴 **Precisión de mi propio operador de ausencia: 37,5 % (9 de 24).** **Un `sed` sobre las 24 habría
+estropeado la tabla de correcciones de la 117 y la fila de `pyIBISv2`.** 🔑 **El control que lo evitó
+se corrió ANTES de tocar un byte y está en el sello: el mismo patrón casa la ausencia escrita en la
+celda de DESCRIPCIÓN. Es `117-D3` reproducido sobre mi instrumento, y por eso la reescritura fue
+selectiva y a mano.**

@@ -14383,3 +14383,157 @@ consulta.
 que el estudio entrega no es implementarla, es endurecerla y certificarla contra tráfico real.»*
 🔑 **Eso convierte un hueco de cinco pasadas en una partida de trabajo con alcance acotado, que es lo
 que un hueco bien medido debe producir.**
+
+---
+
+## Patrón 213 — Cuando un hueco sobrevive a cinco pasadas, pregúntate si el bloqueo es de CÓDIGO o de ACCESO A LA NORMA
+
+**De `118-P6`, y cierra en falso seis pasadas de búsqueda.**
+
+Esta KB buscó desde la 113 un lector abierto del capítulo 4/5 de SSIM. La 117 lo encontró
+(`felixsastre/typeb-reader`, MIT) y declaró el hueco *«abaratado»*. Esta pasada leyó el árbol: la
+gramática es **declarativa en HCL, 36 líneas para `SSM`**, y añadir `ASM` es **escribir un fichero**.
+**El código nunca fue el problema.** Lo que dice el autor, literal:
+
+> *«Every message in this project is **invented**… They have not been checked against the **IATA
+> manuals, which are paid**, so this is not a compatible implementation and should not be used with
+> real traffic.»*
+
+**La regla:**
+
+1. Antes de presupuestar un hueco de formato, averigua **si la especificación es pública**.
+2. Si es de pago, el entregable **no es implementar**: es **comprar el manual, certificar y
+   mantener la conformidad** — y eso es una partida con nombre, proveedor y precio, no una tarea.
+3. 🔴 **Un repositorio MIT cuya gramática está «inspirada en ejemplos públicos» es un ANDAMIO, no una
+   implementación conforme, por muy limpio que sea su código.**
+4. **Y al revés, que es la mitad útil:** cuando la norma SÍ es pública (GTFS, GBFS, NeTEx), la
+   ausencia de implementación sí es un hueco de código y sí se cierra programando.
+
+📌 **Dónde más aplica en este vertical, sin salir de lo que esta KB ya tiene escrito:** SSIM, SSM/ASM,
+AIDX, ATPCO y los capítulos de resolución de IATA son **de pago**; GTFS, GBFS, NeTEx, TOMP y
+`schema.org` son **públicos**. **La frontera entre «hueco caro» y «hueco programable» de este vertical
+coincide casi exactamente con esa línea, y ninguna de las 117 pasadas anteriores la había trazado.**
+
+---
+
+## Patrón 214 — «La consulta regional no devuelve repositorios» no es «la región no publica repositorios»
+
+**De `118-P3`, decimoctava pasada del canal obligado.**
+
+Dieciocho pasadas consecutivas midiendo *«las 4 consultas regionales devuelven 0 repositorios nuevos
+verificados»*, y las dieciocho concluyendo cosas sobre **la región**. Esta pasada midió la
+distinción que faltaba: **los dos repositorios de origen APAC más consecuentes de la pasada
+—`alibaba-flyai/flyai-skill` (1322 ★) y `Trunks820/Yuntu`— llegaron por las consultas GLOBALES.**
+
+**La regla:**
+
+1. Una consulta de la forma `AI {industria} {región} {año} adoption regulation players` está
+   redactada para devolver **prensa y consultoría**, porque ésas son las palabras de la prensa y de la
+   consultoría. **Devuelve exactamente lo que pide.**
+2. ⇒ **La mitad regional del canal obligado mide la COBERTURA DE PRENSA de una región, no su
+   producción de software.** Decir *«la región no publica»* a partir de ella es un error de
+   atribución, y esta KB lo cometió diecisiete veces.
+3. **Para repositorios por región hay que preguntar por lo que un repositorio NOMBRA:** el proveedor
+   (`Fliggy`, `Despegar`, `Mews`), la norma local (`VDV`, `TransXChange`, `GTFS-BR`), el idioma del
+   `README`, el organismo. **Nunca el nombre de la región.**
+4. 🔴 **Y hay que seguir escribiendo el cero regional, porque un hueco declarado es información** — pero
+   se escribe **como lo que es: cero repositorios DE ESA CONSULTA**, no cero repositorios de la región.
+
+---
+
+## Patrón 215 — Un fichero de licencia dice QUÉ FAMILIA; sólo un AVISO dice QUIÉN CONCEDE
+
+**De `118-P2`, y corrige ocho filas que la pasada anterior dio por corregidas.**
+
+La 117 recuperó 8 concesiones leyendo ficheros y manifiestos, y las archivó **por familia**. Esta
+pasada leyó **el aviso de copyright** de los mismos 8:
+
+| Clase | Cardinal | Qué significa para un entregable |
+|---|---|---|
+| El aviso nombra al dueño | **0 de 8** | — |
+| El aviso nombra **otra organización** | **1** (`haji-umroh` ⇒ BCIT/CodeIgniter, 2014-2017) | 🔴 **el dueño no concedió nada: copió el fichero de su framework** |
+| Nombre de persona, **indecidible** desde el fichero | 2 | un identificador de GitHub **no es** un nombre legal |
+| **Sin aviso alguno** | **5** (4 de ellos recuperados de un **manifiesto**) | **la familia está declarada y el titular no existe en ningún sitio** |
+
+**La regla:**
+
+1. `"license": "MIT"` en un `package.json` o un `pyproject.toml` declara **una familia y jamás un
+   titular**. **Es estructural, no un descuido del autor.**
+2. ⇒ **Toda recuperación por canal de manifiesto se archiva como `FAMILIA DECLARADA · TITULAR
+   DESCONOCIDO`**, que es un estado distinto tanto de «permisiva» como de «sin concesión».
+3. **Para un entregable eso no es un rechazo: es una petición.** Lo que se le pide al autor es *«añade
+   un `LICENSE` con tu aviso»*, y es una línea de correo, no una renegociación.
+4. 🔴 **Y el caso que cuesta dinero es el inverso: un `LICENSE` perfecto cuyo aviso es de OTRO.** Un
+   fichero MIT heredado de un framework **no concede nada sobre el código del repositorio**.
+   **Compruébese siempre que el año del aviso no sea anterior al repositorio.**
+
+---
+
+## Receta P118-1 — Auditar la ficha legible por máquina de una cadena hotelera, con sustrato MIT y sin modelo
+
+**Para qué:** la descubribilidad está aguas arriba de la integración y de la licencia (tendencia de la
+117, con número desde la 118). Esto se vende como **auditoría con entregable reproducible**, y el
+sustrato es abierto.
+
+```
+[ Censo de dominios del cliente ]
+        ↓
+  AdamBenDev/hospitality-geo-standard     (MIT, 1090 B, validador CLI SIN dependencias)
+        ↓   valida /llms.txt, /llms-full.txt y Schema.org @graph
+        ↓   (Hotel, Suite, Offer, ReserveAction, Restaurant, FAQPage)
+        ↓
+  [ puntuación por propiedad, con la misma lista con que Ospivia midió 44 hoteles italianos ]
+        ↓
+  y8y-hq/llms-txt-for-hotels   (CC0-1.0, 181 B)  <- plantilla de arranque, dominio público
+        ↓
+  evelan-de/sanity-plugin-schema-markup  (MIT, soporte LodgingBusiness)
+        ↓   inyecta el JSON-LD DESDE EL CMS QUE EL HOTEL YA USA
+        ↓
+  ckd6020-eng/directhost-finder  (MIT)  <- comprueba que el canal DIRECTO es el que el agente ve
+        ↓
+  [ re-validación y delta ]
+```
+
+**Cómo se dice en la propuesta:** *«la línea base de su cartera se mide con el mismo validador abierto
+con que se midió el censo público de referencia: 44 hoteles de 4★ y 5★, media 43/100, 77 % sin entidad
+`Hotel`. Entregamos la puntuación por propiedad, el delta tras la remediación y el `llms.txt` en el
+CMS.»*
+
+🔴 **Las dos reservas que hay que decir, no esconder:** (1) **los cuatro repositorios suman 0 ★** — el
+sustrato es real y la comunidad no existe; (2) **el censo lo publicó un proveedor del ramo (Ospivia) y
+mide adherencia a su propia lista técnica, no respuestas de asistentes ni reservas** — lo declara él
+mismo, y hay que citarlo igual.
+
+---
+
+## Receta P118-2 — Poner el camino del dinero de `otaip` en una propuesta, con la cifra correcta
+
+**Para qué:** `TelivityAI/otaip` es Apache-2.0 con concesión de patente y modela
+búsqueda → tarificación → reserva → emisión → cambio → reembolso → **liquidación BSP/ARC**. La cifra
+que esta KB debe citar **no es 27 ni 77**.
+
+```
+   [ 27 adaptadores EXISTEN en el árbol ]      <- README, verificado: 15 packages/adapters + 12 suppliers
+                 ↓
+   [ 10 están cubiertos por los ensayos del camino del dinero ]   <- su PROPIO scorecard de ingeniería
+                 ↓                                                    (8 Connect + 2 standalone)
+   [ 17 = LA PARTIDA DE TRABAJO ]  <- endurecer, inyectar fallo, conformar con runAdapterTck
+                 ↓
+   [ 13 de 77 agentes sin test que los nombre ]  <- la SEGUNDA partida, medida esta pasada (83,1 % cubierto)
+                 ↓
+   [ deployer-owned, LITERAL DE SU SCORECARD ]
+     · app de producto (UX de OTA / TMC / aerolínea)
+     · credenciales vivas de proveedor y de PSP
+     · infraestructura Postgres/Redis viva
+                 ↓
+   [ eso de ahí arriba ES el encargo ]
+```
+
+**Cómo se dice en la propuesta:** *«la plataforma declara 8/8 en sus propios criterios de aptitud del
+camino del dinero y deja explícitamente al desplegador la app de producto, las credenciales y la
+infraestructura. Nosotros entregamos los 17 adaptadores que existen pero no están probados, los 13
+agentes sin cobertura, y las tres piezas que el propio proyecto nombra como suyas.»*
+
+🔴 **Lo que NO se puede decir, y hay que resistirse porque suena bien:** *«3643 tests pasando»*. Esta
+pasada **contó 3722 llamadas `it`/`test` de forma estática y NO ejecutó un solo test** — es código
+descargado y se lee, no se corre. **La cifra es compatible con la declarada; no está reproducida.**

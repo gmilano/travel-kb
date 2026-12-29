@@ -1,0 +1,195 @@
+{
+ "repositorio": "TelivityAI/otaip",
+ "commit_HEAD_del_clon": "1be0d6fe7b58b63ba4198b04db4936df67c1d94b|2026-12-28|feat(adapters): add Wave A4 lodging PMS/VR & multi-vertical adapters (5 spec-backed packages) (#187)",
+ "ficheros_en_el_arbol": 1294,
+ "CONCESION_LEIDA_DEL_FICHERO": {
+  "ruta": "LICENSE",
+  "bytes": 11357,
+  "sha256_12": "c71d239df917",
+  "primera_linea": "Apache License",
+  "menciona_patente": true,
+  "apache_2_0": true
+ },
+ "AUTODECLARACIONES": {
+  "agentes_README": [
+   77,
+   77,
+   77,
+   77,
+   77
+  ],
+  "adaptadores_README": [
+   27
+  ],
+  "agentes_MANIFIESTO_total": 77,
+  "agentes_MANIFIESTO_with_contract": 77,
+  "agentes_MANIFIESTO_entradas": 77
+ },
+ "CONTROL_DEL_OPERADOR": {
+  "existencia_positivo_debe_ser_True": true,
+  "existencia_negativo_debe_ser_True": true,
+  "test_positivo_debe_ser_True": true,
+  "test_negativo_debe_ser_True": true
+ },
+ "AGENTES": {
+  "ids_en_el_manifiesto": 77,
+  "existen_como_fichero_fuente": 77,
+  "NO_existen_como_fichero_fuente": 0,
+  "ausentes_ejemplos": [],
+  "sin_campo_source_path": 0,
+  "de_los_presentes_con_test_que_los_nombra": 64,
+  "sin_test_que_los_nombre": 13,
+  "ejemplos_sin_test": [
+   "1.5",
+   "1.6",
+   "1.9",
+   "2.5",
+   "2.6",
+   "2.7",
+   "5.4",
+   "7.3",
+   "7.4",
+   "7.5",
+   "7.6",
+   "20.8"
+  ],
+  "fraccion_con_test_pct": 83.1,
+  "COTA_118_P1a_>=50pct": true
+ },
+ "ADAPTADORES": {
+  "declarados_en_README": [
+   27
+  ],
+  "directorios_en_packages_adapters": 15,
+  "lista": [
+   "apaleo",
+   "beds24",
+   "booking-demand",
+   "channex",
+   "cloudbeds",
+   "duffel",
+   "expedia-rapid",
+   "hostaway",
+   "hotelbeds",
+   "mews",
+   "nuitee-liteapi",
+   "opera-cloud",
+   "priceline",
+   "ratehawk",
+   "siteminder"
+  ],
+  "con_al_menos_un_ts_de_fuente": 15,
+  "documentados_en_docs_adapters": 7,
+  "lista_docs": [
+   "amadeus",
+   "duffel",
+   "haip",
+   "navitaire",
+   "oosd-navitaire",
+   "sabre",
+   "trippro"
+  ],
+  "union_paquetes_mas_docs": 21,
+  "otros_paquetes_de_canal": [
+   "aidm-xml",
+   "connect",
+   "integration"
+  ],
+  "SEGUNDO_LOCUS_packages_connect_src_suppliers": 13,
+  "lista_suppliers": [
+   "_template",
+   "accelya",
+   "airgateway",
+   "amadeus",
+   "haip",
+   "kyte",
+   "mystifly",
+   "navitaire",
+   "pkfare",
+   "sabre",
+   "travelport",
+   "trippro",
+   "verteil"
+  ],
+  "suppliers_sin_codigo_de_fuente": [
+   "index.ts"
+  ],
+  "TOTAL_ADAPTADORES_CON_CODIGO_EN_LOS_DOS_LOCUS": 28,
+  "lista_total": [
+   "_template",
+   "accelya",
+   "airgateway",
+   "amadeus",
+   "apaleo",
+   "beds24",
+   "booking-demand",
+   "channex",
+   "cloudbeds",
+   "duffel",
+   "expedia-rapid",
+   "haip",
+   "hostaway",
+   "hotelbeds",
+   "kyte",
+   "mews",
+   "mystifly",
+   "navitaire",
+   "nuitee-liteapi",
+   "opera-cloud",
+   "pkfare",
+   "priceline",
+   "ratehawk",
+   "sabre",
+   "siteminder",
+   "travelport",
+   "trippro",
+   "verteil"
+  ],
+  "documentados_que_NO_tienen_codigo": [
+   "oosd-navitaire"
+  ],
+  "COTA_118_P1_>=20_de_27": true
+ },
+ "TESTS": {
+  "ficheros_de_test": 269,
+  "llamadas_it_o_test": 3722,
+  "bloques_describe": 1000,
+  "declarado_por_el_autor": 3643
+ },
+ "PRODUCTION_DOD": {
+  "docs/engineering/PRODUCTION_DOD.md": {
+   "bytes": 2880,
+   "casillas_sin_marcar": 0,
+   "casillas_marcadas": 0,
+   "NO/NOT/pending": 0
+  },
+  "docs/engineering/PRODUCTION_DOD_SCORECARD.md": {
+   "bytes": 5011,
+   "casillas_sin_marcar": 0,
+   "casillas_marcadas": 0,
+   "NO/NOT/pending": 2
+  }
+ },
+ "SCORECARD_DE_INGENIERIA": {
+  "fichero": "docs/engineering/PRODUCTION_DOD_SCORECARD.md",
+  "adaptadores_DECLARADOS_AQUI": 10,
+  "desglose_literal": "8 Connect + 2 standalone",
+  "agentes": 77,
+  "etapas": 12,
+  "tests_passing": 3643,
+  "tests_skipped": 19,
+  "paquetes_publicables": 21,
+  "marcadores_DOMAIN_QUESTION": 65,
+  "criterios_PASS": 8,
+  "criterios_FAIL_o_PARTIAL": 0,
+  "score_literal": "**Score: 8 / 8 PASS**",
+  "lo_que_queda_del_desplegador": true
+ },
+ "LAS_TRES_CIFRAS_DE_ADAPTADORES": {
+  "README": 27,
+  "scorecard_de_ingenieria": 10,
+  "arbol_contado_por_mi_sin_el_template": 27,
+  "lectura": "no se contradicen: el README cuenta DIRECTORIOS QUE EXISTEN y el scorecard cuenta ADAPTADORES CUBIERTOS POR LOS ENSAYOS DEL CAMINO DEL DINERO"
+ },
+ "specs_yaml_en_agents_specs": 13
+}

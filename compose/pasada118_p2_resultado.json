@@ -1,0 +1,194 @@
+{
+ "CONTROL_DEL_OPERADOR": {
+  "positivo_http": "200",
+  "positivo_bytes": 1069,
+  "positivo_titular": "2026 Felix Sastre",
+  "control_de_118_D2_prosa_legal_NO_debe_dar_titular": false,
+  "control_de_118_D3_la_palabra_transmit_NO_es_MIT": false,
+  "negativo_http": "404",
+  "negativo_bytes": 14,
+  "el_positivo_debe_traer_titular_y_el_negativo_404": true
+ },
+ "RESUMEN": {
+  "slugs": 8,
+  "slugs_con_AVISO_de_copyright": 3,
+  "CLASES": {
+   "MobilityData/gbfs": "C_SIN_TITULAR_canal_de_manifiesto",
+   "Y-66/Traveler": "C_SIN_TITULAR_canal_de_manifiesto",
+   "amith-vp/indian-railway-mcp": "C_SIN_TITULAR_canal_de_manifiesto",
+   "bgyuds72/haji-umroh": "D_TITULAR_ES_OTRA_ORGANIZACION",
+   "iUltimateLP/ArduinoIBIS": "B_NOMBRE_DE_PERSONA_INDECIDIBLE_DESDE_EL_FICHERO",
+   "llathrop/Dive_Service_Management": "C_SIN_TITULAR_canal_de_manifiesto",
+   "mgoberfield/GIFTs": "B_NOMBRE_DE_PERSONA_INDECIDIBLE_DESDE_EL_FICHERO",
+   "michaelpersonal/trip-optimizer": "C_SIN_TITULAR_canal_de_manifiesto"
+  },
+  "cardinal_por_clase": {
+   "B_NOMBRE_DE_PERSONA_INDECIDIBLE_DESDE_EL_FICHERO": 2,
+   "C_SIN_TITULAR_canal_de_manifiesto": 5,
+   "D_TITULAR_ES_OTRA_ORGANIZACION": 1
+  },
+  "lectura": "de los 8 que 117-P1 recupero por FAMILIA, NINGUNO tiene un aviso de copyright que nombre a su dueño: 4 no tienen aviso alguno (se recuperaron de un MANIFIESTO, que declara familia y nunca titular), 1 lo tiene de OTRA ORGANIZACION y el resto son nombres de persona que este canal NO PUEDE ligar al identificador"
+ },
+ "DETALLE": {
+  "MobilityData/gbfs": [
+   {
+    "ruta": "master/LICENSE",
+    "http": "200",
+    "bytes": 19467,
+    "es_canal_de_MANIFIESTO": false,
+    "linea_de_copyright": null,
+    "TITULAR_NOMBRA_AL_DUENO": false,
+    "familia_declarada": "CC-BY"
+   }
+  ],
+  "Y-66/Traveler": [
+   {
+    "ruta": "master/pyproject.toml",
+    "http": "200",
+    "bytes": 1505,
+    "es_canal_de_MANIFIESTO": true,
+    "linea_de_copyright": null,
+    "TITULAR_NOMBRA_AL_DUENO": false,
+    "familia_declarada": "MIT"
+   },
+   {
+    "ruta": "master/LICENSE",
+    "http": "404",
+    "bytes": 14,
+    "es_canal_de_MANIFIESTO": false,
+    "linea_de_copyright": null,
+    "TITULAR_NOMBRA_AL_DUENO": false,
+    "familia_declarada": null
+   },
+   {
+    "ruta": "main/LICENSE",
+    "http": "404",
+    "bytes": 14,
+    "es_canal_de_MANIFIESTO": false,
+    "linea_de_copyright": null,
+    "TITULAR_NOMBRA_AL_DUENO": false,
+    "familia_declarada": null
+   }
+  ],
+  "amith-vp/indian-railway-mcp": [
+   {
+    "ruta": "main/package.json",
+    "http": "200",
+    "bytes": 888,
+    "es_canal_de_MANIFIESTO": true,
+    "linea_de_copyright": null,
+    "TITULAR_NOMBRA_AL_DUENO": false,
+    "familia_declarada": "MIT"
+   },
+   {
+    "ruta": "main/LICENSE",
+    "http": "404",
+    "bytes": 14,
+    "es_canal_de_MANIFIESTO": false,
+    "linea_de_copyright": null,
+    "TITULAR_NOMBRA_AL_DUENO": false,
+    "familia_declarada": null
+   }
+  ],
+  "bgyuds72/haji-umroh": [
+   {
+    "ruta": "main/license.txt",
+    "http": "200",
+    "bytes": 1114,
+    "es_canal_de_MANIFIESTO": false,
+    "linea_de_copyright": "2014 - 2017, British Columbia Institute of Technology",
+    "TITULAR_NOMBRA_AL_DUENO": false,
+    "familia_declarada": "MIT"
+   },
+   {
+    "ruta": "master/license.txt",
+    "http": "200",
+    "bytes": 1114,
+    "es_canal_de_MANIFIESTO": false,
+    "linea_de_copyright": "2014 - 2017, British Columbia Institute of Technology",
+    "TITULAR_NOMBRA_AL_DUENO": false,
+    "familia_declarada": "MIT"
+   }
+  ],
+  "iUltimateLP/ArduinoIBIS": [
+   {
+    "ruta": "main/LICENSE",
+    "http": "200",
+    "bytes": 1073,
+    "es_canal_de_MANIFIESTO": false,
+    "linea_de_copyright": "2025 Jonathan Verbeek",
+    "TITULAR_NOMBRA_AL_DUENO": false,
+    "familia_declarada": "MIT"
+   }
+  ],
+  "llathrop/Dive_Service_Management": [
+   {
+    "ruta": "master/pyproject.toml",
+    "http": "200",
+    "bytes": 1343,
+    "es_canal_de_MANIFIESTO": true,
+    "linea_de_copyright": null,
+    "TITULAR_NOMBRA_AL_DUENO": false,
+    "familia_declarada": "MIT"
+   },
+   {
+    "ruta": "master/LICENSE",
+    "http": "404",
+    "bytes": 14,
+    "es_canal_de_MANIFIESTO": false,
+    "linea_de_copyright": null,
+    "TITULAR_NOMBRA_AL_DUENO": false,
+    "familia_declarada": null
+   },
+   {
+    "ruta": "main/LICENSE",
+    "http": "404",
+    "bytes": 14,
+    "es_canal_de_MANIFIESTO": false,
+    "linea_de_copyright": null,
+    "TITULAR_NOMBRA_AL_DUENO": false,
+    "familia_declarada": null
+   }
+  ],
+  "mgoberfield/GIFTs": [
+   {
+    "ruta": "master/LICENSE.md",
+    "http": "200",
+    "bytes": 711,
+    "es_canal_de_MANIFIESTO": false,
+    "linea_de_copyright": "2025  Mark Oberfield",
+    "TITULAR_NOMBRA_AL_DUENO": false,
+    "familia_declarada": "GPL"
+   }
+  ],
+  "michaelpersonal/trip-optimizer": [
+   {
+    "ruta": "master/package.json",
+    "http": "200",
+    "bytes": 1116,
+    "es_canal_de_MANIFIESTO": true,
+    "linea_de_copyright": null,
+    "TITULAR_NOMBRA_AL_DUENO": false,
+    "familia_declarada": "MIT"
+   },
+   {
+    "ruta": "master/LICENSE",
+    "http": "404",
+    "bytes": 14,
+    "es_canal_de_MANIFIESTO": false,
+    "linea_de_copyright": null,
+    "TITULAR_NOMBRA_AL_DUENO": false,
+    "familia_declarada": null
+   },
+   {
+    "ruta": "main/LICENSE",
+    "http": "404",
+    "bytes": 14,
+    "es_canal_de_MANIFIESTO": false,
+    "linea_de_copyright": null,
+    "TITULAR_NOMBRA_AL_DUENO": false,
+    "familia_declarada": null
+   }
+  ]
+ }
+}

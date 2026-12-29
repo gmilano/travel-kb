@@ -3554,7 +3554,7 @@ alojamiento convencional está mal desde el primer día.
 | Repo | Motivo exacto de exclusión |
 |---|---|
 | [KOSASIH/Hajj-Umrah-Zone](https://github.com/KOSASIH/Hajj-Umrah-Zone) | Apache-2.0 **canónico y correcto**, 3★ — **pero sus 16 ficheros son workflows, plantillas de issue, `CODE_OF_CONDUCT.md`, `LICENSE` y `README.md`. CERO código.** Andamio con licencia. |
-| [bgyuds72/haji-umroh](https://github.com/bgyuds72/haji-umroh) | Badge MIT **falso**: la licencia es la de CodeIgniter/BCIT. Sin concesión del autor (modo 39.º). |
+| [bgyuds72/haji-umroh](https://github.com/bgyuds72/haji-umroh) | Badge MIT **falso**: la licencia es la de CodeIgniter/BCIT. Sin concesión del autor (modo 39.º). ✅ **`118-P2` lo CONFIRMA leyendo el fichero: `main/license.txt` 1114 B es MIT y su aviso dice *«Copyright (c) 2014 - 2017, British Columbia Institute of Technology»* — el titular es BCIT (CodeIgniter), NO el dueño, y las fechas son anteriores al repositorio. 🔴 La «corrección» de la 117, que lo archivó como MIT liso, era el error.** |
 | [AbdullahAflahaAslam/SISHU](https://github.com/AbdullahAflahaAslam/SISHU) | Ídem, CodeIgniter 3.1.4, hash de licencia idéntico al anterior (modo 39.º). |
 | [ridhoafnidev/Haji-dan-Umrah](https://github.com/ridhoafnidev/Haji-dan-Umrah) | Badge BSD-3-Clause **falso**: es la licencia de **Yii Software LLC** (modo 40.º). |
 | [adhanchan/simuh](https://github.com/adhanchan/simuh) | Apache-2.0 real, pero **6 años sin commit** (2020-09-16) y 10.918 ficheros que son casi todos framework CodeIgniter 3.1.11. Referencia histórica, no base. |
@@ -8416,3 +8416,75 @@ contar, no por ruta.**
 **Control del operador, corrido ANTES del juicio:** slug fabricado ⇒ `ls-remote` falla; slug conocido
 ⇒ pasa. 🔑 **El mismo código 422 cubre «existe pero no está indexado» y «no existe»; `ls-remote` los
 separa y `search/repositories` no.**
+
+---
+
+## Pasada 118 (2026-12-29) — el plano de la DESCUBRIBILIDAD, que hasta hoy esta KB no tenía como capa
+
+> La capa fundacional de travel no es AI: es ruteo, datos geoespaciales y documento. **Esta pasada
+> añade una capa que tampoco es AI y que ninguna pasada anterior tenía: la del DATO ESTRUCTURADO QUE
+> HACE CITABLE A UN ALOJAMIENTO.** No es SEO: es el formato en que un motor de respuesta lee un hotel.
+
+| Repo | Licencia (verificada · titular) | ★ | Último push | Por qué importa | ¿Base para AI? |
+|---|---|---|---|---|---|
+| [AdamBenDev/hospitality-geo-standard](https://github.com/AdamBenDev/hospitality-geo-standard) | **MIT** · `main/LICENSE` 1090 B · *«2026 Ospivia»* | **0** | 2026-11-21 | Especificación v1.0 + **validador CLI sin dependencias** de `/llms.txt`, `/llms-full.txt` y `Schema.org @graph` (`Hotel`, `Suite`, `Offer`, `ReserveAction`, `Restaurant`, `FAQPage`) | **Sí** — es el **contrato de entrada** de un agente de reserva, no un modelo |
+| [evelan-de/sanity-plugin-schema-markup](https://github.com/evelan-de/sanity-plugin-schema-markup) | **MIT** · `main/LICENSE` 1077 B · *«2023 Operation Nation LLC»* | 0 | 2026-04-02 | JSON-LD de `Schema.org` desde Sanity Studio, **fork con soporte `LodgingBusiness`** | Indirecta — es el **punto de inyección** en un CMS real |
+| [ckd6020-eng/directhost-finder](https://github.com/ckd6020-eng/directhost-finder) | **MIT** · `main/LICENSE` 1076 B · *«2026 boodle (DirectHost)»* | 0 | 2026-12-11 | Resuelve **anuncio de OTA → operador y canal directo**, con `SKILL.md` y `llms.txt` de 10 plataformas | **Sí** — desintermediación como *skill* |
+| [y8y-hq/llms-txt-for-hotels](https://github.com/y8y-hq/llms-txt-for-hotels) | 🥇 **CC0-1.0** · `main/LICENSE` **181 B** · *«y8y has waived all copyright»* | 0 | 2026-09-13 | Plantilla `llms.txt` para hoteles y alojamiento de estancia corta, con ejemplos JSON-LD de `Hotel` y `VacationRental` | Plantilla, no código — **y es dominio público** |
+
+### 🔴 `118-D4` — la API dijo `NOASSERTION` de una renuncia de DOMINIO PÚBLICO, y mi lista cerrada tampoco supo nombrarla
+
+`y8y-hq/llms-txt-for-hotels` trae **181 bytes** de licencia. El texto entero es:
+
+> *«CC0 1.0 Universal — To the extent possible under law, y8y has waived all copyright and related or
+> neighboring rights to this work.»*
+
+- 🔴 **`gh api search/repositories` lo archiva como `NOASSERTION`** — es decir, **«no se puede afirmar
+  nada»** sobre **la concesión más permisiva que existe**. **Tercera falla documentada del campo
+  `license` en esta KB y la PRIMERA en dirección RESTRICTIVA**: `retail` 89 midió dos en dirección
+  permisiva, la 116 midió el `NOASSERTION` sobre MIT legible. ⇒ `Patrón 204` se amplía: **falla en las
+  dos direcciones y la restrictiva también cuesta, porque descarta material usable.**
+- 🔴 **Y la otra mitad es mía:** mi lista de 16 familias **no incluía `CC0`** y devolvió `None`.
+  **Exactamente `117-D4`: ninguna lista cerrada puede nombrar lo que no conoce**, y *«no resuelve a
+  familia»* no puede significar nunca *«no concede»*. **`CC0-1.0` queda añadida.**
+- 📌 **181 bytes de licencia por URL son, además, un recordatorio: la concesión puede caber en tres
+  líneas y seguir siendo total.**
+
+### 🔴 `search/repositories` dice «no existe» de nuevo, y esta vez acierta (`Patrón 211`, segunda confirmación)
+
+| Slug | `search/repositories` | `ls-remote` | Veredicto |
+|---|---|---|---|
+| `pydevcasts/travelai` | 🔴 **422** *«the resources do not exist»* | 🔴 **falla** | **no existe** — una búsqueda web lo devolvió como enlace |
+| `yealexchen/flyai` (117) | 🔴 **422** | ✅ vivo | **existía y no estaba indexado** |
+
+🔑 **El mismo código y el mismo texto para los dos casos opuestos, dos pasadas seguidas. `ls-remote`
+los separa; `search/repositories` no. Por eso los tres canales no son ceremonia.**
+
+🥇 **Y una continuación que vale un párrafo:** la 117 publicó `yealexchen/flyai` **vivo y sin concesión
+en 52 rutas**. Esta pasada encuentra **`alibaba-flyai/flyai-skill`**, **MIT, 1322 ★**, cuyo README
+enlaza su ficha de ClawHub bajo el identificador **`yealexchen`**. 🔴 **La relación es ese enlace, no
+una afirmación mía** — pero **el producto que esta KB archivó como no incorporable por falta de
+concesión tiene hoy una publicación MIT bajo la organización del proveedor.** 📌 **Una ausencia de
+concesión es un estado, no una propiedad: conviene re-sondear los «sin licencia» más consecuentes
+antes de darlos por perdidos.**
+
+### `118-P1` — `TelivityAI/otaip`, auditado: lo que un estudio puede citar
+
+**Clon `--depth 1`, 1294 ficheros, HEAD `1be0d6f` (2026-12-28), Apache-2.0 releída (`LICENSE`,
+11 357 B, `sha256:c71d239df917`, con concesión de patente).**
+
+| Pieza del camino del dinero | Dónde vive en el árbol |
+|---|---|
+| Persistencia CAS / OCC | `@otaip/core` · `@otaip/persistence-postgres` (`SELECT … FOR UPDATE`) · `@otaip/persistence-redis` (CAS atómico en Lua) |
+| Libro de efectos e idempotencia | `@otaip/core` `InMemoryCommandStore`, `InMemoryEffectLedger`, `FileEffectLedger` |
+| Interruptor de parada y modo vivo | `@otaip/core` `LiveSafetyMode`, `MutationKillSwitch` |
+| Aprobación ligada antes del efecto | `@otaip/core` `issueBoundApprovalToken` (HMAC, un solo uso en vivo) |
+| Reversión (void/refund que falla cerrado) | `@otaip/connect` `executeReversal` |
+| Emisión con guarda de billete vivo | `@otaip/agents-ticketing` `issueTickets(..., { liveMode })` |
+| XML IATA AIDM 24.1 / NDC 21.3 | `@otaip/aidm-xml`, **a prueba de XXE** |
+| Kit de conformidad de adaptadores | `@otaip/connect` `runAdapterTck` (Travelport+, Verteil NDC, Accelya FLX) |
+
+🔑 **Esto es lo que convierte la tesis de esta KB en una partida de trabajo: la capa existe, 27
+adaptadores existen, 10 están probados contra fallo inyectado, y lo que el propio repositorio declara
+*deployer-owned* —app de producto, credenciales de proveedor/PSP y la infraestructura Postgres/Redis
+viva— es exactamente el alcance de un encargo de estudio.**

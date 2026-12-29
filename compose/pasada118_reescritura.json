@@ -1,0 +1,126 @@
+{
+ "CLASIFICACION": {
+  "a_obsoleta": 9,
+  "b_correcta_se_ANOTA_no_se_reescribe": 4,
+  "c_la_ausencia_es_de_OTRA_celda_o_de_OTRO_repositorio": 1,
+  "d_es_la_TABLA_DE_CORRECCIONES_de_la_117_y_decirlo_es_su_funcion": 10
+ },
+ "total_clasificado": 24,
+ "PRECISION_DE_MI_OPERADOR_pct": 37.5,
+ "ediciones": [
+  {
+   "fichero": "agents/top.md",
+   "linea": 1855,
+   "la_cadena_esperada_estaba": true,
+   "la_nueva_esta_tras_releer": true,
+   "la_vieja_ya_no_esta": true
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5434,
+   "la_cadena_esperada_estaba": true,
+   "la_nueva_esta_tras_releer": true,
+   "la_vieja_ya_no_esta": true
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5434,
+   "la_cadena_esperada_estaba": true,
+   "la_nueva_esta_tras_releer": true,
+   "la_vieja_ya_no_esta": true
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6177,
+   "la_cadena_esperada_estaba": true,
+   "la_nueva_esta_tras_releer": true,
+   "la_vieja_ya_no_esta": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6177,
+   "la_cadena_esperada_estaba": true,
+   "la_nueva_esta_tras_releer": true,
+   "la_vieja_ya_no_esta": true
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7726,
+   "la_cadena_esperada_estaba": true,
+   "la_nueva_esta_tras_releer": true,
+   "la_vieja_ya_no_esta": true
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7726,
+   "la_cadena_esperada_estaba": true,
+   "la_nueva_esta_tras_releer": true,
+   "la_vieja_ya_no_esta": true
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 8052,
+   "la_cadena_esperada_estaba": true,
+   "la_nueva_esta_tras_releer": true,
+   "la_vieja_ya_no_esta": true
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 8052,
+   "la_cadena_esperada_estaba": true,
+   "la_nueva_esta_tras_releer": true,
+   "la_vieja_ya_no_esta": true
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1399,
+   "la_cadena_esperada_estaba": true,
+   "la_nueva_esta_tras_releer": true,
+   "la_vieja_ya_no_esta": false
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1973,
+   "la_cadena_esperada_estaba": true,
+   "la_nueva_esta_tras_releer": true,
+   "la_vieja_ya_no_esta": true
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 2573,
+   "la_cadena_esperada_estaba": true,
+   "la_nueva_esta_tras_releer": true,
+   "la_vieja_ya_no_esta": true
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 2573,
+   "la_cadena_esperada_estaba": true,
+   "la_nueva_esta_tras_releer": true,
+   "la_vieja_ya_no_esta": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2609,
+   "la_cadena_esperada_estaba": true,
+   "la_nueva_esta_tras_releer": true,
+   "la_vieja_ya_no_esta": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2609,
+   "la_cadena_esperada_estaba": true,
+   "la_nueva_esta_tras_releer": true,
+   "la_vieja_ya_no_esta": true
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3557,
+   "la_cadena_esperada_estaba": true,
+   "la_nueva_esta_tras_releer": true,
+   "la_vieja_ya_no_esta": false
+  }
+ ],
+ "ediciones_aplicadas": 16,
+ "ediciones_FALLIDAS": []
+}
