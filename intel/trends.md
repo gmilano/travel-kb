@@ -14313,7 +14313,7 @@ y la misma década.** Dos agencias europeas de carreteras publicaron código DAT
 | Repositorio | Agencia | Qué es | Licencia leída por bytes | `git log` | Resultado |
 | --- | --- | --- | --- | --- | --- |
 | [`vegvesen/datex-client`](https://github.com/vegvesen/datex-client) | **Statens vegvesen** (Noruega) | una **biblioteca de conveniencia**: deserializa *feeds* DATEX públicos | **MIT**, 1.073 B / `423a697fe094`, titular *«Statens vegvesen»* | 2019-10-29 → **2021-08-19**, **18 commits**, 2★ | 🔴 **muerto hace cinco años** |
-| [`tmfg/digitraffic-road`](https://github.com/tmfg/digitraffic-road) | **Fintraffic** (Finlandia) | **el servicio nacional de dato vial funcionando** | **EUPL**, 13.827 B / `6fc9e709ccbf` | 2016-01-25 → **2026-12-11**, **5.083 commits** | 🥇 **el repositorio más vivo del plano** |
+| [`tmfg/digitraffic-road`](https://github.com/tmfg/digitraffic-road) | **Fintraffic** (Finlandia) | **el servicio nacional de dato vial funcionando** | **EUPL-1.2**, 13.827 B / `6fc9e709ccbf` | 2016-01-25 → **2026-12-11**, **5.083 commits** | 🥇 **el repositorio más vivo del plano** |
 
 🥇🥇🥇 **`R73-1`: lo que mantiene vivo a un repositorio oficial no es la firma, es que el repositorio SEA EL
 SISTEMA QUE SU DUEÑO HACE FUNCIONAR.** Fintraffic no publica *sobre* su servicio: publica **su servicio**, y por
@@ -21475,3 +21475,237 @@ push 2019-04-14** · **~106 de 704** declaraciones reales de ausencia.
 7. ✅ **CERRADO, NO RE-NOMINAR:** la nominación 1 de la 99 (**`rstrip()` medido: 27 de 30, mecanismo el `\n`
    final, §742**) · la 3 (**versión devuelta: 57 de 60, §743**) · el puntero regional de la 99 (**desfase 0 en
    las cinco, verificado**). **No re-nominar sin un fichero y un número de línea.**
+
+## 745. 🆕 Serie de ruido #41 — **séptima medición de la ley del acrónimo, y el ruido señala DÓNDE se ensucia: `rail` ⊂ `t·rail·blazer`** — 2026-12-29, pasada 101
+
+**Serie de ruido `#41`** (rótulo `Serie de ruido`, línea viva **#10 … #40 (p100)**, uno por pasada, emitido
+**ANTES** de las ocho consultas obligadas — obligación 114). **Id derivado en código:** el campo de flota dice
+`travel: 23`, el máximo **leído en los ficheros** es **#40** ⇒ se publica desde **max(23, 40) + 1 = #41**.
+🔴 **Decimotercera pasada en que el campo de flota miente, y las trece POR DEBAJO** (17 ids esta vez).
+
+| aguja | forma | `total_count` | FUERTES en 30 | limpieza |
+|---|---|---|---|---|
+| `license-expression` | nombre propio largo y compuesto | 112 | **0** | ✅ limpio |
+| `cell` | palabra común corta | 172.264 | **1** | 🔴 sucio |
+
+🥇 **El único FUERTE es [`trailblazer/cells`](https://github.com/trailblazer/cells)** — *«View components for Ruby
+and Rails»*, que no tiene nada que ver con viajes. **Entra porque `rail` es subcadena de `t·RAIL·blazer`.**
+🔑 **Séptima confirmación de la ley —cuanto más corto el acrónimo, más sucio el canal— y la primera vez que el
+ruido localiza el mecanismo dentro del slug:** la regla de pertenencia **por subcadena** (`96-D5`, adoptada
+porque un slug es un identificador compuesto) **no distingue un modo de transporte de las sílabas centrales de un
+nombre propio inglés.** 📌 **No se cambia la regla por un caso** —`rail` como subcadena acierta en
+`railway-*`, `open-rail-*`— **pero queda medido que el coste de la subcadena no es cero, y en qué consiste.**
+
+---
+
+## 746. 🥇🥇🥇 **77 de 95 «familias desnudas» ya traían su versión: el defecto estaba en el LECTOR, y la coincidencia EXACTA entre dos pasadas lo escondió** — 2026-12-29, pasada 101
+
+**El plano de la pasada era escribir 83 filas. Se escribieron 10 celdas, y la razón es que nunca hubo 83.**
+
+`valor_declarado()` —escrito por la 99, heredado por la 100 y la 101— borra la métrica de bytes con
+`RE_METRICA = r'[,;]?\s*\b[0-9][0-9.,\xa0 ]*\s*B\b.*$'`. **La clase admite espacios**, así que en una celda como
+`**Apache-2.0**, 11.357 B \`c71d239df917\`` el `[0-9]` inicial engancha **el `2` de la versión**, la clase se come
+`.0, 11.357 `, y la `B` cierra:
+
+```
+"Apache-2.0, 11.357 B c71d239df917"  →  "Apache-"  →  strip  →  "Apache"
+```
+
+| clase | celdas | % |
+|---|---|---|
+| **FALSO DESNUDO** (la celda ya dice su versión) | **77** | **81,1 %** |
+| **DESNUDA DE VERDAD** | **18** | 18,9 % |
+| **suma** | **95** ✅ | obligación 118 |
+
+**Fixturas, 3 de 7 fallan, con los 4 controles negativos en pie** (`Apache` desnuda → `Apache`; `MIT` → `MIT`):
+`Apache-2.0 + métrica` → `Apache` · `EUPL-1.2 + métrica` → `EUPL` · `GPL-3.0 + métrica` → `GPL`.
+🔑 **El defecto sólo se dispara cuando VERSIÓN y MÉTRICA comparten celda — que es la convención de publicación de
+esta KB desde la pasada 84. El lector era correcto el día que se escribió y dejó de serlo cuando la convención
+cambió debajo de él.**
+
+### 🔴 Lo que invalida, y lo que no
+
+- **`100-M3` = 95 y `101-M3` = 95 no miden 95 celdas sin versión: miden 95 celdas que el lector no sabe leer.**
+- 🔴 **`100-P2` («57 de 60 dicen su versión en sus bytes», ACIERTO al 158 % del bar) medía en buena parte
+  versiones YA PUBLICADAS en estas tablas.** El dato de lectura no se retira; **su lectura sí**: no devolvía la
+  versión a filas que no la tenían.
+- ✅ **Queda en pie: las 10 celdas escritas y verificadas** (`EUPL-1.2` ×5, `AGPL-3.0` ×2, `BSD-3-Clause` ×2,
+  `Apache-2.0` ×1), **cada una anclada con conteo de coincidencias = 1**, y **cero celdas tocadas fuera de la
+  lista**.
+- 🥇 **Y lo que de verdad hay que llevarse: la obligación 116 se cumplió al pie de la letra y no sirvió de nada.**
+  Pide *«re-derivar de los bytes»*; esta pasada re-derivó **con el mismo instrumento** y publicó *«reproduce
+  exacto»* como un ✅. ⇒ **obligación 121.**
+
+---
+
+## 747. 🥇🥇 **La «saturación regional» de 18 pasadas era del CANAL DE BÚSQUEDA, no del inventario** — 2026-12-29, pasada 101
+
+Las **8 consultas obligadas** devolvieron **0 repositorios nuevos por las dos mitades** — primera vez que también
+la global da cero (`101-P3b` **REFUTADA**; la 100 acertó con exactamente **1**). Verificado con `grep` sobre los 8
+ficheros antes de escribir una fila.
+
+**Un barrido de `gh api search/repositories` con filtro `pushed:>` y piso de estrellas, corrido en la misma
+pasada y declarado como CANAL APARTE** (obligación 92: **no creditable a `101-P3b`**), devolvió:
+
+| magnitud | valor |
+|---|---|
+| items | 34 · ya publicados 25 · **no publicados 9** |
+| de ellos **travel real** | **7** |
+| de ellos **colisión `time travel`** | **2** |
+| **suma** | **9** ✅ |
+
+🔴 **Siete repositorios de travel, vivos, que 18 pasadas de consultas obligadas nunca devolvieron.** 🔑 **Y los
+siete LLEVAN palabra de dominio en el slug, así que `pertenece()` los habría aceptado: no era el filtro de
+pertenencia (`100-D5`), era el canal.** **El mecanismo es banal: las 8 consultas son lenguaje natural sobre
+buscador web y no tienen eje temporal, así que premian *roundups*. Faltaba `pushed:>`, no una palabra mejor.**
+
+**Y produjo el corte regional que cinco pasadas declararon imposible** — no por el plano, sino por el canal:
+**2 APAC** (`yichunfu5-prog/travel-agent` **113★** y `0chu0/Triply-travel-planner`, **los dos ⛔ sin concesión
+legible en 16 sondas**), **1 EMEA** (`sepehr071/snapptrip-mcp`, **el primer repositorio iraní del corpus**),
+**4 sin atribuir** (porque el artefacto no declara país y **esta KB no atribuye por antropónimo**).
+🔴 **0 de LATAM — y es el único cero medido por dos canales**, aunque el segundo todavía pregunta en inglés.
+
+🥇 **Y el hallazgo de licencia que vino con el repo iraní:** su `LICENSE` dice **PolyForm Noncommercial 1.0.0**
+(la API dice `NOASSERTION`), y su quinta línea dice ***«Versions released before this license change were
+published under the MIT license and stay under it.»*** 🔴 **Esa frase está también en
+`sepehr071/iran-insurance-mcp`, fichero que esta KB citó textualmente — y la cita se cortó con puntos
+suspensivos UNA FRASE ANTES.** `stay under it`: **0 apariciones en los 8 ficheros** hasta hoy.
+🔑 **Añade una coordenada al modelo de locus de la 97: de `ruta → EXPRESIÓN` a `(ruta, MOMENTO) → EXPRESIÓN`.**
+📌 **Accionable y favorable: la concesión MIT previa es IRREVOCABLE ⇒ usable comercialmente anclado a un tag
+anterior al cambio, nunca a `HEAD`** — y exige **archivar el fichero de licencia de esa versión**, porque el
+`LICENSE` de `HEAD` ya no prueba lo que concedía el tag.
+
+---
+
+## 748. 🔧 **Nueve defectos, los nueve míos, y CINCO INTENTOS de un mismo chequeo de puerta que sólo cazó sus propios falsos positivos** — y las nominaciones para la pasada 102 — 2026-12-29, pasada 101
+
+### Marcador del sobre `compose/predictions_pasada101.md` — **3 ACIERTOS · 4 REFUTADAS**, y uno de los aciertos es VACÍO
+
+| predicción | unidad sellada | bar | medido | veredicto |
+|---|---|---|---|---|
+| **`101-P1a`** celdas escritas con su versión | celdas | ≥ 70 | **10 de 78** | 🔴 **FALLO** *(refutada, y por un mecanismo distinto del nombrado — obligación 92)* |
+| **`101-P1b`** censo de desnudas tras escribir | celdas | ≤ 25 | **93** | 🔴 **REFUTADA** *(y la mitad hizo su trabajo)* |
+| **`101-P1c`** celdas tocadas fuera de la lista | celdas | 0 | **0** | ✅ **ACIERTO** |
+| **`101-P2a`** líneas de prosa sobre permiso de PERSONA | líneas | ≥ 3 | **1 auditada** *(6 en crudo)* | 🔴 **REFUTADA** |
+| **`101-P2b`** se concentran en ≤ 2 ficheros | ficheros | ≤ 2 | **1 auditado** *(5 en crudo)* | ✅ **ACIERTO ⚠️ VACÍO** |
+| **`101-P3a`** 0 repos nuevos por las 4 regionales | repos | 0 | **0** | ✅ **ACIERTO** *(18.ª)* |
+| **`101-P3b`** ≥1 repo nuevo por las 4 globales | repos | ≥ 1 | **0** | 🔴 **REFUTADA** |
+
+🔑 **3 de 7, y hay que decir cuál de los tres aciertos no vale:** **`101-P2b` clareó su bar con `n = 1`.**
+**Una concentración medida sobre una sola línea no mide concentración** — es exactamente `retail` `89-P1`
+(una cota satisfecha vacuamente) en otra forma. 🔴 **Se puntúa ACIERTO porque el sobre lo sellaba así, y se
+declara VACÍO en la misma fila para que nadie lo cuente como evidencia.**
+🥇 **El valor de la pasada está íntegramente en las refutadas**, y sobre todo en que **`101-P1a` cayó por un
+mecanismo que el sobre no había imaginado**: no «colisión de anclaje» sino **«las celdas nunca estuvieron
+desnudas»**.
+
+### 🔧 Los siete defectos
+
+- **`101-D1`** 🥇🔴 **`ESTA` —la autorización de viaje de EE.UU.— es la palabra más común del castellano.** Mi
+  extractor de dominio-persona la buscaba **en minúsculas**: **73 coincidencias, 53 de ellas el demostrativo o el
+  verbo**, y el reparto salió en los 8 ficheros. 🔑 **Es la LEY DEL ACRÓNIMO que la sonda de ruido mide cada
+  pasada, mordiendo el EXTRACTOR en vez del canal de búsqueda**, y el simétrico exacto de `100-D7` (`método`
+  acaba en `t-o-d-o`): allí la frontera de palabra se abría de más, **aquí el término mismo ERA una palabra
+  común.** **Cazado por imprimir las 73 coincidencias.**
+- **`101-D2`** 🔴 **Y el arreglo de `101-D1` tampoco bastó.** Buscar `ESTA` **con caja** dejó **2 falsos
+  positivos** (`LA CORRECCIÓN QUE DEJA ESTA PASADA`, `ESTA KB LO TENÍA ARCHIVADO`) **porque esta KB escribe sus
+  títulos y sus énfasis EN MAYÚSCULAS.** 🔑 **En un corpus que grita, la caja no es señal.** ⇒ **`ESTA` es
+  inutilizable como aguja en este corpus a cualquier sensibilidad de caja**, y la lista auditada lo dice en vez
+  de fingir que el arreglo funcionó.
+- **`101-D3`** 🥇🔴 **EL MÁS CARO, Y NO ES MÍO DE ORIGEN PERO SÍ DE PROPAGACIÓN: re-derivé una cifra heredada con
+  el MISMO instrumento y llamé «reproduce exacto» a repetir un defecto.** 95 y 95. 🔴 **Una coincidencia EXACTA
+  con la pasada anterior es la firma de un defecto determinista, no de reproducibilidad.** ⇒ **obligación 121.**
+- **`101-D4`** 🔴 **Mi propia obligación 120, incumplida por mí en el mismo fichero en que la propuse.** La 120
+  dice *«una fila se localiza por CONTENIDO, nunca por línea heredada»*; la escribí para las líneas heredadas de
+  la 100 **y mi escritor confió en las líneas producidas por mi propio instrumento en la misma sesión.**
+  📌 **No causó daño —el escritor re-verifica por contenido antes de tocar— pero el daño evitado lo evitó el
+  ancla, no la obligación.**
+- **`101-D5`** 🔴 **Mi clasificador de saltos confundió «0 coincidencias» con «colisión de anclaje».** Las agrupé
+  bajo un solo rótulo y el informe dijo *«68 colisiones»* cuando eran **68 celdas que ya tenían su versión**.
+  🔑 **Un rótulo de error que mezcla dos causas opuestas —"hay demasiadas" y "no hay ninguna"— convierte el
+  hallazgo en ruido**, y estuvo a punto de hacerme cerrar la pasada creyendo que el corpus era ambiguo.
+- **`101-D6`** 🔴 **Corrí un CENSO después de escribir.** `101-M5` dio **93** en vez de 95 porque mis 10
+  ediciones ya estaban dentro. Re-corrido contra `HEAD` con `git stash` para el denominador honesto.
+  🔑 **Medir DESPUÉS de escribir es correcto para un PUNTERO (`99-D8`) y es un error para un CENSO, y esta misma
+  pasada hizo las dos cosas sin notar que son opuestas.**
+- **`101-D7`** ⬜ **Declarado porque casi se publica como hallazgo:** leí el `PolyForm` de `snapptrip-mcp` y
+  escribí *«pattern nuevo: el `Required Notice` empuja el título fuera de la línea 1»*. **Falso: esta KB ya lo
+  tenía medido** (`agents/top.md:947`, mismo autor, `iran-insurance-mcp`), y **`PolyForm` aparece 62 veces** en el
+  corpus. 🔑 **Lo nuevo era una frase más abajo, no la forma del fichero** — y sólo se vio **grepeando el corpus
+  antes de celebrar.** **El hallazgo sobrevivió; mi primera versión de por qué era un hallazgo, no.**
+- **`101-D8`** 🔴 **Mi chequeo de «cabecera como dato» acusó 53 CABECERAS LEGÍTIMAS, y el arreglo acusó otras 47
+  filas limpias.** Primer intento: toda fila con forma `| Repo | Licencia | Stars |` — **pero una cabecera de
+  tabla markdown TIENE que parecerse a eso.** Segundo intento: exigir que no lleve separadora debajo — **acusó
+  las tablas `| campo | valor |`, donde la etiqueta de la izquierda ES la palabra genérica.** 🔑 **Acertó al
+  tercero, exigiendo que TODAS las celdas (≥3) sean rótulos genéricos Y que la fila viva tras una separadora.**
+  **Resultado final: 0 en los 8 ficheros. El corpus estaba limpio desde el principio.**
+- **`101-D9`** 🥇🔴 **EL MÁS INSTRUCTIVO DE LA PASADA, Y SON CINCO INTENTOS DEL MISMO CHEQUEO:** el detector de
+  marcadores de relleno. **(1)** `todo` acusó **345 líneas y las 345 eran limpias**: es la palabra castellana
+  *«todo»*. **(2)** Buscarla **con caja** no salva —`**TODO** el mercado`— **porque esta KB enfatiza en
+  MAYÚSCULAS**; idéntico a `101-D1`/`101-D2` sobre `ESTA`. **(3)** `placeholder` y `rellenar` acusaron a esta KB
+  **hablando** de placeholders — **y su asunto ES el relleno de plantillas de licencia**: cuarta repetición de
+  `95-D8`/`96-D10`/`99-D9`/`100-D7`, *un chequeo de vocabulario no distingue COMETER de DENUNCIAR*. **(4)** Pasar
+  a detectar por FORMA (celda cuyo contenido entero es un marcador) acusó **`?`, que en la tabla de repos muertos
+  es LA RESPUESTA HONESTA**, y **`[...]`, que aquí es DATO (`["geneva-1949"]`) y es el MARCADOR DE PROCEDENCIA de
+  esta KB (`[proveedor]`, `[sin verificar]`) — o sea una FUNCIÓN DE CALIDAD, lo contrario de un relleno** — y
+  **`NA`, que es North America.** **(5)** Sólo funciona restringido a palabras-plantilla inglesas inequívocas
+  como **celda entera**. 🔑 **Cinco intentos, y los cinco cazaron únicamente sus propios falsos positivos: 0
+  acusaciones reales en los 8 ficheros. Es `100-D7` otra vez —5 de 5 acusaciones de la puerta, 0 del contenido—
+  pero medido con cinco instrumentos en vez de uno.** 🔴 **La lección que esta KB debería dejar de volver a
+  comprar: en un corpus cuyo TEMA es la ausencia y el relleno de licencias, NINGÚN chequeo por vocabulario de
+  ausencia o de relleno puede funcionar. El vocabulario del defecto y el vocabulario del asunto son el mismo.**
+
+### ✅ Lo que esta pasada CERRÓ y verificó de la anterior
+
+🥇 **El puntero regional de la 100 dio desfase `0 · 0 · 0 · 0 · 0`** (562 · 4015 · 8293 · 12132 · 16313).
+**Segunda pasada independiente consecutiva con desfase cero** (la 100 verificó el de la 99). 🔑 **Una corrección
+de método se cierra por repetición independiente, y ésta ya está cerrada: no se re-nomina.**
+
+### ⛔ MEDIDO Y NO VIRGEN — NO REABRIR
+
+Lo heredado de la 74–100, **y nuevo de la 101:** **77 de 95 falsos desnudos / 18 reales** · las **3 de 7
+fixturas** que fallan y las 4 que no · **10 celdas escritas** (`EUPL-1.2` ×5, `AGPL-3.0` ×2, `BSD-3-Clause` ×2,
+`Apache-2.0` ×1) y **0 fuera de la lista** · el desfase **+38 / +28** de las líneas heredadas y el reparto
+**11 / 3 / 50 / 19** de los 83 pares · **9 repos no publicados de 34 items**, con **7 travel + 2 colisiones
+`time travel`** · las concesiones leídas `595edece46c6` (MIT, 1.072 B), `20d02f81fe4d` (MIT, 1.067 B),
+`20068ccc3f0b` (MIT, 1.071 B), `97432b428378` (**PolyForm-NC**, 4.956 B), `18590907f84a` (MIT, 1.074 B),
+`ef1730188009` (Apache-2.0, 10.754 B), todas con **ruta y rama** (obligación 117) · **3 repos sin concesión en 16
+grafías × 2 ramas** · serie de ruido **#41** con `license-expression` **0/30** y `cell` **1/30** por
+`rail` ⊂ `trailblazer` · **1 sola** declaración de ausencia de dominio-persona en las 714 líneas de prosa ·
+**0 cabeceras-como-dato y 0 celdas-marcador** en los 8 ficheros, tras **cinco** versiones del chequeo.
+
+### 🥇 NOMINACIONES PARA LA PASADA 102
+
+1. 🥇🥇🥇 **ARREGLAR `valor_declarado()` Y RE-MEDIR TODO LO QUE DEPENDE DE ÉL.** El arreglo es acotar la clase:
+   `[0-9.,\xa0 ]*` → exigir que la métrica empiece **tras una coma o punto y coma Y un espacio**, o anclar la
+   cifra de bytes a `\d[\d.\s]*\s*B\b` **sin permitir que arranque dentro de un token alfanumérico**.
+   *Pregunta falsable: con el lector arreglado y las 7 fixturas en verde, ¿cuántas celdas de familia desnuda
+   quedan, y cuántas de las 509 «valores distintos» del censo se fusionan?* **Declárese `n_min` y la UNIDAD.**
+   🔴 **Y re-medir `99-M3`, `100-M3` y todo lo que el lector haya tocado: el defecto es de 1998 celdas arriba, no
+   de 95.** **Cero red.**
+2. 🥇🥇 **REPETIR EL BARRIDO DE API EN CASTELLANO Y PORTUGUÉS.** Es la nominación más barata que esta KB ha
+   escrito sobre su punto ciego: el canal `gh api` + `pushed:>` **ya destapó Irán y China**, y se corrió **sólo
+   en inglés**. *Pregunta: con `q=` en `reservas`, `agencia de viajes`, `facturacion`, `turismo`, `passagens`,
+   `hospedagem` + `pushed:>`, ¿cuántos repositorios de LATAM aparecen que 18 pasadas no vieron?* 🔑 **Es la
+   primera vez que el cero de LATAM se puede falsar con un instrumento que ya existe y una consulta de una
+   línea.** **Declárese `n_min`.**
+3. 🔴 **PONER LOS BARES DONDE DUELAN — SEGUNDA VEZ, Y AHORA CON LA LECCIÓN INVERSA.** La 100 nominó esto porque
+   sus bares se clareaban al 415 %; **la 101 obedeció y falló 4 de 7**. 🔑 **El problema no era la altura del bar:
+   era que `101-P1a` sellaba una cota sobre un DENOMINADOR QUE NADIE HABÍA AUDITADO.** *Regla propuesta y
+   falsable: ningún bar se sella sobre un denominador que no haya pasado una fixtura con control positivo y
+   negativo en la misma pasada.*
+4. 🔴 **ANCLAR UNA CONCESIÓN A UN TAG, NO A `HEAD`.** `snapptrip-mcp` demuestra que `(ruta, MOMENTO) → EXPRESIÓN`
+   es real. *Pregunta: de los repositorios de este corpus con concesión leída, ¿a cuántos se les puede verificar
+   la licencia EN EL TAG que una receta citaría, y en cuántos difiere de `HEAD`?* **Empezar por los 2 de
+   `sepehr071`, que es donde ya se sabe que difiere.**
+5. ⬜ **LA NOMINACIÓN 4 DE LA 100 (ceguera de la API sobre los 236 de `99-M3`) SIGUE SIN MEDIR, TERCERA PASADA**,
+   y **esta pasada tampoco la promete**: el presupuesto se fue en 9 repositorios × 16 sondas + 95 celdas + 714
+   líneas. 🔴 **Pero ojo: `99-M3` es una de las cifras que el lector roto pudo contaminar** ⇒ **la nominación 1
+   la toca antes que nadie.**
+6. 🔴 **EL LOCUS 7 — EL MAPA QUE APUNTA FUERA DEL REPOSITORIO — SIGUE SIN INSTRUMENTO, QUINTA PASADA.** Declarado,
+   no prometido. **Sexta vez que se nombra.**
+7. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — vigesimonovena pasada.** Decenas de miles de filas bajo
+   **ninguna concesión**. **Bloqueo nombrado, decisión del dueño.**
+8. ✅ **CERRADO, NO RE-NOMINAR:** el puntero regional (**desfase 0 en las cinco, DOS pasadas independientes**) ·
+   la nominación 2 de la 100 (**el vocabulario de ausencia es ambiguo entre dos dominios: medido, y la clase
+   tiene UN solo miembro en 714 líneas — no era un filón**). **No re-nominar sin un fichero y un número de línea.**

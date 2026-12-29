@@ -1,0 +1,581 @@
+{
+ "fixturas_fallidas": 3,
+ "clasificacion": {
+  "FALSO DESNUDO (ya trae version)": 77,
+  "DESNUDA DE VERDAD": 18
+ },
+ "falsos": [
+  [
+   "agents/top.md",
+   2292,
+   "Apache",
+   "Apache-2.0, 10.786 B bdc57b11386c"
+  ],
+  [
+   "agents/top.md",
+   2391,
+   "Apache",
+   "Apache-2.0, 11.357 B c71d239df917"
+  ],
+  [
+   "agents/top.md",
+   2956,
+   "GPL",
+   "GPL-3.0, 35 149 B, 3972dc9744f6"
+  ],
+  [
+   "agents/top.md",
+   4953,
+   "Apache",
+   "Apache-2.0, 11.358 B"
+  ],
+  [
+   "agents/top.md",
+   4994,
+   "AGPL",
+   "AGPL-3.0, 34.523 B 0d96a4ff68ad / 4df3c306ddda"
+  ],
+  [
+   "agents/top.md",
+   4998,
+   "Apache",
+   "Apache-2.0, 11.317 B 7915fc5b0477 / 7915fc5b0477"
+  ],
+  [
+   "agents/top.md",
+   5005,
+   "GPL",
+   "GPL-3.0, 35.149 B 3972dc9744f6 / 8b1ba204bb69"
+  ],
+  [
+   "agents/top.md",
+   5059,
+   "Apache",
+   "Apache-2.0 11.357 B / c71d239df917"
+  ],
+  [
+   "agents/top.md",
+   5146,
+   "MPL",
+   "MPL-2.0, 16.725 B 1f256ecad192"
+  ],
+  [
+   "agents/top.md",
+   5148,
+   "Apache",
+   "Apache-2.0, 10.141 B c8858a5a7644 ⚠️ sin apéndice"
+  ],
+  [
+   "agents/top.md",
+   5150,
+   "MPL",
+   "MPL-2.0, 16.725 B 1f256ecad192"
+  ],
+  [
+   "agents/top.md",
+   5152,
+   "Apache",
+   "Apache-2.0, 11.357 B c71d239df917"
+  ],
+  [
+   "agents/top.md",
+   5193,
+   "Apache",
+   "Apache-2.0, 11.358 B cfc7749b96f6"
+  ],
+  [
+   "agents/top.md",
+   5615,
+   "Apache",
+   "Apache-2.0, 11.358 B / cfc7749b96f6"
+  ],
+  [
+   "agents/top.md",
+   5616,
+   "Apache",
+   "Apache-2.0, 11.357 B / c71d239df917"
+  ],
+  [
+   "agents/trending.md",
+   1176,
+   "Apache",
+   "Apache-2.0, 11.358 B / cfc7749b96f6"
+  ],
+  [
+   "agents/trending.md",
+   1177,
+   "Apache",
+   "Apache-2.0, 11.357 B / c71d239df917"
+  ],
+  [
+   "agents/trending.md",
+   3354,
+   "Apache",
+   "Apache-2.0, 11.357 B, sha c71d239df917"
+  ],
+  [
+   "agents/trending.md",
+   3355,
+   "EUPL",
+   "EUPL-1.2, 13.828 B, sha 44905a5dff88"
+  ],
+  [
+   "agents/trending.md",
+   3666,
+   "Apache",
+   "Apache-2.0 11 351 B 9f2822819277"
+  ],
+  [
+   "agents/trending.md",
+   3667,
+   "Apache",
+   "Apache-2.0 11 351 B 9f2822819277"
+  ],
+  [
+   "agents/trending.md",
+   3668,
+   "Apache",
+   "Apache-2.0 11 357 B c71d239df917"
+  ],
+  [
+   "agents/trending.md",
+   3669,
+   "Apache",
+   "Apache-2.0 11 351 B 9f2822819277"
+  ],
+  [
+   "agents/trending.md",
+   3670,
+   "Apache",
+   "Apache-2.0 11 357 B c71d239df917"
+  ],
+  [
+   "agents/trending.md",
+   3674,
+   "Apache",
+   "Apache-2.0 11 357 B c71d239df917"
+  ],
+  [
+   "agents/trending.md",
+   3715,
+   "GPL",
+   "GPL-3.0 35 149 B 3972dc9744f6"
+  ],
+  [
+   "agents/trending.md",
+   3928,
+   "Apache",
+   "Apache-2.0 11.358 B cfc7749b96f6 + CC-BY-4.0 para los datos"
+  ],
+  [
+   "agents/trending.md",
+   3932,
+   "Apache",
+   "Apache-2.0 11.357 B c71d239df917"
+  ],
+  [
+   "repos/foundations.md",
+   2044,
+   "Apache",
+   "Apache-2.0 11.504 B 33255181dfdb"
+  ],
+  [
+   "repos/foundations.md",
+   2262,
+   "GPL",
+   "GPL-3.0, 35.134 B, sha256 8cb3fb032c19"
+  ],
+  [
+   "repos/foundations.md",
+   2263,
+   "GPL",
+   "GPL-3.0, 35.134 B, misma sha"
+  ],
+  [
+   "repos/foundations.md",
+   2266,
+   "Apache",
+   "Apache-2.0, 11.358 B, sha256 cfc7749b96f6"
+  ],
+  [
+   "repos/foundations.md",
+   2267,
+   "Apache",
+   "Apache-2.0, 10.760 B, sha256 856482d34bf7"
+  ],
+  [
+   "repos/foundations.md",
+   2360,
+   "Apache",
+   "Apache-2.0 11.357 B c71d239df917"
+  ],
+  [
+   "repos/foundations.md",
+   2784,
+   "GPL",
+   "GPL-3.0, 35.149 B 3972dc9744f6"
+  ],
+  [
+   "repos/foundations.md",
+   2785,
+   "AGPL",
+   "AGPL-3.0, 34.523 B 8486a10c4393"
+  ],
+  [
+   "repos/foundations.md",
+   2786,
+   "GPL",
+   "GPL-3.0, 35.149 B 3972dc9744f6 — byte-idéntica a fdxb"
+  ],
+  [
+   "repos/foundations.md",
+   2944,
+   "GPL",
+   "GPL-3.0, 94.216 B, sha cb8f1fd6fb65"
+  ],
+  [
+   "repos/foundations.md",
+   2945,
+   "Apache",
+   "Apache-2.0, 11.357 B, sha c71d239df917"
+  ],
+  [
+   "repos/foundations.md",
+   2946,
+   "Apache",
+   "Apache-2.0, 11.601 B, sha 45873d00a0dd (+ NOTICE 254 B 6d602191187b)"
+  ],
+  [
+   "repos/foundations.md",
+   3336,
+   "Apache",
+   "Apache-2.0 11 351 B"
+  ],
+  [
+   "repos/foundations.md",
+   3337,
+   "Apache",
+   "Apache-2.0 11 357 B"
+  ],
+  [
+   "repos/foundations.md",
+   4954,
+   "MPL",
+   "MPL-2.0, 16.726 B"
+  ],
+  [
+   "repos/foundations.md",
+   5165,
+   "Apache",
+   "Apache-2.0 10.141 B c8858a5a7644"
+  ],
+  [
+   "repos/foundations.md",
+   5223,
+   "GPL",
+   "GPL-3.0, 35.148 B 0ae0485a5bd3"
+  ],
+  [
+   "repos/foundations.md",
+   5224,
+   "GPL",
+   "GPL-3.0, 35.148 B 0ae0485a5bd3 — mismo blob que el anterior"
+  ],
+  [
+   "repos/foundations.md",
+   5260,
+   "CC BY",
+   "CC BY 3.0, 19.467 B e6bc9e9c4747"
+  ],
+  [
+   "repos/foundations.md",
+   5261,
+   "Apache",
+   "Apache-2.0, 11.358 B cfc7749b96f6"
+  ],
+  [
+   "repos/foundations.md",
+   5262,
+   "Apache",
+   "Apache-2.0, 11.357 B c71d239df917"
+  ],
+  [
+   "repos/foundations.md",
+   5263,
+   "Apache",
+   "Apache-2.0, 11.323 B 283ea6cc2997"
+  ],
+  [
+   "repos/foundations.md",
+   5272,
+   "Apache",
+   "Apache-2.0, 11.358 B cfc7749b96f6"
+  ],
+  [
+   "repos/foundations.md",
+   5273,
+   "GPL",
+   "GPL-3.0, 35.149 B 3972dc9744f6"
+  ],
+  [
+   "repos/foundations.md",
+   5274,
+   "MPL",
+   "MPL-2.0, 16.725 B 1f256ecad192"
+  ],
+  [
+   "repos/foundations.md",
+   5279,
+   "CC BY",
+   "CC BY 4.0, 18.657 B 9ba9550ad484"
+  ],
+  [
+   "repos/foundations.md",
+   5512,
+   "GPL",
+   "GPL-3.0, 35.140 B"
+  ],
+  [
+   "repos/foundations.md",
+   5516,
+   "AGPL",
+   "AGPL-3.0, 34.523 B"
+  ],
+  [
+   "repos/foundations.md",
+   5804,
+   "Apache",
+   "Apache-2.0, 11.965 B / 1b331f36b0db"
+  ],
+  [
+   "repos/trending.md",
+   1482,
+   "AGPL",
+   "AGPL-3.0, 34.523 B / 0d96a4ff68ad"
+  ],
+  [
+   "repos/trending.md",
+   5112,
+   "GPL",
+   "GPL-3.0, 35.149 B 3972dc9744f6"
+  ],
+  [
+   "repos/trending.md",
+   5113,
+   "AGPL",
+   "AGPL-3.0, 34.523 B 8486a10c4393"
+  ],
+  [
+   "repos/trending.md",
+   5114,
+   "GPL",
+   "GPL-3.0, 35.149 B 3972dc9744f6 — byte-idéntica a fdxb"
+  ],
+  [
+   "repos/trending.md",
+   5759,
+   "Apache",
+   "Apache-2.0 11.504 B 33255181dfdb"
+  ],
+  [
+   "verticals/solutions.md",
+   1349,
+   "Apache",
+   "Apache-2.0, 10.786 B bdc57b11386c"
+  ],
+  [
+   "verticals/solutions.md",
+   2991,
+   "Apache",
+   "Apache-2.0, 10.760 B — ⚠️ sin apéndice (R61-5)"
+  ],
+  [
+   "verticals/solutions.md",
+   3020,
+   "GPL",
+   "GPL-3.0, 35.148 B 0ae0485a5bd3 (leída por bytes)"
+  ],
+  [
+   "verticals/solutions.md",
+   3359,
+   "Apache",
+   "Apache-2.0, 11.965 B / 1b331f36b0db"
+  ],
+  [
+   "intel/market.md",
+   5880,
+   "Apache",
+   "Apache-2.0, 11.357 B, sha c71d239df917"
+  ],
+  [
+   "intel/market.md",
+   5881,
+   "EUPL",
+   "⚠️ EUPL-1.2 (recíproca), 13.828 B, sha 44905a5dff88"
+  ],
+  [
+   "intel/trends.md",
+   476,
+   "Apache",
+   "Apache-2.0, 11374B"
+  ],
+  [
+   "intel/trends.md",
+   477,
+   "CC BY",
+   "CC BY 3.0, 19467B"
+  ],
+  [
+   "intel/trends.md",
+   478,
+   "CC BY",
+   "CC BY 4.0, 18657B"
+  ],
+  [
+   "intel/trends.md",
+   13988,
+   "EUPL",
+   "EUPL-1.2, 14.167 B / 21c8059361fd"
+  ],
+  [
+   "compose/patterns.md",
+   3755,
+   "Apache",
+   "Apache-2.0, 10.786 B bdc57b11386c"
+  ],
+  [
+   "compose/patterns.md",
+   3883,
+   "GPL",
+   "GPL-3.0, 35.149 B 3972dc9744f6"
+  ],
+  [
+   "compose/patterns.md",
+   4973,
+   "Apache",
+   "Apache-2.0 11 351 B 9f2822819277"
+  ],
+  [
+   "compose/patterns.md",
+   9407,
+   "EUPL",
+   "EUPL-1.2, 14.146 B"
+  ],
+  [
+   "compose/patterns.md",
+   9409,
+   "EUPL",
+   "EUPL-1.2, 14.167 B"
+  ]
+ ],
+ "reales": [
+  [
+   "agents/top.md",
+   3131,
+   "EUPL",
+   "EUPL"
+  ],
+  [
+   "agents/top.md",
+   5618,
+   "EUPL",
+   "EUPL, 13.818 B / 15ccc20698d9 (LICENSE.md, remarkdownizada)"
+  ],
+  [
+   "agents/trending.md",
+   1164,
+   "EUPL",
+   "EUPL, 13.827 B / 6fc9e709ccbf"
+  ],
+  [
+   "agents/trending.md",
+   3570,
+   "EUPL",
+   "EUPL"
+  ],
+  [
+   "repos/foundations.md",
+   220,
+   "BSD",
+   "BSD (leída del archivo)"
+  ],
+  [
+   "repos/foundations.md",
+   2368,
+   "CC BY",
+   "CC-BY-4.0 18.655 B fe7b4ce83b83"
+  ],
+  [
+   "repos/foundations.md",
+   3335,
+   "Apache",
+   "Apache (gemspec, cadena no-SPDX)"
+  ],
+  [
+   "repos/foundations.md",
+   5802,
+   "EUPL",
+   "EUPL, 13.827 B / 6fc9e709ccbf (LICENSE.txt)"
+  ],
+  [
+   "repos/trending.md",
+   1481,
+   "EUPL",
+   "EUPL, 13.818 B / 15ccc20698d9"
+  ],
+  [
+   "repos/trending.md",
+   2031,
+   "BSD",
+   "BSD"
+  ],
+  [
+   "verticals/solutions.md",
+   2766,
+   "CC BY",
+   "CC-BY"
+  ],
+  [
+   "verticals/solutions.md",
+   3357,
+   "EUPL",
+   "EUPL, 13.827 B / 6fc9e709ccbf"
+  ],
+  [
+   "intel/trends.md",
+   14029,
+   "GPL",
+   "⛔ GPL (>= 2)"
+  ],
+  [
+   "intel/trends.md",
+   14030,
+   "EUPL",
+   "EUPL"
+  ],
+  [
+   "intel/trends.md",
+   14316,
+   "EUPL",
+   "EUPL, 13.827 B / 6fc9e709ccbf"
+  ],
+  [
+   "compose/patterns.md",
+   504,
+   "BSD",
+   "BSD (leída del archivo)"
+  ],
+  [
+   "compose/patterns.md",
+   7368,
+   "BSD",
+   "BSD"
+  ],
+  [
+   "compose/patterns.md",
+   9406,
+   "EUPL",
+   "EUPL (vía DESCRIPTION)"
+  ]
+ ]
+}

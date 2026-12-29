@@ -1,0 +1,74 @@
+{
+ "yichunfu5-prog/travel-agent": {
+  "slug": "yichunfu5-prog/travel-agent",
+  "stars": 113,
+  "pushed_at": "2026-10-21",
+  "api_license": null,
+  "desc": "> 基于 Multi-Agent 架构的智能旅行规划系统，集成高德地图 MCP 服务，支持 CLI 和 Web 双界面。输入目的地、日期和偏好，AI 自动规划包含天气、景点、酒店、餐饮、交通和预算的完整旅行方案。",
+  "consulta": "travel agent AI pushed:>2026-10-01 stars:>20"
+ },
+ "glslang/windbg-mcp": {
+  "slug": "glslang/windbg-mcp",
+  "stars": 27,
+  "pushed_at": "2026-12-28",
+  "api_license": "MIT",
+  "desc": "MCP server exposing WinDbg/DbgEng (live user-mode, kernel, crash dumps, Time Travel Debugging) to AI agents over stdio or over HTTP with --listen",
+  "consulta": "travel agent AI pushed:>2026-10-01 stars:>20"
+ },
+ "0chu0/Triply-travel-planner": {
+  "slug": "0chu0/Triply-travel-planner",
+  "stars": 23,
+  "pushed_at": "2026-12-12",
+  "api_license": null,
+  "desc": "Triply·AI智能旅行规划助手（多agent+RAG)",
+  "consulta": "travel agent AI pushed:>2026-10-01 stars:>20"
+ },
+ "GasYt/GasChronoDAG": {
+  "slug": "GasYt/GasChronoDAG",
+  "stars": 22,
+  "pushed_at": "2026-12-09",
+  "api_license": "Apache-2.0",
+  "desc": "ChronoDAG — Deterministic time-travel hypervisor, counterfactual multiverse debugger, Radix KV-Cache X-Ray & ContextCC compiler for AI/MCP agents (Go ",
+  "consulta": "travel agent AI pushed:>2026-10-01 stars:>20"
+ },
+ "Ashwinikumar1/NavigoAI_Voice_Agent_ADk": {
+  "slug": "Ashwinikumar1/NavigoAI_Voice_Agent_ADk",
+  "stars": 21,
+  "pushed_at": "2026-12-05",
+  "api_license": null,
+  "desc": "Real-time voice travel agent on Gemini native audio + Google ADK, with Google Search and Maps MCP tools.",
+  "consulta": "travel agent AI pushed:>2026-10-01 stars:>20"
+ },
+ "arjunprabhulal/mcp-flight-search": {
+  "slug": "arjunprabhulal/mcp-flight-search",
+  "stars": 45,
+  "pushed_at": "2026-11-19",
+  "api_license": "MIT",
+  "desc": "MCP Server implementation for the Model Context Protocol (MCP) enabling AI tool usage - Realtime Flight Search ",
+  "consulta": "flight search MCP pushed:>2026-09-01 stars:>5"
+ },
+ "gondola-ai/gondola-mcp": {
+  "slug": "gondola-ai/gondola-mcp",
+  "stars": 13,
+  "pushed_at": "2026-11-24",
+  "api_license": "MIT",
+  "desc": "Cash-vs-award travel search MCP — hotels, flights, and rental cars across every major loyalty program, with cents-per-point valuations, loyalty tracki",
+  "consulta": "flight search MCP pushed:>2026-09-01 stars:>5"
+ },
+ "sepehr071/snapptrip-mcp": {
+  "slug": "sepehr071/snapptrip-mcp",
+  "stars": 9,
+  "pushed_at": "2026-12-14",
+  "api_license": "NOASSERTION",
+  "desc": "Unofficial read-only MCP server for SnappTrip (snapptrip.com): Iranian hotel search, room prices, reviews and domestic flights.",
+  "consulta": "flight search MCP pushed:>2026-09-01 stars:>5"
+ },
+ "sky-access/skyaccess-mcp": {
+  "slug": "sky-access/skyaccess-mcp",
+  "stars": 8,
+  "pushed_at": "2026-12-28",
+  "api_license": "MIT",
+  "desc": "Hosted SkyAccess MCP server for private jet empty legs: search 5,000+ live empty leg flights, charter price estimates and booking links. No account or",
+  "consulta": "flight search MCP pushed:>2026-09-01 stars:>5"
+ }
+}

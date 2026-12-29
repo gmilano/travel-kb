@@ -1,0 +1,264 @@
+{
+ "serie": 41,
+ "campo_flota": 23,
+ "maximo_leido": 40,
+ "agujas": {
+  "license-expression": {
+   "total_count": 112,
+   "pagina": 30,
+   "fuertes": [],
+   "debiles": [],
+   "descartados": [
+    [
+     "aboutcode-org/license-expression",
+     "Utility library  to parse, normalize and compare License expressions for Python using a boolean logi"
+    ],
+    [
+     "jslicense/spdx-expression-parse.js",
+     "parse SPDX license expressions"
+    ],
+    [
+     "kemitchell/spdx.js",
+     "SPDX License Expression Syntax parser"
+    ],
+    [
+     "ehuss/license-exprs",
+     "This crate validates SPDX license expressions."
+    ],
+    [
+     "jslicense/spdx-satisfies.js",
+     "test whether SPDX expressions satisfy licensing criteria"
+    ],
+    [
+     "themartiancompany/python-license-expression-ur",
+     "Ur uncensorable DogeOS and Life user repository and app store package HTTP mirror."
+    ],
+    [
+     "NuGet/NuGet.Licenses",
+     "A host for SPDX license text. Also allows parsing of SPDX license expressions."
+    ],
+    [
+     "phadej/spdx",
+     "SPDX license expression language - Haskell implementation"
+    ],
+    [
+     "conda-forge/license-expression-feedstock",
+     "A conda-smithy repository for license-expression."
+    ],
+    [
+     "microsoft/spdx-simplify",
+     "Simplifies a SPDX expression (including ones with sub-expressions) down to a list of license choices"
+    ],
+    [
+     "jslicense/spdx-compare.js",
+     "compare SPDX license expressions"
+    ],
+    [
+     "kyoh86/go-spdx",
+     "The package parses SPDX license expression strings describing license terms."
+    ],
+    [
+     "mikemfleming/state-drivers-license-regex",
+     "State drivers license validation using Node and regular expressions"
+    ],
+    [
+     "Wikinaut/agrep",
+     "AGREP - approximate GREP for fast fuzzy string searching. Files are searched for a string or regular"
+    ],
+    [
+     "aschet/spdx-license-expression-tools",
+     "A library that provides various operations for SPDX license expressions."
+    ],
+    [
+     "jslicense/npm-license-corrections.json",
+     "SPDX license expressions for npm package without proper metadata"
+    ],
+    [
+     "lkoskela/license-expressions",
+     "SPDX expression parser in pure JavaScript (TypeScript)"
+    ],
+    [
+     "git-pkgs/spdx",
+     "Go library for SPDX license expression parsing, normalization, and validation."
+    ],
+    [
+     "cutenode/conformance",
+     "☑️ Module to check SPDX license expression conformance and surface meta information about license ex"
+    ],
+    [
+     "bxf12315/license-expression-copyleft",
+     ""
+    ],
+    [
+     "creativecommons/ccrel",
+     "This paper introduces the Creative Commons Rights Expression Language (ccREL), the standard recommen"
+    ],
+    [
+     "jslicense/spdx-copyleft.json",
+     "SPDX license expressions for common copyleft licenses"
+    ],
+    [
+     "w3c/ole",
+     "Repository for the possible future Open License Expression Working Group"
+    ],
+    [
+     "jklaiho/JKLFiltering",
+     "Filter arrays with blocks and regular expressions to derive new arrays. New BSD License."
+    ],
+    [
+     "spdx/package-licenses-mapping",
+     "Data mapping license declarations as found in package manifests to a SPDX license expression."
+    ],
+    [
+     "Libin-Labs/license-expression",
+     "Project: license-expression"
+    ],
+    [
+     "clearlinux-pkgs/pypi-license_expression",
+     ""
+    ],
+    [
+     "OpenMandrivaAssociation/python-license-expression",
+     "license-expression is a comprehensive utility library to parse, compare, simplify and normalize lice"
+    ],
+    [
+     "FlarebirdOS/python-license-expression",
+     ""
+    ],
+    [
+     "gy-vs/license-expression-web",
+     ""
+    ]
+   ]
+  },
+  "cell": {
+   "total_count": 172264,
+   "pagina": 30,
+   "fuertes": [
+    [
+     "trailblazer/cells",
+     "View components for Ruby and Rails."
+    ]
+   ],
+   "debiles": [],
+   "descartados": [
+    [
+     "JoeyDeVries/Cell",
+     "OpenGL C++ Graphics Engine "
+    ],
+    [
+     "intercellular/cell",
+     "A self-driving web app framework"
+    ],
+    [
+     "Ramotion/folding-cell",
+     ":octocat: 📃 FoldingCell is an expanding content cell with animation made by @Ramotion"
+    ],
+    [
+     "scverse/scanpy",
+     "Single-cell analysis in Python. Scales to >100M cells."
+    ],
+    [
+     "CellProfiler/CellProfiler",
+     "An open-source application for biological image analysis"
+    ],
+    [
+     "davyxu/cellnet",
+     "High performance, simple, extensible golang open source network library"
+    ],
+    [
+     "enderneko/Cell",
+     "A World of Warcraft raid frame addon."
+    ],
+    [
+     "CEWendel/SWTableViewCell",
+     "An easy-to-use UITableViewCell subclass that implements a swippable content view which exposes utili"
+    ],
+    [
+     "denoland/celld",
+     "self-hosted, distributed Durable Objects"
+    ],
+    [
+     "MortimerGoro/MGSwipeTableCell",
+     "An easy to use UITableViewCell subclass that allows to display swippable buttons with a variety of t"
+    ],
+    [
+     "MouseLand/cellpose",
+     "a generalist algorithm for cellular segmentation with human-in-the-loop capabilities"
+    ],
+    [
+     "forkingdog/UITableView-FDTemplateLayoutCell",
+     "Template auto layout cell for automatically UITableViewCell height calculating"
+    ],
+    [
+     "orangeduck/Cello",
+     "Higher level programming in C"
+    ],
+    [
+     "seandavi/awesome-single-cell",
+     "Community-curated list of software packages and data resources for single-cell, including RNA-seq, A"
+    ],
+    [
+     "SwipeCellKit/SwipeCellKit",
+     "Swipeable UITableViewCell/UICollectionViewCell based on the stock Mail.app, implemented in Swift."
+    ],
+    [
+     "Ramotion/folding-cell-android",
+     ":octocat: 📃  FoldingCell is a material design expanding content cell inspired by folding paper mater"
+    ],
+    [
+     "W00t3k/Awesome-Cellular-Hacking",
+     "Awesome-Cellular-Hacking"
+    ],
+    [
+     "celluloid/celluloid",
+     "Actor-based concurrent object framework for Ruby"
+    ],
+    [
+     "hyperledger-cello/cello",
+     "Operating System for Enterprise Blockchain"
+    ],
+    [
+     "sqjin/CellChat",
+     "R toolkit for inference, visualization and analysis of cell-cell communication from single-cell data"
+    ],
+    [
+     "satijalab/seurat",
+     "R toolkit for single cell genomics"
+    ],
+    [
+     "pydio/cells",
+     "Future-proof content collaboration platform"
+    ],
+    [
+     "vandijklab/cell2sentence",
+     "Cell2Sentence: Teaching Large Language Models the Language of Biology"
+    ],
+    [
+     "jinworks/CellChat",
+     "R toolkit for inference, visualization and analysis of cell-cell communication from single-cell and "
+    ],
+    [
+     "theislab/single-cell-tutorial",
+     "Single cell current best practices tutorial case study for the paper:Luecken and Theis, \"Current bes"
+    ],
+    [
+     "NoneDay/CellReport",
+     "CellReport 是一个netcore实现的、以复杂统计报表为核心目标的制作、运行工具。支持数据看板、大屏制作。你可以使用数据库、excel文件、api服务、已有报表等为数据源，通过内置的集合函数"
+    ],
+    [
+     "ccoenraets/backbone-cellar",
+     "A Backbone.js tutorial"
+    ],
+    [
+     "ejbeaty/CellEdit",
+     "Allows datatable cells to be edited inline"
+    ],
+    [
+     "alikaragoz/MCSwipeTableViewCell",
+     ":point_up_2: Convenient UITableViewCell subclass that implements a swippable content to trigger acti"
+    ]
+   ]
+  }
+ }
+}

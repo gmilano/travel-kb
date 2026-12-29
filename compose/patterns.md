@@ -501,7 +501,7 @@ mide todo lo que venga después.
 | Paso | Pieza | Licencia | Qué hace exactamente |
 |------|-------|----------|----------------------|
 | 1. Cosechar | `scrapinghub/extruct` ([repo](https://github.com/scrapinghub/extruct)) | BSD-3-Clause | Extrae JSON-LD, microdata, RDFa y Open Graph de cada URL del portfolio. |
-| 2. Normalizar | `digitalbazaar/jsonld.js` ([repo](https://github.com/digitalbazaar/jsonld.js)) | BSD (leída del archivo) | `expand` + `canonize` para comparar documentos sin que el orden de claves cambie el resultado. |
+| 2. Normalizar | `digitalbazaar/jsonld.js` ([repo](https://github.com/digitalbazaar/jsonld.js)) | BSD-3-Clause (leída del archivo) | `expand` + `canonize` para comparar documentos sin que el orden de claves cambie el resultado. |
 | 3. Clasificar | `schemaorg/schemaorg` ([repo](https://github.com/schemaorg/schemaorg)) | Apache-2.0 | El vocabulario es la verdad: ¿el nodo es `Hotel`/`LodgingBusiness` o es `Organization`? |
 | 4. Medir citas | `elmohq/elmo` ([repo](https://github.com/elmohq/elmo)) | MIT | Cuántas veces ChatGPT, Claude, Perplexity, Gemini, Copilot, Grok y AI Overviews citan la marca. Self-hostable. |
 | 5. Ver crawlers | `yaojingang/GEOInflow` ([repo](https://github.com/yaojingang/GEOInflow)) | MIT | Logs de crawl AI y referrals: quién pasó, qué leyó. |
@@ -12118,3 +12118,133 @@ asimétrico**. 🔴 **Y no se extienda a otras familias:** `Apache-2.0` (29 celd
 📌 **Lo accionable para un engagement con sector público europeo:** la **EUPL-1.1** y la **EUPL-1.2** difieren en
 el artículo de compatibilidad; **la 1.2 admite combinar con AGPL-3.0 y la 1.1 no la lista.** **«EUPL» a secas
 no permite decidir si se puede integrar.** **Cinco filas de esta KB corregidas nombrándolas.**
+
+---
+
+## Patrón 138 — **«Audítese el lector antes que el corpus»**: cómo se evita gastar dos pasadas midiendo la ceguera de un extractor
+
+**Problema.** Un pipeline de inventario de licencias lee celdas de tabla, normaliza y clasifica. La
+normalización se escribió contra la convención de celda de su día. **La convención cambió; la normalización no.**
+Resultado medido en esta KB: **77 de 95 celdas (81,1 %) declaradas «familia sin versión» YA DECLARABAN su
+versión**, y **dos pasadas consecutivas publicaron la cifra inflada** — la segunda llamando *«reproduce exacto»*
+a repetir el defecto.
+
+**Mecanismo, para reconocerlo en cualquier pipeline.** El borrador de métrica
+
+```python
+RE_METRICA = re.compile(r'[,;]?\s*\b[0-9][0-9.,\xa0 ]*\s*B\b.*$', re.I)
+```
+
+tiene una clase de caracteres que **admite espacios**. Sobre `Apache-2.0, 11.357 B c71d239df917` el `[0-9]`
+engancha el `2` de la **versión**, la clase se come `.0, 11.357 ` y la `B` cierra. Queda `Apache-`.
+🔑 **El fallo necesita que VERSIÓN y MÉTRICA compartan celda. Mientras no las compartieron, el lector fue
+correcto — y por eso nadie lo volvió a mirar.**
+
+**Receta: 7 fixturas antes de 95 lecturas.**
+
+```python
+FIX = [  # (celda, esperado, clase) -- POSITIVOS y NEGATIVOS en la MISMA tabla
+ ("**Apache-2.0**, 11.357 B `c71d239df917`", "Apache-2.0", "POSITIVO version+metrica"),
+ ("**Apache-2.0**",                          "Apache-2.0", "POSITIVO version sola"),
+ ("**EUPL-1.2**, 13.818 B / `15ccc2`",       "EUPL-1.2",   "POSITIVO otra familia"),
+ ("**GPL-3.0**, 35.149 B",                   "GPL-3.0",    "POSITIVO sin huella"),
+ ("**Apache**, 11.357 B `c71d239df917`",     "Apache",     "NEGATIVO desnuda real"),
+ ("**Apache**",                              "Apache",     "NEGATIVO desnuda sola"),
+ ("**MIT**, 1.074 B `18590907f84a`",         "MIT",        "NEGATIVO sin version"),
+]
+for celda, esperado, clase in FIX:
+    assert valor_declarado(celda) == esperado, (clase, celda, valor_declarado(celda))
+```
+
+🔴 **Las cuatro negativas son obligatorias** (`89-D2` de `retail`: un control negativo sólo es control si algo
+positivo pasa a su lado). **Sin ellas, «arreglar» el extractor produce el falso positivo simétrico** —
+exactamente `100-D2`, donde ensanchar la regla contó **1.208 celdas `MIT`** como defectuosas.
+
+**Dónde se engancha en un engagement.** Entre `scancode-toolkit` (o el lector propio) y el informe:
+**una suite de fixturas que el informe CITA**. Un informe de diligencia que dice *«44 componentes Apache sin
+versión»* sobre un inventario donde **41 la declaran** no es conservador: **es erróneo en la dirección que
+obliga al cliente a re-auditar todo lo demás.** 📌 **Coste de la suite: 7 líneas. Coste de omitirla: dos
+pasadas y la credibilidad del informe.**
+
+---
+
+## Patrón 139 — **«Una consulta sin eje temporal mide el archivo, no el presente»**: cómo se rompe una saturación de búsqueda que lleva 18 mediciones
+
+**Problema.** Un pipeline de inteligencia corre N consultas de lenguaje natural sobre un buscador web, cada
+ciclo, y registra honestamente que no aparece nada nuevo. **Esta KB lo registró 18 veces** y lo leyó como
+*«el inventario regional no existe»*.
+
+**Lo medido.** En la misma pasada, **las 8 consultas obligadas dieron 0** repositorios nuevos y **un barrido de
+`gh api search/repositories` con `pushed:>` dio 9 no publicados, de los que 7 eran travel real** — incluidos el
+**primer repositorio iraní** del corpus y **los dos agentes de viaje más estrellados de la pasada, los dos de
+APAC**. 🔑 **Y los siete llevaban palabra de dominio en el slug: habrían pasado el filtro de pertenencia. No era
+el filtro. Era el canal.**
+
+**Mecanismo.** Un buscador web premia páginas con autoridad acumulada: *roundups*, directorios, listicles. **Esa
+autoridad es, por construcción, vieja.** Una consulta sin eje temporal pregunta *«¿qué se ha escrito sobre
+X?»*, no *«¿qué se ha publicado últimamente en X?»* — y la respuesta estable se lee como saturación.
+
+**Receta concreta, con las piezas nombradas.**
+
+```
+[canal A: 8 consultas obligadas]  -> WebSearch, lenguaje natural
+        ↓  (mide: el relato del sector. Satura. Declárese que satura.)
+[canal B: barrido con eje]        -> gh api search/repositories
+        q="travel agent AI pushed:>2026-10-01 stars:>20" sort=stars
+        q="hotel booking agent pushed:>2026-09-01 stars:>10"
+        q="flight search MCP     pushed:>2026-09-01 stars:>5"
+        ↓
+[filtro de pertenencia]  pertenece(): dominio en SLUG (subcadena) / DESC (palabra)
+        ↓  🔴 imprímanse TAMBIÉN los descartados: `100-D5` midió que tira plataformas reales
+[lector de concesión]    16 grafías x 2 ramas sobre raw.githubusercontent.com
+        ↓  🔴 NUNCA el campo `license` de la API: es aseveración de tercero
+[grep contra el corpus]  antes de escribir una sola fila
+```
+
+🔴 **Los dos canales se puntúan POR SEPARADO** (obligación 92): un repositorio hallado por el canal B **no
+acredita** una predicción sellada sobre el canal A. **Mezclarlos es cómo se fabrica un acierto a posteriori.**
+📌 **Y el canal B hereda el sesgo de IDIOMA de sus consultas:** corrido sólo en inglés devolvió APAC y EMEA y
+**cero LATAM**. **Dos ceros por dos canales distintos valen más que dieciocho por el mismo canal, pero el
+segundo todavía no ha preguntado en castellano.**
+
+---
+
+## Patrón 140 — **«La concesión tiene eje temporal»**: cómo se fija una dependencia cuya licencia cambió a mitad de su historia
+
+**Problema.** La 97 estableció que una concesión no es `repo → licencia` sino un mapa `ruta → EXPRESIÓN`.
+**Falta una coordenada.** Medido en [`sepehr071/snapptrip-mcp`](https://github.com/sepehr071/snapptrip-mcp)
+(9★, `main/LICENSE`, 4.956 B, `97432b428378`) y en
+[`sepehr071/iran-insurance-mcp`](https://github.com/sepehr071/iran-insurance-mcp), **mismo autor**:
+
+> *«Free for personal and non-commercial use… **Versions released before this license change were published
+> under the MIT license and stay under it.**»*
+
+⇒ **`(ruta, MOMENTO) → EXPRESIÓN`.** El mismo fichero, en la misma ruta, concede **MIT** antes del cambio y
+**PolyForm Noncommercial 1.0.0** después. 🔴 **La API dice `NOASSERTION` para los dos**, que es el mismo valor
+que devuelve para un repositorio sin licencia **y la respuesta opuesta para un estudio**.
+
+**Por qué importa y en qué dirección.** La noticia **no es mala, es buena, y es la parte que se pierde si se lee
+el `LICENSE` de `HEAD` y se descarta el repo:** una concesión MIT otorgada **es irrevocable**. El autor puede
+relicenciar lo que viene, no lo que ya dio.
+
+**Receta.**
+
+```
+1. leer HEAD/LICENSE            -> PolyForm-NC  => "no usable" (lectura INCOMPLETA)
+2. grep del cuerpo entero por:  "stay under it" | "previously" | "versions released before"
+                                "was licensed"  | "relicens"
+   🔑 esta KB cito este fichero y corto la cita UNA FRASE ANTES. Lease hasta el final.
+3. si hay corte temporal:  git ls-remote --tags <repo>     -> tags
+   para cada tag candidato:  raw.githubusercontent.com/<repo>/<tag>/LICENSE
+4. fijar la dependencia AL TAG, nunca a HEAD ni a una rama:
+      "snapptrip-mcp": "github:sepehr071/snapptrip-mcp#<tag-pre-cambio>"
+5. 🔴 ARCHIVAR EL FICHERO DE LICENCIA DE ESE TAG junto al lockfile, con su sha256:
+   el LICENSE de HEAD ya NO prueba lo que concedia el tag, y en una auditoria a dos
+   anyos vista el repositorio puede haber reescrito su historia o desaparecido.
+```
+
+🔴 **El paso 5 es el que esta KB no tenía escrito y es el que falla en una auditoría real:** fijar la versión sin
+archivar su concesión deja una afirmación **no verificable** en el *bill of materials*.
+📌 **Y la generalización, acotada a lo medido:** se confirmó en **2 repositorios del mismo autor**, no en una
+muestra. **Lo que vale como regla no es la frecuencia —desconocida— sino el COSTE ASIMÉTRICO: el paso 2 cuesta un
+`grep` y evita descartar una dependencia utilizable o, peor, usar comercialmente una que dejó de permitirlo.**

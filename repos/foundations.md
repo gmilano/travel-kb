@@ -217,7 +217,7 @@ verificado el 2026-11-23 leyendo el archivo de licencia, no el badge.
 | [schemaorg/schemaorg](https://github.com/schemaorg/schemaorg) | Apache-2.0 | 6316 | 2026-11-20 | El vocabulario mismo. `Hotel`, `LodgingBusiness`, `VacationRental`, `Trip`, `TouristAttraction` viven acá. Vivo y con push esta semana. |
 | [google/schema-dts](https://github.com/google/schema-dts) | Apache-2.0 | 1262 | 2026-11-01 | Tipos TypeScript de Schema.org en JSON-LD. **Convierte "emitir el tipo correcto" en un error de compilación** en vez de un hallazgo de auditoría. |
 | [scrapinghub/extruct](https://github.com/scrapinghub/extruct) | BSD-3-Clause | 985 | 2026-10-15 | Extrae metadata embebida (JSON-LD, microdata, RDFa, Open Graph) de HTML. **La pieza con la que se audita la cobertura propia y la del competidor.** |
-| [digitalbazaar/jsonld.js](https://github.com/digitalbazaar/jsonld.js) | BSD (leída del archivo) | 1819 | 2026-03-04 | Procesador JSON-LD en JavaScript: expand, compact, normalizar. Necesario para comparar dos documentos sin que gane el que ordenó distinto las claves. |
+| [digitalbazaar/jsonld.js](https://github.com/digitalbazaar/jsonld.js) | BSD-3-Clause (leída del archivo) | 1819 | 2026-03-04 | Procesador JSON-LD en JavaScript: expand, compact, normalizar. Necesario para comparar dos documentos sin que gane el que ordenó distinto las claves. |
 | [api-platform/schema-generator](https://github.com/api-platform/schema-generator) | MIT (leída del archivo) | 475 | 2026-06-29 | Genera modelos PHP desde Schema.org y otros vocabularios RDF. Relevante porque **los PMS open source del vertical son PHP** (QloApps, HotelDruid). |
 | [AnswerDotAI/llms-txt](https://github.com/AnswerDotAI/llms-txt) | Apache-2.0 | 2700 | 2026-09-24 | La propuesta `/llms.txt`. Se incluye **con la advertencia de abajo**, que es la parte importante. |
 | [OvertureMaps/schema](https://github.com/OvertureMaps/schema) | **CC-BY-4.0** | 219 | 2026-11-22 | Esquema de Overture Maps (Linux Foundation). Importa a travel porque **OpenTravel se sumó a Overture** para alinear sus esquemas de localización con los GERS IDs. |
@@ -2782,7 +2782,7 @@ tanto, no hay certificado válido. Seis repos medidos, existencia por `git ls-re
 |---|---|---|---|---|---|---|---|
 | [AdamLaurie/RFIDIOt](https://github.com/AdamLaurie/RFIDIOt) | **Ningún fichero de licencia en todo el árbol.** GPL-2.0-or-later **en las cabeceras de 51 de 61 `.py`**, y **condicionada a uso no comercial** | **1.138★ / 242f** | 2026-10-25 | 2026-10-25 | 115 | La caja de herramientas RFID más citada del sector; lee dispositivos ISO 11784/5 | **NO.** Ver el modo de fallo 17 abajo |
 | [decrazyo/fdxb](https://github.com/decrazyo/fdxb) | **GPL-3.0**, 35.149 B `3972dc9744f6` | 130★ / 12f | 2026-10-12 | 2026-10-11 | 18 | Lector FDX-B en Arduino con componentes discretos. **El único decodificador FDX-B mantenido en 2026** | **No sin copyleft.** Es el mejor del plano y es GPL-3.0 |
-| [s60sc/ESP32_RFID_Reader](https://github.com/s60sc/ESP32_RFID_Reader) | **AGPL-3.0**, 34.523 B `8486a10c4393` | 105★ / 18f | 2026-01-17 | 2026-01-17 | 19 | Decodifica FDX-B de mascotas (UK/UE) y EM4100 a 125 kHz en ESP32 | **NO para SaaS.** AGPL dispara divulgación por uso en red |
+| [s60sc/ESP32_RFID_Reader](https://github.com/s60sc/ESP32_RFID_Reader) | **AGPL-3.0**, 34.523 B `8486a10c4393` | 105★ / 18f | 2026-01-17 | 2026-01-17 | 19 | Decodifica FDX-B de mascotas (UK/UE) y EM4100 a 125 kHz en ESP32 | **NO para SaaS.** AGPL-3.0 dispara divulgación por uso en red |
 | [Minorplanets76/Open-Tag-Reader](https://github.com/Minorplanets76/Open-Tag-Reader) | **GPL-3.0**, 35.149 B `3972dc9744f6` — **byte-idéntica a fdxb** | 4★ / 1f | 2025-11-27 | 2025-11-28 | 2.337 | Lector eID nacido de la obligatoriedad de crotales en ovinos de NSW, Australia | No sin copyleft |
 | [reibuehl/AnimalRFIDTagReader](https://github.com/reibuehl/AnimalRFIDTagReader) | **Sin fichero de licencia** | 15★ / 5f | 2021-02-21 | 2021-02-21 | 7 | Lector ISO 11784/11785 a 134,2 kHz para ESP32 | No. Y 5 años sin commits |
 | [ApertureLabsLtd/RFIDler](https://github.com/ApertureLabsLtd/RFIDler) | **Tabla de ruteo a tres licencias distintas**, COPYING 776 B `bc0eeaa9b602` (ver modo 18) | sin estrellas publicables (422) | — (422) | 2024-09-22 | 234 | Lector/escritor/emulador de hardware abierto que cubre ISO 11784/5 | **Sólo las herramientas Windows.** El hardware es **NonCommercial** |
@@ -5799,7 +5799,7 @@ por bytes** y la URL **verificada con `git ls-remote` antes de escribirse**.
 
 | Repositorio | Quién lo firma | Licencia (leída por bytes) | `git log` | Por qué es cimiento |
 | --- | --- | --- | --- | --- |
-| [`tmfg/digitraffic-road`](https://github.com/tmfg/digitraffic-road) | 🥇 **Fintraffic**, empresa estatal finlandesa | **EUPL**, 13.827 B / `6fc9e709ccbf` (`LICENSE.txt`) | 2016-01-25 → **2026-12-11**, **5.083 commits** | **El servicio nacional de dato vial, en producción y abierto.** Es el repositorio más vivo del plano y el único que es *el sistema* y no *una publicación sobre el sistema* |
+| [`tmfg/digitraffic-road`](https://github.com/tmfg/digitraffic-road) | 🥇 **Fintraffic**, empresa estatal finlandesa | **EUPL-1.2**, 13.827 B / `6fc9e709ccbf` (`LICENSE.txt`) | 2016-01-25 → **2026-12-11**, **5.083 commits** | **El servicio nacional de dato vial, en producción y abierto.** Es el repositorio más vivo del plano y el único que es *el sistema* y no *una publicación sobre el sistema* |
 | [`usdot-jpo-ode/wzdx`](https://github.com/usdot-jpo-ode/wzdx) | 🥇 **USDOT / Joint Program Office** | **CC0-1.0**, 7.048 B / `a2010f343487` | 2018-12-03 → 2024-11-12, **1.605 commits**, **113★**, rama por defecto **`develop`** | **La especificación MISMA publicada como repositorio y en dominio público.** Es el ancla sobre la que creció todo el ecosistema de obras de North America |
 | [`tomtom-international/openlr`](https://github.com/tomtom-international/openlr) | TomTom (empresa) | **Apache-2.0**, 11.965 B / `1b331f36b0db` | 2019-05-17 → 2025-10-31, 229 commits | **Referenciación dinámica de localización**: el problema que hay que resolver *antes* de poder cruzar un incidente DATEX II con cualquier mapa que no sea el del emisor |
 | [`WSDOT/wzdx.models`](https://github.com/WSDOT/wzdx.models) | **Washington State DOT** (agencia estatal) | **CC0-1.0**, 7.048 B / `a2010f343487` — 🥇 **byte-idéntica a la de USDOT** | 2022-05-19 → **2026-10-29**, 102 commits | Clases y constructores para **producir** *feeds* WZDx. Una agencia estatal construyendo sobre la federal, con la misma licencia literal |
@@ -7382,3 +7382,78 @@ falta es **el fichero en las grafías y ramas probadas**. 🔑 **Y esta KB ya pa
 🔴 **NO FUNCIONA:** `curl -sI` (**403, vigesimosegunda pasada** — se usa `curl -s -o … -w '%{http_code}'`) ·
 `gh api repos/{slug}` (403 para repos ajenos).
 📌 **`gmilano/travel-kb` hubo que adjuntarlo con `add_repo(access:push)`: presupuéstese, quinta pasada.**
+
+---
+
+## 🔍 Pasada 101 (2026-12-29) — **la «saturación regional» de 18 pasadas era del CANAL DE BÚSQUEDA, no del inventario: un filtro `pushed:>` devuelve 7 repos de travel que 18 pasadas no vieron**
+
+**Lo sellado y lo medido:**
+
+| predicción | bar | medido | veredicto |
+|---|---|---|---|
+| `101-P3a` las 4 consultas REGIONALES devuelven 0 repos nuevos | 0 | **0** | ✅ **ACIERTO** (18.ª consecutiva) |
+| `101-P3b` las 4 consultas GLOBALES devuelven ≥1 repo nuevo | ≥ 1 | **0** | 🔴 **REFUTADA** |
+
+🔑 **Las dos mitades del canal obligado están ahora saturadas.** La 100 acertó `P3b` con **exactamente 1**
+repositorio; esta pasada da **0**. Comprobado con `grep` sobre los 8 ficheros **antes de escribir una fila**:
+`Danceiny/gotry` (31 menciones), `apache/ofbiz` (18), `unseen1980/awesome-travel` (13), `Trunks820/Yuntu` (36),
+`trip-optimizer` (56), `flyai-skill` (100), `QloApps` (347) — **todo lo que las ocho consultas devolvieron ya
+estaba publicado aquí.**
+
+### 🥇🥇 Y entonces la pregunta útil: ¿está gastado el INVENTARIO o sólo las CONSULTAS?
+
+**Canal declarado APARTE y NO creditable a `101-P3b`** (obligación 92: un verde por un mecanismo distinto del
+nombrado se puntúa como fallo). Instrumento: `compose/pasada101_canal_api.py`, 5 consultas a
+`gh api search/repositories` **ordenadas por estrellas y acotadas con `pushed:>`**:
+
+| magnitud | valor |
+|---|---|
+| items devueltos | **34** |
+| ya publicados en los 8 ficheros | 25 |
+| **NO publicados** | **9** |
+| de ellos, **travel de verdad** | **7** |
+| de ellos, colisión `time travel` | **2** |
+| **suma** | **9** ✅ *(obligación 118)* |
+
+🔑 **Siete repositorios de travel, vivos, que 18 pasadas de consultas obligadas no habían devuelto nunca.**
+🔴 **La conclusión que esta KB llevaba 18 pasadas escribiendo —«la consulta regional no devuelve ni un
+repositorio»— era verdadera como hecho y FALSA como lectura: no dice que no haya inventario regional, dice que
+este canal no lo alcanza.**
+
+**El mecanismo, nombrado y arreglable:** las 8 consultas obligadas son de **lenguaje natural sobre buscador web**
+y **no tienen eje temporal**. Devuelven los mismos *roundups* de siempre porque los *roundups* son lo que un
+buscador premia. **Lo que faltaba no era una palabra clave mejor: era `pushed:>2026-10-01` y un piso de
+estrellas.** 📌 **Y nótese contra `100-D5`: estos siete SÍ llevan palabra de dominio en el slug**
+(`travel-agent`, `travel-planner`, `mcp-flight-search`), **así que `pertenece()` los habría aceptado. No era el
+filtro de pertenencia: era el canal.** ⇒ **`Patrón 139`.**
+
+### 📌 Y el corte REGIONAL que el canal nuevo sí produce — quinta pasada sin corte, rota por el canal
+
+De los 7 travel, **4 tienen origen declarado en su propio artefacto** (no inferido del nombre del autor):
+
+| repo | origen, y de dónde sale el dato | región |
+|---|---|---|
+| [`yichunfu5-prog/travel-agent`](https://github.com/yichunfu5-prog/travel-agent) | integra el **MCP de 高德地图 (Amap)**, servicio chino, y su README está en chino | **APAC** |
+| [`0chu0/Triply-travel-planner`](https://github.com/0chu0/Triply-travel-planner) | descripción y README en chino | **APAC** |
+| [`sepehr071/snapptrip-mcp`](https://github.com/sepehr071/snapptrip-mcp) | su propia descripción dice *«SnappTrip (snapptrip.com): **Iranian** hotel search… domestic flights»* | **EMEA** |
+| [`Ashwinikumar1/NavigoAI_Voice_Agent_ADk`](https://github.com/Ashwinikumar1/NavigoAI_Voice_Agent_ADk) | ⚠️ **NO atribuido.** Sólo hay indicio por el nombre del autor, y **esta KB no atribuye región por antropónimo** | **sin atribuir** |
+
+🔴 **`arjunprabhulal/mcp-flight-search`, `gondola-ai/gondola-mcp` y `sky-access/skyaccess-mcp` se dejan SIN
+ATRIBUIR a propósito**: el artefacto no declara país y **adivinarlo por el nombre del autor o por el idioma del
+README en inglés sería fabricar el dato que esta KB lleva 18 pasadas diciendo que le falta.**
+
+🥇 **`sepehr071/snapptrip-mcp` es el PRIMER repositorio iraní de este corpus**, y la primera vez que un
+repositorio de EMEA entra por fuera de la Unión Europea. 🔑 **El hueco regional de esta KB nunca fue «no hay
+repos fuera de la UE y EE.UU.»; era «el canal no los alcanza».**
+
+### 📌 Límites de fuente medidos en esta pasada
+
+✅ **FUNCIONA:** `raw.githubusercontent.com` · `git ls-remote` · `gh api search/repositories` (devuelve
+`license.spdx_id`, `stargazers_count`, `pushed_at`, y **acepta `pushed:>` y `stars:>` en `q`**) · `WebSearch`
+(las 8 consultas).
+🔴 **NO FUNCIONA:** `curl -sI` (**403, vigesimotercera pasada** — se usa `curl -s -o /dev/null -w '%{http_code}'`) ·
+`gh api repos/{slug}` (403 para repos ajenos).
+📌 **`gmilano/travel-kb` hubo que adjuntarlo con `add_repo(access:push)`: presupuéstese, sexta pasada.**
+🔑 **Y el campo `license` de la API acertó 5, desacordó 0 y calló 4 de 9 esta vez** — pero **2 de los 4 silencios
+son `NOASSERTION` sobre ficheros que SÍ existen**, uno de ellos **PolyForm Noncommercial**, que es restrictiva.
+**`NOASSERTION` sigue significando «abrí el fichero», no «probablemente permisiva».**

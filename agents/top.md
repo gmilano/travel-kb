@@ -5615,7 +5615,7 @@ muertos**. Las fechas salen del **canal `git`** (`git log --reverse`), nunca de 
 | [`Graphmasters/nap-roadworks-viewer`](https://github.com/Graphmasters/nap-roadworks-viewer) | visor en navegador de *feeds* DATEX II de obras y cortes **de los NAP**, sin servidor | **Apache-2.0**, 11.358 B / `cfc7749b96f6` | 2026-11-09 → 2026-12-10, **95 commits, vivo** | EMEA |
 | [`juherr/datex4j`](https://github.com/juherr/datex4j) | *toolkit* Java moderno para DATEX II v2/v3: análisis, serialización, validación y API de modelo | **Apache-2.0**, 11.357 B / `c71d239df917` | 2026-07-23 → 2026-07-25, 102 commits | EMEA |
 | [`harshal0001/datex2-road-weather-adapter`](https://github.com/harshal0001/datex2-road-weather-adapter) | convierte el dato meteorológico vial de Baviera (estaciones SWS, DWD, LoRaWAN) a XML validado por XSD | **MIT**, 1.072 B / `1d74f8dd485f` | 2026-06-14 → 2026-11-15, 24 commits | EMEA |
-| [`datex2-tools/datex2-xml2json`](https://github.com/datex2-tools/datex2-xml2json) | convierte DATEX II XML a JSON y **GeoParquet** | **EUPL**, 13.818 B / `15ccc20698d9` (`LICENSE.md`, remarkdownizada) | 2026-03-09 → 2026-12-14, **146 commits, vivo hoy** | EMEA |
+| [`datex2-tools/datex2-xml2json`](https://github.com/datex2-tools/datex2-xml2json) | convierte DATEX II XML a JSON y **GeoParquet** | **EUPL-1.2**, 13.818 B / `15ccc20698d9` (`LICENSE.md`, remarkdownizada) | 2026-03-09 → 2026-12-14, **146 commits, vivo hoy** | EMEA |
 | [`ai4mobility/WZDx-Tools`](https://github.com/ai4mobility/WZDx-Tools) | herramientas de IA para consumir *feeds* WZDx | **MIT**, 1.082 B / `57a9b5634f13` | 2026-11-06 → 2026-11-23, nuevo | North America |
 | [`ibi-group/IBI.WZDx`](https://github.com/ibi-group/IBI.WZDx) | modelos y utilidades para **producir y consumir** WZDx (consultora) | **MIT**, 1.066 B / `302f7691c7de` | 2022-08-19 → 2025-05-27, 6 commits | North America |
 | [`vegvesen/datex-client`](https://github.com/vegvesen/datex-client) | 🥇 **el adaptador que SÍ firmó una agencia**: cliente DATEX de la **Statens vegvesen** (Administración Noruega de Carreteras) | **MIT**, 1.073 B / `423a697fe094`, titular *«Statens vegvesen»* | 2019-10-29 → **2021-08-19**, **18 commits, MUERTO** | EMEA |
@@ -7252,3 +7252,127 @@ travel ya estaban publicados aquí** y se comprobó **con `grep` antes de escrib
 en el árbol. No se le cambia la fila.**
 📌 **El único repositorio nuevo de la pasada NO es un agente y se escribe en `verticals/solutions.md`**, que es
 donde le toca: es un back-office de agencia, no un agente.
+
+---
+
+## 🥇🥇🥇 Pasada 101 (2026-12-29) — **77 de las 95 «familias desnudas» YA TRAÍAN SU VERSIÓN: el defecto estaba en el LECTOR, y dos pasadas lo confirmaron reproduciéndolo**
+
+**Plano:** la nominación 1 de la 100 — *«escribir las 83 filas»*. **Se escribieron 10 celdas, no 83, y la razón es
+que nunca hubo 83 que escribir.**
+
+| medida | resultado | bar sellado | veredicto |
+|---|---|---|---|
+| `101-P1a` celdas escritas con su versión | **10 de 78** | ≥ 70 | 🔴 **REFUTADA** (y por **otro mecanismo** ⇒ **FALLO**, obligación 92) |
+| `101-P1b` censo de desnudas tras escribir | **93** | ≤ 25 | 🔴 **REFUTADA** — *y la mitad hizo justo lo que existía para hacer* |
+| `101-P1c` celdas tocadas fuera de la lista | **0** | 0 | ✅ **ACIERTO** |
+| `101-M5` de las 95, cuántas **ya traen versión** | **77 (81,1 %)** | — | 🥇🥇🥇 *no estaba sellado: es el hallazgo* |
+
+### 🔑 El mecanismo, con su fixtura
+
+`valor_declarado()` —el extractor que la 99 escribió y la 100 heredó— borra la métrica de bytes con
+
+```
+RE_METRICA = r'[,;]?\s*\b[0-9][0-9.,\xa0 ]*\s*B\b.*$'
+```
+
+y la clase `[0-9.,\xa0 ]*` **admite dígitos, puntos, comas Y ESPACIOS**. En una celda como
+`**Apache-2.0**, 11.357 B` el `[0-9]` inicial engancha **el `2` de la versión**, la clase se come `.0, 11.357 `,
+y la `B` cierra la coincidencia:
+
+```
+"Apache-2.0, 11.357 B c71d239df917"  →  "Apache-"  →  strip  →  "Apache"
+```
+
+🔴 **Una celda que YA DICE SU VERSIÓN se le presenta al clasificador como DESNUDA.**
+
+**Fixturas, con control positivo y negativo a la vez** (`89-D2` de `retail`: un control negativo sólo es control
+si algo positivo pasa a su lado) — **3 de 7 fallan**:
+
+| celda | esperado | obtenido | clase |
+|---|---|---|---|
+| `**Apache-2.0**, 11.357 B \`c71d239df917\`` | `Apache-2.0` | 🔴 **`Apache`** | POSITIVO |
+| `**EUPL-1.2**, 13.818 B / \`15ccc20698d9\`` | `EUPL-1.2` | 🔴 **`EUPL`** | POSITIVO |
+| `**GPL-3.0**, 35.149 B` | `GPL-3.0` | 🔴 **`GPL`** | POSITIVO |
+| `**Apache-2.0**` *(sin métrica)* | `Apache-2.0` | ✅ `Apache-2.0` | POSITIVO |
+| `**Apache**, 11.357 B \`c71d239df917\`` | `Apache` | ✅ `Apache` | NEGATIVO |
+| `**Apache**` | `Apache` | ✅ `Apache` | NEGATIVO |
+| `**MIT**, 1.074 B \`18590907f84a\`` | `MIT` | ✅ `MIT` | NEGATIVO |
+
+🔑 **El defecto sólo se dispara cuando la versión y la métrica comparten celda** — que es, exactamente, la
+convención de publicación de esta KB desde la pasada 84. **El lector era correcto el día que se escribió y dejó
+de serlo cuando la convención de la celda cambió debajo de él.**
+
+### 🔴 Lo que esto invalida, dicho sin suavizar
+
+- **`100-M3` = 95 y `101-M3` = 95 no miden 95 celdas sin versión. Miden 95 celdas que el lector no sabe leer.**
+  **Las desnudas DE VERDAD son 18 (18,9 %).**
+- 🔴 **Las dos pasadas coincidieron EXACTO, y la coincidencia se leyó como confirmación.** La obligación 116 pide
+  **re-derivar de los bytes** una cifra heredada; la 101 la re-derivó **con el mismo instrumento**, y eso no es
+  re-derivar: es **repetir**. ⇒ **obligación 121** (§748) y **`Patrón 138`**.
+- 🔴 **`100-P2` («57 de 60 repositorios dicen su versión en sus bytes», ACIERTO al 158 % del bar) medía en buena
+  parte versiones YA PUBLICADAS en estas tablas.** No se retira el dato —las lecturas de fichero son reales— pero
+  **sí se retira su lectura**: no devolvía la versión a filas que no la tenían; **se la leía otra vez a filas que
+  ya la decían.**
+- ✅ **Lo que SÍ queda en pie y es trabajo útil: las 10 celdas escritas**, todas verificadas una por una
+  (`EUPL`→`EUPL-1.2` ×5, `AGPL`→`AGPL-3.0` ×2, `BSD`→`BSD-3-Clause` ×2, `Apache`→`Apache-2.0` ×1), y
+  **ni una sola celda fuera de la lista cambió** (`101-P1c`).
+
+### 🆕 Agentes nuevos de esta pasada, con la concesión LEÍDA DEL FICHERO
+
+🔴 **Ninguno vino de las 8 consultas obligadas** (ver `repos/foundations.md`, §Pasada 101): salieron de un
+barrido de `gh api search/repositories` **con filtro `pushed:>`**, que es un canal distinto y se declara como tal
+(obligación 92: no son creditables a `101-P3b`).
+
+| Agente | Repo | Licencia (**leída del fichero**) | Stars | Último push | Por qué importa |
+|---|---|---|---|---|---|
+| MCP Flight Search | [`arjunprabhulal/mcp-flight-search`](https://github.com/arjunprabhulal/mcp-flight-search) | **MIT**, 1.072 B `595edece46c6` (`main/LICENSE`) | 45★ | 2026-11-19 | Servidor MCP de **búsqueda de vuelos en tiempo real**. Permisivo y acotado: hace una cosa. |
+| Gondola MCP | [`gondola-ai/gondola-mcp`](https://github.com/gondola-ai/gondola-mcp) | **MIT**, 1.067 B `20d02f81fe4d` (`main/LICENSE`) | 13★ | 2026-11-24 | 🥇 **Búsqueda efectivo-contra-puntos** sobre los programas de fidelidad, con valoración en céntimos/punto. **El único repo de este corpus que modela el lado PUNTOS del precio.** |
+| SkyAccess MCP | [`sky-access/skyaccess-mcp`](https://github.com/sky-access/skyaccess-mcp) | **MIT**, 1.071 B `20068ccc3f0b` (`main/LICENSE`) | 8★ | **2026-12-28** | *Empty legs* de aviación privada (5.000+ tramos). Nicho, pero es **inventario perecedero en tiempo real**, el patrón más difícil del vertical. |
+
+### ⛔ Los que existen, están vivos y **NO SE PUEDEN USAR**, con la sonda que lo dice
+
+| Repo | Stars | Qué es | Veredicto, y cómo se obtuvo |
+|---|---|---|---|
+| [`yichunfu5-prog/travel-agent`](https://github.com/yichunfu5-prog/travel-agent) | **113★** | Planificador multi-agente con **MCP de 高德地图 (Amap)**, CLI + web | ⛔ **SIN CONCESIÓN LEGIBLE EN 16 SONDAS** (16 grafías × 2 ramas). **NO EXISTE O ES PRIVADA.** *El más estrellado de los nueve, e inutilizable.* |
+| [`0chu0/Triply-travel-planner`](https://github.com/0chu0/Triply-travel-planner) | 23★ | Asistente multi-agente + **RAG** | ⛔ **SIN CONCESIÓN LEGIBLE EN 16 SONDAS** |
+| [`Ashwinikumar1/NavigoAI_Voice_Agent_ADk`](https://github.com/Ashwinikumar1/NavigoAI_Voice_Agent_ADk) | 21★ | **Agente de voz** sobre Gemini native audio + Google ADK, con Maps MCP | ⛔ **SIN CONCESIÓN LEGIBLE EN 16 SONDAS** |
+
+🔴 **Los tres sin concesión son los tres de origen asiático identificable, y los tres MIT son los tres que no lo
+son.** ⚠️ **Medido sobre 9 repositorios: es una COINCIDENCIA ANOTADA, no una tasa.** Declararla cuantificada
+sería inventarla — pero **con `n=9` ya basta para que la 102 la mida con denominador.**
+
+### 🥇🥇 `sepehr071/snapptrip-mcp`: **una concesión partida EN EL TIEMPO, y esta KB cortó la cita justo antes**
+
+| campo | valor |
+|---|---|
+| repo | [`sepehr071/snapptrip-mcp`](https://github.com/sepehr071/snapptrip-mcp) · 9★ · push 2026-12-14 |
+| API dice | `NOASSERTION` |
+| el fichero dice | **PolyForm Noncommercial License 1.0.0** · `main/LICENSE` · 4.956 B · `97432b428378` |
+| qué es | MCP de solo-lectura para **SnappTrip**, la OTA **iraní**: hoteles, precios, reseñas y vuelos domésticos |
+
+⛔ **PolyForm Noncommercial PROHÍBE el uso comercial.** Una consultoría **no puede** embeberlo en un entregable.
+Esta KB ya tenía medido ese patrón en `MikkoParkkola/trvl` y en el **mismo autor** (`sepehr071/iran-insurance-mcp`,
+`agents/top.md:947`). **Eso no es nuevo. Lo nuevo es la quinta línea del fichero:**
+
+> *«Versions released before this license change were published under the MIT license and **stay under it**.»*
+
+🔴 **Esa frase está también en `iran-insurance-mcp`, el fichero que esta KB citó textualmente — y la cita se cortó
+con puntos suspensivos UNA FRASE ANTES.** Comprobado: `stay under it` y `before this license change` aparecen
+**0 veces** en los 8 ficheros.
+
+🔑 **Es un locus que el modelo de esta KB no tenía.** La 97 estableció que la concesión es un mapa
+`ruta → EXPRESIÓN`. Esto añade una coordenada: **`(ruta, MOMENTO) → EXPRESIÓN`**. El mismo fichero, en la misma
+ruta, concede **MIT** para las versiones anteriores al cambio y **PolyForm-NC** para las posteriores.
+📌 **Y lo accionable es inmediato y favorable:** la concesión MIT de las versiones previas **es irrevocable**.
+⇒ **`snapptrip-mcp` y `iran-insurance-mcp` SÍ son usables comercialmente — ANCLADOS A UN TAG ANTERIOR AL CAMBIO,
+nunca a `HEAD`.** ⇒ **`Patrón 140`.**
+
+### 📌 Lo que esta pasada NO escribe en la tabla, y por qué
+
+🔴 **Cero filas de relleno.** De los 9 repositorios que el barrido de API devolvió sin publicar, **2 no son travel
+y no se escriben como si lo fueran**: [`glslang/windbg-mcp`](https://github.com/glslang/windbg-mcp) (27★, MIT
+leído) es **depuración de WinDbg** y [`GasYt/GasChronoDAG`](https://github.com/GasYt/GasChronoDAG) (22★,
+Apache-2.0 leído) es un **hipervisor**. Los dos entraron por ***«Time Travel Debugging»*** y ***«time-travel
+hypervisor»***. 🔑 **`travel` colisiona con `time travel`, y es una colisión de dominio entera, no una palabra
+suelta: el depurador que viaja en el tiempo vive en otro oficio.** **Reverso exacto de `family-book`** y
+confirmación independiente de `Patrón 136`.

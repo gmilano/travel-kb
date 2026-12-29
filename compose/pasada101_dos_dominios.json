@@ -1,0 +1,84 @@
+{
+ "denominador": 714,
+ "hits": [
+  {
+   "fichero": "agents/top.md",
+   "linea": 6039,
+   "doc_persona": [
+    "ETIAS"
+   ],
+   "software": [
+    "licencia"
+   ],
+   "texto": "Activation*). **Los ETIAS genuinos son 0–1★ y sin licencia.**"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 888,
+   "doc_persona": [
+    "ETIAS"
+   ],
+   "software": [
+    "licencia"
+   ],
+   "texto": "que ~20 % están en plano) · `schengen border` **16** · ETIAS genuinos **~3, todos 0–1★ y sin licencia** ·"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 669,
+   "doc_persona": [
+    "ESTA"
+   ],
+   "software": [
+    "concesion"
+   ],
+   "texto": "🔴 **LA CORRECCIÓN QUE DEJA ESTA PASADA:** la 89 archivó `transitous` como **SIN CONCESIÓN con 794★** y la 90"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 19026,
+   "doc_persona": [
+    "ESTA"
+   ],
+   "software": [
+    "concesion"
+   ],
+   "texto": "## 698. EL ARTEFACTO MÁS ADOPTADO DEL OFICIO SÍ DECLARA, Y ESTA KB LO TENÍA ARCHIVADO COMO «SIN CONCESIÓN» — 2026-12-28, pasada 91"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 21390,
+   "doc_persona": [
+    "autorizacion de viaje",
+    "tutela",
+    "consentimiento"
+   ],
+   "software": [
+    "licencia"
+   ],
+   "texto": "tutela, consentimiento negado… **Sin licencia:**»* — **es una AUTORIZACIÓN DE VIAJE de un menor, no una"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 4503,
+   "doc_persona": [
+    "tutela",
+    "consentimiento",
+    "nino solo",
+    "grupo escolar"
+   ],
+   "software": [
+    "licencia"
+   ],
+   "texto": "grupo escolar, niño solo, tutela, consentimiento negado, progenitor inalcanzable). **Sin licencia:"
+  }
+ ],
+ "puras": 0,
+ "por_fichero": {
+  "agents/top.md": 1,
+  "agents/trending.md": 1,
+  "repos/trending.md": 1,
+  "intel/trends.md": 2,
+  "compose/patterns.md": 1
+ }
+}

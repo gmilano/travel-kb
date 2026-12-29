@@ -1,0 +1,154 @@
+{
+ "yichunfu5-prog/travel-agent": {
+  "vivo": true,
+  "ramas": [
+   "frontend-backend-new",
+   "main"
+  ],
+  "sondas": 16,
+  "concesion": {
+   "familia": "SIN CONCESION LEGIBLE",
+   "nota": "NO EXISTE O ES PRIVADA en 16 sondas"
+  },
+  "api_dice": null
+ },
+ "glslang/windbg-mcp": {
+  "vivo": true,
+  "ramas": [
+   "dependabot/cargo/cargo-minor-and-patch-d4e31f7a6f",
+   "main"
+  ],
+  "sondas": 1,
+  "concesion": {
+   "ruta": "main/LICENSE",
+   "bytes": 1074,
+   "sha12": "18590907f84a",
+   "familia": "MIT",
+   "canal": "concesion-MIT",
+   "linea1": "MIT License"
+  },
+  "api_dice": "MIT"
+ },
+ "0chu0/Triply-travel-planner": {
+  "vivo": true,
+  "ramas": [
+   "master"
+  ],
+  "sondas": 16,
+  "concesion": {
+   "familia": "SIN CONCESION LEGIBLE",
+   "nota": "NO EXISTE O ES PRIVADA en 16 sondas"
+  },
+  "api_dice": null
+ },
+ "GasYt/GasChronoDAG": {
+  "vivo": true,
+  "ramas": [
+   "main"
+  ],
+  "sondas": 1,
+  "concesion": {
+   "ruta": "main/LICENSE",
+   "bytes": 10754,
+   "sha12": "ef1730188009",
+   "familia": "Apache-2.0",
+   "canal": "titulo-canonico",
+   "linea1": "Apache License"
+  },
+  "api_dice": "Apache-2.0"
+ },
+ "Ashwinikumar1/NavigoAI_Voice_Agent_ADk": {
+  "vivo": true,
+  "ramas": [
+   "main"
+  ],
+  "sondas": 16,
+  "concesion": {
+   "familia": "SIN CONCESION LEGIBLE",
+   "nota": "NO EXISTE O ES PRIVADA en 16 sondas"
+  },
+  "api_dice": null
+ },
+ "arjunprabhulal/mcp-flight-search": {
+  "vivo": true,
+  "ramas": [
+   "dependabot/github_actions/actions/checkout-7",
+   "dependabot/github_actions/actions/download-artifact-8",
+   "dependabot/github_actions/actions/upload-artifact-7",
+   "dependabot/uv/hatchling-gte-1.32.4",
+   "dependabot/uv/pydantic-2.14.3",
+   "dependabot/uv/pytest-9.2.0"
+  ],
+  "sondas": 1,
+  "concesion": {
+   "ruta": "main/LICENSE",
+   "bytes": 1072,
+   "sha12": "595edece46c6",
+   "familia": "MIT",
+   "canal": "concesion-MIT",
+   "linea1": "MIT License"
+  },
+  "api_dice": "MIT"
+ },
+ "gondola-ai/gondola-mcp": {
+  "vivo": true,
+  "ramas": [
+   "directory-review-updates",
+   "fix-tool-count-and-partner-scope",
+   "gemini-cli-extension",
+   "main",
+   "refresh-catalog-and-positioning"
+  ],
+  "sondas": 1,
+  "concesion": {
+   "ruta": "main/LICENSE",
+   "bytes": 1067,
+   "sha12": "20d02f81fe4d",
+   "familia": "MIT",
+   "canal": "concesion-MIT",
+   "linea1": "MIT License"
+  },
+  "api_dice": "MIT"
+ },
+ "sepehr071/snapptrip-mcp": {
+  "vivo": true,
+  "ramas": [
+   "dependabot/github_actions/astral-sh/setup-uv-10.4.0",
+   "dependabot/uv/httpx-0.29.0",
+   "dependabot/uv/httpx-curl-cffi-0.1.6",
+   "dependabot/uv/ruff-0.17.6",
+   "main"
+  ],
+  "sondas": 1,
+  "concesion": {
+   "ruta": "main/LICENSE",
+   "bytes": 4956,
+   "sha12": "97432b428378",
+   "familia": "SIN FAMILIA RECONOCIDA",
+   "canal": "cuerpo-no-clasificado",
+   "linea1": "Required Notice: Copyright (c) 2026 Sepehr Radmard (https://github.com/sepehr071"
+  },
+  "api_dice": "NOASSERTION"
+ },
+ "sky-access/skyaccess-mcp": {
+  "vivo": true,
+  "ramas": [
+   "copilot-agent-plugin",
+   "dependabot/npm_and_yarn/vitest-5.1.2",
+   "dependabot/pip/integrations/dify/dify-plugin-0.11.2",
+   "docs/readme-glama-badge",
+   "docs/readme-skillselion-badge",
+   "feat/claude-plugin-app-mcp-v1.1.0"
+  ],
+  "sondas": 1,
+  "concesion": {
+   "ruta": "main/LICENSE",
+   "bytes": 1071,
+   "sha12": "20068ccc3f0b",
+   "familia": "MIT",
+   "canal": "concesion-MIT",
+   "linea1": "MIT License"
+  },
+  "api_dice": "MIT"
+ }
+}

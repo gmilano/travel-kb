@@ -13,6 +13,58 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 101: **77 de 95 «familias desnudas» no estaban desnudas: el defecto era del LECTOR, y la coincidencia exacta entre dos pasadas lo escondió**
+
+**Plano:** la nominación 1 de la 100 — *escribir las 83 filas*. **Se escribieron 10 celdas.** No por falta de
+presupuesto: **porque sólo 18 de las 95 estaban de verdad sin versión.**
+
+| medida | resultado | bar sellado | veredicto |
+|---|---|---|---|
+| `101-P1a` celdas escritas | **10 de 78** | ≥ 70 | 🔴 **FALLO** (refutada, y por otro mecanismo — obligación 92) |
+| `101-P1b` censo tras escribir | **93** | ≤ 25 | 🔴 **REFUTADA**, *y la mitad funcionó* |
+| `101-P1c` celdas tocadas fuera de la lista | **0** | 0 | ✅ **ACIERTO** |
+| `101-M5` de las 95, **ya traían versión** | **77 (81,1 %)** · desnudas reales **18** | *no sellado* | 🥇🥇🥇 |
+
+### 🔑 El mecanismo, en una línea
+
+`RE_METRICA = r'[,;]?\s*\b[0-9][0-9.,\xa0 ]*\s*B\b.*$'` — la clase **admite espacios**, así que en
+`**Apache-2.0**, 11.357 B` el `[0-9]` engancha **el `2` de la versión** y se lo come todo hasta la `B`:
+
+```
+"Apache-2.0, 11.357 B c71d239df917"  →  "Apache-"  →  "Apache"
+```
+
+🔴 **Sólo se dispara cuando VERSIÓN y MÉTRICA comparten celda — la convención de publicación de esta KB desde la
+pasada 84.** **El lector era correcto el día que se escribió; la convención cambió debajo de él.**
+**3 de 7 fixturas fallan, con los 4 controles negativos en pie** (`Apache` desnuda sigue `Apache`, `MIT` sigue
+`MIT`): el defecto es exactamente de la clase nombrada y no de otra.
+
+### 🔴 Lo caro: la obligación 116 se cumplió al pie de la letra y no sirvió de nada
+
+La 116 dice *«una cifra heredada de una nominación se RE-DERIVA de los bytes antes de usarse como denominador»*.
+Esta pasada la cumplió: re-derivó **95** y publicó *«reproduce `100-M3` exacto»* como un ✅.
+🔑 **Re-derivó con el MISMO instrumento. Eso no es re-derivar: es repetir.** 🔴 **Y la reproducción exacta —el
+hecho de que saliera 95 y no 94 ni 96— se leyó como CONFIRMACIÓN, cuando era la firma de un defecto
+determinista.** ⇒ **obligación 121: una cifra se re-deriva con un INSTRUMENTO DISTINTO, o no se ha re-derivado;
+y una coincidencia EXACTA con la pasada anterior es motivo de SOSPECHA, no de confianza.**
+
+### ✅ Las 10 celdas que sí se escribieron, por versión destino, con su suma
+
+`EUPL`→**`EUPL-1.2`** 5 · `AGPL`→**`AGPL-3.0`** 2 · `BSD`→**`BSD-3-Clause`** 2 · `Apache`→**`Apache-2.0`** 1
+= **10** ✅ *(obligación 118)*. Cada edición anclada con **conteo de coincidencias = 1** en su propia línea
+(obligación 113); **68 celdas se dejaron sin tocar antes que arriesgar una edición ciega**, y 68 de esas 68
+resultaron ser **falsos desnudos**.
+
+### 🔴 Obligación 120, nueva de esta pasada y medida ANTES de sellar
+
+De los **83** pares `(fichero, línea, familia, repo)` que la nominación 1 entregó, **sólo 11 anclaban hoy**:
+desfase **CONSTANTE de +38 en `agents/trending.md` y +28 en `repos/trending.md`** — **el tamaño del bloque que la
+propia pasada 100 antepuso a esos dos ficheros después de medirlos.**
+🔑 **Un número de línea publicado en un corpus que crece POR ARRIBA caduca en cuanto se escribe.** 🔴 **Y la
+trampa es que no se parece a un fallo: en 50 de los 83 la línea heredada apunta a una fila que nombra el repo
+correcto y ya trae versión, así que un corrector apresurado la daría por hecha.**
+
+
 ## 2026-12-29 — pasada 100: **57 de 60 bases con «familia desnuda» recuperan su VERSIÓN leyendo el fichero** — 15 resultan recíprocas fuertes, y la línea de título de una CC BY no dice «Creative Commons»
 
 **Plano:** la nominación 3 de la 99 — *devolver a las filas su versión*. **Filas NOMBRADAS, no narrativa.**
@@ -1478,7 +1530,7 @@ censo por nombre **no puede ver**, porque no llevan «datex» en el nombre:
 
 | Repositorio | Licencia (bytes) | `git log` | Nota |
 | --- | --- | --- | --- |
-| [`datex2-tools/datex2-xml2json`](https://github.com/datex2-tools/datex2-xml2json) | **EUPL**, 13.818 B / `15ccc20698d9` | 2026-03-09 → **2026-12-14** | ⚠️ **parece oficial y no lo es**: sus committers son `mfdz.de` y `binary-butterfly.de`, sociedad civil alemana. El nombre de la organización y la licencia europea **no** acreditan a nadie |
+| [`datex2-tools/datex2-xml2json`](https://github.com/datex2-tools/datex2-xml2json) | **EUPL-1.2**, 13.818 B / `15ccc20698d9` | 2026-03-09 → **2026-12-14** | ⚠️ **parece oficial y no lo es**: sus committers son `mfdz.de` y `binary-butterfly.de`, sociedad civil alemana. El nombre de la organización y la licencia europea **no** acreditan a nadie |
 | [`JannikHerter/openwebmap`](https://github.com/JannikHerter/openwebmap) | **AGPL-3.0**, 34.523 B / `0d96a4ff68ad` | 2026-11-19 → **2026-12-14**, **1.287 commits** | alternativa web a Google Maps sobre OSM **con tráfico en vivo de fuentes públicas**; el repo más rápido del plano |
 | [`CarregaErvilhas/nap-dashboard`](https://github.com/CarregaErvilhas/nap-dashboard) | NOASSERTION (insignia; **sin leer**) | 2026-08-16 → **2026-12-14**, 290 commits | análisis de la red portuguesa: NAP **MOBI.E** (DATEX II), tarifas y registro DGEG |
 | [`OpenChargingCloud/WWCP_DatexII`](https://github.com/OpenChargingCloud/WWCP_DatexII) | AGPL-3.0 (insignia) | 2025-02-19 → **2026-12-14**, 98 commits | puente entre protocolos de recarga y DATEX II v3 |
@@ -5110,7 +5162,7 @@ CC-BY-4.0 **no es licencia de software**: no está aprobada por la OSI, **no con
 |---|---|---|---|---|
 | [AdamLaurie/RFIDIOt](https://github.com/AdamLaurie/RFIDIOt) | **Sin fichero de licencia en todo el árbol**; GPL-2.0-or-later en cabeceras de 51/61 `.py`, **condicionada a uso no comercial** | **1.138★** | 2026-10-25 | El más estrellado del plano y el menos usable. Modo de fallo 17.º |
 | [decrazyo/fdxb](https://github.com/decrazyo/fdxb) | GPL-3.0, 35.149 B `3972dc9744f6` | 130★ | 2026-10-11 | **El único decodificador FDX-B mantenido en 2026** |
-| [s60sc/ESP32_RFID_Reader](https://github.com/s60sc/ESP32_RFID_Reader) | **AGPL-3.0**, 34.523 B `8486a10c4393` | 105★ | 2026-01-17 | AGPL en la capa de lectura: descarta SaaS |
+| [s60sc/ESP32_RFID_Reader](https://github.com/s60sc/ESP32_RFID_Reader) | **AGPL-3.0**, 34.523 B `8486a10c4393` | 105★ | 2026-01-17 | AGPL-3.0 en la capa de lectura: descarta SaaS |
 | [Minorplanets76/Open-Tag-Reader](https://github.com/Minorplanets76/Open-Tag-Reader) | GPL-3.0, 35.149 B `3972dc9744f6` — byte-idéntica a fdxb | 4★ | 2025-11-28 | Ancla de hash GPL-3.0 por duplicado independiente |
 | [reibuehl/AnimalRFIDTagReader](https://github.com/reibuehl/AnimalRFIDTagReader) | sin licencia | 15★ | 2021-02-21 | Lector ISO 11784/5; 5 años sin commits |
 | [ApertureLabsLtd/RFIDler](https://github.com/ApertureLabsLtd/RFIDler) | COPYING 776 B `bc0eeaa9b602` = **tabla de ruteo a 3 licencias**, una CC BY-NC-SA | 422 | 2024-09-22 | Modo de fallo 18.º |

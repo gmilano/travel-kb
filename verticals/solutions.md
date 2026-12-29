@@ -2988,7 +2988,7 @@ fiscalización— **no tocan el pase**, y el códec que sí lo toca es una bibli
 |---|---|---|---|
 | [Qloapps/QloApps](https://github.com/Qloapps/QloApps) | **OSL-3.0** (recíproca, **ni MIT ni Apache**) | ✅ `ls-remote` resuelve | PMS + motor de reserva hotelero. **No emite pases**: el enganche es el itinerario del huésped, no el embarque |
 | [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | **AGPL-3.0** | ✅ resuelve | PMS de hotel y alquiler corto. ⚠️ **AGPL: ofrecerlo como servicio obliga a devolver las modificaciones** |
-| [TelivityAI/haip](https://github.com/TelivityAI/haip) | **Apache-2.0**, 10.760 B — ⚠️ **sin apéndice** (`R61-5`) | ✅ resuelve | PMS autoalojado completo. El Apache de aquí **no mide 11.357 B**: otra instancia, no otra licencia |
+| [TelivityAI/haip](https://github.com/TelivityAI/haip) | **Apache-2.0**, 10.760 B — ⚠️ **sin apéndice** (`R61-5`) | ✅ resuelve | PMS autoalojado completo. El Apache-2.0 de aquí **no mide 11.357 B**: otra instancia, no otra licencia |
 | [MewsSystems/fiscalizations](https://github.com/MewsSystems/fiscalizations) | **MIT** | ✅ resuelve | Facturación fiscal hotelera. **Es cumplimiento real, no plataforma** |
 | [KDE/itinerary](https://github.com/KDE/itinerary) | badge `NOASSERTION`, **no leída por bytes** | ✅ resuelve | 🥇 **El consumidor vertical del plano**: gestiona itinerario *y* pases de embarque. Es el ejemplo de referencia de qué significa «leer el pase del usuario» en producto |
 | [minical/minical](https://github.com/minical/minical) | — | 🔴 **MUERTO** | **No usar.** Lo siguen listando varias guías de PMS open source |
@@ -4407,3 +4407,48 @@ ERP/CRM abierto y permisivo de referencia.** **Lo permisivo de la categoría es 
 copyleft; «AI-native CRM/ERP» MIT pero no vertical), y lo vertical es copyleft o cerrado.** **Se declara por
 cuarta vez porque la ausencia repetida y medida es un dato de arquitectura: en travel, el vertical se
 construye, no se adopta.**
+
+---
+
+## 🏭 Pasada 101 (2026-12-29) — **la consulta de plataformas devuelve el mismo inventario por QUINTA vez, y esta pasada deja de llamarlo «hueco» para llamarlo por su nombre: una DECISIÓN DE ARQUITECTURA**
+
+`open source platform travel ERP CRM MIT Apache` devolvió, por quinta pasada consecutiva, exactamente lo ya
+publicado: **iCaro** (GPLv2, SourceForge, no GitHub) · **Travilo** (licencia no declarada en la fuente) ·
+**TravelCRM** (Pyramid, licencia no declarada) · **PHPTRAVELS** (⚠️ **material de proveedor, producto
+comercial**) · **QloApps** (OSL-3.0, ya medido, 347 menciones aquí) · **ERPNext** (GPLv3) · **Twenty**
+(BSL-1.1, **que no es open source aprobada por la OSI**).
+
+### 📌 Lo único nuevo de la quinta repetición, y es una precisión que faltaba
+
+La fuente de esta pasada nombra **[`apache/ofbiz`](https://github.com/apache/ofbiz)** como *el* candidato
+Apache-2.0 de la categoría. **Ya está publicado en esta KB (18 menciones)** y no se le añade fila.
+🔑 **Pero sirve para cerrar la frase con precisión:** OFBiz es **Apache-2.0 y es un framework de ERP
+generalista**; no trae ni una entidad de viaje. **Adoptarlo para travel no es «partir de algo que ya opera una
+agencia»: es partir de un framework vacío con contabilidad.**
+
+**El patrón de cinco pasadas, dicho de una vez:**
+
+| capa | lo permisivo | lo vertical |
+|---|---|---|
+| ERP/CRM **generalista** | ✅ **Apache OFBiz** (Apache-2.0), «AI-native CRM» MIT | ❌ no sabe nada de viajes |
+| ERP/CRM **de viajes** | ❌ iCaro GPLv2 · QloApps OSL-3.0 · Travilo y TravelCRM sin declarar · PHPTRAVELS comercial | ✅ modela reservas, proveedores, documentación |
+
+🔴 **Quinta medición del mismo resultado: en travel, lo permisivo es generalista y lo vertical es copyleft o
+cerrado. No hay una celda llena en la diagonal.** 🔑 **Eso deja de ser un hueco de inventario y pasa a ser un
+dato de arquitectura con consecuencia presupuestaria: en este vertical el dominio SE CONSTRUYE. La pregunta de
+un engagement no es "¿qué adoptamos?" sino "¿sobre qué contabilidad lo montamos?"** — y la respuesta permisiva a
+*esa* pregunta sí existe, y es OFBiz.
+
+📌 **Y la precisión de licencia que esta KB ya pagó por aprender, aplicada aquí:** **OSL-3.0 (QloApps) obliga a
+liberar el SaaS** — el despliegue como servicio cuenta como distribución. **BSL-1.1 (Twenty) no es open source.**
+**GPLv2 (iCaro) y GPLv3 (ERPNext) son incompatibles entre sí.** **Ninguna de las cinco pasadas podía haber dicho
+esto sin leer las concesiones una por una, y es lo que vale de haberlas leído.**
+
+### 🔴 Hueco declarado de esta pasada, en su sitio
+
+**Travilo y TravelCRM siguen sin licencia declarada EN LA FUENTE, quinta pasada.** 🔴 **Se escribe «SIN
+DECLARACIÓN EN LA FUENTE CONSULTADA», no «sin licencia»**: no se ha probado el árbol de ninguno de los dos, y
+esta KB ya pagó por confundir *ausencia de fichero en las grafías probadas* con *ausencia de concesión*
+(`89-D9` de `retail`: `LICENCE` británico; `100-D1`: la CC BY cuyo título no dice «Creative Commons»).
+**Instrumento disponible y no corrido aquí por presupuesto: `compose/pasada101_lector_concesion.py`, 16 grafías
+× 2 ramas.** ⇒ **nominación para la 102.**

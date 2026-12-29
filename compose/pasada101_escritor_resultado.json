@@ -1,0 +1,570 @@
+{
+ "escritas": 10,
+ "detalle": [
+  {
+   "fichero": "agents/top.md",
+   "linea": 5618,
+   "de": "EUPL",
+   "a": "EUPL-1.2",
+   "repo": "datex2-tools/datex2-xml2json",
+   "coincidencias": 1
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1164,
+   "de": "EUPL",
+   "a": "EUPL-1.2",
+   "repo": "tmfg/digitraffic-road",
+   "coincidencias": 1
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5802,
+   "de": "EUPL",
+   "a": "EUPL-1.2",
+   "repo": "tmfg/digitraffic-road",
+   "coincidencias": 1
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2785,
+   "de": "AGPL",
+   "a": "AGPL-3.0",
+   "repo": "s60sc/ESP32_RFID_Reader",
+   "coincidencias": 1
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 220,
+   "de": "BSD",
+   "a": "BSD-3-Clause",
+   "repo": "digitalbazaar/jsonld.js",
+   "coincidencias": 1
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 5113,
+   "de": "AGPL",
+   "a": "AGPL-3.0",
+   "repo": "s60sc/ESP32_RFID_Reader",
+   "coincidencias": 1
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1481,
+   "de": "EUPL",
+   "a": "EUPL-1.2",
+   "repo": "datex2-tools/datex2-xml2json",
+   "coincidencias": 1
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2991,
+   "de": "Apache",
+   "a": "Apache-2.0",
+   "repo": "TelivityAI/haip",
+   "coincidencias": 1
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 14316,
+   "de": "EUPL",
+   "a": "EUPL-1.2",
+   "repo": "tmfg/digitraffic-road",
+   "coincidencias": 1
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 504,
+   "de": "BSD",
+   "a": "BSD-3-Clause",
+   "repo": "digitalbazaar/jsonld.js",
+   "coincidencias": 1
+  }
+ ],
+ "saltadas": [
+  [
+   "agents/top.md",
+   5616,
+   "Apache",
+   "juherr/datex4j",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/top.md",
+   5615,
+   "Apache",
+   "Graphmasters/nap-roadworks-viewer",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/top.md",
+   5193,
+   "Apache",
+   "billmallard/xplane-fpl-bridge",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/top.md",
+   5152,
+   "Apache",
+   "cluny85/bcbp-parser",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/top.md",
+   5150,
+   "MPL",
+   "BB-Computerteknikk-AS/BCBPSharp",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/top.md",
+   5148,
+   "Apache",
+   "ncredinburgh/iata-parser",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/top.md",
+   5146,
+   "MPL",
+   "invliD/BoardingPassKit",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/top.md",
+   5059,
+   "Apache",
+   "isdaniel/mcp_weather_server",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/top.md",
+   5005,
+   "GPL",
+   "Calyptra-Software/PappusTravelPlanner",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/top.md",
+   4998,
+   "Apache",
+   "cyanheads/openstreetmap-mcp-server",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/top.md",
+   4994,
+   "AGPL",
+   "liketrek/TREK",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/top.md",
+   2956,
+   "GPL",
+   "FrankNorton32/gratbox-api",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/top.md",
+   2391,
+   "Apache",
+   "Andrew-Kotlov/Pet-Travel",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/top.md",
+   2292,
+   "Apache",
+   "craveup-oss/opensource-loyalty",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/trending.md",
+   3932,
+   "Apache",
+   "Andrew-Kotlov/Pet-Travel",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/trending.md",
+   3928,
+   "Apache",
+   "Mrwwwwwwww/PetWaymark",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/trending.md",
+   3715,
+   "GPL",
+   "FrankNorton32/gratbox-api",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/trending.md",
+   3674,
+   "Apache",
+   "CDCgov/National-Vital-Statistics-Mortality-Data",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/trending.md",
+   3670,
+   "Apache",
+   "nightingaleproject/VRDR_javalib",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/trending.md",
+   3669,
+   "Apache",
+   "nightingaleproject/vital-records-dotnet",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/trending.md",
+   3668,
+   "Apache",
+   "nightingaleproject/Reference-NCHS-API",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/trending.md",
+   3667,
+   "Apache",
+   "nightingaleproject/canary",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/trending.md",
+   3666,
+   "Apache",
+   "nightingaleproject/vrdr-dotnet",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/trending.md",
+   3355,
+   "EUPL",
+   "gematik/api-ncpeh",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/trending.md",
+   3354,
+   "Apache",
+   "gematik/NCPeH-Simulation-API",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/trending.md",
+   1177,
+   "Apache",
+   "juherr/datex4j",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "agents/trending.md",
+   1176,
+   "Apache",
+   "Graphmasters/nap-roadworks-viewer",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   5804,
+   "Apache",
+   "tomtom-international/openlr",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   5516,
+   "AGPL",
+   "yenbuilds/flightfabric-desktop",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   5512,
+   "GPL",
+   "junzis/pyModeS",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   5274,
+   "MPL",
+   "idoco/gbfs-viewer",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   5273,
+   "GPL",
+   "hiskoh/GBFS-NOW",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   5272,
+   "Apache",
+   "sargunv/mobility-data-kt",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   5263,
+   "Apache",
+   "MobilityData/gbfs-validator-java",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   5262,
+   "Apache",
+   "MobilityData/gbfs-validator",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   5261,
+   "Apache",
+   "MobilityData/gbfs-json-schema",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   5224,
+   "GPL",
+   "albar965/navdatareader",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   5223,
+   "GPL",
+   "albar965/littlenavmap",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   5165,
+   "Apache",
+   "ncredinburgh/iata-parser",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   3337,
+   "Apache",
+   "nightingaleproject/Reference-NCHS-API",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   3336,
+   "Apache",
+   "nightingaleproject/vrdr-dotnet",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   2946,
+   "Apache",
+   "microsoft/playwright",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   2945,
+   "Apache",
+   "yamanalab/ec-darkpattern",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   2944,
+   "GPL",
+   "aruneshmathur/dark-patterns",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   2786,
+   "GPL",
+   "Minorplanets76/Open-Tag-Reader",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   2784,
+   "GPL",
+   "decrazyo/fdxb",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   2360,
+   "Apache",
+   "lambda-twelve/one-record",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   2267,
+   "Apache",
+   "TelivityAI/haip",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   2266,
+   "Apache",
+   "Kamra-PMS/kamra-pms",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   2263,
+   "GPL",
+   "ramonvanschaik/ssim",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   2262,
+   "GPL",
+   "rok/ssim",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/foundations.md",
+   2044,
+   "Apache",
+   "eclipse-tractusx/digital-product-pass",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/trending.md",
+   5759,
+   "Apache",
+   "eclipse-tractusx/digital-product-pass",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/trending.md",
+   5114,
+   "GPL",
+   "Minorplanets76/Open-Tag-Reader",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/trending.md",
+   5112,
+   "GPL",
+   "decrazyo/fdxb",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "repos/trending.md",
+   1482,
+   "AGPL",
+   "JannikHerter/openwebmap",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "verticals/solutions.md",
+   3359,
+   "Apache",
+   "tomtom-international/openlr",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "verticals/solutions.md",
+   3357,
+   "EUPL",
+   "tmfg/digitraffic-road",
+   "colision de anclaje: 2 coincidencias"
+  ],
+  [
+   "verticals/solutions.md",
+   3020,
+   "GPL",
+   "albar965/littlenavmap",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "verticals/solutions.md",
+   1349,
+   "Apache",
+   "craveup-oss/opensource-loyalty",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "intel/market.md",
+   5881,
+   "EUPL",
+   "gematik/api-ncpeh",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "intel/market.md",
+   5880,
+   "Apache",
+   "gematik/NCPeH-Simulation-API",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "intel/trends.md",
+   13988,
+   "EUPL",
+   "es-ine/mcp",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "compose/patterns.md",
+   9409,
+   "EUPL",
+   "es-ine/mcp",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "compose/patterns.md",
+   9407,
+   "EUPL",
+   "eurostat/eurostat-map",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "compose/patterns.md",
+   4973,
+   "Apache",
+   "nightingaleproject/vrdr-dotnet",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "compose/patterns.md",
+   3883,
+   "GPL",
+   "decrazyo/fdxb",
+   "colision de anclaje: 0 coincidencias"
+  ],
+  [
+   "compose/patterns.md",
+   3755,
+   "Apache",
+   "craveup-oss/opensource-loyalty",
+   "colision de anclaje: 0 coincidencias"
+  ]
+ ],
+ "por_version": {
+  "EUPL-1.2": 5,
+  "AGPL-3.0": 2,
+  "BSD-3-Clause": 2,
+  "Apache-2.0": 1
+ },
+ "p1c_inesperados": []
+}

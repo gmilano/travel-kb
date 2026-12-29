@@ -14,6 +14,57 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 101: **las 8 consultas obligadas devuelven CERO repos nuevos por primera vez en las dos mitades** — y un barrido de API con `pushed:>` devuelve 7 que 18 pasadas no vieron
+
+**Plano:** la nominación 1 de la 100 (escribir las celdas con su versión). **El plano se cayó solo** y lo que
+queda es el canal: ver `agents/top.md` §Pasada 101 y `repos/foundations.md` §Pasada 101.
+
+| medida | resultado | bar sellado | veredicto |
+|---|---|---|---|
+| `101-P3a` repos nuevos por las **4 regionales** | **0** | 0 | ✅ **ACIERTO** (18.ª consecutiva) |
+| `101-P3b` repos nuevos por las **4 globales** | **0** | ≥ 1 | 🔴 **REFUTADA** |
+| canal aparte (`gh api` + `pushed:>`), **no creditable** | **7 travel + 2 colisiones** | — | 🥇🥇 el hallazgo |
+
+### 🆕 Agentes nuevos, con la concesión **leída del fichero** (no del badge, no del campo de la API)
+
+| Agente | Repo | Licencia leída | Stars | Push | Región |
+|---|---|---|---|---|---|
+| MCP Flight Search | [`arjunprabhulal/mcp-flight-search`](https://github.com/arjunprabhulal/mcp-flight-search) | **MIT** `595edece46c6` | 45★ | 2026-11-19 | sin atribuir |
+| Gondola MCP | [`gondola-ai/gondola-mcp`](https://github.com/gondola-ai/gondola-mcp) | **MIT** `20d02f81fe4d` | 13★ | 2026-11-24 | sin atribuir |
+| SkyAccess MCP | [`sky-access/skyaccess-mcp`](https://github.com/sky-access/skyaccess-mcp) | **MIT** `20068ccc3f0b` | 8★ | **2026-12-28** | sin atribuir |
+| Travel Agent (Amap) | [`yichunfu5-prog/travel-agent`](https://github.com/yichunfu5-prog/travel-agent) | ⛔ **SIN CONCESIÓN LEGIBLE EN 16 SONDAS** | **113★** | 2026-10-21 | **APAC** |
+| Triply | [`0chu0/Triply-travel-planner`](https://github.com/0chu0/Triply-travel-planner) | ⛔ **SIN CONCESIÓN LEGIBLE EN 16 SONDAS** | 23★ | 2026-12-12 | **APAC** |
+| NavigoAI (voz) | [`Ashwinikumar1/NavigoAI_Voice_Agent_ADk`](https://github.com/Ashwinikumar1/NavigoAI_Voice_Agent_ADk) | ⛔ **SIN CONCESIÓN LEGIBLE EN 16 SONDAS** | 21★ | 2026-12-05 | sin atribuir |
+| SnappTrip MCP | [`sepehr071/snapptrip-mcp`](https://github.com/sepehr071/snapptrip-mcp) | ⛔ **PolyForm Noncommercial 1.0.0** `97432b428378` | 9★ | 2026-12-14 | **EMEA** (Irán) |
+
+🔴 **Los tres ⛔ sin concesión son los tres con README asiático; los tres MIT no declaran origen.** ⚠️ Con
+**n = 9** es una coincidencia ANOTADA, no una tasa.
+
+### ⚠️ Las dos que NO son travel y no se escriben como si lo fueran
+
+[`glslang/windbg-mcp`](https://github.com/glslang/windbg-mcp) (27★, **MIT** leído) es depuración de WinDbg y
+[`GasYt/GasChronoDAG`](https://github.com/GasYt/GasChronoDAG) (22★, **Apache-2.0** leído) es un hipervisor.
+Las dos entraron por ***«Time Travel Debugging»*** / ***«time-travel hypervisor»***.
+🔑 **`travel` colisiona con `time travel`: no es una palabra suelta, es un oficio entero.**
+
+### 🆕 Serie de ruido `#41` — **séptima medición de la ley del acrónimo, y esta vez la aguja corta se ensució con un SUBSTRING dentro de un nombre propio**
+
+Id derivado **en código**: el campo de flota dice `travel: 23`, el máximo leído en los ficheros es **#40**,
+se publica desde **max(23, 40) + 1 = #41**. 🔴 **Decimotercera pasada en que el campo miente, y las 13 POR
+DEBAJO** (17 ids esta vez).
+
+| aguja | forma | `total_count` | FUERTES en 30 | limpieza |
+|---|---|---|---|---|
+| `license-expression` | nombre propio largo y compuesto | 112 | **0** | ✅ **limpio** |
+| `cell` | palabra común corta | 172.264 | **1** | 🔴 **sucio** |
+
+🔑 **El único FUERTE es [`trailblazer/cells`](https://github.com/trailblazer/cells), «View components for Ruby and
+Rails» — y entra porque `rail` ⊂ `t·RAIL·blazer`.** 🔴 **La regla de pertenencia por SUBCADENA sobre el slug
+(`96-D5`) no distingue un modo de transporte de las sílabas centrales de un nombre propio inglés.** Séptima
+medición consecutiva de la ley: **cuanto más corto el acrónimo, más sucio el canal** — y esta vez el ruido
+enseñó *dónde* se ensucia.
+
+
 ## 2026-12-29 — pasada 100: **las 30 huellas reproducen 30 de 30 y `rstrip()` rompe 27** — el mecanismo es el salto de línea final, no una rareza del `riege`, y la refutación de la pasada depende de la UNIDAD de conteo
 
 **Plano:** la nominación 1 de la 99 (re-comprobar las huellas con el método de la 98). **Denominador corregido
@@ -1161,7 +1212,7 @@ misma región:
 | Repositorio OFICIAL | Agencia | Licencia por bytes | `git log` | Estado |
 | --- | --- | --- | --- | --- |
 | [`vegvesen/datex-client`](https://github.com/vegvesen/datex-client) | **Statens vegvesen** (Noruega) | MIT, 1.073 B / `423a697fe094` | 2019-10-29 → 2021-08-19 | 🔴 **muerto**, 18 commits, 2★ |
-| [`tmfg/digitraffic-road`](https://github.com/tmfg/digitraffic-road) | **Fintraffic** (Finlandia) | EUPL, 13.827 B / `6fc9e709ccbf` | 2016-01-25 → **2026-12-11** | 🥇 **vivo**, **5.083 commits** |
+| [`tmfg/digitraffic-road`](https://github.com/tmfg/digitraffic-road) | **Fintraffic** (Finlandia) | EUPL-1.2, 13.827 B / `6fc9e709ccbf` | 2016-01-25 → **2026-12-11** | 🥇 **vivo**, **5.083 commits** |
 
 🥇🥇 **La firma de agencia no predice nada. Lo que predice es si el repositorio SOSTIENE CARGA para quien lo
 publica.** El de Noruega era una biblioteca de conveniencia; el de Finlandia **es el servicio nacional de dato
