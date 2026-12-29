@@ -1,0 +1,625 @@
+{
+ "CERO_RED": true,
+ "fecha_de_la_117_y_la_118": "ambas 2026-12-29: la 119 COMPARTE FECHA con la 118 y se dice",
+ "slugs_distintos": 1979,
+ "slugs_distintos_minuscula": 1974,
+ "difieren_solo_en_caja": 5,
+ "filas_de_tabla_que_citan_slug": 4214,
+ "por_fichero": {
+  "agents/top.md": 968,
+  "agents/trending.md": 468,
+  "repos/foundations.md": 1032,
+  "repos/trending.md": 636,
+  "verticals/solutions.md": 328,
+  "intel/market.md": 286,
+  "intel/trends.md": 176,
+  "compose/patterns.md": 463
+ },
+ "lineas_por_fichero": {
+  "agents/top.md": 8225,
+  "agents/trending.md": 6665,
+  "repos/foundations.md": 8490,
+  "repos/trending.md": 7636,
+  "verticals/solutions.md": 5013,
+  "intel/market.md": 25700,
+  "intel/trends.md": 24894,
+  "compose/patterns.md": 14539
+ },
+ "patron_maximo": 215,
+ "patron_siguiente": 216,
+ "patrones_distintos": 200,
+ "control_patron_positivo_espera_[215,143]": [
+  "215",
+  "143"
+ ],
+ "control_patron_negativo_espera_vacio": [],
+ "obligacion_maxima": 143,
+ "obligacion_siguiente": 144,
+ "SERIE_DE_RUIDO": {
+  "operador": "Serie de ruido\\s+#(\\d+) -- ANCLADO EN LA ETIQUETA (obligacion 143)",
+  "control_positivo_espera_58": [
+   "58"
+  ],
+  "control_negativo_espera_vacio": [],
+  "lecturas_etiquetadas": 44,
+  "maximo_etiquetado": 58,
+  "serie": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   29,
+   30,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58
+  ],
+  "huecos": [
+   25,
+   26,
+   27,
+   28,
+   31
+  ],
+  "campo_flota_travel": 23,
+  "ids_por_encima_del_campo_de_flota": 35,
+  "ID_DE_ESTA_PASADA": 59,
+  "regla": "max(campo_flota, maximo ETIQUETADO leido en los ficheros) + 1",
+  "apariciones_previas_del_id_debe_ser_0": 0,
+  "operador_de_MARCA_maximo": 1902,
+  "CARDINAL_DEL_EXCEDENTE_DE_LA_MARCA": 195
+ },
+ "MARKET": {
+  "PUNTERO_PUBLICADO_POR_LA_118": {
+   "North America": 562,
+   "EMEA": 4515,
+   "APAC": 9412,
+   "LATAM": 13806,
+   "Posicionamiento Globant": 18666
+  },
+  "PUNTERO_EN_HEAD": {
+   "North America": 562,
+   "EMEA": 4515,
+   "APAC": 9412,
+   "LATAM": 13806,
+   "Posicionamiento Globant": 18666
+  },
+  "PUNTERO_EN_EL_CLON": {
+   "North America": 562,
+   "EMEA": 4515,
+   "APAC": 9412,
+   "LATAM": 13806,
+   "Posicionamiento Globant": 18666
+  },
+  "desfase_118_vs_HEAD": {
+   "North America": 0,
+   "EMEA": 0,
+   "APAC": 0,
+   "LATAM": 0,
+   "Posicionamiento Globant": 0
+  },
+  "control_116_D9_subcadena_###_EMEA": 21,
+  "cabeceras_###_EMEA_ancladas_a_linea": 1
+ },
+ "NOMINACION_3_censo_de_ausencias": {
+  "denominador_del_censo": 65,
+  "recuperaron_en_la_117": 9,
+  "slugs_que_recuperaron_en_la_117": [
+   "MobilityData/gbfs",
+   "Y-66/Traveler",
+   "amith-vp/indian-railway-mcp",
+   "bgyuds72/haji-umroh",
+   "contextsprite/plugin-transitous",
+   "iUltimateLP/ArduinoIBIS",
+   "llathrop/Dive_Service_Management",
+   "mgoberfield/GIFTs",
+   "michaelpersonal/trip-optimizer"
+  ],
+  "A_RESONDEAR": 56,
+  "sin_ningun_fichero_en_62_rutas": 61,
+  "colisiones_de_nombre_de_repo_dentro_del_censo": {},
+  "primeros_10_a_resondear": [
+   "0chu0/Triply-travel-planner",
+   "1012ayush/hospitality-cms",
+   "Ashwinikumar1/NavigoAI_Voice_Agent_ADk",
+   "BISONNL/NeTEx-NL",
+   "Benjamin-de-Pourquery/glint-host-registry",
+   "CatoLynx/pyIBISv2",
+   "Jens-Horstmann/Buhlmann-ZHL-16",
+   "Kinglong84/TachoVision-Pro",
+   "KoDesigns/open-apis",
+   "LAX0509/prospeccion-datos-abiertos"
+  ]
+ },
+ "NOMINACION_6_estrato_wallet_MEDIDO": {
+  "control_positivo": true,
+  "control_negativo_espera_False": false,
+  "filas_de_tabla_que_dicen_wallet": 57,
+  "slugs_distintos_en_esas_filas": 20,
+  "slugs": [
+   "EWC-consortium/eudi-wallet-rfcs",
+   "SeineEloquenz/fosswallet",
+   "a-sit-plus/wallet-relying-party",
+   "alvinbaena/passkit",
+   "eu-digital-identity-wallet/av-app-android-wallet-ui",
+   "eu-digital-identity-wallet/eudi-app-android-wallet-ui",
+   "eu-digital-identity-wallet/eudi-app-ios-wallet-ui",
+   "eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework",
+   "eu-digital-identity-wallet/eudi-lib-android-wallet-core",
+   "eu-digital-identity-wallet/eudi-lib-ios-wallet-kit",
+   "eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt",
+   "eu-digital-identity-wallet/eudi-srv-pid-issuer",
+   "eu-digital-identity-wallet/eudi-srv-verifier-endpoint",
+   "eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py",
+   "google-wallet/identity-reference-implementation",
+   "italia/iam-proxy-italia-wallet-instance-demo",
+   "oscartrevio/passlet",
+   "procivis/one-core",
+   "tschoffelen/php-pkpass",
+   "tutu-wallet/passes-android"
+  ],
+  "detalle": [
+   {
+    "fichero": "agents/top.md",
+    "linea": 1265,
+    "slugs": []
+   },
+   {
+    "fichero": "agents/top.md",
+    "linea": 6059,
+    "slugs": [
+     "eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py"
+    ]
+   },
+   {
+    "fichero": "agents/top.md",
+    "linea": 6062,
+    "slugs": [
+     "a-sit-plus/wallet-relying-party"
+    ]
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 58,
+    "slugs": [
+     "eu-digital-identity-wallet/eudi-srv-verifier-endpoint"
+    ]
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 59,
+    "slugs": [
+     "eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt"
+    ]
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 6188,
+    "slugs": [
+     "eu-digital-identity-wallet/eudi-srv-verifier-endpoint"
+    ]
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 6189,
+    "slugs": [
+     "eu-digital-identity-wallet/eudi-lib-android-wallet-core"
+    ]
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 6190,
+    "slugs": [
+     "EWC-consortium/eudi-wallet-rfcs"
+    ]
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 6192,
+    "slugs": [
+     "eu-digital-identity-wallet/eudi-app-android-wallet-ui"
+    ]
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 6241,
+    "slugs": [
+     "eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py"
+    ]
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 6251,
+    "slugs": [
+     "a-sit-plus/wallet-relying-party"
+    ]
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 6252,
+    "slugs": [
+     "eu-digital-identity-wallet/eudi-srv-verifier-endpoint"
+    ]
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 6286,
+    "slugs": []
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 6331,
+    "slugs": [
+     "eu-digital-identity-wallet/eudi-srv-verifier-endpoint"
+    ]
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 6336,
+    "slugs": [
+     "google-wallet/identity-reference-implementation"
+    ]
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 6337,
+    "slugs": [
+     "a-sit-plus/wallet-relying-party"
+    ]
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 6339,
+    "slugs": [
+     "italia/iam-proxy-italia-wallet-instance-demo"
+    ]
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 6342,
+    "slugs": [
+     "eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py"
+    ]
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 7915,
+    "slugs": [
+     "eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework"
+    ]
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 8135,
+    "slugs": [
+     "tschoffelen/php-pkpass"
+    ]
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 8136,
+    "slugs": [
+     "tutu-wallet/passes-android"
+    ]
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 8137,
+    "slugs": [
+     "alvinbaena/passkit"
+    ]
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 8142,
+    "slugs": [
+     "oscartrevio/passlet"
+    ]
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 8265,
+    "slugs": []
+   },
+   {
+    "fichero": "repos/trending.md",
+    "linea": 1965,
+    "slugs": [
+     "italia/iam-proxy-italia-wallet-instance-demo"
+    ]
+   },
+   {
+    "fichero": "repos/trending.md",
+    "linea": 1967,
+    "slugs": [
+     "eu-digital-identity-wallet/eudi-srv-verifier-endpoint"
+    ]
+   },
+   {
+    "fichero": "repos/trending.md",
+    "linea": 1973,
+    "slugs": [
+     "a-sit-plus/wallet-relying-party"
+    ]
+   },
+   {
+    "fichero": "repos/trending.md",
+    "linea": 7545,
+    "slugs": []
+   },
+   {
+    "fichero": "repos/trending.md",
+    "linea": 7559,
+    "slugs": [
+     "eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework"
+    ]
+   },
+   {
+    "fichero": "repos/trending.md",
+    "linea": 7560,
+    "slugs": [
+     "eu-digital-identity-wallet/av-app-android-wallet-ui",
+     "eu-digital-identity-wallet/eudi-app-android-wallet-ui",
+     "eu-digital-identity-wallet/eudi-app-ios-wallet-ui"
+    ]
+   },
+   {
+    "fichero": "repos/trending.md",
+    "linea": 7561,
+    "slugs": [
+     "eu-digital-identity-wallet/eudi-lib-android-wallet-core",
+     "eu-digital-identity-wallet/eudi-lib-ios-wallet-kit",
+     "eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt",
+     "eu-digital-identity-wallet/eudi-srv-pid-issuer",
+     "eu-digital-identity-wallet/eudi-srv-verifier-endpoint"
+    ]
+   },
+   {
+    "fichero": "verticals/solutions.md",
+    "linea": 27,
+    "slugs": []
+   },
+   {
+    "fichero": "verticals/solutions.md",
+    "linea": 956,
+    "slugs": [
+     "procivis/one-core"
+    ]
+   },
+   {
+    "fichero": "verticals/solutions.md",
+    "linea": 957,
+    "slugs": []
+   },
+   {
+    "fichero": "verticals/solutions.md",
+    "linea": 3575,
+    "slugs": [
+     "eu-digital-identity-wallet/eudi-srv-verifier-endpoint"
+    ]
+   },
+   {
+    "fichero": "verticals/solutions.md",
+    "linea": 3577,
+    "slugs": [
+     "eu-digital-identity-wallet/eudi-app-android-wallet-ui"
+    ]
+   },
+   {
+    "fichero": "verticals/solutions.md",
+    "linea": 3618,
+    "slugs": [
+     "eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py"
+    ]
+   },
+   {
+    "fichero": "verticals/solutions.md",
+    "linea": 3620,
+    "slugs": [
+     "a-sit-plus/wallet-relying-party"
+    ]
+   },
+   {
+    "fichero": "verticals/solutions.md",
+    "linea": 3658,
+    "slugs": [
+     "italia/iam-proxy-italia-wallet-instance-demo"
+    ]
+   },
+   {
+    "fichero": "verticals/solutions.md",
+    "linea": 4786,
+    "slugs": [
+     "SeineEloquenz/fosswallet"
+    ]
+   },
+   {
+    "fichero": "verticals/solutions.md",
+    "linea": 4788,
+    "slugs": [
+     "tutu-wallet/passes-android"
+    ]
+   },
+   {
+    "fichero": "intel/trends.md",
+    "linea": 16023,
+    "slugs": []
+   },
+   {
+    "fichero": "intel/trends.md",
+    "linea": 16102,
+    "slugs": []
+   },
+   {
+    "fichero": "intel/trends.md",
+    "linea": 16258,
+    "slugs": []
+   },
+   {
+    "fichero": "intel/trends.md",
+    "linea": 16292,
+    "slugs": []
+   },
+   {
+    "fichero": "intel/trends.md",
+    "linea": 23635,
+    "slugs": []
+   },
+   {
+    "fichero": "intel/trends.md",
+    "linea": 24034,
+    "slugs": []
+   },
+   {
+    "fichero": "compose/patterns.md",
+    "linea": 265,
+    "slugs": []
+   },
+   {
+    "fichero": "compose/patterns.md",
+    "linea": 266,
+    "slugs": []
+   },
+   {
+    "fichero": "compose/patterns.md",
+    "linea": 685,
+    "slugs": []
+   },
+   {
+    "fichero": "compose/patterns.md",
+    "linea": 10060,
+    "slugs": [
+     "eu-digital-identity-wallet/eudi-srv-verifier-endpoint"
+    ]
+   },
+   {
+    "fichero": "compose/patterns.md",
+    "linea": 10062,
+    "slugs": [
+     "EWC-consortium/eudi-wallet-rfcs"
+    ]
+   },
+   {
+    "fichero": "compose/patterns.md",
+    "linea": 10063,
+    "slugs": [
+     "eu-digital-identity-wallet/eudi-app-android-wallet-ui"
+    ]
+   },
+   {
+    "fichero": "compose/patterns.md",
+    "linea": 10318,
+    "slugs": []
+   },
+   {
+    "fichero": "compose/patterns.md",
+    "linea": 10319,
+    "slugs": []
+   },
+   {
+    "fichero": "compose/patterns.md",
+    "linea": 13400,
+    "slugs": []
+   },
+   {
+    "fichero": "compose/patterns.md",
+    "linea": 13696,
+    "slugs": []
+   }
+  ]
+ },
+ "NOMINACION_4_lista_cerrada_contra_lo_que_ya_la_rompio": {
+  "117-D4 licencia a medida": null,
+  "118-D4 CC0": null,
+  "control + MIT real": "MIT",
+  "control - transmit": null
+ },
+ "huella_previa_de_los_objetivos": {
+  "TelivityAI/otaip": {
+   "agents/top.md": 20,
+   "agents/trending.md": 16,
+   "repos/foundations.md": 5,
+   "repos/trending.md": 3,
+   "verticals/solutions.md": 9,
+   "intel/market.md": 4,
+   "intel/trends.md": 12,
+   "compose/patterns.md": 6
+  },
+  "yealexchen/flyai": {
+   "agents/top.md": 45,
+   "agents/trending.md": 24,
+   "repos/foundations.md": 13,
+   "repos/trending.md": 12,
+   "intel/market.md": 22,
+   "intel/trends.md": 28,
+   "compose/patterns.md": 5
+  },
+  "alibaba-flyai/flyai-skill": {
+   "agents/top.md": 37,
+   "agents/trending.md": 20,
+   "repos/foundations.md": 5,
+   "repos/trending.md": 4,
+   "verticals/solutions.md": 6,
+   "intel/market.md": 40,
+   "intel/trends.md": 15,
+   "compose/patterns.md": 6
+  },
+  "Ospivia": {
+   "agents/top.md": 1,
+   "agents/trending.md": 1,
+   "repos/foundations.md": 1,
+   "repos/trending.md": 3,
+   "verticals/solutions.md": 1,
+   "intel/market.md": 2,
+   "intel/trends.md": 2,
+   "compose/patterns.md": 2
+  },
+  "danatoku/travelcrm-suite": {
+   "agents/trending.md": 2,
+   "repos/foundations.md": 2,
+   "repos/trending.md": 2,
+   "verticals/solutions.md": 4,
+   "intel/trends.md": 1,
+   "compose/patterns.md": 1
+  }
+ },
+ "lineas_de_prepend_MEDIDAS": {
+  "agents/trending.md": 17,
+  "repos/trending.md": 16
+ }
+}
