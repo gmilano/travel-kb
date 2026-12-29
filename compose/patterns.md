@@ -12530,3 +12530,170 @@ concesión elegida por el autor.** ⇒ **de 20 repos, los que ganan una concesi�
 📌 **Honestidad del bar:** `103-P4a` se selló en **≥ 0,20** y midió **0,20 exacto**. **Una fila menos y queda
 REFUTADA.** **Se puntúa ACIERTO porque es lo sellado, pero un acierto en el filo no es una medición robusta, y
 la lectura que hay que llevarse es la del desglose, no la del veredicto.**
+
+## Patrón 148 — **«Una concesión se verifica por su PÁRRAFO OPERATIVO, no por su título»**: cómo no embarcar un repositorio que no concede nada
+
+**Problema medido (pasada 104).** `salaamalykum/Chinese-Muslim-Travel` publica `main/LICENSE` de **45 bytes**:
+
+```
+MIT License
+
+Copyright (c) 2026 Salaamalykum
+```
+
+**El párrafo que concede no está.** Sin *«Permission is hereby granted, free of charge, to any person obtaining
+a copy…»* no hay permiso de uso, copia, modificación ni redistribución: **el repositorio está de facto en
+"todos los derechos reservados" con un título de MIT encima.** Y **todos** los instrumentos de esta KB lo leen
+`MIT`, porque `FAMILIAS` casa `\bMIT License\b`, que es **el título**.
+
+**Receta.** Dos comprobaciones, en este orden, sobre el texto ya descargado:
+
+```python
+OPERATIVO = {
+ "MIT":          r'Permission is hereby granted, free of charge',
+ "Apache-2.0":   r'Licensed under the Apache License|TERMS AND CONDITIONS FOR USE',
+ "BSD-3-Clause": r'Redistribution and use in source and binary forms',
+ "BSD-2-Clause": r'Redistribution and use in source and binary forms',
+ "ISC":          r'Permission to use, copy, modify',
+}
+def concede_de_verdad(familia, texto):
+    rx = OPERATIVO.get(familia)
+    if rx is None: return None                 # familia sin parrafo operativo conocido
+    return bool(re.search(rx, texto, re.I | re.S))
+```
+
+1. **Párrafo operativo presente** → es una concesión.
+2. **Guardia de tamaño, barata y sorprendentemente nítida**: en el corpus medido, las que **sí** conceden miden
+   **1.062–11.357 B**; la vacía, **45 B**. **Cualquier fichero de familia permisiva por debajo de ~900 B se
+   audita a mano.**
+
+**Alcance medido:** **1 de 23 = 4,3 %** de las concesiones permisivas del estrato de datos.
+🔴 **Y la asimetría que lo hace importante:** `retail` midió esta misma firma en su pasada 89 (ficheros de
+PARÁMETROS de plantilla de GitHub, 43–64 B) **pero allí caían en el residuo `UNKNOWN`. Aquí cae en PERMISIVA
+VERIFICADA.** **Un falso `UNKNOWN` hace DESCARTAR algo usable; un falso `MIT` hace EMBARCAR algo sin permiso.**
+**El segundo error es el que llega al cliente.**
+
+## Patrón 149 — **«El lector necesita la familia NO COMERCIAL, y es la séptima»**: cómo se lee una licencia que dice que no
+
+**Problema medido (pasada 104).** `cgarza880615/erp-agencia-viajes` —el único ERP/CRM de agencia de viajes con
+asistente IA integrado que seis pasadas de consulta vertical han encontrado— publica **PolyForm Noncommercial
+License 1.0.0**, que **prohíbe el uso comercial**. Los tres canales de esta KB fallan:
+
+| canal | respuesta | qué es |
+|---|---|---|
+| campo `license` de la API | `NOASSERTION` | «no lo he resuelto» |
+| lector de 18 grafías × 2 ramas | `SIN FAMILIA RECONOCIDA` | encontró el fichero, no supo leerlo |
+| los bytes | **PolyForm Noncommercial 1.0.0** | 🔴 **no comercial** |
+
+**Las tres respuestas son compatibles con «probablemente se puede usar». La verdad es «no se puede».**
+
+**Receta.** Añadir al lector, **antes** de las familias permisivas, la clase que NIEGA:
+
+```python
+NO_COMERCIAL = [
+ ("PolyForm-Noncommercial", r'PolyForm Noncommercial License'),
+ ("PolyForm-Small-Business", r'PolyForm Small Business License'),
+ ("CC-BY-NC",   r'Attribution-NonCommercial|CC BY-NC'),
+ ("BUSL-1.1",   r'Business Source License'),
+ ("Elastic-2.0", r'Elastic License 2\.0'),
+ ("SSPL",       r'Server Side Public License'),
+ ("Commons-Clause", r'Commons Clause'),
+]
+FAMILIAS = NO_COMERCIAL + FAMILIAS_DE_DATOS + FAMILIAS_PERMISIVAS
+```
+
+🔴 **Y el detalle de implementación que lo rompió aquí:** el fichero abre con `Required Notice: Copyright …`
+**antes** del título, de modo que un regex anclado al principio no lo alcanza. **El barrido debe ser sobre todo
+el cuerpo, no sobre su cabecera.**
+🔑 **Regla general: un lector que sólo conoce familias permisivas no mide licencias, mide su propio
+vocabulario** — y su silencio se parece exactamente a «no hay licencia».
+
+## Patrón 150 — **«Una licencia de CONTENIDO sobre código de agente»**: por qué CC-BY no es MIT en una *skill*
+
+**Problema medido (pasada 104).** `apljacob/travel-agent` (18★, planificador de 7 fases para Claude Code)
+declara **CC-BY** en un `LICENSE` de **1.607 B**; el campo de la API dice `NOASSERTION`.
+
+**Por qué importa y no es pedantería.** Creative Commons **desaconseja expresamente** su propia familia para
+software: no regula **patentes**, no trata la **entrega de código fuente** y no contiene el **descargo de
+garantía y la limitación de responsabilidad** en los términos que una licencia de software necesita.
+⇒ **Para un entregable de estudio, una *skill* bajo CC-BY NO es equivalente a una bajo MIT, aunque las dos se
+describan como "permisivas".**
+
+**Por qué aparece ahora y no antes.** El estrato nuevo —*agent skill*— **es mitad prompt y mitad programa**. Un
+autor que piensa que está publicando *instrucciones* alcanza la licencia de contenido; uno que piensa que
+publica *software* alcanza MIT. **La licencia revela qué creía estar escribiendo el autor.**
+
+**Receta.** En la tabla de agentes, **tres columnas y no una**: familia leída, **si es licencia de SOFTWARE o
+de CONTENIDO**, y el veredicto de uso. En el barrido, marcar `CC-*` sobre un repositorio cuyo artefacto
+principal es ejecutable como **revisión obligatoria**, nunca como permisiva automática.
+
+## Patrón 151 — **«Un canal ordenado por estrellas no ve un inventario de mediana 17»**: cómo se busca inventario institucional
+
+**Problema medido (pasada 104).** La 103 explicó el cero de EMEA con *«el inventario es institucional»*.
+Se midió: **`104-P3a` REFUTADA** (owners institucionales **12/85 = 0,1412** en la variante por subcadena,
+**19/85 = 0,2235** en la variante tokenizada; bar ≥ 0,50). **Pero `104-P3b` ACIERTO: la mediana de estrellas de
+ese subconjunto es 17,0.**
+
+🔑 **La hipótesis era falsa y el mecanismo cierto, y son cosas distintas.** Las consultas regionales obligadas
+emiten `sort=stars&order=desc` y leen **30 por página**: **un inventario de mediana 17★ no aparece en la
+primera página de nada, sea quien sea su dueño.** **No es que el canal no llegue; llega ORDENADO POR LO QUE ESE
+INVENTARIO NO TIENE.**
+
+**Receta — tres ejes, ninguno de ellos "más palabras de dominio":**
+
+1. **Ordenar por otra cosa**: `sort=updated`, o `pushed:>` sin `sort` (lo que la 101 ya midió que funciona).
+2. **Buscar por el NOMBRE DE LA NORMA, no por la región**: la sonda `NeTEx` devolvió `total_count` **883** con
+   **19 de 30 YA en esta KB** y mediana **35★**. **El vocabulario institucional es la aguja; "EMEA" no lo es.**
+   Para este vertical: `NeTEx`, `Transmodel`, `SIRI`, `DATEX II`, `NAPTAN`, `GTFS`, `NDC`, `EPIP`.
+3. **Cambiar de ESTRATO**: la consulta de DATO trajo inventario de EMEA (árabe, turco) que **tres idiomas** de
+   consulta de CÓDIGO no trajeron.
+
+🔴 **Y la trampa del propio detector, medida dos veces en direcciones opuestas:** casar el marcador por
+**subcadena sobre el owner** metió `TuDelft-CNS-ATM` (`ns-` dentro de `cns-atm`) y `moryakovdv` (`vdv` dentro
+del nombre de **una persona**); **tokenizar por CamelCase para arreglarlo expulsó a `TuDelft`, que SÍ es una
+universidad**, porque `TuDelft` se parte en `tu` + `delft`. 🔑 **Toda normalización que arregla un falso
+positivo crea un falso negativo en el otro extremo: publíquense LAS DOS VARIANTES y su diferencia**, que es lo
+que permite ver que el veredicto (0,14 y 0,22, ambos muy por debajo de 0,50) **no depende del arreglo.**
+
+## Patrón 152 — **La receta de APAC, con las piezas que la 103 y la 104 midieron**: del itinerario al inventario con permiso verificado
+
+**Lo que esta KB no podía escribir hace dos pasadas y ahora sí.** Todas las licencias de abajo están **leídas
+del fichero**, con tamaño y huella publicados en `agents/top.md` y `repos/foundations.md` de esta fecha.
+
+```
+[Petición en lenguaje natural]
+        ↓
+[Skill de planificación]      huanyuzhilv/skills-travel-planner   (MIT, 1.068 B)
+        │                     → emite tripData.json  ← EL CONTRATO QUE LO HACE COMPONIBLE
+        ↓
+[Validación con DATO REAL]    tanweiping1012-source/travel-planner (MIT, 1.088 B)
+        │                     → ruta verificada en Amap (高德) + billete disponible en 12306
+        │                     → chequeo determinista de factibilidad
+        ↓
+[Inventario hotelero]         WinWin-travel/MCP-server             (MIT, 1.070 B)
+        │                     → servidor MCP, 3 M+ hoteles
+        ↓
+[Precio y vigilancia]         dengmeiluan/ticket-monitoring        (Apache-2.0, 11.357 B)
+        │                     → alerta escalada en 4 niveles
+        ↓
+[Entregable]                  Aprillllllw/paper-roadbook           (MIT, 1.084 B)
+                              → mapa-diorama 3D  |  o HTML/PDF desde tripData.json
+[Evaluación]                  robotumbel/IndoHotelABSA             (MIT, 1.290 B)
+                              → ABSA hotelero indonesio, para medir la capa de reseña
+```
+
+**Cómo se enchufa, concretamente.** `skills-travel-planner` es el único de la cadena que **emite un artefacto
+intermedio con nombre** (`tripData.json`): **ése es el punto de corte.** Se genera el plan con él, se pasa el
+JSON a `travel-planner` para que **sustituya cada tramo por uno verificado** contra Amap y 12306 —aquí es donde
+el patrón deja de ser «el LLM inventa el itinerario»—, y el resultado se renderiza con `paper-roadbook` o con
+el propio exportador HTML/PDF. `WinWin-travel/MCP-server` se monta como **servidor MCP** y lo consume el agente
+directamente, sin pasar por el JSON.
+
+🔴 **Las dos piezas que NO entran en la receta, y por qué:** `esakrissa/hotels_mcp_server` (32★, el servidor MCP
+con más estrellas del barrido) **no tiene concesión legible en 36 sondas** —sin permiso no se embarca—, y
+`1sdv/TripStar` (2.669★, el hallazgo más grande de la 103) es **GPL-2.0**, copyleft fuerte: **referencia de
+arquitectura, no base a forkear en un entregable cerrado.**
+🔑 **La receta es íntegramente APAC y ésa es su lección: la capa de agente de viaje con integración de servicio
+real está escrita contra Amap, 12306, Ctrip, Fliggy y Meituan. Para un engagement en la región no hay que
+construirla; hay que elegir entre piezas existentes y verificar su licencia una por una** —que es exactamente
+lo que las 20 pasadas que declararon APAC "hueco" impedían hacer.

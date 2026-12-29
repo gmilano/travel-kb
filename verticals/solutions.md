@@ -4524,3 +4524,36 @@ vertical es GPL (iCaro, ERPNext) o no declara (Travilo, TravelCRM, PHPTravels co
 ⇒ **La recomendación defendible para un engagement no cambia: localizar `QloApps` u `Odoo`, o partir de
 `OFBiz` si el requisito es permisivo de verdad.** 🔴 **Y se cierra la nominación 4 como «no ejecutable por este
 canal», no como «sin licencia»** (obligación 82: *no existe o no es alcanzable*).
+
+## 🏭 Pasada 104 (2026-12-29) — 🥇🥇 **el único ERP/CRM de viaje nuevo en seis pasadas es NO COMERCIAL, y los tres canales de esta KB lo dicen todos mal**
+
+> **La consulta obligada de plataformas devuelve el mismo inventario por SEXTA vez** (OFBiz Apache-2.0,
+> ERPNext GPL-3.0, Odoo CE LGPL-3.0, QloApps OSL-3.0, iCaro GPLv2, Travilo y TravelCRM fuera de GitHub,
+> PHPTravels con *tier* comercial). **Eso ya no es un hueco: es la DECISIÓN DE ARQUITECTURA que la 101
+> nombró** — este vertical no tiene un «Odoo propio» permisivo, y la recomendación defendible sigue siendo
+> **localizar `QloApps` u `Odoo`, o partir de `OFBiz` si el requisito es permisivo de verdad.**
+> 📌 **Lo nuevo de esta pasada no vino de esa consulta, sino del re-corrido del barrido es/pt** (nominación 1b).
+
+| Plataforma | Repo | Licencia **leída del fichero** | Stars | Stack | Veredicto para un engagement |
+|---|---|---|---|---|---|
+| **erp-agencia-viajes** | `github.com/cgarza880615/erp-agencia-viajes` | 🔴 **PolyForm Noncommercial 1.0.0** · 5.419 B · `2092c40f44a5` · `main/LICENSE.md` | 2 | FastAPI + SQLite + asistente IA integrado | 🔴 **NO UTILIZABLE en trabajo de cliente.** Es ERP/CRM de agencia de viajes pequeña **con asistente IA ya integrado** —exactamente la forma que este vertical pedía— **y su licencia prohíbe el uso comercial.** Sirve como **referencia de modelo de datos**, nunca como base |
+| **agencia-viajes-sqlserver** | `github.com/fybersec/agencia-viajes-sqlserver` | ✅ **MIT** · 1.065 B · `027ec2ee4dc7` · `main/LICENSE` | 1 | SQL Server | Esquema de base de datos de agencia de viajes, documentado paso a paso. **Pequeño, pero es MIT y es un MODELO DE DATOS del vertical**, que es lo que escasea |
+| **price_prediction** | `github.com/reulison/price_prediction` | ✅ **MIT** · 1.072 B · `be04f993e748` · `main/LICENSE` | 1 | Python / regresión | Modelos de regresión para **precio de billete aéreo**. Fila de *pricing*, el plano que el vertical monetiza |
+
+### 🔴 Los TRES canales fallan sobre la misma fila, y cada uno de una forma distinta
+
+| canal | qué dice de `erp-agencia-viajes` | qué es |
+|---|---|---|
+| campo `license` de la **API de GitHub** | **`NOASSERTION`** | «no lo he resuelto» — indistinguible de un MIT no detectado |
+| **lector de concesiones** de esta KB (18 grafías × 2 ramas) | **`SIN FAMILIA RECONOCIDA`** | encontró el fichero y **no supo leerlo** |
+| **los bytes** | **PolyForm Noncommercial License 1.0.0** | 🔴 **prohíbe el uso comercial** |
+
+🔑 **Las tres respuestas son compatibles con «probablemente se puede usar», y la verdad es «no se puede».**
+⇒ **PolyForm Noncommercial es la SÉPTIMA familia de declaración que este corpus encuentra y la primera
+NO COMERCIAL.** Se añade a la lista que el lector debe conocer (`Patrón 149`).
+📌 **El fichero abre con un `Required Notice:` con el copyright del autor antes del título de la licencia** —por
+eso el regex de familia, que busca el título al principio, no lo alcanzó. **El nombre del autor y su correo van
+en ese encabezado y aquí no se reproducen: es un dato personal de un tercero, no un dato de licencia.**
+🔴 **Y la asimetría que importa para un estudio: `NOASSERTION` se ha medido tres veces en esta KB en dirección
+RESTRICTIVA (un permisivo leído como dudoso) y ahora UNA en dirección PERMISIVA (un NO COMERCIAL leído como
+dudoso). El campo no tiene sesgo: no tiene SEÑAL.**

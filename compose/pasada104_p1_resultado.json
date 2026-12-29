@@ -1,0 +1,14 @@
+{
+ "104-P1c": {
+  "estado": "REFUTADA",
+  "razon": "37 de 112 = 0.3304",
+  "bar": ">= 0,60",
+  "colisiones": 37,
+  "descartes": 112,
+  "proporcion": 0.3304
+ },
+ "104-P1b": {
+  "estado": "IMPUNTUABLE",
+  "razon": "la clase contra la que se sello es SUBCONJUNTO de la positiva"
+ }
+}

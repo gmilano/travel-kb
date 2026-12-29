@@ -1,0 +1,4856 @@
+{
+ "_LEEME": "Conjunto de prueba de `travel` RECONSTRUIDO por la pasada 104. CLASES DISJUNTAS, comprobado en codigo. La clase negativa se construyo re-corriendo las seis consultas es/pt de la 102 GUARDANDO EL ITEM ENTERO (nominacion 1b de la 103).",
+ "_DEFECTO_DEL_ANTERIOR": "En `pasada102_barrido_clasificado.json`, `sin_palabra_dominio` (48) y `latam` (2) son SUBCONJUNTOS de `industria` (56); la union es 56. No habia clase negativa, y `103-P1a`/`103-P1b`/`104-P1b` eran impuntuables por eso.",
+ "positiva": {
+  "LiamVitor/hotel-management-system": {
+   "slug": "LiamVitor/hotel-management-system",
+   "stars": 6,
+   "lic_api": null,
+   "desc": "Sistema de gerenciamento de hotel e pousada em Python: cadastro de hóspedes e quartos, reservas, check-in/check-out e validações.",
+   "pushed": "2026-11-25",
+   "viaje": [
+    "hotel"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Sambal404/system-reservasi-hotel": {
+   "slug": "Sambal404/system-reservasi-hotel",
+   "stars": 4,
+   "lic_api": "MIT",
+   "desc": "",
+   "pushed": "2026-09-12",
+   "viaje": [
+    "hotel"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "alejoxpp/Aventura-Global-Senda-Explorer": {
+   "slug": "alejoxpp/Aventura-Global-Senda-Explorer",
+   "stars": 5,
+   "lic_api": null,
+   "desc": "Web de agencia de viajes",
+   "pushed": "2026-08-20",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "daniellopezcabrera/cbtis47-db-turismo-2026": {
+   "slug": "daniellopezcabrera/cbtis47-db-turismo-2026",
+   "stars": 4,
+   "lic_api": null,
+   "desc": "Agencia de turismo que registra vuelos y viajes en trolebús diseñada de forma clara y sencilla de entender para los usuarios.",
+   "pushed": "2026-06-12",
+   "viaje": [
+    "viaje",
+    "turismo",
+    "vuelo"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "AhslyBeltran/Agencia-de-viajes-Ahsly": {
+   "slug": "AhslyBeltran/Agencia-de-viajes-Ahsly",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "agencia de viajes",
+   "pushed": "2026-08-20",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "monsalveandres0422-lang/agencia-de-viajes": {
+   "slug": "monsalveandres0422-lang/agencia-de-viajes",
+   "stars": 2,
+   "lic_api": "NOASSERTION",
+   "desc": "actividad agencia de viajes",
+   "pushed": "2026-07-27",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "LeslieEspinoza/GlobalTours": {
+   "slug": "LeslieEspinoza/GlobalTours",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "App de agencia de viajes ",
+   "pushed": "2026-11-10",
+   "viaje": [
+    "viaje",
+    "agencia de viajes",
+    "tour"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Tomasbruno03/Agencia-Tp": {
+   "slug": "Tomasbruno03/Agencia-Tp",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Agencia de viajes",
+   "pushed": "2026-08-30",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "germanyesid612-web/Agencia-de-Viajes-German-Garcia-": {
+   "slug": "germanyesid612-web/Agencia-de-Viajes-German-Garcia-",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Agencia de Viajes ",
+   "pushed": "2026-08-19",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "preciadolaura202-cyber/Web-Agencia-de-Viajes": {
+   "slug": "preciadolaura202-cyber/Web-Agencia-de-Viajes",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Web Agencia de Viajes",
+   "pushed": "2026-08-20",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "DeezyDragon0107/FlightPal": {
+   "slug": "DeezyDragon0107/FlightPal",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Proyecto de agencia de viajes",
+   "pushed": "2026-07-30",
+   "viaje": [
+    "viaje",
+    "flight",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Turisteandoevyt/turisteando-web": {
+   "slug": "Turisteandoevyt/turisteando-web",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Sitio web de Turisteando Agencia de Viajes",
+   "pushed": "2026-10-17",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "eddie-dev-ca/agencia-viajes": {
+   "slug": "eddie-dev-ca/agencia-viajes",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Página de agencia de viajes hecha en HTML puro. Proyecto de práctica mientras aprendo desarrollo web.",
+   "pushed": "2026-10-13",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "UlisesRp/PST": {
+   "slug": "UlisesRp/PST",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "pagina de agencia de viajes pink sky travel",
+   "pushed": "2026-09-25",
+   "viaje": [
+    "viaje",
+    "travel",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "fybersec/agencia-viajes-sqlserver": {
+   "slug": "fybersec/agencia-viajes-sqlserver",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "Base de datos de una agencia de viajes en SQL Server, documentada paso a paso: diseño, tablas, datos, consultas y normalización.",
+   "pushed": "2026-11-08",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "JoelNarvaez/Agencia_de_Viajes_Sistema_de_Reservaciones": {
+   "slug": "JoelNarvaez/Agencia_de_Viajes_Sistema_de_Reservaciones",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Aplicación web Full Stack desarrollada con React y Node.js que permite la gestión de destinos turísticos, paquetes de viaje y reservaciones.",
+   "pushed": "2026-06-20",
+   "viaje": [
+    "viaje"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Sergiops2001/MinsaitViajes": {
+   "slug": "Sergiops2001/MinsaitViajes",
+   "stars": 1,
+   "lic_api": "Apache-2.0",
+   "desc": "Proyecto de Adobe Experience Manager, con temática de agencia de viajes.",
+   "pushed": "2026-06-18",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "axander96/paginayomilkatours": {
+   "slug": "axander96/paginayomilkatours",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "pagina web para la agencia de viajes yomilka tours",
+   "pushed": "2026-08-10",
+   "viaje": [
+    "viaje",
+    "agencia de viajes",
+    "tour"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Sagitaurus3/JOYWASI-PER-TRAVEL": {
+   "slug": "Sagitaurus3/JOYWASI-PER-TRAVEL",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Agencia de viajes que asesora en los destinos turisticos sobre Peru.",
+   "pushed": "2026-07-30",
+   "viaje": [
+    "viaje",
+    "turistic",
+    "travel",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {
+    "LATAM": [
+     "peru"
+    ]
+   }
+  },
+  "ArcanaCorp/saas-travel-crm": {
+   "slug": "ArcanaCorp/saas-travel-crm",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "TravelCRM es una plataforma digital diseñada para agencias de viajes y turismo",
+   "pushed": "2026-07-02",
+   "viaje": [
+    "viaje",
+    "turismo",
+    "travel"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "JoseDarioGonzalezCha/carrarurquia-ai": {
+   "slug": "JoseDarioGonzalezCha/carrarurquia-ai",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Agente Inteligente sobre la agencia de viaje Carrarurquia",
+   "pushed": "2026-07-08",
+   "viaje": [
+    "viaje"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "LuanHuanca/Oasis_Frontend": {
+   "slug": "LuanHuanca/Oasis_Frontend",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Se encuentra la parte Frontend para el usuario de la agencia de viajes oasis",
+   "pushed": "2026-06-29",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "MonserratJimenez-24/PaginaViajesHerrera": {
+   "slug": "MonserratJimenez-24/PaginaViajesHerrera",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Practica de una pagina web dedicada a una agencia de viajes, esta pagina web es basica y sirve como practica para el curso de Mujer Digital",
+   "pushed": "2026-06-07",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Ornel-Dev/Web-Colombia-Ando-Tours": {
+   "slug": "Ornel-Dev/Web-Colombia-Ando-Tours",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Lading Page para una agencia de viajes colombiana. Es un diseño que usa el framework Tailwindcss",
+   "pushed": "2026-07-18",
+   "viaje": [
+    "viaje",
+    "agencia de viajes",
+    "tour"
+   ],
+   "estorbo": [],
+   "region": {
+    "LATAM": [
+     "colombia"
+    ]
+   }
+  },
+  "ghosthack/turismo": {
+   "slug": "ghosthack/turismo",
+   "stars": 36,
+   "lic_api": "NOASSERTION",
+   "desc": "A lightweight Sinatra/Express-style Java web framework -- zero-dependency embedded HTTP server or Jakarta Servlet deployment",
+   "pushed": "2026-12-28",
+   "viaje": [
+    "turismo"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "brunoteixeiralc/bsb_track_price": {
+   "slug": "brunoteixeiralc/bsb_track_price",
+   "stars": 6,
+   "lic_api": null,
+   "desc": "✈️ Monitor automatizado de passagens aéreas e milhas. Notifica no Telegram quando voos (saindo de BSB ou outras origens) baixam de preço. Roda 100% via GitHub A",
+   "pushed": "2026-09-30",
+   "viaje": [
+    "travel",
+    "voo",
+    "flight",
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Medeiroshenrique/international-flight-booking-api": {
+   "slug": "Medeiroshenrique/international-flight-booking-api",
+   "stars": 5,
+   "lic_api": null,
+   "desc": "Uma API Web de uma empresa de passagens aéreas  com ASP .NET Core usando o padrão MVC conectando-se à base de dados SQL Server via Entity Framework Core",
+   "pushed": "2026-09-04",
+   "viaje": [
+    "flight",
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "GiulianaFnch/SiteViagens": {
+   "slug": "GiulianaFnch/SiteViagens",
+   "stars": 3,
+   "lic_api": null,
+   "desc": "Este projeto é uma aplicação web completa para gerenciar reservas de viagens, hospedagens, passagens aéreas e passeios turísticos. A aplicação permite que os us",
+   "pushed": "2026-12-10",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "lucaxaviers/sistema-passagens-python": {
+   "slug": "lucaxaviers/sistema-passagens-python",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "✈️ Sistema de terminal para consulta, reserva e emissão de passagens aéreas em Python.",
+   "pushed": "2026-08-27",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Benjamim4ppac/Sistema-de-Controle-de-Passagens-Aereas": {
+   "slug": "Benjamim4ppac/Sistema-de-Controle-de-Passagens-Aereas",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "",
+   "pushed": "2026-07-24",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Dalifrank-Bel/MONITOR-DE-PASSAGENS-BELEM": {
+   "slug": "Dalifrank-Bel/MONITOR-DE-PASSAGENS-BELEM",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "monitorar preço de passagens aereas",
+   "pushed": "2026-10-28",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "patrickmocsoares-svg/voapassagens": {
+   "slug": "patrickmocsoares-svg/voapassagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "app de busca passagens aereas",
+   "pushed": "2026-07-25",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Lucas-Eduardo-Karvat/SkyFlow": {
+   "slug": "Lucas-Eduardo-Karvat/SkyFlow",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "sistema de agendamento de passagens aereas",
+   "pushed": "2026-06-20",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "joaopedrofons/rest-api-for-passengers": {
+   "slug": "joaopedrofons/rest-api-for-passengers",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "REST API  site de passagens aéreas",
+   "pushed": "2026-11-28",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "RicardoAraujo-Dev/FlyTravels": {
+   "slug": "RicardoAraujo-Dev/FlyTravels",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Sistema de controle de passagens aéreas.",
+   "pushed": "2026-06-22",
+   "viaje": [
+    "travel",
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "palomavmenezes/buscar-passagens": {
+   "slug": "palomavmenezes/buscar-passagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Buscador de Passagens nas CIAS com Milhas.",
+   "pushed": "2026-09-15",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "alefonsecabb/radar-de-viagens": {
+   "slug": "alefonsecabb/radar-de-viagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Monitor diário de barganhas de passagens, hotéis e cruzeiros",
+   "pushed": "2026-12-28",
+   "viaje": [
+    "passagens",
+    "cruzeiro"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Elildes/imdtravel": {
+   "slug": "Elildes/imdtravel",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "IMDTravel - Vendas de Passagens Aéreas com Tolerância a Falhas",
+   "pushed": "2026-12-14",
+   "viaje": [
+    "travel",
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "nohancreatv/orbita-observatorio": {
+   "slug": "nohancreatv/orbita-observatorio",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Observatório orbital em tempo real com globo 3D, telemetria e previsão de passagens.",
+   "pushed": "2026-10-17",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "suportes4webstudio-source/radar-passagens": {
+   "slug": "suportes4webstudio-source/radar-passagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "radar",
+   "pushed": "2026-12-06",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Elliton-Luis/passagens-api": {
+   "slug": "Elliton-Luis/passagens-api",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "",
+   "pushed": "2026-09-15",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "rapelfpan/cacador-de-voos": {
+   "slug": "rapelfpan/cacador-de-voos",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Robô que procura passagens baratas por região no Google Flights e avisa no WhatsApp",
+   "pushed": "2026-12-07",
+   "viaje": [
+    "voo",
+    "flight",
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "WandersonGSantos/compra-de-passagens": {
+   "slug": "WandersonGSantos/compra-de-passagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "",
+   "pushed": "2026-12-29",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "SamuelBabora/Gastos_Passagens_Servidores": {
+   "slug": "SamuelBabora/Gastos_Passagens_Servidores",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "",
+   "pushed": "2026-08-23",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "wlricardo/sistema_de_passagens": {
+   "slug": "wlricardo/sistema_de_passagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Sistema desenvolvido para a Avaliação 1 da disciplina de Desenvolvimento Back-End 1 do curso de Tecnologias e Sistemas para Internet, da UFTP campus Toledo",
+   "pushed": "2026-06-08",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Bielods/Passagens-SQL-Joins": {
+   "slug": "Bielods/Passagens-SQL-Joins",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Projeto prático de faculdade: modelo físico + consultas SQL com junções (cliente, passagem e rota).",
+   "pushed": "2026-09-25",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "danpiz/MilhasAlerta": {
+   "slug": "danpiz/MilhasAlerta",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Monitor de deals de passagens aéreas no Brasil (milhas e reais) com alerta no Telegram",
+   "pushed": "2026-12-29",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {
+    "LATAM": [
+     "brasil"
+    ]
+   }
+  },
+  "Guztaver/RotaVIX": {
+   "slug": "Guztaver/RotaVIX",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "🚌 Aplicativo de transporte rodoviário — Angular + NestJS + Docker. Busca de passagens, reservas e integração com API.",
+   "pushed": "2026-06-06",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "reulison/price_prediction": {
+   "slug": "reulison/price_prediction",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "Este script treina modelos de regressão para prever preços de passagens aéreas utilizando Random Forest e Decision Tree.",
+   "pushed": "2026-06-29",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Thuziin/Sistema-de-Controle-de-Reserva-de-Passagens": {
+   "slug": "Thuziin/Sistema-de-Controle-de-Reserva-de-Passagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "",
+   "pushed": "2026-07-02",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "murandido/sistema-de-controle-de-emissoes": {
+   "slug": "murandido/sistema-de-controle-de-emissoes",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Banco de dados de um Sistema de Controle de Emissões de Passagens com Pontos de Fidelidade, desenvolvido em PostgreSQL como trabalho acadêmico.",
+   "pushed": "2026-06-11",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "lui5henrique/painel_custo_viagem-AGU": {
+   "slug": "lui5henrique/painel_custo_viagem-AGU",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Dashboard executivo de custos de viagem (diárias e passagens) da SAD 5ª Região — AGU, com KPIs, filtros e gráficos em HTML/JS + Tailwind + Chart.js.",
+   "pushed": "2026-09-10",
+   "viaje": [
+    "viagem",
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "pedroherinque04193/Aplicativo-de-excurs-o-e-pacote-de-viagem-": {
+   "slug": "pedroherinque04193/Aplicativo-de-excurs-o-e-pacote-de-viagem-",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Aplicativo de excursão e viagem e hospedagem ",
+   "pushed": "2026-06-24",
+   "viaje": [
+    "viagem",
+    "hospedagem"
+   ],
+   "estorbo": [],
+   "region": {}
+  }
+ },
+ "negativa": {
+  "gerMdz/AlamedaCMS": {
+   "slug": "gerMdz/AlamedaCMS",
+   "stars": 39,
+   "lic_api": "MIT",
+   "desc": "Cms básico para entornos con acceso ssh y pleno control del server (ej. VPS ), incluye reservas (payunpile) y enlaces (incalinks)",
+   "pushed": "2026-12-23",
+   "topics": [
+    "bootstrap5",
+    "church",
+    "cms",
+    "create-site",
+    "iglesia",
+    "php",
+    "php82",
+    "proyecto",
+    "symfony",
+    "symfony6",
+    "websites"
+   ],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [
+     "vps"
+    ],
+    "viaje_propio": [],
+    "clase_anti": [
+     "hosting_web"
+    ]
+   },
+   "clase_de_descarte": "ANTI:hosting_web"
+  },
+  "TomiMalamud/lamacro": {
+   "slug": "TomiMalamud/lamacro",
+   "stars": 30,
+   "lic_api": "MIT",
+   "desc": "Central de deudores, inflación, reservas, dólar, tasas, y calculadora de carry trade.",
+   "pushed": "2026-10-11",
+   "topics": [],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "caioagiani/biblioteca-nodejs-api": {
+   "slug": "caioagiani/biblioteca-nodejs-api",
+   "stars": 19,
+   "lic_api": null,
+   "desc": "Sistema de reservas de livros para bibliotecas.",
+   "pushed": "2026-12-06",
+   "topics": [
+    "api",
+    "docker",
+    "es6",
+    "mongodb",
+    "nodejs",
+    "swagger"
+   ],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [
+     "biblioteca"
+    ],
+    "viaje_propio": [],
+    "clase_anti": [
+     "reserva_de_otro_recurso"
+    ]
+   },
+   "clase_de_descarte": "ANTI:reserva_de_otro_recurso"
+  },
+  "NachoOFC/UST-Reserve": {
+   "slug": "NachoOFC/UST-Reserve",
+   "stars": 19,
+   "lic_api": null,
+   "desc": "Aplicación web para gestión de reservas universitarias. Desarrollado con Nuxt y Vue",
+   "pushed": "2026-09-17",
+   "topics": [
+    "production",
+    "project",
+    "reserve",
+    "university",
+    "university-project"
+   ],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "gerMdz/PayunPILE": {
+   "slug": "gerMdz/PayunPILE",
+   "stars": 18,
+   "lic_api": "MIT",
+   "desc": "Reservas para eventos con envío de email de confirmación, lector QR y emisión de reportes.",
+   "pushed": "2026-12-23",
+   "topics": [
+    "bootstrap",
+    "church",
+    "eventos-generales",
+    "iglesia",
+    "php",
+    "proyecto",
+    "reservas",
+    "symfony"
+   ],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "SantiDev11/ReservasJavaScript": {
+   "slug": "SantiDev11/ReservasJavaScript",
+   "stars": 12,
+   "lic_api": null,
+   "desc": "",
+   "pushed": "2026-09-03",
+   "topics": [],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "ramirolacci/Rune-Rental-Car": {
+   "slug": "ramirolacci/Rune-Rental-Car",
+   "stars": 11,
+   "lic_api": null,
+   "desc": "Página web para servicio de alquiler de autos, diseñada para mostrar vehículos disponibles, información de contacto y facilitar la reserva de manera sencilla y funcional.",
+   "pushed": "2026-11-06",
+   "topics": [
+    "car-booking",
+    "car-rental",
+    "car-rental-website",
+    "dark-theme",
+    "framer-motion",
+    "frontend",
+    "glassmorphism",
+    "javascript",
+    "luxury-cars",
+    "modern-ui",
+    "pnpm",
+    "react",
+    "react18",
+    "rental-car",
+    "responsive-design",
+    "single-page-app",
+    "spa",
+    "swiper-js",
+    "ui-ux",
+    "vite"
+   ],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reserva"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "LizethRiveros/bcrp-cli": {
+   "slug": "LizethRiveros/bcrp-cli",
+   "stars": 10,
+   "lic_api": "MIT",
+   "desc": "Agent-first CLI for BCRP (Banco Central de Reserva del Perú) statistics",
+   "pushed": "2026-12-28",
+   "topics": [],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reserva"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "AgustinBl/MyAppointments": {
+   "slug": "AgustinBl/MyAppointments",
+   "stars": 9,
+   "lic_api": null,
+   "desc": "Aplicación Android -reserva de citas médicas-",
+   "pushed": "2026-08-11",
+   "topics": [],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reserva"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "devHaniel/R.reservas": {
+   "slug": "devHaniel/R.reservas",
+   "stars": 7,
+   "lic_api": "MIT",
+   "desc": "Sistema de reservas full-stack desarrollado con .NET, Vue, PostgreSQL y Docker.",
+   "pushed": "2026-10-21",
+   "topics": [
+    "asp-net-core",
+    "csharp",
+    "docker",
+    "docker-compose",
+    "dotnet",
+    "full-stack",
+    "postgresql",
+    "reservation-system",
+    "typescript",
+    "vue",
+    "web-api"
+   ],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "Dabji/Nexus-Battle-Wallet": {
+   "slug": "Dabji/Nexus-Battle-Wallet",
+   "stars": 6,
+   "lic_api": "MIT",
+   "desc": "💰 Wallet: saldo de créditos, reservas, apuestas y libro de movimientos de Nexus Battles VI. NestJS + PostgreSQL (UPB)",
+   "pushed": "2026-12-23",
+   "topics": [
+    "github-education",
+    "hexagonal-architecture",
+    "idempotency",
+    "learn",
+    "ledger",
+    "nestjs",
+    "nexus-battles",
+    "postgresql",
+    "typescript",
+    "upb",
+    "videogame",
+    "wallet"
+   ],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "Jesus-Velazquez-mx/Mr-Barber": {
+   "slug": "Jesus-Velazquez-mx/Mr-Barber",
+   "stars": 6,
+   "lic_api": null,
+   "desc": "Mr. Barber — Plataforma full-stack de gestión para barberías con reservas en línea, recordatorios automatizados por Telegram, programa de lealtad y recomendación de cortes mediante IA. Desarrollada co",
+   "pushed": "2026-12-16",
+   "topics": [
+    "ai-recommendation",
+    "android",
+    "barbershop-management",
+    "docker",
+    "express",
+    "fullstack",
+    "nodejs",
+    "postgresql",
+    "react",
+    "telegram-bot-ai-assistant",
+    "typescript"
+   ],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "mikel-btw/Cat-Coffee-CRUD": {
+   "slug": "mikel-btw/Cat-Coffee-CRUD",
+   "stars": 6,
+   "lic_api": "GPL-3.0",
+   "desc": "Sistema de gestión de campañas de mercadeo desarrollado en Java con consola, implementando operaciones CRUD sobre una base de datos MySQL. Incluye administración de activos, personas, roles, campañas,",
+   "pushed": "2026-06-27",
+   "topics": [
+    "crud-application",
+    "dao",
+    "java",
+    "mysql",
+    "sqlite"
+   ],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "JuanPorras1810/Sistema-de-reservas": {
+   "slug": "JuanPorras1810/Sistema-de-reservas",
+   "stars": 5,
+   "lic_api": null,
+   "desc": "Sistema web de reservas para restaurantes con arquitectura modular en JS, HTML y CSS. Controla el flujo de reservas, pedidos, cocina y despachos mediante roles (Admin, Mesero, Cocina y Despacho), resp",
+   "pushed": "2026-08-03",
+   "topics": [],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "PL-Ticonsky/Barber-API": {
+   "slug": "PL-Ticonsky/Barber-API",
+   "stars": 5,
+   "lic_api": "MIT",
+   "desc": "Sistema de reservas para barbería con FastAPI, autenticación JWT, disponibilidad y gestión de citas por rol.",
+   "pushed": "2026-12-07",
+   "topics": [
+    "appointment-scheduling",
+    "booking-api",
+    "fastapi",
+    "jwt",
+    "nextjs",
+    "postgresql",
+    "sqlalchemy",
+    "typescript"
+   ],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [
+     "barberia",
+     "barbería"
+    ],
+    "viaje_propio": [],
+    "clase_anti": [
+     "reserva_de_otro_recurso"
+    ]
+   },
+   "clase_de_descarte": "ANTI:reserva_de_otro_recurso"
+  },
+  "AleBrito124356/alapar-utp": {
+   "slug": "AleBrito124356/alapar-utp",
+   "stars": 5,
+   "lic_api": null,
+   "desc": "A la Par: tutorías entre estudiantes de la UTP. Sitio en HTML5, CSS3, Bootstrap 5.3 y JavaScript orientado a objetos, con carrito de reservas de horas de tutoría. Proyecto 1 de Ingeniería Web.",
+   "pushed": "2026-09-29",
+   "topics": [
+    "bootstrap5",
+    "carrito-de-compras",
+    "css3",
+    "html5",
+    "javascript",
+    "panama",
+    "poo",
+    "tutorias",
+    "utp"
+   ],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "Mateo-404/Barberia": {
+   "slug": "Mateo-404/Barberia",
+   "stars": 4,
+   "lic_api": "GPL-3.0",
+   "desc": "💈 Sistema Open Source para gestionar reservas de barberías. Incluye reservas en línea y un panel administrativo con estadísticas. Diseño responsivo y seguro. ¡Contribuye con una Pull Request!",
+   "pushed": "2026-10-24",
+   "topics": [
+    "backend",
+    "barber",
+    "barberia",
+    "barbershop",
+    "boostrap",
+    "css",
+    "final-project",
+    "html5",
+    "java",
+    "javascript",
+    "open-source",
+    "opensource",
+    "postgresql",
+    "project",
+    "proyecto",
+    "spring",
+    "university",
+    "utn-frra"
+   ],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [
+     "barberia",
+     "barbería"
+    ],
+    "viaje_propio": [],
+    "clase_anti": [
+     "reserva_de_otro_recurso"
+    ]
+   },
+   "clase_de_descarte": "ANTI:reserva_de_otro_recurso"
+  },
+  "julianmonsalve0425-coder/Restaurante-Reservas": {
+   "slug": "julianmonsalve0425-coder/Restaurante-Reservas",
+   "stars": 4,
+   "lic_api": null,
+   "desc": "Restaurante-Reservas",
+   "pushed": "2026-09-04",
+   "topics": [],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [
+     "restaurante"
+    ],
+    "viaje_propio": [],
+    "clase_anti": [
+     "reserva_de_otro_recurso"
+    ]
+   },
+   "clase_de_descarte": "ANTI:reserva_de_otro_recurso"
+  },
+  "GuilhermeSerafim/play-senac-api": {
+   "slug": "GuilhermeSerafim/play-senac-api",
+   "stars": 4,
+   "lic_api": null,
+   "desc": "API colaborativa de agendamento de quadras com Java, Spring Boot e MySQL: reservas, bloqueios, JWT e OpenAPI.",
+   "pushed": "2026-11-19",
+   "topics": [
+    "academic-project",
+    "java",
+    "jwt",
+    "mysql",
+    "rest-api",
+    "spring-boot",
+    "spring-security"
+   ],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "monsalveandres0422-lang/Sistema-de-reservas-main": {
+   "slug": "monsalveandres0422-lang/Sistema-de-reservas-main",
+   "stars": 4,
+   "lic_api": null,
+   "desc": "practica Sistema-de-reservas-main",
+   "pushed": "2026-07-27",
+   "topics": [],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "StivenVega28/Sistema-de-reservas": {
+   "slug": "StivenVega28/Sistema-de-reservas",
+   "stars": 4,
+   "lic_api": null,
+   "desc": "Prototipo sistema de reservas basico",
+   "pushed": "2026-08-03",
+   "topics": [],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "EngStrategy/arenahub-backend": {
+   "slug": "EngStrategy/arenahub-backend",
+   "stars": 4,
+   "lic_api": null,
+   "desc": "API para site de reservas de espaços esportivos",
+   "pushed": "2026-08-07",
+   "topics": [
+    "asaas",
+    "docker",
+    "java",
+    "jwt-authentication",
+    "lombok",
+    "maven",
+    "nginx-proxy",
+    "postgresql",
+    "spring-boot",
+    "stripe",
+    "swagger",
+    "zenvia"
+   ],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "johansan0507-arch/reservas-restaurante": {
+   "slug": "johansan0507-arch/reservas-restaurante",
+   "stars": 4,
+   "lic_api": null,
+   "desc": "sistema de reservaspara restaurantes",
+   "pushed": "2026-09-08",
+   "topics": [],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [
+     "restaurante"
+    ],
+    "viaje_propio": [],
+    "clase_anti": [
+     "reserva_de_otro_recurso"
+    ]
+   },
+   "clase_de_descarte": "ANTI:reserva_de_otro_recurso"
+  },
+  "guilhermeeduarte/fatec-rooms": {
+   "slug": "guilhermeeduarte/fatec-rooms",
+   "stars": 4,
+   "lic_api": null,
+   "desc": "Sistema de reserva e gerenciamento de salas para a Fatec Zona Leste",
+   "pushed": "2026-06-03",
+   "topics": [],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reserva"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "MarcosYnn/reserva_salas_asbranquelas": {
+   "slug": "MarcosYnn/reserva_salas_asbranquelas",
+   "stars": 4,
+   "lic_api": null,
+   "desc": "Projeto de Reserva de Salas",
+   "pushed": "2026-11-29",
+   "topics": [],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reserva"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "GuilhermeSerafim/play-senac": {
+   "slug": "GuilhermeSerafim/play-senac",
+   "stars": 4,
+   "lic_api": "MIT",
+   "desc": "Frontend Angular para reservas e gestão de quadras esportivas, integrado a uma API Spring Boot. Projeto desenvolvido em equipe.",
+   "pushed": "2026-11-19",
+   "topics": [
+    "angular",
+    "angular-material",
+    "rest-api",
+    "rxjs",
+    "scheduling",
+    "team-project",
+    "typescript"
+   ],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "zhrdylan/Nex-Health": {
+   "slug": "zhrdylan/Nex-Health",
+   "stars": 4,
+   "lic_api": "MIT",
+   "desc": "Sistema para reserva de citas médicas en tiempo real",
+   "pushed": "2026-09-14",
+   "topics": [],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reserva"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "alejoxpp/reservaRest": {
+   "slug": "alejoxpp/reservaRest",
+   "stars": 4,
+   "lic_api": null,
+   "desc": "Landing de reserva de restaurantes, con practicas de hasheo y autentificacion",
+   "pushed": "2026-09-03",
+   "topics": [],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "reserva"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "ariel-ge/AgenciaDeViajes": {
+   "slug": "ariel-ge/AgenciaDeViajes",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "",
+   "pushed": "2026-09-22",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "NeoRazorX/facturascripts": {
+   "slug": "NeoRazorX/facturascripts",
+   "stars": 517,
+   "lic_api": "LGPL-3.0",
+   "desc": "Open source ERP software. Built on modern PHP and bootstrap. Easy and powerful.",
+   "pushed": "2026-12-28",
+   "topics": [
+    "contabilidad",
+    "crm",
+    "erp",
+    "facturacion",
+    "php"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "thegreenter/greenter": {
+   "slug": "thegreenter/greenter",
+   "stars": 384,
+   "lic_api": "MIT",
+   "desc": "Facturación electrónica para Perú en PHP: genera, firma y envía comprobantes UBL a SUNAT.",
+   "pushed": "2026-12-28",
+   "topics": [
+    "facturacion-electronica",
+    "greenter",
+    "peru",
+    "php",
+    "sunat",
+    "ubl21"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "GeiserX/awesome-spain": {
+   "slug": "GeiserX/awesome-spain",
+   "stars": 379,
+   "lic_api": "CC0-1.0",
+   "desc": "Una selección de software open source que da soporte específico a España",
+   "pushed": "2026-12-28",
+   "topics": [
+    "administracion-electronica",
+    "aeat",
+    "autofirma",
+    "awesome-list",
+    "awesome-spain",
+    "catastro",
+    "country-specific",
+    "curated-list",
+    "datos-abiertos",
+    "dgt",
+    "espana",
+    "factura-electronica",
+    "facturacion",
+    "open-data",
+    "redsys",
+    "software-libre",
+    "spain",
+    "tdt",
+    "ticketbai",
+    "verifactu"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "mdiago/VeriFactu": {
+   "slug": "mdiago/VeriFactu",
+   "stars": 340,
+   "lic_api": "AGPL-3.0",
+   "desc": "Verifactu: Envío de registros de facturación a la AEAT",
+   "pushed": "2026-12-11",
+   "topics": [
+    "access",
+    "aeat",
+    "api",
+    "api-rest",
+    "excel",
+    "facturacion",
+    "gratuita",
+    "vb6",
+    "vba",
+    "verifactu"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "CRLibre/API_Hacienda": {
+   "slug": "CRLibre/API_Hacienda",
+   "stars": 244,
+   "lic_api": "AGPL-3.0",
+   "desc": "API libre para Factura Electrónica en Costa Rica, interfaz para integrar sistemas con el Ministerio de Hacienda para la Facturación Electrónica",
+   "pushed": "2026-09-18",
+   "topics": [
+    "costa-rica",
+    "factura-electronica",
+    "facturacion-electronica",
+    "ministerio-de-hacienda-costa-rica"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "LibreDTE/libredte-lib-core": {
+   "slug": "LibreDTE/libredte-lib-core",
+   "stars": 231,
+   "lic_api": "AGPL-3.0",
+   "desc": "LibreDTE: Biblioteca PHP (Núcleo)",
+   "pushed": "2026-12-05",
+   "topics": [
+    "chile",
+    "dte",
+    "facturacion",
+    "php",
+    "php-library",
+    "sii"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [
+     "biblioteca"
+    ],
+    "viaje_propio": [],
+    "clase_anti": [
+     "reserva_de_otro_recurso"
+    ]
+   },
+   "clase_de_descarte": "ANTI:reserva_de_otro_recurso"
+  },
+  "AngeloBarzolaVillamar/open-api-facturacion-sri": {
+   "slug": "AngeloBarzolaVillamar/open-api-facturacion-sri",
+   "stars": 159,
+   "lic_api": "MIT",
+   "desc": "API REST open source NestJS para facturacion electronica Ecuador SRI. Facturas, NC, ND, Retenciones, Guias de Remision. Firma XAdES-BES, Multi-tenant, BullMQ, Docker.",
+   "pushed": "2026-08-22",
+   "topics": [
+    "bullmq",
+    "comprobantes-electronicos",
+    "docker",
+    "ecuador",
+    "einvoicing",
+    "electronic-invoice",
+    "facturacion",
+    "facturacion-electronica",
+    "multitenant",
+    "nestjs",
+    "open-source",
+    "postgresql",
+    "redis",
+    "rest-api",
+    "sri",
+    "sri-ecuador",
+    "swagger",
+    "typescript",
+    "xades-bes",
+    "xml-digital-signature"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "fahad-hamid/psique-workflow-clinic": {
+   "slug": "fahad-hamid/psique-workflow-clinic",
+   "stars": 120,
+   "lic_api": null,
+   "desc": "Sesión Cloud 2026: Agenda Inteligente, Facturación y Videollamadas con IA para Psicólogos",
+   "pushed": "2026-12-29",
+   "topics": [
+    "anthropic",
+    "argentina",
+    "baileys",
+    "claude",
+    "claude-opus",
+    "claude-sonnet",
+    "healthtech",
+    "livekit",
+    "mental-health",
+    "mercadopago",
+    "nestjs",
+    "prisma",
+    "psychology",
+    "saas",
+    "stripe",
+    "svelte-5",
+    "sveltekit",
+    "tailwindcss",
+    "typescript",
+    "whatsapp-automation"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "victors1681/dgii-ecf": {
+   "slug": "victors1681/dgii-ecf",
+   "stars": 118,
+   "lic_api": null,
+   "desc": "DGII.gov.do - Facturación Electrónica - Authentication y firma electrónica para generar comprobante electrónicos digitales. República Dominicana",
+   "pushed": "2026-11-19",
+   "topics": [],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "emilioastarita/facturajs": {
+   "slug": "emilioastarita/facturajs",
+   "stars": 118,
+   "lic_api": "MIT",
+   "desc": "Facturas digitales con AFIP Web Services y nodej",
+   "pushed": "2026-10-15",
+   "topics": [
+    "afip",
+    "argentina",
+    "cuil",
+    "cuit",
+    "factura-electronica",
+    "facturacion",
+    "facturacion-electronica",
+    "iva",
+    "monotributo",
+    "node-js",
+    "nodejs"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "giansalex/lycet": {
+   "slug": "giansalex/lycet",
+   "stars": 110,
+   "lic_api": "MIT",
+   "desc": "API REST de Facturación Electrónica Sunat utilizando Greenter. ",
+   "pushed": "2026-12-17",
+   "topics": [
+    "api-rest",
+    "docker",
+    "facturacion-electronica",
+    "greenter",
+    "php",
+    "sunat",
+    "symfony"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "xaviigna/openfactura": {
+   "slug": "xaviigna/openfactura",
+   "stars": 53,
+   "lic_api": "AGPL-3.0",
+   "desc": "Facturación electrónica de El Salvador para Developers: una API, una CLI y un servidor MCP para emitir DTE ante Hacienda. Código abierto: instálalo en tu servidor o usa openfactura.co",
+   "pushed": "2026-12-28",
+   "topics": [
+    "agent-skills",
+    "api",
+    "build-in-public",
+    "cli",
+    "dte",
+    "el-salvador",
+    "facturacion-electronica",
+    "mcp",
+    "model-context-protocol",
+    "open-source",
+    "typescript"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "XaviMontero/f-sri": {
+   "slug": "XaviMontero/f-sri",
+   "stars": 47,
+   "lic_api": "MIT",
+   "desc": "🧾 Sistema de Facturación Electrónica libre y open-source para Ecuador con integración completa al SRI. Genera PDFs automáticamente, firma digital, y API RESTful completa.",
+   "pushed": "2026-12-28",
+   "topics": [],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "LibreDTE/libredte-app-community": {
+   "slug": "LibreDTE/libredte-app-community",
+   "stars": 42,
+   "lic_api": "AGPL-3.0",
+   "desc": "LibreDTE: Aplicación Web - Edición Comunidad",
+   "pushed": "2026-09-30",
+   "topics": [
+    "chile",
+    "dte",
+    "facturacion",
+    "php",
+    "sii",
+    "sowerphp"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "thegreenter/xmldsig": {
+   "slug": "thegreenter/xmldsig",
+   "stars": 40,
+   "lic_api": "BSD-3-Clause",
+   "desc": "Firma digital en Facturación Electrónica",
+   "pushed": "2026-12-26",
+   "topics": [
+    "facturacion-electronica",
+    "greenter",
+    "php",
+    "xml-signature",
+    "xmldsig"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "GasperSoft/GasperSoft.SUNAT": {
+   "slug": "GasperSoft/GasperSoft.SUNAT",
+   "stars": 37,
+   "lic_api": "MIT",
+   "desc": "Facturación Electrónica - SUNAT - PE",
+   "pushed": "2026-12-24",
+   "topics": [],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "vixark/SimpleOps": {
+   "slug": "vixark/SimpleOps",
+   "stars": 34,
+   "lic_api": "NOASSERTION",
+   "desc": "Aplicación de información y gestión empresarial (ERP) para pequeñas empresas, trabajadores independientes, tiendas y restaurantes. Totalmente gratis, sin limitaciones, código abierto y libre. Incluye ",
+   "pushed": "2026-12-13",
+   "topics": [
+    "colombia",
+    "dian",
+    "electronico",
+    "erp",
+    "facturador"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "codersfree/laravel-greenter": {
+   "slug": "codersfree/laravel-greenter",
+   "stars": 33,
+   "lic_api": null,
+   "desc": "Facturación Electrónica - SUNAT - PERÚ",
+   "pushed": "2026-12-22",
+   "topics": [],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "RouxelDev/dgii-ecf-rd": {
+   "slug": "RouxelDev/dgii-ecf-rd",
+   "stars": 27,
+   "lic_api": "NOASSERTION",
+   "desc": "🇩🇴 Guía técnica completa de Facturación Electrónica DGII (e-CF v1.0 / Ley 32-23): 12 capítulos, 15 XSD oficiales, catálogos JSON/CSV, 16 XMLs firmados (XMLDSig C14N), herramientas CLI y Skill para Age",
+   "pushed": "2026-12-14",
+   "topics": [
+    "ai-skills",
+    "dgii",
+    "dgii-0-15",
+    "dgii-ecf",
+    "dgiiit",
+    "dominican-republic",
+    "e-cf",
+    "ecf",
+    "facturacion-electronica",
+    "facturacion-electronica-dominican",
+    "facturacion-electronica-dominicana",
+    "facturacion-electronica-rd",
+    "facturacion-electronica-republica-dominicana",
+    "ley-32-23",
+    "republica-dominicana",
+    "typescript",
+    "xmldsig"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "bvr218/nubicta": {
+   "slug": "bvr218/nubicta",
+   "stars": 24,
+   "lic_api": "MIT",
+   "desc": "Nubicta: ERP contable libre para Colombia. Facturación electrónica DIAN como software propio, nómina electrónica, inventario y contabilidad. Licencia MIT.",
+   "pushed": "2026-12-28",
+   "topics": [
+    "colombia",
+    "contabilidad",
+    "dian",
+    "erp",
+    "facturacion-electronica",
+    "inertiajs",
+    "laravel",
+    "nomina-electronica",
+    "open-source",
+    "vue"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "TIPS-SA/facturacionelectronicapy-setapi": {
+   "slug": "TIPS-SA/facturacionelectronicapy-setapi",
+   "stars": 23,
+   "lic_api": "MIT",
+   "desc": "Módulo NodeJS encargado de enviar el Documento electrónico a la SET",
+   "pushed": "2026-09-18",
+   "topics": [],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "project-openubl/xhandler-rust": {
+   "slug": "project-openubl/xhandler-rust",
+   "stars": 23,
+   "lic_api": "Apache-2.0",
+   "desc": "Administra XMLs basados en UBL y los estándares de la SUNAT respecto a la facturación electrónica.",
+   "pushed": "2026-12-27",
+   "topics": [
+    "peru",
+    "sunat",
+    "ubl",
+    "xml"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "squareetlabs/LaravelVerifactu": {
+   "slug": "squareetlabs/LaravelVerifactu",
+   "stars": 23,
+   "lic_api": "MIT",
+   "desc": "Paquete Laravel para gestión y registro de facturación electrónica VeriFactu. Compatible con Laravel 10 a 12.x",
+   "pushed": "2026-06-23",
+   "topics": [
+    "aeat",
+    "facturacion-electronica",
+    "laravel",
+    "laravel-package",
+    "verifactu"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "diegoparras/arcanum": {
+   "slug": "diegoparras/arcanum",
+   "stars": 23,
+   "lic_api": "NOASSERTION",
+   "desc": "Gateway REST self-hosted para los Web Services de ARCA (ex AFIP): firma WSAA local, panel web, Mis Comprobantes, contingencia, MCP. Sin intermediarios.",
+   "pushed": "2026-12-22",
+   "topics": [
+    "afip",
+    "arca",
+    "argentina",
+    "docker",
+    "factura-electronica",
+    "facturacion",
+    "mcp",
+    "rest-api",
+    "self-hosted",
+    "wsaa"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "sergioarojasm98/dian-kit": {
+   "slug": "sergioarojasm98/dian-kit",
+   "stars": 22,
+   "lic_api": "MIT",
+   "desc": "SDK open-source de facturación electrónica DIAN para TypeScript/Node.js — UBL 2.1, XAdES-EPES, CUFE, WS-Security SOAP",
+   "pushed": "2026-11-25",
+   "topics": [
+    "colombia",
+    "dian",
+    "electronic-invoicing",
+    "factura-electronica",
+    "nodejs",
+    "sdk",
+    "typescript",
+    "ubl",
+    "xades"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "josiasmc/facturador-electronico-cr": {
+   "slug": "josiasmc/facturador-electronico-cr",
+   "stars": 20,
+   "lic_api": "NOASSERTION",
+   "desc": "Componente para facturacion electronica en Costa Rica",
+   "pushed": "2026-12-10",
+   "topics": [],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "cuymo/facturacion-electronica-ec": {
+   "slug": "cuymo/facturacion-electronica-ec",
+   "stars": 20,
+   "lic_api": "MIT",
+   "desc": "",
+   "pushed": "2026-07-01",
+   "topics": [],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "facturacr/facturar-costa-rica-lib": {
+   "slug": "facturacr/facturar-costa-rica-lib",
+   "stars": 20,
+   "lic_api": "MIT",
+   "desc": "Librería (SDK) de Javascript/NodeJS para acceder al API de Administración Tributaria Virtual (ATV) del Ministerio de Hacienda. Se pueden realizar acciones como generar o crear una factura electrónica.",
+   "pushed": "2026-10-14",
+   "topics": [
+    "costa-rica",
+    "facturacion",
+    "facturacion-electronica",
+    "facturacion-electronica-costa-rica"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "matt-pulsipher/GT3-revisited": {
+   "slug": "matt-pulsipher/GT3-revisited",
+   "stars": 499,
+   "lic_api": "MIT",
+   "desc": "Gran Turismo 3 A-Spec engine reimplementation for modern platforms (bring your own disc)",
+   "pushed": "2026-12-29",
+   "topics": [],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo",
+     "gt3"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "matt-pulsipher/GT4-revisited": {
+   "slug": "matt-pulsipher/GT4-revisited",
+   "stars": 452,
+   "lic_api": "MIT",
+   "desc": "Gran Turismo 4 engine reimplementation on GT3 Revisited's engine (bring your own disc)",
+   "pushed": "2026-12-29",
+   "topics": [],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo",
+     "gt3",
+     "gt4"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "RyGT-Team/RyGT": {
+   "slug": "RyGT-Team/RyGT",
+   "stars": 373,
+   "lic_api": "GPL-2.0",
+   "desc": "Gran Turismo Sport & Gran Turismo 7 on PC",
+   "pushed": "2026-12-29",
+   "topics": [],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "Silentwarior112/GT3-PC-ENHANCED": {
+   "slug": "Silentwarior112/GT3-PC-ENHANCED",
+   "stars": 321,
+   "lic_api": "Unlicense",
+   "desc": "Gran Turismo 3 Decompiled, ported to Windows, and enhanced.",
+   "pushed": "2026-12-13",
+   "topics": [],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo",
+     "gt3"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "Mabec-games/Gran-Turismo-6-PC": {
+   "slug": "Mabec-games/Gran-Turismo-6-PC",
+   "stars": 318,
+   "lic_api": "GPL-3.0",
+   "desc": "Gran Turismo 6 on PC (Linux & Windows): GT6-tuned Launcher, one-click setup, modern graphics, wheels, mods, LAN and more.",
+   "pushed": "2026-12-11",
+   "topics": [
+    "appimage",
+    "gran-turismo-6",
+    "launcher",
+    "linux",
+    "ps3-emulation",
+    "rpcs3",
+    "windows"
+   ],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo",
+     "gt6"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "dubrovskiy-yevhen-stakelogic/gt-2-pc": {
+   "slug": "dubrovskiy-yevhen-stakelogic/gt-2-pc",
+   "stars": 266,
+   "lic_api": "MIT",
+   "desc": "A native C++ port of Gran Turismo 2 for Web, Steam Deck, MacOS, Windows PC, PCVR and Quest 3 Standalone VR",
+   "pushed": "2026-12-26",
+   "topics": [
+    "gran-turismo-2",
+    "macos",
+    "pc",
+    "steam-deck",
+    "vr"
+   ],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "Memetrix/gran-turismo-psp-career": {
+   "slug": "Memetrix/gran-turismo-psp-career",
+   "stars": 246,
+   "lic_api": "GPL-3.0",
+   "desc": "Gran Turismo PSP Career: the career mode Gran Turismo PSP never got. Championships, a tuning shop, endurance races and lost tracks.",
+   "pushed": "2026-12-28",
+   "topics": [
+    "career-mode",
+    "game-mod",
+    "gran-turismo",
+    "ppsspp",
+    "psp"
+   ],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "MormonFTP-hub/gt5-recomp": {
+   "slug": "MormonFTP-hub/gt5-recomp",
+   "stars": 219,
+   "lic_api": "MIT",
+   "desc": "Unofficial native PC port of Gran Turismo 5 (PS3), made by static recompilation: not an emulator. Windows and Linux. Supports the GT5 Master Mod. Needs your own GT5 disc: Europe, North America or Asia",
+   "pushed": "2026-12-28",
+   "topics": [
+    "directx12",
+    "game-preservation",
+    "gran-turismo",
+    "gran-turismo-5",
+    "linux",
+    "modding",
+    "native-port",
+    "pc-port",
+    "playstation-3",
+    "ps3",
+    "ps3recomp",
+    "racing-game",
+    "recomp",
+    "recompilation",
+    "reverse-engineering",
+    "sim-racing",
+    "static-recompilation",
+    "steam-deck",
+    "vulkan"
+   ],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo",
+     "gt5",
+     "ps3"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "Nenkai/PDTools": {
+   "slug": "Nenkai/PDTools",
+   "stars": 189,
+   "lic_api": "MIT",
+   "desc": "A collection of utilities for working around certain Gran Turismo games.",
+   "pushed": "2026-11-10",
+   "topics": [
+    "gran-turismo"
+   ],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "gustavocanepa/gt4-decomp": {
+   "slug": "gustavocanepa/gt4-decomp",
+   "stars": 157,
+   "lic_api": "MIT",
+   "desc": "Matching decompilation of the Gran Turismo 4 (PS2) engine, AI-assisted. No game data included.",
+   "pushed": "2026-12-28",
+   "topics": [
+    "ai-agents",
+    "decompilation",
+    "gran-turismo",
+    "matching-decompilation",
+    "ps2",
+    "reverse-engineering"
+   ],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo",
+     "gt4",
+     "ps2",
+     "decomp",
+     "decompilation"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "sxdot/GT4-SpecII-Revisited": {
+   "slug": "sxdot/GT4-SpecII-Revisited",
+   "stars": 145,
+   "lic_api": "MIT",
+   "desc": "Gran Turismo 4 Spec II support built on GT4 Revisited.",
+   "pushed": "2026-12-29",
+   "topics": [],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo",
+     "gt4"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "PrimeTimerer/Project-Grand-Tourer-Advanced": {
+   "slug": "PrimeTimerer/Project-Grand-Tourer-Advanced",
+   "stars": 133,
+   "lic_api": "MIT",
+   "desc": "Native Windows PC port of Gran Turismo 6 (EU BCES01893, update 1.22): static recompilation and a one-click setup launcher. The game is not included.",
+   "pushed": "2026-12-29",
+   "topics": [],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "mathewdouglas/Project-Tourline-5": {
+   "slug": "mathewdouglas/Project-Tourline-5",
+   "stars": 103,
+   "lic_api": "MIT",
+   "desc": "Gran Turismo 5: unofficial playable PC port (static recompilation), with 60 FPS, DLSS/FSR 3.1, and hardware DXR ray tracing",
+   "pushed": "2026-12-29",
+   "topics": [
+    "gran-turismo-5",
+    "pc-port",
+    "pc-ports",
+    "ps3",
+    "ps3recomp",
+    "ray-tracing",
+    "raytracing",
+    "recomp",
+    "recompilation",
+    "static-recomp",
+    "static-recompilation"
+   ],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "zer0ducksgiven/Gran-Turismo-4-ReGPU": {
+   "slug": "zer0ducksgiven/Gran-Turismo-4-ReGPU",
+   "stars": 95,
+   "lic_api": "MIT",
+   "desc": "Native Windows port of Gran Turismo 4, built on the gt4-decomp decompilation. No game data included.",
+   "pushed": "2026-12-29",
+   "topics": [],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo",
+     "gt4",
+     "decomp",
+     "decompilation",
+     "regpu"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "MacManley/gt7-udp": {
+   "slug": "MacManley/gt7-udp",
+   "stars": 75,
+   "lic_api": "MIT",
+   "desc": "A Gran Turismo 7 UDP Telemetry Parser for the ESP32 / ESP8266 Boards",
+   "pushed": "2026-12-24",
+   "topics": [
+    "gran-turismo",
+    "gt7"
+   ],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo",
+     "gt7"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "Rinnegatamante/Gran-Turismo-4-Vita": {
+   "slug": "Rinnegatamante/Gran-Turismo-4-Vita",
+   "stars": 66,
+   "lic_api": null,
+   "desc": "Port of Gran Turismo 4 for PSVita.",
+   "pushed": "2026-12-23",
+   "topics": [],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "Nenkai/GT4SaveEditor": {
+   "slug": "Nenkai/GT4SaveEditor",
+   "stars": 65,
+   "lic_api": "MIT",
+   "desc": "Save editor for Gran Turismo 4.",
+   "pushed": "2026-12-25",
+   "topics": [],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "Stormy1701/GT-Enhanced": {
+   "slug": "Stormy1701/GT-Enhanced",
+   "stars": 58,
+   "lic_api": null,
+   "desc": "Gran Turismo (PS1) statically recompiled for Windows: 1440p widescreen, HD menus and HUD, modern controllers and wheels. Bring your own disc.",
+   "pushed": "2026-12-17",
+   "topics": [],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "mathewdouglas/Tourline-Prologue": {
+   "slug": "mathewdouglas/Tourline-Prologue",
+   "stars": 58,
+   "lic_api": "MIT",
+   "desc": "Tourline Prologue — native Windows recompilation of Gran Turismo 5 Prologue (BCUS98158 v03.00).",
+   "pushed": "2026-11-10",
+   "topics": [],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "closedswiftday/gran-turismo-7-save-manager": {
+   "slug": "closedswiftday/gran-turismo-7-save-manager",
+   "stars": 56,
+   "lic_api": "MIT",
+   "desc": "Small offline Windows panel for Gran Turismo 7 profiles — edit, back up and restore values in plain local files, no account needed",
+   "pushed": "2026-12-28",
+   "topics": [
+    "gran-turismo-7",
+    "gran-turismo-7-comparison-view",
+    "gran-turismo-7-config-editor",
+    "gran-turismo-7-edit-credits",
+    "gran-turismo-7-offline",
+    "gran-turismo-7-profile-manager",
+    "gran-turismo-7-quick-restore",
+    "gran-turismo-7-save-editor",
+    "gran-turismo-7-save-manager",
+    "gran-turismo-7-save-manager-windows",
+    "gran-turismo-7-saved-profiles",
+    "gran-turismo-7-stats",
+    "gran-turismo-7-tool",
+    "gran-turismo-7-unlock-cars",
+    "gran-turismo-7-windows",
+    "gran-turismo-offline",
+    "gran-turismo-tool",
+    "gran-turismo-windows"
+   ],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "Rinnegatamante/Gran-Turismo-3-Vita": {
+   "slug": "Rinnegatamante/Gran-Turismo-3-Vita",
+   "stars": 55,
+   "lic_api": null,
+   "desc": "Port of GT3-Revisited, a engine reimplementation of Gran Turismo 3, for PSVita.",
+   "pushed": "2026-12-18",
+   "topics": [],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo",
+     "gt3"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "Nenkai/OpenAdhoc": {
+   "slug": "Nenkai/OpenAdhoc",
+   "stars": 53,
+   "lic_api": "GPL-3.0",
+   "desc": "Open-source re-implementation of Gran Turismo Scripts",
+   "pushed": "2026-12-07",
+   "topics": [],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "0xbiel/armGT": {
+   "slug": "0xbiel/armGT",
+   "stars": 52,
+   "lic_api": "GPL-2.0",
+   "desc": "Experimental project to run Gran Turismo 7 (PS4) natively on Apple Silicon Macs through ahead-of-time recompilation and Metal graphics translation",
+   "pushed": "2026-12-28",
+   "topics": [
+    "apple-silicon",
+    "arm64",
+    "gran-turismo-7",
+    "gt7",
+    "macos",
+    "metal",
+    "ps4"
+   ],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "Nenkai/GTToolsSharp": {
+   "slug": "Nenkai/GTToolsSharp",
+   "stars": 48,
+   "lic_api": "MIT",
+   "desc": "Gran Turismo 5/6/S/7 Volume Unpacker. 5/6 PDIPFS repacker.",
+   "pushed": "2026-11-10",
+   "topics": [
+    "gran-turismo",
+    "gt5",
+    "gt6"
+   ],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "lowbit/gt7-enhanced-edition": {
+   "slug": "lowbit/gt7-enhanced-edition",
+   "stars": 43,
+   "lic_api": "GPL-3.0",
+   "desc": "Gran Turismo 7 offline on a jailbroken PS5: online to offline career converter, fairer prizes, automatic backups. PS5 payload for GT7 1.71.",
+   "pushed": "2026-12-29",
+   "topics": [],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo",
+     "gt7"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "MrGoodGuy2144/OpenGT4": {
+   "slug": "MrGoodGuy2144/OpenGT4",
+   "stars": 37,
+   "lic_api": "GPL-3.0",
+   "desc": "Unofficial native PC port of Gran Turismo 4, reimplemented in C. Bring your own disc.",
+   "pushed": "2026-10-13",
+   "topics": [],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "gustavocanepa/gt4-native": {
+   "slug": "gustavocanepa/gt4-native",
+   "stars": 37,
+   "lic_api": "GPL-3.0",
+   "desc": "Native PC port of Gran Turismo 4 (early planning): no PS2 emulation, no translated game code in the product. Built on gt4-decomp. No playable build yet.",
+   "pushed": "2026-10-19",
+   "topics": [],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo",
+     "gt4",
+     "ps2",
+     "decomp"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   },
+   "clase_de_descarte": "ANTI:videojuego_de_coches"
+  },
+  "TechBeme/Palworld": {
+   "slug": "TechBeme/Palworld",
+   "stars": 12,
+   "lic_api": null,
+   "desc": "🎮 Guia completo para criar e gerenciar seu próprio servidor dedicado de Palworld gratuitamente usando Docker e Docker Compose. Inclui configuração de hospedagem, instalação, atualizações, backups e co",
+   "pushed": "2026-09-01",
+   "topics": [
+    "aws",
+    "dedicated-server",
+    "docker",
+    "docker-compose",
+    "game-server",
+    "google-cloud",
+    "linux-server",
+    "oracle-cloud",
+    "palworld",
+    "palworld-docker",
+    "palworld-server",
+    "server-hosting",
+    "servidor-dedicado",
+    "ubuntu"
+   ],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [
+     "servidor dedicado"
+    ],
+    "viaje_propio": [],
+    "clase_anti": [
+     "hosting_web"
+    ]
+   },
+   "clase_de_descarte": "ANTI:hosting_web"
+  },
+  "cezarcallado/Concord": {
+   "slug": "cezarcallado/Concord",
+   "stars": 11,
+   "lic_api": "MIT",
+   "desc": "app de conversa por voz(com hospedagem local) que possibilita webcam e compartilhamento de tela em tempo real.",
+   "pushed": "2026-11-12",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "discloud/vscode-discloud": {
+   "slug": "discloud/vscode-discloud",
+   "stars": 10,
+   "lic_api": "Apache-2.0",
+   "desc": "Esta extensão facilita a hospedagem e o gerenciamento de aplicações na Discloud pelo Visual Studio Code.",
+   "pushed": "2026-12-28",
+   "topics": [
+    "discloud",
+    "vscode"
+   ],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "samucamg/verodesk-cdn-github": {
+   "slug": "samucamg/verodesk-cdn-github",
+   "stars": 6,
+   "lic_api": null,
+   "desc": "Use o Espaço do Próprio github para Criar um CDN para imagens, áudios, pdfs gratuitamente sem necessitar de hospedagem.",
+   "pushed": "2026-12-05",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "aryarajalves/clone-vturb": {
+   "slug": "aryarajalves/clone-vturb",
+   "stars": 5,
+   "lic_api": null,
+   "desc": "Esse projeto é focado em criar as funcionalidades de hospedagem de video do vturb.",
+   "pushed": "2026-12-17",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "rafa-trindade/pdp-analytics-engineering": {
+   "slug": "rafa-trindade/pdp-analytics-engineering",
+   "stars": 5,
+   "lic_api": null,
+   "desc": "Implementação, modelagem e consumo de Data Warehouse utilizando Airflow, DBT e Power BI, integrando dados transacionais do projeto pdp-hospedagem.",
+   "pushed": "2026-06-11",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "rindermaster/tomate-cp": {
+   "slug": "rindermaster/tomate-cp",
+   "stars": 3,
+   "lic_api": "MIT",
+   "desc": "O painel de hospedagem web ultra-leve para TV Boxes, SBCs e dispositivos de baixo consumo (< 30MB RAM)",
+   "pushed": "2026-10-30",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "htmlybr/skills": {
+   "slug": "htmlybr/skills",
+   "stars": 3,
+   "lic_api": "MIT",
+   "desc": "Hospedagem de site grátis para agentes de IA: skill htmly-publish, plugin do Claude Code e extensão do Gemini CLI para publicar HTML no HTMLy (htmly.com.br) via MCP. Host static HTML sites from Claude",
+   "pushed": "2026-10-01",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-code-plugin",
+    "gemini-cli-extension",
+    "mcp",
+    "mcp-server",
+    "static-hosting"
+   ],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [
+     "hospedagem de site"
+    ],
+    "viaje_propio": [],
+    "clase_anti": [
+     "hosting_web"
+    ]
+   },
+   "clase_de_descarte": "ANTI:hosting_web"
+  },
+  "felipefernandees/painel-monitoramento": {
+   "slug": "felipefernandees/painel-monitoramento",
+   "stars": 2,
+   "lic_api": "MIT",
+   "desc": "Painel com o mapa da sua infraestrutura (sistemas, bancos, hospedagem, IAs, custos), cofre cifrado e CLI pro Claude. Instalação guiada pelo próprio Claude.",
+   "pushed": "2026-12-23",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "cezarmussoilec/relatorio_chamados_glpi": {
+   "slug": "cezarmussoilec/relatorio_chamados_glpi",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "Painel web de chamados do GLPI com indicadores de demanda, backlog, SLA e satisfação, coleta incremental via API REST e hospedagem interna no IIS.",
+   "pushed": "2026-12-16",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "guuzanotti/LinkDown": {
+   "slug": "guuzanotti/LinkDown",
+   "stars": 2,
+   "lic_api": "NOASSERTION",
+   "desc": "LinkDown — Gerenciador de downloads para PS5 com suporte a links diretos, sites de hospedagem, Torrent e Magnet. Extração de ZIP, RAR e 7Z, instalação de PKG, gerenciamento de arquivos, suporte a SSD,",
+   "pushed": "2026-12-16",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "LeonardoMarques7/ProjetoDormeAqui": {
+   "slug": "LeonardoMarques7/ProjetoDormeAqui",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "DormeAqui é uma aplicação web full-stack de hospedagem que permite que usuários anunciem acomodações e que outros usuários realizem reservas de forma simples e segura. A plataforma oferece gerenciamen",
+   "pushed": "2026-06-03",
+   "topics": [
+    "desenvolvimento-back-end",
+    "desenvolvimento-de-sistemas",
+    "desenvolvimento-front-end",
+    "desenvolvimento-fullstack",
+    "desenvolvimento-web"
+   ],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [
+     "reservas"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "kimuraaa013/orbita-v2-projeto": {
+   "slug": "kimuraaa013/orbita-v2-projeto",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "Projeto de conclusão de curso da Escola da Nuvem (EDN). O Órbita é um site com arquitetura serverless na AWS, usando S3, CloudFront, WAF e Route 53 para hospedagem e entrega segura, além de API Gatewa",
+   "pushed": "2026-11-07",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "Anaaclra/HospedagemAPI": {
+   "slug": "Anaaclra/HospedagemAPI",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Sistema RESTful para reservas de hotéis, permitindo pesquisa, reserva e gerenciamento de hospedagens. Integra banco de dados, pagamentos, APIs de mapas para localização e avaliações de usuários. Desen",
+   "pushed": "2026-06-10",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [
+     "reserva",
+     "reservas"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "JimmyJacke/github.io": {
+   "slug": "JimmyJacke/github.io",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Hospedagem ",
+   "pushed": "2026-12-11",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "diegocastro1087/React-Tasks": {
+   "slug": "diegocastro1087/React-Tasks",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Hospedagem abaixo",
+   "pushed": "2026-11-14",
+   "topics": [
+    "css",
+    "frontend",
+    "javascript",
+    "prop-types",
+    "react",
+    "react-hooks",
+    "task-manager",
+    "web-app"
+   ],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "heberttilima/sistema-hospedagem": {
+   "slug": "heberttilima/sistema-hospedagem",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "",
+   "pushed": "2026-11-19",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "matheusbutyn/sistema_hospedagem": {
+   "slug": "matheusbutyn/sistema_hospedagem",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Aplicação WEB de Hospedagem usando Node.js e MySQL",
+   "pushed": "2026-06-09",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "RafaelNeves1/Reserva_Hospedagem": {
+   "slug": "RafaelNeves1/Reserva_Hospedagem",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Sistema de reserva de hospedagem.",
+   "pushed": "2026-06-02",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [
+     "reserva"
+    ],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_VIAJE_PROPIO"
+  },
+  "hospedagemdesitesbrasil/hospedagemdesitesbrasil.github.io": {
+   "slug": "hospedagemdesitesbrasil/hospedagemdesitesbrasil.github.io",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Blog em uma página da Zinn Digital®: lista de verificação antes de renovar a hospedagem de sites. Hospedagem WordPress, VPS, domínios e e-mail em português.",
+   "pushed": "2026-10-26",
+   "topics": [
+    "brasil",
+    "dominios",
+    "github-pages",
+    "hospedagem-wordpress",
+    "ospedagem-de-sites",
+    "portugues",
+    "site-estatico",
+    "vps",
+    "zinn-digital"
+   ],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [
+     "hospedagem de sites",
+     "vps"
+    ],
+    "viaje_propio": [],
+    "clase_anti": [
+     "hosting_web"
+    ]
+   },
+   "clase_de_descarte": "ANTI:hosting_web"
+  },
+  "Frostbr00/guia-hospedagem-web-gratis": {
+   "slug": "Frostbr00/guia-hospedagem-web-gratis",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Guia completo e original em Português para hospedar sites gratuitamente (HTML, CSS, JS, PHP, MySQL, Node.js, React, Vue, Python)",
+   "pushed": "2026-07-21",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "riquelima805/vagalun": {
+   "slug": "riquelima805/vagalun",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "Cdn lite e Hospedagem descentralizada",
+   "pushed": "2026-12-06",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "JaquelineIngridy/PontoCertoAmendoim.github.io": {
+   "slug": "JaquelineIngridy/PontoCertoAmendoim.github.io",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Usando a Hospedagem do github",
+   "pushed": "2026-06-08",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "devmiscom/sistema-projetos-servicos-planos-hospedagem": {
+   "slug": "devmiscom/sistema-projetos-servicos-planos-hospedagem",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "CLAUDE sistema-projetos-servicos-planos-hospedagem",
+   "pushed": "2026-09-29",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "samucamg/imagens": {
+   "slug": "samucamg/imagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Hospedagem de Imagem dos meus projetos",
+   "pushed": "2026-12-27",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "controleestoque-gif/ficha-tecnica-luzitana": {
+   "slug": "controleestoque-gif/ficha-tecnica-luzitana",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Repositorio para hospedagem do codex ficha tecnica luzitana",
+   "pushed": "2026-10-29",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "MickaelAlexsander/crm-autohospedado": {
+   "slug": "MickaelAlexsander/crm-autohospedado",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "Um CRM para pequenos negócios com hospedagem local com Docker.",
+   "pushed": "2026-10-26",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  },
+  "emersonjps/landingPagePerson": {
+   "slug": "emersonjps/landingPagePerson",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Site pessoal para hospedagem de informações profissionais de meu protifolio. ",
+   "pushed": "2026-06-22",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "clase_de_descarte": "sin_DOMINIO"
+  }
+ },
+ "positiva_nueva_del_recorrido": {
+  "Sambal404/system-reservasi-hotel": {
+   "slug": "Sambal404/system-reservasi-hotel",
+   "stars": 4,
+   "lic_api": "MIT",
+   "desc": "",
+   "pushed": "2026-09-12",
+   "topics": [],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "hotel"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "hotel"
+    ],
+    "clase_anti": []
+   }
+  },
+  "daniellopezcabrera/cbtis47-db-turismo-2026": {
+   "slug": "daniellopezcabrera/cbtis47-db-turismo-2026",
+   "stars": 4,
+   "lic_api": null,
+   "desc": "Agencia de turismo que registra vuelos y viajes en trolebús diseñada de forma clara y sencilla de entender para los usuarios.",
+   "pushed": "2026-06-12",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes",
+     "turismo"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes",
+     "turismo"
+    ],
+    "clase_anti": []
+   }
+  },
+  "Parzi-Py/opentrip": {
+   "slug": "Parzi-Py/opentrip",
+   "stars": 3,
+   "lic_api": "MIT",
+   "desc": "ERP Open Source para agencias de viajes enfocado en el control integral de inventario, bloqueos grupales, reservas, finanzas y cobranza, con soporte para base de datos local (SQLite) o servidor remoto",
+   "pushed": "2026-11-30",
+   "topics": [
+    "customtkinter",
+    "erp",
+    "inventory-management",
+    "open-source",
+    "python",
+    "sqlite",
+    "supabase",
+    "travel-agency"
+   ],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes",
+     "reservas"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "AhslyBeltran/Agencia-de-viajes-Ahsly": {
+   "slug": "AhslyBeltran/Agencia-de-viajes-Ahsly",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "agencia de viajes",
+   "pushed": "2026-08-20",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "monsalveandres0422-lang/agencia-de-viajes": {
+   "slug": "monsalveandres0422-lang/agencia-de-viajes",
+   "stars": 2,
+   "lic_api": "NOASSERTION",
+   "desc": "actividad agencia de viajes",
+   "pushed": "2026-07-27",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "LeslieEspinoza/GlobalTours": {
+   "slug": "LeslieEspinoza/GlobalTours",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "App de agencia de viajes ",
+   "pushed": "2026-11-10",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "dhardi007/PCE-Agencia": {
+   "slug": "dhardi007/PCE-Agencia",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "Proyecto: App de Financias y Viajes",
+   "pushed": "2026-08-24",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "Inacap2026-POOS-PM/Servicio_Aventura_DiegoLagos_FranciscoAninir_MatiasAvello": {
+   "slug": "Inacap2026-POOS-PM/Servicio_Aventura_DiegoLagos_FranciscoAninir_MatiasAvello",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "proyecto programación de una agencias de viajes Turisticos",
+   "pushed": "2026-12-18",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "cgarza880615/erp-agencia-viajes": {
+   "slug": "cgarza880615/erp-agencia-viajes",
+   "stars": 2,
+   "lic_api": "NOASSERTION",
+   "desc": "Sistema ERP/CRM open source para agencias de viajespequeñas. FastAPI + SQLite + Asistente IA integrado.",
+   "pushed": "2026-09-27",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "Tomasbruno03/Agencia-Tp": {
+   "slug": "Tomasbruno03/Agencia-Tp",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Agencia de viajes",
+   "pushed": "2026-08-30",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "germanyesid612-web/Agencia-de-Viajes-German-Garcia-": {
+   "slug": "germanyesid612-web/Agencia-de-Viajes-German-Garcia-",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Agencia de Viajes ",
+   "pushed": "2026-08-19",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "preciadolaura202-cyber/Web-Agencia-de-Viajes": {
+   "slug": "preciadolaura202-cyber/Web-Agencia-de-Viajes",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Web Agencia de Viajes",
+   "pushed": "2026-08-20",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "DeezyDragon0107/FlightPal": {
+   "slug": "DeezyDragon0107/FlightPal",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Proyecto de agencia de viajes",
+   "pushed": "2026-07-30",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "Turisteandoevyt/turisteando-web": {
+   "slug": "Turisteandoevyt/turisteando-web",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Sitio web de Turisteando Agencia de Viajes",
+   "pushed": "2026-10-17",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "eddie-dev-ca/agencia-viajes": {
+   "slug": "eddie-dev-ca/agencia-viajes",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Página de agencia de viajes hecha en HTML puro. Proyecto de práctica mientras aprendo desarrollo web.",
+   "pushed": "2026-10-13",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "JoseeeL97/Agencia-de-Viajes": {
+   "slug": "JoseeeL97/Agencia-de-Viajes",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "",
+   "pushed": "2026-08-19",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "akamilo-a11y/Agencia-de-viajes-": {
+   "slug": "akamilo-a11y/Agencia-de-viajes-",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Trabajo en clase",
+   "pushed": "2026-08-19",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "JaimeMontanez/Agencia-de-viajes": {
+   "slug": "JaimeMontanez/Agencia-de-viajes",
+   "stars": 1,
+   "lic_api": "NOASSERTION",
+   "desc": "",
+   "pushed": "2026-07-06",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "UlisesRp/PST": {
+   "slug": "UlisesRp/PST",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "pagina de agencia de viajes pink sky travel",
+   "pushed": "2026-09-25",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "travel",
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "travel",
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "fybersec/agencia-viajes-sqlserver": {
+   "slug": "fybersec/agencia-viajes-sqlserver",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "Base de datos de una agencia de viajes en SQL Server, documentada paso a paso: diseño, tablas, datos, consultas y normalización.",
+   "pushed": "2026-11-08",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "JoelNarvaez/Agencia_de_Viajes_Sistema_de_Reservaciones": {
+   "slug": "JoelNarvaez/Agencia_de_Viajes_Sistema_de_Reservaciones",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Aplicación web Full Stack desarrollada con React y Node.js que permite la gestión de destinos turísticos, paquetes de viaje y reservaciones.",
+   "pushed": "2026-06-20",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viaje",
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viaje",
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "Sergiops2001/MinsaitViajes": {
+   "slug": "Sergiops2001/MinsaitViajes",
+   "stars": 1,
+   "lic_api": "Apache-2.0",
+   "desc": "Proyecto de Adobe Experience Manager, con temática de agencia de viajes.",
+   "pushed": "2026-06-18",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "axander96/paginayomilkatours": {
+   "slug": "axander96/paginayomilkatours",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "pagina web para la agencia de viajes yomilka tours",
+   "pushed": "2026-08-10",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "ArcanaCorp/saas-travel-crm": {
+   "slug": "ArcanaCorp/saas-travel-crm",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "TravelCRM es una plataforma digital diseñada para agencias de viajes y turismo",
+   "pushed": "2026-07-02",
+   "topics": [
+    "nextjs",
+    "react",
+    "supabase",
+    "supabase-auth"
+   ],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "travel",
+     "viajes",
+     "turismo"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "travel",
+     "viajes",
+     "turismo"
+    ],
+    "clase_anti": []
+   }
+  },
+  "JoseDarioGonzalezCha/carrarurquia-ai": {
+   "slug": "JoseDarioGonzalezCha/carrarurquia-ai",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Agente Inteligente sobre la agencia de viaje Carrarurquia",
+   "pushed": "2026-07-08",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viaje"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viaje"
+    ],
+    "clase_anti": []
+   }
+  },
+  "LuanHuanca/Oasis_Frontend": {
+   "slug": "LuanHuanca/Oasis_Frontend",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Se encuentra la parte Frontend para el usuario de la agencia de viajes oasis",
+   "pushed": "2026-06-29",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "MonserratJimenez-24/PaginaViajesHerrera": {
+   "slug": "MonserratJimenez-24/PaginaViajesHerrera",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Practica de una pagina web dedicada a una agencia de viajes, esta pagina web es basica y sirve como practica para el curso de Mujer Digital",
+   "pushed": "2026-06-07",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "Ornel-Dev/Web-Colombia-Ando-Tours": {
+   "slug": "Ornel-Dev/Web-Colombia-Ando-Tours",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Lading Page para una agencia de viajes colombiana. Es un diseño que usa el framework Tailwindcss",
+   "pushed": "2026-07-18",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "GiulianaFnch/SiteViagens": {
+   "slug": "GiulianaFnch/SiteViagens",
+   "stars": 3,
+   "lic_api": null,
+   "desc": "Este projeto é uma aplicação web completa para gerenciar reservas de viagens, hospedagens, passagens aéreas e passeios turísticos. A aplicação permite que os usuários pesquisem, adicionem itens ao car",
+   "pushed": "2026-12-10",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "viagens",
+     "reservas",
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viagens",
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "lucaxaviers/sistema-passagens-python": {
+   "slug": "lucaxaviers/sistema-passagens-python",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "✈️ Sistema de terminal para consulta, reserva e emissão de passagens aéreas em Python.",
+   "pushed": "2026-08-27",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "reserva",
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "Benjamim4ppac/Sistema-de-Controle-de-Passagens-Aereas": {
+   "slug": "Benjamim4ppac/Sistema-de-Controle-de-Passagens-Aereas",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "",
+   "pushed": "2026-07-24",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "Dalifrank-Bel/MONITOR-DE-PASSAGENS-BELEM": {
+   "slug": "Dalifrank-Bel/MONITOR-DE-PASSAGENS-BELEM",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "monitorar preço de passagens aereas",
+   "pushed": "2026-10-28",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "patrickmocsoares-svg/voapassagens": {
+   "slug": "patrickmocsoares-svg/voapassagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "app de busca passagens aereas",
+   "pushed": "2026-07-25",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "Lucas-Eduardo-Karvat/SkyFlow": {
+   "slug": "Lucas-Eduardo-Karvat/SkyFlow",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "sistema de agendamento de passagens aereas",
+   "pushed": "2026-06-20",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "joaopedrofons/rest-api-for-passengers": {
+   "slug": "joaopedrofons/rest-api-for-passengers",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "REST API  site de passagens aéreas",
+   "pushed": "2026-11-28",
+   "topics": [
+    "java",
+    "rest-api",
+    "spring-boot"
+   ],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "RicardoAraujo-Dev/FlyTravels": {
+   "slug": "RicardoAraujo-Dev/FlyTravels",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Sistema de controle de passagens aéreas.",
+   "pushed": "2026-06-22",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "palomavmenezes/buscar-passagens": {
+   "slug": "palomavmenezes/buscar-passagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Buscador de Passagens nas CIAS com Milhas.",
+   "pushed": "2026-09-15",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagens",
+     "milhas"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagens",
+     "milhas"
+    ],
+    "clase_anti": []
+   }
+  },
+  "alefonsecabb/radar-de-viagens": {
+   "slug": "alefonsecabb/radar-de-viagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Monitor diário de barganhas de passagens, hotéis e cruzeiros",
+   "pushed": "2026-12-28",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "viagens",
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viagens",
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "Elildes/imdtravel": {
+   "slug": "Elildes/imdtravel",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "IMDTravel - Vendas de Passagens Aéreas com Tolerância a Falhas",
+   "pushed": "2026-12-14",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "nohancreatv/orbita-observatorio": {
+   "slug": "nohancreatv/orbita-observatorio",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Observatório orbital em tempo real com globo 3D, telemetria e previsão de passagens.",
+   "pushed": "2026-10-17",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "suportes4webstudio-source/radar-passagens": {
+   "slug": "suportes4webstudio-source/radar-passagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "radar",
+   "pushed": "2026-12-06",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "Elliton-Luis/passagens-api": {
+   "slug": "Elliton-Luis/passagens-api",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "",
+   "pushed": "2026-09-15",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "rapelfpan/cacador-de-voos": {
+   "slug": "rapelfpan/cacador-de-voos",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Robô que procura passagens baratas por região no Google Flights e avisa no WhatsApp",
+   "pushed": "2026-12-07",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "voos",
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "voos",
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "SamuelBabora/Gastos_Passagens_Servidores": {
+   "slug": "SamuelBabora/Gastos_Passagens_Servidores",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "",
+   "pushed": "2026-08-23",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "wlricardo/sistema_de_passagens": {
+   "slug": "wlricardo/sistema_de_passagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Sistema desenvolvido para a Avaliação 1 da disciplina de Desenvolvimento Back-End 1 do curso de Tecnologias e Sistemas para Internet, da UFTP campus Toledo",
+   "pushed": "2026-06-08",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "Bielods/Passagens-SQL-Joins": {
+   "slug": "Bielods/Passagens-SQL-Joins",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Projeto prático de faculdade: modelo físico + consultas SQL com junções (cliente, passagem e rota).",
+   "pushed": "2026-09-25",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagem",
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagem",
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "Guztaver/RotaVIX": {
+   "slug": "Guztaver/RotaVIX",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "🚌 Aplicativo de transporte rodoviário — Angular + NestJS + Docker. Busca de passagens, reservas e integração com API.",
+   "pushed": "2026-06-06",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "reservas",
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "reulison/price_prediction": {
+   "slug": "reulison/price_prediction",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "Este script treina modelos de regressão para prever preços de passagens aéreas utilizando Random Forest e Decision Tree.",
+   "pushed": "2026-06-29",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "Thuziin/Sistema-de-Controle-de-Reserva-de-Passagens": {
+   "slug": "Thuziin/Sistema-de-Controle-de-Reserva-de-Passagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "",
+   "pushed": "2026-07-02",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "reserva",
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "murandido/sistema-de-controle-de-emissoes": {
+   "slug": "murandido/sistema-de-controle-de-emissoes",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Banco de dados de um Sistema de Controle de Emissões de Passagens com Pontos de Fidelidade, desenvolvido em PostgreSQL como trabalho acadêmico.",
+   "pushed": "2026-06-11",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "lui5henrique/painel_custo_viagem-AGU": {
+   "slug": "lui5henrique/painel_custo_viagem-AGU",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Dashboard executivo de custos de viagem (diárias e passagens) da SAD 5ª Região — AGU, com KPIs, filtros e gráficos em HTML/JS + Tailwind + Chart.js.",
+   "pushed": "2026-09-10",
+   "topics": [
+    "agu",
+    "chartjs",
+    "dashboard",
+    "html",
+    "javascript",
+    "tailwindcss"
+   ],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "viagem",
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viagem",
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "pedroherinque04193/Aplicativo-de-excurs-o-e-pacote-de-viagem-": {
+   "slug": "pedroherinque04193/Aplicativo-de-excurs-o-e-pacote-de-viagem-",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Aplicativo de excursão e viagem e hospedagem ",
+   "pushed": "2026-06-24",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [
+     "viagem"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viagem"
+    ],
+    "clase_anti": []
+   }
+  }
+ },
+ "retirados_de_la_positiva": {
+  "DevNoshi/site-ensinamentos": {
+   "slug": "DevNoshi/site-ensinamentos",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "Site criado para aprofundar os estudos da bíblia e suas passagens",
+   "pushed": "2026-10-24",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "LPSS10/Sao-Miguel-Arcanjo": {
+   "slug": "LPSS10/Sao-Miguel-Arcanjo",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Portal litúrgico dedicado a São Miguel Arcanjo desenvolvido em React com Vite, reunindo orações filtráveis, passagens bíblicas e registo de intenções.",
+   "pushed": "2026-12-25",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "RogerioLimas/bible-mcp": {
+   "slug": "RogerioLimas/bible-mcp",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Servidor MCP que expõe o texto bíblico (versões ARA/ARC/NVI) como ferramentas para agentes de IA buscarem versículos, passagens ou capítulos inteiros.",
+   "pushed": "2026-10-11",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  }
+ },
+ "ya_publicados_en_la_kb": {
+  "LiamVitor/hotel-management-system": {
+   "slug": "LiamVitor/hotel-management-system",
+   "stars": 6,
+   "lic_api": null,
+   "desc": "Sistema de gerenciamento de hotel e pousada em Python: cadastro de hóspedes e quartos, reservas, check-in/check-out e validações.",
+   "pushed": "2026-11-25",
+   "topics": [],
+   "aguja": "reservas",
+   "motivo": {
+    "dominio": [
+     "hotel",
+     "reservas",
+     "pousada",
+     "check-in"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "hotel",
+     "pousada"
+    ],
+    "clase_anti": []
+   }
+  },
+  "alejoxpp/Aventura-Global-Senda-Explorer": {
+   "slug": "alejoxpp/Aventura-Global-Senda-Explorer",
+   "stars": 5,
+   "lic_api": null,
+   "desc": "Web de agencia de viajes",
+   "pushed": "2026-08-20",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "Sagitaurus3/JOYWASI-PER-TRAVEL": {
+   "slug": "Sagitaurus3/JOYWASI-PER-TRAVEL",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Agencia de viajes que asesora en los destinos turisticos sobre Peru.",
+   "pushed": "2026-07-30",
+   "topics": [],
+   "aguja": "agencia de viajes",
+   "motivo": {
+    "dominio": [
+     "travel",
+     "viajes"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "travel",
+     "viajes"
+    ],
+    "clase_anti": []
+   }
+  },
+  "bambucode/catalogos_sat_JSON": {
+   "slug": "bambucode/catalogos_sat_JSON",
+   "stars": 84,
+   "lic_api": null,
+   "desc": "Catálogos de CFDI 3.3 / 4.0 en formato JSON actualizados en tiempo real desde la página del SAT",
+   "pushed": "2026-12-19",
+   "topics": [
+    "cfdi",
+    "cfdi-mexico",
+    "facturacion",
+    "facturacion-electronica",
+    "json"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   }
+  },
+  "FiscalAPI/fiscalapi-net": {
+   "slug": "FiscalAPI/fiscalapi-net",
+   "stars": 70,
+   "lic_api": "MPL-2.0",
+   "desc": "Crea facturas CFDI en .NET consumiendo el api de fiscalapi. Factura sin dolor!!",
+   "pushed": "2026-12-25",
+   "topics": [
+    "cfdi",
+    "cfdi40",
+    "factura",
+    "facturacion",
+    "facturacion-electronica",
+    "fiscalapi",
+    "sat"
+   ],
+   "aguja": "facturacion",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   }
+  },
+  "pez2k/gt2tools": {
+   "slug": "pez2k/gt2tools",
+   "stars": 42,
+   "lic_api": null,
+   "desc": "Gran Turismo related tooling and research code, primarily for GT1 and GT2.",
+   "pushed": "2026-12-24",
+   "topics": [],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo",
+     "gt1",
+     "gt2",
+     "gt2tools"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   }
+  },
+  "ghosthack/turismo": {
+   "slug": "ghosthack/turismo",
+   "stars": 36,
+   "lic_api": "NOASSERTION",
+   "desc": "A lightweight Sinatra/Express-style Java web framework -- zero-dependency embedded HTTP server or Jakarta Servlet deployment",
+   "pushed": "2026-12-28",
+   "topics": [
+    "http-server",
+    "jakarta-ee",
+    "java",
+    "lightweight",
+    "maven-central",
+    "microframework",
+    "rest-api",
+    "routing",
+    "servlet",
+    "sinatra",
+    "web-framework"
+   ],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": []
+   }
+  },
+  "jbhoorasingh/gt7-datalogger": {
+   "slug": "jbhoorasingh/gt7-datalogger",
+   "stars": 34,
+   "lic_api": "MIT",
+   "desc": "Capture, record, and analyze Gran Turismo 7 telemetry. Live driving readouts, multi-lap comparison across ~20 channels, corner-by-corner tire and suspension analysis, chassis event detection, fuel str",
+   "pushed": "2026-12-25",
+   "topics": [
+    "datalogger",
+    "gran-turismo-7",
+    "granturismo",
+    "granturismo7",
+    "gt7",
+    "obs-overlay",
+    "obs-overlays",
+    "sim-racing",
+    "simracing",
+    "telemetry"
+   ],
+   "aguja": "turismo",
+   "motivo": {
+    "dominio": [
+     "turismo"
+    ],
+    "anti": [
+     "gran turismo",
+     "gt7",
+     "datalogger"
+    ],
+    "viaje_propio": [
+     "turismo"
+    ],
+    "clase_anti": [
+     "videojuego_de_coches"
+    ]
+   }
+  },
+  "brunoteixeiralc/bsb_track_price": {
+   "slug": "brunoteixeiralc/bsb_track_price",
+   "stars": 6,
+   "lic_api": null,
+   "desc": "✈️ Monitor automatizado de passagens aéreas e milhas. Notifica no Telegram quando voos (saindo de BSB ou outras origens) baixam de preço. Roda 100% via GitHub Actions com histórico em SQLite e bot int",
+   "pushed": "2026-09-30",
+   "topics": [
+    "flight",
+    "flight-tracking",
+    "github-actions",
+    "google-flights",
+    "miles",
+    "prices",
+    "scraper",
+    "telegrambot",
+    "tracking",
+    "travel"
+   ],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "voos",
+     "passagens",
+     "milhas"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "voos",
+     "passagens",
+     "milhas"
+    ],
+    "clase_anti": []
+   }
+  },
+  "Medeiroshenrique/international-flight-booking-api": {
+   "slug": "Medeiroshenrique/international-flight-booking-api",
+   "stars": 5,
+   "lic_api": null,
+   "desc": "Uma API Web de uma empresa de passagens aéreas  com ASP .NET Core usando o padrão MVC conectando-se à base de dados SQL Server via Entity Framework Core",
+   "pushed": "2026-09-04",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "flight",
+     "booking",
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "flight",
+     "passagens",
+     "booking"
+    ],
+    "clase_anti": []
+   }
+  },
+  "DevNoshi/site-ensinamentos": {
+   "slug": "DevNoshi/site-ensinamentos",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "Site criado para aprofundar os estudos da bíblia e suas passagens",
+   "pushed": "2026-10-24",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagens"
+    ],
+    "anti": [
+     "biblia",
+     "bíblia"
+    ],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": [
+     "religioso"
+    ]
+   }
+  },
+  "WandersonGSantos/compra-de-passagens": {
+   "slug": "WandersonGSantos/compra-de-passagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "",
+   "pushed": "2026-12-29",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagens"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": []
+   }
+  },
+  "danpiz/MilhasAlerta": {
+   "slug": "danpiz/MilhasAlerta",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Monitor de deals de passagens aéreas no Brasil (milhas e reais) com alerta no Telegram",
+   "pushed": "2026-12-29",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagens",
+     "milhas"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "passagens",
+     "milhas"
+    ],
+    "clase_anti": []
+   }
+  },
+  "LPSS10/Sao-Miguel-Arcanjo": {
+   "slug": "LPSS10/Sao-Miguel-Arcanjo",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Portal litúrgico dedicado a São Miguel Arcanjo desenvolvido em React com Vite, reunindo orações filtráveis, passagens bíblicas e registo de intenções.",
+   "pushed": "2026-12-25",
+   "topics": [
+    "css-flexbox",
+    "css-grid",
+    "css-modules",
+    "css3",
+    "frontend",
+    "frontend-development",
+    "frontend-web",
+    "javascript",
+    "react",
+    "vite",
+    "vite-react",
+    "vitejs-react"
+   ],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagens"
+    ],
+    "anti": [
+     "arcanjo"
+    ],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": [
+     "religioso"
+    ]
+   }
+  },
+  "RogerioLimas/bible-mcp": {
+   "slug": "RogerioLimas/bible-mcp",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Servidor MCP que expõe o texto bíblico (versões ARA/ARC/NVI) como ferramentas para agentes de IA buscarem versículos, passagens ou capítulos inteiros.",
+   "pushed": "2026-10-11",
+   "topics": [],
+   "aguja": "passagens",
+   "motivo": {
+    "dominio": [
+     "passagens"
+    ],
+    "anti": [
+     "biblico",
+     "bíblico"
+    ],
+    "viaje_propio": [
+     "passagens"
+    ],
+    "clase_anti": [
+     "religioso"
+    ]
+   }
+  },
+  "igorpalazzo/HospedagemPets": {
+   "slug": "igorpalazzo/HospedagemPets",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "",
+   "pushed": "2026-10-10",
+   "topics": [],
+   "aguja": "hospedagem",
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   }
+  }
+ },
+ "agujas": [
+  "reservas",
+  "agencia de viajes",
+  "facturacion",
+  "turismo",
+  "passagens",
+  "hospedagem"
+ ],
+ "desde": "2026-06-01",
+ "errores_de_api": [],
+ "n": {
+  "positiva": 53,
+  "negativa": 112,
+  "positiva_nueva": 52,
+  "retirados": 3,
+  "ya": 16
+ },
+ "DISJUNCION_comprobada": {
+  "interseccion_positiva_negativa": [],
+  "es_disjunto": true
+ }
+}

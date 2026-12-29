@@ -1,0 +1,478 @@
+{
+ "serie": 44,
+ "id_publicado": 44,
+ "serie_pasada_anterior": 43,
+ "campo_rotation_json": 23,
+ "ids_por_debajo_del_campo": 21,
+ "regla": "obligacion 124: serie(N-1) del ARTEFACTO + 1, nunca la forma tipografica ni el campo",
+ "colision_cruda": [
+  {
+   "fichero": "agents/trending.md",
+   "contexto": " **NL** | #204 (11/3), #223 (2/4), #295 (10/5), #361 (9/6), #443 (22/7), #551 (20/10), #",
+   "caracter_siguiente": "3",
+   "ES_PREFIJO_DE_OTRO_ID": true
+  },
+  {
+   "fichero": "agents/trending.md",
+   "contexto": "ba condicionado a que la   autenticación pasiva pasara**. - #440 (2026-07-23), **BUG**: ",
+   "caracter_siguiente": "0",
+   "ES_PREFIJO_DE_OTRO_ID": true
+  }
+ ],
+ "colision_real": [],
+ "sondas": [
+  {
+   "aguja": "anti_cjk",
+   "total_count": 8,
+   "devueltos": 8,
+   "DOMINIO_si": 0,
+   "DOMINIO_no": 8,
+   "ya_en_la_kb": 0,
+   "mediana_estrellas": 0.0,
+   "si": [],
+   "no": [
+    {
+     "slug": "prezis/polyglot",
+     "estrellas": 2,
+     "desc": "Write in your native language, Claude Code responds in English. Local-GPU translation + multi-layer anti-bypas",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "ZackO2o/memory-engine",
+     "estrellas": 1,
+     "desc": "Three-layer anti-amnesia memory system for OpenClaw. SQLite FTS5, BM25 + CJK bigram search, temporal decay. 0-",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Konoyo-014/antigravity-pdf-cjk-fix",
+     "estrellas": 0,
+     "desc": "Update-proof, Google-signature-preserving PDF Chinese/CJK rendering fix (offline CMaps & standard fonts) and o",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "JYZ-LESLIE/x-pow-redteam-linter",
+     "estrellas": 0,
+     "desc": "Deterministic anti-Goodhart Red-Team linter & X (Twitter) 280-unit CJK fold simulator + Claude Code / Antigrav",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "YuntaoOvO/font-priority-chooser",
+     "estrellas": 0,
+     "desc": "Top-bar menu for global fonts, CJK fallback order, grayscale anti-aliasing and hinting — user-level fontconfig",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "931258065/deepseek-quota-watch",
+     "estrellas": 0,
+     "desc": "DeepSeek API quota & daily-usage watch for M5Stack StopWatch (ESP32-S3, round AMOLED) - Apple-Watch-style gaug",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "zerogaara/ae-packaging-skill",
+     "estrellas": 0,
+     "desc": "Anti-AI-slop, non-template After Effects motion graphics packaging Agent Skill (v1.6) — 6-axis design grammar,",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "silentycj/vn-localization-skill",
+     "estrellas": 0,
+     "desc": "End-to-end Visual Novel / Galgame localization skill for Antigravity: REA reverse engineering, registry/LE-fre",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    }
+   ]
+  },
+  {
+   "aguja": "语料",
+   "total_count": 3248,
+   "devueltos": 30,
+   "DOMINIO_si": 0,
+   "DOMINIO_no": 30,
+   "ya_en_la_kb": 5,
+   "mediana_estrellas": 4084.5,
+   "si": [],
+   "no": [
+    {
+     "slug": "fighting41love/funNLP",
+     "estrellas": 85305,
+     "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "forthespada/CS-Books",
+     "estrellas": 28301,
+     "desc": "🔥🔥超过1000本的计算机经典书籍、个人笔记资料以及本人在各平台发表文章中所涉及的资源等。书籍资源包括C/C++、Java、Python、Go语言、数据结构与算法、操作系统、后端架构、计算机系统知识、数据库、计算机网络、",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Dujltqzv/Some-Many-Books",
+     "estrellas": 28007,
+     "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "larashero3-dotcom/lieflat-less-ai-tone",
+     "estrellas": 11572,
+     "desc": "一个基于 520 万字语料统计的去 AI 味 skill · An AI-tone removal skill grounded in a 5.2-million-character corpus study",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "brightmart/nlp_chinese_corpus",
+     "estrellas": 9949,
+     "desc": "大规模中文自然语言处理语料  Large Scale Chinese Corpus for NLP",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "WangRongsheng/awesome-LLM-resources",
+     "estrellas": 9232,
+     "desc": "🧑‍🚀 全世界最好的LLM资料总结（多模态生成、Agent、辅助编程、AI审稿、数据处理、模型训练、模型推理、o1 模型、MCP、小语言模型、视觉语言模型） | Summary of the world's best L",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "0voice/Introduction-to-Golang",
+     "estrellas": 8135,
+     "desc": "【未来服务器端编程语言】最全空降golang资料补给包（满血战斗），包含文章，书籍，作者论文，理论分析，开源框架，云原生，大佬视频，大厂实战分享ppt",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "crownpku/Awesome-Chinese-NLP",
+     "estrellas": 7915,
+     "desc": "A curated list of resources for Chinese NLP 中文自然语言处理相关资料",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "SophonPlus/ChineseNlpCorpus",
+     "estrellas": 6632,
+     "desc": "搜集、整理、发布 中文 自然语言处理 语料/数据集，与 有志之士 共同 促进 中文 自然语言处理 的 发展。",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "unknwon/go-study-index",
+     "estrellas": 6627,
+     "desc": "Go 语言学习资料索引",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "cirosantilli/x86-bare-metal-examples",
+     "estrellas": 5504,
+     "desc": "Dozens of minimal operating systems to learn x86 system programming. Tested on Ubuntu 17.10 host in QEMU 2.10 ",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "InsaneLife/ChineseNLPCorpus",
+     "estrellas": 4633,
+     "desc": "中文自然语言处理数据集，平时做做实验的材料。欢迎补充提交合并。",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    }
+   ]
+  },
+  {
+   "aguja": "NeTEx",
+   "total_count": 883,
+   "devueltos": 30,
+   "DOMINIO_si": 2,
+   "DOMINIO_no": 28,
+   "ya_en_la_kb": 19,
+   "mediana_estrellas": 35.0,
+   "si": [
+    {
+     "slug": "hove-io/transit_model",
+     "estrellas": 74,
+     "desc": "Managing transit data with Rust",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [
+       "transit"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "transit"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "entur/netex-gtfs-converter-java",
+     "estrellas": 13,
+     "desc": "Convert a NeTEx dataset into a GTFS dataset",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [
+       "gtfs"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "gtfs"
+      ],
+      "clase_anti": []
+     }
+    }
+   ],
+   "no": [
+    {
+     "slug": "Pennyw0rth/NetExec",
+     "estrellas": 6174,
+     "desc": "The Network Execution Tool",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "motis-project/motis",
+     "estrellas": 666,
+     "desc": "multimodal routing, geocoding, and map tiles",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Pennyw0rth/NetExec-Lab",
+     "estrellas": 549,
+     "desc": "Lab used for workshop and CTF",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "rodneyviana/netext",
+     "estrellas": 255,
+     "desc": "WinDbg extension for data mining managed heap. It also includes commands to list http request, wcf services, W",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "seriotonctf/NetExec-Cheatsheet",
+     "estrellas": 242,
+     "desc": "A cheatsheet for NetExec",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "TransmodelEcosystem/NeTEx",
+     "estrellas": 146,
+     "desc": "NeTEx (Network Timetable Exchange) - CEN/TS 16614 series dedicated to the exchange of Public transport static ",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "mpgn/NetExec-mcp",
+     "estrellas": 127,
+     "desc": "NetExec MCP",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Pennyw0rth/NetExec-Wiki",
+     "estrellas": 81,
+     "desc": "This is the repository which is synced to the gitbook wiki at https://www.netexec.wiki/",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "mahrz24/netext",
+     "estrellas": 80,
+     "desc": "Netext is a graph (network) rendering library for the terminal.",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "keonhacaiinfo/SonicWall-NetExtender-Setup-Guide",
+     "estrellas": 70,
+     "desc": "SonicWall NetExtender VPN Client 2026 Setup Guide for Windows 11 and 10",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "mrdoob/netex",
+     "estrellas": 61,
+     "desc": "A minimal Android browser with a built-in devtools panel.",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "public-transport/european-transport-feeds",
+     "estrellas": 60,
+     "desc": "Source code of the \"list of european transport feeds\" website.",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    }
+   ]
+  }
+ ]
+}

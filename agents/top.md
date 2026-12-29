@@ -7446,3 +7446,51 @@ dirección RESTRICTIVA: `NOASSERTION` no significa «probablemente propietaria»
 **Tratarlo como negativo hace DESCARTAR dependencias perfectamente usables, que es el error caro.**
 📌 **Los 1.817 B son anómalos para un MIT** (el MIT estándar de esta tabla mide 1.064–1.086 B): el fichero
 lleva texto añadido sobre el cuerpo MIT. **Se publica el tamaño y la huella para que el siguiente lo audite.**
+
+## Añadido pasada 104 (2026-12-29) — 🥇🥇🥇 **el estrato de AGENT SKILLS: 379 repositorios que veinte pasadas no vieron, y las ocho consultas obligadas siguen devolviendo CERO el mismo día**
+
+> **Plano:** nominación 5 de la 103 — *«la mitad global del canal obligado está agotada (3 pasadas): ROTAR LAS
+> AGUJAS, NO REPETIRLAS»*. Esta pasada **corre las ocho obligadas igual** (`104-P5a` 0 · `104-P5b` 0, **cuarta
+> medición consecutiva**) **y añade las cuatro con eje de ARTEFACTO que la nominación proponía literalmente.**
+> **Resultado: 0 contra 45, el mismo día, el mismo entorno, la misma API.**
+> 🔑 **Lo agotado eran LAS AGUJAS, no el canal.** La aguja `travel agent skill` sola tiene
+> **`total_count` = 379**; `MCP server hotel booking`, **69**.
+> 🔴 **Toda licencia de esta tabla se leyó DEL FICHERO** (18 grafías × 2 ramas), nunca del campo de la API.
+> 🔴 **Y la tabla publica MENOS filas de las que el barrido permitiría:** de los 45 nuevos se publican los que
+> son **agente o skill de viaje de verdad**. **Rellenar con una licencia verificada sigue siendo rellenar.**
+
+| Agente / skill | Repo | Licencia **leída del fichero** | Stars | Último push | Qué hace y dónde se enchufa |
+|---|---|---|---|---|---|
+| **TripScout Skill** | `github.com/Et1enneee/tripscout-skill` | ✅ **MIT** · 1.081 B · `c76e4807d23a` · `main/LICENSE` | 24 | 2026-05 | Skill «todo en uno»: vuelos, hoteles, **visados**, tren, alquiler de coche y **eSIM**. 🥇 **Es la fila más completa de esta tabla por cobertura de la cadena de viaje**, y la única que junta visado y eSIM con la reserva |
+| **Hks-Travel-Skill** | `github.com/HANKSEN/Hks-Travel-Skill` | ✅ **MIT** · 1.086 B · `49cf17a371bc` · `main/LICENSE` | 31 | 2026-09 | Planificación de viaje con **despliegue web editable** y actualización segura del sitio, para agentes compatibles con Codex. **El entregable no es el itinerario: es un sitio publicado** |
+| **Leon travel-skill** | `github.com/Leon-KTlan/travel-skill` | ✅ **MIT** · 1.082 B · `d2a0306c65c8` · `main/LICENSE` | 19 | 2026-04 | Agente que *planifica y no sólo recomienda*: rutas combinadas de ocio y comida, clima, **rutas de Amap (高德)**, búsqueda en red y versionado del plan |
+| **paper-roadbook** | `github.com/Aprillllllw/paper-roadbook` | ✅ **MIT** · 1.084 B · `042f825eeb15` · `main/LICENSE` | 19 | **2026-11** | Convierte el viaje en un **mapa-diorama 3D rotable** de papel. **El push más reciente de la tabla.** Es la pieza de *entregable visual* que esta KB no tenía |
+| **skills-travel-planner** | `github.com/huanyuzhilv/skills-travel-planner` | ✅ **MIT** · 1.068 B · `b78d161be4ed` · `main/LICENSE` | 16 | 2026-06 | Itinerario simple → `tripData.json` → **HTML/PDF entregable**. Ilustración de Xiaohongshu, pulido por LLM y datos de hotel de **Fliggy (飞猪)**. 🔑 **El `tripData.json` intermedio es lo que lo hace componible** |
+| **travel-planner-skill** | `github.com/SquirrelSong5/travel-planner-skill` | ✅ **MIT** · 1.075 B · `6c0118a619d2` · `main/LICENSE` | 13 | 2026-08 | Itinerarios para China continental: integra fuentes **oficiales**, Amap, Xiaohongshu, Meituan y OTAs locales; genera guía verificable y HTML responsive, con `npx` |
+| **travel-planner (12306)** | `github.com/tanweiping1012-source/travel-planner` | ✅ **MIT** · 1.088 B · `eb37c74bc2d5` · `main/LICENSE` | 8 | 2026-08 | 🥇 **Planifica con DATO REAL: valida ruta en Amap, consulta BILLETE DISPONIBLE en 12306** y hace chequeo determinista de factibilidad. **Es el patrón contrario al «LLM inventa el itinerario»** |
+| **TravelPilot-agent-skills** | `github.com/mrsunjc/TravelPilot-agent-skills` | ✅ **MIT** · 1.064 B · `3c99b8c1dc09` · `main/LICENSE` | 10 | 2026-08 | Plugin de asistente de viaje: atracciones, ruta, transporte, alojamiento y plan diario personalizados |
+| **travel-agent-skill** | `github.com/XiaoiYuyao/travel-agent-skill` | ✅ **MIT** · 1.056 B · `1126322e2cc8` · `main/LICENSE` | 8 | 2026-07 | *Manager agent* que devuelve el itinerario completo **como documento Word**: ruta, gastronomía y presupuesto |
+| **harperreed/travel-agent** | `github.com/harperreed/travel-agent` | ✅ **MIT** · 1.068 B · `dd6e5b75158a` · `main/LICENSE` | 8 | 2026-09 | Skill de agente de viaje **basado en gusto** (*taste based*). Pieza de personalización, no de reserva |
+| **WinWin MCP Server** | `github.com/WinWin-travel/MCP-server` | ✅ **MIT** · 1.070 B · `677cb01cdf41` · `main/LICENSE` | 14 | 2026-08 | **Servidor MCP alojado y gratuito** que conecta un agente a inventario de **3 M+ de hoteles**. 🔑 **Es el eslabón de INVENTARIO que las recetas de esta KB venían nombrando sin fila** |
+| **hotels_mcp_server** | `github.com/esakrissa/hotels_mcp_server` | 🔴 **SIN CONCESIÓN LEGIBLE** en 18 grafías × 2 ramas (`api=None`) | 32 | 2025-03 | Servidor MCP de búsqueda hotelera sobre la **API de Booking.com**. **El repo con más estrellas de los dos servidores MCP y el que NO se puede usar**: sin concesión no hay permiso, y además es el **push más antiguo** de la tabla (2025-03) |
+| **apljacob/travel-agent** | `github.com/apljacob/travel-agent` | 🔴 **CC-BY** · 1.607 B · `e21da67392f1` · `main/LICENSE` | 18 | 2026-05 | Planificador de viaje de 7 fases para Claude Code. 🔴 **La API dice `NOASSERTION` y el fichero dice CC-BY** — ver nota de abajo |
+| **Y-66/Traveler** | `github.com/Y-66/Traveler` | 🔴 **SIN CONCESIÓN LEGIBLE** en 18 grafías × 2 ramas (`api=None`) | 20 | 2026-03 | Sistema de agente de viaje «de grado empresarial» sobre el framework **Agno**. **Se publica por su arquitectura, NO como base a forkear** |
+
+🔴 **LA FILA QUE CAMBIA UNA CLASE ENTERA: `apljacob/travel-agent` CONCEDE **CC-BY** SOBRE CÓDIGO DE AGENTE.**
+El campo `license` de la API devuelve `NOASSERTION`; el fichero de **1.607 B** leído del repositorio es
+**Creative Commons Attribution**. 🔑 **CC-BY no es una licencia de software**: Creative Commons lo dice
+explícitamente de su propia familia, que está pensada para obra creativa y **no regula patentes, ni entrega de
+código fuente, ni descargo de garantía en los términos que una licencia de software necesita.**
+⇒ **Para un entregable de estudio, una skill bajo CC-BY NO es equivalente a una bajo MIT, aunque las dos se
+lean como "permisivas"**, y el campo de la API —que dice `NOASSERTION`— no permite distinguirlo.
+📌 **Es el PRIMER caso de licencia de CONTENIDO sobre CÓDIGO que esta KB mide**, y aparece justo cuando el
+estrato nuevo es *agent skill*, que es mitad prompt y mitad programa. **Ver `Patrón 150`.**
+
+🔑 **Y el dato de encuadre, medido el mismo día:** de las **ocho consultas obligadas**, cuatro regionales y
+cuatro globales, **cero** repositorios nuevos (`104-P5a`, `104-P5b`); de las **cuatro con eje de artefacto**,
+**45**. **De esos 45, `GDS NDC open source client` aportó 0 con `total_count` = 0** — una aguja que no devuelve
+nada **no es inventario ausente, es una aguja mal formada**, y se declara como tal (obligación 82).
+🔴 **Tres de los 20 de `travel agent skill` NO son de viaje** (`josazar/skill-endless-scene`, escenas 3D;
+`thirdwatch-dev/scraping-skills`, scraping genérico; `siliconhiker/vlog-autocut`, montaje de vídeo) **y por eso
+no están en esta tabla.** El filtro `pertenece()` los dejó pasar: **tasa de falso positivo de dominio medida en
+esta aguja, 3 de 20 = 0,15**, declarada aquí y no escondida.

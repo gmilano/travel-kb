@@ -1,0 +1,181 @@
+{
+ "candidatos": {
+  "yealexchen/flyai": {
+   "error": "gh: Validation Failed (HTTP 422)"
+  },
+  "alibaba-flyai/flyai-skill": {
+   "existe": true,
+   "slug": "alibaba-flyai/flyai-skill",
+   "stars": 1322,
+   "lic_api": "MIT",
+   "desc": "fly ai agent skill",
+   "pushed": "2026-11-30",
+   "lenguaje": null,
+   "ya_en_corpus": true,
+   "dominio": false,
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "concesion_leida": "MIT",
+   "huella": "f55627ee87d8",
+   "ruta": "main/LICENSE",
+   "bytes": 1070
+  },
+  "Danceiny/gotry": {
+   "existe": true,
+   "slug": "Danceiny/gotry",
+   "stars": 281,
+   "lic_api": "MIT",
+   "desc": "GoTry — 从出发到下一次出发的 AI 旅行 Agent(dsh 插件)",
+   "pushed": "2026-12-29",
+   "lenguaje": "TypeScript",
+   "ya_en_corpus": true,
+   "dominio": false,
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "concesion_leida": "MIT",
+   "huella": "36ea7e7b0e9a",
+   "ruta": "main/LICENSE",
+   "bytes": 1073
+  },
+  "michaelpersonal/trip-optimizer": {
+   "existe": true,
+   "slug": "michaelpersonal/trip-optimizer",
+   "stars": 36,
+   "lic_api": null,
+   "desc": "Autonomously optimize travel plans using the autoresearch pattern",
+   "pushed": "2026-04-02",
+   "lenguaje": "TypeScript",
+   "ya_en_corpus": true,
+   "dominio": true,
+   "motivo": {
+    "dominio": [
+     "travel",
+     "trip"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "travel",
+     "trip"
+    ],
+    "clase_anti": []
+   },
+   "concesion_leida": "SIN CONCESION LEGIBLE",
+   "huella": null,
+   "ruta": null,
+   "bytes": null
+  },
+  "Trunks820/Yuntu": {
+   "existe": true,
+   "slug": "Trunks820/Yuntu",
+   "stars": 54,
+   "lic_api": "MIT",
+   "desc": "AI travel planning engine with deterministic route scheduling, verified POIs, and fact-grounded LLM generation.",
+   "pushed": "2026-11-23",
+   "lenguaje": "Python",
+   "ya_en_corpus": true,
+   "dominio": true,
+   "motivo": {
+    "dominio": [
+     "travel"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "travel"
+    ],
+    "clase_anti": []
+   },
+   "concesion_leida": "MIT",
+   "huella": "5b169cf1d9d6",
+   "ruta": "main/LICENSE",
+   "bytes": 1066
+  },
+  "RajveerSingh-24/ai_travel_agent": {
+   "existe": true,
+   "slug": "RajveerSingh-24/ai_travel_agent",
+   "stars": 7,
+   "lic_api": "MIT",
+   "desc": "",
+   "pushed": "2026-09-01",
+   "lenguaje": "Python",
+   "ya_en_corpus": true,
+   "dominio": true,
+   "motivo": {
+    "dominio": [
+     "travel"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "travel"
+    ],
+    "clase_anti": []
+   },
+   "concesion_leida": "MIT",
+   "huella": "8542aca13d03",
+   "ruta": "main/LICENSE",
+   "bytes": 1070
+  },
+  "pydevcasts/travelai": {
+   "error": "gh: Validation Failed (HTTP 422)"
+  },
+  "virajmishra1/wander-agent": {
+   "existe": true,
+   "slug": "VirajMishra1/wander-agent",
+   "stars": 11,
+   "lic_api": "MIT",
+   "desc": "Your AI's personal travel agent — 66 tools, zero API keys. Flights (incl. fares airlines hide), hotels, visas, weather, points & miles, via MCP.",
+   "pushed": "2026-10-04",
+   "lenguaje": "Python",
+   "ya_en_corpus": true,
+   "dominio": true,
+   "motivo": {
+    "dominio": [
+     "travel"
+    ],
+    "anti": [],
+    "viaje_propio": [
+     "travel"
+    ],
+    "clase_anti": []
+   },
+   "concesion_leida": "MIT",
+   "huella": "111765219511",
+   "ruta": "main/LICENSE",
+   "bytes": 1069
+  },
+  "Shubhamsaboo/awesome-llm-apps": {
+   "existe": true,
+   "slug": "Shubhamsaboo/awesome-llm-apps",
+   "stars": 149862,
+   "lic_api": "Apache-2.0",
+   "desc": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+   "pushed": "2026-12-28",
+   "lenguaje": "Python",
+   "ya_en_corpus": true,
+   "dominio": false,
+   "motivo": {
+    "dominio": [],
+    "anti": [],
+    "viaje_propio": [],
+    "clase_anti": []
+   },
+   "concesion_leida": "Apache-2.0",
+   "huella": "c71d239df917",
+   "ruta": "main/LICENSE",
+   "bytes": 11357
+  }
+ },
+ "nuevos": [],
+ "104-P5b": {
+  "estado": "ACIERTO",
+  "bar": "0",
+  "medido": 0
+ }
+}

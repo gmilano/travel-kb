@@ -1,0 +1,2282 @@
+{
+ "104-P4a": {
+  "estado": "ACIERTO",
+  "bar": ">= 5",
+  "medido": 103,
+  "por_aguja": {
+   "travel dataset": {
+    "total_count": 1474,
+    "pagina": 30,
+    "dominio": 23,
+    "nuevos_dato": 21
+   },
+   "tourism dataset": {
+    "total_count": 407,
+    "pagina": 30,
+    "dominio": 27,
+    "nuevos_dato": 26
+   },
+   "hotel reviews dataset": {
+    "total_count": 219,
+    "pagina": 30,
+    "dominio": 25,
+    "nuevos_dato": 25
+   },
+   "flight delay dataset": {
+    "total_count": 620,
+    "pagina": 30,
+    "dominio": 29,
+    "nuevos_dato": 29
+   },
+   "旅游 语料": {
+    "total_count": 2,
+    "pagina": 2,
+    "dominio": 1,
+    "nuevos_dato": 1
+   },
+   "travel corpus labeled": {
+    "total_count": 2,
+    "pagina": 2,
+    "dominio": 2,
+    "nuevos_dato": 1
+   }
+  },
+  "detalle": {
+   "howl-anderson/ATIS_dataset": {
+    "slug": "howl-anderson/ATIS_dataset",
+    "stars": 170,
+    "lic_api": null,
+    "desc": "The ATIS (Airline Travel Information System) Dataset",
+    "pushed": "2020-01-30",
+    "aguja": "travel dataset",
+    "topics": [
+     "atis-dataset",
+     "dataset",
+     "datasets",
+     "dialogue-systems",
+     "nlu",
+     "rasa-nlu"
+    ]
+   },
+   "DoubangoTelecom/tesseractMRZ": {
+    "slug": "DoubangoTelecom/tesseractMRZ",
+    "stars": 103,
+    "lic_api": "BSD-3-Clause",
+    "desc": "Ready-to-use MRZ / MRTD (Machine-readable zone/travel documents) dataset and models for tesseract v4",
+    "pushed": "2020-01-05",
+    "aguja": "travel dataset",
+    "topics": []
+   },
+   "quankiquanki/skytrax-reviews-dataset": {
+    "slug": "quankiquanki/skytrax-reviews-dataset",
+    "stars": 76,
+    "lic_api": "CC0-1.0",
+    "desc": "An air travel dataset consisting of user reviews from Skytrax (www.airlinequality.com)",
+    "pushed": "2015-08-31",
+    "aguja": "travel dataset",
+    "topics": []
+   },
+   "Maluuba/frames": {
+    "slug": "Maluuba/frames",
+    "stars": 76,
+    "lic_api": "NOASSERTION",
+    "desc": "Tools for accessing Maluuba's Travel Dialogue Dataset",
+    "pushed": "2019-09-04",
+    "aguja": "travel dataset",
+    "topics": []
+   },
+   "DreamX-Rec/IntTravel": {
+    "slug": "DreamX-Rec/IntTravel",
+    "stars": 65,
+    "lic_api": null,
+    "desc": "IntTravel: A Real-World Dataset and Generative Framework for Integrated Multi-Task Travel Recommendation",
+    "pushed": "2026-08-11",
+    "aguja": "travel dataset",
+    "topics": []
+   },
+   "adsorgcn/hotel-corporate-codes": {
+    "slug": "adsorgcn/hotel-corporate-codes",
+    "stars": 43,
+    "lic_api": "MIT",
+    "desc": "Open dataset, npm package & MCP server: 290 hotel corporate rate codes across 10 hotel groups (Marriott, Hilton, IHG, Hyatt, Wyndham, Radisson, Best Western, Choice, Acco",
+    "pushed": "2026-12-13",
+    "aguja": "travel dataset",
+    "topics": [
+     "business-travel",
+     "car-rental",
+     "corporate-codes",
+     "corporate-rates",
+     "dataset",
+     "hilton"
+    ]
+   },
+   "SciutoAlex/Historical-Travel-of-US-Secretary-State": {
+    "slug": "SciutoAlex/Historical-Travel-of-US-Secretary-State",
+    "stars": 20,
+    "lic_api": null,
+    "desc": "Dataset and generative scripts for 3,200+ US Secretary of State visits (1905-present)",
+    "pushed": "2016-12-19",
+    "aguja": "travel dataset",
+    "topics": []
+   },
+   "Archeries/StrideLengthEstimation": {
+    "slug": "Archeries/StrideLengthEstimation",
+    "stars": 17,
+    "lic_api": null,
+    "desc": "The lack of benchmarking datasets for pedestrian stride length estimation makes it hard to pinpoint differences of published methods. Existing datasets either lack the gr",
+    "pushed": "2019-01-11",
+    "aguja": "travel dataset",
+    "topics": []
+   },
+   "stvno/worlda11y": {
+    "slug": "stvno/worlda11y",
+    "stars": 16,
+    "lic_api": "MIT",
+    "desc": "A comprehensive travel time dataset for the entire landmass of the world to the nearest town.",
+    "pushed": "2018-10-31",
+    "aguja": "travel dataset",
+    "topics": []
+   },
+   "couchbase-examples/expo-cbl-travel": {
+    "slug": "couchbase-examples/expo-cbl-travel",
+    "stars": 12,
+    "lic_api": "MIT",
+    "desc": "Expo based React Native app that uses cbl-reactnative and the Travel-Sample bucket dataset with the hotels and landmark collections",
+    "pushed": "2026-07-29",
+    "aguja": "travel dataset",
+    "topics": []
+   },
+   "GauravSudan/YouTube-Popularity-prediction-using-Sentiment-Analysis-and-YouTube-API": {
+    "slug": "GauravSudan/YouTube-Popularity-prediction-using-Sentiment-Analysis-and-YouTube-API",
+    "stars": 12,
+    "lic_api": null,
+    "desc": "Classifying the category of any online content and predicting its popularity is an important task for a wide range of systems, from advertising to recommendation systems ",
+    "pushed": "2019-01-09",
+    "aguja": "travel dataset",
+    "topics": []
+   },
+   "HongTin2104/VietNam-Travel-Recommendation-System": {
+    "slug": "HongTin2104/VietNam-Travel-Recommendation-System",
+    "stars": 10,
+    "lic_api": "MIT",
+    "desc": "Describe the trip you want in Vietnamese or English and get matching destinations. 315 curated places across Vietnam's 34 new provinces (July 2025), Vietnamese word segme",
+    "pushed": "2026-12-01",
+    "aguja": "travel dataset",
+    "topics": [
+     "content-based-recommendation",
+     "dataset",
+     "docker",
+     "information-retrieval",
+     "machine-learning",
+     "nlp"
+    ]
+   },
+   "varunick/Travel-Assist-AI-chatbot-using-LLM": {
+    "slug": "varunick/Travel-Assist-AI-chatbot-using-LLM",
+    "stars": 9,
+    "lic_api": null,
+    "desc": "A chatbot to answer user's travel queries and recommend holiday packages based on the dataset using Open AI APIs (LLM)",
+    "pushed": "2023-09-12",
+    "aguja": "travel dataset",
+    "topics": []
+   },
+   "andrew-geeks/MakeMyTrip-scraper": {
+    "slug": "andrew-geeks/MakeMyTrip-scraper",
+    "stars": 9,
+    "lic_api": null,
+    "desc": "Python script (selenium) to scrape hotel & flight data from MakeMyTrip✈️🏨",
+    "pushed": "2024-08-21",
+    "aguja": "travel dataset",
+    "topics": [
+     "dataset",
+     "flight",
+     "hotel",
+     "hotel-booking",
+     "makemytrip",
+     "python"
+    ]
+   },
+   "Timeon1/TMC_Dataset": {
+    "slug": "Timeon1/TMC_Dataset",
+    "stars": 8,
+    "lic_api": "MIT",
+    "desc": "TMC(Travel Management Companies)，资料集，中国国内机场城市列表（中国城市三字码、机场三字码、机型三字码、中国航司logo）",
+    "pushed": "2024-07-10",
+    "aguja": "travel dataset",
+    "topics": [
+     "3-letter-codes",
+     "airline-code",
+     "airplane-code"
+    ]
+   },
+   "uncle-TT/Obstacle-on-Blind-Sidewalks-Dataset-and-Model-by-Tensorflow-2.3": {
+    "slug": "uncle-TT/Obstacle-on-Blind-Sidewalks-Dataset-and-Model-by-Tensorflow-2.3",
+    "stars": 8,
+    "lic_api": "Apache-2.0",
+    "desc": "This is an open source project on the deployment of deep learning to embedded microprocessors. The project establishes a data set for obstacle recognition of blind travel",
+    "pushed": "2023-10-07",
+    "aguja": "travel dataset",
+    "topics": [
+     "embedded-ai",
+     "image-classification",
+     "mobilenet-v2",
+     "stm32h7a3",
+     "tensorflow"
+    ]
+   },
+   "CVxTz/travel_dataset": {
+    "slug": "CVxTz/travel_dataset",
+    "stars": 7,
+    "lic_api": "MIT",
+    "desc": "Agentic Wikipedia parsing",
+    "pushed": "2024-10-26",
+    "aguja": "travel dataset",
+    "topics": []
+   },
+   "JIA-Lab-research/TraveLLaMA": {
+    "slug": "JIA-Lab-research/TraveLLaMA",
+    "stars": 7,
+    "lic_api": null,
+    "desc": "Offical Repo for TraveLLaMA: A Multimodal Travel Assistant with Large-Scale Dataset and Structured Reasoning (AAAI 2026 Oral) ",
+    "pushed": "2026-01-21",
+    "aguja": "travel dataset",
+    "topics": []
+   },
+   "AMIYA-debug/Random-forest-ML": {
+    "slug": "AMIYA-debug/Random-forest-ML",
+    "stars": 7,
+    "lic_api": null,
+    "desc": "Random Forest model trained on the Travel dataset to predict customer behavior and insights.",
+    "pushed": "2025-08-19",
+    "aguja": "travel dataset",
+    "topics": []
+   },
+   "codeandcrush/Real-Project-Ideas": {
+    "slug": "codeandcrush/Real-Project-Ideas",
+    "stars": 7,
+    "lic_api": null,
+    "desc": "📊 A curated list of 80+ beginner-to-advanced data analytics project ideas across domains like marketing, finance, healthcare, travel, education, blockchain, AI, gaming, a",
+    "pushed": "2025-08-27",
+    "aguja": "travel dataset",
+    "topics": []
+   },
+   "Rebabit/travel-copilot-recommendation-system": {
+    "slug": "Rebabit/travel-copilot-recommendation-system",
+    "stars": 6,
+    "lic_api": null,
+    "desc": "A personalized travel recommendation system that uses matrix factorization and lightGCN on Yelp dataset, integrating attractions, hotels, and restaurants in one website.",
+    "pushed": "2023-04-14",
+    "aguja": "travel dataset",
+    "topics": [
+     "matrix-factorization",
+     "recommendation-system",
+     "recommender-system",
+     "travel-recommender",
+     "yelp",
+     "yelp-dataset"
+    ]
+   },
+   "ellisp/Tcomp-r-package": {
+    "slug": "ellisp/Tcomp-r-package",
+    "stars": 6,
+    "lic_api": "GPL-3.0",
+    "desc": "Datasets from the 2011 Tourism Forecasting Competition",
+    "pushed": "2018-06-05",
+    "aguja": "tourism dataset",
+    "topics": []
+   },
+   "lightbluetitan/colombiapi": {
+    "slug": "lightbluetitan/colombiapi",
+    "stars": 6,
+    "lic_api": null,
+    "desc": "The ColombiAPI package provides a comprehensive interface to access diverse public data about Colombia through multiple APIs and curated datasets. The package integrates ",
+    "pushed": "2026-07-02",
+    "aguja": "tourism dataset",
+    "topics": []
+   },
+   "mrweiqk/Cultour": {
+    "slug": "mrweiqk/Cultour",
+    "stars": 5,
+    "lic_api": null,
+    "desc": "A supervised fine-tuning dataset tailored to the culture and tourism domain.",
+    "pushed": "2026-04-08",
+    "aguja": "tourism dataset",
+    "topics": []
+   },
+   "jmacura/Smart-tourist-guide": {
+    "slug": "jmacura/Smart-tourist-guide",
+    "stars": 4,
+    "lic_api": "MPL-2.0",
+    "desc": "Automated tourism guide which uses data from SPOI dataset",
+    "pushed": "2021-04-20",
+    "aguja": "tourism dataset",
+    "topics": [
+     "javascript-applications",
+     "linked-open-data",
+     "spoi-dataset",
+     "tourism"
+    ]
+   },
+   "RezaSbu/Dubai-Tourism-Data-Analysis-": {
+    "slug": "RezaSbu/Dubai-Tourism-Data-Analysis-",
+    "stars": 4,
+    "lic_api": null,
+    "desc": "Exploratory data analysis of Dubai tourism datasets (visitors, e-permits, e-ticketing, hotels) using a Jupyter notebook, with a PDF report",
+    "pushed": "2026-08-08",
+    "aguja": "tourism dataset",
+    "topics": [
+     "data-analysis",
+     "dubai",
+     "eda",
+     "jupyter",
+     "pandas",
+     "python"
+    ]
+   },
+   "Small-Voyage/turkey-travel-places": {
+    "slug": "Small-Voyage/turkey-travel-places",
+    "stars": 4,
+    "lic_api": "CC-BY-4.0",
+    "desc": "Open dataset of places to visit in Turkey: coordinates, regions, Wikidata ids; entry fees, opening hours, MüzeKart and MuseumPass from muze.gov.tr. CSV + JSON, CC BY 4.0.",
+    "pushed": "2026-12-27",
+    "aguja": "tourism dataset",
+    "topics": [
+     "csv",
+     "dataset",
+     "frictionless-data",
+     "open-data",
+     "tourism",
+     "travel"
+    ]
+   },
+   "shivam91264/Tourism_Dataset_Data_Analysis": {
+    "slug": "shivam91264/Tourism_Dataset_Data_Analysis",
+    "stars": 3,
+    "lic_api": null,
+    "desc": "Tourism Data Analysis project exploring visitor trends, revenue, country-wise tourism, site categories, ratings, and accommodation statistics. Features an interactive das",
+    "pushed": "2025-01-14",
+    "aguja": "tourism dataset",
+    "topics": []
+   },
+   "niadel91/Forecasting_Tourism_in_Australia": {
+    "slug": "niadel91/Forecasting_Tourism_in_Australia",
+    "stars": 3,
+    "lic_api": null,
+    "desc": "Analysis of different Forecasting techniques on a time series dataset to forecast the number of tourists in Australia in R",
+    "pushed": "2019-10-31",
+    "aguja": "tourism dataset",
+    "topics": [
+     "ets",
+     "forecast",
+     "forecasting-tourism",
+     "holt-winters-forecasting",
+     "machine-learning",
+     "r-programming-projects"
+    ]
+   },
+   "taxenco/Time_Series_Analysis_R": {
+    "slug": "taxenco/Time_Series_Analysis_R",
+    "stars": 3,
+    "lic_api": null,
+    "desc": "This project will implement Time series analysis on a Tourism dataset to understand the underlying trends, and it will try to forecast.",
+    "pushed": "2020-01-02",
+    "aguja": "tourism dataset",
+    "topics": []
+   },
+   "iqbalsh1/vienna-city-info-bot": {
+    "slug": "iqbalsh1/vienna-city-info-bot",
+    "stars": 3,
+    "lic_api": null,
+    "desc": "CLI-based AI tourism assistant for Vienna - filters a local POI dataset by category and answers natural language questions using OpenAI GPT- 4o-mini. Context-grounded, no",
+    "pushed": "2026-06-17",
+    "aguja": "tourism dataset",
+    "topics": [
+     "ai",
+     "assistant",
+     "chatbot",
+     "city-guide",
+     "dotenv",
+     "gpt"
+    ]
+   },
+   "vijeetnigam26/Anomaly-Detection-in-Multivariate-Time-Series": {
+    "slug": "vijeetnigam26/Anomaly-Detection-in-Multivariate-Time-Series",
+    "stars": 3,
+    "lic_api": null,
+    "desc": "Anomaly Detection 🕵🏻 on Three Diverse Multivariate Time-Series datasets in 🩺 Health Care, 🏨 Tourism, & 🚦 Transportation Sectors using optimal techniques including ANN, Is",
+    "pushed": "2024-01-26",
+    "aguja": "tourism dataset",
+    "topics": []
+   },
+   "danielmackle/SustainabilityHackathon2024": {
+    "slug": "danielmackle/SustainabilityHackathon2024",
+    "stars": 3,
+    "lic_api": "CC0-1.0",
+    "desc": "A plan to develop tourism in Belfast via the installation of Projectors with historical iconography around the city centre and popular tourist hotspots. Created in a team",
+    "pushed": "2024-12-10",
+    "aguja": "tourism dataset",
+    "topics": []
+   },
+   "harshgupta2125/Indian-heritage-api": {
+    "slug": "harshgupta2125/Indian-heritage-api",
+    "stars": 3,
+    "lic_api": "MIT",
+    "desc": "This project is a public API built with FastAPI that provides a dummy dataset of structured access to India's rich and diverse cultural heritage. It includes endpoints fo",
+    "pushed": "2025-05-14",
+    "aguja": "tourism dataset",
+    "topics": []
+   },
+   "tmelo-uea/covid19": {
+    "slug": "tmelo-uea/covid19",
+    "stars": 3,
+    "lic_api": null,
+    "desc": "Collection of 3,925,366 tweets and 18,413 online news around the online discussion about COVID-19 in Brazil. The data from Twitter were collected through Twitterscraper P",
+    "pushed": "2023-01-26",
+    "aguja": "tourism dataset",
+    "topics": []
+   },
+   "mbugra0clk/tourism_dataset_5000": {
+    "slug": "mbugra0clk/tourism_dataset_5000",
+    "stars": 2,
+    "lic_api": "MIT",
+    "desc": "This project aims to develop a recommendation system that suggests **places to visit** for tourists based on their **interests** and **previously visited sites**.",
+    "pushed": "2025-02-14",
+    "aguja": "tourism dataset",
+    "topics": []
+   },
+   "Pavankumarshridhar31/Tourism-Dataset-Visitors-Prediction": {
+    "slug": "Pavankumarshridhar31/Tourism-Dataset-Visitors-Prediction",
+    "stars": 2,
+    "lic_api": null,
+    "desc": "",
+    "pushed": "2024-09-30",
+    "aguja": "tourism dataset",
+    "topics": []
+   },
+   "cahkanor/id-tourism-sentimentanalysis": {
+    "slug": "cahkanor/id-tourism-sentimentanalysis",
+    "stars": 2,
+    "lic_api": null,
+    "desc": "The Dataset for Sentiment Analysis of Tourist Attraction Reviews in Indonesian Language",
+    "pushed": "2018-11-21",
+    "aguja": "tourism dataset",
+    "topics": []
+   },
+   "Tonyloyt/Tourism-Expenditure-in-Tanzania-Analysis": {
+    "slug": "Tonyloyt/Tourism-Expenditure-in-Tanzania-Analysis",
+    "stars": 2,
+    "lic_api": null,
+    "desc": "Special repository for Tourism Expenditure Analysis showcase project based on Tanzania Datasets",
+    "pushed": "2022-02-23",
+    "aguja": "tourism dataset",
+    "topics": []
+   },
+   "AK0055/TourismAnalysis": {
+    "slug": "AK0055/TourismAnalysis",
+    "stars": 2,
+    "lic_api": null,
+    "desc": "This project aims at analysing various tourism trends and answers to questions based on places  customers (with respect to adults/children) have most frequency of booking",
+    "pushed": "2021-06-22",
+    "aguja": "tourism dataset",
+    "topics": []
+   },
+   "pashaPASHaa/tourist-profiles-data-generation": {
+    "slug": "pashaPASHaa/tourist-profiles-data-generation",
+    "stars": 2,
+    "lic_api": "Apache-2.0",
+    "desc": "Computational model to reconstruct tourist profiles from summary tables",
+    "pushed": "2023-06-19",
+    "aguja": "tourism dataset",
+    "topics": [
+     "dataset",
+     "microsimulation",
+     "population-synthesis",
+     "tourism",
+     "user-embeddings"
+    ]
+   },
+   "Fhermei/-TripAdvisor-Tourism-Web-Scraper": {
+    "slug": "Fhermei/-TripAdvisor-Tourism-Web-Scraper",
+    "stars": 2,
+    "lic_api": null,
+    "desc": "🧠 What it Does: This project scrapes Nigeria tourism data from TripAdvisor, extracting:  ✅ Tourist spot names  ✅ Ratings & number of reviews  ✅ Images  ✅ Descriptions  ✅ ",
+    "pushed": "2025-06-10",
+    "aguja": "tourism dataset",
+    "topics": []
+   },
+   "kennykrichardson/GeoTrail": {
+    "slug": "kennykrichardson/GeoTrail",
+    "stars": 2,
+    "lic_api": "MIT",
+    "desc": "🌎 GeoTrail is an interactive tourism analytics and exploration platform featuring dynamic maps, real-world travel datasets, hotspot visualization, engagement analytics, a",
+    "pushed": "2026-11-01",
+    "aguja": "tourism dataset",
+    "topics": []
+   },
+   "Suyash2527/ITINNO.AI": {
+    "slug": "Suyash2527/ITINNO.AI",
+    "stars": 2,
+    "lic_api": null,
+    "desc": "An tourism based startup idea which has its own model who is capable of building the itenery on the basis of inputs from the user and very efficent in terms of itenery ge",
+    "pushed": "2026-05-22",
+    "aguja": "tourism dataset",
+    "topics": []
+   },
+   "rajasekhar1-hub/tourism-dataset": {
+    "slug": "rajasekhar1-hub/tourism-dataset",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "",
+    "pushed": "2025-09-19",
+    "aguja": "tourism dataset",
+    "topics": []
+   },
+   "januvishwanath56-debug/Tourism_IQ": {
+    "slug": "januvishwanath56-debug/Tourism_IQ",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "Tourism destination demand analytics & forecasting, built on the **India Tourism Dataset** (data.gov.in, via Kaggle: `vaibhavghorpade/india-tourism-dataset`).",
+    "pushed": "2026-10-01",
+    "aguja": "tourism dataset",
+    "topics": []
+   },
+   "iamshahil/Tourism_Hospitality_Dataset-Excel-analysis": {
+    "slug": "iamshahil/Tourism_Hospitality_Dataset-Excel-analysis",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "",
+    "pushed": "2025-10-27",
+    "aguja": "tourism dataset",
+    "topics": []
+   },
+   "diegoantognini/HotelRec": {
+    "slug": "diegoantognini/HotelRec",
+    "stars": 75,
+    "lic_api": null,
+    "desc": "Large-Scale (~50M) Hotel Reviews Dataset",
+    "pushed": "2025-09-20",
+    "aguja": "hotel reviews dataset",
+    "topics": []
+   },
+   "factden/ctrip-trip-reviews-scraper": {
+    "slug": "factden/ctrip-trip-reviews-scraper",
+    "stars": 4,
+    "lic_api": "MIT",
+    "desc": "Trip.com & Ctrip (携程) hotel reviews scraper on Apify — international + Chinese reviews in one run: sub-ratings, owner responses, reviewer geo, LLM-ready markdown.",
+    "pushed": "2026-09-15",
+    "aguja": "hotel reviews dataset",
+    "topics": [
+     "apify",
+     "apify-actor",
+     "china",
+     "ctrip",
+     "ctrip-scraper",
+     "data-extraction"
+    ]
+   },
+   "cgq666/Chinese-text-sentiment-classification-dataset": {
+    "slug": "cgq666/Chinese-text-sentiment-classification-dataset",
+    "stars": 4,
+    "lic_api": null,
+    "desc": "JD.com Commodity Theory Dataset and Ctrip Hotel Reviews Dataset",
+    "pushed": "2020-02-28",
+    "aguja": "hotel reviews dataset",
+    "topics": []
+   },
+   "Er-Devanshu/TripAdvisor-Hotel-Reviews": {
+    "slug": "Er-Devanshu/TripAdvisor-Hotel-Reviews",
+    "stars": 3,
+    "lic_api": null,
+    "desc": "Performing Deep Learning Model on the dataset.",
+    "pushed": "2023-04-11",
+    "aguja": "hotel reviews dataset",
+    "topics": [
+     "data-science",
+     "deep-learning",
+     "deep-neural-networks",
+     "machine-learning"
+    ]
+   },
+   "diegma/trip-maml": {
+    "slug": "diegma/trip-maml",
+    "stars": 3,
+    "lic_api": null,
+    "desc": "Trip-MAML is a Multi-Aspect Multi-Lingual dataset for aspect-oriented opinion mining annotated at the sentence-level, consisting of Tripadvisor hotel reviews in English, ",
+    "pushed": "2021-01-10",
+    "aguja": "hotel reviews dataset",
+    "topics": [
+     "dataset",
+     "multilingual",
+     "opinion-mining"
+    ]
+   },
+   "pathak-vikas/Yelp-Business-Data-Analysis": {
+    "slug": "pathak-vikas/Yelp-Business-Data-Analysis",
+    "stars": 3,
+    "lic_api": null,
+    "desc": "INTRODUCTION:  The yelp business dataset has detailed information such as location, category, ratings, reviews, price, hours, and other attributes about various businesse",
+    "pushed": "2019-10-29",
+    "aguja": "hotel reviews dataset",
+    "topics": []
+   },
+   "trangtnt0311/hotel-reviews-sentiment-classification": {
+    "slug": "trangtnt0311/hotel-reviews-sentiment-classification",
+    "stars": 2,
+    "lic_api": null,
+    "desc": "A hotel reviews sentiment analysis project for Introduction to Data Science Course, including preprocessing TripAdvisor dataset, training & evaluating ML models to classi",
+    "pushed": "2020-08-04",
+    "aguja": "hotel reviews dataset",
+    "topics": []
+   },
+   "swainshashwat/Predicting-Trip-Reviews": {
+    "slug": "swainshashwat/Predicting-Trip-Reviews",
+    "stars": 2,
+    "lic_api": null,
+    "desc": "This dataset contains trip advisor scores along with features describing the reviewers and hotels located in the strip, las Vegas. Building a classification / regression ",
+    "pushed": "2018-10-08",
+    "aguja": "hotel reviews dataset",
+    "topics": [
+     "jupyter-notebook",
+     "machine-learning",
+     "python",
+     "regression"
+    ]
+   },
+   "Navneet088/Airbnb-Hotel-Booking-Analysis": {
+    "slug": "Navneet088/Airbnb-Hotel-Booking-Analysis",
+    "stars": 2,
+    "lic_api": null,
+    "desc": "This project focuses on analyzing Airbnb booking data to uncover patterns and insights related to property types, pricing, host behavior, and customer reviews. The datase",
+    "pushed": "2025-09-28",
+    "aguja": "hotel reviews dataset",
+    "topics": []
+   },
+   "YashSDholam/Tripadvisor-Hotel-Review-Sentiment-Analysis-using-LSTM-Neural-Network": {
+    "slug": "YashSDholam/Tripadvisor-Hotel-Review-Sentiment-Analysis-using-LSTM-Neural-Network",
+    "stars": 2,
+    "lic_api": null,
+    "desc": "In this project, I utilized the TripAdvisor Hotel Review dataset from Kaggle to perform sentiment analysis on hotel reviews. The main objective was to build a predictive ",
+    "pushed": "2023-07-31",
+    "aguja": "hotel reviews dataset",
+    "topics": [
+     "data-visualization",
+     "lstm-neural-networks",
+     "nltk",
+     "prediction",
+     "sentiment-analysis",
+     "text-cleaning"
+    ]
+   },
+   "Surendra414/Predict-the-Happiness-HackerEarth-Challenge": {
+    "slug": "Surendra414/Predict-the-Happiness-HackerEarth-Challenge",
+    "stars": 2,
+    "lic_api": null,
+    "desc": "It uses 2-layered fully connected/Dense Neural network model to predict whether the hotel reviews at TripAdvisor site are positive sentiment or negative sentiment. It is ",
+    "pushed": "2018-05-06",
+    "aguja": "hotel reviews dataset",
+    "topics": []
+   },
+   "EricBaiBusiness/Luxurious-Hotel-Review": {
+    "slug": "EricBaiBusiness/Luxurious-Hotel-Review",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "Group Project on analyzing a Luxurious hotel review dataset using unsupervised machine learning techniques.",
+    "pushed": "2024-03-04",
+    "aguja": "hotel reviews dataset",
+    "topics": []
+   },
+   "gslowski/Hotel-Review-Real-or-Fake-Project": {
+    "slug": "gslowski/Hotel-Review-Real-or-Fake-Project",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "This project leverages machine learning to analyze the validity of hotel reviews in Calgary, and extending off the original dataset in Chicago, where big data application",
+    "pushed": "2022-01-10",
+    "aguja": "hotel reviews dataset",
+    "topics": []
+   },
+   "pujamondal98/Analyzing-Hotel-Reviews-System": {
+    "slug": "pujamondal98/Analyzing-Hotel-Reviews-System",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "This repository contains a Python implementation of a system for analyzing hotel reviews. The system is based on the Hotel_Reviews dataset, which is a publicly available ",
+    "pushed": "2023-07-28",
+    "aguja": "hotel reviews dataset",
+    "topics": []
+   },
+   "qandos-git/AFRD-arabic-fake-reviews-dataset": {
+    "slug": "qandos-git/AFRD-arabic-fake-reviews-dataset",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "Arabic Fake Reviews Detection (AFRD) is the first gold-standard dataset comprised of three domains, namely, hotel, restaurant, and product domains.",
+    "pushed": "2024-02-09",
+    "aguja": "hotel reviews dataset",
+    "topics": []
+   },
+   "Rahul2512002/Predicting-Hotel-Ratings-Based-on-Reviews-Using-Zomato-Dataset-": {
+    "slug": "Rahul2512002/Predicting-Hotel-Ratings-Based-on-Reviews-Using-Zomato-Dataset-",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "",
+    "pushed": "2024-09-09",
+    "aguja": "hotel reviews dataset",
+    "topics": []
+   },
+   "Abdulsalam-Aldham/arabic-hotel-sentiment-analysis": {
+    "slug": "Abdulsalam-Aldham/arabic-hotel-sentiment-analysis",
+    "stars": 1,
+    "lic_api": "MIT",
+    "desc": "Sentiment analysis on Arabic hotel reviews using Logistic Regression and BiLSTM on the HARD dataset (105K reviews from Booking.com).",
+    "pushed": "2026-05-17",
+    "aguja": "hotel reviews dataset",
+    "topics": []
+   },
+   "lcbueno/Trip_Advisor_Hotel_Reviews_Bert_Tokenization": {
+    "slug": "lcbueno/Trip_Advisor_Hotel_Reviews_Bert_Tokenization",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "Description Abstract Explore Hotel aspects and Predict the rating of each review.  About this dataset Hotels play a crucial role in traveling and with the increased acces",
+    "pushed": "2021-11-29",
+    "aguja": "hotel reviews dataset",
+    "topics": []
+   },
+   "Wilson-Francisco/hotel-churn-prediction": {
+    "slug": "Wilson-Francisco/hotel-churn-prediction",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "Prever o risco de churn de clientes de redes hoteleiras usando machine learning, análise de sentimento de reviews e monitoramento com MLflow. Dataset do Kaggle.",
+    "pushed": "2026-06-28",
+    "aguja": "hotel reviews dataset",
+    "topics": [
+     "churn-prediction",
+     "data-science",
+     "machine-learning",
+     "mlflow",
+     "nlp",
+     "scikit-learn"
+    ]
+   },
+   "robotumbel/IndoHotelABSA": {
+    "slug": "robotumbel/IndoHotelABSA",
+    "stars": 1,
+    "lic_api": "NOASSERTION",
+    "desc": "IndoHotelABSA: the first large-scale aspect-based sentiment analysis (ABSA) benchmark for Indonesian hotel reviews (14,988 reviews, 55 cities, 7 CRM aspects; 500-review g",
+    "pushed": "2026-11-22",
+    "aguja": "hotel reviews dataset",
+    "topics": []
+   },
+   "GraceSeun/APPLICATION-OF-TEXT-MINING-AND-SENTIMENT-ANALYSIS-ON-30-HOTELS-RESTAURANTS": {
+    "slug": "GraceSeun/APPLICATION-OF-TEXT-MINING-AND-SENTIMENT-ANALYSIS-ON-30-HOTELS-RESTAURANTS",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "APPLICATION OF TEXT MINING AND SENTIMENT ANALYSIS ON 30 HOTELS/RESTAURANTS IN KAMALA THAILAND FROM THE TOURIST ACCOMMODATION REVIEWS DATASET",
+    "pushed": "2023-05-05",
+    "aguja": "hotel reviews dataset",
+    "topics": [
+     "datamining",
+     "machine-learning",
+     "sentiment-analysis",
+     "text-mining"
+    ]
+   },
+   "shiyam333/Hotel_Booking_System": {
+    "slug": "shiyam333/Hotel_Booking_System",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "A relational SQL project for a Hotel Booking System with 10 interlinked tables (customers, hotels, room types, rooms, beds, availability, bookings, payments, reviews) and",
+    "pushed": "2026-09-05",
+    "aguja": "hotel reviews dataset",
+    "topics": []
+   },
+   "Kan0306/AERA02---Aptitude-Assessment-NLP-": {
+    "slug": "Kan0306/AERA02---Aptitude-Assessment-NLP-",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "Based on the provided customer reviews dataset, scraped on Booking.com for all hotels in Vietnam, to build a model based on Vietnamese reviews to understand travelers’ sa",
+    "pushed": "2024-03-25",
+    "aguja": "hotel reviews dataset",
+    "topics": []
+   },
+   "Starblastr/snaggr": {
+    "slug": "Starblastr/snaggr",
+    "stars": 1,
+    "lic_api": "MIT",
+    "desc": "python package for scraping hotel google reviews and creating a dataset that is ready for  use in sentiment analysis and other NLP algorithms",
+    "pushed": "2024-06-14",
+    "aguja": "hotel reviews dataset",
+    "topics": []
+   },
+   "loganathankajamugan/fake-review-detection-benchmark": {
+    "slug": "loganathankajamugan/fake-review-detection-benchmark",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "Comparing TF-IDF classifiers and DistilBERT for product and hotel review classification, cross-dataset transfer, and inference efficiency.",
+    "pushed": "2026-10-31",
+    "aguja": "hotel reviews dataset",
+    "topics": []
+   },
+   "sagarnildass/Flight-Data-Analysis-with-Tableau": {
+    "slug": "sagarnildass/Flight-Data-Analysis-with-Tableau",
+    "stars": 5,
+    "lic_api": null,
+    "desc": "Tableau Visualizations on Flight Delay Dataset",
+    "pushed": "2017-07-06",
+    "aguja": "flight delay dataset",
+    "topics": [
+     "data-visualization",
+     "tableau"
+    ]
+   },
+   "bharathirajatut/flights-dataset": {
+    "slug": "bharathirajatut/flights-dataset",
+    "stars": 4,
+    "lic_api": null,
+    "desc": "It contains scheduled and actual departure and arrival times, reason of delay. reported by certified U.S. air carriers that account for at least one percent of domestic s",
+    "pushed": "2018-04-02",
+    "aguja": "flight delay dataset",
+    "topics": [
+     "data-analytics",
+     "data-science",
+     "dataset",
+     "flights-dataset"
+    ]
+   },
+   "KhushiBhadange/Regression-Model-Flight-Dataset": {
+    "slug": "KhushiBhadange/Regression-Model-Flight-Dataset",
+    "stars": 4,
+    "lic_api": null,
+    "desc": "Explore predictive modeling with this repository, featuring regression-based models applied to a comprehensive dataset on flight delays and cancellations. Gain insights i",
+    "pushed": "2023-12-18",
+    "aguja": "flight delay dataset",
+    "topics": [
+     "data-analysis",
+     "data-science",
+     "flight-delay-prediction",
+     "jyputer-notebook",
+     "machine-learning",
+     "predictive-analytics"
+    ]
+   },
+   "SggGupta/Hadoop-Project": {
+    "slug": "SggGupta/Hadoop-Project",
+    "stars": 3,
+    "lic_api": null,
+    "desc": "Analysing Airlines dataset using modern tools and technologies to minimize future flight delays",
+    "pushed": "2016-02-21",
+    "aguja": "flight delay dataset",
+    "topics": []
+   },
+   "Analyst-Lochan/Flight-Delay-and-Cancellation-Dataset-2019-2023-": {
+    "slug": "Analyst-Lochan/Flight-Delay-and-Cancellation-Dataset-2019-2023-",
+    "stars": 3,
+    "lic_api": null,
+    "desc": "This project demonstrates a complete data analytics pipeline starting from raw real-world flight data to professional visual dashboards using SQL Server and Power BI. It ",
+    "pushed": "2025-07-22",
+    "aguja": "flight delay dataset",
+    "topics": [
+     "airline-performance",
+     "business-intelligence",
+     "data-analysis",
+     "data-cleaning",
+     "data-modeling",
+     "data-visualization"
+    ]
+   },
+   "nitilaksha1/Analysis-of-Flight-Delay-and-Weather-Dataset": {
+    "slug": "nitilaksha1/Analysis-of-Flight-Delay-and-Weather-Dataset",
+    "stars": 2,
+    "lic_api": null,
+    "desc": "",
+    "pushed": "2017-11-03",
+    "aguja": "flight delay dataset",
+    "topics": []
+   },
+   "Abhijit-Kumar-GitHub/Flight-Delay-Analysis": {
+    "slug": "Abhijit-Kumar-GitHub/Flight-Delay-Analysis",
+    "stars": 2,
+    "lic_api": null,
+    "desc": "This project analyzes a real-world flight dataset for delay causes and effects of delay.",
+    "pushed": "2025-04-30",
+    "aguja": "flight delay dataset",
+    "topics": []
+   },
+   "pranjals26/Data-Management-Project-Flight-delays": {
+    "slug": "pranjals26/Data-Management-Project-Flight-delays",
+    "stars": 2,
+    "lic_api": null,
+    "desc": "Data Cleaning and Analysis on Flight Delay & Cancellation",
+    "pushed": "2023-01-03",
+    "aguja": "flight delay dataset",
+    "topics": [
+     "analytics",
+     "datacleaning",
+     "dataset",
+     "datawarehousing",
+     "sql",
+     "tableau"
+    ]
+   },
+   "jc-arhuarica/DE_Zoomcamp_FlightsDelay": {
+    "slug": "jc-arhuarica/DE_Zoomcamp_FlightsDelay",
+    "stars": 2,
+    "lic_api": "NOASSERTION",
+    "desc": "This project builds a cloud-based end-to-end flight delay analytics pipeline.  The pipeline ingests raw data from Kaggle into Google Cloud Storage, processes and transfor",
+    "pushed": "2026-06-02",
+    "aguja": "flight delay dataset",
+    "topics": []
+   },
+   "jpedrofontes/2015-flight-delays-and-cancellations": {
+    "slug": "jpedrofontes/2015-flight-delays-and-cancellations",
+    "stars": 2,
+    "lic_api": "MIT",
+    "desc": "Knowledge extraction project from the dataset of USA's flights from the year of 2015",
+    "pushed": "2017-10-29",
+    "aguja": "flight delay dataset",
+    "topics": [
+     "data-mining",
+     "data-mining-algorithms"
+    ]
+   },
+   "iamsudhanshu61/Flight-Delays-and-Cancellations": {
+    "slug": "iamsudhanshu61/Flight-Delays-and-Cancellations",
+    "stars": 2,
+    "lic_api": null,
+    "desc": "This data comes from a Kaggle dataset, it tracks the on-time performance of US domestic flights operated by large air carriers in 2015. ",
+    "pushed": "2020-06-19",
+    "aguja": "flight delay dataset",
+    "topics": []
+   },
+   "nishchal91/Exploratory-Aviation-Delay-and-Review-Analysis": {
+    "slug": "nishchal91/Exploratory-Aviation-Delay-and-Review-Analysis",
+    "stars": 2,
+    "lic_api": null,
+    "desc": "Data analysis of Flight dataset combined with weather data and User review data to analyze causes for aviation delay ",
+    "pushed": "2017-11-09",
+    "aguja": "flight delay dataset",
+    "topics": []
+   },
+   "Bhagyashri71/Flight-Delay-Analysis-Dashboard-using-Power-BI-Power-Query": {
+    "slug": "Bhagyashri71/Flight-Delay-Analysis-Dashboard-using-Power-BI-Power-Query",
+    "stars": 2,
+    "lic_api": null,
+    "desc": "In this project, I analyzed a large flight operations dataset to uncover delay patterns, airline performance, airport traffic, and the major factors contributing to fligh",
+    "pushed": "2026-09-07",
+    "aguja": "flight delay dataset",
+    "topics": []
+   },
+   "Sumit2003-dev/Airlines-Delay-Prediction": {
+    "slug": "Sumit2003-dev/Airlines-Delay-Prediction",
+    "stars": 2,
+    "lic_api": null,
+    "desc": "This project aimed to develop a machine learning model to predict the likelihood of a flight being delayed, using only a provided \"Airlines\" dataset. The secondary object",
+    "pushed": "2026-11-24",
+    "aguja": "flight delay dataset",
+    "topics": []
+   },
+   "SeanneDSAI/Data-Centric-Programming-Group-Project": {
+    "slug": "SeanneDSAI/Data-Centric-Programming-Group-Project",
+    "stars": 2,
+    "lic_api": null,
+    "desc": "Exploring flight delays from New York City airports (JFK, LGA, EWR) across ~336,000 flights in 2013. We investigate which airlines are most delayed, how delays vary by ti",
+    "pushed": "2026-04-28",
+    "aguja": "flight delay dataset",
+    "topics": []
+   },
+   "Abangi/Bar-Charts-and-Heatmaps": {
+    "slug": "Abangi/Bar-Charts-and-Heatmaps",
+    "stars": 2,
+    "lic_api": "MIT",
+    "desc": "This repository is about plotting of Bar charts and Heatmaps using matplotlib and seaborn packages .The dataset used is from the US Department of Transportation that trac",
+    "pushed": "2022-10-17",
+    "aguja": "flight delay dataset",
+    "topics": [
+     "data",
+     "datascience-machinelearning",
+     "heatmaps",
+     "python",
+     "visualizations"
+    ]
+   },
+   "SubhiH/Flight-Delays-and-Cancellations-EDA": {
+    "slug": "SubhiH/Flight-Delays-and-Cancellations-EDA",
+    "stars": 1,
+    "lic_api": "MIT",
+    "desc": " Exploratory Data Analysis for 2015 Flight Delays and Cancellations dataset from Kaggle.",
+    "pushed": "2017-12-09",
+    "aguja": "flight delay dataset",
+    "topics": []
+   },
+   "anonymo2239/Flight-Delay-Cancellation-Dataset": {
+    "slug": "anonymo2239/Flight-Delay-Cancellation-Dataset",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "",
+    "pushed": "2025-04-20",
+    "aguja": "flight delay dataset",
+    "topics": []
+   },
+   "Dinesh-2311/predict_flight_delay_datasets": {
+    "slug": "Dinesh-2311/predict_flight_delay_datasets",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "This project explores weather prediction of flight delay data sets building data analysis process using machine learning models and various data analysis & manuplation li",
+    "pushed": "2025-03-22",
+    "aguja": "flight delay dataset",
+    "topics": [
+     "dataanalytics",
+     "datacleaning",
+     "dataprocessing",
+     "datascience",
+     "datavisualization",
+     "jupyter-notebook"
+    ]
+   },
+   "DorinK/Assignment-1-Flight-Delays-Dataset": {
+    "slug": "DorinK/Assignment-1-Flight-Delays-Dataset",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "First Assignment on 'Practical topics in Machine Learning' course by Dr. Kfir Bar in Bar-Ilan University. Quick access to Jupyter notebook at the link below:",
+    "pushed": "2021-05-16",
+    "aguja": "flight delay dataset",
+    "topics": [
+     "linear-models",
+     "machine-learning",
+     "pandas",
+     "sklearn",
+     "supervised-learning"
+    ]
+   },
+   "001ckk/Airline-dataset-to-predict-flight-delays-": {
+    "slug": "001ckk/Airline-dataset-to-predict-flight-delays-",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "An airline dataset to predict if there will be a delay in a flight or not ",
+    "pushed": "2022-07-07",
+    "aguja": "flight delay dataset",
+    "topics": []
+   },
+   "mosfiqunnahid/Machine-learning-Linear_Regression-Flight_delay_Dataset": {
+    "slug": "mosfiqunnahid/Machine-learning-Linear_Regression-Flight_delay_Dataset",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "Machine learning-Linear_Regression-Flight_delay_Dataset",
+    "pushed": "2020-07-07",
+    "aguja": "flight delay dataset",
+    "topics": [
+     "correlation",
+     "linear-regression",
+     "machine-learning-algorithms"
+    ]
+   },
+   "jpcenteno/flight-delay-estimation": {
+    "slug": "jpcenteno/flight-delay-estimation",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "✈️ Flight delay EDA & estimation on a 12GB dataset using a custom C++ OLS estimator.",
+    "pushed": "2020-07-15",
+    "aguja": "flight delay dataset",
+    "topics": [
+     "big-data",
+     "cpp",
+     "data-science",
+     "eda",
+     "eigen",
+     "ols"
+    ]
+   },
+   "aastha985/Flight-delay-data-visualization": {
+    "slug": "aastha985/Flight-delay-data-visualization",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "Data visualization (flight delay prediction dataset for January 2020) using Seaborn library.",
+    "pushed": "2020-07-24",
+    "aguja": "flight delay dataset",
+    "topics": [
+     "data-science",
+     "data-visualization",
+     "matplotlib",
+     "seaborn"
+    ]
+   },
+   "Oz-like-the-Wizard/Flight-Delay-Prediction---Case-Study": {
+    "slug": "Oz-like-the-Wizard/Flight-Delay-Prediction---Case-Study",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "A case study on Kaggle's flight delay prediction dataset",
+    "pushed": "2022-12-29",
+    "aguja": "flight delay dataset",
+    "topics": []
+   },
+   "bnati5/Mid-term-project": {
+    "slug": "bnati5/Mid-term-project",
+    "stars": 1,
+    "lic_api": "MIT",
+    "desc": "Obtain meaningful insights from the USA Flights dataset and predict flight delays across multiple airports in the USA. Also, predict and classify types of delays accurate",
+    "pushed": "2020-12-07",
+    "aguja": "flight delay dataset",
+    "topics": []
+   },
+   "joelb942/Flight-Cancellation-Prediction-Model": {
+    "slug": "joelb942/Flight-Cancellation-Prediction-Model",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "Used Kaggle's January Flight Delay Prediction Dataset",
+    "pushed": "2020-07-31",
+    "aguja": "flight delay dataset",
+    "topics": []
+   },
+   "DamianS21/Flight-Delay": {
+    "slug": "DamianS21/Flight-Delay",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "This project is made to analyse, understand and make model of Flight Delays Data from 2015. This data set is part of kaggle datasets: https://www.kaggle.com/usdot/flight-",
+    "pushed": "2020-12-24",
+    "aguja": "flight delay dataset",
+    "topics": []
+   },
+   "alexakblack/FlightDelayPredictor": {
+    "slug": "alexakblack/FlightDelayPredictor",
+    "stars": 1,
+    "lic_api": null,
+    "desc": " Flight delay predictor takes a dataset from DOT on flights from domestic airports from 1/25-7/25 and looks at an airport chosen by the user. Analyzes delays in flights a",
+    "pushed": "2025-12-18",
+    "aguja": "flight delay dataset",
+    "topics": []
+   },
+   "salaamalykum/Chinese-Muslim-Travel": {
+    "slug": "salaamalykum/Chinese-Muslim-Travel",
+    "stars": 0,
+    "lic_api": "NOASSERTION",
+    "desc": "本数据集是目前已知的纯中文原生穆斯林旅游 RAG 专属语料库。所有标题和正文均为未经过任何翻译和篡改的原始中文文本",
+    "pushed": "2026-06-13",
+    "aguja": "旅游 语料",
+    "topics": [
+     "alpaca",
+     "arabic-nlp",
+     "chinese-muslim",
+     "chinese-nlp",
+     "fine-tuning",
+     "halal"
+    ]
+   },
+   "jc-datarchitect/trip-u": {
+    "slug": "jc-datarchitect/trip-u",
+    "stars": 0,
+    "lic_api": "MIT",
+    "desc": "TRIP(U): Emotional travel recommendation system using NLP. Features a custom Gold Standard corpus of 500 labeled texts and supervised classification (SVM/Naive Bayes) for",
+    "pushed": "2026-06-06",
+    "aguja": "travel corpus labeled",
+    "topics": [
+     "accesible-tourism",
+     "big-data",
+     "cohen-kappa",
+     "data-science",
+     "double-blind",
+     "gold-standard"
+    ]
+   }
+  }
+ },
+ "104-P4b": {
+  "estado": "ACIERTO",
+  "bar": "< 0,50",
+  "permisivas_de_codigo": 23,
+  "denominador": 103,
+  "proporcion": 0.22330097087378642,
+  "concesiones": {
+   "howl-anderson/ATIS_dataset": {
+    "slug": "howl-anderson/ATIS_dataset",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "DoubangoTelecom/tesseractMRZ": {
+    "slug": "DoubangoTelecom/tesseractMRZ",
+    "concesion": "BSD-3-Clause",
+    "bytes": 1523,
+    "huella": "2b43756e513c",
+    "ruta": "master/LICENSE",
+    "sondas": 19,
+    "primeras": "BSD 3-Clause License  Copyright (c) 2019, DoubangoTelecom All rights reserved.  Redistribu"
+   },
+   "quankiquanki/skytrax-reviews-dataset": {
+    "slug": "quankiquanki/skytrax-reviews-dataset",
+    "concesion": "CC0",
+    "bytes": 6556,
+    "huella": "6a1ee543e528",
+    "ruta": "master/LICENSE",
+    "sondas": 19,
+    "primeras": "CC0 1.0 Universal  Statement of Purpose  The laws of most jurisdictions throughout the wor"
+   },
+   "Maluuba/frames": {
+    "slug": "Maluuba/frames",
+    "concesion": "MIT",
+    "bytes": 1131,
+    "huella": "331e739440e7",
+    "ruta": "master/LICENSE.txt",
+    "sondas": 21,
+    "primeras": "Frames Dataset Evaluation Code  Copyright (c) Microsoft Corporation  All rights reserved. "
+   },
+   "DreamX-Rec/IntTravel": {
+    "slug": "DreamX-Rec/IntTravel",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "adsorgcn/hotel-corporate-codes": {
+    "slug": "adsorgcn/hotel-corporate-codes",
+    "concesion": "MIT",
+    "bytes": 1080,
+    "huella": "729cdec4ed5a",
+    "ruta": "main/LICENSE",
+    "sondas": 1,
+    "primeras": "MIT License  Copyright (c) 2026 HotelCorporateCodes.com  Permission is hereby granted, fre"
+   },
+   "SciutoAlex/Historical-Travel-of-US-Secretary-State": {
+    "slug": "SciutoAlex/Historical-Travel-of-US-Secretary-State",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "Archeries/StrideLengthEstimation": {
+    "slug": "Archeries/StrideLengthEstimation",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "stvno/worlda11y": {
+    "slug": "stvno/worlda11y",
+    "concesion": "MIT",
+    "bytes": 1070,
+    "huella": "4c9d43c4daaf",
+    "ruta": "master/LICENSE",
+    "sondas": 19,
+    "primeras": "MIT License  Copyright (c) 2018 Steven Ottens  Permission is hereby granted, free of charg"
+   },
+   "couchbase-examples/expo-cbl-travel": {
+    "slug": "couchbase-examples/expo-cbl-travel",
+    "concesion": "MIT",
+    "bytes": 1075,
+    "huella": "01d2037de02e",
+    "ruta": "main/LICENSE",
+    "sondas": 1,
+    "primeras": "MIT License  Copyright (c) 2024 Couchbase Examples  Permission is hereby granted, free of "
+   },
+   "GauravSudan/YouTube-Popularity-prediction-using-Sentiment-Analysis-and-YouTube-API": {
+    "slug": "GauravSudan/YouTube-Popularity-prediction-using-Sentiment-Analysis-and-YouTube-API",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "HongTin2104/VietNam-Travel-Recommendation-System": {
+    "slug": "HongTin2104/VietNam-Travel-Recommendation-System",
+    "concesion": "MIT",
+    "bytes": 1072,
+    "huella": "8dcbb5a8a0eb",
+    "ruta": "main/LICENSE",
+    "sondas": 1,
+    "primeras": "MIT License  Copyright (c) 2024 Nguyen Hong Tin  Permission is hereby granted, free of cha"
+   },
+   "varunick/Travel-Assist-AI-chatbot-using-LLM": {
+    "slug": "varunick/Travel-Assist-AI-chatbot-using-LLM",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "andrew-geeks/MakeMyTrip-scraper": {
+    "slug": "andrew-geeks/MakeMyTrip-scraper",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "Timeon1/TMC_Dataset": {
+    "slug": "Timeon1/TMC_Dataset",
+    "concesion": "MIT",
+    "bytes": 1062,
+    "huella": "456646c1061c",
+    "ruta": "master/LICENSE",
+    "sondas": 19,
+    "primeras": "MIT License  Copyright (c) 2024 YanWei  Permission is hereby granted, free of charge, to a"
+   },
+   "uncle-TT/Obstacle-on-Blind-Sidewalks-Dataset-and-Model-by-Tensorflow-2.3": {
+    "slug": "uncle-TT/Obstacle-on-Blind-Sidewalks-Dataset-and-Model-by-Tensorflow-2.3",
+    "concesion": "Apache-2.0",
+    "bytes": 11357,
+    "huella": "c71d239df917",
+    "ruta": "main/LICENSE",
+    "sondas": 1,
+    "primeras": "Apache License                            Version 2.0, January 2004                       "
+   },
+   "CVxTz/travel_dataset": {
+    "slug": "CVxTz/travel_dataset",
+    "concesion": "MIT",
+    "bytes": 1071,
+    "huella": "707c8c4ff71d",
+    "ruta": "master/LICENSE",
+    "sondas": 19,
+    "primeras": "MIT License  Copyright (c) 2024 Mansar Youness  Permission is hereby granted, free of char"
+   },
+   "JIA-Lab-research/TraveLLaMA": {
+    "slug": "JIA-Lab-research/TraveLLaMA",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "AMIYA-debug/Random-forest-ML": {
+    "slug": "AMIYA-debug/Random-forest-ML",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "codeandcrush/Real-Project-Ideas": {
+    "slug": "codeandcrush/Real-Project-Ideas",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "Rebabit/travel-copilot-recommendation-system": {
+    "slug": "Rebabit/travel-copilot-recommendation-system",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "ellisp/Tcomp-r-package": {
+    "slug": "ellisp/Tcomp-r-package",
+    "concesion": "GPL-3.0",
+    "bytes": 35141,
+    "huella": "589ed823e9a8",
+    "ruta": "master/LICENSE",
+    "sondas": 19,
+    "primeras": "GNU GENERAL PUBLIC LICENSE                        Version 3, 29 June 2007   Copyright (C) "
+   },
+   "lightbluetitan/colombiapi": {
+    "slug": "lightbluetitan/colombiapi",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "mrweiqk/Cultour": {
+    "slug": "mrweiqk/Cultour",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "jmacura/Smart-tourist-guide": {
+    "slug": "jmacura/Smart-tourist-guide",
+    "concesion": "MPL-2.0",
+    "bytes": 16725,
+    "huella": "1f256ecad192",
+    "ruta": "master/LICENSE",
+    "sondas": 19,
+    "primeras": "Mozilla Public License Version 2.0 ==================================  1. Definitions ----"
+   },
+   "RezaSbu/Dubai-Tourism-Data-Analysis-": {
+    "slug": "RezaSbu/Dubai-Tourism-Data-Analysis-",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "Small-Voyage/turkey-travel-places": {
+    "slug": "Small-Voyage/turkey-travel-places",
+    "concesion": "CC-BY-4.0",
+    "bytes": 18657,
+    "huella": "9ba9550ad484",
+    "ruta": "main/LICENSE",
+    "sondas": 1,
+    "primeras": "Attribution 4.0 International  ==========================================================="
+   },
+   "shivam91264/Tourism_Dataset_Data_Analysis": {
+    "slug": "shivam91264/Tourism_Dataset_Data_Analysis",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "niadel91/Forecasting_Tourism_in_Australia": {
+    "slug": "niadel91/Forecasting_Tourism_in_Australia",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "taxenco/Time_Series_Analysis_R": {
+    "slug": "taxenco/Time_Series_Analysis_R",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "iqbalsh1/vienna-city-info-bot": {
+    "slug": "iqbalsh1/vienna-city-info-bot",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "vijeetnigam26/Anomaly-Detection-in-Multivariate-Time-Series": {
+    "slug": "vijeetnigam26/Anomaly-Detection-in-Multivariate-Time-Series",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "danielmackle/SustainabilityHackathon2024": {
+    "slug": "danielmackle/SustainabilityHackathon2024",
+    "concesion": "CC0",
+    "bytes": 7048,
+    "huella": "a2010f343487",
+    "ruta": "main/LICENSE",
+    "sondas": 1,
+    "primeras": "Creative Commons Legal Code  CC0 1.0 Universal      CREATIVE COMMONS CORPORATION IS NOT A "
+   },
+   "harshgupta2125/Indian-heritage-api": {
+    "slug": "harshgupta2125/Indian-heritage-api",
+    "concesion": "MIT",
+    "bytes": 1068,
+    "huella": "5f562f88082c",
+    "ruta": "main/LICENSE",
+    "sondas": 1,
+    "primeras": "MIT License  Copyright (c) 2025 Harsh Gupta  Permission is hereby granted, free of charge,"
+   },
+   "tmelo-uea/covid19": {
+    "slug": "tmelo-uea/covid19",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "mbugra0clk/tourism_dataset_5000": {
+    "slug": "mbugra0clk/tourism_dataset_5000",
+    "concesion": "MIT",
+    "bytes": 1083,
+    "huella": "c5fa96be4444",
+    "ruta": "main/LICENSE",
+    "sondas": 1,
+    "primeras": "MIT License  Copyright (c) 2025 MUHAMMED BUĞRAHAN ÇELİK  Permission is hereby granted, fre"
+   },
+   "Pavankumarshridhar31/Tourism-Dataset-Visitors-Prediction": {
+    "slug": "Pavankumarshridhar31/Tourism-Dataset-Visitors-Prediction",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "cahkanor/id-tourism-sentimentanalysis": {
+    "slug": "cahkanor/id-tourism-sentimentanalysis",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "Tonyloyt/Tourism-Expenditure-in-Tanzania-Analysis": {
+    "slug": "Tonyloyt/Tourism-Expenditure-in-Tanzania-Analysis",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "AK0055/TourismAnalysis": {
+    "slug": "AK0055/TourismAnalysis",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "pashaPASHaa/tourist-profiles-data-generation": {
+    "slug": "pashaPASHaa/tourist-profiles-data-generation",
+    "concesion": "Apache-2.0",
+    "bytes": 10173,
+    "huella": "a6cba85bc92e",
+    "ruta": "main/LICENSE",
+    "sondas": 1,
+    "primeras": "Apache License                            Version 2.0, January 2004                       "
+   },
+   "Fhermei/-TripAdvisor-Tourism-Web-Scraper": {
+    "slug": "Fhermei/-TripAdvisor-Tourism-Web-Scraper",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "kennykrichardson/GeoTrail": {
+    "slug": "kennykrichardson/GeoTrail",
+    "concesion": "MIT",
+    "bytes": 1073,
+    "huella": "e3e3a833e274",
+    "ruta": "main/LICENSE",
+    "sondas": 1,
+    "primeras": "MIT License  Copyright (c) 2026 Kenny Richardson  Permission is hereby granted, free of ch"
+   },
+   "Suyash2527/ITINNO.AI": {
+    "slug": "Suyash2527/ITINNO.AI",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "rajasekhar1-hub/tourism-dataset": {
+    "slug": "rajasekhar1-hub/tourism-dataset",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "januvishwanath56-debug/Tourism_IQ": {
+    "slug": "januvishwanath56-debug/Tourism_IQ",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "iamshahil/Tourism_Hospitality_Dataset-Excel-analysis": {
+    "slug": "iamshahil/Tourism_Hospitality_Dataset-Excel-analysis",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "diegoantognini/HotelRec": {
+    "slug": "diegoantognini/HotelRec",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "factden/ctrip-trip-reviews-scraper": {
+    "slug": "factden/ctrip-trip-reviews-scraper",
+    "concesion": "MIT",
+    "bytes": 1064,
+    "huella": "7480f143b569",
+    "ruta": "main/LICENSE",
+    "sondas": 1,
+    "primeras": "MIT License  Copyright (c) 2026 FactDen  Permission is hereby granted, free of charge, to "
+   },
+   "cgq666/Chinese-text-sentiment-classification-dataset": {
+    "slug": "cgq666/Chinese-text-sentiment-classification-dataset",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "Er-Devanshu/TripAdvisor-Hotel-Reviews": {
+    "slug": "Er-Devanshu/TripAdvisor-Hotel-Reviews",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "diegma/trip-maml": {
+    "slug": "diegma/trip-maml",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "pathak-vikas/Yelp-Business-Data-Analysis": {
+    "slug": "pathak-vikas/Yelp-Business-Data-Analysis",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "trangtnt0311/hotel-reviews-sentiment-classification": {
+    "slug": "trangtnt0311/hotel-reviews-sentiment-classification",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "swainshashwat/Predicting-Trip-Reviews": {
+    "slug": "swainshashwat/Predicting-Trip-Reviews",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "Navneet088/Airbnb-Hotel-Booking-Analysis": {
+    "slug": "Navneet088/Airbnb-Hotel-Booking-Analysis",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "YashSDholam/Tripadvisor-Hotel-Review-Sentiment-Analysis-using-LSTM-Neural-Network": {
+    "slug": "YashSDholam/Tripadvisor-Hotel-Review-Sentiment-Analysis-using-LSTM-Neural-Network",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "Surendra414/Predict-the-Happiness-HackerEarth-Challenge": {
+    "slug": "Surendra414/Predict-the-Happiness-HackerEarth-Challenge",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "EricBaiBusiness/Luxurious-Hotel-Review": {
+    "slug": "EricBaiBusiness/Luxurious-Hotel-Review",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "gslowski/Hotel-Review-Real-or-Fake-Project": {
+    "slug": "gslowski/Hotel-Review-Real-or-Fake-Project",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "pujamondal98/Analyzing-Hotel-Reviews-System": {
+    "slug": "pujamondal98/Analyzing-Hotel-Reviews-System",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "qandos-git/AFRD-arabic-fake-reviews-dataset": {
+    "slug": "qandos-git/AFRD-arabic-fake-reviews-dataset",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "Rahul2512002/Predicting-Hotel-Ratings-Based-on-Reviews-Using-Zomato-Dataset-": {
+    "slug": "Rahul2512002/Predicting-Hotel-Ratings-Based-on-Reviews-Using-Zomato-Dataset-",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "Abdulsalam-Aldham/arabic-hotel-sentiment-analysis": {
+    "slug": "Abdulsalam-Aldham/arabic-hotel-sentiment-analysis",
+    "concesion": "MIT",
+    "bytes": 1074,
+    "huella": "00f676ab3ae1",
+    "ruta": "main/LICENSE",
+    "sondas": 1,
+    "primeras": "MIT License  Copyright (c) 2026 Abdulsalam-Aldham  Permission is hereby granted, free of c"
+   },
+   "lcbueno/Trip_Advisor_Hotel_Reviews_Bert_Tokenization": {
+    "slug": "lcbueno/Trip_Advisor_Hotel_Reviews_Bert_Tokenization",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "Wilson-Francisco/hotel-churn-prediction": {
+    "slug": "Wilson-Francisco/hotel-churn-prediction",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "robotumbel/IndoHotelABSA": {
+    "slug": "robotumbel/IndoHotelABSA",
+    "concesion": "MIT",
+    "bytes": 1290,
+    "huella": "7a3e9adaddd4",
+    "ruta": "main/LICENSE",
+    "sondas": 1,
+    "primeras": "MIT License  Copyright (c) 2026 Xaverius Sika, Eko Sediyono, Irwan Sembiring, Teguh Wahyon"
+   },
+   "GraceSeun/APPLICATION-OF-TEXT-MINING-AND-SENTIMENT-ANALYSIS-ON-30-HOTELS-RESTAURANTS": {
+    "slug": "GraceSeun/APPLICATION-OF-TEXT-MINING-AND-SENTIMENT-ANALYSIS-ON-30-HOTELS-RESTAURANTS",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "shiyam333/Hotel_Booking_System": {
+    "slug": "shiyam333/Hotel_Booking_System",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "Kan0306/AERA02---Aptitude-Assessment-NLP-": {
+    "slug": "Kan0306/AERA02---Aptitude-Assessment-NLP-",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "Starblastr/snaggr": {
+    "slug": "Starblastr/snaggr",
+    "concesion": "MIT",
+    "bytes": 1074,
+    "huella": "314afe156dec",
+    "ruta": "master/LICENSE.txt",
+    "sondas": 21,
+    "primeras": "MIT License  Copyright (c) 2024 Deon Lamont Posey  Permission is hereby granted, free of c"
+   },
+   "loganathankajamugan/fake-review-detection-benchmark": {
+    "slug": "loganathankajamugan/fake-review-detection-benchmark",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "sagarnildass/Flight-Data-Analysis-with-Tableau": {
+    "slug": "sagarnildass/Flight-Data-Analysis-with-Tableau",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "bharathirajatut/flights-dataset": {
+    "slug": "bharathirajatut/flights-dataset",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "KhushiBhadange/Regression-Model-Flight-Dataset": {
+    "slug": "KhushiBhadange/Regression-Model-Flight-Dataset",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "SggGupta/Hadoop-Project": {
+    "slug": "SggGupta/Hadoop-Project",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "Analyst-Lochan/Flight-Delay-and-Cancellation-Dataset-2019-2023-": {
+    "slug": "Analyst-Lochan/Flight-Delay-and-Cancellation-Dataset-2019-2023-",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "nitilaksha1/Analysis-of-Flight-Delay-and-Weather-Dataset": {
+    "slug": "nitilaksha1/Analysis-of-Flight-Delay-and-Weather-Dataset",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "Abhijit-Kumar-GitHub/Flight-Delay-Analysis": {
+    "slug": "Abhijit-Kumar-GitHub/Flight-Delay-Analysis",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "pranjals26/Data-Management-Project-Flight-delays": {
+    "slug": "pranjals26/Data-Management-Project-Flight-delays",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "jc-arhuarica/DE_Zoomcamp_FlightsDelay": {
+    "slug": "jc-arhuarica/DE_Zoomcamp_FlightsDelay",
+    "concesion": "SIN FAMILIA RECONOCIDA",
+    "bytes": 4922,
+    "huella": "cbc10ac2a8fb",
+    "ruta": "master/LICENSE.txt",
+    "sondas": 21,
+    "primeras": "License text copyright (c) 2020 MariaDB Corporation Ab, All Rights Reserved. \"Business Sou"
+   },
+   "jpedrofontes/2015-flight-delays-and-cancellations": {
+    "slug": "jpedrofontes/2015-flight-delays-and-cancellations",
+    "concesion": "MIT",
+    "bytes": 1075,
+    "huella": "05010e725a11",
+    "ruta": "master/LICENSE",
+    "sondas": 19,
+    "primeras": "MIT License  Copyright (c) 2017 João Pedro Fontes  Permission is hereby granted, free of c"
+   },
+   "iamsudhanshu61/Flight-Delays-and-Cancellations": {
+    "slug": "iamsudhanshu61/Flight-Delays-and-Cancellations",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "nishchal91/Exploratory-Aviation-Delay-and-Review-Analysis": {
+    "slug": "nishchal91/Exploratory-Aviation-Delay-and-Review-Analysis",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "Bhagyashri71/Flight-Delay-Analysis-Dashboard-using-Power-BI-Power-Query": {
+    "slug": "Bhagyashri71/Flight-Delay-Analysis-Dashboard-using-Power-BI-Power-Query",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "Sumit2003-dev/Airlines-Delay-Prediction": {
+    "slug": "Sumit2003-dev/Airlines-Delay-Prediction",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "SeanneDSAI/Data-Centric-Programming-Group-Project": {
+    "slug": "SeanneDSAI/Data-Centric-Programming-Group-Project",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "Abangi/Bar-Charts-and-Heatmaps": {
+    "slug": "Abangi/Bar-Charts-and-Heatmaps",
+    "concesion": "MIT",
+    "bytes": 1063,
+    "huella": "a93ce8b51198",
+    "ruta": "main/LICENSE",
+    "sondas": 1,
+    "primeras": "MIT License  Copyright (c) 2022 Abangi  Permission is hereby granted, free of charge, to a"
+   },
+   "SubhiH/Flight-Delays-and-Cancellations-EDA": {
+    "slug": "SubhiH/Flight-Delays-and-Cancellations-EDA",
+    "concesion": "MIT",
+    "bytes": 1069,
+    "huella": "f146ada2fa1a",
+    "ruta": "master/LICENSE",
+    "sondas": 19,
+    "primeras": "MIT License  Copyright (c) 2017 Soubhi Hadri  Permission is hereby granted, free of charge"
+   },
+   "anonymo2239/Flight-Delay-Cancellation-Dataset": {
+    "slug": "anonymo2239/Flight-Delay-Cancellation-Dataset",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "Dinesh-2311/predict_flight_delay_datasets": {
+    "slug": "Dinesh-2311/predict_flight_delay_datasets",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "DorinK/Assignment-1-Flight-Delays-Dataset": {
+    "slug": "DorinK/Assignment-1-Flight-Delays-Dataset",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "001ckk/Airline-dataset-to-predict-flight-delays-": {
+    "slug": "001ckk/Airline-dataset-to-predict-flight-delays-",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "mosfiqunnahid/Machine-learning-Linear_Regression-Flight_delay_Dataset": {
+    "slug": "mosfiqunnahid/Machine-learning-Linear_Regression-Flight_delay_Dataset",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "jpcenteno/flight-delay-estimation": {
+    "slug": "jpcenteno/flight-delay-estimation",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "aastha985/Flight-delay-data-visualization": {
+    "slug": "aastha985/Flight-delay-data-visualization",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "Oz-like-the-Wizard/Flight-Delay-Prediction---Case-Study": {
+    "slug": "Oz-like-the-Wizard/Flight-Delay-Prediction---Case-Study",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "bnati5/Mid-term-project": {
+    "slug": "bnati5/Mid-term-project",
+    "concesion": "MIT",
+    "bytes": 1076,
+    "huella": "de32564f208a",
+    "ruta": "main/LICENSE",
+    "sondas": 1,
+    "primeras": "MIT License  Copyright (c) 2020 Nathanael Alemayehu  Permission is hereby granted, free of"
+   },
+   "joelb942/Flight-Cancellation-Prediction-Model": {
+    "slug": "joelb942/Flight-Cancellation-Prediction-Model",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "DamianS21/Flight-Delay": {
+    "slug": "DamianS21/Flight-Delay",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "alexakblack/FlightDelayPredictor": {
+    "slug": "alexakblack/FlightDelayPredictor",
+    "concesion": "SIN CONCESION LEGIBLE",
+    "sondas": 36,
+    "nota": "no existe o es privado (obligacion 82)"
+   },
+   "salaamalykum/Chinese-Muslim-Travel": {
+    "slug": "salaamalykum/Chinese-Muslim-Travel",
+    "concesion": "MIT",
+    "bytes": 45,
+    "huella": "3c55a9a28a9f",
+    "ruta": "main/LICENSE",
+    "sondas": 1,
+    "primeras": "MIT License  Copyright (c) 2026 Salaamalykum"
+   },
+   "jc-datarchitect/trip-u": {
+    "slug": "jc-datarchitect/trip-u",
+    "concesion": "MIT",
+    "bytes": 1085,
+    "huella": "848a39d0b840",
+    "ruta": "main/LICENSE",
+    "sondas": 1,
+    "primeras": "MIT License  Copyright (c) 2026 Javier Cristóbal Fernández  Permission is hereby granted, "
+   }
+  }
+ },
+ "104-P5c": {
+  "estado": "ACIERTO",
+  "bar": ">= 1",
+  "medido": 45,
+  "por_aguja": {
+   "travel agent skill": {
+    "total_count": 379,
+    "pagina": 30,
+    "nuevos": 20
+   },
+   "MCP server hotel booking": {
+    "total_count": 69,
+    "pagina": 30,
+    "nuevos": 23
+   },
+   "GDS NDC open source client": {
+    "total_count": 0,
+    "pagina": 0,
+    "nuevos": 0
+   },
+   "travel dataset labeled": {
+    "total_count": 4,
+    "pagina": 4,
+    "nuevos": 2
+   }
+  },
+  "detalle": {
+   "josazar/skill-endless-scene": {
+    "slug": "josazar/skill-endless-scene",
+    "stars": 80,
+    "lic_api": "MIT",
+    "desc": "Agent skill: endless cinematic travel scenes in 3D (infinite road, treadmill ride, painted horizon, sprites, speed effects) for Claude Code, Codex and Gemini CLI",
+    "pushed": "2026-12-15",
+    "aguja": "travel agent skill"
+   },
+   "HANKSEN/Hks-Travel-Skill": {
+    "slug": "HANKSEN/Hks-Travel-Skill",
+    "stars": 31,
+    "lic_api": "MIT",
+    "desc": "Open-source travel planning, editable web deployment, and safe site upgrade skill for Codex-compatible agents.",
+    "pushed": "2026-09-18",
+    "aguja": "travel agent skill"
+   },
+   "Et1enneee/tripscout-skill": {
+    "slug": "Et1enneee/tripscout-skill",
+    "stars": 24,
+    "lic_api": "MIT",
+    "desc": "want something good？An all-in-one travel AI Skill: flights, hotels, visas, rail, car rental, eSIM & roaming, and expense reporting — from inspiration to reimbursement, in",
+    "pushed": "2026-05-09",
+    "aguja": "travel agent skill"
+   },
+   "Y-66/Traveler": {
+    "slug": "Y-66/Traveler",
+    "stars": 20,
+    "lic_api": null,
+    "desc": "An enterprise-grade travel planning intelligent agent system built by Agno framework. Integrating advanced functionalities including MCP, Skills, Memory, Knowledge Bases,",
+    "pushed": "2026-03-18",
+    "aguja": "travel agent skill"
+   },
+   "Leon-KTlan/travel-skill": {
+    "slug": "Leon-KTlan/travel-skill",
+    "stars": 19,
+    "lic_api": "MIT",
+    "desc": "一个能帮你“规划而不只是推荐”的旅游 Agent Skill：支持玩吃组合路线、天气、高德路线、最新信息联网搜索与版本管理。",
+    "pushed": "2026-04-16",
+    "aguja": "travel agent skill"
+   },
+   "Aprillllllw/paper-roadbook": {
+    "slug": "Aprillllllw/paper-roadbook",
+    "stars": 19,
+    "lic_api": "MIT",
+    "desc": "Turn your trip into a rotatable 3D paper-diorama travel map. An AI agent Skill. / 把旅行做成可旋转的 3D 纸雕路书的 AI Skill",
+    "pushed": "2026-11-15",
+    "aguja": "travel agent skill"
+   },
+   "apljacob/travel-agent": {
+    "slug": "apljacob/travel-agent",
+    "stars": 18,
+    "lic_api": "NOASSERTION",
+    "desc": "World-class travel planner skill for Claude Code. 7-phase workflow grounded in current web intel, modeled on Wendy Perrin, Indagare, Black Tomato, and Riveting Trips meth",
+    "pushed": "2026-05-05",
+    "aguja": "travel agent skill"
+   },
+   "thirdwatch-dev/scraping-skills": {
+    "slug": "thirdwatch-dev/scraping-skills",
+    "stars": 17,
+    "lic_api": "MIT",
+    "desc": "Web scraping skills for Claude & coding agents — anti-bot bypass, build-vs-buy, and ready-made scrapers for jobs, e-commerce, reviews, social, leads, real estate, travel,",
+    "pushed": "2026-12-20",
+    "aguja": "travel agent skill"
+   },
+   "huanyuzhilv/skills-travel-planner": {
+    "slug": "huanyuzhilv/skills-travel-planner",
+    "stars": 16,
+    "lic_api": "MIT",
+    "desc": "开源 AI 路书生成工具 · Cursor/Claude Agent Skill：简版行程表 → tripData.json → 可交付 HTML/PDF。小红书配图、LLM 润色、飞猪酒店数据。Open-source AI travel roadbook generator for custom tour advisors.",
+    "pushed": "2026-06-01",
+    "aguja": "travel agent skill"
+   },
+   "SquirrelSong5/travel-planner-skill": {
+    "slug": "SquirrelSong5/travel-planner-skill",
+    "stars": 13,
+    "lic_api": "MIT",
+    "desc": "面向中国大陆行程的 AI Agent Skill：整合官方、高德、小红书、美团和国内 OTA，生成可校验的对话攻略与响应式 HTML，支持 npx 安装和引导式线上部署。",
+    "pushed": "2026-08-24",
+    "aguja": "travel agent skill"
+   },
+   "mrsunjc/TravelPilot-agent-skills": {
+    "slug": "mrsunjc/TravelPilot-agent-skills",
+    "stars": 10,
+    "lic_api": "MIT",
+    "desc": "智能旅行助手插件，为您提供个性化的景点、路线、交通、住宿与每日行程规划，打造更贴合实际需求的旅行方案。A smart travel assistant plugin that provides personalized planning for attractions, routes, transportation, accommodat",
+    "pushed": "2026-08-08",
+    "aguja": "travel agent skill"
+   },
+   "haihungle253-boop/travel-raven": {
+    "slug": "haihungle253-boop/travel-raven",
+    "stars": 10,
+    "lic_api": null,
+    "desc": "A Travel Raven skill for OpenClaw — lets your agent roam the world, traverse history, and wander into fiction.",
+    "pushed": "2026-03-24",
+    "aguja": "travel agent skill"
+   },
+   "siliconhiker/vlog-autocut": {
+    "slug": "siliconhiker/vlog-autocut",
+    "stars": 9,
+    "lic_api": "MIT",
+    "desc": "Agent skill turning travel & sports vlog footage into story-ordered JianYing Pro drafts (macOS): local ASR, beat-sync BGM, GPX & covers. · 旅行/运动 vlog 剪映自动粗剪 Agent Skill（m",
+    "pushed": "2026-12-19",
+    "aguja": "travel agent skill"
+   },
+   "XiaoiYuyao/travel-agent-skill": {
+    "slug": "XiaoiYuyao/travel-agent-skill",
+    "stars": 8,
+    "lic_api": "MIT",
+    "desc": "一个帮你制定私人旅游行程的manager agent，提出诉求即可获得整个行程的word文档。节约时间，并且包含整个路线安排、美食推荐、预算规划。。。",
+    "pushed": "2026-07-08",
+    "aguja": "travel agent skill"
+   },
+   "harperreed/travel-agent": {
+    "slug": "harperreed/travel-agent",
+    "stars": 8,
+    "lic_api": "MIT",
+    "desc": "a taste based travel agent skill",
+    "pushed": "2026-09-24",
+    "aguja": "travel agent skill"
+   },
+   "tanweiping1012-source/travel-planner": {
+    "slug": "tanweiping1012-source/travel-planner",
+    "stars": 8,
+    "lic_api": "MIT",
+    "desc": "用真实数据规划旅行的 Agent Skill：高德路线校验、12306 余票、确定性可行性检查。支持 Claude Code / Codex / TRAE。",
+    "pushed": "2026-08-19",
+    "aguja": "travel agent skill"
+   },
+   "linnene/geotrave": {
+    "slug": "linnene/geotrave",
+    "stars": 8,
+    "lic_api": null,
+    "desc": "This is a multi-node collaborative travel planning agent based on LangGraph, used to improve my own agent development skills. You can refer to my development history. I h",
+    "pushed": "2026-05-24",
+    "aguja": "travel agent skill"
+   },
+   "xiaochengtong/watercolor-travel-card": {
+    "slug": "xiaochengtong/watercolor-travel-card",
+    "stars": 8,
+    "lic_api": null,
+    "desc": "把旅行照片变成清透的钢笔水彩旅行记忆卡的 AI agent skill：钢笔线稿+透明水彩+邮票齿孔+英文标题+旅行档案栏。An agent skill that turns travel photos into watercolor travel memory cards.",
+    "pushed": "2026-09-14",
+    "aguja": "travel agent skill"
+   },
+   "inhotel-io/govisit-toolkit": {
+    "slug": "inhotel-io/govisit-toolkit",
+    "stars": 8,
+    "lic_api": "MIT",
+    "desc": "AI agent tools and skills for travel and hospitality. Discover destinations, places, and experiences, answer visitor questions, and find booking options where supported.",
+    "pushed": "2026-12-28",
+    "aguja": "travel agent skill"
+   },
+   "dungnotnull/accessible-tourism-disabled-advisor-agent-skill": {
+    "slug": "dungnotnull/accessible-tourism-disabled-advisor-agent-skill",
+    "stars": 6,
+    "lic_api": "MIT",
+    "desc": "♿✈️ Accessible Tourism & Universal Travel Planning Engine | Production-grade Claude Code skill & Python architecture (v2.0.0) for disability-inclusive travel. Features AD",
+    "pushed": "2026-07-29",
+    "aguja": "travel agent skill"
+   },
+   "esakrissa/hotels_mcp_server": {
+    "slug": "esakrissa/hotels_mcp_server",
+    "stars": 32,
+    "lic_api": null,
+    "desc": "MCP server for hotel searches using Booking.com API",
+    "pushed": "2025-03-28",
+    "aguja": "MCP server hotel booking"
+   },
+   "WinWin-travel/MCP-server": {
+    "slug": "WinWin-travel/MCP-server",
+    "stars": 14,
+    "lic_api": "MIT",
+    "desc": "Free hosted MCP server. Connect your AI agents directly to a massive inventory of 3 Million+ Hotels with real-time booking capabilities.",
+    "pushed": "2026-08-25",
+    "aguja": "MCP server hotel booking"
+   },
+   "markswendsen-code/mcp-booking": {
+    "slug": "markswendsen-code/mcp-booking",
+    "stars": 8,
+    "lic_api": null,
+    "desc": "MCP server for Booking.com - let AI agents book hotels",
+    "pushed": "2026-06-21",
+    "aguja": "MCP server hotel booking"
+   },
+   "sylwia-lask/unplugged-resort-mcp-app": {
+    "slug": "sylwia-lask/unplugged-resort-mcp-app",
+    "stars": 6,
+    "lic_api": "MIT",
+    "desc": "A fictional offline-retreat hotel booking demo built with MCP Apps: one MCP server, six tools and three interactive UIs rendered in the host's sandboxed iframe.",
+    "pushed": "2026-12-22",
+    "aguja": "MCP server hotel booking"
+   },
+   "STAYKER-COM/1Stay-mcp": {
+    "slug": "STAYKER-COM/1Stay-mcp",
+    "stars": 3,
+    "lic_api": "NOASSERTION",
+    "desc": "The first MCP server that completes real hotel reservations inside AI conversations. Not just search-and-redirect to middlemen. Not affiliate links. A confirmed booking w",
+    "pushed": "2026-10-06",
+    "aguja": "MCP server hotel booking"
+   },
+   "leojuriolli7/trip-loom-monorepo": {
+    "slug": "leojuriolli7/trip-loom-monorepo",
+    "stars": 3,
+    "lic_api": null,
+    "desc": "AI-powered travel assistant application + MCP Server for planning trips, booking flights & hotels, and building itineraries.",
+    "pushed": "2026-04-05",
+    "aguja": "MCP server hotel booking"
+   },
+   "flybestorg-cyber/flybest-connector": {
+    "slug": "flybestorg-cyber/flybest-connector",
+    "stars": 3,
+    "lic_api": "NOASSERTION",
+    "desc": "FlyBest MCP server — AI travel booking for Claude & ChatGPT: live hotel rates with preferred travel-advisor benefits (daily breakfast, hotel credit, upgrades) on top of y",
+    "pushed": "2026-12-15",
+    "aguja": "MCP server hotel booking"
+   },
+   "manuelariasfz/mcp-colombia": {
+    "slug": "manuelariasfz/mcp-colombia",
+    "stars": 2,
+    "lic_api": "MIT",
+    "desc": "🇨🇴 MCP server for Colombia — MercadoLibre products, Booking.com hotels, flights and financial tools (CDTs, loans, savings)",
+    "pushed": "2026-03-02",
+    "aguja": "MCP server hotel booking"
+   },
+   "Anmoldureha/hotels-skill": {
+    "slug": "Anmoldureha/hotels-skill",
+    "stars": 2,
+    "lic_api": null,
+    "desc": "Free Booking.com API (MCP Server). Scrapes live hotel prices using Playwright. No API keys required. 🏨",
+    "pushed": "2026-02-16",
+    "aguja": "MCP server hotel booking"
+   },
+   "Ktemiaa/ktemia-mcp": {
+    "slug": "Ktemiaa/ktemia-mcp",
+    "stars": 2,
+    "lic_api": "MIT",
+    "desc": "Travel MCP server for Claude, Cursor and Codex: live flight, hotel and rental car search across 100+ providers, with booking links.",
+    "pushed": "2026-12-26",
+    "aguja": "MCP server hotel booking"
+   },
+   "insprd/hotelzero": {
+    "slug": "insprd/hotelzero",
+    "stars": 1,
+    "lic_api": "MIT",
+    "desc": "MCP server for searching hotels on Booking.com with 80+ filters",
+    "pushed": "2026-02-16",
+    "aguja": "MCP server hotel booking"
+   },
+   "adiny/moodtrip-hotel-search": {
+    "slug": "adiny/moodtrip-hotel-search",
+    "stars": 1,
+    "lic_api": "MIT-0",
+    "desc": "Claude and  Openclaw AI skill for hotel search & booking via MoodTrip.ai MCP server",
+    "pushed": "2026-03-29",
+    "aguja": "MCP server hotel booking"
+   },
+   "Skyline-9/hotels-mcp": {
+    "slug": "Skyline-9/hotels-mcp",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "Comprehensive Travel & Hospitality FastMCP Server: Parallel Hotel Search (Agoda, Booking.com, Hotels.com), Dining & Cafes (Tabelog Japan), Multi-Modal Transit (Kakao Maps",
+    "pushed": "2026-08-24",
+    "aguja": "MCP server hotel booking"
+   },
+   "huynhtanan/google-hotels-mcp": {
+    "slug": "huynhtanan/google-hotels-mcp",
+    "stars": 1,
+    "lic_api": "MIT",
+    "desc": "MCP server for Google Hotels, Google Vacation Rentals and the Google Hotels daily price calendar - live prices from Booking.com, Expedia, Agoda, Vrbo, Airbnb as JSON.",
+    "pushed": "2026-10-16",
+    "aguja": "MCP server hotel booking"
+   },
+   "tripmazer/mazer-mcp": {
+    "slug": "tripmazer/mazer-mcp",
+    "stars": 1,
+    "lic_api": "MIT",
+    "desc": "Travel jobs for AI agents: a remote MCP server for trip reels, flight watching, lounge briefs, booking documents, calls to hotels and safety check-ins.",
+    "pushed": "2026-12-19",
+    "aguja": "MCP server hotel booking"
+   },
+   "Nimisoere/ratesspot-dev": {
+    "slug": "Nimisoere/ratesspot-dev",
+    "stars": 1,
+    "lic_api": "MIT",
+    "desc": "Build on RatesSpot: TypeScript SDK, MCP server, booking page template and example apps (MIT)",
+    "pushed": "2026-12-20",
+    "aguja": "MCP server hotel booking"
+   },
+   "nikoskalyvas/vayancy-mcp": {
+    "slug": "nikoskalyvas/vayancy-mcp",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "Official Model Context Protocol (MCP) server for Vayancy TravelOS over SSE. Connects Claude and AI agents to verified luxury villas and boutique hotels across Greece and ",
+    "pushed": "2026-11-24",
+    "aguja": "MCP server hotel booking"
+   },
+   "Voyagier-Travel/voyagier-cli": {
+    "slug": "Voyagier-Travel/voyagier-cli",
+    "stars": 1,
+    "lic_api": "Apache-2.0",
+    "desc": "Search, plan, and book real travel from the command line or any AI agent. Flights, hotels, activities — price-gated booking, quotes, MCP server built in.",
+    "pushed": "2026-12-23",
+    "aguja": "MCP server hotel booking"
+   },
+   "asaboowala/travel-planner-agents": {
+    "slug": "asaboowala/travel-planner-agents",
+    "stars": 1,
+    "lic_api": null,
+    "desc": "A multi-agent trip planning application built with Google ADK, MCP servers, and A2A design patterns. Agents collaborate to handle destination research, itinerary generati",
+    "pushed": "2025-12-07",
+    "aguja": "MCP server hotel booking"
+   },
+   "deenoc/hotel-booking-mcp-server": {
+    "slug": "deenoc/hotel-booking-mcp-server",
+    "stars": 0,
+    "lic_api": null,
+    "desc": "",
+    "pushed": "2025-05-08",
+    "aguja": "MCP server hotel booking"
+   },
+   "JosepehWilson/Dida-Hotel-MCP-Global": {
+    "slug": "JosepehWilson/Dida-Hotel-MCP-Global",
+    "stars": 0,
+    "lic_api": "MIT",
+    "desc": "Official DIDA Hotel Booking MCP Server. World #3 B2B travel corp, 14y supply chain, 2M hotels at B2B rates, 40+ LLM compatible. Free access for businesses & solo develope",
+    "pushed": "2026-07-15",
+    "aguja": "MCP server hotel booking"
+   },
+   "Uzeyr-Odysseus/BookingMCP": {
+    "slug": "Uzeyr-Odysseus/BookingMCP",
+    "stars": 0,
+    "lic_api": "Apache-2.0",
+    "desc": "An MCP Server to lookup hotel searches via Booking.com",
+    "pushed": "2025-11-26",
+    "aguja": "MCP server hotel booking"
+   },
+   "nathishdev-netizen/dida-mcp-server": {
+    "slug": "nathishdev-netizen/dida-mcp-server",
+    "stars": 0,
+    "lic_api": null,
+    "desc": "Hotel search, booking, and review MCP server",
+    "pushed": "2025-10-15",
+    "aguja": "MCP server hotel booking"
+   },
+   "areebkhan47/wanderways-travel-document-extractor": {
+    "slug": "areebkhan47/wanderways-travel-document-extractor",
+    "stars": 0,
+    "lic_api": null,
+    "desc": "AI-powered travel document extraction system with synthetic invoice and booking form datasets, structured JSON labels, validation, and accuracy evaluation.",
+    "pushed": "2026-12-29",
+    "aguja": "travel dataset labeled"
+   },
+   "taiduydinh/kansai-annotated-travel-reviews": {
+    "slug": "taiduydinh/kansai-annotated-travel-reviews",
+    "stars": 0,
+    "lic_api": null,
+    "desc": "A large-scale annotated dataset of 216,132 travel reviews from 48 attractions across six areas of Japan's Kansai region (2020–2024), featuring human sentiment labels, tou",
+    "pushed": "2026-12-20",
+    "aguja": "travel dataset labeled"
+   }
+  }
+ }
+}

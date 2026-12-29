@@ -1,0 +1,349 @@
+{
+ "104-P2a": {
+  "estado": "REFUTADA",
+  "bar": "> 20",
+  "medido": 20,
+  "no_cazados_a_mano_por_la_103": 0,
+  "reparto": {
+   "agregado_de_demos": 3,
+   "negacion": 1,
+   "iptv_hotel": 16
+  },
+  "detalle": [
+   {
+    "slug": "ynwynw/allProject",
+    "stars": 864,
+    "desc": "springboot 电商书城  springboot酒店预订管理管理  springboot超市管理系统  springboot  + vue 超市管理系统  springboo",
+    "palabras": [
+     "allproject"
+    ],
+    "clases": [
+     "agregado_de_demos"
+    ],
+    "ya_cazado_a_mano_por_la_103": true,
+    "ya_en_corpus": false
+   },
+   {
+    "slug": "giteecode/allProject",
+    "stars": 375,
+    "desc": "宠物领养小程序、在线教育系统、考试小程序、医院挂号小程序、电影购票小程序、电商书城、酒店预订系统、酒店管理系统、房屋租赁系统、超市管理系统、超市账单、超市收银、人事管理系统、个人博",
+    "palabras": [
+     "allproject"
+    ],
+    "clases": [
+     "agregado_de_demos"
+    ],
+    "ya_cazado_a_mano_por_la_103": true,
+    "ya_en_corpus": false
+   },
+   {
+    "slug": "dacnay816y62-hub/regional-culture-poster",
+    "stars": 79,
+    "desc": "把中国地域文化转译成克制当代的大字海报与编辑海报（非旅游宣传）",
+    "palabras": [
+     "非旅游"
+    ],
+    "clases": [
+     "negacion"
+    ],
+    "ya_cazado_a_mano_por_la_103": true,
+    "ya_en_corpus": false
+   },
+   {
+    "slug": "codegitpro/allProject",
+    "stars": 44,
+    "desc": "宠物领养小程序、在线教育、考试小程序、医院挂号小程序、电影购票小程序、电商书城、酒店预订、酒店管理系统、房屋租赁系统、超市管理系统、超市账单、超市收银、人事管理系统、个人博客系统、",
+    "palabras": [
+     "allproject"
+    ],
+    "clases": [
+     "agregado_de_demos"
+    ],
+    "ya_cazado_a_mano_por_la_103": true,
+    "ya_en_corpus": false
+   },
+   {
+    "slug": "ssili126/tv",
+    "stars": 2080,
+    "desc": "自动收集的IPv4酒店电视直播源，自动测试播放速度，每日自动更新。 有CCTV央视卫视频道，及部分地方频道，播放流畅。也可在openwrt或群辉的docker运行。",
+    "palabras": [
+     "卫视",
+     "央视",
+     "电视直播",
+     "直播源",
+     "频道"
+    ],
+    "clases": [
+     "iptv_hotel"
+    ],
+    "ya_cazado_a_mano_por_la_103": true,
+    "ya_en_corpus": false
+   },
+   {
+    "slug": "kakaxi-1/zubo",
+    "stars": 64,
+    "desc": "适用于GitHub actions的轻量级脚本，定时获取组播源、酒店源(附升级docker版)",
+    "palabras": [
+     "组播"
+    ],
+    "clases": [
+     "iptv_hotel"
+    ],
+    "ya_cazado_a_mano_por_la_103": true,
+    "ya_en_corpus": false
+   },
+   {
+    "slug": "xiongjian83/TV1",
+    "stars": 37,
+    "desc": "📺IPTV电视直播源更新工具🚀：包含💰央视(付费)、📡卫视、🏠广东、🌊港·澳·台、🎬电影、🎥咪咕、🏀体育、🪁动画、🎮游戏、🎵音乐、🏛经典剧场；支持自定义增加频道；支持组播源、酒店源",
+    "palabras": [
+     "iptv",
+     "tvbox",
+     "卫视",
+     "央视",
+     "电视直播",
+     "直播源"
+    ],
+    "clases": [
+     "iptv_hotel"
+    ],
+    "ya_cazado_a_mano_por_la_103": true,
+    "ya_en_corpus": false
+   },
+   {
+    "slug": "vitter/iptv-sources",
+    "stars": 32,
+    "desc": "一个功能完整的IPTV直播源处理工具集，包含多种获取、测试、分组和优化IPTV频道源的专业工具。搜索探测和测速，包括udpxy和酒店源",
+    "palabras": [
+     "iptv",
+     "直播源",
+     "频道"
+    ],
+    "clases": [
+     "iptv_hotel"
+    ],
+    "ya_cazado_a_mano_por_la_103": true,
+    "ya_en_corpus": false
+   },
+   {
+    "slug": "80947108/guovin",
+    "stars": 31,
+    "desc": "📺IPTV电视直播源更新工具🚀：包含💰央视(付费)、📡卫视、🏠广东、🌊港·澳·台、🎬电影、🎥咪咕、🏀体育、🪁动画、🎮游戏、🎵音乐、🏛经典剧场；支持自定义增加频道；支持组播源、酒店源",
+    "palabras": [
+     "iptv",
+     "tvbox",
+     "卫视",
+     "央视",
+     "电视直播",
+     "直播源"
+    ],
+    "clases": [
+     "iptv_hotel"
+    ],
+    "ya_cazado_a_mano_por_la_103": true,
+    "ya_en_corpus": false
+   },
+   {
+    "slug": "junchao321/JunTV",
+    "stars": 23,
+    "desc": "📺IPTV电视直播源更新工具🚀：✨央视、📡卫视、☘️广东及各省份地方台、🌊港·澳·台、🎬电影、🎥咪咕、🏀体育、🪁动画、🎮游戏、🎵音乐、🏛经典剧场；支持IPv4/IPv6；支持自定义",
+    "palabras": [
+     "iptv",
+     "tvbox",
+     "卫视",
+     "央视",
+     "电视直播",
+     "直播源"
+    ],
+    "clases": [
+     "iptv_hotel"
+    ],
+    "ya_cazado_a_mano_por_la_103": true,
+    "ya_en_corpus": false
+   },
+   {
+    "slug": "Ethan-Men/8159-TV",
+    "stars": 21,
+    "desc": "📺IPTV电视直播源更新项目『✨秒播级体验🚀』：支持RTMP推流；支持IPv4/IPv6；支持自定义频道；支持本地源、组播源、酒店源、订阅源、关键字搜索；每天自动更新两次，结果可用",
+    "palabras": [
+     "iptv",
+     "rtmp",
+     "tvbox",
+     "电视直播",
+     "直播源",
+     "组播"
+    ],
+    "clases": [
+     "iptv_hotel"
+    ],
+    "ya_cazado_a_mano_por_la_103": true,
+    "ya_en_corpus": false
+   },
+   {
+    "slug": "adminouyang/TV",
+    "stars": 19,
+    "desc": "📺IPTV电视直播源更新工具🚀：包含💰央视(付费)、📡卫视、🏠广东、🌊港·澳·台、🎬电影、🎥咪咕、🏀体育、🪁动画、🎮游戏、🎵音乐、🏛经典剧场；支持自定义增加频道（含图标）；支持组播",
+    "palabras": [
+     "iptv",
+     "tvbox",
+     "卫视",
+     "央视",
+     "电视直播",
+     "直播源"
+    ],
+    "clases": [
+     "iptv_hotel"
+    ],
+    "ya_cazado_a_mano_por_la_103": true,
+    "ya_en_corpus": false
+   },
+   {
+    "slug": "xiaolong-nihao/IPTV-api",
+    "stars": 18,
+    "desc": "📺IPTV电视直播源更新项目『✨秒播级体验🚀』：支持RTMP推流；支持IPv4/IPv6；支持自定义频道与EPG；支持本地源、组播源、酒店源、订阅源、关键字搜索；每天自动更新两次，",
+    "palabras": [
+     "epg",
+     "iptv",
+     "rtmp",
+     "tvbox",
+     "电视直播",
+     "直播源"
+    ],
+    "clases": [
+     "iptv_hotel"
+    ],
+    "ya_cazado_a_mano_por_la_103": true,
+    "ya_en_corpus": false
+   },
+   {
+    "slug": "vipxb/zhibo",
+    "stars": 16,
+    "desc": "📺IPTV电视直播源更新项目『✨秒播级体验🚀』：支持IPv4/IPv6；支持自定义频道；支持本地源、组播源、酒店源、订阅源、关键字搜索；每天自动更新两次，结果可用于TVBox等播放",
+    "palabras": [
+     "iptv",
+     "tvbox",
+     "电视直播",
+     "直播源",
+     "组播",
+     "频道"
+    ],
+    "clases": [
+     "iptv_hotel"
+    ],
+    "ya_cazado_a_mano_por_la_103": true,
+    "ya_en_corpus": false
+   },
+   {
+    "slug": "yyyr-otz/iptv-api",
+    "stars": 14,
+    "desc": "📺IPTV直播源自动更新平台『🤖全自动采集、筛选、测速、生成流程🚀』：每日更新两次，提供免费结果订阅，输入播放器即可观看；频道自定义；个性化配置；订阅源/组播源/酒店源/本地源；I",
+    "palabras": [
+     "iptv",
+     "直播源",
+     "组播",
+     "频道"
+    ],
+    "clases": [
+     "iptv_hotel"
+    ],
+    "ya_cazado_a_mano_por_la_103": true,
+    "ya_en_corpus": false
+   },
+   {
+    "slug": "3377/IPTV",
+    "stars": 12,
+    "desc": "📺IPTV电视直播源更新工具🚀：包含💰央视、📡卫视、☘️广东及各省份地方台、🌊港·澳·台、🎬电影、🎥咪咕、🏀体育、🪁动画、🎮游戏、🎵音乐、🏛经典剧场；支持自定义增加频道；支持组播源",
+    "palabras": [
+     "iptv",
+     "tvbox",
+     "卫视",
+     "央视",
+     "电视直播",
+     "直播源"
+    ],
+    "clases": [
+     "iptv_hotel"
+    ],
+    "ya_cazado_a_mano_por_la_103": true,
+    "ya_en_corpus": false
+   },
+   {
+    "slug": "alexyanghx/TV",
+    "stars": 12,
+    "desc": "📺IPTV电视直播源更新工具🚀：包含💰央视、📡卫视、☘️广东及各省份地方台、🌊港·澳·台、🎬电影、🎥咪咕、🏀体育、🪁动画、🎮游戏、🎵音乐、🏛经典剧场；支持自定义增加频道；支持组播源",
+    "palabras": [
+     "iptv",
+     "tvbox",
+     "卫视",
+     "央视",
+     "电视直播",
+     "直播源"
+    ],
+    "clases": [
+     "iptv_hotel"
+    ],
+    "ya_cazado_a_mano_por_la_103": true,
+    "ya_en_corpus": false
+   },
+   {
+    "slug": "liulei120/TVCrazy",
+    "stars": 10,
+    "desc": "IPTV频道列表搜索探测和测速：酒店源",
+    "palabras": [
+     "iptv",
+     "频道"
+    ],
+    "clases": [
+     "iptv_hotel"
+    ],
+    "ya_cazado_a_mano_por_la_103": true,
+    "ya_en_corpus": false
+   },
+   {
+    "slug": "Cx4x/xdd",
+    "stars": 10,
+    "desc": "📺IPTV电视直播源更新项目『✨秒播级体验🚀』：支持IPv4/IPv6；支持自定义频道；支持本地源、组播源、酒店源、订阅源、关键字搜索；每天自动更新两次，结果可用于TVBox等播放",
+    "palabras": [
+     "iptv",
+     "tvbox",
+     "电视直播",
+     "直播源",
+     "组播",
+     "频道"
+    ],
+    "clases": [
+     "iptv_hotel"
+    ],
+    "ya_cazado_a_mano_por_la_103": true,
+    "ya_en_corpus": false
+   },
+   {
+    "slug": "CountOfGrubby/IPTVUpdateTool",
+    "stars": 8,
+    "desc": "📺IPTV电视直播源更新工具🚀：包含💰央视、📡卫视、☘️广东及各省份地方台、🌊港·澳·台、🎬电影、🎥咪咕、🏀体育、🪁动画、🎮游戏、🎵音乐、🏛经典剧场；支持自定义增加频道；支持组播源",
+    "palabras": [
+     "iptv",
+     "tvbox",
+     "卫视",
+     "央视",
+     "电视直播",
+     "直播源"
+    ],
+    "clases": [
+     "iptv_hotel"
+    ],
+    "ya_cazado_a_mano_por_la_103": true,
+    "ya_en_corpus": false
+   }
+  ]
+ },
+ "104-P2b": {
+  "estado": "ACIERTO",
+  "iptv_cazados": 16,
+  "iptv_nombrados_por_la_103": 16,
+  "no_cazados": [],
+  "colateral": 0,
+  "detalle_colateral": []
+ },
+ "denominador": 350
+}

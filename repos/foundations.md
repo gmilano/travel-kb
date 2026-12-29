@@ -7518,3 +7518,65 @@ fichero:** dio `NOASSERTION` sobre `ghosthack/turismo`, cuyo `LICENSE.txt` de 58
 son **código**: ruteo, geocoding, datos de transporte. **`tan-division` es el primer CORPUS ETIQUETADO del
 vertical que entra aquí**, y entró por el canal en chino. ⇒ **hueco declarado: esta KB nunca buscó DATOS, sólo
 REPOSITORIOS DE CÓDIGO**, y una consulta de dato etiquetado es una consulta distinta. **Nominado para la 104.**
+
+## 🔍 Pasada 104 (2026-12-29) — 🥇🥇🥇 **el PRIMER estrato de DATOS ETIQUETADOS de esta KB: 103 corpus nuevos, y 74 de ellos no conceden nada**
+
+> **Plano:** nominación 4 de la 103 — *«LA CONSULTA DE DATASET, QUE NUNCA SE HA CORRIDO… esta KB tiene 1.012
+> filas fundacionales y ninguna es un DATO ETIQUETADO»*. **Se corrió. `104-P4a` selló ≥ 5 y midió 103.**
+> 🔴 **El riesgo declarado de antemano —*«los datasets viven en Hugging Face y Kaggle más que en GitHub»*— NO
+> se materializó en GitHub**: seis agujas de dato devolvieron `total_count` **1.474 · 407 · 219 · 620 · 2 · 2**.
+> 📌 **Pero sí cambió la pregunta de licencia**, y por eso `104-P4b` se selló en dirección contraria al hábito
+> de esta KB: **23 de 103 (22,3 %) llevan permisiva de CÓDIGO** (MIT/Apache/BSD). **ACIERTO.**
+> 🔑 **La clase dominante del estrato de datos no es una licencia: es NINGUNA. 74 de 103 = 71,8 %.**
+
+| magnitud del estrato de datos | valor | lectura |
+|---|---|---|
+| corpus nuevos para esta KB | **103** | bar sellado ≥ 5 · `104-P4a` **ACIERTO** |
+| **sin concesión legible** (18 grafías × 2 ramas) | **74 (71,8 %)** | 🔴 **la clase dominante** |
+| MIT | 20 | de ellos **1 sin párrafo operativo** — ver abajo |
+| CC0 · CC-BY-4.0 | 2 · 1 | ✅ **la familia que `104-P4b` predijo: el DATO no se licencia como el CÓDIGO** |
+| Apache-2.0 · BSD-3 · GPL-3.0 · MPL-2.0 | 2 · 1 · 1 · 1 | |
+| sin familia reconocida | 1 | |
+| **suma comprobada** | **103** | obligación 118 |
+
+### Los corpus que de verdad son cimiento (licencia **leída del fichero**)
+
+| Corpus / dataset | Repo | Licencia **leída del fichero** | Por qué es cimiento | Región del artefacto |
+|---|---|---|---|---|
+| **ATIS** | `github.com/howl-anderson/ATIS_dataset` | 🔴 **SIN CONCESIÓN LEGIBLE** (36 sondas) | **El benchmark canónico de NLU de vuelos** (*Airline Travel Information System*): intención + *slot filling* sobre consultas de vuelo. Es el conjunto contra el que se mide cualquier parser de petición de viaje | Global |
+| **Frames** | `github.com/Maluuba/frames` | ✅ **MIT** · 1.131 B · `331e739440e7` · `master/LICENSE.txt` | 🥇 **Diálogo orientado a objetivo para RESERVA de viaje**, con estado de diálogo anotado. Es el corpus que permite evaluar un agente que *negocia* el viaje, no sólo que lo busca | Global |
+| **Skytrax reviews** | `github.com/quankiquanki/skytrax-reviews-dataset` | ✅ **CC0** · 6.556 B · `6a1ee543e528` · `master/LICENSE` | Reseñas de **aerolínea, aeropuerto, asiento y lounge** de Skytrax. **CC0 = dominio público**: es el corpus de reseñas de aviación más usable que hay en este estrato | Global |
+| **IndoHotelABSA** | `github.com/robotumbel/IndoHotelABSA` | ✅ **MIT** · 1.290 B · `7a3e9adaddd4` · `main/LICENSE` | **Primer benchmark a gran escala de ABSA (sentimiento por aspecto) hotelero en INDONESIO.** Cinco autores firmados en el propio fichero de licencia | **APAC** |
+| **AFRD** (reseñas falsas árabes) | `github.com/qandos-git/AFRD-arabic-fake-reviews-dataset` | 🔴 **SIN CONCESIÓN LEGIBLE** (36 sondas) | **Primer conjunto patrón-oro de detección de reseña falsa en ÁRABE**, tres dominios. 🔴 **Sin concesión no es usable, y es exactamente el corpus que un engagement de EMEA necesitaría** | **EMEA** |
+| **Chinese-Muslim-Travel** | `github.com/salaamalykum/Chinese-Muslim-Travel` | 🔴 **«MIT» de 45 B SIN PÁRRAFO OPERATIVO — NO CONCEDE NADA** · `3c55a9a28a9f` · `main/LICENSE` | Corpus RAG de viaje musulmán en chino nativo, sin traducir. **Ver el hallazgo de abajo: esta fila es la que destapó la concesión vacía** | **APAC** |
+| **tesseractMRZ** | `github.com/DoubangoTelecom/tesseractMRZ` | ✅ **BSD-3-Clause** · 1.523 B · `2b43756e513c` · `master/LICENSE` | Lectura de **MRZ de pasaporte** (zona legible por máquina) con Tesseract. Conecta el estrato de datos con el **plano de identidad del viajero** que esta KB ya publica | Global |
+| **Tcomp** | `github.com/ellisp/Tcomp-r-package` | ⚠️ **GPL-3.0** · 35.141 B · `589ed823e9a8` · `master/LICENSE` | Los **datos de la Tourism Forecasting Competition**: 1.311 series de demanda turística. Es el conjunto de referencia de *forecasting* del vertical. **Copyleft: no forkear dentro de un entregable cerrado** | Global |
+| **turkey-travel-places** | `github.com/Small-Voyage/turkey-travel-places` | ⚠️ **CC-BY-4.0** · 18.657 B · `9ba9550ad484` · `main/LICENSE` | Catálogo de lugares de viaje de Turquía. **CC-BY-4.0 obliga a ATRIBUIR**, lo cual es viable en un producto pero hay que diseñarlo | **EMEA** |
+| **TRIP(U)** | `github.com/jc-datarchitect/trip-u` | ✅ **MIT** · 1.085 B · `848a39d0b840` · `main/LICENSE` | Recomendación de viaje por emoción, **con patrón-oro propio incluido**. Pequeño, pero trae su conjunto de evaluación, que es justo lo que falta en este estrato | Global |
+| **travel_dataset** | `github.com/CVxTz/travel_dataset` | ✅ **MIT** · 1.071 B · `707c8c4ff71d` · `master/LICENSE` | Dataset de viaje genérico, permisivo y pequeño: sirve de *fixture* para probar una canalización antes de pagar por datos reales | Global |
+| **hotel-corporate-codes** | `github.com/adsorgcn/hotel-corporate-codes` | ✅ **MIT** · 1.080 B · `729cdec4ed5a` · `main/LICENSE` | Códigos corporativos de hotel. Pieza de **travel corporativo**, el segmento que esta KB cubre peor | Global |
+
+### 🥇🥇🥇 El hallazgo que esta pasada no buscaba: **una concesión puede NO CONCEDER NADA y ser leída como `MIT` por todos los instrumentos de esta KB**
+
+`salaamalykum/Chinese-Muslim-Travel` publica un `main/LICENSE` de **45 bytes** cuyo contenido **completo** es:
+
+```
+MIT License
+
+Copyright (c) 2026 Salaamalykum
+```
+
+🔴 **Eso no es una licencia MIT: es el TÍTULO de una licencia MIT y una línea de copyright.** El párrafo que
+**concede** —*«Permission is hereby granted, free of charge, to any person obtaining a copy…»*— **no está.**
+Sin él no hay permiso de uso, copia, modificación ni redistribución: **jurídicamente el repositorio está en
+"todos los derechos reservados" con un título de MIT encima.**
+
+🔑 **Y el mecanismo es del LECTOR, no del repositorio:** `FAMILIAS` casa `\bMIT License\b`, que es el **título**.
+**Todo fichero que empiece por esas dos palabras sale `MIT`, conceda o no.**
+⇒ Se midió el alcance: de las **23** concesiones de este estrato clasificadas en una familia permisiva cuyo
+párrafo operativo se conoce, **22 lo tienen y 1 no** (**4,3 %**, suma comprobada 23).
+📌 **La firma de tamaño es inequívoca y sirve de guardia barata:** las que **sí** conceden miden
+**1.062–11.357 B**; la vacía, **45 B**. ⇒ **`Patrón 148`.**
+🔴 **Es la firma que `retail` midió en su pasada 89** (ficheros de PARÁMETROS de plantilla de GitHub, 43–64 B),
+**pero con la consecuencia invertida: allí caían en el residuo `UNKNOWN`; aquí cae en PERMISIVA VERIFICADA.**
+**Un falso `UNKNOWN` hace descartar algo usable; un falso `MIT` hace EMBARCAR algo sin permiso.**

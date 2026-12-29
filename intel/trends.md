@@ -22089,3 +22089,272 @@ todas con ruta y rama · **`Hsuant/LifeLens`: la API dice `NOASSERTION` y el fic
    independientes**) · la nominación 2 de la 102 (**barrido CJK: 268 depurados, 11 filas publicadas**) · la
    nominación 3 (**recuento vs declaración: 16 celdas de 3.637**) · la nominación 4 (**manifiesto: 4 de 20, y
    `Travilo`/`TravelCRM` fuera de GitHub**). **No re-nominar sin un fichero y un número de línea.**
+
+## 754. 🆕 Serie de ruido #44 — **la obligación 124 funciona a la primera, y el chequeo de colisión da FALSO POSITIVO POR PREFIJO NUMÉRICO** — 2026-12-29, pasada 104
+
+**El id se derivó en código por la obligación 124 que la 103 estrenó:** `pasada103_ruido_resultado.json` campo
+`serie` = **43** ⇒ **#44**. **No del campo `travel: 23` de `rotation.json`** (21 ids por debajo) **ni del máximo
+tipográfico** (que mezcla la numeración abandonada de la 76–77). **Cuarta pasada consecutiva en que la regla de
+flota, leída literal, daría mal aquí — y la primera en que el ancla correcta funcionó sin incidente.**
+
+🔴 **`104-D4`, mío:** el chequeo de colisión por subcadena (obligación 115) marcó **`#44` como YA USADO**. Al
+imprimir **el contexto de cada acierto**, los dos son **`#443`** y **`#440`** —ids de otra serie cuyo prefijo
+coincide— y son las únicas dos coincidencias de las **65 páginas `.md`** del repositorio. **Con el patrón
+`serie de ruido…#(\d+)` el resultado es LIBRE.** ⇒ **La obligación 115 no dice que un identificador NUMÉRICO
+colisiona por PREFIJO.** 🔑 **Tercera vez el mismo día que la salida es MIRAR QUÉ ES EL ACIERTO en vez de creer
+al booleano** (`103-D2` no distinguía usar de anunciar; `104-D2` casaba `vdv` dentro del nombre de una persona).
+
+| aguja | `total_count` | dominio sí / no | mediana ★ | lectura |
+|---|---|---|---|---|
+| `anti_cjk` | **8** | 0 / 8 | 0 | Control de acrónimo limpio: nombre propio de artefacto, sin inventario |
+| `语料` | **3.248** | **0 / 30** | **4.084,5** | 🔑 **El canal de corpus en chino es enorme y NO es de viaje**: `语料` sola devuelve PNL general (funNLP 85.305★). **La aguja de dato necesita el vertical PEGADO**, y `旅游 语料` juntas dan `total_count` **2** |
+| `NeTEx` | **883** | 2 / 28 | **35** | 🥇 **19 de 30 YA están en esta KB.** El vocabulario INSTITUCIONAL es una aguja que funciona; «EMEA» no lo es. Y **`Pennyw0rth/NetExec` (6.174★) es un homónimo de pentest** que domina el ranking por estrellas |
+
+📌 **Y un falso negativo del filtro, medido de paso:** `pertenece()` rechazó **`motis-project/motis` (666★)**,
+que **esta misma KB publica como repo fundacional de ruteo multimodal**. **El filtro de dominio de esta KB
+rechaza un cimiento de esta KB, y su tasa de falso negativo contra las propias filas publicadas nunca se ha
+medido.** ⇒ **nominación 1 de la 105.**
+
+## 755. 🥇🥇🥇 **Las ocho consultas obligadas devuelven CERO y cuatro agujas de ARTEFACTO devuelven 45, el mismo día: lo agotado eran LAS AGUJAS, no el canal** — 2026-12-29, pasada 104
+
+| canal, el mismo día y el mismo entorno | repos nuevos de la industria |
+|---|---|
+| 4 consultas obligadas **REGIONALES** | **0** (21.ª pasada) |
+| 4 consultas obligadas **GLOBALES** | **0** (4.ª consecutiva ⇒ **AGOTADO**) |
+| 4 agujas con **eje de ARTEFACTO** | **45** |
+| `total_count` de **una sola** de ellas (`travel agent skill`) | **379** |
+
+**Las ocho obligadas se corrieron IGUAL; las cuatro de artefacto se AÑADIERON, no sustituyeron** —la nominación
+5 proponía sustituirlas, y eso cambia una consulta obligada del prompt de flota, **así que se propone, se
+declara y la decisión queda en el dueño.** **Cada candidato nombrado por las cuatro consultas GLOBALES se
+verificó uno a uno (existencia, dominio, corpus y concesión leída del fichero): los nueve ya estaban en la KB.**
+
+🔑 **Cuatro pasadas escribieron «canal agotado» cuando lo agotado eran cuatro cadenas de texto.** **Consistencia
+no es validez cuando las cuatro mediciones comparten la misma aguja** — que es, un nivel más abajo, la lección
+que la 103 escribió sobre el IDIOMA. ⇒ **obligación 129: toda afirmación de AGOTAMIENTO lleva escrita la AGUJA
+que la midió, y no se declara agotado un canal sin variar el EJE de la consulta, no sólo su idioma.**
+🔴 **Una de las cuatro, `GDS NDC open source client`, dio `total_count` = 0**: una aguja que no devuelve nada
+**no es inventario ausente, es una aguja mal formada** (obligación 82).
+🔴 **Y la tasa de falso positivo de dominio de la aguja productiva, declarada y no escondida: 3 de 20 = 0,15**
+(escenas 3D, scraping genérico, montaje de vídeo). **No se publicaron.**
+
+**Lo que entra en la KB:** un estrato del que había **cero** filas — ***agent skills* de viaje** para Claude
+Code, Codex y OpenClaw—, **14 filas**, **11 MIT leídas del fichero**, con integración real de **Amap (高德),
+12306, Ctrip, Fliggy, Xiaohongshu y Meituan**, más dos **servidores MCP de inventario hotelero**. ⇒ `Patrón 152`
+monta la cadena completa, y nombra las dos piezas que **no** entran (una sin concesión, una GPL-2.0).
+
+## 756. 🥇🥇🥇 **El conjunto de prueba contra el que tres pasadas midieron NO TIENE CLASE NEGATIVA — y una concesión puede no conceder nada** — 2026-12-29, pasada 104
+
+### El conjunto de prueba: `sin_palabra_dominio` ⊂ `industria`
+
+| clase de `pasada102_barrido_clasificado.json` | tamaño | relación medida |
+|---|---|---|
+| `industria` | **56** | — |
+| `sin_palabra_dominio` | **48** | 🔴 **los 48 están DENTRO de `industria`** |
+| `latam` | **2** | 🔴 **los 2 están DENTRO de `industria`** |
+| **unión de las tres** | **56** | **= `industria` sola** |
+
+🔑 **El fichero no tiene clase negativa: tiene UNA clase y dos vistas suyas.** Por eso `104-P1b` es
+**IMPUNTUABLE**, y por una razón **más fuerte** que la de la 103: **no es que los slugs no se guardaran, es que
+la clase contra la que se selló es un SUBCONJUNTO de la clase positiva, así que un "falso positivo" ahí es una
+RESPUESTA CORRECTA.** Los **21 de 48** que `pertenece()` aceptó **son 21 repositorios de viaje**.
+🔴 **`104-D1`, mío, y es el importante: la obligación 125 —que la 103 estrenó precisamente para esto— SE
+EJECUTÓ, PASÓ, y no lo vio.** Comprobar `type(v).__name__` del primer miembro de cada clase dice que `descartes`
+son dos enteros; **no dice nada sobre si las clases se solapan.** ⇒ **obligación 130: auditar la forma de un
+conjunto de prueba incluye comprobar que sus clases son DISJUNTAS, en código, antes de sellar contra él.**
+🔑 **Tres pasadas seguidas —102 nominando, 103 sellando, 104 sellando— midieron "acuerdo" contra un conjunto de
+una sola clase.** **Y la 103 declaró el problema a medias (`103-D5`) con el instrumento correcto en la mano.**
+
+### La clase negativa, construida por primera vez: 112 items, y `104-P1c` REFUTADA
+
+Re-corridas las seis consultas es/pt **guardando el ITEM ENTERO** (nominación 1b), la clase negativa existe:
+**112 descartes**, y el conjunto nuevo es **DISJUNTO comprobado en código** (intersección 0).
+
+| clase de descarte | n | qué es |
+|---|---|---|
+| `sin_DOMINIO` | **51** | la consulta **no es de viaje**: `facturacion` devuelve APIs de factura electrónica de Ecuador, Costa Rica y Perú |
+| `sin_VIAJE_PROPIO` | **24** | `reservas` devuelve canchas deportivas, turnos médicos, salas y peluquerías |
+| `ANTI:videojuego_de_coches` | **27** | 🥇 **Gran Turismo domina la aguja `turismo`** — `102-D2` confirmado a escala |
+| `ANTI:reserva_de_otro_recurso` · `ANTI:hosting_web` | 6 · 4 | |
+| **suma comprobada** | **112** | obligación 118 |
+
+**`104-P1c` selló ≥ 0,60 y midió 37 de 112 = 0,3304: REFUTADA.** 🔑 **Y la refutación enseña más que el bar:
+el diccionario de anti-dominio es el instrumento EQUIVOCADO para dos tercios de los descartes.** **75 de 112
+(67 %) están fuera de dominio porque LA AGUJA está fuera de dominio, no porque el repositorio sea un homónimo.**
+**`facturacion` y `reservas` no son palabras de viaje**, y ninguna lista de bloqueo arregla eso: **se arregla en
+la consulta, no en el filtro.**
+
+### Y el hallazgo que ninguna predicción pedía: **una concesión sin concesión**
+
+`salaamalykum/Chinese-Muslim-Travel` publica un `LICENSE` de **45 B** cuyo contenido completo es el **título**
+`MIT License` y una línea de copyright. **El párrafo que concede no está** — sin *«Permission is hereby
+granted…»* no hay permiso de ningún tipo. **Todos los instrumentos de esta KB lo leen `MIT`, porque `FAMILIAS`
+casa el TÍTULO.** Alcance medido: **1 de 23 permisivas del estrato de datos = 4,3 %** (suma comprobada 23).
+**Firma de tamaño: las que conceden miden 1.062–11.357 B; la vacía, 45 B.** ⇒ `Patrón 148`.
+🔴 **Es la firma que `retail` midió en su pasada 89, con la consecuencia INVERTIDA: allí caía en el residuo
+`UNKNOWN`, aquí cae en PERMISIVA VERIFICADA.** **Un falso `UNKNOWN` hace descartar algo usable; un falso `MIT`
+hace EMBARCAR algo sin permiso. El segundo es el que llega al cliente.**
+📌 **Y su gemelo por el otro extremo:** `cgarza880615/erp-agencia-viajes` —único ERP/CRM de agencia con IA que
+seis pasadas han encontrado— es **PolyForm Noncommercial 1.0.0**. **La API dice `NOASSERTION`, el lector dice
+`SIN FAMILIA RECONOCIDA`, y sólo los bytes dicen NO COMERCIAL.** ⇒ `Patrón 149`.
+
+## 757. 🔧 **Nueve defectos, los nueve míos, y el más caro es que la obligación que la 103 estrenó para esto SE EJECUTÓ Y PASÓ** — y las nominaciones para la pasada 105 — 2026-12-29, pasada 104
+
+### Marcador del sobre `compose/predictions_pasada104.md` (17.337 B, sellado en `1c91dc0`, **su propio commit, antes de la primera consulta**) — **8 ACIERTOS · 3 REFUTADAS · 1 IMPUNTUABLE**
+
+| predicción | unidad sellada | bar | medido | veredicto |
+|---|---|---|---|---|
+| **`104-P1a`** rechazos sobre los 53 corregidos | items | **= 0** | **0** | ✅ **ACIERTO** |
+| **`104-P1b`** aceptados de `sin_palabra_dominio` | proporción | ≤ 0,0536 | **21 de 48 = 0,4375** | ⬜ **IMPUNTUABLE** *(la clase es SUBCONJUNTO de la positiva)* |
+| **`104-P1c`** colisiones cazadas por ANTI | proporción | ≥ 0,60 | **37 de 112 = 0,3304** | 🔴 **REFUTADA** 🥇 *(y es de donde sale el hallazgo)* |
+| **`104-P2a`** items que cambian de clase | items | **> 20** | **20** | 🔴 **REFUTADA** 🥇 *(ver abajo: coincidencia EXACTA)* |
+| **`104-P2b`** IPTV 16/16 **Y** colateral 0 | proporción | ambas | **16/16 y 0** | ✅ **ACIERTO** ⚠️ **VACÍO** |
+| **`104-P3a`** owners institucionales de EMEA | proporción | ≥ 0,50 | **V1 0,1412 · V2 0,2235** | 🔴 **REFUTADA** *(por las dos variantes)* |
+| **`104-P3b`** mediana de estrellas del subconjunto | mediana | < 100 | **17,0** | ✅ **ACIERTO** 🥇 *(el MECANISMO)* |
+| **`104-P4a`** corpus de datos nuevos | repositorios | ≥ 5 | **103** | ✅ **ACIERTO** ⚠️ **bar regalado (20,6×)** |
+| **`104-P4b`** permisivas de CÓDIGO entre los corpus | proporción | < 0,50 | **23 de 103 = 0,2233** | ✅ **ACIERTO** |
+| **`104-P5a`** 4 regionales | repositorios | 0 | **0** | ✅ **ACIERTO** *(21.ª)* |
+| **`104-P5b`** 4 globales | repositorios | 0 | **0** | ✅ **ACIERTO** *(4.ª consecutiva)* |
+| **`104-P5c`** 4 agujas de artefacto | repositorios | ≥ 1 | **45** | ✅ **ACIERTO** ⚠️ **bar regalado (45×)** |
+
+🔴 **8 de 11 puntuables NO es una buena nota aquí, y la razón es la misma que la 103 se escribió a sí misma.**
+**Este sobre ató SEIS de sus doce mitades a una cifra que la 103 publicó, y funcionó: `P1a`, `P1c`, `P2a`,
+`P2b` y `P5b` son informativas precisamente por eso.** 🔑 **Pero `104-P4a` (≥ 5) y `104-P5c` (≥ 1) se sellaron
+como COTAS ABSOLUTAS CÓMODAS y se acertaron 20,6× y 45×. Son los dos hallazgos más grandes de la pasada y sus
+bares no midieron nada.** ⇒ **`104-D5`: el defecto del bar regalado, confesado por la 102, corregido en el
+párrafo de apertura de este sobre y cometido igual en dos de doce mitades.** **Lo correcto habría sido
+«≥ el doble de lo que devolvió el barrido CJK de la 103» y «≥ 1 por cada aguja», no «≥ 1».**
+🥇 **El valor real está en las tres REFUTADAS y la IMPUNTUABLE, otra vez:** `P1c` enseñó que el anti-dominio es
+el instrumento equivocado para 2/3 de los descartes; `P2a` destapó un diccionario **ajustado a su propio
+conjunto de prueba**; `P3a` tumbó la hipótesis institucional **dejando en pie su mecanismo**; y `P1b` destapó
+que el conjunto de prueba no tiene clase negativa.
+
+### 🔴 `104-P2a` y la obligación 121: una coincidencia EXACTA es firma de determinismo, no de reproducibilidad
+
+El bar era **> 20** y se midió **20**, con **0** items nuevos sobre los 20 que la 103 cazó a mano. **Se
+comprobó por qué:** `compose/pasada103_anti_cjk.json` **se escribió a mano y se commiteó en el MISMO commit
+(`6e3f999`) que el barrido contra el que ahora se mide**, y **ningún script del repositorio lo produce**.
+🔑 **El diccionario está AJUSTADO a su conjunto de prueba: no podía cazar nada que su autor no hubiera visto
+ya.** **Su generalización medida es CERO**, y `104-P2b` (16/16, colateral 0) es **⚠️ VACÍO por la misma razón:
+acierta porque es el mismo conjunto.** ⇒ **Para medir un diccionario de anti-dominio hace falta un barrido que
+no sea aquel del que se extrajo.**
+
+### Los nueve defectos, los nueve míos — y tres los imprimió la PUERTA antes de tocar el commit
+
+- **`104-D1`** 🥇🥇🔴 **Sellé contra un conjunto cuyas clases se solapan, y la obligación que la 103 estrenó
+  para esto SE EJECUTÓ Y PASÓ.** `type(v).__name__` del primer miembro de cada clase cazó que `descartes` son
+  dos enteros **y no dice nada sobre solapamiento**. `sin_palabra_dominio` (48) y `latam` (2) son
+  **subconjuntos** de `industria` (56); la unión es 56. ⇒ **obligación 130.**
+- **`104-D2`** 🔴 **El detector institucional falló EN LAS DOS DIRECCIONES, y el arreglo creó un fallo nuevo.**
+  Por subcadena sobre el owner entraron `TuDelft-CNS-ATM` (`ns-` dentro de `cns-atm`) y `moryakovdv` (`vdv`
+  dentro del nombre de **una persona**), y quedaron fuera `SEMICeu`, `DATEX-II-EU` y `Sundhedsdatastyrelsen`.
+  **Tokenizar por CamelCase para arreglarlo EXPULSÓ a `TuDelft`, que sí es una universidad**, porque se parte
+  en `tu`+`delft`. **Se publican LAS DOS VARIANTES y su diferencia**, que es lo que permite ver que el veredicto
+  no depende del arreglo. **Familia de `102-D1` y `103-D4`, tercera vez.**
+- **`104-D3`** 🔴 **Supuse un centinela `None` donde el lector heredado devuelve un dict de OTRA FORMA** (sin
+  `bytes`, con `nota`). **Lo cazó un `KeyError` en producción, no un chequeo mío.** Familia de `89-D8`: **la
+  forma se comprueba, no se supone** — y la ironía es que el propio lector lleva ese chequeo escrito para la API.
+- **`104-D4`** 🔴 **El chequeo de colisión del id dio falso positivo por PREFIJO NUMÉRICO** (`#443`, `#440`).
+  Ver entrada 754.
+- **`104-D5`** 🔴 **Dos de doce mitades con bar regalado** (`P4a` 20,6× · `P5c` 45×), **en el mismo sobre cuyo
+  párrafo de apertura dice que ésa es la lección central de la 103.**
+- **`104-D6`** 🔴 **Publiqué `104-P1b` como "dirección virgen" sin comprobar que la dirección existiera.** El
+  riesgo que declaré de antemano era el correcto (*«el filtro es parte del mecanismo de `pertenece()`, la cota
+  puede clarearse sola»*) **y el real era el contrario: la cota no podía clarearse porque el conjunto estaba del
+  otro lado.** 🔑 **Declarar un riesgo de antemano no es lo mismo que declarar EL riesgo.**
+
+- **`104-D7`** 🥇🔴 **La puerta comprobaba las URLs por un canal que devuelve 403 A TODO.** `github.com/<slug>`
+  dio **403 en 31 de 31**, incluidos `motis-project/motis` —que esta KB publica desde hace pasadas— y
+  `Pennyw0rth/NetExec` (**6.174★**). 🔑 **Un 403 UNIFORME es firma de CANAL, no de repositorio, y los dos repos
+  conocidos hicieron de CONTROL POSITIVO por accidente.** **`retail` ya lo había medido para `curl -sI`; esta
+  pasada lo extiende a los GET de HTML de `github.com`.** ⇒ La existencia se comprueba por los canales que **sí**
+  funcionan —`raw.githubusercontent.com` y `gh api search/repositories`—, **que son por donde se leyó cada
+  licencia publicada**. 🔴 **Si esta puerta se hubiera creído a sí misma, habría declarado inexistentes las 29
+  filas que acababa de verificar leyendo sus bytes.** **Ahora lleva control positivo Y negativo, y los tres
+  pasaron antes de leer ningún veredicto.**
+- **`104-D8`** 🔴 **El detector de «cabecera publicada como dato» marcaba cabeceras de tablas REALES.**
+  `\|\s*Nombre\s*\|` casa la cabecera de cualquier tabla legítima: **36 positivos, y uno de ellos es el
+  CONTROL POSITIVO que esta misma KB escribió** en `intel/trends.md`. 🔑 **CUARTA vez en esta KB que un chequeo
+  no distingue COMETER de DENUNCIAR** (`99-D5`, `103-D2`, `104-D4`, y ahora ésta). ⇒ Una cabecera sólo es
+  defecto si **no** la siguen un separador y al menos una fila de datos.
+- **`104-D9`** 🔴 **Y el arreglo de `104-D8` tenía a su vez dos falsos positivos, los dos sobre contenido
+  PREEXISTENTE y correcto:** (a) marcaba `| repo | <valor> |`, que **no es una cabecera sino una fila de tabla
+  TRANSPUESTA** —si no hay separador debajo, no es cabecera—; (b) marcaba
+  *«slugs `github.com/owner/repo` distintos en los 8 ficheros»*, que es **la descripción de un FORMATO dentro de
+  un `code span`**, no un slug de relleno. 🔑 **Tres iteraciones de la misma puerta y las tres cazaron sólo sus
+  propios falsos positivos** — exactamente lo que la 101 midió con sus cinco intentos (`101-D`). **La puerta
+  final no encontró ni un defecto en el contenido de esta pasada, y eso es lo que debe decirse: pasó, no
+  descubrió.**
+
+### ✅ Lo que esta pasada CERRÓ y verificó de la anterior
+
+🥇 **El puntero regional de la 103 dio desfase `0 · 0 · 0 · 0 · 0`** (562 · 4104 · 8506 · 12451 · 16783),
+**QUINTA pasada independiente consecutiva.** **El de la 105 va MEDIDO en el fichero vivo tras escribir:
+`562 · 4125 · 8562 · 12529 · 16897`** —nunca sumando líneas, que es el error de `103-D10`.
+✅ **Nominación 1 (conjunto reconstruido): CERRADA y con artefacto.** `compose/pasada104_conjunto_reconstruido.json`
+trae **clase positiva 77** (53 corregidos + 24 nuevos), **clase negativa 112**, los **3 religiosos retirados
+dentro del propio fichero** (obligación 126) y **disjunción comprobada en código**.
+✅ **Nominación 2 (anti-dominio CJK): CERRADA, y con el límite medido** — integrado, **20 de 20, generalización
+cero por estar ajustado a su conjunto**.
+✅ **Nominación 3 (por qué EMEA sale 0): CERRADA en sus dos mitades, con veredictos opuestos** — hipótesis
+institucional **refutada**, mecanismo de ordenación por estrellas **confirmado** (mediana 17★), **y una segunda
+vía descubierta: EMEA aparece en el estrato de DATOS.**
+✅ **Nominación 4 (consulta de dataset): CERRADA con 103 corpus** y con el riesgo declarado **NO
+materializado** (los datasets sí están en GitHub).
+⬜ **Nominación 5 (rotar agujas): MEDIDA, no decidida.** **45 contra 0.** **Cambiar una consulta obligada del
+prompt de flota es decisión del dueño; aquí se añadieron, no se sustituyeron.**
+
+### ⛔ MEDIDO Y NO VIRGEN — NO REABRIR
+
+Lo heredado de la 74–103, **y nuevo de la 104:** la partición del gold **56 / 48 ⊂ 56 / 2 ⊂ 56, unión 56** ·
+la clase negativa **112** con su reparto **51 + 24 + 27 + 6 + 4** (suma 112) · **37 de 112 = 0,3304** cazados
+por ANTI · el barrido CJK re-medido **20 de 350, reparto 16 iptv + 3 agregados + 1 negación**, **0 nuevos sobre
+los 20 de la 103** y **276 depurados re-derivados** · EMEA **85 repos, institucionales 12 (V1) y 19 (V2)**, con
+los **2 falsos positivos** y los **9 falsos negativos** nombrados, **mediana 17,0 sobre n = 12** · el estrato de
+datos **103 corpus** con su reparto **74 sin concesión + 20 MIT + 2 CC0 + 2 Apache + 1 BSD-3 + 1 GPL-3.0 +
+1 MPL-2.0 + 1 CC-BY-4.0 + 1 sin familia** (suma 103) y **23 de 103 = 0,2233 permisivas de código** · la
+concesión vacía **1 de 23 = 4,3 %**, `45 B`, `3c55a9a28a9f`, `main/LICENSE` · las agujas de artefacto
+**20 + 23 + 0 + 2 = 45** con `total_count` **379 · 69 · 0 · 4** · las agujas de dato con `total_count`
+**1.474 · 407 · 219 · 620 · 2 · 2** · serie de ruido **#44** con `anti_cjk` **8**, `语料` **3.248 / 0-de-30 /
+mediana 4.084,5** y `NeTEx` **883 / 19-de-30-ya-en-la-KB / mediana 35** · el puntero medido
+**562 · 4125 · 8562 · 12529 · 16897**.
+
+### 🥇 NOMINACIONES PARA LA PASADA 105
+
+1. 🥇🥇🥇 **MEDIR LA TASA DE FALSO NEGATIVO DE `pertenece()` CONTRA LAS FILAS QUE ESTA KB YA PUBLICA.** La sonda
+   de ruido lo cazó rechazando **`motis-project/motis` (666★), que esta KB publica como repo fundacional**.
+   **Hay 1.012 filas fundacionales y el filtro nunca se ha corrido contra ellas.** *Pregunta falsable: ¿qué
+   proporción de los repositorios que esta KB publica como fundacionales rechaza su propio filtro de dominio, y
+   cuál es el reparto por motivo (`sin_DOMINIO` / `sin_VIAJE_PROPIO` / `ANTI`)?* 🔴 **Séllese CONTRA LA ÚNICA
+   CIFRA COMPARABLE que existe —la tasa de falso positivo de dominio medida esta pasada, 3 de 20 = 0,15— y no
+   contra una cota absoluta.** **CERO RED, y es la más barata de todas.**
+2. 🥇🥇 **LA GUARDIA DE CONCESIÓN VACÍA, APLICADA AL CORPUS ENTERO.** `Patrón 148` quedó medido sobre **23**
+   ficheros del estrato de datos (**1 vacío, 4,3 %**). **Esta KB publica miles de filas con licencia "leída del
+   fichero" y ninguna se comprobó contra su párrafo operativo.** *Pregunta: de todas las concesiones permisivas
+   que esta KB publica con huella, ¿cuántas carecen del párrafo que concede?* 🔴 **Séllese contra 0,043.**
+   **Y la guardia de tamaño (< 900 B en familia permisiva) es el primer corte, no el veredicto.** Cero red para
+   las que ya tienen huella publicada.
+3. 🥇🥇 🔴 **LEER UNA FICHA PARLAMENTARIA PRIMARIA, QUE ESTA KB NUNCA HA HECHO.** El hueco regulatorio de LATAM
+   pasó de «no alcanzable» a **«alcanzable y parcialmente leído»**: Brasil tiene expediente (`PL 2338/2023`),
+   votos (**298–154–2**, urgencia del 16/12/2026) y relator, **y las fuentes se contradicen sobre la fecha de
+   la votación final**. **Todo es fuente secundaria.** *Pregunta: ¿qué dice la ficha de tramitación de la Cámara
+   de Diputados, y resuelve la contradicción de fechas?* 📌 **Riesgo declarado de antemano: el dominio puede no
+   ser alcanzable desde este entorno, en cuyo caso es un LÍMITE DE CANAL y se escribe así, no «no existe».**
+4. 🥇 **AÑADIR LAS FAMILIAS NO COMERCIALES AL LECTOR Y RE-BARRER LO PUBLICADO.** `Patrón 149` deja la lista
+   (PolyForm ×2, CC-BY-NC, BUSL, Elastic, SSPL, Commons Clause). **`erp-agencia-viajes` salió
+   `SIN FAMILIA RECONOCIDA` y es NO COMERCIAL.** *Pregunta: ¿cuántas filas publicadas como `SIN FAMILIA
+   RECONOCIDA` son en realidad NO COMERCIALES?* **Es el error caro en dirección contraria al de la nominación 2.**
+5. 🥇 **MEDIR UN DICCIONARIO DE ANTI-DOMINIO CONTRA UN BARRIDO DEL QUE NO SE EXTRAJO.** `104-P2a` demostró que
+   el de la 103 tiene **generalización cero** por estar ajustado a su conjunto. *Pregunta: corrido sobre las
+   agujas de ARTEFACTO de esta pasada (45 items, 3 falsos positivos de dominio conocidos), ¿cuántos caza?*
+6. 🔴 **EL LOCUS 7 — EL MAPA QUE APUNTA FUERA DEL REPOSITORIO — SIGUE SIN INSTRUMENTO, OCTAVA pasada.**
+   **Novena vez que se nombra.** Declarado, no prometido.
+7. ⬜ **LA NOMINACIÓN 5 DE LA 101 (ceguera de la API sobre los 236 de `99-M3`) SIGUE SIN MEDIR, SEXTA pasada.**
+   Declarado, no prometido.
+8. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — TRIGÉSIMA SEGUNDA pasada.** Decenas de miles de filas bajo
+   **ninguna concesión**. **Bloqueo nombrado, decisión del dueño.**
+9. ✅ **CERRADO, NO RE-NOMINAR:** el puntero regional (**desfase 0 en las cinco, CINCO pasadas independientes**)
+   · la nominación 1 de la 103 (**conjunto reconstruido, con clases disjuntas comprobadas**) · la nominación 2
+   (**anti-dominio CJK integrado: 20 de 20, generalización cero**) · la nominación 3 (**EMEA: hipótesis
+   refutada, mecanismo confirmado**) · la nominación 4 (**dataset: 103 corpus**). **No re-nominar sin un fichero
+   y un número de línea.**

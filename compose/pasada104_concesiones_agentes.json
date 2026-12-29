@@ -1,0 +1,142 @@
+{
+ "Et1enneee/tripscout-skill": {
+  "api": "MIT",
+  "leida": "MIT",
+  "huella": "c76e4807d23a",
+  "bytes": 1081,
+  "ruta": "main/LICENSE",
+  "stars": 24,
+  "desc": "want something good？An all-in-one travel AI Skill: flights, hotels, visas, rail, car rental, eSIM & roaming, and expense reporting — from inspiration to reimbursement, in",
+  "pushed": "2026-05-09"
+ },
+ "HANKSEN/Hks-Travel-Skill": {
+  "api": "MIT",
+  "leida": "MIT",
+  "huella": "49cf17a371bc",
+  "bytes": 1086,
+  "ruta": "main/LICENSE",
+  "stars": 31,
+  "desc": "Open-source travel planning, editable web deployment, and safe site upgrade skill for Codex-compatible agents.",
+  "pushed": "2026-09-18"
+ },
+ "apljacob/travel-agent": {
+  "api": "NOASSERTION",
+  "leida": "CC-BY",
+  "huella": "e21da67392f1",
+  "bytes": 1607,
+  "ruta": "main/LICENSE",
+  "stars": 18,
+  "desc": "World-class travel planner skill for Claude Code. 7-phase workflow grounded in current web intel, modeled on Wendy Perrin, Indagare, Black Tomato, and Riveting Trips meth",
+  "pushed": "2026-05-05"
+ },
+ "harperreed/travel-agent": {
+  "api": "MIT",
+  "leida": "MIT",
+  "huella": "dd6e5b75158a",
+  "bytes": 1068,
+  "ruta": "main/LICENSE",
+  "stars": 8,
+  "desc": "a taste based travel agent skill",
+  "pushed": "2026-09-24"
+ },
+ "huanyuzhilv/skills-travel-planner": {
+  "api": "MIT",
+  "leida": "MIT",
+  "huella": "b78d161be4ed",
+  "bytes": 1068,
+  "ruta": "main/LICENSE",
+  "stars": 16,
+  "desc": "开源 AI 路书生成工具 · Cursor/Claude Agent Skill：简版行程表 → tripData.json → 可交付 HTML/PDF。小红书配图、LLM 润色、飞猪酒店数据。Open-source AI travel roadbook generator for custom tour advisors.",
+  "pushed": "2026-06-01"
+ },
+ "SquirrelSong5/travel-planner-skill": {
+  "api": "MIT",
+  "leida": "MIT",
+  "huella": "6c0118a619d2",
+  "bytes": 1075,
+  "ruta": "main/LICENSE",
+  "stars": 13,
+  "desc": "面向中国大陆行程的 AI Agent Skill：整合官方、高德、小红书、美团和国内 OTA，生成可校验的对话攻略与响应式 HTML，支持 npx 安装和引导式线上部署。",
+  "pushed": "2026-08-24"
+ },
+ "Leon-KTlan/travel-skill": {
+  "api": "MIT",
+  "leida": "MIT",
+  "huella": "d2a0306c65c8",
+  "bytes": 1082,
+  "ruta": "main/LICENSE",
+  "stars": 19,
+  "desc": "一个能帮你“规划而不只是推荐”的旅游 Agent Skill：支持玩吃组合路线、天气、高德路线、最新信息联网搜索与版本管理。",
+  "pushed": "2026-04-16"
+ },
+ "tanweiping1012-source/travel-planner": {
+  "api": "MIT",
+  "leida": "MIT",
+  "huella": "eb37c74bc2d5",
+  "bytes": 1088,
+  "ruta": "main/LICENSE",
+  "stars": 8,
+  "desc": "用真实数据规划旅行的 Agent Skill：高德路线校验、12306 余票、确定性可行性检查。支持 Claude Code / Codex / TRAE。",
+  "pushed": "2026-08-19"
+ },
+ "mrsunjc/TravelPilot-agent-skills": {
+  "api": "MIT",
+  "leida": "MIT",
+  "huella": "3c99b8c1dc09",
+  "bytes": 1064,
+  "ruta": "main/LICENSE",
+  "stars": 10,
+  "desc": "智能旅行助手插件，为您提供个性化的景点、路线、交通、住宿与每日行程规划，打造更贴合实际需求的旅行方案。A smart travel assistant plugin that provides personalized planning for attractions, routes, transportation, accommodat",
+  "pushed": "2026-08-08"
+ },
+ "XiaoiYuyao/travel-agent-skill": {
+  "api": "MIT",
+  "leida": "MIT",
+  "huella": "1126322e2cc8",
+  "bytes": 1056,
+  "ruta": "main/LICENSE",
+  "stars": 8,
+  "desc": "一个帮你制定私人旅游行程的manager agent，提出诉求即可获得整个行程的word文档。节约时间，并且包含整个路线安排、美食推荐、预算规划。。。",
+  "pushed": "2026-07-08"
+ },
+ "Y-66/Traveler": {
+  "api": null,
+  "leida": "SIN CONCESION LEGIBLE",
+  "huella": null,
+  "bytes": null,
+  "ruta": null,
+  "stars": 20,
+  "desc": "An enterprise-grade travel planning intelligent agent system built by Agno framework. Integrating advanced functionalities including MCP, Skills, Memory, Knowledge Bases,",
+  "pushed": "2026-03-18"
+ },
+ "esakrissa/hotels_mcp_server": {
+  "api": null,
+  "leida": "SIN CONCESION LEGIBLE",
+  "huella": null,
+  "bytes": null,
+  "ruta": null,
+  "stars": 32,
+  "desc": "MCP server for hotel searches using Booking.com API",
+  "pushed": "2025-03-28"
+ },
+ "WinWin-travel/MCP-server": {
+  "api": "MIT",
+  "leida": "MIT",
+  "huella": "677cb01cdf41",
+  "bytes": 1070,
+  "ruta": "main/LICENSE",
+  "stars": 14,
+  "desc": "Free hosted MCP server. Connect your AI agents directly to a massive inventory of 3 Million+ Hotels with real-time booking capabilities.",
+  "pushed": "2026-08-25"
+ },
+ "Aprillllllw/paper-roadbook": {
+  "api": "MIT",
+  "leida": "MIT",
+  "huella": "042f825eeb15",
+  "bytes": 1084,
+  "ruta": "main/LICENSE",
+  "stars": 19,
+  "desc": "Turn your trip into a rotatable 3D paper-diorama travel map. An AI agent Skill. / 把旅行做成可旋转的 3D 纸雕路书的 AI Skill",
+  "pushed": "2026-11-15"
+ }
+}

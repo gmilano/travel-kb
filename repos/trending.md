@@ -13,6 +13,39 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 104: **el estrato de DATOS existe, son 103 corpus, y 74 de ellos no conceden nada**
+
+> **Serie de ruido #44.** Ver `agents/trending.md` de esta misma fecha para las agujas, para la
+> **obligación 124** y para el **falso positivo por prefijo numérico** del chequeo de colisión (`104-M2`).
+
+🥇🥇🥇 **La nominación 4 de la 103 —*la consulta de dataset, que nunca se ha corrido*— se corrió.** `104-P4a`
+selló **≥ 5** y midió **103** corpus nuevos. **El riesgo declarado de antemano (*«los datasets viven en Hugging
+Face y Kaggle»*) NO se materializó:** seis agujas de dato dieron `total_count` **1.474 · 407 · 219 · 620 · 2 · 2**.
+
+| familia leída del fichero | n | lectura |
+|---|---|---|
+| 🔴 **SIN CONCESIÓN LEGIBLE** (18 grafías × 2 ramas) | **74 (71,8 %)** | **la clase dominante del estrato** |
+| MIT | 20 | **1 de ellas sin párrafo operativo** |
+| CC0 · CC-BY-4.0 | 2 · 1 | ✅ la familia que `104-P4b` predijo |
+| Apache-2.0 · BSD-3 · GPL-3.0 · MPL-2.0 · sin familia | 2 · 1 · 1 · 1 · 1 | |
+| **suma comprobada** | **103** | obligación 118 |
+
+`104-P4b` selló **< 0,50** de permisivas de CÓDIGO y midió **23 de 103 = 0,2233**. **ACIERTO**, y en dirección
+contraria al hábito de esta KB: **las 1.012 filas fundacionales se filtraron por MIT/Apache/BSD, y un DATO no
+se licencia como un CÓDIGO.**
+
+🥇 **Y el estrato de datos destapa lo que tres idiomas de búsqueda de CÓDIGO no destaparon: EMEA.** Los corpus
+nuevos incluyen **árabe** (`AFRD`, reseñas falsas, tres dominios — **sin concesión**), **indonesio**
+(`IndoHotelABSA`, primer ABSA hotelero a gran escala — **MIT**) y **chino** (`Chinese-Muslim-Travel` — ver
+abajo). 🔑 **La pasada 103 midió que la cobertura es función del IDIOMA del canal; esta mide que también es
+función del ESTRATO. EMEA no estaba ausente: estaba en los datos, no en el código.**
+
+🔴 **El hallazgo que ninguna predicción pedía: una concesión puede NO CONCEDER NADA.**
+`salaamalykum/Chinese-Muslim-Travel` publica un `LICENSE` de **45 B** con el **título** `MIT License` y una línea
+de copyright, **sin el párrafo que concede**. Todos los instrumentos de esta KB lo leen `MIT` porque `FAMILIAS`
+casa el **título**. **De las 23 permisivas de este estrato, 22 tienen párrafo operativo y 1 no (4,3 %).** La
+firma de tamaño es la guardia: las que conceden miden **1.062–11.357 B**; la vacía, **45 B**. ⇒ `Patrón 148`.
+
 ## 2026-12-29 — pasada 103: **la nominación mejor puntuada de la 102 pedía medir contra un conjunto de prueba que NO EXISTE — y el detector de columna que iba a hundir el censo vale 16 celdas**
 
 > **Serie de ruido #43.** Ver `agents/trending.md` de esta misma fecha para las agujas y para la

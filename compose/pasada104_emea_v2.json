@@ -1,0 +1,379 @@
+{
+ "variante": 2,
+ "denominador": 85,
+ "institucionales": 19,
+ "proporcion": 0.2235,
+ "veredicto": "REFUTADA",
+ "v1_proporcion": 0.1412,
+ "solo_v1": [
+  "TuDelft-CNS-ATM/openap",
+  "moryakovdv/iwxxmConverter"
+ ],
+ "solo_v2": [
+  "DATEX-II-EU/Extensions",
+  "Reciproker/sdep.gov.nl",
+  "SEMICeu/STR-AP",
+  "SEMICeu/sdep",
+  "Sundhedsdatastyrelsen/ehdsi",
+  "api-evangelist/uk-caa",
+  "benct/iata-utils",
+  "oeg-upm/transmodel-ontology",
+  "vegvesen/datex-client"
+ ],
+ "detalle": [
+  {
+   "slug": "BISONNL/NeTEx-NL",
+   "clases": [
+    "gobierno_o_agencia"
+   ],
+   "marcador": [
+    "bisonnl"
+   ],
+   "tokens": [
+    "bisonnl",
+    "ne",
+    "tex",
+    "nl"
+   ]
+  },
+  {
+   "slug": "DATEX-II-EU/Extensions",
+   "clases": [
+    "consorcio_o_norma_ue"
+   ],
+   "marcador": [
+    "datex"
+   ],
+   "tokens": [
+    "datex",
+    "ii",
+    "eu",
+    "extensions"
+   ]
+  },
+  {
+   "slug": "Reciproker/sdep.gov.nl",
+   "clases": [
+    "gobierno_o_agencia"
+   ],
+   "marcador": [
+    "gov"
+   ],
+   "tokens": [
+    "reciproker",
+    "sdep",
+    "gov",
+    "nl"
+   ]
+  },
+  {
+   "slug": "SEMICeu/STR-AP",
+   "clases": [
+    "consorcio_o_norma_ue"
+   ],
+   "marcador": [
+    "semiceu"
+   ],
+   "tokens": [
+    "semiceu",
+    "str",
+    "ap"
+   ]
+  },
+  {
+   "slug": "SEMICeu/sdep",
+   "clases": [
+    "consorcio_o_norma_ue"
+   ],
+   "marcador": [
+    "semiceu"
+   ],
+   "tokens": [
+    "semiceu",
+    "sdep"
+   ]
+  },
+  {
+   "slug": "Sundhedsdatastyrelsen/ehdsi",
+   "clases": [
+    "gobierno_o_agencia"
+   ],
+   "marcador": [
+    "sundhedsdatastyrelsen"
+   ],
+   "tokens": [
+    "sundhedsdatastyrelsen",
+    "ehdsi"
+   ]
+  },
+  {
+   "slug": "TransmodelEcosystem/NeTEx",
+   "clases": [
+    "consorcio_o_norma_ue"
+   ],
+   "marcador": [
+    "transmodel"
+   ],
+   "tokens": [
+    "transmodel",
+    "ecosystem",
+    "ne",
+    "tex"
+   ]
+  },
+  {
+   "slug": "TransmodelEcosystem/NeTEx-Profile-EPIP",
+   "clases": [
+    "consorcio_o_norma_ue"
+   ],
+   "marcador": [
+    "transmodel"
+   ],
+   "tokens": [
+    "transmodel",
+    "ecosystem",
+    "ne",
+    "tex",
+    "profile",
+    "epip"
+   ]
+  },
+  {
+   "slug": "alphagov/travel-advice-publisher",
+   "clases": [
+    "gobierno_o_agencia"
+   ],
+   "marcador": [
+    "alphagov"
+   ],
+   "tokens": [
+    "alphagov",
+    "travel",
+    "advice",
+    "publisher"
+   ]
+  },
+  {
+   "slug": "api-evangelist/uk-caa",
+   "clases": [
+    "gobierno_o_agencia"
+   ],
+   "marcador": [
+    "caa"
+   ],
+   "tokens": [
+    "api",
+    "evangelist",
+    "uk",
+    "caa"
+   ]
+  },
+  {
+   "slug": "benct/iata-utils",
+   "clases": [
+    "consorcio_o_norma_ue"
+   ],
+   "marcador": [
+    "iata"
+   ],
+   "tokens": [
+    "benct",
+    "iata",
+    "utils"
+   ]
+  },
+  {
+   "slug": "entur/netex-gtfs-converter-java",
+   "clases": [
+    "consorcio_o_norma_ue",
+    "gobierno_o_agencia"
+   ],
+   "marcador": [
+    "entur",
+    "netex"
+   ],
+   "tokens": [
+    "entur",
+    "netex",
+    "gtfs",
+    "converter",
+    "java"
+   ]
+  },
+  {
+   "slug": "entur/netex-java-model",
+   "clases": [
+    "consorcio_o_norma_ue",
+    "gobierno_o_agencia"
+   ],
+   "marcador": [
+    "entur",
+    "netex"
+   ],
+   "tokens": [
+    "entur",
+    "netex",
+    "java",
+    "model"
+   ]
+  },
+  {
+   "slug": "entur/tiamat",
+   "clases": [
+    "gobierno_o_agencia"
+   ],
+   "marcador": [
+    "entur"
+   ],
+   "tokens": [
+    "entur",
+    "tiamat"
+   ]
+  },
+  {
+   "slug": "etalab/netex-france-formation",
+   "clases": [
+    "consorcio_o_norma_ue",
+    "gobierno_o_agencia"
+   ],
+   "marcador": [
+    "etalab",
+    "netex"
+   ],
+   "tokens": [
+    "etalab",
+    "netex",
+    "france",
+    "formation"
+   ]
+  },
+  {
+   "slug": "etalab/transport-profil-netex-fr",
+   "clases": [
+    "consorcio_o_norma_ue",
+    "gobierno_o_agencia"
+   ],
+   "marcador": [
+    "etalab",
+    "netex"
+   ],
+   "tokens": [
+    "etalab",
+    "transport",
+    "profil",
+    "netex",
+    "fr"
+   ]
+  },
+  {
+   "slug": "oeg-upm/transmodel-ontology",
+   "clases": [
+    "consorcio_o_norma_ue"
+   ],
+   "marcador": [
+    "transmodel"
+   ],
+   "tokens": [
+    "oeg",
+    "upm",
+    "transmodel",
+    "ontology"
+   ]
+  },
+  {
+   "slug": "opentraveldata/opentraveldata",
+   "clases": [
+    "consorcio_o_norma_ue"
+   ],
+   "marcador": [
+    "opentraveldata"
+   ],
+   "tokens": [
+    "opentraveldata",
+    "opentraveldata"
+   ]
+  },
+  {
+   "slug": "vegvesen/datex-client",
+   "clases": [
+    "consorcio_o_norma_ue"
+   ],
+   "marcador": [
+    "datex"
+   ],
+   "tokens": [
+    "vegvesen",
+    "datex",
+    "client"
+   ]
+  }
+ ],
+ "no_institucional": [
+  "AndyQ/NFCPassportReader",
+  "Aruvaro-Chulvi/OFFLINED",
+  "AxelUser/carry-fit",
+  "Benjamin-de-Pourquery/glint-host-registry",
+  "LorelizDev/analysis_tourist_occupancy_spain",
+  "OpenBankingUK/conformance-suite",
+  "TuDelft-CNS-ATM/openap",
+  "alexprengere/neobase",
+  "amadeus4dev/amadeus-open-api-specification",
+  "anaskasasbeh/JeenyChatbot",
+  "attoilleirbag/border-kit",
+  "cquest/aixmParser",
+  "crewlm/crew-rules",
+  "dataforgoodfr/exotic-trade-monitor",
+  "datex2-tools/datex2-xml2json",
+  "dbinfrago/openstation-docs",
+  "devladpopov/aixm-parser",
+  "enroute-mobi/chouette-core",
+  "ernstdevreede/GeoWeb-TacImport",
+  "es-ine/mcp",
+  "eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework",
+  "eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt",
+  "eu-digital-identity-wallet/eudi-srv-verifier-endpoint",
+  "eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py",
+  "eurostat/eurostat-map",
+  "exxamalte/python-georss-ign-sismologia-client",
+  "exxamalte/python-georss-ingv-centro-nazionale-terremoti-client",
+  "fmidev/fmi-avi-messageconverter-iwxxm",
+  "gematik/NCPeH-Simulation-API",
+  "gematik/api-ncpeh",
+  "iblsoft/iwxxm-validator",
+  "jmrplens/phonometry",
+  "keysethq/kurtaxe-daten",
+  "lob3l/DatiAlloggiatiWeb",
+  "ministryofjustice/Tipstaff",
+  "moryakovdv/iwxxmConverter",
+  "napcore-tools/web-awesome_napcore_tools",
+  "nick-knowles/NeTEx-XML",
+  "nicolarigolli/affitti-brevi-italia",
+  "openraildata/network-rail-gis",
+  "procivis/one-core",
+  "public-transport/european-transport-feeds",
+  "public-transport/transitous",
+  "r-huijts/ns-mcp-server",
+  "response200/etsi-ts-119-475-wrprc-schemas",
+  "riege/cargoxml-jaxb",
+  "riege/one-record-converter",
+  "sebastienrousseau/camt053",
+  "sepehr071/iran-insurance-mcp",
+  "sepehr071/snapptrip-mcp",
+  "sirosfoundation/siros-wrpac-tool",
+  "sirosfoundation/wrpac-ca-workflows",
+  "sirosfoundation/wrpac.siros.org",
+  "sirosfoundation/wrpac.siros.org-state",
+  "sivakumar-mahalingam/fastmrz",
+  "spatineo/iwxxm-sx-modelling",
+  "stevenmichiels/travel-mcp",
+  "stuartemiddleton/floraguard_crawler",
+  "svoop/aipp",
+  "svoop/aixm",
+  "texty/missing-children-ai-search",
+  "tmfg/digitraffic-road",
+  "travelswitch/farelens",
+  "viljemd-hub/channel-manager",
+  "wildlife-dynamics/wwf-traffic",
+  "yenbuilds/flightfabric-desktop"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "denominador": 23,
+ "con_concesion": 22,
+ "sin_concesion": 1,
+ "errores": [],
+ "vacias": [
+  {
+   "slug": "salaamalykum/Chinese-Muslim-Travel",
+   "familia_leida": "MIT",
+   "bytes": 45,
+   "huella": "3c55a9a28a9f",
+   "ruta": "main/LICENSE",
+   "contenido": "MIT License\\n\\nCopyright (c) 2026 Salaamalykum"
+  }
+ ],
+ "mecanismo": "FAMILIAS casa el TITULO (\\bMIT License\\b), no el parrafo operativo"
+}

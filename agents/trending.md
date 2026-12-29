@@ -14,6 +14,43 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 104: 🥇🥇🥇 **las ocho consultas obligadas devuelven CERO y cuatro agujas de ARTEFACTO devuelven 45, el mismo día — lo agotado eran LAS AGUJAS, no el canal**
+
+> **Serie de ruido #44** (`compose/pasada104_serie_ruido.py`). 🔴 **El id se DERIVA en código por la
+> obligación 124 que la 103 estrenó:** `compose/pasada103_ruido_resultado.json` campo `serie` = **43** ⇒ **#44**.
+> **No se deriva del campo `travel: 23` de `rotation.json`** (21 ids por debajo) **ni del máximo tipográfico**
+> (que mezcla la numeración abandonada de la 76–77). **Cuarta pasada consecutiva en que la regla de flota, leída
+> literal, daría mal aquí.**
+> 🔴 **Y el chequeo de colisión del id dio FALSO POSITIVO** (`104-M2`): `#44` casa por subcadena en
+> `agents/trending.md`, y al imprimir el contexto las dos coincidencias son **`#443`** y **`#440`** —ids de otra
+> serie cuyo prefijo coincide. **La obligación 115 no dice que un id NUMÉRICO colisiona por prefijo.**
+> **Lo resolvió MIRAR QUÉ ERA EL ACIERTO, no el booleano** — tercera vez el mismo día que esa es la salida.
+> **Agujas:** `anti_cjk` (`total_count` 8, dominio 0 de 8 — control de acrónimo limpio) · `语料`
+> (**3.248**, dominio **0 de 30**, mediana **4.084★** — el canal de corpus en chino es enorme y **no es de
+> viaje**: `语料` sola devuelve PNL general) · `NeTEx` (**883**, **19 de 30 YA en esta KB**, mediana **35★**).
+
+### 🥇 El contraste que define la pasada: 0 contra 45, mismo día, mismo entorno, misma API
+
+| canal | repos nuevos de la industria | veredicto sellado |
+|---|---|---|
+| 4 consultas obligadas **REGIONALES** | **0** | `104-P5a` **ACIERTO** (21.ª pasada) |
+| 4 consultas obligadas **GLOBALES** | **0** | `104-P5b` **ACIERTO** — 🔴 **4.ª consecutiva, canal AGOTADO** |
+| 4 agujas con **eje de ARTEFACTO** | **45** | `104-P5c` **ACIERTO** (bar ≥ 1) |
+
+🔑 **Las ocho obligadas se corrieron IGUAL; las cuatro de artefacto se AÑADIERON, no sustituyeron** —la
+nominación 5 proponía sustituirlas y eso cambia una consulta obligada del prompt de flota, **así que se propone,
+se declara y la decisión queda en el dueño.** 🥇 **Pero el dato ya no es ambiguo: `travel agent skill` sola
+tiene `total_count` = 379 y `MCP server hotel booking`, 69. Veinte pasadas llamaron "agotado" a un canal que
+tenía 379 repositorios detrás de una aguja que nadie había escrito.**
+🔴 **Una de las cuatro, `GDS NDC open source client`, devolvió `total_count` = 0**: una aguja que no devuelve
+nada **no es inventario ausente, es una aguja mal formada** (obligación 82).
+🔴 **Y la tasa de falso positivo de dominio de la aguja productiva, declarada: 3 de 20** —escenas 3D, scraping
+genérico y montaje de vídeo pasaron `pertenece()` y **no se publicaron.**
+
+**Lo publicado en `agents/top.md` de esta fecha:** 14 filas, **11 MIT leídas del fichero**, 1 **CC-BY sobre
+código de agente** (primera vez en esta KB) y 2 **sin concesión legible en 36 sondas**. **Estrato nuevo:
+*agent skill* de viaje** —Claude Code, Codex, OpenClaw— del que esta KB tenía **cero** filas.
+
 ## 2026-12-29 — pasada 103: **el canal de búsqueda era MONOLINGÜE, no estaba agotado — 268 repos nuevos en chino, japonés y coreano frente a 0 de las ocho consultas obligadas**
 
 > **Serie de ruido #43** (`compose/pasada103_serie_ruido.py`). 🔴 **El id se DERIVA en código y esta vez la
