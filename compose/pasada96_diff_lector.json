@@ -1,6 +1,6 @@
 {
  "probados": 13,
- "iguales": 11,
+ "iguales": 10,
  "cambios": [
   {
    "slug": "CUTR-at-USF/gtfs-realtime-validator",
@@ -8,6 +8,13 @@
    "la96": "Apache-2.0",
    "ruta": "master:LICENSE",
    "bytes": 620
+  },
+  {
+   "slug": "Qloapps/QloApps",
+   "la95": null,
+   "la96": "OSL-3.0",
+   "ruta": "develop:LICENSE.md",
+   "bytes": 10365
   },
   {
    "slug": "mater1996/travel-planning",

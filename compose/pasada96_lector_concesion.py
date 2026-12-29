@@ -95,6 +95,22 @@ FAMILIAS = [
     ("CC-BY-SA-4.0", [r'Creative Commons Attribution-ShareAlike 4\.0']),
     ("Unlicense", [r'This is free and unencumbered software released into the public domain']),
     ("OpenLDAP", [r'The OpenLDAP Public License']),   # `89-D3` de retail
+    # --- OSL/AFL: OSI-aprobadas, COPYLEFT FUERTE y con clausula de RED.
+    #     `Qloapps/QloApps` (14.725★, el PMS hotelero mas estrellado del
+    #     vertical) es OSL-3.0 y NINGUNO de los dos lectores sabia nombrarla:
+    #     el de la 95 y el mio devolvian «fichero sin concesion legible».
+    #     🔴 Su seccion 5 ("External Deployment") hace que DESPLEGAR COMO SaaS
+    #     cuente como distribucion -- el efecto practico de la AGPL. Para un
+    #     estudio esa es LA pregunta, y estaba sin contestar.
+    ("OSL-3.0", [r'Open Software License \(?"?OSL"?\)? v\.? ?3\.0',
+                 r'Open Software License version 3\.0',
+                 r'Open Software License 3\.0']),
+    ("OSL-2.1", [r'Open Software License.{0,20}2\.1']),
+    ("AFL-3.0", [r'Academic Free License.{0,20}3\.0']),
+    # --- datos abiertos: la familia que MAS importa en este plano ----------
+    ("ODbL-1.0", [r'Open Database License', r'ODbL']),
+    ("CC-BY-3.0", [r'Creative Commons Attribution 3\.0']),
+    ("CC-BY-NC-4.0", [r'Creative Commons Attribution-NonCommercial 4\.0']),
     # --- SOURCE-AVAILABLE NOMBRADAS: parecen abiertas y NO lo son. Para un
     #     estudio son la clase que mas caro sale si se archiva como generica.
     #     `mater1996/travel-planning` salio PROPIETARIA y es una licencia
@@ -309,6 +325,19 @@ def autotest():
     assert familias(poly)[0] == "PolyForm-Noncommercial-1.0.0", familias(poly)
     assert familias("Business Source License 1.1")[0] == "BUSL-1.1"
     assert familias("Server Side Public License")[0] == "SSPL-1.0"
+    # 🔴 OSL-3.0 Y LA TRAMPA DE SUBCADENA MAS CARA DEL DOMINIO:
+    #    el texto de la OSL-3.0 contiene `MIT` DENTRO de `liMITation` (x5),
+    #    `perMITs` y `perMIT`. Un test `"MIT" in texto` devuelve True sobre una
+    #    licencia de COPYLEFT FUERTE CON CLAUSULA DE RED. Es `96-D5` otra vez
+    #    -- `bus` dentro de `githubusercontent` -- pero aqui el precio es
+    #    publicar «permisiva» sobre algo que obliga a liberar el SaaS entero.
+    osl = ("Open Software License (\"OSL\") v. 3.0\n"
+           "This Open Software License (the \"License\") applies to any original\n"
+           "work of authorship... limitation ... permits ... limitations\n")
+    assert "MIT" in osl.upper(), "la fixtura debe CONTENER la subcadena MIT"
+    assert familias(osl)[0] == "OSL-3.0", \
+        f"OSL-3.0 mal nombrada: {familias(osl)}"
+    assert familias("Open Database License (ODbL) v1.0")[0] == "ODbL-1.0"
     n += 1
 
     # --- (4) la clase residual SI debe ganar cuando esta SOLA ---------------

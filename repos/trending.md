@@ -13,6 +13,126 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 96: **el espejo del censo mundial no es un canal con una tasa: es una FUNCIÓN ESCALÓN en el id del feed** — 0 % de fallo por debajo de `mdb_source_id 2600`, **97,9 % a partir de 3200**
+
+> La 95 midió el canal espejo (`urls.latest`) en **97,73 %** y recomendó construir contra él.
+> Esta pasada lo midió sobre una **muestra aleatoria estratificada de 166 feeds sorteada del
+> catálogo entero (semilla 96, declarada en el sobre)** y obtuvo **66,87 %**. La diferencia no
+> es ruido: es **qué feeds se miraron**.
+
+### 🥇🥇🥇 El hallazgo: la cobertura del espejo depende del id, no de la región
+
+| corte | descargas 200 | 404 | tasa de fallo | n |
+|---|---|---|---|---|
+| `mdb_source_id < 2600` | **89** | **0** | **0,00 %** | 89 |
+| `mdb_source_id < 3000` | 99 | 8 | 7,48 % | 107 |
+| `mdb_source_id ≥ 3000` | 12 | 47 | 79,66 % | 59 |
+| **`mdb_source_id ≥ 3200`** | **1** | **46** | **97,87 %** | 47 |
+
+Mediana del id entre los **200**: **1.195**. Mediana entre los **404**: **3.499**. **Los dos
+grupos casi no se solapan.**
+
+🔑 **`urls.latest` del censo mundial es una PROMESA, no un canal: el bucket espejo contiene la
+mitad vieja del catálogo y prácticamente ninguno de los ~600 feeds más nuevos.**
+
+🔴 **Y por eso el 97,73 % de la 95 no era una propiedad del canal, sino de su muestra.** Esta
+pasada no lo deduce: lo mide con un sorteo aleatorio sobre el catálogo completo.
+
+### Cómo se descartó que fuera un error de dirección (y no de objeto)
+
+Obligación heredada de `95-D4` —*«un código que no distingue «no existe» de «rechazado» no es
+un control»*— aplicada en la dirección contraria:
+
+1. **Las dos formas del endpoint de GCS dan el MISMO resultado** sobre el mismo objeto:
+   `storage.googleapis.com/mdb-latest/<nombre>.zip` → **404** y
+   `storage.googleapis.com/storage/v1/b/mdb-latest/o/<nombre>.zip?alt=media` → **404**;
+   sobre un objeto que sí está, **200** y **200**. **La dirección no es el problema.**
+2. **El cuerpo del 404 lo dice literalmente**: `No such object: mdb-latest/us-mississippi-biloxi-coast-transit-authority-gtfs-3525.zip`.
+3. **Los 55 fallos son `404`, no `000`.** 🔑 **Un `404` con cuerpo SÍ es un control: distingue
+   «el objeto no está» de «el proxy me cortó», que es justo lo que `95-D4` denunció que `000`
+   no puede hacer.**
+
+### Los cinco denominadores de esta pasada, por región
+
+| región | `E1` enumerados | `E2` sorteados | `E3` descargados | `E4` abiertos | `E5` con `feed_info.txt` |
+|---|---|---|---|---|---|
+| North America | 968 | 45 | 37 | 37 | **31** |
+| EMEA | 771 | 45 | 24 | 23 | 12 |
+| APAC | 93 | 45 | 33 | 33 | 21 |
+| LATAM | **31** | **31** | 17 | 16 | 13 |
+| **muestra (NO el mundo)** | 1.863 | 166 | 111 | 109 | **77** |
+
+🔴 **El total es DE LA MUESTRA.** Las fracciones de muestreo son **0,046** (NA), **0,058**
+(EMEA), **0,484** (APAC) y **1,000** (LATAM): la muestra **sobre-representa a propósito** las
+regiones pequeñas y **ninguna cifra se agrega a un total mundial sin re-ponderar**.
+
+### 🥇🥇 El repositorio-dato de la pasada, y por qué cambia la cuenta de LATAM
+
+**[MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs)**
+(358★) publica su censo como CSV en
+`storage.googleapis.com/storage/v1/b/mdb-csv/o/sources.csv?alt=media` (**200**, 1.261.170 B,
+`text/csv`, 3.794 filas de datos, 29 columnas). **Trae `location.country_code` como columna de
+primera clase**, que es lo que hace posible un corte regional MEDIDO y no inferido
+(obligación 59).
+
+🔑 **Y contestado desde ahí: LATAM tiene 31 feeds GTFS elegibles EN TODO EL CENSO MUNDIAL.** No
+31 en la muestra: **31 en el mundo**, contra 968 de North America y 771 de EMEA. **Cuatro
+pasadas llamando «hueco» a LATAM y el hueco es la POBLACIÓN, no la medida.** Por eso LATAM se
+muestreó al **100,0 %** y aun así queda por debajo del `n_min_adopcion = 30` sellado en `E5`.
+
+🔴 **Dos defectos de calidad del PROPIO censo, medidos y declarados:**
+- **`'US '` con espacio final es un valor de país distinto de `'US'`**, con **4 feeds** reales
+  detrás (City of Miami Beach, City of Miami Gardens, Bustang Outrider, Pahto Public Passage).
+  **Un pipeline que agrupe por el valor crudo parte Estados Unidos en dos cubos.**
+- **`'unknown'` es un literal de 25 filas** en la columna de país. No es nulo: es la cadena.
+- Y el censo trae **3.794 filas de datos** donde la 95 registró **3.795**: una fila de
+  diferencia que esta pasada **no explica** y no presenta como hallazgo.
+
+### El locus del manifiesto, por fin EJECUTADO (`96-D4`) — seis repositorios resueltos
+
+| repo | concesión | locus que la decide |
+|---|---|---|
+| [UrbanAnalyst/gtfsrouter](https://github.com/UrbanAnalyst/gtfsrouter) | **GPL-3** | `main:DESCRIPTION` (R) — **sin fichero de licencia** |
+| [tilltnet/mobilityfeed](https://github.com/tilltnet/mobilityfeed) | **MIT** | `main:DESCRIPTION` (R) — **sin fichero** |
+| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | **MIT** | `master:package.json` — **sin fichero** |
+| [gs-ysingh/travel-mcp-server](https://github.com/gs-ysingh/travel-mcp-server) | **ISC** | `main:package.json` — **sin fichero** |
+| [prakashsanker/flights-mcp-server](https://github.com/prakashsanker/flights-mcp-server) | **MIT** | `master:package.json` — **sin fichero** |
+| [tanayshah11/travel-mcp-server](https://github.com/tanayshah11/travel-mcp-server) | **MIT** | `main:pyproject.toml` — **sin fichero** |
+
+🔴 **Seis filas que un barrido de ficheros de licencia devuelve como «sin licencia», y cuatro
+de ellas esta KB ya las tenía archivadas así.** Ver `96-D4`: el procedimiento estaba escrito
+desde la pasada 75 y **no estaba en el instrumento**.
+
+### 🔴 Dos defectos del lector, cazados por fixtura ANTES de publicar
+
+- **`96-D6`** `re.DOTALL` convierte `^License:\s*(.+)$` en un patrón de **fichero entero**:
+  el valor capturado medía 1.200 B, fallaba la guarda de longitud y la función devolvía `None`.
+  **`gtfsrouter` y `mobilityfeed` salieron AMBOS como «sin concesión en 9 manifiestos».**
+  🔑 Es `89-D6` de `retail` al revés —allí fue escribir `[^\n]` creyendo que era «cualquier
+  carácter menos salto de línea»; aquí es **encender DOTALL donde hacía falta semántica de
+  línea**— y **falló en la MISMA dirección cara**.
+- **`96-D7`** 🔴🔴 **La sección 13 de la GPL-3.0 se titula literalmente «Use with the GNU
+  Affero General Public License»**, y la frase aparece **tres veces** en el cuerpo de toda
+  GPL-3.0 (líneas 552, 556 y 559 de `AIS-catcher`). ⇒ **un test de subcadena para `Affero`
+  clasifica mal el 100 % de las GPL-3.0, no un caso raro.**
+  [jvde-github/AIS-catcher](https://github.com/jvde-github/AIS-catcher) salió **AGPL-3.0** y es
+  **GPL-3.0**. 🔑 **La 95 era inmune POR ACCIDENTE** (su patrón exigía mayúsculas exactas y la
+  referencia va en capitalización normal): **mi «mejora» de añadir `re.I` introdujo el
+  defecto.** **Una mejora sin fixtura de regresión es una apuesta.** La familia GNU pasa a
+  resolverse **por TÍTULO**, con `Version N` pegado al nombre.
+
+### Límites de canal medidos en esta pasada
+
+✅ **FUNCIONA:** `storage.googleapis.com` en sus **dos** formas · el CSV del censo
+(`mdb-csv/sources.csv`, 200) · `raw.githubusercontent.com` (200) ·
+`gh api search/repositories` · `git ls-remote --symref` —**que resolvió `trunk` como rama por
+defecto de `apache/ofbiz`**, donde suponer `main`/`master` habría dado «no existe»— ·
+`WebSearch` (las 8 consultas obligadas).
+🔴 **NO FUNCIONA:** `files.mobilitydatabase.org` y `bit.ly` (**403 del proxy**, con traza
+`[agent-proxy]` explícita) · `curl -sI` (**403, 18.ª pasada**) · la cabecera `Range`
+(`95-D3`) · `gh api repos/{slug}` (403) · **`search/repositories` para un NOMBRE DE FICHERO**
+(tres consultas, `total_count` 0 las tres).
+
 ## 2026-12-28 — pasada 95: **`licenses.txt` existe en la norma y en 0 de los 80 feeds ABIERTOS (`D3'`)**, mientras un campo que la norma NO define viaja en 6 de los 17 (`D3''`) que traen `feed_info.txt` — y el canal del operador está 20 veces más cerrado que el del espejo
 
 **Nueve repositorios con la concesión LEÍDA AL CUERPO** (18 grafías × 2 ramas por `raw.githubusercontent.com`),

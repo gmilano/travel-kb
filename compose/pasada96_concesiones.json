@@ -205,10 +205,10 @@
   "locus": "FICHERO",
   "ruta": "develop:LICENSE.md",
   "bytes": 10365,
-  "familia": null,
-  "evidencia": "",
+  "familia": "OSL-3.0",
+  "evidencia": "Open Software License (\"OSL\") v. 3.0",
   "conflicto": "",
-  "dictamen": "FICHERO SIN CONCESION LEGIBLE (10365 B en develop:LICENSE.md)"
+  "dictamen": "OSL-3.0 (fichero develop:LICENSE.md, 10365 B)"
  },
  {
   "slug": "espocrm/espocrm",

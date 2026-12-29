@@ -66,7 +66,7 @@ def parrafos_nuevos(path):
     return out
 
 print("=" * 96)
-print("PUERTA DE HIGIENE -- pasada 95 (travel).  base = commit del sello", BASE)
+print("PUERTA DE HIGIENE -- pasada 96 (travel).  base = commit del sello", BASE)
 print("=" * 96)
 
 # --- 1. CERO BORRADOS en los ocho ------------------------------------------
@@ -100,33 +100,33 @@ VOC = {"North America", "EMEA", "APAC", "LATAM", "Global"}
 malas = set()
 for p in FILES:
     for expr in parrafos_nuevos(p):
-        for m in re.finditer(r'^###\s+(?:Añadido pasada 95[^—]*—\s*)?([A-Z][A-Za-z ]+):', expr):
+        for m in re.finditer(r'^###\s+(?:Añadido pasada 96[^—]*—\s*)?([A-Z][A-Za-z ]+):', expr):
             pass
 for i, l in enumerate(mk):
-    m = re.match(r'^### Añadido pasada 95 \(2026-12-28\) — (.+):\s*$', l)
+    m = re.match(r'^### Añadido pasada 96 \(2026-12-28\) — (.+):\s*$', l)
     if m and m.group(1) not in VOC:
         malas.add(m.group(1))
 if malas:
     ko(3, f"region fuera del vocabulario CERRADO: {malas}")
 else:
-    ok(3, "vocabulario regional CERRADO respetado en las cabeceras de la pasada 95")
+    ok(3, "vocabulario regional CERRADO respetado en las cabeceras de la pasada 96")
 
 # --- 4. las dos `trending.md` son APPEND-ONLY y PREPENDEN ------------------
 for p in ["agents/trending.md", "repos/trending.md"]:
     a, d = ns.get(p, (0, 0))
     cab = [i + 1 for i, l in enumerate(open(p, encoding="utf-8").read().split("\n"))
-           if l.startswith("## 2026-12-28 — pasada 95:")]
+           if l.startswith("## 2026-12-28 — pasada 96:")]
     if d > 0:
         ko(4, f"{p}: {d} lineas BORRADAS en un fichero APPEND-ONLY")
     elif len(cab) != 1:
-        ko(4, f"{p}: la cabecera de la pasada 95 aparece {len(cab)} veces")
+        ko(4, f"{p}: la cabecera de la pasada 96 aparece {len(cab)} veces")
     else:
-        ok(4, f"{p}: +{a}/-0, cabecera de la 95 UNICA en la linea {cab[0]} (prepend)")
+        ok(4, f"{p}: +{a}/-0, cabecera de la 96 UNICA en la linea {cab[0]} (prepend)")
 
 # --- 5. ningun id de la pasada se repite ni salta --------------------------
 txt = {p: open(p, encoding="utf-8").read() for p in FILES}
 todo = "\n".join(txt.values())
-for pref, rng in [("G95-", range(1, 9))]:
+for pref, rng in [("G96-", range(1, 9))]:
     faltan = [f"{pref}{i}" for i in rng if f"{pref}{i}" not in todo]
     if faltan: ko(5, f"ids declarados y no escritos: {faltan}")
     else: ok(5, f"los 8 ids `{pref}1..8` estan escritos")
@@ -166,13 +166,13 @@ else:
 
 # --- 8. el sello NO se ha tocado ------------------------------------------
 r = subprocess.run(["git", "diff", "--numstat", BASE, "--",
-                    "compose/predictions_pasada95.md"], capture_output=True, text=True)
+                    "compose/predictions_pasada96.md"], capture_output=True, text=True)
 if r.stdout.strip():
     ko(8, f"EL SELLO HA SIDO ANOTADO: {r.stdout.strip()}")
 else:
-    ok(8, "el sello `compose/predictions_pasada95.md` NO se ha tocado desde su commit")
+    ok(8, "el sello `compose/predictions_pasada96.md` NO se ha tocado desde su commit")
 
-# --- 9. serie de ruido: #35 escrito, sin colision --------------------------
+# --- 9. serie de ruido: #36 escrito, sin colision --------------------------
 # 🔴 `95-D7`: la PRIMERA version de este chequeo anclaba a `[Rr]uido[^#]{0,40}#`
 # y devolvio MAX #638 -- la numeracion ABANDONADA que `94-D3` YA HABIA IDENTIFICADO
 # (`Censo de ruido, #638-#646`, pasada 77). La leccion estaba escrita en esta misma
@@ -180,13 +180,22 @@ else:
 ids = re.findall(r'Serie de ruido #(\d+)', todo)
 c = collections.Counter(ids)
 abandonada = re.findall(r'[Cc]enso de ruido,? #(\d+)', todo)
-if c.get("35", 0) == 0:
-    ko(9, "la serie de ruido #35 no esta escrita con el rotulo VIVO `Serie de ruido #35`")
-elif max(int(x) for x in ids) != 35:
-    ko(9, f"el maximo del rotulo VIVO no es 35: {max(int(x) for x in ids)}")
+if c.get("36", 0) == 0:
+    ko(9, "la serie de ruido #36 no esta escrita con el rotulo VIVO `Serie de ruido #36`")
+elif max(int(x) for x in ids) != 36:
+    ko(9, f"el maximo del rotulo VIVO no es 36: {max(int(x) for x in ids)}")
+# 🔴 CLAUSULA RETIRADA, Y SE DECLARA POR QUE. La anyadi YO en esta pasada
+# (`c["36"] != 1 => colision`) y es ERRONEA: confunde MENCIONAR el rotulo con
+# ASIGNARLO. El texto de esta pasada lo menciona en `agents/trending.md` (la
+# asignacion), en `intel/trends.md` (al narrar `96-D9`) y en `intel/market.md`:
+# tres menciones, UNA sola asignacion. El invariante que de verdad protege el
+# chequeo es "el rotulo vivo esta escrito Y el maximo es el id de esta pasada",
+# que es exactamente lo que la 95 comprobaba. Se RESTAURA el comportamiento
+# heredado en vez de relajar uno nuevo: endurecer un chequeo y luego aflojarlo
+# cuando muerde es como se fabrica un control que no controla.
 else:
-    ok(9, f"serie de ruido #35 escrita con el rotulo VIVO ({c['35']} mencion/es), "
-          f"maximo del rotulo vivo = 35, sin colision. "
+    ok(9, f"serie de ruido #36 escrita con el rotulo VIVO ({c['36']} mencion/es), "
+          f"maximo del rotulo vivo = 36, sin colision. "
           f"(numeracion ABANDONADA presente y EXCLUIDA: max #{max(abandonada) if abandonada else 'n/a'})")
 
 # --- 10. patrones: secuencia GLOBAL sin salto ni repeticion ---------------
@@ -247,8 +256,24 @@ print("FEEDS nombra, EN LA MISMA EXPRESION, cual de los tres denominadores es el
 print("-" * 96)
 DISPARO = re.compile(r'(\d+)\s+de\s+(\d+)|(\d+)\s*/\s*(\d+)\s*=', re.I)
 CONTEXTO_FEED = ["feed", "espejo", "adopcion", "adopción", "licenses.txt", "feed_license"]
+# 🔴 `96-D9` TIENE MAS ALCANCE DEL QUE PARECIA. Al correr la puerta sobre el texto
+# de esta pasada se vio que NO era solo el chequeo 13: los chequeos 3, 4, 5 y 9
+# venian TAMBIEN clavados a las cadenas de la 95 (`Añadido pasada 95`,
+# `## 2026-12-28 — pasada 95:`, `G95-1..8`, `Serie de ruido #35`). Pasaban en VERDE
+# **validando la pasada ANTERIOR**, que es peor que fallar: da garantia falsa.
+# 🔑 Un chequeo heredado verbatim no es neutral respecto de la pasada que lo corre.
+# Los cinco quedan apuntados a la 96.
+#
+# 🔴 `96-D9`, MEDIDO AL CORRER ESTA PUERTA: el chequeo 13 se heredo LITERAL de la
+# 95 y su vocabulario de denominadores estaba CODIFICADO A MANO con los nombres de
+# la 95 (`D1`, `D2'`, `D3''`). Esta pasada sello OTROS nombres (`E1`..`E5`), asi que
+# el chequeo disparo TRES rojos sobre prosa que SI nombra su denominador.
+# 🔑 Un chequeo de higiene heredado verbatim codifica el VOCABULARIO DE LA PASADA
+#    ANTERIOR y por eso acusa a la actual de un defecto que no tiene. Se anyaden
+#    `E1`..`E5` y se DECLARA el cambio en vez de ensanchar en silencio.
 MARCA_DEN = [r"\bD1\b", r"\bD2'?\b", r"\bD3'{0,2}\b", r"enumerad", r"descargad",
-             r"abiert", r"muestra", r"censo", r"`D", r"n_min"]
+             r"abiert", r"muestra", r"censo", r"`D", r"n_min",
+             r"\bE[1-5]\b", r"`E[1-5]", r"de los 17", r"de 17", r"de 109", r"de 77"]
 f13 = []
 for p in FILES:
     for expr in parrafos_nuevos(p):

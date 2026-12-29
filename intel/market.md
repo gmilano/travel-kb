@@ -3869,6 +3869,28 @@ muestra transversal, **12 de 28 (`D3''`) traen `urls.license` en el CATÁLOGO** 
 es el caso canadiense leído— y **0 traen `licenses.txt` dentro del zip**. **El permiso lo afirma un tercero,
 no el productor.**
 
+### Añadido pasada 96 (2026-12-28) — **la región es la ÚNICA puntuable del plano, y lo que mide es una consultora**
+
+🥇🥇🥇 **North America es la única de las cuatro que alcanza el `n_min_adopcion = 30` sellado**
+(`E5 = 31`; EMEA 12, APAC 21, LATAM 13). Y sobre ese denominador la tasa de la columna
+`feed_license` es **16/31 = 51,61 %** — la más alta del mundo medido.
+
+🔴 **Y no significa lo que parece.** Los **16** feeds con la columna los publica **todos**
+`Trillium Solutions, Inc.`, una consultora de datos de transporte de EEUU que publica por cuenta
+de agencias pequeñas; y **16 de los 16 tienen el campo VACÍO**. ⇒ **La «mayor adopción regional
+del mundo» es la plantilla CSV de una empresa, en blanco.**
+
+📌 **Lo accionable para un engagement en esta región:**
+- **`E1 = 968` feeds GTFS en el censo mundial, el 52 % del total elegible.** Es la región con
+  sustrato de datos más denso, con diferencia.
+- **El canal espejo cubre el histórico y NO los feeds nuevos**: `urls.latest` falló en **8 de 45**
+  sorteados, y los ocho con `mdb_source_id` alto. **Para un cliente con feeds recién dados de
+  alta, el espejo no sirve** (⇒ `Patrón 123`).
+- 🔴 **Si el cliente es una agencia pequeña que publica vía consultora, el permiso de sus datos
+  NO está en el feed**: está en el contrato con la consultora. **Esa es la pregunta que hay que
+  hacer en la primera reunión**, y esta pasada la convierte en una pregunta con respuesta
+  medida en vez de una sospecha.
+
 ### EMEA
 
 #### Añadido pasada 77 (2026-12-18) — la región tiene a la vez al ADVERSARIO y al ECOSISTEMA, y el emisor de la norma escondió la norma
@@ -7987,6 +8009,27 @@ publica, y NO autoriza por sí solo un producto cerrado.**
 ⚠️ **`G94-2` sigue abierto y no lo toca esta pasada:** las 7 fuentes austríacas sin código de país siguen
 infracontando EMEA en el catálogo. **El `136` sigue siendo SUELO.**
 
+### Añadido pasada 96 (2026-12-28) — **la región del único `attributions.txt` del mundo medido, y la que peor baja por el canal**
+
+**`E1 = 771`** feeds GTFS elegibles en el censo (**54 países**: ES 154, IT 78, FR 77, SE 59,
+DE 45, GB 43…). Es el segundo sustrato del mundo y **el más fragmentado por jurisdicción**.
+
+🔴 **Y es la región con PEOR rendimiento de canal de las cuatro: `E3/E2 = 24/45 = 53,33 %`**,
+contra 82,22 % de North America. ⇒ **`E5 = 12`, muy por debajo del `n_min_adopcion = 30`
+sellado: EMEA queda INPUNTUABLE en la tasa de `feed_license`.** 🔴 **Eso NO se lee como «EMEA no
+declara»: se lee como «el canal no dejó medir EMEA».** La distinción es la que `95-D4` pidió.
+
+🥇 **El único hallazgo positivo del plano entero está aquí:** **`MZK Kutno` (Polonia) es el
+ÚNICO feed con `attributions.txt`** de los **109** abiertos — `1/109 = 0,92 %`. El fichero que
+la norma GTFS pensó para la atribución **se usa una vez en ciento nueve**.
+
+📌 **Lo accionable:**
+- **El PR corto sigue rindiendo aquí más que en ninguna otra región**, y esta pasada cambia cuál
+  es: ya no es *«adóptese `licenses.txt`»* ni *«léase `feed_license`»* —medidos a 0 y a vacío—
+  sino **«publíquese `attributions.txt`, que es norma, lo usa un polaco y no lo usa nadie más»**.
+- 🔴 **La fragmentación de 54 países es la razón por la que la diligencia por fuente es cara
+  aquí**, y ninguno de los dos mecanismos normativos la abarata todavía.
+
 ### APAC
 
 #### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
@@ -11683,6 +11726,28 @@ el censo de caducidad, con un espejo que responde.**
 ⚠️ **Lo que esta pasada NO midió de la región:** si los feeds japoneses usan `feed_license`. **La muestra
 transversal de 28 no estratificó por región** (`G95-6`), así que la columna `feed_license` está medida
 globalmente y **no** por región. **Un hueco declarado vale más que un reparto a ojo (obligación 59).**
+
+### Añadido pasada 96 (2026-12-28) — **el único `feed_license` con valor del mundo está aquí, y lo publica una empresa de Oregón**
+
+**`E1 = 93`** feeds GTFS elegibles (**12 países**: AU 36, IN 19, MY 10, NZ 7, ID 6, SG 4…).
+Canal: `E3/E2 = 33/45 = 73,33 %`. **`E5 = 21`** ⇒ 🔴 **INPUNTUABLE por cuarta pasada
+consecutiva** (`21 < n_min_adopcion = 30`), **con el umbral sellado cazándolo solo otra vez.**
+
+🥇🥇🥇 **El dato que ordena el plano entero sale de esta región, y es un contraejemplo:** el
+**único** valor no vacío de `feed_license` de los 77 feeds de `E5` es un feed **neozelandés**
+(`mdb_source_id` 1071, Bay of Plenty) — y su `feed_publisher_name` es
+**`Trillium Solutions, Inc.`**, la misma consultora **de Oregón** que publica los dieciséis
+estadounidenses. **Y el valor es la cadena literal `none`.**
+
+🔑 **⇒ El «caso APAC» de este campo no es APAC: es el mismo proveedor cruzando el Pacífico con
+la misma plantilla.** Por eso §726 concluye que **la variable de agrupación es el publicador y
+no la región**, y por eso `96-P2(b)` —que selló un factor regional— quedó INPUNTUABLE **y su
+mecanismo refutado**.
+
+📌 **Lo accionable:** 🔴 **no se proponga un corte regional de permiso de feeds para APAC sobre
+este censo.** Con `E1 = 93` y `E5 = 21`, cualquier tasa regional que se publique aquí está por
+debajo del umbral que esta KB lleva cuatro pasadas respetando. **Lo que sí se sostiene es el
+sustrato: 93 feeds con su geografía y su canal medidos.**
 
 ### LATAM
 
@@ -15668,6 +15733,40 @@ recomendó que un operador latinoamericano publicase `licenses.txt` en su propio
 NADIE en el mundo lo lee todavía (`G94-5` extendido a un TERCER artefacto) y que el campo que la cadena de
 herramientas SÍ encuentra es `feed_license`.** ⇒ **La recomendación cambia: publíquense LOS DOS** — `feed_license`
 porque es lo que hoy se lee, y `licenses.txt` porque es lo que la norma pide. **Coste: dos líneas de CSV.**
+
+### Añadido pasada 96 (2026-12-28) — 🥇🥇🥇 **cuatro pasadas llamándolo «hueco», y el hueco es LA POBLACIÓN: `E1 = 31` en el censo MUNDIAL**
+
+**Éste es el hallazgo regional de la pasada, y cambia la naturaleza de la deuda.**
+
+| qué | cifra |
+|---|---|
+| feeds GTFS elegibles de LATAM **en todo el censo mundial** | **31** |
+| de ellos, **sorteados** (`E2`) | **31 — el 100,0 %** |
+| descargados (`E3`) | 17 — `E3/E2 = 54,84 %` |
+| abiertos (`E4`) | 16 |
+| con `feed_info.txt` (`E5`) | **13** |
+| países representados | **13** (BR 11, NI 3, CO 3, CL 2, PE 2, CR 2…) |
+
+🔑 **LATAM no tiene 31 feeds en la muestra: tiene 31 en el mundo**, contra **968** de North
+America y **771** de EMEA. **Se muestreó al 100,0 % —no hay nada más que mirar— y aun así `E5 =
+13` queda por debajo del `n_min_adopcion = 30` sellado.**
+
+🔴 **Por eso LATAM sigue INPUNTUABLE por cuarta pasada, y por eso el umbral NO se relaja.** Pero
+la lectura cambia por completo: **las tres pasadas anteriores trataron esto como un hueco de
+MEDICIÓN —un artefacto que no cubría la región— y es un hueco de POBLACIÓN.** Medir mejor no lo
+arregla: **este censo no contiene suficiente LATAM para sostener ninguna tasa.**
+
+📌 **Lo accionable, y es una decisión de artefacto, no de método:**
+- **Para un engagement LATAM, el Mobility Database NO es el denominador.** 31 fuentes para toda
+  la región, con **11 de Brasil**, no describe el transporte público de América Latina: describe
+  qué parte de él ha sido catalogada por un proyecto norteamericano.
+- 🥇 **Nominación explícita para la 97: buscar OTRO artefacto** — un censo regional, un agregador
+  nacional brasileño o mexicano —, **porque la pregunta «¿cuántos feeds LATAM declaran permiso?»
+  no se puede contestar desde aquí y ya se sabe por qué.**
+- ⚠️ **Y la deuda de `retail` muerde justo aquí, novena pasada de flota:** un lector de licencias
+  que no reconozca `PROPIETARIO` ni `TODOS LOS DERECHOS RESERVADOS` **sesga LATAM hacia
+  «desconocido», y ese sesgo PARECE un fallo de descarga.** Esta pasada lo añadió **a su propio
+  lector** (`GPL-es/pt`, `PROPIETARIO`, `Todos os direitos reservados`) — **sólo al de `travel`.**
 
 ## Posicionamiento Globant
 
@@ -20958,3 +21057,119 @@ escribir y aborta si su propia CABECERA ya existe**.
 🔴 **El TOTAL se declara aparte y NO se hereda.** **Vuélvanse a medir las cinco de todos modos — el aviso ha
 acertado OCHO veces: lo que cambia el total son las escrituras de EOF, que no mueven ninguna de las cinco
 fronteras porque las cinco quedan por encima.**
+
+## Market size — addendum de la pasada 96 (el SUSTRATO, no la demanda)
+
+🔴 **Esta pasada no midió tamaño de mercado: midió el tamaño del SUSTRATO DE DATOS**, que es
+otra magnitud y se declara aparte para que no se sumen. Las cifras de demanda siguen siendo las
+de las pasadas anteriores y **no se reponderan con éstas.**
+
+| magnitud | cifra | fuente y fecha |
+|---|---|---|
+| feeds GTFS **enumerados** en el censo mundial, elegibles | **1.863** | `mdb-csv/sources.csv`, leído 2026-12-28 |
+| filas totales del censo (todos los tipos y estados) | **3.794** | ídem. 🔴 La 95 registró **3.795**: una fila de diferencia que esta pasada **no explica** |
+| descartadas por `data_type ≠ gtfs` | 1.145 | ídem |
+| descartadas por `status` deprecado/inactivo | 601 + 185 | ídem |
+| países distintos con al menos un feed elegible | **84** | 5 (NA) + 54 (EMEA) + 12 (APAC) + 13 (LATAM) |
+
+**Reparto del sustrato por región — `E1`:**
+
+| región | `E1` | cuota del sustrato mundial |
+|---|---|---|
+| North America | **968** | **51,96 %** |
+| EMEA | **771** | **41,39 %** |
+| APAC | **93** | **4,99 %** |
+| **LATAM** | **31** | **1,66 %** |
+
+🔑 **Dos regiones concentran el 93,35 % del sustrato mundial de datos de transporte público
+catalogado.** Esa es la asimetría que explica por qué APAC y LATAM llevan cuatro pasadas
+INPUNTUABLES: **no es que se midan mal, es que hay poco que medir en el artefacto que se usa.**
+
+🔴 **Y una cautela sobre qué mide esta cifra.** `E1` no cuenta *«los feeds que existen»*, cuenta
+*«los feeds que este catálogo ha dado de alta»*. Para North America y EMEA probablemente se
+parezcan; **para LATAM, 31 fuentes con 11 brasileñas no describe el transporte público de
+América Latina: describe qué parte de él ha catalogado un proyecto norteamericano.**
+
+## Huecos declarados de la pasada 96
+
+| id | hueco | por qué importa |
+|---|---|---|
+| **`G96-1`** | 🥇🥇 **`96-P3` quedó INPUNTUABLE: 1 solo valor no vacío de `feed_license`, contra el umbral sellado de 10** | **El hallazgo (16 de 17 vacíos) es la medida más fuerte de la pasada y la predicción NO se puede puntuar.** Hace falta un barrido de ≥ 100 feeds CON la columna para cerrar la forma del valor |
+| **`G96-2`** | 🔴 **El canal DIRECTO de operador no se midió en esta pasada** | `96-P1(b)` quedó INPUNTUABLE por decisión, no por imposibilidad. **Sin él no se puede comparar el espejo contra su alternativa**, y el escalón de §727 hace que esa comparación ahora importe más |
+| **`G96-3`** | **No se sabe POR QUÉ se detuvo el espejado** | §727 midió **dónde** está el escalón (`mdb_source_id` ≈ 2600–3200), no su causa. **¿Fecha de corte del bucket, o fallo por feed?** El CSV ya descargado tiene lo necesario: cero red |
+| **`G96-4`** | 🔴 **Tres regiones quedaron por debajo del `n_min_adopcion = 30` en `E5`** (EMEA 12, APAC 21, LATAM 13) | **Y por causas DISTINTAS que esta pasada no separa:** EMEA por canal (53,33 %), LATAM por población (`E1 = 31`), APAC por ambas. **Tratarlas como un mismo «INPUNTUABLE» las confunde** |
+| **`G96-5`** | **El `feed_license` se midió por región y la variable resultó ser el PUBLICADOR; no se ha medido la distribución de publicadores del censo entero** | Si `Trillium` publica N feeds del censo, **se puede predecir exactamente dónde aparecerá la columna** y comprobarlo. **El dato está en el CSV y en los zips ya abiertos** |
+| **`G96-6`** | 🔴 **El lector de concesión devuelve un ESCALAR y hay repositorios con licencia POR RUTA** | `transitous` es el caso medido (código AGPL, datos CC0). **Un escalar no puede representarlo**, y esta pasada lo declara sin rehacer el tipo |
+| **`G96-7`** | **El directorio `LICENSES/` no se puede LISTAR desde este entorno** (`gh api .../contents` es 403) | Las cuatro licencias halladas en `transitous` son un **SUELO, no un inventario**. Puede haber más |
+| **`G96-8`** | **La fila de diferencia del censo (3.794 contra los 3.795 de la 95)** | Un feed de diferencia en un mes. **No se presenta como hallazgo porque no se midió la causa**, pero queda anotado para que nadie lo descubra como novedad |
+
+## Pasada 96 (2026-12-28) — lectura cruzada de regiones
+
+| región | lo que deja esta pasada |
+|---|---|
+| North America | 🥇🥇 **La ÚNICA región puntuable del plano (`E5 = 31 ≥ 30`), con la tasa de columna más alta del mundo medido: `16/31 = 51,61 %`.** 🔴 **Y los 16 son de UN publicador y los 16 están VACÍOS.** Sustrato dominante (`E1 = 968`, 51,96 %) |
+| EMEA | 🥇 **El único `attributions.txt` del mundo medido está aquí** (MZK Kutno, Polonia; `1/109`). 🔴 **Peor canal de las cuatro (`53,33 %`) ⇒ `E5 = 12`, INPUNTUABLE — y eso se lee «el canal no dejó medir», NO «EMEA no declara»** (`95-D4`). 54 países: la diligencia por fuente es cara aquí |
+| APAC | 🔑 **El contraejemplo que ordena la pasada: el único `feed_license` con valor del mundo es neozelandés y lo publica una consultora de Oregón, y el valor es `none`.** 🔴 **INPUNTUABLE por CUARTA pasada (`21 < 30`)**, con el umbral sellado cazándolo solo |
+| LATAM | 🥇🥇🥇 **`E1 = 31` EN EL CENSO MUNDIAL: cuatro pasadas llamándolo «hueco» y el hueco es LA POBLACIÓN, no la medida.** Muestreado al **100,0 %** y aun así `E5 = 13 < 30`. 🔑 **Medir mejor no lo arregla: hace falta OTRO artefacto** |
+| **transversal** | 🥇🥇🥇 **El permiso NO viaja dentro del feed: `licenses.txt` 0/109, `attributions.txt` 1/109, `feed_license` con valor efectivo 0/77.** 🔑 **Y la variable de agrupación de la única señal que parecía existir NO es la región: es el PUBLICADOR (17/17).** ⇒ **un corte regional de este plano mide la cartera de clientes de una consultora** |
+
+### 🔧 Higiene de esta pasada
+
+✅ **NOVENA PASADA CONSECUTIVA CON LAS CINCO FRONTERAS MEDIDAS DENTRO DEL INSERTADOR, justo
+antes de escribir** (obligación 85). Vivas antes de escribir: **562 · 3872 · 7990 · 11687 ·
+15672**; lo que la 95 midió **antes de su propia inserción**: 562 · 3847 · 7940 · 11612 · 15570.
+**Desfase `[0, +25, +50, +75]` y `+102`** — consistente con una inserción de ~25 líneas por
+región, **acumulada**. 🔴 **El `+102` final excede `4 × 25 = 100` en DOS líneas y se declara sin
+explicar, en vez de redondearlo a 100.**
+
+📌 **FRONTERAS MEDIDAS TRAS ESTA INSERCIÓN** (no estimadas, `92-D5`): **562 · 3894 · 8033 ·
+11752 · 15771**. Inserciones: **22 (NA) · 21 (EMEA) · 22 (APAC) · 34 (LATAM)**, de abajo hacia
+arriba. **Total del fichero: 20.961 → 21.059 líneas antes de las escrituras de EOF.**
+
+✅ **La guarda de idempotencia se ancló a CABECERA y se declara la lectura:** `pasada 96`
+aparecía **1 vez** antes de escribir un byte (en el propio sobre). La 94 publicó un falso
+positivo por anclar a la cadena suelta; esta pasada lo evita **por construcción**.
+
+✅ **Vocabulario regional CERRADO respetado**: las cuatro regiones con feeds reciben inserción;
+`Global` **no la recibe**, porque no es un cajón de sastre (regla sellada en el sobre).
+
+🔴 **LA PUERTA CIERRA EN VERDE 12 - ROJO 3, Y LOS TRES ROJOS SE PUBLICAN:**
+- **Chequeo 7 (11 rojos):** son **rutas**, no slugs (`LICENSES/MIT.txt`, `.reuse/dep5`,
+  `website/data/*.json`, `ansible/roles/...`). **`89-D7` de `retail` en su CUARTA forma** —ruta
+  de fichero, ruta de host, fracción y ahora **ruta de licencia y GLOB**—. **La guarda se queda
+  como HEURÍSTICA y sus supervivientes se imprimen para auditoría**, como `retail` la dejó.
+- **Chequeo 12 (7 rojos):** disparan sobre párrafos que **DENUNCIAN** una mala clasificación, no
+  que la cometan — el mecanismo que `95-D8` ya describió para este mismo chequeo.
+- **Chequeo 14 (1 rojo):** **es el mío, y es un falso positivo** ⇒ `96-D10`, **`96-P8`
+  REFUTADA**. Ver `intel/trends.md` §730.
+- ✅ **SEIS chequeos estaban apuntando a la pasada ANTERIOR (`96-D9`), y se reapuntaron:** el 13
+  (vocabulario de denominadores `D1`/`D2'`/`D3''` en vez de los `E1`–`E5` sellados), los 3, 4 y 5
+  (clavados a `Añadido pasada 95`, `## 2026-12-28 — pasada 95:` y `G95-1..8`), el 8 (vigilaba el
+  sello de la 95 y dejaba el mío sin vigilar) y el 9 (`Serie de ruido #35`).
+  🥇 **El 9 destapó un defecto REAL: había corrido la sonda de ruido y NO había escrito el rótulo
+  vivo `Serie de ruido #36` en ningún fichero de contenido. La pasada 97 habría re-emitido el
+  #36.** **Cambios declarados, no ensanchados en silencio.**
+
+## Regional-insert pointer — pasada 97
+
+Las cuatro regiones de la pasada 96 están escritas **dentro** del bloque único
+`## Opportunities by region`, una `### Añadido pasada 96 (2026-12-28)` al final de cada
+`### <Región>`, insertadas **de abajo hacia arriba** por
+`compose/pasada96_insercion_regional.py`, que **mide las cinco fronteras en el fichero vivo
+antes de escribir y aborta si su propia CABECERA ya existe**.
+
+| región | titular |
+|---|---|
+| North America | 🥇🥇 **la ÚNICA puntuable (`E5 = 31`)**, tasa `16/31 = 51,61 %` — **y los 16 de UN publicador, los 16 VACÍOS** |
+| EMEA | 🥇 **el único `attributions.txt` del mundo** (PL); 🔴 **peor canal (53,33 %) ⇒ INPUNTUABLE por CANAL, no por conducta** |
+| APAC | 🔑 **el único valor (`none`) es NZ publicado desde Oregón**; 🔴 **INPUNTUABLE, cuarta pasada** |
+| LATAM | 🥇🥇🥇 **`E1 = 31` en el censo MUNDIAL: el hueco es la POBLACIÓN**; 🔴 INPUNTUABLE, y hace falta OTRO artefacto |
+
+📌 Fronteras **tras** esta inserción: **declaradas MEDIDAS** en la sección de higiene de arriba
+(**562 · 3894 · 8033 · 11752 · 15771**), **no estimadas desde este puntero** (`92-D5`).
+🔴 **El TOTAL se declara aparte y NO se hereda.** **Vuélvanse a medir las cinco de todos modos:
+el aviso ha acertado NUEVE veces, y esta pasada además midió el PATRÓN del desfase (`[0, +25,
++50, +75]`, acumulado) — lo que confirma el mecanismo: lo que mueve las fronteras es la
+inserción regional de la pasada anterior, no las escrituras de EOF, que quedan por debajo de
+las cinco.**
+

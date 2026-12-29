@@ -14,6 +14,96 @@ updated: 2026-12-28
 
 
 
+## 2026-12-28 — pasada 96: **el campo que la 95 dio por «el permiso dentro del feed» es LA PLANTILLA CSV DE UN SOLO PROVEEDOR, y está VACÍA** — 17 de 17 publicados por `Trillium Solutions`, 16 de 17 sin valor
+
+> **Lo que cambia esta semana no es que haya más agentes: es que la afirmación central de la
+> pasada anterior no sobrevive a leer los valores.** La 95 midió *«`feed_license` 6 de 17»* y
+> tituló *«el permiso SÍ viaja dentro del feed»*. Esta pasada rehízo la medida sobre **77 feeds
+> abiertos con `feed_info.txt` (`E5`), estratificados por región desde el principio**, y leyó
+> **el contenido** del campo, no su presencia.
+
+### 🥇🥇🥇 El titular: la columna viaja, el permiso NO
+
+| qué | cifra | denominador |
+|---|---|---|
+| feeds con la **columna** `feed_license` | **17** | `E5 = 77` → **22,08 %** |
+| de esos 17, con el campo **VACÍO** | **16** | `17` → **94,12 %** |
+| de esos 17, con un **valor** real | **1** | y el valor es la cadena literal **`none`** |
+| ⇒ feeds con una **concesión efectiva** en `feed_license` | **0** | **`E5 = 77`** |
+| `licenses.txt` (el fichero de la NORMA) | **0** | `E4 = 109` |
+| `attributions.txt` (el otro fichero de la norma) | **1** | `E4 = 109` → **0,92 %** |
+
+🔑 **`G95-5` era la nominación correcta y su respuesta deroga el titular que la nominó.** Un
+campo presente con el valor en blanco no es una declaración de permiso: es una cabecera.
+
+### 🥇🥇🥇 Y el mecanismo no es regional, es **UN PROVEEDOR**
+
+Medido con `compose/pasada96_quien_publica.py` sobre **los 77 de `E5`** —no sólo sobre los 17,
+porque condicionar sobre el resultado sería circular:
+
+- **17 de 17 (100,00 %)** de los feeds que traen la columna los publica
+  **`Trillium Solutions, Inc.`**, una consultora estadounidense de datos de transporte que
+  publica feeds **por cuenta de** agencias pequeñas.
+- Al otro lado, **43 publicadores distintos** y **cero** columnas.
+- El falsador de la hipótesis era *«≥ 8 publicadores distintos ⇒ la plantilla no lo explica»*.
+  Salió **1**.
+- ⚠️ **Y el matiz que la hace honesta: `Trillium` aparece en LOS DOS LADOS** (17 con columna,
+  **2 sin ella**). **La plantilla no es determinista ni para su propio autor.**
+
+🔴 **Consecuencia directa para esta KB: el corte regional de este plano mide la cartera de
+clientes de una consultora, no una región.** El único `feed_license` de APAC es un feed
+neozelandés **publicado por la misma empresa de Oregón** que los 16 estadounidenses. El
+mecanismo que el sobre de esta pasada nombró para `96-P2(b)` —*«las convenciones se propagan
+por vecindad institucional… la tasa tiene que agruparse por región»*— **queda refutado en su
+mecanismo aunque la mitad (a) acertara su clase.**
+
+### Agentes nuevos con concesión LEÍDA AL CUERPO — las cuatro consultas GLOBALES
+
+| agente | repo | concesión (leída, no la insignia) | ★ | qué hace |
+|---|---|---|---|---|
+| Wander agent | [virajmishra1/wander-agent](https://github.com/virajmishra1/wander-agent) | **MIT**, fichero `main:LICENSE`, 1.069 B | 4 | Servidor MCP de viaje; se anuncia con 66 herramientas y sin claves de API |
+| Context-engineering travel planner | [carlyrichmond/context-engineering-ai-agent](https://github.com/carlyrichmond/context-engineering-ai-agent) | **Apache-2.0**, fichero `main:LICENSE`, 11.357 B | — | Agente planificador de viaje de ejemplo sobre el Vercel AI SDK |
+| ai_travel_agent | [RajveerSingh-24/ai_travel_agent](https://github.com/RajveerSingh-24/ai_travel_agent) | **MIT**, fichero `main:LICENSE`, 1.070 B | — | Agente de planificación de viaje |
+| travel-planning | [mater1996/travel-planning](https://github.com/mater1996/travel-planning) | 🔴 **PolyForm Noncommercial 1.0.0**, fichero `main:LICENSE`, 4.626 B | — | Planificación de viaje. **NO es open source: prohíbe el uso comercial** |
+
+🔴 **`mater1996/travel-planning` es el aviso de la semana para un estudio.** El lector de la 95
+lo devolvía `None` («ilegible») y el de ésta lo nombra: **PolyForm Noncommercial** es una
+licencia **publicada y con nombre** que *parece* abierta y **no permite un engagement de
+pago**. Archivarla como «sin licencia» o como «propietaria genérica» pierde la única
+información que importa: **cuál es, y qué prohíbe exactamente**.
+
+### La sonda del nombre propio vuelve a producir donde las ocho consultas no llegan
+
+**Serie de ruido #36** (`compose/pasada96_serie_ruido.py`). 🔴 **El id se DERIVA en código, no
+se copia:** el campo `travel` de `rotation.json` dice **23** y el máximo del rótulo vivo leído en
+los ocho ficheros es **35** — **doce por debajo**. Se publica desde `max(23, 35) + 1 = #36`.
+**Leer el campo solo habría re-emitido doce ids ya usados**, que es la trampa que esta flota ha
+pisado en `gaming` (322 por debajo), `enterprise` (30 por encima), `media` (568 por debajo) y
+`retail` (281 por debajo). **El campo se corrige a 36 al cerrar la pasada.**
+
+- **`96-P6` ACIERTO con un solo repositorio**, y es honesto decir que con uno:
+  [tilltnet/mobilityfeed](https://github.com/tilltnet/mobilityfeed) — **MIT**, declarada en
+  **`DESCRIPTION`** (paquete de R), **0★**, `pushed_at` 2025-06-25. Un *wrapper* de la API del
+  censo mundial. **Ninguna de las ocho consultas obligadas lo devolvió.**
+- 🔴 **Y no tiene fichero de licencia**: las 22 grafías × 2 ramas dan nada. **Lo resuelve el
+  locus del manifiesto**, que es el hallazgo de método de esta pasada (ver `96-D4`).
+
+### 🔴 Lo que NO apareció, con su denominador
+
+- **Las CUATRO consultas REGIONALES: 0 repositorios nuevos. Decimotercera pasada consecutiva.**
+  Devuelven prensa de industria (Skift, Phocuswire, Deloitte, Expedia, Marriott Bonvoy), no
+  código. **Esto ya no es un hueco: es una propiedad medida del canal.**
+- `pydevcasts/travelai`, que una fuente agregadora listaba como repositorio activo:
+  **NO EXISTE O ES PRIVADO** (`git ls-remote` no resuelve). Obligación 82.
+- 🔴 **`search/repositories` NO PUEDE BUSCAR UN NOMBRE DE FICHERO.** Las consultas
+  `"feed_info.txt"`, `"attributions.txt"` y `"licenses.txt" gtfs` dieron **`total_count` 0**
+  las tres. El índice de repositorios cubre nombre, descripción, temas y README —**no el
+  contenido del árbol**—, y `search/code` está acotado a los repositorios de la sesión.
+  **Un cero de este canal NO es evidencia de ausencia en el mundo.**
+- `yealexchen/flyai` (`G95-8`) sigue **sin concesión localizable**: 22 grafías × 2 ramas **y
+  ahora también 9 manifiestos**, todos negativos. **Una fuente web lo afirma MIT y no hay
+  fichero que lo respalde.** Se mantiene como afirmación de tercero.
+
 ## 2026-12-28 — pasada 95: **la sonda del nombre propio produce por TERCERA vez consecutiva**, y la consulta de industria devuelve 5 agentes reales — el mejor saldo de las ocho consultas en once pasadas
 
 **Plano: ¿cuántos feeds del mundo publican REALMENTE `licenses.txt`?** Nominado por la 94 (`G94-6`).

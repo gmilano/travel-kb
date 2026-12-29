@@ -4163,3 +4163,91 @@ norma pero **en uso en 6 de 17** —, **(2) `urls.license` del catálogo** — *
 tercero —, **(3) `licenses.txt`** — **0 de 80**, lo que la norma pide.
 📌 **Un vertical de datos de transporte se audita con un lector de CSV, no con un abogado por fuente — pero
 sólo si el lector mira los tres sitios.**
+
+## 2026-12-28 — pasada 96: **el «Odoo» de este vertical existe, tiene 14.725★ y su licencia OBLIGA A LIBERAR EL SaaS** — `QloApps` es OSL-3.0, y esta KB no sabía nombrarla
+
+> La pregunta de un vertical no es *«¿qué plataforma hay?»* sino *«¿se puede personalizar con
+> AI encima y cobrar por ello?»*. Esta pasada la contesta leyendo los bytes de la licencia de
+> las plataformas reales del plano, con el lector arreglado (`96-D4`, `96-D6`, `96-D7`).
+
+### 🥇🥇🥇 `Qloapps/QloApps` — 14.725★, PMS hotelero completo, **OSL-3.0**
+
+| qué | medido |
+|---|---|
+| repo | [Qloapps/QloApps](https://github.com/Qloapps/QloApps) |
+| ★ | **14.725** — **la plataforma más estrellada de este vertical** |
+| `pushed_at` | 2026-12-15 (vivo) |
+| concesión LEÍDA | **OSL-3.0** — `develop:LICENSE.md`, **10.365 B** |
+| rama por defecto | **`develop`** (no `main` ni `master`) |
+| qué es | PMS + motor de reservas hotelero sobre la base de PrestaShop |
+
+🔴 **Lo que hay que saber antes de proponerlo, y está en su sección 5:**
+
+> *«**External Deployment.** The term "External Deployment" means the use, distribution, or
+> communication of the Original Work or Derivative Works in any way such that the Original Work
+> or Derivative Works **may be used by anyone other than You**, whether those works are
+> distributed or communicated to those persons **or made available as an application intended
+> for use over a network**. As an express condition for the grants of license hereunder, You
+> must treat any External Deployment by You of the Original Work or a Derivative Work **as a
+> distribution under section 1(c)**.»*
+
+Y la sección 1(c) exige que las obras derivadas que se distribuyan **se licencien bajo esta
+misma Open Software License**.
+
+🔑 **⇒ OSL-3.0 es, en efecto práctico, una AGPL: montar QloApps personalizado como SaaS para un
+cliente dispara la obligación de liberar las modificaciones.** Es OSI-aprobada y es *open
+source* de verdad — **y no es incorporable en un producto cerrado**. Para un engagement eso
+no la descarta: **cambia el modelo de negocio del entregable**, y es una conversación que se
+tiene al principio o se tiene en legal al final.
+
+🔴 **Y esta KB no podía tenerla porque ninguno de sus dos lectores sabía nombrar OSL-3.0**: el
+de la 95 y el primero de ésta devolvían *«fichero sin concesión legible (10.365 B)»*.
+
+### 🔴 La trampa de subcadena MÁS CARA del dominio, medida sobre este mismo fichero
+
+El texto de la OSL-3.0 **contiene la subcadena `MIT` seis veces**: dentro de `liMITation` (×5),
+`perMITs`, `perMIT` y `liMITations`. Medido:
+
+```
+  "MIT" in texto (ingenuo)        : True
+  patron anclado "MIT License"    : False
+  patron "Permission is hereby"   : False
+  patron "Open Software License"  : True
+```
+
+🔑 **Un test `"MIT" in texto` publica «MIT» sobre una licencia de copyleft fuerte con cláusula
+de red.** Es el mismo defecto que `96-D5` —`bus` dentro de `githubusercontent`— pero el precio
+cambia de magnitud: allí produce ruido; **aquí recomienda al cliente incorporar en producto
+cerrado algo que le obliga a liberar su SaaS.**
+
+### Las plataformas reales de este vertical, por lo que CONCEDEN
+
+| plataforma | repo | ★ | concesión LEÍDA | ¿se puede cerrar el derivado? | para qué sirve aquí |
+|---|---|---|---|---|---|
+| **Apache OFBiz** | [apache/ofbiz](https://github.com/apache/ofbiz) | 805 | **Apache-2.0** — `trunk:LICENSE`, 13.759 B | ✅ **SÍ** | El único ERP permisivo del listado. No es de viaje: hay que construir los flujos encima |
+| **EspoCRM** | [espocrm/espocrm](https://github.com/espocrm/espocrm) | 3.762 | **AGPL-3.0** — `master:LICENSE.txt`, 34.522 B | 🔴 NO (red) | CRM extensible; sirve de capa de cliente para una agencia |
+| **QloApps** | [Qloapps/QloApps](https://github.com/Qloapps/QloApps) | **14.725** | 🔴 **OSL-3.0** — `develop:LICENSE.md`, 10.365 B | 🔴 NO (red, vía §5) | **PMS + motor de reservas hotelero.** Lo más parecido a un «Odoo hotelero» que existe |
+| **Transitous** | [public-transport/transitous](https://github.com/public-transport/transitous) | 794 | 🥇 **AGPL-3.0-or-later (código) + CC0-1.0 (`feeds/**.json`)** | ⚠️ **los DATOS sí** | Agregador de feeds. **El censo es dominio público aunque el código sea AGPL** |
+| **Mobility Database** | [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs) | 358 | **Apache-2.0** — `main:LICENSE`, 11.357 B | ✅ **SÍ** | El censo mundial de feeds: 3.794 filas, con código de país de primera clase |
+
+### 🔴 Lo que los listados recomiendan en esta categoría y NO conviene tomar sin leerlo
+
+Las cuatro consultas globales de esta pasada devolvieron, para *«open source platform travel
+ERP CRM MIT Apache»*, sobre todo páginas de vendedor y directorios. De lo citable:
+
+- **ERPNext** aparece recomendado como alternativa: es **GPL-3**, copyleft, **no** MIT ni
+  Apache. No es un error de la fuente, pero el titular *«MIT Apache»* de la consulta no se
+  cumple en el resultado.
+- **Icaro** (SourceForge), presentado como gestor para agencias de viaje y turoperadores:
+  **GPLv2** según su propia ficha.
+- **PHPTravels** se publicita como *self-hosted* en la misma categoría: **es producto
+  comercial** con acceso al código, no software libre. Sus páginas enumeran «MIT, GPL,
+  Apache-2.0» **sin decir cuál aplica a qué**, que es exactamente la forma de una afirmación no
+  verificable.
+- **travelcrm** (PyPI, plataforma CRM en Pyramid para agencias): **su ficha no declara
+  licencia**. No se escribe «no tiene»: **no se encontró** (obligación 82).
+
+📌 **Regla del vertical, confirmada otra vez: en esta categoría la estrella no predice el
+permiso.** La plataforma con 14.725★ es la más restrictiva de las cinco, y la que un estudio
+puede cerrar —OFBiz, Apache-2.0— tiene 805★ y ni siquiera es de viaje.
+

@@ -6865,3 +6865,89 @@ consulta cambia:
 los tres encuentra permiso en una mayoría de los feeds que lo declaran de algún modo.** 🔑 **Y la dirección se
 declara (obligación 110): `feed_license` declara ORIGEN y términos de publicación; NO es por sí solo una
 autorización de uso comercial en producto cerrado.**
+
+## 2026-12-28 — pasada 96: **el locus que decide no es un canal nuevo, es el que esta KB escribió en la pasada 75 y nunca implementó** — seis agentes resueltos por manifiesto, y el campo `license` de la API falla en 7 de 10
+
+> Esta sección se escribe después de arreglar el lector (`95-D1`, `95-D2`) y de medirlo contra
+> el de la 95 **sobre los mismos bytes** (`compose/pasada96_comparador.py`), no de leer su
+> código. Toda fila lleva: existencia por `git ls-remote --symref`, estrellas y `pushed_at` por
+> `search/repositories`, y **concesión leída del cuerpo del fichero o del manifiesto**, con la
+> ruta y los bytes pegados.
+
+### Agentes y herramientas con concesión LEÍDA — pasada 96
+
+| agente / herramienta | repo | concesión LEÍDA (ruta, bytes) | ★ | `pushed_at` | campo `license` de la API | qué es |
+|---|---|---|---|---|---|---|
+| Wander agent (MCP de viaje) | [VirajMishra1/wander-agent](https://github.com/VirajMishra1/wander-agent) | **MIT** — `main:LICENSE`, 1.069 B | 11 | 2026-10-04 | `MIT` ✅ | Servidor MCP de viaje, se anuncia con 66 herramientas y sin claves de API |
+| Travel planner de context-engineering | [carlyrichmond/context-engineering-ai-agent](https://github.com/carlyrichmond/context-engineering-ai-agent) | **Apache-2.0** — `main:LICENSE`, 11.357 B | 26 | 2026-10-13 | `Apache-2.0` ✅ | Agente planificador de viaje de referencia sobre el Vercel AI SDK |
+| ai_travel_agent | [RajveerSingh-24/ai_travel_agent](https://github.com/RajveerSingh-24/ai_travel_agent) | **MIT** — `main:LICENSE`, 1.070 B | 7 | 2026-09-01 | `MIT` ✅ | Agente de planificación de itinerario |
+| Validador GTFS-Realtime | [CUTR-at-USF/gtfs-realtime-validator](https://github.com/CUTR-at-USF/gtfs-realtime-validator) | 🔧 **Apache-2.0** — `master:LICENSE`, **620 B** (cabecera corta) | 99 | 2023-09-14 | `NOASSERTION` ❌ | **Reclasificado**: la 95 lo publicó como `PROPIETARIA`. Ver `96-P5(a)` |
+| `gtfsrouter` (R) | [UrbanAnalyst/gtfsrouter](https://github.com/UrbanAnalyst/gtfsrouter) | **GPL-3** — `main:DESCRIPTION` (**manifiesto**; sin fichero) | 107 | 2026-11-09 | `None` ❌ | Ruteo sobre GTFS en R. Copyleft: no incorporable en producto cerrado |
+| `mobilityfeed` (R) | [tilltnet/mobilityfeed](https://github.com/tilltnet/mobilityfeed) | **MIT** — `main:DESCRIPTION` (**manifiesto**; sin fichero) | 0 | 2025-06-25 | `None` ❌ | Wrapper de la API del censo mundial de movilidad. **Lo encontró la sonda de ruido `#36`, no las ocho consultas** |
+| `travel-mcp-server` (TS) | [gs-ysingh/travel-mcp-server](https://github.com/gs-ysingh/travel-mcp-server) | **ISC** — `main:package.json` (**manifiesto**; sin fichero) | 16 | 2026-02-20 | `None` ❌ | MCP de viaje. **ISC es permisiva y equivalente en la práctica a MIT** |
+| `flights-mcp-server` | [prakashsanker/flights-mcp-server](https://github.com/prakashsanker/flights-mcp-server) | **MIT** — `master:package.json` (**manifiesto**; sin fichero) | 9 | 2025-03-17 | `None` ❌ | MCP de vuelos |
+| `trip-optimizer` | [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | **MIT** — `master:package.json` (**manifiesto**; sin fichero) | 36 | 2026-04-02 | `None` ❌ | Optimización autónoma de planes de viaje |
+| 🔴 `travel-planning` | [mater1996/travel-planning](https://github.com/mater1996/travel-planning) | 🔴 **PolyForm Noncommercial 1.0.0** — `main:LICENSE`, 4.626 B | **355** | 2026-10-08 | `NOASSERTION` ❌ | **NO ES OPEN SOURCE.** 355★ y **prohíbe el uso comercial**: el repositorio más estrellado de esta tabla es el único que un engagement de pago no puede usar |
+
+**Diez filas, diez reales, cero filas de ejemplo.**
+
+### 🔴 El campo `license` de la API falló en **7 de 10**, y las siete en la MISMA dirección
+
+`None` sobre cinco concesiones reales y legibles (`MIT`×3, `ISC`, `GPL-3`) y `NOASSERTION`
+sobre dos más (`Apache-2.0` real y `PolyForm Noncommercial` real). **Las siete subestiman el
+permiso o lo declaran desconocido; ninguna lo sobreestima.**
+🔑 **Esta KB venía midiendo «2 de 23» y «2 de 11» en pasadas anteriores. Sobre una muestra
+elegida a propósito entre repos SIN fichero de licencia, la tasa de fallo se dispara** — lo
+cual es coherente: **el campo de la API se alimenta del fichero, así que donde no hay fichero
+el campo está ciego por construcción.** No es un fallo aleatorio: es el mismo fallo que
+`96-D4`, en el proveedor en vez de en nuestro instrumento.
+
+### 🥇🥇🥇 `96-D4` — el «quinto canal» de la 95 es el «cuarto locus» de la 75
+
+Medido con `git grep` contra el commit del sello, **antes** de escribir el sobre:
+
+- `intel/trends.md:15020` (pasada **75**) — **«3. Cuarto locus de licencia: el MANIFIESTO DE
+  PAQUETE»**, con `asterix-rs` de ejemplo y la frase *«éste SÍ es vinculante y SÍ es
+  incorporable»*.
+- `compose/patterns.md:9692` — tabla de cuatro locus; la fila del manifiesto dice
+  **«✅ el locus que decide aquí»**.
+- `compose/patterns.md:9702` — **paso 3** del procedimiento numerado: *«Si no hay fichero, NO
+  escribir «sin licencia»: mirar manifiesto (`Cargo.toml`, `package.json`, `pyproject.toml`,
+  `pom.xml`)»*. La misma instrucción aparece además en `:4193` y `:9835`.
+- `compose/patterns.md:10183` — una sonda **ya escrita** cuya lista incluye `package.json` y
+  `pyproject.toml`.
+- Y **cuatro filas ya publicadas** que sólo ese locus resuelve: `asterix-rs`, `kamra-pms`,
+  `travel-mcp-server`, `shopify-revenue-leak-auditor`.
+
+🔑 **Lo que faltaba no era el canal: era su implementación en el instrumento.** El lector de la
+95 barría 18 grafías × 2 ramas de **ficheros de licencia** y ninguna de ellas es un manifiesto,
+de modo que incumplía el paso 3 de un procedimiento que esta misma KB publicó veinte pasadas
+antes. **La nominación 4 de la 95 no era «añadir un canal nuevo»: era «implementar una receta
+que lleva veinte pasadas escrita y sin implementar».**
+
+🔴 **Y el modo de fallo es estructural, no anecdótico:** con 6,9 MB de corpus y veinte pasadas
+de vocabulario propio, **redescubrir lo propio y renumerarlo** es lo que le pasa a una KB que
+crece. Por eso la puerta de esta pasada estrena el **chequeo 14**, que caza exactamente eso.
+
+### `96-P5` — el lector arreglado, puntuado POR BYTES
+
+`compose/pasada96_comparador.py` hereda **literal** la `familia()` y las `FAMILIAS` de la 95
+—extraídas de su propio fichero con `exec`, sin reescribirlas— y ejecuta **las dos** sobre los
+mismos cuerpos:
+
+- **13 repositorios con fichero leído · 10 iguales · 3 RECLASIFICADOS.**
+- `CUTR-at-USF/gtfs-realtime-validator`: **`PROPIETARIA` → `Apache-2.0`**. Causa exacta: la
+  entrada Apache de la 95 exigía **conjunción** de `Apache License` **y** `Version 2.0, January
+  2004`; la **cabecera corta** cumple la primera y no la segunda, así que caía a la clase
+  residual, donde `All rights reserved` disparaba.
+- `mater1996/travel-planning`: **`None` («ilegible») → `PolyForm Noncommercial 1.0.0`**.
+- `Qloapps/QloApps`: **`None` («ilegible») → `OSL-3.0`** (`develop:LICENSE.md`, 10.365 B).
+  **14.725★ y la licencia más consecuente del vertical: ver `verticals/solutions.md`.**
+- ⇒ **`96-P5(a)` ACIERTO** (≥ 1 reclasificación sobre ≥ 10 probados) y **`96-P5(b)` ACIERTO**
+  (el locus del manifiesto decide en **6** repositorios, todos distintos de los de (a)).
+
+🔑 **Dos arreglos que cambian el veredicto en direcciones OPUESTAS, y los dos importan:**
+`95-D1` fallaba hacia *«propietaria»* (asusta y descarta algo usable) y `96-D7` —mío— fallaba
+hacia *«AGPL»* (asusta y descarta algo usable **de otra manera**). **El sesgo de un lector de
+licencias casi nunca es simétrico, y conviene saber hacia dónde apunta el propio.**
+

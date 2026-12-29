@@ -11558,3 +11558,167 @@ cuatro catálogos**; (a) cubre el `md:` y nada más.
 4. **Si el solape es alto: no se promedien los dos ni se presenten como corroboración.** **Decláraese cuál es
    el original y úsese el otro para lo que SÍ aporta** — (a) aporta `days_left` y `feed_end_date`, que (b) no
    tiene. **Un artefacto mal etiquetado sigue siendo útil para su verdadero propósito.**
+
+## Patrón 121 — **«La columna no es el permiso»**: cómo se audita de verdad el permiso de un feed GTFS, tras medir que `feed_license` está vacío
+
+**Qué deroga.** El `Patrón 117` («el permiso en tres sitios, en este orden») daba por hecho que
+`feed_license` era uno de los tres sitios donde el permiso **está**. Medido sobre `E5 = 77`
+feeds abiertos y estratificados: **la columna aparece en 17, está VACÍA en 16 de esos 17, y el
+único valor es la cadena literal `none`.** ⇒ **cero concesiones efectivas en `feed_license`.**
+El paso sigue en la receta, pero **cambia de propósito**: ya no es «dónde está el permiso» sino
+**«cómo se detecta una plantilla de proveedor»**.
+
+**La receta, en este orden, con el coste de cada paso.**
+
+1. **`licenses.txt` dentro del zip** — es lo que la **norma** GTFS define, con
+   `license_spdx_id` de primera clase. **Coste: cero red extra** (ya tienes el zip).
+   🔴 **Medido: 0 de `E4 = 109`.** Dos pasadas, dos denominadores (80 y 109), el mismo cero.
+2. **`feed_info.txt` → columna `feed_license`** — **no está en la norma**. Si aparece:
+   **léase el VALOR, no la presencia.** Ramas reales, medidas:
+   - **columna ausente** → 60 de 77. Estado normal.
+   - **columna presente y VACÍA** → 16 de 17. **No es una declaración.**
+   - **valor `none`** → 1. **Es una declaración de ausencia**, que es información, pero de
+     signo contrario al que la presencia de la columna sugiere.
+   - **valor URL / SPDX / prosa** → **0 casos en 77.**
+3. 🥇 **`feed_publisher_name` de ese mismo `feed_info.txt`** — **el paso NUEVO, y el que de
+   verdad explica.** **Coste: cero red extra, es la celda de al lado.** Si la columna
+   `feed_license` aparece, **mira quién publica**: en esta muestra **17 de 17 (100,00 %) son
+   `Trillium Solutions, Inc.`**, contra **43 publicadores distintos** sin la columna.
+   ⇒ **La columna es una plantilla de un proveedor, no una convención de una región.**
+4. **`urls.license` del catálogo** (`sources.csv` del Mobility Database) — **afirmación de un
+   TERCERO sobre el feed**, no del productor. Útil como pista, nunca como dictamen.
+5. **`attributions.txt`** — 🔴 **1 de `E4 = 109` (0,92 %)**, un solo feed (MZK Kutno, Polonia).
+   **El mecanismo oficial de atribución tampoco se usa.**
+
+**Qué se le dice al cliente, literal.** *«El permiso de un feed GTFS no viaja dentro del feed.
+Los dos ficheros que la norma define para eso están sin usar (0 de 109 y 1 de 109), y el campo
+extraoficial que parecía usarse está vacío en 16 de los 17 casos donde aparece. La diligencia
+sigue siendo POR FUENTE y contra el catálogo: presupuéstese un acuerdo por proveedor de datos,
+no un chequeo automático.»*
+
+🔑 **Y la lección de método, que vale fuera de este plano: detectar una COLUMNA no es medir un
+CAMPO.** Entre *«el campo existe»* y *«el campo tiene un valor»* hay, aquí, la diferencia entre
+un titular y su contrario.
+
+## Patrón 122 — **«El sexto locus»**: cómo se lee un repositorio que licencia POR FICHERO, no por repositorio
+
+**Cuándo aplica.** Cuando un repositorio vivo y con tracción sale **«sin concesión» tras barrer
+las 22 grafías de fichero × 2 ramas Y los 9 manifiestos de ecosistema**. Eso ya no es ausencia:
+es señal de que usa **REUSE**.
+
+**Cómo se comprueba, con el coste exacto.** `raw.githubusercontent.com`, 6 peticiones:
+
+```bash
+B=$(git ls-remote --symref https://github.com/OWNER/REPO HEAD \
+      | sed -n 's#^ref: refs/heads/\(.*\)\tHEAD#\1#p')
+for f in REUSE.toml .reuse/dep5 LICENSES/MIT.txt LICENSES/CC0-1.0.txt \
+         LICENSES/AGPL-3.0-or-later.txt LICENSES/GPL-3.0-or-later.txt; do
+  printf '%-36s ' "$f"
+  curl -s -o /dev/null -w '%{http_code}\n' -L \
+    "https://raw.githubusercontent.com/OWNER/REPO/$B/$f"
+done
+```
+
+🔴 **`gh api repos/{owner}/{repo}/contents/LICENSES` es 403** para repositorios ajenos a la
+sesión, así que **el directorio no se puede listar**: se prueba fichero a fichero y lo que se
+obtiene es un **SUELO**, no un inventario. Dígase así.
+
+**Cómo se interpreta.** Dos sub-locus, y hay que mirar los dos:
+
+- **`REUSE.toml`** asigna licencia **por GLOB DE RUTAS**. Caso medido
+  ([public-transport/transitous](https://github.com/public-transport/transitous), 794★, 807 B
+  de `REUSE.toml`): `feeds/**.json` → **`CC0-1.0`**, `website/data/*.json` → **`CC0-1.0`**.
+- **La cabecera SPDX dentro de cada fichero fuente.** `src/fetch.py`, línea 4:
+  `# SPDX-License-Identifier: AGPL-3.0-or-later`.
+
+⇒ **El repositorio es AGPL-3.0-or-later en el código y CC0-1.0 en los datos.**
+
+🔑 **Por qué este locus no es «uno más».** Los cinco anteriores contestan *«dónde está escrita
+la licencia DEL REPO»*. Éste contesta otra cosa: **el repo no tiene UNA licencia.** Un lector
+que devuelva un escalar **está mal tipado para él** — no se equivoca de valor, es que no hay un
+valor. **Lo correcto es devolver un mapa `ruta → licencia` con un valor por defecto.**
+
+**Y por qué vale la pena el trabajo.** En el caso medido, el artefacto que un engagement
+querría —el censo curado de feeds— **está en dominio público (CC0-1.0) y se puede tomar sin
+arrastrar la AGPL del código que lo rodea.** Esta KB lo tenía como «sin concesión»: **había
+descartado un activo de dominio público por no mirar dónde estaba escrito.**
+
+## Patrón 123 — **«El espejo tiene una frontera, y está en el id»**: cómo se construye un pipeline contra `urls.latest`
+
+**El hecho, medido sobre una muestra aleatoria estratificada de 166 feeds (semilla 96):**
+
+| corte de `mdb_source_id` | fallo | n |
+|---|---|---|
+| `< 2600` | **0,00 %** | 89 |
+| `≥ 3000` | 79,66 % | 59 |
+| `≥ 3200` | **97,87 %** | 47 |
+
+**No es una tasa con ruido: es una función escalón.** Mediana del id entre los 200: **1.195**;
+entre los 404: **3.499**.
+
+**Cómo se descarta que sea un problema de dirección y no de objeto** (lección de `95-D4` usada
+al revés): las **dos** formas del endpoint de GCS dan el mismo código sobre el mismo objeto, y
+**el cuerpo del 404 lo dice**: `No such object: mdb-latest/<nombre>.zip`. 🔑 **Un `404` con
+cuerpo SÍ es un control; un `000` no lo era.**
+
+**La receta.**
+
+1. **No trates `urls.latest` como un canal con disponibilidad uniforme.** Para feeds nuevos
+   —`mdb_source_id` alto— **el espejo no está, y es lo normal, no una caída.**
+2. **Antes de prometer cobertura, mide el escalón en TU corte** con `mdb_source_id` como eje.
+   Es una consulta sobre el CSV que ya tienes, cero red.
+3. **Para los feeds por encima del escalón hay que ir al canal DIRECTO del operador** — que la
+   95 midió en **11 de 225** desde este entorno. **Si tu pipeline corre detrás de un proxy
+   corporativo, presupuesta que ese tramo no se descarga.**
+4. 🔴 **Y no publiques una tasa de canal sin decir cómo elegiste los feeds.** La 95 midió
+   **97,73 %** y esta pasada **66,87 %** con el mismo canal el mismo mes: **la diferencia es
+   íntegramente la muestra.** Una tasa de canal sin su muestreo no es una medida.
+
+## Patrón 124 — **«Prosa y token no se miden igual»**: cómo se escribe un test de pertenencia que no sea un generador de ruido
+
+**El error, medido en las dos direcciones dentro de esta misma pasada.**
+
+| versión del test | qué hizo |
+|---|---|
+| **descripción, 38 agujas, subcadena** (la 95) | **FALSOS NEGATIVOS**: `motis-project/motis` y `hove-io/navitia` son transporte y salían ❌ |
+| **slug+nombre+descripción, 50 agujas, subcadena** (mi primer arreglo) | **FALSOS POSITIVOS dominantes**, y la precisión de página pasó de `0/10` real a `5/10` reportado |
+| **todo con frontera de palabra** (mi segundo arreglo) | perdió `tilltnet/mobilityfeed`, que **es** el repositorio bueno de la pasada |
+| ✅ **SLUG por subcadena · DESCRIPCIÓN por palabra** | `0/10` correcto en la consulta de ruido, y `mobilityfeed` recuperado |
+
+**Los falsos positivos, con sus bytes, porque son lo que enseña:**
+
+- **`bus`** dentro de **`githubusercontent`**, de `usb bus` y de `%2busa%2b` (un `+usa+`
+  URL-encoded). 🔑 **Toda descripción que cite una URL cruda de GitHub pega el vocabulario de
+  transporte.**
+- **`r5`** dentro de `eyjhbgcioijiuzi1niisi**nr5**cci` — un fragmento de **JWT**.
+- **`otp`** dentro de `md5=u3omaeuvhi3ri**jotp**q8exg` — un **md5**.
+- **`transit`** dentro de **`transitions`**; **`station`** dentro de `driver station` (robótica).
+- Y **el guion de la película *Bee Movie***, pegado en una descripción, disparó **once** agujas
+  —`aviation`, `airline`, `airport`, `travel`, `train`, `tram`…— **porque el texto habla de
+  aviación de verdad.**
+
+**La regla, que es la obligación 97 de esta KB aplicada donde tocaba:**
+
+```python
+def pertenece(it):
+    slug = f"{it['full_name']} {it['name']}".lower()
+    desc = (it.get('description') or '').lower()
+    if any(a in slug for a in PERT):                 # IDENTIFICADOR -> subcadena
+        return "SLUG"                                #   (mobilityfeed, gtfsrouter)
+    if any(palabra(a, desc) for a in PERT):          # PROSA -> frontera de palabra
+        return "DESC"                                #   (debil: se AUDITA, no concluye)
+    return None
+```
+
+🔑 **Y el corolario que vale para cualquier clasificador de texto de esta flota: un vocabulario
+sobre texto libre NO separa «repositorio del dominio» de «volcado de texto que menciona el
+dominio».** El falso positivo irreducible —*Bee Movie*— **no se niega: se CLASIFICA como débil
+y se imprime para auditoría.** La identidad de un repositorio está en su **nombre**; su
+descripción la escribe cualquiera.
+
+🔴 **El mismo defecto, con otro precio, en el dominio de licencias:** el texto de la **OSL-3.0**
+contiene `MIT` dentro de `li**MIT**ation` (×5), `per**MIT**s` y `per**MIT**`. Un test
+`"MIT" in texto` publica **«MIT»** sobre una licencia de **copyleft fuerte con cláusula de
+red**. **En la sonda de ruido una subcadena cuesta ruido; en el lector de licencias cuesta
+recomendar incorporar en producto cerrado algo que obliga a liberar el SaaS entero.**
+

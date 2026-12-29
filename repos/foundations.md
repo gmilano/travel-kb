@@ -7026,3 +7026,105 @@ Python → `pyproject.toml` / `setup.py` · Rust → `Cargo.toml` · Java/Maven 
 ⇒ **Una sonda de concesión que barre 18 grafías de fichero de licencia y no mira el manifiesto está ciega a una
 clase entera de repositorios, y la ceguera APUNTA EN LA DIRECCIÓN DE «SIN LICENCIA»**, que es la lectura que más
 caro sale en un engagement.
+
+## 2026-12-28 — pasada 96: **el SEXTO locus, y éste sí es nuevo: la concesión no está en un sitio, está POR FICHERO** — `transitous` (794★) archivado «sin concesión» en realidad publica sus datos en CC0-1.0 y su código en AGPL
+
+> Esta pasada implementó por fin el locus del manifiesto —que la 75 escribió y nadie programó,
+> ver `96-D4`— y al correrlo sobre el sustrato del plano apareció **un repositorio de 794★ que
+> seguía saliendo «sin concesión» con 22 grafías × 2 ramas Y 9 manifiestos**. No era ausencia:
+> era una forma de declarar que **ninguno de los cinco locus conocidos puede representar**.
+
+### 🥇🥇🥇 `public-transport/transitous` — licenciado con la especificación REUSE
+
+| qué se probó | resultado |
+|---|---|
+| 22 grafías de fichero de licencia × 2 ramas | **nada** |
+| 9 manifiestos de ecosistema | **nada** |
+| campo `license` de la API | `None` |
+| **`REUSE.toml` en la raíz** | ✅ **200, 807 B** |
+| **`LICENSES/AGPL-3.0-or-later.txt`** | ✅ **200** |
+| **`LICENSES/GPL-3.0-or-later.txt`** · **`LICENSES/MIT.txt`** · **`LICENSES/CC0-1.0.txt`** | ✅ **200** las tres |
+| `.reuse/dep5` (la forma ANTIGUA de REUSE) | 404 — usa la moderna |
+
+**Lo que `REUSE.toml` asigna, leído entero (807 B, cinco anotaciones):**
+
+| glob de rutas | `SPDX-License-Identifier` |
+|---|---|
+| **`feeds/**.json`** | **`CC0-1.0`** |
+| **`website/data/*.json`** | **`CC0-1.0`** |
+| `ansible/roles/nginx/files/robots.txt` | `CC0-1.0` |
+| `ansible/roles/feed-proxy/files/robots.txt` | `CC0-1.0` |
+| `ansible/roles/feed-proxy/templates/feed-proxy.key` | `CC0-1.0` |
+
+**Y el código lleva su SPDX DENTRO del propio fichero.** `src/fetch.py`, líneas 2–4, literal:
+
+```
+# SPDX-FileCopyrightText: 2023 Jonah Brüchert <jbb@kaidan.im>
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later
+```
+
+🔑 **⇒ El repositorio es `AGPL-3.0-or-later` para el CÓDIGO y `CC0-1.0` para los DATOS, y lo
+declara por ruta.** Un lector que devuelva **una** familia por repositorio **no puede
+representar esto**: no es que se equivoque de familia, es que la pregunta *«¿qué licencia tiene
+este repo?»* **no tiene una respuesta única** aquí.
+
+### 🥇🥇 Y es el dato más accionable de todo el plano para un estudio
+
+**La lista curada de feeds (`feeds/**.json`) es CC0-1.0: dominio público.** Es exactamente el
+artefacto que un engagement querría —un censo de feeds de transporte mantenido por una
+comunidad activa (`pushed_at` 2026-12-29)— y **se puede tomar sin arrastrar el copyleft del
+código que lo rodea**. 🔴 **Esta KB lo tenía archivado como «sin concesión».** El coste de ese
+error no es teórico: es haber descartado un activo de dominio público por no mirar donde estaba
+escrito.
+
+### El sustrato del plano, con su concesión LEÍDA — pasada 96
+
+| repo | ★ | concesión LEÍDA (ruta, bytes) | `pushed_at` | qué aporta |
+|---|---|---|---|---|
+| [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs) | 358 | **Apache-2.0** — `main:LICENSE`, 11.357 B | 2026-12-21 | **El censo mundial.** 3.794 filas, 29 columnas, `location.country_code` de primera clase. CSV en `mdb-csv/sources.csv` (200, 1.261.170 B) |
+| [public-transport/transitous](https://github.com/public-transport/transitous) | 794 | 🥇 **AGPL-3.0-or-later (código) + CC0-1.0 (`feeds/**.json`)** — `REUSE.toml` + cabeceras SPDX | 2026-12-29 | Agregador comunitario de feeds. **Datos en dominio público** |
+| [gtfs-zone/gtfs-zone-feed-list](https://github.com/gtfs-zone/gtfs-zone-feed-list) | 1 | **AGPL-3.0** — `main:LICENSE.txt`, 34.523 B | — | Segundo censo. 🔴 La 95 midió que es la MISMA fuente re-publicada al 99,97 % |
+| [munimtechnologies/gtfs-world-expiry](https://github.com/munimtechnologies/gtfs-world-expiry) | 0 | **Apache-2.0** — `main:LICENSE`, 11.357 B | — | Censo de caducidad de feeds. Aporta `days_left` y `feed_end_date` |
+| [raman325/aiomobilitydatabase](https://github.com/raman325/aiomobilitydatabase) | 0 | **Apache-2.0** — `main:LICENSE`, 11.342 B | — | Cliente async del censo; evita reimplementar la paginación |
+| [tilltnet/mobilityfeed](https://github.com/tilltnet/mobilityfeed) | 0 | **MIT** — `main:DESCRIPTION` (manifiesto R) | 2025-06-25 | Wrapper en R del censo. **Lo encontró la sonda de ruido `#36`** |
+| [Traewelling/transitous-licenses](https://github.com/Traewelling/transitous-licenses) | 5 | **CC0-1.0** — `main:LICENSE`, 7.048 B | 2026-12-28 | Censo de licencias de feeds, dominio público |
+| [jvde-github/AIS-catcher](https://github.com/jvde-github/AIS-catcher) | 832 | **GPL-3.0** — `main:LICENSE`, 35.149 B | 2026-12-27 | Receptor AIS (marítimo). 🔴 Mi primer lector lo dio **AGPL**: ver `96-D7` |
+| [wcampbell0x2a/asterix-rs](https://github.com/wcampbell0x2a/asterix-rs) | 15 | **MIT** — `master:LICENSE-MIT`, 1.023 B | 2025-04-27 | ASTERIX (vigilancia aérea) en Rust |
+
+**Nueve filas, nueve reales, concesión leída al cuerpo en las nueve.**
+
+### Los seis locus de concesión que esta KB tiene MEDIDOS, en orden de prioridad
+
+1. **Fichero de licencia** — 22 grafías × ramas reales (`git ls-remote --symref`, no supuestas).
+2. **Manifiesto del ecosistema** — `DESCRIPTION` (R) · `package.json` (Node) ·
+   `pyproject.toml`/`setup.cfg` (Python) · `Cargo.toml` (Rust) · `pom.xml` (Maven) ·
+   `composer.json` (PHP) · `*.gemspec` (Ruby). **Acuñado en la 75, implementado en la 96.**
+3. **Insignia / campo `license` de la API** — 🔴 afirmación de tercero. **Falló 7 de 10 en esta
+   pasada, las siete hacia «desconocido»**; es ciega por construcción donde no hay fichero.
+4. **README / web** — 🔴 no vinculante. `yealexchen/flyai` sigue siendo el caso: una fuente lo
+   afirma MIT y **no hay fichero en 22 grafías × 2 ramas ni en 9 manifiestos**.
+5. **Módulo / subpaquete** — `open-mercato` de `retail`: núcleo MIT y cuatro paquetes
+   `Enterprise Module License` en el mismo árbol.
+6. 🥇 **`REUSE.toml` + `LICENSES/` + cabecera SPDX por fichero** — **NUEVO en la 96.**
+   🔑 **Y es de otra NATURALEZA que los cinco anteriores: los cinco contestan «dónde está
+   escrita la licencia del repo»; éste contesta «el repo NO TIENE UNA licencia».**
+
+🔴 **Consecuencia de método: un lector de concesión que devuelva un escalar está mal tipado.**
+Debe devolver **un mapa de ruta → licencia**, con un valor por defecto. Esta pasada **no lo
+rehace** —se declara como deuda, no como hecho— pero deja medido que hace falta.
+
+### 🔴 Límites de canal de esta pasada, sobre el sustrato
+
+- `gh api repos/{owner}/{repo}/contents/...` es **403** para repositorios ajenos a la sesión
+  (*«GitHub access to this repository is not enabled for this session»*), así que **el
+  directorio `LICENSES/` no se puede LISTAR**: se comprobó **fichero a fichero** por
+  `raw.githubusercontent.com`, que sí da 200. **Las cuatro licencias halladas son un SUELO, no
+  un inventario.**
+- `git ls-remote --symref` resolvió **`trunk`** como rama por defecto de
+  [apache/ofbiz](https://github.com/apache/ofbiz) (805★, **Apache-2.0**, `trunk:LICENSE`,
+  13.759 B). **Suponer `main`/`master` habría devuelto «no existe o es privado».**
+  ⚠️ Su `pushed_at` en el índice de búsqueda sale **2020-04-27**, lo que no cuadra con un
+  proyecto vivo de la ASF: **se publica como lo que es, una lectura del índice, y no como la
+  actividad real del proyecto.**
+
