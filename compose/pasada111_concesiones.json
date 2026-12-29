@@ -1,0 +1,297 @@
+{
+ "nombres": [
+  "LICENSE",
+  "LICENSE.md",
+  "LICENSE.txt",
+  "LICENCE",
+  "LICENCE.md",
+  "LICENCE.txt",
+  "License",
+  "License.md",
+  "License.txt",
+  "license",
+  "license.md",
+  "license.txt",
+  "COPYING",
+  "COPYING.txt",
+  "COPYRIGHT",
+  "NOTICE",
+  "LICENSE-MIT",
+  "LICENSE-APACHE",
+  "LICENSE.rst",
+  "docs/LICENSE",
+  "LICENSE.MIT",
+  "MIT-LICENSE"
+ ],
+ "ramas": [
+  "main",
+  "master"
+ ],
+ "rutas_por_repo": 44,
+ "lecturas": [
+  {
+   "slug": "uxDaniel/visa_rescheduler",
+   "ruta": null,
+   "familia": "SIN CONCESION EN 44 RUTAS",
+   "bytes": 0,
+   "titulo": "",
+   "rutas_probadas_hasta_el_hallazgo": false
+  },
+  {
+   "slug": "jeangnc/us-visa-bot",
+   "ruta": "main/LICENSE",
+   "familia": "DESCONOCIDA",
+   "bytes": 4550,
+   "titulo": "# PolyForm Noncommercial License 1.0.0",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "Trinkle23897/tuixue.online-visa",
+   "ruta": null,
+   "familia": "SIN CONCESION EN 44 RUTAS",
+   "bytes": 0,
+   "titulo": "",
+   "rutas_probadas_hasta_el_hallazgo": false
+  },
+  {
+   "slug": "AwesomeVisa/awesome-immigration",
+   "ruta": null,
+   "familia": "SIN CONCESION EN 44 RUTAS",
+   "bytes": 0,
+   "titulo": "",
+   "rutas_probadas_hasta_el_hallazgo": false
+  },
+  {
+   "slug": "byigitt/visa-checker",
+   "ruta": "main/license",
+   "familia": "MIT",
+   "bytes": 1064,
+   "titulo": "MIT License",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "vxwong/spain-visa-monitor",
+   "ruta": null,
+   "familia": "SIN CONCESION EN 44 RUTAS",
+   "bytes": 0,
+   "titulo": "",
+   "rutas_probadas_hasta_el_hallazgo": false
+  },
+  {
+   "slug": "theoomoregbee/US-visa-appointment-notifier",
+   "ruta": "main/LICENSE",
+   "familia": "MIT",
+   "bytes": 1077,
+   "titulo": "MIT License",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "fxlrnrpt/uk-global-talent-visa-guide",
+   "ruta": "main/LICENSE",
+   "familia": "MIT",
+   "bytes": 1073,
+   "titulo": "MIT License",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "bilaltosungit/schengen-visa-appointment-bot",
+   "ruta": "main/LICENSE",
+   "familia": "MIT",
+   "bytes": 1090,
+   "titulo": "MIT License",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "daydos/us-visa-appointment",
+   "ruta": "main/LICENSE",
+   "familia": "LGPL",
+   "bytes": 18092,
+   "titulo": "GNU GENERAL PUBLIC LICENSE",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "mercuriete/android-mrz-reader",
+   "ruta": "master/LICENSE",
+   "familia": "Apache-2.0",
+   "bytes": 11357,
+   "titulo": "Apache License",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "DoubangoTelecom/ultimateMRZ-SDK",
+   "ruta": "master/LICENSE",
+   "familia": "DESCONOCIDA",
+   "bytes": 177,
+   "titulo": "Copyright (C) 2011-2019 Doubango Telecom <https://www.doubango.org>",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "jllarraz/AndroidPassportReader",
+   "ruta": null,
+   "familia": "SIN CONCESION EN 44 RUTAS",
+   "bytes": 0,
+   "titulo": "",
+   "rutas_probadas_hasta_el_hallazgo": false
+  },
+  {
+   "slug": "alsenet-labs/mrz-scanner",
+   "ruta": "master/LICENSE",
+   "familia": "AGPL-3.0",
+   "bytes": 34520,
+   "titulo": "GNU AFFERO GENERAL PUBLIC LICENSE",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "ZsBT/mrz-java",
+   "ruta": null,
+   "familia": "SIN CONCESION EN 44 RUTAS",
+   "bytes": 0,
+   "titulo": "",
+   "rutas_probadas_hasta_el_hallazgo": false
+  },
+  {
+   "slug": "olexale/flutter_mrz_scanner",
+   "ruta": "master/LICENSE",
+   "familia": "MIT",
+   "bytes": 1098,
+   "titulo": "MIT License",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "image-js/mrz-detection",
+   "ruta": "master/LICENSE",
+   "familia": "MIT",
+   "bytes": 1065,
+   "titulo": "MIT License",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "life-in-the-air/MRZParser",
+   "ruta": "master/LICENSE",
+   "familia": "MIT",
+   "bytes": 1071,
+   "titulo": "MIT License",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "yushulx/cmake-cpp-barcode-qrcode-mrz",
+   "ruta": "main/LICENSE",
+   "familia": "MIT",
+   "bytes": 1081,
+   "titulo": "MIT License",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "life-in-the-air/MRZScanner",
+   "ruta": "main/LICENSE",
+   "familia": "MIT",
+   "bytes": 1071,
+   "titulo": "MIT License",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "Mattijah/QKMRZScanner",
+   "ruta": "master/LICENSE",
+   "familia": "MIT",
+   "bytes": 1089,
+   "titulo": "MIT License",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "mat2718/vision-camera-mrz-scanner",
+   "ruta": "main/LICENSE",
+   "familia": "MIT",
+   "bytes": 1069,
+   "titulo": "MIT License",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "newtondev/mrz-parser",
+   "ruta": "master/LICENSE",
+   "familia": "MIT",
+   "bytes": 1079,
+   "titulo": "The MIT License (MIT)",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "Shreeshrii/tessdata_ocrb",
+   "ruta": "master/LICENSE",
+   "familia": "Apache-2.0",
+   "bytes": 10173,
+   "titulo": "Apache License",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "uwolfer/mrz-scanner",
+   "ruta": "master/LICENSE.md",
+   "familia": "AGPL-3.0",
+   "bytes": 32451,
+   "titulo": "GNU GENERAL PUBLIC LICENSE",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "deft/mrz-parser",
+   "ruta": null,
+   "familia": "SIN CONCESION EN 44 RUTAS",
+   "bytes": 0,
+   "titulo": "",
+   "rutas_probadas_hasta_el_hallazgo": false
+  },
+  {
+   "slug": "foxanna/mrz_parser",
+   "ruta": "master/LICENSE",
+   "familia": "MIT",
+   "bytes": 1076,
+   "titulo": "MIT License",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "rakibdevs/mrz-parser",
+   "ruta": "main/LICENSE.md",
+   "familia": "MIT",
+   "bytes": 1093,
+   "titulo": "The MIT License (MIT)",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "4Lexsss/mrz-parser-js",
+   "ruta": "main/LICENSE",
+   "familia": "MIT",
+   "bytes": 1069,
+   "titulo": "MIT License",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "snifter/MRZCode.NET",
+   "ruta": "master/LICENSE",
+   "familia": "MIT",
+   "bytes": 1073,
+   "titulo": "MIT License",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "Mattijah/QKMRZParser",
+   "ruta": "master/LICENSE",
+   "familia": "MIT",
+   "bytes": 1089,
+   "titulo": "MIT License",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "aitooling9/mrz-ocr-cleanup-tool",
+   "ruta": "main/LICENSE",
+   "familia": "MIT",
+   "bytes": 1069,
+   "titulo": "MIT License",
+   "rutas_probadas_hasta_el_hallazgo": true
+  },
+  {
+   "slug": "bacen/pix-api",
+   "ruta": null,
+   "familia": "SIN CONCESION EN 44 RUTAS",
+   "bytes": 0,
+   "titulo": "",
+   "rutas_probadas_hasta_el_hallazgo": false
+  }
+ ]
+}

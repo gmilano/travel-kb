@@ -1,0 +1,260 @@
+{
+ "shallow": "false",
+ "commits_alcanzables": 165,
+ "patron_estrecho": {
+  "111": [
+   "e9335fded",
+   "2026-12-29",
+   "sello: sobre de predicciones de la pasada 111"
+  ]
+ },
+ "patron_ensanchado": {
+  "111": [
+   "e9335fded",
+   "2026-12-29",
+   "sello: sobre de predicciones de la pasada 111"
+  ],
+  "110": [
+   "69e7ac864",
+   "2026-12-29",
+   "sello: sobre de predicciones de la pasada 110 (travel) -- estrena la obligacion 137 (la tasa base de LA OTRA direccion del error, sobre denominador puntuable >= 10), sellado antes de la primera busqueda, de la API, de ls-remote y del primer byte de raw"
+  ],
+  "109": [
+   "dd73ef6f6",
+   "2026-12-29",
+   "sello: sobre de predicciones pasada 109 (travel) -- obligacion 136 estrenada (toda cota de FILA con su TASA BASE al lado) y la contaminacion del lote de control DECLARADA antes de medir, no despues; sellado ANTES de la primera consulta, de la API y del primer byte de raw"
+  ],
+  "108": [
+   "e1a28bdd9",
+   "2026-12-29",
+   "sello: sobre de predicciones pasada 108 (travel) -- obligacion 135 estrenada (el conjunto de prueba heredado de la nominacion 1 NO EXISTE: sus etiquetas las escribio pertenece() mismo), sellado ANTES de la primera consulta, de la API y del primer byte de raw"
+  ],
+  "107": [
+   "0b01557b6",
+   "2026-12-29",
+   "sello: sobre de predicciones pasada 107 (travel) -- nueve mitades bajo la obligacion 133 (cota como FRACCION del denominador conocido), sellado ANTES de la primera consulta, de la API y del primer byte de raw"
+  ],
+  "106": [
+   "b8837d5c0",
+   "2026-12-29",
+   "seal: sobre de predicciones pasada 106 (travel) + obligacion 130 ejecutada"
+  ],
+  "105": [
+   "cf5dbd0d1",
+   "2026-12-29",
+   "sello: sobre de predicciones de la pasada 105 (travel) -- 14 mitades, sellado antes de la primera busqueda"
+  ],
+  "104": [
+   "1c91dc059",
+   "2026-12-29",
+   "sello: sobre de predicciones pasada 104 (travel) -- doce mitades, SEIS con la cota atada a una cifra que la 103 publico; sellado ANTES de la primera consulta, de la API y del primer byte de raw"
+  ],
+  "103": [
+   "c13e8dbe1",
+   "2026-12-29",
+   "seal: sobre de predicciones pasada 103 (travel) -- sellado ANTES de la primera consulta, y ANTES de abrir el conjunto de prueba local"
+  ],
+  "102": [
+   "edee562d7",
+   "2026-12-29",
+   "sello: sobre de predicciones de la pasada 102 (travel) -- sellado ANTES de la primera consulta"
+  ],
+  "101": [
+   "7979f10b0",
+   "2026-12-29",
+   "sello: sobre de predicciones pasada 101 (travel) -- 7 mitades, selladas antes de la primera consulta"
+  ],
+  "100": [
+   "c393d21b8",
+   "2026-12-29",
+   "sello: pasada 100 (travel) -- el rstrip() sobre las 30 huellas (no 26) y la version de las 95 celdas de familia desnuda; sellado ANTES de la primera busqueda, de la API y del primer byte de raw"
+  ],
+  "99": [
+   "539671366",
+   "2026-12-29",
+   "sello: pasada 99 (travel) -- re-comprobar las huellas publicadas y cerrar la brecha de Patron 130; sellado ANTES de la primera busqueda, de la API y del primer byte de raw"
+  ],
+  "98": [
+   "d357eb67f",
+   "2026-12-29",
+   "sello: pasada 98 (travel) -- normalizar antes de comparar y recontar 97-M5; sellado ANTES de la primera busqueda, de la API y del primer byte de raw"
+  ],
+  "97": [
+   "8e650bec7",
+   "2026-12-29",
+   "sello: pasada 97 -- el sobre y la sonda de procedencia, ANTES del primer byte de red"
+  ],
+  "95": [
+   "01f089628",
+   "2026-12-28",
+   "seal: pasada 95 (travel) -- sobre de predicciones de G94-6 (adopcion real de licenses.txt en los feeds GTFS)"
+  ],
+  "94": [
+   "6e2cf4c3a",
+   "2026-12-28",
+   "sello: sobre de predicciones de la pasada 94 (travel) -- QUE PERMITEN las 211 licencias propietarias del mundo; sellado ANTES de la primera busqueda, de la primera llamada a la API y del primer clon del artefacto MEDIDO"
+  ],
+  "93": [
+   "72ab36d91",
+   "2026-12-28",
+   "sello: sobre de predicciones de la pasada 93 (travel), sellado ANTES de la primera busqueda, de la API y del clon de los artefactos medidos"
+  ],
+  "92": [
+   "7303d8741",
+   "2026-12-28",
+   "sello: sobre de predicciones de la pasada 92 (travel) -- ¿ESTA MEJORANDO? la tercera concesion medida en el TIEMPO; sellado ANTES de la primera busqueda, de la primera llamada a la API y del PRIMER CLON"
+  ],
+  "91": [
+   "3bbcd0ad3",
+   "2026-12-28",
+   "sello: sobre de predicciones de la pasada 91 (travel) -- la TERCERA CONCESION: que licencia llevan los DATOS de un Punto de Acceso Nacional; sellado ANTES de la primera busqueda y de la primera llamada a la API"
+  ],
+  "90": [
+   "2b607cc13",
+   "2026-12-28",
+   "sello: sobre de predicciones de la pasada 90 (travel) -- se puede FABRICAR la direccion? la interfaz que mira a dos sitios a la vez"
+  ],
+  "89": [
+   "d3941c867",
+   "2026-12-28",
+   "sello: sobre de predicciones de la pasada 89 (travel) -- la especificacion VOLUNTARIA contra la obligatoria: sellado ANTES de la primera busqueda y de la primera llamada a la API"
+  ],
+  "88": [
+   "a41e9ad65",
+   "2026-12-28",
+   "sello: sobre de predicciones de la pasada 88 (travel) -- el flujo NUEVO contra la antiguedad: sellado ANTES de la primera busqueda y de la primera llamada a la API"
+  ],
+  "87": [
+   "ab8419f87",
+   "2026-12-28",
+   "sello: sobre de predicciones de la pasada 87 (travel) -- separar el ENDPOINT de la POBLACION"
+  ],
+  "86": [
+   "fdafb1adf",
+   "2026-12-28",
+   "sello: sobre de predicciones de la pasada 86 (travel) + sonda de virginidad"
+  ],
+  "85": [
+   "ffda061c9",
+   "2026-12-28",
+   "sello: sobre de predicciones de la pasada 85 (el peldano de 10^3) + sonda de virginidad"
+  ],
+  "84": [
+   "74814dedc",
+   "2026-12-28",
+   "sello: sobre de predicciones de la pasada 84 (la zona intermedia del umbral) + sonda de virginidad + auditoria de la serie de ruido"
+  ],
+  "83": [
+   "4696fa11a",
+   "2026-12-24",
+   "sello: sobre de predicciones de la pasada 83 (el cero de APAC) + sonda de virginidad"
+  ],
+  "82": [
+   "eedbbe7b8",
+   "2026-12-23",
+   "sello: sobre de predicciones pasada 82 (el intermediario) — sellado antes de la primera busqueda; la nominacion NO ES VIRGEN y se mide antes de gastar una sola busqueda"
+  ],
+  "81": [
+   "6b2ea0855",
+   "2026-12-23",
+   "sello: sobre de predicciones pasada 81 (travel) — la celda que falta: poblacion obligada grande y alta cerrada"
+  ],
+  "77": [
+   "835be9c41",
+   "2026-12-18",
+   "sello: sobre de predicciones pasada 77 (travel) — contrafactico de cifrado, sellado ANTES de la primera busqueda web y de la primera llamada a la API de GitHub"
+  ]
+ },
+ "sobres_en_arbol": [
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111
+ ],
+ "verificacion_103_106": {
+  "103": {
+   "commit_de_sello": "c13e8dbe1",
+   "mensaje": "seal: sobre de predicciones pasada 103 (travel) -- sellado ANTES de la primera consulta, y ANTES de abrir el conjunto de prueba local",
+   "fichero_en_arbol": true,
+   "commit_que_introdujo_el_fichero": [
+    "c13e8dbe18fae983ad90b5d08eac21d1d2723b0b",
+    "2026-12-29",
+    "seal: sobre de predicciones pasada 103 (travel) -- sellado ANTES de la primera consulta, y ANTES de abrir el conjunto de prueba local"
+   ]
+  },
+  "106": {
+   "commit_de_sello": "b8837d5c0",
+   "mensaje": "seal: sobre de predicciones pasada 106 (travel) + obligacion 130 ejecutada",
+   "fichero_en_arbol": true,
+   "commit_que_introdujo_el_fichero": [
+    "b8837d5c0b74071936ee9b598eb3441a02334e37",
+    "2026-12-29",
+    "seal: sobre de predicciones pasada 106 (travel) + obligacion 130 ejecutada"
+   ]
+  }
+ },
+ "111-P5a": {
+  "veredicto": "ACIERTO"
+ },
+ "111-P5b": {
+  "hallados": 31,
+  "bar": 9,
+  "veredicto": "ACIERTO"
+ }
+}

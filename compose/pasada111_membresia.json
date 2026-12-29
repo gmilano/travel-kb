@@ -1,0 +1,78 @@
+{
+ "slugs_rederivados": 1831,
+ "membresia": [
+  {
+   "slug": "zero-to-mastery/travel-guide",
+   "nuevo": false,
+   "aparece_en": [
+    "agents/top.md",
+    "agents/trending.md",
+    "intel/trends.md",
+    "repos/foundations.md",
+    "repos/trending.md",
+    "verticals/solutions.md"
+   ]
+  },
+  {
+   "slug": "alibaba-flyai/flyai-skill",
+   "nuevo": false,
+   "aparece_en": [
+    "agents/top.md",
+    "agents/trending.md",
+    "compose/patterns.md",
+    "intel/market.md",
+    "intel/trends.md",
+    "repos/foundations.md",
+    "repos/trending.md",
+    "verticals/solutions.md"
+   ]
+  },
+  {
+   "slug": "michaelpersonal/trip-optimizer",
+   "nuevo": false,
+   "aparece_en": [
+    "agents/top.md",
+    "agents/trending.md",
+    "intel/market.md",
+    "intel/trends.md",
+    "repos/foundations.md",
+    "repos/trending.md"
+   ]
+  },
+  {
+   "slug": "Trunks820/Yuntu",
+   "nuevo": false,
+   "aparece_en": [
+    "agents/top.md",
+    "agents/trending.md",
+    "intel/market.md",
+    "intel/trends.md"
+   ]
+  },
+  {
+   "slug": "RajveerSingh-24/ai_travel_agent",
+   "nuevo": false,
+   "aparece_en": [
+    "agents/top.md",
+    "agents/trending.md",
+    "intel/trends.md"
+   ]
+  },
+  {
+   "slug": "Significant-Gravitas/AutoGPT",
+   "nuevo": false,
+   "aparece_en": [
+    "agents/top.md"
+   ]
+  },
+  {
+   "slug": "browser-use/browser-use",
+   "nuevo": false,
+   "aparece_en": [
+    "agents/top.md",
+    "compose/patterns.md"
+   ]
+  }
+ ],
+ "nuevos": []
+}

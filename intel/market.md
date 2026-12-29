@@ -560,6 +560,37 @@ que conozcan. **No es un precio de software; es la medida del dolor que el softw
 ## Opportunities by region
 
 ### North America
+#### Añadido pasada 111 (2026-12-29) — el estrato de código que SÍ es norteamericano, y es el documento de frontera
+
+🥇 **Lo que esta pasada añade y es nuevo para la ficha de NA:** la 110 cerró diciendo que *«el código del
+vertical es europeo»* (seis normas europeas, ninguna americana). **Esta pasada encuentra el estrato que
+contradice parcialmente esa lectura, y no es de transporte: es de DOCUMENTO.** La **ICAO 9303 / MRZ** es norma
+de la OACI —organismo con sede en **Montreal**— y alrededor de ella hay **27 repositorios de dominio, 22
+nuevos para esta KB, 14 de ellos MIT o Apache-2.0** (`repos/foundations.md`, pasada 111).
+📌 **Matiz honesto:** los repositorios en sí son de autoría dispersa (Polonia, Brasil, España, India); **lo
+norteamericano es la NORMA, no el código.** Se escribe así y no «NA tiene inventario».
+
+**Adopción medida este trimestre, con su encuestador pegado (⚠️ obligación de la 110):**
+- **~25 %** de viajeros declara usar gen-AI para planificar, y su uso **se triplicó de 2023 a 2025**
+  (Deloitte, *2026 travel industry outlook*) — ⚠️ encuesta de consultora.
+- 🔴 **El cierre sigue siendo el suelo: < 1–2 % del volumen** en los mayores actores (Skift), **y Skift dice
+  expresamente que no se ha publicado un porcentaje fiable**, así que toda cifra superior que circule es
+  estimación. **Es el único dato de VOLUMEN y lleva cuatro pasadas sin moverse.**
+- ⚠️ **Proyección, no medida:** en The Phocuswright Conference 2026 se afirmó que los agentes podrían reservar
+  **15–50 % de los billetes de avión en dos años**. **Se registra como proyección de parte y no se promedia.**
+- **Google pasó la reserva hotelera agentic a prueba en vivo en EE.UU. en agosto de 2026.**
+
+**Regulación:** el movimiento federal es hacia **un marco único**: la Casa Blanca publicó en **marzo de 2026**
+recomendaciones legislativas para un marco nacional de AI, cuyo efecto esperado es **facilitar el despliegue**
+al sustituir el mosaico estatal. 🔴 **Hueco declarado:** no se halló regulación de AI *específica de viaje* en
+EE.UU. o Canadá; lo que sí aparece es **presión sobre la fijación de precios** (altexsoft), que es la palanca
+regulatoria real sobre un agente que cotiza.
+
+📌 **Consecuencia para AI Studios en NA:** el encargo entra por **documento y frontera** —hay base permisiva
+leída y verificada— y por la **auditoría de la decisión de precio**. 🔴 **El agente de trámite de visado más
+capaz del inventario (`jeangnc/us-visa-bot`, 295★) es PolyForm NONCOMMERCIAL: inservible para un encargo de
+pago, y conviene saberlo antes de la semana 3.**
+
 
 #### Añadido pasada 110 (2026-12-29) — undécima saturación del canal de código, y la cifra de adopción más alta que esta KB ha registrado en cualquier región
 
@@ -4249,6 +4280,41 @@ decimonovena pasada consecutiva**):
   proveedor de viaje**, y esta KB puede nombrar 14 piezas de esa capa por primera vez.
 
 ### EMEA
+#### Añadido pasada 111 (2026-12-29) — la cifra europea más sólida del año, y el estrato de visado Schengen
+
+🥇 **La ficha de EMEA es la que mejor evidencia tiene, y esta pasada la refuerza con denominador:** el
+*Ticket to Travel Report 2026* de **Marriott Bonvoy** cubre **más de 22.000 adultos en 11 mercados** y mide
+**> 50 % de viajeros EMEA que ya han usado AI para planificar o investigar un viaje**, con **> 70 % entre los
+18–24** usándola *«todo el tiempo»* y **29 % entre los 55–64, frente a 18 % en 2024** — ⚠️ cifra de parte
+(cadena hotelera), **pero es la única de las cuatro regiones con tamaño de muestra y serie temporal
+publicados**, y eso se dice.
+
+🔴 **Y el contraste que importa para un estudio:** frente a ese > 50 % de demanda, **sólo el 2 % de los
+directivos de viaje dice que la AI agentic esté en uso generalizado**, y los hoteleros nombran como barreras
+**privacidad y seguridad del dato (46 %), coste (42 %) e integración con sistemas heredados (40 %)**.
+🔑 **La barrera declarada número uno de EMEA no es el modelo: es el dato y el sistema heredado — que es
+exactamente lo que un estudio de integración vende.**
+
+**Inventario de código nuevo de esta pasada, y es europeo otra vez:** el estrato de **trámite de visado
+Schengen** ([`byigitt/visa-checker`](https://github.com/byigitt/visa-checker) MIT 408★,
+[`bilaltosungit/schengen-visa-appointment-bot`](https://github.com/bilaltosungit/schengen-visa-appointment-bot)
+MIT 218★, [`vxwong/spain-visa-monitor`](https://github.com/vxwong/spain-visa-monitor) 140★ **sin concesión**)
+y el **OCR-B de Tesseract para MRZ** ([`Shreeshrii/tessdata_ocrb`](https://github.com/Shreeshrii/tessdata_ocrb),
+Apache-2.0). **Séptima norma de raíz europea o aplicada a Europa en el inventario de esta KB.**
+
+**Financiación:** las startups europeas de AI de viaje levantaron **158 M$ en los tres primeros trimestres de
+2026**, *«más del 20 % de la financiación de riesgo europea revelada del año»* (Skift) — ⚠️ **cifra de prensa
+sectorial sin fuente primaria enlazada; se marca y no se construye nada encima.**
+
+**Regulación:** el **EU AI Act** sigue siendo la restricción central y entra en plena aplicación.
+🔴 **Octava pasada consecutiva con `*.europa.eu` INALCANZABLE desde este entorno de ingesta** (`travel-europe.europa.eu`,
+`home-affairs.ec.europa.eu`): **el calendario del AI Act no se verifica contra fuente primaria y se declara**
+(obligación 82). **Es bloqueo de ENTORNO, no ausencia de norma, y no debe leerse como lo segundo.**
+
+📌 **Consecuencia para AI Studios en EMEA:** se empieza por el **protocolo y el dato heredado**, hay inventario
+permisivo leído, y el riesgo es de **licencia** — en este estrato, **AGPL-3.0 en `alsenet-labs/mrz-scanner`**
+y **GPL-3.0 en `uwolfer/mrz-scanner`**, dos lectores de MRZ que **contaminarían un SaaS entero**.
+
 
 #### Añadido pasada 110 (2026-12-29) — 🥇🥇🥇 el inventario de código nuevo de esta pasada es EUROPEO, y por primera vez la ficha regional de EMEA tiene repositorios dentro
 
@@ -8835,6 +8901,38 @@ búsqueda de CÓDIGO dieron 0; una consulta de DATO dio inventario de EMEA a la 
   despliega el **G3 RMS de IDeaS** en su cartera global.
 
 ### APAC
+#### Añadido pasada 111 (2026-12-29) — la discrepancia de 25 puntos se mantiene, y la oferta sigue por delante de la demanda
+
+🥇 **Lo que esta pasada confirma y no inventa:** APAC es la **única región donde el despliegue de la OFERTA va
+por delante de la adopción declarada de la demanda**. **79 % de las empresas de viaje de la región ya usa AI y
+97 % planea hacerlo** (Expedia, *Future of APAC Travel 2026*) — ⚠️ cifra de parte — contra **64 % de viajeros
+que la usan al planificar** (Booking.com) y **~63 % de asiáticos que la usarían en su próximo viaje**
+(Agoda, vía Web in Travel).
+
+🔴 **Y la discrepancia que la 110 abrió sigue abierta, con una tercera medida que no la cierra:** sobre la
+MISMA región conviven **64 %** (Booking.com), **39 %** (Phocuswright) y **~63 %** (Agoda). **Tres
+encuestadores, 25 puntos de rango.** 🔑 **La lectura correcta no es promediarlas: es que «usar AI» no significa
+lo mismo en los tres cuestionarios, y una cifra de adopción sin su definición no es un dato.**
+
+**Actores:** las **OTA chinas** exportan su modelo *mobile-first* —primero dentro de APAC, luego
+selectivamente fuera (Phocuswright)—; **Trip.com / TripGenie** declara **~400 % interanual** de pedidos
+asistidos (📌 derivada de un volumen propietario: es una tasa, no un nivel); y **Fliggy publicó `flyai`, una
+*skill* de viaje que deja a un desarrollador incrustar la reserva dentro de un agente** —
+[`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill), **MIT, 1.322★, concesión leída del
+fichero**. 🔑 **Es la pieza de APAC más reutilizable del inventario: una OTA grande publicando el enchufe
+agentic bajo licencia permisiva.**
+📌 **Superapps**: plataformas de uso diario (mensajería, comida, e-commerce) que entran en viaje apalancando
+frecuencia — es el canal de distribución propio de la región.
+
+**Regulación:** el hecho regulatorio duro del año sigue siendo la multa de **763 M$ a Trip.com Group** por el
+regulador chino de mercado por infracción antimonopolio (julio de 2026) — **no es regulación de AI, es
+regulación de PLATAFORMA, y para un estudio pesa más.**
+🔴 **Hueco declarado, TERCERA pasada consecutiva:** no se halló regulación de AI *específica de viaje* por país
+(China, Japón, Singapur, India, Australia). **Buscado y no hallado ≠ inexistente**, y se dice.
+
+📌 **Consecuencia para AI Studios en APAC:** se empieza por **distribución y régimen de visado**, no por
+gobernanza de modelo; el comprador con presupuesto es la **oferta** (79 %), no el viajero.
+
 
 #### Añadido pasada 110 (2026-12-29) — 🥇🥇 dos encuestas de la misma región se contradicen por 25 puntos, y eso es más informativo que cualquiera de las dos
 
@@ -12948,6 +13046,49 @@ un correo al autor y no con ingeniería.**
   declarado, no ausencia** (obligación 82), **y medido en inglés y en chino** (obligación 127).
 
 ### LATAM
+#### Añadido pasada 111 (2026-12-29) — el rail de pago aparece en el inventario de código, y el hueco regulatorio cumple TRES pasadas
+
+🥇 **Lo que esta pasada añade a la ficha de LATAM, y NO es lo que yo esperaba escribir:** la aguja `pix`
+devolvió **[`bacen/pix-api`](https://github.com/bacen/pix-api) (3.034★)**, la API del **Arranjo de Pagamentos
+Instantâneos** del **Banco Central do Brasil**. 📌 **Se clasifica como ADYACENTE y no como positivo de viaje**
+—es un rail de pago, no una pieza de viaje—, y es exactamente la capa que esta KB venía nombrando como el punto
+de rotura del embudo LATAM. 🔴 **Pero leída su concesión en 22 nombres × 2 ramas: NO CONCEDE NADA.** El
+repositorio del banco central brasileño publica la especificación del rail **sin licencia alguna**.
+🔑 **Y eso no debilita la tesis de la región: la refuerza y la extiende.** Lo que esta KB venía diciendo del
+emisor público de TURISMO (`Peru.travel`, app de Chile: despliegan y no conceden) **vale igual para el emisor
+público del PAGO**. ⇒ `Patrón 173`: **el organismo que publica la norma no es el que concede el código.**
+Tercera industria y segundo tipo de organismo en que aparece la misma firma.
+
+**Adopción, con el encuestador pegado y el indicador más blando marcado como tal:**
+- **89 % de familiaridad declarada con AI**, la más alta del mundo — ⚠️ **encuesta patrocinada por
+  Booking.com**, y *«familiaridad»* es el indicador más blando de los cuatro que esta KB sigue.
+- **Mercado de AI en turismo de LATAM: ~93,7 M$ (2024) → ~372,6 M$ (2029), 25,9 % CAGR**
+  (MarketsandMarkets) — ⚠️ **estimación de proveedor de informes; se cita con la fuente pegada y no se usa
+  como base de ningún cálculo.**
+- 🔴 **El cierre real: < 1–2 % del volumen, igual que NA** (Skift). **Es el mismo suelo en las dos regiones de
+  América, cuarta pasada consecutiva.**
+- 📌 **Phocuswire, sobre el récord de reservas brutas de 2025: aproximadamente la mitad vino del tipo de
+  cambio, no de más viajeros.** **Es la advertencia metodológica más útil de la región y se repite.**
+
+**Emisor público y actores:** **MINCETUR y PROMPERÚ** integraron un asistente de viaje con AI **dentro de la
+plataforma oficial `Peru.travel`**; **Chile** mantiene su app nacional con asistencia AI y geolocalización
+(🔴 **fuentes en conflicto sobre la fecha, declarado desde la 110 y sin resolver**); **Rappi** empuja viaje con
+foco en fidelidad y personalización; **Civitatis** publicó sobre AI y confianza.
+🔑 **El emisor público LATAM despliega AI y NO CONCEDE CÓDIGO: ni `Peru.travel` ni la app chilena publican
+repositorio.** Es la asimetría estructural de la región y lleva varias pasadas igual.
+
+**Regulación:** 🔴 **buscada por TERCERA pasada consecutiva y NO HALLADA**: no hay regulación de AI específica
+de viaje en LATAM en las fuentes alcanzables. **Y el bloqueo es en parte de entorno:** `camara.leg.br` y
+`senado.leg.br` **siguen inalcanzables**, así que el estado del proyecto de ley brasileño de AI **no se
+verifica contra fuente primaria**. **Hueco informado, no ausencia afirmada** (obligación 82).
+📌 **Dato de riesgo, sí verificado como preocupación declarada:** LATAM está entre las regiones con mayor
+inquietud por **fraude en el pago en línea** — y ahí es donde `pix` y la fila de arriba se tocan.
+
+📌 **Consecuencia para AI Studios en LATAM:** se empieza por el **emisor público** —y ahora se sabe que
+**tampoco el del pago concede código**— y por el **fraude en el pago**. 🔴 **Para el rail `pix` no hay base
+reutilizable: hay especificación sin licencia.** Un encargo que necesite tocar Pix parte de la norma, no de un
+repositorio, y conviene presupuestarlo así.
+
 
 #### Añadido pasada 110 (2026-12-29) — la ficha más estable de las cuatro, y el hueco regulatorio cumple DOS pasadas sin cerrarse
 
@@ -23860,3 +24001,96 @@ cerrado y no se re-nomina.**
 y por tanto CADUCA en el commit de contenido de la propia 110.** Los valores de arriba se midieron en el árbol
 de trabajo justo tras la inserción regional; **si la 110 escribe algo más en `intel/market.md` después de este
 punto, el puntero que vale es el que la 111 MIDA, no éste.** ⇒ `Patrón 174`.
+## Market size — addendum de la pasada 111: lo que cuesta un indicador SIN SU DEFINICIÓN, con número
+
+| Región | Cifra de adopción | Encuestador | Qué mide exactamente | Advertencia |
+|---|---|---|---|---|
+| **APAC** | **79 %** de empresas | Expedia | **despliegue de la OFERTA** | ⚠️ cifra de parte |
+| APAC | **64 %** de viajeros | Booking.com | «usa AI al planificar o durante el viaje» | ⚠️ cifra de parte |
+| APAC | **~63 %** de asiáticos | Agoda | «probable que la use en su PRÓXIMO viaje» | ⚠️ **intención, no uso** |
+| APAC | **39 %** | Phocuswright | «usa AI para planificar» | 🔴 **25 puntos por debajo de Booking.com** |
+| **EMEA** | **> 50 %** de 22.000 adultos | Marriott Bonvoy | «ha usado AI para planificar o investigar» | ⚠️ parte, **pero con muestra y serie** |
+| **NA** | **~25 %** | Deloitte | «usa gen-AI para planificar» | ⚠️ consultora; **×3 desde 2023** |
+| **NA** | **91 %** de 11.000 | Klook | «usar para planificar» | ⚠️ parte, y el más alto de todos |
+| **LATAM** | **89 %** | patrocinado por Booking.com | **«familiaridad»** | 🔴 **el indicador más blando de los cinco** |
+| 🔴 **NA y LATAM** | **< 1–2 % del volumen** | Skift | **CIERRE real** | **el único dato de VOLUMEN, y es el suelo** |
+
+🥇 **La lectura que esta pasada añade, y es metodológica:** las nueve cifras de arriba miden **cinco cosas
+distintas** —despliegue de oferta, uso declarado, *intención* de uso, familiaridad y volumen cerrado— y **se
+citan habitualmente como si midieran una sola.** 🔑 **La discrepancia de 25 puntos dentro de APAC no es ruido
+muestral: es que «usar AI» no está definido igual en los dos cuestionarios.** ⚠️ **Desde esta pasada, toda
+cifra de adopción de esta KB se cita con encuestador Y con la definición de lo que mide; si la definición no
+consta, se escribe «definición no publicada» en vez de la cifra a secas.**
+
+📌 **Y la única comparación que sí es legítima:** **oferta 79 % (APAC) frente a cierre < 2 % (NA/LATAM)** —
+porque mide dos cosas distintas en dos sitios distintos y **ésa es precisamente la brecha**: la industria está
+desplegando y el viajero no está cerrando.
+
+## Huecos declarados de la pasada 111, en su sitio
+
+1. 🔴 **Las 4 consultas regionales: 0 repositorios, 12.ª pasada consecutiva.** Las 4 globales: **0
+   repositorios NUEVOS, 5.ª consecutiva** — los 7 candidatos que devolvieron **existen todos** y **los 7 ya
+   estaban en esta KB** (`pasada111_membresia.json`). **Los 32 repositorios nuevos de esta pasada NO salieron
+   de las ocho consultas obligadas: salieron de dos agujas de sigla (`mrz`, `visa`).**
+2. 🔴 **Regulación de AI específica de viaje en LATAM: buscada TRES pasadas, no hallada.** Agravado por
+   `camara.leg.br` y `senado.leg.br` inalcanzables. **Hueco informado, no ausencia afirmada.**
+3. 🔴 **Regulación de AI específica de viaje en APAC por país** (China, Japón, Singapur, India, Australia):
+   **tercera pasada, no hallada.** Lo que sí hay es regulación de **plataforma** (multa antimonopolio a
+   Trip.com).
+4. 🔴 **Regulación de AI específica de viaje en NA: no hallada.** Lo que hay es un **marco federal propuesto**
+   (marzo de 2026) y presión sobre **fijación de precios**.
+5. 🔴 **`*.europa.eu` inalcanzable, OCTAVA pasada.** El calendario del EU AI Act **no se verifica contra
+   fuente primaria** y se dice.
+6. 🔴 **La fecha de la app nacional de Chile: fuentes en conflicto, segunda pasada sin resolver.**
+7. ⚠️ **Los 158 M$ de financiación europea** y el **mercado LATAM de 93,7 → 372,6 M$** son cifras de prensa
+   sectorial y de proveedor de informes: **marcadas, y nada construido encima.**
+
+## Pasada 111 (2026-12-29) — lectura entre regiones: la NORMA es de un sitio y el CÓDIGO de otro
+
+🥇 **Lo que esta pasada permite decir por primera vez, y matiza la conclusión de la 110:** la 110 cerró con
+*«el código del vertical es europeo»*. Con el estrato de documento en la mano, la frase correcta es más fina:
+**la NORMA tiene domicilio y el CÓDIGO no.** La **ICAO 9303** es de un organismo con sede en **Montreal** y
+los 22 repositorios que la implementan son de **Polonia, Brasil, España, India y Suiza**; las seis normas de
+transporte son **europeas** y su código también. 🔑 **Para un estudio, la pregunta útil no es «de qué región es
+el repositorio» sino «de qué organismo es la norma y bajo qué licencia la implementa quien la implementa».**
+
+📌 **Y el suelo, que sigue siendo lo más sólido de las cuatro fichas:** **el cierre de la reserva no está
+resuelto en NINGUNA región** — **< 1–2 % en NA y LATAM** (cuarta pasada con la misma cifra), y en APAC sólo una
+**derivada propietaria** (~400 % interanual de pedidos asistidos, que es una tasa y no un nivel). **Cinco
+pasadas midiendo adopción declarada entre el 25 % y el 91 %, y el único número de VOLUMEN sigue siendo < 2 %.**
+
+📌 **Consecuencia por región, y es distinta en las cuatro:**
+- **North America** — entra por **documento y frontera** (norma de la OACI, base permisiva leída) y por la
+  **auditoría de la decisión de precio**. 🔴 El agente de visado más capaz es **NO COMERCIAL**.
+- **EMEA** — entra por el **dato y el sistema heredado**, que es la barrera que los propios hoteleros declaran
+  (46 % / 42 % / 40 %). El riesgo es de **licencia**: AGPL-3.0 y GPL-3.0 en dos lectores de MRZ.
+- **APAC** — entra por **distribución**; el comprador es la **oferta** (79 %) y hay una pieza permisiva
+  publicada por una OTA grande (`alibaba-flyai/flyai-skill`, MIT).
+- **LATAM** — entra por el **emisor público** (que despliega y **no concede código**) y por el **fraude en el
+  pago**, donde `bacen/pix-api` (3.034★) es la primera pieza de rail leída y verificada.
+
+### 🔧 Higiene de esta pasada
+
+✅ **Las cinco fronteras re-medidas con `re.match` sobre el fichero RELEÍDO tras escribir** (`103-D10`), nunca
+sumando líneas. ✅ **Vocabulario de región CERRADO** en el frontmatter de los ocho ficheros. ✅ **Una sola
+sección `## Opportunities by region` con cuatro `###`, sin `### Global` y sin sección sólo-LATAM** — aseverado
+con `assert` dentro del insertador, no comprobado a ojo. ✅ **Cada cifra de adopción lleva encuestador Y
+definición**, estrenado en esta pasada. ✅ **Las cifras de parte van marcadas como tales: 8 de las 9 de la
+tabla de arriba lo son, y esa proporción se dice en vez de disimularse.**
+
+## Regional-insert pointer — pasada 112
+
+🔴 **ESTE PUNTERO NO SE USA PARA ESTIMAR: se usa para COMPROBAR EL DESFASE y poder declararlo** (`92-D5`). La
+112 debe **volver a medir las cinco fronteras en el fichero vivo** dentro de su propio insertador.
+**Valores MEDIDOS DESPUÉS de la inserción regional de la 111 Y DESPUÉS de este append, con el fin del bloque
+como quinta frontera: 562 · 4282 · 8903 · 13048 · 17619.**
+✅ **Medidos con `re.match` sobre el fichero releído tras escribir** (`103-D10`), nunca sumando líneas.
+✅ **La comprobación de esta pasada:** el puntero de la 110 (**562 · 4251 · 8837 · 12950 · 17484**) dio
+**desfase 0 en las cinco**. 🔑 **DOCE pasadas independientes seguidas con desfase cero: sigue cerrado y no se
+re-nomina.**
+🥇 **Y la mejora que la 111 añade sobre el aviso de caducidad de `Patrón 174`:** la 110 advirtió que el puntero
+caduca si su pasada sigue escribiendo en `intel/market.md` después de medirlo, y dejó el aviso como
+advertencia. **Esta pasada lo COMPRUEBA en vez de advertirlo:** las cinco fronteras están todas **antes** del
+final del fichero, así que un append al EOF **no puede moverlas**, y el insertador vuelve a medirlas después
+del append para demostrarlo. **Los valores de arriba son post-append.** 📌 **Lo que sigue caducando es un
+puntero medido antes de una inserción NO terminal; éste no lo es.**

@@ -7969,3 +7969,72 @@ redistribuye. Lo redistribuible es `openTdataCH/ojp-js` o `schlpbch/ojp-rest-api
 lo rápido— lo habría publicado como **sin concesión**. **Es el `89-D9` de `retail` literal.** ✅ Esta pasada
 barrió **22 nombres × 2 ramas desde el primer repo** y lo cazó. 🔑 **La disciplina cara se aplicó antes de
 volver a pagarla, y es la primera vez que esta KB puede decir eso de una lección heredada de otra industria.**
+## Plano de DOCUMENTO DE VIAJE — la zona de lectura mecánica (`MRZ`), pasada 111 (2026-12-29)
+
+> 🥇🥇🥇 **El estrato más denso que esta KB ha encontrado en una sola aguja, y llevaba 110 pasadas sin
+> inventariar.** La aguja `MRZ` (*Machine Readable Zone*, la zona de lectura mecánica del documento de viaje
+> de la ICAO 9303) devolvió **30 fichas, de las cuales 27 son dominio de viaje y 22 eran NUEVAS para esta KB**.
+> **Precisión del término `mrz` sobre las 420 fichas de las 14 agujas: 96,3 %** — el término más preciso de
+> los 14 medidos (`pasada111_capa_termino.json`).
+> **Toda fila de abajo:** existencia y estrellas por `gh api search/repositories`, y **licencia LEÍDA DEL
+> FICHERO** con un barrido de **22 nombres × 2 ramas = 44 rutas por repo** (`110-D9`).
+> 📌 **El campo `license` de la API coincidió con el fichero en las 32 filas en que la API daba un valor**
+> — se dice igual que se dicen los desacuerdos (`Patrón 166`).
+
+### Lectores y parsers de MRZ con concesión permisiva — base utilizable
+
+| Repo | Licencia (LEÍDA) | Ruta de la concesión | Stars | Último push | Para qué sirve |
+|---|---|---|---|---|---|
+| [`Mattijah/QKMRZScanner`](https://github.com/Mattijah/QKMRZScanner) | MIT | `master/LICENSE` | 152 | 2026-10-14 | escáner de MRZ en iOS sobre cámara |
+| [`Mattijah/QKMRZParser`](https://github.com/Mattijah/QKMRZParser) | MIT | `master/LICENSE` | 26 | 2023-10-07 | el parser que acompaña al escáner anterior |
+| [`image-js/mrz-detection`](https://github.com/image-js/mrz-detection) | MIT | `master/LICENSE` | 82 | 2022-06-01 | **detecta** la MRZ en la imagen antes de leerla |
+| [`life-in-the-air/MRZScanner`](https://github.com/life-in-the-air/MRZScanner) | MIT | `main/LICENSE` | 66 | 2022-10-19 | escaneo de documento vía MRZ |
+| [`life-in-the-air/MRZParser`](https://github.com/life-in-the-air/MRZParser) | MIT | `master/LICENSE` | 44 | 2022-08-19 | parser de los tres formatos TD1 / TD2 / TD3 |
+| [`olexale/flutter_mrz_scanner`](https://github.com/olexale/flutter_mrz_scanner) | MIT | `master/LICENSE` | 62 | 2026-10-10 | el camino Flutter, mantenido |
+| [`yushulx/cmake-cpp-barcode-qrcode-mrz`](https://github.com/yushulx/cmake-cpp-barcode-qrcode-mrz) | MIT | `main/LICENSE` | 49 | 2026-12-01 | 1D/2D **y** MRZ en el mismo lector C++ |
+| [`mat2718/vision-camera-mrz-scanner`](https://github.com/mat2718/vision-camera-mrz-scanner) | MIT | `main/LICENSE` | 26 | 2023-03-19 | React Native sobre MLKit |
+| [`newtondev/mrz-parser`](https://github.com/newtondev/mrz-parser) | MIT | `master/LICENSE` | 44 | 2017-04-28 | ⚠️ **sin push desde 2017**: se publica con la fecha a la vista |
+| [`rakibdevs/mrz-parser`](https://github.com/rakibdevs/mrz-parser) | MIT | `main/LICENSE.md` | 40 | 2026-07-06 | el camino PHP |
+| [`foxanna/mrz_parser`](https://github.com/foxanna/mrz_parser) | MIT | `master/LICENSE` | 17 | 2026-02-16 | Dart puro, sin dependencia de cámara |
+| [`snifter/MRZCode.NET`](https://github.com/snifter/MRZCode.NET) | MIT | `master/LICENSE` | 14 | 2026-05-28 | el camino .NET |
+| [`4Lexsss/mrz-parser-js`](https://github.com/4Lexsss/mrz-parser-js) | MIT | `main/LICENSE` | 0 | 2026-12-22 | ⚠️ **0 estrellas y empujado este mes**: nuevo, no probado |
+| [`aitooling9/mrz-ocr-cleanup-tool`](https://github.com/aitooling9/mrz-ocr-cleanup-tool) | MIT | `main/LICENSE` | 0 | 2026-12-22 | corrige el error de OCR **después** de leer (`O`↔`0`) |
+| [`mercuriete/android-mrz-reader`](https://github.com/mercuriete/android-mrz-reader) | Apache-2.0 | `master/LICENSE` | 49 | 2026-12-28 | Android, **empujado ayer** |
+| [`Shreeshrii/tessdata_ocrb`](https://github.com/Shreeshrii/tessdata_ocrb) | Apache-2.0 | `master/LICENSE` | 89 | 2026-11-14 | **los datos entrenados OCR-B de Tesseract específicos de MRZ** — la pieza que falta en casi toda receta |
+
+### MRZ con concesión que NO es base para un estudio — se publican con el motivo
+
+| Repo | Licencia (LEÍDA) | Stars | Por qué NO es base |
+|---|---|---|---|
+| [`alsenet-labs/mrz-scanner`](https://github.com/alsenet-labs/mrz-scanner) | **AGPL-3.0** | 121 | copyleft de red: contamina un SaaS entero |
+| [`uwolfer/mrz-scanner`](https://github.com/uwolfer/mrz-scanner) | **GPL-3.0** | 45 | 🔴 mi primer lector la filó **AGPL-3.0**; la API decía GPL-3.0 y **la API tenía razón** ⇒ `111-D2` |
+| [`DoubangoTelecom/ultimateMRZ-SDK`](https://github.com/DoubangoTelecom/ultimateMRZ-SDK) | **AVISO DE COPYRIGHT, no concede** | 205 | 177 bytes que sólo dicen *«Copyright (C) 2011-2019 Doubango Telecom»*: **un aviso de copyright no es una concesión** |
+
+### MRZ sin concesión en 44 rutas — hueco declarado, no fila usable
+
+`jllarraz/AndroidPassportReader` (136★) · `ZsBT/mrz-java` (73★) · `deft/mrz-parser` (25★, sin push desde 2013).
+🔴 **Tres repositorios reales y de dominio que NO entran en ninguna tabla usable porque no conceden nada en
+22 nombres × 2 ramas.** ⇒ misma regla que `Patrón 173`: **se publican como hueco, no como fila.**
+
+## Plano de TRÁMITE DE VISADO — el agente que vigila una cita, pasada 111 (2026-12-29)
+
+> La aguja `visa` es el caso que dos pasadas venían nombrando sin medir: **es documento de viaje Y red de
+> pago Y lista de patrocinio laboral**. Medida: **21 fichas admitidas por el término, 12 positivos de viaje,
+> precisión 57,1 %** — el segundo término más preciso de los 14. **Frontera declarada:** se cuenta como
+> dominio el **trámite de viaje** (cita, requisito, monitorización); **no** se cuenta la lista de empresas
+> que patrocinan visado laboral, que es búsqueda de empleo.
+
+| Repo | Licencia (LEÍDA) | Stars | Último push | Qué hace |
+|---|---|---|---|---|
+| [`byigitt/visa-checker`](https://github.com/byigitt/visa-checker) | MIT | 408 | 2026-06-06 | vigila citas Schengen y avisa por Telegram |
+| [`bilaltosungit/schengen-visa-appointment-bot`](https://github.com/bilaltosungit/schengen-visa-appointment-bot) | MIT | 218 | 2026-03-13 | bot de cita Schengen |
+| [`theoomoregbee/US-visa-appointment-notifier`](https://github.com/theoomoregbee/US-visa-appointment-notifier) | MIT | 119 | 2024-01-12 | notifica hueco de cita de EE.UU. |
+| [`fxlrnrpt/uk-global-talent-visa-guide`](https://github.com/fxlrnrpt/uk-global-talent-visa-guide) | MIT | 150 | 2025-04-27 | guía del visado Global Talent del Reino Unido |
+| [`daydos/us-visa-appointment`](https://github.com/daydos/us-visa-appointment) | **GPL-2.0** | 87 | 2024-01-04 | 🔴 mi primer lector la filó **LGPL** porque el apéndice de la GPL-2.0 *menciona* la LGPL; la API decía GPL-2.0 y **tenía razón** ⇒ `111-D2` |
+| [`jeangnc/us-visa-bot`](https://github.com/jeangnc/us-visa-bot) | 🔴 **PolyForm Noncommercial 1.0.0** | 295 | 2026-12-29 | **NO COMERCIAL**: inservible como base de un encargo de cliente. La API decía `NOASSERTION` |
+
+🔴 **Sin concesión en 44 rutas, declarados y fuera de tabla usable:** `AwesomeVisa/awesome-immigration`
+(1.508★, el más estrellado de la aguja), `Trinkle23897/tuixue.online-visa` (954★),
+`uxDaniel/visa_rescheduler` (309★), `vxwong/spain-visa-monitor` (140★).
+🔑 **El repositorio con más estrellas del estrato de visado no concede nada**, y eso es exactamente lo que
+un estudio necesita saber antes de abrir el editor.

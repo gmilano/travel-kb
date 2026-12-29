@@ -1,0 +1,77 @@
+{
+ "controles": {
+  "positivo": true,
+  "negativo_valido": true,
+  "repo_inexistente_es_error": true
+ },
+ "candidatos": [
+  {
+   "slug": "zero-to-mastery/travel-guide",
+   "vive": true,
+   "estrellas": 120,
+   "pushed_at": "2026-12-24T08:24:42Z",
+   "licencia_api": "MIT",
+   "desc": "\"A travel guide to suggest activities  you can do once you arrive to a  certain destination. Or you can just  browse destinations and check  out the different available activities.\"",
+   "pedido_como": "zero-to-mastery/travel-guide"
+  },
+  {
+   "slug": "alibaba-flyai/flyai-skill",
+   "vive": true,
+   "estrellas": 1322,
+   "pushed_at": "2026-11-30T02:23:27Z",
+   "licencia_api": "MIT",
+   "desc": "fly ai agent skill",
+   "pedido_como": "alibaba-flyai/flyai-skill"
+  },
+  {
+   "slug": "michaelpersonal/trip-optimizer",
+   "vive": true,
+   "estrellas": 36,
+   "pushed_at": "2026-04-02T00:51:46Z",
+   "licencia_api": null,
+   "desc": "Autonomously optimize travel plans using the autoresearch pattern",
+   "pedido_como": "michaelpersonal/trip-optimizer"
+  },
+  {
+   "slug": "Trunks820/Yuntu",
+   "vive": true,
+   "estrellas": 54,
+   "pushed_at": "2026-11-23T09:53:52Z",
+   "licencia_api": "MIT",
+   "desc": "AI travel planning engine with deterministic route scheduling, verified POIs, and fact-grounded LLM generation.",
+   "pedido_como": "Trunks820/Yuntu"
+  },
+  {
+   "slug": "RajveerSingh-24/ai_travel_agent",
+   "vive": true,
+   "estrellas": 7,
+   "pushed_at": "2026-09-01T12:08:42Z",
+   "licencia_api": "MIT",
+   "desc": "",
+   "pedido_como": "RajveerSingh-24/ai_travel_agent"
+  },
+  {
+   "slug": "pydevcasts/travelai",
+   "vive": null,
+   "error": "rc=1 gh: Validation Failed (HTTP 422)"
+  },
+  {
+   "slug": "Significant-Gravitas/AutoGPT",
+   "vive": true,
+   "estrellas": 188819,
+   "pushed_at": "2026-12-29T15:35:11Z",
+   "licencia_api": "NOASSERTION",
+   "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+   "pedido_como": "Significant-Gravitas/AutoGPT"
+  },
+  {
+   "slug": "browser-use/browser-use",
+   "vive": true,
+   "estrellas": 124639,
+   "pushed_at": "2026-12-28T19:28:53Z",
+   "licencia_api": "MIT",
+   "desc": "Stealth browser infrastructure for AI agents.",
+   "pedido_como": "browser-use/browser-use"
+  }
+ ]
+}

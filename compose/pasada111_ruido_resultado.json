@@ -1,0 +1,26 @@
+{
+ "serie": 51,
+ "id_publicado": 51,
+ "serie_pasada_anterior": 50,
+ "maximo_local_leido": 50,
+ "campo_rotation_json": 23,
+ "ids_por_debajo_del_campo": 27,
+ "regla": "obligacion 124: max(serie del ARTEFACTO anterior, maximo LOCAL leido) + 1, nunca el campo de rotation.json",
+ "agujas": [
+  "otp",
+  "h3",
+  "crs",
+  "rms",
+  "ota",
+  "pms",
+  "gds",
+  "visa",
+  "bsp",
+  "dtc",
+  "mrz",
+  "sca",
+  "pci",
+  "pix"
+ ],
+ "publicacion_canonica": "agents/trending.md (unica; en intel/trends.md va como referencia cruzada)"
+}

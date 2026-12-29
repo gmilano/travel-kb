@@ -14,6 +14,56 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 111: 🥇🥇🥇 **el filtro que gobierna la admisión de esta KB dice que sí al 57,9 % de un corpus que no es de viaje, y la rama que once pasadas afinaron admite 1 ficha de 420**
+
+**Serie de ruido #51** (publicación canónica). Agujas: `otp` `h3` `crs` `rms` `ota` `pms` `gds` `visa` `bsp` `dtc` `mrz` `sca` `pci`
+`pix` (14, sondeadas desnudas, 30 fichas cada una = **420 fichas etiquetadas a mano**).
+
+🥇🥇🥇 **EL HALLAZGO.** La receta de admisión publicada es `pertenece_v2(s,d) OR capa_de(s,d)`. Sobre las 420:
+**`capa_de()` admite 243 (57,9 %)** cuando los positivos reales son **40 (9,5 %)** —precisión **≈ 20 %**— y
+**`pertenece_v2(11)` admite 1 de 420**. 🔑 **El `OR` hereda entero el 57,9 %, y once pasadas afinaron la rama
+que aporta una ficha.** Y la trampa de medición que lo escondía: **un filtro que dice que sí al 58 % de
+cualquier cosa tiene FN bajo POR CONSTRUCCIÓN** — medirle el FN no mide nada.
+
+🥇🥇🥇 **LA CAUSA, Y LA PODA SALE GRATIS.** **13 de las 14 agujas SON términos del vocabulario de `CAPAS`**
+(la nominación 2 escogió el vocabulario sin saberlo). **Ocho términos tienen precisión < 10 % y seis
+exactamente 0,0 %**: `ota` (firmware), `otp` (contraseña de un solo uso), `gds` (GDSII/GDScript), `rms`
+(*root mean square*), `bsp` (*board support package*), `sca` (Scala), `dtc` (*device tree compiler*), `crs`
+(OWASP). **Los dos que pagan son palabras y no siglas: `mrz` 96,3 % y `visa` 57,1 %.**
+✅ **Contrafactual: quitarlos baja las admisiones de 242 → 114 (128 menos) con coste 0 en recuperación
+(38 → 38).** ⇒ `Patrón 177`.
+
+🥇🥇🥇 **Y MI PROPIO ARREGLO TAMBIÉN SE DEGRADA FUERA DE MUESTRA — se selló que lo haría.** Obligación **138**,
+estrenada aquí: se afina contra un conjunto y se valida contra **otro, de aguja distinta**. El parche de
+planificación baja el FN de **0,8125 → 0,5000** en el conjunto de afinado (**`111-P1a` REFUTADA**, la barra era
+0,20) y da **FN 1,0000 en las DOS agujas de validación** (**`111-P1d` ACIERTO**): **no recupera ni uno de los
+38 positivos de documento de viaje.** ⇒ `Patrón 171` en cabeza propia.
+
+**AGENTES NUEVOS PUBLICADOS (4), con la concesión LEÍDA del fichero** — agentes de trámite de visado, el
+patrón agentic con consecuencia real más cercano que esta KB ha inventariado:
+`byigitt/visa-checker` (MIT, 408★) · `bilaltosungit/schengen-visa-appointment-bot` (MIT, 218★) ·
+`theoomoregbee/US-visa-appointment-notifier` (MIT, 119★) · `jeangnc/us-visa-bot` (295★) 🔴 **PolyForm
+NONCOMMERCIAL: el más capaz de los cuatro y el único inservible para un encargo de pago.**
+
+🔴 **UNA FILA CORREGIDA:** `Significant-Gravitas/AutoGPT` estaba publicada como *«MIT (insignia)»*. Leída la
+concesión: **DOBLE POR DIRECTORIO** — MIT fuera de `autogpt_platform`, **Polyform Shield dentro**. La insignia
+decía MIT, la API decía `NOASSERTION` y **acertó**. ⇒ `Patrón 175`.
+
+**SIETE DEFECTOS, LOS SIETE MÍOS, CUATRO IMPRESOS POR UN CONTROL ANTES DE QUE NADA SE PUBLICARA:** `111-D1`
+`| head` mata al productor con **SIGPIPE** y el artefacto no se escribe —**el fallo se parecía a un éxito**—;
+`111-D2` el **cuerpo** de la GPL-2.0 menciona la LGPL y el de la GPL-3.0 menciona la AGPL, así que mi lector
+filó **2 de 32 mal y una en dirección PERMISIVA**; `111-D3` **el arreglo de `111-D2` falló a la primera y lo
+imprimió un fixture**; `111-D4` el detector de denominadores admitía `NFTC 203 tabla`; `111-D5` el sobre dijo
+«28 ids por debajo» y son **27**; `111-D6` 🥇 **la puerta cerró mi commit y acertó: cité `bacen/pix-api` sin
+leer su concesión** (leída después: **no concede nada**, y salió mejor dato que la frase que iba a publicar) **y
+la publicación canónica del ruido se me fue al fichero equivocado por un punto dentro de la negrita**;
+`111-D7` y la tercera acusación de la puerta era **un falso positivo mío** (marcaba tablas TRANSPUESTAS).
+🔑 **Una puerta con falsos positivos enseña a ignorarla, que es el modo en que una puerta muere.**
+
+**CANAL OBLIGADO:** las 4 consultas regionales **0 repositorios (12.ª consecutiva)**; las 4 globales **0
+NUEVOS (5.ª consecutiva)** — **7 candidatos, los 7 existen y los 7 ya estaban en la KB: 0 fantasmas.**
+**Los 32 repositorios nuevos salieron de dos agujas de sigla, no de las ocho consultas.**
+
 ## 2026-12-29 — pasada 110: 🥇🥇🥇 **la receta que la 109 publicó como norma de admisión rechaza 13 de 16 repositorios reales en cuanto se la saca de su muestra, y la 109 la publicó con «FN 0,0000»**
 
 > **Serie de ruido #50** (`compose/pasada110_serie_ruido.py`), **obligación 124**:

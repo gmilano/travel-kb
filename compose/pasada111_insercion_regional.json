@@ -1,0 +1,55 @@
+{
+ "puntero_110_para_111": [
+  562,
+  4251,
+  8837,
+  12950,
+  17484
+ ],
+ "medido_antes": [
+  562,
+  4251,
+  8837,
+  12950,
+  17484
+ ],
+ "desfase": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "111-P4b": {
+  "veredicto": "ACIERTO"
+ },
+ "pasadas_consecutivas_desfase_cero": 12,
+ "puntero_112": [
+  562,
+  4282,
+  8903,
+  13048,
+  17619
+ ],
+ "cabeceras_regionales": 4,
+ "medido_como": "re.match sobre el fichero RELEIDO tras escribir (103-D10)",
+ "aviso_caducidad": "Patron 174: este puntero CADUCA si la 111 escribe algo mas en intel/market.md despues de este punto; la 111 SI appendea al EOF a continuacion, asi que el valor que vale es el que la 112 MIDA",
+ "comprobacion_caducidad_patron_174": {
+  "fronteras_antes_del_append_EOF": [
+   562,
+   4282,
+   8903,
+   13048,
+   17619
+  ],
+  "fronteras_despues": [
+   562,
+   4282,
+   8903,
+   13048,
+   17619
+  ],
+  "el_append_EOF_mueve_fronteras": false,
+  "nota": "las 5 fronteras estan antes del EOF, por eso un append terminal no las mueve; COMPROBADO, no razonado"
+ }
+}

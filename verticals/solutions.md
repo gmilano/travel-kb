@@ -4749,3 +4749,28 @@ framework vacío, **empieza en `openTdataCH/ojp-js` (MIT) o `schlpbch/ojp-rest-a
 OJP como REST. **Ver `repos/foundations.md`, pasada 110.**
 🔑 **Es la respuesta honesta a ocho pasadas de «no hay ERP de viaje permisivo»: no lo hay, pero el hueco real
 nunca fue el ERP — era el PROTOCOLO, y ése sí tiene inventario permisivo desde hoy.**
+## Pasada 111 (2026-12-29) — las cinco siglas del vertical, sondeadas y con CERO plataforma nueva
+
+> Esta sección existe para registrar un **hueco informado**, que es información; el silencio habría parecido
+> cobertura.
+
+Las cinco siglas que nombran exactamente esta capa — **`PMS`** (Property Management System), **`OTA`** (Online
+Travel Agency), **`GDS`** (Global Distribution System), **`CRS`** (Central Reservation System) y **`RMS`**
+(Revenue Management System) — se sondearon desnudas, 30 fichas cada una, **150 fichas en total**.
+
+| Sigla | Lo que significa en viaje | Fichas | Plataformas de viaje halladas | Lo que la sigla devuelve EN REALIDAD |
+|---|---|---|---|---|
+| `pms` | Property Management System | 30 | **2, y las dos YA estaban en esta tabla** ([`OCA/pms`](https://github.com/OCA/pms), [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms)) | **Plex Media Server** y sensores de partículas PMS5003 |
+| `ota` | Online Travel Agency | 30 | **0** | **Over-The-Air**: actualización de firmware de Android y ESP8266 |
+| `gds` | Global Distribution System | 30 | **0** | **GDSII** (trazado de chips) y **GDScript** (Godot) |
+| `crs` | Central Reservation System | 30 | **0** | **OWASP Core Rule Set** y protocolo de radiocontrol CRSF |
+| `rms` | Revenue Management System | 30 | **0** | **Root Mean Square** y cartas de apoyo a Richard M. Stallman |
+
+🔑 **Cero plataformas verticales nuevas en 150 fichas, y el motivo no es que no existan: es que sus siglas
+pertenecen a otra industria en GitHub.** Un estudio que busque un PMS libre por la sigla encontrará un
+servidor de vídeo. **Las dos plataformas reales de esta capa se encontraron por NOMBRE (`Odoo`, `Kamra`), no
+por sigla**, y eso es una instrucción de búsqueda, no una anécdota.
+
+🔴 **Y la consecuencia sobre el filtro de esta KB, medida:** las cinco siglas **son términos del vocabulario
+de `capa_de()`** (capa `pms_ota_gds`). Entre las cinco admiten **78 fichas de las 150 y sólo 2 son de viaje**
+— **precisión conjunta 2,6 %**. ⇒ se proponen para poda en `compose/patterns.md` (`Patrón 177`).

@@ -1,0 +1,4347 @@
+{
+ "agujas": [
+  "otp",
+  "h3",
+  "crs",
+  "rms",
+  "ota",
+  "pms",
+  "gds",
+  "visa",
+  "bsp",
+  "dtc",
+  "mrz",
+  "sca",
+  "pci",
+  "pix"
+ ],
+ "slugs_ya_en_la_kb": 1831,
+ "V2": [
+  "bus",
+  "coach",
+  "timetable",
+  "transport",
+  "tube",
+  "metro",
+  "stop",
+  "route",
+  "departure",
+  "arrival",
+  "tnds"
+ ],
+ "procedencia_capas": "extraido por `ast` de pasada106_capas.py: 4 nodos de 75 de nivel superior; 6 capas, 128 terminos",
+ "resultado": {
+  "otp": {
+   "total_count": 63123,
+   "devueltos": 30,
+   "fichas": [
+    {
+     "slug": "erlang/otp",
+     "estrellas": 12351,
+     "desc": "Erlang/OTP",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "pquerna/otp",
+     "estrellas": 2978,
+     "desc": "TOTP library for Go",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2025-08-07",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "andOTP/andOTP",
+     "estrellas": 3703,
+     "desc": "[Unmaintained] Open source two-factor authentication for Android",
+     "lic_api": "MIT",
+     "pushed_at": "2022-06-14",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ninenines/cowboy",
+     "estrellas": 7530,
+     "desc": "Small, fast, modern HTTP server for Erlang/OTP.",
+     "lic_api": "ISC",
+     "pushed_at": "2026-12-26",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "gleam-lang/otp",
+     "estrellas": 888,
+     "desc": "📫 Fault tolerant multicore programs with actors",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Ignitetch/AdvPhishing",
+     "estrellas": 3394,
+     "desc": "This is Advance Phishing Tool ! OTP PHISHING",
+     "lic_api": null,
+     "pushed_at": "2026-01-05",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "GuallaGang508/SMSBotBypass",
+     "estrellas": 524,
+     "desc": "otp bot",
+     "lic_api": null,
+     "pushed_at": "2024-06-27",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "yeojz/otplib",
+     "estrellas": 2321,
+     "desc": "One Time Password (OTP) / 2FA for Node.js and Browser - Supports HOTP, TOTP and Google Authenticator",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Spomky-Labs/otphp",
+     "estrellas": 1504,
+     "desc": "TOTP and HOTP one-time passwords.",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-25",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "erlang-lager/lager",
+     "estrellas": 1128,
+     "desc": "A logging framework for Erlang/OTP",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2025-08-26",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "aabhasr1/OtpView",
+     "estrellas": 402,
+     "desc": "A custom view to enter otp/pin of different sizes used usually in cases of authentication.",
+     "lic_api": "MIT",
+     "pushed_at": "2023-04-29",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "devfolioco/react-otp-input",
+     "estrellas": 694,
+     "desc": ":heavy_check_mark:  OTP Input Component for React",
+     "lic_api": "MIT",
+     "pushed_at": "2024-07-27",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "mysql-otp/mysql-otp",
+     "estrellas": 377,
+     "desc": "MySQL/OTP – MySQL and MariaDB client for Erlang/OTP",
+     "lic_api": "LGPL-3.0",
+     "pushed_at": "2026-11-11",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "bitwalker/distillery",
+     "estrellas": 2955,
+     "desc": "Simplify deployments in Elixir with OTP releases!",
+     "lic_api": "MIT",
+     "pushed_at": "2024-08-04",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "kspearrin/Otp.NET",
+     "estrellas": 1325,
+     "desc": "A .NET implementation of TOTP and HOTP for things like two-factor authentication codes.",
+     "lic_api": "MIT",
+     "pushed_at": "2025-12-01",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "guilhermerodz/input-otp",
+     "estrellas": 3429,
+     "desc": "One time passcode Input. Accessible & unstyled.",
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-10",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "hectorm/otpauth",
+     "estrellas": 1500,
+     "desc": "One Time Password (HOTP/TOTP) library for Node.js, Deno, Bun and browsers.",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-25",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "scito/extract_otp_secrets",
+     "estrellas": 1722,
+     "desc": "Extract one time password (OTP) secrets from QR codes exported by two-factor authentication (2FA) apps such as \"Google Authenticator\". The exported QR",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-20",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "iamvivekkaushik/OTPTextField",
+     "estrellas": 133,
+     "desc": "A flutter package for the OTP Field widget.",
+     "lic_api": "MIT",
+     "pushed_at": "2026-08-19",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Root-vb/OTPFieldView",
+     "estrellas": 224,
+     "desc": "One Time Password View for iOS. Built in Swift 5",
+     "lic_api": "MIT",
+     "pushed_at": "2024-03-13",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "mukeshsolanki/android-otpview-pinview",
+     "estrellas": 728,
+     "desc": "A custom view to enter otp of different sizes used usually in cases of authentication.",
+     "lic_api": "MIT",
+     "pushed_at": "2024-01-27",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "jd1378/otphelper",
+     "estrellas": 967,
+     "desc": "open-source application that can copy OTP and codes from notifications automatically for you",
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-11-01",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "pass-extension/pass-otp",
+     "estrellas": 1507,
+     "desc": "A pass extension for managing one-time-password (OTP) tokens",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-18",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "dim13/otpauth",
+     "estrellas": 982,
+     "desc": "Google Authenticator migration decoder",
+     "lic_api": "ISC",
+     "pushed_at": "2026-12-18",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "knadh/otpgateway",
+     "estrellas": 561,
+     "desc": "Standalone server for user address and OTP verification flows with pluggable providers (e-mail, SMS, bank penny drops etc.)",
+     "lic_api": "MIT",
+     "pushed_at": "2026-02-06",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "tttstudios/react-native-otp-input",
+     "estrellas": 557,
+     "desc": "Tiny Javascript library which provides an elegant UI for user to input one time passcode. ",
+     "lic_api": "MIT",
+     "pushed_at": "2024-05-29",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "LinOTP/LinOTP",
+     "estrellas": 553,
+     "desc": "LinOTP - the open source solution for two factor authentication",
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-08",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "django-otp/django-otp",
+     "estrellas": 635,
+     "desc": "A pluggable framework for adding two-factor authentication to Django using one-time passwords.",
+     "lic_api": "Unlicense",
+     "pushed_at": "2026-12-10",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "jchambers/java-otp",
+     "estrellas": 507,
+     "desc": "A one-time password (HOTP/TOTP) library for Java",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-01",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "tzsk/otp",
+     "estrellas": 240,
+     "desc": "Generate OTP with expiry for PHP without using Database",
+     "lic_api": "MIT",
+     "pushed_at": "2026-08-21",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    }
+   ],
+   "capa_si": 24,
+   "v2_si": 0
+  },
+  "h3": {
+   "total_count": 18707,
+   "devueltos": 30,
+   "fichas": [
+    {
+     "slug": "uber/h3",
+     "estrellas": 6833,
+     "desc": "Hexagonal hierarchical geospatial indexing system",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-28",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "h3js/h3",
+     "estrellas": 5629,
+     "desc": "⚡️ Minimal H(TTP) framework built for high performance and portability ",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-18",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "AIMixer/ComfyUI_MiniMaxH3_Director",
+     "estrellas": 3208,
+     "desc": "Multi-segment MiniMax H3 Director for official ComfyUI MiniMax-H3",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-14",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "hyperium/h3",
+     "estrellas": 914,
+     "desc": "",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-10",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "MiniMax-AI/MiniMax-H3",
+     "estrellas": 13064,
+     "desc": "",
+     "lic_api": null,
+     "pushed_at": "2026-10-28",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "antirez/h3.c",
+     "estrellas": 3151,
+     "desc": "MiniMax H3 inference engine for Mac computers",
+     "lic_api": "MIT",
+     "pushed_at": "2026-08-11",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "nihui/h3-ncnn-vulkan",
+     "estrellas": 3085,
+     "desc": "ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-23",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "HazyResearch/H3",
+     "estrellas": 530,
+     "desc": "Language Modeling with the H3 State Space Model",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2023-09-29",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "huangserva/ComfyUI_MiniMaxH3_Director",
+     "estrellas": 1696,
+     "desc": "ComfyUI MiniMax H3 Director workflow",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-08-04",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "uber/h3-js",
+     "estrellas": 1107,
+     "desc": "h3-js provides a JavaScript version of H3, a hexagon-based geospatial indexing system.",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "uber/h3-py",
+     "estrellas": 1057,
+     "desc": "Python bindings for H3, a hierarchical hexagonal geospatial indexing system",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-03",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "MiniMax-AI/awesome-minimax-h3-integration",
+     "estrellas": 661,
+     "desc": "MiniMax H3 Integrations, a community index of models, tools and projects for MiniMax H3 and MiniMax-H3-Image.",
+     "lic_api": null,
+     "pushed_at": "2026-11-12",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "wildminder/awesome-minimax-H3",
+     "estrellas": 653,
+     "desc": "Awesome MiniMax-H3",
+     "lic_api": null,
+     "pushed_at": "2026-12-20",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "LoveRain1997/h3-prompt-journal",
+     "estrellas": 819,
+     "desc": "Case-study journal of MiniMax H3 prompt engineering experiments",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "zxcHolmes/minimax-h3-studio",
+     "estrellas": 240,
+     "desc": "minimax-h3-studio",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-25",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "NikoDemon80/ComfyUI-H3-Motion-Context",
+     "estrellas": 1636,
+     "desc": "Clip chaining for MiniMax H3 in ComfyUI - motion and audio genuinely continue across joins",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-28",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "c9s/h3",
+     "estrellas": 137,
+     "desc": "The Fast HTTP header parser library",
+     "lic_api": null,
+     "pushed_at": "2015-07-29",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "panxxpan/Tela-H3-Studio",
+     "estrellas": 832,
+     "desc": "A webUI terminal for sfumato-ai/tela with automatic downloading of necessary parts.",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-24",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "OpenVDN/vdn-minimax-h3",
+     "estrellas": 715,
+     "desc": "VideoDeltaNet-H3: Live T2VA / I2VA / FL2VA / Ref2VA-like generation based on Minimax H3.",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-10-05",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "h31h31/H31DHTMgr",
+     "estrellas": 210,
+     "desc": "",
+     "lic_api": null,
+     "pushed_at": "2016-05-17",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "friendlyarm/h3_lichee",
+     "estrellas": 111,
+     "desc": "BSP for FriendlyARM NanoPi H3",
+     "lic_api": null,
+     "pushed_at": "2019-05-08",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "TaoLiveAIGC/TaoMate-H3",
+     "estrellas": 874,
+     "desc": "",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-12",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "uber/h3-go",
+     "estrellas": 464,
+     "desc": "Go bindings for H3, a hierarchical hexagonal geospatial indexing system",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-24",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "sfumato-ai/tela",
+     "estrellas": 3362,
+     "desc": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-29",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ukr8b3g-cmyk/H3-Character-Sheet-Designer",
+     "estrellas": 750,
+     "desc": "Turn a reference image into character turnarounds and facial expression sheets with MiniMax H3 in ComfyUI.",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-06",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Rimagination/h3lite",
+     "estrellas": 555,
+     "desc": "用 MiniMax H3 和 ComfyUI 在本机生成有声视频。Codex skill for local text-to-video and image-to-video generation with synchronized audio.",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-21",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "uber/h3-java",
+     "estrellas": 340,
+     "desc": "Java bindings for H3, a hierarchical hexagonal geospatial indexing system",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-22",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Pika-Labs/Pika-H3-Flex",
+     "estrellas": 1254,
+     "desc": "Pika H3 Flex: video and audio generation inference",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-11-10",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "uber/h3-py-notebooks",
+     "estrellas": 296,
+     "desc": "Jupyter notebooks for h3-py, a hierarchical hexagonal geospatial indexing system",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2022-11-16",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "pixelaigc/ComfyUI-MiniMax-H3-Workflow",
+     "estrellas": 841,
+     "desc": "ComfyUI MiniMax H3 工作流：首尾帧视频、图生视频与文生视频，含 Turbo LoRA 和分辨率总控面板。",
+     "lic_api": null,
+     "pushed_at": "2026-09-10",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    }
+   ],
+   "capa_si": 29,
+   "v2_si": 0
+  },
+  "crs": {
+   "total_count": 10686,
+   "devueltos": 30,
+   "fichas": [
+    {
+     "slug": "coreruleset/coreruleset",
+     "estrellas": 3433,
+     "desc": "OWASP CRS (Official Repository)",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "SpiderLabs/owasp-modsecurity-crs",
+     "estrellas": 2485,
+     "desc": "OWASP ModSecurity Core Rule Set (CRS) Project (Official Repository)",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2020-06-16",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "unity3d-jp/unitychan-crs",
+     "estrellas": 1293,
+     "desc": "Unity-Chan \"Candy Rock Star\" Live Demo",
+     "lic_api": null,
+     "pushed_at": "2021-11-30",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "CapnBry/CRServoF",
+     "estrellas": 291,
+     "desc": "CRSF to PWM Servo converter for STM32F103",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-01-21",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "RUCAIBox/CRSLab",
+     "estrellas": 554,
+     "desc": "CRSLab is an open-source toolkit for building Conversational Recommender System (CRS).",
+     "lic_api": "MIT",
+     "pushed_at": "2024-04-12",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ZZ-Cat/CRSFforArduino",
+     "estrellas": 282,
+     "desc": "An Arduino Library for communicating with ExpressLRS and TBS Crossfire receivers.",
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-02-08",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ossf/oss-crs",
+     "estrellas": 246,
+     "desc": "Cyber Reasoning Systems for Bug-Finding and Patching in Open Source Software",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Wei-Shaw/sub2api",
+     "estrellas": 48338,
+     "desc": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+     "lic_api": "LGPL-3.0",
+     "pushed_at": "2026-12-29",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "coreruleset/modsecurity-crs-docker",
+     "estrellas": 467,
+     "desc": "Official ModSecurity Docker + Core Rule Set (CRS) images",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "mikeneiderhauser/CRSFJoystick",
+     "estrellas": 232,
+     "desc": "Arduino code that runs on a Pi Pico (2040) to emulate a USB HID Joystick",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2025-08-01",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "grafana/grafana-operator",
+     "estrellas": 1397,
+     "desc": "An operator for Grafana that installs and manages Grafana instances, Dashboards and Datasources through Kubernetes/OpenShift CRs",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "yzou2/CRST",
+     "estrellas": 239,
+     "desc": "Code for <Confidence Regularized Self-Training> in ICCV19 (Oral)",
+     "lic_api": null,
+     "pushed_at": "2020-07-23",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "tbs-fpv/tbs-crsf-spec",
+     "estrellas": 176,
+     "desc": "Team Blacksheep CRSF protocol specification",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-10-21",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Zilize/CRSPapers",
+     "estrellas": 164,
+     "desc": "Conversational Recommender System (CRS) paper list. 对话推荐系统论文列表",
+     "lic_api": "MIT",
+     "pushed_at": "2022-11-24",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "LongSoft/CrScreenshotDxe",
+     "estrellas": 225,
+     "desc": "UEFI DXE driver to take screenshots from GOP-compatible graphic consoles",
+     "lic_api": "BSD-2-Clause",
+     "pushed_at": "2025-02-14",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "uestla/Sparse-Matrix",
+     "estrellas": 127,
+     "desc": "C++ implementation of sparse matrix using CRS (Compressed Row Storage) format",
+     "lic_api": null,
+     "pushed_at": "2020-08-08",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "crsf-wg/crsf",
+     "estrellas": 205,
+     "desc": "",
+     "lic_api": "MIT",
+     "pushed_at": "2023-12-19",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "AlfredoSystems/AlfredoCRSF",
+     "estrellas": 143,
+     "desc": "Arduino CRSF library for ELRS",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-10-12",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "oprypin/crsfml",
+     "estrellas": 354,
+     "desc": "Crystal bindings to SFML multimedia/game library",
+     "lic_api": "Zlib",
+     "pushed_at": "2025-11-23",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Wei-Shaw/claude-relay-service",
+     "estrellas": 12889,
+     "desc": "CRS-自建Claude Code镜像，一站式开源中转服务，让 Claude、OpenAI、Gemini、Droid 订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-28",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "coreruleset/documentation",
+     "estrellas": 6,
+     "desc": "CRS Documentation",
+     "lic_api": null,
+     "pushed_at": "2026-12-26",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "OSGeo/spatialreference.org",
+     "estrellas": 26,
+     "desc": "spatialreference.org source code",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-15",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "perliedman/reproject",
+     "estrellas": 224,
+     "desc": "Change, convert, transform, reproject GeoJSON between different projections / CRS",
+     "lic_api": "BSD-2-Clause",
+     "pushed_at": "2022-11-08",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "trailofbits/afc-buttercup",
+     "estrellas": 97,
+     "desc": "Buttercup CRS as submitted to the AIxCC Final Competition",
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2025-07-14",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "waldo1001/crs-al-language-extension",
+     "estrellas": 36,
+     "desc": "Make working with the (Dynamics NAV / 365) AL Language easier and more efficient.",
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-23",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "karimbahgat/PyCRS",
+     "estrellas": 97,
+     "desc": "Projection creation, and conversion to misc formats",
+     "lic_api": "MIT",
+     "pushed_at": "2021-02-04",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "fuzzingbrain/afc-crs-all-you-need-is-a-fuzzing-brain",
+     "estrellas": 259,
+     "desc": "LLM-powered system that discovers and patches zero-day vulnerabilities in open source projects. 4th place, DARPA AIxCC.",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ovcharenko-di/crserver-filter",
+     "estrellas": 73,
+     "desc": "Прокси-сервер хранилища 1С для контроля комментариев к версиям",
+     "lic_api": "MIT",
+     "pushed_at": "2023-04-19",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "g3gg0/ESP32_CRSFSniffer",
+     "estrellas": 89,
+     "desc": "",
+     "lic_api": "MIT",
+     "pushed_at": "2022-06-08",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "MmmCurry/jquery.crSpline",
+     "estrellas": 106,
+     "desc": "jQuery animation plugin: Catmull-Rom splines",
+     "lic_api": "MIT",
+     "pushed_at": "2013-11-06",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    }
+   ],
+   "capa_si": 15,
+   "v2_si": 0
+  },
+  "rms": {
+   "total_count": 17125,
+   "devueltos": 30,
+   "fichas": [
+    {
+     "slug": "rms-support-letter/rms-support-letter.github.io",
+     "estrellas": 2278,
+     "desc": "An open letter in support of Richard Matthew Stallman being reinstated by the Free Software Foundation",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2021-11-24",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "robotmedia/RMStore",
+     "estrellas": 2410,
+     "desc": "A lightweight iOS library for In-App Purchases",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2019-06-23",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "CooperRS/RMStepsController",
+     "estrellas": 1029,
+     "desc": "This is an iOS control for guiding users through a process step-by-step",
+     "lic_api": "MIT",
+     "pushed_at": "2017-09-25",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "rms-open-letter/rms-open-letter.github.io",
+     "estrellas": 595,
+     "desc": "",
+     "lic_api": null,
+     "pushed_at": "2021-10-03",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "m0bilesecurity/RMS-Runtime-Mobile-Security",
+     "estrellas": 3163,
+     "desc": "Runtime Mobile Security (RMS) 📱🔥  - is a powerful web interface that helps you to manipulate Android and iOS Apps at Runtime",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-10-12",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "richsage/RMSPushNotificationsBundle",
+     "estrellas": 318,
+     "desc": "NOT MAINTAINED! ⛔️ Push notifications/messages for mobile devices. Supports iOS, Android (C2DM, GCM), Blackberry and Windows Mobile (toast only). A Sy",
+     "lic_api": "MIT",
+     "pushed_at": "2018-12-21",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "runmad/RMSwipeTableViewCell",
+     "estrellas": 628,
+     "desc": "RMSwipeTableViewCell is a drop-in UITableViewCell subclass that supports pan gestures as seen in apps such as Clear, Mailbox, Sparrow and many more.",
+     "lic_api": "MIT",
+     "pushed_at": "2017-04-17",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "CroatianMeteorNetwork/RMS",
+     "estrellas": 230,
+     "desc": "RPi Meteor Station",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-29",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "charnley/rmsd",
+     "estrellas": 582,
+     "desc": "Calculate Root-mean-square deviation (RMSD) of two molecules, using rotation, in xyz or pdb format",
+     "lic_api": "BSD-2-Clause",
+     "pushed_at": "2026-09-26",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "harrelfe/rms",
+     "estrellas": 201,
+     "desc": "Regression Modeling Strategies",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-28",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "RiccardoMoro/RMSwitch",
+     "estrellas": 643,
+     "desc": "A simple and customizable two or three states Switch View",
+     "lic_api": null,
+     "pushed_at": "2020-05-04",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "nenosinc/RMScannerView",
+     "estrellas": 170,
+     "desc": "Simple barcode scanner UIView subclass for iOS apps. Quickly and efficiently scans a large variety of barcodes using the iOS device's built in camera.",
+     "lic_api": "MIT",
+     "pushed_at": "2020-06-21",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "RoleModel/RMSTokenView",
+     "estrellas": 199,
+     "desc": "a text-field like view that handles tokens as seen in the Mail app",
+     "lic_api": "MIT",
+     "pushed_at": "2015-03-07",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "RestComm/media-core",
+     "estrellas": 176,
+     "desc": "RMS - Restcomm Media Server for Real Time Cloud Communications",
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2024-01-09",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ricklupton/rmscene",
+     "estrellas": 157,
+     "desc": "Read v6 .rm files from the reMarkable tablet",
+     "lic_api": "MIT",
+     "pushed_at": "2026-04-05",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "SparkDevNetwork/Rock",
+     "estrellas": 708,
+     "desc": "An open source CMS, Relationship Management System (RMS) and Church Management System (ChMS) all rolled into one.",
+     "lic_api": null,
+     "pushed_at": "2026-12-28",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "jobisoft/jTDC",
+     "estrellas": 99,
+     "desc": "FPGA based 30ps RMS TDCs",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2018-03-18",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ThomasLecocq/SeismoRMS",
+     "estrellas": 93,
+     "desc": "A simple Jupyter Notebook example for getting the RMS of a seismic signal (from PSDs)",
+     "lic_api": "EUPL-1.1",
+     "pushed_at": "2021-11-16",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "nathan-b/rmse",
+     "estrellas": 74,
+     "desc": "RPGMaker Save Editor",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-05-27",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "adam-rms/adam-rms",
+     "estrellas": 66,
+     "desc": "Rental Management System for Theatre, AV & Broadcast",
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-27",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "GT-RAIL/rms",
+     "estrellas": 27,
+     "desc": "RMS (Robot Management System)",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2016-07-10",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "nwdigitalradio/rmsgw",
+     "estrellas": 38,
+     "desc": "Linux RMS Gateway",
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2026-07-20",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "bzhangGo/rmsnorm",
+     "estrellas": 291,
+     "desc": "Root Mean Square Layer Normalization",
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2023-03-28",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "iavstream/EasyRMS",
+     "estrellas": 14,
+     "desc": "基于HLS的录像与回放服务器, 支持本地存储与阿里云对象存储OSS云存储",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2015-11-06",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ctu-mrs/RMS",
+     "estrellas": 149,
+     "desc": "Code for RA-L paper \"RMS: Redundancy-Minimizing Point Cloud Sampling for Real-Time Pose Estimation\"",
+     "lic_api": "MIT",
+     "pushed_at": "2025-02-20",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "MartinStokroos/TrueRMS",
+     "estrellas": 77,
+     "desc": "Average, RMS, Power and Energy measurement library for Arduino.",
+     "lic_api": "MIT",
+     "pushed_at": "2023-05-11",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "xiaoliangchenUCD/DeepRMSA",
+     "estrellas": 66,
+     "desc": "For more details, see paper: DeepRMSA: A Deep Reinforcement Learning Framework for Routing, Modulation and Spectrum Assignment in Elastic Optical Netw",
+     "lic_api": null,
+     "pushed_at": "2020-06-22",
+     "capa": "ruteo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "kanzucodefoundation/project-zoe-server",
+     "estrellas": 11,
+     "desc": "The Project Zoe church relationship management system (RMS) server",
+     "lic_api": null,
+     "pushed_at": "2026-12-28",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "AzureAD/rms-sdk-for-cpp",
+     "estrellas": 31,
+     "desc": "RMS SDK for C++",
+     "lic_api": "MIT",
+     "pushed_at": "2024-02-12",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "yheihei/rms-api-sample",
+     "estrellas": 63,
+     "desc": "Sample code about Rakuten RMS API",
+     "lic_api": null,
+     "pushed_at": "2018-12-21",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    }
+   ],
+   "capa_si": 19,
+   "v2_si": 0
+  },
+  "ota": {
+   "total_count": 42392,
+   "devueltos": 30,
+   "fichas": [
+    {
+     "slug": "vm03/payload_dumper",
+     "estrellas": 1804,
+     "desc": "Android OTA payload dumper",
+     "lic_api": null,
+     "pushed_at": "2025-04-18",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "mooseIre/update_miui_ota",
+     "estrellas": 2013,
+     "desc": "",
+     "lic_api": null,
+     "pushed_at": "2022-02-16",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Koenkk/zigbee-OTA",
+     "estrellas": 718,
+     "desc": "A collection of Zigbee OTA files",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-28",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "mozilla-ai/otari",
+     "estrellas": 1154,
+     "desc": "Open-source AI gateway you run yourself. One endpoint for 40+ providers, with virtual keys, budgets, and usage tracking.",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ResurrectionRemix/OTA",
+     "estrellas": 34,
+     "desc": "RR team ota config",
+     "lic_api": null,
+     "pushed_at": "2018-10-04",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ssut/payload-dumper-go",
+     "estrellas": 3708,
+     "desc": "an android OTA payload dumper written in Go",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-09-23",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Evolution-X/OTA",
+     "estrellas": 52,
+     "desc": "Over-the-air updates and infrastructure device configs",
+     "lic_api": null,
+     "pushed_at": "2026-12-29",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "julianxhokaxhiu/LineageOTA",
+     "estrellas": 233,
+     "desc": "A simple OTA REST Server for LineageOS OTA Updater System Application",
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-23",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ayushsharma82/ElegantOTA",
+     "estrellas": 1031,
+     "desc": "The original over-the-air update library for wireless microcontrollers (since 2019).",
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-11-06",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "rooted-graphene/ota",
+     "estrellas": 29,
+     "desc": "OTA server for rooted graphene",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "rdehuyss/micropython-ota-updater",
+     "estrellas": 380,
+     "desc": "OTA Updater for MicroPython",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2022-03-09",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "jakepurple13/OtakuWorld",
+     "estrellas": 654,
+     "desc": "Anime Watcher, Manga Reader, and Novel Reader as three separate apps, same UI",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ayushsharma82/AsyncElegantOTA",
+     "estrellas": 571,
+     "desc": "Deprecated: Perform OTAs for ESP8266 / ESP32 Elegantly! Uses AsyncWebServer",
+     "lic_api": "MIT",
+     "pushed_at": "2024-07-06",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "PixelExtended/OTA",
+     "estrellas": 48,
+     "desc": "Device Release Automation",
+     "lic_api": null,
+     "pushed_at": "2026-12-28",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Megvii-BaseDetection/OTA",
+     "estrellas": 248,
+     "desc": "Official implementation of our CVPR2021 paper \"OTA: Optimal Transport Assignment for Object Detection\" in Pytorch.",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2021-05-11",
+     "capa": "pms_ota_gds",
+     "admite_v2": true,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "otalk/otalk-im-client",
+     "estrellas": 308,
+     "desc": "Stanza.io webrtc capable xmpp client <3",
+     "lic_api": "MIT",
+     "pushed_at": "2016-07-27",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "arendst/Sonoff-MQTT-OTA-Arduino",
+     "estrellas": 618,
+     "desc": "Provide ESP8266 based itead Sonoff with Web, MQTT and OTA firmware using Arduino IDE - Now EOL",
+     "lic_api": null,
+     "pushed_at": "2017-08-09",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "mirko/SonOTA",
+     "estrellas": 714,
+     "desc": "Flashing Itead Sonoff devices with custom firmware via original OTA mechanism",
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2020-05-31",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "JAndrassy/ArduinoOTA",
+     "estrellas": 535,
+     "desc": "Arduino library to upload sketch over network to Arduino board with WiFi or Ethernet libraries",
+     "lic_api": "LGPL-2.1",
+     "pushed_at": "2026-11-21",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "RichardBronosky/ota-tools",
+     "estrellas": 431,
+     "desc": "A burgeoning collection of tools for Over-The-Air distribution of mobile applications.",
+     "lic_api": null,
+     "pushed_at": "2020-02-05",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "chenxiaolong/Custota",
+     "estrellas": 256,
+     "desc": "Android A/B OTA updater app for custom OTA servers",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-18",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "vantuan88291/react-native-ota-hot-update",
+     "estrellas": 696,
+     "desc": "React native hot update same as code push, can update using git repository or custom server",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-09",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "MatthewPierson/1033-OTA-Downgrader",
+     "estrellas": 503,
+     "desc": "First ever tool to downgrade ANY iPhone 5s, ANY iPad Air and (almost any) iPad Mini 2 to 10.3.3 with OTA blobs + checkm8!",
+     "lic_api": null,
+     "pushed_at": "2019-12-13",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "xavia-io/xavia-ota",
+     "estrellas": 465,
+     "desc": "A self-hosted Over-The-Air (OTA) updates server for Expo/RN applications that gives you complete control over your app's update distribution. ",
+     "lic_api": "MIT",
+     "pushed_at": "2025-12-12",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "vetruvet/ota-update-centre",
+     "estrellas": 40,
+     "desc": "ota-update-centre",
+     "lic_api": null,
+     "pushed_at": "2012-08-15",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "zeelog/OTA",
+     "estrellas": 215,
+     "desc": "",
+     "lic_api": null,
+     "pushed_at": "2025-06-01",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "crdroidandroid/android_vendor_crDroidOTA",
+     "estrellas": 96,
+     "desc": "OTA configuration for crDroidOTA (make your device official)",
+     "lic_api": null,
+     "pushed_at": "2026-12-29",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "MatthewBooth/OTAUpdates",
+     "estrellas": 71,
+     "desc": "Over-The-Air Updates for Android ROMs from ICS to Lollipop",
+     "lic_api": null,
+     "pushed_at": "2018-02-06",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "cyxx/extract_android_ota_payload",
+     "estrellas": 477,
+     "desc": "Extract firmware images from an Android OTA payload.bin file",
+     "lic_api": "MIT",
+     "pushed_at": "2022-01-25",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "rcmiku/Payload-Dumper-Compose",
+     "estrellas": 1015,
+     "desc": "Dump Android Payload from full OTA URL",
+     "lic_api": null,
+     "pushed_at": "2025-02-10",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    }
+   ],
+   "capa_si": 23,
+   "v2_si": 1
+  },
+  "pms": {
+   "total_count": 25694,
+   "devueltos": 30,
+   "fichas": [
+    {
+     "slug": "plexinc/pms-docker",
+     "estrellas": 4054,
+     "desc": "Plex Media Server Docker repo, for all your PMS docker needs.",
+     "lic_api": null,
+     "pushed_at": "2026-12-14",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "cjmurph/PmsService",
+     "estrellas": 577,
+     "desc": "Plex Media Server service wrapper for windows",
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-11",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "OCA/pms",
+     "estrellas": 98,
+     "desc": "Property Management System on Odoo",
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-26",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": true
+    },
+    {
+     "slug": "pmusolino/PMSuperButton",
+     "estrellas": 717,
+     "desc": "🔥 PMSuperButton is a powerful UIButton coming from the countryside, but with super powers! 😎",
+     "lic_api": "MIT",
+     "pushed_at": "2023-03-07",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "fu-hsi/PMS",
+     "estrellas": 155,
+     "desc": "Arduino library for Plantower PMS x003 family sensors.",
+     "lic_api": "MIT",
+     "pushed_at": "2022-03-13",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "mstinaff/PMS_Updater",
+     "estrellas": 435,
+     "desc": "Shell script for updating the Plex Media Server inside the FreeNAS Plex plugin",
+     "lic_api": "MIT",
+     "pushed_at": "2023-08-21",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Kamra-PMS/kamra-pms",
+     "estrellas": 185,
+     "desc": "Free, open-source hotel PMS: no licence fee, no per-room pricing, you own the data. Front desk, booking engine, folios & tax, POS, housekeeping, banqu",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": true
+    },
+    {
+     "slug": "ironicbadger/pms-wiki",
+     "estrellas": 547,
+     "desc": "The aim is to share knowledge and information about building an open-source media server.",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-14",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "fourbrother/HookPmsSignature",
+     "estrellas": 283,
+     "desc": "Android中Hook 应用签名方法",
+     "lic_api": null,
+     "pushed_at": "2017-05-31",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "SpEcHiDe/NoPMsBot",
+     "estrellas": 126,
+     "desc": "https://telegram.dog/ContactMeRobot ",
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2023-04-01",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "pmsf/PMSF",
+     "estrellas": 73,
+     "desc": "PMSF (PokeMap Standalone Frontend) is a standalone PHP map interface that is able to run on any traditional web server.",
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-10-04",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "kimtore/pms",
+     "estrellas": 270,
+     "desc": "Practical Music Search is an interactive Vim-like console client for the Music Player Daemon.",
+     "lic_api": "MIT",
+     "pushed_at": "2025-05-21",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "jbanaszczyk/pms5003",
+     "estrellas": 97,
+     "desc": "Arduino: PMS5003 Air Quality Sensor library.",
+     "lic_api": "BSL-1.0",
+     "pushed_at": "2019-02-14",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "trick758/pms",
+     "estrellas": 171,
+     "desc": "基于SpringBoot的物业管理系统",
+     "lic_api": null,
+     "pushed_at": "2024-12-04",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "hamelsmu/evals-skills",
+     "estrellas": 1682,
+     "desc": "Skills for AI Evals to compliment the course: AI Evals For Engineers & PMs",
+     "lic_api": "MIT",
+     "pushed_at": "2026-08-16",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "avored/pms",
+     "estrellas": 56,
+     "desc": "Laravel based Project Management System",
+     "lic_api": null,
+     "pushed_at": "2023-04-17",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Glennmen/PMSF",
+     "estrellas": 43,
+     "desc": "PMSF (PokeMap Standalone Frontend) is a standalone PHP map interface that is able to run on any traditional web server. It works for both Monocle or R",
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2018-10-20",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "libdriver/pmsx003",
+     "estrellas": 103,
+     "desc": "PMSX003(PMS1003, PMS5003, PMS6003, PMS7003, PMS9003M, PMSA003) full-featured driver library for general-purpose MCU and Linux.",
+     "lic_api": "MIT",
+     "pushed_at": "2026-07-14",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "FrauBluher/PMSM",
+     "estrellas": 78,
+     "desc": "Permanent Magnet Synchronous Motor Driver and Supporting Code/Sims",
+     "lic_api": "MIT",
+     "pushed_at": "2023-07-03",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "SharkHunter/Channel",
+     "estrellas": 35,
+     "desc": "Channel Browse plugin for PMS",
+     "lic_api": null,
+     "pushed_at": "2015-08-10",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "OpenRobotSL/PMSM_FOC",
+     "estrellas": 115,
+     "desc": "PMSM_FOC",
+     "lic_api": null,
+     "pushed_at": "2020-10-15",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "pimarc/pms50-gns530",
+     "estrellas": 257,
+     "desc": "Flight simulator 2020 GNS530 Mod",
+     "lic_api": null,
+     "pushed_at": "2022-11-15",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "importerror/pms",
+     "estrellas": 2,
+     "desc": "Poor Man's Spotify - Search and stream music",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2013-10-03",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "pimoroni/pms5003-python",
+     "estrellas": 59,
+     "desc": "Python library for the PMS5003 particulate sensor",
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-18",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "lestums/PMSM-28335",
+     "estrellas": 76,
+     "desc": "Real Time Implementation of sensorless field orientation control for a three-phase Permanent-Magnetic Synchronous Motor with F28335 Texas Instrument D",
+     "lic_api": null,
+     "pushed_at": "2014-02-02",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "m4mallu/PMChatbot",
+     "estrellas": 27,
+     "desc": "#Telegram #Personal #Assistant #Bot #For #Receiving #PMs",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2022-05-04",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "zdevt/pmsm",
+     "estrellas": 53,
+     "desc": "",
+     "lic_api": null,
+     "pushed_at": "2018-08-07",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "bbbenji/PMSBLM",
+     "estrellas": 199,
+     "desc": "Prusa Mini Silicone Bed Leveling Mod - Sometimes Mesh Bed Leveling just isn't enough.",
+     "lic_api": "CC0-1.0",
+     "pushed_at": "2026-11-16",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "avaldebe/PMserial",
+     "estrellas": 58,
+     "desc": "Arduino library for PM sensors with serial interface",
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-17",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Ruimusume/PMSV",
+     "estrellas": 54,
+     "desc": "Pokemon Scarlet & Violet database/宝可梦 朱紫 数据 EN JP CN",
+     "lic_api": null,
+     "pushed_at": "2026-02-20",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    }
+   ],
+   "capa_si": 13,
+   "v2_si": 0
+  },
+  "gds": {
+   "total_count": 23899,
+   "devueltos": 30,
+   "fichas": [
+    {
+     "slug": "GDRETools/gdsdecomp",
+     "estrellas": 4633,
+     "desc": "Godot reverse engineering tools",
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-14",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "gdsfactory/gdsfactory",
+     "estrellas": 1155,
+     "desc": "A Python library for designing chips (Photonics, Analog, Quantum, MEMS), PCBs, and 3D-printable objects. We aim to make hardware design accessible, in",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "GDQuest/learn-gdscript",
+     "estrellas": 2853,
+     "desc": "Learn Godot's GDScript programming language from zero, right in your browser, for free.",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-21",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "iwestlin/gdshare",
+     "estrellas": 483,
+     "desc": "",
+     "lic_api": null,
+     "pushed_at": "2023-05-01",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "heitzmann/gdspy",
+     "estrellas": 387,
+     "desc": "Python  module for creating GDSII stream files, usually CAD layouts.",
+     "lic_api": "BSL-1.0",
+     "pushed_at": "2024-04-11",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "heitzmann/gdstk",
+     "estrellas": 507,
+     "desc": "Gdstk (GDSII Tool Kit) is a C++/Python library for creation and manipulation of GDSII and OASIS files.",
+     "lic_api": "BSL-1.0",
+     "pushed_at": "2026-10-19",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Scony/godot-gdscript-toolkit",
+     "estrellas": 1651,
+     "desc": "Independent set of GDScript tools - parser, linter, formatter, and more",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-13",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "trilomix/GDS3D",
+     "estrellas": 275,
+     "desc": "GDS3D is an application that can interpret so called IC layouts and render them in 3D. The program accepts standard GDSII files as input data. Along w",
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2024-08-20",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "hohlraum/gdsCAD",
+     "estrellas": 97,
+     "desc": "A simple but powerful Python package for creating photolithography masks in the GDSII format.",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2023-06-02",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "The-OpenROAD-Project/OpenROAD",
+     "estrellas": 3450,
+     "desc": "OpenROAD's unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/latest/",
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-12-29",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "nasa/fprime-gds",
+     "estrellas": 52,
+     "desc": "F´ Python Ground Data System (GDS).",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-15",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "GDQuest/GDScript-formatter",
+     "estrellas": 513,
+     "desc": "A faster code formatter for GDScript and Godot 4",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-28",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Yashkapure06/GDSC-ProCode",
+     "estrellas": 70,
+     "desc": "Google Developers Student Club - ProCode⚡",
+     "lic_api": null,
+     "pushed_at": "2026-12-26",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "NVIDIA/gds-nvidia-fs",
+     "estrellas": 396,
+     "desc": "NVIDIA GPUDirect Storage Driver",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-10-20",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "darribas/gds19",
+     "estrellas": 53,
+     "desc": "Geographic Data Science'19",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2020-09-30",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "amccaugh/phidl",
+     "estrellas": 237,
+     "desc": "Python GDS layout and CAD geometry creation",
+     "lic_api": "MIT",
+     "pushed_at": "2025-08-08",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "purdue-onchip/gds2Para",
+     "estrellas": 138,
+     "desc": "GDSII File Parsing, IC Layout Analysis, and Parameter Extraction",
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2023-04-23",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ScaleX-IO/uGDS",
+     "estrellas": 268,
+     "desc": "A user-space GPU Direct Storage library",
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-12-15",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "alphagov/gds-way",
+     "estrellas": 142,
+     "desc": "How we build and operate products at GDS",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-21",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "godotengine/emacs-gdscript-mode",
+     "estrellas": 406,
+     "desc": "An Emacs package to get GDScript support and syntax highlighting.",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-09-28",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "abhinavsri360/GDSC-Lead-Map",
+     "estrellas": 54,
+     "desc": "A map to represent GDSC Leads throughout the globe.",
+     "lic_api": "MIT",
+     "pushed_at": "2022-10-22",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "tomwalder/php-gds",
+     "estrellas": 161,
+     "desc": "Google Cloud Datastore Library for PHP",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2023-12-01",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "khairul169/gdsqlite-native",
+     "estrellas": 213,
+     "desc": "SQLite module for Godot 3.x",
+     "lic_api": "MIT",
+     "pushed_at": "2019-12-28",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "OSCC-Project/iEDA",
+     "estrellas": 571,
+     "desc": "An open-source EDA infrastructure and tools from netlist to GDS",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-24",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "GDSC-Jadavpur-University/GDSC-JU-Website",
+     "estrellas": 43,
+     "desc": "",
+     "lic_api": null,
+     "pushed_at": "2024-05-09",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "The-OpenROAD-Project/OpenROAD-flow-scripts",
+     "estrellas": 870,
+     "desc": "OpenROAD's scripts implementing an RTL-to-GDS Flow. Documentation at https://openroad-flow-scripts.readthedocs.io/en/latest/",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-29",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "harryjo97/GDSS",
+     "estrellas": 197,
+     "desc": "Official Code Repository for the paper \"Score-based Generative Modeling of Graphs via the System of Stochastic Differential Equations\" (ICML 2022)",
+     "lic_api": null,
+     "pushed_at": "2023-11-16",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "darribas/gds_env",
+     "estrellas": 145,
+     "desc": "A containerised platform for Geographic Data Science",
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-12-21",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "shakasom/GDS",
+     "estrellas": 22,
+     "desc": "Geographic data science tutorials series",
+     "lic_api": null,
+     "pushed_at": "2019-05-31",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "HelgeGehring/gdshelpers",
+     "estrellas": 126,
+     "desc": "GDSHelpers is an open-source package for automatized pattern generation for nano-structuring.",
+     "lic_api": "LGPL-3.0",
+     "pushed_at": "2022-05-25",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    }
+   ],
+   "capa_si": 11,
+   "v2_si": 0
+  },
+  "visa": {
+   "total_count": 45721,
+   "devueltos": 30,
+   "fichas": [
+    {
+     "slug": "visa/visa-vulnerability-agentic-harness",
+     "estrellas": 3331,
+     "desc": "Visa Vulnerability Agentic Harness",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-18",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "shubheksha/companies-sponsoring-visas",
+     "estrellas": 1831,
+     "desc": "A list of companies that sponsor employees from other countries.",
+     "lic_api": null,
+     "pushed_at": "2024-03-28",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "uxDaniel/visa_rescheduler",
+     "estrellas": 309,
+     "desc": "US VISA (ais.usvisa-info.com) appointment re-scheduler - Colombian adaptation",
+     "lic_api": null,
+     "pushed_at": "2023-10-25",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "jeangnc/us-visa-bot",
+     "estrellas": 295,
+     "desc": "US Visa Bot",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-29",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Trinkle23897/tuixue.online-visa",
+     "estrellas": 954,
+     "desc": "https://tuixue.online/visa/ A Real-time Display of U.S. Visa Appointment Status Website 预约美帝签证各个签证处最早时间的爬虫",
+     "lic_api": null,
+     "pushed_at": "2023-05-23",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "VitalAudio/visage",
+     "estrellas": 649,
+     "desc": "C++ UI library meets creative coding",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-03",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "cnxy/VISAInstrument",
+     "estrellas": 224,
+     "desc": "基于NI-VISA/VISA32(Virtual Instrument Software Architecture)的仪器编程（C#），支持RS232、USB、GPIB及LAN通信接口的收发控制",
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2022-03-26",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "geshan/au-companies-providing-work-visa-sponsorship",
+     "estrellas": 1916,
+     "desc": "Australian companies that provide work visa (and/or relocation) to their employees (mainly tech).",
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-01",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "AwesomeVisa/awesome-immigration",
+     "estrellas": 1508,
+     "desc": "An Awesome list of long-term visas",
+     "lic_api": null,
+     "pushed_at": "2026-11-25",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "e-oj/visa",
+     "estrellas": 142,
+     "desc": "Easy third party authentication (OAuth 2.0) for Flutter apps.",
+     "lic_api": "MIT",
+     "pushed_at": "2024-11-24",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "komeilmehranfar/visa-sponsors-companies-for-iranians",
+     "estrellas": 1560,
+     "desc": "Hi everyone, we want to list companies that hired at least one Iranian. If you are an expert and tried to relocate from Iran, you definitely found out",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2025-09-01",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "auxesis/visage",
+     "estrellas": 382,
+     "desc": "Graph collectd metrics in the browser, backed by a JSON API",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2020-08-01",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "flrs/visavail",
+     "estrellas": 308,
+     "desc": "A D3.js Time Data Availability Visualization",
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-04",
+     "capa": "pms_ota_gds",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "byigitt/visa-checker",
+     "estrellas": 408,
+     "desc": "Schengen vizesi randevularını otomatik takip eden ve Telegram üzerinden bildirim gönderen bot.",
+     "lic_api": "MIT",
+     "pushed_at": "2026-06-06",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "SiaExplains/visa-sponsorship-companies",
+     "estrellas": 546,
+     "desc": "The aim of this repo is making an updated list of all companies around the world that offer visa sponsorship perk.",
+     "lic_api": null,
+     "pushed_at": "2024-07-16",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "caelum/caelum-stella",
+     "estrellas": 689,
+     "desc": "O Caelum Stella visa suprir as necessidades do dia a dia do desenvolvedor brasileiro",
+     "lic_api": null,
+     "pushed_at": "2025-09-16",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "vxwong/spain-visa-monitor",
+     "estrellas": 140,
+     "desc": "西班牙签证位置监听(base英国)",
+     "lic_api": null,
+     "pushed_at": "2022-06-28",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "cilinyan/VISA",
+     "estrellas": 214,
+     "desc": "[ECCV24] VISA: Reasoning Video Object Segmentation via Large Language Model",
+     "lic_api": null,
+     "pushed_at": "2026-12-14",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "theoomoregbee/US-visa-appointment-notifier",
+     "estrellas": 119,
+     "desc": "This is just a script I put together to check and notify me via email (MailGun) when there's an earlier date before my initial appointment date. It do",
+     "lic_api": "MIT",
+     "pushed_at": "2024-01-12",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "fxlrnrpt/uk-global-talent-visa-guide",
+     "estrellas": 150,
+     "desc": "Free UK Global Talent visa guide",
+     "lic_api": "MIT",
+     "pushed_at": "2025-04-27",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "visa/visa-chart-components",
+     "estrellas": 187,
+     "desc": "Visa Chart Components (VCC) is an accessibility focused, framework agnostic set of data experience design systems components for the web. VCC attempts",
+     "lic_api": "MIT",
+     "pushed_at": "2026-04-15",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "DanielCYLim/visallo",
+     "estrellas": 9,
+     "desc": "Visallo",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2018-11-30",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "readyplayerme/visage",
+     "estrellas": 101,
+     "desc": "Easily display Ready Player Me avatars and 3D models on the web.",
+     "lic_api": "MIT",
+     "pushed_at": "2025-07-30",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "hriddhidey/visage",
+     "estrellas": 108,
+     "desc": "Add virtual makeup to picture of a face.",
+     "lic_api": "MIT",
+     "pushed_at": "2018-05-26",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "bilaltosungit/schengen-visa-appointment-bot",
+     "estrellas": 218,
+     "desc": "",
+     "lic_api": "MIT",
+     "pushed_at": "2026-03-13",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "daydos/us-visa-appointment",
+     "estrellas": 87,
+     "desc": "A puppeteer script to find and schedule an earlier interview for visas",
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2024-01-04",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "chiarorosa/visao-computacional",
+     "estrellas": 23,
+     "desc": "Este repositório contém uma coleção de exemplos e projetos de visão computacional utilizando Python. Os projetos demonstram como usar bibliotecas popu",
+     "lic_api": null,
+     "pushed_at": "2024-07-22",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ilyankou/passport-index-dataset",
+     "estrellas": 311,
+     "desc": "Passport Index 2019-2025: visa requirements for 199 countries, in .csv",
+     "lic_api": "MIT",
+     "pushed_at": "2026-02-18",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": true
+    },
+    {
+     "slug": "wenguanwang/ViSalientObject",
+     "estrellas": 111,
+     "desc": "Video Salient Object Detection via Fully Convolutional Networks (TIP18)",
+     "lic_api": null,
+     "pushed_at": "2019-07-13",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "unascribed-archive/Visage",
+     "estrellas": 82,
+     "desc": "A 2D and 3D Minecraft avatar rendering service",
+     "lic_api": "MIT",
+     "pushed_at": "2022-11-18",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    }
+   ],
+   "capa_si": 20,
+   "v2_si": 0
+  },
+  "bsp": {
+   "total_count": 15668,
+   "devueltos": 30,
+   "fichas": [
+    {
+     "slug": "rockchip-linux/kernel",
+     "estrellas": 1515,
+     "desc": "BSP kernel source",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-29",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "baskerville/bspwm",
+     "estrellas": 8355,
+     "desc": "A tiling window manager based on binary space partitioning",
+     "lic_api": "BSD-2-Clause",
+     "pushed_at": "2026-06-19",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Freescale/fsl-community-bsp-platform",
+     "estrellas": 184,
+     "desc": "BSP platform manifest",
+     "lic_api": null,
+     "pushed_at": "2026-12-02",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "radxa-repo/bsp",
+     "estrellas": 90,
+     "desc": "Radxa BSP Build Tool",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-11-10",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "matiasbattocchia/open-bsp-api",
+     "estrellas": 746,
+     "desc": "Open-source WhatsApp + Instagram + TikTok Business platform",
+     "lic_api": "Unlicense",
+     "pushed_at": "2026-12-29",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "espressif/esp-bsp",
+     "estrellas": 482,
+     "desc": "Board support components for Espressif development boards",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-08",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "agherzan/meta-raspberrypi",
+     "estrellas": 702,
+     "desc": "Yocto/OE BSP layer for the Raspberry Pi boards",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "RobertCNelson/ti-linux-kernel-dev",
+     "estrellas": 94,
+     "desc": "vendor bsp...",
+     "lic_api": null,
+     "pushed_at": "2026-10-29",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "bestswifter/BSPanoramaView",
+     "estrellas": 425,
+     "desc": " 超轻量级的 iOS 全景图组件",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2017-11-16",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ata4/bspsrc",
+     "estrellas": 894,
+     "desc": "A Source engine map decompiler",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-11-09",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "QianZheng/BSplineFitting",
+     "estrellas": 150,
+     "desc": "Fitting cubic spline curve to 2d points",
+     "lic_api": "MIT",
+     "pushed_at": "2021-03-17",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "OE4T/meta-tegra",
+     "estrellas": 592,
+     "desc": "BSP layer for NVIDIA Jetson platforms, based on L4T",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-24",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "evanw/csg.js",
+     "estrellas": 1866,
+     "desc": "Constructive solid geometry on meshes using BSP trees in JavaScript",
+     "lic_api": "MIT",
+     "pushed_at": "2019-10-05",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "OSSystems/meta-browser",
+     "estrellas": 222,
+     "desc": "OpenEmbedded/Yocto BSP layer for Web Browsers",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-20",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Zproger/bspwm-dotfiles",
+     "estrellas": 758,
+     "desc": "A minimalistic Arch Linux build that is designed to make your development easier and faster",
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-08",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "qualcomm-linux/meta-qcom",
+     "estrellas": 184,
+     "desc": "OpenEmbedded/Yocto Project BSP layer for Qualcomm based platforms",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "axlrose/rkdocs",
+     "estrellas": 125,
+     "desc": "RockChip RK3588 BSP Documents",
+     "lic_api": null,
+     "pushed_at": "2022-06-12",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "friendlyarm/h3_lichee",
+     "estrellas": 111,
+     "desc": "BSP for FriendlyARM NanoPi H3",
+     "lic_api": null,
+     "pushed_at": "2019-05-08",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Freescale/meta-freescale-3rdparty",
+     "estrellas": 119,
+     "desc": "OpenEmbedded/Yocto BSP layer for Freescale's ARM based platforms",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-24",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "r1vs3c/auto-bspwm",
+     "estrellas": 538,
+     "desc": "Bash script that automates the setup of a professional hacking environment for Kali Linux using the tiled window manager bspwm.",
+     "lic_api": null,
+     "pushed_at": "2025-07-19",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "matiasbattocchia/open-bsp-ui",
+     "estrellas": 196,
+     "desc": "Open-source WhatsApp Web + Instagram interface",
+     "lic_api": "Unlicense",
+     "pushed_at": "2026-12-29",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "varigit/variscite-bsp-platform",
+     "estrellas": 46,
+     "desc": "Variscite BSP platform",
+     "lic_api": null,
+     "pushed_at": "2026-12-29",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "varigit/meta-variscite-fslc",
+     "estrellas": 21,
+     "desc": "Variscite BSP layer for FSL community BSP",
+     "lic_api": null,
+     "pushed_at": "2026-10-28",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Freescale/fsl-community-bsp-base",
+     "estrellas": 25,
+     "desc": "BSP base files",
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2026-12-02",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "jacobwilliams/bspline-fortran",
+     "estrellas": 190,
+     "desc": "Multidimensional B-Spline Interpolation of Data on a Regular Grid",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-27",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "yorkox0/autoBspwm",
+     "estrellas": 305,
+     "desc": "Este script añade la config de s4vitar a bspwm automaticamente!",
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2024-03-04",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "nxp-imx/meta-imx",
+     "estrellas": 130,
+     "desc": "i.MX Yocto Project i.MX BSP Layer",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-10",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "zhangxy0517/3D-Registration-with-Maximal-Cliques",
+     "estrellas": 548,
+     "desc": "[CVPR 2023, BSP] 3D Registration with Maximal Cliques",
+     "lic_api": "MIT",
+     "pushed_at": "2026-03-30",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "wootguy/bspguy",
+     "estrellas": 195,
+     "desc": "Edit GoldSrc maps without decompiling",
+     "lic_api": "Unlicense",
+     "pushed_at": "2026-11-14",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Freescale/meta-fsl-arm",
+     "estrellas": 139,
+     "desc": "OpenEmbedded/Yocto BSP layer for Freescale's ARM platforms",
+     "lic_api": null,
+     "pushed_at": "2020-06-29",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    }
+   ],
+   "capa_si": 21,
+   "v2_si": 0
+  },
+  "dtc": {
+   "total_count": 49745,
+   "devueltos": 30,
+   "fichas": [
+    {
+     "slug": "Cocoanetics/DTCoreText",
+     "estrellas": 6389,
+     "desc": "Methods to allow using HTML code with CoreText",
+     "lic_api": "BSD-2-Clause",
+     "pushed_at": "2026-07-15",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "dgibson/dtc",
+     "estrellas": 335,
+     "desc": "Device Tree Compiler",
+     "lic_api": null,
+     "pushed_at": "2026-12-15",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "HiLab-git/DTC",
+     "estrellas": 340,
+     "desc": "Semi-supervised Medical Image Segmentation through Dual-task Consistency",
+     "lic_api": "MIT",
+     "pushed_at": "2022-03-07",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "medusajs/dtc-starter",
+     "estrellas": 204,
+     "desc": "",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Dynatrace/dtctl",
+     "estrellas": 212,
+     "desc": "CLI for managing Dynatrace platform resources - built for humans and AI agents",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "k-han/DTC",
+     "estrellas": 168,
+     "desc": "\"Learning to Discover Novel Visual Categories via Deep Transfer Clustering\" by Kai Han, Andrea Vedaldi, Andrew Zisserman (ICCV 2019)",
+     "lic_api": "MIT",
+     "pushed_at": "2022-10-22",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "DenTelezhkin/DTCollectionViewManager",
+     "estrellas": 307,
+     "desc": "Protocol-oriented UICollectionView management, powered by generics and associated types.",
+     "lic_api": "MIT",
+     "pushed_at": "2022-10-06",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "mmucklo/DtcQueueBundle",
+     "estrellas": 120,
+     "desc": "Symfony2/3/4/5 Queue Bundle (for background jobs) supporting Mongo (Doctrine ODM), Mysql (and any Doctrine ORM), RabbitMQ, Beanstalkd, Redis, and ... ",
+     "lic_api": "MIT",
+     "pushed_at": "2026-04-20",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "the-paid-actor/dcs-dtc",
+     "estrellas": 234,
+     "desc": "",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-11-20",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "DarrenTsung/DTCompileTimeTracker",
+     "estrellas": 211,
+     "desc": "Unity editor extension which tracks compile time",
+     "lic_api": "MIT",
+     "pushed_at": "2019-10-01",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "tengge1/DTcms",
+     "estrellas": 93,
+     "desc": "动力启航网站管理系统（简称DTcms），是目前国内ASP.NET开源界少见的优秀开源管理系统，基于 ASP.NET(C#)+ MSSQL(ACCESS) 的技术开发，全部100%免费开放源代码。",
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2017-08-31",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "phobosgroup/dtc2",
+     "estrellas": 95,
+     "desc": "Duct Tape Command and Control!",
+     "lic_api": null,
+     "pushed_at": "2025-07-17",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "rjw57/dtcwt",
+     "estrellas": 94,
+     "desc": "Python port of the Dual-Tree Complex Wavelet Transform toolbox for MATLAB",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2024-07-30",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "spree/spree",
+     "estrellas": 15913,
+     "desc": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host",
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-12-29",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "qemu/dtc",
+     "estrellas": 13,
+     "desc": "Mirror of git.qemu.org/dtc.git",
+     "lic_api": null,
+     "pushed_at": "2026-12-15",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "pantoniou/dtc",
+     "estrellas": 26,
+     "desc": "Device Tree compiler + overlay patches",
+     "lic_api": null,
+     "pushed_at": "2017-08-11",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "davidchisnall/dtc",
+     "estrellas": 23,
+     "desc": "FreeBSD Device Tree Compiler",
+     "lic_api": null,
+     "pushed_at": "2025-06-16",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "afadtc/afa-dtc-skills",
+     "estrellas": 207,
+     "desc": "做了十年独立站，操盘超1亿美金预算，我把我自己蒸馏成了31 个独立站AI顾问。这是一套面向独立站与 DTC 品牌的全链路增长顾问 Skill 系统，覆盖诊断、选品、品牌、广告投放、CRO、留存、运营与规模化增长等模块。【作者：1亿美刀站长阿发】",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-10-08",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "jd-opensource/dtc",
+     "estrellas": 38,
+     "desc": "High performance Distributed Table Cache system designed by JD.com, Offering hotspot data cache from databases in order to reduce pressure of database",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2025-09-18",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "FlorentF9/DeepTemporalClustering",
+     "estrellas": 240,
+     "desc": ":chart_with_upwards_trend: Keras implementation of the Deep Temporal Clustering (DTC) model",
+     "lic_api": "MIT",
+     "pushed_at": "2025-12-05",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "qianlima-lab/DTCR",
+     "estrellas": 97,
+     "desc": "The paper \"Learning Representations for Time Series Clustering\"",
+     "lic_api": null,
+     "pushed_at": "2021-01-13",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "wuyubeichen/DTCoreTextDemo",
+     "estrellas": 69,
+     "desc": "DTCoreText是可以将HTML字符串转为为富文本使用的工具，本例提供其基本用法，演示作为Label、ScrollView、Cell的三种用法，并提供网络图片适配和异步加载的一种思路。",
+     "lic_api": null,
+     "pushed_at": "2018-05-09",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "tsung-wei-huang/DtCraft",
+     "estrellas": 149,
+     "desc": "A High-performance Cluster Computing Engine",
+     "lic_api": "MIT",
+     "pushed_at": "2019-05-04",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "saeeeeru/dtc-tensorflow",
+     "estrellas": 72,
+     "desc": "Implementation of Deep Temporal Clustering.",
+     "lic_api": null,
+     "pushed_at": "2026-01-25",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "kej715/DtCyber",
+     "estrellas": 69,
+     "desc": "Nostalgic Computing Center fork of DtCyber",
+     "lic_api": null,
+     "pushed_at": "2026-12-28",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "asyncjason/python-ws-dtc-client",
+     "estrellas": 44,
+     "desc": "Python Websocket DTC Protocol Client",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2020-04-27",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "fengzhu1/GA-DTCDR",
+     "estrellas": 82,
+     "desc": "This is the model in \"A Graphical and Attentional Framework for Dual-Target Cross-Domain Recommendation\" (IJCAI2020). GA-DTCDR is an optimized model f",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2023-06-05",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Wal33D/dtc-database",
+     "estrellas": 70,
+     "desc": "Comprehensive OBD-II Diagnostic Trouble Code database with 28,220+ codes including 9,415 generic SAE J2012 and 18,805 manufacturer-specific definition",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-27",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "vpavkin/dtc",
+     "estrellas": 40,
+     "desc": "Provides type classes for datetime values. Works both on JVM & ScalaJS.",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-10-20",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "lbmeng/dtc",
+     "estrellas": 16,
+     "desc": "Device Tree Compiler for Windows",
+     "lic_api": null,
+     "pushed_at": "2024-08-09",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    }
+   ],
+   "capa_si": 17,
+   "v2_si": 0
+  },
+  "mrz": {
+   "total_count": 3591,
+   "devueltos": 30,
+   "fichas": [
+    {
+     "slug": "Arg0s1080/mrz",
+     "estrellas": 398,
+     "desc": "Machine Readable Zone generator and checker for official travel documents sizes 1, 2, 3, MRVA and MRVB (Passports, Visas, national id cards and other ",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2024-04-27",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": true
+    },
+    {
+     "slug": "cheminfo/mrz",
+     "estrellas": 91,
+     "desc": "",
+     "lic_api": "MIT",
+     "pushed_at": "2026-08-20",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "mercuriete/android-mrz-reader",
+     "estrellas": 49,
+     "desc": "MRZ camera reader",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-28",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "DoubangoTelecom/ultimateMRZ-SDK",
+     "estrellas": 205,
+     "desc": "Machine-readable zone/travel document (MRZ / MRTD) detector and recognizer using deep learning",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2025-03-02",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "jllarraz/AndroidPassportReader",
+     "estrellas": 136,
+     "desc": "Android application to read passports with MRZ",
+     "lic_api": null,
+     "pushed_at": "2023-03-09",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "alsenet-labs/mrz-scanner",
+     "estrellas": 121,
+     "desc": "Detect, ocrize and parse (client or server side) the Machine Readable Zone of passports and other documents",
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-04-21",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "DoubangoTelecom/tesseractMRZ",
+     "estrellas": 103,
+     "desc": "Ready-to-use MRZ / MRTD (Machine-readable zone/travel documents) dataset and models for tesseract v4",
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2020-01-05",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": true
+    },
+    {
+     "slug": "ZsBT/mrz-java",
+     "estrellas": 73,
+     "desc": "Machine-Readable Zone parser for Java",
+     "lic_api": null,
+     "pushed_at": "2023-12-06",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "olexale/flutter_mrz_scanner",
+     "estrellas": 62,
+     "desc": "Scans MRZ (Machine Readable Zone) from identity documents.",
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-10",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "image-js/mrz-detection",
+     "estrellas": 82,
+     "desc": "Detect Machine Readable Zones (MRZ) in images of identity documents",
+     "lic_api": "MIT",
+     "pushed_at": "2022-06-01",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "MRsources/MRzero-Core",
+     "estrellas": 90,
+     "desc": "Python package and documentation for MR-zero",
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-01",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "evermeer/PassportScanner",
+     "estrellas": 473,
+     "desc": "Scan the MRZ code of a passport and extract the firstname, lastname, passport number, nationality, date of birth, expiration date and personal numer.",
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2019-12-19",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": true
+    },
+    {
+     "slug": "dzo/mrz99",
+     "estrellas": 32,
+     "desc": "Hacking a Japanese Pioneer AVIC mrz99",
+     "lic_api": null,
+     "pushed_at": "2019-05-09",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "life-in-the-air/MRZParser",
+     "estrellas": 44,
+     "desc": "MRZ (Machine Readable Zones) code parser for TD1 (ID cards), TD2, TD3 (Passports), MRVA (Visas type A), MRVB (Visas type B) types.",
+     "lic_api": "MIT",
+     "pushed_at": "2022-08-19",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "yushulx/cmake-cpp-barcode-qrcode-mrz",
+     "estrellas": 49,
+     "desc": "C++ 1D/2D barcode reader for Windows, Linux, macOS and Raspberry Pi OS",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-01",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "life-in-the-air/MRZScanner",
+     "estrellas": 66,
+     "desc": "Library for scanning documents via MRZ (Machine Readable Zones) using  Vision API",
+     "lic_api": "MIT",
+     "pushed_at": "2022-10-19",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Mattijah/QKMRZScanner",
+     "estrellas": 152,
+     "desc": "Scan MRZ (Machine Readable Zone) from identity documents (passport, id, visa) using iPhone/iPad (iOS)",
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-14",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "mat2718/vision-camera-mrz-scanner",
+     "estrellas": 26,
+     "desc": "A plugin to recognize MRZ passports using MLKit and the open source project mrz for free.",
+     "lic_api": "MIT",
+     "pushed_at": "2023-03-19",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "konstantint/PassportEye",
+     "estrellas": 475,
+     "desc": "Extraction of machine-readable zone information from passports, visas and id-cards via OCR",
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-23",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": true
+    },
+    {
+     "slug": "sivakumar-mahalingam/fastmrz",
+     "estrellas": 180,
+     "desc": "⚡Extracting the Machine Readable Zone (MRZ) from passport or any document images",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": true
+    },
+    {
+     "slug": "newtondev/mrz-parser",
+     "estrellas": 44,
+     "desc": "Parses the MRZ found of Passport and Travel Documents and returns the data in a human readable form.",
+     "lic_api": "MIT",
+     "pushed_at": "2017-04-28",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Shreeshrii/tessdata_ocrb",
+     "estrellas": 89,
+     "desc": "tesseract 4 traineddata for MRZ using OCR-B fonts",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-11-14",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "uwolfer/mrz-scanner",
+     "estrellas": 45,
+     "desc": " mrz-scanner is a PWA (progressive web app) for recognizing MRZ lines used on ID cards and passports",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-04",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "deft/mrz-parser",
+     "estrellas": 25,
+     "desc": "Library to parse machine readable zones (MRZ) of passports and travel documents",
+     "lic_api": null,
+     "pushed_at": "2013-02-01",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "foxanna/mrz_parser",
+     "estrellas": 17,
+     "desc": "Parse MRZ (Machine Readable Zone) from identity documents.",
+     "lic_api": "MIT",
+     "pushed_at": "2026-02-16",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "rakibdevs/mrz-parser",
+     "estrellas": 40,
+     "desc": "A PHP package for MRZ (Machine Readable Zones) code parser for Passport, Visa & Travel Document (TD1 & TD2).",
+     "lic_api": "MIT",
+     "pushed_at": "2026-07-06",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "4Lexsss/mrz-parser-js",
+     "estrellas": 0,
+     "desc": "Passport and ID card MRZ parser. Paste the two or three lines from the bottom of a passport or ID card and get the fields back, with every check digit",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-22",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "snifter/MRZCode.NET",
+     "estrellas": 14,
+     "desc": "MRZ parser for .NET",
+     "lic_api": "MIT",
+     "pushed_at": "2026-05-28",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Mattijah/QKMRZParser",
+     "estrellas": 26,
+     "desc": "Parse MRZ (Machine Readable Zone) from identity documents using Swift.",
+     "lic_api": "MIT",
+     "pushed_at": "2023-10-07",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "aitooling9/mrz-ocr-cleanup-tool",
+     "estrellas": 0,
+     "desc": "MRZ OCR error corrector (runs in your browser). OCR reads an O where a zero should be. The MRZ layout says which positions can only hold digits, so th",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-22",
+     "capa": "documento",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    }
+   ],
+   "capa_si": 27,
+   "v2_si": 0
+  },
+  "sca": {
+   "total_count": 694486,
+   "devueltos": 30,
+   "fichas": [
+    {
+     "slug": "binhnguyennus/awesome-scalability",
+     "estrellas": 76897,
+     "desc": "The Patterns of Scalable, Reliable, and Performant Large-Scale Systems",
+     "lic_api": "MIT",
+     "pushed_at": "2026-01-04",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "scala/scala3",
+     "estrellas": 6348,
+     "desc": "The Scala 3 compiler, also known as Dotty.",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "scala/scala",
+     "estrellas": 14509,
+     "desc": "Scala 2 compiler and standard library. Scala 2 bugs at https://github.com/scala/bug; Scala 3 at https://github.com/scala/scala3",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-24",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "harekrishnarai/Damn-vulnerable-sca",
+     "estrellas": 46,
+     "desc": "Damn Vulnerable SCA Application",
+     "lic_api": null,
+     "pushed_at": "2026-03-30",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "secdev/scapy",
+     "estrellas": 12768,
+     "desc": "Scapy: the Python-based interactive packet manipulation program & library.",
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2026-12-29",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "scaffold-eth/scaffold-eth",
+     "estrellas": 9014,
+     "desc": "🏗 forkable Ethereum dev stack focused on fast product iterations ",
+     "lic_api": "MIT",
+     "pushed_at": "2024-06-04",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "GhostTroops/scan4all",
+     "estrellas": 6237,
+     "desc": "Official repository  vuls Scan: 15000+PoCs; 23 kinds of application password crack; 7000+Web fingerprints; 146 protocols and 90000+ rules Port scannin",
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-11-21",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "We5ter/Scanners-Box",
+     "estrellas": 9300,
+     "desc": "The Ultimate Open-Source Security Arsenal for Hackers, Enterprises, and AI Agents——面向极客、企业与 AI 智能体的全域开源网络安全工具矩阵",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-18",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "scalar/scalar",
+     "estrellas": 16612,
+     "desc": "Scalar is an open-source API platform:　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　🌐 Modern REST API Client　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　📖 Beautif",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-27",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "bee-san/RustScan",
+     "estrellas": 21046,
+     "desc": "🤖 The Modern Port Scanner 🤖",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-28",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "optiv/ScareCrow",
+     "estrellas": 2892,
+     "desc": "ScareCrow - Payload creation framework designed around EDR bypass.",
+     "lic_api": null,
+     "pushed_at": "2023-08-18",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "WongKinYiu/ScaledYOLOv4",
+     "estrellas": 2025,
+     "desc": "Scaled-YOLOv4: Scaling Cross Stage Partial Network",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2024-11-03",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "lauris/awesome-scala",
+     "estrellas": 9271,
+     "desc": "A community driven list of useful Scala libraries, frameworks and software.",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2024-09-20",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ScanNet/ScanNet",
+     "estrellas": 2373,
+     "desc": "",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2025-11-03",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "iammert/ScalingLayout",
+     "estrellas": 3293,
+     "desc": "With Scaling Layout scale your layout on user interaction.",
+     "lic_api": null,
+     "pushed_at": "2026-12-20",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "blackducksoftware/detect",
+     "estrellas": 202,
+     "desc": "Scanning and analysis for Black Duck SCA products.",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "google/osv-scanner",
+     "estrellas": 11901,
+     "desc": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "GavinYellow/SharpSCADA",
+     "estrellas": 3068,
+     "desc": "C# SCADA",
+     "lic_api": "LGPL-3.0",
+     "pushed_at": "2023-01-13",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "plasma-umass/scalene",
+     "estrellas": 13588,
+     "desc": "Scalene: a high-performance, high-precision CPU, GPU, and memory profiler for Python with AI-powered optimization proposals",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "scalaz/scalaz",
+     "estrellas": 4670,
+     "desc": "Principled Functional Programming in Scala",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-28",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "optiscaler/OptiScaler",
+     "estrellas": 13957,
+     "desc": "OptiScaler bridges upscaling/frame gen across GPUs. Supports DLSS2+/XeSS/FSR2+ inputs, replaces native upscalers, enables FSR-FG/XeFG on non-FG titles",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-29",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "anthropics/oss-scanner",
+     "estrellas": 2197,
+     "desc": "",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "XmirrorSecurity/OpenSCA-cli",
+     "estrellas": 1139,
+     "desc": "OpenSCA is an open source software supply chain security solution that supports the detection of open source dependencies, vulnerabilities and license",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-01",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "scverse/scanpy",
+     "estrellas": 2652,
+     "desc": "Single-cell analysis in Python. Scales to >100M cells.",
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-12-24",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "twitter/scala_school",
+     "estrellas": 3678,
+     "desc": "Lessons in the Fundamentals of Scala",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2023-04-10",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "twitter/scalding",
+     "estrellas": 3520,
+     "desc": "A Scala API for Cascading",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2023-05-28",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "scaffold-eth/scaffold-eth-challenges",
+     "estrellas": 661,
+     "desc": "Scaffold-Eth 🏗 Challenges repository",
+     "lic_api": null,
+     "pushed_at": "2024-05-26",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "scalapb/ScalaPB",
+     "estrellas": 1345,
+     "desc": "Protocol buffer compiler for Scala.",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-22",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "greenbone/openvas-scanner",
+     "estrellas": 5042,
+     "desc": "This repository contains the scanner component for Greenbone Community Edition.",
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2026-12-23",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "qiyisoft/sca",
+     "estrellas": 27,
+     "desc": "Spring Cloud Alibaba Source Code",
+     "lic_api": null,
+     "pushed_at": "2021-04-19",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    }
+   ],
+   "capa_si": 3,
+   "v2_si": 0
+  },
+  "pci": {
+   "total_count": 11323,
+   "devueltos": 30,
+   "fichas": [
+    {
+     "slug": "ufrisk/pcileech",
+     "estrellas": 8065,
+     "desc": "Direct Memory Access (DMA) Attack Software",
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-10-05",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "alexforencich/verilog-pcie",
+     "estrellas": 1702,
+     "desc": "Verilog PCI express components",
+     "lic_api": "MIT",
+     "pushed_at": "2024-04-26",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "pciutils/pciutils",
+     "estrellas": 656,
+     "desc": "The PCI Utilities",
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2026-12-05",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ufrisk/pcileech-fpga",
+     "estrellas": 1892,
+     "desc": "FPGA modules used together with the PCILeech Direct Memory Access (DMA) Attack Software",
+     "lic_api": null,
+     "pushed_at": "2026-11-28",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "VoltCyclone/PCILeechFWGenerator",
+     "estrellas": 327,
+     "desc": "Automatically generates custom pcileech firmware locally from real pcie devices",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-28",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ekknod/pcileech-wifi",
+     "estrellas": 795,
+     "desc": "pcileech-fpga with wireless card emulation",
+     "lic_api": null,
+     "pushed_at": "2024-05-28",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "uolter/PCI",
+     "estrellas": 60,
+     "desc": "Programming Collective Intelligence Code",
+     "lic_api": null,
+     "pushed_at": "2016-06-14",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "geerlingguy/raspberry-pi-pcie-devices",
+     "estrellas": 1976,
+     "desc": "Raspberry Pi PCI Express device compatibility database",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-20",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ovh/debian-cis",
+     "estrellas": 1094,
+     "desc": "PCI-DSS compliant Debian 12/13 hardening",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-11-30",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "pciutils/pciids",
+     "estrellas": 401,
+     "desc": "The pci.ids file",
+     "lic_api": null,
+     "pushed_at": "2026-12-27",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "billfarrow/pcimem",
+     "estrellas": 339,
+     "desc": "Simple program to read & write to a pci device from userspace",
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2019-04-07",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Cr4sh/s6_pcie_microblaze",
+     "estrellas": 903,
+     "desc": "PCI Express DIY hacking toolkit for Xilinx SP605. This repository is also home of Hyper-V Backdoor and Boot Backdoor, check readme for links and info",
+     "lic_api": null,
+     "pushed_at": "2026-03-07",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "JPShag/PCILeech-DMA-Firmware",
+     "estrellas": 670,
+     "desc": "The last Pcileech DMA CFW guide you will ever need. Sponsored by DMAPolice.com",
+     "lic_api": null,
+     "pushed_at": "2026-07-17",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "sercanarga/PCILeechGen",
+     "estrellas": 343,
+     "desc": "PCILeech firmware generator tool",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-14",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "WangXuan95/Xilinx-FPGA-PCIe-XDMA-Tutorial",
+     "estrellas": 878,
+     "desc": "Xilinx FPGA PCIe 保姆级教程 ——基于 PCIe XDMA IP核",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2023-09-14",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "xmm7360/xmm7360-pci",
+     "estrellas": 483,
+     "desc": "PCI driver for Fibocom L850-GL modem based on Intel XMM7360 modem",
+     "lic_api": null,
+     "pushed_at": "2024-06-11",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "mgtm98/pcie5_phy",
+     "estrellas": 113,
+     "desc": "PCIE 5.0 Graduation project (Verification Team)",
+     "lic_api": null,
+     "pushed_at": "2024-01-27",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "gnif/LookingGlass",
+     "estrellas": 5825,
+     "desc": "An extremely low latency KVMFR (KVM FrameRelay) implementation for guests with VGA PCI Passthrough.",
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2026-11-06",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "fpgadeveloper/fpga-drive-aximm-pcie",
+     "estrellas": 315,
+     "desc": "Example designs for FPGA Drive FMC",
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-26",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "securitybunker/databunker",
+     "estrellas": 1504,
+     "desc": "Secure Vault for Customer PII/PHI/PCI/KYC Records",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-24",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "KCORES/OCP2PCIe",
+     "estrellas": 364,
+     "desc": "OCP Mezzanine card V2.0 to standard PCIe slot adapter design",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2021-09-17",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "WeitaoZhu/PCI_Express",
+     "estrellas": 150,
+     "desc": "PCI_Express总线经典书籍",
+     "lic_api": null,
+     "pushed_at": "2022-05-13",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "GoogleCloudPlatform/pci-gke-blueprint",
+     "estrellas": 130,
+     "desc": "PCI on GKE Blueprint: PCI Deployable Architecture on Google Cloud and GKE",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2020-10-01",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "eggsampler/PCIeDMA",
+     "estrellas": 152,
+     "desc": "An open source PCIe DMA capture card",
+     "lic_api": "MIT",
+     "pushed_at": "2024-03-11",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "alexforencich/cocotbext-pcie",
+     "estrellas": 220,
+     "desc": "PCI express simulation framework for Cocotb",
+     "lic_api": "MIT",
+     "pushed_at": "2026-08-25",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "16SalomonArs/Pcileech-DMA-NVMe-VMD",
+     "estrellas": 370,
+     "desc": "NVMe firmware featuring real read/write behavior, temperature reporting, and VMD-based device presentation.(DMA)",
+     "lic_api": "MIT",
+     "pushed_at": "2026-07-17",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "JOKOSAHS/DMA-Pcileech",
+     "estrellas": 316,
+     "desc": "DMA-Pcileech-AX200",
+     "lic_api": null,
+     "pushed_at": "2024-12-04",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "16SalomonArs/Pcileech-DMA-Firmware-Guide",
+     "estrellas": 405,
+     "desc": "A practical DMA firmware development guide that remains relevant in 2026—far better than vague, bloated AI-generated tutorials.(DMA)",
+     "lic_api": "MIT",
+     "pushed_at": "2026-07-20",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ljgibbslf/Chinese-Translation-of-PCI-Express-Technology-",
+     "estrellas": 404,
+     "desc": "Chinese Translation on <PCI Express Technology Comprehensive Guide to Generations 1.x, 2.x and 3.0> by Mindshare Mindshare",
+     "lic_api": "MIT",
+     "pushed_at": "2023-03-27",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "PSLmodels/PCI-China",
+     "estrellas": 188,
+     "desc": "Policy Change Index for China (PCI-China)",
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2024-10-04",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    }
+   ],
+   "capa_si": 16,
+   "v2_si": 0
+  },
+  "pix": {
+   "total_count": 218527,
+   "devueltos": 30,
+   "fichas": [
+    {
+     "slug": "phillipi/pix2pix",
+     "estrellas": 10671,
+     "desc": "Image-to-image translation with conditional adversarial nets",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2021-06-06",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "junyanz/pytorch-CycleGAN-and-pix2pix",
+     "estrellas": 25295,
+     "desc": "Image-to-Image Translation in PyTorch",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2025-08-06",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "NVIDIA/pix2pixHD",
+     "estrellas": 6929,
+     "desc": "Synthesizing and manipulating 2048x1024 images with conditional GANs",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2024-11-04",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "affinelayer/pix2pix-tensorflow",
+     "estrellas": 5080,
+     "desc": "Tensorflow port of Image-to-Image Translation with Conditional Adversarial Nets https://phillipi.github.io/pix2pix/",
+     "lic_api": "MIT",
+     "pushed_at": "2021-02-02",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "pixijs/pixijs",
+     "estrellas": 49401,
+     "desc": "The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine.",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-23",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "timothybrooks/instruct-pix2pix",
+     "estrellas": 6880,
+     "desc": "",
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2024-03-03",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "tonybeltramelli/pix2code",
+     "estrellas": 12008,
+     "desc": "pix2code: Generating Code from a Graphical User Interface Screenshot",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2024-05-29",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "StarTrail-org/PixelRAG",
+     "estrellas": 11484,
+     "desc": "https://arxiv.org/abs/2606.28344. The end of web parsing. The beginning of scalable pixel-native search. link: https://pixelrag.ai/",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-26",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "ATH-MaaS/Pixelle-Video",
+     "estrellas": 31168,
+     "desc": "🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-06-14",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "1024pix/pix",
+     "estrellas": 295,
+     "desc": "Service public d'évaluation et de certification des compétences numériques pour tous.",
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-29",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "patch-gg/pixelfx",
+     "estrellas": 14507,
+     "desc": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-13",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "PixelPlayerHQ/PixelPlayer",
+     "estrellas": 7185,
+     "desc": "privacy-first Android music player built with Material 3 Expressive. Play offline, sync lyrics, fine-tune with equalizer presets, and cast to your dev",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-28",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "bacen/pix-api",
+     "estrellas": 3034,
+     "desc": "API Pix: a API do Arranjo de Pagamentos Instantâneos Brasileiro, Pix, criado pelo Banco Central do Brasil.",
+     "lic_api": null,
+     "pushed_at": "2026-12-18",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "eladrich/pixel2style2pixel",
+     "estrellas": 3352,
+     "desc": "Official Implementation for \"Encoding in Style: a StyleGAN Encoder for Image-to-Image Translation\" (CVPR 2021) presenting the pixel2style2pixel (pSp) ",
+     "lic_api": "MIT",
+     "pushed_at": "2022-10-01",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "keijiro/Pix2Pix",
+     "estrellas": 1036,
+     "desc": "Real-time pix2pix implementation with Unity",
+     "lic_api": null,
+     "pushed_at": "2020-05-28",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Pixelkit/PixelKit-Bootstrap-UI-Kits",
+     "estrellas": 4891,
+     "desc": "Free UI Kits built on Bootstrap for any developer that wants to build a cool looking and functional website. Enjoy!",
+     "lic_api": null,
+     "pushed_at": "2020-04-08",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "yenchenlin/pix2pix-tensorflow",
+     "estrellas": 932,
+     "desc": "TensorFlow implementation of \"Image-to-Image Translation Using Conditional Adversarial Networks\".",
+     "lic_api": "MIT",
+     "pushed_at": "2019-09-04",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "PixiEditor/PixiEditor",
+     "estrellas": 8222,
+     "desc": "PixiEditor is a Universal Editor for all your 2D needs",
+     "lic_api": "LGPL-3.0",
+     "pushed_at": "2026-12-17",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "pixel-agents-hq/pixel-agents",
+     "estrellas": 10823,
+     "desc": "A playful way to manage your AI workforce",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-14",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "linuxmint/pix",
+     "estrellas": 280,
+     "desc": "Image management application",
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2026-12-14",
+     "capa": "pago",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "twilio-labs/open-pixel-art",
+     "estrellas": 625,
+     "desc": "A collaborative pixel art project to teach people how to contribute to open-source",
+     "lic_api": "MIT",
+     "pushed_at": "2024-06-14",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "pixelfed/pixelfed",
+     "estrellas": 7182,
+     "desc": "Photo Sharing. For Everyone.",
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-29",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "xuejianxianzun/PixivBatchDownloader",
+     "estrellas": 5945,
+     "desc": "Powerful Pixiv batch downloader. Batch download artworks and novels, filter works, rename when downloading, convert animated images, and more. 浏览器扩展程序",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-11-23",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "Orama-Interactive/Pixelorama",
+     "estrellas": 11628,
+     "desc": "Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to create sprites, tiles, animati",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "capa": "geo",
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "tribalfs/PixelsPub",
+     "estrellas": 201,
+     "desc": "",
+     "lic_api": null,
+     "pushed_at": "2026-12-27",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "johno/pixyll",
+     "estrellas": 2051,
+     "desc": "A simple, beautiful Jekyll theme that's mobile first",
+     "lic_api": "MIT",
+     "pushed_at": "2024-01-05",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "00-Evan/shattered-pixel-dungeon",
+     "estrellas": 7027,
+     "desc": "Shattered Pixel Dungeon is an open-source traditional roguelike dungeon crawler with randomized levels and enemies, and hundreds of items to collect a",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-19",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "badabing2005/PixelFlasher",
+     "estrellas": 2388,
+     "desc": "Pixel™ phone flashing GUI utility with features.",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-29",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "prefix-dev/pixi",
+     "estrellas": 8102,
+     "desc": "Powerful system-level package manager for Linux, macOS and Windows written in Rust – building on top of the Conda ecosystem.",
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-12-29",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    },
+    {
+     "slug": "watabou/pixel-dungeon",
+     "estrellas": 4016,
+     "desc": "Traditional roguelike game with pixel-art graphics and simple interface",
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2019-07-23",
+     "capa": null,
+     "admite_v2": false,
+     "ya_en_la_kb": false
+    }
+   ],
+   "capa_si": 5,
+   "v2_si": 0
+  }
+ }
+}

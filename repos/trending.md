@@ -13,6 +13,42 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 111: **el estrato de DOCUMENTO DE VIAJE (`MRZ` / ICAO 9303): 27 repositorios de dominio en una sola aguja, 22 nuevos tras 110 pasadas, y los ocho que no conceden nada**
+
+🥇🥇 **El estrato más denso que esta KB ha hallado en una aguja.** `MRZ` (*Machine Readable Zone*, la zona de
+lectura mecánica del documento de viaje de la **ICAO 9303**) devolvió **30 fichas: 27 de dominio y 22 nuevas**.
+**Precisión del término `mrz` sobre las 420 fichas de las 14 agujas: 96,3 %**, la más alta de las 14.
+**Toda concesión LEÍDA del fichero**, 22 nombres × 2 ramas = **44 rutas por repo** (`110-D9`).
+
+**14 con concesión permisiva — base utilizable:** `Mattijah/QKMRZScanner` (MIT, 152★) ·
+`Mattijah/QKMRZParser` (MIT) · `image-js/mrz-detection` (MIT, 82★, **detecta** la zona antes de leerla) ·
+`life-in-the-air/MRZScanner` + `MRZParser` (MIT) · `olexale/flutter_mrz_scanner` (MIT) ·
+`yushulx/cmake-cpp-barcode-qrcode-mrz` (MIT) · `mat2718/vision-camera-mrz-scanner` (MIT) ·
+`rakibdevs/mrz-parser` (MIT) · `foxanna/mrz_parser` (MIT) · `snifter/MRZCode.NET` (MIT) ·
+`newtondev/mrz-parser` (MIT, ⚠️ **sin push desde 2017**) · `4Lexsss/mrz-parser-js` y
+`aitooling9/mrz-ocr-cleanup-tool` (MIT, ⚠️ **0★, empujados este mes**) ·
+`mercuriete/android-mrz-reader` (**Apache-2.0**, empujado ayer) ·
+🥇 **`Shreeshrii/tessdata_ocrb` (Apache-2.0, 89★): los datos entrenados OCR-B de Tesseract específicos de MRZ
+— la pieza que falta en casi toda receta de documento.**
+
+🔴 **LO QUE NO ENTRA EN TABLA USABLE, Y SE PUBLICA COMO HUECO:** `alsenet-labs/mrz-scanner` **AGPL-3.0** (121★,
+contamina un SaaS entero) · `uwolfer/mrz-scanner` **GPL-3.0** (45★) ·
+**`DoubangoTelecom/ultimateMRZ-SDK` (205★): 177 bytes de AVISO DE COPYRIGHT, que no es una concesión** ·
+`jllarraz/AndroidPassportReader` (136★), `ZsBT/mrz-java` (73★) y `deft/mrz-parser` (25★): **nada en 44 rutas**.
+
+**Y la aguja `visa`, el caso que dos pasadas venían nombrando sin medir** — es documento **Y** red de pago
+**Y** lista de patrocinio laboral: **21 admitidas, 12 positivos de viaje, precisión 57,1 %**. 🔴 **El repo más
+estrellado del estrato (`AwesomeVisa/awesome-immigration`, 1.508★) no concede nada**, como tampoco
+`Trinkle23897/tuixue.online-visa` (954★), `uxDaniel/visa_rescheduler` (309★) ni `vxwong/spain-visa-monitor`.
+
+🔴 **CINCO SIGLAS DEL VERTICAL, 150 FICHAS, CERO PLATAFORMA NUEVA:** `pms` devuelve **Plex Media Server**,
+`ota` devuelve **Over-The-Air**, `gds` devuelve **GDSII y GDScript**, `crs` devuelve **OWASP Core Rule Set** y
+`rms` devuelve **root mean square**. **Las dos plataformas reales de esta capa (`OCA/pms`, `Kamra-PMS`) se
+hallaron por NOMBRE, no por sigla**, y eso es una instrucción de búsqueda. ⇒ `Patrón 177`.
+
+**El canal obligado, otra vez:** 4 consultas regionales → **0 repositorios, 12.ª pasada consecutiva**; 4
+globales → **0 NUEVOS, 5.ª consecutiva**. **Los 32 de esta pasada salieron de `mrz` y `visa`.**
+
 ## 2026-12-29 — pasada 110: **el estrato de la NORMA DE PLANIFICACIÓN DE VIAJE (`OJP` / `TRIAS`): 11 repositorios nuevos con la concesión LEÍDA, y los DOS repos del organismo de norma sin concesión en 44 rutas**
 
 ### `110-P2d` — Lo que las dos agujas productivas devolvieron, con la licencia leída DEL FICHERO

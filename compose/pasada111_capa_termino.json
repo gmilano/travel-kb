@@ -1,0 +1,168 @@
+{
+ "capas_hoy": {
+  "ruteo": 20,
+  "geo": 24,
+  "normas_transporte": 16,
+  "documento": 21,
+  "pago": 23,
+  "pms_ota_gds": 24
+ },
+ "111-P3a": {
+  "base16": 9,
+  "con_capa_nueva": 16,
+  "veredicto": "ACIERTO"
+ },
+ "111-P3b": {
+  "fp_con": 11,
+  "fp_sin": 0,
+  "tp_con": 9,
+  "tp_sin": 5,
+  "veredicto": "REFUTADA"
+ },
+ "coste_por_termino": {
+  "otp": {
+   "en_vocabulario": true,
+   "capa": "ruteo",
+   "admite": 24,
+   "positivos": 0,
+   "adyacentes": 0,
+   "fp": 24,
+   "precision": 0.0
+  },
+  "h3": {
+   "en_vocabulario": true,
+   "capa": "geo",
+   "admite": 30,
+   "positivos": 0,
+   "adyacentes": 6,
+   "fp": 24,
+   "precision": 0.2
+  },
+  "crs": {
+   "en_vocabulario": true,
+   "capa": "pms_ota_gds",
+   "admite": 15,
+   "positivos": 0,
+   "adyacentes": 1,
+   "fp": 14,
+   "precision": 0.06666666666666667
+  },
+  "rms": {
+   "en_vocabulario": true,
+   "capa": "pms_ota_gds",
+   "admite": 17,
+   "positivos": 0,
+   "adyacentes": 0,
+   "fp": 17,
+   "precision": 0.0
+  },
+  "ota": {
+   "en_vocabulario": true,
+   "capa": "pms_ota_gds",
+   "admite": 23,
+   "positivos": 0,
+   "adyacentes": 0,
+   "fp": 23,
+   "precision": 0.0
+  },
+  "pms": {
+   "en_vocabulario": true,
+   "capa": "pms_ota_gds",
+   "admite": 13,
+   "positivos": 2,
+   "adyacentes": 0,
+   "fp": 11,
+   "precision": 0.15384615384615385
+  },
+  "gds": {
+   "en_vocabulario": true,
+   "capa": "pms_ota_gds",
+   "admite": 10,
+   "positivos": 0,
+   "adyacentes": 0,
+   "fp": 10,
+   "precision": 0.0
+  },
+  "visa": {
+   "en_vocabulario": true,
+   "capa": "documento",
+   "admite": 21,
+   "positivos": 12,
+   "adyacentes": 0,
+   "fp": 9,
+   "precision": 0.5714285714285714
+  },
+  "bsp": {
+   "en_vocabulario": true,
+   "capa": "pago",
+   "admite": 22,
+   "positivos": 0,
+   "adyacentes": 0,
+   "fp": 22,
+   "precision": 0.0
+  },
+  "dtc": {
+   "en_vocabulario": true,
+   "capa": "documento",
+   "admite": 17,
+   "positivos": 0,
+   "adyacentes": 0,
+   "fp": 17,
+   "precision": 0.0
+  },
+  "mrz": {
+   "en_vocabulario": true,
+   "capa": "documento",
+   "admite": 27,
+   "positivos": 26,
+   "adyacentes": 0,
+   "fp": 1,
+   "precision": 0.9629629629629629
+  },
+  "sca": {
+   "en_vocabulario": true,
+   "capa": "pago",
+   "admite": 3,
+   "positivos": 0,
+   "adyacentes": 0,
+   "fp": 3,
+   "precision": 0.0
+  },
+  "pci": {
+   "en_vocabulario": true,
+   "capa": "pago",
+   "admite": 16,
+   "positivos": 0,
+   "adyacentes": 2,
+   "fp": 14,
+   "precision": 0.125
+  },
+  "pix": {
+   "en_vocabulario": true,
+   "capa": "pago",
+   "admite": 3,
+   "positivos": 0,
+   "adyacentes": 1,
+   "fp": 2,
+   "precision": 0.3333333333333333
+  }
+ },
+ "candidatos_a_poda": [
+  "bsp",
+  "crs",
+  "dtc",
+  "gds",
+  "ota",
+  "otp",
+  "rms",
+  "sca"
+ ],
+ "contrafactual_poda": {
+  "admite_antes": 242,
+  "admite_despues": 114,
+  "tp_antes": 38,
+  "tp_despues": 38,
+  "dominio16_despues": 9,
+  "positivos_420": 40
+ }
+}

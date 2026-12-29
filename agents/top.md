@@ -7789,3 +7789,48 @@ roundup no prueba que el proyecto no exista; prueba que ESE slug no existe.**
 `mater1996/travel-planning` (**354★**) y `michaelpersonal/trip-optimizer` (**36★**) **no tienen concesión en
 22 nombres × 2 ramas = 44 rutas**, y la API lo confirma en el primero con `NOASSERTION`. **Se dejan
 inventariados y marcados NO USABLES en encargo**, como el resto de la familia.
+## Pasada 111 (2026-12-29) — una CORRECCIÓN de fila y el agente de trámite
+
+### 🔴 Corrección de una fila publicada: `AutoGPT` NO es MIT a secas
+
+La fila de `Significant-Gravitas/AutoGPT` de esta KB decía **«MIT (insignia)»** — honesta en declarar que la
+licencia venía de la insignia y no del fichero. **Leída la concesión** (`master/LICENSE`, 8.542 bytes), el
+fichero dice literalmente:
+
+> *«All portions of this repository are under one of two licenses. Everything inside the `autogpt_platform`
+> folder is under the **Polyform Shield License**. Everything outside the `autogpt_platform` folder is under
+> the MIT License.»*
+
+| Repo | Licencia publicada antes | Licencia LEÍDA DEL FICHERO | Consecuencia |
+|---|---|---|---|
+| [`Significant-Gravitas/AutoGPT`](https://github.com/Significant-Gravitas/AutoGPT) | `MIT (insignia)` | **DOBLE, por DIRECTORIO: MIT fuera de `autogpt_platform`, Polyform Shield dentro** | la plataforma —lo que un estudio querría reutilizar— **no es MIT** |
+
+🔑 **La frontera de la licencia vive DENTRO del repositorio, en una ruta.** El campo `license` de la API dice
+`NOASSERTION` y **acertó**; la insignia decía MIT y **mintió por omisión**; y mi propio lector por cuerpo
+devolvió `MIT` a secas, que es **el peor de los tres** porque llega con aspecto de medida. ⇒ `Patrón 175`.
+📌 Es la familia del `open-mercato` de `retail` (núcleo MIT + cuatro paquetes `Enterprise Module License`) y
+del `MIT License (code only)` de `nexscope-ai`. **Tercera industria en que aparece; primera vez que esta KB
+lo corrige sobre una fila ya publicada.**
+
+### Agentes de trámite de visado — la capa agentic del documento
+
+> Estos sí son **agentes** y no librerías: sondean un calendario oficial en bucle y **actúan** (reservan,
+> avisan). Es el patrón más cercano a un agente autónomo de viaje con consecuencia real que esta KB ha
+> inventariado, y la frontera de lo admisible la pone **la licencia**, no la capacidad.
+
+| Agente | Repo | Licencia (LEÍDA) | Stars | Patrón agentic |
+|---|---|---|---|---|
+| visa-checker | [`byigitt/visa-checker`](https://github.com/byigitt/visa-checker) | MIT | 408 | *poll → filtra → notifica* sobre calendario Schengen |
+| schengen-appointment-bot | [`bilaltosungit/schengen-visa-appointment-bot`](https://github.com/bilaltosungit/schengen-visa-appointment-bot) | MIT | 218 | *poll → reserva* (actúa, no sólo avisa) |
+| US-visa-appointment-notifier | [`theoomoregbee/US-visa-appointment-notifier`](https://github.com/theoomoregbee/US-visa-appointment-notifier) | MIT | 119 | *poll → notifica* |
+| us-visa-bot | [`jeangnc/us-visa-bot`](https://github.com/jeangnc/us-visa-bot) | 🔴 **PolyForm Noncommercial** | 295 | *poll → reserva*, **y NO se puede usar en un encargo de pago** |
+
+🔴 **El más capaz de los cuatro es el único NO COMERCIAL.** Se publica la fila entera con el motivo, porque
+descubrirlo en la semana 3 de un encargo cuesta mucho más que leerlo aquí.
+
+### Lo que NO se publica como fila, y por qué
+
+De las **420 fichas** de las 14 agujas de esta pasada, **40 son dominio de viaje y 32 eran nuevas**. Las otras
+**380 no entran en ninguna tabla**, aunque `capa_de()` admitiera 243 de ellas. **Rellenar `agents/top.md` con
+`erlang/otp`, `uber/h3` o `MiniMax-AI/MiniMax-H3` porque el filtro de esta KB los admite sería padding con un
+filtro roto por aval.** ⇒ `Patrón 176`.

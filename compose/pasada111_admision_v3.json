@@ -1,0 +1,138 @@
+{
+ "procedencia_capa": "extraido por `ast` de pasada106_capas.py: 4 nodos de 75 de nivel superior; 6 capas, 128 terminos",
+ "V2": [
+  "bus",
+  "coach",
+  "timetable",
+  "transport",
+  "tube",
+  "metro",
+  "stop",
+  "route",
+  "departure",
+  "arrival",
+  "tnds"
+ ],
+ "LIMPIA": [
+  "journey",
+  "planner",
+  "itinerary",
+  "multimodal"
+ ],
+ "CONTAMINADA": [
+  "journey",
+  "planner",
+  "itinerary",
+  "multimodal",
+  "ojp",
+  "trias"
+ ],
+ "denominadores": {
+  "pos_afinado": 16,
+  "neg_trias": 26,
+  "neg_ojp": 18,
+  "neg_siri": 29
+ },
+ "afinado": {
+  "pertenece_v2(11) -- la publicada": {
+   "fn": 13,
+   "tasa_fn": 0.8125,
+   "fn_slugs": [
+    "openTdataCH/ojp-sdk",
+    "VDVde/OJP",
+    "openmove/ojp-middleware",
+    "VDVde/TRIAS",
+    "openTdataCH/ojp-demo-app-src",
+    "openTdataCH/ojp-nova",
+    "kiliankoe/Trias",
+    "openTdataCH/ojp-adapter",
+    "openTdataCH/ojp-ios",
+    "openTdataCH/ojp-js",
+    "bliksemlabs/ojp-java-model",
+    "openTdataCH/ojp-android",
+    "schlpbch/ojp-rest-api"
+   ],
+   "fp_trias": 0,
+   "fp_ojp": 0,
+   "fp_siri": 0
+  },
+  "v2 + LIMPIA (4)": {
+   "fn": 8,
+   "tasa_fn": 0.5,
+   "fn_slugs": [
+    "openTdataCH/ojp-sdk",
+    "VDVde/TRIAS",
+    "openTdataCH/ojp-demo-app-src",
+    "openTdataCH/ojp-nova",
+    "kiliankoe/Trias",
+    "openTdataCH/ojp-js",
+    "bliksemlabs/ojp-java-model",
+    "openTdataCH/ojp-android"
+   ],
+   "fp_trias": 0,
+   "fp_ojp": 0,
+   "fp_siri": 0
+  },
+  "v2 + CONTAMINADA (6)": {
+   "fn": 0,
+   "tasa_fn": 0.0,
+   "fn_slugs": [],
+   "fp_trias": 11,
+   "fp_ojp": 11,
+   "fp_siri": 0
+  }
+ },
+ "111-P1a": {
+  "medido": 0.5,
+  "bar": 0.2,
+  "tasa_base": 0.8125,
+  "veredicto": "REFUTADA"
+ },
+ "111-P1b": {
+  "medido": 11,
+  "bar": 10,
+  "veredicto": "ACIERTO"
+ },
+ "111-P1c": {
+  "medido": 0,
+  "bar_base": 0,
+  "veredicto": "ACIERTO"
+ },
+ "validacion_138": {
+  "mrz": {
+   "positivos": 27,
+   "negativos": 3,
+   "cobrable": true,
+   "fn_v2_limpia": 27,
+   "tasa_fn": 1.0,
+   "fp_v2_limpia": 0,
+   "tasa_fp": 0.0,
+   "fn_compuesto": 1,
+   "tasa_fn_compuesto": 0.037037037037037035,
+   "fp_compuesto": 1,
+   "tasa_fp_compuesto": 0.3333333333333333
+  },
+  "visa": {
+   "positivos": 11,
+   "negativos": 19,
+   "cobrable": true,
+   "fn_v2_limpia": 11,
+   "tasa_fn": 1.0,
+   "fp_v2_limpia": 0,
+   "tasa_fp": 0.0,
+   "fn_compuesto": 1,
+   "tasa_fn_compuesto": 0.09090909090909091,
+   "fp_compuesto": 10,
+   "tasa_fp_compuesto": 0.5263157894736842
+  }
+ },
+ "111-P1d": {
+  "fn_afinado": 0.5,
+  "fn_validacion_max": 1.0,
+  "agujas_cobrables": [
+   "mrz",
+   "visa"
+  ],
+  "veredicto": "ACIERTO"
+ }
+}
