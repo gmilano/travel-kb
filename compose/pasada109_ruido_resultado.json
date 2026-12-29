@@ -1,0 +1,370 @@
+{
+ "serie": 49,
+ "id_publicado": 49,
+ "serie_pasada_anterior": 48,
+ "campo_rotation_json": 23,
+ "ids_por_debajo_del_campo": 26,
+ "regla": "obligacion 124: serie(N-1) del ARTEFACTO + 1, nunca el campo",
+ "slugs_ya_en_la_kb": 1815,
+ "sondas": [
+  {
+   "aguja": "SIRI NeTEx",
+   "total_count": 20,
+   "devueltos": 20,
+   "DOMINIO_si": 16,
+   "DOMINIO_no": 4,
+   "si_con_pertenece": 3,
+   "ya_en_la_kb": 7,
+   "NUEVOS_de_dominio": 9,
+   "mediana_estrellas": 0.0,
+   "si": [
+    {
+     "slug": "motis-project/motis",
+     "estrellas": 666,
+     "desc": "multimodal routing, geocoding, and map tiles",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29T13:26:28Z",
+     "ya_en_la_kb": true,
+     "admite_v2": true,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "etalab/transport-profil-netex-fr",
+     "estrellas": 27,
+     "desc": "Le contenu des normes des données de transport présentes sur le site https://normes.transport.data.gouv.fr.",
+     "lic_api": null,
+     "pushed_at": "2026-12-24T22:20:24Z",
+     "ya_en_la_kb": true,
+     "admite_v2": true,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "entur/profile-examples",
+     "estrellas": 18,
+     "desc": "XML files exemplifying the Nordic NeTEx and SIRI profile",
+     "lic_api": "CC-BY-4.0",
+     "pushed_at": "2026-12-22T11:01:54Z",
+     "ya_en_la_kb": true,
+     "admite_v2": true,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "napcore-tools/web-awesome_napcore_tools",
+     "estrellas": 8,
+     "desc": "A public catalogue of mobility data tools for European transport systems",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-12T13:59:12Z",
+     "ya_en_la_kb": true,
+     "admite_v2": true,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "Spillgebees/Transmodel",
+     "estrellas": 3,
+     "desc": "Strongly-typed C# XML bindings for European public transport standards (NeTEx, SIRI, ...).",
+     "lic_api": "EUPL-1.2",
+     "pushed_at": "2026-12-03T23:40:59Z",
+     "ya_en_la_kb": true,
+     "admite_v2": true,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "cefriel/convergo",
+     "estrellas": 3,
+     "desc": "Chimera Converter from GTFS/GTFS(-RT) to the Italian Profiles of NeTEx and SIRI",
+     "lic_api": "EUPL-1.2",
+     "pushed_at": "2025-10-23T07:00:12Z",
+     "ya_en_la_kb": true,
+     "admite_v2": true,
+     "admite_pertenece": true
+    },
+    {
+     "slug": "noi-techpark/transmodel-api",
+     "estrellas": 2,
+     "desc": "Transmodel (NeTEx and SIRI) wrapper for Open Data Hub",
+     "lic_api": null,
+     "pushed_at": "2026-11-26T13:47:37Z",
+     "ya_en_la_kb": true,
+     "admite_v2": true,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "reidsneo/netex-siri",
+     "estrellas": 0,
+     "desc": "Netherland NeTEX Siri Implementation PoC",
+     "lic_api": null,
+     "pushed_at": "2021-06-14T10:14:31Z",
+     "ya_en_la_kb": false,
+     "admite_v2": true,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "gatemezing/netex-siri2lc",
+     "estrellas": 0,
+     "desc": "",
+     "lic_api": "MIT",
+     "pushed_at": "2026-02-08T13:22:03Z",
+     "ya_en_la_kb": false,
+     "admite_v2": true,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "jasperro/dris_rs",
+     "estrellas": 0,
+     "desc": "Use NeTEx and SIRI to create a DRIS",
+     "lic_api": "MIT",
+     "pushed_at": "2026-03-26T21:30:41Z",
+     "ya_en_la_kb": false,
+     "admite_v2": true,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "larstomas/NeTEx-SIRI-data",
+     "estrellas": 0,
+     "desc": "",
+     "lic_api": null,
+     "pushed_at": "2019-10-15T11:34:55Z",
+     "ya_en_la_kb": false,
+     "admite_v2": true,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "luclu7/siri-next-departures-cli",
+     "estrellas": 0,
+     "desc": "CLI pour obtenir les prochains départs via SIRI",
+     "lic_api": null,
+     "pushed_at": "2025-05-23T16:59:32Z",
+     "ya_en_la_kb": false,
+     "admite_v2": true,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "bozsikarmand/budapest-transit-delays-siri-netex",
+     "estrellas": 0,
+     "desc": "Convert GTFS and GTFS Realtime to NeTEx and SIRI ET/SX, validated against the official XSDs",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-17T21:54:45Z",
+     "ya_en_la_kb": false,
+     "admite_v2": true,
+     "admite_pertenece": true
+    },
+    {
+     "slug": "hfjelstad/nordic-profile-change-and-control",
+     "estrellas": 0,
+     "desc": "Nordic Profile Change and Control Board for NeTEx, SIRI and Nordic data packages",
+     "lic_api": null,
+     "pushed_at": "2026-12-21T16:27:49Z",
+     "ya_en_la_kb": false,
+     "admite_v2": true,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "Henningzen/clj-transmodel",
+     "estrellas": 0,
+     "desc": "Public transport standards NeTEx, SIRI (ET, SX, VM) under CEN/TC 278, Transmodel reference model (EN 12896)",
+     "lic_api": "EPL-1.0",
+     "pushed_at": "2026-08-25T20:52:46Z",
+     "ya_en_la_kb": false,
+     "admite_v2": true,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "polyxml/polyxml-transit-examples",
+     "estrellas": 0,
+     "desc": "Transit data integration examples using PolyXML.",
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-30T17:16:41Z",
+     "ya_en_la_kb": false,
+     "admite_v2": true,
+     "admite_pertenece": true
+    }
+   ],
+   "no": [
+    {
+     "slug": "dbinfrago/openstation-docs",
+     "estrellas": 40,
+     "desc": "Documentation for DB InfraGO's OpenStation API.",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-11-30T12:53:47Z",
+     "ya_en_la_kb": true,
+     "admite_v2": false,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "cefriel/tangent-model",
+     "estrellas": 2,
+     "desc": "TANGENT ontology for the TANGENT Reference Conceptual Model",
+     "lic_api": "CC-BY-4.0",
+     "pushed_at": "2025-03-28T16:27:08Z",
+     "ya_en_la_kb": false,
+     "admite_v2": false,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "BISONNL/export",
+     "estrellas": 1,
+     "desc": "Exports van centrale BISON / DOVA gegevens",
+     "lic_api": null,
+     "pushed_at": "2026-07-02T14:53:43Z",
+     "ya_en_la_kb": false,
+     "admite_v2": false,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "BISONNL/predefined",
+     "estrellas": 0,
+     "desc": "Voorgedefinieerde lijsten en enumeraties",
+     "lic_api": null,
+     "pushed_at": "2023-11-29T18:05:11Z",
+     "ya_en_la_kb": false,
+     "admite_v2": false,
+     "admite_pertenece": false
+    }
+   ]
+  },
+  {
+   "aguja": "SIRI-SX",
+   "total_count": 8,
+   "devueltos": 8,
+   "DOMINIO_si": 7,
+   "DOMINIO_no": 1,
+   "si_con_pertenece": 1,
+   "ya_en_la_kb": 1,
+   "NUEVOS_de_dominio": 6,
+   "mediana_estrellas": 0,
+   "si": [
+    {
+     "slug": "malkreide/swiss-transport-mcp",
+     "estrellas": 8,
+     "desc": "MCP Server for Swiss public transport – OJP journey planner, real-time departures, disruptions, occupancy, ticket prices, train formations and open data from opentransportdata.swiss",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-11T18:27:00Z",
+     "ya_en_la_kb": true,
+     "admite_v2": true,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "openTdataCH/siri-sx-situation-monitor",
+     "estrellas": 7,
+     "desc": "",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-21T14:50:21Z",
+     "ya_en_la_kb": false,
+     "admite_v2": true,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "openTdataCH/siri-sx-map",
+     "estrellas": 2,
+     "desc": "SIRI-SX map client/server",
+     "lic_api": "MIT",
+     "pushed_at": "2026-05-12T08:59:47Z",
+     "ya_en_la_kb": false,
+     "admite_v2": true,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "hfjelstad/Profile_Documentation_SIRI",
+     "estrellas": 0,
+     "desc": "Nordic SIRI Profile Documentation - Real-time public transport data exchange (SIRI-ET, SIRI-SX, SIRI-VM)",
+     "lic_api": null,
+     "pushed_at": "2026-04-14T07:23:14Z",
+     "ya_en_la_kb": false,
+     "admite_v2": true,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "openTdataCH/siri-sx",
+     "estrellas": 0,
+     "desc": "SIRI-SX tools, demos, and documentation for public transport situation data",
+     "lic_api": null,
+     "pushed_at": "2026-10-27T21:33:53Z",
+     "ya_en_la_kb": false,
+     "admite_v2": true,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "bozsikarmand/budapest-transit-delays-siri-netex",
+     "estrellas": 0,
+     "desc": "Convert GTFS and GTFS Realtime to NeTEx and SIRI ET/SX, validated against the official XSDs",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-17T21:54:45Z",
+     "ya_en_la_kb": false,
+     "admite_v2": true,
+     "admite_pertenece": true
+    },
+    {
+     "slug": "Henningzen/clj-transmodel",
+     "estrellas": 0,
+     "desc": "Public transport standards NeTEx, SIRI (ET, SX, VM) under CEN/TC 278, Transmodel reference model (EN 12896)",
+     "lic_api": "EPL-1.0",
+     "pushed_at": "2026-08-25T20:52:46Z",
+     "ya_en_la_kb": false,
+     "admite_v2": true,
+     "admite_pertenece": false
+    }
+   ],
+   "no": [
+    {
+     "slug": "Sirius-sxy/Sirius-sxy.github.io",
+     "estrellas": 1,
+     "desc": "",
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-22T15:32:39Z",
+     "ya_en_la_kb": false,
+     "admite_v2": false,
+     "admite_pertenece": false
+    }
+   ]
+  },
+  {
+   "aguja": "SIRI realtime transport",
+   "total_count": 2,
+   "devueltos": 2,
+   "DOMINIO_si": 2,
+   "DOMINIO_no": 0,
+   "si_con_pertenece": 1,
+   "ya_en_la_kb": 1,
+   "NUEVOS_de_dominio": 1,
+   "mediana_estrellas": 10.5,
+   "si": [
+    {
+     "slug": "enroute-mobi/ara",
+     "estrellas": 21,
+     "desc": "Ara is a golang server for real-time public transport data exchange, using the SIRI protocol.",
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-11-14T03:55:39Z",
+     "ya_en_la_kb": true,
+     "admite_v2": true,
+     "admite_pertenece": false
+    },
+    {
+     "slug": "hupe1980/siri-transit",
+     "estrellas": 0,
+     "desc": "SIRI (EN 15531) for Rust and Python: live public transport data: arrivals, journeys, vehicle positions and disruptions",
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29T13:38:12Z",
+     "ya_en_la_kb": false,
+     "admite_v2": true,
+     "admite_pertenece": true
+    }
+   ],
+   "no": []
+  }
+ ],
+ "109-P4a": {
+  "bajas": 3,
+  "bar": 2,
+  "veredicto": "ACIERTO"
+ },
+ "109-P4b": {
+  "nuevos": 16,
+  "bar": 1,
+  "veredicto": "ACIERTO"
+ },
+ "109-P4c": {
+  "confirman": 3,
+  "bar": 1,
+  "veredicto": "ACIERTO"
+ }
+}

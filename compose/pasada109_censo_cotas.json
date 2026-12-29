@@ -1,0 +1,763 @@
+{
+ "109-P2a": {
+  "ids_totales": 131,
+  "ids_tasa": 28,
+  "fraccion": 0.21374045801526717,
+  "bar": 0.4,
+  "veredicto": "REFUTADA"
+ },
+ "109-P2b": {
+  "ids_fila": 18,
+  "lista": [
+   "104-P1c",
+   "104-P5b",
+   "105-P1a",
+   "105-P1b",
+   "105-P2a",
+   "105-P2b",
+   "105-P3b",
+   "105-P4a",
+   "105-P4c",
+   "107-P1a",
+   "107-P3a",
+   "107-P3b",
+   "107-P4a",
+   "108-P1a",
+   "108-P3a",
+   "108-P3b",
+   "108-P4a",
+   "108-P4b"
+  ],
+  "bar": 8,
+  "por_pasada": {
+   "104": [
+    "104-P1c",
+    "104-P5b"
+   ],
+   "105": [
+    "105-P1a",
+    "105-P1b",
+    "105-P2a",
+    "105-P2b",
+    "105-P3b",
+    "105-P4a",
+    "105-P4c"
+   ],
+   "107": [
+    "107-P1a",
+    "107-P3a",
+    "107-P3b",
+    "107-P4a"
+   ],
+   "108": [
+    "108-P1a",
+    "108-P3a",
+    "108-P3b",
+    "108-P4a",
+    "108-P4b"
+   ]
+  },
+  "veredicto": "ACIERTO"
+ },
+ "109-P6": {
+  "tabla": [
+   {
+    "denominador": "oro ciego de la 108",
+    "sellado": 58,
+    "rederivado": 58,
+    "cuadra": true
+   },
+   {
+    "denominador": "positivos de oro",
+    "sellado": 55,
+    "rederivado": 55,
+    "cuadra": true
+   },
+   {
+    "denominador": "negativos de oro",
+    "sellado": 3,
+    "rederivado": 3,
+    "cuadra": true
+   },
+   {
+    "denominador": "lote de las seis agujas",
+    "sellado": 98,
+    "rederivado": 98,
+    "cuadra": true
+   },
+   {
+    "denominador": "celdas con bytes Y familia",
+    "sellado": 1710,
+    "rederivado": 1712,
+    "cuadra": false
+   },
+   {
+    "denominador": "celdas < 500 B",
+    "sellado": 12,
+    "rederivado": 12,
+    "cuadra": true
+   }
+  ],
+  "difieren_de_los_cuatro": 1,
+  "bar": 0,
+  "tasa_base": 1.0,
+  "veredicto": "REFUTADA"
+ },
+ "ids_censados": {
+  "100-P1": {
+   "pasada": "100",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "100-P1a": {
+   "pasada": "100",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "100-P1b": {
+   "pasada": "100",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "100-P1c": {
+   "pasada": "100",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "100-P2": {
+   "pasada": "100",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "100-P2b": {
+   "pasada": "100",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "100-P3": {
+   "pasada": "100",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "100-P3a": {
+   "pasada": "100",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "100-P3b": {
+   "pasada": "100",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "100-P4": {
+   "pasada": "100",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "101-P1": {
+   "pasada": "101",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "101-P1a": {
+   "pasada": "101",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "101-P1b": {
+   "pasada": "101",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "101-P1c": {
+   "pasada": "101",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "101-P2": {
+   "pasada": "101",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "101-P2a": {
+   "pasada": "101",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "101-P2b": {
+   "pasada": "101",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "101-P3": {
+   "pasada": "101",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "101-P3a": {
+   "pasada": "101",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "101-P3b": {
+   "pasada": "101",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "102-P1": {
+   "pasada": "102",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "102-P1a": {
+   "pasada": "102",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "102-P1b": {
+   "pasada": "102",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "102-P1c": {
+   "pasada": "102",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "102-P2": {
+   "pasada": "102",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "102-P2a": {
+   "pasada": "102",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "102-P2b": {
+   "pasada": "102",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "102-P3": {
+   "pasada": "102",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "102-P3a": {
+   "pasada": "102",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "102-P4": {
+   "pasada": "102",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "102-P4a": {
+   "pasada": "102",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "102-P4b": {
+   "pasada": "102",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "103-P1": {
+   "pasada": "103",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "103-P1a": {
+   "pasada": "103",
+   "es_tasa": true,
+   "es_fila": false
+  },
+  "103-P1b": {
+   "pasada": "103",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "103-P1c": {
+   "pasada": "103",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "103-P2": {
+   "pasada": "103",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "103-P2a": {
+   "pasada": "103",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "103-P2b": {
+   "pasada": "103",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "103-P2c": {
+   "pasada": "103",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "103-P3": {
+   "pasada": "103",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "103-P3a": {
+   "pasada": "103",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "103-P3b": {
+   "pasada": "103",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "103-P4": {
+   "pasada": "103",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "103-P4a": {
+   "pasada": "103",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "104-P1": {
+   "pasada": "104",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "104-P1a": {
+   "pasada": "104",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "104-P1b": {
+   "pasada": "104",
+   "es_tasa": true,
+   "es_fila": false
+  },
+  "104-P1c": {
+   "pasada": "104",
+   "es_tasa": true,
+   "es_fila": true
+  },
+  "104-P2": {
+   "pasada": "104",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "104-P2a": {
+   "pasada": "104",
+   "es_tasa": true,
+   "es_fila": false
+  },
+  "104-P2b": {
+   "pasada": "104",
+   "es_tasa": true,
+   "es_fila": false
+  },
+  "104-P3": {
+   "pasada": "104",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "104-P3a": {
+   "pasada": "104",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "104-P3b": {
+   "pasada": "104",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "104-P4": {
+   "pasada": "104",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "104-P4a": {
+   "pasada": "104",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "104-P4b": {
+   "pasada": "104",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "104-P5": {
+   "pasada": "104",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "104-P5a": {
+   "pasada": "104",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "104-P5b": {
+   "pasada": "104",
+   "es_tasa": true,
+   "es_fila": true
+  },
+  "104-P5c": {
+   "pasada": "104",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "105-P1": {
+   "pasada": "105",
+   "es_tasa": true,
+   "es_fila": false
+  },
+  "105-P1a": {
+   "pasada": "105",
+   "es_tasa": true,
+   "es_fila": true
+  },
+  "105-P1b": {
+   "pasada": "105",
+   "es_tasa": true,
+   "es_fila": true
+  },
+  "105-P1c": {
+   "pasada": "105",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "105-P2": {
+   "pasada": "105",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "105-P2a": {
+   "pasada": "105",
+   "es_tasa": true,
+   "es_fila": true
+  },
+  "105-P2b": {
+   "pasada": "105",
+   "es_tasa": true,
+   "es_fila": true
+  },
+  "105-P3": {
+   "pasada": "105",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "105-P3a": {
+   "pasada": "105",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "105-P3b": {
+   "pasada": "105",
+   "es_tasa": true,
+   "es_fila": true
+  },
+  "105-P4": {
+   "pasada": "105",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "105-P4a": {
+   "pasada": "105",
+   "es_tasa": true,
+   "es_fila": true
+  },
+  "105-P4b": {
+   "pasada": "105",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "105-P4c": {
+   "pasada": "105",
+   "es_tasa": true,
+   "es_fila": true
+  },
+  "105-P5": {
+   "pasada": "105",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "105-P5a": {
+   "pasada": "105",
+   "es_tasa": true,
+   "es_fila": false
+  },
+  "105-P5b": {
+   "pasada": "105",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "105-P6": {
+   "pasada": "105",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "105-P6a": {
+   "pasada": "105",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "105-P6b": {
+   "pasada": "105",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "106-P1": {
+   "pasada": "106",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "106-P1a": {
+   "pasada": "106",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "106-P1b": {
+   "pasada": "106",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "106-P1c": {
+   "pasada": "106",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "106-P1d": {
+   "pasada": "106",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "106-P2": {
+   "pasada": "106",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "106-P2a": {
+   "pasada": "106",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "106-P2b": {
+   "pasada": "106",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "106-P3": {
+   "pasada": "106",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "106-P3a": {
+   "pasada": "106",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "106-P3b": {
+   "pasada": "106",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "106-P4": {
+   "pasada": "106",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "106-P4a": {
+   "pasada": "106",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "106-P4b": {
+   "pasada": "106",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "106-P4c": {
+   "pasada": "106",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "107-P1": {
+   "pasada": "107",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "107-P1a": {
+   "pasada": "107",
+   "es_tasa": true,
+   "es_fila": true
+  },
+  "107-P1b": {
+   "pasada": "107",
+   "es_tasa": true,
+   "es_fila": false
+  },
+  "107-P1c": {
+   "pasada": "107",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "107-P2": {
+   "pasada": "107",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "107-P2a": {
+   "pasada": "107",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "107-P2b": {
+   "pasada": "107",
+   "es_tasa": true,
+   "es_fila": false
+  },
+  "107-P3": {
+   "pasada": "107",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "107-P3a": {
+   "pasada": "107",
+   "es_tasa": true,
+   "es_fila": true
+  },
+  "107-P3b": {
+   "pasada": "107",
+   "es_tasa": true,
+   "es_fila": true
+  },
+  "107-P4": {
+   "pasada": "107",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "107-P4a": {
+   "pasada": "107",
+   "es_tasa": true,
+   "es_fila": true
+  },
+  "107-P5": {
+   "pasada": "107",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "107-P5a": {
+   "pasada": "107",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "107-P5b": {
+   "pasada": "107",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "107-P5c": {
+   "pasada": "107",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "108-P1": {
+   "pasada": "108",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "108-P1a": {
+   "pasada": "108",
+   "es_tasa": true,
+   "es_fila": true
+  },
+  "108-P1b": {
+   "pasada": "108",
+   "es_tasa": true,
+   "es_fila": false
+  },
+  "108-P1c": {
+   "pasada": "108",
+   "es_tasa": true,
+   "es_fila": false
+  },
+  "108-P1d": {
+   "pasada": "108",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "108-P2": {
+   "pasada": "108",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "108-P2a": {
+   "pasada": "108",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "108-P2b": {
+   "pasada": "108",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "108-P2c": {
+   "pasada": "108",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "108-P3": {
+   "pasada": "108",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "108-P3a": {
+   "pasada": "108",
+   "es_tasa": true,
+   "es_fila": true
+  },
+  "108-P3b": {
+   "pasada": "108",
+   "es_tasa": true,
+   "es_fila": true
+  },
+  "108-P4": {
+   "pasada": "108",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "108-P4a": {
+   "pasada": "108",
+   "es_tasa": true,
+   "es_fila": true
+  },
+  "108-P4b": {
+   "pasada": "108",
+   "es_tasa": true,
+   "es_fila": true
+  },
+  "108-P5": {
+   "pasada": "108",
+   "es_tasa": false,
+   "es_fila": false
+  },
+  "108-P5a": {
+   "pasada": "108",
+   "es_tasa": false,
+   "es_fila": true
+  },
+  "108-P5b": {
+   "pasada": "108",
+   "es_tasa": false,
+   "es_fila": false
+  }
+ }
+}

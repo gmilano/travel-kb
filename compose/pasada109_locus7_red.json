@@ -1,0 +1,182 @@
+{
+ "celdas": 12,
+ "pares_distintos": 7,
+ "109-P3a": {
+  "pares": 7,
+  "bar": [
+   4,
+   10
+  ],
+  "veredicto": "ACIERTO"
+ },
+ "109-P3b": {
+  "alcanzados": 6,
+  "con_url": 4,
+  "tasa": 0.6666666666666666,
+  "bar": 0.5,
+  "tasa_base_url_en_celda": 0.0,
+  "veredicto": "ACIERTO"
+ },
+ "109-P3c": {
+  "no_alcanzados": 1,
+  "bar": 1,
+  "veredicto": "ACIERTO"
+ },
+ "bytes_no_cuadran": [
+  {
+   "slug": "sebastienrousseau/camt053",
+   "citados": 199,
+   "reales": 200
+  },
+  {
+   "slug": "muneeb-io/skycargo-oss",
+   "citados": 254,
+   "reales": 1338
+  }
+ ],
+ "detalle": [
+  {
+   "slug": "HL7/fhir-ips",
+   "bytes": 167,
+   "sha_citado": "4bbeba0e466d",
+   "celdas": [
+    "repos/foundations.md:3594",
+    "repos/foundations.md:3661"
+   ],
+   "estado": "200",
+   "lectura": {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "bytes_reales": 167,
+    "bytes_citados": 167,
+    "cuadran": true,
+    "CONTIENE_URL": true,
+    "urls": [
+     "http://hl7.org/fhir/license.html"
+    ],
+    "texto": "Copyright (c) 2017, HL7\n\nThis document is licensed under the terms of HL7's FHIR license.\nhttp://hl7.org/fhir/license.html\n\nCreative Commons \"No Rights Reserved\" (CC0)"
+   }
+  },
+  {
+   "slug": "HL7/davinci-pas",
+   "bytes": 167,
+   "sha_citado": "4bbeba0e466d",
+   "celdas": [
+    "repos/foundations.md:3877"
+   ],
+   "estado": "200",
+   "lectura": {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "bytes_reales": 167,
+    "bytes_citados": 167,
+    "cuadran": true,
+    "CONTIENE_URL": true,
+    "urls": [
+     "http://hl7.org/fhir/license.html"
+    ],
+    "texto": "Copyright (c) 2017, HL7\n\nThis document is licensed under the terms of HL7's FHIR license.\nhttp://hl7.org/fhir/license.html\n\nCreative Commons \"No Rights Reserved\" (CC0)"
+   }
+  },
+  {
+   "slug": "sebastienrousseau/camt053",
+   "bytes": 199,
+   "sha_citado": null,
+   "celdas": [
+    "repos/foundations.md:1912"
+   ],
+   "estado": "200",
+   "lectura": {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes_reales": 200,
+    "bytes_citados": 199,
+    "cuadran": false,
+    "CONTIENE_URL": false,
+    "urls": [],
+    "texto": "This project is dual-licensed under either of:\n\n  * Apache License, Version 2.0 — see LICENSE-APACHE\n  * MIT license — see LICENSE-MIT\n\nat your option.\n\nSPDX-License-Identifier: Apache-2.0 OR MIT"
+   }
+  },
+  {
+   "slug": "gadec-uk/departures-board",
+   "bytes": 225,
+   "sha_citado": null,
+   "celdas": [
+    "agents/top.md:4883",
+    "repos/trending.md:2764",
+    "intel/trends.md:8363",
+    "compose/patterns.md:8234"
+   ],
+   "estado": "200",
+   "lectura": {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes_reales": 225,
+    "bytes_citados": 225,
+    "cuadran": true,
+    "CONTIENE_URL": true,
+    "urls": [
+     "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    ],
+    "texto": "This work is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.\n\nCopyright (c) 2025 Gadec Software\n\nTo view a copy of this license, visit https://creativecommons.o"
+   }
+  },
+  {
+   "slug": "eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework",
+   "bytes": 249,
+   "sha_citado": null,
+   "celdas": [
+    "repos/trending.md:6937"
+   ],
+   "estado": "200",
+   "lectura": {
+    "rama": "main",
+    "fichero": "LICENCE",
+    "bytes_reales": 249,
+    "bytes_citados": 249,
+    "cuadran": true,
+    "CONTIENE_URL": true,
+    "urls": [
+     "http://creativecommons.org/licenses/by/4.0/"
+    ],
+    "texto": "# Licence\n\nThe European Digital Identity Wallet Architecture and Reference Framework © 2026\nby European Commission is licenced under Attribution 4.0 International. To view\na copy of this licence, visi"
+   }
+  },
+  {
+   "slug": null,
+   "bytes": 249,
+   "sha_citado": null,
+   "celdas": [
+    "compose/patterns.md:264"
+   ],
+   "estado": "SIN SLUG EN LA FILA"
+  },
+  {
+   "slug": "muneeb-io/skycargo-oss",
+   "bytes": 254,
+   "sha_citado": "82d976a4ba54",
+   "celdas": [
+    "agents/top.md:6295",
+    "verticals/solutions.md:3726"
+   ],
+   "estado": "200",
+   "lectura": {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes_reales": 1338,
+    "bytes_citados": 254,
+    "cuadran": false,
+    "CONTIENE_URL": false,
+    "urls": [],
+    "texto": "MIT License\n\nCopyright (c) 2026 SkyCargo OSS contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Softwa"
+   }
+  }
+ ],
+ "109-D5_acusacion_retirada": {
+  "acusado": "2 de 6 celdas citan bytes que no cuadran con el fichero real",
+  "veredicto": "🔴 FALSO POSITIVO LAS DOS. La KB tenia razon en ambas.",
+  "muneeb-io/skycargo-oss": "la celda cita DOS cifras -- `MIT + AVISO DE TERCERO de 254 B` y `1.338 B` -- y mi regex tomo la PRIMERA. 254 B es el tamanyo del AVISO ANYADIDO, no del fichero; 1.338 B es el fichero, y es exactamente lo que medi. El referente de una cifra de bytes puede ser un FRAGMENTO del fichero.",
+  "sebastienrousseau/camt053": "199 B es el fichero SIN el salto de linea final; 200 B es con el. Medido: len=200, termina en \\n, len sin \\n = 199. Convencion de conteo, no error.",
+  "leccion": "la familia de `89-D4` de retail: nada lo detecto salvo MIRAR A QUE SE REFIERE el numero. Una cifra de bytes sin su REFERENTE no es comparable con otra cifra de bytes."
+ }
+}

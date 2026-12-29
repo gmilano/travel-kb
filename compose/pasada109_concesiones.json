@@ -1,0 +1,62 @@
+[
+ {
+  "slug": "alibaba-flyai/flyai-skill",
+  "rama": "main",
+  "fichero": "LICENSE",
+  "bytes": 1070,
+  "familia_LEIDA": "MIT",
+  "familias_vistas": [
+   "MIT"
+  ],
+  "primera_linea": "MIT License",
+  "n_ficheros": 1,
+  "TODAS_LAS_FAMILIAS": [
+   "MIT"
+  ],
+  "REPARTO_DOBLE": false,
+  "ficheros": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1070,
+    "familia_LEIDA": "MIT",
+    "familias_vistas": [
+     "MIT"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "Trunks820/Yuntu",
+  "rama": "main",
+  "fichero": "LICENSE",
+  "bytes": 1066,
+  "familia_LEIDA": "MIT",
+  "familias_vistas": [
+   "MIT"
+  ],
+  "primera_linea": "MIT License",
+  "n_ficheros": 1,
+  "TODAS_LAS_FAMILIAS": [
+   "MIT"
+  ],
+  "REPARTO_DOBLE": false,
+  "ficheros": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1066,
+    "familia_LEIDA": "MIT",
+    "familias_vistas": [
+     "MIT"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "michaelpersonal/trip-optimizer",
+  "familia_LEIDA": null,
+  "fichero": null,
+  "nota": "sin fichero de concesion en 20 nombres x 2 ramas"
+ }
+]
