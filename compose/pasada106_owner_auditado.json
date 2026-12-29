@@ -1,0 +1,133 @@
+{
+ "descartados_por_owner": 34,
+ "VEREDICTO_LEIDO": {
+  "filler": 32,
+  "artefacto_real": 2,
+  "reales_nombradas": [
+   "alivnavc/Fligh-Search-MCP-Server",
+   "alivnavc/Gen-AI-Travel-Agent"
+  ],
+  "precision_contra_filler": 0.9412,
+  "pertenece_los_da_por_buenos": 34,
+  "deteccion_de_pertenece_sobre_el_filler": 0.0
+ },
+ "con_marca_de_agencia": [
+  "ssrm9055/B2B-Travel-Portal-Software-",
+  "nickb4924/Galileo-Flight-Reservation-System",
+  "nickb4924/Flight-Ticketing-System",
+  "nickb4924/Airline-API",
+  "nickb4924/Amadeus-API-Integration",
+  "nickb4924/White-Label-Solutions",
+  "jack0kk/Online-Flight-Reservation-System",
+  "ssrm9055/Tour-Booking-Software-",
+  "nickb4924/Web-Booking-System",
+  "ssrm9055/Travel-Booking-Website-",
+  "nickb4924/Amadeus-API",
+  "Joeyraj7/B2B-Booking-Engine",
+  "Joeyraj7/B2B-Booking-Engine-",
+  "Joeyraj7/Flight-API-Solution"
+ ],
+ "sin_marca_para_lectura": [
+  {
+   "slug": "jack0kk/Hotel-Rservation-System-",
+   "stars": 1,
+   "desc": "Hotel Reservation System Hotel Reservation System is an online booking engine that allows guests to make secure online reservations through "
+  },
+  {
+   "slug": "jack0kk/Travel-GDS",
+   "stars": 1,
+   "desc": "What is a Global Distribution System? GDS stands for the Global Distribution System. It is a huge computer network that passes inventory and"
+  },
+  {
+   "slug": "jack0kk/Online-Ticket-Reservation-System-",
+   "stars": 1,
+   "desc": "What is the Online Ticket Reservation System? Online Ticket Reservation System is the ticket booking system that has all types of ticket boo"
+  },
+  {
+   "slug": "jack0kk/GDS-Flight-Booking-System",
+   "stars": 0,
+   "desc": "GDS Flight Booking System A Global Distribution System is a worldwide reservation system that acts as a race between travel bookers and supp"
+  },
+  {
+   "slug": "ssrm9055/Booking-Engine-For-Travel-Agency-",
+   "stars": 0,
+   "desc": "Booking Engine for Travel Agencies - End To End Solution for All Your Travel Needs Convert your website traffic into confirmed, commission-f"
+  },
+  {
+   "slug": "jack0kk/Travel-Booking-And-Reservation-System",
+   "stars": 0,
+   "desc": "Travel Booking and Reservation System An online booking and reservation system, is basically a type of program that allows you to manage imp"
+  },
+  {
+   "slug": "ssrm9055/Online-Reservation-System-",
+   "stars": 3,
+   "desc": "Online Reservation System - Manage All Your Reservations in One Place  With greater ease and access, online booking engines will help the tr"
+  },
+  {
+   "slug": "jack0kk/Airline-Ticketing-System",
+   "stars": 3,
+   "desc": "Airline Ticketing System - One Stop Solution For Travel Needs Being a prominent airline reservation software development company, we are wor"
+  },
+  {
+   "slug": "jack0kk/B2B-Booking-Engine-",
+   "stars": 2,
+   "desc": "What is our B2B Booking Platform? It’s the ideal online booking platform for all modern travel companies, flexible and modular management so"
+  },
+  {
+   "slug": "ssrm9055/White-Label-API-Integration-Company-Custom-API-Integration-",
+   "stars": 2,
+   "desc": "Why is it important for travel startup companies to have White Label API Integration? White Label is essential for travel companies that req"
+  },
+  {
+   "slug": "jack0kk/Airline-Internet-Booking-Engine-",
+   "stars": 0,
+   "desc": "Why does your travel business require Airline Internet Booking Engine? The airline reservation system is a web-based flight booking engine u"
+  },
+  {
+   "slug": "jack0kk/Airline-Internet-Booking-Engine",
+   "stars": 0,
+   "desc": "What is Airline Internet Booking Engine? The Airline Internet Booking Engine is a web-based flight booking engine used to make flight reserv"
+  },
+  {
+   "slug": "jack0kk/Travel-Agency-Booking-Software-",
+   "stars": 0,
+   "desc": "What is Travel Agency Software? Travel agencies use travel agency applications to guide their services. These solutions secure front office "
+  },
+  {
+   "slug": "jack0kk/Online-Booking-Tools-",
+   "stars": 0,
+   "desc": "Why do you need Online Booking Tools for your Business? An Online Booking Tools is a vital tool for travel agents and companies. From bookin"
+  },
+  {
+   "slug": "ssrm9055/Flight-Booking-API-Cost-Flight-Booking-API-Provider",
+   "stars": 0,
+   "desc": "What is Flight Booking API? Flight Booking APIs are a collection of web services that allow you to access flight deals from various flight s"
+  },
+  {
+   "slug": "jack0kk/GDS-Flight-Booking-Sytsem-",
+   "stars": 0,
+   "desc": "What is GDS Flight Booking System? A GDS flight booking system is a computer reservation system that acts as a single interface for viewing "
+  },
+  {
+   "slug": "ssrm9055/Cruise-Booking-System-",
+   "stars": 0,
+   "desc": "Cruise Booking Engine - One Stop Solution for Travel Needs The complete suite of Cruise Booking Engine by Travelorpo is designed to increase"
+  },
+  {
+   "slug": "ssrm9055/Flight-Booking-API-Cost-",
+   "stars": 0,
+   "desc": "What is Flight Booking API? Flight Booking APIs are a collection of web services that allow you to access flight deals from various flight s"
+  },
+  {
+   "slug": "alivnavc/Gen-AI-Travel-Agent",
+   "stars": 4,
+   "desc": "Gen AI Travel Agent with Multi-MCP Integration: Real-time flight search, Airbnb booking, Google Maps navigation, and comprehensive travel pl"
+  },
+  {
+   "slug": "alivnavc/Fligh-Search-MCP-Server",
+   "stars": 1,
+   "desc": "Flight Search MCP Server - Real-time flight data via Model Context Protocol. Search flights, airports, and price trends using SerpAPI. Perfe"
+  }
+ ],
+ "LIMITE": "firma de marca = heuristica sobre la descripcion; las sin marca se leen"
+}

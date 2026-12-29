@@ -1,0 +1,234 @@
+{
+ "106-P2a": {
+  "bar": ">= 34 de 86",
+  "medido": 34,
+  "N": 86,
+  "owners_con_2_o_mas": 5,
+  "estado": "ACIERTO",
+  "top_owners": [
+   [
+    "jack0kk",
+    13
+   ],
+   [
+    "ssrm9055",
+    9
+   ],
+   [
+    "nickb4924",
+    7
+   ],
+   [
+    "joeyraj7",
+    3
+   ],
+   [
+    "alivnavc",
+    2
+   ],
+   [
+    "manojkumarpatnaik",
+    1
+   ],
+   [
+    "swedbankab",
+    1
+   ],
+   [
+    "rigelito",
+    1
+   ]
+  ]
+ },
+ "106-P2b": {
+  "owner_tira_real": 34,
+  "mejor_piso_estrellas": "estrellas < 1",
+  "piso_tira_real": 41,
+  "falsador": "el piso de estrellas tira igual o MENOS que el corte por owner",
+  "estado": "ACIERTO",
+  "tabla": [
+   {
+    "filtro": "owner >= 2",
+    "descarta_total": 34,
+    "INVENTARIO_REAL_TIRADO": 34,
+    "ruido_cazado": 0,
+    "ruido_que_deja_pasar": 4,
+    "reales_tirados": [
+     "Joeyraj7/B2B-Booking-Engine",
+     "Joeyraj7/B2B-Booking-Engine-",
+     "Joeyraj7/Flight-API-Solution",
+     "alivnavc/Fligh-Search-MCP-Server",
+     "alivnavc/Gen-AI-Travel-Agent",
+     "jack0kk/Airline-Internet-Booking-Engine",
+     "jack0kk/Airline-Internet-Booking-Engine-",
+     "jack0kk/Airline-Ticketing-System",
+     "jack0kk/B2B-Booking-Engine-",
+     "jack0kk/GDS-Flight-Booking-System"
+    ]
+   },
+   {
+    "filtro": "estrellas < 1",
+    "descarta_total": 41,
+    "INVENTARIO_REAL_TIRADO": 41,
+    "ruido_cazado": 0,
+    "ruido_que_deja_pasar": 4,
+    "reales_tirados": [
+     "Alibawla8396/Hotel-channel-manager",
+     "CRMTravel821/B2B-Travel-Software",
+     "Genxesolutions/travel-technology",
+     "JiviteshG/flight-scan-mcp-agent",
+     "Joeyraj7/B2B-Booking-Engine",
+     "Joeyraj7/B2B-Booking-Engine-",
+     "Joeyraj7/Flight-API-Solution",
+     "KendrickAudace/ikana",
+     "Ritikagouda/hotel-channel-manager",
+     "SaadBenth7o/MCP_FLIGHT-SEARCH-AGENT"
+    ]
+   },
+   {
+    "filtro": "estrellas < 2",
+    "descarta_total": 63,
+    "INVENTARIO_REAL_TIRADO": 62,
+    "ruido_cazado": 1,
+    "ruido_que_deja_pasar": 3,
+    "reales_tirados": [
+     "Alibawla8396/Hotel-channel-manager",
+     "CRMTravel821/B2B-Travel-Software",
+     "Genxesolutions/travel-technology",
+     "JiviteshG/flight-scan-mcp-agent",
+     "Joeyraj7/B2B-Booking-Engine",
+     "Joeyraj7/B2B-Booking-Engine-",
+     "Joeyraj7/Flight-API-Solution",
+     "KendrickAudace/ikana",
+     "ODcoder23/hotel-pms-channel-manager",
+     "Rashinu/hotel_channel_manager"
+    ]
+   },
+   {
+    "filtro": "estrellas < 5",
+    "descarta_total": 82,
+    "INVENTARIO_REAL_TIRADO": 80,
+    "ruido_cazado": 2,
+    "ruido_que_deja_pasar": 2,
+    "reales_tirados": [
+     "1012ayush/hospitality-cms",
+     "Alibawla8396/Hotel-channel-manager",
+     "CRMTravel821/B2B-Travel-Software",
+     "EBOLABOY/flight-scout-mcp",
+     "ForrestNight17/omnihost-pms",
+     "Genxesolutions/travel-technology",
+     "JiviteshG/flight-scan-mcp-agent",
+     "Joeyraj7/B2B-Booking-Engine",
+     "Joeyraj7/B2B-Booking-Engine-",
+     "Joeyraj7/Flight-API-Solution"
+    ]
+   },
+   {
+    "filtro": "estrellas < 10",
+    "descarta_total": 83,
+    "INVENTARIO_REAL_TIRADO": 81,
+    "ruido_cazado": 2,
+    "ruido_que_deja_pasar": 2,
+    "reales_tirados": [
+     "1012ayush/hospitality-cms",
+     "Alibawla8396/Hotel-channel-manager",
+     "CRMTravel821/B2B-Travel-Software",
+     "EBOLABOY/flight-scout-mcp",
+     "ForrestNight17/omnihost-pms",
+     "Genxesolutions/travel-technology",
+     "JiviteshG/flight-scan-mcp-agent",
+     "Joeyraj7/B2B-Booking-Engine",
+     "Joeyraj7/B2B-Booking-Engine-",
+     "Joeyraj7/Flight-API-Solution"
+    ]
+   }
+  ]
+ },
+ "N": 86,
+ "reales": 82,
+ "ruido": 4,
+ "reales_slugs": [
+  "1012ayush/hospitality-cms",
+  "Alibawla8396/Hotel-channel-manager",
+  "CRMTravel821/B2B-Travel-Software",
+  "EBOLABOY/flight-scout-mcp",
+  "ForrestNight17/omnihost-pms",
+  "Genxesolutions/travel-technology",
+  "JiviteshG/flight-scan-mcp-agent",
+  "Joeyraj7/B2B-Booking-Engine",
+  "Joeyraj7/B2B-Booking-Engine-",
+  "Joeyraj7/Flight-API-Solution",
+  "KendrickAudace/ikana",
+  "Lahdhirim/GENAI-travel-agent-gradio",
+  "MissiaL/travel-search-ru-mcp",
+  "ODcoder23/hotel-pms-channel-manager",
+  "Rashinu/hotel_channel_manager",
+  "Ritikagouda/hotel-channel-manager",
+  "SaadBenth7o/MCP_FLIGHT-SEARCH-AGENT",
+  "Shreya9996/AI-Travel-Planning-Multi-Agent-Using-Langgraph-MCP-Server",
+  "Shubhamdataman/Channel-Manager",
+  "TravishJones/Hotel-Channel-Manager-Software",
+  "Trawextek/Online-Reservation-Software",
+  "Voyagier-Travel/voyagier-cli",
+  "alivnavc/Fligh-Search-MCP-Server",
+  "alivnavc/Gen-AI-Travel-Agent",
+  "almaeegahin-crypto/hotel-channel-manager",
+  "anirudhatalmale6-alt/meridian-channel-manager-demo",
+  "arabiabeds/channel-manager",
+  "arjunprabhulal/adk-python-mcp-client",
+  "bhanuprakashd/Flight_Agent",
+  "cotletdev/omio-api-mcp-server",
+  "fw2274/flight_agent",
+  "ishandutta2007/Awesome-Hotel-Channel-Manager",
+  "jack0kk/Airline-Internet-Booking-Engine",
+  "jack0kk/Airline-Internet-Booking-Engine-",
+  "jack0kk/Airline-Ticketing-System",
+  "jack0kk/B2B-Booking-Engine-",
+  "jack0kk/GDS-Flight-Booking-System",
+  "jack0kk/GDS-Flight-Booking-Sytsem-",
+  "jack0kk/Hotel-Rservation-System-",
+  "jack0kk/Online-Booking-Tools-",
+  "jack0kk/Online-Flight-Reservation-System",
+  "jack0kk/Online-Ticket-Reservation-System-",
+  "jack0kk/Travel-Agency-Booking-Software-",
+  "jack0kk/Travel-Booking-And-Reservation-System",
+  "jack0kk/Travel-GDS",
+  "jkitchin/fairchem-mcp",
+  "kcharles0126/-Universal-API",
+  "kishormaity/Travel_Agent",
+  "kvk17112005/hotel-channel-manager-",
+  "n0c0nt3xt/open-hotel",
+  "nickb4924/Airline-API",
+  "nickb4924/Amadeus-API",
+  "nickb4924/Amadeus-API-Integration",
+  "nickb4924/Flight-Ticketing-System",
+  "nickb4924/Galileo-Flight-Reservation-System",
+  "nickb4924/Web-Booking-System",
+  "nickb4924/White-Label-Solutions",
+  "parin0127-png/tripzy",
+  "prashantkumar-tech/flight-search-agent",
+  "priyanshuchawda/flight-booking-ai-agent",
+  "renusri-work/hotel-cm",
+  "rigelito/Channel-manager",
+  "rklogical/woodsvilla-channel-manager",
+  "sagar-kc7/Flight-Search-Agent",
+  "shreenidhi-dharwad12/monetize360-dynamic-pricing-engine",
+  "shristisingh1212/hotel-management-channel-manager",
+  "spartan-AS/TravelPilot-MCP-MCP-Powered-Multi-Agent-Travel-Planner",
+  "ssrm9055/B2B-Travel-Portal-Software-",
+  "ssrm9055/Booking-Engine-For-Travel-Agency-",
+  "ssrm9055/Cruise-Booking-System-",
+  "ssrm9055/Flight-Booking-API-Cost-",
+  "ssrm9055/Flight-Booking-API-Cost-Flight-Booking-API-Provider",
+  "ssrm9055/Online-Reservation-System-",
+  "ssrm9055/Tour-Booking-Software-",
+  "ssrm9055/Travel-Booking-Website-",
+  "ssrm9055/White-Label-API-Integration-Company-Custom-API-Integration-",
+  "teatimedev/splitfare",
+  "travelcarmatech/Travel-Technology-Company",
+  "uppifyagency/AgentVoli",
+  "v-vigraman/hotel_channel_manager",
+  "vedantgupta12/Hotel-Channel-Manager",
+  "vietrantour/AboutUs"
+ ]
+}

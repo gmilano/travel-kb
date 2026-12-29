@@ -1,0 +1,1348 @@
+{
+ "106-P3a": {
+  "bar": "no nulo y clase DECENAS (10-99); falsador 0 o >=100",
+  "denominador_rechazadas": 670,
+  "recuperadas": 106,
+  "clase": "CIENTOS",
+  "tasa": 0.1582,
+  "por_capa": {
+   "ruteo": 11,
+   "geo": 12,
+   "documento": 29,
+   "pago": 21,
+   "normas_transporte": 28,
+   "pms_ota_gds": 5
+  },
+  "estado": "REFUTADA"
+ },
+ "106-P3b": {
+  "bar": "<= 16",
+  "medido": 39,
+  "medido_corregido": 38,
+  "denominador": 86,
+  "estado": "REFUTADA",
+  "🔴 LIMITE": "`C_86` es DISJUNTO del oro, que NO es lo mismo que ser una clase NEGATIVA: `106-M2` leyo 2 artefactos REALES dentro de el, y un clasificador que los acepta ACIERTA. Ver `106-D3`.",
+  "detalle": {
+   "rigelito/Channel-manager": {
+    "capa": "pms_ota_gds",
+    "stars": 3,
+    "desc": "Simple hotel channel manager with expedia,booking, airbnb API"
+   },
+   "v-vigraman/hotel_channel_manager": {
+    "capa": "pms_ota_gds",
+    "stars": 3,
+    "desc": ""
+   },
+   "n0c0nt3xt/open-hotel": {
+    "capa": "pms_ota_gds",
+    "stars": 2,
+    "desc": "Open Source Hotel Channel Manager."
+   },
+   "ForrestNight17/omnihost-pms": {
+    "capa": "pms_ota_gds",
+    "stars": 2,
+    "desc": "Zero-dependency Node.js Hotel PMS + Channel Manager. Turkish market compliant (K"
+   },
+   "1012ayush/hospitality-cms": {
+    "capa": "pms_ota_gds",
+    "stars": 2,
+    "desc": "A scalable, event-driven Hotel Channel Manager backend built with Node.js, serve"
+   },
+   "Rashinu/hotel_channel_manager": {
+    "capa": "pms_ota_gds",
+    "stars": 1,
+    "desc": "Automates hotel reservation intake by parsing booking emails and PDF vouchers in"
+   },
+   "ODcoder23/hotel-pms-channel-manager": {
+    "capa": "pms_ota_gds",
+    "stars": 1,
+    "desc": "Mehmonxona PMS + Channel Manager: Node/Express, TypeScript, Prisma, PostgreSQL, "
+   },
+   "jack0kk/Hotel-Rservation-System-": {
+    "capa": "pms_ota_gds",
+    "stars": 1,
+    "desc": "Hotel Reservation System Hotel Reservation System is an online booking engine th"
+   },
+   "ishandutta2007/Awesome-Hotel-Channel-Manager": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": "Top Hotel Channel Manager"
+   },
+   "renusri-work/hotel-cm": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": "channel manager"
+   },
+   "arabiabeds/channel-manager": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": "abeds channel manager: connects hotel PMS systems to our sales channels (rates, "
+   },
+   "rklogical/woodsvilla-channel-manager": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": "Hotel Channel Manager for Woodsvilla Residency Ranikhet"
+   },
+   "Alibawla8396/Hotel-channel-manager": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": ""
+   },
+   "Shubhamdataman/Channel-Manager": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": "Hotel Booking Management Application created using react and springBoot"
+   },
+   "vedantgupta12/Hotel-Channel-Manager": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": ""
+   },
+   "almaeegahin-crypto/hotel-channel-manager": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": ""
+   },
+   "Ritikagouda/hotel-channel-manager": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": ""
+   },
+   "kvk17112005/hotel-channel-manager-": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": ""
+   },
+   "anirudhatalmale6-alt/meridian-channel-manager-demo": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": "Hotel channel manager + PMS UI demo"
+   },
+   "TravishJones/Hotel-Channel-Manager-Software": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": ""
+   },
+   "shristisingh1212/hotel-management-channel-manager": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": ""
+   },
+   "nickb4924/Galileo-Flight-Reservation-System": {
+    "capa": "pms_ota_gds",
+    "stars": 2,
+    "desc": "BookingXML is a leading web development company offering the Global Distribution"
+   },
+   "jack0kk/Travel-GDS": {
+    "capa": "pms_ota_gds",
+    "stars": 1,
+    "desc": "What is a Global Distribution System? GDS stands for the Global Distribution Sys"
+   },
+   "jack0kk/GDS-Flight-Booking-System": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": "GDS Flight Booking System A Global Distribution System is a worldwide reservatio"
+   },
+   "ssrm9055/Booking-Engine-For-Travel-Agency-": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": "Booking Engine for Travel Agencies - End To End Solution for All Your Travel Nee"
+   },
+   "nickb4924/Amadeus-API-Integration": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": "BookingXML is a leading travel technology company that specializes in Amadeus co"
+   },
+   "jack0kk/B2B-Booking-Engine-": {
+    "capa": "pms_ota_gds",
+    "stars": 2,
+    "desc": "What is our B2B Booking Platform? It’s the ideal online booking platform for all"
+   },
+   "jack0kk/Online-Flight-Reservation-System": {
+    "capa": "pms_ota_gds",
+    "stars": 2,
+    "desc": "Online Flight Reservation System - Airline reservation system that supports GDS "
+   },
+   "Trawextek/Online-Reservation-Software": {
+    "capa": "pago",
+    "stars": 1,
+    "desc": "Online Reservation Software for is our latest project which is a complete travel"
+   },
+   "nickb4924/Amadeus-API": {
+    "capa": "pms_ota_gds",
+    "stars": 1,
+    "desc": "BookingXML is a leading travel portal development company providing Amadeus Soft"
+   },
+   "Joeyraj7/B2B-Booking-Engine": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": "Groupy provides B2B Booking Engine, B2B Travel Portal, and B2B Travel Technology"
+   },
+   "Joeyraj7/B2B-Booking-Engine-": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": "Groupy provides B2B Booking Engine, B2B Travel Portal, and B2B Travel Technology"
+   },
+   "Genxesolutions/travel-technology": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": "Travel Technology Company for OTA's, Travel Agencies, Tour Operators and Travel "
+   },
+   "jack0kk/Airline-Internet-Booking-Engine-": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": "Why does your travel business require Airline Internet Booking Engine? The airli"
+   },
+   "Joeyraj7/Flight-API-Solution": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": "FlightsLogic provides Flight API Solution, Online Booking Engine for Flights, Ai"
+   },
+   "jack0kk/Airline-Internet-Booking-Engine": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": "What is Airline Internet Booking Engine? The Airline Internet Booking Engine is "
+   },
+   "jack0kk/GDS-Flight-Booking-Sytsem-": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": "What is GDS Flight Booking System? A GDS flight booking system is a computer res"
+   },
+   "ssrm9055/Cruise-Booking-System-": {
+    "capa": "pms_ota_gds",
+    "stars": 0,
+    "desc": "Cruise Booking Engine - One Stop Solution for Travel Needs The complete suite of"
+   },
+   "alivnavc/Gen-AI-Travel-Agent": {
+    "capa": "ruteo",
+    "stars": 4,
+    "desc": "Gen AI Travel Agent with Multi-MCP Integration: Real-time flight search, Airbnb "
+   }
+  }
+ },
+ "denominador_filas": 824,
+ "acepta": 154,
+ "rechaza": 670,
+ "recuperadas": {
+  "graphhopper/graphhopper": {
+   "capa": "ruteo",
+   "hits": {
+    "ruteo": [
+     "graphhopper"
+    ],
+    "geo": [
+     "openstreetmap"
+    ]
+   },
+   "seccion": "Ruteo y planificación multimodal"
+  },
+  "motis-project/motis": {
+   "capa": "ruteo",
+   "hits": {
+    "ruteo": [
+     "motis",
+     "otp",
+     "multimodal"
+    ],
+    "geo": [
+     "tiles"
+    ]
+   },
+   "seccion": "Ruteo y planificación multimodal"
+  },
+  "opentripplanner/otp-react-redux": {
+   "capa": "ruteo",
+   "hits": {
+    "ruteo": [
+     "otp",
+     "opentripplanner"
+    ]
+   },
+   "seccion": "Ruteo y planificación multimodal"
+  },
+  "osm-search/Nominatim": {
+   "capa": "geo",
+   "hits": {
+    "geo": [
+     "osm",
+     "geocoder",
+     "nominatim"
+    ]
+   },
+   "seccion": "Geocoding y mapas self-hosted"
+  },
+  "komoot/photon": {
+   "capa": "geo",
+   "hits": {
+    "geo": [
+     "osm",
+     "geocoder",
+     "nominatim"
+    ]
+   },
+   "seccion": "Geocoding y mapas self-hosted"
+  },
+  "headwaymaps/headway": {
+   "capa": "geo",
+   "hits": {
+    "geo": [
+     "tiles"
+    ]
+   },
+   "seccion": "Geocoding y mapas self-hosted"
+  },
+  "AndyQ/NFCPassportReader": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "icao 9303"
+    ]
+   },
+   "seccion": "Identidad del viajero y cruce de frontera"
+  },
+  "konstantint/PassportEye": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "mrz"
+    ]
+   },
+   "seccion": "Identidad del viajero y cruce de frontera"
+  },
+  "eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "wallet"
+    ]
+   },
+   "seccion": "Identidad del viajero y cruce de frontera"
+  },
+  "rarimo/passport-zk-circuits": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "passport"
+    ]
+   },
+   "seccion": "Identidad del viajero y cruce de frontera"
+  },
+  "imorte/passport-index-data": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "passport",
+     "e-visa",
+     "visa"
+    ]
+   },
+   "seccion": "Identidad del viajero y cruce de frontera"
+  },
+  "x402-foundation/x402": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "payment"
+    ]
+   },
+   "seccion": "Plano de pago agentic"
+  },
+  "agentic-commerce-protocol/agentic-commerce-protocol": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "stripe"
+    ]
+   },
+   "seccion": "Plano de pago agentic"
+  },
+  "UnionInternationalCheminsdeFer/OSDM": {
+   "capa": "ruteo",
+   "hits": {
+    "ruteo": [
+     "multimodal"
+    ]
+   },
+   "seccion": "Plano terrestre — vender el tramo que no es el vuelo"
+  },
+  "MobilityData/gbfs": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "gbfs",
+     "mobilitydata"
+    ]
+   },
+   "seccion": "Plano terrestre — vender el tramo que no es el vuelo"
+  },
+  "transitland/transitland-atlas": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "transitland"
+    ]
+   },
+   "seccion": "2026-12-28 — pasada 95: **la capa de censos del transporte público, con su concesión leída** — y el repo que la 94 llamó «denominador listo para usar» NO trae una sola URL descargable"
+  },
+  "Spillgebees/Transmodel": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "netex",
+     "siri",
+     "transmodel"
+    ]
+   },
+   "seccion": "Plano terrestre — vender el tramo que no es el vuelo"
+  },
+  "dbinfrago/openstation-docs": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "netex"
+    ]
+   },
+   "seccion": "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)"
+  },
+  "enroute-mobi/ara": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "siri"
+    ]
+   },
+   "seccion": "Plano terrestre — vender el tramo que no es el vuelo"
+  },
+  "hove-io/navitia": {
+   "capa": "ruteo",
+   "hits": {
+    "ruteo": [
+     "multimodal"
+    ]
+   },
+   "seccion": "Plano terrestre — vender el tramo que no es el vuelo"
+  },
+  "MobilityData/mobility-database-catalogs": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "mobilitydata"
+    ]
+   },
+   "seccion": "Pasada 92 — los cimientos medidos EN EL TIEMPO: lo que la historia git dice y una fotografía no (2026-12-28)"
+  },
+  "sozialhelden/wheelmap-frontend": {
+   "capa": "geo",
+   "hits": {
+    "geo": [
+     "osm"
+    ]
+   },
+   "seccion": "Plano de accesibilidad — digital resuelto, físico huérfano"
+  },
+  "AccessMap/accessmap": {
+   "capa": "ruteo",
+   "hits": {
+    "ruteo": [
+     "router"
+    ]
+   },
+   "seccion": "Plano de accesibilidad — digital resuelto, físico huérfano"
+  },
+  "odileeds/OTP4GB": {
+   "capa": "ruteo",
+   "hits": {
+    "ruteo": [
+     "otp"
+    ]
+   },
+   "seccion": "Plano de accesibilidad — digital resuelto, físico huérfano"
+  },
+  "Lex-van-Os/Beltline": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata"
+    ]
+   },
+   "seccion": "Plano del equipaje — el hallazgo está dentro de un repo que no dice \"equipaje\""
+  },
+  "ashenclock/airline-revenue-management-lab": {
+   "capa": "pms_ota_gds",
+   "hits": {
+    "pms_ota_gds": [
+     "revenue management"
+    ]
+   },
+   "seccion": "Plano del precio — la ley estructural de este KB, en su forma más extrema"
+  },
+  "formancehq/ledger": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "ledger"
+    ]
+   },
+   "seccion": "Fundacionales del plano de la custodia — los motores son permisivos, las aplicaciones son copyleft (2026-11-29, decimoquinta pasada)"
+  },
+  "arrobalytics/django-ledger": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "ledger"
+    ]
+   },
+   "seccion": "Fundacionales del plano de la custodia — los motores son permisivos, las aplicaciones son copyleft (2026-11-29, decimoquinta pasada)"
+  },
+  "ledger/ledger": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "ledger"
+    ]
+   },
+   "seccion": "Fundacionales del plano de la custodia — los motores son permisivos, las aplicaciones son copyleft (2026-11-29, decimoquinta pasada)"
+  },
+  "howeyc/ledger": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "ledger"
+    ]
+   },
+   "seccion": "Fundacionales del plano de la custodia — los motores son permisivos, las aplicaciones son copyleft (2026-11-29, decimoquinta pasada)"
+  },
+  "exxamalte/python-aio-geojson-client": {
+   "capa": "geo",
+   "hits": {
+    "geo": [
+     "geojson"
+    ]
+   },
+   "seccion": "Deber de cuidado — la familia de clientes de feeds oficiales de peligro (2026-11-30)"
+  },
+  "exxamalte/python-aio-geojson-generic-client": {
+   "capa": "geo",
+   "hits": {
+    "geo": [
+     "geojson"
+    ]
+   },
+   "seccion": "Deber de cuidado — la familia de clientes de feeds oficiales de peligro (2026-11-30)"
+  },
+  "exxamalte/python-geojson-client": {
+   "capa": "geo",
+   "hits": {
+    "geo": [
+     "geojson"
+    ]
+   },
+   "seccion": "Deber de cuidado — la familia de clientes de feeds oficiales de peligro (2026-11-30)"
+  },
+  "raldisk/iso20022-settlement-engine": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "iso 20022",
+     "iso20022"
+    ]
+   },
+   "seccion": "Liquidación interlineal — la capa fundacional, y por qué está vacía del lado vertical (2026-11-30)"
+  },
+  "Mbanq/iso20022": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "iso 20022",
+     "iso20022"
+    ]
+   },
+   "seccion": "Liquidación interlineal — la capa fundacional, y por qué está vacía del lado vertical (2026-11-30)"
+  },
+  "beetlebugorg/tile57": {
+   "capa": "geo",
+   "hits": {
+    "geo": [
+     "tiles"
+    ]
+   },
+   "seccion": "Crucero y pasajero marítimo — el substrato está vivo y permisivo, y no sirve a ninguna obligación legal (2026-12-01, decimoctava pasada)"
+  },
+  "kish210/airload": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata"
+    ]
+   },
+   "seccion": "Mercancía peligrosa en cabina — el plano partido en dos mitades, y la mitad con formato publicado es la única con ecosistema (2026-12-01, decimonovena pasada)"
+  },
+  "ciarancarolan/eMRTD-PKD": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "emrtd"
+    ]
+   },
+   "seccion": "El ancla de confianza — la capa fundacional está publicada, es gratuita, y nadie la mantiene (2026-12-02, vigésima pasada)"
+  },
+  "skhrvg/iata-ssim": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata"
+    ]
+   },
+   "seccion": "Substrato del plano de la franja horaria aeroportuaria (52.ª pasada, 2026-12-11)"
+  },
+  "IATA-Cargo/ONE-Record": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata"
+    ]
+   },
+   "seccion": "Capa fundacional del plano del dato anticipado de carga (2026-12-03, pasada 23)"
+  },
+  "IATA-Cargo/one-record-server-java": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata"
+    ]
+   },
+   "seccion": "Capa fundacional del plano del dato anticipado de carga (2026-12-03, pasada 23)"
+  },
+  "IATA-Cargo/one-record-ontologies-widoco": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata"
+    ]
+   },
+   "seccion": "Capa fundacional del plano del dato anticipado de carga (2026-12-03, pasada 23)"
+  },
+  "IATA-Cargo/one-record-security-net": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata"
+    ]
+   },
+   "seccion": "Capa fundacional del plano del dato anticipado de carga (2026-12-03, pasada 23)"
+  },
+  "IATA-Cargo/one-record-security-java": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata"
+    ]
+   },
+   "seccion": "Capa fundacional del plano del dato anticipado de carga (2026-12-03, pasada 23)"
+  },
+  "IATA-Cargo/one-record-first-steps": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata"
+    ]
+   },
+   "seccion": "Capa fundacional del plano del dato anticipado de carga (2026-12-03, pasada 23)"
+  },
+  "IATA-Cargo/ONE-Record-Adoption": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata"
+    ]
+   },
+   "seccion": "Capa fundacional del plano del dato anticipado de carga (2026-12-03, pasada 23)"
+  },
+  "IATA-Cargo/one-record-demonstrator": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata"
+    ]
+   },
+   "seccion": "Capa fundacional del plano del dato anticipado de carga (2026-12-03, pasada 23)"
+  },
+  "IATA-Cargo/one-record-two-nodes": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata"
+    ]
+   },
+   "seccion": "Capa fundacional del plano del dato anticipado de carga (2026-12-03, pasada 23)"
+  },
+  "digital-druid/hoteldruid": {
+   "capa": "pms_ota_gds",
+   "hits": {
+    "pms_ota_gds": [
+     "pms",
+     "channel manager"
+    ]
+   },
+   "seccion": "Añadido pasada 78 (2026-12-19) — el sustrato del plano contractual: dos plataformas líderes y las dos son COPYLEFT DE RED"
+  },
+  "mwgg/Airports": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata"
+    ]
+   },
+   "seccion": "Pasada 66 (2026-12-14) — el plano de DATOS DE REFERENCIA AEROPORTUARIA, y dónde esconde la licencia"
+  },
+  "akiba-labs/japan-tax-free-refund": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "refund"
+    ]
+   },
+   "seccion": "Fundacionales del plano de la devolución de impuesto al viajero — hay una capa de cálculo utilizable y **cero** capa de validación (2026-12-03, pasada 31)"
+  },
+  "QF-CRS/catenary-lab": {
+   "capa": "pms_ota_gds",
+   "hits": {
+    "pms_ota_gds": [
+     "crs"
+    ]
+   },
+   "seccion": "Substrato del plano del teleférico (37.ª pasada, 2026-12-03)"
+  },
+  "shokki-technologies/protobuf-ota": {
+   "capa": "pms_ota_gds",
+   "hits": {
+    "pms_ota_gds": [
+     "ota"
+    ]
+   },
+   "seccion": "Substrato del plano del intercambio de distribución (50.ª pasada, 2026-12-10)"
+  },
+  "Avionworx/Gna.Iata": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata"
+    ]
+   },
+   "seccion": "Substrato del plano de la franja horaria aeroportuaria (52.ª pasada, 2026-12-11)"
+  },
+  "interline-io/transitland-lib": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "transitland"
+    ]
+   },
+   "seccion": "Substrato del plano de los derechos del pasajero ferroviario (53.ª pasada, 2026-12-12)"
+  },
+  "Project-OSRM/osrm-backend": {
+   "capa": "ruteo",
+   "hits": {
+    "ruteo": [
+     "osrm"
+    ],
+    "geo": [
+     "nominatim"
+    ]
+   },
+   "seccion": "Añadido 2026-12-14 (pasada 59) — la base de OpenStreetMap, y el ÚNICO repositorio del plano que trae el texto de la ODbL"
+  },
+  "gboeing/osmnx": {
+   "capa": "geo",
+   "hits": {
+    "geo": [
+     "osm"
+    ]
+   },
+   "seccion": "Añadido 2026-12-14 (pasada 59) — la base de OpenStreetMap, y el ÚNICO repositorio del plano que trae el texto de la ODbL"
+  },
+  "osmdroid/osmdroid": {
+   "capa": "geo",
+   "hits": {
+    "geo": [
+     "osm"
+    ]
+   },
+   "seccion": "Añadido 2026-12-14 (pasada 59) — la base de OpenStreetMap, y el ÚNICO repositorio del plano que trae el texto de la ODbL"
+  },
+  "streetcomplete/StreetComplete": {
+   "capa": "geo",
+   "hits": {
+    "geo": [
+     "osm"
+    ]
+   },
+   "seccion": "Añadido 2026-12-14 (pasada 59) — la base de OpenStreetMap, y el ÚNICO repositorio del plano que trae el texto de la ODbL"
+  },
+  "georgesmith46/bcbp": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "bcbp"
+    ]
+   },
+   "seccion": "Cimientos del códec de tarjeta de embarque y de la capa de agente de viaje — 2026-12-14, pasada 62"
+  },
+  "jandauz/boarding-pass": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "boarding pass"
+    ]
+   },
+   "seccion": "Cimientos del códec de tarjeta de embarque y de la capa de agente de viaje — 2026-12-14, pasada 62"
+  },
+  "ncredinburgh/iata-parser": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata"
+    ]
+   },
+   "seccion": "Cimientos del códec de tarjeta de embarque y de la capa de agente de viaje — 2026-12-14, pasada 62"
+  },
+  "martinmroz/iata_bcbp": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata",
+     "bcbp"
+    ]
+   },
+   "seccion": "Cimientos del códec de tarjeta de embarque y de la capa de agente de viaje — 2026-12-14, pasada 62"
+  },
+  "MobilityData/gbfs-json-schema": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "gbfs",
+     "mobilitydata"
+    ]
+   },
+   "seccion": "Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)"
+  },
+  "MobilityData/gbfs-validator": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "gbfs",
+     "mobilitydata"
+    ]
+   },
+   "seccion": "Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)"
+  },
+  "MobilityData/gbfs-validator-java": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "gbfs",
+     "mobilitydata"
+    ]
+   },
+   "seccion": "Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)"
+  },
+  "hiskoh/GBFS-NOW": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "gbfs"
+    ]
+   },
+   "seccion": "Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)"
+  },
+  "idoco/gbfs-viewer": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "gbfs"
+    ]
+   },
+   "seccion": "Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)"
+  },
+  "petoc/gbfs": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "gbfs"
+    ]
+   },
+   "seccion": "Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)"
+  },
+  "bicidata/bicidata": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "gbfs"
+    ]
+   },
+   "seccion": "Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)"
+  },
+  "syncromatics/gbfs.net": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "gbfs"
+    ]
+   },
+   "seccion": "Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)"
+  },
+  "jbrooksuk/JSON-Airports": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata"
+    ]
+   },
+   "seccion": "Pasada 66 (2026-12-14) — el plano de DATOS DE REFERENCIA AEROPORTUARIA, y dónde esconde la licencia"
+  },
+  "ip2location/ip2location-iata-icao": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata"
+    ]
+   },
+   "seccion": "Pasada 66 (2026-12-14) — el plano de DATOS DE REFERENCIA AEROPORTUARIA, y dónde esconde la licencia"
+  },
+  "lxndrblz/Airports": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata"
+    ]
+   },
+   "seccion": "Pasada 66 (2026-12-14) — el plano de DATOS DE REFERENCIA AEROPORTUARIA, y dónde esconde la licencia"
+  },
+  "theqkash/esp32flight": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata"
+    ]
+   },
+   "seccion": "Añadido 2026-12-14 (pasada 68) — el emisor de referencia aeroportuaria que SÍ publica bien, y sus consumidores"
+  },
+  "OpenTripPlanner/OpenTripPlanner": {
+   "capa": "ruteo",
+   "hits": {
+    "ruteo": [
+     "opentripplanner"
+    ]
+   },
+   "seccion": "Repos fundacionales — addendum de la pasada 69 (2026-12-14)"
+  },
+  "tomtom-international/openlr": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "datex"
+    ]
+   },
+   "seccion": "Pasada 73 (2026-12-14) — los cimientos del dato de tráfico por carretera: lo que sostiene carga y lo que no"
+  },
+  "DATEX-II-EU/Extensions": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "datex"
+    ]
+   },
+   "seccion": "Pasada 73 (2026-12-14) — los cimientos del dato de tráfico por carretera: lo que sostiene carga y lo que no"
+  },
+  "cdvcz/datex2": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "datex"
+    ]
+   },
+   "seccion": "Pasada 73 (2026-12-14) — los cimientos del dato de tráfico por carretera: lo que sostiene carga y lo que no"
+  },
+  "sdr-enthusiasts/acars_router": {
+   "capa": "ruteo",
+   "hits": {
+    "ruteo": [
+     "router"
+    ]
+   },
+   "seccion": "Añadido pasada 77 (2026-12-18) — los cimientos de la monitorización de señal de transporte"
+  },
+  "iata/standards": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "iata"
+    ]
+   },
+   "seccion": "Añadido pasada 78 (2026-12-19) — el sustrato del plano contractual: dos plataformas líderes y las dos son COPYLEFT DE RED"
+  },
+  "adorsys/open-banking-gateway": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "open banking"
+    ]
+   },
+   "seccion": "2026-12-19 — pasada 79: los repos fundacionales del acceso obligado, y están TODOS en la celda de control"
+  },
+  "not-a-bank/open-banking-tracker-data": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "open banking"
+    ]
+   },
+   "seccion": "2026-12-19 — pasada 79: los repos fundacionales del acceso obligado, y están TODOS en la celda de control"
+  },
+  "kaihv/open-banking-chile": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "open banking"
+    ]
+   },
+   "seccion": "2026-12-19 — pasada 79: los repos fundacionales del acceso obligado, y están TODOS en la celda de control"
+  },
+  "codespar/mcp-dev-latam": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "pix"
+    ]
+   },
+   "seccion": "2026-12-19 — pasada 79: los repos fundacionales del acceso obligado, y están TODOS en la celda de control"
+  },
+  "eu-digital-identity-wallet/eudi-lib-android-wallet-core": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "wallet"
+    ]
+   },
+   "seccion": "2026-12-19 — pasada 80: el sustrato de la puerta criptográfica existe, está bien licenciado y **no es de viaje**"
+  },
+  "EWC-consortium/eudi-wallet-rfcs": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "wallet"
+    ]
+   },
+   "seccion": "2026-12-19 — pasada 80: el sustrato de la puerta criptográfica existe, está bien licenciado y **no es de viaje**"
+  },
+  "eu-digital-identity-wallet/eudi-app-android-wallet-ui": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "wallet"
+    ]
+   },
+   "seccion": "2026-12-19 — pasada 80: el sustrato de la puerta criptográfica existe, está bien licenciado y **no es de viaje**"
+  },
+  "eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "wallet"
+    ]
+   },
+   "seccion": "2026-12-23 — pasada 81: los cimientos del régimen de parte usuaria **existen, son permisivos, y el padrón NO tiene dueño legal**"
+  },
+  "a-sit-plus/wallet-relying-party": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "wallet"
+    ]
+   },
+   "seccion": "2026-12-23 — pasada 81: los cimientos del régimen de parte usuaria **existen, son permisivos, y el padrón NO tiene dueño legal**"
+  },
+  "google-wallet/identity-reference-implementation": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "wallet"
+    ]
+   },
+   "seccion": "2026-12-23 — pasada 82: los cimientos del intermediario **existen, son permisivos y el campo está TIPADO**, pero el camino intermediado no se ejercita en ningún test"
+  },
+  "italia/iam-proxy-italia-wallet-instance-demo": {
+   "capa": "pago",
+   "hits": {
+    "pago": [
+     "wallet"
+    ]
+   },
+   "seccion": "2026-12-23 — pasada 82: los cimientos del intermediario **existen, son permisivos y el campo está TIPADO**, pero el camino intermediado no se ejercita en ningún test"
+  },
+  "TransmodelEcosystem/NeTEx": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "netex"
+    ]
+   },
+   "seccion": "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)"
+  },
+  "OpenTravel/opentravel-specifications": {
+   "capa": "pms_ota_gds",
+   "hits": {
+    "pms_ota_gds": [
+     "ota"
+    ]
+   },
+   "seccion": "El sustrato de la especificación voluntaria: **el cimiento más grande que esta KB ha medido, y no lo manda nadie** (2026-12-28, pasada 89)"
+  },
+  "noi-techpark/transmodel-api": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "netex",
+     "siri",
+     "transmodel"
+    ]
+   },
+   "seccion": "El sustrato de la especificación voluntaria: **el cimiento más grande que esta KB ha medido, y no lo manda nadie** (2026-12-28, pasada 89)"
+  },
+  "entur/netex-java-model": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "netex"
+    ]
+   },
+   "seccion": "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)"
+  },
+  "entur/profile-examples": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "netex"
+    ]
+   },
+   "seccion": "Pasada 91 — la capa de DATOS del plano, leída fila a fila (2026-12-28)"
+  },
+  "etalab/transport-profil-netex-fr": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "netex"
+    ]
+   },
+   "seccion": "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)"
+  },
+  "etalab/netex-france-formation": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "netex"
+    ]
+   },
+   "seccion": "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)"
+  },
+  "BISONNL/NeTEx-NL": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "netex"
+    ]
+   },
+   "seccion": "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)"
+  },
+  "TransmodelEcosystem/NeTEx-Profile-EPIP": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "netex"
+    ]
+   },
+   "seccion": "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)"
+  },
+  "oeg-upm/transmodel-ontology": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "transmodel"
+    ]
+   },
+   "seccion": "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)"
+  },
+  "nick-knowles/NeTEx-XML": {
+   "capa": "normas_transporte",
+   "hits": {
+    "normas_transporte": [
+     "netex"
+    ]
+   },
+   "seccion": "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)"
+  },
+  "entur/osm-to-netex": {
+   "capa": "geo",
+   "hits": {
+    "geo": [
+     "osm"
+    ],
+    "normas_transporte": [
+     "netex"
+    ]
+   },
+   "seccion": "Pasada 92 — los cimientos medidos EN EL TIEMPO: lo que la historia git dice y una fotografía no (2026-12-28)"
+  },
+  "philbob500/transitous-cli": {
+   "capa": "ruteo",
+   "hits": {
+    "ruteo": [
+     "motis"
+    ]
+   },
+   "seccion": "Pasada 94 (2026-12-28) — la capa que CENSA el permiso, y la concesión leída al cuerpo"
+  },
+  "DoubangoTelecom/tesseractMRZ": {
+   "capa": "documento",
+   "hits": {
+    "documento": [
+     "mrz"
+    ]
+   },
+   "seccion": "🔍 Pasada 104 (2026-12-29) — 🥇🥇🥇 **el PRIMER estrato de DATOS ETIQUETADOS de esta KB: 103 corpus nuevos, y 74 de ellos no conceden nada**"
+  }
+ },
+ "secciones_rechazadas": {
+  "Deber de cuidado — la familia de clientes de feeds oficiales de peligro (2026-11-30)": 29,
+  "Repos fundacionales — addendum de la pasada 71 (2026-12-14) — la capa de meteorología aeronáutica, por formato": 25,
+  "Capa fundacional del plano del dato anticipado de carga (2026-12-03, pasada 23)": 22,
+  "Plano de la reseña y la confianza — detección vacía, lectura congelada, procedencia viva": 17,
+  "Substrato del plano del certificado internacional de vacunación (46.ª pasada, 2026-12-08)": 17,
+  "Plano de accesibilidad — digital resuelto, físico huérfano": 16,
+  "Fundacionales del plano de la custodia — los motores son permisivos, las aplicaciones son copyleft (2026-11-29, decimoquinta pasada)": 16,
+  "Crucero y pasajero marítimo — el substrato está vivo y permisivo, y no sirve a ninguna obligación legal (2026-12-01, decimoctava pasada)": 14,
+  "Substrato del plano del cupo de visitante a sitio limitado (41.ª pasada, 2026-12-05)": 14,
+  "Plano terrestre — vender el tramo que no es el vuelo": 13,
+  "Substrato del plano de la garantía de pago (44.ª pasada, 2026-12-06)": 13,
+  "Añadido pasada 72 (2026-12-14) — los repositorios fundacionales del dato estadístico de turismo": 13,
+  "Añadido pasada 75 (2026-12-17) — el plano ASTERIX/S1000D: 13 repos reales, y la licencia aquí NO es la ausencia sino el COPYLEFT": 13,
+  "Plano del equipaje — el hallazgo está dentro de un repo que no dice \"equipaje\"": 12,
+  "Plano del comprobante — la primera vez que la capa horizontal está *certificada* y no sólo grande": 12,
+  "2026-12-19 — pasada 80: el sustrato de la puerta criptográfica existe, está bien licenciado y **no es de viaje**": 12,
+  "El sustrato del plano de DOBLE DIRECCIÓN: **dieciséis repositorios, y la mitad no se puede usar** (2026-12-28, pasada 90)": 11,
+  "Pasada 64 — los cimientos del feed de micromovilidad (GBFS), leídos por bytes (2026-12-14)": 11,
+  "2026-12-23 — pasada 81: los cimientos del régimen de parte usuaria **existen, son permisivos, y el padrón NO tiene dueño legal**": 11,
+  "Plano de la tripulación — el gradiente regulatorio inverso, medido capa por capa": 10,
+  "El ancla de confianza — la capa fundacional está publicada, es gratuita, y nadie la mantiene (2026-12-02, vigésima pasada)": 10,
+  "Substrato del plano del traslado del paciente vivo (39.ª pasada, 2026-12-04)": 10,
+  "Pasada 73 (2026-12-14) — los cimientos del dato de tráfico por carretera: lo que sostiene carga y lo que no": 9,
+  "Añadido pasada 77 (2026-12-18) — los cimientos de la monitorización de señal de transporte": 9,
+  "Substrato del plano del turismo médico electivo (40.ª pasada, 2026-12-05)": 9,
+  "Pasada 60 (2026-12-14) — repos fundacionales del dato meteorológico, leídos por bytes": 9,
+  "Cimientos del plan de vuelo y del dato de navegación — 2026-12-14, pasada 63": 9,
+  "Repos fundacionales — addendum de la pasada 70 (2026-12-14)": 8,
+  "Substrato del plano del tiempo de conducción en transporte discrecional (45.ª pasada, 2026-12-08)": 8,
+  "Liquidación interlineal — la capa fundacional, y por qué está vacía del lado vertical (2026-11-30)": 8,
+  "Mercancía peligrosa en cabina — el plano partido en dos mitades, y la mitad con formato publicado es la única con ecosistema (2026-12-01, decimonovena pasada)": 8,
+  "Añadido 2026-12-04 (pasada 38) — base del plano del cupo de peregrinación": 8,
+  "Substrato del plano del objeto perdido (42.ª pasada, 2026-12-06)": 8,
+  "Substrato del plano de los derechos del pasajero aéreo (47.ª pasada, 2026-12-09)": 8,
+  "Substrato del plano del intervalo de superficie antes de volar (51.ª pasada, 2026-12-11)": 8,
+  "2026-12-19 — pasada 79: los repos fundacionales del acceso obligado, y están TODOS en la celda de control": 8,
+  "Identidad del viajero y cruce de frontera": 7,
+  "Plano de emisiones y reporte — el tramo que la regulación vuelve obligatorio": 7,
+  "Plano del precio — la ley estructural de este KB, en su forma más extrema": 7,
+  "2026-12-23 — pasada 82: los cimientos del intermediario **existen, son permisivos y el campo está TIPADO**, pero el camino intermediado no se ejercita en ningún test": 7,
+  "Substrato del plano de la franja horaria aeroportuaria (52.ª pasada, 2026-12-11)": 7,
+  "Substrato del plano de la propina (34.ª pasada, 2026-12-03)": 7,
+  "Pasada 57 (2026-12-14) — los cimientos del dato aeronáutico, y por qué el cimiento REAL de este plano es un ESQUEMA, no un dataset": 7,
+  "Datos operativos de vuelo, aeronave y aeropuerto": 6,
+  "2026-11-28 — decimotercera pasada · Fundacionales del plano de la unidad regulada": 6,
+  "Fundacionales del plano del precio total — la capa de corpus es copyleft y la capa de captura es permisiva (2026-12-03, pasada 30)": 6,
+  "Fundacionales del plano del pasivo de fidelización (vigesimoséptima pasada, 2026-12-03)": 6,
+  "Plano del animal vivo — la capa de identificación existe, está viva, y **no se puede usar** (2026-12-03, pasada 28)": 6,
+  "Pasada 33 — capa fundacional del certificado de seguridad edilicia: la geometría existe y es copyleft; el certificado no tiene formato": 6,
+  "Substrato del plano del viajero fallecido (35.ª pasada, 2026-12-03)": 6,
+  "Substrato del plano de la piscina de uso público (43.ª pasada, 2026-12-06)": 6,
+  "Plano del padrón de aeronaves (pasada 55, 2026-12-14) — el cimiento del plano es un ESPEJO CC0 de 2.967 ficheros, y no lo publica ningún regulador": 6,
+  "Añadido 2026-12-14 (pasada 59) — la base de OpenStreetMap, y el ÚNICO repositorio del plano que trae el texto de la ODbL": 6,
+  "Pasada 65 — los cimientos del contenedor de especificación, leídos por bytes (2026-12-14)": 6,
+  "Plano de visibilidad agentic — el vocabulario que el agente lee": 5,
+  "Substrato del plano del intercambio de distribución (50.ª pasada, 2026-12-10)": 5,
+  "Capa fundacional del plano de la compensación — la aritmética es permisiva, la entrega es copyleft (2026-12-03, pasada 25)": 5,
+  "Fundacionales del plano de la devolución de impuesto al viajero — hay una capa de cálculo utilizable y **cero** capa de validación (2026-12-03, pasada 31)": 5,
+  "Pasada 56 (2026-12-14) — los cimientos del dato ferroviario británico, y la ley que sale de ellos": 5,
+  "Añadido 2026-12-14 (pasada 58) — cimientos del contenido de guía, y la pregunta «¿espejo o lector?» resuelta por ÁRBOL": 5,
+  "Cimientos del códec de tarjeta de embarque y de la capa de agente de viaje — 2026-12-14, pasada 62": 5,
+  "El tributo de pernoctación — la capa fundacional son un dataset, un esquema y una librería horizontal (2026-12-03, vigesimoprimera pasada)": 4,
+  "Los tres oficios de la zona intermedia, censados y comparados (2026-12-28, pasada 84)": 4,
+  "Pasada 66 (2026-12-14) — el plano de DATOS DE REFERENCIA AEROPORTUARIA, y dónde esconde la licencia": 4,
+  "Substrato del plano del teleférico (37.ª pasada, 2026-12-03)": 4,
+  "2026-12-24 — pasada 83: los cimientos del plano animal **son DATOS DE UNA AUTORIDAD, y el que más masa tiene no concede nada**": 4,
+  "Ruteo y planificación multimodal": 3,
+  "Geocoding y mapas self-hosted": 3,
+  "Pasada 97 (2026-12-29) — el barrido de siete locus sobre el sustrato, y los SEIS locus que de verdad hay": 3,
+  "Añadido 2026-12-14 (pasada 68) — el emisor de referencia aeroportuaria que SÍ publica bien, y sus consumidores": 3,
+  "Plano de pago agentic": 3,
+  "Pasada 92 — los cimientos medidos EN EL TIEMPO: lo que la historia git dice y una fotografía no (2026-12-28)": 3,
+  "Capa fundacional del plano del tiempo compartido — no hay substrato, hay un documento y una compuerta (2026-12-03, pasada 24)": 3,
+  "Añadido pasada 78 (2026-12-19) — el sustrato del plano contractual: dos plataformas líderes y las dos son COPYLEFT DE RED": 3,
+  "Pasada 32 — capa fundacional del menor que cruza la frontera: hay documento, hay tarifa y no hay base": 3,
+  "Pasada 93 — el cimiento no es el dato, es **EL ESQUEMA QUE DECIDE QUÉ SE PUEDE ESCRIBIR EN ÉL** (2026-12-28)": 3,
+  "Pasada 94 (2026-12-28) — la capa que CENSA el permiso, y la concesión leída al cuerpo": 3,
+  "🔍 Pasada 104 (2026-12-29) — 🥇🥇🥇 **el PRIMER estrato de DATOS ETIQUETADOS de esta KB: 103 corpus nuevos, y 74 de ellos no conceden nada**": 3,
+  "2026-12-28 — pasada 95: **la capa de censos del transporte público, con su concesión leída** — y el repo que la 94 llamó «denominador listo para usar» NO trae una sola URL descargable": 2,
+  "Substrato del plano de los derechos del pasajero ferroviario (53.ª pasada, 2026-12-12)": 2,
+  "Añadido 2026-12-14 (pasada 67) — el emisor de referencia aeroportuaria y sus consumidores, leídos por bytes": 2,
+  "Añadido pasada 74 (2026-12-16) — la capa de datos de vuelo: permisiva arriba, copyleft en el medio, SIN PERMISO en el dato de referencia": 2,
+  "El sustrato del padrón con API: lo que hay que tener para consumir uno, y los cinco padrones que no lo permiten (2026-12-28, pasada 86)": 2,
+  "El sustrato del deber de transmisión: **por primera vez en esta KB, el emisor de la obligación PUBLICA el cimiento** — y la concesión es copyleft (2026-12-28, pasada 88)": 2,
+  "El sustrato de la especificación voluntaria: **el cimiento más grande que esta KB ha medido, y no lo manda nadie** (2026-12-28, pasada 89)": 2,
+  "2026-12-29 — pasada 96: **el SEXTO locus, y éste sí es nuevo: la concesión no está en un sitio, está POR FICHERO** — `transitous` (794★) archivado «sin concesión» en realidad publica sus datos en CC0-1.0 y su código en AGPL": 2,
+  "Capa fundacional del plano de la franja aeroportuaria (2026-12-03, pasada 22)": 1,
+  "Clasificación hotelera — el sustrato que sí existe, y el catálogo que nadie cargó (2026-12-10, pasada 48)": 1,
+  "Plano de la alegación ambiental (pasada 54, 2026-12-13) — no hay capa fundacional, y el «cimiento» del plano es un prefiltro dentro de una *skill*": 1,
+  "Cimientos del registro de viajeros y de la capa de agente de viaje — 2026-12-14, pasada 61": 1,
+  "Repos fundacionales — addendum de la pasada 69 (2026-12-14)": 1,
+  "2026-12-29 — pasada 105: 🥇🥇🥇 **el filtro de dominio de esta KB rechaza el 81 % de ESTE fichero**": 1,
+  "El sustrato del peldaño de 10³: el padrón que se puede leer por máquina y los cuatro que no (2026-12-28, pasada 85)": 1,
+  "Pasada 91 — la capa de DATOS del plano, leída fila a fila (2026-12-28)": 1,
+  "Pasada 98 (2026-12-29) — el sustrato que esta KB más cita, barrido ENTERO por primera vez: 105 de 105 existen y 92 conceden": 1,
+  "🔍 Pasada 101 (2026-12-29) — **la «saturación regional» de 18 pasadas era del CANAL DE BÚSQUEDA, no del inventario: un filtro `pushed:>` devuelve 7 repos de travel que 18 pasadas no vieron**": 1
+ },
+ "controles": {
+  "positivos": [
+   "graphhopper/graphhopper",
+   "valhalla/valhalla",
+   "motis-project/motis",
+   "komoot/photon",
+   "MobilityData/gbfs"
+  ],
+  "negativos": [
+   "SwedbankAB/Swedbank",
+   "mhnramesh/mhngroups",
+   "ManojKumarPatnaik/Major-project-list"
+  ]
+ },
+ "106-M3_contaminacion_del_canal": {
+  "agujas": [
+   "flight search agent MCP",
+   "hotel channel manager",
+   "revenue management hotel airline",
+   "tour operator booking engine"
+  ],
+  "contaminadas": [
+   "hotel channel manager",
+   "revenue management hotel airline",
+   "tour operator booking engine"
+  ],
+  "aguja_limpia": "flight search agent MCP",
+  "denominador_limpio": 22,
+  "fp_limpio": 1,
+  "fp_limpio_corregido": 0,
+  "tasa_limpia": 0.0,
+  "bar_de_P3b": 0.1875,
+  "veredicto": "`106-P3b` REFUTADA como se sello; la medida limpia cae POR DEBAJO del bar, de modo que lo refutado es el CANAL y no el instrumento",
+  "obligacion_132": "un conjunto es clase NEGATIVA solo si no fue construido con el vocabulario del instrumento bajo prueba; disjunto != independiente"
+ }
+}
