@@ -1,5 +1,222 @@
 [
  {
+  "slug": "openTdataCH/siri-sx-situation-monitor",
+  "rama": "main",
+  "fichero": "LICENSE",
+  "bytes": 1068,
+  "familia_LEIDA": "MIT",
+  "familias_vistas": [
+   "MIT"
+  ],
+  "primera_linea": "MIT License",
+  "n_ficheros": 1,
+  "TODAS_LAS_FAMILIAS": [
+   "MIT"
+  ],
+  "REPARTO_DOBLE": false,
+  "ficheros": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1068,
+    "familia_LEIDA": "MIT",
+    "familias_vistas": [
+     "MIT"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "openTdataCH/siri-sx-map",
+  "rama": "main",
+  "fichero": "LICENSE",
+  "bytes": 1068,
+  "familia_LEIDA": "MIT",
+  "familias_vistas": [
+   "MIT"
+  ],
+  "primera_linea": "MIT License",
+  "n_ficheros": 1,
+  "TODAS_LAS_FAMILIAS": [
+   "MIT"
+  ],
+  "REPARTO_DOBLE": false,
+  "ficheros": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1068,
+    "familia_LEIDA": "MIT",
+    "familias_vistas": [
+     "MIT"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "bozsikarmand/budapest-transit-delays-siri-netex",
+  "rama": "main",
+  "fichero": "LICENSE",
+  "bytes": 1077,
+  "familia_LEIDA": "MIT",
+  "familias_vistas": [
+   "MIT"
+  ],
+  "primera_linea": "MIT License",
+  "n_ficheros": 1,
+  "TODAS_LAS_FAMILIAS": [
+   "MIT"
+  ],
+  "REPARTO_DOBLE": false,
+  "ficheros": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1077,
+    "familia_LEIDA": "MIT",
+    "familias_vistas": [
+     "MIT"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "hupe1980/siri-transit",
+  "rama": "main",
+  "fichero": "LICENSE-MIT",
+  "bytes": 1069,
+  "familia_LEIDA": "MIT",
+  "familias_vistas": [
+   "MIT"
+  ],
+  "primera_linea": "MIT License",
+  "n_ficheros": 2,
+  "TODAS_LAS_FAMILIAS": [
+   "Apache-2.0",
+   "MIT"
+  ],
+  "REPARTO_DOBLE": true,
+  "ficheros": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE-MIT",
+    "bytes": 1069,
+    "familia_LEIDA": "MIT",
+    "familias_vistas": [
+     "MIT"
+    ]
+   },
+   {
+    "rama": "main",
+    "fichero": "LICENSE-APACHE",
+    "bytes": 11343,
+    "familia_LEIDA": "Apache-2.0",
+    "familias_vistas": [
+     "Apache-2.0"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "Henningzen/clj-transmodel",
+  "rama": "main",
+  "fichero": "LICENSE",
+  "bytes": 11219,
+  "familia_LEIDA": "EPL-1.0",
+  "familias_vistas": [
+   "EPL-1.0"
+  ],
+  "primera_linea": "THE ACCOMPANYING PROGRAM IS PROVIDED UNDER THE TERMS OF THIS ECLIPSE PUBLIC",
+  "n_ficheros": 1,
+  "TODAS_LAS_FAMILIAS": [
+   "EPL-1.0"
+  ],
+  "REPARTO_DOBLE": false,
+  "ficheros": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 11219,
+    "familia_LEIDA": "EPL-1.0",
+    "familias_vistas": [
+     "EPL-1.0"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gatemezing/netex-siri2lc",
+  "rama": "main",
+  "fichero": "LICENSE",
+  "bytes": 1066,
+  "familia_LEIDA": "MIT",
+  "familias_vistas": [
+   "MIT"
+  ],
+  "primera_linea": "MIT License",
+  "n_ficheros": 1,
+  "TODAS_LAS_FAMILIAS": [
+   "MIT"
+  ],
+  "REPARTO_DOBLE": false,
+  "ficheros": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1066,
+    "familia_LEIDA": "MIT",
+    "familias_vistas": [
+     "MIT"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "jasperro/dris_rs",
+  "rama": "main",
+  "fichero": "LICENSE",
+  "bytes": 1072,
+  "familia_LEIDA": "MIT",
+  "familias_vistas": [
+   "MIT"
+  ],
+  "primera_linea": "MIT License",
+  "n_ficheros": 1,
+  "TODAS_LAS_FAMILIAS": [
+   "MIT"
+  ],
+  "REPARTO_DOBLE": false,
+  "ficheros": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1072,
+    "familia_LEIDA": "MIT",
+    "familias_vistas": [
+     "MIT"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "openTdataCH/siri-sx",
+  "familia_LEIDA": null,
+  "fichero": null,
+  "nota": "sin fichero de concesion en 20 nombres x 2 ramas"
+ },
+ {
+  "slug": "hfjelstad/Profile_Documentation_SIRI",
+  "familia_LEIDA": null,
+  "fichero": null,
+  "nota": "sin fichero de concesion en 20 nombres x 2 ramas"
+ },
+ {
+  "slug": "yealexchen/flyai",
+  "familia_LEIDA": null,
+  "fichero": null,
+  "nota": "sin fichero de concesion en 20 nombres x 2 ramas"
+ },
+ {
   "slug": "alibaba-flyai/flyai-skill",
   "rama": "main",
   "fichero": "LICENSE",

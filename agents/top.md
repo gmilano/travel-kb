@@ -7711,3 +7711,36 @@ normaliza a `transxchangeexamples` y la frontera `(?![a-z0-9])` **no puede cerra
 familia directa de `89-D6` de `retail` (`[^\n]` leído como «cualquier carácter menos salto») y de `102-D1`
 (subcadena sin frontera): **la tercera vez que esta KB se corta con la frontera de palabra, y la primera por el
 lado de que falte donde hace falta.**
+
+## Pasada 109 (2026-12-29) — 🔴 CERO filas de agente nuevas, y el motivo se mide en vez de declararse
+
+**Las cuatro consultas globales obligadas se ejecutaron.** Devolvieron candidatos de agente: `flyai`,
+`flyai-skill`, `Yuntu`, `trip-optimizer`, `travelai`, `wander-agent`, OTAIP. **Verificados uno a uno contra
+`search/repositories` y contra el fichero de concesión, NINGUNO es una fila nueva para este archivo:**
+
+| Candidato | Qué dijo la búsqueda | Qué dice la verificación | Veredicto |
+|---|---|---|---|
+| `yealexchen/flyai` | *«MIT-licensed travel assistant»* | **AUSENTE en `search/repositories`**; `raw` no halla concesión en **20 nombres × 2 ramas** | 🔴 **no se publica: ni existe ni concede** |
+| [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | *«travel agent skill»*, 1.322★ | **MIT leída** (`LICENSE`@main, 1.070 B) · **ya está en los 8 ficheros de esta KB** | ⬜ ya inventariado |
+| [Trunks820/Yuntu](https://github.com/Trunks820/Yuntu) | *«AI travel planning engine»*, 54★ | **MIT leída** (1.066 B) · **ya está en 4 ficheros** | ⬜ ya inventariado |
+| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | *«autoresearch itinerary optimizer»*, 36★ | **SIN concesión** en 20 × 2 · **ya está en 6 ficheros** | ⬜ ya inventariado, sin licencia |
+| `pydevcasts/travelai` | listado por un agregador | **AUSENTE en `search/repositories`** | 🔴 no existe en el índice |
+
+🔑 **Es la DÉCIMA pasada consecutiva en que el canal regional da cero y la TERCERA en que el global da cero
+nuevos** (`109-P5a`/`109-P5b`, las dos ACIERTO). **Y el mismo día, una sola aguja desambiguada
+(`SIRI NeTEx` / `SIRI-SX` / `SIRI realtime transport`) devuelve SIETE repositorios nuevos verificados.**
+📌 **La conclusión operativa no es «no hay nada»: es que el canal de consulta genérica está agotado para este
+vertical y el canal productivo es el NOMBRE DE NORMA con contexto.** Las siete filas están en
+`repos/foundations.md`, que es donde corresponde: **son implementaciones de norma, no agentes.**
+⚠️ **No se añaden aquí para cumplir un mínimo. Rellenar con una licencia verificada al lado sigue siendo
+rellenar** (lección heredada de `retail`, pasada 89).
+
+### Lo que esta pasada sí cambia para este archivo: QUÉ SE ADMITE EN ÉL
+
+El filtro de admisión que decide qué candidato entra aquí se parcheó y se midió (`Patrón 163` aplicado):
+**falso negativo de 0,3636 → 0,0000 sobre el oro ciego de 58 filas.** 🔴 **Pero el mismo parche, medido contra
+una clase negativa de verdad, mete 11 falsos positivos de 11** (`109-M1`, `agents/trending.md`).
+📌 **Receta que se publica, y es la que gobierna este archivo desde hoy:** usar
+**`pertenece_v2` con los 11 términos DESCONTAMINADOS** — `bus`, `coach`, `timetable`, `transport`, `tube`,
+`metro`, `stop`, `route`, `departure`, `arrival`, `tnds` — **sin el `OR capa`**, porque la capa aporta
+1 recuperación y 11 falsos positivos. **`pertenece_v2(11)` tiene FN 0,0000 y FP 0,0000 en las dos clases.**

@@ -7869,3 +7869,56 @@ productivo» — hubo DOS AGUJAS productivas.** **Lo que las hacía productivas 
 con un CORPUS DE IMPLEMENTACIÓN grande y un nombre sin homónimo.** `SIRI` tiene corpus pero su nombre colisiona
 con el asistente de Apple (**25.597 resultados, 0 de dominio**); `IATA ONE Order` y `EDIFACT PNR` tienen nombre
 limpio y **`total_count` de 2**: no hay corpus. ⇒ `Patrón 164` y `Patrón 165`.
+
+## Pasada 109 (2026-12-29) — El estrato SIRI, inventariado al desambiguar la aguja
+
+La pasada 108 sondeó `SIRI`, recibió **25.597 resultados con 0 de dominio** y lo registró como **homónimo mal
+formado** (`Patrón 164`). **La norma existe —SIRI, EN 15531, el estándar europeo de intercambio de datos de
+transporte público en tiempo real— y su corpus de implementación también.** Lo que fallaba era el nombre de la
+aguja. **Tres variantes con contexto, y `total_count` cae de 25.597 a 20 / 8 / 2.**
+
+**Siete repositorios nuevos, con la licencia LEÍDA DEL FICHERO** (`curl` a `raw.githubusercontent.com`, nunca
+el badge de la API — `Patrón 166`):
+
+| Repo | Licencia (leída del fichero) | ★ | Último push | Por qué importa | ¿Base para AI? |
+|------|------------------------------|---|-------------|-----------------|----------------|
+| [bozsikarmand/budapest-transit-delays-siri-netex](https://github.com/bozsikarmand/budapest-transit-delays-siri-netex) | **MIT** — `LICENSE`@main, 1.077 B | 0 | **2026-12-17** | 🥇 **El puente que a esta KB le faltaba: GTFS y GTFS-RT → NeTEx y SIRI ET/SX, validado contra los XSD oficiales.** Budapest como caso real | ✅ sí: normaliza la entrada |
+| [hupe1980/siri-transit](https://github.com/hupe1980/siri-transit) | 🥇 **MIT *Y* Apache-2.0** — reparto DOBLE: `LICENSE-MIT` (1.069 B) + `LICENSE-APACHE` | 0 | **2026-12-29** | SIRI (EN 15531) para **Rust y Python**: llegadas, trayectos, posición de vehículo e incidencias. **Push del día de esta pasada** | ✅ sí: cliente tipado |
+| [openTdataCH/siri-sx-situation-monitor](https://github.com/openTdataCH/siri-sx-situation-monitor) | **MIT** — `LICENSE`@main, 1.068 B | 7 | 2026-12-21 | Monitor de *situations* (incidencias) del open-data suizo. **El más estrellado del estrato** | ⚠️ parcial: es visor |
+| [openTdataCH/siri-sx-map](https://github.com/openTdataCH/siri-sx-map) | **MIT** — `LICENSE`@main, 1.068 B | 2 | 2026-05-12 | Cliente/servidor de mapa SIRI-SX | ⚠️ parcial |
+| [Henningzen/clj-transmodel](https://github.com/Henningzen/clj-transmodel) | **EPL-1.0** — `LICENSE`@main, **11.219 B** | 0 | 2026-08-25 | NeTEx, SIRI (ET/SX/VM) y **Transmodel (EN 12896)** en Clojure | ⚠️ EPL: copyleft débil de fichero |
+| [gatemezing/netex-siri2lc](https://github.com/gatemezing/netex-siri2lc) | **MIT** — `LICENSE`@main, 1.066 B | 0 | 2026-02-08 | NeTEx/SIRI a *linked connections* | ✅ sí |
+| [jasperro/dris_rs](https://github.com/jasperro/dris_rs) | **MIT** — `LICENSE`@main, 1.072 B | 0 | 2026-03-26 | DRIS (panel de información al viajero) desde NeTEx y SIRI | ✅ sí |
+
+⚠️ **Cinco de siete tienen 0★ y se publican con el dato delante.** Son implementaciones de norma: su valor es
+el **XSD que respetan**, no su comunidad. 📌 **Para un estudio, la fila que más vale es la primera:**
+`budapest-transit-delays-siri-netex` **resuelve la conversión GTFS→NeTEx/SIRI que esta KB venía nombrando en
+sus recetas sin una sola línea de código que la hiciera**, y lo hace **validando contra los XSD oficiales**.
+
+🔴 **Dos que NO se publican como fila, y el motivo:** `openTdataCH/siri-sx` y
+`hfjelstad/Profile_Documentation_SIRI` **no tienen concesión en 20 nombres × 2 ramas**. El segundo es
+*documentación del perfil nórdico* y sería útil; **sin concesión no entra**, y se declara en vez de omitirse.
+
+### 🔗 Y el locus 7, MEDIDO por fin a la decimocuarta pasada
+
+Este archivo contenía la pregunta sin responder desde la pasada 95: **¿una concesión de pocos cientos de bytes
+APUNTA fuera del repositorio en vez de conceder?** Trece pasadas la rodearon. **Medida con red:**
+
+**De las 12 celdas < 500 B del corpus → 7 pares (repo, bytes) distintos → 6 alcanzados a HTTP 200 →
+4 de 6 (0,6667) CONTIENEN una URL al abrir el fichero.**
+
+| Repo | Bytes | ¿URL dentro? | A dónde apunta |
+|---|---|---|---|
+| [HL7/fhir-ips](https://github.com/HL7/fhir-ips) | 167 | 🔗 **sí** | `hl7.org/fhir/license.html` |
+| [HL7/davinci-pas](https://github.com/HL7/davinci-pas) | 167 | 🔗 **sí** | `hl7.org/fhir/license.html` |
+| [gadec-uk/departures-board](https://github.com/gadec-uk/departures-board) | 225 | 🔗 **sí** | 🔴 `creativecommons.org/licenses/**by-nc-sa**/4.0/` |
+| [eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework](https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework) | 249 | 🔗 **sí** | `creativecommons.org/licenses/by/4.0/` |
+| [sebastienrousseau/camt053](https://github.com/sebastienrousseau/camt053) | 199 | no | — (dual Apache-2.0 **OR** MIT, ya registrado) |
+| [muneeb-io/skycargo-oss](https://github.com/muneeb-io/skycargo-oss) | 254 → 1.338 | no | — |
+
+🔑 **El locus 7 EXISTE y tiene forma: una concesión de 167–249 B es un PUNTERO, y lo que hay al otro lado
+decide.** En `departures-board` lo que hay al otro lado es **NO COMERCIAL** — y esta KB ya lo tenía bien
+marcado como *«NO USAR en encargo de pago»* desde la pasada 56. ⇒ `Patrón 169`.
+📌 **La tasa base que hacía ilegible esta medida, dicha:** «URL en la FILA» da 0,8704 **por construcción**
+(casi toda fila lleva el hipervínculo al repo) y «URL en la CELDA» da 0 de 12. **El canal que sí distingue es
+ABRIR EL FICHERO**, y cuesta 7 peticiones.

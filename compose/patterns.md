@@ -13095,3 +13095,85 @@ sobre MIT limpia). La pasada 108 de `travel` mide el error CONTRARIO:**
    transporte**, y esta KB la cita **261 veces** en sus ocho ficheros: **el conocimiento estaba, el lector se
    escribió sin consultarlo.** ⇒ **antes de escribir un lector de familias, `grep` de las familias que la KB ya
    nombra, y una rama por cada una.**
+
+## Patrón 167 — Una clase negativa BIMODAL promediada parece fácil, y el promedio esconde el 100 % del error
+
+**Medido en la pasada 109 sobre `SIRI-29`** (29 negativos etiquetados a mano, 1 positivo):
+
+| Estrato | n | FP de `capa_de()` | FP de `pertenece_v2(11)` |
+|---|---|---|---|
+| **DIFÍCIL** (comparte ≥ 1 token con el vocabulario del filtro) | **11** | **11/11 = 1,0000** | 0/11 |
+| FÁCIL (no comparte ninguno) | 18 | 0/18 = 0,0000 | 0/18 |
+| **Promediado (lo que mide el gate de la obligación 134)** | 29 | 11/29 = **0,3793** ⇒ *«clase fácil»* | — |
+
+**La receta:**
+1. **Estratificar la clase negativa ANTES de puntuar**, por la propiedad que la hace difícil (aquí: compartir
+   token con el vocabulario del instrumento). **Es una línea: `[f for f in neg if comparte(f)]`.**
+2. **Publicar los dos estratos por separado y NUNCA sólo el promedio.** El gate de la obligación 134 dio
+   `0,3793 < 0,50` y declaró la clase *fácil*; **los 11 que la hacían difícil contenían el 100 % del error.**
+3. 🔴 **No aflojar el bar del gate: cambiar la unidad.** Un gate de dificultad medido sobre la clase ENTERA
+   mide la MEZCLA, no la dificultad.
+
+🔑 **La lección general: «esta clase negativa es fácil» y «esta clase negativa tiene un estrato que rompe el
+filtro» son compatibles, y la primera frase es la que se publica si sólo se mira la media.**
+
+## Patrón 168 — Una aguja homónima no se tira: se le añade CONTEXTO, y el corpus aparece entero
+
+**Medido en la pasada 109.** `Patrón 164` enseñó a RECONOCER la homonimia (`total_count` alto con
+`DOMINIO_sí` = 0). **Este patrón dice qué hacer después, y no es descartar la aguja:**
+
+| Aguja | `total_count` | de dominio | nuevos |
+|---|---|---|---|
+| `SIRI` (desnuda) | **25.597** | 0 | 0 |
+| `SIRI NeTEx` | **20** | 16 | **9** |
+| `SIRI-SX` | **8** | 7 | **6** |
+| `SIRI realtime transport` | **2** | 2 | **1** |
+
+**La receta, concreta:** añadir a la sigla **(a) otra sigla del mismo plano** (`NeTEx`), **(b) el subperfil**
+(`-SX`), **(c) dos palabras del oficio** (`realtime transport`). **Las tres funcionaron; la más productiva fue
+(a).** 🔑 **La homonimia no dice «no hay inventario»: dice «la consulta no discrimina». 25.597 resultados
+inútiles y 16 de dominio salen del MISMO corpus.**
+📌 **Y el control que lo hace legible: `total_count` debe CAER.** Si al añadir contexto sigue en decenas de
+miles, el contexto no desambiguó nada.
+
+## Patrón 169 — Una concesión de pocos cientos de bytes es un PUNTERO, y lo que hay al otro lado decide
+
+**Medido en la pasada 109, con red, a la decimocuarta pasada de intentarlo.** De las 12 celdas < 500 B del
+corpus → **7 pares distintos** → 6 alcanzados → **4 de 6 (0,6667) contienen una URL dentro del fichero.**
+
+```
+LICENSE de 167 B  ->  "...visit http://hl7.org/fhir/license.html"        (HL7/fhir-ips, HL7/davinci-pas)
+LICENSE de 225 B  ->  "...visit https://creativecommons.org/licenses/by-nc-sa/4.0/"   🔴 NO COMERCIAL
+LICENCE de 249 B  ->  "...visit http://creativecommons.org/licenses/by/4.0/"          (EUDI ARF)
+```
+
+**La receta:**
+1. **Un fichero de concesión por debajo de ~500 B se trata como PUNTERO hasta que se demuestre lo contrario**,
+   y se resuelve **abriendo el fichero**, no leyendo la celda.
+2. 🔴 **La tasa base que inutiliza el atajo barato, y hay que sellarla al lado (obligación 136):** «¿la FILA
+   lleva una URL?» da **0,8704** —casi toda fila de esta KB lleva el hipervínculo al repo por construcción— y
+   «¿la CELDA lleva una URL?» da **0 de 12**. **Sólo el FICHERO distingue.**
+3. 🥇 **Y el motivo por el que esto no es cosmética:** el puntero de 225 B de `gadec-uk/departures-board`
+   apunta a **CC BY-NC-SA**. **Un puntero puede llevar a una licencia que PROHÍBE el encargo de pago**, y
+   ocupa menos bytes que el aviso de copyright que lo acompaña.
+
+## Patrón 170 — Partir por CamelCase ROMPE el término que se busca: hay que unir n-gramas, no sólo partir
+
+**Medido en la pasada 109 como `109-D1`, arreglando `108-D1` de verdad.** `Patrón 163` punto 3 mandaba
+`re.sub(r'(?<=[a-z])(?=[A-Z])', ' ', slug)`. **Sobre `mem48/TransXchangeExamples` y el término
+`transxchange`:**
+
+| Forma | Texto normalizado | ¿casa `transxchange`? |
+|---|---|---|
+| **sin partir** | `mem48 transxchangeexamples` | 🔴 **no** — la frontera de palabra falla: va pegado a `examples` |
+| **partido por CamelCase** (el punto 3 literal) | `mem48 trans xchange examples` | 🔴 **no** — **el término queda roto en dos** |
+| ✅ **n-gramas unidos de los tokens** | `{mem48, trans, xchange, examples, transxchange, xchangeexamples, …}` | ✅ **sí**, por igualdad de token COMPLETO |
+
+**La receta:** un nombre CamelCase es una **secuencia de palabras**, y un término puede ocupar de 1 a `n` de
+ellas. Se parte **y se vuelven a unir las ventanas adyacentes**; el término casa por **igualdad exacta contra
+un n-grama**, nunca por subcadena (`102-D1` sigue intacto).
+
+🔑 **La lección general: un arreglo que cambia la segmentación del texto puede romper justo el patrón que el
+arreglo existía para encontrar. `Patrón 163` punto 3 no arreglaba `108-D1`: lo CAMBIABA DE LADO**, y los dos
+lados devolvían `False`. **Tercera forma de la frontera de palabra en esta KB, tras `102-D1` y `89-D6` de
+`retail`, y la primera en que el arreglo era el defecto.**

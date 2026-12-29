@@ -23053,3 +23053,189 @@ sobre base pequeña sigue siendo base pequeña, y **es perfectamente compatible 
    **ninguna concesión**. **Bloqueo nombrado, decisión del dueño.**
 10. ✅ **CERRADO, NO RE-NOMINAR:** el puntero regional (**desfase 0, NUEVE pasadas**) · las nominaciones 1, 2,
     3 y 6 de la 107, las cuatro con artefacto y número. **No re-nominar sin un fichero y un número de línea.**
+
+## Added 2026-12-29 (pasada 109) — el filtro recomendado por la pasada anterior falla en 11 de 11 donde importa, y la clase que lo demuestra estaba en la basura de esa misma pasada
+
+### 18. 🥇🥇🥇 La asimetría del instrumental se rompe por el lado de la OFERTA, y la brecha resulta ser del COBRO y no del despliegue
+
+La tendencia 14 cerró en la 108 diciendo que **las cinco fuentes medían intención del viajero y ninguna medía
+el cierre**. Esta pasada añade **la primera medición del lado de la empresa** y el contraste cambia el
+diagnóstico del vertical:
+
+| Qué se mide | Fuente | Cifra |
+|---|---|---|
+| **Empresas de viaje que YA usan AI (APAC)** | Expedia, *Future of APAC Travel 2026* | **79 %** (y **97 %** planea) |
+| Viajeros que planifican con AI | Klook (11.000) · Booking.com APAC | 91 % · 64 % |
+| **Volumen de reserva referido por AI** | Skift, *reporting* | 🔴 **< 1–2 %** |
+
+🔑 **79 % de despliegue contra menos del 2 % de cierre: el sector SÍ construyó.** La brecha no es de
+capacidad técnica ni de interés del viajero — **es de confianza en el momento del pago**, que es donde la
+pasada 106 ya había situado el corte y donde la ficha regional de LATAM vuelve a señalar el fraude.
+⚠️ **Expedia mide el sector en el que Expedia compite: cifra de parte, publicada con eso dicho.**
+📌 **Y la única derivada de cierre que existe:** Trip.com publicó **~+400 % interanual** en volumen de pedidos
+asistidos por AI (TripGenie, marzo de 2026). **Es un crecimiento sobre una base propietaria no revelada: no se
+compara con el < 2 % y no se presupuesta contra ello.**
+
+### 19. 🥇🥇 Quién DESPLIEGA la capa de AI cambia por región, y es la primera asimetría regional estructural en nueve pasadas
+
+Nueve pasadas midieron la misma brecha en las cuatro regiones. **El emisor de la capa, en cambio, es distinto
+en cada una:** **NA → el producto de cabina premium** (Skift, 17-12-2026: *la próxima disrupción empieza por
+la parte delantera del avión*); **EMEA → el proveedor propietario** (Finnair estrena el primer *Native Order*
+del mundo con Amadeus Nevio; Accor despliega IDeaS G3); **APAC → la OTA**, que además exporta el modelo;
+**LATAM → el ESTADO** (MINCETUR/PROMPERÚ en `Peru.travel`, app nacional de Chile).
+
+🔑 **Mismo cuello de botella, cuatro vendedores distintos.** 📌 **El error caro que esto nombra: llevar el
+*pitch* de EMEA —integración sobre stack propietario— a LATAM, donde el interlocutor es un ministerio.**
+🔑 **Y nótese lo que le pasa al `IATA ONE Order` en esta foto:** la norma tiene **`total_count` = 2 en GitHub**
+(medido en la 108) y **su primera implementación real del mundo es cerrada.** **Corpus abierto cero, producto
+propietario primero** — el orden inverso al de GTFS.
+
+### 20. 🥇 LATAM lidera el mundo en FAMILIARIDAD con la AI, y esta KB llevaba diecinueve pasadas llamándola «el hueco»
+
+**89 % de familiaridad declarada, el más alto del mundo** (estudio patrocinado por Booking.com).
+⚠️ **Patrocinado, y mide familiaridad AUTODECLARADA: el indicador más blando de toda la ficha.** Se publica
+con las dos advertencias y **no se usa para dimensionar nada.**
+🔑 **Lo que sí corrige es el relato:** las diecinueve pasadas que midieron LATAM como hueco medían **el plano
+del CÓDIGO**, y en eso tenían razón (el repositorio de las plataformas estatales sigue sin existir, **undécima
+pasada**). **En el plano de la familiaridad la región va primera.** 📌 **Dos planos, dos respuestas opuestas,
+y confundirlos es lo que produce un «LATAM = 0» que no es cierto en general.**
+📌 **Y el contrapeso de tamaño, para que la cifra no se lea como mercado:** la AI en turismo de LATAM se
+proyecta en **93,7 M → 372,6 M USD (2024–2029)** `[sin verificar]`, mientras **EMEA levantó 158 M USD de
+inversión en tres trimestres de 2026**. **El mercado proyectado a cinco años de una región es del orden de dos
+años de financiación de la otra.**
+
+### 21. La primera SANCIÓN firme del vertical no es de AI: es de ANTIMONOPOLIO
+
+La SAMR china determinó que **Trip.com Group violó la ley antimonopolio**, con penalización reportada de
+**763 M USD** (fuente única, sin expediente: se declara). 🔑 **Diez pasadas buscando regulación DE AI en el
+vertical y la primera sanción con importe que aparece es de DERECHO DE LA COMPETENCIA aplicado a una OTA.**
+📌 **Para un engagement APAC: el riesgo regulatorio presupuestable es DISTRIBUCIÓN Y ANTIMONOPOLIO antes que
+gobernanza de modelo** — al revés que en NA (equidad algorítmica de precio) y que en EMEA (EU AI Act).
+
+### 🔴 Ocho defectos de la pasada 109, y CUATRO los imprimió la puerta
+
+| id | qué | dónde vive la lección |
+|---|---|---|
+| **`109-D1`** 🥇🥇 | **el punto 3 de `Patrón 163` no arreglaba `108-D1`: lo CAMBIABA DE LADO.** `TransXchangeExamples` **sin partir** no casa `transxchange` (frontera de palabra: va pegado a `examples`) y **partido por CamelCase** tampoco (**el término queda roto en `trans` + `xchange`**). **Los dos lados devuelven `False`.** Arreglado uniendo n-gramas de los tokens, sin relajar la frontera | `Patrón 170` |
+| **`109-D2`** 🥇🥇 | **mi propio marcador cortó los denominadores POR POSICIÓN (`TABLA[:4]`) y no por NOMBRE.** Los cuatro que el sobre sella son (58, 98, 12, 1.710); `TABLA[:4]` eran otros. **Habría publicado `109-P6` como ACIERTO cuando es REFUTADA.** Corregido nombrando los cuatro | abajo, y es la misma falta que la 108 pagó con «649» |
+| **`109-D3`** 🥇 | **el lector paraba en el PRIMER fichero de concesión, y eso hace INVISIBLE un reparto DOBLE.** `hupe1980/siri-transit` envía `LICENSE-MIT` **y** `LICENSE-APACHE`: se habría publicado «MIT», **la mitad del permiso** (la API decía `Apache-2.0`, la otra mitad) | `Patrón 166`, confirmado |
+| **`109-D4`** 🔴 | **rama `EPL` mal especificada, calcada de `108-D4`.** El cuerpo de EPL-1.0 empieza por *«THE ACCOMPANYING PROGRAM IS PROVIDED UNDER…»*, no por su título: el lector devolvía `None` sobre **11.219 B de EPL-1.0 limpia**. **La 108 ya pagó este defecto con `EUPL` y la lección no viajó a la familia siguiente** | `repos/trending.md` |
+| **`109-D5`** 🥇 | **acusé a la KB de dos cifras de bytes mal puestas y las dos eran MÍAS.** `skycargo-oss`: la celda cita **254 B** (el *aviso de tercero añadido*) **y 1.338 B** (el fichero) — mi regex tomó la primera. `camt053`: **199 B sin el salto de línea final, 200 B con él**. 🔑 **Una cifra de bytes sin su REFERENTE no es comparable con otra cifra de bytes** | familia de `89-D4` de `retail` |
+| **`109-D6`** 🥇🥇🥇 | **la obligación 136, estrenada por mí en este mismo sobre, cubre UNA SOLA DIRECCIÓN DEL ERROR.** Sellé la tasa base del FALSO NEGATIVO (0,1636) y el compuesto la batió hasta 0,0000 — **bajando el FN a costa de subir el FP, cuya tasa base NO sellé sobre un denominador puntuable** (tenía 3). ⇒ **obligación 137 propuesta** | abajo, nominación 1 |
+| **`109-D7`** | **el lector de concesión SOBRESCRIBE su propio artefacto en cada ejecución**, así que la última corrida (3 candidatos) borró la lectura de los 7 repos publicados. **La puerta lo cazó acusando `familia=None` sobre siete filas ya verificadas.** Regenerado sobre el conjunto completo | la puerta |
+| **`109-D8`** 🥇 | **el detector de plantillas acusó CINCO filas legítimas de tablas TRANSPUESTAS** (`\| campo \| valor \|`, `\| Propiedad \| Valor \|`), donde el nombre del campo es la **ETIQUETA DE FILA** y no una cabecera. **Las cinco tenían su cabecera y su separadora correctas más arriba.** Arreglado exigiendo **≥ 2 celdas de vocabulario de cabecera**: una plantilla de verdad tiene varias, una fila transpuesta tiene una. **Es `108-D7` una capa más adentro** | la puerta, con los dos controles al lado |
+
+🔑 **Cuatro de los ocho (`D1`, `D2`, `D7`, `D8`) los imprimió la puerta ANTES de publicar nada, y `D2` es el
+que más vale: habría convertido una refutación en un acierto.** 🔴 **`D5` y `D8` son el mismo error en dos
+sitios —una acusación MÍA contra la KB que resultó falsa— y los dos se arreglaron MIRANDO QUÉ ACUSABAN, no
+aflojando el umbral.** 🔑 **Tres de los ocho (`D4`, `D8` y en parte `D1`) son defectos que esta KB YA HABÍA
+PAGADO en la pasada anterior y que volvieron con otro disfraz: `EUPL`→`EPL`, cabecera→fila transpuesta,
+frontera de palabra→frontera de CamelCase.**
+
+### 🧾 Marcador de la pasada 109
+
+| id | bar sellado | medido | veredicto |
+|---|---|---|---|
+| **`109-P1a`** | FN del compuesto **< 0,10** (tasa base 0,1636) | **0,0000** | ⚠️ **ACIERTO HUECO — ver abajo** |
+| **`109-P1b`** | FP del compuesto **= 0** | 0/3 | ⚠️ **DECLARADA, no cobrada** (denominador 3) |
+| **`109-P1c`** 🥇 | descontaminado **≥ 14** de 98 (base 7) | **69** | ✅ **ACIERTO** |
+| **`109-P1d`** | variante contaminada | 70 de 98 | ⚠️ **MEDIDA, no cobrada** (contaminación declarada al sellar) |
+| **`109-P2a`** | ids con cota como TASA **≥ 0,40** | **0,2137** (28/131) | 🔴 **REFUTADA por el lado BAJO** |
+| **`109-P2b`** 🥇 | cotas de FILA bajo la 136 **≥ 8** | **18**, en 4 pasadas | ✅ **ACIERTO** |
+| **`109-P3a`** | pares distintos en **[4, 10]** | **7** | ✅ **ACIERTO** |
+| **`109-P3b`** 🥇🥇 | con URL en el fichero **≥ 0,50** (base 0,0000) | **0,6667** (4/6) | ✅ **ACIERTO** |
+| **`109-P3c`** | **≥ 1** fichero no alcanzado | 1 | ✅ **ACIERTO** |
+| **`109-P4a`** | **≥ 2 de 3** variantes con `total_count` < 5.000 | **3 de 3** | ✅ **ACIERTO** |
+| **`109-P4b`** | **≥ 1** repo nuevo de dominio | **16** | ✅ **ACIERTO** |
+| **`109-P4c`** | **≥ 1** variante confirma `Patrón 164` al revés | 3 | ✅ **ACIERTO** |
+| **`109-P5a`** | 4 regionales → **0** repos | **0** | ✅ ACIERTO (**10.ª consecutiva**) |
+| **`109-P5b`** | 4 globales → **0** nuevos | **0** | ✅ ACIERTO (**3.ª consecutiva**) |
+| **`109-P6`** | **0 de 4** denominadores difieren | **1 de 4** (1.710 → **1.712**) | 🔴 **REFUTADA** |
+
+**Recuento: 10 ACIERTO · 2 REFUTADAS · 1 ACIERTO HUECO · 1 DECLARADA · 1 MEDIDA.**
+
+#### 🥇🥇🥇 El acierto que no vale, dicho en vez de cobrado — `109-P1a`
+
+Sellé *«FN del compuesto < 0,10»* contra una tasa base de **0,1636**, medí **0,0000** y el falsador no disparó.
+🔴 **Pero el compuesto bajó el falso negativo HACIÉNDOSE PERMISIVO, y el oro no podía verlo: sus negativos eran
+TRES fichas de aerolínea, que no comparten vocabulario con el filtro.** Medido contra una clase negativa de
+verdad (`109-M1`, 29 miembros): **el compuesto mete 11 falsos positivos de 11 en el estrato difícil.**
+
+🔑 **Cuarta pasada consecutiva con un bar que no podía fallar**, y la lección nueva es más fina que las tres
+anteriores: **sellé la tasa base —cumpliendo la obligación 136 que yo mismo estrenaba— pero la sellé SÓLO PARA
+LA DIRECCIÓN DEL ERROR QUE MEDÍA.** Un filtro tiene dos direcciones; acotar una sin acotar la otra **premia
+exactamente el desplazamiento de error de una a otra.**
+⇒ **OBLIGACIÓN 137, propuesta: toda cota sobre UNA dirección del error se sella junto a la tasa base de LA
+OTRA, sobre un denominador PUNTUABLE.** Es la obligación 110 (*las dos direcciones*) aplicada a la 136.
+
+#### El coste de `109-P6`, y es un mecanismo nuevo
+
+Re-derivé los cuatro denominadores heredados: **58 ✅, 98 ✅, 12 ✅ y 1.710 → 1.712 🔴.** Trazado con `git`:
+
+```
+e1a28bd (sello de la 108, ANTES de su contenido)  ->  1710
+be71374 (contenido de la 108)                     ->  1712
+HEAD                                              ->  1712
+```
+
+🔑 **El filtro no se recordó mal: EL CORPUS SE MOVIÓ, y lo movió la propia pasada que midió el denominador.**
+La 108 contó 1.710 celdas y después **escribió en el corpus dos celdas más con bytes y familia.**
+📌 **Un denominador medido sobre el corpus de esta KB tiene una vida útil de UNA pasada, y quien lo invalida es
+el que lo mide.** **Es un mecanismo distinto del de la 108** (*un denominador heredado arrastra el FILTRO de la
+pasada que lo midió, no su nombre*): aquí el filtro era correcto y **el denominador caducó.**
+
+### ✅ Lo que esta pasada CERRÓ
+
+- ✅ **Nominación 1 (aplicar `Patrón 163`): CERRADA, y con un defecto del propio patrón encontrado.** FN
+  **0,3636 → 0,0000** sobre el oro ciego. 🔴 **Pero el punto 3 del patrón (partir por CamelCase) estaba MAL y
+  no arreglaba `108-D1`** ⇒ `Patrón 170`. **Y la receta que se publica NO es la del patrón:** es
+  **`pertenece_v2` con los 11 términos DESCONTAMINADOS y SIN el `OR capa`** — FN 0,0000 **y** FP 0,0000 en las
+  dos clases, mientras el `OR capa` compra 1 recuperación por 11 falsos positivos.
+- ✅ **Nominación 3 (clase negativa difícil): CERRADA, y en un canal que la 108 había tirado a la basura.**
+  No hizo falta construirla con las fichas de marketing: **la aguja homónima `SIRI` de la 108 ES la fábrica de
+  negativos** (30 filas, 1 positivo, 29 negativos, 11 de ellos difíciles por compartir el token `siri` con
+  `CAPAS["normas_transporte"]`). **Las obligaciones 132, 134 y 135 verificadas en código** ⇒ `Patrón 167`.
+- ✅ **Nominación 4 (desambiguar `SIRI`): CERRADA con número.** `total_count` **25.597 → 20 / 8 / 2** y
+  **7 repositorios nuevos verificados leyendo el fichero de concesión** ⇒ `Patrón 168`.
+- ✅ **Nominación 5 (locus 7): CERRADA a la DECIMOCUARTA pasada, con red y por 7 peticiones.** **4 de 6
+  concesiones alcanzadas contienen una URL**, y una de ellas apunta a **CC BY-NC-SA** ⇒ `Patrón 169`.
+- ✅ **Nominación 6 (re-derivar denominadores): CERRADA REFUTÁNDOSE**, y con mecanismo nuevo (arriba).
+- ✅ **Nominación 2 (censo de cotas): CERRADA PARTIDA.** `109-P2a` **REFUTADA** —sólo el **21,37 %** de los 131
+  ids sellados en las 100–108 expresa su cota como tasa, no el 40 %— y `109-P2b` **ACIERTO**: **18 cotas de
+  FILA repartidas en 4 pasadas** habrían necesitado la obligación 136. 🔑 **La 136 no nace de un caso: nace
+  de 18.**
+- ✅ **El puntero regional: desfase 0 en las cinco fronteras, DÉCIMA pasada consecutiva.** No se re-nomina.
+
+### 🥇 NOMINACIONES PARA LA PASADA 110
+
+1. 🥇🥇🥇 **ESTRENAR LA OBLIGACIÓN 137 Y APLICARLA HACIA ATRÁS, QUE ES LA LECCIÓN DE `109-D6`.** Toda cota
+   sobre una dirección del error se sella con la tasa base de **la otra**, sobre denominador **puntuable**.
+   *Pregunta falsable: de las **18 cotas de FILA** que `109-P2b` identificó en las pasadas 104–108, ¿cuántas
+   acotan una sola dirección del error, y de ésas cuántas tienen una clase negativa con denominador ≥ 10?*
+   **Cero red: se mide sobre los sobres y sobre `pasada109_censo_cotas.json`.**
+2. 🥇🥇🥇 **CONSTRUIR LA FÁBRICA DE NEGATIVOS, PORQUE AHORA SE SABE DE DÓNDE SALEN.** `109-M1` demostró que
+   **una aguja HOMÓNIMA produce clases negativas difíciles**, y `Patrón 164` ya sabe reconocerlas
+   (`total_count` alto, `DOMINIO_sí` = 0). *Pregunta: sondeando **3 siglas homónimas más del plano**
+   (candidatas: `TRIAS`, `OJP`, `CIF`), ¿cuántas producen ≥ 10 negativos difíciles cada una?*
+   📌 **Es la primera vez que esta KB puede FABRICAR su clase de prueba en vez de buscarla.**
+3. 🥇🥇 **RE-MEDIR `capa_de()` ENTERA CONTRA LA CLASE `SIRI-29`, PORQUE 11 DE 11 NO ES UN TÉRMINO MALO SINO UN
+   MÉTODO.** El fallo viene de que **`siri` es una sigla de norma Y un nombre de producto**. *Pregunta: de los
+   **128 términos** de `CAPAS`, ¿cuántos son siglas de ≤ 5 caracteres con homónimo comercial, y qué FP produce
+   cada una?* **Candidatas a ojo: `siri`, `otp`, `h3`, `trias`, `crs`, `rms`, `ota`, `pms`, `gds`, `visa`.**
+   🔴 **`visa` es el caso grave: es documento de viaje Y la red de pago.** **Cero red.**
+4. 🥇 **EL DENOMINADOR CADUCA EN UNA PASADA: MEDIRLO.** `109-P6` mostró que la 108 invalidó su propio
+   denominador al escribir. *Pregunta: ¿cuántos de los denominadores publicados en las 100–108 cambian entre
+   el commit del SELLO de su pasada y el commit de su CONTENIDO?* **Se mide con `git show <sello>:<fichero>`,
+   cero red.** ⇒ **propuesta: todo denominador se publica con el SHA del commit en que se midió.**
+5. 🔴 **LOS DOS REPOS DE NORMA SIN CONCESIÓN, QUE SON ÚTILES Y NO SE PUEDEN USAR.** `openTdataCH/siri-sx` y
+   `hfjelstad/Profile_Documentation_SIRI` (**documentación del perfil nórdico SIRI-ET/SX/VM**) no tienen
+   concesión en 20 nombres × 2 ramas. **Declarado, no prometido: lo que falta es que el emisor conceda.**
+6. ⬜ **LA NOMINACIÓN 5 DE LA 101** (ceguera de la API sobre los 236 de `99-M3`): **duodécima pasada sin
+   medir.** Declarado, no prometido.
+7. 🔴 **`camara.leg.br`, `senado.leg.br` y `*.europa.eu`: bloqueo de ENTORNO, no de código.** **Decisión del
+   dueño; no se vuelve a gastar esfuerzo hasta que se permita el canal.** (`europa.eu`, **séptima pasada**.)
+8. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — TRIGÉSIMA SÉPTIMA pasada.** Decenas de miles de filas bajo
+   **ninguna concesión**. **Bloqueo nombrado, decisión del dueño.**
+9. ✅ **CERRADO, NO RE-NOMINAR:** el puntero regional (**desfase 0, DIEZ pasadas**) · las nominaciones 1, 2, 3,
+   4, 5 y 6 de la 108, **las seis con artefacto y número**. **No re-nominar sin un fichero y un número de
+   línea.**

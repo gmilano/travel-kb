@@ -4678,3 +4678,41 @@ de competir por una reserva** (ver `intel/market.md`, bloque EMEA de esta pasada
 PMS sea LEGIBLE PARA UN AGENTE** — datos estructurados, *feeds*, presencia en el corpus. 📌 **Es una capa que se
 monta sobre las plataformas que este fichero ya lista, no una plataforma nueva**, y por eso se escribe aquí y no
 como fila de tabla.
+
+## Pasada 109 (2026-12-29) — La capa de NORMA bajo el PMS, y tres plataformas verticales que esta pasada sí pudo nombrar
+
+### Lo que cambia para este archivo: el conversor que faltaba debajo
+
+Este archivo recomienda partir de `QloApps`, `Odoo` o un PMS existente. **Lo que la pasada 109 añade está una
+capa por debajo y es lo que hace que ese PMS hable con el transporte público europeo:**
+[bozsikarmand/budapest-transit-delays-siri-netex](https://github.com/bozsikarmand/budapest-transit-delays-siri-netex)
+(**MIT, leída del fichero**) **convierte GTFS y GTFS-RT a NeTEx y SIRI ET/SX validando contra los XSD
+oficiales**, y [hupe1980/siri-transit](https://github.com/hupe1980/siri-transit) (**MIT *y* Apache-2.0**,
+reparto doble) da el cliente SIRI tipado en Rust y Python.
+
+📌 **Por qué importa para una vertical y no sólo para un repo:** en Europa, **un operador que quiera publicar
+datos de transporte a la administración los publica en NeTEx/SIRI, no en GTFS.** Hasta esta pasada la KB
+recomendaba GTFS y nombraba NeTEx **sin una pieza que cruzara de uno a otro**. **Ahora la hay, es MIT y valida
+contra el esquema oficial.** ⚠️ **Es una pieza de integración, no una plataforma**: se escribe aquí porque
+cambia qué se puede prometer sobre `Odoo`/`QloApps` en un encargo europeo, no como fila de plataforma.
+
+### Plataformas verticales reales nombradas por las consultas regionales de esta pasada
+
+| Plataforma | Región | Qué es | Estado del código |
+|---|---|---|---|
+| **Peru.travel + asistente de viaje AI** (MINCETUR / PROMPERÚ) | **LATAM** | 🥇 Asistente AI **integrado en la plataforma turística oficial del Estado peruano** | 🔴 **No hay repositorio público localizado.** Se declara como plataforma, no como base |
+| **App nacional de viaje de Chile + asistente AI** | **LATAM** | App oficial con geolocalización e información personalizada, ahora con asistente AI | 🔴 **Sin repositorio público localizado** |
+| **Accor × IDeaS G3 RMS** | **EMEA** | Despliegue de *revenue management* a escala de cartera hotelera | 🔴 **Propietario.** Se cita como referencia de escala, no como base |
+| **Finnair × Amadeus Nevio (*Native Order*)** | **EMEA** | 🥇 **Primera aerolínea del mundo con un *Native Order*** — el modelo de pedido que sustituye al PNR/billete | 🔴 **Propietario**, y es exactamente el plano de `IATA ONE Order` |
+
+🔑 **El patrón regional que esto dibuja, y es nuevo para este archivo: en LATAM quien despliega la capa AI de
+turismo es EL ESTADO** (Perú, Chile), **y en EMEA es el proveedor propietario** (Amadeus, IDeaS).
+📌 **Consecuencia para un estudio: en LATAM la conversación de partida es con un ministerio y un portal
+oficial; en EMEA es integración sobre un stack propietario ya comprado.** Ninguna de las cuatro es
+customizable como open source — **y por eso ninguna entra en la tabla de plataformas recomendadas de arriba.**
+
+🔴 **Hueco declarado:** la cuarta consulta obligada (`open source platform travel ERP CRM MIT Apache`) devolvió
+**cero plataformas verticales de viaje bajo MIT o Apache-2.0**. Lo que devolvió fue **ERP genérico**
+(Apache OFBiz, Apache-2.0; ERPNext, GPL-3.0; Odoo) y **travel-específico bajo GPL o sin licencia declarada**
+(iCaro GPLv2, `travelcrm` sin licencia, Travilo sin licencia). **Es el mismo resultado que las pasadas
+anteriores y se dice en vez de rellenarse: no hay ERP/CRM de viaje permisivo que recomendar.**

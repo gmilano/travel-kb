@@ -14,6 +14,51 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 109: 🥇🥇🥇 **la aguja que la 108 tiró por «mal formada» era la MEJOR CLASE NEGATIVA que esta KB ha tenido, y con ella el filtro recomendado falla en 11 de 11**
+
+> **Serie de ruido #49** (`compose/pasada109_serie_ruido.py`), **obligación 124**:
+> `compose/pasada108_ruido_resultado.json` campo `serie` = **48** ⇒ **#49**. **No del campo `travel: 23`**
+> (26 ids por debajo). Agujas de esta pasada: las **tres variantes de `SIRI`** de la nominación 4.
+
+### 🥇🥇🥇 `109-M1` — La clase negativa difícil no había que construirla: estaba en la basura de la pasada anterior
+
+La **nominación 3** pedía construir una clase negativa difícil con *«las 32 fichas de marketing que la 106
+auditó»*. **No hizo falta.** La pasada 108 sondeó la aguja `SIRI`, obtuvo `total_count` = 25.597 con
+`DOMINIO_sí` = 0, la declaró **homónimo mal formado** (`Patrón 164`) y **descartó las 30 filas**.
+
+🔑 **Esas 30 filas son una clase negativa casi perfecta.** Etiquetadas a mano esta pasada: **1 artefacto de
+viaje** (`motis-project/motis`) **y 29 que no lo son** — Apple Siri, HomeKit, `sirix`/`sirius` (bases de
+datos), `sirikali` (GUI de cifrado), SiriusXM. **Cumple las tres obligaciones y se verificó en código:**
+
+| Obligación | Qué exige | Cómo lo cumple |
+|---|---|---|
+| **132** independencia | la clase no la produce el instrumento juzgado | las filas vienen de `search/repositories`; **las etiquetas las escribe esta pasada leyendo descripciones** |
+| **134** dificultad | compartir vocabulario con el instrumento | **`siri` está LITERALMENTE en `CAPAS["normas_transporte"]`** |
+| **135** autoría | las etiquetas no las escribió el filtro | ✅ el reparto `sí`/`no` de la 108 (0/30) **no se usa** |
+
+### 🔴 Y el resultado invierte la recomendación de `Patrón 163`
+
+`Patrón 163` recomendó `capa_de()` sobre `pertenece()` porque medía **FP 0/3**. Sobre esta clase:
+
+| Filtro | FP sobre los 29 | **FP estrato DIFÍCIL (11)** | FP estrato FÁCIL (18) | ¿recupera `motis`? |
+|---|---|---|---|---|
+| `pertenece()` (la de la 108) | **0/29** = 0,0000 | **0/11** = 0,0000 | 0/18 | 🔴 no |
+| `pertenece_v2` (17 términos) | 11/29 = 0,3793 | **11/11 = 1,0000** | 0/18 | 🔴 no |
+| **`pertenece_v2` (11 descontaminados)** | **0/29** = 0,0000 | **0/11** = 0,0000 | 0/18 | 🔴 no |
+| `capa_de()` **sola** | 11/29 = 0,3793 | **11/11 = 1,0000** | 0/18 | ✅ sí |
+| **COMPUESTO `v2(11) OR capa`** | 11/29 = 0,3793 | **11/11 = 1,0000** | 0/18 | ✅ sí |
+
+🔑 **`capa_de()` falla en el 100 % del estrato difícil y en el 0 % del fácil.** El `FP 0/3` que lo recomendó
+**no medía nada**: sus tres negativos eran fichas de aerolínea, que no comparten vocabulario con la capa.
+📌 **El precio exacto del `OR`: recupera `motis` (1 positivo) y mete 11 falsos positivos. 1 a 11.**
+
+### 🔴 El gate de la obligación 134 declaró «fácil» una clase cuyo estrato difícil tiene el 100 % del error
+
+El gate mide *«negativos que comparten ≥ 1 token con el vocabulario, bar ≥ 0,50»* y dio **11/29 = 0,3793 ⇒
+clase FÁCIL**. 🔑 **Pero los 11 que comparten token SON EXACTAMENTE los 11 falsos positivos.** La clase no es
+fácil: **es BIMODAL, y el gate la promedió hasta hacerla parecer fácil.**
+⇒ **se estratifica en vez de aflojar el bar** — `Patrón 167`.
+
 ## 2026-12-29 — pasada 108: 🥇🥇🥇 **el filtro de dominio de esta KB RECHAZA 20 de 55 artefactos de viaje reales, y los 20 son el MISMO estrato**
 
 > **Serie de ruido #48** (`compose/pasada108_serie_ruido.py`), **obligación 124**:

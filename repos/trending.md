@@ -13,6 +13,53 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 109: **una aguja desambiguada devuelve 7 repositorios nuevos verificados el mismo día en que las OCHO consultas obligadas devuelven CERO por décima vez**
+
+### `109-P4` — `SIRI` desambiguada: de 25.597 resultados a 20, 8 y 2
+
+`Patrón 164` dejó la firma de homonimia: *`total_count` alto con `DOMINIO_sí` = 0 en la primera página*.
+La nominación 4 pidió probar tres variantes. **Las tres bajan de 5.000, y las tres devuelven dominio:**
+
+| Variante | `total_count` | devueltos | admite `v2` | admitía `pertenece()` | ya en la KB | **NUEVOS** |
+|---|---|---|---|---|---|---|
+| `SIRI` (desnuda, pasada 108) | **25.597** | 30 | — | **0** | 0 | **0** |
+| **`SIRI NeTEx`** | **20** | 20 | 16 | 3 | 7 | **9** |
+| **`SIRI-SX`** | **8** | 8 | 7 | 1 | 1 | **6** |
+| **`SIRI realtime transport`** | **2** | 2 | 2 | 1 | 1 | **1** |
+
+🔑 **La norma existía y el inventario también; lo que no servía era el nombre de la aguja.** Tres palabras de
+contexto convierten 25.597 resultados inútiles en 30 con 16 de dominio. ⇒ `Patrón 168`.
+
+### Las 7 filas nuevas, con la licencia LEÍDA DEL FICHERO y no del badge
+
+| Repo | Licencia (leída) | ★ | Último push | Qué es |
+|------|-----------------|---|-------------|--------|
+| [openTdataCH/siri-sx-situation-monitor](https://github.com/openTdataCH/siri-sx-situation-monitor) | **MIT** (`LICENSE`@main, 1.068 B) | 7 | 2026-12-21 | Monitor de *situations* SIRI-SX del open-data suizo |
+| [openTdataCH/siri-sx-map](https://github.com/openTdataCH/siri-sx-map) | **MIT** (`LICENSE`@main, 1.068 B) | 2 | 2026-05-12 | Cliente/servidor de mapa SIRI-SX |
+| [bozsikarmand/budapest-transit-delays-siri-netex](https://github.com/bozsikarmand/budapest-transit-delays-siri-netex) | **MIT** (`LICENSE`@main, 1.077 B) | 0 | 2026-12-17 | **Convierte GTFS y GTFS-RT a NeTEx y SIRI ET/SX, validado contra los XSD oficiales** |
+| [hupe1980/siri-transit](https://github.com/hupe1980/siri-transit) | 🥇 **MIT *Y* Apache-2.0** (reparto DOBLE: `LICENSE-MIT` 1.069 B + `LICENSE-APACHE`) | 0 | **2026-12-29** | SIRI (EN 15531) para **Rust y Python**: llegadas, trayectos, posición de vehículo, incidencias |
+| [Henningzen/clj-transmodel](https://github.com/Henningzen/clj-transmodel) | **EPL-1.0** (`LICENSE`@main, 11.219 B) | 0 | 2026-08-25 | NeTEx, SIRI (ET/SX/VM) y Transmodel (EN 12896) en Clojure |
+| [gatemezing/netex-siri2lc](https://github.com/gatemezing/netex-siri2lc) | **MIT** (`LICENSE`@main, 1.066 B) | 0 | 2026-02-08 | NeTEx/SIRI a *linked connections* |
+| [jasperro/dris_rs](https://github.com/jasperro/dris_rs) | **MIT** (`LICENSE`@main, 1.072 B) | 0 | 2026-03-26 | DRIS (panel de información al viajero) desde NeTEx y SIRI |
+
+⚠️ **Cinco de las siete tienen 0 estrellas y se publican igual, con el dato delante:** son
+**implementaciones de norma**, no productos. `bozsikarmand/...` y `hupe1980/...` tienen **push de diciembre de
+2026** — `hupe1980/siri-transit`, **del día de esta pasada**.
+
+### 🔴 Tres defectos del lector de concesión, los tres arreglados antes de publicar fila alguna
+
+1. 🥇 **`109-D3` — un reparto DOBLE era invisible por construcción.** El lector paraba en el PRIMER fichero
+   hallado. `hupe1980/siri-transit` envía `LICENSE-MIT` **y** `LICENSE-APACHE`: **se habría publicado «MIT»,
+   que es la MITAD del permiso.** La API, por su parte, decía `Apache-2.0` — **la otra mitad** (`Patrón 166`).
+   ✅ Ahora se barren **todos** los nombres y se publica `REPARTO_DOBLE` con la lista.
+2. 🔴 **`109-D4` — rama `EPL` mal especificada, calcada de `108-D4`.** El cuerpo de EPL-1.0 **no empieza por su
+   título**: empieza por *«THE ACCOMPANYING PROGRAM IS PROVIDED UNDER THE TERMS OF THIS ECLIPSE PUBLIC
+   LICENSE»*. El lector devolvía `None` sobre **11.219 B de EPL-1.0 limpia**, y `None` se lee como *sin
+   concesión*. **Es exactamente el defecto que la 108 ya había pagado con `EUPL`, en otra familia.**
+3. 📌 **`yealexchen/flyai`: la búsqueda web lo da como MIT; `search/repositories` lo da AUSENTE y `raw` no
+   encuentra concesión en 20 nombres × 2 ramas.** **No se publica.** Una aserción de un roundup no es un
+   hallazgo, y **un 404 tampoco.**
+
 ## 2026-12-29 — pasada 108: **seis agujas de norma devuelven 7 repos donde dos devolvieron 36, y una de las seis es un HOMÓNIMO con 25.597 resultados**
 
 ### 🔴 Las tres mitades de `108-P2`, las tres REFUTADAS, y la refutación es el hallazgo
