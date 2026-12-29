@@ -1,0 +1,1412 @@
+{
+ "serie": 48,
+ "id_publicado": 48,
+ "serie_pasada_anterior": 47,
+ "campo_rotation_json": 23,
+ "ids_por_debajo_del_campo": 25,
+ "regla": "obligacion 124: serie(N-1) del ARTEFACTO + 1, nunca la forma tipografica ni el campo",
+ "colision_cruda": [],
+ "colision_real": [],
+ "slugs_ya_en_la_kb": 1806,
+ "sondas": [
+  {
+   "aguja": "ATOC CIF",
+   "total_count": 4,
+   "devueltos": 4,
+   "DOMINIO_si": 3,
+   "DOMINIO_no": 1,
+   "ya_en_la_kb": 2,
+   "NUEVOS_de_dominio": 1,
+   "mediana_estrellas": 37,
+   "si": [
+    {
+     "slug": "itsleeds/UK2GTFS",
+     "estrellas": 61,
+     "desc": "Convert UK transport data (TransXchange / ATOC CIF) to GTFS format in R",
+     "lic_api": "GPL-3.0",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [
+       "gtfs"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "gtfs"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "swlines/CIFReader",
+     "estrellas": 37,
+     "desc": "CIF Reader is a parser for Network Rail & ATOC CIF and ATCO-CIF files",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [
+       "rail"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "rail"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "heuristic-pedals/atoc2gtfs",
+     "estrellas": 1,
+     "desc": "An ATOC.CIF to GTFS converter written in `rust`.",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "gtfs"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "gtfs"
+      ],
+      "clase_anti": []
+     }
+    }
+   ],
+   "no": [
+    {
+     "slug": "simonrankine/cifter",
+     "estrellas": 0,
+     "desc": "Python3 ATOC CIF file parser",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    }
+   ]
+  },
+  {
+   "aguja": "SIRI",
+   "total_count": 25597,
+   "devueltos": 30,
+   "DOMINIO_si": 0,
+   "DOMINIO_no": 30,
+   "ya_en_la_kb": 0,
+   "NUEVOS_de_dominio": 0,
+   "mediana_estrellas": null,
+   "si": [],
+   "no": [
+    {
+     "slug": "homebridge/homebridge",
+     "estrellas": 25595,
+     "desc": "HomeKit support for the impatient.",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "NSRingo/iRingo",
+     "estrellas": 10688,
+     "desc": "解锁完整的 Apple功能和集成服务",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "omlahore/RemoveMacAI",
+     "estrellas": 7026,
+     "desc": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "DopplerHQ/awesome-bots",
+     "estrellas": 4223,
+     "desc": "The most awesome list about bots ⭐️🤖",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Yue-Yang/ChatGPT-Siri",
+     "estrellas": 3657,
+     "desc": "Shortcuts for Siri using ChatGPT API, supports continuous conversations, configure the API key & save chat records. 由 ChatGPT API 模型驱动的智能 Siri，支持连续对话，配置API key，配置系统prompt，保存聊天记录。",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "SirilLM/siri-llm",
+     "estrellas": 2921,
+     "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "homebridge/hap-nodejs",
+     "estrellas": 2719,
+     "desc": "Node.js implementation of the HomeKit Accessory Protocol (HAP)",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "homebridge/docker-homebridge",
+     "estrellas": 2692,
+     "desc": "Homebridge Docker. HomeKit support for the impatient using Docker on x86_64, Raspberry Pi (ARM64). Includes ffmpeg + libfdk-aac. ",
+     "lic_api": "GPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "plamoni/SiriProxy",
+     "estrellas": 2107,
+     "desc": "A (tampering) proxy server for Apple's Siri",
+     "lic_api": "GPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "yushu-ing/MacOverseas",
+     "estrellas": 2012,
+     "desc": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
+     "lic_api": "GPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "kopiro/siriwave",
+     "estrellas": 1731,
+     "desc": "The Apple® Siri wave-form replicated in a JS library.",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "SiriusScan/Sirius",
+     "estrellas": 1708,
+     "desc": "",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Daiyimo/Access-chatGPT-in-Siri",
+     "estrellas": 1702,
+     "desc": "chatGPT全方面接入指南",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "EvanBacon/expo-apple-targets",
+     "estrellas": 1417,
+     "desc": "Config Plugin to setup Apple targets",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "sdkcarlos/artyom.js",
+     "estrellas": 1264,
+     "desc": "A voice control - voice commands - speech recognition and speech synthesis javascript library. Create your own siri,google now or cortana with Google Chrome within your website.",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "sirixdb/sirix",
+     "estrellas": 1225,
+     "desc": "Open-source bitemporal database for JSON and XML. Every commit is an immutable revision: query any past state, diff any two revisions field by field, and undo changes, including AI agents' edits. Embeddable Java library or REST server.",
+     "lic_api": "BSD-3-Clause",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "sirius-db/sirius",
+     "estrellas": 1165,
+     "desc": "GPU-native SQL engine",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "stefanceriu/SCSiriWaveformView",
+     "estrellas": 1094,
+     "desc": "UIView subclass that reproduces the waveform effect seen in Siri on iOS 7.",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "toblum/McLighting",
+     "estrellas": 1044,
+     "desc": "The ESP8266 based multi-client lighting gadget",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Luligu/matterbridge",
+     "estrellas": 1032,
+     "desc": "Matterbridge plugin manager for Matter",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "mhogomchungu/sirikali",
+     "estrellas": 1025,
+     "desc": "A Qt/C++ GUI front end to sshfs, ecryptfs-simple, cryfs, gocryptfs, securefs, fscrypt and encfs",
+     "lic_api": "GPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "darkalfx/requestrr",
+     "estrellas": 900,
+     "desc": "Requestrr is a chatbot used to simplify using services like Sonarr/Radarr/Ombi via the use of chat. Current platform is Discord only, but the bot was built around the ideology of quick adaptation for new features as well as new platforms.",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "kevinzhow/Waver",
+     "estrellas": 790,
+     "desc": "Siri like waver",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "vinhnx/Clendar",
+     "estrellas": 749,
+     "desc": "Clendar - Minimal Calendar app. Written in SwiftUI.",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "alexander-akhmetov/python-shortcuts",
+     "estrellas": 667,
+     "desc": "Create Siri Shortcuts with Python",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "motis-project/motis",
+     "estrellas": 666,
+     "desc": "multimodal routing, geocoding, and map tiles",
+     "lic_api": "MIT",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "MontanaFlossCo/Flint",
+     "estrellas": 620,
+     "desc": "The Flint framework for building apps on Apple platforms using Feature Driven Development",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "homebridge-plugins/homebridge-govee",
+     "estrellas": 594,
+     "desc": "Homebridge plugin to integrate Govee devices into HomeKit.",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "applidium/Cracking-Siri",
+     "estrellas": 574,
+     "desc": "Files we used to reverse-engineer Siri",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "parker-stephens/siriusxm-activator",
+     "estrellas": 546,
+     "desc": "",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    }
+   ]
+  },
+  {
+   "aguja": "TransModel",
+   "total_count": 40,
+   "devueltos": 30,
+   "DOMINIO_si": 0,
+   "DOMINIO_no": 30,
+   "ya_en_la_kb": 0,
+   "NUEVOS_de_dominio": 0,
+   "mediana_estrellas": null,
+   "si": [],
+   "no": [
+    {
+     "slug": "dbinfrago/openstation-docs",
+     "estrellas": 39,
+     "desc": "Documentation for DB InfraGO's OpenStation API.",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "oeg-upm/transmodel-ontology",
+     "estrellas": 13,
+     "desc": "A repository to work on the transmodel ontology that provides support to the NeTEx model",
+     "lic_api": null,
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "napcore-tools/web-awesome_napcore_tools",
+     "estrellas": 8,
+     "desc": "A public catalogue of mobility data tools for European transport systems",
+     "lic_api": "MIT",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "haixingfang/3D-GEB-mixed-mode-model",
+     "estrellas": 4,
+     "desc": "Austenite-ferrite TransModel 2.0 for predicting austenite-ferrite phase transformations in low-alloyed steels during continuous cooling, isothermal or thermal cycling using a Gibbs energy balance approach.",
+     "lic_api": "GPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Spillgebees/Transmodel",
+     "estrellas": 3,
+     "desc": "Strongly-typed C# XML bindings for European public transport standards (NeTEx, SIRI, ...).",
+     "lic_api": "EUPL-1.2",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "haixingfang/3D-mixed-mode-model",
+     "estrellas": 3,
+     "desc": "Austenite-ferrite TransModel 1.0 for predicting austenite-ferrite phase transformations in Fe-C-Mn alloys during continuous cooling under a mixed-mode interfacial condition.",
+     "lic_api": "GPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "OahuMPO/oahu-transmodeler",
+     "estrellas": 2,
+     "desc": "A TransModeler microsimulation for the entire island of Oahu",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "noi-techpark/transmodel-api",
+     "estrellas": 2,
+     "desc": "Transmodel (NeTEx and SIRI) wrapper for Open Data Hub",
+     "lic_api": null,
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "dbinfrago/station-vocabularies",
+     "estrellas": 2,
+     "desc": "Linked data vocabularies for describing passenger railway stations, following the NeTEx/Transmodel standards. (Work in progress)",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "railway"
+      ],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "cefriel/tangent-model",
+     "estrellas": 2,
+     "desc": "TANGENT ontology for the TANGENT Reference Conceptual Model",
+     "lic_api": "CC-BY-4.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "KDMG/tmo",
+     "estrellas": 1,
+     "desc": "A (minimal) Transmodel ontological meta-model",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "GNaveenkumar614/Transmodel",
+     "estrellas": 0,
+     "desc": "Transmodel lidar",
+     "lic_api": "MPL-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "foadmom/transmodel",
+     "estrellas": 0,
+     "desc": "",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "vibengine/transmodelport",
+     "estrellas": 0,
+     "desc": "Config files for my GitHub profile.",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Henningzen/clj-transmodel",
+     "estrellas": 0,
+     "desc": "Public transport standards NeTEx, SIRI (ET, SX, VM) under CEN/TC 278, Transmodel reference model (EN 12896)",
+     "lic_api": "EPL-1.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "flowsta/transmodel-ontology",
+     "estrellas": 0,
+     "desc": "testing with transmodel ontology, check github.com/oeg-upm/transmodel-ontology for published version",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "ReiseNavet/transmodel-onto",
+     "estrellas": 0,
+     "desc": "Java code to generate a Transmodel ontology in OWL from a UML class model. ",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "josejuniortransmodel/coleta-dashboard",
+     "estrellas": 0,
+     "desc": "Site de Coleta da Transmodel",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "QRamadan/TransMODELS17",
+     "estrellas": 0,
+     "desc": "",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "cran/TransModel",
+     "estrellas": 0,
+     "desc": ":exclamation: This is a read-only mirror of the CRAN R package repository.  TransModel — Fit Linear Transformation Models for Right Censored Data  ",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "openTdataCH/transmodel_mock",
+     "estrellas": 0,
+     "desc": "A mockup for a possible tracking of Transmodel PR",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "audunven/transmodel-onto",
+     "estrellas": 0,
+     "desc": "",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "BredeD/transmodel-site",
+     "estrellas": 0,
+     "desc": "Working copy of the new Transmodel Ecosystem site — will move to TransmodelEcosystem org after review.",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "UM-KGPI/transmodel-html",
+     "estrellas": 0,
+     "desc": "Transmodel v6.2 Enterprise Architect HTML export, published for the NAPCORE Helpdesk",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "ma-garcia/transmodel-ontologies",
+     "estrellas": 0,
+     "desc": "",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "tuancm9/transModelAI",
+     "estrellas": 0,
+     "desc": "",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "juliuste/transmodel-schemas",
+     "estrellas": 0,
+     "desc": "HTML renderings of the transmodel standard XSDs",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Xls1994/TransModel",
+     "estrellas": 0,
+     "desc": "",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "entur/transmodel-ontology-generator",
+     "estrellas": 0,
+     "desc": "Generator and generated Turtle output for the Transmodel v6.2 base ontology, browsable via GitHub Pages",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "monikathakur1990/Transmodelo_Partner_A",
+     "estrellas": 0,
+     "desc": "",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    }
+   ]
+  },
+  {
+   "aguja": "DATEX II",
+   "total_count": 54,
+   "devueltos": 30,
+   "DOMINIO_si": 2,
+   "DOMINIO_no": 28,
+   "ya_en_la_kb": 1,
+   "NUEVOS_de_dominio": 1,
+   "mediana_estrellas": 0.5,
+   "si": [
+    {
+     "slug": "malkreide/swiss-road-mobility-mcp",
+     "estrellas": 1,
+     "desc": "MCP Server for Swiss road mobility: shared vehicles, EV charging, DATEX II traffic & road counters, Park & Rail, and multimodal trip planning (car → train → destination). 12 tools, open data first.",
+     "lic_api": "MIT",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [
+       "trip",
+       "rail"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "rail",
+       "trip"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "hupe1980/datex2",
+     "estrellas": 0,
+     "desc": "Read, stream and write DATEX II, the European standard for road traffic and travel information, as typed Rust data.",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "travel"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "travel"
+      ],
+      "clase_anti": []
+     }
+    }
+   ],
+   "no": [
+    {
+     "slug": "MobilithekDE/AFIR-DATEX-II-Recharging-Profil",
+     "estrellas": 15,
+     "desc": "Datenmodell für die Bereitstellung von Daten bzgl. Ladeinfrastruktur gemäß AFIR",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "cdvcz/datex2",
+     "estrellas": 11,
+     "desc": "DATEX II for Java",
+     "lic_api": "BSD-3-Clause",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "DATEX-II-EU/DatexII",
+     "estrellas": 3,
+     "desc": "Main repository for issues and bugs for the DATEXII standard",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "SaturnEclipseUK/DATEXIIToolkitJava",
+     "estrellas": 3,
+     "desc": "DATEX II Toolkit written in Java that can be used to consume DATEX II data published from the UK National Traffic Information System.",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "QuantumApprentice/DatExplorer-II",
+     "estrellas": 2,
+     "desc": "Fallout 1/2 DAT packer/unpacker and file explorer.",
+     "lic_api": null,
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "KoDesigns/open-apis",
+     "estrellas": 2,
+     "desc": "Collected open APIs and data standards — DATEX II, YR, Ruter/Entur, and more.",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "KFergusonUK/StreetWorks-SDK",
+     "estrellas": 2,
+     "desc": "Python SDK for street works & roadworks data through one common model — UK (all four nations), Europe (DATEX II), US (WZDx), Australia, New Zealand, and more. Verification-first, typed, sync + async.",
+     "lic_api": "MIT",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Graphmasters/nap-roadworks-viewer",
+     "estrellas": 2,
+     "desc": "Check DATEX II roadworks and road-closure feeds from National Access Points in your browser: XML, schema and profile checks, TISA RTTI 5-Star ceilings, OpenStreetMap matching and lane-level passability. Docs: https://graphmasters.github.io/nap-roadworks-viewer/docs/",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "DATEX-II-EU/UF2024-Hands-On-Journey",
+     "estrellas": 1,
+     "desc": "Building the Future: A Hands-On Journey Through DATEX II",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "journey"
+      ],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "SaturnEclipseUK/DATEXIIToolkitCS",
+     "estrellas": 1,
+     "desc": "DATEX II Toolkit written in C# that can be used to consume DATEX II data published from the UK National Traffic Information System.",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "CarregaErvilhas/nap-dashboard",
+     "estrellas": 1,
+     "desc": "Portuguese EV charging network analysis: NAP MOBI.E (DATEX II), MOBI.E OPC tariffs, DGEG registries. Interactive dashboard + reusable skill.",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "jonas-jaderberg/jsonschema",
+     "estrellas": 1,
+     "desc": "Test DATEX II json schema",
+     "lic_api": null,
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "e-clearing-net/OCHP-DATEX2-Converter",
+     "estrellas": 1,
+     "desc": "Converter for OCHP 1.4 location data to DATEX II v3",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "juherr/datex4j",
+     "estrellas": 1,
+     "desc": "Modern Java toolkit for DATEX II (v2/v3): parsing, serialization, validation, and model APIs.",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "miles-no/datex-azure",
+     "estrellas": 1,
+     "desc": "Traffic related data analysis using Datex II and Microsoft Azure.",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "hubject/oicp-datex-II-converter",
+     "estrellas": 1,
+     "desc": "",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "DATEX-II-EU/UF2024-DATEX-II-Future",
+     "estrellas": 1,
+     "desc": "",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "harshal0001/datex2-road-weather-adapter",
+     "estrellas": 1,
+     "desc": "Converts Bavaria's road-weather data (SWS road stations, DWD, LoRaWAN, OpenWeatherMap) into XSD-validated European DATEX II v3, fusing sources per field with provenance. FastAPI service with a map dashboard.",
+     "lic_api": "MIT",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "DATEX-II-EU/datex-ii-eu.github.io",
+     "estrellas": 0,
+     "desc": "DATEX II Documentation",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "OpenChargingCloud/WWCP_DatexII",
+     "estrellas": 0,
+     "desc": "WWCP <> Datex II",
+     "lic_api": "AGPL-3.0",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Adewra/DATEXII",
+     "estrellas": 0,
+     "desc": "DATEX II Transport Information Exchange Client",
+     "lic_api": "LGPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Graphmasters/datex2-rtti-profiles",
+     "estrellas": 0,
+     "desc": "DATEX II v3.7 profile for roadworks, closures and alternative routes, and a Go module that converts DATEX II v2 into it.",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "parking-data-standards/apds-to-datex2",
+     "estrellas": 0,
+     "desc": "explorative playground with use cases to examine bidirectional representability between APDS and DATEX II",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [
+       "parking"
+      ],
+      "viaje_propio": [],
+      "clase_anti": [
+       "reserva_de_otro_recurso"
+      ]
+     }
+    },
+    {
+     "slug": "DATEX-II-EU/Profiles",
+     "estrellas": 0,
+     "desc": "Profiles for the DATEX II model",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "FalloutBoy2099/DatExplorerIII",
+     "estrellas": 0,
+     "desc": "DAT archive explorer for Fallout 1, Fallout 2 and Arcanum: browse, extract, import, rename, delete and repack files.",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "DATEX-II-EU/Extensions",
+     "estrellas": 0,
+     "desc": "Extensions for the DATEX II model",
+     "lic_api": null,
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "tamtamresearch-d2v3/cz-ndic_d2-common",
+     "estrellas": 0,
+     "desc": "DATEX II Situation Publication – Běžné dopravní informace",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "pvojnisek/datex2-hungary-map",
+     "estrellas": 0,
+     "desc": "Interactive map of Hungarian road network using DATEX II data - 14,476 POIs with FastAPI + Leaflet.js",
+     "lic_api": "GPL-3.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    }
+   ]
+  },
+  {
+   "aguja": "IATA ONE Order",
+   "total_count": 2,
+   "devueltos": 2,
+   "DOMINIO_si": 1,
+   "DOMINIO_no": 1,
+   "ya_en_la_kb": 1,
+   "NUEVOS_de_dominio": 0,
+   "mediana_estrellas": 1,
+   "si": [
+    {
+     "slug": "samdengler/verified-air",
+     "estrellas": 1,
+     "desc": "Proof of concept: airline offer and order rules in Lean, with proofs, a progress page, review documents and requirement specs generated from the model. Built from public material only: the objects follow IATA's ONE Order standard; all rules and data are simplified and invented. Not affiliated with IATA.",
+     "lic_api": null,
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [
+       "airline"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "airline"
+      ],
+      "clase_anti": []
+     }
+    }
+   ],
+   "no": [
+    {
+     "slug": "vibecoders1/iata-one-order",
+     "estrellas": 1,
+     "desc": "",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    }
+   ]
+  },
+  {
+   "aguja": "EDIFACT PNR",
+   "total_count": 2,
+   "devueltos": 2,
+   "DOMINIO_si": 1,
+   "DOMINIO_no": 1,
+   "ya_en_la_kb": 1,
+   "NUEVOS_de_dominio": 0,
+   "mediana_estrellas": 21,
+   "si": [
+    {
+     "slug": "adamf/jetway",
+     "estrellas": 21,
+     "desc": "Open-source airline and GDS reservation messaging gateway: Type B/AIRIMP, UN/EDIFACT PADIS, and a PNR store.",
+     "lic_api": "MIT",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [
+       "airline",
+       "gds"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "airline",
+       "gds"
+      ],
+      "clase_anti": []
+     }
+    }
+   ],
+   "no": [
+    {
+     "slug": "AlanMFortunaR/PNRGOVParser",
+     "estrellas": 0,
+     "desc": "This is a test project for a PNRGOV parser. You upload a EDIFACT/PNRGOV and get a json file with the information contained in PNRGOV.",
+     "lic_api": "Unlicense",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    }
+   ]
+  }
+ ],
+ "108-P2a_dominio": 7,
+ "108-P2b_nuevos": 2,
+ "108-P2c_agujas_flacas": 6
+}

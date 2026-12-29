@@ -7648,3 +7648,66 @@ casos en que mi lector y la API discreparon, **el equivocado fui yo** (`107-D5`)
 🔑 **`Patrón 153` de esta misma KB ya decía «resolver la familia por ORDEN, y comprobarla por TAMAÑO». Estaba
 escrito, lo leí, y construí el lector sin aplicarlo.** El **tamaño** habría cazado las tres: 35.147 B cae en el
 cúmulo GPL-3.0 del propio corpus (`107-M2`) y no en el de AGPL-3.0 (34.523 B). ⇒ `Patrón 160`.
+
+## Agentes — pasada 108 (2026-12-29): CERO filas nuevas, y el filtro que decide qué entra RECHAZA uno de cada tres artefactos reales
+
+🔴 **Se declara primero lo que no hay: esta pasada NO agrega ninguna fila de agente.** Las cuatro consultas
+globales obligadas devolvieron cuatro candidatos nombrables —`zero-to-mastery/travel-guide`,
+`carlyrichmond/context-engineering-ai-agent`, `Trunks820/Yuntu`, `michaelpersonal/trip-optimizer`— y
+**los cuatro estaban YA publicados en este fichero**, verificado por `grep` sobre los ocho ficheros de
+contenido (`108-P5b`, **segunda pasada consecutiva a cero**). Las cuatro consultas regionales devolvieron
+**cero repositorios** (`108-P5a`, **novena consecutiva**). 📌 **Rellenar con agentes genéricos no-travel
+—`OpenHands`, `browser-use`, `AutoGPT`, `CrewAI`, que es lo que devuelven los *roundups*— sería padding con
+licencia verificada, y `retail` ya dejó escrito que eso sigue siendo padding.**
+
+### 🥇🥇🥇 Lo que sí se midió: el filtro de ADMISIÓN de esta KB, contra un oro etiquetado A CIEGAS
+
+**`pertenece()` decide qué repositorio entra en este fichero.** Nunca se había medido contra etiquetas que no
+fueran las suyas. **La nominación 1 de la 107 pedía medirlo contra «los 34 repos nuevos con veredicto humano ya
+escrito fila a fila» — y al abrir el artefacto ese veredicto NO EXISTÍA: lo que había era el reparto `si`/`no`
+producido por `pertenece()` mismo.** ⇒ **obligación 135: antes de sellar una cota contra un conjunto de prueba
+heredado, ábrase el artefacto y compruébese QUIÉN escribió las etiquetas. Si las escribió el instrumento que se
+va a juzgar, no es un conjunto de prueba: es un espejo.**
+
+**Procedimiento sellado y ejecutado:** extraer `(slug, desc, estrellas)` de las 58 filas **descartando en
+código** `motivo` y la pertenencia a `si`/`no`, barajar con semilla fija, **etiquetar a mano**, y **sólo
+entonces** unir con el veredicto.
+
+| Filtro | Falso negativo (55 positivos de oro) | Falso positivo (3 negativos) |
+|---|---|---|
+| **`pertenece()`** | **20 / 55 = 0,3636** | 0 / 3 |
+| **filtro de CAPA sobre la descripción** | **9 / 55 = 0,1636** | 0 / 3 |
+
+🔑 **Y el agujero tiene FORMA, que es lo que lo hace arreglable: los 20 falsos negativos son el MISMO estrato
+—autobús y horario británico—.** La lista `DOMINIO` contiene `rail`, `ferry`, `transit`, `gtfs`, `ndc`, `pms`,
+`gds` **y NO contiene `bus`, `timetable`, `transport`, `tube`, `coach`, `stop` ni `route`**. Los cinco con más
+estrellas del lote de rechazados:
+
+| Rechazado por `pertenece()` | ★ | Descripción | ¿Lo salva la capa? |
+|---|---|---|---|
+| [`bustimes/bustimes.org`](https://github.com/bustimes/bustimes.org) | **149** | *«Every bus stop, route and timetable, using (Geo)Django and things»* | 🔴 **No** |
+| [`swlines/TransXChange-Reader`](https://github.com/swlines/TransXChange-Reader) | 5 | parsea ficheros TNDS a base de datos | ✅ sí (`normas_transporte`) |
+| [`bristol-bus-bot/bristolbusbot`](https://github.com/bristol-bus-bot/bristolbusbot) | 5 | seguimiento y auditoría de puntualidad de autobús en Bristol | 🔴 **No** |
+| [`ciaranmccormick/pytxc`](https://github.com/ciaranmccormick/pytxc) | 4 | clases Python para TransXChange | ✅ sí |
+| [`ruaridhw/london-tube`](https://github.com/ruaridhw/london-tube) | 2 | visualización de horarios de Transport for London | 🔴 **No** |
+
+📌 **`bustimes.org` es el repositorio con MÁS ESTRELLAS de las 58 y lo rechazan los DOS filtros.** 🔑 **Es
+`Patrón 154` en su forma más dura: la capa base no se nombra con las palabras del vertical, y ningún filtro de
+PALABRA la alcanza.** ⇒ `Patrón 163`.
+
+### 🔴 Un defecto del propio filtro de capa, medido de paso: la frontera de palabra NO EXISTE dentro de CamelCase
+
+`mem48/TransXchangeExamples` **contiene** el token `transxchange` y la capa lo clasifica como **`None`**.
+El normalizador parte el slug por `-`, `_` y `/` **pero no por CamelCase**, así que `TransXchangeExamples`
+normaliza a `transxchangeexamples` y la frontera `(?![a-z0-9])` **no puede cerrar**. Verificado en código:
+
+| Slug | Capa |
+|---|---|
+| `mem48/TransXchangeExamples` | 🔴 `None` |
+| `mem48/TransXchange-Examples` (mismo, con guión) | ✅ `normas_transporte` |
+| `mem48/transxchange_examples` (mismo, con guión bajo) | ✅ `normas_transporte` |
+
+🔑 **El mismo repositorio es dominio o no según una convención TIPOGRÁFICA de su nombre.** ⇒ `108-D1`, y es
+familia directa de `89-D6` de `retail` (`[^\n]` leído como «cualquier carácter menos salto») y de `102-D1`
+(subcadena sin frontera): **la tercera vez que esta KB se corta con la frontera de palabra, y la primera por el
+lado de que falte donde hace falta.**

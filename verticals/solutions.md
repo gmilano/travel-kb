@@ -4641,3 +4641,40 @@ devolvió la aguja `TransXChange`, **y el filtro de dominio de esta KB lo RECHAZ
 vocabulario del vertical**. 🔑 **Es `Patrón 154` en vivo: la capa base no se nombra con las palabras del
 vertical, y un filtro de PALABRA la tira.** **La plataforma de transporte público más real que ha entrado en
 este fichero en seis pasadas llegó marcada como fuera de dominio.**
+
+## Verticales — pasada 108 (2026-12-29): CERO plataformas nuevas, y la consulta de verticales cumple SIETE pasadas dando lo mismo
+
+🔴 **Se declara antes que nada: la consulta obligada de verticales
+(`open source platform travel ERP CRM MIT Apache`) NO devolvió ninguna plataforma nueva publicable.**
+**Séptima pasada consecutiva con el mismo resultado**, y lo que devolvió es, otra vez, exactamente el mismo
+conjunto que la 101 dejó de llamar «hueco» para llamarlo por su nombre:
+
+| Lo que la consulta devuelve, otra vez | Qué es | Por qué no entra |
+|---|---|---|
+| `Icaro` (SourceForge) | app de agencia de viajes y turoperador: reservas, pagos, documentación, proveedores | **GPL-2.0** y **no está en GitHub**: fuera del criterio de este fichero |
+| `Travilo` (SourceForge) | *booking*, *ticketing*, finanzas, B2B, visado, CRM | **licencia no declarada en la ficha** — obligación 82: no se publica |
+| `travelcrm` (PyPI) | CRM en Pyramid para agencias | **sin licencia declarada en la ficha** |
+| `PHPTravels` | software de viaje «open source» | **marketing de proveedor**: sus páginas listan MIT/GPL/Apache como «licencias típicas» sin atar ninguna a un repositorio |
+| `ERPNext` · `Odoo` | ERP generalistas | **ya publicados arriba**, y son GPL-3.0 / LGPL-3.0 |
+
+🔑 **La lectura NO cambia y por eso vale: la ausencia de un ERP/CRM de viaje open source y permisivo es una
+DECISIÓN DE ARQUITECTURA DEL SECTOR, no un hueco de búsqueda.** Lo vertical de verdad —PMS, *channel manager*,
+motor de reserva— **se vende**; lo que se libera es **la norma y el parser**, que es justo el estrato que esta
+pasada sí inventarió (ver `repos/foundations.md`).
+
+🔴 **Y lo único que la consulta sugiere y sigue sin poder usarse, idéntico a la 107:** un listado describe
+*«un framework CRM/ERP modular sobre Next.js y TypeScript, bajo MIT»* **sin nombrar el proyecto**.
+**Una fila sin slug no es una fila** (obligación 82): se declara y no se publica. **Segunda pasada con la misma
+sugerencia sin nombre.**
+
+### 📌 Lo que SÍ cambia para un engagement, y no viene de la consulta de verticales
+
+**La capa de plataforma vertical no se movió; la capa de VISIBILIDAD sí, y es nueva.** Skift documenta que
+**los hoteles independientes europeos corren el riesgo de ser invisibles en las respuestas de AI de viaje antes
+de competir por una reserva** (ver `intel/market.md`, bloque EMEA de esta pasada).
+
+🔑 **Para este fichero importa porque cambia qué se customiza:** sobre `QloApps` u `Odoo` el trabajo clásico es
+*booking engine* y back-office; **lo que el mercado europeo está empezando a comprar es que el inventario de ese
+PMS sea LEGIBLE PARA UN AGENTE** — datos estructurados, *feeds*, presencia en el corpus. 📌 **Es una capa que se
+monta sobre las plataformas que este fichero ya lista, no una plataforma nueva**, y por eso se escribe aquí y no
+como fila de tabla.

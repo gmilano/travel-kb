@@ -7818,3 +7818,54 @@ es un marcador de posición que nadie rellenó.** Se publica como BSD-3-Clause *
 del README) y escribió la licencia que SUELE acompañar a ese origen en vez de la que el repositorio declara.
 ODbL y CC-BY-SA no son intercambiables: la ODbL impone *share-alike* sobre la BASE DE DATOS derivada.**
 ⇒ corregido en su fila, tachado y no borrado. ⇒ `Patrón 159`.
+
+## Repos fundacionales — addendum de la pasada 108 (2026-12-29): el estrato de la NORMA DE CARRETERA y el de la NORMA FERROVIARIA BRITÁNICA
+
+> **Todas las filas de abajo tienen la licencia LEÍDA DEL FICHERO** con el lector v4 (`%{http_code}`
+> obligatorio, **15 grafías × 2 ramas**, versión atada y contraste contra el cúmulo de huellas de `107-M2`).
+> **Existencia, estrellas y `pushed_at` por `gh api search/repositories`.** Cero filas de ejemplo.
+
+### Norma europea de tráfico por carretera (DATEX II) — un plano que esta KB documentaba sin inventariar
+
+| Repo | Licencia (leída) | Bytes · sha₁₂ | ★ | Último push | Por qué importa | ¿Base para AI? |
+|---|---|---|---|---|---|---|
+| [`hupe1980/datex2`](https://github.com/hupe1980/datex2) | **MIT OR Apache-2.0** | 1.069 B `4c4675e2e656` · 11.343 B `17639e28e922` | 0 | **2026-12-29** | DATEX II —norma europea de información de tráfico y viaje por carretera— como tipos Rust: leer, *stream* y escribir. **Doble licencia permisiva: la combinación más libre de todo este fichero** | Sí — *tool* de estado de carretera para un agente de itinerario, sin fricción de licencia |
+| [`cdvcz/datex2`](https://github.com/cdvcz/datex2) | **BSD-3-Clause** | 1.514 B `5a0911deb394` | 11 | ⚠️ **2015-01-26** | DATEX II para Java. **El más estrellado del estrato y el más viejo: ~11,9 años sin push** | Como **substrato de referencia del esquema**, no como dependencia viva |
+| [`KoDesigns/open-apis`](https://github.com/KoDesigns/open-apis) | 🔴 **NINGUNA** (15 grafías × 2 ramas, 30 sondas en 404) | — | 2 | 2026-05-23 | Catálogo de APIs y normas abiertas de movilidad: **DATEX II, YR, Ruter/Entur** | 🔴 **No: sin concesión no hay permiso.** Útil como mapa de dónde mirar |
+| [`SaturnEclipseUK/DATEXIIToolkitJava`](https://github.com/SaturnEclipseUK/DATEXIIToolkitJava) | 🔴 **NINGUNA** (30 sondas en 404) | — | 3 | ⚠️ 2016-03-23 | Consume DATEX II publicado por el **National Traffic Information Service** del Reino Unido | 🔴 No — y además ~10,8 años sin push |
+| [`DATEX-II-EU/DatexII`](https://github.com/DATEX-II-EU/DatexII) | 🔴 **NINGUNA** (30 sondas en 404) | — | 3 | 2024-09-02 | **El repositorio oficial de incidencias y erratas de la propia norma** | 🔴 No como código. **Sí como fuente normativa primaria: es dónde se discute el estándar** |
+
+🔑 **Lo que mide este estrato: de 5 repositorios de la norma europea de carretera, TRES no publican ninguna
+concesión — y uno de los tres es el repositorio OFICIAL de la norma.** 📌 **Para un engagement EMEA de
+movilidad: el esquema es público, el tooling permisivo es UNO (`hupe1980/datex2`), y el resto hay que tratarlo
+como documentación.**
+
+### Norma ferroviaria y de autocar británica (ATOC CIF · TransXChange · PNRGOV)
+
+| Repo | Licencia (leída) | Bytes · sha₁₂ | ★ | Último push | Por qué importa | ¿Base para AI? |
+|---|---|---|---|---|---|---|
+| [`simonrankine/cifter`](https://github.com/simonrankine/cifter) | **Apache-2.0** | 11.357 B `c71d239df917` | 0 | ⚠️ 2020-09-17 | Parser de **ATOC CIF** (horario ferroviario británico) en Python 3 | Sí — Apache-2.0 y Python es el camino corto a un *tool* de agente |
+| [`heuristic-pedals/atoc2gtfs`](https://github.com/heuristic-pedals/atoc2gtfs) | **MIT** | 1.073 B `e0d88d87bc0f` | 1 | ⚠️ 2024-03-03 | **ATOC.CIF → GTFS** en Rust. **El puente entre la norma británica y el formato que todo el resto de esta KB ya habla** | Sí — convierte a GTFS, que es la entrada de `valhalla`, `motis` y `OpenTripPlanner` |
+| [`Spillgebees/Transmodel`](https://github.com/Spillgebees/Transmodel) | **EUPL-1.2** | 13.792 B `57fb42fbcd0b` | 3 | 2026-12-03 | *Bindings* XML C# fuertemente tipados para **NeTEx y SIRI**. **Vivo (push de este mes)** | Sí, con lectura legal: **EUPL-1.2 es copyleft débil con cláusula de compatibilidad** — revisar antes de un SaaS |
+| [`AlanMFortunaR/PNRGOVParser`](https://github.com/AlanMFortunaR/PNRGOVParser) | **Unlicense** | 1.211 B `6b0382b16279` | 0 | ⚠️ 2023-10-04 | Parser **EDIFACT/PNRGOV** → JSON. PNRGOV es el mensaje de datos de pasajero hacia autoridad fronteriza | Sí — **Unlicense es dominio público: la menos restrictiva posible** |
+| [`oeg-upm/transmodel-ontology`](https://github.com/oeg-upm/transmodel-ontology) | 🔴 **NINGUNA** (30 sondas en 404) | — | 13 | ⚠️ 2021-02-17 | **Ontología Transmodel que da soporte al modelo NeTEx**, de la UPM. **El más estrellado de los cuatro sin concesión** | 🔴 No como artefacto. **Sí como modelo conceptual para diseñar el esquema de un grafo de transporte** |
+
+🔴 **El `EUPL-1.2` de `Spillgebees/Transmodel` merece una nota de método, porque mi propio lector falló con él:**
+**devolvió `DESCONOCIDA` para 13.792 B de EUPL limpia (10 menciones de «EUPL» en el fichero), porque el lector
+v4 no tiene rama EUPL.** La API de GitHub dijo `EUPL-1.2` y acertó. 🔑 **Y esta KB cita `EUPL` 261 veces en sus
+ocho ficheros: el conocimiento estaba, el lector se escribió sin consultarlo.** ⇒ `108-D4`, familia de
+`107-D5`. 📌 **EUPL-1.2 no es exótico en este vertical: es la licencia con la que el SECTOR PÚBLICO EUROPEO
+publica software de transporte. Un lector de licencias para travel que no la reconoce está ciego justo donde
+esta KB es más rica.**
+
+### 🔴 Y una corrección de ALCANCE sobre lo que la pasada 107 dejó escrito
+
+`repos/trending.md` de la 107 publicó que **`TransXChange` e `IATA NDC` dieron 34 repos nuevos de 36 de
+dominio**, y la nominación 3 concluyó *«la aguja es el canal productivo; úsese como tal»*.
+**Esta pasada sondeó las seis agujas restantes y midió 7 de dominio y 2 nuevos en 98 resultados.**
+
+🔑 **La conclusión de la 107 generalizaba de n = 2. Medida a n = 8, es falsa: no hay un «canal de agujas
+productivo» — hubo DOS AGUJAS productivas.** **Lo que las hacía productivas se puede nombrar ahora: eran normas
+con un CORPUS DE IMPLEMENTACIÓN grande y un nombre sin homónimo.** `SIRI` tiene corpus pero su nombre colisiona
+con el asistente de Apple (**25.597 resultados, 0 de dominio**); `IATA ONE Order` y `EDIFACT PNR` tienen nombre
+limpio y **`total_count` de 2**: no hay corpus. ⇒ `Patrón 164` y `Patrón 165`.

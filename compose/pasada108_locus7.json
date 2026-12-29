@@ -1,0 +1,181 @@
+{
+ "denominador_bytes_y_familia": 1710,
+ "denominador_solo_bytes": 2006,
+ "108-P3a": {
+  "peq": 12,
+  "tasa": 0.007017543859649123,
+  "bar": [
+   0.01,
+   0.15
+  ]
+ },
+ "108-P3b": {
+  "url_en_fila": 11,
+  "url_en_celda": 0,
+  "denominador": 12
+ },
+ "108-P4a": {
+  "c32607": 3,
+  "c35149": 38
+ },
+ "108-P4b": {
+  "no_gpl3": 2,
+  "denominador": 3
+ },
+ "celdas_pequenyas": [
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3594,
+   "bytes": 167,
+   "familias_en_celda": [
+    "CC0"
+   ],
+   "celda": "**CC0** — fichero de **167 B**, sha `4bbeba0e466d`, que NOMBRA la licencia en prosa y remite a `hl7.org/fhir/license.html`; sin token SPDX y sin texto. La API dice `NOASSERTION`. **Modo 43.º**",
+   "linea_texto": "| [`HL7/fhir-ips`](https://github.com/HL7/fhir-ips) | **CC0** — fichero de **167 B**, sha `4bbeba0e466d`, que NOMBRA la licencia en prosa y remite a `hl7.org/fhir/license.html`; sin token SPDX y sin texto. La API dice `NOASSERTION`. **Modo 43.º** | 23 | 2026-06-18 | **International Patient Summary.** Es el esquema con nombre más cercano a lo que un traslado transfronterizo necesita: el resumen clí"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3661,
+   "bytes": 167,
+   "familias_en_celda": [
+    "CC0"
+   ],
+   "celda": "**CC0** nombrado EN PROSA — 167 B, sha `4bbeba0e466d`. **Re-medido a ciegas esta pasada: coincide EXACTAMENTE con lo que registró la pasada 39. La 39 tenía razón.** API: `NOASSERTION`",
+   "linea_texto": "| [`HL7/fhir-ips`](https://github.com/HL7/fhir-ips) | **CC0** nombrado EN PROSA — 167 B, sha `4bbeba0e466d`. **Re-medido a ciegas esta pasada: coincide EXACTAMENTE con lo que registró la pasada 39. La 39 tenía razón.** API: `NOASSERTION` | 23 | 2026-06-18 | **International Patient Summary.** El esquema del expediente mínimo que viaja. ★ **Es el único fichero del conjunto SIN salto de línea final —"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3877,
+   "bytes": 167,
+   "familias_en_celda": [
+    "CC0"
+   ],
+   "celda": "**CC0** — «Creative Commons *No Rights Reserved*» (**167 B**, `4bbeba0e466d`). **GitHub informa `NOASSERTION` y SE EQUIVOCA.**",
+   "linea_texto": "| [HL7/davinci-pas](https://github.com/HL7/davinci-pas) | **CC0** — «Creative Commons *No Rights Reserved*» (**167 B**, `4bbeba0e466d`). **GitHub informa `NOASSERTION` y SE EQUIVOCA.** | 11★ / 13f | 2026-10-29 | **Es el IG normativo del plano**: define los perfiles FHIR con que se pide y se concede una autorización previa. Que sea CC0 significa que **el esquema se puede copiar, vendorizar y deriva"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 1912,
+   "bytes": 199,
+   "familias_en_celda": [
+    "MIT",
+    "Apache-2.0"
+   ],
+   "celda": "**Apache-2.0 OR MIT** (dual; `LICENSE` de 199 B apunta a `LICENSE-APACHE` 10.287 B y `LICENSE-MIT` 1.075 B)",
+   "linea_texto": "| [`sebastienrousseau/camt053`](https://github.com/sebastienrousseau/camt053) | **Apache-2.0 OR MIT** (dual; `LICENSE` de 199 B apunta a `LICENSE-APACHE` 10.287 B y `LICENSE-MIT` 1.075 B) | 3 | 2026-06-17 | **2026-11-30** | Lectura de `camt.052`/`053`/`054`: el extracto banco→cliente. **Con push de hoy.** La licencia es la más permisiva del plano y el API de GitHub la declara `NOASSERTION`. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4883,
+   "bytes": 225,
+   "familias_en_celda": [
+    "CC-BY"
+   ],
+   "celda": "🔴 **CC BY-NC-SA 4.0** — `LICENSE` de **225 B**, que es **una referencia, no el texto** (badge: `NOASSERTION`)",
+   "linea_texto": "| departures-board | [gadec-uk/departures-board](https://github.com/gadec-uk/departures-board) | 🔴 **CC BY-NC-SA 4.0** — `LICENSE` de **225 B**, que es **una referencia, no el texto** (badge: `NOASSERTION`) | **188** | 2026-12-05 | Panel de salidas en ESP32 con OLED. 🔴 **NO COMERCIAL: inutilizable en encargo de pago** | EMEA |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 2764,
+   "bytes": 225,
+   "familias_en_celda": [
+    "CC-BY"
+   ],
+   "celda": "🔴 **CC BY-NC-SA 4.0** — `LICENSE` de **225 B** que es **una referencia, no el texto** (badge `NOASSERTION`)",
+   "linea_texto": "| [gadec-uk/departures-board](https://github.com/gadec-uk/departures-board) | 🔴 **CC BY-NC-SA 4.0** — `LICENSE` de **225 B** que es **una referencia, no el texto** (badge `NOASSERTION`) | **188** | 2026-12-05 | 🔴 **El repo MÁS ESTRELLADO del plano y es NO COMERCIAL.** Tercera vez en `travel` que el artefacto más visible es el único no facturable |"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 8363,
+   "bytes": 225,
+   "familias_en_celda": [
+    "CC-BY"
+   ],
+   "celda": "**CC BY-NC-SA 4.0**, y el `LICENSE` son **225 B**: *una referencia, no el texto*",
+   "linea_texto": "| [`gadec-uk/departures-board`](https://github.com/gadec-uk/departures-board) | **CC BY-NC-SA 4.0**, y el `LICENSE` son **225 B**: *una referencia, no el texto* | 🔴 **NO USAR: no comercial** |"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 8234,
+   "bytes": 225,
+   "familias_en_celda": [
+    "CC-BY"
+   ],
+   "celda": "**CC BY-NC-SA 4.0** (`LICENSE` de 225 B)",
+   "linea_texto": "| ❌ **NO USAR** | [`gadec-uk/departures-board`](https://github.com/gadec-uk/departures-board) | **CC BY-NC-SA 4.0** (`LICENSE` de 225 B) | 🔴 **No comercial**: 188★ y aun así prohibido en encargo de pago |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 6937,
+   "bytes": 249,
+   "familias_en_celda": [
+    "CC-BY"
+   ],
+   "celda": "**CC BY 4.0** (`LICENCE`, 249B)",
+   "linea_texto": "| Especificación (ARF) | [`eudi-doc-architecture-and-reference-framework`](https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework) (780★) | **CC BY 4.0** (`LICENCE`, 249B) | Documentación con atribución. **Se puede citar, derivar y usar comercialmente.** GitHub la reporta como `NOASSERTION`. |"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 264,
+   "bytes": 249,
+   "familias_en_celda": [
+    "CC-BY"
+   ],
+   "celda": "**CC BY 4.0** (`LICENCE`, 249B)",
+   "linea_texto": "| Especificación (ARF) | leer y citar libremente | **CC BY 4.0** (`LICENCE`, 249B) |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6295,
+   "bytes": 254,
+   "familias_en_celda": [
+    "MIT"
+   ],
+   "celda": "🔴 **MIT + AVISO DE TERCERO de 254 B** · 1.338 B · huella de cuerpo `82d976a4ba54`",
+   "linea_texto": "| **Implementación e-AWB / C-IMP** | [muneeb-io/skycargo-oss](https://github.com/muneeb-io/skycargo-oss) | 🔴 **MIT + AVISO DE TERCERO de 254 B** · 1.338 B · huella de cuerpo `82d976a4ba54` | 5 | 2026-12-10 | Lógica de carta de porte aérea, C-IMP, SSIM, DGR y TACT. **La insignia de GitHub dice `NOASSERTION` y el fichero dice MIT**, pero el MIT **trae cola**: ver la sección de licencia abajo. **Es l"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3726,
+   "bytes": 254,
+   "familias_en_celda": [
+    "MIT"
+   ],
+   "celda": "🔴 **MIT + aviso de tercero de 254 B** · 1.338 B · huella de cuerpo `82d976a4ba54`",
+   "linea_texto": "| **SkyCargo OSS** | [muneeb-io/skycargo-oss](https://github.com/muneeb-io/skycargo-oss) | 🔴 **MIT + aviso de tercero de 254 B** · 1.338 B · huella de cuerpo `82d976a4ba54` | 5 | — | Lógica de AWB, C-IMP, SSIM, DGR, TACT. **La pieza con más NORMA dentro de todo el plano.** ⚠️ **Su propio aviso declara que las referencias a normas IATA son propiedad de IATA y que el proyecto no está avalado.** Ver "
+  }
+ ],
+ "celdas_32607": [
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4848,
+   "bytes": 32607,
+   "familias_en_celda": [
+    "CC-BY"
+   ],
+   "celda": "🥇 **DOBLE, EN UN SOLO FICHERO:** `LICENCE` de **32.607 B** cuyas 4 primeras líneas dicen *«All files with exception of those listed below are under GPL v3»* y excluyen **`locations/allStations.csv` y ",
+   "linea_texto": "| [swlines/CIFReader](https://github.com/swlines/CIFReader) | 🥇 **DOBLE, EN UN SOLO FICHERO:** `LICENCE` de **32.607 B** cuyas 4 primeras líneas dicen *«All files with exception of those listed below are under GPL v3»* y excluyen **`locations/allStations.csv` y `locations/associations.csv` → CC BY-SA 3.0** (badge: `NOASSERTION`) | **37** | 2012-04-05 | **CÓDIGO + DATO.** *Parser* de CIF de Network"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 2765,
+   "bytes": 32607,
+   "familias_en_celda": [
+    "GPL-3.0",
+    "CC-BY"
+   ],
+   "celda": "🥇 **DOBLE en un solo fichero**: `LICENCE` **32.607 B**, GPL-3.0 **excepto** `locations/allStations.csv` y `associations.csv` → **CC BY-SA 3.0**",
+   "linea_texto": "| [swlines/CIFReader](https://github.com/swlines/CIFReader) | 🥇 **DOBLE en un solo fichero**: `LICENCE` **32.607 B**, GPL-3.0 **excepto** `locations/allStations.csv` y `associations.csv` → **CC BY-SA 3.0** | **37** | 2012-04-05 | 🥇🥇 **El término (ii) escrito a mano por un autor: partió la licencia por TIPO DE FICHERO, código frente a dato, DENTRO del mismo `LICENCE`** |"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 8361,
+   "bytes": 32607,
+   "familias_en_celda": [
+    "CC-BY"
+   ],
+   "celda": "`LICENCE` de **32.607 B**: *«All files with exception of those listed below are under GPL v3»*, y excluye **`locations/allStations.csv` y `locations/associations.csv` → CC BY-SA 3.0**",
+   "linea_texto": "| [`swlines/CIFReader`](https://github.com/swlines/CIFReader) | `LICENCE` de **32.607 B**: *«All files with exception of those listed below are under GPL v3»*, y excluye **`locations/allStations.csv` y `locations/associations.csv` → CC BY-SA 3.0** | ⚠️ **Usable con cuidado** (copyleft en el código) |"
+  }
+ ]
+}

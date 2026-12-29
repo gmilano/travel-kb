@@ -561,6 +561,30 @@ que conozcan. **No es un precio de software; es la medida del dolor que el softw
 
 ### North America
 
+#### Añadido pasada 108 (2026-12-29) — la banda de pronóstico más ancha que esta KB ha recogido, y por qué no se puede presupuestar contra ella
+
+- **Lo que NO devolvió esta pasada, primero:** la consulta regional de NA **no devolvió ni un solo repositorio**
+  (**novena pasada consecutiva**, `108-P5a`). La prensa es en buena parte la ya publicada en la 106 y la 107
+  (Deloitte, Skift < 1–2 %, AltexSoft sobre el empuje federal). 🔑 **Saturación del canal a esta formulación,
+  no cobertura, y se declara.**
+- 🥇 **El dato nuevo, y es una ADVERTENCIA más que un dato:** en The Phocuswright Conference 2026 se pronosticó
+  que **los agentes AI podrían reservar entre el 15 % y el 50 % de los billetes de avión en dos años**.
+  🔴 **Es una proyección de conferencia, no una medición, y la banda es de 35 puntos: el extremo bajo y el alto
+  describen dos industrias distintas.** 📌 **Para un engagement NA: esta cifra NO se usa para dimensionar nada.
+  Se cita, con su banda y su origen, como prueba de que el sector todavía no sabe el tamaño de lo que viene.**
+- **Y el contraste que la hace legible, de la misma región y el mismo trimestre:** Skift sostiene que las
+  **reservas referidas por AI siguen por debajo del 1–2 % del volumen** en los mayores actores, y que **ninguna
+  cifra concreta está sostenida por reporting**. 🔑 **El suelo medido es < 2 % y el techo pronosticado es 50 %.
+  Esa distancia ES el estado del vertical en NA.**
+- **Adopción, con la mejor fuente de la región:** Deloitte mide que **el uso de gen AI en la planificación de
+  viaje se TRIPLICÓ entre 2023 y 2025**, liderado por millennials. **Es una derivada, no un nivel**, y coincide
+  en dirección con la cohorte 55–64 de EMEA: **la adopción crece por donde esta KB no estaba mirando.**
+- **Regulación, re-confirmada sin cambios:** recomendación legislativa federal (marzo 2026), **no norma**; el
+  foco real es **equidad algorítmica** en precio, asiento y prioridad de atención. **Google puso la reserva
+  agéntica de hotel en pruebas en vivo en EE. UU. en agosto de 2026.**
+- 📌 **Consecuencia sin cambios, y por eso más fiable: lo presupuestable en NA sigue siendo REGISTRO Y AUDITORÍA
+  DE LA DECISIÓN DE PRECIO**, no documentación de modelo.
+
 #### Anyadido pasada 107 (2026-12-29) -- el marco sigue sin morder y la presion se desplaza al PRECIO
 
 - **Lo que esta pasada NO encontro, dicho primero:** la consulta regional de NA **no devolvio ni un solo
@@ -4178,6 +4202,34 @@ decimonovena pasada consecutiva**):
   proveedor de viaje**, y esta KB puede nombrar 14 piezas de esa capa por primera vez.
 
 ### EMEA
+
+#### Añadido pasada 108 (2026-12-29) — 🥇🥇 la VISIBILIDAD EN LA RESPUESTA AI como capa competitiva, y es un entregable que esta KB no tenía
+
+- 🥇🥇 **El hallazgo de la pasada para EMEA, y es accionable tal cual:** Skift documenta que **los hoteles
+  independientes de Europa corren el riesgo de ser INVISIBLES en las respuestas de AI de viaje antes siquiera
+  de competir por una reserva.** 🔑 **Es una capa de competencia nueva y distinta del SEO: no se trata de
+  posicionar una página, sino de EXISTIR en el corpus con el que responde un agente.** 📌 **Para un partner:
+  es un entregable nombrable —auditoría de presencia en respuesta agéntica, datos estructurados, feeds— y
+  tiene un comprador claro: los ~ 60 % de la planta hotelera europea que no es cadena.**
+- 🥇 **Y la tesis regional que lo enmarca, con fuente:** *«Europa es donde la AI de viaje tiene que demostrar
+  que funciona ATRAVESANDO FRONTERAS»* (Skift, 09-2026). **Cumplimiento, IDIOMA y soberanía del dato son lo que
+  decide quién puede escalar en travel europeo** — no la calidad del modelo. 🔑 **Esta KB ya midió ese mismo
+  mecanismo en su propio canal: la 103 descubrió que su cobertura era función del IDIOMA de la consulta. La
+  restricción que la 103 encontró en el instrumento es la que el mercado encuentra en el producto.**
+- **Nuevo en el calendario del sector:** Skift llevó su **Data + AI Summit a Europa por primera vez** (2026) y
+  publicó *«cinco decisiones en la sala»*. 📌 **Dato de agenda comercial: es el foro donde se concentra el
+  comprador europeo de esta capa.**
+- **Despliegues nombrables, los dos nuevos en esta KB:** **Finnair** es la **primera aerolínea del mundo en
+  crear una *Native Order* sobre Nevio** (Amadeus), y **Accor** opera **IDeaS G3 RMS en su cartera global**.
+  🔑 **Los dos son del lado de la OFERTA y del núcleo transaccional —orden y precio—, no del chat al viajero.**
+- **Re-confirmado de la 106 y la 107, sin repetir cifras:** transparencia del Reglamento de IA exigible desde
+  agosto de 2026 y multas de hasta el 3 %; **EMEA sigue siendo la única región donde la norma MUERDE**;
+  Marriott Bonvoy EMEA (> 22.000 adultos, 11 mercados, cohorte 55–64 del 18 % al 29 %); 158 M USD levantados
+  por startups europeas de AI de viaje en los tres primeros trimestres de 2026; y las tres barreras de los
+  propietarios de hotel (**privacidad 46 % · coste 42 % · integración con heredados 40 %**).
+- 🔴 **Límite de entorno, SEXTA pasada declarándolo:** los dominios `*.europa.eu` **siguen sin ser alcanzables**
+  desde esta sesión. Todo lo normativo de arriba se apoya en prensa sectorial. **Confirmar contra el DOUE antes
+  de usarlo en una propuesta.**
 
 #### Anyadido pasada 107 (2026-12-29) -- la primera muestra grande de la region, y la cohorte que mas crece es la de 55-64
 
@@ -8685,6 +8737,34 @@ búsqueda de CÓDIGO dieron 0; una consulta de DATO dio inventario de EMEA a la 
 
 ### APAC
 
+#### Añadido pasada 108 (2026-12-29) — el PRIMER número de VOLUMEN transaccional de toda la KB, y viene de aquí
+
+- 🥇🥇 **Lo nuevo y lo más importante: Trip.com reporta que el volumen de pedidos asistidos por AI creció
+  ~ 400 % interanual** (dato de uso de TripGenie). 🔑 **Es la PRIMERA cifra de VOLUMEN TRANSACCIONAL que entra
+  en esta KB.** Todo lo demás que esta KB publica sobre adopción —52 %, 64 %, 79 %, 91 %— mide **intención o
+  uso declarado en encuesta**; esto mide **pedidos**. ⚠️ **Y por eso hay que decir sus dos límites: es
+  **autorreportado por la plataforma** y es un **crecimiento RELATIVO sin base publicada** — un 400 % sobre una
+  base pequeña sigue siendo una base pequeña, y es compatible con el < 1–2 % que Skift mide en NA.**
+  📌 **Se cita como la mejor señal disponible de que el cierre SÍ se está moviendo en APAC, y como la peor
+  base posible para dimensionar un negocio.**
+- 🔴 **Una CORRECCIÓN a lo que esta KB publicó en la 107:** la 107 escribió *«53 % Agoda»*. La fuente de esta
+  pasada dice **cerca del 63 % de los viajeros de Asia con probabilidad de usar AI en su próximo viaje**
+  (Agoda, perspectiva 2026). 🔑 **No se promedian ni se eligen: se publican las dos con su fecha, porque la KB
+  no tiene el instrumento para decidir cuál es la buena.** ⚠️ **Y la lección de método es la de siempre aquí:
+  una cifra de encuesta citada de segunda mano se mueve entre pasadas sin que nada avise.**
+- **Re-confirmado, y el reparto oferta/demanda sigue siendo el mismo:** **79 % de los NEGOCIOS de viaje de APAC
+  ya usa AI y 97 % piensa usarla** (Expedia Group, *Future of APAC Travel 2026*) contra **64 % de los
+  VIAJEROS** (Booking.com). **Son denominadores distintos y no se promedian.** La oferta declara más adopción
+  que la demanda, y **el 89 % de los viajeros quiere la última palabra sobre la reserva**.
+- **Actores:** las OTAs chinas exportan su modelo *mobile-first* a la región antes que a Occidente
+  (Phocuswright); **Fliggy** mantiene su *skill*
+  ([`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill), **1.322★, MIT leída de los
+  bytes**, ya publicada y re-verificada); **HBX Group** describe *diversidad regulatoria, infraestructura
+  desigual y adopción digital rápida* como las tres presiones operativas de la región.
+- 🔴 **Regulación: el hueco SIGUE, TERCERA pasada consecutiva declarándolo con las manos vacías.** **No se
+  localizó marco de AI específico de viaje en APAC.** La única acción concreta sigue siendo la sanción
+  **antimonopolio de 763 M USD a Trip.com Group** (SAMR, julio 2026). **No es que no se haya mirado.**
+
 #### Anyadido pasada 107 (2026-12-29) -- la adopcion de EMPRESA, que es otro denominador y esta KB no lo tenia
 
 - 🥇 **El dato nuevo, y hay que leerlo con cuidado porque cambia el DENOMINADOR:** el *Future of APAC Travel
@@ -12713,6 +12793,34 @@ un correo al autor y no con ingeniería.**
   declarado, no ausencia** (obligación 82), **y medido en inglés y en chino** (obligación 127).
 
 ### LATAM
+
+#### Añadido pasada 108 (2026-12-29) — la proyección de la región ya tiene su CAGR explícito, y el hueco regulatorio cumple tres pasadas
+
+- 🥇 **Lo nuevo, y es prensa PROPIA de la región y no traducida:** `travel2latam` publica *«la AI redefine el
+  comportamiento del viajero latinoamericano»*. 🔑 **Importa como CANAL antes que como dato: es la primera vez
+  en tres pasadas que una fuente regional propia entra en esta sección sin pasar por Skift o Phocuswire.**
+  📌 **Y conecta con lo que la 103 midió en el instrumento: el canal en español existe y devuelve; el canal en
+  inglés no lo ve.**
+- **La proyección de mercado, ahora con su tasa explícita:** de **~ 93,7 M USD (2024) a ~ 372,6 M USD (2029)**,
+  **CAGR 25,9 %** (MarketsandMarkets). ⚠️ **Proyección de consultora: orden de magnitud utilizable, el decimal
+  no.** 🔑 **Con la tasa a la vista se puede decir algo que la cifra sola no dejaba: 25,9 % es crecimiento de
+  mercado NACIENTE —es la forma de una base pequeña, no la de un mercado que se está tomando.**
+- **Re-confirmado de la 107, y sigue siendo el patrón de entrada de la región:** **TRES estados con despliegue
+  propio** — **Perú** (MINCETUR y PROMPERÚ integraron el asistente virtual directamente en la plataforma
+  oficial `Peru.travel`), **Chile** (app nacional con asistente) y **Argentina** (planificador que cubre las 24
+  jurisdicciones). 📌 **El canal de entrada es la LICITACIÓN PÚBLICA y ya hay tres precedentes nombrables.**
+  **Rappi** sigue construyendo viaje sobre su *super app*, con lealtad y personalización.
+- **El freno contable, re-confirmado y sin cifra nueva:** cerca de **la mitad del crecimiento récord vino del
+  TIPO DE CAMBIO**, no de viajeros (Phocuswire), y **las empresas arrastran sistemas heredados**
+  (Expansión MX). Skift lo titula *«crecimiento, pero no a cualquier precio»*.
+- 🔴 **Regulación: hueco declarado por TERCERA pasada consecutiva.** **No se localizó regulación de AI
+  específica de viaje en América Latina.** Las únicas referencias normativas que devolvieron las consultas
+  fueron al Reglamento europeo, **que está fuera de la región.**
+- 🔴 **Bloqueo de canal, sin gasto nuevo de esfuerzo esta pasada, como se selló:** `camara.leg.br` y
+  `senado.leg.br` **no son alcanzables desde esta sesión. Es configuración del entorno, no ausencia de norma.
+  Decisión del dueño.**
+- ⚠️ **Sigue descartada por fuente:** «LATAM lidera globalmente en familiaridad con AI, 89 %» —
+  **estudio patrocinado por Booking.com. No se usa como dato.**
 
 #### Anyadido pasada 107 (2026-12-29) -- el tercer despliegue estatal, y el canal publico se confirma como LA via de entrada
 
@@ -23300,3 +23408,94 @@ exacto de `103-D10`.
 cerrado y no se re-nomina.** 🔧 **Y esta pasada lo verificó por segunda vía:** las cinco fronteras se
 re-midieron sobre el fichero **PRE-inserción recuperado con `git show HEAD:intel/market.md`**, y dieron los
 cinco valores del puntero de la 106 exactamente. **Una comprobación independiente del propio insertador.**
+
+## Market size — addendum de la pasada 108: lo que cuesta un DENOMINADOR HEREDADO POR SU NOMBRE, con número
+
+**El sobre de esta pasada citó «649 celdas con recuento de bytes», tomado de
+`pasada107_bytes_celda.json: 107-P2a.denominador_celdas`. Al re-derivarlo (obligación 116) salieron TRES cifras
+distintas, ninguna de ellas 649:**
+
+| Pregunta | Celdas | Por qué difiere |
+|---|---|---|
+| Celdas con un recuento de bytes, sin más | **2.006** | ninguna restricción |
+| Celdas con bytes **Y** una familia en la misma celda | **1.710** | la que mi lector de esta pasada implementa |
+| **Lo que la 107 llamó `denominador_celdas`** | **649** | la 107 **sólo juzgaba** celdas cuya familia declarada tiene **huella canónica medida por esta KB** |
+
+🔑 **El número no estaba mal: estaba RESPONDIENDO OTRA PREGUNTA. «649» era el subconjunto JUZGABLE por el
+instrumento de la 107, y el sobre lo heredó por su NOMBRE —*celdas con recuento de bytes*— que es exactamente lo
+que no es.** ⇒ **Un denominador heredado arrastra el FILTRO de la pasada que lo midió, no su nombre.**
+
+🔴 **Y el coste es que el VEREDICTO de `108-P3a` depende de cuál se use, y cambia de signo:**
+
+| Denominador | `108-P3a` = celdas < 500 B | Contra el bar `[0,01 , 0,15]` |
+|---|---|---|
+| 649 (heredado del nombre) | 12 / 649 = **0,0185** | ✅ habría sido **ACIERTO** |
+| **1.710 (re-derivado, el que manda)** | 12 / 1.710 = **0,0070** | 🔴 **REFUTADA por el lado bajo** |
+
+📌 **Es la primera vez que esta KB puede poner precio a la obligación 116: un acierto y una refutación separados
+únicamente por qué cifra se pone debajo de la raya.** La obligación 116 no es higiene: **es la que decide el
+veredicto.**
+
+## Huecos declarados de la pasada 108, en su sitio
+
+1. 🔴 **Regulación de AI específica de viaje en APAC: NO LOCALIZADA. Tercera pasada consecutiva.** Lo único
+   concreto sigue siendo antimonopolio (763 M USD, Trip.com Group).
+2. 🔴 **Regulación de AI específica de viaje en LATAM: NO LOCALIZADA. Tercera pasada consecutiva.** Lo único
+   que devuelven las consultas es el Reglamento europeo, que está fuera de la región.
+3. 🔴 **`*.europa.eu` inalcanzable desde esta sesión: SEXTA pasada.** Todo lo normativo de EMEA es fuente
+   secundaria. **Confirmar contra el DOUE antes de comprometerlo en una propuesta.**
+4. 🔴 **`camara.leg.br` y `senado.leg.br` inalcanzables: bloqueo de entorno declarado, sin gasto nuevo.**
+5. ⚠️ **La base del «+400 % interanual» de Trip.com NO está publicada.** Un crecimiento relativo sin base no
+   dimensiona nada, y se dice en su sitio en vez de citarlo limpio.
+6. ⚠️ **La banda «15–50 % de los billetes de avión en dos años» es una proyección de conferencia de 35 puntos
+   de ancho.** Se publica como prueba de incertidumbre, **no como insumo de dimensionamiento.**
+7. ⚠️ **Agoda aparece como 53 % (pasada 107) y como ~63 % (esta pasada).** **Las dos quedan publicadas con su
+   fecha: la KB no tiene instrumento para decidir cuál es la buena.**
+
+## Pasada 108 (2026-12-29) — lectura entre regiones: el SUELO es la misma cifra en las cuatro, y el TECHO sólo existe en pronóstico
+
+**Puestas juntas las cuatro regiones de esta pasada, el vertical se lee con una sola frase: todo el mundo mide
+la INTENCIÓN y casi nadie mide el CIERRE.**
+
+| Región | Lo que se mide y con qué muestra | Lo que se mide del CIERRE |
+|---|---|---|
+| **North America** | gen AI en planificación **×3 entre 2023 y 2025** (Deloitte) | **< 1–2 %** de las reservas (Skift) · pronóstico de **15–50 %** a dos años (conferencia) |
+| **EMEA** | **> 50 %** ha planificado con AI (Marriott, > 22.000 adultos / 11 mercados) | **50 %** *abierto a* reservar — **apertura declarada, no reserva** |
+| **APAC** | **64 %** viajeros (Booking.com) · **79 %** NEGOCIOS (Expedia) · ~63 % (Agoda) | 🥇 **+400 % interanual en pedidos asistidos** (Trip.com, autorreportado, **sin base**) |
+| **LATAM** | prensa regional propia, sin cifra de muestra | **nada medido**; proyección **93,7 → 372,6 M USD**, CAGR 25,9 % |
+
+🔑 **La lectura, y es la misma que la 106 y la 107 encontraron por otros caminos: el corte está en el COBRO, y
+está en las cuatro regiones a la vez.** Lo que cambia por región **no es si el corte existe, sino qué lo
+sostiene**: en **NA** lo sostiene el **riesgo de precio ante un regulador de competencia**; en **EMEA**, el
+**cumplimiento transfronterizo y el idioma**; en **APAC**, que la **oferta ya desplegó y el viajero no cede la
+última palabra** (89 %); en **LATAM**, los **sistemas heredados y el tipo de cambio**.
+
+🥇🥇 **Y la novedad estructural de esta pasada es de EMEA pero se aplica a las cuatro: la VISIBILIDAD EN LA
+RESPUESTA AGÉNTICA es una capa competitiva nueva.** Si un hotel independiente puede ser **invisible en la
+respuesta de un agente antes de competir por la reserva**, entonces **la pelea por el cierre se decide antes del
+cierre, en el corpus**. 📌 **Es el entregable más nombrable que ha salido de una consulta regional en seis
+pasadas: auditoría de presencia en respuesta agéntica + datos estructurados + feeds.** Y tiene comprador en las
+cuatro regiones, no sólo en Europa.
+
+### 🔧 Higiene de esta pasada
+
+- ✅ **Puntero regional: desfase 0 en las cinco fronteras, NOVENA pasada consecutiva.** Medido con `re.match`
+  sobre el fichero releído tras escribir, nunca sumando líneas (`103-D10`).
+- ✅ **Las cuatro cabeceras regionales se contaron (4) antes de insertar**, y cada inserción se ancló con un
+  conteo de coincidencias = 1 (obligación 113).
+- 🔴 **Cifra autorreportada marcada como tal** (Trip.com +400 %), **proyección de conferencia marcada como tal**
+  (15–50 %), **estudio patrocinado descartado** (Booking.com 89 %), **discrepancia de fuente publicada en vez de
+  promediada** (Agoda 53 % / 63 %).
+- 🔴 **NO se escribió ninguna sección sólo-LATAM**: las cuatro regiones reciben bloque en esta pasada.
+
+## Regional-insert pointer — pasada 109
+
+🔴 **ESTE PUNTERO NO SE USA PARA ESTIMAR: se usa para COMPROBAR EL DESFASE y poder declararlo** (`92-D5`). La
+109 debe **volver a medir las cinco fronteras en el fichero vivo** dentro de su propio insertador.
+**Valores MEDIDOS DESPUÉS de la inserción de la 108, con el fin del bloque como quinta frontera:
+562 · 4204 · 8738 · 12795 · 17268.**
+✅ **Medidos con `re.match` sobre el fichero releído tras escribir, nunca sumando líneas** — que es el error
+exacto de `103-D10`.
+✅ **Y la comprobación que esta pasada sí pudo hacer:** el puntero de la 107 (**562 · 4180 · 8686 · 12715 ·
+17160**) dio **desfase 0 en las cinco**. 🔑 **NUEVE pasadas independientes seguidas con desfase cero: sigue
+cerrado y no se re-nomina.**

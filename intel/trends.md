@@ -22905,3 +22905,151 @@ bien un trabajo que la pasada siguiente le reprochó no haber hecho.**
 10. ✅ **CERRADO, NO RE-NOMINAR:** el puntero regional (**desfase 0, OCHO pasadas**) · las nominaciones 1
     (mitad de retención), 2, 3 y 4 de la 106, las cuatro con artefacto y número.
     **No re-nominar sin un fichero y un número de línea.**
+
+## Added 2026-12-29 (pasada 108) — el SUELO del cierre es la misma cifra en las cuatro regiones, y aparece la primera capa competitiva nueva en seis pasadas
+
+### 14. La brecha planificar/reservar deja de ser una anécdota y pasa a ser una CONSTANTE medida por cinco fuentes
+
+Esta KB viene publicando la brecha desde la tendencia 1 (*«el agente planifica; el humano todavía paga»*). Esta
+pasada la cierra como constante, porque **ya hay cinco mediciones independientes, en cuatro regiones, y todas
+dicen lo mismo**:
+
+| Fuente | Muestra | Planifica con AI | Reserva con AI |
+|---|---|---|---|
+| Phocuswright (EE. UU., pasada 101) | — | **52 %** | **2 %** (~8 % contando Google AI Mode) |
+| **Klook (global, NUEVO esta pasada)** | **11.000 viajeros** | **91 %** | no medido |
+| Marriott Bonvoy (EMEA) | > 22.000 adultos, 11 mercados | **> 50 %** | **50 % *abierto a*** — apertura, no reserva |
+| Booking.com (APAC) | — | **64 %** | no medido |
+| **Skift (NA, reporting)** | — | — | 🔴 **< 1–2 % del volumen** en los mayores actores |
+
+⚠️ **Klook es una OTA y el estudio es suyo: la cifra del 91 % es la MAYOR MUESTRA que esta KB tiene y a la vez
+una cifra de parte. Se publica con las dos cosas dichas.** 🔑 **Y nótese lo que NINGUNA de las cinco mide: el
+cierre. Cuatro miden intención; una mide volumen y da < 2 %. La asimetría del instrumental ES el hallazgo: el
+sector mide con encuesta lo que debería medir con reservas.**
+
+### 15. 🥇🥇 La VISIBILIDAD EN LA RESPUESTA AGÉNTICA, la primera capa competitiva nueva que entra en seis pasadas
+
+Skift documenta que **los hoteles independientes de Europa corren el riesgo de ser invisibles en las respuestas
+de AI de viaje antes siquiera de competir por una reserva.**
+
+🔑 **No es SEO con otro nombre, y la diferencia es operativa:** el SEO pelea la POSICIÓN en una lista de
+resultados; esto pelea la **EXISTENCIA en el corpus con el que un agente compone su respuesta**. Un hotel que no
+está en los datos del agente **no aparece en el puesto 50: no aparece.**
+
+📌 **Entregable nombrable, y es el más concreto que ha salido de una consulta regional en seis pasadas:**
+auditoría de presencia en respuesta agéntica + datos estructurados + *feeds* + reconciliación de inventario
+legible por máquina. **Comprador: la planta hotelera independiente**, que es mayoritaria en Europa y en LATAM.
+**Se monta sobre `QloApps`/`Odoo`/PMS existente — no requiere plataforma nueva.**
+
+### 16. La AI europea de viaje se juega en la FRONTERA, y el límite es el mismo que esta KB midió en su propio canal
+
+*«Europa es donde la AI de viaje tiene que demostrar que funciona ATRAVESANDO FRONTERAS»* (Skift, 09-2026):
+**cumplimiento, IDIOMA y soberanía del dato deciden quién escala en travel europeo**, no la calidad del modelo.
+
+🔑 **Y esta KB tiene evidencia propia del mismo mecanismo, desde el otro lado del cristal: la pasada 103 midió
+que su propia cobertura era función del IDIOMA DE LA CONSULTA** —el canal en inglés devolvía cero donde el
+canal en español devolvía 268 repositorios—. **La restricción que la 103 encontró en el INSTRUMENTO es la que
+el mercado encuentra en el PRODUCTO.** 📌 **Para un engagement EMEA: multilingüe no es una feature de
+localización, es la condición de escala.**
+
+### 17. El primer número de VOLUMEN del vertical, y viene con dos defectos que hay que decir
+
+**Trip.com: el volumen de pedidos asistidos por AI creció ~ 400 % interanual** (TripGenie). **Es la primera
+cifra de VOLUMEN TRANSACCIONAL —pedidos, no intención— que entra en esta KB.**
+⚠️ **Es autorreportada por la plataforma** y ⚠️ **es un crecimiento RELATIVO sin base publicada**: un 400 %
+sobre base pequeña sigue siendo base pequeña, y **es perfectamente compatible con el < 1–2 % de Skift**.
+📌 **Úsese como señal de que el cierre SÍ se mueve en APAC; nunca como base de dimensionamiento.**
+
+---
+
+### 🔴 Defectos de la pasada 108
+
+- **`108-D1`** 🥇 — **la frontera de palabra NO EXISTE dentro de CamelCase.** `mem48/TransXchangeExamples`
+  contiene el token `transxchange` y el clasificador de capa devuelve `None`; con guión o guión bajo devuelve
+  `normas_transporte`. **El mismo repositorio es dominio o no según una convención TIPOGRÁFICA de su nombre.**
+  Tercera vez que esta KB se corta con la frontera de palabra (`102-D1`, `89-D6` de `retail`) y **la primera por
+  el lado de que FALTE donde hace falta.**
+- **`108-D2`** 🔴 — **un módulo con efectos de nivel superior NO se puede importar como librería.**
+  `from pasada106_capas import capa_de` **re-ejecutó la medición entera de la 106 y REESCRIBIÓ
+  `compose/pasada106_capas.json`**, el artefacto sellado de otra pasada. Detectado con `git status` y
+  **restaurado con `git checkout --` antes de commitear**. 🔑 **Nada avisó: el import «funcionó».**
+  ⇒ los instrumentos reutilizables deben vivir bajo `if __name__ == "__main__":`.
+- **`108-D3`** 🥇🥇 **EL QUE MÁS VALE Y ES MÍO: `108-P3b` es un ACIERTO HUECO y casi lo publico como hallazgo.**
+  Sellé *«de las celdas < 500 B, las que llevan URL ≥ 0,20»*, medí **11 de 12 = 0,9167** y estuve a un paso de
+  escribir que *«el locus 7 ya es una clase con denominador»*. 🔴 **El control que no sellé y corrí después:
+  de las 1.967 filas con recuento de bytes, 1.712 YA llevan URL — tasa base 0,8704.** **La «URL» que detecté es
+  el hipervínculo al propio repositorio, que casi toda fila de tabla de esta KB tiene por construcción.**
+  🔑 **El bar de 0,20 estaba regalado por un factor de 4,35 y el falsador no podía dispararse.** **La medida
+  honesta es la URL dentro de la CELDA: 0 de 12 = 0,0000, y el locus 7 sigue SIN MEDIR, décimotercera pasada.**
+  **Familia exacta de `89-P1` de `retail` (la clase residual) y de `107-P1b` (trivialmente separable): tercera
+  vez que esta KB se sella un bar que no puede fallar.** ⇒ **toda cota sobre una propiedad de FILA debe sellar
+  su TASA BASE al lado.**
+- **`108-D4`** 🔴 — **el lector v4 no tiene rama `EUPL` y publicó `DESCONOCIDA` sobre 13.792 B de EUPL-1.2
+  limpia** (`Spillgebees/Transmodel`, 10 menciones de «EUPL» en el fichero). **La API acertó.** **Y esta KB cita
+  `EUPL` 261 veces en sus ocho ficheros: el conocimiento estaba y el lector se escribió sin consultarlo** —
+  el mismo reproche que la 107 se hizo con `Patrón 153`. ⇒ `Patrón 166`.
+- **`108-D5`** — cosmético y se dice igual: el contador de cláusulas BSD del lector usa `^\s*\d\.` y devolvió
+  **«BSD (0 cláusulas)»** para el BSD-3-Clause de `cdvcz/datex2`, cuyas cláusulas no van numeradas así.
+  **La familia publicada es correcta** (se resuelve por `endorse`), sólo el paréntesis miente.
+
+### ✅ Lo que esta pasada CERRÓ
+
+- ✅ **Nominación 1 (filtro de ADMISIÓN): CERRADA, con número y con la receta escrita.**
+  `pertenece()` **0,3636** de falso negativo contra **0,1636** de la capa, **0 falsos positivos las dos**
+  (obligación 110, dos direcciones). **Y el agujero tiene forma nombrable:** autobús y horario británico, 20 de
+  20. ⇒ `Patrón 163`, con la lista de 17 términos que hay que añadir a `DOMINIO`.
+- ✅ **Nominación 2 (clase negativa DIFÍCIL): CERRADA DESMONTÁNDOLA.** **No se puede construir con este canal:
+  una aguja que es el nombre preciso de una norma devuelve 55 de 58 artefactos de dominio.** `108-P1a`
+  **REFUTADA por el lado alto (0,9483)** y el gate de la obligación 134 **IMPUNTUABLE con denominador 3**.
+  🔑 **La precisión de la aguja es justo lo que le impide producir negativos.** **Hay que construirla en otro
+  canal: las fichas de marketing que la 106 auditó.**
+- ✅ **Nominación 3 (barrer las normas restantes): CERRADA, y refuta la conclusión que la pidió.**
+  **7 de dominio y 2 nuevos en 98 resultados contra 36 y 34 de la 107.** ⇒ `Patrón 164` y `Patrón 165`.
+  **Seis filas nuevas verificadas** y **cuatro de dominio SIN NINGUNA concesión**, las cuatro declaradas.
+- ✅ **Nominación 6 (huella GPL-3.0): CERRADA.** `108-P4a` **ACIERTO** (3 celdas citan 32.607 B contra 38 que
+  citan 35.149) y `108-P4b` **ACIERTO** (**2 de 3 = 0,6667 NO declaran GPL-3.0**). 🔑 **La «huella GPL-3.0 =
+  32.607 B» que esta KB arrastraba NUNCA fue una huella de GPL-3.0: es el `LICENCE` de reparto doble de
+  `swlines/CIFReader` («all files with exception of those listed below are under GPL v3»).**
+  📌 **Denominador 3: la conclusión es firme y la muestra es minúscula; se dice.**
+- ✅ **El puntero regional: desfase 0 en las cinco fronteras, NOVENA pasada consecutiva.** No se re-nomina.
+
+### 🥇 NOMINACIONES PARA LA PASADA 109
+
+1. 🥇🥇🥇 **APLICAR `Patrón 163`, QUE YA ESTÁ ESCRITO CON SU LISTA Y SU LÍNEA DE CÓDIGO.** Añadir los 17
+   términos a `DOMINIO`, partir por CamelCase (`108-D1`) y poner la capa **en OR**. *Pregunta falsable: sobre
+   los MISMOS 58 del oro ciego de esta pasada, ¿baja el falso negativo de 0,3636 a < 0,10 sin subir el falso
+   positivo por encima de 0?* 🔴 **Y el control obligatorio: re-medir sobre los 98 resultados de las seis agujas
+   de ESTA pasada, que son un lote INDEPENDIENTE del que produjo la receta.** **Cero red** (los dos lotes están
+   en artefactos). 📌 **Es la primera nominación de esta KB que llega con el parche ya especificado: lo que
+   falta es ejecutarlo y medirlo, no diseñarlo.**
+2. 🥇🥇🥇 **SELLAR LA TASA BASE AL LADO DE TODA COTA DE FILA, QUE ES LA LECCIÓN DE `108-D3`.** Tres pasadas
+   seguidas con un bar que no podía fallar (`89-P1` residual, `107-P1b` trivial, `108-P3b` tasa base 0,8704).
+   *Pregunta: de las cotas selladas en las pasadas 100–108, ¿cuántas tienen una tasa base calculable y cuántas
+   de ésas la superan por menos de 1,5×?* 🔴 **Cero red, y se mide sobre los propios sobres.**
+   ⇒ **obligación 136, propuesta: toda cota sobre una propiedad de FILA se sella junto a su tasa base.**
+3. 🥇🥇 **LA CLASE NEGATIVA DIFÍCIL, EN EL CANAL QUE SÍ PUEDE PRODUCIRLA.** La nominación 2 murió porque el
+   canal de agujas no da negativos. **Las fichas de marketing que la 106 auditó (32 de 34) SÍ contienen
+   vocabulario de viaje y NO son artefactos.** *Pregunta: falso positivo del compuesto `pertenece() ∨ capa`
+   sobre esas 32.* 🔴 **Verificar independencia (132) Y dificultad (134) en código antes de sellar.**
+   **Cero red.**
+4. 🥇🥇 **DESAMBIGUAR `SIRI` Y RE-SONDEAR, PORQUE LA NORMA EXISTE Y LA AGUJA NO SERVÍA.** Probar
+   **`SIRI NeTEx`**, **`SIRI-SX`**, **`SIRI realtime transport`**. *Pregunta: ¿cuántos de dominio y cuántos
+   nuevos devuelve cada variante, y confirma el test de homonimia de `Patrón 164` (`total_count` > 5.000 con
+   `DOMINIO_si` = 0 en la primera página)?*
+5. 🔴 **EL LOCUS 7 SIGUE SIN MEDIR, DÉCIMOTERCERA PASADA, y ahora se sabe POR QUÉ no se midió:** el canal
+   «URL en la fila» tiene tasa base 0,8704 y no distingue nada; **«URL en la CELDA» da 0 de 12.**
+   *Pregunta mínima y bien puesta: de las 12 celdas < 500 B, ¿cuántas tienen un fichero de concesión que
+   CONTIENE una URL al abrirlo?* **Son 12: el barrido cuesta 12 peticiones.** 🔴 **Esta vez con red, porque
+   cero red ya se demostró incapaz de contestarla.**
+6. 🔴 **RE-DERIVAR TODO DENOMINADOR HEREDADO, CON SU FILTRO Y NO CON SU NOMBRE.** Esta pasada heredó «649
+   celdas» y re-derivó **1.710** (y 2.006 sin el filtro de familia): **un acierto y una refutación separados
+   sólo por qué cifra va debajo de la raya.** *Pregunta: ¿cuántos de los denominadores citados en los sobres
+   100–108 cambian al re-derivarse, y cuántos cambian el VEREDICTO?* **Cero red.**
+7. ⬜ **LA NOMINACIÓN 5 DE LA 101** (ceguera de la API sobre los 236 de `99-M3`): **undécima pasada sin medir.**
+   Declarado, no prometido.
+8. 🔴 **`camara.leg.br` y `senado.leg.br`: bloqueo de entorno, no de código.** **Decisión del dueño; no se
+   vuelve a gastar esfuerzo hasta que se permita el canal.**
+9. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — TRIGÉSIMA SEXTA pasada.** Decenas de miles de filas bajo
+   **ninguna concesión**. **Bloqueo nombrado, decisión del dueño.**
+10. ✅ **CERRADO, NO RE-NOMINAR:** el puntero regional (**desfase 0, NUEVE pasadas**) · las nominaciones 1, 2,
+    3 y 6 de la 107, las cuatro con artefacto y número. **No re-nominar sin un fichero y un número de línea.**

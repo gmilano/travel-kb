@@ -12997,3 +12997,101 @@ familia es EL FICHERO DE CONCESIÓN, identificado por su ruta.**
    posible sin abrir los ficheros**.
 3. **Y leer lo que CONTIENE a la fila:** `107-M3` midió que las 21 filas «clínicas» de `repos/foundations.md`
    están las 21 justificadas por el título de su sección. **Una fila sin su sección tampoco es un registro.**
+
+## Patrón 163 — El filtro que ADMITE y el filtro que RETIENE son dos filtros, y el barato gana en el que importa
+
+**Medido en la pasada 108 contra un oro etiquetado A CIEGAS (58 filas, 55 positivos):**
+
+| Filtro | Falso negativo | Falso positivo | Qué decide |
+|---|---|---|---|
+| `pertenece()` (listas DOMINIO/ANTI/VIAJE_PROPIO) | **0,3636** (20/55) | 0/3 | **ADMISIÓN** |
+| `capa_de()` (léxico de capa sobre la descripción) | **0,1636** (9/55) | 0/3 | diseñado para **RETENCIÓN** |
+
+**La receta, concreta:**
+1. **No sustituir `pertenece()`: ponerle la capa EN OR.** `admite = pertenece(slug,desc) or capa_de(slug,desc)`.
+   **Sobre este oro la unión da 9/55 de falso negativo y 0/3 de falso positivo** — mejor que cualquiera sola, y
+   es una línea de código.
+2. 🔴 **Y antes de eso, arreglar la lista, porque el agujero tiene forma:** añadir a `DOMINIO`
+   **`bus`, `coach`, `timetable`, `transport`, `tube`, `metro`, `stop`, `route`, `departure`, `arrival`,
+   `tnds`, `transxchange`, `netex`, `siri`, `datex`, `atoc`, `cif`**. **20 de los 20 falsos negativos de esta
+   pasada caen en ese conjunto.**
+3. 🔴 **Partir también por CamelCase** (`108-D1`): `re.sub(r'(?<=[a-z])(?=[A-Z])', ' ', slug)` antes de
+   normalizar, o `TransXchangeExamples` seguirá saliendo fuera de dominio por tipografía.
+4. ⚠️ **No reutilizar el veredicto de un filtro como oro de ese filtro** (obligación 135): el reparto `si`/`no`
+   de cualquier artefacto de esta KB **es salida de `pertenece()`**, no etiqueta independiente.
+
+🔑 **La lección general: un clasificador escrito para RETENER lo ya guardado resultó mejor ADMITIENDO lo nuevo
+que el clasificador escrito para admitir. `107-D1` dio esto por imposible —«un candidato externo no tiene
+sección»— y tenía razón sólo para la mitad «sección»: la mitad «capa» sí viaja, porque se calcula sobre la
+DESCRIPCIÓN, que un candidato externo sí trae.**
+
+## Patrón 164 — Una aguja productiva no hace un canal productivo: no se generaliza de n = 2
+
+**La pasada 107 midió `TransXChange` e `IATA NDC` (**34 repos nuevos de 36 de dominio**) y concluyó *«la aguja
+es el canal productivo; úsese como tal»*. La 108 sondeó las seis restantes y midió esto:**
+
+| | Agujas | Resultados | De dominio | Nuevos |
+|---|---|---|---|---|
+| Pasada 107 | 2 | 60 | 36 | **34** |
+| **Pasada 108** | **6** | **98** | **7** | **2** |
+
+**Qué separa a una aguja productiva de una estéril, nombrado con los ocho casos a la vista:**
+
+| Condición | Cómo se comprueba ANTES de gastar la sonda | Ejemplo que la falla |
+|---|---|---|
+| **Tiene corpus de implementación** | `total_count` ≳ 20 | `IATA ONE Order` y `EDIFACT PNR`: **`total_count` = 2** |
+| **El nombre no tiene homónimo** | `total_count` enorme + 0 de dominio en la primera página | `SIRI`: **25.597 resultados, 0 de dominio** |
+| **El nombre no es palabra común de otro campo** | leer 5 descripciones de los NO | `TransModel`: metalurgia (*austenite-ferrite*) |
+
+**Receta:** sondear primero con `per_page=5` y mirar `total_count` **y** las cinco descripciones. **Si
+`total_count` < 20, no hay corpus; si `total_count` > 5.000 y las cinco primeras son de otro campo, hay
+homónimo.** Sólo entonces gastar la sonda completa.
+
+## Patrón 165 — Una aguja mal formada por HOMONIMIA no se parece al cero: se parece a la abundancia
+
+**La regla que esta KB tenía (obligación 82) era una sola: `total_count = 0` ⇒ aguja mal formada, no inventario
+ausente.** **`SIRI` devolvió `total_count = 25.597` y CERO repositorios de dominio.**
+
+```
+SIRI  (Service Interface for Real time Information: la norma europea de información
+       de transporte en tiempo real, Y el asistente de voz de Apple)
+  -> homebridge/homebridge        25.595★  "HomeKit support for the impatient"
+  -> NSRingo/iRingo               10.688★  Apple
+  -> omlahore/RemoveMacAI          7.026★  Apple Intelligence
+  -> Yue-Yang/ChatGPT-Siri         3.657★  Apple
+  => 30 devueltos, 0 de dominio, mediana de estrellas de los de dominio: n/a
+```
+
+**Receta — la regla de aguja mal formada, ahora con DOS modos y un test para cada uno:**
+1. **Modo VACÍO:** `total_count` = 0 ⇒ la aguja no nombra nada. **Test: el `total_count`.**
+2. **Modo HOMÓNIMO:** `total_count` grande **y** `DOMINIO_si = 0` en la primera página **y** la mediana de
+   estrellas de los NO es altísima. **Test: la razón `DOMINIO_si / devueltos`, nunca el `total_count`.**
+3. 🔴 **Desambiguar antes de descartar la norma:** `SIRI` como norma existe y esta KB la tiene **en su propio
+   léxico de capa**. La aguja correcta no es `SIRI` sino **`SIRI NeTEx`, `SIRI-SX`, `SIRI realtime transport`**
+   — el nombre de la norma **acompañado de un término que el homónimo no puede tener.**
+
+🔑 **Y el aviso que esta KB se escribe a sí misma: `SIRI` estaba en el vocabulario de capa y nunca se había
+usado como aguja. El vertical conocía la norma; el buscador no la podía ver. Un término puede ser a la vez
+vocabulario válido del dominio y aguja inservible.**
+
+## Patrón 166 — El campo `license` de la API es UN valor y una concesión DOBLE son DOS: la API yerra en las dos direcciones
+
+**`retail` midió que el campo `license` de la API yerra en dirección PERMISIVA (2 de 11 filas, `NOASSERTION`
+sobre MIT limpia). La pasada 108 de `travel` mide el error CONTRARIO:**
+
+| Repo | Lo que ships | Lo que dice la API | Dirección del error |
+|---|---|---|---|
+| [`hupe1980/datex2`](https://github.com/hupe1980/datex2) | **`LICENSE-MIT` (1.069 B) Y `LICENSE-APACHE` (11.343 B)** | `Apache-2.0` | 🔴 **RESTRICTIVA: esconde la opción MIT** |
+| [`Spillgebees/Transmodel`](https://github.com/Spillgebees/Transmodel) | `LICENSE` 13.792 B de **EUPL-1.2** | `EUPL-1.2` | ✅ **la API acertó y mi lector v4 dijo `DESCONOCIDA`** |
+
+**Receta:**
+1. **Para un repositorio Rust, buscar SIEMPRE `LICENSE-MIT` y `LICENSE-APACHE` antes que `LICENSE`.** La
+   convención dual del ecosistema es *«MIT OR Apache-2.0»* y **el campo `license` no puede expresar un OR**.
+2. 🔑 **Un solo valor no puede representar una disyunción. Cuando la API da UNA familia y el repositorio tiene
+   DOS ficheros de concesión, la API no está equivocada: está TRUNCANDO** — y truncar hacia la más restrictiva
+   le cuesta a un estudio la opción que querría elegir.
+3. 🔴 **Y la simétrica, que es `108-D4`: un lector propio sin rama `EUPL` publica como `DESCONOCIDA` una
+   concesión limpia.** **EUPL-1.2 es la licencia con la que el sector público europeo libera software de
+   transporte**, y esta KB la cita **261 veces** en sus ocho ficheros: **el conocimiento estaba, el lector se
+   escribió sin consultarlo.** ⇒ **antes de escribir un lector de familias, `grep` de las familias que la KB ya
+   nombra, y una rama por cada una.**

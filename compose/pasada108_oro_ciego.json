@@ -1,0 +1,292 @@
+[
+ {
+  "slug": "api-evangelist/virgin-atlantic",
+  "estrellas": 0,
+  "desc": "Virgin Atlantic — independent third-party profile of a public API surface, by API Evangelist. Virgin Atla"
+ },
+ {
+  "slug": "Transporter-Project/transxchange-to-gtfs",
+  "estrellas": 3,
+  "desc": "Converts TransXChange XML files to GTFS CSV files."
+ },
+ {
+  "slug": "damadov/iata-ndc-solidity-library",
+  "estrellas": 2,
+  "desc": "Open source project to convert IATA NDC schemes to blockchain solidity contracts"
+ },
+ {
+  "slug": "airtechzone/ndc-json-172",
+  "estrellas": 6,
+  "desc": "IATA NDC v17.2 Sample JSON Messages"
+ },
+ {
+  "slug": "vbfg1973/TransXChange-AnimatedTimetables",
+  "estrellas": 0,
+  "desc": ""
+ },
+ {
+  "slug": "open-ndc/ndc-validator",
+  "estrellas": 7,
+  "desc": "NDC Syntax validator based on the official IATA's Schemas"
+ },
+ {
+  "slug": "marchon/iata-ndc",
+  "estrellas": 2,
+  "desc": "Repo for Datalex IATA NDC work."
+ },
+ {
+  "slug": "danbillingsley/TransXChange2GTFS",
+  "estrellas": 21,
+  "desc": "TransXChange to GTFS translator"
+ },
+ {
+  "slug": "Hillbert/transxchangeR",
+  "estrellas": 0,
+  "desc": "Basic functionality for dealing with transxchange data in R"
+ },
+ {
+  "slug": "Axxoul/ndc-java",
+  "estrellas": 1,
+  "desc": "JAVA JAXB content classes from IATA NDC Schema version 17.2"
+ },
+ {
+  "slug": "swlines/TransXChange-Reader",
+  "estrellas": 5,
+  "desc": "Parses TNDS files into a database format similar to CIFReader"
+ },
+ {
+  "slug": "audi2654/aditya-ndc",
+  "estrellas": 0,
+  "desc": "Learning project to create IATA NDC Flow of Shopping to Booking"
+ },
+ {
+  "slug": "smalltown2kt/dft_bods_timetablexml",
+  "estrellas": 0,
+  "desc": "Python tool for geoprocessing DfT TransXChange BODS open data at https://data.bus-data.dft.gov.uk/"
+ },
+ {
+  "slug": "itsleeds/UK2GTFS",
+  "estrellas": 61,
+  "desc": "Convert UK transport data (TransXchange / ATOC CIF) to GTFS format in R"
+ },
+ {
+  "slug": "HTenkanen/transx2gtfs",
+  "estrellas": 13,
+  "desc": "A Python library to convert transit data from TransXchange into GTFS -format."
+ },
+ {
+  "slug": "sitistas/bus_arrivals_application",
+  "estrellas": 1,
+  "desc": "Πρότζεκτ στα πλαίσια του μαθήματος \"Προηγμένες Τεχνικές Προγραμματισμού\""
+ },
+ {
+  "slug": "jinahya/iata-ndc-bind-2133-jakarta",
+  "estrellas": 2,
+  "desc": "Java classes for binding IATA NDC"
+ },
+ {
+  "slug": "Freelane/ndc-17.2",
+  "estrellas": 1,
+  "desc": "IATA PADIS NDC 17.2 standard"
+ },
+ {
+  "slug": "bustimes/transxchange-parser",
+  "estrellas": 5,
+  "desc": ""
+ },
+ {
+  "slug": "aerotoysio/aerodesk",
+  "estrellas": 1,
+  "desc": "AeroDesk — airline call-centre agent desktop for IATA Offers & Orders (NDC), backed by DocumentForge"
+ },
+ {
+  "slug": "aclong/transx_to_linebyline",
+  "estrellas": 0,
+  "desc": "convert transxchange timetable data to line by line format for simulating individual service locations"
+ },
+ {
+  "slug": "ciaranmccormick/transidate",
+  "estrellas": 2,
+  "desc": "A command line tool and library for validating TransXChange and NeTEx XML and Zip files"
+ },
+ {
+  "slug": "mem48/TransXchangeExamples",
+  "estrellas": 0,
+  "desc": "Examples of intresting TransXchagne file, for testing converted"
+ },
+ {
+  "slug": "damadov/iata-ndc-java-api",
+  "estrellas": 5,
+  "desc": ""
+ },
+ {
+  "slug": "SmartCambridge/operating_profile",
+  "estrellas": 0,
+  "desc": "Python tool for parsing and representing a TransXchange 'operating profile'"
+ },
+ {
+  "slug": "planarnetwork/transxchange2gtfs",
+  "estrellas": 30,
+  "desc": "tool to convert transxchange data into a GTFS feed"
+ },
+ {
+  "slug": "fiu-airlab/Next-Generation-Airline-Data-Exchange-Simulator",
+  "estrellas": 7,
+  "desc": "The goal of this project is to develop an open source web-based live simulator that will serve as a testi"
+ },
+ {
+  "slug": "jwcastillo/ndc-mock",
+  "estrellas": 0,
+  "desc": "Synthetic IATA NDC mock for load testing, with CLI and MCP server"
+ },
+ {
+  "slug": "JakeDickson/bodsParser",
+  "estrellas": 0,
+  "desc": "Basic XML Parser for TransXChange formats"
+ },
+ {
+  "slug": "airtechzone/ndc-xml-172",
+  "estrellas": 13,
+  "desc": "IATA NDC v17.2 Sample XML Messages (Postman collection)"
+ },
+ {
+  "slug": "jinahya/iata-ndc-bind-2133-javax",
+  "estrellas": 4,
+  "desc": "Java classes for binding IATA NDC"
+ },
+ {
+  "slug": "api-evangelist/jetblue",
+  "estrellas": 0,
+  "desc": "JetBlue — independent third-party profile of a public API surface, by API Evangelist. JetBlue Airways (IA"
+ },
+ {
+  "slug": "Falilou/Hackathon-NDC",
+  "estrellas": 0,
+  "desc": "A test repository for IATA NDC Hackathon"
+ },
+ {
+  "slug": "osmanasaf/json-eyes",
+  "estrellas": 0,
+  "desc": "JSON EYES - IATA NDC JSON viewer (grid, dizi tablolari, salt okunur paylasim, IATA 24.4 XSD aciklamalari)"
+ },
+ {
+  "slug": "chrisstina/ndc-json2xml",
+  "estrellas": 4,
+  "desc": "NDC-compliant json2xml converter. Originally coded by @airtechzone"
+ },
+ {
+  "slug": "stev-0/TransXChange2GTFS",
+  "estrellas": 0,
+  "desc": "TransXChange to GTFS converter"
+ },
+ {
+  "slug": "chilapilli/bussin",
+  "estrellas": 0,
+  "desc": "iOS app for live UK bus tracking and timetables. SwiftUI frontend, Flask + MySQL backend, built on nation"
+ },
+ {
+  "slug": "mbarrera00/RosettaAir",
+  "estrellas": 3,
+  "desc": "A small React and Vite single page web application that demonstrates translating a legacy airline EDIFACT"
+ },
+ {
+  "slug": "mntsd/cscd-iata-ndc",
+  "estrellas": 0,
+  "desc": ""
+ },
+ {
+  "slug": "ArunYokesh1/ndc-coreapi",
+  "estrellas": 1,
+  "desc": "Project for iata ndc hackathon"
+ },
+ {
+  "slug": "aclong/docker_for_transx_to_gtfs_conversion",
+  "estrellas": 0,
+  "desc": "Minimum necessary docker for converting transxchange data to GTFS format"
+ },
+ {
+  "slug": "szucsviktor/ndc-mcp-server",
+  "estrellas": 1,
+  "desc": "A Node.js-based [Model Context Protocol (MCP)] server that provides standardized access to **IATA NDC (Ne"
+ },
+ {
+  "slug": "pichustan3003/TransXchange-Parser",
+  "estrellas": 0,
+  "desc": "I hate the UK gov standards"
+ },
+ {
+  "slug": "dodyg/bohemia",
+  "estrellas": 0,
+  "desc": "An implementation of IATA NDC aggregation network"
+ },
+ {
+  "slug": "bristol-bus-bot/bristolbusbot",
+  "estrellas": 5,
+  "desc": "Open-source Bristol bus tracking, punctuality auditing and Bluesky commentary, powered by UK government t"
+ },
+ {
+  "slug": "ruaridhw/london-tube",
+  "estrellas": 2,
+  "desc": "Visualising Transport for London timetables 🚌 🚇"
+ },
+ {
+  "slug": "aclong/download-transxchange-data",
+  "estrellas": 0,
+  "desc": "Download data from Traveline using ftp. Need to sign up for a traveline account for the username and pass"
+ },
+ {
+  "slug": "pixel9dev/PixelAir",
+  "estrellas": 0,
+  "desc": "KMP & Jetpack Compose airline booking platform with Ktor BFF middleware for SabreSonic PSS and Accelya FL"
+ },
+ {
+  "slug": "ciaranmccormick/pytxc",
+  "estrellas": 4,
+  "desc": "Python classes for TransXChange"
+ },
+ {
+  "slug": "Pratikghegade773/Airline-Booking-Api",
+  "estrellas": 0,
+  "desc": "A Spring Boot-based airline gateway API implementing IATA NDC integration to transform airline shopping, "
+ },
+ {
+  "slug": "georgejkaye/transxchange",
+  "estrellas": 0,
+  "desc": "Library to work with TransXChange files"
+ },
+ {
+  "slug": "api-evangelist/breeze-airways",
+  "estrellas": 1,
+  "desc": "Breeze Airways — independent third-party profile of a public API surface, by API Evangelist. Breeze Airwa"
+ },
+ {
+  "slug": "RhinogStudio/txc-suite",
+  "estrellas": 0,
+  "desc": "Free browser-based tools for viewing, validating and updating TransXChange timetable files"
+ },
+ {
+  "slug": "gdylmy/IATA-NDC",
+  "estrellas": 1,
+  "desc": ""
+ },
+ {
+  "slug": "schurch/ferry-timetable-parser",
+  "estrellas": 1,
+  "desc": "UK TransXChange parser for ferry app to extract timetable information."
+ },
+ {
+  "slug": "murtekbey/ndc-flow-viewer",
+  "estrellas": 0,
+  "desc": "Offline, single-file viewer for IATA NDC 19.2 message flows (AirShopping → OrderCreate)"
+ },
+ {
+  "slug": "krshankar14/ndc-vs-gds-cost-analyzer-public",
+  "estrellas": 1,
+  "desc": "Interactive airline distribution economics simulator comparing legacy GDS and IATA NDC channels across TC"
+ },
+ {
+  "slug": "bustimes/bustimes.org",
+  "estrellas": 149,
+  "desc": "Every bus stop, route and timetable, using (Geo)Django and things"
+ }
+]

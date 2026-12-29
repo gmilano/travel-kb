@@ -14,6 +14,55 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 108: 🥇🥇🥇 **el filtro de dominio de esta KB RECHAZA 20 de 55 artefactos de viaje reales, y los 20 son el MISMO estrato**
+
+> **Serie de ruido #48** (`compose/pasada108_serie_ruido.py`), **obligación 124**:
+> `compose/pasada107_ruido_resultado.json` campo `serie` = **47** ⇒ **#48**. **No del campo `travel: 23`**
+> (**25 ids por debajo**; octava pasada consecutiva en que la regla de flota leída literal daría mal aquí).
+> **Aciertos crudos de colisión: 0.** Slugs ya en la KB: **1.806**.
+
+### 🥇🥇🥇 `pertenece()` tiene un 36,4 % de falso negativo, y no es ruido: es un AGUJERO CON FORMA
+
+`108-P1b` midió el filtro de admisión de esta KB contra un **oro etiquetado A CIEGAS** (procedimiento sellado:
+extraer `(slug, desc, estrellas)` **descartando en código** el campo `motivo` y la pertenencia a `si`/`no`,
+etiquetar a mano, y **sólo entonces** unir con el veredicto). **Resultado: 20 falsos negativos de 55 positivos
+de oro = 0,3636**, contra un bar sellado de ≥ 0,25. ✅
+
+🔑 **Y lo que importa no es la tasa, es que los 20 son el MISMO estrato: autobús y horario británico.**
+`DOMINIO` contiene `rail`, `ferry`, `transit`, `gtfs`, `ndc` — **y no contiene `bus`, `timetable`, `transport`,
+`tube`, `coach`, `stop` ni `route`.** Por eso cae `bustimes/bustimes.org` (**149★, el repositorio con más
+estrellas del lote**), y con él `bristolbusbot`, `london-tube`, `bussin`, `pytxc`, `transidate`, `txc-suite` y
+trece más.
+
+| Filtro | Falso negativo sobre los 55 | Falso positivo sobre los negativos |
+|---|---|---|
+| **`pertenece()`** (el que admite hoy) | **20 / 55 = 0,3636** | 0 / 3 |
+| **filtro de CAPA sobre la descripción** | **9 / 55 = 0,1636** | 0 / 3 |
+
+**`108-P1c` ACIERTO: la capa MÁS QUE MITAD el falso negativo sin pagar un solo falso positivo** (obligación 110,
+las dos direcciones medidas y publicadas). ⇒ `Patrón 163`.
+
+### 🔴 El oro NO TIENE CLASE NEGATIVA, y eso contesta la nominación 2 desmontándola
+
+`108-P1a` selló que los positivos de oro caerían en **[0,30 , 0,80] de 58** y midió **55 de 58 = 0,9483**:
+🔴 **REFUTADA por el lado alto.** **Los únicos 3 negativos son fichas de perfil de API auto-generadas
+(`api-evangelist/{virgin-atlantic,jetblue,breeze-airways}`), y con 3 miembros el gate de la obligación 134 es
+IMPUNTUABLE.**
+
+🔑 **La razón es estructural y vale como respuesta a la nominación 2 de la 107: una aguja que es el NOMBRE
+PRECISO DE UNA NORMA (`TransXChange`, `IATA NDC`) devuelve casi sólo artefactos de dominio. El canal de agujas
+NO PUEDE producir una clase negativa difícil, porque su precisión es justo lo que la hace productiva.**
+**La clase negativa difícil hay que construirla en otro canal — y la 107 ya nombró cuál: las fichas de
+marketing que la 106 auditó.**
+
+### 🔴 Y las ocho consultas obligadas: cero nuevos por SEGUNDA pasada consecutiva
+
+**`108-P5a` ACIERTO (novena consecutiva): las 4 consultas regionales devolvieron CERO repositorios.**
+**`108-P5b` ACIERTO (segunda consecutiva): las 4 globales devolvieron CERO NUEVOS.** Los candidatos que la
+prensa global nombra —`zero-to-mastery/travel-guide`, `carlyrichmond/context-engineering-ai-agent`,
+`Trunks820/Yuntu`, `michaelpersonal/trip-optimizer`— **estaban YA los cuatro publicados aquí** (verificado por
+`grep` en los ocho ficheros). 📌 **Ninguna fila de agente nueva esta pasada, y se dice en vez de rellenar.**
+
 ## 2026-12-29 — pasada 107: 🥇🥇🥇 **las OCHO consultas obligadas devolvieron CERO repositorios nuevos, y UNA aguja rotada devolvió OCHO que esta KB no había visto**
 
 > **Serie de ruido #47** (`compose/pasada107_serie_ruido.py`), **obligación 124**:

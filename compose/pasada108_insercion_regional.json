@@ -1,0 +1,31 @@
+{
+ "puntero_107": [
+  562,
+  4180,
+  8686,
+  12715,
+  17160
+ ],
+ "medido_antes": [
+  562,
+  4180,
+  8686,
+  12715,
+  17160
+ ],
+ "desfase": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "puntero_para_109": [
+  562,
+  4204,
+  8738,
+  12795,
+  17268
+ ],
+ "regla": "re.match sobre el fichero releido tras escribir, nunca sumando lineas (103-D10)"
+}
