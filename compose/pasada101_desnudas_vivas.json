@@ -1,0 +1,1177 @@
+{
+ "m1_desnudas": 95,
+ "por_familia": {
+  "Apache": 44,
+  "GPL": 17,
+  "EUPL": 15,
+  "AGPL": 5,
+  "MPL": 4,
+  "BSD": 4,
+  "CC BY": 6
+ },
+ "editables": [
+  {
+   "fichero": "agents/top.md",
+   "linea": 2292,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "craveup-oss/opensource-loyalty",
+    "craveup-oss/opensource-loyalty"
+   ],
+   "slug": "craveup-oss/opensource-loyalty",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 10786,
+   "sha12": "bdc57b11386c"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2391,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "Andrew-Kotlov/Pet-Travel",
+    "Andrew-Kotlov/Pet-Travel"
+   ],
+   "slug": "Andrew-Kotlov/Pet-Travel",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11357,
+   "sha12": "c71d239df917"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2956,
+   "familia": "GPL",
+   "valor": "GPL",
+   "slugs": [
+    "FrankNorton32/gratbox-api",
+    "FrankNorton32/gratbox-api"
+   ],
+   "slug": "FrankNorton32/gratbox-api",
+   "version": "GPL-3.0",
+   "ruta": "main/LICENSE",
+   "bytes": 35149,
+   "sha12": "3972dc9744f6"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4994,
+   "familia": "AGPL",
+   "valor": "AGPL",
+   "slugs": [
+    "liketrek/TREK",
+    "liketrek/TREK",
+    "shared/src"
+   ],
+   "slug": "liketrek/TREK",
+   "version": "AGPL-3.0",
+   "ruta": "main/LICENSE",
+   "bytes": 34523,
+   "sha12": "0d96a4ff68ad"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4998,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "cyanheads/openstreetmap-mcp-server",
+    "cyanheads/openstreetmap-mcp-server"
+   ],
+   "slug": "cyanheads/openstreetmap-mcp-server",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11317,
+   "sha12": "7915fc5b0477"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5005,
+   "familia": "GPL",
+   "valor": "GPL",
+   "slugs": [
+    "Calyptra-Software/PappusTravelPlanner",
+    "Calyptra-Software/PappusTravelPlanner",
+    "lib/l10n"
+   ],
+   "slug": "Calyptra-Software/PappusTravelPlanner",
+   "version": "GPL-3.0",
+   "ruta": "main/LICENSE",
+   "bytes": 35149,
+   "sha12": "3972dc9744f6"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5059,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "isdaniel/mcp_weather_server"
+   ],
+   "slug": "isdaniel/mcp_weather_server",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11357,
+   "sha12": "c71d239df917"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5146,
+   "familia": "MPL",
+   "valor": "MPL",
+   "slugs": [
+    "invliD/BoardingPassKit",
+    "invliD/BoardingPassKit"
+   ],
+   "slug": "invliD/BoardingPassKit",
+   "version": "MPL-2.0",
+   "ruta": "master/LICENSE.md",
+   "bytes": 16725,
+   "sha12": "1f256ecad192"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5148,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "ncredinburgh/iata-parser",
+    "ncredinburgh/iata-parser"
+   ],
+   "slug": "ncredinburgh/iata-parser",
+   "version": "Apache-2.0",
+   "ruta": "master/LICENSE.txt",
+   "bytes": 10141,
+   "sha12": "c8858a5a7644"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5150,
+   "familia": "MPL",
+   "valor": "MPL",
+   "slugs": [
+    "BB-Computerteknikk-AS/BCBPSharp",
+    "BB-Computerteknikk-AS/BCBPSharp"
+   ],
+   "slug": "BB-Computerteknikk-AS/BCBPSharp",
+   "version": "MPL-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 16725,
+   "sha12": "1f256ecad192"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5152,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "cluny85/bcbp-parser",
+    "cluny85/bcbp-parser"
+   ],
+   "slug": "cluny85/bcbp-parser",
+   "version": "Apache-2.0",
+   "ruta": "master/LICENSE",
+   "bytes": 11357,
+   "sha12": "c71d239df917"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5193,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "billmallard/xplane-fpl-bridge",
+    "billmallard/xplane-fpl-bridge"
+   ],
+   "slug": "billmallard/xplane-fpl-bridge",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11358,
+   "sha12": "cfc7749b96f6"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5615,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "Graphmasters/nap-roadworks-viewer",
+    "Graphmasters/nap-roadworks-viewer"
+   ],
+   "slug": "Graphmasters/nap-roadworks-viewer",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11358,
+   "sha12": "cfc7749b96f6"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5616,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "juherr/datex4j",
+    "juherr/datex4j"
+   ],
+   "slug": "juherr/datex4j",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11357,
+   "sha12": "c71d239df917"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5618,
+   "familia": "EUPL",
+   "valor": "EUPL",
+   "slugs": [
+    "datex2-tools/datex2-xml2json",
+    "datex2-tools/datex2-xml2json"
+   ],
+   "slug": "datex2-tools/datex2-xml2json",
+   "version": "EUPL-1.2",
+   "ruta": "main/LICENSE.md",
+   "bytes": 13818,
+   "sha12": "15ccc20698d9"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1164,
+   "familia": "EUPL",
+   "valor": "EUPL",
+   "slugs": [
+    "tmfg/digitraffic-road",
+    "tmfg/digitraffic-road"
+   ],
+   "slug": "tmfg/digitraffic-road",
+   "version": "EUPL-1.2",
+   "ruta": "master/LICENSE.txt",
+   "bytes": 13827,
+   "sha12": "6fc9e709ccbf"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1176,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "Graphmasters/nap-roadworks-viewer",
+    "Graphmasters/nap-roadworks-viewer"
+   ],
+   "slug": "Graphmasters/nap-roadworks-viewer",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11358,
+   "sha12": "cfc7749b96f6"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 1177,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "juherr/datex4j",
+    "juherr/datex4j"
+   ],
+   "slug": "juherr/datex4j",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11357,
+   "sha12": "c71d239df917"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 3354,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "gematik/NCPeH-Simulation-API",
+    "gematik/NCPeH-Simulation-API"
+   ],
+   "slug": "gematik/NCPeH-Simulation-API",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11357,
+   "sha12": "c71d239df917"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 3355,
+   "familia": "EUPL",
+   "valor": "EUPL",
+   "slugs": [
+    "gematik/api-ncpeh",
+    "gematik/api-ncpeh"
+   ],
+   "slug": "gematik/api-ncpeh",
+   "version": "EUPL-1.2",
+   "ruta": "master/LICENSE",
+   "bytes": 13828,
+   "sha12": "44905a5dff88"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 3666,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "nightingaleproject/vrdr-dotnet"
+   ],
+   "slug": "nightingaleproject/vrdr-dotnet",
+   "version": "Apache-2.0",
+   "ruta": "master/LICENSE.md",
+   "bytes": 11351,
+   "sha12": "9f2822819277"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 3667,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "nightingaleproject/canary"
+   ],
+   "slug": "nightingaleproject/canary",
+   "version": "Apache-2.0",
+   "ruta": "master/LICENSE.md",
+   "bytes": 11351,
+   "sha12": "9f2822819277"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 3668,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "nightingaleproject/Reference-NCHS-API"
+   ],
+   "slug": "nightingaleproject/Reference-NCHS-API",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11357,
+   "sha12": "c71d239df917"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 3669,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "nightingaleproject/vital-records-dotnet"
+   ],
+   "slug": "nightingaleproject/vital-records-dotnet",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE.md",
+   "bytes": 11351,
+   "sha12": "9f2822819277"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 3670,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "nightingaleproject/VRDR_javalib"
+   ],
+   "slug": "nightingaleproject/VRDR_javalib",
+   "version": "Apache-2.0",
+   "ruta": "master/LICENSE",
+   "bytes": 11357,
+   "sha12": "c71d239df917"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 3674,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "CDCgov/National-Vital-Statistics-Mortality-Data"
+   ],
+   "slug": "CDCgov/National-Vital-Statistics-Mortality-Data",
+   "version": "Apache-2.0",
+   "ruta": "master/LICENSE",
+   "bytes": 11357,
+   "sha12": "c71d239df917"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 3715,
+   "familia": "GPL",
+   "valor": "GPL",
+   "slugs": [
+    "FrankNorton32/gratbox-api",
+    "FrankNorton32/gratbox-api"
+   ],
+   "slug": "FrankNorton32/gratbox-api",
+   "version": "GPL-3.0",
+   "ruta": "main/LICENSE",
+   "bytes": 35149,
+   "sha12": "3972dc9744f6"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 3928,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "Mrwwwwwwww/PetWaymark",
+    "Mrwwwwwwww/PetWaymark"
+   ],
+   "slug": "Mrwwwwwwww/PetWaymark",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11358,
+   "sha12": "cfc7749b96f6"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 3932,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "Andrew-Kotlov/Pet-Travel",
+    "Andrew-Kotlov/Pet-Travel"
+   ],
+   "slug": "Andrew-Kotlov/Pet-Travel",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11357,
+   "sha12": "c71d239df917"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 220,
+   "familia": "BSD",
+   "valor": "BSD",
+   "slugs": [
+    "digitalbazaar/jsonld.js",
+    "digitalbazaar/jsonld.js"
+   ],
+   "slug": "digitalbazaar/jsonld.js",
+   "version": "BSD-3-Clause",
+   "ruta": "main/LICENSE",
+   "bytes": 2336,
+   "sha12": "0707101bd4a2"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2044,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "eclipse-tractusx/digital-product-pass",
+    "eclipse-tractusx/digital-product-pass"
+   ],
+   "slug": "eclipse-tractusx/digital-product-pass",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11505,
+   "sha12": "45d14a408b9d"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2262,
+   "familia": "GPL",
+   "valor": "GPL",
+   "slugs": [
+    "rok/ssim",
+    "rok/ssim"
+   ],
+   "slug": "rok/ssim",
+   "version": "GPL-3.0",
+   "ruta": "main/LICENSE",
+   "bytes": 35134,
+   "sha12": "8cb3fb032c19"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2263,
+   "familia": "GPL",
+   "valor": "GPL",
+   "slugs": [
+    "ramonvanschaik/ssim",
+    "ramonvanschaik/ssim"
+   ],
+   "slug": "ramonvanschaik/ssim",
+   "version": "GPL-3.0",
+   "ruta": "master/LICENSE",
+   "bytes": 35134,
+   "sha12": "8cb3fb032c19"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2266,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "Kamra-PMS/kamra-pms",
+    "Kamra-PMS/kamra-pms"
+   ],
+   "slug": "Kamra-PMS/kamra-pms",
+   "version": "Apache-2.0",
+   "ruta": "main/license.txt",
+   "bytes": 11358,
+   "sha12": "cfc7749b96f6"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2267,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "TelivityAI/haip",
+    "TelivityAI/haip"
+   ],
+   "slug": "TelivityAI/haip",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 10760,
+   "sha12": "856482d34bf7"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2360,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "lambda-twelve/one-record",
+    "lambda-twelve/one-record"
+   ],
+   "slug": "lambda-twelve/one-record",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11357,
+   "sha12": "c71d239df917"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2784,
+   "familia": "GPL",
+   "valor": "GPL",
+   "slugs": [
+    "decrazyo/fdxb",
+    "decrazyo/fdxb"
+   ],
+   "slug": "decrazyo/fdxb",
+   "version": "GPL-3.0",
+   "ruta": "main/LICENSE",
+   "bytes": 35149,
+   "sha12": "3972dc9744f6"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2785,
+   "familia": "AGPL",
+   "valor": "AGPL",
+   "slugs": [
+    "s60sc/ESP32_RFID_Reader",
+    "s60sc/ESP32_RFID_Reader"
+   ],
+   "slug": "s60sc/ESP32_RFID_Reader",
+   "version": "AGPL-3.0",
+   "ruta": "master/LICENSE",
+   "bytes": 34523,
+   "sha12": "8486a10c4393"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2786,
+   "familia": "GPL",
+   "valor": "GPL",
+   "slugs": [
+    "Minorplanets76/Open-Tag-Reader",
+    "Minorplanets76/Open-Tag-Reader"
+   ],
+   "slug": "Minorplanets76/Open-Tag-Reader",
+   "version": "GPL-3.0",
+   "ruta": "main/LICENSE",
+   "bytes": 35149,
+   "sha12": "3972dc9744f6"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2944,
+   "familia": "GPL",
+   "valor": "GPL",
+   "slugs": [
+    "aruneshmathur/dark-patterns",
+    "aruneshmathur/dark-patterns"
+   ],
+   "slug": "aruneshmathur/dark-patterns",
+   "version": "GPL-3.0",
+   "ruta": "master/LICENSE",
+   "bytes": 94216,
+   "sha12": "cb8f1fd6fb65"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2945,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "yamanalab/ec-darkpattern",
+    "yamanalab/ec-darkpattern"
+   ],
+   "slug": "yamanalab/ec-darkpattern",
+   "version": "Apache-2.0",
+   "ruta": "master/LICENSE",
+   "bytes": 11357,
+   "sha12": "c71d239df917"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2946,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "microsoft/playwright",
+    "microsoft/playwright"
+   ],
+   "slug": "microsoft/playwright",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11601,
+   "sha12": "45873d00a0dd"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3336,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "nightingaleproject/vrdr-dotnet"
+   ],
+   "slug": "nightingaleproject/vrdr-dotnet",
+   "version": "Apache-2.0",
+   "ruta": "master/LICENSE.md",
+   "bytes": 11351,
+   "sha12": "9f2822819277"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3337,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "nightingaleproject/Reference-NCHS-API"
+   ],
+   "slug": "nightingaleproject/Reference-NCHS-API",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11357,
+   "sha12": "c71d239df917"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5165,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "ncredinburgh/iata-parser",
+    "ncredinburgh/iata-parser"
+   ],
+   "slug": "ncredinburgh/iata-parser",
+   "version": "Apache-2.0",
+   "ruta": "master/LICENSE.txt",
+   "bytes": 10141,
+   "sha12": "c8858a5a7644"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5223,
+   "familia": "GPL",
+   "valor": "GPL",
+   "slugs": [
+    "albar965/littlenavmap",
+    "albar965/littlenavmap"
+   ],
+   "slug": "albar965/littlenavmap",
+   "version": "GPL-3.0",
+   "ruta": "master/LICENSE.txt",
+   "bytes": 35148,
+   "sha12": "0ae0485a5bd3"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5224,
+   "familia": "GPL",
+   "valor": "GPL",
+   "slugs": [
+    "albar965/navdatareader",
+    "albar965/navdatareader"
+   ],
+   "slug": "albar965/navdatareader",
+   "version": "GPL-3.0",
+   "ruta": "master/LICENSE.txt",
+   "bytes": 35148,
+   "sha12": "0ae0485a5bd3"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5261,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "MobilityData/gbfs-json-schema",
+    "MobilityData/gbfs-json-schema"
+   ],
+   "slug": "MobilityData/gbfs-json-schema",
+   "version": "Apache-2.0",
+   "ruta": "master/LICENSE",
+   "bytes": 11358,
+   "sha12": "cfc7749b96f6"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5262,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "MobilityData/gbfs-validator",
+    "MobilityData/gbfs-validator"
+   ],
+   "slug": "MobilityData/gbfs-validator",
+   "version": "Apache-2.0",
+   "ruta": "master/LICENSE.md",
+   "bytes": 11357,
+   "sha12": "c71d239df917"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5263,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "MobilityData/gbfs-validator-java",
+    "MobilityData/gbfs-validator-java"
+   ],
+   "slug": "MobilityData/gbfs-validator-java",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE.txt",
+   "bytes": 11323,
+   "sha12": "283ea6cc2997"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5272,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "sargunv/mobility-data-kt",
+    "sargunv/mobility-data-kt"
+   ],
+   "slug": "sargunv/mobility-data-kt",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11358,
+   "sha12": "cfc7749b96f6"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5273,
+   "familia": "GPL",
+   "valor": "GPL",
+   "slugs": [
+    "hiskoh/GBFS-NOW",
+    "hiskoh/GBFS-NOW"
+   ],
+   "slug": "hiskoh/GBFS-NOW",
+   "version": "GPL-3.0",
+   "ruta": "main/LICENSE",
+   "bytes": 35149,
+   "sha12": "3972dc9744f6"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5274,
+   "familia": "MPL",
+   "valor": "MPL",
+   "slugs": [
+    "idoco/gbfs-viewer",
+    "idoco/gbfs-viewer"
+   ],
+   "slug": "idoco/gbfs-viewer",
+   "version": "MPL-2.0",
+   "ruta": "master/LICENSE",
+   "bytes": 16725,
+   "sha12": "1f256ecad192"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5512,
+   "familia": "GPL",
+   "valor": "GPL",
+   "slugs": [
+    "junzis/pyModeS",
+    "junzis/pyModeS"
+   ],
+   "slug": "junzis/pyModeS",
+   "version": "GPL-3.0",
+   "ruta": "main/LICENSE",
+   "bytes": 35140,
+   "sha12": "b98fbb37db5b"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5516,
+   "familia": "AGPL",
+   "valor": "AGPL",
+   "slugs": [
+    "yenbuilds/flightfabric-desktop",
+    "yenbuilds/flightfabric-desktop"
+   ],
+   "slug": "yenbuilds/flightfabric-desktop",
+   "version": "AGPL-3.0",
+   "ruta": "main/LICENSE.md",
+   "bytes": 34523,
+   "sha12": "8486a10c4393"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5802,
+   "familia": "EUPL",
+   "valor": "EUPL",
+   "slugs": [
+    "tmfg/digitraffic-road",
+    "tmfg/digitraffic-road"
+   ],
+   "slug": "tmfg/digitraffic-road",
+   "version": "EUPL-1.2",
+   "ruta": "master/LICENSE.txt",
+   "bytes": 13827,
+   "sha12": "6fc9e709ccbf"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5804,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "tomtom-international/openlr",
+    "tomtom-international/openlr"
+   ],
+   "slug": "tomtom-international/openlr",
+   "version": "Apache-2.0",
+   "ruta": "master/LICENSE",
+   "bytes": 11965,
+   "sha12": "1b331f36b0db"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1481,
+   "familia": "EUPL",
+   "valor": "EUPL",
+   "slugs": [
+    "datex2-tools/datex2-xml2json",
+    "datex2-tools/datex2-xml2json"
+   ],
+   "slug": "datex2-tools/datex2-xml2json",
+   "version": "EUPL-1.2",
+   "ruta": "main/LICENSE.md",
+   "bytes": 13818,
+   "sha12": "15ccc20698d9"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1482,
+   "familia": "AGPL",
+   "valor": "AGPL",
+   "slugs": [
+    "JannikHerter/openwebmap",
+    "JannikHerter/openwebmap"
+   ],
+   "slug": "JannikHerter/openwebmap",
+   "version": "AGPL-3.0",
+   "ruta": "main/LICENSE",
+   "bytes": 34523,
+   "sha12": "0d96a4ff68ad"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 5112,
+   "familia": "GPL",
+   "valor": "GPL",
+   "slugs": [
+    "decrazyo/fdxb",
+    "decrazyo/fdxb"
+   ],
+   "slug": "decrazyo/fdxb",
+   "version": "GPL-3.0",
+   "ruta": "main/LICENSE",
+   "bytes": 35149,
+   "sha12": "3972dc9744f6"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 5113,
+   "familia": "AGPL",
+   "valor": "AGPL",
+   "slugs": [
+    "s60sc/ESP32_RFID_Reader",
+    "s60sc/ESP32_RFID_Reader"
+   ],
+   "slug": "s60sc/ESP32_RFID_Reader",
+   "version": "AGPL-3.0",
+   "ruta": "master/LICENSE",
+   "bytes": 34523,
+   "sha12": "8486a10c4393"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 5114,
+   "familia": "GPL",
+   "valor": "GPL",
+   "slugs": [
+    "Minorplanets76/Open-Tag-Reader",
+    "Minorplanets76/Open-Tag-Reader"
+   ],
+   "slug": "Minorplanets76/Open-Tag-Reader",
+   "version": "GPL-3.0",
+   "ruta": "main/LICENSE",
+   "bytes": 35149,
+   "sha12": "3972dc9744f6"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 5759,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "eclipse-tractusx/digital-product-pass",
+    "eclipse-tractusx/digital-product-pass"
+   ],
+   "slug": "eclipse-tractusx/digital-product-pass",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11505,
+   "sha12": "45d14a408b9d"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 1349,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "craveup-oss/opensource-loyalty",
+    "craveup-oss/opensource-loyalty"
+   ],
+   "slug": "craveup-oss/opensource-loyalty",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 10786,
+   "sha12": "bdc57b11386c"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2991,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "TelivityAI/haip",
+    "TelivityAI/haip"
+   ],
+   "slug": "TelivityAI/haip",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 10760,
+   "sha12": "856482d34bf7"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3020,
+   "familia": "GPL",
+   "valor": "GPL",
+   "slugs": [
+    "albar965/littlenavmap",
+    "albar965/littlenavmap"
+   ],
+   "slug": "albar965/littlenavmap",
+   "version": "GPL-3.0",
+   "ruta": "master/LICENSE.txt",
+   "bytes": 35148,
+   "sha12": "0ae0485a5bd3"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3357,
+   "familia": "EUPL",
+   "valor": "EUPL",
+   "slugs": [
+    "tmfg/digitraffic-road",
+    "tmfg/digitraffic-road"
+   ],
+   "slug": "tmfg/digitraffic-road",
+   "version": "EUPL-1.2",
+   "ruta": "master/LICENSE.txt",
+   "bytes": 13827,
+   "sha12": "6fc9e709ccbf"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3359,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "tomtom-international/openlr",
+    "tomtom-international/openlr"
+   ],
+   "slug": "tomtom-international/openlr",
+   "version": "Apache-2.0",
+   "ruta": "master/LICENSE",
+   "bytes": 11965,
+   "sha12": "1b331f36b0db"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 5880,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "gematik/NCPeH-Simulation-API",
+    "gematik/NCPeH-Simulation-API"
+   ],
+   "slug": "gematik/NCPeH-Simulation-API",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11357,
+   "sha12": "c71d239df917"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 5881,
+   "familia": "EUPL",
+   "valor": "⚠️ EUPL",
+   "slugs": [
+    "gematik/api-ncpeh",
+    "gematik/api-ncpeh"
+   ],
+   "slug": "gematik/api-ncpeh",
+   "version": "EUPL-1.2",
+   "ruta": "master/LICENSE",
+   "bytes": 13828,
+   "sha12": "44905a5dff88"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 13988,
+   "familia": "EUPL",
+   "valor": "EUPL",
+   "slugs": [
+    "es-ine/mcp",
+    "es-ine/mcp"
+   ],
+   "slug": "es-ine/mcp",
+   "version": "EUPL-1.2",
+   "ruta": "main/LICENSE.md",
+   "bytes": 14167,
+   "sha12": "21c8059361fd"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 14316,
+   "familia": "EUPL",
+   "valor": "EUPL",
+   "slugs": [
+    "tmfg/digitraffic-road",
+    "tmfg/digitraffic-road"
+   ],
+   "slug": "tmfg/digitraffic-road",
+   "version": "EUPL-1.2",
+   "ruta": "master/LICENSE.txt",
+   "bytes": 13827,
+   "sha12": "6fc9e709ccbf"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 504,
+   "familia": "BSD",
+   "valor": "BSD",
+   "slugs": [
+    "digitalbazaar/jsonld.js",
+    "digitalbazaar/jsonld.js"
+   ],
+   "slug": "digitalbazaar/jsonld.js",
+   "version": "BSD-3-Clause",
+   "ruta": "main/LICENSE",
+   "bytes": 2336,
+   "sha12": "0707101bd4a2"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 3755,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "craveup-oss/opensource-loyalty",
+    "craveup-oss/opensource-loyalty",
+    "packages/reference"
+   ],
+   "slug": "craveup-oss/opensource-loyalty",
+   "version": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 10786,
+   "sha12": "bdc57b11386c"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 3883,
+   "familia": "GPL",
+   "valor": "GPL",
+   "slugs": [
+    "decrazyo/fdxb",
+    "decrazyo/fdxb"
+   ],
+   "slug": "decrazyo/fdxb",
+   "version": "GPL-3.0",
+   "ruta": "main/LICENSE",
+   "bytes": 35149,
+   "sha12": "3972dc9744f6"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 4973,
+   "familia": "Apache",
+   "valor": "Apache",
+   "slugs": [
+    "nightingaleproject/vrdr-dotnet"
+   ],
+   "slug": "nightingaleproject/vrdr-dotnet",
+   "version": "Apache-2.0",
+   "ruta": "master/LICENSE.md",
+   "bytes": 11351,
+   "sha12": "9f2822819277"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 9407,
+   "familia": "EUPL",
+   "valor": "EUPL",
+   "slugs": [
+    "eurostat/eurostat-map",
+    "eurostat/eurostat-map"
+   ],
+   "slug": "eurostat/eurostat-map",
+   "version": "EUPL-1.2",
+   "ruta": "master/LICENSE",
+   "bytes": 14147,
+   "sha12": "b2a251cd9bfe"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 9409,
+   "familia": "EUPL",
+   "valor": "EUPL",
+   "slugs": [
+    "es-ine/mcp",
+    "es-ine/mcp"
+   ],
+   "slug": "es-ine/mcp",
+   "version": "EUPL-1.2",
+   "ruta": "main/LICENSE.md",
+   "bytes": 14167,
+   "sha12": "21c8059361fd"
+  }
+ ]
+}
