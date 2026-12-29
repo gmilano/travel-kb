@@ -1,0 +1,613 @@
+{
+ "padron": {
+  "NeTEx": "GTFS",
+  "TransXChange": "GTFS",
+  "VDV": "GTFS-RT",
+  "TRIAS/OJP": "GTFS",
+  "SIRI": "GTFS-RT",
+  "DATEX II": "GTFS",
+  "SSIM": "NDC",
+  "EDIFACT/PADIS": "NDC",
+  "XXTEX": "GTFS"
+ },
+ "por_norma": {
+  "NeTEx": {
+   "norma_global": "GTFS",
+   "consultas": [
+    "netex gtfs",
+    "netex convert",
+    "netex2gtfs"
+   ],
+   "candidatos_examinados": 20,
+   "candidatos": [
+    {
+     "slug": "motis-project/motis",
+     "estrellas": 667,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "multimodal routing, geocoding, and map tiles"
+    },
+    {
+     "slug": "hove-io/transit_model",
+     "estrellas": 74,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-28",
+     "desc": "Managing transit data with Rust"
+    },
+    {
+     "slug": "public-transport/european-transport-feeds",
+     "estrellas": 60,
+     "lic_api": null,
+     "pushed_at": "2023-11-09",
+     "desc": "Source code of the \"list of european transport feeds\" website."
+    },
+    {
+     "slug": "sabber-slt/NetExtract",
+     "estrellas": 31,
+     "lic_api": "MIT",
+     "pushed_at": "2024-08-18",
+     "desc": "NetExtract: Efficiently extract core content from any webpage and convert it to clean, LLM-optimized Markdown with a simple API."
+    },
+    {
+     "slug": "enroute-mobi/chouette-core",
+     "estrellas": 18,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-04",
+     "desc": "Chouette manage transport static data"
+    },
+    {
+     "slug": "entur/netex-gtfs-converter-java",
+     "estrellas": 13,
+     "lic_api": "EUPL-1.2",
+     "pushed_at": "2026-12-28",
+     "desc": "Convert a NeTEx dataset into a GTFS dataset"
+    },
+    {
+     "slug": "napcore-tools/web-awesome_napcore_tools",
+     "estrellas": 8,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-12",
+     "desc": "A public catalogue of mobility data tools for European transport systems"
+    },
+    {
+     "slug": "Liguria-Digitale/GTFS2NeTEx-converter",
+     "estrellas": 7,
+     "lic_api": null,
+     "pushed_at": "2026-11-30",
+     "desc": "Software per la conversione di feed GTFS in NeTEx Italian Profile Level 1 (EPIP)"
+    },
+    {
+     "slug": "deryclem/trenitalia-gtfs",
+     "estrellas": 4,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-28",
+     "desc": "GTFS feed for Trenitalia, converted from their official NeTEx feed"
+    },
+    {
+     "slug": "theoremus-urban-solutions/netex-gtfs-converter",
+     "estrellas": 3,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-08",
+     "desc": "NETEX GTFS converter"
+    },
+    {
+     "slug": "cefriel/convergo",
+     "estrellas": 3,
+     "lic_api": "EUPL-1.2",
+     "pushed_at": "2025-10-23",
+     "desc": "Chimera Converter from GTFS/GTFS(-RT) to the Italian Profiles of NeTEx and SIRI"
+    },
+    {
+     "slug": "entur/damu",
+     "estrellas": 2,
+     "lic_api": "EUPL-1.2",
+     "pushed_at": "2026-12-28",
+     "desc": "Convert NeTEX datasets to GTFS"
+    }
+   ]
+  },
+  "TransXChange": {
+   "norma_global": "GTFS",
+   "consultas": [
+    "transxchange gtfs",
+    "txc gtfs"
+   ],
+   "candidatos_examinados": 14,
+   "candidatos": [
+    {
+     "slug": "bustimes/bustimes.org",
+     "estrellas": 149,
+     "lic_api": "MPL-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Every bus stop, route and timetable, using (Geo)Django and things"
+    },
+    {
+     "slug": "itsleeds/UK2GTFS",
+     "estrellas": 61,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Convert UK transport data (TransXchange / ATOC CIF) to GTFS format in R"
+    },
+    {
+     "slug": "planarnetwork/transxchange2gtfs",
+     "estrellas": 30,
+     "lic_api": null,
+     "pushed_at": "2026-10-01",
+     "desc": "tool to convert transxchange data into a GTFS feed"
+    },
+    {
+     "slug": "danbillingsley/TransXChange2GTFS",
+     "estrellas": 21,
+     "lic_api": null,
+     "pushed_at": "2022-02-17",
+     "desc": "TransXChange to GTFS translator"
+    },
+    {
+     "slug": "HTenkanen/transx2gtfs",
+     "estrellas": 13,
+     "lic_api": "MIT",
+     "pushed_at": "2026-08-27",
+     "desc": "A Python library to convert transit data from TransXchange into GTFS -format."
+    },
+    {
+     "slug": "bristol-bus-bot/bristolbusbot",
+     "estrellas": 5,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-28",
+     "desc": "Open-source Bristol bus tracking, punctuality auditing and Bluesky commentary, powered by UK government transport data and self-hosted on a Raspberry "
+    },
+    {
+     "slug": "Transporter-Project/transxchange-to-gtfs",
+     "estrellas": 3,
+     "lic_api": "MIT",
+     "pushed_at": "2015-02-15",
+     "desc": "Converts TransXChange XML files to GTFS CSV files."
+    },
+    {
+     "slug": "stev-0/TransXChange2GTFS",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2016-07-05",
+     "desc": "TransXChange to GTFS converter"
+    },
+    {
+     "slug": "aclong/docker_for_transx_to_gtfs_conversion",
+     "estrellas": 0,
+     "lic_api": "MIT",
+     "pushed_at": "2023-02-07",
+     "desc": "Minimum necessary docker for converting transxchange data to GTFS format"
+    },
+    {
+     "slug": "AdamDIOM/TXCtoGTFS",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2025-02-26",
+     "desc": ""
+    },
+    {
+     "slug": "federicoviscomi/txc2gtfs-",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-01-31",
+     "desc": ""
+    },
+    {
+     "slug": "laxopy/txc_converter",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2024-12-28",
+     "desc": "R project to convert TxC into GTFS using UK2GTFS R package"
+    }
+   ]
+  },
+  "VDV": {
+   "norma_global": "GTFS-RT",
+   "consultas": [
+    "vdv gtfs",
+    "vdv454 gtfs",
+    "vdv 452 gtfs"
+   ],
+   "candidatos_examinados": 6,
+   "candidatos": [
+    {
+     "slug": "OpenDataVBB/gtfs-rt-feed",
+     "estrellas": 6,
+     "lic_api": "ISC",
+     "pushed_at": "2026-12-04",
+     "desc": "Continuously matches realtime VDV-454 transit data against GTFS Schedule and generates GTFS Realtime."
+    },
+    {
+     "slug": "sebastianknopf/vdv736gtfsrt",
+     "estrellas": 3,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-07-18",
+     "desc": ""
+    },
+    {
+     "slug": "derhuerst/match-vbb-vdv-454-to-gtfs",
+     "estrellas": 2,
+     "lic_api": "ISC",
+     "pushed_at": "2026-09-16",
+     "desc": "[work in progess] – Match VBB's VDV-454 data with GTFS Static data, even if they don't share IDs."
+    },
+    {
+     "slug": "patrickbr/gtfs2vdv452",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-01-15",
+     "desc": "Convert GTFS to VDV-452"
+    },
+    {
+     "slug": "patrickbr/vdv4522gtfs",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-06-22",
+     "desc": "Convert VDV-452 feeds to GTFS"
+    },
+    {
+     "slug": "fanw86/vdv2gtfs",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-01-03",
+     "desc": "This is a package "
+    }
+   ]
+  },
+  "TRIAS/OJP": {
+   "norma_global": "GTFS",
+   "consultas": [
+    "trias gtfs",
+    "ojp trias",
+    "ojp journey planning"
+   ],
+   "candidatos_examinados": 8,
+   "candidatos": [
+    {
+     "slug": "NerdySoftPaw/openpublictransport",
+     "estrellas": 42,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-18",
+     "desc": "Real-time departures & trip planning for Home Assistant. 58 transit providers across Europe, North America, Hong Kong, Australia and worldwide — most "
+    },
+    {
+     "slug": "VDVde/OJP",
+     "estrellas": 42,
+     "lic_api": null,
+     "pushed_at": "2026-11-09",
+     "desc": "Open API for distributed journey planning. CEN/TS 17118:2017."
+    },
+    {
+     "slug": "openmove/ojp-middleware",
+     "estrellas": 4,
+     "lic_api": null,
+     "pushed_at": "2026-02-26",
+     "desc": "Open API for distributed Journey Planning to OpenTripPlanner Middleware as a OJP Passive System."
+    },
+    {
+     "slug": "openTdataCH/ojpch-performance-test",
+     "estrellas": 1,
+     "lic_api": "MIT",
+     "pushed_at": "2026-07-07",
+     "desc": "Performance tests (response time measurements) for the Swiss Open Journey Planner (OJP) service, plus TRIAS 2020 and J-S for comparison purposes."
+    },
+    {
+     "slug": "kiliankoe/publictransport",
+     "estrellas": 1,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-28",
+     "desc": "🚉 cross-language client library for public transport APIs"
+    },
+    {
+     "slug": "NerdySoftPaw/python-openpublictransport",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-12-18",
+     "desc": "Python library for public transport APIs (EFA, OTP2, TRIAS, FPTF, HAFAS, GTFS-RT)"
+    },
+    {
+     "slug": "sonazariso/cologne-transit-data-engineering",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-10-19",
+     "desc": "Historical Cologne public transport data engineering case study using Python, MDD/TRIAS, VRS GTFS and SQL Server. Data ingestion, quality, lineage and"
+    },
+    {
+     "slug": "openTdataCH/trias_to_ojp_2.0",
+     "estrellas": 0,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2025-02-07",
+     "desc": "Draft of XSLT (and server asscoicated) to do a trias -> ojp 2.0 transform, which allows clients to use trias and to connect in the background to an OJ"
+    }
+   ]
+  },
+  "SIRI": {
+   "norma_global": "GTFS-RT",
+   "consultas": [
+    "siri gtfs",
+    "siri gtfs-rt",
+    "siri realtime transit"
+   ],
+   "candidatos_examinados": 21,
+   "candidatos": [
+    {
+     "slug": "motis-project/motis",
+     "estrellas": 667,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "multimodal routing, geocoding, and map tiles"
+    },
+    {
+     "slug": "hasadna/open-bus",
+     "estrellas": 113,
+     "lic_api": null,
+     "pushed_at": "2022-12-09",
+     "desc": ":bus: Analysing Israel's public transport data"
+    },
+    {
+     "slug": "arnoclr/panam",
+     "estrellas": 62,
+     "lic_api": null,
+     "pushed_at": "2025-06-21",
+     "desc": "Ⓜ️ Temps d'attente et info trafic de vos métros comme en gare"
+    },
+    {
+     "slug": "enroute-mobi/ara",
+     "estrellas": 21,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-11-14",
+     "desc": "Ara is a golang server for real-time public transport data exchange, using the SIRI protocol."
+    },
+    {
+     "slug": "livarb/transitmap-realtime",
+     "estrellas": 17,
+     "lic_api": null,
+     "pushed_at": "2017-02-02",
+     "desc": "Webapp for fetching vehicle positions from a SIRI Vehicle Monitoring (VM)-feed and displaying a map via Leaflet w/ plugins."
+    },
+    {
+     "slug": "OneBusAway/onebusaway-gtfs-realtime-from-siri-cli",
+     "estrellas": 13,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2022-04-11",
+     "desc": "Produce GTFS-realtime data from a SIRI data source."
+    },
+    {
+     "slug": "entur/kishar",
+     "estrellas": 12,
+     "lic_api": "EUPL-1.2",
+     "pushed_at": "2026-12-28",
+     "desc": "SIRI to GTFS-RT converter"
+    },
+    {
+     "slug": "benyaming/israel-public-transport-api",
+     "estrellas": 9,
+     "lic_api": null,
+     "pushed_at": "2026-12-22",
+     "desc": "High-level api wrapper for Israel public transport information (SIRI)"
+    },
+    {
+     "slug": "napcore-tools/web-awesome_napcore_tools",
+     "estrellas": 8,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-12",
+     "desc": "A public catalogue of mobility data tools for European transport systems"
+    },
+    {
+     "slug": "availabs/MTA_Subway_SIRI_Server",
+     "estrellas": 4,
+     "lic_api": null,
+     "pushed_at": "2016-07-26",
+     "desc": "Realtime GTFS-R to SIRI data conversion service"
+    },
+    {
+     "slug": "cefriel/convergo",
+     "estrellas": 3,
+     "lic_api": "EUPL-1.2",
+     "pushed_at": "2025-10-23",
+     "desc": "Chimera Converter from GTFS/GTFS(-RT) to the Italian Profiles of NeTEx and SIRI"
+    },
+    {
+     "slug": "catenarytransit/siri-gtfs_rt",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2024-08-06",
+     "desc": "Repository for converting siri to gtfs_rt, developed specifically for UTA (second try)"
+    }
+   ]
+  },
+  "DATEX II": {
+   "norma_global": "GTFS",
+   "consultas": [
+    "datex2 gtfs",
+    "datex ii convert",
+    "datex2 geojson"
+   ],
+   "candidatos_examinados": 8,
+   "candidatos": [
+    {
+     "slug": "JannikHerter/openwebmap",
+     "estrellas": 11,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Open-source alternative to Google Maps for the web and Android. Find places and plan routes across Europe with OpenStreetMap and live traffic from roa"
+    },
+    {
+     "slug": "napcore-tools/web-awesome_napcore_tools",
+     "estrellas": 8,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-12",
+     "desc": "A public catalogue of mobility data tools for European transport systems"
+    },
+    {
+     "slug": "GeiserX/radares-anunciados-ha",
+     "estrellas": 5,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-25",
+     "desc": "Speed radars announced in Spain (police weekly lists, DGT, OpenStreetMap) as an open feed, synced to Home Assistant zones for companion-app alerts."
+    },
+    {
+     "slug": "esri-es/datex2-geojson-converter",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2018-10-25",
+     "desc": "Proof of concepts to convert Datex2 XML from DGT to GeoJSON"
+    },
+    {
+     "slug": "e-clearing-net/OCHP-DATEX2-Converter",
+     "estrellas": 1,
+     "lic_api": "MIT",
+     "pushed_at": "2023-09-08",
+     "desc": "Converter for OCHP 1.4 location data to DATEX II v3"
+    },
+    {
+     "slug": "hubject/oicp-datex-II-converter",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2022-10-06",
+     "desc": ""
+    },
+    {
+     "slug": "harshal0001/datex2-road-weather-adapter",
+     "estrellas": 1,
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-15",
+     "desc": "Converts Bavaria's road-weather data (SWS road stations, DWD, LoRaWAN, OpenWeatherMap) into XSD-validated European DATEX II v3, fusing sources per fie"
+    },
+    {
+     "slug": "Graphmasters/datex2-rtti-profiles",
+     "estrellas": 0,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "DATEX II v3.7 profile for roadworks, closures and alternative routes, and a Go module that converts DATEX II v2 into it."
+    }
+   ]
+  },
+  "SSIM": {
+   "norma_global": "NDC",
+   "consultas": [
+    "ssim parser",
+    "ssim schedule iata",
+    "ssim converter"
+   ],
+   "candidatos_examinados": 26,
+   "candidatos": [
+    {
+     "slug": "sthonnard/ssimparser",
+     "estrellas": 13,
+     "lic_api": "MIT",
+     "pushed_at": "2026-02-01",
+     "desc": "Parse IATA SSIM Schedules (Chapter 7) into a Data Frame"
+    },
+    {
+     "slug": "Avionworx/Gna.Iata",
+     "estrellas": 6,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-18",
+     "desc": "Read, validate, parse, and generate IATA SSIM (Iata manual chapter 7) and Airport Coordination Slot (Iata manual chapter 6) messages with ease. A stre"
+    },
+    {
+     "slug": "potrebenko/ssim",
+     "estrellas": 4,
+     "lic_api": null,
+     "pushed_at": "2026-10-31",
+     "desc": "High-performance SSIM converter to JSON format"
+    },
+    {
+     "slug": "wcagreen/rusty-ssim",
+     "estrellas": 3,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-28",
+     "desc": "Fast IATA SSIM parser — Rust‑based CLI and Python bindings to parse SSIM files into Polars DataFrames efficiently."
+    },
+    {
+     "slug": "ezzaze/ssim-parser",
+     "estrellas": 3,
+     "lic_api": "MIT",
+     "pushed_at": "2026-04-04",
+     "desc": "A simple PHP package to parse Standard Schedules Information (SSIM) to extract airline companies flight schedule"
+    },
+    {
+     "slug": "skhrvg/iata-ssim",
+     "estrellas": 3,
+     "lic_api": "MIT",
+     "pushed_at": "2026-05-14",
+     "desc": "TypeScript parsers for the IATA Standard Schedules Information Manual (SSIM) data formats."
+    },
+    {
+     "slug": "kolesnikovde/ssim",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2015-09-29",
+     "desc": "SSIM parser for Ruby."
+    },
+    {
+     "slug": "damadov/iata-ssim-solidity-library",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2022-08-28",
+     "desc": "Open source project to convert IATA SSIM schemes to blockchain solidity contracts  reference: IATA Standard Schedules Information Manual (Issued March"
+    },
+    {
+     "slug": "LoveMIssY/Low-Light-Video-Deniose-Tools",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2020-04-21",
+     "desc": "some tools for low light video denoise,include fastguided,psnr and ssim, yuv format video parser etc."
+    },
+    {
+     "slug": "mfeld1979/sensorium",
+     "estrellas": 1,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-06-02",
+     "desc": "Universal local document parser: any format to one IR to markdown, entities, catalog, knowledge-graph, RAG. Self-verifying via SSIM render-diff. MIT ("
+    },
+    {
+     "slug": "taoqeersarwerco-arch/Squeeze",
+     "estrellas": 1,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-14",
+     "desc": "⚡ Private, zero-upload in-browser image converter & compressor. Next.js 16, React 19, Web Workers, SSIM quality protection, 65 static routes."
+    },
+    {
+     "slug": "ramonvanschaik/ssim",
+     "estrellas": 0,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2017-05-23",
+     "desc": "IATA Standard Schedules Information Manual file format parser"
+    }
+   ]
+  },
+  "EDIFACT/PADIS": {
+   "norma_global": "NDC",
+   "consultas": [
+    "padis edifact ndc",
+    "edifact ndc",
+    "iata edifact parser"
+   ],
+   "candidatos_examinados": 1,
+   "candidatos": [
+    {
+     "slug": "mbarrera00/RosettaAir",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2026-05-26",
+     "desc": "A small React and Vite single page web application that demonstrates translating a legacy airline EDIFACT shopping request into a modern IATA NDC 21.3"
+    }
+   ]
+  },
+  "XXTEX": {
+   "norma_global": "GTFS",
+   "consultas": [
+    "xxtex gtfs",
+    "xxtex convert"
+   ],
+   "candidatos_examinados": 0,
+   "candidatos": []
+  }
+ },
+ "controles": {
+  "negativo_XXTEX": 0,
+  "positivo_TransXChange": 14,
+  "estado": "PASA"
+ }
+}

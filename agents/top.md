@@ -7984,3 +7984,55 @@ sobre **85 de los 104 slugs que este corpus publica como `GPL-*`** (2 ramas × 7
 🔑 **`marcplouhinec/opentravelmate` era un caso único, no una clase.** El control positivo del
 operador reprodujo su disyunción byte a byte (`COPYING` 35 147 B GPL-3.0 + `COPYING.LESSER` 7651 B
 LGPL-3.0) **antes** de leer los 104, así que el cero no es del lector. ⇒ `Patrón 196`.
+
+## Pasada 115 (2026-12-29) — la capa GTFS de agente, y el único token que gana su propia homonimia
+
+> **Serie de ruido #55.** Filas verificadas: existencia por `git ls-remote` (**nunca** por
+> `https://github.com/<slug>`, que en este entorno da **403 uniforme** — `114-D5`), estrellas y
+> `pushed_at` por `search/repositories`, y **licencia LEÍDA DEL FICHERO**, con la ruta y los bytes a
+> la vista. **Cero filas de ejemplo.** De las 252 fichas sondeadas, **85 son ADYACENTES y ninguna se
+> publica aquí**: padding con licencia verificada sigue siendo padding.
+
+**`GTFS` es la única aguja de las 50 que esta KB ha sondeado que gana su homonimia por volumen**:
+`total_count` 7864 —la más alta de las diez de esta pasada— y aun así **22 de 30** fichas son de
+tránsito, contra la familia genómica `GTF`/`GFF` (`AGAT` 586★, `Liftoff` 566★, `gffread` 509★,
+`gffutils` 322★, `genozip` 192★) que comparte las tres letras.
+
+| Agente / herramienta | Repo | Licencia (**leída**) | Ruta · bytes | ★ | Push | Qué hace |
+|---|---|---|---|---|---|---|
+| `gtfs-to-html` | [BlinkTagInc/gtfs-to-html](https://github.com/BlinkTagInc/gtfs-to-html) | **MIT** | `main/LICENSE.md` · 1101 B | 231 | 2026-12-29 | Horarios legibles en HTML/PDF desde GTFS. **La pieza de salida para un agente que explica un itinerario** |
+| `peartree` | [kuanb/peartree](https://github.com/kuanb/peartree) | **MIT** | `master/LICENSE` · 1067 B | 207 | 2026-12-28 | Convierte GTFS en grafo dirigido (NetworkX). Base de análisis de accesibilidad |
+| `partridge` | [remix/partridge](https://github.com/remix/partridge) | **MIT** | `master/LICENSE` · 1065 B | 186 | 2023-12-03 | Lector GTFS rápido y tolerante sobre pandas. **Sin push desde 2023-12: 36 meses** |
+| `gtfsdb` | [OpenTransitTools/gtfsdb](https://github.com/OpenTransitTools/gtfsdb) | **MPL-2.0** | `main/LICENSE.txt` · 16 726 B | 180 | 2026-09-10 | ORM de GTFS sobre SQLAlchemy. MPL-2.0 es copyleft **de fichero**, no de proyecto |
+| `itxpt_avms_server` | [atoropov/itxpt_avms_server](https://github.com/atoropov/itxpt_avms_server) | **Apache-2.0** | `main/LICENSE` · 11 357 B | 1 | 2021-07-02 | Servidor AVMS (monitorización de vehículo) conforme a ITxPT |
+| `xstatusParsing` | [LassiHeikkila/xstatusParsing](https://github.com/LassiHeikkila/xstatusParsing) | **MIT** | `main/LICENSE` · 1071 B | 0 | 2021-04-20 | Parser de `ModuleInventory xstatus` de ITxPT en JS |
+| ITxPT de Keolis Orléans | [keolis-metropole-orleans/ITxPT](https://github.com/keolis-metropole-orleans/ITxPT) | **MIT** | `main/LICENSE.md` · 1080 B | 2 | 2021-08-26 | **Implantación de un OPERADOR real** (Keolis), no de un proveedor |
+| Tests de servicios ITxPT | [LMontalbano/Tests_Services_ITxPT](https://github.com/LMontalbano/Tests_Services_ITxPT) | **MIT** | `main/LICENSE.md` · 1080 B | 1 | 2021-08-20 | Banco de pruebas de los servicios ITxPT |
+| Esquemas TAF/TAP TSI (ERA) | [Matdata-eu/slides-telematics-xsd-source-issues](https://github.com/Matdata-eu/slides-telematics-xsd-source-issues) | **MIT** 🔴 *(la API dice `NOASSERTION`)* | `main/LICENSE` · 1878 B | 0 | 2026-11-09 | Los problemas de los esquemas XSD de telemática ferroviaria de la UE, documentados |
+
+📌 **`ITxPT` es el caso opuesto a `HTNG` de la 114 y conviene leerlos juntos: las dos son siglas
+auténticas de una asociación del vertical con cuenta propia en GitHub; `HTNG` devuelve 4 positivos de
+30 e `ITxPT` devuelve 9 de 10.** 🔑 **Lo que las separa no es la autenticidad ni la cuenta: es que
+`ITxPT` tiene un `total_count` de 10 — el estrato entero cabe en una sonda— mientras `HTNG` compite
+con `htng` en otros usos. La regla de la nominación 1 no distingue estos dos casos, y por eso empata
+con «di siempre que no».**
+
+### Lo que esta pasada midió sobre sus propias filas
+
+| Medida | Valor |
+|---|---|
+| Fichas sondeadas (10 agujas) | **252** |
+| Positivos de dominio | **36** |
+| Adyacentes (NO publicados) | **85** |
+| Sin evidencia (NO contados) | **6** |
+| Slugs nuevos (no entre los 1942 del corpus) | **22** |
+| **Con concesión LEÍDA del fichero** | **9** |
+| Con fichero que NO resuelve a familia | 2 (`ipea/r5r`, `mapnificent/mapnificent`) |
+| 🔴 **SIN ningún fichero en 52 rutas** | **11 de 22 (50,0 %)** |
+| Cota sellada de `115-P1c` (obligación 142) | ≥ 45 ⇒ **REFUTADA** |
+
+🔴 **De los 11 sin concesión, tres son de `ACIWorld`** (la cuenta oficial del Airports Council
+International: `ACRIS`, `ACRIS_Seamless_Travel`) **y uno es `ITxPT/S03`, la cuenta oficial de la
+asociación ITxPT.** ⇒ `Patrón 173`, **séptima pasada**: el organismo de norma del vertical publica y
+no concede. **Ahora van tres organismos que conceden (UIC/OSDM, IATA-Cargo/ONE-Record, MobilityData)
+contra cuatro que no (HTNG, VDV, ACI, ITxPT).**

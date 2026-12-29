@@ -1,0 +1,183 @@
+{
+ "115-P1c": {
+  "nuevos": 22,
+  "con_concesion_leida": 9,
+  "sin_fichero": [
+   "A-Fromell-Private/itxpt-free",
+   "ACIWorld/ACRIS",
+   "ACIWorld/ACRIS_Seamless_Travel",
+   "Bradley-Akers-vontas/ITxPT",
+   "Esri/public-transit-tools",
+   "ITxPT/S03",
+   "NiklasBroden/itxpt-docs-comments",
+   "RuterNo/ota-schemas",
+   "UDST/urbanaccess",
+   "econaxis/time2reach",
+   "smart-data-models/dataModel.ACRIS"
+  ],
+  "sin_resolver": [
+   "ipea/r5r",
+   "mapnificent/mapnificent"
+  ],
+  "cota": ">= 45",
+  "veredicto": "REFUTADA",
+  "slugs": [
+   "BlinkTagInc/gtfs-to-html",
+   "LMontalbano/Tests_Services_ITxPT",
+   "LassiHeikkila/xstatusParsing",
+   "Matdata-eu/slides-telematics-xsd-source-issues",
+   "OpenTransitTools/gtfsdb",
+   "atoropov/itxpt_avms_server",
+   "keolis-metropole-orleans/ITxPT",
+   "kuanb/peartree",
+   "remix/partridge"
+  ]
+ },
+ "115-P2": {
+  "por_norma": {
+   "NeTEx": {
+    "norma_global": "GTFS",
+    "candidatos_examinados": 20,
+    "puentes_con_concesion_LEIDA": [
+     [
+      "entur/netex-gtfs-converter-java",
+      "EUPL",
+      "main/LICENSE.txt",
+      13649
+     ]
+    ],
+    "tiene_puente": true
+   },
+   "TransXChange": {
+    "norma_global": "GTFS",
+    "candidatos_examinados": 14,
+    "puentes_con_concesion_LEIDA": [
+     [
+      "itsleeds/UK2GTFS",
+      "GPL-3.0",
+      "master/LICENSE",
+      35147
+     ],
+     [
+      "HTenkanen/transx2gtfs",
+      "MIT",
+      "master/LICENSE",
+      1074
+     ],
+     [
+      "Transporter-Project/transxchange-to-gtfs",
+      "MIT",
+      "master/LICENSE.md",
+      1104
+     ]
+    ],
+    "tiene_puente": true
+   },
+   "VDV": {
+    "norma_global": "GTFS-RT",
+    "candidatos_examinados": 6,
+    "puentes_con_concesion_LEIDA": [
+     [
+      "OpenDataVBB/gtfs-rt-feed",
+      "ISC",
+      "main/license.md",
+      727
+     ],
+     [
+      "sebastianknopf/vdv736gtfsrt",
+      "Apache-2.0",
+      "main/LICENSE.md",
+      11345
+     ]
+    ],
+    "tiene_puente": true
+   },
+   "SIRI": {
+    "norma_global": "GTFS-RT",
+    "candidatos_examinados": 21,
+    "puentes_con_concesion_LEIDA": [
+     [
+      "entur/kishar",
+      "EUPL",
+      "master/LICENSE.txt",
+      13649
+     ],
+     [
+      "OneBusAway/onebusaway-gtfs-realtime-from-siri-cli",
+      "Apache-2.0",
+      "master/LICENSE.txt",
+      547
+     ]
+    ],
+    "tiene_puente": true
+   },
+   "TRIAS/OJP": {
+    "norma_global": "GTFS",
+    "candidatos_examinados": 8,
+    "puentes_con_concesion_LEIDA": [],
+    "tiene_puente": false
+   },
+   "DATEX II": {
+    "norma_global": "GTFS",
+    "candidatos_examinados": 8,
+    "puentes_con_concesion_LEIDA": [],
+    "tiene_puente": false
+   },
+   "SSIM": {
+    "norma_global": "NDC",
+    "candidatos_examinados": 26,
+    "puentes_con_concesion_LEIDA": [],
+    "tiene_puente": false
+   },
+   "EDIFACT/PADIS": {
+    "norma_global": "NDC",
+    "candidatos_examinados": 1,
+    "puentes_con_concesion_LEIDA": [],
+    "tiene_puente": false
+   }
+  },
+  "con_puente": [
+   "NeTEx",
+   "TransXChange",
+   "VDV",
+   "SIRI"
+  ],
+  "huecos": [
+   "TRIAS/OJP",
+   "DATEX II",
+   "SSIM",
+   "EDIFACT/PADIS"
+  ],
+  "115-P2a": {
+   "cota": ">= 5 de 8",
+   "medido": "4 de 8",
+   "veredicto": "REFUTADA"
+  },
+  "115-P2b": {
+   "cota": ">= 1 hueco nombrado",
+   "medido": "4",
+   "veredicto": "ACIERTO"
+  }
+ },
+ "115-P3a": {
+  "muestra": 150,
+  "con_fichero_leido": 107,
+  "denominador_no_resuelve": 5,
+  "remiten": 0,
+  "slugs_que_remiten": [],
+  "cota": ">= 10 % de >= 30",
+  "veredicto": "NO MEDIBLE"
+ },
+ "115-P3b": {
+  "multi_ruta": 102,
+  "multi_fichero": 2,
+  "multi_fichero_slugs": [
+   "kiliankoe/publictransport",
+   "wearekesk/identity-crates"
+  ],
+  "con_nombre_no_comercial": [],
+  "cota": ">= 1",
+  "veredicto": "REFUTADA",
+  "115-D3": "main/X y master/X son EL MISMO FICHERO: deduplicar por NOMBRE, no por ruta"
+ }
+}

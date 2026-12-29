@@ -1,0 +1,142 @@
+{
+ "agujas": [
+  "GTFS",
+  "AIXM",
+  "FIXM",
+  "OCPI",
+  "ITxPT",
+  "SIRI",
+  "ACRIS",
+  "ARINC",
+  "OAG",
+  "TAP TSI"
+ ],
+ "regla_a_priori": {
+  "GTFS": true,
+  "AIXM": true,
+  "FIXM": true,
+  "OCPI": true,
+  "ITxPT": true,
+  "SIRI": false,
+  "ACRIS": false,
+  "ARINC": false,
+  "OAG": false,
+  "TAP TSI": false
+ },
+ "disjuncion": {
+  "cardinal_interseccion": 0,
+  "agujas_pasadas": 47,
+  "lectura_por_fichero": {
+   "compose/pasada111_agujas14_crudo.json": {
+    "clave": "agujas",
+    "cardinal": 14
+   },
+   "compose/pasada112_agujas8_crudo.json": {
+    "clave": "por_termino",
+    "cardinal": 11
+   },
+   "compose/pasada113_agujas12_crudo.json": {
+    "clave": "por_termino",
+    "cardinal": 12
+   },
+   "compose/pasada114_agujas10_crudo.json": {
+    "clave": "por_termino",
+    "cardinal": 10
+   }
+  }
+ },
+ "control_positivo_114": {
+  "captan": [
+   "HAFAS",
+   "VDV"
+  ],
+  "estado": "PASA"
+ },
+ "control_negativo_114": {
+  "aciertos_regla": 4,
+  "mal_clasificadas": [
+   "ONE Record(regla=SI,real=no)",
+   "DATEX(regla=SI,real=no)",
+   "HAFAS(regla=no,real=CAPTA)",
+   "TOMP(regla=SI,real=no)",
+   "HTNG(regla=SI,real=no)",
+   "MDS(regla=SI,real=no)"
+  ],
+  "mayoritaria": 8,
+  "estado": "PASA"
+ },
+ "verificacion_cuentas": {
+  "GTFS": {
+   "cuenta_a_priori": "MobilityData",
+   "repos": 44,
+   "existe": true,
+   "coincide": true,
+   "error": null
+  },
+  "AIXM": {
+   "cuenta_a_priori": "aixm",
+   "repos": 21,
+   "existe": true,
+   "coincide": true,
+   "error": null
+  },
+  "FIXM": {
+   "cuenta_a_priori": "FIXM",
+   "repos": null,
+   "existe": false,
+   "coincide": false,
+   "error": "gh: Validation Failed (HTTP 422)\n"
+  },
+  "OCPI": {
+   "cuenta_a_priori": "ocpi",
+   "repos": 6,
+   "existe": true,
+   "coincide": true,
+   "error": null
+  },
+  "ITxPT": {
+   "cuenta_a_priori": "ITxPT",
+   "repos": 4,
+   "existe": true,
+   "coincide": true,
+   "error": null
+  },
+  "SIRI": {
+   "cuenta_a_priori": null,
+   "repos": null,
+   "existe": false,
+   "coincide": true
+  },
+  "ACRIS": {
+   "cuenta_a_priori": null,
+   "repos": null,
+   "existe": false,
+   "coincide": true
+  },
+  "ARINC": {
+   "cuenta_a_priori": null,
+   "repos": null,
+   "existe": false,
+   "coincide": true
+  },
+  "OAG": {
+   "cuenta_a_priori": null,
+   "repos": null,
+   "existe": false,
+   "coincide": true
+  },
+  "TAP TSI": {
+   "cuenta_a_priori": null,
+   "repos": null,
+   "existe": false,
+   "coincide": true
+  }
+ },
+ "cuentas_que_contradicen_el_a_priori": [
+  "FIXM"
+ ],
+ "control_negativo_verificador": {
+  "cuenta_fabricada_repos": null,
+  "estado": "PASA"
+ }
+}

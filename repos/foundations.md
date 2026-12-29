@@ -8269,3 +8269,47 @@ descubrimiento»* a partir de **4 agujas**, con un recall de **0 de 25**. Medido
 homónimas** (`NDC`, `VDS`, `SSIM`, `SSM`), y la conclusión que se publicó como propiedad del CANAL
 es propiedad del TOKEN. ⇒ `Patrón 192`, y es una **refutación de la nominación 2 de la 113 en la
 dirección contraria a la sellada.**
+
+## Pasada 115 (2026-12-29) — el puente de norma: las piezas que traducen la norma nacional a la global
+
+> **Serie de ruido #55.** Todas las filas con **existencia por `git ls-remote`** y **licencia LEÍDA
+> DEL FICHERO** (ruta y bytes a la vista). El censo fijó el padrón de ocho normas **en el sobre,
+> antes de medir**, y publica el **cardinal de candidatos examinados** por norma: un «0 puentes» con
+> 0 candidatos no es un cero (`Patrón 193`).
+
+**Esta es la capa que la `Receta P114-1` daba por supuesta.** La 114 estableció que el operador
+europeo ya expone API normalizada; esta pasada mide **qué lo traduce a la norma con la que se
+trabaja**, y el resultado parte el vertical en dos planos.
+
+### Puentes que existen, con concesión leída (4 normas de 8)
+
+| Repo | Licencia (leída) | Ruta · bytes | ★ | Push | Puente | ¿Base para AI? |
+|---|---|---|---|---|---|---|
+| [itsleeds/UK2GTFS](https://github.com/itsleeds/UK2GTFS) | 🔴 **GPL-3.0** | `master/LICENSE` · 35 147 B | 61 | 2026-12-29 | TransXChange + ATOC CIF → GTFS | sí, **pero copyleft fuerte** |
+| [HTenkanen/transx2gtfs](https://github.com/HTenkanen/transx2gtfs) | ✅ **MIT** | `master/LICENSE` · 1074 B | 13 | 2026-08-27 | TransXChange → GTFS (Python) | **sí, sin condiciones** |
+| [Transporter-Project/transxchange-to-gtfs](https://github.com/Transporter-Project/transxchange-to-gtfs) | ✅ **MIT** | `master/LICENSE.md` · 1104 B | 3 | 2015-02-15 | TransXChange XML → GTFS CSV | sí; **sin push desde 2015 (131 meses)** |
+| [entur/netex-gtfs-converter-java](https://github.com/entur/netex-gtfs-converter-java) | 🔴 **EUPL** | `main/LICENSE.txt` · 13 649 B | 13 | 2026-12-28 | NeTEx → GTFS | sí, **pero EUPL-1.2** |
+| [OpenDataVBB/gtfs-rt-feed](https://github.com/OpenDataVBB/gtfs-rt-feed) | ✅ **ISC** | `main/license.md` · 727 B | 6 | 2026-12-04 | VDV-454 ↔ GTFS Schedule → GTFS-RT | **sí, sin condiciones** |
+| [sebastianknopf/vdv736gtfsrt](https://github.com/sebastianknopf/vdv736gtfsrt) | ✅ **Apache-2.0** | `main/LICENSE.md` · 11 345 B | 3 | 2026-07-18 | VDV-736 (aviso) → GTFS-RT | **sí, con patente** |
+| [entur/kishar](https://github.com/entur/kishar) | 🔴 **EUPL** | `master/LICENSE.txt` · 13 649 B | 12 | 2026-12-28 | SIRI → GTFS-RT | sí, **pero EUPL-1.2** |
+| [OneBusAway/onebusaway-gtfs-realtime-from-siri-cli](https://github.com/OneBusAway/onebusaway-gtfs-realtime-from-siri-cli) | ✅ **Apache-2.0** 🔴 *(API: `NOASSERTION`)* | `master/LICENSE.txt` · 547 B | 13 | 2022-04-11 | SIRI → GTFS-RT (CLI) | **sí**; 56 meses sin push |
+
+### 🔴 Huecos medidos, con el cardinal de candidatos examinados al lado
+
+| Norma | → global | Candidatos examinados | Consulta de cierre | `total_count` |
+|---|---|---|---|---|
+| **SSIM** | NDC | **26** | `ssim ndc` | **0** |
+| **EDIFACT/PADIS** | NDC | **1** | `padis ndc converter` | **0** |
+| **TRIAS/OJP** | GTFS | **8** | `trias gtfs converter` · `ojp gtfs converter` | **0** y **0** |
+| **DATEX II** | GTFS | **8** | — *(plano VIAL, no de tránsito: hueco por construcción)* | — |
+
+🔑 **El puente existe donde la norma global es GTFS y NO EXISTE donde la norma global es NDC.** El
+horario aéreo se sabe **leer** —cinco parsers MIT de SSIM: `sthonnard/ssimparser` (13★),
+`Avionworx/Gna.Iata` (6★), `wcagreen/rusty-ssim` (3★), `skhrvg/iata-ssim` (3★), `ezzaze/ssim-parser`
+(3★)— **y no se sabe publicar en la norma de distribución.** ⇒ `Patrón 199`.
+
+🔴 **Y el aviso que cambia una propuesta: NeTEx no tiene salida permisiva.** Los dos conversores
+`entur` son EUPL-1.2 y **el único permisivo, `theoremus-urban-solutions/netex-gtfs-converter` (la API
+dice MIT), no publica fichero de concesión en 52 rutas**; igual `entur/damu`. ⇒ `Patrón 202`.
+**NeTEx es la norma que la UE empuja en los NAP: el puente más exigido es el único cuyo suelo es
+copyleft.**

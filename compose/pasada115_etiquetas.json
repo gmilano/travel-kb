@@ -1,0 +1,169 @@
+{
+ "regla_de_etiquetado": "REGLA DE ETIQUETADO, HEREDADA de la 113/114 sin cambiar una palabra:\n - POSITIVO de dominio = el repositorio trata un artefacto, norma o proceso de VIAJE o de\n   TRANSPORTE DE PASAJEROS (documento de viaje, tarjeta de embarque, reserva, itinerario,\n   alojamiento, horario, tarifa, distribucion).\n - ADYACENTE = infraestructura que la capa base usa pero que no es de viaje (geo, pago, cripto,\n   EDI generico de logistica o sanidad). Se cuenta aparte y NO suma como positivo.\n - DIFICIL = negativo que comparte el token con el dominio (homonimia), no basura trivial.\n - SIN EVIDENCIA = nombre compatible con el dominio pero SIN descripcion y con 0-1 estrellas.\n   NO se cuenta como positivo.",
+ "fichas": 252,
+ "positivos": 36,
+ "adyacentes_total": 85,
+ "sin_evidencia_total": 6,
+ "por_aguja": {
+  "GTFS": {
+   "n": 30,
+   "positivos": 22,
+   "precision": 0.7333,
+   "total_count": 7864,
+   "largo": 4,
+   "adyacentes": 0,
+   "sin_evidencia": 0,
+   "CAPTA": true,
+   "slugs_positivos": [
+    "MobilityData/awesome-transit",
+    "MobilityData/gtfs",
+    "public-transport/transitous",
+    "google/transitfeed",
+    "motis-project/motis",
+    "BlinkTagInc/node-gtfs",
+    "hove-io/navitia",
+    "MobilityData/gtfs-realtime-bindings",
+    "MobilityData/gtfs-validator",
+    "conveyal/r5",
+    "mapnificent/mapnificent",
+    "ad-freiburg/pfaedle",
+    "UDST/urbanaccess",
+    "ipea/r5r",
+    "OneBusAway/onebusaway-application-modules",
+    "BlinkTagInc/gtfs-to-html",
+    "kuanb/peartree",
+    "transitland/transitland-atlas",
+    "Esri/public-transit-tools",
+    "econaxis/time2reach",
+    "remix/partridge",
+    "OpenTransitTools/gtfsdb"
+   ]
+  },
+  "AIXM": {
+   "n": 30,
+   "positivos": 0,
+   "precision": 0.0,
+   "total_count": 194,
+   "largo": 4,
+   "adyacentes": 29,
+   "sin_evidencia": 1,
+   "CAPTA": false,
+   "slugs_positivos": [],
+   "llamada_de_regla": "AIXM es INFORMACION AERONAUTICA (espacio aereo, radioayudas, aerodromos), no un artefacto de viaje de pasajeros. La regla HEREDADA clasifica la infraestructura como ADYACENTE y reserva POSITIVO para documento/reserva/itinerario/horario/tarifa/distribucion -- es la MISMA llamada que la 114 hizo con `ONE Record` (carga aerea) y se hace en la MISMA direccion. 🔴 SENSIBILIDAD DECLARADA: contando la infraestructura aeronautica como positivo, AIXM daria 29/30 = 0,967 y CAPTARIA, y `115-P1a` subiria la regla a 9 de 10."
+  },
+  "FIXM": {
+   "n": 30,
+   "positivos": 0,
+   "precision": 0.0,
+   "total_count": 5042,
+   "largo": 4,
+   "adyacentes": 0,
+   "sin_evidencia": 0,
+   "CAPTA": false,
+   "slugs_positivos": []
+  },
+  "OCPI": {
+   "n": 30,
+   "positivos": 0,
+   "precision": 0.0,
+   "total_count": 460,
+   "largo": 4,
+   "adyacentes": 30,
+   "sin_evidencia": 0,
+   "CAPTA": false,
+   "slugs_positivos": [],
+   "llamada_de_regla": "OCPI es itinerancia de RECARGA ELECTRICA. Es el vertical de energia/automocion, que en esta rotacion tiene KB PROPIA (`energy`, `automotive`). ADYACENTE por la regla heredada. 🔴 SENSIBILIDAD: contandolo positivo, OCPI daria 30/30 y CAPTARIA."
+  },
+  "ITxPT": {
+   "n": 10,
+   "positivos": 9,
+   "precision": 0.9,
+   "total_count": 10,
+   "largo": 5,
+   "adyacentes": 0,
+   "sin_evidencia": 1,
+   "CAPTA": true,
+   "slugs_positivos": [
+    "ITxPT/S03",
+    "keolis-metropole-orleans/ITxPT",
+    "LMontalbano/Tests_Services_ITxPT",
+    "RuterNo/ota-schemas",
+    "atoropov/itxpt_avms_server",
+    "Bradley-Akers-vontas/ITxPT",
+    "A-Fromell-Private/itxpt-free",
+    "NiklasBroden/itxpt-docs-comments",
+    "LassiHeikkila/xstatusParsing"
+   ],
+   "llamada_de_regla": "total_count=10, devueltos=10: el estrato ENTERO cabe en la sonda. Precision 9/10 sobre un denominador de 10, declarado."
+  },
+  "SIRI": {
+   "n": 30,
+   "positivos": 1,
+   "precision": 0.0333,
+   "total_count": 25619,
+   "largo": 4,
+   "adyacentes": 0,
+   "sin_evidencia": 0,
+   "CAPTA": false,
+   "slugs_positivos": [
+    "motis-project/motis"
+   ]
+  },
+  "ACRIS": {
+   "n": 30,
+   "positivos": 3,
+   "precision": 0.1,
+   "total_count": 252,
+   "largo": 5,
+   "adyacentes": 0,
+   "sin_evidencia": 0,
+   "CAPTA": false,
+   "slugs_positivos": [
+    "ACIWorld/ACRIS_Seamless_Travel",
+    "ACIWorld/ACRIS",
+    "smart-data-models/dataModel.ACRIS"
+   ]
+  },
+  "ARINC": {
+   "n": 30,
+   "positivos": 0,
+   "precision": 0.0,
+   "total_count": 646,
+   "largo": 5,
+   "adyacentes": 26,
+   "sin_evidencia": 4,
+   "CAPTA": false,
+   "slugs_positivos": [],
+   "llamada_de_regla": "ARINC 429/424/653 es AVIONICA (bus de datos, base de navegacion, particionado RTOS). ADYACENTE por la regla heredada. 🔴 SENSIBILIDAD: contando la avionica como positivo, ARINC daria 26/30 = 0,867 y CAPTARIA -- pero la regla predecia `no` para ARINC, asi que contarlo positivo EMPEORA la regla en vez de mejorarla."
+  },
+  "OAG": {
+   "n": 30,
+   "positivos": 0,
+   "precision": 0.0,
+   "total_count": 1029,
+   "largo": 3,
+   "adyacentes": 0,
+   "sin_evidencia": 0,
+   "CAPTA": false,
+   "slugs_positivos": []
+  },
+  "TAP TSI": {
+   "n": 2,
+   "positivos": 1,
+   "precision": 0.5,
+   "total_count": 2,
+   "largo": 7,
+   "adyacentes": 0,
+   "sin_evidencia": 0,
+   "CAPTA": false,
+   "slugs_positivos": [
+    "Matdata-eu/slides-telematics-xsd-source-issues"
+   ],
+   "llamada_de_regla": "🔴 ESTRATO CASI VACIO: total_count=2, devueltos=2. Una precision sobre 2 NO es una precision sobre 30 (`Patron 193`): se publica con su denominador a la vista y NO se promueve a clase. El unico positivo es la baraja de ERA sobre los esquemas TAF/TAP TSI."
+  }
+ },
+ "captan": [
+  "GTFS",
+  "ITxPT"
+ ]
+}

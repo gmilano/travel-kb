@@ -1,0 +1,52 @@
+{
+ "medido_tras_append_con_marcador": [
+  562,
+  4417,
+  9197,
+  13480,
+  18205
+ ],
+ "re_medido_tras_sustituir": [
+  562,
+  4417,
+  9197,
+  13480,
+  18205
+ ],
+ "coinciden": true,
+ "lineas_antes_de_sustituir": 25052,
+ "lineas_despues": 25052,
+ "puntero_116": [
+  562,
+  4417,
+  9197,
+  13480,
+  18205
+ ],
+ "puntero_que_la_114_publico_para_la_115": [
+  562,
+  4390,
+  9136,
+  13382,
+  18076
+ ],
+ "desfase_del_puntero_heredado": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "racha_honesta_de_desfase_cero": 15,
+ "115-D6": "el primer instrumento de inserción abortó por el NOMBRE del fichero de origen (`market_NA.md` contra `market_North_America.md`) DESPUÉS de insertar tres de los cuatro bloques. 🔑 Lo que lo hizo reparable sin daño fue que los bloques se insertan de ABAJO ARRIBA y cada frontera se RE-MIDE sobre el fichero releído: la posición de los tres ya puestos siguió siendo correcta y la continuación sólo tuvo que contar cuántos había (3) antes de tocar nada.",
+ "arreglo_112-M1": "marcador de una línea -> append -> medir -> sustituir con IGUAL recuento -> volver a medir; aborta si no coinciden",
+ "medido_como": "regex sobre el fichero RELEÍDO (103-D10), nunca sumando líneas",
+ "puntero_heredado_VERIFICADO_contra_HEAD": [
+  562,
+  4390,
+  9136,
+  13382,
+  18076
+ ],
+ "115-D7": "🔴 mi primer cálculo del desfase publicó [0,0,34,71,102] y es FALSO: comparó el puntero heredado contra fronteras MEDIDAS DESPUÉS de que el instrumento ya hubiera insertado tres de sus cuatro bloques regionales. El desfase real es [0,0,0,0,0], verificado contra `git show HEAD:intel/market.md` — es decir, contra el fichero ANTES de tocarlo. 🔑 Familia de 141: una comparación sólo vale si los dos lados se miden sobre el MISMO estado. 📌 Y la dirección importa: el defecto habría ROTO una racha de 14 que estaba intacta, es decir habría acusado a la pasada anterior de un desfase que no cometió."
+}

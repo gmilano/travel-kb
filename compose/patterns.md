@@ -13870,3 +13870,198 @@ sabe que por debajo hay HAFAS ni VDV** — que es exactamente para lo que existe
   electrónico alemán) que esta pasada halló, y **no publica fichero de concesión en 54 rutas**. La
   API dice Apache-2.0; `Patrón 166` dice que eso es aserción de tercero. 📌 **Antes de ponerla en una
   propuesta hay que pedir la concesión por escrito al autor.**
+
+## Patrón 197 — Una cota de VOLUMEN sellada por debajo del máximo ya medido es un acierto COMPRADO
+
+**Medido en `114-P1d` y cobrado en `115-P1c`.** La 114 selló *«≥ 8 filas nuevas»*, midió **37** y su
+propio marcador lo declaró **ACIERTO FLOJO**: la 113 había publicado **44** y la 112, **26**. La cota
+estaba **36 filas por debajo** de la tasa base de la pasada inmediatamente anterior.
+
+⇒ **OBLIGACIÓN 142: una cota de volumen se sella POR ENCIMA del máximo volumen ya medido, o se declara
+NO PUNTUABLE.** El margen de una cota de volumen es `cota − max(volúmenes ya medidos)`.
+
+🔑 **El corolario es el que vale: la obligación 136 («toda cota con su tasa base») se venía cumpliendo
+para las cotas de EXACTITUD y saltándose para las de VOLUMEN, porque un volumen parece no tener clase
+mayoritaria contra la que competir. La tiene, y es «lo mismo que la vez pasada».**
+
+📌 **La 115 selló `≥ 45` (máximo medido 44, margen +1) y midió 9 ⇒ REFUTADA. Con la cota de la 114 los
+mismos 9 habrían sido otro «acierto».** La obligación se cobró a sí misma en su estreno, que es la
+única prueba de que no es decorativa.
+
+## Patrón 198 — Tres teorías distintas del mismo fenómeno pueden acertar EXACTAMENTE lo mismo y equivocarse en sitios distintos
+
+**Medido en `115-P1a/b` sobre 10 agujas nuevas y 252 fichas.** Tres clasificadores con tres
+mecanismos incompatibles —**rareza** (`total_count ≤ 100`), **pertenencia institucional** (la
+organización del vertical tiene cuenta propia) y **no predecir nada** (clase mayoritaria «ninguna
+capta»)— sacan **8 de 10 los tres**. `largo ≥ 5` saca 6.
+
+**Y discrepan:** la regla contra `total_count` en **4 agujas** (`GTFS`, `AIXM`, `OCPI`, `TAP TSI`); la
+regla contra la mayoritaria en **4** (`GTFS`, `AIXM`, `OCPI`, `ITxPT`).
+
+🔑 **Sin la lista de discrepancias que obliga la 141, tres ochos se leen como consenso y se publicaría
+«los tres criterios coinciden». No coinciden: aciertan por razones distintas.** Es `113-D1` y
+`114-P1b` en su tercera encarnación, ahora con tres operadores.
+
+📌 **Consecuencia práctica, y es la que cuesta aceptar: tras tres predictores consecutivos que no
+baten a «di siempre que no», la conclusión por defecto de esta KB debe ser que el descubrimiento por
+token NO tiene atajo, y que la sonda se decide mirando fichas y no calculando una métrica del token.**
+
+## Patrón 199 — El puente entre norma nacional y norma global existe donde la global es GTFS y NO existe donde la global es NDC
+
+**Censo de `115-P2`, padrón de 8 normas cerrado antes de medir, con el cardinal de candidatos
+examinados impreso por norma.**
+
+| Plano | Norma global | Normas nacionales con puente |
+|---|---|---|
+| Transporte terrestre | **GTFS / GTFS-RT** | **4 de 5** (NeTEx, TransXChange, VDV, SIRI; falta TRIAS/OJP) |
+| Aéreo | **NDC** | **0 de 2** (SSIM, EDIFACT/PADIS) |
+| Vial | *(ninguna: plano distinto)* | DATEX II — **hueco por construcción** |
+
+**Las consultas de cierre lo MIDEN en vez de suponerlo:** `ssim ndc`, `padis ndc converter`,
+`trias gtfs converter` y `ojp gtfs converter` devuelven **`total_count` 0 las cuatro**.
+
+🔑 **`SSIM` tiene 26 candidatos examinados y cinco parsers MIT en producción
+(`sthonnard/ssimparser`, `Avionworx/Gna.Iata`, `wcagreen/rusty-ssim`, `skhrvg/iata-ssim`,
+`ezzaze/ssim-parser`): el horario aéreo se sabe LEER y no se sabe PUBLICAR en la norma de
+distribución.** La migración EDIFACT→NDC tiene **un** candidato en todo GitHub y sin concesión.
+
+📌 **Y la mitad que evita trabajo inútil: `DATEX II`→GTFS no es un hueco que cerrar.** DATEX II es el
+plano VIAL y GTFS el de TRÁNSITO; lo que existe es DATEX II→GeoJSON y DATEX II→DATEX II. **Hay que
+dejar de contarlo como puente ausente.**
+
+## Patrón 200 — El cubo `DESCONOCIDA` es «no hay fichero», no «el fichero no resuelve», y la diferencia es de 9×
+
+**Medido sobre 150 slugs del corpus (semilla fija 115), 26 nombres × 2 ramas = 52 rutas por slug:**
+
+| Clase | Slugs | % |
+|---|---|---|
+| Fichero que **resuelve** a familia | 102 | 68,0 % |
+| 🔴 **SIN ningún fichero en 52 rutas** | **43** | **28,7 %** |
+| Fichero que existe y **NO resuelve** | 5 | 3,3 % |
+| De ésos, los que **REMITEN** a otro proyecto (`Patrón 195`) | **0** | 0,0 % |
+
+⇒ **`115-P3a` NO MEDIBLE**: la cota pedía una muestra de ≥ 30 en una clase cuyo denominador real es
+**5**. **No se re-escribió la cota para que cupiera.**
+
+🔑 **La clase de la nominación 3 existe pero es diminuta; la que tiene al lado en el mismo cubo es
+nueve veces mayor.** Para un estudio el problema no es desambiguar remisiones: es que **más de uno de
+cada cuatro repositorios de este corpus no publica concesión en ninguna parte.**
+
+📌 **Corroborado por una vía independiente en la misma pasada: 11 de los 22 slugs NUEVOS de la sonda
+(50,0 %) tampoco tienen fichero.** **Y el método general: antes de investigar una clase, mídase el
+tamaño del cubo entero — una clase puede ser real y aun así no ser el problema.**
+
+## Patrón 201 — `main/X` y `master/X` son EL MISMO FICHERO: contar RUTAS en vez de NOMBRES infló un denominador 51 veces
+
+**`115-D3`.** Un barrido de concesión que prueba dos ramas devuelve dos rutas por fichero existente.
+Sobre 223 slugs: **102 con más de una RUTA** y **2 con más de un FICHERO**. Las otras **100** son el
+mismo fichero servido en `main` y en `master`.
+
+🔴 **Y el mismo defecto está en el artefacto de la 114: 65 slugs «con más de un fichero», de los
+cuales sólo 6 tienen nombres distintos — un factor de 11.** 📌 **La nominación 4 de la 114 se escribió
+sobre un denominador que nunca fue 65.** Es `Patrón 184` sin hallazgo nuevo que lo altere: **el
+denominador estaba mal desde que se escribió.**
+
+🔑 **Familia de la obligación 141: dos lecturas que «coinciden» porque son la misma lectura.** La
+regla operativa es de una línea: **deduplicar por NOMBRE antes de contar, nunca por ruta.**
+
+## Patrón 202 — La única salida PERMISIVA de una norma puede ser precisamente la que no publica concesión
+
+**Medido en el censo de `115-P2`.** De los tres conversores NeTEx→GTFS hallados:
+
+| Repo | Campo `license` de la API | Fichero leído |
+|---|---|---|
+| `entur/netex-gtfs-converter-java` | EUPL-1.2 | ✅ **EUPL**, `main/LICENSE.txt`, 13 649 B |
+| `entur/damu` | EUPL-1.2 | 🔴 **ninguno en 52 rutas** |
+| `theoremus-urban-solutions/netex-gtfs-converter` | **MIT** | 🔴 **ninguno en 52 rutas** |
+
+🔑 **El único permisivo es el único sin fichero.** Para una propuesta esto no es una curiosidad
+jurídica: **NeTEx es la norma que la UE empuja como obligatoria en los puntos de acceso nacionales, y
+hoy su único puente con concesión leída es COPYLEFT.**
+
+📌 **La regla de encargo: para TransXChange, VDV y SIRI el estudio entrega producto propietario encima
+(MIT/ISC/Apache-2.0 verificados byte a byte). Para NeTEx hay tres salidas y las tres cuestan — asumir
+EUPL-1.2, pedir la concesión por escrito a Theoremus, o escribir el conversor.** `Patrón 166`: el
+campo de la API es aserción de tercero y **aquí la aserción es justo la que decidiría el encargo.**
+
+## Receta P115-1 — Entregar tiempo real de transporte europeo sin tocar copyleft, con el puente ya elegido por licencia
+
+**Para qué:** un operador o autoridad europea expone su norma nacional y el cliente quiere un producto
+propietario encima (app, agente, panel). **El trabajo no es el modelo: es el puente, y el puente tiene
+licencia.**
+
+```
+[Norma nacional del operador]
+   VDV-454 (horario+tiempo real)  ──► OpenDataVBB/gtfs-rt-feed        (ISC)          ✅ propietario encima
+   VDV-736 (aviso/incidencia)     ──► sebastianknopf/vdv736gtfsrt     (Apache-2.0)   ✅ propietario encima
+   SIRI                           ──► OneBusAway/...-from-siri-cli    (Apache-2.0)   ✅ propietario encima
+   TransXChange (UK)              ──► HTenkanen/transx2gtfs           (MIT)          ✅ propietario encima
+   NeTEx                          ──► entur/netex-gtfs-converter-java (EUPL-1.2)     🔴 COPYLEFT: decisión previa
+                     ↓  (todo converge en una sola norma)
+            GTFS Schedule + GTFS-RT
+                     ↓
+   [almacén]   OpenTransitTools/gtfsdb (MPL-2.0, copyleft DE FICHERO)
+               o  remix/partridge (MIT) / kuanb/peartree (MIT) en memoria
+                     ↓
+   [ruteo]     motis-project/motis (MIT)  ·  conveyal/r5 (MIT)  ·  hove-io/navitia (AGPL-3.0 🔴)
+                     ↓
+   [salida]    BlinkTagInc/gtfs-to-html (MIT) — el horario que el agente ENSEÑA
+                     ↓
+   [agente]    capa propietaria del estudio
+```
+
+**Cómo se enchufa, y el orden importa:**
+
+1. **Primero se mira la norma de entrada, no el modelo.** Si el operador habla **VDV o SIRI o
+   TransXChange**, el puente es permisivo y el encargo no tiene problema de licencia. **Si habla
+   NeTEx, hay una decisión jurídica ANTES de la primera línea de código** (`Patrón 202`).
+2. **Todo converge en GTFS/GTFS-RT a propósito**: es la única norma global del plano terrestre con
+   puentes reales (`Patrón 199`), y además es el único token del vertical que gana su propia homonimia
+   (`GTFS`: 22 de 30 fichas contra la familia genómica `GTF`/`GFF`).
+3. **El almacén decide el riesgo residual:** `gtfsdb` es **MPL-2.0** —copyleft de FICHERO, no de
+   proyecto: se puede enlazar desde código propietario, pero las modificaciones *a sus ficheros*
+   vuelven—. Si el cliente no quiere ni eso, **`partridge` (MIT) o `peartree` (MIT) en memoria**.
+4. **`navitia` es AGPL-3.0 y se nombra para descartarlo explícitamente** en un entregable propietario:
+   su cláusula de red alcanza al servicio, no sólo al binario.
+5. **La salida al usuario es `gtfs-to-html` (MIT, 231★, push de hoy)**: convierte el GTFS en horario
+   legible, que es lo que un agente necesita **mostrar** cuando explica un itinerario.
+
+🔴 **Lo que esta receta NO resuelve y hay que decir en la propuesta:** si el operador habla
+**TRIAS/OJP**, no hay puente a GTFS (`total_count` **0** en las dos consultas de cierre) y hay que
+escribirlo o quedarse dentro de la familia CEN con `openTdataCH/trias_to_ojp_2.0` (**AGPL-3.0**).
+
+## Receta P115-2 — Leer el horario aéreo hoy, sabiendo que publicar NDC hay que escribirlo
+
+**Para qué:** una aerolínea o consolidador quiere pasar de SSIM/EDIFACT a una oferta moderna. **El
+censo dice que la mitad del camino está hecha y la otra mitad no existe en abierto.**
+
+```
+[IATA SSIM, capítulo 7]  (horario aéreo, ancho fijo)
+         ↓   ✅ EXISTE, y hay cinco opciones con concesión leída
+   sthonnard/ssimparser      (MIT)  — SSIM → data frame (R)
+   Avionworx/Gna.Iata        (MIT)  — leer, validar, parsear y GENERAR SSIM (.NET)
+   wcagreen/rusty-ssim       (MIT)  — CLI en Rust + bindings de Python
+   skhrvg/iata-ssim          (MIT)  — parsers en TypeScript
+   ezzaze/ssim-parser        (MIT)  — paquete PHP
+         ↓
+   [modelo canónico de vuelo del estudio]   ← aquí se para el open source
+         ↓   🔴 NO EXISTE: 26 candidatos examinados, CERO conversores, `ssim ndc` ⇒ total_count 0
+   [emisión NDC / ONE Record]               ← lo escribe el estudio
+         ↓
+   IATA-Cargo/ONE-Record (MIT)  ·  OSDM de la UIC (Apache-2.0)  — las dos normas que SÍ conceden
+```
+
+**Cómo se enchufa:**
+
+1. **Se elige el parser por LENGUAJE DEL CLIENTE, no por estrellas** — los cinco son MIT y ninguno
+   pasa de 13★. `Gna.Iata` es el único que además **genera** SSIM, así que es el que sirve si hay que
+   devolver horario y no sólo leerlo.
+2. **El modelo canónico es trabajo del estudio y es el entregable facturable**, porque es donde se
+   para el abierto.
+3. **La emisión NDC se escribe.** 🔑 **Esto se dice en la propuesta con el número al lado: la
+   migración EDIFACT→NDC lleva una década anunciándose y tiene UN candidato en todo GitHub
+   (`mbarrera00/RosettaAir`, 3★) y SIN concesión.** 📌 **No es un riesgo de proyecto: es la razón por
+   la que hay proyecto.**
+4. **Para carga y para ferrocarril sí hay norma que conceda** —`IATA-Cargo/ONE-Record` (MIT) y
+   **OSDM** de la UIC (Apache-2.0)— y conviene contrastarlas en la propuesta: **el organismo aéreo de
+   pasaje no concede, el de carga sí** (`Patrón 173`, 3 a 4).

@@ -1,0 +1,58 @@
+{
+ "n_agujas": 10,
+ "captan": [
+  "GTFS",
+  "ITxPT"
+ ],
+ "aciertos": {
+  "regla_SELLADA_a_priori": 7,
+  "regla_VERIFICADA_org": 8,
+  "regla_POSTHOC_con_ACIWorld": 7,
+  "largo>=5": 6,
+  "total_count<=100": 8,
+  "clase_mayoritaria_ninguna_capta": 8
+ },
+ "tres_columnas_de_la_regla": {
+  "SELLADA_a_priori": 7,
+  "VERIFICADA_por_consulta_org": 8,
+  "POSTHOC_incluyendo_ACIWorld": 7,
+  "ACIWorld_repos_publicos": 3,
+  "lectura": "la columna que se PUNTUA es la VERIFICADA, porque es la que salio del procedimiento PRE-REGISTRADO (`org:` sobre las cuentas NOMBRADAS en el sobre). La POSTHOC se publica y NO se puntua: `ACIWorld` aparecio en las fichas de ACRIS, es decir en el DATO DE SALIDA, y corregir un clasificador con su propia salida es fuga. 🔴 Y la direccion importa: la correccion post-hoc EMPEORA la regla (8 -> 7), asi que no se esta eligiendo la columna que conviene."
+ },
+ "OBLIGACION_141_discrepancias": {
+  "regla_vs_largo>=5": [
+   "GTFS",
+   "AIXM",
+   "OCPI",
+   "ACRIS",
+   "ARINC",
+   "TAP TSI"
+  ],
+  "regla_vs_total_count<=100": [
+   "GTFS",
+   "AIXM",
+   "OCPI",
+   "TAP TSI"
+  ],
+  "regla_vs_clase_mayoritaria_ninguna_capta": [
+   "GTFS",
+   "AIXM",
+   "OCPI",
+   "ITxPT"
+  ]
+ },
+ "veredictos": {
+  "115-P1a": {
+   "cota": "la regla acierta ESTRICTAMENTE MAS que la clase mayoritaria",
+   "medido": "8 contra 8",
+   "veredicto": "REFUTADA",
+   "nota": "EMPATE a 8: la regla NO bate a «di siempre que no», y los dos coinciden en el TOTAL discrepando en 2 agujas (GTFS, ITxPT... ver lista). 🔑 Tercer predictor consecutivo que no bate a la clase mayoritaria en esta KB."
+  },
+  "115-P1b": {
+   "cota": "la regla acierta ESTRICTAMENTE MAS que `largo>=5` Y que `total_count<=100`",
+   "medido": "regla 8 · largo 6 · tc 8",
+   "veredicto": "REFUTADA",
+   "nota": "bate a `largo>=5` (+2) pero EMPATA con `total_count<=100` a 8, y la cota exigia batir a los DOS"
+  }
+ }
+}

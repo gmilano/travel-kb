@@ -24167,3 +24167,213 @@ organismos que no, y el patrón ya no es universal: es una proporción, y de mom
     **medido en 25 agujas, 46,2 %, y la conclusión de la 113 reinterpretada**) · la 4
     (`COPYING.LESSER` sobre el corpus: **0 de 85, clase de un solo miembro**). **No re-nominar sin un
     fichero y un número de línea.**
+
+## Added 2026-12-29 (pasada 115) — tres teorías distintas de por qué un token pertenece al vertical aciertan lo mismo que «di siempre que no», y el puente de norma existe donde la norma global es GTFS y no existe donde es NDC
+
+**Serie de ruido #55.** Corpus al sellar: **1942 slugs** y **4082 filas** en los ocho ficheros de
+contenido (la 114 selló 1910 y 4027). **Tasa base de «una aguja capta» RE-DERIVADA: 7 de 33 = 21,2 %**
+— la 114 selló 5 de 23 = 21,7 % y **sus propios 2 de 10 la movieron**, que es exactamente lo que la
+obligación 116 existe para que no pase inadvertido.
+
+### 1. 🥇🥇🥇 **Tres clasificadores, tres teorías, 8 de 10 los tres — y discrepan en qué agujas** — 2026-12-29, pasada 115
+
+La 114 cerró `total_count` y empató `largo`. Su nominación 1 propuso la regla que quedaba: **«el token
+es un acrónimo cuyo expansor es una ORGANIZACIÓN del vertical con cuenta propia en GitHub»**. Medida
+sobre **10 agujas nuevas** (intersección con las 47 anteriores: **0**, comprobada en código antes de
+descargar nada) y **252 fichas** etiquetadas una por una:
+
+| Clasificador | Aciertos / 10 | Discrepa con la regla en |
+|---|---|---|
+| la regla, verificada | **8** | — |
+| `total_count ≤ 100` | **8** | 4 agujas (`GTFS`, `AIXM`, `OCPI`, `TAP TSI`) |
+| **«ninguna capta»** | **8** | 4 agujas (`GTFS`, `AIXM`, `OCPI`, `ITxPT`) |
+| `largo ≥ 5` | 6 | 6 agujas |
+
+⇒ **`115-P1a` REFUTADA** (empate 8-8 con la mayoritaria) y **`115-P1b` REFUTADA** (gana a `largo`
+por +2, **empata con `total_count`**).
+
+🔑 **Sin la lista de discrepancias que obliga la 141, tres ochos se leen como consenso. No lo son: los
+tres aciertan por razones distintas y fallan en agujas distintas.** Es `114-P1b` repitiéndose con tres
+operadores. ⇒ `Patrón 198`.
+📌 **Tercer predictor consecutivo que no bate a la clase mayoritaria.** **La conclusión accionable es
+incómoda y se escribe entera: en este corpus no hay atajo barato para decidir si una sigla merece una
+sonda. Hay que mirar las fichas.**
+
+### 2. 🥇🥇🥇 **El puente norma nacional → norma global: 4 de 8, y los cuatro huecos son del plano AÉREO o del VIAL** — 2026-12-29, pasada 115
+
+Padrón de ocho normas **cerrado en el sobre**; por cada una se imprime el **cardinal de candidatos
+examinados** (`Patrón 193`). Controles: norma **fabricada** (`XXTEX`) ⇒ **0 candidatos**;
+`TransXChange` ⇒ **14**. **Los dos PASARON antes de leer el dato.**
+
+**Tienen puente con concesión leída (4):** NeTEx (20 candidatos → 1), TransXChange (14 → 3), VDV
+(6 → 2), SIRI (21 → 2). ⇒ **`115-P2a` REFUTADA** (cota ≥ 5 de 8).
+**Huecos (4), nombrados:** `TRIAS/OJP`, `DATEX II`, `SSIM`, `EDIFACT/PADIS`. ⇒ **`115-P2b` ACIERTO.**
+
+🔑 **La refutación y el acierto dicen lo mismo: el puente existe donde la norma global es GTFS y NO
+EXISTE donde la norma global es NDC.** Las consultas de cierre lo miden en vez de suponerlo —
+`ssim ndc`, `padis ndc converter`, `trias gtfs converter` y `ojp gtfs converter` devuelven
+**`total_count` 0 las cuatro**. ⇒ `Patrón 199`.
+📌 **`SSIM` tiene 26 candidatos y cinco parsers MIT buenos: el horario aéreo se sabe LEER y no se sabe
+PUBLICAR en la norma de distribución. La migración EDIFACT→NDC, anunciada durante una década, tiene UN
+candidato en todo GitHub y sin concesión.**
+
+### 3. 🔴 **NeTEx, la norma que la UE empuja en los NAP, es la única del censo sin salida permisiva** — 2026-12-29, pasada 115
+
+Los dos conversores NeTEx→GTFS de `entur` son **EUPL-1.2** (copyleft) y **el único permisivo
+—`theoremus-urban-solutions/netex-gtfs-converter`, que la API declara MIT— NO PUBLICA FICHERO DE
+CONCESIÓN EN 52 RUTAS**; igual `entur/damu`. ⇒ `Patrón 202`.
+📌 **Frase de propuesta: para TransXChange, VDV y SIRI el estudio entrega producto propietario encima
+(MIT/ISC/Apache-2.0 verificados byte a byte); para NeTEx, hoy, o se asume EUPL-1.2, o se pide la
+concesión por escrito, o se escribe el conversor.**
+
+### 4. 🥇🥇 **El cubo `DESCONOCIDA` de esta KB no es «fichero que no resuelve»: es «no hay fichero», y es NUEVE VECES más grande** — 2026-12-29, pasada 115
+
+La nominación 3 de la 114 preguntaba cuántos ficheros de concesión **remiten** a otro proyecto
+(`«same terms as Perl»`). Medido sobre una **muestra de 150 slugs del corpus** (semilla fija **115**,
+declarada), con 26 nombres × 2 ramas = **52 rutas por slug**:
+
+| Clase | Slugs | % de la muestra |
+|---|---|---|
+| Con fichero de concesión que **resuelve** a familia | **102** | 68,0 % |
+| 🔴 **SIN NINGÚN fichero en 52 rutas** | **43** | **28,7 %** |
+| Fichero que existe pero **NO resuelve** | **5** | 3,3 % |
+| De esos 5, los que **REMITEN** a otro proyecto | **0** | 0,0 % |
+
+⇒ **`115-P3a` NO MEDIBLE**: la cota se selló sobre *«una muestra de ≥ 30 slugs cuyo fichero existe
+pero no resuelve»* y **el denominador real es 5**. **No se re-escribe la cota para que quepa: se
+declara no medible y se publica lo medido.**
+🔑 **Y lo medido responde la pregunta por otra vía: la clase que la nominación 3 quería investigar
+existe pero es diminuta, y la clase que tiene al lado en el mismo cubo es NUEVE VECES mayor.** Para un
+estudio, el problema del cubo `DESCONOCIDA` no es desambiguar remisiones: es que **más de uno de cada
+cuatro repositorios de este corpus no publica concesión en ninguna parte.** ⇒ `Patrón 200`.
+📌 **Confirmado en la sonda, independientemente: 11 de los 22 slugs nuevos (50,0 %) tampoco tienen
+fichero.**
+
+### 5. 🔧 **`Patrón 194` refutado en su propia muestra: 0 núcleos no comerciales, y la nominación venía con el denominador inflado 51 veces** — 2026-12-29, pasada 115
+
+`115-P3b` buscaba, entre los slugs con **más de un fichero de concesión**, alguno con el núcleo bajo
+licencia no comercial (`LICENSE-PROSPERITY*`, `LICENSE-NC*`, `LICENSE-COMMERCIAL*`). **Medido: 0.**
+⇒ **REFUTADA**, con la tasa base que la propia nominación 4 ordenó poner al lado (`Patrón 196`:
+ampliar la lista de nombres rinde 0 de 85).
+
+🔴 **Y el hallazgo que vale más que el veredicto, `115-D3`: «más de un FICHERO» no es «más de una
+RUTA».** En mis 223 slugs hay **102 con más de una ruta** y **2 con más de un fichero**: las otras 100
+son `main/X` y `master/X`, **el mismo fichero contado dos veces**. **Usar rutas habría inflado el
+denominador 51 veces.** ⇒ `Patrón 201`.
+🔑 **Y el mismo defecto está en el artefacto de la 114: 65 slugs «con más de un fichero», de los
+cuales sólo 6 tienen nombres distintos.** 📌 **La nominación 4 de la 114 se escribió sobre un
+denominador que nunca fue 65.**
+
+### 6. 🥇 **La primera cifra de adopción de esta KB con DOS PUNTOS en el tiempo y el mismo encuestador** — 2026-12-29, pasada 115
+
+**Marriott Bonvoy, informe EMEA 2026 (~22 000 viajeros): la cohorte 55–64 pasa del 18 % en 2024 al
+29 % en 2026.** Catorce pasadas de cifras de adopción y todas eran cortes. 🔑 **Es el único dato de
+esta KB que soporta la frase «está creciendo» sin pedir prestado un pronóstico.**
+
+🔴 **Y al lado, la asimetría de calidad por región, que es el hallazgo metodológico:** EMEA aporta una
+**serie**; NA un **multiplicador sin absolutos** (Deloitte, ×3 entre 2023 y 2025); APAC **cuatro
+cortes con cuatro verbos distintos** (53 % Agoda / 60 % SCMP / 64 % Skift / 67 % Booking.com —
+**catorce puntos de rango sin que cambie el fenómeno**, y es `Patrón` de la 112 reproducido dentro de
+una sola región); LATAM un **autoinforme patrocinado** (89 % de familiaridad, estudio pagado por
+Booking.com, y mide CONOCIMIENTO, no uso). 📌 **La región sobre la que esta KB puede afirmar más
+fuerte no es la de más adopción: es la que tiene el mismo encuestador dos veces.**
+
+### 7. 🔴 **`Patrón 173`, séptima pasada — y el marcador ya va 3 a 4** — 2026-12-29, pasada 115
+
+**No conceden nada en 52 rutas** la cuenta oficial de **ITxPT** (`ITxPT/S03`), los dos repositorios de
+**ACI World** (`ACIWorld/ACRIS`, `ACIWorld/ACRIS_Seamless_Travel`) ni los esquemas OTA de **Ruter**, la
+autoridad de transporte de Oslo (`RuterNo/ota-schemas`). **Conceden: UIC (OSDM, Apache-2.0),
+IATA-Cargo (ONE-Record, MIT) y MobilityData (GTFS, Apache-2.0).** 🔑 **Van 3 organismos que conceden
+contra 4 que no. La 114 lo dejó 2 a 2; sigue sin ser universal y sigue siendo una proporción.**
+📌 **Lo usable del estrato ITxPT lo publican el OPERADOR (Keolis Métropole Orléans, MIT) y los
+individuos, no la asociación.**
+
+### 8. 🔧 **Ocho defectos, los ocho míos, dos los imprimió un control antes de leer un solo dato nuevo y uno habría acusado a la pasada anterior de un desfase que no cometió** — 2026-12-29, pasada 115
+
+- **`115-D1`** 🔴 **sellé que `FIXM` tiene cuenta propia en GitHub y no la tiene.** La verificación
+  **pre-registrada** (`org:` sobre las cuentas NOMBRADAS en el sobre) devolvió **0 repos** para el
+  login `FIXM`: el token pertenece a `FixMatch` (1216★) y `fixmyjs` (962★). **La columna sellada no se
+  reescribió; se publican las tres** (sellada **7**, verificada **8**, post-hoc **7**).
+- **`115-D2`** 🔴 **sellé que `ACRIS` no tiene organización con cuenta, y `ACIWorld` existe (3 repos)
+  — pero apareció EN LAS FICHAS DE SALIDA de `ACRIS`, no en una consulta previa.** Se publica como
+  **POST-HOC y NO se puntúa**: corregir un clasificador con su propio dato de salida es fuga. 🔑 **Y
+  la dirección desarma la sospecha de conveniencia: la corrección post-hoc BAJA la regla de 8 a 7.**
+- **`115-D3`** 🥇 **«más de un fichero de concesión» ≠ «más de una ruta»: 102 contra 2, y las otras
+  100 son `main/X` y `master/X`.** Habría inflado el denominador de `115-P3b` **51 veces**. Lo atrapó
+  deduplicar por NOMBRE antes de contar. ⇒ `Patrón 201`.
+- **`115-D4`** 🔴 **el mismo defecto está en el artefacto de la 114 y nadie lo vio: 65 slugs «con más
+  de un fichero», sólo 6 con nombres distintos.** 📌 **La nominación 4 de la 114 se escribió sobre un
+  denominador que nunca existió** — `Patrón 184` otra vez, y esta vez el denominador no lo alteró un
+  hallazgo nuevo: **estaba mal desde que se escribió.**
+- **`115-D5`** 🔧 **los cuatro crudos de agujas NO comparten esquema** (la 111 usa `agujas`, la
+  112/113/114 usan `por_termino`) y mi primer lector de disjunción reventó con `KeyError`. 🔑 **El
+  fallo ruidoso fue suerte: un lector que devolviera 0 al no hallar su clave habría impreso
+  «intersección vacía» y la disjunción habría parecido comprobada.** Reparado imprimiendo, **por
+  fichero, la clave usada y el cardinal leído**, con `assert` sobre que no esté vacío.
+- **`115-D6`** 🔧 **mi instrumento de inserción abortó por el NOMBRE de un fichero de origen**
+  (`market_NA.md` contra `market_North_America.md`) **después de insertar tres de los cuatro bloques
+  regionales.** 🔑 **Lo que lo hizo reparable sin daño fue una decisión de diseño que no se tomó por
+  esto: los bloques se insertan de ABAJO ARRIBA y cada frontera se RE-MIDE sobre el fichero releído
+  (`103-D10`), así que la posición de los tres ya puestos siguió siendo correcta.** La continuación
+  sólo tuvo que **contar cuántos bloques había (3) y aseverarlo antes de tocar nada.**
+- **`115-D7`** 🥇 **publiqué un desfase de puntero de `[0,0,34,71,102]` y era FALSO.** Lo calculé
+  comparando el puntero heredado contra fronteras **medidas después de que mi propio instrumento ya
+  hubiera insertado tres bloques**. El desfase real es **`[0,0,0,0,0]`**, verificado contra
+  `git show HEAD:intel/market.md` — el fichero **antes** de tocarlo. 🔴 **Y la dirección es la que
+  obliga a contarlo: el defecto habría ROTO una racha de 14 que estaba intacta, es decir, habría
+  acusado a la pasada anterior de un desfase que no cometió.** 🔑 **Familia de la obligación 141: una
+  comparación sólo vale si los dos lados se miden sobre el MISMO estado.** ⇒ **la racha honesta de
+  desfase cero llega a 15.**
+- **`115-D8`** 🔧 **mi propia viñeta de higiene afirmaba «bajo la ÚNICA `## Opportunities by region`»
+  mientras mi append acababa de crear una SEGUNDA cabecera con ese mismo texto.** Lo atrapó contar las
+  cabeceras con una regex en vez de releer la viñeta. 🔑 **Familia de `114-D3` y `111-D1`: una cifra o
+  una afirmación TECLEADA junto a la medida que la contradice.** Corregido antes de publicar: la
+  cabecera de esta pasada pasa a `## Pasada 115 (2026-12-29) — dónde está el puente y dónde está el
+  hueco`, y la convención de la KB (una sola `## Opportunities by region`, cuatro `###`, sin
+  `### Global`) **queda comprobada en código y no afirmada de palabra.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 116
+
+1. 🥇🥇🥇 **CERRAR LA PREGUNTA DEL TOKEN MIDIENDO LA ÚNICA VARIABLE QUE SEPARA `ITxPT` DE `HTNG`.**
+   Tres predictores consecutivos empatan con la clase mayoritaria (`Patrón 198`). Las dos agujas de
+   esta pasada que captan tienen `total_count` **7864** y **10**: los extremos opuestos. *Pregunta
+   falsable: ¿predice mejor que la clase mayoritaria la regla «la sonda devuelve el estrato ENTERO»
+   (`total_count ≤ per_page`), que es lo que distingue a `ITxPT` (10) y a `TAP TSI` (2) de todo lo
+   demás?* 🔴 **Séllese con la clase mayoritaria sobre el MISMO conjunto y con el denominador a la
+   vista: `TAP TSI` demuestra que un estrato de 2 da una «precisión» que no es una precisión
+   (`Patrón 193`).**
+2. 🥇🥇🥇 **EL HUECO `SSIM`/`EDIFACT` → NDC, CONVERTIDO EN ENTREGABLE.** Es el hueco más grande y más
+   global que esta KB ha medido: 26 candidatos, 5 parsers MIT, **cero conversores**. *Pregunta: ¿qué
+   cubren exactamente los cinco parsers MIT de SSIM (capítulos, campos, validación) y cuánto falta
+   para emitir una oferta NDC mínima?* **Cero red para la primera mitad: los cinco repos ya están
+   identificados con su concesión leída.** 📌 **Es la única nominación de esta lista que termina en
+   código vendible.**
+3. 🥇🥇 **EL 28,7 % SIN CONCESIÓN, RE-MEDIDO SOBRE EL CORPUS ENTERO Y NO SOBRE 150.** *Pregunta: de
+   los 1942 slugs, ¿cuántos no publican concesión en 52 rutas, y cómo se reparte ese porcentaje entre
+   ficheros de contenido —`agents/top.md` frente a `repos/trending.md`— y entre rangos de estrellas?*
+   🔴 **DENOMINADOR ALTERADO POR OTRO HALLAZGO DE ESTA MISMA PASADA, y se declara en el acto
+   (obligación 141 / `Patrón 184` / `115-P5a`): `115-D3` acaba de mostrar que contar por RUTA en vez
+   de por NOMBRE infla 51×. Cualquier recuento de este tipo se deduplica por nombre o no vale.**
+4. 🥇 **LA FILA QUE LA API HARÍA DESCARTAR.** Las **2** discrepancias API/fichero de esta pasada van
+   **las dos** en dirección RESTRICTIVA (`NOASSERTION` sobre un MIT y sobre un Apache-2.0 enteros) —
+   al revés que las de `retail` en la 89, que eran permisivas de más. *Pregunta: sobre los slugs del
+   corpus con `license.spdx_id = NOASSERTION`, ¿qué fracción publica un fichero que SÍ resuelve a una
+   familia permisiva?* 📌 **Si la fracción es alta, esta KB ha estado descartando software usable.**
+5. 🥇 **EL PUENTE DE SALIDA PERMISIVA PARA NeTEx.** `Patrón 202`: el único conversor permisivo no
+   concede. *Pregunta: ¿responde Theoremus a una petición de concesión por escrito, y qué cubre
+   exactamente `entur/netex-gtfs-converter-java` bajo EUPL-1.2 para un entregable propietario?*
+   **La segunda mitad no necesita red: el fichero ya está leído (13 649 B).**
+6. 🔴 **LA NOMINACIÓN 2 DE LA 114 (estrato `wallet`, 0 de 17) — SEGUNDA pasada sin medir.** Sigue
+   siendo la mejor nominación sin tocar. **Declarada, no prometida.**
+7. ⬜ **LA NOMINACIÓN 5 DE LA 101** (ceguera de la API sobre los 236 de `99-M3`): **decimoctava pasada
+   sin medir.** Declarado, no prometido.
+8. 🔴 **BLOQUEO DE ENTORNO, NO DE CÓDIGO:** `*.europa.eu` (**duodécima pasada**), `camara.leg.br`,
+   `senado.leg.br` y `www.phocuswright.com` —fuente de cinco de las diez cifras de adopción de
+   `intel/market.md`—. **Decisión del dueño.**
+9. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — CUADRAGÉSIMA TERCERA pasada.** Decenas de miles de
+   filas bajo **ninguna concesión**. **Bloqueo nombrado, decisión del dueño.**
+10. ✅ **CERRADO, NO RE-NOMINAR:** la nominación 1 de la 114 (la regla de la organización con cuenta:
+    **refutada con número**, empate 8-8 con la mayoritaria) · la 3 (`CONCESIÓN POR REFERENCIA`:
+    **0 de 5, y el denominador real de la clase es 5, no 44**) · la 4 (nombres que ocultan núcleo no
+    comercial: **0, y su denominador estaba inflado 11×**) · la 5 (censo de puentes: **4 de 8, con los
+    cuatro huecos nombrados**). **No re-nominar sin un fichero y un número de línea.**

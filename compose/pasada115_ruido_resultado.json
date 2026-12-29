@@ -1,0 +1,54 @@
+{
+ "serie": 55,
+ "id_publicado": 55,
+ "serie_pasada_anterior": 54,
+ "maximo_local_leido_ANTES_de_escribir": 54,
+ "campo_rotation_json": 23,
+ "ids_por_encima_del_campo": 31,
+ "regla": "obligación 124 + 112-D6: max(54, 54) + 1 = 55, medido ANTES de escribir contenido",
+ "operadores_141": {
+  "lecturas_ESTRICTAS": 91,
+  "maximo_ESTRICTO": 54,
+  "lecturas_LAXAS": 109,
+  "maximo_LAXO": 238,
+  "desacuerdo_de_cardinal": 18,
+  "coinciden_en_el_maximo": false,
+  "sobre_que_coinciden": "NO coinciden: el laxo sigue leyendo la frase de 94-D3 que declara muerta la numeracion 238"
+ },
+ "agujas": [
+  "GTFS",
+  "AIXM",
+  "FIXM",
+  "OCPI",
+  "ITxPT",
+  "SIRI",
+  "ACRIS",
+  "ARINC",
+  "OAG",
+  "TAP TSI"
+ ],
+ "publicacion_canonica": "agents/trending.md (única; en los demás ficheros va como referencia cruzada)",
+ "tasa_base_re_derivada": {
+  "por_pasada": {
+   "112": [
+    3,
+    11
+   ],
+   "113": [
+    2,
+    12
+   ],
+   "114": [
+    2,
+    10
+   ]
+  },
+  "numerador": 7,
+  "denominador": 33,
+  "tasa": 0.2121,
+  "la_114_sello": "5 de 23 = 0,217",
+  "RE_DERIVADA_115": "7 de 33 = 0.212",
+  "clase_mayoritaria": "NO capta",
+  "esperado_mayoritaria_sobre_10": 7.88
+ }
+}

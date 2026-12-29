@@ -1,0 +1,2436 @@
+{
+ "hallazgos": {
+  "AlanMFortunaR/PNRGOVParser": {
+   "ficheros": [
+    {
+     "slug": "AlanMFortunaR/PNRGOVParser",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1211,
+     "familia": "Unlicense",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "Aryan-Jhaveri/mcp-statcan": {
+   "ficheros": [
+    {
+     "slug": "Aryan-Jhaveri/mcp-statcan",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1070,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "Avionworx/Gna.Iata": {
+   "ficheros": [
+    {
+     "slug": "Avionworx/Gna.Iata",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1066,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "BlinkTagInc/gtfs-to-html": {
+   "ficheros": [
+    {
+     "slug": "BlinkTagInc/gtfs-to-html",
+     "ruta": "main/LICENSE.md",
+     "nombre": "LICENSE.md",
+     "bytes": 1101,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "BlinkTagInc/node-gtfs": {
+   "ficheros": [
+    {
+     "slug": "BlinkTagInc/node-gtfs",
+     "ruta": "main/LICENSE.md",
+     "nombre": "LICENSE.md",
+     "bytes": 1101,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "DoubangoTelecom/tesseractMRZ": {
+   "ficheros": [
+    {
+     "slug": "DoubangoTelecom/tesseractMRZ",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1523,
+     "familia": "BSD",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "DoubangoTelecom/ultimateMRZ-SDK": {
+   "ficheros": [
+    {
+     "slug": "DoubangoTelecom/ultimateMRZ-SDK",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 177,
+     "familia": "AVISO DE COPYRIGHT (no concede)",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "GeiserX/radares-anunciados-ha": {
+   "ficheros": [
+    {
+     "slug": "GeiserX/radares-anunciados-ha",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 35149,
+     "familia": "GPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "Graphmasters/datex2-rtti-profiles": {
+   "ficheros": [
+    {
+     "slug": "Graphmasters/datex2-rtti-profiles",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 11358,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "HTenkanen/transx2gtfs": {
+   "ficheros": [
+    {
+     "slug": "HTenkanen/transx2gtfs",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1074,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "JannikHerter/openwebmap": {
+   "ficheros": [
+    {
+     "slug": "JannikHerter/openwebmap",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 34523,
+     "familia": "AGPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "LMontalbano/Tests_Services_ITxPT": {
+   "ficheros": [
+    {
+     "slug": "LMontalbano/Tests_Services_ITxPT",
+     "ruta": "main/LICENSE.md",
+     "nombre": "LICENSE.md",
+     "bytes": 1080,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "LassiHeikkila/xstatusParsing": {
+   "ficheros": [
+    {
+     "slug": "LassiHeikkila/xstatusParsing",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1071,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "MariaLysiukq/ifc_checker": {
+   "ficheros": [
+    {
+     "slug": "MariaLysiukq/ifc_checker",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1069,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "Matdata-eu/slides-telematics-xsd-source-issues": {
+   "ficheros": [
+    {
+     "slug": "Matdata-eu/slides-telematics-xsd-source-issues",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1878,
+     "familia": "MIT",
+     "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "MidnightBlueLabs/TETRA_crypto": {
+   "ficheros": [
+    {
+     "slug": "MidnightBlueLabs/TETRA_crypto",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 10174,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "MikkoParkkola/trvl": {
+   "ficheros": [
+    {
+     "slug": "MikkoParkkola/trvl",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 4623,
+     "familia": "PolyForm-NC",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "MonsieurZbanowanYY/Car-Rental-App-UI-Flutter": {
+   "ficheros": [
+    {
+     "slug": "MonsieurZbanowanYY/Car-Rental-App-UI-Flutter",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 11357,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "NerdySoftPaw/openpublictransport": {
+   "ficheros": [
+    {
+     "slug": "NerdySoftPaw/openpublictransport",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1069,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "OneBusAway/onebusaway-application-modules": {
+   "ficheros": [
+    {
+     "slug": "OneBusAway/onebusaway-application-modules",
+     "ruta": "main/LICENSE.txt",
+     "nombre": "LICENSE.txt",
+     "bytes": 547,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "OneBusAway/onebusaway-gtfs-realtime-from-siri-cli": {
+   "ficheros": [
+    {
+     "slug": "OneBusAway/onebusaway-gtfs-realtime-from-siri-cli",
+     "ruta": "master/LICENSE.txt",
+     "nombre": "LICENSE.txt",
+     "bytes": 547,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "OpenAPITools/openapi-generator": {
+   "ficheros": [
+    {
+     "slug": "OpenAPITools/openapi-generator",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 11431,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "OpenDataVBB/gtfs-rt-feed": {
+   "ficheros": [
+    {
+     "slug": "OpenDataVBB/gtfs-rt-feed",
+     "ruta": "main/license.md",
+     "nombre": "license.md",
+     "bytes": 727,
+     "familia": "ISC",
+     "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "OpenTransitTools/gtfsdb": {
+   "ficheros": [
+    {
+     "slug": "OpenTransitTools/gtfsdb",
+     "ruta": "main/LICENSE.txt",
+     "nombre": "LICENSE.txt",
+     "bytes": 16726,
+     "familia": "MPL-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "OpendataCH/Transport": {
+   "ficheros": [
+    {
+     "slug": "OpendataCH/Transport",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1060,
+     "familia": "MIT",
+     "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "PaddyGilliland1/after-death-assistant": {
+   "ficheros": [
+    {
+     "slug": "PaddyGilliland1/after-death-assistant",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1072,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "Priyaa286/Zen": {
+   "ficheros": [
+    {
+     "slug": "Priyaa286/Zen",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1073,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "Quantilica/inmet-fetcher": {
+   "ficheros": [
+    {
+     "slug": "Quantilica/inmet-fetcher",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1067,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "RHerAle/SkiNav": {
+   "ficheros": [
+    {
+     "slug": "RHerAle/SkiNav",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 34523,
+     "familia": "AGPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "RiccardoDominici/IsItSafeToTravel": {
+   "ficheros": [
+    {
+     "slug": "RiccardoDominici/IsItSafeToTravel",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1074,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "SignalK/SensESP": {
+   "ficheros": [
+    {
+     "slug": "SignalK/SensESP",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 11357,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "Transporter-Project/transxchange-to-gtfs": {
+   "ficheros": [
+    {
+     "slug": "Transporter-Project/transxchange-to-gtfs",
+     "ruta": "master/LICENSE.md",
+     "nombre": "LICENSE.md",
+     "bytes": 1104,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "TuDelft-CNS-ATM/openap": {
+   "ficheros": [
+    {
+     "slug": "TuDelft-CNS-ATM/openap",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 7652,
+     "familia": "LGPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "UnionInternationalCheminsdeFer/OSDM-demo-app": {
+   "ficheros": [
+    {
+     "slug": "UnionInternationalCheminsdeFer/OSDM-demo-app",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 11357,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "ZeroPass/pymrtd": {
+   "ficheros": [
+    {
+     "slug": "ZeroPass/pymrtd",
+     "ruta": "master/LICENSE.LGPL",
+     "nombre": "LICENSE.LGPL",
+     "bytes": 7626,
+     "familia": "LGPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "adamf/wholesky": {
+   "ficheros": [
+    {
+     "slug": "adamf/wholesky",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1070,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "adithyaathreya2264/payment-reconciliation-agent": {
+   "ficheros": [
+    {
+     "slug": "adithyaathreya2264/payment-reconciliation-agent",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 11357,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "airframesio/acarsng": {
+   "ficheros": [
+    {
+     "slug": "airframesio/acarsng",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1171,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "airtechzone/ndc-xml-172": {
+   "ficheros": [
+    {
+     "slug": "airtechzone/ndc-xml-172",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1109,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "akiba-labs/japan-lost-item": {
+   "ficheros": [
+    {
+     "slug": "akiba-labs/japan-lost-item",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1066,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "albar965/littlenavmap": {
+   "ficheros": [
+    {
+     "slug": "albar965/littlenavmap",
+     "ruta": "master/LICENSE.txt",
+     "nombre": "LICENSE.txt",
+     "bytes": 35148,
+     "familia": "GPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "alexpospekhov/searchstack-aeo": {
+   "ficheros": [
+    {
+     "slug": "alexpospekhov/searchstack-aeo",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1067,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "arjunprabhulal/mcp-flight-search": {
+   "ficheros": [
+    {
+     "slug": "arjunprabhulal/mcp-flight-search",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1072,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "asharara88/vetair": {
+   "ficheros": [
+    {
+     "slug": "asharara88/vetair",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1067,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "atanasster/electionsbg": {
+   "ficheros": [
+    {
+     "slug": "atanasster/electionsbg",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 9183,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "atoropov/itxpt_avms_server": {
+   "ficheros": [
+    {
+     "slug": "atoropov/itxpt_avms_server",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 11357,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "awangwang123/jianhao-travel-planner": {
+   "ficheros": [
+    {
+     "slug": "awangwang123/jianhao-travel-planner",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1069,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "aws-samples/sample-voice-and-chat-hotel-assistant": {
+   "ficheros": [
+    {
+     "slug": "aws-samples/sample-voice-and-chat-hotel-assistant",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 946,
+     "familia": "MIT",
+     "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "backmarket-oss/dac7": {
+   "ficheros": [
+    {
+     "slug": "backmarket-oss/dac7",
+     "ruta": "main/LICENSE.md",
+     "nombre": "LICENSE.md",
+     "bytes": 918,
+     "familia": "DESCONOCIDA",
+     "via": "-",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "bristol-bus-bot/bristolbusbot": {
+   "ficheros": [
+    {
+     "slug": "bristol-bus-bot/bristolbusbot",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 34523,
+     "familia": "AGPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "bustimes/bustimes.org": {
+   "ficheros": [
+    {
+     "slug": "bustimes/bustimes.org",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 16725,
+     "familia": "MPL-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "caiyunapp/mcp-caiyun-weather": {
+   "ficheros": [
+    {
+     "slug": "caiyunapp/mcp-caiyun-weather",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1099,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "carlosdmz/python-aisweb": {
+   "ficheros": [
+    {
+     "slug": "carlosdmz/python-aisweb",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1071,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "corneel27/day-ahead": {
+   "ficheros": [
+    {
+     "slug": "corneel27/day-ahead",
+     "ruta": "main/LICENSE.txt",
+     "nombre": "LICENSE.txt",
+     "bytes": 11357,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "derf/Travel-Status-DE-HAFAS": {
+   "ficheros": [
+    {
+     "slug": "derf/Travel-Status-DE-HAFAS",
+     "ruta": "main/COPYING",
+     "nombre": "COPYING",
+     "bytes": 155,
+     "familia": "DESCONOCIDA",
+     "via": "-",
+     "REMITE": true,
+     "fragmento": "same terms as Perl"
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "derhuerst/match-vbb-vdv-454-to-gtfs": {
+   "ficheros": [
+    {
+     "slug": "derhuerst/match-vbb-vdv-454-to-gtfs",
+     "ruta": "main/license.md",
+     "nombre": "license.md",
+     "bytes": 727,
+     "familia": "ISC",
+     "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "e-clearing-net/OCHP-DATEX2-Converter": {
+   "ficheros": [
+    {
+     "slug": "e-clearing-net/OCHP-DATEX2-Converter",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1071,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "enroute-mobi/ara": {
+   "ficheros": [
+    {
+     "slug": "enroute-mobi/ara",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 34520,
+     "familia": "AGPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "enroute-mobi/chouette-core": {
+   "ficheros": [
+    {
+     "slug": "enroute-mobi/chouette-core",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 34520,
+     "familia": "AGPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "entur/kishar": {
+   "ficheros": [
+    {
+     "slug": "entur/kishar",
+     "ruta": "master/LICENSE.txt",
+     "nombre": "LICENSE.txt",
+     "bytes": 13649,
+     "familia": "EUPL",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "entur/netex-gtfs-converter-java": {
+   "ficheros": [
+    {
+     "slug": "entur/netex-gtfs-converter-java",
+     "ruta": "main/LICENSE.txt",
+     "nombre": "LICENSE.txt",
+     "bytes": 13649,
+     "familia": "EUPL",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "eu-digital-green-certificates/dcc-quality-assurance": {
+   "ficheros": [
+    {
+     "slug": "eu-digital-green-certificates/dcc-quality-assurance",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 11357,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt": {
+   "ficheros": [
+    {
+     "slug": "eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 9425,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "eurostat/eurostat-map": {
+   "ficheros": [
+    {
+     "slug": "eurostat/eurostat-map",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 13813,
+     "familia": "EUPL",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "ezzaze/ssim-parser": {
+   "ficheros": [
+    {
+     "slug": "ezzaze/ssim-parser",
+     "ruta": "main/LICENSE.md",
+     "nombre": "LICENSE.md",
+     "bytes": 1084,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "forg3/validador-esocial": {
+   "ficheros": [
+    {
+     "slug": "forg3/validador-esocial",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1068,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "forter/trusted-agentic-commerce-protocol": {
+   "ficheros": [
+    {
+     "slug": "forter/trusted-agentic-commerce-protocol",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1062,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "frappe/hrms": {
+   "ficheros": [
+    {
+     "slug": "frappe/hrms",
+     "ruta": "master/license.txt",
+     "nombre": "license.txt",
+     "bytes": 34916,
+     "familia": "GPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "ghosthack/turismo": {
+   "ficheros": [
+    {
+     "slug": "ghosthack/turismo",
+     "ruta": "master/LICENSE.txt",
+     "nombre": "LICENSE.txt",
+     "bytes": 588,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "ginasekhar/cli_disney_resorts": {
+   "ficheros": [
+    {
+     "slug": "ginasekhar/cli_disney_resorts",
+     "ruta": "master/LICENSE.txt",
+     "nombre": "LICENSE.txt",
+     "bytes": 1080,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "gmrtd/gmrtd-ios": {
+   "ficheros": [
+    {
+     "slug": "gmrtd/gmrtd-ios",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1062,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "google-agentic-commerce/AP2": {
+   "ficheros": [
+    {
+     "slug": "google-agentic-commerce/AP2",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 11359,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "gtfs-zone/gtfs-zone-feed-list": {
+   "ficheros": [
+    {
+     "slug": "gtfs-zone/gtfs-zone-feed-list",
+     "ruta": "main/LICENSE.txt",
+     "nombre": "LICENSE.txt",
+     "bytes": 34523,
+     "familia": "AGPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "harshal0001/datex2-road-weather-adapter": {
+   "ficheros": [
+    {
+     "slug": "harshal0001/datex2-road-weather-adapter",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1072,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "hiposfer/o2g": {
+   "ficheros": [
+    {
+     "slug": "hiposfer/o2g",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1064,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "hoffmang9/enc-sync": {
+   "ficheros": [
+    {
+     "slug": "hoffmang9/enc-sync",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 11343,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "hordruma/elaws_scraper": {
+   "ficheros": [
+    {
+     "slug": "hordruma/elaws_scraper",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1065,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "hove-io/transit_model": {
+   "ficheros": [
+    {
+     "slug": "hove-io/transit_model",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 34523,
+     "familia": "AGPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "huanyuzhilv/skills-travel-planner": {
+   "ficheros": [
+    {
+     "slug": "huanyuzhilv/skills-travel-planner",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1068,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "inferno-framework/davinci-pas-test-kit": {
+   "ficheros": [
+    {
+     "slug": "inferno-framework/davinci-pas-test-kit",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 11357,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "ipea/r5r": {
+   "ficheros": [
+    {
+     "slug": "ipea/r5r",
+     "ruta": "master/LICENSE.md",
+     "nombre": "LICENSE.md",
+     "bytes": 50,
+     "familia": "DESCONOCIDA",
+     "via": "-",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "itsleeds/UK2GTFS": {
+   "ficheros": [
+    {
+     "slug": "itsleeds/UK2GTFS",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 35147,
+     "familia": "GPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "jalbertbowden/usda-aphis-data": {
+   "ficheros": [
+    {
+     "slug": "jalbertbowden/usda-aphis-data",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 6555,
+     "familia": "CC0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "jeangnc/us-visa-bot": {
+   "ficheros": [
+    {
+     "slug": "jeangnc/us-visa-bot",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 4549,
+     "familia": "PolyForm-NC",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "jeremyyma/AwardFlightSearch": {
+   "ficheros": [
+    {
+     "slug": "jeremyyma/AwardFlightSearch",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1066,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "jirkapok/GasPlanner": {
+   "ficheros": [
+    {
+     "slug": "jirkapok/GasPlanner",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1065,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "jongalloway/travel-booking-agents": {
+   "ficheros": [
+    {
+     "slug": "jongalloway/travel-booking-agents",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1069,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "jpatokal/openflights": {
+   "ficheros": [
+    {
+     "slug": "jpatokal/openflights",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 34523,
+     "familia": "AGPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "juftin/camply": {
+   "ficheros": [
+    {
+     "slug": "juftin/camply",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1072,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "jvde-github/AIS-catcher": {
+   "ficheros": [
+    {
+     "slug": "jvde-github/AIS-catcher",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 35149,
+     "familia": "GPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "kaihendry/ltabus": {
+   "ficheros": [
+    {
+     "slug": "kaihendry/ltabus",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1072,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "keolis-metropole-orleans/ITxPT": {
+   "ficheros": [
+    {
+     "slug": "keolis-metropole-orleans/ITxPT",
+     "ruta": "main/LICENSE.md",
+     "nombre": "LICENSE.md",
+     "bytes": 1080,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "kiliankoe/publictransport": {
+   "ficheros": [
+    {
+     "slug": "kiliankoe/publictransport",
+     "ruta": "main/LICENSE-APACHE",
+     "nombre": "LICENSE-APACHE",
+     "bytes": 11358,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    },
+    {
+     "slug": "kiliankoe/publictransport",
+     "ruta": "main/LICENSE-MIT",
+     "nombre": "LICENSE-MIT",
+     "bytes": 1085,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 2,
+   "rutas_totales": 4
+  },
+  "kuanb/peartree": {
+   "ficheros": [
+    {
+     "slug": "kuanb/peartree",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1067,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "lambda-twelve/one-record": {
+   "ficheros": [
+    {
+     "slug": "lambda-twelve/one-record",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 11357,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "leticiamgusmao/observa_turismo": {
+   "ficheros": [
+    {
+     "slug": "leticiamgusmao/observa_turismo",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1071,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "life-in-the-air/MRZParser": {
+   "ficheros": [
+    {
+     "slug": "life-in-the-air/MRZParser",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1071,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "liketrek/TREK": {
+   "ficheros": [
+    {
+     "slug": "liketrek/TREK",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 34523,
+     "familia": "AGPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "lxndrblz/Airports": {
+   "ficheros": [
+    {
+     "slug": "lxndrblz/Airports",
+     "ruta": "main/LICENSE.md",
+     "nombre": "LICENSE.md",
+     "bytes": 20135,
+     "familia": "DESCONOCIDA",
+     "via": "-",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "mani-mal/crewml": {
+   "ficheros": [
+    {
+     "slug": "mani-mal/crewml",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1063,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "mapnificent/mapnificent": {
+   "ficheros": [
+    {
+     "slug": "mapnificent/mapnificent",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 726,
+     "familia": "DESCONOCIDA",
+     "via": "-",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "mercuriete/android-mrz-reader": {
+   "ficheros": [
+    {
+     "slug": "mercuriete/android-mrz-reader",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 11357,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "mihira/opentravel-xml-api": {
+   "ficheros": [
+    {
+     "slug": "mihira/opentravel-xml-api",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1079,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "motis-project/motis": {
+   "ficheros": [
+    {
+     "slug": "motis-project/motis",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1070,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "mrestivill/pain008-wasm": {
+   "ficheros": [
+    {
+     "slug": "mrestivill/pain008-wasm",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 11357,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "mtnrabi/travel-agent-skills": {
+   "ficheros": [
+    {
+     "slug": "mtnrabi/travel-agent-skills",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1067,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "murilodepa/The-Container-Problem": {
+   "ficheros": [
+    {
+     "slug": "murilodepa/The-Container-Problem",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1070,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "napcore-tools/web-awesome_napcore_tools": {
+   "ficheros": [
+    {
+     "slug": "napcore-tools/web-awesome_napcore_tools",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1130,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "norman-finance/norman-mcp-server": {
+   "ficheros": [
+    {
+     "slug": "norman-finance/norman-mcp-server",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1071,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "not-a-bank/open-banking-tracker-data": {
+   "ficheros": [
+    {
+     "slug": "not-a-bank/open-banking-tracker-data",
+     "ruta": "master/LICENSE.md",
+     "nombre": "LICENSE.md",
+     "bytes": 19042,
+     "familia": "CC-BY-NC",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "oijauregui/ehdsimaging-r5": {
+   "ficheros": [
+    {
+     "slug": "oijauregui/ehdsimaging-r5",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 7048,
+     "familia": "CC0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "openTdataCH/ojpch-performance-test": {
+   "ficheros": [
+    {
+     "slug": "openTdataCH/ojpch-performance-test",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1075,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "openTdataCH/trias_to_ojp_2.0": {
+   "ficheros": [
+    {
+     "slug": "openTdataCH/trias_to_ojp_2.0",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 34523,
+     "familia": "AGPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "openskynetwork/opensky-api": {
+   "ficheros": [
+    {
+     "slug": "openskynetwork/opensky-api",
+     "ruta": "master/LICENSE.txt",
+     "nombre": "LICENSE.txt",
+     "bytes": 35147,
+     "familia": "GPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "pedroorden/censoargentino": {
+   "ficheros": [
+    {
+     "slug": "pedroorden/censoargentino",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1068,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "public-transport/hafas-client": {
+   "ficheros": [
+    {
+     "slug": "public-transport/hafas-client",
+     "ruta": "main/license.md",
+     "nombre": "license.md",
+     "bytes": 727,
+     "familia": "ISC",
+     "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "raildatamarketplace/rdm-darwin-kafka-client": {
+   "ficheros": [
+    {
+     "slug": "raildatamarketplace/rdm-darwin-kafka-client",
+     "ruta": "main/LICENSE.md",
+     "nombre": "LICENSE.md",
+     "bytes": 1076,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "rakibdevs/mrz-parser": {
+   "ficheros": [
+    {
+     "slug": "rakibdevs/mrz-parser",
+     "ruta": "main/LICENSE.md",
+     "nombre": "LICENSE.md",
+     "bytes": 1093,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "rarimo/passport-zk-circuits": {
+   "ficheros": [
+    {
+     "slug": "rarimo/passport-zk-circuits",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1085,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "red-room-marketing/detector-greenwashing": {
+   "ficheros": [
+    {
+     "slug": "red-room-marketing/detector-greenwashing",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1087,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "remix/partridge": {
+   "ficheros": [
+    {
+     "slug": "remix/partridge",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1065,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "robsarran65/disruption-rebooking-copilot": {
+   "ficheros": [
+    {
+     "slug": "robsarran65/disruption-rebooking-copilot",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1075,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "ronantakizawa/a11ymcp": {
+   "ficheros": [
+    {
+     "slug": "ronantakizawa/a11ymcp",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1071,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "rucinpk/driver-hours": {
+   "ficheros": [
+    {
+     "slug": "rucinpk/driver-hours",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 11358,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "rustledger/rustledger": {
+   "ficheros": [
+    {
+     "slug": "rustledger/rustledger",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 35149,
+     "familia": "GPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "sabber-slt/NetExtract": {
+   "ficheros": [
+    {
+     "slug": "sabber-slt/NetExtract",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1070,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "saraswatayu/swoop": {
+   "ficheros": [
+    {
+     "slug": "saraswatayu/swoop",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1071,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "schildbach/public-transport-enabler": {
+   "ficheros": [
+    {
+     "slug": "schildbach/public-transport-enabler",
+     "ruta": "master/COPYING",
+     "nombre": "COPYING",
+     "bytes": 32473,
+     "familia": "GPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "sebastianknopf/vdv736gtfsrt": {
+   "ficheros": [
+    {
+     "slug": "sebastianknopf/vdv736gtfsrt",
+     "ruta": "main/LICENSE.md",
+     "nombre": "LICENSE.md",
+     "bytes": 11345,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "sepehr071/snapptrip-mcp": {
+   "ficheros": [
+    {
+     "slug": "sepehr071/snapptrip-mcp",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 4956,
+     "familia": "DESCONOCIDA",
+     "via": "-",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "sirosfoundation/wrpac-ca-workflows": {
+   "ficheros": [
+    {
+     "slug": "sirosfoundation/wrpac-ca-workflows",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1305,
+     "familia": "BSD",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "skhrvg/iata-ssim": {
+   "ficheros": [
+    {
+     "slug": "skhrvg/iata-ssim",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1063,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "slimani-dev/eid-nfc-bridge": {
+   "ficheros": [
+    {
+     "slug": "slimani-dev/eid-nfc-bridge",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1072,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "sthonnard/ssimparser": {
+   "ficheros": [
+    {
+     "slug": "sthonnard/ssimparser",
+     "ruta": "main/LICENSE.md",
+     "nombre": "LICENSE.md",
+     "bytes": 1077,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "stiles/hangarbay": {
+   "ficheros": [
+    {
+     "slug": "stiles/hangarbay",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1080,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "szilrdmate/voyagio": {
+   "ficheros": [
+    {
+     "slug": "szilrdmate/voyagio",
+     "ruta": "main/LICENSE.md",
+     "nombre": "LICENSE.md",
+     "bytes": 17488,
+     "familia": "CC-BY-NC",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "szpajder/dumpvdl2": {
+   "ficheros": [
+    {
+     "slug": "szpajder/dumpvdl2",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 35147,
+     "familia": "GPL-3.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "tbsalling/aismessages": {
+   "ficheros": [
+    {
+     "slug": "tbsalling/aismessages",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 20272,
+     "familia": "CC-BY-NC",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "tbuyuksahin/open-ekyc": {
+   "ficheros": [
+    {
+     "slug": "tbuyuksahin/open-ekyc",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1074,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "travelswitch/farelens": {
+   "ficheros": [
+    {
+     "slug": "travelswitch/farelens",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1069,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "twpayne/go-openaip": {
+   "ficheros": [
+    {
+     "slug": "twpayne/go-openaip",
+     "ruta": "master/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1292,
+     "familia": "BSD",
+     "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 1
+  },
+  "wcagreen/rusty-ssim": {
+   "ficheros": [
+    {
+     "slug": "wcagreen/rusty-ssim",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1065,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "wearekesk/identity-crates": {
+   "ficheros": [
+    {
+     "slug": "wearekesk/identity-crates",
+     "ruta": "main/LICENSE-APACHE",
+     "nombre": "LICENSE-APACHE",
+     "bytes": 11334,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    },
+    {
+     "slug": "wearekesk/identity-crates",
+     "ruta": "main/LICENSE-MIT",
+     "nombre": "LICENSE-MIT",
+     "bytes": 1061,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 2,
+   "rutas_totales": 4
+  },
+  "weather-mcp/weather-mcp": {
+   "ficheros": [
+    {
+     "slug": "weather-mcp/weather-mcp",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1088,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "windingtree/rooms": {
+   "ficheros": [
+    {
+     "slug": "windingtree/rooms",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1069,
+     "familia": "MIT",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "windmar-nav/windmar-demo": {
+   "ficheros": [
+    {
+     "slug": "windmar-nav/windmar-demo",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 10762,
+     "familia": "Apache-2.0",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "y8y-hq/llms-txt-for-hotels": {
+   "ficheros": [
+    {
+     "slug": "y8y-hq/llms-txt-for-hotels",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 181,
+     "familia": "AVISO DE COPYRIGHT (no concede)",
+     "via": "titulo",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  },
+  "zoranbosnjak/asterix-specs": {
+   "ficheros": [
+    {
+     "slug": "zoranbosnjak/asterix-specs",
+     "ruta": "main/LICENSE",
+     "nombre": "LICENSE",
+     "bytes": 1522,
+     "familia": "BSD",
+     "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+     "REMITE": false,
+     "fragmento": null
+    }
+   ],
+   "nombres_distintos": 1,
+   "rutas_totales": 2
+  }
+ },
+ "nombres": [
+  "LICENSE",
+  "LICENSE.md",
+  "LICENSE.txt",
+  "LICENCE",
+  "LICENCE.md",
+  "COPYING",
+  "COPYING.txt",
+  "license",
+  "license.md",
+  "license.txt",
+  "licence",
+  "LICENSE-MIT",
+  "LICENSE-APACHE",
+  "MIT-LICENSE",
+  "UNLICENSE",
+  "LICENSE.rst",
+  "COPYING.LESSER",
+  "COPYING.LIB",
+  "LICENSE.LGPL",
+  "LICENSE-PROSPERITY.md",
+  "LICENSE-PROSPERITY",
+  "LICENSE-NC",
+  "LICENSE-NC.md",
+  "LICENSE-COMMERCIAL",
+  "LICENSE-COMMERCIAL.md",
+  "LICENSE-NONCOMMERCIAL"
+ ],
+ "ramas": [
+  "main",
+  "master"
+ ],
+ "control_pos": "derf/Travel-Status-DE-HAFAS",
+ "control_neg": "public-transport/hafas-client",
+ "objetivos": {
+  "nuevos": 22,
+  "ya_en_corpus": 13,
+  "puentes": 53,
+  "muestra_corpus": 150,
+  "corpus": 1942,
+  "positivos_de_dominio": 35,
+  "semilla": 115,
+  "nota": "solo los POSITIVOS de dominio entran como candidatos a fila; los ADYACENTES (85 fichas: AIXM 29, OCPI 30, ARINC 26) NO se publican como filas de travel aunque tengan concesion verificada -- padding con licencia sigue siendo padding."
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "BlinkTagInc/gtfs-to-html": {
+  "estrellas": 231,
+  "pushed_at": "2026-12-29",
+  "lic_api": "MIT",
+  "desc": "Build human readable transit timetables as HTML or PDF from GTFS.",
+  "fam_fichero": "MIT",
+  "ruta": "main/LICENSE.md",
+  "bytes": 1101
+ },
+ "HTenkanen/transx2gtfs": {
+  "estrellas": 13,
+  "pushed_at": "2026-08-27",
+  "lic_api": "MIT",
+  "desc": "A Python library to convert transit data from TransXchange into GTFS -format.",
+  "fam_fichero": "MIT",
+  "ruta": "master/LICENSE",
+  "bytes": 1074
+ },
+ "LMontalbano/Tests_Services_ITxPT": {
+  "estrellas": 1,
+  "pushed_at": "2021-08-20",
+  "lic_api": "MIT",
+  "desc": "",
+  "fam_fichero": "MIT",
+  "ruta": "main/LICENSE.md",
+  "bytes": 1080
+ },
+ "LassiHeikkila/xstatusParsing": {
+  "estrellas": 0,
+  "pushed_at": "2021-04-20",
+  "lic_api": "MIT",
+  "desc": "Javascript implementation of ITxPT ModuleInventory xstatus parsing",
+  "fam_fichero": "MIT",
+  "ruta": "main/LICENSE",
+  "bytes": 1071
+ },
+ "Matdata-eu/slides-telematics-xsd-source-issues": {
+  "estrellas": 0,
+  "pushed_at": "2026-11-09",
+  "lic_api": "NOASSERTION",
+  "desc": "Slidev deck for ERA: issues in the TAF/TAP TSI telematics source schemas, how the telematics ontology pipeline copes, and what remains for the schema ",
+  "fam_fichero": "MIT",
+  "ruta": "main/LICENSE",
+  "bytes": 1878
+ },
+ "OneBusAway/onebusaway-gtfs-realtime-from-siri-cli": {
+  "estrellas": 13,
+  "pushed_at": "2022-04-11",
+  "lic_api": "NOASSERTION",
+  "desc": "Produce GTFS-realtime data from a SIRI data source.",
+  "fam_fichero": "Apache-2.0",
+  "ruta": "master/LICENSE.txt",
+  "bytes": 547
+ },
+ "OpenDataVBB/gtfs-rt-feed": {
+  "estrellas": 6,
+  "pushed_at": "2026-12-04",
+  "lic_api": "ISC",
+  "desc": "Continuously matches realtime VDV-454 transit data against GTFS Schedule and generates GTFS Realtime.",
+  "fam_fichero": "ISC",
+  "ruta": "main/license.md",
+  "bytes": 727
+ },
+ "OpenTransitTools/gtfsdb": {
+  "estrellas": 180,
+  "pushed_at": "2026-09-10",
+  "lic_api": "MPL-2.0",
+  "desc": "GTFS ORM using SQLAlchemy",
+  "fam_fichero": "MPL-2.0",
+  "ruta": "main/LICENSE.txt",
+  "bytes": 16726
+ },
+ "Transporter-Project/transxchange-to-gtfs": {
+  "estrellas": 3,
+  "pushed_at": "2015-02-15",
+  "lic_api": "MIT",
+  "desc": "Converts TransXChange XML files to GTFS CSV files.",
+  "fam_fichero": "MIT",
+  "ruta": "master/LICENSE.md",
+  "bytes": 1104
+ },
+ "atoropov/itxpt_avms_server": {
+  "estrellas": 1,
+  "pushed_at": "2021-07-02",
+  "lic_api": "Apache-2.0",
+  "desc": "",
+  "fam_fichero": "Apache-2.0",
+  "ruta": "main/LICENSE",
+  "bytes": 11357
+ },
+ "entur/kishar": {
+  "estrellas": 12,
+  "pushed_at": "2026-12-28",
+  "lic_api": "EUPL-1.2",
+  "desc": "SIRI to GTFS-RT converter",
+  "fam_fichero": "EUPL",
+  "ruta": "master/LICENSE.txt",
+  "bytes": 13649
+ },
+ "entur/netex-gtfs-converter-java": {
+  "estrellas": 13,
+  "pushed_at": "2026-12-28",
+  "lic_api": "EUPL-1.2",
+  "desc": "Convert a NeTEx dataset into a GTFS dataset",
+  "fam_fichero": "EUPL",
+  "ruta": "main/LICENSE.txt",
+  "bytes": 13649
+ },
+ "itsleeds/UK2GTFS": {
+  "estrellas": 61,
+  "pushed_at": "2026-12-29",
+  "lic_api": "GPL-3.0",
+  "desc": "Convert UK transport data (TransXchange / ATOC CIF) to GTFS format in R",
+  "fam_fichero": "GPL-3.0",
+  "ruta": "master/LICENSE",
+  "bytes": 35147
+ },
+ "keolis-metropole-orleans/ITxPT": {
+  "estrellas": 2,
+  "pushed_at": "2021-08-26",
+  "lic_api": "MIT",
+  "desc": "",
+  "fam_fichero": "MIT",
+  "ruta": "main/LICENSE.md",
+  "bytes": 1080
+ },
+ "kuanb/peartree": {
+  "estrellas": 207,
+  "pushed_at": "2026-12-28",
+  "lic_api": "MIT",
+  "desc": "peartree: A library for converting transit data into a directed graph for sketch network analysis.",
+  "fam_fichero": "MIT",
+  "ruta": "master/LICENSE",
+  "bytes": 1067
+ },
+ "remix/partridge": {
+  "estrellas": 186,
+  "pushed_at": "2023-12-03",
+  "lic_api": "MIT",
+  "desc": "A fast, forgiving GTFS reader built on pandas DataFrames",
+  "fam_fichero": "MIT",
+  "ruta": "master/LICENSE",
+  "bytes": 1065
+ },
+ "sebastianknopf/vdv736gtfsrt": {
+  "estrellas": 3,
+  "pushed_at": "2026-07-18",
+  "lic_api": "Apache-2.0",
+  "desc": "",
+  "fam_fichero": "Apache-2.0",
+  "ruta": "main/LICENSE.md",
+  "bytes": 11345
+ }
+}

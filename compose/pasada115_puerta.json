@@ -1,0 +1,38 @@
+{
+ "publicables": [
+  "BlinkTagInc/gtfs-to-html",
+  "HTenkanen/transx2gtfs",
+  "LMontalbano/Tests_Services_ITxPT",
+  "LassiHeikkila/xstatusParsing",
+  "Matdata-eu/slides-telematics-xsd-source-issues",
+  "OneBusAway/onebusaway-gtfs-realtime-from-siri-cli",
+  "OpenDataVBB/gtfs-rt-feed",
+  "OpenTransitTools/gtfsdb",
+  "Transporter-Project/transxchange-to-gtfs",
+  "atoropov/itxpt_avms_server",
+  "entur/kishar",
+  "entur/netex-gtfs-converter-java",
+  "itsleeds/UK2GTFS",
+  "keolis-metropole-orleans/ITxPT",
+  "kuanb/peartree",
+  "remix/partridge",
+  "sebastianknopf/vdv736gtfsrt"
+ ],
+ "vivos": 17,
+ "muertos": [],
+ "control_puerta": {
+  "fabricado": false,
+  "conocido": true,
+  "estado": "PASA"
+ },
+ "numstat": [
+  "52\t0\tagents/top.md",
+  "115\t0\tagents/trending.md",
+  "195\t0\tcompose/patterns.md",
+  "207\t0\tintel/market.md",
+  "210\t0\tintel/trends.md",
+  "44\t0\trepos/foundations.md",
+  "85\t0\trepos/trending.md",
+  "42\t0\tverticals/solutions.md"
+ ]
+}

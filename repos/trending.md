@@ -13,6 +13,91 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 115: 🥇🥇 **el puente NORMA NACIONAL → NORMA GLOBAL, censado: 4 de 8 normas lo tienen con la concesión leída — y las cuatro que faltan son, TODAS, del plano AÉREO o del plano VIAL, ninguna del ferroviario-urbano**
+
+La 114 se tropezó con dos puentes (`TransXChange`→GTFS, VDV→GTFS-RT) y su nominación 5 lo llamó
+*«la pregunta que un encargo europeo hace primero»*. Esta pasada la responde como **censo cerrado**:
+el padrón de **ocho normas nacionales** se fijó **en el sobre, antes de medir**, y por cada una se
+imprime el **cardinal de candidatos examinados** — porque un «0 puentes» con 0 candidatos no es un
+cero (`Patrón 193`).
+
+🔴 **Controles del operador, los dos PASARON antes de leer el dato:** una norma **fabricada**
+(`XXTEX`) devolvió **0 candidatos**; `TransXChange`, cuyo conversor la 114 ya nombró, devolvió **14**.
+
+| Norma nacional | → norma global | Candidatos examinados | Puentes con concesión **LEÍDA** | Veredicto |
+|---|---|---|---|---|
+| **NeTEx** | GTFS | 20 | **1** | ✅ |
+| **TransXChange** | GTFS | 14 | **3** | ✅ |
+| **VDV** (451/452/454/736) | GTFS-RT | 6 | **2** | ✅ |
+| **SIRI** | GTFS-RT | 21 | **2** | ✅ |
+| **TRIAS/OJP** | GTFS | 8 | **0** | 🔴 **HUECO** |
+| **DATEX II** | GTFS | 8 | **0** | 🔴 **HUECO** |
+| **SSIM** | NDC | 26 | **0** | 🔴 **HUECO** |
+| **EDIFACT/PADIS** | NDC | 1 | **0** | 🔴 **HUECO** |
+
+⇒ **`115-P2a` REFUTADA** (cota sellada: ≥ 5 de 8; medido **4 de 8**).
+⇒ **`115-P2b` ACIERTO** (cota: ≥ 1 hueco nombrado; medido **4**, nombrados).
+
+🔑 **La refutación y el acierto dicen lo mismo y es lo accionable: el puente existe donde la norma
+global es GTFS, y NO EXISTE donde la norma global es NDC.** ⇒ `Patrón 199`.
+
+### Los cuatro huecos, y por qué cada uno es un hueco distinto
+
+- **`SSIM` → NDC — 26 candidatos examinados y CERO puentes.** Lo que existe son **parsers de SSIM a
+  JSON/DataFrame**, y hay cinco MIT buenos (`sthonnard/ssimparser`, `Avionworx/Gna.Iata`,
+  `wcagreen/rusty-ssim`, `skhrvg/iata-ssim`, `ezzaze/ssim-parser`). **Ninguno emite NDC.** La consulta
+  `ssim ndc` devuelve **`total_count` 0** — medido, no supuesto. 🔑 **El horario aéreo se SABE LEER y
+  no se sabe PUBLICAR en la norma de distribución.**
+- **`EDIFACT/PADIS` → NDC — UN solo candidato en todo GitHub** (`mbarrera00/RosettaAir`, 3★, **sin
+  fichero de concesión**). `padis ndc converter` ⇒ **`total_count` 0**. 📌 **La migración
+  EDIFACT→NDC es el trabajo que la industria aérea lleva una década anunciando y no tiene ni una
+  pieza abierta usable.**
+- **`TRIAS/OJP` → GTFS — 8 candidatos, cero puentes.** `trias gtfs converter` y `ojp gtfs converter`
+  devuelven **`total_count` 0 los dos**. Lo que hay va **de nacional a CEN**
+  (`openTdataCH/trias_to_ojp_2.0`, AGPL-3.0, TRIAS→OJP 2.0) o **de OJP a un consumidor**
+  (`openmove/ojp-middleware`, a OpenTripPlanner, **sin concesión**). 🔑 **El plano suizo-alemán de
+  planificación distribuida se queda dentro de su propia familia de normas.**
+- **`DATEX II` → GTFS — hueco POR CONSTRUCCIÓN, y se dice así.** DATEX II es el **plano VIAL** (tráfico,
+  obras, radares) y GTFS es el **plano de TRÁNSITO**: lo que existe es DATEX II→GeoJSON
+  (`esri-es/datex2-geojson-converter`) y DATEX II→DATEX II (`e-clearing-net/OCHP-DATEX2-Converter`,
+  MIT). 📌 **Este hueco no hay que cerrarlo: hay que dejar de contarlo como puente ausente.**
+
+### Los 8 puentes reales, con la concesión leída byte a byte
+
+| Puente | Repo | Licencia (leída del fichero) | Ruta · bytes | ★ | Último push |
+|---|---|---|---|---|---|
+| NeTEx → GTFS | [entur/netex-gtfs-converter-java](https://github.com/entur/netex-gtfs-converter-java) | 🔴 **EUPL** (copyleft) | `main/LICENSE.txt` · 13 649 B | 13 | 2026-12-28 |
+| TransXChange → GTFS | [itsleeds/UK2GTFS](https://github.com/itsleeds/UK2GTFS) | 🔴 **GPL-3.0** (copyleft) | `master/LICENSE` · 35 147 B | 61 | 2026-12-29 |
+| TransXChange → GTFS | [HTenkanen/transx2gtfs](https://github.com/HTenkanen/transx2gtfs) | ✅ **MIT** | `master/LICENSE` · 1074 B | 13 | 2026-08-27 |
+| TransXChange → GTFS | [Transporter-Project/transxchange-to-gtfs](https://github.com/Transporter-Project/transxchange-to-gtfs) | ✅ **MIT** | `master/LICENSE.md` · 1104 B | 3 | 2015-02-15 |
+| VDV-454 → GTFS-RT | [OpenDataVBB/gtfs-rt-feed](https://github.com/OpenDataVBB/gtfs-rt-feed) | ✅ **ISC** | `main/license.md` · 727 B | 6 | 2026-12-04 |
+| VDV-736 → GTFS-RT | [sebastianknopf/vdv736gtfsrt](https://github.com/sebastianknopf/vdv736gtfsrt) | ✅ **Apache-2.0** | `main/LICENSE.md` · 11 345 B | 3 | 2026-07-18 |
+| SIRI → GTFS-RT | [entur/kishar](https://github.com/entur/kishar) | 🔴 **EUPL** (copyleft) | `master/LICENSE.txt` · 13 649 B | 12 | 2026-12-28 |
+| SIRI → GTFS-RT | [OneBusAway/onebusaway-gtfs-realtime-from-siri-cli](https://github.com/OneBusAway/onebusaway-gtfs-realtime-from-siri-cli) | ✅ **Apache-2.0** | `master/LICENSE.txt` · 547 B | 13 | 2022-04-11 |
+
+### 🔴 El hallazgo con consecuencia contractual directa: NeTEx no tiene salida permisiva
+
+**De los tres conversores NeTEx→GTFS que el censo encontró, los dos de `entur` son EUPL-1.2
+(copyleft) y el único permisivo —`theoremus-urban-solutions/netex-gtfs-converter`, que el campo
+`license` de la API declara MIT— NO PUBLICA FICHERO DE CONCESIÓN EN 52 RUTAS.** Lo mismo
+`entur/damu`. ⇒ `Patrón 202`.
+
+📌 **Consecuencia para un encargo europeo, y es la frase que va en la propuesta:** *para TransXChange,
+VDV y SIRI el estudio puede entregar producto propietario encima (MIT/ISC/Apache-2.0 verificados);
+**para NeTEx, hoy, el suelo es copyleft** — o se asume EUPL-1.2, o se pide la concesión por escrito a
+Theoremus, o se escribe el conversor.* 🔑 **NeTEx es, además, la norma que la UE empuja como
+obligatoria en los NAP: el puente más exigido es el único sin salida permisiva.**
+
+### `OneBusAway` y `NOASSERTION`: la API vuelve a declarar sin licencia algo que concede
+
+`OneBusAway/onebusaway-gtfs-realtime-from-siri-cli` tiene `license.spdx_id = NOASSERTION` y su
+`master/LICENSE.txt` de **547 B es un Apache-2.0** leído y clasificado. **Segunda fila de esta pasada
+donde la API va en dirección RESTRICTIVA** (la otra es `Matdata-eu/...`, MIT declarado
+`NOASSERTION`). 🔑 **Las 2 discrepancias de esta pasada son las DOS en la dirección que haría
+DESCARTAR software usable** — al revés que las de `retail` en la 89, que eran permisivas de más.
+
+---
+
 ## 2026-12-29 — pasada 114: **el estrato HAFAS/VDV — el motor de horarios que mueve media Europa y la familia de interfaces del transporte alemán: 62 repositorios nuevos, 37 con la concesión leída, y el cliente central es ISC**
 
 🥇🥇 **La 113 inventarió la NORMA DE DISTRIBUCIÓN. Esta pasada inventaría el MOTOR y la INTERFAZ:

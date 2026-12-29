@@ -14,6 +14,121 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 115: 🥇🥇🥇 **tres teorías distintas de «por qué el vertical se quedó con un token» aciertan EXACTAMENTE lo mismo que «di siempre que no» —  8 de 10 las tres— y discrepan en qué agujas: en este corpus el descubrimiento por token no tiene predictor**
+
+**Serie de ruido #55**. Diez agujas **nunca sondeadas**, con la intersección contra las **47**
+anteriores (111+112+113+114) **comprobada en código e impresa antes de descargar una sola ficha**:
+cardinal **0**. 252 fichas leídas una por una.
+
+La 114 cerró `total_count ≤ 100` (5 de 10 contra 8 de la mayoritaria) y lo dejó **empatado** con
+`largo ≥ 5` (5-5). Su nominación 1 propuso la regla que quedaba: **«el token es un acrónimo cuyo
+expansor es una ORGANIZACIÓN del vertical con cuenta propia en GitHub»**. Esta pasada la midió.
+
+| Aguja | `total_count` | `largo` | positivos / fichas | precisión | ¿CAPTA? |
+|---|---|---|---|---|---|
+| `GTFS` | 7864 | 4 | 22 / 30 | **0,733** | ✅ **sí** |
+| `ITxPT` | **10** | 5 | 9 / 10 | **0,900** | ✅ **sí** |
+| `TAP TSI` | **2** | 7 | 1 / 2 | 0,500 | no (y el denominador es **2**) |
+| `ACRIS` | 252 | 5 | 3 / 30 | 0,100 | no |
+| `SIRI` | 25 619 | 4 | 1 / 30 | 0,033 | no |
+| `AIXM` | 194 | 4 | 0 / 30 | 0,000 | no (**29 adyacentes**) |
+| `OCPI` | 460 | 4 | 0 / 30 | 0,000 | no (**30 adyacentes**) |
+| `ARINC` | 646 | 5 | 0 / 30 | 0,000 | no (**26 adyacentes**) |
+| `FIXM` | 5042 | 4 | 0 / 30 | 0,000 | no |
+| `OAG` | 1029 | 3 | 0 / 30 | 0,000 | no |
+
+**Captan 2 de 10.** 🔑 **La tasa base re-derivada al sellar predijo 2,12 — y salieron 2.**
+
+### 🔴 El resultado que importa: los tres clasificadores empatan con «di siempre que no»
+
+| Clasificador | Aciertos sobre las mismas 10 | Discrepa con la regla en |
+|---|---|---|
+| **la regla** (organización con cuenta propia), verificada | **8 de 10** | — |
+| `total_count ≤ 100` | **8 de 10** | **4 agujas** (`GTFS`, `AIXM`, `OCPI`, `TAP TSI`) |
+| **clase mayoritaria «ninguna capta»** | **8 de 10** | **4 agujas** (`GTFS`, `AIXM`, `OCPI`, `ITxPT`) |
+| `largo ≥ 5` | 6 de 10 | 6 agujas |
+
+⇒ **`115-P1a` REFUTADA** (exigía batir ESTRICTAMENTE a la mayoritaria: **empate 8-8**).
+⇒ **`115-P1b` REFUTADA** (exigía batir a los dos rivales: gana a `largo` por +2, **empata con
+`total_count`**).
+
+🔑 **Sin la lista de discrepancias que obliga la 141, tres ochos se leerían como consenso. No lo son:
+cada clasificador acierta por motivos distintos y se equivoca en agujas distintas.** Es la lección de
+`114-P1b` repitiéndose con tres operadores en vez de dos. ⇒ `Patrón 198`.
+
+📌 **Tercer predictor consecutivo que no bate a la clase mayoritaria** (`total_count` en la 114,
+`largo` en la 114, la organización-con-cuenta aquí). **Para un estudio esto es accionable en la
+dirección incómoda: no hay atajo barato para decidir si una sigla merece una sonda; hay que mirar las
+fichas.**
+
+### Las dos agujas que sí captan, y no se parecen en nada
+
+- **`GTFS`** — `total_count` **7864**, la MÁS ALTA de las diez, y aun así 22 de 30. La homonimia que
+  tiene (`GTF`/`GFF` de genómica: `AGAT`, `Liftoff`, `gffread`, `gffutils`, `genozip`) **pierde**
+  contra el vertical. 🔑 **La norma global del transporte es el único token de esta KB que gana su
+  propia homonimia por volumen.**
+- **`ITxPT`** — `total_count` **10**: el estrato ENTERO cabe en la sonda. 9 positivos, **1 SIN
+  EVIDENCIA** (`MetricTriStarDev/ITxPT-Mock-WebPages`, 0★ y sin descripción, **no contado**).
+
+### Las tres agujas que el etiquetado mandó a ADYACENTE, y la sensibilidad declarada
+
+**85 de las 252 fichas son ADYACENTES** y **ninguna se publica como fila de travel**, aunque tengan
+concesión verificada: `AIXM` (29, información aeronáutica), `OCPI` (30, itinerancia de recarga
+eléctrica), `ARINC` (26, aviónica). Se aplica **la regla heredada de la 113/114 sin cambiar una
+palabra** — la misma que mandó `ONE Record` (carga aérea) a adyacente en la 114.
+🔴 **SENSIBILIDAD, publicada en vez de escondida:** contando la infraestructura aeronáutica como
+positivo, `AIXM` daría 29/30 y `ARINC` 26/30, y la regla subiría a **9 de 10**. **Pero `ARINC` la
+regla lo predecía `no`, así que contarlo positivo la EMPEORA.** 📌 **`OCPI` es el vertical de
+energía/automoción, que en esta rotación tiene KB propia: no es de travel aunque la sonda lo traiga.**
+
+### `115-P1c` — y aquí la obligación que esta pasada estrena se cobró a sí misma
+
+*Cota sellada: **≥ 45 filas nuevas** con la concesión leída del fichero.* **Medido: 9.**
+⇒ **REFUTADA.**
+🔑 **La 114 selló «≥ 8» y midió 37, y su propio marcador lo llamó ACIERTO FLOJO porque la 113 había
+publicado 44.** La **obligación 142** de esta pasada obliga a sellar una cota de volumen **por encima
+del máximo ya medido (44)** — y al hacerlo, la cota se refuta. 📌 **Eso es lo que hace una cota
+honesta: la 114 habría «acertado» otra vez con los mismos 9.** ⇒ `Patrón 197`.
+
+De los 22 slugs nuevos: **9 con concesión leída**, **2 con fichero que no resuelve**
+(`ipea/r5r`, `mapnificent/mapnificent`) y **11 SIN NINGÚN fichero en 52 rutas** — entre ellos los
+**tres de `ACIWorld`** y **`ITxPT/S03`**, la cuenta oficial de la propia asociación. ⇒ `Patrón 173`,
+séptima pasada: **el organismo de norma del vertical sigue sin conceder.**
+
+### Filas nuevas publicables de esta sonda (9), con la concesión **leída del fichero**
+
+| Agente / herramienta | Repo | Licencia (leída) | Ruta leída | ★ | Último push |
+|---|---|---|---|---|---|
+| `gtfs-to-html` — horarios legibles (HTML/PDF) desde GTFS | [BlinkTagInc/gtfs-to-html](https://github.com/BlinkTagInc/gtfs-to-html) | **MIT** | `main/LICENSE.md` (1101 B) | 231 | 2026-12-29 |
+| `peartree` — GTFS a grafo dirigido para análisis | [kuanb/peartree](https://github.com/kuanb/peartree) | **MIT** | `master/LICENSE` (1067 B) | 207 | 2026-12-28 |
+| `partridge` — lector GTFS rápido sobre pandas | [remix/partridge](https://github.com/remix/partridge) | **MIT** | `master/LICENSE` (1065 B) | 186 | 2023-12-03 |
+| `gtfsdb` — ORM de GTFS sobre SQLAlchemy | [OpenTransitTools/gtfsdb](https://github.com/OpenTransitTools/gtfsdb) | **MPL-2.0** | `main/LICENSE.txt` (16 726 B) | 180 | 2026-09-10 |
+| `itxpt_avms_server` — servidor AVMS (monitorización de vehículo) ITxPT | [atoropov/itxpt_avms_server](https://github.com/atoropov/itxpt_avms_server) | **Apache-2.0** | `main/LICENSE` (11 357 B) | 1 | 2021-07-02 |
+| `xstatusParsing` — parser de `ModuleInventory xstatus` de ITxPT | [LassiHeikkila/xstatusParsing](https://github.com/LassiHeikkila/xstatusParsing) | **MIT** | `main/LICENSE` (1071 B) | 0 | 2021-04-20 |
+| ITxPT de Keolis Métropole Orléans (operador real) | [keolis-metropole-orleans/ITxPT](https://github.com/keolis-metropole-orleans/ITxPT) | **MIT** | `main/LICENSE.md` (1080 B) | 2 | 2021-08-26 |
+| Tests de servicios ITxPT | [LMontalbano/Tests_Services_ITxPT](https://github.com/LMontalbano/Tests_Services_ITxPT) | **MIT** | `main/LICENSE.md` (1080 B) | 1 | 2021-08-20 |
+| Esquemas TAF/TAP TSI de la ERA: los problemas de la fuente | [Matdata-eu/slides-telematics-xsd-source-issues](https://github.com/Matdata-eu/slides-telematics-xsd-source-issues) | **MIT** | `main/LICENSE` (1878 B) | 0 | 2026-11-09 |
+
+🔴 **El campo `license` de la API dice `NOASSERTION` para
+`Matdata-eu/slides-telematics-xsd-source-issues` y el fichero es un MIT entero de 1878 B.**
+`Patrón 166`, y esta vez el error de la API va en la dirección **RESTRICTIVA**: declara sin licencia
+algo que concede. **Nueve pasadas diciendo que el campo de la API es aserción de tercero; ésta es la
+primera en que equivocarse habría costado DESCARTAR una pieza usable.**
+
+### Dos defectos míos que imprimió un control antes de leer el dato
+
+- **`115-D1`** 🔴 **sellé que `FIXM` tiene cuenta propia y no la tiene.** La verificación
+  **pre-registrada** (`org:` sobre las cuentas NOMBRADAS en el sobre) devolvió **0 repos** para el
+  login `FIXM`; el token pertenece a `FixMatch` y `fixmyjs`. **La columna sellada NO se reescribió:
+  se publican las tres** (sellada 7, verificada 8, post-hoc 7).
+- **`115-D2`** 🔴 **sellé que `ACRIS` NO tiene organización con cuenta, y `ACIWorld` existe (3
+  repos)** — pero **apareció en las fichas de salida de `ACRIS`, no en una consulta previa.** Se
+  publica como **POST-HOC y no se puntúa**: corregir un clasificador con su propio dato de salida es
+  fuga. 🔑 **Y la dirección desarma la sospecha: la corrección post-hoc BAJA la regla de 8 a 7, así
+  que no se está eligiendo la columna que conviene.**
+
+---
+
 ## 2026-12-29 — pasada 114: 🥇🥇🥇 **el umbral `total_count ≤ 100` que la 113 ajustó con un 11 de 12 PIERDE contra «di siempre que no» por 3 de 10 en cuanto sale de su muestra — y un `total_count` bajo nunca dijo «esto es de viaje», dijo «este token es raro»**
 
 **Serie de ruido #54**. Diez artefactos y programas del vertical **nunca sondeados**, con la

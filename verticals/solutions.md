@@ -4859,3 +4859,45 @@ sigla de cuatro letras pertenece a otra industria salvo que el vertical la haya 
 📌 **`HTNG` es el caso más caro de los ocho: es una sigla REAL del vertical hotelero —Hospitality
 Technology Next Generation— y aun así su aguja devuelve 4 positivos en 30 fichas.** Ser auténtico
 del dominio no basta; hay que ser mayoritario en el índice.
+
+## Pasada 115 (2026-12-29) — ITxPT: la vertical de a bordo, y el estrato entero cabe en diez repositorios
+
+> Verificado el 2026-12-29: existencia por `git ls-remote`, licencia **leída del fichero**.
+
+**`ITxPT` (Information Technology for Public Transport, asociación con sede en Bruselas) es la
+arquitectura de a bordo del autobús europeo** — inventario de módulos, `xstatus`, AVMS,
+comunicación vehículo-backoffice. Su `total_count` en GitHub es **10**: el estrato **entero** cabe en
+una sola sonda de 30, y **9 de sus 10 fichas son del vertical** (0,900 de precisión, la segunda más
+alta que esta KB ha medido tras `TransXChange` 28/28 y `HAFAS` 1,000).
+
+| Plataforma / capa | Repo | Licencia (**leída**) | ★ | Stack | Caso de uso |
+|---|---|---|---|---|---|
+| Servidor AVMS ITxPT | [atoropov/itxpt_avms_server](https://github.com/atoropov/itxpt_avms_server) | **Apache-2.0** (`main/LICENSE`, 11 357 B) | 1 | — | Monitorización de vehículo conforme a la norma de a bordo |
+| Parser `ModuleInventory xstatus` | [LassiHeikkila/xstatusParsing](https://github.com/LassiHeikkila/xstatusParsing) | **MIT** (`main/LICENSE`, 1071 B) | 0 | JS | Leer el estado de los módulos embarcados |
+| Implantación de operador | [keolis-metropole-orleans/ITxPT](https://github.com/keolis-metropole-orleans/ITxPT) | **MIT** (`main/LICENSE.md`, 1080 B) | 2 | — | **Un operador real (Keolis Métropole Orléans) publicando su integración** |
+| Banco de pruebas de servicios | [LMontalbano/Tests_Services_ITxPT](https://github.com/LMontalbano/Tests_Services_ITxPT) | **MIT** (`main/LICENSE.md`, 1080 B) | 1 | — | Validar conformidad de servicios ITxPT |
+| Esquemas OTA de backoffice | [RuterNo/ota-schemas](https://github.com/RuterNo/ota-schemas) | 🔴 **sin fichero en 52 rutas** | 1 | — | Mensajes over-the-air entre PTA backoffice y vehículo (**Ruter, Oslo**) |
+| Especificación de arquitectura | [ITxPT/S03](https://github.com/ITxPT/S03) | 🔴 **sin fichero en 52 rutas** | 4 | — | La **cuenta oficial de la asociación**, y no concede |
+
+🔴 **La fila que un estudio tiene que leer primero es la última: `ITxPT/S03` es la cuenta oficial de
+la asociación y no publica concesión en 52 rutas.** Igual `RuterNo/ota-schemas`, de la autoridad de
+transporte de Oslo. ⇒ `Patrón 173`, séptima pasada. 📌 **Lo usable de este estrato lo publican el
+OPERADOR (Keolis, MIT) y los individuos, no el organismo.**
+
+### 🔑 La conclusión de vertical, que contradice la receta por defecto de esta KB — y la matiza
+
+La 114 estableció que *«para transporte público europeo no hay QloApps y no hace falta: el operador
+ya expone API normalizada»*. Esta pasada **confirma la primera mitad y acota la segunda**: sí hay
+capa de a bordo abierta y permisiva, pero **tiene 0–2 estrellas y el último push de cuatro de sus
+seis piezas es de 2021**. 📌 **Para un encargo de a bordo el sustrato abierto existe como
+REFERENCIA DE CONFORMIDAD, no como base de producto: se lee para cumplir la norma, no se despliega.**
+
+### Lo que esta pasada NO halló, y lo dice (obligación 82)
+
+- **Ninguna plataforma vertical nueva de hotel o agencia.** Las cuatro búsquedas regionales
+  devolvieron **0 repositorios nuevos verificados** (decimoquinta pasada consecutiva), y la búsqueda
+  global de plataforma (`open source platform travel ERP CRM MIT Apache`) devolvió lo de siempre:
+  **Icaro (GPLv2), Travilo (licencia no declarada en la fuente), `travelcrm` (sin licencia en la
+  fuente)** — ninguna MIT/Apache verificable y ninguna nueva respecto de QloApps/Odoo.
+- 🔴 **`*.europa.eu` sigue inalcanzable desde este entorno: DUODÉCIMA pasada.** También
+  `camara.leg.br`, `senado.leg.br` y `www.phocuswright.com`. **Declarado, no omitido.**

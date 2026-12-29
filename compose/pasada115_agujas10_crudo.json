@@ -1,0 +1,1840 @@
+{
+ "agujas": [
+  "GTFS",
+  "AIXM",
+  "FIXM",
+  "OCPI",
+  "ITxPT",
+  "SIRI",
+  "ACRIS",
+  "ARINC",
+  "OAG",
+  "TAP TSI"
+ ],
+ "por_termino": {
+  "GTFS": {
+   "error": null,
+   "total_count": 7864,
+   "fichas": [
+    {
+     "slug": "MobilityData/awesome-transit",
+     "estrellas": 1888,
+     "lic_api": "CC0-1.0",
+     "pushed_at": "2026-12-03",
+     "desc": "Community list of transit APIs, apps, datasets, research, and software :bus::star2::train::star2::steam_locomotive:"
+    },
+    {
+     "slug": "MobilityData/gtfs",
+     "estrellas": 1119,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-22",
+     "desc": ""
+    },
+    {
+     "slug": "public-transport/transitous",
+     "estrellas": 794,
+     "lic_api": null,
+     "pushed_at": "2026-12-29",
+     "desc": "Free and open public transport routing."
+    },
+    {
+     "slug": "google/transitfeed",
+     "estrellas": 684,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2022-09-28",
+     "desc": "A Python library for reading, validating, and writing transit schedule information in the GTFS format."
+    },
+    {
+     "slug": "motis-project/motis",
+     "estrellas": 667,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "multimodal routing, geocoding, and map tiles"
+    },
+    {
+     "slug": "NBISweden/AGAT",
+     "estrellas": 586,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-16",
+     "desc": "Another Gtf/Gff Analysis Toolkit https://nbisweden.github.io/AGAT/"
+    },
+    {
+     "slug": "agshumate/Liftoff",
+     "estrellas": 566,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2023-08-01",
+     "desc": "An accurate GFF3/GTF lift over pipeline"
+    },
+    {
+     "slug": "gpertea/gffread",
+     "estrellas": 509,
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-12",
+     "desc": "GFF/GTF utility providing format conversions, region filtering, FASTA sequence extraction and more"
+    },
+    {
+     "slug": "BlinkTagInc/node-gtfs",
+     "estrellas": 507,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "Import, validate, query, and export GTFS Schedule and Realtime data with SQLite, PostgreSQL, and MySQL."
+    },
+    {
+     "slug": "hove-io/navitia",
+     "estrellas": 457,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-14",
+     "desc": "The open source software to build cool stuff with locomotion"
+    },
+    {
+     "slug": "MobilityData/gtfs-realtime-bindings",
+     "estrellas": 448,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-11-30",
+     "desc": "Language bindings generated from the GTFS Realtime protocol buffer spec for popular languages."
+    },
+    {
+     "slug": "MobilityData/gtfs-validator",
+     "estrellas": 439,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Canonical GTFS Validator project for schedule (static) files."
+    },
+    {
+     "slug": "conveyal/r5",
+     "estrellas": 410,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-28",
+     "desc": "Developed to power Conveyal's web-based interface for scenario planning and land-use/transport accessibility analysis, R5 is our routing engine for multimodal ("
+    },
+    {
+     "slug": "mapnificent/mapnificent",
+     "estrellas": 408,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2024-04-19",
+     "desc": "Mapnificent shows you areas you can reach with public transport in a given time."
+    },
+    {
+     "slug": "renemarc/home-assistant-config",
+     "estrellas": 367,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2021-10-18",
+     "desc": "🏠 Fully documented Home Assistant configuration for a smart-looking place. 😎 Be sure to ⭐️ my repo and copy ideas!"
+    },
+    {
+     "slug": "daler/gffutils",
+     "estrellas": 322,
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-21",
+     "desc": "GFF and GTF file manipulation and interconversion"
+    },
+    {
+     "slug": "thfylsty/Classic-and-state-of-the-art-image-fusion-methods",
+     "estrellas": 321,
+     "lic_api": null,
+     "pushed_at": "2021-04-05",
+     "desc": "CBF,CVT,DTCWT,GTF,LP,MSVD,RP,Wavelet,CNN,Deepfuse,DenseFuse,FusionGAN,IFCNN,MDlatLRR,DDcGAN,ResNetFusion,NestFuse,NVCE,FusionDN,HybridMSD,PMGI,IFEVIP,StructAwar"
+    },
+    {
+     "slug": "leekchan/gtf",
+     "estrellas": 320,
+     "lic_api": "MIT",
+     "pushed_at": "2019-02-14",
+     "desc": "gtf - a useful set of Golang Template Functions"
+    },
+    {
+     "slug": "ad-freiburg/pfaedle",
+     "estrellas": 308,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-13",
+     "desc": "Precise map-matching for public transit feeds. Generates high-quality GTFS shapes from OSM data."
+    },
+    {
+     "slug": "UDST/urbanaccess",
+     "estrellas": 269,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-10-10",
+     "desc": "A tool for GTFS transit and OSM pedestrian network accessibility analysis by UrbanSim"
+    },
+    {
+     "slug": "ipea/r5r",
+     "estrellas": 251,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-11-09",
+     "desc": ""
+    },
+    {
+     "slug": "OneBusAway/onebusaway-application-modules",
+     "estrellas": 244,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-25",
+     "desc": "The core OneBusAway application suite."
+    },
+    {
+     "slug": "BlinkTagInc/gtfs-to-html",
+     "estrellas": 231,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "Build human readable transit timetables as HTML or PDF from GTFS."
+    },
+    {
+     "slug": "kuanb/peartree",
+     "estrellas": 207,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-28",
+     "desc": "peartree: A library for converting transit data into a directed graph for sketch network analysis."
+    },
+    {
+     "slug": "transitland/transitland-atlas",
+     "estrellas": 204,
+     "lic_api": "CC-BY-4.0",
+     "pushed_at": "2026-12-29",
+     "desc": "an open directory of mobility feeds and operators — powers both Transitland v1 and v2"
+    },
+    {
+     "slug": "Esri/public-transit-tools",
+     "estrellas": 199,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-09-16",
+     "desc": "Tools for working with GTFS public transit data in ArcGIS"
+    },
+    {
+     "slug": "econaxis/time2reach",
+     "estrellas": 196,
+     "lic_api": null,
+     "pushed_at": "2024-03-18",
+     "desc": "Public-transit travel time map"
+    },
+    {
+     "slug": "divonlan/genozip",
+     "estrellas": 192,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-20",
+     "desc": "A modern compressor for genomic files (FASTQ, SAM/BAM/CRAM, VCF, FASTA, GFF/GTF/GVF, 23andMe...), up to 5x better than gzip and faster too"
+    },
+    {
+     "slug": "remix/partridge",
+     "estrellas": 186,
+     "lic_api": "MIT",
+     "pushed_at": "2023-12-03",
+     "desc": "A fast, forgiving GTFS reader built on pandas DataFrames"
+    },
+    {
+     "slug": "OpenTransitTools/gtfsdb",
+     "estrellas": 180,
+     "lic_api": "MPL-2.0",
+     "pushed_at": "2026-09-10",
+     "desc": "GTFS ORM using SQLAlchemy"
+    }
+   ]
+  },
+  "AIXM": {
+   "error": null,
+   "total_count": 194,
+   "fichas": [
+    {
+     "slug": "3l-gee/delorean-aixm",
+     "estrellas": 21,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-09-23",
+     "desc": "ETL tool for AIXM"
+    },
+    {
+     "slug": "cquest/aixmParser",
+     "estrellas": 20,
+     "lic_api": "WTFPL",
+     "pushed_at": "2026-04-21",
+     "desc": "Extract from AIXM 4.5 XML files to json"
+    },
+    {
+     "slug": "aixm/donlon",
+     "estrellas": 16,
+     "lic_api": null,
+     "pushed_at": "2022-11-21",
+     "desc": "A fictitious set of digital AIS data sets complying with the ICAO Aneex 15, 16th edition and the new PANS-AIM provisions, in AIXM 5.1.1 format"
+    },
+    {
+     "slug": "aixm/donlon-outdated-",
+     "estrellas": 14,
+     "lic_api": null,
+     "pushed_at": "2018-10-12",
+     "desc": "Previous AIXM 5.1 Donlon data set. No longer maintained."
+    },
+    {
+     "slug": "svoop/aipp",
+     "estrellas": 14,
+     "lic_api": "MIT",
+     "pushed_at": "2026-03-02",
+     "desc": "AIP parser to convert AIP publications to AIXM or OFMX"
+    },
+    {
+     "slug": "caged/aixmlserialize",
+     "estrellas": 13,
+     "lic_api": null,
+     "pushed_at": "2009-03-08",
+     "desc": "Aims to convert to and from NSXMLDocuments and NSDictionarys on the iPhone (using KissXML) and OS X."
+    },
+    {
+     "slug": "52North/aixm-bindings-sharp",
+     "estrellas": 8,
+     "lic_api": null,
+     "pushed_at": "2024-09-19",
+     "desc": ""
+    },
+    {
+     "slug": "aixm/UML-to-XSD-scripts",
+     "estrellas": 8,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2022-08-09",
+     "desc": "1) The source code of the Java application use to generate the AIXM XML Schema from the AIXM UML using Sparx EA. The script is used for both the core model and "
+    },
+    {
+     "slug": "NW-RCAI/PgAIXM",
+     "estrellas": 7,
+     "lic_api": "MIT",
+     "pushed_at": "2017-07-12",
+     "desc": ""
+    },
+    {
+     "slug": "aixm/mapping_511_51",
+     "estrellas": 7,
+     "lic_api": null,
+     "pushed_at": "2019-02-18",
+     "desc": "AIXM 5.1 <-> 5.1.1 Mapping Scripts"
+    },
+    {
+     "slug": "23J1633/AIxmpGenerator",
+     "estrellas": 7,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-03-10",
+     "desc": "告别繁琐的调色过程，让AI成为你的预调色助手"
+    },
+    {
+     "slug": "52North/aixm-bindings",
+     "estrellas": 6,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2024-09-19",
+     "desc": ""
+    },
+    {
+     "slug": "eurocontrol-swim/aixm-graph",
+     "estrellas": 6,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2023-01-06",
+     "desc": ""
+    },
+    {
+     "slug": "OpenAviationMap/OAM-Data",
+     "estrellas": 6,
+     "lic_api": null,
+     "pushed_at": "2013-05-01",
+     "desc": "OpenAviationMap core AIXM data."
+    },
+    {
+     "slug": "svoop/aixm",
+     "estrellas": 6,
+     "lic_api": "MIT",
+     "pushed_at": "2026-03-02",
+     "desc": "Partial implementation of AIXM (Aeronautical Information Exchange Model) and OFMX (Open FlightMaps eXchange) for Ruby"
+    },
+    {
+     "slug": "devladpopov/aixm-parser",
+     "estrellas": 6,
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-09",
+     "desc": "TypeScript parser for AIXM 5.1.1 aeronautical data with temporal model and GML geometry"
+    },
+    {
+     "slug": "VATGER-Nav/mapbuilder",
+     "estrellas": 5,
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-11",
+     "desc": "A generation utility for EuroScope Ground Radar and TopSky maps and settings using AIXM and KML"
+    },
+    {
+     "slug": "aixm/mapping_52_511",
+     "estrellas": 5,
+     "lic_api": "BSD-2-Clause",
+     "pushed_at": "2025-03-16",
+     "desc": "This repository is dedicated to providing scripts and test files in support to the AIXM 5.1.1 to/from AIXM 5.2 mapping guidelines, as contained in the AIXM 5.2 "
+    },
+    {
+     "slug": "aixm/browser",
+     "estrellas": 5,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-13",
+     "desc": "A graph view application that shows the associations between AIXM feature instances, bi-directionally. "
+    },
+    {
+     "slug": "acebrianjuan/astmops",
+     "estrellas": 5,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2021-11-19",
+     "desc": "ASTMOPS is a command line tool for evaluating the performance of A-SMGCS sensors at airports"
+    },
+    {
+     "slug": "skymerse/pyaixm",
+     "estrellas": 4,
+     "lic_api": null,
+     "pushed_at": "2025-07-04",
+     "desc": "AIXM python bindings."
+    },
+    {
+     "slug": "Humanic-ai/aixmarketing",
+     "estrellas": 4,
+     "lic_api": "MIT",
+     "pushed_at": "2026-04-30",
+     "desc": "Write Email Campaigns with Claude Code and Skills"
+    },
+    {
+     "slug": "Akaflieg-Freiburg/enrouteServer",
+     "estrellas": 4,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-24",
+     "desc": "Scripts to set up a server to provide map data to the app \"Enroute Flight Navigation\""
+    },
+    {
+     "slug": "workingDog/AIXM",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2016-02-15",
+     "desc": "AIXM xsd"
+    },
+    {
+     "slug": "BPascal-91/openairParser",
+     "estrellas": 3,
+     "lic_api": "WTFPL",
+     "pushed_at": "2026-04-21",
+     "desc": "Extract from OpenAir (Airspace and Terrain description language) files to AIXM (Aeronautical Information Exchange Modele) files"
+    },
+    {
+     "slug": "openAIP/openaip-yaixm-to-geojson",
+     "estrellas": 3,
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-20",
+     "desc": "Converts YAIXM to GeoJSON. YAIXM is a simplified version of the FAA/EUROCONTOL Aeronautical Information Exchange Model (AIXM) using YAML."
+    },
+    {
+     "slug": "BPascal-91/poaff",
+     "estrellas": 3,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2023-12-30",
+     "desc": "Paragliding OpenAir French Files"
+    },
+    {
+     "slug": "urmjs/aixmParser",
+     "estrellas": 2,
+     "lic_api": "WTFPL",
+     "pushed_at": "2020-05-10",
+     "desc": "Extract from AIXM (Aeronautical Information Exchange Modele) files to GeoJSON (Geographic JSON) and Openair files"
+    },
+    {
+     "slug": "aixmyu/aixmyuQRgen",
+     "estrellas": 2,
+     "lic_api": "MIT",
+     "pushed_at": "2025-10-18",
+     "desc": "QR Generator Webapp"
+    },
+    {
+     "slug": "aixm/verification-service",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2024-10-20",
+     "desc": "This repository is dedicated to the development of material that is related to AIXM data set validation services. Initially used for developing test data sets f"
+    }
+   ]
+  },
+  "FIXM": {
+   "error": null,
+   "total_count": 5042,
+   "fichas": [
+    {
+     "slug": "google-research/fixmatch",
+     "estrellas": 1216,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2024-07-30",
+     "desc": "A simple method to perform semi-supervised learning with limited data."
+    },
+    {
+     "slug": "jshint/fixmyjs",
+     "estrellas": 962,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2016-12-07",
+     "desc": "Automatically fix silly lint errors."
+    },
+    {
+     "slug": "kekmodel/FixMatch-pytorch",
+     "estrellas": 799,
+     "lic_api": "MIT",
+     "pushed_at": "2023-05-11",
+     "desc": "Unofficial PyTorch implementation of \"FixMatch: Simplifying Semi-Supervised Learning with Consistency and Confidence\""
+    },
+    {
+     "slug": "mysociety/fixmystreet",
+     "estrellas": 632,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-24",
+     "desc": "This is mySociety's popular map-based reporting platform: easy to install in new countries and regions"
+    },
+    {
+     "slug": "addyosmani/sublime-fixmyjs",
+     "estrellas": 246,
+     "lic_api": "MIT",
+     "pushed_at": "2016-02-26",
+     "desc": "SublimeText package for FixMyJS"
+    },
+    {
+     "slug": "JohnPostlethwait/fixme",
+     "estrellas": 209,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-11",
+     "desc": "Scan for NOTE, OPTIMIZE, TODO, HACK, XXX, FIXME, and BUG comments within your source, and print them to stdout so you can deal with them."
+    },
+    {
+     "slug": "LeeDoYup/FixMatch-pytorch",
+     "estrellas": 202,
+     "lic_api": "MIT",
+     "pushed_at": "2021-04-12",
+     "desc": "Unofficial Pytorch code for  \"FixMatch: Simplifying Semi-Supervised Learning with Consistency and Confidence\" in NeurIPS'20. This repo contains reproduced check"
+    },
+    {
+     "slug": "henrik/fixme",
+     "estrellas": 85,
+     "lic_api": null,
+     "pushed_at": "2026-11-16",
+     "desc": "FIXME comments that raise after a certain point in time."
+    },
+    {
+     "slug": "sindresorhus/atom-fixmyjs",
+     "estrellas": 84,
+     "lic_api": "MIT",
+     "pushed_at": "2021-01-23",
+     "desc": "[DEPRECATED] Automagically fix JSHint lint warnings"
+    },
+    {
+     "slug": "MrSpideyNihal/FixMySlop",
+     "estrellas": 71,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-03",
+     "desc": "The slop linter for the AI-agent era: catch AI slop in UI and code in milliseconds, then let your agent fix it."
+    },
+    {
+     "slug": "ruanyl/vim-fixmyjs",
+     "estrellas": 69,
+     "lic_api": "MIT",
+     "pushed_at": "2018-03-13",
+     "desc": "vim fixmyjs - auto fix your javascript using fixmyjs/eslint/tslint/jscs"
+    },
+    {
+     "slug": "rolandwalker/fixmee",
+     "estrellas": 66,
+     "lic_api": null,
+     "pushed_at": "2023-04-15",
+     "desc": "Quickly navigate to FIXME notices in Emacs"
+    },
+    {
+     "slug": "kirjs/gulp-fixmyjs",
+     "estrellas": 66,
+     "lic_api": "MIT",
+     "pushed_at": "2017-05-24",
+     "desc": "Automatically fix JSHint results with fixmyjs"
+    },
+    {
+     "slug": "visiblegovernment/django-fixmystreet",
+     "estrellas": 54,
+     "lic_api": null,
+     "pushed_at": "2011-11-01",
+     "desc": "A django port of MySociety's FixMyStreet, maintained by VisibleGovernment.ca"
+    },
+    {
+     "slug": "jonschlinkert/grunt-fixmyjs",
+     "estrellas": 51,
+     "lic_api": "MIT",
+     "pushed_at": "2015-02-21",
+     "desc": "Automatically fix js-hint errors."
+    },
+    {
+     "slug": "mysociety/fixmystreet-mobile",
+     "estrellas": 50,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2023-04-20",
+     "desc": "Cordova application for making reports to FixMyStreet"
+    },
+    {
+     "slug": "valencebond/FixMatch_pytorch",
+     "estrellas": 48,
+     "lic_api": "MIT",
+     "pushed_at": "2022-06-22",
+     "desc": "Unofficial PyTorch implementation of \"FixMatch: Simplifying Semi-Supervised Learning with Consistency and Confidence\""
+    },
+    {
+     "slug": "henrik/fixme-elixir",
+     "estrellas": 48,
+     "lic_api": null,
+     "pushed_at": "2020-06-20",
+     "desc": "FIXME comments that raise after a certain point in time."
+    },
+    {
+     "slug": "tysonjh/fixme",
+     "estrellas": 46,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2014-05-22",
+     "desc": "Date based compiler warnings & errors for FIXMEs"
+    },
+    {
+     "slug": "gchandra10/rust-fixme",
+     "estrellas": 45,
+     "lic_api": null,
+     "pushed_at": "2022-11-18",
+     "desc": "Fix the simple rust script as shown in README.md"
+    },
+    {
+     "slug": "hypeapps/FixMath",
+     "estrellas": 43,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2017-03-14",
+     "desc": "Android game: FixMath it's mathematical game in which your task is to fix math calculations."
+    },
+    {
+     "slug": "ossn/fixme",
+     "estrellas": 38,
+     "lic_api": null,
+     "pushed_at": "2022-12-09",
+     "desc": "Easily find open source projects that are a good fit for your skills and abilities"
+    },
+    {
+     "slug": "mysociety/fixmytransport",
+     "estrellas": 37,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2015-07-22",
+     "desc": "A site focussed on connecting and empowering people who share transport problems of different kinds."
+    },
+    {
+     "slug": "rshariffdeen/FixMorph",
+     "estrellas": 37,
+     "lic_api": "MIT",
+     "pushed_at": "2025-04-09",
+     "desc": "FixMorph is a morphing tool for C source codes which supports automated code-transfer"
+    },
+    {
+     "slug": "CoinCheung/fixmatch-pytorch",
+     "estrellas": 36,
+     "lic_api": "MIT",
+     "pushed_at": "2020-08-18",
+     "desc": "90%+ with 40 labels. please see the readme for details."
+    },
+    {
+     "slug": "qltysh-archive/codeclimate-fixme",
+     "estrellas": 35,
+     "lic_api": "MIT",
+     "pushed_at": "2025-04-23",
+     "desc": "A codeclimate engine for finding things you should fix."
+    },
+    {
+     "slug": "Unity-X/FixMath",
+     "estrellas": 35,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-07-30",
+     "desc": "A fixed-point math library similar to unity.mathematics"
+    },
+    {
+     "slug": "MHimken/FixMyADMX",
+     "estrellas": 33,
+     "lic_api": "MIT",
+     "pushed_at": "2026-06-30",
+     "desc": "Fix ADMX files before uploading them to Intune"
+    },
+    {
+     "slug": "TruX-DTF/fixminer_source",
+     "estrellas": 31,
+     "lic_api": "MIT",
+     "pushed_at": "2022-12-14",
+     "desc": "Mining Relevant Fix Patterns for Automated Program Repair "
+    },
+    {
+     "slug": "aryamthecodebreaker/FixMap",
+     "estrellas": 28,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-23",
+     "desc": "Local-first repo maps for coding agents—ranked files, test routes, risks, CLI/MCP/GitHub Action, and public GitHub URLs."
+    }
+   ]
+  },
+  "OCPI": {
+   "error": null,
+   "total_count": 460,
+   "fichas": [
+    {
+     "slug": "ocpi/ocpi",
+     "estrellas": 608,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-11-26",
+     "desc": "The Open Charge Point Interface (OCPI) allows for a scalable, automated roaming setup between Charge Point Operators and e-Mobility Service Providers. It suppor"
+    },
+    {
+     "slug": "juherr/awesome-ev-charging",
+     "estrellas": 189,
+     "lic_api": "CC0-1.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Awesome list of tools for Electric Vehicles"
+    },
+    {
+     "slug": "TECHS-Technological-Solutions/ocpi",
+     "estrellas": 64,
+     "lic_api": "MIT",
+     "pushed_at": "2025-12-26",
+     "desc": "Python implementation of the Open Charge Point Interface (OCPI)"
+    },
+    {
+     "slug": "EVtivity/evtivity-csms",
+     "estrellas": 45,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-28",
+     "desc": "An OCPP 1.6 and 2.1 compliant Charging Station Management System for managing EV charging infrastructure. Handles real-time WebSocket communication with chargin"
+    },
+    {
+     "slug": "tandemdrive/ocpi-tariffs",
+     "estrellas": 40,
+     "lic_api": null,
+     "pushed_at": "2025-03-19",
+     "desc": "OCPI tariff calculations"
+    },
+    {
+     "slug": "IZIVIA/ocpi-toolkit",
+     "estrellas": 38,
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-29",
+     "desc": "a Kotlin library to perform OCPI operations - **not affiliated with EVRoaming Foundation**"
+    },
+    {
+     "slug": "ocpi/ocpi-tool",
+     "estrellas": 33,
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-17",
+     "desc": "A tool for exporting data from OCPI platforms"
+    },
+    {
+     "slug": "OpenChargingCloud/WWCP_OCPI",
+     "estrellas": 29,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Communication between the World Wide Charging Protocol (WWCP) and the Open Charge Point Interface (OCPI v2.1.1, v2.2.1, v2.3.0, v3.0)."
+    },
+    {
+     "slug": "BitzArt/OCPI.Net",
+     "estrellas": 28,
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-30",
+     "desc": "OCPI implementation for .Net"
+    },
+    {
+     "slug": "ShepardSiegel/ocpi",
+     "estrellas": 25,
+     "lic_api": "LGPL-3.0",
+     "pushed_at": "2016-10-19",
+     "desc": "Semi-private RTL development upstream of OpenCPI - this is *not* the OpenCPI repo!"
+    },
+    {
+     "slug": "ChargeMap/ocpi-protocol",
+     "estrellas": 23,
+     "lic_api": null,
+     "pushed_at": "2021-11-12",
+     "desc": "OCPI protocol"
+    },
+    {
+     "slug": "citrineos/citrineos-ocpi",
+     "estrellas": 23,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-23",
+     "desc": "Support for OCPI built on top of core CitrineOS"
+    },
+    {
+     "slug": "solidstudiosh/ocpi-schema",
+     "estrellas": 20,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-10-23",
+     "desc": "JSON-Schema generator for OCPI 2.1.1 onwards"
+    },
+    {
+     "slug": "ShellRechargeSolutionsEU/ocpi-endpoints",
+     "estrellas": 15,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2021-07-29",
+     "desc": "NewMotion implementation of common endpoints of the OCPI protocol, using Scala"
+    },
+    {
+     "slug": "extrawest/Extrawest-OCPI-2.2.1",
+     "estrellas": 13,
+     "lic_api": null,
+     "pushed_at": "2023-08-29",
+     "desc": ""
+    },
+    {
+     "slug": "tzi-app/tzi-OCTT",
+     "estrellas": 12,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-16",
+     "desc": "Open OCTT implementation"
+    },
+    {
+     "slug": "extrawest/Extrawest-OCPI-2.2.1-CPO-Server",
+     "estrellas": 11,
+     "lic_api": "MIT",
+     "pushed_at": "2024-03-11",
+     "desc": "Library allows to implement CPO's application following OCPI-2.2.1 Specification by reusing pre-created models, controllers etc."
+    },
+    {
+     "slug": "GLCharge/ocpi",
+     "estrellas": 11,
+     "lic_api": "MIT",
+     "pushed_at": "2024-04-19",
+     "desc": "Golang Open Charging Interface Protocol client "
+    },
+    {
+     "slug": "extrawest/extrawest_ocpi",
+     "estrellas": 11,
+     "lic_api": "MIT",
+     "pushed_at": "2025-07-16",
+     "desc": "Python implementation of Open Charge Point Interface (OCPI) protocol based on fastapi."
+    },
+    {
+     "slug": "savekar-ev/OCPI-2.2.1-EMSP-Simulator",
+     "estrellas": 11,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-05-07",
+     "desc": "A lightweight Python-based OCPI 2.2.1 EMSP Simulator to validate CPO protocol correctness, credentials handshake, and schema compliance"
+    },
+    {
+     "slug": "stromenergy/strom",
+     "estrellas": 11,
+     "lic_api": "MIT",
+     "pushed_at": "2023-05-20",
+     "desc": "A FOSS lightning/nostr enabled OCPP bridge"
+    },
+    {
+     "slug": "Llocer/llocer_ocpi",
+     "estrellas": 10,
+     "lic_api": "LGPL-2.1",
+     "pushed_at": "2024-09-29",
+     "desc": "openEV OCPI 2.2.1 implementation"
+    },
+    {
+     "slug": "NOWUM/pyOCPI",
+     "estrellas": 10,
+     "lic_api": "MIT",
+     "pushed_at": "2025-03-19",
+     "desc": ""
+    },
+    {
+     "slug": "elumobility/ocpi-python",
+     "estrellas": 9,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-10-29",
+     "desc": "A modern Python implementation of the Open Charge Point Interface (OCPI) protocol with FastAPI. Supports OCPI 2.3.0, 2.2.1, and 2.1.1 with Pydantic v2."
+    },
+    {
+     "slug": "powerly-ev/open-ev-charge-android-app",
+     "estrellas": 9,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-01",
+     "desc": "Powerly Open EV Charge — Android App"
+    },
+    {
+     "slug": "numocityadmin/ocpi-probe",
+     "estrellas": 8,
+     "lic_api": "MIT",
+     "pushed_at": "2023-08-09",
+     "desc": ""
+    },
+    {
+     "slug": "kwtycoon/kilowatt-tycoon",
+     "estrellas": 8,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-26",
+     "desc": "Run an EV charging network where nothing ever goes according to plan."
+    },
+    {
+     "slug": "extrawest/Extrawest-OCPI-2.2.1-EMSP-Server",
+     "estrellas": 7,
+     "lic_api": "MIT",
+     "pushed_at": "2024-02-29",
+     "desc": "Library allows to implement eMSP's application following OCPI-2.2.1 Specification by reusing pre-created models, controllers etc."
+    },
+    {
+     "slug": "paralin/ocpipe",
+     "estrellas": 7,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-26",
+     "desc": "structured prompts ft. Zod"
+    },
+    {
+     "slug": "hyndex/node-ocpi",
+     "estrellas": 7,
+     "lic_api": null,
+     "pushed_at": "2023-12-26",
+     "desc": ""
+    }
+   ]
+  },
+  "ITxPT": {
+   "error": null,
+   "total_count": 10,
+   "fichas": [
+    {
+     "slug": "ITxPT/S03",
+     "estrellas": 4,
+     "lic_api": null,
+     "pushed_at": "2026-10-15",
+     "desc": "Backoffice Architecture specifications"
+    },
+    {
+     "slug": "keolis-metropole-orleans/ITxPT",
+     "estrellas": 2,
+     "lic_api": "MIT",
+     "pushed_at": "2021-08-26",
+     "desc": ""
+    },
+    {
+     "slug": "LMontalbano/Tests_Services_ITxPT",
+     "estrellas": 1,
+     "lic_api": "MIT",
+     "pushed_at": "2021-08-20",
+     "desc": ""
+    },
+    {
+     "slug": "RuterNo/ota-schemas",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2021-03-05",
+     "desc": "Schemas that describe over-the-air messages exchanged between PTA BO and public transport running ITxPT"
+    },
+    {
+     "slug": "atoropov/itxpt_avms_server",
+     "estrellas": 1,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2021-07-02",
+     "desc": ""
+    },
+    {
+     "slug": "Bradley-Akers-vontas/ITxPT",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-07-29",
+     "desc": "ITxPT communication"
+    },
+    {
+     "slug": "A-Fromell-Private/itxpt-free",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2024-10-11",
+     "desc": "Free tools related to ITxPT (IT for Public Transport)"
+    },
+    {
+     "slug": "MetricTriStarDev/ITxPT-Mock-WebPages",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2024-08-26",
+     "desc": ""
+    },
+    {
+     "slug": "NiklasBroden/itxpt-docs-comments",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-04-22",
+     "desc": "GitHub Discussions backend for ITxPT doc-center comments (via giscus)"
+    },
+    {
+     "slug": "LassiHeikkila/xstatusParsing",
+     "estrellas": 0,
+     "lic_api": "MIT",
+     "pushed_at": "2021-04-20",
+     "desc": "Javascript implementation of ITxPT ModuleInventory xstatus parsing"
+    }
+   ]
+  },
+  "SIRI": {
+   "error": null,
+   "total_count": 25619,
+   "fichas": [
+    {
+     "slug": "homebridge/homebridge",
+     "estrellas": 25594,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-28",
+     "desc": "HomeKit support for the impatient."
+    },
+    {
+     "slug": "NSRingo/iRingo",
+     "estrellas": 10687,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-03-27",
+     "desc": "解锁完整的 Apple功能和集成服务"
+    },
+    {
+     "slug": "omlahore/RemoveMacAI",
+     "estrellas": 7028,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be und"
+    },
+    {
+     "slug": "DopplerHQ/awesome-bots",
+     "estrellas": 4223,
+     "lic_api": null,
+     "pushed_at": "2024-07-03",
+     "desc": "The most awesome list about bots ⭐️🤖"
+    },
+    {
+     "slug": "Yue-Yang/ChatGPT-Siri",
+     "estrellas": 3657,
+     "lic_api": "MIT",
+     "pushed_at": "2026-02-27",
+     "desc": "Shortcuts for Siri using ChatGPT API, supports continuous conversations, configure the API key & save chat records. 由 ChatGPT API 模型驱动的智能 Siri，支持连续对话，配置API key，"
+    },
+    {
+     "slug": "SirilLM/siri-llm",
+     "estrellas": 2930,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-20",
+     "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
+    },
+    {
+     "slug": "homebridge/hap-nodejs",
+     "estrellas": 2719,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-22",
+     "desc": "Node.js implementation of the HomeKit Accessory Protocol (HAP)"
+    },
+    {
+     "slug": "homebridge/docker-homebridge",
+     "estrellas": 2692,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Homebridge Docker. HomeKit support for the impatient using Docker on x86_64, Raspberry Pi (ARM64). Includes ffmpeg + libfdk-aac. "
+    },
+    {
+     "slug": "plamoni/SiriProxy",
+     "estrellas": 2107,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2016-09-30",
+     "desc": "A (tampering) proxy server for Apple's Siri"
+    },
+    {
+     "slug": "yushu-ing/MacOverseas",
+     "estrellas": 2020,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-28",
+     "desc": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence"
+    },
+    {
+     "slug": "kopiro/siriwave",
+     "estrellas": 1731,
+     "lic_api": "MIT",
+     "pushed_at": "2024-06-18",
+     "desc": "The Apple® Siri wave-form replicated in a JS library."
+    },
+    {
+     "slug": "SiriusScan/Sirius",
+     "estrellas": 1708,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-26",
+     "desc": ""
+    },
+    {
+     "slug": "Daiyimo/Access-chatGPT-in-Siri",
+     "estrellas": 1702,
+     "lic_api": "MIT",
+     "pushed_at": "2023-10-25",
+     "desc": "chatGPT全方面接入指南"
+    },
+    {
+     "slug": "EvanBacon/expo-apple-targets",
+     "estrellas": 1417,
+     "lic_api": null,
+     "pushed_at": "2026-11-08",
+     "desc": "Config Plugin to setup Apple targets"
+    },
+    {
+     "slug": "sdkcarlos/artyom.js",
+     "estrellas": 1264,
+     "lic_api": "MIT",
+     "pushed_at": "2023-01-24",
+     "desc": "A voice control - voice commands - speech recognition and speech synthesis javascript library. Create your own siri,google now or cortana with Google Chrome wit"
+    },
+    {
+     "slug": "sirixdb/sirix",
+     "estrellas": 1225,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-12-29",
+     "desc": "Open-source bitemporal database for JSON and XML. Every commit is an immutable revision: query any past state, diff any two revisions field by field, and undo c"
+    },
+    {
+     "slug": "sirius-db/sirius",
+     "estrellas": 1165,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "GPU-native SQL engine"
+    },
+    {
+     "slug": "stefanceriu/SCSiriWaveformView",
+     "estrellas": 1094,
+     "lic_api": "MIT",
+     "pushed_at": "2023-04-19",
+     "desc": "UIView subclass that reproduces the waveform effect seen in Siri on iOS 7."
+    },
+    {
+     "slug": "toblum/McLighting",
+     "estrellas": 1044,
+     "lic_api": "MIT",
+     "pushed_at": "2024-01-01",
+     "desc": "The ESP8266 based multi-client lighting gadget"
+    },
+    {
+     "slug": "Luligu/matterbridge",
+     "estrellas": 1031,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-27",
+     "desc": "Matterbridge plugin manager for Matter"
+    },
+    {
+     "slug": "mhogomchungu/sirikali",
+     "estrellas": 1025,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-29",
+     "desc": "A Qt/C++ GUI front end to sshfs, ecryptfs-simple, cryfs, gocryptfs, securefs, fscrypt and encfs"
+    },
+    {
+     "slug": "darkalfx/requestrr",
+     "estrellas": 900,
+     "lic_api": "MIT",
+     "pushed_at": "2024-01-06",
+     "desc": "Requestrr is a chatbot used to simplify using services like Sonarr/Radarr/Ombi via the use of chat. Current platform is Discord only, but the bot was built arou"
+    },
+    {
+     "slug": "kevinzhow/Waver",
+     "estrellas": 790,
+     "lic_api": "MIT",
+     "pushed_at": "2018-01-04",
+     "desc": "Siri like waver"
+    },
+    {
+     "slug": "vinhnx/Clendar",
+     "estrellas": 749,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-02",
+     "desc": "Clendar - Minimal Calendar app. Written in SwiftUI."
+    },
+    {
+     "slug": "alexander-akhmetov/python-shortcuts",
+     "estrellas": 667,
+     "lic_api": "MIT",
+     "pushed_at": "2024-04-15",
+     "desc": "Create Siri Shortcuts with Python"
+    },
+    {
+     "slug": "motis-project/motis",
+     "estrellas": 667,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "multimodal routing, geocoding, and map tiles"
+    },
+    {
+     "slug": "MontanaFlossCo/Flint",
+     "estrellas": 620,
+     "lic_api": "MIT",
+     "pushed_at": "2023-08-01",
+     "desc": "The Flint framework for building apps on Apple platforms using Feature Driven Development"
+    },
+    {
+     "slug": "homebridge-plugins/homebridge-govee",
+     "estrellas": 594,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "Homebridge plugin to integrate Govee devices into HomeKit."
+    },
+    {
+     "slug": "applidium/Cracking-Siri",
+     "estrellas": 574,
+     "lic_api": null,
+     "pushed_at": "2011-11-14",
+     "desc": "Files we used to reverse-engineer Siri"
+    },
+    {
+     "slug": "parker-stephens/siriusxm-activator",
+     "estrellas": 545,
+     "lic_api": null,
+     "pushed_at": "2025-08-13",
+     "desc": ""
+    }
+   ]
+  },
+  "ACRIS": {
+   "error": null,
+   "total_count": 252,
+   "fichas": [
+    {
+     "slug": "fitnr/acris-download",
+     "estrellas": 69,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2022-01-09",
+     "desc": "Download NYC real estate transaction data and drop it in a database"
+    },
+    {
+     "slug": "acrispteixeira/acrispteixeira",
+     "estrellas": 12,
+     "lic_api": null,
+     "pushed_at": "2026-02-01",
+     "desc": ""
+    },
+    {
+     "slug": "talos/acris-bigquery",
+     "estrellas": 11,
+     "lic_api": null,
+     "pushed_at": "2014-10-19",
+     "desc": "Grab ACRIS data from the NYC Open Data Portal and put it on BigQuery for faster analysis"
+    },
+    {
+     "slug": "ACIWorld/ACRIS_Seamless_Travel",
+     "estrellas": 7,
+     "lic_api": null,
+     "pushed_at": "2022-03-10",
+     "desc": "REST-based webservice for providing airport, airline, flight, and service information as well as allow direct booking of services."
+    },
+    {
+     "slug": "jwcxz/ACRIS",
+     "estrellas": 7,
+     "lic_api": null,
+     "pushed_at": "2021-12-09",
+     "desc": "A Flexible High-Power LED Controller"
+    },
+    {
+     "slug": "clhenrick/nyc-property-extractor",
+     "estrellas": 6,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2016-01-17",
+     "desc": "Node JS App for providing map based interaction with NYC's Map Pluto and Acris datasets."
+    },
+    {
+     "slug": "ezramechaber/acris-scraper",
+     "estrellas": 6,
+     "lic_api": null,
+     "pushed_at": "2026-03-30",
+     "desc": ""
+    },
+    {
+     "slug": "talos/acris-schema",
+     "estrellas": 5,
+     "lic_api": null,
+     "pushed_at": "2013-11-14",
+     "desc": "postgres schema for ACRIS"
+    },
+    {
+     "slug": "ResidentMario/acris",
+     "estrellas": 5,
+     "lic_api": null,
+     "pushed_at": "2016-08-08",
+     "desc": "Overview of the New York City Department of Finance's ACRIS dataset(s)."
+    },
+    {
+     "slug": "hvtuananh/nyc_acris",
+     "estrellas": 5,
+     "lic_api": null,
+     "pushed_at": "2013-11-18",
+     "desc": "Script to query and integrate NYC ACRIS and other city agencies data"
+    },
+    {
+     "slug": "Acris/blog",
+     "estrellas": 4,
+     "lic_api": null,
+     "pushed_at": "2026-12-04",
+     "desc": "Acris' Blog"
+    },
+    {
+     "slug": "seges/acris",
+     "estrellas": 4,
+     "lic_api": null,
+     "pushed_at": "2018-08-21",
+     "desc": "AcrIS is a modern framework serving as a base for applications, web sites and portals. It provides various tools and libraries to ease daily development. Build "
+    },
+    {
+     "slug": "soerlemans/acris",
+     "estrellas": 4,
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-10",
+     "desc": "Acris is a compiler project for a systems programming language aimed at interoperability with multiple languages."
+    },
+    {
+     "slug": "nfproc/connect_with_pynq",
+     "estrellas": 4,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2022-05-12",
+     "desc": "Sources for ACRi Blog Course 21Q1.01B"
+    },
+    {
+     "slug": "ACIWorld/ACRIS",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2020-09-04",
+     "desc": "ACRIS"
+    },
+    {
+     "slug": "espidev/acris-web",
+     "estrellas": 3,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2023-07-18",
+     "desc": "Acris - music aggregation, in the cloud (frontend)"
+    },
+    {
+     "slug": "espidev/acris",
+     "estrellas": 3,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2023-07-20",
+     "desc": "Acris - Open source music aggregation server"
+    },
+    {
+     "slug": "Acrisel/acris",
+     "estrellas": 3,
+     "lic_api": "MIT",
+     "pushed_at": "2018-01-21",
+     "desc": "python programming library"
+    },
+    {
+     "slug": "nfproc/hdmi_sender",
+     "estrellas": 3,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2020-10-13",
+     "desc": "AXI-Stream Video Test Pattern Sender IP (for ACRi Blog)"
+    },
+    {
+     "slug": "chriswhong/acris-tiff-converter",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2015-11-12",
+     "desc": "Hacking around on-the-fly conversion of ACRIS tiff images"
+    },
+    {
+     "slug": "smart-data-models/dataModel.ACRIS",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2026-12-24",
+     "desc": "Data models related to ACRIS (ACIs Community Recommended Information Services) "
+    },
+    {
+     "slug": "ACrispyCookie/ACrispyCookie",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2026-12-29",
+     "desc": ""
+    },
+    {
+     "slug": "nfproc/stencil_coproc",
+     "estrellas": 2,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2020-11-05",
+     "desc": "Stencil Computation Coprocessor (for ACRi Blog)"
+    },
+    {
+     "slug": "andreleblanc11/Microwave-Cancer-Ablation-Software",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2023-03-02",
+     "desc": "ACRI (Atlantic Cancer Research Institute)"
+    },
+    {
+     "slug": "soerlemans/acris-mode",
+     "estrellas": 2,
+     "lic_api": "MIT",
+     "pushed_at": "2026-03-11",
+     "desc": "Emacs minor mode for editing crowlang source files."
+    },
+    {
+     "slug": "talos/acris-graphs",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2015-11-15",
+     "desc": ""
+    },
+    {
+     "slug": "Acrisel/acrisel.github.io",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2018-01-01",
+     "desc": "Acrisel's github page"
+    },
+    {
+     "slug": "INERATE/acri",
+     "estrellas": 2,
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-13",
+     "desc": "acri — Agent Capability Resolution Interface. Client-side, provider-agnostic tool resolution for models without native tool search. DNS resolves a name to an ad"
+    },
+    {
+     "slug": "bn4uc/visualizing-nyc-housing",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2019-03-12",
+     "desc": "Exploring NYC ACRIS and HMDA data through visualizations. "
+    },
+    {
+     "slug": "ACristinaG/ACristinaG",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2021-07-23",
+     "desc": "Config files for my GitHub profile."
+    }
+   ]
+  },
+  "ARINC": {
+   "error": null,
+   "total_count": 646,
+   "fichas": [
+    {
+     "slug": "jack-laverty/arinc424",
+     "estrellas": 105,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-28",
+     "desc": "A library for ARINC-424, the international standard file format for aircraft navigation data."
+    },
+    {
+     "slug": "aeroneous/PyARINC429",
+     "estrellas": 93,
+     "lic_api": "MIT",
+     "pushed_at": "2018-07-17",
+     "desc": "Discover PyARINC429, a simple Python module for encoding and decoding ARINC 429 digital information."
+    },
+    {
+     "slug": "arineng/arincli",
+     "estrellas": 54,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2023-03-23",
+     "desc": "Ruby commands for ARIN's Reg-RWS and Whois-RWS"
+    },
+    {
+     "slug": "airbus/a653lib",
+     "estrellas": 44,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-11-05",
+     "desc": "ARINC 653 POSIX based library"
+    },
+    {
+     "slug": "ccxtechnologies/driver-avionics",
+     "estrellas": 32,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-21",
+     "desc": "ARINC-429 Driver for Linux"
+    },
+    {
+     "slug": "osnosn/FlightDataDecode",
+     "estrellas": 29,
+     "lic_api": "LGPL-2.1",
+     "pushed_at": "2024-07-01",
+     "desc": "Flight Data Decode, 解析,解码,译码 原始QAR数据 raw.dat 文件。ARINC 429 573 717 767. AGS."
+    },
+    {
+     "slug": "malstraem/arinc424.net",
+     "estrellas": 25,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-24",
+     "desc": "A standalone ARINC 424 parser that allows you to read aeronautical data in an object-oriented way."
+    },
+    {
+     "slug": "jojo2357/flightgear-star-sid-manager",
+     "estrellas": 25,
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2026-12-24",
+     "desc": "Parses ARINC 424 for FREE"
+    },
+    {
+     "slug": "neonbjb/RaspPiArinc429",
+     "estrellas": 22,
+     "lic_api": null,
+     "pushed_at": "2019-01-28",
+     "desc": "ARINC429 Driver Code for Raspberry Pi"
+    },
+    {
+     "slug": "adubey14/arinc653emulator",
+     "estrellas": 21,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2019-07-24",
+     "desc": "This code base contains a linux emulator for the ARINC-653 operating system services"
+    },
+    {
+     "slug": "CCCCCCCCCChen/Multi-aircraft-conflict-resolution-based-on-multi-agent-reinforcement-learning",
+     "estrellas": 19,
+     "lic_api": "MIT",
+     "pushed_at": "2022-04-24",
+     "desc": "The source code is the entry for 2022 EUROCONTROL Air Transport Innovation Network Innovation Masterclass. The reinforcement learning model and algorithm are pr"
+    },
+    {
+     "slug": "lfarcaro/ARINC653_ARMV7A_AM335X",
+     "estrellas": 18,
+     "lic_api": "BSD-2-Clause",
+     "pushed_at": "2023-08-10",
+     "desc": "Real-Time Operating System (RTOS) for Texas Instruments AM335X Sitara Cortex-A8 (ARMv7-A) single-core SoCs (BeagleBone, BeagleBone Black and similars) based on "
+    },
+    {
+     "slug": "sv18/arinc424",
+     "estrellas": 17,
+     "lic_api": null,
+     "pushed_at": "2018-09-14",
+     "desc": "ARINC 424 parser written in Go"
+    },
+    {
+     "slug": "RossWorks/ARINC429",
+     "estrellas": 17,
+     "lic_api": null,
+     "pushed_at": "2022-03-17",
+     "desc": "Python module for decoding Arinc 429 frames"
+    },
+    {
+     "slug": "stewbond/openarinc",
+     "estrellas": 16,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2016-10-12",
+     "desc": "Implementation of Arinc standards including A429"
+    },
+    {
+     "slug": "DanieleSgroi/ARINC-429-TX",
+     "estrellas": 16,
+     "lic_api": null,
+     "pushed_at": "2021-03-11",
+     "desc": "Arduino based ARINC 429 Transmitter"
+    },
+    {
+     "slug": "lfarcaro/ARINC653_ARMV7A_Z7000",
+     "estrellas": 15,
+     "lic_api": "BSD-2-Clause",
+     "pushed_at": "2023-08-10",
+     "desc": "Real-Time Operating System (RTOS) for Xilinx Zynq-7000 Cortex-A9 (ARMv7-A) multi-core SoCs (ZedBoard, PicoZed, MicroZed and similars) based on the ARINC 653 Par"
+    },
+    {
+     "slug": "ncormia/FrankenVerter",
+     "estrellas": 15,
+     "lic_api": null,
+     "pushed_at": "2012-05-25",
+     "desc": "ARINC 429 to NMEA converter"
+    },
+    {
+     "slug": "musashin/Py429",
+     "estrellas": 15,
+     "lic_api": "MIT",
+     "pushed_at": "2014-01-05",
+     "desc": "An simple helper to code/decode ARINC 429 labels."
+    },
+    {
+     "slug": "Art-ut-Kia/NAV-429-tester",
+     "estrellas": 15,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2020-03-18",
+     "desc": "Means (HW + SW) for testing Naveol \"Nav429\" ARINC 429 Arduino Shield"
+    },
+    {
+     "slug": "arinrare/ArinCapture3D",
+     "estrellas": 15,
+     "lic_api": "MIT",
+     "pushed_at": "2026-03-05",
+     "desc": "A system tray app that can run in real time a 3D SBS view that shows depth, like a 3D movie. This can be viewed in a VR Headset using an application such as Vir"
+    },
+    {
+     "slug": "osnosn/FlightDataDecode2",
+     "estrellas": 14,
+     "lic_api": "LGPL-2.1",
+     "pushed_at": "2025-04-07",
+     "desc": "Flight Data Decode2, 解析,解码,译码 原始QAR数据 raw.dat 文件。ARINC 429 573 717. Airfase."
+    },
+    {
+     "slug": "BernardLeclerc/ARINC-424",
+     "estrellas": 13,
+     "lic_api": "Unlicense",
+     "pushed_at": "2021-01-18",
+     "desc": "ARINC-424 C++ Decoders, Librairies, and Utilities"
+    },
+    {
+     "slug": "CurdZechmeister/ARINC429DeviceDriver",
+     "estrellas": 13,
+     "lic_api": null,
+     "pushed_at": "2012-12-14",
+     "desc": "Flight Simulator ARINC 429 Device Driver for MAC OSX "
+    },
+    {
+     "slug": "robertjkeller/PyARINC424",
+     "estrellas": 12,
+     "lic_api": "MIT",
+     "pushed_at": "2025-05-07",
+     "desc": "PyARINC424 is a Python application that parses ARINC-424 data (such as FAA CIFP) and imports it into a SQL database."
+    },
+    {
+     "slug": "chazman92/FlightDataDecode_CC",
+     "estrellas": 11,
+     "lic_api": "LGPL-2.1",
+     "pushed_at": "2023-06-08",
+     "desc": "Flight Data Decode, 解析,解码,译码 原始QAR数据 raw.dat 文件。ARINC 429 573 717 767."
+    },
+    {
+     "slug": "LVPGroup/arinc653model",
+     "estrellas": 9,
+     "lic_api": null,
+     "pushed_at": "2016-12-11",
+     "desc": "A complete Event-B specification of partitioning operating systems compliant with ARINC 653 (Part 1, Version 3)"
+    },
+    {
+     "slug": "ni/niveristand-ballard-arinc429-custom-device",
+     "estrellas": 7,
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-29",
+     "desc": "Custom device for Ballard ARINC 429 hardware"
+    },
+    {
+     "slug": "NIVeriStandAdd-Ons/AIT-ARINC-429",
+     "estrellas": 7,
+     "lic_api": "BSD-2-Clause",
+     "pushed_at": "2016-11-04",
+     "desc": ""
+    },
+    {
+     "slug": "TCC-PES-2022/ARINC615AManager",
+     "estrellas": 7,
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2022-12-03",
+     "desc": ""
+    }
+   ]
+  },
+  "OAG": {
+   "error": null,
+   "total_count": 1029,
+   "fichas": [
+    {
+     "slug": "OPPO-PersonalAI/OAgents",
+     "estrellas": 331,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2025-10-13",
+     "desc": "Implementation for OAgents: An Empirical Study of Building Effective Agents"
+    },
+    {
+     "slug": "microsoft/project-oagents",
+     "estrellas": 314,
+     "lic_api": "CC-BY-4.0",
+     "pushed_at": "2026-12-08",
+     "desc": "Experimental AI Agents Framework"
+    },
+    {
+     "slug": "BlackPearl-Lab/KddCup-2024-OAG-Challenge-1st-Solutions",
+     "estrellas": 174,
+     "lic_api": null,
+     "pushed_at": "2024-07-09",
+     "desc": ""
+    },
+    {
+     "slug": "workos/oagen",
+     "estrellas": 86,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-28",
+     "desc": "A framework for building custom SDK generators from OpenAPI"
+    },
+    {
+     "slug": "THUDM/OAG-BERT",
+     "estrellas": 85,
+     "lic_api": "MIT",
+     "pushed_at": "2024-10-31",
+     "desc": "A heterogeneous entity-augmented academic language model based on Open Academic Graph (OAG)"
+    },
+    {
+     "slug": "THUDM/OAG",
+     "estrellas": 62,
+     "lic_api": "MIT",
+     "pushed_at": "2019-09-01",
+     "desc": "Source code and dataset for KDD 2019 paper \"OAG: Toward Linking Large-scale Heterogeneous Entity Graphs\""
+    },
+    {
+     "slug": "jlecomte/ascom-oag-focuser",
+     "estrellas": 55,
+     "lic_api": "MIT",
+     "pushed_at": "2025-02-24",
+     "desc": "Open Source ASCOM-Compatible OAG Focuser For Astrophotography"
+    },
+    {
+     "slug": "jbowes/oag",
+     "estrellas": 52,
+     "lic_api": "MIT",
+     "pushed_at": "2023-02-25",
+     "desc": "Idiomatic Go (Golang) client package generation from OpenAPI documents"
+    },
+    {
+     "slug": "agiopen-org/oagi-python",
+     "estrellas": 33,
+     "lic_api": "MIT",
+     "pushed_at": "2026-02-22",
+     "desc": "Python SDK for the Computer Use model Lux, developed by OpenAGI Foundation"
+    },
+    {
+     "slug": "realyanyang/disambiguation",
+     "estrellas": 30,
+     "lic_api": "MIT",
+     "pushed_at": "2024-07-25",
+     "desc": "OAG-WhoIsWho 赛道二 代码分享"
+    },
+    {
+     "slug": "Tas9er/SeeyonOAGetShell",
+     "estrellas": 24,
+     "lic_api": null,
+     "pushed_at": "2021-02-17",
+     "desc": "Code By:Tas9er / 致远OA漏洞安全测试"
+    },
+    {
+     "slug": "workos/oagen-emitters",
+     "estrellas": 21,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-28",
+     "desc": "WorkOS' oagen emitters"
+    },
+    {
+     "slug": "wrenfix/oag",
+     "estrellas": 14,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-07-07",
+     "desc": " oag is a lightweight CLI for managing a Git-based AI asset registry, enabling one-command install and   update of agents, skills, and MCP configs into local en"
+    },
+    {
+     "slug": "zfjsail/OAG-Bench",
+     "estrellas": 11,
+     "lic_api": "MIT",
+     "pushed_at": "2024-08-29",
+     "desc": "Code Collection Repo for OAG-Bench [KDD'24]"
+    },
+    {
+     "slug": "kernel/kernel-oagi",
+     "estrellas": 10,
+     "lic_api": null,
+     "pushed_at": "2026-11-02",
+     "desc": "Kernel + OpenAGI template for building computer use agents"
+    },
+    {
+     "slug": "agiopen-org/oagi-lux-samples",
+     "estrellas": 8,
+     "lic_api": null,
+     "pushed_at": "2025-12-01",
+     "desc": "This repository contains various examples on how to use Lux."
+    },
+    {
+     "slug": "agiopen-org/openclaw-oagi",
+     "estrellas": 8,
+     "lic_api": null,
+     "pushed_at": "2026-03-03",
+     "desc": ""
+    },
+    {
+     "slug": "THUDM/OAG-entity-alignment",
+     "estrellas": 8,
+     "lic_api": "MIT",
+     "pushed_at": "2024-08-29",
+     "desc": ""
+    },
+    {
+     "slug": "zui-jiang/OAG-WhoIsWho2",
+     "estrellas": 8,
+     "lic_api": null,
+     "pushed_at": "2024-06-17",
+     "desc": "AMiner人名消岐"
+    },
+    {
+     "slug": "cgsong0730/oag",
+     "estrellas": 7,
+     "lic_api": null,
+     "pushed_at": "2022-09-30",
+     "desc": ""
+    },
+    {
+     "slug": "Xiao9905/OAG_know",
+     "estrellas": 7,
+     "lic_api": null,
+     "pushed_at": "2022-06-22",
+     "desc": "codes for OAG_know and GloMoCo: Unsupervised Embedding Training for Concept Linking"
+    },
+    {
+     "slug": "joentrust/oags",
+     "estrellas": 7,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-11-19",
+     "desc": "Open Agent Governance Specification (OAGS) - cryptographic agent identity, runtime policy enforcement, and auditability."
+    },
+    {
+     "slug": "BojianHou/OAGD",
+     "estrellas": 7,
+     "lic_api": null,
+     "pushed_at": "2026-10-25",
+     "desc": "Repository for Online Bilevel Optimization"
+    },
+    {
+     "slug": "THUDM/OAG-AQA",
+     "estrellas": 6,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2024-05-28",
+     "desc": ""
+    },
+    {
+     "slug": "moqui/mantle-oagis",
+     "estrellas": 6,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-02-19",
+     "desc": "Mantle OAGIS Integrations"
+    },
+    {
+     "slug": "cchan19/OAG-WhoIsWho2",
+     "estrellas": 6,
+     "lic_api": null,
+     "pushed_at": "2020-01-11",
+     "desc": "OAG-WhoIsWho2"
+    },
+    {
+     "slug": "Ced3-han/OAGNN",
+     "estrellas": 6,
+     "lic_api": "MIT",
+     "pushed_at": "2025-05-27",
+     "desc": "Official Implementation of Orientation-Aware Graph Neural Networks for Protein Structure Representation Learning"
+    },
+    {
+     "slug": "moonshine-software/oag",
+     "estrellas": 5,
+     "lic_api": "MIT",
+     "pushed_at": "2025-11-11",
+     "desc": ""
+    },
+    {
+     "slug": "sreesdas/oagt",
+     "estrellas": 5,
+     "lic_api": "MIT",
+     "pushed_at": "2018-10-13",
+     "desc": "Telephone directory App made with ionic 3 and angular 4 with offline database support and material design"
+    },
+    {
+     "slug": "chenjie20/OAGL",
+     "estrellas": 5,
+     "lic_api": null,
+     "pushed_at": "2025-04-14",
+     "desc": "One-Step Adaptive Graph Learning for Incomplete Multiview Subspace Clustering"
+    }
+   ]
+  },
+  "TAP TSI": {
+   "error": null,
+   "total_count": 2,
+   "fichas": [
+    {
+     "slug": "wongchunhoi-IOIOCreative/Tapping-Tsing-Yi-City",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2020-11-17",
+     "desc": "Teensy 3.2 Code"
+    },
+    {
+     "slug": "Matdata-eu/slides-telematics-xsd-source-issues",
+     "estrellas": 0,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-11-09",
+     "desc": "Slidev deck for ERA: issues in the TAF/TAP TSI telematics source schemas, how the telematics ontology pipeline copes, and what remains for the schema owners"
+    }
+   ]
+  }
+ }
+}
