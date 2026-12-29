@@ -1,0 +1,370 @@
+{
+ "valores": {
+  "MIT": {
+   "familia": "MIT",
+   "celdas": 1121,
+   "donde": [
+    [
+     "agents/top.md",
+     36
+    ],
+    [
+     "agents/top.md",
+     37
+    ],
+    [
+     "agents/top.md",
+     39
+    ],
+    [
+     "agents/top.md",
+     40
+    ]
+   ]
+  },
+  "Unlicense": {
+   "familia": "Unlicense",
+   "celdas": 16,
+   "donde": [
+    [
+     "agents/top.md",
+     93
+    ],
+    [
+     "agents/top.md",
+     2748
+    ],
+    [
+     "agents/top.md",
+     5382
+    ],
+    [
+     "agents/trending.md",
+     5237
+    ]
+   ]
+  },
+  "ISC": {
+   "familia": "ISC",
+   "celdas": 18,
+   "donde": [
+    [
+     "agents/top.md",
+     367
+    ],
+    [
+     "agents/top.md",
+     5316
+    ],
+    [
+     "agents/trending.md",
+     5105
+    ],
+    [
+     "repos/foundations.md",
+     391
+    ]
+   ]
+  },
+  "Apache": {
+   "familia": "Apache",
+   "celdas": 44,
+   "donde": [
+    [
+     "agents/top.md",
+     2292
+    ],
+    [
+     "agents/top.md",
+     2391
+    ],
+    [
+     "agents/top.md",
+     4953
+    ],
+    [
+     "agents/top.md",
+     4998
+    ]
+   ]
+  },
+  "ODbL": {
+   "familia": "ODbL",
+   "celdas": 1,
+   "donde": [
+    [
+     "agents/top.md",
+     2293
+    ]
+   ]
+  },
+  "GPL": {
+   "familia": "GPL",
+   "celdas": 16,
+   "donde": [
+    [
+     "agents/top.md",
+     2956
+    ],
+    [
+     "agents/top.md",
+     5005
+    ],
+    [
+     "agents/trending.md",
+     3677
+    ],
+    [
+     "repos/foundations.md",
+     2262
+    ]
+   ]
+  },
+  "EUPL": {
+   "familia": "EUPL",
+   "celdas": 14,
+   "donde": [
+    [
+     "agents/top.md",
+     3131
+    ],
+    [
+     "agents/top.md",
+     5618
+    ],
+    [
+     "agents/trending.md",
+     1126
+    ],
+    [
+     "agents/trending.md",
+     3317
+    ]
+   ]
+  },
+  "✅ MIT": {
+   "familia": "MIT",
+   "celdas": 85,
+   "donde": [
+    [
+     "agents/top.md",
+     3616
+    ],
+    [
+     "agents/top.md",
+     3619
+    ],
+    [
+     "agents/top.md",
+     3697
+    ],
+    [
+     "agents/top.md",
+     3698
+    ]
+   ]
+  },
+  "✅ Unlicense": {
+   "familia": "Unlicense",
+   "celdas": 2,
+   "donde": [
+    [
+     "agents/top.md",
+     4584
+    ],
+    [
+     "agents/trending.md",
+     2418
+    ]
+   ]
+  },
+  "AGPL": {
+   "familia": "AGPL",
+   "celdas": 5,
+   "donde": [
+    [
+     "agents/top.md",
+     4994
+    ],
+    [
+     "repos/foundations.md",
+     2785
+    ],
+    [
+     "repos/foundations.md",
+     5516
+    ],
+    [
+     "repos/trending.md",
+     1454
+    ]
+   ]
+  },
+  "MPL": {
+   "familia": "MPL",
+   "celdas": 4,
+   "donde": [
+    [
+     "agents/top.md",
+     5146
+    ],
+    [
+     "agents/top.md",
+     5150
+    ],
+    [
+     "repos/foundations.md",
+     4954
+    ],
+    [
+     "repos/foundations.md",
+     5274
+    ]
+   ]
+  },
+  "MIT ✅": {
+   "familia": "MIT",
+   "celdas": 2,
+   "donde": [
+    [
+     "agents/top.md",
+     6881
+    ],
+    [
+     "agents/top.md",
+     6883
+    ]
+   ]
+  },
+  "BSD": {
+   "familia": "BSD",
+   "celdas": 4,
+   "donde": [
+    [
+     "repos/foundations.md",
+     220
+    ],
+    [
+     "repos/trending.md",
+     2003
+    ],
+    [
+     "compose/patterns.md",
+     504
+    ],
+    [
+     "compose/patterns.md",
+     7368
+    ]
+   ]
+  },
+  "CC-BY": {
+   "familia": "CC BY",
+   "celdas": 2,
+   "donde": [
+    [
+     "repos/foundations.md",
+     2368
+    ],
+    [
+     "verticals/solutions.md",
+     2766
+    ]
+   ]
+  },
+  "⚠️ WTFPL": {
+   "familia": "WTFPL",
+   "celdas": 1,
+   "donde": [
+    [
+     "repos/foundations.md",
+     4923
+    ]
+   ]
+  },
+  "CC BY": {
+   "familia": "CC BY",
+   "celdas": 4,
+   "donde": [
+    [
+     "repos/foundations.md",
+     5260
+    ],
+    [
+     "repos/foundations.md",
+     5279
+    ],
+    [
+     "intel/trends.md",
+     477
+    ],
+    [
+     "intel/trends.md",
+     478
+    ]
+   ]
+  },
+  "CC": {
+   "familia": "CC",
+   "celdas": 1,
+   "donde": [
+    [
+     "repos/trending.md",
+     2004
+    ]
+   ]
+  },
+  "⚠️ EUPL": {
+   "familia": "EUPL",
+   "celdas": 1,
+   "donde": [
+    [
+     "intel/market.md",
+     5850
+    ]
+   ]
+  },
+  "Creative Commons": {
+   "familia": "Creative Commons",
+   "celdas": 1,
+   "donde": [
+    [
+     "intel/trends.md",
+     10533
+    ]
+   ]
+  },
+  "⛔ GPL": {
+   "familia": "GPL",
+   "celdas": 1,
+   "donde": [
+    [
+     "intel/trends.md",
+     14029
+    ]
+   ]
+  }
+ },
+ "por_familia": {
+  "MIT": 1208,
+  "Unlicense": 18,
+  "ISC": 18,
+  "Apache": 44,
+  "ODbL": 1,
+  "GPL": 17,
+  "EUPL": 15,
+  "AGPL": 5,
+  "MPL": 4,
+  "BSD": 4,
+  "CC BY": 6,
+  "WTFPL": 1,
+  "CC": 1,
+  "Creative Commons": 1
+ },
+ "total_celdas": 1343,
+ "total_valores": 20,
+ "rechazos": {
+  "no es una familia de la lista cerrada": 229,
+  "trae digito (version presente)": 260
+ }
+}

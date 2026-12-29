@@ -1,0 +1,35 @@
+{
+ "bytes_8": 7165993,
+ "bytes_repo": 9945977,
+ "M1": 1708,
+ "M2_canal1": 21,
+ "M2_canal2": 9,
+ "M2": 30,
+ "lineas_sha": 53,
+ "M3": 4,
+ "M4_prosa": 704,
+ "M4_tabla": 522,
+ "M4_vocab": {
+  "sin licencia": 376,
+  "ausente": 94,
+  "sin fichero de licencia": 39,
+  "no concede": 49,
+  "no declara": 16,
+  "sin concesi[oó]n": 98,
+  "ninguna concesi[oó]n": 9,
+  "no existe o es privado": 10,
+  "sin conceder": 11,
+  "sin declaraci[oó]n": 2
+ },
+ "M4_por_fichero": {
+  "agents/top.md": 69,
+  "agents/trending.md": 61,
+  "repos/foundations.md": 73,
+  "repos/trending.md": 74,
+  "verticals/solutions.md": 35,
+  "intel/market.md": 120,
+  "intel/trends.md": 171,
+  "compose/patterns.md": 101
+ },
+ "bytes_cacheados": 0
+}
