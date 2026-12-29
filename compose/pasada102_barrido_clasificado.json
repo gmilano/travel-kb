@@ -1,0 +1,807 @@
+{
+ "industria": {
+  "LiamVitor/hotel-management-system": {
+   "slug": "LiamVitor/hotel-management-system",
+   "stars": 6,
+   "lic_api": null,
+   "desc": "Sistema de gerenciamento de hotel e pousada em Python: cadastro de hóspedes e quartos, reservas, check-in/check-out e validações.",
+   "pushed": "2026-11-25",
+   "viaje": [
+    "hotel"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Sambal404/system-reservasi-hotel": {
+   "slug": "Sambal404/system-reservasi-hotel",
+   "stars": 4,
+   "lic_api": "MIT",
+   "desc": "",
+   "pushed": "2026-09-12",
+   "viaje": [
+    "hotel"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "alejoxpp/Aventura-Global-Senda-Explorer": {
+   "slug": "alejoxpp/Aventura-Global-Senda-Explorer",
+   "stars": 5,
+   "lic_api": null,
+   "desc": "Web de agencia de viajes",
+   "pushed": "2026-08-20",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "daniellopezcabrera/cbtis47-db-turismo-2026": {
+   "slug": "daniellopezcabrera/cbtis47-db-turismo-2026",
+   "stars": 4,
+   "lic_api": null,
+   "desc": "Agencia de turismo que registra vuelos y viajes en trolebús diseñada de forma clara y sencilla de entender para los usuarios.",
+   "pushed": "2026-06-12",
+   "viaje": [
+    "viaje",
+    "turismo",
+    "vuelo"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "AhslyBeltran/Agencia-de-viajes-Ahsly": {
+   "slug": "AhslyBeltran/Agencia-de-viajes-Ahsly",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "agencia de viajes",
+   "pushed": "2026-08-20",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "monsalveandres0422-lang/agencia-de-viajes": {
+   "slug": "monsalveandres0422-lang/agencia-de-viajes",
+   "stars": 2,
+   "lic_api": "NOASSERTION",
+   "desc": "actividad agencia de viajes",
+   "pushed": "2026-07-27",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "LeslieEspinoza/GlobalTours": {
+   "slug": "LeslieEspinoza/GlobalTours",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "App de agencia de viajes ",
+   "pushed": "2026-11-10",
+   "viaje": [
+    "viaje",
+    "agencia de viajes",
+    "tour"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Tomasbruno03/Agencia-Tp": {
+   "slug": "Tomasbruno03/Agencia-Tp",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Agencia de viajes",
+   "pushed": "2026-08-30",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "germanyesid612-web/Agencia-de-Viajes-German-Garcia-": {
+   "slug": "germanyesid612-web/Agencia-de-Viajes-German-Garcia-",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Agencia de Viajes ",
+   "pushed": "2026-08-19",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "preciadolaura202-cyber/Web-Agencia-de-Viajes": {
+   "slug": "preciadolaura202-cyber/Web-Agencia-de-Viajes",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Web Agencia de Viajes",
+   "pushed": "2026-08-20",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "DeezyDragon0107/FlightPal": {
+   "slug": "DeezyDragon0107/FlightPal",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Proyecto de agencia de viajes",
+   "pushed": "2026-07-30",
+   "viaje": [
+    "viaje",
+    "flight",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Turisteandoevyt/turisteando-web": {
+   "slug": "Turisteandoevyt/turisteando-web",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Sitio web de Turisteando Agencia de Viajes",
+   "pushed": "2026-10-17",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "eddie-dev-ca/agencia-viajes": {
+   "slug": "eddie-dev-ca/agencia-viajes",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Página de agencia de viajes hecha en HTML puro. Proyecto de práctica mientras aprendo desarrollo web.",
+   "pushed": "2026-10-13",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "UlisesRp/PST": {
+   "slug": "UlisesRp/PST",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "pagina de agencia de viajes pink sky travel",
+   "pushed": "2026-09-25",
+   "viaje": [
+    "viaje",
+    "travel",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "fybersec/agencia-viajes-sqlserver": {
+   "slug": "fybersec/agencia-viajes-sqlserver",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "Base de datos de una agencia de viajes en SQL Server, documentada paso a paso: diseño, tablas, datos, consultas y normalización.",
+   "pushed": "2026-11-08",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "JoelNarvaez/Agencia_de_Viajes_Sistema_de_Reservaciones": {
+   "slug": "JoelNarvaez/Agencia_de_Viajes_Sistema_de_Reservaciones",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Aplicación web Full Stack desarrollada con React y Node.js que permite la gestión de destinos turísticos, paquetes de viaje y reservaciones.",
+   "pushed": "2026-06-20",
+   "viaje": [
+    "viaje"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Sergiops2001/MinsaitViajes": {
+   "slug": "Sergiops2001/MinsaitViajes",
+   "stars": 1,
+   "lic_api": "Apache-2.0",
+   "desc": "Proyecto de Adobe Experience Manager, con temática de agencia de viajes.",
+   "pushed": "2026-06-18",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "axander96/paginayomilkatours": {
+   "slug": "axander96/paginayomilkatours",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "pagina web para la agencia de viajes yomilka tours",
+   "pushed": "2026-08-10",
+   "viaje": [
+    "viaje",
+    "agencia de viajes",
+    "tour"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Sagitaurus3/JOYWASI-PER-TRAVEL": {
+   "slug": "Sagitaurus3/JOYWASI-PER-TRAVEL",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Agencia de viajes que asesora en los destinos turisticos sobre Peru.",
+   "pushed": "2026-07-30",
+   "viaje": [
+    "viaje",
+    "turistic",
+    "travel",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {
+    "LATAM": [
+     "peru"
+    ]
+   }
+  },
+  "ArcanaCorp/saas-travel-crm": {
+   "slug": "ArcanaCorp/saas-travel-crm",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "TravelCRM es una plataforma digital diseñada para agencias de viajes y turismo",
+   "pushed": "2026-07-02",
+   "viaje": [
+    "viaje",
+    "turismo",
+    "travel"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "JoseDarioGonzalezCha/carrarurquia-ai": {
+   "slug": "JoseDarioGonzalezCha/carrarurquia-ai",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Agente Inteligente sobre la agencia de viaje Carrarurquia",
+   "pushed": "2026-07-08",
+   "viaje": [
+    "viaje"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "LuanHuanca/Oasis_Frontend": {
+   "slug": "LuanHuanca/Oasis_Frontend",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Se encuentra la parte Frontend para el usuario de la agencia de viajes oasis",
+   "pushed": "2026-06-29",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "MonserratJimenez-24/PaginaViajesHerrera": {
+   "slug": "MonserratJimenez-24/PaginaViajesHerrera",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Practica de una pagina web dedicada a una agencia de viajes, esta pagina web es basica y sirve como practica para el curso de Mujer Digital",
+   "pushed": "2026-06-07",
+   "viaje": [
+    "viaje",
+    "agencia de viajes"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Ornel-Dev/Web-Colombia-Ando-Tours": {
+   "slug": "Ornel-Dev/Web-Colombia-Ando-Tours",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Lading Page para una agencia de viajes colombiana. Es un diseño que usa el framework Tailwindcss",
+   "pushed": "2026-07-18",
+   "viaje": [
+    "viaje",
+    "agencia de viajes",
+    "tour"
+   ],
+   "estorbo": [],
+   "region": {
+    "LATAM": [
+     "colombia"
+    ]
+   }
+  },
+  "ghosthack/turismo": {
+   "slug": "ghosthack/turismo",
+   "stars": 36,
+   "lic_api": "NOASSERTION",
+   "desc": "A lightweight Sinatra/Express-style Java web framework -- zero-dependency embedded HTTP server or Jakarta Servlet deployment",
+   "pushed": "2026-12-28",
+   "viaje": [
+    "turismo"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "brunoteixeiralc/bsb_track_price": {
+   "slug": "brunoteixeiralc/bsb_track_price",
+   "stars": 6,
+   "lic_api": null,
+   "desc": "✈️ Monitor automatizado de passagens aéreas e milhas. Notifica no Telegram quando voos (saindo de BSB ou outras origens) baixam de preço. Roda 100% via GitHub A",
+   "pushed": "2026-09-30",
+   "viaje": [
+    "travel",
+    "voo",
+    "flight",
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Medeiroshenrique/international-flight-booking-api": {
+   "slug": "Medeiroshenrique/international-flight-booking-api",
+   "stars": 5,
+   "lic_api": null,
+   "desc": "Uma API Web de uma empresa de passagens aéreas  com ASP .NET Core usando o padrão MVC conectando-se à base de dados SQL Server via Entity Framework Core",
+   "pushed": "2026-09-04",
+   "viaje": [
+    "flight",
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "GiulianaFnch/SiteViagens": {
+   "slug": "GiulianaFnch/SiteViagens",
+   "stars": 3,
+   "lic_api": null,
+   "desc": "Este projeto é uma aplicação web completa para gerenciar reservas de viagens, hospedagens, passagens aéreas e passeios turísticos. A aplicação permite que os us",
+   "pushed": "2026-12-10",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "lucaxaviers/sistema-passagens-python": {
+   "slug": "lucaxaviers/sistema-passagens-python",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "✈️ Sistema de terminal para consulta, reserva e emissão de passagens aéreas em Python.",
+   "pushed": "2026-08-27",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Benjamim4ppac/Sistema-de-Controle-de-Passagens-Aereas": {
+   "slug": "Benjamim4ppac/Sistema-de-Controle-de-Passagens-Aereas",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "",
+   "pushed": "2026-07-24",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Dalifrank-Bel/MONITOR-DE-PASSAGENS-BELEM": {
+   "slug": "Dalifrank-Bel/MONITOR-DE-PASSAGENS-BELEM",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "monitorar preço de passagens aereas",
+   "pushed": "2026-10-28",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "patrickmocsoares-svg/voapassagens": {
+   "slug": "patrickmocsoares-svg/voapassagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "app de busca passagens aereas",
+   "pushed": "2026-07-25",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Lucas-Eduardo-Karvat/SkyFlow": {
+   "slug": "Lucas-Eduardo-Karvat/SkyFlow",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "sistema de agendamento de passagens aereas",
+   "pushed": "2026-06-20",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "joaopedrofons/rest-api-for-passengers": {
+   "slug": "joaopedrofons/rest-api-for-passengers",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "REST API  site de passagens aéreas",
+   "pushed": "2026-11-28",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "RicardoAraujo-Dev/FlyTravels": {
+   "slug": "RicardoAraujo-Dev/FlyTravels",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Sistema de controle de passagens aéreas.",
+   "pushed": "2026-06-22",
+   "viaje": [
+    "travel",
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "palomavmenezes/buscar-passagens": {
+   "slug": "palomavmenezes/buscar-passagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Buscador de Passagens nas CIAS com Milhas.",
+   "pushed": "2026-09-15",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "alefonsecabb/radar-de-viagens": {
+   "slug": "alefonsecabb/radar-de-viagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Monitor diário de barganhas de passagens, hotéis e cruzeiros",
+   "pushed": "2026-12-28",
+   "viaje": [
+    "passagens",
+    "cruzeiro"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Elildes/imdtravel": {
+   "slug": "Elildes/imdtravel",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "IMDTravel - Vendas de Passagens Aéreas com Tolerância a Falhas",
+   "pushed": "2026-12-14",
+   "viaje": [
+    "travel",
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "DevNoshi/site-ensinamentos": {
+   "slug": "DevNoshi/site-ensinamentos",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "Site criado para aprofundar os estudos da bíblia e suas passagens",
+   "pushed": "2026-10-24",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "nohancreatv/orbita-observatorio": {
+   "slug": "nohancreatv/orbita-observatorio",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Observatório orbital em tempo real com globo 3D, telemetria e previsão de passagens.",
+   "pushed": "2026-10-17",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "suportes4webstudio-source/radar-passagens": {
+   "slug": "suportes4webstudio-source/radar-passagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "radar",
+   "pushed": "2026-12-06",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Elliton-Luis/passagens-api": {
+   "slug": "Elliton-Luis/passagens-api",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "",
+   "pushed": "2026-09-15",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "rapelfpan/cacador-de-voos": {
+   "slug": "rapelfpan/cacador-de-voos",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Robô que procura passagens baratas por região no Google Flights e avisa no WhatsApp",
+   "pushed": "2026-12-07",
+   "viaje": [
+    "voo",
+    "flight",
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "WandersonGSantos/compra-de-passagens": {
+   "slug": "WandersonGSantos/compra-de-passagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "",
+   "pushed": "2026-12-29",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "SamuelBabora/Gastos_Passagens_Servidores": {
+   "slug": "SamuelBabora/Gastos_Passagens_Servidores",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "",
+   "pushed": "2026-08-23",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "wlricardo/sistema_de_passagens": {
+   "slug": "wlricardo/sistema_de_passagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Sistema desenvolvido para a Avaliação 1 da disciplina de Desenvolvimento Back-End 1 do curso de Tecnologias e Sistemas para Internet, da UFTP campus Toledo",
+   "pushed": "2026-06-08",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Bielods/Passagens-SQL-Joins": {
+   "slug": "Bielods/Passagens-SQL-Joins",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Projeto prático de faculdade: modelo físico + consultas SQL com junções (cliente, passagem e rota).",
+   "pushed": "2026-09-25",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "danpiz/MilhasAlerta": {
+   "slug": "danpiz/MilhasAlerta",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Monitor de deals de passagens aéreas no Brasil (milhas e reais) com alerta no Telegram",
+   "pushed": "2026-12-29",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {
+    "LATAM": [
+     "brasil"
+    ]
+   }
+  },
+  "Guztaver/RotaVIX": {
+   "slug": "Guztaver/RotaVIX",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "🚌 Aplicativo de transporte rodoviário — Angular + NestJS + Docker. Busca de passagens, reservas e integração com API.",
+   "pushed": "2026-06-06",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "reulison/price_prediction": {
+   "slug": "reulison/price_prediction",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "Este script treina modelos de regressão para prever preços de passagens aéreas utilizando Random Forest e Decision Tree.",
+   "pushed": "2026-06-29",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "Thuziin/Sistema-de-Controle-de-Reserva-de-Passagens": {
+   "slug": "Thuziin/Sistema-de-Controle-de-Reserva-de-Passagens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "",
+   "pushed": "2026-07-02",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "LPSS10/Sao-Miguel-Arcanjo": {
+   "slug": "LPSS10/Sao-Miguel-Arcanjo",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Portal litúrgico dedicado a São Miguel Arcanjo desenvolvido em React com Vite, reunindo orações filtráveis, passagens bíblicas e registo de intenções.",
+   "pushed": "2026-12-25",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "RogerioLimas/bible-mcp": {
+   "slug": "RogerioLimas/bible-mcp",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Servidor MCP que expõe o texto bíblico (versões ARA/ARC/NVI) como ferramentas para agentes de IA buscarem versículos, passagens ou capítulos inteiros.",
+   "pushed": "2026-10-11",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "murandido/sistema-de-controle-de-emissoes": {
+   "slug": "murandido/sistema-de-controle-de-emissoes",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Banco de dados de um Sistema de Controle de Emissões de Passagens com Pontos de Fidelidade, desenvolvido em PostgreSQL como trabalho acadêmico.",
+   "pushed": "2026-06-11",
+   "viaje": [
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "lui5henrique/painel_custo_viagem-AGU": {
+   "slug": "lui5henrique/painel_custo_viagem-AGU",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Dashboard executivo de custos de viagem (diárias e passagens) da SAD 5ª Região — AGU, com KPIs, filtros e gráficos em HTML/JS + Tailwind + Chart.js.",
+   "pushed": "2026-09-10",
+   "viaje": [
+    "viagem",
+    "passagens"
+   ],
+   "estorbo": [],
+   "region": {}
+  },
+  "pedroherinque04193/Aplicativo-de-excurs-o-e-pacote-de-viagem-": {
+   "slug": "pedroherinque04193/Aplicativo-de-excurs-o-e-pacote-de-viagem-",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "Aplicativo de excursão e viagem e hospedagem ",
+   "pushed": "2026-06-24",
+   "viaje": [
+    "viagem",
+    "hospedagem"
+   ],
+   "estorbo": [],
+   "region": {}
+  }
+ },
+ "latam": {
+  "Sagitaurus3/JOYWASI-PER-TRAVEL": [
+   [
+    [
+     "LATAM",
+     "peru"
+    ]
+   ],
+   1
+  ],
+  "danpiz/MilhasAlerta": [
+   [
+    [
+     "LATAM",
+     "brasil"
+    ]
+   ],
+   1
+  ]
+ },
+ "sin_palabra_dominio": [
+  "alejoxpp/Aventura-Global-Senda-Explorer",
+  "AhslyBeltran/Agencia-de-viajes-Ahsly",
+  "monsalveandres0422-lang/agencia-de-viajes",
+  "LeslieEspinoza/GlobalTours",
+  "Tomasbruno03/Agencia-Tp",
+  "germanyesid612-web/Agencia-de-Viajes-German-Garcia-",
+  "preciadolaura202-cyber/Web-Agencia-de-Viajes",
+  "DeezyDragon0107/FlightPal",
+  "Turisteandoevyt/turisteando-web",
+  "eddie-dev-ca/agencia-viajes",
+  "UlisesRp/PST",
+  "fybersec/agencia-viajes-sqlserver",
+  "JoelNarvaez/Agencia_de_Viajes_Sistema_de_Reservaciones",
+  "Sergiops2001/MinsaitViajes",
+  "axander96/paginayomilkatours",
+  "JoseDarioGonzalezCha/carrarurquia-ai",
+  "LuanHuanca/Oasis_Frontend",
+  "MonserratJimenez-24/PaginaViajesHerrera",
+  "Ornel-Dev/Web-Colombia-Ando-Tours",
+  "brunoteixeiralc/bsb_track_price",
+  "GiulianaFnch/SiteViagens",
+  "lucaxaviers/sistema-passagens-python",
+  "Benjamim4ppac/Sistema-de-Controle-de-Passagens-Aereas",
+  "Dalifrank-Bel/MONITOR-DE-PASSAGENS-BELEM",
+  "patrickmocsoares-svg/voapassagens",
+  "Lucas-Eduardo-Karvat/SkyFlow",
+  "joaopedrofons/rest-api-for-passengers",
+  "RicardoAraujo-Dev/FlyTravels",
+  "palomavmenezes/buscar-passagens",
+  "alefonsecabb/radar-de-viagens",
+  "Elildes/imdtravel",
+  "DevNoshi/site-ensinamentos",
+  "nohancreatv/orbita-observatorio",
+  "suportes4webstudio-source/radar-passagens",
+  "Elliton-Luis/passagens-api",
+  "rapelfpan/cacador-de-voos",
+  "WandersonGSantos/compra-de-passagens",
+  "SamuelBabora/Gastos_Passagens_Servidores",
+  "wlricardo/sistema_de_passagens",
+  "Bielods/Passagens-SQL-Joins",
+  "danpiz/MilhasAlerta",
+  "Guztaver/RotaVIX",
+  "reulison/price_prediction",
+  "LPSS10/Sao-Miguel-Arcanjo",
+  "RogerioLimas/bible-mcp",
+  "murandido/sistema-de-controle-de-emissoes",
+  "lui5henrique/painel_custo_viagem-AGU",
+  "pedroherinque04193/Aplicativo-de-excurs-o-e-pacote-de-viagem-"
+ ],
+ "estrellas": {
+  "5-19": 4,
+  "1-4": 51,
+  ">=20": 1
+ },
+ "descartes": {
+  "colision": 31,
+  "sin_palabra_viaje": 35
+ }
+}

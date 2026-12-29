@@ -14027,7 +14027,7 @@ de leer un SEGUNDO fichero.
 | Repositorio | ★ | Insignia | Licencia real, de `DESCRIPTION` |
 | --- | --- | --- | --- |
 | [`eblondel/rsdmx`](https://github.com/eblondel/rsdmx) | **111** | `NONE` | ⛔ **`GPL (>= 2)`** |
-| [`eurostat/restatapi`](https://github.com/eurostat/restatapi) | 35 | `NONE` | **`EUPL`** |
+| [`eurostat/restatapi`](https://github.com/eurostat/restatapi) | 35 | `NONE` | **`EUPL`** ⚠️ **DESNUDA EN LA FUENTE** (`master/DESCRIPTION`: `License: EUPL`, sin version) |
 | [`ilostat/Rilostat`](https://github.com/ilostat/Rilostat) | 40 | `NOASSERTION` | **`BSD_2_clause`** |
 
 🔴 **El TERCER repositorio más estrellado del plano es copyleft y su insignia dice `NONE`.** Quien lo importe
@@ -21709,3 +21709,218 @@ grafías × 2 ramas** · serie de ruido **#41** con `license-expression` **0/30*
 8. ✅ **CERRADO, NO RE-NOMINAR:** el puntero regional (**desfase 0 en las cinco, DOS pasadas independientes**) ·
    la nominación 2 de la 100 (**el vocabulario de ausencia es ambiguo entre dos dominios: medido, y la clase
    tiene UN solo miembro en 714 líneas — no era un filón**). **No re-nominar sin un fichero y un número de línea.**
+
+## 749. 🆕 Serie de ruido #42 — **octava medición de la ley del acrónimo, la primera EN CASTELLANO, y en castellano es PEOR** — 2026-12-29, pasada 102
+
+**Serie de ruido `#42`** (rótulo `Serie de ruido`, línea viva **#10 … #41 (p101)**, uno por pasada). **El id se
+deriva en código, no se lee del campo de flota:** `rotation.json` dice `travel: 23`, el máximo **leído en los
+ficheros** es **#41**, se publica desde **max(23, 41) + 1 = #42**. 🔴 **Decimocuarta pasada de flota en que el
+campo miente, y siempre POR DEBAJO** (gaming 322 por debajo, media 568, retail 281, enterprise 30 por encima).
+
+| aguja | forma | `total_count` | FUERTES | DÉBILES | lectura |
+|---|---|---|---|---|---|
+| `valor_declarado` | nombre propio largo y compuesto | **17** | **0 de 17** | 0 | la ley se sostiene |
+| `reservas` | palabra común corta, **castellana** | **37.184** | **26 de 30** | 1 | 🔴 **las 26 son FALSOS POSITIVOS** |
+
+🥇 **Las 26 «FUERTES» son reserva de AULAS, LABORATORIOS y SALAS** — `andresrubiodelrio/ReservasAulas-v0…v4`,
+`utfpr/reservaEquipamentosLab`, `villalon/reservasalas` (un plugin de **Moodle**), `pauloporto/reserva-de-salas`.
+🔑 **En castellano `reserva` es la palabra genérica para reservar CUALQUIER recurso; en inglés `booking` arrastra
+el sentido de viaje. ⇒ la ley del acrónimo no era una propiedad del inglés: es de la palabra corta, y el
+castellano la sufre MÁS porque su palabra de dominio es más general.**
+📌 **Y ésta es la pasada que demuestra para qué sirve correr la sonda ANTES de las ocho consultas**
+(obligación 114): **sin esta medición, los 26 se habrían leído como inventario regional recién descubierto.**
+
+## 750. 🥇🥇🥇 **El arreglo que la nominación proponía no era el arreglo — y la cifra de riesgo era 93 % una clase incapaz del defecto** — 2026-12-29, pasada 102
+
+La nominación 1 de la 101 proponía dos correcciones concretas para `valor_declarado()`. **Las dos se
+implementaron y las dos fallaron fixturas** (15 fixturas: 10 controles positivos + 5 negativos):
+
+| lector | fixturas rojas | efecto sobre el corpus |
+|---|---|---|
+| heredado (99) | **5 de 15** | el defecto |
+| variante A — lookbehind, *la que la nominación pedía* | **2 de 15** | no salva `CC BY 4.0` ni `PolyForm Noncommercial 1.0.0` |
+| variante B — separador obligatorio, *la otra que pedía* | **2 de 15** | fragmenta **141** celdas; distintos **510 → 554** |
+| **variante C** ✅ | **0 de 15** | **0 celdas conservan métrica** |
+
+🔑 **El mecanismo invisible para las dos propuestas: en `CC BY 4.0` la versión va tras un ESPACIO, no tras un
+guion.** **Lo que funcionó salió de una propiedad del corpus —una cifra de bytes aquí nunca lleva coma— y no de
+la tipografía de SPDX.** ⇒ **`Patrón 138` se amplía: audítese el lector, y audítese también el ARREGLO.**
+
+**Y el hallazgo mayor, que no es el arreglo:**
+
+| magnitud | heredado | arreglado |
+|---|---|---|
+| celdas bajo columna de licencia (**625 tablas**) | **3.637** | — |
+| valores declarados distintos | **510** | **504** |
+| «familia desnuda», todas las familias | **1.348** | **1.264** |
+| «familia desnuda», **sólo las 8 VERSIONABLES** | **93** | **10** → **5 tras escribir** |
+
+🔴 **De las 1.264 restantes, 1.215 (96,1 %) son `MIT`, que no tiene versión. Con `ISC`, `Unlicense` y `WTFPL`:
+1.252 de 1.264 (92,9 %) son familias INCAPACES del defecto medido.**
+⇒ **(obligación 122) UNA MÉTRICA DOMINADA POR UNA CLASE QUE NO PUEDE TOMAR EL VALOR MEDIDO NO MIDE NADA.**
+📌 **De 1.348 a 10 hay DOS arreglos, no uno: el lector explica 83 celdas; el resto lo explica la POBLACIÓN.**
+
+## 751. 🥇🥇🥇 **El cero de LATAM se ROMPE — y el mismo barrido demuestra que la cobertura de esta KB es función del IDIOMA de la consulta** — 2026-12-29, pasada 102
+
+La nominación 2 pedía repetir el barrido de API en castellano y portugués. **Corrido:**
+`reservas · agencia de viajes · facturacion · turismo · passagens · hospedagem`, `pushed:>2026-06-01`.
+
+| magnitud | valor |
+|---|---|
+| items brutos no publicados aún aquí | **122** |
+| descartados por **colisión de dominio** | **31** |
+| descartados por **no llevar palabra de viaje propiamente dicha** | **35** |
+| **de la industria** | **56** (31 + 35 + 56 = 122, obligación 118) |
+| **atribuibles a región POR SU ARTEFACTO** | **2, las dos LATAM** |
+| **con slug SIN palabra de dominio** | **48 de 56 (85,7 %)** |
+
+**Los dos:** [`Sagitaurus3/JOYWASI-PER-TRAVEL`](https://github.com/Sagitaurus3/JOYWASI-PER-TRAVEL) (1★, Perú) y
+[`danpiz/MilhasAlerta`](https://github.com/danpiz/MilhasAlerta) (1★, Brasil). ⛔ **Los dos sin concesión legible
+en 32 sondas.**
+
+🥇 **Y la lectura cruzada, que es lo que de verdad cierra 19 pasadas de hueco declarado:**
+
+| barrido | pasada | alcanzó | NO alcanzó |
+|---|---|---|---|
+| `q=` en **inglés** | 101 | APAC (113★ y 23★) · EMEA/Irán | **LATAM: 0** |
+| `q=` en **castellano y portugués** | 102 | **LATAM** (1★ y 1★) | **APAC: 0 · EMEA: 0** |
+
+🔑 **Conjuntos disjuntos. La región nunca estuvo vacía: el canal no hablaba su idioma.** 🔴 **Pero la asimetría
+de CALIDAD importa tanto como la de cobertura: inglés destapó 113★, castellano destapó 1★.** ⇒ **la conclusión
+defendible no es «LATAM tiene inventario» ni «está vacío», sino que su inventario alcanzable ESTÁ POR DEBAJO DEL
+PISO DE CALIDAD**, y eso se acciona distinto.
+
+## 752. 🔧 **Diez defectos, los diez míos, y el más importante es uno que NO llegó a publicarse: un filtro inventado después de ver el resultado** — y las nominaciones para la pasada 103 — 2026-12-29, pasada 102
+
+### Marcador del sobre `compose/predictions_pasada102.md` — **7 ACIERTOS · 1 REFUTADA**, y DOS de los aciertos son de bar regalado
+
+| predicción | unidad sellada | bar | medido | veredicto |
+|---|---|---|---|---|
+| **`102-P1a`** repos de la industria por el barrido es/pt | repositorios | ≥ 3 | **56** | ✅ **ACIERTO** ⚠️ **bar regalado (18×)** |
+| **`102-P1b`** ≥1 atribuible a LATAM por su artefacto | repositorios | ≥ 1 | **2** | ✅ **ACIERTO** 🔴 *(ver `102-D9`)* |
+| **`102-P1c`** ≥1 con slug sin palabra de dominio | repositorios | ≥ 1 | **48 de 56** | ✅ **ACIERTO** ⚠️ **bar regalado (48×)** |
+| **`102-P2a`** 0 repos nuevos por las 4 regionales | repositorios | 0 | **0** | ✅ **ACIERTO** *(19.ª)* |
+| **`102-P2b`** ≥1 repo nuevo por las 4 globales | repositorios | ≥ 1 | **0** | 🔴 **REFUTADA** *(2.ª consecutiva)* |
+| **`102-P3a`** celdas resueltas de las 10 | celdas | ≥ 6 | **9** | ✅ **ACIERTO** |
+| **`102-P4a`** ≥1 de los 2 repos publica tags | repositorios | ≥ 1 | **2 de 2** | ✅ **ACIERTO** |
+| **`102-P4b`** la concesión difiere en el tag vs `HEAD` | repositorios | ≥ 1 | **2 de 2** | ✅ **ACIERTO** |
+
+🔴 **7 de 8 es una mala nota aquí, no una buena, y hay que decir por qué:** `102-P1a` y `102-P1c` se sellaron con
+bar **≥ 3** y **≥ 1** sobre magnitudes que resultaron **56** y **48**. 🔑 **Los dos bares regalados son
+exactamente los dos cuyo DENOMINADOR no se podía auditar antes de sellar —porque dependía de una llamada de
+red—, y la nominación 3 de la 101 prohíbe sellar cotas sobre denominadores sin auditar. Se cumplió la letra
+(se declaró el límite) y no el espíritu (se puso el bar donde no dolía).** ⇒ **se re-nomina, por tercera vez, y
+con la forma correcta: cuando el denominador no se puede auditar, séllese una cota RELATIVA (una proporción o
+una comparación con la pasada anterior), no una cota ABSOLUTA de tres.**
+🥇 **El valor real está en `102-P4b` y en la REFUTADA.** `102-P4b` convirtió una frase del `LICENSE` en dos tags
+con nombre; `102-P2b` cerró la mitad global del canal obligado por segunda pasada.
+
+### 🔧 Los nueve defectos
+
+- **`102-D1`** 🔴 **Mi matcher de país casó `usp` POR SUBCADENA** y atribuyó a LATAM un
+  `jbhoorasingh/gt7-datalogger` que no lo es. **Familia de `89-D7` y de la obligación 115, que esta KB tiene
+  escrita y yo no apliqué a mis PROPIOS marcadores.** Arreglado con frontera de palabra; la atribución cayó de
+  **5 a 2**, y las 2 que quedan son las verdaderas. 🔑 **El defecto inflaba justo la cifra que la pasada quería
+  que fuese alta.**
+- **`102-D2`** 🥇🔴 **`turismo` ⊂ `Gran Turismo`.** 31 de 122 items eran el videojuego de coches
+  (`gt4-decomp`, `gt7-datalogger`, `Gran-Turismo-4-ReGPU`, `pez2k/gt2tools`). **Reverso exacto de
+  `travel` ⊂ `time travel` y confirmación de que `Patrón 136` no era del inglés.**
+- **`102-D3`** 🔴 **`passagens` = pasajes aéreos Y PASAJES BÍBLICOS.** Tres supervivientes llegaron a mi conjunto
+  «de la industria»: `DevNoshi/site-ensinamentos` (estudio de la Biblia), `LPSS10/Sao-Miguel-Arcanjo` (portal
+  litúrgico), `WandersonGSantos/compra-de-passagens`. **Mi lista de anti-dominio no tenía vocabulario religioso
+  porque no se me ocurrió que lo necesitara.**
+- **`102-D4`** 🔴 **`hospedagem` = alojamiento Y HOSPEDAJE WEB** en portugués. `hospedagemdesitesbrasil`,
+  `sistema-projetos-servicos-planos-hospedagem`, y `igorpalazzo/HospedagemPets`, que es **alojamiento de
+  MASCOTAS**. **Una palabra, tres dominios.**
+- **`102-D5`** 🥇🔴 **Mi clasificador llamó «SIN FAMILIA RECONOCIDA» a una concesión Apache-2.0 REAL.**
+  `ghosthack/turismo` ships la **forma NOTICIA CORTA** (*«Licensed under the Apache License, Version 2.0»*), y mi
+  regex exigía `Apache License\s*\n?\s*Version 2\.0` — **la COMA la rompía.** 🔑 **Un fichero de 588 B que
+  concede Apache-2.0 se habría publicado como «sin familia», que es el error en dirección RESTRICTIVA: hace
+  descartar una dependencia perfectamente usable.**
+- **`102-D6`** 🔴 **Mi huella no casaba con la de la 101 por UN BYTE** (4.955 vs 4.956, `42ceb684a0ac` vs
+  `97432b428378`): `printf '%s'` se come el salto de línea final. **La familia `rstrip()` que esta KB tiene
+  medida desde la 100, reproducida por mí en una forma nueva.** 🔑 **Lo cazó comparar contra la huella
+  HEREDADA — si la 101 no la hubiera publicado con ruta y rama (obligación 117), habría publicado una huella
+  contradictoria y nadie lo habría visto.**
+- **`102-D7`** 🔴 **El detector de columna de licencia heredado lee una TABLA DE FRECUENCIAS como celdas de
+  licencia.** `repos/trending.md` tiene `| BSD | 4 | 4 | 4 | 1 |` bajo una cabecera que dice «Licencia»: **es un
+  recuento por familia, no una declaración.** Cuenta como «familia desnuda» y no lo es. **Queda declarado, no
+  arreglado: el arreglo exige distinguir cabecera-de-dato de cabecera-de-recuento y no se corrió por presupuesto.**
+- **`102-D8`** ⬜ **Declarado porque casi se publica como hallazgo:** escribí *«el defecto es de 1.998 celdas
+  arriba, no de 95»*, copiando la nominación. **Falso: son 96 celdas de 3.637 (2,6 %).** **La nominación
+  sobreestimaba su propio alcance y yo la cité como medida.** 🔑 **Obligación 111 —una afirmación heredada es
+  una hipótesis— aplicada a una cifra que venía de la nominación, no del corpus.**
+- **`102-D9`** 🥇🥇🔴 **EL QUE IMPORTA, Y NO LLEGÓ A PUBLICARSE: estuve a punto de puntuar `102-P1b` como
+  REFUTADA aplicando un piso de 5 estrellas que el sobre NO sellaba.** Los dos repos de LATAM tienen **1★**;
+  con el piso, `102-P1b` pasa de ACIERTO a REFUTADA. 🔑 **El piso es una buena idea —lo recomienda la auditoría
+  de la 101 contra el ruido— y por eso es peligrosa: un filtro razonable, introducido DESPUÉS de ver el
+  resultado, es exactamente cómo se fabrica un veredicto.** 🔴 **Se puntuó contra lo sellado y el piso se
+  declaró aparte, en `intel/market.md` §LATAM y en `agents/trending.md`.** ⇒ **obligación 123 propuesta:
+  TODO FILTRO DE CALIDAD SE SELLA CON LA PREDICCIÓN; un filtro añadido después de ver el dato se declara, nunca
+  se aplica al veredicto.**
+- **`102-D10`** 🔴 **Mi propia PUERTA se puso a verificar medio corpus.** Para acotar «las secciones nuevas»
+  busqué la cadena `pasada 102` en cada fichero — **y esa cadena YA EXISTÍA en `intel/market.md`**, porque la 101
+  dejó allí su `## Regional-insert pointer — pasada 102`. La puerta tomó desde ahí hasta el final, juntó **miles
+  de slugs heredados** y arrancó `git ls-remote` sobre todos; se cortó a los 120 s. 🔑 **Es la obligación 120 en
+  su forma simétrica: la 120 dice que un NÚMERO de línea heredado no localiza; esto dice que una CADENA heredada
+  tampoco.** ⇒ **la frontera de lo nuevo no se busca en el contenido: se le pregunta al control de versiones**
+  (`git diff -U0`, sólo líneas `+`). **Arreglado así, la puerta verifica 13 slugs —los 13 que esta pasada
+  enlazó— y los 13 resuelven.**
+
+### ✅ Lo que esta pasada CERRÓ y verificó de la anterior
+
+🥇 **El puntero regional de la 101 dio desfase `0 · 0 · 0 · 0 · 0`** (562 · 4046 · 8372 · 12256 · 16482).
+**TERCERA pasada independiente consecutiva con desfase cero.** **Cerrado; no se re-nomina.**
+✅ **Nominación 1 (arreglar el lector): CERRADA** — variante C, 0 de 15 fixturas rojas, `93 → 10 → 5`.
+✅ **Nominación 2 (barrido en castellano y portugués): CERRADA** — 56 de la industria, 2 de LATAM.
+✅ **Nominación 4 (anclar a un tag): CERRADA** — fronteras `v0.1.0` y `v0.2.0`, bisecadas por repositorio.
+
+### ⛔ MEDIDO Y NO VIRGEN — NO REABRIR
+
+Lo heredado de la 74–101, **y nuevo de la 102:** las **15 fixturas** y qué falla cada variante (**5 / 2 / 2 / 0**) ·
+**3.637** celdas en **625** tablas · **510 → 504** valores · **1.348 → 1.264** desnudas y el desglose
+`MIT 1.215 · Unlicense 18 · ISC 18 · EUPL 5 · BSD 2 · Apache 1 · CC BY 1 · GPL 1 · WTFPL 1 · CC 1 ·
+Creative Commons 1` (**suma 1.264**) · **93 → 10 → 5** versionables y **96** celdas que cambian de lectura ·
+**5 ediciones hechas, 0 saltadas, 0 celdas tocadas fuera de la lista** · el barrido **122 = 31 + 35 + 56** y su
+reparto por estrellas **51 (1–4★) · 4 (5–19★) · 1 (≥20★, no travel)** · las **4 colisiones** `Gran Turismo`,
+hospedaje web, recurso genérico, pasaje bíblico · los tags **4 y 6** de `sepehr071` y las fronteras **`v0.1.0`**
+y **`v0.2.0`** · las concesiones leídas **MIT `1.071 B` `beb1c534b373`**, **PolyForm `4.956 B` `97432b428378`**,
+**EUPL-1.2 `13.827 B` `6fc9e709ccbf`**, **Apache-2.0 `588 B` `d62d89bd518a`**, **BSD-3-Clause `1.507 B`
+`8fc2b5681335`**, **`DESCRIPTION` `1.120 B` `16bc1b8c0d02`**, todas con ruta y rama · **6 repos del barrido sin
+concesión en 32 sondas** · serie de ruido **#42** con `valor_declarado` **0/17** y `reservas` **26/30 falsos
+positivos**.
+
+### 🥇 NOMINACIONES PARA LA PASADA 103
+
+1. 🥇🥇🥇 **UN DICCIONARIO DE ANTI-DOMINIO, Y MEDIRLO CONTRA LAS 122 DE ESTA PASADA.** Es la nominación más
+   barata con el mayor arrastre: `Patrón 143` ya trae la lista inicial y esta pasada deja **122 items
+   clasificados a mano en `compose/pasada102_barrido_clasificado.json`**, que es el conjunto de prueba.
+   *Pregunta falsable: con `pertenece() = DOMINIO AND NOT ANTI`, ¿cuántos de los 122 se clasifican igual que la
+   clasificación manual de la 102, y cuántos de los 31 descartes por colisión los caza la lista SIN tocar los
+   56 de la industria?* **Declárese `n_min` y la UNIDAD.** 🔴 **Y séllese como PROPORCIÓN, no como cota
+   absoluta** (`102-D9` y la nominación 3 de la 101). **Cero red.**
+2. 🥇🥇 **EL BARRIDO EN CHINO, JAPONÉS Y COREANO.** Esta pasada midió que el canal tiene idioma y que inglés y
+   castellano dan conjuntos **disjuntos**. **APAC salió a 113★ por el inglés; falta su propio idioma.**
+   *Pregunta: con `q=` en `旅游`, `酒店`, `机票`, `旅行代理`, ¿cuántos repositorios de APAC aparecen que el
+   barrido en inglés no vio?* 📌 **Y nótese el riesgo declarado de antemano: `gh api` puede no indexar bien
+   CJK, en cuyo caso el resultado es un límite de la API y se escribe como tal, no como ausencia.**
+3. 🔴 **ARREGLAR EL DETECTOR DE COLUMNA: CABECERA DE DATO vs CABECERA DE RECUENTO** (`102-D7`). Una tabla
+   `| BSD | 4 | 4 | 4 | 1 |` bajo una cabecera «Licencia» es un recuento, y hoy entra en el censo de celdas.
+   *Pregunta: de las 3.637 celdas, ¿cuántas pertenecen a tablas de RECUENTO y no de declaración?* 🔑 **El censo
+   entero de esta KB descansa en ese denominador.** **Cero red.**
+4. 🔴 **LEER EL MANIFIESTO DE PAQUETE DE TRAVILO Y TRAVELCRM** (`Patrón 144`). Sexta pasada declarándolos «sin
+   declaración en la fuente consultada», y esta pasada acaba de demostrar con `ruby-ije` que **el `gemspec`
+   concede donde no hay fichero.** *Pregunta: de los repositorios de este corpus marcados «sin concesión», ¿a
+   cuántos les declara licencia su manifiesto de ecosistema?* **Empezar por los que tienen lenguaje conocido.**
+5. ⬜ **LA NOMINACIÓN 5 DE LA 101 (ceguera de la API sobre los 236 de `99-M3`) SIGUE SIN MEDIR, CUARTA PASADA**,
+   y ahora **mejor planteada gracias a `102-M3`**: el lector roto tocaba **96 celdas de 3.637**. 🔴 **La
+   pregunta correcta ya no es «re-medir 99-M3» sino «¿alguna de esas 96 celdas cae dentro de los 236?»**, que es
+   una traza, no un barrido. **Declarado, no prometido.**
+6. 🔴 **EL LOCUS 7 — EL MAPA QUE APUNTA FUERA DEL REPOSITORIO — SIGUE SIN INSTRUMENTO, SEXTA PASADA.** Declarado,
+   no prometido. **Séptima vez que se nombra.**
+7. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — trigésima pasada.** Decenas de miles de filas bajo
+   **ninguna concesión**. **Bloqueo nombrado, decisión del dueño.**
+8. ✅ **CERRADO, NO RE-NOMINAR:** el puntero regional (**desfase 0 en las cinco, TRES pasadas independientes**) ·
+   la nominación 1 de la 101 (**lector arreglado, variante C, 0 de 15 fixturas**) · la nominación 2
+   (**barrido en castellano y portugués: 56 de la industria, 2 de LATAM**) · la nominación 4 (**tags bisecados:
+   `v0.1.0` y `v0.2.0`**). **No re-nominar sin un fichero y un número de línea.**

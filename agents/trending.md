@@ -14,6 +14,60 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 102: **el cero de LATAM se ROMPE con dos agentes atribuidos por su artefacto — y las 8 consultas obligadas devuelven CERO por segunda pasada en las dos mitades**
+
+**Plano:** la nominación 2 de la 101 — *repetir el barrido de API en castellano y portugués*. **Se corrió, y
+falsa el cero que 19 pasadas habían declarado como hueco.** Ver `intel/market.md` §LATAM para el desglose
+regional completo y `repos/trending.md` §Pasada 102 para el plano de infraestructura.
+
+### 🥇🥇🥇 Los dos agentes de LATAM que 19 pasadas no vieron
+
+| repo | ★ | qué es | región, **por su artefacto** | concesión, **leída** |
+|---|---|---|---|---|
+| [`Sagitaurus3/JOYWASI-PER-TRAVEL`](https://github.com/Sagitaurus3/JOYWASI-PER-TRAVEL) | 1 | agencia de viajes con asesoría de destinos | **Perú** | ⛔ **SIN CONCESIÓN LEGIBLE EN 32 SONDAS** |
+| [`danpiz/MilhasAlerta`](https://github.com/danpiz/MilhasAlerta) | 1 | monitor de pasajes aéreos y millas, alerta en Telegram | **Brasil** | ⛔ **SIN CONCESIÓN LEGIBLE EN 32 SONDAS** |
+
+🔴 **No se escriben en `agents/top.md`, y la razón es la de siempre: 1★ no es una fila de tabla principal.** La
+auditoría de la 101 midió que **8 de 10 filas «trending» históricas tenían 0–3★ y 5 de 10 estaban muertas**.
+**Aquí se publican como lo que son: la prueba de que el canal alcanza la región, no como producto recomendable.**
+🔑 **Y el sobre de esta pasada NO selló piso de estrellas: con un piso de 5★, `102-P1b` pasaría de ACIERTO a
+REFUTADA. Se puntúa contra lo sellado y el piso se declara aparte.**
+
+### 🆕 Serie de ruido `#42` — **octava medición de la ley del acrónimo, y la primera EN CASTELLANO**
+
+**Serie de ruido `#42`** (rótulo `Serie de ruido`, línea viva **#10 … #41 (p101)**, uno por pasada). **El id se
+deriva en código:** `rotation.json` dice `travel: 23`, el máximo **leído en los ficheros** es **#41**, se publica
+desde **max(23, 41) + 1 = #42**. 🔴 **Decimocuarta pasada de flota en que el campo miente, y siempre POR DEBAJO.**
+
+| aguja | forma | `total_count` | FUERTES | lectura |
+|---|---|---|---|---|
+| `valor_declarado` | nombre propio largo y compuesto | **17** | **0 de 17** | la ley se sostiene: el nombre compuesto no colisiona |
+| `reservas` | palabra común corta, **castellana** | **37.184** | **26 de 30** | 🔴 **y las 26 son FALSOS POSITIVOS** |
+
+🥇 **Las 26 «FUERTES» son reserva de AULAS, LABORATORIOS y SALAS DE REUNIÓN** (`ReservasAulas-v0…v4`,
+`reservaEquipamentosLab`, `villalon/reservasalas`, un plugin de Moodle). 🔑 **En castellano `reserva` es la
+palabra genérica de reservar CUALQUIER recurso; en inglés `booking` arrastra el sentido de viaje. La ley del
+acrónimo no era del inglés: es de la palabra corta, y en castellano es PEOR.**
+📌 **Por eso la sonda se corre ANTES de las ocho consultas** (obligación 114): **sin esta medición, los 26 del
+barrido se habrían leído como inventario regional recién descubierto.**
+
+### 🔴 Las ocho consultas obligadas: CERO en las dos mitades, segunda pasada consecutiva
+
+| mitad | consultas | repos nuevos | racha |
+|---|---|---|---|
+| **REGIONAL** | 4 (North America · EMEA · APAC · LATAM) | **0** | **19.ª consecutiva** |
+| **GLOBAL** | 4 (agentes · trending · plataformas · tendencias) | **0** | **2.ª consecutiva** |
+
+**Los 8 candidatos que las consultas globales devolvieron** —`yealexchen/flyai`, `virajmishra1/wander-agent`,
+`Trunks820/Yuntu`, `michaelpersonal/trip-optimizer`, `pydevcasts/travelai`,
+`JourniOne-ai/JourniOne-Planning-Skills`, `mater1996/travel-planning`, `Danceiny/gotry`— **ya están los 8 en
+este corpus**, comprobado con `grep -F` sobre los 8 ficheros **antes** de escribir una fila.
+🔑 **El contraste es el hallazgo, y ya no admite la lectura cómoda:** las ocho consultas de lenguaje natural dan
+**0** y un barrido de API de una línea da **56 de la industria**. **No es que no haya inventario: es que las
+ocho consultas obligadas devuelven los mismos *roundups* cada pasada porque no tienen eje temporal.**
+
+---
+
 ## 2026-12-29 — pasada 101: **las 8 consultas obligadas devuelven CERO repos nuevos por primera vez en las dos mitades** — y un barrido de API con `pushed:>` devuelve 7 que 18 pasadas no vieron
 
 **Plano:** la nominación 1 de la 100 (escribir las celdas con su versión). **El plano se cayó solo** y lo que

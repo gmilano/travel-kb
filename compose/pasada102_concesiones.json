@@ -1,0 +1,26 @@
+[
+ {
+  "slug": "nightingaleproject/ruby-ije",
+  "vive": true,
+  "concesion": "SIN CONCESION LEGIBLE",
+  "sondas": 32
+ },
+ {
+  "slug": "tmfg/digitraffic-road",
+  "vive": true,
+  "concesion": "EUPL-1.2",
+  "bytes": 13827,
+  "huella": "6fc9e709ccbf",
+  "ruta": "master/LICENSE.txt",
+  "sondas": null
+ },
+ {
+  "slug": "ghosthack/turismo",
+  "vive": true,
+  "concesion": "Apache-2.0",
+  "bytes": 588,
+  "huella": "d62d89bd518a",
+  "ruta": "master/LICENSE.txt",
+  "sondas": null
+ }
+]

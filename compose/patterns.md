@@ -7365,7 +7365,7 @@ correr.** El script va en el repo: [`compose/pasada50_ndc_release_diff.py`](../c
 | --- | --- | --- |
 | [`jeevanpingali/ndc-xsd-162`](https://github.com/jeevanpingali/ndc-xsd-162) | 🔴 sin licencia (**sólo lectura local, NO redistribuir**) | Release 16.2, 63 XSD |
 | [`Freelane/ndc-17.2`](https://github.com/Freelane/ndc-17.2) | 🔴 sin licencia (ídem) | Release 17.2, 53 XSD |
-| `lxml` 6.1.3 | BSD | Parseo y compilación de esquema |
+| `lxml` 6.1.3 | BSD-3-Clause | Parseo y compilación de esquema |
 
 **Cableado:** `git clone --depth 1` de cada release → por cada `*.xsd`, `etree.parse` y
 `etree.XMLSchema` (prueba que el grafo de `include`/`import` **resuelve**) → extraer los
@@ -9403,7 +9403,7 @@ contrato real no es el de la norma, y no tiene nada que lo garantice.
 | Capa | Repositorio concreto | Licencia leída | Por qué ésta |
 | --- | --- | --- | --- |
 | **Adaptador SDMX genérico** | [`ondata/opensdmx`](https://github.com/ondata/opensdmx) | **MIT**, 1.070 B | habla con cualquier API SDMX 2.1 y **ya trae una skill de agente**: no se empieza de cero |
-| **Cliente del regulador** | [`eurostat/restatapi`](https://github.com/eurostat/restatapi) | **EUPL** (vía `DESCRIPTION`) | es del propio Eurostat: si cambia el extremo, cambia aquí primero |
+| **Cliente del regulador** | [`eurostat/restatapi`](https://github.com/eurostat/restatapi) | **EUPL** (vía `DESCRIPTION`) ⚠️ **desnuda EN LA FUENTE** | es del propio Eurostat: si cambia el extremo, cambia aquí primero |
 | **Presentación geográfica** | [`eurostat/eurostat-map`](https://github.com/eurostat/eurostat-map) | **EUPL-1.2**, 14.146 B | 🥇 **es el consumidor para el que existe la proyección JSON**: usarlo alinea tu contrato con el del regulador |
 | **Agente de catálogo** | [`cyanheads/eurostat-mcp-server`](https://github.com/cyanheads/eurostat-mcp-server) | Apache-2.0 (insignia) | permisiva, y expone el catálogo donde vive `tour_occ_*` |
 | **Agente nacional, con firma** | [`es-ine/mcp`](https://github.com/es-ine/mcp) | **EUPL-1.2**, 14.167 B | cuando el cliente es español, el adaptador oficial existe y lo firma la agencia |
@@ -12248,3 +12248,157 @@ archivar su concesión deja una afirmación **no verificable** en el *bill of ma
 📌 **Y la generalización, acotada a lo medido:** se confirmó en **2 repositorios del mismo autor**, no en una
 muestra. **Lo que vale como regla no es la frecuencia —desconocida— sino el COSTE ASIMÉTRICO: el paso 2 cuesta un
 `grep` y evita descartar una dependencia utilizable o, peor, usar comercialmente una que dejó de permitirlo.**
+
+## Patrón 141 — **«La frontera de licencia se biseca por repositorio»**: cómo se ancla de verdad una dependencia cuya concesión cambió
+
+**Problema.** `Patrón 140` estableció que una concesión tiene eje temporal —`(ruta, MOMENTO) → EXPRESIÓN`— y
+recomendó *«anclar a un tag anterior al cambio»*. 🔴 **Lo que no dijo, y esta pasada midió, es que la frontera
+no es una propiedad del AUTOR ni de la FECHA: es de cada repositorio.**
+
+**Lo medido** (`git ls-remote --tags` + lectura del fichero EN CADA TAG, mismo autor, mismos dos repos):
+
+| repo | tags | último tag **MIT** | primer tag **PolyForm-NC** |
+|---|---|---|---|
+| `sepehr071/snapptrip-mcp` | 4 | **`v0.1.0`** | **`v0.1.1`** |
+| `sepehr071/iran-insurance-mcp` | 6 | **`v0.2.0`** | **`v0.2.1`** |
+
+**MIT idéntico en los dos:** `1.071 B`, `beb1c534b373`. **PolyForm en `HEAD`:** `4.956 B`, `97432b428378`.
+🔴 **Cuatro releases de diferencia. `snapptrip-mcp@v0.1.1` ya es no-comercial; `iran-insurance-mcp@v0.1.1`
+todavía es MIT.**
+
+**Receta.**
+
+```
+1. git ls-remote --tags https://github.com/<owner>/<repo>.git
+      -> si NO hay tags, Patron 140 NO ES EJECUTABLE en ese repo: declarese VACIO
+         (obligacion 82), no "sin licencia" y no "muerto".
+
+2. BISECAR, por repositorio y nunca por autor:
+      for t in $(tags en orden); do
+        curl -s -o /dev/null -w '%{http_code}' \
+          https://raw.githubusercontent.com/<slug>/$t/LICENSE
+        curl -s https://raw.githubusercontent.com/<slug>/$t/LICENSE | head -1
+      done
+      -> la frontera es el primer tag cuyo TITULO cambia.
+
+3. fijar AL ULTIMO TAG DE LA CONCESION QUE SE QUIERE, nunca a HEAD ni a una rama:
+      "snapptrip-mcp":      "github:sepehr071/snapptrip-mcp#v0.1.0"
+      "iran-insurance-mcp": "github:sepehr071/iran-insurance-mcp#v0.2.0"
+
+4. ARCHIVAR el fichero de licencia DE ESE TAG junto al lockfile, con su sha256
+   y su RUTA Y RAMA (obligacion 117):
+      v0.1.0/LICENSE  1071 B  sha256 beb1c534b373...
+
+5. 🔴 MEDIR LA HUELLA CON EL SALTO DE LINEA FINAL INCLUIDO. Un `printf '%s'` o un
+   `$(...)` de shell lo come y la huella NO casa con la publicada (102-D6).
+```
+
+🔑 **Lo que hace a este patrón barato y al error caro: el paso 2 cuesta un bucle de `curl` por repositorio, y
+saltárselo —aplicando «la misma versión para los dos»— mete una dependencia *noncommercial* en un entregable
+comercial con el lockfile diciendo que es MIT.**
+
+## Patrón 142 — **«Pártase la métrica por lo que la población PUEDE tener»**: cómo no reportar un riesgo que no existe
+
+**Problema.** Esta KB midió durante dos pasadas *«95 celdas de familia desnuda»* y las trató como deuda de
+compliance. Al arreglar el lector (`Patrón 138`) la cifra cayó a **10**, pero el hallazgo mayor fue el otro:
+**de las 1.264 celdas que el lector arreglado SIGUE clasificando así, 1.215 (96,1 %) son `MIT`.**
+🔴 **`MIT` no tiene versión que declarar. Tampoco `ISC`, `Unlicense` ni `WTFPL`: entre las cuatro, 1.252 de
+1.264 (92,9 %).**
+
+**Receta, aplicable a cualquier inventario de licencias de un engagement:**
+
+```
+1. Declarar la particion ANTES de contar:
+      VERSIONABLES    = {Apache, GPL, AGPL, LGPL, EUPL, MPL, BSD, CC BY, CDDL, EPL}
+      NO VERSIONABLES = {MIT, ISC, Unlicense, WTFPL, Zlib, 0BSD}
+      AMBIGUAS        = {CC, Creative Commons}   <- se declaran, no se reparten
+
+2. La cota de "version ausente" se pone SOLO sobre VERSIONABLES.
+
+3. Publicar SIEMPRE el desglose con su suma (obligacion 118) para que el lector
+   pueda rehacer la division.
+
+4. 🔴 Y partir "desnuda" por su CAUSA, que son dos y opuestas:
+      DESNUDA POR EL LECTOR -> defecto nuestro, coste 0 para el cliente
+      DESNUDA EN LA FUENTE  -> riesgo REAL: nadie declaro la version
+   Medido: `eurostat/restatapi` declara `License: EUPL` a secas en su propio
+   DESCRIPTION. El que calla es Eurostat, no el extractor.
+```
+
+⇒ **(obligación 122) UNA MÉTRICA DOMINADA POR UNA CLASE QUE NO PUEDE TOMAR EL VALOR MEDIDO NO MIDE NADA.**
+🔑 **Es `retail` `89-P1` más afilado: allí la clase residual absorbía la concentración y hacía la cota
+invencible; aquí la clase dominante es DEFINICIONALMENTE incapaz del defecto, de modo que la cifra no parece un
+cajón de sastre sino un hallazgo.**
+
+## Patrón 143 — **«Un diccionario de ANTI-dominio, por idioma»**: cómo se busca inventario regional sin ahogarse en homónimos
+
+**Problema.** `Patrón 136` dijo que el dominio no vive en el slug y `Patrón 139` que una consulta sin eje
+temporal mide el archivo. Esta pasada corrió el canal bueno —`gh api search/repositories` + `pushed:>`— **en
+castellano y portugués** y devolvió **122 repositorios**, de los cuales **31 eran colisión de dominio**. **Más
+palabras de dominio no arregla eso: hacen falta palabras de ANTI-dominio.**
+
+**Las cuatro colisiones medidas, todas nuevas para esta KB:**
+
+| aguja | homónimo | mecanismo |
+|---|---|---|
+| `turismo` | **`Gran Turismo`** | videojuego de coches; `gt4-decomp`, `gt7-datalogger`, `Gran-Turismo-4-ReGPU` |
+| `hospedagem` | **hospedaje WEB** | en portugués es la misma palabra para alojamiento y hosting |
+| `reservas` | **reservar cualquier recurso** | aula, laboratorio, sala, cancha, turno médico — **26 de 30** en la sonda `#42` |
+| `passagens` | **pasajes BÍBLICOS** | en portugués es la misma palabra para billete y versículo |
+
+**Receta.**
+
+```
+1. ANTES del barrido, correr la sonda de ruido sobre la aguja MAS CORTA
+   (obligacion 114) y leer su `total_count`:
+      gh api -X GET search/repositories -f q=reservas -f per_page=30
+      -> total_count 37.184 y 26/30 "FUERTE" = la aguja no discrimina.
+
+2. Mantener DOS listas, no una:
+      DOMINIO     = travel, turismo, hotel, vuelo, reserva, passagens...
+      ANTI        = gran turismo, gt2..gt7, playstation, decomp, racing,
+                    hospedagem de sites, hosting, vps, cpanel,
+                    aula, laboratorio, sala, turno, veterinar, pets,
+                    biblia, liturg, arcanjo, evangel, versicul
+   Pertenece = (hay palabra de DOMINIO) AND NOT (hay palabra de ANTI).
+
+3. Exigir ademas una palabra de viaje PROPIAMENTE DICHA (viagem, voo, hotel,
+   itinerario, milhas, pousada), porque `reserva` sola no la tiene.
+
+4. 🔴 Frontera de palabra OBLIGATORIA en los marcadores de pais e institucion.
+   Sin ella `usp` casa dentro de otra palabra y atribuye a LATAM un repositorio
+   que no lo es (102-D1).
+
+5. Piso de estrellas DECLARADO ANTES de ver el resultado, nunca despues.
+```
+
+🔑 **Y el remate que justifica el paso 2 entero: el repositorio MÁS ESTRELLADO del barrido (`ghosthack/turismo`,
+36★, Apache-2.0 leída) es un framework web de Java.** **La colisión está en el NOMBRE, así que el filtro lo
+marca FUERTE y un orden por estrellas lo pone PRIMERO.**
+
+## Patrón 144 — **«Léase el manifiesto del ecosistema antes de escribir "sin licencia"»**
+
+**Problema.** `nightingaleproject/ruby-ije` **no tiene fichero de licencia en 32 sondas** (16 grafías × 2 ramas).
+Un informe diría «sin licencia». **Su `gemspec` declara `s.license = 'Apache 2.0'`.**
+
+**Receta — el orden de lectura, de más barato a más caro:**
+
+```
+1. fichero de licencia, 16 grafias x 2 ramas  (pasada102_lector_concesion.py)
+2. MANIFIESTO DEL ECOSISTEMA, segun el lenguaje del repo:
+      Ruby    -> *.gemspec            (s.license)
+      Node    -> package.json         ("license")
+      Python  -> pyproject.toml       ([project] license)  / setup.py
+      R       -> DESCRIPTION          (License:)
+      Rust    -> Cargo.toml           (license)
+      .NET    -> *.csproj             (<PackageLicenseExpression>)
+      Java    -> pom.xml              (<licenses>)
+3. badge del README
+4. solo entonces: "SIN DECLARACION EN LA FUENTE CONSULTADA" (obligacion 82),
+   nunca "sin licencia".
+```
+
+🔴 **Canales de declaración que esta KB lleva medidos: fichero · `DESCRIPTION` · `pyproject` · badge · `gemspec`.
+Cinco, y el quinto apareció en esta pasada.** 📌 **Y la cadena se conserva LITERAL:** `Apache 2.0` **no es**
+`Apache-2.0` — normalizar en silencio borra la prueba de que el autor no usó SPDX, que es justo lo que un
+auditor necesita ver.

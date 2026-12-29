@@ -1,25 +1,25 @@
 {
  "celdas": 3637,
  "tablas": 625,
- "distintos_viejo": 510,
- "distintos_nuevo": 504,
- "desnudas_viejo": 1348,
- "desnudas_nuevo": 1264,
- "desnudas_versionables_viejo": 93,
- "desnudas_versionables_nuevo": 10,
+ "distintos_viejo": 513,
+ "distintos_nuevo": 506,
+ "desnudas_viejo": 1344,
+ "desnudas_nuevo": 1259,
+ "desnudas_versionables_viejo": 89,
+ "desnudas_versionables_nuevo": 5,
  "desglose_viejo": {
   "MIT": 1215,
   "Unlicense": 18,
   "ISC": 18,
-  "Apache": 44,
+  "Apache": 43,
   "ODbL": 1,
   "GPL": 17,
-  "EUPL": 15,
+  "EUPL": 13,
   "AGPL": 5,
   "MPL": 4,
   "CC BY": 6,
   "WTFPL": 1,
-  "BSD": 2,
+  "BSD": 1,
   "CC": 1,
   "Creative Commons": 1
  },
@@ -27,32 +27,30 @@
   "MIT": 1215,
   "Unlicense": 18,
   "ISC": 18,
-  "EUPL": 5,
-  "Apache": 1,
+  "EUPL": 2,
   "WTFPL": 1,
-  "BSD": 2,
+  "BSD": 1,
   "CC": 1,
   "CC BY": 1,
   "Creative Commons": 1,
   "GPL": 1
  },
  "sub_viejo": {
-  "Apache": 44,
+  "Apache": 43,
   "GPL": 17,
-  "EUPL": 15,
+  "EUPL": 13,
   "AGPL": 5,
   "MPL": 4,
   "CC BY": 6,
-  "BSD": 2
+  "BSD": 1
  },
  "sub_nuevo": {
-  "EUPL": 5,
-  "Apache": 1,
-  "BSD": 2,
+  "EUPL": 2,
+  "BSD": 1,
   "CC BY": 1,
   "GPL": 1
  },
- "cambian": 95,
+ "cambian": 96,
  "residuo_con_metrica": 0,
  "muestra_cambian": [
   [
@@ -311,12 +309,6 @@
    "EUPL"
   ],
   [
-   "repos/foundations.md",
-   3335,
-   "Apache",
-   "Apache (gemspec, cadena no-SPDX)"
-  ],
-  [
    "repos/trending.md",
    2083,
    "BSD",
@@ -329,34 +321,10 @@
    "**CC-BY**"
   ],
   [
-   "verticals/solutions.md",
-   3357,
-   "EUPL",
-   "**EUPL**, 13.827 B / `6fc9e709ccbf`"
-  ],
-  [
    "intel/trends.md",
    14029,
    "GPL",
    "⛔ **`GPL (>= 2)`**"
-  ],
-  [
-   "intel/trends.md",
-   14030,
-   "EUPL",
-   "**`EUPL`**"
-  ],
-  [
-   "compose/patterns.md",
-   7368,
-   "BSD",
-   "BSD"
-  ],
-  [
-   "compose/patterns.md",
-   9406,
-   "EUPL",
-   "**EUPL** (vía `DESCRIPTION`)"
   ]
  ],
  "fixturas_total": 15,

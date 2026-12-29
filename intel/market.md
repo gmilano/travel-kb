@@ -4043,6 +4043,40 @@ decimoctava pasada consecutiva**):
   no significa que no haya inventario:** ver `### APAC` y `repos/foundations.md` §Pasada 101. **Se declara, no
   se rellena.**
 
+### Añadido pasada 102 (2026-12-29) — **la región sigue midiéndose en PRENSA por decimonovena pasada, y lo que esta pasada aporta es una regla de diligencia sobre la MÉTRICA: una cifra de riesgo dominada por una clase que no puede tener el defecto no mide riesgo**
+
+**Lo medido por las fuentes de esta pasada** (consulta regional obligada; **prensa, cero repositorios,
+decimonovena pasada consecutiva**):
+
+| qué | cifra | fuente |
+|---|---|---|
+| uso de AI generativa en planificación, 2023 → 2025 | **se triplicó**, liderado por millennials | Deloitte, *Travel & Hospitality Industry Outlook* |
+| reservas referidas por AI sobre el volumen de los mayores actores | **< 1–2 %**, y Skift dice que **no existe un porcentaje único fiable** | Skift |
+| previsión de billetes aéreos reservados por agentes a dos años | **15–50 %** | Phocuswright 2026 — ⚠️ **proyección, no resultado medido** |
+| marco federal de AI | **recomendaciones legislativas de la Casa Blanca, marzo de 2026** | AltexSoft |
+| foco declarado del regulador | **no discriminación en PRECIO, ASIENTO y PRIORIZACIÓN DE ATENCIÓN** | cobertura sectorial — ⚠️ **[sin verificar]** |
+| reserva hotelera agentic en pruebas reales | **Google, EE.UU., agosto de 2026** | prensa sectorial |
+| actores en el escenario de Phocuswright 2026 | United, Hilton, Airbnb, Priceline, Spotnana, Booking Holdings | hospitalitynet |
+| 🔴 *«60 % de los pilotos de AI nunca llegan a producción»* | **aparece en UN SOLO agregador** | ⚠️ **[sin verificar] — no se usa como dato** |
+
+📌 **Lo accionable para un engagement en esta región, y es de método y nuevo:**
+- 🥇🥇🥇 **ANTES DE REPORTAR UNA CIFRA DE RIESGO, COMPRUÉBESE QUE LA POBLACIÓN MEDIDA PUEDE TENER EL DEFECTO.**
+  Esta pasada arregló el lector de licencias de la KB y la cifra de «componentes sin versión de licencia» cayó
+  de **93 a 10 celdas**. Pero el hallazgo que importa para un informe es el otro: de las **1.264** celdas que
+  el lector *todavía* clasifica como «familia desnuda», **1.215 (96,1 %) son `MIT` — y MIT no tiene versión que
+  declarar**. 🔑 **Una métrica de «licencias infraespecificadas» que incluye MIT, ISC y Unlicense no mide
+  infraespecificación: mide cuántas dependencias MIT hay.** 🔴 **Para un due diligence en esta región ése es el
+  error caro en las DOS direcciones:** sobre-reporta riesgo donde no lo hay y, al inflar el denominador, esconde
+  las **10 celdas reales** entre 1.264. ⇒ **se parte la cifra en VERSIONABLES / NO VERSIONABLES** y la cota se
+  pone sólo sobre las primeras.
+- 🥇 **Y una regla de contratación que sale de la misma pasada:** *el arreglo que un informe anterior propone no
+  es el arreglo.* Las **dos** correcciones que la pasada anterior dejó nominadas se implementaron y **las dos
+  fallaron fixturas** (una deja fuera `CC BY 4.0`, la otra fragmenta 141 celdas). **Lo que funcionó salió de una
+  propiedad del corpus del cliente —aquí la cifra de bytes nunca lleva coma— y no de la tipografía del
+  estándar.** **Presupuéstese medir el arreglo, no sólo aplicarlo.**
+- 🔴 **La consulta regional no devolvió ni un repositorio por decimonovena vez.** **Y esta pasada ya sabe que el
+  canal, no el inventario, es lo que está agotado:** ver `### LATAM` y `repos/trending.md` §Pasada 102.
+
 ### EMEA
 
 #### Añadido pasada 77 (2026-12-18) — la región tiene a la vez al ADVERSARIO y al ECOSISTEMA, y el emisor de la norma escondió la norma
@@ -8369,6 +8403,57 @@ fichero de licencia de esa versión**, porque el `LICENSE` de `HEAD` ya no prueb
   (`travel-europe.europa.eu`, `home-affairs.ec.europa.eu`) **no son alcanzables desde este entorno de ingesta**.
   **Sexta pasada declarándolo.**
 
+### Añadido pasada 102 (2026-12-29) — 🥇🥇🥇 **la concesión partida en el TIEMPO deja de ser una frase del `LICENSE` y pasa a ser un TAG CON NOMBRE — y la frontera es DISTINTA en dos repositorios del mismo autor**
+
+**Lo medido por las fuentes de esta pasada** (consulta regional obligada; **prensa, cero repositorios por el
+canal obligado**):
+
+| qué | cifra | fuente |
+|---|---|---|
+| viajeros EMEA que han usado AI para planificar o investigar | **>50 %** | Marriott Bonvoy, *Ticket to Travel 2026* (~22.000 adultos, 11 mercados) |
+| abiertos a reservar alojamiento con AI | **50 %** | ídem |
+| 🆕 franja 55–64 que usa AI este año | **29 %**, desde **18 % en 2024** | ídem |
+| barreras citadas por hoteleros | privacidad/seguridad **46 %** · coste **42 %** · integración con heredados **40 %** | ídem |
+| financiación de startups de AI de viaje en Europa, 9M 2026 | **158 M USD**, **>20 %** del capital riesgo europeo revelado | Skift |
+| despliegues nombrados | **Accor** con IDeaS G3 · **Finnair**, primera aerolínea con *Native Order* sobre Nevio | prensa sectorial |
+| foro de la región | **Skift Data + AI Summit Europe**, Londres, **6 de octubre de 2026**, 250 ejecutivos | Skift |
+| 🆕 guía de transparencia | **orientación de la Comisión Europea, julio de 2026** | vía Skift — ⚠️ **fuente secundaria** |
+| marco regulatorio | **EU AI Act, camino de plena aplicación** | — |
+
+🆕 **El dato nuevo es la franja mayor:** la 101 publicó la trayectoria agregada (26 % → >50 % en dos años);
+ahora hay un corte por edad, **18 % → 29 % en los 55–64**. 🔑 **La adopción no está creciendo sólo por abajo**,
+que es lo que un diseño «AI para el viajero joven» da por supuesto.
+
+### 🥇🥇🥇 El hallazgo regional de esta pasada: **la receta de la 101 ya es EJECUTABLE, y por poco no lo es**
+
+La 101 midió que [`sepehr071/snapptrip-mcp`](https://github.com/sepehr071/snapptrip-mcp) (MCP de **SnappTrip**,
+la OTA iraní) cambió de MIT a **PolyForm Noncommercial**, y publicó la frase del fichero: *«Versions released
+before this license change were published under the MIT license and **stay under it**»*. **De ahí salió
+`Patrón 140`: anclar a un tag anterior al cambio.** 🔴 **Pero la 101 no comprobó que hubiera tags, ni cuál.**
+
+**Esta pasada lo comprobó leyendo `git ls-remote --tags` y el fichero EN CADA TAG:**
+
+| repo | tags | último tag **MIT** | primer tag **PolyForm** | concesión en `HEAD` |
+|---|---|---|---|---|
+| [`sepehr071/snapptrip-mcp`](https://github.com/sepehr071/snapptrip-mcp) | 4 | **`v0.1.0`** | **`v0.1.1`** | PolyForm-NC |
+| [`sepehr071/iran-insurance-mcp`](https://github.com/sepehr071/iran-insurance-mcp) | 6 | **`v0.2.0`** | **`v0.2.1`** | PolyForm-NC |
+
+Concesiones **leídas**, con ruta y rama (obligación 117): **MIT idéntico en los dos, `1.071 B`,
+`beb1c534b373`** (`v0.1.0/LICENSE` y `v0.2.0/LICENSE`); **PolyForm `4.956 B`, `97432b428378`**
+(`main/LICENSE`) — **la huella reproduce exacto la que la 101 publicó.**
+
+🔑🔑 **Y aquí está lo que convierte un patrón en una trampa: la frontera NO es la misma en los dos.** Un
+`snapptrip-mcp@v0.1.1`, que en el otro repositorio todavía sería MIT, **ya es PolyForm Noncommercial**. ⇒
+**quien aplique `Patrón 140` fijando «la v0.1.1 de los dos» se lleva una dependencia no comercial creyéndola
+MIT.** 🔴 **La frontera se BISECA POR REPOSITORIO, nunca por autor ni por fecha.**
+📌 **Y lo accionable es favorable:** `snapptrip-mcp@v0.1.0` e `iran-insurance-mcp@v0.2.0` **son MIT y esa
+concesión es irrevocable** — con el fichero de esa versión archivado junto al lockfile, que es el paso 5 de
+`Patrón 140`.
+
+- 🔴 **Límite de fuente que sigue en pie:** los dominios oficiales de la UE (`travel-europe.europa.eu`,
+  `home-affairs.ec.europa.eu`) **no son alcanzables desde este entorno de ingesta**. **Séptima pasada
+  declarándolo.**
+
 ### APAC
 
 #### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
@@ -12252,6 +12337,42 @@ en chino.
 - 🥇 **Y el patrón de integración que el `113★` enseña: el planificador chino no se apoya en Google Maps sino en
   el MCP de Amap.** **Un agente de viaje para APAC que asuma el stack geoespacial occidental está mal cableado
   desde la primera llamada.**
+
+### Añadido pasada 102 (2026-12-29) — **la región mantiene la brecha invertida, y el barrido en castellano y portugués devuelve CERO de APAC: el canal nuevo tiene idioma, y el idioma es una frontera**
+
+**Lo medido por las fuentes de esta pasada** (consulta regional obligada; **prensa, cero repositorios por el
+canal obligado**):
+
+| qué | cifra | fuente |
+|---|---|---|
+| viajeros APAC que usan AI al planificar o durante el viaje | **64 %** | Booking.com vía Skift, abril de 2026 |
+| empresas de viaje de APAC que **ya** usan AI | **79 %**, y **97 %** planean usarla | Expedia, *Future of APAC Travel 2026* |
+| frenos declarados por esas empresas | **35 %** señala **sistemas heredados** | ídem |
+| 🔴 sanción antimonopolio | **763 M USD a Trip.com Group** | SAMR de China vía PhocusWire, 27 de julio de 2026 — ⚠️ **una sola fuente** |
+| estrategia de los OTA chinos | **exportar el modelo mobile-first a APAC primero** | Phocuswright |
+| 🆕 plataforma de agente | **Fliggy** publica una *skill* de viaje para empotrar reserva en agentes sin integración compleja | PhocusWire |
+| presión estructural de la región | **diversidad regulatoria, infraestructura desigual, adopción digital rápida** | HBX Group vía e27 |
+
+🔑 **La brecha 79 % empresas / 64 % viajeros sigue siendo la INVERSA de North America y EMEA.** ⚠️ **Encuestas
+de proveedor con muestras distintas: direccional, no métrica.**
+
+### 📌 Lo que esta pasada mide de APAC **por ausencia**, y por qué la ausencia aquí sí dice algo
+
+La 101 rompió 18 pasadas de «APAC no devuelve repositorios» con un barrido de `gh api` + `pushed:>` **en
+inglés**, que destapó dos agentes chinos (113★ y 23★, los dos **sin concesión en 16 grafías × 2 ramas**).
+**Esta pasada corrió el mismo canal en CASTELLANO y PORTUGUÉS** (nominación 2) y devolvió **56 repositorios de
+la industria — y CERO de APAC.**
+
+🔑 **Eso no es una contradicción: es la confirmación de que el canal tiene IDIOMA.** El barrido en inglés
+alcanza China e Irán; el barrido en castellano y portugués alcanza Brasil y Perú; **ninguno de los dos alcanza
+al otro.** ⇒ **la cobertura regional de esta KB es una función del idioma de la consulta, no del inventario**, y
+eso es medible y arreglable. 📌 **Lo que falta nombrado, para APAC: un barrido con `q=` en chino
+(`旅游`, `酒店`, `机票`), japonés y coreano.** **Séptima región-idioma sin instrumento, declarada.**
+
+📌 **Lo accionable para un engagement en esta región, heredado y todavía vigente:** el inventario APAC de
+agentes de viaje **existe, tiene tracción y no es utilizable** — los dos repositorios destapados están sin
+concesión. **Para un estudio eso no es «no hay nada»: es «hay producto y falta el permiso», que se resuelve con
+un correo al autor y no con ingeniería.**
 
 ### LATAM
 
@@ -16478,6 +16599,84 @@ independientes dan cero; lo NO medido es si un barrido con `q=` en castellano y 
 📌 ⇒ **nominación para la 102, y es barata: repetir el barrido con `reservas`, `agencia de viajes`,
 `facturacion`, `turismo`, `passagens`, `hospedagem`.** **Es la primera vez que esta KB puede nominar el cierre
 de su propio punto ciego regional con un instrumento que ya existe y una consulta de una línea.**
+
+### Añadido pasada 102 (2026-12-29) — 🥇🥇🥇 **EL CERO DE LATAM SE ROMPE: 19 pasadas lo declararon como hueco y esta lo FALSA con dos repositorios atribuidos por su propio artefacto — y el mismo barrido destapa CUATRO colisiones de dominio nuevas, en castellano y portugués**
+
+**Lo medido por las fuentes de esta pasada** (consulta regional obligada; **prensa, cero repositorios por el
+canal obligado**):
+
+| qué | cifra | fuente |
+|---|---|---|
+| mercado de AI en turismo LATAM | **93,7 M USD (2024) → 372,6 M USD (2029)**, CAGR **25,9 %** | MarketsandMarkets — ⚠️ **previsión de proveedor, [sin verificar]** |
+| familiaridad declarada con AI | **89 %**, la más alta del mundo | estudio **patrocinado por Booking.com** — ⚠️ **[sin verificar]** |
+| **Perú** | asistente AI en `Peru.travel`, **abril de 2026** | MINCETUR / PROMPERÚ vía prensa sectorial |
+| **Chile** | **Chile Travel App** con asistente AI y personalización | prensa sectorial |
+| plataformas privadas | **Rappi** (fidelidad, personalización, AI) · **Civitatis** | PhocusWire |
+| 🆕 lo que explica el récord de reservas de 2025 | **~la mitad del crecimiento es efecto de DIVISA** | Phocuswright vía PhocusWire |
+| 🔴 regulación de AI específica de viajes | **NO EXISTE O NO ES ALCANZABLE DESDE ESTE ENTORNO** | — |
+
+🆕 **El dato nuevo y el más incómodo para un plan de negocio: ~la mitad del crecimiento récord de reservas de
+2025 es efecto de tipo de cambio, no de más viajes.** 🔑 **Phocuswright saca de ahí una conclusión que conviene
+copiar: si el crecimiento es monetario, el valor temprano de la AI está en el LADO HUMANO de la operación
+—atención, reacomodo, postventa— y no en inflar la conversión.**
+🔴 **EL HUECO REGULATORIO SE ESCRIBE, NO SE RELLENA — CUARTA PASADA.** Ni una norma de AI aplicada a viajes en
+LATAM; lo único que devuelven las fuentes es el **EU AI Act** como referencia externa. **Lo que haría falta
+sigue nombrado y ninguna de las 8 consultas obligadas lo alcanza:** la ley de AI de Brasil, los marcos de México
+y Chile, la protección al consumidor en reservas.
+
+### 🥇🥇🥇 El cero de 19 pasadas, FALSADO — y con qué exactamente
+
+La nominación 2 de la 101 pedía repetir el barrido de API **con `q=` en castellano y portugués**, y la selló
+como *«la primera vez que el cero de LATAM se puede falsar con un instrumento que ya existe»*. **Se corrió:**
+`reservas · agencia de viajes · facturacion · turismo · passagens · hospedagem`, con `pushed:>2026-06-01`.
+
+| magnitud | valor |
+|---|---|
+| items devueltos, **brutos** | **122** repositorios no publicados aún en esta KB |
+| descartados por **colisión de dominio** | **31** |
+| descartados por **no llevar palabra de viaje propiamente dicha** | **35** |
+| **`102-P1a` de la industria** | **56** (suma: 31 + 35 + 56 = 122, obligación 118) |
+| **`102-P1b` atribuibles a una región POR SU ARTEFACTO** | **2, las dos LATAM** |
+| **`102-P1c` con slug SIN palabra de dominio** | **48 de 56 (85,7 %)** |
+
+**Los dos de LATAM, atribuidos por el artefacto y nunca por antropónimo:**
+
+| repo | ★ | qué es | atribución | concesión, **leída** |
+|---|---|---|---|---|
+| [`Sagitaurus3/JOYWASI-PER-TRAVEL`](https://github.com/Sagitaurus3/JOYWASI-PER-TRAVEL) | 1 | agencia de viajes, asesoría de destinos | **Perú**, dicho en su descripción | ⛔ **SIN CONCESIÓN LEGIBLE EN 32 SONDAS** |
+| [`danpiz/MilhasAlerta`](https://github.com/danpiz/MilhasAlerta) | 1 | monitor de ofertas de pasajes aéreas y millas con alerta en Telegram | **Brasil**, dicho en su descripción | ⛔ **SIN CONCESIÓN LEGIBLE EN 32 SONDAS** |
+
+🔴 **Y la declaración honesta que obliga a hacer esta KB: los dos tienen 1★, y el sobre de esta pasada NO selló
+un piso de estrellas.** **Si se aplicara ahora un piso de 5★ —que es lo que la propia auditoría de la 101
+recomienda contra el ruido— `102-P1b` pasaría de ACIERTO a REFUTADA.** 🔑 **Se puntúa contra lo SELLADO y el
+piso se declara aparte, porque introducir un filtro después de ver el resultado es exactamente cómo se fabrica
+un veredicto.** ⇒ **la conclusión defendible no es «LATAM tiene inventario» ni «LATAM está vacío», sino: el
+inventario LATAM alcanzable por este canal EXISTE y está POR DEBAJO DEL PISO DE CALIDAD — y eso se acciona
+distinto.**
+
+### 🔴 Las cuatro colisiones de dominio nuevas, y la que encabeza el ranking por estrellas
+
+**La sonda de ruido `#42` se corrió ANTES del barrido** (obligación 114) justamente para poder leerlo. Midió la
+aguja `reservas`: **`total_count` 37.184**, y el filtro de pertenencia de esta KB la dio **FUERTE en 26 de 30**
+— *reserva de aulas, de laboratorios y de salas de reunión*.
+
+| colisión | mecanismo | medido |
+|---|---|---|
+| `turismo` ⊂ **`Gran Turismo`** | el videojuego de coches | **31 descartes**; `gt4-decomp`, `gt7-datalogger`, `Gran-Turismo-4-ReGPU`… |
+| `hospedagem` = alojamiento **y HOSPEDAJE WEB** | palabra única en portugués para las dos cosas | `hospedagemdesitesbrasil`, `planos-hospedagem` |
+| `reservas` = reservar **CUALQUIER recurso** | aula, laboratorio, sala, cancha, turno médico | **26 de 30** en la sonda `#42` |
+| `passagens` = pasajes aéreos **y PASAJES BÍBLICOS** | palabra única en portugués | **3** supervivientes: `site-ensinamentos`, `Sao-Miguel-Arcanjo` |
+
+🥇🥇 **Y el remate: el repositorio MÁS ESTRELLADO de todo el barrido es una colisión.**
+[`ghosthack/turismo`](https://github.com/ghosthack/turismo) — **36★, Apache-2.0 leída (588 B, `d62d89bd518a`,
+`master/LICENSE.txt`)** — es ***un framework web de Java estilo Sinatra***. 🔴 **La colisión no está en la
+descripción: está en el NOMBRE DEL REPOSITORIO**, así que `pertenece()` lo marca FUERTE y **un pipeline que
+ordene por estrellas lo pone PRIMERO.** 🔑 **Es el reverso exacto de `family-book` y la confirmación en
+castellano de `Patrón 136`: `travel` ⊂ `time travel` en inglés, `turismo` ⊂ `Gran Turismo` en castellano. El
+mecanismo no era del idioma: es de la palabra corta.**
+
+📌 ⇒ **nominación para la 103, y es la primera que esta KB puede escribir con una lista cerrada medida:**
+el filtro de pertenencia necesita un **diccionario de ANTI-dominio por idioma**, no más palabras de dominio.
 
 ## Posicionamiento Globant
 
@@ -22295,3 +22494,73 @@ LATAM sigue siendo el único de los cuatro que no se ha medido en el idioma de s
 ✅ **Y la comprobación que esta pasada sí pudo hacer:** el puntero de la 100 (**562 · 4015 · 8293 · 12132 ·
 16313**) dio **desfase 0 en las cinco** contra el fichero vivo. 🔑 **Dos pasadas independientes seguidas con
 desfase cero: la regla está verificada y no necesita volver a nominarse.**
+
+## Market size — addendum de la pasada 102: lo que cuesta un DENOMINADOR mal poblado, con número
+
+La 101 midió el coste de un **lector** roto. Esta pasada mide el de un **denominador** mal poblado, que es más
+barato de cometer y más difícil de ver:
+
+| magnitud | valor | lectura |
+|---|---|---|
+| celdas bajo una columna de licencia, en 625 tablas | **3.637** | el universo |
+| celdas que el lector heredado leía mal | **96** | **2,6 %** del universo |
+| «familias desnudas» que el lector heredado reportaba | **1.348** | la cifra que un informe habría citado |
+| de ellas, familias **que no pueden tener versión** (`MIT`, `ISC`, `Unlicense`, `WTFPL`) | **1.252** | **92,9 %** |
+| «familias desnudas» **reales** (familias versionables), tras arreglar el lector | **10** | y tras escribir, **5** |
+
+🔑 **De 1.348 a 10 no hay un arreglo: hay dos.** El lector explica **83** celdas; **el resto lo explica la
+POBLACIÓN** — se estaba contando `MIT` en una métrica de «versión ausente». 🔴 **Un informe de diligencia que
+cite «1.348 componentes con licencia infraespecificada» no está exagerando un 134 %: está citando una cifra
+cuyo 93 % es una categoría que no puede tener el defecto.** ⇒ **obligación 122.**
+
+## Huecos declarados de la pasada 102, en su sitio
+
+1. 🔴 **Regulación de AI aplicada a viajes en LATAM: NO EXISTE O NO ES ALCANZABLE DESDE ESTE ENTORNO.** Cuarta
+   pasada. Lo único que devuelven las ocho consultas es el EU AI Act como referencia externa.
+2. 🔴 **Dominios oficiales de la UE inalcanzables** (`travel-europe.europa.eu`, `home-affairs.ec.europa.eu`).
+   **Séptima pasada.** Todo lo de EES/ETIAS sigue siendo de fuente secundaria.
+3. 🔴 **APAC, China y el idioma del canal:** el barrido en castellano y portugués devuelve **0 de APAC** y el de
+   inglés devolvió 0 de LATAM. **Falta un barrido con `q=` en chino, japonés y coreano** — nombrado, sin
+   instrumento.
+4. 🔴 **La licencia propia de `gmilano/travel-kb` — trigésima pasada.** Decenas de miles de filas bajo **ninguna
+   concesión**. Bloqueo nombrado, decisión del dueño.
+5. ⚠️ **Las cifras de adopción regional siguen siendo ENCUESTAS DE PROVEEDOR con muestras distintas**
+   (Marriott, Booking.com, Expedia, Deloitte). La comparación entre regiones es **direccional, no métrica**, y
+   se escribe así cada pasada.
+
+## Pasada 102 (2026-12-29) — lectura cruzada de regiones
+
+🥇 **La cobertura regional de esta KB es una función del IDIOMA DE LA CONSULTA, y ahora está medido por partida
+doble.** El mismo canal (`gh api search/repositories` + `pushed:>`), corrido en dos idiomas por dos pasadas
+consecutivas, da conjuntos **disjuntos**:
+
+| barrido | pasada | alcanzó | NO alcanzó |
+|---|---|---|---|
+| `q=` en **inglés** | 101 | **APAC** (2 agentes chinos, 113★ y 23★) y **EMEA/Irán** (1) | **LATAM: 0** |
+| `q=` en **castellano y portugués** | 102 | **LATAM** (2, Perú y Brasil) | **APAC: 0** · **EMEA: 0** |
+
+🔑 **Ninguno de los dos alcanza lo del otro. Eso refuta la lectura que 18 pasadas dieron por buena —"la región
+no tiene inventario abierto"— y la sustituye por una comprobable: el canal no habla el idioma de la región.**
+🔴 **Y la asimetría de CALIDAD importa tanto como la de cobertura:** lo que el inglés destapó en APAC tiene
+**113★ y 23★**; lo que el castellano destapó en LATAM tiene **1★ y 1★**. **Las dos regiones salen del cero, y
+salen a alturas distintas.**
+
+### 🔧 Higiene de esta pasada
+
+- **Puntero regional: desfase `0 · 0 · 0 · 0 · 0`** contra el que dejó la 101 (562 · 4046 · 8372 · 12256 ·
+  16482). **TERCERA pasada independiente consecutiva con desfase cero.** La regla está cerrada y no se
+  re-nomina.
+- **Vocabulario de región CERRADO y respetado:** North America · EMEA · APAC · LATAM · Global. **`### Global` no
+  existe en el bloque** (comprobado por aserción dentro del insertador). **Ninguna sección LATAM-only.**
+- **Las cuatro regiones reciben inserción en la misma pasada**, con la frontera **medida en el fichero vivo**
+  dentro del insertador (obligación 85), no heredada del puntero.
+
+## Regional-insert pointer — pasada 103
+
+🔴 **ESTE PUNTERO NO SE USA PARA ESTIMAR: se usa para COMPROBAR EL DESFASE y poder declararlo** (`92-D5`). La
+103 debe **volver a medir las cinco fronteras en el fichero vivo** dentro de su propio insertador.
+**Valores medidos DESPUÉS de la inserción de la 102, con el fin del bloque como quinta frontera:
+562 · 4080 · 8457 · 12377 · 16681.**
+✅ **Y la comprobación que esta pasada sí pudo hacer:** el puntero de la 101 (**562 · 4046 · 8372 · 12256 ·
+16482**) dio **desfase 0 en las cinco** contra el fichero vivo. 🔑 **Tres pasadas independientes seguidas con
+desfase cero: cerrado.**

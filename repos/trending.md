@@ -13,6 +13,73 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 102: **el arreglo que la nominación proponía NO era el arreglo, y la cifra de riesgo era 93 % una clase que no puede tener el defecto**
+
+**Plano:** la nominación 1 de la 101 — *arreglar `valor_declarado()` y re-medir todo lo que depende de él*.
+**Cero red, resuelta antes de sellar.** Ver `agents/trending.md` §Pasada 102 para el plano de agentes.
+
+### 🥇🥇🥇 Tres lectores, 15 fixturas, y las dos propuestas heredadas fallan
+
+| lector | arreglo | fixturas rojas (10 positivas + 5 negativas) | efecto |
+|---|---|---|---|
+| heredado (99) | — | **5 de 15** | el defecto |
+| **variante A** | lookbehind `(?<![\w.\-])`, **el que la nominación pedía** | **2 de 15** | no salva `CC BY 4.0` ni `PolyForm Noncommercial 1.0.0` |
+| **variante B** | separador `[,;]` obligatorio, **el otro que pedía** | **2 de 15** | 🔴 fragmenta **141** celdas; valores distintos **510 → 554** |
+| **variante C** ✅ | **la COMA sale de la clase del número** | **0 de 15** | **0 celdas conservan métrica** |
+
+🔑 **El mecanismo que ninguna de las dos propuestas veía:** en `CC BY 4.0` la versión va separada del nombre por
+un **ESPACIO**, no por un guion, así que ningún lookbehind sobre `[\w.\-]` la protege. **Lo que la protege es
+una propiedad del corpus: una cifra de bytes aquí usa `.` o espacio como separador de millares, NUNCA una coma.**
+📌 **Las tres variantes quedan en `compose/pasada102_lector_arreglado.py` para que el descarte sea auditable.**
+
+### 🥇🥇 Y el hallazgo que vale más que el arreglo: **obligación 122**
+
+| magnitud | heredado | arreglado |
+|---|---|---|
+| celdas bajo columna de licencia (625 tablas) | **3.637** | — |
+| valores declarados distintos | **510** | **504** (−6 se fusionan) |
+| «familia desnuda», TODAS las familias | **1.348** | **1.264** |
+| «familia desnuda», **sólo las 8 VERSIONABLES** | **93** | **10** → **5 tras escribir** |
+
+🔴 **De las 1.264 restantes, 1.215 (96,1 %) son `MIT` — que no tiene versión que declarar.** Con `ISC`,
+`Unlicense` y `WTFPL`, **1.252 de 1.264 (92,9 %) son familias que NO PUEDEN tener el defecto medido.**
+⇒ **(obligación 122) UNA MÉTRICA DOMINADA POR UNA CLASE QUE NO PUEDE TOMAR EL VALOR MEDIDO NO MIDE NADA.**
+🔑 **Es `retail` `89-P1` más afilado: allí una clase RESIDUAL absorbía la concentración; aquí la clase dominante
+es DEFINICIONALMENTE incapaz de la propiedad, y por eso la cifra parece un hallazgo en vez de un cajón.**
+
+### 🥇🥇🥇 La concesión partida en el TIEMPO deja de ser una frase y pasa a ser un TAG
+
+| repo | tags | último **MIT** | primer **PolyForm** |
+|---|---|---|---|
+| [`sepehr071/snapptrip-mcp`](https://github.com/sepehr071/snapptrip-mcp) | 4 | **`v0.1.0`** | **`v0.1.1`** |
+| [`sepehr071/iran-insurance-mcp`](https://github.com/sepehr071/iran-insurance-mcp) | 6 | **`v0.2.0`** | **`v0.2.1`** |
+
+MIT **idéntico** en los dos: `1.071 B`, `beb1c534b373`. PolyForm en `HEAD`: `4.956 B`, `97432b428378`
+— **reproduce exacto la huella de la 101** (obligación 117: ruta y rama publicadas).
+🔴 **La frontera es DISTINTA en los dos repositorios del mismo autor y con una diferencia de CUATRO releases.**
+⇒ **quien aplique `Patrón 140` fijando «la v0.1.1 de los dos» se lleva PolyForm Noncommercial creyéndolo MIT.**
+**La frontera se BISECA POR REPOSITORIO.**
+
+### 🆕 El QUINTO canal de declaración de este corpus: **el GEMSPEC**
+
+[`nightingaleproject/ruby-ije`](https://github.com/nightingaleproject/ruby-ije) **no tiene fichero de licencia en
+32 sondas** (16 grafías × 2 ramas) **y sí declara concesión**: `master/ije.gemspec` dice
+`s.license = 'Apache 2.0'` — **cadena NO-SPDX** (SPDX sería `Apache-2.0`).
+🔑 **Canales de declaración medidos ya por esta KB: fichero de licencia · `DESCRIPTION` de R · `pyproject` ·
+badge de README · y ahora el GEMSPEC.** 🔴 **«Ausencia de fichero» nunca fue «ausencia de concesión», y esta es
+la quinta vez que esta KB lo compra en una forma nueva.**
+
+### 🔴 Y una que NO se puede escribir: `EUPL` desnuda EN LA FUENTE, y la publica Eurostat
+
+[`eurostat/restatapi`](https://github.com/eurostat/restatapi) declara en `master/DESCRIPTION`
+(`1.120 B`, `16bc1b8c0d02`) exactamente **`License: EUPL`**, sin versión. **La celda de esta KB era FIEL.**
+🔑 **El que no declara versión es el upstream, y es el propio organismo europeo que publica la EUPL.**
+⇒ **«desnuda» tiene dos causas opuestas —el lector o la fuente— y hasta hoy esta KB las tenía en el mismo
+cajón.** Lo mismo con [`eblondel/rsdmx`](https://github.com/eblondel/rsdmx): declara **`GPL (>= 2)`**, un
+**RANGO**, y el lector lo vaciaba porque `RE_PAREN` borra el paréntesis donde vive la versión.
+
+---
+
 ## 2026-12-29 — pasada 101: **77 de 95 «familias desnudas» no estaban desnudas: el defecto era del LECTOR, y la coincidencia exacta entre dos pasadas lo escondió**
 
 **Plano:** la nominación 1 de la 100 — *escribir las 83 filas*. **Se escribieron 10 celdas.** No por falta de

@@ -7376,3 +7376,41 @@ Apache-2.0 leído) es un **hipervisor**. Los dos entraron por ***«Time Travel D
 hypervisor»***. 🔑 **`travel` colisiona con `time travel`, y es una colisión de dominio entera, no una palabra
 suelta: el depurador que viaja en el tiempo vive en otro oficio.** **Reverso exacto de `family-book`** y
 confirmación independiente de `Patrón 136`.
+
+## Pasada 102 (2026-12-29) — **la columna de licencia de esta tabla, RE-LEÍDA: 44 filas que decían `Apache` sí declaraban `Apache-2.0`**
+
+Esta pasada arregló el extractor que la 101 dejó diagnosticado y **no arreglado** (`compose/pasada102_lector_arreglado.py`,
+variante C: la coma sale de la clase del número). El efecto **sobre esta tabla y las otras siete**:
+
+| magnitud | heredado | arreglado |
+|---|---|---|
+| celdas bajo una columna `Licencia`/`License`, en **625 tablas** | **3.637** | — |
+| valores declarados **distintos** | **510** | **504** |
+| celdas leídas como **familia desnuda**, familias versionables | **93** | **10** |
+| celdas cuya **lectura cambia** | — | **96** |
+
+**Lo que cambió en la práctica:** `Apache` (44 celdas), `GPL` (17), `EUPL` (15), `CC BY` (6), `AGPL` (5),
+`MPL` (4) y `ODbL` (1) **volvieron a leerse con su versión** — `Apache-2.0`, `GPL-3.0`, `EUPL-1.2`, `MPL-2.0`,
+`ODbL-1.0`. 🔑 **Ninguna fila se editó para conseguirlo: las versiones YA ESTABAN ESCRITAS en las celdas y el
+lector se las comía.** **El corpus estaba mejor de lo que su propio instrumento decía, dos pasadas seguidas.**
+
+### 📌 Lo que esta pasada NO escribe en la tabla, y por qué
+
+🔴 **Cero filas nuevas, y es un resultado, no una omisión.**
+
+1. **Las 4 consultas globales obligadas devolvieron 8 candidatos y los 8 YA ESTÁN en este corpus**
+   (`yealexchen/flyai`, `virajmishra1/wander-agent`, `Trunks820/Yuntu`, `michaelpersonal/trip-optimizer`,
+   `pydevcasts/travelai`, `JourniOne-ai/JourniOne-Planning-Skills`, `mater1996/travel-planning`,
+   `Danceiny/gotry`). Comprobado con `grep -F` **antes** de escribir un byte. **Segunda pasada consecutiva con
+   la mitad global a cero.**
+2. **Los 2 agentes de LATAM que el barrido en castellano destapó tienen 1★ y están SIN CONCESIÓN LEGIBLE en 32
+   sondas.** Se publican en `agents/trending.md` y en `intel/market.md` §LATAM **como prueba de alcance del
+   canal, no como producto**. 🔑 **La auditoría de la 101 midió que 8 de 10 filas «trending» históricas tenían
+   0–3★ y 5 de 10 estaban muertas: escribir un 1★ sin licencia en la tabla principal es fabricar ruido con forma
+   de dato.**
+3. 🥇 **Y el candidato más estrellado del barrido NO es travel:**
+   [`ghosthack/turismo`](https://github.com/ghosthack/turismo) — **36★, Apache-2.0 leída (588 B,
+   `d62d89bd518a`, `master/LICENSE.txt`)** — es **un framework web de Java estilo Sinatra**. 🔴 **La colisión
+   está en el NOMBRE DEL REPOSITORIO, no en la descripción**, así que el filtro de pertenencia lo marca FUERTE y
+   un orden por estrellas lo pone primero. **Reverso exacto de `family-book`, y confirmación en castellano de
+   `Patrón 136`: `travel` ⊂ `time travel`, `turismo` ⊂ `Gran Turismo`.**

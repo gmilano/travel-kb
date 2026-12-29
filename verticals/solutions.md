@@ -3354,7 +3354,7 @@ customizables de verdad, y una no lo es aunque lo parezca.
 
 | Plataforma | Qué es, en producción | Licencia (leída por bytes) | Qué se le pone encima |
 | --- | --- | --- | --- |
-| [`tmfg/digitraffic-road`](https://github.com/tmfg/digitraffic-road) — **Digitraffic** (Fintraffic, Finlandia) | el **servicio nacional finlandés de dato vial**: incidentes, obras, meteorología de calzada, aforos, cámaras. **5.083 commits**, último el 2026-12-11 | **EUPL**, 13.827 B / `6fc9e709ccbf` | es la referencia de arquitectura de NAP completa que existe en abierto. **Aviso: EUPL es copyleft con cláusula de compatibilidad** — se despliega y se extiende, pero una derivada se publica; conviene decidirlo antes, no después |
+| [`tmfg/digitraffic-road`](https://github.com/tmfg/digitraffic-road) — **Digitraffic** (Fintraffic, Finlandia) | el **servicio nacional finlandés de dato vial**: incidentes, obras, meteorología de calzada, aforos, cámaras. **5.083 commits**, último el 2026-12-11 | **EUPL-1.2**, 13.827 B / `6fc9e709ccbf` | es la referencia de arquitectura de NAP completa que existe en abierto. **Aviso: EUPL es copyleft con cláusula de compatibilidad** — se despliega y se extiende, pero una derivada se publica; conviene decidirlo antes, no después |
 | [`usdot-jpo-ode/wzdx`](https://github.com/usdot-jpo-ode/wzdx) — **WZDx** (USDOT) | la **especificación** de intercambio de datos de obras, publicada como repositorio, **113★**, 1.605 commits | **CC0-1.0**, 7.048 B / `a2010f343487` | 🥇 **dominio público: se puede copiar el esquema dentro de un producto cerrado sin obligación alguna.** Es la base más libre del vertical |
 | [`tomtom-international/openlr`](https://github.com/tomtom-international/openlr) — **OpenLR** | referenciación dinámica de localización: traduce «este incidente, en este tramo» entre mapas distintos | **Apache-2.0**, 11.965 B / `1b331f36b0db` | la pieza sin la que un *feed* DATEX II no se cruza con el mapa del cliente. Se integra como biblioteca, con patente expresamente licenciada |
 | [`DATEX-II-EU/Extensions`](https://github.com/DATEX-II-EU/Extensions) + [`datexiimodel`](https://github.com/DATEX-II-EU/datexiimodel) | el **modelo UML y las extensiones oficiales** del estándar | 🔴 **SIN FICHERO DE LICENCIA** (`git ls-tree -r HEAD`) | ⚠️ **no es una plataforma: es un documento sin permiso expreso.** Se lee para entender el modelo; lo que se consume son los XSD que publica cada NAP |
@@ -4452,3 +4452,46 @@ esta KB ya pagó por confundir *ausencia de fichero en las grafías probadas* co
 (`89-D9` de `retail`: `LICENCE` británico; `100-D1`: la CC BY cuyo título no dice «Creative Commons»).
 **Instrumento disponible y no corrido aquí por presupuesto: `compose/pasada101_lector_concesion.py`, 16 grafías
 × 2 ramas.** ⇒ **nominación para la 102.**
+
+## Pasada 102 (2026-12-29) — **dos celdas de licencia de este fichero, cerradas leyendo los bytes; y una que NO se puede cerrar porque el que calla es el organismo europeo**
+
+### ✅ `tmfg/digitraffic-road` — **EUPL-1.2**, cerrada
+
+La fila de **Digitraffic** (Fintraffic, el servicio nacional finlandés de dato vial) decía `**EUPL**, 13.827 B /
+`6fc9e709ccbf``. Leído `master/LICENSE.txt`: **13.827 B, `6fc9e709ccbf`** — la huella **reproduce exacto** — y
+el título es *European Union Public Licence v1.2*. ⇒ **la celda pasa a `EUPL-1.2`.**
+📌 **Es la única de las diez celdas que traía ya su huella publicada, y por eso fue la más barata de cerrar:
+una huella con ruta y rama (obligación 117) convierte una re-verificación en un `curl` y un `sha256sum`.**
+
+### 🔴 `eurostat/restatapi` — **`EUPL` a secas, y la fuente es Eurostat**
+
+`master/DESCRIPTION` (**1.120 B, `16bc1b8c0d02`**) declara literalmente **`License: EUPL`**, sin versión.
+🔑 **La celda de esta KB era FIEL: el que no declara versión es el upstream, y el upstream es el propio
+organismo de la Unión Europea que publica la EUPL.** ⇒ **se anota `⚠️ desnuda EN LA FUENTE` en vez de inventar
+`EUPL-1.2`**, porque **la EUPL tiene 1.1 y 1.2 con textos distintos y elegir por el lector es fabricar un dato.**
+🔴 **Y la lección de clasificación: «desnuda» tenía DOS causas opuestas —el LECTOR o la FUENTE— y hasta hoy
+esta KB las tenía en el mismo cajón.** Un componente cuya versión no se puede escribir **porque nadie la
+declaró** es un riesgo real de compliance; uno cuya versión **el extractor se comía** no lo era nunca.
+
+### 🔴 Hueco declarado de esta pasada, en su sitio
+
+**Travilo y TravelCRM siguen sin licencia declarada EN LA FUENTE, sexta pasada.** 🔴 **Se escribe «SIN
+DECLARACIÓN EN LA FUENTE CONSULTADA», no «sin licencia»** — y esta pasada añade la razón nueva de por qué esa
+distinción no es pedantería: **`ruby-ije` acaba de demostrar, en esta misma pasada, que un repositorio sin
+fichero de licencia en 32 grafías PUEDE declarar su concesión en el `gemspec`.** **Instrumento disponible y no
+corrido sobre los dos por presupuesto: `compose/pasada102_lector_concesion.py` + lectura del manifiesto de
+paquete.** ⇒ **nominación para la 103.**
+
+### 🆕 Lo que el barrido en castellano y portugués dice del VERTICAL, y es un cero útil
+
+**56 repositorios de la industria** devueltos por `reservas · agencia de viajes · facturacion · turismo ·
+passagens · hospedagem`, y **ni uno es una plataforma vertical customizable**. El reparto: **51 de 1–4★**,
+**4 de 5–19★**, **1 de ≥20★ que no es travel**. Los cuatro de 5–19★ son
+[`LiamVitor/hotel-management-system`](https://github.com/LiamVitor/hotel-management-system) (6★, gestión de hotel
+y pousada en Python), [`brunoteixeiralc/bsb_track_price`](https://github.com/brunoteixeiralc/bsb_track_price)
+(6★, monitor de pasajes desde Brasilia), [`Medeiroshenrique/international-flight-booking-api`](https://github.com/Medeiroshenrique/international-flight-booking-api)
+(5★, API de pasajes en ASP.NET) y [`alejoxpp/Aventura-Global-Senda-Explorer`](https://github.com/alejoxpp/Aventura-Global-Senda-Explorer)
+(5★). ⛔ **Los cuatro, SIN CONCESIÓN LEGIBLE EN 32 SONDAS.**
+🔑 **Para un engagement en LATAM eso cierra una pregunta que esta KB venía dejando abierta: no existe un
+«QloApps hispanohablante» que forkear.** **La recomendación defendible es localizar `QloApps` u `Odoo`, no
+buscar una base regional que el canal, ahora sí en su idioma, demuestra que no está publicada.**

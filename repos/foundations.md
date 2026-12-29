@@ -3332,7 +3332,7 @@ cuerpo se fue del país es un código que dice «removal from STATE».**
 | Repo | Licencia real | ★ | Papel en el substrato |
 |---|---|---|---|
 | https://github.com/HL7/vrdr | **CC0-1.0** (`sushi-config.yaml`) | 7★ | el modelo de datos; incluye `SD_FuneralHome`, `SD_Mortician`, `SD_DispositionLocation` |
-| https://github.com/nightingaleproject/ruby-ije | Apache (gemspec, cadena no-SPDX) | 1★ | **la única implementación abierta del ancho fijo IJE**; 248 campos enumerados |
+| https://github.com/nightingaleproject/ruby-ije | Apache 2.0 (gemspec, cadena no-SPDX; `s.license` en `master/ije.gemspec`) | 1★ | **la única implementación abierta del ancho fijo IJE**; 248 campos enumerados |
 | https://github.com/nightingaleproject/vrdr-dotnet | **Apache-2.0** 11 351 B | 13★ | ida y vuelta FHIR↔IJE en .NET |
 | https://github.com/nightingaleproject/Reference-NCHS-API | **Apache-2.0** 11 357 B | 10★ | el contrato del ingestor federal |
 | https://github.com/HL7/fhir-bfdr | **CC0-1.0** (`sushi-config.yaml`) | 4★ | nacimiento/muerte fetal; comparte el mapeo |
@@ -7457,3 +7457,47 @@ repos fuera de la UE y EE.UU.»; era «el canal no los alcanza».**
 🔑 **Y el campo `license` de la API acertó 5, desacordó 0 y calló 4 de 9 esta vez** — pero **2 de los 4 silencios
 son `NOASSERTION` sobre ficheros que SÍ existen**, uno de ellos **PolyForm Noncommercial**, que es restrictiva.
 **`NOASSERTION` sigue significando «abrí el fichero», no «probablemente permisiva».**
+
+## Pasada 102 (2026-12-29) — **el QUINTO canal de declaración de este corpus: el `gemspec`**
+
+La fila de [`nightingaleproject/ruby-ije`](https://github.com/nightingaleproject/ruby-ije) decía
+`Apache (gemspec, cadena no-SPDX)` y el censo de licencias la leía como **familia desnuda**. Esta pasada la
+resolvió **leyendo los bytes**, y lo que encontró cierra una línea que esta KB llevaba abierta:
+
+- 🔴 **`LICENSE` NO EXISTE O ES PRIVADO: 32 sondas** (16 grafías × 2 ramas) **sin un solo 200.**
+- ✅ **Y sí hay concesión:** `master/ije.gemspec` declara `s.license = 'Apache 2.0'`.
+- 📌 **La cadena es NO-SPDX** — SPDX sería `Apache-2.0`, con guion. **La fila se corrige a
+  `Apache 2.0 (gemspec, cadena no-SPDX; `s.license` en `master/ije.gemspec`)`**, conservando la cadena literal
+  en vez de normalizarla en silencio.
+
+🔑 **Canales de declaración que esta KB ya ha medido: el fichero de licencia · el `DESCRIPTION` de R · el
+`pyproject` · el badge del README · y ahora el `gemspec`.** 🔴 **«Ausencia de fichero» nunca fue «ausencia de
+concesión», y ésta es la QUINTA vez que esta KB lo vuelve a comprar en una forma nueva.** ⇒ **antes de escribir
+«sin licencia» de un repositorio con ecosistema de paquetes, léase el manifiesto del ecosistema**: `gemspec`,
+`package.json`, `pyproject.toml`, `DESCRIPTION`, `Cargo.toml`, `*.csproj`.
+
+### 📌 Lo medido sobre la base fundacional, y lo que sigue sin aparecer
+
+🔴 **Las 4 consultas regionales no devolvieron ni un repositorio fundacional por decimonovena pasada
+consecutiva.** **Y las 4 globales tampoco devolvieron ninguno nuevo, segunda pasada consecutiva.**
+🥇 **Pero el barrido de API en castellano y portugués devolvió 56 repositorios de la industria**, y lo que dicen
+de la capa fundacional es inequívoco y vale escribirlo: **ninguno es una base.** El reparto por estrellas de los
+56 es **51 con 1–4★ · 4 con 5–19★ · 1 con ≥20★**, y el único de ≥20★ **no es travel**
+([`ghosthack/turismo`](https://github.com/ghosthack/turismo), framework web de Java).
+⇒ 🔑 **La conclusión defendible: el hispanohablante y lusófono publica MUCHO software de reservas y CASI TODO
+es proyecto de curso.** **No hay una plataforma vertical de travel en castellano o portugués que sostenga una
+capa agentic encima** — y eso, para un engagement en LATAM, mueve la recomendación hacia `QloApps`/`Odoo` con
+localización, no hacia un fork regional que no existe.
+
+### 📌 Límites de fuente medidos en esta pasada
+
+✅ **FUNCIONA:** `raw.githubusercontent.com` · `git ls-remote` (**también `--tags`, y es lo que resolvió
+`102-P4`**) · `gh api search/repositories` (acepta `pushed:>` y `sort=stars` en `q`) · `WebSearch` (las 8
+consultas).
+🔴 **NO FUNCIONA:** `curl -sI` (**403, vigesimocuarta pasada** — se usa `curl -s -o /dev/null -w '%{http_code}'`) ·
+`gh api repos/{slug}` (403 para repos ajenos).
+📌 **`gmilano/travel-kb` hubo que adjuntarlo con `add_repo(access:push)`: presupuéstese, séptima pasada.**
+🔴 **Y el campo `license` de la API, esta vez: `None` en los 6 repositorios de viaje del barrido — y los 6
+resultaron efectivamente SIN concesión en 32 sondas, así que acertó.** **Pero falló en el único que sí tenía
+fichero:** dio `NOASSERTION` sobre `ghosthack/turismo`, cuyo `LICENSE.txt` de 588 B **es Apache-2.0 literal.**
+🔑 **`NOASSERTION` sigue significando «abrí el fichero», no «probablemente permisiva».**

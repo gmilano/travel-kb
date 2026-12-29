@@ -1,0 +1,307 @@
+{
+ "serie": 42,
+ "campo_flota": 23,
+ "maximo_leido": 41,
+ "agujas": {
+  "valor_declarado": {
+   "total_count": 17,
+   "pagina": 17,
+   "fuertes": [],
+   "debiles": [],
+   "descartados": [
+    [
+     "grpalominoh/Valores_Declarados",
+     "",
+     0,
+     null
+    ],
+    [
+     "Reeneviana/Estudos",
+     "Calculadora desenvolvida em JS, podendo ser calculada somente alterando os valores declarados.",
+     0,
+     null
+    ],
+    [
+     "EDMUNDOFERREIRACUNHA/ModulusExponentiation.js",
+     "decimo segundo exercício do mate, deve ser feito o modulo e a exponenciação dos valores declarados.",
+     0,
+     "MIT"
+    ],
+    [
+     "guver71/Entregable-EPP",
+     "Proceso institucional que verifica si los estudiantes han alcanzado las competencias, conocimientos,",
+     0,
+     null
+    ],
+    [
+     "stanleyborges2/calculo_de_imposto",
+     "Código realizado em JAVA com o intuito de realizar um calculo do imposto em um valor base já declara",
+     0,
+     null
+    ],
+    [
+     "Thecreative1/autoretoma",
+     "Marketplace português de retomas e carros de baixo valor vendidos por stands, com o estado da viatur",
+     0,
+     null
+    ],
+    [
+     "Pradixx/Api-Frete",
+     "API REST em Spring Boot para cotação de frete entre transportadoras, com cálculo por volume e peso, ",
+     0,
+     null
+    ],
+    [
+     "weyneMarxs/Calculadora-de-imposto",
+     "projeto simples, para ler dados de uma xml e fazer a soma do valor dos produtos adicionando as porce",
+     0,
+     null
+    ],
+    [
+     "RiquelmoFerreira/Wind_Energy_Project",
+     "O objetivo do projeto foi analisar a eficiência das turbinas em relação ao valor teórico declarado p",
+     0,
+     "MIT"
+    ],
+    [
+     "gbesse/missingness-coupling-forge",
+     "FR: Générer des valeurs manquantes selon un mécanisme déclaré et rejouable · EN: Generate missing va",
+     0,
+     "MIT"
+    ],
+    [
+     "kaioseth/cpp_exemplo-ponteiros",
+     "Exemplo em C++ de como são declarados e funcionando ponteiros, além de demonstrar sua aplicação usan",
+     0,
+     null
+    ],
+    [
+     "0juano/SimuladorBlanqueo",
+     "Herramienta web interactiva para simular el proceso de blanqueo de capitales en Argentina según la n",
+     0,
+     null
+    ],
+    [
+     "Analarie/VIAP-Alagoas-coleta-e-estrutura-o-da-verba-indenizat-ria-da-ALE-AL",
+     "Pipeline que baixa os demonstrativos mensais da Verba Indenizatória de Atividade Parlamentar (VIAP) ",
+     0,
+     null
+    ],
+    [
+     "henriqueeek/Projeto-Mario-Kart",
+     "Este código simula uma corrida entre Mario e Luigi com 5 rodadas. A cada rodada, um tipo de pista é ",
+     0,
+     null
+    ],
+    [
+     "grg8881m/Modifica-los-datos-de-un-arreglo-con-ndices",
+     "A diferencia de las cadenas, las entradas de los arreglos son mutables y pueden cambiarse libremente",
+     0,
+     null
+    ],
+    [
+     "YanNunes07/SuperMercado_php",
+     "Tema Supermercado:  1) Criar uma sistema onde o cliente poderá realizar uma compra virtual: Em tempo",
+     1,
+     null
+    ],
+    [
+     "grg8881m/Muta-un-arreglo-declarado-con-const",
+     "Si no estás familiarizado con const, echa un vistazo a este desafío.  La declaración const tiene muc",
+     0,
+     null
+    ]
+   ]
+  },
+  "reservas": {
+   "total_count": 37184,
+   "pagina": 30,
+   "fuertes": [
+    [
+     "andresrubiodelrio/ReservasAulas-v0",
+     "",
+     3,
+     null
+    ],
+    [
+     "cesardiaz-utp/DevSeniorCode-CursoFullStackReservas",
+     "",
+     86,
+     null
+    ],
+    [
+     "villalon/reservasalas",
+     "Moodle plugin for booking study rooms and class rooms",
+     5,
+     null
+    ],
+    [
+     "andresrubiodelrio/ReservasHotel_v0",
+     "",
+     1,
+     null
+    ],
+    [
+     "xOkimurax/Reservas",
+     "",
+     11,
+     "NOASSERTION"
+    ],
+    [
+     "utfpr/reservaEquipamentosLab",
+     "Sistema para controle de reservas dos laboratórios da UTFPR-CM",
+     7,
+     "MIT"
+    ],
+    [
+     "andresrubiodelrio/ReservasAulas-v2",
+     "",
+     0,
+     null
+    ],
+    [
+     "andresrubiodelrio/ReservasAulas-v1",
+     "",
+     0,
+     null
+    ],
+    [
+     "RafaelAybar/ReservasAulas-v0",
+     "",
+     0,
+     null
+    ],
+    [
+     "andresrubiodelrio/ReservasHotel_v4",
+     "",
+     0,
+     null
+    ],
+    [
+     "andresrubiodelrio/ReservasHotel_v3",
+     "",
+     0,
+     null
+    ],
+    [
+     "arthurgregorio/reservaai",
+     "Sistema web para reservas de qualquer coisa!",
+     8,
+     "Apache-2.0"
+    ],
+    [
+     "andresrubiodelrio/ReservasAulas-v4",
+     "",
+     0,
+     null
+    ],
+    [
+     "Lainezz/reservas_seguras",
+     "",
+     0,
+     null
+    ],
+    [
+     "alinnural/reservasi-kamar-hotel-online",
+     "Pemesanan kamar hotel secara online menggunakan php dengan framework codeigniter",
+     6,
+     "NOASSERTION"
+    ],
+    [
+     "ezambomsantana/projeto-software-2026-2-reservas",
+     "",
+     0,
+     null
+    ],
+    [
+     "YounessLahrour/ReservasAulas-v1",
+     "",
+     0,
+     null
+    ],
+    [
+     "andresrubiodelrio/ReservasAulas-v3",
+     "",
+     0,
+     null
+    ],
+    [
+     "andresrubiodelrio/ReservasHotel_v2",
+     "",
+     0,
+     null
+    ],
+    [
+     "jgarciber/ReservasAulas",
+     "",
+     1,
+     null
+    ],
+    [
+     "dav-garcia/reservas-teatro",
+     "Ejemplo de Event Sourcing con CQRS aplicado a las reservas de entradas para el teatro",
+     10,
+     "Apache-2.0"
+    ],
+    [
+     "pauloporto/reserva-de-salas",
+     "Sistema gratuito de reservas de salas, laboratórios e outros espaços.",
+     10,
+     "GPL-2.0"
+    ],
+    [
+     "maestroseb/reservasrecursosysalas",
+     "Repositorio de respaldo para los archivos de Google Apps Script del proyecto de Reservas de Recursos",
+     2,
+     null
+    ],
+    [
+     "FP-25-26/fp-25-26-is4-proyecto-reservas-LAB-Reservas",
+     "fp-25-26-is4-proyecto-reservas-LAB-Reservas created by GitHub Classroom",
+     0,
+     null
+    ],
+    [
+     "UTP-projects/Sistema-Gestor-de-Reservas-Hoteleras",
+     "Sistema de reservas de hoteles desarrollado en Java como parte del curso de Programación Orientada a",
+     11,
+     null
+    ],
+    [
+     "oyasuryana/AppReservasiHotel",
+     "Contoh Aplikasi Reservasi Hotel Sederhana UKK SMK RPL 2022",
+     4,
+     "MIT"
+    ]
+   ],
+   "debiles": [
+    [
+     "anisioisidoro/flutter_restauranteapp",
+     "App para listar listar restaurantes e fazer reserva",
+     11,
+     null
+    ]
+   ],
+   "descartados": [
+    [
+     "Senac-SOR-ADS/Mapa-de-Sala",
+     "Software de Gerenciamento de reservas de ambiente corporativo. ",
+     4,
+     null
+    ],
+    [
+     "TomiMalamud/lamacro",
+     "Central de deudores, inflación, reservas, dólar, tasas, y calculadora de carry trade.",
+     30,
+     "MIT"
+    ],
+    [
+     "cynical-maker/rutabahia-michael",
+     "Reservas en tours en lanchas desde la bodeguita - ADSO 3230489",
+     0,
+     null
+    ]
+   ]
+  }
+ }
+}
