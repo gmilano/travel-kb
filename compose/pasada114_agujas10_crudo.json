@@ -1,0 +1,2146 @@
+{
+ "agujas": [
+  "ONE Record",
+  "DATEX",
+  "IFOPT",
+  "HAFAS",
+  "ATPCO",
+  "AIDX",
+  "TOMP",
+  "HTNG",
+  "MDS",
+  "VDV"
+ ],
+ "disjuncion": {
+  "cardinal_interseccion": 0,
+  "agujas_pasadas_releidas": 40,
+  "interseccion": []
+ },
+ "por_termino": {
+  "ONE Record": {
+   "error": null,
+   "total_count": 549,
+   "fichas": [
+    {
+     "slug": "Wangdev0/ebti",
+     "estrellas": 1136,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-01",
+     "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute."
+    },
+    {
+     "slug": "IATA-Cargo/ONE-Record",
+     "estrellas": 149,
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-23",
+     "desc": "This repository contains the documentation & specs for the ONE Record standard."
+    },
+    {
+     "slug": "Muatasim-Aswad/job-tracker",
+     "estrellas": 42,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-23",
+     "desc": "Track the opportunity, not the URL: one record per job across reposts, platforms, and email. Self-hosted job application tracker with browser capture "
+    },
+    {
+     "slug": "cardmagic/solid-objects-ruby",
+     "estrellas": 40,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "Fix race conditions on one record in Rails: ordered operations, expiring holds, and durable state in your existing SQL database. A SQL-backed virtual "
+    },
+    {
+     "slug": "AMeng/django-single-model-admin",
+     "estrellas": 27,
+     "lic_api": "MIT",
+     "pushed_at": "2021-09-22",
+     "desc": "ModelAdmin for models that are meant to have one record"
+    },
+    {
+     "slug": "IATA-Cargo/one-record-server-java",
+     "estrellas": 20,
+     "lic_api": "MIT",
+     "pushed_at": "2024-05-17",
+     "desc": "This repository contains Java code for implementing a ONE Record compliant API."
+    },
+    {
+     "slug": "jjwdesign/JJWDesign-Google-Maps",
+     "estrellas": 19,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2018-10-25",
+     "desc": "SugarCRM Google Maps Integration: Accounts, Contacts, Leads, Opportunities, Cases and Projects (records) can be mapped. Multiple records can be mapped"
+    },
+    {
+     "slug": "riege/one-record-converter",
+     "estrellas": 13,
+     "lic_api": "UPL-1.0",
+     "pushed_at": "2026-12-15",
+     "desc": "Cargo-XML XFWB/XFZB to ONE Record Converter"
+    },
+    {
+     "slug": "ddoeppner/awesome-one-record",
+     "estrellas": 12,
+     "lic_api": "CC0-1.0",
+     "pushed_at": "2025-03-11",
+     "desc": "A curated list of awesome resources related to ONE Record"
+    },
+    {
+     "slug": "digital-cargo/good-practice-shipment-tracking",
+     "estrellas": 12,
+     "lic_api": "CC-BY-4.0",
+     "pushed_at": "2024-03-08",
+     "desc": "This repository contains the good practice to implement shipment tracking with ONE Record"
+    },
+    {
+     "slug": "CoringaWc/filament-single-record-resource",
+     "estrellas": 12,
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-01",
+     "desc": "A Filament plugin that solves the single-record resource pattern — resources that display exactly one record per authenticated user (e.g. \"My Profile\""
+    },
+    {
+     "slug": "ddoeppner/one-record-server-first-steps",
+     "estrellas": 10,
+     "lic_api": "MIT",
+     "pushed_at": "2025-02-25",
+     "desc": "The short tutorial contains information how to connect to a ONE Record server and make first requests"
+    },
+    {
+     "slug": "wintelsui-zz/OneRecorderDemo",
+     "estrellas": 9,
+     "lic_api": null,
+     "pushed_at": "2016-05-28",
+     "desc": "Just One Recorder Demo"
+    },
+    {
+     "slug": "IATA-Cargo/one-record-first-steps",
+     "estrellas": 8,
+     "lic_api": null,
+     "pushed_at": "2024-10-16",
+     "desc": "Start your journey with ONE Record! Deploy your first server in few seconds"
+    },
+    {
+     "slug": "IATA-Cargo/ONE-Record-Adoption",
+     "estrellas": 7,
+     "lic_api": null,
+     "pushed_at": "2024-04-24",
+     "desc": "Track the ONE Record adoption across the industry"
+    },
+    {
+     "slug": "sunnysideup/silverstripe-dataobjectsorter",
+     "estrellas": 7,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-07",
+     "desc": "Silverstripe module with crud functionality: edit one field for one record, edit one record, edit one field for all records AND sort records..."
+    },
+    {
+     "slug": "jangtrinh/design-os-brand",
+     "estrellas": 7,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-29",
+     "desc": "From a brand brief to a box a printer can make: one record, measured checks for print, Vietnamese type and labels, and an owner's approval in their ow"
+    },
+    {
+     "slug": "DrPhilippBillion/1R_ShipmentTracking",
+     "estrellas": 7,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2023-03-28",
+     "desc": "This repository contains information on the requirements and implementation of the ONE Record shipment tracking API."
+    },
+    {
+     "slug": "mellm0/silverstripe-hasonecompositefield",
+     "estrellas": 7,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2016-02-18",
+     "desc": "This module allows you to add and edit a has_one record directly from within the parent record form, made to look as if it is part of the parent recor"
+    },
+    {
+     "slug": "riege/one-record-ontologymodel",
+     "estrellas": 5,
+     "lic_api": "UPL-1.0",
+     "pushed_at": "2026-11-25",
+     "desc": "Java POJO classes for IATA ONE Record (Ontology 2.0 and 1.1)"
+    },
+    {
+     "slug": "La-French-Team/ONE-Record-Hackathon-2020",
+     "estrellas": 4,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2021-09-07",
+     "desc": "ONE Record Hackathon 2020 frontend project"
+    },
+    {
+     "slug": "DrPhilippBillion/Co2-Transparency-in-ONE-Record_for_2023_Hackathon",
+     "estrellas": 4,
+     "lic_api": "CC0-1.0",
+     "pushed_at": "2023-06-30",
+     "desc": ""
+    },
+    {
+     "slug": "IATA-Cargo/one-record-demonstrator",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2026-04-25",
+     "desc": "A ONE Record demonstrator"
+    },
+    {
+     "slug": "geoserver/geoserver-history",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2013-09-01",
+     "desc": "The GeoServer history before the one recorded in the main repo. For historical and statistical purposes. Mind, this repository is quite large."
+    },
+    {
+     "slug": "ddoeppner/one-record-python",
+     "estrellas": 3,
+     "lic_api": "MIT",
+     "pushed_at": "2022-10-17",
+     "desc": "ONE Record for Python"
+    },
+    {
+     "slug": "CAUC-ONERecord-Laboratory/AWBPage-ONERecord",
+     "estrellas": 3,
+     "lic_api": "MIT",
+     "pushed_at": "2025-04-23",
+     "desc": "A web application that recognizes and fills in the AWB template with the ONE Record standard AWB-JSON-ld data"
+    },
+    {
+     "slug": "CodeManEthan/one-record-many-bells",
+     "estrellas": 3,
+     "lic_api": "MIT",
+     "pushed_at": "2026-07-30",
+     "desc": "The record/bell split for agent-to-agent comms: durable file mailboxes as the one record, pluggable push notifications (console, file, Discord) as the"
+    },
+    {
+     "slug": "DrPhilippBillion/Checks-in-ONE-Record",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2022-10-05",
+     "desc": ""
+    },
+    {
+     "slug": "Jiahong-Que-9527/Recordchat",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2026-12-25",
+     "desc": "Citation-first AI assistant for IATA ONE Record and NE:ONE | FastAPI, Qdrant, Next.js"
+    },
+    {
+     "slug": "tavaresb/django-singlerecord",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2013-12-23",
+     "desc": "A model that only has one record"
+    }
+   ]
+  },
+  "DATEX": {
+   "error": null,
+   "total_count": 292,
+   "fichas": [
+    {
+     "slug": "mumuy/datex",
+     "estrellas": 79,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-09",
+     "desc": "时间格式化工具 - 日期标准化/时间间隔计算/时间处理/时区切换_datetime format library"
+    },
+    {
+     "slug": "MobilithekDE/AFIR-DATEX-II-Recharging-Profil",
+     "estrellas": 15,
+     "lic_api": null,
+     "pushed_at": "2026-04-10",
+     "desc": "Datenmodell für die Bereitstellung von Daten bzgl. Ladeinfrastruktur gemäß AFIR"
+    },
+    {
+     "slug": "unyt-org/datex",
+     "estrellas": 14,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "The DATEX core library, written in Rust"
+    },
+    {
+     "slug": "cdvcz/datex2",
+     "estrellas": 11,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2015-01-26",
+     "desc": "DATEX II for Java"
+    },
+    {
+     "slug": "AltCampus/datex",
+     "estrellas": 9,
+     "lic_api": "MIT",
+     "pushed_at": "2025-07-06",
+     "desc": "Human readable simple date and time library. It works with standard date and time as well as elixir date, time formats."
+    },
+    {
+     "slug": "osoc16/datex2-linker",
+     "estrellas": 9,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2016-07-21",
+     "desc": "Converting an existing datex2 source to a json-ld accessible page"
+    },
+    {
+     "slug": "Mogwai-TheFurry/DatExplorer",
+     "estrellas": 6,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2018-01-24",
+     "desc": ""
+    },
+    {
+     "slug": "osoc16/datex2-linker-api",
+     "estrellas": 6,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2018-08-02",
+     "desc": "The api for datex2-linker"
+    },
+    {
+     "slug": "OpenTransport/linked-datex2",
+     "estrellas": 5,
+     "lic_api": null,
+     "pushed_at": "2022-01-28",
+     "desc": "An RDF ontology for the Linked Datex2 specification"
+    },
+    {
+     "slug": "osoc16/mobylink",
+     "estrellas": 5,
+     "lic_api": null,
+     "pushed_at": "2022-01-20",
+     "desc": "Using DATEX as a vocabulary for linked mobility data"
+    },
+    {
+     "slug": "Artens/datex2xml",
+     "estrellas": 4,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2017-01-19",
+     "desc": "Read XML files in the DATEXII standard"
+    },
+    {
+     "slug": "unyt-org/datex-workbench",
+     "estrellas": 4,
+     "lic_api": null,
+     "pushed_at": "2026-12-29",
+     "desc": "The DATEX Workbench Debugging Tools"
+    },
+    {
+     "slug": "Wsine/DATEXLA",
+     "estrellas": 4,
+     "lic_api": null,
+     "pushed_at": "2017-01-12",
+     "desc": "A low-cost, easy-to-use, fully functional small-scale cloud computing experimental data center based on Raspberry pi"
+    },
+    {
+     "slug": "unyt-org/datex-core-js-legacy",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2026-12-15",
+     "desc": "DATEX Core Library for JavaScript (legacy), fully implemented in TypeScript, used by the UIX Framework"
+    },
+    {
+     "slug": "DATEX-II-EU/DatexII",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2024-09-02",
+     "desc": "Main repository for issues and bugs for the DATEXII standard"
+    },
+    {
+     "slug": "yageek/datex",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2015-11-19",
+     "desc": "The EPSG data "
+    },
+    {
+     "slug": "SaturnEclipseUK/DATEXIIToolkitJava",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2016-03-23",
+     "desc": "DATEX II Toolkit written in Java that can be used to consume DATEX II data published from the UK National Traffic Information System."
+    },
+    {
+     "slug": "unyt-org/datex-web",
+     "estrellas": 3,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "DATEX Library for JavaScript, based on the Rust DATEX Core Library"
+    },
+    {
+     "slug": "datex2-tools/datex2-publications-issues",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2026-10-30",
+     "desc": "Repo to track issues in DATEX2 publications"
+    },
+    {
+     "slug": "datex2-tools/datex2-xml2json",
+     "estrellas": 3,
+     "lic_api": "EUPL-1.2",
+     "pushed_at": "2026-12-19",
+     "desc": "Convert DATEXII XML to JSON and GeoParquet format"
+    },
+    {
+     "slug": "MikiDi/MIV2DATEXII",
+     "estrellas": 3,
+     "lic_api": "MIT",
+     "pushed_at": "2020-01-11",
+     "desc": "Utilitiy for converting Flanders \"Meten in Vlaanderen\" (MIV) traffic data to DATEXII"
+    },
+    {
+     "slug": "sbarale/datexplorerconfig",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2013-09-01",
+     "desc": ""
+    },
+    {
+     "slug": "vegvesen/datex-client",
+     "estrellas": 2,
+     "lic_api": "MIT",
+     "pushed_at": "2021-08-19",
+     "desc": "A serializer library which can deserialize Datex publications from XML to JAXB POJOs"
+    },
+    {
+     "slug": "anaesthetic-health-chart/anaesthetic-adaptor-vscapture",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2017-02-28",
+     "desc": "Adaptor to pass data captured data from the Datex S/5 anaesthetic monitor using VSCapture into the anaesthetic app"
+    },
+    {
+     "slug": "unyt-org/datex-native",
+     "estrellas": 2,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-29",
+     "desc": "The DATEX library for Rust (native) and the DATEX executable (CLI)"
+    },
+    {
+     "slug": "unyt-org/datex-specification",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2026-12-05",
+     "desc": "The official DATEX Specification"
+    },
+    {
+     "slug": "foo123/DateX",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2021-08-20",
+     "desc": "eXtended and localised Date parsing, diffing, formatting and validation for Node/XPCOM/JS, Python, PHP"
+    },
+    {
+     "slug": "esri-es/datex2-geojson-converter",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2018-10-25",
+     "desc": "Proof of concepts to convert Datex2 XML from DGT to GeoJSON"
+    },
+    {
+     "slug": "unyt-org/project-horizon",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2025-03-17",
+     "desc": "UIX + DATEX prototyping and upcoming features"
+    },
+    {
+     "slug": "unyt-org/datex-tractor",
+     "estrellas": 2,
+     "lic_api": "MIT",
+     "pushed_at": "2026-05-18",
+     "desc": "Automation tool for turning TODO, FIXME and todo!() comments and macros from code basis into issues"
+    }
+   ]
+  },
+  "IFOPT": {
+   "error": null,
+   "total_count": 25,
+   "fichas": [
+    {
+     "slug": "ethz-adrl/towr",
+     "estrellas": 1091,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2023-04-17",
+     "desc": "A light-weight, Eigen-based C++ library for trajectory optimization for legged robots."
+    },
+    {
+     "slug": "ethz-adrl/ifopt",
+     "estrellas": 872,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2025-11-03",
+     "desc": "An Eigen-based, light-weight C++ Interface to Nonlinear Programming Solvers (Ipopt, Snopt)"
+    },
+    {
+     "slug": "TrainyApp/germany-stations",
+     "estrellas": 2,
+     "lic_api": "MIT",
+     "pushed_at": "2025-12-22",
+     "desc": "Small service for fetching station info by ifopt"
+    },
+    {
+     "slug": "roboav8r/hierarchical_game_control_ros",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2022-12-06",
+     "desc": "A ROS package to implement a hierarchal game-theoretical control system for robots. The two-layer hierarchy consists of a high-level Monte-Carlo Tree "
+    },
+    {
+     "slug": "Kotakku/ifopt_vendor",
+     "estrellas": 1,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2023-07-05",
+     "desc": "ROS2 vendor package for ifopt(https://github.com/ethz-adrl/ifopt)"
+    },
+    {
+     "slug": "ethz-adrl/ifopt-release",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2022-03-24",
+     "desc": "ROS release repository for ifopt"
+    },
+    {
+     "slug": "huhumeng/ifopt_review",
+     "estrellas": 1,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2018-10-26",
+     "desc": "code review for ifopt"
+    },
+    {
+     "slug": "prabinrath/cartpole_ifopt",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2021-06-20",
+     "desc": "Cartpole Swing up problem using IFOPT"
+    },
+    {
+     "slug": "mayataka/pinipopt",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2020-12-08",
+     "desc": "Ipopt solver with ifopt interface and pinocchio to benchmark our own algorithms"
+    },
+    {
+     "slug": "aaumar/IFOPTMinGW",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2023-06-16",
+     "desc": ""
+    },
+    {
+     "slug": "ggory15/IFOPT",
+     "estrellas": 0,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2018-09-17",
+     "desc": ""
+    },
+    {
+     "slug": "neooblaster/ifopt",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2021-01-11",
+     "desc": "Nodejs Module to parse command line option"
+    },
+    {
+     "slug": "kepilsja/ifopt",
+     "estrellas": 0,
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-20",
+     "desc": "Interference multilayer filters optimization tool"
+    },
+    {
+     "slug": "lhns/IfOption",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2018-08-29",
+     "desc": ""
+    },
+    {
+     "slug": "DorMariela/IFOPtaller",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2023-08-11",
+     "desc": "Curso investigación reproducible"
+    },
+    {
+     "slug": "tejaycob/ifoptec_website",
+     "estrellas": 0,
+     "lic_api": "MIT",
+     "pushed_at": "2019-12-19",
+     "desc": ""
+    },
+    {
+     "slug": "sugikazu75/ifopt_sample",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2024-08-19",
+     "desc": ""
+    },
+    {
+     "slug": "singelodux/SGE_IFOPTEC",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2024-08-10",
+     "desc": "Repositório do Sistema de Gestão Escolar (SGE), desenvolvido como TCC no IFOPTEC."
+    },
+    {
+     "slug": "delciodac/Site-Ifoptec",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-12-21",
+     "desc": ""
+    },
+    {
+     "slug": "johnwason/ifopt-feedstock",
+     "estrellas": 0,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2022-03-08",
+     "desc": ""
+    },
+    {
+     "slug": "braycobby-hue/Biblioteca_ISPOTEC-IFOPTEC",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-10-28",
+     "desc": ""
+    },
+    {
+     "slug": "Jugendhackt/APTR-Elescore-IFOPTifier",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2019-05-25",
+     "desc": "Accessibility Public Transport Routing - https://hackdash.org/projects/5ce8f6e8002e766ac0f235ff"
+    },
+    {
+     "slug": "kamelsidhoum/J2EE-IfOpt",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2018-11-07",
+     "desc": "Programmation Java web option IF"
+    },
+    {
+     "slug": "genegzl/Custom_IFOPT_for_IPOT_SNOPT",
+     "estrellas": 0,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2023-10-27",
+     "desc": ""
+    },
+    {
+     "slug": "ADVRHumanoids/CentroidalPlanner",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2020-11-02",
+     "desc": "An IFOPT-based Library for Nonlinear Optimization over the Robot Centroidal Statics Model"
+    }
+   ]
+  },
+  "HAFAS": {
+   "error": null,
+   "total_count": 232,
+   "fichas": [
+    {
+     "slug": "schildbach/public-transport-enabler",
+     "estrellas": 458,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-11-23",
+     "desc": "Unleash public transport data in your Java project."
+    },
+    {
+     "slug": "public-transport/hafas-client",
+     "estrellas": 374,
+     "lic_api": "ISC",
+     "pushed_at": "2026-12-17",
+     "desc": "JavaScript client for HAFAS public transport APIs."
+    },
+    {
+     "slug": "vas3k/home-assistant-berlin-transport",
+     "estrellas": 167,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-26",
+     "desc": "Berlin (BVG) and Brandenburg (VBB) transport widget for Home Assistant"
+    },
+    {
+     "slug": "public-transport/db-hafas",
+     "estrellas": 81,
+     "lic_api": "ISC",
+     "pushed_at": "2025-01-17",
+     "desc": "JavaScript client for the Deutsche Bahn HAFAS API."
+    },
+    {
+     "slug": "matsim-org/pt2matsim",
+     "estrellas": 63,
+     "lic_api": "GPL-2.0",
+     "pushed_at": "2026-12-25",
+     "desc": "Package to create a multi-modal MATSim network and schedule from public transit data (GTFS or HAFAS) and an OSM map of the area."
+    },
+    {
+     "slug": "FahrplanDatenGarten/pyhafas",
+     "estrellas": 62,
+     "lic_api": "MIT",
+     "pushed_at": "2025-01-19",
+     "desc": "A python client for the HAFAS (HaCon Fahrplan Auskunfts System)"
+    },
+    {
+     "slug": "OpenTransitHub/Trainboard-App",
+     "estrellas": 54,
+     "lic_api": null,
+     "pushed_at": "2026-09-23",
+     "desc": "Clean Departure Board mainly for DB Trains running on JavaScript"
+    },
+    {
+     "slug": "deg0nz/MMM-PublicTransportBerlin",
+     "estrellas": 46,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-14",
+     "desc": "MagicMirror module to display public transport in Berlin and Brandenburg with BVG Hafas data."
+    },
+    {
+     "slug": "mphasize/vbb-hafas-docs",
+     "estrellas": 38,
+     "lic_api": null,
+     "pushed_at": "2012-11-30",
+     "desc": "Documentation effort for the HAFAS XML API in use with the VBB (Public Transit Provider Berlin-Brandenburg, Germany)"
+    },
+    {
+     "slug": "raywo/MMM-PublicTransportHafas",
+     "estrellas": 35,
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-19",
+     "desc": "MMM-PublicTransportHafas is a module for the MagicMirror project by Michael Teeuw."
+    },
+    {
+     "slug": "public-transport/vbb-hafas",
+     "estrellas": 33,
+     "lic_api": "ISC",
+     "pushed_at": "2022-12-15",
+     "desc": "A JavaScript client for Berlin & Brandenburg public transport HAFAS API."
+    },
+    {
+     "slug": "hemulens/Public-Transport-Monitor-Berlin",
+     "estrellas": 33,
+     "lic_api": null,
+     "pushed_at": "2024-02-25",
+     "desc": "Real-time public transport monitor for Berlin"
+    },
+    {
+     "slug": "akloeckner/hacs-hafas",
+     "estrellas": 30,
+     "lic_api": null,
+     "pushed_at": "2026-02-27",
+     "desc": "Port of kilimnik's HAFAS client for HACS"
+    },
+    {
+     "slug": "public-transport/hafas-rest-api",
+     "estrellas": 26,
+     "lic_api": "ISC",
+     "pushed_at": "2024-04-22",
+     "desc": "Expose a HAFAS client via an HTTP REST API."
+    },
+    {
+     "slug": "derhuerst/oebb-hafas",
+     "estrellas": 25,
+     "lic_api": "ISC",
+     "pushed_at": "2026-10-10",
+     "desc": "JavaScript client for the ÖBB HAFAS API."
+    },
+    {
+     "slug": "derf/Travel-Status-DE-HAFAS",
+     "estrellas": 23,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-12-10",
+     "desc": "Commandline Public Transit Departure Monitor"
+    },
+    {
+     "slug": "FahrplanDatenGarten/FahrplanDatenGarten",
+     "estrellas": 23,
+     "lic_api": "MIT",
+     "pushed_at": "2024-12-14",
+     "desc": ""
+    },
+    {
+     "slug": "silviokennecke/ha-public-transport-connection-card",
+     "estrellas": 22,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2025-02-02",
+     "desc": "Card for displaying upcoming public transport connections in Home Assistant"
+    },
+    {
+     "slug": "ArduinoHannover/DBAPI",
+     "estrellas": 21,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-11-28",
+     "desc": "Hacon/Hafas/Deutsche Bahn API für ESP8266/ESP32"
+    },
+    {
+     "slug": "derhuerst/hafas-gtfs-rt-feed",
+     "estrellas": 21,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2024-04-18",
+     "desc": "Format HAFAS data as GTFS Realtime."
+    },
+    {
+     "slug": "derhuerst/db-hafas-stations",
+     "estrellas": 16,
+     "lic_api": "ISC",
+     "pushed_at": "2025-03-18",
+     "desc": "A list of most stations known by Deutsche Bahn, fetched from their APIs."
+    },
+    {
+     "slug": "nocontent06/oebb.transport.rest",
+     "estrellas": 14,
+     "lic_api": null,
+     "pushed_at": "2026-05-11",
+     "desc": "https://v6.oebb.transport.rest an OEBB API"
+    },
+    {
+     "slug": "public-transport/bvg-hafas",
+     "estrellas": 13,
+     "lic_api": "ISC",
+     "pushed_at": "2022-12-28",
+     "desc": "JavaScript client for the BVG HAFAS API."
+    },
+    {
+     "slug": "skinkie/hafasreader",
+     "estrellas": 12,
+     "lic_api": null,
+     "pushed_at": "2014-04-27",
+     "desc": "Reading text format HAFAS into PostgreSQL"
+    },
+    {
+     "slug": "gaudes/ioBroker.fahrplan",
+     "estrellas": 10,
+     "lic_api": "MIT",
+     "pushed_at": "2026-05-01",
+     "desc": "Adapter for ioBroker for connection tables by HAFAS for Deutsche Bahn and other europeen public transport providers."
+    },
+    {
+     "slug": "public-transport/cached-hafas-client",
+     "estrellas": 10,
+     "lic_api": "ISC",
+     "pushed_at": "2025-10-21",
+     "desc": "Pass in a HAFAS client, cache data from it."
+    },
+    {
+     "slug": "crwntec/db-live-monitor",
+     "estrellas": 10,
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-16",
+     "desc": "An inofficial live departure monitor for german railway stations"
+    },
+    {
+     "slug": "KristjanESPERANTO/MMM-PublicTransportHub",
+     "estrellas": 10,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-04",
+     "desc": "This is a module for MagicMirror² to display public transport departures."
+    },
+    {
+     "slug": "public-transport/nahsh-hafas",
+     "estrellas": 9,
+     "lic_api": "ISC",
+     "pushed_at": "2025-10-24",
+     "desc": " JavaScript client for the NAH.SH HAFAS API. "
+    },
+    {
+     "slug": "traines-source/db-hafas-gtfs-stops-mapping",
+     "estrellas": 8,
+     "lic_api": null,
+     "pushed_at": "2026-12-09",
+     "desc": "Mapping stations' DB-HAFAS-IDs to DELFI-GTFS-IDs"
+    }
+   ]
+  },
+  "ATPCO": {
+   "error": null,
+   "total_count": 30,
+   "fichas": [
+    {
+     "slug": "atpsoftwarevn/ATPCookie",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2023-07-04",
+     "desc": "Tiện ích ATP Cookie dùng để trích xuất cookie từ trình duyệt, giúp người dùng đăng nhập vào các phần mềm nội bộ của ATP Software"
+    },
+    {
+     "slug": "ATPComic/ATPComicManager",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-11-12",
+     "desc": "Arrange · Tag · Peek. ATP Comic is designed for artists’ variant sets."
+    },
+    {
+     "slug": "dlazarte23/ATPCorreos",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2022-04-01",
+     "desc": "Proyecto ATPCorreos - Everis"
+    },
+    {
+     "slug": "polachok/atpco-types",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2018-02-26",
+     "desc": ""
+    },
+    {
+     "slug": "srmagar2002/atpcoursework2026-doc",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-05-20",
+     "desc": "Package Documentation of APTCoursework2026"
+    },
+    {
+     "slug": "dennypurwana/ATPCookingApps",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2017-06-04",
+     "desc": ""
+    },
+    {
+     "slug": "richardnikolas/ATPControleDeEstoque",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2018-12-03",
+     "desc": "Projeto II - ATP - Controle de Estoque"
+    },
+    {
+     "slug": "abtestforu/atpco",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2017-01-02",
+     "desc": "demonstrating selenium testing with c#"
+    },
+    {
+     "slug": "allanchappelear/atpco",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2022-12-04",
+     "desc": ""
+    },
+    {
+     "slug": "ATPCOXBAU/ATPCOXBAU",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-03-06",
+     "desc": "Config files for my GitHub profile."
+    },
+    {
+     "slug": "bp1237/atpcode",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2020-12-22",
+     "desc": ""
+    },
+    {
+     "slug": "Austin-phillips/atpcom",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2021-01-08",
+     "desc": "Appointment communication software"
+    },
+    {
+     "slug": "saulojdsf/ATPCompiler",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2025-08-01",
+     "desc": ""
+    },
+    {
+     "slug": "liuyuanyuan09/ATPcontrol",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2020-07-24",
+     "desc": "MODBUS 串口通信"
+    },
+    {
+     "slug": "zcxi007/atpco_training",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2019-03-20",
+     "desc": ""
+    },
+    {
+     "slug": "imantilla79/AtpCol",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2021-11-29",
+     "desc": "ATPColapp"
+    },
+    {
+     "slug": "taylormartin/uxe-technical-assessment",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-07-27",
+     "desc": "Technical assessment for ATPCO"
+    },
+    {
+     "slug": "Lisitcyn/atpco_editor",
+     "estrellas": 0,
+     "lic_api": "MIT",
+     "pushed_at": "2026-07-28",
+     "desc": ""
+    },
+    {
+     "slug": "istt/atpComposer",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2018-07-09",
+     "desc": ""
+    },
+    {
+     "slug": "lkbarcelos/atpco_glossary_scraping",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2025-06-10",
+     "desc": "Extração de dados por meio de um web crawler do glossário de termos do ATPCO, além de limpeza, tradução e formatação destes dados. "
+    },
+    {
+     "slug": "rozario54/ATPConstructions",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-01-30",
+     "desc": ""
+    },
+    {
+     "slug": "aaronpostus/ATPCore",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-08-29",
+     "desc": "ATPCore is a library of shared utilities and frameworks I use to build Minecraft plugins."
+    },
+    {
+     "slug": "daedrics/atpco-api-sdk",
+     "estrellas": 0,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2022-01-26",
+     "desc": "Spring boot starter for consuming the ATPCO Web API"
+    },
+    {
+     "slug": "brunobordindev/navigationdrawer_atpconsultoria",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2023-01-16",
+     "desc": ""
+    },
+    {
+     "slug": "mikey-arch/AtpConsolidation",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2025-08-28",
+     "desc": ""
+    },
+    {
+     "slug": "PinedaMB/json-ATPCO-codes",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2025-06-19",
+     "desc": "ATPCO codes are standardized codes used in the airline industry to organize and manage various aspects of air travel, particularly fare data and rules"
+    },
+    {
+     "slug": "pbezant/atpco-uxe-technical-assessment",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-06-04",
+     "desc": ""
+    },
+    {
+     "slug": "eajay1111/atpco-knowledge-base",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-11-18",
+     "desc": ""
+    },
+    {
+     "slug": "a-thousand-projects/atpConsole",
+     "estrellas": 0,
+     "lic_api": "MIT",
+     "pushed_at": "2022-06-23",
+     "desc": "Full Console Module for C"
+    },
+    {
+     "slug": "ATPCOXBAU/ATPCOXBAU.github.io",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2022-05-01",
+     "desc": "Practica dos Ipc2"
+    }
+   ]
+  },
+  "AIDX": {
+   "error": null,
+   "total_count": 178,
+   "fichas": [
+    {
+     "slug": "ZmoleCristian/rustgraph",
+     "estrellas": 12,
+     "lic_api": "0BSD",
+     "pushed_at": "2026-10-06",
+     "desc": "AiDX-native Rust codebase navigation. AST-aware. CLI + library + MCP server."
+    },
+    {
+     "slug": "AgrMayank/AidXR",
+     "estrellas": 6,
+     "lic_api": null,
+     "pushed_at": "2023-03-05",
+     "desc": "Saving lives through XR!! "
+    },
+    {
+     "slug": "CorrelAidxNL/CorrelAidxNL.github.io",
+     "estrellas": 4,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-13",
+     "desc": ""
+    },
+    {
+     "slug": "aid8/AIDXier",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2021-03-26",
+     "desc": "Web-based platform system for Health-care workers and patients"
+    },
+    {
+     "slug": "ZmoleCristian/lawkeeper",
+     "estrellas": 2,
+     "lic_api": "0BSD",
+     "pushed_at": "2026-08-08",
+     "desc": "A compile-time constitution for Rust — 28 syntax-only rules judged at edit time, enforced as an AI editor hook."
+    },
+    {
+     "slug": "arei2/aidx",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2013-07-13",
+     "desc": "Aidx"
+    },
+    {
+     "slug": "ihatenodejs/aidxnFUN",
+     "estrellas": 1,
+     "lic_api": "CC0-1.0",
+     "pushed_at": "2025-11-26",
+     "desc": "The older v2 of my website"
+    },
+    {
+     "slug": "AmaseCocoa/python-aid",
+     "estrellas": 1,
+     "lic_api": "MIT",
+     "pushed_at": "2024-10-20",
+     "desc": "python-aidはMisskeyのaid/aidxのPython向けの実装です。"
+    },
+    {
+     "slug": "vaib2107ss-cell/AidXpress",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-09-11",
+     "desc": "AidXpress is an intelligent emergency assistance and rapid responder coordination system that uses AI, real-time communication, and geolocation to det"
+    },
+    {
+     "slug": "Shibayu-11/Recustep-AIDXplugin",
+     "estrellas": 1,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-26",
+     "desc": "企業のAIDX化するためのclaudecodeの仕様マニュアル"
+    },
+    {
+     "slug": "aidenwood/blog.aidxn-gatsby",
+     "estrellas": 1,
+     "lic_api": "MIT",
+     "pushed_at": "2023-03-22",
+     "desc": "Aidxn blog site powered by Gatsby, pushed by Netlify."
+    },
+    {
+     "slug": "AmaseCocoa/aid-rs",
+     "estrellas": 1,
+     "lic_api": "MIT",
+     "pushed_at": "2025-01-06",
+     "desc": "Misskey's aid/aidx implementation for Rust lang."
+    },
+    {
+     "slug": "Abdulrahman-haytham/ERD4MediAidx",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2024-12-25",
+     "desc": ""
+    },
+    {
+     "slug": "Zubia12/aidx-xml-to-json-converter",
+     "estrellas": 1,
+     "lic_api": "MIT",
+     "pushed_at": "2025-09-26",
+     "desc": "AIDX XML to JSON Converter - A Flask web application for parsing IATA AIDX XML files and converting them to JSON format with a modern web interface"
+    },
+    {
+     "slug": "Abdulrahman-haytham/ERD4MediAidx10",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2024-12-31",
+     "desc": ""
+    },
+    {
+     "slug": "AIDxProyect/AIDx",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2023-11-21",
+     "desc": "AIDx"
+    },
+    {
+     "slug": "likeS2/jenkins",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2023-08-28",
+     "desc": "AIDX 컨소시엄 사외교육"
+    },
+    {
+     "slug": "Robinsonprabhu/aidxweb",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-09-13",
+     "desc": "AIDX Web Application"
+    },
+    {
+     "slug": "drtknoh-sudo/aidx-odn-mvp",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-01-26",
+     "desc": "AIDX Modeling ODN Prototype"
+    },
+    {
+     "slug": "aidx-org/aidx",
+     "estrellas": 0,
+     "lic_api": "MIT",
+     "pushed_at": "2024-07-04",
+     "desc": "golang的aidx开发套件"
+    },
+    {
+     "slug": "BrotherrockKim/AIDX",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2024-07-26",
+     "desc": ""
+    },
+    {
+     "slug": "ayaka0704/my-hp",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-07-14",
+     "desc": "AIDXコンサルタント　ポートフォリオ"
+    },
+    {
+     "slug": "dachomoisa-svg/aidx",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-02-08",
+     "desc": "aidx - Clarity Smart Contracts"
+    },
+    {
+     "slug": "eduforall-cpu/AIDX4",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-01-27",
+     "desc": "Developing Competences through Assessment: Formative and Summative Assessment"
+    },
+    {
+     "slug": "AIDX2021/AIDX2021",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2022-02-27",
+     "desc": "Config files for my GitHub profile."
+    },
+    {
+     "slug": "eduforall-cpu/AIDX1",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-01-27",
+     "desc": "Beyond the Screen: Weaving AI into the Human Fabric of the English Language Classroom"
+    },
+    {
+     "slug": "eduforall-cpu/AIDX2",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-01-27",
+     "desc": "Sharing Ideas in AI-Based Teaching and Learning Methods Development"
+    },
+    {
+     "slug": "shamsuddoha123/AIDX",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2025-07-11",
+     "desc": ""
+    },
+    {
+     "slug": "Yujh3377/AIDX",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2024-08-14",
+     "desc": ""
+    },
+    {
+     "slug": "maturelion/aidx",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-05-25",
+     "desc": ""
+    }
+   ]
+  },
+  "TOMP": {
+   "error": null,
+   "total_count": 1644,
+   "fichas": [
+    {
+     "slug": "tomp2p/TomP2P",
+     "estrellas": 449,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2023-12-16",
+     "desc": "A P2P-based high performance key-value pair storage library"
+    },
+    {
+     "slug": "TOMP-WG/TOMP-API",
+     "estrellas": 113,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-07",
+     "desc": "Transport Operator to Mobility-as-a-Service Provider-API development for Mobility as a Service"
+    },
+    {
+     "slug": "antimattercorrade/Pan_Tompkins_QRS_Detection",
+     "estrellas": 85,
+     "lic_api": null,
+     "pushed_at": "2021-12-02",
+     "desc": "Pan Tompkins QRS Wave Detection Algorithm Python Implementation"
+    },
+    {
+     "slug": "rafaelmmoreira/PanTompkinsQRS",
+     "estrellas": 82,
+     "lic_api": "MIT",
+     "pushed_at": "2022-10-25",
+     "desc": "A portable, ANSI-C implementation of Pan-Tompkins real-time QRS detection algorithm"
+    },
+    {
+     "slug": "varunKT001/tomper-wear-ecommerce",
+     "estrellas": 46,
+     "lic_api": "MIT",
+     "pushed_at": "2024-12-16",
+     "desc": "E-commerce web-application for selling clothing essentials 😀"
+    },
+    {
+     "slug": "hooman650/Pan-Tompkins-FixedPoint",
+     "estrellas": 36,
+     "lic_api": "MIT",
+     "pushed_at": "2022-08-01",
+     "desc": "Fixed point C implementation of Pan Tompkins QRS detector"
+    },
+    {
+     "slug": "varunKT001/tomper-wear-ecommerce-admin",
+     "estrellas": 33,
+     "lic_api": null,
+     "pushed_at": "2024-12-16",
+     "desc": "Admin panel for e-commerce web-application for selling clothing essentials 😀"
+    },
+    {
+     "slug": "wuqingsen/ToMp4Wu",
+     "estrellas": 32,
+     "lic_api": "MIT",
+     "pushed_at": "2022-07-27",
+     "desc": "音视频流录制解码并且实时合成为mp4的demo"
+    },
+    {
+     "slug": "CampagneLaboratory/ANTLR_MPS",
+     "estrellas": 26,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2017-09-06",
+     "desc": "An ANTLR language for MPS, and the ToMPS language to help create MPS languages and ANTRL visitors from an ANTLR 4 grammar. "
+    },
+    {
+     "slug": "Niaz-Imtiaz/Pan-Tompkins-Plus-Plus",
+     "estrellas": 22,
+     "lic_api": null,
+     "pushed_at": "2022-11-11",
+     "desc": ""
+    },
+    {
+     "slug": "abhinav-adtechs/PanTompkins-Android",
+     "estrellas": 18,
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-16",
+     "desc": "Pan–Tompkins QRS-detection front end for Android: band-pass, derivative, squaring & moving-window integration in Java"
+    },
+    {
+     "slug": "varunKT001/tomper-wear-ecommerce-backend",
+     "estrellas": 17,
+     "lic_api": null,
+     "pushed_at": "2024-12-16",
+     "desc": "Backend of e-commerce web-application for selling clothing essentials 😀"
+    },
+    {
+     "slug": "mrocklin/tompkins",
+     "estrellas": 17,
+     "lic_api": null,
+     "pushed_at": "2013-06-19",
+     "desc": "A static DAG scheduling algorithm for heterogeneous systems using Mixed Integer Linear Programming . Implementation of \"Optimization Techniques for Ta"
+    },
+    {
+     "slug": "varunKT001/tomper-readmify",
+     "estrellas": 17,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2024-12-16",
+     "desc": "A simple editor allows you to easily add and customize all the sections you need for your profile's readme."
+    },
+    {
+     "slug": "tomphttp/bare-client",
+     "estrellas": 16,
+     "lic_api": "LGPL-3.0",
+     "pushed_at": "2024-03-04",
+     "desc": "Tomp Bare Client."
+    },
+    {
+     "slug": "adityatripathiiit/Pan_Tompkins_QRS_Detection",
+     "estrellas": 14,
+     "lic_api": null,
+     "pushed_at": "2021-12-02",
+     "desc": "Python Implementation of Pan Tompkins Algorithm for QRS peak detection"
+    },
+    {
+     "slug": "tomp2p/TomP2P.NET",
+     "estrellas": 13,
+     "lic_api": "MIT",
+     "pushed_at": "2015-05-26",
+     "desc": "A P2P-based high performance key-value pair storage library for .NET"
+    },
+    {
+     "slug": "rbhatia46/Pan-Tompkins-Algorithm-Python",
+     "estrellas": 12,
+     "lic_api": null,
+     "pushed_at": "2019-12-28",
+     "desc": "Implementation of the Pan-Tompkins algorithm in Python for the detection of QRS Complex in an ECG signal."
+    },
+    {
+     "slug": "SerenaFarina/Pan-Tompkins_Python",
+     "estrellas": 12,
+     "lic_api": null,
+     "pushed_at": "2016-07-21",
+     "desc": "A simple Python implementation of Pan-Tompkins algorithm for QRS complex detection"
+    },
+    {
+     "slug": "Pramod07Ch/Pan-Tompkins-algorithm-python",
+     "estrellas": 12,
+     "lic_api": "MIT",
+     "pushed_at": "2021-08-27",
+     "desc": "Implementation of QRS Detection Algorithm on ECG signals based on Pan–Tompkins algorithm in python"
+    },
+    {
+     "slug": "varunKT001/tomper-chat",
+     "estrellas": 12,
+     "lic_api": null,
+     "pushed_at": "2024-12-08",
+     "desc": "WhatsApp clone build using MERN stack 😀"
+    },
+    {
+     "slug": "titaniumnetwork-dev/Ultraviolet-Core",
+     "estrellas": 11,
+     "lic_api": null,
+     "pushed_at": "2022-04-22",
+     "desc": "Core scripts for Ultraviolet installations. TOMP bare server not included."
+    },
+    {
+     "slug": "cuilf/h2646tomp4",
+     "estrellas": 11,
+     "lic_api": null,
+     "pushed_at": "2017-04-20",
+     "desc": "h264 file package into MP4 file"
+    },
+    {
+     "slug": "nalgi/Pan-Tompkins_QRS-detector_and_Datalogger",
+     "estrellas": 9,
+     "lic_api": "MIT",
+     "pushed_at": "2025-01-08",
+     "desc": "Arduino based AD8232 Pan-Tompkins QRS-detector and Datalogger"
+    },
+    {
+     "slug": "myesilkayaa/QRSDetection-PanTompkinsAlgorithm",
+     "estrellas": 9,
+     "lic_api": null,
+     "pushed_at": "2019-07-23",
+     "desc": ""
+    },
+    {
+     "slug": "varunKT001/tomper-jobs",
+     "estrellas": 7,
+     "lic_api": null,
+     "pushed_at": "2024-12-16",
+     "desc": "TopperJobs is a job application tracking application that keeps track of the jobs you've applied for 💼"
+    },
+    {
+     "slug": "MzrQ1/max30102-Pan-Tompkins-detect-For-Audio_stream-generator-",
+     "estrellas": 7,
+     "lic_api": null,
+     "pushed_at": "2026-03-26",
+     "desc": "基于 ESP32-S3 和 MAX30102 传感器的实时心率（HR）监测系统。通过处理 100Hz 采样率的反射式 PPG 信号，使用改进的 Pan-Tompkins 算法检测峰值，计算心跳间隔（IBI）和 SDNN（相邻间期标准差）来评估心率变异性（HRV）。"
+    },
+    {
+     "slug": "rubyworks/tomparse",
+     "estrellas": 6,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-11-30",
+     "desc": "TomDoc Parser"
+    },
+    {
+     "slug": "varunKT001/tomperjs",
+     "estrellas": 6,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2022-09-30",
+     "desc": "A classic Web-Framework ⚛"
+    },
+    {
+     "slug": "CodeByZack/m3u8Tomp4",
+     "estrellas": 6,
+     "lic_api": null,
+     "pushed_at": "2022-09-12",
+     "desc": ""
+    }
+   ]
+  },
+  "HTNG": {
+   "error": null,
+   "total_count": 64,
+   "fichas": [
+    {
+     "slug": "bullyleo/UnrealHTNGraphEditor",
+     "estrellas": 18,
+     "lic_api": "MIT",
+     "pushed_at": "2020-07-20",
+     "desc": "Graphical htn domain construction tool for Unreal Engine 4(UE4)"
+    },
+    {
+     "slug": "HTNG/htng-express",
+     "estrellas": 14,
+     "lic_api": null,
+     "pushed_at": "2022-09-20",
+     "desc": ""
+    },
+    {
+     "slug": "justingarrick/htng-property-2009b-guestselfservice",
+     "estrellas": 5,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2013-12-27",
+     "desc": "A JAX-WS/JAXB sample implementation of part of the Guest Self Service package in the HTNG 2009B Property specification."
+    },
+    {
+     "slug": "olop4444/HtNGame",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2015-09-20",
+     "desc": ""
+    },
+    {
+     "slug": "HTNG/Lightweight-Messaging",
+     "estrellas": 2,
+     "lic_api": null,
+     "pushed_at": "2017-12-06",
+     "desc": "Files and code related to the HTNG Lightweight Messaging Workgroup"
+    },
+    {
+     "slug": "HTNG/OpenAPI",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2017-04-14",
+     "desc": "HTNG Open API Libraries"
+    },
+    {
+     "slug": "YellowDudeIsMe/GPSTracker_HTNGTVXL",
+     "estrellas": 1,
+     "lic_api": null,
+     "pushed_at": "2026-05-18",
+     "desc": "GPS Tracker cho lớp Hệ thống nhúng & Giao tiếp vi xử lý"
+    },
+    {
+     "slug": "Nagaranjani/HTNGHackathon012019",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2019-02-06",
+     "desc": "HTNG Hackathon"
+    },
+    {
+     "slug": "htnguyen1000/htnguyen1000",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2023-06-10",
+     "desc": ""
+    },
+    {
+     "slug": "yahyanursidik/htng",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-12-20",
+     "desc": ""
+    },
+    {
+     "slug": "htnguyen1009/htnguyen1009",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2022-03-10",
+     "desc": "Config files for my GitHub profile."
+    },
+    {
+     "slug": "htnguyen23/htnguyen23.github.io",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2023-03-29",
+     "desc": "Testing how to deploy a static website with GitHub for CS 506 project: Taste of Madison"
+    },
+    {
+     "slug": "shivarajmishra/HTNGaps3D",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2025-05-30",
+     "desc": ""
+    },
+    {
+     "slug": "htnghia87/htnghia87.github.io",
+     "estrellas": 0,
+     "lic_api": "MIT",
+     "pushed_at": "2026-02-11",
+     "desc": "Github Pages template for academic personal websites, forked from mmistakes/minimal-mistakes"
+    },
+    {
+     "slug": "HTNghia1707/HTNghia1707",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2022-02-28",
+     "desc": "Config files for my GitHub profile."
+    },
+    {
+     "slug": "htnguyen901/htnguyen901",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-06-30",
+     "desc": "Config files for my GitHub profile."
+    },
+    {
+     "slug": "JerenRaquel/HTNGodotPlugin",
+     "estrellas": 0,
+     "lic_api": "MIT",
+     "pushed_at": "2024-08-21",
+     "desc": ""
+    },
+    {
+     "slug": "hanhbertha06/htngoctram123",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-04-02",
+     "desc": ""
+    },
+    {
+     "slug": "justnh/HTNgapLut",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-12-29",
+     "desc": ""
+    },
+    {
+     "slug": "htnghia1423/htnghia1423",
+     "estrellas": 0,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-15",
+     "desc": "Config files for my GitHub profile."
+    },
+    {
+     "slug": "htnghia27022002/htnghia27022002",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-10-04",
+     "desc": ""
+    },
+    {
+     "slug": "Htngu13/Htngu13",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2022-02-17",
+     "desc": "Config files for my GitHub profile."
+    },
+    {
+     "slug": "tuannguyen62202/htng2206",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2025-05-05",
+     "desc": ""
+    },
+    {
+     "slug": "hanhbertha06/htngoctramresume2026",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-03-26",
+     "desc": ""
+    },
+    {
+     "slug": "arijitbit/HTNG",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2022-11-08",
+     "desc": ""
+    },
+    {
+     "slug": "camattor/htngbz",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-06-22",
+     "desc": ""
+    },
+    {
+     "slug": "htngo23/htngo23.github.io",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2016-03-02",
+     "desc": ""
+    },
+    {
+     "slug": "htnguy159/htnguy159.github.io",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2021-11-18",
+     "desc": ""
+    },
+    {
+     "slug": "daustag/htngipk",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2023-05-24",
+     "desc": ""
+    },
+    {
+     "slug": "kamivour/HUST_HTNGTN",
+     "estrellas": 0,
+     "lic_api": null,
+     "pushed_at": "2026-07-20",
+     "desc": "Embedded System & Communication Course at Hanoi University of Science and Technology"
+    }
+   ]
+  },
+  "MDS": {
+   "error": null,
+   "total_count": 23074,
+   "fichas": [
+    {
+     "slug": "midoks/mdserver-web",
+     "estrellas": 4516,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-28",
+     "desc": "Simple Linux Panel"
+    },
+    {
+     "slug": "pngwn/MDsveX",
+     "estrellas": 3115,
+     "lic_api": "MIT",
+     "pushed_at": "2026-12-01",
+     "desc": "A markdown preprocessor for Svelte."
+    },
+    {
+     "slug": "heucoder/dimensionality_reduction_alo_codes",
+     "estrellas": 2366,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2023-05-10",
+     "desc": "特征提取/数据降维:PCA、LDA、MDS、LLE、TSNE等降维算法的python实现"
+    },
+    {
+     "slug": "kzampog/cilantro",
+     "estrellas": 1133,
+     "lic_api": "MIT",
+     "pushed_at": "2025-06-23",
+     "desc": "A lean C++ library for working with point cloud data"
+    },
+    {
+     "slug": "mdSilo/mdSilo-app",
+     "estrellas": 859,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2026-12-28",
+     "desc": "From reading to knowledge"
+    },
+    {
+     "slug": "openmobilityfoundation/mobility-data-specification",
+     "estrellas": 758,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-09-09",
+     "desc": "A data specification to enable right-of-way regulation, digital policy, geofencing, and two-way communication between mobility companies and public ag"
+    },
+    {
+     "slug": "Mike-bel/MDStudySamples",
+     "estrellas": 621,
+     "lic_api": null,
+     "pushed_at": "2017-04-09",
+     "desc": "Material Design Widgets Study Samples"
+    },
+    {
+     "slug": "kokkos/mdspan",
+     "estrellas": 518,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-11-19",
+     "desc": "Reference implementation of mdspan targeting C++23"
+    },
+    {
+     "slug": "jfernandez/mdserve",
+     "estrellas": 418,
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-11",
+     "desc": "[Archived] Markdown preview server for AI coding agents."
+    },
+    {
+     "slug": "JuliaStats/MultivariateStats.jl",
+     "estrellas": 387,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2026-09-15",
+     "desc": "A Julia package for multivariate statistics and data analysis (e.g. dimension reduction)"
+    },
+    {
+     "slug": "yuki-koyama/mathtoolbox",
+     "estrellas": 283,
+     "lic_api": "MIT",
+     "pushed_at": "2025-11-11",
+     "desc": "Mathematical tools (interpolation, dimensionality reduction, optimization, etc.) written in C++11 with Eigen"
+    },
+    {
+     "slug": "ChatMol/gromacs_copilot",
+     "estrellas": 266,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2025-09-18",
+     "desc": "Let LLM run your MDs.  "
+    },
+    {
+     "slug": "danloh/mdSilo-web",
+     "estrellas": 253,
+     "lic_api": "AGPL-3.0",
+     "pushed_at": "2025-05-27",
+     "desc": "In-browser knowledge base on top of local plain-text files"
+    },
+    {
+     "slug": "fga-eps-mds/A-Disciplina-MDS-EPS",
+     "estrellas": 235,
+     "lic_api": "MIT",
+     "pushed_at": "2026-09-14",
+     "desc": "Repositório com o conteúdo das disciplinas EPS  e MDS do curso Engenharia de Software da Universidade de Brasília"
+    },
+    {
+     "slug": "bashup/mdsh",
+     "estrellas": 210,
+     "lic_api": "MIT",
+     "pushed_at": "2022-07-01",
+     "desc": "Multi-lingual, Markdown-based Literate Programming... in run-anywhere bash"
+    },
+    {
+     "slug": "transitland/transitland-atlas",
+     "estrellas": 204,
+     "lic_api": "CC-BY-4.0",
+     "pushed_at": "2026-12-29",
+     "desc": "an open directory of mobility feeds and operators — powers both Transitland v1 and v2"
+    },
+    {
+     "slug": "AIPMAndy/MDskill-Web",
+     "estrellas": 195,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-12-29",
+     "desc": "Markdown 排版工具：33 种主题，一键复制到微信公众号/知乎/掘金，可导出 HTML/图片｜Markdown formatter for WeChat articles ｜ 微信 AIPMAndy · 官网 https://metaver.vip/"
+    },
+    {
+     "slug": "midoks/mdserver-mac",
+     "estrellas": 189,
+     "lic_api": "MIT",
+     "pushed_at": "2025-11-05",
+     "desc": "mdserver (mac version, secondary development)"
+    },
+    {
+     "slug": "zimbatm/mdsh",
+     "estrellas": 178,
+     "lic_api": "MIT",
+     "pushed_at": "2026-10-13",
+     "desc": "`$ mdsh` # a markdown shell pre-processor"
+    },
+    {
+     "slug": "catid/leopard",
+     "estrellas": 177,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2026-12-08",
+     "desc": "Leopard-RS : O(N Log N) MDS Reed-Solomon Block Erasure Code for Large Data"
+    },
+    {
+     "slug": "mvasigh/sveltekit-mdsvex-blog",
+     "estrellas": 175,
+     "lic_api": "MIT",
+     "pushed_at": "2023-01-27",
+     "desc": "A minimalistic blog template built with SvelteKit and MDsveX"
+    },
+    {
+     "slug": "dagster-io/mdsfest-opensource-mds",
+     "estrellas": 171,
+     "lic_api": "MIT",
+     "pushed_at": "2025-08-27",
+     "desc": "Demo Project for Open Source MDS"
+    },
+    {
+     "slug": "CodeBoarding/awesome-architecture-mds",
+     "estrellas": 171,
+     "lic_api": null,
+     "pushed_at": "2026-08-25",
+     "desc": "A collection of system designs of popular open-source projects"
+    },
+    {
+     "slug": "mochidev/MDSpreadViewDemo",
+     "estrellas": 167,
+     "lic_api": null,
+     "pushed_at": "2014-05-22",
+     "desc": "A 2D table view for iOS apps! This is the demo."
+    },
+    {
+     "slug": "rvp-group/mdslam",
+     "estrellas": 160,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2024-01-28",
+     "desc": "MD-SLAM: Multi-cue Direct SLAM. Implements the first photometric LiDAR SLAM pipeline, that works withouth any explicit geometrical assumption. Univers"
+    },
+    {
+     "slug": "drewwilimitis/hyperbolic-learning",
+     "estrellas": 150,
+     "lic_api": null,
+     "pushed_at": "2020-05-19",
+     "desc": "Implemented Machine Learning Algorithms in Hyperbolic Geometry (MDS, K-Means, Support vector machines, etc.) "
+    },
+    {
+     "slug": "daimengxiaozhi/MDShockBannerView",
+     "estrellas": 141,
+     "lic_api": null,
+     "pushed_at": "2018-06-12",
+     "desc": ""
+    },
+    {
+     "slug": "rvp-group/ba-mdslam",
+     "estrellas": 139,
+     "lic_api": "BSD-3-Clause",
+     "pushed_at": "2024-01-28",
+     "desc": "Photometric SLAM and Bundle Adjustment for RGB-D and LiDAR in CUDA."
+    },
+    {
+     "slug": "mochidev/MDSpreadView",
+     "estrellas": 126,
+     "lic_api": null,
+     "pushed_at": "2016-02-08",
+     "desc": "A 2D table view for iOS apps!"
+    },
+    {
+     "slug": "saehm/DruidJS",
+     "estrellas": 126,
+     "lic_api": "LGPL-3.0",
+     "pushed_at": "2026-11-18",
+     "desc": "A JavaScript Library for Dimensionality Reduction"
+    }
+   ]
+  },
+  "VDV": {
+   "error": null,
+   "total_count": 1012,
+   "fichas": [
+    {
+     "slug": "openai/vdvae",
+     "estrellas": 454,
+     "lic_api": "MIT",
+     "pushed_at": "2023-04-28",
+     "desc": "Repository for the paper \"Very Deep VAEs Generalize Autoregressive Models and Can Outperform Them on Images\""
+    },
+    {
+     "slug": "Rayhane-mamah/Efficient-VDVAE",
+     "estrellas": 201,
+     "lic_api": "MIT",
+     "pushed_at": "2022-08-15",
+     "desc": "Official Pytorch and JAX implementation of \"Efficient-VDVAE: Less is more\""
+    },
+    {
+     "slug": "duy13/VDVESTA",
+     "estrellas": 58,
+     "lic_api": null,
+     "pushed_at": "2022-12-26",
+     "desc": "Welcome to VDVESTA, a shell script auto Custom & Install VESTACP for your CentOS Server Release 7 x86_64. Thanks you for using!"
+    },
+    {
+     "slug": "j-towns/vdvae-jax",
+     "estrellas": 47,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2021-06-16",
+     "desc": "Very deep VAEs in JAX/Flax"
+    },
+    {
+     "slug": "user4223/ticket-decoder",
+     "estrellas": 34,
+     "lic_api": "GPL-3.0",
+     "pushed_at": "2026-12-28",
+     "desc": "Ticket barcode to json decoding application and library, using opencv pre-processing and zxing-cpp decoding in combination with record interpreter, to"
+    },
+    {
+     "slug": "VDVde/TRIAS",
+     "estrellas": 29,
+     "lic_api": null,
+     "pushed_at": "2022-12-15",
+     "desc": "VDV 431-2 TRIAS"
+    },
+    {
+     "slug": "VDVde/VDV301",
+     "estrellas": 27,
+     "lic_api": null,
+     "pushed_at": "2024-04-23",
+     "desc": "VDV301: IBIS-IP"
+    },
+    {
+     "slug": "CatoLynx/pyIBISv2",
+     "estrellas": 19,
+     "lic_api": null,
+     "pushed_at": "2020-09-12",
+     "desc": "A library for sending and receiving IBIS (VDV 300) and Lawo MONO telegrams"
+    },
+    {
+     "slug": "OneBusAway/onebusaway-vdv-modules",
+     "estrellas": 15,
+     "lic_api": "NOASSERTION",
+     "pushed_at": "2022-03-02",
+     "desc": "Libraries and tools for working with transit data conforming to the VDV specification."
+    },
+    {
+     "slug": "DurrLab/C3VDv3",
+     "estrellas": 13,
+     "lic_api": null,
+     "pushed_at": "2026-11-30",
+     "desc": ""
+    },
+    {
+     "slug": "VDVde/VDV463",
+     "estrellas": 11,
+     "lic_api": null,
+     "pushed_at": "2026-07-08",
+     "desc": "Development related files of VDV463. "
+    },
+    {
+     "slug": "Vira1992/ve",
+     "estrellas": 10,
+     "lic_api": null,
+     "pushed_at": "2025-03-03",
+     "desc": "vdv"
+    },
+    {
+     "slug": "Vira1992/mnbvc",
+     "estrellas": 10,
+     "lic_api": null,
+     "pushed_at": "2025-03-03",
+     "desc": "vdv"
+    },
+    {
+     "slug": "iUltimateLP/ArduinoIBIS",
+     "estrellas": 9,
+     "lic_api": "MIT",
+     "pushed_at": "2025-09-24",
+     "desc": "⚡ Work-in-progress implementation of the VDV 300 IBIS Wagenbus protocol for Arduino and Arduino-based devices 💡"
+    },
+    {
+     "slug": "OpenDataVBB/vdv-453-client",
+     "estrellas": 8,
+     "lic_api": "ISC",
+     "pushed_at": "2026-11-24",
+     "desc": "Subscribe to realtime public transport data from a VDV 453/454 API."
+    },
+    {
+     "slug": "RWTH-i5-IDSG/ticketserver",
+     "estrellas": 7,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2022-11-15",
+     "desc": "Server managing SAMs to create VDV KA STB tickets as aztec codes"
+    },
+    {
+     "slug": "dman14/VDVAE-SR",
+     "estrellas": 7,
+     "lic_api": "MIT",
+     "pushed_at": "2022-10-21",
+     "desc": "Repository for the implementation of VDVAE-SR."
+    },
+    {
+     "slug": "laidig/vdv-453-doc",
+     "estrellas": 6,
+     "lic_api": null,
+     "pushed_at": "2016-11-21",
+     "desc": "repo with documentation on VDV standard 453/454"
+    },
+    {
+     "slug": "OpenDataVBB/gtfs-rt-feed",
+     "estrellas": 6,
+     "lic_api": "ISC",
+     "pushed_at": "2026-12-04",
+     "desc": "Continuously matches realtime VDV-454 transit data against GTFS Schedule and generates GTFS Realtime."
+    },
+    {
+     "slug": "Sourajit-Maity/juvdv2-vdvwc",
+     "estrellas": 5,
+     "lic_api": null,
+     "pushed_at": "2024-06-15",
+     "desc": ""
+    },
+    {
+     "slug": "geops/vdv2pg",
+     "estrellas": 5,
+     "lic_api": "MIT",
+     "pushed_at": "2020-10-13",
+     "desc": "Tool for dumping VDV 451 data into a postgres database"
+    },
+    {
+     "slug": "OPENER-next/osm2vdv462",
+     "estrellas": 5,
+     "lic_api": "MIT",
+     "pushed_at": "2026-11-03",
+     "desc": "OSM to VDV462 export pipeline"
+    },
+    {
+     "slug": "VDVde/VDV-435-IoM",
+     "estrellas": 4,
+     "lic_api": null,
+     "pushed_at": "2021-05-17",
+     "desc": "Data definitions for the VDV Internet of Mobility specifications - Topics & Payloads for MQTT"
+    },
+    {
+     "slug": "felixriehm/VDVolume",
+     "estrellas": 4,
+     "lic_api": null,
+     "pushed_at": "2022-04-23",
+     "desc": "A voxel-based volume renderer for virtual dissection written in Unity. You can import CT scans and display and modify millions of voxels in real time."
+    },
+    {
+     "slug": "gannimo/checkVDvax",
+     "estrellas": 4,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2021-03-29",
+     "desc": "Availability and eligibility checker for COVID19 vaccinations in the Canton de Vaud, Switzerland"
+    },
+    {
+     "slug": "UlmApi/freeVDV421",
+     "estrellas": 4,
+     "lic_api": null,
+     "pushed_at": "2015-02-04",
+     "desc": ":station: Open implementation of public transit IR positioning beacons according to VDV-421"
+    },
+    {
+     "slug": "StigLau/vdvil",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2026-12-26",
+     "desc": "Project Vaudeville - Multimedia mixing - result of Kundestyrt Prosjekt 2007 and 2009"
+    },
+    {
+     "slug": "derhuerst/vdv-451-reader",
+     "estrellas": 3,
+     "lic_api": "ISC",
+     "pushed_at": "2020-08-01",
+     "desc": "A streaming VDV 451 reader."
+    },
+    {
+     "slug": "sebastianknopf/vdv736gtfsrt",
+     "estrellas": 3,
+     "lic_api": "Apache-2.0",
+     "pushed_at": "2026-07-18",
+     "desc": ""
+    },
+    {
+     "slug": "prazska-integrovana-doprava/VDV301CZ",
+     "estrellas": 3,
+     "lic_api": null,
+     "pushed_at": "2026-08-25",
+     "desc": ""
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "serie": 54,
+ "id_publicado": 54,
+ "serie_pasada_anterior": 53,
+ "maximo_local_leido_ANTES_de_escribir": 53,
+ "campo_rotation_json": 23,
+ "ids_por_encima_del_campo": 30,
+ "regla": "obligacion 124 + 112-D6: max(53,53)+1 = 54, medido ANTES de escribir contenido",
+ "114-D1": {
+  "defecto": "mi primer operador uso [^0-9#]{0,30} entre el lema y el numero, admitiendo PALABRAS",
+  "max_operador_LAXO": 238,
+  "max_operador_ESTRICTO": 53,
+  "lecturas_laxas": 102,
+  "lecturas_estrictas": 88,
+  "que_capturo_de_mas": "'la serie de ruido salio `#238` y es de una numeracion ABANDONADA' (94-D3, pasada 77) y 'Serie de ruido`, linea viva **#10'",
+  "consecuencia_evitada": "habria publicado #239, saltando 185 ids y resucitando la numeracion que 94-D3 declaro muerta",
+  "lo_atrapo": "una ASERCION sobre el valor esperado, no una revision a ojo"
+ },
+ "agujas": [
+  "ONE Record",
+  "DATEX",
+  "IFOPT",
+  "HAFAS",
+  "ATPCO",
+  "AIDX",
+  "TOMP",
+  "HTNG",
+  "MDS",
+  "VDV"
+ ],
+ "publicacion_canonica": "agents/trending.md (unica; en los demas ficheros va sin negrita, como referencia cruzada)"
+}

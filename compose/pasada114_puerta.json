@@ -1,0 +1,54 @@
+{
+ "numstat": {
+  "agents/top.md": {
+   "añadidas": 64,
+   "borradas": 0
+  },
+  "agents/trending.md": {
+   "añadidas": 85,
+   "borradas": 0
+  },
+  "compose/patterns.md": {
+   "añadidas": 266,
+   "borradas": 0
+  },
+  "intel/market.md": {
+   "añadidas": 230,
+   "borradas": 0
+  },
+  "intel/trends.md": {
+   "añadidas": 176,
+   "borradas": 0
+  },
+  "repos/foundations.md": {
+   "añadidas": 59,
+   "borradas": 0
+  },
+  "repos/trending.md": {
+   "añadidas": 61,
+   "borradas": 0
+  },
+  "verticals/solutions.md": {
+   "añadidas": 32,
+   "borradas": 0
+  }
+ },
+ "total_borradas": 0,
+ "frontmatter": "OK",
+ "filas_cabecera_como_dato": [],
+ "slugs_nuevos_verificados": 35,
+ "slugs_muertos": {},
+ "canal_de_verificacion": "git ls-remote (el canal HTML da 403 uniforme: 114-D5)",
+ "negritas_serie_ruido": {
+  "agents/top.md": 0,
+  "agents/trending.md": 1,
+  "repos/foundations.md": 0,
+  "repos/trending.md": 0,
+  "verticals/solutions.md": 0,
+  "intel/market.md": 0,
+  "intel/trends.md": 0,
+  "compose/patterns.md": 0
+ },
+ "fallos": [],
+ "veredicto": "PASA"
+}

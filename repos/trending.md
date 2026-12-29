@@ -13,6 +13,67 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 114: **el estrato HAFAS/VDV — el motor de horarios que mueve media Europa y la familia de interfaces del transporte alemán: 62 repositorios nuevos, 37 con la concesión leída, y el cliente central es ISC**
+
+🥇🥇 **La 113 inventarió la NORMA DE DISTRIBUCIÓN. Esta pasada inventaría el MOTOR y la INTERFAZ:
+quién sirve de verdad el horario que un planificador consulta.** Y lo hizo tropezando: la aguja
+`HAFAS` entró en la sonda como control del umbral `total_count` —con 232 era de las que el umbral
+descartaba— y devolvió **30 de 30 fichas de dominio, el 100,0 %**, la precisión más alta que esta
+KB ha medido en 25 agujas sondeadas.
+
+**La capa del horario europeo tiene un cliente de referencia y es ISC**, la licencia más permisiva
+del segmento (BSD de dos cláusulas en la práctica):
+[`public-transport/hafas-client`](https://github.com/public-transport/hafas-client) (374★, `license.md`
+727 B leído) y **cinco clientes de operador colgando de él, los cinco ISC** —
+[`db-hafas`](https://github.com/public-transport/db-hafas) (Deutsche Bahn, 81★),
+[`vbb-hafas`](https://github.com/public-transport/vbb-hafas) (Berlín-Brandeburgo),
+[`oebb-hafas`](https://github.com/derhuerst/oebb-hafas) (Austria),
+[`nahsh-hafas`](https://github.com/public-transport/nahsh-hafas) (Schleswig-Holstein) y
+[`cached-hafas-client`](https://github.com/public-transport/cached-hafas-client)— más
+[`hafas-rest-api`](https://github.com/public-transport/hafas-rest-api) y
+[`db-hafas-stations`](https://github.com/derhuerst/db-hafas-stations). 🔑 **Es el primer estrato de
+esta KB donde el ecosistema entero comparte una licencia permisiva y un solo mantenedor de hecho.**
+📌 **Consecuencia operativa inmediata: para un encargo de transporte público europeo no se parte de
+cero ni de un GDS — se parte de `hafas-client` y se escribe el servidor MCP encima.**
+
+**Y la contraparte Python existe y también es permisiva:**
+[`FahrplanDatenGarten/pyhafas`](https://github.com/FahrplanDatenGarten/pyhafas) (MIT, 62★), con
+[`FahrplanDatenGarten`](https://github.com/FahrplanDatenGarten/FahrplanDatenGarten) (MIT) al lado.
+
+🥇 **El estrato `VDV` es el hallazgo estructural: la norma alemana del transporte tiene la pila
+completa en abierto**, y ninguna de sus piezas estaba en esta KB.
+
+| Interfaz | Qué especifica | Implementación leída |
+|---|---|---|
+| **VDV 301** (IBIS-IP) | el bus de datos **a bordo** del vehículo | [`iUltimateLP/ArduinoIBIS`](https://github.com/iUltimateLP/ArduinoIBIS) **MIT** · [`CatoLynx/pyIBISv2`](https://github.com/CatoLynx/pyIBISv2) *(sin concesión)* |
+| **VDV 451/452** | el intercambio de **horario planificado** | [`geops/vdv2pg`](https://github.com/geops/vdv2pg) **MIT** · [`derhuerst/vdv-451-reader`](https://github.com/derhuerst/vdv-451-reader) **ISC** |
+| **VDV 453/454** | el **tiempo real** (suscripción) | [`OpenDataVBB/vdv-453-client`](https://github.com/OpenDataVBB/vdv-453-client) **ISC** · [`OpenDataVBB/gtfs-rt-feed`](https://github.com/OpenDataVBB/gtfs-rt-feed) **ISC** |
+| **VDV 462** | el **padrón de paradas** | [`OPENER-next/osm2vdv462`](https://github.com/OPENER-next/osm2vdv462) **MIT** |
+| **VDV 736** | el **aviso al pasajero** (SIRI-SX) | [`sebastianknopf/vdv736gtfsrt`](https://github.com/sebastianknopf/vdv736gtfsrt) **Apache-2.0** |
+| **VDV KA** | el **billete electrónico** | [`RWTH-i5-IDSG/ticketserver`](https://github.com/RWTH-i5-IDSG/ticketserver) *(Apache-2.0 según la API, **sin fichero de concesión en 54 rutas**)* |
+
+🔑 **Dos de esas seis filas emiten GTFS-RT o leen GTFS: la norma nacional existe y el ecosistema la
+trata como formato de ENTRADA, exactamente la forma que la 113 midió en `TransXChange`.**
+⇒ confirma `Patrón 185` por su lado útil: **el estrato nacional es real, está en abierto, y su
+salida canónica es la norma global.**
+
+🔴 **LO QUE ESTE ESTRATO NO CONCEDE: 25 de los 62 repositorios nuevos no publican concesión en 54
+rutas (2 ramas × 27 nombres, `COPYING.LESSER` incluido).** Entre ellos, **los tres repositorios de
+la cuenta oficial del VDV** (`VDV301`, `VDV463`, `VDV-435-IoM`), **los tres de la cuenta oficial de
+HTNG** (`htng-express`, `Lightweight-Messaging`, `OpenAPI`),
+[`laidig/vdv-453-doc`](https://github.com/laidig/vdv-453-doc),
+[`UlmApi/freeVDV421`](https://github.com/UlmApi/freeVDV421) y
+[`prazska-integrovana-doprava/VDV301CZ`](https://github.com/prazska-integrovana-doprava/VDV301CZ).
+📌 **`Patrón 173` llega a su SEXTA pasada con dos emisores más, y el patrón ya tiene su excepción
+medida: UIC (Apache-2.0) e IATA-Cargo (MIT) sí conceden.**
+
+🔧 **Y una refutación propia que conviene leer antes de repetir el ejercicio:** la nominación 4 de
+la 113 —re-barrer todo el corpus con `COPYING.LESSER`, *«la corrección con efecto legal más directo
+de esta KB»*— se ejecutó sobre **85 de los 104 slugs que este corpus publica como `GPL-*`** y halló
+**CERO**. `marcplouhinec/opentravelmate` era un **caso único, no una clase**. ⇒ `Patrón 196`.
+
+*(La serie de ruido de esta pasada es la `#54`, publicada en `agents/trending.md`.)*
+
 ## 2026-12-29 — pasada 113: **el estrato de las NORMAS DE DISTRIBUCIÓN con nombre propio (`OSDM` de la UIC, `OpenTravel`/OTA, `TransXChange`, `EDIFACT`): 44 repositorios nuevos con la concesión leída, y 22 de ellos no conceden nada**
 
 🥇🥇 **La 112 inventarió el CONTENEDOR del documento de viaje. Esta pasada inventaría la NORMA DE

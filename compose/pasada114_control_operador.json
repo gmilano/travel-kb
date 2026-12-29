@@ -1,0 +1,209 @@
+{
+ "n_agujas_en_muestra_de_ajuste": 12,
+ "fichas_por_aguja": 30,
+ "captan_de_verdad": "2 de 12",
+ "tasa_base_en_esta_muestra": 0.1667,
+ "aciertos": {
+  "total_count<=100": 11,
+  "largo>=5": 9,
+  "clase_mayoritaria": 10
+ },
+ "CONTROL_NEGATIVO_140": {
+  "exigencia": "el umbral DEBE clasificar MAL al menos una aguja de su propia muestra de ajuste",
+  "agujas_mal_clasificadas": [
+   "OSDM"
+  ],
+  "resultado": "PASA"
+ },
+ "CONTROL_POSITIVO_89-D2": {
+  "exigencia": "el umbral DEBE reproducir el 11 de 12 en muestra que midio la 113",
+  "medido": 11,
+  "resultado": "PASA"
+ },
+ "OBLIGACION_141_recuentos_intermedios": {
+  "discrepan_total_count_vs_largo": [
+   "EDIFACT",
+   "OSDM",
+   "PADIS",
+   "NeTEx"
+  ],
+  "n_discrepancias_total_vs_largo": 4,
+  "discrepan_total_count_vs_mayoritaria": [
+   "OSDM",
+   "OpenTravel",
+   "TransXChange"
+  ],
+  "n_discrepancias_total_vs_mayoritaria": 3,
+  "nota": "dos clasificadores con el MISMO total pueden discrepar aguja a aguja; sin esta lista, un empate de totales se lee como acuerdo (113-D1)"
+ },
+ "por_aguja": [
+  {
+   "aguja": "EDIFACT",
+   "total_count": 534,
+   "largo": 7,
+   "positivos_de_30": 2,
+   "precision": 0.0667,
+   "CAPTA_REAL": false,
+   "pred_total_count<=100": false,
+   "acierta_total": true,
+   "pred_largo>=5": true,
+   "acierta_largo": false,
+   "pred_mayoritaria": false,
+   "acierta_mayoritaria": true
+  },
+  {
+   "aguja": "OSDM",
+   "total_count": 99,
+   "largo": 4,
+   "positivos_de_30": 6,
+   "precision": 0.2,
+   "CAPTA_REAL": false,
+   "pred_total_count<=100": true,
+   "acierta_total": false,
+   "pred_largo>=5": false,
+   "acierta_largo": true,
+   "pred_mayoritaria": false,
+   "acierta_mayoritaria": true
+  },
+  {
+   "aguja": "SSIM",
+   "total_count": 3005,
+   "largo": 4,
+   "positivos_de_30": 0,
+   "precision": 0.0,
+   "CAPTA_REAL": false,
+   "pred_total_count<=100": false,
+   "acierta_total": true,
+   "pred_largo>=5": false,
+   "acierta_largo": true,
+   "pred_mayoritaria": false,
+   "acierta_mayoritaria": true
+  },
+  {
+   "aguja": "VDS",
+   "total_count": 4456,
+   "largo": 3,
+   "positivos_de_30": 0,
+   "precision": 0.0,
+   "CAPTA_REAL": false,
+   "pred_total_count<=100": false,
+   "acierta_total": true,
+   "pred_largo>=5": false,
+   "acierta_largo": true,
+   "pred_mayoritaria": false,
+   "acierta_mayoritaria": true
+  },
+  {
+   "aguja": "SSM",
+   "total_count": 69085,
+   "largo": 3,
+   "positivos_de_30": 0,
+   "precision": 0.0,
+   "CAPTA_REAL": false,
+   "pred_total_count<=100": false,
+   "acierta_total": true,
+   "pred_largo>=5": false,
+   "acierta_largo": true,
+   "pred_mayoritaria": false,
+   "acierta_mayoritaria": true
+  },
+  {
+   "aguja": "PADIS",
+   "total_count": 886,
+   "largo": 5,
+   "positivos_de_30": 2,
+   "precision": 0.0667,
+   "CAPTA_REAL": false,
+   "pred_total_count<=100": false,
+   "acierta_total": true,
+   "pred_largo>=5": true,
+   "acierta_largo": false,
+   "pred_mayoritaria": false,
+   "acierta_mayoritaria": true
+  },
+  {
+   "aguja": "OpenTravel",
+   "total_count": 63,
+   "largo": 10,
+   "positivos_de_30": 23,
+   "precision": 0.7667,
+   "CAPTA_REAL": true,
+   "pred_total_count<=100": true,
+   "acierta_total": true,
+   "pred_largo>=5": true,
+   "acierta_largo": true,
+   "pred_mayoritaria": false,
+   "acierta_mayoritaria": false
+  },
+  {
+   "aguja": "CIN",
+   "total_count": 223169,
+   "largo": 3,
+   "positivos_de_30": 0,
+   "precision": 0.0,
+   "CAPTA_REAL": false,
+   "pred_total_count<=100": false,
+   "acierta_total": true,
+   "pred_largo>=5": false,
+   "acierta_largo": true,
+   "pred_mayoritaria": false,
+   "acierta_mayoritaria": true
+  },
+  {
+   "aguja": "GBFS",
+   "total_count": 1321,
+   "largo": 4,
+   "positivos_de_30": 13,
+   "precision": 0.4333,
+   "CAPTA_REAL": false,
+   "pred_total_count<=100": false,
+   "acierta_total": true,
+   "pred_largo>=5": false,
+   "acierta_largo": true,
+   "pred_mayoritaria": false,
+   "acierta_mayoritaria": true
+  },
+  {
+   "aguja": "NDC",
+   "total_count": 3998,
+   "largo": 3,
+   "positivos_de_30": 1,
+   "precision": 0.0333,
+   "CAPTA_REAL": false,
+   "pred_total_count<=100": false,
+   "acierta_total": true,
+   "pred_largo>=5": false,
+   "acierta_largo": true,
+   "pred_mayoritaria": false,
+   "acierta_mayoritaria": true
+  },
+  {
+   "aguja": "NeTEx",
+   "total_count": 883,
+   "largo": 5,
+   "positivos_de_30": 13,
+   "precision": 0.4333,
+   "CAPTA_REAL": false,
+   "pred_total_count<=100": false,
+   "acierta_total": true,
+   "pred_largo>=5": true,
+   "acierta_largo": false,
+   "pred_mayoritaria": false,
+   "acierta_mayoritaria": true
+  },
+  {
+   "aguja": "TransXChange",
+   "total_count": 28,
+   "largo": 12,
+   "positivos_de_30": 28,
+   "precision": 1.0,
+   "CAPTA_REAL": true,
+   "pred_total_count<=100": true,
+   "acierta_total": true,
+   "pred_largo>=5": true,
+   "acierta_largo": true,
+   "pred_mayoritaria": false,
+   "acierta_mayoritaria": false
+  }
+ ]
+}

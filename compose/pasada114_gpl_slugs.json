@@ -1,0 +1,527 @@
+{
+ "slugs": [
+  "1sdv/TripStar",
+  "AK-Homberger/NMEA2000-AIS-Gateway",
+  "AT-backbone/Cap-PHP-library",
+  "AccessMap/accessmap",
+  "AdamLaurie/RFIDIOt",
+  "AircraftNoiseModeling/aircraft-noise",
+  "Arg0s1080/mrz",
+  "BeWelcome/rox",
+  "Calyptra-Software/PappusTravelPlanner",
+  "CroatiaControlLtd/asterix",
+  "DGAC/asterix-tool",
+  "Dolibarr/dolibarr",
+  "EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer",
+  "FrankNorton32/gratbox-api",
+  "Guille1996/analisis-registro-nacional-turismo-rnt",
+  "LeeFly-cn/TripStar-Java",
+  "Maar10Herr/japan-rail-water-atlas",
+  "Mictronics/readsb-protobuf",
+  "Minorplanets76/Open-Tag-Reader",
+  "Ohnitiel/Validador-TISS",
+  "OpenATSGmbH/jASTERIX",
+  "OpenCPN/OpenCPN",
+  "Project-OSRM/osrm-backend",
+  "SeineEloquenz/fosswallet",
+  "SergioArc69/invio_schedine-alloggiatiweb",
+  "TLeconte/acarsserv",
+  "TaskarCenterAtUW/AccessMap",
+  "TransmodelEcosystem/NeTEx",
+  "Universite-Gustave-Eiffel/NoiseModelling",
+  "ad-freiburg/pfaedle",
+  "akaniklaus/channelmanager",
+  "albar965/littlenavmap",
+  "albar965/navdatareader",
+  "alus-it/AirspaceConverter",
+  "arrobalytics/django-ledger",
+  "aruneshmathur/dark-patterns",
+  "beancount/beancount",
+  "bettse/passy",
+  "bustimes/bustimes.org",
+  "cg8-5712/EAIP_Manager",
+  "cropinghigh/sdrpp-tetra-demodulator",
+  "damadov/iata-ndc-java-api",
+  "davidupdesign/eu261-delay-checker",
+  "daydos/us-visa-appointment",
+  "decrazyo/fdxb",
+  "dirkhh/adsb-feeder-image",
+  "ebc81/Rtl_Ais_Android",
+  "eianlei/pydplan",
+  "ellisp/Tcomp-r-package",
+  "f00b4r0/acarsdec",
+  "flightaware/dump1090",
+  "flightgear/flightgear",
+  "frankmorgner/openpace",
+  "frappe/erpnext",
+  "frappe/hrms",
+  "gbvalor/bufr2synop",
+  "globcomqatar/hospitality_pms",
+  "grote/osm2gtfs",
+  "guillaumemichel/icao-nnumber_converter",
+  "hddotdev/passport-emu",
+  "hiskoh/GBFS-NOW",
+  "hledgerorg/hledger",
+  "hsdn/metar-taf",
+  "itsleeds/UK2GTFS",
+  "jinzo/esm-parser",
+  "jlmcgraw/processFaaData",
+  "junzis/pyModeS",
+  "jvde-github/AIS-catcher",
+  "jvde-github/AIS-catcher-for-Android",
+  "kiwix/kiwix-tools",
+  "ledgersmb/LedgerSMB",
+  "marcuson/alloggiatiweb-helpers",
+  "mbolaric/esm-parser",
+  "mgoberfield/GIFTs",
+  "naelolaiz/acoustic-spaces",
+  "nfewizard-org/nfewizard-io",
+  "nick-knowles/NeTEx-XML",
+  "nvaccess/nvda",
+  "open-ndc/ndc-validator",
+  "openemr/openemr",
+  "openskynetwork/opensky-api",
+  "osm-search/Nominatim",
+  "pablo-s/passes",
+  "pvilas/hospedajes",
+  "ramonvanschaik/ssim",
+  "rigelito/Channel-manager",
+  "rikgale/VRSOperatorFlags",
+  "rok/ssim",
+  "rustledger/rustledger",
+  "ryersondmp/sa11y",
+  "schildbach/public-transport-enabler",
+  "sdr-enthusiasts/docker-acarshub",
+  "sdr-enthusiasts/docker-adsb-ultrafeeder",
+  "sivakumar-mahalingam/fastmrz",
+  "streetcomplete/StreetComplete",
+  "stufently/aviasales-mcp",
+  "subsurface/subsurface",
+  "swlines/CIFReader",
+  "szpajder/dumpvdl2",
+  "titancamp/travely",
+  "wiedehopf/readsb",
+  "wiedehopf/tar1090",
+  "yashish/NetSettlr",
+  "yuhui/landtransportsg"
+ ],
+ "citas": {
+  "Arg0s1080/mrz": [
+   "agents/top.md:323"
+  ],
+  "openskynetwork/opensky-api": [
+   "agents/top.md:328",
+   "repos/foundations.md:114",
+   "repos/foundations.md:2508",
+   "repos/foundations.md:4536",
+   "repos/foundations.md:5847",
+   "repos/trending.md:7196"
+  ],
+  "wiedehopf/readsb": [
+   "agents/top.md:329",
+   "repos/foundations.md:111",
+   "repos/foundations.md:5632",
+   "repos/trending.md:7193"
+  ],
+  "stufently/aviasales-mcp": [
+   "agents/top.md:621",
+   "agents/trending.md:5773"
+  ],
+  "ramonvanschaik/ssim": [
+   "agents/top.md:1815",
+   "repos/foundations.md:2263",
+   "repos/foundations.md:4534"
+  ],
+  "rok/ssim": [
+   "agents/top.md:1816",
+   "repos/foundations.md:2262",
+   "compose/patterns.md:3078"
+  ],
+  "davidupdesign/eu261-delay-checker": [
+   "agents/top.md:2116",
+   "repos/foundations.md:4172",
+   "verticals/solutions.md:1255",
+   "compose/patterns.md:6775"
+  ],
+  "AircraftNoiseModeling/aircraft-noise": [
+   "agents/top.md:2205",
+   "agents/trending.md:4702",
+   "repos/trending.md:5870"
+  ],
+  "naelolaiz/acoustic-spaces": [
+   "agents/top.md:2206",
+   "agents/trending.md:4704",
+   "repos/trending.md:5871"
+  ],
+  "Universite-Gustave-Eiffel/NoiseModelling": [
+   "agents/top.md:2240",
+   "repos/trending.md:5874"
+  ],
+  "FrankNorton32/gratbox-api": [
+   "agents/top.md:2956",
+   "agents/trending.md:4431"
+  ],
+  "Maar10Herr/japan-rail-water-atlas": [
+   "agents/top.md:3263",
+   "verticals/solutions.md:1896",
+   "intel/market.md:10883"
+  ],
+  "mbolaric/esm-parser": [
+   "agents/top.md:3920",
+   "repos/foundations.md:3955"
+  ],
+  "jinzo/esm-parser": [
+   "agents/top.md:3921"
+  ],
+  "eianlei/pydplan": [
+   "agents/top.md:4583",
+   "agents/trending.md:3170",
+   "repos/foundations.md:4497"
+  ],
+  "guillaumemichel/icao-nnumber_converter": [
+   "agents/top.md:4818"
+  ],
+  "Calyptra-Software/PappusTravelPlanner": [
+   "agents/top.md:5005"
+  ],
+  "pvilas/hospedajes": [
+   "agents/top.md:5110",
+   "repos/foundations.md:2199",
+   "repos/trending.md:6189",
+   "verticals/solutions.md:1011",
+   "compose/patterns.md:8700"
+  ],
+  "LeeFly-cn/TripStar-Java": [
+   "agents/top.md:5314"
+  ],
+  "junzis/pyModeS": [
+   "agents/top.md:5381",
+   "agents/top.md:7106",
+   "agents/trending.md:2153",
+   "repos/foundations.md:112",
+   "repos/foundations.md:5512",
+   "repos/foundations.md:5637",
+   "repos/foundations.md:5845",
+   "repos/trending.md:7194"
+  ],
+  "jvde-github/AIS-catcher": [
+   "agents/top.md:5753",
+   "repos/foundations.md:7092",
+   "verticals/solutions.md:3469"
+  ],
+  "jvde-github/AIS-catcher-for-Android": [
+   "agents/top.md:5756"
+  ],
+  "AK-Homberger/NMEA2000-AIS-Gateway": [
+   "agents/top.md:5761"
+  ],
+  "ebc81/Rtl_Ais_Android": [
+   "agents/top.md:5762"
+  ],
+  "EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer": [
+   "agents/top.md:5767"
+  ],
+  "Guille1996/analisis-registro-nacional-turismo-rnt": [
+   "agents/top.md:6412",
+   "repos/trending.md:1533"
+  ],
+  "mgoberfield/GIFTs": [
+   "agents/top.md:7063",
+   "repos/foundations.md:5686",
+   "repos/foundations.md:7167",
+   "repos/trending.md:841",
+   "repos/trending.md:901",
+   "repos/trending.md:951",
+   "repos/trending.md:2266",
+   "verticals/solutions.md:3304",
+   "intel/market.md:3410",
+   "intel/trends.md:13625",
+   "compose/patterns.md:9361"
+  ],
+  "1sdv/TripStar": [
+   "agents/top.md:7429"
+  ],
+  "bustimes/bustimes.org": [
+   "agents/top.md:7644"
+  ],
+  "open-ndc/ndc-validator": [
+   "agents/top.md:7645",
+   "repos/foundations.md:7789",
+   "repos/trending.md:357"
+  ],
+  "sivakumar-mahalingam/fastmrz": [
+   "agents/trending.md:6017"
+  ],
+  "osm-search/Nominatim": [
+   "repos/foundations.md:28",
+   "repos/foundations.md:5005",
+   "verticals/solutions.md:2896"
+  ],
+  "wiedehopf/tar1090": [
+   "repos/foundations.md:109",
+   "repos/trending.md:7191"
+  ],
+  "sdr-enthusiasts/docker-adsb-ultrafeeder": [
+   "repos/foundations.md:113",
+   "repos/trending.md:7195"
+  ],
+  "dirkhh/adsb-feeder-image": [
+   "repos/foundations.md:115",
+   "repos/trending.md:7197"
+  ],
+  "schildbach/public-transport-enabler": [
+   "repos/foundations.md:395",
+   "repos/trending.md:7089"
+  ],
+  "ryersondmp/sa11y": [
+   "repos/foundations.md:735",
+   "repos/trending.md:7035"
+  ],
+  "nvaccess/nvda": [
+   "repos/foundations.md:736"
+  ],
+  "TaskarCenterAtUW/AccessMap": [
+   "repos/foundations.md:746",
+   "repos/trending.md:7036"
+  ],
+  "AccessMap/accessmap": [
+   "repos/foundations.md:797"
+  ],
+  "szpajder/dumpvdl2": [
+   "repos/foundations.md:1060",
+   "repos/foundations.md:6071",
+   "repos/trending.md:1980"
+  ],
+  "nfewizard-org/nfewizard-io": [
+   "repos/foundations.md:1308",
+   "intel/market.md:14009"
+  ],
+  "arrobalytics/django-ledger": [
+   "repos/foundations.md:1668",
+   "repos/trending.md:6641"
+  ],
+  "ledgersmb/LedgerSMB": [
+   "repos/foundations.md:1669",
+   "repos/trending.md:6645",
+   "verticals/solutions.md:666"
+  ],
+  "beancount/beancount": [
+   "repos/foundations.md:1678",
+   "repos/trending.md:6637"
+  ],
+  "hledgerorg/hledger": [
+   "repos/foundations.md:1679",
+   "repos/trending.md:6639"
+  ],
+  "rustledger/rustledger": [
+   "repos/foundations.md:1680",
+   "repos/trending.md:6648"
+  ],
+  "AT-backbone/Cap-PHP-library": [
+   "repos/foundations.md:1768",
+   "repos/trending.md:6583"
+  ],
+  "yashish/NetSettlr": [
+   "repos/foundations.md:1893",
+   "repos/trending.md:6517"
+  ],
+  "OpenCPN/OpenCPN": [
+   "repos/foundations.md:2005",
+   "verticals/solutions.md:3468"
+  ],
+  "AdamLaurie/RFIDIOt": [
+   "repos/foundations.md:2783",
+   "repos/trending.md:5795"
+  ],
+  "decrazyo/fdxb": [
+   "repos/foundations.md:2784",
+   "repos/trending.md:5796",
+   "compose/patterns.md:3883"
+  ],
+  "Minorplanets76/Open-Tag-Reader": [
+   "repos/foundations.md:2786",
+   "repos/trending.md:5798"
+  ],
+  "aruneshmathur/dark-patterns": [
+   "repos/foundations.md:2944",
+   "repos/trending.md:5664"
+  ],
+  "frappe/erpnext": [
+   "repos/foundations.md:3197",
+   "repos/trending.md:6063",
+   "verticals/solutions.md:754",
+   "verticals/solutions.md:1175",
+   "verticals/solutions.md:2672"
+  ],
+  "frappe/hrms": [
+   "repos/foundations.md:3198",
+   "verticals/solutions.md:755"
+  ],
+  "Dolibarr/dolibarr": [
+   "repos/foundations.md:3199",
+   "verticals/solutions.md:3181",
+   "verticals/solutions.md:3217"
+  ],
+  "ad-freiburg/pfaedle": [
+   "repos/foundations.md:3471"
+  ],
+  "grote/osm2gtfs": [
+   "repos/foundations.md:3473"
+  ],
+  "openemr/openemr": [
+   "repos/foundations.md:3604",
+   "verticals/solutions.md:2010",
+   "verticals/solutions.md:2028"
+  ],
+  "Ohnitiel/Validador-TISS": [
+   "repos/foundations.md:3896"
+  ],
+  "subsurface/subsurface": [
+   "repos/foundations.md:4490",
+   "verticals/solutions.md:2612"
+  ],
+  "jlmcgraw/processFaaData": [
+   "repos/foundations.md:4920",
+   "repos/trending.md:3024"
+  ],
+  "alus-it/AirspaceConverter": [
+   "repos/foundations.md:4922",
+   "repos/trending.md:3016"
+  ],
+  "kiwix/kiwix-tools": [
+   "repos/foundations.md:4951"
+  ],
+  "Project-OSRM/osrm-backend": [
+   "repos/foundations.md:5003"
+  ],
+  "streetcomplete/StreetComplete": [
+   "repos/foundations.md:5009"
+  ],
+  "albar965/littlenavmap": [
+   "repos/foundations.md:5223",
+   "verticals/solutions.md:3020"
+  ],
+  "albar965/navdatareader": [
+   "repos/foundations.md:5224"
+  ],
+  "hiskoh/GBFS-NOW": [
+   "repos/foundations.md:5273",
+   "repos/trending.md:2662"
+  ],
+  "flightaware/dump1090": [
+   "repos/foundations.md:5631"
+  ],
+  "Mictronics/readsb-protobuf": [
+   "repos/foundations.md:5635"
+  ],
+  "hsdn/metar-taf": [
+   "repos/foundations.md:5675",
+   "intel/trends.md:13624"
+  ],
+  "gbvalor/bufr2synop": [
+   "repos/foundations.md:5707"
+  ],
+  "CroatiaControlLtd/asterix": [
+   "repos/foundations.md:5896"
+  ],
+  "OpenATSGmbH/jASTERIX": [
+   "repos/foundations.md:5897"
+  ],
+  "DGAC/asterix-tool": [
+   "repos/foundations.md:5905"
+  ],
+  "f00b4r0/acarsdec": [
+   "repos/foundations.md:6070",
+   "repos/trending.md:1975"
+  ],
+  "sdr-enthusiasts/docker-acarshub": [
+   "repos/foundations.md:6074",
+   "repos/trending.md:1976"
+  ],
+  "cropinghigh/sdrpp-tetra-demodulator": [
+   "repos/foundations.md:6075",
+   "repos/trending.md:1970"
+  ],
+  "TransmodelEcosystem/NeTEx": [
+   "repos/foundations.md:6686",
+   "repos/foundations.md:6732",
+   "repos/trending.md:1385",
+   "intel/market.md:8590"
+  ],
+  "nick-knowles/NeTEx-XML": [
+   "repos/foundations.md:6746",
+   "repos/trending.md:1398",
+   "intel/market.md:8591"
+  ],
+  "ellisp/Tcomp-r-package": [
+   "repos/foundations.md:7553"
+  ],
+  "itsleeds/UK2GTFS": [
+   "repos/foundations.md:7779",
+   "repos/trending.md:337"
+  ],
+  "damadov/iata-ndc-java-api": [
+   "repos/foundations.md:7800",
+   "repos/trending.md:361"
+  ],
+  "daydos/us-visa-appointment": [
+   "repos/foundations.md:8033"
+  ],
+  "TLeconte/acarsserv": [
+   "repos/trending.md:1982"
+  ],
+  "cg8-5712/EAIP_Manager": [
+   "repos/trending.md:3023"
+  ],
+  "swlines/CIFReader": [
+   "repos/trending.md:3077"
+  ],
+  "rikgale/VRSOperatorFlags": [
+   "repos/trending.md:3127"
+  ],
+  "SergioArc69/invio_schedine-alloggiatiweb": [
+   "repos/trending.md:6190"
+  ],
+  "marcuson/alloggiatiweb-helpers": [
+   "repos/trending.md:6192"
+  ],
+  "bettse/passy": [
+   "repos/trending.md:6369"
+  ],
+  "frankmorgner/openpace": [
+   "repos/trending.md:6372",
+   "verticals/solutions.md:979"
+  ],
+  "hddotdev/passport-emu": [
+   "verticals/solutions.md:978",
+   "compose/patterns.md:2675"
+  ],
+  "globcomqatar/hospitality_pms": [
+   "verticals/solutions.md:1218"
+  ],
+  "akaniklaus/channelmanager": [
+   "verticals/solutions.md:2573"
+  ],
+  "titancamp/travely": [
+   "verticals/solutions.md:2863"
+  ],
+  "flightgear/flightgear": [
+   "verticals/solutions.md:3019"
+  ],
+  "BeWelcome/rox": [
+   "verticals/solutions.md:3266"
+  ],
+  "rigelito/Channel-manager": [
+   "verticals/solutions.md:4573"
+  ],
+  "SeineEloquenz/fosswallet": [
+   "verticals/solutions.md:4786"
+  ],
+  "pablo-s/passes": [
+   "verticals/solutions.md:4787"
+  ],
+  "yuhui/landtransportsg": [
+   "intel/market.md:12321"
+  ]
+ }
+}

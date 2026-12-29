@@ -1,0 +1,309 @@
+{
+ "controles_140": {
+  "CONTROL_NEGATIVO": {
+   "exigencia": "un slug FABRICADO (zzz-no-existe-999/zzz-no-existe-999) devuelve 0 en las 25 agujas",
+   "medido": 0,
+   "resultado": "PASA"
+  },
+  "CONTROL_POSITIVO": {
+   "exigencia": "`li0ard/vds` DEBE aparecer entre las fichas de `emrtd`",
+   "medido": true,
+   "resultado": "PASA"
+  }
+ },
+ "corpus_slugs": 1910,
+ "agujas": 25,
+ "114-P2a": {
+  "cota": "recall agregado <= 20 %",
+  "numerador": 42,
+  "denominador": 91,
+  "recall_agregado_pct": 46.2,
+  "agujas_medibles": 15,
+  "agujas_sin_estrato": 10,
+  "veredicto": "REFUTADA",
+  "tasa_base": "0 de 25 (0,0 %) en las 4 agujas de la 113"
+ },
+ "114-P2b": {
+  "cota": "al menos UNA aguja con recall > 50 %",
+  "agujas_que_lo_superan": [
+   "bcbp",
+   "emrtd",
+   "mrz",
+   "pix",
+   "pkpass",
+   "visa"
+  ],
+  "veredicto": "ACIERTO"
+ },
+ "por_aguja": [
+  {
+   "aguja": "availability",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 0,
+   "recuperados": 0,
+   "recall": null,
+   "medible": false,
+   "ejemplos_no_recuperados": []
+  },
+  {
+   "aguja": "bcbp",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 11,
+   "recuperados": 8,
+   "recall": 0.7273,
+   "medible": true,
+   "ejemplos_no_recuperados": [
+    "martinmroz/iata_bcbp_ffi",
+    "sfomuseum/go-bcbp",
+    "sfomuseum/go-bcbp-wasm"
+   ]
+  },
+  {
+   "aguja": "bsp",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 0,
+   "recuperados": 0,
+   "recall": null,
+   "medible": false,
+   "ejemplos_no_recuperados": []
+  },
+  {
+   "aguja": "credential",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 1,
+   "recuperados": 0,
+   "recall": 0.0,
+   "medible": true,
+   "ejemplos_no_recuperados": [
+    "aatudoz/digital-travel-credential-pki-simulation"
+   ]
+  },
+  {
+   "aguja": "crs",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 1,
+   "recuperados": 0,
+   "recall": 0.0,
+   "medible": true,
+   "ejemplos_no_recuperados": [
+    "qf-crs/catenary-lab"
+   ]
+  },
+  {
+   "aguja": "dtc",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 0,
+   "recuperados": 0,
+   "recall": null,
+   "medible": false,
+   "ejemplos_no_recuperados": []
+  },
+  {
+   "aguja": "emrtd",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 6,
+   "recuperados": 5,
+   "recall": 0.8333,
+   "medible": true,
+   "ejemplos_no_recuperados": [
+    "ciarancarolan/emrtd-pkd"
+   ]
+  },
+  {
+   "aguja": "gds",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 0,
+   "recuperados": 0,
+   "recall": null,
+   "medible": false,
+   "ejemplos_no_recuperados": []
+  },
+  {
+   "aguja": "h3",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 0,
+   "recuperados": 0,
+   "recall": null,
+   "medible": false,
+   "ejemplos_no_recuperados": []
+  },
+  {
+   "aguja": "inventory distribution",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 0,
+   "recuperados": 0,
+   "recall": null,
+   "medible": false,
+   "ejemplos_no_recuperados": []
+  },
+  {
+   "aguja": "ledger",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 12,
+   "recuperados": 4,
+   "recall": 0.3333,
+   "medible": true,
+   "ejemplos_no_recuperados": [
+    "arya-ray-0/stayledger",
+    "devaccuracy/ledgerforge",
+    "dylanmerigaud/ledgerloop",
+    "howeyc/ledger"
+   ]
+  },
+  {
+   "aguja": "mrz",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 13,
+   "recuperados": 13,
+   "recall": 1.0,
+   "medible": true,
+   "ejemplos_no_recuperados": []
+  },
+  {
+   "aguja": "ota",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 4,
+   "recuperados": 0,
+   "recall": 0.0,
+   "medible": true,
+   "ejemplos_no_recuperados": [
+    "andya901/generic-ota-hotel-api-service",
+    "davispeixoto/php-ota",
+    "opentravel/ota-publication-site",
+    "shokki-technologies/protobuf-ota"
+   ]
+  },
+  {
+   "aguja": "otp",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 1,
+   "recuperados": 0,
+   "recall": 0.0,
+   "medible": true,
+   "ejemplos_no_recuperados": [
+    "opentripplanner/otp-react-redux"
+   ]
+  },
+  {
+   "aguja": "pci",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 0,
+   "recuperados": 0,
+   "recall": null,
+   "medible": false,
+   "ejemplos_no_recuperados": []
+  },
+  {
+   "aguja": "pix",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 1,
+   "recuperados": 1,
+   "recall": 1.0,
+   "medible": true,
+   "ejemplos_no_recuperados": []
+  },
+  {
+   "aguja": "pkpass",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 2,
+   "recuperados": 2,
+   "recall": 1.0,
+   "medible": true,
+   "ejemplos_no_recuperados": []
+  },
+  {
+   "aguja": "pms",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 6,
+   "recuperados": 2,
+   "recall": 0.3333,
+   "medible": true,
+   "ejemplos_no_recuperados": [
+    "forrestnight17/omnihost-pms",
+    "globcomqatar/hospitality_pms",
+    "peeraseepat-cell/open-hotel-pms",
+    "sensepraxis/fangmanle-ai-native-pms"
+   ]
+  },
+  {
+   "aguja": "refund",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 4,
+   "recuperados": 0,
+   "recall": 0.0,
+   "medible": true,
+   "ejemplos_no_recuperados": [
+    "akiba-labs/japan-tax-free-refund",
+    "andreasgassmann/vat-refund-calculator",
+    "azadtech26/vat-refund",
+    "leroysrc/vatrefundsystem"
+   ]
+  },
+  {
+   "aguja": "rms",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 0,
+   "recuperados": 0,
+   "recall": null,
+   "medible": false,
+   "ejemplos_no_recuperados": []
+  },
+  {
+   "aguja": "sca",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 0,
+   "recuperados": 0,
+   "recall": null,
+   "medible": false,
+   "ejemplos_no_recuperados": []
+  },
+  {
+   "aguja": "spatial",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 0,
+   "recuperados": 0,
+   "recall": null,
+   "medible": false,
+   "ejemplos_no_recuperados": []
+  },
+  {
+   "aguja": "tile",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 3,
+   "recuperados": 0,
+   "recall": 0.0,
+   "medible": true,
+   "ejemplos_no_recuperados": [
+    "beetlebugorg/tile57",
+    "stiles/hangarbay",
+    "tilemill-project/tilemill"
+   ]
+  },
+  {
+   "aguja": "visa",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 9,
+   "recuperados": 7,
+   "recall": 0.7778,
+   "medible": true,
+   "ejemplos_no_recuperados": [
+    "visa/trusted-agent-protocol",
+    "yuwangzhi/canada-conference-visa-skill"
+   ]
+  },
+  {
+   "aguja": "wallet",
+   "fichas_devueltas": 30,
+   "estrato_en_el_corpus": 17,
+   "recuperados": 0,
+   "recall": 0.0,
+   "medible": true,
+   "ejemplos_no_recuperados": [
+    "a-sit-plus/wallet-relying-party",
+    "edutap-eu/edutap.wallet_apple",
+    "eu-digital-identity-wallet/av-app-android-wallet-ui",
+    "eu-digital-identity-wallet/eudi-app-android-wallet-ui"
+   ]
+  }
+ ]
+}

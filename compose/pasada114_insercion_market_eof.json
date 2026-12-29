@@ -1,0 +1,37 @@
+{
+ "medido_tras_append_con_marcador": [
+  562,
+  4390,
+  9136,
+  13382,
+  18076
+ ],
+ "re_medido_tras_sustituir": [
+  562,
+  4390,
+  9136,
+  13382,
+  18076
+ ],
+ "coinciden": true,
+ "lineas_antes_de_sustituir": 24845,
+ "lineas_despues": 24845,
+ "puntero_115": [
+  562,
+  4390,
+  9136,
+  13382,
+  18076
+ ],
+ "puntero_que_la_113_publico_para_la_114": [
+  562,
+  4361,
+  9077,
+  13297,
+  17959
+ ],
+ "desfase_del_puntero_heredado": 0,
+ "racha_honesta_de_desfase_cero": 14,
+ "arreglo_112-M1": "marcador de una linea -> append -> medir -> sustituir con IGUAL recuento -> volver a medir; el instrumento aborta si no coinciden",
+ "medido_como": "re.match sobre el fichero RELEIDO (103-D10), nunca sumando lineas"
+}

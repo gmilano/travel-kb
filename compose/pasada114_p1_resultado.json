@@ -1,0 +1,206 @@
+{
+ "n_agujas": 10,
+ "captan": [
+  "HAFAS",
+  "VDV"
+ ],
+ "aciertos": {
+  "total_count<=100": 5,
+  "largo>=5": 5,
+  "clase_mayoritaria": 8
+ },
+ "veredictos": {
+  "114-P1a": {
+   "cota": "total_count<=100 acierta >= 8 de 10",
+   "medido": "5 de 10",
+   "veredicto": "REFUTADA",
+   "nota": "SELLADA COMO NO PUNTUABLE (margen +0,2 sobre la clase mayoritaria). Se publica, no se cobra."
+  },
+  "114-P1b": {
+   "cota": "total_count<=100 acierta ESTRICTAMENTE MAS que largo>=5",
+   "medido": "5 contra 5",
+   "veredicto": "REFUTADA",
+   "falsador": "largo>=5 acierta igual o mas -> FIRA"
+  },
+  "114-P1c": {
+   "cota": "total_count<=100 acierta ESTRICTAMENTE MAS que la clase mayoritaria",
+   "medido": "5 contra 8",
+   "veredicto": "REFUTADA",
+   "direccion": "la clase mayoritaria GANA por 3"
+  }
+ },
+ "comparacion_dentro_fuera_de_muestra": {
+  "EN MUESTRA (las 12 de la 113)": {
+   "total_count<=100": 11,
+   "largo>=5": 9,
+   "clase_mayoritaria": 10,
+   "n": 12,
+   "margen_umbral_sobre_mayoritaria": 1
+  },
+  "FUERA DE MUESTRA (las 10 de la 114)": {
+   "total_count<=100": 5,
+   "largo>=5": 5,
+   "clase_mayoritaria": 8,
+   "n": 10,
+   "margen_umbral_sobre_mayoritaria": -3
+  }
+ },
+ "OBLIGACION_141_discrepancias": {
+  "tc_vs_largo": [
+   "ONE Record",
+   "DATEX",
+   "HAFAS",
+   "HTNG"
+  ],
+  "tc_vs_mayoritaria": [
+   "IFOPT",
+   "ATPCO",
+   "HTNG"
+  ],
+  "nota": "114-P1b sale EMPATE 5-5 en el total; sin esta lista el empate se leeria como acuerdo, y los dos clasificadores en realidad discrepan en 4 de 10 agujas (113-D1)."
+ },
+ "mecanismo": {
+  "agujas_que_CAPTAN_y_su_total_count": {
+   "HAFAS": 232,
+   "VDV": 1012
+  },
+  "agujas_que_el_umbral_ELIGIO_y_su_precision": {
+   "IFOPT": 0.08,
+   "ATPCO": 0.1,
+   "HTNG": 0.1333
+  },
+  "lectura": "las DOS que captan tienen total_count MUY POR ENCIMA del umbral (232 y 1012) y las TRES que el umbral eligio son homonimia pura (IFOPT=solver no lineal, ATPCO=ATP Cookie/construccion, HTNG=apellidos vietnamitas). Un total_count bajo dice que el TOKEN ES RARO, no que sea de viaje."
+ },
+ "por_aguja": [
+  {
+   "aguja": "ONE Record",
+   "total_count": 549,
+   "largo": 10,
+   "precision": 0.0,
+   "CAPTA_REAL": false,
+   "tc<=100": false,
+   "ok_tc": true,
+   "largo>=5": true,
+   "ok_lg": false,
+   "mayoritaria": false,
+   "ok_my": true
+  },
+  {
+   "aguja": "DATEX",
+   "total_count": 292,
+   "largo": 5,
+   "precision": 0.4667,
+   "CAPTA_REAL": false,
+   "tc<=100": false,
+   "ok_tc": true,
+   "largo>=5": true,
+   "ok_lg": false,
+   "mayoritaria": false,
+   "ok_my": true
+  },
+  {
+   "aguja": "IFOPT",
+   "total_count": 25,
+   "largo": 5,
+   "precision": 0.08,
+   "CAPTA_REAL": false,
+   "tc<=100": true,
+   "ok_tc": false,
+   "largo>=5": true,
+   "ok_lg": false,
+   "mayoritaria": false,
+   "ok_my": true
+  },
+  {
+   "aguja": "HAFAS",
+   "total_count": 232,
+   "largo": 5,
+   "precision": 1.0,
+   "CAPTA_REAL": true,
+   "tc<=100": false,
+   "ok_tc": false,
+   "largo>=5": true,
+   "ok_lg": true,
+   "mayoritaria": false,
+   "ok_my": false
+  },
+  {
+   "aguja": "ATPCO",
+   "total_count": 30,
+   "largo": 5,
+   "precision": 0.1,
+   "CAPTA_REAL": false,
+   "tc<=100": true,
+   "ok_tc": false,
+   "largo>=5": true,
+   "ok_lg": false,
+   "mayoritaria": false,
+   "ok_my": true
+  },
+  {
+   "aguja": "AIDX",
+   "total_count": 178,
+   "largo": 4,
+   "precision": 0.0333,
+   "CAPTA_REAL": false,
+   "tc<=100": false,
+   "ok_tc": true,
+   "largo>=5": false,
+   "ok_lg": true,
+   "mayoritaria": false,
+   "ok_my": true
+  },
+  {
+   "aguja": "TOMP",
+   "total_count": 1644,
+   "largo": 4,
+   "precision": 0.0333,
+   "CAPTA_REAL": false,
+   "tc<=100": false,
+   "ok_tc": true,
+   "largo>=5": false,
+   "ok_lg": true,
+   "mayoritaria": false,
+   "ok_my": true
+  },
+  {
+   "aguja": "HTNG",
+   "total_count": 64,
+   "largo": 4,
+   "precision": 0.1333,
+   "CAPTA_REAL": false,
+   "tc<=100": true,
+   "ok_tc": false,
+   "largo>=5": false,
+   "ok_lg": true,
+   "mayoritaria": false,
+   "ok_my": true
+  },
+  {
+   "aguja": "MDS",
+   "total_count": 23074,
+   "largo": 3,
+   "precision": 0.0667,
+   "CAPTA_REAL": false,
+   "tc<=100": false,
+   "ok_tc": true,
+   "largo>=5": false,
+   "ok_lg": true,
+   "mayoritaria": false,
+   "ok_my": true
+  },
+  {
+   "aguja": "VDV",
+   "total_count": 1012,
+   "largo": 3,
+   "precision": 0.6,
+   "CAPTA_REAL": true,
+   "tc<=100": false,
+   "ok_tc": false,
+   "largo>=5": false,
+   "ok_lg": false,
+   "mayoritaria": false,
+   "ok_my": false
+  }
+ ]
+}

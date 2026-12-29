@@ -1,0 +1,26 @@
+{
+ "fronteras_antes": {
+  "North America": 562,
+  "EMEA": 4361,
+  "APAC": 9077,
+  "LATAM": 13297,
+  "Posicionamiento Globant": 17959
+ },
+ "fronteras_despues": {
+  "North America": 562,
+  "EMEA": 4390,
+  "APAC": 9136,
+  "LATAM": 13382,
+  "Posicionamiento Globant": 18076
+ },
+ "lineas_antes": 24615,
+ "lineas_despues": 24732,
+ "regiones": [
+  "North America",
+  "EMEA",
+  "APAC",
+  "LATAM"
+ ],
+ "hay_seccion_Global": false,
+ "medido_como": "re.match sobre el fichero RELEIDO (103-D10), nunca sumando lineas"
+}

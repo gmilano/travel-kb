@@ -4827,3 +4827,35 @@ ni una plataforma: `SSIM` devuelve **métricas de calidad de imagen**, `VDS` dev
 VPS/VDS**, `SSM` devuelve **Spring+SpringMVC+MyBatis** y `CIN` devuelve **cine y Cinnamon**.
 ⇒ `Patrón 185`, y confirma `Patrón 180` por la otra punta: **el nombre del objeto capta sólo
 cuando el objeto no comparte nombre con otra industria.**
+
+## Pasada 114 (2026-12-29) — la plataforma de este estrato no es una plataforma: es un servidor REST de siete líneas
+
+Esta capa busca **sistemas que ya operan** y que admitan una capa agentic encima. El estrato
+HAFAS/VDV de esta pasada **no aporta ninguna plataforma vertical nueva** — y eso es el dato, no un
+hueco, porque explica cómo se entra a un operador de transporte público europeo.
+
+**Lo que sí aporta, y es mejor que una plataforma para este caso:**
+
+| Pieza | Repo | Licencia (LEÍDA) | Stars | Qué es, y por qué sustituye a una plataforma |
+|---|---|---|---|---|
+| **hafas-rest-api** | [public-transport/hafas-rest-api](https://github.com/public-transport/hafas-rest-api) | **ISC** | 26 | Expone cualquier cliente HAFAS como **API HTTP REST**. El operador no da una plataforma: da una API HAFAS. Esto la convierte en un servicio tipado en una tarde, y de ahí a un servidor MCP hay un paso. |
+| **TOMP-API** | [TOMP-WG/TOMP-API](https://github.com/TOMP-WG/TOMP-API) | **Apache-2.0** | 113 | El contrato **Transport Operator ↔ MaaS Provider**: planificación, reserva, viaje, pago y soporte entre un operador y un agregador. **Es el equivalente funcional del "channel manager" del hotel, para movilidad.** |
+| **OneBusAway** | [OneBusAway/onebusaway-vdv-modules](https://github.com/OneBusAway/onebusaway-vdv-modules) | **Apache-2.0** | 15 | Módulos VDV del único sistema de información al pasajero open source con despliegues reales (Nueva York, Washington, Puget Sound). **La plataforma existe; esto es su puerta alemana.** |
+
+🔑 **La lectura, y contradice la receta por defecto de esta KB.** Para hotel y agencia la respuesta
+es *«se parte de QloApps u Odoo»* — un sistema entero que ya opera. **Para transporte público
+europeo no hay QloApps y no hace falta: el operador ya expone una API normalizada (HAFAS, VDV
+453/454, TOMP) y lo que falta es la capa tipada encima.** 📌 **Un encargo de movilidad no empieza
+eligiendo plataforma; empieza preguntando qué interfaz expone el operador.**
+
+🔴 **Y la trampa de búsqueda de esta capa, medida y no supuesta:** de las diez agujas sondeadas,
+**ocho no devuelven ni una plataforma ni una pieza de infraestructura de viaje.** `IFOPT` devuelve
+**solvers de programación no lineal** (`ethz-adrl/ifopt`, 872★, BSD-3), `ATPCO` devuelve **ATP
+Cookie, ATP Comic y ATPConstructions**, `HTNG` devuelve **apellidos vietnamitas**, `MDS` devuelve
+**preprocesadores de Markdown y reducción de dimensionalidad**, `TOMP` devuelve el **algoritmo
+Pan-Tompkins de detección de QRS** (electrocardiograma) y `AIDX` devuelve **«AI-DX», transformación
+digital con AI en japonés y coreano**. ⇒ `Patrón 190`, y confirma `Patrón 177` y `Patrón 185`: **la
+sigla de cuatro letras pertenece a otra industria salvo que el vertical la haya ganado.**
+📌 **`HTNG` es el caso más caro de los ocho: es una sigla REAL del vertical hotelero —Hospitality
+Technology Next Generation— y aun así su aguja devuelve 4 positivos en 30 fichas.** Ser auténtico
+del dominio no basta; hay que ser mayoritario en el índice.

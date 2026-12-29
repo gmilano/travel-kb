@@ -1,0 +1,1589 @@
+{
+ "hallazgos": {
+  "osoc16/datex2-linker": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "Apache-2.0",
+    "via": "titulo",
+    "bytes": 11358
+   }
+  ],
+  "osoc16/datex2-linker-api": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "Apache-2.0",
+    "via": "titulo",
+    "bytes": 11358
+   }
+  ],
+  "Artens/datex2xml": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "DESCONOCIDA",
+    "via": "-",
+    "bytes": 2096
+   }
+  ],
+  "MikiDi/MIV2DATEXII": [
+   {
+    "ruta": "master/LICENSE.txt",
+    "familia": "MIT",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 1063
+   }
+  ],
+  "TrainyApp/germany-stations": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "MIT",
+    "via": "titulo",
+    "bytes": 1076
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "MIT",
+    "via": "titulo",
+    "bytes": 1076
+   }
+  ],
+  "vas3k/home-assistant-berlin-transport": [
+   {
+    "ruta": "main/LICENSE.md",
+    "familia": "MIT",
+    "via": "titulo",
+    "bytes": 1071
+   },
+   {
+    "ruta": "master/LICENSE.md",
+    "familia": "MIT",
+    "via": "titulo",
+    "bytes": 1071
+   }
+  ],
+  "matsim-org/pt2matsim": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 18046
+   }
+  ],
+  "FahrplanDatenGarten/pyhafas": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "MIT",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 1102
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "MIT",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 1102
+   }
+  ],
+  "deg0nz/MMM-PublicTransportBerlin": [
+   {
+    "ruta": "main/LICENSE.md",
+    "familia": "MIT",
+    "via": "titulo",
+    "bytes": 1083
+   },
+   {
+    "ruta": "master/LICENSE.md",
+    "familia": "MIT",
+    "via": "titulo",
+    "bytes": 1083
+   }
+  ],
+  "raywo/MMM-PublicTransportHafas": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "MIT",
+    "via": "titulo",
+    "bytes": 1074
+   }
+  ],
+  "public-transport/vbb-hafas": [
+   {
+    "ruta": "master/license.md",
+    "familia": "ISC",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 727
+   }
+  ],
+  "public-transport/hafas-rest-api": [
+   {
+    "ruta": "master/license.md",
+    "familia": "ISC",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 727
+   }
+  ],
+  "derhuerst/oebb-hafas": [
+   {
+    "ruta": "master/license",
+    "familia": "ISC",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 730
+   }
+  ],
+  "derf/Travel-Status-DE-HAFAS": [
+   {
+    "ruta": "main/COPYING",
+    "familia": "DESCONOCIDA",
+    "via": "-",
+    "bytes": 155
+   },
+   {
+    "ruta": "master/COPYING",
+    "familia": "DESCONOCIDA",
+    "via": "-",
+    "bytes": 155
+   }
+  ],
+  "FahrplanDatenGarten/FahrplanDatenGarten": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "MIT",
+    "via": "titulo",
+    "bytes": 1069
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "MIT",
+    "via": "titulo",
+    "bytes": 1069
+   }
+  ],
+  "silviokennecke/ha-public-transport-connection-card": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "ArduinoHannover/DBAPI": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "derhuerst/hafas-gtfs-rt-feed": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "DESCONOCIDA",
+    "via": "-",
+    "bytes": 385
+   },
+   {
+    "ruta": "master/LICENSE-APACHE",
+    "familia": "Apache-2.0",
+    "via": "titulo",
+    "bytes": 10777
+   }
+  ],
+  "derhuerst/db-hafas-stations": [
+   {
+    "ruta": "master/license.md",
+    "familia": "ISC",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 727
+   }
+  ],
+  "public-transport/bvg-hafas": [
+   {
+    "ruta": "master/license.md",
+    "familia": "ISC",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 727
+   }
+  ],
+  "gaudes/ioBroker.fahrplan": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "MIT",
+    "via": "titulo",
+    "bytes": 1086
+   }
+  ],
+  "public-transport/cached-hafas-client": [
+   {
+    "ruta": "main/license.md",
+    "familia": "ISC",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 727
+   },
+   {
+    "ruta": "master/license.md",
+    "familia": "ISC",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 727
+   }
+  ],
+  "crwntec/db-live-monitor": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "MIT",
+    "via": "titulo",
+    "bytes": 1064
+   }
+  ],
+  "public-transport/nahsh-hafas": [
+   {
+    "ruta": "main/license",
+    "familia": "ISC",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 730
+   },
+   {
+    "ruta": "master/license",
+    "familia": "ISC",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 730
+   }
+  ],
+  "daedrics/atpco-api-sdk": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "Apache-2.0",
+    "via": "titulo",
+    "bytes": 11357
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "Apache-2.0",
+    "via": "titulo",
+    "bytes": 11357
+   }
+  ],
+  "Zubia12/aidx-xml-to-json-converter": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "MIT",
+    "via": "titulo",
+    "bytes": 1082
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "MIT",
+    "via": "titulo",
+    "bytes": 1082
+   }
+  ],
+  "TOMP-WG/TOMP-API": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "Apache-2.0",
+    "via": "titulo",
+    "bytes": 11357
+   }
+  ],
+  "justingarrick/htng-property-2009b-guestselfservice": [
+   {
+    "ruta": "master/LICENSE.txt",
+    "familia": "Apache-2.0",
+    "via": "titulo",
+    "bytes": 10172
+   }
+  ],
+  "user4223/ticket-decoder": [
+   {
+    "ruta": "main/LICENSE.md",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE.md",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "OneBusAway/onebusaway-vdv-modules": [
+   {
+    "ruta": "master/LICENSE.txt",
+    "familia": "Apache-2.0",
+    "via": "titulo",
+    "bytes": 547
+   }
+  ],
+  "iUltimateLP/ArduinoIBIS": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "MIT",
+    "via": "titulo",
+    "bytes": 1073
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "MIT",
+    "via": "titulo",
+    "bytes": 1073
+   }
+  ],
+  "OpenDataVBB/vdv-453-client": [
+   {
+    "ruta": "main/license.md",
+    "familia": "ISC",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 727
+   },
+   {
+    "ruta": "master/license.md",
+    "familia": "ISC",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 727
+   }
+  ],
+  "OpenDataVBB/gtfs-rt-feed": [
+   {
+    "ruta": "main/license.md",
+    "familia": "ISC",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 727
+   },
+   {
+    "ruta": "master/license.md",
+    "familia": "ISC",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 727
+   }
+  ],
+  "geops/vdv2pg": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "MIT",
+    "via": "titulo",
+    "bytes": 1062
+   }
+  ],
+  "OPENER-next/osm2vdv462": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "MIT",
+    "via": "titulo",
+    "bytes": 1068
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "MIT",
+    "via": "titulo",
+    "bytes": 1068
+   }
+  ],
+  "derhuerst/vdv-451-reader": [
+   {
+    "ruta": "master/license.md",
+    "familia": "ISC",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 727
+   }
+  ],
+  "sebastianknopf/vdv736gtfsrt": [
+   {
+    "ruta": "main/LICENSE.md",
+    "familia": "Apache-2.0",
+    "via": "titulo",
+    "bytes": 11345
+   },
+   {
+    "ruta": "master/LICENSE.md",
+    "familia": "Apache-2.0",
+    "via": "titulo",
+    "bytes": 11345
+   }
+  ],
+  "marcplouhinec/opentravelmate": [
+   {
+    "ruta": "master/COPYING",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35147
+   },
+   {
+    "ruta": "master/COPYING.LESSER",
+    "familia": "LGPL-3.0",
+    "via": "titulo",
+    "bytes": 7651
+   }
+  ],
+  "public-transport/hafas-client": [
+   {
+    "ruta": "main/license.md",
+    "familia": "ISC",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 727
+   },
+   {
+    "ruta": "master/license.md",
+    "familia": "ISC",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 727
+   }
+  ],
+  "1sdv/TripStar": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 18092
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 18092
+   }
+  ],
+  "AK-Homberger/NMEA2000-AIS-Gateway": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "AT-backbone/Cap-PHP-library": [
+   {
+    "ruta": "master/COPYING",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35141
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 18047
+   }
+  ],
+  "AircraftNoiseModeling/aircraft-noise": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35148
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35148
+   }
+  ],
+  "Arg0s1080/mrz": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35147
+   }
+  ],
+  "BeWelcome/rox": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 18007
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 18007
+   }
+  ],
+  "Calyptra-Software/PappusTravelPlanner": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "CroatiaControlLtd/asterix": [
+   {
+    "ruta": "master/COPYING",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35147
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 18047
+   }
+  ],
+  "DGAC/asterix-tool": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35147
+   }
+  ],
+  "Dolibarr/dolibarr": [
+   {
+    "ruta": "master/COPYING",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35151
+   }
+  ],
+  "EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35188
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35188
+   }
+  ],
+  "FrankNorton32/gratbox-api": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "Guille1996/analisis-registro-nacional-turismo-rnt": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "LeeFly-cn/TripStar-Java": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 18092
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 18092
+   }
+  ],
+  "Maar10Herr/japan-rail-water-atlas": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "Minorplanets76/Open-Tag-Reader": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "Ohnitiel/Validador-TISS": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35129
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35129
+   }
+  ],
+  "OpenATSGmbH/jASTERIX": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "SeineEloquenz/fosswallet": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "SergioArc69/invio_schedine-alloggiatiweb": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "TLeconte/acarsserv": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 18092
+   }
+  ],
+  "TaskarCenterAtUW/AccessMap": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "DESCONOCIDA",
+    "via": "-",
+    "bytes": 698
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "DESCONOCIDA",
+    "via": "-",
+    "bytes": 698
+   }
+  ],
+  "TransmodelEcosystem/NeTEx": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35147
+   }
+  ],
+  "Universite-Gustave-Eiffel/NoiseModelling": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "ad-freiburg/pfaedle": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35147
+   }
+  ],
+  "akaniklaus/channelmanager": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 18047
+   }
+  ],
+  "alus-it/AirspaceConverter": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35141
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35141
+   }
+  ],
+  "arrobalytics/django-ledger": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35148
+   }
+  ],
+  "aruneshmathur/dark-patterns": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 94214
+   }
+  ],
+  "beancount/beancount": [
+   {
+    "ruta": "master/COPYING",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 18343
+   }
+  ],
+  "bettse/passy": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "bustimes/bustimes.org": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "MPL-2.0",
+    "via": "titulo",
+    "bytes": 16725
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "MPL-2.0",
+    "via": "titulo",
+    "bytes": 16725
+   }
+  ],
+  "cg8-5712/EAIP_Manager": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "cropinghigh/sdrpp-tetra-demodulator": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "davidupdesign/eu261-delay-checker": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 17984
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 17984
+   }
+  ],
+  "daydos/us-visa-appointment": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 18092
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 18092
+   }
+  ],
+  "decrazyo/fdxb": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "dirkhh/adsb-feeder-image": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "ebc81/Rtl_Ais_Android": [
+   {
+    "ruta": "master/COPYING",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 17987
+   }
+  ],
+  "eianlei/pydplan": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35147
+   }
+  ],
+  "ellisp/Tcomp-r-package": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35141
+   }
+  ],
+  "flightaware/dump1090": [
+   {
+    "ruta": "master/COPYING",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 17987
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "BSD",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 2019
+   }
+  ],
+  "flightgear/flightgear": [
+   {
+    "ruta": "master/COPYING",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 18000
+   }
+  ],
+  "frankmorgner/openpace": [
+   {
+    "ruta": "master/COPYING",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 36092
+   }
+  ],
+  "gbvalor/bufr2synop": [
+   {
+    "ruta": "master/COPYING",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 18009
+   }
+  ],
+  "grote/osm2gtfs": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35147
+   }
+  ],
+  "guillaumemichel/icao-nnumber_converter": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "hddotdev/passport-emu": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "hiskoh/GBFS-NOW": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "hledgerorg/hledger": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "hsdn/metar-taf": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "DESCONOCIDA",
+    "via": "-",
+    "bytes": 731
+   }
+  ],
+  "itsleeds/UK2GTFS": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35147
+   }
+  ],
+  "jinzo/esm-parser": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "jlmcgraw/processFaaData": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "junzis/pyModeS": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35140
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35140
+   }
+  ],
+  "jvde-github/AIS-catcher": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "jvde-github/AIS-catcher-for-Android": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "kiwix/kiwix-tools": [
+   {
+    "ruta": "main/COPYING",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35068
+   },
+   {
+    "ruta": "master/COPYING",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35068
+   }
+  ],
+  "ledgersmb/LedgerSMB": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 12339
+   }
+  ],
+  "marcuson/alloggiatiweb-helpers": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 34887
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 34887
+   }
+  ],
+  "mbolaric/esm-parser": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "mgoberfield/GIFTs": [
+   {
+    "ruta": "master/COPYING",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 32473
+   }
+  ],
+  "naelolaiz/acoustic-spaces": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "open-ndc/ndc-validator": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 18047
+   }
+  ],
+  "openemr/openemr": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35147
+   }
+  ],
+  "osm-search/Nominatim": [
+   {
+    "ruta": "master/COPYING",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 34509
+   }
+  ],
+  "pablo-s/passes": [
+   {
+    "ruta": "main/COPYING",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35148
+   },
+   {
+    "ruta": "master/COPYING",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35148
+   }
+  ],
+  "pvilas/hospedajes": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "ramonvanschaik/ssim": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35134
+   }
+  ],
+  "rigelito/Channel-manager": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "rikgale/VRSOperatorFlags": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35129
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35129
+   }
+  ],
+  "rok/ssim": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35134
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35134
+   }
+  ],
+  "rustledger/rustledger": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "schildbach/public-transport-enabler": [
+   {
+    "ruta": "master/COPYING",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 32473
+   }
+  ],
+  "sdr-enthusiasts/docker-acarshub": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35129
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35129
+   }
+  ],
+  "sdr-enthusiasts/docker-adsb-ultrafeeder": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "sivakumar-mahalingam/fastmrz": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "Apache-2.0",
+    "via": "titulo",
+    "bytes": 11356
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "Apache-2.0",
+    "via": "titulo",
+    "bytes": 11356
+   }
+  ],
+  "streetcomplete/StreetComplete": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35147
+   }
+  ],
+  "stufently/aviasales-mcp": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "subsurface/subsurface": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-2.0",
+    "via": "titulo",
+    "bytes": 18092
+   }
+  ],
+  "szpajder/dumpvdl2": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35147
+   }
+  ],
+  "titancamp/travely": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ],
+  "wiedehopf/readsb": [
+   {
+    "ruta": "master/COPYING",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "BSD",
+    "via": "cuerpo (DECLARADO: el titulo no la nombraba)",
+    "bytes": 2155
+   }
+  ],
+  "wiedehopf/tar1090": [
+   {
+    "ruta": "master/LICENSE",
+    "familia": "DESCONOCIDA",
+    "via": "-",
+    "bytes": 18339
+   }
+  ],
+  "yashish/NetSettlr": [
+   {
+    "ruta": "main/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   },
+   {
+    "ruta": "master/LICENSE",
+    "familia": "GPL-3.0",
+    "via": "titulo",
+    "bytes": 35149
+   }
+  ]
+ },
+ "nombres_base": [
+  "LICENSE",
+  "LICENSE.md",
+  "LICENSE.txt",
+  "LICENCE",
+  "LICENCE.md",
+  "LICENCE.txt",
+  "COPYING",
+  "COPYING.txt",
+  "COPYRIGHT",
+  "license",
+  "license.md",
+  "license.txt",
+  "licence",
+  "LICENSE-MIT",
+  "LICENSE-APACHE",
+  "LICENSE.rst",
+  "MIT-LICENSE",
+  "MIT-LICENSE.txt",
+  "UNLICENSE",
+  "NOTICE",
+  "docs/LICENSE",
+  "LICENSE_1_0.txt"
+ ],
+ "nombres_lgpl": [
+  "COPYING.LESSER",
+  "COPYING.LIB",
+  "LICENSE.LESSER",
+  "LICENSE.LGPL",
+  "COPYING.LGPL"
+ ],
+ "nuevos": [
+  "MobilithekDE/AFIR-DATEX-II-Recharging-Profil",
+  "osoc16/datex2-linker",
+  "osoc16/datex2-linker-api",
+  "osoc16/mobylink",
+  "Artens/datex2xml",
+  "datex2-tools/datex2-publications-issues",
+  "MikiDi/MIV2DATEXII",
+  "esri-es/datex2-geojson-converter",
+  "TrainyApp/germany-stations",
+  "Jugendhackt/APTR-Elescore-IFOPTifier",
+  "vas3k/home-assistant-berlin-transport",
+  "matsim-org/pt2matsim",
+  "FahrplanDatenGarten/pyhafas",
+  "OpenTransitHub/Trainboard-App",
+  "deg0nz/MMM-PublicTransportBerlin",
+  "mphasize/vbb-hafas-docs",
+  "raywo/MMM-PublicTransportHafas",
+  "public-transport/vbb-hafas",
+  "hemulens/Public-Transport-Monitor-Berlin",
+  "akloeckner/hacs-hafas",
+  "public-transport/hafas-rest-api",
+  "derhuerst/oebb-hafas",
+  "derf/Travel-Status-DE-HAFAS",
+  "FahrplanDatenGarten/FahrplanDatenGarten",
+  "silviokennecke/ha-public-transport-connection-card",
+  "ArduinoHannover/DBAPI",
+  "derhuerst/hafas-gtfs-rt-feed",
+  "derhuerst/db-hafas-stations",
+  "nocontent06/oebb.transport.rest",
+  "public-transport/bvg-hafas",
+  "skinkie/hafasreader",
+  "gaudes/ioBroker.fahrplan",
+  "public-transport/cached-hafas-client",
+  "crwntec/db-live-monitor",
+  "public-transport/nahsh-hafas",
+  "traines-source/db-hafas-gtfs-stops-mapping",
+  "lkbarcelos/atpco_glossary_scraping",
+  "daedrics/atpco-api-sdk",
+  "PinedaMB/json-ATPCO-codes",
+  "Zubia12/aidx-xml-to-json-converter",
+  "TOMP-WG/TOMP-API",
+  "HTNG/htng-express",
+  "justingarrick/htng-property-2009b-guestselfservice",
+  "HTNG/Lightweight-Messaging",
+  "HTNG/OpenAPI",
+  "user4223/ticket-decoder",
+  "VDVde/VDV301",
+  "CatoLynx/pyIBISv2",
+  "OneBusAway/onebusaway-vdv-modules",
+  "VDVde/VDV463",
+  "iUltimateLP/ArduinoIBIS",
+  "OpenDataVBB/vdv-453-client",
+  "RWTH-i5-IDSG/ticketserver",
+  "laidig/vdv-453-doc",
+  "OpenDataVBB/gtfs-rt-feed",
+  "geops/vdv2pg",
+  "OPENER-next/osm2vdv462",
+  "VDVde/VDV-435-IoM",
+  "UlmApi/freeVDV421",
+  "derhuerst/vdv-451-reader",
+  "sebastianknopf/vdv736gtfsrt",
+  "prazska-integrovana-doprava/VDV301CZ"
+ ],
+ "gpl": [
+  "1sdv/TripStar",
+  "AK-Homberger/NMEA2000-AIS-Gateway",
+  "AT-backbone/Cap-PHP-library",
+  "AccessMap/accessmap",
+  "AdamLaurie/RFIDIOt",
+  "AircraftNoiseModeling/aircraft-noise",
+  "Arg0s1080/mrz",
+  "BeWelcome/rox",
+  "Calyptra-Software/PappusTravelPlanner",
+  "CroatiaControlLtd/asterix",
+  "DGAC/asterix-tool",
+  "Dolibarr/dolibarr",
+  "EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer",
+  "FrankNorton32/gratbox-api",
+  "Guille1996/analisis-registro-nacional-turismo-rnt",
+  "LeeFly-cn/TripStar-Java",
+  "Maar10Herr/japan-rail-water-atlas",
+  "Mictronics/readsb-protobuf",
+  "Minorplanets76/Open-Tag-Reader",
+  "Ohnitiel/Validador-TISS",
+  "OpenATSGmbH/jASTERIX",
+  "OpenCPN/OpenCPN",
+  "Project-OSRM/osrm-backend",
+  "SeineEloquenz/fosswallet",
+  "SergioArc69/invio_schedine-alloggiatiweb",
+  "TLeconte/acarsserv",
+  "TaskarCenterAtUW/AccessMap",
+  "TransmodelEcosystem/NeTEx",
+  "Universite-Gustave-Eiffel/NoiseModelling",
+  "ad-freiburg/pfaedle",
+  "akaniklaus/channelmanager",
+  "albar965/littlenavmap",
+  "albar965/navdatareader",
+  "alus-it/AirspaceConverter",
+  "arrobalytics/django-ledger",
+  "aruneshmathur/dark-patterns",
+  "beancount/beancount",
+  "bettse/passy",
+  "bustimes/bustimes.org",
+  "cg8-5712/EAIP_Manager",
+  "cropinghigh/sdrpp-tetra-demodulator",
+  "damadov/iata-ndc-java-api",
+  "davidupdesign/eu261-delay-checker",
+  "daydos/us-visa-appointment",
+  "decrazyo/fdxb",
+  "dirkhh/adsb-feeder-image",
+  "ebc81/Rtl_Ais_Android",
+  "eianlei/pydplan",
+  "ellisp/Tcomp-r-package",
+  "f00b4r0/acarsdec",
+  "flightaware/dump1090",
+  "flightgear/flightgear",
+  "frankmorgner/openpace",
+  "frappe/erpnext",
+  "frappe/hrms",
+  "gbvalor/bufr2synop",
+  "globcomqatar/hospitality_pms",
+  "grote/osm2gtfs",
+  "guillaumemichel/icao-nnumber_converter",
+  "hddotdev/passport-emu",
+  "hiskoh/GBFS-NOW",
+  "hledgerorg/hledger",
+  "hsdn/metar-taf",
+  "itsleeds/UK2GTFS",
+  "jinzo/esm-parser",
+  "jlmcgraw/processFaaData",
+  "junzis/pyModeS",
+  "jvde-github/AIS-catcher",
+  "jvde-github/AIS-catcher-for-Android",
+  "kiwix/kiwix-tools",
+  "ledgersmb/LedgerSMB",
+  "marcuson/alloggiatiweb-helpers",
+  "mbolaric/esm-parser",
+  "mgoberfield/GIFTs",
+  "naelolaiz/acoustic-spaces",
+  "nfewizard-org/nfewizard-io",
+  "nick-knowles/NeTEx-XML",
+  "nvaccess/nvda",
+  "open-ndc/ndc-validator",
+  "openemr/openemr",
+  "openskynetwork/opensky-api",
+  "osm-search/Nominatim",
+  "pablo-s/passes",
+  "pvilas/hospedajes",
+  "ramonvanschaik/ssim",
+  "rigelito/Channel-manager",
+  "rikgale/VRSOperatorFlags",
+  "rok/ssim",
+  "rustledger/rustledger",
+  "ryersondmp/sa11y",
+  "schildbach/public-transport-enabler",
+  "sdr-enthusiasts/docker-acarshub",
+  "sdr-enthusiasts/docker-adsb-ultrafeeder",
+  "sivakumar-mahalingam/fastmrz",
+  "streetcomplete/StreetComplete",
+  "stufently/aviasales-mcp",
+  "subsurface/subsurface",
+  "swlines/CIFReader",
+  "szpajder/dumpvdl2",
+  "titancamp/travely",
+  "wiedehopf/readsb",
+  "wiedehopf/tar1090",
+  "yashish/NetSettlr",
+  "yuhui/landtransportsg"
+ ],
+ "control_pos": "marcplouhinec/opentravelmate",
+ "control_neg": "public-transport/hafas-client"
+}

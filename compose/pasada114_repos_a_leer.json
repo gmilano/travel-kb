@@ -1,0 +1,252 @@
+{
+ "repos": [
+  {
+   "slug": "MobilithekDE/AFIR-DATEX-II-Recharging-Profil",
+   "aguja": "DATEX"
+  },
+  {
+   "slug": "osoc16/datex2-linker",
+   "aguja": "DATEX"
+  },
+  {
+   "slug": "osoc16/datex2-linker-api",
+   "aguja": "DATEX"
+  },
+  {
+   "slug": "osoc16/mobylink",
+   "aguja": "DATEX"
+  },
+  {
+   "slug": "Artens/datex2xml",
+   "aguja": "DATEX"
+  },
+  {
+   "slug": "datex2-tools/datex2-publications-issues",
+   "aguja": "DATEX"
+  },
+  {
+   "slug": "MikiDi/MIV2DATEXII",
+   "aguja": "DATEX"
+  },
+  {
+   "slug": "esri-es/datex2-geojson-converter",
+   "aguja": "DATEX"
+  },
+  {
+   "slug": "TrainyApp/germany-stations",
+   "aguja": "IFOPT"
+  },
+  {
+   "slug": "Jugendhackt/APTR-Elescore-IFOPTifier",
+   "aguja": "IFOPT"
+  },
+  {
+   "slug": "vas3k/home-assistant-berlin-transport",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "matsim-org/pt2matsim",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "FahrplanDatenGarten/pyhafas",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "OpenTransitHub/Trainboard-App",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "deg0nz/MMM-PublicTransportBerlin",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "mphasize/vbb-hafas-docs",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "raywo/MMM-PublicTransportHafas",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "public-transport/vbb-hafas",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "hemulens/Public-Transport-Monitor-Berlin",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "akloeckner/hacs-hafas",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "public-transport/hafas-rest-api",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "derhuerst/oebb-hafas",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "derf/Travel-Status-DE-HAFAS",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "FahrplanDatenGarten/FahrplanDatenGarten",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "silviokennecke/ha-public-transport-connection-card",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "ArduinoHannover/DBAPI",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "derhuerst/hafas-gtfs-rt-feed",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "derhuerst/db-hafas-stations",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "nocontent06/oebb.transport.rest",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "public-transport/bvg-hafas",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "skinkie/hafasreader",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "gaudes/ioBroker.fahrplan",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "public-transport/cached-hafas-client",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "crwntec/db-live-monitor",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "public-transport/nahsh-hafas",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "traines-source/db-hafas-gtfs-stops-mapping",
+   "aguja": "HAFAS"
+  },
+  {
+   "slug": "lkbarcelos/atpco_glossary_scraping",
+   "aguja": "ATPCO"
+  },
+  {
+   "slug": "daedrics/atpco-api-sdk",
+   "aguja": "ATPCO"
+  },
+  {
+   "slug": "PinedaMB/json-ATPCO-codes",
+   "aguja": "ATPCO"
+  },
+  {
+   "slug": "Zubia12/aidx-xml-to-json-converter",
+   "aguja": "AIDX"
+  },
+  {
+   "slug": "TOMP-WG/TOMP-API",
+   "aguja": "TOMP"
+  },
+  {
+   "slug": "HTNG/htng-express",
+   "aguja": "HTNG"
+  },
+  {
+   "slug": "justingarrick/htng-property-2009b-guestselfservice",
+   "aguja": "HTNG"
+  },
+  {
+   "slug": "HTNG/Lightweight-Messaging",
+   "aguja": "HTNG"
+  },
+  {
+   "slug": "HTNG/OpenAPI",
+   "aguja": "HTNG"
+  },
+  {
+   "slug": "user4223/ticket-decoder",
+   "aguja": "VDV"
+  },
+  {
+   "slug": "VDVde/VDV301",
+   "aguja": "VDV"
+  },
+  {
+   "slug": "CatoLynx/pyIBISv2",
+   "aguja": "VDV"
+  },
+  {
+   "slug": "OneBusAway/onebusaway-vdv-modules",
+   "aguja": "VDV"
+  },
+  {
+   "slug": "VDVde/VDV463",
+   "aguja": "VDV"
+  },
+  {
+   "slug": "iUltimateLP/ArduinoIBIS",
+   "aguja": "VDV"
+  },
+  {
+   "slug": "OpenDataVBB/vdv-453-client",
+   "aguja": "VDV"
+  },
+  {
+   "slug": "RWTH-i5-IDSG/ticketserver",
+   "aguja": "VDV"
+  },
+  {
+   "slug": "laidig/vdv-453-doc",
+   "aguja": "VDV"
+  },
+  {
+   "slug": "OpenDataVBB/gtfs-rt-feed",
+   "aguja": "VDV"
+  },
+  {
+   "slug": "geops/vdv2pg",
+   "aguja": "VDV"
+  },
+  {
+   "slug": "OPENER-next/osm2vdv462",
+   "aguja": "VDV"
+  },
+  {
+   "slug": "VDVde/VDV-435-IoM",
+   "aguja": "VDV"
+  },
+  {
+   "slug": "UlmApi/freeVDV421",
+   "aguja": "VDV"
+  },
+  {
+   "slug": "derhuerst/vdv-451-reader",
+   "aguja": "VDV"
+  },
+  {
+   "slug": "sebastianknopf/vdv736gtfsrt",
+   "aguja": "VDV"
+  },
+  {
+   "slug": "prazska-integrovana-doprava/VDV301CZ",
+   "aguja": "VDV"
+  }
+ ]
+}

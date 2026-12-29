@@ -8210,3 +8210,62 @@ aguja desnuda devuelve 0 de los 25**, y se probaron cuatro configuraciones:
 ⇒ `Patrón 185`. 📌 **Los 25 se hallaron por otra ruta —un token VECINO del mismo estrato, como
 `li0ard/vds`, que entró por `emrtd` en la 112— y la conclusión operativa es que para un token
 corto y homónimo `search/repositories` NO ES UN CANAL DE DESCUBRIMIENTO.**
+
+## Pasada 114 (2026-12-29) — la pila del transporte público europeo, de la norma al vehículo
+
+La capa fundacional de este vertical **no es AI** y esta pasada lo vuelve a confirmar por un lado
+nuevo: el horario que un agente consulta lo sirve un **motor** (HAFAS) y lo transporta una **familia
+de interfaces** (VDV). Las dos están en abierto, las dos son casi enteramente permisivas, y
+**ninguna de sus piezas estaba en este fichero antes de hoy.**
+
+### El motor de horarios y su ecosistema — licencia LEÍDA del fichero
+
+| Repo | Licencia | Stars | Último push | Por qué importa | ¿Base para AI? |
+|------|----------|-------|-------------|-----------------|----------------|
+| [public-transport/hafas-client](https://github.com/public-transport/hafas-client) | **ISC** | 374 | 2026-12-17 | El cliente de referencia de las APIs HAFAS (HaCon Fahrplan-Auskunfts-System), el backend de horarios de buena parte de Europa. **ISC es BSD-2 en la práctica: sin copyleft y sin cláusula de atribución en binario.** | Sí — es el tool de horario, directamente |
+| [schildbach/public-transport-enabler](https://github.com/schildbach/public-transport-enabler) | GPL-3.0 | 458 | 2026-11-23 | La librería Java equivalente, con más proveedores cubiertos. | Con cuidado — **GPL-3.0 contamina el binario del agente** |
+| [FahrplanDatenGarten/pyhafas](https://github.com/FahrplanDatenGarten/pyhafas) | **MIT** | 62 | 2025-01-19 | El cliente HAFAS en Python. | Sí |
+| [matsim-org/pt2matsim](https://github.com/matsim-org/pt2matsim) | GPL-2.0 | 63 | 2026-12-25 | Convierte GTFS/HAFAS + OSM en red y horario multimodal de MATSim, el simulador de movilidad. | Para simulación, no para producto embebido |
+| [derhuerst/db-hafas-stations](https://github.com/derhuerst/db-hafas-stations) | **ISC** | 16 | 2025-03-18 | Padrón de estaciones de Deutsche Bahn extraído de sus APIs. | Sí — resolución de entidad antes de cualquier consulta |
+| [traines-source/db-hafas-gtfs-stops-mapping](https://github.com/traines-source/db-hafas-gtfs-stops-mapping) | *(sin concesión en 54 rutas)* | 8 | 2026-12-09 | Mapea los IDs de parada de DB-HAFAS a los del GTFS nacional (DELFI). | 🔴 No sin concesión — **y es justo la pieza que resuelve el choque de padrones** |
+
+### La familia de interfaces VDV — la pila alemana completa, por capa
+
+| Repo | Licencia | Stars | Interfaz | Qué resuelve |
+|------|----------|-------|----------|--------------|
+| [geops/vdv2pg](https://github.com/geops/vdv2pg) | **MIT** | 5 | VDV 451 | Vuelca el horario planificado a PostgreSQL |
+| [derhuerst/vdv-451-reader](https://github.com/derhuerst/vdv-451-reader) | **ISC** | 3 | VDV 451 | Lector en streaming del mismo formato |
+| [OpenDataVBB/vdv-453-client](https://github.com/OpenDataVBB/vdv-453-client) | **ISC** | 8 | VDV 453/454 | Suscripción al tiempo real |
+| [OpenDataVBB/gtfs-rt-feed](https://github.com/OpenDataVBB/gtfs-rt-feed) | **ISC** | 6 | VDV 454 → GTFS-RT | **El puente entre la norma nacional y la global** |
+| [sebastianknopf/vdv736gtfsrt](https://github.com/sebastianknopf/vdv736gtfsrt) | **Apache-2.0** | 3 | VDV 736 → GTFS-RT | El aviso al pasajero (SIRI-SX) |
+| [OPENER-next/osm2vdv462](https://github.com/OPENER-next/osm2vdv462) | **MIT** | 5 | VDV 462 | Padrón de paradas desde OpenStreetMap |
+| [OneBusAway/onebusaway-vdv-modules](https://github.com/OneBusAway/onebusaway-vdv-modules) | **Apache-2.0** | 15 | VDV (varias) | Librerías de lectura, del proyecto OneBusAway |
+| [iUltimateLP/ArduinoIBIS](https://github.com/iUltimateLP/ArduinoIBIS) | **MIT** | 9 | VDV 300 / 301 | El bus **a bordo** del vehículo, sobre Arduino |
+| [CatoLynx/pyIBISv2](https://github.com/CatoLynx/pyIBISv2) | *(sin concesión)* | 19 | VDV 300 | El mismo bus, en Python |
+
+🔑 **La pila cubre de la norma al vehículo sin un solo hueco, y su salida canónica es GTFS-RT.**
+📌 **Para un encargo europeo de transporte público: `hafas-client` (ISC) para la consulta,
+`vdv-453-client` (ISC) para el tiempo real, `gtfs-rt-feed` (ISC) para normalizar la salida.** Tres
+piezas, una sola licencia, cero copyleft.
+
+🔴 **Y el límite de esta capa, declarado:** **25 de los 62 repositorios nuevos no conceden nada en
+54 rutas** (2 ramas × 27 nombres, `COPYING.LESSER` incluido), **los tres repositorios de la cuenta
+oficial del VDV entre ellos.** `Patrón 173`, sexta pasada.
+
+### 🔧 El recall de este fichero contra sus propias agujas, medido por primera vez
+
+La 113 concluyó que *«para un token corto y homónimo `search/repositories` no es un canal de
+descubrimiento»* a partir de **4 agujas**, con un recall de **0 de 25**. Medido ahora sobre las
+**25 agujas** de las pasadas 111 y 112 contra los **1910 slugs** del corpus:
+
+| | |
+|---|---|
+| Recall agregado | **42 de 91 = 46,2 %** |
+| Agujas con recall > 50 % | **6** (`mrz` 13/13 · `pkpass` 2/2 · `pix` 1/1 · `emrtd` 5/6 · `visa` 7/9 · `bcbp` 8/11) |
+| Agujas con recall 0 y estrato no vacío | **7** (`wallet` 0/17, el peor; `ledger` 4/12; `ota` 0/4; `tile` 0/3) |
+| Agujas **NO MEDIBLES** (estrato vacío en el corpus) | **9 de 25** |
+
+🔑 **El canal recupera casi la mitad, no cero.** Las cuatro agujas de la 113 eran **todas cortas y
+homónimas** (`NDC`, `VDS`, `SSIM`, `SSM`), y la conclusión que se publicó como propiedad del CANAL
+es propiedad del TOKEN. ⇒ `Patrón 192`, y es una **refutación de la nominación 2 de la 113 en la
+dirección contraria a la sellada.**

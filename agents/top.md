@@ -7920,3 +7920,67 @@ el fichero es la verdad» y pasa a ser: los dos canales fallan en sitios DISTINT
 fichero falla en la **resolución de título** y en la **lista de nombres**; la API falla en los
 repositorios sin match (`NOASSERTION` sobre una concesión real: 2 casos esta pasada).
 ⇒ `Patrón 186` y `Patrón 187`.
+
+## Pasada 114 (2026-12-29) — el estrato HAFAS/VDV, y el umbral que no sobrevivió a salir de su muestra
+
+**Diez agujas de artefacto nunca sondeadas, 295 fichas etiquetadas a mano, 62 slugs nuevos y 37 con
+la concesión LEÍDA DEL FICHERO.** La sonda se montó para juzgar el umbral `total_count ≤ 100` que la
+113 dejó nominado, y el umbral cayó: **5 de 10 fuera de muestra contra 8 de 10 de «di siempre que
+no»**. Lo que no cayó fue el estrato que la sonda destapó de paso.
+
+### Agentes y clientes del horario europeo (aguja `HAFAS`, precisión 30 de 30 = 100,0 %)
+
+| Nombre | Repo | Licencia (LEÍDA del fichero) | Stars | Qué hace | Por qué importa para un agente |
+|---|---|---|---|---|---|
+| **hafas-client** | [public-transport/hafas-client](https://github.com/public-transport/hafas-client) | **ISC** (`license.md`, 727 B) | 374 | Cliente JS de las APIs HAFAS: salidas, viajes, paradas, tiempo real | **La pieza central.** Un agente de itinerario europeo llama a esto, no a un GDS |
+| **pyhafas** | [FahrplanDatenGarten/pyhafas](https://github.com/FahrplanDatenGarten/pyhafas) | **MIT** | 62 | El mismo cliente en Python | La vía directa si el agente vive en Python |
+| **hafas-rest-api** | [public-transport/hafas-rest-api](https://github.com/public-transport/hafas-rest-api) | **ISC** | 26 | Expone un cliente HAFAS como API HTTP REST | **El envoltorio que convierte el cliente en tool de un agente, sin escribir nada** |
+| **cached-hafas-client** | [public-transport/cached-hafas-client](https://github.com/public-transport/cached-hafas-client) | **ISC** | 10 | Cachea las respuestas de un cliente HAFAS | Corta el coste y la latencia por consulta del agente |
+| **db-hafas** | [public-transport/db-hafas](https://github.com/public-transport/db-hafas) | **ISC** | 81 | Cliente de la API HAFAS de Deutsche Bahn | Alemania entera |
+| **oebb-hafas** | [derhuerst/oebb-hafas](https://github.com/derhuerst/oebb-hafas) | **ISC** | 25 | Cliente de la API HAFAS de ÖBB | Austria |
+| **db-hafas-stations** | [derhuerst/db-hafas-stations](https://github.com/derhuerst/db-hafas-stations) | **ISC** | 16 | Padrón de estaciones conocidas por DB | El padrón que todo agente de tren necesita resolver primero |
+| **Travel-Status-DE-HAFAS** | [derf/Travel-Status-DE-HAFAS](https://github.com/derf/Travel-Status-DE-HAFAS) | 🔴 **por referencia: «same terms as Perl itself»** (`COPYING`, 155 B) | 23 | Monitor de salidas por línea de comandos | Útil, **pero su concesión no está en el repositorio** — ver `Patrón 195` |
+
+### El billete y el aviso (aguja `VDV`, precisión 18 de 30 = 60,0 %)
+
+| Nombre | Repo | Licencia (LEÍDA) | Stars | Qué hace |
+|---|---|---|---|---|
+| **ticket-decoder** | [user4223/ticket-decoder](https://github.com/user4223/ticket-decoder) | **GPL-3.0** | 34 | Decodifica el código de barras del billete a JSON (OpenCV + Aztec) |
+| **vdv-453-client** | [OpenDataVBB/vdv-453-client](https://github.com/OpenDataVBB/vdv-453-client) | **ISC** | 8 | Suscripción a tiempo real VDV 453/454 |
+| **gtfs-rt-feed** | [OpenDataVBB/gtfs-rt-feed](https://github.com/OpenDataVBB/gtfs-rt-feed) | **ISC** | 6 | Casa VDV-454 contra GTFS Schedule y emite **GTFS-RT** |
+| **vdv736gtfsrt** | [sebastianknopf/vdv736gtfsrt](https://github.com/sebastianknopf/vdv736gtfsrt) | **Apache-2.0** | 3 | VDV 736 (aviso al pasajero, SIRI-SX) → GTFS-RT |
+| **onebusaway-vdv-modules** | [OneBusAway/onebusaway-vdv-modules](https://github.com/OneBusAway/onebusaway-vdv-modules) | **Apache-2.0** | 15 | Librerías para datos conformes a VDV |
+
+### Distribución y tarifa (agujas `TOMP`, `AIDX`, `ATPCO`, `HTNG` — un positivo cada una, y valen)
+
+| Nombre | Repo | Licencia (LEÍDA) | Stars | Qué hace |
+|---|---|---|---|---|
+| **TOMP-API** | [TOMP-WG/TOMP-API](https://github.com/TOMP-WG/TOMP-API) | **Apache-2.0** | 113 | La API **Transport Operator ↔ MaaS Provider**: el contrato entre el operador y el agregador |
+| **atpco-api-sdk** | [daedrics/atpco-api-sdk](https://github.com/daedrics/atpco-api-sdk) | **Apache-2.0** | 0 | Spring Boot starter para la API de **ATPCO**, el publicador de tarifas aéreas |
+| **aidx-xml-to-json-converter** | [Zubia12/aidx-xml-to-json-converter](https://github.com/Zubia12/aidx-xml-to-json-converter) | **MIT** | 1 | **IATA AIDX** (vuelo aeroportuario) XML → JSON |
+| **htng-property-guestselfservice** | [justingarrick/htng-property-2009b-guestselfservice](https://github.com/justingarrick/htng-property-2009b-guestselfservice) | **Apache-2.0** | 5 | Guest Self Service de **HTNG** en JAX-WS/JAXB |
+
+🔴 **LA FILA QUE NO SE PUBLICA COMO PERMISIVA, Y POR QUÉ SE PUBLICA IGUAL.**
+[`derhuerst/hafas-gtfs-rt-feed`](https://github.com/derhuerst/hafas-gtfs-rt-feed) (21★) formatea datos
+HAFAS como GTFS-Realtime — funcionalmente, la pieza que cierra el estrato. **Su núcleo es
+`License Zero Prosperity 3.0.0`: uso NO COMERCIAL gratis y prueba comercial de treinta días.** El
+`LICENSE-APACHE` de 10 777 B que mi barrido encontró cubre **sólo las contribuciones**. Se publica
+**con la concesión correcta al lado**, porque un estudio que la lea de la tabla equivocada
+construye un entregable de cliente sobre una licencia no comercial. ⇒ `Patrón 194`.
+
+### 🔧 Re-medición: la nominación 4 de la 113, ejecutada y REFUTADA
+
+La 113 nominó re-barrer todo el corpus con `COPYING.LESSER` / `COPYING.LIB` / `LICENSE.LESSER`
+—*«la corrección con efecto legal más directo de esta KB»*, en la dirección que LIBERA—. Ejecutada
+sobre **85 de los 104 slugs que este corpus publica como `GPL-*`** (2 ramas × 7 nombres):
+
+| | |
+|---|---|
+| Slugs publicados como `GPL-*` (ni AGPL, ni LGPL) | **104** |
+| Leídos con éxito (≥ 1 fichero HTTP 200) | **85** |
+| **Que resultan ser `LGPL-*`** | **0** |
+| Cota sellada | ≥ 10 % |
+
+🔑 **`marcplouhinec/opentravelmate` era un caso único, no una clase.** El control positivo del
+operador reprodujo su disyunción byte a byte (`COPYING` 35 147 B GPL-3.0 + `COPYING.LESSER` 7651 B
+LGPL-3.0) **antes** de leer los 104, así que el cero no es del lector. ⇒ `Patrón 196`.

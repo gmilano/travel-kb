@@ -1,0 +1,204 @@
+{
+ "regla_de_etiquetado": "ETIQUETAS de la pasada 113, escritas LEYENDO las 358 fichas una por una (obligacion 135: NO\nlas escribe el instrumento que luego se juzga). CERO RED: solo lee el crudo ya descargado.\n\nREGLA DE ETIQUETADO, declarada ANTES de aplicarla:\n - POSITIVO de dominio = el repositorio trata un artefacto, norma o proceso de VIAJE o de\n   TRANSPORTE DE PASAJEROS (documento de viaje, tarjeta de embarque, reserva, itinerario,\n   alojamiento, horario, tarifa, distribucion).\n - ADYACENTE = infraestructura que la capa base usa pero que no es de viaje (geo, pago, cripto,\n   EDI generico de logistica o sanidad). Se cuenta aparte y NO suma como positivo (criterio de la\n   111 con `uber/h3` y de la 112 con `maplibre`).\n - DIFICIL = negativo que comparte el token con el dominio (homonimia), no basura trivial.\n - 🔴 SIN EVIDENCIA = nombre del repositorio compatible con el dominio pero SIN descripcion y con\n   0-1 estrellas. **NO se cuenta como positivo.** Un hueco informado es informacion; suponerlo\n   positivo seria exactamente el padding que esta KB persigue.\n",
+ "llamada_de_regla_ONE_Record": "ONE Record es CARGA AEREA (IATA). La regla heredada clasifica la logistica como ADYACENTE y reserva POSITIVO para viaje/transporte de PASAJEROS. Se aplica la regla heredada: 17 fichas ADYACENTES, 0 positivos. 🔴 SENSIBILIDAD DECLARADA: contando la carga como positivo, ONE Record daria 17/30 = 0,5667 y CAPTARIA; es la UNICA etiqueta de esta pasada que cambia un veredicto, y se publica en vez de esconderse.",
+ "fichas": 295,
+ "positivos": 75,
+ "adyacentes_total": 17,
+ "sin_evidencia_total": 7,
+ "por_aguja": {
+  "ONE Record": {
+   "n": 30,
+   "positivos": 0,
+   "precision": 0.0,
+   "total_count": 549,
+   "largo": 10,
+   "adyacentes": 17,
+   "sin_evidencia": 0,
+   "CAPTA": false,
+   "slugs_positivos": []
+  },
+  "DATEX": {
+   "n": 30,
+   "positivos": 14,
+   "precision": 0.4667,
+   "total_count": 292,
+   "largo": 5,
+   "adyacentes": 0,
+   "sin_evidencia": 1,
+   "CAPTA": false,
+   "slugs_positivos": [
+    "MobilithekDE/AFIR-DATEX-II-Recharging-Profil",
+    "cdvcz/datex2",
+    "osoc16/datex2-linker",
+    "osoc16/datex2-linker-api",
+    "OpenTransport/linked-datex2",
+    "osoc16/mobylink",
+    "Artens/datex2xml",
+    "DATEX-II-EU/DatexII",
+    "SaturnEclipseUK/DATEXIIToolkitJava",
+    "datex2-tools/datex2-publications-issues",
+    "datex2-tools/datex2-xml2json",
+    "MikiDi/MIV2DATEXII",
+    "vegvesen/datex-client",
+    "esri-es/datex2-geojson-converter"
+   ]
+  },
+  "IFOPT": {
+   "n": 25,
+   "positivos": 2,
+   "precision": 0.08,
+   "total_count": 25,
+   "largo": 5,
+   "adyacentes": 0,
+   "sin_evidencia": 0,
+   "CAPTA": false,
+   "slugs_positivos": [
+    "TrainyApp/germany-stations",
+    "Jugendhackt/APTR-Elescore-IFOPTifier"
+   ]
+  },
+  "HAFAS": {
+   "n": 30,
+   "positivos": 30,
+   "precision": 1.0,
+   "total_count": 232,
+   "largo": 5,
+   "adyacentes": 0,
+   "sin_evidencia": 0,
+   "CAPTA": true,
+   "slugs_positivos": [
+    "schildbach/public-transport-enabler",
+    "public-transport/hafas-client",
+    "vas3k/home-assistant-berlin-transport",
+    "public-transport/db-hafas",
+    "matsim-org/pt2matsim",
+    "FahrplanDatenGarten/pyhafas",
+    "OpenTransitHub/Trainboard-App",
+    "deg0nz/MMM-PublicTransportBerlin",
+    "mphasize/vbb-hafas-docs",
+    "raywo/MMM-PublicTransportHafas",
+    "public-transport/vbb-hafas",
+    "hemulens/Public-Transport-Monitor-Berlin",
+    "akloeckner/hacs-hafas",
+    "public-transport/hafas-rest-api",
+    "derhuerst/oebb-hafas",
+    "derf/Travel-Status-DE-HAFAS",
+    "FahrplanDatenGarten/FahrplanDatenGarten",
+    "silviokennecke/ha-public-transport-connection-card",
+    "ArduinoHannover/DBAPI",
+    "derhuerst/hafas-gtfs-rt-feed",
+    "derhuerst/db-hafas-stations",
+    "nocontent06/oebb.transport.rest",
+    "public-transport/bvg-hafas",
+    "skinkie/hafasreader",
+    "gaudes/ioBroker.fahrplan",
+    "public-transport/cached-hafas-client",
+    "crwntec/db-live-monitor",
+    "KristjanESPERANTO/MMM-PublicTransportHub",
+    "public-transport/nahsh-hafas",
+    "traines-source/db-hafas-gtfs-stops-mapping"
+   ]
+  },
+  "ATPCO": {
+   "n": 30,
+   "positivos": 3,
+   "precision": 0.1,
+   "total_count": 30,
+   "largo": 5,
+   "adyacentes": 0,
+   "sin_evidencia": 6,
+   "CAPTA": false,
+   "slugs_positivos": [
+    "lkbarcelos/atpco_glossary_scraping",
+    "daedrics/atpco-api-sdk",
+    "PinedaMB/json-ATPCO-codes"
+   ]
+  },
+  "AIDX": {
+   "n": 30,
+   "positivos": 1,
+   "precision": 0.0333,
+   "total_count": 178,
+   "largo": 4,
+   "adyacentes": 0,
+   "sin_evidencia": 0,
+   "CAPTA": false,
+   "slugs_positivos": [
+    "Zubia12/aidx-xml-to-json-converter"
+   ]
+  },
+  "TOMP": {
+   "n": 30,
+   "positivos": 1,
+   "precision": 0.0333,
+   "total_count": 1644,
+   "largo": 4,
+   "adyacentes": 0,
+   "sin_evidencia": 0,
+   "CAPTA": false,
+   "slugs_positivos": [
+    "TOMP-WG/TOMP-API"
+   ]
+  },
+  "HTNG": {
+   "n": 30,
+   "positivos": 4,
+   "precision": 0.1333,
+   "total_count": 64,
+   "largo": 4,
+   "adyacentes": 0,
+   "sin_evidencia": 0,
+   "CAPTA": false,
+   "slugs_positivos": [
+    "HTNG/htng-express",
+    "justingarrick/htng-property-2009b-guestselfservice",
+    "HTNG/Lightweight-Messaging",
+    "HTNG/OpenAPI"
+   ]
+  },
+  "MDS": {
+   "n": 30,
+   "positivos": 2,
+   "precision": 0.0667,
+   "total_count": 23074,
+   "largo": 3,
+   "adyacentes": 0,
+   "sin_evidencia": 0,
+   "CAPTA": false,
+   "slugs_positivos": [
+    "openmobilityfoundation/mobility-data-specification",
+    "transitland/transitland-atlas"
+   ]
+  },
+  "VDV": {
+   "n": 30,
+   "positivos": 18,
+   "precision": 0.6,
+   "total_count": 1012,
+   "largo": 3,
+   "adyacentes": 0,
+   "sin_evidencia": 0,
+   "CAPTA": true,
+   "slugs_positivos": [
+    "user4223/ticket-decoder",
+    "VDVde/TRIAS",
+    "VDVde/VDV301",
+    "CatoLynx/pyIBISv2",
+    "OneBusAway/onebusaway-vdv-modules",
+    "VDVde/VDV463",
+    "iUltimateLP/ArduinoIBIS",
+    "OpenDataVBB/vdv-453-client",
+    "RWTH-i5-IDSG/ticketserver",
+    "laidig/vdv-453-doc",
+    "OpenDataVBB/gtfs-rt-feed",
+    "geops/vdv2pg",
+    "OPENER-next/osm2vdv462",
+    "VDVde/VDV-435-IoM",
+    "UlmApi/freeVDV421",
+    "derhuerst/vdv-451-reader",
+    "sebastianknopf/vdv736gtfsrt",
+    "prazska-integrovana-doprava/VDV301CZ"
+   ]
+  }
+ }
+}

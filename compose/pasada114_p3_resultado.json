@@ -1,0 +1,408 @@
+{
+ "controles_140": {
+  "CONTROL_POSITIVO": {
+   "slug": "marcplouhinec/opentravelmate",
+   "exigencia": "COPYING (GPL) + COPYING.LESSER (LGPL), dos ficheros 200",
+   "ficheros_hallados": [
+    "master/COPYING -> GPL-3.0 (35147 B)",
+    "master/COPYING.LESSER -> LGPL-3.0 (7651 B)"
+   ],
+   "familias": [
+    "GPL-3.0",
+    "LGPL-3.0"
+   ],
+   "resultado": "PASA"
+  },
+  "CONTROL_NEGATIVO": {
+   "slug": "public-transport/hafas-client",
+   "exigencia": "concesion unica => UNA sola familia",
+   "ficheros_hallados": [
+    "main/license.md -> ISC (727 B)",
+    "master/license.md -> ISC (727 B)"
+   ],
+   "familias": [
+    "ISC"
+   ],
+   "resultado": "PASA"
+  }
+ },
+ "114-P3a": {
+  "cota": ">= 10 % de una muestra de >= 30 de los 104 GPL-* son en realidad LGPL-*",
+  "muestra_leida": 85,
+  "denominador_total": 104,
+  "correcciones": 0,
+  "porcentaje": 0.0,
+  "veredicto": "REFUTADA",
+  "falsador": "< 10 % de la muestra -> FIRA"
+ },
+ "114-P3b": {
+  "cota": "TODAS las correcciones van en la direccion que LIBERA",
+  "direcciones": [
+   "(sin correcciones)"
+  ],
+  "veredicto": "NO MEDIBLE (cero correcciones)"
+ },
+ "114-P1d": {
+  "cota": ">= 8 filas NUEVAS con la concesion LEIDA DEL FICHERO",
+  "slugs_nuevos_sondeados": 62,
+  "con_concesion_leida": 37,
+  "SIN concesion de ningun tipo": 25,
+  "veredicto": "ACIERTO",
+  "disyunciones": [
+   "derhuerst/hafas-gtfs-rt-feed"
+  ]
+ },
+ "correcciones_GPL_a_LGPL": [],
+ "filas_nuevas": [
+  {
+   "slug": "osoc16/datex2-linker",
+   "familia": "Apache-2.0",
+   "ficheros": [
+    "master/LICENSE (11358 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "osoc16/datex2-linker-api",
+   "familia": "Apache-2.0",
+   "ficheros": [
+    "master/LICENSE (11358 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "Artens/datex2xml",
+   "familia": "DESCONOCIDA",
+   "ficheros": [
+    "master/LICENSE (2096 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "MikiDi/MIV2DATEXII",
+   "familia": "MIT",
+   "ficheros": [
+    "master/LICENSE.txt (1063 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "TrainyApp/germany-stations",
+   "familia": "MIT",
+   "ficheros": [
+    "main/LICENSE (1076 B)",
+    "master/LICENSE (1076 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "vas3k/home-assistant-berlin-transport",
+   "familia": "MIT",
+   "ficheros": [
+    "main/LICENSE.md (1071 B)",
+    "master/LICENSE.md (1071 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "matsim-org/pt2matsim",
+   "familia": "GPL-2.0",
+   "ficheros": [
+    "master/LICENSE (18046 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "FahrplanDatenGarten/pyhafas",
+   "familia": "MIT",
+   "ficheros": [
+    "main/LICENSE (1102 B)",
+    "master/LICENSE (1102 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "deg0nz/MMM-PublicTransportBerlin",
+   "familia": "MIT",
+   "ficheros": [
+    "main/LICENSE.md (1083 B)",
+    "master/LICENSE.md (1083 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "raywo/MMM-PublicTransportHafas",
+   "familia": "MIT",
+   "ficheros": [
+    "master/LICENSE (1074 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "public-transport/vbb-hafas",
+   "familia": "ISC",
+   "ficheros": [
+    "master/license.md (727 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "public-transport/hafas-rest-api",
+   "familia": "ISC",
+   "ficheros": [
+    "master/license.md (727 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "derhuerst/oebb-hafas",
+   "familia": "ISC",
+   "ficheros": [
+    "master/license (730 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "derf/Travel-Status-DE-HAFAS",
+   "familia": "DESCONOCIDA",
+   "ficheros": [
+    "main/COPYING (155 B)",
+    "master/COPYING (155 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "FahrplanDatenGarten/FahrplanDatenGarten",
+   "familia": "MIT",
+   "ficheros": [
+    "main/LICENSE (1069 B)",
+    "master/LICENSE (1069 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "silviokennecke/ha-public-transport-connection-card",
+   "familia": "GPL-3.0",
+   "ficheros": [
+    "main/LICENSE (35149 B)",
+    "master/LICENSE (35149 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "ArduinoHannover/DBAPI",
+   "familia": "GPL-3.0",
+   "ficheros": [
+    "master/LICENSE (35149 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "derhuerst/hafas-gtfs-rt-feed",
+   "familia": "Apache-2.0 / DESCONOCIDA",
+   "ficheros": [
+    "master/LICENSE (385 B)",
+    "master/LICENSE-APACHE (10777 B)"
+   ],
+   "disyuncion": true
+  },
+  {
+   "slug": "derhuerst/db-hafas-stations",
+   "familia": "ISC",
+   "ficheros": [
+    "master/license.md (727 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "public-transport/bvg-hafas",
+   "familia": "ISC",
+   "ficheros": [
+    "master/license.md (727 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "gaudes/ioBroker.fahrplan",
+   "familia": "MIT",
+   "ficheros": [
+    "master/LICENSE (1086 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "public-transport/cached-hafas-client",
+   "familia": "ISC",
+   "ficheros": [
+    "main/license.md (727 B)",
+    "master/license.md (727 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "crwntec/db-live-monitor",
+   "familia": "MIT",
+   "ficheros": [
+    "master/LICENSE (1064 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "public-transport/nahsh-hafas",
+   "familia": "ISC",
+   "ficheros": [
+    "main/license (730 B)",
+    "master/license (730 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "daedrics/atpco-api-sdk",
+   "familia": "Apache-2.0",
+   "ficheros": [
+    "main/LICENSE (11357 B)",
+    "master/LICENSE (11357 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "Zubia12/aidx-xml-to-json-converter",
+   "familia": "MIT",
+   "ficheros": [
+    "main/LICENSE (1082 B)",
+    "master/LICENSE (1082 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "TOMP-WG/TOMP-API",
+   "familia": "Apache-2.0",
+   "ficheros": [
+    "master/LICENSE (11357 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "justingarrick/htng-property-2009b-guestselfservice",
+   "familia": "Apache-2.0",
+   "ficheros": [
+    "master/LICENSE.txt (10172 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "user4223/ticket-decoder",
+   "familia": "GPL-3.0",
+   "ficheros": [
+    "main/LICENSE.md (35149 B)",
+    "master/LICENSE.md (35149 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "OneBusAway/onebusaway-vdv-modules",
+   "familia": "Apache-2.0",
+   "ficheros": [
+    "master/LICENSE.txt (547 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "iUltimateLP/ArduinoIBIS",
+   "familia": "MIT",
+   "ficheros": [
+    "main/LICENSE (1073 B)",
+    "master/LICENSE (1073 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "OpenDataVBB/vdv-453-client",
+   "familia": "ISC",
+   "ficheros": [
+    "main/license.md (727 B)",
+    "master/license.md (727 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "OpenDataVBB/gtfs-rt-feed",
+   "familia": "ISC",
+   "ficheros": [
+    "main/license.md (727 B)",
+    "master/license.md (727 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "geops/vdv2pg",
+   "familia": "MIT",
+   "ficheros": [
+    "master/LICENSE (1062 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "OPENER-next/osm2vdv462",
+   "familia": "MIT",
+   "ficheros": [
+    "main/LICENSE (1068 B)",
+    "master/LICENSE (1068 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "derhuerst/vdv-451-reader",
+   "familia": "ISC",
+   "ficheros": [
+    "master/license.md (727 B)"
+   ],
+   "disyuncion": false
+  },
+  {
+   "slug": "sebastianknopf/vdv736gtfsrt",
+   "familia": "Apache-2.0",
+   "ficheros": [
+    "main/LICENSE.md (11345 B)",
+    "master/LICENSE.md (11345 B)"
+   ],
+   "disyuncion": false
+  }
+ ],
+ "nuevos_sin_concesion": [
+  "MobilithekDE/AFIR-DATEX-II-Recharging-Profil",
+  "osoc16/mobylink",
+  "datex2-tools/datex2-publications-issues",
+  "esri-es/datex2-geojson-converter",
+  "Jugendhackt/APTR-Elescore-IFOPTifier",
+  "OpenTransitHub/Trainboard-App",
+  "mphasize/vbb-hafas-docs",
+  "hemulens/Public-Transport-Monitor-Berlin",
+  "akloeckner/hacs-hafas",
+  "nocontent06/oebb.transport.rest",
+  "skinkie/hafasreader",
+  "traines-source/db-hafas-gtfs-stops-mapping",
+  "lkbarcelos/atpco_glossary_scraping",
+  "PinedaMB/json-ATPCO-codes",
+  "HTNG/htng-express",
+  "HTNG/Lightweight-Messaging",
+  "HTNG/OpenAPI",
+  "VDVde/VDV301",
+  "CatoLynx/pyIBISv2",
+  "VDVde/VDV463",
+  "RWTH-i5-IDSG/ticketserver",
+  "laidig/vdv-453-doc",
+  "VDVde/VDV-435-IoM",
+  "UlmApi/freeVDV421",
+  "prazska-integrovana-doprava/VDV301CZ"
+ ],
+ "reparto_de_familias_en_las_filas_nuevas": {
+  "Apache-2.0": 7,
+  "DESCONOCIDA": 2,
+  "MIT": 13,
+  "GPL-2.0": 1,
+  "ISC": 10,
+  "GPL-3.0": 3,
+  "Apache-2.0 / DESCONOCIDA": 1
+ }
+}
