@@ -14,6 +14,44 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 100: **las 30 huellas reproducen 30 de 30 y `rstrip()` rompe 27** — el mecanismo es el salto de línea final, no una rareza del `riege`, y la refutación de la pasada depende de la UNIDAD de conteo
+
+**Plano:** la nominación 1 de la 99 (re-comprobar las huellas con el método de la 98). **Denominador corregido
+antes de sellar: 30 afirmaciones, no las 26 que la nominación hereda** — la 99 publicó 4 nuevas al contar las
+suyas (`100-M2`).
+
+| medida | resultado | bar sellado | veredicto |
+|---|---|---|---|
+| reproducen **sin** `rstrip()` | **30 de 30 = 100,0 %** | ≥ 27 | ✅ **ACIERTO** |
+| `rstrip()` **cambia** la huella | **27 de 30 = 90,0 %** | ≥ 27 | ✅ **ACIERTO**, justo en el bar |
+| de ésas, con **>1** blanco final | **6** | ≤ 5 | 🔴 **REFUTADA** |
+
+🔑 **Distribución de blancos finales: `0 → 3` · `1 → 21` · `2 → 6`.** Veintiuno de treinta terminan en
+exactamente un `\n`. **`rstrip()` no es un riesgo de borde: es el caso modal, y rompe el 90 %.** **La 98 no
+tuvo suerte al denunciar una sola huella — sólo re-comprobó un fichero.**
+
+🔴 **La refutación, y por qué se acepta:** las afirmaciones con >1 blanco son **6**; los **repositorios
+distintos**, **4**. El sobre selló la unidad «afirmaciones», así que **REFUTADA**. ⇒ `Patrón 135`.
+**Y el rasgo no era del `riege`:** los nuevos son `slasert/DarkPatternGuard` y
+`stuartemiddleton/floraguard_crawler`.
+
+**Agentes nuevos esta pasada: CERO por el canal regional (decimoséptima consecutiva).** El único repositorio
+nuevo de las ocho consultas **no es un agente** y está en `verticals/solutions.md`.
+⚠️ **`yealexchen/flyai`, vigesimoprimera aparición**, mismo *«MIT»* de README, **sigue sin concesión en el
+árbol**. **Fila sin cambios.**
+
+> **Serie de ruido #40** (`compose/pasada100_serie_ruido.py`). 🔴 **El id se DERIVA en código, no se lee del
+> campo de flota:** `rotation.json` dice `travel: 23`, el máximo LEÍDO EN LOS FICHEROS por la forma de
+> publicación del rótulo vivo es **#39**, y se publica desde **max(23, 39) + 1 = #40**. **Duodécima pasada de
+> flota en que el campo miente, y siempre POR DEBAJO: va 16 ids por debajo.**
+> **Agujas de esta pasada, continuando la LEY DEL ACRÓNIMO sobre el plano de la 100** (la lectura de la versión
+> de la concesión): `scancode-toolkit` —nombre propio largo, y **la** herramienta canónica del plano— contra
+> `version`, palabra común corta y literalmente lo que `100-P2` devuelve a 95 celdas.
+> **Resultado: `scancode-toolkit` `total_count` = 33, **0 FUERTES**; `version` `total_count` = 941.487,
+> **0 FUERTES**.** 🔑 **La ley NO queda discriminada esta pasada y se dice: las dos agujas dieron 0, así que
+> el contraste largo/corto no se pudo medir.** 📌 **Un canal que da 0 por los dos extremos no confirma la ley —
+> sólo confirma que ninguna de las dos agujas es un canal de inventario de travel.**
+
 ## 2026-12-29 — pasada 99: **la huella que la 98 declaró rota REPRODUCE — y el fallo era `rstrip()` de dos saltos de línea**: 26 de 26 huellas publicadas se re-comprueban al byte
 
 > **Serie de ruido #39** (`compose/pasada99_serie_ruido.py`). 🔴 **El id se DERIVA en código, no se lee del

@@ -7176,3 +7176,79 @@ no estuviera ya aquí. **Las 4 regionales: 0, decimosexta pasada consecutiva.** 
 arriba — **`99-P4b` REFUTADA**, y es la primera vez en tres pasadas que el canal global produce.
 ⚠️ **`yealexchen/flyai` vuelve por vigésima vez** con el mismo *«MIT»* de README: **38 sondas, 0 concesiones.**
 **No se le cambia la fila.**
+
+## 🥇🥇🥇 Pasada 100 (2026-12-29) — **las 30 huellas publicadas reproducen 30 de 30, y `rstrip()` rompe 27 de ellas: el mecanismo es el SALTO DE LÍNEA FINAL, no una rareza del `riege`**
+
+> **Lo que esta pasada añade a la tabla:** ninguna fila nueva de agente por el canal regional (**decimoséptima
+> pasada consecutiva**), **una** por el canal global, y **cinco filas EUPL corregidas con su versión**.
+> **Cero filas de relleno.**
+
+### 🥇 `100-P1a`/`100-P1c` — la integridad del corpus de huellas, sobre el denominador CORREGIDO
+
+La nominación 1 de la 99 preguntaba por **«las 26 huellas»**. **Re-derivado antes de sellar: son 30**
+(`100-M2` = 21 del canal 1 + 9 del canal 2). **La 99 publicó 4 afirmaciones nuevas al contar las suyas**, así
+que heredar el 26 habría medido el **86,7 %** del denominador y llamado «26 de 26» a un resultado parcial.
+
+| medida | resultado | bar sellado | veredicto |
+|---|---|---|---|
+| reproducen **sin** `rstrip()` (bytes tal como se sirven) | **30 de 30 = 100,0 %** | ≥ 27 | ✅ **ACIERTO** |
+| `rstrip()` **cambia** la huella | **27 de 30 = 90,0 %** | ≥ 27 | ✅ **ACIERTO** (justo en el bar) |
+| de ésas, con **más de un** blanco final | **6** | ≤ 5 | 🔴 **REFUTADA** |
+
+🔑 **EL MECANISMO, MEDIDO:** la distribución de **blancos finales** es **0 → 3 ficheros · 1 → 21 · 2 → 6**.
+**Veintiuno de los treinta terminan en exactamente un `\n`**, y `rstrip()` se lo come. 🔴 **Por eso
+`rstrip()` no es un riesgo ocasional: es una normalización que rompe el 90 % de las huellas de este corpus.**
+**La 98 no «tuvo suerte» al denunciar una sola — sólo re-comprobó un fichero.**
+
+**Los 3 que `rstrip()` NO cambia son los que no tienen blanco final que quitar:**
+[`AircraftNoiseModeling/aircraft-noise`](https://github.com/AircraftNoiseModeling/aircraft-noise) (35.148 B,
+`8b1ba204bb69`, GPL-3.0) y [`eurocontrol/pybada`](https://github.com/eurocontrol/pybada) (13.826 B,
+`469bc06528d4`). 🔑 **Obligación 22 otra vez: el texto canónico de la GPL-3.0 aparece aquí a 35.148 B SIN salto
+final y a 35.134 B CON él (`ramonvanschaik/ssim`, `rok/ssim`). Ni el tamaño ni el hash son propiedad de la
+licencia — son propiedad del FICHERO.**
+
+### 🔴 `100-D4` — la refutación de `100-P1b` depende de la UNIDAD, y la unidad estaba en el sello
+
+Las afirmaciones con más de un blanco final son **6**; los **repositorios distintos** que las producen son
+**4** — `riege/one-record-converter` y `riege/cargoxml-jaxb` **aparecen dos veces cada uno**, en `agents/top.md`
+y en `agents/trending.md`, con la misma huella `a217930c3503`.
+
+| unidad | medido | bar ≤ 5 | veredicto |
+|---|---|---|---|
+| **afirmaciones** (lo que el sobre dice) | **6** | | 🔴 **REFUTADA** |
+| repositorios distintos | **4** | | ✅ habría sido ACIERTO |
+
+🔑 **El mismo dato da veredictos OPUESTOS según la unidad, y el sobre sella «afirmaciones»: la refutación se
+acepta tal cual.** ⇒ **obligación 119, propuesta por esta pasada: UNA COTA SE SELLA CON SU UNIDAD DE CONTEO, O
+NO ES PUNTUABLE.** 🔴 **De los 4 repos, 2 son el par `riege` que la 99 ya señaló; los NUEVOS son
+[`slasert/DarkPatternGuard`](https://github.com/slasert/DarkPatternGuard) y
+[`stuartemiddleton/floraguard_crawler`](https://github.com/stuartemiddleton/floraguard_crawler).** **El rasgo
+«dos blancos finales» no era particular del `riege`.**
+
+### 📌 Afirmaciones duplicadas: 30 afirmaciones, 24 repositorios
+
+**Seis repositorios se afirman dos veces** (`riege/one-record-converter`, `riege/cargoxml-jaxb`,
+`lambda-twelve/one-record`, `AircraftNoiseModeling/aircraft-noise`, `unseen1980/awesome-travel`,
+`n8n-io/n8n`). 🔴 **Y `lambda-twelve/one-record` se afirma con DOS ficheros distintos** —11.357 B
+`c71d239df917` (Apache-2.0 canónico) y 1.117 B `0928897b53c4`— **y los dos reproducen.** **No es una
+contradicción: son dos ficheros de concesión del mismo repositorio, y la obligación 117 es lo único que permite
+saberlo.**
+
+**Textos canónicos compartidos entre repositorios distintos** (el mismo par bytes/hash):
+`35.134 B 8cb3fb032c19` → `ramonvanschaik/ssim` + `rok/ssim` · `1.873 B a217930c3503` → los dos `riege` ·
+`11.357 B c71d239df917` → `lambda-twelve/one-record` + `russellporter/openskimap.org`.
+🔑 **`retail` `89-D4` tenía razón y aquí se confirma: un cuerpo repetido NO es un doble conteo — es el mismo
+texto de licencia publicado por repositorios distintos.**
+
+### 📌 Lo que esta pasada NO escribe en la tabla, y por qué
+
+🔴 **Cero filas de relleno.** De los candidatos que devolvieron las ocho consultas obligadas, **todos los de
+travel ya estaban publicados aquí** y se comprobó **con `grep` antes de escribir nada**: `yealexchen/flyai`
+(98 menciones), `TelivityAI/otaip` (27), `virajmishra1/wander-agent` (28), `alibaba-flyai/flyai-skill` (54),
+`michaelpersonal/trip-optimizer` (26), `pydevcasts/travelai` (21), `Trunks820/Yuntu` (20),
+`zero-to-mastery/travel-guide` (16), `RajveerSingh-24/ai_travel_agent` (15),
+`carlyrichmond/context-engineering-ai-agent` (7).
+⚠️ **`yealexchen/flyai` vuelve por vigesimoprimera vez** con el mismo *«MIT»* de README: **sigue sin concesión
+en el árbol. No se le cambia la fila.**
+📌 **El único repositorio nuevo de la pasada NO es un agente y se escribe en `verticals/solutions.md`**, que es
+donde le toca: es un back-office de agencia, no un agente.

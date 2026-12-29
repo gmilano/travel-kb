@@ -1,0 +1,19 @@
+{
+ "serie": 40,
+ "campo_flota": 23,
+ "maximo_leido": 39,
+ "agujas": {
+  "scancode-toolkit": {
+   "total_count": 33,
+   "pagina": 30,
+   "fuertes": [],
+   "debiles": []
+  },
+  "version": {
+   "total_count": 941487,
+   "pagina": 30,
+   "fuertes": [],
+   "debiles": []
+  }
+ }
+}

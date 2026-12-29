@@ -7294,3 +7294,91 @@ que *«el escalón de 4 ficheros añade 131»*. **Medido con la misma definició
 (`slasert/DarkPatternGuard`, `rok/ssim`): **la ausencia en el índice de búsqueda no es ausencia del
 repositorio**, que es lo que `89-P3`/`retail` ya midió por la vía del renombrado.
 📌 **`gmilano/travel-kb` hubo que adjuntarlo con `add_repo(access:push)`: presupuéstese, cuarta pasada.**
+
+## 🔍 Pasada 100 (2026-12-29) — **57 de 60 bases citadas con familia desnuda recuperan su VERSIÓN leyendo el fichero, y 15 de ellas resultan recíprocas fuertes**
+
+> **El plano:** la nominación 3 de la 99 — *«devolver a las filas su versión»*. **Son filas NOMBRADAS, que es
+> lo que `retail` `89-P6` midió que vale más que la narrativa.**
+
+### El denominador, re-derivado antes de sellar (obligación 116)
+
+| identificador | definición | valor |
+|---|---|---|
+| `100-M3` | celdas que publican una familia **versionada** sin versión | **95** |
+| `100-M3a` | de ellas, filas que **nombran** un repositorio | **87** |
+| `100-M3b` | **repositorios distintos** nombrados | **60** |
+
+🔴 **La regla que la 99 aplicó sin escribirla, y que esta pasada enuncia:** una celda sólo es defectuosa si su
+familia **tiene versiones incompatibles entre sí**. **`MIT`, `ISC`, `Unlicense`, `WTFPL` y `ODbL` no cuentan:
+no hay versión que omitir.** 🔑 **Sin esa distinción mi primera versión contó 1.343 celdas, de las cuales
+1.208 eran `MIT` — un «defecto» de 1.208 filas que no es un defecto** (`100-D2`, cazado antes de sellar).
+
+### Resultado: `100-P2` ✅ **ACIERTO a 158 % del bar** · `100-P2b` ✅ **ACIERTO a 415 %**
+
+| medida | resultado | bar sellado |
+|---|---|---|
+| repositorios con **versión leída en sus bytes** | **57 de 60 = 95,0 %** | ≥ 36 |
+| filas **corregibles** nombrando repo + versión | **83 de 87 = 95,4 %** | ≥ 20 |
+
+🔑 **Y aquí esta pasada se aplica la lección de `retail` `89-P1` a sí misma: clearar un bar al 158 % y al 415 %
+no es una buena medida — es un bar mal puesto.** **El valor de `100-P2` no está en el veredicto sino en las
+83 filas que quedan nombradas**, y el bar debió sellarse mucho más alto.
+
+**Por canal de resolución** — y los canales **no** son intercambiables:
+
+| canal | n | qué lee |
+|---|---|---|
+| `titulo-version-leida` | **33** | la línea `Version N.N` de la cabecera (Apache, MPL, OSL, AFL) |
+| `titulo-78` | **15** | el lector heredado `pasada78_licencia_por_titulo.py` (familias GNU) |
+| `titulo-extra` | **8** | EUPL y CC BY, que ese lector no cubría |
+| `estructura-bsd` | **1** | **las condiciones numeradas**, no el título |
+
+🔴 **`99-D7` APLICADO LITERAL:** *«esta KB YA TIENE un lector por TÍTULO y escribí uno peor teniéndolo.»* Esta
+pasada **importa** `pasada78_licencia_por_titulo.py` y sólo le añade lo que no cubre. **Sus 8 controles
+—positivos y negativos— pasan, y 3 demuestran la divergencia título/blob que motivó la obligación 1.**
+
+**Reparto de familias recuperadas:** `Apache-2.0` **29** · `GPL-3.0` **11** · `EUPL-1.2` **5** · `MPL-2.0` **4**
+· `AGPL-3.0` **4** · `CC BY-4.0` **2** · `CC BY-3.0` **1** · `BSD-3-Clause` **1**.
+
+🔴 **15 de 57 (26,3 %) son recíprocas fuertes** —11 `GPL-3.0` y 4 `AGPL-3.0`— **publicadas hasta hoy como `GPL`
+y `AGPL` a secas**. **Para una base que se despliega como SaaS, la `AGPL-3.0` alcanza el uso en red**: cuatro
+filas que parecían inventario son, nombradas, una decisión de arquitectura. Las cuatro:
+[`JannikHerter/openwebmap`](https://github.com/JannikHerter/openwebmap) ·
+[`liketrek/TREK`](https://github.com/liketrek/TREK) ·
+[`s60sc/ESP32_RFID_Reader`](https://github.com/s60sc/ESP32_RFID_Reader) ·
+[`yenbuilds/flightfabric-desktop`](https://github.com/yenbuilds/flightfabric-desktop).
+
+### 🥇 `100-D1` — **la línea de título de una CC BY no contiene ni «Creative» ni «Commons»**
+
+Mi primer patrón de CC BY era `Creative Commons Attribution`, y **las tres celdas de CC BY salieron «SIN LÍNEA
+DE TÍTULO»**. Leídos los ficheros:
+
+| repositorio | línea 1 | versión real |
+|---|---|---|
+| [`digital-cargo/good-practice-shipment-tracking`](https://github.com/digital-cargo/good-practice-shipment-tracking) | `Attribution 4.0 International` | **CC BY-4.0** |
+| [`transitland/transitland-atlas`](https://github.com/transitland/transitland-atlas) | `Attribution 4.0 International` | **CC BY-4.0** |
+| [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `Creative Commons Legal Code` → línea 2 `Attribution 3.0 Unported` | **CC BY-3.0** |
+
+🔑 **El nombre de la licencia vive en `Attribution` + la versión, y `Creative Commons Legal Code` es un
+ENCABEZADO DE SERIE, no el título.** **Es `Patrón 130` otra vez: busqué la familia por el nombre con que YO la
+llamo, no por el nombre con que el fichero se llama a sí mismo.** Arreglado con **3 controles positivos y 1
+negativo** antes de re-correr. 🥇 **Y el arreglo produjo justo lo que la nominación 3 pedía: `MobilityData/gbfs`
+es CC BY-3.0 y las otras dos CC BY-4.0 — dos versiones distintas dentro de la misma familia desnuda**, y
+**`gbfs` es uno de los sustratos que esta KB más cita.**
+
+### 🔴 Los 3 que NO resuelven, con su sonda declarada (obligación 82)
+
+**44 sondas cada uno (22 grafías × 2 ramas) y ninguna devuelve 200:**
+[`eblondel/rsdmx`](https://github.com/eblondel/rsdmx) · [`eurostat/restatapi`](https://github.com/eurostat/restatapi) ·
+[`nightingaleproject/ruby-ije`](https://github.com/nightingaleproject/ruby-ije).
+📌 **Se escribe «SIN CONCESIÓN LEGIBLE EN 44 SONDAS», no «sin licencia»**: los tres existen y resuelven; lo que
+falta es **el fichero en las grafías y ramas probadas**. 🔑 **Y esta KB ya pagó por confundir las dos cosas:
+`unseen1980/awesome-travel` apareció en el intento 20 de 38, en `LICENCE` británico.**
+
+### 📌 Límites de fuente medidos en esta pasada
+
+✅ **FUNCIONA:** `raw.githubusercontent.com` · `git ls-remote` · `gh api search/repositories` (devuelve
+`license.spdx_id`, `stargazers_count`, `pushed_at`) · `WebSearch` (las 8 consultas).
+🔴 **NO FUNCIONA:** `curl -sI` (**403, vigesimosegunda pasada** — se usa `curl -s -o … -w '%{http_code}'`) ·
+`gh api repos/{slug}` (403 para repos ajenos).
+📌 **`gmilano/travel-kb` hubo que adjuntarlo con `add_repo(access:push)`: presupuéstese, quinta pasada.**

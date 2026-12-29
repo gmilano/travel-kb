@@ -1,0 +1,383 @@
+{
+ "total": 704,
+ "censo": {
+  "DECLARACION_REPO": 126,
+  "PROSA_SIN_SUJETO": 493,
+  "META_DISCURSO": 79,
+  "MIXTA": 6
+ },
+ "muestra": {
+  "DECLARACION_REPO": 9,
+  "META_DISCURSO": 10,
+  "PROSA_SIN_SUJETO": 40,
+  "MIXTA": 1
+ },
+ "p": 0.15,
+ "ic": [
+  0.0596484643185297,
+  0.24035153568147027
+ ],
+ "estimacion": 105.6,
+ "muestra_lineas": [
+  [
+   "repos/foundations.md",
+   2841,
+   "DECLARACION_REPO",
+   "`ApertureLabsLtd/RFIDler`: su `COPYING` de raíz (776 B `bc0eeaa9b602`) **no concede nada**. Dice"
+  ],
+  [
+   "intel/trends.md",
+   6097,
+   "META_DISCURSO",
+   "justamente la que no concede nada. Por eso §297 era cierto, y ahora se sabe POR QUÉ.**"
+  ],
+  [
+   "intel/trends.md",
+   5370,
+   "DECLARACION_REPO",
+   "`shuji-bonji/houki-egov-mcp` MIT, `groundcobra009/hourei-mcp-server` 49 ★ sin licencia) más un archivo"
+  ],
+  [
+   "repos/foundations.md",
+   5982,
+   "PROSA_SIN_SUJETO",
+   "discrepar.** Un censo de ficheros lee `asterix-rs` como sin licencia y se equivoca; uno de insignias lo lee"
+  ],
+  [
+   "intel/market.md",
+   15952,
+   "PROSA_SIN_SUJETO",
+   "de todo el plano donde LATAM puede pasar de ausente a presente sin depender de un regulador.**"
+  ],
+  [
+   "intel/market.md",
+   10069,
+   "DECLARACION_REPO",
+   "de ruido de §278 — restándolo queda **un** repo real, `melodyne/laf-server` (93 ★, sin licencia,"
+  ],
+  [
+   "intel/trends.md",
+   1815,
+   "PROSA_SIN_SUJETO",
+   "- **Internacional — capa de ancla de confianza: 8★ en cinco repos**, dos **sin licencia**, uno"
+  ],
+  [
+   "intel/trends.md",
+   13607,
+   "PROSA_SIN_SUJETO",
+   "ausente no se paga una vez: se paga por consumidor y para siempre.**"
+  ],
+  [
+   "agents/trending.md",
+   3821,
+   "PROSA_SIN_SUJETO",
+   "(sin licencia, hackathon BNB Bangkok 2026) monetiza el **valor temporal** del reintegro bloqueado:"
+  ],
+  [
+   "intel/trends.md",
+   17307,
+   "META_DISCURSO",
+   "`85-D1`). Sepárese **«no existe»** de **«existe y no concede»** *en el propio instrumento*."
+  ],
+  [
+   "agents/trending.md",
+   4791,
+   "DECLARACION_REPO",
+   "`dheeraj25406/disruption-desk` (sin licencia). **Métrica nueva: seis repos del plano tienen"
+  ],
+  [
+   "agents/trending.md",
+   1584,
+   "PROSA_SIN_SUJETO",
+   "ilegible no es un fichero ausente, y un recuento de ilegibles SIN SU LISTADO CRUDO es una silencio con"
+  ],
+  [
+   "intel/trends.md",
+   5383,
+   "DECLARACION_REPO",
+   "`satou-aaaaa/otoshimono-kimari` (47 ficheros, 658.890 B, **0 ★**, **sin licencia** bajo 15 variantes en"
+  ],
+  [
+   "repos/trending.md",
+   5666,
+   "PROSA_SIN_SUJETO",
+   "GPL, uno LGPL-o-pago, uno sin licencia, uno GPL). **El más estrellado del mundo"
+  ],
+  [
+   "agents/top.md",
+   5437,
+   "PROSA_SIN_SUJETO",
+   "El único no-APAC es también el único sin licencia. **Un encargo de viaje que quiera partir de agentes abiertos"
+  ],
+  [
+   "compose/patterns.md",
+   8906,
+   "PROSA_SIN_SUJETO",
+   "🔴 **Trampa 2 — un fichero ilegible no es un fichero ausente.** El corpus de operadores reales más grande del"
+  ],
+  [
+   "compose/patterns.md",
+   7826,
+   "PROSA_SIN_SUJETO",
+   "`delay repay` **2 de 53 (3,8%)**, ambos **sin licencia**; `train delay prediction` **0 de 100**;"
+  ],
+  [
+   "repos/trending.md",
+   636,
+   "PROSA_SIN_SUJETO",
+   "`Apache-2.0`, `CC-BY-3.0`, `MIT-0`, `NLOD-2.0`, `CC-BY-1.0` 1 cada uno. **2.522 fuentes sin declaración y 279"
+  ],
+  [
+   "intel/market.md",
+   7312,
+   "META_DISCURSO",
+   "HTTP 422, declarado NO RESUELTO y no «ausente»** (obligación 7)."
+  ],
+  [
+   "repos/trending.md",
+   3045,
+   "META_DISCURSO",
+   "POSITIVO, y es el peligroso: habría publicado como Apache-2.0 un repo sin concesión alguna.**"
+  ],
+  [
+   "intel/market.md",
+   1246,
+   "PROSA_SIN_SUJETO",
+   "de 0★ y **sin licencia**. Es el único plano de los diecinueve donde la obligación nombra un"
+  ],
+  [
+   "repos/trending.md",
+   621,
+   "PROSA_SIN_SUJETO",
+   "## 2026-12-28 — pasada 91: **el catálogo de 358★ declara CERO licencias por fila y el agregador de 794★ declara 1.514** — y `transitous` llevaba dos pasadas mal"
+  ],
+  [
+   "repos/foundations.md",
+   6179,
+   "META_DISCURSO",
+   "15; 33 MIT, 40 sin licencia; permisivas 37 %.** 🔴 **Esto REFUTA la mitad de `80-P2`**, que predijo dominio de"
+  ],
+  [
+   "repos/foundations.md",
+   2806,
+   "PROSA_SIN_SUJETO",
+   "### ★★★ Modo de fallo de licencia 17.º: **la licencia que sólo vive en las cabeceras — y que es PEOR que ausente**"
+  ],
+  [
+   "repos/foundations.md",
+   6934,
+   "META_DISCURSO",
+   "`master` y NO en `main`.** **Con una sola rama sondeada habría salido publicado como «sin concesión», que es"
+  ],
+  [
+   "intel/market.md",
+   9883,
+   "DECLARACION_REPO",
+   "CodeIgniter**, con 0–6 estrellas y **mayoritariamente sin licencia** (ver `repos/foundations.md` y la"
+  ],
+  [
+   "intel/market.md",
+   12644,
+   "PROSA_SIN_SUJETO",
+   "**La única región donde el límite de tripulación nace de una LEY LABORAL, y la única ausente del"
+  ],
+  [
+   "compose/patterns.md",
+   5392,
+   "PROSA_SIN_SUJETO",
+   "*** SIN LICENCIA: se copia la FORMA del modelo, NO los datos ***"
+  ],
+  [
+   "intel/market.md",
+   17862,
+   "PROSA_SIN_SUJETO",
+   "2. **`truestars-vn` seguirá sin licencia y por debajo de 5★.** Si adquiere licencia permisiva,"
+  ],
+  [
+   "repos/trending.md",
+   721,
+   "MIXTA",
+   "🔴 **Y `public-transport/transitous`: 794★, empujado hoy, SIN CONCESIÓN en 40 sondas** — el repositorio más"
+  ],
+  [
+   "intel/market.md",
+   16860,
+   "PROSA_SIN_SUJETO",
+   "infringir**, y los dos repos que ya la escribieron (Corea, China) están sin licencia y con todos los"
+  ],
+  [
+   "intel/trends.md",
+   6596,
+   "PROSA_SIN_SUJETO",
+   "📌 **No es un plano copyleft: es un plano sin concesión. La distinción importa porque copyleft se"
+  ],
+  [
+   "intel/trends.md",
+   18942,
+   "PROSA_SIN_SUJETO",
+   "llevan la Licence Ouverte, que sería el caso de «esquema sin conceder / datos concedidos»**; **(d)**"
+  ],
+  [
+   "verticals/solutions.md",
+   1085,
+   "PROSA_SIN_SUJETO",
+   "listado no declara licencia**, así que **no entra** como pieza abierta."
+  ],
+  [
+   "intel/market.md",
+   14596,
+   "PROSA_SIN_SUJETO",
+   "con un dato sin licencia, LATAM parte de **registros CC-BY y de un Estado que ya puso el asistente dentro"
+  ],
+  [
+   "repos/foundations.md",
+   4420,
+   "PROSA_SIN_SUJETO",
+   "construyendo sobre un estándar abierto está construyendo sobre un espejo sin licencia.** 📌 **No es"
+  ],
+  [
+   "compose/patterns.md",
+   7838,
+   "PROSA_SIN_SUJETO",
+   "licencia» para un repo MIT.** Un falso «sin licencia» **falla en la dirección permisiva**."
+  ],
+  [
+   "compose/patterns.md",
+   6936,
+   "PROSA_SIN_SUJETO",
+   "produce valor, los `null` se descartan **en silencio**. Me borró **66 repos sin licencia** del"
+  ],
+  [
+   "agents/trending.md",
+   5057,
+   "PROSA_SIN_SUJETO",
+   "grande (2112★) está archivado y sin licencia verificable."
+  ],
+  [
+   "repos/foundations.md",
+   6205,
+   "META_DISCURSO",
+   "**sin fichero de licencia en 12 nombres, con la rama probada VIVA por `README.md`** (obligación 28 — no se"
+  ],
+  [
+   "agents/top.md",
+   1158,
+   "PROSA_SIN_SUJETO",
+   "### La capa de cumplimiento FTL: ocho repos, seis sin licencia, seis de un día"
+  ],
+  [
+   "compose/patterns.md",
+   3262,
+   "PROSA_SIN_SUJETO",
+   "consignatario presente, uno con email **ausente** y uno con *Verified Known Consignor* en lugar de"
+  ],
+  [
+   "intel/market.md",
+   16246,
+   "DECLARACION_REPO",
+   "mayormente SIN LICENCIA** — `rodrigodsluz/redemet-api` (1★, sin fichero, 2021-12-04),"
+  ],
+  [
+   "repos/foundations.md",
+   2934,
+   "PROSA_SIN_SUJETO",
+   "De 12 repos distintos: **7 MIT** (4 de ellos por convención R, invisibles para GitHub), **1 BSD-3-Clause**, **1 CC-BY-4.0** (no apta para software), **1 sin lic"
+  ],
+  [
+   "intel/trends.md",
+   19488,
+   "PROSA_SIN_SUJETO",
+   "repositorio publica ~24.000 filas de tabla bajo ninguna concesión.** **Bloqueo nombrado, decisión del"
+  ],
+  [
+   "repos/foundations.md",
+   4562,
+   "PROSA_SIN_SUJETO",
+   "allí había concesión sin atribución; aquí atribución sin concesión. Y explica el `NOASSERTION`"
+  ],
+  [
+   "repos/foundations.md",
+   7077,
+   "PROSA_SIN_SUJETO",
+   "código que lo rodea**. 🔴 **Esta KB lo tenía archivado como «sin concesión».** El coste de ese"
+  ],
+  [
+   "repos/foundations.md",
+   4873,
+   "PROSA_SIN_SUJETO",
+   "(*«cut from the Bus Open Data Service file. Open Government Licence»*, sin licencia)."
+  ],
+  [
+   "agents/top.md",
+   3585,
+   "PROSA_SIN_SUJETO",
+   "cinco piezas sin licencia — **entre ellas las dos de APAC, que son el 83 % de las estrellas de la"
+  ],
+  [
+   "compose/patterns.md",
+   10010,
+   "META_DISCURSO",
+   "3. **Para los «sin licencia», exigir la prueba de rama viva** (obligación 28) antes de escribirlo en un informe:"
+  ],
+  [
+   "repos/trending.md",
+   3610,
+   "META_DISCURSO",
+   "🔴 **Regla: en un plano cuyo repo líder está muerto y sin licencia, el ORDEN DE BÚSQUEDA es una trampa."
+  ],
+  [
+   "intel/trends.md",
+   5171,
+   "META_DISCURSO",
+   "forma: lector, contendiente, obligado ausente.**"
+  ],
+  [
+   "intel/market.md",
+   15827,
+   "DECLARACION_REPO",
+   "- 🔴 [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) — **VIVO y SIN CONCESIÓN por DÉCIMA pasada"
+  ],
+  [
+   "agents/trending.md",
+   5184,
+   "DECLARACION_REPO",
+   "- `y8y-hq/llms-txt-for-hotels` — **sin licencia**, creado 2026-09-13."
+  ],
+  [
+   "compose/patterns.md",
+   4802,
+   "PROSA_SIN_SUJETO",
+   "modelo de datos LEÍDO de Crunchospitality/tip-out-truth (SIN LICENCIA: leer, no importar)"
+  ],
+  [
+   "intel/trends.md",
+   18941,
+   "PROSA_SIN_SUJETO",
+   "netex-fr`**, donde el Estado francés publica el PERFIL sin concesión — **mídase si sus DATASETS en el PAN"
+  ],
+  [
+   "agents/top.md",
+   6152,
+   "PROSA_SIN_SUJETO",
+   "que la superficie de agente la abría un regulador tarde o un voluntario sin licencia. Aquí la abre el"
+  ],
+  [
+   "compose/patterns.md",
+   3832,
+   "PROSA_SIN_SUJETO",
+   "incorporarlo sin licencia.**"
+  ],
+  [
+   "repos/trending.md",
+   4585,
+   "PROSA_SIN_SUJETO",
+   "**El 30.º invierte el signo del riesgo**: es el primer modo de la flota en que «sin licencia» oculta"
+  ],
+  [
+   "compose/patterns.md",
+   4503,
+   "PROSA_SIN_SUJETO",
+   "grupo escolar, niño solo, tutela, consentimiento negado, progenitor inalcanzable). **Sin licencia:"
+  ]
+ ]
+}

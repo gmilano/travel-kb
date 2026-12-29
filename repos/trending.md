@@ -13,6 +13,34 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 100: **57 de 60 bases con «familia desnuda» recuperan su VERSIÓN leyendo el fichero** — 15 resultan recíprocas fuertes, y la línea de título de una CC BY no dice «Creative Commons»
+
+**Plano:** la nominación 3 de la 99 — *devolver a las filas su versión*. **Filas NOMBRADAS, no narrativa.**
+
+| medida | resultado | bar sellado | veredicto |
+|---|---|---|---|
+| repositorios con versión **leída en sus bytes** | **57 de 60 = 95,0 %** | ≥ 36 | ✅ **ACIERTO** (158 % del bar) |
+| filas **corregibles** nombrando repo + versión | **83 de 87 = 95,4 %** | ≥ 20 | ✅ **ACIERTO** (415 % del bar) |
+
+🔑 **Y se dice lo que eso significa, aplicando `retail` `89-P1` a mí mismo: clearar un bar al 158 % y al 415 %
+no es una buena medida, es un bar mal puesto.** **El valor está en las 83 filas nombradas, no en el veredicto.**
+
+**Recuperado:** `Apache-2.0` **29** · `GPL-3.0` **11** · `EUPL-1.2` **5** · `MPL-2.0` **4** · `AGPL-3.0` **4** ·
+`CC BY-4.0` **2** · `CC BY-3.0` **1** · `BSD-3-Clause` **1**.
+🔴 **15 de 57 (26,3 %) son recíprocas fuertes** publicadas hasta hoy como `GPL` y `AGPL` a secas. **La
+`AGPL-3.0` alcanza el uso en red: cuatro filas de inventario eran una decisión de arquitectura.**
+
+🥇 **`100-D1`, defecto mío:** busqué CC BY por `Creative Commons Attribution` y **las tres celdas salieron «sin
+línea de título»**. La línea 1 real es **`Attribution 4.0 International`** — **no contiene ni «Creative» ni
+«Commons»**; en `MobilityData/gbfs` la línea 1 es `Creative Commons Legal Code`, **un encabezado de serie**, y
+la 2 dice `Attribution 3.0 Unported`. **Es `Patrón 130`: busqué la familia por el nombre con que YO la llamo.**
+🥇 **El arreglo dio el hallazgo: `gbfs` es CC BY-3.0 y las otras dos CC BY-4.0 — dos versiones en la misma
+familia desnuda, y `gbfs` es de los sustratos que esta KB más cita.**
+
+🔴 **Los 3 que no resuelven, con la sonda declarada (obligación 82):** `eblondel/rsdmx`, `eurostat/restatapi`,
+`nightingaleproject/ruby-ije` — **«SIN CONCESIÓN LEGIBLE EN 44 SONDAS» (22 grafías × 2 ramas), que no es lo
+mismo que «sin licencia»**: los tres existen y `ls-remote` resuelve.
+
 ## 2026-12-29 — pasada 99: **la API de GitHub no se EQUIVOCA: se CALLA** — 16 de 16 aciertos donde afirma, 0 discrepancias, 7 silencios; y el único repo nuevo del mes declaraba en `LICENCE`, la grafía británica
 
 ### 🥇🥇 `99-P5` REFUTADA, y la refutación corrige el relato de esta propia KB

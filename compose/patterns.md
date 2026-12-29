@@ -12017,3 +12017,104 @@ es una **disyunción** (el licenciatario elige ⇒ **amplía** lo utilizable) y 
 
 🔑 **La lección de tipo, que esta KB lleva cinco pasadas pagando: estrechar crea el falso negativo simétrico.
 No se resuelve eligiendo bando — se resuelve MIDIENDO las dos direcciones y publicando el coste.**
+
+## Patrón 134 — **«`rstrip()` no normaliza una huella: la rompe»**: cómo se re-comprueba integridad sin fabricar el fallo
+
+**Problema.** Se quiere verificar que una huella sha256 publicada sigue describiendo el mismo fichero. La
+tentación es «normalizar» antes de hashear, y `strip()`/`rstrip()` parece inofensivo.
+
+**Medido en esta KB, 30 afirmaciones de huella:**
+
+| qué | n | % |
+|---|---|---|
+| reproducen hasheando los bytes **tal como se sirven** | **30 de 30** | 100,0 % |
+| la huella **cambia** si se hashea con `rstrip()` | **27 de 30** | **90,0 %** |
+| ficheros que terminan en **exactamente un** blanco | **21 de 30** | 70,0 % |
+
+**Receta.**
+```python
+# ✅ CORRECTO: Patrón 131 -- los bytes TAL COMO SE SIRVEN
+h = hashlib.sha256(cuerpo).hexdigest()
+
+# 🔴 ROMPE EL 90 % DE LAS HUELLAS DE ESTE CORPUS
+h = hashlib.sha256(cuerpo.rstrip()).hexdigest()
+```
+🔑 **Por qué el 90 % y no un puñado: un fichero de texto bien formado termina en `\n`, y `rstrip()` se lo
+come.** No es un riesgo de borde — es el caso MODAL. **Los únicos 3 que sobreviven son los que no tienen blanco
+final que quitar**, y entre ellos está el texto canónico de la GPL-3.0 **a 35.148 B sin salto**, cuando el mismo
+texto aparece en otros repos **a 35.134 B con él**.
+🔴 **Corolario (obligación 22, cuarta confirmación): el par (bytes, sha256) es propiedad del FICHERO, no de la
+licencia.** Dos repos con «la misma» GPL-3.0 difieren en 14 bytes.
+📌 **Si hace falta comparar texto a través de ficheros, normalícese POR PALABRAS** (`normalizar()` de
+`pasada78_licencia_por_titulo.py`) **y publíquese como observable DISTINTO de la huella** — nunca en su lugar.
+
+## Patrón 135 — **«Una cota se sella con su unidad de conteo»**: cómo se evita que el mismo dato dé dos veredictos
+
+**Problema.** `100-P1b` selló *«los que tienen más de un blanco final son ≤ 5»*. Medido:
+
+| unidad | valor | veredicto contra el mismo bar |
+|---|---|---|
+| **afirmaciones** | **6** | 🔴 REFUTADA |
+| **repositorios distintos** | **4** | ✅ ACIERTO |
+
+La diferencia son **duplicados legítimos**: `riege/one-record-converter` y `riege/cargoxml-jaxb` están afirmados
+**dos veces cada uno** (en `agents/top.md` y en `agents/trending.md`), con la misma huella.
+
+**Receta.** Al sellar una cota numérica, escríbase la unidad **en la propia predicción**:
+```
+🔴 MAL : "los que tienen más de un blanco final son <= 5"
+✅ BIEN: "las AFIRMACIONES con más de un blanco final son <= 5
+          (unidad: afirmación, no repositorio; hay 30 afirmaciones sobre 24 repos)"
+```
+🔑 **Aquí la refutación se aceptó porque el sobre decía «afirmaciones».** Si no lo hubiera dicho, **el veredicto
+se habría elegido después de ver el número**, que es exactamente lo que un sobre existe para impedir.
+⇒ **obligación 119.** 📌 **Y nótese que la unidad correcta depende de la pregunta:** para *«¿cuántas filas hay
+que arreglar?»* la unidad es la afirmación; para *«¿qué tiene de raro el `riege`?»* es el repositorio.
+
+## Patrón 136 — **«El dominio no vive en el slug»**: cómo no tirar la plataforma vertical que se está buscando
+
+**Problema.** Decidir si un repositorio pertenece a la industria mirando si una palabra de dominio aparece en
+`owner/repo`. Es barato, es estructural y **tiene un falso negativo que importa**.
+
+**El caso, medido esta pasada:**
+```
+imcody/ASP.NET-MVC-Customer-Billing-Management     -> FUERTE = False   (0 palabras de dominio)
+README: "CRM, Ticketing, Billing, Accounts & Payroll software for
+         Retail & Business Travel Agencies"  + Amadeus / Galileo / Sabre
+MIT verificado en master/LICENSE (1.075 B, ec7933fa4ceb) · 85 estrellas
+```
+**Receta — tres canales, en este orden, y cada uno con su fuerza declarada:**
+1. **slug** por SUBCADENA (es un identificador compuesto) → `FUERTE`.
+2. **descripción** por PALABRA (es prosa, `96-D5`) → `DÉBIL`.
+3. 🥇 **README por PALABRA, y es el que salva este caso** → `DÉBIL-README`.
+   Para un vertical, añádanse las **marcas del sector como vocabulario**: `amadeus`, `galileo`, `sabre`,
+   `gds`, `ndc`, `pms`, `bsp`, `iata`. 🔑 **Un back-office de agencia casi nunca dice «travel» en su nombre,
+   pero NO PUEDE no nombrar su GDS.**
+
+🔴 **No se promueva `DÉBIL` a `FUERTE`:** el falso positivo simétrico es `jdpangilinan02/family-book` —un árbol
+genealógico que entró por colisión de keyword— y esta KB ya lo pagó. **Se publican las tres clases y se cuenta
+cada una por separado.**
+📌 **Consecuencia de idioma, escrita en `intel/market.md` → `### LATAM`:** un filtro de slug **en inglés**
+vuelve invisible el inventario hispanohablante, que se nombra `facturacion-*`, `reservas-*` o por su stack.
+
+## Patrón 137 — **«La licencia que trae región»**: el único corte regional que un fichero de concesión permite
+
+**Problema.** Esta KB lleva cuatro pasadas sellando, **antes de medir**, que su plano principal **no tiene corte
+regional**: una huella sha256 no trae país, ni un SPDX, ni un `REUSE.toml`, ni un `rstrip()`. Es cierto —
+**con una excepción, encontrada sin buscarla.**
+
+**La excepción: `EUPL`.** La European Union Public Licence es, **por construcción**, un instrumento de la UE.
+De las 95 celdas de familia desnuda, **5 resolvieron a `EUPL-1.2`, y las 5 son organismos públicos europeos**:
+Eurostat · **INE de España** · **gematik (Alemania)** · **Fintraffic (Finlandia)** · ecosistema **DATEX II**.
+
+**Receta.**
+```
+ver EUPL  =>  origen UE / sector público europeo, con cola muy limpia
+NO ver EUPL  =>  NO SE INFIERE NADA
+```
+🔑 **La inferencia va en UNA dirección y se declara así.** No es un clasificador de región: es un **indicio
+asimétrico**. 🔴 **Y no se extienda a otras familias:** `Apache-2.0` (29 celdas), `GPL-3.0` (11) y `MPL-2.0` (4)
+**no traen región ninguna** y aparecen en las cuatro.
+📌 **Lo accionable para un engagement con sector público europeo:** la **EUPL-1.1** y la **EUPL-1.2** difieren en
+el artículo de compatibilidad; **la 1.2 admite combinar con AGPL-3.0 y la 1.1 no la lista.** **«EUPL» a secas
+no permite decidir si se puede integrar.** **Cinco filas de esta KB corregidas nombrándolas.**

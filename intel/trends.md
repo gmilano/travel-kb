@@ -21298,3 +21298,180 @@ Lo heredado de la 74–98, **y nuevo de la 99:** las **26 de 26** huellas y el m
    miles de filas bajo **ninguna concesión**. **Bloqueo nombrado, decisión del dueño.**
 7. ✅ **CERRADO, NO RE-NOMINAR:** la nominación 2 de la 98 (**huellas re-comprobadas: 26 de 26, §739**) · la 3
    (**manifiestos: 3 de 105, 0 conflictos, medido**) · la 5 (**el escalón de 4 ficheros: +131, reproduce**).
+
+## 742. 🥇🥇🥇 **`rstrip()` rompe el 90 % de las huellas de este corpus, y el mecanismo es el salto de línea final** — 2026-12-29, pasada 100
+
+La nominación 1 de la 99 preguntaba si la 98 *«tuvo suerte»* al denunciar una sola huella rota. **No tuvo
+suerte: sólo re-comprobó un fichero.**
+
+| medida | resultado |
+|---|---|
+| afirmaciones de huella, denominador **re-derivado** (`100-M2`) | **30** *(la nominación hereda «26»)* |
+| reproducen hasheando los bytes **tal como se sirven** | **30 de 30 = 100,0 %** |
+| la huella **cambia** al hashear con `rstrip()` | **27 de 30 = 90,0 %** |
+| blancos finales: `0` / `1` / `2` | **3** / **21** / **6** |
+
+🔑 **Veintiuno de los treinta ficheros terminan en exactamente un `\n`.** `rstrip()` se lo come, y la huella
+cambia. **No es un riesgo de borde: es el caso MODAL.** Los únicos 3 que sobreviven son los que **no tienen
+blanco final que quitar** — y entre ellos la GPL-3.0 **a 35.148 B sin salto**, cuando el mismo texto canónico
+aparece en otros repos **a 35.134 B con él**. ⇒ **`Patrón 134`**, y **obligación 22 confirmada por cuarta vez:
+el par (bytes, sha256) es propiedad del FICHERO, no de la licencia.**
+
+📌 **Y la obligación 116 vuelve a morder, tercera pasada consecutiva:** heredar el «26» de la nominación habría
+medido el **86,7 %** del denominador —la 99 publicó 4 afirmaciones nuevas al contar las suyas— **y habría
+titulado «26 de 26» un resultado parcial.**
+
+## 743. 🥇🥇 **La versión vuelve a 83 filas nombradas: 57 de 60 repositorios dicen su versión en sus propios bytes, y 15 resultan recíprocas fuertes** — 2026-12-29, pasada 100
+
+| medida | resultado | bar sellado |
+|---|---|---|
+| repositorios con versión **leída** | **57 de 60 = 95,0 %** | ≥ 36 |
+| filas **corregibles** | **83 de 87 = 95,4 %** | ≥ 20 |
+
+**Recuperado:** `Apache-2.0` 29 · `GPL-3.0` 11 · `EUPL-1.2` 5 · `MPL-2.0` 4 · `AGPL-3.0` 4 · `CC BY-4.0` 2 ·
+`CC BY-3.0` 1 · `BSD-3-Clause` 1.
+
+🔴 **15 de 57 (26,3 %) son recíprocas fuertes** publicadas como `GPL` y `AGPL` a secas. **La `AGPL-3.0` alcanza
+el uso en red: cuatro filas de inventario eran, nombradas, una decisión de arquitectura.**
+
+🔑 **Y se dice lo que el veredicto NO significa, aplicando `retail` `89-P1` a esta pasada:** clearar un bar al
+**158 %** y al **415 %** **no es una buena medida — es un bar mal puesto.** **El valor está en las 83 filas, no
+en los dos ✅.** El bar debió sellarse cerca del 85 %, y queda dicho para que la 101 no repita la holgura.
+
+### 🥇 El subhallazgo: **la EUPL es la única familia de licencia de este corpus que trae región**
+
+Cuatro pasadas seguidas esta KB ha sellado, antes de medir, que su plano principal **no tiene corte regional**.
+**Esta pasada encontró la excepción sin buscarla:** las **5** celdas `EUPL` resuelven a **`EUPL-1.2`** y las
+**5** son **organismos públicos europeos** — Eurostat · **INE de España** · **gematik** · **Fintraffic** ·
+**DATEX II**. 🔑 **La inferencia es ASIMÉTRICA y se declara así: ver EUPL implica origen UE con cola muy limpia;
+NO verla no implica nada.** **No es un clasificador de región.** ⇒ **`Patrón 137`**.
+
+## 744. 🔧 **Siete defectos, seis míos, y el más instructivo es que el mismo dato daba DOS veredictos** — y las nominaciones para la pasada 101 — 2026-12-29, pasada 100
+
+### Marcador del sobre `compose/predictions_pasada100.md` — **7 ACIERTOS · 1 REFUTADA**
+
+| predicción | veredicto | medido |
+|---|---|---|
+| **`100-P1a`** ≥27 de 30 cambian con `rstrip()` | ✅ **ACIERTO** *(justo en el bar)* | **27 de 30** |
+| **`100-P1b`** ≤5 con más de un blanco final | 🔴 **REFUTADA** | **6** *(4 repositorios)* |
+| **`100-P1c`** ≥27 de 30 reproducen sin `rstrip()` | ✅ **ACIERTO** | **30 de 30** |
+| **`100-P2`** ≥36 de 60 con versión leída | ✅ **ACIERTO** *(158 % del bar)* | **57 de 60** |
+| **`100-P2b`** ≥20 filas corregibles | ✅ **ACIERTO** *(415 % del bar)* | **83 de 87** |
+| **`100-P3a`** 0 repos nuevos por las 4 regionales | ✅ **ACIERTO** | **0** *(17.ª consecutiva)* |
+| **`100-P3b`** ≥1 repo nuevo por las 4 globales | ✅ **ACIERTO** | **1**: `imcody/ASP.NET-MVC-…` |
+| **`100-P4`** ≤351 (<50 %) de las 704 son declaración real | ✅ **ACIERTO** | **~106 (15,0 %)**, IC [42, 169] |
+
+🔑 **7 de 8 NO es un buen resultado aquí, y conviene decir por qué:** dos aciertos clearon su bar al 158 % y al
+415 %, lo que mide **mis bares**, no el mundo. **El único resultado que enseñó algo nuevo fue la REFUTADA**, y
+el segundo más útil fue `100-P4`, que **desinfla una cifra de esta misma KB en 5,6 ×.**
+
+### 🥇 `100-P4`: **el vocabulario de ausencia en prosa está inflado 5,6 × por el comentario**
+
+`100-M4` contó **704** líneas de prosa con vocabulario de ausencia (`sin licencia` 376 · `sin concesión` 98 ·
+`ausente` 94 · `no concede` 49 · …). Auditadas con muestra **n = 60, semilla 100**, ambas **declaradas en el
+sobre antes de medir**:
+
+| clase | muestra (n=60) | censo completo (proxy) |
+|---|---|---|
+| **DECLARACIÓN sobre un repositorio concreto** | **9 (15,0 %)** | **126 (17,9 %)** |
+| prosa sin sujeto identificable | 40 (66,7 %) | 493 (70,0 %) |
+| meta-discurso (defecto, regla, instrumento) | 10 (16,7 %) | 79 (11,2 %) |
+| mixta | 1 (1,7 %) | 6 (0,9 %) |
+
+**Estimación: ~106 de 704, IC 95 % [42, 169].** 🔑 **Es `96-D10`/`99-D9` llevado al CONTENIDO: un chequeo de
+vocabulario no distingue COMETER un error de DENUNCIARLO, y este corpus narra sus propios defectos en el mismo
+idioma en que declara sus ausencias.** 🔴 **El proxy sesga hacia SUBESTIMAR** (una línea puede declarar sobre un
+repo nombrado en la anterior), **así que favorece al falsador y la predicción se puso en el lado difícil.**
+📌 **La muestra se imprime entera en `compose/pasada100_ausencias_resultado.json` para que la auditoría sea
+posible.**
+
+🥇 **Y un hallazgo de idioma que la muestra regaló:** en un corpus de **viajes**, *«sin licencia»* **no siempre
+habla de software**. La línea 60 de la muestra (`compose/patterns.md:4503`) dice *«grupo escolar, niño solo,
+tutela, consentimiento negado… **Sin licencia:**»* — **es una AUTORIZACIÓN DE VIAJE de un menor, no una
+concesión de código.** 🔑 **El vocabulario de ausencia de esta KB es ambiguo entre DOS DOMINIOS, y ninguna
+pasada lo había notado.**
+
+### 🔧 Los siete defectos
+
+- **`100-D1`** 🥇🔴 **La línea de título de una CC BY no contiene ni «Creative» ni «Commons».** Busqué
+  `Creative Commons Attribution` y **las 3 celdas de CC BY salieron «SIN LÍNEA DE TÍTULO»**. La línea 1 real es
+  **`Attribution 4.0 International`**; en `MobilityData/gbfs` la 1 es `Creative Commons Legal Code` —**un
+  encabezado de serie**— y la 2 `Attribution 3.0 Unported`. **Es `Patrón 130`: busqué la familia por el nombre
+  con que YO la llamo, no por el nombre con que el fichero se llama a sí mismo.** Arreglado con **3 controles
+  positivos + 1 negativo**. 🥇 **Y el arreglo produjo el hallazgo de versión: 3.0 contra 4.0.**
+- **`100-D2`** 🔴 **Mi primera regla de «familia desnuda» contó 1.343 celdas, y 1.208 eran `MIT`.** **`MIT`,
+  `ISC`, `Unlicense`, `WTFPL` y `ODbL` no tienen versión que omitir: «MIT» a secas es una concesión completa y
+  firmable.** **Un «defecto» de 1.208 filas que no es un defecto.** Cazado **antes de sellar**. 🔑 Es la lección
+  de tipo de `Patrón 133`: **ensanchar crea el falso positivo simétrico.**
+- **`100-D3`** ⬜ **Un denominador sin su regla de normalización no es re-derivable.** `100-M1` da **1.713** sin
+  plegar caja y **1.708** plegándola; **la 99 publica 1.712 y no publica su normalización.** **Ninguno de los
+  tres es comparable con los otros.** Publicados **los dos, con su regla.**
+- **`100-D4`** 🥇🔴 **EL MÁS INSTRUCTIVO: el mismo dato daba dos veredictos opuestos.** >1 blanco final son
+  **6 afirmaciones** (REFUTADA) o **4 repositorios** (ACIERTO). **El sobre selló «afirmaciones», así que la
+  refutación se acepta tal cual.** ⇒ **obligación 119** y **`Patrón 135`**. 🔑 **Sin la unidad en el sobre, el
+  veredicto se habría elegido DESPUÉS de ver el número — que es justo lo que un sobre existe para impedir.**
+- **`100-D5`** 🥇🔴 **El filtro de pertenencia de esta KB descarta el único repositorio nuevo de la pasada.**
+  `imcody/ASP.NET-MVC-Customer-Billing-Management` **no tiene ni una palabra de dominio en el slug** → `FUERTE
+  = False`, y la sonda de ruido **sólo cuenta los FUERTE**. Es un back-office de agencia **con Amadeus /
+  Galileo / Sabre**, MIT verificado y 85★. **Reverso exacto de `family-book`**, que entró por colisión de
+  keyword. ⇒ **`Patrón 136`.**
+- **`100-D6`** ⬜ **Declarado porque casi se publica como dato:** la premisa *«cero red: los bytes ya están
+  descargados»* de la nominación 1 **es FALSA** (`100-M5`): **0 cuerpos en el clon**; el JSON de la 99 guarda
+  **sólo metadatos** y los bytes vivían en un `/tmp` que ya no existe. 🔑 **Una nominación puede heredar mal no
+  sólo una cifra, sino el COSTE de contestarla** — y `rstrip()` es una pregunta sobre los ÚLTIMOS BYTES, que el
+  `bytes_real` guardado no sustituye.
+- **`100-D7`** 🔴 **Y MI PROPIA PUERTA REPRODUJO `99-D9` EN LA ÚLTIMA COMPROBACIÓN, CON EL ACENTO COMO
+  MECANISMO.** El chequeo de marcadores de relleno (`\b(TODO|FIXME|placeholder|…)\b`, inglés, sobre un corpus
+  castellano) **acusó 5 líneas, y las 5 eran limpias**: cuatro dicen **«método»** y una **«del todo»**.
+  🔑 **`método` termina en las letras `t-o-d-o`, y la `é` precedente cuenta como NO-palabra para `\b`, así que
+  la frontera de palabra se abre donde no hay palabra.** **La frontera de palabra —que fue justamente el
+  arreglo de `99-D9`— no basta cuando el carácter anterior es un acento.** 🔴 **De las 5 acusaciones, 5 eran de
+  la puerta y 0 del contenido; `99-D9` midió 11 de 11 igual.** 📌 **El arreglo correcto no es otra excepción:
+  es plegar con NFKD antes de aplicar frontera de palabra —exactamente lo que `99-D2` compró para el
+  normalizador— y esta pasada lo deja NOMBRADO y NO aplicado, porque el falso positivo era inocuo y
+  arreglarlo después de ver el resultado sería ajustar la puerta al dato.**
+
+### ✅ Lo que esta pasada CERRÓ y verificó de la anterior
+
+🥇 **El puntero regional de la 99 dio desfase `0 · 0 · 0 · 0 · 0` contra el fichero vivo** (562 · 3984 · 8221 ·
+12034 · 16181). 🔑 **Es un cero REAL, no el espurio de la 98:** la 98 comparaba pre-inserción contra
+pre-inserción (`99-D8`) y la 99 midió **después** de escribir. **La corrección de la 99 queda verificada por una
+pasada independiente, que es la única forma en que una corrección de método se cierra.**
+
+### ⛔ MEDIDO Y NO VIRGEN — NO REABRIR
+
+Lo heredado de la 74–99, **y nuevo de la 100:** las **30 de 30** huellas que reproducen y las **27 de 30** que
+`rstrip()` rompe · la distribución **3 / 21 / 6** de blancos finales · **30 afirmaciones sobre 24
+repositorios**, con `lambda-twelve/one-record` afirmado por **dos ficheros distintos que ambos reproducen** ·
+los denominadores `100-M1`–`100-M5` (**1.713 / 1.708 · 30 · 95 · 704 · 0**) · **95 celdas = 44+17+15+6+5+4+4**,
+con el desglose publicado sumando **91** y el hueco de **4 en tres grafías** (`⛔ GPL`, `⚠️ EUPL`, `CC-BY`) ·
+**57 de 60** versiones y **83 de 87** filas · `EUPL-1.2` **×5**, todas de sector público UE ·
+`imcody/ASP.NET-MVC-Customer-Billing-Management` **MIT en `master/LICENSE`, 1.075 B, `ec7933fa4ceb`, 85★,
+push 2019-04-14** · **~106 de 704** declaraciones reales de ausencia.
+
+### 🥇 NOMINACIONES PARA LA PASADA 101
+
+1. 🥇🥇🥇 **ESCRIBIR LAS 83 FILAS.** Esta pasada **midió** que 83 filas son corregibles y **publicó la versión
+   de las 5 EUPL**; las otras **78 siguen diciendo `Apache`, `GPL`, `AGPL`, `MPL`, `BSD` y `CC BY` a secas.**
+   *Pregunta falsable: ¿cuántas de las 83 quedan escritas con su versión, con conteo de coincidencias por
+   edición (obligación 113), sin tocar una sola fila que no esté en la lista?* **Declárese `n_min`.**
+   🔑 **El dato ya está en `compose/pasada100_version_resultado.json`: es trabajo de EDICIÓN, no de medida, y
+   `retail` `89-P6` midió que es lo que más vale.** **Cero red.**
+2. 🥇🥇 **EL VOCABULARIO DE AUSENCIA ES AMBIGUO ENTRE DOS DOMINIOS Y NADIE LO HABÍA NOTADO.** *«Sin licencia»*
+   puede ser una **autorización de viaje de un menor**, no una concesión de código (§744). *Pregunta: de las
+   ~106 declaraciones reales, ¿cuántas hablan de permisos de VIAJE y no de software, y qué vocabulario las
+   separa?* 🔴 **Con extractor por PALABRA y lista auditada.** **Cero red.**
+3. 🔴 **PONER LOS BARES DONDE DUELAN.** Dos aciertos de esta pasada clearon al 158 % y al 415 %. *Regla
+   propuesta y falsable: ningún bar de la 101 se sella por debajo del 80 % de lo que la 100 ya midió para esa
+   magnitud.* 🔑 **Un bar que se clarea al cuádruple no distingue una medida buena de una fácil.**
+4. ⬜ **LA NOMINACIÓN 5 DE LA 99, AÚN SIN MEDIR Y SIN PROMETER:** la ceguera de la API sobre los **236** de
+   `99-M3`. **Esta pasada la dejó fuera del sello a propósito y dijo por qué** (el presupuesto de red se fue en
+   60 repositorios + 30 huellas). **Si la 101 tampoco la alcanza, que lo declare otra vez en vez de sellarla.**
+5. 🔴 **EL LOCUS 7 — EL MAPA QUE APUNTA FUERA DEL REPOSITORIO — SIGUE SIN INSTRUMENTO, CUARTA PASADA.** Esta
+   pasada **declaró por qué** y no lo prometió: el plano era interno al repositorio y el locus 7 es por
+   definición externo, con catálogos de terceros que este entorno no alcanza. **Quinta vez que se nombra.**
+6. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — vigesimoctava pasada.** Decenas de miles de filas bajo
+   **ninguna concesión**. **Bloqueo nombrado, decisión del dueño.**
+7. ✅ **CERRADO, NO RE-NOMINAR:** la nominación 1 de la 99 (**`rstrip()` medido: 27 de 30, mecanismo el `\n`
+   final, §742**) · la 3 (**versión devuelta: 57 de 60, §743**) · el puntero regional de la 99 (**desfase 0 en
+   las cinco, verificado**). **No re-nominar sin un fichero y un número de línea.**

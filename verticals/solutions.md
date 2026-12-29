@@ -4347,3 +4347,63 @@ Cuando una plataforma trae **datos o padrones** junto al código, hay que mirar 
 pasada lo vuelve a tocar por el lado de la grafía: **[unseen1980/awesome-travel](https://github.com/unseen1980/awesome-travel)**
 (421★, índice de APIs de viaje) **declara MIT en `LICENCE` —grafía británica— y en ninguna de las otras 18
 grafías probadas.** 🔴 **Suponer ausencia tras 3 sondas habría descartado un índice de proveedores usable.**
+
+## 🏭 Pasada 100 (2026-12-29) — **el único repositorio nuevo de las ocho consultas es un back-office de agencia con GDS, y el filtro de pertenencia de esta KB lo habría tirado**
+
+### 🆕 La fila nueva, verificada entera
+
+| Plataforma | Repo | Licencia (verificada) | Stars | Último push | Stack | Caso de uso |
+|---|---|---|---|---|---|---|
+| Travel Agency Software Solution | [`imcody/ASP.NET-MVC-Customer-Billing-Management`](https://github.com/imcody/ASP.NET-MVC-Customer-Billing-Management) | **MIT** — `master/LICENSE`, 1.075 B, sha256 `ec7933fa4ceb`, «Copyright (c) 2019 Tarek Ibne Showkot» | **85** | 🔴 **2019-04-14** | ASP.NET MVC (.NET Framework) | CRM, **ticketing con Amadeus / Galileo / Sabre**, facturación, contabilidad y nóminas para agencias minoristas y corporativas |
+
+**Verificación, canal por canal:** `ls-remote` **resuelve** · `raw` **200** en `master/LICENSE` ·
+título **`MIT License`** leído del fichero · `search/repositories` confirma **85★**, `license.spdx_id` **MIT**
+(coincide con los bytes) y `pushed_at` **2019-04-14**.
+
+🔴 **Y SE DICE LO QUE ESTO ES Y LO QUE NO ES.** Lleva **más de siete años y medio sin un commit**. **No es una
+base sobre la que construir**: el stack es .NET Framework, no .NET moderno. **Es una referencia de MODELO DE
+DOMINIO** — es, por lo que esta KB ha barrido en 100 pasadas, **el único código abierto y permisivo que modela
+el back-office completo de una agencia de viajes con los tres GDS nombrados**. 🔑 **Para un engagement vale
+como mapa de entidades (reserva, billete, comisión, liquidación BSP), no como punto de partida de código.**
+
+### 🥇 Y el hallazgo de método que trae esta fila: **el filtro de pertenencia de esta KB lo descarta**
+
+La sonda de ruido decide que un repositorio es de la industria si una palabra de dominio aparece **en el slug**
+(`FUERTE`) y, si sólo está en la descripción, lo marca `DEBIL` — y **sólo cuenta los `FUERTE`**.
+
+```
+slug: imcody/ASP.NET-MVC-Customer-Billing-Management
+palabras de dominio en el slug: NINGUNA   ->  FUERTE = False
+```
+
+🔑 **Un back-office de agencia con integración Amadeus/Galileo/Sabre, 85★ y MIT, clasificado como «no es de la
+industria» por su nombre.** 🔴 **Es el reverso exacto de `jdpangilinan02/family-book`**, que esta KB ya
+documentó: allí un nombre que sonaba a viajes no lo era; **aquí un nombre que no suena a nada lo es del todo.**
+⇒ **`Patrón 136`**, y la consecuencia regional está escrita en `intel/market.md` → `### LATAM`: **el filtro que
+mira el slug en inglés es el que vuelve invisible el inventario hispanohablante.**
+
+### 🔧 Cinco filas de esta tabla corregidas: `EUPL` → `EUPL-1.2`
+
+De las 95 celdas con familia desnuda, **5 publicaban `EUPL` a secas y las cinco resuelven a `EUPL-1.2`**
+leyendo el fichero (13.818–14.167 B, cinco ficheros **distintos**, ninguno coincide con otro en bytes):
+[`eurostat/eurostat-map`](https://github.com/eurostat/eurostat-map) ·
+[`es-ine/mcp`](https://github.com/es-ine/mcp) ·
+[`gematik/api-ncpeh`](https://github.com/gematik/api-ncpeh) ·
+[`tmfg/digitraffic-road`](https://github.com/tmfg/digitraffic-road) ·
+[`datex2-tools/datex2-xml2json`](https://github.com/datex2-tools/datex2-xml2json).
+
+🔴 **Para una plataforma que se va a customizar esto no es cosmético: la EUPL-1.1 y la 1.2 difieren en el
+artículo de compatibilidad.** **La 1.2 admite combinar con AGPL-3.0; con «EUPL» a secas no se puede decidir.**
+🥇 **Y las cinco son organismos públicos de la UE** — ver `intel/market.md` → `### EMEA`: **la EUPL es la única
+familia de licencia de este corpus que trae región.**
+
+### 📌 La consulta de plataformas devuelve el mismo inventario por CUARTA vez
+
+`open source platform travel ERP CRM MIT Apache` devolvió lo ya publicado: **iCaro** (GPLv2, SourceForge, no
+GitHub) · **Travilo** (licencia no declarada en la fuente) · **TravelCRM** (Pyramid, licencia no declarada) ·
+**PHPTRAVELS** (⚠️ **material de proveedor, producto comercial**) · y **QloApps**, que esta KB ya tiene medido
+en **OSL-3.0** con 111 menciones. 🔑 **Cuarta pasada con el mismo resultado: el vertical de viajes NO tiene un
+ERP/CRM abierto y permisivo de referencia.** **Lo permisivo de la categoría es general (Odoo, ERPNext bajo
+copyleft; «AI-native CRM/ERP» MIT pero no vertical), y lo vertical es copyleft o cerrado.** **Se declara por
+cuarta vez porque la ausencia repetida y medida es un dato de arquitectura: en travel, el vertical se
+construye, no se adopta.**
