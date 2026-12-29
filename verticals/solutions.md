@@ -4495,3 +4495,32 @@ y pousada en Python), [`brunoteixeiralc/bsb_track_price`](https://github.com/bru
 🔑 **Para un engagement en LATAM eso cierra una pregunta que esta KB venía dejando abierta: no existe un
 «QloApps hispanohablante» que forkear.** **La recomendación defendible es localizar `QloApps` u `Odoo`, no
 buscar una base regional que el canal, ahora sí en su idioma, demuestra que no está publicada.**
+
+## Añadido pasada 103 (2026-12-29) — una vertical de DESTINO, y el cierre de `Travilo`/`TravelCRM` tras seis pasadas
+
+> El barrido CJK aporta la pieza que faltaba del lado **destino** (no alojamiento, no agencia).
+
+| Plataforma | Repo | Licencia **(verificada leyendo el fichero)** | Stars | Stack | Caso de uso |
+|---|---|---|---|---|---|
+| **EVA-2 / 智慧景区** | `github.com/Fankekeke/EVA-2` | ✅ **Apache-2.0** · 11.357 B · `c71d239df917` · `master/LICENSE` | 65 | SpringBoot + Vue + MySQL | Gestión de **zona turística**: venta de entradas, puntos de interés, servicios y personal de la zona. **Customizable con capa agentic de aforo, recorrido recomendado y precio dinámico de entrada** |
+| **Hotel Information Management System** | `github.com/ranxi2001/Hotel-information-management-system` | ✅ **MIT** · 1.065 B · `7289cdac5ac6` · `main/LICENSE` | 129 | PyQt5 + Python + MySQL 8 | PMS de escritorio con **modelo de datos documentado**. Útil como **referencia de esquema** más que como producto a desplegar |
+
+### 🔴 `Travilo` y `TravelCRM`: SEXTA pasada, y ahora con la razón EXACTA en vez de «sin declaración en la fuente consultada»
+
+La nominación 4 de la 102 pedía *«leer el manifiesto de paquete de Travilo y TravelCRM»*. **Se intentó y el
+resultado es un LÍMITE DE CANAL, declarado antes de medir y confirmado al medir:**
+
+| artefacto | dónde vive | por qué este entorno no lo resuelve |
+|---|---|---|
+| **Travilo** | **SourceForge**, no GitHub | **No hay manifiesto de ecosistema que leer**: no es un paquete publicado, es una descarga. `Patrón 144` sólo aplica a repos con manifiesto |
+| **TravelCRM** | **PyPI** (`travelcrm 0.6.4-beta2`), no GitHub | Es un paquete **Python** y sí tiene manifiesto en principio, **pero la consulta obligada devuelve la ficha de PyPI sin campo de licencia visible** |
+| **iCaro** | **SourceForge** | ✅ **Resuelto y ya publicado: GPL-2.0**, confirmado otra vez por la consulta global de esta pasada |
+
+🔑 **La conclusión que sí se puede escribir, y es la misma que esta KB lleva midiendo seis pasadas con otras
+palabras: el vertical travel NO TIENE un ERP/CRM abierto y permisivo.** La consulta global
+`open source platform travel ERP CRM MIT Apache` de esta pasada devuelve, literalmente, **un único Apache-2.0
+confirmado: Apache OFBiz**, que es un framework de negocio **genérico**, no de viaje. **Lo específico del
+vertical es GPL (iCaro, ERPNext) o no declara (Travilo, TravelCRM, PHPTravels con tier comercial).**
+⇒ **La recomendación defendible para un engagement no cambia: localizar `QloApps` u `Odoo`, o partir de
+`OFBiz` si el requisito es permisivo de verdad.** 🔴 **Y se cierra la nominación 4 como «no ejecutable por este
+canal», no como «sin licencia»** (obligación 82: *no existe o no es alcanzable*).

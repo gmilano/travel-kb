@@ -1,0 +1,22 @@
+{
+ "sello": "c13e8db",
+ "lineas_nuevas": 717,
+ "slugs": {
+  "1sdv/TripStar": "VIVO",
+  "Fankekeke/EVA-2": "VIVO",
+  "Hsuant/LifeLens": "VIVO",
+  "LIN-ZECHENG/Atour_Collection": "VIVO",
+  "RollingGo-AI/rollinggo-hotel-skill-cn": "VIVO",
+  "SWUSTcyt/langchain-travel-agent": "VIVO",
+  "SpaceZephyr/travel-roadbook-skill": "VIVO",
+  "Suysker/Ctrip-Crawler": "VIVO",
+  "amith-vp/indian-railway-mcp": "VIVO",
+  "dengmeiluan/ticket-monitoring": "VIVO",
+  "greenzorro/hotel-comparer": "VIVO",
+  "lunarwhite/tan-division": "VIVO",
+  "ranxi2001/Hotel-information-management-system": "VIVO",
+  "zhanglong-ustc/flight-price-monitor": "VIVO"
+ },
+ "filas_de_plantilla_publicadas": [],
+ "slugs_que_no_resuelven": []
+}

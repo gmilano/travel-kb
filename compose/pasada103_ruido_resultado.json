@@ -1,0 +1,269 @@
+{
+ "serie": 43,
+ "id_publicado": 43,
+ "campo_rotation_json": 23,
+ "serie_pasada_anterior": 42,
+ "VARIANTE_DESCARTADA_por_forma_daria": 242,
+ "maximo_SERIE_VIVA_en_contenido": 241,
+ "ids_serie_viva": [
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  29,
+  30,
+  32,
+  33,
+  34,
+  35,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  232,
+  233,
+  239,
+  241
+ ],
+ "maximo_de_CUALQUIER_mencion_en_todo_md": 238,
+ "ids_fuera_de_la_serie_viva": [
+  25,
+  26,
+  27,
+  28,
+  31,
+  36,
+  238
+ ],
+ "regla": "max(campo, maximo de la SERIE VIVA en los 8 ficheros de contenido) + 1",
+ "sondas": [
+  {
+   "aguja": "pertenece",
+   "total_count": 873,
+   "devueltos": 30,
+   "DOMINIO_si": 0,
+   "DOMINIO_no": 30,
+   "si": [],
+   "no": [
+    {
+     "slug": "PyE-LCC/TP12024",
+     "estrellas": 0,
+     "desc": "Este repositorio pertenece a la materia Probabilidad y Estadística de la LCC de FCEIA, UNR. Está pensado para "
+    },
+    {
+     "slug": "PyE-LCC/TP12026",
+     "estrellas": 0,
+     "desc": "Este repositorio pertenece a la materia Probabilidad y Estadística de la LCC de FCEIA, UNR. Está pensado para "
+    },
+    {
+     "slug": "marwel0108/-A-que-casa-perteneces-",
+     "estrellas": 2,
+     "desc": "Un quiz que te dice a qué casa do Hogwarts perteneces"
+    },
+    {
+     "slug": "nmvivas/account-corebanquito",
+     "estrellas": 0,
+     "desc": "Account es un proyecto que pertenece al core bancario "
+    },
+    {
+     "slug": "gurumelo/lemariolibre",
+     "estrellas": 4,
+     "desc": "el idioma castellano pertenece a una empresa privada, espasa."
+    },
+    {
+     "slug": "franFranco33/prueba-pertenecer",
+     "estrellas": 0,
+     "desc": ""
+    },
+    {
+     "slug": "qaml-bootcamp-python-oct2021/modulo_python",
+     "estrellas": 0,
+     "desc": "Este repositorio pertenece al modulo de Python del bootcamp de Octubre 2021"
+    },
+    {
+     "slug": "franFranco33/repositorio-grupo-pertenecer",
+     "estrellas": 0,
+     "desc": ""
+    },
+    {
+     "slug": "fpc6314/esjs-pertenecer-app",
+     "estrellas": 0,
+     "desc": "Aplicación Web desarrollada en EsJS"
+    },
+    {
+     "slug": "santitournier13/-donde-pertenece-",
+     "estrellas": 0,
+     "desc": ""
+    },
+    {
+     "slug": "lmsaenzl/PROYECTO-JAVESALUD",
+     "estrellas": 2,
+     "desc": "Este repositorio pertenece al proyecto javesalud"
+    },
+    {
+     "slug": "FranciscoHillebrand/TrueShot",
+     "estrellas": 1,
+     "desc": "En este repositorio se guardarán las versiones del Proyecto Final del grupo 01. Grupo el cual pertenece a las "
+    }
+   ]
+  },
+  {
+   "aguja": "旅游",
+   "total_count": 8863,
+   "devueltos": 30,
+   "DOMINIO_si": 30,
+   "DOMINIO_no": 0,
+   "si": [
+    {
+     "slug": "justinscript/travel.b2b",
+     "estrellas": 74,
+     "desc": "B2B在线旅游"
+    },
+    {
+     "slug": "YMBo/tour",
+     "estrellas": 102,
+     "desc": "旅游网站"
+    },
+    {
+     "slug": "mingyangya/tour-project",
+     "estrellas": 167,
+     "desc": "仿旅游网站项目纯html+css实现"
+    },
+    {
+     "slug": "ns2250225/guangzhou",
+     "estrellas": 123,
+     "desc": "广州旅游观光小游戏"
+    },
+    {
+     "slug": "ZhiqiKou/TravelWeb",
+     "estrellas": 131,
+     "desc": "Django旅游网实战项目"
+    },
+    {
+     "slug": "lorateam/Gotrip",
+     "estrellas": 380,
+     "desc": "民宿旅游管理系统，SSM框架实现"
+    },
+    {
+     "slug": "JXB961001/travel",
+     "estrellas": 182,
+     "desc": "基于SSM的旅游信息管理系统"
+    },
+    {
+     "slug": "MrZHLF/tourism",
+     "estrellas": 55,
+     "desc": "vue实现旅游网App"
+    },
+    {
+     "slug": "1sdv/TripStar",
+     "estrellas": 2669,
+     "desc": "TripStar 是一个创新的 AI 文旅智能体应用，致力于打造多智能体协作文旅规划平台，有别于传统的旅游攻略网站，本项目的创新模式更像是一位经验丰富的人类旅行管家一样，自动搜索小红书旅行信息、查询天气、精选酒店并在地图"
+    },
+    {
+     "slug": "szluyu99/travels",
+     "estrellas": 163,
+     "desc": "SpringBoot + Vue 搭建的旅游项目"
+    },
+    {
+     "slug": "cmh1996/wx-APP",
+     "estrellas": 76,
+     "desc": "一个旅游类型的小程序"
+    },
+    {
+     "slug": "HonJoe/travel-web",
+     "estrellas": 58,
+     "desc": "简单旅游电商网站"
+    }
+   ],
+   "no": []
+  },
+  {
+   "aguja": "Gran Turismo",
+   "total_count": 619,
+   "devueltos": 30,
+   "DOMINIO_si": 30,
+   "DOMINIO_no": 0,
+   "si": [
+    {
+     "slug": "RyGT-Team/RyGT",
+     "estrellas": 373,
+     "desc": "Gran Turismo Sport & Gran Turismo 7 on PC"
+    },
+    {
+     "slug": "snipem/gt7dashboard",
+     "estrellas": 328,
+     "desc": "Gran Turismo 7 Race Telemetry Dashboard"
+    },
+    {
+     "slug": "matt-pulsipher/GT4-revisited",
+     "estrellas": 451,
+     "desc": "Gran Turismo 4 engine reimplementation on GT3 Revisited's engine (bring your own disc)"
+    },
+    {
+     "slug": "matt-pulsipher/GT3-revisited",
+     "estrellas": 498,
+     "desc": "Gran Turismo 3 A-Spec engine reimplementation for modern platforms (bring your own disc)"
+    },
+    {
+     "slug": "Silentwarior112/GT3-PC-ENHANCED",
+     "estrellas": 321,
+     "desc": "Gran Turismo 3 Decompiled, ported to Windows, and enhanced."
+    },
+    {
+     "slug": "Nenkai/PDTools",
+     "estrellas": 189,
+     "desc": "A collection of utilities for working around certain Gran Turismo games."
+    },
+    {
+     "slug": "Nenkai/OpenAdhoc",
+     "estrellas": 53,
+     "desc": "Open-source re-implementation of Gran Turismo Scripts"
+    },
+    {
+     "slug": "sxdot/GT4-SpecII-Revisited",
+     "estrellas": 145,
+     "desc": "Gran Turismo 4 Spec II support built on GT4 Revisited."
+    },
+    {
+     "slug": "Memetrix/gran-turismo-psp-career",
+     "estrellas": 246,
+     "desc": "Gran Turismo PSP Career: the career mode Gran Turismo PSP never got. Championships, a tuning shop, endurance r"
+    },
+    {
+     "slug": "yaoling1997/GT-ToneMapping",
+     "estrellas": 102,
+     "desc": "Unity shader implementation of Gran Turismo Tonemapping."
+    },
+    {
+     "slug": "Nenkai/GT4SaveEditor",
+     "estrellas": 65,
+     "desc": "Save editor for Gran Turismo 4."
+    },
+    {
+     "slug": "Mabec-games/Gran-Turismo-6-PC",
+     "estrellas": 318,
+     "desc": "Gran Turismo 6 on PC (Linux & Windows): GT6-tuned Launcher, one-click setup, modern graphics, wheels, mods, LA"
+    }
+   ],
+   "no": []
+  }
+ ],
+ "proposito_agujas": {
+  "pertenece": "acronimo/nombre propio de funcion",
+  "旅游": "turismo en chino: indexa gh api CJK?",
+  "Gran Turismo": "homonimo medido de 102-D2"
+ }
+}

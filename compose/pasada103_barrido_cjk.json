@@ -1,0 +1,5128 @@
+{
+ "103-P2a": {
+  "items_totales_devueltos": 350,
+  "veredicto": "ACIERTO"
+ },
+ "103-P2b": {
+  "industria": 296,
+  "nuevos": 288,
+  "proporcion_nuevos": 0.973,
+  "bar_sellado": ">= 0,50",
+  "veredicto": "ACIERTO"
+ },
+ "103-P2c": {
+  "atribuibles_APAC_por_artefacto": 286,
+  "bar_sellado": ">= 1",
+  "SIN_piso_de_estrellas": true,
+  "veredicto": "ACIERTO"
+ },
+ "descartados_n": 54,
+ "suma_comprobada": 350,
+ "por_aguja": {
+  "旅游": {
+   "significado": "zh: turismo",
+   "total_count": 2822,
+   "devueltos": 50
+  },
+  "酒店": {
+   "significado": "zh: hotel",
+   "total_count": 1293,
+   "devueltos": 50
+  },
+  "机票": {
+   "significado": "zh: billete de avion",
+   "total_count": 841,
+   "devueltos": 50
+  },
+  "旅行代理": {
+   "significado": "zh: agencia de viajes",
+   "total_count": 45,
+   "devueltos": 45
+  },
+  "民宿": {
+   "significado": "zh: alojamiento/minshuku",
+   "total_count": 322,
+   "devueltos": 50
+  },
+  "ホテル予約": {
+   "significado": "ja: reserva de hotel",
+   "total_count": 9,
+   "devueltos": 9
+  },
+  "航空券": {
+   "significado": "ja: billete de avion",
+   "total_count": 38,
+   "devueltos": 38
+  },
+  "여행": {
+   "significado": "ko: viaje",
+   "total_count": 1816,
+   "devueltos": 50
+  },
+  "호텔 예약": {
+   "significado": "ko: reserva de hotel",
+   "total_count": 33,
+   "devueltos": 33
+  }
+ },
+ "errores": [],
+ "industria": {
+  "Dujltqzv/Some-Many-Books": {
+   "slug": "Dujltqzv/Some-Many-Books",
+   "stars": 28002,
+   "lic_api": null,
+   "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "pushed": "2026-06-18",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "航空",
+    "攻略"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "微信",
+    "高德"
+   ],
+   "ya_en_corpus": true
+  },
+  "1sdv/TripStar": {
+   "slug": "1sdv/TripStar",
+   "stars": 2669,
+   "lic_api": "GPL-2.0",
+   "desc": "TripStar 是一个创新的 AI 文旅智能体应用，致力于打造多智能体协作文旅规划平台，有别于传统的旅游攻略网站，本项目的创新模式更像是一位经验丰富的人类旅行管家一样，自动搜索小红书旅行信息、查询天气、精选酒店并在地图上规划最优景点路线，快速生成旅游攻略路书。",
+   "pushed": "2026-12-25",
+   "lenguaje": "Vue",
+   "cjk_dominio": [
+    "旅游",
+    "旅行",
+    "酒店",
+    "景点",
+    "攻略"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "ynwynw/allProject": {
+   "slug": "ynwynw/allProject",
+   "stars": 864,
+   "lic_api": null,
+   "desc": "springboot 电商书城  springboot酒店预订管理管理  springboot超市管理系统  springboot  + vue 超市管理系统  springboot 人事oa管理系统  springboot 房屋租赁系统  springboot 个人博客系统  springboot + vue 宠物交",
+   "pushed": "2026-12-25",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "旅游",
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "giteecode/allProject": {
+   "slug": "giteecode/allProject",
+   "stars": 375,
+   "lic_api": null,
+   "desc": "宠物领养小程序、在线教育系统、考试小程序、医院挂号小程序、电影购票小程序、电商书城、酒店预订系统、酒店管理系统、房屋租赁系统、超市管理系统、超市账单、超市收银、人事管理系统、个人博客系统、商城、宠物租赁管理系统、宠物交易管理系统、宠物医院系统、花店商城、网上鲜花、景区旅游系统、电影购票、教务管理系统、宿舍管理、电影票会",
+   "pushed": "2026-12-25",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "旅游",
+    "酒店",
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "cirosantilli/cirosantilli": {
+   "slug": "cirosantilli/cirosantilli",
+   "stars": 344,
+   "lic_api": null,
+   "desc": "小粉红小朋友们，新issue 在这儿开： https://github.com/cirosantilli/china-dictatorship/issues # 21世纪新政宣言（2020年4月5曰笫四次修改稿)（2020年6月19曰第七次修改，以下“【】”内文字为非正文内容的说明）20世纪苏联的消亡和东欧的大变革，使",
+   "pushed": "2026-09-22",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "旅游",
+    "机票"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "同程",
+    "铁路"
+   ],
+   "ya_en_corpus": false
+  },
+  "ns2250225/guangzhou": {
+   "slug": "ns2250225/guangzhou",
+   "stars": 123,
+   "lic_api": null,
+   "desc": "广州旅游观光小游戏",
+   "pushed": "2026-10-13",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "旅游"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "montimazumder14-del/coregold-usdt-vcc-2026-practical-guide-usdt-to-daily-spending-ai-cloud-travel": {
+   "slug": "montimazumder14-del/coregold-usdt-vcc-2026-practical-guide-usdt-to-daily-spending-ai-cloud-travel",
+   "stars": 96,
+   "lic_api": null,
+   "desc": "手里有 USDT 怎么直接打通 AI 订阅、云服务器、海外购物、数字钱包、游戏娱乐与出行差旅六大场景——结合 CoreGold“2026 年 U 卡实用指南”海报，拆解多卡段选型、AVS 校验避坑、资金可控与开卡绑钱包全流程。",
+   "pushed": "2026-12-01",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "出行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "lisaebay94-svg/coregold-usdt-vcc-overseas-travel-flights-hotels-shopping-guide": {
+   "slug": "lisaebay94-svg/coregold-usdt-vcc-overseas-travel-flights-hotels-shopping-guide",
+   "stars": 94,
+   "lic_api": null,
+   "desc": "机票、酒店、海外购物、打车出行全场景打通——结合 CoreGold 海外旅行主题海报，聊聊出境旅行、远程出差与数字游民在预订行程和日常消费时的实用用卡技巧与开卡绑定步骤。",
+   "pushed": "2026-12-01",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "旅行",
+    "酒店",
+    "机票",
+    "出行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "dacnay816y62-hub/regional-culture-poster": {
+   "slug": "dacnay816y62-hub/regional-culture-poster",
+   "stars": 79,
+   "lic_api": "MIT",
+   "desc": "把中国地域文化转译成克制当代的大字海报与编辑海报（非旅游宣传）",
+   "pushed": "2026-09-05",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅游"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "888newstep/travel-website": {
+   "slug": "888newstep/travel-website",
+   "stars": 70,
+   "lic_api": "NOASSERTION",
+   "desc": "智慧旅游平台 | Spring Boot 微服务 | 全链路 traceId · Prometheus/Grafana 监控 · 网关限流 · HTTP 幂等 · RabbitMQ 可靠通知 | CodeQL + self-hosted CD | 320 tests",
+   "pushed": "2026-12-24",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "旅游"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Fankekeke/EVA-2": {
+   "slug": "Fankekeke/EVA-2",
+   "stars": 65,
+   "lic_api": "Apache-2.0",
+   "desc": "基于SpringBoot + Vue的旅游景区项目 旅游景区管理系统、景点管理平台、旅游信息服务平台、智慧景区系统、文旅管理系统 民宿管理员：订单数量统计，订单交易额统计，客房统计饼图，酒店信息修改，房间订单查询，房间入住状态修改，查看住宿订单详情，酒店房间管理，查看用户房间订单评价  超级管理员：景点民宿导航，公告管",
+   "pushed": "2026-10-19",
+   "lenguaje": "Vue",
+   "cjk_dominio": [
+    "旅游",
+    "酒店",
+    "民宿",
+    "景点"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Fankekeke/travel_cos": {
+   "slug": "Fankekeke/travel_cos",
+   "stars": 48,
+   "lic_api": null,
+   "desc": "基于SpringBoot + Vue的旅游住宿小程序 民宿预订平台、酒店在线订房、旅游导览、房源管理系统、旅游攻略社区、周边游配套服务实现权限的分布控制，如管理员和民宿管理员，二则所能够操作的权限有质的区别。 实现控制前端页面的导航展示(添加，修改，删除，查询)。 实现景点的发布(添加，修改，删除，查询)。 实现旅游攻",
+   "pushed": "2026-10-16",
+   "lenguaje": "Vue",
+   "cjk_dominio": [
+    "旅游",
+    "酒店",
+    "民宿",
+    "景点",
+    "攻略"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "codegitpro/allProject": {
+   "slug": "codegitpro/allProject",
+   "stars": 44,
+   "lic_api": null,
+   "desc": "宠物领养小程序、在线教育、考试小程序、医院挂号小程序、电影购票小程序、电商书城、酒店预订、酒店管理系统、房屋租赁系统、超市管理系统、超市账单、超市收银、人事管理系统、个人博客系统、商城、宠物租赁管理系统、宠物交易管理系统、宠物医院系统、花店商城、网上鲜花、景区旅游系统、电影购票、教务管理系统、宿舍管理、电影票会员、招聘",
+   "pushed": "2026-12-25",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "旅游",
+    "酒店",
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "SWUSTcyt/langchain-travel-agent": {
+   "slug": "SWUSTcyt/langchain-travel-agent",
+   "stars": 41,
+   "lic_api": "MIT",
+   "desc": "旅游助手：一句话出几天行程，地图按天标点连线。LangChain 1.x + 通义千问 Qwen + 高德地图 MCP + Gradio，每次提问只调用一轮工具，花费可控。",
+   "pushed": "2026-10-22",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅游"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "高德"
+   ],
+   "ya_en_corpus": false
+  },
+  "MurasakiYou/silver-palace-bureau": {
+   "slug": "MurasakiYou/silver-palace-bureau",
+   "stars": 41,
+   "lic_api": "NOASSERTION",
+   "desc": "Quality-of-life toolkit for Silver Palace (白银之城) on PC, works alongside Aurora Launcher: exploration markers, Combat Assist (auto parry/dodge), Hilbert's Hotel ",
+   "pushed": "2026-12-25",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "StarsUnsurpass/Footprint": {
+   "slug": "StarsUnsurpass/Footprint",
+   "stars": 37,
+   "lic_api": null,
+   "desc": "足迹 (Footprint) 是一款专为旅行爱好者和运动达人设计的轨迹记录应用。通过智能GPS定位技术，自动记录您的每一步行程，生成精美的数据可视化报告，并通过游戏化的勋章系统激励您探索更多未知的角落。",
+   "pushed": "2026-07-29",
+   "lenguaje": "Kotlin",
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "jaychouchannel/Tourism-Management-System": {
+   "slug": "jaychouchannel/Tourism-Management-System",
+   "stars": 34,
+   "lic_api": null,
+   "desc": "一个基于 Spring Boot + MyBatis-Plus + Vue.js + MySQL 构建的全功能旅游综合管理平台，涵盖景点、酒店、餐厅、线路、导游、门票、社区等核心业务。",
+   "pushed": "2026-08-18",
+   "lenguaje": "Vue",
+   "cjk_dominio": [
+    "旅游",
+    "酒店",
+    "景点"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "GMMG55/travel-guide-generator": {
+   "slug": "GMMG55/travel-guide-generator",
+   "stars": 24,
+   "lic_api": null,
+   "desc": "旅游攻略生成SKILL；自动生成精美旅游攻略HTML文档。当用户需要制定旅游计划、生成旅游攻略、规划行程时使用",
+   "pushed": "2026-11-05",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅游",
+    "攻略"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "yiyi1979/VPN_Tool_for_2026": {
+   "slug": "yiyi1979/VPN_Tool_for_2026",
+   "stars": 17,
+   "lic_api": null,
+   "desc": "一元机场，在中国可以使用的VPN，中国旅游可以使用的VPN 2026最佳梯子、免费、低价梯子、翻墙、外网、机场、科学上网VPN软件推荐",
+   "pushed": "2026-12-22",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "旅游"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Elaine-one/shaanxi-heritage-ai-platform": {
+   "slug": "Elaine-one/shaanxi-heritage-ai-platform",
+   "stars": 16,
+   "lic_api": "GPL-3.0",
+   "desc": "陕西非物质文化遗产展示平台，集成现代化Web展示、智能旅游规划和用户互动功能。通过AI技术赋能传统文化，为游客提供个性化的非遗文化体验和旅游规划服务。",
+   "pushed": "2026-12-28",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅游"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Zenith-Angle/QG_TravelSystem": {
+   "slug": "Zenith-Angle/QG_TravelSystem",
+   "stars": 13,
+   "lic_api": "Apache-2.0",
+   "desc": "一个用于青甘大环线旅游服务的webgis项目",
+   "pushed": "2026-10-22",
+   "lenguaje": "Vue",
+   "cjk_dominio": [
+    "旅游"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Kasbuky-sudo/frog-nas": {
+   "slug": "Kasbuky-sudo/frog-nas",
+   "stars": 13,
+   "lic_api": null,
+   "desc": "《旅行青蛙·中国之旅》离线包的 NAS 移植：服务端权威引擎 + 外部推送 + AI Agent 接口。Docker 与飞牛 fnOS 原生 fpk 双路部署，本仓库不含任何游戏源文件与美术素材。",
+   "pushed": "2026-09-27",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Eldonwyd/zhouyou-app": {
+   "slug": "Eldonwyd/zhouyou-app",
+   "stars": 13,
+   "lic_api": "MIT",
+   "desc": "🗺️ 一站式跨平台旅游集成工具：从 AI 一键做攻略、找地图、无缝联动高德地图与小红书一键跳转，到点亮足迹地图与照片手账记录，全流程陪伴每次旅行",
+   "pushed": "2026-12-15",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "旅游",
+    "旅行",
+    "攻略"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "高德"
+   ],
+   "ya_en_corpus": false
+  },
+  "dsm-1128/Assistant": {
+   "slug": "dsm-1128/Assistant",
+   "stars": 12,
+   "lic_api": null,
+   "desc": "旅游攻略助手",
+   "pushed": "2026-08-30",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅游",
+    "攻略"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "bwh563832704/trip-planner-agent": {
+   "slug": "bwh563832704/trip-planner-agent",
+   "stars": 10,
+   "lic_api": null,
+   "desc": "基于 LangGraph + LangChain + FastAPI + Vue 3 的智能旅行规划系统，支持对话式交互收集旅行需求，多智能体并行采集实时 POI 数据，结合 RAG 旅游攻略生成可落地的行程方案。",
+   "pushed": "2026-06-04",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅游",
+    "旅行",
+    "攻略"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "hubooooooo/shortfilm-agent": {
+   "slug": "hubooooooo/shortfilm-agent",
+   "stars": 10,
+   "lic_api": "NOASSERTION",
+   "desc": "AIGC 内容生产 Agent 教学底座：场景包驱动的多阶段图像/视频生成流程（短片、电商广告、漫剧、旅游宣传、商品海报）",
+   "pushed": "2026-11-06",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅游"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "zhumang1121/pronto-italian-a1-a2": {
+   "slug": "zhumang1121/pronto-italian-a1-a2",
+   "stars": 9,
+   "lic_api": null,
+   "desc": "面向 Bocconi 意大利语 A1/A2 与中文初学者的学习站：课堂词汇、语法、自测、逐句听力与自动复习，适合一个月集中备考及意大利生活旅游入门。感谢 moonstarsandmeals 学姐的完整课堂笔记。",
+   "pushed": "2026-11-02",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅游"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Leipengpeng/madame-bovary-skills": {
+   "slug": "Leipengpeng/madame-bovary-skills",
+   "stars": 9,
+   "lic_api": null,
+   "desc": "给一张本人照片和一张场景参考图，让AI为你安排一个合理的位置：现实里的旅行打卡、影视剧照中的配角、游戏场景中的入镜角色，或团队里的新成员。人可以还在家，镜头里的故事先开场。",
+   "pushed": "2026-12-23",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "HQq970507/Agritourism": {
+   "slug": "HQq970507/Agritourism",
+   "stars": 8,
+   "lic_api": "Apache-2.0",
+   "desc": "发展农业农村经济、旅游经济，助力三农",
+   "pushed": "2026-08-12",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "旅游"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "WBBB0730/PigMap": {
+   "slug": "WBBB0730/PigMap",
+   "stars": 8,
+   "lic_api": "MIT",
+   "desc": "猪猪地图能让您方便地创建不同的地点清单，在地图上标记清单中的地点，帮助您更轻松地规划旅游线路；也可以将清单分享给好友，共同享受愉快的旅途",
+   "pushed": "2026-10-08",
+   "lenguaje": "Vue",
+   "cjk_dominio": [
+    "旅游"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "yao1987825/travel-planner": {
+   "slug": "yao1987825/travel-planner",
+   "stars": 8,
+   "lic_api": "MIT",
+   "desc": "旅游攻略与出行规划 Skill：把 12306 火车票、55 城地铁换乘、579 城公交实时、中国天气网天气预警串成一条出行时间线，含景点美食推荐与省钱攻略。零第三方依赖、零 API Key。",
+   "pushed": "2026-12-29",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅游",
+    "出行",
+    "景点",
+    "攻略"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "12306"
+   ],
+   "ya_en_corpus": false
+  },
+  "XiaoiYuyao/travel-agent-skill": {
+   "slug": "XiaoiYuyao/travel-agent-skill",
+   "stars": 8,
+   "lic_api": "MIT",
+   "desc": "一个帮你制定私人旅游行程的manager agent，提出诉求即可获得整个行程的word文档。节约时间，并且包含整个路线安排、美食推荐、预算规划。。。",
+   "pushed": "2026-07-08",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅游"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "hufaei/wechat-miniprogram-travel-template": {
+   "slug": "hufaei/wechat-miniprogram-travel-template",
+   "stars": 7,
+   "lic_api": null,
+   "desc": "微信小程序——旅游",
+   "pushed": "2026-06-03",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "旅游"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "wechat",
+    "微信"
+   ],
+   "ya_en_corpus": false
+  },
+  "jap0514/Travel-AI": {
+   "slug": "jap0514/Travel-AI",
+   "stars": 7,
+   "lic_api": null,
+   "desc": "一个智能旅游的项目，前端微信小程序，后端Java做业务，Python做agent开发",
+   "pushed": "2026-12-28",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅游"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "微信"
+   ],
+   "ya_en_corpus": false
+  },
+  "LtAo857/AiTripPlan": {
+   "slug": "LtAo857/AiTripPlan",
+   "stars": 7,
+   "lic_api": null,
+   "desc": "基于阿里 AgentScope 和 Spring AI Alibaba 构建的多智能体协同旅游规划项目",
+   "pushed": "2026-06-13",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "旅游"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "xiajinqing29-byte/ai-curio-cabinet-journey": {
+   "slug": "xiajinqing29-byte/ai-curio-cabinet-journey",
+   "stars": 7,
+   "lic_api": null,
+   "desc": "珍奇柜｜AI 主持的中文旅行收藏文字游戏 · AI-hosted Chinese interactive fiction and curio-collecting game",
+   "pushed": "2026-07-15",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "YanJiuWeiYuanHui/dsh-bili-lvxingfeiyu": {
+   "slug": "YanJiuWeiYuanHui/dsh-bili-lvxingfeiyu",
+   "stars": 7,
+   "lic_api": "MIT",
+   "desc": "一个创造性的刷 B 站插件的插件，理论上来说可以适配任何刷 B 站的插件，都可以外挂这个，让你的肥鱼帮忙改就可以了。这是旅行肥鱼，让肥鱼发给你的私信从文字上升到图片，你可以看着肥鱼在网络上面到处旅游，流窜 AI 说是",
+   "pushed": "2026-10-30",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "旅游",
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "den603/BrainlessTravel": {
+   "slug": "den603/BrainlessTravel",
+   "stars": 7,
+   "lic_api": "MIT",
+   "desc": "Spring Cloud 微服务 + LangChain4j RAG 智能旅游小程序：网关统一 JWT 鉴权、Nacos 注册配置、讯飞星火大模型、本地 BGE 中文向量检索，支持 AI 问答/行程规划/景点知识评测/寻伴组队，开箱即用，适合课程设计与微服务/RAG 学习。",
+   "pushed": "2026-09-13",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "旅游",
+    "景点"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "IndieXiaoLong/YourBestCityTest": {
+   "slug": "IndieXiaoLong/YourBestCityTest",
+   "stars": 7,
+   "lic_api": "MIT",
+   "desc": "Your Best City Test（你的本命城市测试）是一款基于微信小程序的趣味性格测试应用。通过 100 道生活方式选择题，从气候偏好、饮食口味、生活节奏、文化氛围、消费水平等 12 个维度勾勒用户画像，并与 49 座中国城市逐一计算契合度，帮你找到最匹配的「本命城市」。小程序支持中英文双语切换，结果页提供雷达图",
+   "pushed": "2026-10-11",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "旅游",
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "微信"
+   ],
+   "ya_en_corpus": false
+  },
+  "ssili126/tv": {
+   "slug": "ssili126/tv",
+   "stars": 2080,
+   "lic_api": null,
+   "desc": "自动收集的IPv4酒店电视直播源，自动测试播放速度，每日自动更新。 有CCTV央视卫视频道，及部分地方频道，播放流畅。也可在openwrt或群辉的docker运行。",
+   "pushed": "2026-11-04",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "JourniOne-ai/JourniOne-Planning-Skills": {
+   "slug": "JourniOne-ai/JourniOne-Planning-Skills",
+   "stars": 1218,
+   "lic_api": "MIT",
+   "desc": "JourniOne 旅行规划 Skill：从灵感与逐日路线，到带地图、可分享的 Travel Journal，按需衔接酒店与航班。",
+   "pushed": "2026-11-25",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "旅行",
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": true
+  },
+  "liangdabiao/langgraph_multi-agent-rag-customer-support": {
+   "slug": "liangdabiao/langgraph_multi-agent-rag-customer-support",
+   "stars": 360,
+   "lic_api": null,
+   "desc": "本项目实现了一个基于多智能体（Multi-Agent）和检索增强生成（Retrieval-Augmented Generation, RAG）技术的客户支持系统。它利用 Python、LangChain 和 LangGraph 构建了一个能够处理各种旅行相关查询的对话式 AI，包括航班预订、租车、酒店预订和行程推荐。还",
+   "pushed": "2026-07-10",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅行",
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "ksjhk/hotel-reseller": {
+   "slug": "ksjhk/hotel-reseller",
+   "stars": 336,
+   "lic_api": null,
+   "desc": "酒店代订货源开放平台 - 酒店预订 API 文档与调用示例",
+   "pushed": "2026-11-14",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": true
+  },
+  "RollingGo-AI/rollinggo-hotel-skill-cn": {
+   "slug": "RollingGo-AI/rollinggo-hotel-skill-cn",
+   "stars": 169,
+   "lic_api": "MIT",
+   "desc": "全球酒店预订&低价监控提醒Skill，200万+精选酒店，独家优惠价格，让你的Agent轻松预订品质酒店，支持支付宝下单+查询历史订单，24 小时客服支持，全天候响应。",
+   "pushed": "2026-10-14",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "支付宝"
+   ],
+   "ya_en_corpus": false
+  },
+  "latiaoge/AI-Sphere-Butler": {
+   "slug": "latiaoge/AI-Sphere-Butler",
+   "stars": 168,
+   "lic_api": "NOASSERTION",
+   "desc": "终极愿景：目标是创造一个全方位服务于用户全场景的 AI 全能管家AGI—“小粒”。除了不具备物理形态外，“小粒”将提供与远程视频通话中的真人几乎无异的体验，具备思考、情感交流、视觉、听觉以及模拟触觉反馈等能力，并能够游走在任何家庭、车辆等场景显示设备上自由与人交互。功能覆盖智能家居控制、情感陪伴、学习交流、健康管理、安",
+   "pushed": "2026-08-28",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "ranxi2001/Hotel-information-management-system": {
+   "slug": "ranxi2001/Hotel-information-management-system",
+   "stars": 129,
+   "lic_api": "MIT",
+   "desc": "数据库课程设计——酒店信息管理系统，使用了PyQt5、Python与MySQL8.0.29，附带实验报告。",
+   "pushed": "2026-06-17",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "yichunfu5-prog/travel-agent": {
+   "slug": "yichunfu5-prog/travel-agent",
+   "stars": 113,
+   "lic_api": null,
+   "desc": "> 基于 Multi-Agent 架构的智能旅行规划系统，集成高德地图 MCP 服务，支持 CLI 和 Web 双界面。输入目的地、日期和偏好，AI 自动规划包含天气、景点、酒店、餐饮、交通和预算的完整旅行方案。",
+   "pushed": "2026-10-21",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅行",
+    "酒店",
+    "景点"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "高德"
+   ],
+   "ya_en_corpus": true
+  },
+  "JiMeng888/hotel-opinion-analysis": {
+   "slug": "JiMeng888/hotel-opinion-analysis",
+   "stars": 105,
+   "lic_api": null,
+   "desc": "酒店在线评分舆情分析系统 · 全链路：评论采集 → 清洗去重 → 情感分析 → 预警监控 → 改进闭环 → 报告生成",
+   "pushed": "2026-09-23",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "RollingGo-AI/RollingGo-hotel-MCP-CN": {
+   "slug": "RollingGo-AI/RollingGo-hotel-MCP-CN",
+   "stars": 83,
+   "lic_api": "MIT",
+   "desc": "RollingGo官方酒店MCP，200万酒店实时库存直连，11万直签，渠道专属价，兼容40+主流大模型代理。企业和个人开发者均可免费申请，无调用上限。可按地点、日期、星级、人数、标签等条件搜索酒店，返回候选酒店及展示价。可查询指定酒店的实时房型列表、价格计划和取消政策。",
+   "pushed": "2026-11-02",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": true
+  },
+  "DankeQAQ/Anygo": {
+   "slug": "DankeQAQ/Anygo",
+   "stars": 81,
+   "lic_api": "GPL-2.0",
+   "desc": "Anygo是一个AI 旅行规划应用，可根据目的地、日期、交通方式、住宿偏好和旅行兴趣生成个性化多城市行程。项目结合大模型规划、小红书旅行灵感、天气查询、酒店搜索、地图定位、预算汇总和每日行程卡片，帮助用户快速获得一份可执行、易浏览的移动端旅行计划。",
+   "pushed": "2026-11-19",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "旅行",
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "kakaxi-1/zubo": {
+   "slug": "kakaxi-1/zubo",
+   "stars": 64,
+   "lic_api": null,
+   "desc": "适用于GitHub actions的轻量级脚本，定时获取组播源、酒店源(附升级docker版)",
+   "pushed": "2026-12-29",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "lunarwhite/tan-division": {
+   "slug": "lunarwhite/tan-division",
+   "stars": 64,
+   "lic_api": "MIT",
+   "desc": "Chinese corpus sentiment analysis. 谭松波酒店评论中文文本情感分析",
+   "pushed": "2026-11-14",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Hsuant/LifeLens": {
+   "slug": "Hsuant/LifeLens",
+   "stars": 44,
+   "lic_api": "NOASSERTION",
+   "desc": "本项目旨在构建一个全自动爬虫，用于爬取携程、去哪儿、马蜂窝、美团等平台上的景点、美食和酒店等信息。通过机器学习技术，我们将对这些信息进行情感分析、词云分析、距离热图分析和可视化等深度分析。这将有助于用户、地方更好地了解各类景点、酒店和美食的评价和特点，从而做出更明智的选择和发展决策",
+   "pushed": "2026-10-25",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店",
+    "景点"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "去哪儿",
+    "携程",
+    "美团",
+    "马蜂窝"
+   ],
+   "ya_en_corpus": false
+  },
+  "LIN-ZECHENG/Atour_Collection": {
+   "slug": "LIN-ZECHENG/Atour_Collection",
+   "stars": 37,
+   "lic_api": "MIT",
+   "desc": "全国亚朵酒店实时筛选工具，覆盖 31 省 262 城，支持开业时间筛选，多城城市\\省份查询、价格/评分排序及酒店类型筛选  ",
+   "pushed": "2026-12-28",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "xiongjian83/TV1": {
+   "slug": "xiongjian83/TV1",
+   "stars": 37,
+   "lic_api": "MIT",
+   "desc": "📺IPTV电视直播源更新工具🚀：包含💰央视(付费)、📡卫视、🏠广东、🌊港·澳·台、🎬电影、🎥咪咕、🏀体育、🪁动画、🎮游戏、🎵音乐、🏛经典剧场；支持自定义增加频道；支持组播源、酒店源、订阅源、关键字搜索；每天自动更新两次，结果可用于TVBox等播放软件；支持工作流、Docker(amd64/arm64)、命令行、GUI运",
+   "pushed": "2026-12-29",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "greenzorro/hotel-comparer": {
+   "slug": "greenzorro/hotel-comparer",
+   "stars": 35,
+   "lic_api": "MIT",
+   "desc": "在携程酒店详情页提取酒店信息、房型信息、评论数据，支持多酒店对比，一键导出Excel表格。",
+   "pushed": "2026-11-30",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "携程"
+   ],
+   "ya_en_corpus": false
+  },
+  "Fankekeke/hotel_room_cos": {
+   "slug": "Fankekeke/hotel_room_cos",
+   "stars": 33,
+   "lic_api": null,
+   "desc": "基于SpringBoot + Vue酒店客房预定管理系统、智慧酒店系统、客房预订管理、酒店前台系统、客房管理系统. 实现管理员系统公告管理、用户对客房的收藏与删除、酒店商品管理、酒店部门信息管理、附近美食推荐、客户对酒店及客房的留言信息、订单评价、用户下单、酒店采购记录、房间管理、员工管理等",
+   "pushed": "2026-10-19",
+   "lenguaje": "Vue",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "vitter/iptv-sources": {
+   "slug": "vitter/iptv-sources",
+   "stars": 32,
+   "lic_api": null,
+   "desc": "一个功能完整的IPTV直播源处理工具集，包含多种获取、测试、分组和优化IPTV频道源的专业工具。搜索探测和测速，包括udpxy和酒店源",
+   "pushed": "2026-10-16",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "80947108/guovin": {
+   "slug": "80947108/guovin",
+   "stars": 31,
+   "lic_api": "MIT",
+   "desc": "📺IPTV电视直播源更新工具🚀：包含💰央视(付费)、📡卫视、🏠广东、🌊港·澳·台、🎬电影、🎥咪咕、🏀体育、🪁动画、🎮游戏、🎵音乐、🏛经典剧场；支持自定义增加频道；支持组播源、酒店源、订阅源、关键字搜索；每天自动更新两次，结果可用于TVBox等播放软件；支持工作流、Docker(amd64/arm64)、命令行、GUI运",
+   "pushed": "2026-12-29",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "junchao321/JunTV": {
+   "slug": "junchao321/JunTV",
+   "stars": 23,
+   "lic_api": "MIT",
+   "desc": "📺IPTV电视直播源更新工具🚀：✨央视、📡卫视、☘️广东及各省份地方台、🌊港·澳·台、🎬电影、🎥咪咕、🏀体育、🪁动画、🎮游戏、🎵音乐、🏛经典剧场；支持IPv4/IPv6；支持自定义增加频道；支持组播源、酒店源、订阅源、关键字搜索；每天自动更新两次，结果可用于TVBox等播放软件；支持工作流、Docker(amd64/a",
+   "pushed": "2026-12-28",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Ethan-Men/8159-TV": {
+   "slug": "Ethan-Men/8159-TV",
+   "stars": 21,
+   "lic_api": "MIT",
+   "desc": "📺IPTV电视直播源更新项目『✨秒播级体验🚀』：支持RTMP推流；支持IPv4/IPv6；支持自定义频道；支持本地源、组播源、酒店源、订阅源、关键字搜索；每天自动更新两次，结果可用于TVBox等播放软件；支持工作流、Docker(amd64/arm64/arm v7)、命令行、GUI运行方式 | IPTV live T",
+   "pushed": "2026-12-29",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "adminouyang/TV": {
+   "slug": "adminouyang/TV",
+   "stars": 19,
+   "lic_api": "MIT",
+   "desc": "📺IPTV电视直播源更新工具🚀：包含💰央视(付费)、📡卫视、🏠广东、🌊港·澳·台、🎬电影、🎥咪咕、🏀体育、🪁动画、🎮游戏、🎵音乐、🏛经典剧场；支持自定义增加频道（含图标）；支持组播源、酒店源、订阅源、线上检索；每天自动更新两次，结果可用于TVBox等播放软件；支持工作流、Docker(amd64/arm64)、命令行、",
+   "pushed": "2026-12-29",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "liangdabiao/lego-cinematic-remix": {
+   "slug": "liangdabiao/lego-cinematic-remix",
+   "stars": 18,
+   "lic_api": null,
+   "desc": "agent skill: 乐高积木搭成一个小镇，让积木小人在里面演戏，再用电影镜头拍下来——这就是这个工具做出的画面效果。  你只需要说一句话，比如：  \"拍一个功夫小子误闯赌场酒店，被保镖追着满楼梯跑的故事\" \"来一个猫咪侦探破案的故事\" \"把我写好的小说变成积木动画\" 它就会自动完成一套完整的\"动画制片流程\"",
+   "pushed": "2026-09-14",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "xiaolong-nihao/IPTV-api": {
+   "slug": "xiaolong-nihao/IPTV-api",
+   "stars": 18,
+   "lic_api": "MIT",
+   "desc": "📺IPTV电视直播源更新项目『✨秒播级体验🚀』：支持RTMP推流；支持IPv4/IPv6；支持自定义频道与EPG；支持本地源、组播源、酒店源、订阅源、关键字搜索；每天自动更新两次，结果可用于TVBox等播放软件；支持工作流、Docker(amd64/arm64/arm v7)、命令行、GUI运行方式 | IPTV li",
+   "pushed": "2026-12-28",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "vipxb/zhibo": {
+   "slug": "vipxb/zhibo",
+   "stars": 16,
+   "lic_api": "MIT",
+   "desc": "📺IPTV电视直播源更新项目『✨秒播级体验🚀』：支持IPv4/IPv6；支持自定义频道；支持本地源、组播源、酒店源、订阅源、关键字搜索；每天自动更新两次，结果可用于TVBox等播放软件；支持工作流、Docker(amd64/arm64/arm v7)、命令行、GUI运行方式 | IPTV live TV source ",
+   "pushed": "2026-12-29",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "kingleonardo999/HMS-backend": {
+   "slug": "kingleonardo999/HMS-backend",
+   "stars": 15,
+   "lic_api": "MIT",
+   "desc": "这是基于Go+Gin+Gorm实现的酒店后台管理系统，搭配前端项目HMS-fronted",
+   "pushed": "2026-07-14",
+   "lenguaje": "Go",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "78percent/LangGraph_Trip_Planner": {
+   "slug": "78percent/LangGraph_Trip_Planner",
+   "stars": 14,
+   "lic_api": null,
+   "desc": "基于 LangGraph、FastAPI 与 Vue 3 的智能旅行助手：并行查询真实景点、天气和酒店，生成可校验、可持久化的多日行程。",
+   "pushed": "2026-11-03",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅行",
+    "酒店",
+    "景点"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "yyyr-otz/iptv-api": {
+   "slug": "yyyr-otz/iptv-api",
+   "stars": 14,
+   "lic_api": "NOASSERTION",
+   "desc": "📺IPTV直播源自动更新平台『🤖全自动采集、筛选、测速、生成流程🚀』：每日更新两次，提供免费结果订阅，输入播放器即可观看；频道自定义；个性化配置；订阅源/组播源/酒店源/本地源；IPv4/IPv6；接口验效；推流；工作流、Docker、命令行、GUI多端部署 | IPTV live streaming source a",
+   "pushed": "2026-12-29",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "xma28016-gif/ctrip-hotel-subscription": {
+   "slug": "xma28016-gif/ctrip-hotel-subscription",
+   "stars": 13,
+   "lic_api": "NOASSERTION",
+   "desc": "携程酒店订阅 · 酒店体验与 360° 全景互动落地页",
+   "pushed": "2026-10-12",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "ctrip",
+    "携程"
+   ],
+   "ya_en_corpus": false
+  },
+  "RollingGo-AI/rollinggo-hotel-mcp": {
+   "slug": "RollingGo-AI/rollinggo-hotel-mcp",
+   "stars": 13,
+   "lic_api": "MIT",
+   "desc": "全球酒店推荐预订MCP，200 万+酒店API直连，全球第三大酒旅B2B公司官方数据源，实时库存价确，免费无调用上限。可按地点、日期、星级、人数、标签等条件搜索酒店列表，返回候选酒店及展示价。可查询指定酒店的实时房型列表、价格计划和取消政策。",
+   "pushed": "2026-06-25",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": true
+  },
+  "3377/IPTV": {
+   "slug": "3377/IPTV",
+   "stars": 12,
+   "lic_api": "MIT",
+   "desc": "📺IPTV电视直播源更新工具🚀：包含💰央视、📡卫视、☘️广东及各省份地方台、🌊港·澳·台、🎬电影、🎥咪咕、🏀体育、🪁动画、🎮游戏、🎵音乐、🏛经典剧场；支持自定义增加频道；支持组播源、酒店源、订阅源、关键字搜索；每天自动更新两次，结果可用于TVBox等播放软件；支持工作流、Docker(amd64/arm64)、命令行、",
+   "pushed": "2026-12-29",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "alexyanghx/TV": {
+   "slug": "alexyanghx/TV",
+   "stars": 12,
+   "lic_api": "MIT",
+   "desc": "📺IPTV电视直播源更新工具🚀：包含💰央视、📡卫视、☘️广东及各省份地方台、🌊港·澳·台、🎬电影、🎥咪咕、🏀体育、🪁动画、🎮游戏、🎵音乐、🏛经典剧场；支持自定义增加频道；支持组播源、酒店源、订阅源、关键字搜索；每天自动更新两次，结果可用于TVBox等播放软件；支持工作流、Docker(amd64/arm64)、命令行、",
+   "pushed": "2026-12-29",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "treesan/trip-scout": {
+   "slug": "treesan/trip-scout",
+   "stars": 11,
+   "lic_api": "MIT",
+   "desc": "个人/家庭自驾游机酒搜索与规划助手 — 双平台比价 + 酒店信任筛选 + 自进化学习 (OpenClaw & Claude Code Skill)",
+   "pushed": "2026-09-07",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "actele/iKuaiAuth": {
+   "slug": "actele/iKuaiAuth",
+   "stars": 11,
+   "lic_api": "Apache-2.0",
+   "desc": "iKuaiAuth 是一个基于 Go 的轻量级开源程序，用于对接 爱快（iKuai）路由器自定义认证接口。它可以让开发者快速实现第三方认证逻辑（网页、小程序或 App），并在验证成功后自动调用 iKuai 放行接口完成用户上网授权。  该项目旨在帮助中小型网络、校园网、商用 WiFi、酒店自助认证等场景，构建灵活、可自",
+   "pushed": "2026-08-06",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "liulei120/TVCrazy": {
+   "slug": "liulei120/TVCrazy",
+   "stars": 10,
+   "lic_api": "GPL-3.0",
+   "desc": "IPTV频道列表搜索探测和测速：酒店源",
+   "pushed": "2026-12-29",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Cx4x/xdd": {
+   "slug": "Cx4x/xdd",
+   "stars": 10,
+   "lic_api": "MIT",
+   "desc": "📺IPTV电视直播源更新项目『✨秒播级体验🚀』：支持IPv4/IPv6；支持自定义频道；支持本地源、组播源、酒店源、订阅源、关键字搜索；每天自动更新两次，结果可用于TVBox等播放软件；支持工作流、Docker(amd64/arm64/arm v7)、命令行、GUI运行方式 | IPTV live TV source ",
+   "pushed": "2026-12-29",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "CountOfGrubby/IPTVUpdateTool": {
+   "slug": "CountOfGrubby/IPTVUpdateTool",
+   "stars": 8,
+   "lic_api": "MIT",
+   "desc": "📺IPTV电视直播源更新工具🚀：包含💰央视、📡卫视、☘️广东及各省份地方台、🌊港·澳·台、🎬电影、🎥咪咕、🏀体育、🪁动画、🎮游戏、🎵音乐、🏛经典剧场；支持自定义增加频道；支持组播源、酒店源、订阅源、关键字搜索；每天自动更新两次，结果可用于TVBox等播放软件；支持工作流、Docker(amd64/arm64)、命令行、",
+   "pushed": "2026-12-29",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "dengmeiluan/ticket-monitoring": {
+   "slug": "dengmeiluan/ticket-monitoring",
+   "stars": 583,
+   "lic_api": "Apache-2.0",
+   "desc": "✈️ 自托管的多渠道机票价格监控：航班明细采集 → 钉钉图文推送 → 达标四层强提醒。国内航线与国际航线（五洲目的地）同一套采集-判定-推送链路；数据留在本机，配置全在网页，开源免费。",
+   "pushed": "2026-12-01",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "机票"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Suysker/Ctrip-Crawler": {
+   "slug": "Suysker/Ctrip-Crawler",
+   "stars": 211,
+   "lic_api": "MIT",
+   "desc": "基于selenium的携程机票爬虫",
+   "pushed": "2026-11-07",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "机票"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "ctrip",
+    "携程"
+   ],
+   "ya_en_corpus": false
+  },
+  "davidwushi1145/flightAlert": {
+   "slug": "davidwushi1145/flightAlert",
+   "stars": 70,
+   "lic_api": null,
+   "desc": "机票价格监视程序(带微信提醒功能)，当指定航程和日期机票最低价格变动超过设定值时微信提醒。",
+   "pushed": "2026-11-24",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "机票"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "微信"
+   ],
+   "ya_en_corpus": false
+  },
+  "liuzhunai/flights_monitor": {
+   "slug": "liuzhunai/flights_monitor",
+   "stars": 63,
+   "lic_api": "Apache-2.0",
+   "desc": "特价机票监控",
+   "pushed": "2026-08-19",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "机票"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "skywain/trip-planner-skill": {
+   "slug": "skywain/trip-planner-skill",
+   "stars": 58,
+   "lic_api": "MIT",
+   "desc": "Agent skill for AI trip planning (Claude Code · Codex · Gemini CLI · Cursor · Copilot · any SKILL.md agent) — verified, bookable itineraries: hour-by-hour days,",
+   "pushed": "2026-12-24",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅行",
+    "机票"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": true
+  },
+  "SpaceZephyr/travel-roadbook-skill": {
+   "slug": "SpaceZephyr/travel-roadbook-skill",
+   "stars": 29,
+   "lic_api": "MIT",
+   "desc": "旅行/自驾路书规划 Agent Skill：需求询问 → 高德地图里程核实 → 生成含行程地图、天气、逐日路书、门票预算、穿着建议的手机网页并发布为链接",
+   "pushed": "2026-09-22",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "高德"
+   ],
+   "ya_en_corpus": false
+  },
+  "zhanglong-ustc/flight-price-monitor": {
+   "slug": "zhanglong-ustc/flight-price-monitor",
+   "stars": 23,
+   "lic_api": "MIT",
+   "desc": "✈️ 中国多平台机票价格监控 | 携程/飞猪/去哪儿/同程/途牛五大平台比价 | 降价微信提醒 | GitHub Actions免费部署",
+   "pushed": "2026-08-24",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "机票"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "去哪儿",
+    "同程",
+    "微信",
+    "携程",
+    "飞猪"
+   ],
+   "ya_en_corpus": false
+  },
+  "yangka1212/JiPiao": {
+   "slug": "yangka1212/JiPiao",
+   "stars": 18,
+   "lic_api": "MIT",
+   "desc": "机票价格监控小工具：监控携程/飞猪/同程/去哪儿/途牛多平台机票价格，支持低价阈值提醒、微信推送、价格历史入库。",
+   "pushed": "2026-06-30",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "机票"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "去哪儿",
+    "同程",
+    "微信",
+    "携程",
+    "飞猪"
+   ],
+   "ya_en_corpus": false
+  },
+  "realsigridjin/scanner-fly": {
+   "slug": "realsigridjin/scanner-fly",
+   "stars": 15,
+   "lic_api": "MIT",
+   "desc": "Rust 单一二进制航班搜索 CLI 与 MCP 服务器：聚合 6 个机票网站，并实时比较 Google Flights 与 Skiplagged 票价。",
+   "pushed": "2026-07-29",
+   "lenguaje": "Rust",
+   "cjk_dominio": [
+    "机票"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "zemojix-0305/ticket-radar": {
+   "slug": "zemojix-0305/ticket-radar",
+   "stars": 13,
+   "lic_api": "MIT",
+   "desc": "余票监控：高铁票、大麦/猫眼/摩天轮/B站/淘票票/票星球/纷玩岛，机票价格推送。",
+   "pushed": "2026-11-01",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "机票"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "AyingAI/flywhere": {
+   "slug": "AyingAI/flywhere",
+   "stars": 12,
+   "lic_api": "MIT",
+   "desc": "根据票价，决定飞哪里。真实往返机票目的地探索工具。",
+   "pushed": "2026-12-14",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "机票"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "hehu321/flight-price-assistant": {
+   "slug": "hehu321/flight-price-assistant",
+   "stars": 11,
+   "lic_api": null,
+   "desc": "一键对比携程、去哪儿、飞猪和同程的公开机票价格。",
+   "pushed": "2026-08-21",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "机票"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "去哪儿",
+    "同程",
+    "携程",
+    "飞猪"
+   ],
+   "ya_en_corpus": false
+  },
+  "Verlintas/NovaBAIC": {
+   "slug": "Verlintas/NovaBAIC",
+   "stars": 115,
+   "lic_api": "GPL-3.0",
+   "desc": "BetterAIChat2 (BAIC2) — 本地优先的 Android AI 智能体：57 个真实设备工具（无 GMS：截屏 OCR / UI 自动化 / 离线定位 / 文件 / 网页 / 提醒 / 通知触发自动化 / 技能与子代理）、仿生记忆（别名、时间线、自省巩固、出处、时间旅行、导出/导入）、中途提问、MCP",
+   "pushed": "2026-11-11",
+   "lenguaje": "Kotlin",
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "ForgetiExistence/WorkMami": {
+   "slug": "ForgetiExistence/WorkMami",
+   "stars": 11,
+   "lic_api": "MIT",
+   "desc": "WorkBuddy 多账号管理、本地反代、批量签到、猫猫旅行托管与 Token 看板的本地桌面工具（macOS / Windows）。第三方独立开发，MIT 协议。",
+   "pushed": "2026-11-24",
+   "lenguaje": "Rust",
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "aijustin/agentflow-go": {
+   "slug": "aijustin/agentflow-go",
+   "stars": 7,
+   "lic_api": "Apache-2.0",
+   "desc": "Go 原生可嵌入 Agent 运行时：用代码定义 Agent / 工作流 / Skill，进程内 Framework.Run；内置 HITL、审批治理、Checkpoint 时间旅行与 Studio，无需 Python 或外部 Agent 平台。",
+   "pushed": "2026-09-12",
+   "lenguaje": "Go",
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "lLIMOU66/xinjiang-album": {
+   "slug": "lLIMOU66/xinjiang-album",
+   "stars": 5,
+   "lic_api": "MIT",
+   "desc": "旅行相册网站模板：照片视频自动压缩、手机端拼贴布局、Cloudflare Pages + Cloudinary 代理部署，含点赞和留言。附带构建流水线与 AI 执行说明书。",
+   "pushed": "2026-12-05",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "openlxcn/ota": {
+   "slug": "openlxcn/ota",
+   "stars": 2,
+   "lic_api": "MIT",
+   "desc": "在线旅行平台管理工具：覆盖携程、美团、抖音、飞猪与小红书 eBooking、活动和运营优化。公司：云南法匠科技有限公司；代码开发采用 Grok 辅助编写。",
+   "pushed": "2026-12-11",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "携程",
+    "美团",
+    "飞猪"
+   ],
+   "ya_en_corpus": false
+  },
+  "gogoore/NnctjbZX": {
+   "slug": "gogoore/NnctjbZX",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "2022收计算机毕设一套（论文+源代码+数据库+说明）ssm172旅行社管理系统的设计与实现+jsp.zip",
+   "pushed": "2026-09-23",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "image1005/moji-xinglv": {
+   "slug": "image1005/moji-xinglv",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "国风旅游行程规划智能体：Nuxt 4 + Bun 全栈，Mastra Agent 对话式编辑行程 JSON，版本可回滚、双层缓存、百度街景服务端代理",
+   "pushed": "2026-09-30",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "旅游"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "1481885917-lgtm/AI-TRAVEL-PLANNER": {
+   "slug": "1481885917-lgtm/AI-TRAVEL-PLANNER",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "多代理 AI 旅行规划器 —— 交通 / 天气 / 景点 / 酒店 / 餐饮 / 预算 多智能体协作生成行程。Next.js 15 + LangGraph + OpenAI + Supabase + Mapbox，含路线可视化与 PDF 导出。",
+   "pushed": "2026-11-21",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "旅行",
+    "酒店",
+    "景点"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "gogoore/XUDggCSe": {
+   "slug": "gogoore/XUDggCSe",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "2024计算机毕设一套定稿(论文+程序源代码+数据库+开发运行说明文档)基于Java的秦皇岛旅游景点管理系统.zip",
+   "pushed": "2026-09-25",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "旅游",
+    "景点"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "gogoore/zRDPZvGV": {
+   "slug": "gogoore/zRDPZvGV",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "2024计算机毕设一套定稿(论文+程序源代码+数据库+开发运行说明文档)基于Java的秦皇岛旅游景点管理系统.zip",
+   "pushed": "2026-08-21",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "旅游",
+    "景点"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "cauwen/nadiTiWgPt": {
+   "slug": "cauwen/nadiTiWgPt",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "【Java计算机毕业设计分享】基于SSM的线上旅行信息管理系统，MySQL Java开发 毕业设计 实战项目【附源码、文档报告、代码讲解】",
+   "pushed": "2026-07-01",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "cauwen/qdhmWjeVvs": {
+   "slug": "cauwen/qdhmWjeVvs",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "【Java计算机毕业设计分享】基于SpringBoot的旅行社网站管理系统，MySQL Java开发 毕业设计 实战项目【附源码、文档报告、代码讲解】",
+   "pushed": "2026-07-13",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "jahnfrens/wZERsqSoGX": {
+   "slug": "jahnfrens/wZERsqSoGX",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "【Java计算机毕业设计分享】基于SSM旅行社管理系统设计与实现，MySQL Java开发 毕业设计 实战项目【附源码、文档报告、代码讲解】",
+   "pushed": "2026-06-22",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "moliko11/spcode": {
+   "slug": "moliko11/spcode",
+   "stars": 1,
+   "lic_api": "Apache-2.0",
+   "desc": "项目目标不是只做一个代码助手，而是做一个可以长期服务个人工作的 AI agent runtime：既能完成代码阅读、修改、测试、审查和调研，也能处理通用任务；同时把多策略编排、群体协作、代币预算控制、人工审批工作流和时间旅行调试作为内置能力",
+   "pushed": "2026-06-18",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "melo447/-gitee_smartvoyage": {
+   "slug": "melo447/-gitee_smartvoyage",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "SmartVoyage 是一个 智能旅行助手系统 ，旨在 解决旅行规划中的信息整合难题 ，如天气查询、票务搜索（火车、飞机、演唱会）。传统旅行工具往往要求用户手动切换多个应用或网站，导致信息碎片化和时间浪费。本项目基于分布式 AI 架构，利用 大语言模型 （LLM）、 MCP （Model Context Protoc",
+   "pushed": "2026-11-10",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "wohule06/-Agent-": {
+   "slug": "wohule06/-Agent-",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "本项目是一款基于大语言模型（GLM-4）构建的智能代理程序。通过解析自然语言指令，自动调用天气查询工具获取实时气象数据，并结合天气状况智能推荐旅游景点。项目实现了经典的 Thought-Action-Observation Agent 运行流程，代码结构规范、注释完善，具备良好的扩展性。",
+   "pushed": "2026-06-07",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅游",
+    "景点"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Karrrrl-clover/SmartVoyage": {
+   "slug": "Karrrrl-clover/SmartVoyage",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "SmartVoyage 是一个 智能旅行助手系统 ，旨在 解决旅行规划中的信息整合难题 ，如天气查询、票务搜索（火车、飞机、演唱会）。传统旅行工具往往要求用户手动切换多个应用或网站，导致信息碎片化和时间浪费。本项目基于分布式 AI 架构，利用 大语言模型 （LLM）、 MCP （Model Context Protoc",
+   "pushed": "2026-08-19",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "norrineee-pydog/bossgo_for_merchant": {
+   "slug": "norrineee-pydog/bossgo_for_merchant",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "是一个基于 RuoYi-Vue 快速开发框架（Spring Boot 3 + Vue 2）构建的旅行商家管理系统。商家可管理门票、酒店、高铁和机票等旅行产品，系统支持订单核销、余额结算和提现审批流程。项目采用前后端分离架构，利用 JWT 无状态认证和 RBAC 权限控制，并扩展了 RuoYi 内置代码生成器快速搭建商家",
+   "pushed": "2026-08-27",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "旅行",
+    "酒店",
+    "机票"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "aleafyhj/data-lx-agent": {
+   "slug": "aleafyhj/data-lx-agent",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "data-lx-agent是一个智能数据服务系统，实际业务是：基于公司旅游订单数仓，面向旅游业务人员提供“随问随答”的地区收入统计与经营分析能力，它利用自然语言处理（NLP）技术，让用户能够像聊天一样，用日常用语向数据仓库提问，并直接获得分析结果和可视化展示。其核心技术是 NL2SQL，即自动将用户的自然语言问题“翻译",
+   "pushed": "2026-11-10",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅游"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "LPsu1234/ETC123": {
+   "slug": "LPsu1234/ETC123",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "ETC 易通中国是一个帮助外国人“学得会、用得上、融得进”的中文学习与来华生活服务平台。  实用汉语学习：12 个高频生活场景（点餐、问路、购物、就医等），120+ 句型均含拼音、英文释义与语音朗读 城市探索：24 座城市，71 张实景照片，每城一位 Pixar 风格 3D 代言人带你了解本地故事与地道表达 中外互动社",
+   "pushed": "2026-09-02",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "duhaya/travel-planner": {
+   "slug": "duhaya/travel-planner",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "旅行规划代理的代码",
+   "pushed": "2026-11-05",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "n50314/trip-pals": {
+   "slug": "n50314/trip-pals",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "旅伴 Trip Pals｜旅行行程與代購管理網站，整合行程時間軸、景點收藏、地圖路線、分享同步與手機版介面。",
+   "pushed": "2026-09-30",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "avajiangjiang/life-manager": {
+   "slug": "avajiangjiang/life-manager",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "生活管理助手 - 物品/旅行/健身/心情/代付费/重要日期记录",
+   "pushed": "2026-11-26",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "kdoai/matsuri-ikoka": {
+   "slug": "kdoai/matsuri-ikoka",
+   "stars": 0,
+   "lic_api": "MIT",
+   "desc": "小さな祭りと外の人をつなぐ、AI の旅行代理店。祭り、行こか？ — Shall we go to a matsuri?",
+   "pushed": "2026-12-28",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "3566264817a-cyber/agent-chaos-radar": {
+   "slug": "3566264817a-cyber/agent-chaos-radar",
+   "stars": 0,
+   "lic_api": "MIT",
+   "desc": "多 Agent 防卡死演练雷达 · 零依赖本地 HTTP/SSE 混沌代理、503风暴/死循环/僵尸子代理时间旅行回放与抗压门禁 | Open-Source Multi-Agent Chaos Testing Radar & Local Proxy",
+   "pushed": "2026-12-02",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "henry2026a/bishe-ssm-vue-js-uniapp-1788726461": {
+   "slug": "henry2026a/bishe-ssm-vue-js-uniapp-1788726461",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "【毕设分享】基于ssm+vue.js+uniapp小程序的旅行社管理系统附带文章和源代码部署视频讲解等.md",
+   "pushed": "2026-09-06",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Flora-cloud994/travel-planner": {
+   "slug": "Flora-cloud994/travel-planner",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "智能旅行规划器：粘贴攻略文本/上传截图 → 千问识别地点 → 高德定位 → 生成行程。API Key 全部由 Vercel Serverless 代理持有，前端零 Key。",
+   "pushed": "2026-10-06",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "旅行",
+    "攻略"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "高德"
+   ],
+   "ya_en_corpus": false
+  },
+  "mrudblank/nKsAcwUYlK": {
+   "slug": "mrudblank/nKsAcwUYlK",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "【Java计算机毕业设计分享】基于SSM的线上旅行信息管理系统，MySQL Java开发 毕业设计 实战项目【附源码、文档报告、代码讲解】",
+   "pushed": "2026-07-09",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "eyebite4/sEYjtIcjaZ": {
+   "slug": "eyebite4/sEYjtIcjaZ",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "【Java计算机毕业设计分享】基于SSM的线上旅行信息管理系统，MySQL Java开发 毕业设计 实战项目【附源码、文档报告、代码讲解】",
+   "pushed": "2026-07-02",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "eyebite4/BTKFTBTPbE": {
+   "slug": "eyebite4/BTKFTBTPbE",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "【Java计算机毕业设计分享】基于SpringBoot的旅行社网站管理系统，MySQL Java开发 毕业设计 实战项目【附源码、文档报告、代码讲解】",
+   "pushed": "2026-06-27",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "eyebite4/RfiFRciGhH": {
+   "slug": "eyebite4/RfiFRciGhH",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "【Java计算机毕业设计分享】基于SSM的线上旅行信息管理系统，MySQL Java开发 毕业设计 实战项目【附源码、文档报告、代码讲解】",
+   "pushed": "2026-06-22",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "chiangbow/yuntu-zhihang": {
+   "slug": "chiangbow/yuntu-zhihang",
+   "stars": 0,
+   "lic_api": "NOASSERTION",
+   "desc": "云途智航旅行社管理系统 · 原生 PHP 8 + SQLite/MySQL 双数据库，含前台线路预订、会员中心、订单与后台内容/订单/会员管理、备份还原、应急管理员与授权验签。代码 MIT，文档 CC BY 4.0。",
+   "pushed": "2026-12-13",
+   "lenguaje": "PHP",
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "larrywithmanpower/vibe-trip-app": {
+   "slug": "larrywithmanpower/vibe-trip-app",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "VibeTrip 是一款專為「懶人」設計的旅遊規劃工具。它結合了 Google Sheets 的強大資料處理能力與 Vue 3 的現代化介面，支援自動初始化標題列，讓你只需貼上 JSON 資料即可快速建立精美的旅遊行程。",
+   "pushed": "2026-12-15",
+   "lenguaje": "Vue",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "cwenxuan815-tech/SmartVoyage": {
+   "slug": "cwenxuan815-tech/SmartVoyage",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "这是一个面向旅行咨询场景的多智能体系统：把「查天气、查火车票/机票/演出票、租车、买保险、挑旅游团、找景点」这类混合诉求，拆给 3 个 A2A 子代理，再由 3 个 MCP 工具服务落到 MySQL 业务表。整套系统由 7 个独立进程组成，覆盖意图识别、任务规划、并行执行、ReAct 串行回退、多轮记忆、追问状态机、C",
+   "pushed": "2026-11-12",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅游",
+    "旅行",
+    "机票",
+    "景点"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "suxin0203/ai-travel-butler": {
+   "slug": "suxin0203/ai-travel-butler",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "AI 旅行管家 | Java 初级全栈求职项目：Spring Boot 3 + Vue3 + MySQL + Redis + RabbitMQ。大模型多轮对话（SSE 流式）、Function Calling 自然语言管理日程、到期提醒多渠道推送（SSE/邮件/微信测试号）、68 个集成测试全绿，接口契约先行 + 独立",
+   "pushed": "2026-12-19",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "微信"
+   ],
+   "ya_en_corpus": false
+  },
+  "liyueliu43-arch/ai-travel-project": {
+   "slug": "liyueliu43-arch/ai-travel-project",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "这是一款基于 AI 大模型的智能自助旅行规划系统。后端采用 Spring Boot 3 + Spring AI 框架， 集成 Qdrant 向量数据库实现 RAG 知识检索，支持 AI 智能行程生成、旅游产品市场、购物车与订单管理、 旅伴匹配、Vlog 社区、账单记账、天气查询等功能模块。前端基于 Vue3 + Vit",
+   "pushed": "2026-08-29",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "旅游",
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "klbian/Multi-Agent-System": {
+   "slug": "klbian/Multi-Agent-System",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "本项目是一个完整的智能体协作系统，由前端、后端和模型处理端三部分组成，旨在通过多智能体协作完成复杂任务。系统支持旅行规划和创意写作等多种任务类型，采用现代化的技术栈和架构设计，提供了完整的智能体管理和交互功能。",
+   "pushed": "2026-08-06",
+   "lenguaje": "Vue",
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "TripMomentIntern/2026_Shrine": {
+   "slug": "TripMomentIntern/2026_Shrine",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "2026年《國家地理》將「世界最佳旅遊目的地」的殊榮頒給了日本山形縣。當世人對山形的印象仍停留在銀山溫泉時，這份名單悄悄揭示了山形作為「靈性之都」的深層魅力。在這個資訊超載的時代，時刻旅行旅途企劃團隊為您量身打造一場不需打卡、專注於呼吸的「極境禪修之旅」。從出羽三山的重生信仰、山寺的千階考驗，到肘折溫泉的百年湯治，帶您",
+   "pushed": "2026-06-10",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "nannan-star/hive": {
+   "slug": "nannan-star/hive",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "Hive 是一款专为现代家庭打造的一体化生活管理App。如同蜂巢中每只蜜蜂各司其职，Hive 将家庭账单、生活琐记、旅行足迹与亲子成长整合于一个私密空间。在这里，家人可以协同记账、共享行程、记录孩子的高光时刻，让原本分散在微信群聊里的零散信息，沉淀为有序的家庭资产与温暖回忆。Hive 相信：好的家庭关系，需要共同经营，",
+   "pushed": "2026-09-07",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "旅行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "微信"
+   ],
+   "ya_en_corpus": false
+  },
+  "goaltang/homestay-booking-platform": {
+   "slug": "goaltang/homestay-booking-platform",
+   "stars": 15,
+   "lic_api": null,
+   "desc": "全栈民宿预订平台 — Spring Boot 3 + Vue 3 + MySQL + Redis + Elasticsearch + RabbitMQ。 共计 25 个业务模块：JWT 身份认证、支付宝支付、WebSocket 实时通讯、房源动态定价、ES 全文检索、AI 智能客服；基于 AOP 实现接口限流、操作审计",
+   "pushed": "2026-11-16",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "支付宝"
+   ],
+   "ya_en_corpus": false
+  },
+  "janieehe/reelwright": {
+   "slug": "janieehe/reelwright",
+   "stars": 7,
+   "lic_api": "MIT",
+   "desc": "面向旅拍/妆造/民宿与独立摄影师的短视频内容生产 AI   skill——九个方向从拆爆款到开拍，产出可开拍的脚本、分镜与拍摄方案。A Claude skill for  short-video creators.",
+   "pushed": "2026-09-15",
+   "lenguaje": "Shell",
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "402-cn/wechat-mini": {
+   "slug": "402-cn/wechat-mini",
+   "stars": 5,
+   "lic_api": "MIT",
+   "desc": "筑码引擎微信小程序代码库，提供生鲜果蔬、奶茶饮品、餐饮外卖、烘焙甜品、美妆护肤、服装鞋包、数码家电、母婴用品、宠物用品、鲜花绿植、教育培训、运动健身、家政服务、酒店民宿、旅游出行、医疗健康、汽车服务、家居建材、珠宝饰品、农特产品、婚纱摄影、房地产、物流运输、软件互联、机械设备、文化传媒、法律服务、企业官网、文具百货、酒",
+   "pushed": "2026-07-31",
+   "lenguaje": "PHP",
+   "cjk_dominio": [
+    "旅游",
+    "酒店",
+    "民宿",
+    "出行"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "wechat",
+    "微信"
+   ],
+   "ya_en_corpus": false
+  },
+  "wuf77278/laogui-ai": {
+   "slug": "wuf77278/laogui-ai",
+   "stars": 3,
+   "lic_api": "MIT",
+   "desc": "老鬼AI：面向建筑、室内、民宿和商业空间设计师的本地 AI 创意工作台",
+   "pushed": "2026-08-19",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "liuqing0224/homestay-architecture-skills": {
+   "slug": "liuqing0224/homestay-architecture-skills",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "民宿建筑设计的 15 个 AI Skills：从经营任务书、场地与建筑方案，到客房、公区、后勤、专业协调和成果交付。",
+   "pushed": "2026-10-28",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Jackeyhate9/Qinglai-CAM": {
+   "slug": "Jackeyhate9/Qinglai-CAM",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "青来民宿 AI 管家 · 松果 CAM 本地人体迎宾、MiniCPM-o 5 视频问答、咨询日报与打卡明信片",
+   "pushed": "2026-12-22",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "handaas/tourism-mcp-server": {
+   "slug": "handaas/tourism-mcp-server",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "该MCP服务提供国标景区、乡村旅游重点村镇、餐饮民宿、星级饭店和出境游旅行社查询功能，帮助用户发现和核验文旅资源。",
+   "pushed": "2026-12-07",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅游",
+    "旅行",
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "xiaobaicai2023/gongixang8": {
+   "slug": "xiaobaicai2023/gongixang8",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "共享茶室_共享茶室小程序_共享棋牌室_无人棋牌室_无人茶室_共享台球室_无人台球室_共享私人影院_共享运动场馆_共享民宿",
+   "pushed": "2026-12-16",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "2263648274/minsu-pms": {
+   "slug": "2263648274/minsu-pms",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "民宿后台",
+   "pushed": "2026-08-18",
+   "lenguaje": "Vue",
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "sylvie-233/HospiKeeper": {
+   "slug": "sylvie-233/HospiKeeper",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "希尔薇民宿管理系统",
+   "pushed": "2026-12-07",
+   "lenguaje": "C#",
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "YANG-code-star/complaint-assistant": {
+   "slug": "YANG-code-star/complaint-assistant",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "民宿退订投诉处理工具",
+   "pushed": "2026-08-13",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "BabyMoon784/course-practice": {
+   "slug": "BabyMoon784/course-practice",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "人工智能与民宿资源与旅游课程刷题本",
+   "pushed": "2026-11-23",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "旅游",
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "hebaodanyimian/Wechat-Mini-Program-Homestay-reservation-Management-System": {
+   "slug": "hebaodanyimian/Wechat-Mini-Program-Homestay-reservation-Management-System",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "基于微信小程序的民宿预订管理系统+LW",
+   "pushed": "2026-06-10",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "wechat",
+    "微信"
+   ],
+   "ya_en_corpus": false
+  },
+  "yujhu-wu/Shining-Hotel": {
+   "slug": "yujhu-wu/Shining-Hotel",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "民宿訂房系統：分為顧客端訂房網站與管理者後台兩部分",
+   "pushed": "2026-10-30",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "民宿",
+    "訂房"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "chenyi-gif/xiamen-homestay-recommend": {
+   "slug": "chenyi-gif/xiamen-homestay-recommend",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "基于用户行为的厦门旅游民宿推荐系统 - Vue 3 + Spring Boot 全栈项目",
+   "pushed": "2026-07-04",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "旅游",
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "gogoore/zXoVxgLu": {
+   "slug": "gogoore/zXoVxgLu",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "19年计算机毕设一套   基于JSP个性化民宿的设计与实现  （文+源代码）.rar",
+   "pushed": "2026-09-05",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "dengyouming163/pms-ai": {
+   "slug": "dengyouming163/pms-ai",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "面向民宿/酒店 PMS 的多智能体协作平台：LangGraph 编排、人审闭环、可回放、可评测",
+   "pushed": "2026-11-23",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "酒店",
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "boom5497/BoWKpzQu": {
+   "slug": "boom5497/BoWKpzQu",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "2022收计算机毕设一套终稿(论文+源代码+数据库+说明)springboot078民宿在线预定平台.zip",
+   "pushed": "2026-09-24",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "gogoore/RrrTforY": {
+   "slug": "gogoore/RrrTforY",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "2022计算机毕设一套 终稿 （论文+程序源代码+数据库）民宿预定管理系统_ec58cd96-bdcd-4504-a741-04cded74d183.zip",
+   "pushed": "2026-09-17",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Torres-7252/qingyun-qingshan-homestay-miniprogram": {
+   "slug": "Torres-7252/qingyun-qingshan-homestay-miniprogram",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "微信云开发民宿预订小程序，包含会员推荐返佣、订单核销、钱包提现和 CMS 后台配置",
+   "pushed": "2026-08-01",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "微信"
+   ],
+   "ya_en_corpus": false
+  },
+  "gogoore/cBomkiNX": {
+   "slug": "gogoore/cBomkiNX",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "2022收计算机毕设一套定稿(论文+程序源代码+数据库+答辩ppt+说明)ssm民宿管理系统+jsp.zip",
+   "pushed": "2026-08-20",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "gogoore/sZMfUBez": {
+   "slug": "gogoore/sZMfUBez",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "2022计算机毕设一套 终稿 （论文+程序源代码）基于java实现的民宿管理系统_13bd9894-61f1-4d4a-839e-947f2cce5569.zip",
+   "pushed": "2026-08-25",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "wly-01/crm": {
+   "slug": "wly-01/crm",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "酒店与民宿用品销售业务管理系统，覆盖客户经营、报价审批、订单履约、仓储交付与售后回款",
+   "pushed": "2026-11-26",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "酒店",
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "tjcisyourdady-gif/homestay-inventory": {
+   "slug": "tjcisyourdady-gif/homestay-inventory",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "民宿物资盘点助手：支持安卓APK + iOS/安卓PWA自动更新、房间号联动总库存、多手机云端实时同步",
+   "pushed": "2026-12-04",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "gogoore/pzodvFQX": {
+   "slug": "gogoore/pzodvFQX",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "25年【计算机专业毕设一套】springboot小程序民宿预订管理系统设计与实现【附源码+数据库+万字论文+PPT】",
+   "pushed": "2026-08-20",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "alanbulan/homestay-management-system": {
+   "slug": "alanbulan/homestay-management-system",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "一个基于SSM框架（Spring + Spring MVC + MyBatis）开发的民宿管理系统，提供完整的房源管理、用户管理、订单管理功能。",
+   "pushed": "2026-09-08",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "AkemaN46/tourism-project": {
+   "slug": "AkemaN46/tourism-project",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "汐岸小筑民宿预订系统：微信小程序、Vue 管理后台、Spring Boot 后端及接口自动化、性能测试与 AI 评测资料",
+   "pushed": "2026-11-21",
+   "lenguaje": "Vue",
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "微信"
+   ],
+   "ya_en_corpus": false
+  },
+  "yty666zsy/go-zero-looklook-ai": {
+   "slug": "yty666zsy/go-zero-looklook-ai",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "民宿预订全栈示例（go-zero 二次开发）：Go 微服务 + Vue3 H5 + 运营后台 + AI Agent 层（工具调用/日报/巡检）+ 高并发防超卖",
+   "pushed": "2026-10-16",
+   "lenguaje": "Go",
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "FengXiangTax/longyuan-nongzhuang": {
+   "slug": "FengXiangTax/longyuan-nongzhuang",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "龙苑农庄官方网站，龙苑农庄位于广东省韶关市始兴县隘子镇，是一家以地道客家菜、田园民宿、农事体验为核心的乡村文旅品牌。本网站为品牌官方门户，承载农庄介绍、菜品展示、民宿预订、周边游玩、联系我们五大板块。",
+   "pushed": "2026-12-24",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "cauwen/uLBTYibahU": {
+   "slug": "cauwen/uLBTYibahU",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "【Java计算机毕业设计分享】基于SSM的民宿管理系统，MySQL Java开发 毕业设计 实战项目【附源码、文档报告、代码讲解】",
+   "pushed": "2026-06-23",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "boom5497/EzLpmQsk": {
+   "slug": "boom5497/EzLpmQsk",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "2025年网络工程毕设一套(论文+前后端程序源码文件+数据库)基于springboot的海景民宿管理系统的设计与实现定稿.zip",
+   "pushed": "2026-08-18",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "boom5497/NhndsYGt": {
+   "slug": "boom5497/NhndsYGt",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "【Java计算机毕业设计分享】基于SpringBoot的海景民宿管理系统，MySQL Java开发 毕业设计 实战项目【附源码、文档报告、代码讲解】",
+   "pushed": "2026-07-27",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "gogoore/WYdVeAHO": {
+   "slug": "gogoore/WYdVeAHO",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "2022收计算机毕设一套定稿(论文+程序源代码+数据库+说明)292基于微信小程序的民宿短租系统设计与实现+ssm.zip",
+   "pushed": "2026-08-19",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "微信"
+   ],
+   "ya_en_corpus": false
+  },
+  "jahnfrens/fKWzhkkump": {
+   "slug": "jahnfrens/fKWzhkkump",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "【Java计算机毕业设计分享】基于SpringBoot的海景民宿管理系统，MySQL Java开发 毕业设计 实战项目【附源码、文档报告、代码讲解】",
+   "pushed": "2026-06-29",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "jahnfrens/JQPpWpHvHv": {
+   "slug": "jahnfrens/JQPpWpHvHv",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "【Java计算机毕业设计分享】基于SpringBoot+Vue的民宿预定管理系统，MySQL Java开发 毕业设计 实战项目【附源码、文档报告、代码讲解】",
+   "pushed": "2026-07-05",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "jahnfrens/PBlynyagri": {
+   "slug": "jahnfrens/PBlynyagri",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "【PHP计算机毕业设计分享】基于PHP民宿管理平台设计与实现，MySQL PHP开发 毕业设计 实战项目【附源码、文档报告、代码讲解】",
+   "pushed": "2026-06-21",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "jahnfrens/DyMgrDOSjr": {
+   "slug": "jahnfrens/DyMgrDOSjr",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "【Java计算机毕业设计分享】基于SpringBoot的景区民宿预约系统设计，MySQL Java开发 毕业设计 实战项目【附源码、文档报告、代码讲解】",
+   "pushed": "2026-07-01",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "jahnfrens/bgMZDQapOT": {
+   "slug": "jahnfrens/bgMZDQapOT",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "【Java计算机毕业设计分享】基于SpringBoot+Vue的民宿预定管理系统，MySQL Java开发 毕业设计 实战项目【附源码、文档报告、代码讲解】",
+   "pushed": "2026-06-29",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "jahnfrens/nUzIPbJYXs": {
+   "slug": "jahnfrens/nUzIPbJYXs",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "【PHP计算机毕业设计分享】基于PHP民宿管理平台设计与实现，MySQL PHP开发 毕业设计 实战项目【附源码、文档报告、代码讲解】",
+   "pushed": "2026-07-05",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "jahnfrens/jfNhIjxnVa": {
+   "slug": "jahnfrens/jfNhIjxnVa",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "【Java计算机毕业设计分享】基于SpringBoot+Vue的民宿在线预定平台，MySQL Java开发 毕业设计 实战项目【附源码、文档报告、代码讲解】",
+   "pushed": "2026-07-09",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "cauwen/zjLkvzxePi": {
+   "slug": "cauwen/zjLkvzxePi",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "【Java计算机毕业设计分享】基于SpringBoot+Vue的民宿连锁平台设计与实现，MySQL Java开发 毕业设计 实战项目【附源码、文档报告、代码讲解】",
+   "pushed": "2026-06-15",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "民宿"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "myoshi2891/The-Wild-Oasis-For-Admin": {
+   "slug": "myoshi2891/The-Wild-Oasis-For-Admin",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "「The Wild Oasis」は、ホテルの内部スタッフ向けに設計された客室・予約・ゲスト管理用のシングルページアプリケーション（SPA）です。",
+   "pushed": "2026-07-28",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "ホテル",
+    "予約"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "rino-o/Software_TeamProject": {
+   "slug": "rino-o/Software_TeamProject",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "ソフトウェア工学のホテル予約システム",
+   "pushed": "2026-07-27",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "ホテル",
+    "予約"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "terak79/reservation": {
+   "slug": "terak79/reservation",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "ホテル予約サイト",
+   "pushed": "2026-09-02",
+   "lenguaje": "Ruby",
+   "cjk_dominio": [
+    "ホテル",
+    "予約"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "SadaakiEmuraValtes/Demo-Travel": {
+   "slug": "SadaakiEmuraValtes/Demo-Travel",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "TravelNest Demo - ホテル予約サービスのフロントエンドデモ（バルテス テスト・デモ目的）",
+   "pushed": "2026-07-21",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "ホテル",
+    "予約"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "C62-2/hotel-ledger-about": {
+   "slug": "C62-2/hotel-ledger-about",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "個人用ツール「ホテル予約帳簿」の説明ページ",
+   "pushed": "2026-09-13",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "ホテル",
+    "予約"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Kento-cs/hotel-reservation-system": {
+   "slug": "Kento-cs/hotel-reservation-system",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "Javaで作ったホテル予約Webアプリ（大学のチーム開発）",
+   "pushed": "2026-11-24",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "ホテル",
+    "予約"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "geek-teru/laravel-react-hotel-reservation": {
+   "slug": "geek-teru/laravel-react-hotel-reservation",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "高級ホテル・旅館の予約サイト（学習・ポートフォリオ用）。Laravel + React Router v7 + Cloudflare",
+   "pushed": "2026-12-18",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "ホテル",
+    "予約",
+    "旅館"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "sammrai/trip-cli": {
+   "slug": "sammrai/trip-cli",
+   "stars": 0,
+   "lic_api": "MIT",
+   "desc": "新幹線・JR九州の予約、乗換経路、ホテル探し、車の旅程を扱う CLI と Claude Code 向けスキル集",
+   "pushed": "2026-12-24",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "ホテル",
+    "予約"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "新幹線"
+   ],
+   "ya_en_corpus": false
+  },
+  "yokomizomasaharu-sketch/flight-watch": {
+   "slug": "yokomizomasaharu-sketch/flight-watch",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "フライトウォッチ：航空券・ホテルのセール監視、見積書・領収書・予約控え（データは端末内のみ・個人情報なし）",
+   "pushed": "2026-12-16",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "航空",
+    "ホテル",
+    "予約",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "shao1555/google-flights-mcp": {
+   "slug": "shao1555/google-flights-mcp",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "Google Flights で航空券を検索する MCP サーバー（日本語・日本円）",
+   "pushed": "2026-12-27",
+   "lenguaje": "C#",
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "daithiod75-lab/-": {
+   "slug": "daithiod75-lab/-",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "航空券シミュレーション",
+   "pushed": "2026-06-24",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "taigaohuchi0302-maker/-_-": {
+   "slug": "taigaohuchi0302-maker/-_-",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "航空券のレコメンド機能",
+   "pushed": "2026-12-20",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "hashibunbun613/6vn6vn": {
+   "slug": "hashibunbun613/6vn6vn",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "航空券の価格アラート",
+   "pushed": "2026-12-07",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "TechnoJapan-LP/BEATRIP": {
+   "slug": "TechnoJapan-LP/BEATRIP",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "航空券セール情報アグリゲーター",
+   "pushed": "2026-12-01",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "shinnogoroh/Flight": {
+   "slug": "shinnogoroh/Flight",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "航空券の情報収集",
+   "pushed": "2026-11-09",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "numashun0910/kul-flight-watch": {
+   "slug": "numashun0910/kul-flight-watch",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "東京⇄クアラルンプール 航空券ウォッチのダッシュボード",
+   "pushed": "2026-11-26",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "sutena-office/mileage-simulator-": {
+   "slug": "sutena-office/mileage-simulator-",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "マイル活講座 特典航空券シミュレーター",
+   "pushed": "2026-11-16",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "bocswrd/Auto-reservation": {
+   "slug": "bocswrd/Auto-reservation",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "航空券を自動で取得するツール",
+   "pushed": "2026-11-02",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "makostagram/ReservationManagement": {
+   "slug": "makostagram/ReservationManagement",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "海外旅行の航空券検討用ソフトウェア",
+   "pushed": "2026-10-06",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "旅行",
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "takeya-createj/ana-mile-calc": {
+   "slug": "takeya-createj/ana-mile-calc",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "ANA特典航空券 必要マイル計算アプリ",
+   "pushed": "2026-12-12",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "tootoku/flight-comparison-prototype": {
+   "slug": "tootoku/flight-comparison-prototype",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "羽田・福岡 航空券比較の公開プロトタイプ",
+   "pushed": "2026-10-04",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "shakewaka/flight_booker": {
+   "slug": "shakewaka/flight_booker",
+   "stars": 0,
+   "lic_api": "MIT",
+   "desc": "架空の航空券を比較し、最安チケットの予約を競うwebゲーム。",
+   "pushed": "2026-11-20",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "航空",
+    "予約",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "chisuikai/jal-ana-award-finder": {
+   "slug": "chisuikai/jal-ana-award-finder",
+   "stars": 0,
+   "lic_api": "MIT",
+   "desc": "JAL・ANAのマイル特典航空券の空席を確認するWindows向けツール",
+   "pushed": "2026-12-15",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Mirai218/jal-flight-booking": {
+   "slug": "Mirai218/jal-flight-booking",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "JALのサイトを模倣した航空券予約体験サイト",
+   "pushed": "2026-10-10",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "航空",
+    "予約",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "japanlofi20260101-max/award-radar": {
+   "slug": "japanlofi20260101-max/award-radar",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "特典航空券 予約開始日カレンダー（JAL・ANA・非公式ツール）",
+   "pushed": "2026-11-03",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "航空",
+    "予約",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "hinata-2026/sorakurabe-site": {
+   "slug": "hinata-2026/sorakurabe-site",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "航空券比較アプリ「そらくらべ」の紹介ページとプライバシーポリシー",
+   "pushed": "2026-11-17",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "uooooo/thai-fare-watch": {
+   "slug": "uooooo/thai-fare-watch",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "東京→タイ片道の格安航空券監視bot (browser-first hybrid)",
+   "pushed": "2026-07-28",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Haru1919/thai-trip-flights": {
+   "slug": "Haru1919/thai-trip-flights",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "タイ旅行の航空券の比較ページ（毎朝自動更新）",
+   "pushed": "2026-12-05",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "旅行",
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "anemia111/nrt-kix-fare-app": {
+   "slug": "anemia111/nrt-kix-fare-app",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "成田・関空限定 航空券「手数料込み支払総額」最安比較システム",
+   "pushed": "2026-12-28",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "ippo06032004-coder/unitabi": {
+   "slug": "ippo06032004-coder/unitabi",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "大学生のための格安旅行・ホテル・航空券情報サイト",
+   "pushed": "2026-09-27",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "旅行",
+    "航空",
+    "ホテル",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "k-k-u/MileFinder": {
+   "slug": "k-k-u/MileFinder",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "ANAマイルの特典航空券候補と空席回答を条件で比較するWebアプリ",
+   "pushed": "2026-09-30",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "hiroxto/airline-irregular-notification": {
+   "slug": "hiroxto/airline-irregular-notification",
+   "stars": 0,
+   "lic_api": "MIT",
+   "desc": "航空券の特別な取り扱いの一覧をSlackに通知する",
+   "pushed": "2026-11-15",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "NaruTatsu/kix-uzbekistan-flight-finder": {
+   "slug": "NaruTatsu/kix-uzbekistan-flight-finder",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "KIX発ウズベキスタン行き航空券の実測比較・適正価格・値動き予測",
+   "pushed": "2026-06-27",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "henry12-masa/shimatabi-okinawa": {
+   "slug": "henry12-masa/shimatabi-okinawa",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "沖縄本島の観光・グルメ情報と航空券比較を集約したポータルサイト",
+   "pushed": "2026-12-07",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "航空",
+    "航空券",
+    "観光"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "henry12-masa/kototabi-kyoto": {
+   "slug": "henry12-masa/kototabi-kyoto",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "京都の観光・グルメ情報と新幹線・航空券比較を集約したポータルサイト",
+   "pushed": "2026-12-05",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "航空",
+    "航空券",
+    "観光"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "新幹線"
+   ],
+   "ya_en_corpus": false
+  },
+  "yoshikis329/flyingblue_xp_calculator": {
+   "slug": "yoshikis329/flyingblue_xp_calculator",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "2地点の距離と航空券の金額を入力するとFlyingBlueのXPを計算するツール",
+   "pushed": "2026-10-29",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "horiberyuki-alt/airfare-sale-watch": {
+   "slug": "horiberyuki-alt/airfare-sale-watch",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "航空券セール速報: ニュースRSSと公式ページからセール記事を集めてGitHub Pagesで一覧にする",
+   "pushed": "2026-12-29",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "sbm990805-collab/nuri": {
+   "slug": "sbm990805-collab/nuri",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "NURI · 누리 | 個人開発 · 개인 프로젝트 | 帰国日ごとの航空券比較と旅程管理 · 항공권 비교와 여행 일정 관리 | Python・JavaScript",
+   "pushed": "2026-12-21",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "航空",
+    "航空券",
+    "여행",
+    "항공"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "mifune39428/travel-deal-watch": {
+   "slug": "mifune39428/travel-deal-watch",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "秋田発・国内の宿セールまとめ。宿・航空券・新幹線のセール告知を6時間ごとに自動収集",
+   "pushed": "2026-12-29",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "新幹線"
+   ],
+   "ya_en_corpus": false
+  },
+  "henry12-masa/fukutabi-fukuoka": {
+   "slug": "henry12-masa/fukutabi-fukuoka",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "福岡観光ポータルサイト「ふくたび福岡」- 博多・天神・大濠・太宰府の観光/グルメ情報と新幹線・航空券比較",
+   "pushed": "2026-12-07",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "航空",
+    "航空券",
+    "観光"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [
+    "新幹線"
+   ],
+   "ya_en_corpus": false
+  },
+  "Iris-MXY/hotel-flight-fsr": {
+   "slug": "Iris-MXY/hotel-flight-fsr",
+   "stars": 0,
+   "lic_api": "MIT",
+   "desc": "酒店客房夜与航空座位的未来服务权（FSR）证券化研究：论文稿件、方法档案、数据与可复现实验。",
+   "pushed": "2026-12-03",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "酒店",
+    "航空"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "jinganhuzuyizizai/cn-airlines-member-day": {
+   "slug": "jinganhuzuyizizai/cn-airlines-member-day",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "中國大陸航空公司會員日優惠全覽｜52 家逐家查核・幾點幾分・券種與數量・使用人數・日期（2026-11-13）",
+   "pushed": "2026-11-14",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "航空"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "atsko/flight-deal-alert": {
+   "slug": "atsko/flight-deal-alert",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "羽田 (HND) 発の国内・海外航空券を毎朝スキャンし、往復運賃が「通常より安くなった」ときだけ Gmail に通知するツールです。",
+   "pushed": "2026-12-29",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "航空",
+    "航空券"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "koukou200-tit/StudyFlight": {
+   "slug": "koukou200-tit/StudyFlight",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "StudyFlightは、塾や予備校の口座を航空機の搭乗券として管理できる、新しい学習サポートアプリです。講座ごとに搭乗券を作成し、App Walletのような美しいデザインでスケジュールを確認。受講後は振り返りシートで理解度や学習内容を記録し、その成果に応じてフライトマイルを獲得できます。学習記録や進捗は自動で集計さ",
+   "pushed": "2026-07-19",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "航空"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "minwoo19930301/tour-city-planner": {
+   "slug": "minwoo19930301/tour-city-planner",
+   "stars": 50,
+   "lic_api": "NOASSERTION",
+   "desc": "🏙️ 도시별 여행 일정 템플릿과 멀티 세그먼트 루트 생성기 — 실시간 날씨·환율·구글 지도 미리보기 & Base64 URL 공유 정적 웹앱.",
+   "pushed": "2026-11-22",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "rlaalsdn4564/tour-time-planner": {
+   "slug": "rlaalsdn4564/tour-time-planner",
+   "stars": 41,
+   "lic_api": "NOASSERTION",
+   "desc": "🗓️ 시간표(Grid) 형태로 자유롭게 드래그해서 구성하는 여행 일정표 — 모바일 터치 편집 지원 + LocalStorage & 링크 공유 정적 웹앱.",
+   "pushed": "2026-09-20",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "woowacourse-teams/2026-Mapmory": {
+   "slug": "woowacourse-teams/2026-Mapmory",
+   "stars": 6,
+   "lic_api": null,
+   "desc": "🌍📸 여행의 장소와 기억을 지구본에 기록하는 여행 아카이브 서비스",
+   "pushed": "2026-12-28",
+   "lenguaje": "Kotlin",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "bingo-map/bingo-map": {
+   "slug": "bingo-map/bingo-map",
+   "stars": 5,
+   "lic_api": null,
+   "desc": "일본 여행 중 쓰레기통 위치와 주변 테이크아웃 맛집을 함께 찾아주는 지도 기반 웹 서비스 (Spring Boot + Leaflet + Overpass API)",
+   "pushed": "2026-10-06",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "TeamTripmate/tripmate-android": {
+   "slug": "TeamTripmate/tripmate-android",
+   "stars": 5,
+   "lic_api": null,
+   "desc": "트립메이트 - 강원도 여행 정보 및 동행 찾기(한국관광공사 x 카카오 2024 관광데이터 활용 공모전 장려상 수상)",
+   "pushed": "2026-12-27",
+   "lenguaje": "Kotlin",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Team-Ilmansa/yeogiga-was": {
+   "slug": "Team-Ilmansa/yeogiga-was",
+   "stars": 4,
+   "lic_api": null,
+   "desc": "여행 계획 및 기록 관리 웹·앱 서비스, 여기가",
+   "pushed": "2026-09-08",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Team-Ilmansa/yeogiga-app": {
+   "slug": "Team-Ilmansa/yeogiga-app",
+   "stars": 4,
+   "lic_api": null,
+   "desc": "여행 계획 및 기록 관리 웹·앱 서비스, 여기가",
+   "pushed": "2026-09-01",
+   "lenguaje": "Dart",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "dnd-side-project/dnd-11th-1-android": {
+   "slug": "dnd-side-project/dnd-11th-1-android",
+   "stars": 3,
+   "lic_api": null,
+   "desc": "나랑 같이 여행 갈 사람 구함!! MateTrip🗽 ",
+   "pushed": "2026-06-19",
+   "lenguaje": "Kotlin",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "yeonggyulim/yeonggyulim.github.io": {
+   "slug": "yeonggyulim/yeonggyulim.github.io",
+   "stars": 3,
+   "lic_api": null,
+   "desc": "개발, 여행, 맛집 블로그",
+   "pushed": "2026-12-29",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "nomad-ai-android/nomad-app": {
+   "slug": "nomad-ai-android/nomad-app",
+   "stars": 3,
+   "lic_api": "Apache-2.0",
+   "desc": "안드로이드 여행 가이드 로컬 AI",
+   "pushed": "2026-06-15",
+   "lenguaje": "Kotlin",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "eunohhh/tripbuddies": {
+   "slug": "eunohhh/tripbuddies",
+   "stars": 3,
+   "lic_api": null,
+   "desc": "여행 소모임 프로젝트 리팩토링(개인)",
+   "pushed": "2026-10-23",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Songjeongkeun/routa": {
+   "slug": "Songjeongkeun/routa",
+   "stars": 3,
+   "lic_api": null,
+   "desc": "여행 조건과 관심 장소를 바탕으로 서울 하루 여행 동선을 추천하고, 지도에서 일정을 확인·수정·저장할 수 있는 웹 서비스.",
+   "pushed": "2026-12-24",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "wldn-di/we-trip": {
+   "slug": "wldn-di/we-trip",
+   "stars": 3,
+   "lic_api": null,
+   "desc": "AI 기반 공동 환전 · 공동 지출 관리 여행 플랫폼",
+   "pushed": "2026-07-22",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Soomgil/soomgil": {
+   "slug": "Soomgil/soomgil",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "여행 구성원 모두의 취향을 반영해 함께 여행 일정을 계획하는 협업 서비스",
+   "pushed": "2026-12-27",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "yeogidot/yeogidot-frontend": {
+   "slug": "yeogidot/yeogidot-frontend",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "여행 기록 서비스 여기닷",
+   "pushed": "2026-12-25",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "mash-up-kr/Pinnned": {
+   "slug": "mash-up-kr/Pinnned",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "여행 기록 서비스 Pinnned 📌",
+   "pushed": "2026-12-21",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "100-hours-a-week/KTB4-14th-Cloud": {
+   "slug": "100-hours-a-week/KTB4-14th-Cloud",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "여행 루트 추천 서비스 어디고의 클라우드 레포지토리입니다.",
+   "pushed": "2026-11-15",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "hi-rachel/Type-Trip": {
+   "slug": "hi-rachel/Type-Trip",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "캐릭터로 알아보는 나만의 여행 성향 테스트 | AI 챗봇",
+   "pushed": "2026-10-26",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "PNUKoZune/tripick": {
+   "slug": "PNUKoZune/tripick",
+   "stars": 2,
+   "lic_api": "MIT",
+   "desc": "사용자 취향과 실시간 맥락을 반영한 AI 여행 플래너 에이전트",
+   "pushed": "2026-10-17",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "team-offway/offway-client": {
+   "slug": "team-offway/offway-client",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "2026 관광데이터 활용 공모전 | Offway - 연차로 떠나는 로컬 여행",
+   "pushed": "2026-12-05",
+   "lenguaje": "Dart",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "jeongiryang/wave-barrier-free-gyeongnam": {
+   "slug": "jeongiryang/wave-barrier-free-gyeongnam",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "한국관광공사 공모전: 관광공사 OpenAPI를 활용한 경상남도 무장애 관광 지도 및 맞춤 여행 플래너",
+   "pushed": "2026-12-22",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "H0GUN3/STOG_XML": {
+   "slug": "H0GUN3/STOG_XML",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "다녀온 곳이 지도에 하나씩 채워지는 여행 앱 STOG · 함께 짜는 일정, 사진으로 남기는 CELL 지도",
+   "pushed": "2026-12-17",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "TRUPASS/TRUPASS-BE": {
+   "slug": "TRUPASS/TRUPASS-BE",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "AI 결제 프로토콜(AP2)를 활용한 최적 여행 패키지 AI 제공 서비스 Trupass 백엔드 레포입니다.",
+   "pushed": "2026-12-29",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "hekim-cse/chiwawa": {
+   "slug": "hekim-cse/chiwawa",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "사진 기반 장소 탐색부터 이동시간 기반 일정 최적화, 빈 시간 추천과 여행 기록까지 연결하는 글로벌 자유여행 플래너",
+   "pushed": "2026-10-10",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "edumgt/aihub-rag": {
+   "slug": "edumgt/aihub-rag",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "AI Hub 등 한국어 공공 데이터를 JSONL로 정규화하고 FastAPI 검색 API·반응형 웹 UI·자동 평가(Eval)를 제공하는 도메인 특화 RAG MVP (의료·법률·심리상담·여행·금융·주식투자)",
+   "pushed": "2026-07-02",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Joraemon-s-Secret-Gadgets/Lovv": {
+   "slug": "Joraemon-s-Secret-Gadgets/Lovv",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "소도시 여행 추천 서비스 — RAG·Agent 기반 일정 생성 (이창우, 전종혁, 조동휘, 최수아)",
+   "pushed": "2026-07-16",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "GraudationProject2023/Renewal_TripPlannerZ": {
+   "slug": "GraudationProject2023/Renewal_TripPlannerZ",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "여행 일정 관리 · 예산 설계 · 동행자 매칭 플랫폼 혼자 떠나는 여행을 더 싸고, 더 안전하고, 덜 외롭게. 일정 짜기부터 동행 구하기, 정산까지 하나의 흐름으로 잇는 여행 SaaS.",
+   "pushed": "2026-07-02",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "ynkite/checkin": {
+   "slug": "ynkite/checkin",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "체크인 - 여행 일정을 설계하고 여행 중 생기는 변수에 대응하는 여행 플래너",
+   "pushed": "2026-10-22",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "k9200596-cell/Travel_v2": {
+   "slug": "k9200596-cell/Travel_v2",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "여행 포털",
+   "pushed": "2026-12-07",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "dArk-aNGeLo/mango-family-trip": {
+   "slug": "dArk-aNGeLo/mango-family-trip",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "망고패밀리 여행",
+   "pushed": "2026-12-21",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "travel-hunter/travel-hunter-onprem": {
+   "slug": "travel-hunter/travel-hunter-onprem",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "국내 여행 지원 정책을 수집·정리하고 여행 계획과 연결하는 서비스",
+   "pushed": "2026-10-21",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "rmfls0606/TravelLog": {
+   "slug": "rmfls0606/TravelLog",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "여행 기록 앱",
+   "pushed": "2026-08-30",
+   "lenguaje": "Swift",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "growth-genius/TGather": {
+   "slug": "growth-genius/TGather",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "여행 모임 플랫폼 서비스",
+   "pushed": "2026-06-08",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "ggammi-code/my_trip": {
+   "slug": "ggammi-code/my_trip",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "나만의 여행 일정 기록!",
+   "pushed": "2026-12-04",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "55555-Jyeon/Haroop": {
+   "slug": "55555-Jyeon/Haroop",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "여행 일정을 대신 짜드려요",
+   "pushed": "2026-12-29",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "tailsProject/Tails": {
+   "slug": "tailsProject/Tails",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "반려동물 동반 여행 서비스",
+   "pushed": "2026-08-10",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": true
+  },
+  "Kim-Jeong-Hun/family-travel-photo-site": {
+   "slug": "Kim-Jeong-Hun/family-travel-photo-site",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "가족 여행 사진 공유 사이트",
+   "pushed": "2026-09-09",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "genai-TeamROOT/tripbranch": {
+   "slug": "genai-TeamROOT/tripbranch",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "여행 중 계획이 어그러졌을 때, 사용자의 상황과 취향에 맞는 대체 장소를 추천하는 AI 여행 챗봇",
+   "pushed": "2026-12-28",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "boostcampwm-snu-2026-1/travelmapper-jj1kim": {
+   "slug": "boostcampwm-snu-2026-1/travelmapper-jj1kim",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "즉흥적인 여행자를 위한 유연한 여행 스케줄러",
+   "pushed": "2026-06-15",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "best4last-n/mini-pjt_momo_travel": {
+   "slug": "best4last-n/mini-pjt_momo_travel",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "모모의 여행 상담소 (Momo Travel Counselor)",
+   "pushed": "2026-11-27",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "ttule-usagi/ttule_ttule": {
+   "slug": "ttule-usagi/ttule_ttule",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "장소 저장부터 여행 계획까지 한 곳에서 관리할 수 있는 여행 계획 협업 웹 서비스✈️🧳",
+   "pushed": "2026-12-29",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "withshk/japan-trip-map-easy": {
+   "slug": "withshk/japan-trip-map-easy",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "간사이 단풍 여행 지도 (여유 버전)",
+   "pushed": "2026-10-28",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "firmsteam/est-3jo-odiga": {
+   "slug": "firmsteam/est-3jo-odiga",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "귤렁뚱땅: 제주 즉흥 여행 앱 서비스",
+   "pushed": "2026-12-22",
+   "lenguaje": "Swift",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "travelLens/travel_lens": {
+   "slug": "travelLens/travel_lens",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "여행 데이터 기반 인사이트 플랫폼(트래블랜즈)",
+   "pushed": "2026-06-14",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "s-yejii/chakchak-trip": {
+   "slug": "s-yejii/chakchak-trip",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "AI 기반 여행 일정 관리 서비스",
+   "pushed": "2026-12-02",
+   "lenguaje": "Vue",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "greedy-team/ddarahang-be": {
+   "slug": "greedy-team/ddarahang-be",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "✈️  여행 브이로그 코스 그대로 따라행 ",
+   "pushed": "2026-06-20",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Team-Capstone-KNUT/TogetherPay": {
+   "slug": "Team-Capstone-KNUT/TogetherPay",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "팀 단위의 여행 경비 정산 시스템입니다.",
+   "pushed": "2026-06-06",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "100-hours-a-week/KTB4-14th-BE": {
+   "slug": "100-hours-a-week/KTB4-14th-BE",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "여행 루트 추천 서비스 어디고의 백엔드 레포지토리입니다.",
+   "pushed": "2026-12-21",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "HJTN/travel-maker-ai": {
+   "slug": "HJTN/travel-maker-ai",
+   "stars": 1,
+   "lic_api": "MIT",
+   "desc": "Travel Maker, \"취향이 달라도 함께 떠나는 여행\"",
+   "pushed": "2026-12-01",
+   "lenguaje": "Python",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "mnmn4555/AI-travel-planner": {
+   "slug": "mnmn4555/AI-travel-planner",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "어디로? : OpenAI를 이용한 여행 일정 추천 플랫폼 ",
+   "pushed": "2026-08-17",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "여행"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "roblej/check-in-frontend": {
+   "slug": "roblej/check-in-frontend",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "호텔 예약 플랫폼 프론트엔드(쌍용교육센터)",
+   "pushed": "2026-12-09",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "roblej/check-in-backend": {
+   "slug": "roblej/check-in-backend",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "호텔 예약 플랫폼 백엔드(쌍용교육센터)",
+   "pushed": "2026-12-09",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "roblej/check-in": {
+   "slug": "roblej/check-in",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "호텔 예약 플랫폼 (쌍용교육센터)",
+   "pushed": "2026-12-09",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Aguantar/hotel": {
+   "slug": "Aguantar/hotel",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "호텔 예약 프로젝트 (완성본)",
+   "pushed": "2026-07-03",
+   "lenguaje": "Vue",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "JaewoongByeon/frontend_hotel": {
+   "slug": "JaewoongByeon/frontend_hotel",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "호텔 예약 페이지 프론트엔드 프로젝트",
+   "pushed": "2026-08-07",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "limdongseungax/hotel-cancellation": {
+   "slug": "limdongseungax/hotel-cancellation",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "호텔 예약 취소 예측 머신러닝 프로젝트",
+   "pushed": "2026-10-28",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "seungmileee/hotel-reservation": {
+   "slug": "seungmileee/hotel-reservation",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "html, css, js로 개발한 호텔 예약 서비스 ",
+   "pushed": "2026-10-26",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "segwang77/C-hotel-": {
+   "slug": "segwang77/C-hotel-",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "C 언어로 구현한 가상 호텔 예약 프로그램",
+   "pushed": "2026-11-07",
+   "lenguaje": "C",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "DrowsyzzZ/HotelProject": {
+   "slug": "DrowsyzzZ/HotelProject",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "HTML, CSS, JavaScript 기반 반응형 호텔 예약 프로젝트",
+   "pushed": "2026-09-28",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "gyeonggumun/SafeStay": {
+   "slug": "gyeonggumun/SafeStay",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "호텔 예약 시스템 보안 인프라 · 3차 프로젝트 포트폴리오",
+   "pushed": "2026-10-04",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "yousunny96/kkoribyeol-backend": {
+   "slug": "yousunny96/kkoribyeol-backend",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "꼬리별 반려동물 호텔 예약·운영 API (NestJS + PostgreSQL)",
+   "pushed": "2026-11-06",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "seoyeonnnnnnnnnn/hotel-cancel-prediction": {
+   "slug": "seoyeonnnnnnnnnn/hotel-cancel-prediction",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "호텔 예약 취소 예측 실습 코드와 기말 발표 자료",
+   "pushed": "2026-12-14",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "JaewoongByeon/RN_HotelApp": {
+   "slug": "JaewoongByeon/RN_HotelApp",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "프론트엔드로 구현한 호텔 예약 페이지를 React Native로 Conversion한 프로젝트",
+   "pushed": "2026-08-07",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "ssol-park/booking-checker-mcp": {
+   "slug": "ssol-park/booking-checker-mcp",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "네이버 호텔 예약 가능 여부 확인 MCP 서버 & CLI",
+   "pushed": "2026-06-13",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "malit9999/python-data-analysis-hotel-booking-mission-02": {
+   "slug": "malit9999/python-data-analysis-hotel-booking-mission-02",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "호텔 예약 취소 요인 분석과 데이터 기반 운영 인사이트 도출",
+   "pushed": "2026-11-10",
+   "lenguaje": "Jupyter Notebook",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "byvt1234/stayhub-hotel-reservation": {
+   "slug": "byvt1234/stayhub-hotel-reservation",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "React, Node.js, Express, MongoDB 기반 StayHub 호텔 예약 시스템",
+   "pushed": "2026-08-07",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "nguyen0220-tech/booking-platform": {
+   "slug": "nguyen0220-tech/booking-platform",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "예약 서비스: 스포츠 (축구장, 탁구장, 테니스장...), 호텔/숙박, 레스토랑/식당",
+   "pushed": "2026-07-11",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "csw1107/hotel-reservation": {
+   "slug": "csw1107/hotel-reservation",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "HTML/CSS/JS로 만든 호텔 예약 반응형 웹 - 예약 캘린더, Swiper 갤러리, Web Components, json-server",
+   "pushed": "2026-09-11",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "diokim17/hotel-booking-demand-analysis": {
+   "slug": "diokim17/hotel-booking-demand-analysis",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "Hotel Booking Demand 데이터를 활용한 호텔 예약 취소 요인 분석 프로젝트",
+   "pushed": "2026-07-21",
+   "lenguaje": "Jupyter Notebook",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "hwasun-zip/noshow-radar": {
+   "slug": "hwasun-zip/noshow-radar",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "공개 호텔 예약 데이터로 노쇼(예약 취소) 리스크 요인을 분석하고, 고위험 예약을 식별해 예약금과 리마인더 정책을 제안",
+   "pushed": "2026-10-06",
+   "lenguaje": "Jupyter Notebook",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "bat1120/HCYCombined": {
+   "slug": "bat1120/HCYCombined",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "Spring MVC + MyBatis 호텔 예약 플랫폼 통합본 — 사용자·사업자·관리자 + 객실/다이닝 예약·페이징 (SIST 팀 프로젝트)",
+   "pushed": "2026-06-20",
+   "lenguaje": "Java",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "nguyen0220-tech/booking-platform-fe": {
+   "slug": "nguyen0220-tech/booking-platform-fe",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "예약 서비스: 스포츠 (축구장, 탁구장, 테니스장...), 호텔/모델, 레스토랑/식당 (Front End)",
+   "pushed": "2026-07-13",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "LeeBora1014/SmartStay": {
+   "slug": "LeeBora1014/SmartStay",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "호텔 객실 예약 및 룸서비스 통합 관리 웹서비스 | Java, Spring Boot, AWS",
+   "pushed": "2026-12-06",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "h4em22/2nd_project": {
+   "slug": "h4em22/2nd_project",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "Hotel Reservation Security Monitoring System (HRSMS) - 호텔 예약 시스템 보안 관제 솔루션",
+   "pushed": "2026-10-07",
+   "lenguaje": "Shell",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "rlagkdms4372/hotel_database": {
+   "slug": "rlagkdms4372/hotel_database",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "호텔 운영을 위한 관계형 데이터베이스를 설계하고 구현한 프로젝트입니다. 게스트 관리, 예약, 직원, 결제, 피드백, 이벤트, 발렛/차량 서비스 등 호텔 운영 전반을 MySQL로 모델링했습니다. ",
+   "pushed": "2026-08-21",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "wodyd0103-byte/hotel-frontend": {
+   "slug": "wodyd0103-byte/hotel-frontend",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "호텔 예약 사이트 정적 프론트엔드 — HTML·CSS·JS 화면 구현 + Docker·Kubernetes·ArgoCD 배포 구성",
+   "pushed": "2026-09-08",
+   "lenguaje": "CSS",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "vittroi384/groomer-desk": {
+   "slug": "vittroi384/groomer-desk",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "1인 애견 미용·호텔 가게를 위한 예약·고객·매출 관리 웹앱 (React 19 · Vite · PWA · IndexedDB)",
+   "pushed": "2026-12-07",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "sophiachae/hotel-booking-qa": {
+   "slug": "sophiachae/hotel-booking-qa",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "AI가 만든 TC를 QA 관점에서 검증한 호텔 예약 앱 QA 포트폴리오 · Playwright UI/API 64건 · GitHub Actions",
+   "pushed": "2026-11-16",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "70login75-ui/hotel-manager": {
+   "slug": "70login75-ui/hotel-manager",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "호텔매니저 — 호텔 객실·예약 스케줄, 직원 근무표, 비품 재고, 시설수리·인수인계, 하루 매출·정산, 영수증 사진 자동기록(PWA)",
+   "pushed": "2026-12-18",
+   "lenguaje": "HTML",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "JaeoneIm/hotel-booking-cancel-analysis": {
+   "slug": "JaeoneIm/hotel-booking-cancel-analysis",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "호텔 예약 데이터를 활용한 취소율 영향 요인(Lead Time, 과거 취소 이력) 분석 및 이탈 방지 전략 제안 프로젝트(코드잇 스프린트 미션)",
+   "pushed": "2026-08-14",
+   "lenguaje": "Jupyter Notebook",
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "hjhhjh28552855-cell/-": {
+   "slug": "hjhhjh28552855-cell/-",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "이전에 호텔 책자를 제작했는데 실시간으로 데이터를 반영하기 어렵다는 한계에 도달해 인공지능 프롬포트에 의해 실시간으로 정보를 제공해 주는 ai 베트남 관광 웹사이트를 개발하고자 함. 이 웹사이트를 통해 베트남으로 여행 가는 관광객들이 실시간으로 반영되는 데이터에 따라 호텔 예약 등의 과",
+   "pushed": "2026-07-07",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "여행",
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "hjhhjh28552855-cell/natrang": {
+   "slug": "hjhhjh28552855-cell/natrang",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "이전에 호텔 책자를 제작했는데 실시간으로 데이터를 반영하기 어렵다는 한계에 도달해 인공지능 프롬포트에 의해 실시간으로 정보를 제공해 주는 ai 베트남 관광 웹사이트를 개발하고자 함. 이 웹사이트를 통해 베트남으로 여행 가는 관광객들이 실시간으로 반영되는 데이터에 따라 호텔 예약 등의 과",
+   "pushed": "2026-07-25",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "여행",
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "code88morning-cmd/hotel-pms-lite-web": {
+   "slug": "code88morning-cmd/hotel-pms-lite-web",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "호텔 PMS 예약 상세 화면을 React와 TypeScript 기반 Mock DB로 구현한 웹 실행형 프로토타입 | A browser-runnable Hotel PMS reservation detail prototype built with React, TypeScript, and moc",
+   "pushed": "2026-06-13",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "호텔",
+    "예약"
+   ],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  }
+ },
+ "descartes": {
+  "MaaStellaSora/MaaStellaSora": {
+   "slug": "MaaStellaSora/MaaStellaSora",
+   "stars": 169,
+   "lic_api": "MIT",
+   "desc": "星塔助手（MaaStellaSora）提供对于游戏《星塔旅人》的自动签到、清理日常等功能，由 MaaFramework 强力驱动",
+   "pushed": "2026-12-28",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "X-Zero-L/AzurPromiliaCopilot": {
+   "slug": "X-Zero-L/AzurPromiliaCopilot",
+   "stars": 98,
+   "lic_api": "GPL-3.0",
+   "desc": "《蓝色星原：旅谣》自动化脚本 / 开源辅助（APC，蓝原脚本），基于 ALAS 下一代框架 Alasio。支持免模拟器官方网页云游戏与安卓 ADB，全自动日常委托、家园种田、养成与奇波捕捉规划、大世界寻路 | Azur Promilia (アズールプロミリア) auto bot & automation script",
+   "pushed": "2026-12-29",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "cubxxw/RemoteAI-Nomads": {
+   "slug": "cubxxw/RemoteAI-Nomads",
+   "stars": 93,
+   "lic_api": "MIT",
+   "desc": "这个月去哪里最合适？ 帮中文远程工作者选城市：可调权重排行、联动地图、消费参考 & 数字游民 / 全球旅居 / 生活",
+   "pushed": "2026-12-28",
+   "lenguaje": "HTML",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "shoal-rat/majo-no-tabitabi": {
+   "slug": "shoal-rat/majo-no-tabitabi",
+   "stars": 87,
+   "lic_api": "MIT",
+   "desc": "魔女之旅｜免费的非营利同人冒险游戏。扮演伊蕾娜，骑扫帚穿过云海，在森林中接受芙兰的试炼。Built with Three.js and Rapier.",
+   "pushed": "2026-12-25",
+   "lenguaje": "GDScript",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "X-Zero-L/AzurPromiliaData": {
+   "slug": "X-Zero-L/AzurPromiliaData",
+   "stars": 33,
+   "lic_api": null,
+   "desc": "蓝色星原：旅谣（Azur Promilia）游戏数据：从官方客户端解出的配置表与文本 | Game data of Azur Promilia",
+   "pushed": "2026-12-24",
+   "lenguaje": null,
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "ziHeng27-3/AzurPromiliaModManager": {
+   "slug": "ziHeng27-3/AzurPromiliaModManager",
+   "stars": 29,
+   "lic_api": "GPL-3.0",
+   "desc": "《蓝色星原：旅谣》(Azur Promilia) 的 Mod 管理器与启动器。内置 3DMigoto 和 AzurLua 两套 Mod 运行时，启动游戏时自动完成注入和 Mod 部署。支持拖拽导入、自动识别目录、冲突检测、游戏内热重载开关，纯 Electron 实现，免安装版",
+   "pushed": "2026-12-08",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "linyuchao123/jizhongju-web": {
+   "slug": "linyuchao123/jizhongju-web",
+   "stars": 17,
+   "lic_api": null,
+   "desc": "迹中局｜2026年北京AI青年国际黑客松文化赛道现场开发作品。以游戏方式打开文旅：真实动态地图、颐和园双版本沉浸故事、A/B分支解谜、阿衡NPC语音、拍照记录与信物图鉴。支持Web和手机浏览器，基于React、MapLibre与Cloudflare，提供在线体验、完整演示视频及项目文档。",
+   "pushed": "2026-11-21",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "AkiharaHoshina/FreeKleins": {
+   "slug": "AkiharaHoshina/FreeKleins",
+   "stars": 16,
+   "lic_api": "AGPL-3.0",
+   "desc": "《环行旅舍》停服后本地重建方案的总入口 —— 假服务端 + 客户端补丁器 + 全部技术文档。不含任何游戏内容。",
+   "pushed": "2026-10-18",
+   "lenguaje": null,
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "baitang1213/MCMODXZ": {
+   "slug": "baitang1213/MCMODXZ",
+   "stars": 15,
+   "lic_api": "MIT",
+   "desc": "MODXZ · 多游戏 Mod 下载链接整合器：聚合 GameBanana / Nexus Mods / 模序 Modulus 的本地桌面工具（鸣潮 / 异环 / 绝区零 / 白银之城 / 蓝色星原：旅谣）",
+   "pushed": "2026-12-28",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "limitcool/moca": {
+   "slug": "limitcool/moca",
+   "stars": 12,
+   "lic_api": "NOASSERTION",
+   "desc": "《蓝色星原：旅谣》自动化助手 & 多游戏通用底座 (Rust + MaaFramework + egui) | Azur Promilia Multi-Game Automation (Win32 / ADB)",
+   "pushed": "2026-11-28",
+   "lenguaje": "Rust",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "front-yue/scenic-digital": {
+   "slug": "front-yue/scenic-digital",
+   "stars": 8,
+   "lic_api": "MIT",
+   "desc": "基于 Vue 3 + Flask + MySQL 构建的现代化科幻风格智慧文旅数字人体验平台。以 Fay 数字人和 Xmov  SDK 为核心，提供沉浸式的景区全景概览、实时客流联动监控、数据管理后台以及与数字人伴游向导互动的综合性解决方案。适用于企业展厅、景区游客中心大屏、政企数字化演示及全栈开发学习。",
+   "pushed": "2026-08-25",
+   "lenguaje": "Vue",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "fushengqian/fuintCatering": {
+   "slug": "fushengqian/fuintCatering",
+   "stars": 469,
+   "lic_api": null,
+   "desc": "fuint餐饮点餐营销系统，基于java的小程序扫码点餐/点菜/点单/POS收银和会员营销管理系统，支持多租户SaaS模式。已对接扫码枪、云打印小票、标签打印，提供包括小程序扫码点餐、收银系统、餐食配餐、厨房kds、食材采购、会员分销、分享裂变奖励、分佣提现、餐饮卡券、积分、储值会员营销等一体化的功能，为奶茶店，甜品店",
+   "pushed": "2026-12-28",
+   "lenguaje": "Java",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "blessingyakubu400-art/CoreGold---Virtual-Card-Hub-for-Overseas-Travel-Gaming-Global-Shoppers": {
+   "slug": "blessingyakubu400-art/CoreGold---Virtual-Card-Hub-for-Overseas-Travel-Gaming-Global-Shoppers",
+   "stars": 109,
+   "lic_api": null,
+   "desc": "直通全球 Visa / Mastercard 国际消费清算网络的个人与数字游民专属虚拟信用卡平台。支持 USDT 充值即开、无实名实体卡等待、零外币转换暗扣与即时防盗刷锁定，一站式解决 Steam/PlayStation 海外游戏锁区充值、酒店机票预订及跨境海淘拒付痛点。",
+   "pushed": "2026-10-29",
+   "lenguaje": null,
+   "cjk_dominio": [
+    "酒店",
+    "机票"
+   ],
+   "anti": [
+    "playstation"
+   ],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "bbfamily/abu": {
+   "slug": "bbfamily/abu",
+   "stars": 19484,
+   "lic_api": "GPL-3.0",
+   "desc": "阿布量化交易系统(股票，期权，期货，比特币，机器学习) 基于python的开源量化交易，量化投资架构",
+   "pushed": "2026-10-16",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "charliedream1/ai_quant_trade": {
+   "slug": "charliedream1/ai_quant_trade",
+   "stars": 6866,
+   "lic_api": "Apache-2.0",
+   "desc": "Stock AI Trader: 1-stop platform for learning, sim & live trading. Covers: stock basics, strategies, LLMs, factor mining, ML/DL/RL, graph nets, HFT, C++ deploy ",
+   "pushed": "2026-12-27",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Guyungy/damaihelper": {
+   "slug": "Guyungy/damaihelper",
+   "stars": 6383,
+   "lic_api": "AGPL-3.0",
+   "desc": "DamaiHelper AI · 开源大麦抢票助手｜AI 偏好识别、场次与票档备选、定时启动 Chrome 选票、海报 OCR、可选 Ollama。本机执行，手动确认订单。",
+   "pushed": "2026-12-21",
+   "lenguaje": "HTML",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "1nchaos/adata": {
+   "slug": "1nchaos/adata",
+   "stars": 5612,
+   "lic_api": "Apache-2.0",
+   "desc": "免费开源A股量化交易数据库； 专注A股，专注量化，向阳而生； 开放、纯净、持续、为Ai(爱)发电。为个人量化交易而生，保卫3000点，珍惜底部机会......【股票数据，股票行情数据，股票量化数据，股票交易数据，k线行情数据，股票概念数据，股票数据接口，行情数据接口，量化交易数据】【多数据源融合，动态设置代理，保障数据",
+   "pushed": "2026-12-28",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "Pactum7/ticket-grabbing": {
+   "slug": "Pactum7/ticket-grabbing",
+   "stars": 2028,
+   "lic_api": "Apache-2.0",
+   "desc": "猫眼纷玩岛大麦抢票、余票监控AutoX.js脚本，手机移动端，全场次选购",
+   "pushed": "2026-07-23",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "imdodd/AIStock4A": {
+   "slug": "imdodd/AIStock4A",
+   "stars": 199,
+   "lic_api": "AGPL-3.0",
+   "desc": "为A股中普通股民散户提供的一个基于AI分析的量化分析工具，降低散户的理论学习门槛，内置温斯坦阶段理论，一目了然看懂当前大盘以及板块处于筑底、上升、滞涨还是下跌阶段，散户可以根据所处阶段进行合理的仓位管理，减少满仓杀跌的情况发生。 相对于其他AI股市分析软件，AIStock4A，最大的优点就是把筛选合适阶段的股票这件事做",
+   "pushed": "2026-12-26",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "mgmg22/QinglongMy": {
+   "slug": "mgmg22/QinglongMy",
+   "stars": 165,
+   "lic_api": null,
+   "desc": "自用青龙脚本库，抓取特定数据处理。将结果格式化为 Markdown 文本后通过机器人发送通知(eg.epic限免推送，微博热搜，聚合签到，全网羊毛活动,股票价格)",
+   "pushed": "2026-10-27",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "xmosnewone/ICEPOS-Cashier-System": {
+   "slug": "xmosnewone/ICEPOS-Cashier-System",
+   "stars": 116,
+   "lic_api": "Apache-2.0",
+   "desc": "国内为数不多的全代码开源收银软件,开源协议遵循 Apache2.0,运行架构是C/S，PC端使用C#语言，管理后台使用PHP语言(Thinkphp框架),移动端使用VUE前端框架。多门店管理，离线使用，门店收银，员工登录交接，会员系统接口，会员折扣，微信/支付宝/银行卡/现金支付，库存检测，促销方案，支持扫码枪，小票打",
+   "pushed": "2026-06-11",
+   "lenguaje": "C#",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [
+    "微信",
+    "支付宝"
+   ],
+   "ya_en_corpus": false
+  },
+  "ChrisChen667788/office-zoo": {
+   "slug": "ChrisChen667788/office-zoo",
+   "stars": 85,
+   "lic_api": "MIT",
+   "desc": "OFFICE ZOO · 班味剧场 | 和 AI 同事玩一局职场推理。跟随角色、接手座位、自己发言投票，上一局的选择会影响下一局。本机六人试玩无需密钥。",
+   "pushed": "2026-12-29",
+   "lenguaje": "TypeScript",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "KimigaiiWuyi/SayuStock": {
+   "slug": "KimigaiiWuyi/SayuStock",
+   "stars": 78,
+   "lic_api": null,
+   "desc": "支持OneBot(QQ)、OneBotV12、QQ频道、微信、KOOK（开黑啦）、Telegram（电报）、FeiShu（飞书）、DoDo、Discord的全功能HoshinoBot/NoneBot2/Koishi/yunzai/ZeroBot/AstrBot的股票/A股机器人插件（大盘云图等）",
+   "pushed": "2026-12-17",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [
+    "微信"
+   ],
+   "ya_en_corpus": false
+  },
+  "jangviktor-web/finance_chart": {
+   "slug": "jangviktor-web/finance_chart",
+   "stars": 63,
+   "lic_api": null,
+   "desc": "安卓A股股票量化分析APP | Flutter开发 | 25+技术指标MACD/KDJ/RSI/BOLL/均线/CCI/WR | K线分时蜡烛图 | AI智能选股诊断深度分析 | 资金流向主力净流入 | 北向资金沪深港通 | 龙虎榜机构席位 | 策略回测夏普比率 | 宏观数据CPI/PMI/GDP/M2 | 选股扫描股",
+   "pushed": "2026-09-20",
+   "lenguaje": "Dart",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "qiepeipei/react-native-baidu-camera-ocr-scan": {
+   "slug": "qiepeipei/react-native-baidu-camera-ocr-scan",
+   "stars": 46,
+   "lic_api": null,
+   "desc": "react native 百度通用文字识别 身份证识别 营业执照识别 车牌识别 驾驶证识别 行驶证识别 通用票据识别 调用相机 调用相册 二维码扫描 生成二维码 ",
+   "pushed": "2026-11-07",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "zpjdada/multimodel-debate": {
+   "slug": "zpjdada/multimodel-debate",
+   "stars": 46,
+   "lic_api": "MIT",
+   "desc": "Agent 赛博辩论会：基于 OpenCode V2 的轻量多模型讨论 harness，通过独立检索、多轮互评和投票，探索新方向、评估判断与讨论解决方案。支持本机运行和代理协助启动，Docker 可选。",
+   "pushed": "2026-10-31",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "SOLDIER-627/Dunpiao": {
+   "slug": "SOLDIER-627/Dunpiao",
+   "stars": 41,
+   "lic_api": "MIT",
+   "desc": "大麦和猫眼 App 抢票/回流辅助工具：安卓真机 + uiautomator2 直连",
+   "pushed": "2026-12-29",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "ziyang89/xiaoai-jukebox": {
+   "slug": "ziyang89/xiaoai-jukebox",
+   "stars": 36,
+   "lic_api": "NOASSERTION",
+   "desc": "办公室和家里的共享点歌台：手机扫码点歌，小爱音箱接着放。零依赖单文件后端，本地曲库秒播 / 投票切歌 / 点赞插队 / 点歌打榜 / 随机电台 / 定时关闭。",
+   "pushed": "2026-12-26",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "gaoxiaobei/StockTracker": {
+   "slug": "gaoxiaobei/StockTracker",
+   "stars": 31,
+   "lic_api": "NOASSERTION",
+   "desc": "StockTracker 是一个基于机器学习的股票价格预测系统，使用 akshare 获取股票数据，支持多种先进的机器学习模型进行预测，包括 LSTM、GRU、Transformer 以及集成学习模型（随机森林、XGBoost）。",
+   "pushed": "2026-09-14",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "pkg6/cloud-print": {
+   "slug": "pkg6/cloud-print",
+   "stars": 27,
+   "lic_api": "MIT",
+   "desc": "非官方云小票机SDK，支持飞鹅云，芯烨云，易联云，快递100，映美云，中午云，佳博云，优声云，365智能云打印等",
+   "pushed": "2026-12-15",
+   "lenguaje": "PHP",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "lianghui32/StockMing": {
+   "slug": "lianghui32/StockMing",
+   "stars": 26,
+   "lic_api": "MulanPSL-2.0",
+   "desc": "基于Django的股票预测系统 项目描述 ： . 账户信息管理模块 ：基于Django框架的User模型 ，实现了用户注册、登录、登出等。 . 数据获取与预处理模块、股票价格预测模块 ：从Tushare网站获取训练数据并进行一系列 数据处理 ，使用随机森林算法和LSTM算法进行模型训练与价格预测分析。 实时行情模块 ：",
+   "pushed": "2026-11-16",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "a-bai-2026/codex-work-receipt": {
+   "slug": "a-bai-2026/codex-work-receipt",
+   "stars": 23,
+   "lic_api": "GPL-3.0",
+   "desc": "把本机 Codex 工作记录生成可分享的 AI 打工小票：一行命令、完全本地、隐私优先、中英双语、主题切换，并支持扫码导入微信小程序。",
+   "pushed": "2026-07-26",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [
+    "微信"
+   ],
+   "ya_en_corpus": false
+  },
+  "woniuniuniu/snail-saver-skill": {
+   "slug": "woniuniuniu/snail-saver-skill",
+   "stars": 21,
+   "lic_api": "MIT",
+   "desc": "蜗牛最爽最偷懒的省钱 Skill：用 iPhone 镜像在你手机 App 里查官方店到手价（券、满减、国补都算上），出比价表和小票。和 WorkBuddy 搭配风味更佳。",
+   "pushed": "2026-11-07",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "amanayayatu-tech/ksana": {
+   "slug": "amanayayatu-tech/ksana",
+   "stars": 18,
+   "lic_api": "MIT",
+   "desc": "一个本地化的原生人工智能投资研究和决策系统。它的设计理念是作为一个私人投资委员会，而不是一个通用的股票筛选器、投资组合经理或自动交易机器人。",
+   "pushed": "2026-06-15",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "wuruiwurui/qyglai": {
+   "slug": "wuruiwurui/qyglai",
+   "stars": 16,
+   "lic_api": null,
+   "desc": "AI + 企业管理流程自动化 java+vue 定位：不做通用聊天机器人，做能直接替老板省时间、替业务部门减少重复劳动的企业级流程自动化平台。本项目建设一个面向中小企业及成长型企业的 AI 流程自动化平台。系统不是泛化聊天助手，而是围绕合同、发票、对账单、客服工单、销售跟进、知识库、日报周报等高频事务，形成可配置、可审",
+   "pushed": "2026-06-23",
+   "lenguaje": "Java",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "g1050377194-creator/Dama_Ticket_Grabbing": {
+   "slug": "g1050377194-creator/Dama_Ticket_Grabbing",
+   "stars": 15,
+   "lic_api": null,
+   "desc": "手机端大麦抢票测试版本",
+   "pushed": "2026-08-03",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "williamxhero/QuoteMux": {
+   "slug": "williamxhero/QuoteMux",
+   "stars": 14,
+   "lic_api": null,
+   "desc": "面向 A 股的统一股票数据整合 API，聚合 OpenTDX、efinance、mootdx、AkShare、Tushare 等等 数据源，通过统一接口提供更可靠的行情数据。内置 fallback机制、缓存机制、跨源校验、补全与纠错、自动更新，并附详细对外API文档、带数据健康监控面板 和 管理平台 WebUI。",
+   "pushed": "2026-12-27",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "HaloYu01/iJi": {
+   "slug": "HaloYu01/iJi",
+   "stars": 12,
+   "lic_api": null,
+   "desc": "为 MIUI / HyperOS 打造的个人记账 App，Android 11 及以上可用。四 tab（账本 / 资产 / 日历 / 统计）加记一笔悬浮面板：多账本、多币种（账本级只换符号）、预算与周期账单、模板、应收垫付、标签附件、应用锁。自动化支持支付通知记账、AI 识票、截图批量导入、无障碍与 Shizuku 识",
+   "pushed": "2026-12-15",
+   "lenguaje": "Kotlin",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "lemonno2333/WeChat-Printer": {
+   "slug": "lemonno2333/WeChat-Printer",
+   "stars": 11,
+   "lic_api": "MIT",
+   "desc": "微信小票机打印管理",
+   "pushed": "2026-09-13",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [
+    "wechat",
+    "微信"
+   ],
+   "ya_en_corpus": false
+  },
+  "BITFSAE/tidoc": {
+   "slug": "BITFSAE/tidoc",
+   "stars": 11,
+   "lic_api": "MIT",
+   "desc": "整理报账发票与材料的桌面软件。发票、付款截图和查验单集中在同一条目，识别在本机完成，按批次导出与打印。",
+   "pushed": "2026-12-26",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "mayuhao-213/DCBall-Quant": {
+   "slug": "mayuhao-213/DCBall-Quant",
+   "stars": 11,
+   "lic_api": null,
+   "desc": "一个面向中国福利彩票双色球的量化预测框架。 本项目结合统计分析、号码冷热分布建模与基于AI的选号策略，实现多组预测组合的生成与评估。 支持历史数据可视化、冷热号追踪及基于强化学习的自优化机制，持续提升预测策略表现。",
+   "pushed": "2026-11-25",
+   "lenguaje": "Jupyter Notebook",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "shrekcg/hnair-fare-hawk": {
+   "slug": "shrekcg/hnair-fare-hawk",
+   "stars": 10,
+   "lic_api": "MIT",
+   "desc": "本机运行的海航随心飞低价监控雷达：实时查询官方价格、经停与余票，命中目标后推送提醒。",
+   "pushed": "2026-10-22",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "jianjidanbenren-eng/yomemado": {
+   "slug": "jianjidanbenren-eng/yomemado",
+   "stars": 10,
+   "lic_api": "MIT",
+   "desc": "游目窗 · 浮世来信机：从构思、音效、制票到自动接信的项目手记与开放工具。",
+   "pushed": "2026-12-03",
+   "lenguaje": "HTML",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "cshonor/Quant-AI-Foundations": {
+   "slug": "cshonor/Quant-AI-Foundations",
+   "stars": 10,
+   "lic_api": null,
+   "desc": "本仓库包含三大主要方向所需的数学与计算机科学基础知识： 1. 股票多因子量化 2. 智能体开发 3. 期权期货量化（随机金融）",
+   "pushed": "2026-09-29",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "williamxhero/MarketHub": {
+   "slug": "williamxhero/MarketHub",
+   "stars": 9,
+   "lic_api": null,
+   "desc": "面向 A 股的统一股票数据整合 API，聚合 OpenTDX、efinance、mootdx、AkShare、Tushare 等等 数据源，通过统一接口提供更可靠的行情数据。内置 fallback机制、缓存机制、跨源校验、补全与纠错、自动更新，并附详细对外API文档、带数据健康监控面板 和 管理平台 WebUI。",
+   "pushed": "2026-12-28",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "moleratus/PM-Agent": {
+   "slug": "moleratus/PM-Agent",
+   "stars": 6,
+   "lic_api": "MIT",
+   "desc": "PM-Agent 是一款面向产品经理的协作智能体，基于 MetaGPT框架构建，支持Windows系统本地运行。PM-Agent 将 AI 能力深度融入产品设计和产品迭代工作流——输入一句需求，自动完成需求分析、PRD 输出和可交互原型生成。内置 Kano 模型、用户旅程图、5 Whys、Jobs Scoping 等专",
+   "pushed": "2026-06-07",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "chenuzi63-ctrl/AdventureLog-Server-zh": {
+   "slug": "chenuzi63-ctrl/AdventureLog-Server-zh",
+   "stars": 1,
+   "lic_api": "GPL-3.0",
+   "desc": "旅迹 · AdventureLog 中国定制版服务端：34 省级行政区足迹、5A 景区与交通目录、高德天气/地图代理、人民币预算与 Docker 自托管（基于上游 v0.14.0，GPL-3.0）",
+   "pushed": "2026-12-28",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [
+    "高德"
+   ],
+   "ya_en_corpus": false
+  },
+  "henry2026a/bishe-ssm-vue-js-uniapp-1788725955": {
+   "slug": "henry2026a/bishe-ssm-vue-js-uniapp-1788725955",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "【毕设分享】基于ssm+vue.js+uniapp小程序的旅客行李管理系统附带文章和源代码部署视频讲解等.md",
+   "pushed": "2026-09-06",
+   "lenguaje": null,
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "shangjiayin-lang/agent-journey-map": {
+   "slug": "shangjiayin-lang/agent-journey-map",
+   "stars": 0,
+   "lic_api": null,
+   "desc": "GUI时代，我们绘制user journey map，AI时代，我们绘制agent-journey-map，它是一个包含用户意图，agent推理，系统/API和风险与缓解四个泳道视角来设计agent旅程的可视化工具，另外，它也非常适配用来讲skill的MD文档进行可视化，让别人更方便的理解你的skill原理",
+   "pushed": "2026-06-22",
+   "lenguaje": "HTML",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "AsuraYY/zhonghua-shushu": {
+   "slug": "AsuraYY/zhonghua-shushu",
+   "stars": 8,
+   "lic_api": "MIT",
+   "desc": "中华传统占卜术数领域专家技能。覆盖四柱八字、紫微斗数、铁板神数、六爻、梅花易数、周易卦辞、大六壬、奇门遁甲、太乙、文王课、面相手相、风水堪舆、姓名学、测字、择日、星命合参及民俗占法的知识讲解、排盘起卦实操、场景选型、案例教学、模板套用与理性边界。Use when 用户提到八字/子平/紫微/斗数/六爻/纳甲/梅花易/周易",
+   "pushed": "2026-10-16",
+   "lenguaje": "Python",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "DHKun/xzmu-electricity-monitor": {
+   "slug": "DHKun/xzmu-electricity-monitor",
+   "stars": 4,
+   "lic_api": "MIT",
+   "desc": "西藏民族大学宿舍电费查询与低电量告警 / XZMU dorm electricity balance monitor (Newcapec 17wanxiao API)",
+   "pushed": "2026-10-31",
+   "lenguaje": "Kotlin",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "DE3PDARKFANTASY/cauc-campus-assistant": {
+   "slug": "DE3PDARKFANTASY/cauc-campus-assistant",
+   "stars": 3,
+   "lic_api": "GPL-3.0",
+   "desc": "中国民航大学第三方开源校园助手（Android）｜课表/考试/空教室/校园网认证与设备管理/宿舍电费/校园卡/期末评教｜GPLv3 · 无广告 · 凭据不出本机 · 外网WebVPN自适应",
+   "pushed": "2026-12-26",
+   "lenguaje": "JavaScript",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "petershe1by/University-dormitory-situation": {
+   "slug": "petershe1by/University-dormitory-situation",
+   "stars": 1,
+   "lic_api": null,
+   "desc": "一个基于人民群众力量而汇总出来的中国大学宿舍情况数据库",
+   "pushed": "2026-06-28",
+   "lenguaje": "HTML",
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [],
+   "ya_en_corpus": false
+  },
+  "dadroper12138-cmd/-1": {
+   "slug": "dadroper12138-cmd/-1",
+   "stars": 2,
+   "lic_api": null,
+   "desc": "<!DOCTYPE html> <html lang=\"zh-CN\" class=\"scroll-smooth\"> <head>     <meta charset=\"UTF-8\">     <!-- 微信端视口优化：禁止双指缩放、适配刘海屏与底部安全区 -->     <meta name=\"viewport\" co",
+   "pushed": "2026-10-21",
+   "lenguaje": null,
+   "cjk_dominio": [],
+   "anti": [],
+   "marca_region_artefacto": [
+    "wechat",
+    "微信"
+   ],
+   "ya_en_corpus": false
+  }
+ }
+}

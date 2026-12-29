@@ -14,6 +14,76 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 103: **el canal de búsqueda era MONOLINGÜE, no estaba agotado — 268 repos nuevos en chino, japonés y coreano frente a 0 de las ocho consultas obligadas**
+
+> **Serie de ruido #43** (`compose/pasada103_serie_ruido.py`). 🔴 **El id se DERIVA en código y esta vez la
+> regla de flota falló POR TERCERA VEZ, con un mecanismo nuevo:** `rotation.json` dice `travel: 23`; el máximo
+> de cualquier `#NNN` en los `.md` es **#238**; y **el ancla de FORMA que dejó la 99 devuelve #241**, porque la
+> numeración ABANDONADA de la 76–77 está publicada **exactamente en la misma forma** que la serie viva
+> (`**Censo de ruido #239–#240.**`). ⇒ **obligación 124: una forma tipográfica no identifica una serie.** Lo
+> único que las separa es la **continuidad con la pasada anterior**, leída del ARTEFACTO de la 102
+> (`pasada102_ruido_resultado.json`, `serie` = 42) ⇒ **#43**, comprobado libre en todos los `.md`.
+> **Agujas:** `pertenece` (acrónimo, 873 items, **0/30 de dominio**) · **`旅游`** (**8.863 items, 30/30 de
+> dominio ⇒ `gh api` SÍ indexa CJK**, medido ANTES del barrido) · **`Gran Turismo`** (619 items, **30/30
+> marcados de dominio por la lista DOMINIO sola** — la colisión de `102-D2`, cuantificada).
+
+**Plano:** nominación 2 de la 102 — *el barrido en chino, japonés y coreano*. La 101 midió que el canal tiene
+idioma; **esta pasada mide cuánto cuesta no hablarlo.**
+
+### 🥇🥇🥇 El resultado, con las dos mitades juntas por primera vez
+
+| canal | consultas | repos NUEVOS de la industria |
+|---|---|---|
+| **4 consultas obligadas REGIONALES** | `AI travel {NA/EMEA/APAC/LATAM} 2026 adoption regulation players` | **0** *(vigésima pasada)* |
+| **4 consultas obligadas GLOBALES** | agentes / trending / plataforma / tendencias | **0** *(🔴 TERCERA consecutiva)* |
+| **Barrido CJK, 9 agujas** | `旅游 酒店 机票 旅行代理 民宿 ホテル予約 航空券 여행 "호텔 예약"` | **288**, y **268 tras depurar colisiones** |
+
+🔑 **Las ocho consultas obligadas devuelven CERO en las DOS mitades por segunda pasada consecutiva, y el mismo
+día un barrido de API en otro idioma devuelve 268.** **Eso ya no se puede leer como "el inventario abierto de
+travel está agotado": el canal obligado está agotado EN INGLÉS.**
+🔴 **Y con `103-P3b` refutada por tercera vez se cumple la condición que el sello fijó de antemano: la mitad
+GLOBAL del canal obligado se declara AGOTADA por acuerdo de tres mediciones independientes** (la 100 acertó con
+1; la 101, la 102 y la 103 dieron 0). **No es varianza.**
+
+### Los agentes que entran, y los que NO entran
+
+**Entran 11 filas a `agents/top.md`**, todas con la concesión **leída del fichero**. Las tres que importan:
+**`1sdv/TripStar`** (**2.669★**, 🔴 **GPL-2.0** leída de `main/LICENSE`, 18.092 B) — el agente de 文旅 más
+grande del barrido **y el menos usable**; **`RollingGo-AI/rollinggo-hotel-skill-cn`** (169★, **MIT**) — 🥇 **un
+skill que llega HASTA EL PAGO, con Alipay**, que es la pieza que esta KB venía nombrando en cada receta sin una
+sola fila; y **`SWUSTcyt/langchain-travel-agent`** (41★, **MIT**) — **LangChain 1.x + Qwen + Amap MCP**, el
+mismo esqueleto que las recetas occidentales con LLM y mapa regionales.
+
+🔴 **NO entran 277 de los 288, y eso es deliberado.** De los 288 nuevos, **20 son colisión medida** (ver abajo)
+y el resto son sistemas de gestión de clase, clones de OTA sin mantener y utilidades de un solo uso.
+**Rellenar con una licencia verificada sigue siendo rellenar** (`retail` `89-P5`).
+
+### 🔧 Las colisiones del canal CJK, y dos defectos míos que inflaban el resultado
+
+**La colisión grande es `酒店` ⊂ `IPv4酒店电视直播源`:** *fuentes de IPTV de hotel*. **16 de 288**, y contiene el
+**2.º repo más estrellado de todo el barrido** (`ssili126/tv`, **2.080★**). **La palabra sí es «hotel»** — son
+repos que recopilan los canales de televisión que se encuentran en los hoteles. **Invisible para cualquier
+lista de anti-dominio latina.** ⇒ `Patrón 145`.
+
+- **`103-D3`** 🔴 **Mi test de dominio era CIRCULAR.** Busqué `旅游` y después clasifiqué «de dominio» porque el
+  texto contenía `旅游`. **Por construcción acierta casi siempre: dio 296 de 350.** Familia exacta del
+  *«valor con forma de slug como evidencia de slug»* de `retail` `89-D7`. **El dominio se decide con
+  vocabulario DISTINTO del que se buscó.**
+- **`103-D4`** 🔴 **Atribuí APAC por la ESCRITURA.** Conté como «atribuible a APAC por su artefacto» todo lo que
+  llevara ideogramas ⇒ **286 de 288**. **Que un texto esté en chino no es una marca de región: es una marca de
+  idioma.** Con la lectura estricta —**un SERVICIO de la región** en el artefacto (携程/Ctrip, 飞猪/Fliggy, 去哪儿,
+  美团, 高德, 支付宝, 12306)— son **31 de 288**. 🔑 **Las dos cifras se publican: 286 es lo que el sello
+  literalmente permitía y 31 es lo que un informe puede defender.**
+
+### 📌 El piso de estrellas, sellado ANTES y por eso declarable
+
+`102-D9` casi fabricó un veredicto aplicando un piso de 5★ **después** de ver el dato. Esta pasada **selló el
+piso por escrito** (obligación 123): **`103-P2c` se puntúa SIN piso.** Con el piso declarado (★ ≥ 5), el reparto
+de los 288 es **2 de ≥1.000★ · 6 de 200–999★ · 36 de 20–199★ · 50 de 5–19★ · 101 de 1–4★ · 93 de 0★**
+(suma **288**, obligación 118). 🔑 **Y la comparación que ahora sí es limpia: el inglés destapó APAC a 113★, el
+castellano destapó LATAM a 1★, y el chino destapa APAC a 2.669★.** **Las tres alturas son distintas y la del
+idioma propio de la región es, con diferencia, la mayor.**
+
 ## 2026-12-29 — pasada 102: **el cero de LATAM se ROMPE con dos agentes atribuidos por su artefacto — y las 8 consultas obligadas devuelven CERO por segunda pasada en las dos mitades**
 
 **Plano:** la nominación 2 de la 101 — *repetir el barrido de API en castellano y portugués*. **Se corrió, y

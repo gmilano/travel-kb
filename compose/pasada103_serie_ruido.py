@@ -61,11 +61,17 @@ CAMPO = 23
 mx_vivo = max(vivos) if vivos else 0           # <- VARIANTE DESCARTADA (103-D1): da #242
 PREV = json.load(open("compose/pasada102_ruido_resultado.json", encoding='utf-8'))["serie"]
 ID = PREV + 1                                   # <- ADOPTADA: continuidad con la 102
-# obligacion 115 / comprobacion de colision: el id no puede estar ya usado
+# obligacion 115 / comprobacion de colision: el id no puede estar ya usado.
+# 🔴 `103-D2`, MIO, CAZADO POR EL PROPIO CONTROL: la primera version marco #43 como
+#    "YA USADO" senyalando `compose/predictions_pasada103.md` -- EL SOBRE DE ESTA MISMA
+#    PASADA, que ANUNCIA el id. **Un chequeo de unicidad no distingue USAR un id de
+#    ANUNCIARLO**, exactamente como `99-D5` no distinguia cometer un error de
+#    denunciarlo y `96-D10`/`95-D8` antes. Se excluye el sello propio, por NOMBRE.
+SELLO_PROPIO = "predictions_pasada103.md"
 _usado = [os.path.join(r, x)
           for r, d, fs in os.walk(".") if ".git" not in r.split(os.sep)
-          for x in fs if x.endswith(".md")
-          and re.search(r'#%d\b' % ID, open(os.path.join(r, x), encoding='utf-8').read())]
+          for x in fs if x.endswith(".md") and x != SELLO_PROPIO
+          and re.search(r'#%d(?![0-9])' % ID, open(os.path.join(r, x), encoding='utf-8').read())]
 assert not _usado, "id #%d YA USADO en %s" % (ID, _usado[:3])
 
 AGUJAS = [("pertenece", "acronimo/nombre propio de funcion"),

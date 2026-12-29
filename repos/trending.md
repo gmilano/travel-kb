@@ -13,6 +13,83 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 103: **la nominación mejor puntuada de la 102 pedía medir contra un conjunto de prueba que NO EXISTE — y el detector de columna que iba a hundir el censo vale 16 celdas**
+
+> **Serie de ruido #43.** Ver `agents/trending.md` de esta misma fecha para las agujas y para la
+> **obligación 124** (una forma tipográfica no identifica una serie).
+
+**Plano:** nominaciones **1** y **3** de la 102, las dos de **cero red**, resueltas con `open()` + `os.walk` +
+`importlib` sobre el clon local. **Ninguna de las dos salió como su nominación prometía.**
+
+### 🥇🥇🥇 `103-M2` — nominación 3 (`102-D7`): el denominador del censo entero vale **16 celdas de 3.637**
+
+`102-D7` decía: *«una tabla `| BSD | 4 | 4 | 4 | 1 |` bajo una cabecera "Licencia" es un recuento, y hoy entra
+en el censo. **El censo entero de esta KB descansa en ese denominador.**»* **Descansa. Y el defecto mide
+`103-M2` = 16 celdas, el 0,44 %.**
+
+**Tres variantes, las tres en el fichero** (`compose/pasada103_recuento.py`) **para que el descarte sea
+auditable y no silencioso:**
+
+| variante | criterio | tablas | ¿caza la que `102-D7` NOMBRA? |
+|---|---|---|---|
+| **V1** | vocabulario de cabecera (`n`, `total`, `celdas`, `repos`…) | 1 | 🔴 **NO** |
+| **V2** | estructura: sin columna SUJETO y licencia en columna 0 | 2 | ✅ sí |
+| **V3** ✅ | V2 + probar **las CELDAS** de la columna sujeto candidata | **3** | ✅ sí |
+
+🔑 **V1 no puede ver la tabla de `102-D7` porque sus cabeceras son `Blobs`, `Longitudes crudas`,
+`Normalizadas a LF`: ninguna lista razonable de "palabras que cuentan" las contiene.** 🥇 **Y V2 pierde la que
+V1 sí caza** (`| Licencia | Repos |` de `repos/foundations.md`), **porque `Repos` es AMBIGUA** — nombra al
+SUJETO en una tabla de declaración y al RECUENTO en una de agregación. **Ninguna de las dos es superconjunto de
+la otra.** ⇒ **la ambigüedad no está en el NOMBRE de la columna sino en SUS CELDAS**: una columna sujeto
+contiene slugs, una de recuento contiene cifras.
+
+| | celdas |
+|---|---|
+| en tablas de **RECUENTO** | **16** |
+| en tablas de **DECLARACIÓN** | **3.621** |
+| **SUMA, contra el denominador heredado** | **3.637** ✅ |
+
+🔴 **Hallazgo de regalo — un CUARTO canal de celda que no es declaración:** la tercera tabla entra porque su
+cabecera dice **`clase del campo \`urls.license\``**. **No es una columna de licencias: es una columna de
+CLASES DE UN CAMPO llamado `license`.** El detector casa `licen[cs]e` **dentro de un NOMBRE DE CAMPO citado**.
+⇒ `103-D8`, declarado, no arreglado.
+
+### 🔴 `103-M2` es la SEGUNDA nominación consecutiva que sobreestima su propio alcance
+
+La 102 tuvo que escribir `102-D8` sobre su propia nominación 1 (*«el defecto es de 1.998 celdas arriba» → son
+96 de 3.637*). **Esta pasada escribe lo mismo sobre la nominación 3.** 🔑 **Dos de dos. ⇒ una nominación que
+cuantifica su propio alcance sin instrumento es una HIPÓTESIS (obligación 111), y el alcance se mide antes de
+decidir el orden de trabajo, no después.**
+
+### 🥇🥇 Nominación 1 — el conjunto de prueba de 122 items **no existe**
+
+Ver `Patrón 146`. El fichero que la nominación designa como *conjunto de prueba* guarda **56 items** y **dos
+CIFRAS** (`colision: 31`, `sin_palabra_viaje: 35`). ⇒ **`103-P1a` y `103-P1b` IMPUNTUABLES: su denominador no
+existe como items.** **Sólo `103-P1c` —el daño colateral sobre los 56— se pudo medir.**
+
+### 🥇 Y lo que `103-P1c` encontró vale más que su veredicto
+
+El diccionario marca **3 de 56 (0,0536)** como NO-industria, bajo el bar de **< 0,10** ⇒ **ACIERTO**. **Pero
+los tres son `DevNoshi/site-ensinamentos` (estudio de la Biblia), `LPSS10/Sao-Miguel-Arcanjo` (portal
+litúrgico) y `RogerioLimas/bible-mcp` (servidor MCP del texto bíblico): NINGUNO es un repo de viaje.**
+🔴 **El diccionario no se equivocó: se equivocó el *gold standard*.** Y la 102 **ya lo sabía** —`102-D3`
+declara en prosa que supervivientes religiosos *«llegaron a mi conjunto de la industria»*— **pero nunca lo
+corrigió en el artefacto.**
+
+**Y al cotejar `102-D3` contra los datos, falla en las DOS direcciones:**
+
+| `102-D3` nombró | ¿es religioso? | ¿lo caza mi ANTI? |
+|---|---|---|
+| `DevNoshi/site-ensinamentos` | ✅ sí | ✅ sí |
+| `LPSS10/Sao-Miguel-Arcanjo` | ✅ sí | ✅ sí |
+| `WandersonGSantos/compra-de-passagens` | 🔴 **NO — es compra de billetes de avión, travel de verdad** | ✅ lo mantiene, correctamente |
+| `RogerioLimas/bible-mcp` | ✅ sí — **y `102-D3` NO lo nombró** | ✅ sí |
+
+🔑 ⇒ **`103-D7`: un defecto declarado en PROSA y no arreglado en el ARTEFACTO se convierte en verdad de campo
+para la pasada siguiente.** **La 102 escribió su defecto con honestidad ejemplar y dejó la contaminación en el
+dato; una pasada después, esa contaminación es lo que puntúa.** ⇒ **obligación 126 propuesta: un defecto que
+afecta a un ARTEFACTO se arregla en el artefacto o se marca DENTRO de él, nunca sólo en la prosa.**
+
 ## 2026-12-29 — pasada 102: **el arreglo que la nominación proponía NO era el arreglo, y la cifra de riesgo era 93 % una clase que no puede tener el defecto**
 
 **Plano:** la nominación 1 de la 101 — *arreglar `valor_declarado()` y re-medir todo lo que depende de él*.

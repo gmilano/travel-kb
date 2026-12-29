@@ -12402,3 +12402,131 @@ Un informe diría «sin licencia». **Su `gemspec` declara `s.license = 'Apache 
 Cinco, y el quinto apareció en esta pasada.** 📌 **Y la cadena se conserva LITERAL:** `Apache 2.0` **no es**
 `Apache-2.0` — normalizar en silencio borra la prueba de que el autor no usó SPDX, que es justo lo que un
 auditor necesita ver.
+
+## Patrón 145 — **«El canal de búsqueda tiene IDIOMA, y el anti-dominio también»**: cómo se busca inventario en APAC
+
+**Problema.** `Patrón 143` construyó un diccionario de anti-dominio **en castellano y portugués**. Esta pasada
+corrió el canal en **chino, japonés y coreano** y la lista no sirvió de nada: **las cuatro colisiones medidas en
+CJK son otras**, y la mayor de todas es invisible para cualquier lista latina.
+
+**Las colisiones medidas en el canal CJK, nuevas para esta KB:**
+
+| aguja | homónimo | mecanismo | tamaño medido |
+|---|---|---|---|
+| **`酒店`** (hotel) | **IPTV de hotel** | `IPv4酒店电视直播源` = *«fuentes de TV en directo de hotel»*. Un género entero de repos que recopilan canales de IPTV **encontrados en hoteles**. 🔴 **La palabra SÍ es «hotel»** | **16 de 288**, y contiene el **2.º más estrellado del barrido** (`ssili126/tv`, 2.080★) |
+| **`旅游`** (turismo) | **la NEGACIÓN** | `dacnay816y62-hub/regional-culture-poster` entra porque su descripción dice **`（非旅游宣传）`** = *«NO es promoción turística»* | 1 de 288 |
+| **`酒店` / `旅游`** | **agregado de proyectos de clase** | `allProject`: repos que listan 40 sistemas de demostración, uno de ellos de reserva de hotel | 3 de 288 (864★, 375★, 44★) |
+| **`机票`** (billete) | — | ninguna colisión medida: **es la aguja más limpia del barrido** | 0 |
+
+🥇 **El caso de la NEGACIÓN es el que hay que llevarse**, porque es la tercera vez que esta KB lo encuentra y la
+primera en el canal de búsqueda: `99-D5` leyó *«la serie salió #238 y es de una numeración ABANDONADA»* como si
+fuera el dato; `103-D2` de esta pasada marcó su propio sello como «id ya usado» por ANUNCIARLO.
+🔑 **Un filtro de vocabulario no distingue AFIRMAR de NEGAR, ni COMETER de DENUNCIAR.** Tres mecanismos, tres
+idiomas, un solo defecto.
+
+**Receta.**
+
+```
+1. Antes del barrido, sonda de ruido sobre la aguja en SU idioma (obligacion 114).
+      gh api -X GET search/repositories -f q=旅游 -f per_page=30
+      -> total_count 8.863 y 30/30 de DOMINIO = el canal SI indexa CJK.
+   🔑 Esto hay que medirlo ANTES: el riesgo declarado de la nominacion era
+      "gh api puede no indexar CJK", y de no medirlo, un 0 se lee como
+      "no hay inventario" en vez de "no hay indice".
+
+2. Filtro temporal OBLIGATORIO (`Patron 139`): `pushed:>AAAA-MM-DD`.
+      Sin el, el barrido mide el ARCHIVO, no el inventario vivo.
+
+3. ANTI por idioma, no una lista global:
+      ANTI_ES_PT = gran turismo, hospedagem de sites, biblia, pets...   (Patron 143)
+      ANTI_CJK   = 直播源, 电视直播, 央视, 卫视, 频道, epg, rtmp, m3u,   (IPTV)
+                   非旅游, 不是旅游,                                    (NEGACION)
+                   allproject, 毕业设计源码, 项目合集                    (agregados)
+
+4. 🔴 NO CLASIFICAR CON LA PROPIA AGUJA. Buscar `旅游` y luego marcar
+   "de dominio" porque el texto contiene `旅游` es CIRCULAR: por
+   construccion acierta casi siempre (103-D3: dio 296 de 350).
+   El dominio se decide con vocabulario DISTINTO del que se busco.
+
+5. 🔴 NO ATRIBUIR REGION POR ESCRITURA. Que el texto este en chino NO es
+   marca de region por artefacto (103-D4: dio 286 de 288). La marca es un
+   SERVICIO de la region: 携程/Ctrip, 飞猪/Fliggy, 去哪儿, 美团, 高德,
+   支付宝, 12306, じゃらん, yanolja. Con esa lectura: 31 de 288.
+```
+
+📌 **Y el resultado que justifica el patrón entero: las 8 consultas obligadas devolvieron 0 repositorios nuevos
+en las dos mitades, y el barrido CJK devolvió 268 depurados.** **El canal no estaba agotado: estaba monolingüe.**
+
+## Patrón 146 — **«Un conjunto de prueba es su ESTRUCTURA, no su cifra»**: cómo se hereda un *gold standard*
+
+**Problema.** La nominación 1 de la 102 era la mejor puntuada de su pasada (🥇🥇🥇) y decía literal: *«esta
+pasada deja **122 items clasificados a mano** en `compose/pasada102_barrido_clasificado.json`, que es el
+conjunto de prueba»*. **Esta pasada selló contra esos 122 y al abrir el fichero encontró que no existen.**
+
+```
+industria                    -> 56 ITEMS, con slug, desc, stars, pushed   ✅
+descartes.colision           -> 31   <- UNA CIFRA. Los slugs NO se guardaron.
+descartes.sin_palabra_viaje  -> 35   <- UNA CIFRA.
+```
+
+⇒ **de las tres mitades selladas, dos quedaron IMPUNTUABLES** (`103-P1a` acuerdo sobre los 122, `103-P1b` cazar
+los 31 de colisión): **su denominador no existe como items.**
+
+🔑 **Y el nudo metodológico, que es lo que de verdad aporta este patrón:** la obligación 116 manda auditar todo
+denominador heredado, **y la disciplina del sello manda no mirar las etiquetas antes de sellar**. Aquí las dos
+chocaron: **auditar el conjunto de prueba parecía exigir abrirlo.** **No lo exigía.**
+
+**Receta — auditar la FORMA sin leer el CONTENIDO:**
+
+```
+# Esto NO revela ni un solo slug ni una sola etiqueta, y basta:
+for clase, v in conjunto.items():
+    print(clase, type(v).__name__, len(v) if hasattr(v,'__len__') else v)
+    if isinstance(v, dict) and v:
+        primera = next(iter(v.values()))
+        print('   -> los miembros son', type(primera).__name__)   # dict = ITEMS
+#  industria  dict 56   -> los miembros son dict     ✅ hay items
+#  descartes  dict 2    -> los miembros son int      🔴 NO hay items
+```
+
+⇒ **obligación 125: UN CONJUNTO DE PRUEBA SE AUDITA POR FORMA ANTES DE SELLAR CONTRA ÉL.** *«¿Cada clase
+contiene ITEMS?»* es una pregunta sobre la ESTRUCTURA, y contestarla no enseña ninguna etiqueta.
+🔴 **Y el corolario caro: una CIFRA no es un conjunto de prueba.** Guardar `colision: 31` en vez de los 31
+slugs cuesta 31 líneas al escribirlo y **cuesta una pasada entera al leerlo.**
+
+## Patrón 147 — **«El manifiesto concede, pero `ISC` suele ser el valor por defecto de `npm init`»**
+
+**Problema.** `Patrón 144` dijo: léase el manifiesto antes de escribir «sin licencia». Esta pasada lo midió
+sobre una muestra determinista de **20 de los 314** repos que esta KB marca «sin concesión», y el resultado
+acertó su cota **exactamente en el límite**: **4 de 20 = 0,20** contra un bar de **≥ 0,20**.
+
+**Pero los 4 no valen lo mismo, y el desglose es el hallazgo:**
+
+| repo | manifiesto | declara | ¿es una concesión ELEGIDA? |
+|---|---|---|---|
+| `amith-vp/indian-railway-mcp` | `main/package.json` | **MIT** | ✅ **sí** — la única accionable |
+| `AdamLaurie/RFIDIOt` | `master/pyproject.toml` | **GNU GPL** | ✅ sí, pero **copyleft** |
+| `ali384744/unaccompanied_minors_backend` | `main/package.json` | `ISC` | 🔴 **probablemente NO** |
+| `borisBoris17/dvc-calc-api` | `main/package.json` | `ISC` | 🔴 **probablemente NO** |
+
+🔑 **`ISC` es el valor que `npm init` escribe cuando se aceptan los valores por defecto.** Un `"license":"ISC"`
+en un `package.json` sin fichero de licencia **es, la mayoría de las veces, una declaración POR OMISIÓN, no una
+concesión elegida por el autor.** ⇒ **de 20 repos, los que ganan una concesión permisiva AUDITABLE son 1, no 4.**
+
+**Receta.**
+
+```
+1. Leer el manifiesto segun ecosistema (Patron 144), que sigue siendo correcto.
+2. 🔴 MARCAR `ISC` en package.json SIN fichero de licencia como
+   "DEFECTO DE HERRAMIENTA, verificar con el autor", nunca como concesion.
+   Señal de refuerzo: ademas `"author": ""` vacio y `"version": "1.0.0"`.
+3. Partir el resultado en ELEGIDA / POR OMISION / COPYLEFT antes de contarlo
+   (obligacion 122: una metrica dominada por una clase que no puede tomar el
+   valor medido no mide nada; aqui la clase es "el autor no decidio").
+4. El manifiesto NO sustituye al fichero para un entregable: sirve para
+   DESEMPATAR un "sin licencia", y el desempate se verifica con el autor.
+```
+
+📌 **Honestidad del bar:** `103-P4a` se selló en **≥ 0,20** y midió **0,20 exacto**. **Una fila menos y queda
+REFUTADA.** **Se puntúa ACIERTO porque es lo sellado, pero un acierto en el filo no es una medición robusta, y
+la lectura que hay que llevarse es la del desglose, no la del veredicto.**

@@ -1,0 +1,104 @@
+{
+ "anti_cjk": {
+  "iptv_hotel": [
+   "直播源",
+   "电视直播",
+   "iptv",
+   "央视",
+   "卫视",
+   "频道",
+   "epg",
+   "rtmp",
+   "组播",
+   "tvbox",
+   "m3u"
+  ],
+  "negacion": [
+   "非旅游",
+   "不是旅游",
+   "非旅行"
+  ],
+  "agregado_de_demos": [
+   "allproject",
+   "毕业设计源码",
+   "课程设计合集",
+   "项目合集",
+   "大作业合集"
+  ],
+  "videojuego": [
+   "gran turismo",
+   "原神",
+   "游戏开发"
+  ]
+ },
+ "cazados": {
+  "ynwynw/allProject": [
+   "agregado_de_demos"
+  ],
+  "giteecode/allProject": [
+   "agregado_de_demos"
+  ],
+  "dacnay816y62-hub/regional-culture-poster": [
+   "negacion"
+  ],
+  "codegitpro/allProject": [
+   "agregado_de_demos"
+  ],
+  "ssili126/tv": [
+   "iptv_hotel"
+  ],
+  "kakaxi-1/zubo": [
+   "iptv_hotel"
+  ],
+  "xiongjian83/TV1": [
+   "iptv_hotel"
+  ],
+  "vitter/iptv-sources": [
+   "iptv_hotel"
+  ],
+  "80947108/guovin": [
+   "iptv_hotel"
+  ],
+  "junchao321/JunTV": [
+   "iptv_hotel"
+  ],
+  "Ethan-Men/8159-TV": [
+   "iptv_hotel"
+  ],
+  "adminouyang/TV": [
+   "iptv_hotel"
+  ],
+  "xiaolong-nihao/IPTV-api": [
+   "iptv_hotel"
+  ],
+  "vipxb/zhibo": [
+   "iptv_hotel"
+  ],
+  "yyyr-otz/iptv-api": [
+   "iptv_hotel"
+  ],
+  "3377/IPTV": [
+   "iptv_hotel"
+  ],
+  "alexyanghx/TV": [
+   "iptv_hotel"
+  ],
+  "liulei120/TVCrazy": [
+   "iptv_hotel"
+  ],
+  "Cx4x/xdd": [
+   "iptv_hotel"
+  ],
+  "CountOfGrubby/IPTVUpdateTool": [
+   "iptv_hotel"
+  ]
+ },
+ "n_nuevos": 288,
+ "n_cazados": 20,
+ "industria_depurada": 268,
+ "reparto": {
+  "agregado_de_demos": 3,
+  "negacion": 1,
+  "iptv_hotel": 16
+ }
+}

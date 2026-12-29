@@ -7501,3 +7501,20 @@ consultas).
 resultaron efectivamente SIN concesión en 32 sondas, así que acertó.** **Pero falló en el único que sí tenía
 fichero:** dio `NOASSERTION` sobre `ghosthack/turismo`, cuyo `LICENSE.txt` de 588 B **es Apache-2.0 literal.**
 🔑 **`NOASSERTION` sigue significando «abrí el fichero», no «probablemente permisiva».**
+
+## Añadido pasada 103 (2026-12-29) — base de plataforma y **el primer DATASET de la región**
+
+> Del barrido CJK (nominación 2 de la 102). **Licencia leída del fichero, 18 grafías × 2 ramas.**
+> 📌 **Dos de las tres filas sólo respondieron en la rama `master`, en la sonda 19 de 36.** **Una sonda de
+> cuatro grafías las habría publicado como «sin licencia»** — `89-D9` de `retail`, confirmado aquí.
+
+| Repo | Licencia **leída** | Stars | Último push | Por qué importa | ¿Base para AI? |
+|---|---|---|---|---|---|
+| `github.com/ranxi2001/Hotel-information-management-system` | ✅ **MIT** · 1.065 B · `7289cdac5ac6` · `main/LICENSE` | 129 | 2026-06 | PMS de hotel completo en **PyQt5 + Python + MySQL 8**, con informe de diseño de base de datos incluido. **Es un esquema de datos de hotel real y documentado**, que es lo caro de conseguir | ✅ sí — el esquema sirve de base a un agente de ocupación o tarifa |
+| `github.com/Fankekeke/EVA-2` | ✅ **Apache-2.0** · 11.357 B · `c71d239df917` · **`master/LICENSE`** (sonda 19) | 65 | 2026-10 | Plataforma de **gestión de zona turística / 智慧景区** en SpringBoot + Vue: entradas, puntos de interés, servicios de la zona. **El equivalente de destino a lo que QloApps es de alojamiento** | ✅ sí — capa agentic de aforo y recomendación de recorrido |
+| `github.com/lunarwhite/tan-division` | ✅ **MIT** · 1.066 B · `c8a138c3ab07` · **`master/LICENSE`** (sonda 19) | 64 | 2026-11 | 🥇 **Corpus de análisis de sentimiento de RESEÑAS DE HOTEL en chino** (corpus Tan Songbo). **No es código: es DATO ETIQUETADO**, y esta KB no tenía una sola fila de corpus de reseñas en ningún idioma | ✅ sí — *fine-tuning* y evaluación de clasificadores de reseña |
+
+🔑 **La fila que cambia algo es la tercera, y no por sus estrellas.** Las 1.012 filas fundacionales de esta KB
+son **código**: ruteo, geocoding, datos de transporte. **`tan-division` es el primer CORPUS ETIQUETADO del
+vertical que entra aquí**, y entró por el canal en chino. ⇒ **hueco declarado: esta KB nunca buscó DATOS, sólo
+REPOSITORIOS DE CÓDIGO**, y una consulta de dato etiquetado es una consulta distinta. **Nominado para la 104.**

@@ -1,0 +1,65 @@
+[
+ {
+  "slug": "liuzhunai/flights_monitor",
+  "concesion": "Apache-2.0",
+  "bytes": 11357,
+  "huella": "c71d239df917",
+  "ruta": "main/LICENSE",
+  "sondas": 1,
+  "primeras": "Apache License                            Version 2.0, January 2004                       "
+ },
+ {
+  "slug": "SWUSTcyt/langchain-travel-agent",
+  "concesion": "MIT",
+  "bytes": 1070,
+  "huella": "574a8678997e",
+  "ruta": "main/LICENSE",
+  "sondas": 1,
+  "primeras": "MIT License  Copyright (c) 2025-2026 SWUSTcyt  Permission is hereby granted, free of charg"
+ },
+ {
+  "slug": "LIN-ZECHENG/Atour_Collection",
+  "concesion": "MIT",
+  "bytes": 1086,
+  "huella": "aea26ec721cc",
+  "ruta": "main/LICENSE",
+  "sondas": 1,
+  "primeras": "MIT License  Copyright (c) 2026 Atour Collection contributors  Permission is hereby grante"
+ },
+ {
+  "slug": "greenzorro/hotel-comparer",
+  "concesion": "MIT",
+  "bytes": 1066,
+  "huella": "aaddfbbbc292",
+  "ruta": "main/LICENSE",
+  "sondas": 1,
+  "primeras": "MIT License  Copyright (c) 2026 Victor_42  Permission is hereby granted, free of charge, t"
+ },
+ {
+  "slug": "SpaceZephyr/travel-roadbook-skill",
+  "concesion": "MIT",
+  "bytes": 1068,
+  "huella": "52ba386d0aa1",
+  "ruta": "main/LICENSE",
+  "sondas": 1,
+  "primeras": "MIT License  Copyright (c) 2026 SpaceZephyr  Permission is hereby granted, free of charge,"
+ },
+ {
+  "slug": "zhanglong-ustc/flight-price-monitor",
+  "concesion": "MIT",
+  "bytes": 1084,
+  "huella": "4900db1ef543",
+  "ruta": "main/LICENSE",
+  "sondas": 1,
+  "primeras": "MIT License  Copyright (c) 2026 Long Zhang (zhanglong-ustc)  Permission is hereby granted,"
+ },
+ {
+  "slug": "Hsuant/LifeLens",
+  "concesion": "MIT",
+  "bytes": 1817,
+  "huella": "d666a91667a4",
+  "ruta": "main/LICENSE",
+  "sondas": 1,
+  "primeras": "CC BY-NC 4.0 License  Copyright (c) 2025 Hsuant <hsuantx@163.com>  Permission is hereby gr"
+ }
+]

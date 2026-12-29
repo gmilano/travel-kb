@@ -3093,6 +3093,30 @@ regional que no existe.**
 se citan con su casa y su fecha, y **las de *nomadlawyer.org* siguen excluidas** por falta de fuente primaria
 localizable, como en pasadas anteriores.
 
+
+### Añadido pasada 103 (2026-12-29) — **la regulación federal se mueve hacia el PRECIO, no hacia el agente**
+
+- **Adopción.** Deloitte sitúa el uso de IA generativa en planificación de viaje **triplicado entre 2023 y
+  2025**, con los *millennials* al frente. 🔴 **Pero Skift mide la conversión y la brecha sigue intacta: las
+  reservas referidas por IA están por DEBAJO del 1–2 % del volumen en los mayores operadores**, y el propio
+  Skift advierte de que no hay porcentaje fiable que sostener. **[parcialmente sin verificar]**
+- **El dato operativo nuevo.** **Google pasó la reserva hotelera agentic a pruebas EN VIVO en EE.UU. en agosto
+  de 2026.** **Es el primer hito de esta KB en que un hiperescalador EJECUTA la reserva, no la sugiere.**
+- **Regulación — y el giro que importa.** La Casa Blanca publicó en **marzo de 2026** recomendaciones
+  legislativas para un **marco federal único de IA**, que empujan la regulación hacia un estándar federal en
+  lugar del mosaico estatal. 🔑 **El foco regulatorio declarado NO es el agente: es la DISCRIMINACIÓN
+  ALGORÍTMICA EN PRECIO**, asignación de asiento y prioridad de atención — la carga de prueba recae en la
+  compañía, que debe demostrar que su sistema no discrimina sistemáticamente a clases protegidas.
+  ⇒ **para un engagement en NA, el entregable que un cliente va a necesitar antes que un agente es una
+  AUDITORÍA DE SESGO DEL MOTOR DE PRECIO.** **Esa es una línea de servicio distinta y esta KB no la tenía
+  nombrada.**
+- 🔴 **Hueco declarado:** una cifra que circula —*«el 60 % de los pilotos de IA no llega a producción»*—
+  **procede de un sitio de baja autoridad y NO se publica como dato.** Se nombra para que la siguiente pasada
+  la busque en fuente primaria.
+- **Inventario abierto:** **0 repositorios nuevos** por la consulta regional (vigésima pasada). **Y el barrido
+  CJK no alcanza NA, igual que el inglés no alcanzaba LATAM.** **No hay todavía un canal de API que haya
+  destapado inventario NA que las consultas obligadas no vieran.**
+
 ### Añadido pasada 70 (2026-12-14) — North America: la regulación es una RECOMENDACIÓN y el cuello de botella es el sitio web
 
 **Adopción, con la casa y la fecha.** Deloitte (*2026 travel and hospitality outlook*) sitúa en **cerca de un
@@ -7156,6 +7180,31 @@ no marketing.
 
 **Casos nombrados:** Accor con IDeaS desplegando **G3 RMS** en su cartera global; **Finnair**, primera
 aerolínea del mundo en crear un *Native Order* con **Nevio**.
+
+
+### Añadido pasada 103 (2026-12-29) — **la cifra de adopción de EMEA casi DOBLA en dos años, y la barrera ya no es el modelo**
+
+- **Adopción, con su muestra declarada.** El informe EMEA de **Marriott Bonvoy** (≈ **22.000** viajeros) mide
+  **la mitad de los viajeros de la región usando IA para planificar, frente al 26 % de hace dos años** — y
+  **más del 70 % de los de 18–24 años la usan «todo el tiempo»**. ⚠️ **Encuesta de proveedor: direccional, no
+  métrica** (la convención de esta KB, séptima pasada).
+- **El lado empresa, y la contradicción que hay que publicar junto.** **61 %+ de los negocios de viaje
+  experimentan o escalan IA agentic** y al mismo tiempo **sólo el 2 % de los directivos dice que ya está en uso
+  generalizado.** 🔑 **No son cifras contradictorias: son la definición de la fase. «Experimentar» y «en
+  producción» están separadas por un orden de magnitud, y ése es exactamente el hueco que un estudio vende.**
+- **Las barreras, que ya no son el modelo.** En hoteles: **privacidad y seguridad del dato (46 %), coste
+  (42 %) e integración con sistemas heredados (40 %).** ⇒ **dos de las tres son de INTEGRACIÓN y DATO, no de
+  IA.** **El entregable defendible en EMEA empieza en el PMS, no en el agente.**
+- **Regulación.** El **EU AI Act** entra en aplicación plena y, según la cobertura europea, el cóctel
+  operativo real es *«escrutinio del regulador + una docena de idiomas + exigencia interna de ROI»*.
+  🔴 **Séptima pasada con los dominios oficiales de la UE (`travel-europe.europa.eu`,
+  `home-affairs.ec.europa.eu`) INALCANZABLES desde este entorno:** todo lo de EES/ETIAS y todo lo del AI Act
+  aquí es **fuente secundaria**, y se escribe así.
+- **Inversión:** **158 M$ levantados por *startups* europeas de IA de viaje en los tres primeros trimestres de
+  2026** (fuente secundaria). **[sin verificar]**
+- **Inventario abierto:** **0 repositorios nuevos** por la consulta regional. 🔴 **Y el barrido CJK devolvió
+  0 de EMEA**, igual que el de castellano. **EMEA es, de las cuatro, la única región que NINGÚN canal de API
+  ha destapado en tres idiomas distintos** — y eso ya no se puede atribuir al idioma.
 
 ### Añadido pasada 70 (2026-12-14) — EMEA: la única región con una ley horizontal EN VIGOR y con multa porcentual
 
@@ -11297,6 +11346,31 @@ en el tablero competitivo, **no como precedente de IA**.
 legalmente importables a un encargo occidental; lo que les falta es exactamente lo que EMEA tiene publicado.
 🔴 **Reserva seria: están escritos en chino —`README`, comentarios y a menudo los prompts— y su dato de POI es
 doméstico. El coste real de adopción es de LOCALIZACIÓN, no de licencia, y conviene presupuestarlo como tal.**
+
+
+### Añadido pasada 103 (2026-12-29) — 🥇🥇🥇 **la región sale del hueco declarado por su PROPIO idioma, y a 2.669★**
+
+- 🥇 **El resultado de la pasada.** La nominación 2 pedía el barrido en chino, japonés y coreano. **Se corrió:
+  350 items, 288 con slug nuevo para esta KB, 268 tras depurar colisiones.** **Veinte pasadas de consulta
+  obligada en inglés habían devuelto a APAC como "hueco" o como dos agentes sueltos.** 🔑 **La región nunca
+  estuvo vacía: el canal no hablaba su idioma** — y ahora hay **tres mediciones** que lo dicen (inglés→APAC a
+  113★, castellano→LATAM a 1★, chino→APAC a **2.669★**).
+- **Adopción, la más alta medida de las cuatro regiones.** **Booking.com: 64 % de los viajeros de APAC usan IA**
+  al planificar o durante el viaje. **Expedia (informe APAC 2026): 79 % de las empresas ya la usan y 97 %
+  piensa usarla.** ⚠️ **Muestras distintas, encuestas de proveedor: direccional, no métrica.**
+- **Los actores, y por qué conectan con el inventario abierto.** **Fliggy (飞猪) lanzó un «skill» de viaje que
+  permite embeber la reserva en agentes sin integración compleja**, y los *superapps* entran en viaje
+  apalancando su frecuencia de uso. 🥇 **Y el barrido CJK encontró el lado ABIERTO de exactamente esa
+  tendencia:** `RollingGo-AI/rollinggo-hotel-skill-cn` (**MIT**, 169★) es un **skill de reserva hotelera que
+  llega hasta el pago con Alipay**, y `Suysker/Ctrip-Crawler` (**MIT**, 211★) es el conector al OTA dominante.
+  **La noticia y el repositorio se confirman mutuamente, que es la primera vez que esto pasa en esta KB.**
+- **Regulación.** El único elemento duro que devuelve el canal: **el regulador de mercado chino halló
+  infracción de la ley antimonopolio por parte de Trip.com Group, con sanción de 763 M$.** 🔴 **No hay
+  cobertura de regulación de IA aplicada a viajes a escala APAC en los resultados: hueco declarado, no
+  ausencia.**
+- 🔴 **Y el riesgo del canal, medido ANTES de usarlo** (sonda de ruido `#43`): `gh api` **sí** indexa CJK
+  (`旅游` → 8.863 items). **Si no se hubiera medido antes, un 0 se habría leído como "no hay inventario" en
+  lugar de "no hay índice".**
 
 ### Añadido pasada 70 (2026-12-14) — APAC: la región con MÁS adopción y con la ley de IA que YA está en vigor
 
@@ -15455,6 +15529,34 @@ comprando primero** y **un vacío normativo con fecha de caducidad**. 🔴 **Y u
 nuestros propios números: con 16 sistemas de dato abierto frente a 1.054 de EMEA, un piloto LATAM de
 micromovilidad no puede apoyarse en el padrón abierto — hay que negociar el dato con el operador, y eso es
 plazo y contrato, no integración.**
+
+
+### Añadido pasada 103 (2026-12-29) — **el Estado como operador de IA de viaje, y el piso de calidad que la 102 no pudo declarar**
+
+- 🥇 **El hallazgo institucional, que es nuevo para esta KB:** **Perú tiene un asistente virtual de viaje con IA
+  integrado en la plataforma OFICIAL `Peru.travel`, de MINCETUR y PROMPERÚ.** **Chile** tiene app propia con
+  asistencia de IA y **Argentina** un planificador. 🔑 **En NA y EMEA el agente lo despliega el OTA o el
+  hiperescalador; en LATAM, al menos en tres países, lo despliega el ESTADO.** ⇒ **implicación directa para un
+  engagement: el comprador en LATAM puede ser un ministerio de turismo, y eso cambia el ciclo de venta, el
+  requisito de accesibilidad y el de soberanía del dato.**
+- **Adopción — la paradoja de la región, ahora con las dos cifras juntas.** Un estudio patrocinado por
+  Booking.com sitúa a LATAM **primera del mundo en FAMILIARIDAD con IA (89 %)**, mientras el mercado de IA en
+  turismo de la región se estima en **93,7 M$ (2024) → 372,6 M$ (2029), 25,9 % CAGR** — **menos del 3 % del
+  gasto global**. ⚠️ **Las dos son estimaciones de proveedor. [sin verificar]** 🔑 **Primera en familiaridad y
+  marginal en gasto: la demanda existe y la oferta local no la captura.**
+- 🔴 **El piso de calidad, declarado aparte del veredicto** (obligación 123, por `102-D9`). La 102 destapó
+  LATAM con **2 repositorios de 1★ cada uno**. Esta pasada **sella el piso por escrito** y lo aplica a la prosa,
+  no al veredicto: **con ★ ≥ 5, el inventario abierto atribuible a LATAM de esta KB sigue siendo 0.**
+  ⇒ **la conclusión defendible no es «LATAM tiene inventario» ni «está vacío», sino que su inventario
+  alcanzable está POR DEBAJO DEL PISO DE CALIDAD**, y eso se acciona distinto: **se localiza `QloApps` u
+  `Odoo`, no se forkea una base regional.**
+- 🔴 **Regulación de IA aplicada a viajes en LATAM: NO EXISTE O NO ES ALCANZABLE DESDE ESTE ENTORNO. QUINTA
+  pasada.** Lo único que devuelven las ocho consultas es el EU AI Act como referencia externa. **Falta buscar
+  en fuente primaria el proyecto de ley de IA de Brasil, las reglas de México y la ley de protección de datos
+  de Perú** — nombrado, sin instrumento.
+- **Inventario abierto:** **0 repositorios nuevos** por la consulta regional. **Y el barrido CJK devolvió 0 de
+  LATAM**, el simétrico exacto de que el de castellano devolviera 0 de APAC. **Dos canales, dos idiomas,
+  conjuntos disjuntos: confirmado por segunda pasada.**
 
 ### Añadido pasada 70 (2026-12-14) — LATAM: la primera venta agéntica de la región ya ocurrió, y la ley de IA aún no existe
 
@@ -22564,3 +22666,100 @@ salen a alturas distintas.**
 ✅ **Y la comprobación que esta pasada sí pudo hacer:** el puntero de la 101 (**562 · 4046 · 8372 · 12256 ·
 16482**) dio **desfase 0 en las cinco** contra el fichero vivo. 🔑 **Tres pasadas independientes seguidas con
 desfase cero: cerrado.**
+
+## Market size — addendum de la pasada 103: lo que cuesta un canal MONOLINGÜE, con número
+
+La 101 midió el coste de un **lector** roto; la 102, el de un **denominador** mal poblado. **Esta pasada mide el
+de un CANAL que sólo habla un idioma, que es el más caro de los tres porque no produce ningún error visible:
+produce AUSENCIA, y la ausencia se lee como inexistencia.**
+
+| magnitud | valor | lectura |
+|---|---|---|
+| repos nuevos por las **4 consultas obligadas REGIONALES** | **0** | vigésima pasada de saturación |
+| repos nuevos por las **4 consultas obligadas GLOBALES** | **0** | 🔴 **tercera consecutiva ⇒ canal AGOTADO** |
+| repos nuevos por el **barrido CJK (9 agujas)** | **288** | el mismo día, el mismo entorno |
+| de ellos, tras **depurar colisiones medidas** | **268** | 20 descartados (16 IPTV · 3 agregados · 1 negación) |
+| pasadas que declararon APAC «hueco» o «dos agentes sueltos» | **20** | **todas en inglés** |
+| altura del inventario según el idioma de la consulta | **113★ (en) · 1★ (es/pt) · 2.669★ (zh)** | la asimetría de CALIDAD |
+
+🔑 **El coste no es «no encontramos repos»: es que durante veinte pasadas esta KB escribió un HUECO DECLARADO
+donde había inventario de 2.669 estrellas.** 🔴 **Un informe de diligencia que dijera «APAC no tiene inventario
+abierto de agentes de viaje» habría sido literalmente falso, y habría estado respaldado por veinte mediciones
+consistentes.** **Consistencia no es validez cuando las veinte mediciones comparten el mismo sesgo de canal.**
+⇒ **obligación 127 propuesta: TODA AFIRMACIÓN DE AUSENCIA LLEVA ESCRITO EL IDIOMA DEL CANAL QUE LA MIDIÓ.**
+
+## Huecos declarados de la pasada 103, en su sitio
+
+1. 🔴 **Regulación de AI aplicada a viajes en LATAM: NO EXISTE O NO ES ALCANZABLE DESDE ESTE ENTORNO.**
+   **QUINTA pasada.** Nombrado el instrumento que falta: buscar en fuente primaria el proyecto de ley de IA de
+   Brasil, las reglas de México y la ley de protección de datos de Perú.
+2. 🔴 **Dominios oficiales de la UE inalcanzables** (`travel-europe.europa.eu`, `home-affairs.ec.europa.eu`).
+   **OCTAVA pasada.** Todo lo de EES/ETIAS y del AI Act aquí es de fuente secundaria.
+3. 🔴 **Regulación de IA de viajes a escala APAC: sin cobertura en el canal.** Lo único duro es la sanción
+   antimonopolio a Trip.com (763 M$), que **no es regulación de IA**. **Hueco declarado, no ausencia.**
+4. 🔴 **EMEA es la única región que NINGÚN canal de API ha destapado en TRES idiomas** (inglés 0, castellano 0,
+   CJK 0). **Eso ya no se explica por el idioma, y esta pasada no sabe por qué.** 🔑 **Es el hueco mejor
+   planteado que deja esta pasada, porque es el único que sobrevive al mecanismo que explicó a los otros dos.**
+5. 🔴 **Esta KB nunca buscó DATOS, sólo REPOSITORIOS DE CÓDIGO.** El barrido CJK trajo el primer **corpus
+   etiquetado** del vertical (`lunarwhite/tan-division`, reseñas de hotel en chino, MIT) **de casualidad**.
+   **Una consulta de dataset es una consulta distinta y nunca se ha corrido.**
+6. 🔴 **La licencia propia de `gmilano/travel-kb` — TRIGÉSIMA PRIMERA pasada.** Decenas de miles de filas bajo
+   **ninguna concesión**. **Bloqueo nombrado, decisión del dueño.**
+7. ⚠️ **Las cifras de adopción regional siguen siendo ENCUESTAS DE PROVEEDOR con muestras distintas**
+   (Marriott ≈22.000 en EMEA, Booking.com en APAC y LATAM, Expedia en APAC, Deloitte en NA). **La comparación
+   entre regiones es DIRECCIONAL, NO MÉTRICA**, y se escribe así cada pasada. **Octava.**
+
+## Pasada 103 (2026-12-29) — lectura cruzada de regiones
+
+🥇 **La ley del idioma del canal queda CERRADA con la tercera medición, y esta vez el canal propio de la región
+no sólo alcanza más: alcanza MÁS ALTO.**
+
+| barrido | pasada | alcanzó | NO alcanzó | altura máxima |
+|---|---|---|---|---|
+| `q=` en **inglés** | 101 | APAC (2 agentes), EMEA/Irán (1) | **LATAM: 0** | 113★ |
+| `q=` en **castellano y portugués** | 102 | **LATAM** (2, Perú y Brasil) | **APAC: 0 · EMEA: 0** | 1★ |
+| `q=` en **chino, japonés y coreano** | **103** | **APAC (268 depurados)** | **LATAM: 0 · EMEA: 0 · NA: 0** | **2.669★** |
+
+🔑 **Tres idiomas, tres conjuntos disjuntos, y la altura del inventario es función del idioma: la región que se
+busca en SU PROPIO idioma devuelve dos órdenes de magnitud más estrellas que la misma región buscada en
+inglés.** 🔴 **Y lo que esto implica hacia atrás es incómodo y hay que escribirlo: las veinte pasadas que
+declararon a APAC "hueco" no midieron a APAC, midieron al canal inglés.**
+
+🔴 **La excepción que sobrevive, y que esta pasada NO puede explicar: EMEA sale 0 en los tres idiomas.** No es
+falta de inventario (es la región con más inversión declarada, 158 M$) ni falta de idioma (el inglés es
+idioma de canal en media EMEA). ⇒ **hipótesis para la 104, sin instrumento todavía: el inventario de EMEA puede
+estar en GitLab y en *forges* institucionales, no en GitHub** — `etalab`, `transport-profil-netex-fr`,
+`TransmodelEcosystem` y `BISONNL`, que esta KB ya publica, son **todos institucionales y ninguno salió de una
+consulta regional.**
+
+### 🔧 Higiene de esta pasada
+
+- **Puntero regional: desfase `0 · 0 · 0 · 0 · 0`** contra el que dejó la 102 (562 · 4080 · 8457 · 12377 ·
+  16681). **CUARTA pasada independiente consecutiva con desfase cero.** **Cerrado; no se re-nomina.**
+- **Vocabulario de región CERRADO y respetado:** North America · EMEA · APAC · LATAM · Global. **`### Global`
+  no existe en el bloque** (comprobado por aserción dentro del insertador). **Ninguna sección LATAM-only: las
+  cuatro regiones reciben inserción en la misma pasada.**
+- 🔴 **`103-D9`, mío, cazado comparando con el fichero en vez de con el recuerdo:** escribí las cuatro
+  cabeceras regionales como `####` cuando **las pasadas 100, 101 y 102 usan `###`** (4 + 4 + 4, medido).
+  **Corregido con conteo de coincidencias (obligación 113): 4 esperadas, 4 encontradas, 4 cambiadas.**
+  🔑 **La convención del nivel de encabezado no estaba escrita en ninguna parte: se MIDE contando, y por eso
+  `CLAUDE.md` de la flota manda medir las convenciones en código en vez de copiarlas.**
+- **La frontera de lo nuevo se le preguntó al control de versiones, no al contenido** (`102-D10`): el sello se
+  commiteó en **`c13e8db`, su propio commit, antes de la primera consulta**, de modo que `git diff` separa sin
+  ambigüedad lo escrito por esta pasada.
+
+## Regional-insert pointer — pasada 104
+
+🔴 **ESTE PUNTERO NO SE USA PARA ESTIMAR: se usa para COMPROBAR EL DESFASE y poder declararlo** (`92-D5`). La
+104 debe **volver a medir las cinco fronteras en el fichero vivo** dentro de su propio insertador.
+**Valores medidos DESPUÉS de la inserción de la 103, con el fin del bloque como quinta frontera:
+562 · 4104 · 8506 · 12451 · 16783.**
+🔴 **`103-D10`, mío, cazado por la aserción del propio insertador al volver a correrlo: la primera versión de
+este puntero decía `562 · 4113 · 8523 · 12476 · 16818`, que son valores ESTIMADOS sumando líneas, no medidos.**
+**Es exactamente lo que la línea roja de arriba prohíbe, cometido en el párrafo que la contiene.** 🔑 **Un
+puntero estimado es peor que ningún puntero: la 104 habría medido desfase `0 · −9 · −17 · −25 · −35` y habría
+abierto una investigación sobre un desplazamiento que nunca ocurrió.** **Los valores de arriba están MEDIDOS en
+el fichero vivo después de escribir.**
+✅ **Y la comprobación que esta pasada sí pudo hacer:** el puntero de la 102 (**562 · 4080 · 8457 · 12377 ·
+16681**) dio **desfase 0 en las cinco** contra el fichero vivo. 🔑 **Cuatro pasadas independientes seguidas con
+desfase cero: cerrado y no re-nominado.**

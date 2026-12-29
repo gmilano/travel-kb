@@ -1,0 +1,86 @@
+{
+ "103-P1a": {
+  "estado": "IMPUNTUABLE",
+  "razon": "el conjunto de 122 items no existe: descartes.colision=31 y descartes.sin_palabra_viaje=35 se guardaron como CIFRAS, sin slugs"
+ },
+ "103-P1b": {
+  "estado": "IMPUNTUABLE",
+  "razon": "los 31 slugs de colision nunca se guardaron"
+ },
+ "103-P1c": {
+  "estado": "PUNTUABLE",
+  "unidad": "items",
+  "denominador_56": 56,
+  "bar_sellado": "< 0,10 (<= 5 de 56)",
+  "falsos_negativos": 3,
+  "proporcion": 0.0536,
+  "veredicto": "ACIERTO",
+  "detalle_falsos_negativos": [
+   {
+    "slug": "DevNoshi/site-ensinamentos",
+    "desc": "Site criado para aprofundar os estudos da bíblia e suas passagens",
+    "stars": 1,
+    "motivo": {
+     "dominio": [
+      "passagens"
+     ],
+     "anti": [
+      "biblia",
+      "bíblia"
+     ],
+     "viaje_propio": [
+      "passagens"
+     ],
+     "clase_anti": [
+      "religioso"
+     ]
+    }
+   },
+   {
+    "slug": "LPSS10/Sao-Miguel-Arcanjo",
+    "desc": "Portal litúrgico dedicado a São Miguel Arcanjo desenvolvido em React com Vite, reunindo or",
+    "stars": 1,
+    "motivo": {
+     "dominio": [
+      "passagens"
+     ],
+     "anti": [
+      "arcanjo"
+     ],
+     "viaje_propio": [
+      "passagens"
+     ],
+     "clase_anti": [
+      "religioso"
+     ]
+    }
+   },
+   {
+    "slug": "RogerioLimas/bible-mcp",
+    "desc": "Servidor MCP que expõe o texto bíblico (versões ARA/ARC/NVI) como ferramentas para agentes",
+    "stars": 1,
+    "motivo": {
+     "dominio": [
+      "passagens"
+     ],
+     "anti": [
+      "biblico",
+      "bíblico"
+     ],
+     "viaje_propio": [
+      "passagens"
+     ],
+     "clase_anti": [
+      "religioso"
+     ]
+    }
+   }
+  ],
+  "reparto_de_fallos": {
+   "ANTI:religioso": 3
+  },
+  "reparto_suma": 3
+ },
+ "aciertos_n": 53,
+ "suma_comprobada": 56
+}

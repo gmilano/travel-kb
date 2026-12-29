@@ -1,0 +1,65 @@
+[
+ {
+  "slug": "1sdv/TripStar",
+  "concesion": "GPL-2.0",
+  "bytes": 18092,
+  "huella": "8177f9751321",
+  "ruta": "main/LICENSE",
+  "sondas": 1,
+  "primeras": "GNU GENERAL PUBLIC LICENSE                        Version 2, June 1991   Copyright (C) 198"
+ },
+ {
+  "slug": "dengmeiluan/ticket-monitoring",
+  "concesion": "Apache-2.0",
+  "bytes": 11357,
+  "huella": "c71d239df917",
+  "ruta": "main/LICENSE",
+  "sondas": 1,
+  "primeras": "Apache License                            Version 2.0, January 2004                       "
+ },
+ {
+  "slug": "Suysker/Ctrip-Crawler",
+  "concesion": "MIT",
+  "bytes": 1064,
+  "huella": "6414a5659902",
+  "ruta": "main/LICENSE",
+  "sondas": 1,
+  "primeras": "MIT License  Copyright (c) 2024 Suysker  Permission is hereby granted, free of charge, to "
+ },
+ {
+  "slug": "RollingGo-AI/rollinggo-hotel-skill-cn",
+  "concesion": "MIT",
+  "bytes": 1069,
+  "huella": "3cc5d5aff94e",
+  "ruta": "main/LICENSE",
+  "sondas": 1,
+  "primeras": "MIT License  Copyright (c) 2026 RollingGo-AI  Permission is hereby granted, free of charge"
+ },
+ {
+  "slug": "ranxi2001/Hotel-information-management-system",
+  "concesion": "MIT",
+  "bytes": 1065,
+  "huella": "7289cdac5ac6",
+  "ruta": "main/LICENSE",
+  "sondas": 1,
+  "primeras": "MIT License  Copyright (c) 2022 ranxi169  Permission is hereby granted, free of charge, to"
+ },
+ {
+  "slug": "Fankekeke/EVA-2",
+  "concesion": "Apache-2.0",
+  "bytes": 11357,
+  "huella": "c71d239df917",
+  "ruta": "master/LICENSE",
+  "sondas": 19,
+  "primeras": "Apache License                            Version 2.0, January 2004                       "
+ },
+ {
+  "slug": "lunarwhite/tan-division",
+  "concesion": "MIT",
+  "bytes": 1066,
+  "huella": "c8a138c3ab07",
+  "ruta": "master/LICENSE",
+  "sondas": 19,
+  "primeras": "MIT License  Copyright (c) 2021 Yuedong Wu  Permission is hereby granted, free of charge, "
+ }
+]

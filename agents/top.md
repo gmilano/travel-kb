@@ -7414,3 +7414,35 @@ lector se las comía.** **El corpus estaba mejor de lo que su propio instrumento
    está en el NOMBRE DEL REPOSITORIO, no en la descripción**, así que el filtro de pertenencia lo marca FUERTE y
    un orden por estrellas lo pone primero. **Reverso exacto de `family-book`, y confirmación en castellano de
    `Patrón 136`: `travel` ⊂ `time travel`, `turismo` ⊂ `Gran Turismo`.**
+
+## Añadido pasada 103 (2026-12-29) — **el canal en CHINO, JAPONÉS Y COREANO: el inventario de APAC que 20 pasadas no vieron**
+
+> **Plano:** nominación 2 de la 102 — *el barrido CJK*. La 101 midió que el canal de API tiene **idioma**
+> (inglés alcanzó APAC, castellano alcanzó LATAM, **conjuntos disjuntos**). Esta pasada corre el canal **en el
+> idioma de APAC** y el resultado no es marginal: **350 items, 288 con slug nuevo para esta KB.**
+> 🔴 **Toda licencia de esta tabla se leyó DEL FICHERO** (18 grafías × 2 ramas), nunca del campo de la API.
+> 🔴 **Y la tabla publica MENOS filas de las que el barrido permitiría:** se publican las que son **agente o
+> skill de viaje de verdad**, no las 288. **Rellenar con una licencia verificada sigue siendo rellenar.**
+
+| Agente / skill | Repo | Licencia **leída del fichero** | Stars | Último push | Qué hace y dónde se enchufa |
+|---|---|---|---|---|---|
+| **TripStar** | `github.com/1sdv/TripStar` | 🔴 **GPL-2.0** · 18.092 B · `8177f9751321` · `main/LICENSE` | **2.669** | 2026-12 | Agente multi-agente de 文旅 (cultura+turismo): planifica itinerario, busca información de viaje en redes sociales chinas y consulta clima. **El hallazgo más grande del barrido y el MENOS usable: GPL-2.0 es copyleft fuerte.** Sirve como **referencia de arquitectura**, no como base a forkear en un entregable cerrado |
+| **RollingGo Hotel Skill** | `github.com/RollingGo-AI/rollinggo-hotel-skill-cn` | ✅ **MIT** · 1.069 B · `3cc5d5aff94e` · `main/LICENSE` | 169 | 2026-10 | **Skill** de reserva hotelera para agentes: 2 M+ de hoteles, monitor de precio y **pedido con Alipay**. 🥇 **Es la pieza que esta KB venía nombrando sin fila: un agente que llega HASTA EL PAGO**, y lo hace con el método de pago de su región |
+| **Travel Roadbook Skill** | `github.com/SpaceZephyr/travel-roadbook-skill` | ✅ **MIT** · 1.068 B · `52ba386d0aa1` · `main/LICENSE` | 29 | 2026-09 | Skill de ruta y *roadbook* de autocaravana: pregunta requisitos → verifica kilometraje con **Amap (高德)** → genera mapa, clima, ruta por día y presupuesto de entradas |
+| **LangChain Travel Agent** | `github.com/SWUSTcyt/langchain-travel-agent` | ✅ **MIT** · 1.070 B · `574a8678997e` · `main/LICENSE` | 41 | 2026-10 | Itinerario de varios días desde una frase. **LangChain 1.x + Qwen (通义千问) + Amap MCP.** 🔑 **Patrón de referencia para APAC: el mismo esqueleto que las recetas occidentales de esta KB, con LLM y mapa REGIONALES** |
+| **ticket-monitoring** | `github.com/dengmeiluan/ticket-monitoring` | ✅ **Apache-2.0** · 11.357 B · `c71d239df917` · `main/LICENSE` | **583** | 2026-12 | Monitor autoalojado de precio de billete de avión multicanal: recolección de detalle de vuelo → notificación DingTalk → alerta escalada en cuatro niveles. Rutas nacionales e internacionales con la misma cadena |
+| **Ctrip-Crawler** | `github.com/Suysker/Ctrip-Crawler` | ✅ **MIT** · 1.064 B · `6414a5659902` · `main/LICENSE` | 211 | 2026-11 | Extractor de billetes de **Ctrip (携程)** sobre Selenium. Es el **conector al OTA dominante de la región**, que es justo lo que ninguna fila occidental de esta KB aporta |
+| **flight-price-monitor** | `github.com/zhanglong-ustc/flight-price-monitor` | ✅ **MIT** · 1.084 B · `4900db1ef543` · `main/LICENSE` | 23 | 2026-08 | Comparador de precio sobre **cinco** plataformas chinas (携程 / 飞猪 / 去哪儿 / 同程 / 途牛), aviso por WeChat e histórico de precio en base de datos |
+| **hotel-comparer** | `github.com/greenzorro/hotel-comparer` | ✅ **MIT** · 1.066 B · `aaddfbbbc292` · `main/LICENSE` | 35 | 2026-11 | Extensión que extrae hotel, tipos de habitación y reseñas de la ficha de **Ctrip** y compara varios hoteles con exportación a Excel |
+| **Atour_Collection** | `github.com/LIN-ZECHENG/Atour_Collection` | ✅ **MIT** · 1.086 B · `aea26ec721cc` · `main/LICENSE` | 37 | **2026-12-28** | Filtro en tiempo real de la cadena **Atour (亚朵)**: 31 provincias, 262 ciudades, filtro por fecha de apertura, precio y tipo. **El push más reciente de la tabla** |
+| **LifeLens** | `github.com/Hsuant/LifeLens` | ✅ **MIT** · 1.817 B · `d666a91667a4` · `main/LICENSE` | 44 | 2026-11 | Agregador de experiencias de viaje sobre 去哪儿 / 携程 / 美团 / 马蜂窝. 🔴 **La API de GitHub dice `NOASSERTION` y el fichero dice MIT** — ver nota de abajo |
+| **indian-railway-mcp** | `github.com/amith-vp/indian-railway-mcp` | ⚠️ **MIT, pero SÓLO en `package.json`** — **no hay fichero de licencia** | — | — | Servidor MCP de ferrocarril indio. **Entró por la nominación 4, no por el barrido CJK:** esta KB lo tenía marcado «sin concesión» y **su manifiesto sí concede** (`Patrón 144`) |
+
+🔴 **UNA FILA MÁS DE CORRECCIÓN, EN DIRECCIÓN NUEVA PARA ESTA KB.** `Hsuant/LifeLens`: el campo `license` de la
+API devuelve **`NOASSERTION`** y el `LICENSE` de **1.817 B** leído del fichero es **MIT**. `retail` midió este
+campo mal **dos veces y las dos en dirección PERMISIVA**; esta KB lo midió mal sobre `ghosthack/turismo`
+(`NOASSERTION` sobre un Apache-2.0 real). 🔑 **Con ésta ya son tres errores del mismo campo y los tres en
+dirección RESTRICTIVA: `NOASSERTION` no significa «probablemente propietaria», significa «no lo he resuelto».**
+**Tratarlo como negativo hace DESCARTAR dependencias perfectamente usables, que es el error caro.**
+📌 **Los 1.817 B son anómalos para un MIT** (el MIT estándar de esta tabla mide 1.064–1.086 B): el fichero
+lleva texto añadido sobre el cuerpo MIT. **Se publica el tamaño y la huella para que el siguiente lo audite.**

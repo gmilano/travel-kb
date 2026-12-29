@@ -1,0 +1,174 @@
+{
+ "103-P4a": {
+  "denominador_103-M4": 314,
+  "slugs_examinados_hasta_completar": 54,
+  "muestra_n": 20,
+  "declaran_licencia_en_manifiesto": 4,
+  "proporcion": 0.2,
+  "bar_sellado": ">= 0,20",
+  "veredicto": "ACIERTO"
+ },
+ "muestra": [
+  {
+   "slug": "0chu0/Triply-travel-planner",
+   "vivo": true,
+   "manifiesto": "master/pyproject.toml",
+   "ecosistema": "python",
+   "licencia_en_manifiesto": null,
+   "declara": false
+  },
+  {
+   "slug": "abdelrhmanhesham1/gate-buddy-backend",
+   "vivo": true,
+   "manifiesto": "main/package.json",
+   "ecosistema": "node",
+   "licencia_en_manifiesto": null,
+   "declara": false
+  },
+  {
+   "slug": "AdamLaurie/RFIDIOt",
+   "vivo": true,
+   "manifiesto": "master/pyproject.toml",
+   "ecosistema": "python",
+   "licencia_en_manifiesto": "GNU General Public License (GPL)",
+   "declara": true
+  },
+  {
+   "slug": "AlchemyGeek/NavLog2FMS",
+   "vivo": true,
+   "manifiesto": "main/pyproject.toml",
+   "ecosistema": "python",
+   "licencia_en_manifiesto": null,
+   "declara": false
+  },
+  {
+   "slug": "aleccaputo/ski-lift",
+   "vivo": true,
+   "manifiesto": "master/package.json",
+   "ecosistema": "node",
+   "licencia_en_manifiesto": null,
+   "declara": false
+  },
+  {
+   "slug": "ali384744/unaccompanied_minors_backend",
+   "vivo": true,
+   "manifiesto": "main/package.json",
+   "ecosistema": "node",
+   "licencia_en_manifiesto": "ISC",
+   "declara": true
+  },
+  {
+   "slug": "alibaba-flyai/flyai",
+   "vivo": true,
+   "manifiesto": "main/package.json",
+   "ecosistema": "node",
+   "licencia_en_manifiesto": null,
+   "declara": false
+  },
+  {
+   "slug": "amith-vp/indian-railway-mcp",
+   "vivo": true,
+   "manifiesto": "main/package.json",
+   "ecosistema": "node",
+   "licencia_en_manifiesto": "MIT",
+   "declara": true
+  },
+  {
+   "slug": "andersonor124/AnimalRelocation",
+   "vivo": true,
+   "manifiesto": "main/package.json",
+   "ecosistema": "node",
+   "licencia_en_manifiesto": null,
+   "declara": false
+  },
+  {
+   "slug": "AndreasGassmann/vat-refund-calculator",
+   "vivo": true,
+   "manifiesto": "main/package.json",
+   "ecosistema": "node",
+   "licencia_en_manifiesto": null,
+   "declara": false
+  },
+  {
+   "slug": "anhthuanhp/huyens-hotels-stays",
+   "vivo": true,
+   "manifiesto": "main/package.json",
+   "ecosistema": "node",
+   "licencia_en_manifiesto": null,
+   "declara": false
+  },
+  {
+   "slug": "anirudhatalmale6-alt/air-cargo-lms",
+   "vivo": true,
+   "manifiesto": "main/package.json",
+   "ecosistema": "node",
+   "licencia_en_manifiesto": null,
+   "declara": false
+  },
+  {
+   "slug": "AnslationDev/altftool",
+   "vivo": true,
+   "manifiesto": "main/package.json",
+   "ecosistema": "node",
+   "licencia_en_manifiesto": null,
+   "declara": false
+  },
+  {
+   "slug": "AntonyM71/ski-altitude-explorer",
+   "vivo": true,
+   "manifiesto": "main/pyproject.toml",
+   "ecosistema": "python",
+   "licencia_en_manifiesto": null,
+   "declara": false
+  },
+  {
+   "slug": "anw5101/DVC_Point_Tracker",
+   "vivo": true,
+   "manifiesto": "main/package.json",
+   "ecosistema": "node",
+   "licencia_en_manifiesto": null,
+   "declara": false
+  },
+  {
+   "slug": "audreeedale/Fire-Equipment-Inspection",
+   "vivo": true,
+   "manifiesto": "main/Gemfile",
+   "ecosistema": "ruby",
+   "licencia_en_manifiesto": null,
+   "declara": false
+  },
+  {
+   "slug": "auroradsm-dev/mypettravel",
+   "vivo": true,
+   "manifiesto": "main/package.json",
+   "ecosistema": "node",
+   "licencia_en_manifiesto": null,
+   "declara": false
+  },
+  {
+   "slug": "Badfishdivers/dchq-core",
+   "vivo": true,
+   "manifiesto": "master/Gemfile",
+   "ecosistema": "ruby",
+   "licencia_en_manifiesto": null,
+   "declara": false
+  },
+  {
+   "slug": "bitgeese/niejedzie",
+   "vivo": true,
+   "manifiesto": "main/package.json",
+   "ecosistema": "node",
+   "licencia_en_manifiesto": null,
+   "declara": false
+  },
+  {
+   "slug": "borisBoris17/dvc-calc-api",
+   "vivo": true,
+   "manifiesto": "main/package.json",
+   "ecosistema": "node",
+   "licencia_en_manifiesto": "ISC",
+   "declara": true
+  }
+ ],
+ "sin_manifiesto_n": 34
+}

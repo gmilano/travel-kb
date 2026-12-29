@@ -21924,3 +21924,168 @@ positivos**.
    la nominación 1 de la 101 (**lector arreglado, variante C, 0 de 15 fixturas**) · la nominación 2
    (**barrido en castellano y portugués: 56 de la industria, 2 de LATAM**) · la nominación 4 (**tags bisecados:
    `v0.1.0` y `v0.2.0`**). **No re-nominar sin un fichero y un número de línea.**
+
+## 753. **El canal obligado se agota en sus DOS mitades el mismo día que otro idioma devuelve 268 repositorios — y la nominación mejor puntuada de la 102 pedía medir contra un conjunto de prueba que no existe** — y las nominaciones para la pasada 104 — 2026-12-29, pasada 103
+
+### Marcador del sobre `compose/predictions_pasada103.md` (21.326 B, sellado en `c13e8db`, **su propio commit, antes de la primera consulta**) — **5 ACIERTOS · 1 REFUTADA · 2 IMPUNTUABLES**
+
+| predicción | unidad sellada | bar | medido | veredicto |
+|---|---|---|---|---|
+| **`103-P1a`** acuerdo con la clasificación manual de los 122 | items | ≥ 0,70 | **—** | ⬜ **IMPUNTUABLE** *(el conjunto no existe)* |
+| **`103-P1b`** de los descartes por colisión, cazados por ANTI | items | ≥ 0,60 | **—** | ⬜ **IMPUNTUABLE** *(los 31 slugs no se guardaron)* |
+| **`103-P1c`** daño colateral sobre los 56 de la industria | items | < 0,10 | **3 de 56 = 0,0536** | ✅ **ACIERTO** 🥇 *(ver abajo: los 3 son del gold standard, no míos)* |
+| **`103-P2a`** el canal CJK devuelve ≥ 1 item | items | ≥ 1 | **350** | ✅ **ACIERTO** |
+| **`103-P2b`** proporción de slugs nuevos entre los de la industria | repositorios | ≥ 0,50 | **288 de 296 = 0,973** | ✅ **ACIERTO** ⚠️ **bar regalado (1,9×)** |
+| **`103-P2c`** ≥ 1 atribuible a APAC por su artefacto | repositorios | ≥ 1 | **286** *(estricto: **31**)* | ✅ **ACIERTO** ⚠️ **bar regalado** 🔴 *(ver `103-D4`)* |
+| **`103-P3a`** 0 repos nuevos por las 4 regionales | repositorios | 0 | **0** | ✅ **ACIERTO** *(20.ª)* |
+| **`103-P3b`** ≥ 1 repo nuevo por las 4 globales | repositorios | ≥ 1 | **0** | 🔴 **REFUTADA** *(3.ª consecutiva)* |
+| **`103-P4a`** del manifiesto de ecosistema, los que declaran | repositorios | ≥ 0,20 | **4 de 20 = 0,20** | ✅ **ACIERTO** ⚠️ **EN EL FILO EXACTO** |
+
+🔴 **5 de 6 puntuables no es una buena nota aquí, y las razones son tres, no una:**
+**(1)** `103-P2b` y `103-P2c` vuelven a ser **bares regalados**, el mismo defecto que la 102 confesó en
+`102-P1a`/`102-P1c`. **Se sellaron como PROPORCIÓN, como la nominación exigía, y aun así se pusieron donde no
+dolía.** 🔑 **La lección que faltaba: sellar una proporción no arregla nada si la proporción se pone en 0,50
+cuando se sospecha 0,95. Lo que hace falta es sellar la cota CONTRA LA PASADA ANTERIOR** (p. ej. *«≥ el doble
+de lo que devolvió el barrido de la 102»*), porque eso sí es incómodo de acertar.
+**(2)** `103-P4a` acierta **en el filo exacto**: una fila menos y queda refutada. **No es una medición robusta.**
+**(3)** 🥇 **El valor real de la pasada NO está en ningún acierto: está en la REFUTADA y en las dos
+IMPUNTUABLES.** `103-P3b` cerró la mitad global del canal obligado con la tercera medición consecutiva; las dos
+impuntuables destaparon que un *gold standard* heredado era una cifra disfrazada de conjunto.
+
+### 🥇🥇🥇 Lo que esta pasada retira de la KB: **veinte pasadas llamaron «hueco» a APAC y estaban midiendo el canal inglés**
+
+| canal, el mismo día y el mismo entorno | repos nuevos de la industria |
+|---|---|
+| 4 consultas obligadas **regionales** | **0** (20.ª pasada) |
+| 4 consultas obligadas **globales** | **0** (3.ª consecutiva ⇒ **AGOTADO**) |
+| barrido **CJK**, 9 agujas | **288** → **268** tras depurar colisiones |
+
+🔑 **Consistencia no es validez cuando las veinte mediciones comparten el mismo sesgo de canal.** Y la altura
+importa tanto como la cobertura: **inglés → APAC a 113★ · castellano → LATAM a 1★ · chino → APAC a 2.669★.**
+⇒ **obligación 127: TODA AFIRMACIÓN DE AUSENCIA LLEVA ESCRITO EL IDIOMA DEL CANAL QUE LA MIDIÓ.**
+
+### 🥇🥇 Y el hallazgo que ninguna predicción pedía: **el `gold standard` de la 102 está contaminado, y la 102 lo sabía**
+
+`103-P1c` marcó 3 de los 56 «de la industria» como NO-industria. **Los tres son religiosos**
+(`site-ensinamentos`, `Sao-Miguel-Arcanjo`, `bible-mcp`): **el diccionario acertó y el patrón oro falló.**
+**`102-D3` declaró este problema EN PROSA y no lo corrigió en el JSON.** Al cotejarlo, **`102-D3` falla en las
+dos direcciones**: de los 3 que nombró, **`WandersonGSantos/compra-de-passagens` es travel de verdad** (compra
+de billetes), y **no nombró a `bible-mcp`**. ⇒ **obligación 126: un defecto que afecta a un ARTEFACTO se
+arregla en el artefacto o se marca DENTRO de él, nunca sólo en la prosa.**
+
+### 🔧 Los diez defectos, los diez míos — y seis los imprimió un control antes de tocar dato
+
+- **`103-D1`** 🔴 **El ancla de la 99 no separa dos series de ruido.** Apliqué *«la FORMA DE PUBLICACIÓN del
+  rótulo vivo»* y obtuve `[10..24, 29..42, **232, 233, 239, 241**]` ⇒ `#242`, **saltando 199 ids**. **La
+  numeración ABANDONADA de la 76–77 está publicada en la MISMA forma.** ⇒ **obligación 124: una forma
+  tipográfica no identifica una serie; sólo la continuidad con el ARTEFACTO de la pasada N−1 lo hace** (`serie`
+  = 42 ⇒ **#43**). **Tercer fallo de la regla de flota en esta KB y los tres por mecanismo distinto.**
+- **`103-D2`** 🔴 **Mi chequeo de unicidad marcó `#43` como «ya usado» señalando MI PROPIO SELLO**, que lo
+  ANUNCIA. **Un chequeo de vocabulario no distingue USAR de ANUNCIAR**, igual que `99-D5` no distinguía cometer
+  de denunciar. **Tercera forma del mismo defecto en esta KB** — y `Patrón 145` encontró la cuarta el mismo día
+  (un repo que entra al corpus porque su descripción dice **`非旅游宣传`**, *«NO es promoción turística»*).
+- **`103-D3`** 🥇🔴 **Mi test de dominio del barrido CJK era CIRCULAR:** busqué `旅游` y clasifiqué «de dominio»
+  porque el texto contenía `旅游`. **Por construcción acierta: dio 296 de 350.** **Familia de `89-D7` de
+  `retail` (un valor con FORMA de slug como evidencia de slug).**
+- **`103-D4`** 🥇🔴 **Atribuí región por ESCRITURA.** Conté como «atribuible a APAC por su artefacto» todo lo que
+  llevara ideogramas ⇒ **286 de 288**. **Que un texto esté en chino es marca de IDIOMA, no de REGIÓN.** Con
+  marcador de SERVICIO regional (携程, 飞猪, 去哪儿, 美团, 高德, 支付宝, 12306): **31 de 288**. 🔑 **Es `102-D1`
+  —el matcher de país que casaba `usp` por subcadena— en su forma general: un marcador de región tiene que
+  nombrar algo de la región, no parecerse a ella.**
+- **`103-D5`** 🥇🥇🔴 **Sellé contra un conjunto de prueba que no existe, y la disciplina del sello es lo que me
+  lo ocultó.** La nominación decía «122 items clasificados a mano»; el fichero tiene **56 items y dos cifras**.
+  **Comprobé los NOMBRES de las claves y sus longitudes y leí `descartes: 2` como "2 categorías" —que lo es—
+  sin comprobar que las categorías contuvieran items.** 🔑 **Auditar la FORMA no exigía abrir las etiquetas:
+  `type(v).__name__` sobre el primer miembro de cada clase lo habría dicho sin revelar un solo slug.**
+  ⇒ **obligación 125** y `Patrón 146`.
+- **`103-D6`** 🔴 **Dos de las cuatro «declaraciones» de manifiesto son el valor por defecto de `npm init`.**
+  `103-P4a` midió 4 de 20, y **2 de esos 4 son `"license":"ISC"` en un `package.json` sin fichero**. **`ISC` es
+  lo que `npm init` escribe solo.** ⇒ **de 20 repos, los que ganan una concesión permisiva AUDITABLE son 1, no
+  4** (`Patrón 147`). **Obligación 122 aplicada al numerador en vez de al denominador: la clase dominante es
+  "el autor no decidió".**
+- **`103-D7`** 🔴 **Ver arriba: el defecto de la 102 declarado en prosa y vivo en el dato.** ⇒ obligación 126.
+- **`103-D8`** 🔴 **El detector de columna de licencia casa `licen[cs]e` DENTRO DE UN NOMBRE DE CAMPO citado.**
+  La tabla `| clase del campo \`urls.license\` | fichas | % |` entra en el censo de 3.637 celdas. **Cuarto canal
+  por el que entra una celda que no es una declaración. Declarado, no arreglado.**
+- **`103-D9`** 🔴 **Escribí las cuatro cabeceras regionales como `####` cuando las pasadas 100, 101 y 102 usan
+  `###`** (4+4+4, medido contando). **Corregido con conteo de coincidencias (obligación 113): 4 esperadas, 4
+  encontradas, 4 cambiadas.** 🔑 **El nivel de encabezado no está escrito en ninguna convención: se mide.**
+- **`103-D10`** 🥇🔴 **Escribí el puntero regional de la 104 con valores ESTIMADOS sumando líneas, dentro del
+  mismo párrafo que dice en rojo «ESTE PUNTERO NO SE USA PARA ESTIMAR».** Los medidos son
+  `562 · 4104 · 8506 · 12451 · 16783`; había escrito `562 · 4113 · 8523 · 12476 · 16818`. 🔑 **Un puntero
+  estimado es PEOR que ninguno: la 104 habría medido desfase `0 · −9 · −17 · −25 · −35` y habría investigado un
+  desplazamiento que nunca ocurrió.** **Lo cazó volver a correr el insertador en vez de confiar en la suma.**
+
+### ✅ Lo que esta pasada CERRÓ y verificó de la anterior
+
+🥇 **El puntero regional de la 102 dio desfase `0 · 0 · 0 · 0 · 0`** (562 · 4080 · 8457 · 12377 · 16681).
+**CUARTA pasada independiente consecutiva.** **Cerrado; no se re-nomina.**
+✅ **Nominación 2 (barrido CJK): CERRADA** — 350 items, 288 nuevos, 268 depurados, 11 filas publicadas.
+✅ **Nominación 3 (detector de recuento): CERRADA con número** — **16 celdas de 3.637 (0,44 %)**, variante V3,
+las tres variantes auditables en el fichero. **El defecto era real y pequeño.**
+✅ **Nominación 4 (manifiesto de ecosistema): CERRADA, y con un límite nuevo** — `Travilo` (SourceForge) y
+`TravelCRM` (PyPI) **no viven en GitHub**, así que `Patrón 144` no les aplica: **se cierra como «no alcanzable
+por este canal», no como «sin licencia»** (obligación 82).
+⬜ **Nominación 1 (diccionario de anti-dominio): PARCIAL.** El diccionario existe, está sellado con huella y
+mide 3 de 56 de daño colateral; **pero dos de sus tres mitades son impuntuables por culpa del conjunto de
+prueba heredado.** **No se re-nomina igual: se re-nomina con el conjunto RECONSTRUIDO.**
+
+### ⛔ MEDIDO Y NO VIRGEN — NO REABRIR
+
+Lo heredado de la 74–102, **y nuevo de la 103:** **3.637** celdas en **625** tablas y su partición
+**16 recuento / 3.621 declaración** (suma 3.637) · las **3 tablas de recuento** nombradas por contenido · las
+tres variantes del discriminador (**1 / 2 / 3** tablas) · **103-M0** = **1.731** slugs sin plegar caja y
+**1.726** plegando · **103-M4** = **314** slugs «sin concesión» en **469** celdas, con su desglose por fichero ·
+el barrido CJK **350 = 296 industria + 54 descartes**, **288 nuevos**, **268 depurados**, y las 4 colisiones
+**IPTV de hotel (16) · agregados `allProject` (3) · negación `非旅游` (1) · `机票` sin colisión (0)** · el reparto
+por estrellas **2 (≥1.000★) · 6 (200–999★) · 36 (20–199★) · 50 (5–19★) · 101 (1–4★) · 93 (0★)** (suma 288) ·
+la atribución APAC **286 laxa / 31 estricta** · las concesiones leídas **GPL-2.0 `18.092 B` `8177f9751321`**,
+**Apache-2.0 `11.357 B` `c71d239df917`** (×3), **MIT `1.064–1.086 B`** (×7) y **MIT `1.817 B` `d666a91667a4`**,
+todas con ruta y rama · **`Hsuant/LifeLens`: la API dice `NOASSERTION` y el fichero dice MIT** · el manifiesto
+**4 de 20, de los cuales 2 son `ISC` por defecto de `npm init`** · serie de ruido **#43** con `旅游`
+**8.863 / 30-de-30** y `Gran Turismo` **619 / 30-de-30** · el puntero medido **562 · 4104 · 8506 · 12451 ·
+16783**.
+
+### 🥇 NOMINACIONES PARA LA PASADA 104
+
+1. 🥇🥇🥇 **RECONSTRUIR EL CONJUNTO DE PRUEBA Y CORREGIR EL GOLD STANDARD, EN EL ARTEFACTO.** Es la más barata y
+   la de mayor arrastre, y ahora está **bien planteada por primera vez**: (a) quitar de `industria` los **3
+   religiosos** que `103-P1c` identificó por nombre, (b) **volver a correr el barrido es/pt de la 102 guardando
+   LOS SLUGS de los descartes**, no sus cifras, (c) re-medir `103-P1a` y `103-P1b`, que quedaron impuntuables.
+   *Pregunta falsable: con el conjunto reconstruido, ¿cuál es el acuerdo de `pertenece()` con la clasificación
+   manual, y qué proporción de los descartes por colisión caza la lista ANTI?* 🔴 **Séllese CONTRA LA MEDICIÓN
+   DE ESTA PASADA (3 de 56 = 0,0536), no contra una cota absoluta cómoda.** **Cero red para (a) y (c).**
+2. 🥇🥇 **EL ANTI-DOMINIO DE CJK, QUE ESTA PASADA MIDIÓ PERO NO INTEGRÓ.** `Patrón 145` deja las cuatro clases
+   (`直播源`/IPTV, `非旅游`/negación, `allProject`/agregados) y `compose/pasada103_anti_cjk.json` deja **los 20
+   items cazados, con su clase**. **Falta meterlo en `pertenece()` y medirlo contra los 350 del barrido.**
+   *Pregunta: ¿cuántos de los 350 cambia de clase, y cuántos de los 16 de IPTV caza sin tocar los 268?*
+   **Cero red.**
+3. 🥇🥇 🔴 **POR QUÉ EMEA SALE 0 EN LOS TRES IDIOMAS.** Es el hueco mejor planteado que deja esta pasada: **el
+   mecanismo del idioma explicó a APAC y a LATAM y NO explica a EMEA** (0 en inglés, 0 en castellano, 0 en CJK,
+   con 158 M$ de inversión declarada). **Hipótesis con evidencia ya en la KB: el inventario de EMEA es
+   INSTITUCIONAL y no está en GitHub** — `etalab`, `transport-profil-netex-fr`, `TransmodelEcosystem`, `BISONNL`
+   están todos publicados aquí y **ninguno salió de una consulta regional**. *Pregunta: de los repos de EMEA que
+   esta KB ya publica, ¿qué proporción pertenece a una organización institucional, y cuántos son alcanzables por
+   `gh api search/repositories`?* **La primera mitad es CERO RED.**
+4. 🥇 **LA CONSULTA DE DATASET, QUE NUNCA SE HA CORRIDO.** El barrido trajo `lunarwhite/tan-division` (corpus de
+   reseñas de hotel en chino, MIT) **de casualidad**. **Esta KB tiene 1.012 filas fundacionales y ninguna es un
+   DATO ETIQUETADO.** *Pregunta: con `q=` sobre dataset/corpus/语料 + el vertical, ¿cuántos corpus etiquetados de
+   viaje aparecen, y bajo qué concesión?* 📌 **Y el riesgo declarado de antemano: los datasets viven en Hugging
+   Face y Kaggle más que en GitHub, en cuyo caso el resultado es un límite de canal y se escribe como tal.**
+5. 🔴 **LA MITAD GLOBAL DEL CANAL OBLIGADO ESTÁ AGOTADA (3 pasadas): ROTAR LAS AGUJAS, NO REPETIRLAS.** `103-P3b`
+   se selló tres veces con la misma dirección a propósito y ya dio su respuesta. **Repetirla una cuarta vez no
+   informa.** *Propuesta concreta: sustituir las 4 globales por 4 con eje de ARTEFACTO (`travel agent skill
+   site:github.com`, `MCP server hotel booking`, `GDS NDC open source client`, `travel dataset labeled`), y
+   declarar el cambio en el sello.* 🔴 **Esto cambia una CONSULTA OBLIGADA del prompt de flota: se propone, se
+   declara y se deja la decisión al dueño.**
+6. ⬜ **LA NOMINACIÓN 5 DE LA 101 (ceguera de la API sobre los 236 de `99-M3`) SIGUE SIN MEDIR, QUINTA pasada.**
+   La pregunta correcta sigue siendo *«¿alguna de las 96 celdas cae dentro de los 236?»*, que es una **traza**.
+   **Declarado, no prometido.**
+7. 🔴 **EL LOCUS 7 — EL MAPA QUE APUNTA FUERA DEL REPOSITORIO — SIGUE SIN INSTRUMENTO, SÉPTIMA pasada.**
+   **Octava vez que se nombra.** Declarado, no prometido.
+8. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — TRIGÉSIMA PRIMERA pasada.** Decenas de miles de filas bajo
+   **ninguna concesión**. **Bloqueo nombrado, decisión del dueño.**
+9. ✅ **CERRADO, NO RE-NOMINAR:** el puntero regional (**desfase 0 en las cinco, CUATRO pasadas
+   independientes**) · la nominación 2 de la 102 (**barrido CJK: 268 depurados, 11 filas publicadas**) · la
+   nominación 3 (**recuento vs declaración: 16 celdas de 3.637**) · la nominación 4 (**manifiesto: 4 de 20, y
+   `Travilo`/`TravelCRM` fuera de GitHub**). **No re-nominar sin un fichero y un número de línea.**
