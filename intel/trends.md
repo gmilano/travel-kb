@@ -22508,6 +22508,25 @@ canónico **18.657 B `9ba9550ad484`** frente al **CC-BY-NC de 1.607 B `e21da6739
 0,1875** · serie de ruido **#45** con `PolyForm Noncommercial` **848**, `GBFS` **1.318 / 8-de-30-ya-en-la-KB** y
 `Commons Clause` **62** · el puntero medido **562 · 4145 · 8608 · 12597 · 16995**.
 
+### 🔧 Addendum `105-D8` — el defecto GEMELO, el mismo día, sobre la norma GBFS
+
+Al releer [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) (**933★**) **los dos lectores devolvieron
+`SIN FAMILIA RECONOCIDA`** sobre 19.467 B. Un fichero **CC 3.0** abre `Creative Commons Legal Code` y pone el
+nombre de la licencia **en otra línea**, de modo que `Creative Commons Attribution` **no casa**.
+🔑 **En `105-P3a` las palabras SOBRABAN (prefijo); aquí están SEPARADAS. El mismo regex, los dos fallos
+opuestos, el mismo día** — y el segundo sobre **la norma que esta KB cita en los ocho ficheros de contenido**.
+⇒ Arreglado con la variante **NO COMERCIAL por delante**: **CC-BY-3.0 y CC-BY-NC-3.0 ahora se resuelven y los
+cuatro controles negativos quedan intactos.** **`MobilityData/gbfs` = `CC-BY (3.0)` · 19.467 B · `e6bc9e9c4747`
+· `master/LICENSE`** — **licencia de CONTENIDO**: citable e implementable con atribución, **no base de código a
+forkear.**
+🔴 **Y el candidato fundacional que no entra:** `transitland/distributed-mobility-feed-registry` (21★), el único
+genuino del barrido, **sin concesión legible en 36 sondas.**
+📌 **Colisión de acrónimo, por ser `GBFS` aguja recurrente de esta KB:** ninguno de los rechazados con ≥ 50★ es
+de transporte — **`GBF` = *Granblue Fantasy*** (81★, 73★, 68★) y **`GBFS` = *Greedy Best-First Search***
+(`zhaohaojie1998/Path-Planning`, **472★**). 🔑 **Aquí el filtro ACERTÓ y por el mecanismo correcto: bastó exigir
+palabra de dominio, sin que `ANTI` interviniera. Y el segundo acrónimo es el traicionero, porque *es*
+vocabulario de ruteo: el vecindario semántico exacto de este vertical.**
+
 ### 🥇 NOMINACIONES PARA LA PASADA 106
 
 1. 🥇🥇🥇 **RE-BARRER LAS FAMILIAS NO COMERCIALES SOBRE TODO EL CORPUS CON EL LECTOR EXTENDIDO, EMPEZANDO POR

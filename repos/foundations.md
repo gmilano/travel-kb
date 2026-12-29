@@ -7651,3 +7651,52 @@ del corpus, y la diferencia va en dirección SEGURA.** Las dos, nombradas:
 arreglarse** — ver `intel/trends.md` de esta fecha, `105-D2` (el **espacio** como separador de millares, que
 el corpus usa **120 veces** junto al punto **2.915**) y `105-D3` (ligar bytes y huella **por posición**, que no
 es una ligadura). **La primera medición decía `REFUTADA 0,0626` y era mía, no de la KB.**
+
+### 🔧 Addendum de la misma pasada 105 — **`105-D8`: la norma GBFS salía `SIN FAMILIA RECONOCIDA` en los DOS lectores**
+
+La sonda de ruido #45 usó `GBFS` como aguja institucional. Al releer la concesión de
+[`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) —**933★, la especificación de micromovilidad
+compartida que esta KB cita en los ocho ficheros de contenido**— **los dos lectores devolvieron
+`SIN FAMILIA RECONOCIDA`** sobre un fichero de **19.467 B** (`e6bc9e9c4747`, `master/LICENSE`).
+
+**El mecanismo, y es el GEMELO del que abrió esta pasada:** un fichero **Creative Commons 3.0** abre con
+
+```
+Creative Commons Legal Code
+
+Attribution 3.0 Unported
+```
+
+🔑 **El nombre de la licencia está en OTRA LÍNEA.** En `105-P3a` las palabras **sobraban** (`CC-BY` casaba como
+**prefijo** de `CC-BY-NC`); aquí las palabras están **SEPARADAS**, y `Creative Commons Attribution` no casa.
+**Mismo regex, los dos fallos opuestos, el mismo día.**
+⇒ Arreglado en el artefacto (obligación 126) con **la variante NO COMERCIAL por delante**, que es lo que el
+propio hallazgo de esta pasada exige:
+
+| fixture | lector heredado | lector extendido + `105-D8` |
+|---|---|---|
+| **CC-BY-3.0** (la forma real de GBFS) | `None` | ✅ **`CC-BY (3.0)`** |
+| **CC-BY-NC-3.0** | `None` | ✅ **`CC-BY-NC (3.0)`** |
+| control CC-BY-4.0 | `CC-BY` | ✅ `CC-BY` *(sin cambio)* |
+| control CC-BY-NC-4.0 | 🔴 `CC-BY` | ✅ `CC-BY-NC` |
+| control MIT · control Apache-2.0 | `MIT` · `Apache-2.0` | ✅ *(sin cambio)* |
+
+**`MobilityData/gbfs` queda leído: `CC-BY (3.0)` · 19.467 B · `e6bc9e9c4747` · `master/LICENSE`.**
+📌 **Y la consecuencia de encuadre: la norma es CC-BY, licencia de CONTENIDO, no de código** — se puede citar e
+implementar con atribución, **pero no es una base de código a forkear**, que es distinto de lo que una etiqueta
+«Apache/MIT» habría sugerido.
+
+🔴 **Candidato fundacional que NO entra, declarado:**
+[`transitland/distributed-mobility-feed-registry`](https://github.com/transitland/distributed-mobility-feed-registry)
+(21★) —esquema JSON para catalogar *feeds* de movilidad, y el único candidato fundacional genuino de todo el
+barrido— **no tiene concesión legible en 36 sondas** (18 grafías × 2 ramas; `api=None`). **Sin permiso no se
+embarca** (obligación 82: no existe **o es privado**).
+
+🥇 **Y una colisión de acrónimo que conviene dejar escrita, porque `GBFS` es aguja recurrente de esta KB:** de
+los rechazados por `pertenece()` con ≥ 50★, **ninguno es de transporte**. `GBFS` colisiona con **`GBF` =
+*Granblue Fantasy*** (`Sagisawa/GBF-Accelerator` 81★, `awayz/gbf-counter` 73★, `Masuzu/ZooeyBot` 68★) y con
+**`GBFS` = *Greedy Best-First Search*** (`zhaohaojie1998/Path-Planning`, **472★**, algoritmos de planificación
+de ruta en chino). 🔑 **Aquí el filtro ACERTÓ, y por el mecanismo correcto: exigir palabra de dominio bastó, sin
+que `ANTI` tuviera que intervenir.** **Dos acrónimos distintos, uno de videojuego y otro de pathfinding, y el
+segundo es especialmente traicionero porque *es* vocabulario de ruteo — el vecindario semántico de este
+vertical.**

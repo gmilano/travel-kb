@@ -77,6 +77,14 @@ enseñan está mal calibrado, no bien resuelto.
   haber mantenido esa cifra habría marcado `105-P3b` ⚠️ VACÍO **y no habría buscado la fila que la refutó.**
 - **`105-D5`** — **`105-M2` afirmó que `valhalla` saldría marcado por la guardia y es falso** (ver `105-P2b`).
   Declaré un conocimiento previo **sin comprobar que el instrumento pudiera usarlo.** Familia de `104-D6`.
+- **`105-D8`** 🥇🔴 — **El defecto GEMELO del que abre esta pasada, y sobre la norma GBFS.**
+  `MobilityData/gbfs` (**933★**) devolvía `SIN FAMILIA RECONOCIDA` **en los dos lectores**: un fichero **CC 3.0**
+  abre `Creative Commons Legal Code` y pone el nombre de la licencia **en otra línea**, así que
+  `Creative Commons Attribution` **no casa**. 🔑 **En `105-P3a` las palabras SOBRABAN (prefijo); aquí están
+  SEPARADAS. El mismo regex, los dos fallos opuestos, el mismo día.** Arreglado con la variante NC por delante;
+  **CC-BY-3.0 y CC-BY-NC-3.0 resueltos, cuatro controles negativos intactos.**
+  🔴 **Y lo que dice de mi propio arreglo: escribí el lector extendido como si el hueco fuesen las familias que
+  FALTABAN, y resultó que también falla la familia que YA ESTABA. Añadir entradas no audita las existentes.**
 - **`105-D6`** — La KB publica el `LICENSE.md` de `valhalla` como **45 B**; medido hoy es **44 B**. Un byte, sin
   consecuencia de licencia (sigue siendo un puntero a `COPYING`), **pero es una cifra publicada que los bytes no
   confirman** y se deja escrito.

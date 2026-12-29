@@ -8,18 +8,7 @@
   "intel/trends.md:4250 cabecera huerfana: | Licencia | **ninguna** | **MIT** |"
  ],
  "slugs_nuevos": [
-  "1012ayush/hospitality-cms",
-  "EBOLABOY/flight-scout-mcp",
-  "ForrestNight17/omnihost-pms",
-  "Lahdhirim/GENAI-travel-agent-gradio",
-  "MissiaL/travel-search-ru-mcp",
-  "alivnavc/Gen-AI-Travel-Agent",
-  "apljacob/travel-agent",
-  "arjunprabhulal/adk-python-mcp-client",
-  "bis-med-it/pysdmx",
-  "cotletdev/omio-api-mcp-server",
-  "n0c0nt3xt/open-hotel",
-  "rigelito/Channel-manager",
-  "salaamalykum/Chinese-Muslim-Travel"
+  "MobilityData/gbfs",
+  "transitland/distributed-mobility-feed-registry"
  ]
 }

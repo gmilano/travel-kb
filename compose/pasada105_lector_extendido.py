@@ -30,8 +30,16 @@ NO_COMERCIALES = [
  ("Commons Clause",         r'Commons Clause'),
  ("PROPIETARIA (es)",       r'\bPROPIETARI[OA]\b|TODOS LOS DERECHOS RESERVADOS|Licencia P[uú]blica General'),
  ("PROPIETARIA (pt)",       r'TODOS OS DIREITOS RESERVADOS|Licen[çc]a P[uú]blica Geral'),
+ # 🔴 `105-D8`, cazado sobre `MobilityData/gbfs` (933*), LA NORMA GBFS: un fichero CC 3.0
+ #    abre `Creative Commons Legal Code` y pone el NOMBRE de la licencia en OTRA LINEA, de
+ #    modo que `Creative Commons Attribution` NO CASA y el fichero sale `SIN FAMILIA
+ #    RECONOCIDA`. Es el defecto GEMELO del de `105-P3a`: alli las palabras sobraban
+ #    (prefijo), aqui estan SEPARADAS. La variante NC va primero, por la misma razon.
+ ("CC-BY-NC (3.0)", r'Creative Commons Legal Code[\s\S]{0,120}?Attribution-?\s*NonCommercial'),
 ]
-FAMILIAS_EXT = NO_COMERCIALES + FAMILIAS          # 🔴 las NC PRIMERO: el orden ES el arreglo
+# despues de TODAS las no comerciales y antes de las permisivas heredadas:
+CC30 = [("CC-BY (3.0)", r'Creative Commons Legal Code[\s\S]{0,120}?Attribution')]
+FAMILIAS_EXT = NO_COMERCIALES + CC30 + FAMILIAS   # 🔴 las NC PRIMERO: el orden ES el arreglo
 PERMISIVAS = {"MIT","Apache-2.0","BSD-3-Clause","BSD-2-Clause","ISC","Unlicense",
               "MIT (zh)","Apache-2.0 (zh)"}
 GUARDIA_B = 900
