@@ -1,0 +1,20 @@
+{
+ "probados": 13,
+ "iguales": 11,
+ "cambios": [
+  {
+   "slug": "CUTR-at-USF/gtfs-realtime-validator",
+   "la95": "PROPIETARIA",
+   "la96": "Apache-2.0",
+   "ruta": "master:LICENSE",
+   "bytes": 620
+  },
+  {
+   "slug": "mater1996/travel-planning",
+   "la95": null,
+   "la96": "PolyForm-Noncommercial-1.0.0",
+   "ruta": "main:LICENSE",
+   "bytes": 4626
+  }
+ ]
+}

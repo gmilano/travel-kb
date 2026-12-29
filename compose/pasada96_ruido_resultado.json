@@ -1,0 +1,17 @@
+{
+ "id": 36,
+ "campo": 23,
+ "local_max": 35,
+ "candidatos": [
+  "tilltnet/mobilityfeed"
+ ],
+ "detalle": {
+  "tilltnet/mobilityfeed": {
+   "stars": 0,
+   "desc": "Wrapper for the Mobility Database Catalog API",
+   "api_license": null,
+   "pushed_at": "2025-06-25T01:15:41Z",
+   "rama": "main"
+  }
+ }
+}

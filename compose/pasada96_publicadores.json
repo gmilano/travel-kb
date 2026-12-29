@@ -1,0 +1,670 @@
+{
+ "con_columna": [
+  [
+   "North America",
+   "621",
+   "US",
+   "Trillium Solutions, Inc.",
+   "",
+   true
+  ],
+  [
+   "North America",
+   "2292",
+   "US",
+   "Trillium Solutions, Inc.",
+   "",
+   true
+  ],
+  [
+   "North America",
+   "335",
+   "US",
+   "Trillium Solutions, Inc.",
+   "",
+   true
+  ],
+  [
+   "North America",
+   "158",
+   "US",
+   "Trillium Solutions, Inc.",
+   "",
+   true
+  ],
+  [
+   "North America",
+   "567",
+   "US",
+   "Trillium Solutions, Inc.",
+   "",
+   true
+  ],
+  [
+   "North America",
+   "79",
+   "US",
+   "Trillium Solutions, Inc.",
+   "",
+   true
+  ],
+  [
+   "North America",
+   "2320",
+   "US",
+   "Trillium Solutions, Inc.",
+   "",
+   true
+  ],
+  [
+   "North America",
+   "40",
+   "US",
+   "Trillium Solutions, Inc.",
+   "",
+   true
+  ],
+  [
+   "North America",
+   "565",
+   "US",
+   "Trillium Solutions, Inc.",
+   "",
+   true
+  ],
+  [
+   "North America",
+   "594",
+   "US",
+   "Trillium Solutions, Inc.",
+   "",
+   true
+  ],
+  [
+   "North America",
+   "23",
+   "US",
+   "Trillium Solutions, Inc.",
+   "",
+   true
+  ],
+  [
+   "North America",
+   "1195",
+   "US",
+   "Trillium Solutions, Inc.",
+   "",
+   true
+  ],
+  [
+   "North America",
+   "2050",
+   "US",
+   "Trillium Solutions, Inc.",
+   "",
+   true
+  ],
+  [
+   "North America",
+   "852",
+   "US",
+   "Trillium Solutions, Inc.",
+   "",
+   true
+  ],
+  [
+   "North America",
+   "530",
+   "US",
+   "Trillium Solutions, Inc.",
+   "",
+   true
+  ],
+  [
+   "North America",
+   "2310",
+   "US",
+   "Trillium Solutions, Inc.",
+   "",
+   true
+  ],
+  [
+   "APAC",
+   "1071",
+   "NZ",
+   "Trillium Solutions, Inc.",
+   "none",
+   true
+  ]
+ ],
+ "sin_columna": [
+  [
+   "North America",
+   "2857",
+   "US",
+   "City of Bisbee",
+   null,
+   false
+  ],
+  [
+   "North America",
+   "2464",
+   "CA",
+   "Consat Telematics AB",
+   null,
+   false
+  ],
+  [
+   "North America",
+   "267",
+   "US",
+   "Metro Transit",
+   null,
+   false
+  ],
+  [
+   "North America",
+   "745",
+   "CA",
+   "CITHSL",
+   null,
+   false
+  ],
+  [
+   "North America",
+   "2257",
+   "US",
+   "(sin publisher)",
+   null,
+   false
+  ],
+  [
+   "North America",
+   "141",
+   "US",
+   "Trillium Solutions, Inc.",
+   null,
+   false
+  ],
+  [
+   "North America",
+   "463",
+   "US",
+   "Trillium Solutions, Inc.",
+   null,
+   false
+  ],
+  [
+   "North America",
+   "1847",
+   "US",
+   "WMATA",
+   null,
+   false
+  ],
+  [
+   "North America",
+   "2709",
+   "US",
+   "Trinity Transit",
+   null,
+   false
+  ],
+  [
+   "North America",
+   "3035",
+   "US",
+   "PATCO",
+   null,
+   false
+  ],
+  [
+   "North America",
+   "2154",
+   "CA",
+   "OC Transpo",
+   null,
+   false
+  ],
+  [
+   "North America",
+   "1240",
+   "US",
+   "Atomic City Transit",
+   null,
+   false
+  ],
+  [
+   "North America",
+   "573",
+   "US",
+   "Madison Transit System",
+   null,
+   false
+  ],
+  [
+   "North America",
+   "2033",
+   "MX",
+   "(sin publisher)",
+   null,
+   false
+  ],
+  [
+   "North America",
+   "1973",
+   "US",
+   "HAPCAP",
+   null,
+   false
+  ],
+  [
+   "EMEA",
+   "2639",
+   "IE",
+   "National Transport Authority",
+   null,
+   false
+  ],
+  [
+   "EMEA",
+   "912",
+   "IT",
+   "Wemapp Infomobilità - Matera",
+   null,
+   false
+  ],
+  [
+   "EMEA",
+   "1127",
+   "FI",
+   "Kotka",
+   null,
+   false
+  ],
+  [
+   "EMEA",
+   "3125",
+   "PL",
+   "zbiorkom.live",
+   null,
+   false
+  ],
+  [
+   "EMEA",
+   "982",
+   "PL",
+   "ZTM Poznań",
+   null,
+   false
+  ],
+  [
+   "EMEA",
+   "1094",
+   "DE",
+   "AVV Aachen",
+   null,
+   false
+  ],
+  [
+   "EMEA",
+   "2399",
+   "PL",
+   "GTFS Proxies (ZTM Katowice)",
+   null,
+   false
+  ],
+  [
+   "EMEA",
+   "2090",
+   "PL",
+   "Mikołaj Kuranowski",
+   null,
+   false
+  ],
+  [
+   "EMEA",
+   "2077",
+   "CM",
+   "SYSTRA",
+   null,
+   false
+  ],
+  [
+   "EMEA",
+   "1919",
+   "CY",
+   "Ministry of Transport Communication and Works",
+   null,
+   false
+  ],
+  [
+   "EMEA",
+   "869",
+   "FI",
+   "Oulu",
+   null,
+   false
+  ],
+  [
+   "EMEA",
+   "3508",
+   "ES",
+   "La Regional Vallisoletana S.A",
+   null,
+   false
+  ],
+  [
+   "APAC",
+   "676",
+   "AU",
+   "Department of Transport and Main Roads - Translink Division",
+   null,
+   false
+  ],
+  [
+   "APAC",
+   "1835",
+   "IN",
+   "Jungle Bus",
+   null,
+   false
+  ],
+  [
+   "APAC",
+   "3137",
+   "IN",
+   "Aayush Rai",
+   null,
+   false
+  ],
+  [
+   "APAC",
+   "652",
+   "AU",
+   "Department of Transport and Main Roads - Translink Division",
+   null,
+   false
+  ],
+  [
+   "APAC",
+   "677",
+   "AU",
+   "Department of Transport and Main Roads - Translink Division",
+   null,
+   false
+  ],
+  [
+   "APAC",
+   "667",
+   "AU",
+   "Department of Transport and Main Roads - Translink Division",
+   null,
+   false
+  ],
+  [
+   "APAC",
+   "650",
+   "AU",
+   "Department of Transport and Main Roads - Translink Division",
+   null,
+   false
+  ],
+  [
+   "APAC",
+   "1313",
+   "NZ",
+   "Metro Canterbury",
+   null,
+   false
+  ],
+  [
+   "APAC",
+   "660",
+   "AU",
+   "Adelaide Metro",
+   null,
+   false
+  ],
+  [
+   "APAC",
+   "669",
+   "AU",
+   "Department of Transport and Main Roads - Translink Division",
+   null,
+   false
+  ],
+  [
+   "APAC",
+   "983",
+   "NZ",
+   "Otago Regional Council",
+   null,
+   false
+  ],
+  [
+   "APAC",
+   "675",
+   "AU",
+   "Department of Transport and Main Roads - Translink Division",
+   null,
+   false
+  ],
+  [
+   "APAC",
+   "2457",
+   "IN",
+   "Open Data Telangana",
+   null,
+   false
+  ],
+  [
+   "APAC",
+   "678",
+   "AU",
+   "Department of Transport and Main Roads - Translink Division",
+   null,
+   false
+  ],
+  [
+   "APAC",
+   "2938",
+   "SG",
+   "Mandai Wildlife Reserve",
+   null,
+   false
+  ],
+  [
+   "APAC",
+   "655",
+   "AU",
+   "Department of Transport and Main Roads - Translink Division",
+   null,
+   false
+  ],
+  [
+   "APAC",
+   "2867",
+   "IN",
+   "P. Radha Krishna",
+   null,
+   false
+  ],
+  [
+   "APAC",
+   "3142",
+   "IN",
+   "Aayush Rai",
+   null,
+   false
+  ],
+  [
+   "APAC",
+   "674",
+   "AU",
+   "Department of Transport and Main Roads - Translink Division",
+   null,
+   false
+  ],
+  [
+   "APAC",
+   "670",
+   "AU",
+   "Department of Transport and Main Roads - Translink Division",
+   null,
+   false
+  ],
+  [
+   "LATAM",
+   "2632",
+   "BR",
+   "SUMUT – Angra dos Reis",
+   null,
+   false
+  ],
+  [
+   "LATAM",
+   "1914",
+   "DO",
+   "AMS",
+   null,
+   false
+  ],
+  [
+   "LATAM",
+   "1022",
+   "NI",
+   "MapaNica.net",
+   null,
+   false
+  ],
+  [
+   "LATAM",
+   "1985",
+   "PE",
+   "(sin publisher)",
+   null,
+   false
+  ],
+  [
+   "LATAM",
+   "1021",
+   "NI",
+   "MapaNica.net",
+   null,
+   false
+  ],
+  [
+   "LATAM",
+   "687",
+   "BR",
+   "Mobilibus",
+   null,
+   false
+  ],
+  [
+   "LATAM",
+   "2407",
+   "CO",
+   "CRISTIAN GUTIERREZ y DAVID MONROY",
+   null,
+   false
+  ],
+  [
+   "LATAM",
+   "7",
+   "BR",
+   "Empresa Publica de Transportes e Circulacao",
+   null,
+   false
+  ],
+  [
+   "LATAM",
+   "1023",
+   "NI",
+   "MapaNica.net",
+   null,
+   false
+  ],
+  [
+   "LATAM",
+   "2200",
+   "PE",
+   "Arequipa Bus",
+   null,
+   false
+  ],
+  [
+   "LATAM",
+   "2151",
+   "CR",
+   "Daytrip",
+   null,
+   false
+  ],
+  [
+   "LATAM",
+   "3188",
+   "CO",
+   "Observatorio de Movilidad y Transporte - Universidad de Ibague - SETP",
+   null,
+   false
+  ],
+  [
+   "LATAM",
+   "9",
+   "BR",
+   "Mobilibus",
+   null,
+   false
+  ]
+ ],
+ "pub_con": {
+  "Trillium Solutions, Inc.": 17
+ },
+ "pub_sin": {
+  "City of Bisbee": 1,
+  "Consat Telematics AB": 1,
+  "Metro Transit": 1,
+  "CITHSL": 1,
+  "(sin publisher)": 3,
+  "Trillium Solutions, Inc.": 2,
+  "WMATA": 1,
+  "Trinity Transit": 1,
+  "PATCO": 1,
+  "OC Transpo": 1,
+  "Atomic City Transit": 1,
+  "Madison Transit System": 1,
+  "HAPCAP": 1,
+  "National Transport Authority": 1,
+  "Wemapp Infomobilità - Matera": 1,
+  "Kotka": 1,
+  "zbiorkom.live": 1,
+  "ZTM Poznań": 1,
+  "AVV Aachen": 1,
+  "GTFS Proxies (ZTM Katowice)": 1,
+  "Mikołaj Kuranowski": 1,
+  "SYSTRA": 1,
+  "Ministry of Transport Communication and Works": 1,
+  "Oulu": 1,
+  "La Regional Vallisoletana S.A": 1,
+  "Department of Transport and Main Roads - Translink Division": 11,
+  "Jungle Bus": 1,
+  "Aayush Rai": 2,
+  "Metro Canterbury": 1,
+  "Adelaide Metro": 1,
+  "Otago Regional Council": 1,
+  "Open Data Telangana": 1,
+  "Mandai Wildlife Reserve": 1,
+  "P. Radha Krishna": 1,
+  "SUMUT – Angra dos Reis": 1,
+  "AMS": 1,
+  "MapaNica.net": 3,
+  "Mobilibus": 2,
+  "CRISTIAN GUTIERREZ y DAVID MONROY": 1,
+  "Empresa Publica de Transportes e Circulacao": 1,
+  "Arequipa Bus": 1,
+  "Daytrip": 1,
+  "Observatorio de Movilidad y Transporte - Universidad de Ibague - SETP": 1
+ }
+}

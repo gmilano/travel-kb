@@ -1,0 +1,1182 @@
+{
+ "semilla": 96,
+ "por_region": 45,
+ "E1": {
+  "North America": 968,
+  "LATAM": 31,
+  "EMEA": 771,
+  "APAC": 93
+ },
+ "muestra": {
+  "North America": [
+   {
+    "id": "621",
+    "cc": "US",
+    "prov": "Virginia Regional Transit",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-virginia-virginia-regional-transit-gtfs-621.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "524",
+    "cc": "US",
+    "prov": "Metro-North Railroad",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-new-york-ny-waterway-shore-line-east-metro-north-railroad-mnr-hudson-rail-link-gtfs-524.zip?alt=media",
+    "url_licencia": "http://web.mta.info/developers/developer-data-terms.html"
+   },
+   {
+    "id": "3525",
+    "cc": "US",
+    "prov": "Coast Transit Authority",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-mississippi-biloxi-coast-transit-authority-gtfs-3525.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "2292",
+    "cc": "US",
+    "prov": "Mountain Metro Transit",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-colorado-mountain-metro-transit-gtfs-2292.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "732",
+    "cc": "CA",
+    "prov": "Toronto Transit Commission (TTC)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/ca-ontario-toronto-transit-commission-gtfs-732.zip?alt=media",
+    "url_licencia": "https://open.toronto.ca/dataset/ttc-routes-and-schedules/"
+   },
+   {
+    "id": "3652",
+    "cc": "US",
+    "prov": "Community Connection of Northeast Oregon Flex v2",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-oregon-community-connection-of-northeast-oregon-flex-v2-gtfs-3652.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "335",
+    "cc": "US",
+    "prov": "Escambia County Area Transit (ECAT)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-florida-escambia-county-area-transit-ecat-gtfs-335.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "158",
+    "cc": "US",
+    "prov": "Cottonwood Area Transit (CAT)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-arizona-cottonwood-area-transit-cat-gtfs-158.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "2857",
+    "cc": "US",
+    "prov": "Bisbee Bus",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-arizona-bisbee-bisbee-bus-gtfs-2857.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "567",
+    "cc": "US",
+    "prov": "L.E.W.I.S. Mountain Highway Transit",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-washington-lewis-mountain-highway-transit-gtfs-567.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "2464",
+    "cc": "CA",
+    "prov": "BC Transit (Revelstoke)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/ca-british-columbia-bc-transit-revelstoke-gtfs-2464.zip?alt=media",
+    "url_licencia": "https://www.bctransit.com/open-data/terms-of-use"
+   },
+   {
+    "id": "79",
+    "cc": "US",
+    "prov": "Yuba-Sutter Transit",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-yubasutter-transit-gtfs-79.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "2320",
+    "cc": "US",
+    "prov": "Lummi Transit",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-washington-lummi-transit-gtfs-2320.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3222",
+    "cc": "US",
+    "prov": "Sonoma Marin Area Rail Transit (SMART)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-sonoma-marin-area-rail-transit-smart-gtfs-3222.zip?alt=media",
+    "url_licencia": "https://511.org/sites/default/files/pdfs/511_Data_Agreement_Final.pdf"
+   },
+   {
+    "id": "40",
+    "cc": "US",
+    "prov": "Simi Valley Transit",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-simi-valley-transit-gtfs-40.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "267",
+    "cc": "US",
+    "prov": "Sound Transit, Metro Transit, City of Seattle - King County Metro",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-washington-sound-transit-metro-transit-city-of-seattle-king-county-metro-gtfs-267.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "745",
+    "cc": "CA",
+    "prov": "Exo Haut-Saint-Laurent",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/ca-quebec-exo-haut-saint-laurent-gtfs-745.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "2257",
+    "cc": "US",
+    "prov": "Citrus County Transit",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-florida-citrus-county-transit-gtfs-2257.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "141",
+    "cc": "US",
+    "prov": "Malheur Council on Aging & Community Services",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-oregon-malheur-council-on-aging-community-services-gtfs-141.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "432",
+    "cc": "US",
+    "prov": "Worcester Regional Transit Authority (WRTA)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-massachusetts-worcester-regional-transit-authority-wrta-gtfs-432.zip?alt=media",
+    "url_licencia": "https://www.massdot.state.ma.us/Portals/0/docs/developers/develop_license_agree.pdf"
+   },
+   {
+    "id": "565",
+    "cc": "US",
+    "prov": "City of Las Vegas",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-nevada-city-of-las-vegas-gtfs-565.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "594",
+    "cc": "US",
+    "prov": "Town of Mountain Village",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-colorado-town-of-mountain-village-gtfs-594.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "463",
+    "cc": "US",
+    "prov": "Greensville Emporia Transit",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-virginia-greensville-emporia-transit-gtfs-463.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "209",
+    "cc": "US",
+    "prov": "Academy Bus",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-new-york-academy-bus-gtfs-209.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "1847",
+    "cc": "US",
+    "prov": "Washington Metropolitan Area Transit Authority (WMATA)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-district-of-columbia-washington-wmata-gtfs-1847.zip?alt=media",
+    "url_licencia": "https://developer.wmata.com/license"
+   },
+   {
+    "id": "2709",
+    "cc": "US",
+    "prov": "Trinity Transit",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-trinity-transit-gtfs-2709.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "23",
+    "cc": "US",
+    "prov": "Lincoln County Transit (LCT)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-oregon-lincoln-county-transit-lct-gtfs-23.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3035",
+    "cc": "US",
+    "prov": "PATCO Speedline",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-new-jersey-patco-speedline-gtfs-3035.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "2154",
+    "cc": "CA",
+    "prov": "Ottawa-Carleton Regional Transit Commission (OC Transpo)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/ca-ontario-ottawa-carleton-regional-transit-commission-oc-transpo-gtfs-2154.zip?alt=media",
+    "url_licencia": "https://www.octranspo.com/en/plan-your-trip/travel-tools/developers/"
+   },
+   {
+    "id": "1195",
+    "cc": "US",
+    "prov": "Easy Ride Transportation",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-colorado-easy-ride-transportation-gtfs-1195.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "2050",
+    "cc": "US",
+    "prov": "Town of Telluride",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-colorado-town-of-telluride-gtfs-2050.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "1240",
+    "cc": "US",
+    "prov": "Atomic City Transit",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-new-mexico-atomic-city-transit-gtfs-1240.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "852",
+    "cc": "US",
+    "prov": "Tri-Valley Transit",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-vermont-tri-valley-transit-gtfs-852.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "530",
+    "cc": "US",
+    "prov": "Greater Bridgeport Transit",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-connecticut-greater-bridgeport-transit-gtfs-530.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "418",
+    "cc": "US",
+    "prov": "Greater Attleboro Taunton Regional Transit Authority (GATRA)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-massachusetts-greater-attleboro-taunton-regional-transit-authority-gatra-gtfs-418.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "2310",
+    "cc": "US",
+    "prov": "Guemes Island Ferry",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-washington-guemes-island-ferry-gtfs-2310.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "2947",
+    "cc": "US",
+    "prov": "Petaluma Transit",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-petaluma-transit-gtfs-2947.zip?alt=media",
+    "url_licencia": "https://511.org/sites/default/files/pdfs/511_Data_Agreement_Final.pdf"
+   },
+   {
+    "id": "573",
+    "cc": "US",
+    "prov": "Madison County Transit",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-new-york-madison-county-transit-gtfs-573.zip?alt=media",
+    "url_licencia": "https://data.ny.gov/download/77gx-ii52/application/pdf"
+   },
+   {
+    "id": "2033",
+    "cc": "MX",
+    "prov": "Secretaría de Movilidad Oaxaca",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/mexico-oaxaca-secretaria-de-movilidad-oaxaca-gtfs-2033.zip?alt=media",
+    "url_licencia": "https://www.oaxaca.gob.mx/semovi/informacion/?id=18"
+   },
+   {
+    "id": "3529",
+    "cc": "US",
+    "prov": "Metro Transit",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-minnesota-metro-flex-gtfs-3529.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3714",
+    "cc": "US",
+    "prov": "eTrans",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-etrans-gtfs-3714.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3209",
+    "cc": "US",
+    "prov": "Gulf Islands National Seashore",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-florida-pensacola-bay-city-ferry-gtfs-3209.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3537",
+    "cc": "US",
+    "prov": "Casco Bay Lines",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-maine-casco-bay-lines-gtfs-3537.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "2649",
+    "cc": "US",
+    "prov": "Williamsburg Area Transit Authority",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-virginia-williamsburg-area-transit-authority-gtfs-2649.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "1973",
+    "cc": "US",
+    "prov": "Athens Public Transit",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-ohio-athens-public-transit-gtfs-1973.zip?alt=media",
+    "url_licencia": ""
+   }
+  ],
+  "EMEA": [
+   {
+    "id": "2639",
+    "cc": "IE",
+    "prov": "GoAhead Ireland",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/ie-dublin-goahead-ireland-gtfs-2639.zip?alt=media",
+    "url_licencia": "https://www.transportforireland.ie/transitData/PT_Data.html"
+   },
+   {
+    "id": "793",
+    "cc": "ES",
+    "prov": "Empresa Municipal de Transportes de Madrid (EMT Madrid)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/es-madrid-empresa-municipal-de-transportes-de-madrid-emt-madrid-gtfs-793.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "1834",
+    "cc": "LT",
+    "prov": "Busturas",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/lt-siauliu-apskritis-busturas-gtfs-1834.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "912",
+    "cc": "IT",
+    "prov": "Miccolis S.p.A.",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-puglia-miccolis-spa-gtfs-912.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "1127",
+    "cc": "FI",
+    "prov": "Waltti - Kotka",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/fi-kymenlaakso-kymen-charterline-oy-gtfs-1127.zip?alt=media",
+    "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   {
+    "id": "2821",
+    "cc": "ES",
+    "prov": "Xunta de Galicia Buses",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/es-galicia-xunta-de-galicia-gtfs-2821.zip?alt=media",
+    "url_licencia": "https://nap.transportes.gob.es/licencia-datos"
+   },
+   {
+    "id": "3125",
+    "cc": "PL",
+    "prov": "MZK Kutno",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/pl-mazowieckie-kutno-mzk-kutno-gtfs-3125.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "1945",
+    "cc": "GB",
+    "prov": "Newport Bus",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/gb-newport-newport-bus-gtfs-1945.zip?alt=media",
+    "url_licencia": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+   },
+   {
+    "id": "2753",
+    "cc": "ES",
+    "prov": "Autobusos de Lleida (Lleida buses)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/es-catalonia-lledia-autobusos-de-lledia-gtfs-2753.zip?alt=media",
+    "url_licencia": "https://nap.transportes.gob.es/licencia-datos"
+   },
+   {
+    "id": "982",
+    "cc": "PL",
+    "prov": "Zarząd Transportu Miejskiego Poznań (ZTM Poznań)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/pl-wielkopolskie-zarzad-transportu-miejskiego-poznan-ztm-poznan-gtfs-982.zip?alt=media",
+    "url_licencia": "https://www.ztm.poznan.pl/pl/dla-deweloperow/index"
+   },
+   {
+    "id": "1173",
+    "cc": "DE",
+    "prov": "Verkehrsverbund Rhein-Neckar",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/de-baden-wurttemberg-verkehrsverbund-rhein-neckar-gtfs-1173.zip?alt=media",
+    "url_licencia": "https://www.vrn.de/opendata/datasets/soll-fahrplandaten-gtfs-aktuell"
+   },
+   {
+    "id": "3362",
+    "cc": "DE",
+    "prov": "Hamburger Verkehrsverbund GmbH (HVV)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/de-hamburg-hamburger-verkehrsverbund-gmbh-hvv-gtfs-3362.zip?alt=media",
+    "url_licencia": "https://www.govdata.de/dl-de/by-2-0"
+   },
+   {
+    "id": "3773",
+    "cc": "IT",
+    "prov": "Dolomiti Bus S.p.A.",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-veneto-dolomiti-bus-spa-gtfs-3773.zip?alt=media",
+    "url_licencia": "https://proxy.busone.app/dolomitibus/readme"
+   },
+   {
+    "id": "1094",
+    "cc": "DE",
+    "prov": "Rurtalbahn GmbH, ABELLIO Rail, VIAS GmbH, Aachener Straßenbahn und Energieversorgungs-AG, Rurtalbus GmbH, WestVerkehr GmbH, Staatsbahnen, National Express, ASEAG Netliner",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/de-nordrhein-westfalen-rurtalbahn-gmbh-gtfs-1094.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3259",
+    "cc": "SE",
+    "prov": "Destination Gotland",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/se-dg-gtfs-3259.zip?alt=media",
+    "url_licencia": "https://www.trafiklab.se/api/gtfs-datasets/gtfs-regional/#licence"
+   },
+   {
+    "id": "2399",
+    "cc": "PL",
+    "prov": "ZTM Katowice",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/pl-katowice-ztm-gtfs-2399.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3270",
+    "cc": "SE",
+    "prov": "Norrtåg ersättningsstrafik (VR Sverige)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/se-norrtag-vr-sverige-gtfs-3270.zip?alt=media",
+    "url_licencia": "https://www.trafiklab.se/api/gtfs-datasets/gtfs-regional/#licence"
+   },
+   {
+    "id": "3544",
+    "cc": "BE",
+    "prov": "De Lijn",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/be-vlaams-gewest-de-lijn-gtfs-3544.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "2090",
+    "cc": "PL",
+    "prov": "MZDiK Radom",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/pl-mazowieckie-mzdik-radom-gtfs-2090.zip?alt=media",
+    "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   {
+    "id": "2077",
+    "cc": "CM",
+    "prov": "Socatur",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/cm-littoral-socatur-gtfs-2077.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3604",
+    "cc": "BG",
+    "prov": "Trolleybus and Bus Transport Stara Zagora",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/bg-stara-zagora-trolleybus-and-bus-transport-stara-zagora-gtfs-3604.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "1919",
+    "cc": "CY",
+    "prov": "LPT",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/cy-unknown-lpt-gtfs-1919.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "2816",
+    "cc": "ES",
+    "prov": "Avanza Grupo (Segovia city bus)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/es-castile-and-leon-segovia-city-bus-gtfs-2816.zip?alt=media",
+    "url_licencia": "https://nap.transportes.gob.es/licencia-datos"
+   },
+   {
+    "id": "2790",
+    "cc": "ES",
+    "prov": "Sopela Town Hall",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/es-biscay-sopela-town-hall-gtfs-2790.zip?alt=media",
+    "url_licencia": "https://nap.transportes.gob.es/licencia-datos"
+   },
+   {
+    "id": "3368",
+    "cc": "EE",
+    "prov": "Alukvik OÜ, Ekspressbussiliinid osaühing, GoBus AS, HANSABUSS AS, SEBE Aktsiaselts",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/ee-harjumaa-alukvik-ou-gtfs-3368.zip?alt=media",
+    "url_licencia": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed"
+   },
+   {
+    "id": "869",
+    "cc": "FI",
+    "prov": "Waltti - Oulu",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/fi-pohjois-pohjanmaa-oulun-joukkoliikenne-gtfs-869.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "2121",
+    "cc": "RO",
+    "prov": "Compania de Transport Public Cluj-Napoca",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/ro-cluj-compania-de-transport-public-cluj-napoca-gtfs-2121.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3132",
+    "cc": "LU",
+    "prov": "Administration des transports publics, Luxembourg",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/lu-unknown-gtfs-3132.zip?alt=media",
+    "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   {
+    "id": "2727",
+    "cc": "ES",
+    "prov": "AECFA (Spanish Association for the Coordination and Facilitation of Time Strips)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/es-aecfa-gtfs-2727.zip?alt=media",
+    "url_licencia": "https://nap.transportes.gob.es/licencia-datos"
+   },
+   {
+    "id": "3508",
+    "cc": "ES",
+    "prov": "La Regional Vallisoletana S.A",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/es-castilla-y-leon-arroyo-de-la-encomienda-la-regional-vallisoletana-sa-arroyobus-gtfs-2691.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3363",
+    "cc": "EE",
+    "prov": "GoBus AS, HANSABUSS AS, SEBE Aktsiaselts",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/ee-tartumaa-gobus-as-gtfs-3363.zip?alt=media",
+    "url_licencia": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed"
+   },
+   {
+    "id": "3499",
+    "cc": "LV",
+    "prov": "Jēkabpils autobusu parks",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/lv-jekabpils-jekabpils-autobusu-parks-gtfs-3499.zip?alt=media",
+    "url_licencia": "https://gsvalbe.id.lv/pieturas/avoti.html"
+   },
+   {
+    "id": "2807",
+    "cc": "ES",
+    "prov": "Albarracín Movilidad (Buses from the Albarracín mountain range to Teruel (C10))",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/es-aragon-teruel-albarracin-movilidad-gtfs-2807.zip?alt=media",
+    "url_licencia": "https://nap.transportes.gob.es/licencia-datos"
+   },
+   {
+    "id": "2788",
+    "cc": "ES",
+    "prov": "Kbus (Barakaldo urban)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/es-biscay-barakaldo-kbus-gtfs-2788.zip?alt=media",
+    "url_licencia": "https://nap.transportes.gob.es/licencia-datos"
+   },
+   {
+    "id": "1047",
+    "cc": "IT",
+    "prov": "Delcomar",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-regione-autonoma-della-sardegna-delcomar-gtfs-1047.zip?alt=media",
+    "url_licencia": "https://creativecommons.org/licenses/by/4.0/deed.it"
+   },
+   {
+    "id": "3755",
+    "cc": "IT",
+    "prov": "Autoguidovie S.p.A.",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-lombardia-autoguidovie-spa-gtfs-3755.zip?alt=media",
+    "url_licencia": "https://proxy.busone.app/autoguidovie/readme"
+   },
+   {
+    "id": "3367",
+    "cc": "EE",
+    "prov": "HANSABUSS AS",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/ee-laane-virumaa-hansabuss-as-gtfs-3367.zip?alt=media",
+    "url_licencia": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed"
+   },
+   {
+    "id": "3293",
+    "cc": "SE",
+    "prov": "Y-Buss",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/se-ybuss-gtfs-3293.zip?alt=media",
+    "url_licencia": "https://www.trafiklab.se/api/gtfs-datasets/gtfs-regional/#licence"
+   },
+   {
+    "id": "1935",
+    "cc": "GB",
+    "prov": "Go North East",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/gb-unknown-go-north-east-gtfs-1935.zip?alt=media",
+    "url_licencia": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+   },
+   {
+    "id": "3637",
+    "cc": "ML",
+    "prov": "Laos-China Railway",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/la-vientiane-laos-china-railway-gtfs-3637.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "2909",
+    "cc": "GB",
+    "prov": "Coach Services",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/gb-coach-services-gtfs-2909.zip?alt=media",
+    "url_licencia": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+   },
+   {
+    "id": "2610",
+    "cc": "IT",
+    "prov": "AMT Genova",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-liguria-amt-genova-gtfs-2610.zip?alt=media",
+    "url_licencia": "https://www.amt.genova.it/amt/societa_trasparente/altri-contenuti/open-data"
+   },
+   {
+    "id": "1954",
+    "cc": "GB",
+    "prov": "Unibus",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/gb-bournemouth-and-poole-unibus-gtfs-1954.zip?alt=media",
+    "url_licencia": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+   },
+   {
+    "id": "858",
+    "cc": "DE",
+    "prov": "Ver­kehrs­ver­bund Groß­raum Nürn­berg (VGN)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/de-bayern-verkehrsverbund-grossraum-nurnberg-vgn-gtfs-858.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3274",
+    "cc": "SE",
+    "prov": "SJ Norge",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/se-sjnorge-gtfs-3274.zip?alt=media",
+    "url_licencia": "https://www.trafiklab.se/api/gtfs-datasets/gtfs-regional/#licence"
+   }
+  ],
+  "APAC": [
+   {
+    "id": "1924",
+    "cc": "HK",
+    "prov": "Hong Kong Government Transport Department",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/hk-unknown-hong-kong-government-transport-department-gtfs-1924.zip?alt=media",
+    "url_licencia": "https://data.gov.hk/en/terms-and-conditions"
+   },
+   {
+    "id": "676",
+    "cc": "AU",
+    "prov": "Whitsunday Transit",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-queensland-whitsunday-transit-gtfs-676.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "1071",
+    "cc": "NZ",
+    "prov": "BayBus",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/nz-bay-of-plenty-baybus-gtfs-1071.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3409",
+    "cc": "SG",
+    "prov": "Singapore typical weekday",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/sg-singapore-typical-weekday-gtfs-3409.zip?alt=media",
+    "url_licencia": "https://github.com/Vorld/singapore-gtfs#licence"
+   },
+   {
+    "id": "682",
+    "cc": "AU",
+    "prov": "MetroTas Launceston",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-tasmania-metrotas-launceston-gtfs-682.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "1835",
+    "cc": "IN",
+    "prov": "Kochi buses and boats",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/in-kerala-kochi-buses-and-boats-gtfs-1835.zip?alt=media",
+    "url_licencia": "https://jungle-bus.github.io/KochiTransport/"
+   },
+   {
+    "id": "3137",
+    "cc": "IN",
+    "prov": "PMPML",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/in-maharashtra-pmpml-gtfs-3137.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "652",
+    "cc": "AU",
+    "prov": "TransLink North Stradbroke Island",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-queensland-north-stradbroke-island-buses-gtfs-652.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3159",
+    "cc": "MY",
+    "prov": "BAS.MY Kota Bharu",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/my-kelantan-basmy-kota-bharu-gtfs-3159.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "677",
+    "cc": "AU",
+    "prov": "Sunbus Townsville",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-queensland-sunbus-townsville-gtfs-677.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "681",
+    "cc": "AU",
+    "prov": "MetroTas Burnie",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-tasmania-metrotas-burnie-gtfs-681.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "667",
+    "cc": "AU",
+    "prov": "Buslink Gladstone",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-queensland-buslink-gladstone-gtfs-667.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "650",
+    "cc": "AU",
+    "prov": "Translink Magnetic Island",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-queensland-translink-magnetic-island-gtfs-650.zip?alt=media",
+    "url_licencia": "https://www.data.qld.gov.au/dataset/general-transit-feed-specification-gtfs-qconnect/resource/81030a70-b1e1-4cb1-b7ae-67051d1368e5"
+   },
+   {
+    "id": "3146",
+    "cc": "AU",
+    "prov": "SkyBus Melbourne",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-victoria-skybus-melbourne-gtfs-3146.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "1313",
+    "cc": "NZ",
+    "prov": "Metro Christchurch",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/nz-christchurch-christchurch-metro-gtfs-1313.zip?alt=media",
+    "url_licencia": "https://www.metroinfo.co.nz/about/developer-resources#terms"
+   },
+   {
+    "id": "3634",
+    "cc": "IN",
+    "prov": "Namma Metro",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/in-bangalore-namma-metro-gtfs-3634.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3664",
+    "cc": "IN",
+    "prov": "Delhi Shared Mobility – Survey based",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/in-delhi-delhi-shared-mobility-survey-based-gtfs-3664.zip?alt=media",
+    "url_licencia": "https://dts-backend.transportstack.in/api/document/download/5/02fde801-a396-4463-a7ba-3dab62638f68"
+   },
+   {
+    "id": "660",
+    "cc": "AU",
+    "prov": "Adelaide Metro",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-south-australia-adelaide-metro-gtfs-660.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "2595",
+    "cc": "IN",
+    "prov": "Bangalore Metropolitan Transport Corporation (BMTC)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/in-karnataka-bangalore-metropolitan-transport-corporation-bmtc-gtfs-2013.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3691",
+    "cc": "AU",
+    "prov": "Bruny Island Ferry",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-tasmania-bruny-island-ferry-gtfs-3691.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "669",
+    "cc": "AU",
+    "prov": "Christensens Bus and Coach",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-queensland-christensens-bus-and-coach-gtfs-669.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3162",
+    "cc": "MY",
+    "prov": "BAS.MY Seremban A",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/my-negeri-sembilan-basmy-seremban-a-gtfs-3162.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "1276",
+    "cc": "TW",
+    "prov": "Miaoli",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/tw-miaoli-miaoli-gtfs-1276.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "983",
+    "cc": "NZ",
+    "prov": "Otago Regional Council (ORC)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/nz-otago-otago-regional-council-orc-gtfs-983.zip?alt=media",
+    "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   {
+    "id": "3665",
+    "cc": "IN",
+    "prov": "Rapid Rail",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/in-delhi-rapid-rail-gtfs-3665.zip?alt=media",
+    "url_licencia": "https://dts-backend.transportstack.in/api/document/download/5/02fde801-a396-4463-a7ba-3dab62638f68"
+   },
+   {
+    "id": "3361",
+    "cc": "IN",
+    "prov": "Hyderabad TGSRTC Bus",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/in-hyderabad-bus-gtfs-3361.zip?alt=media",
+    "url_licencia": "https://www.tgsrtc.telangana.gov.in/open-data"
+   },
+   {
+    "id": "3490",
+    "cc": "LK",
+    "prov": "Lanka Metro Transit",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/lk-western-province-lanka-metro-transit-lmt-metrobus-gtfs.zip?alt=media",
+    "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   {
+    "id": "675",
+    "cc": "AU",
+    "prov": "TransLink Bowen",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-queensland-bowen-transit-gtfs-675.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "936",
+    "cc": "AU",
+    "prov": "Transport Canberra",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-australian-capital-territory-transport-canberra-gtfs-936.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "2457",
+    "cc": "IN",
+    "prov": "Hyderabad Metro Rail Ltd.",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/in-andhra-pradesh-hyderabad-metro-rail-gtfs-2457.zip?alt=media",
+    "url_licencia": "https://hmrl.co.in/open-data.html"
+   },
+   {
+    "id": "678",
+    "cc": "AU",
+    "prov": "Mackay Transit Coaches",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-queensland-mackay-transit-coaches-gtfs-678.zip?alt=media",
+    "url_licencia": "https://www.data.qld.gov.au/dataset/general-transit-feed-specification-gtfs-qconnect/resource/03426b3e-1ea6-4878-bd9b-cfaef7ca2b1d?truncate=30&inner_span=True"
+   },
+   {
+    "id": "2938",
+    "cc": "SG",
+    "prov": "Mandai Wildlife Reserve",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/sg-mandai-wildlife-gtfs-2938.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3530",
+    "cc": "TH",
+    "prov": "Provincial Land Transport Office Nakhonratchasrima",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/th-nakhon-ratchasima-provincial-land-transport-office-gtfs-3530.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3160",
+    "cc": "MY",
+    "prov": "BAS.MY Kuala Terengganu",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/my-terengganu-basmy-kuala-terengganu-gtfs-3160.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3157",
+    "cc": "MY",
+    "prov": "BAS.MY Kangar",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/my-perlis-basmy-kangar-gtfs-3157.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "655",
+    "cc": "AU",
+    "prov": "Youngs Bus Service",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-queensland-youngs-bus-service-gtfs-655.zip?alt=media",
+    "url_licencia": "https://www.data.qld.gov.au/dataset/general-transit-feed-specification-gtfs-qconnect/resource/63dec6b1-bb77-470f-bb34-54fa0db3d6a7"
+   },
+   {
+    "id": "3516",
+    "cc": "AU",
+    "prov": "Byron Bay Express",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-queensland-nsw-byron-bay-gold-coast-gtfs-3516.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "2867",
+    "cc": "IN",
+    "prov": "Indian Railways",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/in-unknown-indian-railways-gtfs-2867.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "680",
+    "cc": "AU",
+    "prov": "Department of Transport, Public Transport",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-northern-territory-department-of-transport-gtfs-680.zip?alt=media",
+    "url_licencia": "https://dipl.nt.gov.au/data/bus-timetable-data-and-geographic-information"
+   },
+   {
+    "id": "3666",
+    "cc": "IN",
+    "prov": "Delhi Buses",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/in-delhi-delhi-buses-gtfs-3666.zip?alt=media",
+    "url_licencia": "https://dts-backend.transportstack.in/api/document/download/5/02fde801-a396-4463-a7ba-3dab62638f68"
+   },
+   {
+    "id": "3142",
+    "cc": "IN",
+    "prov": "Rajkot Rampath Limited",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/in-gujarat-rajkot-rampath-limited-gtfs-3142.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "674",
+    "cc": "AU",
+    "prov": "TransLink Sunbus Cairns",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-queensland-translink-sunbus-cairns-gtfs-674.zip?alt=media",
+    "url_licencia": "https://www.data.qld.gov.au/dataset/general-transit-feed-specification-gtfs-qconnect/resource/9850f8e5-f572-4de7-97c5-84d45526f9bd"
+   },
+   {
+    "id": "3796",
+    "cc": "CN",
+    "prov": "yupiao.info",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/cn-unknown-yupiaoinfo-gtfs-3796.zip?alt=media",
+    "url_licencia": "https://github.com/scatwang/china-railway-gtfs/blob/main/LICENSE"
+   },
+   {
+    "id": "3670",
+    "cc": "AU",
+    "prov": "Public Transport Victoria (PTV)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-victoria-public-transport-victoria-ptv-gtfs-3670.zip?alt=media",
+    "url_licencia": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   {
+    "id": "670",
+    "cc": "AU",
+    "prov": "Glass House Country Coaches",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-queensland-glass-house-country-coaches-gtfs-670.zip?alt=media",
+    "url_licencia": ""
+   }
+  ],
+  "LATAM": [
+   {
+    "id": "2632",
+    "cc": "BR",
+    "prov": "Viação Senhor do Bonfim",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/br-rio-de-janeiro-angra-dos-reis-viacao-senhor-do-bonfirm-2632.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3702",
+    "cc": "GT",
+    "prov": "Transmetro + TuBus",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/gt-guatemala-transmetro-tubus-gtfs-3702.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "1914",
+    "cc": "DO",
+    "prov": "Ayuntamiento del Municipio de Santiago, Oficina Metropolitana de Servicios de Autobuses, Instituto Nacional de Tránsito y Transporte Terrestre",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/es-santiago-gtfs-1914.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "1022",
+    "cc": "NI",
+    "prov": "Nicaragua",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/ni-unknown-nicaragua-gtfs-1022.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3643",
+    "cc": "BR",
+    "prov": "METROFOR",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/br-ceara-metrofor-gtfs-3643.zip?alt=media",
+    "url_licencia": "https://www.metrofor.ce.gov.br/gtfs/"
+   },
+   {
+    "id": "1985",
+    "cc": "PE",
+    "prov": "Aeroexpreso",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/pe-aeroexpreso-gtfs-1985.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3358",
+    "cc": "CO",
+    "prov": "SIMUR Bogota",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/co-distrito-capital-de-bogota-simur-bogota-gtfs-3358.zip?alt=media",
+    "url_licencia": "http://www.simur.gov.co/gtfs"
+   },
+   {
+    "id": "1021",
+    "cc": "NI",
+    "prov": "Instituto Regulador del Transporte del Municipio de Managua",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/ni-managua-mapanica-managua-gtfs-1021.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "8",
+    "cc": "BR",
+    "prov": "São Paulo Transporte (SPTrans)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/br-sao-paulo-sao-paulo-transporte-sptrans-gtfs-8.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "687",
+    "cc": "BR",
+    "prov": "Empresa de Transportes e Transito de Belo Horizonte (BHTRANS)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/br-minas-gerais-empresa-de-transportes-e-transito-de-belo-horizonte-bhtrans-gtfs-687.zip?alt=media",
+    "url_licencia": "https://dados.pbh.gov.br/dataset/feed-gtfs-estatico-do-sistema-suplementar"
+   },
+   {
+    "id": "3135",
+    "cc": "HN",
+    "prov": "GTFS Honduras Open (National Transit Feed)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/unknown-unknown-gtfs-honduras-open-national-transit-feed-gtfs-3135.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "2935",
+    "cc": "BR",
+    "prov": "ARCE - Agência Reguladora do Estado do Ceará",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/br-regiao-metropolitana-de-fortaleza-fortaleza-arce-agencia-gtfs-2935.zip?alt=media",
+    "url_licencia": "https://www.arce.ce.gov.br/download/transportes/"
+   },
+   {
+    "id": "3635",
+    "cc": "CR",
+    "prov": "INCOFER",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/cr-gran-area-metropolitana-san-jose-incofer-gtfs-3635.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "2407",
+    "cc": "CO",
+    "prov": "Metro Sabanas",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/co-sucre-sincelejo-metro-sabanas-gtfs-2407.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3507",
+    "cc": "BO",
+    "prov": "Trufi Association",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/bo-c-trufi-association-gtfs-3507.zip?alt=media",
+    "url_licencia": "https://www.openstreetmap.org/copyright"
+   },
+   {
+    "id": "3491",
+    "cc": "BO",
+    "prov": "Mi Teleférico",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/bo-l-mi-teleferico-gtfs-3491.zip?alt=media",
+    "url_licencia": "https://spdx.org/licenses/CC-BY-4.0.html"
+   },
+   {
+    "id": "3464",
+    "cc": "UY",
+    "prov": "Transporte público de Colonia del Sacramento",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/uy-south-america-colonia-colonia-del-sacramento---bus-gtfs-3464.zip?alt=media",
+    "url_licencia": "https://github.com/manufarfaro/colonia-gtfs/blob/main/data/LICENSE"
+   },
+   {
+    "id": "7",
+    "cc": "BR",
+    "prov": "Empresa Publica de Transportes e Circulação (EPTC)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/br-rio-grande-do-sul-empresa-publica-de-transportes-e-circulacao-eptc-gtfs-7.zip?alt=media",
+    "url_licencia": "https://dadosabertos.poa.br/dataset/gtfs"
+   },
+   {
+    "id": "1023",
+    "cc": "NI",
+    "prov": "MapaNica Estelí",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/ni-esteli-mapanica-esteli-gtfs-1023.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "2200",
+    "cc": "PE",
+    "prov": "TMT Trujillo - Gerencia de Transporte",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/pe-trujillo-tmt-trujillo---gerencia-de-transporte-gtfs-2200.zip?alt=media",
+    "url_licencia": "https://github.com/trufi-association/Trujillo-OMUS/blob/main/LICENSE"
+   },
+   {
+    "id": "3225",
+    "cc": "BR",
+    "prov": "URBS Curitiba",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/br-urbs-curitiba-onibus-gtfs-3225.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3357",
+    "cc": "CL",
+    "prov": "Red Metropolitana de Movilida, EFE Trenes de Chile, Bus de Acercamiento Aeropuerto, Metro de Santiago",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/cl-region-metropolitana-de-santiago-direccion-de-transporte-metropolitano-dtpm-gtfs-3357.zip?alt=media",
+    "url_licencia": "https://www.dtpm.cl/index.php/gtfs-vigente"
+   },
+   {
+    "id": "3631",
+    "cc": "EC",
+    "prov": "Buses urbanos de Cuenca",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/ec-azuay-buses-urbanos-de-cuenca-gtfs-3631.zip?alt=media",
+    "url_licencia": "https://github.com/NezuSas/morlaco#licencia-de-los-datos"
+   },
+   {
+    "id": "1220",
+    "cc": "AR",
+    "prov": "Colectivos Buenos Aires",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/ar-buenos-aires-colectivos-buenos-aires-gtfs-1220.zip?alt=media",
+    "url_licencia": "https://data.buenosaires.gob.ar/dataset/colectivos-gtfs"
+   },
+   {
+    "id": "2151",
+    "cc": "CR",
+    "prov": "Daytrip Shuttle",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/cr-san-jose-daytrip-shuttle-gtfs-2151.zip?alt=media",
+    "url_licencia": "https://creativecommons.org/licenses/by/4.0/deed"
+   },
+   {
+    "id": "1864",
+    "cc": "CL",
+    "prov": "Sociedad de Transportes Linea N°5 S.A., Sociedad de Transporte A. Alemania - P. Nuevo S.A - Línea Nº1, Transportes Línea Número Dos Limitada, Transp. P.De Valdivia-P.Las Casas Ltda. Nº3, Transportes Sta. Rosa Limitada., Taxibuses Numero Seis S.A., Empresa Tobalaba, Mall, Cajón S. A. Línea Nº7, Empresa de Transportes Línea Nº 8 P.L. Casas S.A., E. de Transportes de Pasajeros Línea Nueve S.A, Empresa de Transportes Altamira S.A, Fesub",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/cl-la-araucania-temuco-gtfs-1864.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3188",
+    "cc": "CO",
+    "prov": "Transporte Público Urbano de Ibagué",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/co-tolima-ibague-transporte-publico-urbano-de-ibague-gtfs-3188.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3692",
+    "cc": "BR",
+    "prov": "Fortaleza",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/br-unknown-fortaleza-gtfs-3692.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "9",
+    "cc": "BR",
+    "prov": "Empresa de Transportes e Transito de Belo Horizonte (BHTRANS)",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/br-minas-gerais-empresa-de-transportes-e-transito-de-belo-horizonte-bhtrans-gtfs-9.zip?alt=media",
+    "url_licencia": "https://dados.pbh.gov.br/dataset/gtfs-estatico-do-sistema-convencional"
+   },
+   {
+    "id": "3721",
+    "cc": "BR",
+    "prov": "City Transport Secretary of Rio de Janeiro",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/br-rio-de-janeiro-city-transport-secretary-of-rio-de-janeiro-gtfs-3721.zip?alt=media",
+    "url_licencia": ""
+   },
+   {
+    "id": "3704",
+    "cc": "BR",
+    "prov": "Grande Recife Consórcio de Transporte",
+    "url": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/br-pernambuco-grande-recife-consorcio-de-transporte-gtfs-3704.zip?alt=media",
+    "url_licencia": ""
+   }
+  ]
+ }
+}
