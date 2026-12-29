@@ -1,0 +1,481 @@
+{
+ "por_aguja": {
+  "ATOC CIF": [
+   4,
+   3,
+   3
+  ],
+  "SIRI": [
+   30,
+   0,
+   12
+  ],
+  "TransModel": [
+   30,
+   0,
+   23
+  ],
+  "DATEX II": [
+   30,
+   2,
+   28
+  ],
+  "IATA ONE Order": [
+   2,
+   1,
+   2
+  ],
+  "EDIFACT PNR": [
+   2,
+   1,
+   1
+  ]
+ },
+ "detalle": {
+  "ATOC CIF": {
+   "admitidos_v2": [
+    "itsleeds/UK2GTFS",
+    "swlines/CIFReader",
+    "heuristic-pedals/atoc2gtfs"
+   ],
+   "admitidos_pert": [
+    "itsleeds/UK2GTFS",
+    "swlines/CIFReader",
+    "heuristic-pedals/atoc2gtfs"
+   ],
+   "nuevos_en_v2": []
+  },
+  "SIRI": {
+   "admitidos_v2": [
+    "Yue-Yang/ChatGPT-Siri",
+    "SirilLM/siri-llm",
+    "plamoni/SiriProxy",
+    "yushu-ing/MacOverseas",
+    "kopiro/siriwave",
+    "Daiyimo/Access-chatGPT-in-Siri",
+    "sdkcarlos/artyom.js",
+    "stefanceriu/SCSiriWaveformView",
+    "kevinzhow/Waver",
+    "alexander-akhmetov/python-shortcuts",
+    "motis-project/motis",
+    "applidium/Cracking-Siri"
+   ],
+   "admitidos_pert": [],
+   "nuevos_en_v2": [
+    {
+     "slug": "Yue-Yang/ChatGPT-Siri",
+     "desc": "Shortcuts for Siri using ChatGPT API, supports continuous conversations, configure the API key & save chat records. 由 ChatGPT API 模型驱动的智能 Siri，支持连续对话，配置API key，配置系统prompt，保存聊天记录。",
+     "estrellas": 3657
+    },
+    {
+     "slug": "SirilLM/siri-llm",
+     "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+     "estrellas": 2921
+    },
+    {
+     "slug": "plamoni/SiriProxy",
+     "desc": "A (tampering) proxy server for Apple's Siri",
+     "estrellas": 2107
+    },
+    {
+     "slug": "yushu-ing/MacOverseas",
+     "desc": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
+     "estrellas": 2012
+    },
+    {
+     "slug": "kopiro/siriwave",
+     "desc": "The Apple® Siri wave-form replicated in a JS library.",
+     "estrellas": 1731
+    },
+    {
+     "slug": "Daiyimo/Access-chatGPT-in-Siri",
+     "desc": "chatGPT全方面接入指南",
+     "estrellas": 1702
+    },
+    {
+     "slug": "sdkcarlos/artyom.js",
+     "desc": "A voice control - voice commands - speech recognition and speech synthesis javascript library. Create your own siri,google now or cortana with Google Chrome within your website.",
+     "estrellas": 1264
+    },
+    {
+     "slug": "stefanceriu/SCSiriWaveformView",
+     "desc": "UIView subclass that reproduces the waveform effect seen in Siri on iOS 7.",
+     "estrellas": 1094
+    },
+    {
+     "slug": "kevinzhow/Waver",
+     "desc": "Siri like waver",
+     "estrellas": 790
+    },
+    {
+     "slug": "alexander-akhmetov/python-shortcuts",
+     "desc": "Create Siri Shortcuts with Python",
+     "estrellas": 667
+    },
+    {
+     "slug": "motis-project/motis",
+     "desc": "multimodal routing, geocoding, and map tiles",
+     "estrellas": 666
+    },
+    {
+     "slug": "applidium/Cracking-Siri",
+     "desc": "Files we used to reverse-engineer Siri",
+     "estrellas": 574
+    }
+   ]
+  },
+  "TransModel": {
+   "admitidos_v2": [
+    "oeg-upm/transmodel-ontology",
+    "napcore-tools/web-awesome_napcore_tools",
+    "haixingfang/3D-GEB-mixed-mode-model",
+    "Spillgebees/Transmodel",
+    "haixingfang/3D-mixed-mode-model",
+    "noi-techpark/transmodel-api",
+    "dbinfrago/station-vocabularies",
+    "KDMG/tmo",
+    "GNaveenkumar614/Transmodel",
+    "foadmom/transmodel",
+    "Henningzen/clj-transmodel",
+    "flowsta/transmodel-ontology",
+    "ReiseNavet/transmodel-onto",
+    "josejuniortransmodel/coleta-dashboard",
+    "cran/TransModel",
+    "openTdataCH/transmodel_mock",
+    "audunven/transmodel-onto",
+    "BredeD/transmodel-site",
+    "UM-KGPI/transmodel-html",
+    "ma-garcia/transmodel-ontologies",
+    "juliuste/transmodel-schemas",
+    "Xls1994/TransModel",
+    "entur/transmodel-ontology-generator"
+   ],
+   "admitidos_pert": [],
+   "nuevos_en_v2": [
+    {
+     "slug": "oeg-upm/transmodel-ontology",
+     "desc": "A repository to work on the transmodel ontology that provides support to the NeTEx model",
+     "estrellas": 13
+    },
+    {
+     "slug": "napcore-tools/web-awesome_napcore_tools",
+     "desc": "A public catalogue of mobility data tools for European transport systems",
+     "estrellas": 8
+    },
+    {
+     "slug": "haixingfang/3D-GEB-mixed-mode-model",
+     "desc": "Austenite-ferrite TransModel 2.0 for predicting austenite-ferrite phase transformations in low-alloyed steels during continuous cooling, isothermal or thermal cycling using a Gibbs energy balance approach.",
+     "estrellas": 4
+    },
+    {
+     "slug": "Spillgebees/Transmodel",
+     "desc": "Strongly-typed C# XML bindings for European public transport standards (NeTEx, SIRI, ...).",
+     "estrellas": 3
+    },
+    {
+     "slug": "haixingfang/3D-mixed-mode-model",
+     "desc": "Austenite-ferrite TransModel 1.0 for predicting austenite-ferrite phase transformations in Fe-C-Mn alloys during continuous cooling under a mixed-mode interfacial condition.",
+     "estrellas": 3
+    },
+    {
+     "slug": "noi-techpark/transmodel-api",
+     "desc": "Transmodel (NeTEx and SIRI) wrapper for Open Data Hub",
+     "estrellas": 2
+    },
+    {
+     "slug": "dbinfrago/station-vocabularies",
+     "desc": "Linked data vocabularies for describing passenger railway stations, following the NeTEx/Transmodel standards. (Work in progress)",
+     "estrellas": 2
+    },
+    {
+     "slug": "KDMG/tmo",
+     "desc": "A (minimal) Transmodel ontological meta-model",
+     "estrellas": 1
+    },
+    {
+     "slug": "GNaveenkumar614/Transmodel",
+     "desc": "Transmodel lidar",
+     "estrellas": 0
+    },
+    {
+     "slug": "foadmom/transmodel",
+     "desc": "",
+     "estrellas": 0
+    },
+    {
+     "slug": "Henningzen/clj-transmodel",
+     "desc": "Public transport standards NeTEx, SIRI (ET, SX, VM) under CEN/TC 278, Transmodel reference model (EN 12896)",
+     "estrellas": 0
+    },
+    {
+     "slug": "flowsta/transmodel-ontology",
+     "desc": "testing with transmodel ontology, check github.com/oeg-upm/transmodel-ontology for published version",
+     "estrellas": 0
+    },
+    {
+     "slug": "ReiseNavet/transmodel-onto",
+     "desc": "Java code to generate a Transmodel ontology in OWL from a UML class model. ",
+     "estrellas": 0
+    },
+    {
+     "slug": "josejuniortransmodel/coleta-dashboard",
+     "desc": "Site de Coleta da Transmodel",
+     "estrellas": 0
+    },
+    {
+     "slug": "cran/TransModel",
+     "desc": ":exclamation: This is a read-only mirror of the CRAN R package repository.  TransModel — Fit Linear Transformation Models for Right Censored Data  ",
+     "estrellas": 0
+    },
+    {
+     "slug": "openTdataCH/transmodel_mock",
+     "desc": "A mockup for a possible tracking of Transmodel PR",
+     "estrellas": 0
+    },
+    {
+     "slug": "audunven/transmodel-onto",
+     "desc": "",
+     "estrellas": 0
+    },
+    {
+     "slug": "BredeD/transmodel-site",
+     "desc": "Working copy of the new Transmodel Ecosystem site — will move to TransmodelEcosystem org after review.",
+     "estrellas": 0
+    },
+    {
+     "slug": "UM-KGPI/transmodel-html",
+     "desc": "Transmodel v6.2 Enterprise Architect HTML export, published for the NAPCORE Helpdesk",
+     "estrellas": 0
+    },
+    {
+     "slug": "ma-garcia/transmodel-ontologies",
+     "desc": "",
+     "estrellas": 0
+    },
+    {
+     "slug": "juliuste/transmodel-schemas",
+     "desc": "HTML renderings of the transmodel standard XSDs",
+     "estrellas": 0
+    },
+    {
+     "slug": "Xls1994/TransModel",
+     "desc": "",
+     "estrellas": 0
+    },
+    {
+     "slug": "entur/transmodel-ontology-generator",
+     "desc": "Generator and generated Turtle output for the Transmodel v6.2 base ontology, browsable via GitHub Pages",
+     "estrellas": 0
+    }
+   ]
+  },
+  "DATEX II": {
+   "admitidos_v2": [
+    "malkreide/swiss-road-mobility-mcp",
+    "hupe1980/datex2",
+    "MobilithekDE/AFIR-DATEX-II-Recharging-Profil",
+    "cdvcz/datex2",
+    "DATEX-II-EU/DatexII",
+    "SaturnEclipseUK/DATEXIIToolkitJava",
+    "KoDesigns/open-apis",
+    "KFergusonUK/StreetWorks-SDK",
+    "Graphmasters/nap-roadworks-viewer",
+    "DATEX-II-EU/UF2024-Hands-On-Journey",
+    "SaturnEclipseUK/DATEXIIToolkitCS",
+    "CarregaErvilhas/nap-dashboard",
+    "jonas-jaderberg/jsonschema",
+    "e-clearing-net/OCHP-DATEX2-Converter",
+    "juherr/datex4j",
+    "miles-no/datex-azure",
+    "hubject/oicp-datex-II-converter",
+    "DATEX-II-EU/UF2024-DATEX-II-Future",
+    "harshal0001/datex2-road-weather-adapter",
+    "DATEX-II-EU/datex-ii-eu.github.io",
+    "OpenChargingCloud/WWCP_DatexII",
+    "Adewra/DATEXII",
+    "Graphmasters/datex2-rtti-profiles",
+    "parking-data-standards/apds-to-datex2",
+    "DATEX-II-EU/Profiles",
+    "DATEX-II-EU/Extensions",
+    "tamtamresearch-d2v3/cz-ndic_d2-common",
+    "pvojnisek/datex2-hungary-map"
+   ],
+   "admitidos_pert": [
+    "malkreide/swiss-road-mobility-mcp",
+    "hupe1980/datex2"
+   ],
+   "nuevos_en_v2": [
+    {
+     "slug": "MobilithekDE/AFIR-DATEX-II-Recharging-Profil",
+     "desc": "Datenmodell für die Bereitstellung von Daten bzgl. Ladeinfrastruktur gemäß AFIR",
+     "estrellas": 15
+    },
+    {
+     "slug": "cdvcz/datex2",
+     "desc": "DATEX II for Java",
+     "estrellas": 11
+    },
+    {
+     "slug": "DATEX-II-EU/DatexII",
+     "desc": "Main repository for issues and bugs for the DATEXII standard",
+     "estrellas": 3
+    },
+    {
+     "slug": "SaturnEclipseUK/DATEXIIToolkitJava",
+     "desc": "DATEX II Toolkit written in Java that can be used to consume DATEX II data published from the UK National Traffic Information System.",
+     "estrellas": 3
+    },
+    {
+     "slug": "KoDesigns/open-apis",
+     "desc": "Collected open APIs and data standards — DATEX II, YR, Ruter/Entur, and more.",
+     "estrellas": 2
+    },
+    {
+     "slug": "KFergusonUK/StreetWorks-SDK",
+     "desc": "Python SDK for street works & roadworks data through one common model — UK (all four nations), Europe (DATEX II), US (WZDx), Australia, New Zealand, and more. Verification-first, typed, sync + async.",
+     "estrellas": 2
+    },
+    {
+     "slug": "Graphmasters/nap-roadworks-viewer",
+     "desc": "Check DATEX II roadworks and road-closure feeds from National Access Points in your browser: XML, schema and profile checks, TISA RTTI 5-Star ceilings, OpenStreetMap matching and lane-level passability. Docs: https://graphmasters.github.io/nap-roadworks-viewer/docs/",
+     "estrellas": 2
+    },
+    {
+     "slug": "DATEX-II-EU/UF2024-Hands-On-Journey",
+     "desc": "Building the Future: A Hands-On Journey Through DATEX II",
+     "estrellas": 1
+    },
+    {
+     "slug": "SaturnEclipseUK/DATEXIIToolkitCS",
+     "desc": "DATEX II Toolkit written in C# that can be used to consume DATEX II data published from the UK National Traffic Information System.",
+     "estrellas": 1
+    },
+    {
+     "slug": "CarregaErvilhas/nap-dashboard",
+     "desc": "Portuguese EV charging network analysis: NAP MOBI.E (DATEX II), MOBI.E OPC tariffs, DGEG registries. Interactive dashboard + reusable skill.",
+     "estrellas": 1
+    },
+    {
+     "slug": "jonas-jaderberg/jsonschema",
+     "desc": "Test DATEX II json schema",
+     "estrellas": 1
+    },
+    {
+     "slug": "e-clearing-net/OCHP-DATEX2-Converter",
+     "desc": "Converter for OCHP 1.4 location data to DATEX II v3",
+     "estrellas": 1
+    },
+    {
+     "slug": "juherr/datex4j",
+     "desc": "Modern Java toolkit for DATEX II (v2/v3): parsing, serialization, validation, and model APIs.",
+     "estrellas": 1
+    },
+    {
+     "slug": "miles-no/datex-azure",
+     "desc": "Traffic related data analysis using Datex II and Microsoft Azure.",
+     "estrellas": 1
+    },
+    {
+     "slug": "hubject/oicp-datex-II-converter",
+     "desc": "",
+     "estrellas": 1
+    },
+    {
+     "slug": "DATEX-II-EU/UF2024-DATEX-II-Future",
+     "desc": "",
+     "estrellas": 1
+    },
+    {
+     "slug": "harshal0001/datex2-road-weather-adapter",
+     "desc": "Converts Bavaria's road-weather data (SWS road stations, DWD, LoRaWAN, OpenWeatherMap) into XSD-validated European DATEX II v3, fusing sources per field with provenance. FastAPI service with a map dashboard.",
+     "estrellas": 1
+    },
+    {
+     "slug": "DATEX-II-EU/datex-ii-eu.github.io",
+     "desc": "DATEX II Documentation",
+     "estrellas": 0
+    },
+    {
+     "slug": "OpenChargingCloud/WWCP_DatexII",
+     "desc": "WWCP <> Datex II",
+     "estrellas": 0
+    },
+    {
+     "slug": "Adewra/DATEXII",
+     "desc": "DATEX II Transport Information Exchange Client",
+     "estrellas": 0
+    },
+    {
+     "slug": "Graphmasters/datex2-rtti-profiles",
+     "desc": "DATEX II v3.7 profile for roadworks, closures and alternative routes, and a Go module that converts DATEX II v2 into it.",
+     "estrellas": 0
+    },
+    {
+     "slug": "parking-data-standards/apds-to-datex2",
+     "desc": "explorative playground with use cases to examine bidirectional representability between APDS and DATEX II",
+     "estrellas": 0
+    },
+    {
+     "slug": "DATEX-II-EU/Profiles",
+     "desc": "Profiles for the DATEX II model",
+     "estrellas": 0
+    },
+    {
+     "slug": "DATEX-II-EU/Extensions",
+     "desc": "Extensions for the DATEX II model",
+     "estrellas": 0
+    },
+    {
+     "slug": "tamtamresearch-d2v3/cz-ndic_d2-common",
+     "desc": "DATEX II Situation Publication – Běžné dopravní informace",
+     "estrellas": 0
+    },
+    {
+     "slug": "pvojnisek/datex2-hungary-map",
+     "desc": "Interactive map of Hungarian road network using DATEX II data - 14,476 POIs with FastAPI + Leaflet.js",
+     "estrellas": 0
+    }
+   ]
+  },
+  "IATA ONE Order": {
+   "admitidos_v2": [
+    "samdengler/verified-air",
+    "vibecoders1/iata-one-order"
+   ],
+   "admitidos_pert": [
+    "samdengler/verified-air"
+   ],
+   "nuevos_en_v2": [
+    {
+     "slug": "vibecoders1/iata-one-order",
+     "desc": "",
+     "estrellas": 1
+    }
+   ]
+  },
+  "EDIFACT PNR": {
+   "admitidos_v2": [
+    "adamf/jetway"
+   ],
+   "admitidos_pert": [
+    "adamf/jetway"
+   ],
+   "nuevos_en_v2": []
+  }
+ },
+ "siri_admitidas_por_v2": [
+  "Yue-Yang/ChatGPT-Siri",
+  "SirilLM/siri-llm",
+  "plamoni/SiriProxy",
+  "yushu-ing/MacOverseas",
+  "kopiro/siriwave",
+  "Daiyimo/Access-chatGPT-in-Siri",
+  "sdkcarlos/artyom.js",
+  "stefanceriu/SCSiriWaveformView",
+  "kevinzhow/Waver",
+  "alexander-akhmetov/python-shortcuts",
+  "motis-project/motis",
+  "applidium/Cracking-Siri"
+ ],
+ "siri_denominador": 30
+}

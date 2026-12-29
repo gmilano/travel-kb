@@ -1,0 +1,277 @@
+{
+ "clase": "SIRI-29",
+ "denominador_negativos": 29,
+ "positivos": [
+  "motis-project/motis"
+ ],
+ "gate_132_independencia": "filas de search/repositories; etiquetas a mano",
+ "gate_134_dificiles": 11,
+ "gate_134_tasa": 0.3793103448275862,
+ "siri_en_vocab_capa": true,
+ "falso_positivo_por_filtro": {
+  "pertenece() (la de la 108)": {
+   "fp": 0,
+   "tasa_fp": 0.0,
+   "fp_slugs": [],
+   "recupera_positivo": 0
+  },
+  "pertenece_v2 (17 terminos)": {
+   "fp": 11,
+   "tasa_fp": 0.3793103448275862,
+   "fp_slugs": [
+    "Yue-Yang/ChatGPT-Siri",
+    "SirilLM/siri-llm",
+    "plamoni/SiriProxy",
+    "yushu-ing/MacOverseas",
+    "kopiro/siriwave",
+    "Daiyimo/Access-chatGPT-in-Siri",
+    "sdkcarlos/artyom.js",
+    "stefanceriu/SCSiriWaveformView",
+    "kevinzhow/Waver",
+    "alexander-akhmetov/python-shortcuts",
+    "applidium/Cracking-Siri"
+   ],
+   "recupera_positivo": 0
+  },
+  "pertenece_v2 (11 descontaminados)": {
+   "fp": 0,
+   "tasa_fp": 0.0,
+   "fp_slugs": [],
+   "recupera_positivo": 0
+  },
+  "capa_de() SOLA": {
+   "fp": 11,
+   "tasa_fp": 0.3793103448275862,
+   "fp_slugs": [
+    "Yue-Yang/ChatGPT-Siri",
+    "SirilLM/siri-llm",
+    "plamoni/SiriProxy",
+    "yushu-ing/MacOverseas",
+    "kopiro/siriwave",
+    "Daiyimo/Access-chatGPT-in-Siri",
+    "sdkcarlos/artyom.js",
+    "stefanceriu/SCSiriWaveformView",
+    "kevinzhow/Waver",
+    "alexander-akhmetov/python-shortcuts",
+    "applidium/Cracking-Siri"
+   ],
+   "recupera_positivo": 1
+  },
+  "COMPUESTO v2(11) OR capa": {
+   "fp": 11,
+   "tasa_fp": 0.3793103448275862,
+   "fp_slugs": [
+    "Yue-Yang/ChatGPT-Siri",
+    "SirilLM/siri-llm",
+    "plamoni/SiriProxy",
+    "yushu-ing/MacOverseas",
+    "kopiro/siriwave",
+    "Daiyimo/Access-chatGPT-in-Siri",
+    "sdkcarlos/artyom.js",
+    "stefanceriu/SCSiriWaveformView",
+    "kevinzhow/Waver",
+    "alexander-akhmetov/python-shortcuts",
+    "applidium/Cracking-Siri"
+   ],
+   "recupera_positivo": 1
+  }
+ },
+ "etiquetas": [
+  {
+   "slug": "homebridge/homebridge",
+   "oro": false,
+   "desc": "HomeKit support for the impatient."
+  },
+  {
+   "slug": "NSRingo/iRingo",
+   "oro": false,
+   "desc": "解锁完整的 Apple功能和集成服务"
+  },
+  {
+   "slug": "omlahore/RemoveMacAI",
+   "oro": false,
+   "desc": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone."
+  },
+  {
+   "slug": "DopplerHQ/awesome-bots",
+   "oro": false,
+   "desc": "The most awesome list about bots ⭐️🤖"
+  },
+  {
+   "slug": "Yue-Yang/ChatGPT-Siri",
+   "oro": false,
+   "desc": "Shortcuts for Siri using ChatGPT API, supports continuous conversations, configure the API key & save chat records. 由 ChatGPT API 模型驱动的智能 Siri，支持连续对话，配置API key，配置系统prompt，保存聊天记录。"
+  },
+  {
+   "slug": "SirilLM/siri-llm",
+   "oro": false,
+   "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
+  },
+  {
+   "slug": "homebridge/hap-nodejs",
+   "oro": false,
+   "desc": "Node.js implementation of the HomeKit Accessory Protocol (HAP)"
+  },
+  {
+   "slug": "homebridge/docker-homebridge",
+   "oro": false,
+   "desc": "Homebridge Docker. HomeKit support for the impatient using Docker on x86_64, Raspberry Pi (ARM64). Includes ffmpeg + libfdk-aac. "
+  },
+  {
+   "slug": "plamoni/SiriProxy",
+   "oro": false,
+   "desc": "A (tampering) proxy server for Apple's Siri"
+  },
+  {
+   "slug": "yushu-ing/MacOverseas",
+   "oro": false,
+   "desc": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)"
+  },
+  {
+   "slug": "kopiro/siriwave",
+   "oro": false,
+   "desc": "The Apple® Siri wave-form replicated in a JS library."
+  },
+  {
+   "slug": "SiriusScan/Sirius",
+   "oro": false,
+   "desc": ""
+  },
+  {
+   "slug": "Daiyimo/Access-chatGPT-in-Siri",
+   "oro": false,
+   "desc": "chatGPT全方面接入指南"
+  },
+  {
+   "slug": "EvanBacon/expo-apple-targets",
+   "oro": false,
+   "desc": "Config Plugin to setup Apple targets"
+  },
+  {
+   "slug": "sdkcarlos/artyom.js",
+   "oro": false,
+   "desc": "A voice control - voice commands - speech recognition and speech synthesis javascript library. Create your own siri,google now or cortana with Google Chrome within your website."
+  },
+  {
+   "slug": "sirixdb/sirix",
+   "oro": false,
+   "desc": "Open-source bitemporal database for JSON and XML. Every commit is an immutable revision: query any past state, diff any two revisions field by field, and undo changes, including AI agents' edits. Embeddable Java library or REST server."
+  },
+  {
+   "slug": "sirius-db/sirius",
+   "oro": false,
+   "desc": "GPU-native SQL engine"
+  },
+  {
+   "slug": "stefanceriu/SCSiriWaveformView",
+   "oro": false,
+   "desc": "UIView subclass that reproduces the waveform effect seen in Siri on iOS 7."
+  },
+  {
+   "slug": "toblum/McLighting",
+   "oro": false,
+   "desc": "The ESP8266 based multi-client lighting gadget"
+  },
+  {
+   "slug": "Luligu/matterbridge",
+   "oro": false,
+   "desc": "Matterbridge plugin manager for Matter"
+  },
+  {
+   "slug": "mhogomchungu/sirikali",
+   "oro": false,
+   "desc": "A Qt/C++ GUI front end to sshfs, ecryptfs-simple, cryfs, gocryptfs, securefs, fscrypt and encfs"
+  },
+  {
+   "slug": "darkalfx/requestrr",
+   "oro": false,
+   "desc": "Requestrr is a chatbot used to simplify using services like Sonarr/Radarr/Ombi via the use of chat. Current platform is Discord only, but the bot was built around the ideology of quick adaptation for new features as well as new platforms."
+  },
+  {
+   "slug": "kevinzhow/Waver",
+   "oro": false,
+   "desc": "Siri like waver"
+  },
+  {
+   "slug": "vinhnx/Clendar",
+   "oro": false,
+   "desc": "Clendar - Minimal Calendar app. Written in SwiftUI."
+  },
+  {
+   "slug": "alexander-akhmetov/python-shortcuts",
+   "oro": false,
+   "desc": "Create Siri Shortcuts with Python"
+  },
+  {
+   "slug": "motis-project/motis",
+   "oro": true,
+   "desc": "multimodal routing, geocoding, and map tiles"
+  },
+  {
+   "slug": "MontanaFlossCo/Flint",
+   "oro": false,
+   "desc": "The Flint framework for building apps on Apple platforms using Feature Driven Development"
+  },
+  {
+   "slug": "homebridge-plugins/homebridge-govee",
+   "oro": false,
+   "desc": "Homebridge plugin to integrate Govee devices into HomeKit."
+  },
+  {
+   "slug": "applidium/Cracking-Siri",
+   "oro": false,
+   "desc": "Files we used to reverse-engineer Siri"
+  },
+  {
+   "slug": "parker-stephens/siriusxm-activator",
+   "oro": false,
+   "desc": ""
+  }
+ ],
+ "estratificado": {
+  "pertenece() (la de la 108)": {
+   "fp_dificiles": 0,
+   "n_dificiles": 11,
+   "fp_faciles": 0,
+   "n_faciles": 18
+  },
+  "pertenece_v2 (17 terminos)": {
+   "fp_dificiles": 11,
+   "n_dificiles": 11,
+   "fp_faciles": 0,
+   "n_faciles": 18
+  },
+  "pertenece_v2 (11 descontaminados)": {
+   "fp_dificiles": 0,
+   "n_dificiles": 11,
+   "fp_faciles": 0,
+   "n_faciles": 18
+  },
+  "capa_de() SOLA": {
+   "fp_dificiles": 11,
+   "n_dificiles": 11,
+   "fp_faciles": 0,
+   "n_faciles": 18
+  },
+  "COMPUESTO v2(11) OR capa": {
+   "fp_dificiles": 11,
+   "n_dificiles": 11,
+   "fp_faciles": 0,
+   "n_faciles": 18
+  }
+ },
+ "dificiles_slugs": [
+  "Yue-Yang/ChatGPT-Siri",
+  "SirilLM/siri-llm",
+  "plamoni/SiriProxy",
+  "yushu-ing/MacOverseas",
+  "kopiro/siriwave",
+  "Daiyimo/Access-chatGPT-in-Siri",
+  "sdkcarlos/artyom.js",
+  "stefanceriu/SCSiriWaveformView",
+  "kevinzhow/Waver",
+  "alexander-akhmetov/python-shortcuts",
+  "applidium/Cracking-Siri"
+ ],
+ "gate_134_nota": "0,3793 < 0,50 declara la clase FACIL, pero los 11 que comparten token son exactamente los 11 falsos positivos: la clase es BIMODAL y el gate promedia dos poblaciones. Se estratifica en vez de aflojar el bar."
+}
