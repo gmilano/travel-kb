@@ -1,0 +1,51 @@
+{
+ "slugs_distintos": 1954,
+ "slugs_distintos_minuscula": 1949,
+ "difieren_solo_en_caja": 5,
+ "filas_de_tabla_que_citan_slug": 4122,
+ "por_fichero": {
+  "agents/top.md": 962,
+  "agents/trending.md": 460,
+  "repos/foundations.md": 1007,
+  "repos/trending.md": 629,
+  "verticals/solutions.md": 323,
+  "intel/market.md": 280,
+  "intel/trends.md": 171,
+  "compose/patterns.md": 457
+ },
+ "patron_maximo": 202,
+ "patron_siguiente": 203,
+ "patrones_distintos": 187,
+ "huecos_en_la_serie_de_patrones": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "obligacion_maxima": 142,
+ "obligacion_siguiente": 143,
+ "ruido_maximo_ESTRICTO": 1901,
+ "ruido_lecturas_ESTRICTAS": 235,
+ "control_negativo_patron_debe_ser_vacio": [],
+ "control_positivo_patron_debe_traer_202_y_143": [
+  "202",
+  "143"
+ ],
+ "market_cabeceras_opportunities": 1,
+ "market_cabeceras_region": {
+  "North America": 1,
+  "EMEA": 1,
+  "APAC": 1,
+  "LATAM": 1
+ },
+ "menciones_NOASSERTION": 619,
+ "frases_sin_fichero": 241
+}
