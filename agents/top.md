@@ -6866,7 +6866,7 @@ los tres encuentra permiso en una mayoría de los feeds que lo declaran de algú
 declara (obligación 110): `feed_license` declara ORIGEN y términos de publicación; NO es por sí solo una
 autorización de uso comercial en producto cerrado.**
 
-## 2026-12-28 — pasada 96: **el locus que decide no es un canal nuevo, es el que esta KB escribió en la pasada 75 y nunca implementó** — seis agentes resueltos por manifiesto, y el campo `license` de la API falla en 7 de 10
+## 2026-12-29 — pasada 96: **el locus que decide no es un canal nuevo, es el que esta KB escribió en la pasada 75 y nunca implementó** — seis agentes resueltos por manifiesto, y el campo `license` de la API falla en 7 de 10
 
 > Esta sección se escribe después de arreglar el lector (`95-D1`, `95-D2`) y de medirlo contra
 > el de la 95 **sobre los mismos bytes** (`compose/pasada96_comparador.py`), no de leer su

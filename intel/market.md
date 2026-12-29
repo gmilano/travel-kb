@@ -3869,7 +3869,7 @@ muestra transversal, **12 de 28 (`D3''`) traen `urls.license` en el CATÁLOGO** 
 es el caso canadiense leído— y **0 traen `licenses.txt` dentro del zip**. **El permiso lo afirma un tercero,
 no el productor.**
 
-### Añadido pasada 96 (2026-12-28) — **la región es la ÚNICA puntuable del plano, y lo que mide es una consultora**
+### Añadido pasada 96 (2026-12-29) — **la región es la ÚNICA puntuable del plano, y lo que mide es una consultora**
 
 🥇🥇🥇 **North America es la única de las cuatro que alcanza el `n_min_adopcion = 30` sellado**
 (`E5 = 31`; EMEA 12, APAC 21, LATAM 13). Y sobre ese denominador la tasa de la columna
@@ -8009,7 +8009,7 @@ publica, y NO autoriza por sí solo un producto cerrado.**
 ⚠️ **`G94-2` sigue abierto y no lo toca esta pasada:** las 7 fuentes austríacas sin código de país siguen
 infracontando EMEA en el catálogo. **El `136` sigue siendo SUELO.**
 
-### Añadido pasada 96 (2026-12-28) — **la región del único `attributions.txt` del mundo medido, y la que peor baja por el canal**
+### Añadido pasada 96 (2026-12-29) — **la región del único `attributions.txt` del mundo medido, y la que peor baja por el canal**
 
 **`E1 = 771`** feeds GTFS elegibles en el censo (**54 países**: ES 154, IT 78, FR 77, SE 59,
 DE 45, GB 43…). Es el segundo sustrato del mundo y **el más fragmentado por jurisdicción**.
@@ -11727,7 +11727,7 @@ el censo de caducidad, con un espejo que responde.**
 transversal de 28 no estratificó por región** (`G95-6`), así que la columna `feed_license` está medida
 globalmente y **no** por región. **Un hueco declarado vale más que un reparto a ojo (obligación 59).**
 
-### Añadido pasada 96 (2026-12-28) — **el único `feed_license` con valor del mundo está aquí, y lo publica una empresa de Oregón**
+### Añadido pasada 96 (2026-12-29) — **el único `feed_license` con valor del mundo está aquí, y lo publica una empresa de Oregón**
 
 **`E1 = 93`** feeds GTFS elegibles (**12 países**: AU 36, IN 19, MY 10, NZ 7, ID 6, SG 4…).
 Canal: `E3/E2 = 33/45 = 73,33 %`. **`E5 = 21`** ⇒ 🔴 **INPUNTUABLE por cuarta pasada
@@ -15734,7 +15734,7 @@ NADIE en el mundo lo lee todavía (`G94-5` extendido a un TERCER artefacto) y qu
 herramientas SÍ encuentra es `feed_license`.** ⇒ **La recomendación cambia: publíquense LOS DOS** — `feed_license`
 porque es lo que hoy se lee, y `licenses.txt` porque es lo que la norma pide. **Coste: dos líneas de CSV.**
 
-### Añadido pasada 96 (2026-12-28) — 🥇🥇🥇 **cuatro pasadas llamándolo «hueco», y el hueco es LA POBLACIÓN: `E1 = 31` en el censo MUNDIAL**
+### Añadido pasada 96 (2026-12-29) — 🥇🥇🥇 **cuatro pasadas llamándolo «hueco», y el hueco es LA POBLACIÓN: `E1 = 31` en el censo MUNDIAL**
 
 **Éste es el hallazgo regional de la pasada, y cambia la naturaleza de la deuda.**
 
@@ -21066,7 +21066,7 @@ de las pasadas anteriores y **no se reponderan con éstas.**
 
 | magnitud | cifra | fuente y fecha |
 |---|---|---|
-| feeds GTFS **enumerados** en el censo mundial, elegibles | **1.863** | `mdb-csv/sources.csv`, leído 2026-12-28 |
+| feeds GTFS **enumerados** en el censo mundial, elegibles | **1.863** | `mdb-csv/sources.csv`, leído 2026-12-29 |
 | filas totales del censo (todos los tipos y estados) | **3.794** | ídem. 🔴 La 95 registró **3.795**: una fila de diferencia que esta pasada **no explica** |
 | descartadas por `data_type ≠ gtfs` | 1.145 | ídem |
 | descartadas por `status` deprecado/inactivo | 601 + 185 | ídem |
@@ -21103,7 +21103,7 @@ América Latina: describe qué parte de él ha catalogado un proyecto norteameri
 | **`G96-7`** | **El directorio `LICENSES/` no se puede LISTAR desde este entorno** (`gh api .../contents` es 403) | Las cuatro licencias halladas en `transitous` son un **SUELO, no un inventario**. Puede haber más |
 | **`G96-8`** | **La fila de diferencia del censo (3.794 contra los 3.795 de la 95)** | Un feed de diferencia en un mes. **No se presenta como hallazgo porque no se midió la causa**, pero queda anotado para que nadie lo descubra como novedad |
 
-## Pasada 96 (2026-12-28) — lectura cruzada de regiones
+## Pasada 96 (2026-12-29) — lectura cruzada de regiones
 
 | región | lo que deja esta pasada |
 |---|---|
@@ -21133,6 +21133,24 @@ positivo por anclar a la cadena suelta; esta pasada lo evita **por construcción
 ✅ **Vocabulario regional CERRADO respetado**: las cuatro regiones con feeds reciben inserción;
 `Global` **no la recibe**, porque no es un cajón de sastre (regla sellada en el sobre).
 
+🔴 **UNA CORRECCIÓN DE FECHA QUE ES, ELLA MISMA, UN DEFECTO DEL REGISTRO.** Esta pasada corrió
+el **2026-12-29** (00:32 UTC) y se escribió primero con fecha **2026-12-28**, por copiar la
+cadena que ya estaba en los ficheros. Medido antes de corregir: **las pasadas 89 a 95 comparten
+TODAS la fecha `2026-12-28`** — ocho pasadas bajo un solo día. 🔑 **Un `trending.md` append-only
+cuyas secciones comparten fecha no registra una tendencia: registra un lote.** Corregidas **20
+líneas de esta pasada** (y sólo de ésta: las cabeceras de la 95 y anteriores quedan intactas,
+comprobado en el diff). **Se declara en vez de aprovechar la ambigüedad de la medianoche UTC.**
+
+🔴 **Y la corrección tropezó con el propio invariante, que tenía razón.** Al redatar se cambió
+también el `updated:` de los ocho frontmatter, y **la puerta pasó a `VERDE 9 - ROJO 6`**: el
+`updated:` es una línea que **ya existía en el commit del sello**, así que modificarla cuenta
+como **BORRADO** en dos ficheros declarados **APPEND-ONLY**. 🔑 **El chequeo 4 hizo exactamente
+su trabajo.** Se revirtieron los ocho `updated:` y se restauró **CERO borrados** (`VERDE 12 -
+ROJO 3`). ⇒ **Queda declarado el hueco: los ocho frontmatter dicen `updated: 2026-12-28` y las
+secciones de esta pasada dicen `2026-12-29`.** **Se prefiere un día de desfase en la metadata
+antes que un borrado en un fichero append-only**, y la decisión se escribe aquí para que la 97
+no la descubra como una incoherencia.
+
 🔴 **LA PUERTA CIERRA EN VERDE 12 - ROJO 3, Y LOS TRES ROJOS SE PUBLICAN:**
 - **Chequeo 7 (11 rojos):** son **rutas**, no slugs (`LICENSES/MIT.txt`, `.reuse/dep5`,
   `website/data/*.json`, `ansible/roles/...`). **`89-D7` de `retail` en su CUARTA forma** —ruta
@@ -21144,7 +21162,7 @@ positivo por anclar a la cadena suelta; esta pasada lo evita **por construcción
   REFUTADA**. Ver `intel/trends.md` §730.
 - ✅ **SEIS chequeos estaban apuntando a la pasada ANTERIOR (`96-D9`), y se reapuntaron:** el 13
   (vocabulario de denominadores `D1`/`D2'`/`D3''` en vez de los `E1`–`E5` sellados), los 3, 4 y 5
-  (clavados a `Añadido pasada 95`, `## 2026-12-28 — pasada 95:` y `G95-1..8`), el 8 (vigilaba el
+  (clavados a `Añadido pasada 95`, `## 2026-12-29 — pasada 95:` y `G95-1..8`), el 8 (vigilaba el
   sello de la 95 y dejaba el mío sin vigilar) y el 9 (`Serie de ruido #35`).
   🥇 **El 9 destapó un defecto REAL: había corrido la sonda de ruido y NO había escrito el rótulo
   vivo `Serie de ruido #36` en ningún fichero de contenido. La pasada 97 habría re-emitido el
@@ -21153,7 +21171,7 @@ positivo por anclar a la cadena suelta; esta pasada lo evita **por construcción
 ## Regional-insert pointer — pasada 97
 
 Las cuatro regiones de la pasada 96 están escritas **dentro** del bloque único
-`## Opportunities by region`, una `### Añadido pasada 96 (2026-12-28)` al final de cada
+`## Opportunities by region`, una `### Añadido pasada 96 (2026-12-29)` al final de cada
 `### <Región>`, insertadas **de abajo hacia arriba** por
 `compose/pasada96_insercion_regional.py`, que **mide las cinco fronteras en el fichero vivo
 antes de escribir y aborta si su propia CABECERA ya existe**.

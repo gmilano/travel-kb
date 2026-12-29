@@ -103,7 +103,7 @@ for p in FILES:
         for m in re.finditer(r'^###\s+(?:Añadido pasada 96[^—]*—\s*)?([A-Z][A-Za-z ]+):', expr):
             pass
 for i, l in enumerate(mk):
-    m = re.match(r'^### Añadido pasada 96 \(2026-12-28\) — (.+):\s*$', l)
+    m = re.match(r'^### Añadido pasada 96 \(2026-12-29\) — (.+):\s*$', l)
     if m and m.group(1) not in VOC:
         malas.add(m.group(1))
 if malas:
@@ -115,7 +115,7 @@ else:
 for p in ["agents/trending.md", "repos/trending.md"]:
     a, d = ns.get(p, (0, 0))
     cab = [i + 1 for i, l in enumerate(open(p, encoding="utf-8").read().split("\n"))
-           if l.startswith("## 2026-12-28 — pasada 96:")]
+           if l.startswith("## 2026-12-29 — pasada 96:")]
     if d > 0:
         ko(4, f"{p}: {d} lineas BORRADAS en un fichero APPEND-ONLY")
     elif len(cab) != 1:
@@ -259,7 +259,7 @@ CONTEXTO_FEED = ["feed", "espejo", "adopcion", "adopción", "licenses.txt", "fee
 # 🔴 `96-D9` TIENE MAS ALCANCE DEL QUE PARECIA. Al correr la puerta sobre el texto
 # de esta pasada se vio que NO era solo el chequeo 13: los chequeos 3, 4, 5 y 9
 # venian TAMBIEN clavados a las cadenas de la 95 (`Añadido pasada 95`,
-# `## 2026-12-28 — pasada 95:`, `G95-1..8`, `Serie de ruido #35`). Pasaban en VERDE
+# `## 2026-12-29 — pasada 95:`, `G95-1..8`, `Serie de ruido #35`). Pasaban en VERDE
 # **validando la pasada ANTERIOR**, que es peor que fallar: da garantia falsa.
 # 🔑 Un chequeo heredado verbatim no es neutral respecto de la pasada que lo corre.
 # Los cinco quedan apuntados a la 96.

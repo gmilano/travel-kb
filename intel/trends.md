@@ -20319,7 +20319,7 @@ nombres de (b)** · **las 21 columnas de (a) sin columna de URL** · **las conce
    es más urgente: `families_in()` no lee `PROPIETARIO` ni `TODOS LOS DERECHOS RESERVADOS`, y LATAM acaba de
    entrar en este plano con 20 feeds.**
 
-## 726. 🥇🥇🥇 **El permiso NO viaja dentro del feed: lo que viaja es la plantilla CSV de UN proveedor, y está vacía.** `feed_license` con valor efectivo = **0 de `E5` = 77** — 2026-12-28, pasada 96
+## 726. 🥇🥇🥇 **El permiso NO viaja dentro del feed: lo que viaja es la plantilla CSV de UN proveedor, y está vacía.** `feed_license` con valor efectivo = **0 de `E5` = 77** — 2026-12-29, pasada 96
 
 La 95 tituló *«el permiso SÍ viaja dentro del feed por un campo que la norma NO define»* sobre
 `feed_license` **6 de 17**, y nominó `G95-5` —*«se detectó la COLUMNA; nadie ha leído los
@@ -20370,7 +20370,7 @@ resolverlo están sin usar (**0/109** y **1/109**) y el campo extraoficial que p
 está **vacío en 16 de los 17** casos en que aparece. **Presupuéstese un acuerdo por proveedor de
 datos, no un chequeo automático.** ⇒ `Patrón 121`.
 
-## 727. 🥇🥇🥇 **El espejo del censo mundial no es un canal con una tasa: es una FUNCIÓN ESCALÓN en el id del feed** — y por eso el 97,73 % de la 95 era una propiedad de su muestra — 2026-12-28, pasada 96
+## 727. 🥇🥇🥇 **El espejo del censo mundial no es un canal con una tasa: es una FUNCIÓN ESCALÓN en el id del feed** — y por eso el 97,73 % de la 95 era una propiedad de su muestra — 2026-12-29, pasada 96
 
 `96-P1(a)` selló *«el espejo vuelve a sostener la pasada, clase ≥ 85 % sobre `E2`»*. **REFUTADA:
 111 de 166 = 66,87 %**, con `E2 = 166 ≥ 100`, es decir **puntuable**. Y la refutación es mejor
@@ -20429,7 +20429,7 @@ distinto de `'US'`**, con **4 feeds** reales detrás (City of Miami Beach, City 
 Bustang Outrider, Pahto Public Passage) — **un pipeline que agrupe por el valor crudo parte
 Estados Unidos en dos cubos**; y **`'unknown'` es un literal de 25 filas**, no un nulo.
 
-## 728. 🥇🥇 **El SEXTO locus, y éste sí es nuevo: la concesión no está en un sitio, está POR FICHERO** — `transitous` (794★) archivado «sin concesión» publica sus datos en CC0-1.0 — 2026-12-28, pasada 96
+## 728. 🥇🥇 **El SEXTO locus, y éste sí es nuevo: la concesión no está en un sitio, está POR FICHERO** — `transitous` (794★) archivado «sin concesión» publica sus datos en CC0-1.0 — 2026-12-29, pasada 96
 
 Tras implementar el locus del manifiesto (ver §729, `96-D4`), **un repositorio de 794★ seguía
 saliendo «sin concesión» con 22 grafías × 2 ramas Y 9 manifiestos**. No era ausencia: usa
@@ -20469,7 +20469,7 @@ entregable.**
 de 14.725★ es la más restrictiva de las cinco medidas, y la única que un estudio puede cerrar
 —OFBiz, Apache-2.0— tiene 805★ y **ni siquiera es de viaje**.
 
-## 729. Marcador del sobre `compose/predictions_pasada96.md` — **7 ACIERTOS · 2 REFUTADAS · 4 INPUNTUABLES** — 2026-12-28, pasada 96
+## 729. Marcador del sobre `compose/predictions_pasada96.md` — **7 ACIERTOS · 2 REFUTADAS · 4 INPUNTUABLES** — 2026-12-29, pasada 96
 
 | mitad | veredicto | medida |
 |---|---|---|
@@ -20500,7 +20500,7 @@ convirtió en no-puntuable la medición más fuerte de la pasada** (16 de 17 vac
 EQUIVOCADA para decidir si un hallazgo cualitativo cuenta.** **El hallazgo se publica; la
 predicción no se apunta.** Las dos cosas a la vez, y no se arregla relajando el umbral después.
 
-## 730. 🔧 **Diez defectos, siete de MIS PROPIOS instrumentos y seis cazados por fixtura o control antes de publicar** — y las nominaciones para la pasada 97 — 2026-12-28, pasada 96
+## 730. 🔧 **Diez defectos, siete de MIS PROPIOS instrumentos y seis cazados por fixtura o control antes de publicar** — y las nominaciones para la pasada 97 — 2026-12-29, pasada 96
 
 - **`96-D1`** El bloque de funciones heredado trae **OCHO** `def`.
   `pasada95_sonda_virginidad.py` se describe a sí mismo como **«SIETE funciones»** en sus líneas
@@ -20568,7 +20568,7 @@ predicción no se apunta.** Las dos cosas a la vez, y no se arregla relajando el
   - **chequeo 13** traía `D1`, `D2'`, `D3''` escritos a mano; esta pasada selló `E1`..`E5`, y
     acusó de «proporción sin denominador» a **tres** expresiones que **sí nombran el suyo**.
   - **chequeos 3, 4 y 5** estaban clavados a `Añadido pasada 95`,
-    `## 2026-12-28 — pasada 95:` y `G95-1..8`. **Los tres daban VERDE comprobando el texto de la
+    `## 2026-12-29 — pasada 95:` y `G95-1..8`. **Los tres daban VERDE comprobando el texto de la
     95**, que por supuesto seguía ahí. **Garantía falsa, no fallo.**
   - **chequeo 8** vigilaba que no se tocara `predictions_pasada95.md` — **el sello de la pasada
     anterior**, mientras el mío quedaba sin vigilar.

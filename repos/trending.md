@@ -13,7 +13,7 @@ updated: 2026-12-28
 
 
 
-## 2026-12-28 — pasada 96: **el espejo del censo mundial no es un canal con una tasa: es una FUNCIÓN ESCALÓN en el id del feed** — 0 % de fallo por debajo de `mdb_source_id 2600`, **97,9 % a partir de 3200**
+## 2026-12-29 — pasada 96: **el espejo del censo mundial no es un canal con una tasa: es una FUNCIÓN ESCALÓN en el id del feed** — 0 % de fallo por debajo de `mdb_source_id 2600`, **97,9 % a partir de 3200**
 
 > La 95 midió el canal espejo (`urls.latest`) en **97,73 %** y recomendó construir contra él.
 > Esta pasada lo midió sobre una **muestra aleatoria estratificada de 166 feeds sorteada del

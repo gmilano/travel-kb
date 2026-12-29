@@ -4164,7 +4164,7 @@ tercero —, **(3) `licenses.txt`** — **0 de 80**, lo que la norma pide.
 📌 **Un vertical de datos de transporte se audita con un lector de CSV, no con un abogado por fuente — pero
 sólo si el lector mira los tres sitios.**
 
-## 2026-12-28 — pasada 96: **el «Odoo» de este vertical existe, tiene 14.725★ y su licencia OBLIGA A LIBERAR EL SaaS** — `QloApps` es OSL-3.0, y esta KB no sabía nombrarla
+## 2026-12-29 — pasada 96: **el «Odoo» de este vertical existe, tiene 14.725★ y su licencia OBLIGA A LIBERAR EL SaaS** — `QloApps` es OSL-3.0, y esta KB no sabía nombrarla
 
 > La pregunta de un vertical no es *«¿qué plataforma hay?»* sino *«¿se puede personalizar con
 > AI encima y cobrar por ello?»*. Esta pasada la contesta leyendo los bytes de la licencia de

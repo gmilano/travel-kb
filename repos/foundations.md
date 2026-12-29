@@ -7027,7 +7027,7 @@ Python → `pyproject.toml` / `setup.py` · Rust → `Cargo.toml` · Java/Maven 
 clase entera de repositorios, y la ceguera APUNTA EN LA DIRECCIÓN DE «SIN LICENCIA»**, que es la lectura que más
 caro sale en un engagement.
 
-## 2026-12-28 — pasada 96: **el SEXTO locus, y éste sí es nuevo: la concesión no está en un sitio, está POR FICHERO** — `transitous` (794★) archivado «sin concesión» en realidad publica sus datos en CC0-1.0 y su código en AGPL
+## 2026-12-29 — pasada 96: **el SEXTO locus, y éste sí es nuevo: la concesión no está en un sitio, está POR FICHERO** — `transitous` (794★) archivado «sin concesión» en realidad publica sus datos en CC0-1.0 y su código en AGPL
 
 > Esta pasada implementó por fin el locus del manifiesto —que la 75 escribió y nadie programó,
 > ver `96-D4`— y al correrlo sobre el sustrato del plano apareció **un repositorio de 794★ que
@@ -7088,7 +7088,7 @@ escrito.
 | [munimtechnologies/gtfs-world-expiry](https://github.com/munimtechnologies/gtfs-world-expiry) | 0 | **Apache-2.0** — `main:LICENSE`, 11.357 B | — | Censo de caducidad de feeds. Aporta `days_left` y `feed_end_date` |
 | [raman325/aiomobilitydatabase](https://github.com/raman325/aiomobilitydatabase) | 0 | **Apache-2.0** — `main:LICENSE`, 11.342 B | — | Cliente async del censo; evita reimplementar la paginación |
 | [tilltnet/mobilityfeed](https://github.com/tilltnet/mobilityfeed) | 0 | **MIT** — `main:DESCRIPTION` (manifiesto R) | 2025-06-25 | Wrapper en R del censo. **Lo encontró la sonda de ruido `#36`** |
-| [Traewelling/transitous-licenses](https://github.com/Traewelling/transitous-licenses) | 5 | **CC0-1.0** — `main:LICENSE`, 7.048 B | 2026-12-28 | Censo de licencias de feeds, dominio público |
+| [Traewelling/transitous-licenses](https://github.com/Traewelling/transitous-licenses) | 5 | **CC0-1.0** — `main:LICENSE`, 7.048 B | 2026-12-29 | Censo de licencias de feeds, dominio público |
 | [jvde-github/AIS-catcher](https://github.com/jvde-github/AIS-catcher) | 832 | **GPL-3.0** — `main:LICENSE`, 35.149 B | 2026-12-27 | Receptor AIS (marítimo). 🔴 Mi primer lector lo dio **AGPL**: ver `96-D7` |
 | [wcampbell0x2a/asterix-rs](https://github.com/wcampbell0x2a/asterix-rs) | 15 | **MIT** — `master:LICENSE-MIT`, 1.023 B | 2025-04-27 | ASTERIX (vigilancia aérea) en Rust |
 

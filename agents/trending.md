@@ -14,7 +14,7 @@ updated: 2026-12-28
 
 
 
-## 2026-12-28 — pasada 96: **el campo que la 95 dio por «el permiso dentro del feed» es LA PLANTILLA CSV DE UN SOLO PROVEEDOR, y está VACÍA** — 17 de 17 publicados por `Trillium Solutions`, 16 de 17 sin valor
+## 2026-12-29 — pasada 96: **el campo que la 95 dio por «el permiso dentro del feed» es LA PLANTILLA CSV DE UN SOLO PROVEEDOR, y está VACÍA** — 17 de 17 publicados por `Trillium Solutions`, 16 de 17 sin valor
 
 > **Lo que cambia esta semana no es que haya más agentes: es que la afirmación central de la
 > pasada anterior no sobrevive a leer los valores.** La 95 midió *«`feed_license` 6 de 17»* y

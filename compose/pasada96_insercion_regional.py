@@ -34,7 +34,7 @@ MEDIDO_POR_LA_95_ANTES_DE_ESCRIBIR = {
 
 TEXTO = {
 "North America": """
-### Añadido pasada 96 (2026-12-28) — **la región es la ÚNICA puntuable del plano, y lo que mide es una consultora**
+### Añadido pasada 96 (2026-12-29) — **la región es la ÚNICA puntuable del plano, y lo que mide es una consultora**
 
 🥇🥇🥇 **North America es la única de las cuatro que alcanza el `n_min_adopcion = 30` sellado**
 (`E5 = 31`; EMEA 12, APAC 21, LATAM 13). Y sobre ese denominador la tasa de la columna
@@ -57,7 +57,7 @@ del mundo» es la plantilla CSV de una empresa, en blanco.**
   medida en vez de una sospecha.
 """,
 "EMEA": """
-### Añadido pasada 96 (2026-12-28) — **la región del único `attributions.txt` del mundo medido, y la que peor baja por el canal**
+### Añadido pasada 96 (2026-12-29) — **la región del único `attributions.txt` del mundo medido, y la que peor baja por el canal**
 
 **`E1 = 771`** feeds GTFS elegibles en el censo (**54 países**: ES 154, IT 78, FR 77, SE 59,
 DE 45, GB 43…). Es el segundo sustrato del mundo y **el más fragmentado por jurisdicción**.
@@ -79,7 +79,7 @@ la norma GTFS pensó para la atribución **se usa una vez en ciento nueve**.
   aquí**, y ninguno de los dos mecanismos normativos la abarata todavía.
 """,
 "APAC": """
-### Añadido pasada 96 (2026-12-28) — **el único `feed_license` con valor del mundo está aquí, y lo publica una empresa de Oregón**
+### Añadido pasada 96 (2026-12-29) — **el único `feed_license` con valor del mundo está aquí, y lo publica una empresa de Oregón**
 
 **`E1 = 93`** feeds GTFS elegibles (**12 países**: AU 36, IN 19, MY 10, NZ 7, ID 6, SG 4…).
 Canal: `E3/E2 = 33/45 = 73,33 %`. **`E5 = 21`** ⇒ 🔴 **INPUNTUABLE por cuarta pasada
@@ -102,7 +102,7 @@ debajo del umbral que esta KB lleva cuatro pasadas respetando. **Lo que sí se s
 sustrato: 93 feeds con su geografía y su canal medidos.**
 """,
 "LATAM": """
-### Añadido pasada 96 (2026-12-28) — 🥇🥇🥇 **cuatro pasadas llamándolo «hueco», y el hueco es LA POBLACIÓN: `E1 = 31` en el censo MUNDIAL**
+### Añadido pasada 96 (2026-12-29) — 🥇🥇🥇 **cuatro pasadas llamándolo «hueco», y el hueco es LA POBLACIÓN: `E1 = 31` en el censo MUNDIAL**
 
 **Éste es el hallazgo regional de la pasada, y cambia la naturaleza de la deuda.**
 
@@ -143,7 +143,7 @@ lineas = src.split("\n")
 
 # --- GUARDA DE IDEMPOTENCIA, ANCLADA A CABECERA ---------------------------
 cab_propias = [i for i, l in enumerate(lineas)
-               if re.match(r'^### Añadido pasada 96 \(2026-12-28\) — ', l)]
+               if re.match(r'^### Añadido pasada 96 \(2026-12-29\) — ', l)]
 if cab_propias:
     print(f"ABORTA: la cabecera propia ya existe en {len(cab_propias)} sitio(s): "
           f"{[i+1 for i in cab_propias]}")
