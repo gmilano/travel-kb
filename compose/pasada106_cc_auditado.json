@@ -1,0 +1,249 @@
+{
+ "106-D5": {
+  "defecto": "orden de los replaces en norm_fam; CC-BY-NC -> CC-BYNC",
+  "familia": "105-P3a y 105-D8, cerrados LOS DOS por la 105",
+  "falsos_positivos": 6
+ },
+ "clases": {
+  "CAMBIO_REAL": 9,
+  "SIN_FAMILIA_LEGIBLE": 6,
+  "ESPECIFICACION": 2,
+  "FALSO_POSITIVO_DE_NORMALIZACION": 6
+ },
+ "detalle": {
+  "CAMBIO_REAL": [
+   {
+    "slug": "0lucamarangon-qhse/green-claims-it",
+    "publicado": "CC BY 4.0",
+    "leido": "MIT",
+    "bytes": 2082,
+    "huella": "baaa13347947",
+    "ruta": "main/LICENSE",
+    "donde": "agents/top.md:4761",
+    "DIRECCION": "CC-BY -> MIT"
+   },
+   {
+    "slug": "MobilityData/mobility-database-catalogs",
+    "publicado": "CC0",
+    "leido": "Apache-2.0",
+    "bytes": 11357,
+    "huella": "58d1e17ffe51",
+    "ruta": "main/LICENSE",
+    "donde": "verticals/solutions.md:4146",
+    "DIRECCION": "CC0 -> APACHE"
+   },
+   {
+    "slug": "Mrwwwwwwww/PetWaymark",
+    "publicado": "CC-BY-4.0",
+    "leido": "Apache-2.0",
+    "bytes": 11358,
+    "huella": "cfc7749b96f6",
+    "ruta": "main/LICENSE",
+    "donde": "agents/top.md:2387",
+    "DIRECCION": "CC-BY -> APACHE"
+   },
+   {
+    "slug": "RHerAle/SkiNav",
+    "publicado": "CC-BY-SA-4.0",
+    "leido": "AGPL-3.0",
+    "bytes": 34523,
+    "huella": "0d96a4ff68ad",
+    "ruta": "main/LICENSE",
+    "donde": "agents/top.md:3260",
+    "DIRECCION": "CC-BY['SA'] -> AGPL"
+   },
+   {
+    "slug": "benct/iata-utils",
+    "publicado": "CC-BY-4.0",
+    "leido": "MIT",
+    "bytes": 1067,
+    "huella": "c91abc6e85d6",
+    "ruta": "master/LICENSE",
+    "donde": "agents/top.md:5320",
+    "DIRECCION": "CC-BY -> MIT"
+   },
+   {
+    "slug": "gtfs-zone/gtfs-zone-feed-list",
+    "publicado": "CC-BY-4.0",
+    "leido": "AGPL-3.0",
+    "bytes": 34523,
+    "huella": "0d96a4ff68ad",
+    "ruta": "main/LICENSE.txt",
+    "donde": "agents/top.md:7028",
+    "DIRECCION": "CC-BY -> AGPL"
+   },
+   {
+    "slug": "legalize-dev/legalize-eu",
+    "publicado": "CC BY 4.0",
+    "leido": "MIT",
+    "bytes": 768,
+    "huella": "125d70705ce8",
+    "ruta": "main/LICENSE",
+    "donde": "repos/foundations.md:4084",
+    "DIRECCION": "CC-BY -> MIT"
+   },
+   {
+    "slug": "open-meteo/open-meteo",
+    "publicado": "CC BY",
+    "leido": "AGPL-3.0",
+    "bytes": 34522,
+    "huella": "20b067f86de3",
+    "ruta": "main/LICENSE",
+    "donde": "repos/foundations.md:5073",
+    "DIRECCION": "CC-BY -> AGPL"
+   },
+   {
+    "slug": "swlines/CIFReader",
+    "publicado": "CC BY-SA 3.0",
+    "leido": "GPL-3.0",
+    "bytes": 32607,
+    "huella": "6503cdb2f7db",
+    "ruta": "master/LICENCE",
+    "donde": "repos/foundations.md:4848",
+    "DIRECCION": "CC-BY['SA'] -> GPL"
+   }
+  ],
+  "SIN_FAMILIA_LEGIBLE": [
+   {
+    "slug": "ApertureLabsLtd/RFIDler",
+    "publicado": "CC BY-NC",
+    "leido": "SIN FAMILIA RECONOCIDA",
+    "bytes": 776,
+    "huella": "bc0eeaa9b602",
+    "ruta": "master/COPYING",
+    "donde": "repos/trending.md:5385"
+   },
+   {
+    "slug": "HL7/davinci-pas",
+    "publicado": "Creative Commons",
+    "leido": "SIN FAMILIA RECONOCIDA",
+    "bytes": 167,
+    "huella": "4bbeba0e466d",
+    "ruta": "master/LICENSE",
+    "donde": "repos/foundations.md:3877"
+   },
+   {
+    "slug": "HL7/fhir-ips",
+    "publicado": "CC0",
+    "leido": "SIN FAMILIA RECONOCIDA",
+    "bytes": 167,
+    "huella": "4bbeba0e466d",
+    "ruta": "master/LICENSE",
+    "donde": "repos/foundations.md:3594"
+   },
+   {
+    "slug": "YONHKAN11/child-abduction-family-law-research",
+    "publicado": "CC0",
+    "leido": "SIN FAMILIA RECONOCIDA",
+    "bytes": 7,
+    "huella": "5ff11ab00565",
+    "ruta": "master/LICENSE",
+    "donde": "agents/top.md:3151"
+   },
+   {
+    "slug": "baturin/wikivoyage-listings",
+    "publicado": "CC BY-SA",
+    "leido": "SIN FAMILIA RECONOCIDA",
+    "bytes": 1291,
+    "huella": "6f71cd9dfd28",
+    "ruta": "master/LICENSE",
+    "donde": "repos/foundations.md:4953"
+   },
+   {
+    "slug": "eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework",
+    "publicado": "CC BY 4.0",
+    "leido": "SIN FAMILIA RECONOCIDA",
+    "bytes": 249,
+    "huella": "642eba3b157b",
+    "ruta": "main/LICENCE",
+    "donde": "repos/trending.md:6834"
+   }
+  ],
+  "ESPECIFICACION": [
+   {
+    "slug": "mak4lab/aphis-pet-travel-data",
+    "publicado": "Creative Commons",
+    "leido": "CC0",
+    "bytes": 7048,
+    "huella": "a2010f343487",
+    "ruta": "main/LICENSE",
+    "donde": "repos/foundations.md:6372",
+    "CONSECUENTE": false
+   },
+   {
+    "slug": "not-a-bank/open-banking-tracker-data",
+    "publicado": "creative commons",
+    "leido": "CC-BY-NC",
+    "bytes": 19088,
+    "huella": "1f6aeb4a6186",
+    "ruta": "master/LICENSE.md",
+    "donde": "repos/foundations.md:6132",
+    "CONSECUENTE": true
+   }
+  ],
+  "FALSO_POSITIVO_DE_NORMALIZACION": [
+   {
+    "slug": "WorldHealthOrganization/smart-icvp",
+    "publicado": "CC BY-NC",
+    "leido": "CC-BY-NC",
+    "bytes": 3787,
+    "huella": "933ba5b2697b",
+    "ruta": "main/LICENSE.md",
+    "donde": "compose/patterns.md:6567"
+   },
+   {
+    "slug": "bsilva0x87/x-plane-12",
+    "publicado": "CC BY-NC",
+    "leido": "CC-BY-NC",
+    "bytes": 22743,
+    "huella": "9a4f20dfb837",
+    "ruta": "main/LICENSE.md",
+    "donde": "agents/top.md:5191"
+   },
+   {
+    "slug": "gadec-uk/departures-board",
+    "publicado": "CC BY-NC",
+    "leido": "CC-BY-NC",
+    "bytes": 225,
+    "huella": "b754e8739082",
+    "ruta": "main/LICENSE",
+    "donde": "agents/top.md:4883"
+   },
+   {
+    "slug": "google/travel-impact-model",
+    "publicado": "Creative Commons",
+    "leido": "CC-BY",
+    "bytes": 18658,
+    "huella": "fca565fb025b",
+    "ruta": "main/LICENSE",
+    "donde": "agents/top.md:91"
+   },
+   {
+    "slug": "szilrdmate/voyagio",
+    "publicado": "CC BY-NC",
+    "leido": "CC-BY-NC",
+    "bytes": 17528,
+    "huella": "29a3158e555d",
+    "ruta": "main/LICENSE.md",
+    "donde": "agents/top.md:5708"
+   },
+   {
+    "slug": "tbsalling/aismessages",
+    "publicado": "CC BY-NC",
+    "leido": "CC-BY-NC",
+    "bytes": 20276,
+    "huella": "6c45110a81f8",
+    "ruta": "master/LICENSE",
+    "donde": "agents/top.md:1527"
+   }
+  ]
+ },
+ "106-P1b_RE-PUNTUADA": {
+  "bar": ">= 0,33",
+  "legibles": 67,
+  "reportado_por_instrumento_roto": 0.3433,
+  "tasa_estricta": 0.1343,
+  "tasa_amplia": 0.2239,
+  "estado": "REFUTADA en las dos lecturas"
+ }
+}

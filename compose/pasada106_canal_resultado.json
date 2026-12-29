@@ -1,0 +1,170 @@
+{
+ "candidatos": {
+  "yealexchen/flyai": {
+   "existe": false,
+   "origen": "global: open source AI agents travel MIT",
+   "nota": "API sin items (obligacion 82: no existe o es privado)"
+  },
+  "alibaba-flyai/flyai-skill": {
+   "existe": true,
+   "origen": "global: github trending travel AI",
+   "full_name": "alibaba-flyai/flyai-skill",
+   "stars": 1322,
+   "pushed": "2026-11-30",
+   "desc": "fly ai agent skill",
+   "lic_api": "MIT",
+   "dominio": false,
+   "LICENCIA_LEIDA": "MIT",
+   "bytes": 1070,
+   "huella": "f55627ee87d8",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false
+  },
+  "zero-to-mastery/travel-guide": {
+   "existe": true,
+   "origen": "global: github trending travel AI",
+   "full_name": "zero-to-mastery/travel-guide",
+   "stars": 120,
+   "pushed": "2026-12-24",
+   "desc": "\"A travel guide to suggest activities  you can do once you arrive to a  certain destination. Or you can just  browse destinations and check  out the different available activities.\"",
+   "lic_api": "MIT",
+   "dominio": true,
+   "LICENCIA_LEIDA": "MIT",
+   "bytes": 1072,
+   "huella": "4d655e6d2364",
+   "ruta": "master/LICENSE",
+   "sondas": 19,
+   "bajo_guardia": false
+  },
+  "Trunks820/Yuntu": {
+   "existe": true,
+   "origen": "global: github trending travel AI",
+   "full_name": "Trunks820/Yuntu",
+   "stars": 54,
+   "pushed": "2026-11-23",
+   "desc": "AI travel planning engine with deterministic route scheduling, verified POIs, and fact-grounded LLM generation.",
+   "lic_api": "MIT",
+   "dominio": true,
+   "LICENCIA_LEIDA": "MIT",
+   "bytes": 1066,
+   "huella": "5b169cf1d9d6",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false
+  },
+  "michaelpersonal/trip-optimizer": {
+   "existe": true,
+   "origen": "global: github trending travel AI",
+   "full_name": "michaelpersonal/trip-optimizer",
+   "stars": 36,
+   "pushed": "2026-04-02",
+   "desc": "Autonomously optimize travel plans using the autoresearch pattern",
+   "lic_api": null,
+   "dominio": true,
+   "LICENCIA_LEIDA": "SIN CONCESION LEGIBLE",
+   "bytes": null,
+   "huella": null,
+   "ruta": null,
+   "sondas": 36,
+   "bajo_guardia": false
+  },
+  "RajveerSingh-24/ai_travel_agent": {
+   "existe": true,
+   "origen": "global: github trending travel AI",
+   "full_name": "RajveerSingh-24/ai_travel_agent",
+   "stars": 7,
+   "pushed": "2026-09-01",
+   "desc": null,
+   "lic_api": "MIT",
+   "dominio": true,
+   "LICENCIA_LEIDA": "MIT",
+   "bytes": 1070,
+   "huella": "8542aca13d03",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false
+  },
+  "pydevcasts/travelai": {
+   "existe": false,
+   "origen": "global: github trending travel AI",
+   "nota": "API sin items (obligacion 82: no existe o es privado)"
+  },
+  "virajmishra1/wander-agent": {
+   "existe": true,
+   "origen": "global: open source AI agents travel MIT",
+   "full_name": "VirajMishra1/wander-agent",
+   "stars": 11,
+   "pushed": "2026-10-04",
+   "desc": "Your AI's personal travel agent — 66 tools, zero API keys. Flights (incl. fares airlines hide), hotels, visas, weather, points & miles, via MCP.",
+   "lic_api": "MIT",
+   "dominio": true,
+   "LICENCIA_LEIDA": "MIT",
+   "bytes": 1069,
+   "huella": "111765219511",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false
+  },
+  "aatudoz/Digital-Travel-Credential-PKI-Simulation": {
+   "existe": true,
+   "origen": "aguja de ruido #46 (DTC)",
+   "full_name": "aatudoz/Digital-Travel-Credential-PKI-Simulation",
+   "stars": 0,
+   "pushed": "2026-02-02",
+   "desc": "PKI/DTC ymmärtämistyö",
+   "lic_api": null,
+   "dominio": true,
+   "LICENCIA_LEIDA": "SIN CONCESION LEGIBLE",
+   "bytes": null,
+   "huella": null,
+   "ruta": null,
+   "sondas": 36,
+   "bajo_guardia": false
+  }
+ },
+ "busqueda_de_slug": {
+  "TelivityAI/otaip": {
+   "stars": 50,
+   "dominio": true,
+   "desc": "Open Travel AI Platform — domain-specific AI agent orchestration for the travel industry",
+   "lic_api": "Apache-2.0",
+   "consulta": "OTAIP open travel ai platform"
+  },
+  "fiu-airlab/Next-Generation-Airline-Data-Exchange-Simulator": {
+   "stars": 7,
+   "dominio": true,
+   "desc": "The goal of this project is to develop an open source web-based live simulator that will s",
+   "lic_api": null,
+   "consulta": "open travel ai platform agents"
+  },
+  "Poi5eN/Nexus": {
+   "stars": 4,
+   "dominio": true,
+   "desc": "NEXUS is an open-source, multi-persona AI agent orchestration platform & delegation framew",
+   "lic_api": "MIT",
+   "consulta": "open travel ai platform agents"
+  },
+  "AdvayV/AI-Travel-Intelligence-Platform": {
+   "stars": 0,
+   "dominio": true,
+   "desc": "Autonomous flight demand forecasting and agentic travel booking platform. Uses Amazon Chro",
+   "lic_api": null,
+   "consulta": "open travel ai platform agents"
+  },
+  "tarunsingh0290/Travel-Platform": {
+   "stars": 0,
+   "dominio": true,
+   "desc": "An End-to-End platform for Travel Agencies and the Customers with the AI Agent support and",
+   "lic_api": null,
+   "consulta": "open travel ai platform agents"
+  },
+  "adamblansett/ai-admin-agent": {
+   "stars": 0,
+   "dominio": true,
+   "desc": "Open-source, self-hosted AI administrative agent platform for executive scheduling, travel",
+   "lic_api": "MIT",
+   "consulta": "open travel ai platform agents"
+  }
+ }
+}

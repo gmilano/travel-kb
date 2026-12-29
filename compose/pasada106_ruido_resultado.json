@@ -1,0 +1,855 @@
+{
+ "serie": 46,
+ "id_publicado": 46,
+ "serie_pasada_anterior": 45,
+ "campo_rotation_json": 23,
+ "ids_por_debajo_del_campo": 23,
+ "regla": "obligacion 124: serie(N-1) del ARTEFACTO + 1, nunca la forma tipografica ni el campo",
+ "colision_cruda": [],
+ "colision_real": [],
+ "slugs_ya_en_la_kb": 1785,
+ "sondas": [
+  {
+   "aguja": "Elastic License 2.0",
+   "total_count": 70,
+   "devueltos": 30,
+   "DOMINIO_si": 0,
+   "DOMINIO_no": 30,
+   "ya_en_la_kb": 0,
+   "mediana_estrellas": 1.5,
+   "si": [],
+   "no": [
+    {
+     "slug": "spcaeo/markstage",
+     "estrellas": 16,
+     "desc": "Edit your Markdown on the real stage. A visual editor for Astro Markdown and JSON sites: writers edit on ",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "AperionAI/shield",
+     "estrellas": 13,
+     "desc": "Local guardrails for AI coding agents. Checks each tool call from Claude Code, Cursor, Codex and MCP serv",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "paziresh24/Griffin",
+     "estrellas": 12,
+     "desc": "Griffin: source-available, self-hosted platform for your own team of AI agents. Free to self-host (Elasti",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "CMolG/officium",
+     "estrellas": 11,
+     "desc": "A backlog you and your AI agents work on together. Officium Local: free, self-hosted, MCP for agents. Ela",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "the7thfreedom/superwin",
+     "estrellas": 7,
+     "desc": "An unofficial Windows port of superset-sh/superset. Source-available under Elastic License 2.0.",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "scott987-cmd/feishu-doc-ai-assistant",
+     "estrellas": 7,
+     "desc": "飞书文档/多维表格/电子表格 AI 助手（Chrome 扩展，源代码可见 · Elastic License 2.0）",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "SEGARK-oficial/segark-edr",
+     "estrellas": 6,
+     "desc": "SEGARK EDR: self-hosted endpoint detection and response platform (console, API, agent gateway, data lake)",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Splitwave-technologies/splitwave",
+     "estrellas": 5,
+     "desc": "Self-hosted deployment platform with built-in security. Push to deploy, one-click rollback, tamper-eviden",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "aidotmarket/vectoraiz",
+     "estrellas": 5,
+     "desc": "Private local search for folders on your Mac (Apple Silicon). Free beta from ai.market. Source-available ",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "en-dash-consulting/graview",
+     "estrellas": 5,
+     "desc": "A framework where a typed graph is the interface: declare your kinds once, and get the pages, the scene, ",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Famick-com/FamickHomeManagement",
+     "estrellas": 4,
+     "desc": "Household management application built with .NET 10, Blazor, and PostgreSQL. Self-hosted or cloud deploym",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "open-ksef/open-ksef",
+     "estrellas": 4,
+     "desc": "Invoices from KSeF on your own server: API, sync worker, web portal. Elastic License 2.0.",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "pamu512/tarka",
+     "estrellas": 4,
+     "desc": "Local-first fraud OS: JSON evaluate packs, graph hops, receipts, and an analyst desk on Compose. Source-a",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "licensedetector/cli",
+     "estrellas": 2,
+     "desc": "The License Detector engine & CLI (Elastic License 2.0) — resolve lockfiles across 20+ ecosystems and rec",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "divmora/code-review-console",
+     "estrellas": 2,
+     "desc": "Self-hosted control plane for code-review-bot: GitHub, GitLab and Bitbucket webhooks, review queue, local",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "dashideyizhizuo-hash/bridge-core",
+     "estrellas": 1,
+     "desc": "Source-available Bridge core: self-hosted MCP service and local Host, under Elastic License 2.0",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "NiceTryBot/nicetrybot",
+     "estrellas": 1,
+     "desc": "NiceTryBot: a self-hosted bot-fighting edge and control panel. Source-available under the Elastic License",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "runos-official/cli",
+     "estrellas": 1,
+     "desc": "RunOS command-line interface: manage clusters, deploy apps, and run services on your RunOS platform. Sour",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "TsaiFisher/gemba-mes",
+     "estrellas": 1,
+     "desc": "中小型製造業的製造執行系統（MES）。ASP.NET Core 10 + PostgreSQL。Elastic License 2.0。",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "AICommander-dev/aicommander-agent",
+     "estrellas": 1,
+     "desc": "Public source mirror of @aicommander/agent — the on-machine remote-administration agent for AI Commander.",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "selectred/aurora-community",
+     "estrellas": 1,
+     "desc": "AI-assisted Playwright tests for web apps and APIs, organised by feature and initiative. Make a passing t",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "selectred/continuum-community",
+     "estrellas": 1,
+     "desc": "Synthetic monitoring and test results on your own infrastructure. Run Playwright tests as monitors agains",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "LaghariLabs/adversaria",
+     "estrellas": 1,
+     "desc": "A meeting notetaker that runs entirely on your own machine. No bot joins the call, nothing is uploaded, a",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "flanj-io/collector",
+     "estrellas": 1,
+     "desc": "The self-hosted side of Flanj: an OpenTelemetry Collector distribution that redacts, detects drift agains",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Crestway-AI-LLC/flint-cache",
+     "estrellas": 1,
+     "desc": "A persistent, multi-threaded, multi-tenant cache that speaks Redis and never evicts. NVMe economics inste",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "open-ksef/open-ksef-mobile",
+     "estrellas": 0,
+     "desc": "Android app for OpenKSeF. Elastic License 2.0.",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "jbrake1/dwalliance-selfhost",
+     "estrellas": 0,
+     "desc": "DW Alliance self-host (source-available, Elastic License 2.0)",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "slxt47/disslxt-server",
+     "estrellas": 0,
+     "desc": "disslxt selbst hosten: signierter Ein-Zeilen-Installer und Verwaltungsbefehl (Elastic License 2.0)",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "mbrian23/seniorify-dev-plugins",
+     "estrellas": 0,
+     "desc": "Seniorify plugins — source-available under Elastic License 2.0. Free to install and use.",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Papercusp/papercusp-app",
+     "estrellas": 0,
+     "desc": "Papercusp — desktop app for coordinating AI agent pots (source-available, Elastic License 2.0)",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    }
+   ]
+  },
+  {
+   "aguja": "NeTEx",
+   "total_count": 883,
+   "devueltos": 30,
+   "DOMINIO_si": 2,
+   "DOMINIO_no": 28,
+   "ya_en_la_kb": 13,
+   "mediana_estrellas": 35.0,
+   "si": [
+    {
+     "slug": "hove-io/transit_model",
+     "estrellas": 74,
+     "desc": "Managing transit data with Rust",
+     "lic_api": "AGPL-3.0",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [
+       "transit"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "transit"
+      ],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "entur/netex-gtfs-converter-java",
+     "estrellas": 13,
+     "desc": "Convert a NeTEx dataset into a GTFS dataset",
+     "lic_api": "EUPL-1.2",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [
+       "gtfs"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "gtfs"
+      ],
+      "clase_anti": []
+     }
+    }
+   ],
+   "no": [
+    {
+     "slug": "Pennyw0rth/NetExec",
+     "estrellas": 6174,
+     "desc": "The Network Execution Tool",
+     "lic_api": "BSD-2-Clause",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "motis-project/motis",
+     "estrellas": 666,
+     "desc": "multimodal routing, geocoding, and map tiles",
+     "lic_api": "MIT",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Pennyw0rth/NetExec-Lab",
+     "estrellas": 549,
+     "desc": "Lab used for workshop and CTF",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "rodneyviana/netext",
+     "estrellas": 256,
+     "desc": "WinDbg extension for data mining managed heap. It also includes commands to list http request, wcf servic",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "seriotonctf/NetExec-Cheatsheet",
+     "estrellas": 242,
+     "desc": "A cheatsheet for NetExec",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "TransmodelEcosystem/NeTEx",
+     "estrellas": 146,
+     "desc": "NeTEx (Network Timetable Exchange) - CEN/TS 16614 series dedicated to the exchange of Public transport st",
+     "lic_api": "GPL-3.0",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "mpgn/NetExec-mcp",
+     "estrellas": 127,
+     "desc": "NetExec MCP",
+     "lic_api": "BSD-2-Clause",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Pennyw0rth/NetExec-Wiki",
+     "estrellas": 81,
+     "desc": "This is the repository which is synced to the gitbook wiki at https://www.netexec.wiki/",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "mahrz24/netext",
+     "estrellas": 80,
+     "desc": "Netext is a graph (network) rendering library for the terminal.",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "keonhacaiinfo/SonicWall-NetExtender-Setup-Guide",
+     "estrellas": 70,
+     "desc": "SonicWall NetExtender VPN Client 2026 Setup Guide for Windows 11 and 10",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "mrdoob/netex",
+     "estrellas": 61,
+     "desc": "A minimal Android browser with a built-in devtools panel.",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "public-transport/european-transport-feeds",
+     "estrellas": 60,
+     "desc": "Source code of the \"list of european transport feeds\" website.",
+     "lic_api": null,
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "dbinfrago/openstation-docs",
+     "estrellas": 39,
+     "desc": "Documentation for DB InfraGO's OpenStation API.",
+     "lic_api": "Apache-2.0",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "BlWasp/NetExec-Cheatsheet",
+     "estrellas": 36,
+     "desc": "A little cheatsheet for NetExec",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "firebug/netexport",
+     "estrellas": 34,
+     "desc": "Firebug extension - export data from the Net panel",
+     "lic_api": "NOASSERTION",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "sabber-slt/NetExtract",
+     "estrellas": 31,
+     "desc": "NetExtract: Efficiently extract core content from any webpage and convert it to clean, LLM-optimized Mark",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "etalab/transport-profil-netex-fr",
+     "estrellas": 27,
+     "desc": "Le contenu des normes des données de transport présentes sur le site https://normes.transport.data.gouv.f",
+     "lic_api": null,
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "entur/tiamat",
+     "estrellas": 26,
+     "desc": "Module also known as the backend for Stop Place Register (\"nasjonalt stoppestedregister - nsr\")",
+     "lic_api": "EUPL-1.2",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "entur/netex-java-model",
+     "estrellas": 21,
+     "desc": "Java JAXB binding classes for NeTEx xsd schema",
+     "lic_api": "EUPL-1.2",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "TechnoFlux/auto-ad-recon-netexec",
+     "estrellas": 20,
+     "desc": "Comprehensive Active Directory Enumeration tool using Netexec",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "entur/profile-examples",
+     "estrellas": 18,
+     "desc": "XML files exemplifying the Nordic NeTEx and SIRI profile",
+     "lic_api": "CC-BY-4.0",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "enroute-mobi/chouette-core",
+     "estrellas": 18,
+     "desc": "Chouette manage transport static data",
+     "lic_api": "AGPL-3.0",
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "halilkirazkaya/netexec-automator-beta",
+     "estrellas": 17,
+     "desc": "Blast credentials across all 10 NetExec protocols in parallel — live hits, auto-skip timeouts, clean summ",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "Get-ADPen/NetExec",
+     "estrellas": 17,
+     "desc": "Network Execution Tool",
+     "lic_api": "BSD-2-Clause",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "zingerw1/netexecsprayer",
+     "estrellas": 17,
+     "desc": "A multi-protocol password sprayer",
+     "lic_api": "MIT",
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "oeg-upm/transmodel-ontology",
+     "estrellas": 13,
+     "desc": "A repository to work on the transmodel ontology that provides support to the NeTEx model",
+     "lic_api": null,
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "TransmodelEcosystem/NeTEx-Profile-EPIP",
+     "estrellas": 12,
+     "desc": "XSD to valide EPIP file based on NeTEx v1.3.1",
+     "lic_api": null,
+     "ya_en_la_kb": true,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    },
+    {
+     "slug": "moerketh/sliver-netexec-module",
+     "estrellas": 12,
+     "desc": "A Sliver C2 module for NetExec",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [],
+      "anti": [],
+      "viaje_propio": [],
+      "clase_anti": []
+     }
+    }
+   ]
+  },
+  {
+   "aguja": "Digital Travel Credential",
+   "total_count": 1,
+   "devueltos": 1,
+   "DOMINIO_si": 1,
+   "DOMINIO_no": 0,
+   "ya_en_la_kb": 0,
+   "mediana_estrellas": 0,
+   "si": [
+    {
+     "slug": "aatudoz/Digital-Travel-Credential-PKI-Simulation",
+     "estrellas": 0,
+     "desc": "PKI/DTC ymmärtämistyö",
+     "lic_api": null,
+     "ya_en_la_kb": false,
+     "motivo": {
+      "dominio": [
+       "travel"
+      ],
+      "anti": [],
+      "viaje_propio": [
+       "travel"
+      ],
+      "clase_anti": []
+     }
+    }
+   ],
+   "no": []
+  }
+ ]
+}

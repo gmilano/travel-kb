@@ -1,0 +1,1560 @@
+{
+ "106-P1a": {
+  "bar": ">= 25",
+  "medido": 77,
+  "estado": "VACIA_DECLARADA"
+ },
+ "106-P1b": {
+  "bar": ">= 0,33",
+  "legibles": 67,
+  "cambian": 23,
+  "tasa": 0.3433,
+  "estado": "ACIERTO",
+  "cambios": [
+   "0lucamarangon-qhse/green-claims-it",
+   "ApertureLabsLtd/RFIDler",
+   "HL7/davinci-pas",
+   "HL7/fhir-ips",
+   "MobilityData/mobility-database-catalogs",
+   "Mrwwwwwwww/PetWaymark",
+   "RHerAle/SkiNav",
+   "WorldHealthOrganization/smart-icvp",
+   "YONHKAN11/child-abduction-family-law-research",
+   "baturin/wikivoyage-listings",
+   "benct/iata-utils",
+   "bsilva0x87/x-plane-12",
+   "eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework",
+   "gadec-uk/departures-board",
+   "google/travel-impact-model",
+   "gtfs-zone/gtfs-zone-feed-list",
+   "legalize-dev/legalize-eu",
+   "mak4lab/aphis-pet-travel-data",
+   "not-a-bank/open-banking-tracker-data",
+   "open-meteo/open-meteo",
+   "swlines/CIFReader",
+   "szilrdmate/voyagio",
+   "tbsalling/aismessages"
+  ]
+ },
+ "106-P1c": {
+  "no_comerciales": [
+   "WorldHealthOrganization/smart-icvp",
+   "apljacob/travel-agent",
+   "bsilva0x87/x-plane-12",
+   "gadec-uk/departures-board",
+   "not-a-bank/open-banking-tracker-data",
+   "szilrdmate/voyagio",
+   "tbsalling/aismessages"
+  ],
+  "estado": "ACIERTO"
+ },
+ "106-P1d": {
+  "ilegibles": [
+   "CMSgov/hospital-price-transparency",
+   "HL7/fhir-bfdr",
+   "HL7/fhir-mdi-ig",
+   "HL7/vrdr",
+   "OpenSnowMap-org/mapnik-opensnowmap.org",
+   "batterypass/BatteryPassDataModel",
+   "dr-aw-med/aeromedical-fhir-site",
+   "ip2location/ip2location-iata-icao",
+   "opentraveldata/opentraveldata",
+   "public-transport/transitous"
+  ],
+  "n": 10,
+  "estado": "ACIERTO"
+ },
+ "detalle": {
+  "0lucamarangon-qhse/green-claims-it": {
+   "etiquetas_publicadas": [
+    "CC BY 4.0"
+   ],
+   "etiqueta_comparada": "CC BY 4.0",
+   "LEIDA_DE_BYTES": "MIT",
+   "bytes": 2082,
+   "huella": "baaa13347947",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "agents/top.md:4761",
+    "agents/trending.md:2599"
+   ]
+  },
+  "ApertureLabsLtd/RFIDler": {
+   "etiquetas_publicadas": [
+    "CC BY-NC"
+   ],
+   "etiqueta_comparada": "CC BY-NC",
+   "LEIDA_DE_BYTES": "SIN FAMILIA RECONOCIDA",
+   "bytes": 776,
+   "huella": "bc0eeaa9b602",
+   "ruta": "master/COPYING",
+   "sondas": 25,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "repos/trending.md:5385"
+   ]
+  },
+  "CMSgov/hospital-price-transparency": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "SIN CONCESION LEGIBLE",
+   "bytes": null,
+   "huella": null,
+   "ruta": null,
+   "sondas": 36,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": false,
+   "CAMBIA_DE_FAMILIA": null,
+   "donde": [
+    "repos/foundations.md:3645"
+   ]
+  },
+  "CMSgov/hpt-validator": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "CC0",
+   "bytes": 1369,
+   "huella": "1dc3471d9b8b",
+   "ruta": "main/LICENSE.md",
+   "sondas": 2,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "agents/trending.md:3619",
+    "repos/foundations.md:3646",
+    "intel/market.md:2067"
+   ]
+  },
+  "CMSgov/hpt-validator-cli": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "CC0",
+   "bytes": 1369,
+   "huella": "1dc3471d9b8b",
+   "ruta": "main/LICENSE.md",
+   "sondas": 2,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "agents/top.md:3481"
+   ]
+  },
+  "HL7/davinci-pas": {
+   "etiquetas_publicadas": [
+    "CC0",
+    "Creative Commons"
+   ],
+   "etiqueta_comparada": "Creative Commons",
+   "LEIDA_DE_BYTES": "SIN FAMILIA RECONOCIDA",
+   "bytes": 167,
+   "huella": "4bbeba0e466d",
+   "ruta": "master/LICENSE",
+   "sondas": 19,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "repos/foundations.md:3877",
+    "compose/patterns.md:6180"
+   ]
+  },
+  "HL7/fhir-bfdr": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "SIN CONCESION LEGIBLE",
+   "bytes": null,
+   "huella": null,
+   "ruta": null,
+   "sondas": 36,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": false,
+   "CAMBIA_DE_FAMILIA": null,
+   "donde": [
+    "repos/foundations.md:3338"
+   ]
+  },
+  "HL7/fhir-ips": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "SIN FAMILIA RECONOCIDA",
+   "bytes": 167,
+   "huella": "4bbeba0e466d",
+   "ruta": "master/LICENSE",
+   "sondas": 19,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "repos/foundations.md:3594",
+    "repos/foundations.md:3661"
+   ]
+  },
+  "HL7/fhir-mdi-ig": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "SIN CONCESION LEGIBLE",
+   "bytes": null,
+   "huella": null,
+   "ruta": null,
+   "sondas": 36,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": false,
+   "CAMBIA_DE_FAMILIA": null,
+   "donde": [
+    "agents/top.md:3077"
+   ]
+  },
+  "HL7/vrdr": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "SIN CONCESION LEGIBLE",
+   "bytes": null,
+   "huella": null,
+   "ruta": null,
+   "sondas": 36,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": false,
+   "CAMBIA_DE_FAMILIA": null,
+   "donde": [
+    "agents/top.md:3076",
+    "repos/foundations.md:3334",
+    "compose/patterns.md:4971"
+   ]
+  },
+  "IHE/ITI.PDQm": {
+   "etiquetas_publicadas": [
+    "CC-BY",
+    "CC-BY-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 18656,
+   "huella": "9e5f1b3c610b",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:3599",
+    "compose/patterns.md:5507"
+   ]
+  },
+  "MeluS/como-va-espana-mcp": {
+   "etiquetas_publicadas": [
+    "CC-BY-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 18657,
+   "huella": "9ba9550ad484",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "agents/trending.md:1476"
+   ]
+  },
+  "MobilityData/awesome-transit": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "CC0",
+   "bytes": 6974,
+   "huella": "f099c122402e",
+   "ruta": "master/LICENSE.md",
+   "sondas": 20,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:330",
+    "repos/foundations.md:3470",
+    "repos/foundations.md:5610"
+   ]
+  },
+  "MobilityData/gbfs": {
+   "etiquetas_publicadas": [
+    "CC BY 3.0",
+    "CC BY-3.0",
+    "CC-BY-3.0",
+    "Creative Commons",
+    "Creative Commons Attribution"
+   ],
+   "etiqueta_comparada": "Creative Commons Attribution",
+   "LEIDA_DE_BYTES": "CC-BY (3.0)",
+   "bytes": 19467,
+   "huella": "e6bc9e9c4747",
+   "ruta": "master/LICENSE",
+   "sondas": 19,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "agents/top.md:7062",
+    "repos/foundations.md:328",
+    "repos/foundations.md:5260"
+   ]
+  },
+  "MobilityData/mobility-database-catalogs": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "Apache-2.0",
+   "bytes": 11357,
+   "huella": "58d1e17ffe51",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "verticals/solutions.md:4146",
+    "compose/patterns.md:11465"
+   ]
+  },
+  "Mrwwwwwwww/PetWaymark": {
+   "etiquetas_publicadas": [
+    "CC-BY-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-4.0",
+   "LEIDA_DE_BYTES": "Apache-2.0",
+   "bytes": 11358,
+   "huella": "cfc7749b96f6",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "agents/top.md:2387",
+    "agents/trending.md:4191",
+    "compose/patterns.md:3882"
+   ]
+  },
+  "OpenSidewalks/OpenSidewalks-Schema": {
+   "etiquetas_publicadas": [
+    "CC BY-ND 4.0"
+   ],
+   "etiqueta_comparada": "CC BY-ND 4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 18658,
+   "huella": "f5b745ef9808",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:798",
+    "repos/trending.md:6622"
+   ]
+  },
+  "OpenSnowMap-org/mapnik-opensnowmap.org": {
+   "etiquetas_publicadas": [
+    "CC-BY-SA"
+   ],
+   "etiqueta_comparada": "CC-BY-SA",
+   "LEIDA_DE_BYTES": "SIN CONCESION LEGIBLE",
+   "bytes": null,
+   "huella": null,
+   "ruta": null,
+   "sondas": 36,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": false,
+   "CAMBIA_DE_FAMILIA": null,
+   "donde": [
+    "verticals/solutions.md:1895"
+   ]
+  },
+  "OvertureMaps/schema": {
+   "etiquetas_publicadas": [
+    "CC-BY-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 18651,
+   "huella": "0caef66f639a",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:223",
+    "repos/trending.md:6706"
+   ]
+  },
+  "RHerAle/SkiNav": {
+   "etiquetas_publicadas": [
+    "CC-BY-SA-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-SA-4.0",
+   "LEIDA_DE_BYTES": "AGPL-3.0",
+   "bytes": 34523,
+   "huella": "0d96a4ff68ad",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "agents/top.md:3260"
+   ]
+  },
+  "SignalK/specification": {
+   "etiquetas_publicadas": [
+    "CC BY-SA 2.0"
+   ],
+   "etiqueta_comparada": "CC BY-SA 2.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 13984,
+   "huella": "324f0cb5c623",
+   "ruta": "master/LICENSE",
+   "sondas": 19,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:2003",
+    "intel/trends.md:1688"
+   ]
+  },
+  "Small-Voyage/turkey-travel-places": {
+   "etiquetas_publicadas": [
+    "CC-BY-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 18657,
+   "huella": "9ba9550ad484",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:7554"
+   ]
+  },
+  "Traewelling/transitous-licenses": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "CC0",
+   "bytes": 7048,
+   "huella": "a2010f343487",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:6894",
+    "repos/foundations.md:7091",
+    "repos/trending.md:834"
+   ]
+  },
+  "Traewelling/transitous-wikidata-operator-matching": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "CC0",
+   "bytes": 7048,
+   "huella": "a2010f343487",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:6895",
+    "repos/trending.md:835"
+   ]
+  },
+  "WSDOT/wzdx.models": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "CC0",
+   "bytes": 7048,
+   "huella": "a2010f343487",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:5805",
+    "intel/market.md:3249",
+    "intel/trends.md:14435"
+   ]
+  },
+  "WorldHealthOrganization/smart-icvp": {
+   "etiquetas_publicadas": [
+    "CC BY-NC"
+   ],
+   "etiqueta_comparada": "CC BY-NC",
+   "LEIDA_DE_BYTES": "CC-BY-NC",
+   "bytes": 3787,
+   "huella": "933ba5b2697b",
+   "ruta": "main/LICENSE.md",
+   "sondas": 2,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "compose/patterns.md:6567"
+   ]
+  },
+  "WorldHealthOrganization/smart-ips-pilgrimage": {
+   "etiquetas_publicadas": [
+    "CC-BY-3.0"
+   ],
+   "etiqueta_comparada": "CC-BY-3.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 1434,
+   "huella": "83555a843ae0",
+   "ruta": "main/LICENSE.md",
+   "sondas": 2,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "agents/top.md:4052",
+    "verticals/solutions.md:2352",
+    "compose/patterns.md:6646"
+   ]
+  },
+  "YONHKAN11/child-abduction-family-law-research": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "SIN FAMILIA RECONOCIDA",
+   "bytes": 7,
+   "huella": "5ff11ab00565",
+   "ruta": "master/LICENSE",
+   "sondas": 19,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "agents/top.md:3151",
+    "agents/trending.md:3866"
+   ]
+  },
+  "apljacob/travel-agent": {
+   "etiquetas_publicadas": [
+    "CC BY-NC 4.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "CC-BY-NC-4.0",
+    "Creative Commons Attribution"
+   ],
+   "etiqueta_comparada": "Creative Commons Attribution",
+   "LEIDA_DE_BYTES": "CC-BY-NC",
+   "bytes": 1607,
+   "huella": "e21da67392f1",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "agents/top.md:7476"
+   ]
+  },
+  "batterypass/BatteryPassDataModel": {
+   "etiquetas_publicadas": [
+    "CC-BY-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-4.0",
+   "LEIDA_DE_BYTES": "SIN CONCESION LEGIBLE",
+   "bytes": null,
+   "huella": null,
+   "ruta": null,
+   "sondas": 36,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": false,
+   "CAMBIA_DE_FAMILIA": null,
+   "donde": [
+    "repos/foundations.md:2043",
+    "repos/trending.md:6027",
+    "verticals/solutions.md:929"
+   ]
+  },
+  "baturin/wikivoyage-listings": {
+   "etiquetas_publicadas": [
+    "CC BY-SA"
+   ],
+   "etiqueta_comparada": "CC BY-SA",
+   "LEIDA_DE_BYTES": "SIN FAMILIA RECONOCIDA",
+   "bytes": 1291,
+   "huella": "6f71cd9dfd28",
+   "ruta": "master/LICENSE",
+   "sondas": 19,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "repos/foundations.md:4953"
+   ]
+  },
+  "benct/iata-utils": {
+   "etiquetas_publicadas": [
+    "CC-BY",
+    "CC-BY-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-4.0",
+   "LEIDA_DE_BYTES": "MIT",
+   "bytes": 1067,
+   "huella": "c91abc6e85d6",
+   "ruta": "master/LICENSE",
+   "sondas": 19,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "agents/top.md:5320",
+    "intel/trends.md:12061"
+   ]
+  },
+  "bsilva0x87/x-plane-12": {
+   "etiquetas_publicadas": [
+    "CC BY-NC"
+   ],
+   "etiqueta_comparada": "CC BY-NC",
+   "LEIDA_DE_BYTES": "CC-BY-NC",
+   "bytes": 22743,
+   "huella": "9a4f20dfb837",
+   "ruta": "main/LICENSE.md",
+   "sondas": 2,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "agents/top.md:5191"
+   ]
+  },
+  "c2pa-org/conformance-public": {
+   "etiquetas_publicadas": [
+    "CC-BY-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 18656,
+   "huella": "9e5f1b3c610b",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:844"
+   ]
+  },
+  "c2pa-org/specifications": {
+   "etiquetas_publicadas": [
+    "CC-BY-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 18650,
+   "huella": "7e7170e3cebf",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "agents/top.md:516",
+    "agents/trending.md:5341",
+    "repos/foundations.md:841"
+   ]
+  },
+  "danieldurrans/Digital-Estate-Emergency-Kit": {
+   "etiquetas_publicadas": [
+    "CC-BY-SA-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-SA-4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 20138,
+   "huella": "187442db4df3",
+   "ruta": "main/LICENCE",
+   "sondas": 4,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "agents/top.md:3093"
+   ]
+  },
+  "ddoeppner/awesome-one-record": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "CC0",
+   "bytes": 7048,
+   "huella": "a2010f343487",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "agents/top.md:1949",
+    "agents/top.md:6296",
+    "repos/foundations.md:2363"
+   ]
+  },
+  "digital-cargo/glossary": {
+   "etiquetas_publicadas": [
+    "CC-BY-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 18656,
+   "huella": "9e5f1b3c610b",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:2372"
+   ]
+  },
+  "digital-cargo/good-practice-eCommerce": {
+   "etiquetas_publicadas": [
+    "CC-BY-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 18650,
+   "huella": "7e7170e3cebf",
+   "ruta": "main/LICENSE.md",
+   "sondas": 2,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:2369"
+   ]
+  },
+  "digital-cargo/good-practice-shipment-record": {
+   "etiquetas_publicadas": [
+    "CC-BY-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 18650,
+   "huella": "7e7170e3cebf",
+   "ruta": "main/LICENSE.md",
+   "sondas": 2,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:2371"
+   ]
+  },
+  "digital-cargo/good-practice-shipment-tracking": {
+   "etiquetas_publicadas": [
+    "CC BY-4.0",
+    "CC-BY",
+    "CC-BY-4.0"
+   ],
+   "etiqueta_comparada": "CC BY-4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 18655,
+   "huella": "fe7b4ce83b83",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:2368",
+    "repos/foundations.md:6465",
+    "repos/foundations.md:7358"
+   ]
+  },
+  "digital-cargo/good-practice-truck-preadvice": {
+   "etiquetas_publicadas": [
+    "CC-BY-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 18650,
+   "huella": "7e7170e3cebf",
+   "ruta": "main/LICENSE.md",
+   "sondas": 2,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:2370"
+   ]
+  },
+  "dr-aw-med/aeromedical-fhir-site": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "SIN CONCESION LEGIBLE",
+   "bytes": null,
+   "huella": null,
+   "ruta": null,
+   "sondas": 36,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": false,
+   "CAMBIA_DE_FAMILIA": null,
+   "donde": [
+    "repos/foundations.md:3593"
+   ]
+  },
+  "egite/E-s-VRS-Database-Updater": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "CC0",
+   "bytes": 7048,
+   "huella": "a2010f343487",
+   "ruta": "master/LICENSE.txt",
+   "sondas": 21,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "agents/top.md:4817",
+    "agents/trending.md:2506",
+    "repos/foundations.md:4763"
+   ]
+  },
+  "entur/profile-examples": {
+   "etiquetas_publicadas": [
+    "CC-BY-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 18657,
+   "huella": "9ba9550ad484",
+   "ruta": "master/LICENSE.txt",
+   "sondas": 21,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:6739",
+    "repos/foundations.md:6782",
+    "repos/trending.md:977"
+   ]
+  },
+  "eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework": {
+   "etiquetas_publicadas": [
+    "CC BY 4.0"
+   ],
+   "etiqueta_comparada": "CC BY 4.0",
+   "LEIDA_DE_BYTES": "SIN FAMILIA RECONOCIDA",
+   "bytes": 249,
+   "huella": "642eba3b157b",
+   "ruta": "main/LICENCE",
+   "sondas": 4,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "repos/trending.md:6834"
+   ]
+  },
+  "gadec-uk/departures-board": {
+   "etiquetas_publicadas": [
+    "CC BY-NC"
+   ],
+   "etiqueta_comparada": "CC BY-NC",
+   "LEIDA_DE_BYTES": "CC-BY-NC",
+   "bytes": 225,
+   "huella": "b754e8739082",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "agents/top.md:4883",
+    "repos/trending.md:2661",
+    "intel/trends.md:8363"
+   ]
+  },
+  "getmanfred/linkedin-api-lambda": {
+   "etiquetas_publicadas": [
+    "CC-BY-SA-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-SA-4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 20139,
+   "huella": "2003829cf643",
+   "ruta": "main/LICENCE",
+   "sondas": 4,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "agents/top.md:5878",
+    "intel/trends.md:15694"
+   ]
+  },
+  "google/travel-impact-model": {
+   "etiquetas_publicadas": [
+    "CC BY",
+    "CC BY 4.0",
+    "CC BY-SA",
+    "CC BY-SA 4.0",
+    "CC-BY-4.0",
+    "Creative Commons"
+   ],
+   "etiqueta_comparada": "Creative Commons",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 18658,
+   "huella": "fca565fb025b",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "agents/top.md:91",
+    "agents/top.md:330",
+    "agents/trending.md:5543"
+   ]
+  },
+  "gtfs-zone/gtfs-zone-feed-list": {
+   "etiquetas_publicadas": [
+    "CC-BY-4.0",
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC-BY-4.0",
+   "LEIDA_DE_BYTES": "AGPL-3.0",
+   "bytes": 34523,
+   "huella": "0d96a4ff68ad",
+   "ruta": "main/LICENSE.txt",
+   "sondas": 3,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "agents/top.md:7028",
+    "repos/foundations.md:6960",
+    "repos/foundations.md:7166"
+   ]
+  },
+  "ip2location/ip2location-iata-icao": {
+   "etiquetas_publicadas": [
+    "CC-BY-SA-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-SA-4.0",
+   "LEIDA_DE_BYTES": "SIN CONCESION LEGIBLE",
+   "bytes": null,
+   "huella": null,
+   "ruta": null,
+   "sondas": 36,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": false,
+   "CAMBIA_DE_FAMILIA": null,
+   "donde": [
+    "repos/foundations.md:5391",
+    "repos/foundations.md:5476",
+    "intel/trends.md:11641"
+   ]
+  },
+  "itsleeds/openraildata": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "CC0",
+   "bytes": 7048,
+   "huella": "a2010f343487",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:4856",
+    "repos/foundations.md:4885",
+    "repos/trending.md:2664"
+   ]
+  },
+  "jalbertbowden/usda-aphis-data": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "CC0",
+   "bytes": 6555,
+   "huella": "36ffd9dc085d",
+   "ruta": "master/LICENSE",
+   "sondas": 19,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:6374"
+   ]
+  },
+  "keysethq/kurtaxe-daten": {
+   "etiquetas_publicadas": [
+    "CC-BY-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 18657,
+   "huella": "9ba9550ad484",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "agents/top.md:1742",
+    "repos/foundations.md:2195",
+    "repos/trending.md:5760"
+   ]
+  },
+  "legalize-dev/legalize-eu": {
+   "etiquetas_publicadas": [
+    "CC BY 4.0",
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC BY 4.0",
+   "LEIDA_DE_BYTES": "MIT",
+   "bytes": 768,
+   "huella": "125d70705ce8",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": true,
+   "ES_PUNTERO": false,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "repos/foundations.md:4084"
+   ]
+  },
+  "lxndrblz/Airports": {
+   "etiquetas_publicadas": [
+    "CC-BY-SA-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-SA-4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 20139,
+   "huella": "2003829cf643",
+   "ruta": "main/LICENSE.md",
+   "sondas": 2,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:5392",
+    "repos/foundations.md:5477",
+    "repos/trending.md:2126"
+   ]
+  },
+  "mak4lab/aphis-pet-travel-data": {
+   "etiquetas_publicadas": [
+    "CC-BY",
+    "Creative Commons"
+   ],
+   "etiqueta_comparada": "Creative Commons",
+   "LEIDA_DE_BYTES": "CC0",
+   "bytes": 7048,
+   "huella": "a2010f343487",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "repos/foundations.md:6372",
+    "repos/trending.md:1216",
+    "intel/market.md:3546"
+   ]
+  },
+  "metno/weatherapi-docs": {
+   "etiquetas_publicadas": [
+    "CC-BY-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 18658,
+   "huella": "f5b745ef9808",
+   "ruta": "master/LICENSE.txt",
+   "sondas": 21,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:5079"
+   ]
+  },
+  "not-a-bank/open-banking-tracker-data": {
+   "etiquetas_publicadas": [
+    "CC BY-NC",
+    "creative commons"
+   ],
+   "etiqueta_comparada": "creative commons",
+   "LEIDA_DE_BYTES": "CC-BY-NC",
+   "bytes": 19088,
+   "huella": "1f6aeb4a6186",
+   "ruta": "master/LICENSE.md",
+   "sondas": 20,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "repos/foundations.md:6132",
+    "intel/trends.md:15692"
+   ]
+  },
+  "oijauregui/ehdsimaging-r4": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "CC0",
+   "bytes": 7048,
+   "huella": "a2010f343487",
+   "ruta": "master/LICENSE",
+   "sondas": 19,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:3665",
+    "compose/patterns.md:5657"
+   ]
+  },
+  "oijauregui/ehdsimaging-r5": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "CC0",
+   "bytes": 7048,
+   "huella": "a2010f343487",
+   "ruta": "master/LICENSE",
+   "sondas": 19,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:3665"
+   ]
+  },
+  "open-meteo/open-meteo": {
+   "etiquetas_publicadas": [
+    "CC BY"
+   ],
+   "etiqueta_comparada": "CC BY",
+   "LEIDA_DE_BYTES": "AGPL-3.0",
+   "bytes": 34522,
+   "huella": "20b067f86de3",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "repos/foundations.md:5073",
+    "verticals/solutions.md:2927"
+   ]
+  },
+  "opentraveldata/opentraveldata": {
+   "etiquetas_publicadas": [
+    "CC-BY-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-4.0",
+   "LEIDA_DE_BYTES": "SIN CONCESION LEGIBLE",
+   "bytes": null,
+   "huella": null,
+   "ruta": null,
+   "sondas": 36,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": false,
+   "CAMBIA_DE_FAMILIA": null,
+   "donde": [
+    "repos/foundations.md:5394",
+    "repos/foundations.md:5426",
+    "repos/foundations.md:5478"
+   ]
+  },
+  "optgeo/mmx-gtfs": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "CC0",
+   "bytes": 7048,
+   "huella": "a2010f343487",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:6925",
+    "repos/trending.md:743"
+   ]
+  },
+  "osama-ata/Awesome-AECO": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "CC0",
+   "bytes": 7048,
+   "huella": "a2010f343487",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "agents/top.md:2918",
+    "repos/foundations.md:3153"
+   ]
+  },
+  "public-transport/transitous": {
+   "etiquetas_publicadas": [
+    "CC-BY-SA-4.0",
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC-BY-SA-4.0",
+   "LEIDA_DE_BYTES": "SIN CONCESION LEGIBLE",
+   "bytes": null,
+   "huella": null,
+   "ruta": null,
+   "sondas": 36,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": false,
+   "CAMBIA_DE_FAMILIA": null,
+   "donde": [
+    "agents/top.md:7011",
+    "repos/foundations.md:6779",
+    "repos/foundations.md:6832"
+   ]
+  },
+  "quankiquanki/skytrax-reviews-dataset": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "CC0",
+   "bytes": 6556,
+   "huella": "6a1ee543e528",
+   "ruta": "master/LICENSE",
+   "sondas": 19,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:7548"
+   ]
+  },
+  "realtimetrains/nr-reference-data": {
+   "etiquetas_publicadas": [
+    "CC BY 4.0"
+   ],
+   "etiqueta_comparada": "CC BY 4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 14526,
+   "huella": "ceb2e79ebba9",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:4852",
+    "repos/trending.md:2663",
+    "intel/trends.md:8362"
+   ]
+  },
+  "stuartemiddleton/floraguard_crawler": {
+   "etiquetas_publicadas": [
+    "CC-BY-4.0"
+   ],
+   "etiqueta_comparada": "CC-BY-4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 18657,
+   "huella": "9ba9550ad484",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "agents/top.md:2514",
+    "intel/market.md:5498"
+   ]
+  },
+  "swlines/CIFReader": {
+   "etiquetas_publicadas": [
+    "CC BY-SA 3.0"
+   ],
+   "etiqueta_comparada": "CC BY-SA 3.0",
+   "LEIDA_DE_BYTES": "GPL-3.0",
+   "bytes": 32607,
+   "huella": "6503cdb2f7db",
+   "ruta": "master/LICENCE",
+   "sondas": 22,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "repos/foundations.md:4848",
+    "repos/trending.md:2662",
+    "intel/trends.md:8361"
+   ]
+  },
+  "szilrdmate/voyagio": {
+   "etiquetas_publicadas": [
+    "CC BY-NC"
+   ],
+   "etiqueta_comparada": "CC BY-NC",
+   "LEIDA_DE_BYTES": "CC-BY-NC",
+   "bytes": 17528,
+   "huella": "29a3158e555d",
+   "ruta": "main/LICENSE.md",
+   "sondas": 2,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "agents/top.md:5708"
+   ]
+  },
+  "tbsalling/aismessages": {
+   "etiquetas_publicadas": [
+    "CC BY-NC"
+   ],
+   "etiqueta_comparada": "CC BY-NC",
+   "LEIDA_DE_BYTES": "CC-BY-NC",
+   "bytes": 20276,
+   "huella": "6c45110a81f8",
+   "ruta": "master/LICENSE",
+   "sondas": 19,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": true,
+   "donde": [
+    "agents/top.md:1527"
+   ]
+  },
+  "transitland/transitland-atlas": {
+   "etiquetas_publicadas": [
+    "CC BY 4.0",
+    "CC BY-4.0",
+    "CC-BY",
+    "CC-BY-4.0"
+   ],
+   "etiqueta_comparada": "CC BY 4.0",
+   "LEIDA_DE_BYTES": "CC-BY",
+   "bytes": 18657,
+   "huella": "9ba9550ad484",
+   "ruta": "main/LICENSE.txt",
+   "sondas": 3,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "repos/foundations.md:329",
+    "repos/foundations.md:5279",
+    "repos/foundations.md:6703"
+   ]
+  },
+  "uscensusbureau/us-census-bureau-data-api-mcp": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "CC0",
+   "bytes": 7048,
+   "huella": "a2010f343487",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "agents/top.md:5560",
+    "agents/trending.md:1472",
+    "intel/market.md:3213"
+   ]
+  },
+  "usdot-jpo-ode/wzdx": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "CC0",
+   "bytes": 7048,
+   "huella": "a2010f343487",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "agents/trending.md:1456",
+    "repos/foundations.md:5803",
+    "verticals/solutions.md:3358"
+   ]
+  },
+  "vacationrentalprotocol/vrp-spec": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "CC0",
+   "bytes": 7048,
+   "huella": "a2010f343487",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "agents/top.md:1029",
+    "repos/foundations.md:1490"
+   ]
+  },
+  "vradarserver/standing-data": {
+   "etiquetas_publicadas": [
+    "CC0"
+   ],
+   "etiqueta_comparada": "CC0",
+   "LEIDA_DE_BYTES": "CC0",
+   "bytes": 7048,
+   "huella": "a2010f343487",
+   "ruta": "main/LICENSE",
+   "sondas": 1,
+   "bajo_guardia": false,
+   "ES_PUNTERO": null,
+   "legible": true,
+   "CAMBIA_DE_FAMILIA": false,
+   "donde": [
+    "agents/trending.md:2505",
+    "repos/foundations.md:4761",
+    "repos/trending.md:2711"
+   ]
+  }
+ }
+}
