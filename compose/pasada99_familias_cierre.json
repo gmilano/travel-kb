@@ -1,0 +1,20 @@
+{
+ "RESUELTO": {
+  "c98": 2420,
+  "c99": 2454
+ },
+ "AUSENCIA": {
+  "c98": 53,
+  "c99": 505
+ },
+ "INFRAESPECIFICADA": {
+  "c98": 0,
+  "c99": 95
+ },
+ "DESCONOCIDO": {
+  "c98": 1106,
+  "c99": 525
+ },
+ "universo_celdas": 3579,
+ "universo_valores": 509
+}

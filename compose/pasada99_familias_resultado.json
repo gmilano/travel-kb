@@ -1,0 +1,2555 @@
+{
+ "RESUELTO": [
+  [
+   "MIT",
+   1119,
+   "MIT"
+  ],
+  [
+   "Apache-2.0",
+   545,
+   "Apache-2.0"
+  ],
+  [
+   "GPL-3.0",
+   112,
+   "GPL-3.0-only"
+  ],
+  [
+   "AGPL-3.0",
+   96,
+   "AGPL-3.0-only"
+  ],
+  [
+   "✅ MIT",
+   85,
+   "MIT"
+  ],
+  [
+   "CC0-1.0",
+   39,
+   "CC0-1.0"
+  ],
+  [
+   "EUPL-1.2",
+   37,
+   "EUPL-1.2"
+  ],
+  [
+   "CC-BY-4.0",
+   36,
+   "CC-BY-4.0"
+  ],
+  [
+   "LGPL-3.0",
+   35,
+   "LGPL-3.0-only"
+  ],
+  [
+   "✅ Apache-2.0",
+   31,
+   "Apache-2.0"
+  ],
+  [
+   "BSD-3-Clause",
+   30,
+   "BSD-3-Clause"
+  ],
+  [
+   "GPL-2.0",
+   23,
+   "GPL-2.0-only"
+  ],
+  [
+   "OSL-3.0",
+   22,
+   "OSL-3.0"
+  ],
+  [
+   "NOASSERTION",
+   19,
+   "AUSENCIA:NOASSERTION"
+  ],
+  [
+   "ISC",
+   18,
+   "ISC"
+  ],
+  [
+   "BSD-2-Clause",
+   17,
+   "BSD-2-Clause"
+  ],
+  [
+   "Unlicense",
+   16,
+   "Unlicense"
+  ],
+  [
+   "🔴 AGPL-3.0",
+   16,
+   "AGPL-3.0-only"
+  ],
+  [
+   "CC BY 4.0",
+   10,
+   "CC-BY-4.0"
+  ],
+  [
+   "UPL-1.0",
+   9,
+   "UPL-1.0"
+  ],
+  [
+   "NONE",
+   9,
+   "AUSENCIA:NONE"
+  ],
+  [
+   "CC0",
+   9,
+   "CC0-1.0"
+  ],
+  [
+   "MPL-2.0",
+   7,
+   "MPL-2.0"
+  ],
+  [
+   "GPL-3.0-or-later",
+   7,
+   "GPL-3.0-or-later"
+  ],
+  [
+   "🔴 OSL-3.0",
+   6,
+   "OSL-3.0"
+  ],
+  [
+   "None ❌",
+   5,
+   "AUSENCIA:NONE"
+  ],
+  [
+   "GPL-2.0-or-later",
+   5,
+   "GPL-2.0-or-later"
+  ],
+  [
+   "MIT-0",
+   4,
+   "MIT-0"
+  ],
+  [
+   "🟠 AGPL-3.0",
+   4,
+   "AGPL-3.0-only"
+  ],
+  [
+   "LGPL-2.1",
+   4,
+   "LGPL-2.1-only"
+  ],
+  [
+   "⚠️ OSL-3.0",
+   4,
+   "OSL-3.0"
+  ],
+  [
+   "🔴 None",
+   4,
+   "AUSENCIA:NONE"
+  ],
+  [
+   "✅ MIT-0",
+   3,
+   "MIT-0"
+  ],
+  [
+   "🔴 PolyForm Noncommercial 1.0.0",
+   3,
+   "PolyForm-Noncommercial-1.0.0"
+  ],
+  [
+   "PolyForm Noncommercial 1.0.0",
+   3,
+   "PolyForm-Noncommercial-1.0.0"
+  ],
+  [
+   "Propietaria",
+   3,
+   "AUSENCIA:PROPIETARIA"
+  ],
+  [
+   "CC BY 3.0",
+   3,
+   "CC-BY-3.0"
+  ],
+  [
+   "LGPL-3.0-or-later",
+   3,
+   "LGPL-3.0-or-later"
+  ],
+  [
+   "ODbL-1.0",
+   3,
+   "ODbL-1.0"
+  ],
+  [
+   "NOASSERTION ⚠️",
+   3,
+   "AUSENCIA:NOASSERTION"
+  ],
+  [
+   "⚠️ EUPL-1.2",
+   3,
+   "EUPL-1.2"
+  ],
+  [
+   "🟠 GPL-2.0",
+   3,
+   "GPL-2.0-only"
+  ],
+  [
+   "🔴 EUPL-1.2",
+   3,
+   "EUPL-1.2"
+  ],
+  [
+   "⚠️ MPL-2.0",
+   3,
+   "MPL-2.0"
+  ],
+  [
+   "🔴 GPL-3.0",
+   3,
+   "GPL-3.0-only"
+  ],
+  [
+   "⛔ NONE",
+   2,
+   "AUSENCIA:NONE"
+  ],
+  [
+   "🟠 GPL-3.0",
+   2,
+   "GPL-3.0-only"
+  ],
+  [
+   "✅ Unlicense",
+   2,
+   "Unlicense"
+  ],
+  [
+   "🔴 PROPIETARIA",
+   2,
+   "AUSENCIA:PROPIETARIA"
+  ],
+  [
+   "🔴 GPL-2.0",
+   2,
+   "GPL-2.0-only"
+  ],
+  [
+   "🔴 NOASSERTION",
+   2,
+   "AUSENCIA:NOASSERTION"
+  ],
+  [
+   "MIT ✅",
+   2,
+   "MIT"
+  ],
+  [
+   "NOASSERTION ❌",
+   2,
+   "AUSENCIA:NOASSERTION"
+  ],
+  [
+   "🥇 ODbL-1.0",
+   2,
+   "ODbL-1.0"
+  ],
+  [
+   "AGPL v3",
+   2,
+   "AGPL-3.0-only"
+  ],
+  [
+   "\"All rights reserved\"",
+   2,
+   "AUSENCIA:PROPIETARIA"
+  ],
+  [
+   "🔴 CC-BY-SA-4.0",
+   2,
+   "CC-BY-SA-4.0"
+  ],
+  [
+   "CC-BY-SA-4.0",
+   2,
+   "CC-BY-SA-4.0"
+  ],
+  [
+   "🥇 CC-BY-3.0",
+   2,
+   "CC-BY-3.0"
+  ],
+  [
+   "✅ CC0-1.0",
+   2,
+   "CC0-1.0"
+  ],
+  [
+   "ODbL",
+   1,
+   "ODbL-1.0"
+  ],
+  [
+   "GPL-3.0 +",
+   1,
+   "GPL-3.0-or-later"
+  ],
+  [
+   "⛔ PolyForm Noncommercial 1.0.0",
+   1,
+   "PolyForm-Noncommercial-1.0.0"
+  ],
+  [
+   "Apache-2.0 ✅",
+   1,
+   "Apache-2.0"
+  ],
+  [
+   "OLFL 1.3",
+   1,
+   "OLFL-1.3"
+  ],
+  [
+   "EUPL-1.1",
+   1,
+   "EUPL-1.1"
+  ],
+  [
+   "⛔ GPL-3.0",
+   1,
+   "GPL-3.0-only"
+  ],
+  [
+   "🟢 MIT",
+   1,
+   "MIT"
+  ],
+  [
+   "🟢 LGPL-2.1",
+   1,
+   "LGPL-2.1-only"
+  ],
+  [
+   "🟢 Apache-2.0",
+   1,
+   "Apache-2.0"
+  ],
+  [
+   "🔴 GPL-3.0-or-later",
+   1,
+   "GPL-3.0-or-later"
+  ],
+  [
+   "⚠️ EUPL-1.1",
+   1,
+   "EUPL-1.1"
+  ],
+  [
+   "BSD-2",
+   1,
+   "BSD-2-Clause"
+  ],
+  [
+   "🥇 GPL-3.0-or-later",
+   1,
+   "GPL-3.0-or-later"
+  ],
+  [
+   "CC0 1.0",
+   1,
+   "CC0-1.0"
+  ],
+  [
+   "BSD-3",
+   1,
+   "BSD-3-Clause"
+  ],
+  [
+   "🟠 OSL-3.0",
+   1,
+   "OSL-3.0"
+  ],
+  [
+   "🥇 Apache-2.0",
+   1,
+   "Apache-2.0"
+  ],
+  [
+   "⚠️ AGPL-3.0",
+   1,
+   "AGPL-3.0-only"
+  ],
+  [
+   "BSD_2_clause",
+   1,
+   "BSD-2-Clause"
+  ],
+  [
+   "CC-BY-3.0",
+   1,
+   "CC-BY-3.0"
+  ]
+ ],
+ "AUSENCIA_NO_LEIDA": [
+  [
+   "NINGUNA",
+   111,
+   "DESCONOCIDO:NINGUNA"
+  ],
+  [
+   "sin licencia",
+   36,
+   "DESCONOCIDO:sin licencia"
+  ],
+  [
+   "Sin licencia",
+   28,
+   "DESCONOCIDO:Sin licencia"
+  ],
+  [
+   "🔴 SIN CONCESIÓN",
+   28,
+   "DESCONOCIDO:🔴 SIN CONCESIÓN"
+  ],
+  [
+   "sin fichero de licencia",
+   23,
+   "DESCONOCIDO:sin fichero de licencia"
+  ],
+  [
+   "🔴 SIN LICENCIA",
+   22,
+   "DESCONOCIDO:🔴 SIN LICENCIA"
+  ],
+  [
+   "🔴 NINGUNA",
+   21,
+   "DESCONOCIDO:🔴 NINGUNA"
+  ],
+  [
+   "🔴 ninguna",
+   20,
+   "DESCONOCIDO:🔴 ninguna"
+  ],
+  [
+   "🔴 SIN FICHERO DE LICENCIA",
+   20,
+   "DESCONOCIDO:🔴 SIN FICHERO DE LICENCIA"
+  ],
+  [
+   "ninguna",
+   20,
+   "DESCONOCIDO:ninguna"
+  ],
+  [
+   "🔴 ninguno",
+   11,
+   "DESCONOCIDO:🔴 ninguno"
+  ],
+  [
+   "Ningún fichero de licencia",
+   10,
+   "DESCONOCIDO:Ningún fichero de licencia"
+  ],
+  [
+   "NO HAY ARCHIVO",
+   9,
+   "DESCONOCIDO:NO HAY ARCHIVO"
+  ],
+  [
+   "🔴 sin fichero de licencia",
+   9,
+   "DESCONOCIDO:🔴 sin fichero de licencia"
+  ],
+  [
+   "SIN LICENCIA",
+   8,
+   "DESCONOCIDO:SIN LICENCIA"
+  ],
+  [
+   "⛔ SIN LICENCIA",
+   8,
+   "DESCONOCIDO:⛔ SIN LICENCIA"
+  ],
+  [
+   "AUSENTE",
+   7,
+   "DESCONOCIDO:AUSENTE"
+  ],
+  [
+   "SIN LICENCIA EN LA RAÍZ",
+   7,
+   "DESCONOCIDO:SIN LICENCIA EN LA RAÍZ"
+  ],
+  [
+   "SIN FICHERO DE LICENCIA",
+   7,
+   "DESCONOCIDO:SIN FICHERO DE LICENCIA"
+  ],
+  [
+   "ninguno",
+   7,
+   "DESCONOCIDO:ninguno"
+  ],
+  [
+   "ningún archivo de licencia",
+   6,
+   "DESCONOCIDO:ningún archivo de licencia"
+  ],
+  [
+   "🔴 sin licencia",
+   6,
+   "DESCONOCIDO:🔴 sin licencia"
+  ],
+  [
+   "🔴 NO HAY FICHERO DE LICENCIA",
+   5,
+   "DESCONOCIDO:🔴 NO HAY FICHERO DE LICENCIA"
+  ],
+  [
+   "⛔ SIN FICHERO",
+   4,
+   "DESCONOCIDO:⛔ SIN FICHERO"
+  ],
+  [
+   "🔴 sin fichero",
+   4,
+   "DESCONOCIDO:🔴 sin fichero"
+  ],
+  [
+   "🔴 no existe",
+   4,
+   "DESCONOCIDO:🔴 no existe"
+  ],
+  [
+   "⛔ SIN FICHERO en 11 variantes",
+   3,
+   "DESCONOCIDO:⛔ SIN FICHERO en 11 variantes"
+  ],
+  [
+   "🔴 SIN FICHERO",
+   3,
+   "DESCONOCIDO:🔴 SIN FICHERO"
+  ],
+  [
+   "sin archivo de licencia",
+   2,
+   "DESCONOCIDO:sin archivo de licencia"
+  ],
+  [
+   "NO HAY ARCHIVO en ninguna ruta estándar",
+   2,
+   "DESCONOCIDO:NO HAY ARCHIVO en ninguna ruta estándar"
+  ],
+  [
+   "⚠️ sin archivo de licencia",
+   2,
+   "DESCONOCIDO:⚠️ sin archivo de licencia"
+  ],
+  [
+   "ausente",
+   2,
+   "DESCONOCIDO:ausente"
+  ],
+  [
+   "🔴 SIN LICENCIA EN RAÍZ",
+   2,
+   "DESCONOCIDO:🔴 SIN LICENCIA EN RAÍZ"
+  ],
+  [
+   "⚠️ sin licencia según la API",
+   2,
+   "DESCONOCIDO:⚠️ sin licencia según la API"
+  ],
+  [
+   "SIN FICHERO",
+   2,
+   "DESCONOCIDO:SIN FICHERO"
+  ],
+  [
+   "🔴 SIN CONCESIÓN o privada",
+   2,
+   "DESCONOCIDO:🔴 SIN CONCESIÓN o privada"
+  ],
+  [
+   "⚠️ sin archivo",
+   2,
+   "DESCONOCIDO:⚠️ sin archivo"
+  ],
+  [
+   "SIN archivo de licencia",
+   2,
+   "DESCONOCIDO:SIN archivo de licencia"
+  ],
+  [
+   "ninguna × 4",
+   2,
+   "DESCONOCIDO:ninguna × 4"
+  ],
+  [
+   "⚠️ sin licencia",
+   2,
+   "DESCONOCIDO:⚠️ sin licencia"
+  ],
+  [
+   "⛔ sin licencia",
+   2,
+   "DESCONOCIDO:⛔ sin licencia"
+  ],
+  [
+   "sin licencia visible",
+   1,
+   "DESCONOCIDO:sin licencia visible"
+  ],
+  [
+   "SIN FICHERO DE LICENCIA (matcher ^(licen[cs]e\\",
+   1,
+   "DESCONOCIDO:SIN FICHERO DE LICENCIA (matcher ^(licen[cs]e\\"
+  ],
+  [
+   "⛔ SIN FICHERO en 11 variantes ni mención alguna en el README",
+   1,
+   "DESCONOCIDO:⛔ SIN FICHERO en 11 variantes ni mención alguna en el README"
+  ],
+  [
+   "🔴 NINGUNA. Sin; package.json de",
+   1,
+   "DESCONOCIDO:🔴 NINGUNA. Sin; package.json de"
+  ],
+  [
+   "🔴 NINGUNA. Cinco ficheros 404; package.json de",
+   1,
+   "DESCONOCIDO:🔴 NINGUNA. Cinco ficheros 404; package.json de"
+  ],
+  [
+   "⛔ SIN CONCESIÓN EN LOS CUATRO LOCUS",
+   1,
+   "DESCONOCIDO:⛔ SIN CONCESIÓN EN LOS CUATRO LOCUS"
+  ],
+  [
+   "⛔ SIN CONCESIÓN",
+   1,
+   "DESCONOCIDO:⛔ SIN CONCESIÓN"
+  ],
+  [
+   "sin fichero",
+   1,
+   "DESCONOCIDO:sin fichero"
+  ],
+  [
+   "🔴 NINGUNA bajo",
+   1,
+   "DESCONOCIDO:🔴 NINGUNA bajo"
+  ],
+  [
+   "ninguna en la raíz, spdx = null",
+   1,
+   "DESCONOCIDO:ninguna en la raíz, spdx = null"
+  ],
+  [
+   "AUSENTE y sin concesión en README",
+   1,
+   "DESCONOCIDO:AUSENTE y sin concesión en README"
+  ],
+  [
+   "NO HAY ARCHIVO en",
+   1,
+   "DESCONOCIDO:NO HAY ARCHIVO en"
+  ],
+  [
+   "Sin fichero de licencia",
+   1,
+   "DESCONOCIDO:Sin fichero de licencia"
+  ],
+  [
+   "⛔ SIN FICHERO en 11 variantes y sin mención en el README",
+   1,
+   "DESCONOCIDO:⛔ SIN FICHERO en 11 variantes y sin mención en el README"
+  ],
+  [
+   "⛔ SIN FICHERO DE LICENCIA",
+   1,
+   "DESCONOCIDO:⛔ SIN FICHERO DE LICENCIA"
+  ],
+  [
+   "🔴 ninguna bajo",
+   1,
+   "DESCONOCIDO:🔴 ninguna bajo"
+  ],
+  [
+   "🔴 NINGUNA en el código",
+   1,
+   "DESCONOCIDO:🔴 NINGUNA en el código"
+  ],
+  [
+   "🔴 sin licencia y sin manifiesto",
+   1,
+   "DESCONOCIDO:🔴 sin licencia y sin manifiesto"
+  ],
+  [
+   "🔴 ninguna declarada en ningún sitio",
+   1,
+   "DESCONOCIDO:🔴 ninguna declarada en ningún sitio"
+  ],
+  [
+   "SIN FICHERO; el README declara CC-BY-4.0",
+   1,
+   "DESCONOCIDO:SIN FICHERO; el README declara CC-BY-4.0"
+  ],
+  [
+   "SIN FICHERO DE LICENCIA en master",
+   1,
+   "DESCONOCIDO:SIN FICHERO DE LICENCIA en master"
+  ],
+  [
+   "SIN FICHERO DE LICENCIA en main",
+   1,
+   "DESCONOCIDO:SIN FICHERO DE LICENCIA en main"
+  ],
+  [
+   "SIN FICHERO en 12 rutas, ambas cajas",
+   1,
+   "DESCONOCIDO:SIN FICHERO en 12 rutas, ambas cajas"
+  ],
+  [
+   "SIN FICHERO en 12 rutas",
+   1,
+   "DESCONOCIDO:SIN FICHERO en 12 rutas"
+  ],
+  [
+   "⛔ SIN CONCESIÓN EN 4 LOCUS",
+   1,
+   "DESCONOCIDO:⛔ SIN CONCESIÓN EN 4 LOCUS"
+  ],
+  [
+   "🔴 SIN FICHERO DE CONCESIÓN",
+   1,
+   "DESCONOCIDO:🔴 SIN FICHERO DE CONCESIÓN"
+  ],
+  [
+   "🔴 sin licencia declarada en el listado",
+   1,
+   "DESCONOCIDO:🔴 sin licencia declarada en el listado"
+  ],
+  [
+   "⚠️ sin licencia en ningún nivel",
+   1,
+   "DESCONOCIDO:⚠️ sin licencia en ningún nivel"
+  ]
+ ],
+ "FAMILIA_SIN_RESOLVER": [
+  [
+   "Apache",
+   44,
+   "DESCONOCIDO:Apache"
+  ],
+  [
+   "GPL",
+   16,
+   "DESCONOCIDO:GPL"
+  ],
+  [
+   "EUPL",
+   14,
+   "DESCONOCIDO:EUPL"
+  ],
+  [
+   "MIT o Apache-2.0",
+   10,
+   "DESCONOCIDO:MIT o Apache-2.0"
+  ],
+  [
+   "Apache-2.0 canónica",
+   10,
+   "DESCONOCIDO:Apache-2.0 canónica"
+  ],
+  [
+   "MIT real",
+   7,
+   "DESCONOCIDO:MIT real"
+  ],
+  [
+   "NO VERIFICADA",
+   6,
+   "DESCONOCIDO:NO VERIFICADA"
+  ],
+  [
+   "AGPL",
+   5,
+   "DESCONOCIDO:AGPL"
+  ],
+  [
+   "MPL",
+   4,
+   "DESCONOCIDO:MPL"
+  ],
+  [
+   "BSD",
+   4,
+   "DESCONOCIDO:BSD"
+  ],
+  [
+   "Apache-2.0 por referencia",
+   4,
+   "DESCONOCIDO:Apache-2.0 por referencia"
+  ],
+  [
+   "Dominio público",
+   4,
+   "DESCONOCIDO:Dominio público"
+  ],
+  [
+   "MIT canónico",
+   4,
+   "DESCONOCIDO:MIT canónico"
+  ],
+  [
+   "CC BY",
+   4,
+   "DESCONOCIDO:CC BY"
+  ],
+  [
+   "insignia no leída",
+   4,
+   "DESCONOCIDO:insignia no leída"
+  ],
+  [
+   "Open",
+   4,
+   "DESCONOCIDO:Open"
+  ],
+  [
+   "Apache-2.0 +",
+   3,
+   "DESCONOCIDO:Apache-2.0 +"
+  ],
+  [
+   "Apache-2.0 OR MIT",
+   3,
+   "DESCONOCIDO:Apache-2.0 OR MIT"
+  ],
+  [
+   "MIT por convención R",
+   3,
+   "DESCONOCIDO:MIT por convención R"
+  ],
+  [
+   "AGPL-3.0 raíz + GPL-3.0 en en",
+   3,
+   "DESCONOCIDO:AGPL-3.0 raíz + GPL-3.0 en en"
+  ],
+  [
+   "Apache-2.0 canónico",
+   3,
+   "DESCONOCIDO:Apache-2.0 canónico"
+  ],
+  [
+   "custom_license_url",
+   3,
+   "DESCONOCIDO:custom_license_url"
+  ],
+  [
+   "MIT, concesión del autor",
+   3,
+   "DESCONOCIDO:MIT, concesión del autor"
+  ],
+  [
+   "Sustainable Use v1.0",
+   3,
+   "DESCONOCIDO:Sustainable Use v1.0"
+  ],
+  [
+   "🔴 NULL",
+   3,
+   "DESCONOCIDO:🔴 NULL"
+  ],
+  [
+   "NO MEDIDA",
+   3,
+   "DESCONOCIDO:NO MEDIDA"
+  ],
+  [
+   "WTFPL v2",
+   2,
+   "DESCONOCIDO:WTFPL v2"
+  ],
+  [
+   "MIT O Apache-2.0",
+   2,
+   "DESCONOCIDO:MIT O Apache-2.0"
+  ],
+  [
+   "MIT sin línea de título",
+   2,
+   "DESCONOCIDO:MIT sin línea de título"
+  ],
+  [
+   "MIT + para los datos",
+   2,
+   "DESCONOCIDO:MIT + para los datos"
+  ],
+  [
+   "MIT en sustancia, NOASSERTION en GitHub",
+   2,
+   "DESCONOCIDO:MIT en sustancia, NOASSERTION en GitHub"
+  ],
+  [
+   "Apache-2.0 código",
+   2,
+   "DESCONOCIDO:Apache-2.0 código"
+  ],
+  [
+   "Elastic 2.0 textual",
+   2,
+   "DESCONOCIDO:Elastic 2.0 textual"
+  ],
+  [
+   "MIT sólo en un comentario",
+   2,
+   "DESCONOCIDO:MIT sólo en un comentario"
+  ],
+  [
+   "permisiva",
+   2,
+   "DESCONOCIDO:permisiva"
+  ],
+  [
+   "CC0 1.0 en 7 bytes",
+   2,
+   "DESCONOCIDO:CC0 1.0 en 7 bytes"
+  ],
+  [
+   "MIT, en MIT",
+   2,
+   "DESCONOCIDO:MIT, en MIT"
+  ],
+  [
+   "Dominio público EE.UU. + renuncia CC0 1.0",
+   2,
+   "DESCONOCIDO:Dominio público EE.UU. + renuncia CC0 1.0"
+  ],
+  [
+   "ANTI-LICENCIA",
+   2,
+   "DESCONOCIDO:ANTI-LICENCIA"
+  ],
+  [
+   "🔴 CC BY-NC-SA 4.0",
+   2,
+   "DESCONOCIDO:🔴 CC BY-NC-SA 4.0"
+  ],
+  [
+   "⚠️ insignia NOASSERTION; blob",
+   2,
+   "DESCONOCIDO:⚠️ insignia NOASSERTION; blob"
+  ],
+  [
+   "🔴 insignia NOASSERTION; blob",
+   2,
+   "DESCONOCIDO:🔴 insignia NOASSERTION; blob"
+  ],
+  [
+   "⚠️ MIT + AVISO DE PROCEDENCIA",
+   2,
+   "DESCONOCIDO:⚠️ MIT + AVISO DE PROCEDENCIA"
+  ],
+  [
+   "5 de 12",
+   2,
+   "DESCONOCIDO:5 de 12"
+  ],
+  [
+   "9 de 9",
+   2,
+   "DESCONOCIDO:9 de 9"
+  ],
+  [
+   "2 de 2",
+   2,
+   "DESCONOCIDO:2 de 2"
+  ],
+  [
+   "⚠️ Apache-2.0 modificado",
+   2,
+   "DESCONOCIDO:⚠️ Apache-2.0 modificado"
+  ],
+  [
+   "W3C Software and Document",
+   2,
+   "DESCONOCIDO:W3C Software and Document"
+  ],
+  [
+   "MIT o Apache",
+   2,
+   "DESCONOCIDO:MIT o Apache"
+  ],
+  [
+   "UPL-1.0 × 6",
+   2,
+   "DESCONOCIDO:UPL-1.0 × 6"
+  ],
+  [
+   "CC-BY-4.0 × 5",
+   2,
+   "DESCONOCIDO:CC-BY-4.0 × 5"
+  ],
+  [
+   "UPL",
+   2,
+   "DESCONOCIDO:UPL"
+  ],
+  [
+   "CC-BY",
+   2,
+   "DESCONOCIDO:CC-BY"
+  ],
+  [
+   "igual:",
+   2,
+   "DESCONOCIDO:igual:"
+  ],
+  [
+   "LGPL-3.0-only vía REUSE",
+   2,
+   "DESCONOCIDO:LGPL-3.0-only vía REUSE"
+  ],
+  [
+   "EULA propietaria",
+   2,
+   "DESCONOCIDO:EULA propietaria"
+  ],
+  [
+   "ODC-PDDL-1.0",
+   2,
+   "DESCONOCIDO:ODC-PDDL-1.0"
+  ],
+  [
+   "🔴 SIN BLOB DE LICENCIA",
+   2,
+   "DESCONOCIDO:🔴 SIN BLOB DE LICENCIA"
+  ],
+  [
+   "n/a",
+   2,
+   "DESCONOCIDO:n/a"
+  ],
+  [
+   "GPL-3.0 de CEN",
+   2,
+   "DESCONOCIDO:GPL-3.0 de CEN"
+  ],
+  [
+   "código AGPL-3.0",
+   2,
+   "DESCONOCIDO:código AGPL-3.0"
+  ],
+  [
+   "MIT AND + MIT",
+   2,
+   "DESCONOCIDO:MIT AND + MIT"
+  ],
+  [
+   "GPL previa",
+   2,
+   "DESCONOCIDO:GPL previa"
+  ],
+  [
+   "LGPL-3.0-or-later + atribución Apache-2.0 heredada",
+   2,
+   "DESCONOCIDO:LGPL-3.0-or-later + atribución Apache-2.0 heredada"
+  ],
+  [
+   "5×404; package.json",
+   2,
+   "DESCONOCIDO:5×404; package.json"
+  ],
+  [
+   "Apache-2.0 + TRADEMARK.md",
+   2,
+   "DESCONOCIDO:Apache-2.0 + TRADEMARK.md"
+  ],
+  [
+   "OSL-3.0 / AFL-3.0",
+   2,
+   "DESCONOCIDO:OSL-3.0 / AFL-3.0"
+  ],
+  [
+   "GPL-3.0 + ejemplar",
+   2,
+   "DESCONOCIDO:GPL-3.0 + ejemplar"
+  ],
+  [
+   "🔴 LGPL-3.0 leída",
+   2,
+   "DESCONOCIDO:🔴 LGPL-3.0 leída"
+  ],
+  [
+   "no declarada en la fuente",
+   2,
+   "DESCONOCIDO:no declarada en la fuente"
+  ],
+  [
+   "MIT / Apache-2.0",
+   2,
+   "DESCONOCIDO:MIT / Apache-2.0"
+  ],
+  [
+   "tratado",
+   2,
+   "DESCONOCIDO:tratado"
+  ],
+  [
+   "MIT + addendum comercial",
+   1,
+   "DESCONOCIDO:MIT + addendum comercial"
+  ],
+  [
+   "Mismo texto: All rights reserved",
+   1,
+   "DESCONOCIDO:Mismo texto: All rights reserved"
+  ],
+  [
+   "⚠️ NO es open source",
+   1,
+   "DESCONOCIDO:⚠️ NO es open source"
+  ],
+  [
+   "CC0-1.0 la spec + Apache-2.0 el código",
+   1,
+   "DESCONOCIDO:CC0-1.0 la spec + Apache-2.0 el código"
+  ],
+  [
+   "⚠️ Apache-2.0 MODIFICADO",
+   1,
+   "DESCONOCIDO:⚠️ Apache-2.0 MODIFICADO"
+  ],
+  [
+   "presente",
+   1,
+   "DESCONOCIDO:presente"
+  ],
+  [
+   "declarada MIT, NO verificada por mí",
+   1,
+   "DESCONOCIDO:declarada MIT, NO verificada por mí"
+  ],
+  [
+   "SIN NINGÚN FICHERO DE LICENCIA",
+   1,
+   "DESCONOCIDO:SIN NINGÚN FICHERO DE LICENCIA"
+  ],
+  [
+   "EUPL-1.2 + AMENDMENT_TO_EUPL_license.md",
+   1,
+   "DESCONOCIDO:EUPL-1.2 + AMENDMENT_TO_EUPL_license.md"
+  ],
+  [
+   "MIT SÓLO en package.json; ningún fichero",
+   1,
+   "DESCONOCIDO:MIT SÓLO en package.json; ningún fichero"
+  ],
+  [
+   "de",
+   1,
+   "DESCONOCIDO:de"
+  ],
+  [
+   "LGPL-3.0, AGPL-3.0, MIT",
+   1,
+   "DESCONOCIDO:LGPL-3.0, AGPL-3.0, MIT"
+  ],
+  [
+   "1 Apache, 1 MIT, 4 sin licencia usable",
+   1,
+   "DESCONOCIDO:1 Apache, 1 MIT, 4 sin licencia usable"
+  ],
+  [
+   "1 MIT, 1 Apache alterado, 1 fork, 1 sin licencia",
+   1,
+   "DESCONOCIDO:1 MIT, 1 Apache alterado, 1 fork, 1 sin licencia"
+  ],
+  [
+   "5 sin licencia usable",
+   1,
+   "DESCONOCIDO:5 sin licencia usable"
+  ],
+  [
+   "2 sin licencia",
+   1,
+   "DESCONOCIDO:2 sin licencia"
+  ],
+  [
+   "«© 2026 Kirill Pak. All rights reserved.» en el README",
+   1,
+   "DESCONOCIDO:«© 2026 Kirill Pak. All rights reserved.» en el README"
+  ],
+  [
+   "⚠️ Apache-2.0 con el §8 alterado",
+   1,
+   "DESCONOCIDO:⚠️ Apache-2.0 con el §8 alterado"
+  ],
+  [
+   "Los mismos bytes alterados",
+   1,
+   "DESCONOCIDO:Los mismos bytes alterados"
+  ],
+  [
+   "CC0-1.0, declarada sólo en sushi-config.yaml",
+   1,
+   "DESCONOCIDO:CC0-1.0, declarada sólo en sushi-config.yaml"
+  ],
+  [
+   "CC0-1.0 en sushi-config.yaml",
+   1,
+   "DESCONOCIDO:CC0-1.0 en sushi-config.yaml"
+  ],
+  [
+   "MIT sólo en",
+   1,
+   "DESCONOCIDO:MIT sólo en"
+  ],
+  [
+   "AGPL-3.0 + datos CC-BY-SA-4.0 ⚠️",
+   1,
+   "DESCONOCIDO:AGPL-3.0 + datos CC-BY-SA-4.0 ⚠️"
+  ],
+  [
+   "Apache-2.0 ⚠️ pero ver abajo",
+   1,
+   "DESCONOCIDO:Apache-2.0 ⚠️ pero ver abajo"
+  ],
+  [
+   "⛔⛔ PROHIBICIÓN EXPRESA en un fichero llamado",
+   1,
+   "DESCONOCIDO:⛔⛔ PROHIBICIÓN EXPRESA en un fichero llamado"
+  ],
+  [
+   "MIT, SÓLO EN EL README",
+   1,
+   "DESCONOCIDO:MIT, SÓLO EN EL README"
+  ],
+  [
+   "🔴 ANTI-CONCESIÓN. de",
+   1,
+   "DESCONOCIDO:🔴 ANTI-CONCESIÓN. de"
+  ],
+  [
+   "⚠️ MIT con el DIGEST ROTO",
+   1,
+   "DESCONOCIDO:⚠️ MIT con el DIGEST ROTO"
+  ],
+  [
+   "⚠️ ISC, declarada en package.json; sin fichero de licencia",
+   1,
+   "DESCONOCIDO:⚠️ ISC, declarada en package.json; sin fichero de licencia"
+  ],
+  [
+   "⚠️ MIT, declarada en package.json; sin fichero de licencia",
+   1,
+   "DESCONOCIDO:⚠️ MIT, declarada en package.json; sin fichero de licencia"
+  ],
+  [
+   "⚠️ MIT, declarada en pyproject.toml; sin fichero",
+   1,
+   "DESCONOCIDO:⚠️ MIT, declarada en pyproject.toml; sin fichero"
+  ],
+  [
+   "🔴 DOBLE: MIT + CC BY 4.0",
+   1,
+   "DESCONOCIDO:🔴 DOBLE: MIT + CC BY 4.0"
+  ],
+  [
+   "⚠️ MIT SÓLO EN EL .csproj",
+   1,
+   "DESCONOCIDO:⚠️ MIT SÓLO EN EL .csproj"
+  ],
+  [
+   "⚠️ BSD-3 con preámbulo propio",
+   1,
+   "DESCONOCIDO:⚠️ BSD-3 con preámbulo propio"
+  ],
+  [
+   "⚠️ ISC SÓLO EN package.json",
+   1,
+   "DESCONOCIDO:⚠️ ISC SÓLO EN package.json"
+  ],
+  [
+   "CC BY-NC-SA",
+   1,
+   "DESCONOCIDO:CC BY-NC-SA"
+  ],
+  [
+   "MIT; badge NOASSERTION",
+   1,
+   "DESCONOCIDO:MIT; badge NOASSERTION"
+  ],
+  [
+   "✅ MIT íntegra",
+   1,
+   "DESCONOCIDO:✅ MIT íntegra"
+  ],
+  [
+   "BSD-3-Clause ⚠️ insignia dice NOASSERTION",
+   1,
+   "DESCONOCIDO:BSD-3-Clause ⚠️ insignia dice NOASSERTION"
+  ],
+  [
+   "🔴🔴 CC BY-NC-ND 4.0",
+   1,
+   "DESCONOCIDO:🔴🔴 CC BY-NC-ND 4.0"
+  ],
+  [
+   "Apache-2.0 ⚠️ la API dice NOASSERTION",
+   1,
+   "DESCONOCIDO:Apache-2.0 ⚠️ la API dice NOASSERTION"
+  ],
+  [
+   "GPL-3.0-only ⚠️ API dice NOASSERTION",
+   1,
+   "DESCONOCIDO:GPL-3.0-only ⚠️ API dice NOASSERTION"
+  ],
+  [
+   "0BSD",
+   1,
+   "DESCONOCIDO:0BSD"
+  ],
+  [
+   "⚠️ CC-BY-SA-4.0, licencia de OBRA, no de software",
+   1,
+   "DESCONOCIDO:⚠️ CC-BY-SA-4.0, licencia de OBRA, no de software"
+  ],
+  [
+   "MIT + addendum NO operativo",
+   1,
+   "DESCONOCIDO:MIT + addendum NO operativo"
+  ],
+  [
+   "🔴 «Apache-2.0» CON §§6, 8 y 9 ALTERADOS",
+   1,
+   "DESCONOCIDO:🔴 «Apache-2.0» CON §§6, 8 y 9 ALTERADOS"
+  ],
+  [
+   "EUPL-1.2 ⚠️ copyleft europeo",
+   1,
+   "DESCONOCIDO:EUPL-1.2 ⚠️ copyleft europeo"
+  ],
+  [
+   "MIT ⚠️ la concesión está en, NO en",
+   1,
+   "DESCONOCIDO:MIT ⚠️ la concesión está en, NO en"
+  ],
+  [
+   "🔴 MIT + AVISO DE TERCERO de",
+   1,
+   "DESCONOCIDO:🔴 MIT + AVISO DE TERCERO de"
+  ],
+  [
+   "MIT, leída",
+   1,
+   "DESCONOCIDO:MIT, leída"
+  ],
+  [
+   "MIT leído del blob; badge dice NOASSERTION",
+   1,
+   "DESCONOCIDO:MIT leído del blob; badge dice NOASSERTION"
+  ],
+  [
+   "🔴 «Source-Available 1.0»",
+   1,
+   "DESCONOCIDO:🔴 «Source-Available 1.0»"
+  ],
+  [
+   "🔴 DOBLE: MIT + CC BY 4.0, badge NOASSERTION",
+   1,
+   "DESCONOCIDO:🔴 DOBLE: MIT + CC BY 4.0, badge NOASSERTION"
+  ],
+  [
+   "🟠 GPL-3.0, no AGPL",
+   1,
+   "DESCONOCIDO:🟠 GPL-3.0, no AGPL"
+  ],
+  [
+   "⚠️ CUATRO DECLARACIONES INCOMPATIBLES",
+   1,
+   "DESCONOCIDO:⚠️ CUATRO DECLARACIONES INCOMPATIBLES"
+  ],
+  [
+   "dominio público EE.UU. + renuncia CC0",
+   1,
+   "DESCONOCIDO:dominio público EE.UU. + renuncia CC0"
+  ],
+  [
+   "MIT, Copyright 2026 wayzid",
+   1,
+   "DESCONOCIDO:MIT, Copyright 2026 wayzid"
+  ],
+  [
+   "MIT en MIT",
+   1,
+   "DESCONOCIDO:MIT en MIT"
+  ],
+  [
+   "MIT en un comentario",
+   1,
+   "DESCONOCIDO:MIT en un comentario"
+  ],
+  [
+   "MIT real, mantenido",
+   1,
+   "DESCONOCIDO:MIT real, mantenido"
+  ],
+  [
+   "«© 2026 Kirill Pak. All rights reserved.»",
+   1,
+   "DESCONOCIDO:«© 2026 Kirill Pak. All rights reserved.»"
+  ],
+  [
+   "CC0-1.0 + Apache-2.0",
+   1,
+   "DESCONOCIDO:CC0-1.0 + Apache-2.0"
+  ],
+  [
+   "⚠️ no-comercial",
+   1,
+   "DESCONOCIDO:⚠️ no-comercial"
+  ],
+  [
+   "MIT real + addendum comercial del 1%",
+   1,
+   "DESCONOCIDO:MIT real + addendum comercial del 1%"
+  ],
+  [
+   "Source-Available 1.0",
+   1,
+   "DESCONOCIDO:Source-Available 1.0"
+  ],
+  [
+   "Contradictoria",
+   1,
+   "DESCONOCIDO:Contradictoria"
+  ],
+  [
+   "CC-BY, registro Zenodo inmutable",
+   1,
+   "DESCONOCIDO:CC-BY, registro Zenodo inmutable"
+  ],
+  [
+   "\"murky\", según el propio repo",
+   1,
+   "DESCONOCIDO:\"murky\", según el propio repo"
+  ],
+  [
+   "Gubernamental UK",
+   1,
+   "DESCONOCIDO:Gubernamental UK"
+  ],
+  [
+   "GPL-2.0-or-later + 2 excepciones",
+   1,
+   "DESCONOCIDO:GPL-2.0-or-later + 2 excepciones"
+  ],
+  [
+   "CC0-1.0 spec + Apache-2.0 código",
+   1,
+   "DESCONOCIDO:CC0-1.0 spec + Apache-2.0 código"
+  ],
+  [
+   "Apache-2.0 + Etalab-2.0",
+   1,
+   "DESCONOCIDO:Apache-2.0 + Etalab-2.0"
+  ],
+  [
+   "CC BY-SA 2.0",
+   1,
+   "DESCONOCIDO:CC BY-SA 2.0"
+  ],
+  [
+   "Apache-2.0 en metadatos y sin archivo en 4 ramas × 7 nombres",
+   1,
+   "DESCONOCIDO:Apache-2.0 en metadatos y sin archivo en 4 ramas × 7 nombres"
+  ],
+  [
+   "MIT × 3, CC0-1.0 × 1",
+   1,
+   "DESCONOCIDO:MIT × 3, CC0-1.0 × 1"
+  ],
+  [
+   "IATA-Cargo/one-record-first-steps",
+   1,
+   "DESCONOCIDO:IATA-Cargo/one-record-first-steps"
+  ],
+  [
+   "IATA-Cargo/ONE-Record-Adoption",
+   1,
+   "DESCONOCIDO:IATA-Cargo/ONE-Record-Adoption"
+  ],
+  [
+   "IATA-Cargo/one-record-demonstrator",
+   1,
+   "DESCONOCIDO:IATA-Cargo/one-record-demonstrator"
+  ],
+  [
+   "IATA-Cargo/one-record-two-nodes",
+   1,
+   "DESCONOCIDO:IATA-Cargo/one-record-two-nodes"
+  ],
+  [
+   "spdx = null",
+   1,
+   "DESCONOCIDO:spdx = null"
+  ],
+  [
+   "Tabla de ruteo a tres licencias distintas",
+   1,
+   "DESCONOCIDO:Tabla de ruteo a tres licencias distintas"
+  ],
+  [
+   "CC BY-NC-SA 4.0, explícito",
+   1,
+   "DESCONOCIDO:CC BY-NC-SA 4.0, explícito"
+  ],
+  [
+   "BSD 2-Clause por el de raíz; el fichero enumera proyectos",
+   1,
+   "DESCONOCIDO:BSD 2-Clause por el de raíz; el fichero enumera proyectos"
+  ],
+  [
+   "+",
+   1,
+   "DESCONOCIDO:+"
+  ],
+  [
+   "MIT, Copyright 2026 Rizki Kur…",
+   1,
+   "DESCONOCIDO:MIT, Copyright 2026 Rizki Kur…"
+  ],
+  [
+   "MIT, Copyright 2025 Abdulrahma…",
+   1,
+   "DESCONOCIDO:MIT, Copyright 2025 Abdulrahma…"
+  ],
+  [
+   "MIT, Copyright 2025 Shab…",
+   1,
+   "DESCONOCIDO:MIT, Copyright 2025 Shab…"
+  ],
+  [
+   "CC0 nombrado EN PROSA",
+   1,
+   "DESCONOCIDO:CC0 nombrado EN PROSA"
+  ],
+  [
+   "⛔⛔ PROHIBICIÓN EXPRESA",
+   1,
+   "DESCONOCIDO:⛔⛔ PROHIBICIÓN EXPRESA"
+  ],
+  [
+   "MIT canónico, Copyright 2026 Mojibake Inc",
+   1,
+   "DESCONOCIDO:MIT canónico, Copyright 2026 Mojibake Inc"
+  ],
+  [
+   "MIT. GitHub informa NOASSERTION y SE EQUIVOCA",
+   1,
+   "DESCONOCIDO:MIT. GitHub informa NOASSERTION y SE EQUIVOCA"
+  ],
+  [
+   "MIT en el README ausente",
+   1,
+   "DESCONOCIDO:MIT en el README ausente"
+  ],
+  [
+   "AGPL-3.0, §13 de uso en red PRESENTE",
+   1,
+   "DESCONOCIDO:AGPL-3.0, §13 de uso en red PRESENTE"
+  ],
+  [
+   "⚠️ MIT sólo de badge",
+   1,
+   "DESCONOCIDO:⚠️ MIT sólo de badge"
+  ],
+  [
+   "DOBLE LICENCIA",
+   1,
+   "DESCONOCIDO:DOBLE LICENCIA"
+  ],
+  [
+   "🥇 DOBLE, EN UN SOLO FICHERO: de",
+   1,
+   "DESCONOCIDO:🥇 DOBLE, EN UN SOLO FICHERO: de"
+  ],
+  [
+   "⚠️ WTFPL",
+   1,
+   "DESCONOCIDO:⚠️ WTFPL"
+  ],
+  [
+   "GPL + CC BY-SA, aviso a medida",
+   1,
+   "DESCONOCIDO:GPL + CC BY-SA, aviso a medida"
+  ],
+  [
+   "BSD-3 con preámbulo",
+   1,
+   "DESCONOCIDO:BSD-3 con preámbulo"
+  ],
+  [
+   "badge NOASSERTION, no leída por bytes: no se afirma nada",
+   1,
+   "DESCONOCIDO:badge NOASSERTION, no leída por bytes: no se afirma nada"
+  ],
+  [
+   "CC-BY-4.0, declarada SÓLO en el README",
+   1,
+   "DESCONOCIDO:CC-BY-4.0, declarada SÓLO en el README"
+  ],
+  [
+   "CC-BY-3.0 leída por bytes",
+   1,
+   "DESCONOCIDO:CC-BY-3.0 leída por bytes"
+  ],
+  [
+   "CC-BY-3.0 Unported",
+   1,
+   "DESCONOCIDO:CC-BY-3.0 Unported"
+  ],
+  [
+   "insignia NOASSERTION",
+   1,
+   "DESCONOCIDO:insignia NOASSERTION"
+  ],
+  [
+   "🥇 BSD de UNA cláusula",
+   1,
+   "DESCONOCIDO:🥇 BSD de UNA cláusula"
+  ],
+  [
+   "🔴 GPL-3.0 texto completo",
+   1,
+   "DESCONOCIDO:🔴 GPL-3.0 texto completo"
+  ],
+  [
+   "🔴 BSD-3 SIN LÍNEA DE COPYRIGHT",
+   1,
+   "DESCONOCIDO:🔴 BSD-3 SIN LÍNEA DE COPYRIGHT"
+  ],
+  [
+   "⛔ GPL, leído de DESCRIPTION",
+   1,
+   "DESCONOCIDO:⛔ GPL, leído de DESCRIPTION"
+  ],
+  [
+   "🥇 BSD_2_clause + file, leído de DESCRIPTION",
+   1,
+   "DESCONOCIDO:🥇 BSD_2_clause + file, leído de DESCRIPTION"
+  ],
+  [
+   "🥇 EUPL, leído de DESCRIPTION",
+   1,
+   "DESCONOCIDO:🥇 EUPL, leído de DESCRIPTION"
+  ],
+  [
+   "Apache-2.0, por aviso corto de",
+   1,
+   "DESCONOCIDO:Apache-2.0, por aviso corto de"
+  ],
+  [
+   "MIT ⚠️ ver nota",
+   1,
+   "DESCONOCIDO:MIT ⚠️ ver nota"
+  ],
+  [
+   "⚠️ MIT declarado SÓLO en Cargo.toml",
+   1,
+   "DESCONOCIDO:⚠️ MIT declarado SÓLO en Cargo.toml"
+  ],
+  [
+   "LGPL-2.0, sólo en cabeceras de fuente",
+   1,
+   "DESCONOCIDO:LGPL-2.0, sólo en cabeceras de fuente"
+  ],
+  [
+   "🔴🔴 CC BY-NC-SA 4.0",
+   1,
+   "DESCONOCIDO:🔴🔴 CC BY-NC-SA 4.0"
+  ],
+  [
+   "MIT SIN LÍNEA DE TÍTULO",
+   1,
+   "DESCONOCIDO:MIT SIN LÍNEA DE TÍTULO"
+  ],
+  [
+   "BSD-3-Clause ⚠️ declarada FUERA de",
+   1,
+   "DESCONOCIDO:BSD-3-Clause ⚠️ declarada FUERA de"
+  ],
+  [
+   "⚠️ no leída esta pasada",
+   1,
+   "DESCONOCIDO:⚠️ no leída esta pasada"
+  ],
+  [
+   "Apache-2.0 ⚠️ sin apéndice",
+   1,
+   "DESCONOCIDO:Apache-2.0 ⚠️ sin apéndice"
+  ],
+  [
+   "🔴 «Apache-2.0» con §§6, 8 y 9 ALTERADOS",
+   1,
+   "DESCONOCIDO:🔴 «Apache-2.0» con §§6, 8 y 9 ALTERADOS"
+  ],
+  [
+   "MIT + CC0-1.0 + AGPL-3.0-or-later vía REUSE",
+   1,
+   "DESCONOCIDO:MIT + CC0-1.0 + AGPL-3.0-or-later vía REUSE"
+  ],
+  [
+   "🔴 type: string + pattern de URL (^(http\\",
+   1,
+   "DESCONOCIDO:🔴 type: string + pattern de URL (^(http\\"
+  ],
+  [
+   "✅, url, attribution_text, publisher",
+   1,
+   "DESCONOCIDO:✅, url, attribution_text, publisher"
+  ],
+  [
+   "🥇 spdx O custom_license, ambos con url",
+   1,
+   "DESCONOCIDO:🥇 spdx O custom_license, ambos con url"
+  ],
+  [
+   "1.034/2.650 = 39,02 %",
+   1,
+   "DESCONOCIDO:1.034/2.650 = 39,02 %"
+  ],
+  [
+   "🥇 824/1.145 = 71,97 %",
+   1,
+   "DESCONOCIDO:🥇 824/1.145 = 71,97 %"
+  ],
+  [
+   "código AGPL-3.0-or-later",
+   1,
+   "DESCONOCIDO:código AGPL-3.0-or-later"
+  ],
+  [
+   "🥇 GPL-3.0-or-later + GPL-3.0",
+   1,
+   "DESCONOCIDO:🥇 GPL-3.0-or-later + GPL-3.0"
+  ],
+  [
+   "🔴 CONTRADICCIÓN: = OSL-2.1",
+   1,
+   "DESCONOCIDO:🔴 CONTRADICCIÓN: = OSL-2.1"
+  ],
+  [
+   "🔴 0",
+   1,
+   "DESCONOCIDO:🔴 0"
+  ],
+  [
+   "GPL-3.0 🔴 mi lector dijo AGPL; lo corrigió el título",
+   1,
+   "DESCONOCIDO:GPL-3.0 🔴 mi lector dijo AGPL; lo corrigió el título"
+  ],
+  [
+   "🥇 LGPL-2.0 SÓLO EN CABECERAS DE FUENTE y README",
+   1,
+   "DESCONOCIDO:🥇 LGPL-2.0 SÓLO EN CABECERAS DE FUENTE y README"
+  ],
+  [
+   "MIT sólo en package.json",
+   1,
+   "DESCONOCIDO:MIT sólo en package.json"
+  ],
+  [
+   "GPL-3.0 🔴 mi lector dijo AGPL",
+   1,
+   "DESCONOCIDO:GPL-3.0 🔴 mi lector dijo AGPL"
+  ],
+  [
+   "🔴 GPL-3.0, insignia NOASSERTION",
+   1,
+   "DESCONOCIDO:🔴 GPL-3.0, insignia NOASSERTION"
+  ],
+  [
+   "CC",
+   1,
+   "DESCONOCIDO:CC"
+  ],
+  [
+   "Propietarias",
+   1,
+   "DESCONOCIDO:Propietarias"
+  ],
+  [
+   "🔴 REFERENCIA, no texto: de",
+   1,
+   "DESCONOCIDO:🔴 REFERENCIA, no texto: de"
+  ],
+  [
+   "🥇 NINGUNA en el árbol pero package.json dice \"\": \"MIT\"",
+   1,
+   "DESCONOCIDO:🥇 NINGUNA en el árbol pero package.json dice \"\": \"MIT\""
+  ],
+  [
+   "🥇🥇 DOS LICENCIAS: MIT",
+   1,
+   "DESCONOCIDO:🥇🥇 DOS LICENCIAS: MIT"
+  ],
+  [
+   "🥇 DOBLE en un solo fichero:",
+   1,
+   "DESCONOCIDO:🥇 DOBLE en un solo fichero:"
+  ],
+  [
+   "9/30 = 30,0%",
+   1,
+   "DESCONOCIDO:9/30 = 30,0%"
+  ],
+  [
+   "6/6 = 100%",
+   1,
+   "DESCONOCIDO:6/6 = 100%"
+  ],
+  [
+   "DOBLE LICENCIA declarada",
+   1,
+   "DESCONOCIDO:DOBLE LICENCIA declarada"
+  ],
+  [
+   "1.067",
+   1,
+   "DESCONOCIDO:1.067"
+  ],
+  [
+   "1.068",
+   1,
+   "DESCONOCIDO:1.068"
+  ],
+  [
+   "1.076",
+   1,
+   "DESCONOCIDO:1.076"
+  ],
+  [
+   "5×404 y sin package.json",
+   1,
+   "DESCONOCIDO:5×404 y sin package.json"
+  ],
+  [
+   "MIT +",
+   1,
+   "DESCONOCIDO:MIT +"
+  ],
+  [
+   "EUPL-1.2 + ENMIENDA",
+   1,
+   "DESCONOCIDO:EUPL-1.2 + ENMIENDA"
+  ],
+  [
+   "spdx = null, sin leer",
+   1,
+   "DESCONOCIDO:spdx = null, sin leer"
+  ],
+  [
+   "Apache-2.0, MIT × 3, CC0-1.0",
+   1,
+   "DESCONOCIDO:Apache-2.0, MIT × 3, CC0-1.0"
+  ],
+  [
+   "2 × GPL-3.0, 2 × MIT",
+   1,
+   "DESCONOCIDO:2 × GPL-3.0, 2 × MIT"
+  ],
+  [
+   "0 licencias, 7 sin fichero",
+   1,
+   "DESCONOCIDO:0 licencias, 7 sin fichero"
+  ],
+  [
+   "Apache-2.0, Apache-2.0, OSL-3.0",
+   1,
+   "DESCONOCIDO:Apache-2.0, Apache-2.0, OSL-3.0"
+  ],
+  [
+   "GPL-3.0 ALTERADA",
+   1,
+   "DESCONOCIDO:GPL-3.0 ALTERADA"
+  ],
+  [
+   "MIT O Apache",
+   1,
+   "DESCONOCIDO:MIT O Apache"
+  ],
+  [
+   "LGPL-3.0 o Comercial de pago",
+   1,
+   "DESCONOCIDO:LGPL-3.0 o Comercial de pago"
+  ],
+  [
+   "MIT sin título",
+   1,
+   "DESCONOCIDO:MIT sin título"
+  ],
+  [
+   "CC-BY-4.0 declarada SÓLO en README AUSENTE",
+   1,
+   "DESCONOCIDO:CC-BY-4.0 declarada SÓLO en README AUSENTE"
+  ],
+  [
+   "tres licencias",
+   1,
+   "DESCONOCIDO:tres licencias"
+  ],
+  [
+   "AGPL v3 ⚠️ la API dice NOASSERTION",
+   1,
+   "DESCONOCIDO:AGPL v3 ⚠️ la API dice NOASSERTION"
+  ],
+  [
+   "Apache-2.0 ×5, MIT ×3, EUPL-1.2, GPL-3.0, WTFPL",
+   1,
+   "DESCONOCIDO:Apache-2.0 ×5, MIT ×3, EUPL-1.2, GPL-3.0, WTFPL"
+  ],
+  [
+   "Apache-2.0 ×12, MIT ×4",
+   1,
+   "DESCONOCIDO:Apache-2.0 ×12, MIT ×4"
+  ],
+  [
+   "All rights reserved… proprietary and confidential",
+   1,
+   "DESCONOCIDO:All rights reserved… proprietary and confidential"
+  ],
+  [
+   "Apache-2.0 ×3, MIT ×1",
+   1,
+   "DESCONOCIDO:Apache-2.0 ×3, MIT ×1"
+  ],
+  [
+   "W3C Software and Document y W3C 3-clause BSD",
+   1,
+   "DESCONOCIDO:W3C Software and Document y W3C 3-clause BSD"
+  ],
+  [
+   "CC BY-ND 4.0",
+   1,
+   "DESCONOCIDO:CC BY-ND 4.0"
+  ],
+  [
+   "CC BY 4.0 en, CC BY-SA 4.0 en el README",
+   1,
+   "DESCONOCIDO:CC BY 4.0 en, CC BY-SA 4.0 en el README"
+  ],
+  [
+   "GPL-3.0 + términos de dato no comerciales",
+   1,
+   "DESCONOCIDO:GPL-3.0 + términos de dato no comerciales"
+  ],
+  [
+   "tres licencias distintas, a propósito",
+   1,
+   "DESCONOCIDO:tres licencias distintas, a propósito"
+  ],
+  [
+   "OSL-3.0 el core + AFL-3.0 los módulos",
+   1,
+   "DESCONOCIDO:OSL-3.0 el core + AFL-3.0 los módulos"
+  ],
+  [
+   "ver filas de arriba en este mismo archivo",
+   1,
+   "DESCONOCIDO:ver filas de arriba en este mismo archivo"
+  ],
+  [
+   "spdx = null, no leída",
+   1,
+   "DESCONOCIDO:spdx = null, no leída"
+  ],
+  [
+   "Propietario, gratuito, exigido para contornos Part 150",
+   1,
+   "DESCONOCIDO:Propietario, gratuito, exigido para contornos Part 150"
+  ],
+  [
+   "El método es público; las implementaciones comerciales no",
+   1,
+   "DESCONOCIDO:El método es público; las implementaciones comerciales no"
+  ],
+  [
+   "EUPL-1.2 + enmienda con obligación de protección de datos",
+   1,
+   "DESCONOCIDO:EUPL-1.2 + enmienda con obligación de protección de datos"
+  ],
+  [
+   "Propietario, hardware",
+   1,
+   "DESCONOCIDO:Propietario, hardware"
+  ],
+  [
+   "OSL-3.0 en el núcleo, AFL-3.0 en módulos de terceros",
+   1,
+   "DESCONOCIDO:OSL-3.0 en el núcleo, AFL-3.0 en módulos de terceros"
+  ],
+  [
+   "Propietario; el simulador es MIT",
+   1,
+   "DESCONOCIDO:Propietario; el simulador es MIT"
+  ],
+  [
+   "Estatal-notarial, cerrado",
+   1,
+   "DESCONOCIDO:Estatal-notarial, cerrado"
+  ],
+  [
+   "Estatal, cerrado",
+   1,
+   "DESCONOCIDO:Estatal, cerrado"
+  ],
+  [
+   "⚠️ MPL-2.0 + APÉNDICE DE RESPONSABILIDAD CLÍNICA",
+   1,
+   "DESCONOCIDO:⚠️ MPL-2.0 + APÉNDICE DE RESPONSABILIDAD CLÍNICA"
+  ],
+  [
+   "⚠️ MPL-2.0 + apéndice",
+   1,
+   "DESCONOCIDO:⚠️ MPL-2.0 + apéndice"
+  ],
+  [
+   "MPL-2.0 CANÓNICA Y LIMPIA",
+   1,
+   "DESCONOCIDO:MPL-2.0 CANÓNICA Y LIMPIA"
+  ],
+  [
+   "⚠️ AGPL-3.0 + CLÁUSULA DE LEY Y FORO AÑADIDA",
+   1,
+   "DESCONOCIDO:⚠️ AGPL-3.0 + CLÁUSULA DE LEY Y FORO AÑADIDA"
+  ],
+  [
+   "⚠️ CUATRO declaraciones incompatibles",
+   1,
+   "DESCONOCIDO:⚠️ CUATRO declaraciones incompatibles"
+  ],
+  [
+   "Apache-2.0 CANÓNICO",
+   1,
+   "DESCONOCIDO:Apache-2.0 CANÓNICO"
+  ],
+  [
+   "Apache-2.0 declarado, no verificado por fichero",
+   1,
+   "DESCONOCIDO:Apache-2.0 declarado, no verificado por fichero"
+  ],
+  [
+   "🟠 Apache-2.0 de badge, TEXTO MODIFICADO",
+   1,
+   "DESCONOCIDO:🟠 Apache-2.0 de badge, TEXTO MODIFICADO"
+  ],
+  [
+   "Pública/estatal, no abierta",
+   1,
+   "DESCONOCIDO:Pública/estatal, no abierta"
+  ],
+  [
+   "Web, no verificada esta pasada",
+   1,
+   "DESCONOCIDO:Web, no verificada esta pasada"
+  ],
+  [
+   "Apache-2.0 según el proveedor",
+   1,
+   "DESCONOCIDO:Apache-2.0 según el proveedor"
+  ],
+  [
+   "No determinada en esta sesión",
+   1,
+   "DESCONOCIDO:No determinada en esta sesión"
+  ],
+  [
+   "OSL-3.0 / AFL",
+   1,
+   "DESCONOCIDO:OSL-3.0 / AFL"
+  ],
+  [
+   "🔴 Open Software",
+   1,
+   "DESCONOCIDO:🔴 Open Software"
+  ],
+  [
+   "badge NOASSERTION, no leída por bytes",
+   1,
+   "DESCONOCIDO:badge NOASSERTION, no leída por bytes"
+  ],
+  [
+   "badge de la API, no leída por bytes",
+   1,
+   "DESCONOCIDO:badge de la API, no leída por bytes"
+  ],
+  [
+   "badge, no leída por bytes",
+   1,
+   "DESCONOCIDO:badge, no leída por bytes"
+  ],
+  [
+   "🔴 de",
+   1,
+   "DESCONOCIDO:🔴 de"
+  ],
+  [
+   "🔴 LGPL-3.0 leída por bytes",
+   1,
+   "DESCONOCIDO:🔴 LGPL-3.0 leída por bytes"
+  ],
+  [
+   "no leída",
+   1,
+   "DESCONOCIDO:no leída"
+  ],
+  [
+   "LGPL ⚠️ insignia NOASSERTION",
+   1,
+   "DESCONOCIDO:LGPL ⚠️ insignia NOASSERTION"
+  ],
+  [
+   "⚠️ Apache-2.0 MODIFICADA",
+   1,
+   "DESCONOCIDO:⚠️ Apache-2.0 MODIFICADA"
+  ],
+  [
+   "⚠️ no leída por bytes: no está en GitHub",
+   1,
+   "DESCONOCIDO:⚠️ no leída por bytes: no está en GitHub"
+  ],
+  [
+   "⚠️ no leída por bytes",
+   1,
+   "DESCONOCIDO:⚠️ no leída por bytes"
+  ],
+  [
+   "🔴 MIT + aviso de tercero de",
+   1,
+   "DESCONOCIDO:🔴 MIT + aviso de tercero de"
+  ],
+  [
+   "MIT + CC0-1.0 + AGPL-3.0-or-later",
+   1,
+   "DESCONOCIDO:MIT + CC0-1.0 + AGPL-3.0-or-later"
+  ],
+  [
+   "🔴 material de proveedor, sin concesión verificable",
+   1,
+   "DESCONOCIDO:🔴 material de proveedor, sin concesión verificable"
+  ],
+  [
+   "GPLv2",
+   1,
+   "DESCONOCIDO:GPLv2"
+  ],
+  [
+   "«MIT, GPL, Apache-2.0 y similares»",
+   1,
+   "DESCONOCIDO:«MIT, GPL, Apache-2.0 y similares»"
+  ],
+  [
+   "NOASSERTION, 0★",
+   1,
+   "DESCONOCIDO:NOASSERTION, 0★"
+  ],
+  [
+   "🔴 sin términos públicos medidos",
+   1,
+   "DESCONOCIDO:🔴 sin términos públicos medidos"
+  ],
+  [
+   "🔴🔴 77/78 = 98,72 %",
+   1,
+   "DESCONOCIDO:🔴🔴 77/78 = 98,72 %"
+  ],
+  [
+   "⚠️ EUPL",
+   1,
+   "DESCONOCIDO:⚠️ EUPL"
+  ],
+  [
+   "118/135 = 87,41 %",
+   1,
+   "DESCONOCIDO:118/135 = 87,41 %"
+  ],
+  [
+   "🟡 vacío",
+   1,
+   "DESCONOCIDO:🟡 vacío"
+  ],
+  [
+   "josuehfa/pyredemet",
+   1,
+   "DESCONOCIDO:josuehfa/pyredemet"
+  ],
+  [
+   "Quantilica/inmet-fetcher",
+   1,
+   "DESCONOCIDO:Quantilica/inmet-fetcher"
+  ],
+  [
+   "fedeclavero/smn-apis",
+   1,
+   "DESCONOCIDO:fedeclavero/smn-apis"
+  ],
+  [
+   "ecosistema fiscal maduro",
+   1,
+   "DESCONOCIDO:ecosistema fiscal maduro"
+  ],
+  [
+   "control intra-región",
+   1,
+   "DESCONOCIDO:control intra-región"
+  ],
+  [
+   "⚠️ y es un gestor de alias de correo: un PATO",
+   1,
+   "DESCONOCIDO:⚠️ y es un gestor de alias de correo: un PATO"
+  ],
+  [
+   "MIT, © un municipio, pushed_at 2026-12-03",
+   1,
+   "DESCONOCIDO:MIT, © un municipio, pushed_at 2026-12-03"
+  ],
+  [
+   "28,7 %",
+   1,
+   "DESCONOCIDO:28,7 %"
+  ],
+  [
+   "9 de 11 conceden",
+   1,
+   "DESCONOCIDO:9 de 11 conceden"
+  ],
+  [
+   "7 de 9 conceden",
+   1,
+   "DESCONOCIDO:7 de 9 conceden"
+  ],
+  [
+   "119 = 87,50 %",
+   1,
+   "DESCONOCIDO:119 = 87,50 %"
+  ],
+  [
+   "Apache-2.0 ×3",
+   1,
+   "DESCONOCIDO:Apache-2.0 ×3"
+  ],
+  [
+   "MIT los cuatro usables",
+   1,
+   "DESCONOCIDO:MIT los cuatro usables"
+  ],
+  [
+   "LGPL-3.0 y AGPL v3",
+   1,
+   "DESCONOCIDO:LGPL-3.0 y AGPL v3"
+  ],
+  [
+   "MIT, Apache-2.0",
+   1,
+   "DESCONOCIDO:MIT, Apache-2.0"
+  ],
+  [
+   "Apache-2.0, push de anteayer",
+   1,
+   "DESCONOCIDO:Apache-2.0, push de anteayer"
+  ],
+  [
+   "Apache-2.0, push de ayer",
+   1,
+   "DESCONOCIDO:Apache-2.0, push de ayer"
+  ],
+  [
+   "MIT, vivo",
+   1,
+   "DESCONOCIDO:MIT, vivo"
+  ],
+  [
+   "MIT, muerto 2021",
+   1,
+   "DESCONOCIDO:MIT, muerto 2021"
+  ],
+  [
+   "Apache-2.0, 3 meses",
+   1,
+   "DESCONOCIDO:Apache-2.0, 3 meses"
+  ],
+  [
+   "AGPL-3.0, muerto 2023",
+   1,
+   "DESCONOCIDO:AGPL-3.0, muerto 2023"
+  ],
+  [
+   "Creative Commons",
+   1,
+   "DESCONOCIDO:Creative Commons"
+  ],
+  [
+   "BSD de 1 cláusula",
+   1,
+   "DESCONOCIDO:BSD de 1 cláusula"
+  ],
+  [
+   "⛔ GPL",
+   1,
+   "DESCONOCIDO:⛔ GPL"
+  ],
+  [
+   "0/1 = 0 %",
+   1,
+   "DESCONOCIDO:0/1 = 0 %"
+  ],
+  [
+   "10/33 = 30 %",
+   1,
+   "DESCONOCIDO:10/33 = 30 %"
+  ],
+  [
+   "6/17 = 35 %",
+   1,
+   "DESCONOCIDO:6/17 = 35 %"
+  ],
+  [
+   "44/158 = 28 %",
+   1,
+   "DESCONOCIDO:44/158 = 28 %"
+  ],
+  [
+   "URL",
+   1,
+   "DESCONOCIDO:URL"
+  ],
+  [
+   "VACÍO",
+   1,
+   "DESCONOCIDO:VACÍO"
+  ],
+  [
+   "🔴 SPDX",
+   1,
+   "DESCONOCIDO:🔴 SPDX"
+  ],
+  [
+   "Apache-2.0 / MIT",
+   1,
+   "DESCONOCIDO:Apache-2.0 / MIT"
+  ],
+  [
+   "⚠️ CC BY / CC BY-SA",
+   1,
+   "DESCONOCIDO:⚠️ CC BY / CC BY-SA"
+  ],
+  [
+   "Apache-2.0 ×9",
+   1,
+   "DESCONOCIDO:Apache-2.0 ×9"
+  ],
+  [
+   "permisivo, ya verificado en esta KB",
+   1,
+   "DESCONOCIDO:permisivo, ya verificado en esta KB"
+  ],
+  [
+   "Publicación oficial del regulador",
+   1,
+   "DESCONOCIDO:Publicación oficial del regulador"
+  ],
+  [
+   "token de registro",
+   1,
+   "DESCONOCIDO:token de registro"
+  ],
+  [
+   "microsoft/playwright",
+   1,
+   "DESCONOCIDO:microsoft/playwright"
+  ],
+  [
+   "anthonyrodrigues443/checkout-auditor",
+   1,
+   "DESCONOCIDO:anthonyrodrigues443/checkout-auditor"
+  ],
+  [
+   "stefan-mcf/shopify-revenue-leak-auditor",
+   1,
+   "DESCONOCIDO:stefan-mcf/shopify-revenue-leak-auditor"
+  ],
+  [
+   "yamanalab/ec-darkpattern",
+   1,
+   "DESCONOCIDO:yamanalab/ec-darkpattern"
+  ],
+  [
+   "de Globant",
+   1,
+   "DESCONOCIDO:de Globant"
+  ],
+  [
+   "MIT ambos",
+   1,
+   "DESCONOCIDO:MIT ambos"
+  ],
+  [
+   "⚠️ software BSD-3, contenido CC BY-NC-SA",
+   1,
+   "DESCONOCIDO:⚠️ software BSD-3, contenido CC BY-NC-SA"
+  ],
+  [
+   "⚠️ OSL-3.0: recíproca y alcanza el uso en red",
+   1,
+   "DESCONOCIDO:⚠️ OSL-3.0: recíproca y alcanza el uso en red"
+  ],
+  [
+   "obra propia de esta pasada",
+   1,
+   "DESCONOCIDO:obra propia de esta pasada"
+  ],
+  [
+   "CC BY-NC-SA 4.0",
+   1,
+   "DESCONOCIDO:CC BY-NC-SA 4.0"
+  ],
+  [
+   "🔴 el repo es GPL-3.0",
+   1,
+   "DESCONOCIDO:🔴 el repo es GPL-3.0"
+  ],
+  [
+   "propio",
+   1,
+   "DESCONOCIDO:propio"
+  ],
+  [
+   "ecosistema maduro",
+   1,
+   "DESCONOCIDO:ecosistema maduro"
+  ],
+  [
+   "33 MIT / 100; 85 % User",
+   1,
+   "DESCONOCIDO:33 MIT / 100; 85 % User"
+  ],
+  [
+   "79 % sin licencia",
+   1,
+   "DESCONOCIDO:79 % sin licencia"
+  ]
+ ],
+ "NO_ES_UN_VALOR": [
+  [
+   "—",
+   30,
+   "DESCONOCIDO:—"
+  ],
+  [
+   "0",
+   11,
+   "DESCONOCIDO:0"
+  ],
+  [
+   "?",
+   8,
+   "DESCONOCIDO:?"
+  ],
+  [
+   "2",
+   3,
+   "DESCONOCIDO:2"
+  ],
+  [
+   "1",
+   3,
+   "DESCONOCIDO:1"
+  ],
+  [
+   "22",
+   2,
+   "DESCONOCIDO:22"
+  ],
+  [
+   "Ídem",
+   2,
+   "DESCONOCIDO:Ídem"
+  ],
+  [
+   "8",
+   1,
+   "DESCONOCIDO:8"
+  ],
+  [
+   "5",
+   1,
+   "DESCONOCIDO:5"
+  ],
+  [
+   "6",
+   1,
+   "DESCONOCIDO:6"
+  ],
+  [
+   "10",
+   1,
+   "DESCONOCIDO:10"
+  ],
+  [
+   "26",
+   1,
+   "DESCONOCIDO:26"
+  ],
+  [
+   "70",
+   1,
+   "DESCONOCIDO:70"
+  ],
+  [
+   "115",
+   1,
+   "DESCONOCIDO:115"
+  ],
+  [
+   "3",
+   1,
+   "DESCONOCIDO:3"
+  ],
+  [
+   "13",
+   1,
+   "DESCONOCIDO:13"
+  ],
+  [
+   "20",
+   1,
+   "DESCONOCIDO:20"
+  ],
+  [
+   "77",
+   1,
+   "DESCONOCIDO:77"
+  ]
+ ]
+}
