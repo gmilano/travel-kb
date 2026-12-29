@@ -1,0 +1,74 @@
+{
+ "slugs_distintos_8_ficheros": 1910,
+ "filas_tabla_que_citan_slug": 4027,
+ "por_fichero": {
+  "agents/top.md": {
+   "slugs_distintos": 935,
+   "filas_tabla_con_slug": 1104,
+   "lineas": 7922
+  },
+  "agents/trending.md": {
+   "slugs_distintos": 434,
+   "filas_tabla_con_slug": 414,
+   "lineas": 6098
+  },
+  "repos/foundations.md": {
+   "slugs_distintos": 993,
+   "filas_tabla_con_slug": 1114,
+   "lineas": 8212
+  },
+  "repos/trending.md": {
+   "slugs_distintos": 607,
+   "filas_tabla_con_slug": 561,
+   "lineas": 7326
+  },
+  "verticals/solutions.md": {
+   "slugs_distintos": 314,
+   "filas_tabla_con_slug": 413,
+   "lineas": 4829
+  },
+  "intel/market.md": {
+   "slugs_distintos": 280,
+   "filas_tabla_con_slug": 106,
+   "lineas": 24615
+  },
+  "intel/trends.md": {
+   "slugs_distintos": 170,
+   "filas_tabla_con_slug": 79,
+   "lineas": 23993
+  },
+  "compose/patterns.md": {
+   "slugs_distintos": 453,
+   "filas_tabla_con_slug": 236,
+   "lineas": 13606
+  }
+ },
+ "patron_max_publicado": 188,
+ "patrones_numerados": 173,
+ "patron_que_abre_la_114": 189,
+ "serie_ruido_artefacto_113": 53,
+ "serie_ruido_max_local_ANTES_de_escribir": 53,
+ "serie_ruido_que_publica_la_114": 54,
+ "campo_rotation_json": 23,
+ "ids_por_encima_del_campo": 30,
+ "regla_ruido": "obligacion 124 + 112-D6: max(serie del ARTEFACTO 113, maximo LOCAL leido ANTES de escribir) + 1",
+ "114-D1": {
+  "defecto": "mi primer operador uso [^0-9#]{0,30} entre el lema y el numero, admitiendo PALABRAS",
+  "max_operador_LAXO": 238,
+  "max_operador_ESTRICTO": 53,
+  "lecturas_laxas": 102,
+  "lecturas_estrictas": 88,
+  "que_capturo_de_mas": "'la serie de ruido salio `#238` y es de una numeracion ABANDONADA' (94-D3, pasada 77) y 'Serie de ruido`, linea viva **#10'",
+  "consecuencia_evitada": "habria publicado #239, saltando 185 ids y resucitando la numeracion que 94-D3 declaro muerta",
+  "lo_atrapo": "una ASERCION sobre el valor esperado, no una revision a ojo"
+ },
+ "aserciones_141": {
+  "ficheros": 8,
+  "lecturas_ruido": 88,
+  "lecturas_ruido_operador_laxo": 102,
+  "desacuerdo_de_cardinal": 14,
+  "artefacto_113": 53,
+  "serie": 54,
+  "estado": "TODAS PASAN"
+ }
+}
